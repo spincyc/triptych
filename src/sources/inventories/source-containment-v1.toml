@@ -1256,6 +1256,46 @@ whole = true
 basis = "edition.gregory-the-great.regula-pastoralis.english-npnf2-12-new-advent-web-2026-09-05."
 
 [[containers]]
+id = "work.nicene-and-post-nicene-fathers.series-2-volume-13"
+manifest_sha256 = "0e50f21e39789ce681eaf105b17427e56bf3d011b570d8cc41ea3503734dbb4c"
+status = "partial"
+basis = "Description and complete CCEL text (artifact.nicene-and-post-nicene-fathers.series-2-volume-13.ccel-web-2026-11-25.ccel-text-02dd51a2): James Barmby's translation of Gregory the Great's Selected Epistles (Books IX-XIV), John Gwynn's edition of selections from Ephrem the Syrian, and A. E. Johnston's translation of Select Demonstrations of Aphrahat."
+unresolved = "Individual selections within Gregory's Epistles IX-XIV, Ephrem's The Pearl and Three Homilies, and Aphrahat's eight selected Demonstrations are not separately segmented here."
+
+[[containers.constituents]]
+author = "Gregory the Great"
+title = "Selected Epistles (Books IX-XIV)"
+locator = "physical lines 46-10790 of artifact.nicene-and-post-nicene-fathers.series-2-volume-13.ccel-web-2026-11-25.ccel-text-02dd51a2"
+basis = "Container description and title page inside the tracked CCEL text."
+
+[[containers.constituents]]
+author = "Ephrem the Syrian"
+title = "Carmina Nisibena"
+work_id = "work.ephrem-the-syrian.carmina-nisibena"
+locator = "physical lines 14132-17876 (46 of 77 hymns, I-XXI in full)"
+basis = "segment.ephrem-the-syrian.carmina-nisibena.npnf2-13-gwynn-1898.ccel-text."
+
+[[containers.constituents]]
+author = "Ephrem the Syrian"
+title = "Hymni de Nativitate"
+work_id = "work.ephrem-the-syrian.hymni-de-nativitate"
+locator = "physical lines 17881-20949 (Nineteen Hymns on the Nativity of Christ in the Flesh)"
+basis = "segment.ephrem-the-syrian.hymni-de-nativitate.npnf2-13-gwynn-1898.ccel-text."
+
+[[containers.constituents]]
+author = "Ephrem the Syrian"
+title = "Hymni de Epiphania"
+work_id = "work.ephrem-the-syrian.hymni-de-epiphania"
+locator = "physical lines 20954-22757 (Fifteen Hymns for the Feast of the Epiphany)"
+basis = "segment.ephrem-the-syrian.hymni-de-epiphania.npnf2-13-gwynn-1898.ccel-text."
+
+[[containers.constituents]]
+author = "Aphrahat"
+title = "Select Demonstrations"
+locator = "physical lines 25844-31086 (eight selected Demonstrations)"
+basis = "Container description and editorial preface in the tracked CCEL text."
+
+[[containers]]
 id = "work.nicene-and-post-nicene-fathers.series-2-volume-14"
 manifest_sha256 = "9a62f98ef0484a0236f1615991050ca9fe86d678ed15e6dce436fb8f79a7387e"
 status = "partial"
