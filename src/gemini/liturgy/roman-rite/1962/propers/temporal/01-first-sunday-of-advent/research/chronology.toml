@@ -490,9 +490,9 @@ key = "gospel"
 name = "Gospel"
 refs = ["Luke 21:25-33"]
 loci = ["Luke.21.25", "Luke.21.26", "Luke.21.27", "Luke.21.28", "Luke.21.29", "Luke.21.30", "Luke.21.31", "Luke.21.32", "Luke.21.33"]
-status = "composition-only"
+status = "dated"
 reason = ""
-publication_status = "composition-only"
+publication_status = "dated"
 publication_reason = ""
 
 [[elements.claims]]
@@ -611,6 +611,64 @@ locus = "Luke.21.33"
 inherited = true
 scope = "Luke"
 
+[[elements.claims]]
+relation = "narrated-event"
+subject = "life-of-christ.prophecies-in-the-temple-lucan-account"
+title = "Jesus foretells the fall of Jerusalem and the coming of the Son of Man, as Luke places the discourse"
+label = "c. A.D. 29"
+date = "about 29 A.D."
+precision = "approximate-year"
+disposition = "preferred"
+answerability = "answerable"
+basis_class = "derived"
+profile = "catholic-traditional-v1"
+sources = ["bible:douay-rheims:Luke.21.5", "bible:douay-rheims:Luke.21.7", "bible:douay-rheims:Luke.21.36", "bible:douay-rheims:Luke.21.37", "bible:douay-rheims:Luke.21.38", "passage.catholic-encyclopedia.volume-8.new-york-1910.maas-ninth-journey-olivet-prophecies", "passage.catholic-encyclopedia.volume-8.new-york-1910.maas-era-calibration-auc-782"]
+
+[[elements.claims.reaches]]
+locus = "Luke.21.25"
+inherited = false
+scope = "Luke.21.5-36"
+
+[[elements.claims.reaches]]
+locus = "Luke.21.26"
+inherited = false
+scope = "Luke.21.5-36"
+
+[[elements.claims.reaches]]
+locus = "Luke.21.27"
+inherited = false
+scope = "Luke.21.5-36"
+
+[[elements.claims.reaches]]
+locus = "Luke.21.28"
+inherited = false
+scope = "Luke.21.5-36"
+
+[[elements.claims.reaches]]
+locus = "Luke.21.29"
+inherited = false
+scope = "Luke.21.5-36"
+
+[[elements.claims.reaches]]
+locus = "Luke.21.30"
+inherited = false
+scope = "Luke.21.5-36"
+
+[[elements.claims.reaches]]
+locus = "Luke.21.31"
+inherited = false
+scope = "Luke.21.5-36"
+
+[[elements.claims.reaches]]
+locus = "Luke.21.32"
+inherited = false
+scope = "Luke.21.5-36"
+
+[[elements.claims.reaches]]
+locus = "Luke.21.33"
+inherited = false
+scope = "Luke.21.5-36"
+
 [[elements.publication_claims]]
 relation = "composition"
 subject = "composition.gospel-of-luke"
@@ -726,6 +784,64 @@ scope = "Luke"
 locus = "Luke.21.33"
 inherited = true
 scope = "Luke"
+
+[[elements.publication_claims]]
+relation = "narrated-event"
+subject = "life-of-christ.prophecies-in-the-temple-lucan-account"
+title = "Jesus foretells the fall of Jerusalem and the coming of the Son of Man, as Luke places the discourse"
+label = "c. A.D. 29"
+date = "about 29 A.D."
+precision = "approximate-year"
+disposition = "preferred"
+answerability = "answerable"
+basis_class = "derived"
+profile = "catholic-traditional-v1"
+sources = ["bible:douay-rheims:Luke.21.5", "bible:douay-rheims:Luke.21.7", "bible:douay-rheims:Luke.21.36", "bible:douay-rheims:Luke.21.37", "bible:douay-rheims:Luke.21.38", "passage.catholic-encyclopedia.volume-8.new-york-1910.maas-ninth-journey-olivet-prophecies", "passage.catholic-encyclopedia.volume-8.new-york-1910.maas-era-calibration-auc-782"]
+
+[[elements.publication_claims.reaches]]
+locus = "Luke.21.25"
+inherited = false
+scope = "Luke.21.5-36"
+
+[[elements.publication_claims.reaches]]
+locus = "Luke.21.26"
+inherited = false
+scope = "Luke.21.5-36"
+
+[[elements.publication_claims.reaches]]
+locus = "Luke.21.27"
+inherited = false
+scope = "Luke.21.5-36"
+
+[[elements.publication_claims.reaches]]
+locus = "Luke.21.28"
+inherited = false
+scope = "Luke.21.5-36"
+
+[[elements.publication_claims.reaches]]
+locus = "Luke.21.29"
+inherited = false
+scope = "Luke.21.5-36"
+
+[[elements.publication_claims.reaches]]
+locus = "Luke.21.30"
+inherited = false
+scope = "Luke.21.5-36"
+
+[[elements.publication_claims.reaches]]
+locus = "Luke.21.31"
+inherited = false
+scope = "Luke.21.5-36"
+
+[[elements.publication_claims.reaches]]
+locus = "Luke.21.32"
+inherited = false
+scope = "Luke.21.5-36"
+
+[[elements.publication_claims.reaches]]
+locus = "Luke.21.33"
+inherited = false
+scope = "Luke.21.5-36"
 
 [[elements]]
 key = "offertory"

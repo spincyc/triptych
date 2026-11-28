@@ -4,9 +4,9 @@
 
 \usepackage{graphicx}
 
-% Enables monochrome graphite plates and monochrome color-pattern swatches in
-% native print builds. Web conversion (tools/web-edition) automatically ignores
-% this definition and renders the accessible \else textual equivalent branch.
+% Enables monochrome graphite plates in native print builds. Web conversion
+% (tools/web-edition) automatically ignores this definition and renders the
+% accessible \else textual equivalent branch.
 \def\TriptychPrintEdition{}
 
 % Subtle monochrome gray for hairlines and quiet metadata text.
@@ -54,6 +54,14 @@
   \vspace{0.12em}%
 }
 
+% Object entry header for items without a Latin typical-edition headword.
+\newcommand{\PCDEntryHeadPlain}[3]{%
+  \Needspace{5\baselineskip}%
+  \par\vspace{0.45em}%
+  \noindent\textbf{#1}\ \PCDTag{#2}\ \PCDNote{#3}\par
+  \vspace{0.12em}%
+}
+
 % Compact field line inside an object entry.
 \newcommand{\PCDField}[2]{%
   \ifdefined\TriptychPrintEdition
@@ -64,14 +72,25 @@
   \fi
 }
 
-% Immediate safety or reverence notice kept beside the affected object.
+% Immediate liturgical reverence and care notice kept beside the affected object.
+\newcommand{\PCDReverence}[1]{%
+  \ifdefined\TriptychPrintEdition
+  \par\vspace{0.15em}%
+  {\footnotesize\noindent\textbf{Reverence and care:} #1\par}%
+  \vspace{0.18em}%
+  \else
+  \par\textbf{Reverence and care:} #1\par
+  \fi
+}
+
+% Immediate physical safety and care notice (fire, charcoal, wax, slips, heavy books).
 \newcommand{\PCDSafety}[1]{%
   \ifdefined\TriptychPrintEdition
   \par\vspace{0.15em}%
-  {\footnotesize\noindent\textbf{Handling and safety:} #1\par}%
+  {\footnotesize\noindent\textbf{Care and safety:} #1\par}%
   \vspace{0.18em}%
   \else
-  \par\textbf{Handling and safety:} #1\par
+  \par\textbf{Care and safety:} #1\par
   \fi
 }
 
@@ -97,10 +116,4 @@
   \par\textbf{#1} \textit{#2} \PCDTag{superseded} \PCDNote{#4}\par
   \par\textbf{Period and transition:} #3\par
   \fi
-}
-
-% Accessible monochrome liturgical-color pattern legend row (print uses TikZ pattern
-% swatch inside \ifdefined\TriptychPrintEdition; web renders explicit pattern description).
-\newcommand{\PCDColorRow}[3]{%
-  \textbf{#1} & #2 & #3 \\%
 }

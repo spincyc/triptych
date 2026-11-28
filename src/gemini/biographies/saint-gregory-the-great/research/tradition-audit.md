@@ -31,8 +31,8 @@ meaning.
   plausibly preserves a real memory of Gregory's compassion for English
   captives, crystallized into classic Latin puns among grateful eighth-century
   English Christians.
-- **Publication treatment:** Narrated respectfully in the mission chapter and
-  audited in the Tradition Audit section, paired directly with *Ep.* VI.7.
+- **Publication treatment:** Section 6 notes its absence from Gregory's letters
+  in one sentence; Section 10 gives the full examination alongside *Ep.* VI.7.
 
 ## 2. Archangel Michael sheathing his sword atop Hadrian's Mausoleum (Castel Sant'Angelo)
 
@@ -111,20 +111,17 @@ meaning.
   another pagan).
 - **Earliest located witness:** Anonymous Whitby *Vita Gregorii* ch. 29 (early
   8th century), transmitted by Paul the Deacon and John the Deacon (reported
-  via Barmby) and famously discussed in medieval scholasticism (Aquinas) and
-  Dante's *Paradiso*.
+  via Barmby) and celebrated across later medieval theology and poetry.
 - **Countervailing Class A evidence:** Entirely absent from Gregory's genuine
   writings, and in direct theological tension with Gregory's own directly
   inspected preaching in *Hom. in Evang.* 40.7 (Latin `gregory-whole.txt`, on
   the Rich Man and Lazarus), where Gregory explicitly teaches the fixed,
   irreversible chasm separating the damned from mercy after death.
 - **Historical status:** **Early medieval legend (E/L)**; historically
-  unfounded as an episode in Gregory's life, though immensely revealing of
-  medieval admiration for Roman justice and Gregory's reputation for fearless
-  compassion.
-- **Publication treatment:** Audited squarely against *Hom. in Evang.* 40.7,
-  explaining why scholastics had to invent posthumous resuscitation theories to
-  reconcile the tale with orthodox eschatology.
+  unfounded as an episode in Gregory's life, though revealing of medieval
+  admiration for Roman justice and Gregory's reputation for compassion.
+- **Publication treatment:** Audited squarely against *Hom. in Evang.* 40.7 in
+  Section 10 without citing unverified scholastic or poetic loci.
 
 ## 6. Personal authorship of the complete Gregorian Sacramentary and Gregorian chant corpus
 
@@ -160,8 +157,9 @@ meaning.
     synthesis under Pepin and Charlemagne, two centuries after Gregory.
 - **Historical status:** **Later Carolingian and ninth-century attribution (L)**
   resting on a real core of **specific Gregorian liturgical reforms (A/N)**.
-- **Publication treatment:** Dedicated Section 8 + Tradition Audit row, citing
-  Wilson 1915, Migne PL 78, and Fortescue 1922 directly.
+- **Publication treatment:** Dedicated full treatment in Section 8 and concise
+  summary row in Section 12 (not duplicated in Section 10), citing Wilson 1915,
+  Migne PL 78, and Fortescue 1922 in the terminal apparatus.
 
 ## 7. Secondary audited details (lineage, relics, epitaph, doctorate)
 

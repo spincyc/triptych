@@ -1,14 +1,14 @@
 # Source Audit: Reading Metaphysics
 
-**Audited:** 2026-11-26  
+**Audited:** 2026-11-26 (updated 2026-11-28 after cold-review remediation)  
 **Scope:** Every primary quotation, Latin text, English rendering, Bekker pagination, historical attribution, and scholarly reference appearing in `src/gemini/articles/faith/reading-metaphysics/`.
 
 ## 1. Tracked Local Repository Artifacts Directly Inspected (`states = ["cataloged", "inspected"]`)
 
 | Source ID (Artifact) | Canonical `source_fingerprint` | Loci Verified | Rights Status |
 |---|---|---|---|
-| `artifact.thomas-aquinas.summa-theologiae.2006-english-dominicans-gutenberg-prima.pg17611-body-9c99a67a` | `sha256:c17b98dc58cabd0086fc556359882738be070d90f21f2dbaebe7f8676128b3e7` | *ST* I, q. 1 aa. 2, 8; q. 2 aa. 1–3; q. 3 aa. 1–4; q. 4 a. 1; q. 8 a. 1 (Phase 1 transfer); q. 9 a. 1 (final pencil test); q. 13 aa. 3, 5; q. 14 a. 1; q. 44 aa. 1–2; q. 46 aa. 1–2 | Public domain (Benziger / Project Gutenberg eBook 17611) |
-| `artifact.thomas-aquinas.de-ente-et-essentia.1933-latin-corpus-thomisticum-2026-09-29.oee-historical-latin-aa6b1de0` | `sha256:abc4c485ce30b7b7ffa6d89b54f682f54383016890362e88c3e95aee6ce11ac6` | *De ente et essentia* c. 1, c. 4 (verbatim Latin verified) | Public-domain medieval Latin text (Baur 1933 / Koch / Corpus Thomisticum) |
+| `artifact.thomas-aquinas.summa-theologiae.2006-english-dominicans-gutenberg-prima.pg17611-body-9c99a67a` | `sha256:c17b98dc58cabd0086fc556359882738be070d90f21f2dbaebe7f8676128b3e7` | *ST* I, q. 1 aa. 2, 8; q. 2 aa. 1–3; q. 3 aa. 1–4; q. 4 a. 1; q. 8 a. 1; q. 9 a. 1; q. 13 aa. 3, 5; q. 14 a. 1; q. 44 aa. 1–2; q. 46 aa. 1–2 (all 39 quoted sub-loci bound in `research/source-bindings.toml`) | Public domain (Benziger / Project Gutenberg eBook 17611) |
+| `artifact.thomas-aquinas.de-ente-et-essentia.1933-latin-corpus-thomisticum-2026-09-29.oee-historical-latin-aa6b1de0` | `sha256:abc4c485ce30b7b7ffa6d89b54f682f54383016890362e88c3e95aee6ce11ac6` | *De ente et essentia* c. 1, c. 4 (full verbatim Latin including the uniqueness proof verified) | Public-domain medieval Latin text (Baur 1933 / Koch / Corpus Thomisticum) |
 
 ## 2. Cataloged Contextual Repository Witnesses (`states = ["cataloged"]`)
 

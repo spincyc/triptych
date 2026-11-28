@@ -34,23 +34,13 @@ The following official texts carry restricted Vatican copyright and are bound st
 - *Catechism of the Catholic Church* (nos. 31–39) — `edition.catholic-church.catechism.english-vatican-archive-2003`
 - Pope St. John Paul II, *Fides et ratio* (nos. 55, 67, 83, 88) — `edition.papal.john-paul-ii.hf-jp-ii-enc-14091998-fides-et-ratio.2026-10-26-vatican-en`
 
-## 3. Untracked Modern Philosophical, Metrological, and Scientific Works (Historical-Analysis Boundary)
+## 3. Untracked Modern Empiricist and Positivist Works (Historical-Analysis Boundary)
 
-The following works are not held as tracked text artifacts under `src/sources/works/` and are therefore engaged exclusively in accurate analytical prose with standard bibliographic citations and **zero verbatim quotation**:
+The following works are not held as tracked text artifacts under `src/sources/works/` and are engaged concisely in original prose with standard bibliographic citations and **zero verbatim quotation** (following the 2026-11-28 structural remediation, the extended digressions on Mach, Duhem, van Fraassen, JCGM/VIM/GUM, the Vienna Circle manifesto, Popper, Alonzo Church, Hempel, Quine, Hawking/Mlodinow, and Krauss were removed from the body, synopsis appendix, scope appendix, and References):
 
 - David Hume, *An Enquiry Concerning Human Understanding* (1748), Sections IV and XII
 - Auguste Comte, *Cours de philosophie positive* (1830–1842), Lessons 1 and 19
-- Pierre Duhem, *La théorie physique* (1906)
-- Hans Hahn, Otto Neurath, and Rudolf Carnap, *Wissenschaftliche Weltauffassung: Der Wiener Kreis* (1929)
-- Karl R. Popper, *Logik der Forschung* (1934) / *The Logic of Scientific Discovery* (1959) and *Conjectures and Refutations* (1963)
 - A. J. Ayer, *Language, Truth and Logic* (1936; 2nd ed., 1946)
-- Alonzo Church, review of Ayer (2nd ed.), *Journal of Symbolic Logic* 14 (1949): 52–53 (formal proof independently verified in propositional logic)
-- Carl G. Hempel, "Problems and Changes in the Empiricist Criterion of Meaning," *Revue Internationale de Philosophie* 4 (1950): 41–63
-- W. V. O. Quine, "Two Dogmas of Empiricism," *Philosophical Review* 60 (1951): 20–43
-- Bas C. van Fraassen, *The Scientific Image* (1980)
-- Joint Committee for Guides in Metrology (JCGM), VIM and GUM (conceptual metrological vocabulary)
-- Stephen Hawking and Leonard Mlodinow, *The Grand Design* (2010), ch. 1
-- Lawrence M. Krauss, *A Universe from Nothing* (2012)
 
 ## 4. Negative Results and Open Limitations
 

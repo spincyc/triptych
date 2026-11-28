@@ -1,6 +1,6 @@
 # Source Audit: Abraham and the Daylight Stars
 
-Audited: 2026-11-25 (updated 2026-11-26 after independent cold review). Every single primary source analyzed in the publication is backed by directly inspected tracked local text or verified source-library passage records in `src/sources/` (28/28 inspected/verified bindings, 0 catalog-only bindings). Unheld ancient, rabbinic, medieval, and patristic Genesis 15 commentaries are explicitly excluded from body analysis and documented in Section 2 below and Appendix B (`sections/90-scope.tex`).
+Audited: 2026-11-25 (updated 2026-11-26 after initial cold review; updated 2026-11-28 during comprehensive editorial, voice, and liturgical remediation). Every primary source analyzed in the publication is backed by directly inspected tracked local text, verified source-library passage records, or verified calendar appointments in `src/sources/` (32/32 inspected/verified bindings, 0 catalog-only bindings). Unheld ancient, rabbinic, medieval, and patristic Genesis 15 commentaries are explicitly excluded from body analysis and documented in Section 2 below and Appendix B (`sections/90-scope.tex`).
 
 ## 1. Directly Inspected Tracked Primary Texts & Verified Passage Records
 
@@ -25,6 +25,9 @@ Audited: 2026-11-25 (updated 2026-11-26 after independent cold review). Every si
 | Angelomus of Luxeuil | *Commentarius in Genesim*, PL 115 tracked Latin (`angelomus-commentarius-in-genesim.txt`, lines 182–189) | ch. 15 | Follows Augustine/Jerome; stars = firmer elect, sand = wider carnal multitude; zero daylight-stars discussion. | Public domain |
 | St. Thomas Aquinas | *Summa Theologiae* II-II q. 173 a. 3, q. 174 a. 6, III q. 30 a. 3 ad 3 (tracked English Dominican texts); *In Gal.* 3:16 (Dessain 1857 Latin OCR) | II-II q. 173 a. 3, q. 174 a. 6; III q. 30 a. 3 ad 3; *In Gal.* 3:16 | Classifies prophetic vision modes (II-II q. 173 a. 3); places Abraham at the head of pre-Mosaic revelation (II-II q. 174 a. 6); cites Gen 15:12's *horror* as imaginary vision disturbing bodily faculties (III q. 30 a. 3 ad 3); lists Gen 15:5 among promises fulfilled in Christ (*In Gal.* 3:16). | Public domain |
 | Cornelius a Lapide, S.J. | *Commentaria in Pentateuchum* (Antwerp, 1700), tracked Latin `genesis-15-notae.txt` | Gen 15:1, 5, 11, 12, 17 | Deduces *Erat ergo tunc nox... innubis, serena et stellata* at v. 5 (citing the *dioptra*/telescope without naming Galileo); explains sleep at v. 12 from *nimius labor diurno* (excessive daytime labor); calls v. 17 *in ecstasi*. | Public domain |
+| *Ordo Lectionum Missae* (1981) | `src/sources/calendars/postconciliar/propers.yaml` (`lent-2`, OLM no. 27) | Second Sunday of Lent, Year C | Proclaims Gen 15:5–12, 17–18 as First Reading beside Luke 9:28b–36 (Transfiguration). | Citation/appointment metadata only |
+| *Missale Romanum* (Roman Canon) | Vatican 1635 `canon-reading-4c671eae` & 1962 `canon-anamnesis.toml` (n. 1107); Cummiskey 1861 `canon-missae-en.tsv` (p. xxxvii) | *Supra quae* | Preserves *sacrificium patriarchae nostri Abrahae* ("the sacrifice of our Patriarch Abraham," historical non-liturgical English in Cummiskey 1861). | Public domain |
+| Douay-Rheims Bible (Luke) | Challoner Gutenberg 1581 Luke TSV (`verse-text-49-luke-d8269c33`) | Luke 1:72–73; 9:28–36 | Verbatim *Benedictus* oath to Abraham (Luke 1:72–73) and Transfiguration reference. | Public domain |
 
 ## 2. Excluded Catalog-Only and Unheld Commentaries
 

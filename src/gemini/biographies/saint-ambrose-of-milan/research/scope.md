@@ -16,11 +16,7 @@ Provider: Google Gemini
 
 Written for a serious general reader, student, or researcher seeking one coherent, evidence-controlled life of Saint Ambrose of Milan and a clear separation between fourth-century primary witnesses, fifth-century hagiography, medieval legends, and official ecclesial reception.
 
-Governing questions:
-1. How did a Roman aristocratic magistrate, unbaptized at his popular election in 374, become one of the four original Latin Doctors of the Church?
-2. What portrait emerges when Ambrose's own contemporary letters, homilies, and treatises—together with contemporary eyewitnesses Basil of Caesarea, Augustine of Hippo, and Quintus Aurelius Symmachus—are separated from Paulinus of Milan's fifth-century *Vita* and Eastern ecclesiastical historians?
-3. How do the major public confrontations of Ambrose's episcopate—the Altar of Victory (384), the Milanese basilicas (385–386), Callinicum (388), and Thessalonica (390)—stand when evaluated with historical candor and Catholic theological discipline?
-4. How did the pastor of fourth-century Milan become the Patron of the Ambrosian Church, associated by later tradition with the entire Ambrosian Rite, a large hymnal, and the *Te Deum*?
+Governing question: how did a Roman magistrate, trained in rhetoric and law rather than in a monastic school and unbaptized at his popular election in 374, become one of the four original Latin Doctors of the Church? Answering that question requires reading Ambrose's own contemporary letters, homilies, and treatises alongside contemporaries such as Basil of Caesarea, Augustine of Hippo, and Quintus Aurelius Symmachus, while setting Paulinus of Milan's fifth-century *Vita*, Eastern ecclesiastical historians, medieval legends, and official liturgical reception in their proper historical place without losing either his greatness or his human failures.
 
 ## Organizing synthesis and boundary
 
@@ -69,7 +65,7 @@ A (Ambrose's own works), N (contemporary external eyewitnesses: Basil, Symmachus
 
 Project prose is original under CC BY 4.0. All directly inspected texts are tracked public-domain artifacts: unrevised CCEL NPNF printings (1886–1896), Migne PL 14 (1845) and PL 16 (1880), Schenkl's CSEL 32/4 (1902), 1843 Oxford *Catena Aurea*, Magistretti's 1904 *Manuale Ambrosianum*, 1640 *Missale Ambrosianum*, 1902 *Martyrologium Romanum*, and the 1945 Benziger *New Roman Missal* (collated with the 1962 *Missale Romanum* typical edition target witness). No modern copyrighted translations or images are reproduced.
 
-## Review state (as of 2026-11-27)
+## Review state (as of 2026-11-28)
 
-- Completed (internal only): direct primary-source verification across all 21 bound records; exact cryptographic source-library fingerprinting; agreement check across prose and all four research records; schema, metadata, house-voice, meta-label, references-used, and bindings-valid gates; web-edition conversion inspection; native-print compilation and receipt inspection.
+- Completed (internal only): direct primary-source verification across all 21 bound records; exact cryptographic source-library fingerprinting; agreement check across prose and all four research records; independent cold review and full editorial, voice, and pedagogical remediation (2026-11-28, logged in `research/cold-review.md`); schema, metadata, house-voice, meta-label, references-used, and bindings-valid gates; web-edition conversion inspection; print PDF compilation check.
 - Outstanding: independent patristic/Ambrose specialist review; first-hand collation against full critical texts of Paulinus's *Vita*, Theodoret V.18, and Ambrose's funeral orations (*De Obitu Valentiniani*, *De Obitu Theodosii*); archaeological review of the Basilica Ambrosiana excavations; independent canonical, theological, or rights review; ecclesiastical approval (none claimed).

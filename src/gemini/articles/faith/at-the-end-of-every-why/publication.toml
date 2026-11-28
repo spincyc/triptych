@@ -11,11 +11,11 @@ kicker = "The Creature Before God"
 subkicker = "Part III"
 title = "At the End of Every Why"
 subtitle = "Beatitude, Charity as Friendship, and the Creature Desired"
-note = "A Triptych study in Catholic faith and theology. See Scope, Method, and Qualifications for edition boundaries, doctrinal distinctions, and attributions."
+note = "A Triptych study in Catholic faith and theology. See Scope, Method, and Qualifications for scope, sources, and doctrinal notes."
 tocdepth = "1"
 widows = "strict"
 notes = "endnotes"
-notes-parskip = "0.45em"
+notes-parskip = "0.28em"
 
 [document.main]
 body = [
@@ -32,5 +32,6 @@ appendices = [
   'sections/80-theological-distinctions',
   '\clearpage',
   { source = 'sections/90-scope-method-qualifications', roles = ['scope-appendix'] },
+  '\clearpage',
   { source = 'sections/99-references', roles = ['references'] },
 ]

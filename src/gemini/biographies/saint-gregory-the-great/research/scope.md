@@ -26,22 +26,15 @@ Provider: Google Gemini (`gemini-4-neon`, effort `xhigh`).
 ## Reader and governing question
 
 Written for a serious general reader, student, or historian seeking a single,
-evidence-controlled portrait of Gregory I. Governing questions:
-
-1. How did a reluctant Roman contemplative—grieving the loss of monastic quiet
-   throughout his pontificate—become the practical steward who held a
-   depopulated, flood- and plague-stricken, Lombard-besieged Rome together
-   while launching the evangelization of the English?
-2. What survives when Gregory's own firsthand testimony (letters, homilies,
-   *Regula Pastoralis*, *Moralia in Iob*) and contemporary external witness
-   (Gregory of Tours, *Historia Francorum* X.1) are systematically distinguished
-   from eighth- and ninth-century hagiography (Whitby *Vita*, Bede, Paul the
-   Deacon, John the Deacon) and Carolingian liturgical retrojection?
-3. How do Gregory's real pastoral virtues (agrarian justice, captive ransom,
-   refusal of forced Jewish baptism, refusal of the title "Universal Pope",
-   the theology of *Regula Pastoralis*) coexist honestly with his historical
-   limits and misjudgments (sixth-century penal coercion toward Donatists and
-   rural pagans, and the 603 congratulatory letters to the usurper Phocas)?
+evidence-controlled portrait of Gregory I. Governing question: how did a
+reluctant contemplative who believed the world was growing old shape the
+pastoral life, mission, and worship of Christian Europe for a thousand years?
+Answering it distinguishes Gregory's own firsthand testimony (letters,
+homilies, *Regula Pastoralis*, *Moralia in Iob*) and contemporary external
+witness (Gregory of Tours, *Historia Francorum* X.1) from eighth- and
+ninth-century hagiography (Whitby *Vita*, Bede, Paul the Deacon, John the
+Deacon) and Carolingian liturgical retrojection, setting Gregory's pastoral
+virtues honestly beside his historical missteps.
 
 ## Thesis and boundary
 
@@ -97,28 +90,28 @@ archival, manuscript, or archaeological claims.
 - Exegete, preacher, and hagiographer: *Moralia in Iob*, *Homiliae XL in
   Evangelia* (including Hom. 1.1, 1.5, 8.1, 37.7–9, 38.15–16, 40.7, 40.11–12),
   *Homiliae in Hiezechihelem* (including Book II Hom. 6 and 10 during Agilulf's
-  siege), and *Dialogi* (reported; authorship debate noted honestly).
+  siege), and *Dialogi* (reported, including Book II on St. Benedict and Book IV
+  on the afterlife).
 - Liturgy and chant: documented Roman reforms (*Kyrie*/*Christe eleison*,
   *Hanc igitur*, *Pater noster*, stational Masses, *Oratio* and litany) vs.
   the Carolingian *Hadrianum* (Wilson 1915, *Hucusque* preface, Gregory's own
   feast on p. 25) and John the Deacon's late-ninth-century *Antiphonarius* and
   *schola cantorum* narrative (Migne PL 78).
-- Death (12 March 604), burial in Old St. Peter's portico, posthumous Roman
-  famine reaction (reported), epitaph (*Consul Dei*, reported), cult (12 March
-  and 3 September), Boniface VIII's 1298 Doctors decretal (reported), and
-  Byzantine veneration (*Dialogos*).
-- Dedicated six-tradition audit: *Non Angli sed Angeli*, Archangel Michael at
-  Hadrian's Mausoleum, the whispering dove, Gregorian Masses (trental),
-  Emperor Trajan's deliverance, and Gregorian Sacramentary/chant authorship.
+- Death (12 March 604), burial in Old St. Peter's portico, epitaph (*Consul
+  Dei*, reported), cult (12 March and 3 September), Boniface VIII's 1298 Doctors
+  decretal (reported), and Byzantine veneration (*Dialogos*).
+- Dedicated received-tradition examination (Section 10: *Non Angli sed Angeli*,
+  Archangel Michael at Hadrian's Mausoleum, the whispering dove, Gregorian
+  Masses, and Emperor Trajan's deliverance), paired with the full liturgical
+  and chant treatment in Section 8 and summarized across all six traditions in
+  the terminal appendix table.
 
 ## Excluded or bounded
 
 - No exhaustive catalogue of all ~854 epistles or technical diplomatic edition
-  of *Registrum* manuscripts (Maurist vs. MGH numbering divergence is noted
-  where relevant).
-- No independent text-critical edition of the *Dialogi* or resolution of the
-  modern Francis Clark authenticity debate (summarized at critical-consensus
-  level).
+  of *Registrum* manuscripts (Maurist vs. MGH numbering divergence is noted in
+  the terminal appendix).
+- No independent text-critical edition of the *Dialogi*.
 - No musicological transcription or modal analysis of Old Roman vs. Frankish
   Gregorian neumes.
 - No architectural/archaeological authentication of Gregory's tomb or Roman
@@ -129,13 +122,13 @@ archival, manuscript, or archaeological claims.
 
 ## Evidence classes
 
-A (Gregory's own writings), N (contemporary external witnesses: Gregory of
+- **Evidence classes:** A (Gregory's own writings), N (contemporary external witnesses: Gregory of
 Tours *HF* X.1, Licinianus *Ep.* II.54), E (eighth-century English/Lombard
 tradition: Whitby *Vita*, Bede, Paul the Deacon), L (later hagiography,
 Carolingian attributions, medieval legends and iconography), M (official
 ecclesial reception: *Hadrianum* feast, 1902 *Martyrologium Romanum*, reported
 1298 decretal, 1969 General Roman Calendar), K (named modern scholarship:
-Barmby 1895, Wilson 1915, Fortescue 1922, modern consensus on *Dialogi* and
+Barmby 1895, Wilson 1915, Fortescue 1922, modern consensus on Frankish-Roman
 chant), S (project historical synthesis). Used identically in the publication's
 terminal appendix and all research records.
 
@@ -165,15 +158,17 @@ Fortescue 1922 verified passages, 1902 *Martyrologium Romanum*, Latin
 *Regula Benedicti*). No modern copyrighted translations or images are
 reproduced.
 
-## Review state
+## Review state (as of 2026-11-28)
 
 Internal verification completed: full reading of repository guidance
 (`biographies.md`, `editorial.md`, `sources.md`), direct line-level inspection
-of all bound local artifacts, schema-2 fingerprint binding, document schema
-and metadata checks, content preflight checks (`house-voice`,
-`structural-meta-labels`, `references-used`, `bindings-valid`), web-edition
-conversion and Markdown inspection, and native-print PDF compilation and
-receipt verification. Outstanding: independent patristic/early-medieval
-specialist review, direct verification against critical Latin editions (CCSL
-140–143, SC *Dialogues*, MGH *Registrum*, Colgrave–Mynors Bede), and
-independent rights review. No ecclesiastical approval is claimed.
+of all bound local artifacts, schema-2 fingerprint binding, independent cold
+review and full editorial, voice, and pedagogical remediation (2026-11-28,
+logged in `research/cold-review.md`), document schema and metadata checks,
+content preflight checks (`house-voice`, `structural-meta-labels`,
+`references-used`, `bindings-valid`), web-edition conversion and Markdown
+inspection, and print PDF compilation verification. Outstanding: independent
+patristic/early-medieval specialist review, direct verification against
+critical Latin editions (CCSL 140–143, SC *Dialogues*, MGH *Registrum*,
+Colgrave–Mynors Bede), and independent rights review. No ecclesiastical
+approval is claimed.

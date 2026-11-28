@@ -7,7 +7,10 @@ source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gute
 role = "direct-witness"
 states = ["cataloged", "acquired", "inspected", "verified"]
 loci = [
+  "4Kings.23.10",
   "Isa.66.24",
+  "Jer.7.31-32",
+  "Jer.19.6",
   "Ezech.33.11",
   "Wis.5.1-8",
   "Ecclus.7.40",
@@ -70,6 +73,37 @@ loci = ["Canon Missae (Hanc igitur)"]
 context = "Roman Canon reading witness for Hanc igitur petition ('ab aeterna damnatione nos eripi, et in electorum tuorum jubeas grege numerari')."
 verified_on = "2026-11-25"
 source_fingerprint = "sha256:aa9b3ba7f622e8ad9a3a96002ff12d7347a64e0b8ab019f58c273bc959db808b"
+
+[[bindings]]
+source_id = "artifact.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861.canon-missae-en"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["canon-missae"]
+context = "1861 Cummiskey Roman Missal public-domain English witness for the Roman Canon Hanc igitur (pp. xxxiv-xxxv) in Section 10."
+verified_on = "2026-11-28"
+source_fingerprint = "sha256:8bc04b878cd26af996d32afbad2a58c266f1a1c225149cae6d60ffff06eff529"
+
+[[bindings]]
+source_id = "artifact.third-plenary-council-of-baltimore.manual-of-prayers.new-york-catholic-publication-society-1889.ia-djvu-text-eada18d4"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = [
+  "Litany of the Saints (pp. 259-261)",
+  "The Burial of the Dead: Responsory Libera me (p. 562)",
+  "Requiem Mass Offertory Domine Jesu Christe (p. 579)"
+]
+context = "1889 Manual of Prayers (Third Plenary Council of Baltimore) public-domain English witness for the Litany of the Saints, Responsory Libera me, and Requiem Offertory in Section 10."
+verified_on = "2026-11-28"
+source_fingerprint = "sha256:5726eed82c1500fd11d547b542af5f89e3153777b5cd26d1da8c9d6209cf5c48"
+
+[[bindings]]
+source_id = "artifact.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.holyweek-seven-primary-bilingual-20261023"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["Maundy Thursday Collect (p. 448); Good Friday Collect (p. 471)"]
+context = "Page-image-checked public-domain (US nonrenewal) English witness for the Holy Thursday and Good Friday Collect Deus, a quo et Judas in Section 7."
+verified_on = "2026-11-28"
+source_fingerprint = "sha256:7c0ab3e1548a0d16e03dcf80ce9ffb4e628918d6b9b27e126bf7073fa92e1173"
 
 [[bindings]]
 source_id = "artifact.hymns-ancient-and-modern-proprietors.hymns-ancient-and-modern.london-complete-edition-1890.dies-irae-irons-en"
@@ -313,8 +347,8 @@ context = "Cataloged Denzinger citation (DS 1306) for Council of Florence Bull o
 source_id = "work.council-of-florence.cantate-domino"
 role = "bibliographic"
 states = ["cataloged"]
-loci = ["DS 1333", "DS 1351"]
-context = "Cataloged record for Council of Florence Bull of Union with the Copts and Ethiopians (Decree for the Jacobites) Cantate Domino (1442)."
+loci = ["DS 1333"]
+context = "Cataloged record for Council of Florence Bull of Union with the Copts and Ethiopians (Decree for the Jacobites) Cantate Domino (1442) on the goodness of every created nature."
 
 [[bindings]]
 source_id = "edition.council-of-trent.canones-et-decreta.english-waterworth"
@@ -364,13 +398,6 @@ role = "bibliographic"
 states = ["cataloged"]
 loci = ["IV.29", "IV.39", "IV.44"]
 context = "Cataloged work record for St. Gregory the Great's Dialogues Book IV (cited directly via Aquinas ST I-II, q. 87, a. 3 and Supplement, q. 97, a. 5)."
-
-[[bindings]]
-source_id = "work.bernard-of-clairvaux.de-consideratione"
-role = "bibliographic"
-states = ["cataloged"]
-loci = ["V.12"]
-context = "Cataloged work record for St. Bernard of Clairvaux, De consideratione V.12 on memory as the undying worm."
 
 [[bindings]]
 source_id = "edition.santuario-de-fatima.dcf-selecao-1917-1930.fatima-2013-web-pdf"

@@ -251,3 +251,39 @@ states = ["cataloged", "acquired", "inspected", "verified"]
 verified_on = "2026-11-25"
 source_fingerprint = "sha256:fc0fe651fc1f34b1d124831a6538442a81cd47acb7ec6161c19a7bfb4269aadf"
 context = "St. Thomas Aquinas citing Gen 15:5 (Suspice caelum et numera stellas) among the Abrahamic promises fulfilled in Christ."
+
+[[bindings]]
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-49-luke-d8269c33"
+loci = ["Luke.1.72-73", "Luke.9.28-36"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-11-28"
+source_fingerprint = "sha256:b6acab91674d3bbe04726da30c835175a133104d3db53fcf3f8e45b1d5b4ba6e"
+context = "Douay-Rheims (Challoner) verbatim text of the Benedictus oath to Abraham (Luke 1:72-73) and reference to Luke's Transfiguration Gospel (Luke 9:28-36)."
+
+[[bindings]]
+source_id = "artifact.catholic-church.missale-romanum.vatican-urbanian-1635.canon-reading-4c671eae"
+loci = ["Canon Missae, Supra quae"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-11-28"
+source_fingerprint = "sha256:fba6e975c6813695b5b03b7076637df3b6f077a37d8a3c98396259f6cb2f7266"
+context = "Checked public-domain Latin text of Supra quae in the Roman Canon (sacrificium patriarchae nostri Abrahae)."
+
+[[bindings]]
+source_id = "passage.catholic-church.missale-romanum.vatican-typica-1962.canon-anamnesis"
+loci = ["Canon Missae, Unde et memores through Per ipsum, artifact PDF pp. 389-392 (printed pp. 308-311), marginal nn. 1106-1112"]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-11-28"
+source_fingerprint = "sha256:ab83ba60812726df483e6a1e57be6fae34891b2a0a3fd840e7ee3122c35b4ed7"
+context = "1962 Missale Romanum Canon Missae control for Supra quae (marginal n. 1107)."
+
+[[bindings]]
+source_id = "artifact.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861.canon-missae-en"
+loci = ["canon-missae"]
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-11-28"
+source_fingerprint = "sha256:8bc04b878cd26af996d32afbad2a58c266f1a1c225149cae6d60ffff06eff529"
+context = "Public-domain 1861 lay hand missal historical (non-liturgical) English rendering of Supra quae ('the sacrifice of our Patriarch Abraham', p. xxxvii)."

@@ -5,7 +5,7 @@
 - **Provider and leaf**: `gemini/articles/faith/four-last-things-04-heaven`
 - **Document type**: `four-last-things-v1` (kind: `article-faith`; owning profile: `guidance/articles.md` and `guidance/editorial.md`)
 - **Series placement**: Part IV of the Gemini Four Last Things series (Death, Judgment, Hell, Heaven), completing the quartet as the radiant counterpart to Part III (`Depart from Me`), written as a standalone discursive Catholic faith study grounded in the Church's liturgical threshold of heaven (Holy Mass, Roman Canon, Feast of All Saints, *Te Deum*).
-- **Intended reader**: A serious Catholic believer seeking a luminous, source-grounded exposition of the Church's doctrine on Heaven, the Beatific Vision, the resurrection and endowments of the glorified body, the communion of Mary, angels, and saints, the renewal of creation, and the theological virtue of hope, culminating in liturgical contemplation, examination of conscience, and received vocal prayer.
+- **Intended reader**: A Catholic reader seeking a clear, source-grounded exposition of the Church's doctrine on Heaven, the Beatific Vision, the resurrection and endowments of the glorified body, the communion of Mary, angels, and saints, the renewal of creation, and the theological virtue of hope, culminating in liturgical contemplation, examination of conscience, and received vocal prayer.
 
 ## Governing Question and Boundaries
 
@@ -29,6 +29,6 @@
 ## Source Hierarchy and Editorial Standard
 
 - **As-of date**: 2026-11-27.
-- **Scripture witnesses**: Challoner Douay-Rheims Bible (`edition.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581`) and Clementine Vulgate (`edition.catholic-church.vulgata-clementina.ebible-latvuc`); Vulgate verse numbering throughout (including Psalms 16, 33, 35, 41, 72, 83, 102).
+- **Scripture witnesses**: Challoner Douay-Rheims Bible (`edition.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581`) and Clementine Vulgate (`edition.catholic-church.vulgata-clementina.ebible-latvuc`); Vulgate verse numbering throughout (including Psalms 16, 33, 35, 41, 72, 102).
 - **Received vocal prayer witnesses**: *Manual of Prayers for the Use of the Catholic Laity* (New York: Catholic Publication Society, 1889) for the Latin and English *Te Deum laudamus* (pp. 160–162) and the English Collect of All Saints (p. 773); 1962 *Missale Romanum* (collated with the 1922 Tours Mame typical edition) for the Latin Collect of All Saints; and St. Alphonsus Liguori's *Preparation for Death* (Dublin: James Duffy, 1843, Consideration XXIX, Third Point, "Affections and Prayers", pp. 361–362).
 - **Authority grading**: State each teaching affirmatively at its degree of determination in the body prose; consolidate the explicit authority table in Appendix A (`sections/85-graded-teaching.tex`).

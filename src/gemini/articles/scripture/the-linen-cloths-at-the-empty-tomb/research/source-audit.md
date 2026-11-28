@@ -36,5 +36,5 @@ All evidence underlying this publication was inspected directly in the provider-
 ## Recorded Source Ceilings and Disagreements
 - Non-critical electronic Latin transcriptions (Augustine `augustinus.it`, Ambrose/Gregory/Bede Migne via *Corpus Corporum*, Aquinas *Corpus Thomisticum*) are noted explicitly in `sections/90-scope.tex`.
 - Theophylact's PG 124 Latin column (uncollated Greek; 4 OCR repairs) and Lightfoot's OCR text (potential recognition miss caveat) are capped at `inspected` in `source-bindings.toml` and explicitly disclosed in Appendix B.
-- The 6-year lag between *Jerusalem Perspective*'s printed publication date (2006-10-07) and earliest Wayback capture (2013-03-07), plus *TruthOrFiction*'s dual date (2008-01-28 / 2015-03-17), are disclosed directly in Section 4 and Appendix B.
+- The 6-year lag between *Jerusalem Perspective*'s printed publication date (2006-10-07) and earliest Wayback capture (2013-03-07), plus *TruthOrFiction*'s dual date (2008-01-28 / 2015-03-17), are disclosed in the relevant endnote and Appendix B (`sections/90-scope.tex`).
 - Patristic disagreement on John 20:8 (Chrysostom/Cyril/Ambrose/Lapide vs. Augustine/Gregory/Theophylact, with Aquinas retaining both) is preserved intact without false harmonization.

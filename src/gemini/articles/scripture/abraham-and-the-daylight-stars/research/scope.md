@@ -13,7 +13,8 @@ Does Genesis 15's narrated sequence require—or textually establish—that God 
 
 - **Primary passage**: Genesis 15:1–21, focusing on the chronological joints at 15:1 (*ba-maḥazeh* / *per visionem*), 15:5 (*wayyōṣēʾ ʾōtō ha-ḥūṣāh... habbēṭ-nāʾ ha-shāmaymāh ūsfōr ha-kōkāvīm*), 15:7 (covenant transition), 15:9–11 (sacrificial preparation and birds), 15:12 (*wayehī ha-shemesh lāvōʾ*), 15:17 (*wayehī ha-shemesh bāʾāh wa-ʿalāṭāh hāyāh*), and 15:18 (*ba-yyōm ha-hūʾ*).
 - **Old Testament star-promise recurrences**: Gen 13:16 (contrast: dust of the earth), 22:17, 26:4; Exod 32:13; Deut 1:10, 10:22, 28:62; 1 Par 27:23; 2 Esdr (Neh) 9:23.
-- **New Testament echoes**: Rom 4:3, 18–22; Gal 3:6–9; Heb 11:1, 11–12; plus Phil 2:15 and 1 Cor 15:41 where cited by St. Bede.
+- **New Testament echoes**: Rom 4:3, 18–22; Gal 3:6–9, 16–17, 29; Heb 11:1, 11–12; Luke 1:72–73 (*Benedictus*), Luke 9:28–36 (Transfiguration liturgical pairing); plus Matt 8:11, Phil 2:15, and 1 Cor 15:41 where cited by St. Bede.
+- **Liturgical witnesses**: *Ordo Lectionum Missae* (1981, no. 27, Second Sunday of Lent Year C: Gen 15:5–12, 17–18 beside Luke 9:28b–36); *Missale Romanum*, Canon Missae (*Supra quae*, 1635 Vatican edition & 1962 typical edition n. 1107, with Eugene Cummiskey's 1861 lay missal historical non-liturgical English rendering).
 
 ## Witness Families Examined
 

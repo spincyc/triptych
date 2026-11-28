@@ -22,11 +22,11 @@ smoothed over:
    Benedict I (575–579) with the diaconate and Pelagius II (579–590) with the
    embassy to Constantinople. The publication records both views cleanly.
 2. **Benedictine/Maurist vs. MGH epistle numbering:** Barmby's NPNF2-12 follows
-   the Benedictine/Maurist (PL 77) order; Ewald–Hartmann (MGH) reorders several
+   the Benedictine/Maurist (PL 77) order; modern MGH editions reorder several
    letters by indiction-month, shifting numbers by 1–2 digits (e.g., Maurist
    *Ep.* I.35 = MGH I.34; I.43 = I.41; I.47 = I.45). All citations in the
-   biography follow the tracked Maurist numbering with explicit footnote
-   disclosure.
+   biography follow the Maurist numbering, with the convention documented in
+   the terminal `Scope, Chronology, and Evidence` appendix.
 
 ## Dated and anchored sequence
 

@@ -1,20 +1,20 @@
 # Scope Record: Reading Metaphysics
 
 - **Publication ID:** `gemini/articles/faith/reading-metaphysics`
-- **Title:** *Reading Metaphysics: What Is Being Claimed, and Why Should I Believe It?*
+- **Title:** *Reading Metaphysics: How to Follow an Argument in Aristotle and St. Thomas Aquinas*
 - **Kind / Profile:** `article-faith` (`guidance/articles.md`), document type `article-v1`
 - **Seed Commit:** `41bce01ecc6b374e8752fb681dc42db3cd3e5b2c`
-- **Governing Specification:** `DOCUMENT-SPEC.md` Version 2 (Lane 6 greenfield pedagogical textbook, 50–80 rendered pages)
+- **Editorial Standard:** `guidance/editorial.md` and `guidance/articles.md` (remediated 2026-11-28; see `research/cold-review.md`)
 
 ## 1. Governing Question and Target Competence
 
-Given a difficult passage of classical metaphysics, how can an intelligent adult reader without formal scholastic or symbolic-logic training identify:
-1. what is being claimed (in the author's wording and in plain language without flattening distinctions),
-2. what the load-bearing words mean in context,
-3. what kind of warrant supports each premise (separating source/provenance from warrant and keeping revealed premises labelled),
-4. which sentence carries the substantive philosophical burden (separating definition from discovery),
-5. what actually follows at licensed strength and what is *not yet established*, and
-6. what rejecting the burden costs (distinguishing contradiction, conflict with experience, explanatory cost, rival framework at full strength, and non-assent)?
+Given a difficult passage of classical metaphysics, how can an adult reader without formal scholastic or symbolic-logic training identify:
+1. what is being claimed (in the author's wording and in plain language without blunting distinctions),
+2. what the key words mean in context,
+3. what supports each premise (separating bare citation from argument and keeping truths of divine revelation clear alongside natural reason),
+4. where the heart of the argument lies (separating definition from a substantive claim about reality),
+5. how far the conclusion reaches and what awaits later questions, and
+6. what follows when someone seriously objects (distinguishing contradiction, conflict with experience, unanswered questions, a competing philosophical account, and setting aside a way of speaking)?
 
 ## 2. Included Scope
 

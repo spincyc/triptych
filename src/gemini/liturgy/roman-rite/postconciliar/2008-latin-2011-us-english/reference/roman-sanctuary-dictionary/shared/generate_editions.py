@@ -52,6 +52,35 @@ FORBIDDEN_READER_PATTERNS = (
     (r"\bwe have chosen to emphasize\b", "editorial self-narration"),
     (r"\bformulary\b", "production jargon 'formulary'"),
     (r"\bpublic-alpha\b|\balpha release\b|\bbounded alpha\b", "internal release state in reader-facing prose"),
+    # QA, OSHA, audit, and defensive-hedging patterns banned after 2026-11-28 cold review
+    (r"\bwithout baked inscriptions\b", "image-generation QA leak 'without baked inscriptions'"),
+    (r"\bhigh-contrast shading\b", "image-generation QA leak 'high-contrast shading'"),
+    (r"\bspatial coordination\b", "AI architectural jargon 'spatial coordination'"),
+    (r"\bcrease geometry\b|\bfold geometry\b", "production jargon 'crease/fold geometry'"),
+    (r"\bpure white stock\b", "art-prompt jargon 'pure white stock'"),
+    (r"\bhandling boundar(?:y|ies)\b|\bliturgical boundary\b|\bpurification boundary\b|\breliance boundary\b", "OSHA/audit boundary jargon"),
+    (r"\bhandoff cues\b", "corporate SOP jargon 'handoff cues'"),
+    (r"\bfunctional plate\b", "SOP jargon 'functional plate'"),
+    (r"\bstaging station\b", "warehouse jargon 'staging station'"),
+    (r"\bfunctional sign value\b", "academic jargon 'functional sign value'"),
+    (r"\bgrounded symbolism\b", "internal audit jargon 'grounded symbolism'"),
+    (r"\bterritorial insertion\b", "bureaucratic jargon 'territorial insertion'"),
+    (r"\bnegative witness\b", "production audit jargon 'negative witness'"),
+    (r"\breference corpus\b", "production jargon 'reference corpus'"),
+    (r"\bfocal center\b|\bfocal area\b", "AI cliché 'focal center/area'"),
+    (r"\bvisual profile\b", "design-deck jargon 'visual profile'"),
+    (r"\bdistinct from that (?:rubrical|practical) rule\b", "defensive anti-allegory hedging"),
+    (r"\boutside the norms of the general instruction\b", "defensive anti-allegory hedging"),
+    (r"\bin devotional tradition distinct from\b", "defensive anti-allegory hedging"),
+    (r"\bpractical norm:|devotional tradition:", "raw evidence-class label in reader prose"),
+    (r"\bcore (?:altar-server equipment|server ministries)\b", "corporate jargon"),
+    (r"\btwo sharp rules govern\b", "AI meta-scaffold 'two sharp rules govern'"),
+    (r"\breading order and object placement\b", "forbidden rhetorical meta-label 'reading order'"),
+    # BV-07 copyright, abbreviation, and pipeline-jargon guards
+    (r"through the words of the gospel may our sins be wiped away", "verbatim copyrighted 2011 ICEL Missal English"),
+    (r"\bRS\s+[0-9IVX]|\bRG\s+[0-9]|\bEMHC\b|\bCDWDS\b|\bOLM\b|\bCE\s+(?:1984|65)", "ambiguous or unexpanded liturgical abbreviation"),
+    (r"\bCIC\b|\bIGMR\b|\bCCC\s+[0-9]", "unexpanded abbreviation in reader prose"),
+    (r"\b8-bit grayscale\b|\bnormalized to\b", "image-pipeline jargon"),
 )
 
 MINISTER_LABELS = {
@@ -68,15 +97,30 @@ MINISTER_LABELS = {
 }
 
 SERVER_BOUNDARY_LABELS = {
-    "handles": "Server handles directly",
-    "carries": "Server carries in procession or movement",
-    "presents": "Server carries and presents to priest or deacon",
-    "prepares": "Server prepares or sets in place before or during Mass",
-    "moves-only-by-direction": "Server moves only at celebrant's or sacristan's direction",
-    "recognizes-only": "Server recognizes only; does not handle",
-    "clergy-reserved": "Clergy-reserved; server does not touch",
-    "superseded-historical": "Historically superseded; not used in current practice",
+    "handles": "Handled directly by the server",
+    "carries": "Carried by the server in procession",
+    "presents": "Carried and presented to the priest or deacon",
+    "prepares": "Prepared before Mass or brought at the offertory",
+    "moves-only-by-direction": "Moved only when directed by clergy or sacristan",
+    "recognizes-only": "Recognized with reverence; not handled by servers",
+    "clergy-reserved": "Reserved to clergy",
+    "superseded-historical": "Historically superseded; no longer used",
 }
+
+
+def server_role_label(obj: dict) -> str:
+    """Return an accurate, non-contradictory altar-server role label for each object."""
+    oid = obj["id"]
+    if oid == "pc-obj-cope":
+        return "Worn by clergy; servers assist with fastening or holding back its edges when directed"
+    if oid == "pc-obj-humeral-veil":
+        return "Worn by clergy; servers drape and clasp it across the celebrant's shoulders when directed"
+    boundary = obj["ministers_and_handling"]["server_boundary"]
+    if boundary == "clergy-reserved":
+        if obj["category"] == "vesture-and-ministry":
+            return "Worn solely by clergy; never worn by servers"
+        return "Reserved to clergy"
+    return SERVER_BOUNDARY_LABELS[boundary]
 
 SCOPE_LABELS = {
     "universal-roman": "Universal Roman law",
@@ -85,6 +129,32 @@ SCOPE_LABELS = {
     "customary": "Documented custom",
     "historically-superseded": "Historically superseded postconciliar form",
 }
+
+# Objects whose caution notice is a physical safety hazard (\PCDSafety -> "Care and safety:")
+# rather than liturgical reverence (\PCDReverence -> "Reverence and care:").
+PHYSICAL_SAFETY_IDS = frozenset({
+    "pc-obj-ambo",
+    "pc-obj-roman-missal",
+    "pc-obj-missal-stand",
+    "pc-obj-processional-cross",
+    "pc-obj-altar-candles",
+    "pc-obj-aspergillum-aspersorium",
+    "pc-obj-thurible",
+    "pc-obj-alb",
+    "pc-obj-cincture",
+    "pc-obj-cassock-surplice",
+    "pc-obj-cope",
+    "pc-obj-humeral-veil",
+})
+
+# Historical pre-1975 legislative milestones omitted from altar-server and sacristan
+# keyed source notes so those editions cite strictly current governing books listed in their References.
+HISTORICAL_LOCUS_PREFIXES = (
+    "Inter Oecumenici",
+    "Eucharisticum Mysterium",
+    "Tres abhinc annos",
+    "Ministeria quaedam",
+)
 
 
 def tex_escape(text: str) -> str:
@@ -100,6 +170,7 @@ def tex_escape(text: str) -> str:
         ("}", r"\}"),
         ("~", r"\textasciitilde{}"),
         ("^", r"\textasciicircum{}"),
+        ("§", r"\S\,"),
         ("—", "---"),
         ("–", "--"),
         ("“", "``"),
@@ -156,7 +227,7 @@ def load_and_validate() -> tuple[dict, dict, dict, dict[str, dict], list[str]]:
             if actual_bytes != art["normalized"]["bytes"]:
                 errors.append(f"artwork-manifest: byte size mismatch for {rel_path}")
 
-    # Validate plates config
+    # Validate plates config and reader prose inside plates-and-editions.toml
     plates_by_id: dict[str, dict] = {}
     for plate in plates_cfg.get("plates", []):
         pid = plate["id"]
@@ -166,7 +237,28 @@ def load_and_validate() -> tuple[dict, dict, dict, dict[str, dict], list[str]]:
             errors.append(f"plates-and-editions: duplicate plate id {pid!r}")
         if plate["artwork_id"] not in art_by_id:
             errors.append(f"plates-and-editions: plate {pid} references unknown artwork {plate['artwork_id']!r}")
+        check_reader_prose("position_key", plate.get("position_key", ""), pid, errors)
+        check_reader_prose("web_alt_description", plate.get("web_alt_description", ""), pid, errors)
         plates_by_id[pid] = plate
+
+    for ed_key, ed_val in plates_cfg.get("editions", {}).items():
+        for fname in ("opening_prose", "sanctuary_reading_prose"):
+            if ed_val.get(fname):
+                check_reader_prose(fname, ed_val[fname], f"editions.{ed_key}", errors)
+    for cat_key, intro_text in plates_cfg.get("category_intros", {}).items():
+        check_reader_prose(cat_key, intro_text, "category_intros", errors)
+    for row in plates_cfg.get("ministry_distinctions", []):
+        check_reader_prose("vesture", row.get("vesture", ""), f"ministry.{row.get('minister', '')}", errors)
+        check_reader_prose("sanctuary_role", row.get("sanctuary_role", ""), f"ministry.{row.get('minister', '')}", errors)
+    for grp in plates_cfg.get("sacristan_checklist", []):
+        check_reader_prose("stage", grp.get("stage", ""), "sacristan_checklist", errors)
+        for item in grp.get("items", []):
+            check_reader_prose("item", item, "sacristan_checklist", errors)
+    grc = plates_cfg.get("general_reader_continuity", {})
+    if grc.get("opening"):
+        check_reader_prose("opening", grc["opening"], "general_reader_continuity", errors)
+    for grp in grc.get("groups", []):
+        check_reader_prose("summary", grp.get("summary", ""), "general_reader_continuity", errors)
 
     # Load and validate all canonical object TOML files
     obj_files = sorted(OBJECTS_DIR.rglob("*.toml"))
@@ -262,9 +354,11 @@ def load_and_validate() -> tuple[dict, dict, dict, dict[str, dict], list[str]]:
         ident = data.get("identification", {})
         aud = data.get("audience_text", {})
         for fname, val in (
+            ("preferred_english_name", data.get("preferred_english_name", "")),
             ("identification.summary", ident.get("summary", "")),
             ("identification.appearance", ident.get("appearance", "")),
             ("identification.placement_and_use", ident.get("placement_and_use", "")),
+            ("identification.liturgical_colors", ident.get("liturgical_colors", "")),
             ("edition_disposition.territorial_note", ed.get("territorial_note", "")),
             ("ministers_and_handling.server_boundary_summary", mh.get("server_boundary_summary", "")),
             ("ministers_and_handling.safety_warning", mh.get("safety_warning", "")),
@@ -272,10 +366,18 @@ def load_and_validate() -> tuple[dict, dict, dict, dict[str, dict], list[str]]:
             ("audience_text.sacristan", aud.get("sacristan", "")),
             ("audience_text.general_reader", aud.get("general_reader", "")),
             ("symbolism.text", sym.get("text", "")),
+            ("symbolism.attribution", sym.get("attribution", "")),
+            ("counterpart_1962.locus_1962", c62.get("locus_1962", "")),
             ("counterpart_1962.comparison", c62.get("comparison", "")),
+            ("historical_transition.controlling_act", ht.get("controlling_act", "")),
+            ("historical_transition.current_status", ht.get("current_status", "")),
         ):
             if val:
                 check_reader_prose(fname, str(val), oid, errors)
+        for alt in data.get("alternate_english_names", []):
+            check_reader_prose("alternate_english_names", str(alt), oid, errors)
+        for loc in src.get("primary_loci", []):
+            check_reader_prose("sources.primary_loci", str(loc), oid, errors)
 
         objects[oid] = data
 
@@ -303,9 +405,9 @@ def render_plate_block(plate: dict, art: dict, hero: bool = False) -> str:
         "\\end{center}",
         f"\\PCDPositionKey{{{tex_escape(plate['position_key'])}}}",
         "\\else",
-        f"\\textbf{{Visual Plate Summary ({tex_escape(plate['header_label'])}, {tex_escape(plate['scale_notice'])}):}} {tex_escape(plate['web_alt_description'])}",
+        f"{tex_escape(plate['web_alt_description'])}",
         "",
-        f"\\textbf{{Reading order and object placement:}} {tex_escape(plate['position_key'])}",
+        f"\\textbf{{On this plate:}} {tex_escape(plate['position_key'])}",
         "\\fi",
         "",
     ]
@@ -313,61 +415,72 @@ def render_plate_block(plate: dict, art: dict, hero: bool = False) -> str:
 
 
 def render_color_key(plates_cfg: dict) -> str:
-    """Render the monochrome liturgical-color pattern key (GIRM 346 USCCB)."""
-    rows_print = []
-    rows_web = []
+    """Render the Liturgical Colors reference table (United States 2011 GIRM 346)."""
+    rows = []
     for item in plates_cfg["liturgical_colors"]:
         name = tex_escape(item["name"])
-        pattern_label = tex_escape(item["monochrome_pattern"])
         seasons = tex_escape(item["usage"])
-        swatch = item["tikz_swatch"]
-        rows_print.append(f"\\textbf{{{name}}} & {swatch}\\ {pattern_label} & {seasons} \\\\")
-        rows_web.append(f"\\textbf{{{name}}} & {pattern_label} & {seasons} \\\\")
+        rows.append(f"\\textbf{{{name}}} & {seasons} \\\\")
 
     return "\n".join([
-        "\\subsection*{Monochrome Key for Liturgical Vestment Colors}",
-        "In monochrome graphite plates, vestment and textile colors appointed in the General Instruction of the Roman Missal (no.~346, with United States adaptations) are named in words and keyed below rather than encoded by tint alone.",
+        "\\subsection*{Liturgical Colors of the Roman Rite (GIRM 346)}",
+        "Because these plates are drawn in monochrome graphite, the seasonal colors appointed by the General Instruction of the Roman Missal (no.~346, with United States adaptations) are named beside the vestments and textiles below and summarized here.",
         "",
-        "\\ifdefined\\TriptychPrintEdition",
-        "{\\footnotesize\\begin{longtable}{>{\\raggedright\\arraybackslash}p{0.14\\linewidth}>{\\raggedright\\arraybackslash}p{0.27\\linewidth}>{\\raggedright\\arraybackslash}p{0.52\\linewidth}}",
+        "{\\footnotesize\\begin{longtable}{>{\\raggedright\\arraybackslash}p{0.18\\linewidth}>{\\raggedright\\arraybackslash}p{0.76\\linewidth}}",
         "\\toprule",
-        "\\textbf{Color} & \\textbf{Monochrome key} & \\textbf{Appointed occasions (US 2011 GIRM 346)} \\\\",
+        "\\textbf{Color} & \\textbf{Appointed occasions (United States 2011 GIRM 346)} \\\\",
         "\\midrule",
         "\\endhead",
-        *rows_print,
+        *rows,
         "\\bottomrule",
         "\\end{longtable}}",
-        "\\else",
-        "{\\footnotesize\\begin{longtable}{>{\\raggedright\\arraybackslash}p{0.14\\linewidth}>{\\raggedright\\arraybackslash}p{0.25\\linewidth}>{\\raggedright\\arraybackslash}p{0.54\\linewidth}}",
-        "\\toprule",
-        "\\textbf{Color} & \\textbf{Print pattern key} & \\textbf{Appointed occasions (US 2011 GIRM 346)} \\\\",
-        "\\midrule",
-        "\\endhead",
-        *rows_web,
-        "\\bottomrule",
-        "\\end{longtable}}",
-        "\\fi",
         "",
     ])
 
 
-def render_disposition_key() -> str:
+def render_disposition_key(include_superseded: bool = True, define_acronyms: bool = False) -> str:
+    sup_clause = (
+        "; and \\PCDTag{superseded} appears exclusively in the chronological historical section."
+        if include_superseded
+        else "."
+    )
+    if define_acronyms:
+        lead = (
+            "Each entry carries a bracketed tag showing its standing under the General Instruction of the Roman Missal (GIRM) "
+            "for the 2008 Latin edition and its 2011 United States edition. "
+        )
+        usccb_phrase = "the United States Conference of Catholic Bishops (USCCB)"
+    else:
+        lead = (
+            "Each entry carries a bracketed tag showing its standing under the 2008 Latin Roman Missal "
+            "and its 2011 United States edition. "
+        )
+        usccb_phrase = "the United States Conference of Catholic Bishops"
     return "\n".join([
         "\\subsection*{Reading the Status Tags}",
-        "Each entry names its status for the 2008 Latin third typical edition of the Roman Missal as implemented in the 2011 United States edition (as of 2026-11-25). "
+        f"{lead}"
         "\\PCDTag{required} marks an item prescribed by universal Roman law; "
-        "\\PCDTag{provided} marks an item expressly appointed for a rite, ministry, or occasion; "
-        "\\PCDTag{permitted} and \\PCDTag{optional} mark lawful choices governed by rubric or celebrant judgment; "
-        "\\PCDTag{territorial adaptation} marks a norm established by the United States Conference of Catholic Bishops; "
-        "\\PCDTag{customary} marks widespread parish practice distinct from universal prescription; and "
-        "\\PCDTag{superseded} appears exclusively in the chronological historical section.",
+        "\\PCDTag{provided} marks an item appointed for a particular rite, ministry, or condition; "
+        "\\PCDTag{permitted} and \\PCDTag{optional} mark lawful choices governed by rubric or the celebrant's judgment; "
+        f"\\PCDTag{{territorial adaptation}} marks a norm approved by {usccb_phrase}; "
+        "\\PCDTag{customary} marks widespread parish practice distinct from universal prescription"
+        f"{sup_clause}",
         "",
     ])
 
 
-def render_object_entry(obj: dict, objects: dict[str, dict], edition: str) -> str:
+def render_caution_macro(obj: dict) -> str:
+    warning = obj["ministers_and_handling"].get("safety_warning", "").strip()
+    if not warning:
+        return ""
+    macro = "\\PCDSafety" if obj["id"] in PHYSICAL_SAFETY_IDS else "\\PCDReverence"
+    return f"{macro}{{{tex_escape(warning)}}}"
+
+
+def render_object_entry(obj: dict, objects: dict[str, dict], edition: str, edition_obj_ids: set[str]) -> str:
     eng = tex_escape(obj["preferred_english_name"])
-    lat = tex_escape(obj["latin_headword"])
+    lat_raw = obj["latin_headword"]
+    has_latin = bool(lat_raw.strip()) and ("no Latin typical edition" not in lat_raw)
     ed = obj["edition_disposition"]
     disp = tex_escape(ed["disposition"])
     nkey = tex_escape(obj["sources"]["note_key"])
@@ -384,11 +497,20 @@ def render_object_entry(obj: dict, objects: dict[str, dict], edition: str) -> st
     if obj.get("alternate_latin_names"):
         alt_parts.append("; ".join(f"\\textit{{{tex_escape(x)}}}" for x in obj["alternate_latin_names"]))
 
-    conf_names = [tex_escape(objects[cid]["preferred_english_name"]) for cid in rels.get("confusable_with", [])]
+    conf_names = [
+        tex_escape(objects[cid]["preferred_english_name"])
+        for cid in rels.get("confusable_with", [])
+        if cid in edition_obj_ids
+    ]
+
+    if has_latin:
+        head_line = f"\\PCDEntryHead{{{eng}}}{{{tex_escape(lat_raw)}}}{{{disp}}}{{{nkey}}}"
+    else:
+        head_line = f"\\PCDEntryHeadPlain{{{eng}}}{{{disp}}}{{{nkey}}}"
 
     lines = [
         f"\\label{{{obj['id']}}}",
-        f"\\PCDEntryHead{{{eng}}}{{{lat}}}{{{disp}}}{{{nkey}}}",
+        head_line,
     ]
     if alt_parts:
         alt_joined = "; ".join(alt_parts)
@@ -396,24 +518,29 @@ def render_object_entry(obj: dict, objects: dict[str, dict], edition: str) -> st
 
     pos_line = tex_escape(obj.get("plate_position", ""))
     scope_lbl = SCOPE_LABELS[ed["scope_level"]]
+    color_text = ident.get("liturgical_colors", "").strip()
+    has_color = bool(color_text) and color_text.lower() not in ("not applicable.", "not applicable")
+    caution_line = render_caution_macro(obj)
 
     if edition == "comprehensive":
         lines.append(f"{tex_escape(ident['summary'])} {tex_escape(ident['appearance'])}")
         lines.append("")
-        lines.append(f"\\PCDField{{Plate position and status}}{{{pos_line} ({tex_escape(scope_lbl)})}}")
-        lines.append(f"\\PCDField{{Placement and liturgical use}}{{{tex_escape(ident['placement_and_use'])}}}")
+        lines.append(f"\\PCDField{{On the plate}}{{{pos_line} ({tex_escape(scope_lbl)})}}")
+        lines.append(f"\\PCDField{{Placement and use}}{{{tex_escape(ident['placement_and_use'])}}}")
         if ed.get("territorial_note"):
             lines.append(f"\\PCDField{{United States norm}}{{{tex_escape(ed['territorial_note'])}}}")
+        if has_color:
+            lines.append(f"\\PCDField{{Color and material}}{{{tex_escape(color_text)}}}")
         lines.append(
-            f"\\PCDField{{Ministers and server boundary}}{{Ordinary ministers: {tex_escape(format_ministers(mh['ordinary_ministers']))}. "
-            f"{tex_escape(SERVER_BOUNDARY_LABELS[mh['server_boundary']])}: {tex_escape(mh['server_boundary_summary'])}}}"
+            f"\\PCDField{{Ministers and server's role}}{{Ordinary ministers: {tex_escape(format_ministers(mh['ordinary_ministers']))}. "
+            f"{tex_escape(server_role_label(obj))}: {tex_escape(mh['server_boundary_summary'])}}}"
         )
-        if mh.get("safety_warning"):
-            lines.append(f"\\PCDSafety{{{tex_escape(mh['safety_warning'])}}}")
+        if caution_line:
+            lines.append(caution_line)
         if conf_names:
             lines.append(f"\\PCDField{{Distinguish from}}{{{', '.join(conf_names)}}}")
         if sym.get("has_sourced_symbolism"):
-            lines.append(f"\\PCDField{{Symbolism}}{{{tex_escape(sym['text'])} ({tex_escape(sym['attribution'])})}}")
+            lines.append(f"\\PCDField{{Symbolism}}{{{tex_escape(sym['text'])}}}")
         lines.append(
             f"\\PCDField{{1962 Roman Missal counterpart}}{{\\PCDTag{{{tex_escape(c62['relationship'])}}} {tex_escape(c62['comparison'])}}}"
         )
@@ -421,29 +548,30 @@ def render_object_entry(obj: dict, objects: dict[str, dict], edition: str) -> st
     elif edition == "altar-server":
         lines.append(f"{tex_escape(aud['altar_server'])}")
         lines.append("")
-        lines.append(f"\\PCDField{{Where to look on the plate}}{{{pos_line}}}")
+        lines.append(f"\\PCDField{{On the plate}}{{{pos_line}}}")
         lines.append(
-            f"\\PCDField{{Handling boundary}}{{\\textbf{{{tex_escape(SERVER_BOUNDARY_LABELS[mh['server_boundary']])}.}} "
-            f"{tex_escape(mh['server_boundary_summary'])} (Ordinary ministers: {tex_escape(format_ministers(mh['ordinary_ministers']))}.)}}"
+            f"\\PCDField{{Your role}}{{\\textbf{{{tex_escape(server_role_label(obj))}.}} "
+            f"(Ordinary ministers: {tex_escape(format_ministers(mh['ordinary_ministers']))}.)}}"
         )
-        if mh.get("safety_warning"):
-            lines.append(f"\\PCDSafety{{{tex_escape(mh['safety_warning'])}}}")
+        if caution_line:
+            lines.append(caution_line)
         if conf_names:
             lines.append(f"\\PCDField{{Do not confuse with}}{{{', '.join(conf_names)}}}")
 
     elif edition == "sacristan":
         lines.append(f"{tex_escape(aud['sacristan'])}")
         lines.append("")
-        lines.append(f"\\PCDField{{Plate position and norm}}{{{pos_line} ({tex_escape(scope_lbl)})}}")
-        lines.append(f"\\PCDField{{Placement and use}}{{{tex_escape(ident['placement_and_use'])}}}")
+        lines.append(f"\\PCDField{{On the plate}}{{{pos_line} ({tex_escape(scope_lbl)})}}")
+        if has_color:
+            lines.append(f"\\PCDField{{Color and material}}{{{tex_escape(color_text)}}}")
         if ed.get("territorial_note"):
             lines.append(f"\\PCDField{{United States norm}}{{{tex_escape(ed['territorial_note'])}}}")
         lines.append(
-            f"\\PCDField{{Prepared and handled by}}{{Prepares: {tex_escape(format_ministers(mh['prepares']))}. "
-            f"Ministers in use: {tex_escape(format_ministers(mh['ordinary_ministers']))}.}}"
+            f"\\PCDField{{Prepared and used by}}{{Prepared by: {tex_escape(format_ministers(mh['prepares']))}. "
+            f"Used by: {tex_escape(format_ministers(mh['ordinary_ministers']))}.}}"
         )
-        if mh.get("safety_warning"):
-            lines.append(f"\\PCDSafety{{{tex_escape(mh['safety_warning'])}}}")
+        if caution_line:
+            lines.append(caution_line)
         if conf_names:
             lines.append(f"\\PCDField{{Distinguish from}}{{{', '.join(conf_names)}}}")
 
@@ -452,7 +580,7 @@ def render_object_entry(obj: dict, objects: dict[str, dict], edition: str) -> st
         lines.append("")
         lines.append(f"\\PCDField{{On the plate}}{{{pos_line}}}")
         if sym.get("has_sourced_symbolism"):
-            lines.append(f"\\PCDField{{Symbolism}}{{{tex_escape(sym['text'])} ({tex_escape(sym['attribution'])})}}")
+            lines.append(f"\\PCDField{{Symbolism}}{{{tex_escape(sym['text'])}}}")
         lines.append(
             f"\\PCDField{{Relation to the 1962 Missal}}{{\\PCDTag{{{tex_escape(c62['relationship'])}}} {tex_escape(c62['comparison'])}}}"
         )
@@ -462,13 +590,26 @@ def render_object_entry(obj: dict, objects: dict[str, dict], edition: str) -> st
     return "\n".join(lines)
 
 
-def render_superseded_entry(obj: dict) -> str:
+def render_superseded_entry(obj: dict, edition: str = "comprehensive") -> str:
     eng = tex_escape(obj["preferred_english_name"])
     lat = tex_escape(obj["latin_headword"])
     ht = obj["historical_transition"]
     nkey = tex_escape(obj["sources"]["note_key"])
     ident = obj["identification"]
+    aud = obj["audience_text"]
     c62 = obj["counterpart_1962"]
+
+    if edition == "general-reader":
+        return "\n".join([
+            f"\\label{{{obj['id']}}}",
+            f"\\PCDHistHead{{{eng}}}{{{lat}}}{{{tex_escape(ht['period_range'])} --- {tex_escape(ht['controlling_act'])}}}{{{nkey}}}",
+            f"{tex_escape(aud['general_reader'])}",
+            "",
+            f"\\PCDField{{1962 background}}{{\\PCDTag{{{tex_escape(c62['relationship'])}}} {tex_escape(c62['comparison'])}}}",
+            "\\PCDEntryRule",
+            "",
+        ])
+
     return "\n".join([
         f"\\label{{{obj['id']}}}",
         f"\\PCDHistHead{{{eng}}}{{{lat}}}{{{tex_escape(ht['period_range'])} --- {tex_escape(ht['controlling_act'])}}}{{{nkey}}}",
@@ -489,11 +630,11 @@ def render_ministry_table(plates_cfg: dict) -> str:
         )
     return "\n".join([
         "\\subsection*{Distinct Ministers in the Postconciliar Sanctuary}",
-        "The General Instruction of the Roman Missal distinguishes ordained ministers, instituted lay ministries, extraordinary ministers of Holy Communion, and altar servers. Each office carries its own vesture and handling boundary, and none is interchangeable with another.",
+        "The General Instruction of the Roman Missal distinguishes ordained ministers, instituted lay ministries, extraordinary ministers of Holy Communion, and altar servers. Each office carries its own vesture and liturgical role, and none is interchangeable with another.",
         "",
         "{\\footnotesize\\begin{longtable}{>{\\raggedright\\arraybackslash}p{0.20\\linewidth}>{\\raggedright\\arraybackslash}p{0.28\\linewidth}>{\\raggedright\\arraybackslash}p{0.45\\linewidth}}",
         "\\toprule",
-        "\\textbf{Minister} & \\textbf{Appointed vesture} & \\textbf{Sanctuary and handling role} \\\\",
+        "\\textbf{Minister} & \\textbf{Appointed vesture} & \\textbf{Sanctuary role} \\\\",
         "\\midrule",
         "\\endhead",
         *rows,
@@ -508,7 +649,7 @@ def render_pronunciation_appendix(selected: list[dict]) -> str:
     rows = []
     for obj in sorted(selected, key=lambda o: o["latin_headword"].casefold()):
         lat = obj["latin_headword"]
-        if lat in seen or not obj.get("pronunciation_key"):
+        if lat in seen or not obj.get("pronunciation_key", "").strip():
             continue
         seen.add(lat)
         rows.append(
@@ -516,7 +657,7 @@ def render_pronunciation_appendix(selected: list[dict]) -> str:
         )
     return "\n".join([
         "\\section{Pronunciation of Commonly Spoken Latin Terms}",
-        "Ecclesiastical (Roman) Latin pronunciation for Latin sanctuary headwords. Capitalized syllables take the primary stress.",
+        "Ecclesiastical (Roman) Latin pronunciation for spoken sanctuary headwords. Capitalized syllables take the primary stress.",
         "",
         "{\\footnotesize\\begin{longtable}{>{\\raggedright\\arraybackslash}p{0.28\\linewidth}>{\\raggedright\\arraybackslash}p{0.34\\linewidth}>{\\raggedright\\arraybackslash}p{0.31\\linewidth}}",
         "\\toprule",
@@ -536,7 +677,7 @@ def render_indexes(selected: list[dict], plates_by_id: dict[str, dict]) -> str:
         pid = obj.get("plate_id", "")
         plabel = plates_by_id[pid]["short_label"] if pid in plates_by_id else "Historical section"
         lat_raw = obj["latin_headword"]
-        if "no Latin typical edition" in lat_raw:
+        if "no Latin typical edition" in lat_raw or not lat_raw.strip():
             lat_cell = "--- (no Latin typical edition)"
         else:
             lat_cell = f"\\textit{{{tex_escape(lat_raw)}}}"
@@ -546,7 +687,7 @@ def render_indexes(selected: list[dict], plates_by_id: dict[str, dict]) -> str:
     lat_rows = []
     for obj in sorted(selected, key=lambda o: o["latin_headword"].casefold()):
         lat_raw = obj["latin_headword"]
-        if "no Latin typical edition" in lat_raw:
+        if "no Latin typical edition" in lat_raw or not lat_raw.strip():
             continue
         pid = obj.get("plate_id", "")
         plabel = plates_by_id[pid]["short_label"] if pid in plates_by_id else "Historical section"
@@ -586,7 +727,7 @@ def render_chronology_table(plates_cfg: dict) -> str:
         )
     return "\n".join([
         "\\section{Chronological Postconciliar Change Table (1963--2021)}",
-        "Principal promulgated acts governing postconciliar sanctuary furnishings, sacred vessels, linens, books, vesture, and ministry distinctions from the Second Vatican Council through the 2011 United States implementation and its 2018--2021 official companions and emendations.",
+        "Principal promulgated acts governing postconciliar sanctuary furnishings, sacred vessels, linens, books, vesture, and ministry distinctions from the Second Vatican Council through the 2011 United States edition and its 2018--2021 companions and emendations.",
         "",
         "{\\footnotesize\\begin{longtable}{>{\\raggedright\\arraybackslash}p{0.15\\linewidth}>{\\raggedright\\arraybackslash}p{0.33\\linewidth}>{\\raggedright\\arraybackslash}p{0.45\\linewidth}}",
         "\\toprule",
@@ -600,25 +741,43 @@ def render_chronology_table(plates_cfg: dict) -> str:
     ])
 
 
-def render_keyed_notes(selected: list[dict]) -> str:
+def render_keyed_notes(selected: list[dict], include_1962_and_sym: bool = True) -> str:
     rows = []
     for obj in sorted(selected, key=lambda o: o["sources"]["note_key"]):
         nkey = tex_escape(obj["sources"]["note_key"])
         eng = tex_escape(obj["preferred_english_name"])
-        loci = "; ".join(tex_escape(x) for x in obj["sources"]["primary_loci"])
-        c62_locus = tex_escape(obj["counterpart_1962"]["locus_1962"])
-        sym_attr = obj["symbolism"].get("attribution", "")
-        extra = f" 1962 counterpart: {c62_locus}." if c62_locus else ""
-        if sym_attr:
-            extra += f" Symbolism: {tex_escape(sym_attr)}."
+        raw_loci = list(obj["sources"]["primary_loci"])
+        if not include_1962_and_sym:
+            filtered = [
+                loc for loc in raw_loci
+                if not any(loc.startswith(pref) for pref in HISTORICAL_LOCUS_PREFIXES)
+            ]
+            raw_loci = filtered if filtered else raw_loci
+        loci = "; ".join(tex_escape(x) for x in raw_loci)
+        extra = ""
+        if include_1962_and_sym:
+            c62_locus = tex_escape(obj["counterpart_1962"]["locus_1962"])
+            sym_attr = obj["symbolism"].get("attribution", "").strip()
+            if c62_locus:
+                extra += f" 1962 counterpart: {c62_locus}."
+            if sym_attr:
+                extra += f" Symbolism: {tex_escape(sym_attr)}."
         rows.append(f"\\textbf{{{nkey}}} & \\textbf{{{eng}}} & {loci}.{extra} \\\\")
+
+    if include_1962_and_sym:
+        intro = "Each bracketed key on the entries points to the governing liturgical sources, 1962 Roman Missal counterparts, and symbolism sources below."
+        col_hdr = "Governing sources, 1962 comparison, and symbolism"
+    else:
+        intro = "Each bracketed key on the entries points to its governing postconciliar liturgical and canonical sources below."
+        col_hdr = "Governing liturgical and canonical sources"
+
     return "\n".join([
         "\\section{Keyed Source Notes}",
-        "Each bracketed key on the plates resolves to the governing edition loci and 1962 comparison witnesses below.",
+        intro,
         "",
         "{\\footnotesize\\begin{longtable}{>{\\raggedright\\arraybackslash}p{0.08\\linewidth}>{\\raggedright\\arraybackslash}p{0.24\\linewidth}>{\\raggedright\\arraybackslash}p{0.61\\linewidth}}",
         "\\toprule",
-        "\\textbf{Key} & \\textbf{Entry} & \\textbf{Governing loci and 1962 comparison} \\\\",
+        f"\\textbf{{Key}} & \\textbf{{Entry}} & \\textbf{{{col_hdr}}} \\\\",
         "\\midrule",
         "\\endhead",
         *rows,
@@ -628,9 +787,17 @@ def render_keyed_notes(selected: list[dict]) -> str:
     ])
 
 
-def render_scope_and_references(plates_cfg: dict, edition_meta: dict, current_count: int, superseded_count: int) -> str:
+def render_scope_and_references(
+    plates_cfg: dict,
+    edition_key: str,
+    edition_meta: dict,
+    current_count: int,
+    superseded_count: int,
+) -> str:
     refs_blocks = []
     for group in plates_cfg["references"]:
+        if edition_key not in group.get("editions", []):
+            continue
         refs_blocks.append(f"\\subsection*{{{tex_escape(group['heading'])}}}")
         refs_blocks.append("\\begin{itemize}")
         for entry in group["entries"]:
@@ -639,43 +806,46 @@ def render_scope_and_references(plates_cfg: dict, edition_meta: dict, current_co
 
     if superseded_count > 0:
         coverage_para = (
-            f"\\textbf{{Coverage and boundaries.}} Within this reference corpus, {current_count} principal sanctuary furnishings, "
-            f"sacred vessels, linens, liturgical books, service items, and vestments of Mass and closely joined rites are documented "
+            f"\\textbf{{Coverage and scope.}} This {tex_escape(edition_meta['edition_noun'])} documents {current_count} principal sanctuary furnishings, "
+            f"sacred vessels, linens, liturgical books, service articles, and vestments of Mass and closely joined rites, "
             f"alongside {superseded_count} historically superseded postconciliar provisions. Episcopal and pontifical insignia "
-            "(miter, crosier, pectoral cross, ring, zucchetto, gremiale, bugia), full Paschal Triduum apparatus "
+            "(miter, crosier, pectoral cross, ring, zucchetto, gremiale, bugia), full Paschal Triduum appointments "
             "(Paschal candle, Easter fire brazier, Good Friday adoration cross veil), funeral pall and catafalque, "
-            "and specialized rites of dedication and ordination remain outside the present scope and are reserved for future "
-            "expansion rather than treated by conjecture."
+            "and specialized rites of dedication and ordination stand outside this volume."
         )
         c62_sentence = (
             "Forms belonging to the 1962 Roman Missal appear only in explicit comparison fields and keyed source notes, "
             "never as postconciliar norms."
         )
+        scripture_sentence = (
+            " English Scripture quotations follow the public-domain Douay--Rheims (Challoner) text; "
+            "Psalm citations give Douay--Rheims/Vulgate numbering followed in brackets by standard modern English numbering."
+        )
     else:
         coverage_para = (
-            f"\\textbf{{Coverage and boundaries.}} Within this practical reference, {current_count} principal sanctuary furnishings, "
-            "sacred vessels, linens, liturgical books, service items, and vestments of Mass and closely joined rites are documented "
-            "for active parish service; historically superseded postconciliar forms and full 1962 Roman Missal comparisons are "
-            "collected separately in the comprehensive adult reference edition. Episcopal and pontifical insignia "
-            "(miter, crosier, pectoral cross, ring, zucchetto, gremiale, bugia), full Paschal Triduum apparatus "
+            f"\\textbf{{Coverage and scope.}} This {tex_escape(edition_meta['edition_noun'])} documents {current_count} principal sanctuary furnishings, "
+            "sacred vessels, linens, liturgical books, service articles, and vestments for active parish service; "
+            "historically superseded postconciliar forms and full 1962 Roman Missal comparisons are gathered separately "
+            "in the comprehensive adult reference edition. Episcopal and pontifical insignia "
+            "(miter, crosier, pectoral cross, ring, zucchetto, gremiale, bugia), full Paschal Triduum appointments "
             "(Paschal candle, Easter fire brazier, Good Friday adoration cross veil), funeral pall and catafalque, "
-            "and specialized rites of dedication and ordination remain outside the present scope and are reserved for future "
-            "expansion rather than treated by conjecture."
+            "and specialized rites of dedication and ordination stand outside this volume."
         )
         c62_sentence = (
-            "Counterpart references to the 1962 Roman Missal are restricted to the Keyed Source Notes "
-            "(with full side-by-side comparisons in the comprehensive adult reference edition) and are never imported as postconciliar norms."
+            "Detailed comparisons with the 1962 Roman Missal and historically superseded postconciliar forms appear in "
+            "the comprehensive adult reference edition; 1962 norms are never imported here as postconciliar practice."
         )
+        scripture_sentence = ""
 
     return "\n".join([
         "\\section{Scope, Edition, and Qualifications}",
-        f"\\textbf{{Governing edition and jurisdiction.}} Entries in the {tex_escape(edition_meta['edition_noun'])} describe the Roman Rite as governed by the \\textit{{Missale Romanum}}, \\textit{{editio typica tertia}} (2002; \\textit{{reimpressio emendata}}, 2008), and its \\textit{{Institutio Generalis Missalis Romani}} (GIRM), together with the approved English edition for the United States of America, \\textit{{The Roman Missal, Third Edition}} (effective First Sunday of Advent, 27 November 2011), the adaptations approved by the United States Conference of Catholic Bishops (USCCB), the 2021 emendations incorporated in the official USCCB GIRM (Prot.~n.~228/20; Prot.~n.~394/21, 22 October 2021), and the 2021 amendment of canon 230 \\S1 (\\textit{{Spiritus Domini}}, 10 January 2021). Norms are stated as of 2026-11-25.",
+        f"\\textbf{{Governing edition and jurisdiction.}} Entries in the {tex_escape(edition_meta['edition_noun'])} describe the Roman Rite as governed by the \\textit{{Missale Romanum}}, \\textit{{editio typica tertia}} (2002; \\textit{{reimpressio emendata}}, 2008), and its \\textit{{Institutio Generalis Missalis Romani}} (GIRM), together with the approved English edition for the United States of America, \\textit{{The Roman Missal, Third Edition}} (effective First Sunday of Advent, 27 November 2011), the adaptations approved by the United States Conference of Catholic Bishops (USCCB), the 2021 emendations incorporated in the official USCCB GIRM (Congregation for Divine Worship decrees Prot.~n.~228/20 and Prot.~n.~394/21, 22 October 2021), and the 2021 amendment of canon 230 \\S\\,1 of the Code of Canon Law (\\textit{{Spiritus Domini}}, 10 January 2021). Norms are stated as of 2026-11-25.",
         "",
         coverage_para,
         "",
-        f"\\textbf{{Separation of universal law, territorial adaptation, and custom.}} Universal provisions of the Latin typical edition (including choices entrusted to the Diocesan Bishop, such as tabernacle placement at GIRM 315), approved United States adaptations (solid wood fixed altars at GIRM 301, festive under-cloths at GIRM 304, sacred-vessel materials at GIRM 329, lay ministerial attire at GIRM 339, Communion under both kinds at GIRM 283 and the USCCB Norms, and funeral and solemn vestment colors at GIRM 346e and 346h), diocesan or celebrant options, and documented parish custom are distinguished throughout. {c62_sentence}",
+        f"\\textbf{{Universal law, territorial adaptation, and custom.}} Universal provisions of the Latin typical edition (including choices entrusted to the Diocesan Bishop, such as tabernacle placement at GIRM 315), approved United States adaptations (solid wood fixed altars at GIRM 301, festive under-cloths at GIRM 304, sacred-vessel materials at GIRM 329, lay ministerial attire at GIRM 339, Communion under both kinds at GIRM 283 and the USCCB Norms for the Distribution and Reception of Holy Communion under Both Kinds, and funeral and solemn vestment colors at GIRM 346e and 346h), diocesan or celebrant options, and documented parish custom are distinguished throughout. {c62_sentence}",
         "",
-        "\\textbf{Rights, visual provenance, and reliance boundary.} All ten monochrome graphite plates are original project-created illustrations normalized to 8-bit grayscale on pure white ground; no third-party scans, photographs, or copyrighted illustrations are reproduced. English descriptions paraphrase official liturgical law in original prose without reproducing protected ICEL liturgical prayer texts or rubrical formulations verbatim. English Scripture quotations follow the public-domain Douay--Rheims (Challoner) text. The approved Roman Missal and diocesan directives remain the governing liturgical law; study and preparation notes here carry no official, liturgical, or magisterial authority.",
+        f"\\textbf{{Artwork, translations, and authority.}} All ten plates are original monochrome graphite illustrations on a white ground; no third-party scans, photographs, or copyrighted illustrations are reproduced. English descriptions explain official liturgical law in original prose without reproducing copyrighted International Commission on English in the Liturgy (ICEL) prayer texts or rubrical sentences verbatim.{scripture_sentence} The approved Roman Missal and diocesan directives remain the governing liturgical law; this study and preparation reference carries no official, liturgical, or magisterial authority.",
         "",
         "\\phantomsection",
         "\\section*{References}",
@@ -690,15 +860,15 @@ def render_server_quick_table(current_objs: list[dict]) -> str:
     for obj in current_objs:
         mh = obj["ministers_and_handling"]
         rows.append(
-            f"\\textbf{{{tex_escape(obj['preferred_english_name'])}}} & {tex_escape(SERVER_BOUNDARY_LABELS[mh['server_boundary']])} & {tex_escape(mh['server_boundary_summary'])} \\\\"
+            f"\\textbf{{{tex_escape(obj['preferred_english_name'])}}} & {tex_escape(server_role_label(obj))} & {tex_escape(mh['server_boundary_summary'])} \\\\"
         )
     return "\n".join([
-        "\\section{Altar Server Quick-Reference Handling Chart}",
-        "A category-ordered summary of all forty sanctuary objects, distinguishing what an altar server prepares, carries, or presents from what remains reserved to clergy or instituted ministers.",
+        "\\section{Altar Server Quick-Reference Chart}",
+        "An at-a-glance chart of all forty sanctuary items, showing what an altar server prepares, carries, or presents and what belongs solely to clergy or instituted ministers.",
         "",
         "{\\footnotesize\\begin{longtable}{>{\\raggedright\\arraybackslash}p{0.23\\linewidth}>{\\raggedright\\arraybackslash}p{0.27\\linewidth}>{\\raggedright\\arraybackslash}p{0.43\\linewidth}}",
         "\\toprule",
-        "\\textbf{Object} & \\textbf{Boundary} & \\textbf{Practical rule} \\\\",
+        "\\textbf{Object} & \\textbf{Your role} & \\textbf{At a glance} \\\\",
         "\\midrule",
         "\\endhead",
         *rows,
@@ -711,7 +881,7 @@ def render_server_quick_table(current_objs: list[dict]) -> str:
 def render_sacristan_checklist(plates_cfg: dict) -> str:
     blocks = [
         "\\section{Sacristy Preparation Checklist by Liturgical Moment}",
-        "Practical verification sequence grounded in GIRM 117--119, 304--316, 327--349, and the 2011 United States adaptations.",
+        "A step-by-step preparation checklist based on the General Instruction of the Roman Missal (nos.~117--119, 304--316, 327--349) and the 2011 United States adaptations.",
         "",
     ]
     for group in plates_cfg["sacristan_checklist"]:
@@ -724,18 +894,20 @@ def render_sacristan_checklist(plates_cfg: dict) -> str:
     return "\n".join(blocks)
 
 
-def render_1962_continuity_table(current_objs: list[dict]) -> str:
+def render_general_reader_continuity(plates_cfg: dict) -> str:
+    grc = plates_cfg["general_reader_continuity"]
     rows = []
-    for obj in current_objs:
-        c62 = obj["counterpart_1962"]
+    for grp in grc["groups"]:
         rows.append(
-            f"\\textbf{{{tex_escape(obj['preferred_english_name'])}}} & \\PCDTag{{{tex_escape(c62['relationship'])}}} & {tex_escape(c62['comparison'])} \\\\"
+            f"\\textbf{{{tex_escape(grp['label'])}}} & {tex_escape(grp['items'])} & {tex_escape(grp['summary'])} \\\\"
         )
     return "\n".join([
-        "\\subsection*{Summary of Continuity and Change from the 1962 Roman Missal}",
-        "{\\footnotesize\\begin{longtable}{>{\\raggedright\\arraybackslash}p{0.21\\linewidth}>{\\raggedright\\arraybackslash}p{0.19\\linewidth}>{\\raggedright\\arraybackslash}p{0.53\\linewidth}}",
+        tex_escape(grc["opening"]),
+        "",
+        "\\subsection*{Continuity and Change at a Glance}",
+        "{\\footnotesize\\begin{longtable}{>{\\raggedright\\arraybackslash}p{0.19\\linewidth}>{\\raggedright\\arraybackslash}p{0.31\\linewidth}>{\\raggedright\\arraybackslash}p{0.43\\linewidth}}",
         "\\toprule",
-        "\\textbf{Object} & \\textbf{Relationship} & \\textbf{Direct edition comparison} \\\\",
+        "\\textbf{Pattern} & \\textbf{Sanctuary items} & \\textbf{How the postconciliar sanctuary stands beside 1962} \\\\",
         "\\midrule",
         "\\endhead",
         *rows,
@@ -755,8 +927,8 @@ def render_object_inventory_md(objects: dict[str, dict], plates_by_id: dict[str,
         "> Derived mechanically from `shared/objects/**/*.toml` by `shared/generate_editions.py`.",
         "> Do not hand-edit this table; update the canonical TOML records and re-run `--write`.",
         "",
-        f"- **Declared edition-locale:** `2008-latin-2011-us-english` (*Missale Romanum* 2002/2008 + US Roman Missal 2011)",
-        f"- **As-of date:** 2026-11-25",
+        "- **Declared edition-locale:** `2008-latin-2011-us-english` (*Missale Romanum* 2002/2008 + US Roman Missal 2011)",
+        "- **As-of date:** 2026-11-25",
         f"- **Total canonical records:** {len(ordered)} ({len(current)} current postconciliar sanctuary objects + {len(superseded)} historically superseded postconciliar forms)",
         "",
         "## Current Postconciliar Sanctuary Objects",
@@ -766,8 +938,10 @@ def render_object_inventory_md(objects: dict[str, dict], plates_by_id: dict[str,
     ]
     for o in current:
         pl = plates_by_id[o["plate_id"]]["short_label"]
+        lat_raw = o["latin_headword"]
+        lat_md = "— (no Latin typical edition)" if "no Latin typical edition" in lat_raw else f"*{lat_raw}*"
         lines.append(
-            f"| `{o['id']}` | {o['preferred_english_name']} | *{o['latin_headword']}* | `{o['category']}` | "
+            f"| `{o['id']}` | {o['preferred_english_name']} | {lat_md} | `{o['category']}` | "
             f"`{o['edition_disposition']['disposition']}` | `{o['ministers_and_handling']['server_boundary']}` | "
             f"`{o['counterpart_1962']['relationship']}` | {pl} | {o['sources']['note_key']} |"
         )
@@ -795,8 +969,25 @@ def build_all_outputs(plates_cfg: dict, art_manifest: dict, objects: dict[str, d
     current_all = [o for o in ordered if not o["historical_transition"].get("is_superseded")]
     superseded_all = [o for o in ordered if o["historical_transition"].get("is_superseded")]
 
-    def objs_for_cat(cat: str, edition_key: str) -> list[dict]:
-        return [o for o in current_all if o["category"] == cat and o["audiences"].get(edition_key, False)]
+    # Exact plate-to-object grouping so EVERY current object appears directly under its depicting plate.
+    plate1_ids = ["pc-obj-credence-table", "pc-obj-altar-candles"]
+    plate2_ids = ["pc-obj-altar", "pc-obj-ambo", "pc-obj-presidential-chair", "pc-obj-tabernacle", "pc-obj-sanctuary-lamp"]
+    plate3_ids = ["pc-obj-chalice", "pc-obj-paten", "pc-obj-ciborium", "pc-obj-pyx", "pc-obj-communion-cup", "pc-obj-flagon"]
+    plate4_ids = ["pc-obj-altar-cloth", "pc-obj-corporal", "pc-obj-purificator", "pc-obj-pall", "pc-obj-lavabo-towel"]
+    plate5_ids = ["pc-obj-roman-missal", "pc-obj-lectionary", "pc-obj-book-of-the-gospels", "pc-obj-book-of-the-chair", "pc-obj-missal-stand"]
+    plate6_ids = ["pc-obj-cruets", "pc-obj-processional-cross", "pc-obj-sanctuary-bells", "pc-obj-aspergillum-aspersorium"]
+    plate7_ids = ["pc-obj-thurible", "pc-obj-incense-boat"]
+    plate8_ids = ["pc-obj-alb", "pc-obj-cincture", "pc-obj-amice", "pc-obj-stole", "pc-obj-chasuble", "pc-obj-dalmatic"]
+    plate9_ids = ["pc-obj-cassock-surplice", "pc-obj-cope", "pc-obj-humeral-veil"]
+    plate10_ids = ["pc-obj-holy-oils-stocks", "pc-obj-baptismal-font"]
+
+    all_grouped = (
+        plate1_ids + plate2_ids + plate3_ids + plate4_ids + plate5_ids
+        + plate6_ids + plate7_ids + plate8_ids + plate9_ids + plate10_ids
+    )
+    expected_current_ids = {o["id"] for o in current_all}
+    if len(all_grouped) != len(set(all_grouped)) or set(all_grouped) != expected_current_ids:
+        raise ValueError("Plate grouping mismatch against current object set")
 
     def objs_by_ids(ids: list[str], edition_key: str) -> list[dict]:
         return [objects[i] for i in ids if objects[i]["audiences"].get(edition_key, False)]
@@ -809,6 +1000,7 @@ def build_all_outputs(plates_cfg: dict, art_manifest: dict, objects: dict[str, d
     # ------------------------------------------------------------------
     comp_dir = OWNER / "comprehensive/sections"
     comp_meta = plates_cfg["editions"]["comprehensive"]
+    comp_ids = {o["id"] for o in ordered if o["audiences"].get("comprehensive", False)}
 
     outputs[comp_dir / "00-key-and-sanctuary.tex"] = "\n".join([
         "\\section{The Postconciliar Roman Sanctuary}",
@@ -817,26 +1009,28 @@ def build_all_outputs(plates_cfg: dict, art_manifest: dict, objects: dict[str, d
         render_plate_block(plates_by_id["pc-plt-01-sanctuary"], art_by_id["pc-art-01-sanctuary-composition"], hero=True),
         tex_escape(comp_meta["sanctuary_reading_prose"]),
         "",
-        render_disposition_key(),
+        render_disposition_key(include_superseded=True),
         render_color_key(plates_cfg),
+        "\\subsection{Credence Table and Altar Candles (Plate I)}",
+        *[render_object_entry(o, objects, "comprehensive", comp_ids) for o in objs_by_ids(plate1_ids, "comprehensive")],
     ])
 
     outputs[comp_dir / "10-sanctuary-furnishings.tex"] = "\n".join([
         "\\clearpage",
-        "\\section{Sanctuary Furnishings}",
+        "\\section{Principal Sanctuary Furnishings}",
         tex_escape(plates_cfg["category_intros"]["sanctuary-furnishings"]),
         "",
         render_plate_block(plates_by_id["pc-plt-02-furnishings"], art_by_id["pc-art-02-altar-ambo-chair"]),
-        *[render_object_entry(o, objects, "comprehensive") for o in objs_for_cat("sanctuary-furnishings", "comprehensive")],
+        *[render_object_entry(o, objects, "comprehensive", comp_ids) for o in objs_by_ids(plate2_ids, "comprehensive")],
     ])
 
     outputs[comp_dir / "20-sacred-vessels.tex"] = "\n".join([
         "\\clearpage",
-        "\\section{Sacred Vessels and Communion Vessels}",
+        "\\section{Sacred Vessels and Vessels for Communion}",
         tex_escape(plates_cfg["category_intros"]["sacred-vessels"]),
         "",
         render_plate_block(plates_by_id["pc-plt-03-vessels"], art_by_id["pc-art-03-sacred-vessels"]),
-        *[render_object_entry(o, objects, "comprehensive") for o in objs_for_cat("sacred-vessels", "comprehensive")],
+        *[render_object_entry(o, objects, "comprehensive", comp_ids) for o in objs_by_ids(plate3_ids, "comprehensive")],
     ])
 
     outputs[comp_dir / "30-altar-linens.tex"] = "\n".join([
@@ -845,7 +1039,7 @@ def build_all_outputs(plates_cfg: dict, art_manifest: dict, objects: dict[str, d
         tex_escape(plates_cfg["category_intros"]["linens"]),
         "",
         render_plate_block(plates_by_id["pc-plt-04-linens"], art_by_id["pc-art-04-white-linens"]),
-        *[render_object_entry(o, objects, "comprehensive") for o in objs_for_cat("linens", "comprehensive")],
+        *[render_object_entry(o, objects, "comprehensive", comp_ids) for o in objs_by_ids(plate4_ids, "comprehensive")],
     ])
 
     outputs[comp_dir / "40-liturgical-books.tex"] = "\n".join([
@@ -854,29 +1048,22 @@ def build_all_outputs(plates_cfg: dict, art_manifest: dict, objects: dict[str, d
         tex_escape(plates_cfg["category_intros"]["liturgical-books"]),
         "",
         render_plate_block(plates_by_id["pc-plt-05-books"], art_by_id["pc-art-05-liturgical-books"]),
-        *[render_object_entry(o, objects, "comprehensive") for o in objs_for_cat("liturgical-books", "comprehensive")],
+        *[render_object_entry(o, objects, "comprehensive", comp_ids) for o in objs_by_ids(plate5_ids, "comprehensive")],
     ])
 
-    service_non_incense = [
-        "pc-obj-processional-cross", "pc-obj-altar-candles",
-        "pc-obj-sanctuary-bells", "pc-obj-aspergillum-aspersorium",
-    ]
-    incense_ids = ["pc-obj-thurible", "pc-obj-incense-boat"]
     outputs[comp_dir / "50-service-and-incense.tex"] = "\n".join([
         "\\clearpage",
         "\\section{Service Equipment and Incense}",
         tex_escape(plates_cfg["category_intros"]["service-and-incense"]),
         "",
         render_plate_block(plates_by_id["pc-plt-06-service"], art_by_id["pc-art-06-service-cruets-bells"]),
-        *[render_object_entry(o, objects, "comprehensive") for o in objs_by_ids(service_non_incense, "comprehensive")],
+        *[render_object_entry(o, objects, "comprehensive", comp_ids) for o in objs_by_ids(plate6_ids, "comprehensive")],
         "\\clearpage",
         "\\subsection{Incense Equipment}",
         render_plate_block(plates_by_id["pc-plt-07-incense"], art_by_id["pc-art-07-incense-set"]),
-        *[render_object_entry(o, objects, "comprehensive") for o in objs_by_ids(incense_ids, "comprehensive")],
+        *[render_object_entry(o, objects, "comprehensive", comp_ids) for o in objs_by_ids(plate7_ids, "comprehensive")],
     ])
 
-    ordained_vesture = ["pc-obj-alb", "pc-obj-cincture", "pc-obj-amice", "pc-obj-stole", "pc-obj-chasuble", "pc-obj-dalmatic"]
-    choir_solemn_vesture = ["pc-obj-cassock-surplice", "pc-obj-cope", "pc-obj-humeral-veil"]
     outputs[comp_dir / "60-vesture-and-ministry.tex"] = "\n".join([
         "\\clearpage",
         "\\section{Vesture and Ministry Distinctions}",
@@ -886,20 +1073,20 @@ def build_all_outputs(plates_cfg: dict, art_manifest: dict, objects: dict[str, d
         "\\clearpage",
         "\\subsection{Ordained Vesture at Mass}",
         render_plate_block(plates_by_id["pc-plt-08-vesture-ordained"], art_by_id["pc-art-08-priest-deacon-vesture"]),
-        *[render_object_entry(o, objects, "comprehensive") for o in objs_by_ids(ordained_vesture, "comprehensive")],
+        *[render_object_entry(o, objects, "comprehensive", comp_ids) for o in objs_by_ids(plate8_ids, "comprehensive")],
         "\\clearpage",
         "\\subsection{Choir Dress and Solemn Ceremonial Vesture}",
         render_plate_block(plates_by_id["pc-plt-09-vesture-choir-solemn"], art_by_id["pc-art-09-black-cassock-surplice-cope"]),
-        *[render_object_entry(o, objects, "comprehensive") for o in objs_by_ids(choir_solemn_vesture, "comprehensive")],
+        *[render_object_entry(o, objects, "comprehensive", comp_ids) for o in objs_by_ids(plate9_ids, "comprehensive")],
     ])
 
     outputs[comp_dir / "70-communion-and-adjacent.tex"] = "\n".join([
         "\\clearpage",
-        "\\section{Communion Under Both Kinds and Sacramental Vessels}",
+        "\\section{Communion Under Both Kinds, Holy Oils, and the Baptismal Font}",
         tex_escape(plates_cfg["category_intros"]["sacramental-adjacent"]),
         "",
         render_plate_block(plates_by_id["pc-plt-10-communion-sacramental"], art_by_id["pc-art-10-communion-triduum-vessels"]),
-        *[render_object_entry(o, objects, "comprehensive") for o in objs_for_cat("sacramental-adjacent", "comprehensive")],
+        *[render_object_entry(o, objects, "comprehensive", comp_ids) for o in objs_by_ids(plate10_ids, "comprehensive")],
     ])
 
     outputs[comp_dir / "80-superseded-postconciliar.tex"] = "\n".join([
@@ -907,7 +1094,7 @@ def build_all_outputs(plates_cfg: dict, art_manifest: dict, objects: dict[str, d
         "\\section{Historically Superseded Postconciliar Forms (1967--2011)}",
         tex_escape(plates_cfg["category_intros"]["superseded-postconciliar"]),
         "",
-        *[render_superseded_entry(o) for o in superseded_all],
+        *[render_superseded_entry(o, "comprehensive") for o in superseded_all],
     ])
 
     outputs[comp_dir / "90-pronunciation-and-indexes.tex"] = "\n".join([
@@ -921,12 +1108,12 @@ def build_all_outputs(plates_cfg: dict, art_manifest: dict, objects: dict[str, d
         "\\clearpage",
         render_chronology_table(plates_cfg),
         "\\clearpage",
-        render_keyed_notes(ordered),
+        render_keyed_notes(ordered, include_1962_and_sym=True),
     ])
 
     outputs[comp_dir / "98-scope-and-references.tex"] = "\n".join([
         "\\clearpage",
-        render_scope_and_references(plates_cfg, comp_meta, len(current_all), len(superseded_all)),
+        render_scope_and_references(plates_cfg, "comprehensive", comp_meta, len(current_all), len(superseded_all)),
     ])
 
     # ------------------------------------------------------------------
@@ -935,64 +1122,73 @@ def build_all_outputs(plates_cfg: dict, art_manifest: dict, objects: dict[str, d
     srv_dir = OWNER / "altar-server/sections"
     srv_meta = plates_cfg["editions"]["altar-server"]
     srv_objs = [o for o in current_all if o["audiences"].get("altar_server", False)]
+    srv_ids = {o["id"] for o in srv_objs}
 
     outputs[srv_dir / "00-server-key-and-sanctuary.tex"] = "\n".join([
         "\\section{Serving in the Postconciliar Sanctuary}",
         tex_escape(srv_meta["opening_prose"]),
         "",
         render_plate_block(plates_by_id["pc-plt-01-sanctuary"], art_by_id["pc-art-01-sanctuary-composition"], hero=True),
-        "\\subsection*{Knowing What You Handle and What Only Clergy Handle}",
-        "An altar server encounters many sacred things around the sanctuary, including vessels and books reserved strictly to the priest, deacon, or instituted acolyte. "
-        "Each entry below marks whether you prepare, carry, or present the item, move it only when directed, or recognize it without touching it.",
+        "\\subsection*{Serving Reverently Beside the Clergy}",
+        "Around the altar you stand near vessels, books, and vestments reserved to the priest, deacon, or instituted acolyte. "
+        "Each entry marks whether you prepare, carry, or present the item, move it only when asked, or recognize it with quiet reverence without touching it.",
         "",
+        render_disposition_key(include_superseded=False, define_acronyms=True),
+        "\\subsection{Credence Table and Altar Candles (Plate I)}",
+        *[render_object_entry(o, objects, "altar-server", srv_ids) for o in objs_by_ids(plate1_ids, "altar_server")],
     ])
 
     outputs[srv_dir / "10-sanctuary-and-furnishings.tex"] = "\n".join([
         "\\clearpage",
-        "\\section{Sanctuary Places and Furnishings}",
+        "\\section{Principal Sanctuary Furnishings}",
         render_plate_block(plates_by_id["pc-plt-02-furnishings"], art_by_id["pc-art-02-altar-ambo-chair"]),
-        *[render_object_entry(o, objects, "altar-server") for o in objs_for_cat("sanctuary-furnishings", "altar_server")],
+        *[render_object_entry(o, objects, "altar-server", srv_ids) for o in objs_by_ids(plate2_ids, "altar_server")],
     ])
 
     outputs[srv_dir / "20-vessels-and-linens.tex"] = "\n".join([
         "\\clearpage",
         "\\section{Sacred Vessels and Altar Linens}",
+        "\\subsection{Sacred Vessels and Vessels for Communion}",
         render_plate_block(plates_by_id["pc-plt-03-vessels"], art_by_id["pc-art-03-sacred-vessels"]),
-        *[render_object_entry(o, objects, "altar-server") for o in objs_for_cat("sacred-vessels", "altar_server")],
+        *[render_object_entry(o, objects, "altar-server", srv_ids) for o in objs_by_ids(plate3_ids, "altar_server")],
         "\\clearpage",
         "\\subsection{Altar and Vessel Linens}",
         render_plate_block(plates_by_id["pc-plt-04-linens"], art_by_id["pc-art-04-white-linens"]),
-        *[render_object_entry(o, objects, "altar-server") for o in objs_for_cat("linens", "altar_server")],
+        *[render_object_entry(o, objects, "altar-server", srv_ids) for o in objs_by_ids(plate4_ids, "altar_server")],
     ])
 
     outputs[srv_dir / "30-books-service-incense.tex"] = "\n".join([
         "\\clearpage",
         "\\section{Liturgical Books, Service Items, and Incense}",
+        "\\subsection{Liturgical Books and Stands}",
         render_plate_block(plates_by_id["pc-plt-05-books"], art_by_id["pc-art-05-liturgical-books"]),
-        *[render_object_entry(o, objects, "altar-server") for o in objs_for_cat("liturgical-books", "altar_server")],
+        *[render_object_entry(o, objects, "altar-server", srv_ids) for o in objs_by_ids(plate5_ids, "altar_server")],
         "\\clearpage",
         "\\subsection{Processional and Service Equipment}",
         render_plate_block(plates_by_id["pc-plt-06-service"], art_by_id["pc-art-06-service-cruets-bells"]),
-        *[render_object_entry(o, objects, "altar-server") for o in objs_by_ids(service_non_incense, "altar_server")],
+        *[render_object_entry(o, objects, "altar-server", srv_ids) for o in objs_by_ids(plate6_ids, "altar_server")],
         "\\clearpage",
         "\\subsection{Thurible, Charcoal, and Incense Boat}",
         render_plate_block(plates_by_id["pc-plt-07-incense"], art_by_id["pc-art-07-incense-set"]),
-        *[render_object_entry(o, objects, "altar-server") for o in objs_by_ids(incense_ids, "altar_server")],
+        *[render_object_entry(o, objects, "altar-server", srv_ids) for o in objs_by_ids(plate7_ids, "altar_server")],
     ])
 
     outputs[srv_dir / "40-vesture-and-ministers.tex"] = "\n".join([
         "\\clearpage",
-        "\\section{Recognizing Ministers and Vestments}",
+        "\\section{Ministers, Vestments, and Sacramental Rites}",
         render_ministry_table(plates_cfg),
         "\\clearpage",
+        "\\subsection{Ordained Vesture at Mass}",
         render_plate_block(plates_by_id["pc-plt-08-vesture-ordained"], art_by_id["pc-art-08-priest-deacon-vesture"]),
-        *[render_object_entry(o, objects, "altar-server") for o in objs_by_ids(ordained_vesture, "altar_server")],
+        *[render_object_entry(o, objects, "altar-server", srv_ids) for o in objs_by_ids(plate8_ids, "altar_server")],
         "\\clearpage",
+        "\\subsection{Choir Dress and Solemn Ceremonial Vesture}",
         render_plate_block(plates_by_id["pc-plt-09-vesture-choir-solemn"], art_by_id["pc-art-09-black-cassock-surplice-cope"]),
-        *[render_object_entry(o, objects, "altar-server") for o in objs_by_ids(choir_solemn_vesture, "altar_server")],
+        *[render_object_entry(o, objects, "altar-server", srv_ids) for o in objs_by_ids(plate9_ids, "altar_server")],
         "\\clearpage",
+        "\\subsection{Communion Under Both Kinds, Holy Oils, and the Baptismal Font}",
         render_plate_block(plates_by_id["pc-plt-10-communion-sacramental"], art_by_id["pc-art-10-communion-triduum-vessels"]),
-        *[render_object_entry(o, objects, "altar-server") for o in objs_for_cat("sacramental-adjacent", "altar_server")],
+        *[render_object_entry(o, objects, "altar-server", srv_ids) for o in objs_by_ids(plate10_ids, "altar_server")],
     ])
 
     outputs[srv_dir / "90-apparatus.tex"] = "\n".join([
@@ -1003,9 +1199,9 @@ def build_all_outputs(plates_cfg: dict, art_manifest: dict, objects: dict[str, d
         "\\clearpage",
         render_indexes(srv_objs, plates_by_id),
         "\\clearpage",
-        render_keyed_notes(srv_objs),
+        render_keyed_notes(srv_objs, include_1962_and_sym=False),
         "\\clearpage",
-        render_scope_and_references(plates_cfg, srv_meta, len(srv_objs), 0),
+        render_scope_and_references(plates_cfg, "altar-server", srv_meta, len(srv_objs), 0),
     ])
 
     # ------------------------------------------------------------------
@@ -1014,52 +1210,65 @@ def build_all_outputs(plates_cfg: dict, art_manifest: dict, objects: dict[str, d
     sac_dir = OWNER / "sacristan/sections"
     sac_meta = plates_cfg["editions"]["sacristan"]
     sac_objs = [o for o in current_all if o["audiences"].get("sacristan", False)]
+    sac_ids = {o["id"] for o in sac_objs}
 
     outputs[sac_dir / "00-sacristan-key-and-sanctuary.tex"] = "\n".join([
         "\\section{Sanctuary Preparation and Furnishings}",
         tex_escape(sac_meta["opening_prose"]),
         "",
         render_plate_block(plates_by_id["pc-plt-01-sanctuary"], art_by_id["pc-art-01-sanctuary-composition"], hero=True),
+        render_disposition_key(include_superseded=False),
         render_color_key(plates_cfg),
+        "\\subsection{Credence Table and Altar Candles (Plate I)}",
+        *[render_object_entry(o, objects, "sacristan", sac_ids) for o in objs_by_ids(plate1_ids, "sacristan")],
         "\\clearpage",
+        "\\subsection{Principal Sanctuary Furnishings}",
         render_plate_block(plates_by_id["pc-plt-02-furnishings"], art_by_id["pc-art-02-altar-ambo-chair"]),
-        *[render_object_entry(o, objects, "sacristan") for o in objs_for_cat("sanctuary-furnishings", "sacristan")],
+        *[render_object_entry(o, objects, "sacristan", sac_ids) for o in objs_by_ids(plate2_ids, "sacristan")],
     ])
 
     outputs[sac_dir / "10-vessels-and-communion.tex"] = "\n".join([
         "\\clearpage",
-        "\\section{Sacred Vessels, Communion Arrangement, and Holy Oils}",
+        "\\section{Sacred Vessels, Communion Arrangement, and Sacramental Rites}",
+        "\\subsection{Sacred Vessels and Vessels for Communion}",
         render_plate_block(plates_by_id["pc-plt-03-vessels"], art_by_id["pc-art-03-sacred-vessels"]),
-        *[render_object_entry(o, objects, "sacristan") for o in objs_for_cat("sacred-vessels", "sacristan")],
+        *[render_object_entry(o, objects, "sacristan", sac_ids) for o in objs_by_ids(plate3_ids, "sacristan")],
         "\\clearpage",
+        "\\subsection{Communion Under Both Kinds, Holy Oils, and the Baptismal Font}",
         render_plate_block(plates_by_id["pc-plt-10-communion-sacramental"], art_by_id["pc-art-10-communion-triduum-vessels"]),
-        *[render_object_entry(o, objects, "sacristan") for o in objs_for_cat("sacramental-adjacent", "sacristan")],
+        *[render_object_entry(o, objects, "sacristan", sac_ids) for o in objs_by_ids(plate10_ids, "sacristan")],
     ])
 
     outputs[sac_dir / "20-linens-and-books.tex"] = "\n".join([
         "\\clearpage",
         "\\section{Altar Linens and Liturgical Books}",
+        "\\subsection{Altar and Vessel Linens}",
         render_plate_block(plates_by_id["pc-plt-04-linens"], art_by_id["pc-art-04-white-linens"]),
-        *[render_object_entry(o, objects, "sacristan") for o in objs_for_cat("linens", "sacristan")],
+        *[render_object_entry(o, objects, "sacristan", sac_ids) for o in objs_by_ids(plate4_ids, "sacristan")],
         "\\clearpage",
+        "\\subsection{Liturgical Books and Stands}",
         render_plate_block(plates_by_id["pc-plt-05-books"], art_by_id["pc-art-05-liturgical-books"]),
-        *[render_object_entry(o, objects, "sacristan") for o in objs_for_cat("liturgical-books", "sacristan")],
+        *[render_object_entry(o, objects, "sacristan", sac_ids) for o in objs_by_ids(plate5_ids, "sacristan")],
     ])
 
     outputs[sac_dir / "30-service-incense-vesture.tex"] = "\n".join([
         "\\clearpage",
         "\\section{Service Equipment, Incense, and Vesture Preparation}",
+        "\\subsection{Processional and Service Equipment}",
         render_plate_block(plates_by_id["pc-plt-06-service"], art_by_id["pc-art-06-service-cruets-bells"]),
-        *[render_object_entry(o, objects, "sacristan") for o in objs_by_ids(service_non_incense, "sacristan")],
+        *[render_object_entry(o, objects, "sacristan", sac_ids) for o in objs_by_ids(plate6_ids, "sacristan")],
         "\\clearpage",
+        "\\subsection{Incense Equipment}",
         render_plate_block(plates_by_id["pc-plt-07-incense"], art_by_id["pc-art-07-incense-set"]),
-        *[render_object_entry(o, objects, "sacristan") for o in objs_by_ids(incense_ids, "sacristan")],
+        *[render_object_entry(o, objects, "sacristan", sac_ids) for o in objs_by_ids(plate7_ids, "sacristan")],
         "\\clearpage",
+        "\\subsection{Ordained Vesture at Mass}",
         render_plate_block(plates_by_id["pc-plt-08-vesture-ordained"], art_by_id["pc-art-08-priest-deacon-vesture"]),
-        *[render_object_entry(o, objects, "sacristan") for o in objs_by_ids(ordained_vesture, "sacristan")],
+        *[render_object_entry(o, objects, "sacristan", sac_ids) for o in objs_by_ids(plate8_ids, "sacristan")],
         "\\clearpage",
+        "\\subsection{Choir Dress and Solemn Ceremonial Vesture}",
         render_plate_block(plates_by_id["pc-plt-09-vesture-choir-solemn"], art_by_id["pc-art-09-black-cassock-surplice-cope"]),
-        *[render_object_entry(o, objects, "sacristan") for o in objs_by_ids(choir_solemn_vesture, "sacristan")],
+        *[render_object_entry(o, objects, "sacristan", sac_ids) for o in objs_by_ids(plate9_ids, "sacristan")],
     ])
 
     outputs[sac_dir / "90-apparatus.tex"] = "\n".join([
@@ -1070,9 +1279,9 @@ def build_all_outputs(plates_cfg: dict, art_manifest: dict, objects: dict[str, d
         "\\clearpage",
         render_indexes(sac_objs, plates_by_id),
         "\\clearpage",
-        render_keyed_notes(sac_objs),
+        render_keyed_notes(sac_objs, include_1962_and_sym=False),
         "\\clearpage",
-        render_scope_and_references(plates_cfg, sac_meta, len(sac_objs), 0),
+        render_scope_and_references(plates_cfg, "sacristan", sac_meta, len(sac_objs), 0),
     ])
 
     # ------------------------------------------------------------------
@@ -1081,60 +1290,73 @@ def build_all_outputs(plates_cfg: dict, art_manifest: dict, objects: dict[str, d
     gen_dir = OWNER / "general-reader/sections"
     gen_meta = plates_cfg["editions"]["general-reader"]
     gen_objs = [o for o in current_all if o["audiences"].get("general_reader", False)]
+    gen_ids = {o["id"] for o in ordered if o["audiences"].get("general_reader", False)}
 
     outputs[gen_dir / "00-sanctuary-and-furnishings.tex"] = "\n".join([
         "\\section{Inside the Postconciliar Roman Sanctuary}",
         tex_escape(gen_meta["opening_prose"]),
         "",
         render_plate_block(plates_by_id["pc-plt-01-sanctuary"], art_by_id["pc-art-01-sanctuary-composition"], hero=True),
+        render_disposition_key(include_superseded=True, define_acronyms=True),
         render_color_key(plates_cfg),
+        "\\subsection{Credence Table and Altar Candles (Plate I)}",
+        *[render_object_entry(o, objects, "general-reader", gen_ids) for o in objs_by_ids(plate1_ids, "general_reader")],
         "\\clearpage",
+        "\\subsection{Principal Sanctuary Furnishings}",
         render_plate_block(plates_by_id["pc-plt-02-furnishings"], art_by_id["pc-art-02-altar-ambo-chair"]),
-        *[render_object_entry(o, objects, "general-reader") for o in objs_for_cat("sanctuary-furnishings", "general_reader")],
+        *[render_object_entry(o, objects, "general-reader", gen_ids) for o in objs_by_ids(plate2_ids, "general_reader")],
     ])
 
     outputs[gen_dir / "10-vessels-and-linens.tex"] = "\n".join([
         "\\clearpage",
         "\\section{Sacred Vessels and Altar Linens}",
+        "\\subsection{Sacred Vessels and Vessels for Communion}",
         render_plate_block(plates_by_id["pc-plt-03-vessels"], art_by_id["pc-art-03-sacred-vessels"]),
-        *[render_object_entry(o, objects, "general-reader") for o in objs_for_cat("sacred-vessels", "general_reader")],
+        *[render_object_entry(o, objects, "general-reader", gen_ids) for o in objs_by_ids(plate3_ids, "general_reader")],
         "\\clearpage",
+        "\\subsection{Altar and Vessel Linens}",
         render_plate_block(plates_by_id["pc-plt-04-linens"], art_by_id["pc-art-04-white-linens"]),
-        *[render_object_entry(o, objects, "general-reader") for o in objs_for_cat("linens", "general_reader")],
+        *[render_object_entry(o, objects, "general-reader", gen_ids) for o in objs_by_ids(plate4_ids, "general_reader")],
     ])
 
     outputs[gen_dir / "20-books-service-incense.tex"] = "\n".join([
         "\\clearpage",
         "\\section{Books, Processional Items, and Incense}",
+        "\\subsection{Liturgical Books and Stands}",
         render_plate_block(plates_by_id["pc-plt-05-books"], art_by_id["pc-art-05-liturgical-books"]),
-        *[render_object_entry(o, objects, "general-reader") for o in objs_for_cat("liturgical-books", "general_reader")],
+        *[render_object_entry(o, objects, "general-reader", gen_ids) for o in objs_by_ids(plate5_ids, "general_reader")],
         "\\clearpage",
+        "\\subsection{Processional and Service Equipment}",
         render_plate_block(plates_by_id["pc-plt-06-service"], art_by_id["pc-art-06-service-cruets-bells"]),
-        *[render_object_entry(o, objects, "general-reader") for o in objs_by_ids(service_non_incense, "general_reader")],
+        *[render_object_entry(o, objects, "general-reader", gen_ids) for o in objs_by_ids(plate6_ids, "general_reader")],
         "\\clearpage",
+        "\\subsection{Incense Equipment}",
         render_plate_block(plates_by_id["pc-plt-07-incense"], art_by_id["pc-art-07-incense-set"]),
-        *[render_object_entry(o, objects, "general-reader") for o in objs_by_ids(incense_ids, "general_reader")],
+        *[render_object_entry(o, objects, "general-reader", gen_ids) for o in objs_by_ids(plate7_ids, "general_reader")],
     ])
 
     outputs[gen_dir / "30-vesture-and-communion.tex"] = "\n".join([
         "\\clearpage",
-        "\\section{Vestments, Ministries, and Communion Vessels}",
+        "\\section{Vestments, Ministries, and Sacramental Rites}",
+        "\\subsection{Ordained Vesture at Mass}",
         render_plate_block(plates_by_id["pc-plt-08-vesture-ordained"], art_by_id["pc-art-08-priest-deacon-vesture"]),
-        *[render_object_entry(o, objects, "general-reader") for o in objs_by_ids(ordained_vesture, "general_reader")],
+        *[render_object_entry(o, objects, "general-reader", gen_ids) for o in objs_by_ids(plate8_ids, "general_reader")],
         "\\clearpage",
+        "\\subsection{Choir Dress and Solemn Ceremonial Vesture}",
         render_plate_block(plates_by_id["pc-plt-09-vesture-choir-solemn"], art_by_id["pc-art-09-black-cassock-surplice-cope"]),
-        *[render_object_entry(o, objects, "general-reader") for o in objs_by_ids(choir_solemn_vesture, "general_reader")],
+        *[render_object_entry(o, objects, "general-reader", gen_ids) for o in objs_by_ids(plate9_ids, "general_reader")],
         "\\clearpage",
+        "\\subsection{Communion Under Both Kinds, Holy Oils, and the Baptismal Font}",
         render_plate_block(plates_by_id["pc-plt-10-communion-sacramental"], art_by_id["pc-art-10-communion-triduum-vessels"]),
-        *[render_object_entry(o, objects, "general-reader") for o in objs_for_cat("sacramental-adjacent", "general_reader")],
+        *[render_object_entry(o, objects, "general-reader", gen_ids) for o in objs_by_ids(plate10_ids, "general_reader")],
     ])
 
     outputs[gen_dir / "40-postconciliar-continuity.tex"] = "\n".join([
         "\\clearpage",
         "\\section{Continuity with the 1962 Missal and Postconciliar Developments}",
-        render_1962_continuity_table(gen_objs),
+        render_general_reader_continuity(plates_cfg),
         "\\subsection*{Historically Superseded Postconciliar Forms (1967--2011)}",
-        *[render_superseded_entry(o) for o in superseded_all],
+        *[render_superseded_entry(o, "general-reader") for o in superseded_all],
     ])
 
     outputs[gen_dir / "90-apparatus.tex"] = "\n".join([
@@ -1143,9 +1365,9 @@ def build_all_outputs(plates_cfg: dict, art_manifest: dict, objects: dict[str, d
         "\\clearpage",
         render_indexes(gen_objs + superseded_all, plates_by_id),
         "\\clearpage",
-        render_keyed_notes(gen_objs + superseded_all),
+        render_keyed_notes(gen_objs + superseded_all, include_1962_and_sym=True),
         "\\clearpage",
-        render_scope_and_references(plates_cfg, gen_meta, len(gen_objs), len(superseded_all)),
+        render_scope_and_references(plates_cfg, "general-reader", gen_meta, len(gen_objs), len(superseded_all)),
     ])
 
     return outputs
