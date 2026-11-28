@@ -129,11 +129,37 @@ them, without debunking: "tradition relates", "Teresa records". State their
 status once, where they are introduced. Do not stage a skeptic's objection
 the reader did not bring merely to answer it.
 
+Four subtler habits still pull a draft outside the tradition even when the
+obvious hedging verbs are gone:
+
+- **Hostile-seminar and skeptical-prosecution frames.** Do not build a chapter
+  around staged modern critics, "intelligent opponents", or "hostile-reader
+  tests" the reader did not bring, and do not flatter laboratory instruments or
+  modern scientism before confessing God. Answer real difficulties honestly
+  from inside the faith, not from a defense dock.
+- **External third-person institutional voice.** Do not narrate the Church from
+  across the street — "Catholic theology teaches", "Catholic faith refuses",
+  "the Thomist holds", "for the Catholic intelligence" — where natural insider
+  prose says "the Church teaches", "we confess", "St.\ Thomas shows".
+- **Modern scolding of saints and arm's-length hagiography sneers.** State a
+  saint's human limits or a legend's late date plainly and respectfully; do not
+  lecture Fathers from a modern podium or dismiss pious memory as "dramatic
+  embroideries" or "legendary varnish".
+- **Defensive profile-guardrail leaks.** Never paste an internal profile
+  guardrail verbatim into body prose as a nervous caveat (for example,
+  interrupting a meditation to remind the reader that two Gospels use different
+  Greek verbs, or opening doctrinal chapters with a roll call of what the dogma
+  is *not*).
+
 These rules were first set for the Claude angelology on 30 September 2026.
 On 16 October 2026 the maintainer extended them to all faith and theology
 work, after a series of essays on the last things had organised itself around
 what was not defined
 (`src/claude/articles/faith/four-last-things-shared/cold-review-2026-10-16.md`).
+On 28 November 2026 a corpus-wide cold review of all twenty-seven Gemini
+publications found those four subtler failures recurring across articles,
+biographies, handbooks, treatises, propers, and dictionaries despite literal
+avoidance of the banned verbs above, and these rules were tightened accordingly.
 
 Three things this rule does not touch, each of them already required by the
 evidence standard below:
@@ -369,9 +395,22 @@ antithesis reported as the source's.
   as a metaphor, and
   "reading" for one of a study's interpretations, which collides with the
   Mass's own readings. Write "the Mass", "the texts", "the Collect", "this
-  interpretation", or the Father's name. Terms of art the subject needs —
-  Introit, Secret, pericope, anagogical, hypostatic union — stay, explained
-  once where they first matter. Apparatus may use the precise term.
+  interpretation", or the Father's name. Do not treat this list as a regex to
+  route around by substring while filling prose with second-wave AI or seminar
+  jargon — "load-bearing", "burden-bearing", "horizon", "architecture",
+  "seam", "ledger", "guardrail", "luminous distinction", "austere equilibrium",
+  "two opposite distortions", "sevenfold organism", "handling boundary",
+  "spatial coordination". Keep internal repository, digitization, pipeline, and
+  QA vocabulary out of **every** reader-facing surface — body prose, endnotes,
+  web alt text, scope appendices, and *References* alike: never print strings
+  such as "Prepared with AI assistance", "tracked source library", "repository
+  source library", "Cataloged bibliographic reference", "Cataloged metadata
+  record", "eBible `latVUC`", "Unicode CSV", "raw OCR", "raw tokens", "schema
+  checks", "build checks", "web conversion review", "normalized to 8-bit
+  grayscale", or "without baked inscriptions". Cite published editions cleanly
+  as a book does. Terms of art the subject needs — Introit, Secret, pericope,
+  anagogical, hypostatic union — stay, explained once where they first matter.
+  Apparatus may use the precise scholarly term, never repository mechanics.
 - **Say it once.** Do not paraphrase a quotation the reader has just read,
   restate a thesis in a lead, a closer and a summary, or carry a phrase from
   section to section as a refrain. A closing comparison compares; it does not
@@ -434,17 +473,23 @@ each section with the same "Counsel for the week", and missed the strongest
 things its own sources said. The record is the primer's
 `research/cold-review.md`.
 
-Teaching and devotional works (handbooks, studies, homilies, biographies,
-articles of faith) are held to these tests as well:
+All reader-facing publications — handbooks, studies, homilies, biographies,
+articles, textbooks, theological treatises, monographs, and illustrated
+reference dictionaries — are held to these tests as well (no genre is exempt
+from human, intelligible Catholic prose):
 
 - **Write to a person.** The reader is a believer who wants to understand
   and to pray, not a reviewer checking the production. Every body sentence
   is written to that person, and the vocabulary that exists for the audit
-  stays in the apparatus ([Use the reader's words](#say-what-the-texts-say-plainly)).
-- **Translate in the sentence.** Latin is rendered where it stands, as a good
-  book does: the Mass opens *Ad te levavi*, "To thee have I lifted up my
-  soul." Never print a label such as "(gloss: …)". Who made a translation
-  is recorded once, in the scope appendix or the references.
+  stays out of reader surfaces ([Use the reader's words](#say-what-the-texts-say-plainly)).
+- **Translate in the sentence and expand abbreviations.** Latin and Greek are
+  rendered where they stand, as a good book does: the Mass opens *Ad te levavi*,
+  "To thee have I lifted up my soul." Never print a label such as "(gloss: …)".
+  Expand every unfamiliar abbreviation (`GIRM`, `DS`, `CIC`, `CCEO`, `CCC`,
+  `ST`, `OLM`, `EMHC`) on first use inside every independent edition, never
+  assuming a reader consulted a companion volume or final page, and never use
+  one acronym for two works. Who made a translation is recorded once, in the
+  scope appendix or the references.
 - **Cite like a book.** In the body a quotation carries its author and work
   with the place, in a short form ("St Leo the Great, Sermon 21 on the
   Nativity"). Edition, translator, page and the status of a text go to the
@@ -468,26 +513,32 @@ articles of faith) are held to these tests as well:
   making a verbal claim. Luke describes a parallel action with different
   Greek verbs in the manger and tomb scenes. A meditation can draw them
   together without claiming that Luke marked the likeness with a repeated word.
-- **Teach in order.** Lead from what the reader knows to what the reader
-  does not: introduce a term, a figure or a practice before relying on it,
-  let each section prepare the next, and end a part where its teaching ends.
-  A closing template repeated section after section is a form, not teaching;
-  vary the counsel and fold it into the section it belongs to.
+- **Teach in order — concrete before taxonomy.** Lead from what the reader
+  knows to what the reader does not: open in concrete Scripture, liturgy,
+  history, or lived reality before introducing abstract systems, Latin triples,
+  or multi-column taxonomies; introduce a term, a figure or a practice before
+  relying on it; let each section prepare the next; and end a part where its
+  teaching ends. Do not stamp identical chapter skeletons, recurring "two
+  opposite distortions" grids, or copy-pasted closing roll calls across every
+  chapter or volume in a series; vary the structure and fold practical counsel
+  into the section it belongs to.
 - **Weigh the subject.** The coming of God in the flesh, judgment, the
   sacraments and the poor are written of with the seriousness the Church
   gives them. A particular year's dates, calendar arithmetic and legal
   mechanics stay out of passages meant for reflection, and appear where the
   reader will use them: a table, a short note, the appendix.
 - **Read it aloud.** A paragraph should read well aloud from a lectern or at
-  a family table. If it would not, it is not finished.
+  a family table. Habitual 45-word periodic chains, piled em-dashes, stacked
+  inline rubric codes, and verbless fragments fail read-aloud even when
+  grammatically valid. If it would not read aloud cleanly, it is not finished.
 - **Let the work disappear.** The book does not narrate itself: no "this
   book has followed", "this book's thread", "in these pages", "the next
-  chapter is about", and few section-number references in running prose. A
-  link between two places is made by the thing itself (the manger, the
-  bread, the verse), not by pointing at the plan. Cross-references belong
-  where the reader is sent to use something (a table, a prayer, an
-  examination). Other publications are listed in the references, not
-  advertised in the body.
+  chapter is about", and few section-number or syllabus references ("as we saw
+  in Lesson 2") in running prose. A link between two places is made by the
+  thing itself (the manger, the bread, the verse), not by pointing at the plan.
+  Cross-references belong where the reader is sent to use something (a table,
+  a prayer, an examination). Other publications are listed in the references,
+  not advertised in the body.
 - **Let the source have the last word.** Do not follow a quotation with a
   maxim that restates it ("The one who was born by the road is the Way.").
   If the Father has said it, stop; if the point needs saying, say what the
@@ -503,16 +554,25 @@ register defect under the same criterion. When sections of a longer work are
 drafted separately, run a whole-volume harmonization pass before review to give
 each major quotation one canonical home (rather than repeating full block
 quotations across chapters), unify biblical book-naming conventions and divine
-pronoun style, and standardize quotation environments and attributions. A
-teaching or devotional work also has a reader review before release: a reviewer
-who has not seen the production reads the work as its reader would and reports
-flat, stilted, repetitive or machine-register passages, and missed moments the
-sources offered, by section.
+pronoun style, and standardize quotation environments and attributions. Every
+new or substantially revised reader-facing publication — across all genres —
+also undergoes an independent blind-reader cold review before release: a
+reviewer who has not seen the authoring conversation reads the whole work
+(body, endnotes, web alt text, scope appendix, and *References*) as its
+intended Catholic reader would and reports defects across four mandatory axes:
+(1) AI-jargon and internal audit/pipeline leakage, (2) apologizing to a
+perceived secular audience or defensive hedging, (3) authentic Catholic voice,
+and (4) pedagogy, read-aloud cadence, and missed moments the sources offered,
+by exact file and line.
 The second Advent draft, written to these tests, cleared the ledger
 vocabulary but drew 126 findings from its blind reader, chiefly self-narration,
 restating maxims, research voice in history and law, a confession counsel given
 four ways, and a Collect whose English did not translate its Latin; the record is
-the primer's `research/cold-review.md`.
+the primer's `research/cold-review.md`. On 28 November 2026 a blind-reader
+verification pass after remediating all twenty-seven Gemini publications caught
+residual appendix/pipeline leaks, unexpanded acronyms, and an accidental ICEL
+quotation that initial authoring passes had missed, confirming why blind review
+remains mandatory for every genre.
 
 ## Illustration and page composition
 

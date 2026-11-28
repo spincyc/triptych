@@ -1710,6 +1710,61 @@ def _nonempty(path: Path) -> bool:
     return bool(text.strip())
 
 
+READER_HYGIENE_PATTERNS: tuple[tuple[str, re.Pattern[str]], ...] = (
+    ("reader-facing gloss label \"(gloss: …)\"; translate in the sentence",
+     re.compile(r"\(\s*gloss\s*:", re.I)),
+    ("internal AI/pipeline leakage in reader-facing TeX",
+     re.compile(
+         r"\bPrepared with AI assistance\b"
+         r"|\bwithout baked inscriptions\b"
+         r"|\btext-free monochrome PNG\b"
+         r"|\bPNG bases?\b"
+         r"|\bnormalized to 8-bit grayscale\b"
+         r"|\b(?:schema|build) checks?\b"
+         r"|\bweb conversion review\b"
+         r"|\bweb-edition(?:,\s*and)?\s+print checks?\b"
+         r"|\bCataloged (?:bibliographic reference|metadata records?)\b"
+         r"|\braw (?:whitespace |source )?tokens\b"
+         r"|\b(?:Unchecked leads|Unverified loci|unextracted GIRM)\b",
+         re.I,
+     )),
+)
+
+
+def reader_surface_hygiene(root: Path, record: dict) -> list[str]:
+    """Refuse unmistakable pipeline/audit leaks and `(gloss: ...)` labels in any genre.
+
+    Applied across every publication kind during content checks (`editorial.md`,
+    "Use the reader's words" & "Write to the reader with gravity and wonder").
+    Only patterns verified to have zero false positives across all providers
+    belong here; prose judgment remains with independent blind review.
+    """
+    if record.get("source_format") not in {"latex", "structured"}:
+        return []
+    root = Path(root).resolve()
+    closure, _ = _literal_closure(root, record)
+    common = (root / "src" / "common").resolve()
+    errors: list[str] = []
+    for path in sorted(closure):
+        resolved = path.resolve()
+        if resolved.suffix != ".tex" or resolved.is_relative_to(common):
+            continue
+        if resolved.name in {"format.tex", "generation-metadata.tex"} or set(resolved.parts) & AUDIT_DIRS:
+            continue
+        if not resolved.is_file():
+            continue
+        text = resolved.read_text(encoding="utf-8", errors="ignore")
+        rel = resolved.relative_to(root).as_posix()
+        for line_number, line in enumerate(text.splitlines(), 1):
+            clean = re.sub(r"(?<!\\)((?:\\\\)*)%[^\n]*", r"\1", line)
+            for label, pattern in READER_HYGIENE_PATTERNS:
+                hit = pattern.search(clean)
+                if hit:
+                    errors.append(f"{label} ({hit.group(0)!r}) at {rel}:{line_number}")
+                    break
+    return list(dict.fromkeys(errors))
+
+
 def _content_checks(root: Path, record: dict) -> list[str]:
     errors = []
     roles = {}
@@ -1765,6 +1820,7 @@ def _content_checks(root: Path, record: dict) -> list[str]:
         errors.extend(checker.check(root, record))
     except ModuleNotFoundError as exc:
         errors.append(f"owning source-structure validator is unavailable: {module_name}: {exc}")
+    errors.extend(reader_surface_hygiene(root, record))
     return errors
 
 

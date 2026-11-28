@@ -169,4 +169,7 @@ declares its title-page fields and section lists rather than writing
 The thesis must be answered from exact, fit-for-purpose sources; serious
 counterarguments and uncertainties must receive fair treatment; theological and
 legal authority levels must remain distinct; and every legal conclusion must be
-reproducible from the identified law, jurisdiction, facts, and date.
+reproducible from the identified law, jurisdiction, facts, and date. Apply the
+universal Catholic-voice, plain-prose, pedagogy, and blind-reader cold-review
+standards in `guidance/editorial.md` across the entire article, including
+textbooks, scope appendices, and references.

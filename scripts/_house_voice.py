@@ -528,6 +528,24 @@ RULES: tuple[tuple[str, re.Pattern, bool], ...] = (
               r"(?:\bby design\b|\bcompilers?['’]s? (?:intention|intent"
               r"|design|purpose)\b|\bintention of the compilers?\b)"),
      False),
+    # Production, QA, and digitization pipeline leakage found across non-proper
+    # and proper reader surfaces during the 2026-11-28 Gemini corpus cold
+    # review (`guidance/editorial.md`, "Use the reader's words"). Every phrase
+    # here is an internal build/pipeline/QA artifact that never appears in
+    # ordinary Catholic theological, historical, or liturgical prose.
+    ("internal production or digitization pipeline is named",
+     _pattern(r"\bPrepared with AI assistance\b"
+              r"|\bwithout baked inscriptions\b"
+              r"|\btext-free monochrome PNG\b"
+              r"|\bnormalized to 8-bit grayscale\b"
+              r"|\b(?:schema|build) checks?\b"
+              r"|\bweb conversion review\b"
+              r"|\bweb-edition(?:,\s*and)? print checks?\b"
+              r"|\bCataloged (?:bibliographic reference|metadata records?)\b"
+              r"|\braw (?:whitespace |source )?tokens\b"
+              r"|\b(?:Unchecked leads|Unverified loci|unextracted GIRM)\b"
+              r"|\bnot collated offline\b"
+              r"|\bsecondary-2002\b"), False),
 )
 
 # A bold run-in label that counts the guide's own bounds. The profile: "A

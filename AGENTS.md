@@ -152,6 +152,7 @@ During research and drafting:
 - update the repository-owned source and research records required by the profile;
 - cite only sources actually used and do not invent a search, verification event, quotation, attribution, doctrine, law, or historical fact;
 - keep third-party quotations focused, record their known rights status, and comply with copyright and redistribution limits;
+- write from within the Catholic tradition in plain, read-aloud, pedagogically ordered prose free of AI jargon, secular-audience apologetics, and internal pipeline/audit leakage across body, notes, web alt text, scope appendices, and references, and complete an independent blind-reader cold review before release under `guidance/editorial.md`;
 - never put credentials, tokens, hostnames, usernames, machine-specific paths, network addresses, hardware identifiers, or session identifiers into tracked sources or metadata.
 
 When legal rules, current discipline, translations, software, or other mutable facts matter, verify their present state. Canon-law work must name the governing body of law, jurisdiction, promulgating authority, effective or as-of date, and material amendments or authentic interpretations. It remains a study aid, not legal advice.

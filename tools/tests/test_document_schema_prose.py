@@ -112,6 +112,29 @@ class ProseChecks(unittest.TestCase):
         self.assertEqual([], check(self.root, record))
         self.assertEqual(["Assess source fidelity and fairness."], editorial_requirements(record))
 
+    def test_universal_reader_surface_hygiene_refuses_pipeline_leaks_and_gloss(self):
+        from _document_schema import reader_surface_hygiene
+
+        record = self.record()
+        record["source_format"] = "latex"
+        record["outputs"] = [{"id": record["id"], "role": "canonical", "entrypoint": "main.tex",
+                              "source_path": f"{record['source_dir']}/main.tex"}]
+        self.put(record, "main.tex",
+                 "\\begin{document}\n"
+                 "% Prepared with AI assistance in a comment is ignored.\n"
+                 "The drawings are normalized to 8-bit grayscale on white stock.\n"
+                 "The Mass opens \\textit{Ad te levavi} (gloss: to thee I have lifted up).\n"
+                 "\\end{document}\n")
+        errors = reader_surface_hygiene(self.root, record)
+        self.assertTrue(any("pipeline leakage" in e for e in errors), errors)
+        self.assertTrue(any("gloss label" in e for e in errors), errors)
+        self.put(record, "main.tex",
+                 "\\begin{document}\n"
+                 "Original monochrome graphite illustrations accompany the entries.\n"
+                 "The Mass opens \\textit{Ad te levavi}, ``To thee have I lifted up my soul.''\n"
+                 "\\end{document}\n")
+        self.assertEqual([], reader_surface_hygiene(self.root, record))
+
 
 if __name__ == "__main__":
     unittest.main()

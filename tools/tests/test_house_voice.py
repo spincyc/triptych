@@ -245,6 +245,44 @@ class TheDefectIsRefused(unittest.TestCase):
                 self.assertIn("a run-in label prints the discipline",
                               refused(text))
 
+    def test_internal_production_or_pipeline_leakage_is_refused(self):
+        # 2026-11-28 Gemini corpus cold review (`guidance/editorial.md`,
+        # "Use the reader's words"): QA, image-production, and pipeline tokens
+        # never belong in reader prose.
+        for text in (
+                "Prepared with AI assistance for Catholic study.",
+                "Monochrome graphite drawings without baked inscriptions "
+                "normalized to 8-bit grayscale on white stock.",
+                "Internal editorial checking, schema checks, and web "
+                "conversion review have been completed.",
+                "Cataloged metadata records summarize the conciliar decree.",
+                "Spoken delivery spans 1,450 raw source tokens.",
+                "The 2002 Missal text was not collated offline against "
+                "secondary-2002 printings.",
+                "Unchecked leads and unextracted GIRM paragraphs remain open."):
+            with self.subTest(text=text[:40]):
+                self.assertIn(
+                    "internal production or digitization pipeline is named",
+                    refused(text))
+
+    def test_ordinary_book_and_edition_prose_survives_pipeline_rule(self):
+        # Companion negative cases (`guidance/editorial.md`: add a rule only
+        # with the prose it must not refuse).
+        for text in (
+                "Original monochrome graphite illustrations on a white ground "
+                "accompany the entries.",
+                "St. Augustine checks the Donatist argument at its root.",
+                "No external specialist, theological, canonical, or "
+                "ecclesiastical approval is claimed.",
+                "Recent papal encyclicals are summarized by official date and "
+                "paragraph without verbatim quotation.",
+                "The homily runs to 1,447 spoken words, about eleven minutes "
+                "at a measured parish pace.",
+                "The 1962 Missal and the 2008 third typical edition are cited "
+                "by official title and date."):
+            with self.subTest(text=text[:40]):
+                self.assertEqual([], refused(text))
+
 
 class TheSelfNarrationOfOneStudyIsRefused(unittest.TestCase):
     """The forms STU-001 found that the screen passed, 2026-10-16.

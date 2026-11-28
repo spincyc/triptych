@@ -57,7 +57,10 @@ catalog names the treatise and inherited provenance.
 
 ## Profile gate
 
-After a shared change, validate the treatise, at-a-glance companion, and every
+The universal voice, plain-prose, pedagogical, and blind-reader cold-review
+rules in `guidance/editorial.md` apply to both the treatise and the at-a-glance
+companion (including expanding abbreviations and Latin terms cleanly for each
+independent edition). After a shared change, validate the treatise, at-a-glance companion, and every
 ritual guide importing an affected summary. Confirm source identity, contents
 and appendix destinations, readable tables, one provenance display, and agreement
 between every summary and its full treatment. For a requested print export,

@@ -217,7 +217,9 @@ appendices must agree. Every article of the two question ranges appears once
 in the census with its determination and grade; every comparative order row
 carries a locus read at its source; every grade has a stated basis; every
 quotation has an identified witness and locus; every received prayer
-reproduces an identified witness; and independent theological review is
+reproduces an identified witness; universal plain-prose, pedagogical, and
+blind-reader cold-review rules in `guidance/editorial.md` apply to every
+chapter, appendix, and reference entry; and independent theological review is
 claimed only when recorded.
 
 ### Schema and witness notes

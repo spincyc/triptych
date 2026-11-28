@@ -100,7 +100,11 @@ leaf keeps `research/guide-map.md`, `research/source-bindings.toml`,
 
 Alpha publication follows the six repository-wide concerns (source integrity,
 rights and lawful distribution, safety, reproducibility and artifact identity,
-mechanical validity, and basic visual usability). A bounded alpha release must
+mechanical validity, and basic visual usability), together with the universal
+Catholic-voice, plain-prose, pedagogy, and blind-reader cold-review rules in
+`guidance/editorial.md` (no QA/SOP/image-pipeline jargon in entries, intros,
+scope notes, or web alt text, and no unexpanded or colliding acronyms in any
+derived edition). A bounded alpha release must
 state its checked corpus boundary honestly in `remaining-gaps.md` and the
 terminal scope appendix without placeholder prose or unverified completeness
 claims. Web editions must provide object-level alt text, reading order, and
