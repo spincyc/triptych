@@ -1,0 +1,66 @@
+% Gemini biblical translation histories: shared typesetting primitives.
+% Presentation only; historical and evidentiary judgments live in each leaf.
+
+\setcounter{tocdepth}{1}
+\setlength{\emergencystretch}{2.2em}
+
+\widowpenalty=10000
+\clubpenalty=10000
+\displaywidowpenalty=10000
+
+% Semantic title formatting for ancient, patristic, conciliar, and critical works.
+\newcommand{\work}[1]{\textit{#1}}
+
+% Opening thesis prose without a wrapper box or rhetorical meta-label.
+\newcommand{\historythesis}[1]{#1\par}
+
+% Claim-local evidentiary caution frame (also recognized by web-shim.tex).
+\newcommand{\witnesslimit}[1]{%
+  \begin{studyframe}\small #1\end{studyframe}}
+
+% Structured witness and official-act frames for representative dossiers.
+\newcommand{\witnessrecord}[3]{%
+  \begin{studyframe}\small
+    \textbf{Witness:} #1\par
+    \textbf{What it establishes:} #2\par
+    \textbf{Limit:} #3
+  \end{studyframe}}
+
+\newcommand{\statusframe}[3]{%
+  \begin{studyframe}\small
+    \textbf{Act or record:} #1\par
+    \textbf{Historical result:} #2\par
+    \textbf{Boundary:} #3
+  \end{studyframe}}
+
+% Dated orientation timeline distinguishing events, witnesses, editions, and acts.
+\newenvironment{accounttimeline}
+{\footnotesize
+ \renewcommand{\arraystretch}{1.12}%
+ \begin{longtable}{>{\bfseries\raggedright\arraybackslash}p{0.15\linewidth}
+                   >{\raggedright\arraybackslash}p{0.35\linewidth}
+                   >{\raggedright\arraybackslash}p{0.26\linewidth}
+                   >{\raggedright\arraybackslash}p{0.15\linewidth}}
+\toprule
+\textbf{Date} & \textbf{Event or act} & \textbf{Witness or edition} & \textbf{Status}\\
+\midrule
+\endhead
+\bottomrule
+\endlastfoot}
+{\end{longtable}}
+\newcommand{\timelineevent}[4]{#1 & #2 & #3 & #4\\}
+
+% Evidence-layer key for the terminal scope appendix.
+\newenvironment{evidencekey}
+{\small
+ \renewcommand{\arraystretch}{1.12}%
+ \begin{longtable}{>{\bfseries\raggedright\arraybackslash}p{0.11\linewidth}
+                   >{\raggedright\arraybackslash}p{0.82\linewidth}}
+\toprule
+\textbf{Class} & \textbf{Meaning}\\
+\midrule
+\endhead
+\bottomrule
+\endlastfoot}
+{\end{longtable}}
+\newcommand{\evidenceclass}[2]{#1 & #2\\}

@@ -1,0 +1,20 @@
+% Leaf-local preamble for the Gemini monograph on the Holy Rosary.
+% The theology-reference-v1 document type in publication.toml owns the skeleton.
+
+\usepackage{graphicx}
+
+% Restrained typographic framing for plate captions and Scripture excerpts.
+\newenvironment{platecaption}{%
+  \par\vspace{0.35em}\begingroup\footnotesize\setlength{\parskip}{0.3em}%
+}{%
+  \par\endgroup\vspace{0.6em}%
+}
+
+\newcommand{\scripturequote}[2]{%
+  {\small\begin{quote}\textit{#1} (#2)\end{quote}}%
+}
+
+% Enables monochrome graphite plates and TikZ overlays in the print PDF.
+% Web conversion takes the \else branch (guidance/web-editions.md),
+% delivering complete accessible textual equivalents for every plate.
+\def\TriptychPrintEdition{}

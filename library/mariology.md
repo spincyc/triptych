@@ -12,11 +12,11 @@
 
 ## Prayer and Devotion
 
-| Publication | ChatGPT | Claude | Focus |
-| --- | --- | --- | --- |
-| **The Angelus: Incarnation Remembered Through the Day** | [PDF](../pdf/gpt/theology/mariology/angelus.pdf) · [Read](../web/gpt/theology/mariology/angelus.html) | — | The received Latin and historical English prayer, its scriptural and doctrinal structure, composite history, daily rhythm, and current discipline. |
-| **The Regina Coeli: Easter Joy with the Mother of the Risen Lord** | [PDF](../pdf/gpt/theology/mariology/regina-coeli.pdf) · [Read](../web/gpt/theology/mariology/regina-coeli.html) | — | The received Latin and historical English prayer, medieval antiphon, Easter theology, seasonal practice, and current discipline. |
-| **The Holy Rosary: The Gospel Contemplated with Mary** | [PDF](../pdf/gpt/theology/mariology/rosary.pdf) · [Read](../web/gpt/theology/mariology/rosary.html) | [PDF](../pdf/claude/theology/mariology/rosary.pdf) · [Read](../web/claude/theology/mariology/rosary.html) | Biblical, doctrinal, patristic, historical, and spiritual exposition of the Rosary's twenty mysteries. |
+| Publication | ChatGPT | Claude | Gemini | Focus |
+| --- | --- | --- | --- | --- |
+| **The Angelus: Incarnation Remembered Through the Day** | [PDF](../pdf/gpt/theology/mariology/angelus.pdf) · [Read](../web/gpt/theology/mariology/angelus.html) | — | — | The received Latin and historical English prayer, its scriptural and doctrinal structure, composite history, daily rhythm, and current discipline. |
+| **The Regina Coeli: Easter Joy with the Mother of the Risen Lord** | [PDF](../pdf/gpt/theology/mariology/regina-coeli.pdf) · [Read](../web/gpt/theology/mariology/regina-coeli.html) | — | — | The received Latin and historical English prayer, medieval antiphon, Easter theology, seasonal practice, and current discipline. |
+| **The Holy Rosary: The Gospel Contemplated with Mary** | [PDF](../pdf/gpt/theology/mariology/rosary.pdf) · [Read](../web/gpt/theology/mariology/rosary.html) | [PDF](../pdf/claude/theology/mariology/rosary.pdf) · [Read](../web/claude/theology/mariology/rosary.html) | [PDF](../pdf/gemini/theology/mariology/rosary.pdf) · [Read](../web/gemini/theology/mariology/rosary.html) | Biblical, doctrinal, patristic, historical, and spiritual exposition of the Rosary's twenty mysteries (with illustrated mystery plates in the Gemini edition). |
 
 ## Apparitions and Ecclesial Judgment
 

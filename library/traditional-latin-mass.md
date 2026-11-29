@@ -12,11 +12,11 @@ The 1962 Missal and Breviary are the books studied here. The Mass is also known 
 
 ## Core and Reference Works
 
-| Publication | ChatGPT | Claude | Focus |
-| --- | --- | --- | --- |
-| **The Ordinary and Order of the Mass** | [PDF](../pdf/gpt/liturgy/roman-rite/1962/ordinary/00-ordinary-of-the-mass.pdf) · [Read](../web/gpt/liturgy/roman-rite/1962/ordinary/00-ordinary-of-the-mass.html) | [PDF](../pdf/claude/liturgy/roman-rite/1962/ordinary/00-ordinary-of-the-mass.pdf) · [Read](../web/claude/liturgy/roman-rite/1962/ordinary/00-ordinary-of-the-mass.html) | Stable texts, ritual sequence, and theological exposition. |
-| **Assembling the Mass** | [PDF](../pdf/gpt/liturgy/roman-rite/1962/reference/assembling-the-mass.pdf) · [Read](../web/gpt/liturgy/roman-rite/1962/reference/assembling-the-mass.html) | [PDF](../pdf/claude/liturgy/roman-rite/1962/reference/assembling-the-mass.pdf) · [Read](../web/claude/liturgy/roman-rite/1962/reference/assembling-the-mass.html) | Calendar, precedence, Mass classes, formularies, and commemorations. |
-| **The 1962 Roman Calendar** | [PDF](../pdf/gpt/liturgy/roman-rite/1962/reference/liturgical-calendar.pdf) · [Read](../web/gpt/liturgy/roman-rite/1962/reference/liturgical-calendar.html) | [PDF](../pdf/claude/liturgy/roman-rite/1962/reference/liturgical-calendar.pdf) · [Read](../web/claude/liturgy/roman-rite/1962/reference/liturgical-calendar.html) | Construction history and complete recurring universal and United States inventories. |
+| Publication | ChatGPT | Claude | Gemini | Focus |
+| --- | --- | --- | --- | --- |
+| **The Ordinary and Order of the Mass** | [PDF](../pdf/gpt/liturgy/roman-rite/1962/ordinary/00-ordinary-of-the-mass.pdf) · [Read](../web/gpt/liturgy/roman-rite/1962/ordinary/00-ordinary-of-the-mass.html) | [PDF](../pdf/claude/liturgy/roman-rite/1962/ordinary/00-ordinary-of-the-mass.pdf) · [Read](../web/claude/liturgy/roman-rite/1962/ordinary/00-ordinary-of-the-mass.html) | — | Stable texts, ritual sequence, and theological exposition. |
+| **Assembling the Mass** | [PDF](../pdf/gpt/liturgy/roman-rite/1962/reference/assembling-the-mass.pdf) · [Read](../web/gpt/liturgy/roman-rite/1962/reference/assembling-the-mass.html) | [PDF](../pdf/claude/liturgy/roman-rite/1962/reference/assembling-the-mass.pdf) · [Read](../web/claude/liturgy/roman-rite/1962/reference/assembling-the-mass.html) | [PDF](../pdf/gemini/liturgy/roman-rite/1962/reference/assembling-the-mass.pdf) · [Read](../web/gemini/liturgy/roman-rite/1962/reference/assembling-the-mass.html) | Calendar, precedence, Mass classes, formularies, and commemorations. |
+| **The 1962 Roman Calendar** | [PDF](../pdf/gpt/liturgy/roman-rite/1962/reference/liturgical-calendar.pdf) · [Read](../web/gpt/liturgy/roman-rite/1962/reference/liturgical-calendar.html) | [PDF](../pdf/claude/liturgy/roman-rite/1962/reference/liturgical-calendar.pdf) · [Read](../web/claude/liturgy/roman-rite/1962/reference/liturgical-calendar.html) | — | Construction history and complete recurring universal and United States inventories. |
 
 <a id="seasonal-primers"></a>
 
