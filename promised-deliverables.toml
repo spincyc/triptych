@@ -1,6 +1,39 @@
 schema_version = 1
 
 [[deliverables]]
+id = "claude-1962-02-advent-2026-12-06"
+owner = "PROJECT-WORK.md"
+promise = "Complete the Claude 1962 Second Sunday of Advent (02) proper-study workflow for Sunday 6 December 2026: produce the expansive study, concise study and homily with independent cold reviews and their web readers, publish to main and verify the deployment."
+state = "in_progress"
+
+  [[deliverables.requirements]]
+  id = "claude-02-authorized"
+  criterion = "The production plan records the maintainer's one-provider authorization for the exact Claude 02 identity."
+  status = "pass"
+  evidence = ["guidance/liturgy/propers-production-plan.md"]
+  check = "contains"
+  path = "guidance/liturgy/propers-production-plan.md"
+  needle = "- Authorized 2026-11-29: provider `claude`, identity `liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent`."
+
+  [[deliverables.requirements]]
+  id = "claude-02-native-acceptance"
+  criterion = "A real proper-study version-20 run for provider claude, identity liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent, date 2026-12-06, audience adult parish assembly, reaches ACCEPTED with every required fresh cold review, and its results are archived in the leaf with a cycles record."
+  status = "open"
+  evidence = ["PROJECT-WORK.md"]
+
+  [[deliverables.requirements]]
+  id = "claude-02-reviewed-publications"
+  criterion = "The expansive study, concise study and homily sources pass their gates and reviews; the web reader conversion is reviewed and current; the catalog, inventories and release records are current and the publication gates pass."
+  status = "open"
+  evidence = ["PROJECT-WORK.md"]
+
+  [[deliverables.requirements]]
+  id = "claude-02-main-and-pages"
+  criterion = "The validated work reaches origin/main after the deploy gates pass locally, the Pages run (build, print-compile and deploy) succeeds, and the live reader routes match the local site build."
+  status = "open"
+  evidence = ["PROJECT-WORK.md"]
+
+[[deliverables]]
 id = "gemini-creature-before-god-2026-11-28"
 owner = "PROJECT-WORK.md"
 promise = "Author independent Gemini versions of all five The Creature Before God faith essays (Ontological Vertigo, The Due Return, At the End of Every Why, Against the Instrumentalists, and In Defense of the Particular), conduct independent read-only cold reviews and full remediation for each essay, harmonize across the five-essay series, update library/faith.md, Gemini source inventories, browser products, release bindings, and corpus index, verify all content/print/web/site gates on clean HEAD, and rebase/reconcile/push to origin/main."

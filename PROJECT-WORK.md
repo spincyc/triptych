@@ -5,7 +5,21 @@ This is Triptych's provider-neutral operational memory. Read it together with
 handoff, and before reporting completion. “Published,” “built,” “committed,”
 “pushed,” “review copy,” and “complete” are different states.
 
-Last reconciled: 2026-11-28.
+Last reconciled: 2026-11-29.
+
+## Claude 1962 Second Sunday of Advent, 2026-12-06
+
+<!-- promised-deliverable: claude-1962-02-advent-2026-12-06 -->
+
+**In progress: authorized; seeding.** On 2026-11-29 the maintainer asked for
+the Claude 1962 proper-study documents for the upcoming Second Sunday of
+Advent, with publication to `main` on completion. Sunday, 6 December 2026 is
+the Second Sunday of Advent, permanent identity `02`,
+`liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent`. The
+computed calendar also lists St Nicholas; the dated context settles whether
+he is commemorated. The production plan records the one-provider
+authorization. This is an independent Claude production; no other provider
+has a leaf for this identity.
 
 ## Gemini *The Creature Before God* trilogy and companion essays, 2026-11-28
 
