@@ -45,3 +45,19 @@ The homily develops the studies' interpretation “Will the Lord himself enter t
 The silent reading led to shortening the opening report and clarifying which man will go to the cross. The application was checked against the recent First Sunday of Advent and last two Sundays of the previous liturgical year's homilies. Here a parishioner can stay beside someone who wants to speak about dying even when there is no better news about recovery. The question John sends and the blessing he receives allow the visitor to see what can still be hoped for when a cure no longer seems possible. The application and the relation between Gregory's explanation, Paul's appeal to the strong and the prayer after Communion are the homily's own.
 
 The homily entrypoint is current and the three-output source manifest, homily components, content preflight and workflow provenance passed. The homily's own web conversion retained the speech, its ending, the delivery note and the five references.
+
+## Source output validation
+
+The content-phase schema check ran the owning validators and found zero errors for one publication with three outputs. The three entrypoints agree with their declared component order. The document-type currentness check passed for all three and for the two forms of the generated chronology. All three entrypoints include the shared generation metadata. The workflow's comparison of accepted and current review inputs found all four reviews current: research iteration 2, expansive study iteration 1, concise study iteration 1 and homily iteration 0.
+
+At this stage the content identity covered 28 inputs and the evidence identity covered 216. The source identities reported by `tools/document-schema identities` were:
+
+| Identity | SHA-256 |
+| --- | --- |
+| Content | `5fd3d9f36b6d0a9f006c4259cc5574a286a71231f5a1223f29e395db0f9651fe` |
+| Evidence | `0b92c4e07a7b4d691564701ed95999c0be6b3de3998b2707dc17fffa566cc000` |
+| Expansive study (`main.tex`) | `e2cddecfac7d03d0c469a273e7d76eda25775bf40f9c72f4120e66b7a824eb69` |
+| Concise study (`synthesis.tex`) | `59f91b61a8db710b0711b81f97bfd71fccbc261a769fef49209cc57956625c2d` |
+| Homily (`homily.tex`) | `b1aec1c86d53c949cbe4a40ac391bbfe10a19092f32aabf69a2d193b48eaed2e` |
+
+The request covered source and reader publication. No print export or physical-page inspection was performed.
