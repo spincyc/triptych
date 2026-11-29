@@ -118,6 +118,11 @@
 \newenvironment{dogmasynopsis}[1]{\begin{sourcecard}{Synopsis --- #1}}{\end{sourcecard}}
 % deepstudy is print sizing only and must not add structure.
 \newenvironment{deepstudy}{}{}
+% Pandoc terminates \itshape at the first paragraph break, dropping italics
+% from paragraph 2 onward in multi-paragraph latinproper blocks.  A marker
+% environment lets the converter's Lua filter italicize every paragraph while
+% keeping \textnormal{...} rubric labels upright via <span class="nodecor">.
+\newenvironment{latinproper}{\begin{quote}\begin{triptychitalicblock}}{\end{triptychitalicblock}\end{quote}}
 
 % ------------------------------------------------------------- box-shaped macros
 \newcommand{\witnesslimit}[1]{\begin{studyframe}#1\end{studyframe}}
