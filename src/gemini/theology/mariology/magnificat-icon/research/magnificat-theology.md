@@ -35,9 +35,9 @@ Checked directly against the repository's canonical Bible fragments:
   - **Pseudo-Augustine (attributed *Aug.* in the *Catena*, on v. 48, lines 2509–2517):** *"The lowliness of Mary was made the heavenly ladder, by which God descended upon earth."*
   - **Bede and Theophylact (on v. 51, lines 2622–2632):** *"He hath shewed strength with his arm, i. e. with the very Son of God. For as your arm is that whereby you work, so the arm of God is said to be His Word by whom He made the world"* (Bede); *"in His arm, that is, His incarnate Son"* (Theophylact).
 
-### 1.4 Local Witnesses for St. Joseph, St. John the Baptist, and the Epiphany Predella
+### 1.4 Local Witnesses for St. Joseph, St. John the Baptist, and the Incarnation Predella
 
-Verified directly against local repository witnesses supporting the V4 witness choir and three-arch Incarnation-manifestation predella:
+Verified directly against local repository witnesses supporting the earthly *Deesis* witnesses (St. Joseph and St. John the Baptist) and the historical Incarnation predella (currently the two-arch Annunciation and Baptism in the Jordan cycle, alongside the Presentation and Wedding at Cana scenes studied during the V4 three-arch iteration):
 
 - **St. Joseph the Betrothed:**
   - **St. Ambrose** (*Expositio Evangelii secundum Lucam* II.5–6, 38, local Migne/Wikisource witness `liber-02.wiki`) pairs Joseph and Mary in the economy of the Incarnation as *"justus et virgo: ille, qui Verbum servaret: ista, quae pareret"*, naming Joseph guardian of *"sancti Spiritus templum, uterum mysterii."*
