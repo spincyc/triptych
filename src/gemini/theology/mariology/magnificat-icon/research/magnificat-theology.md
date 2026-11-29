@@ -35,6 +35,22 @@ Checked directly against the repository's canonical Bible fragments:
   - **Pseudo-Augustine (attributed *Aug.* in the *Catena*, on v. 48, lines 2509–2517):** *"The lowliness of Mary was made the heavenly ladder, by which God descended upon earth."*
   - **Bede and Theophylact (on v. 51, lines 2622–2632):** *"He hath shewed strength with his arm, i. e. with the very Son of God. For as your arm is that whereby you work, so the arm of God is said to be His Word by whom He made the world"* (Bede); *"in His arm, that is, His incarnate Son"* (Theophylact).
 
+### 1.4 Local Witnesses for St. Joseph, St. John the Baptist, and the Epiphany Predella
+
+Verified directly against local repository witnesses supporting the V4 witness choir and three-arch Incarnation-manifestation predella:
+
+- **St. Joseph the Betrothed:**
+  - **St. Ambrose** (*Expositio Evangelii secundum Lucam* II.5–6, 38, local Migne/Wikisource witness `liber-02.wiki`) pairs Joseph and Mary in the economy of the Incarnation as *"justus et virgo: ille, qui Verbum servaret: ista, quae pareret"*, naming Joseph guardian of *"sancti Spiritus templum, uterum mysterii."*
+  - **St. Jerome** (on Matt 1:19, inspected local witness `src/sources/works/thomas-aquinas/catena-aurea-in-matthaeum/editions/1842-english-oxford-ccel/passages/jerome-on-matthew-1-19.toml`): *"Or this may be considered a testimony to Mary, that Joseph, confident in her purity, and wondering at what had happened, covered in silence that mystery which he could not explain."*
+- **St. John the Baptist (*Prodromos*) and the Baptism in the Jordan:**
+  - **Visitation & Magnificat trigger:** Luke 1:41–44 (`src/sources/bibles/douay-rheims/chapters/Luke/1.json`, `clementine-vulgate/chapters/Luke/1.json`) records the unborn John leaping at Mary's greeting immediately preceding the *Magnificat*.
+  - **St. Ambrose** (*Exp. Luc.* II.22–23, 83–95, `liber-02.wiki`) explicitly links the Visitation directly to the Jordan Baptism: *"Maria ad Elizabeth, Christus ad Joannem. Denique etiam postea, ut sanctificaret baptismum Joannis, Dominus venit ad baptismum"* and pairs *"Exsultavit Joannes, exsultavit et Mariae spiritus."*
+  - **Pseudo-Augustine** (`Aug., App. Serm. 135.1`, verified local passage `src/sources/works/thomas-aquinas/catena-aurea-in-matthaeum/editions/1842-english-oxford-ccel/passages/03-16-16.toml`, line 790): *"Lastly, that Holy Spirit which was present to Him in the womb, now shone round Him in the water, He who then made Mary pure, now sanctifies the waters."*
+  - **St. Jerome** (verified local passage `src/sources/works/thomas-aquinas/catena-aurea-in-matthaeum/editions/1842-english-oxford-ccel/passages/03-17-17.toml`, line 803): *"The mystery of the Trinity is shewn in this baptism. the Lord is baptized; the Spirit descends in the shape of a dove; the voice of the Father is heard giving testimony to the Son."*
+- **Presentation in the Temple and Wedding Feast at Cana:**
+  - **Presentation (Luke 2:22–35):** Verified in `src/sources/bibles/douay-rheims/chapters/Luke/2.json` (*"a light to the revelation of the Gentiles"*, v. 32); St. Ambrose (*Exp. Luc.* II.56, `liber-02.wiki`) links Exodus 13:2 (*sanctum Domino*) verbatim to Gabriel's Annunciation word in Luke 1:35 (*quod nascetur sanctum*).
+  - **Wedding Feast at Cana (John 2:1–11):** Verified in `src/sources/bibles/douay-rheims/chapters/John/2.json` and `clementine-vulgate/chapters/John/2.json` — Mary's directive *"Whatsoever he shall say to you, do ye"* (v. 5), *"six waterpots of stone"* (v. 6), and *"manifested his glory"* (*manifestavit gloriam suam*, v. 11).
+
 ---
 
 ## 2. Greek Philological Exegesis & Old Testament Matrix (External Critical Research)

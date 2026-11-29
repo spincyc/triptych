@@ -10,13 +10,14 @@
 ## Evidentiary Boundaries
 
 - **Local repository witnesses verified on disk:**
-  - `src/sources/bibles/clementine-vulgate/chapters/Luke/1.json` (Luke 1:35, 46–55)
-  - `src/sources/bibles/douay-rheims/chapters/Luke/1.json` (Luke 1:35, 46–55)
+  - `src/sources/bibles/clementine-vulgate/chapters/Luke/1.json` (Luke 1:35, 41–55) and `chapters/John/2.json` (John 2:1–11)
+  - `src/sources/bibles/douay-rheims/chapters/Luke/1.json` (Luke 1:35, 41–55), `chapters/Luke/2.json` (Luke 2:22–35), and `chapters/John/2.json` (John 2:1–11)
   - `src/sources/works/ambrose/expositio-evangelii-secundum-lucam/editions/1902-csel-32-4-schenkl/passages/ambrose-expositio-lucae-2.26.toml`
-  - `src/sources/works/ambrose/expositio-evangelii-secundum-lucam/editions/2026-09-05-latin-migne-corpus-corporum-web/artifacts/wikisource-liber-ii-4084596e/liber-02.wiki` (Book II, §§26–27)
+  - `src/sources/works/ambrose/expositio-evangelii-secundum-lucam/editions/2026-09-05-latin-migne-corpus-corporum-web/artifacts/wikisource-liber-ii-4084596e/liber-02.wiki` (Book II, §§5–6, 22–23, 26–27, 38, 56, 83–95)
   - `src/sources/works/thomas-aquinas/catena-aurea-in-lucam/editions/1843-1865-english-oxford-composite-ia/passages/ambrose-on-luke-1-46-47.toml`
   - `src/sources/works/thomas-aquinas/catena-aurea-in-lucam/editions/1843-1865-english-oxford-composite-ia/passages/bede-on-luke-1-47.toml`
-  - `src/sources/works/thomas-aquinas/catena-aurea-in-lucam/editions/1843-1865-english-oxford-composite-ia/artifacts/ocr-1455eb5f/source.txt` (lines 2424–2755, treated explicitly as uncollated OCR/Catena witness where not backed by a separate checked passage record)
+  - `src/sources/works/thomas-aquinas/catena-aurea-in-lucam/editions/1843-1865-english-oxford-composite-ia/artifacts/ocr-1455eb5f/source.txt` (lines 2242–2755, 4526–4679, treated explicitly as uncollated OCR/Catena witness where not backed by a separate checked passage record)
+  - `src/sources/works/thomas-aquinas/catena-aurea-in-matthaeum/editions/1842-english-oxford-ccel/passages/jerome-on-matthew-1-19.toml`, `03-16-16.toml`, and `03-17-17.toml`
   - Local museum icon passage witnesses under `src/sources/works/byzantine-and-christian-museum/`, `src/sources/works/icon-museum-and-study-center/`, `src/sources/works/walters-art-museum/`, and `src/sources/works/metropolitan-museum-of-art/`
 - **External scholarly research:** Greek NA28/LXX philology, patristic and medieval texts outside `src/sources/` (Origen *Homilies on Luke* 8, St. Basil *De Spiritu Sancto* 9.23 and 16.38, St. Augustine *De sancta virginitate* 3, St. John Damascene *De Fide Orthodoxa* I.8 and III.12, St. Thomas Aquinas *Summa Theologiae*, Martin Luther's 1521 *Magnificat* commentary, Byzantine Akathist and 9th Ode texts, magisterial and modern theological witnesses, and art-historical works) are cited transparently as external research distinct from local repository-verified records. Contested attributions (such as the Old Georgian *Life of the Virgin* attributed to Maximus the Confessor and the common misattribution of *sicut sol per vitrum* solely to Bernard of Clairvaux) are flagged explicitly.
 - **Iconographic status:** The icon (`artwork/magnificat-icon.png`) is original project-created sacred art grounded in Catholic and Eastern Christian theological and iconographic canons; it claims no ecclesiastical approval, liturgical promulgation, or historical portraiture.
