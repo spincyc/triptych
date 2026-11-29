@@ -12,7 +12,7 @@ Paul’s command in Rom 15:7 is often heard as a plea for good manners. In *Supe
 
 | Appointment | Contribution to the argument |
 | --- | --- |
-| Introit | Zion is told the nations will be saved; the speaker then asks Israel's Shepherd to listen. A Gentile hears that the One gathering him already leads Joseph. |
+| Introit | Zion hears that the Lord comes to save the nations. The psalm then asks Israel’s Shepherd to listen. A Christian from the nations can share Zion’s joy at Mass because the promised salvation reaches him too, and because Paul calls on the Gentiles to rejoice with God’s people (Rom 15:10). |
 | Collect | Those who will prepare the Son's ways ask his Father to stir and purify their own hearts. John’s disciples can be prepared to meet a person of whom they have long heard. |
 | Epistle | Christ’s prior welcome gives two peoples grounds for a common act of praise without making the promises to Israel disposable. The congregation’s “one mouth” commits it to receive the member whom it could have left outside. |
 | Gradual | God summons those bound by his covenant. Augustine on Ps 49.4 locates the start of the preaching of forgiveness in Jerusalem and its reach in all nations. The psalm's charge about slander puts a concrete question to people who make offerings together. |
@@ -38,7 +38,7 @@ Augustine, *Enarrationes in Psalmos* 49.4–7, 12, asks how the Gradual can prom
 
 | Appointment | Contribution to the argument |
 | --- | --- |
-| Introit | A glorious voice is promised to Zion. In Is 30 the voice terrifies Assur; in the chant the nations to be saved hear joy. The psalm’s threatened flock asks its Shepherd for a hearing before it sees deliverance. |
+| Introit | In Isaiah 30 the Lord’s voice terrifies Assyria. In the chant the people of Zion hear the glory of his voice with joy at the promise that he comes to save the nations. The psalm’s threatened flock asks its Shepherd for a hearing before it sees deliverance. |
 | Collect | The coming Son purifies the wills of those sent to prepare his way. A prophet or a parishioner needs that gift to keep serving when public approval disappears. |
 | Epistle | The phrase “what things soever were written” follows the reproaches Christ bore in v. 3. Hope grows under trial; Jesus served Israel’s promises, and the nations put their hope in Jesse's heir. Christ’s lowly service accords with his royal title. |
 | Gradual | The very word “manifestly” raises the question of the Judge whose glory could be despised at the cross. God gathers his covenant people. Augustine finds mercy done to others among the works that will be brought to light. |

@@ -25,3 +25,18 @@ John to be asking whether the Lord he heralded on earth will also come
 to the dead. The [research record](../../../src/gpt/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/research/interpretations.md)
 follows each reading through the Mass and identifies where Matthew’s
 own words end and each preacher’s interpretation begins.
+
+The first independent research review confirmed the appointed texts and
+both interpretations. It found that the discussion of the Introit had
+moved its address from Zion to the nations. It also returned the Gradual’s
+association with Bethlehem, missing biblical settings on the chronology
+page, two omissions in the account of Guéranger’s commentary, and the
+underlying evidence for the rights records.
+
+The revision distinguishes Isaiah’s oracle against Assyria from the
+Introit’s promise to Zion. The chronology page places John in prison and
+Paul’s addressees in Rome. It leaves the occasion of each psalm open
+where the evidence supplies no date. Augustine and Bellarmine read God’s
+manifest coming in the Gradual as judgment. The source that had linked
+the whole psalm with the Messiah’s coming supplied no date at Bethlehem.
+The chronology corpus and the reader table were corrected together.

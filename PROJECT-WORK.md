@@ -14,8 +14,10 @@ Last reconciled: 2026-11-29.
 The maintainer requested the full propers workflow and publication to main.
 The scope gate admitted temporal identity 02 for the GPT collection. The
 research stage collated eleven appointments and documented Chrysostom’s
-and Gregory’s readings of Matthew 11. Source registration and independent
-review precede the three editions. The
+and Gregory’s readings of Matthew 11. The first independent review
+returned five findings. Its [revision record](workflows/reviews/gpt-1962-02-advent-2026-12-06/CYCLES.md)
+describes the corrections. The revised research and 52 source bindings
+have passed the source checks and await a fresh judgment. The
 [production plan](guidance/liturgy/propers-production-plan.md) records the
 target, and the [TLM catalog](library/traditional-latin-mass.md) owns its row.
 

@@ -492,9 +492,20 @@ source_fingerprint = "sha256:1d8034d8c49335cfa0b95c6473da3bab76378c97bf83cf22648
 locus = "Advent, Second Sunday, pp. 165, 169–175: the station and the introductions to the chants, lessons and prayers"
 relationship = "liturgical-commentary"
 disposition = "deferred"
-reason = "The series identity names Guéranger and continuators with French and English work languages. It cannot distinguish Guéranger’s French voice in this volume from Shepherd’s English. The Sunday commentary intersperses exegesis and the received Mass. The two-column OCR also interleaves the source and translation."
+reason = "The series identity names Guéranger and continuators with French and English work languages. It cannot distinguish Guéranger’s French voice in this volume from Shepherd’s English. On pp. 169–170 the introduction expounds the Shepherd’s care for each sheep (Ps 79:2a). On p. 172 the introduction announces the Messiah’s manifestation in Jerusalem (Ps 49:2–3a). The English ‘by sacrifice’ in v. 5 belongs to the printed Gradual, and Ps 121:1 to the printed Alleluia. The two-column OCR also interleaves the source and translation."
 missing_criteria = ["resolve-volume-specific-author-and-translation-voice", "collate-two-column-ocr"]
-scripture_extents = [{ token = "Is", first_chapter = 30, first_verse = 30, last_chapter = 30, last_verse = 30 }, { token = "Rom", first_chapter = 15, first_verse = 4, last_chapter = 15, last_verse = 13 }, { token = "Matt", first_chapter = 11, first_verse = 2, last_chapter = 11, last_verse = 10 }, { token = "Ps", first_chapter = 84, first_verse = 7, last_chapter = 84, last_verse = 8 }, { token = "Bar", first_chapter = 4, first_verse = 36, last_chapter = 4, last_verse = 36 }, { token = "Bar", first_chapter = 5, first_verse = 5, last_chapter = 5, last_verse = 5 }]
+scripture_extents = [{ token = "Is", first_chapter = 30, first_verse = 30, last_chapter = 30, last_verse = 30 }, { token = "Ps", first_chapter = 79, first_verse = 2, last_chapter = 79, last_verse = 2 }, { token = "Ps", first_chapter = 49, first_verse = 2, last_chapter = 49, last_verse = 3 }, { token = "Rom", first_chapter = 15, first_verse = 4, last_chapter = 15, last_verse = 13 }, { token = "Matt", first_chapter = 11, first_verse = 2, last_chapter = 11, last_verse = 10 }, { token = "Ps", first_chapter = 84, first_verse = 7, last_chapter = 84, last_verse = 8 }, { token = "Bar", first_chapter = 4, first_verse = 36, last_chapter = 4, last_verse = 36 }, { token = "Bar", first_chapter = 5, first_verse = 5, last_chapter = 5, last_verse = 5 }]
+
+[[sources]]
+id = "gueranger-advent-2-ocr-printed-chants"
+binding_index = 33
+binding_sha256 = "fa5263728362eb5849a4a9ed75427fa81fdc411fe99a30d0539407f5486b059f"
+source_id = "artifact.prosper-gueranger.the-liturgical-year.english-duffy-1870-volume-1.ia-djvu-text-45b59caa"
+source_fingerprint = "sha256:1d8034d8c49335cfa0b95c6473da3bab76378c97bf83cf22648ab1410635864c"
+locus = "Advent, Second Sunday, printed p. 172, Gradual and Alleluia, Latin and English columns (Vulgate Ps 49:2–3a, 5 and Ps 121:1)"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The parallel columns supply the sung texts. The digitized text interleaves their lines. The facsimile establishes the English rendering of the covenant in Ps 49:5 and the invitation in Ps 121:1."
 
 [[sources]]
 id = "encyclopedia-isaias"
@@ -532,24 +543,24 @@ reason = "The historical reference article supplies a chronology hypothesis or c
 [[sources]]
 id = "encyclopedia-general-chronology"
 binding_index = 37
-binding_sha256 = "00da64a29ce6b7e7511d5a620a2662b9b52fcd3b84ee7bb280560c5ec3a1492a"
+binding_sha256 = "630f2a5433b8e3c71e1ec1e9591164ad052a4af54c9eff2fc1762fe1f2816d0a"
 source_id = "artifact.catholic-encyclopedia.volume-3.new-york-1908.newadvent-03738a-5eb03e5b-article-text"
 source_fingerprint = "sha256:f05c8e31ca06decdffb3ed7f5260eb25a1908d50ba9984368d7937e7044f6edf"
 locus = "Chronology, General, Christian Era; historical article-text line 33"
 relationship = "not-commentary"
 disposition = "not-commentary"
-reason = "The historical reference article supplies a chronology hypothesis or contextual judgment for the orientation table."
+reason = "A checked proposal for the year of Christ’s birth. It supplies no date for the Gradual."
 
 [[sources]]
 id = "encyclopedia-life-of-christ"
 binding_index = 38
-binding_sha256 = "d12da5f42fe24188d0d8bdff33bd505a3b9b43b3304306ec428a1a47018bbc2f"
+binding_sha256 = "1d881a55dd448a5f6040c63934ff377e64fc5b4bc41a86b30be31aff798461ae"
 source_id = "artifact.catholic-encyclopedia.volume-3.new-york-1908.newadvent-03731a-f5f96f04-article-text"
 source_fingerprint = "sha256:f8dd64daaeb2a33bcb9843f89a3b9572d7dda801f56a3c8092c534c536cc7eed"
 locus = "Chronology of the Life of Jesus Christ, the Nativity; historical article-text line 191"
 relationship = "not-commentary"
 disposition = "not-commentary"
-reason = "The historical reference article supplies a chronology hypothesis or contextual judgment for the orientation table."
+reason = "A checked proposal for the year of Christ’s birth. It supplies no date for the Gradual."
 
 [[sources]]
 id = "encyclopedia-matthew"
@@ -576,13 +587,13 @@ reason = "The historical reference article supplies a chronology hypothesis or c
 [[sources]]
 id = "encyclopedia-psalms"
 binding_index = 41
-binding_sha256 = "8cd2ecd1e5c73d2119ae37b14e3a90e83dc17deb315318301b822c9317c84f87"
+binding_sha256 = "3b9b8884d92625c39ee5338470d86bab82a964c0a133a703502df77307ba33cd"
 source_id = "artifact.catholic-encyclopedia.volume-12.new-york-1911.newadvent-12533a-cb9d9a25-article-text"
 source_fingerprint = "sha256:fb390d86dc25dc07c596f9fc077086505507490f09a054b5a5c25ff17ab4c7f7"
-locus = "Psalms, Psalms of the sons of Korah; historical article-text line 176"
+locus = "Psalms, sons of Korah (article-text line 176) and the psalm-wide list concerning the Messiah’s coming (line 303)"
 relationship = "not-commentary"
 disposition = "not-commentary"
-reason = "The historical reference article supplies a chronology hypothesis or contextual judgment for the orientation table."
+reason = "Drum dates the Korahite collection and lists Psalm 49 among psalms of the Messiah’s coming. His list identifies neither the particular verse nor the Nativity as its dated subject."
 
 [[sources]]
 id = "gueranger-advent-2-facsimile"
@@ -593,9 +604,20 @@ source_fingerprint = "sha256:da20f977d1d327a787b47a811a4913a4bdaa07e3a70a45a178d
 locus = "Advent, Second Sunday, pp. 165, 169–175: the station and the introductions to the chants, lessons and prayers"
 relationship = "liturgical-commentary"
 disposition = "deferred"
-reason = "The series identity names Guéranger and continuators with French and English work languages. It cannot distinguish Guéranger’s French voice in this volume from Shepherd’s English. The Sunday commentary intersperses exegesis and the received Mass."
+reason = "The series identity names Guéranger and continuators with French and English work languages. It cannot distinguish Guéranger’s French voice in this volume from Shepherd’s English. On pp. 169–170 the introduction expounds the Shepherd’s care for each sheep (Ps 79:2a). On p. 172 the introduction announces the Messiah’s manifestation in Jerusalem (Ps 49:2–3a). The English ‘by sacrifice’ in v. 5 belongs to the printed Gradual, and Ps 121:1 to the printed Alleluia."
 missing_criteria = ["resolve-volume-specific-author-and-translation-voice"]
-scripture_extents = [{ token = "Is", first_chapter = 30, first_verse = 30, last_chapter = 30, last_verse = 30 }, { token = "Rom", first_chapter = 15, first_verse = 4, last_chapter = 15, last_verse = 13 }, { token = "Matt", first_chapter = 11, first_verse = 2, last_chapter = 11, last_verse = 10 }, { token = "Ps", first_chapter = 84, first_verse = 7, last_chapter = 84, last_verse = 8 }, { token = "Bar", first_chapter = 4, first_verse = 36, last_chapter = 4, last_verse = 36 }, { token = "Bar", first_chapter = 5, first_verse = 5, last_chapter = 5, last_verse = 5 }]
+scripture_extents = [{ token = "Is", first_chapter = 30, first_verse = 30, last_chapter = 30, last_verse = 30 }, { token = "Ps", first_chapter = 79, first_verse = 2, last_chapter = 79, last_verse = 2 }, { token = "Ps", first_chapter = 49, first_verse = 2, last_chapter = 49, last_verse = 3 }, { token = "Rom", first_chapter = 15, first_verse = 4, last_chapter = 15, last_verse = 13 }, { token = "Matt", first_chapter = 11, first_verse = 2, last_chapter = 11, last_verse = 10 }, { token = "Ps", first_chapter = 84, first_verse = 7, last_chapter = 84, last_verse = 8 }, { token = "Bar", first_chapter = 4, first_verse = 36, last_chapter = 4, last_verse = 36 }, { token = "Bar", first_chapter = 5, first_verse = 5, last_chapter = 5, last_verse = 5 }]
+
+[[sources]]
+id = "gueranger-advent-2-facsimile-printed-chants"
+binding_index = 42
+binding_sha256 = "bac2b70916f4eea95e844e6fa34e52675992310a786b7166eca7b9a226c47ac6"
+source_id = "artifact.prosper-gueranger.the-liturgical-year.english-duffy-1870-volume-1.ia-pdf-b1dac6bc"
+source_fingerprint = "sha256:da20f977d1d327a787b47a811a4913a4bdaa07e3a70a45a178d74eadf2add4bc"
+locus = "Advent, Second Sunday, printed p. 172, Gradual and Alleluia, Latin and English columns (Vulgate Ps 49:2–3a, 5 and Ps 121:1)"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The English Gradual renders the covenant in Ps 49:5 as made ‘by sacrifice’. The following Alleluia gives the invitation of Ps 121:1. Both belong to the chant translation printed opposite the Latin."
 
 [[sources]]
 id = "icrsp-ordo-december-6"

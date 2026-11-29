@@ -1,0 +1,115 @@
+# Blocking findings standing against this publication, the
+# verdicts its evaluation lanes reached, and the observations
+# they recorded outside their own criteria. Written by tpt after
+# each evaluation of this leaf.
+#
+# One record, several stages. Every entry names the stage that
+# raised it, [[stages]] says what each stage last said, and an
+# evaluation replaces its own stage's entries and leaves every
+# other stage's alone -- so what the content evaluation found
+# still stands here after the synthesis evaluation has spoken. A
+# stage that looked and found nothing leaves an empty list
+# rather than no entry: "evaluated, nothing stands" and
+# "nobody has looked" are different facts, per stage.
+#
+# The keys directly below these comments describe the write that
+# last touched this file, and count every stage's entries
+# together. They are its summary line. What a given stage found
+# is in that stage's [[stages]] entry and in the entries naming
+# it -- reading the top-level stage as the record's one stage is
+# the mistake this schema exists to stop.
+#
+# It exists because a run's own results live under build/, which
+# is ignored, which `make clean` and `wt tidy` delete without
+# asking, and which nothing preserves between productions.
+#
+# Nothing reads this back into a run. Carrying findings from one
+# production into the next wants doing where the run's identity
+# can cover it -- a committed record, or this file's hash in the
+# run id and the acceptance audit -- and until then this is a
+# record for people.
+#
+# Escalations -- defects in artifacts no stage of the run may
+# write: guidance, the source library, the tools, the workflow --
+# are written here too, from the run's whole ledger, so that the
+# decision they ask of a maintainer outlives the run directory.
+#
+# Accepted findings are true defects a lane judged not worth a
+# repair round, with the reason it judged so. Advisories are
+# defects that did not merit blocking. Both are here because a
+# verdict that dies with the run is met again by the next cold
+# read as though nobody had ever weighed it, and weighed again --
+# which is how a document in good shape spends a whole iteration
+# budget. A later evaluation reads these before it raises.
+
+standing_findings_schema = 4
+record_type = "standing-blocking-findings"
+document = "liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent"
+provider = "gpt"
+run_id = "cdd38bf4c2c750eb"
+workflow = "proper-study"
+workflow_version = 20
+stage = "research-review"
+iteration = 0
+disposition = "CHANGES_REQUIRED"
+standing = 5
+accepted_count = 0
+advisory_count = 0
+observation_count = 0
+
+[[stages]]
+stage = "research-review"
+iteration = 0
+disposition = "CHANGES_REQUIRED"
+run_id = "cdd38bf4c2c750eb"
+workflow = "proper-study"
+workflow_version = 20
+standing = 5
+accepted_count = 0
+advisory_count = 0
+observation_count = 0
+
+[[findings]]
+stage = "research-review"
+id = "RES-001"
+severity = "blocking"
+location = "research/chronology-annotations.tex:57–96, research/scope.md:41–47, and src/sources/chronology/orientation.yaml"
+problem = "The generated Context column leaves out the actions and places the research has already identified. The four psalm occasion rows all say only ‘Historical setting’. Matthew 11:2–10 says only ‘Narrated event’. Baruch gives the book's final formation without Jerusalem looking for her children, and Romans gives the letter's title without its Roman addressees. A reader cannot recover the Gospel scene from its row or distinguish the four psalm occasions by the Context cells. Moving from Matthew's empty event row to the nearby Palestine label would give the reader the place associated with a proposed composition."
+required_result = "Add precisely scoped and sourced context in the shared chronology owner and regenerate the leaf's projections. For example, the Gospel row can say that John sends disciples from prison to question Jesus, with the date unresolved. The Alleluia can identify the pilgrim invited to the Lord's house in Jerusalem. Give the other appointed units their supported action and geography, retaining the limits on the psalms' occasions, the book-wide character of the Baruch date and the distinction between letter recipients and place of writing. Check the actual visible Passage/Context/Date lookup for each unit."
+repair_target = "research"
+
+[[findings]]
+stage = "research-review"
+id = "RES-002"
+severity = "blocking"
+location = "research/chronology-annotations.tex:62–63, research/scope.md:45, research/source-bindings.toml:324–328, src/sources/chronology/bindings.yaml:4326–4355"
+problem = "The Gradual's row assigns Bethlehem and the two Nativity dates to the appointed verses as their Christian prophetic referent. The shared binding explicitly says that the move from the Messiah's coming to his birth is its own choice of a dated event. Drum, ‘Psalms’, article-text line 303, speaks of the coming of the Messiah in the psalm as a whole. The local Drum binding identifies only line 176 on the Korahites. At the text actually sung, both Augustine, NPNF Psalm L §§4–7, and Bellarmine, Psalm 49, explanation 3, identify the manifest coming with judgment. Bellarmine explicitly contrasts the manger with that event. The Nativity chronology articles can date a proposed birth but cannot establish that identification for this verse."
+required_result = "Reconcile the shared relation and its visible label with the source's reach. Distinguish any supported psalm-wide Incarnation association and its dated proposals from the coming in judgment that the checked verse exegesis identifies. If the shared corpus retains the identification with the Nativity as its inference, disclose that qualification where the dates appear and register the actual supporting locus. Otherwise narrow the shared binding to its supported reach. Regenerate and inspect the affected rows and source notes."
+repair_target = "research"
+
+[[findings]]
+stage = "research-review"
+id = "RES-003"
+severity = "blocking"
+location = "research/review-dependencies.toml, research/context.md under Sources for bilingual collation, research/scope.md under Texts and terms of use"
+problem = "The research explicitly adopts the corrected Holy See term finding. The sealed files include holy-see-twenty-year-term-rights-v1.toml, but contain no registered Vatican Law XII or Italian Law 633 passages or U.S. section 104A passage. The inventory's [source_library] table at lines 451–479 identifies these as controlling legal evidence and distinguishes the text-free registrations from the tracked U.S. source. Hashing the summary alone leaves these evidence owners outside the research review."
+required_result = "Follow the adopted rights finding through to the applicable registered legal evidence. Declare the controlling external source owners beneath src/ or bind them through their exact ancestry. Check that the compiled research seal includes, for example, the applicable 1960 Vatican articles, Italian article 29 and section 104A. Keep the study's actual publication basis in the historical Latin and named English editions, and retain the distinction between a legal finding about an edition and rights in a digital facsimile."
+repair_target = "research"
+
+[[findings]]
+stage = "research-review"
+id = "RES-004"
+severity = "blocking"
+location = "research/source-dispositions.toml:487 and 588, research/scope.md:24 and 37, Guéranger, Advent, pp. 169–170 and 172"
+problem = "Both deferred Guéranger rows cover his introductions to the chants and lessons, but their candidate Scripture extents omit the Introit psalm and the Gradual. On p. 170 he explicitly expounds the Shepherd's care for the sheep immediately before Psalm 79:2. On p. 172 he introduces the manifestation in Jerusalem and gives the Gradual's wording, including the covenant rendered ‘by sacrifice’. The research itself uses the latter exact wording. The two rows identify Isaiah, Romans, Matthew, the Offertory psalm and Baruch, leaving no candidate extent for those checked uses."
+required_result = "Reconcile the two exact Guéranger witnesses with the native passages actually inspected and used. Include the supported Vulgate psalm extents, distinguishing his own introductory exegesis from a liturgical text or its translation printed alongside it. Split the dispositions by use if needed. Preserve the stated bounds on admission, translation and author standing."
+repair_target = "research"
+
+[[findings]]
+stage = "research-review"
+id = "RES-005"
+severity = "blocking"
+location = "research/interpretations.md:41, interpretation II, Introit"
+problem = "The claim that ‘in the chant the nations to be saved hear joy’ changes the addressee. In the 1962 Introit at no. 11, Populus Sion receives the announcement, ad salvandas gentes names those the Lord comes to save, and cordis vestri refers to the people being addressed. What they hear is the glory of the Lord's voice. This matters in a study whose two interpretations rely on the distinction between the listener and the beneficiary of a message."
+required_result = "Give the literal relation in the reading's Introit row. Zion hears the glory of the Lord's voice with joy at the promise that he comes to save the nations. Keep Isaiah's threatened Assyria distinct. Attribute any further sharing in Zion's joy by the nations to the interpretation and give the reason for it."
+repair_target = "research"
