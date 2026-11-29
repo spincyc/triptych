@@ -83,3 +83,15 @@ Its 1,156 spoken words take about ten to eleven minutes. The independent
 reader verified the cited fathers and the appointed texts and accepted
 the homily. The review notes the particular concern about food and
 conscience in the Roman congregation to which Paul wrote.
+
+## The web study
+
+The converter generated the canonical reader from committed sources. Its
+independent reviewer compared 153 authored text blocks and all 37 notes with
+the TeX and checked the two governing homilies. Desktop and mobile previews
+preserved the eleven appointments, both interpretations and the chronology
+table. All 84 internal links resolved. The reviewer accepted the canonical
+reader with one typography advisory. The repeated Introit antiphon and three
+Preface exchanges switch to upright type after a paragraph break. The Latin
+words and the corresponding English paragraphs remain intact. Project
+Gutenberg reported temporary maintenance during the external link check.
