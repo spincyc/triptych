@@ -1760,12 +1760,6 @@ def orientation_rows(found: Dossier, presentation: str | None = None) -> tuple[O
                     element.name, _element_citations(element) if whole else _envelope_citations(loci)))
         coverage = tuple((p.element_key, p.refs, p.loci) for p in passages)
         row_key = "row-" + hashlib.sha256(json.dumps((key, coverage)).encode()).hexdigest()[:16]
-        context = None
-        if selected == ORIENTATION_V3 and group.relation == "narrated-event" and not group.claims:
-            loci = [_chronology.parse_locus(locus) for passage in passages for locus in passage.loci]
-            context = next((item for item in found.orientation_contexts
-                            if all(_chronology._scope_covers(item.scope, locus.token, locus.chapter, locus.verse)
-                                   for locus in loci)), None)
         setting = (found.orientation_settings.get(group.claims[0].subject)
                    if selected == ORIENTATION_V3 and group.claims else None)
         if setting and setting.relation != group.relation:
@@ -1775,9 +1769,7 @@ def orientation_rows(found: Dossier, presentation: str | None = None) -> tuple[O
             if selected == ORIENTATION_V3 and group.claims and not group.anchor_context else None)
         rows.append(OrientationRow(row_key, tuple(passages), group,
                                    "; ".join(dict.fromkeys(displays)),
-                                   context.label if context else "",
-                                   tuple(dict.fromkeys((context.sources if context else ())
-                                         + (setting.sources if setting else ()))),
+                                   "", setting.sources if setting else (),
                                    found.orientation_subject_labels.get(group.claims[0].subject, "")
                                    if selected == ORIENTATION_V3 and group.claims else "",
                                    setting_label=setting.label if setting else "",
@@ -1789,10 +1781,25 @@ def orientation_rows(found: Dossier, presentation: str | None = None) -> tuple[O
         row.group.requested_profile,
         row.group.claims[0].subject if row.group.claims else "", row.key))
     if selected == ORIENTATION_V3:
-        ordered = [row._replace(
-            passage_start=index == 0 or row.passages != ordered[index - 1].passages,
-            passage_end=index == len(ordered) - 1 or row.passages != ordered[index + 1].passages)
-            for index, row in enumerate(ordered)]
+        undated_occasions = {row.passages for row in ordered if not row.group.claims
+                             and row.group.relation in {"historical-setting", "narrated-event"}}
+        for index, row in enumerate(ordered):
+            start = index == 0 or row.passages != ordered[index - 1].passages
+            end = index == len(ordered) - 1 or row.passages != ordered[index + 1].passages
+            row = row._replace(passage_start=start, passage_end=end)
+            # Put the passage description with its undated occasion, or beside
+            # the opening textual date if only writing or attribution is dated.
+            occasion = row.group.relation in {"historical-setting", "narrated-event"}
+            textual = row.group.relation in {"composition", "final-formation", "traditional-attribution"}
+            if (occasion and not row.group.claims) or (start and textual and row.passages not in undated_occasions):
+                points = [_chronology.parse_locus(locus) for passage in row.passages for locus in passage.loci]
+                context = next((item for item in found.orientation_contexts
+                                if all(_chronology._scope_covers(item.scope, p.token, p.chapter, p.verse)
+                                       for p in points)), None)
+                if context:
+                    row = row._replace(context_label=context.label, context_sources=tuple(
+                        dict.fromkeys(context.sources + row.context_sources)))
+            ordered[index] = row
     return tuple(ordered)
 
 
@@ -1817,7 +1824,9 @@ def orientation_subject(row: OrientationRow, presentation: str = "") -> str:
     if presentation == ORIENTATION_V3 and group.requested_profile == "catholic-critical-v1":
         heading = f"{_relation_label(group.relation)}, Catholic critical comparison"
     subject = f"{heading}: {row.subject_label or group.claims[0].title}"
-    return f"{subject}; {row.setting_label}" if row.setting_label else subject
+    if row.setting_label:
+        subject += f"; {row.setting_label}"
+    return f"{row.context_label}. {subject}" if row.context_label else subject
 
 
 def compact_orientation_rows(found: AnnotationProjection) -> tuple[OrientationRow, ...]:
