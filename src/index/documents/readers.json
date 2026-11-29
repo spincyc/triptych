@@ -1,5 +1,5 @@
 {
- "generation_commit": "0d7b6b63a5ccbfc355fa0811c980e7955323b560",
+ "generation_commit": "1bb9ba60c3b2c0603c31e5899db9f1c38c3b2342",
  "readers": {
   "claude/articles/canon-law/clerical-celibacy-chastity-and-continence": {
    "canonical": "articles/canon-law/clerical-celibacy-chastity-and-continence",
@@ -5131,6 +5131,53 @@
    "source_format": "latex",
    "title": "The Holy Rosary: Form, Mysteries, History, and Teaching"
   },
+  "gemini/articles/canon-law/natural-positive-divine-human-law": {
+   "canonical": "articles/canon-law/natural-positive-divine-human-law",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gemini/articles/canon-law/natural-positive-divine-human-law"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "contents": true,
+    "document": "articles/canon-law/natural-positive-divine-human-law",
+    "eligibility": "eligible",
+    "record_type": "web-edition",
+    "reviewed": "2026-11-28",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gemini/articles/canon-law/natural-positive-divine-human-law/generation-metadata.tex",
+    "src/gemini/articles/canon-law/natural-positive-divine-human-law/main.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gemini/articles/canon-law/natural-positive-divine-human-law",
+    "src/common"
+   ],
+   "document": "articles/canon-law/natural-positive-divine-human-law",
+   "edition": "main",
+   "entrypoint": "src/gemini/articles/canon-law/natural-positive-divine-human-law/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gemini/articles/canon-law/natural-positive-divine-human-law",
+   "kind": "article-canon-law",
+   "provider": "gemini",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Natural and Positive, Divine and Human Law"
+  },
   "gemini/articles/faith/against-the-instrumentalists": {
    "canonical": "articles/faith/against-the-instrumentalists",
    "command": [
@@ -5789,6 +5836,194 @@
    "source_format": "latex",
    "title": "Pope Saint Gregory the Great: Monk, Pastor, and Consul of God"
   },
+  "gemini/devotions/novenas/00-ascension-to-pentecost": {
+   "canonical": "devotions/novenas/00-ascension-to-pentecost",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gemini/devotions/novenas/00-ascension-to-pentecost"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "contents": true,
+    "document": "devotions/novenas/00-ascension-to-pentecost",
+    "eligibility": "eligible",
+    "record_type": "web-edition",
+    "reviewed": "2026-11-28",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gemini/devotions/novenas/00-ascension-to-pentecost/generation-metadata.tex",
+    "src/gemini/devotions/novenas/00-ascension-to-pentecost/main.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gemini/devotions/novenas/00-ascension-to-pentecost",
+    "src/common"
+   ],
+   "document": "devotions/novenas/00-ascension-to-pentecost",
+   "edition": "main",
+   "entrypoint": "src/gemini/devotions/novenas/00-ascension-to-pentecost/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gemini/devotions/novenas/00-ascension-to-pentecost",
+   "kind": "novena",
+   "provider": "gemini",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "The First Novena: From Ascension to Pentecost"
+  },
+  "gemini/devotions/novenas/00-ascension-to-pentecost-daily-prayer": {
+   "canonical": "devotions/novenas/00-ascension-to-pentecost-daily-prayer",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gemini/devotions/novenas/00-ascension-to-pentecost-daily-prayer"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "contents": true,
+    "document": "devotions/novenas/00-ascension-to-pentecost-daily-prayer",
+    "eligibility": "eligible",
+    "record_type": "web-edition",
+    "reviewed": "2026-11-28",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gemini/devotions/novenas/00-ascension-to-pentecost-daily-prayer/generation-metadata.tex",
+    "src/gemini/devotions/novenas/00-ascension-to-pentecost-daily-prayer/main.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gemini/devotions/novenas/00-ascension-to-pentecost-daily-prayer",
+    "src/common"
+   ],
+   "document": "devotions/novenas/00-ascension-to-pentecost-daily-prayer",
+   "edition": "main",
+   "entrypoint": "src/gemini/devotions/novenas/00-ascension-to-pentecost-daily-prayer/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gemini/devotions/novenas/00-ascension-to-pentecost-daily-prayer",
+   "kind": "novena-companion",
+   "provider": "gemini",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "The First Novena: From Ascension to Pentecost — Daily Prayer Book"
+  },
+  "gemini/history/biblical-translations/01-septuagint": {
+   "canonical": "history/biblical-translations/01-septuagint",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gemini/history/biblical-translations/01-septuagint"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "contents": true,
+    "document": "history/biblical-translations/01-septuagint",
+    "eligibility": "eligible",
+    "record_type": "web-edition",
+    "reviewed": "2026-11-28",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gemini/history/biblical-translations/01-septuagint/generation-metadata.tex",
+    "src/gemini/history/biblical-translations/01-septuagint/main.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gemini/history/biblical-translations/01-septuagint",
+    "src/common"
+   ],
+   "document": "history/biblical-translations/01-septuagint",
+   "edition": "main",
+   "entrypoint": "src/gemini/history/biblical-translations/01-septuagint/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gemini/history/biblical-translations/01-septuagint",
+   "kind": "history-translation",
+   "provider": "gemini",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "The Septuagint: From the Greek Torah of Alexandria to the Church's Old Testament"
+  },
+  "gemini/history/biblical-translations/02-vulgate": {
+   "canonical": "history/biblical-translations/02-vulgate",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gemini/history/biblical-translations/02-vulgate"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "contents": true,
+    "document": "history/biblical-translations/02-vulgate",
+    "eligibility": "eligible",
+    "record_type": "web-edition",
+    "reviewed": "2026-11-28",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gemini/history/biblical-translations/02-vulgate/generation-metadata.tex",
+    "src/gemini/history/biblical-translations/02-vulgate/main.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gemini/history/biblical-translations/02-vulgate",
+    "src/common"
+   ],
+   "document": "history/biblical-translations/02-vulgate",
+   "edition": "main",
+   "entrypoint": "src/gemini/history/biblical-translations/02-vulgate/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gemini/history/biblical-translations/02-vulgate",
+   "kind": "history-translation",
+   "provider": "gemini",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "The Vulgate: From Old Latin Plurality and Jerome's Workshop to the Nova Vulgata"
+  },
   "gemini/liturgy/roman-rite/1962/propers/temporal/01-first-sunday-of-advent": {
    "canonical": "liturgy/roman-rite/1962/propers/temporal/01-first-sunday-of-advent",
    "command": [
@@ -5938,6 +6173,53 @@
    "release_status": "alpha",
    "source_format": "latex",
    "title": "First Sunday of Advent: Concise Study (1962 Roman Missal)"
+  },
+  "gemini/liturgy/roman-rite/1962/reference/assembling-the-mass": {
+   "canonical": "liturgy/roman-rite/1962/reference/assembling-the-mass",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gemini/liturgy/roman-rite/1962/reference/assembling-the-mass"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "contents": true,
+    "document": "liturgy/roman-rite/1962/reference/assembling-the-mass",
+    "eligibility": "eligible",
+    "record_type": "web-edition",
+    "reviewed": "2026-11-28",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gemini/liturgy/roman-rite/1962/reference/assembling-the-mass/generation-metadata.tex",
+    "src/gemini/liturgy/roman-rite/1962/reference/assembling-the-mass/main.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gemini/liturgy/roman-rite/1962/reference/assembling-the-mass",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/1962/reference/assembling-the-mass",
+   "edition": "main",
+   "entrypoint": "src/gemini/liturgy/roman-rite/1962/reference/assembling-the-mass/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gemini/liturgy/roman-rite/1962/reference/assembling-the-mass",
+   "kind": "assembly-reference",
+   "provider": "gemini",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Assembling the Mass: The 1962 Roman Missal and the 1960 Code of Rubrics"
   },
   "gemini/liturgy/roman-rite/1962/seasons/advent": {
    "canonical": "liturgy/roman-rite/1962/seasons/advent",
@@ -6465,6 +6747,53 @@
    "source_format": "latex",
    "title": "The City of Unseen Spirits: Catholic Angelology in Scripture, the Fathers, the Celestial Hierarchy, and St. Thomas Aquinas"
   },
+  "gemini/theology/heresies/heresies-in-catholic-history": {
+   "canonical": "theology/heresies/heresies-in-catholic-history",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gemini/theology/heresies/heresies-in-catholic-history"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "contents": true,
+    "document": "theology/heresies/heresies-in-catholic-history",
+    "eligibility": "eligible",
+    "record_type": "web-edition",
+    "reviewed": "2026-11-28",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gemini/theology/heresies/heresies-in-catholic-history/generation-metadata.tex",
+    "src/gemini/theology/heresies/heresies-in-catholic-history/main.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gemini/theology/heresies/heresies-in-catholic-history",
+    "src/common"
+   ],
+   "document": "theology/heresies/heresies-in-catholic-history",
+   "edition": "main",
+   "entrypoint": "src/gemini/theology/heresies/heresies-in-catholic-history/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gemini/theology/heresies/heresies-in-catholic-history",
+   "kind": "heresies",
+   "provider": "gemini",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Heresies in Catholic History: Condemned Propositions, Doctrinal Controversies, and Ecclesial Responses"
+  },
   "gemini/theology/mariology/ark-of-the-covenant": {
    "canonical": "theology/mariology/ark-of-the-covenant",
    "command": [
@@ -6511,6 +6840,53 @@
    "release_status": "alpha",
    "source_format": "latex",
    "title": "The Dwelling of the Living God: The Ark of the Covenant and the Mother of the Lord"
+  },
+  "gemini/theology/mariology/rosary": {
+   "canonical": "theology/mariology/rosary",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gemini/theology/mariology/rosary"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "contents": true,
+    "document": "theology/mariology/rosary",
+    "eligibility": "eligible",
+    "record_type": "web-edition",
+    "reviewed": "2026-11-28",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gemini/theology/mariology/rosary/generation-metadata.tex",
+    "src/gemini/theology/mariology/rosary/main.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gemini/theology/mariology/rosary",
+    "src/common"
+   ],
+   "document": "theology/mariology/rosary",
+   "edition": "main",
+   "entrypoint": "src/gemini/theology/mariology/rosary/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gemini/theology/mariology/rosary",
+   "kind": "marian-rosary",
+   "provider": "gemini",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "The Crown of Mysteries: The Holy Rosary — Prayer, Contemplation, History, and Living Practice"
   },
   "gemini/theology/sacraments": {
    "canonical": "theology/sacraments",
