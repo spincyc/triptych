@@ -22,8 +22,10 @@ readers accepted the expansive study, the concise comparison and the
 homily. The independent web review checked 84 internal links and both
 desktop and mobile layouts. The TLM catalog includes the three entries, and
 their [native print receipts](workflows/reviews/gpt-1962-02-advent-2026-12-06/NATIVE-PRINT/summary.json)
-record 23, 10 and 3 pages respectively. Release verification and deployment
-are in progress. The
+record 23, 10 and 3 pages respectively. The workflow reached **ACCEPTED**
+with all five independent reviews current. The [archive verification](workflows/reviews/gpt-1962-02-advent-2026-12-06/ARCHIVE-VERIFICATION.json)
+covers all 35 packets and 35 results. The global release check found no stale
+bindings. The Pages build and publication to main are in progress. The
 [production plan](guidance/liturgy/propers-production-plan.md) records the
 target, and the [TLM catalog](library/traditional-latin-mass.md) owns its row.
 

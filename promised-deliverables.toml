@@ -9,12 +9,26 @@ state = "in_progress"
   [[deliverables.requirements]]
   id = "gpt-1962-advent-2-workflow"
   criterion = "The dated proper-study run reaches ACCEPTED with current independent reviews of the research, study, synthesis, homily and web conversion. Its archive reproduces."
-  status = "open"
+  status = "pass"
+  evidence = [
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/evaluations/proper-study-results/cdd38bf4c2c750eb/record.md",
+    "workflows/reviews/gpt-1962-02-advent-2026-12-06/ARCHIVE-VERIFICATION.json",
+    "workflows/reviews/gpt-1962-02-advent-2026-12-06/CYCLES.md",
+  ]
 
   [[deliverables.requirements]]
   id = "gpt-1962-advent-2-publication"
   criterion = "The TLM catalog links all three readers, their native print compilations pass, the source and release checks pass, and the validated editions reach origin/main."
   status = "open"
+  evidence = [
+    "library/traditional-latin-mass.md",
+    "workflows/reviews/gpt-1962-02-advent-2026-12-06/NATIVE-PRINT/summary.json",
+    "release/publications/gpt/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent.json",
+    "release/publications/gpt/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent-synthesis.json",
+    "release/publications/gpt/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent-homily.json",
+    "release/public-alpha.json",
+    "PROJECT-WORK.md",
+  ]
 
 [[deliverables]]
 id = "gemini-wave-three-showcase-2026-11-28"

@@ -1,0 +1,191 @@
+{
+  "disposition": "PASS",
+  "findings": [
+    {
+      "id": "HOM-001",
+      "location": "sections/homily/10-body.tex lines 15 and 17, from Paul\u2019s strong and weak to the visit during illness",
+      "problem": "The listener hears that the person beside the Romans is \u2018still weak and needs their help,\u2019 then hears about a loved one growing physically weaker. Romans 14:1\u20133, 13\u201315 gives a different first meaning to that weakness: a fellow Christian has scruples about what he may eat. The source note identifies the bedside visit as the preacher\u2019s application, but the spoken transition leaves those two senses unusually close.",
+      "required_result": "A brief concrete example would distinguish Paul\u2019s concern from the bedside application in speech, such as \u2018One Christian at their table can eat with a clear conscience what another cannot.\u2019",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 0,
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "roman-1962",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "homily-body",
+          "kind": "homily",
+          "path": "sections/homily/10-body.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [],
+          "key": "homily-apparatus",
+          "kind": "terminal-apparatus",
+          "path": "sections/homily/90-apparatus.tex",
+          "references": []
+        }
+      ],
+      "document": "liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent",
+      "element_keys": [
+        "introit",
+        "collect",
+        "epistle",
+        "gradual",
+        "alleluia",
+        "gospel",
+        "offertory",
+        "secret",
+        "preface",
+        "communion",
+        "postcommunion"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "John Chrysostom",
+            "Thomas Aquinas",
+            "Anthony of Padua",
+            "Augustine of Hippo",
+            "Prosper Gu\u00e9ranger"
+          ],
+          "carrying_authors": [
+            "John Chrysostom",
+            "Thomas Aquinas"
+          ],
+          "component_keys": [
+            "disciples"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "disciples",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/scope.md",
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "authors": [
+            "Gregory the Great",
+            "Augustine of Hippo",
+            "Jerome",
+            "Robert Bellarmine",
+            "Irenaeus of Lyons",
+            "Prosper Gu\u00e9ranger"
+          ],
+          "carrying_authors": [
+            "Gregory the Great",
+            "Augustine of Hippo"
+          ],
+          "component_keys": [
+            "descent"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "descent",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/scope.md",
+            "research/interpretations.md"
+          ]
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-chronology",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent",
+    "files": {
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/preamble.tex": "93c252c481a4938db4b70b9f09a0edeaa667a0db8bf94e643caa07e7f2b34619",
+      "src/common/propers-format.tex": "7fd57a91416b5e024011f781e2f124fa2fe07132fbec315abb6f5c0c323ceeec",
+      "src/common/propers-homily.tex": "bd8098dbbd899d7942bad73ffbe7f7dba30d63d59df363a81745a8f68125499b",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/homily.tex": "ab4a9789afd5fe2785557ef39c9bc21b1504f9d9b80293a2c72ab4fbe478602d",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/research/interpretations.md": "c3311abf3f6505a1c6658d4723b4f948aa03bfb98f08ecb7b62ea9892da3481f",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/research/scope.md": "96ea193c596f6c5ab5a1e930b5f005c842c053c788871b953a1922a6a36d412d",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/research/source-bindings.toml": "50ce3f5def169a8afeaad338654bde5c64dba3e9f8f43cb53980bfb197a4dc46",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/sections/homily/10-body.tex": "b4b1942bc6d31587ca7e6fcadfaa3d2348d2f5d640e1664d621ebc52624c6db9",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/sections/homily/90-apparatus.tex": "c914e9e93996ac221a2b5509aec0017ed01b0ca99655b4d1447a616dedfebe60"
+    },
+    "generation_provenance": {
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "20",
+            "81d5ea24d5b46f918fcf703ca2c7f13dd9b7154fa34b674219fac23785449f64",
+            "cdd38bf4c2c750eb",
+            "a24472a1320e01a8037a1f7dffdb558c53f7492f",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "provider": "gpt",
+    "review": "homily",
+    "schema": 1
+  },
+  "stage": "homily-review",
+  "summary": "In \u201cWhat John Could Tell the Dead,\u201d the move from the healings to the blessing in Matthew 11:6 becomes clear when the crowd asks the crucified healer to come down; Gregory I.6.1, Augustine on Psalms 49 \u00a7\u00a75\u20137 and 84 \u00a76, Irenaeus V.35.2, the Douay\u2013Rheims passages and the 1962 Missal pp. 3\u20134 support the passage from John\u2019s question to hope at a deathbed. The homily passes a continuous reading for an adult parish assembly, and its 1,156 spoken words support the stated 10.1\u201311.0 minutes at 105\u2013115 words per minute by calculation alone."
+}

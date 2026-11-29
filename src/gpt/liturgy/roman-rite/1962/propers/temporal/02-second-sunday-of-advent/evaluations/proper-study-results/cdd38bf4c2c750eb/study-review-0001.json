@@ -1,0 +1,340 @@
+{
+  "disposition": "PASS",
+  "findings": [],
+  "iteration": 1,
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "roman-1962",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "opening",
+          "kind": "front-matter",
+          "path": "sections/00-opening.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "appointed-text",
+          "kind": "appointed-text",
+          "path": "sections/10-appointed-text.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml",
+            "propers/verified.md"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "commentary",
+          "kind": "proper-treatment",
+          "path": "sections/20-commentary.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "disciples",
+          "kind": "interpretive-lane",
+          "path": "sections/30-disciples.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "descent",
+          "kind": "interpretive-lane",
+          "path": "sections/40-descent.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "comparison",
+          "kind": "front-matter",
+          "path": "sections/50-comparison.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "historical-appendix",
+          "kind": "front-matter",
+          "path": "generated/scriptural-date-location.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml",
+            "research/chronology.toml",
+            "research/chronology-annotations.tex",
+            "research/chronology-table.tex"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [],
+          "key": "study-apparatus",
+          "kind": "terminal-apparatus",
+          "path": "sections/90-apparatus.tex",
+          "references": []
+        }
+      ],
+      "document": "liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent",
+      "element_keys": [
+        "introit",
+        "collect",
+        "epistle",
+        "gradual",
+        "alleluia",
+        "gospel",
+        "offertory",
+        "secret",
+        "preface",
+        "communion",
+        "postcommunion"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "John Chrysostom",
+            "Thomas Aquinas",
+            "Anthony of Padua",
+            "Augustine of Hippo",
+            "Prosper Gu\u00e9ranger"
+          ],
+          "carrying_authors": [
+            "John Chrysostom",
+            "Thomas Aquinas"
+          ],
+          "component_keys": [
+            "disciples"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "disciples",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/scope.md",
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "authors": [
+            "Gregory the Great",
+            "Augustine of Hippo",
+            "Jerome",
+            "Robert Bellarmine",
+            "Irenaeus of Lyons",
+            "Prosper Gu\u00e9ranger"
+          ],
+          "carrying_authors": [
+            "Gregory the Great",
+            "Augustine of Hippo"
+          ],
+          "component_keys": [
+            "descent"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "descent",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/scope.md",
+            "research/interpretations.md"
+          ]
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-chronology",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent",
+    "files": {
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/preamble.tex": "93c252c481a4938db4b70b9f09a0edeaa667a0db8bf94e643caa07e7f2b34619",
+      "src/common/propers-format.tex": "7fd57a91416b5e024011f781e2f124fa2fe07132fbec315abb6f5c0c323ceeec",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/generated/scriptural-date-location.tex": "188dc79190ed876deba2d4b8515c73c4ae56bd8a98531675a8d5771f9b622750",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/main.tex": "646688b407aa632e52ffcc37307974e82dcff64d9bbce7bb2c84a5a23100d9df",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/propers/verified.md": "220ec2b865d9ef4f86433e97941babb570a766c8d83f36933bd3f3f15f7c5be6",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/research/chronology-annotations.tex": "4769c064f7b42f8b7966d564ce113d70404935b225dcce79b0e58e1673a140cd",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/research/chronology-table.tex": "2b62ac00a0e739d1e826baed78c9b25e6d0f727e9938f62a0e674bbdbc3aa1dd",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/research/chronology.toml": "3a431176cf4b699f6b0f4a6ffe104fa97b7f1f73f009c42471937526296c0446",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/research/interpretations.md": "c3311abf3f6505a1c6658d4723b4f948aa03bfb98f08ecb7b62ea9892da3481f",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/research/scope.md": "96ea193c596f6c5ab5a1e930b5f005c842c053c788871b953a1922a6a36d412d",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/research/source-bindings.toml": "50ce3f5def169a8afeaad338654bde5c64dba3e9f8f43cb53980bfb197a4dc46",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/sections/00-opening.tex": "b7f3c77f8c84ed19062ffc2907496105c2039efc29c590da942ca64580509506",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/sections/10-appointed-text.tex": "1b2eb293c11f2d862df7b861fa354b31eda37b9a2709536f4e86d53be7549071",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/sections/20-commentary.tex": "615d870daa1285c2daea13eefa7b66f5146771a03347377f11cf60fb6d9e6a9d",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/sections/30-disciples.tex": "00e9e2721de968b2f6c6b171188e1338916a28c67aee951fa0907b916db73617",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/sections/40-descent.tex": "a28d5ec5d16d96c2663ea3d058ac1c8075e148a84cb567d96b6fcc71f53606be",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/sections/50-comparison.tex": "917d8e29b69c1b8d52447e36f07bafd11c6bb1edba920358ab893e5cd873c841",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/sections/90-apparatus.tex": "86abfc6347ae5247d94fb3ab3337a3a2f03d8a593b923b047ad8ac5d36c61bd4"
+    },
+    "generation_provenance": {
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "20",
+            "81d5ea24d5b46f918fcf703ca2c7f13dd9b7154fa34b674219fac23785449f64",
+            "cdd38bf4c2c750eb",
+            "a24472a1320e01a8037a1f7dffdb558c53f7492f",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "provider": "gpt",
+    "review": "study",
+    "schema": 1
+  },
+  "stage": "study-review",
+  "summary": "The expansive 1962 Second Sunday of Advent study passes source review: at Matthew 11:3\u20136 it explains both Chrysostom\u2019s objections to preaching among the dead (Matthew homily 36.3) and Gregory\u2019s inference from the blessing to Christ\u2019s death and John\u2019s announcement (Gospel homily I.6.1). The revised commentary agrees with the Collect, Matthew 11:20\u201324, Gu\u00e9ranger\u2019s Gradual (Advent p. 172), Augustine on the covenant and mercy (English Psalm L \u00a7\u00a711\u201312), and Irenaeus on the living survivors and the risen (Against Heresies V.35.1\u20132); this verdict concerns the source text only."
+}

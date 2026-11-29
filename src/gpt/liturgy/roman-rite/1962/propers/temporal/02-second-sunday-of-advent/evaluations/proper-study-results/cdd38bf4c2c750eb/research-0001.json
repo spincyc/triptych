@@ -1,0 +1,35 @@
+{
+  "artifact_path": "src/gpt/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/research/scope.md",
+  "disposition": "PASS",
+  "finding_dispositions": [
+    {
+      "id": "RES-001",
+      "note": "All eight biblical units now identify the action and geographic evidence at the applicable date relation. Psalm occasions and John\u2019s question are undated.",
+      "outcome": "repaired"
+    },
+    {
+      "id": "RES-002",
+      "note": "Removed Psalm 49 from the Nativity binding. Drum\u2019s psalm-wide reception at line 303 and the verse-specific judgment reading in Augustine and Bellarmine are distinguished.",
+      "outcome": "repaired"
+    },
+    {
+      "id": "RES-003",
+      "note": "Checked that the compiled seal contains the 1960 and 2011 Vatican registrations, Italian Law 633 art. 29 and 17 U.S.C. \u00a7104A. The historical Latin and English publication basis is preserved.",
+      "outcome": "repaired"
+    },
+    {
+      "id": "RES-004",
+      "note": "Recorded the native Psalm 79, 49 and 121 extents for both Gu\u00e9ranger deliveries and distinguished introductory exegesis from printed chant and English translation.",
+      "outcome": "repaired"
+    },
+    {
+      "id": "RES-005",
+      "note": "Restored Zion as the hearer and the nations as beneficiaries, distinguishing Isaiah\u2019s Assyrian. Romans 15:10 supports the interpretive extension of joy to a Gentile worshipper.",
+      "outcome": "repaired"
+    }
+  ],
+  "iteration": 1,
+  "notes": "The updated leaf records are research/context.md, scope.md, interpretations.md, source-bindings.toml, source-dispositions.toml, review-dependencies.toml, chronology.toml, chronology-annotations.tex and chronology-table.tex. The shared records are src/sources/chronology/{orientation.yaml,bindings.yaml,coverage.tsv}. The common table and evidence-page projections in scripts/_proper_chronology.py and scripts/_proper_chronology_page.py now show scoped descriptions with their sources. Inspected all 13 generated rows for the eight scriptural units and the rendered source notes in .scratch/advent2-run/repair-research1/source-notes.tex. The annotations and record check current. The source-mode research check, source library, shared chronology validation, 44 table/page tests and the corpus-wide adopted-projection freshness test passed. The v5 source-mode seal is .scratch/advent2-run/repair-research1/seal.json. This repair used the already registered witnesses. The next registration worker has the original bytes and retrieval receipts in .scratch/advent2-run/context/ and .scratch/advent2-run/research/ (register.json, existing.json, gueranger.pdf and headers), with checked identities and hashes in .scratch/advent2-run/registration/ (checked-bytes.log, new.json). Digital facsimile rights and the Psalm occasions and Gospel episode date retain their recorded limits. The Gu\u00e9ranger OCR and facsimile remain deferred for the existing translation/author and OCR criteria.",
+  "stage": "research",
+  "summary": "Corrected all five research findings, regenerated the shared chronology table and inspected its source notes. The compiled research seal includes each registered legal authority underlying the edition-rights finding."
+}

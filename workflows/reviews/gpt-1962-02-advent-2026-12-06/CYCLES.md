@@ -95,3 +95,20 @@ reader with one typography advisory. The repeated Introit antiphon and three
 Preface exchanges switch to upright type after a paragraph break. The Latin
 words and the corresponding English paragraphs remain intact. Project
 Gutenberg reported temporary maintenance during the external link check.
+
+## Publication and archive
+
+The TLM catalog links the expansive study, concise reader and homily in
+its existing Second Sunday of Advent row. A fresh conversion verified all
+three readers. Two independent builds reproduced the changed browser data,
+and the complete product check validated 31,349 files across 13 products.
+The release check found no stale bindings after the three readers and
+their reviewed sources were registered. Each edition completed two native
+print passes. The study has 23 pages, the concise reader 10 and the homily
+3. Their [receipts](NATIVE-PRINT/summary.json) identify the compiled sources.
+
+Run `cdd38bf4c2c750eb` reached **ACCEPTED** with its five current independent
+reviews. A second export reproduced every file of the first, including the
+35 original stage packets and 35 original results. The
+[archive verification](ARCHIVE-VERIFICATION.json) records the file count
+and digest.
