@@ -74,3 +74,12 @@ Otherwise that praise might appear to flatter John. The revision restores
 those distinctions in the comparative commentary. A fresh reader verified
 both repairs, checked the Gradual in the chronology table and accepted
 the 3,728-word companion.
+
+## The homily
+
+“What John Could Tell the Dead” follows Gregory’s reading from the
+prisoner’s question to the Christian who sits beside a dying person.
+Its 1,156 spoken words take about ten to eleven minutes. The independent
+reader verified the cited fathers and the appointed texts and accepted
+the homily. The review notes the particular concern about food and
+conscience in the Roman congregation to which Paul wrote.
