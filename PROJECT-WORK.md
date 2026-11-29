@@ -5,7 +5,17 @@ This is Triptych's provider-neutral operational memory. Read it together with
 handoff, and before reporting completion. “Published,” “built,” “committed,”
 “pushed,” “review copy,” and “complete” are different states.
 
-Last reconciled: 2026-11-28.
+Last reconciled: 2026-11-29.
+
+## GPT Second Sunday of Advent, 1962 Missal, 6 December 2026
+
+<!-- promised-deliverable: gpt-1962-advent-2-2026-12-06 -->
+
+The maintainer requested the full propers workflow and publication to main.
+The scope gate admitted temporal identity 02 for the GPT collection. The
+three editions and their independent reviews are in progress. The
+[production plan](guidance/liturgy/propers-production-plan.md) records the
+target, and the [TLM catalog](library/traditional-latin-mass.md) owns its row.
 
 ## Gemini *The Creature Before God* trilogy and companion essays, 2026-11-28
 

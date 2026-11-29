@@ -283,6 +283,12 @@ family and borrows nothing from the other family or from any other provider.
 - Authorized 2026-11-25: provider `gemini`, identity `liturgy/roman-rite/1962/propers/temporal/01-first-sunday-of-advent`.
 - Authorized 2026-11-25: provider `gemini`, identity `liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s01-first-sunday-of-advent-year-b`.
 
+The maintainer's 29 November 2026 request opens the GPT Second Sunday of
+Advent for Sunday, 6 December 2026, and authorizes publication of the
+reviewed three-document set to main.
+
+- Authorized 2026-11-29: provider `gpt`, identity `liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent`.
+
 ### Reference-only publication scope
 
 An additional authorization here replaces full appointed-text reproduction

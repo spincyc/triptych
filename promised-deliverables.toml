@@ -1,6 +1,22 @@
 schema_version = 1
 
 [[deliverables]]
+id = "gpt-1962-advent-2-2026-12-06"
+owner = "PROJECT-WORK.md"
+promise = "Run the GPT 1962 propers workflow for the Second Sunday of Advent on 6 December 2026 and publish the reviewed study, synthesis and homily to main."
+state = "in_progress"
+
+  [[deliverables.requirements]]
+  id = "gpt-1962-advent-2-workflow"
+  criterion = "The dated proper-study run reaches ACCEPTED with current independent reviews of the research, study, synthesis, homily and web conversion. Its archive reproduces."
+  status = "open"
+
+  [[deliverables.requirements]]
+  id = "gpt-1962-advent-2-publication"
+  criterion = "The TLM catalog links all three readers, their native print compilations pass, the source and release checks pass, and the validated editions reach origin/main."
+  status = "open"
+
+[[deliverables]]
 id = "gemini-creature-before-god-2026-11-28"
 owner = "PROJECT-WORK.md"
 promise = "Author independent Gemini versions of all five The Creature Before God faith essays (Ontological Vertigo, The Due Return, At the End of Every Why, Against the Instrumentalists, and In Defense of the Particular), conduct independent read-only cold reviews and full remediation for each essay, harmonize across the five-essay series, update library/faith.md, Gemini source inventories, browser products, release bindings, and corpus index, verify all content/print/web/site gates on clean HEAD, and rebase/reconcile/push to origin/main."
