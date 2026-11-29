@@ -1,5 +1,5 @@
 {
- "generation_commit": "1bb9ba60c3b2c0603c31e5899db9f1c38c3b2342",
+ "generation_commit": "72238a669583434e4323c86f89b1f62889caf8b8",
  "readers": {
   "claude/articles/canon-law/clerical-celibacy-chastity-and-continence": {
    "canonical": "articles/canon-law/clerical-celibacy-chastity-and-continence",
@@ -10871,6 +10871,156 @@
    "release_status": "alpha",
    "source_format": "latex",
    "title": "First Sunday of Advent: The Lord Whom We Await"
+  },
+  "gpt/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent": {
+   "canonical": "liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "document": "liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent",
+    "eligibility": "eligible",
+    "inspected": "2026-11-29",
+    "inspected_by": "gpt, proper-study v20 run cdd38bf4c2c750eb, web-review iteration 0",
+    "inspection": "Compared 153 authored text blocks and 37 notes with the canonical TeX and checked the interpretations against Chrysostom and Gregory. Inspected the eleven appointments, both four-sense readings, chronology and all 84 in-article links in Chromium at 1280 and 390 CSS pixels. Conversion SHA-256 9847736bd5e7f3330d0e8209fded1ffac118fa4f090eb9a5716e1a4486f9c962.",
+    "record_type": "web-edition",
+    "reviewed": "2026-11-29",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/generation-metadata.tex",
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/main.tex",
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/proper-components.toml"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent",
+   "edition": "main",
+   "entrypoint": "src/gpt/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent",
+   "kind": "proper-1962",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Second Sunday of Advent: What John Sent His Disciples to See"
+  },
+  "gpt/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent-homily": {
+   "canonical": "liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent-homily"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "document": "liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent",
+    "eligibility": "eligible",
+    "inspected": "2026-11-29",
+    "inspected_by": "gpt, proper-study v20 run cdd38bf4c2c750eb, web-review iteration 0",
+    "inspection": "Compared 153 authored text blocks and 37 notes with the canonical TeX and checked the interpretations against Chrysostom and Gregory. Inspected the eleven appointments, both four-sense readings, chronology and all 84 in-article links in Chromium at 1280 and 390 CSS pixels. Conversion SHA-256 9847736bd5e7f3330d0e8209fded1ffac118fa4f090eb9a5716e1a4486f9c962.",
+    "record_type": "web-edition",
+    "reviewed": "2026-11-29",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/generation-metadata.tex",
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/homily.tex",
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/proper-components.toml"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent-homily",
+   "edition": "homily",
+   "entrypoint": "src/gpt/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/homily.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent-homily",
+   "kind": "proper-1962",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Second Sunday of Advent: What John Could Tell the Dead"
+  },
+  "gpt/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent-synthesis": {
+   "canonical": "liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent-synthesis"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "document": "liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent",
+    "eligibility": "eligible",
+    "inspected": "2026-11-29",
+    "inspected_by": "gpt, proper-study v20 run cdd38bf4c2c750eb, web-review iteration 0",
+    "inspection": "Compared 153 authored text blocks and 37 notes with the canonical TeX and checked the interpretations against Chrysostom and Gregory. Inspected the eleven appointments, both four-sense readings, chronology and all 84 in-article links in Chromium at 1280 and 390 CSS pixels. Conversion SHA-256 9847736bd5e7f3330d0e8209fded1ffac118fa4f090eb9a5716e1a4486f9c962.",
+    "record_type": "web-edition",
+    "reviewed": "2026-11-29",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/generation-metadata.tex",
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/proper-components.toml",
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/synthesis.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent-synthesis",
+   "edition": "synthesis",
+   "entrypoint": "src/gpt/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/synthesis.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent-synthesis",
+   "kind": "proper-1962",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Second Sunday of Advent: The Answer John Receives"
   },
   "gpt/liturgy/roman-rite/1962/propers/temporal/39-trinity-sunday": {
    "canonical": "liturgy/roman-rite/1962/propers/temporal/39-trinity-sunday",
