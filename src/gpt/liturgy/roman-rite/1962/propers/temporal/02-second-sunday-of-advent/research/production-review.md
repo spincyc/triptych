@@ -19,3 +19,19 @@ The revised study of the same eleven appointments contains **7,319 substantive w
 The revision checked Chrysostom, Matthew homily 36.3, and Gregory, Gospel homily I.6.1, for what each preacher thought John could announce among the dead. It checked the Gradual in Guéranger, Advent p. 172, and Augustine on Psalm 49, English Psalm L §§11–12, for the wording about sacrifice and the interpretation of mercy. It distinguished the living survivors in Irenaeus, Against Heresies V.35.1, from the bodily resurrection he affirms in §2. The element commentary now gives the petitions of the Collect, the accusation of slander in the psalm and the reason Jesus reproaches the cities of Galilee directly.
 
 The generated study files were current. The staged study manifest, research-mode components, content preflight and generation provenance passed. The author converted the revised study with Pandoc and the pinned Python Markdown 3.10.3 and checked the revised passages in the resulting web probe.
+
+## Concise study, derive-synthesis iteration 0
+
+The thematic exposition has 854 substantive words and the developed commentary 2,918, for **3,772 substantive words**. The count includes prose paragraphs in these two components, including italicized words, and excludes headings, footnotes, the opening tables, generated chronology and terminal apparatus. Apostrophes and hyphens within words are retained.
+
+The comparison places the two explanations beside the blessing in Matthew 11:6. In Matthew homily 36.2–3 Chrysostom holds that the two who brought the question could recognize a private reproach. In Gospel homily I.6.1 Gregory understands the blessing as an answer to John about Christ's willingness to undergo death. The commentary retains Chrysostom's objection to a herald among the dead and distinguishes Gregory's announcement from a further opportunity for repentance. The discussion of Romans 15 preserves the distinction between a promise made to Israel and the foretelling of Gentile conversion in Thomas, chapter 15, lecture 1. The Communion discussion distinguishes the living survivors in Irenaeus V.35.1 from his argument in §2 for the resurrection of those who died.
+
+The synthesis-specific source manifest, component coverage and presentation checks, generated assembly, content preflight, run provenance and selected-edition web conversion were checked. The whole-family source manifest still requires the homily at its later stage. No print proof or independent web inspection was performed in this stage.
+
+## Concise study, derive-synthesis iteration 1
+
+The revised comparison contains **3,728 substantive words** by the method above. The thematic exposition has 854 words and the developed commentary has 2,874.
+
+Chrysostom, Matthew homily 36.2, cites the complaint about those going to Jesus for baptism to explain the jealousy of John's followers. The concise commentary now distinguishes those earlier complainants from the two men who must report to John, and the people who sought baptism from the sick whom Jesus healed. In homily 37.1 the miracles have reassured the envoys, while the crowd may still suspect that John has begun to doubt. The commentary restores Chrysostom's reason for Jesus' delay in praising John: to speak in front of John's own disciples could seem like flattery of John.
+
+The synthesis manifest selection, component checks, generated source assembly, content preflight and provenance check passed. The selected-edition web conversion retained the corrected passages.

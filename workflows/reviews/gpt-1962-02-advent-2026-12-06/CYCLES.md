@@ -63,3 +63,14 @@ identifies the living survivors in his account of Jerusalem’s returning
 children. Removing repeated hypothetical comparisons left 7,319 words
 of exposition in this draft. The second independent reader accepted
 the revised study and confirmed the three repairs against their sources.
+
+## The concise companion
+
+The first concise review caught two changes of subject in the account
+of Chrysostom. The revision distinguishes the earlier complaint about
+baptisms from the report of those whom Jesus healed. In Chrysostom’s account Jesus
+waits until John’s disciples leave before praising John to the crowd.
+Otherwise that praise might appear to flatter John. The revision restores
+those distinctions in the comparative commentary. A fresh reader verified
+both repairs, checked the Gradual in the chronology table and accepted
+the 3,728-word companion.

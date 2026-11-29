@@ -17,8 +17,9 @@ research stage collated eleven appointments and documented Chrysostom’s
 and Gregory’s readings of Matthew 11. The first independent review
 returned five findings. Its [revision record](workflows/reviews/gpt-1962-02-advent-2026-12-06/CYCLES.md)
 describes the corrections. The third independent review accepted the
-revised research after two further Latin readings were checked. Drafting
-and review of the three reader editions are in progress. The
+revised research after two further Latin readings were checked. Independent
+readers have also accepted the expansive study and the concise comparison.
+The homily and publication stages are in progress. The
 [production plan](guidance/liturgy/propers-production-plan.md) records the
 target, and the [TLM catalog](library/traditional-latin-mass.md) owns its row.
 
