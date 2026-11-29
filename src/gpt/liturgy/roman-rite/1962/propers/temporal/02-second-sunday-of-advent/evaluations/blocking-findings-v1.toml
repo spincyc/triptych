@@ -49,12 +49,12 @@ provider = "gpt"
 run_id = "cdd38bf4c2c750eb"
 workflow = "proper-study"
 workflow_version = 20
-stage = "homily-review"
+stage = "web-review"
 iteration = 0
 disposition = "PASS"
 standing = 0
 accepted_count = 0
-advisory_count = 3
+advisory_count = 4
 observation_count = 0
 
 [[stages]]
@@ -105,6 +105,18 @@ accepted_count = 0
 advisory_count = 0
 observation_count = 0
 
+[[stages]]
+stage = "web-review"
+iteration = 0
+disposition = "PASS"
+run_id = "cdd38bf4c2c750eb"
+workflow = "proper-study"
+workflow_version = 20
+standing = 0
+accepted_count = 0
+advisory_count = 1
+observation_count = 0
+
 [[advisories]]
 stage = "homily-review"
 id = "HOM-001"
@@ -128,3 +140,11 @@ severity = "advisory"
 location = "propers/verified.md, introductory description and §§3 and 6. Pustet p. 4, PDF 90R, compared with Vatican 1962 p. 3, PDF 84R."
 problem = "The introduction says the entries record where the target differs from Pustet. Two spelling variants fall outside the stated normalizations. Pustet prints exurget in Romans 15:12 and expectamus in Matthew 11:3. The study correctly prints the target's exsurget and exspectamus. Neither changes the sense."
 required_result = "Mention the two historical spellings in the collation notes, or describe the notes as recording selected differences. Preserve the target wording in both readings."
+
+[[advisories]]
+stage = "web-review"
+id = "WEB-001"
+severity = "advisory"
+location = "Canonical Markdown lines 49–51 and 187–193, from sections/10-appointed-text.tex lines 8–12 and 134–142."
+problem = "Only the first paragraph in each multi-paragraph Latin quotation is italicized. The repeated Introit antiphon and the final three Preface exchanges switch to upright type in the same Latin block. The words, paragraph boundaries, and separate English quotations are intact."
+required_result = "Preserve the Latin quotation’s italic type across paragraph breaks so the repeated antiphon and all four Preface exchanges display consistently."

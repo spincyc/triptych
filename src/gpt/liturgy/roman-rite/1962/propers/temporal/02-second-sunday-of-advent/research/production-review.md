@@ -61,3 +61,13 @@ At this stage the content identity covered 28 inputs and the evidence identity c
 | Homily (`homily.tex`) | `b1aec1c86d53c949cbe4a40ac391bbfe10a19092f32aabf69a2d193b48eaed2e` |
 
 The request covered source and reader publication. No print export or physical-page inspection was performed.
+
+## Source and reader publication, 29 November 2026
+
+In proper-study v20 run `cdd38bf4c2c750eb`, the independent reviews passed for the research at iteration 2, the expansive study and concise study at iteration 1, and the homily and canonical web reader at iteration 0. Fresh calculations matched the engine's accepted inputs for all five reviews. The artifact gate passed at iteration 0. The three-entrypoint content schema and its owning validators passed again before release.
+
+The web reviewer compared 153 authored text blocks and 37 notes with the expansive study's TeX. The review checked the interpretations against Chrysostom's Homily 36 on Matthew and Gregory's Gospel Homily I.6 and inspected the reader in Chromium at widths of 1280 and 390 CSS pixels. All eleven appointments, both interpretations' four senses, and the chronology were present. All 84 links within the article resolved. Eight of nine external destinations responded successfully. Project Gutenberg returned a maintenance page. The reviewer recorded one advisory about the Latin italics in the repeated Introit antiphon and the Preface exchanges.
+
+A fresh canonical conversion matched the reviewed Markdown byte for byte (SHA-256 `9847736bd5e7f3330d0e8209fded1ffac118fa4f090eb9a5716e1a4486f9c962`). The canonical inspection is recorded in `web-edition.toml`. All three readers passed the converter's fidelity checks. The concise study and homily have converter verification only.
+
+Each of the three outputs has its own alpha release record under the standing `perpetual-public-repository-2026` authorization. Row 02 of the traditional Latin Mass catalog links the full study, synthesis and homily in that order in its ChatGPT column. One canonical publication marker identifies the family.
