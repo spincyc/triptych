@@ -1,6 +1,112 @@
 schema_version = 1
 
 [[deliverables]]
+id = "gemini-wave-three-showcase-2026-11-28"
+owner = "PROJECT-WORK.md"
+promise = "Deliver all six Wave 3 Gemini showcase lanes (8 publications: illustrated Holy Rosary; Natural and Positive, Divine and Human Law; Heresies in Catholic History; Biblical Translation Histories BT-01 Septuagint and BT-02 Vulgate; 1962 Assembling the Mass; and The First Novena Ascension to Pentecost plus its derived Daily Prayer Book) independently authored from tracked primary witnesses, independently cold-reviewed, remediated, and re-verified, integrated into owning catalogs, Gemini source inventories, browser products, release bindings, and corpus index, verified across all content, native print, web, and site gates, and committed locally on feature/triptych/docs."
+state = "complete"
+
+  [[deliverables.requirements]]
+  id = "wave3-lane-1-holy-rosary"
+  criterion = "src/gemini/theology/mariology/rosary is independently authored with 5 audited 8-bit grayscale monochrome graphite plates, independently cold-reviewed, remediated, and passes schema, metadata, preflight, web-edition, and pinned wasmtex native-print-compile gates."
+  status = "pass"
+  evidence = [
+    "src/gemini/theology/mariology/rosary/publication.toml",
+    "src/gemini/theology/mariology/rosary/research/prayer-text-audit.md",
+    "src/gemini/theology/mariology/rosary/research/artwork-audit.md",
+    "src/gemini/theology/mariology/rosary/research/cold-review.md",
+    "release/publications/gemini/theology/mariology/rosary.json",
+    "library/mariology.md",
+    "PROJECT-WORK.md",
+  ]
+
+  [[deliverables.requirements]]
+  id = "wave3-lane-2-natural-positive-law"
+  criterion = "src/gemini/articles/canon-law/natural-positive-divine-human-law is independently authored with full CIC 1983 / CCEO 1990 Legal Scope and Currentness as of 2026-11-28, independently cold-reviewed, remediated, and passes schema, metadata, preflight, web-edition, and pinned wasmtex native-print-compile gates."
+  status = "pass"
+  evidence = [
+    "src/gemini/articles/canon-law/natural-positive-divine-human-law/publication.toml",
+    "src/gemini/articles/canon-law/natural-positive-divine-human-law/research/cold-review.md",
+    "release/publications/gemini/articles/canon-law/natural-positive-divine-human-law.json",
+    "library/law-and-church-discipline.md",
+    "PROJECT-WORK.md",
+  ]
+
+  [[deliverables.requirements]]
+  id = "wave3-lane-3-heresies"
+  criterion = "src/gemini/theology/heresies/heresies-in-catholic-history is independently authored with controlling corpus-inventory.md and monotonic 124-row timeline-audit.md, independently cold-reviewed, remediated, and passes schema, metadata, preflight, web-edition, and pinned wasmtex native-print-compile gates."
+  status = "pass"
+  evidence = [
+    "src/gemini/theology/heresies/heresies-in-catholic-history/publication.toml",
+    "src/gemini/theology/heresies/heresies-in-catholic-history/research/corpus-inventory.md",
+    "src/gemini/theology/heresies/heresies-in-catholic-history/research/timeline-audit.md",
+    "src/gemini/theology/heresies/heresies-in-catholic-history/research/cold-review.md",
+    "release/publications/gemini/theology/heresies/heresies-in-catholic-history.json",
+    "library/heresies.md",
+    "PROJECT-WORK.md",
+  ]
+
+  [[deliverables.requirements]]
+  id = "wave3-lane-4-biblical-translations"
+  criterion = "src/gemini/history/biblical-translations/01-septuagint and 02-vulgate are independently authored with shared Gemini account-format.tex and evidence-map.md records, independently cold-reviewed, remediated, and pass schema, metadata, preflight, web-edition, and pinned wasmtex native-print-compile gates."
+  status = "pass"
+  evidence = [
+    "src/gemini/history/biblical-translations/account-format.tex",
+    "src/gemini/history/biblical-translations/01-septuagint/publication.toml",
+    "src/gemini/history/biblical-translations/01-septuagint/research/cold-review.md",
+    "src/gemini/history/biblical-translations/02-vulgate/publication.toml",
+    "src/gemini/history/biblical-translations/02-vulgate/research/cold-review.md",
+    "release/publications/gemini/history/biblical-translations/01-septuagint.json",
+    "release/publications/gemini/history/biblical-translations/02-vulgate.json",
+    "library/historical-accounts.md",
+    "PROJECT-WORK.md",
+  ]
+
+  [[deliverables.requirements]]
+  id = "wave3-lane-5-assembling-the-mass"
+  criterion = "src/gemini/liturgy/roman-rite/1962/reference/assembling-the-mass is independently authored with tool-verified worked cases and rubric-index.md, independently cold-reviewed, remediated, and passes schema, metadata, preflight, web-edition, and pinned wasmtex native-print-compile gates."
+  status = "pass"
+  evidence = [
+    "src/gemini/liturgy/roman-rite/1962/reference/assembling-the-mass/publication.toml",
+    "src/gemini/liturgy/roman-rite/1962/reference/assembling-the-mass/research/rubric-index.md",
+    "src/gemini/liturgy/roman-rite/1962/reference/assembling-the-mass/research/worked-cases.md",
+    "src/gemini/liturgy/roman-rite/1962/reference/assembling-the-mass/research/cold-review.md",
+    "release/publications/gemini/liturgy/roman-rite/1962/reference/assembling-the-mass.json",
+    "library/traditional-latin-mass.md",
+    "PROJECT-WORK.md",
+  ]
+
+  [[deliverables.requirements]]
+  id = "wave3-lane-6-first-novena-pair"
+  criterion = "src/gemini/devotions/novenas/00-ascension-to-pentecost and mechanically derived 00-ascension-to-pentecost-daily-prayer are independently authored with shared Gemini novena formatting and 9 distinct collated received prayers, independently cold-reviewed, remediated, and pass schema, metadata, preflight, web-edition, and pinned wasmtex native-print-compile gates."
+  status = "pass"
+  evidence = [
+    "src/gemini/devotions/novenas/00-ascension-to-pentecost/publication.toml",
+    "src/gemini/devotions/novenas/00-ascension-to-pentecost/research/prayer-inventory.md",
+    "src/gemini/devotions/novenas/00-ascension-to-pentecost/research/cold-review.md",
+    "src/gemini/devotions/novenas/00-ascension-to-pentecost-daily-prayer/publication.toml",
+    "src/gemini/devotions/novenas/00-ascension-to-pentecost-daily-prayer/research/derivation.md",
+    "release/publications/gemini/devotions/novenas/00-ascension-to-pentecost.json",
+    "release/publications/gemini/devotions/novenas/00-ascension-to-pentecost-daily-prayer.json",
+    "library/prayer.md",
+    "PROJECT-WORK.md",
+  ]
+
+  [[deliverables.requirements]]
+  id = "wave3-integration-and-local-commit"
+  criterion = "All six owning catalogs, 35-publication Gemini source inventories and classification review, browser products, release bindings, and corpus index are refreshed to a clean fixed point, all deployment, source, public-site, public-alpha, and pinned wasmtex native-print-compile gates pass on clean HEAD, and validated commits land on local feature/triptych/docs."
+  status = "pass"
+  evidence = [
+    "src/sources/inventories/gemini-publications-v1.toml",
+    "src/sources/inventories/gemini-classification-review-v1.toml",
+    "release/browser-products.json",
+    "release/public-alpha.json",
+    "release/rights/public-alpha-2026-07-15.md",
+    "src/index/corpus/index.json",
+    "PROJECT-WORK.md",
+  ]
+
+[[deliverables]]
 id = "gemini-creature-before-god-2026-11-28"
 owner = "PROJECT-WORK.md"
 promise = "Author independent Gemini versions of all five The Creature Before God faith essays (Ontological Vertigo, The Due Return, At the End of Every Why, Against the Instrumentalists, and In Defense of the Particular), conduct independent read-only cold reviews and full remediation for each essay, harmonize across the five-essay series, update library/faith.md, Gemini source inventories, browser products, release bindings, and corpus index, verify all content/print/web/site gates on clean HEAD, and rebase/reconcile/push to origin/main."

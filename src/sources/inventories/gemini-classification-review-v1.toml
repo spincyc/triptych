@@ -1,8 +1,12 @@
 classification_schema = 1
 record_type = "publication-source-classification-review"
 audited_on = "2026-11-28"
-publication_snapshot = "sha256:e752ebee4725d7913d0dd4f37aee34862f61f9d83e79276eb9ae28d55bbcf228"
-classification_snapshot = "sha256:817c5f2682ebeacbf15443b63fbf92c5f2c2ead2fdee7d0267adfe593b968f19"
+publication_snapshot = "sha256:e73dc4b04e78512a5c47d1dde23809adf1ee6ae34ce3eef5fd1a4f1e4fca1fb4"
+classification_snapshot = "sha256:bd41a9af8d75d5febe31a0db25c494f6901aabf9fbb4f0b5967b809ef27419e4"
+
+[[classifications]]
+document = "articles/canon-law/natural-positive-divine-human-law"
+source_categories = ["canon-law", "classical", "historical-primary", "institutional-current", "magisterial", "patristic", "scholastic", "scripture"]
 
 [[classifications]]
 document = "articles/faith/against-the-instrumentalists"
@@ -61,8 +65,28 @@ document = "biographies/saint-gregory-the-great"
 source_categories = ["historical-primary", "liturgical", "patristic", "secondary"]
 
 [[classifications]]
+document = "devotions/novenas/00-ascension-to-pentecost"
+source_categories = ["historical-primary", "institutional-current", "liturgical", "magisterial", "patristic", "prayer-devotional", "scholastic", "scripture"]
+
+[[classifications]]
+document = "devotions/novenas/00-ascension-to-pentecost-daily-prayer"
+source_categories = ["liturgical", "prayer-devotional"]
+
+[[classifications]]
+document = "history/biblical-translations/01-septuagint"
+source_categories = ["classical", "historical-primary", "magisterial", "patristic", "scripture", "secondary"]
+
+[[classifications]]
+document = "history/biblical-translations/02-vulgate"
+source_categories = ["historical-primary", "liturgical", "magisterial", "patristic", "scripture", "secondary"]
+
+[[classifications]]
 document = "liturgy/roman-rite/1962/propers/temporal/01-first-sunday-of-advent"
 source_categories = ["finding-aid", "historical-primary", "institutional-current", "liturgical", "magisterial", "patristic", "prayer-devotional", "repository-internal", "scholastic", "scripture", "secondary"]
+
+[[classifications]]
+document = "liturgy/roman-rite/1962/reference/assembling-the-mass"
+source_categories = ["canon-law", "historical-primary", "institutional-current", "liturgical", "magisterial", "secondary"]
 
 [[classifications]]
 document = "liturgy/roman-rite/1962/seasons/advent"
@@ -101,8 +125,16 @@ document = "theology/angelology"
 source_categories = ["classical", "historical-primary", "liturgical", "magisterial", "patristic", "prayer-devotional", "scholastic", "scripture", "secondary"]
 
 [[classifications]]
+document = "theology/heresies/heresies-in-catholic-history"
+source_categories = ["canon-law", "historical-primary", "institutional-current", "magisterial", "patristic", "scholastic", "scripture", "secondary"]
+
+[[classifications]]
 document = "theology/mariology/ark-of-the-covenant"
 source_categories = ["finding-aid", "historical-primary", "institutional-current", "magisterial", "patristic", "prayer-devotional", "scholastic", "scripture", "secondary"]
+
+[[classifications]]
+document = "theology/mariology/rosary"
+source_categories = ["canon-law", "historical-primary", "institutional-current", "liturgical", "magisterial", "patristic", "prayer-devotional", "scholastic", "scripture"]
 
 [[classifications]]
 document = "theology/sacraments"
