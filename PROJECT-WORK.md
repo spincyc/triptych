@@ -18,8 +18,12 @@ and Gregory’s readings of Matthew 11. The first independent review
 returned five findings. Its [revision record](workflows/reviews/gpt-1962-02-advent-2026-12-06/CYCLES.md)
 describes the corrections. The third independent review accepted the
 revised research after two further Latin readings were checked. Independent
-readers have accepted the expansive study, the concise comparison and
-the homily. Source, reader and publication checks follow. The
+readers accepted the expansive study, the concise comparison and the
+homily. The independent web review checked 84 internal links and both
+desktop and mobile layouts. The TLM catalog includes the three entries, and
+their [native print receipts](workflows/reviews/gpt-1962-02-advent-2026-12-06/NATIVE-PRINT/summary.json)
+record 23, 10 and 3 pages respectively. Release verification and deployment
+are in progress. The
 [production plan](guidance/liturgy/propers-production-plan.md) records the
 target, and the [TLM catalog](library/traditional-latin-mass.md) owns its row.
 
