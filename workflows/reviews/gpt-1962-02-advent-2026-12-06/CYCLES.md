@@ -51,3 +51,15 @@ The third independent research review accepted the collation and the two
 interpretations. The chronology reproduced from the shared sources.
 The reviewer flagged two encyclopedia article titles for accurate citation
 in the studies and two historical spellings in Pustet.
+
+## The full study
+
+The first study reviewer returned to Chrysostom’s homily to check how
+far his disagreement with Gregory extends. Chrysostom explicitly
+rejects the notion that John must preach among the dead. The revision
+also explains how Augustine reads the Gradual’s covenant and sacrifices
+and why he draws a consequence for mercy. A passage on Irenaeus now
+identifies the living survivors in his account of Jerusalem’s returning
+children. Removing repeated hypothetical comparisons left 7,319 words
+of exposition in this draft. The second independent reader accepted
+the revised study and confirmed the three repairs against their sources.

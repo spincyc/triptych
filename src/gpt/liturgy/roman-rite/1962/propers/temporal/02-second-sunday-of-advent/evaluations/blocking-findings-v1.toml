@@ -49,8 +49,8 @@ provider = "gpt"
 run_id = "cdd38bf4c2c750eb"
 workflow = "proper-study"
 workflow_version = 20
-stage = "research-review"
-iteration = 2
+stage = "study-review"
+iteration = 1
 disposition = "PASS"
 standing = 0
 accepted_count = 0
@@ -67,6 +67,18 @@ workflow_version = 20
 standing = 0
 accepted_count = 0
 advisory_count = 2
+observation_count = 0
+
+[[stages]]
+stage = "study-review"
+iteration = 1
+disposition = "PASS"
+run_id = "cdd38bf4c2c750eb"
+workflow = "proper-study"
+workflow_version = 20
+standing = 0
+accepted_count = 0
+advisory_count = 0
 observation_count = 0
 
 [[advisories]]

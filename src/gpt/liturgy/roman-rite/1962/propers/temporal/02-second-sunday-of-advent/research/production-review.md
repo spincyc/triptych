@@ -11,3 +11,11 @@ At the verse about reporting what the envoys saw, Chrysostom explains why a decl
 The reader-prose revision replaced a summary that John gave preparation “a face and a cost” with the particular circumstance in the Gospel, that John can only send others from prison. At the Postcommunion the sentence about receiving nourishment distinguishes the gift of Christ under the appearance of bread from the cures of the body named in the Gospel.
 
 The staged publication-manifest loader validated the available main entrypoint and its shared source requirements. The currentness and research-mode component checks passed, including format, presentation, authority and orientation-v3. Content preflight checked the eleven references, fifty-two source bindings, chronology and independent interpretive coverage. Provenance matches the workflow packet. The author conversion probe used Pandoc and Python Markdown 3.10.3. The probe is a source conversion check. No author print export or physical-page inspection was requested or performed.
+
+## Expansive study, author-study iteration 1
+
+The revised study of the same eleven appointments contains **7,319 substantive words** by the method above. The opening has 419 words, the commentary 2,317, the disciples interpretation 2,147, the descent interpretation 2,135 and the comparison 301.
+
+The revision checked Chrysostom, Matthew homily 36.3, and Gregory, Gospel homily I.6.1, for what each preacher thought John could announce among the dead. It checked the Gradual in Guéranger, Advent p. 172, and Augustine on Psalm 49, English Psalm L §§11–12, for the wording about sacrifice and the interpretation of mercy. It distinguished the living survivors in Irenaeus, Against Heresies V.35.1, from the bodily resurrection he affirms in §2. The element commentary now gives the petitions of the Collect, the accusation of slander in the psalm and the reason Jesus reproaches the cities of Galilee directly.
+
+The generated study files were current. The staged study manifest, research-mode components, content preflight and generation provenance passed. The author converted the revised study with Pandoc and the pinned Python Markdown 3.10.3 and checked the revised passages in the resulting web probe.
