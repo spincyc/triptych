@@ -1,0 +1,584 @@
+schema = 2
+record_type = "bindings"
+document = "theology/mariology/immaculate-conception"
+
+# --- Primary Dogmatic & Magisterial Witnesses (Public Domain) ---
+
+[[bindings]]
+source_id = "artifact.pius-ix-acta.volume-01.1854-rome-mul.ocr-898bc939f063"
+loci = ["Ubi primum (pp. 162-166, LF L5850-6020)", "Ineffabilis Deus (pp. 597-619, LF L21689-22528)"]
+claim_keys = ["dogmatic-definition", "ubi-primum", "magisterial-path"]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected"]
+context = "1854 Roman Latin Acta of Pope Pius IX (uncorrected OCR; capped at inspected) inspecting both Ubi primum (2 Feb 1849) and Ineffabilis Deus (8 Dec 1854)."
+source_fingerprint = "sha256:cc85f8013f30155f9e7472bc1584bade2ee678b5c3aa33ba1266ae4c3c38985b"
+
+[[bindings]]
+source_id = "artifact.papal-collections.pius-ix-official-documents-1855.1855-murphy-bilingual.historical-ocr-b925ea4c6071"
+loci = ["Consistory Allocution 1 Dec 1854 (L198-461)", "Ineffabilis Deus Latin (pp. 19-58, L465-1565)", "Ineffabilis Deus English (pp. 59-100, L1566-2691)"]
+claim_keys = ["dogmatic-definition", "scriptural-appeals", "trent-exemption", "magisterial-path", "augustine-exception"]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected"]
+context = "1855 Baltimore Murphy bilingual Latin/English collection (historical OCR; capped at inspected) supplying the Latin definition formula, the Augustine Latin echo (L1152-1153), and the 1855 English translation (noting the translator's omission of ac Nostra restored in brackets)."
+source_fingerprint = "sha256:43045fd77cab7fc87d13f3bd0b5c01260a95604df5c285d6490b9f520f598405"
+
+[[bindings]]
+source_id = "segment.pius-ix.ineffabilis-deus.1855-murphy-english.complete-english-ocr"
+loci = ["Ineffabilis Deus complete English (L1566-2691)"]
+claim_keys = ["dogmatic-definition"]
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected"]
+context = "Constituent public-domain English segment of Ineffabilis Deus in the 1855 Murphy bilingual volume (record ceiling: inspected)."
+source_fingerprint = "sha256:32ddcdb1eee7314b6776176d5357ea56ff6bc1e7cd647366f1a9d7fcf9dab800"
+
+[[bindings]]
+source_id = "artifact.bullarium-romanum.volume-16.1869-turin-latin.ocr-0f03225f9356"
+loci = ["Alexander VII, Sollicitudo omnium Ecclesiarum, Const. CCCLXVI (pp. 739-740, LF L90282-90430)"]
+claim_keys = ["magisterial-path", "trent-exemption", "passive-conception"]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected"]
+context = "1869 Turin Bullarium Romanum Vol. 16 (uncorrected OCR; capped at inspected) inspecting Pope Alexander VII's Sollicitudo omnium Ecclesiarum (8 Dec 1661)."
+source_fingerprint = "sha256:bca4e250fc53970baaa053b575de68836a6ecbd65e8efc4a03ce52edac7e757d"
+
+[[bindings]]
+source_id = "artifact.bullarium-romanum.volume-21.1871-turin-latin.ocr-e4950e28f82c"
+loci = ["Clement XI, Commissi nobis, Const. CXX (LF L47141-47218)"]
+claim_keys = ["magisterial-path", "canonical-obligation"]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected"]
+context = "1871 Turin Bullarium Romanum Vol. 21 (uncorrected OCR; capped at inspected) inspecting Pope Clement XI's Commissi nobis (6 Dec 1708)."
+source_fingerprint = "sha256:215a24fe2164d102ef1c6973eb2e192ff4c3487f8bbc65d37f4dbc723837f516"
+
+[[bindings]]
+source_id = "artifact.papal.pius-x.hf-p-x-enc-02021904-ad-diem-illum-laetissimum.2026-10-26-vatican-la.latin-text-3b71befe5070"
+loci = ["Ad Diem Illum Laetissimum (L1-68; definition quote L11; Lourdes L13)"]
+claim_keys = ["dogmatic-definition", "lourdes", "magisterial-path"]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-11-29"
+context = "Public-domain normalized Latin text of Pope St. Pius X's 50th-anniversary encyclical Ad Diem Illum Laetissimum (2 Feb 1904), quoting the 1854 definition clause cleanly (fuisse immunem) and noting the 1858 Lourdes apparitions."
+source_fingerprint = "sha256:c1d3cca77b240146992eb423783ba1683471ddcbc95900fdd28962074553bed0"
+
+[[bindings]]
+source_id = "artifact.acta-papal-archives.ass.040.historical-text-207ee29a"
+loci = ["SCR Decree Urbis et Orbis (13 Nov 1907), ASS 40 pp. 747-749 (historical.txt LF L28689-28766; splitlines L29434-29515)"]
+claim_keys = ["lourdes", "liturgical-reception"]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected"]
+context = "Acta Sanctae Sedis Vol. 40 (historical OCR; capped at inspected) inspecting the Sacred Congregation of Rites decree extending the Feast of the Apparition of Our Lady of Lourdes (11 Feb) to the universal Church from 1908."
+source_fingerprint = "sha256:1d19c24fafe856398f44a452041562e38f2c5c8f17bec245044279fb6905d00b"
+
+# --- Primary Scriptural Witnesses (Douay-Rheims Challoner) ---
+
+[[bindings]]
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-01-genesis-4f9a0975"
+loci = ["Genesis.3.9-15", "Genesis.3.20"]
+claim_keys = ["protoevangelium", "liturgy-postconciliar"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-11-29"
+context = "Douay-Rheims Challoner Genesis witness for the Protoevangelium (Gen 3:15, 'she shall crush') and Adam naming Eve 'the mother of all the living' (Gen 3:20)."
+source_fingerprint = "sha256:aba8e34331af3fc19e272bdef11140f842ca4e75fb2d097f1c8211b637d4fe94"
+
+[[bindings]]
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-18-judith-9dfd5347"
+loci = ["Judith.13.23", "Judith.15.10"]
+claim_keys = ["liturgical-accommodation", "liturgy-1962"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-11-29"
+context = "Douay-Rheims Judith witness for the accommodated acclamations used in the 1962 Gradual and Tota pulchra es."
+source_fingerprint = "sha256:ddd7681fab2b81a4ed671839459772c6cdbde43ff07639d860258dcb41113e6d"
+
+[[bindings]]
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-21-psalms-578f023d"
+loci = ["Psalms.29.2", "Psalms.97.1-4"]
+claim_keys = ["liturgy-1962", "liturgy-postconciliar"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-11-29"
+context = "Douay-Rheims Gallican Psalter witness for Ps 29(30):2 (1962 Introit verse) and Ps 97(98):1-4 (postconciliar Responsorial Psalm)."
+source_fingerprint = "sha256:04b581584ed78f861cef34251b2da71ddc94429cd7228ea8cc6585a2aa4a5a41"
+
+[[bindings]]
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-22-proverbs-e8c05f66"
+loci = ["Proverbs.8.22-35"]
+claim_keys = ["liturgical-accommodation", "liturgy-1962"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-11-29"
+context = "Douay-Rheims Proverbs witness for the accommodated Wisdom lesson appointed in the 1962 Roman Missal."
+source_fingerprint = "sha256:483bdfb997b52fe6fb5c5a8fe17893eca7b6ee57a54ae75da6c25b001a3b670c"
+
+[[bindings]]
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-24-canticle-of-canticles-147bc517"
+loci = ["CanticleOfCanticles.4.7"]
+claim_keys = ["liturgical-accommodation", "liturgy-1962", "devotion"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-11-29"
+context = "Douay-Rheims Song of Songs witness for 4:7 ('Thou art all fair, O my love, and there is not a spot in thee')."
+source_fingerprint = "sha256:12305302af5bd9468b6a70ea89400e21aa5b7f76c89fd30747beb3d2f7a32f9f"
+
+[[bindings]]
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-27-isaias-7c9a1228"
+loci = ["Isaias.61.10"]
+claim_keys = ["liturgical-accommodation", "liturgy-1962", "liturgy-postconciliar"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-11-29"
+context = "Douay-Rheims Isaias witness for 61:10 (Gaudens gaudebo), shared by the 1962 Introit and postconciliar Entrance Antiphon."
+source_fingerprint = "sha256:41639d5457be3a0a6446fe59d3c59c7561aacfef7bc43089f650a7353452bbf8"
+
+[[bindings]]
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-49-luke-d8269c33"
+loci = ["Luke.1.26-38"]
+claim_keys = ["kecharitomene", "liturgy-1962", "liturgy-postconciliar"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-11-29"
+context = "Douay-Rheims Luke witness for the Annunciation (Luke 1:26-28 in 1962; Luke 1:26-38 in the postconciliar Lectionary)."
+source_fingerprint = "sha256:b6acab91674d3bbe04726da30c835175a133104d3db53fcf3f8e45b1d5b4ba6e"
+
+[[bindings]]
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-56-ephesians-10c79be0"
+loci = ["Ephesians.1.3-6", "Ephesians.1.11-12"]
+claim_keys = ["kecharitomene", "liturgy-postconciliar"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-11-29"
+context = "Douay-Rheims Ephesians witness for eternal election to be 'holy and unspotted' (1:4) and 'graced us, in his beloved son' (1:6)."
+source_fingerprint = "sha256:faac3fc52bb177cb8aeb9f5f56ceb440558a3cd57823293335446f8ae7c4dbf6"
+
+[[bindings]]
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-73-apocalypse-9ae5c352"
+loci = ["Apocalypse.11.19-12.6"]
+claim_keys = ["ark-woman-typology"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-11-29"
+context = "Douay-Rheims Apocalypse witness for the opened heavenly temple, the Ark of the Testament (11:19), and the Woman clothed with the sun (12:1-6)."
+source_fingerprint = "sha256:b28bde358a8ffc3aa2486baeeeda9bb23021b0bab1a8dccd447d33b2f7225cdb"
+
+# --- Latin Vulgate, Septuagint, and Greek Lexical Controls ---
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-01-genesis-aef47948"
+loci = ["Genesis.3.15", "Genesis.3.20"]
+claim_keys = ["protoevangelium"]
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-11-29"
+context = "Clementine Vulgate Latin witness for Gen 3:15 (feminine 'ipsa conteret caput tuum') and 3:20."
+source_fingerprint = "sha256:5df2123b7aac068d93661dfff80cc9cd65231a5056a1e8688ade8551d006da79"
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-18-judith-c271f5df"
+loci = ["Judith.13.23", "Judith.15.10"]
+claim_keys = ["liturgical-accommodation", "liturgy-1962"]
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-11-29"
+context = "Clementine Vulgate Judith witness for Benedicta es tu and Tu gloria Jerusalem."
+source_fingerprint = "sha256:9ed4805df154dede90e044e7cc6813ae6d4236ba3b5392ad34796f8e36bee0bf"
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-21-psalms-d20e21f8"
+loci = ["Psalms.29.2", "Psalms.97.1-4"]
+claim_keys = ["liturgy-1962", "liturgy-postconciliar"]
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-11-29"
+context = "Clementine Vulgate Gallican Psalter witness for Ps 29:2 (Exaltabo te) and Ps 97:1-4 (Cantate Domino canticum novum)."
+source_fingerprint = "sha256:1481d71b5253d2bf9644408f82c40a7cd90fce2191d6586d9fa24b0f62d49130"
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-22-proverbs-36a7353f"
+loci = ["Proverbs.8.22-35"]
+claim_keys = ["liturgical-accommodation", "liturgy-1962"]
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-11-29"
+context = "Clementine Vulgate Proverbs witness for Dominus possedit me and jam concepta eram (8:24)."
+source_fingerprint = "sha256:d3e5b28e416db87362a8546947249ec430f2c20519e9ddd053a88449da263425"
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-24-canticle-of-canticles-cbb93891"
+loci = ["CanticleOfCanticles.4.7"]
+claim_keys = ["liturgical-accommodation", "liturgy-1962", "devotion"]
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-11-29"
+context = "Clementine Vulgate Canticle witness for Tota pulchra es, amica mea, et macula non est in te."
+source_fingerprint = "sha256:f5b1259590b0a5b3904017bb478a20dde6861ca937559ef467c3b5ed49d8d681"
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-27-isaias-0eb1c68d"
+loci = ["Isaias.61.10"]
+claim_keys = ["liturgical-accommodation", "liturgy-1962", "liturgy-postconciliar"]
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-11-29"
+context = "Clementine Vulgate Isaias witness for Gaudens gaudebo in Domino."
+source_fingerprint = "sha256:c8ebe298666fd689c0132d046e7f8fa2dfd6c20878929f328179eceec44e8ef5"
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-49-luke-28ae5d9a"
+loci = ["Luke.1.26-38"]
+claim_keys = ["kecharitomene", "liturgy-1962", "liturgy-postconciliar"]
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-11-29"
+context = "Clementine Vulgate Luke witness for Ave gratia plena (1:28) and Mary's Fiat (1:38)."
+source_fingerprint = "sha256:c5eb7131bf4e265eeb034ea4bcbceb09f8cddff2c696746f2b4545321b823993"
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-56-ephesians-d9b55031"
+loci = ["Ephesians.1.3-6", "Ephesians.1.11-12"]
+claim_keys = ["kecharitomene", "liturgy-postconciliar"]
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-11-29"
+context = "Clementine Vulgate Ephesians witness for sancti et immaculati (1:4) and gratificavit (1:6)."
+source_fingerprint = "sha256:4d2596708ce220f89b008d96cdf3fc6367d6f4698b2abe567517bac4f836648b"
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-73-apocalypse-8f990cb5"
+loci = ["Apocalypse.11.19", "Apocalypse.12.1-6"]
+claim_keys = ["ark-woman-typology"]
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-11-29"
+context = "Clementine Vulgate Apocalypse witness for arca testamenti ejus (11:19) and mulier amicta sole (12:1)."
+source_fingerprint = "sha256:1e09288828e4aec305ad49b08772c911f0d6a98526f66f7a5c47ed359ecad92b"
+
+[[bindings]]
+source_id = "artifact.lancelot-brenton.septuagint-english-translation.ebible-eng-brenton.verse-text-01-genesis-61ab97a1"
+loci = ["Genesis.3.15", "Genesis.3.20"]
+claim_keys = ["protoevangelium"]
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-11-29"
+context = "Brenton English Septuagint Genesis witness attesting masculine 'he shall watch against thy head' at Gen 3:15 and 'Life' at Gen 3:20."
+source_fingerprint = "sha256:4e3159890d1f18f7153d87226031dc718fba357e722a96e37d846a3435f8cdd2"
+
+[[bindings]]
+source_id = "artifact.lancelot-brenton.septuagint-english-translation.ebible-eng-brenton.verse-text-26-proverbs-846c75bd"
+loci = ["Proverbs.8.22-35"]
+claim_keys = ["liturgical-accommodation"]
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-11-29"
+context = "Brenton English Septuagint Proverbs witness for 8:22-35."
+source_fingerprint = "sha256:f47f7cefe1f91751915e46cd7b8f8dd28d79c03c90d257b7474f584f71a4de00"
+
+[[bindings]]
+source_id = "artifact.lancelot-brenton.septuagint-english-translation.ebible-eng-brenton.verse-text-28-song-of-songs-696d43ee"
+loci = ["SongOfSongs.4.7"]
+claim_keys = ["liturgical-accommodation"]
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-11-29"
+context = "Brenton English Septuagint Song of Songs witness for 4:7."
+source_fingerprint = "sha256:0b1cab77d890458fff3a12c263b9704f7667c10421ec730351c68121f2d44aa9"
+
+[[bindings]]
+source_id = "artifact.robinson-pierpont.greek-new-testament-byzantine-textform.rp2018-byztxt-unicode-csv.ccat-csv-luk-82225821"
+loci = ["Luke 1:28"]
+claim_keys = ["kecharitomene"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-11-29"
+context = "Robinson-Pierpont Byzantine Greek NT witness verifying kecharitomene and the Byzantine/Vulgate closing clause eulogemene sy en gynaixin at Luke 1:28."
+source_fingerprint = "sha256:0dcb9cf834727b00d8e1796afb84d1fb28f251444982dd5cbc9b56cbdad7de86"
+
+[[bindings]]
+source_id = "artifact.robinson-pierpont.greek-new-testament-byzantine-textform.rp2018-byztxt-unicode-csv.ccat-csv-rev-ddfbc25d"
+loci = ["Rev 11:19-12:6"]
+claim_keys = ["ark-woman-typology"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-11-29"
+context = "Robinson-Pierpont Byzantine Greek NT Revelation witness for the Ark of the Covenant (11:19) and Woman clothed with the sun (12:1)."
+source_fingerprint = "sha256:dcb8eb144a219c1bef1bf3a81c2a8dbdc0a26028a78ab737e566ca9db704fbe5"
+
+[[bindings]]
+source_id = "artifact.society-of-biblical-literature.sbl-greek-new-testament.faithlife-v1.2-c4d241a.luke-main-102d65ec"
+loci = ["Luke 1:28"]
+claim_keys = ["kecharitomene"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-11-29"
+context = "SBLGNT v1.2 Luke surface text verifying the Alexandrian form of Luke 1:28 (Chaire, kecharitomene, ho kyrios meta sou)."
+source_fingerprint = "sha256:c3c79e8b08ce2bf3117f3d480c4527f4fae6893718b86cb7011b79bc1db5bf81"
+
+[[bindings]]
+source_id = "artifact.society-of-biblical-literature.sbl-greek-new-testament.faithlife-v1.2-c4d241a.revelation-main-61419de7"
+loci = ["Rev 11:19-12:6"]
+claim_keys = ["ark-woman-typology"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-11-29"
+context = "SBLGNT v1.2 Revelation surface text for Rev 11:19-12:6."
+source_fingerprint = "sha256:22b3cc0155e96f4d1265c394958ff8c51bad5332b10dc0c72ab0b2c63b3802e4"
+
+[[bindings]]
+source_id = "artifact.james-tauber.morphgnt-sblgnt.version-6.12-aaed91e.lemma-field-projection-9135bfb2"
+loci = ["Luke 1:28", "Ephesians 1:6"]
+claim_keys = ["kecharitomene"]
+role = "textual-control"
+states = ["cataloged", "acquired", "searched"]
+context = "Exact replay of the MorphGNT SBLGNT lemma-field projection verifying that charitoo occurs exactly twice in the entire New Testament (Luke 1:28 at L30077 and Eph 1:6 at L103569)."
+search_scope = "All 27 canonical-order MorphGNT book files in lemma-field.txt (137,554 tokens)."
+searched_on = "2026-11-29"
+search_mode = "raw-line-literal-case-sensitive-v1"
+query = "χαριτόω"
+method = "Direct exact-line count replay on tracked lemma-field.txt with locus inspection."
+matching_line_count = 2
+source_fingerprint = "sha256:0031ee993a421df3267bc35850b9d5d6555e0406d4dc13328abe37de3d92f7e1"
+
+[[bindings]]
+source_id = "artifact.jerome.quaestiones-hebraicae-in-genesim.latin-vallarsi-migne-pl-23.quaestiones-latin-text-9924ed7b"
+loci = ["14"]
+claim_keys = ["protoevangelium"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+context = "St. Jerome's Quaestiones Hebraicae in Genesim (Migne PL 23 web transcription; capped at inspected per artifact ceiling): quaestio 14 (Gen 3:15, physical line 15) attesting both Old Latin/Septuagint 'Ipse servabit' and Hebrew 'Ipse conteret caput tuum'."
+source_fingerprint = "sha256:7801ab59a4ac49ffd8fecbf4360e151ad3cf5fafb30b8f3737d39c989280219d"
+
+# --- Primary Patristic & Scholastic Witnesses (Public Domain / Open) ---
+
+[[bindings]]
+source_id = "artifact.ante-nicene-fathers.volume-1.ccel-web-2026-10-13.ccel-text-ee9c7f0a"
+loci = ["Justin Martyr, Dial. 100 (L22798-22809)", "Irenaeus, Adv. haer. III.22.4 (L43178-43214)", "Irenaeus, Adv. haer. V.19.1 (L52491-52517)"]
+claim_keys = ["patristic-new-eve"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-11-29"
+context = "ANF Vol. 1 verifying St. Justin Martyr's Eve/Mary contrast and St. Irenaeus's recapitulation teaching ('knot of Eve's disobedience loosed by the obedience of Mary'; advocata of Eve)."
+source_fingerprint = "sha256:55185d261b4711561d2908f7ad9d4398cd02feb77eac70722120ef8090518990"
+
+[[bindings]]
+source_id = "artifact.nicene-and-post-nicene-fathers.series-2-volume-13.ccel-web-2026-11-25.ccel-text-02dd51a2"
+loci = ["Ephrem, Hymns on the Nativity XII (L19675-19702)", "Ephrem, Hymns on the Nativity XV.23, 31 (L20315-20317, L20368-20371)"]
+claim_keys = ["patristic-syriac"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-11-29"
+context = "NPNF2-13 verifying St. Ephrem's Hymns on the Nativity XII and XV on Mary's purity and Gen 3:15 heel typology, while confirming that Carmina Nisibena 27.8 is explicitly omitted from this selection (L16108-16109)."
+source_fingerprint = "sha256:433322775153c5d222ad80af22a06edfafdf8594ac6b3a0c7e90809c1535a021"
+
+[[bindings]]
+source_id = "artifact.ambrose.de-institutione-virginis.latin-migne-corpus-corporum-web-2026-11-25.wikisource-complete-34ee2fd6"
+loci = ["Cap. V.33 (L47)", "Cap. VIII.52 (L65)", "Cap. X.68 (L77)"]
+claim_keys = ["patristic-latin"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+context = "Migne PL 16 Latin wikitext transcription of St. Ambrose's De institutione virginis (capped at inspected) for Eve/Mary vessel imagery, Ezek 44 closed gate, and Ambrose's Christological limit (X.68)."
+source_fingerprint = "sha256:ab3e6494f515bbcab53d0f54265910096160e37bcc8cecc7c6a643c71355ee8c"
+
+[[bindings]]
+source_id = "artifact.ambrose.expositio-evangelii-secundum-lucam.latin-wikisource-web-2026-09-05.book-2-html-5e1ec0cf"
+loci = ["2.9"]
+claim_keys = ["patristic-latin", "kecharitomene"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+context = "Migne PL 15 Latin web-page transcription of St. Ambrose's Expositio Evangelii secundum Lucam Book II.9 (capped at inspected) on Luke 1:28 ('Soli Mariae haec salutatio servabatur')."
+source_fingerprint = "sha256:7daf111995415d8417a8f1e40c085b97f0d96960a3beeb5aca27e2816590615d"
+
+[[bindings]]
+source_id = "artifact.nicene-and-post-nicene-fathers.series-1-volume-5.ccel-web-2026-09-17.ccel-text-bf3dd167"
+loci = ["Augustine, De natura et gratia 36(42) (L17069-17085)"]
+claim_keys = ["patristic-latin", "augustine-exception"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-11-29"
+context = "NPNF1-5 verifying St. Augustine's exception of the Blessed Virgin Mary when sins are discussed 'out of honour to the Lord' in its exact Pelagian context."
+source_fingerprint = "sha256:2faecd3dc73e33988e6c7ac3abd9fc216c3cce4161daa677940ab8a88e44baef"
+
+[[bindings]]
+source_id = "artifact.nicene-and-post-nicene-fathers.series-2-volume-9.1898-edinburgh-ccel.ccel-complete-859ba34c"
+loci = ["John of Damascus, De fide orthodoxa III.2 (L32872-32877)", "IV.14 (L36947-36976)"]
+claim_keys = ["patristic-eastern"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-11-29"
+context = "NPNF2-9 verifying St. John of Damascus's praise of Mary's 'pure and immaculate flesh and blood' (IV.14) alongside his Annunciation 'purifying her' language (III.2)."
+source_fingerprint = "sha256:4b493efcadaaaffe58256d8c1f349d082079813a8d8450d43610fc5f97fb4d6d"
+
+[[bindings]]
+source_id = "artifact.thomas-aquinas.summa-theologiae.english-dominicans-gutenberg-tertia-2006.pg19950-body-4597132e"
+loci = ["III.27.1.sed-contra", "III.27.2.objection-2", "III.27.2.corpus", "III.27.2.reply-2", "III.27.2.reply-3", "III.27.3.corpus", "III.27.3.reply-3", "III.27.4.corpus", "III.27.5.corpus"]
+claim_keys = ["thomistic-difficulty", "anselm-principle", "scholastic-breakthrough"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-11-29"
+context = "English Dominican Summa theologiae Tertia Pars verifying St. Thomas Aquinas's sanctification-in-the-womb position (a. 2) and universal-Savior motive, alongside Anselm's purity principle (a. 2 obj. 2), liturgical premise (a. 1 sc), freedom from actual sin (a. 4), and fullness of grace (a. 5)."
+source_fingerprint = "sha256:44bb2918bacdd01a424eae980d78ad285fcea31c85426a00800aafd120952178"
+
+[[bindings]]
+source_id = "artifact.catholic-encyclopedia.volume-7.new-york-1910.newadvent-07674d-4380da11-article-text"
+loci = ["Immaculate Conception (L100-183)"]
+claim_keys = ["scholastic-breakthrough", "medieval-feast-history"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-11-29"
+context = "1910 Catholic Encyclopedia Vol. 7 article by F. G. Holweck consulted for medieval feast history and secondary summary of Bl. John Duns Scotus's preservative redemption and Eadmer's axiom."
+source_fingerprint = "sha256:f7a7cf02e16c92e236931efe2631d16e934745515600af20003949a98cac5dd1"
+
+# --- Liturgical, Rubrical, and Devotional Witnesses (Public Domain) ---
+
+[[bindings]]
+source_id = "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.immaculate-conception-four-propers-la-checked-18084e74"
+loci = ["pp. 493, 495 (Collect, Secret, Communion, Postcommunion)"]
+claim_keys = ["liturgy-1962", "liturgy-postconciliar"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-11-29"
+context = "Page-image checked 1922 Tours Mame Missale Romanum verifying the verbal collation of the four historical Latin propers (Collect, Secret, Communion, Postcommunion) for 8 December, while Chapter 6 prints 1962 Missale Romanum orthography and conclusion lengths."
+source_fingerprint = "sha256:e3c6620456fe366f80a5d008c9b62ddeb1f255e7c44f5537ccbb911ad5609d0c"
+
+[[bindings]]
+source_id = "artifact.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.new-roman-missal-text-80b34759"
+loci = ["Dec 8 Mass (pp. 851-854, L90235-90669)", "BVM Preface (p. 814, L86444-86537)", "U.S. Holy Days (L195797-195802)"]
+claim_keys = ["liturgy-1962", "canonical-obligation"]
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected"]
+context = "Public-domain 1945 revised Lasance New Roman Missal (uncorrected OCR; capped at inspected) supplying English propers for 8 December, the bilingual BVM Preface (with bracketed 8 December insertion), and U.S. holy day listing."
+source_fingerprint = "sha256:244feaa4640a598b268f6a3c82130d020246340db5f96e6b147ce2ba800e4c88"
+
+[[bindings]]
+source_id = "passage.holy-see.acta-apostolicae-sedis.volume-52-1960.rubricae-generales-n-15"
+loci = ["aas-52-p-598-rubricae-generales-n-15"]
+claim_keys = ["calendar-precedence"]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-11-29"
+context = "Microfilm-verified 1960 Rubricae Generales n. 15 establishing that in the 1962 Roman Rite the Feast of the Immaculate Conception outranks an occurring Sunday of Advent."
+source_fingerprint = "sha256:f2d23dea01ef2313547285ec663d0c2cb798587609a9b3cc0a6ec26992939cc8"
+
+[[bindings]]
+source_id = "passage.holy-see.acta-apostolicae-sedis.volume-52-1960.rubricae-generales-n-91-tabella"
+loci = ["aas-52-pp-610-612-rubricae-generales-n-91-tabella"]
+claim_keys = ["calendar-precedence"]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-11-29"
+context = "Microfilm-verified 1960 Rubricae Generales n. 91 Table of Precedence placing the Immaculate Conception at Line 4 above Sundays of Advent at Line 6."
+source_fingerprint = "sha256:481f0e79f6d8a63ff2e9e97c9c6c2da1c522327ccf6cbff1582c5fb45cdd56c7"
+
+[[bindings]]
+source_id = "artifact.prosper-gueranger.the-liturgical-year.english-duffy-1870-volume-1.ia-djvu-text-45b59caa"
+loci = ["vol-i-p-393", "vol-i-p-395"]
+claim_keys = ["devotion", "anselm-principle"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+context = "1870 Dublin Duffy English edition of Dom Prosper Gueranger's Liturgical Year, Advent (uncorrected OCR; capped at inspected): p. 393 framing 8 December as the aurora heralding the Sun of Justice, and p. 395 quoting St. Anselm."
+source_fingerprint = "sha256:1d8034d8c49335cfa0b95c6473da3bab76378c97bf83cf22648ab1410635864c"
+
+[[bindings]]
+source_id = "artifact.holy-see.raccolta.english-st-john-1910.ia-djvu-text-5d6f8c59"
+loci = ["Nos. 198-199, pp. 176-180 (L12066-12332)"]
+claim_keys = ["devotion"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+context = "1910 Burns & Oates Raccolta (uncorrected OCR; capped at inspected) supplying the complete bilingual Tota pulchra es, versicle In Conceptione tua, self-contained devotional Collect (p. 179), and nine-day Novena beginning 29 November (p. 176), with minor OCR normalizations documented in source-audit.md."
+source_fingerprint = "sha256:60894416661d32c66b83d9f7f21f8ebb762e4c2311a394c785e37912cfbb1194"
+
+[[bindings]]
+source_id = "artifact.third-plenary-council-of-baltimore.manual-of-prayers.new-york-catholic-publication-society-1889.ia-djvu-text-eada18d4"
+loci = ["Calendar (L960-963)", "Exposition (L1791-1794)", "Litany of Loreto Latin (L4202-4204) & English (L4244-4245)", "Divine Praises (L6211)"]
+claim_keys = ["canonical-obligation", "devotion"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+context = "1889 Baltimore Manual of Prayers (uncorrected OCR; capped at inspected) inspecting U.S. patronal feast designation, bilingual Litany of Loreto invocation (Regina sine labe originali concepta / Queen conceived without original sin), and English Divine Praises."
+source_fingerprint = "sha256:5726eed82c1500fd11d547b542af5f89e3153777b5cd26d1da8c9d6209cf5c48"
+
+# --- Catalog-Only / Rights-Restricted Controls (No Local Verbatim Reproduction) ---
+
+[[bindings]]
+source_id = "passage.second-vatican-council.lumen-gentium.english-vatican-web-2026-07-23.53"
+loci = ["53"]
+claim_keys = ["christological-boundary"]
+role = "official-control"
+states = ["cataloged"]
+context = "Cataloged Vatican II passage controlling Mary's redeemed, creaturely status as pre-eminent member of the Church; summarized independently without verbatim quotation."
+
+[[bindings]]
+source_id = "passage.second-vatican-council.lumen-gentium.english-vatican-web-2026-07-23.56"
+loci = ["56"]
+claim_keys = ["christological-boundary"]
+role = "official-control"
+states = ["cataloged"]
+context = "Cataloged Vatican II passage controlling Mary's graced holiness, free consent, and subordinate cooperation; summarized independently without verbatim quotation."
+
+[[bindings]]
+source_id = "passage.second-vatican-council.lumen-gentium.english-vatican-web-2026-07-23.60-62"
+loci = ["60-62"]
+claim_keys = ["christological-boundary"]
+role = "official-control"
+states = ["cataloged"]
+context = "Cataloged Vatican II passage controlling Christ's unique mediation and the total dependence of Mary's maternal role; summarized independently without verbatim quotation."
+
+[[bindings]]
+source_id = "passage.catholic-church.catechism.english-usccb-second-2019.65-67"
+loci = ["65-67"]
+claim_keys = ["revelation-boundary", "lourdes"]
+role = "official-control"
+states = ["cataloged"]
+context = "Cataloged Catechism paragraphs controlling the completeness of public Revelation and the bounded role of private revelation; summarized independently without verbatim quotation."
+
+[[bindings]]
+source_id = "passage.catholic-church.catechism.english-usccb-second-2019.970"
+loci = ["970"]
+claim_keys = ["christological-boundary"]
+role = "official-control"
+states = ["cataloged"]
+context = "Cataloged Catechism paragraph controlling the subordination of Mary's maternal intercession to Christ's unique mediation; summarized independently without verbatim quotation."
+
+[[bindings]]
+source_id = "passage.catholic-church.codex-iuris-canonici-1983.latin-vatican-web-codex-2026-07-25.canon-1246"
+loci = ["canon-1246"]
+claim_keys = ["canonical-obligation"]
+role = "official-control"
+states = ["cataloged"]
+context = "Cataloged 1983 Code of Canon Law c. 1246 naming the Immaculate Conception among the ten universal holy days of obligation and governing episcopal-conference norms; summarized without verbatim quotation."
+
+[[bindings]]
+source_id = "passage.united-states-conference-of-catholic-bishops.liturgical-calendar-dioceses-united-states.2026.miscellaneous-notes"
+loci = ["miscellaneous-notes"]
+claim_keys = ["canonical-obligation", "calendar-precedence"]
+role = "official-control"
+states = ["cataloged"]
+context = "Cataloged USCCB 2026 Liturgical Calendar record confirming Tuesday, 8 December 2026 as a binding Holy Day of Obligation across all U.S. Latin-rite dioceses including Hawaii; summarized without verbatim quotation."
+
+[[bindings]]
+source_id = "edition.holy-see.mater-populi-fidelis.english-vatican-web-2026-07-25"
+claim_keys = ["christological-boundary"]
+role = "official-control"
+states = ["cataloged"]
+context = "Cataloged DDF doctrinal note Mater Populi Fidelis (approved by Pope Leo XIV 7 Oct 2025; published 4 Nov 2025) governing Marian mediation titles; summarized without verbatim quotation."
+
+[[bindings]]
+source_id = "edition.diocese-of-tarbes.mandement-apparition-lourdes-1862.lasserre-1870"
+loci = ["Mandement of 18 January 1862"]
+claim_keys = ["lourdes"]
+role = "official-control"
+states = ["cataloged"]
+context = "Catalog-only record for Bishop Bertrand-Severe Laurence's 18 January 1862 diocesan judgment on the 1858 Lourdes apparitions; cited for historical scope without verbatim reproduction."
+
+[[bindings]]
+source_id = "work.john-duns-scotus.ordinatio"
+loci = ["Ordinatio III, d. 3, q. 1"]
+claim_keys = ["scholastic-breakthrough"]
+role = "reception"
+states = ["cataloged"]
+context = "Catalog-only work record noting Bl. John Duns Scotus's Ordinatio; Book III, d. 3, q. 1 is not locally tracked, so his preservative-redemption solution is explained accurately without fabricated direct quotation."
+
+[[bindings]]
+source_id = "edition.bernard-of-clairvaux.letters.eales-london-1904"
+loci = ["Epistola 174 (Letter XLV in Eales)"]
+claim_keys = ["medieval-feast-history"]
+role = "reception"
+states = ["cataloged"]
+context = "Catalog-only edition record for St. Bernard's Letter 174 to the Canons of Lyon; historical hesitation noted without fabricated quotation."
