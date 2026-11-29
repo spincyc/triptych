@@ -25,9 +25,12 @@ their [native print receipts](workflows/reviews/gpt-1962-02-advent-2026-12-06/NA
 record 23, 10 and 3 pages respectively. The workflow reached **ACCEPTED**
 with all five independent reviews current. The [archive verification](workflows/reviews/gpt-1962-02-advent-2026-12-06/ARCHIVE-VERIFICATION.json)
 covers all 35 packets and 35 results. The global release check found no stale
-bindings. The Pages build and publication to main are in progress. The
+bindings. The editions reached `origin/main` in `ddfa580b44`. The production
+catalog and all three reader pages returned HTTP 200 after the
+[successful Pages deployment](https://github.com/spincyc/triptych/actions/runs/46306700806).
+Each reader displayed its own title and the 6 December 2026 date. The
 [production plan](guidance/liturgy/propers-production-plan.md) records the
-target, and the [TLM catalog](library/traditional-latin-mass.md) owns its row.
+target. The [TLM catalog](library/traditional-latin-mass.md) links all three editions.
 
 ## Gemini Wave 3 showcase publications (Lanes 1–6), 2026-11-28
 

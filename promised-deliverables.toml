@@ -4,7 +4,7 @@ schema_version = 1
 id = "gpt-1962-advent-2-2026-12-06"
 owner = "PROJECT-WORK.md"
 promise = "Run the GPT 1962 propers workflow for the Second Sunday of Advent on 6 December 2026 and publish the reviewed study, synthesis and homily to main."
-state = "in_progress"
+state = "complete"
 
   [[deliverables.requirements]]
   id = "gpt-1962-advent-2-workflow"
@@ -19,7 +19,7 @@ state = "in_progress"
   [[deliverables.requirements]]
   id = "gpt-1962-advent-2-publication"
   criterion = "The TLM catalog links all three readers, their native print compilations pass, the source and release checks pass, and the validated editions reach origin/main."
-  status = "open"
+  status = "pass"
   evidence = [
     "library/traditional-latin-mass.md",
     "workflows/reviews/gpt-1962-02-advent-2026-12-06/NATIVE-PRINT/summary.json",
