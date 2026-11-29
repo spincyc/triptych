@@ -26,7 +26,7 @@ The Vatican *Missale Romanum*, editio typica 1962, *Proprium de tempore*, *Tempu
 | Secret, over the offerings | *Placare, quaesumus, Domine*, with the printed *Per Dominum* cue. | 4, no. 18, 85R |
 | Preface, before the Canon | The rubric names the Preface of the Most Holy Trinity. Its unnotated form includes the dialogue, thanksgiving, confession of the Trinity and lead-in to the Sanctus. | 4 after no. 18, 85R. Seasonal rubric p. 2, 83R. Complete unnotated text p. 293, no. 1082, leaf 374. |
 | Communion antiphon | *Ierusalem, surge*. The Missal prints Baruch 5:5 and then 4:36. The command to stand on high and the summons to see joy coming from God belong to one chant. | 4, no. 19, 85R |
-| Postcommunion, prayer after Communion | *Repleti cibo spiritalis alimoniae*, with the printed *Per Dominum* cue. The succeeding Third Sunday heading closes the inventory. | 4, no. 20, 85R |
+| Postcommunion, prayer after Communion | *Repleti cibo spiritualis alimoniae*, with the printed *Per Dominum* cue. The succeeding Third Sunday heading closes the inventory. | 4, no. 20, 85R |
 
 The seasonal rule on p. [1] omits the Gloria in excelsis from Masses of the season through Christmas Eve inclusive. The Creed is marked at the end of this Gospel. The ordinary Roman Canon follows the Preface and Sanctus without a special Sunday insertion for Advent II. No Tract, Sequence, blessing, optional reading or second Mass is appointed for this Sunday. Where an Advent feria uses the preceding Sunday Mass, the rubric between nos. 14 and 15 retains the Gradual alone. The more general Advent rubrics on pp. 2–3 omit the Creed and give the common Preface in that ferial use. The common Preface and the ferial omission of the Alleluia do not apply on 6 December.
 

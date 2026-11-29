@@ -50,66 +50,39 @@ run_id = "cdd38bf4c2c750eb"
 workflow = "proper-study"
 workflow_version = 20
 stage = "research-review"
-iteration = 0
+iteration = 1
 disposition = "CHANGES_REQUIRED"
-standing = 5
+standing = 2
 accepted_count = 0
 advisory_count = 0
 observation_count = 0
 
 [[stages]]
 stage = "research-review"
-iteration = 0
+iteration = 1
 disposition = "CHANGES_REQUIRED"
 run_id = "cdd38bf4c2c750eb"
 workflow = "proper-study"
 workflow_version = 20
-standing = 5
+standing = 2
 accepted_count = 0
 advisory_count = 0
 observation_count = 0
 
 [[findings]]
 stage = "research-review"
-id = "RES-001"
+id = "RES-LAT-POSTCOMMUNION"
 severity = "blocking"
-location = "research/chronology-annotations.tex:57–96, research/scope.md:41–47, and src/sources/chronology/orientation.yaml"
-problem = "The generated Context column leaves out the actions and places the research has already identified. The four psalm occasion rows all say only ‘Historical setting’. Matthew 11:2–10 says only ‘Narrated event’. Baruch gives the book's final formation without Jerusalem looking for her children, and Romans gives the letter's title without its Roman addressees. A reader cannot recover the Gospel scene from its row or distinguish the four psalm occasions by the Context cells. Moving from Matthew's empty event row to the nearby Palestine label would give the reader the place associated with a proposed composition."
-required_result = "Add precisely scoped and sourced context in the shared chronology owner and regenerate the leaf's projections. For example, the Gospel row can say that John sends disciples from prison to question Jesus, with the date unresolved. The Alleluia can identify the pilgrim invited to the Lord's house in Jerusalem. Give the other appointed units their supported action and geography, retaining the limits on the psalms' occasions, the book-wide character of the Baruch date and the distinction between letter recipients and place of writing. Check the actual visible Passage/Context/Date lookup for each unit."
+location = "propers/verified.md:154 and research/context.md:29 (Postcommunion)"
+problem = "The transcribed prayer and its incipit read ‘spiritalis’. At p. 4, no. 20, leaf 85R, the 1962 Missal prints ‘spirituális’. Pustet p. 5, leaf 91L, and Lasance p. 109, leaf 110, also print the u. The local spelling changes the word beyond the stated accent and ligature normalization."
+required_result = "Give the normalized Postcommunion spelling ‘spiritualis’ in the Latin text and incipit, and verify their agreement with no. 20 before the prayer is passed to the studies."
 repair_target = "research"
 
 [[findings]]
 stage = "research-review"
-id = "RES-002"
+id = "RES-LAT-OFFERTORY"
 severity = "blocking"
-location = "research/chronology-annotations.tex:62–63, research/scope.md:45, research/source-bindings.toml:324–328, src/sources/chronology/bindings.yaml:4326–4355"
-problem = "The Gradual's row assigns Bethlehem and the two Nativity dates to the appointed verses as their Christian prophetic referent. The shared binding explicitly says that the move from the Messiah's coming to his birth is its own choice of a dated event. Drum, ‘Psalms’, article-text line 303, speaks of the coming of the Messiah in the psalm as a whole. The local Drum binding identifies only line 176 on the Korahites. At the text actually sung, both Augustine, NPNF Psalm L §§4–7, and Bellarmine, Psalm 49, explanation 3, identify the manifest coming with judgment. Bellarmine explicitly contrasts the manger with that event. The Nativity chronology articles can date a proposed birth but cannot establish that identification for this verse."
-required_result = "Reconcile the shared relation and its visible label with the source's reach. Distinguish any supported psalm-wide Incarnation association and its dated proposals from the coming in judgment that the checked verse exegesis identifies. If the shared corpus retains the identification with the Nativity as its inference, disclose that qualification where the dates appear and register the actual supporting locus. Otherwise narrow the shared binding to its supported reach. Regenerate and inspect the affected rows and source notes."
-repair_target = "research"
-
-[[findings]]
-stage = "research-review"
-id = "RES-003"
-severity = "blocking"
-location = "research/review-dependencies.toml, research/context.md under Sources for bilingual collation, research/scope.md under Texts and terms of use"
-problem = "The research explicitly adopts the corrected Holy See term finding. The sealed files include holy-see-twenty-year-term-rights-v1.toml, but contain no registered Vatican Law XII or Italian Law 633 passages or U.S. section 104A passage. The inventory's [source_library] table at lines 451–479 identifies these as controlling legal evidence and distinguishes the text-free registrations from the tracked U.S. source. Hashing the summary alone leaves these evidence owners outside the research review."
-required_result = "Follow the adopted rights finding through to the applicable registered legal evidence. Declare the controlling external source owners beneath src/ or bind them through their exact ancestry. Check that the compiled research seal includes, for example, the applicable 1960 Vatican articles, Italian article 29 and section 104A. Keep the study's actual publication basis in the historical Latin and named English editions, and retain the distinction between a legal finding about an edition and rights in a digital facsimile."
-repair_target = "research"
-
-[[findings]]
-stage = "research-review"
-id = "RES-004"
-severity = "blocking"
-location = "research/source-dispositions.toml:487 and 588, research/scope.md:24 and 37, Guéranger, Advent, pp. 169–170 and 172"
-problem = "Both deferred Guéranger rows cover his introductions to the chants and lessons, but their candidate Scripture extents omit the Introit psalm and the Gradual. On p. 170 he explicitly expounds the Shepherd's care for the sheep immediately before Psalm 79:2. On p. 172 he introduces the manifestation in Jerusalem and gives the Gradual's wording, including the covenant rendered ‘by sacrifice’. The research itself uses the latter exact wording. The two rows identify Isaiah, Romans, Matthew, the Offertory psalm and Baruch, leaving no candidate extent for those checked uses."
-required_result = "Reconcile the two exact Guéranger witnesses with the native passages actually inspected and used. Include the supported Vulgate psalm extents, distinguishing his own introductory exegesis from a liturgical text or its translation printed alongside it. Split the dispositions by use if needed. Preserve the stated bounds on admission, translation and author standing."
-repair_target = "research"
-
-[[findings]]
-stage = "research-review"
-id = "RES-005"
-severity = "blocking"
-location = "research/interpretations.md:41, interpretation II, Introit"
-problem = "The claim that ‘in the chant the nations to be saved hear joy’ changes the addressee. In the 1962 Introit at no. 11, Populus Sion receives the announcement, ad salvandas gentes names those the Lord comes to save, and cordis vestri refers to the people being addressed. What they hear is the glory of the Lord's voice. This matters in a study whose two interpretations rely on the distinction between the listener and the beneficiary of a message."
-required_result = "Give the literal relation in the reading's Introit row. Zion hears the glory of the Lord's voice with joy at the promise that he comes to save the nations. Keep Isaiah's threatened Assyria distinct. Attribute any further sharing in Zion's joy by the nations to the interpretation and give the reason for it."
+location = "propers/verified.md:5,67–69 and research/scope.md:11 (historical Latin antecedent for the Offertory)"
+problem = "The collation presents Pustet as establishing the inherited Latin of every entry. For the Offertory its p. 5, leaf 91L, prints ‘tu convértens vivificábis nos’, also the reading in Guéranger’s p. 174 Latin column. The governing 1962 p. 4, no. 17, leaf 85L, actually prints ‘tu convérsus vivificábis nos’. The transcription correctly follows the latter, but its edition-specific wording is attributed to the wrong antecedent."
+required_result = "Retain the 1962 ‘conversus’, record Pustet’s ‘convertens’ at the Offertory, and name the checked antecedent that supports the actual words. The registered Clementine Vulgate, Psalm 84:7, and Lasance’s p. 109 Latin column both attest ‘conversus’. Qualify the blanket Pustet claim in the collation and scope, and align any corresponding binding description with the edition it describes."
 repair_target = "research"

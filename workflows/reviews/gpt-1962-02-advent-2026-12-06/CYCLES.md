@@ -40,3 +40,9 @@ where the evidence supplies no date. Augustine and Bellarmine read God’s
 manifest coming in the Gradual as judgment. The source that had linked
 the whole psalm with the Messiah’s coming supplied no date at Bethlehem.
 The chronology corpus and the reader table were corrected together.
+
+A second reader compared the Latin against the page images and returned
+two readings. No. 20 prints *spiritualis* in the Postcommunion. In the
+Offertory, the 1962 Missal and Lasance read *conversus*, as does the
+Clementine Vulgate in Psalm 84:7. Pustet and Guéranger print *convertens*.
+The revised collation records which witnesses support each word.

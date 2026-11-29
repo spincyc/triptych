@@ -2,7 +2,7 @@ appointed_text_completeness = "complete"
 
 # Dominica secunda Adventus, I classis
 
-Collated 29 November 2026. T = Vatican typical Missal, 1962, *Tempus Adventus*, pp. 3–4, marginal nos. 11–20. P = Pustet Ratisbon Missal, 1862, pp. 4–5. L = Lasance, *New Roman Missal*, Benziger revised edition 1945 in the registered later printing, pp. 106–109. F = Lefebvre, *Daily Missal with Vespers*, Saint-André/Lohmann, 1925, p. 339. The digital-page locators below are one-based. Read the page images of all four witnesses. Acquisition URLs, exact-byte hashes, rights and extent are in research/scope.md. T controls the appointment. P establishes the inherited Latin of all the entries. For scriptural elements D is the registered Douay–Rheims–Challoner, aligned to the printed limits. L supplies the historical liturgical adaptations and introductions, and preserves a second English witness. Orations use L except for the Collect from F. Latin normalizes ligatures, accents, capitalization and i/j, and rejoins hyphenated words. English retains the received rendering of the chant adaptations. Douay–Rheims–Challoner supplies a separate biblical comparison. The cues are expanded by the ordinary formulas, distinguished below. No older commemorations apply.
+Collated 29 November 2026. T = Vatican typical Missal, 1962, *Tempus Adventus*, pp. 3–4, marginal nos. 11–20. P = Pustet Ratisbon Missal, 1862, pp. 4–5. L = Lasance, *New Roman Missal*, Benziger revised edition 1945 in the registered later printing, pp. 106–109. F = Lefebvre, *Daily Missal with Vespers*, Saint-André/Lohmann, 1925, p. 339. The digital-page locators below are one-based. Read the page images of all four witnesses. Acquisition URLs, exact-byte hashes, rights and extent are in research/scope.md. T controls the appointment. P supplies the historical Latin comparison. The entries below record where T differs from P. For scriptural elements D is the registered Douay–Rheims–Challoner, aligned to the printed limits. L supplies the historical liturgical adaptations and introductions, and preserves a second English witness. Orations use L except for the Collect from F. Latin normalizes ligatures, accents, capitalization and i/j, and rejoins hyphenated words. English retains the received rendering of the chant adaptations. Douay–Rheims–Challoner supplies a separate biblical comparison. The cues are expanded by the ordinary formulas, distinguished below. No older commemorations apply.
 
 ## 1. Introit
 
@@ -64,7 +64,7 @@ T 84R–85L no. 16, P 90R–91L, L 109–110. Matthew 11:2–10. The Missal give
 
 ## 7. Offertory
 
-T 85L no. 17, P 91L, L 110, Vulgate Ps 84:7–8 (modern 85:6–7). The two verses form one antiphon.
+T 85L no. 17, P 91L, L 110, Vulgate Ps 84:7–8 (modern 85:6–7). The two verses form one antiphon. At its opening, T and L (p. 109, Latin column) read *tu conversus vivificabis nos*, as in the Clementine Vulgate, Ps 84:7. P (p. 5) and Guéranger (*Advent*, p. 174, Latin column) read *tu convertens vivificabis nos*.
 
 **Latin.** Deus, tu conversus vivificabis nos, et plebs tua laetabitur in te: ostende nobis, Domine, misericordiam tuam, et salutare tuum da nobis.
 
@@ -149,8 +149,8 @@ T 85R no. 19, P 91L, L 110. T cites Baruch 5:5, then 4:36. P gives the chapters 
 
 ## 11. Postcommunion
 
-T 85R no. 20, P 91L–R, L 110. The next Sunday begins at T no. 21. Historical contextual prayers in P and L fall outside the 1962 appointment.
+T 85R no. 20, P 91L–R, L 110. T, P and L spell the opening adjective *spiritualis*. The next Sunday begins at T no. 21. Historical contextual prayers in P and L fall outside the 1962 appointment.
 
-**Latin.** Repleti cibo spiritalis alimoniae, supplices te, Domine, deprecamur: ut, huius participatione mysterii, doceas nos terrena despicere et amare caelestia. Per Dominum nostrum Iesum Christum, Filium tuum: Qui tecum vivit et regnat in unitate Spiritus Sancti, Deus: per omnia saecula saeculorum. R. Amen.
+**Latin.** Repleti cibo spiritualis alimoniae, supplices te, Domine, deprecamur: ut, huius participatione mysterii, doceas nos terrena despicere et amare caelestia. Per Dominum nostrum Iesum Christum, Filium tuum: Qui tecum vivit et regnat in unitate Spiritus Sancti, Deus: per omnia saecula saeculorum. R. Amen.
 
 **English.** Filled with the food of spiritual nourishing, we humbly beseech Thee, O Lord, that by our partaking of this mystery Thou wouldst teach us to contemn earthly and love heavenly things. Through Our Lord Jesus Christ, Thy Son, Who liveth and reigneth with Thee in the unity of the Holy Ghost, God, world without end. R. Amen.
