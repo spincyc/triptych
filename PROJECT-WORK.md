@@ -16,8 +16,9 @@ The scope gate admitted temporal identity 02 for the GPT collection. The
 research stage collated eleven appointments and documented Chrysostom’s
 and Gregory’s readings of Matthew 11. The first independent review
 returned five findings. Its [revision record](workflows/reviews/gpt-1962-02-advent-2026-12-06/CYCLES.md)
-describes the corrections. The revised research and 52 source bindings
-have passed the source checks and await a fresh judgment. The
+describes the corrections. The third independent review accepted the
+revised research after two further Latin readings were checked. Drafting
+and review of the three reader editions are in progress. The
 [production plan](guidance/liturgy/propers-production-plan.md) records the
 target, and the [TLM catalog](library/traditional-latin-mass.md) owns its row.
 

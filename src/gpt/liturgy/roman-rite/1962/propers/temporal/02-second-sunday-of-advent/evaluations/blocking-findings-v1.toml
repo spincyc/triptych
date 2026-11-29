@@ -50,39 +50,37 @@ run_id = "cdd38bf4c2c750eb"
 workflow = "proper-study"
 workflow_version = 20
 stage = "research-review"
-iteration = 1
-disposition = "CHANGES_REQUIRED"
-standing = 2
+iteration = 2
+disposition = "PASS"
+standing = 0
 accepted_count = 0
-advisory_count = 0
+advisory_count = 2
 observation_count = 0
 
 [[stages]]
 stage = "research-review"
-iteration = 1
-disposition = "CHANGES_REQUIRED"
+iteration = 2
+disposition = "PASS"
 run_id = "cdd38bf4c2c750eb"
 workflow = "proper-study"
 workflow_version = 20
-standing = 2
+standing = 0
 accepted_count = 0
-advisory_count = 0
+advisory_count = 2
 observation_count = 0
 
-[[findings]]
+[[advisories]]
 stage = "research-review"
-id = "RES-LAT-POSTCOMMUNION"
-severity = "blocking"
-location = "propers/verified.md:154 and research/context.md:29 (Postcommunion)"
-problem = "The transcribed prayer and its incipit read ‘spiritalis’. At p. 4, no. 20, leaf 85R, the 1962 Missal prints ‘spirituális’. Pustet p. 5, leaf 91L, and Lasance p. 109, leaf 110, also print the u. The local spelling changes the word beyond the stated accent and ligature normalization."
-required_result = "Give the normalized Postcommunion spelling ‘spiritualis’ in the Latin text and incipit, and verify their agreement with no. 20 before the prayer is passed to the studies."
-repair_target = "research"
+id = "RES-ENCYCLOPEDIA-TITLES"
+severity = "advisory"
+location = "research/scope.md, Dates and places, paragraphs 2–3. Corresponding source bindings and dispositions for Catholic Encyclopedia pages 03731a and 14530a."
+problem = "The research calls two articles “Chronology of the Life of Jesus Christ” and “Synoptics.” The registered articles are “Biblical Chronology,” under “Date of the nativity of Jesus Christ” at line 191, and Alfred Durand's “The New Testament,” under “Origin” at line 29. The bound artifacts, line numbers, and the substance of the dated statements all identify the right evidence."
+required_result = "Use the printed article titles and section headings in the research labels and in any reader-facing citations. Keep the existing source IDs and dates."
 
-[[findings]]
+[[advisories]]
 stage = "research-review"
-id = "RES-LAT-OFFERTORY"
-severity = "blocking"
-location = "propers/verified.md:5,67–69 and research/scope.md:11 (historical Latin antecedent for the Offertory)"
-problem = "The collation presents Pustet as establishing the inherited Latin of every entry. For the Offertory its p. 5, leaf 91L, prints ‘tu convértens vivificábis nos’, also the reading in Guéranger’s p. 174 Latin column. The governing 1962 p. 4, no. 17, leaf 85L, actually prints ‘tu convérsus vivificábis nos’. The transcription correctly follows the latter, but its edition-specific wording is attributed to the wrong antecedent."
-required_result = "Retain the 1962 ‘conversus’, record Pustet’s ‘convertens’ at the Offertory, and name the checked antecedent that supports the actual words. The registered Clementine Vulgate, Psalm 84:7, and Lasance’s p. 109 Latin column both attest ‘conversus’. Qualify the blanket Pustet claim in the collation and scope, and align any corresponding binding description with the edition it describes."
-repair_target = "research"
+id = "RES-LAT-SPELLINGS"
+severity = "advisory"
+location = "propers/verified.md, introductory description and §§3 and 6. Pustet p. 4, PDF 90R, compared with Vatican 1962 p. 3, PDF 84R."
+problem = "The introduction says the entries record where the target differs from Pustet. Two spelling variants fall outside the stated normalizations. Pustet prints exurget in Romans 15:12 and expectamus in Matthew 11:3. The study correctly prints the target's exsurget and exspectamus. Neither changes the sense."
+required_result = "Mention the two historical spellings in the collation notes, or describe the notes as recording selected differences. Preserve the target wording in both readings."

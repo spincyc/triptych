@@ -46,3 +46,8 @@ two readings. No. 20 prints *spiritualis* in the Postcommunion. In the
 Offertory, the 1962 Missal and Lasance read *conversus*, as does the
 Clementine Vulgate in Psalm 84:7. Pustet and Guéranger print *convertens*.
 The revised collation records which witnesses support each word.
+
+The third independent research review accepted the collation and the two
+interpretations. The chronology reproduced from the shared sources.
+The reviewer flagged two encyclopedia article titles for accurate citation
+in the studies and two historical spellings in Pustet.
