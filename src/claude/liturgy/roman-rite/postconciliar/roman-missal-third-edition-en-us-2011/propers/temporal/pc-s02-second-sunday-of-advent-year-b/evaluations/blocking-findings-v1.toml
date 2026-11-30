@@ -49,13 +49,13 @@ provider = "claude"
 run_id = "dcd652c81ff32c02"
 workflow = "proper-study"
 workflow_version = 20
-stage = "homily-review"
-iteration = 2
+stage = "web-review"
+iteration = 0
 disposition = "PASS"
 standing = 0
 accepted_count = 0
 advisory_count = 12
-observation_count = 8
+observation_count = 10
 
 [[stages]]
 stage = "homily-review"
@@ -104,6 +104,18 @@ standing = 0
 accepted_count = 0
 advisory_count = 3
 observation_count = 3
+
+[[stages]]
+stage = "web-review"
+iteration = 0
+disposition = "PASS"
+run_id = "dcd652c81ff32c02"
+workflow = "proper-study"
+workflow_version = 20
+standing = 0
+accepted_count = 0
+advisory_count = 0
+observation_count = 2
 
 [[advisories]]
 stage = "homily-review"
@@ -240,3 +252,13 @@ note = "The standing observation still applies. The shared concise map table hea
 stage = "synthesis-review"
 location = "Informal proof, physical page 11 (shared running-head behaviour in src/common)"
 note = "On page 11 the commentary's closing subsection, 'Three answers, four senses', and its table come before the appendix opens partway down the page. The running head nevertheless reads 'Appendix: Scope and Qualifications' because it takes the last heading set on the page. This is standard LaTeX mark behaviour in the shared format, not a defect of this leaf. It is recorded only so that a print reviewer is not surprised by it."
+
+[[observations]]
+stage = "web-review"
+location = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/generated/scriptural-date-location.tex lines 17, 21, 26 and 48 (web reader: Scriptural Date and Location > Evidence for each date)"
+note = "The web reader prints the generator's wording 'how the corpus weighs each answer', 'Project Gutenberg eBook 1581' and 'No date: the chronology corpus has not yet dated this (research pending)'. These are generated output, which the contract excludes from prose review, and study review has already observed them. They now reach the public reader page as well. Their recurrence suggests a missing criterion, in the chronology projection's own review, for the wording of reader-facing source labels and pending states."
+
+[[observations]]
+stage = "web-review"
+location = "src/common/propers-format.tex line 88 (maptable header), rendered as the first column head of 'The texts of the Mass at a glance' in the web reader"
+note = "The shared map table's first column head 'Element' is production vocabulary under editorial.md, 'Use the reader's words'. It carries into every proper study's web reader. It belongs to the shared format, not to this leaf, and synthesis review observed the same in the concise map table."
