@@ -197,11 +197,15 @@ covers the interval after the two studies are authored and before the homily.
 
 <!-- promised-deliverable: gpt-commerce-and-december-8-2026 -->
 
-In progress on the workspace branch. The Faith catalogue will carry an
-independent full treatment of *That Great and Terrible Commerce* and a
-scriptural and doctrinal companion to the U.S. celebration of the Immaculate
-Conception on Tuesday, 8 December 2026. Each article receives a source audit,
-an independent cold reading and checks of its reader edition.
+The feast article, *The Immaculate Conception in Advent*, follows the appointed
+U.S. readings for Tuesday, 8 December 2026 and the return to Luke 1 on the
+Fourth Sunday of Advent. The article and the [source audit](src/gpt/articles/faith/the-immaculate-conception-in-advent/research/source-audit.md)
+identify the first instant of Mary's conception, Christ's redemption and her
+free consent at the Annunciation. The independent reader cleared the revised
+text. The reader conversion and a five-page print proof passed.
+
+The companion article, *That Great and Terrible Commerce*, is in source
+verification. The Faith catalogue will carry both editions.
 
 ## Claude 1962 Second Sunday of Advent, 2026-12-06
 

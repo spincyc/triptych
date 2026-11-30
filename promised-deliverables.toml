@@ -77,7 +77,9 @@ state = "in_progress"
   [[deliverables.requirements]]
   id = "december-8-article"
   criterion = "The feast article explains the dogma through the appointed readings, the date and U.S. observance, with official sources and an independent reader review."
-  status = "open"
+  status = "pass"
+  check = "path_exists"
+  evidence = ["src/gpt/articles/faith/the-immaculate-conception-in-advent/publication.toml", "src/gpt/articles/faith/the-immaculate-conception-in-advent/research/source-audit.md", "src/gpt/articles/faith/the-immaculate-conception-in-advent/research/cold-review.md"]
 
   [[deliverables.requirements]]
   id = "reader-editions"
