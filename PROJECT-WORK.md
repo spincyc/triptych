@@ -210,8 +210,11 @@ back to the Christian who gives or receives alms. The [source audit](src/gpt/art
 identifies the Christmas antiphon and Messiaen's 1945 programme as distinct
 witnesses. Its seven sections carry thirty endnotes. The independent reader
 cleared the revised account of adoption, Calvary, Simon and the collection.
-Both articles are listed in the [Faith catalogue](library/faith.md) and have
-working reader conversions.
+Both articles are listed in the [Faith catalogue](library/faith.md). The
+selected native print builds settled in two passes, at ten pages for
+*Commerce* and five for the feast. Both reader conversions, all 35 source
+bindings and the repository source checks passed. The two cold builds produced
+identical library products.
 
 ## Claude 1962 Second Sunday of Advent, 2026-12-06
 
