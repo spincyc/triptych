@@ -1,0 +1,13 @@
+{
+  "artifact_path": "src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/research/source-dispositions.toml",
+  "disposition": "PASS",
+  "finding_dispositions": [
+    {
+      "id": "GATE-SOURCE-PROJECTION-CURRENT",
+      "outcome": "repaired"
+    }
+  ],
+  "iteration": 2,
+  "stage": "source-registration",
+  "summary": "Verified that the working source-library projection under TRIPTYCH_BROWSER_DATA_ROOT (.scratch/browser-data-work/structure/sources) is current (20149 files) via tools/tpt source-reader structure --strict --check; prior gate drift occurred only because TRIPTYCH_BROWSER_DATA_ROOT was not exported onto the second chained shell command."
+}

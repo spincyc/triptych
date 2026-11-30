@@ -1,0 +1,522 @@
+{
+  "disposition": "CHANGES_REQUIRED",
+  "findings": [
+    {
+      "id": "STU-001",
+      "location": "src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/research/interpretations.md (line 120); research/scope.md (line 68); propagated into sections/03-detailed-commentary.tex (line 12) and sections/06-lane-judith.tex (line 24)",
+      "problem": "Upstream research records falsely attribute an exposition of Psalm 29:2 (enemies / Satan's defeat at Mary's conception) to Bl. Alfredo Ildefonso Schuster, The Sacramentary, vol. 3, p. 301, and claim in research/scope.md line 68 that Schuster matches 'Gaudens gaudebo + Ps 29:2'. Direct inspection of src/sources/works/ildefonso-schuster/the-sacramentary/editions/burns-oates-washbourne-english-1927/artifacts/ia-volume-3-ocr-4d8c8988/schuster-sacramentary-3-1927-ia-ocr.txt (lines 18879-18887, p. 301) shows that Schuster's entire Introit paragraph treats Isaiah 61:10 alone ('The Introit comes from Isaias (lxi, 10) ... Mary immaculate, who was never for one single moment throughout her whole life deprived of that glorious robe of salvation') and never quotes, cites, or mentions Psalm 29:2, enemies, or Satan/the serpent on p. 301. Only Dom Prosper Gu\u00e9ranger (The Liturgical Year, vol. 1, p. 415, lines 29304-29307) comments on the Introit from Isaiah and the Psalms as Mary extolling her victory over Satan and sin. This false research record was carried directly into sections/03-detailed-commentary.tex line 12 and sections/06-lane-judith.tex line 24.",
+      "repair_target": "research",
+      "required_result": "Correct research/interpretations.md line 120 so that the liturgical application of Psalm 29:2's thwarted enemies to Satan's defeat at Mary's conception is attributed to Dom Prosper Gu\u00e9ranger (Vol. 1, p. 415) alone, and correct research/scope.md line 68 (and any affected notes in research/source-bindings.toml or propers/verified.md) to record accurately that Bl. Schuster's p. 301 Introit commentary addresses Isaiah 61:10's robe of salvation and omits Psalm 29:2. (Downstream study revision must then remove Bl. Schuster from the Psalm 29:2 / enemies claims at sections/03-detailed-commentary.tex line 12 and sections/06-lane-judith.tex line 24.)",
+      "severity": "blocking"
+    },
+    {
+      "id": "STU-002",
+      "location": "src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/research/interpretations.md (lines 67, 71, 165, 170); research/scope.md (lines 52, 57); research/source-bindings.toml (lines 401, 528)",
+      "problem": "Three upstream patristic and exegetical column/page loci recorded in the research files disagree with the printed columns and pages in the bound primary texts: (1) St. Peter Chrysologus, Sermo 143 (src/sources/works/peter-chrysologus/sermones/editions/1894-garnier-migne-pl-52/artifacts/ia-djvu-ocr-098e5136/patrologiaecursu0052mign_djvu.txt, lines 45199-45364): research/interpretations.md lines 71 and 165 cite 'col. 584' for 'Quia singulis gratia se est largita per partes, Mariae vero simul se totam dedit gratiae plenitudo' (lines 45245-45247), which stands in left column 583; right column 584 holds 'Praecessit nuntium suum Deus' and 'Deum quem mundus non capit, sola cepit' (lines 45290, 45301-45302), while col. 585 does not begin until line 45364. (2) Cornelius a Lapide, Commentaria in quatuor Evangelia, vol. 4 (src/sources/works/cornelius-a-lapide/commentaria-in-quatuor-evangelia/editions/1908-grant-mossman/artifacts/volume-4-ocr-4597e03c/source.txt, lines 1373-1665): research/interpretations.md line 170 cites 'pp. 19-20, lines 1453-1468' for Beza's 'gratis dilecta' and inherent grace, but p. 19 ends at line 1418 (on 'THE NAME MARY' in Luke 1:27) and lines 1440-1468 (both Ave/Eva reversal and Beza/inherent grace) are wholly on printed p. 20 (continuing onto p. 21 at line 1473), while lines 1605-1608 (Jael and Judith) are on printed p. 23 (p. 24 starts at line 1617); research/scope.md line 57 and research/source-bindings.toml line 528 list 'pp. 17-24' for those lines without naming the actual pages (pp. 20-21, 23). (3) St. Jerome, Commentarii in Isaiam XVII on Isa 61:10 (src/sources/works/jacques-paul-migne/patrologia-latina-volume-24/editions/1865-paris/artifacts/ia-djvu-ocr-7be28ebd/pl-24-1865-djvu.txt, lines 43269-43378): research/scope.md line 52, research/interpretations.md line 67, and research/source-bindings.toml line 401 cite 'cols. 626-628', whereas Jerome's commentary on Isa 61:10 occupies cols. 626-627 (col. 628 expounds Isa 62:1 ff.).",
+      "repair_target": "research",
+      "required_result": "Correct the exact printed column and page loci in research/interpretations.md, research/scope.md, and research/source-bindings.toml (and research/source-dispositions.toml if affected): Chrysologus Sermo 143 'simul se totam' at PL 52 col. 583 and 'Praecessit nuntium suum Deus' / 'sola cepit' at col. 584; Cornelius a Lapide Vol. 4 Ave/Eva reversal (lines 1440-1451) and Beza/inherent grace (lines 1453-1468) at p. 20 (continuation to p. 21 for lines 1479-1487) and Jael/Judith (lines 1605-1608) at p. 23; and Jerome In Isaiam XVII on Isa 61:10 at PL 24 cols. 626-627.",
+      "severity": "blocking"
+    },
+    {
+      "id": "STU-003",
+      "location": "src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/sections/03-detailed-commentary.tex (lines 10, 12, 38); sections/05-lane-bride.tex (lines 10, 22, 42); sections/06-lane-judith.tex (lines 22, 24); sections/07-lane-redemption.tex (lines 12, 16, 24); sections/10-references.tex (lines 21, 23, 25, 29, 31, 39)",
+      "problem": "The expansive study contains multiple concrete citation inaccuracies, a verbatim misquotation, a historical-chronology error, and unused loci listed in References: (1) Cornelius a Lapide Vol. 4 is cited with wrong printed pages in three body sections: sections/03-detailed-commentary.tex line 38 cites 'p. 24' for Jael and Judith (actually p. 23, lines 1605-1608); sections/06-lane-judith.tex line 22 cites 'pp. 17-18, 24' for Ave/Eva reversal and Jael/Judith (actually p. 20, lines 1440-1451, and p. 23, lines 1605-1608); sections/07-lane-redemption.tex line 24 cites 'pp. 19-20' for Beza/inherent grace (wholly on p. 20, lines 1453-1468); and sections/10-references.tex line 39 lists 'pp. 17-24'. (2) St. Peter Chrysologus, Sermo 143 is cited off by +1 column in PL 52: sections/05-lane-bride.tex line 22 cites 'col. 584' for 'simul se totam' (actually col. 583) and 'col. 585' for 'Praecessit nuntium suum Deus' / 'sola cepit' (actually col. 584); sections/07-lane-redemption.tex line 16 cites 'col. 584' (actually col. 583); and sections/10-references.tex line 31 lists 'cols. 583-585' (nothing from col. 585 is used). (3) In sections/05-lane-bride.tex line 42, St. Ambrose, De Excessu Fratris II.119 is quoted as '\"all fair and without blemish\"', whereas the bound NPNF II.10 text of II.119 (line 19818) reads '\"all fair and without fault\"' ('without blemish' is from De Mysteriis 7.39, line 33235). (4) In sections/07-lane-redemption.tex line 12, St. Augustine's De natura et gratia (A.D. 415) is placed 'Five centuries before Scholastic debates over animation', an error of two to three centuries against 12th-13th-century Scholasticism (e.g., Aquinas's Summa Theologiae, c. 1272-1273). (5) sections/10-references.tex lists loci never cited in the study body, contrary to guidance/liturgy/propers-three-documents.md and guidance/liturgy/roman-1962-propers.md: Ambrose Exp. in Luc. II.2 (line 21), Augustine Enarr. in Ps. 29.3 and 86.7 (line 23), Cyril of Alexandria p. 9 (line 25), and Jerome PL 24 col. 628 (line 29; also cited in 03-detailed-commentary.tex line 10 and 05-lane-bride.tex line 10, where Isa 61:10 ends in col. 627). (6) Once STU-001 is repaired upstream, sections/03-detailed-commentary.tex line 12 and sections/06-lane-judith.tex line 24 must remove the false Bl. Schuster attribution on Psalm 29:2 / enemies / Satan.",
+      "repair_target": "study",
+      "required_result": "Correct every body and reference citation to match the verified primary loci: Lapide Vol. 4 p. 20 (Ave/Eva and Beza/inherent grace) and p. 23 (Jael/Judith), with sections/10-references.tex line 39 listing 'pp. 20, 23'; Chrysologus Sermo 143 col. 583 ('simul se totam') and col. 584 ('Praecessit nuntium suum Deus' / 'sola cepit'), with sections/10-references.tex line 31 listing 'cols. 583-584'; Jerome In Isaiam XVII cols. 626-627; quote Ambrose De Excessu Fratris II.119 verbatim as '\"all fair and without fault\"'; correct 'Five centuries before Scholastic debates over animation' in sections/07-lane-redemption.tex line 12 to 'Eight centuries before St. Thomas Aquinas' (or 'Centuries before thirteenth-century Scholastic debates over animation'); remove unused loci (Ambrose II.2, Augustine 29.3 and 86.7, Cyril p. 9, Jerome col. 628) from sections/10-references.tex; and attribute the Introit Psalm 29:2 defeat of Satan in sections/03-detailed-commentary.tex line 12 and sections/06-lane-judith.tex line 24 solely to Dom Gu\u00e9ranger (Vol. 1, p. 415) while citing Bl. Schuster (Vol. 3, p. 301) strictly for Isaiah 61:10's robe of salvation.",
+      "severity": "blocking"
+    },
+    {
+      "id": "STU-004",
+      "location": "src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/sections/04-lane-wisdom.tex (lines 28-34); sections/05-lane-bride.tex (lines 26-30); sections/06-lane-judith.tex (lines 26-30); sections/07-lane-redemption.tex (line 32)",
+      "problem": "All four interpretive sections conclude their exposition with a formulaic coverage roll call that explicitly declares every remaining proper to fit one movement and then marches through the remaining elements in liturgical order, directly violating guidance/liturgy/propers-three-documents.md ('An element's contribution is shown where the argument uses it... Do not open or close an interpretation by declaring that every element takes its place in one movement, and do not certify coverage with a closing roll call that gives each text a part') and guidance/editorial.md ('Show significance; do not assert it' and 'Teach in order'). Specifically: sections/04-lane-wisdom.tex lines 28-34 ('Read through this theology of the prepared dwelling, the remaining propers take on concrete architectural and cosmological coherence. In the Introit... In the Gradual... In the Alleluia... When the Gospel opens... At the Offertory... The Secret... In the Marian Preface... After Communion... On Tuesday, 8 December 2026...'); sections/05-lane-bride.tex lines 26-30 ('Every other part of the Mass reinforces this bond between Mary and the Church. In the Lesson... In the Gradual... Stopping the Gospel... Offertory... Collect... Secret... Marian Preface... Communion... Postcommunion... Advent II commemoration...'); sections/06-lane-judith.tex lines 26-30 ('Read in the light of this spiritual combat, the remaining propers sustain one unbroken campaign. In the Collect... In the Lesson... Gradual... Alleluia... Offertory... Secret... Marian Preface... Communion... Postcommunion... Advent II Secret...'); and sections/07-lane-redemption.tex line 32 ('Every other text of the Mass and Tuesday's Advent II commemoration strengthens this confession of sheer grace. In the Introit... In the Lesson... In the Gradual... Alleluia... Offertory... Marian Preface... Communion... Advent II commemoration Secret...'). These roll calls also generate stretched or unattributed connections: sections/05-lane-bride.tex line 28 credits Proverbs 8:31 with anticipating the spiritual wedlock St. Thomas Aquinas discerns in Luke 1 (Aquinas does not cite Prov 8:31 in ST III q. 30 a. 1), and sections/06-lane-judith.tex line 28 links Proverbs 8:27-29, 33 to Eve's rebellion with no supporting witness.",
+      "repair_target": "study",
+      "required_result": "Dissolve all four closing roll-call subsections/paragraphs so each Mass text appears only where the interpretation's actual argument uses it, giving lightly touched texts a brief, honest clause without announcing that every remaining proper fits one campaign or movement and without fabricating unattributed roles. Example plain rewrite 1 (for sections/04-lane-wisdom.tex lines 28-34): integrate the Gospel, Offertory, Secret, Marian Preface, Postcommunion, and Advent II Collect directly into the argument on Wisdom's prepared house\u2014e.g., replace lines 30-32's opening with: 'When Gabriel enters Nazareth (Luke 1:26-28), the house foreordained before the hills stands already prepared: Mary is greeted as \"full of grace\" and already inhabited by her Lord (\"the Lord is with thee\"). That same eternal preparation shapes the Mass's prayers around the altar: the Secret speaks of \"Thy prevenient grace,\" the Marian Preface gives thanks that Mary conceived the Only-begotten by the Spirit's overshadowing and gave the \"everlasting light\" to the world, and the Introit, Gradual, and Alleluia salute her as clothed in salvation, the glory of Jerusalem, and wholly fair without original stain.' Example plain rewrite 2 (for sections/06-lane-judith.tex lines 26-30): remove the roll-call frame and the unattributed Eve's-rebellion link on Prov 8:27-29, and tie the prayers directly to the combat argument\u2014e.g.: 'The Mass's prayers carry this conflict straight to the altar. The Collect confesses Mary untouched \"from all stain\" and the Alleluia excludes \"original stain\" altogether, while the Secret asks that the saving oblation free the assembly from all faults. After Communion, the Postcommunion names the lingering casualty of Eden\u2014\"the wounds of that sin in us\"\u2014which Bl. Schuster calls \"the poison which flows in our veins by reason of the death-yielding fruit of Eden\" (vol. 3, p. 305); Tuesday's Advent commemoration Secret answers from the same helplessness, praying that where no support of merits is at hand, God hasten to us with His aid.'",
+      "severity": "blocking"
+    },
+    {
+      "id": "STU-005",
+      "location": "src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/sections/01-opening.tex (line 10); sections/02-appointed-text.tex (lines 4, 67); sections/03-detailed-commentary.tex (lines 1, 2, 4, 10, 16, 32, 44, 48, 50, 56, 58, 70, 72); sections/04-lane-wisdom.tex (lines 6, 14, 24, 38); sections/05-lane-bride.tex (lines 6, 12, 26, 34); sections/06-lane-judith.tex (lines 6, 14, 18, 34); sections/07-lane-redemption.tex (lines 6, 8, 12, 14, 36); sections/08-comparison.tex (lines 6-10, 13); sections/09-scope.tex (lines 5, 7, 10, 15, 17); sections/10-references.tex (lines 6, 23-25)",
+      "problem": "A recurring register and house-voice pattern violates guidance/editorial.md ('State the finding, not the process that produced it', 'Say what the texts say, plainly', and 'Write to the reader with gravity and wonder') and guidance/liturgy/propers-three-documents.md across every reader-facing surface: (1) Body-prose self-narration of editorial synthesis and methodological restraint\u2014sections/04-lane-wisdom.tex line 6 ('None of these ancient writers commented on the post-1863 ten-proper formulary as a unit; each expounded his own biblical passage'), line 24 ('cited here strictly as an Incarnational analogue'); sections/05-lane-bride.tex line 6 ('Gathering those verified expositions across the ten propers of 8 December is explicit synthesis'); sections/06-lane-judith.tex line 6 ('setting their expositions together across the 1962 formulary is explicit synthesis'), line 14 ('yet textual candor is essential here'); sections/07-lane-redemption.tex line 6 ('cannot be enlisted as a carrying witness for this fourth interpretation. He stands here with full candor as the decisive objection ... remains an illuminating witness'), line 8 ('Four compatible witnesses ... Gathering their principles ... is explicit theological synthesis'), line 12 ('and must not be stretched beyond what he wrote'); sections/08-comparison.tex line 13 ('separate the witnesses themselves and must not be smoothed over'). (2) Production working vocabulary and 'Carried by' summary labels\u2014'formulary', 'element', 'witness'/'witnesses', 'carry'/'carried' recur throughout sections/03-08, and sections/08-comparison.tex lines 7-10 ('Carried by St. Athanasius...', 'Carried by St. Ambrose...', 'Carried by St. Irenaeus...', 'Carried by St. Augustine ... answering St. Thomas Aquinas's candidly retained objection') both print internal manifest jargon and credit Fathers collectively under whole-Mass questions instead of stating each Father's own claim (propers-three-documents.md, 'a sentence of the form \"these Fathers carry it: <thesis>\" credits each with the whole synthesis'). (3) Internal pipeline, workspace, and QA leaks in reader-facing surfaces\u2014sections/01-opening.tex line 10 ('textual collation bounds, and witness details'), sections/02-appointed-text.tex line 4 ('where direct page-image collation of the 1962 facsimile remains open offline', 'full collation bounds'), sections/09-scope.tex line 7 ('note honestly that the verbatim printed text of RG 122 from AAS 52 was not consulted in this preparation'; 'Strict isolation from postconciliar calendars, lectionaries, prayers, and cycles is maintained throughout'), line 10 ('remote CMAA 1962 facsimile PDF remains an open offline verification bound'), line 15 ('carried by registered Fathers, Doctors, and beatified writers whose controlling arguments accord with that interpretation'; 'intentionally excluded from carrying the fourth interpretation'; 'retained with full candor'; 'silently corrected in paraphrase'), line 17 ('cited strictly as an Incarnational analogue'; 'negative checks'), and sections/10-references.tex lines 6, 23-25 ('rights unresolved, collation control only', 'negative corpus checks', 'compilatory witness', 'Incarnational analogue'). (4) Self-narration of document structure, 'Notice' prompts, and straw-man antitheses\u2014sections/03-detailed-commentary.tex lines 4, 32, 44 ('The Missal does not pretend that Solomon wrote the Latin adjective originalis'\u2014denies a claim nobody makes, credits the Missal with pretending, and implies Solomonic authorship of Cant 4:7 in our own voice), 58 ('Notice the exact theological phrase'); sections/04-lane-wisdom.tex line 38; sections/05-lane-bride.tex lines 12 ('Notice Ambrose's crucial clause:'), 34; sections/06-lane-judith.tex lines 6 ('not a decorative privilege standing outside history's conflict; it is God's opening counter-stroke'), 34; sections/07-lane-redemption.tex lines 14 ('Notice the exact logic'), 36. (5) Unexpanded abbreviation and untranslated Latin on first use\u2014'CMAA' (sections/09-scope.tex line 10; sections/10-references.tex line 6) is never expanded to 'Church Music Association of America'; untranslated Latin appears on first use at sections/02-appointed-text.tex line 67 / sections/03-detailed-commentary.tex line 48 ('Sequentia sancti Evangelii secundum Lucam'), sections/03-detailed-commentary.tex lines 50 ('Fiat') and 56 ('commemoratione'), sections/04-lane-wisdom.tex line 14 ('Principium'), sections/06-lane-judith.tex line 18 (raw citation sigla 'GREG. Hom. 34. in Evang.' in running prose), and sections/09-scope.tex line 5 ('orationes imperatae').",
+      "repair_target": "study",
+      "required_result": "Remove process self-narration, synthesis disclaimers, production/pipeline jargon, 'Notice' prompts, straw-man antitheses, and syllabus pointers across sections/01-10, translate every Latin term on first use, expand 'CMAA' on first use, and rewrite sections/08-comparison.tex lines 7-10 so each Father is credited only with his own verified claim\u2014keeping every factual attribution and qualification intact without moving editorial inferences into a Father's mouth. Plain rewrite 1 (for sections/07-lane-redemption.tex lines 6-8): 'St. Thomas thus raises the sharpest Christological objection to the feast, even while elsewhere (ST III q. 27 a. 5, corpus and reply 1; III q. 30 a. 4) he affirms Mary's unique fullness of grace. How, then, do the 1962 Collect, Secret, and Postcommunion confess Mary's preservation from original sin without weakening Christ's universal redemption, and what does her privilege offer to sinners kneeling at this altar? St. Augustine's anti-Pelagian principle on grace, St. Robert Bellarmine's commentary on Psalm 29, St. Peter Chrysologus's Annunciation sermons, Bl. Ildefonso Schuster's exposition of the 8 December Mass, Pope Pius IX's Ineffabilis Deus, and Cornelius a Lapide together answer Aquinas on his own ground: Mary's Immaculate Conception is the highest triumph of Christ's Cross, won beforehand and offered now on the altar.' Plain rewrite 2 (for sections/05-lane-bride.tex line 6): 'St. Jerome reads Isaiah 61:10 of the baptized Church; St. Ambrose expounds Song of Songs 4:7 of the Church washed clean and calls Mary the \"type of the Church\" on Luke 1:27; St. Peter Chrysologus preaches Gabriel's visit as a bridal embassy. Taken together across the texts of 8 December, their exegesis shows Mary not set apart from the Church, but standing as the Church's spotless pattern and first realization.' Plain rewrite 3 (for sections/02-appointed-text.tex line 4 and sections/09-scope.tex line 10): replace 'where direct page-image collation of the 1962 facsimile remains open offline' / 'remote CMAA 1962 facsimile PDF remains an open offline verification bound' with plain scholarly disclosure such as: 'For the six scriptural propers, the 1962 Church Music Association of America (CMAA) facsimile pages were not collated word by word; their Latin text follows the public-domain 1889 Tournai Descl\u00e9e Missale Romanum (printing Pope Pius IX's 1863 Gaudens gaudebo Mass), cross-checked against the Clementine Vulgate, Bl. Schuster, and Dom Gu\u00e9ranger.' Plain rewrite 4 (for sections/03-detailed-commentary.tex line 44): replace 'The Missal does not pretend that Solomon wrote the Latin adjective originalis; rather, it takes the biblical acclamation...' with 'The chant takes the Song of Songs' acclamation of spotless beauty\u2014which St. Ambrose expounded of the baptized Church washed clean from guilt (De Mysteriis 7.39)\u2014and confesses directly that in Mary that beauty suffered no original stain from the start.'",
+      "severity": "blocking"
+    },
+    {
+      "id": "STU-006",
+      "location": "src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/sections/03-detailed-commentary.tex (lines 50, 66)",
+      "problem": "Two minor citation and quotation precisions in the element-by-element commentary: (1) At line 50, Dom Gu\u00e9ranger (The Liturgical Year, vol. 1, p. 420) is cited for why the Gospel stops at Luke 1:28 and the sentence parenthetically supplies the Greek participle 'kecharitomene'; in the bound text (lines 29674-29767), Gu\u00e9ranger discusses Gabriel's 'Full of Grace' before the Incarnation and 'the single word which he employs' on p. 420 without printing the Greek transliteration (which Cornelius a Lapide supplies on p. 20), and explicitly explains 'why the Church selected this portion of the Gospel' on p. 422. (2) At line 66, the English quotation of Douay-Rheims (Challoner) Luke 1:49 inserts an extraneous comma after 'mighty' ('Because he that is mighty, hath done great things to me'), whereas challoner-gutenberg-1581 prints 'Because he that is mighty hath done great things to me:'.",
+      "required_result": "Update the Gu\u00e9ranger citation at sections/03-detailed-commentary.tex line 50 to 'pp. 420-422' (without implying Gu\u00e9ranger himself prints the Greek transliteration) and remove the extraneous comma after 'mighty' in the Luke 1:49 Douay-Rheims quotation at line 66.",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 0,
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "roman-1962",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "lesson",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "opening",
+          "kind": "front-matter",
+          "path": "sections/01-opening.tex",
+          "references": []
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "lesson",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "appointed-text",
+          "kind": "appointed-text",
+          "path": "sections/02-appointed-text.tex",
+          "references": []
+        },
+        {
+          "depends_on": [
+            "appointed-text"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "lesson",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "proper-treatment",
+          "kind": "proper-treatment",
+          "path": "sections/03-detailed-commentary.tex",
+          "references": []
+        },
+        {
+          "depends_on": [
+            "appointed-text",
+            "proper-treatment"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "lesson",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "lane-wisdom",
+          "kind": "interpretive-lane",
+          "path": "sections/04-lane-wisdom.tex",
+          "references": []
+        },
+        {
+          "depends_on": [
+            "appointed-text",
+            "proper-treatment"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "lesson",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "lane-bride",
+          "kind": "interpretive-lane",
+          "path": "sections/05-lane-bride.tex",
+          "references": []
+        },
+        {
+          "depends_on": [
+            "appointed-text",
+            "proper-treatment"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "lesson",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "lane-judith",
+          "kind": "interpretive-lane",
+          "path": "sections/06-lane-judith.tex",
+          "references": []
+        },
+        {
+          "depends_on": [
+            "appointed-text",
+            "proper-treatment"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "lesson",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "lane-redemption",
+          "kind": "interpretive-lane",
+          "path": "sections/07-lane-redemption.tex",
+          "references": []
+        },
+        {
+          "depends_on": [
+            "lane-wisdom",
+            "lane-bride",
+            "lane-judith",
+            "lane-redemption"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "lesson",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "comparison",
+          "kind": "terminal-apparatus",
+          "path": "sections/08-comparison.tex",
+          "references": []
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "lesson",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory"
+          ],
+          "key": "study-chronology",
+          "kind": "terminal-apparatus",
+          "path": "generated/scriptural-date-location.tex",
+          "references": [
+            "research/chronology-annotations.tex",
+            "research/chronology-table.tex"
+          ]
+        },
+        {
+          "depends_on": [
+            "appointed-text"
+          ],
+          "element_keys": [],
+          "key": "study-scope",
+          "kind": "terminal-apparatus",
+          "path": "sections/09-scope.tex",
+          "references": []
+        },
+        {
+          "depends_on": [
+            "proper-treatment",
+            "lane-wisdom",
+            "lane-bride",
+            "lane-judith",
+            "lane-redemption",
+            "comparison",
+            "study-scope"
+          ],
+          "element_keys": [],
+          "key": "study-references",
+          "kind": "terminal-apparatus",
+          "path": "sections/10-references.tex",
+          "references": []
+        }
+      ],
+      "document": "liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception",
+      "element_keys": [
+        "introit",
+        "collect",
+        "lesson",
+        "gradual",
+        "alleluia",
+        "gospel",
+        "offertory",
+        "secret",
+        "communion",
+        "postcommunion"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "Athanasius of Alexandria",
+            "Augustine of Hippo",
+            "Leo the Great",
+            "Ambrose of Milan",
+            "Thomas Aquinas",
+            "Robert Bellarmine",
+            "Cyril of Alexandria",
+            "Ephrem the Syrian",
+            "Alfredo Ildefonso Schuster",
+            "Prosper Gu\u00e9ranger"
+          ],
+          "carrying_authors": [
+            "Athanasius of Alexandria",
+            "Augustine of Hippo",
+            "Leo the Great"
+          ],
+          "component_keys": [
+            "lane-wisdom"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "lesson",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "eternal-wisdom-prepared-dwelling",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "authors": [
+            "Ambrose of Milan",
+            "Jerome",
+            "Peter Chrysologus",
+            "Thomas Aquinas",
+            "Alfredo Ildefonso Schuster",
+            "Prosper Gu\u00e9ranger"
+          ],
+          "carrying_authors": [
+            "Ambrose of Milan",
+            "Jerome",
+            "Peter Chrysologus"
+          ],
+          "component_keys": [
+            "lane-bride"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "lesson",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "bridal-garment-ecclesial-type",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "authors": [
+            "Irenaeus of Lyons",
+            "Ambrose of Milan",
+            "Gregory the Great",
+            "Bede",
+            "Jerome",
+            "Leo the Great",
+            "Ephrem the Syrian",
+            "Peter Chrysologus",
+            "Robert Bellarmine",
+            "Alfredo Ildefonso Schuster",
+            "Prosper Gu\u00e9ranger",
+            "Cornelius a Lapide"
+          ],
+          "carrying_authors": [
+            "Irenaeus of Lyons",
+            "Ambrose of Milan",
+            "Gregory the Great"
+          ],
+          "component_keys": [
+            "lane-judith"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "lesson",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "new-eve-judith-victory",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "authors": [
+            "Augustine of Hippo",
+            "Robert Bellarmine",
+            "Peter Chrysologus",
+            "Alfredo Ildefonso Schuster",
+            "Thomas Aquinas",
+            "Cornelius a Lapide",
+            "Prosper Gu\u00e9ranger"
+          ],
+          "carrying_authors": [
+            "Augustine of Hippo",
+            "Robert Bellarmine",
+            "Peter Chrysologus",
+            "Alfredo Ildefonso Schuster"
+          ],
+          "component_keys": [
+            "lane-redemption"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "lesson",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "preservative-redemption-healing",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-chronology",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception",
+    "files": {
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/preamble.tex": "93c252c481a4938db4b70b9f09a0edeaa667a0db8bf94e643caa07e7f2b34619",
+      "src/common/propers-format.tex": "7fd57a91416b5e024011f781e2f124fa2fe07132fbec315abb6f5c0c323ceeec",
+      "src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/generated/scriptural-date-location.tex": "dbacd51c0a9f1a679ffe9ccc493954053c882e9fbc407c5afd921f16f3f5bac1",
+      "src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/main.tex": "c9b1e9ba17528759b643722df36764053f21d41b9bce84a535e299cbddbacdaf",
+      "src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/research/chronology-annotations.tex": "9fecfa88c11a69a4dacb8005ee7829b731bf56ea8b790de57d3d0e5e96677153",
+      "src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/research/chronology-table.tex": "86d9436d0599ce45229421d5ed4b439c41793f788247e01a76c4d18f0d76f056",
+      "src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/research/interpretations.md": "e96dd1dfd433096d07f57c45e5c8c144560c163d52220a592a89ad9c74debd8e",
+      "src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/research/scope.md": "b1846e45aff3d2342bb7d14a308da63cd2cdaf32aa9003b04135840155e0e06a",
+      "src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/research/source-bindings.toml": "4b175b2810715aa5678affa541b1fcf4a1b15afb527372f3b2484ad9e6a3092e",
+      "src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/sections/01-opening.tex": "23c21d399b999846aa9891b315406534a0d73c96a6ec9875ad2110d31628a3c2",
+      "src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/sections/02-appointed-text.tex": "c63490fec4e77e5ababbb622c8f55aafe37a03f9929ef7b58c51d69a11165353",
+      "src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/sections/03-detailed-commentary.tex": "6f7c974eac0f5ec7168da09c399ed45c51ab925a0c4884bdd8d085bcf93a66c1",
+      "src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/sections/04-lane-wisdom.tex": "9ad11fb4b10412e0f793049dc061a4dbe1c21b8a3a2593a56adbaa24e74fdb17",
+      "src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/sections/05-lane-bride.tex": "28cfc131641346b6127a2b2e4f881bc03ae1c5d817d7968695b6e878e8bdc4b3",
+      "src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/sections/06-lane-judith.tex": "d5de1b5439987767b084ae70255e55023309b1c67cceed36130fb56f71cb60b8",
+      "src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/sections/07-lane-redemption.tex": "e41969ba62a9a19a9e97ed1ca74c7b2a199ffece1bf95e0756f736811ad82696",
+      "src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/sections/08-comparison.tex": "d0cb16a7a344a1b4b3c478b8119a030dbc0aa939ba388560812d6b44e141d02a",
+      "src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/sections/09-scope.tex": "dd11a1d9142576c8f213d5172e5c5c19bd48b7aef7e9f7a83dba9638e17085ea",
+      "src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/sections/10-references.tex": "05709a5e0ba4a7e0b692648f01c311f4a355b7936da399a12037f73294a3bfe0"
+    },
+    "generation_provenance": {
+      "src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "20",
+            "81d5ea24d5b46f918fcf703ca2c7f13dd9b7154fa34b674219fac23785449f64",
+            "276dc455450761ad",
+            "04f1d1fce10eced33821b79ad7cb8c3ac08700a2",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "provider": "gemini",
+    "review": "study",
+    "schema": 1
+  },
+  "stage": "study-review",
+  "summary": "Independent cold review of the expansive study for the 1962 Immaculate Conception (src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/main.tex, sections/01-opening.tex through sections/10-references.tex, publication.toml, proper-components.toml, generation-metadata.tex, web-edition.toml, and research/production-review.md) audited against research/context.md, research/scope.md, research/interpretations.md, research/source-bindings.toml, propers/verified.md, and the underlying primary witnesses in src/sources/. Publication mode (appointed_text_completeness = \"complete\"), schema-2 manifest contracts, author standings in src/sources/inventories/author-standing-v1.toml, and chronology isolation (no authored prose restating or contradicting generated/scriptural-date-location.tex) all check out; the four interpretations are genuinely distinct and substantively developed (~12,970 stripped analytical words). Consequential-difficulty tests verified directly against primary witnesses: (1) St. Athanasius, Contra Arianos II.44-45, 77-78 (NPNF II.4, lines 56060-56088, 58765-58788) and St. Augustine, Enarr. in Ps. 86.6 (NPNF I.8, lines 43136-43148) \u2014 PASS, inferences and quotations faithfully verified and clearly taught; (2) St. Jerome, In Isaiam XVII (PL 24, lines 43284-43359) and St. Ambrose, Exp. in Luc. II.7 / De Mysteriis 7.39 \u2014 PASS on reasoning (with exact-column and quotation slips noted below); (3) St. Gregory the Great, Hom. 34 \u00a7\u00a78-9 (PL 76, lines 99347-99430), St. Ambrose, De Viduis VII.37-42, and St. Jerome / St. Bede on Gen 3:15 \u2014 PASS on reasoning (with Schuster false attribution and Lapide page errors noted below); (4) St. Thomas Aquinas, ST III q. 27 a. 2 & a. 5 ad 2 vs. Pope Pius IX, Ineffabilis Deus (DS 2803), St. Augustine, De natura et gratia 42, and Bl. Schuster Vol. 3 pp. 301-305 \u2014 PASS on theological argument (with an Augustine chronology slip and Chrysologus/Lapide locus errors noted below). Meaningful limits: the remote 1962 CMAA facsimile PDF is not locally hydrated, matching the disclosed offline collation bound for the six scriptural propers, and no print PDF was built or visually inspected at this stage. Verdict: CHANGES_REQUIRED with five blocking findings (two research-owned upstream evidence/locus errors: STU-001, STU-002; three study-owned citation/factual, structural roll-call, and recurring register/pipeline-leak defects: STU-003, STU-004, STU-005) and one advisory (STU-006)."
+}

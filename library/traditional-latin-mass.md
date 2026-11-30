@@ -109,6 +109,7 @@ Pentecost. The winter guide is planned. [1962 Missal, RGMR 298](https://www.cler
 <!-- triptych-publication-id: claude:liturgy/roman-rite/1962/propers/temporal/f01-christ-the-king -->
 <!-- triptych-publication-id: liturgy/roman-rite/1962/propers/temporal/f02-all-saints -->
 <!-- triptych-publication-id: claude:liturgy/roman-rite/1962/propers/temporal/f02-all-saints -->
+<!-- triptych-publication-id: gemini:liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception -->
 <!-- triptych-publication-id: liturgy/roman-rite/1962/propers/temporal/66-resumed-fifth-after-epiphany -->
 <!-- triptych-publication-id: claude:liturgy/roman-rite/1962/propers/temporal/66-resumed-fifth-after-epiphany -->
 <!-- triptych-publication-id: liturgy/roman-rite/1962/propers/temporal/67-resumed-sixth-after-epiphany -->
@@ -216,6 +217,7 @@ for the Sundays of Advent.
 | ---: | --- | --- | --- | --- |
 | F01 | **Christ the King (Last Sunday of October)** | [Full Study Guide](../pdf/gpt/liturgy/roman-rite/1962/propers/temporal/f01-christ-the-king.pdf) · [Synthesis](../pdf/gpt/liturgy/roman-rite/1962/propers/temporal/f01-christ-the-king-synthesis.pdf) · [Homily](../pdf/gpt/liturgy/roman-rite/1962/propers/temporal/f01-christ-the-king-homily.pdf) · [Read](../web/gpt/liturgy/roman-rite/1962/propers/temporal/f01-christ-the-king.html) | [Full Study Guide](../pdf/claude/liturgy/roman-rite/1962/propers/temporal/f01-christ-the-king.pdf) · [Synthesis](../pdf/claude/liturgy/roman-rite/1962/propers/temporal/f01-christ-the-king-synthesis.pdf) · [Homily](../pdf/claude/liturgy/roman-rite/1962/propers/temporal/f01-christ-the-king-homily.pdf) · [Read](../web/claude/liturgy/roman-rite/1962/propers/temporal/f01-christ-the-king.html) | Planned |
 | F02 | **All Saints (November 1)** | [Full Study Guide](../pdf/gpt/liturgy/roman-rite/1962/propers/temporal/f02-all-saints.pdf) · [Synthesis](../pdf/gpt/liturgy/roman-rite/1962/propers/temporal/f02-all-saints-synthesis.pdf) · [Homily](../pdf/gpt/liturgy/roman-rite/1962/propers/temporal/f02-all-saints-homily.pdf) · [Read](../web/gpt/liturgy/roman-rite/1962/propers/temporal/f02-all-saints.html) | [Full Study Guide](../pdf/claude/liturgy/roman-rite/1962/propers/temporal/f02-all-saints.pdf) · [Synthesis](../pdf/claude/liturgy/roman-rite/1962/propers/temporal/f02-all-saints-synthesis.pdf) · [Homily](../pdf/claude/liturgy/roman-rite/1962/propers/temporal/f02-all-saints-homily.pdf) · [Read](../web/claude/liturgy/roman-rite/1962/propers/temporal/f02-all-saints.html) | Planned |
+| F03 | **Immaculate Conception (December 8)** | Planned | Planned | [Full Study Guide](../web/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception.html) · [Synthesis](../web/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception-synthesis.html) · [Homily](../web/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception-homily.html) |
 
 ## Other Masses
 

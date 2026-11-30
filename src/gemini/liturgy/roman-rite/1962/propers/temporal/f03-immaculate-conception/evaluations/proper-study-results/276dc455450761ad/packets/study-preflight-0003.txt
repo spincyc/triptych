@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v20
+WORKFLOW_DIGEST: 81d5ea24d5b46f918fcf703ca2c7f13dd9b7154fa34b674219fac23785449f64
+RUN_ID: 276dc455450761ad
+COMMIT: 04f1d1fce10eced33821b79ad7cb8c3ac08700a2
+STAGE: study-preflight
+ITERATION: 3
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"2026-12-08","proper":"liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception","provider":"gemini","research_handoff":"none"}
+DOCUMENT_ROOT: src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"STU-011","location":"src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/sections/04-lane-wisdom.tex (line 32); sections/05-lane-bride.tex (line 28); sections/06-lane-judith.tex (lines 28, 39)","problem":"Three isolated minor items in REVIEW_SCOPE warrant cleanup while editing the study: (1) two isolated text-personifying verbs remain\u2014sections/04-lane-wisdom.tex line 32 (\"the Advent~II Postcommunion turns our affection from earthly things to heavenly ones, answering Wisdom's beatitude\") and sections/06-lane-judith.tex line 28 (\"the Alleluia excludes 'original stain' (macula originalis) altogether\", where the chant confesses rather than effects Mary's immunity); (2) sections/05-lane-bride.tex line 28 places double quotation marks around \"we also, pure in heart\" (nos quoque mundos), whereas the bound Lasance 1945 Collect in sections/02-appointed-text.tex line 28 reads \"wilt grant us also, by her intercession, to come to Thee pure in heart\"; and (3) sections/06-lane-judith.tex line 39 cites \"Ambrose, De Viduis VII.40\" for \"Sobriety, fasting, chastity, and humility resisting the devil's temptations at their first onset\", whereas in NPNF II.10 lines 39725-39780 VII.40 treats sobriety from wine and adultery while daily fasting stands in VII.38, preserved chastity in VII.38-39, and refusal of elation in VII.42.","required_result":"Optionally tighten all three minor points: (1) replace \"answering Wisdom's beatitude\" in sections/04-lane-wisdom.tex line 32 with \"turning toward the life promised at Wisdom's gates\" and replace \"the Alleluia excludes 'original stain'\" in sections/06-lane-judith.tex line 28 with \"the Alleluia confesses her free from 'original stain'\"; (2) remove quotation marks around \"we also, pure in heart\" in sections/05-lane-bride.tex line 28 (or quote Lasance verbatim as \"us also\" ... \"pure in heart\"); and (3) widen \"De Viduis VII.40\" to \"De Viduis VII.38--42\" in sections/06-lane-judith.tex line 39.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

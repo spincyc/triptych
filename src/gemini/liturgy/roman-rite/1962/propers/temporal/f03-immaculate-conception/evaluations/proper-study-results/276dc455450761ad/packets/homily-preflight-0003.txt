@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v20
+WORKFLOW_DIGEST: 81d5ea24d5b46f918fcf703ca2c7f13dd9b7154fa34b674219fac23785449f64
+RUN_ID: 276dc455450761ad
+COMMIT: 04f1d1fce10eced33821b79ad7cb8c3ac08700a2
+STAGE: homily-preflight
+ITERATION: 3
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"2026-12-08","proper":"liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception","provider":"gemini","research_handoff":"none"}
+DOCUMENT_ROOT: src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"HOM-008","location":"src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/research/production-review.md (lines 58, 64)","problem":"Two minor factual audit slips stand in the homily section of research/production-review.md: (1) line 58 labels the first homily revision pass answering homily-review iteration 0 ('HOM-001'-'HOM-005' and advisory 'HOM-006') as 'Iteration 2 revisions', off by one and contradicting line 64's reference to 'homily-review iteration 1'; and (2) line 64 states that full print-document verification 'follows cold homily-review iteration 1 PASS', anticipating a PASS verdict before review completion.","required_result":"In research/production-review.md, relabel line 58 to 'Iteration 1 revisions (HOM-001-HOM-005 and advisory HOM-006)' (recording the next repair pass separately as Iteration 2 revisions), and phrase line 64 neutrally so full print-document verification awaits cold homily-review acceptance rather than anticipating a specific iteration's PASS.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

@@ -1,0 +1,299 @@
+{
+  "disposition": "CHANGES_REQUIRED",
+  "findings": [
+    {
+      "id": "HOM-001",
+      "location": "src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/sections/20-homily.tex (line 17)",
+      "problem": "While items (1), (3), and (4) of HOM-001 (lines 5, 19, and 23) are cleanly repaired against Challoner Douay-Rheims and Lasance/Walsh 1945, the rewritten closing sentence of line 17 does not accurately render St. Augustine's De natura et gratia 42 [XXXVI]. Line 17 now reads: 'He knew what abundance of grace to overcome sin in every particular was conferred upon her who conceived and bore Him who undoubtedly had no sin.' In the bound NPNF I.5 witness (src/sources/works/nicene-and-post-nicene-fathers/series-1-volume-5/editions/2026-09-17-ccel-web/artifacts/ccel-text-bf3dd167/source.txt, lines 17080-17085), Augustine writes 'out of honour to the Lord; for from Him we know what abundance of grace for overcoming sin in every particular was conferred upon her who had the merit to conceive and bear Him who undoubtedly had no sin' (Latin: unde enim scimus, quid ei plus gratiae collatum fuerit...). Dropping 'for from Him' and changing 'we know' to bare 'He knew what abundance...' loses both the causal link ('for'/'because') and the Christocentric ground connecting Augustine's exception to St. Thomas Aquinas's concern, while sounding awkward aloud and misrepresenting Augustine as claiming personal knowledge of the measure of Mary's grace.",
+      "repair_target": "homily",
+      "required_result": "Revise the final sentence of sections/20-homily.tex line 17 so it states Augustine's actual causal ground naturally aloud and faithfully to De natura et gratia 42 (NPNF I.5 lines 17080-17085; cf. Pope Pius IX, Ineffabilis Deus, Murphy 1855 lines 2262-2266), without claiming 'He knew what abundance' and without inserting unattested wording into Augustine's indirect speech. For example: 'For an abundance of grace to overcome sin in every particular was conferred upon her who conceived and bore Him who undoubtedly had no sin.' After revising line 17, recount the exact spoken word count of sections/20-homily.tex and update the word count and delivery estimates in sections/21-homily-note.tex line 4 and research/production-review.md line 56 to match.",
+      "severity": "blocking"
+    },
+    {
+      "id": "HOM-007",
+      "location": "src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/sections/21-homily-note.tex (line 4)",
+      "problem": "Line 4 of the reader-facing Note on Sources and Delivery prints '(normalizing TeX ties and em-dashes; 1,434 raw whitespace tokens)' directly in published prose. This leaks internal LaTeX markup ('TeX ties') and pipeline tokenization QA terminology ('raw whitespace tokens') onto a reader-facing surface, directly violating guidance/editorial.md ('Use the reader's words': 'Keep internal repository, digitization, pipeline, and QA vocabulary out of every reader-facing surface - body prose, endnotes, web alt text, scope appendices, and References alike: never print strings such as ... \"raw tokens\"').",
+      "repair_target": "homily",
+      "required_result": "Remove the internal tokenization parenthetical '(normalizing TeX ties and em-dashes; 1,434 raw whitespace tokens)' from sections/21-homily-note.tex line 4 so the reader-facing note states only the plain spoken word count and delivery estimate (for example: 'The spoken body contains <exact recalculated count> spoken words, giving a word-count delivery estimate of approximately ...'), leaving any raw-token counting notes solely in research/production-review.md.",
+      "severity": "blocking"
+    },
+    {
+      "id": "HOM-008",
+      "location": "src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/research/production-review.md (lines 58, 64)",
+      "problem": "Two minor factual audit slips stand in the homily section of research/production-review.md: (1) line 58 labels the first homily revision pass answering homily-review iteration 0 ('HOM-001'-'HOM-005' and advisory 'HOM-006') as 'Iteration 2 revisions', off by one and contradicting line 64's reference to 'homily-review iteration 1'; and (2) line 64 states that full print-document verification 'follows cold homily-review iteration 1 PASS', anticipating a PASS verdict before review completion.",
+      "required_result": "In research/production-review.md, relabel line 58 to 'Iteration 1 revisions (HOM-001-HOM-005 and advisory HOM-006)' (recording the next repair pass separately as Iteration 2 revisions), and phrase line 64 neutrally so full print-document verification awaits cold homily-review acceptance rather than anticipating a specific iteration's PASS.",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 1,
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "roman-1962",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "lesson",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "homily-spoken",
+          "kind": "homily",
+          "path": "sections/20-homily.tex",
+          "references": []
+        },
+        {
+          "depends_on": [
+            "homily-spoken"
+          ],
+          "element_keys": [],
+          "key": "homily-note",
+          "kind": "terminal-apparatus",
+          "path": "sections/21-homily-note.tex",
+          "references": []
+        }
+      ],
+      "document": "liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception",
+      "element_keys": [
+        "introit",
+        "collect",
+        "lesson",
+        "gradual",
+        "alleluia",
+        "gospel",
+        "offertory",
+        "secret",
+        "communion",
+        "postcommunion"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "Athanasius of Alexandria",
+            "Augustine of Hippo",
+            "Leo the Great",
+            "Ambrose of Milan",
+            "Thomas Aquinas",
+            "Robert Bellarmine",
+            "Cyril of Alexandria",
+            "Ephrem the Syrian",
+            "Alfredo Ildefonso Schuster",
+            "Prosper Gu\u00e9ranger"
+          ],
+          "carrying_authors": [
+            "Athanasius of Alexandria",
+            "Augustine of Hippo",
+            "Leo the Great"
+          ],
+          "component_keys": [
+            "lane-wisdom"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "lesson",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "eternal-wisdom-prepared-dwelling",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "authors": [
+            "Ambrose of Milan",
+            "Jerome",
+            "Peter Chrysologus",
+            "Thomas Aquinas",
+            "Alfredo Ildefonso Schuster",
+            "Prosper Gu\u00e9ranger"
+          ],
+          "carrying_authors": [
+            "Ambrose of Milan",
+            "Jerome",
+            "Peter Chrysologus"
+          ],
+          "component_keys": [
+            "lane-bride"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "lesson",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "bridal-garment-ecclesial-type",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "authors": [
+            "Irenaeus of Lyons",
+            "Ambrose of Milan",
+            "Gregory the Great",
+            "Bede",
+            "Jerome",
+            "Leo the Great",
+            "Ephrem the Syrian",
+            "Peter Chrysologus",
+            "Robert Bellarmine",
+            "Alfredo Ildefonso Schuster",
+            "Prosper Gu\u00e9ranger",
+            "Cornelius a Lapide"
+          ],
+          "carrying_authors": [
+            "Irenaeus of Lyons",
+            "Ambrose of Milan",
+            "Gregory the Great"
+          ],
+          "component_keys": [
+            "lane-judith"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "lesson",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "new-eve-judith-victory",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "authors": [
+            "Augustine of Hippo",
+            "Robert Bellarmine",
+            "Peter Chrysologus",
+            "Alfredo Ildefonso Schuster",
+            "Thomas Aquinas",
+            "Cornelius a Lapide",
+            "Prosper Gu\u00e9ranger"
+          ],
+          "carrying_authors": [
+            "Augustine of Hippo",
+            "Robert Bellarmine",
+            "Peter Chrysologus",
+            "Alfredo Ildefonso Schuster"
+          ],
+          "component_keys": [
+            "lane-redemption"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "lesson",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "preservative-redemption-healing",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-chronology",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception",
+    "files": {
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/preamble.tex": "93c252c481a4938db4b70b9f09a0edeaa667a0db8bf94e643caa07e7f2b34619",
+      "src/common/propers-format.tex": "7fd57a91416b5e024011f781e2f124fa2fe07132fbec315abb6f5c0c323ceeec",
+      "src/common/propers-homily.tex": "bd8098dbbd899d7942bad73ffbe7f7dba30d63d59df363a81745a8f68125499b",
+      "src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/homily.tex": "a3257c222e07f2bfd78eab89ddc2a5cc9f753a41cf25d76fec1052b72f22b328",
+      "src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/sections/20-homily.tex": "921fc7cccf5feb0aa827ec1453e3dff67c7a83fe374e67722381836117442501",
+      "src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/sections/21-homily-note.tex": "d4c2283a21e08b65b582209a11bd113c7b200d41c20029878da917880b561a66"
+    },
+    "generation_provenance": {
+      "src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "20",
+            "81d5ea24d5b46f918fcf703ca2c7f13dd9b7154fa34b674219fac23785449f64",
+            "276dc455450761ad",
+            "04f1d1fce10eced33821b79ad7cb8c3ac08700a2",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "provider": "gemini",
+    "review": "homily",
+    "schema": 1
+  },
+  "stage": "homily-review",
+  "summary": "Independent cold review of the standalone 1962 Immaculate Conception homily (src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/homily.tex, sections/20-homily.tex, sections/21-homily-note.tex, and research/production-review.md). Verified continuous oral cadence, adult-parish clarity, the text-substitution test, comparison against the preceding Advent I homily, exact spoken word count and pace math (1,452 spoken words; 11.2-12.1 min at 120-130 wpm and 10.8-11.6 min at 125-135 wpm), read-only homily content-preflight, proper-study phase, and generation-metadata checks, and direct fidelity against the accepted expansive and concise studies and bound primary witnesses (Challoner Douay-Rheims, Lasance/Walsh 1945 passages, 1962 propers.yaml including Annunciation Luke 1:26-38, St. Athanasius Contra Arianos II.44-45 and II.77, St. Augustine De natura et gratia 42 [XXXVI] in NPNF I.5, St. Ephrem Hymns on the Nativity IV, St. Thomas Aquinas ST III q. 27 a. 2 and a. 5 ad 2, Pope Pius IX Ineffabilis Deus, Dom Gueranger The Liturgical Year vol. 1 pp. 417-422, and Bl. Schuster The Sacramentary vol. 3 pp. 301-305). Limits: the delivery figure is a written word-count estimate only (not a timed human performance), direct 1962 CMAA facsimile word collation of the six scriptural proper bodies remains honestly disclosed as open offline, and rendered print inspection lies outside this content review. Prior blocking findings HOM-001 items (1), (3), and (4), HOM-002 through HOM-005, and advisory HOM-006 are cleanly resolved, but two homily-owned blocking defects remain (HOM-001 item 2 on St. Augustine's De natura et gratia 42 in sections/20-homily.tex line 17, and HOM-007 leaking internal TeX and raw-token QA vocabulary into reader-facing sections/21-homily-note.tex line 4), alongside one advisory audit-numbering correction in research/production-review.md (HOM-008); verdict: CHANGES_REQUIRED."
+}
