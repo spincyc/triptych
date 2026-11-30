@@ -33,8 +33,12 @@ paths, exact boundaries for Luke, Irenaeus and Bede, and explicit roles in
 the chronology for the adapted entrance text and the psalm. The revision
 identifies the 1979 Solesmes printing and records both seasonal Simplex sets.
 The revised registration verified 86 deliveries and 66 admitted passages.
-The source-library, Catena and strict reader checks passed. Fresh independent
-review, writing and publication are pending.
+The source-library, Catena and strict reader checks passed. A fresh reader
+accepted the research, including the corrected limits of the chant evidence.
+The full study passed its independent source review after two revisions.
+It distinguishes the future kiss in the U.S. psalm, Cassiodorus's embrace
+of friends and Augustine's completed kiss. The concise guide, homily,
+web review and publication are pending.
 
 ## Claude 1962 Second Sunday of Advent, 2026-12-06
 

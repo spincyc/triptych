@@ -49,57 +49,42 @@ provider = "gpt"
 run_id = "7793bf5ebc463027"
 workflow = "proper-study"
 workflow_version = 20
-stage = "research-review"
-iteration = 0
-disposition = "CHANGES_REQUIRED"
-standing = 3
+stage = "study-review"
+iteration = 2
+disposition = "PASS"
+standing = 0
 accepted_count = 0
 advisory_count = 1
 observation_count = 0
 
 [[stages]]
 stage = "research-review"
-iteration = 0
-disposition = "CHANGES_REQUIRED"
+iteration = 1
+disposition = "PASS"
 run_id = "7793bf5ebc463027"
 workflow = "proper-study"
 workflow_version = 20
-standing = 3
+standing = 0
 accepted_count = 0
 advisory_count = 1
 observation_count = 0
 
-[[findings]]
-stage = "research-review"
-id = "RES-001"
-severity = "blocking"
-location = "research/scope.md, lines 19–25, and research/context.md, line 37, on the Graduale Romanum and Graduale simplex paths"
-problem = "The reception survey stops at the Sunday readings, Missal antiphons and seasonal Psalm 25. It identifies additional scriptural chants in two authorized books but records no passage-specific search, witness or negative result for several of them. On printed pp. 18–21 the Graduale Romanum actually supplies the Psalm 79 entrance verse, the gradual from Psalm 49:2–3, 5, the Alleluia from Psalm 121:1 and the Psalm 147 Communion verses. The Graduale simplex, pp. 53–63, also supplies distinct verse selections, including Psalm 18 A. This omission matters even to the proposed readings: Augustine, Exposition of Psalm L §4 (Vulgate 49), directly reads the gradual’s Zion as Jerusalem from which the gospel goes out; his Exposition of Psalm CXXII (Vulgate 121) directly treats the Alleluia’s summons to the Lord’s house. Both are in the very NPNF volume already bound here. The postconciliar profile explicitly requires the research matrix for the identifiable scriptural texts in each authorized branch."
-required_result = "Resolve the actual passages of the two identified Gradual paths, including their variants, and complete a bounded reception search at those loci. Consolidate repeated texts while naming each liturgical use. Record actual ancient and later witnesses and exact loci, or concrete limits and negative results; update the checked bindings and dispositions. Keep optional singing conditional. An unspecified locally chosen hymn needs no invented title or exegesis."
-repair_target = "research"
-
-[[findings]]
-stage = "research-review"
-id = "RES-002"
-severity = "blocking"
-location = "research/source-dispositions.toml, nabre-luke-and-simeon, irenaeus-anf-messenger, irenaeus-one-maker-new-advent, and bede-second-peter-creation; corresponding source-bindings and scope entries"
-problem = "Several native loci and proposed Scripture extents do not describe the same text. The Luke disposition points to the note on 3:1 (the regnal dating at line 93 of the exact extract); the Simeon argument is in the separately headed note on 3:1–20, lines 89–90. The CCEL Irenaeus row names all of III.10.5, lines 40077–40100. After interpreting Mark 1:1–3 the section expressly interprets Mark 16:19 against Psalm 109:1 Vulgate (lines 40093–40099). The New Advent version of that section also includes this closing argument. Both rows offer only Mark 1:1–3 for an excerpt whose declared boundary includes the ending. Conversely the Bede row offers continuous 2 Peter 3:10–13, although PL 93.82–83 takes lemmata from v. 10 and then v. 13. It has no exposition of the conduct and hastening in vv. 11–12 at that locus."
-required_result = "Match each candidate’s native boundaries and Scripture extent to the text actually considered. Identify the two Luke notes separately in the bibliography/binding and commentary disposition as appropriate. Either delimit the Irenaeus candidate to the introductory argument or record the additional Scripture addressed by the full section. Give Bede’s distinct lemmata and mark vv. 11–12 as the epistle’s own argument where relevant. Preserve the documented reasons for deferral and refresh the affected pins."
-repair_target = "research"
-
-[[findings]]
-stage = "research-review"
-id = "RES-003"
-severity = "blocking"
-location = "research/chronology-annotations.tex, generated reader rows at lines 82, 88, 94 and 97; research/chronology-inputs.toml, entrance and psalm"
-problem = "The source input distinguishes the refrain, the strophes and an adapted antiphon, but the page that both studies will print loses these distinctions when the elements split. The v. 8 and vv. 9–14 groups carry the identical label “Responsorial Psalm and response”; neither identifies which is the response. The strophe line reads as all of vv. 9–14 although only 9ab is appointed. Both Isaiah 30 lines are labelled simply “Entrance antiphon”, losing the Missal’s explicit Cf. and presenting two scriptural source verses as the sung antiphon. The Vulgate/Hebrew crosswalk itself is correct. These are visible appointment labels, separate from the legitimate use of whole-verse envelopes for chronological computation."
-required_result = "Preserve the input’s appointment roles in the generated Passage cells or in an equally explicit generated qualifier visible there. Identify Psalm 85:8 as the response and 85:9ab–14 as the strophes, distinguishing the whole-verse dating envelope if that is displayed. Mark both Isaiah 30 portions as the scriptural basis of an adaptation. Verify the resulting study and concise chronology from the authoritative input/projection; keep the generated TeX reproducible."
-repair_target = "research"
+[[stages]]
+stage = "study-review"
+iteration = 2
+disposition = "PASS"
+run_id = "7793bf5ebc463027"
+workflow = "proper-study"
+workflow_version = 20
+standing = 0
+accepted_count = 0
+advisory_count = 0
+observation_count = 0
 
 [[advisories]]
 stage = "research-review"
-id = "RES-004"
+id = "RES-005"
 severity = "advisory"
-location = "research/context.md, line 37; research/scope.md, Graduale Romanum witness row"
-problem = "The context cites “Solesmes, 1974” while the title page of the inspected delivery reads Solesmis MCMLXXIX. The scope table already records the later printing. The context leaves a reader unable to tell which printing supplies pp. 18–21."
-required_result = "Identify the inspected 1979 printing in context. Retain a separately identified 1974 edition date if the source supports that bibliographic distinction."
+location = "research/context.md, line 30, final sentence on the unsung Entrance and Communion antiphons"
+problem = "The joint description of GIRM 48 and 87 leaves out a distinction concerning the words a congregation may hear. At the unsung Entrance, GIRM 48 allows the priest himself to adapt the Missal antiphon as an introductory explanation. GIRM 87 gives directions for reciting the Communion antiphon without that permission. The proper and its source are already correctly identified."
+required_result = "When describing the unsung route, mention the priest’s option under GIRM 48 alongside the usual recitation and keep it specific to the Entrance."
