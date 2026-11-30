@@ -53,3 +53,11 @@ The homily follows *The time God gives for repentance*. The decisive words are t
 The preceding Sunday's homily asks the hearer to keep a promised visit with someone afraid to be alone. Here the practical response concerns paying a person what is owed. The time gained by the person with the money has also been spent by the person who earned it.
 
 The homily component and generation record passed their checks. All three outputs now resolve in the publication manifest. The homily preflight accounted for the four References entries and the rights-limited source bindings. A selected reader conversion placed the spoken text before the delivery note and References.
+
+## Source and web publication
+
+On 30 November 2026 the installation check reproduced the accepted research, expansive study, concise study, homily and canonical web review inputs for proper-study run `7793bf5ebc463027`. The respective review iterations were 2, 3, 2, 0 and 0. All five result files matched the hashes recorded by the engine. The content identity for the three editions was `156a75957a22cdd042e3fae7de52eabac9f4891cc058ef297c7773eeddaf78f0`, and the evidence metadata identity was `0bd8d4d95a4633bb3e3e25d74c3eeb534aa2dc9f2ed00437ac3e5915aa112c3c`.
+
+A fresh conversion reproduced the independently reviewed canonical Markdown byte for byte, SHA-256 `de6625a6bba573e53e7115a9d058bcd072163a20d3d80efa14054c50d544bb74`. The web reviewer checked the 38 footnotes and their links, the 12 appointed elements, 17 chronology rows, eight liturgical choices and both sets of four senses. Chromium inspection covered widths of 390 and 1280 pixels. Three external references refused direct automated retrieval. The reviewer identified the works in their official indexed records. The review also noted that the working link to the chronology appendix has only a numeral as its visible label.
+
+The postconciliar catalog lists the full study, synthesis and homily in the ChatGPT cell for Year B. Each edition has an alpha release decision under the standing public-repository authorization. All three passed the reader conversion checks. The web inspection covers the full study.

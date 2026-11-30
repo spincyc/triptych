@@ -49,12 +49,12 @@ provider = "gpt"
 run_id = "7793bf5ebc463027"
 workflow = "proper-study"
 workflow_version = 20
-stage = "homily-review"
+stage = "web-review"
 iteration = 0
 disposition = "PASS"
 standing = 0
 accepted_count = 0
-advisory_count = 2
+advisory_count = 3
 observation_count = 0
 
 [[stages]]
@@ -105,6 +105,18 @@ accepted_count = 0
 advisory_count = 0
 observation_count = 0
 
+[[stages]]
+stage = "web-review"
+iteration = 0
+disposition = "PASS"
+run_id = "7793bf5ebc463027"
+workflow = "proper-study"
+workflow_version = 20
+standing = 0
+accepted_count = 0
+advisory_count = 1
+observation_count = 0
+
 [[advisories]]
 stage = "homily-review"
 id = "HOM-001"
@@ -120,3 +132,11 @@ severity = "advisory"
 location = "research/chronology-inputs.toml:29, the psalm label repeated in the two generated Psalm 84 rows"
 problem = "The shortened parenthesis in ‘strophes 9ab–14 (whole verses)’ can be read as describing what is sung. The Ordo, printed p. 6, and the dated U.S. reading both stop partway through verse 9. The full verse belongs to the chronology query, and the appointment record correctly preserves the distinction."
 required_result = "Make the parenthesis identify what is dated, for example ‘(whole verses dated)’, while keeping verse 8 identifiable as the response and 9ab as the opening of the strophes."
+
+[[advisories]]
+stage = "web-review"
+id = "WEB-001"
+severity = "advisory"
+location = "Canonical Markdown line 21, opening link to the heading at line 308; sections/00-opening.tex line 9."
+problem = "Only the numeral 8 is linked in “The Scriptural Date and Location appendix (8)”. The link works, but the heading at its destination has no visible number and a reader navigating by links hears only “8”."
+required_result = "Give the link the visible text “Scriptural Date and Location” while preserving the target sec:date-location and the print reference."

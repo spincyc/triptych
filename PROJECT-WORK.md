@@ -56,7 +56,10 @@ John's unworthiness to untie Jesus' sandals. All three source editions
 passed schema validation. A separate conversion reproduced the canonical
 reader byte for byte. At 390 and 1280 pixels the web reviewer checked its
 38 footnotes, 17 chronology rows and both four-sense readings. The web
-review passed with one advisory on the appendix link label. Installation,
+review passed with one advisory on the appendix link label. The catalog's
+Second Sunday row now links all three GPT readers in Year B. Three release
+records and the inspection identify the accepted editions. The source and
+document inventories include the new entries. Browser and release checks,
 terminal acceptance and live deployment remain open.
 
 On return to research, the whole-leaf chronology check tried to open the
