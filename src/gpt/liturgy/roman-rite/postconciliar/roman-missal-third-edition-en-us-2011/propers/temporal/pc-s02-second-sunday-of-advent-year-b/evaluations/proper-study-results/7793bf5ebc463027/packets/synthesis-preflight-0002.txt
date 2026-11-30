@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v20
+WORKFLOW_DIGEST: 81d5ea24d5b46f918fcf703ca2c7f13dd9b7154fa34b674219fac23785449f64
+RUN_ID: 7793bf5ebc463027
+COMMIT: 41b1e98c319386a25321c4d85e67d59d817aacd6
+STAGE: synthesis-preflight
+ITERATION: 2
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"2026-12-06","proper":"liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b","provider":"gpt","research_handoff":"none"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"SYN-008","location":"sections/synthesis-05-commentary.tex:36, physical page 7","problem":"\u2018The two have kissed\u2019 follows a question about whom peace loves, but the revised paragraph never names justice as the other figure. This makes the transition from Augustine to Cassiodorus\u2019s different pair, prophetic truth and mercy in Christ, difficult to follow. Augustine explicitly names the two friends in Exposition of Psalm LXXXV, \u00a79.","required_result":"Name justice in the opening. For example, \u2018Augustine asks someone who longs for peace to remember that peace and justice kiss in the psalm.\u2019 The worker\u2019s wages can then illustrate what doing justice requires.","severity":"advisory"},{"id":"SYN-006","location":"sections/synthesis-05-commentary.tex:24, the roadside encounter, physical page 6","problem":"The paragraph still pictures a meeting between the person who caused harm and the person harmed. Luke 3:10\u201314 records distinct responses to crowds, tax collectors and soldiers. The paragraph\u2019s examples of sharing a tunic and ceasing to overcharge are accurate.","required_result":"Introduce the examples as answers John gives to different hearers. Keep their place in Luke beyond the verse sung at Mass.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

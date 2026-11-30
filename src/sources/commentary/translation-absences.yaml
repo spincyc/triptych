@@ -41,7 +41,7 @@
 #   not-surveyed          nobody has looked; this is data, not an estimate
 #   no-verified-translation  a bounded search found no eligible English counterpart
 schema: triptych-commentary-translation-absences/v1
-updated: 2026-11-24
+updated: 2026-11-30
 
 question: >-
   for each work the catena holds, is there a public-domain English translation
@@ -76,6 +76,29 @@ bound: >-
   Fathers, Giles's Bede and Dods's Augustine, read volume by volume.
 
 absences:
+- work_id: work.bede.super-epistolas-catholicas-expositio
+  language: en
+  finding: in-copyright
+  checked_on: '2026-11-30'
+  aliases_searched:
+  - Bede Commentary on the Seven Catholic Epistles
+  - Super epistolas catholicas expositio
+  reason: David Hurst’s 1985 translation is based on his CCSL edition and is under copyright. No corresponding English paragraph cleared for redistribution was established.
+  evidence: The translator’s preface and publication details in the Cistercian Publications preview at https://biblia.com/api/plugins/embeddedpreview?resourceName=LLS%3ACMMSVNCTHLPSTLS identify the translation. The source library and commentary alias catalogue contained no reusable English text of this paragraph.
+  overturned_by: A rights-cleared English edition verified to include the comment on Second Peter 3:14.
+- work_id: work.cassiodorus.expositio-psalmorum
+  language: en
+  finding: in-copyright
+  checked_on: '2026-11-30'
+  aliases_searched:
+  - Cassiodorus Explanation of the Psalms 51–100 English
+  - Expositio Psalmorum
+  reason: P. G. Walsh’s modern English translation, Explanation of the Psalms, vol. II (Psalms 51–100),
+    includes a chapter on Psalm 84. The publication preview supplies a contents list and copyright information.
+    No redistribution grant for the paragraph on mercy and truth was established.
+  evidence: The Ancient Christian Writers volume preview at https://biblia.com/api/plugins/embeddedpreview?resourceName=LLS%3ACSSDRSXPPSLMS02
+    identifies the translation and the Psalm 84 chapter. The source library search found Latin editions only.
+  overturned_by: An identified English version of this paragraph with a verified public-domain basis or permission to reproduce it.
 - work_id: work.thomas-aquinas.super-evangelium-ioannis-lectura
   language: en
   finding: in-copyright

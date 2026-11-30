@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v20
+WORKFLOW_DIGEST: 81d5ea24d5b46f918fcf703ca2c7f13dd9b7154fa34b674219fac23785449f64
+RUN_ID: 7793bf5ebc463027
+COMMIT: 41b1e98c319386a25321c4d85e67d59d817aacd6
+STAGE: research-preflight
+ITERATION: 2
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"2026-12-06","proper":"liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b","provider":"gpt","research_handoff":"none"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"SYN-005","location":"sections/synthesis-05-commentary.tex:36, \u2018the opening petition for peace\u2019","problem":"The Sunday response asks for kindness and salvation (Psalm 85:8). The opening strophe has a listener hearing God proclaim peace (v. 9). The exposition elsewhere gets both right, but this clause confuses the petitioner and the one who announces peace.","required_result":"Refer to the opening promise or proclamation of peace, or name the singer who listens for it.","severity":"advisory"},{"id":"SYN-006","location":"sections/synthesis-05-commentary.tex:24, the \u2018roadside encounter\u2019 in Luke 3:10\u201314","problem":"The illustration invites the reader to picture the wrongdoer and injured person meeting beside the road. Luke gives separate replies to the crowd and to tax collectors. The person with a spare tunic is in a position to help another person, while the tax collector is in a position to stop taking too much. The full study presents these accurately as different responses to John.","required_result":"Present these as two answers John gives to different hearers, and retain the distinction between the extended context in Luke and the verse sung at Mass.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

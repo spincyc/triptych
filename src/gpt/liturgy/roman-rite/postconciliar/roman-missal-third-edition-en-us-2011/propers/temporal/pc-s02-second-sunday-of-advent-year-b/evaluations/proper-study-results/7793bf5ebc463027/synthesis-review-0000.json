@@ -1,0 +1,327 @@
+{
+  "disposition": "CHANGES_REQUIRED",
+  "findings": [
+    {
+      "id": "SYN-001",
+      "location": "generated/scriptural-date-location-page.tex, final explanatory note; research/chronology-annotations.tex, orientation rows for Isaiah 30 and 40; selected synthesis proof, physical pp. 2\u20136",
+      "problem": "The date table is legible. I could follow Mark 1:1\u20138 across the row to John preaching repentance at the Jordan in A.D. 27\u201329 and distinguish that event from the composition proposals beneath it. The generated explanatory key occupies a third physical page by itself. In the 11-page proof (SHA-256 d936dbe767deac34ae80c88e1b4c6295cd41de21df7bbe434721eff351d49f8e), the settled labels and the pages themselves place Themes on 4\u20135 and the first developed commentary on 6. The table repeats a long Isaiah ministry attribution in three contexts. Its source-owned labels and appointment names feed the shared projection.",
+      "repair_target": "research",
+      "required_result": "Use the research-owned chronology inputs or shared orientation labels to keep the entire table and key on page 2 at ordinary reading size. Preserve each occurrence, place, relation, date alternative, response/strophe distinction and source qualification. Regenerate from the authoritative inputs and verify the settled proof has the map and four senses on 1, chronology through its key on 2, Themes on 3\u20134 and commentary on 5.",
+      "severity": "blocking"
+    },
+    {
+      "id": "SYN-002",
+      "location": "sections/synthesis-05-commentary.tex:6, final sentence on Cornelius \u00e0 Lapide",
+      "problem": "The concise text makes the inclusion of John's ministry in the good news the reason \u00e0 Lapide chose the punctuation. In The Great Commentary, vol. III, p. 366, he argues from the word 'beginning' and its grammatical dependence on 'as it is written.' He then explains what follows if gospel means preaching and the sentence runs on. The expansive study keeps his preference and its consequence distinct (sections/10-treatment.tex:43).",
+      "repair_target": "synthesis",
+      "required_result": "Give the reader the grammatical reason for \u00e0 Lapide's preference and then its consequence for John's preaching. Keep the NABRE introduction's title reading beside it. For example, \u2018\u00c0 Lapide takes \u201cbeginning\u201d with the words that follow, \u201cas it is written.\u201d Read that way, the good news begins with the preaching the prophets had promised.\u2019",
+      "severity": "blocking"
+    },
+    {
+      "id": "SYN-003",
+      "location": "sections/synthesis-90-apparatus.tex:5\u20137, the two Graduals; compare sections/90-apparatus.tex:41\u201353 and the final paragraph of research/interpretations.md",
+      "problem": "The reader learns what changes if Psalm 25 is chosen, but learns only the names of the two Graduals. The direction to the expansive study leaves the conditional applications of both interpretations unavailable here. For example, the Graduale Romanum uses Psalm 50 (49):2\u20133, 5 after the lesson and Psalm 122 (121):1 before the Gospel (printed pp. 18\u201319). On that path the congregation hears God's summons from Zion and the invitation to his house where the commentary describes the kiss of justice and peace and the command from Luke. The Simplex seasonal sets likewise give different beginnings.",
+      "repair_target": "synthesis",
+      "required_result": "Give the worshipper a compact identification of the fixed chant choices that materially change the interpretation. Explain, for example, what the Romanum gradual and Alleluia sing in those two places, and how the Simplex Mass I petition to learn God's ways differs from the Mass II summons to the heavens and earth. Indicate which text is heard under which condition, using the accepted study's readings and the Hebrew/Vulgate numbering announced in this edition. A few sentences in the resolution appendix suffice.",
+      "severity": "blocking"
+    },
+    {
+      "id": "SYN-004",
+      "location": "sections/synthesis-04-themes.tex:8, 14; sections/synthesis-05-commentary.tex:20, 32, 36",
+      "problem": "Several paragraphs make their point and then append a general lesson or repeat an example. The horses' destination in Themes 8 turns a military choice into a quip. The person who still has reason to hope for peace in Themes 14 repeats the preceding future-tense kiss. Commentary 20's general judgment about what gets an animal home repeats the preceding shepherding acts. Line 32 restates the confession the offender has just made, and line 36 rehearses Augustine's example of taking and giving already explained at 34.",
+      "repair_target": "synthesis",
+      "required_result": "End these paragraphs on the textual detail or next inference. For Themes 8, the transition can read \u2018Judah had looked to Egypt for horses. In the Collect we ask for the wisdom to see which of our own undertakings might keep us from meeting the Son.\u2019 For Themes 14, \u2018The psalm opens by remembering the people's return. When the assembly sings of justice and peace meeting, it still sings in the future tense.\u2019 In the commentary keep the U.S./Challoner distinction, Augustine's distinct subjects and ownership of the wage illustration, and cut or combine their restatements.",
+      "severity": "blocking"
+    },
+    {
+      "id": "SYN-005",
+      "location": "sections/synthesis-05-commentary.tex:36, \u2018the opening petition for peace\u2019",
+      "problem": "The Sunday response asks for kindness and salvation (Psalm 85:8). The opening strophe has a listener hearing God proclaim peace (v. 9). The exposition elsewhere gets both right, but this clause confuses the petitioner and the one who announces peace.",
+      "required_result": "Refer to the opening promise or proclamation of peace, or name the singer who listens for it.",
+      "severity": "advisory"
+    },
+    {
+      "id": "SYN-006",
+      "location": "sections/synthesis-05-commentary.tex:24, the \u2018roadside encounter\u2019 in Luke 3:10\u201314",
+      "problem": "The illustration invites the reader to picture the wrongdoer and injured person meeting beside the road. Luke gives separate replies to the crowd and to tax collectors. The person with a spare tunic is in a position to help another person, while the tax collector is in a position to stop taking too much. The full study presents these accurately as different responses to John.",
+      "required_result": "Present these as two answers John gives to different hearers, and retain the distinction between the extended context in Luke and the verse sung at Mass.",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 0,
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "postconciliar",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "offerings",
+            "preface",
+            "communion",
+            "after-communion",
+            "advent-blessing"
+          ],
+          "key": "concise-inventory",
+          "kind": "front-matter",
+          "path": "sections/synthesis-01-inventory.tex",
+          "references": []
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "offerings",
+            "preface",
+            "communion",
+            "after-communion",
+            "advent-blessing"
+          ],
+          "key": "concise-overview",
+          "kind": "front-matter",
+          "path": "sections/synthesis-02-overview.tex",
+          "references": []
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "offerings",
+            "preface",
+            "communion",
+            "after-communion",
+            "advent-blessing"
+          ],
+          "key": "concise-chronology",
+          "kind": "front-matter",
+          "path": "generated/scriptural-date-location-page.tex",
+          "references": [
+            "research/chronology-annotations.tex",
+            "research/chronology-table.tex"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "offerings",
+            "preface",
+            "communion",
+            "after-communion",
+            "advent-blessing"
+          ],
+          "key": "concise-themes",
+          "kind": "front-matter",
+          "path": "sections/synthesis-04-themes.tex",
+          "references": []
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "offerings",
+            "preface",
+            "communion",
+            "after-communion",
+            "advent-blessing"
+          ],
+          "key": "concise-commentary",
+          "kind": "integrated-commentary",
+          "path": "sections/synthesis-05-commentary.tex",
+          "references": [
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [],
+          "key": "concise-apparatus",
+          "kind": "terminal-apparatus",
+          "path": "sections/synthesis-90-apparatus.tex",
+          "references": []
+        }
+      ],
+      "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b",
+      "element_keys": [
+        "entrance",
+        "collect",
+        "first-reading",
+        "psalm",
+        "second-reading",
+        "acclamation",
+        "gospel",
+        "offerings",
+        "preface",
+        "communion",
+        "after-communion",
+        "advent-blessing"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "Irenaeus of Lyons",
+            "Jerome",
+            "Thomas Aquinas",
+            "Augustine of Hippo",
+            "Cyril of Jerusalem",
+            "Gregory the Great",
+            "Bede"
+          ],
+          "carrying_authors": [
+            "Irenaeus of Lyons",
+            "Jerome",
+            "Thomas Aquinas"
+          ],
+          "component_keys": [
+            "road-of-the-lord"
+          ],
+          "element_keys": [
+            "entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "offerings",
+            "preface",
+            "communion",
+            "after-communion",
+            "advent-blessing"
+          ],
+          "key": "road-of-the-lord",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ],
+          "title": "The Lord who carries the lambs"
+        },
+        {
+          "authors": [
+            "Augustine of Hippo",
+            "Bede",
+            "Thomas Aquinas",
+            "Jerome"
+          ],
+          "carrying_authors": [
+            "Augustine of Hippo",
+            "Bede"
+          ],
+          "component_keys": [
+            "time-to-repent"
+          ],
+          "element_keys": [
+            "entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "offerings",
+            "preface",
+            "communion",
+            "after-communion",
+            "advent-blessing"
+          ],
+          "key": "time-to-repent",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ],
+          "title": "The time God gives for repentance"
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-chronology",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b",
+    "files": {
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/preamble.tex": "93c252c481a4938db4b70b9f09a0edeaa667a0db8bf94e643caa07e7f2b34619",
+      "src/common/propers-format.tex": "7fd57a91416b5e024011f781e2f124fa2fe07132fbec315abb6f5c0c323ceeec",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/generated/scriptural-date-location-page.tex": "1b74855b1b376dd453cf868631d65a7a141bde3a9483b449aade5b40da1cfd88",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/research/chronology-annotations.tex": "57ea1dc4ab3a049a91092c893db101788cb5802b52db5bb77686f00d5956854e",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/research/chronology-table.tex": "e7f082951812e14e9ebcf6f4d1be0894eca2ed6542984f3a18d4c9d3ef2f0cd0",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/research/interpretations.md": "5e2a517fd902597215b9fb5d33c0238a03db5acf447411c47dc847c656ef35b2",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/sections/synthesis-01-inventory.tex": "544a5f5fa9249a1e25a76cd4cea1ca2d3ab8f3e92a9f2ed8036e39c5175eb84e",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/sections/synthesis-02-overview.tex": "ce4cdd0827116e417eeae7b336a1a50206e9e0e37c3533b3748c3f4c6c86e27a",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/sections/synthesis-04-themes.tex": "8a032e2321e2917c6032947a79aa842be364dfe15da8910fdb2b3e3c3d5be6c2",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/sections/synthesis-05-commentary.tex": "2e297a1c4899020b8c77ebc058b4da933dc770198828cc6b21ea5fcc0db1fb5d",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/sections/synthesis-90-apparatus.tex": "bd3406149746c9f91b4c65c967f3d4f922fddb872b48af7271a12bd02265ad7d",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/synthesis.tex": "71f69accb33328f8ac7d849ed6089ae1623bb11e5ac31bc7a44ed878acc85d20"
+    },
+    "generation_provenance": {
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "20",
+            "81d5ea24d5b46f918fcf703ca2c7f13dd9b7154fa34b674219fac23785449f64",
+            "7793bf5ebc463027",
+            "41b1e98c319386a25321c4d85e67d59d817aacd6",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "provider": "gpt",
+    "review": "synthesis",
+    "schema": 1
+  },
+  "stage": "synthesis-review",
+  "summary": "Reading the Second Sunday of Advent, Year B concise study on its own, I could distinguish the shepherd who carries people home from the penitent who uses the time God gives to acknowledge and repair a wrong. Comparison with the expansive study, the dated U.S. readings, Augustine on Psalm 85 \u00a7\u00a79\u201313, Irenaeus III.10.5, Jerome and Thomas on Isaiah 40, Bede on 2 Peter 3 (PL 93, 81\u201383), \u00e0 Lapide on Mark 1 and the Graduale Romanum supports those two readings, but the selected 11-page proof misses the opening sequence and the concise prose needs corrections; this review checked the stated positions, without issuing a full-page print release approval."
+}

@@ -53,6 +53,84 @@ now reads as prose. The run is archived in the leaf; the driver's account,
 with the defects left for other owners, is
 [CYCLES.md](workflows/reviews/claude-pc-s02-production-2026-11-30/CYCLES.md).
 
+## GPT U.S. Second Sunday of Advent, Year B, 6 December 2026
+
+<!-- promised-deliverable: gpt-pc-s02-b-2026-12-06 -->
+
+**Published to main and verified live.**
+
+The maintainer requested the U.S. Novus Ordo proper study for the upcoming
+Second Sunday of Advent and publication to main on completion. The USCCB
+calendar assigns Year B and Lectionary no. 5 to 6 December 2026. The
+production plan opens GPT target `PC-S02-B`. Run `7793bf5ebc463027`
+passed scope and resolved the dated Mass under the 2011 U.S. Roman Missal.
+The [context and inventory](src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/research/context.md)
+identifies the twelve units, seasonal options and shared Missal owner.
+Research produced two readings of the whole Mass and checked 68 source
+deliveries. The [research record](src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/research/scope.md)
+documents the Lectionary and Missal witnesses, exact coverage, textual
+differences and the limits of the available altar-book evidence. The chronology
+distinguishes John's preaching from the composition dates of the Gospels.
+Source registration checked 81 exact artifacts and distinguished four further
+catalogue leads. The [disposition record](src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/research/source-dispositions.toml)
+identifies 21 admitted commentary passages, 34 deferred candidates and one
+rejected OCR candidate. Bede's epistle commentary and Jerome's translation
+of Origen's homilies on Luke were preserved in a verified offline pack.
+The first independent review requested fuller treatment of the optional chant
+paths, exact boundaries for Luke, Irenaeus and Bede, and explicit roles in
+the chronology for the adapted entrance text and the psalm. The revision
+identifies the 1979 Solesmes printing and records both seasonal Simplex sets.
+The revised registration verified 86 deliveries and 66 admitted passages.
+The source-library, Catena and strict reader checks passed. A fresh reader
+accepted the research, including the corrected limits of the chant evidence.
+The full study passed its independent source review after two revisions.
+It distinguishes the future kiss in the U.S. psalm, Cassiodorus's embrace
+of friends and Augustine's completed kiss. The first concise proof placed
+the chronology key on page 3. Research shortened the labels for the
+passages and Zion's petition. The resulting ten-page proof keeps the
+inventory and four senses on page 1, all dates and their key on page 2,
+themes on pages 3–4 and commentary on page 5. It retains the date claims
+and alternatives. The research record also identifies three working archive
+links verified against the original Bede and Jerome witnesses. Independent
+readers accepted the revised research and the full study. The concise guide
+now distinguishes the groups of readers Jerome reports for Isaiah 45:8 and
+explains à Lapide's reading of the messenger. An independent reviewer
+checked those distinctions and the ten-page proof and accepted the concise
+guide with no findings. The independent reader of the homily, *The time
+God gives us*, verified Augustine, Bede and the Prayer over the Offerings.
+The delivery estimate is 10 minutes 38 seconds for its 1,116 spoken words.
+The reader passed the homily with one advisory on how it paraphrases
+John's unworthiness to untie Jesus' sandals. All three source editions
+passed schema validation. A separate conversion reproduced the canonical
+reader byte for byte. At 390 and 1280 pixels the web reviewer checked its
+38 footnotes, 17 chronology rows and both four-sense readings. The web
+review passed with one advisory on the appendix link label. The catalog's
+Second Sunday row now links all three GPT readers in Year B. Three release
+records and the inspection identify the accepted editions. The source and
+document inventories include the new entries. The [native print receipts](workflows/reviews/gpt-pc-s02-b-advent-2026-12-06/NATIVE-PRINT/summary.json)
+record two successful passes per edition. The full study has 24 pages, the
+concise guide ten and the homily three. The regular print exporter also
+reproduced the concise guide's prescribed opening. The complete browser
+record and check passed for 13 products and 31,560 files. The scoped
+release refresh bound 134 changed or newly admitted paths, including the
+two existing Catholic Encyclopedia and à Lapide witnesses used here.
+The proper-study run reached **ACCEPTED** with five independent reviews.
+Both exports of the 96-file archive reproduced all 44 native packets,
+44 results and three interventions verbatim. The
+[production record](workflows/reviews/gpt-pc-s02-b-advent-2026-12-06/CYCLES.md)
+and [verification receipt](workflows/reviews/gpt-pc-s02-b-advent-2026-12-06/ARCHIVE-VERIFICATION.json)
+record the review cycles and the archive digest. The deployment source gates,
+local Pages build and verification passed. The Novus Ordo row and all
+three readers were checked locally and on the live site. The live readers
+were byte-identical to the verified build. The [Pages run](https://github.com/spincyc/triptych/actions/runs/46464956145)
+for `6f61ac43a8` passed all eight print partitions, source checks,
+build, verification and deploy.
+
+On return to research, the whole-leaf chronology check tried to open the
+homily before its authoring stage. The check now follows each available
+typed entrypoint through the live document assembly. A regression fixture
+covers the interval after the two studies are authored and before the homily.
+
 ## Claude 1962 Second Sunday of Advent, 2026-12-06
 
 <!-- promised-deliverable: claude-1962-02-advent-2026-12-06 -->

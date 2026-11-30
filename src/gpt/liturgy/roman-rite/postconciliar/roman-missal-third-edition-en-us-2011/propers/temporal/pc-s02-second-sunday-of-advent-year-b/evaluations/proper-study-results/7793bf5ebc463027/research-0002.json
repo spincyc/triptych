@@ -1,0 +1,15 @@
+{
+  "artifact_path": "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/research/chronology-annotations.tex",
+  "disposition": "PASS",
+  "finding_dispositions": [
+    {
+      "id": "SYN-001",
+      "note": "Settled physical labels and extracted text put the inventory and four senses on 1, the chronology and its entire explanatory key on 2, Themes on 3\u20134, and developed commentary on 5. The proof page was inspected visually. The date-claim, comparison and reach macros match the prior projection in order and content.",
+      "outcome": "repaired"
+    }
+  ],
+  "iteration": 2,
+  "notes": "Inputs changed: research/chronology-inputs.toml and src/sources/chronology/orientation.yaml. Generated: research/chronology.toml, research/chronology-annotations.tex, research/chronology-table.tex and generated/scriptural-date-location.tex. The generated page imports the current table and annotations. Updated research/interpretations.md against the retained U.S. Lectionary page and research/scope.md with three archive alternatives. The chronology corpus, record and annotations validate and the document assembly checks current. Selected local proof: .scratch/pc-advent2/layout-synthesis/synthesis.pdf, SHA-256 921dcff14f915472653ef60134e60069bb6ef8cb9b1a5e48d427dafcfe119044; physical labels in synthesis.aux beside it. This was a selected layout proof; independent downstream reviews remain pending. Source-registration handoff: .scratch/pc-advent2/registration1/deliveries.json identifies 86 retained payloads with locators, evidence states, sizes and SHA-256 values; all were rehashed. .scratch/pc-advent2/research2/verified-archive-links.json identifies the three archive alternatives and matching original files. The matching returned bytes are .scratch/pc-advent2/archived-witness-3.pdf (Bede), archived-witness-4.pdf (Jerome, part II) and archived-witness-5.pdf (Jerome, part III). These are alternate deliveries of existing witnesses. The expansive bibliography owner can use these links. The concise commentary advisories concern its downstream author. Existing print-collation, rights and local chant-selection limits remain documented in the research records.",
+  "stage": "research",
+  "summary": "Shortened the two appointment labels and the Isaiah 30:19 episode description, regenerated both chronology projections, and verified the restored opening in a 10-page concise proof. Corrected both discussions of the U.S. psalm response and added byte-matched archive links for Bede and Jerome to the research source table."
+}

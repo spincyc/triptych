@@ -8,6 +8,12 @@ numbering: vulgate
 updated: '2026-11-02'
 bindings:
   - relation: narrated-event
+    event: life-of-christ.john-begins-preaching
+    scope: [{book: Luke, chapter: 3, first: 1, last: 6}, {book: Mark, chapter: 1, first: 1, last: 8}]
+    sources: [bible:douay-rheims:Luke.3.1, bible:douay-rheims:Luke.3.2, bible:douay-rheims:Luke.3.3, bible:douay-rheims:Mark.1.3, bible:douay-rheims:Mark.1.4, bible:douay-rheims:Mark.1.5]
+    note: Luke supplies the synchronism for the two accounts of John's preaching and baptism at the Jordan. Neither range includes Jesus' baptism.
+
+  - relation: narrated-event
     event: life-of-christ.closing-charge-to-watch
     scope: {book: Mark, chapter: 13, first: 33, last: 37}
     sources:
