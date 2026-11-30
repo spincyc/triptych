@@ -1,5 +1,5 @@
 {
- "generation_commit": "80b08ef4ffab98ff3be596fdc2d5507286dc29d8",
+ "generation_commit": "bcc7dd5f0d7a155ec9123e202ee444532ef95c53",
  "readers": {
   "claude/articles/canon-law/clerical-celibacy-chastity-and-continence": {
    "canonical": "articles/canon-law/clerical-celibacy-chastity-and-continence",
@@ -8294,6 +8294,52 @@
    "source_format": "latex",
    "title": "Ontological Vertigo"
   },
+  "gpt/articles/faith/that-great-and-terrible-commerce": {
+   "canonical": "articles/faith/that-great-and-terrible-commerce",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/articles/faith/that-great-and-terrible-commerce"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "document": "articles/faith/that-great-and-terrible-commerce",
+    "eligibility": "eligible",
+    "record_type": "web-edition",
+    "reviewed": "2026-11-30",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/articles/faith/that-great-and-terrible-commerce/generation-metadata.tex",
+    "src/gpt/articles/faith/that-great-and-terrible-commerce/main.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/articles/faith/that-great-and-terrible-commerce",
+    "src/common"
+   ],
+   "document": "articles/faith/that-great-and-terrible-commerce",
+   "edition": "main",
+   "entrypoint": "src/gpt/articles/faith/that-great-and-terrible-commerce/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/articles/faith/that-great-and-terrible-commerce",
+   "kind": "article-faith",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "That Great and Terrible Commerce"
+  },
   "gpt/articles/faith/the-due-return": {
    "canonical": "articles/faith/the-due-return",
    "command": [
@@ -8339,6 +8385,52 @@
    "release_status": "alpha",
    "source_format": "latex",
    "title": "The Due Return"
+  },
+  "gpt/articles/faith/the-immaculate-conception-in-advent": {
+   "canonical": "articles/faith/the-immaculate-conception-in-advent",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/articles/faith/the-immaculate-conception-in-advent"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "document": "articles/faith/the-immaculate-conception-in-advent",
+    "eligibility": "eligible",
+    "record_type": "web-edition",
+    "reviewed": "2026-11-30",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/articles/faith/the-immaculate-conception-in-advent/generation-metadata.tex",
+    "src/gpt/articles/faith/the-immaculate-conception-in-advent/main.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/articles/faith/the-immaculate-conception-in-advent",
+    "src/common"
+   ],
+   "document": "articles/faith/the-immaculate-conception-in-advent",
+   "edition": "main",
+   "entrypoint": "src/gpt/articles/faith/the-immaculate-conception-in-advent/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/articles/faith/the-immaculate-conception-in-advent",
+   "kind": "article-faith",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "The Immaculate Conception in Advent"
   },
   "gpt/articles/faith/trustful-surrender-to-divine-providence": {
    "canonical": "articles/faith/trustful-surrender-to-divine-providence",
