@@ -52,8 +52,12 @@ guide with no findings. The independent reader of the homily, *The time
 God gives us*, verified Augustine, Bede and the Prayer over the Offerings.
 The delivery estimate is 10 minutes 38 seconds for its 1,116 spoken words.
 The reader passed the homily with one advisory on how it paraphrases
-John's unworthiness to untie Jesus' sandals. Schema, web and publication
-checks follow the review of these three editions.
+John's unworthiness to untie Jesus' sandals. All three source editions
+passed schema validation. A separate conversion reproduced the canonical
+reader byte for byte. At 390 and 1280 pixels the web reviewer checked its
+38 footnotes, 17 chronology rows and both four-sense readings. The web
+review passed with one advisory on the appendix link label. Installation,
+terminal acceptance and live deployment remain open.
 
 On return to research, the whole-leaf chronology check tried to open the
 homily before its authoring stage. The check now follows each available
