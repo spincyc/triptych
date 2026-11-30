@@ -7,6 +7,20 @@ handoff, and before reporting completion. “Published,” “built,” “commi
 
 Last reconciled: 2026-11-30.
 
+## Claude postconciliar Second Sunday of Advent, Year B, 2026-12-06
+
+<!-- promised-deliverable: claude-pc-s02-advent-year-b-2026-12-06 -->
+
+**In progress: authorized; seeding.** On 2026-11-30 the maintainer asked for
+the Claude Novus Ordo proper-study documents for the upcoming Second Sunday of
+Advent, with publication to `main` on completion. Sunday, 6 December 2026 is
+the Second Sunday of Advent in Lectionary Year B, permanent identity `pc-s02`,
+`liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b`.
+The computed calendar also lists Saint Nicholas; the dated context settles his
+standing. The production plan records the one-provider authorization. This is
+an independent Claude production; no other provider has a leaf for this
+identity.
+
 ## Claude 1962 Second Sunday of Advent, 2026-12-06
 
 <!-- promised-deliverable: claude-1962-02-advent-2026-12-06 -->
