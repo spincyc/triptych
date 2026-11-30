@@ -316,6 +316,16 @@ the 1962 Roman Rite calendar family and opens only this provider and identity.
 
 - Authorized 2026-11-29: provider `gemini`, identity `liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent`.
 
+The maintainer's 30 November 2026 request opens the Gemini U.S. postconciliar
+Second Sunday of Advent, Year B, target (`PC-S02-B`) for Sunday, 6 December
+2026, under the three-document contract, and authorizes independent cold review
+and publication of the validated result to main. It is an independent Gemini
+production under its own postconciliar edition tree and borrows nothing from
+the 1962 calendar family or from any other provider; it opens only this
+provider and identity.
+
+- Authorized 2026-11-30: provider `gemini`, identity `liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b`.
+
 ### Reference-only publication scope
 
 An additional authorization here replaces full appointed-text reproduction
