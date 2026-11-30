@@ -7,6 +7,16 @@ handoff, and before reporting completion. “Published,” “built,” “commi
 
 Last reconciled: 2026-11-30.
 
+## GPT U.S. Second Sunday of Advent, Year B, 6 December 2026
+
+<!-- promised-deliverable: gpt-pc-s02-b-2026-12-06 -->
+
+The maintainer requested the U.S. Novus Ordo proper study for the upcoming
+Second Sunday of Advent and publication to main on completion. The USCCB
+calendar assigns Year B and Lectionary no. 5 to 6 December 2026. The
+production plan opens GPT target `PC-S02-B`. The expansive study, concise
+guide, homily, independent reviews, release and deployment are pending.
+
 ## Claude 1962 Second Sunday of Advent, 2026-12-06
 
 <!-- promised-deliverable: claude-1962-02-advent-2026-12-06 -->

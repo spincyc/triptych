@@ -1,6 +1,22 @@
 schema_version = 1
 
 [[deliverables]]
+id = "gpt-pc-s02-b-2026-12-06"
+owner = "PROJECT-WORK.md"
+promise = "Produce the GPT U.S. Second Sunday of Advent Year B study, concise guide and homily for 6 December 2026 through proper-study and publish the accepted work to main."
+state = "in_progress"
+
+  [[deliverables.requirements]]
+  id = "gpt-pc-s02-b-workflow"
+  criterion = "The dated PC-S02-B proper-study run reaches ACCEPTED with independent reviews of the evidence, study, concise guide, homily and web edition, and the accepted run is archived."
+  status = "open"
+
+  [[deliverables.requirements]]
+  id = "gpt-pc-s02-b-publication"
+  criterion = "The three editions pass source, print compilation and release checks, reach origin/main and are verified on the live site."
+  status = "open"
+
+[[deliverables]]
 id = "claude-1962-02-advent-2026-12-06"
 owner = "PROJECT-WORK.md"
 promise = "Complete the Claude 1962 Second Sunday of Advent (02) proper-study workflow for Sunday 6 December 2026: produce the expansive study, concise study and homily with independent cold reviews and their web readers, publish to main and verify the deployment."
