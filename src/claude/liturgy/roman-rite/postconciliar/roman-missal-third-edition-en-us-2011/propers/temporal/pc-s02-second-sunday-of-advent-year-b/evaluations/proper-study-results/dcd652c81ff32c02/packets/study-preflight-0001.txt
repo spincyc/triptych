@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v20
+WORKFLOW_DIGEST: 81d5ea24d5b46f918fcf703ca2c7f13dd9b7154fa34b674219fac23785449f64
+RUN_ID: dcd652c81ff32c02
+COMMIT: c644f110294da49f26541e9ad97d9ed4b9d9112d
+STAGE: study-preflight
+ITERATION: 1
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"2026-12-06","proper":"liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b","provider":"claude","research_handoff":"none"}
+DOCUMENT_ROOT: src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"STU-006","location":"sections/20-voice-before-the-word.tex 22-24","problem":"'Gregory preached twice on John's preaching ... and he begins with the name John gives himself.' Homily 7 begins (7.1) with John's humility in refusing the name of Christ, and with the question of how John can deny being Elijah when the Lord says he is. Gregory reaches 'Ego vox clamantis' only at 7.2. Homily 20 begins with the dating of Luke 3:1-2.","required_result":"Describe the order truthfully, for example: 'In the homily on John, after praising John's humility in refusing the name of Christ, Gregory turns to the name John does give himself (7.2).'","severity":"advisory"},{"id":"STU-007","location":"sections/30-comfort-my-people.tex 16-19; sections/20-voice-before-the-word.tex 207-208","problem":"Outside the roll calls covered by STU-001, two isolated sentences deny positions nobody in the study holds. 30:17-18: 'the comfort of Advent is not a word about better times but pardon spoken to the heart'. 20:207-208: 'On Bede's reading, the baptism John promised is not only an event in the past of the baptized', which also restates the quotation just given. editorial.md ('Say what the texts say, plainly') says to deny only what someone holds.","required_result":"State the positive claim alone. 30:16-19 becomes 'In this interpretation the comfort of Advent is pardon spoken to the heart after a judgment really borne, and the Lord's own arrival.' 20:207-208: delete the sentence, or write 'Bede says that the Lord gives this baptism daily.'","severity":"advisory"},{"id":"STU-008","location":"sections/85-liturgical-resolution.tex 54-78 (GIRM); sections/10-texts-in-setting.tex 60 (first 'PL')","problem":"The abbreviations are never expanded. The branch table uses 'GIRM' seven times, and 10:28 spells out the General Instruction without introducing the abbreviation. 'PL' is first used at 10:60 ('PL~24, col.~357') and is never expanded in the body. editorial.md requires every unfamiliar abbreviation, GIRM named among them, to be expanded on first use.","required_result":"Introduce 'General Instruction of the Roman Missal (GIRM)' at its first use, or write 'General Instruction' in the table. Expand 'PL' at first use, for example 'Migne, Patrologia Latina (PL) 24, col. 357'.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

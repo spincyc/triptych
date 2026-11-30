@@ -1,0 +1,15 @@
+{
+  "artifact_path": "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/homily.tex",
+  "disposition": "PASS",
+  "finding_dispositions": [
+    {
+      "id": "HOM-006",
+      "note": "Recounted (1,443 for the iteration-1 text, 1,430 final); whole final text read through silently for sense and ease of speech and recorded; note's sentence narrowed to that, without 'sentence length'; figure and pace arithmetic identical in note and record.",
+      "outcome": "repaired"
+    }
+  ],
+  "iteration": 2,
+  "notes": "Files to commit (all under the leaf src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/): sections/homily/10-homily.tex, sections/homily/90-note.tex, generation-metadata.tex, research/production-review.md. homily.tex is current without regeneration. Upstream items for their owners, not touched: the expansive and concise studies' References carry the same Gregory entry ('Latin text of the Migne printing') that HOM-009(3) found inexact for the Latin Wikisource witness. HOM-009(2) is cleared on the OCR page placement and registered page map only; the page image was not re-read. Probe outputs are in the worker scratch directory only.",
+  "stage": "derive-homily",
+  "summary": "Repaired HOM-006: recounted the final spoken text by the record's stated method (the iteration-1 text counts 1,443, confirming the review; the final text counts 1,430: about 11.0 min at 130 wpm, 11.4 at 125, 11.9 at 120), read the whole final text through silently for sense and ease of speech and recorded that read-through, and narrowed the note's sentence to 'The final text was read through silently for sense and ease of speech, not aloud', dropping 'in full' and 'sentence length'; note and research/production-review.md now state the same facts. Cleared advisories HOM-007 (one sentence: the guilt Isaiah calls expiated 'was atoned for not by a sentence we served but by Christ's sacrifice on the cross', note's connection list kept in step), HOM-008 ('Put Jerome's words beside John's promise'; 'what John says at the end of today's Gospel'), and HOM-009 (whole Latin phrase 'tuae nobis indulgentiae succurre praesidiis' from the shared owner's finding 6; Bede on 2 Pet 3:15 narrowed to PL 93 cols. 83-84 from the retained OCR's page placement and the registered page map, page image not re-read because the PDF is not retained; Gregory's References entry now 'Latin text, Latin Wikisource electronic edition'). Added this iteration's contribution line to generation-metadata.tex and a 'Derive-homily, iteration 2' section to the production record. Checks: document-types refresh --check current; _proper_study.py check (content, homily, source, presentation/format/authority/orientation-v3) pass; check-content-preflight --edition homily all checks and provenance-matches-run pass; make check-metadata, check-generated-documents-current, check-proper-components pass; homily web probe converted with edition selection shows the revised text; informal proof 4 pages, no \\ref printed."
+}

@@ -1,0 +1,74 @@
+{
+  "artifact_path": "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/publication.toml",
+  "defects_reported": [],
+  "disposition": "PASS",
+  "iteration": 0,
+  "limitations": [
+    "tools/document-schema check --phase source --include-sources refuses with 'release/browser-products.json: browser product inputs changed (...)'. This is the expected sealed-products refusal described in the host notes, caused by the run's uncommitted inputs. It is not a leaf defect, and browser-products record was not run.",
+    "Companion web-reader fidelity could not be run here. tools/tpt web-edition check --leaf refuses because the 'publication has no alpha or hold disposition' (the publication inventory is install-publication's), and tools/check-web-edition refuses because web-edition.toml has no 'reviewed' date yet (the web review records that later). The canonical reader converts cleanly with tools/tpt web-edition (exit 0, 19,742 words, sha256 b05db45adad25c93e3896c3326ca497816caec42cf38d5ce8ce4dfe83557ccea); that probe output is in the worker scratch only.",
+    "Source identity hashes identify bytes; they do not claim semantic, rendered or visual review."
+  ],
+  "logs_dir": "worker scratch build-artifacts-0 (check-content.json, identities.json, doctypes-check.log, make-check-sources.log, web-edition*.log)",
+  "paths_to_commit": "None from this stage: it edited no tracked or untracked file in the checkout. The run's existing working changes (the leaf, the shared pc-s02 formulary, the source records, the registry, chronology and inventory edits, and the Makefile dependency rows) are unchanged and remain for the driver's checkpoint.",
+  "print_export": "Not requested by this packet; no tools/print-document, TeX, PDF or raster work done, and no rasters child created.",
+  "stage": "build-artifacts",
+  "summary": "Validated the three declared outputs of the one publication.toml owner (liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b, -synthesis, -homily): document-schema content check with --run-gates is clean (1 document, 3 outputs, 0 errors; generation, proper-components and proper-content gates pass), identities resolve, the generated entrypoints match the document type, and the review closure holds: no research, study or concise file has changed since the review that accepted it. No print export was requested, so no PDF, TeX or raster work was done. Nothing in the checkout was edited.",
+  "validation": {
+    "document_schema_content_run_gates": {
+      "command": "tools/document-schema check --provider claude --document liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b --phase content --run-gates",
+      "documents": 1,
+      "errors": 0,
+      "exit": 0,
+      "gates": {
+        "generation": "pass (Generation metadata valid: 1 canonical record(s), 0 inherited record(s))",
+        "proper-components": "pass (Proper component manifests valid: 1)",
+        "proper-content": "pass (bindings-valid 77 bindings; chronology-annotations-current 7 elements/14 candidates; chronology-claims-supported research 13 rows, synthesis 13 rows, homily 0 claims; chronology-record-current; house-voice 23 files; identifiers-resolve; references-used 53 entries; relation-coverage 3 lanes x 4 senses; restricted-not-reproduced 77 bound sources, 17 restricted, none reproduced; structural-meta-labels 127 inspected; unquoted-not-quoted)"
+      },
+      "kind": "proper-postconciliar",
+      "outputs": 3,
+      "status": "ok",
+      "warning": "Declared semantic roles and machine source checks do not establish source fidelity or specialist/visual acceptance."
+    },
+    "document_schema_identities": {
+      "command": "tools/document-schema identities --provider claude --document liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b",
+      "content_inputs": 34,
+      "content_sha256": "d448235d1e485898043822f711aeafed8dae13a1da23524e699ac51c03626019",
+      "evidence_inputs": 1820,
+      "evidence_sha256": "46e3724743307576157e44c1ec50752c1238689b0a61439f7799f880201f6536",
+      "exit": 0,
+      "id": "claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b",
+      "limitations": [
+        "Source identity does not establish semantic or rendered review acceptance.",
+        "Evidence identity covers audit/binding metadata and controlling source-record ancestry, not external witness payload verification."
+      ],
+      "output_inputs_each": 2285,
+      "outputs": {
+        "canonical": "37dcbab9a45798cd7a5b408ea34a953342409b807b9ab0ccb53beff8a5fb828b",
+        "homily": "b7bf6dfb25bdb0f9c4c91b424c9caef2fbe1441630c481a380c8f1656b620c18",
+        "synthesis": "37b893b9fbf39c487584cba74094e2f42d30c173f715a78daf8ecd6277402f33"
+      },
+      "render_inputs": 1820,
+      "render_sha256": "6e5cc452755e0b74eef2186bfba0d116a9dc9e07236b2198fd0f06f71c7b58e8",
+      "status": "ok"
+    },
+    "entrypoints": {
+      "component_order": {
+        "homily": "homily-body, homily-note; generation-metadata",
+        "main": "opening, appointed-texts, each-element, voice-before-the-word, comfort-my-people, patience-and-the-day, comparison; generated scriptural-date-location; apparatus liturgical-resolution, study-apparatus; generation-metadata",
+        "synthesis": "concise-inventory, concise-overview, generated concise-date-location page, concise-themes, concise-commentary, concise-apparatus; generation-metadata"
+      },
+      "document_types_refresh_check": "tools/tpt document-types refresh --check --leaf claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b -> current (exit 0)",
+      "proper_components": "schema 2, propers-format-v1, authority-standing-v1, rights-limited, interpretive-pagination-v1, orientation-v3; 12 element keys; 3 interpretive lanes each declaring all four senses and whole-proper coverage",
+      "rendered_vs_tracked": "tools/tpt document-types render --edition main|synthesis|homily is byte-identical to main.tex, synthesis.tex, homily.tex",
+      "sha256": {
+        "homily.tex": "07574cf01f01e1f9e2d44430a19f13adfc724049a8b0672a6bf41f98bfcc0bf6",
+        "main.tex": "fc277679b819c797c41f8004194875118df60b3035f3cf1f8e490de825adfefe",
+        "synthesis.tex": "89ad93647066ba771a21ab5bab1110c234ad08c400ee8521ba83b0ced11bc73c"
+      }
+    },
+    "generation_metadata": "one \\AIGenerationProvenance line with run dcd652c81ff32c02 and commit c644f110; eight \\AIModelContribution lines for claude-opus-5-5 at high effort: author-study 0-2, derive-synthesis 0-1, derive-homily 0-2",
+    "make_check_sources": "make -k check-sources: every target passes except check-publication-inventories, which fails only because this leaf and its new files are not yet in src/sources/inventories/claude-publications-v1.toml and the three edition registry files' recorded hashes are stale there. The host notes say install-publication owns that inventory.",
+    "no_host_paths": "No /home, /tmp or .scratch string appears in any file under the leaf.",
+    "review_closure": "Compared the run's per-review scope baselines (state.json stage_scope_baseline) to current leaf bytes. Since research-review: no research/, propers/ or instance/ file changed (only downstream study, concise and homily files plus production-review.md). Since study-review: no expansive-study section or generated study appendix changed (only concise and homily files, publication.toml, generation-metadata.tex, production-review.md). Since synthesis-review: no concise file changed (only homily files, homily.tex, publication.toml, generation-metadata.tex, production-review.md). Since homily-review: only evaluations/blocking-findings-v1.toml, which tpt writes. Last review of each kind is PASS; standing_findings empty; the generated entrypoints are current."
+  }
+}

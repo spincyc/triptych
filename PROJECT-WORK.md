@@ -11,15 +11,47 @@ Last reconciled: 2026-11-30.
 
 <!-- promised-deliverable: claude-pc-s02-advent-year-b-2026-12-06 -->
 
-**In progress: authorized; seeding.** On 2026-11-30 the maintainer asked for
-the Claude Novus Ordo proper-study documents for the upcoming Second Sunday of
-Advent, with publication to `main` on completion. Sunday, 6 December 2026 is
-the Second Sunday of Advent in Lectionary Year B, permanent identity `pc-s02`,
+**Accepted and archived; publication to `main` pending.** On 2026-11-30 the
+maintainer asked for the Claude Novus Ordo proper-study documents for the
+upcoming Second Sunday of Advent, with publication to `main` on completion.
+
+Sunday, 6 December 2026 is the Second Sunday of Advent in Lectionary Year B
+(violet, Lectionary no. 5), permanent identity `pc-s02`,
 `liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b`.
-The computed calendar also lists Saint Nicholas; the dated context settles his
-standing. The production plan records the one-provider authorization. This is
-an independent Claude production; no other provider has a leaf for this
-identity.
+The optional memorial of Saint Nicholas is not celebrated (UN 60). The
+production plan records the one-provider authorization. This is an
+independent Claude production: another provider's publication of this
+identity reached `main` during the run and was closed to every stage.
+
+Run `dcd652c81ff32c02` (`proper-study` v20) was seeded at the authorization
+commit `c644f11029`. It reached ACCEPTED with 40 packets, 40 results and 17
+interventions, with no escalations. It went through six cycles, all content
+defects found by cold reviews:
+- research once: Augustine's join of Ps 85 to John read on the wrong word, and Jerome on Isaiah 40:1-2 misreported;
+- the study twice: closing roll calls, production vocabulary and Ambrose's own conclusion, then psalm numbering and a restatement pattern;
+- the concise study once: Fathers credited with its own links;
+- the homily twice: Jerusalem's "double" left unanswered in the preacher's voice, then a note claiming checks the record did not support.
+
+The web review passed on its first try.
+
+| Commit | What it holds |
+| --- | --- |
+| `fa421c7bad` | source registrations and the chronology event for John's preaching |
+| `1c1992e13e` | the leaf; edition stamp `2026-11-30T18:40:46Z` |
+| `6b5fd9ba4b` | the web receipt |
+| `1b965a310e` | installation: the Second Sunday of Advent row's Claude cell, three release records, products re-recorded, 81 bindings refreshed |
+
+Twelve advisories stand. The Gregory References entry (a Wikisource Latin
+called "the Migne printing") and STU-018 to STU-021 are worth a first
+revision.
+
+Archiving needed one tooling change made after acceptance, as
+`workflows/OPERATOR.md` provides. The privacy audit of
+`tools/proper-study-run-archive` read the bare tokens `/home` and `/tmp` in a
+hygiene validation as private paths; a bare top-level system directory name
+now reads as prose. The run is archived in the leaf; the driver's account,
+with the defects left for other owners, is
+[CYCLES.md](workflows/reviews/claude-pc-s02-production-2026-11-30/CYCLES.md).
 
 ## Claude 1962 Second Sunday of Advent, 2026-12-06
 
