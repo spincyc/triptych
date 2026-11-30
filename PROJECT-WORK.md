@@ -193,6 +193,16 @@ homily before its authoring stage. The check now follows each available
 typed entrypoint through the live document assembly. A regression fixture
 covers the interval after the two studies are authored and before the homily.
 
+## Two ChatGPT articles for Advent, 30 November 2026
+
+<!-- promised-deliverable: gpt-commerce-and-december-8-2026 -->
+
+In progress on the workspace branch. The Faith catalogue will carry an
+independent full treatment of *That Great and Terrible Commerce* and a
+scriptural and doctrinal companion to the U.S. celebration of the Immaculate
+Conception on Tuesday, 8 December 2026. Each article receives a source audit,
+an independent cold reading and checks of its reader edition.
+
 ## Claude 1962 Second Sunday of Advent, 2026-12-06
 
 <!-- promised-deliverable: claude-1962-02-advent-2026-12-06 -->
