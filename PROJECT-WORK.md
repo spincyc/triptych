@@ -23,7 +23,13 @@ deliveries. The [research record](src/gpt/liturgy/roman-rite/postconciliar/roman
 documents the Lectionary and Missal witnesses, exact coverage, textual
 differences and the limits of the available altar-book evidence. The chronology
 distinguishes John's preaching from the composition dates of the Gospels.
-Source registration, cold review, writing and publication are in progress.
+Source registration checked 81 exact artifacts and distinguished four further
+catalogue leads. The [disposition record](src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/research/source-dispositions.toml)
+identifies 21 admitted commentary passages, 34 deferred candidates and one
+rejected OCR candidate. Bede's epistle commentary and Jerome's translation
+of Origen's homilies on Luke were preserved in a verified offline pack.
+The source-library and strict source-reader checks passed. Independent review,
+writing and publication are pending.
 
 ## Claude 1962 Second Sunday of Advent, 2026-12-06
 
