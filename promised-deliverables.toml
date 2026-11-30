@@ -19,21 +19,25 @@ state = "in_progress"
   id = "claude-that-great-and-terrible-commerce"
   criterion = "src/claude/articles/faith/that-great-and-terrible-commerce is independently authored from tracked, verified witnesses under the articles profile, passes an independent blind cold review after remediation, is linked in library/faith.md, and passes its schema, source, reader-edition and native-print gates."
   status = "open"
+  evidence = ["PROJECT-WORK.md"]
 
   [[deliverables.requirements]]
   id = "claude-immaculate-conception-monograph"
   criterion = "src/claude/theology/mariology/immaculate-conception is independently authored from tracked, verified witnesses under the mariology profile without restating the Claude Four Marian Dogmas chapter, passes an independent blind cold review after remediation, is linked in library/mariology.md, and passes its schema, source, reader-edition and native-print gates."
   status = "open"
+  evidence = ["PROJECT-WORK.md"]
 
   [[deliverables.requirements]]
   id = "claude-f03-native-acceptance"
   criterion = "A real proper-study version-20 run for provider claude, identity liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception, date 2026-12-08, audience adult parish assembly, reaches ACCEPTED with every required fresh cold review, and its results are archived in the leaf with a cycles record."
   status = "open"
+  evidence = ["PROJECT-WORK.md"]
 
   [[deliverables.requirements]]
   id = "claude-commerce-ic-integration"
   criterion = "Claude source inventories, browser products, release bindings and the corpus index are current over the integrated branch, and the source, promised-deliverable, public-site and native-print gates pass on the committed branch head."
   status = "open"
+  evidence = ["PROJECT-WORK.md"]
 
 [[deliverables]]
 id = "claude-1962-02-advent-2026-12-06"
