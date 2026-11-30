@@ -1,0 +1,31 @@
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[document]
+type = 'theology-reference-v1'
+
+[document.main]
+pdftitle = 'The Immaculate Conception: The Feast of the Eighth of December'
+pdfsubject = '''A source-audited monograph on the Immaculate Conception as the Church keeps it on 8 December: the defined object of the 1854 dogma, the Scriptures of the feast read by literal sense, typology and accommodation, the Eastern and English origins of the Conception feast, the medieval controversy, the papal acts from Sixtus IV to Pius IX, the Roman Mass and rank from the Tridentine Missal to the Missal of Paul VI, the observance of 2026, devotion, and the doctrine's fruit, all under the one mediation of Christ'''
+title = 'The Immaculate Conception'
+subtitle = 'The Feast of the Eighth of December'
+kind-line = 'A source-audited Mariological study'
+emergencystretch = '2.2em'
+headings = 'standard'
+titlepage = 'series'
+closing = 'rights'
+body = [
+  'sections/00-what-the-feast-keeps',
+  'sections/10-scripture-and-figure',
+  'sections/20-origins',
+  'sections/30-controversy',
+  'sections/40-from-sixtus-to-pius',
+  'sections/50-liturgy',
+  'sections/60-devotion',
+  'sections/70-fruit',
+]
+appendix = [
+  { source = 'sections/90-scope-status-qualifications', roles = ['scope-appendix'] },
+  { source = 'sections/99-references', roles = ['references'] },
+]

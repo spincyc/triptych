@@ -1,0 +1,18 @@
+% Claude Immaculate Conception monograph: leaf-local typesetting primitives.
+% This file owns only presentation. Every doctrinal, historical, liturgical
+% and evidentiary judgment remains in the section files and research records.
+
+% Long archival URLs in the references must break freely rather than
+% overflowing the measure.
+\usepackage{xurl}
+
+% Work titles and Latin, Greek or Irish technical terms are set through
+% semantic commands so a later style change never requires editing the prose.
+\newcommand{\work}[1]{\textit{#1}}
+\newcommand{\term}[1]{\textit{#1}}
+
+% Witness block: a primary text quoted from one identified witness, named in
+% the frame title. The frame marks quoted source text that is not the
+% author's own expression.
+\newenvironment{witnessbox}[1]{%
+  \begin{massbox}{#1}}{\end{massbox}}

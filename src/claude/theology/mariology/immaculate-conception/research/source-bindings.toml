@@ -1,0 +1,428 @@
+schema = 2
+record_type = "bindings"
+document = "theology/mariology/immaculate-conception"
+
+# Claude edition. Every binding below names an exact artifact or registered
+# passage whose bytes were read at the stated loci, and records the state the
+# reading supports: inspected (or the passage state) where the passage was
+# read on page images or in bytes whose SHA-256 matched the registered
+# artifact. No binding claims verified. Witnesses registered for this study on
+# 2026-11-30: Eadmer in PL 159 (1903); Bishop 1904 and 1918; Stokes 1905;
+# the Baltimore Concilia of 1851; Delehaye 1902 (1954 reprint); the USCCB
+# canon 1246 page and February 2025 Newsletter; the 2025 DDW note; Leo XIV,
+# 8 December 2025; and dated 2026-11-30 web states of CCC, Mater Populi
+# Fidelis, Ad diem illum, Fulgens corona and the Catholic Encyclopedia
+# article Miraculous Medal.
+# Read on page images but not registered, because each is a container
+# volume that needs a source-containment inventory entry first: Patrologia
+# Graeca 96 (1857), 97 and 100; Rhalles-Potles, Syntagma vol. 1 (1852);
+# Mazzocchi, Kalendarium commentarius vol. 3 (1744). Hashes and loci are in
+# research/source-audit.md.
+
+[[bindings]]
+source_id = "artifact.papal-collections.pius-ix-official-documents-1855.1855-murphy-bilingual.facsimile-pdf-b543bb681a7b"
+loci = ["62-69", "78-79", "91", "95-96"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+context = "The English of the 1854 definition and of every passage of Ineffabilis Deus quoted: pp. 62-69 (the liturgical argument and the Alexander VII quotation), 78-79 (Genesis 3:15 in the Fathers), 95 (the definition), 96 (Mediatrix and Conciliatrix). The 1855 Dublin facsimile was fetched on 2026-11-30, its SHA-256 matched this artifact, and those pages were read on page images rendered from it (PDF page = printed + 10). P. 91 (the Ubi primum summary) was read in the text layer only."
+source_fingerprint = "sha256:f2f926819d4dfe9940fd7e7657376b0e6c2ed54d81c2f85812c2899d1d2b663f"
+
+[[bindings]]
+source_id = "artifact.denzinger.enchiridion-symbolorum.latin-patristica-web-2026-07-25.patristica-latin-html"
+loci = ["1400", "1425-1426", "1516", "1573", "1973", "2015-2017", "2803-2804"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+context = "Latin of Sixtus IV (Cum praeexcelsa, Grave nimis), Trent V and VI can. 23, Baius 73, Alexander VII and the 1854 definition, read on 2026-11-30 in a fetch whose SHA-256 matched this artifact. Web transcription without apparatus; not collated with the printed Denzinger. Translations in the study are the author's and marked."
+source_fingerprint = "sha256:70351ed8e6b7458a344ac0eceffddee8df593f6de328dbbefb124fed20143289"
+
+[[bindings]]
+source_id = "artifact.catholic-church.missale-romanum.pustet-ratisbon-1862.ia-facsimile-pdf-363d6fc3"
+loci = ["pp. 371-373", "unnumbered leaves after the sanctoral, PDF pp. 899-901"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+context = "The older Mass of the Conception (Salve sancta parens, Famulis tuis, Unigeniti tui, Et te in Conceptione, the Monday-transfer rubric) and the bound-in proper Mass of the Immaculate Conception (Gaudens gaudebo; Collect, Secret Salutarem hostiam and Postcommunion Sacramenta quae sumpsimus; Tota pulchra es Maria; Et te in Conceptione Immaculata; the Vigil). Read on page images rendered from these bytes (SHA-256 matched on 2026-11-30); PDF p. 900 re-read on 2026-11-30 for the Postcommunion pointing. A printing, not a typical edition; the inserted leaves carry no date."
+source_fingerprint = "sha256:53cf8c027d0647a872a62d51ef6884807380f4b5050ae98f65506b3578ce4fd8"
+
+[[bindings]]
+source_id = "artifact.catholic-church.missale-romanum.vatican-typica-1962.cmaa-facsimile-pdf"
+loci = ["printed pp. 437-438"]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected"]
+context = "The 1962 Mass of 8 December: heading I classis, Introit Isai. 61:10, Collect Deus qui per immaculatam, Secret Salutarem hostiam with the alternative (commemoratione), Postcommunion Sacramenta quae sumpsimus, and the rubric Et fit commemoratio feriae beneath each prayer. Fetched whole on 2026-11-30 (SHA-256 matched); PDF pp. 518-519 (printed + 81) read on images rendered at 130 dpi. The orations agree with the 1862 leaves except the Secret's alternative."
+source_fingerprint = "sha256:489586789f24da05ee18ba23686f134dd71e18c7a91bd4b22190fa922d10dd76"
+
+[[bindings]]
+source_id = "artifact.catholic-church.ordo-lectionum-missae.latin-editio-typica-altera-1981.internet-archive-scan-pdf-ed4bc14e"
+loci = ["n. 689, p. 318"]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected"]
+context = "Postconciliar readings of 8 December and the rubric 'Versus 15b interpretari debet secundum hebraicam veritatem', read on the page image (SHA-256 matched on 2026-11-30). Appointments and one rubric line cited only."
+source_fingerprint = "sha256:2296f2ff27bc0f11a41b7dcd2fdc09291f317bb57991d7e0dad0c08f7e7d206e"
+
+[[bindings]]
+source_id = "artifact.catholic-church.missale-romanum.vatican-typica-tertia-2002.secondary-digital-pdf-0b458944"
+loci = ["Normae universales n. 5", "calendar, 8 December", "Collect of 8 December"]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected"]
+context = "General Norms n. 5 (solemnities falling on Sundays of Advent move to Monday), the rank Sollemnitas, and the Collect identical to 1962, read in the text layer of this secondary digitally typeset copy (SHA-256 matched by the research lane on 2026-11-30). Not a facsimile; the 1969 wording and the 2008 printing were not compared. No new composition is quoted."
+source_fingerprint = "sha256:1cb25c1744f5977f70958c52c1b0cd3ee4aa100bdf216e36ae0da42b092fbce4"
+
+[[bindings]]
+source_id = "artifact.holy-see.acta-apostolicae-sedis.volume-47-1955.vatican-ocr-pdf-87faf821"
+loci = ["p. 220"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+context = "Cum nostra, Title II nn. 4, 9 and 11: Masses of first-class feasts permitted on Advent Sundays 2-4 except the conventual; vigils other than those listed suppressed; octaves other than Christmas, Easter and Pentecost suppressed. The feast is not named. PDF p. 220 read on the image rendered from these bytes on 2026-11-30 (SHA-256 matched); a research lane had read the same page in an Internet Archive scan of the issue."
+source_fingerprint = "sha256:15f85a004a0b3c6d92ea26bfb687ed4a089445548249dee82515ad634f2a5173"
+
+[[bindings]]
+source_id = "passage.holy-see.acta-apostolicae-sedis.volume-52-1960.rubricae-generales-n-15"
+loci = ["aas-52-p-598-rubricae-generales-n-15"]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected"]
+context = "Precedence of the Immaculate Conception over an occurring Sunday of Advent; the registered verified transcription was read."
+source_fingerprint = "sha256:f2d23dea01ef2313547285ec663d0c2cb798587609a9b3cc0a6ec26992939cc8"
+
+[[bindings]]
+source_id = "passage.holy-see.acta-apostolicae-sedis.volume-52-1960.rubricae-generales-n-91-tabella"
+loci = ["aas-52-pp-610-612-rubricae-generales-n-91-tabella"]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected"]
+context = "The feast's place among first-class days in the table of precedence; the registered verified transcription was read."
+source_fingerprint = "sha256:481f0e79f6d8a63ff2e9e97c9c6c2da1c522327ccf6cbff1582c5fb45cdd56c7"
+
+[[bindings]]
+source_id = "artifact.acta-papal-archives.ass.012.vatican-pdf-01700964"
+loci = ["p. 332"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+context = "Sacred Congregation of Rites decree of 30 November 1879: the feast and Office sub ritu duplici primae classis una cum Missa Vigiliae in the universal Church. Fetched on 2026-11-30 (SHA-256 matched) and p. 332 read on the image rendered from it; this retypeset Vatican PDF prints the secretary as Rolli. A research lane read the same page in an Internet Archive scan."
+source_fingerprint = "sha256:d461344c35a8b0c9cafde644f9ff926cada16b9109e94becde9c2ed04ccf7530"
+
+[[bindings]]
+source_id = "artifact.bullarium-romanum.volume-20.1870-turin-latin.facsimile-735b6cbc21a0"
+loci = ["p. 522, const. LVII"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+context = "Innocent XII, In excelsa, 15 May 1693, at the petition of Charles II of Spain: Office and Mass of the Conception with its octave to be recited everywhere by those bound to the hours. Fetched whole on 2026-11-30 (SHA-256 matched); PDF p. 556 read on the image."
+source_fingerprint = "sha256:b793ac0f7f5817f68530a05f26654dbdad5c4f145750e147d39d4d5284e11ae7"
+
+[[bindings]]
+source_id = "artifact.bullarium-romanum.volume-21.1871-turin-latin.facsimile-b5c23783ce25"
+loci = ["p. 338, const. CXX"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+context = "Clement XI, Commissi nobis, 6 December 1708: the feast of the Conception to be kept everywhere sicut alia festa de praecepto. Fetched whole on 2026-11-30 (SHA-256 matched); PDF p. 368 read on the image."
+source_fingerprint = "sha256:c854cca988b0e7fac9495d97f616607a1beb460dc32fde8b2c32dab875397b98"
+
+[[bindings]]
+source_id = "passage.catholic-church.codex-iuris-canonici-1983.english-vatican-web-codex-2026-07-25.canon-1246"
+loci = ["canon-1246"]
+role = "currentness-control"
+states = ["cataloged", "acquired", "inspected"]
+context = "Universal holy days including the Immaculate Conception, and the conference competence of par. 2; the registered verified passage was read. The Latin governs."
+source_fingerprint = "sha256:b46510cdaed72b68717b89e4471f0ad55d9fd96e7e424dba57e5a1e902067648"
+
+[[bindings]]
+source_id = "artifact.united-states-conference-of-catholic-bishops.liturgical-calendar-dioceses-united-states.2027.usccb-pdf-d7997b57"
+loci = ["p. 12"]
+role = "currentness-control"
+states = ["cataloged", "acquired", "inspected"]
+context = "Tuesday 8 December 2026: Solemnity, patronal feastday of the United States, holyday of obligation; read in the text layer of this PDF (SHA-256 matched on 2026-11-30)."
+source_fingerprint = "sha256:5968dc15a47039738f00ffdf0b412a94d165d0de22650fbe8bbf4327f4490fdc"
+
+[[bindings]]
+source_id = "artifact.united-states-conference-of-catholic-bishops.complementary-norm-canon-1246.english-usccb-web-2026-11-30.html-6db87f62"
+loci = ["decree text"]
+role = "currentness-control"
+states = ["cataloged", "acquired", "inspected"]
+context = "The United States norm: 8 December a holy day of obligation; the Saturday and Monday abrogation limited to 1 January, 15 August and 1 November; decree of 13 December 1991, confirmed 4 July 1992, effective 1 January 1993. Read whole on 2026-11-30."
+source_fingerprint = "sha256:e74bb974d577ac61832808e7829fbf225ef525ea040618da584f4bd4a879cfe4"
+
+[[bindings]]
+source_id = "artifact.united-states-conference-of-catholic-bishops.divine-worship-newsletter-2025-02.2025-february-official-pdf.official-pdf-f269333c"
+loci = ["p. 6"]
+role = "currentness-control"
+states = ["cataloged", "acquired", "inspected"]
+context = "Report of the 2025 Dicastery note and its application to the Immaculate Conception in the United States; read on 2026-11-30."
+source_fingerprint = "sha256:4a4ad3abf1f6de0288adc71258b51527c1170ee1545fe2788fa0edaa7876697c"
+
+[[bindings]]
+source_id = "artifact.dicastery-for-divine-worship-and-the-discipline-of-the-sacraments.note-obligation-transferred-holyday-2025.english-official-pdf.official-pdf-03bcdf9a"
+loci = ["n. 7"]
+role = "currentness-control"
+states = ["cataloged", "acquired", "inspected"]
+context = "When a holyday is occasionally transferred, the obligation to attend Mass is not transferred to the day ad quem. Read whole on 2026-11-30."
+source_fingerprint = "sha256:f8193d3c96045fa6b8b6add3c7f4d786fa23a08b3b94006d79a8daa2538fcdf3"
+
+[[bindings]]
+source_id = "artifact.second-vatican-council.lumen-gentium.2026-09-29-official-english-web.complete-html-7e0dccd5"
+loci = ["53", "55", "56", "59", "60", "62", "65"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+context = "English of Lumen Gentium read on 2026-11-30 in a fetch whose SHA-256 matched this artifact; brief quotation."
+source_fingerprint = "sha256:70327141f0e61e49c59eb5c69836cb1ac7d1530d4d88b0ad5b317fe3e786d49f"
+
+[[bindings]]
+source_id = "artifact.second-vatican-council.sacrosanctum-concilium.english-vatican-web-2026-07-23.vatican-html-3cfc290b"
+loci = ["103"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+context = "SC 103 read on 2026-11-30 in a fetch whose SHA-256 matched this artifact; brief quotation."
+source_fingerprint = "sha256:3b0d4cba029db66743d963a8cfa6fb87006b14e9d1550f789cf034265b96f0d8"
+
+[[bindings]]
+source_id = "artifact.catholic-church.catechism.english-vatican-web-2026-11-30.p-h-html-63d10180"
+loci = ["67"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+context = "CCC 67 on private revelations, read on 2026-11-30."
+source_fingerprint = "sha256:d8905e707e8ff11eb2ac164db5338630360ecb9bbdea8c75b8372c5b70d73ae5"
+
+[[bindings]]
+source_id = "artifact.catholic-church.catechism.english-vatican-web-2026-11-30.p-1c-html-3ce4c15f"
+loci = ["410-411"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+context = "CCC 410-411 on the Protoevangelium and the New Adam and New Eve, read on 2026-11-30."
+source_fingerprint = "sha256:ccbf486c7c0226b164b032d5a7acfa10dfc05679929f146cf6efe2ac427ee074"
+
+[[bindings]]
+source_id = "artifact.catholic-church.catechism.english-vatican-web-2026-11-30.p-1k-html-922e7da3"
+loci = ["490-493", "508"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+context = "CCC 490-493 and 508 on Mary's preservation and holiness, read on 2026-11-30."
+source_fingerprint = "sha256:27c68991d82e08e0775b11afad360d4e9f05d1e71e7d08cfa9a772e8e0886a40"
+
+[[bindings]]
+source_id = "artifact.holy-see.mater-populi-fidelis.english-vatican-web-2026-11-30.html-8326475d"
+loci = ["14", "54", "67"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+context = "Doctrinal note of 4 November 2025 governing titles of mediation; read whole on 2026-11-30; brief quotation."
+source_fingerprint = "sha256:1e3dd68e364427455c8df1e7d51f9758bdacad0fa8226fdf5df8e41840461ca9"
+
+[[bindings]]
+source_id = "artifact.papal.pius-x.hf-p-x-enc-02021904-ad-diem-illum-laetissimum.2026-11-30-vatican-en.html-021b5e69"
+loci = ["5", "22", "23", "24", "25"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+context = "English of Ad diem illum read on 2026-11-30, including its quotation of the Tota pulchra verse and the Vespers antiphon."
+source_fingerprint = "sha256:9b65713ab25979becccdc561aa8877da88198c8d661ca0168e5b9858d7daf7c6"
+
+[[bindings]]
+source_id = "artifact.papal.pius-xii.hf-p-xii-enc-08091953-fulgens-corona.2026-11-30-vatican-en.html-4acdab95"
+loci = ["20", "21", "30"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+context = "English of Fulgens corona read on 2026-11-30."
+source_fingerprint = "sha256:d66184df07c9fb2bb17084ef04cd100a6cd97e5bd2ea20c0cc3fe3bcdb4962cd"
+
+[[bindings]]
+source_id = "artifact.papal.leo-xiv.20251208-immacolata.2026-11-30-vatican-en.html-8e0d9f67"
+loci = ["the sentence on baptism"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+context = "Leo XIV's prayer at the Spanish Steps, 8 December 2025; one sentence quoted; read on 2026-11-30. A prayer, not a magisterial act."
+source_fingerprint = "sha256:98f23fdddefe311c51fb35c9eb0d05f3ba6cb13d814ac0fe5b2af6c128936273"
+
+[[bindings]]
+source_id = "artifact.holy-see.raccolta.english-st-john-1910.ia-pdf-c9809a19"
+loci = ["248", "249", "255"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+context = "Received English text of the invocations quoted and the 1878, 1884 and 1904 grants, printed pp. 230 and 234 (PDF pp. 250 and 254), read on page images rendered from these bytes (SHA-256 matched on 2026-11-30). The grants are reported as historical."
+source_fingerprint = "sha256:9e9ed6fd5cba428d1d366d94e49d6c9d793adad708b30c1b8328b5bba44296b8"
+
+[[bindings]]
+source_id = "artifact.catholic-encyclopedia.volume-7.new-york-1910.newadvent-07674d-4380da11-article-text"
+loci = ["Immaculate Conception: the feast; the controversy; explicit universal acceptance"]
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+context = "Holweck's article, read on 2026-11-30 in this tracked article text, for the Eastern dates, several papal acts and the patronages, each attributed to him in the notes; his 1240 date for Lyons is not followed, and his statement that Sixtus IV adopted the feast for the whole Latin Church is not repeated. Not collated with the 1910 print."
+source_fingerprint = "sha256:f7a7cf02e16c92e236931efe2631d16e934745515600af20003949a98cac5dd1"
+
+[[bindings]]
+source_id = "artifact.catholic-encyclopedia.volume-10.new-york-1911.newadvent-10115a-03467d0a"
+loci = ["Miraculous Medal"]
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+context = "Joseph Glass, Miraculous Medal: the 1830 visions, the archiepiscopal approval and first striking in 1832, the 1894 feast; read whole on 2026-11-30."
+source_fingerprint = "sha256:a2f1d3fb313557dbd4737549eeea04fa80a3013a0ab2b8ea4f730e64f56fd9df"
+
+[[bindings]]
+source_id = "artifact.prosper-gueranger.the-liturgical-year.english-duffy-1870-volume-1.ia-pdf-b1dac6bc"
+loci = ["vol-i-p-400", "vol-i-p-401", "vol-i-p-402", "vol-i-p-403", "vol-i-p-404"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+context = "Gueranger's 8 December history: the Spanish claim (eighth century, p. 400), Louis XIV's octave and the Paris oath (p. 401), the Vienna column and inscription (pp. 401-402), the 1854 ceremony (pp. 403-404). Fetched whole on 2026-11-30 (SHA-256 matched); PDF pp. 416-420 (printed + 16) read on the images. Attributed and graded as reception."
+source_fingerprint = "sha256:da20f977d1d327a787b47a811a4913a4bdaa07e3a70a45a178d74eadf2add4bc"
+
+[[bindings]]
+source_id = "artifact.eberhard-nestle.novum-testamentum-graece-1904.biblicalhumanities-morph-csv-2026-09-05.biblicalhumanities-nestle1904-morph-tsv-3beee6ab"
+loci = ["Luke 1:28", "Ephesians 1:6"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+context = "Occurrences of the lemma charitoo (two: Luke 1:28 and Eph 1:6) counted on 2026-11-30 in a fetch of the CC0 morphology CSV whose SHA-256 matched this artifact. One tagged edition."
+source_fingerprint = "sha256:e77f87466c94d249a460714705823e9a3a484a8d03ac3b4659d67aa3ccbe02c2"
+
+[[bindings]]
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-01-genesis-4f9a0975"
+loci = ["Gen.3.15", "Gen.3.20"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+context = "English Scripture quoted in the study, read on 2026-11-30 in this tracked verse text of the Challoner Douay-Rheims (Gutenberg transcription, not collated with a printed Douay)."
+source_fingerprint = "sha256:aba8e34331af3fc19e272bdef11140f842ca4e75fb2d097f1c8211b637d4fe94"
+
+[[bindings]]
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-22-proverbs-e8c05f66"
+loci = ["Prov.8.22-24"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+context = "English Scripture quoted in the study, read on 2026-11-30 in this tracked verse text of the Challoner Douay-Rheims (Gutenberg transcription, not collated with a printed Douay)."
+source_fingerprint = "sha256:483bdfb997b52fe6fb5c5a8fe17893eca7b6ee57a54ae75da6c25b001a3b670c"
+
+[[bindings]]
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-18-judith-9dfd5347"
+loci = ["Jdt.13.23", "Jdt.15.10"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+context = "English Scripture quoted in the study, read on 2026-11-30 in this tracked verse text of the Challoner Douay-Rheims (Gutenberg transcription, not collated with a printed Douay)."
+source_fingerprint = "sha256:ddd7681fab2b81a4ed671839459772c6cdbde43ff07639d860258dcb41113e6d"
+
+[[bindings]]
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-27-isaias-7c9a1228"
+loci = ["Is.61.10"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+context = "English Scripture quoted in the study, read on 2026-11-30 in this tracked verse text of the Challoner Douay-Rheims (Gutenberg transcription, not collated with a printed Douay)."
+source_fingerprint = "sha256:41639d5457be3a0a6446fe59d3c59c7561aacfef7bc43089f650a7353452bbf8"
+
+[[bindings]]
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-24-canticle-of-canticles-147bc517"
+loci = ["Cant.4.7"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+context = "English Scripture quoted in the study, read on 2026-11-30 in this tracked verse text of the Challoner Douay-Rheims (Gutenberg transcription, not collated with a printed Douay)."
+source_fingerprint = "sha256:12305302af5bd9468b6a70ea89400e21aa5b7f76c89fd30747beb3d2f7a32f9f"
+
+[[bindings]]
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-49-luke-d8269c33"
+loci = ["Luke.1.28"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+context = "English Scripture quoted in the study, read on 2026-11-30 in this tracked verse text of the Challoner Douay-Rheims (Gutenberg transcription, not collated with a printed Douay)."
+source_fingerprint = "sha256:b6acab91674d3bbe04726da30c835175a133104d3db53fcf3f8e45b1d5b4ba6e"
+
+[[bindings]]
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-56-ephesians-10c79be0"
+loci = ["Eph.1.3-6", "Eph.5.27"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+context = "English Scripture quoted in the study, read on 2026-11-30 in this tracked verse text of the Challoner Douay-Rheims (Gutenberg transcription, not collated with a printed Douay)."
+source_fingerprint = "sha256:faac3fc52bb177cb8aeb9f5f56ceb440558a3cd57823293335446f8ae7c4dbf6"
+
+[[bindings]]
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-73-apocalypse-9ae5c352"
+loci = ["Apoc.12.1"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+context = "English Scripture quoted in the study, read on 2026-11-30 in this tracked verse text of the Challoner Douay-Rheims (Gutenberg transcription, not collated with a printed Douay)."
+source_fingerprint = "sha256:b28bde358a8ffc3aa2486baeeeda9bb23021b0bab1a8dccd447d33b2f7225cdb"
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-01-genesis-aef47948"
+loci = ["Gen.3.15"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+context = "Latin of the Clementine Vulgate (ipsa at Gen 3:15; gratia plena; gratificavit), read on 2026-11-30 in this tracked verse text."
+source_fingerprint = "sha256:5df2123b7aac068d93661dfff80cc9cd65231a5056a1e8688ade8551d006da79"
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-22-proverbs-36a7353f"
+loci = ["Prov.8.22-23"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+context = "Latin of the Clementine Vulgate (ipsa at Gen 3:15; gratia plena; gratificavit), read on 2026-11-30 in this tracked verse text."
+source_fingerprint = "sha256:d3e5b28e416db87362a8546947249ec430f2c20519e9ddd053a88449da263425"
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-24-canticle-of-canticles-cbb93891"
+loci = ["Cant.4.7"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+context = "Latin of the Clementine Vulgate (ipsa at Gen 3:15; gratia plena; gratificavit), read on 2026-11-30 in this tracked verse text."
+source_fingerprint = "sha256:f5b1259590b0a5b3904017bb478a20dde6861ca937559ef467c3b5ed49d8d681"
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-49-luke-28ae5d9a"
+loci = ["Luke.1.28"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+context = "Latin of the Clementine Vulgate (ipsa at Gen 3:15; gratia plena; gratificavit), read on 2026-11-30 in this tracked verse text."
+source_fingerprint = "sha256:c5eb7131bf4e265eeb034ea4bcbceb09f8cddff2c696746f2b4545321b823993"
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-56-ephesians-d9b55031"
+loci = ["Eph.1.6"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+context = "Latin of the Clementine Vulgate (ipsa at Gen 3:15; gratia plena; gratificavit), read on 2026-11-30 in this tracked verse text."
+source_fingerprint = "sha256:4d2596708ce220f89b008d96cdf3fc6367d6f4698b2abe567517bac4f836648b"
+
+[[bindings]]
+source_id = "artifact.church-of-england.king-james-version.ebible-engkjv.verse-text-01-genesis-a047a715"
+loci = ["Gen.3.15"]
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+context = "The rendering from the Hebrew (it shall bruise thy head), cited for comparison; read on 2026-11-30 in this tracked verse text."
+source_fingerprint = "sha256:fadc861012e59dbaf545811944da51614334873f6c0449232e0933a9e84fa59d"
+
+[[bindings]]
+source_id = "artifact.eadmer.tractatus-de-conceptione-sanctae-mariae.latin-migne-pl-159.ia-pdf-bb68eb91"
+loci = ["cols. 301C-302C", "cols. 305C-306C"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+context = "Eadmer's tract: the opening on the feast kept by the simple and set aside by the learned (301C-302C), the objection (302C), the chestnut figure and potuit plane, et voluit; si igitur voluit, fecit (305C-D), and the fittingness sentence (306C). Read on page images of this scan; PDF pp. 155 and 157 re-identified in these bytes (SHA-256 recorded 2026-11-30). The translations are the author's. Thurston-Slater's critical edition was not obtained."
+source_fingerprint = "sha256:5676211359ffb2dfc497be4381a221854e8f7b1d0cafa681970bac0421c5b982"
+
+[[bindings]]
+source_id = "artifact.edmund-bishop.on-the-origins-of-the-feast-of-the-conception.london-burns-oates-1904.ia-pdf-2e637789"
+loci = ["pp. 38-39", "pp. 7-14"]
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+context = "Bishop's summary of conclusions (pp. 38-39, read on the page images) and his account of the Winchester calendars and the Exeter and Canterbury benedictionals (pp. 7-14, text layer). Pp. 21-33 (Osbert, Bury, Westminster 1127) rest on a research lane's reading and on Holweck and are attributed accordingly."
+source_fingerprint = "sha256:27fdbe9e5524d8453513d9ca6376baacf762d2ff7234c9967d9fbb95988297ff"
+
+[[bindings]]
+source_id = "artifact.edmund-bishop.on-the-origins-of-the-feast-of-the-conception.liturgica-historica-oxford-1918-essay-x.ia-pdf-ff5191e9"
+loci = ["p. 239", "pp. 256-258"]
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+context = "Bishop's 1918 revisions: the later addition of the 8 December entry in the Titus calendar (p. 239), the Irish entries as literary and patriotic ornament (p. 256), and the supplementary note on the Conception and Presentation (pp. 256-258)."
+source_fingerprint = "sha256:9d9e20b1983f9a8bc02d44e1ff37e2095bb1ab84c358352229557f870d7d2760"
+
+[[bindings]]
+source_id = "artifact.oengus-the-culdee.felire-oengusso.stokes-henry-bradshaw-society-29-1905.ia-pdf-bd9cb150"
+loci = ["p. 122 (3 May)", "p. 129 (notes)"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+context = "The 3 May quatrain, féil már Maire húage, the great feast of the Virgin Mary (p. 122, page image), and the gloss Mariae Virginis conceptio in the notes (p. 129)."
+source_fingerprint = "sha256:4ecefb8de0dc66755a5a39384a4838a76da713a8281acaf2a1a57d71d3487f5a"
+
+[[bindings]]
+source_id = "artifact.sixth-provincial-council-of-baltimore.acta-et-decreta-1846.latin-concilia-provincialia-baltimori-1851.ia-pdf-3841a536"
+loci = ["p. 244", "pp. 255-256"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+context = "The patronage decree of 1846 with its refusal of any new obligation and its petition to transfer the solemnity to the following Sunday (p. 244), and the approval in the audience of 7 February 1847 and the Propaganda decree of 2 July 1847 (pp. 255-256). Read on page images rendered from these bytes. The Latin translations in the study are the author's."
+source_fingerprint = "sha256:1ead19db87a0dceccd553cf5b6272d351ceb10f8126207de4e98b2a432282896"
+
+[[bindings]]
+source_id = "artifact.ecumenical-patriarchate-of-constantinople.synaxarium-ecclesiae-constantinopolitanae.delehaye-brussels-1902.ia-pdf-a7235302"
+loci = ["col. 289 (9 December)"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+context = "The 9 December entry Hē syllēpsis tēs hagias Annēs mētros tēs Theotokou, read on 2026-11-30 on the image of PDF p. 98 rendered from these bytes."
+source_fingerprint = "sha256:7624dddb36610617467fd911064f6027f6b90e5d8218a5628269bfb165beb546"
