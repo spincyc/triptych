@@ -563,6 +563,27 @@ bindings:
       - "bible:douay-rheims:Luke.3.21"
 
   - relation: narrated-event
+    event: life-of-christ.preaching-of-john-the-baptist
+    scope: {book: Mark, chapter: 1, first: 4, last: 8}
+    note: >-
+      Mark 1:4 puts John in the desert baptizing and preaching the baptism of
+      penance; 1:5 brings the country of Judea and the people of Jerusalem to
+      him to be baptized in the river Jordan, confessing their sins; 1:6 gives
+      his clothing and food; 1:7-8 his preaching of one mightier coming after
+      him, who will baptize with the Holy Ghost. Verse 9 begins the separate
+      Baptism of Jesus, bound to life-of-christ.baptism. Verse 1 is the
+      Gospel's title and verses 2-3 its citation of the prophets; they narrate
+      no event and are not bound here. The event holds no date; this binding
+      carries none.
+    sources:
+      - "bible:douay-rheims:Mark.1.4"
+      - "bible:douay-rheims:Mark.1.5"
+      - "bible:douay-rheims:Mark.1.6"
+      - "bible:douay-rheims:Mark.1.7"
+      - "bible:douay-rheims:Mark.1.8"
+      - "bible:douay-rheims:Mark.1.9"
+
+  - relation: narrated-event
     event: life-of-christ.ascension
     scope:
       - {book: Mark, chapter: 16, first: 19, last: 19}
