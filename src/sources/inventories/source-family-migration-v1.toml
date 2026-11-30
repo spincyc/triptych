@@ -2,13 +2,13 @@ migration_ledger_schema = 1
 record_type = "reviewed-source-family-migration-ledger"
 audited_on = "2026-11-30"
 inventory_path = "src/sources/inventories/publications-v1.toml"
-inventory_snapshot = "sha256:2c567726c0e14f0507ae0d571733db8d59b64b4718363cbca5e0a1b6054c8c61"
+inventory_snapshot = "sha256:65b59cf5a6c3d1c3d1411fc51288c29635bc722618379f21e33fb8859a7935d6"
 classification_review_path = "src/sources/inventories/classification-review-v1.toml"
-classification_snapshot = "sha256:83862cf000aa5186435a0828c2d479d6e7226dbb2e5b2b19a4c34a88176d9f9c"
-canonical_catalog_snapshot = "sha256:d3c13af8a743af5801644b91001f64ca9ada59b1701ad2fae8d73ed37b237f22"
+classification_snapshot = "sha256:1e794e1d7fcee818d31e51166430f4fab5bc5179f1299a975eba0fd1a0f10202"
+canonical_catalog_snapshot = "sha256:735136973a49e253559f397986e1d5af587125566198d95b3f218b53327b2754"
 coverage_granularity = "owner-record-family"
 atomic_citation_coverage = false
-snapshot = "sha256:5f90027eb7f2aa98b9a56dff33069ba902b696cfc2654e2ba0e748e0d83660be"
+snapshot = "sha256:54dd40e1ec5a07876d0e2e03ae92289d1749e38da6a55c627b495f4e6ce8d488"
 families = []
 
 [[review_units]]
@@ -82,8 +82,18 @@ surface_snapshot = "sha256:1f489f3956e3a24e8073a64d1e3d6ca8eb7149df24123fd13fc26
 review_state = "pending"
 
 [[review_units]]
+owner_id = "articles/faith/that-great-and-terrible-commerce"
+surface_snapshot = "sha256:93408030755cf5c1ae3483415b83fe8c0c16ab7143fcd47e2058a94320be50f3"
+review_state = "pending"
+
+[[review_units]]
 owner_id = "articles/faith/the-due-return"
 surface_snapshot = "sha256:a049758b110416bbd469cc6e4512dfda86b7ab5313de4a5a8283b808f33dcf63"
+review_state = "pending"
+
+[[review_units]]
+owner_id = "articles/faith/the-immaculate-conception-in-advent"
+surface_snapshot = "sha256:45fc78b329023c8318c60fe545dbf2012035fc9c87e6c563f0f24817722831cd"
 review_state = "pending"
 
 [[review_units]]
