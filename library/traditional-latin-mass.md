@@ -70,6 +70,7 @@ Pentecost. The winter guide is planned. [1962 Missal, RGMR 298](https://www.cler
 <!-- triptych-publication-id: liturgy/roman-rite/1962/propers/temporal/01-first-sunday-of-advent -->
 <!-- triptych-publication-id: claude:liturgy/roman-rite/1962/propers/temporal/01-first-sunday-of-advent -->
 <!-- triptych-publication-id: gemini:liturgy/roman-rite/1962/propers/temporal/01-first-sunday-of-advent -->
+<!-- triptych-publication-id: claude:liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent -->
 <!-- triptych-publication-id: liturgy/roman-rite/1962/propers/temporal/39-trinity-sunday -->
 <!-- triptych-publication-id: liturgy/roman-rite/1962/propers/temporal/41-second-after-pentecost -->
 <!-- triptych-publication-id: liturgy/roman-rite/1962/propers/temporal/43-third-after-pentecost -->
@@ -120,7 +121,7 @@ Pentecost. The winter guide is planned. [1962 Missal, RGMR 298](https://www.cler
 | ID | Sunday | ChatGPT | Claude | Gemini |
 | ---: | --- | --- | --- | --- |
 | 01 | **First Sunday of Advent** | [Full Study Guide](../web/gpt/liturgy/roman-rite/1962/propers/temporal/01-first-sunday-of-advent.html) · [Synthesis](../web/gpt/liturgy/roman-rite/1962/propers/temporal/01-first-sunday-of-advent-synthesis.html) · [Homily](../web/gpt/liturgy/roman-rite/1962/propers/temporal/01-first-sunday-of-advent-homily.html) | [Full Study Guide](../web/claude/liturgy/roman-rite/1962/propers/temporal/01-first-sunday-of-advent.html) · [Synthesis](../web/claude/liturgy/roman-rite/1962/propers/temporal/01-first-sunday-of-advent-synthesis.html) · [Homily](../web/claude/liturgy/roman-rite/1962/propers/temporal/01-first-sunday-of-advent-homily.html) | [Full Study Guide](../web/gemini/liturgy/roman-rite/1962/propers/temporal/01-first-sunday-of-advent.html) · [Synthesis](../web/gemini/liturgy/roman-rite/1962/propers/temporal/01-first-sunday-of-advent-synthesis.html) · [Homily](../web/gemini/liturgy/roman-rite/1962/propers/temporal/01-first-sunday-of-advent-homily.html) |
-| 02 | **Second Sunday of Advent** | Planned | Planned | Planned |
+| 02 | **Second Sunday of Advent** | Planned | [Full Study Guide](../web/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent.html) · [Synthesis](../web/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent-synthesis.html) · [Homily](../web/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent-homily.html) | Planned |
 | 03 | **Third Sunday of Advent** | Planned | Planned | Planned |
 | 04 | **Fourth Sunday of Advent** | Planned | Planned | Planned |
 | 05 | **Vigil of the Nativity of the Lord (Dec 24)** | Planned | Planned | Planned |

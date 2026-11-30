@@ -1030,3 +1030,92 @@ restricted-not-reproduced and provenance-matches-run against this run: pass.
 `tools/web-edition` converted the leaf into the scratch area without error.
 
 **For other owners (not repaired here).** None.
+
+## Install-publication, iteration 0 (29 November 2026)
+
+**Completed reviews.** The engine's recorded results for this run, by stage.
+The SHA-256 is that of the accepting result as the run state records it. At
+installation every sealed review's current input object still equalled the
+object it accepted: the research, study, synthesis, homily and web review
+seals, recomputed with the pipeline's own `scripts/_proper_study.py seal`
+commands, are identical to the inputs each accepting review sealed.
+
+| Review | Iterations and dispositions | Accepting result SHA-256 |
+| --- | --- | --- |
+| Research review | 0 changes required (4 blocking, 2 advisories, 1 observation); 1 and 2 changes required (1 blocking and 3 advisories each); 3 pass, 2 advisories | `9996fa7f38d44d3ce60e0950b0d7a699b7f53cd468bc029b8edcd75792f16635` |
+| Study review | 0-3 changes required (3, 2, 2 and 1 blocking); 4 pass, 1 advisory, 1 observation | `336efccf31c002b777651b993bb740d8cdb6fb3328259cab9900a643081dd338` |
+| Synthesis review | 0 changes required (1 blocking, 4 advisories, 3 observations); 1 pass, 6 advisories, 1 accepted (SYN-012), 4 observations | `9c30875f0c682b498fae544bd6c0e985293641cbe0c54a2197fdba5264aba2bd` |
+| Homily review | 0 changes required (3 blocking, 3 advisories); 1 changes required (1 blocking, 2 advisories); 2 pass, 1 advisory | `69380e22785036469c54513e28fd225a169154f083049b4952a3e81ee4269792` |
+| Artifact gates | 0 pass | `97af5c9c6c70bfc4459030f6b4c4d3ef1c5d44f458a9759ff4ab5fcbb5607d3c` |
+| Web review | 0 pass, 3 advisories (WEB-001 to WEB-003), 2 observations | `e12c5e42048086fdcd5f92804155b00eb2bcf486ca7e95e3ecf22859aa66084b` |
+
+**Web edition.** Nothing is installed: the site converts the study and its
+companions from their canonical TeX when it is built. A fresh conversion of
+the canonical study with `tools/tpt web-edition --provider claude` into this
+stage's scratch area is byte-identical to the reviewed conversion
+`build/web/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent.md`
+(SHA-256 `4ea23d01bf9108ce510dd40fa31d6203304bbd62eff145eeafae99831972ba45`,
+equal to `research/web-artifact.json` and to the bytes web review 0 judged);
+its stamp is the committed revision time of the leaf, `2026-11-30T03:52:51Z`,
+with no uncommitted input. `web-edition.toml` now records the web review as
+the canonical reader's inspection (`inspected`, `inspected_by`, `inspection`,
+with that conversion hash). Web review 0 compared the full reader with its
+sources word by word and rendered it in headless Chromium at 1280 px and in a
+390 px viewport. The sealed browser-products cache was then stale, so the
+site's own page renderer refused; the review assembled the page from the
+site's Markdown, table, reader-markup, publication-reader and layout
+primitives by hand, and no full site build was rendered. The inspection
+record says so. Those three fields lie outside the identities the reviews
+seal, and `reviewed` is unchanged. The synthesis and homily readers are
+converter-verified: no review of their own conversions ran, so no companion
+inspection is recorded.
+
+**Release records and catalog.** `make add-publication` with
+`PROVIDER=claude`, `STATUS=alpha` and `CATALOG=library/traditional-latin-mass.md`,
+run once for each output ID, created the three records under
+`release/publications/claude/liturgy/roman-rite/1962/propers/temporal/` for
+the bare ID, `-synthesis` and `-homily`; none existed before. Each is `alpha`
+under the standing authorization `perpetual-public-repository-2026`. In
+`library/traditional-latin-mass.md`, row 02's Claude cell, which read
+`Planned`, now links Full Study Guide, Synthesis and Homily to the three
+readers in the document type's output order; no PDF is linked, because none
+is published. The page gains the one publication marker
+`claude:liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent`
+(the release's primary provider is `gpt`, so a Claude marker carries its
+provider prefix). The ChatGPT and Gemini cells of row 02 still read
+`Planned`, as this branch has them; no other row, marker or provider's entry
+was changed.
+
+**Checks before the shared records.** `tools/tpt web-edition check --leaf`
+for this leaf: 3 reader outputs convert with every fidelity audit.
+`tools/tpt check-web-edition` for the leaf: valid, 1 eligible. The
+publication-phase `scripts/_proper_study.py check` in source mode for
+6 December 2026, with the presentation, format, authority, orientation and
+orientation-v3 requirements: pass.
+
+**Shared records.** The Claude publication inventory and its classification
+review, the source-family ledger, the browser-product descriptor and the
+scoped release bindings each bind this file's bytes, so this stage refreshes
+them after this entry is written, in that order. Their outcomes are reported
+in the stage's result and in the run record, not here. The publication gate
+decides acceptance.
+
+**Review findings and observations (not repaired here).** The web review's
+three advisories stand for the study. WEB-001: the map table cites the
+Introit verse as Ps 79:2 (80:1) and the Offertory as Ps 84:7-8 (85:6-7)
+under a note that calls the parenthesis the Hebrew numbering, which is
+80:2 and 85:7-8. WEB-002: the station paragraph credits Schuster with hearing
+the station's name in the Introit, where his pages tie it to the Alleluia and
+the Communion only. WEB-003: the English gloss of Hilary in
+`sections/20-forerunner-unto-death.tex` ends `disciples'''`, which both
+converters set as a closing double quote followed by a stray apostrophe. The
+concise study already departs from the study on the first two points, as the
+derive-synthesis 1 entry records. The web review's two observations belong to
+shared owners: the generated Scriptural Date and Location evidence prints
+"the chronology corpus has not yet dated this (research pending)" for the
+Gradual's historical setting (owner: the shared chronology generator), and the
+Gradual's disputed prophetic referent follows the corpus binding that
+`research/scope.md` reports to the corpus owner (owner: the chronology
+corpus). The standing advisories, the accepted SYN-012 and the observations
+of every review remain in `evaluations/blocking-findings-v1.toml` for their
+owners.

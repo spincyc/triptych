@@ -1,11 +1,11 @@
 inventory_schema = 1
 record_type = "publication-source-inventory"
 provider = "claude"
-audited_on = "2026-11-26"
+audited_on = "2026-11-29"
 discovery_rule = "src/claude/**/main.tex"
-publication_count = 70
-source_surface_file_count = 2709
-snapshot = "sha256:767593a83a46ac006a8d9c7704c0275199c97a5fa510b1ed175c269613b0f7e7"
+publication_count = 71
+source_surface_file_count = 2746
+snapshot = "sha256:2dc69ebcf56dab406217284afd0d1bc45fc54a91d8f4b93326905a88fd248624"
 
 [[owners]]
 id = "owner.articles.faith.four-last-things"
@@ -413,6 +413,17 @@ inventory_state = "sources-categorized"
 source_categories = ["finding-aid", "historical-primary", "institutional-current", "liturgical", "patristic", "repository-internal", "scholastic", "scripture", "secondary"]
 [[documents.record_owners]]
 id = "liturgy/roman-rite/1962/propers/temporal/01-first-sunday-of-advent"
+relationship = "local"
+
+[[documents]]
+id = "liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent"
+main = "src/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/main.tex"
+publication_kind = "canonical"
+source_mode = "local"
+inventory_state = "sources-categorized"
+source_categories = ["finding-aid", "historical-primary", "institutional-current", "liturgical", "patristic", "repository-internal", "scholastic", "scripture", "secondary"]
+[[documents.record_owners]]
+id = "liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent"
 relationship = "local"
 
 [[documents]]
@@ -5375,6 +5386,228 @@ path = "src/claude/liturgy/roman-rite/1962/propers/temporal/01-first-sunday-of-a
 sha256 = "86abfcfe17f4eed45dbd1aff65d379ca6552e5b93f4580fbc5db58ed974d182a"
 kind = "rendered-content"
 owners = ["liturgy/roman-rite/1962/propers/temporal/01-first-sunday-of-advent"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/evaluations/blocking-findings-v1.toml"
+sha256 = "4f1997fcc60507049078d810d708afe6f45db682c49bb32991c3d1aa18a72c2a"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/generated/scriptural-date-location-page.tex"
+sha256 = "48056d162247ec453b62a1c501f17ad384acc15b3b76d79f760c17420e316652"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/generated/scriptural-date-location.tex"
+sha256 = "176fae4b2585d862bb3290baf29651a06375558a65defc48f1c3bbac67009c47"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/homily.tex"
+sha256 = "cd1a9918e1133c19bc2596c00cbeb7b11c29f4ad30f5938f7a293665be8d329e"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/main.tex"
+sha256 = "3c52943d6c96d508b29aeb284c34323b43a6851d6030a468f9f1e46360ae96ec"
+kind = "publication-main"
+owners = ["liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/proper-components.toml"
+sha256 = "5d619bc3ea5b906bc5c6b1499a213d4b7b9b31c5359334dde2e9ccdbc605efc3"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/propers/retrieved.txt"
+sha256 = "4d2bdd1b16062589f4b325e1a7491146c47f5159073af8e9bf7fedf5239a34cd"
+kind = "local-evidence-payload"
+owners = ["liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/propers/verified.md"
+sha256 = "22086a31d3cdb05e5d6611fecc5f96b501cecc45960fe783f21222cd5c4037b7"
+kind = "proper-verification"
+owners = ["liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/publication.toml"
+sha256 = "3087a91aa65d7af977f1ac49d40ff9cdc465c4fba1d971ac7741e03489e61e2b"
+kind = "publication-contract"
+owners = ["liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/research/chronology-annotations.tex"
+sha256 = "4f0e69e4fbdcf5d6979b1cbeb06c17811333717d88d6a7130315d9dae58c0142"
+kind = "research-record"
+owners = ["liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/research/chronology-table.tex"
+sha256 = "a03896926d6d789715e463149f9089040f8daf713f12c4f5b823838db5f9f1c0"
+kind = "research-record"
+owners = ["liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/research/chronology.toml"
+sha256 = "c145a36857257fcd69638c1f276984aa06fabfc02374e588429d7b2a6913316f"
+kind = "research-record"
+owners = ["liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/research/context.md"
+sha256 = "4b0c58cb4060114d50849a690ee6aeae0499a2957092f9d689d5ba1aebb876c3"
+kind = "research-record"
+owners = ["liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/research/interpretations.md"
+sha256 = "f0a31c812994ef24bf406efb5fce90f66110f6bcb5b8841911b1ca14de1789d9"
+kind = "research-record"
+owners = ["liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/research/production-review.md"
+sha256 = "166d9ee4ca7ce31993c45bbf8808e62727595e95998419ffc85fb2a00630c77f"
+kind = "research-record"
+owners = ["liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/research/review-dependencies.toml"
+sha256 = "e90bfe0fbbd9a2039ec111fd229e7df0843072230f7a0357a1b44851bc92bf37"
+kind = "research-record"
+owners = ["liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/research/scope.md"
+sha256 = "60bda84b51abeb121a0b9890d9878eae33f2d3c9e94596a8b7436a719bf8a05c"
+kind = "research-scope"
+owners = ["liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/research/source-bindings.toml"
+sha256 = "6c5b25a515efce4d815b0cc7d198779edc153b1b5cc417025d140c6a08aef30e"
+kind = "source-binding"
+owners = ["liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/research/source-dispositions.toml"
+sha256 = "4576ee4ed08f19812bd547f9f3e57120a6eb4c9f568f4176acac12fd9456a903"
+kind = "research-record"
+owners = ["liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/sections/00-opening.tex"
+sha256 = "4a6eaf1167c7578314fbdd71d476ed08ebb97e2a4236f6dc0ddad07a08969796"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/sections/05-appointed-texts.tex"
+sha256 = "d64fece79147c54b131f7e036d3f80a77c0f29304bad5cf68aafc86554d638f3"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/sections/10-each-element.tex"
+sha256 = "e78e6d84400d0da70574cda051f3013bf4a0caf041e34372d63d0451bf012cd5"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/sections/20-forerunner-unto-death.tex"
+sha256 = "87767b435b72042b32dbc1f4032d18536c4aa4b5ff1d541244044c90a053016f"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/sections/30-gentiles-glorify-for-mercy.tex"
+sha256 = "285d1c5b1321ea96f39e4baaa190cbc49c54b8752d3dacd58d18bb872c3175b0"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/sections/40-hidden-then-manifest.tex"
+sha256 = "7d2866daf95f557764b4c6f1ba99c339dc516a60af99e07325e67777a9b72e5d"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/sections/50-angel-before-thy-face.tex"
+sha256 = "5d65ebdef04cd2f7f8ac5798b84ef7735184a7b1b6a7461800d58d469ad868fd"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/sections/60-comparison.tex"
+sha256 = "bbd0d3dee49f89176c4fca6123f6f76801e0e002bb2b2805c292eb6aab13c3cb"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/sections/90-apparatus.tex"
+sha256 = "e76eca024f59786ae61b5f8c9270910a16dc57c40d3f8815934f6d1777378e7b"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/sections/concise/01-inventory.tex"
+sha256 = "ec5b6df984b4d98c535e83e18d39c92cab983416e26ed8ba82751a5c31d1a8f0"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/sections/concise/02-overview.tex"
+sha256 = "b2d454d960620dca62d6368d74487e67345ddd425fc118ad577865ccaa6642e7"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/sections/concise/04-themes.tex"
+sha256 = "ed018349a023000ccd32ec91b877f83e4c638d754cfd6518991dc57fecec5794"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/sections/concise/10-commentary.tex"
+sha256 = "c3cd911583a1616acb5376beb7dac4d9fefe3fb6d2efbedf5b3b0e0a1f84839f"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/sections/concise/90-apparatus.tex"
+sha256 = "be979e26844b8f08659c9cafd92fc97afc0f02a829211e61d474f3ca24e1c00d"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/sections/homily/10-homily.tex"
+sha256 = "0e5b38547e4955704c07bb882b8f92b4522abc7a5455227cf7f0a179dd8b04d7"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/sections/homily/90-note.tex"
+sha256 = "2e13a9d18a994b5b6f536a632e330e38990a5ad644ff7a3621d642eab048f3db"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/synthesis.tex"
+sha256 = "dedce2bd29db6dd22a0f4a274708731ec1aee6c6771e2108febefa864f24dc2b"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/web-edition.toml"
+sha256 = "e1899e6b96a7381350ca12133587c2dd04e2636964e156652b9c7c53b7e5767e"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent"]
 
 [[files]]
 path = "src/claude/liturgy/roman-rite/1962/propers/temporal/48-eighth-after-pentecost/format.tex"
