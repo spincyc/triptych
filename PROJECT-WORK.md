@@ -48,7 +48,12 @@ readers accepted the revised research and the full study. The concise guide
 now distinguishes the groups of readers Jerome reports for Isaiah 45:8 and
 explains à Lapide's reading of the messenger. An independent reviewer
 checked those distinctions and the ten-page proof and accepted the concise
-guide with no findings. The parish homily and publication stages are pending.
+guide with no findings. The independent reader of the homily, *The time
+God gives us*, verified Augustine, Bede and the Prayer over the Offerings.
+The delivery estimate is 10 minutes 38 seconds for its 1,116 spoken words.
+The reader passed the homily with one advisory on how it paraphrases
+John's unworthiness to untie Jesus' sandals. Schema, web and publication
+checks follow the review of these three editions.
 
 On return to research, the whole-leaf chronology check tried to open the
 homily before its authoring stage. The check now follows each available
