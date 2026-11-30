@@ -1,6 +1,83 @@
 schema_version = 1
 
 [[deliverables]]
+id = "gemini-commerce-and-immaculate-conception-2026-11-29"
+owner = "PROJECT-WORK.md"
+promise = "Push Gemini Wave 3 to origin/main, then independently author, cold-review, remediate, integrate, and verify three new Gemini publications (That Great and Terrible Commerce faith essay; The Immaculate Conception of the Blessed Virgin Mary illustrated monograph; and the governed 1962 Missale Romanum F03 Immaculate Conception three-document proper study for Tuesday, 8 December 2026), refresh Gemini source inventories (38 publications), browser products, release bindings, and corpus index to a clean fixed point, verify all source, print, web, site, and pinned wasmtex gates, and push to origin/main."
+state = "complete"
+
+  [[deliverables.requirements]]
+  id = "that-great-and-terrible-commerce"
+  criterion = "src/gemini/articles/faith/that-great-and-terrible-commerce is independently authored from tracked primary witnesses, independently cold-reviewed and remediated to PASS, linked in library/faith.md, and passes schema, metadata, preflight, web-edition, and pinned wasmtex native-print-compile gates."
+  status = "pass"
+  evidence = [
+    "src/gemini/articles/faith/that-great-and-terrible-commerce/publication.toml",
+    "src/gemini/articles/faith/that-great-and-terrible-commerce/research/source-audit.md",
+    "src/gemini/articles/faith/that-great-and-terrible-commerce/research/cold-review.md",
+    "release/publications/gemini/articles/faith/that-great-and-terrible-commerce.json",
+    "library/faith.md",
+    "PROJECT-WORK.md",
+  ]
+
+  [[deliverables.requirements]]
+  id = "immaculate-conception-monograph"
+  criterion = "src/gemini/theology/mariology/immaculate-conception is registered in document-schemas/registry.toml, independently authored with 2 audited 8-bit grayscale monochrome graphite plates, independently cold-reviewed and remediated to PASS, linked in library/mariology.md, and passes schema, metadata, preflight, web-edition, and pinned wasmtex native-print-compile gates."
+  status = "pass"
+  evidence = [
+    "src/common/document-schemas/registry.toml",
+    "src/gemini/theology/mariology/immaculate-conception/publication.toml",
+    "src/gemini/theology/mariology/immaculate-conception/research/source-audit.md",
+    "src/gemini/theology/mariology/immaculate-conception/research/artwork-audit.md",
+    "src/gemini/theology/mariology/immaculate-conception/research/cold-review.md",
+    "release/publications/gemini/theology/mariology/immaculate-conception.json",
+    "library/mariology.md",
+    "PROJECT-WORK.md",
+  ]
+
+  [[deliverables.requirements]]
+  id = "1962-f03-immaculate-conception-proper-study"
+  criterion = "Permanent 1962 feast identity F03 is registered across calendar, guidance, and identity-check tools; governed proper-study v20 run 276dc455450761ad reaches terminal ACCEPTED with all three outputs (study, concise synthesis, standalone homily) verified and archived under evaluations/proper-study-results/276dc455450761ad, linked in library/traditional-latin-mass.md, and verified under pinned wasmtex native-print-compile."
+  status = "pass"
+  evidence = [
+    "guidance/liturgy/roman-1962-propers.md",
+    "src/sources/calendars/roman-1962/propers.yaml",
+    "src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/publication.toml",
+    "src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/research/production-review.md",
+    "src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/evaluations/proper-study-results/276dc455450761ad/record.md",
+    "release/publications/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception.json",
+    "release/publications/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception-synthesis.json",
+    "release/publications/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception-homily.json",
+    "library/traditional-latin-mass.md",
+    "PROJECT-WORK.md",
+  ]
+
+  [[deliverables.requirements]]
+  id = "web-edition-latinproper-italics-fix"
+  criterion = "Multi-paragraph latinproper italic preservation is fixed in scripts/web-shim.tex and tools/web-edition with regression coverage in tools/tests/test_web_edition_conversion.py and verified by independent cold web-review PASS on F03."
+  status = "pass"
+  evidence = [
+    "scripts/web-shim.tex",
+    "tools/web-edition",
+    "tools/tests/test_web_edition_conversion.py",
+    "src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/research/web-artifact.json",
+    "PROJECT-WORK.md",
+  ]
+
+  [[deliverables.requirements]]
+  id = "inventories-derived-indexes-and-verification"
+  criterion = "Gemini source inventories and classification review are updated to 38 publications, browser products, release bindings, and corpus index are refreshed to a clean fixed point, and all source, promised-deliverables, public-site, public-alpha, and pinned wasmtex native-print-compile gates pass on clean HEAD."
+  status = "pass"
+  evidence = [
+    "src/sources/inventories/gemini-publications-v1.toml",
+    "src/sources/inventories/gemini-classification-review-v1.toml",
+    "release/browser-products.json",
+    "release/public-alpha.json",
+    "release/rights/public-alpha-2026-07-15.md",
+    "src/index/corpus/index.json",
+    "PROJECT-WORK.md",
+  ]
+
+[[deliverables]]
 id = "gpt-1962-advent-2-2026-12-06"
 owner = "PROJECT-WORK.md"
 promise = "Run the GPT 1962 propers workflow for the Second Sunday of Advent on 6 December 2026 and publish the reviewed study, synthesis and homily to main."
