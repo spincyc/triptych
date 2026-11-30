@@ -5,13 +5,13 @@ This is Triptych's provider-neutral operational memory. Read it together with
 handoff, and before reporting completion. “Published,” “built,” “committed,”
 “pushed,” “review copy,” and “complete” are different states.
 
-Last reconciled: 2026-11-29.
+Last reconciled: 2026-11-30.
 
 ## Claude 1962 Second Sunday of Advent, 2026-12-06
 
 <!-- promised-deliverable: claude-1962-02-advent-2026-12-06 -->
 
-**Accepted and archived; publication to `main` pending.** On 2026-11-29 the
+**Complete: pushed to `main`, deployed and verified live.** On 2026-11-29 the
 maintainer asked for the Claude 1962 proper-study documents for the upcoming
 Second Sunday of Advent, with publication to `main` on completion.
 
@@ -54,6 +54,54 @@ Archiving needed one tooling change made after acceptance, as
 after a word character. The run is archived in the leaf; the driver's account,
 with the defects left for other owners, is
 [CYCLES.md](workflows/reviews/claude-1962-02-production-2026-11-29/CYCLES.md).
+
+After acceptance, the tooling change (`362db8e75a`) and the archive
+(`ee748ebb1b`) were committed.
+
+`origin/main` had moved by thirty commits, so they were merged
+(`de5520ffc8`). The merge took the following resolutions:
+- the work register, deliverable ledger and production plan kept both sides;
+- catalog row 02 took main's ChatGPT cell and bare marker with this branch's
+  Claude cell and `claude:` marker;
+- for thirteen source records both productions registered, main's published
+  versions were taken (same IDs; the same text, or a range containing this
+  branch's);
+- `fragment-loci.yaml` took main's edges plus the 35 this branch alone added;
+- the derived values took main's and were recomputed.
+
+These were then refreshed over the merged tree:
+- the source-family ledger's catalog pin (`ef73870286`);
+- the corpus and reader indexes (`44ff2aab99`);
+- browser products, 13 products and 31,429 files (`f5b1bce29a`);
+- release bindings, 58 changes (`31847b4281`);
+- the corpus index once more (`92e9efe38c`), the fixed point.
+
+On `92e9efe38c` these local gates passed:
+- `make check-deployment-sources`;
+- `make public-site`, with no staging-scan fault;
+- `public-alpha verify --deployment-target github-pages`;
+- `make check-release-bindings`, with 0 stale.
+
+`native-print-compile` typeset all three editions under pdftex and passed.
+
+`92e9efe38c` reached `main` as a fast-forward from `40e3345bd5`. Pages run
+[46366208672](https://github.com/spincyc/triptych/actions/runs/46366208672)
+passed the deployment source checks, the canonical index check, all eight
+print-compile shards, print-verify, build and deploy. These pages are
+byte-identical live and in the local build:
+- the three web readers;
+- the three print pages;
+- the Traditional Latin Mass catalog.
+
+Main changed the shared chronology in the editions' source closure, so the
+merge moved the study's and the concise study's derived "Last revised" stamp
+to `2026-11-30T05:31:09Z`; the homily keeps `2026-11-30T03:52:51Z`. The change
+was `7e8d0b066b`, from the GPT Advent II production. It gives the Advent II
+passages their biblical settings and removes the disputed Psalm 49 Nativity
+dating that this run reported to the corpus owner. The live study's generated
+Scriptural Date and Location appendix therefore differs from the reviewed
+conversion in those rows and the stamp. The study's own prose is the reviewed
+text, and none of it depends on the removed row.
 
 ## Gemini *That Great and Terrible Commerce* and Feast of the Immaculate Conception suite, 2026-11-29
 
