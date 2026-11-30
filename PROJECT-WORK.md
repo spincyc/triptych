@@ -14,8 +14,11 @@ Last reconciled: 2026-11-30.
 The maintainer requested the U.S. Novus Ordo proper study for the upcoming
 Second Sunday of Advent and publication to main on completion. The USCCB
 calendar assigns Year B and Lectionary no. 5 to 6 December 2026. The
-production plan opens GPT target `PC-S02-B`. The expansive study, concise
-guide, homily, independent reviews, release and deployment are pending.
+production plan opens GPT target `PC-S02-B`. Run `7793bf5ebc463027`
+passed scope and resolved the dated Mass under the 2011 U.S. Roman Missal.
+The [context and inventory](src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/research/context.md)
+identifies the twelve units, seasonal options and shared Missal owner.
+Research, writing, independent reviews, release and deployment are pending.
 
 ## Claude 1962 Second Sunday of Advent, 2026-12-06
 
