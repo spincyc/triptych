@@ -1,0 +1,184 @@
+# Blocking findings standing against this publication, the
+# verdicts its evaluation lanes reached, and the observations
+# they recorded outside their own criteria. Written by tpt after
+# each evaluation of this leaf.
+#
+# One record, several stages. Every entry names the stage that
+# raised it, [[stages]] says what each stage last said, and an
+# evaluation replaces its own stage's entries and leaves every
+# other stage's alone -- so what the content evaluation found
+# still stands here after the synthesis evaluation has spoken. A
+# stage that looked and found nothing leaves an empty list
+# rather than no entry: "evaluated, nothing stands" and
+# "nobody has looked" are different facts, per stage.
+#
+# The keys directly below these comments describe the write that
+# last touched this file, and count every stage's entries
+# together. They are its summary line. What a given stage found
+# is in that stage's [[stages]] entry and in the entries naming
+# it -- reading the top-level stage as the record's one stage is
+# the mistake this schema exists to stop.
+#
+# It exists because a run's own results live under build/, which
+# is ignored, which `make clean` and `wt tidy` delete without
+# asking, and which nothing preserves between productions.
+#
+# Nothing reads this back into a run. Carrying findings from one
+# production into the next wants doing where the run's identity
+# can cover it -- a committed record, or this file's hash in the
+# run id and the acceptance audit -- and until then this is a
+# record for people.
+#
+# Escalations -- defects in artifacts no stage of the run may
+# write: guidance, the source library, the tools, the workflow --
+# are written here too, from the run's whole ledger, so that the
+# decision they ask of a maintainer outlives the run directory.
+#
+# Accepted findings are true defects a lane judged not worth a
+# repair round, with the reason it judged so. Advisories are
+# defects that did not merit blocking. Both are here because a
+# verdict that dies with the run is met again by the next cold
+# read as though nobody had ever weighed it, and weighed again --
+# which is how a document in good shape spends a whole iteration
+# budget. A later evaluation reads these before it raises.
+
+standing_findings_schema = 4
+record_type = "standing-blocking-findings"
+document = "liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent"
+provider = "gemini"
+run_id = "be9bb051f9d08e1d"
+workflow = "proper-study"
+workflow_version = 20
+stage = "homily-review"
+iteration = 1
+disposition = "PASS"
+standing = 0
+accepted_count = 4
+advisory_count = 4
+observation_count = 2
+
+[[stages]]
+stage = "homily-review"
+iteration = 1
+disposition = "PASS"
+run_id = "be9bb051f9d08e1d"
+workflow = "proper-study"
+workflow_version = 20
+standing = 0
+accepted_count = 1
+advisory_count = 1
+observation_count = 0
+
+[[stages]]
+stage = "research-review"
+iteration = 4
+disposition = "PASS"
+run_id = "be9bb051f9d08e1d"
+workflow = "proper-study"
+workflow_version = 20
+standing = 0
+accepted_count = 0
+advisory_count = 3
+observation_count = 1
+
+[[stages]]
+stage = "study-review"
+iteration = 3
+disposition = "PASS"
+run_id = "be9bb051f9d08e1d"
+workflow = "proper-study"
+workflow_version = 20
+standing = 0
+accepted_count = 0
+advisory_count = 0
+observation_count = 0
+
+[[stages]]
+stage = "synthesis-review"
+iteration = 2
+disposition = "PASS"
+run_id = "be9bb051f9d08e1d"
+workflow = "proper-study"
+workflow_version = 20
+standing = 0
+accepted_count = 3
+advisory_count = 0
+observation_count = 1
+
+[[accepted]]
+stage = "homily-review"
+id = "HOM-004"
+severity = "accepted"
+location = "src/gemini/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/sections/20-homily.tex:7; src/gemini/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/sections/21-homily-note.tex:10; src/gemini/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/research/production-review.md:280"
+problem = "Three settled iteration-0 sentences compress Matt. 11:5 inaccurately around its sixth and final clause ('the poor have the gospel preached to them'): sections/21-homily-note.tex:10 describes Matt. 11:5-6 as 'right after six healings ending with the dead rising again, Jesus adds, \"And blessed is he that shall not be scandalized in me\"' (matching research/production-review.md:280, 'six messianic healings culminating in the dead rising again'), and sections/20-homily.tex:7 follows the verbatim quote of all six clauses of Matt. 11:5 with 'Right after naming the raising of the dead, he adds one startling line...'. In Matt. 11:5, 'the dead rise again' is the fifth sign rather than the last; the sixth sign ('the poor have the gospel preached to them') is preaching the Gospel to the poor rather than a bodily healing and stands directly between 'the dead rise again' and the beatitude of v. 6."
+required_result = "If the homily is next substantively revised, revise sections/21-homily-note.tex:10 (and research/production-review.md:280) to 'right after six messianic signs culminating in the dead rising again and the poor hearing the gospel' (or 'five works of healing and raising the dead followed by preaching the gospel to the poor'), and tighten sections/20-homily.tex:7 to 'Right after naming the raising of the dead and the gospel preached to the poor, he adds one startling line: \"And blessed is he that shall not be scandalized in me.\"'"
+accepted_because = "All three sentences sit in settled iteration-0 prose untouched by iteration 1; repairing them would spend an extra authoring and review round on one compressed transition phrase; and no reader or listener is misled because sections/20-homily.tex:7 quotes all six clauses of Matt. 11:5 verbatim in exact canonical order in the immediately preceding sentence and the exegetical argument on Matt. 11:6 stands unaffected."
+
+[[accepted]]
+stage = "synthesis-review"
+id = "SYN-009"
+severity = "accepted"
+location = "src/gemini/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/sections/12-concise-themes.tex:15, 31, 33; sections/14-concise-apparatus.tex:6, 16"
+problem = "Three brief clauses in sections/12-concise-themes.tex name early sacramentary provenance for the three Roman orations ('comes unchanged from the Old Gelasian and Gregorian Sacramentaries' on line 15, 'takes up that plea from the Gelasian and Gregorian Sacramentaries' on line 31, and 'In the Gregorian Postcommunion' on line 33), supported by H. A. Wilson's 1894 Gelasian and 1915 Gregorian editions in sections/14-concise-apparatus.tex:6, 16. Under guidance/liturgy/propers-three-documents.md (D12, 'The formulary is a compilation'), early lectionary and sacramentary history belongs only in the expansive study and never in the concise study or homily; line 31 also omits the Old Gelasian wording difference (tuae nobis indulgentiae succurre praesidiis vs. Gregorian/1962 tuis nobis succurre praesidiis) that propers/verified.md and sections/03-detailed-commentary.tex:58 record."
+required_result = "If the concise study is next substantively revised, remove the early Gelasian and Gregorian sacramentary provenance phrases from sections/12-concise-themes.tex:15, 31, 33 and drop the corresponding Wilson 1894 Gelasian and 1915 Gregorian references from sections/14-concise-apparatus.tex:6, 16 while preserving two-page fill on pages 3-4 and settled 12-page pagination."
+accepted_because = "The clauses sit in settled prose untouched by iteration 2 (and removing the matching citations requires editing out-of-scope sections/14-concise-apparatus.tex and re-balancing tightly filled pages 3-4 and 12), no other Sunday's Mass or sacramentary-list displacement narrative is introduced, and the reader is not misled: the Collect is verbatim in both sacramentaries, the Postcommunion stands in the Hadrianum, and the Secret clause accurately states only that it 'takes up that plea' without claiming identical Gelasian wording."
+
+[[accepted]]
+stage = "synthesis-review"
+id = "SYN-010"
+severity = "accepted"
+location = "src/gemini/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/sections/12-concise-themes.tex:5"
+problem = "The opening sentence states 'Every chant of the Second Sunday of Advent (Dominica secunda Adventus) greets Sion and Jerusalem with gladness,' tightening sections/01-opening.tex:4 ('rings with the gladness of Sion awaiting her King') into a literal overstatement: the Offertory (Deus, tu conversus, Ps. 84:7-8) addresses God in supplication for revival and mercy without naming or greeting Sion or Jerusalem, the Alleluia (Ps. 121:1) names the house of the Lord rather than Sion or Jerusalem, and the Gradual (Ps. 49:2-3a) proclaims God's manifest coming out of Sion rather than greeting Sion."
+required_result = "If sections/12-concise-themes.tex is next revised, replace 'Every chant of the Second Sunday of Advent (Dominica secunda Adventus) greets Sion and Jerusalem with gladness' on line 5 with accurate wording such as 'From entrance to Communion, the chants of the Second Sunday of Advent (Dominica secunda Adventus) ring with the gladness of Sion and Jerusalem'."
+accepted_because = "The sentence is settled opening prose untouched since iteration 0/1, repairing it would touch settled two-page front matter for one opening phrase, and no reader is misled because the actual wording of all five chants stands directly on page 1 (sections/10-concise-inventory.tex) and across the immediately following subsections of sections/12-concise-themes.tex."
+
+[[accepted]]
+stage = "synthesis-review"
+id = "SYN-011"
+severity = "accepted"
+location = "src/gemini/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/sections/13-concise-commentary.tex:86"
+problem = "Three minor compression slips stand in one settled paragraph: (1) after lines 82-84 expound Interpretation III on Ps. 84, line 86 moves to Interpretation I's reading of the Secret and Trinity Preface without marking 'In the first interpretation,' before the next sentence marks 'In the second interpretation,'; (2) 'That echoes Aquinas on Isaiah 30:27 and bars worldly ease' adds 'and bars worldly ease' to the Secret even though neither the Latin Secret (propers/verified.md:136) nor sections/04-lane-cross-scandal.tex:36 makes that claim of the Secret; and (3) 'the Offertory prays as one plebs tua (\"thy people\") where Augustine (§ 12) binds \"mercy and truth\" to Gentiles and Jews' compresses 'in the very psalm where St. Augustine (Enarr. in Ps. LXXXIV, § 12)' (sections/05-lane-praising-city.tex:34, on Ps. 84:11) so that § 12 reads closely beside v. 7's plebs tua."
+required_result = "If sections/13-concise-commentary.tex is next revised, mark the first sentence of line 86 explicitly as the first interpretation, remove 'and bars worldly ease' from the Secret clause (preferring 'agrees with Aquinas on Isaiah 30:27' over 'echoes'), and clarify 'in the same psalm where Augustine (§ 12, on v. 11) binds \"mercy and truth\" to Gentiles and Jews'."
+accepted_because = "Line 86 is settled prose untouched by iteration 2 within a tightly settled 12-page layout, no Father is misattributed, the comparative table at sections/13-concise-commentary.tex:103 explicitly assigns the Secret (Aquinas, Is. 30:27) and Trinity majesty to Interpretation I, and sections/13-concise-commentary.tex:36 and 82 already distinguish Augustine's Ps. 84 §§ 8-9 (vv. 7-8) from § 12."
+
+[[advisories]]
+stage = "homily-review"
+id = "HOM-005"
+severity = "advisory"
+location = "src/gemini/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/sections/20-homily.tex:17, 25"
+problem = "Three small phrasing blemishes sit in the revised paragraphs of the spoken body without impairing single-hearing clarity or source fidelity: (1) on line 17, consecutive sentences reuse the pronoun 'he' for two different subjects ('Writing to Jewish and Gentile Christians in Rome, he [St. Paul] explains that Christ confirmed the promises sworn to the fathers so God might be proved true. Upon the nations, who held no prior pledge, he [God/Christ] poured out sheer mercy'); (2) on line 25, 'Between his first coming in flesh and weakness and his last in glory and majesty, St. Bernard speaks of a hidden middle coming in spirit and in virtue' attaches the prepositional opening syntactically to 'St. Bernard speaks' rather than to the middle coming; and (3) also on line 25, 'store God's word in memory like stale bread left in a cupboard' compresses St. Bernard's image in Sermon V sec. 2 (material bread kept in a cupboard grows stale, rather than already-stale bread being stored there)."
+required_result = "If sections/20-homily.tex is next revised, replace the second 'he' on line 17 with 'God' ('Upon the nations, who held no prior pledge, God poured out sheer mercy'), reorder sentence 2 on line 25 so the prepositional phrase modifies the middle coming ('St. Bernard speaks of a hidden middle coming in spirit and in virtue between Christ's first coming in flesh and weakness and his last in glory and majesty'), and tighten sentence 4 on line 25 to 'Bernard warns us not to store God's word in memory like bread left in a cupboard to grow stale.'"
+
+[[advisories]]
+stage = "research-review"
+id = "RES-016"
+severity = "advisory"
+location = "src/gemini/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/research/interpretations.md:87"
+problem = "In Interpretation 2's Gradual summary bullet, line 87 summarizes Ps 49:5 as sealing the covenant 'not in nationalistic animal sacrifice alone (Hos 6:6, Augustine sec. 12) or by mere bloodline, but in the New Covenant ratified in Christ's sacrifice (Bellarmine, Aquinas)'. In the verified witness (src/sources/works/robert-bellarmine/commentary-on-the-book-of-psalms/editions/2026-09-05-osullivan-ecatholic2000/artifacts/historical-text-357551e1/text.txt, line 1827), St. Robert Bellarmine on Ps 49:5 defines the saints as faithful members of God's Church 'whether enrolled therein by circumcision or by baptism' and explains super sacrificia strictly by the Hebrew idiom as an engagement 'ratified by sacrificing to him' (whereas contrasting the New Testament over Old Testament sacrifices belongs to St. Thomas Aquinas's second exposition in src/sources/works/thomas-aquinas/opera-omnia-volume-14/editions/1863-parma/artifacts/ia-complete-ocr-02c6dc25/aquinas-parma14.txt, lines 54649-54653). This does not block because research/scope.md:70, research/interpretations.md:79, 166, and standing study finding STU-003(4) already state Bellarmine's exact Hebrew covenant-by-sacrifice reading and contrast it explicitly with Augustine's comparative sense."
+required_result = "If research/interpretations.md is next revised, tighten line 87 so Bellarmine is credited strictly with the Hebrew covenant-ratified-by-sacrifice idiom (covering the faithful of both circumcision and baptism) while the comparative New-Covenant-over-animal-sacrifices exposition is attributed specifically to Aquinas alongside Augustine's Hos 6:6 reading."
+
+[[advisories]]
+stage = "research-review"
+id = "RES-017"
+severity = "advisory"
+location = "src/gemini/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/research/interpretations.md:19, 24"
+problem = "Two Patrologia Latina column ranges in Interpretation 1 lag behind the tightened bounds already verified in research/scope.md, research/source-bindings.toml, and research/source-dispositions.toml: line 19 cites St. Hilary of Poitiers Comm. in Matthaeum cap. XI secs. 1-9 as 'PL 9 cols. 979-982', whereas src/sources/works/jacques-paul-migne/patrologia-latina-volume-9/editions/1844-paris/artifacts/ia-djvu-text-db389fea/pl-9-djvu.txt (lines 77496-77892) spans cols. 978-981 for secs. 1-6 and extends through col. 983 for secs. 7-9 (accurately stated at research/scope.md:72, research/source-bindings.toml:568, and research/source-dispositions.toml:1124); line 24 cites St. Jerome Comm. in Isaiam Lib. IX-X, cap. XXX as 'PL 24 cols. 357-367', whereas src/sources/works/jacques-paul-migne/patrologia-latina-volume-24/editions/1865-paris/artifacts/ia-djvu-ocr-7be28ebd/pl-24-1865-djvu.txt (lines 24330-24944) closes cap. XXX and opens cap. XXXI in col. 366 (accurately stated at research/scope.md:67, research/source-bindings.toml:455, and research/source-dispositions.toml:595)."
+required_result = "If research/interpretations.md is next revised, update line 19 to 'PL 9 cols. 978-981 [secs. 1-6], framing secs. 7-9 through col. 983' (or 'PL 9 cols. 978-983') and line 24 to 'PL 24 cols. 357-366'."
+
+[[advisories]]
+stage = "research-review"
+id = "RES-018"
+severity = "advisory"
+location = "src/gemini/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/research/source-bindings.toml:504"
+problem = "The binding context for St. John Chrysostom Homilies XXXVI and XXXVII on Matthew (artifact.nicene-and-post-nicene-fathers.series-1-volume-10.ccel-web-2026-09-17.ccel-text-adb8f1c9) states 'explicitly refuting the underworld-precursor and pious-hesitation views of Matt 11:3'. In the verified text (src/sources/works/nicene-and-post-nicene-fathers/series-1-volume-10/editions/2026-09-17-ccel-web/artifacts/ccel-text-adb8f1c9/source.txt, lines 22585-22612 and 22688-22797), Chrysostom explicitly refutes personal doubt or prison timidity in John and the view that John was ignorant of the Passion and asked about Christ's descent into hell, not St. Ambrose's distinct pious-hesitation formulation (non fide, sed pietate dubitavit, Exp. in Lucam V.98). This does not block because research/scope.md:72 and research/interpretations.md:67 already describe Chrysostom's refutation accurately."
+required_result = "If research/source-bindings.toml is next updated, revise line 504 from 'the underworld-precursor and pious-hesitation views of Matt 11:3' to 'personal doubt/timidity in John and the underworld-precursor view of Matt 11:3'."
+
+[[observations]]
+stage = "research-review"
+location = "src/gemini/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/research/interpretations.md:61, 66-68, 88, 103, 111, 124, 131, 141, 165, 169; research/scope.md:67, 71-72; research/source-bindings.toml:520, 568; research/source-dispositions.toml:595, 1111"
+note = "Both parts of upstream study-review blocking finding STU-001 (St. Augustine Sermon 66 on Matt 11:3 and St. Hilary of Poitiers Tractatus in Psalmum CXXI secs. 1-10 on Ps 121:1) and prior research-review iteration 3 advisory RES-015 (St. Jerome Comm. in Isaiam Lib. IX-X, PL 24 cols. 357-366) are completely repaired and independently verified against their primary witness artifacts."
+
+[[observations]]
+stage = "synthesis-review"
+location = "src/gemini/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/generated/scriptural-date-location-page.tex; src/gemini/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/research/chronology-table.tex"
+note = "Independent passage-to-context/date lookup on the rendered Page 2 orientation-v3 table succeeds cleanly on one physical page (Gradual Ps. 49:2-3, 5 -> composition before c. 165 B.C., prophetic referent Nativity in Bethlehem c. B.C. 7-3; Introit Ps. 79:2 -> before c. 165 B.C.; Offertory Ps. 84:7-8 -> Korahite collection c. 740-536 B.C.; Alleluia Ps. 121:1 -> before c. 165 B.C.; Introit Is. 30:30 -> Isaias ministry in Judah and Jerusalem B.C. 740-701; Communion Bar. 5:5, 4:36 -> final formation last two centuries B.C.; Gospel Matt. 11:2-10 -> narrated event unresolved, Semitic Matthew Palestine c. A.D. 40-68, Catholic critical Greek Matthew Antioch suggested post-A.D. 70; Epistle Rom. 15:4-13 -> A.D. 57-58). Three residual limits belong to the shared chronology projection rather than this synthesis: the Introit row cites only Is. 30:30 (from the Missal marginal citation) rather than centonized Is. 30:19, 29-30; Matt. 11:2-10 leaves the narrated event unnamed and unlocated beyond 'Date unresolved'; and Rom. 15:4-13 and Bar. 5:5, 4:36 omit writer/recipient location."
