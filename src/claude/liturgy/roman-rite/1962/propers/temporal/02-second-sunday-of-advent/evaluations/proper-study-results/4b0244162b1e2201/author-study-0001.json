@@ -1,0 +1,40 @@
+{
+  "artifact_path": "src/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/main.tex",
+  "disposition": "PASS",
+  "finding_dispositions": [
+    {
+      "id": "STU-001",
+      "note": "Rewrites (1)-(4) adopted. The other sweep sentences named in the finding, plus similar unflagged ones, are deleted or restated as a marked inference with its words. Examples of the unflagged ones: lane 2's Gradual saints placed in Paul's argument, lane 2's Acts 15:9 juxtaposition (now joined by the shared verb), lane 3's Jerome/Augustine 'under other names' and Augustine/Bellarmine join. Lane 4's 'Messengers in the Mass' subsection is dissolved. The Epistle and Alleluia sit after Gregory's counsel as a comparison drawn in the study's voice; the rest are plain clauses.",
+      "outcome": "repaired"
+    },
+    {
+      "id": "STU-002",
+      "note": "Rewrites (1)-(5) and (7) adopted. 'Page images' was also removed from the text-control sentence. The References cite PL 15/36-37/76 in place of website provenance, and Corpus Thomisticum with Enrique Alarcon. The Douay-Rheims is cited as Challoner's revision (1749-1752), not collated with a single printing, because its edition record names no one printing. The generated Scriptural Date and Location appendix still prints 'Project Gutenberg eBook 1581'. It comes from the shared chronology corpus and is not study-owned.",
+      "outcome": "repaired"
+    },
+    {
+      "id": "STU-003",
+      "note": "Durandus VI.4 is reported as his two alternatives, with no link to Gregory or the Gospel. Rupert's fire sentence is deleted. All remaining Rupert, Durandus and Honorius citations were rechecked against the PL 170 and Lyon 1612 texts and scope.md: Durandus on the Introit is now his own, not 'the same' as Jerome and Augustine; Rupert's Communion-Postcommunion join is his own, without his Lk 21 Gospel; Honorius's 'hears them this way' is reworded and his duplicate Communion clause removed.",
+      "outcome": "repaired"
+    }
+  ],
+  "iteration": 1,
+  "notes": [
+    "Advisories: STU-004, STU-006 and STU-007 were applied as proposed. STU-005: Durandus is cited as VI.4 in the text, and as VI.4, fol. 262 (Lyon 1612, vol. 2) in the References. The folio was counted from the optical text's running heads, between the registered fol. 258 leaf and the fol. 264 head; no page image was fetched. Rupert III.3 is cited as PL 170 cols. 58-60, from the registered cols. 57/58 leaf and the next column head.",
+    "Checks: tpt document-types refresh --check (current); _proper_study.py check, content/research/source with presentation, format, authority, orientation-v3 and source-dispositions (pass); check-content-preflight, research edition, all checks plus provenance-matches-run (pass); tpt web-edition probe into build/tpt-runs/4b0244162b1e2201/artifacts/author-study-1/web-probe (exit 0); make check-metadata, check-proper-components, check-generated-documents-current (pass). make check-document-schemas stops at prepare-browser-data with 'browser product inputs changed', the sealed-cache condition the host notes describe; browser-products record was not run.",
+    "Author proof: pdfLaTeX x3 with a stub revision stamp under workers/author-study-1/pdf. 30 physical pages, no error, undefined reference or overfull box. The only cross-reference to the generated appendix is the titled \\hyperref; it renders as 'Scriptural Date and Location' in both the PDF and the web probe, not as a number.",
+    "Unchanged: research records, appointed texts, settings, comparison, proper-components.toml and publication.toml. The lane author lists still match the citations: lane 4 now cites Augustine (121.2) and Durandus (reported correctly).",
+    "Shared defect for its owner: the generated Scriptural Date and Location appendix prints 'The Holy Bible, Douay-Rheims (Challoner revision), Project Gutenberg eBook 1581' in its source notes. That is website provenance on a reader-facing surface (editorial.md). Owner: the chronology corpus / document-type appendix generator."
+  ],
+  "paths_to_commit": [
+    "src/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/sections/20-forerunner-unto-death.tex",
+    "src/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/sections/30-gentiles-glorify-for-mercy.tex",
+    "src/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/sections/40-hidden-then-manifest.tex",
+    "src/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/sections/50-angel-before-thy-face.tex",
+    "src/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/sections/90-apparatus.tex",
+    "src/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/research/production-review.md",
+    "src/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/generation-metadata.tex"
+  ],
+  "stage": "author-study",
+  "summary": "Repaired the expansive study for study-review 0. The four interpretations' closing sweeps now give each lightly touched text a plain clause, with an author's comment only where he makes one. The study's own links are stated once, in its own voice, with the words they rest on. Every element is still engaged in every interpretation, and the Introit gained a clause in the first and fourth. Durandus's two glosses on the Gradual verse (VI.4) and Rupert's glosses are reported as they stand. The scope appendix and References are restated as edition citations. Advisories STU-004 to STU-007 are cleared."
+}

@@ -1,0 +1,20 @@
+{
+  "artifact_path": "src/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/main.tex",
+  "disposition": "PASS",
+  "finding_dispositions": [
+    {
+      "id": "STU-001",
+      "note": "All four closing paragraphs are removed and their texts placed inside the arguments, with distinct words per lane and the joins marked as the study's. Lane 1 now omits the Offertory, Alleluia and Communion and lane 4 omits the Secret, where nothing in the lane bears on them; research/production-review.md records this.",
+      "outcome": "repaired"
+    },
+    {
+      "id": "STU-008",
+      "note": "Honorius's Offertory words and Collect gloss are given as PL 172 col. 728 prints them. 'Thy people shall rejoice in thee' now appears only as the Missal's words, joined by the study to Rom 15:10.",
+      "outcome": "repaired"
+    }
+  ],
+  "iteration": 2,
+  "notes": "Files to commit (all under src/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/): sections/20-forerunner-unto-death.tex, sections/30-gentiles-glorify-for-mercy.tex, sections/40-hidden-then-manifest.tex, sections/50-angel-before-thy-face.tex, sections/60-comparison.tex, sections/90-apparatus.tex, proper-components.toml (lane authors: Schuster added to lane 4, Bellarmine removed from lane 4, Augustine removed from lane 1), research/production-review.md (iteration-2 entry; STU-011 corrected in place in the iteration-0 entry), generation-metadata.tex (iteration-2 contribution line). main.tex and generated/ are unchanged (refresh --check: current). Web probe: build/tpt-runs/4b0244162b1e2201/artifacts/author-study-2/web-probe. Author proof (not a cold print review): .scratch/run03/workers/author-study-2/proof/main.pdf, 31 pages. Shared defects reported earlier still stand: the Project Gutenberg label in the generated appendix (owner: the chronology corpus and appendix generator) and print-document refusing while synthesis.tex is absent. New Schuster quotations (pp. 324-325 on the Introit's psalm, the Offertory and the Communion) were read in the tracked vol. 1 machine text (isidore-machine-text-e78f3515), inside the research's bound locus pp. 323-325; they avoid his Postcommunion description, which fits a different prayer.",
+  "stage": "author-study",
+  "summary": "Repaired the expansive study against study-review 1. STU-001: no interpretation ends in a closing paragraph of leftover texts any more. Each lightly touched text now sits in the subsection whose argument it bears on, quoted in its own words, with a named author's comment where one was read and the study's join marked once as the study's. No lane repeats another's quotation and gloss of the Secret, Communion, Postcommunion or Offertory. The reviewer's rewrites (1)-(4) are adopted. Lane 1 no longer mentions the Offertory, Alleluia or Communion, and lane 4 no longer mentions the Secret, because no witness of those lanes speaks of them and no join that serves their arguments was found. The production record says so. STU-008: Honorius's Offertory words (Deus, tu conversus vivificabis nos) and his Collect gloss ('that their hearts may be prepared as ways for Christ') are corrected against the PL 172 OCR. Advisories STU-009 to STU-012 are cleared. The comparison's Offertory paragraph and the lane author lists are updated to match. All source, component, preflight and provenance checks pass, the web probe converts cleanly, and an author pdfLaTeX proof runs to 31 pages with no errors."
+}

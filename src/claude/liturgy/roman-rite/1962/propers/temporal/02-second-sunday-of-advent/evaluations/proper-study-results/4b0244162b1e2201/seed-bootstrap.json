@@ -1,0 +1,20 @@
+{
+  "bootstrap_version": 1,
+  "instructions": "EXECUTION POLICY: PROGRAM GATE\n\nThis stage is run by tpt. Do not start any subagent for it.\n\n1. This stage is a program gate. No AI worker runs it.\n2. Run: tools/tpt proper-study liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent advance 4b0244162b1e2201 --run-gate\n3. Follow the next packet tpt emits.\n4. Stop only at ACCEPTED or BLOCKED.",
+  "iteration": 0,
+  "normalized_args": {
+    "audience": "adult parish assembly",
+    "date": "2026-12-06",
+    "proper": "liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent",
+    "provider": "claude",
+    "research_handoff": "none"
+  },
+  "packet_hash": "a2671274c4d56ce28b0f51845bd5df15867214e180d7f2aa020815f06942a7ff",
+  "packet_path": "build/tpt-runs/4b0244162b1e2201/packets/scope-gate-0000.txt",
+  "repo_commit": "8a0c44c6bba7ae69451f5f1f5453a0fe20556f72",
+  "run_id": "4b0244162b1e2201",
+  "stage": "scope-gate",
+  "workflow_digest": "81d5ea24d5b46f918fcf703ca2c7f13dd9b7154fa34b674219fac23785449f64",
+  "workflow_id": "proper-study",
+  "workflow_version": 20
+}

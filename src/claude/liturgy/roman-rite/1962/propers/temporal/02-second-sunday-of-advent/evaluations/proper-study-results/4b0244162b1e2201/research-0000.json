@@ -1,0 +1,35 @@
+{
+  "artifact_path": "src/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/research/scope.md",
+  "disposition": "PASS",
+  "iteration": 0,
+  "notes": [
+    "Commit the paths listed. Nothing else in the checkout was intentionally changed. The one exception is the next note.",
+    "UNINTENDED WRITE, for the driver to decide: running scripts/build_profile_contract_manifest.py without --check (meant as a dry run) regenerated src/sources/chronology/profile-contract-rereview-manifest.tsv from 575 to 582 lines. It now folds in the base's existing drift (the First Sunday's corpus change, 575 vs 578) and this stage's event and binding. It is a deterministic, current derivation: --check passes, and test_chronology RemediationTests pass with it. It is not in `paths`. Recommended: restore it from HEAD, as the 01 leaf left it, unless you choose to commit the current derivation.",
+    "ACCIDENTAL EXPOSURE: an unscoped rg with an empty path variable printed lines from src/gemini/.../pc-s01-first-sunday-of-advent-year-b/... and workflows/reviews/gpt-*/CYCLES.md. They were not opened or read further, and nothing in these records rests on them. Disclosed in research/scope.md 12 without paths.",
+    "Retrieval receipts for source-registration. Every source used is already registered; each fetch matched its registered SHA-256 and byte length. Kept in <worker-scratch>/workers/research-0/dl/: pustet1862.pdf (363d6fc3f556bf596f3b56d4efcb7be849b7e9904304ba886b7977c39e8f7474, 102,880,787 B, with pustet1862.headers); mame1922.pdf (9873693a2937c6a573ed050351b30c545b7464b87b06390785e504fb0aac7005, 51,720,493 B); lasance1945.pdf (6cf3c3d01b853bc4a35c1cc9b0a4e54a0489a5ccf5d9a742bb681ac10608ce70, 75,268,976 B); lefebvre1925.pdf (28c9046c5acfa19297ab9aeaa14ac4f8d8fcffab1307b51215b94fa4ca6172a2, 46,410,818 B); pl26.pdf (0d889bd6856adae5240b240a56a3717f278d1abf5aad26b03c53fe686a0245e4, 63,426,233 B); pl24.pdf (e55e8bd27f2609985fe45f25ffe65333378fb55f24e7bb3bd804701c2a437c44, 67,109,688 B); ce8.pdf (ac62a7caf68e119219ca1d6fc930e7ccfcb4b335b5c26a4ac87ce288350a86a2, 135,877,116 B, with ce8.headers and ce8.sha256). The 1962 facsimile used is the resolve-context copy, <worker-scratch>/workers/resolve-context-0/dl/missale62.pdf (648fdb8fe830ed65a08aa4a95de6f94424c533ddf2398c8fc26b18735fd3518a, 82,815,941 B, re-hashed and matched).",
+    "Other scratch evidence: <worker-scratch>/workers/research-0/img/ (page renders and crops: c62-* 1962, pustet-*/p400-091 Pustet, mame-*/m400-0120 Mame, las-* Lasance, lef-0373 Lefebvre, pl24-*/pl26-* Migne, ce8-* Catholic Encyclopedia); pulls/ (the four text pulls in propers/retrieved.txt); discover/ (uncapped commentary-work-index discover for 16 passages and formulary-advent-2.txt); fps.txt and fps2.txt (fingerprints); build/ (generator scripts for retrieved.txt and source-bindings.toml).",
+    "Offertory settled: the Pustet 1862 page image reads 'convertens'; Mame 1922 reads 'conversus' and is the Offertory's public-domain antecedent. The Latin of all ten elements is publishable (propers/verified.md). research/context.md was corrected in place, in three marked spots.",
+    "Chronology: added the narrated event life-of-christ.embassy-of-john-from-prison (Maas, CE 8 p. 380, A.D. 27 derived), its Matt 11:2-19 binding and an orientation setting. coverage.tsv was rebuilt. validate, build and check pass; the leaf's record and annotations are current (--check).",
+    "Shared-record defects, reported and not repaired (research/scope.md 11): (1) the Latin provenance ledger has no advent-2 rows for the Introit, Epistle, Gradual, Alleluia, Gospel, Offertory or Communion; (2) the station control does not cover Advent II (from context); (3) formulary-loci.yaml has no advent-2 locus (candidates: Rupert III.3, Sicard V.2, Durandus VI, Schuster I pp. 323-325); (4) proper-chronology loci takes the Introit as Isa 30:30 only; (5) the corpus's prophetic-referent binding of Ps 17 and 49 to the Nativity conflicts with the checked reception of Ps 49:3 as the second coming; (6) no traditional-attribution row reaches the Asaph psalms (49, 79) or the sons-of-Core psalm (84).",
+    "Tests: source-library validate passes. The chronology unit tests show failures that do not come from this stage: test_published_v1_leaves_regenerate_byte_identical gives the same digest with this stage's corpus change removed; the quoted-basis failure is in life-of-christ.prophecies-in-the-temple-lucan-account; the attribution-scope failure is Ps 22, 24 and 62; the anchor-context seal failure is CE vol. 4. The new event passes the quoted-basis survey.",
+    "Readings in research/interpretations.md: (1) forerunner-unto-death (Gregory, Jerome, Hilary, Ambrose; Chrysostom's dissent kept); (2) gentiles-glorify-for-mercy (Chrysostom, Jerome, Ambrose, Augustine); (3) hidden-then-manifest (Augustine, Jerome; Bellarmine confirming); (4) angel-before-thy-face (Gregory, Chrysostom, Ambrose)."
+  ],
+  "paths": [
+    "src/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/propers/retrieved.txt",
+    "src/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/propers/verified.md",
+    "src/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/research/context.md",
+    "src/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/research/scope.md",
+    "src/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/research/interpretations.md",
+    "src/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/research/source-bindings.toml",
+    "src/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/research/review-dependencies.toml",
+    "src/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/research/chronology.toml",
+    "src/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/research/chronology-annotations.tex",
+    "src/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/research/chronology-table.tex",
+    "src/sources/chronology/events.yaml",
+    "src/sources/chronology/bindings.yaml",
+    "src/sources/chronology/orientation.yaml",
+    "src/sources/chronology/coverage.tsv"
+  ],
+  "stage": "research",
+  "summary": "Verified all ten elements of the 1962 Second Sunday of Advent on page images. The Latin's basis is Pustet 1862 for nine elements and Mame 1922 for the Offertory, which reads conversus (Pustet reads convertens). Lasance and Lefebvre give the English; context.md was corrected. Wrote scope.md, which reads the reception and liturgical commentators, records the John's-question dispute, the Offertory variant and the Sicard-to-Durandus copying, and reports shared defects. Wrote four readings in interpretations.md, 60 source bindings and review dependencies. Added the Gospel's narrated event to the shared chronology corpus and regenerated the leaf's chronology records."
+}

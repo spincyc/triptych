@@ -1,0 +1,15 @@
+{
+  "artifact_path": "src/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/homily.tex",
+  "disposition": "PASS",
+  "finding_dispositions": [
+    {
+      "id": "HOM-007",
+      "note": "Sentence at 90-note.tex L83-85 deleted without replacement; Gregory entry given as 'preached to the people in Rome' at the locus; no other Sunday named in note, References or pdfsubject.",
+      "outcome": "repaired"
+    }
+  ],
+  "iteration": 2,
+  "notes": "Files to commit (leaf is untracked as a whole): sections/homily/10-homily.tex, sections/homily/90-note.tex, generation-metadata.tex, research/production-review.md under src/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/. publication.toml and homily.tex unchanged. No upstream defects found.",
+  "stage": "derive-homily",
+  "summary": "Repaired HOM-007: the note's sentence naming the Sunday and basilica under which Gregory's homily is headed, with its clause on what the speech says, is deleted and not replaced; the Gregory entry now reads 'Homiliae in Evangelia I.6, preached to the people in Rome'. The note, References and pdfsubject name no other Sunday's use of this Mass's texts. Cleared both advisories with minimal edits. HOM-008: the Epistle paragraph now opens 'Just before today's lesson St Paul writes...', with no promise and no added Chrysostom clause. HOM-009: the response keeps one figure, the hearer doing what John's disciples did for John ('go back to him and tell him what you have heard and seen'), with Gregory's invitation as its own sentence ('Then ask him to come with you to Christ'). The note's account of the response now cites Mt 11:4 and Gregory's forum, and drops Jerome and Hilary from that account. The spoken body is now 1,481 words, about 11.4 to 12.3 minutes, and the note matches. Recorded a generation-metadata contribution line and a production-review entry. homily.tex was refreshed and is unchanged. The author proof has 4 pages and the homily has no cross-references. All content checks pass: preflight on the homily edition including provenance-matches-run, _proper_study content checks on all three editions, components, document-schema, web-edition and generation-metadata."
+}

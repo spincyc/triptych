@@ -1,0 +1,346 @@
+{
+  "disposition": "CHANGES_REQUIRED",
+  "findings": [
+    {
+      "id": "HOM-001",
+      "location": "sections/homily/10-homily.tex L21 and L67",
+      "problem": "The speech's first sentence is false about the Gospel it introduces. 'St Matthew has already told us why John was in prison. Herod had bound him there because of Herodias...' Before chapter 11, Matthew says only that John 'was delivered up' (Mt 4:12, Douay). He gives the reason, Herodias, in 14:3-4, in a flashback that opens when Herod has already heard of Jesus and thinks John is risen from the dead (14:1-2). The reviewed expansive study says this correctly ('St Matthew has told of John's arrest in a single line (Mt 4:12) and keeps the reason for later', sections/10-each-element.tex L120-122). The homily reverses it. L67, 'Not long afterwards Herod sent, and beheaded John in the prison', also asserts an interval that Matthew does not give. A listener who knows the Gospel hears the preacher misstate it in his opening words.",
+      "repair_target": "homily",
+      "required_result": "Tell Matthew's order as Matthew gives it, and assert no interval he does not state. Plain rewrites: L21, 'St Matthew tells us later in his Gospel why John was in prison. Herod had bound him there because of Herodias...', or simply 'John was in prison because Herod had bound him there for Herodias' sake...'. L67, 'Later Herod sent, and beheaded John in the prison.' Keep the note's account of how Mt 14:3, 14:4 and 14:10 are used in step with the new wording.",
+      "severity": "blocking"
+    },
+    {
+      "id": "HOM-002",
+      "location": "sections/homily/10-homily.tex L56-58, L63-71, L73-82, L129-134",
+      "problem": "The speech states the scandal sharply. 'We stumble where he does for others what he does not do for us' (L64); the mockers say 'He saved others: himself he cannot save' (L65); John's prison is not opened and he is beheaded (L66-68). But the speech never says in the preacher's voice why a Christ who did not save himself is no reason to stumble. Each Father it brings in is cut off one clause before his own answer. (1) Gregory, L56-58: 'man stumbled at him over the very thing that ought to have made him still more his debtor'. On one hearing a listener cannot tell who the three pronouns him, him and his refer to. The conclusion Gregory draws from it, 'Nam tanto Deus ab hominibus dignius honorandus est, quanto pro hominibus et indigna suscepit' (I.6.1), is dropped. The reviewed study quotes it: 'the more he took on unworthy things for men' (sections/20-forerunner-unto-death.tex L63-64). (2) Ambrose, L69-71: the speech quotes the two ends of V.102, 'the cross could bring scandal even to the elect' and 'not to those two disciples of John, but to us all'. It cuts the sentence between them, 'sed nullum hoc majus divinae personae est testimonium ... quam toto unum se obtulisse pro mundo'. The study gives that sentence: 'no greater witness to the divine person ... than that one should have offered himself for the whole world' (sections/20 L118-120). (3) Chrysostom, L76-77: the paraphrase stops at 'he was not so minded'. The same paragraph of Homilies on Romans 27 (registered NPNF 11 text 8bdb50c6) goes on, 'But through looking to our good He neglected His own.' It then quotes the mockers' very words, 'He saved others, Himself He cannot save' (Mt 27:42). On v. 4 it says the Scriptures were written 'that we might not fall away'. So the speech's own witness links Rom 15:3 to Mt 27:42, yet the speech leaves the two five lines apart and unconnected. The reasoning goes missing at L80-82: 'That is the answer John was given in prison: the words of the prophets fulfilled ... and with them a blessing on whoever does not stumble.' The paragraph opened by promising to say where patience comes from, and it closes by pointing at the answer without giving it. The resurrection is never mentioned. John's death is called glorious only inside Ambrose's clause (L106-107). None of the Mass's own words of joy is heard: the Introit's 'joy of your heart', Rom 15:13's 'God of hope fill you with all joy and peace', or the Communion's 'joy that cometh to thee from thy God'. The close tells the hearer 'You cannot open his prison' and hands him the bare beatitude (L132-134). The homily criterion requires concrete pastoral fruit and hope. The profile requires a movement 'through understanding toward conversion and hope', and the Homiletic Directory adds the Paschal mystery. The speech gives the fruit but leaves its hope unstated, and a sufferer sent to Christ by this response is offered a warning without the reason for the blessing.",
+      "repair_target": "homily",
+      "required_result": "State once, in the preacher's own plain words, why the death that scandalizes is the ground of the blessing and not a reason to stumble. Use what the reviewed study already gives at these loci: Gregory I.6.1 on the author of life who died for men, who is the more to be honoured the more he bore unworthy things for us; and Ambrose V.102, that nothing witnesses more to his divinity than that one offered himself for the whole world. If Chrysostom's next sentence on Rom 15:3 ('through looking to our good He neglected His own') is used, record it at Hom. in Rom. 27 in the note. Rewrite L56-58 so a listener can tell who stumbles at whom. Let the close say, once, what the blessing holds for one whose prison is not opened, from words the speech or the Mass already supplies: Ambrose's glorious passion and 'immortal glory' (V.103, in the study at sections/20 L214-215), Rom 15:13, or the Communion's joy at the Mass the people are about to share. Add no second response. Plain rewrites: (a) L56-58: 'It seemed foolish to men, Gregory says, that the author of life should die for them. Yet that death for us is the very thing that should have made us his debtors: the more he bore unworthy things for us, the more he is to be honoured.' (b) L69-71: 'St Ambrose, preaching on the same scene in St Luke, says that the cross could bring scandal even to the elect. Yet nothing shows more plainly that he is God, Ambrose says, than this: that one man offered himself for the whole world. And that answer was given \"not to those two disciples of John, but to us all.\"' Bring the note's loci into line with any clause newly used.",
+      "severity": "blocking"
+    },
+    {
+      "id": "HOM-003",
+      "location": "sections/homily/90-note.tex L23-24, L29-30, L41-42, L52-69, L84-85; homily.tex L9 (the [document.homily] pdfsubject in publication.toml)",
+      "problem": "The note is printed and read. It carries production, repository and review vocabulary that editorial.md ('Use the reader's words') keeps out of every reader-facing surface, notes and References included. (1) L23-24, 'a plain count with comments and markup removed': this is repository mechanics. (2) L29-30, 'The homily joins the first and fourth ...', and L84-85, 'the joining of Ambrose's reeds to the Collect's Excita': 'join' is named production vocabulary. (3) L41-42, 'Gregory and Ambrose carry both': this is the manifest's carrying_authors term. (4) L52-69, the run-in 'What the text changes.': it labels the homily's own rhetorical machinery. The paragraph reports the profile's text-substitution test to the reader as a verdict, 'With unrelated readings the argument does not survive' (L67-68). The profile places that identification in the production audit, and research/production-review.md already holds it (Derive-homily, 'What the text changes'). (5) homily.tex L9 (from publication.toml), \"the cross's 'He saved others' and St Ambrose's answer 'to us all'\": this credits Ambrose with answering Mt 27:42, a verse he does not discuss. His 'to us all' (V.102) is about Christ's reply to John. The pattern recurs through the note, so under the review fragment it blocks.",
+      "repair_target": "homily",
+      "required_result": "Rewrite each instance in the reader's words, and keep the review-test verdict in research/production-review.md, not in the note. Plain rewrites: (1) '1,435 words as printed'. (2) 'The homily draws on the first and fourth of the expansive study's four interpretations', and 'setting Ambrose's reeds beside the Collect's Excita is the preacher's own'. (3) 'Gregory and Ambrose contribute to both'. (4) Drop 'With unrelated readings the argument does not survive:' and either keep a plain statement of the texts each step rests on, or remove the paragraph, since the audit holds it. A run-in such as 'The textual basis.' names what the material is, if one is kept. (5) In the pdfsubject, \"St Ambrose's 'not to those two disciples of John, but to us all'\". After editing publication.toml, regenerate homily.tex with tools/tpt document-types refresh.",
+      "severity": "blocking"
+    },
+    {
+      "id": "HOM-004",
+      "location": "sections/homily/10-homily.tex L99-107 (and the attribution tags of L84-97)",
+      "problem": "The paragraph on 'more than a prophet' and the angel strings four glosses, each handed to a name, without a step of the preacher's own between them: 'A prophet, Gregory says, foretells ...; John also pointed him out. And the word angel, he explains, means a messenger. St Ambrose says that John did not change the pattern of justice ... The Lord, he says, sets John before us to imitate ...'. 'The pattern of justice' renders justitiae formam word for word, and a parish listener cannot work out what it means. Across the speech, some two dozen speech tags ('Gregory says', 'he says', 'he explains', 'Chrysostom observes') fall in 1,435 words, five of them in L84-97. Elsewhere the preacher does carry the argument (L37-48, L63-68, L109-116, L129-134), so this is one paragraph, not the whole speech, and it does not block.",
+      "required_result": "Give at least one step of L99-107 in the preacher's voice, name the Father once for each point, and translate the calque. Plain rewrites: 'A prophet foretells what is to come. John did more, Gregory says: he pointed to the one he had foretold, standing before him. That is why Christ gives him Malachi's word angel, which means messenger, one sent ahead with news.' And: 'Ambrose says that not even the fear of death made John change the just life he had lived.'",
+      "severity": "advisory"
+    },
+    {
+      "id": "HOM-005",
+      "location": "sections/homily/10-homily.tex L118-122, L59-61, L103-107, L65",
+      "problem": "A few sentences are accurate to their sources but hard to hold on one hearing. (1) L118-122 runs to 51 words: 'Each of you' is separated from its predicate, 'is truly an angel', by some forty words of conditions. (2) L59-61 runs to 40 words: it embeds Christ's 'I do wonderful things...' and then turns without a break to 'and so men must take great care'. (3) L103-107 is a 39-word chain ending in 'by going before him in a glorious passion'. (4) L65, 'On the cross the chief priests said of him', can be heard as placing the chief priests on the cross. The speech is otherwise well paced (about 19 words a sentence), so these are isolated.",
+      "required_result": "Split or reorder each so that it carries one idea a listener can hold, without changing source or attribution. Plain rewrites: (1) 'Each of you can be an angel too, Gregory says, as far as you are able and as far as grace from above has been given you. Whenever you call a neighbour back from wickedness, urge him to do good, or warn one who goes astray of the eternal kingdom or the punishment, you are truly an angel.' (4) 'While he hung on the cross, the chief priests said of him...'. Keep the note's 'paraphrased closely' labels true to the new wording.",
+      "severity": "advisory"
+    },
+    {
+      "id": "HOM-006",
+      "location": "sections/homily/90-note.tex L23-25 and L110-112",
+      "problem": "Two small slips in the note's review facts and loci. (1) 'about 11.0 to 11.9 minutes at an unhurried 120 to 130 words a minute': 1,435 / 120 = 11.96, so the upper figure is 12.0, not 11.9. (2) The list of verses 'told in the speech's own words' omits two. 'John wore camel's hair' (L93) is Mt 3:4, which Gregory also cites at I.6.3. 'saw Jesus coming to the Jordan' (L30) is Gregory's 'venientem ad Jordanis baptisma' (I.6.1) for Jn 1:28-29; the note records only Jn 1:29b as quoted.",
+      "required_result": "Give the pace as 'about 11.0 to 12.0 minutes'. Add Mt 3:4, and Gregory I.6.1's 'venientem ad Jordanis baptisma' (or Jn 1:28-29), to the loci the speech tells in its own words.",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 0,
+  "observations": [
+    {
+      "location": "src/claude/liturgy/roman-rite/1962/propers/temporal/01-first-sunday-of-advent/sections/homily/90-note.tex L24, L29, L49, L62; 68-twenty-fourth-after-pentecost/sections/homily/90-note.tex L23",
+      "note": "Accepted homily notes in the Claude 1962 series use the same note template whose vocabulary HOM-003 reports here: 'comments and markup removed', 'The homily joins', 'What the text changes' and 'With unrelated readings the argument does not survive'. The next homily will inherit it unless the template is corrected, so the profile's description of the note may want a reader-facing model."
+    }
+  ],
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "roman-1962",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "homily-body",
+          "kind": "homily",
+          "path": "sections/homily/10-homily.tex",
+          "references": [
+            "propers/verified.md",
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "depends_on": [
+            "homily-body"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "homily-note",
+          "kind": "terminal-apparatus",
+          "path": "sections/homily/90-note.tex",
+          "references": [
+            "propers/verified.md",
+            "research/interpretations.md",
+            "research/scope.md"
+          ]
+        }
+      ],
+      "document": "liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent",
+      "element_keys": [
+        "introit",
+        "collect",
+        "epistle",
+        "gradual",
+        "alleluia",
+        "gospel",
+        "offertory",
+        "secret",
+        "communion",
+        "postcommunion"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "Gregory the Great",
+            "Jerome",
+            "Hilary of Poitiers",
+            "Ambrose of Milan",
+            "John Chrysostom",
+            "Cyril of Alexandria",
+            "Thomas Aquinas",
+            "Bede",
+            "Alfredo Ildefonso Schuster"
+          ],
+          "carrying_authors": [
+            "Gregory the Great",
+            "Jerome",
+            "Hilary of Poitiers",
+            "Ambrose of Milan"
+          ],
+          "component_keys": [
+            "forerunner-unto-death"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "forerunner-unto-death",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "authors": [
+            "John Chrysostom",
+            "Thomas Aquinas",
+            "Jerome",
+            "Ambrose of Milan",
+            "Augustine of Hippo",
+            "Hilary of Poitiers",
+            "Robert Bellarmine",
+            "Honorius Augustodunensis",
+            "Alfredo Ildefonso Schuster"
+          ],
+          "carrying_authors": [
+            "John Chrysostom",
+            "Thomas Aquinas"
+          ],
+          "component_keys": [
+            "gentiles-glorify-for-mercy"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "gentiles-glorify-for-mercy",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "authors": [
+            "Augustine of Hippo",
+            "Jerome",
+            "Thomas Aquinas",
+            "Robert Bellarmine",
+            "Hilary of Poitiers",
+            "John Chrysostom",
+            "Rupert of Deutz",
+            "William Durandus",
+            "Alfredo Ildefonso Schuster"
+          ],
+          "carrying_authors": [
+            "Augustine of Hippo",
+            "Jerome"
+          ],
+          "component_keys": [
+            "hidden-then-manifest"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "hidden-then-manifest",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "authors": [
+            "Gregory the Great",
+            "Ambrose of Milan",
+            "Jerome",
+            "John Chrysostom",
+            "Hilary of Poitiers",
+            "Thomas Aquinas",
+            "Augustine of Hippo",
+            "William Durandus",
+            "Alfredo Ildefonso Schuster"
+          ],
+          "carrying_authors": [
+            "Gregory the Great",
+            "Ambrose of Milan"
+          ],
+          "component_keys": [
+            "angel-before-thy-face"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "angel-before-thy-face",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-date-location",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent",
+    "files": {
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/homily.tex": "f1030f7f3d693ac219a30b94afe9913ee473a2e4ab1c338937eca5c7b8281723",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/propers/verified.md": "22086a31d3cdb05e5d6611fecc5f96b501cecc45960fe783f21222cd5c4037b7",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/research/interpretations.md": "f0a31c812994ef24bf406efb5fce90f66110f6bcb5b8841911b1ca14de1789d9",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/research/scope.md": "60bda84b51abeb121a0b9890d9878eae33f2d3c9e94596a8b7436a719bf8a05c",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/sections/homily/10-homily.tex": "81cad54c8d79b321b55add2396b542ec9d7f4f6f57a624084eee89a9f2dd1df2",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/sections/homily/90-note.tex": "59fd0769bb8cf342d238fb30aae2c8166f3aa63197442a918b37f5a5ca01a44b",
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/preamble.tex": "93c252c481a4938db4b70b9f09a0edeaa667a0db8bf94e643caa07e7f2b34619",
+      "src/common/propers-format.tex": "7fd57a91416b5e024011f781e2f124fa2fe07132fbec315abb6f5c0c323ceeec",
+      "src/common/propers-homily.tex": "bd8098dbbd899d7942bad73ffbe7f7dba30d63d59df363a81745a8f68125499b"
+    },
+    "generation_provenance": {
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "20",
+            "81d5ea24d5b46f918fcf703ca2c7f13dd9b7154fa34b674219fac23785449f64",
+            "4b0244162b1e2201",
+            "8a0c44c6bba7ae69451f5f1f5453a0fe20556f72",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "provider": "claude",
+    "review": "homily",
+    "schema": 1
+  },
+  "stage": "homily-review",
+  "summary": "Cold review of the homily src/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent (homily.tex, sections/homily/10-homily.tex, sections/homily/90-note.tex; packet and all ten sealed input hashes matched). Checked: the speech read straight through as a listener; every Douay quotation against the registered Challoner verse texts (Isa 35:4-5, 61:1; Mt 3:4, 4:12, 11:2-10, 14:1-4, 14:10, 27:41-42; Jn 1:29; 1 Cor 1:23; Rom 15:3-4; hashes matched); Gregory, Hom. in Ev. I.6.1-6, in the registered Latin (dc25dd69, matched); Ambrose, In Luc. V.93-111 (fde2303a, matched); Chrysostom, Hom. in Mt. 37.1 (adb8f1c9) and Hom. in Rom. 27 (8bdb50c6), both matched; Hilary, In Mt. 11, located in the PL 9 OCR ('non suae, sed discipulorum ignorantiae consulit'); the Collect and Secret English against propers/verified.md; and the relation to the reviewed studies (sections/10, 20, 30, 50, concise/04), research/interpretations.md, research/scope.md 4, 7.1 and 8.1, and the homily entry of research/production-review.md. The spoken count is 1,435 words, as the note says. The homily is specific to this Mass, plain and speakable, and its one response comes from the text. Three defects block. Its first sentence misstates Matthew's order. The speech states the scandal of a Christ who does not open the prison, but it never says in the preacher's voice why that is no reason to stumble: each Father is cut off one clause before his own answer, and the hope the criterion requires is left unstated. The reader-facing note carries production and review vocabulary. Three advisories cover a string of glosses by name, a few sentences too long to follow on one hearing, and small slips in the note's loci and arithmetic. Limits: Jerome, PL 26 cols. 69-70, was not re-read on its page image (a remote 63 MB PDF). His point is taken from research/scope.md 4 and from Bede's near-verbatim copy recorded there. No timed or audible delivery was performed, and no print or web output was reviewed. Verdict: CHANGES_REQUIRED, owner homily."
+}

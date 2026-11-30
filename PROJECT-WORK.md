@@ -11,15 +11,49 @@ Last reconciled: 2026-11-29.
 
 <!-- promised-deliverable: claude-1962-02-advent-2026-12-06 -->
 
-**In progress: authorized; seeding.** On 2026-11-29 the maintainer asked for
-the Claude 1962 proper-study documents for the upcoming Second Sunday of
-Advent, with publication to `main` on completion. Sunday, 6 December 2026 is
-the Second Sunday of Advent, permanent identity `02`,
-`liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent`. The
-computed calendar also lists St Nicholas; the dated context settles whether
-he is commemorated. The production plan records the one-provider
-authorization. This is an independent Claude production; no other provider
-has a leaf for this identity.
+**Accepted and archived; publication to `main` pending.** On 2026-11-29 the
+maintainer asked for the Claude 1962 proper-study documents for the upcoming
+Second Sunday of Advent, with publication to `main` on completion.
+
+Sunday, 6 December 2026 is the Second Sunday of Advent (I class, violet),
+permanent identity `02`,
+`liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent`. St
+Nicholas (III class) is not commemorated (RG 15, 95, 111 a); the FSSP and
+ICRSP France Ordos agree. The production plan records the one-provider
+authorization. This is an independent Claude production: another provider's
+publication of this identity reached `main` during the run and was closed to
+every stage.
+
+Run `4b0244162b1e2201` (`proper-study` v20) was seeded at the authorization
+commit `8a0c44c6bb`. It reached ACCEPTED with 54 packets, 54 results and 22
+interventions, with no escalations. It went through ten cycles, all content
+defects found by cold reviews:
+- research three times: unregistered Ordos and unsearched commentators, then read witnesses without records, then an Ambrose section claimed checked but unrecorded;
+- the study four times: closing roll calls, then a fixed formula and a coverage regression from the repair, then authors' names framing the study's own links;
+- the concise study once;
+- the homily twice: a false claim about Matthew and an unanswered scandal, then lectionary history in the note.
+
+The web review passed on its first try.
+
+| Commit | What it holds |
+| --- | --- |
+| `147e7b7418` | source registrations and the chronology event for John's embassy from prison |
+| `03c965607d` | the leaf; edition stamp `2026-11-30T03:52:51Z` |
+| `0d5b84a1d7` | the web receipt |
+| `7a2f96f779` | installation: catalog row 02's Claude cell, three release records, products re-recorded, 58 bindings refreshed |
+
+Thirteen advisories stand. WEB-001 (English psalm numbers labelled Hebrew),
+WEB-002 (Schuster credited with the Introit's station link) and WEB-003 (a
+stray quotation mark) are worth a first revision; the concise study already
+corrects the first two.
+
+Archiving needed one tooling change made after acceptance, as
+`workflows/OPERATOR.md` provides. The privacy audit of
+`tools/proper-study-run-archive` read glob segments in research 0's notes
+(`gpt-*/CYCLES.md`) as root paths; a slash after `*` now reads like a slash
+after a word character. The run is archived in the leaf; the driver's account,
+with the defects left for other owners, is
+[CYCLES.md](workflows/reviews/claude-1962-02-production-2026-11-29/CYCLES.md).
 
 ## Gemini *The Creature Before God* trilogy and companion essays, 2026-11-28
 
