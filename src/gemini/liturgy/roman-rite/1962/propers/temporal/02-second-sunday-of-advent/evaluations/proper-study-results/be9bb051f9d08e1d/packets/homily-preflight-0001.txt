@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v20
+WORKFLOW_DIGEST: 81d5ea24d5b46f918fcf703ca2c7f13dd9b7154fa34b674219fac23785449f64
+RUN_ID: be9bb051f9d08e1d
+COMMIT: 3837eac145d4b05e78f1285b52dc98ffa0309a6e
+STAGE: homily-preflight
+ITERATION: 1
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"2026-12-06","proper":"liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent","provider":"gemini","research_handoff":"none"}
+DOCUMENT_ROOT: src/gemini/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"HOM-003","location":"src/gemini/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/sections/20-homily.tex:1, 15","problem":"Two isolated phrasing choices slightly jar a parish listener against the checked historical witnesses: (1) line 15 introduces Pope St. Gregory the Great's late-sixth-century letter to Bishop Natalis of Salona (Registrum Epistolarum, Book II, Ep. 52) with 'Years ago, a bishop excused himself from reading Scripture because troubles pressed on him from every side. St. Gregory wrote back to him with this very verse,' where 'Years ago' sounds on first hearing like a recent or personal recollection before snapping fourteen centuries back to St. Gregory; and (2) line 1 describes Rome's Basilica of the Holy Cross in Jerusalem as 'built to house the relic of the True Cross,' whereas Bl. Schuster (The Sacramentary, Vol. 1, p. 323) and the accepted studies (sections/03-detailed-commentary.tex:72, sections/04-lane-cross-scandal.tex:6, sections/13-concise-commentary.tex:46) note that the basilica was established inside the existing imperial Sessorian palace to house the relic.","required_result":"Rewrite line 15 without 'Years ago' (for example: 'When a fellow bishop excused himself from reading Scripture because troubles pressed on him from every side, St. Gregory wrote back to him with this very verse') and tighten line 1 from 'built to house the relic of the True Cross' to 'established to house the relic of the True Cross' or 'which houses the relic of the True Cross.'","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

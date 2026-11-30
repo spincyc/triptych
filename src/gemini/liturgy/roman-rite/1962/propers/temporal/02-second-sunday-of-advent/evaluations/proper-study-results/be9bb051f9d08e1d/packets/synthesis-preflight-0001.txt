@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v20
+WORKFLOW_DIGEST: 81d5ea24d5b46f918fcf703ca2c7f13dd9b7154fa34b674219fac23785449f64
+RUN_ID: be9bb051f9d08e1d
+COMMIT: 3837eac145d4b05e78f1285b52dc98ffa0309a6e
+STAGE: synthesis-preflight
+ITERATION: 1
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"2026-12-06","proper":"liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent","provider":"gemini","research_handoff":"none"}
+DOCUMENT_ROOT: src/gemini/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"SYN-006","location":"src/gemini/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/sections/14-concise-apparatus.tex:8, 29","problem":"Two minor apparatus details can be tightened: (1) line 29 cites St. Jerome, Commentarii in Isaiam, 'IX-X (Is. 30:18-19, 27-29), PL 24, cols. 357, 362, 364', omitting Is. 30:26 even though col. 362 (cited at sections/13-concise-commentary.tex:80 against chiliasm) belongs to v. 26 (compare sections/09-references.tex:34, which prints 'Is. 30:18-19, 26-29'); and (2) line 8 packs four scholarly notes into an 87-word sentence opening with audit-flavored wording ('Four controls govern cited authors:').","required_result":"Update sections/14-concise-apparatus.tex:29 to '(Is. 30:18-19, 26-29)' to match col. 362 and sections/09-references.tex:34, and split line 8 into two plain book-prose sentences opening with 'Four notes govern the cited authors:' rather than 'Four controls...'.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

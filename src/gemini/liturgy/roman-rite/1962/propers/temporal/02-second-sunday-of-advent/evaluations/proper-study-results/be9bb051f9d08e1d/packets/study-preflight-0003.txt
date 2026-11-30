@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v20
+WORKFLOW_DIGEST: 81d5ea24d5b46f918fcf703ca2c7f13dd9b7154fa34b674219fac23785449f64
+RUN_ID: be9bb051f9d08e1d
+COMMIT: 3837eac145d4b05e78f1285b52dc98ffa0309a6e
+STAGE: study-preflight
+ITERATION: 3
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"2026-12-06","proper":"liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent","provider":"gemini","research_handoff":"none"}
+DOCUMENT_ROOT: src/gemini/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"STU-018","location":"src/gemini/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/sections/06-lane-pilgrim-ascent.tex:6, 8","problem":"Two inline subdivision locators in Interpretation III's opening paragraphs slightly under- or over-specify passages already framed accurately by each paragraph's opening citation: (1) sections/06-lane-pilgrim-ascent.tex:6 cites 'In Sermon~V (\\S~2, pp.~41--42)' for a sentence ending with St. Bernard's quote '\"to rebuild the Jerusalem of your souls.\"' In both Migne PL 183 col. 51 (src/sources/works/jacques-paul-migne/patrologia-latina-volume-183/editions/1854-paris/artifacts/ia-djvu-text-44995734/pl-183-djvu.txt, lines 3538-3543) and the 1921 Dublin translation (src/sources/works/bernard-of-clairvaux/st-bernards-sermons-for-the-seasons-volume-1/editions/1921-dublin-browne-and-nolan/artifacts/ia-djvu-text-a66ad9a3/stbernardssermon0001prie_y4z3_djvu.txt, p. 42, lines 2387-2391), the bread-in-the-cupboard image belongs to sec. 2 while '\"to rebuild the Jerusalem of your souls\"' opens sec. 3 (the opening sentence of 06:6 already cites Sermon V, secs. 1-3); (2) sections/06-lane-pilgrim-ascent.tex:8 closes its Matt. 11:5 interior-healing summary from Dom Prosper Gueranger with '(pp.~173--174)', whereas that passage stands wholly on p. 173 (src/sources/works/prosper-gueranger/the-liturgical-year/editions/1870-english-duffy-volume-1-advent/artifacts/ia-djvu-text-45b59caa/liturgicalyear01gura_djvu.txt, lines 12132-12148; p. 174 begins at the Offertory and is cited separately at 06:42).","required_result":"In sections/06-lane-pilgrim-ascent.tex:6 change '(\\S~2, pp.~41--42)' to '(\\S\\S~2--3, pp.~41--42)', and in sections/06-lane-pilgrim-ascent.tex:8 tighten the sentence-final '(pp.~173--174)' to '(p.~173)' while keeping the opening citation range 'pp.~165, 173--174'.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

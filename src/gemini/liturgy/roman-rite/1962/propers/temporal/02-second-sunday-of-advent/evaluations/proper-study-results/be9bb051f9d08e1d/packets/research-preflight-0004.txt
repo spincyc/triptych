@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v20
+WORKFLOW_DIGEST: 81d5ea24d5b46f918fcf703ca2c7f13dd9b7154fa34b674219fac23785449f64
+RUN_ID: be9bb051f9d08e1d
+COMMIT: 3837eac145d4b05e78f1285b52dc98ffa0309a6e
+STAGE: research-preflight
+ITERATION: 4
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"2026-12-06","proper":"liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent","provider":"gemini","research_handoff":"none"}
+DOCUMENT_ROOT: src/gemini/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"STU-011","location":"src/gemini/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/sections/03-detailed-commentary.tex:58, 68, 72","problem":"Four isolated Latin liturgical terms or variant phrases in Section 3 are left untranslated on first use in running prose: 'tuae nobis indulgentiae succurre praesidiis' and 'Super oblata' (03:58), 'Ad complendum' (03:68), and 'Titulus' (03:72, which is not explained until 04:6).","required_result":"Add brief in-sentence English renderings on first use at 03:58 ('hasten to us with the aid of thy pardon'; 'over the offerings'), 03:68 ('at the completion'), and 03:72 ('the inscribed title-board of the Cross').","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

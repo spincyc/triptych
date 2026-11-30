@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v20
+WORKFLOW_DIGEST: 81d5ea24d5b46f918fcf703ca2c7f13dd9b7154fa34b674219fac23785449f64
+RUN_ID: be9bb051f9d08e1d
+COMMIT: 3837eac145d4b05e78f1285b52dc98ffa0309a6e
+STAGE: study-preflight
+ITERATION: 2
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"2026-12-06","proper":"liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent","provider":"gemini","research_handoff":"none"}
+DOCUMENT_ROOT: src/gemini/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"STU-014","location":"src/gemini/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/sections/08-scope.tex:19","problem":"Isolated internal rights-inventory vocabulary remains under guidance/editorial.md ('Use the reader's words'): sections/08-scope.tex:19 describes Lasance and Walsh as 'revised 1945, ordinary public-domain pages 109 and 773--774.' The qualifier 'ordinary public-domain pages' reflects an internal repository distinction against excluded lettered insert pages and is opaque to an ordinary reader.","required_result":"Replace 'revised 1945, ordinary public-domain pages 109 and 773--774' with 'revised 1945, pp. 109 and 773--774' (matching sections/09-references.tex:19).","severity":"advisory"},{"id":"STU-015","location":"src/gemini/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/research/scope.md:69, 72; src/gemini/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/research/interpretations.md:30, 79; src/gemini/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/research/source-bindings.toml:599, 624","problem":"Two minor upstream research notes leave loose labels that should not propagate into downstream synthesis or homily prose: (1) research/scope.md:69, research/interpretations.md:79, and research/source-bindings.toml:624 note only a bare 'four-stage liturgical progression of the four OT texts' for Aquinas's Super Epistolam ad Romanos (cap. XV, lect. 1) without recording what Aquinas's four stages are; (2) research/scope.md:72, research/interpretations.md:30, and research/source-bindings.toml:599 list PL 107 cols. 909-912 for St. Rabanus Maurus on Matt. 11:2-10, whereas cols. 911-912 cover Matt. 11:11-16 (the commentary on vv. 2-10 begins at the foot of col. 908 and concludes in col. 910). Neither requires reopening research now because STU-012 and STU-013 resolve all reader-facing effects inside sections/.","required_result":"If research/scope.md, research/interpretations.md, or research/source-bindings.toml is next revised, either record Aquinas's verified fourfold ordering of Rom. 15:9-12 from Super Romanos cap. XV, lect. 1 or drop the unexplained 'four-stage' label, and tighten Rabanus Maurus on Matt. 11:2-10 to PL 107 cols. 908-910.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

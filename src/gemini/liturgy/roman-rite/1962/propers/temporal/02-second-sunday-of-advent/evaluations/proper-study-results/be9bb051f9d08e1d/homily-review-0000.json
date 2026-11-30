@@ -1,0 +1,257 @@
+{
+  "disposition": "CHANGES_REQUIRED",
+  "findings": [
+    {
+      "id": "HOM-001",
+      "location": "src/gemini/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/sections/20-homily.tex:17, 19, 21, 23",
+      "problem": "Across paragraphs 9-12 (lines 17-23, 504 words, over a third of the spoken body), single-hearing oral movement stalls in an unbridged detour and an overcrowded sequential walk-through of the remaining propers, departing from guidance/liturgy/propers-three-documents.md (avoiding an inventory of every minor proper, keeping quotations few and short in the preacher's own voice, and holding one step per paragraph): (1) line 17 enters cold after line 15's counsel on reading Scripture under trial, summarizes Jewish-and-Gentile division in Rome (Rom. 15:6-12), and is then dropped without transition by line 19 ('None of us can awaken a sleepy heart or cure a taste for earthly ease by willpower alone') and never revisited in lines 25-27; (2) line 19 (146 words) packs two distinct propers and three steps into one paragraph, reciting the entire 30-word Collect verbatim without unpacking it before immediately jumping ('At the Offertory, we sing from the psalm:') to quote Ps. 84:7, paraphrase Ps. 84:8, add Bellarmine's reading, pivot to Augustine's prevenient conversion ('St. Augustine goes further', which also mildly blurs that Augustine expounded Old Latin convertens rather than the quoted Gallican text), and list perishing goods against Christ the Light; (3) line 21 (153 words) grafts St. Bernard's three comings and his metaphor of storing God's word like stale bread in a cupboard directly onto the Secret's renunciation of merits with no oral transition between sentences 2 and 3, then jumps back to the altar's holy bread in sentence 6; and (4) lines 19-23 march sequentially through all five remaining propers ('today's opening prayer' -> 'At the Offertory' -> 'In the silent prayer over the bread and wine' -> 'At Communion' -> 'Today's prayer after Communion') with full 30- and 36-word historical-missal prayer quotations (yielding a 42-word sentence on line 23 with the minor text-agency slip 'Today's prayer after Communion tells us what that high standing means').",
+      "repair_target": "homily",
+      "required_result": "Revise lines 17-23 of sections/20-homily.tex so the spoken body moves in one continuous, single-hearing arc with clear oral transitions, one step per paragraph, and fewer, shorter quotations carried in the preacher's plain voice: (1) either bridge line 17 explicitly from line 15 into the homily's argument against self-sufficient merit and Cross-scandal (for example: 'In that same letter, St. Paul strips away every claim to superiority before the Cross. Writing to Jewish and Gentile Christians in Rome...') and carry that thread onward, or fold only what serves this argument (the Root of Jesse lifted on the Cross and unmerited mercy) into the surrounding step rather than pausing for an unintegrated summary of Roman factions; (2) separate the Collect, Offertory, Secret, and St. Bernard steps instead of packing two propers or two unbridged subjects into 146- and 153-word paragraphs, trimming full-oration recitals to short chosen phrases where the listener needs the words themselves (for example: 'None of us can awaken a sleepy heart or cure a taste for earthly ease by willpower alone. That is why we asked the Father at the start of Mass to \"stir up our hearts\" so that through his Son's coming we may serve him with purified minds.') and introducing St. Augustine's Ps. 84 teaching plainly ('As St. Augustine teaches on this psalm, not only our new life, but our very turning back to God is his gift') while giving St. Bernard's middle coming and digested Word an explicit bridge from Scripture to the altar; and (3) replace 'Today's prayer after Communion tells us what that high standing means:' on line 23 with plain Church-subject phrasing and a shorter prayer quotation (for example: 'In the prayer after Communion, the Church shows what that high standing means, asking God to \"teach us to contemn earthly and love heavenly things.\"'). Keep the revised spoken body within the default 10-12-minute scope and update the exact word count and timing estimates in sections/21-homily-note.tex and research/production-review.md to match.",
+      "severity": "blocking"
+    },
+    {
+      "id": "HOM-002",
+      "location": "src/gemini/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/sections/21-homily-note.tex:12, 19, 25",
+      "problem": "Three exact-locus and collation-fact inaccuracies stand in the homily's terminal source note and references: (1) line 12 states without qualification that 'The 1962 Latin agrees with pre-1931 public-domain Roman Missals (Tours: Mame, 1922; Ratisbon: Pustet, 1862; Tournai: Desclee, 1889) under 17 U.S.C. \u00a7 103(b) and the Clementine Vulgate,' overstating agreement for Pustet 1862 and Desclee 1889, which print pre-1920 Old Latin convertens at Ps. 84:7 rather than 1920/1962 Gallican conversus (contradicting both line 8 of the same note and the verified collation in propers/verified.md:21, 126 and sections/08-scope.tex:14); (2) line 19 lists 'Rubricae generales, Rubricae generales Missalis Romani, and Variationes (II.13, IV.18), Acta Apostolicae Sedis 52 (1960), pp. 708-709,' attaching pp. 708-709 (the pages of Variationes II.13 and IV.18 alone) to all three texts rather than distinguishing the broader AAS 52 (1960) promulgation of Rubricae generales and RGMR (as sections/09-references.tex:7 does); and (3) line 25 lists St. Bernard of Clairvaux's 'Sermons III (\u00a7 4) and V (\u00a7\u00a7 1-3), Migne, Patrologia Latina (PL) 183, cols. 45, 50-52 ... pp. 25-26, 40-43,' retaining Sermon III (\u00a7 4, col. 45, pp. 25-26) from the studies even though every Bernard teaching used in sections/20-homily.tex:21 comes exclusively from Sermon V (\u00a7\u00a7 1-3, PL 183 cols. 50-52; Dublin 1921 pp. 40-42/43).",
+      "repair_target": "homily",
+      "required_result": "Correct all three entries in sections/21-homily-note.tex: (1) on line 12, state accurately that the 1962 Latin agrees word for word with Tours (Mame, 1922) across all ten proper texts (including Offertory conversus), corroborated on nine proper texts by Ratisbon (Pustet, 1862) and Tournai (Desclee, 1889) prior to the 1920 shift from convertens, and on Ps. 84:7-8 by the Clementine Vulgate under 17 U.S.C. \u00a7 103(b); (2) on line 19, separate the general AAS 52 (1960) citation for Rubricae generales and Rubricae generales Missalis Romani from 'Variationes (II.13, IV.18; AAS 52, pp. 708-709)'; and (3) on line 25, remove the unused Sermon III (\u00a7 4, col. 45, pp. 25-26) citation so the entry cites only Sermon V (\u00a7\u00a7 1-3, PL 183 cols. 50-52; Dublin 1921 pp. 40-43), and ensure the remaining References entries align exactly with the revised spoken body and note.",
+      "severity": "blocking"
+    },
+    {
+      "id": "HOM-003",
+      "location": "src/gemini/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/sections/20-homily.tex:1, 15",
+      "problem": "Two isolated phrasing choices slightly jar a parish listener against the checked historical witnesses: (1) line 15 introduces Pope St. Gregory the Great's late-sixth-century letter to Bishop Natalis of Salona (Registrum Epistolarum, Book II, Ep. 52) with 'Years ago, a bishop excused himself from reading Scripture because troubles pressed on him from every side. St. Gregory wrote back to him with this very verse,' where 'Years ago' sounds on first hearing like a recent or personal recollection before snapping fourteen centuries back to St. Gregory; and (2) line 1 describes Rome's Basilica of the Holy Cross in Jerusalem as 'built to house the relic of the True Cross,' whereas Bl. Schuster (The Sacramentary, Vol. 1, p. 323) and the accepted studies (sections/03-detailed-commentary.tex:72, sections/04-lane-cross-scandal.tex:6, sections/13-concise-commentary.tex:46) note that the basilica was established inside the existing imperial Sessorian palace to house the relic.",
+      "required_result": "Rewrite line 15 without 'Years ago' (for example: 'When a fellow bishop excused himself from reading Scripture because troubles pressed on him from every side, St. Gregory wrote back to him with this very verse') and tighten line 1 from 'built to house the relic of the True Cross' to 'established to house the relic of the True Cross' or 'which houses the relic of the True Cross.'",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 0,
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "roman-1962",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "homily-spoken",
+          "kind": "homily",
+          "path": "sections/20-homily.tex",
+          "references": []
+        },
+        {
+          "depends_on": [
+            "homily-spoken"
+          ],
+          "element_keys": [],
+          "key": "homily-note",
+          "kind": "terminal-apparatus",
+          "path": "sections/21-homily-note.tex",
+          "references": []
+        }
+      ],
+      "document": "liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent",
+      "element_keys": [
+        "introit",
+        "collect",
+        "epistle",
+        "gradual",
+        "alleluia",
+        "gospel",
+        "offertory",
+        "secret",
+        "communion",
+        "postcommunion"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "Gregory the Great",
+            "Jerome",
+            "Hilary of Poitiers",
+            "Thomas Aquinas",
+            "Alfredo Ildefonso Schuster",
+            "Rabanus Maurus",
+            "Cornelius a Lapide"
+          ],
+          "carrying_authors": [
+            "Gregory the Great",
+            "Jerome",
+            "Hilary of Poitiers",
+            "Thomas Aquinas",
+            "Alfredo Ildefonso Schuster"
+          ],
+          "component_keys": [
+            "lane-cross-scandal"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "cross-scandal",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "authors": [
+            "John Chrysostom",
+            "Augustine of Hippo",
+            "Ambrose of Milan",
+            "Thomas Aquinas",
+            "Robert Bellarmine",
+            "Honorius Augustodunensis",
+            "Rupert of Deutz",
+            "Sicard of Cremona",
+            "Cornelius a Lapide"
+          ],
+          "carrying_authors": [
+            "John Chrysostom",
+            "Augustine of Hippo",
+            "Ambrose of Milan",
+            "Thomas Aquinas",
+            "Robert Bellarmine"
+          ],
+          "component_keys": [
+            "lane-praising-city"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "praising-city",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "authors": [
+            "Augustine of Hippo",
+            "Hilary of Poitiers",
+            "Robert Bellarmine",
+            "Ambrose of Milan",
+            "Irenaeus of Lyons",
+            "Bernard of Clairvaux",
+            "Prosper Gu\u00e9ranger",
+            "William Durandus"
+          ],
+          "carrying_authors": [
+            "Augustine of Hippo",
+            "Hilary of Poitiers",
+            "Robert Bellarmine",
+            "Ambrose of Milan",
+            "Irenaeus of Lyons"
+          ],
+          "component_keys": [
+            "lane-pilgrim-ascent"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "pilgrim-ascent",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-chronology",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent",
+    "files": {
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/preamble.tex": "93c252c481a4938db4b70b9f09a0edeaa667a0db8bf94e643caa07e7f2b34619",
+      "src/common/propers-format.tex": "7fd57a91416b5e024011f781e2f124fa2fe07132fbec315abb6f5c0c323ceeec",
+      "src/common/propers-homily.tex": "bd8098dbbd899d7942bad73ffbe7f7dba30d63d59df363a81745a8f68125499b",
+      "src/gemini/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/homily.tex": "d24add2d42400722b58701d567d3a5810bb03e6f39e37a62c12d5239db09fc44",
+      "src/gemini/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/sections/20-homily.tex": "e2ebb4b96f60ec5dcdaea8f5b332fd6a7a36668fa96fc33446f2be81b46a8ab6",
+      "src/gemini/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/sections/21-homily-note.tex": "1daf14b61aa4208530b84a631974869ea081b2920912dcfee91e4270e8edda3d"
+    },
+    "generation_provenance": {
+      "src/gemini/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "20",
+            "81d5ea24d5b46f918fcf703ca2c7f13dd9b7154fa34b674219fac23785449f64",
+            "be9bb051f9d08e1d",
+            "3837eac145d4b05e78f1285b52dc98ffa0309a6e",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "provider": "gemini",
+    "review": "homily",
+    "schema": 1
+  },
+  "stage": "homily-review",
+  "summary": "Independent cold review of the 1962 Second Sunday of Advent homily (src/gemini/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/homily.tex, sections/20-homily.tex, and sections/21-homily-note.tex) checked against the accepted expansive and concise studies, research records, and primary witnesses directly inspected in src/sources/works/ (St. Gregory the Great Homily VI and Ep. II.52, St. Jerome In Matthaeum II.11 passage record, St. Hilary In Matthaeum XI.3, St. John Chrysostom Homilies on Matthew XXXVI-XXXVII and Romans XXVIII, St. Augustine Enarrationes in Psalmos Ps. 84 and Sermon 66, St. Ambrose Expositio in Lucam V.98, St. Thomas Aquinas In Psalmos Ps. 49 and Super Matthaeum cap. XI, St. Robert Bellarmine Explanatio in Psalmos Ps. 84, St. Bernard of Clairvaux Advent Sermons III and V in PL 183 and 1921 Dublin, Bl. Schuster Vol. 1 pp. 323-325, Dom Gueranger Vol. 1 pp. 165 and 174, and Cornelius a Lapide on Matt. 11:6 and Rom. 15:12). The homily passes the text-substitution test cleanly on Matt. 11:2-10, Rom. 15:4, and the stational tension beneath the Cross, avoids banned homiletic devices, matches all 17 verbatim biblical and historical-missal quotations accurately, and honestly reports a written word-count estimate of 1,432 spoken words (11.0-11.9 minutes at 120-130 wpm) without claiming timed human delivery. Verdict: CHANGES_REQUIRED for two homily-owned blocking defects: (HOM-001) an unbridged Epistle detour (line 17), overcrowded multi-step paragraphs (lines 19 and 21), and a sequential five-proper quotation walk-through across lines 19-23 that disrupt single-hearing oral movement; and (HOM-002) three exact-locus and collation-fact inaccuracies in sections/21-homily-note.tex (lines 12, 19, and 25). One advisory (HOM-003) notes two isolated historical phrasing slips on lines 1 and 15 of sections/20-homily.tex."
+}

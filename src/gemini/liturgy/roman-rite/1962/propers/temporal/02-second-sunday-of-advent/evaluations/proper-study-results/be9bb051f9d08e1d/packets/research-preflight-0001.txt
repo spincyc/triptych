@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v20
+WORKFLOW_DIGEST: 81d5ea24d5b46f918fcf703ca2c7f13dd9b7154fa34b674219fac23785449f64
+RUN_ID: be9bb051f9d08e1d
+COMMIT: 3837eac145d4b05e78f1285b52dc98ffa0309a6e
+STAGE: research-preflight
+ITERATION: 1
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"2026-12-06","proper":"liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent","provider":"gemini","research_handoff":"none"}
+DOCUMENT_ROOT: src/gemini/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"RES-010","location":"src/gemini/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/research/context.md (line 78), propers/verified.md (line 127), research/scope.md (lines 70-71, 124), and research/interpretations.md (lines 47, 97, 118, 152)","problem":"Three minor citation and chronology-shorthand details could trip downstream drafters if left unclarified: (1) Dom Prosper Gueranger's The Liturgical Year Vol. I (Duffy 1870, artifact 45b59caa) prints the Offertory ('convertens') and Secret on p. 174 (lines 12157-12188; Postcommunion spans pp. 174-175), not p. 173 as cited in context.md (line 78), verified.md (line 127), and scope.md (lines 70-71); (2) St. Robert Bellarmine's O'Sullivan Psalter commentary on Psalm 84 (artifact 357551e1, lines 2993-3017) uses the 1-verse-offset Hebrew numbering (omitting Vulgate title v. 1), so Bellarmine's v. 6 = Vulgate Ps 84:7, v. 7 = Vulgate Ps 84:8, and v. 8 = Vulgate Ps 84:9 ('qui convertuntur ad cor'), whereas scope.md (line 70) and interpretations.md (line 118) cite 'v. 7' / 'v. 8' without noting the offset alongside 'Ps 84:9' in interpretations.md (line 152); and (3) interpretations.md (lines 47, 97) and scope.md (line 124) use unqualified shorthand ('Isaiah's 8th-century B.C. oracle', 'Paul's A.D. 57-58 call/plea') that compresses the generated corpus's traditional-attribution basis for Is 30:30 (B.C. 740-701) and disputed status for Rom 15:4-13 (A.D. 57; A.D. 58).","required_result":"Optionally tighten Gueranger's Offertory/Secret page references to p. 174, note Bellarmine's Hebrew/O'Sullivan 1-verse numbering offset on Ps 84 (Bellarmine v. 8 = Vulgate Ps 84:9) wherever cited, and ensure downstream drafting preserves the exact traditional-attribution and disputed qualifications from research/chronology-annotations.tex.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)
