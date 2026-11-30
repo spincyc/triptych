@@ -103,6 +103,13 @@ PLACEHOLDER_PATH = re.compile(r"<[A-Za-z_][A-Za-z0-9_-]*(?: [A-Za-z0-9_-]+)*>/[^
 # findings is markup, not a POSIX root path; any slash inside the tag (such as
 # </home/user>) still fails the path scan.
 HTML_CLOSING_TAG = re.compile(r"</[A-Za-z][A-Za-z0-9:-]*>")
+# A bare top-level system directory name such as /home or /tmp, quoted in a
+# hygiene report ("no /home or /tmp string appears"), names no host detail;
+# any subpath (/home/user, /tmp/x, /home/), a longer name (/tmpfoo) or a
+# suffix (/tmp.d) still fails the path scan.
+BARE_SYSTEM_ROOT = re.compile(
+    r"(?<![\w./\\*])/(?:bin|boot|dev|etc|home|lib|lib32|lib64|media|mnt|opt|proc"
+    r"|root|run|sbin|srv|sys|tmp|usr|var)(?![\w/\\*-]|\.[\w/])")
 # A relative glob segment such as gpt-*/CYCLES.md or pustet-*/p400 is not a
 # root path, so `*` joins the word characters, dots and separators that a root
 # slash may not follow; /tmp/*/x and a slash after a space still refuse.
@@ -430,8 +437,8 @@ def public_files(files: dict[str, bytes], root: Path) -> None:
             # Keep wrapped raw tokens visible alongside decoded header values.
             operation_strings = [*strings, text]
         if any(root.resolve().as_posix() in value
-               or FILESYSTEM_PATH.search(
-                   HTML_CLOSING_TAG.sub(" ", PLACEHOLDER_PATH.sub(" ", HTTP_URL.sub(" ", value))))
+               or FILESYSTEM_PATH.search(BARE_SYSTEM_ROOT.sub(" ", HTML_CLOSING_TAG.sub(
+                   " ", PLACEHOLDER_PATH.sub(" ", HTTP_URL.sub(" ", value)))))
                for value in strings):
             raise ArchiveError(f"private absolute filesystem path in {name}; "
                                "only result notes support --redact-repository-paths")
