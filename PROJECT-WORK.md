@@ -204,8 +204,14 @@ identify the first instant of Mary's conception, Christ's redemption and her
 free consent at the Annunciation. The independent reader cleared the revised
 text. The reader conversion and a five-page print proof passed.
 
-The companion article, *That Great and Terrible Commerce*, is in source
-verification. The Faith catalogue will carry both editions.
+*That Great and Terrible Commerce* follows Paul's collection for Jerusalem
+from Corinth through the Incarnation, Passion and offering of the Mass, then
+back to the Christian who gives or receives alms. The [source audit](src/gpt/articles/faith/that-great-and-terrible-commerce/research/source-audit.md)
+identifies the Christmas antiphon and Messiaen's 1945 programme as distinct
+witnesses. Its seven sections carry thirty endnotes. The independent reader
+cleared the revised account of adoption, Calvary, Simon and the collection.
+Both articles are listed in the [Faith catalogue](library/faith.md) and have
+working reader conversions.
 
 ## Claude 1962 Second Sunday of Advent, 2026-12-06
 

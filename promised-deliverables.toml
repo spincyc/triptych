@@ -67,12 +67,14 @@ state = "complete"
 id = "gpt-commerce-and-december-8-2026"
 owner = "PROJECT-WORK.md"
 promise = "Prepare an independent ChatGPT faith article on the sacred exchange and a companion for the U.S. Mass of the Immaculate Conception on 8 December 2026."
-state = "in_progress"
+state = "candidate"
 
   [[deliverables.requirements]]
   id = "commerce-article"
   criterion = "The full article traces the exchange through the Incarnation, Passion, Eucharist, priesthood and charity, with identified primary witnesses and an independent reader review."
-  status = "open"
+  status = "pass"
+  check = "path_exists"
+  evidence = ["src/gpt/articles/faith/that-great-and-terrible-commerce/publication.toml", "src/gpt/articles/faith/that-great-and-terrible-commerce/research/source-audit.md", "src/gpt/articles/faith/that-great-and-terrible-commerce/research/cold-review.md"]
 
   [[deliverables.requirements]]
   id = "december-8-article"
@@ -84,7 +86,9 @@ state = "in_progress"
   [[deliverables.requirements]]
   id = "reader-editions"
   criterion = "Both works have source and reader declarations, render from their canonical text, and can be found in the Faith catalogue."
-  status = "open"
+  status = "pass"
+  check = "path_exists"
+  evidence = ["src/gpt/articles/faith/that-great-and-terrible-commerce/web-edition.toml", "src/gpt/articles/faith/the-immaculate-conception-in-advent/web-edition.toml", "library/faith.md"]
 
 [[deliverables]]
 id = "claude-1962-02-advent-2026-12-06"
