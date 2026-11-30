@@ -1,0 +1,20 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.27-isaias-search-text-a5dddc97"
+edition_id = "edition.catholic-church.vulgata-clementina.ebible-latvuc"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "The Clementine Vulgate was promulgated in 1592 and is out of copyright everywhere by age. eBible.org distributes this text as latVUC and marks it public domain. This derivative of the tracked verse text contains only the Latin scripture text with a mechanical reference prefix on each line, and none of the transcription's footnote apparatus, front matter or added headings."
+rights_jurisdiction = "United States"
+provenance = "Derived mechanically on 2026-11-29 from the tracked verse text verse-text-27-isaias-0eb1c68d, re-hashed and matched to its registered SHA-256 and byte size (173,214) before use, by the source-registration stage (iteration 3) of proper-study run 4b0244162b1e2201, so that a literal search over the Clementine Isaiah can be bound as a negative-search receipt, which the library accepts only over a text/plain representation. No source text passed through a language model."
+retrieved = "2026-11-29"
+sha256 = "a5dddc97c3882c6b35e63c5b510892cb3ba0d203a43cfe22d3a8a77c48add3c4"
+byte_size = 173190
+path = "src/sources/works/catholic-church/vulgata-clementina/editions/ebible-latvuc/artifacts/27-isaias-search-text-a5dddc97/27-isaias.txt"
+derived_from = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-27-isaias-0eb1c68d"
+transformation = "Drop the header line. Write each remaining row, in source order, as one LF-terminated UTF-8 line: the book token, a space, chapter:verse, a space, and the verse text exactly as in the tab-separated parent. Nothing else changes."
+indexable = true
+encoding = "utf-8"
+notes = "A search representation of the whole of Isaiah, not a new text: 66 chapters and 1292 verses, one line per verse, with the parent's wording, numbering and spelling, ligatures included, unchanged. A literal search over it sees one verse at a time and does not cross a verse boundary."
