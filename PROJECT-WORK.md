@@ -37,8 +37,14 @@ The source-library, Catena and strict reader checks passed. A fresh reader
 accepted the research, including the corrected limits of the chant evidence.
 The full study passed its independent source review after two revisions.
 It distinguishes the future kiss in the U.S. psalm, Cassiodorus's embrace
-of friends and Augustine's completed kiss. The concise guide, homily,
-web review and publication are pending.
+of friends and Augustine's completed kiss. The first concise proof placed
+the chronology key on page 3. Research shortened the labels for the
+passages and Zion's petition. The resulting ten-page proof keeps the
+inventory and four senses on page 1, all dates and their key on page 2,
+themes on pages 3–4 and commentary on page 5. It retains the date claims
+and alternatives. The research record also identifies three working archive
+links verified against the original Bede and Jerome witnesses. Fresh reviews
+of the revised sources, the homily, web review and publication are pending.
 
 ## Claude 1962 Second Sunday of Advent, 2026-12-06
 
