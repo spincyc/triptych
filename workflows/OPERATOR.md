@@ -540,7 +540,12 @@ committed-archive reproduction covers schemas 1 to 3 only.
 
 The privacy audit treats an angle-bracketed template root such as
 `<document_root>/` or `<worker scratch>/` as prose, and HTML/XML closing tags
-such as `</em>`, `</a>`, or `</span>` as markup, not as machine paths.
+such as `</em>`, `</a>`, or `</span>` as markup, not as machine paths. A
+relative glob segment such as `gpt-*/CYCLES.md` is not a root path either:
+a slash after `*` is read like a slash after a word character, while
+`/tmp/*/x` and a slash after a space still refuse. This reading was added
+after run `4b0244162b1e2201` reached ACCEPTED, for the glob segments its
+research 0 notes quoted.
 
 `--redact-user-home` is a fifth, independent opt-in (receipt schema 5). Where a
 retained result string quotes the bare current user home directory token (for

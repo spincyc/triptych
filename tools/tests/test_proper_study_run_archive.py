@@ -482,6 +482,28 @@ class PublicDerivativeTests(Fixture):
                 self.retained_result(summary=text)
                 self.assertIn("private absolute filesystem path", self.refusal())
 
+    def test_relative_glob_segments_in_results_and_packets_are_not_filesystem_paths(self) -> None:
+        path, _ = self.retained_result(
+            notes=["Lines from workflows/reviews/gpt-*/CYCLES.md were not opened.",
+                   "Crops: pustet-*/p400-091 Pustet, pl24-*/pl26-* Migne, **/notes.md."])
+        packet = self.run_dir / "packets/scope-gate-0000.txt"
+        packet.write_text("STAGE: scope-gate\nPRIOR_FINDINGS: "
+                          + json.dumps([{"problem": "See sections/*/90-apparatus.tex."}]) + "\n")
+        self.state["packet_hashes"][0]["hash"] = sha(packet.read_bytes())
+        self.write_json("state.json", self.state)
+        dest = self.archived()
+        self.assertEqual((dest / path.name).read_bytes(), path.read_bytes())
+        self.assertEqual((dest / "packets/scope-gate-0000.txt").read_bytes(), packet.read_bytes())
+
+    def test_absolute_paths_with_glob_segments_still_refuse(self) -> None:
+        for text in ("Kept in /tmp/*/evidence.json.",
+                     "Searched * /etc/passwd.",
+                     "Searched gpt-* /home/user/evidence.json."):
+            with self.subTest(text=text):
+                self.build()
+                self.retained_result(summary=text)
+                self.assertIn("private absolute filesystem path", self.refusal())
+
     def test_derivative_still_verifies_original_hash_before_any_replacement(self) -> None:
         path, _ = self.retained_result(notes=f"Inspect {self.root}/research/evidence.md")
         path.write_bytes(path.read_bytes() + b"\n")
