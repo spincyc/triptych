@@ -1,0 +1,857 @@
+schema = 2
+record_type = "bindings"
+document = "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b"
+
+# Publication-local record of how this leaf's research used the reusable source
+# library. Written on 2026-11-30 by the research stage (iteration 0) of
+# proper-study run dcd652c81ff32c02. It supplements propers/verified.md, the
+# shared owner's verified.md (findings 5-8 added at this stage),
+# research/scope.md (reception matrix, bounds, negatives) and
+# research/interpretations.md.
+#
+# States say what research did, not what a record could support. `inspected`
+# means this run's research or context-resolution stage read the stated loci
+# itself; for the official controls read by the context stage the context
+# says so. Nothing here is `verified`: no reception witness was collated
+# against a modern critical edition. Remote artifacts bound as inspected were
+# fetched whole over HTTPS on 2026-11-30 and matched to their registered
+# SHA-256 before any page was read. A `["cataloged"]` binding records a
+# registered source that was not read (a lead).
+#
+# The source-registration stage of the same run (iteration 0, 2026-11-30)
+# registered what research and context resolution had read unregistered and
+# bound it at the end of this file: the Nova Vulgata pages for Mark, Luke,
+# 2 Peter and Baruch; the readings page for 6 December 2026 and the Book of
+# Blessings transcription in their states of 30 November; the Patrologia
+# Latina volume 93 PDF and its OCR, with Bede's commentary on the catholic
+# epistles as a segment of the PDF; and Jerome's commentary on Isaiah as a
+# segment of the PL 24 PDF. It re-hashed every receipt before registering it.
+# It also read Gregory's Homilies VII and XX whole and registered them as
+# verified passages for the Catena, which widened binding 43's loci and
+# context. research/source-dispositions.toml records each binding's reusable
+# disposition.
+#
+# The source-registration stage's iteration 1 (the same day) reconciled the
+# bindings with the research stage's iteration 1. No source was acquired and
+# no binding was added; the contexts of bindings 39 (Jerome on Isaiah), 41
+# (Aquinas on Isaiah), 46 (Augustine on Psalm 84) and 54 (Ambrose on Luke)
+# were corrected to the re-read and to the interpretations that use them. In
+# the contexts, "readings" are the three interpretations of
+# research/interpretations.md, not the Lectionary's readings.
+
+# ---- Scripture: study translation and Latin textual controls, read in the tracked verse files at context resolution and again at the research stage.
+
+[[bindings]]
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-27-isaias-7c9a1228"
+loci = [
+  "Isa.30.15-33",
+  "Isa.40.1-12",
+]
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:41639d5457be3a0a6446fe59d3c59c7561aacfef7bc43089f650a7353452bbf8"
+context = "First reading Isaias 40:1-5, 9-11 read in Isaias 40:1-12, and the Entrance antiphon's Isaias 30:19, 29-30 read in 30:15-33. Numbering agrees with the Lectionary's. Public-domain study translation, not the proclaimed English (propers/verified.md finding 1; owner finding 5)."
+
+[[bindings]]
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-21-psalms-578f023d"
+loci = [
+  "Ps.84.1-14",
+]
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:04b581584ed78f861cef34251b2da71ddc94429cd7228ea8cc6585a2aa4a5a41"
+context = "Psalm 84 (Hebrew 85) whole, the responsorial psalm and response in Douay numbering, which counts the title as v. 1 as the Lectionary does (propers/verified.md finding 2). Study translation for the psalm and response."
+
+[[bindings]]
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-68-2-peter-287fb5f6"
+loci = [
+  "2Pet.3.1-18",
+]
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:190803ef266149b42b448f7f407a0274df8f7bf48b6aca256e0bf56b8db598ab"
+context = "2 Peter 3 whole; the second reading is vv. 8-14. The Douay follows the Clementine at v. 10 (burned up) and v. 12 (hastening unto the coming), where the Nova Vulgata differs (propers/verified.md finding 3)."
+
+[[bindings]]
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-48-mark-69b4cb75"
+loci = [
+  "Mark.1.1-15",
+]
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:2b4848908df9163a705b6532d1b80e55d35bc75bf2826f2ba03cb69b9f7ff025"
+context = "Gospel Mark 1:1-8 read in 1:1-15; v. 9 opens the Baptism of Jesus. Douay v. 4 follows the Clementine's baptizing and preaching. Also the sources of the narrated-event binding and orientation context added to src/sources/chronology/ (research/scope.md section 8)."
+
+[[bindings]]
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-49-luke-d8269c33"
+loci = [
+  "Luke.3.1-9",
+]
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:b6acab91674d3bbe04726da30c835175a133104d3db53fcf3f8e45b1d5b4ba6e"
+context = "The acclamation Luke 3:4, 6 read in 3:1-9 (propers/verified.md finding 5)."
+
+[[bindings]]
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-30-baruch-a4b30a6f"
+loci = [
+  "Bar.4.30-37",
+  "Bar.5.1-9",
+]
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:2a323e59a8601e5f1b4b53c3f3eaff859d4a4da95208242932541c7518e5b223"
+context = "The Communion antiphon's Baruch 5:5 and 4:36 read in 4:30-5:9 (owner finding 5)."
+
+[[bindings]]
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-44-malachias-0085acf6"
+loci = [
+  "Mal.3.1",
+]
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:9b9df8d7a2bbd53cddefaf98818bbd7b8f7876fa69a9177160e4552853a47455"
+context = "Malachias 3:1, the words Mark 1:2 cites, read at context resolution and again here for research/scope.md section 7."
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-27-isaias-0eb1c68d"
+loci = [
+  "Isa.30.15-33",
+  "Isa.40.1-12",
+]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:c8ebe298666fd689c0132d046e7f8fa2dfd6c20878929f328179eceec44e8ef5"
+context = "Clementine Isaias 30 and 40: v. 1 popule meus, v. 3 vox clamantis in deserto, v. 9 qui evangelizas, 30:19 Populus enim Sion habitabit (propers/verified.md finding 1; owner findings 1 and 5)."
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-21-psalms-d20e21f8"
+loci = [
+  "Ps.84.1-14",
+]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:1481d71b5253d2bf9644408f82c40a7cd90fce2191d6586d9fa24b0f62d49130"
+context = "Clementine Psalm 84: v. 7 Deus, tu conversus vivificabis nos (owner finding 8), v. 9 in four members with loquatur in me (propers/verified.md finding 2)."
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-68-2-peter-3b3ce893"
+loci = [
+  "2Pet.3.7-15",
+]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:7604dfcce2e705790be3f65747a0855e88f785f02341702968fd3dbbc0ddce38"
+context = "Clementine 2 Peter 3: v. 8 Unum vero, v. 10 exurentur, v. 12 properantes in adventum diei Domini (propers/verified.md finding 3)."
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-48-mark-ab7b8b95"
+loci = [
+  "Mark.1.1-9",
+]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:b735f8e604c3e75982f2a5b38d3f9340c60bf3764ae851e54be2a26cc50846fe"
+context = "Clementine Mark 1: v. 2 in Isaia propheta, v. 4 baptizans, et praedicans (propers/verified.md finding 4)."
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-49-luke-28ae5d9a"
+loci = [
+  "Luke.3.3-6",
+]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:c5eb7131bf4e265eeb034ea4bcbceb09f8cddff2c696746f2b4545321b823993"
+context = "Clementine Luke 3:3-6, against which the Ordo's verse omits et and v. 5 (research/context.md)."
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-30-baruch-97262d58"
+loci = [
+  "Bar.4.36-37",
+  "Bar.5.1-9",
+]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:6a36235533263a567ac2fd0246f3ecb787151ea1055ecf5305291da9f135f71c"
+context = "Clementine Baruch 5:5 Exsurge and 4:36 venientem (owner findings 2 and 5)."
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-44-malachias-8fc54627"
+loci = [
+  "Mal.3.1",
+]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:1ff6bad3ca58822cbdbcb52b105060a36e3c70b3ceaa2f6f842fff20fe172acb"
+context = "Clementine Malachias 3:1, read at context resolution for the Gospel's composite citation (research/context.md)."
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-02-exodus-489219e2"
+loci = [
+  "Exod.23.20",
+]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:f66a5f177501b3101db81fae4b4549108e0ddb13478544d42bd760398f415a02"
+context = "Clementine Exodus 23:20, compared at context resolution with Mark 1:2 (research/context.md)."
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-47-matthew-2d02758d"
+loci = [
+  "Matt.3.1-6",
+  "Matt.11.10",
+]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:da1db83ff564af32d9e8dab7773456aa467a354ded799029638be74368323843"
+context = "Clementine Matthew 11:10, the same citation in Matthew's form (context resolution), and 3:3-4, the lemmata of Jerome's comments read in PL 26 (research/scope.md section 3.1)."
+
+[[bindings]]
+source_id = "artifact.church-of-england.king-james-version.ebible-engkjv.verse-text-23-isaiah-1cfe2701"
+loci = [
+  "Isa.30.19",
+  "Isa.40.9",
+]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:56e9f08dd844a44e6c892ef09c7a8fd5eb6c1413983dc2703cf0bed6739ba024"
+context = "King James Isaiah 30:19 and 40:9, the Hebrew-based construals compared at context resolution (research/context.md)."
+
+[[bindings]]
+source_id = "artifact.church-of-england.king-james-version.ebible-engkjv.verse-text-55-mark-cb871dc9"
+loci = [
+  "Mark.1.2",
+]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:6e9e7a8d55360d51c917bb29b591991a77923fd4df9a169db65bb4d3c250d9b1"
+context = "King James Mark 1:2, 'in the prophets' (propers/verified.md finding 4)."
+
+[[bindings]]
+source_id = "artifact.church-of-england.king-james-version.ebible-engkjv.verse-text-19-psalms-3b3e8ba7"
+loci = [
+  "Ps.85.8",
+]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:37b4aaf4c0e3abdeda3ef5e8af1097cdc8e75be8220b7687ebcb214aa5eab1ed"
+context = "King James Psalm 85:8 (its numbering one lower), compared at context resolution with the Latin v. 9 (research/context.md)."
+
+[[bindings]]
+source_id = "artifact.church-of-england.king-james-version.ebible-engkjv.verse-text-39-malachi-74dea29e"
+loci = [
+  "Mal.3.1",
+]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:6da482c923072fc1b6559a16961e521ef7c0901bdb7ce1289c939d2bb8c60c1d"
+context = "King James Malachi 3:1, compared at context resolution (research/context.md)."
+
+[[bindings]]
+source_id = "artifact.church-of-england.king-james-version.ebible-engkjv.verse-text-47-baruch-a8b4c916"
+loci = [
+  "Bar.4.36",
+  "Bar.5.5",
+]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:378a1ad29909036b2bac2cade71be282cb4287902916241b727862becab6a820"
+context = "King James Baruch numbering of 4:36 and 5:5, compared at context resolution (owner finding 2)."
+
+[[bindings]]
+source_id = "artifact.catholic-church.nova-vulgata.vatican-official-web.liber-isaiae-9c9c78c4"
+loci = [
+  "Isa 30:15-33",
+  "Isa 40:1-31",
+]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:7474801b08df997852f5b4e259bb9bde5ca768542176bebac839ced9b61c78bc"
+context = "The Lectionary's Latin for the first reading and the Entrance antiphon (Praenotanda 119). The web state of 30 November 2026 fetched by the research stage (204,149 bytes) is byte-identical to this registered state. Isaiah 40:1 populum meum, 40:3 In deserto parate, 40:5 quod os Domini locutum est, 40:7 Vere fenum est populus, 40:9 quae evangelizas; 30:19 popule Sion, 30:29-31 (propers/verified.md finding 1; owner finding 5). Restricted; not retained."
+
+[[bindings]]
+source_id = "artifact.catholic-church.nova-vulgata.vatican-official-web.liber-psalmorum-e508ed1c"
+loci = [
+  "Ps 85 (84)",
+]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:d7b77bb9bb036a5e365322b04439dbc2bd2d4f737ac7ed0a2e892a0533a3f8e9"
+context = "The Lectionary's psalter (Praenotanda 123). The web state of 30 November 2026 fetched by the research stage (269,126 bytes) is byte-identical to this registered state. Psalm 85 (84) whole: v. 9 in three lines without in me; vv. 11-12 in the perfect; v. 14 ponet in via (propers/verified.md finding 2). Restricted; not retained."
+
+# ---- Official controls read for this leaf (research/context.md), re-hashed by the research stage before reliance.
+
+[[bindings]]
+source_id = "artifact.catholic-church.missale-romanum.vatican-typica-tertia-2002.secondary-digital-pdf-0b458944"
+loci = [
+  "physical pp. 64-65",
+  "physical pp. 67-68",
+  "physical pp. 70-71",
+  "physical p. 81",
+  "physical pp. 87-88",
+  "physical p. 90",
+  "physical p. 311",
+  "physical p. 370",
+]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:1cb25c1744f5977f70958c52c1b0cd3ee4aa100bdf216e36ae0da42b092fbce4"
+context = "The formulary (pp. 87-88), Universal Norms and General Calendar (pp. 64-81), Preface I of Advent (p. 311) and the Advent solemn blessing (p. 370), read at context resolution; the research stage re-read pp. 87-88 in the text layer for the orations' wording (owner findings 6-7) and p. 90 for the Collect Excita, Domine, corda nostra at Feria quinta of the Second Week (owner finding 6). Fresh copy matched to the registered SHA-256. Restricted; incipits and short phrases only."
+
+[[bindings]]
+source_id = "artifact.catholic-church.ordo-lectionum-missae.latin-editio-typica-altera-1981.internet-archive-scan-pdf-ed4bc14e"
+loci = [
+  "no. 5, Dominica II Adventus, Year B (printed p. 6)",
+  "nos. 173-174 (printed pp. 97-98)",
+  "Praenotanda 67, 68, 93, 94, 119, 123",
+]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:2296f2ff27bc0f11a41b7dcd2fdc09291f317bb57991d7e0dad0c08f7e7d206e"
+context = "Read at context resolution in page images and text layer (research/context.md): the Year B readings, their incipits and tituli, the common Advent psalms, and the Praenotanda that control the relationship classes and the Nova Vulgata numbering."
+
+[[bindings]]
+source_id = "artifact.united-states-conference-of-catholic-bishops.liturgical-calendar-dioceses-united-states.2027.usccb-pdf-d7997b57"
+loci = [
+  "printed p. 5",
+  "printed p. 7",
+  "printed pp. 11-12",
+  "printed p. 46",
+]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:5968dc15a47039738f00ffdf0b412a94d165d0de22650fbe8bbf4327f4490fdc"
+context = "Dated witness for 6 December 2026 and the week around it, read at context resolution (research/context.md). Restricted."
+
+[[bindings]]
+source_id = "artifact.united-states-conference-of-catholic-bishops.liturgical-calendar-dioceses-united-states.2026.usccb-pdf-4bd9add0"
+loci = [
+  "printed p. 45",
+]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:6b03a6d576295053daafb5d76c438d24b48393994e5795a1b2aad2a8dd0340c0"
+context = "Dated witness for 6 December 2026, read at context resolution (research/context.md). Restricted."
+
+[[bindings]]
+source_id = "artifact.catholic-church.institutio-generalis-missalis-romani.english-us-2011-emended-2021.usccb-chapter-ii-wayback-2026-10-15-b6bc5b79"
+loci = [
+  "48",
+  "51",
+  "53",
+  "61",
+  "62",
+  "63",
+  "66",
+  "68",
+  "74",
+  "87",
+]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:eb396fc25dcbf8037b0c03a666f014687759ad37558268f963a4e9b567a50d11"
+context = "Chapter II state read at context resolution for the chant, sprinkling, Gloria, Creed, homily and psalm rows (research/context.md; propers/verified.md, Branches). Restricted; described, not reproduced."
+
+[[bindings]]
+source_id = "artifact.catholic-church.institutio-generalis-missalis-romani.english-us-2011-emended-2021.usccb-chapter-vii-wayback-2026-06-13-e973bb8f"
+loci = [
+  "355",
+  "363",
+  "364",
+  "365",
+]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:d11e83592cd09bff2a5201e07275bfc8c7c6f983c6d0ed7525ac9d15659a9ab6"
+context = "Chapter VII state read at context resolution for the Eucharistic Prayer branches and no. 355 (research/context.md). Restricted."
+
+[[bindings]]
+source_id = "artifact.catholic-church.institutio-generalis-missalis-romani.english-us-2011-emended-2021.usccb-chapter-viii-wayback-2026-06-18-dbdf98d9"
+loci = [
+  "372",
+  "374",
+]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:6a1dbfe7a21b7cc79cf19d3847735f71b56961fbcdb866daf707244a835b8a0b"
+context = "Chapter VIII state read at context resolution for the ritual and various-needs branch (research/context.md). Restricted."
+
+[[bindings]]
+source_id = "artifact.holy-see.notitiae.volume-44-numbers-503-504-2008.official-pdf-74c8d174"
+loci = [
+  "physical PDF p. 51 (printed p. 369)",
+]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:7aef8dc5b395801039529b65229dbc9b4cbe2dbf48ebf23452814b18af135031"
+context = "The 2008 variation list's Advent subsection, read at context resolution for the owner's bounded negative check."
+
+[[bindings]]
+source_id = "artifact.catholic-church.missale-romanum.2010-english-icel-antiphonary.antiphonary-pdf"
+loci = [
+  "physical PDF p. 13 (printed p. 5)",
+]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:3a0fc506c0d80243812d8c3fb34c5702b522cfe41a7cd70d4ab88948f44a4df5"
+context = "The approved English antiphons' locators, read at context resolution (owner). No English retained."
+
+# ---- Early witnesses of the formulary's orations and chants (owner findings 6-8).
+
+[[bindings]]
+source_id = "artifact.catholic-church.sacramentarium-gelasianum-vetus.wilson-1894.internet-archive-pdf-006a38a3"
+loci = [
+  "printed p. 214 (PDF p. 307)",
+  "printed p. 219 (PDF p. 312)",
+]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:3c079cbeca2f2ff2e2691ea20542a0e220b52401f0ffe9de578d32c3d85952a7"
+context = "Wilson's Old Gelasian, fetched whole on 2026-11-30 and matched to the registered SHA-256 before reading. II.lxxx Secreta Placare, Domine (p. 214, page image) and II.lxxxiv Festinantes, omnipotens Deus (p. 219, page image and text layer): owner finding 6."
+
+[[bindings]]
+source_id = "passage.catholic-church.sacramentarium-gelasianum-vetus.wilson-1894.gap-campaign-20261114-advent-christmas-advent-2-main-collect-1-study-source"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:ab820793ce328ec1961e2386600ff6b7f758e162b75f408c05e99efe79f96cbb"
+context = "The registered passage of the Collect's Gelasian antecedent, whose reading this stage checked on the page (owner finding 6)."
+
+[[bindings]]
+source_id = "passage.catholic-church.sacramentarium-gelasianum-vetus.wilson-1894.legacy-study-review-20261112-advent-2-offerings-source"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:dc0d002a30a5de6f5cf542760c2969a38272af58db53c50cc154425278f7f49f"
+context = "The registered passage of the Prayer over the Offerings' Gelasian antecedent, checked on the page image (owner finding 6)."
+
+[[bindings]]
+source_id = "artifact.catholic-church.sacramentarium-gregorianum-hadrianum.wilson-1915.ia-pdf-96fd93c7"
+loci = [
+  "printed p. 113 (PDF p. 171)",
+]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:b6b2f002fa1d0aecd709fb76d2379c4470e563def3d4c752cad2a2d1b1d6ffb0"
+context = "Wilson's Gregorian sacramentary (Hadrianum), fetched whole on 2026-11-30 and matched to the registered SHA-256 before reading. Dominica secunda of the Advent orations, read in the page image: Collect Excita domine corda nostra, Super oblata Placare, Ad complendum Repleti cibo ... terrena despicere et amare caelestia, and the editor's note b with the chant incipits (owner findings 6-8)."
+
+[[bindings]]
+source_id = "artifact.catholic-church.sacramentarium-gregorianum-hadrianum.wilson-1915.pdf-text-layout-6ca97fd7"
+loci = [
+  "physical lines 7804-7832",
+]
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:0da5f3259e645fa4908aa632beef47483824fccf4e5b83ddc7e60b0f313fe9bb"
+context = "The tracked text layer of the same PDF, used as the finding aid that located p. 113 (Repleti cibo at line 7828); the page image governs."
+
+[[bindings]]
+source_id = "artifact.catholic-church.sacramentarium-gregorianum-hadrianum.wilson-1915.advent-sundays-a3-checked-text-4215f99a"
+loci = [
+  "p. 113",
+]
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:7ef75a354b159045b1f320663cb9042ed0cbbcb870f9aef75547682a9f916660"
+context = "A checked transcription of the Advent headings and two Collects of the same pages, read as a cross-check of the Dominica prima heading; it does not transcribe the Dominica secunda prayers."
+
+# ---- Reception witnesses: patristic and medieval exegesis read at the research stage (research/scope.md section 3).
+
+[[bindings]]
+source_id = "artifact.jacques-paul-migne.patrologia-latina-volume-24.paris-1865.internet-archive-pdf-e55e8bd2"
+loci = [
+  "column-357",
+  "column-358",
+  "column-361",
+  "column-362",
+  "column-363",
+  "column-364",
+  "column-413",
+  "column-414",
+  "column-415",
+  "column-416",
+  "column-417",
+  "column-418",
+]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:c6fb33bd194ee93902e3c4fa9109a1ee8938e91070b51ef6794d8a119a51a682"
+context = "Jerome, Commentarii in Isaiam, fetched whole on 2026-11-30 and matched to the registered SHA-256 before reading; read in rendered page images (PDF pp. 183, 185-186, 211-214). Book IX on Isaiah 30:18-19 (col. 357); end of book IX and book X on 30:26-30 (cols. 361-364); book XI on 40:1-11 (cols. 413-418), including the omitted vv. 6-8. The tracked OCR of this volume was too poor to use. The research stage's iteration 1 re-read cols. 413-416 on page images rendered again from the re-hashed PDF (PDF pp. 211-212): on 40:1-2 his Hebrew-based lemma (dimissa) and the Septuagint's (solutum), the remission caused by the double received (Luke 12:47), everyone in whom the Spirit dwells as a consoler, and sins remitted distinguished from sins loosed through punishment; on 40:5 his Hebrew-based lemma (quod os Domini locutum est) and the Septuagint's salutare Dei, which his comment on the Jordan expounds. research/scope.md sections 3.2, 3.4, 3.6 and 7; research/interpretations.md readings 1-3."
+
+[[bindings]]
+source_id = "artifact.jacques-paul-migne.patrologia-latina-volume-26.paris-1845.internet-archive-google-pdf-0d889bd6"
+loci = [
+  "column-29",
+  "column-30",
+  "column-71",
+]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:1095d1f783cd68bdc017e71a2df9c85944875aa2184fa80ee60de0475e13b7df"
+context = "Jerome, Commentariorum in Evangelium Matthaei, fetched whole on 2026-11-30 and matched to the registered SHA-256 (63,426,233 bytes); read in page images at PDF pp. 19-20 and 43: on Matthew 3:3 (col. 29, Porphyry and the name of Isaiah in Mark 1:2), 3:4 (cols. 29-30, the camel's hair, locusts and honey) and 11:10 (col. 71, the angel by office not nature). Used to test Bede's dependence (research/scope.md section 3.1)."
+
+[[bindings]]
+source_id = "artifact.thomas-aquinas.opera-omnia-volume-14.1863-parma.ia-complete-ocr-02c6dc25"
+loci = [
+  "Expositio super Isaiam 40:1-11 (physical lines 84105-84258)",
+]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:31b59669c8b760c4cdad3cd9e682a73e60b6f9f94fda17edb12e01095c3ae5cc"
+context = "Thomas Aquinas, Expositio super Isaiam ad litteram on Isaiah 40:1-11, read in the tracked OCR of the Parma Opera omnia, volume 14 (the corpusthomisticum states are restricted and were not fetched). He divides the chapter as consolation, the promised consoler and the consoler's power; on v. 3 the voice is John the Baptist's (prepare by conversion from evil, in the desert of vices), and he reports others who read it of the return from Babylon; on v. 5 all flesh shall see, either because the Son will make himself visible to all or of the day of judgment (Apocalypse 1:7); on v. 10 the arm is strength at the judgment, or in the first coming by miracles, or in Babylon's destruction; on v. 11 the shepherd feeds, gathers and carries. research/scope.md sections 3.2 and 7; research/interpretations.md readings 1-3 (support)."
+
+[[bindings]]
+source_id = "segment.jerome.commentariorum-in-evangelium-matthaei.vallarsi-migne-pl26-1845.pl26-columns-15-218"
+loci = [
+  "liber-1",
+  "liber-2",
+]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:b4b4c1532f3ece509e86983d588765108d73d82a8b03954bfa2a409fcf0cc41c"
+context = "The same reading bound through the library's segment for Jerome's commentary inside the Migne volume, so that the witness carries Jerome's work identity: book I on Matthew 3:3-4 and book II on 11:10. It adds no new reading."
+
+[[bindings]]
+source_id = "artifact.gregory-the-great.homiliae-in-evangelia.wikisource-web-2026-09-17.complete-extracted-text-dc25dd69"
+loci = [
+  "7.1-4",
+  "20.1-14",
+]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:dd03fd6ff09944af5ba01e741418ae3278e9bc68a08acb4d0cd4538129984eea"
+context = "Gregory, Homiliae in Evangelia VII (John 1:19-28) and XX (Luke 3:1-11), read in the tracked Latin text: the voice before the Word, the way of the Lord directed to the heart, John's baptism that could not remit sins, the valleys and mountains, and all flesh seeing God's salvation at the judgment (research/scope.md sections 3.1, 3.5 and 7; the research stage relied on VII.1-3 and XX.1-8). The source-registration stage read both homilies whole, VII.1-4 (lines 80-82) and XX.1-14 (lines 233-246), and registered them as verified passages with Catena edges John 1:20-27 and Luke 3:1-11."
+
+[[bindings]]
+source_id = "artifact.bede.in-marci-evangelium-expositio.2026-10-13-latin-wikisource-migne.latin-text-b8197766"
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:838ec2d9bdd3872f40f104399e97325542dc20fc47dd3b1b4d576e018c618fc2"
+context = "Bede on Mark 1:1-8 (book I, physical lines 4-11 of the tracked transcription), read whole in the tracked Latin. Collated at the research stage against its sources: on 1:3 and 1:4 verbatim Gregory, Hom. 7.2, 20.2-3; on 1:2 the Isaiah-Malachi answer adapted from Augustine, De consensu III.7.30; the angel sentence on 1:2 and the camel's hair, locusts and honey on 1:6 from Jerome on Matthew 11:10 and 3:4 (PL 26 cols. 71, 29-30). research/scope.md section 3.1."
+
+[[bindings]]
+source_id = "artifact.nicene-and-post-nicene-fathers.series-1-volume-6.ccel-web-2026-09-17.ccel-text-ce371798"
+loci = [
+  "physical lines 10911-10945",
+  "physical lines 11236-11260",
+  "physical lines 18566-18730",
+]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:7f21e16b88aa6eba6556891bfa99280fd5662bf42ef391de140ad6d2960b329a"
+context = "Augustine, De consensu evangelistarum (Salmond's English, NPNF 1/6): II.6.18 (Mark 1:1-3 quoted), II.12.25 (the Isaian testimony to John in Mark and Luke) and III.7.28-31 (the Jeremiah-Zechariah attribution at Matthew 27:9 and the Spirit-ruled memory), read in the tracked CCEL text. The English is Salmond's; Augustine's argument, not the wording, is relied on."
+
+[[bindings]]
+source_id = "artifact.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.wikisource-part-9-latin-text"
+loci = [
+  "84.1-16",
+]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:4ec924c6b55bfe5458a51ad4efa23e437507b846582d1d62cca86f8d68cc730d"
+context = "Augustine, Enarratio in Psalmum 84, read whole in the tracked Latin: 84.3 (past tenses for future things), 84.9-11 (salutare tuum as Christ; inward hearing), 84.12 (mercy and truth, justice and peace), 84.13-14 (Veritas de terra orta est: Christ born of the Virgin; confession of sins), 84.15 (the Lord gives sweetness) and 84.16 (justice before him: confession makes the way, Parate viam Domino). The research stage's iteration 1 re-read 84.12-16: 84.13 adds that truth was born of the Virgin so that he might offer the sacrifice for sins, and the lemma of 84.16 reads praeibit where the Nova Vulgata and the Clementine have ambulabit, the join to John's cry resting on via and ponet in via (propers/verified.md finding 2). research/scope.md section 3.3; research/interpretations.md readings 1 and 2, and 84.3 in reading 3's psalm row."
+
+[[bindings]]
+source_id = "passage.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.84-3"
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:cd45f2f9744330679057981ae341f9cc65b1c61a56695eef64b0edfabc61ec30"
+context = "The registered passage for Enarratio 84 section 3, read in the bound artifact above at the research stage."
+
+[[bindings]]
+source_id = "passage.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.84-9"
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:25636de5bca634bcc0985b00cfd47c09b6edc0d951ab6aa27198c5a399fa8824"
+context = "The registered passage for Enarratio 84 section 9, read in the bound artifact above at the research stage."
+
+[[bindings]]
+source_id = "passage.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.84-12"
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:aeb36e423254b39f49aa9425b3f32b17f603260e97109d4a5c746fa369dbca50"
+context = "The registered passage for Enarratio 84 section 12, read in the bound artifact above at the research stage."
+
+[[bindings]]
+source_id = "passage.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.84-13"
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:784f79ae91d9cb0bff413b31fe8334390bae00034dfa220ef6a1eff358f60f59"
+context = "The registered passage for Enarratio 84 section 13, read in the bound artifact above at the research stage."
+
+[[bindings]]
+source_id = "passage.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.84-14"
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:8ff6746795f8dc174258e9d43d362c6de7dba0d7fda9a80717e6805e0caec2ee"
+context = "The registered passage for Enarratio 84 section 14, read in the bound artifact above at the research stage."
+
+[[bindings]]
+source_id = "passage.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.84-16"
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:49d085a0e6b043d8436604d6d4d13b7f676c05f56a39a5861c0e5feff7e495a0"
+context = "The registered passage for Enarratio 84 section 16, read in the bound artifact above at the research stage."
+
+[[bindings]]
+source_id = "artifact.augustine.de-civitate-dei.hoffmann-csel40-1899-1900.csel40-2-tei"
+loci = [
+  "20.18",
+  "20.24",
+]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:c8c46915ec1d5dd7bf34a4332481bd214a4c8c42aadf62da985ec3fd29224b9a"
+context = "Augustine, De civitate Dei XX.18, his exposition of 2 Peter 3:3-13 on the world's end by fire, and XX.24, where he returns to 2 Peter 3:10-11; printed pp. 468-470 and 491-492, read in the tracked CSEL TEI, notes removed for reading. His text has exurentur and properantes ad praesentiam (propers/verified.md finding 3; research/scope.md section 3.4)."
+
+[[bindings]]
+source_id = "artifact.ambrose.expositio-evangelii-secundum-lucam.latin-migne-corpus-corporum-web-2026-09-05.wikisource-liber-ii-4084596e"
+loci = [
+  "2.67",
+  "2.68",
+  "2.69",
+  "2.70",
+  "2.71",
+  "2.72",
+  "2.73",
+  "2.74",
+  "2.75",
+  "2.76",
+  "2.77",
+  "2.78",
+  "2.79",
+  "2.80",
+  "2.81",
+  "2.82",
+]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:3847ea12c5eedcafb3dc33024c78f997d518de28e1a0f88b547de5e54777886e"
+context = "Ambrose, Expositio evangelii secundum Lucam II.67-82 on Luke 3:2-17, read in the tracked Latin: the desert as the Church; a figure of John as the Law, which Ambrose reports that many give (plerique sancto Joanni typum Legis imponunt) and explains, because the Law could denounce sin but not forgive it (68, re-read by the research stage's iteration 1); his dress and food; the voice that precedes the Word (73); and the baptism of penance distinguished from that of grace (79). He does not expound 3:5-6. research/scope.md sections 3.1 and 3.5; research/interpretations.md reading 1."
+
+[[bindings]]
+source_id = "passage.thomas-aquinas.catena-aurea-in-marcum.1842-english-oxford-ccel.01-02-03"
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:d3c54aaec9f78cc99662188397fb7d18260f94f75ef4091b69c5001a1ac32a41"
+context = "Catena Aurea on Mark 1:2-3, used as a lead map (guidance: a catena is a lead map only). Its Bede is verified against Bede's own text above; its Jerome (Ep. 57) and Pseudo-Augustine are leads not read (research/scope.md section 3.1)."
+
+[[bindings]]
+source_id = "passage.thomas-aquinas.catena-aurea-in-marcum.1842-english-oxford-ccel.01-04-08"
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:d967f5ddbe4a1dbc8ca9d939f6cd12ca34fffac0a69e70ce2d5f924a28e3b0de"
+context = "Catena Aurea on Mark 1:4-8, used as a lead map. It credits to Bede words that are, at their source, Gregory's (Hom. 20.2) and Jerome's (on Matthew 3:4); research/scope.md section 3.1."
+
+# ---- Liturgical commentators on this Sunday's chants (research/scope.md section 3.7). The formulary query listed none; these were found by a direct search of the held texts.
+
+[[bindings]]
+source_id = "artifact.honorius-augustodunensis.gemma-animae.1895-garnier-migne-pl-172.ia-djvu-ocr-2ebfcb5f"
+loci = [
+  "IV.100",
+]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:665511bc1fd8296ba8431c2e3e3717b6e29df4fa145e1b6706a78bf81dafd667"
+context = "Honorius Augustodunensis, Gemma animae IV.100, Dominica secunda in Adventu 'Populus Sion' (physical lines 57446-57476), and, in the same tracked volume, his Sacramentarium XCI (physical lines 63056-63066), read in the tracked OCR of PL 172. He reads the Introit's ad salvandas gentes as the calling of the Gentiles and the Communion as the Church of the Gentiles applauded by the prophetic order, within the historical formulary (Excita corda; Romans 15; Luke 21)."
+
+[[bindings]]
+source_id = "artifact.rupert-of-deutz.de-divinis-officiis.latin-migne-pl-170.ia-djvu-ocr-2e2ca850"
+loci = [
+  "III.1 (physical lines 3688-3748)",
+  "III.3 (physical lines 3895-4024)",
+]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:7ec56124e31762f147f8aed197516894e92dc2d5ec7de99bcc91a9f11d1a98d3"
+context = "Rupert of Deutz, De divinis officiis III.1 (the four Advent Sundays: the second sounds the prophetic office, Populus Sion) and III.3 (the Second Sunday), read in the tracked OCR of PL 170. He reads the Introit's glory of the voice as Venite, benedicti (Matthew 25) and joins the Communion Ierusalem, surge to the old postcommunion's terrena respuens et amans caelestia (owner finding 7)."
+
+[[bindings]]
+source_id = "artifact.william-durandus.rationale-divinorum-officiorum.1612-lyon-tomus-secundus.ia-djvu-ocr-b9b266dd"
+loci = [
+  "VI, De secunda Dominica Adventus (physical lines 1183-1266)",
+]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:5be12620687e1829e19de144d3c79009d8b9dce221c126174799a60e3facbb4a"
+context = "William Durandus, Rationale VI, chapter on the Second Sunday of Advent, read in the tracked OCR of the 1612 Lyon printing. He reads the Introit of both comings, the station at the church called Jerusalem, and the Communion from Baruch 4-5 of both comings."
+
+[[bindings]]
+source_id = "artifact.sicard-of-cremona.mitrale.latin-migne-pl-213.ia-djvu-ocr-ea9fd813"
+loci = [
+  "physical lines 15184-15212",
+]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:f7ef227833c6454f7bea588021ba7c000d14f6dc1220746e710f6f3d8a19f761"
+context = "Sicard of Cremona, Mitrale, on the Introit of the Second Sunday of Advent, read in the tracked OCR of PL 213. His image of the pilgrim people as a child crying for its absent father, comforted by its mother, follows Rupert's (research/scope.md section 3.7)."
+
+[[bindings]]
+source_id = "artifact.berno-of-reichenau.libellus-de-quibusdam-rebus-ad-missae-officium-pertinentibus.latin-migne-pl-142.ia-djvu-ocr-991758f7"
+loci = [
+  "physical lines 85804-85819",
+  "physical lines 90310-90330",
+]
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:4778aee25531318267265263f4cd2dd69bb05dcae281e5fd650bbf8d6e3433d3"
+context = "Berno: the formulary query's weak match (Libellus V, a different Collect) and a tonary list naming Ant. Populus Sion among antiphons of one mode; neither expounds this Mass (research/scope.md section 3.7)."
+
+# ---- Context and chronology.
+
+[[bindings]]
+source_id = "artifact.catholic-encyclopedia.volume-8.new-york-1910.newadvent-08377a-f81e2c23-article-text"
+loci = [
+  "physical lines 18-22",
+  "physical lines 86-90",
+]
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:fe5c1682bc9df4a6ffe2e0a61f7ac28267f049a6ffef975b9a78bc795774f656"
+context = "Maas, 'Jesus Christ', read for the narrated-event subject added to the chronology corpus: Luke 3:1's fifteenth year of Tiberius as A.U.C. 778 or 782, and the First Journey. No date was taken from it (src/sources/chronology/events.yaml, life-of-christ.preaching-of-john-the-baptist; research/scope.md section 8)."
+
+# ---- Leads: registered sources named by the discovery query or the catena and not read.
+
+[[bindings]]
+source_id = "passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-84-verses-9-10"
+role = "lead"
+states = ["cataloged"]
+context = "Bellarmine on Psalm 84:9-10; held, not read at this stage (research/scope.md section 10)."
+
+[[bindings]]
+source_id = "passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-84-verses-11-12"
+role = "lead"
+states = ["cataloged"]
+context = "Bellarmine on Psalm 84:11-12; held, not read."
+
+[[bindings]]
+source_id = "passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-84-verse-13"
+role = "lead"
+states = ["cataloged"]
+context = "Bellarmine on Psalm 84:13; held, not read."
+
+[[bindings]]
+source_id = "passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-84-verse-14"
+role = "lead"
+states = ["cataloged"]
+context = "Bellarmine on Psalm 84:14; held, not read."
+
+[[bindings]]
+source_id = "passage.thomas-aquinas.catena-aurea-in-marcum.1842-english-oxford-ccel.01-01-01"
+role = "lead"
+states = ["cataloged"]
+context = "Catena Aurea on Mark 1:1; held, not read."
+
+# ---- Registered by the source-registration stage (2026-11-30) from the research and context stages' re-hashed receipts.
+
+[[bindings]]
+source_id = "artifact.catholic-church.nova-vulgata.vatican-official-web.evangelium-secundum-marcum-46e2598d"
+loci = [
+  "Mark 1:1-15",
+]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:a26632972f9dbf0d183f4238d4d8cffb89fd2c2a1df9c32b0c34aa0b9ce585ba"
+context = "The Lectionary Latin's Bible for the Gospel (Praenotanda 119), web state of 2026-11-30 (82,944 bytes), read by the research stage at Mark 1:1-15: v. 2 in Isaia propheta, v. 4 praedicans baptismum paenitentiae (propers/verified.md finding 4). Registered by the source-registration stage from the research stage's re-hashed receipt. Restricted; not retained."
+
+[[bindings]]
+source_id = "artifact.catholic-church.nova-vulgata.vatican-official-web.evangelium-secundum-lucam-e87c89af"
+loci = [
+  "Luke 3:1-9",
+]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:858c73da6f5bf5955bd4d37b71ee5f833d56bec82a5542eca489c4e6fe65fd96"
+context = "The Lectionary Latin's Bible for the Alleluia verse Luke 3:4, 6, web state of 2026-11-30 (140,188 bytes), read by the research stage at Luke 3:1-9 (propers/verified.md finding 5). Registered by the source-registration stage from the research stage's re-hashed receipt. Restricted; not retained."
+
+[[bindings]]
+source_id = "artifact.catholic-church.nova-vulgata.vatican-official-web.epistula-ii-petri-be026c11"
+loci = [
+  "2 Pet 1:1-3:18",
+]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:cbf743c23e80db2607d0fd224b736bc2bd9e036368c4dd1c4a08597a4c87e54a"
+context = "The Lectionary Latin's Bible for the second reading, web state of 2026-11-30 (13,359 bytes), read whole by the research stage: 3:10 invenientur and 3:12 properantes adventum diei Dei, where the Clementine and the Fathers read otherwise (propers/verified.md finding 3). Registered by the source-registration stage from the research stage's re-hashed receipt. Restricted; not retained."
+
+[[bindings]]
+source_id = "artifact.catholic-church.nova-vulgata.vatican-official-web.liber-baruch-b09e9ca6"
+loci = [
+  "Bar 4:30-5:9",
+]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:f3bb183613f069c5cbdc759843f3e4abf360cae91ebdcb11fbcb61ad70bfeef3"
+context = "The Nova Vulgata Baruch, web state of 2026-11-30 (31,177 bytes), read by the research stage at 4:30-5:9 for the Communion antiphon's adaptation of 5:5 and 4:36 (owner finding 5). Registered by the source-registration stage from the research stage's re-hashed receipt. Restricted; not retained."
+
+[[bindings]]
+source_id = "artifact.united-states-conference-of-catholic-bishops.daily-readings.2026-11-30-page-for-2026-12-06.lectionary-5-7c08338f"
+loci = [
+  "Lectionary: 5",
+  "Reading 1",
+  "Responsorial Psalm",
+  "Reading 2",
+  "Alleluia",
+  "Gospel",
+]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:6ce51ffddcfc4525ab6ec21707440929c0478dd9dc471b395360080793c53cfa"
+context = "The readings page for 6 December 2026 in its state of 2026-11-30 (56,368 bytes), read whole by the context-resolution stage (research/context.md) for the dated appointment, the citations and the United States rendering of Isaiah 40:9, and relied on by propers/verified.md findings 1-2 (the psalm citation printed 9-10-11-12 against the Ordo's 9ab-10). Registered by the source-registration stage from the context stage's re-hashed receipt; no other state of the page is registered. The approved English is described, not reproduced; restricted."
+
+[[bindings]]
+source_id = "artifact.catholic-church.de-benedictionibus.2026-11-30-catholic-culture-1989-us-transcription.advent-wreath-html-86d3bcd2"
+loci = [
+  "1509",
+  "1513",
+]
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:74cd0a53f05ede2d4b85292525e8111845f5d78f3edde88a54caa7e95fb24058"
+context = "Book of Blessings, Order for the Blessing of an Advent Wreath, third-party transcription in its state of 2026-11-30 (58,055 bytes), read by the context-resolution stage at nos. 1509-1518 for the advent-wreath branch of research/context.md: no. 1509 (the blessing on the First Sunday) and no. 1513 (on later Sundays the candles are lit with no added rite). Registered by the source-registration stage from the context stage's re-hashed receipt; the earlier registered states of 2026-11-23 and 2026-11-26 differ and were not read. The printed ritual book was not read. Restricted; described, not reproduced."
+
+[[bindings]]
+source_id = "artifact.jacques-paul-migne.patrologia-latina-volume-93.paris-1862.internet-archive-pdf-40ec766e"
+loci = [
+  "column-81",
+  "column-82",
+  "column-83",
+  "column-84",
+]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:4a9a348e0f1a579c3529c5e1e6b43a0f218dcc3413e3d5a34d23ce77eb512684"
+context = "Bede, In epistolas septem catholicas, on 2 Peter 3:8-15, read by the research stage on rendered page images of PDF pp. 45-46 (cols. 81-84) of the whole PDF fetched on 2026-11-30 and hashed before reading: the day and the thousand years equal with the Creator, the Lord who does not delay, the aerial heavens that pass, the world changed for the better in figure not substance, the holy vigils of 3:14 and the patience that saves; no separate comment on 3:11-12 (research/scope.md sections 3.4 and 6; research/interpretations.md reading 3). Registered by the source-registration stage from that receipt, re-hashed. Remote: the 88,817,013-byte file is not retained."
+
+[[bindings]]
+source_id = "artifact.jacques-paul-migne.patrologia-latina-volume-93.paris-1862.ia-djvu-ocr-36b5deeb"
+loci = [
+  "column-81",
+  "column-82",
+  "column-83",
+  "column-84",
+]
+role = "context"
+states = ["cataloged", "acquired"]
+source_fingerprint = "sha256:07108ea4c7fe7cab5b816c1efae13a809f27d93df8e17c232ff3d57353f54180"
+context = "The Internet Archive OCR of the same volume, fetched whole with the PDF and used by the research stage only to locate Bede on 2 Peter 3 (physical line 5487); its wording was not relied on, and the page images govern. Registered and retained by the source-registration stage."
+
+[[bindings]]
+source_id = "segment.bede.in-epistolas-septem-catholicas.1862-migne-pl-93.pl93-columns-9-130"
+loci = [
+  "2 Pet 3:8-15 (PL 93 cols. 81-84, PDF pp. 45-46)",
+]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:82b9bee9bcf06b11642288c9c5dce1a924fa408cb8ce38600a82ec54065fb30a"
+context = "The same reading of Bede on 2 Peter 3:8-15 bound through the library's segment for his commentary inside the Migne volume, so that the witness carries Bede's work identity. It adds no new reading."
+
+[[bindings]]
+source_id = "segment.jerome.commentarii-in-isaiam.1865-vallarsi-migne-pl24.pl24-columns-17-704"
+loci = [
+  "IX on Isaiah 30:18-19 (cols. 357-358)",
+  "IX-X on Isaiah 30:26-30 (cols. 361-364)",
+  "XI on Isaiah 40:1-11 (cols. 413-418)",
+]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:88df5d772d28159e47c37613d55e8b2d4ff677d8ab9923fc7a2b974054dfe33c"
+context = "The reading of binding 39 (Jerome, Commentarii in Isaiam, on page images of the PL 24 PDF) bound through the segment the source-registration stage registered for his commentary inside the Migne volume, so that the witness carries Jerome's work identity. It adds no new reading."
