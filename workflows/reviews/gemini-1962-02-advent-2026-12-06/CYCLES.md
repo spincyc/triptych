@@ -96,13 +96,23 @@ the workflow packet's declared `high` or `xhigh` requirement);
    (`pdftex`, 2 passes each, `failed: []`, `problems: []`): canonical expansive
    study (`32` pages, `489,186` bytes), concise comparative study (`12` pages,
    `391,546` bytes), and spoken homily (`4` pages, `290,413` bytes).
-3. **Reconciliation with `origin/main`:** Merged `origin/main` (which gained
-   GPT and Claude Second Sunday of Advent publications, Gemini Wave 3 and
-   Immaculate Conception `F03`, `7e8d0b066b` Advent II chronology settings /
-   Psalm 49 fix, and `cf11fb7963` multi-paragraph `latinproper` web-edition
-   italics) into `feature/triptych/propers`, reconciled overlapping source
-   records and `fragment-loci.yaml`, refreshed generated chronology and
-   document-type outputs if required by `origin/main`'s chronology update,
-   re-verified native print compilation, re-recorded `release/browser-products.json`,
-   refreshed `release/public-alpha.json` and `src/index/`, and ran all Pages
-   deployment gates locally before pushing to `origin/main`.
+3. **Reconciliation with `origin/main` (`8925c85aa9`):** Merged `origin/main`
+   (`a19c570661`, which gained GPT and Claude Second Sunday of Advent
+   publications, Gemini Wave 3 and Immaculate Conception `F03`, `7e8d0b066b`
+   Advent II chronology settings and Psalm 49 correction, `cf11fb7963`
+   multi-paragraph `latinproper` web-edition italics, and `362db8e75a`
+   run-archive privacy glob fix) into `feature/triptych/propers`. Took
+   `origin/main`'s published versions for 22 overlapping source records under
+   `src/sources/works/`, updated `bindings[23]` (`ordo-5d7cc5fb`) fingerprint
+   and matching disposition digest for the merged ICRSP edition record, merged
+   21 unique new edges into `src/sources/commentary/fragment-loci.yaml` (2,179
+   fragments), and refreshed Gemini source inventories (39 publications) and
+   the source-family ledger catalog pin. Because the document type dynamically
+   assembles live chronology from `src/sources/chronology/`, `7e8d0b066b`'s
+   Advent II settings and Psalm 49 fix automatically take effect in the live
+   site and print appendix while all reviewed study, concise, and homily prose
+   remains unchanged (and independent of the removed Psalm 49 row). Re-verified
+   `tools/source-library validate`, `check-content-preflight`, `web-edition
+   check`, `native-print-compile`, `browser-products`, `release-bindings`,
+   `corpus-index`, and all Pages deployment gates locally before pushing to
+   `origin/main`.
