@@ -1,11 +1,11 @@
 inventory_schema = 1
 record_type = "publication-source-inventory"
 provider = "gemini"
-audited_on = "2026-11-30"
+audited_on = "2026-11-29"
 discovery_rule = "src/gemini/**/main.tex"
-publication_count = 28
-source_surface_file_count = 803
-snapshot = "sha256:cc39634e9a768ae503233aadf3dee0a5e24fcfb673cf46e54de25902fcf89cbb"
+publication_count = 38
+source_surface_file_count = 1070
+snapshot = "sha256:da19a25f085844385b536c77c48a4233890d6333a2a27cd7d118758e09e94d6a"
 
 [[owners]]
 id = "owner.articles.faith.four-last-things"
@@ -16,6 +16,16 @@ roots = ["src/gemini/articles/faith/four-last-things-shared"]
 id = "owner.biographies.shared"
 kind = "shared-render-owner"
 roots = ["src/gemini/biographies/shared"]
+
+[[owners]]
+id = "owner.devotions.novenas.shared"
+kind = "shared-prayer-owner"
+roots = ["src/gemini/devotions/novenas/shared"]
+
+[[owners]]
+id = "owner.history.biblical-translations"
+kind = "shared-render-owner"
+roots = ["src/gemini/history/biblical-translations"]
 
 [[owners]]
 id = "owner.liturgy.roman-rite.postconciliar.2008-latin-2011-us-english.roman-sanctuary-dictionary"
@@ -31,6 +41,17 @@ roots = ["src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition
 id = "owner.typesetting.common"
 kind = "shared-typesetting-owner"
 roots = ["src/common"]
+
+[[documents]]
+id = "articles/canon-law/natural-positive-divine-human-law"
+main = "src/gemini/articles/canon-law/natural-positive-divine-human-law/main.tex"
+publication_kind = "canonical"
+source_mode = "local"
+inventory_state = "sources-categorized"
+source_categories = ["canon-law", "classical", "historical-primary", "institutional-current", "magisterial", "patristic", "scholastic", "scripture"]
+[[documents.record_owners]]
+id = "articles/canon-law/natural-positive-divine-human-law"
+relationship = "local"
 
 [[documents]]
 id = "articles/faith/against-the-instrumentalists"
@@ -144,6 +165,17 @@ id = "articles/faith/reading-metaphysics"
 relationship = "local"
 
 [[documents]]
+id = "articles/faith/that-great-and-terrible-commerce"
+main = "src/gemini/articles/faith/that-great-and-terrible-commerce/main.tex"
+publication_kind = "canonical"
+source_mode = "local"
+inventory_state = "sources-categorized"
+source_categories = ["historical-primary", "liturgical", "magisterial", "patristic", "scholastic", "scripture"]
+[[documents.record_owners]]
+id = "articles/faith/that-great-and-terrible-commerce"
+relationship = "local"
+
+[[documents]]
 id = "articles/faith/the-due-return"
 main = "src/gemini/articles/faith/the-due-return/main.tex"
 publication_kind = "canonical"
@@ -205,6 +237,65 @@ id = "owner.biographies.shared"
 relationship = "render-import"
 
 [[documents]]
+id = "devotions/novenas/00-ascension-to-pentecost"
+main = "src/gemini/devotions/novenas/00-ascension-to-pentecost/main.tex"
+publication_kind = "canonical"
+source_mode = "local"
+inventory_state = "sources-categorized"
+source_categories = ["historical-primary", "institutional-current", "liturgical", "magisterial", "patristic", "prayer-devotional", "scholastic", "scripture"]
+[[documents.record_owners]]
+id = "devotions/novenas/00-ascension-to-pentecost"
+relationship = "local"
+[[documents.record_owners]]
+id = "owner.devotions.novenas.shared"
+relationship = "render-import"
+
+[[documents]]
+id = "devotions/novenas/00-ascension-to-pentecost-daily-prayer"
+main = "src/gemini/devotions/novenas/00-ascension-to-pentecost-daily-prayer/main.tex"
+publication_kind = "derived-companion"
+source_mode = "mixed"
+inventory_state = "sources-categorized"
+source_categories = ["liturgical", "prayer-devotional"]
+[[documents.record_owners]]
+id = "devotions/novenas/00-ascension-to-pentecost-daily-prayer"
+relationship = "local-routing"
+[[documents.record_owners]]
+id = "devotions/novenas/00-ascension-to-pentecost"
+relationship = "derived-source-owner"
+[[documents.record_owners]]
+id = "owner.devotions.novenas.shared"
+relationship = "render-import"
+
+[[documents]]
+id = "history/biblical-translations/01-septuagint"
+main = "src/gemini/history/biblical-translations/01-septuagint/main.tex"
+publication_kind = "canonical"
+source_mode = "local"
+inventory_state = "sources-categorized"
+source_categories = ["classical", "historical-primary", "magisterial", "patristic", "scripture", "secondary"]
+[[documents.record_owners]]
+id = "history/biblical-translations/01-septuagint"
+relationship = "local"
+[[documents.record_owners]]
+id = "owner.history.biblical-translations"
+relationship = "render-import"
+
+[[documents]]
+id = "history/biblical-translations/02-vulgate"
+main = "src/gemini/history/biblical-translations/02-vulgate/main.tex"
+publication_kind = "canonical"
+source_mode = "local"
+inventory_state = "sources-categorized"
+source_categories = ["historical-primary", "liturgical", "magisterial", "patristic", "scripture", "secondary"]
+[[documents.record_owners]]
+id = "history/biblical-translations/02-vulgate"
+relationship = "local"
+[[documents.record_owners]]
+id = "owner.history.biblical-translations"
+relationship = "render-import"
+
+[[documents]]
 id = "liturgy/roman-rite/1962/propers/temporal/01-first-sunday-of-advent"
 main = "src/gemini/liturgy/roman-rite/1962/propers/temporal/01-first-sunday-of-advent/main.tex"
 publication_kind = "canonical"
@@ -216,14 +307,25 @@ id = "liturgy/roman-rite/1962/propers/temporal/01-first-sunday-of-advent"
 relationship = "local"
 
 [[documents]]
-id = "liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent"
-main = "src/gemini/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/main.tex"
+id = "liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"
+main = "src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/main.tex"
 publication_kind = "canonical"
 source_mode = "local"
 inventory_state = "sources-categorized"
-source_categories = ["finding-aid", "historical-primary", "institutional-current", "liturgical", "magisterial", "patristic", "prayer-devotional", "repository-internal", "scholastic", "scripture", "secondary"]
+source_categories = ["historical-primary", "liturgical", "magisterial", "patristic", "repository-internal", "scholastic", "scripture", "secondary"]
 [[documents.record_owners]]
-id = "liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent"
+id = "liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"
+relationship = "local"
+
+[[documents]]
+id = "liturgy/roman-rite/1962/reference/assembling-the-mass"
+main = "src/gemini/liturgy/roman-rite/1962/reference/assembling-the-mass/main.tex"
+publication_kind = "canonical"
+source_mode = "local"
+inventory_state = "sources-categorized"
+source_categories = ["canon-law", "historical-primary", "institutional-current", "liturgical", "magisterial", "secondary"]
+[[documents.record_owners]]
+id = "liturgy/roman-rite/1962/reference/assembling-the-mass"
 relationship = "local"
 
 [[documents]]
@@ -341,6 +443,17 @@ id = "theology/angelology"
 relationship = "local"
 
 [[documents]]
+id = "theology/heresies/heresies-in-catholic-history"
+main = "src/gemini/theology/heresies/heresies-in-catholic-history/main.tex"
+publication_kind = "canonical"
+source_mode = "local"
+inventory_state = "sources-categorized"
+source_categories = ["canon-law", "historical-primary", "institutional-current", "magisterial", "patristic", "scholastic", "scripture", "secondary"]
+[[documents.record_owners]]
+id = "theology/heresies/heresies-in-catholic-history"
+relationship = "local"
+
+[[documents]]
 id = "theology/mariology/ark-of-the-covenant"
 main = "src/gemini/theology/mariology/ark-of-the-covenant/main.tex"
 publication_kind = "canonical"
@@ -349,6 +462,28 @@ inventory_state = "sources-categorized"
 source_categories = ["finding-aid", "historical-primary", "institutional-current", "magisterial", "patristic", "prayer-devotional", "scholastic", "scripture", "secondary"]
 [[documents.record_owners]]
 id = "theology/mariology/ark-of-the-covenant"
+relationship = "local"
+
+[[documents]]
+id = "theology/mariology/immaculate-conception"
+main = "src/gemini/theology/mariology/immaculate-conception/main.tex"
+publication_kind = "canonical"
+source_mode = "local"
+inventory_state = "sources-categorized"
+source_categories = ["canon-law", "finding-aid", "historical-primary", "institutional-current", "liturgical", "magisterial", "patristic", "prayer-devotional", "scholastic", "scripture", "secondary"]
+[[documents.record_owners]]
+id = "theology/mariology/immaculate-conception"
+relationship = "local"
+
+[[documents]]
+id = "theology/mariology/rosary"
+main = "src/gemini/theology/mariology/rosary/main.tex"
+publication_kind = "canonical"
+source_mode = "local"
+inventory_state = "sources-categorized"
+source_categories = ["canon-law", "historical-primary", "institutional-current", "liturgical", "magisterial", "patristic", "prayer-devotional", "scholastic", "scripture"]
+[[documents.record_owners]]
+id = "theology/mariology/rosary"
 relationship = "local"
 
 [[documents]]
@@ -372,6 +507,102 @@ source_categories = ["canon-law", "institutional-current", "magisterial", "patri
 [[documents.record_owners]]
 id = "theology/sacraments"
 relationship = "derived-source-owner"
+
+[[files]]
+path = "src/gemini/articles/canon-law/natural-positive-divine-human-law/main.tex"
+sha256 = "03974b7f1e2bdd0b816894409c9643a1f86f79b7248c6de1a627590f721dc608"
+kind = "publication-main"
+owners = ["articles/canon-law/natural-positive-divine-human-law"]
+
+[[files]]
+path = "src/gemini/articles/canon-law/natural-positive-divine-human-law/publication.toml"
+sha256 = "41f904c703f132d83190080351953e5d663abc1075dd30488b104e7e21850c48"
+kind = "publication-contract"
+owners = ["articles/canon-law/natural-positive-divine-human-law"]
+
+[[files]]
+path = "src/gemini/articles/canon-law/natural-positive-divine-human-law/research/cold-review.md"
+sha256 = "2f6cff7553a1485f9711c5ca0a21bab4e23dc690bd9663589243671eacba44a5"
+kind = "research-record"
+owners = ["articles/canon-law/natural-positive-divine-human-law"]
+
+[[files]]
+path = "src/gemini/articles/canon-law/natural-positive-divine-human-law/research/scope.md"
+sha256 = "5998aa2e1b6e7634aa2fa91647e0fa25380d945a82b8a1ce00f0630896907add"
+kind = "research-scope"
+owners = ["articles/canon-law/natural-positive-divine-human-law"]
+
+[[files]]
+path = "src/gemini/articles/canon-law/natural-positive-divine-human-law/research/source-audit.md"
+sha256 = "91d8ff57649c3d6712af5ce8cf8b8b4b145ffe8a5e8da77c21bd7c06add9c86c"
+kind = "legacy-source-audit"
+owners = ["articles/canon-law/natural-positive-divine-human-law"]
+
+[[files]]
+path = "src/gemini/articles/canon-law/natural-positive-divine-human-law/research/source-bindings.toml"
+sha256 = "f35500b05f779aa7086990aa9e85cac393aacbca222d5d9f6fc43e02494bff36"
+kind = "source-binding"
+owners = ["articles/canon-law/natural-positive-divine-human-law"]
+
+[[files]]
+path = "src/gemini/articles/canon-law/natural-positive-divine-human-law/sections/01-four-rules-one-conscience.tex"
+sha256 = "553dc9891d5cb2646d6ad0c0f6e0695c2a51831be40617946ccc6bef9e882b67"
+kind = "rendered-content"
+owners = ["articles/canon-law/natural-positive-divine-human-law"]
+
+[[files]]
+path = "src/gemini/articles/canon-law/natural-positive-divine-human-law/sections/02-nature-reason-and-the-ancient-witness.tex"
+sha256 = "b5c75f0d5b457a9abd6fa686342a4b85fded7a658ae9821d8936113b9a64abdb"
+kind = "rendered-content"
+owners = ["articles/canon-law/natural-positive-divine-human-law"]
+
+[[files]]
+path = "src/gemini/articles/canon-law/natural-positive-divine-human-law/sections/03-the-thomistic-synthesis.tex"
+sha256 = "5ac845aac7475b11f410250d561fc6111446b35d2a1807827715a88aa96a25f1"
+kind = "rendered-content"
+owners = ["articles/canon-law/natural-positive-divine-human-law"]
+
+[[files]]
+path = "src/gemini/articles/canon-law/natural-positive-divine-human-law/sections/04-two-powers-conscience-and-the-magisterium.tex"
+sha256 = "e254691d668626644b57ae4ac1801587d696b2f832dea15edeb777d509483794"
+kind = "rendered-content"
+owners = ["articles/canon-law/natural-positive-divine-human-law"]
+
+[[files]]
+path = "src/gemini/articles/canon-law/natural-positive-divine-human-law/sections/05-living-canon-law-latin-and-eastern.tex"
+sha256 = "493d6dcb5b09233cc098836efc60f3bdb45fbc583000884da4b6c26bd03f1fb9"
+kind = "rendered-content"
+owners = ["articles/canon-law/natural-positive-divine-human-law"]
+
+[[files]]
+path = "src/gemini/articles/canon-law/natural-positive-divine-human-law/sections/06-concurrent-obligations-and-hard-cases.tex"
+sha256 = "fed4cc50d66049fe02b3df05eaac39407134b9b9194e0906494f6a5de084de6f"
+kind = "rendered-content"
+owners = ["articles/canon-law/natural-positive-divine-human-law"]
+
+[[files]]
+path = "src/gemini/articles/canon-law/natural-positive-divine-human-law/sections/85-appendix-canons.tex"
+sha256 = "124f2d05ed655ba98918b949953130a6b3583e4a74488d97d4f934ad5820ff40"
+kind = "rendered-content"
+owners = ["articles/canon-law/natural-positive-divine-human-law"]
+
+[[files]]
+path = "src/gemini/articles/canon-law/natural-positive-divine-human-law/sections/90-scope-method-qualifications.tex"
+sha256 = "095280f91cf1aded9b2297d5197b55540b13878fda41a3c9d3949c341a33e953"
+kind = "rendered-content"
+owners = ["articles/canon-law/natural-positive-divine-human-law"]
+
+[[files]]
+path = "src/gemini/articles/canon-law/natural-positive-divine-human-law/sections/99-references.tex"
+sha256 = "6b88b8da9d2b0c604bb653e440588d5f533d8a75ac3d6ba2ce34da3ad9d1bed3"
+kind = "rendered-content"
+owners = ["articles/canon-law/natural-positive-divine-human-law"]
+
+[[files]]
+path = "src/gemini/articles/canon-law/natural-positive-divine-human-law/web-edition.toml"
+sha256 = "ad838664de111970688b4f3ecc52643b3d75de79b2d0f15d2ad013650386ea2c"
+kind = "rendered-content"
+owners = ["articles/canon-law/natural-positive-divine-human-law"]
 
 [[files]]
 path = "src/gemini/articles/faith/against-the-instrumentalists/main.tex"
@@ -1412,6 +1643,108 @@ kind = "rendered-content"
 owners = ["articles/faith/reading-metaphysics"]
 
 [[files]]
+path = "src/gemini/articles/faith/that-great-and-terrible-commerce/main.tex"
+sha256 = "64f29fd48dd3646687a0b8f285692b97edd8b82e16d73a9d9f26aec6d8bbde47"
+kind = "publication-main"
+owners = ["articles/faith/that-great-and-terrible-commerce"]
+
+[[files]]
+path = "src/gemini/articles/faith/that-great-and-terrible-commerce/publication.toml"
+sha256 = "6b5b8271812ad2ae65d7899d1474021a189f0b3e87b5d2567266596d442e836e"
+kind = "publication-contract"
+owners = ["articles/faith/that-great-and-terrible-commerce"]
+
+[[files]]
+path = "src/gemini/articles/faith/that-great-and-terrible-commerce/research/cold-review.md"
+sha256 = "41e99287d5383f861ef3949bad6d90dec001a143ecdd60786b828e70e4ea6e46"
+kind = "research-record"
+owners = ["articles/faith/that-great-and-terrible-commerce"]
+
+[[files]]
+path = "src/gemini/articles/faith/that-great-and-terrible-commerce/research/scope.md"
+sha256 = "251be7aee66dfc6cbca516afe4121e2f1671b73555591e182840a9eb503dba64"
+kind = "research-scope"
+owners = ["articles/faith/that-great-and-terrible-commerce"]
+
+[[files]]
+path = "src/gemini/articles/faith/that-great-and-terrible-commerce/research/source-audit.md"
+sha256 = "7bc0b0f0eb34c27aca079432ab63427c92ba42c9dc49c64552b833f6bfd93294"
+kind = "legacy-source-audit"
+owners = ["articles/faith/that-great-and-terrible-commerce"]
+
+[[files]]
+path = "src/gemini/articles/faith/that-great-and-terrible-commerce/research/source-bindings.toml"
+sha256 = "fb7162d00d6fe9c1b948453cb4ffa040c05e847d6b64a680d99d608d179aaeae"
+kind = "source-binding"
+owners = ["articles/faith/that-great-and-terrible-commerce"]
+
+[[files]]
+path = "src/gemini/articles/faith/that-great-and-terrible-commerce/sections/01-why-commerce-why-terrible.tex"
+sha256 = "0d8450d358884a1363f8f7ac4fa16eee669bf18f1f473096f7a5c43641c86c3f"
+kind = "rendered-content"
+owners = ["articles/faith/that-great-and-terrible-commerce"]
+
+[[files]]
+path = "src/gemini/articles/faith/that-great-and-terrible-commerce/sections/02-the-wondrous-exchange.tex"
+sha256 = "b3e29ac9babb9ccaac581347299fd6effad0dc1c1deb206ef183b57c181b0ed6"
+kind = "rendered-content"
+owners = ["articles/faith/that-great-and-terrible-commerce"]
+
+[[files]]
+path = "src/gemini/articles/faith/that-great-and-terrible-commerce/sections/03-the-terrible-price.tex"
+sha256 = "6adf8d561caa91d82cc4a4546de189d76d35d2a18d9531112ce5247ac1f628c4"
+kind = "rendered-content"
+owners = ["articles/faith/that-great-and-terrible-commerce"]
+
+[[files]]
+path = "src/gemini/articles/faith/that-great-and-terrible-commerce/sections/04-the-altar-and-the-sacrifice.tex"
+sha256 = "2568f13901482fe40ab2389e38df891447bcac6557a0ce566f5e3812bdd2513b"
+kind = "rendered-content"
+owners = ["articles/faith/that-great-and-terrible-commerce"]
+
+[[files]]
+path = "src/gemini/articles/faith/that-great-and-terrible-commerce/sections/05-the-terrible-mediation.tex"
+sha256 = "fd23b6c5031ba92bdea7cd4576207426d64a32cdce16e6b7c3fa5227b49ad5bb"
+kind = "rendered-content"
+owners = ["articles/faith/that-great-and-terrible-commerce"]
+
+[[files]]
+path = "src/gemini/articles/faith/that-great-and-terrible-commerce/sections/06-counterfeit-commerces.tex"
+sha256 = "dfa06fb73796119ec5befefc5bdb0c8e6dddd48bcef2494aef8b4eaca875fc4d"
+kind = "rendered-content"
+owners = ["articles/faith/that-great-and-terrible-commerce"]
+
+[[files]]
+path = "src/gemini/articles/faith/that-great-and-terrible-commerce/sections/07-living-the-exchange.tex"
+sha256 = "0b21e7b0298da52bba116d2c49793f470092bcf42be089892be2951c07c77799"
+kind = "rendered-content"
+owners = ["articles/faith/that-great-and-terrible-commerce"]
+
+[[files]]
+path = "src/gemini/articles/faith/that-great-and-terrible-commerce/sections/85-positions-synopsis.tex"
+sha256 = "f86b8877a8f9726cfe210e8b697faa6c09b4bec9da73f425d18306b4717cf2b0"
+kind = "rendered-content"
+owners = ["articles/faith/that-great-and-terrible-commerce"]
+
+[[files]]
+path = "src/gemini/articles/faith/that-great-and-terrible-commerce/sections/90-scope-method-qualifications.tex"
+sha256 = "daaa652434f8546cbe2095da4c6b3e3f7342d4564e978d0f3973ba1e87d42637"
+kind = "rendered-content"
+owners = ["articles/faith/that-great-and-terrible-commerce"]
+
+[[files]]
+path = "src/gemini/articles/faith/that-great-and-terrible-commerce/sections/99-references.tex"
+sha256 = "f111d57c2e042657f38c884e29b6c9237aab55f5400a6de00dc0084d045b3547"
+kind = "rendered-content"
+owners = ["articles/faith/that-great-and-terrible-commerce"]
+
+[[files]]
+path = "src/gemini/articles/faith/that-great-and-terrible-commerce/web-edition.toml"
+sha256 = "960b0f817071a73e351b04cd36a8cf9b80bb7575e6666d2b350d9d58dada8f8c"
+kind = "rendered-content"
+owners = ["articles/faith/that-great-and-terrible-commerce"]
+
+[[files]]
 path = "src/gemini/articles/faith/the-due-return/main.tex"
 sha256 = "cf9e766b6295e7c273d8c0caa85b29c072effcca5a824e2f70543da8c67a477d"
 kind = "publication-main"
@@ -1998,6 +2331,546 @@ path = "src/gemini/biographies/shared/biography-format.tex"
 sha256 = "b5c590583ea821ca2ad8618f5bfae265f3c52517062c1f6a0e9f4b5a32f6e3c8"
 kind = "shared-source-or-render"
 owners = ["owner.biographies.shared"]
+
+[[files]]
+path = "src/gemini/devotions/novenas/00-ascension-to-pentecost-daily-prayer/appendices/90-scope-and-status.tex"
+sha256 = "db9a8e3dbea8d97a7a4209f7b0d8dfb925257327d65b78e6c63129bf81c47c67"
+kind = "rendered-content"
+owners = ["devotions/novenas/00-ascension-to-pentecost-daily-prayer"]
+
+[[files]]
+path = "src/gemini/devotions/novenas/00-ascension-to-pentecost-daily-prayer/main.tex"
+sha256 = "c92265d13245685b91efe8c16df29081c137a4a27f7dd4efae0a71ae54e7f790"
+kind = "publication-main"
+owners = ["devotions/novenas/00-ascension-to-pentecost-daily-prayer"]
+
+[[files]]
+path = "src/gemini/devotions/novenas/00-ascension-to-pentecost-daily-prayer/publication.toml"
+sha256 = "caba2ae1e39881976ac8004d70b4859956d1a99c4b4cad209b5055c5e789297c"
+kind = "publication-contract"
+owners = ["devotions/novenas/00-ascension-to-pentecost-daily-prayer"]
+
+[[files]]
+path = "src/gemini/devotions/novenas/00-ascension-to-pentecost-daily-prayer/research/derivation.md"
+sha256 = "6a2869fe2642565f9f87b5e1c237a2321927ab6740d0eebb38529670d2a8939f"
+kind = "research-record"
+owners = ["devotions/novenas/00-ascension-to-pentecost-daily-prayer"]
+
+[[files]]
+path = "src/gemini/devotions/novenas/00-ascension-to-pentecost-daily-prayer/research/source-bindings.toml"
+sha256 = "05ed99b2f9d871ad0d773953bbcb2748066a1977688ab0d4038d8dde31043355"
+kind = "source-binding"
+owners = ["devotions/novenas/00-ascension-to-pentecost-daily-prayer"]
+
+[[files]]
+path = "src/gemini/devotions/novenas/00-ascension-to-pentecost-daily-prayer/sections/01-order-and-common-prayers.tex"
+sha256 = "612a8065e308c6669150cf40527d724be43f873cd67a346369a0b5760c3d27a8"
+kind = "rendered-content"
+owners = ["devotions/novenas/00-ascension-to-pentecost-daily-prayer"]
+
+[[files]]
+path = "src/gemini/devotions/novenas/00-ascension-to-pentecost-daily-prayer/sections/02-nine-days.tex"
+sha256 = "58d13cce248fdf0ecb7f49e0ac213055263b6c864beb410fbd0bac51081b173c"
+kind = "rendered-content"
+owners = ["devotions/novenas/00-ascension-to-pentecost-daily-prayer"]
+
+[[files]]
+path = "src/gemini/devotions/novenas/00-ascension-to-pentecost-daily-prayer/sections/03-pentecost-sequence-and-feast-collect.tex"
+sha256 = "50cb313abeeb3b62977722dc313821f86488f4bb6cded3acc5539d10d0c465cd"
+kind = "rendered-content"
+owners = ["devotions/novenas/00-ascension-to-pentecost-daily-prayer"]
+
+[[files]]
+path = "src/gemini/devotions/novenas/00-ascension-to-pentecost-daily-prayer/web-edition.toml"
+sha256 = "965f509f9767407653eeaa268e92a70f0513ac4decd8d8a11778ac4982d7fdbc"
+kind = "rendered-content"
+owners = ["devotions/novenas/00-ascension-to-pentecost-daily-prayer"]
+
+[[files]]
+path = "src/gemini/devotions/novenas/00-ascension-to-pentecost/appendices/90-scope-calendar-qualifications.tex"
+sha256 = "f64a4675cbc1b976b0daf6ea58051cfaaf9220af18c39c4ba7c7713bab63cf3a"
+kind = "rendered-content"
+owners = ["devotions/novenas/00-ascension-to-pentecost"]
+
+[[files]]
+path = "src/gemini/devotions/novenas/00-ascension-to-pentecost/appendices/95-references.tex"
+sha256 = "e7965ab5a7b885c6cf39ca9c9dd4ecb7c269e4b9ce2ec59ce10de67e18228eb7"
+kind = "rendered-content"
+owners = ["devotions/novenas/00-ascension-to-pentecost"]
+
+[[files]]
+path = "src/gemini/devotions/novenas/00-ascension-to-pentecost/days/01-ascension-promise.tex"
+sha256 = "67ec445add0fa0d8bf4999129582e6b7cece051a03685b81cf17d74a88f689bd"
+kind = "rendered-content"
+owners = ["devotions/novenas/00-ascension-to-pentecost"]
+
+[[files]]
+path = "src/gemini/devotions/novenas/00-ascension-to-pentecost/days/02-upper-room-mary.tex"
+sha256 = "ea833efb5115ab5a16642354a5a581cd4c25d343a42920808846d2c0f2b06dcc"
+kind = "rendered-content"
+owners = ["devotions/novenas/00-ascension-to-pentecost"]
+
+[[files]]
+path = "src/gemini/devotions/novenas/00-ascension-to-pentecost/days/03-sincere-service.tex"
+sha256 = "923bba9992b561f9de7680be60190a08cf3a55cb38aca35bbe22b50311b39b3f"
+kind = "rendered-content"
+owners = ["devotions/novenas/00-ascension-to-pentecost"]
+
+[[files]]
+path = "src/gemini/devotions/novenas/00-ascension-to-pentecost/days/04-purification-protection.tex"
+sha256 = "f907e070f852ddd602024d6babe7ed02db86f4f336116f849b162feba806b2b1"
+kind = "rendered-content"
+owners = ["devotions/novenas/00-ascension-to-pentecost"]
+
+[[files]]
+path = "src/gemini/devotions/novenas/00-ascension-to-pentecost/days/05-inspiration-guidance.tex"
+sha256 = "17777dc0e074f3e836fe69f03f24f408b446cfe0a8b515e464b2309128e0a01a"
+kind = "rendered-content"
+owners = ["devotions/novenas/00-ascension-to-pentecost"]
+
+[[files]]
+path = "src/gemini/devotions/novenas/00-ascension-to-pentecost/days/06-wisdom-providence.tex"
+sha256 = "f8be1d2c45f48b491ea165b79352f8644a8378181269e9b356761cd88a387953"
+kind = "rendered-content"
+owners = ["devotions/novenas/00-ascension-to-pentecost"]
+
+[[files]]
+path = "src/gemini/devotions/novenas/00-ascension-to-pentecost/days/07-inward-dew-fruits.tex"
+sha256 = "6dfcfd4a96910d52e0cd7576a35a835190bc89099181fabb72806baacb696ac5"
+kind = "rendered-content"
+owners = ["devotions/novenas/00-ascension-to-pentecost"]
+
+[[files]]
+path = "src/gemini/devotions/novenas/00-ascension-to-pentecost/days/08-unity-church.tex"
+sha256 = "5aa57e6c7cbaecf4d0c7a8ca70a66ae930c1454e4a542a25760f263f543f5f04"
+kind = "rendered-content"
+owners = ["devotions/novenas/00-ascension-to-pentecost"]
+
+[[files]]
+path = "src/gemini/devotions/novenas/00-ascension-to-pentecost/days/09-vigil-splendor.tex"
+sha256 = "9816854833011065242c01cce998c26cde0f3dad030b1c4648a4f92afb8afea9"
+kind = "rendered-content"
+owners = ["devotions/novenas/00-ascension-to-pentecost"]
+
+[[files]]
+path = "src/gemini/devotions/novenas/00-ascension-to-pentecost/main.tex"
+sha256 = "9c4ceb093ad6daa906327bb751cef63422881fe073ad9f59becbb7dab8d51cb2"
+kind = "publication-main"
+owners = ["devotions/novenas/00-ascension-to-pentecost"]
+
+[[files]]
+path = "src/gemini/devotions/novenas/00-ascension-to-pentecost/prayers/daily-invocation.tex"
+sha256 = "6141a1476ab1960454a17d1c85e3c1a1f67605515f2b74f0a2cdeacf6cf88fbb"
+kind = "rendered-content"
+owners = ["devotions/novenas/00-ascension-to-pentecost"]
+
+[[files]]
+path = "src/gemini/devotions/novenas/00-ascension-to-pentecost/prayers/day-01-ascension-promise.tex"
+sha256 = "841e498e6b31fc6f29fbb2aacca1d1be69e313b517ce8c040ba89f9f10221821"
+kind = "rendered-content"
+owners = ["devotions/novenas/00-ascension-to-pentecost"]
+
+[[files]]
+path = "src/gemini/devotions/novenas/00-ascension-to-pentecost/prayers/day-02-upper-room-mary.tex"
+sha256 = "3e51fe16f8d18aa34abd79537155beb0cffeaced6cc5735237b4a19ebd1d000f"
+kind = "rendered-content"
+owners = ["devotions/novenas/00-ascension-to-pentecost"]
+
+[[files]]
+path = "src/gemini/devotions/novenas/00-ascension-to-pentecost/prayers/day-03-sincere-service.tex"
+sha256 = "34c5ea06273558b83e49917dea23265b2cc1430b92bbf98fc1c30be469c9dee1"
+kind = "rendered-content"
+owners = ["devotions/novenas/00-ascension-to-pentecost"]
+
+[[files]]
+path = "src/gemini/devotions/novenas/00-ascension-to-pentecost/prayers/day-04-purification-protection.tex"
+sha256 = "855230ec505505cae24af2d9440c83ecfb1d8b254009325de81252a6e314b0f0"
+kind = "rendered-content"
+owners = ["devotions/novenas/00-ascension-to-pentecost"]
+
+[[files]]
+path = "src/gemini/devotions/novenas/00-ascension-to-pentecost/prayers/day-05-inspiration-guidance.tex"
+sha256 = "2dd8d316fbf3b012af859a82e5e4316603cdee16ce7b6338264d2af6e39b3fa1"
+kind = "rendered-content"
+owners = ["devotions/novenas/00-ascension-to-pentecost"]
+
+[[files]]
+path = "src/gemini/devotions/novenas/00-ascension-to-pentecost/prayers/day-06-wisdom-providence.tex"
+sha256 = "984a59142aeb66fad06260fb0463683578edbd0d5ba873658636f4ca3b90d59b"
+kind = "rendered-content"
+owners = ["devotions/novenas/00-ascension-to-pentecost"]
+
+[[files]]
+path = "src/gemini/devotions/novenas/00-ascension-to-pentecost/prayers/day-07-inward-dew-fruits.tex"
+sha256 = "9ed5b1112ea644492b95c46fbbdb8cad1eaf05891c0d7a7469929e3147b73099"
+kind = "rendered-content"
+owners = ["devotions/novenas/00-ascension-to-pentecost"]
+
+[[files]]
+path = "src/gemini/devotions/novenas/00-ascension-to-pentecost/prayers/day-08-unity-church.tex"
+sha256 = "eef447378957a2fdd226080d3b9d2c002ca140fb163ef57c6ed9279181d212af"
+kind = "rendered-content"
+owners = ["devotions/novenas/00-ascension-to-pentecost"]
+
+[[files]]
+path = "src/gemini/devotions/novenas/00-ascension-to-pentecost/prayers/day-09-vigil-splendor.tex"
+sha256 = "665f3f435be73e51a4db8f4610b18f288de8238046da9d0ac1e03a6d285719a1"
+kind = "rendered-content"
+owners = ["devotions/novenas/00-ascension-to-pentecost"]
+
+[[files]]
+path = "src/gemini/devotions/novenas/00-ascension-to-pentecost/prayers/pentecost-sunday-collect.tex"
+sha256 = "45db79f0c4136adc75f0adb439e0065f392226eff4ff253cbd370026845963e1"
+kind = "rendered-content"
+owners = ["devotions/novenas/00-ascension-to-pentecost"]
+
+[[files]]
+path = "src/gemini/devotions/novenas/00-ascension-to-pentecost/prayers/veni-creator.tex"
+sha256 = "723bd5d2df1c492151090607b25d75c58d3d0d387507180ea7ac0896479c9ad4"
+kind = "rendered-content"
+owners = ["devotions/novenas/00-ascension-to-pentecost"]
+
+[[files]]
+path = "src/gemini/devotions/novenas/00-ascension-to-pentecost/prayers/veni-sancte.tex"
+sha256 = "a5deb810544424d763fa2dcaaddc74641eb616c47d1d033452fa6aa6a89c900e"
+kind = "rendered-content"
+owners = ["devotions/novenas/00-ascension-to-pentecost"]
+
+[[files]]
+path = "src/gemini/devotions/novenas/00-ascension-to-pentecost/publication.toml"
+sha256 = "7ae1ad59567fdaca8c72c5df40c79537052bb4c9bd4ed957c862813f03004b61"
+kind = "publication-contract"
+owners = ["devotions/novenas/00-ascension-to-pentecost"]
+
+[[files]]
+path = "src/gemini/devotions/novenas/00-ascension-to-pentecost/research/cold-review.md"
+sha256 = "b9dd4635260b54f124abff36e9a3865c79a229f2d1925a754c5c83622d209130"
+kind = "research-record"
+owners = ["devotions/novenas/00-ascension-to-pentecost"]
+
+[[files]]
+path = "src/gemini/devotions/novenas/00-ascension-to-pentecost/research/prayer-inventory.md"
+sha256 = "52e0ae000748ad44359ad404beda1c247fee02551ca08938e53f7a7fd224266c"
+kind = "research-record"
+owners = ["devotions/novenas/00-ascension-to-pentecost"]
+
+[[files]]
+path = "src/gemini/devotions/novenas/00-ascension-to-pentecost/research/scope.md"
+sha256 = "d8286fffd8e49afd2fffb1d9acc7243e6e84fb28559216b396bbe52891c4807c"
+kind = "research-scope"
+owners = ["devotions/novenas/00-ascension-to-pentecost"]
+
+[[files]]
+path = "src/gemini/devotions/novenas/00-ascension-to-pentecost/research/source-audit.md"
+sha256 = "d7d05fc646b3082493779e73ae37423903b1983afc038bc7c4e8d97d91db7c7f"
+kind = "legacy-source-audit"
+owners = ["devotions/novenas/00-ascension-to-pentecost"]
+
+[[files]]
+path = "src/gemini/devotions/novenas/00-ascension-to-pentecost/research/source-bindings.toml"
+sha256 = "685dfafb360fe19dd9b8d05196edcc273701495032c11ae431527a85b4dbcb84"
+kind = "source-binding"
+owners = ["devotions/novenas/00-ascension-to-pentecost"]
+
+[[files]]
+path = "src/gemini/devotions/novenas/00-ascension-to-pentecost/sections/01-common-order.tex"
+sha256 = "87b1125689bd846765921f766e54ca3baa10abe8eca51d864bf4b45c577d86ce"
+kind = "rendered-content"
+owners = ["devotions/novenas/00-ascension-to-pentecost"]
+
+[[files]]
+path = "src/gemini/devotions/novenas/00-ascension-to-pentecost/sections/20-principal-hymns-and-feast-prayers.tex"
+sha256 = "eac3b35489c00df8aded20b7d3d618d28df2e54c61263b1b1c96364cd58d80b3"
+kind = "rendered-content"
+owners = ["devotions/novenas/00-ascension-to-pentecost"]
+
+[[files]]
+path = "src/gemini/devotions/novenas/00-ascension-to-pentecost/sections/30-biblical-historical-theological-exposition.tex"
+sha256 = "b2a5449bc8d990c6b20b55f35a9394712e44e1025c5c952b32e77d53225ccaa3"
+kind = "rendered-content"
+owners = ["devotions/novenas/00-ascension-to-pentecost"]
+
+[[files]]
+path = "src/gemini/devotions/novenas/00-ascension-to-pentecost/web-edition.toml"
+sha256 = "da505502857f390c65ac3475d681a62237d1ae057cba1c8e1b11abe330ee812c"
+kind = "rendered-content"
+owners = ["devotions/novenas/00-ascension-to-pentecost"]
+
+[[files]]
+path = "src/gemini/devotions/novenas/shared/common-prayers.tex"
+sha256 = "fba99c4e5cae1cc048c6f84f06ef28d6b5c481adf356a3e870fc53c9ccf9396f"
+kind = "shared-source-or-render"
+owners = ["owner.devotions.novenas.shared"]
+
+[[files]]
+path = "src/gemini/devotions/novenas/shared/novena-format.tex"
+sha256 = "22ff3aa4370b31026096cad6bebff72db98a0d52b5eacbc9f0d0384dd1fc23eb"
+kind = "shared-source-or-render"
+owners = ["owner.devotions.novenas.shared"]
+
+[[files]]
+path = "src/gemini/devotions/novenas/shared/recitation-companion-format.tex"
+sha256 = "497429796e010799c0d352cb6ab2f4ca6e6d9c5f48973a6abc29516c34b680ff"
+kind = "shared-source-or-render"
+owners = ["owner.devotions.novenas.shared"]
+
+[[files]]
+path = "src/gemini/history/biblical-translations/01-septuagint/main.tex"
+sha256 = "cf3aac55dcf6c9b2e86bca5c507a6d744d01f2e746c04badeec8d52ffe7ff35a"
+kind = "publication-main"
+owners = ["history/biblical-translations/01-septuagint"]
+
+[[files]]
+path = "src/gemini/history/biblical-translations/01-septuagint/publication.toml"
+sha256 = "cbb8433a185e74fa589e888f59c63ebdf9900f2ef9286ec526d4b1fc86178208"
+kind = "publication-contract"
+owners = ["history/biblical-translations/01-septuagint"]
+
+[[files]]
+path = "src/gemini/history/biblical-translations/01-septuagint/research/cold-review.md"
+sha256 = "5d9d0b10237428428c3edca6e5a86866b18854e1a428b154cfca8f906f16cec7"
+kind = "research-record"
+owners = ["history/biblical-translations/01-septuagint"]
+
+[[files]]
+path = "src/gemini/history/biblical-translations/01-septuagint/research/evidence-map.md"
+sha256 = "9935f10c2874073065cede17f6627722a70749387ce04853de982e99e53f8bb5"
+kind = "research-record"
+owners = ["history/biblical-translations/01-septuagint"]
+
+[[files]]
+path = "src/gemini/history/biblical-translations/01-septuagint/research/scope.md"
+sha256 = "82f1ba8f3740d43af34116395d8e12b0b8d0e58c7db9dd82818b97c8b8ff8c7b"
+kind = "research-scope"
+owners = ["history/biblical-translations/01-septuagint"]
+
+[[files]]
+path = "src/gemini/history/biblical-translations/01-septuagint/research/source-audit.md"
+sha256 = "f79ed9ea159f3c70c50b879ee3b0b83b624639a711c5290101391ffb188795ee"
+kind = "legacy-source-audit"
+owners = ["history/biblical-translations/01-septuagint"]
+
+[[files]]
+path = "src/gemini/history/biblical-translations/01-septuagint/research/source-bindings.toml"
+sha256 = "2ba9d3b1447d721bfef2d1a92fb420de41f5da8ee725e9c588dd0a38e9d67016"
+kind = "source-binding"
+owners = ["history/biblical-translations/01-septuagint"]
+
+[[files]]
+path = "src/gemini/history/biblical-translations/01-septuagint/sections/00-question.tex"
+sha256 = "964cede314fd84a3d8500dcaa1d7eafbb7118a8b2a0378c9c9f2644db4b62117"
+kind = "rendered-content"
+owners = ["history/biblical-translations/01-septuagint"]
+
+[[files]]
+path = "src/gemini/history/biblical-translations/01-septuagint/sections/10-alexandria-and-torah.tex"
+sha256 = "e0e8ad5d9dd86e3b908b80718970af5a2957539c3d9f5f416f08b3a95ab9d88a"
+kind = "rendered-content"
+owners = ["history/biblical-translations/01-septuagint"]
+
+[[files]]
+path = "src/gemini/history/biblical-translations/01-septuagint/sections/100-scope-method.tex"
+sha256 = "ceff1f174002429fdceb26a9ac273c614d7fd68fb3f19589667e096aff225335"
+kind = "rendered-content"
+owners = ["history/biblical-translations/01-septuagint"]
+
+[[files]]
+path = "src/gemini/history/biblical-translations/01-septuagint/sections/110-timeline.tex"
+sha256 = "06f56e82fb780c1151aa92466df21f051a24b0e44f42c7f0840756243fee721a"
+kind = "rendered-content"
+owners = ["history/biblical-translations/01-septuagint"]
+
+[[files]]
+path = "src/gemini/history/biblical-translations/01-septuagint/sections/120-references.tex"
+sha256 = "21244696175ea5bb78fac0c8f83c2ab4275cd7e65f236d75dee756cd2693b808"
+kind = "rendered-content"
+owners = ["history/biblical-translations/01-septuagint"]
+
+[[files]]
+path = "src/gemini/history/biblical-translations/01-septuagint/sections/20-aristeas-and-legend.tex"
+sha256 = "e9e856767e380904b2ea85aa56a1bd5c218430e90d24039a8252b3c71fed274b"
+kind = "rendered-content"
+owners = ["history/biblical-translations/01-septuagint"]
+
+[[files]]
+path = "src/gemini/history/biblical-translations/01-septuagint/sections/30-prophets-and-writings.tex"
+sha256 = "aa1d1813849cc477492887f194a4f9c4168aaa3bae2a872c7d3baf3f381b03b1"
+kind = "rendered-content"
+owners = ["history/biblical-translations/01-septuagint"]
+
+[[files]]
+path = "src/gemini/history/biblical-translations/01-septuagint/sections/40-qumran-and-vorlage.tex"
+sha256 = "5c2026db8bcf8a87ee41cfd45c098537eab0dd178ba2827037cffd8293678fd5"
+kind = "rendered-content"
+owners = ["history/biblical-translations/01-septuagint"]
+
+[[files]]
+path = "src/gemini/history/biblical-translations/01-septuagint/sections/50-recensions-and-revisions.tex"
+sha256 = "9b2f199bc0624dada96e083e18da05913adf8145205a4e70d30f9ab0223bf9af"
+kind = "rendered-content"
+owners = ["history/biblical-translations/01-septuagint"]
+
+[[files]]
+path = "src/gemini/history/biblical-translations/01-septuagint/sections/60-apostles-and-fathers.tex"
+sha256 = "596e0cac1a7611354168b52ac0485bb1ceef1c9a4dcb00053f0cffb541ce4509"
+kind = "rendered-content"
+owners = ["history/biblical-translations/01-septuagint"]
+
+[[files]]
+path = "src/gemini/history/biblical-translations/01-septuagint/sections/70-origen-hexapla-codices.tex"
+sha256 = "f4071e8ba0f856c148b1cd0c1f96766ccbe485963d577c20b687deeb9a7d65d6"
+kind = "rendered-content"
+owners = ["history/biblical-translations/01-septuagint"]
+
+[[files]]
+path = "src/gemini/history/biblical-translations/01-septuagint/sections/80-textual-case-studies.tex"
+sha256 = "e447e2a52b950d3edf9bc9591d239b1e07da2662ae4a4730775cd73a6c3a64da"
+kind = "rendered-content"
+owners = ["history/biblical-translations/01-septuagint"]
+
+[[files]]
+path = "src/gemini/history/biblical-translations/01-septuagint/sections/90-editions-and-conclusion.tex"
+sha256 = "5baffd6345d00e5b94b3c9679124ad8ead07fd411d273e3064e342bcbc6ec66e"
+kind = "rendered-content"
+owners = ["history/biblical-translations/01-septuagint"]
+
+[[files]]
+path = "src/gemini/history/biblical-translations/01-septuagint/web-edition.toml"
+sha256 = "cf9f10c3ed6f372ba7cade52868cee21365a7972750488a5f8a11e6dec5852d1"
+kind = "rendered-content"
+owners = ["history/biblical-translations/01-septuagint"]
+
+[[files]]
+path = "src/gemini/history/biblical-translations/02-vulgate/main.tex"
+sha256 = "fdfdeda74a0a143bc50891ec99db9ebb311bbf15de21f511d4c697e6673598cd"
+kind = "publication-main"
+owners = ["history/biblical-translations/02-vulgate"]
+
+[[files]]
+path = "src/gemini/history/biblical-translations/02-vulgate/publication.toml"
+sha256 = "b5b1259ad2aba1cdd10ccba70626bc039c6ee2129b13b86ece9646769f6cfe2c"
+kind = "publication-contract"
+owners = ["history/biblical-translations/02-vulgate"]
+
+[[files]]
+path = "src/gemini/history/biblical-translations/02-vulgate/research/cold-review.md"
+sha256 = "0a083dad4b62e59b645d936922a07aed97072803bc6fe6227eeecfe22ad0729d"
+kind = "research-record"
+owners = ["history/biblical-translations/02-vulgate"]
+
+[[files]]
+path = "src/gemini/history/biblical-translations/02-vulgate/research/evidence-map.md"
+sha256 = "3400f9b9a79b7ead5b17a2a2d6fc6dcde7066331c0d00d0ca295f9bdaa70bc12"
+kind = "research-record"
+owners = ["history/biblical-translations/02-vulgate"]
+
+[[files]]
+path = "src/gemini/history/biblical-translations/02-vulgate/research/scope.md"
+sha256 = "3ae91031dfc2e4aadacd95c1ebf9bbf97d5211ca120ec24d2c53bf52401730d9"
+kind = "research-scope"
+owners = ["history/biblical-translations/02-vulgate"]
+
+[[files]]
+path = "src/gemini/history/biblical-translations/02-vulgate/research/source-audit.md"
+sha256 = "1d34b13eb254d9fd6805959dc02f61fcf55319998883b620ceec1fd195da438c"
+kind = "legacy-source-audit"
+owners = ["history/biblical-translations/02-vulgate"]
+
+[[files]]
+path = "src/gemini/history/biblical-translations/02-vulgate/research/source-bindings.toml"
+sha256 = "31953679fe1c6774efcf7b79cbacd9b79f178677f83972929c9d8c610c8f060e"
+kind = "source-binding"
+owners = ["history/biblical-translations/02-vulgate"]
+
+[[files]]
+path = "src/gemini/history/biblical-translations/02-vulgate/sections/00-question.tex"
+sha256 = "cc5ed529e9574a2fb74d46bd266b5de3ba7271210de06b80a820b29841542a0e"
+kind = "rendered-content"
+owners = ["history/biblical-translations/02-vulgate"]
+
+[[files]]
+path = "src/gemini/history/biblical-translations/02-vulgate/sections/10-vetus-latina.tex"
+sha256 = "0cca5410d8b842b3985f94338b24408abc414ea56ef3b1300c1aaf603c006a34"
+kind = "rendered-content"
+owners = ["history/biblical-translations/02-vulgate"]
+
+[[files]]
+path = "src/gemini/history/biblical-translations/02-vulgate/sections/100-scope-method.tex"
+sha256 = "76061902681f92f7abc9a9a40525418fa0b29bbf85ca94a6fc5ca03596ec893a"
+kind = "rendered-content"
+owners = ["history/biblical-translations/02-vulgate"]
+
+[[files]]
+path = "src/gemini/history/biblical-translations/02-vulgate/sections/110-timeline.tex"
+sha256 = "75c2c139e5aaac559a4daae32c9384aab37633773756433b85c2aafc84925188"
+kind = "rendered-content"
+owners = ["history/biblical-translations/02-vulgate"]
+
+[[files]]
+path = "src/gemini/history/biblical-translations/02-vulgate/sections/120-references.tex"
+sha256 = "e8ab66917a0c0ad3162e333b407f84be3078ec67ae3b03253711ebe29838e638"
+kind = "rendered-content"
+owners = ["history/biblical-translations/02-vulgate"]
+
+[[files]]
+path = "src/gemini/history/biblical-translations/02-vulgate/sections/20-damasus-gospels-nt.tex"
+sha256 = "f7e2b2268cd9b43fd5c8c1b7591db5a9dca36aea1254dfd35478107c8026c6f4"
+kind = "rendered-content"
+owners = ["history/biblical-translations/02-vulgate"]
+
+[[files]]
+path = "src/gemini/history/biblical-translations/02-vulgate/sections/30-three-latin-psalters.tex"
+sha256 = "88c0274c7b7c84ddcb4b4799df5f9008b8dcfde1c68bcdd9fd7d7008ead8fcad"
+kind = "rendered-content"
+owners = ["history/biblical-translations/02-vulgate"]
+
+[[files]]
+path = "src/gemini/history/biblical-translations/02-vulgate/sections/40-bethlehem-hebraica-augustine.tex"
+sha256 = "22a436b2c98fa67b74a9172e286a4c312567924a41c1dda7d03541e4f858a5d6"
+kind = "rendered-content"
+owners = ["history/biblical-translations/02-vulgate"]
+
+[[files]]
+path = "src/gemini/history/biblical-translations/02-vulgate/sections/50-deuterocanon-composite.tex"
+sha256 = "a0c3ba5b7eac96100bf73a51fd391478ed353b59059bd0b224453252f79089d9"
+kind = "rendered-content"
+owners = ["history/biblical-translations/02-vulgate"]
+
+[[files]]
+path = "src/gemini/history/biblical-translations/02-vulgate/sections/60-medieval-transmission.tex"
+sha256 = "00a017b84e07ab7caada1aca7f8a53646d80067478fe50e34b66250a0821e05b"
+kind = "rendered-content"
+owners = ["history/biblical-translations/02-vulgate"]
+
+[[files]]
+path = "src/gemini/history/biblical-translations/02-vulgate/sections/70-printing-trent-sixto-clementine.tex"
+sha256 = "67b6797164319ee465ca85c62692ece32942963a66429417aaccfceb3b60ea15"
+kind = "rendered-content"
+owners = ["history/biblical-translations/02-vulgate"]
+
+[[files]]
+path = "src/gemini/history/biblical-translations/02-vulgate/sections/80-textual-case-studies.tex"
+sha256 = "6f208e3b0e114ded9eacf67eda71bc57253f718a48b11f69e957eb070b272f48"
+kind = "rendered-content"
+owners = ["history/biblical-translations/02-vulgate"]
+
+[[files]]
+path = "src/gemini/history/biblical-translations/02-vulgate/sections/90-modern-nova-vulgata.tex"
+sha256 = "9ce88a13f186f3fea3521638927dbd032192437dbf14c481f546edfbf21eb61b"
+kind = "rendered-content"
+owners = ["history/biblical-translations/02-vulgate"]
+
+[[files]]
+path = "src/gemini/history/biblical-translations/02-vulgate/web-edition.toml"
+sha256 = "77edc5df1c86fb6a4821731c05e1539dc41a735f48ed4a82228c0278289dbca4"
+kind = "rendered-content"
+owners = ["history/biblical-translations/02-vulgate"]
+
+[[files]]
+path = "src/gemini/history/biblical-translations/account-format.tex"
+sha256 = "3d45fd7e0a86070f83bf5c3fbf5aa2c6e222780db35363fc445d5b6f74cf9b8f"
+kind = "rendered-content"
+owners = ["owner.history.biblical-translations"]
 
 [[files]]
 path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/01-first-sunday-of-advent/evaluations/blocking-findings-v1.toml"
@@ -2690,232 +3563,724 @@ kind = "rendered-content"
 owners = ["liturgy/roman-rite/1962/propers/temporal/01-first-sunday-of-advent"]
 
 [[files]]
-path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/evaluations/blocking-findings-v1.toml"
-sha256 = "3dd9fce1a4be364e510124d3d6979acd5676c07a35b0e25a57e445cca18fdb13"
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/evaluations/blocking-findings-v1.toml"
+sha256 = "180dcbcc3fc635207e2dd8b9d11b87261fd4dfaa608255907e1bd2a5c2ad2f66"
 kind = "rendered-content"
-owners = ["liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent"]
+owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
 
 [[files]]
-path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/generated/scriptural-date-location-page.tex"
-sha256 = "48056d162247ec453b62a1c501f17ad384acc15b3b76d79f760c17420e316652"
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/evaluations/proper-study-results/276dc455450761ad/packets/artifact-gates-0000.txt"
+sha256 = "8b00691d2bc8c667a14c2cedd93dabb7de14aa75cc81e51c82ea5722c333d458"
 kind = "rendered-content"
-owners = ["liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent"]
+owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
 
 [[files]]
-path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/generated/scriptural-date-location.tex"
-sha256 = "d86dfe5433f8ce4c9287d34ee55f285c4ac8ba0ce1bcda30965817f341ef6860"
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/evaluations/proper-study-results/276dc455450761ad/packets/author-study-0000.txt"
+sha256 = "3e4ecc9d5dd76e35d9e7ab466f1c6326cca35f30bf884a8463f270e8a004ef77"
 kind = "rendered-content"
-owners = ["liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent"]
+owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
 
 [[files]]
-path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/homily.tex"
-sha256 = "d24add2d42400722b58701d567d3a5810bb03e6f39e37a62c12d5239db09fc44"
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/evaluations/proper-study-results/276dc455450761ad/packets/author-study-0001.txt"
+sha256 = "8efb91c9c4674cb2cf02f70d1d027e9f30fcb40b8eed98b6a35b89a6cad306d2"
 kind = "rendered-content"
-owners = ["liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent"]
+owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
 
 [[files]]
-path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/main.tex"
-sha256 = "a6499fa2460cae1b4bb22fc581441ec06ef5a213d2d141e76ff5c64b4e3e6b1e"
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/evaluations/proper-study-results/276dc455450761ad/packets/author-study-0002.txt"
+sha256 = "0776306eb8fec781a5f6390b81f0f20b55921ae79347d53031a992de3c1ea082"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/evaluations/proper-study-results/276dc455450761ad/packets/author-study-0003.txt"
+sha256 = "02a903a709654cd118cb4a082d6a79b20ac586889429137e31e47bbb5c55d5e3"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/evaluations/proper-study-results/276dc455450761ad/packets/build-artifacts-0000.txt"
+sha256 = "37a1486cdfde660c44fe9392ad1dba21a9ee2f591030095268428524f68a93bb"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/evaluations/proper-study-results/276dc455450761ad/packets/derive-homily-0000.txt"
+sha256 = "0935f151b1ec3eb08ad276f9bb0ec7aef7001652f782ca524df52630fbdd6c2a"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/evaluations/proper-study-results/276dc455450761ad/packets/derive-homily-0001.txt"
+sha256 = "bc0e3061da01d8ce20255c1ca55159d7142c537ab2e0eaced84a02cb0455f1bd"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/evaluations/proper-study-results/276dc455450761ad/packets/derive-homily-0002.txt"
+sha256 = "9f46e78f88b620e92e3529c213a139049e8feddd9d267b9312fb6608589a8bf9"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/evaluations/proper-study-results/276dc455450761ad/packets/derive-homily-0003.txt"
+sha256 = "465a0e7125e0b8ad383841d401d823c06ec523b6cc0769d747cf028d1ebf9717"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/evaluations/proper-study-results/276dc455450761ad/packets/derive-synthesis-0000.txt"
+sha256 = "025631b4604f1e1fbabc4057c77f8bcd46fee1bda6ddd1724a00a6de843fd568"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/evaluations/proper-study-results/276dc455450761ad/packets/derive-synthesis-0001.txt"
+sha256 = "0ac5d18210572b915c21a137760c944cb8e1cb5af750cefcd06dc699a397828d"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/evaluations/proper-study-results/276dc455450761ad/packets/derive-synthesis-0002.txt"
+sha256 = "06dae4cb7275893fb36dbeb8b5aa080aee3f81f2f22ed8bcda76e79bd8e7e86a"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/evaluations/proper-study-results/276dc455450761ad/packets/generate-web-0000.txt"
+sha256 = "198ffc222f5d29228430fcea66aca43cba86101838e2a831ebecdd0e2c1dfd2e"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/evaluations/proper-study-results/276dc455450761ad/packets/generate-web-0001.txt"
+sha256 = "de60477c458037f712f85fcb21d09f3c2ceec33723361189c1d6ea990ac5d6a4"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/evaluations/proper-study-results/276dc455450761ad/packets/homily-preflight-0000.txt"
+sha256 = "b145c65d0ff97bca4597583a450acbe84d0c5fe556243d17bd4f42c150fdda62"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/evaluations/proper-study-results/276dc455450761ad/packets/homily-preflight-0001.txt"
+sha256 = "4bf20de0cda1f458be645ccd7d978f8eea807c47c0973cc4599e0076a2c308fa"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/evaluations/proper-study-results/276dc455450761ad/packets/homily-preflight-0002.txt"
+sha256 = "0c7ef0c74065e11a472d9b10f334117155cc74dcb4cdf460fb13548db92c344f"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/evaluations/proper-study-results/276dc455450761ad/packets/homily-preflight-0003.txt"
+sha256 = "df0a04f56f9352c8694eaa9fc3c15c9aa6f5d5f304a1c8ea39a98a7632cb62e8"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/evaluations/proper-study-results/276dc455450761ad/packets/homily-review-0000.txt"
+sha256 = "5a29925014528dc1bca25d2af87a2d82dd8d87654858eda19ce58ee5837f7c70"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/evaluations/proper-study-results/276dc455450761ad/packets/homily-review-0001.txt"
+sha256 = "d2a1989c26641d85b4b207e2b8ea68605c483efba2ff708becbe5b27180ba599"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/evaluations/proper-study-results/276dc455450761ad/packets/homily-review-0002.txt"
+sha256 = "2b92632e0afae9dac1122ded0c1ace378176de5d728fe189ff025cdd2612c9aa"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/evaluations/proper-study-results/276dc455450761ad/packets/install-publication-0000.txt"
+sha256 = "1cdb3ddd301ab6e68046cf0d35af7b0d1feb9400fa3315c1d27f01380dc5bb49"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/evaluations/proper-study-results/276dc455450761ad/packets/publication-gates-0000.txt"
+sha256 = "bbfd9195bee2d8769938cadb6808ffd3554d70222b2b40ed2ad33e3480e1facd"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/evaluations/proper-study-results/276dc455450761ad/packets/research-0000.txt"
+sha256 = "80b7917f6c341bec521da343fcb8728113cf3f75a19ef6cbfcf9027f31459834"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/evaluations/proper-study-results/276dc455450761ad/packets/research-0001.txt"
+sha256 = "12ee9ada11379dffa421947be304c62cb56014e5f390966aac59d60209d3f5dc"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/evaluations/proper-study-results/276dc455450761ad/packets/research-0002.txt"
+sha256 = "e9fa76963f9eaa67e556d81d3a1c2f60cb0cd120f768522aba519d30b9e272db"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/evaluations/proper-study-results/276dc455450761ad/packets/research-0003.txt"
+sha256 = "71eaca2eef13cd7bba6e699c98a668c2869b7a2e18860556184bb07978388aac"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/evaluations/proper-study-results/276dc455450761ad/packets/research-preflight-0000.txt"
+sha256 = "fa011df806e489c11e878947a7b97b5e3c3c89b13b904e3d8613aa253e83413f"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/evaluations/proper-study-results/276dc455450761ad/packets/research-preflight-0001.txt"
+sha256 = "e94a4c304c497da18ee874726c1c656ce01d0754368883e2734aead5dd12e89e"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/evaluations/proper-study-results/276dc455450761ad/packets/research-preflight-0002.txt"
+sha256 = "1cfe13ea34c7fa460079513ad53997097dd88cbecfecd804decf68db9e1eff57"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/evaluations/proper-study-results/276dc455450761ad/packets/research-preflight-0003.txt"
+sha256 = "d656e3d870cf6ebaf8a71339d25edb53fb1267440563de7b9110f03102aa62ae"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/evaluations/proper-study-results/276dc455450761ad/packets/research-preflight-0004.txt"
+sha256 = "4c9ae4f43dd7bafb9867a0b553ad1902038ee024e472ad1060c33b2c66c3e6da"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/evaluations/proper-study-results/276dc455450761ad/packets/research-review-0000.txt"
+sha256 = "cc7ff9487400ee3485f607d084948d831e6a8fdeecb98d207aca3ecf39f4339b"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/evaluations/proper-study-results/276dc455450761ad/packets/research-review-0001.txt"
+sha256 = "a6e5583c7dfcc3a28e1951a4be9662544156b80acef63fe4de5883144af86e42"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/evaluations/proper-study-results/276dc455450761ad/packets/research-review-0002.txt"
+sha256 = "1520b686a73a29e5b6a9cfd7aac22437dafa135c663ace8de08e7b4438f9d558"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/evaluations/proper-study-results/276dc455450761ad/packets/research-review-0003.txt"
+sha256 = "e92634162a5ede30bd413ebae2b3bc7cf7e875a583b25daa064fa98d2c26c556"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/evaluations/proper-study-results/276dc455450761ad/packets/resolve-context-0000.txt"
+sha256 = "ca75735aa482fa53e513342795df90cc2534f0bae5c65ca6d4dca078d12c701b"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/evaluations/proper-study-results/276dc455450761ad/packets/scope-gate-0000.txt"
+sha256 = "9d249b9d47573c4825acf06fce429747c03af271e01f9e5363ea74235d0ffb0e"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/evaluations/proper-study-results/276dc455450761ad/packets/source-registration-0000.txt"
+sha256 = "0899ab5ee964d1a3144c518e3a6095c47692551f34dce1ffdb54e1acf0d41744"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/evaluations/proper-study-results/276dc455450761ad/packets/source-registration-0001.txt"
+sha256 = "db479fcc99592b66adcc280dd251af4fd0c1f429fa30e1a5613e436188089510"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/evaluations/proper-study-results/276dc455450761ad/packets/source-registration-0002.txt"
+sha256 = "bd65d115e92ff2fa5ea1f0e775b6bc43d5b67db59d2f5d14c5e011f80073c876"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/evaluations/proper-study-results/276dc455450761ad/packets/source-registration-0003.txt"
+sha256 = "290ebb67e6037733dd3861f4b25a8d9f0ce908b4443e2da9602d86d5fbbf9446"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/evaluations/proper-study-results/276dc455450761ad/packets/source-registration-0004.txt"
+sha256 = "d9d144db53a6cd7bba4b87f8bfd2e3270b6bea638a3fa6539f6e2a5abacaa9e7"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/evaluations/proper-study-results/276dc455450761ad/packets/study-preflight-0000.txt"
+sha256 = "6f1ebc95f4585dbcbed8bce16cf2bd00e961032d6881e2d6443edc61b789852a"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/evaluations/proper-study-results/276dc455450761ad/packets/study-preflight-0001.txt"
+sha256 = "641ec1d1253b15e1ae9bcf868f7785d04d5d49ce072f80e805d10b32e73e3b35"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/evaluations/proper-study-results/276dc455450761ad/packets/study-preflight-0002.txt"
+sha256 = "6bcb0a8a9c212259a6014288d4d7ec188d5c565feec72d12656b2a187c16a598"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/evaluations/proper-study-results/276dc455450761ad/packets/study-preflight-0003.txt"
+sha256 = "8b5dac70736967d65f81b35b685673cb26502ae33bbbde1e17e5ababbb6943a0"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/evaluations/proper-study-results/276dc455450761ad/packets/study-review-0000.txt"
+sha256 = "a125cd095ad7a6eb11452d8006426870c9787d5431b316346b123a9178e358da"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/evaluations/proper-study-results/276dc455450761ad/packets/study-review-0001.txt"
+sha256 = "2b4091e44796b7b87c60669322125e38304fe4e8fa249fe8a02498b23afff961"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/evaluations/proper-study-results/276dc455450761ad/packets/study-review-0002.txt"
+sha256 = "dd7aca162152dc3418ad46a9601a6dc53d297b1ab1ad7c667ba563af2c945193"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/evaluations/proper-study-results/276dc455450761ad/packets/study-review-0003.txt"
+sha256 = "327e4aed4fbc44fd99a696ab4c45f151cc49568a1128439352d6d5750dddf30e"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/evaluations/proper-study-results/276dc455450761ad/packets/synthesis-preflight-0000.txt"
+sha256 = "dd9980cc646789e878f8b73e32c2cec4e58f778f6b7bed2bdc85545cdd1e1806"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/evaluations/proper-study-results/276dc455450761ad/packets/synthesis-preflight-0001.txt"
+sha256 = "00bb4f9616cea6104fa79a6c582c63a27a3a65de24a76988d28ae23a83e4f96a"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/evaluations/proper-study-results/276dc455450761ad/packets/synthesis-preflight-0002.txt"
+sha256 = "ce2c7d6d7d91a970477d52d62b476e89dce455e5c8ff6ce2213f1925b9889cf9"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/evaluations/proper-study-results/276dc455450761ad/packets/synthesis-review-0000.txt"
+sha256 = "0237dcdd5682a22af57264228288f90c4ceaa9bc718855c6e8bcf82f84c10367"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/evaluations/proper-study-results/276dc455450761ad/packets/synthesis-review-0001.txt"
+sha256 = "3053341e2a342e0bf8956ac76926c966660a218430759aec4a3bfde18371c204"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/evaluations/proper-study-results/276dc455450761ad/packets/synthesis-review-0002.txt"
+sha256 = "f1f6d9d4477393294528d77ffaec3e25593a8536378004319bfe28a4824ba1da"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/evaluations/proper-study-results/276dc455450761ad/packets/web-review-0000.txt"
+sha256 = "309734ffeea0939d42bc3e55a340abc644d516f437485c78b1893480a5a462fa"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/evaluations/proper-study-results/276dc455450761ad/packets/web-review-0001.txt"
+sha256 = "e113447f6a6c075f15c6b3754319f08c7a7a9b02943b66b7a12e3a33c40cba24"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/evaluations/proper-study-results/276dc455450761ad/record.md"
+sha256 = "076ebc7ae2edfc60c1eb9cc2820d0574c63bfa4976318c4b1e77f76f4b63de51"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/generated/scriptural-date-location-page.tex"
+sha256 = "554ee20cf897ea53ff382971a3ad4a9d4c44c9e3f5fc6c222d76ab7d12d5f2f8"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/generated/scriptural-date-location.tex"
+sha256 = "dbacd51c0a9f1a679ffe9ccc493954053c882e9fbc407c5afd921f16f3f5bac1"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/homily.tex"
+sha256 = "a3257c222e07f2bfd78eab89ddc2a5cc9f753a41cf25d76fec1052b72f22b328"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/main.tex"
+sha256 = "c9b1e9ba17528759b643722df36764053f21d41b9bce84a535e299cbddbacdaf"
 kind = "publication-main"
-owners = ["liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent"]
+owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
 
 [[files]]
-path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/proper-components.toml"
-sha256 = "7671b05494cd95d22abbc1b1a5b8444cd6be399759590c3e114ed67bcabb05e7"
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/proper-components.toml"
+sha256 = "c8c4db6c9a118b1ad310517fa4f6081ac358e5ed561d8112f2951cbef225e36c"
 kind = "rendered-content"
-owners = ["liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent"]
+owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
 
 [[files]]
-path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/propers/retrieved.txt"
-sha256 = "16c60f1e13b32399da6ca6b535d5cb63ce0c329f4a669b32cef6cc4137566f28"
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/propers/retrieved.txt"
+sha256 = "db48e8619758d53522b8d9a555c75c1cde4d1c2b6d56076a017a75a359d6b2c2"
 kind = "local-evidence-payload"
-owners = ["liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent"]
+owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
 
 [[files]]
-path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/propers/verified.md"
-sha256 = "51af94bdde7098446d76068ae0e042b9db3d1a076bbea9d89d44f90e63a5c67e"
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/propers/verified.md"
+sha256 = "4520e9b3cbd6947d4f77bebcb4e7a2eb57d5641d839be8f8fea7793cd03c68a5"
 kind = "proper-verification"
-owners = ["liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent"]
+owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
 
 [[files]]
-path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/publication.toml"
-sha256 = "5f726c0625d660a6744dbe44cb7af59485dc700690c45756177dc46f87d76c88"
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/publication.toml"
+sha256 = "ef4fdfb92a00c3019bea0bf9c1dfec0d970b20a17d17377d1816cff6ac25e156"
 kind = "publication-contract"
-owners = ["liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent"]
+owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
 
 [[files]]
-path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/research/chronology-annotations.tex"
-sha256 = "239ae5958ffb1cf3af307f90d047358a2fee4a1872812b9cfb2bee727e530373"
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/research/chronology-annotations.tex"
+sha256 = "9fecfa88c11a69a4dacb8005ee7829b731bf56ea8b790de57d3d0e5e96677153"
 kind = "research-record"
-owners = ["liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent"]
+owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
 
 [[files]]
-path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/research/chronology-profile-comparisons.toml"
-sha256 = "ec207a908fb30e155e5826d5a63d2526a4602c531d1a0b909cbb43873595dc10"
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/research/chronology-table.tex"
+sha256 = "86d9436d0599ce45229421d5ed4b439c41793f788247e01a76c4d18f0d76f056"
 kind = "research-record"
-owners = ["liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent"]
+owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
 
 [[files]]
-path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/research/chronology-table.tex"
-sha256 = "b63ec618771a30ccfd94a8e2e1cf8530ba323fcc6c67ec9825bc2b59f753a931"
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/research/chronology.toml"
+sha256 = "2d2ccb6ea32990760b4d7058530a23ae13c6450e2311d8e6dcc1d21b40cf9c18"
 kind = "research-record"
-owners = ["liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent"]
+owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
 
 [[files]]
-path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/research/chronology.toml"
-sha256 = "ac5bffd51437177d422135575f40d16fb5fbd57fcc0bb55969f4d9677a6c903c"
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/research/context.md"
+sha256 = "9742fd087b84e13325ef46826197174308f613ba5fb6ceac0d53a9b04144d1f5"
 kind = "research-record"
-owners = ["liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent"]
+owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
 
 [[files]]
-path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/research/context.md"
-sha256 = "afb30406c6093aad130f7752dee10bcd784a84eb328b14eafa4a1332631d9f43"
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/research/interpretations.md"
+sha256 = "60dd53836fbf3a46cc11d6edf60691cbb6bac4b2e26f2c296fdd72f7305c3f24"
 kind = "research-record"
-owners = ["liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent"]
+owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
 
 [[files]]
-path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/research/interpretations.md"
-sha256 = "cd8df67b463888797fdf86b21aa89c04a32da3ab9502999b2025f346cdf8fe1d"
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/research/production-review.md"
+sha256 = "b7a9c9614ed285f3e9d6f702766db1f9a0408cbddd019a11a3161f4846883bcb"
 kind = "research-record"
-owners = ["liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent"]
+owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
 
 [[files]]
-path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/research/production-review.md"
-sha256 = "623e63866fd0691933fcd5f2cdfdef63c2a74d43791eaac524d743e7d995415b"
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/research/review-dependencies.toml"
+sha256 = "967e01882b23ec2213a931eb08316267e955446bac77946ad9f520d708894647"
 kind = "research-record"
-owners = ["liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent"]
+owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
 
 [[files]]
-path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/research/review-dependencies.toml"
-sha256 = "ecb1cf36d54c974bef5c1c3592f88af974a998b239faefbfb532dcd000e13714"
-kind = "research-record"
-owners = ["liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent"]
-
-[[files]]
-path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/research/scope.md"
-sha256 = "9ce5a5062b214f02301501814deccb8fe9b074df5c3aaa3915961c01a5848609"
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/research/scope.md"
+sha256 = "5f8e7eb2e6579c4c1070b37eb16bf6ada23c6662812d17ce0641d376628e8de3"
 kind = "research-scope"
-owners = ["liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent"]
+owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
 
 [[files]]
-path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/research/source-bindings.toml"
-sha256 = "07db9a05f95fd09a9ddc121a260f2383bb4638ee60eb66de518e321bd1df37d8"
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/research/source-bindings.toml"
+sha256 = "b98cd5d5c1ee29b571e6f06c0459f39d2f600a990da12540a10b559f42e0b8d2"
 kind = "source-binding"
-owners = ["liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent"]
+owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
 
 [[files]]
-path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/research/source-dispositions.toml"
-sha256 = "066b96b0352ddc8816632559f6c9b68f3de1ffeaa3320aba0ee9beafe871a6a0"
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/research/source-dispositions.toml"
+sha256 = "dadd23e217bd27cd0d9f8a8cbcd2ba3ede1dc6b109814ecc48f125dd68a0ae3c"
 kind = "research-record"
-owners = ["liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent"]
+owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
 
 [[files]]
-path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/sections/01-opening.tex"
-sha256 = "56cc3a7e940298ad4c9e12899d1f35a854ac3a3a7e351b53ad3be0326d86acf1"
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/sections/01-opening.tex"
+sha256 = "b3f28b2e34bdbf2ac761375dcd6382d5313dda18f895034551dcde6b4590fbd6"
 kind = "rendered-content"
-owners = ["liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent"]
+owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
 
 [[files]]
-path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/sections/02-appointed-text.tex"
-sha256 = "f40b737cfef46400e11e4a0801dd313c5bd7610f43a60d29a4bac4394b6cb297"
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/sections/02-appointed-text.tex"
+sha256 = "9eb4893f13fa0133bf0cc12164277d97db9b232feb520e83c4f5681a97d28cc6"
 kind = "rendered-content"
-owners = ["liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent"]
+owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
 
 [[files]]
-path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/sections/03-detailed-commentary.tex"
-sha256 = "dc4ec14e6d15e77b7e67e394cdef4c4c60a65daf47c4d49d67a56e49cca6484f"
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/sections/03-detailed-commentary.tex"
+sha256 = "f5fdacbccd4fc13a22ad380159352e366b903376ffd2e89f676583325d27b2c5"
 kind = "rendered-content"
-owners = ["liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent"]
+owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
 
 [[files]]
-path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/sections/04-lane-cross-scandal.tex"
-sha256 = "bd441cef4f78c3365c12acb64625bf4d887753fd4c1877bd913b017212c79916"
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/sections/04-lane-wisdom.tex"
+sha256 = "47cfcec15ac9bb78cb7c863f62cb3474eb8a6803c67dabdb61b259b4adf92138"
 kind = "rendered-content"
-owners = ["liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent"]
+owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
 
 [[files]]
-path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/sections/05-lane-praising-city.tex"
-sha256 = "4796d28a9e5c7ece51e551ed48425bf89117393d63d8f521db2c5cd17266e7b9"
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/sections/05-lane-bride.tex"
+sha256 = "c2070efbd79bdc9034103a6104d3fb5e892ba791d611c7b5be497bd9587e4686"
 kind = "rendered-content"
-owners = ["liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent"]
+owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
 
 [[files]]
-path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/sections/06-lane-pilgrim-ascent.tex"
-sha256 = "b77edb39757d2a4c6d5d6a261c3a8f98ef4c8694a0243c4d4769d23ac5e219e0"
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/sections/06-lane-judith.tex"
+sha256 = "3b17c0fedaadf4193428e3c250c3042df29b6f123308091029716ac616a3c7bf"
 kind = "rendered-content"
-owners = ["liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent"]
+owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
 
 [[files]]
-path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/sections/07-comparison.tex"
-sha256 = "9c16babcae17ae6726c2f46569e07ba5c62aaada4b99b66a84ecb845c0332fd1"
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/sections/07-lane-redemption.tex"
+sha256 = "32f7d5a0eae0ba6192dc2be9ced2c13a8b80f036e42f93c3b2eddc6db9764529"
 kind = "rendered-content"
-owners = ["liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent"]
+owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
 
 [[files]]
-path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/sections/08-scope.tex"
-sha256 = "9e15ab7267970908667f5c538aa80bdf83b874f4e59a346a0eb66781cb35ec1b"
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/sections/08-comparison.tex"
+sha256 = "f694ce04bf7e364463425914d2571fc045cfec9d8ac60a903d2a906a345906cc"
 kind = "rendered-content"
-owners = ["liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent"]
+owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
 
 [[files]]
-path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/sections/09-references.tex"
-sha256 = "4c82d3dc6bd5f42935d9e1ea8312c81c928ecc29126f4de56467cad6a81fb386"
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/sections/09-scope.tex"
+sha256 = "bce3ed42ec50eec92dddcdd5119e0bd301552370972c4a04aa23a03a32347ad8"
 kind = "rendered-content"
-owners = ["liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent"]
+owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
 
 [[files]]
-path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/sections/10-concise-inventory.tex"
-sha256 = "fdabeeaccc0187fc9fe9ebd46bc4034515b0e828cf91144726d625acf160baf9"
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/sections/10-references.tex"
+sha256 = "6ad310cf234aa23af3118d3bbceaf0b6c7478da1ab99b5a8658843fe6ebd3d98"
 kind = "rendered-content"
-owners = ["liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent"]
+owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
 
 [[files]]
-path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/sections/11-concise-overview.tex"
-sha256 = "54e6ca3b9248b312790369bbd1649c5ca377e72b249c9ca2917d30a3c86883c8"
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/sections/11-concise-inventory.tex"
+sha256 = "24041645867fc853a9f2de6b2a44d19b4eb4f1d91e396f5ac6527244b25a38e8"
 kind = "rendered-content"
-owners = ["liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent"]
+owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
 
 [[files]]
-path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/sections/12-concise-themes.tex"
-sha256 = "91b0086212989560e91eacbaf2bb92333e65c727996b7a9e7f0c586da5bba8d8"
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/sections/12-concise-overview.tex"
+sha256 = "9b101e257ef7e7d7dc6deda5b9fc9c94853b26400e50d1319c7e50d8774be841"
 kind = "rendered-content"
-owners = ["liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent"]
+owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
 
 [[files]]
-path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/sections/13-concise-commentary.tex"
-sha256 = "cfe89f18c948f26dbf32e18a7d377d5ed7ee9b5ba5d395116c9e1be44b755102"
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/sections/13-concise-themes.tex"
+sha256 = "a2ebe4edeb4caf31cfec0757e2851d80a03dd67d0637b551658574d3e625b2bf"
 kind = "rendered-content"
-owners = ["liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent"]
+owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
 
 [[files]]
-path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/sections/14-concise-apparatus.tex"
-sha256 = "0b506a2e8afb2e5b03aa998426235efe195f001543d31df185f761322cdd5f56"
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/sections/14-concise-commentary.tex"
+sha256 = "7847304e81024ad25df0a45152a2069378da29b7b22e96fd053095b954625199"
 kind = "rendered-content"
-owners = ["liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent"]
+owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
 
 [[files]]
-path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/sections/20-homily.tex"
-sha256 = "cabbaa25b5e1169f477c1638e1f9b0445ec9192b5aa3c4ebc118127327be3c46"
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/sections/15-concise-apparatus.tex"
+sha256 = "04483cce04258ab666d7a33028b5e3fb76e6f63d25890b7413db94a5ab566526"
 kind = "rendered-content"
-owners = ["liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent"]
+owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
 
 [[files]]
-path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/sections/21-homily-note.tex"
-sha256 = "bdc50a45eacbc856a29456e31ca4950f105ad4407fb14d9d745492539d7f0db3"
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/sections/20-homily.tex"
+sha256 = "15dac231364f239313524f9f57ddf5c31bb10ab70857a675a6cae22e6a81fdf4"
 kind = "rendered-content"
-owners = ["liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent"]
+owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
 
 [[files]]
-path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/synthesis.tex"
-sha256 = "3fcd11dee8d68beb25e651f86e11a6c863eeb5aa07bc3027704a5be851f8a916"
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/sections/21-homily-note.tex"
+sha256 = "5ce7e7e7458491ad7f1039ee3aff4ce0bd47e51abe2e0b6a65ec219eabaaef35"
 kind = "rendered-content"
-owners = ["liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent"]
+owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
 
 [[files]]
-path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/web-edition.toml"
-sha256 = "41c8307ca275daa7f9090ca0aabdf0c15f8e0ac838400835927da8b730cc4635"
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/synthesis.tex"
+sha256 = "d9ee1298d6737a212f4660a7a0947d9b4698dc6bc8c65085dc09c8b2b65f8587"
 kind = "rendered-content"
-owners = ["liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent"]
+owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/web-edition.toml"
+sha256 = "eabf407cc0d960bf48f6be7033e9d6395c99751b2a422016d1d019b16f353537"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/reference/assembling-the-mass/format.tex"
+sha256 = "c88a90f8e07c3e361c1952a669da6abe3765205c597c73d727c3e481fce1ebd2"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/reference/assembling-the-mass"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/reference/assembling-the-mass/main.tex"
+sha256 = "16fd83d909213c783999e8dc3a018774508f2f72c7e8ef801ffbf2d2dd6cb603"
+kind = "publication-main"
+owners = ["liturgy/roman-rite/1962/reference/assembling-the-mass"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/reference/assembling-the-mass/publication.toml"
+sha256 = "1cd7cf868477af5669eefd8d1405bf0443edf030e290881cbb8666d72f171f60"
+kind = "publication-contract"
+owners = ["liturgy/roman-rite/1962/reference/assembling-the-mass"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/reference/assembling-the-mass/research/cold-review.md"
+sha256 = "a7718e2ff0e84a9b5700fc6d3c1eb344f4ac86372485641a8af6636f617a2a44"
+kind = "research-record"
+owners = ["liturgy/roman-rite/1962/reference/assembling-the-mass"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/reference/assembling-the-mass/research/edition-manifest.md"
+sha256 = "e588a139be6c20c3b37e1156e710022bf7f194c6a42a4fa49e1a0d008f3450bf"
+kind = "research-record"
+owners = ["liturgy/roman-rite/1962/reference/assembling-the-mass"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/reference/assembling-the-mass/research/rubric-index.md"
+sha256 = "432731d10335fc02c64f0977ef344690d9dd404c1ce795d6c1bfae9beaa6a1fa"
+kind = "research-record"
+owners = ["liturgy/roman-rite/1962/reference/assembling-the-mass"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/reference/assembling-the-mass/research/scope.md"
+sha256 = "bff1b0147bb6b154d881c632c883f0a4a3cb16b687548ea075db592131adda4b"
+kind = "research-scope"
+owners = ["liturgy/roman-rite/1962/reference/assembling-the-mass"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/reference/assembling-the-mass/research/source-audit.md"
+sha256 = "3a4e5d240648d2f72574171ea9b410a94b39fecd1e6d24042fe4024739117daa"
+kind = "legacy-source-audit"
+owners = ["liturgy/roman-rite/1962/reference/assembling-the-mass"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/reference/assembling-the-mass/research/source-bindings.toml"
+sha256 = "f88f5368fdde295c1c282a6566139d521a05174feb1e4db6a4a3ea8fe510a16b"
+kind = "source-binding"
+owners = ["liturgy/roman-rite/1962/reference/assembling-the-mass"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/reference/assembling-the-mass/research/worked-cases.md"
+sha256 = "b13b642326ac9cd2e0cccf09d1a89099cac0cdab38348f9464e6f0bd0311d900"
+kind = "research-record"
+owners = ["liturgy/roman-rite/1962/reference/assembling-the-mass"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/reference/assembling-the-mass/sections/01-the-five-decisions.tex"
+sha256 = "95e792daa71953004a12569dbc9e939c06d863cf4fb5b9ef8458ae8bca645fe3"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/reference/assembling-the-mass"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/reference/assembling-the-mass/sections/02-identifying-the-day.tex"
+sha256 = "26d7221fb603554884642ae66d80e3013e9b27557868b556e85d1ac8a72dc159"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/reference/assembling-the-mass"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/reference/assembling-the-mass/sections/03-precedence.tex"
+sha256 = "15ae6a19b581298d3ae769ceeefc8f2b6dae4565e2596e9228dfae489177c371"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/reference/assembling-the-mass"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/reference/assembling-the-mass/sections/04-impediments-and-commemorations.tex"
+sha256 = "85ccebd0cd75b27224316034763df07fc60fb0776f880fd1ef6191ce9ebc31c0"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/reference/assembling-the-mass"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/reference/assembling-the-mass/sections/05-mass-category-admission.tex"
+sha256 = "307b8cd1336c9d1fb6307dc296c5f6c78679e4ea8a7bc142e99e5b8d17a1909d"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/reference/assembling-the-mass"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/reference/assembling-the-mass/sections/06-assembly-map.tex"
+sha256 = "64c6d62108af3b4f777ea7277510b577b36c88a6d8a7db752a24b85f34871a22"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/reference/assembling-the-mass"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/reference/assembling-the-mass/sections/07-worked-cases.tex"
+sha256 = "62927e7e77d6340e130f904955c5ad544aa9408c007ecfd1ea8eed7be8f014ad"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/reference/assembling-the-mass"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/reference/assembling-the-mass/sections/08-sacristy-checklist.tex"
+sha256 = "ad06443a73ab412b603aaf3dffa3f33d8529623dc6425a94e2138f1529eb176b"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/reference/assembling-the-mass"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/reference/assembling-the-mass/sections/90-scope-and-qualifications.tex"
+sha256 = "0a17d14df90e84f7b37808e8ddf424a00cb0824241578f1b0983e543bdce1bcd"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/reference/assembling-the-mass"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/reference/assembling-the-mass/sections/99-references.tex"
+sha256 = "e8bd03088b5bfcf63d645df88d6231fbc22a62b043099cee4c69c8a40697ff1b"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/reference/assembling-the-mass"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/reference/assembling-the-mass/web-edition.toml"
+sha256 = "8d95427c6b033b93ae2cb704f8117bc83b6f4bb635453b2fc1ce6059a5347d20"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/reference/assembling-the-mass"]
 
 [[files]]
 path = "src/gemini/liturgy/roman-rite/1962/seasons/advent/format.tex"
@@ -4844,6 +6209,150 @@ kind = "rendered-content"
 owners = ["theology/angelology"]
 
 [[files]]
+path = "src/gemini/theology/heresies/heresies-in-catholic-history/appendices/01-response-timeline.tex"
+sha256 = "ae4a6e6c162cc3ca6a55a671afd7c29c78a203e0699989df15619803b7c3c4b1"
+kind = "rendered-content"
+owners = ["theology/heresies/heresies-in-catholic-history"]
+
+[[files]]
+path = "src/gemini/theology/heresies/heresies-in-catholic-history/appendices/02-census-accounting.tex"
+sha256 = "ee3a9c617ebb74e1d17f376a9bb1ef11c8138f0cd3fd7ed79d0aea756d6e9fd2"
+kind = "rendered-content"
+owners = ["theology/heresies/heresies-in-catholic-history"]
+
+[[files]]
+path = "src/gemini/theology/heresies/heresies-in-catholic-history/appendices/90-scope.tex"
+sha256 = "69069a9e67bc89da4c14bdfdd7e40e15d96789c6e8a7f3974f5554170a43f3fa"
+kind = "rendered-content"
+owners = ["theology/heresies/heresies-in-catholic-history"]
+
+[[files]]
+path = "src/gemini/theology/heresies/heresies-in-catholic-history/appendices/99-references.tex"
+sha256 = "eee9dd73658be579632ba775d4759080676b6ceb78e231798eb8dd2e9415936d"
+kind = "rendered-content"
+owners = ["theology/heresies/heresies-in-catholic-history"]
+
+[[files]]
+path = "src/gemini/theology/heresies/heresies-in-catholic-history/format.tex"
+sha256 = "ec970cec670e0b007ef0c477dfeca96657aad5c75c3e5757305be5c0b286469b"
+kind = "rendered-content"
+owners = ["theology/heresies/heresies-in-catholic-history"]
+
+[[files]]
+path = "src/gemini/theology/heresies/heresies-in-catholic-history/main.tex"
+sha256 = "b3877b834edfe104d3cb6b10bf357ba31ca2597685c3a59b977691ddea3ba479"
+kind = "publication-main"
+owners = ["theology/heresies/heresies-in-catholic-history"]
+
+[[files]]
+path = "src/gemini/theology/heresies/heresies-in-catholic-history/publication.toml"
+sha256 = "ecdb98577b6e854387aa9fbb528ca057bcc4976fb85f0b0f7404951815fefb04"
+kind = "publication-contract"
+owners = ["theology/heresies/heresies-in-catholic-history"]
+
+[[files]]
+path = "src/gemini/theology/heresies/heresies-in-catholic-history/research/cold-review.md"
+sha256 = "0c53eab99daef446d3984daade4e7b550591a69366f8c302a369ae037d9baf85"
+kind = "research-record"
+owners = ["theology/heresies/heresies-in-catholic-history"]
+
+[[files]]
+path = "src/gemini/theology/heresies/heresies-in-catholic-history/research/corpus-inventory.md"
+sha256 = "2bba9b93827bb0bacbc433efe07222a9eba66309c6b037331ebecfa0c40ef04f"
+kind = "research-record"
+owners = ["theology/heresies/heresies-in-catholic-history"]
+
+[[files]]
+path = "src/gemini/theology/heresies/heresies-in-catholic-history/research/scope.md"
+sha256 = "e10109b370b0e8839c6f8921460b1668d4de340785209aa93e0ba771fc812fb5"
+kind = "research-scope"
+owners = ["theology/heresies/heresies-in-catholic-history"]
+
+[[files]]
+path = "src/gemini/theology/heresies/heresies-in-catholic-history/research/source-audit.md"
+sha256 = "09bc5da3704dfe03e7f207e2de13115c197fec9e073185728a14481eeafcd8c2"
+kind = "legacy-source-audit"
+owners = ["theology/heresies/heresies-in-catholic-history"]
+
+[[files]]
+path = "src/gemini/theology/heresies/heresies-in-catholic-history/research/source-bindings.toml"
+sha256 = "bef8a5147e151512457879260fd103604b16543dabecfe24423f570852f4d573"
+kind = "source-binding"
+owners = ["theology/heresies/heresies-in-catholic-history"]
+
+[[files]]
+path = "src/gemini/theology/heresies/heresies-in-catholic-history/research/timeline-audit.md"
+sha256 = "e221bf4d7b19d342172632262678829da06d4a16298ecc63fcca8275a922075a"
+kind = "research-record"
+owners = ["theology/heresies/heresies-in-catholic-history"]
+
+[[files]]
+path = "src/gemini/theology/heresies/heresies-in-catholic-history/sections/01-apostolic-boundary.tex"
+sha256 = "66d8f4282a62e740e31ed6026c39c10bf011841e51c024bc16a4391b650d29f3"
+kind = "rendered-content"
+owners = ["theology/heresies/heresies-in-catholic-history"]
+
+[[files]]
+path = "src/gemini/theology/heresies/heresies-in-catholic-history/sections/02-second-third-centuries.tex"
+sha256 = "b524136a7e175dfd85813f84589b9ea268b91fb71dfd1a9eda3c8f5d8926d3f0"
+kind = "rendered-content"
+owners = ["theology/heresies/heresies-in-catholic-history"]
+
+[[files]]
+path = "src/gemini/theology/heresies/heresies-in-catholic-history/sections/03-trinitarian-christological-councils.tex"
+sha256 = "a4a425d22b14744e79b9bf19d6f1a4e9982d6d97fa40a61cc7e059402ff31e4e"
+kind = "rendered-content"
+owners = ["theology/heresies/heresies-in-catholic-history"]
+
+[[files]]
+path = "src/gemini/theology/heresies/heresies-in-catholic-history/sections/04-grace-church-sacraments-patristic.tex"
+sha256 = "fe68bcb56c427e8e984f344107a8e8da7f1d6f01c8cefb0de8955ebaad162e56"
+kind = "rendered-content"
+owners = ["theology/heresies/heresies-in-catholic-history"]
+
+[[files]]
+path = "src/gemini/theology/heresies/heresies-in-catholic-history/sections/05-byzantine-carolingian-controversies.tex"
+sha256 = "c1e26b2028f3350d984a7af835c8608fb00b395c1d5f266ca462adadb9fcd6b0"
+kind = "rendered-content"
+owners = ["theology/heresies/heresies-in-catholic-history"]
+
+[[files]]
+path = "src/gemini/theology/heresies/heresies-in-catholic-history/sections/06-high-medieval-controversies.tex"
+sha256 = "35bb829c623a30873f2f193e9ebe23b90a427cfda179c38ea15f274de3809f6e"
+kind = "rendered-content"
+owners = ["theology/heresies/heresies-in-catholic-history"]
+
+[[files]]
+path = "src/gemini/theology/heresies/heresies-in-catholic-history/sections/07-late-medieval-reform-conciliarism.tex"
+sha256 = "3973e8847afa0e73a621151fa1a7ecb0b71025da138978d759808b5a179d3fdc"
+kind = "rendered-content"
+owners = ["theology/heresies/heresies-in-catholic-history"]
+
+[[files]]
+path = "src/gemini/theology/heresies/heresies-in-catholic-history/sections/08-reformation-trent.tex"
+sha256 = "adc980a7db20f84a6bef8a67a181232c4e0ec0ed3f96d2d1ee981d979f80a419"
+kind = "rendered-content"
+owners = ["theology/heresies/heresies-in-catholic-history"]
+
+[[files]]
+path = "src/gemini/theology/heresies/heresies-in-catholic-history/sections/09-post-reformation-controversies.tex"
+sha256 = "15b361b48e5ed1ae1c451ecc2302a3a74a3585a3c0a464d0863f93c691f914f1"
+kind = "rendered-content"
+owners = ["theology/heresies/heresies-in-catholic-history"]
+
+[[files]]
+path = "src/gemini/theology/heresies/heresies-in-catholic-history/sections/10-modern-contemporary-and-synthesis.tex"
+sha256 = "25b4f1ee1be0a1e6512b274dfb2e3dd34feff2d1d23be4533b58a1ea0129b20b"
+kind = "rendered-content"
+owners = ["theology/heresies/heresies-in-catholic-history"]
+
+[[files]]
+path = "src/gemini/theology/heresies/heresies-in-catholic-history/web-edition.toml"
+sha256 = "e64991a265e6bacca14471292fea3bdb9ba756c43fa7758e92508743cab59a0c"
+kind = "rendered-content"
+owners = ["theology/heresies/heresies-in-catholic-history"]
+
+[[files]]
 path = "src/gemini/theology/mariology/ark-of-the-covenant/format.tex"
 sha256 = "a1d8039197cb1ba477dcb5e32b102be16b74d1faf6c0be20cf58bc374b38606f"
 kind = "rendered-content"
@@ -4974,6 +6483,234 @@ path = "src/gemini/theology/mariology/ark-of-the-covenant/web-edition.toml"
 sha256 = "85641c0bcde67f051adf44630733a7c91c8d730700af06df4c6384af3ab2a6cb"
 kind = "rendered-content"
 owners = ["theology/mariology/ark-of-the-covenant"]
+
+[[files]]
+path = "src/gemini/theology/mariology/immaculate-conception/format.tex"
+sha256 = "f1afd4d250150098c1bd598b035817ff0082c9fdc7796cc6d94caa808c840d35"
+kind = "rendered-content"
+owners = ["theology/mariology/immaculate-conception"]
+
+[[files]]
+path = "src/gemini/theology/mariology/immaculate-conception/main.tex"
+sha256 = "34e56c2e025b2f1759d0d64c69b130375383c20a4a2e93732128702d2cfa190c"
+kind = "publication-main"
+owners = ["theology/mariology/immaculate-conception"]
+
+[[files]]
+path = "src/gemini/theology/mariology/immaculate-conception/publication.toml"
+sha256 = "52126f60cb386ac67a4c701c40ad60dedebc854b419609d1af7d362660c27f72"
+kind = "publication-contract"
+owners = ["theology/mariology/immaculate-conception"]
+
+[[files]]
+path = "src/gemini/theology/mariology/immaculate-conception/research/artwork-audit.md"
+sha256 = "004ddbac2f48d80da53586fb5d349f71afe80e71db3795bab322c262aa5a88ac"
+kind = "research-record"
+owners = ["theology/mariology/immaculate-conception"]
+
+[[files]]
+path = "src/gemini/theology/mariology/immaculate-conception/research/cold-review.md"
+sha256 = "36166aafe4d01765121cf703b31a1f2acd9ac035b56a8466e81ca39288b02fc4"
+kind = "research-record"
+owners = ["theology/mariology/immaculate-conception"]
+
+[[files]]
+path = "src/gemini/theology/mariology/immaculate-conception/research/scope.md"
+sha256 = "cc1eedc55adb41504143b9bde306a0f3a5bf9819ae6a2e90dd6356b782133847"
+kind = "research-scope"
+owners = ["theology/mariology/immaculate-conception"]
+
+[[files]]
+path = "src/gemini/theology/mariology/immaculate-conception/research/source-audit.md"
+sha256 = "0676696aef47748896b0355d2ebc850da34572dee0b47fc152c3c012db95e400"
+kind = "legacy-source-audit"
+owners = ["theology/mariology/immaculate-conception"]
+
+[[files]]
+path = "src/gemini/theology/mariology/immaculate-conception/research/source-bindings.toml"
+sha256 = "9aa5e8d464c5cb3104160a6a62ce1405395aeb1048cb7d3feab997bb6492bbc4"
+kind = "source-binding"
+owners = ["theology/mariology/immaculate-conception"]
+
+[[files]]
+path = "src/gemini/theology/mariology/immaculate-conception/sections/01-the-dogma-defined.tex"
+sha256 = "83e40a5493e8511a1f4e71438938851aca0b21ab3f69e6a1acb248271a3cb55c"
+kind = "rendered-content"
+owners = ["theology/mariology/immaculate-conception"]
+
+[[files]]
+path = "src/gemini/theology/mariology/immaculate-conception/sections/02-scripture-and-typology.tex"
+sha256 = "cb23ae8aa8390387beb4a21b4ebfdb515f7846d3f82d2b8afc3b136799e018bf"
+kind = "rendered-content"
+owners = ["theology/mariology/immaculate-conception"]
+
+[[files]]
+path = "src/gemini/theology/mariology/immaculate-conception/sections/03-patristic-witness.tex"
+sha256 = "bc158247f74f09658d383a225e320f061ae4e73d06054de1a2cd3ffde5a8fa1b"
+kind = "rendered-content"
+owners = ["theology/mariology/immaculate-conception"]
+
+[[files]]
+path = "src/gemini/theology/mariology/immaculate-conception/sections/04-scholastic-debate-and-breakthrough.tex"
+sha256 = "f3157d131316ffaa912344a8b6ddee00b9fbb85c5aeb99b28e2a132cb44ef7cb"
+kind = "rendered-content"
+owners = ["theology/mariology/immaculate-conception"]
+
+[[files]]
+path = "src/gemini/theology/mariology/immaculate-conception/sections/05-magisterial-path-and-lourdes.tex"
+sha256 = "c6f8a5f4a1887e1872de5c0b4818f310e8010e5f3c8333c940315c22ed28eebc"
+kind = "rendered-content"
+owners = ["theology/mariology/immaculate-conception"]
+
+[[files]]
+path = "src/gemini/theology/mariology/immaculate-conception/sections/06-liturgy-and-discipline.tex"
+sha256 = "a0a47fbc7ac60123e917669dffa909e3c28288202b0a4c81221b02fcbadd5b86"
+kind = "rendered-content"
+owners = ["theology/mariology/immaculate-conception"]
+
+[[files]]
+path = "src/gemini/theology/mariology/immaculate-conception/sections/07-devotion-and-keeping-the-feast.tex"
+sha256 = "77b7db0e38809d3d3db5d68a8162e086f0c6ea248793800233d0975d9fa4c9bf"
+kind = "rendered-content"
+owners = ["theology/mariology/immaculate-conception"]
+
+[[files]]
+path = "src/gemini/theology/mariology/immaculate-conception/sections/08-dogmatic-and-liturgical-synopsis.tex"
+sha256 = "6fffa6b3f1ab80526cea7ad2ffdb1c7169ee44b8217b64de80c8be476f124e01"
+kind = "rendered-content"
+owners = ["theology/mariology/immaculate-conception"]
+
+[[files]]
+path = "src/gemini/theology/mariology/immaculate-conception/sections/90-scope-and-qualifications.tex"
+sha256 = "44b5612d32620dcb11c97b8ac3d5f7d6d37bc4acad6c4554fd7102a463d2f1e4"
+kind = "rendered-content"
+owners = ["theology/mariology/immaculate-conception"]
+
+[[files]]
+path = "src/gemini/theology/mariology/immaculate-conception/sections/99-references.tex"
+sha256 = "29a0d695a28e9d7ec34f0c09bb26a9930d6027e236ae7562e5a2907905cf6fe3"
+kind = "rendered-content"
+owners = ["theology/mariology/immaculate-conception"]
+
+[[files]]
+path = "src/gemini/theology/mariology/immaculate-conception/web-edition.toml"
+sha256 = "c86c4f0392b947315bb0a4f42a86a57714b6a16bf4cd1617fdde450c82bba4af"
+kind = "rendered-content"
+owners = ["theology/mariology/immaculate-conception"]
+
+[[files]]
+path = "src/gemini/theology/mariology/rosary/format.tex"
+sha256 = "1774f22031ac45b05a084f052f207fe00e38509f897c3235c2ac22fdf46e7076"
+kind = "rendered-content"
+owners = ["theology/mariology/rosary"]
+
+[[files]]
+path = "src/gemini/theology/mariology/rosary/main.tex"
+sha256 = "41eac615a6adcf0e1bcd0deb478113a58db1e508a1375ac828b4de301536abea"
+kind = "publication-main"
+owners = ["theology/mariology/rosary"]
+
+[[files]]
+path = "src/gemini/theology/mariology/rosary/publication.toml"
+sha256 = "8f350998a652ff8265c4dfd75d3220b2116f76727d2772c448c8fd0eb52c9c4c"
+kind = "publication-contract"
+owners = ["theology/mariology/rosary"]
+
+[[files]]
+path = "src/gemini/theology/mariology/rosary/research/artwork-audit.md"
+sha256 = "aac023b6d64f00daffedd86e94f2417030f9bf85607c759a01163a17c84dfa42"
+kind = "research-record"
+owners = ["theology/mariology/rosary"]
+
+[[files]]
+path = "src/gemini/theology/mariology/rosary/research/cold-review.md"
+sha256 = "20d1013b898415f7b4b3e5d385505d3ac69b3bbb2ea6566675f6b70172acf85a"
+kind = "research-record"
+owners = ["theology/mariology/rosary"]
+
+[[files]]
+path = "src/gemini/theology/mariology/rosary/research/prayer-text-audit.md"
+sha256 = "b4aeb12c9cca5037817e0ced5e97a4631d877eb96c66e3464636927da369442d"
+kind = "research-record"
+owners = ["theology/mariology/rosary"]
+
+[[files]]
+path = "src/gemini/theology/mariology/rosary/research/scope.md"
+sha256 = "427e72363fb5e9f17064afbe85bd4f4923570bc4af0ab68ac4923e2a52b9c4a5"
+kind = "research-scope"
+owners = ["theology/mariology/rosary"]
+
+[[files]]
+path = "src/gemini/theology/mariology/rosary/research/source-audit.md"
+sha256 = "a6f95b79a2a31fd0274fbdd5dc26d72496f9ad64e92375ec6fc760c73d042525"
+kind = "legacy-source-audit"
+owners = ["theology/mariology/rosary"]
+
+[[files]]
+path = "src/gemini/theology/mariology/rosary/research/source-bindings.toml"
+sha256 = "fdd4bc1dca4346f1060e1c8400873c9ca22aca220c7dc65ab2ebd6b9ef85591b"
+kind = "source-binding"
+owners = ["theology/mariology/rosary"]
+
+[[files]]
+path = "src/gemini/theology/mariology/rosary/sections/01-complete-form-and-chaplet.tex"
+sha256 = "e7a3b6ce5a507e99c3e629508f1a57eeb68393beb8069a239a73214b241538b0"
+kind = "rendered-content"
+owners = ["theology/mariology/rosary"]
+
+[[files]]
+path = "src/gemini/theology/mariology/rosary/sections/02-origins-prayers-and-contemplation.tex"
+sha256 = "c743d83321531df8530926ac61fed10e836b6d951d98c076422eeaaaa454d31b"
+kind = "rendered-content"
+owners = ["theology/mariology/rosary"]
+
+[[files]]
+path = "src/gemini/theology/mariology/rosary/sections/03-joyful-mysteries.tex"
+sha256 = "5bd10c4805f076c209118495e3bfd3ca0e15c0275e06f673597e864e77a169b3"
+kind = "rendered-content"
+owners = ["theology/mariology/rosary"]
+
+[[files]]
+path = "src/gemini/theology/mariology/rosary/sections/04-luminous-mysteries.tex"
+sha256 = "1e823561d6ad1442d2702d3db44b8048870d95d403955594ebb21e32edd04460"
+kind = "rendered-content"
+owners = ["theology/mariology/rosary"]
+
+[[files]]
+path = "src/gemini/theology/mariology/rosary/sections/05-sorrowful-mysteries.tex"
+sha256 = "07301fbe87a77ae57a0208a7df67bd210c09930bec7f2ac72e4b45f823e21f83"
+kind = "rendered-content"
+owners = ["theology/mariology/rosary"]
+
+[[files]]
+path = "src/gemini/theology/mariology/rosary/sections/06-glorious-mysteries.tex"
+sha256 = "8fb4d5c3d5ebf3e305985b01fa95c18aa460797da025446bb4cfcffb3bd73392"
+kind = "rendered-content"
+owners = ["theology/mariology/rosary"]
+
+[[files]]
+path = "src/gemini/theology/mariology/rosary/sections/07-practice-and-discipline.tex"
+sha256 = "8fdbc9a420c29ebf9f2c5dec3d35a43249a2f63a3631ff326d48bebb58409b91"
+kind = "rendered-content"
+owners = ["theology/mariology/rosary"]
+
+[[files]]
+path = "src/gemini/theology/mariology/rosary/sections/90-scope-and-qualifications.tex"
+sha256 = "b8d9279d8d0e9ee4d1fbdc0fed88785e3091af89511110b3216134340567644f"
+kind = "rendered-content"
+owners = ["theology/mariology/rosary"]
+
+[[files]]
+path = "src/gemini/theology/mariology/rosary/sections/99-references.tex"
+sha256 = "7f7df7053014aba2551e8d7107653b097389d76bf1d847317df85cf34a97d284"
+kind = "rendered-content"
+owners = ["theology/mariology/rosary"]
+
+[[files]]
+path = "src/gemini/theology/mariology/rosary/web-edition.toml"
+sha256 = "3eea34f87ac5f92d57b6c352e4aa68a3b6cdaed03163f50b99241a857904c9c4"
+kind = "rendered-content"
+owners = ["theology/mariology/rosary"]
 
 [[files]]
 path = "src/gemini/theology/sacraments-at-a-glance/main.tex"

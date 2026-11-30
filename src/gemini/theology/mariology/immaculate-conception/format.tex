@@ -1,0 +1,16 @@
+% Leaf-local preamble for the Gemini monograph on the Immaculate Conception.
+% The theology-reference-v1 document type in publication.toml owns the skeleton.
+
+\usepackage{graphicx}
+
+% Clean, restrained typographic framing for plate captions.
+\newenvironment{platecaption}{%
+  \par\vspace{0.35em}\begingroup\footnotesize\setlength{\parskip}{0.3em}%
+}{%
+  \par\endgroup\vspace{0.6em}%
+}
+
+% Enables monochrome graphite plates in print PDF.
+% Web conversion automatically takes the \else branch (guidance/web-editions.md),
+% delivering complete accessible textual equivalents for every plate.
+\def\TriptychPrintEdition{}

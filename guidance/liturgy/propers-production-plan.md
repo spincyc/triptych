@@ -283,6 +283,31 @@ family and borrows nothing from the other family or from any other provider.
 - Authorized 2026-11-25: provider `gemini`, identity `liturgy/roman-rite/1962/propers/temporal/01-first-sunday-of-advent`.
 - Authorized 2026-11-25: provider `gemini`, identity `liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s01-first-sunday-of-advent-year-b`.
 
+The maintainer's 29 November 2026 request opens the Claude 1962 Second Sunday
+of Advent, identity `02`, for Sunday, 6 December 2026, under the current
+three-document contract. It is an independent Claude production, not a
+companion to or a derivative of any other leaf. It authorizes publication of
+the accepted three-document set to main, once the branch is reconciled with
+main and the deploy gates pass locally before the push. It opens that one
+identity for that one provider and nothing else.
+
+- Authorized 2026-11-29: provider `claude`, identity `liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent`.
+
+The maintainer's 29 November 2026 request opens the GPT Second Sunday of
+Advent for Sunday, 6 December 2026, and authorizes publication of the
+reviewed three-document set to main.
+
+- Authorized 2026-11-29: provider `gpt`, identity `liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent`.
+
+The maintainer's 29 November 2026 request opens permanent 1962 identity `F03`
+(the Immaculate Conception of the Blessed Virgin Mary, 8 December) for Gemini
+for Tuesday, 8 December 2026, under the three-document contract, and authorizes
+independent review and publication of the validated result to main. It is an
+independent Gemini production under the 1962 calendar family and opens no other
+provider or identity.
+
+- Authorized 2026-11-29: provider `gemini`, identity `liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception`.
+
 The maintainer's 29 November 2026 request opens the Gemini 1962 Second Sunday
 of Advent target, identity `02`, for Sunday, 6 December 2026, under the
 three-document contract, and authorizes independent cold review and publication

@@ -1,0 +1,83 @@
+% Shared monochrome print formatting for Gemini novena guides and companions.
+% Every reader-facing macro defined here mirrors scripts/web-shim.tex so print
+% and web editions remain semantically aligned without unbundled packages.
+
+\usepackage{titlesec}
+\titleformat{\section}{\large\bfseries}{\thesection}{0.6em}{}
+\titleformat{\subsection}{\normalsize\bfseries}{\thesubsection}{0.5em}{}
+\titlespacing*{\section}{0pt}{1.15em}{0.45em}
+\titlespacing*{\subsection}{0pt}{0.85em}{0.3em}
+
+\newcommand{\work}[1]{\textit{#1}}
+
+\newcommand{\novenaidentity}[1]{%
+  \begin{studybox}{Identity and use}
+  #1
+  \end{studybox}%
+}
+
+\newcommand{\novenaexamination}[1]{%
+  \begin{studybox}{Examination and response}
+  #1
+  \end{studybox}%
+}
+
+\newcommand{\dayaxis}[3]{%
+  \begin{studyframe}
+  \textbf{Scriptural center:} #1\par
+  \textbf{Grace sought:} #2\par
+  \textbf{Concrete act:} #3
+  \end{studyframe}%
+}
+
+\newtcolorbox{novenaprayerbox}[1]{
+  enhanced,
+  unbreakable,
+  colback=white,
+  colframe=black,
+  colbacktitle=white,
+  coltitle=black,
+  boxrule=0.55pt,
+  sharp corners,
+  left=7pt,
+  right=7pt,
+  top=4pt,
+  bottom=4pt,
+  toptitle=3pt,
+  bottomtitle=3pt,
+  titlerule=0.45pt,
+  before skip=8pt,
+  after skip=8pt,
+  title={#1},
+  fonttitle=\small\bfseries
+}
+
+\newcommand{\bilingualprayer}[4]{%
+  \begin{novenaprayerbox}{#1}
+  \begingroup\footnotesize\textit{#2}\par\endgroup
+  \vspace{0.35em}%
+  \begin{minipage}[t]{0.475\linewidth}
+  \raggedright
+  \textbf{Latin.}\par\vspace{0.15em}%
+  #3
+  \end{minipage}\hfill
+  \begin{minipage}[t]{0.475\linewidth}
+  \raggedright
+  \textbf{English.}\par\vspace{0.15em}%
+  #4
+  \end{minipage}
+  \end{novenaprayerbox}%
+}
+
+\newcommand{\VR}[2]{%
+  \textbf{V.} #1\par
+  \textbf{R.} #2\par
+}
+
+\newcommand{\PrayerRepeat}[1]{%
+  \textit{#1}\par
+}
+
+\newcommand{\prayerinstruction}[1]{%
+  \textbf{Prayer:} #1%
+}

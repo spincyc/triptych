@@ -1,0 +1,448 @@
+schema = 2
+record_type = "bindings"
+document = "history/biblical-translations/02-vulgate"
+
+# ============================================================================
+# Inspected primary patristic, medieval, conciliar, and papal witnesses
+# ============================================================================
+
+[[bindings]]
+source_id = "artifact.nicene-and-post-nicene-fathers.series-1-volume-1.ccel-web-2026-10-13.ccel-text-21000696"
+loci = [
+  "Letter 28.2",
+  "Letter 71.3-6",
+  "Letter 75.20-22",
+  "Letter 82.34-35",
+  "Letter 172 (postscript)",
+]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+context = "Unrevised CCEL text of NPNF Series 1, Vol. 1 (trans. J. G. Cunningham). Inspected directly on 2026-11-28 across Augustine's Letters 28 (L23510-23650), 71 (L30797-30942), and 82 (L33950-34030) and Jerome's Letters 75 (L32120-32240) and 172 (L51063-51120) for the Oea Jonah 4:6 dispute, Augustine's praise of Jerome's Gospels, Jerome's defense of hedera via Hebrew ciceion/qiqayon, and Jerome's admission of the loss of his Hexaplaric Latin revision."
+source_fingerprint = "sha256:8107c8312db683f3a6bfab04fe1f0992df14d62972def172358894ca9f8ac889"
+
+[[bindings]]
+source_id = "artifact.nicene-and-post-nicene-fathers.series-1-volume-2.ccel-web-2026-09-17.ccel-text-5c973fed"
+loci = ["De civitate Dei 18.43"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+context = "Unrevised CCEL text of NPNF Series 1, Vol. 2 (trans. Marcus Dods). Inspected directly on 2026-11-28 at De civitate Dei XVIII.43 (L33300-33377) for Augustine's mature tribute to Jerome's trilingual learning alongside his enduring defense of the Septuagint's prophetic authority."
+source_fingerprint = "sha256:d48d0173d4a33ee386cf96d9ed5275e8d78c8871b318188acd35db8860611a11"
+
+[[bindings]]
+source_id = "segment.augustine.de-doctrina-christiana.ccel-web-2026-09-17.complete-work"
+loci = ["2.11.16", "2.12.17-18", "2.13.19-20", "2.15.22"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+context = "Complete constituent segment of Augustine's De doctrina christiana (trans. J. F. Shaw) inside NPNF1-2. Inspected directly on 2026-11-28 at Book II.11-15 (L45997-46289) for the multiplicity of Old Latin translations, concrete philological errors (Rom 3:15, Wis 4:3, Ps 131:18 floriet), and Augustine's preference for the Itala and Septuagint."
+source_fingerprint = "sha256:004bf21aa42d430e5a5ebf9b654f5bd2e409844b0f65aec733a4f8962c78ec41"
+
+[[bindings]]
+source_id = "artifact.jerome.quaestiones-hebraicae-in-genesim.latin-vallarsi-migne-pl-23.quaestiones-latin-text-9924ed7b"
+loci = ["praefatio", "1", "2", "3", "5"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+context = "Migne PL 23 Latin text of Jerome's Liber quaestionum hebraicarum in Genesim. Inspected directly on 2026-11-28 across Preface and Gen 1-16 (L1-84), specifically Preface (defense of Hebraica veritas and Origen's precedent), Gen 1:1-2, Gen 2:23 (virago), Gen 3:15 (masculine ipse conteret caput tuum), and Gen 5:25 (Methuselah chronology)."
+source_fingerprint = "sha256:7801ab59a4ac49ffd8fecbf4360e151ad3cf5fafb30b8f3737d39c989280219d"
+
+[[bindings]]
+source_id = "artifact.jerome.commentaria-in-danielem.migne-pl-25-wikisource-1845.latin-text-3fe4ba4f"
+loci = ["Prologus", "1.3", "1.20", "3.23", "3.87-91"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+context = "Migne PL 25 Latin text of Jerome's Commentaria in Danielem. Inspected directly on 2026-11-28 at Prologue (L1-2) and chapters 1-3 (L3-20) for Jerome's use of editio vulgata to mean the common Greek/Old Latin text, his explicit statement that churches read Daniel according to Theodotion, and his obelus boundary marking Daniel 3:24-90 and chapters 13-14."
+source_fingerprint = "sha256:dab9057a0dc93c8f7e968498dc2c41949281b7c7b59b8d746f86eb80b992a6d8"
+
+[[bindings]]
+source_id = "artifact.gregory-the-great.moralia-in-iob.2026-10-12-library-of-fathers-lectionarycentral.complete-text-d9f9ed86"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+context = "Oxford Library of the Fathers English translation of Gregory the Great's Moralia in Iob. Inspected directly on 2026-11-28 at Epistle Dedicatory to Leander of Seville (L700-728), where Gregory testifies around A.D. 595 that he comments on Jerome's new translation while citing both new and old because the Apostolic See uses both. Bound as context without machine loci because the work's locus_pattern accepts only numbered book.chapter loci."
+source_fingerprint = "sha256:f86bcd2a0e74aedfede4a2a00415c5e8a1a545c525df8ba06e480a9fd97a0e42"
+
+[[bindings]]
+source_id = "artifact.cassiodorus.expositio-psalmorum.latin-corpus-corporum-monumenta-web-2026-09-05.monumenta-ps101-apparatus-latin-text"
+loci = ["101.1-30"]
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+context = "Corpus Corporum Latin text of Cassiodorus's Expositio Psalmorum on Psalm 101. Inspected directly on 2026-11-28 (L1-38) as contextual medieval witness to sixth-century Vivarium psalm exegesis and Latin liturgical Psalter usage."
+source_fingerprint = "sha256:e65d25c7a69df79a3c7e6a1f7315b3b26a99c09a7aefddcf5d3b66742fb7936d"
+
+[[bindings]]
+source_id = "artifact.alcuin-of-york.interrogationes-et-responsiones-in-genesim.latin-migne-pl-100.interrogationes-latin-text-bcd7bc6b"
+loci = ["praefatio", "27", "103"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+context = "Migne PL 100 Latin text of Alcuin of York's Interrogationes et responsiones in Genesim. Inspected directly on 2026-11-28 (L1-120), specifically Preface, Inter. 27 (citing Jerome on Gen 2:8), and Inter. 103 (comparing Vulgate ligna levigata with alia translatio quadrata on Gen 6:14)."
+source_fingerprint = "sha256:269d0bb010d767cb766ed3e9e2932a2b253ce98123641ea3e9e88d40f5c0d2f0"
+
+[[bindings]]
+source_id = "artifact.papal-collections.dogmatic-canons-decrees-1912.1912-devin-adair-english.raw-ocr-738a5b1c6dd8"
+loci = ["Trent Session IV (pp. 7-13)"]
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+context = "1912 Devin-Adair English edition of Dogmatic Canons and Decrees. Inspected directly on 2026-11-28 at L270-490; because raw OCR damage affects the Session IV Sacrosancta and Insuper spans, zero verbatim English quotations are drawn from this artifact and Trent Session IV is summarized in direct historical prose."
+source_fingerprint = "sha256:ff44d10d7ceb4262f1b11985bb98d0f51f8e0356b9914516e1628f13b8324c26"
+
+[[bindings]]
+source_id = "artifact.bullarium-romanum.volume-09.1865-turin-latin.reading-order-68f508d921d6"
+loci = ["Vol. 9, pp. 636-637 (Cum sacrorum Bibliorum, 9 Nov 1592)"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+context = "1865 Turin Latin edition of Bullarium Romanum, Vol. 9. Inspected directly on 2026-11-28 at L75910-76048 for Pope Clement VIII's brief Cum sacrorum Bibliorum (9 November 1592), ten-year Vatican Press privilege, ne minima quidem particula clause, and canonical sanctions."
+source_fingerprint = "sha256:d42964299df624e94c3ea7e19dd0fcd68d771dd5a50e1be10c29ea5978c07b44"
+
+[[bindings]]
+source_id = "segment.english-college-of-douay.douay-rheims-bible.rheims-1582-new-testament.preface-to-the-reader"
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+context = "Constituent segment preserving the 1582 Rheims New Testament Preface to the Reader (L143415-143547 of pg1581.txt). Inspected directly on 2026-11-28 for the translators' ten reasons for translating the Vulgate, their citations of Jerome and Beza, and their post-Tridentine English Catholic reception. Bound without machine loci because the owning work's locus_pattern accepts only scriptural book.chapter.verse loci."
+source_fingerprint = "sha256:3807107062bc6b58d21d63a9fd9f94003628b0600b7914741b40383cd03447dc"
+
+[[bindings]]
+source_id = "artifact.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.historical-text-357551e1"
+loci = ["Approbation (Bishop Moriarty)", "Dedication", "Preface I.3"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+context = "Archdeacon John O'Sullivan's 1866 English translation of St. Robert Bellarmine's Commentary on the Book of Psalms. Inspected directly on 2026-11-28 (L1-117), verifying that the remark on early lay memorization of the older Psalter belongs to Bishop David Moriarty of Kerry (L11-13) while Bellarmine's Dedication (L19) states his aim to defend the Vulgate and Preface I.3 (L39) cites Augustine's admission that he lacked Jerome's Hebrew Psalter."
+source_fingerprint = "sha256:85b019a495120f1320c91743bdd127eef0ccb54126e0247bcb0298f9fb7c3344"
+
+[[bindings]]
+source_id = "segment.pius-ix.ineffabilis-deus.1855-murphy-english.complete-english-ocr"
+loci = ["Ineffabilis Deus (8 December 1854)"]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected"]
+context = "1855 John Murphy English translation of Bl. Pope Pius IX's apostolic constitution Ineffabilis Deus (8 December 1854). Inspected directly on 2026-11-28 to verify its reading of the Genesis 3:15 Protoevangelium through the enmity between the Woman, her Seed, and the serpent."
+source_fingerprint = "sha256:32ddcdb1eee7314b6776176d5357ea56ff6bc1e7cd647366f1a9d7fcf9dab800"
+
+[[bindings]]
+source_id = "artifact.first-vatican-council.dei-filius.latin-vatican-web-2026-07-24.historical-latin-text-1577b504"
+loci = ["complete-text"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+context = "Public-domain Latin text of Vatican I's Dogmatic Constitution Dei Filius (24 April 1870). Inspected directly on 2026-11-28 at Caput II De revelatione (L35-42) and Canon II.4 (L95) for renewal of Trent's 73-book Vulgate canon and definition of inspiration."
+source_fingerprint = "sha256:cadfa054445c5ceb7764e430f82ff9e357466ad837f0e874307239e34f4651e4"
+
+[[bindings]]
+source_id = "artifact.papal-collections.leo-xiii-great-encyclical-letters.1903-benziger-english.providentissimus-duquesne-note-blocks-fca936aedede"
+loci = ["Providentissimus Deus (1903 Benziger English)"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+context = "1903 Benziger English text of Leo XIII's Providentissimus Deus (18 November 1893). Inspected directly on 2026-11-28 for historical survey of printed Vulgates and papal commissions (L425-455), Vulgate authenticity paired with recourse to Hebrew and Greek originals (L603-625), and Vatican I renewal (L1165-1185)."
+source_fingerprint = "sha256:d9428c555e0877d6bd2ad715a80566779848008a244a815d4536bed1ca76d8a7"
+
+[[bindings]]
+source_id = "artifact.papal.leo-xiii.hf-l-xiii-enc-18111893-providentissimus-deus.2026-10-26-vatican-la.latin-text-e09062bc4caf"
+loci = ["Providentissimus Deus (Latin)"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+context = "Public-domain Latin text of Leo XIII's Providentissimus Deus (18 November 1893). Inspected directly on 2026-11-28 at L11 (medieval correctoria, early printed Vulgates, Pius IV to Clement VIII) and L15 (authentica decree and Augustine's inspectio praecedentis linguae)."
+source_fingerprint = "sha256:21f7c74e97c4f179c1a673d8accb14cce66da1c990b5cf91a4ffa3d0db3c3847"
+
+[[bindings]]
+source_id = "artifact.papal.benedict-xv.hf-ben-xv-enc-15091920-spiritus-paraclitus.2026-10-26-vatican-la.latin-text-49ebcf2e9126"
+loci = ["Spiritus Paraclitus (Latin)"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+context = "Public-domain Latin text of Benedict XV's Spiritus Paraclitus (15 September 1920). Inspected directly on 2026-11-28 at L11, L13 (Jerome's formation, Baraninas, Damasus's NT commission), L19 (objections to Jerome's Gospel emendations), and L27 (praise of the Vulgate and St. Pius X's 1907 Benedictine Commission restoring the Vulgate ad codicum fidem)."
+source_fingerprint = "sha256:87426d39a7e759106678b581ba6f31947808b2a32b281fd993eacd5faa0a2b11"
+
+# ============================================================================
+# Inspected biblical verse tables and versification concordances (case studies)
+# ============================================================================
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-01-genesis-aef47948"
+loci = ["Gen.3.15"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+context = "Clementine Vulgate Latin Genesis verse table. Inspected directly on 2026-11-28 at Gen 3:15 (ipsa conteret caput tuum) for comparison with Jerome's Quaestiones Hebraicae (ipse) and Nova Vulgata (ipsum)."
+source_fingerprint = "sha256:5df2123b7aac068d93661dfff80cc9cd65231a5056a1e8688ade8551d006da79"
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-19-esther-eabb4220"
+loci = ["Esth.10.3-4", "Esth.11.1", "Esth.13.9", "Esth.16.24"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+context = "Clementine Vulgate Latin Esther verse table. Inspected directly on 2026-11-28 at 10:3-4, 11:1, 13:9, and 16:24 to verify Jerome's appended placement of the six Greek additions."
+source_fingerprint = "sha256:7d1a4dff1bd803198a4d2850170f74ad022fc5159a56d6a73c2e1aadd4070007"
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-21-psalms-d20e21f8"
+loci = ["Ps.50.1-3", "Ps.115.1", "Ps.115.10"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+context = "Clementine Vulgate Gallican Psalter verse table. Inspected directly on 2026-11-28 at Ps 50:1-3 (two-verse inscription placing Miserere at v. 3) and Ps 115:1, 10 (restarted 1-10 numbering diverging from Challoner Douay-Rheims 10-19)."
+source_fingerprint = "sha256:1481d71b5253d2bf9644408f82c40a7cd90fce2191d6586d9fa24b0f62d49130"
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-26-ecclesiasticus-47e0c32c"
+loci = ["Ecclus.1.1", "Ecclus.3.2-3", "Ecclus.3.17", "Ecclus.3.19", "Ecclus.27.30", "Ecclus.27.33", "Ecclus.28.1"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+context = "Clementine Vulgate Latin Ecclesiasticus (Sirach) verse table. Inspected directly on 2026-11-28 for the Old Latin prologue and expanded Latin verse numbering."
+source_fingerprint = "sha256:4684fa2aecac39a227241c498dc62c7533a1d2a760a7e2040f6ce6383ffa848e"
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-27-isaias-0eb1c68d"
+loci = ["Is.9.5-6", "Is.64.1-2"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+context = "Clementine Vulgate Latin Isaiah verse table. Inspected directly on 2026-11-28 at Is 9:5-6 and 64:1-2 for chapter-boundary comparison with the Nova Vulgata."
+source_fingerprint = "sha256:c8ebe298666fd689c0132d046e7f8fa2dfd6c20878929f328179eceec44e8ef5"
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-30-baruch-97262d58"
+loci = ["Bar.3.37-38"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+context = "Clementine Vulgate Latin Baruch verse table. Inspected directly on 2026-11-28 at Baruch 3:37-38 for Old Latin text and verse division."
+source_fingerprint = "sha256:6a36235533263a567ac2fd0246f3ecb787151ea1055ecf5305291da9f135f71c"
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-32-daniel-3ca259b5"
+loci = ["Dan.3.23-24", "Dan.3.52", "Dan.3.90-91", "Dan.13.65", "Dan.14.1", "Dan.14.42"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+context = "Clementine Vulgate Latin Daniel verse table. Inspected directly on 2026-11-28 for Theodotion's Greek additions in Dan 3:24-90 and chapters 13-14 (including 13:65 Astyages boundary and 14:42)."
+source_fingerprint = "sha256:ae0e4b0004c2512a90fde4b632b6cfa2a0d608a71f9cd58c98d54d3aa0904cb6"
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-34-joel-0f92ea56"
+loci = ["Joel.2.28", "Joel.3.1"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+context = "Clementine Vulgate Latin Joel verse table. Inspected directly on 2026-11-28 at Joel 2:28 and 3:1 to verify the three-chapter Vulgate structure against Nova Vulgata's four chapters."
+source_fingerprint = "sha256:8d1a808a19b5702d2a6a0b1bebf36d4b98b76be55f67148a96fe664cb009e328"
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-37-jonas-2039c4b8"
+loci = ["Jon.4.6-10"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+context = "Clementine Vulgate Latin Jonah verse table. Inspected directly on 2026-11-28 at Jonah 4:6-10 verifying Jerome's hedera rendering retained in the Vulgate."
+source_fingerprint = "sha256:e382ddc9fceecd6ca61c2eb07158fe98cab74ca85694fed8fe7f6bbc7e03d6ac"
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-38-micheas-83d9d935"
+loci = ["Mic.5.1-2"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+context = "Clementine Vulgate Latin Micah verse table. Inspected directly on 2026-11-28 at Micah 5:1-2 for comparison with Nova Vulgata Micah 4:14 / 5:1."
+source_fingerprint = "sha256:1ee4d93638318c293a06d941fbacb7e73868f2f2ffe85c1fbae42c4a5a736164"
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-44-malachias-8fc54627"
+loci = ["Mal.4.1"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+context = "Clementine Vulgate Latin Malachi verse table. Inspected directly on 2026-11-28 at Malachi 4:1 for comparison with Nova Vulgata Malachi 3:19."
+source_fingerprint = "sha256:1ff6bad3ca58822cbdbcb52b105060a36e3c70b3ceaa2f6f842fff20fe172acb"
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-59-1-thessalonians-d9f2bcea"
+loci = ["1Thess.4.17-18"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+context = "Clementine Vulgate Latin 1 Thessalonians verse table. Inspected directly on 2026-11-28 at 1 Thess 4:17-18 illustrating internal Vulgate-family verse boundary divergence from Challoner Douay-Rheims (4:17)."
+source_fingerprint = "sha256:63f2390fac4a914ca715793f350af5a3465541fb51221869c18d8417916cd164"
+
+[[bindings]]
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-01-genesis-4f9a0975"
+loci = ["Gen.3.15"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+context = "Challoner Douay-Rheims Genesis verse table. Inspected directly on 2026-11-28 at Gen 3:15 ('she shall crush thy head')."
+source_fingerprint = "sha256:aba8e34331af3fc19e272bdef11140f842ca4e75fb2d097f1c8211b637d4fe94"
+
+[[bindings]]
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-21-psalms-578f023d"
+loci = ["Ps.50.1-3", "Ps.115.10", "Ps.115.19"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+context = "Challoner Douay-Rheims Psalms verse table. Inspected directly on 2026-11-28 at Ps 50:1-3 and Ps 115:10, 19 (preserving pre-split Hebrew 116:10-19 numbering)."
+source_fingerprint = "sha256:04b581584ed78f861cef34251b2da71ddc94429cd7228ea8cc6585a2aa4a5a41"
+
+[[bindings]]
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-37-jonas-0b314e68"
+loci = ["Jon.4.6-10"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+context = "Challoner Douay-Rheims Jonas verse table. Inspected directly on 2026-11-28 at Jonas 4:6-10 ('an ivy')."
+source_fingerprint = "sha256:aac6f11051c255ec61698cafb6e27fe3194ad3b2f9cf5de05d844b3b35d5350b"
+
+[[bindings]]
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.psalm-numbering-ee3c7757"
+loci = ["Ps.9.1-39", "Ps.50.1-3", "Ps.115.10-19"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+context = "Tracked verse-level Vulgate/Hebrew/English psalm concordance. Inspected directly on 2026-11-28 to verify Septuagint-Vulgate vs. Hebrew splits/joins and psalm-title offsets."
+source_fingerprint = "sha256:c3702f219d6641eb66186bd7d3d557375aec2843467d0d54aabe3397ec7e8fb7"
+
+[[bindings]]
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.deuterocanon-numbering-68ea757a"
+loci = ["Esth.10.4-13", "Dan.3.24-90", "Dan.13.65", "Ecclus.1.1-40"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+context = "Tracked Vulgate/Greek deuterocanonical concordance. Inspected directly on 2026-11-28 across Esther, Daniel, and Ecclesiasticus (Sirach) to verify exact chapter and verse structural divergences."
+source_fingerprint = "sha256:2db4c4001873ca78b188acae18ded613467b29a7cdb3e5b789aa5ecae5532f15"
+
+[[bindings]]
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.american-1899-ebible.verse-text-21-psalms-6d114c22"
+loci = ["Ps.50.1-3", "Ps.115.1", "Ps.115.10"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+context = "1899 American Douay-Rheims Psalms verse table. Inspected directly on 2026-11-28 at Ps 115:1, 10 confirming restarted 1-10 numbering against Challoner's 10-19."
+source_fingerprint = "sha256:2c0c07bbac7a7e547fc0be807dfbb67f9a1746ea5ae62bd07c6f7e3015eaa05b"
+
+# ============================================================================
+# Inspected Catholic Encyclopedia reference articles (public domain, 1907-1912)
+# ============================================================================
+
+[[bindings]]
+source_id = "artifact.catholic-encyclopedia.volume-14.new-york-1912.newadvent-14749c-337eb42a-article-text"
+loci = ["Tobias (Vulgate Versions)"]
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+context = "Catholic Encyclopedia Vol. 14 article 'Tobias'. Inspected directly on 2026-11-28 for Jerome's one-day translation via an Aramaic-to-Hebrew interpreter (Praef. in Tobiam) and third-person Vulgate recension."
+source_fingerprint = "sha256:a7ab311f7cd7ffb5f9f812cff1d83d1acc3e099ab949aaecec81ff4fe5a63783"
+
+[[bindings]]
+source_id = "artifact.catholic-encyclopedia.volume-8.new-york-1910.newadvent-08554a-689b854e-article-text"
+loci = ["Book of Judith (Text and Versions)"]
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+context = "Catholic Encyclopedia Vol. 8 article 'Book of Judith'. Inspected directly on 2026-11-28 for Jerome's one-night sense-for-sense translation from Chaldaic (Praef. in Iudith) and comparison with the longer Greek text."
+source_fingerprint = "sha256:4797ae0027bc653c4cf34fb78a12912aef42ecd0a9465f3fdb8a08f69f18824b"
+
+[[bindings]]
+source_id = "artifact.catholic-encyclopedia.volume-15.new-york-1912.newadvent-15666a-999fbc07-article-text"
+loci = ["Book of Wisdom (Text and Versions)"]
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+context = "Catholic Encyclopedia Vol. 15 article 'Book of Wisdom'. Inspected directly on 2026-11-28 for Jerome's recognition of Wisdom's Greek original and its Old Latin transmission into the Vulgate."
+source_fingerprint = "sha256:06b80c78cc59f0d76590a5994e34bf394b98cb1911ea10a37853548546cc220c"
+
+[[bindings]]
+source_id = "artifact.catholic-encyclopedia.volume-5.new-york-1909.newadvent-05263a-c3fe190d-article-text"
+loci = ["Ecclesiasticus (Old Latin and Vulgate)"]
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+context = "Catholic Encyclopedia Vol. 5 article 'Ecclesiasticus'. Inspected directly on 2026-11-28 for Old Latin transmission of Sirach into the Vulgate."
+source_fingerprint = "sha256:b66b6724817ab06e6cf07a0b57a6d99ada3aa4a2141ffc4588f4cb248229ce2f"
+
+[[bindings]]
+source_id = "artifact.catholic-encyclopedia.volume-2.new-york-1907.newadvent-02319c-ccd7f7e3-article-text"
+loci = ["Baruch (Vulgate and Epistle of Jeremiah)"]
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+context = "Catholic Encyclopedia Vol. 2 article 'Baruch'. Inspected directly on 2026-11-28 for Old Latin transmission of Baruch and chapter 6 (Letter of Jeremiah) into the Vulgate."
+source_fingerprint = "sha256:961c1cab3d0148dd07eb6236a9ac7e16a3d96818e52bac9efcb87b0c10b6cbf3"
+
+[[bindings]]
+source_id = "artifact.catholic-encyclopedia.volume-5.new-york-1909.newadvent-05549a-ab721ede-article-text"
+loci = ["Esther (Septuagint Additions and Vulgate)"]
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+context = "Catholic Encyclopedia Vol. 5 article 'Esther'. Inspected directly on 2026-11-28 for Jerome's placement of the six Greek additions after Esther 10:3."
+source_fingerprint = "sha256:25838c7664322ab9a1228576cea230969342c94f8c9264dbc313f8bd84283361"
+
+[[bindings]]
+source_id = "artifact.catholic-encyclopedia.volume-4.new-york-1908.newadvent-04621b-2a74931e-article-text"
+loci = ["Book of Daniel (Deuterocanonical Parts)"]
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+context = "Catholic Encyclopedia Vol. 4 article 'Book of Daniel'. Inspected directly on 2026-11-28 for deuterocanonical structure in the Vulgate and Theodotion."
+source_fingerprint = "sha256:fc5557f559eae0bdbb772b186537caf673a7c65b4a0eb5df420588673e57e1d9"
+
+[[bindings]]
+source_id = "artifact.catholic-encyclopedia.volume-9.new-york-1910.newadvent-09495a-6afd1136-article-text"
+loci = ["The Books of Machabees (Greek Text and Versions)"]
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+context = "Catholic Encyclopedia Vol. 9 article 'The Books of Machabees'. Inspected directly on 2026-11-28 for Jerome's Prologus Galeatus testimony and the Old Latin (Itala) text of 1-2 Maccabees in the Vulgate."
+source_fingerprint = "sha256:f253e428660a6552e71f978cdb91f4c06c9d9297e3d6c4cb0b32ce98bed03a8f"
+
+[[bindings]]
+source_id = "artifact.catholic-encyclopedia.volume-12.new-york-1911.newadvent-12533a-cb9d9a25-article-text"
+loci = ["Psalms (Names and Numeration)"]
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+context = "Catholic Encyclopedia Vol. 12 article 'Psalms'. Inspected directly on 2026-11-28 for Hebrew, Septuagint, and Vulgate psalm numeration and omission of Psalm 151."
+source_fingerprint = "sha256:fb390d86dc25dc07c596f9fc077086505507490f09a054b5a5c25ff17ab4c7f7"
+
+# ============================================================================
+# Cataloged official and ancient works (no local bytes or restricted delivery)
+# ============================================================================
+
+[[bindings]]
+source_id = "work.jerome.de-viris-illustribus"
+loci = ["135"]
+role = "context"
+states = ["cataloged"]
+context = "Cataloged work identity for Jerome's De viris illustribus (392/393), section 135, cited for Jerome's retrospective claim to have restored the New Testament to Greek fidelity."
+
+[[bindings]]
+source_id = "work.jerome.letter-106"
+loci = ["1"]
+role = "context"
+states = ["cataloged"]
+context = "Cataloged work identity for Jerome's Epistula 106 to Sunnia and Fretela (c. 405) defending his Hexaplaric Gallican Psalter; remote artifact restricted, paraphrased without verbatim quotation."
+
+[[bindings]]
+source_id = "work.council-of-florence.cantate-domino"
+loci = ["Biblical canon (4 February 1442)"]
+role = "official-control"
+states = ["cataloged"]
+context = "Cataloged work identity for the Council of Florence's Decree for the Jacobites (Cantate Domino, 4 February 1442), cited analytically for the fifteenth-century conciliar confirmation of the 73-book biblical canon."
+
+[[bindings]]
+source_id = "work.council-of-trent.canones-et-decreta"
+loci = ["sessio-4-decretum-1", "sessio-4-decretum-2"]
+role = "context"
+states = ["cataloged"]
+context = "Cataloged work identity for the Latin and English Canones et decreta of the Council of Trent Session IV (8 April 1546), cross-referenced beside the inspected 1912 Devin-Adair English artifact."
+
+[[bindings]]
+source_id = "work.papal.pius-x.hf-p-x-apl-19090507-vinea-electa"
+role = "context"
+states = ["cataloged"]
+context = "Cataloged work identity for Pope St. Pius X's apostolic letter Vinea electa (7 May 1909) founding the Pontifical Biblical Institute, cited in context alongside his 1907 Benedictine Vulgate Commission."
+
+[[bindings]]
+source_id = "work.papal.pius-xii.hf-p-xii-enc-30091943-divino-afflante-spiritu"
+role = "reception"
+states = ["cataloged"]
+context = "Cataloged work identity for Pope Pius XII's encyclical Divino afflante Spiritu (30 September 1943). Paraphrased factually for its clarification of Trent's juridical rather than text-critical authenticity; Vatican web artifacts are restricted and not reproduced."
+
+[[bindings]]
+source_id = "work.second-vatican-council.sacrosanctum-concilium"
+loci = ["91"]
+role = "reception"
+states = ["cataloged"]
+context = "Cataloged work identity for Vatican II's Constitution on the Sacred Liturgy Sacrosanctum Concilium (4 December 1963), para. 91 on completing the revision of the liturgical Psalter; restricted web text not reproduced."
+
+[[bindings]]
+source_id = "work.second-vatican-council.dei-verbum"
+loci = ["22"]
+role = "reception"
+states = ["cataloged"]
+context = "Cataloged work identity for Vatican II's Dogmatic Constitution on Divine Revelation Dei Verbum (18 November 1965), para. 22 honoring ancient versions (Septuagint and Vulgate) while encouraging vernacular translations from original texts; restricted web text not reproduced."
+
+[[bindings]]
+source_id = "work.papal.john-paul-ii.hf-jp-ii-apc-19790425-scripturarum-thesaurus"
+role = "reception"
+states = ["cataloged"]
+context = "Cataloged work identity for Pope St. John Paul II's apostolic constitution Scripturarum thesaurus (25 April 1979) promulgating the Nova Vulgata; restricted web text not reproduced."
+
+[[bindings]]
+source_id = "work.catholic-church.nova-vulgata"
+role = "reception"
+states = ["cataloged"]
+context = "Cataloged work identity for the Nova Vulgata Bibliorum Sacrorum Editio (1979; editio typica altera 1986); structural versification comparisons grounded in docs/bibles.md without reproducing restricted Vatican web bytes."
+
+[[bindings]]
+source_id = "work.congregation-for-divine-worship-and-the-discipline-of-the-sacraments.liturgiam-authenticam-2001"
+loci = ["37"]
+role = "reception"
+states = ["cataloged"]
+context = "Cataloged work identity for the instruction Liturgiam authenticam (28 March 2001), para. 37 on the Nova Vulgata as canonical point of reference for liturgical translations; restricted web text not reproduced."

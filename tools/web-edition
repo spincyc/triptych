@@ -239,8 +239,28 @@ local function rows(list, columns)
   end
 end
 
+local function wrap_italic_blocks(blocks)
+  for _, block in ipairs(blocks) do
+    if (block.t == "Para" or block.t == "Plain") and #block.content > 0 then
+      block.content = pandoc.Inlines{pandoc.Emph(block.content)}
+    elseif block.t == "BlockQuote" or block.t == "Div" then
+      wrap_italic_blocks(block.content)
+    elseif block.t == "BulletList" or block.t == "OrderedList" then
+      for _, item in ipairs(block.content) do
+        wrap_italic_blocks(item)
+      end
+    end
+  end
+  return blocks
+end
+
 return {
   {
+    Div = function(div)
+      if div.classes:includes("triptychitalicblock") then
+        return wrap_italic_blocks(div.content)
+      end
+    end,
     Table = function(tbl)
       local columns = #tbl.colspecs
       rows(tbl.head.rows, columns)

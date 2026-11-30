@@ -1,0 +1,177 @@
+# Blocking findings standing against this publication, the
+# verdicts its evaluation lanes reached, and the observations
+# they recorded outside their own criteria. Written by tpt after
+# each evaluation of this leaf.
+#
+# One record, several stages. Every entry names the stage that
+# raised it, [[stages]] says what each stage last said, and an
+# evaluation replaces its own stage's entries and leaves every
+# other stage's alone -- so what the content evaluation found
+# still stands here after the synthesis evaluation has spoken. A
+# stage that looked and found nothing leaves an empty list
+# rather than no entry: "evaluated, nothing stands" and
+# "nobody has looked" are different facts, per stage.
+#
+# The keys directly below these comments describe the write that
+# last touched this file, and count every stage's entries
+# together. They are its summary line. What a given stage found
+# is in that stage's [[stages]] entry and in the entries naming
+# it -- reading the top-level stage as the record's one stage is
+# the mistake this schema exists to stop.
+#
+# It exists because a run's own results live under build/, which
+# is ignored, which `make clean` and `wt tidy` delete without
+# asking, and which nothing preserves between productions.
+#
+# Nothing reads this back into a run. Carrying findings from one
+# production into the next wants doing where the run's identity
+# can cover it -- a committed record, or this file's hash in the
+# run id and the acceptance audit -- and until then this is a
+# record for people.
+#
+# Escalations -- defects in artifacts no stage of the run may
+# write: guidance, the source library, the tools, the workflow --
+# are written here too, from the run's whole ledger, so that the
+# decision they ask of a maintainer outlives the run directory.
+#
+# Accepted findings are true defects a lane judged not worth a
+# repair round, with the reason it judged so. Advisories are
+# defects that did not merit blocking. Both are here because a
+# verdict that dies with the run is met again by the next cold
+# read as though nobody had ever weighed it, and weighed again --
+# which is how a document in good shape spends a whole iteration
+# budget. A later evaluation reads these before it raises.
+
+standing_findings_schema = 4
+record_type = "standing-blocking-findings"
+document = "liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"
+provider = "gemini"
+run_id = "276dc455450761ad"
+workflow = "proper-study"
+workflow_version = 20
+stage = "web-review"
+iteration = 1
+disposition = "PASS"
+standing = 0
+accepted_count = 2
+advisory_count = 2
+observation_count = 5
+
+[[stages]]
+stage = "homily-review"
+iteration = 2
+disposition = "PASS"
+run_id = "276dc455450761ad"
+workflow = "proper-study"
+workflow_version = 20
+standing = 0
+accepted_count = 0
+advisory_count = 0
+observation_count = 0
+
+[[stages]]
+stage = "research-review"
+iteration = 3
+disposition = "PASS"
+run_id = "276dc455450761ad"
+workflow = "proper-study"
+workflow_version = 20
+standing = 0
+accepted_count = 0
+advisory_count = 1
+observation_count = 0
+
+[[stages]]
+stage = "study-review"
+iteration = 3
+disposition = "PASS"
+run_id = "276dc455450761ad"
+workflow = "proper-study"
+workflow_version = 20
+standing = 0
+accepted_count = 1
+advisory_count = 0
+observation_count = 3
+
+[[stages]]
+stage = "synthesis-review"
+iteration = 2
+disposition = "PASS"
+run_id = "276dc455450761ad"
+workflow = "proper-study"
+workflow_version = 20
+standing = 0
+accepted_count = 1
+advisory_count = 1
+observation_count = 2
+
+[[stages]]
+stage = "web-review"
+iteration = 1
+disposition = "PASS"
+run_id = "276dc455450761ad"
+workflow = "proper-study"
+workflow_version = 20
+standing = 0
+accepted_count = 0
+advisory_count = 0
+observation_count = 0
+
+[[accepted]]
+stage = "study-review"
+id = "STU-012"
+severity = "accepted"
+location = "src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/sections/04-lane-wisdom.tex (lines 22-32, 36, 40-45)"
+problem = "Although proper-components.toml binds all ten element_keys (including gradual and alleluia) to lane-wisdom and research/interpretations.md section 1.4 sketches brief connections for both chants, sections/04-lane-wisdom.tex engages eight of the ten appointed elements in its argument and Four Senses while leaving the Gradual (Jdt. 13:23; 15:10) and Alleluia (Cant. 4:7) out of lines 1-32 and 40-45 after iteration 2 removed the line-30 check-off clauses, naming Judith and Song of Songs 4:7 only in Limits of This Interpretation (line 36) as features left aside."
+required_result = "If sections/04-lane-wisdom.tex is later reopened for substantive revision, fold one brief clause into line 24 linking Bellarmine's Jerusalem exposition of Ps. 86:3 to the Gradual's acclamation of Mary as 'the glory of Jerusalem' (Jdt. 15:10) and one brief clause into line 26 or 30 linking the prepared dwelling to the Alleluia's confession of freedom from original stain (Cant. 4:7, macula originalis non est in te), without introducing a closing roll call."
+accepted_because = "Line 30 of sections/04-lane-wisdom.tex was settled in iteration 2 (with iteration 3 touching only line 32 to clear advisory STU-011), line 36 candidly informs the reader that this interpretation centers on Proverbs 8, Psalm 86, the Collect's habitaculum, and the Marian Preface while leaving aside Song of Songs 4:7's bridal language and Judith's combat typology, and both chants receive thorough patristic and liturgical exposition across sections/02, 03, 05, 06, 07, and 08; reopening settled prose for two light-touch clauses would spend a fourth repair round without correcting any misleading claim."
+
+[[accepted]]
+stage = "synthesis-review"
+id = "SYN-012"
+severity = "accepted"
+location = "src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/sections/14-concise-commentary.tex (line 40)"
+problem = "When adding St. Peter Chrysologus to line 40 to clear advisory SYN-010, the sentence links St. Thomas Aquinas's concurrence on interior fullness of grace (ST III q. 27 a. 5 corpus/ad 1; III q. 30 a. 4) to Chrysologus via 'and St. Peter Chrysologus's preaching of Mary pledged in the womb (in utero pignorata) and given grace's fullness all at once (simul se totam) likewise supports this case for prevenient, intrinsic grace' without repeating the expansive study's local parenthetical caveat (sections/07-lane-redemption.tex line 24) that III q. 27 a. 5 ad 2 retains Aquinas's post-contraction account of her first sanctification."
+required_result = "If sections/14-concise-commentary.tex is later reopened for substantive revision, separate the two clauses or restore a brief caveat beside Aquinas ('though III q. 27 a. 5 ad 2 retains his post-contraction view, treated below') so 'likewise supports this case for prevenient, intrinsic grace' clearly attaches prevenient grace to Chrysologus rather than Aquinas."
+accepted_because = "Line 40 explicitly bounds Aquinas's concurrence to 'this superabundant interior fullness', and the concise study states Aquinas's explicit rejection of preservation at conception across sections/13-concise-themes.tex (line 7), sections/14-concise-commentary.tex (lines 66 and 80, quoting ST III q. 27 a. 2 and a. 5 ad 2 verbatim), and sections/15-concise-apparatus.tex (line 6); no reader is misled, and reopening settled prose at 12 physical pages for one clause would spend another repair round without correcting a misleading claim."
+
+[[advisories]]
+stage = "research-review"
+id = "RES-015"
+severity = "advisory"
+location = "src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/research/interpretations.md (lines 116, 125); src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/research/scope.md (lines 44, 52, 57); src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/research/source-bindings.toml (line 441); src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/research/source-dispositions.toml (lines 667, 672)"
+problem = "Two minor column/line precisions remain in non-carrying apparatus disclosures: (1) In the compilatory-exclusion disclosure for St. Bede, In Lucae Evangelium Expositio Lib. I (src/sources/works/bede/in-lucae-evangelium-expositio/editions/latin-migne-pl92-1862/artifacts/ia-djvu-text-2681d6ae/), research/interpretations.md line 116 cites PL 92 col. 317 for Bede's paraphrase of St. Ambrose Exp. in Luc. II.9 on gratia plena, and research/scope.md lines 44 and 57, research/interpretations.md line 125, research/source-bindings.toml line 441, and research/source-dispositions.toml lines 667 and 672 cite PL 92 cols. 316-317 and St. Ambrose Exp. in Luc. II.8-9 for OCR lines 22696-22705 and 22803-22807. Direct inspection of the Migne PL 92 headers (cols. 315-316 at lines 22665-22671; cols. 317-318 at line 22810) confirms that both cited Luke 1:26-28 excerpts — lines 22696-22705 (Gregory Hom. 34 §9) and lines 22803-22807 (Ambrose Exp. in Luc. II.9, 'Bene gratia plena vocatur...') — stand in col. 316 (with the Luke 1:26 lemma opening at the foot of col. 315, line 22786), whereas col. 317 begins at line 22812 with Luke 1:29 and Ambrose Exp. in Luc. II.8 ('Disce virginem moribus...'). (2) In research/scope.md line 52, St. Augustine, Enarr. in Ps. 29 §§1-2 cites NPNF1-8 lines 7468-7486, where §§1-2 conclude at line 7481 and lines 7483-7485 belong to §3 (consistent with source-bindings.toml line 393 and source-dispositions.toml line 563 listing 29.1-3)."
+required_result = "When next touching these records or citing Bede's compilatory disclosure in downstream study prose, cite Bede In Luc. I on Luke 1:26-28 at PL 92 col. 316 (or cols. 315-316 for the full Luke 1:26-28 lemma) and note that lines 22803-22807 paraphrase St. Ambrose Exp. in Luc. II.9 (keeping II.8 and col. 317 distinct as Luke 1:29); optionally tighten research/scope.md line 52 for Augustine Enarr. in Ps. 29 §§1-2 to lines 7468-7481 (or §§1-3 for lines 7468-7486)."
+
+[[advisories]]
+stage = "synthesis-review"
+id = "SYN-013"
+severity = "advisory"
+location = "src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/research/production-review.md (lines 37-40, 52)"
+problem = "In the concise-study audit summary, line 40 still labels sections/14-concise-commentary.tex and sections/15-concise-apparatus.tex as 'Pages 5-11' even though line 52 records iteration 2's layout probe as 12 physical pages ('15 lines on Page 12'), and the per-section word counts on lines 37-40 (285, 245, 1,401, 3,786, 1,014) and totals on line 52 (~5,900 / 6,900) slightly trail the post-iteration-2 source text (~265, 205, 1,371, 3,844, and 1,022 prose words; ~5,685 substantive across sections/11-14 and ~6,707 total across sections/11-15)."
+required_result = "When research/production-review.md is next updated (for example during homily authoring), align line 40's page span to 'Pages 5-12' (matching line 52) and refresh the per-section and total word counts to match the final committed concise sections."
+
+[[observations]]
+stage = "study-review"
+location = "src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/sections/04-lane-wisdom.tex (line 32); sections/05-lane-bride.tex (line 28); sections/06-lane-judith.tex (lines 28, 39); sections/07-lane-redemption.tex (lines 16, 20, 28, 30, 32); sections/08-comparison.tex (line 10); research/production-review.md (lines 22-30)"
+note = "Verified directly against sections/02-appointed-text.tex and bound primary sources that iteration-3 edits cleanly resolved STU-004 (removing the closing six-element roll call from sections/07-lane-redemption.tex line 32, folding Isa. 61:10 / Prov. 8:35 / Jdt. 13:23 into line 16, Alleluia into line 20, Offertory and exact Marian Preface wording 'the everlasting light, Jesus Christ our Lord' / Per quem into line 28, and Communion into line 30, with accurate audit records in research/production-review.md), STU-010 (separating Pope Pius IX Ineffabilis Deus DS 2803 from Bl. Ildefonso Schuster vol. 3 pp. 301-305 in sections/08-comparison.tex line 10), and advisory STU-011 (sections/04-lane-wisdom.tex line 32, sections/05-lane-bride.tex line 28, sections/06-lane-judith.tex lines 28 and 39)."
+
+[[observations]]
+stage = "study-review"
+location = "src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/sections/04-lane-wisdom.tex; sections/05-lane-bride.tex; sections/06-lane-judith.tex; sections/07-lane-redemption.tex"
+note = "Independent consequential-difficulty test passed across all four lanes on direct inspection of bound primary loci: Athanasius Contra Arianos II.44-45, 77 (NPNF II.4 lines 56065-56088, 58765-58788), Leo Letter 31.2 (NPNF II.12 lines 5292-5300), Augustine Enarr. in Ps. 86.6 (NPNF I.8 lines 43138-43148), and Pius IX Ineffabilis Deus (Murphy 1855 lines 1672-1683); Jerome In Isaiam XVII (PL 24 cols. 626-627 lines 43283-43364), Ambrose De Mysteriis 7.39, De Excessu Fratris II.119, Exp. in Luc. II.7, 9, 26-28, Chrysologus Sermones 140, 143 (PL 52 cols. 576, 583-584), and Aquinas ST III q. 30 a. 1; Irenaeus Adv. Haer. III.22.4, V.19.1, Ambrose De Viduis VII.37-42 (NPNF II.10 lines 39710-39780) & De inst. virg. 32-33, 81, 83-84, Gregory Hom. in Evang. 34.9 (PL 76 col. 1251 lines 99418-99430), Bede In Luc. I col. 316, Jerome QHG 14, and Bede In princ. Gen. I.74; Aquinas ST III q. 27 a. 2 & a. 5 ad 2 answered via Augustine De nat. et grat. 42 (NPNF I.5 lines 17072-17087, cited in Ineffabilis Deus lines 1149-1153 / 2262-2266), Bellarmine Ps. 29:2 Vg. printed v. 1 (pp. 73-74, lines 1023-1025), Pius IX Ineffabilis Deus DS 2803 (lines 1421-1430 / 2556-2566), Lapide vol. 4 p. 20 (lines 1453-1468), and Schuster vol. 3 pp. 301-305 (lines 18889-19097)."
+
+[[observations]]
+stage = "study-review"
+location = "src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/proper-components.toml; sections/01-opening.tex; sections/02-appointed-text.tex; sections/09-scope.tex; sections/10-references.tex; generated/scriptural-date-location.tex"
+note = "Verified full-text publication mode matches guidance/liturgy/propers-production-plan.md line 293 (no reference-only authorization), carrying authors satisfy src/sources/inventories/author-standing-v1.toml, all acronyms are expanded and Latin phrases translated on first use, all 23 References entries align with body citations with no internal repo or pipeline leaks, and no authored prose restates or contradicts generated/scriptural-date-location.tex."
+
+[[observations]]
+stage = "synthesis-review"
+location = "src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/generated/scriptural-date-location-page.tex; research/chronology-table.tex; research/chronology-annotations.tex (lines 48-77)"
+note = "Concrete passage-to-occurrence/place/date lookups on generated Page 2 succeeded across all six directly appointed scriptural elements: Introit Ps. 29:2 (Vg.; Heb. 30) -> superscription setting of David's house at Jerusalem, c. 1048-1015 B.C. (Corbett's chronology; precise year unknown) and Psalms composition before c. 165 B.C.; Introit Is. 61:10 -> traditional attribution to Isaias in Judah and Jerusalem, B.C. 740-701, and composition of Isaiah 56-66 after the Babylonian exile; Gradual Jdt. 13:23, 15:10 -> Book of Judith composition c. B.C. 100; Lesson Prov. 8:22-35 -> final editorial formation early after the Exile ended, c. 538 B.C.; Alleluia Cant. 4:7 -> final formation after 538 B.C.; Gospel Luke 1:26-28 -> Narrated event: Date unresolved, and Gospel of St Luke composition disputed (c. A.D. 70; before Acts and the end of Paul's Roman imprisonment); Offertory Luke 1:28 -> same disputed composition dates. Two minor usability gaps belong to the shared orientation-v3 projection rather than this synthesis: unexpanded 'NABRE' on Prov. 8:22-35 (row-1cf1ea7a04aa1608) and a bare 'Narrated event' cell lacking episode/place identification ('Annunciation to Mary at Nazareth') on Luke 1:26-28 (row-a8cba13ed39ef9b7)."
+
+[[observations]]
+stage = "synthesis-review"
+location = "src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/sections/11-concise-inventory.tex through sections/15-concise-apparatus.tex"
+note = "Verified directly against sections/02-appointed-text.tex, sections/09-scope.tex, propers/verified.md, and bound primary sources under src/sources/ that iteration 2 cleanly resolved SYN-007 (exact Lasance 1945 wording for Salutarem hostiam 'saving oblation', Communion 'spoken', Advent II Postcommunion 'to contemn earthly and love heavenly things', Postcommunion 'which', Gradual 'Virgo Maria', unquoted paraphrase of Jdt. 15:10, and exact Douay-Rheims Rom. 16:20 distinguishing Jerome's 'under our feet'), SYN-008 (accurate pre-1931 Missal variants for Mame 1922 / Desclee 1889 and Pustet 1862 bounded strictly to Advent II), SYN-009 (personified interpretation roll call and text-as-agent padding eliminated, 'He \"didst prepare\"' and 'Why?' fixed, and verbatim duplication between sections/13 and sections/14 removed), SYN-010 (Chrysologus linked to Preservative Redemption at 14:40), and SYN-011 (Last Gospel labeled, 'composed chant', plain 'on Ps. 86.6'/'on Ps. 29.1' on Page 1, Schuster's Matt. 5:8 beatitude explained in 13:15 and 14:70, and English psalm numbering Ps. 30 and Ps. 87 added to Augustine's NPNF I.8 entry in 15:20)."

@@ -1,8 +1,12 @@
 classification_schema = 1
 record_type = "publication-source-classification-review"
 audited_on = "2026-11-29"
-publication_snapshot = "sha256:2f35cf0eab974aba39c731ec725ca20101200397e335c3b1d52e8eca17f7f51c"
-classification_snapshot = "sha256:863384a7b6845e299a0b6df2589650a19905326dd9f749f60a45b632b0c80295"
+publication_snapshot = "sha256:634de8ed0a80a97fdfeaa00046d8ab8f6cc4276c65cef09459d00eb027e98295"
+classification_snapshot = "sha256:00f1d32782d64ace4152ca201ea7d192f34de3fd40077685f08dc04bceca4ce6"
+
+[[classifications]]
+document = "articles/canon-law/natural-positive-divine-human-law"
+source_categories = ["canon-law", "classical", "historical-primary", "institutional-current", "magisterial", "patristic", "scholastic", "scripture"]
 
 [[classifications]]
 document = "articles/faith/against-the-instrumentalists"
@@ -41,6 +45,10 @@ document = "articles/faith/reading-metaphysics"
 source_categories = ["classical", "patristic", "scholastic"]
 
 [[classifications]]
+document = "articles/faith/that-great-and-terrible-commerce"
+source_categories = ["historical-primary", "liturgical", "magisterial", "patristic", "scholastic", "scripture"]
+
+[[classifications]]
 document = "articles/faith/the-due-return"
 source_categories = ["canon-law", "magisterial", "patristic", "prayer-devotional", "scholastic", "scripture"]
 
@@ -61,12 +69,32 @@ document = "biographies/saint-gregory-the-great"
 source_categories = ["historical-primary", "liturgical", "patristic", "secondary"]
 
 [[classifications]]
+document = "devotions/novenas/00-ascension-to-pentecost"
+source_categories = ["historical-primary", "institutional-current", "liturgical", "magisterial", "patristic", "prayer-devotional", "scholastic", "scripture"]
+
+[[classifications]]
+document = "devotions/novenas/00-ascension-to-pentecost-daily-prayer"
+source_categories = ["liturgical", "prayer-devotional"]
+
+[[classifications]]
+document = "history/biblical-translations/01-septuagint"
+source_categories = ["classical", "historical-primary", "magisterial", "patristic", "scripture", "secondary"]
+
+[[classifications]]
+document = "history/biblical-translations/02-vulgate"
+source_categories = ["historical-primary", "liturgical", "magisterial", "patristic", "scripture", "secondary"]
+
+[[classifications]]
 document = "liturgy/roman-rite/1962/propers/temporal/01-first-sunday-of-advent"
 source_categories = ["finding-aid", "historical-primary", "institutional-current", "liturgical", "magisterial", "patristic", "prayer-devotional", "repository-internal", "scholastic", "scripture", "secondary"]
 
 [[classifications]]
-document = "liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent"
-source_categories = ["finding-aid", "historical-primary", "institutional-current", "liturgical", "magisterial", "patristic", "prayer-devotional", "repository-internal", "scholastic", "scripture", "secondary"]
+document = "liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"
+source_categories = ["historical-primary", "liturgical", "magisterial", "patristic", "repository-internal", "scholastic", "scripture", "secondary"]
+
+[[classifications]]
+document = "liturgy/roman-rite/1962/reference/assembling-the-mass"
+source_categories = ["canon-law", "historical-primary", "institutional-current", "liturgical", "magisterial", "secondary"]
 
 [[classifications]]
 document = "liturgy/roman-rite/1962/seasons/advent"
@@ -105,8 +133,20 @@ document = "theology/angelology"
 source_categories = ["classical", "historical-primary", "liturgical", "magisterial", "patristic", "prayer-devotional", "scholastic", "scripture", "secondary"]
 
 [[classifications]]
+document = "theology/heresies/heresies-in-catholic-history"
+source_categories = ["canon-law", "historical-primary", "institutional-current", "magisterial", "patristic", "scholastic", "scripture", "secondary"]
+
+[[classifications]]
 document = "theology/mariology/ark-of-the-covenant"
 source_categories = ["finding-aid", "historical-primary", "institutional-current", "magisterial", "patristic", "prayer-devotional", "scholastic", "scripture", "secondary"]
+
+[[classifications]]
+document = "theology/mariology/immaculate-conception"
+source_categories = ["canon-law", "finding-aid", "historical-primary", "institutional-current", "liturgical", "magisterial", "patristic", "prayer-devotional", "scholastic", "scripture", "secondary"]
+
+[[classifications]]
+document = "theology/mariology/rosary"
+source_categories = ["canon-law", "historical-primary", "institutional-current", "liturgical", "magisterial", "patristic", "prayer-devotional", "scholastic", "scripture"]
 
 [[classifications]]
 document = "theology/sacraments"

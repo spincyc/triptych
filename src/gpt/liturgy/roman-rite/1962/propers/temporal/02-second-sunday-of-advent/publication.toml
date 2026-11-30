@@ -1,0 +1,42 @@
+[document]
+type = "proper-study-v1"
+title = "Second Sunday of Advent"
+running-head = "Second Sunday of Advent"
+
+[document.main]
+pdftitle = "Second Sunday of Advent: What John Sent His Disciples to See"
+pdfsubject = "The Mass of the Second Sunday of Advent in the 1962 Roman Missal, 6 December 2026"
+subtitle = "What John Sent His Disciples to See"
+source-line = "1962 Roman Missal · Expansive study"
+occasion-line = "6 December 2026 · First-class Sunday"
+body = [
+  { component = "opening" },
+  { component = "appointed-text" },
+  { component = "commentary" },
+  { component = "disciples" },
+  { component = "descent" },
+  { component = "comparison" },
+]
+apparatus = [{ component = "study-apparatus" }]
+
+[document.synthesis]
+pdftitle = "Second Sunday of Advent: The Answer John Receives"
+pdfsubject = "A concise study of the Second Sunday of Advent in the 1962 Roman Missal, 6 December 2026"
+subtitle = "The Answer John Receives"
+source-line = "1962 Roman Missal · Concise study"
+occasion-line = "6 December 2026 · First-class Sunday"
+opening = [{ component = "concise-inventory" }, { component = "concise-overview" }]
+body = [
+  { component = "concise-themes" },
+  { component = "concise-commentary" },
+  { component = "concise-apparatus" },
+]
+
+[document.homily]
+pdftitle = "Second Sunday of Advent: What John Could Tell the Dead"
+pdfsubject = "A homily for an adult parish assembly at the 1962 Mass on 6 December 2026"
+subtitle = "What John Could Tell the Dead"
+source-line = "1962 Roman Missal · Homily"
+occasion-line = "6 December 2026 · Adult parish assembly"
+homily = [{ component = "homily-body" }]
+apparatus = [{ component = "homily-apparatus" }]

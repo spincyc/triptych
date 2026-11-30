@@ -1,0 +1,175 @@
+{
+  "artifact_path": "src/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/research/source-dispositions.toml",
+  "checks": [
+    "sha256sum packet = 359f2951... (match)",
+    "re-hash of all tracked bound artifacts against records: all match; remote receipts (missale62, Pustet 1862, Mame 1922, Lasance, Lefebvre, PL 26, PL 24, CE 8) match registered SHA-256 and byte length; Augustinus.it Tavola reacquired whole, a2938c5d..., 26,466 bytes, match",
+    "python3 scripts/_proper_study.py binding-digests: used for all binding_sha256",
+    "python3 scripts/_proper_study.py source-dispositions --mode source: pass",
+    "tools/source-library validate: valid",
+    "python3 scripts/_catena.py check: catena valid (fragments=2117)",
+    "tools/tpt source-reader structure --strict: written to default .scratch/browser-data-work/structure/sources (20164 files)",
+    "tools/tpt source-reader structure --strict --check: current",
+    "make -k check-sources: every target passes except check-publication-inventories (this leaf not yet in claude-publications-v1.toml; owned by install-publication)"
+  ],
+  "deferred_or_rejected": {
+    "ambrose-in-luc-5-93-108-luke-7 (Luke 7:19-25)": [
+      "passage-record",
+      "page-image-collation"
+    ],
+    "augustine-en-ps-121-english (Coxe Ps CXXII)": [
+      "passage-record",
+      "original-language-text"
+    ],
+    "augustine-en-ps-49-english (Coxe Ps L)": [
+      "passage-record"
+    ],
+    "bellarmine-psalm-49-expl-4-context": [
+      "passage-record"
+    ],
+    "bute-breviary-advent-2-lesson-5-jerome (Is 11:1)": [
+      "work-record",
+      "edition-translator-credit",
+      "passage-record"
+    ],
+    "bute-breviary-advent-2-lesson-7-gregory (Matt 11:5-6)": [
+      "work-record",
+      "edition-translator-credit",
+      "passage-record"
+    ],
+    "bute-breviary-advent-2-lesson-8-gregory (Matt 11:6)": [
+      "work-record",
+      "edition-translator-credit",
+      "passage-record"
+    ],
+    "chrysostom-hom-mt-36-matt-11-2-6": [
+      "edition-translator-credit",
+      "passage-record",
+      "original-language-text"
+    ],
+    "chrysostom-hom-mt-37-matt-11-7-9": [
+      "edition-translator-credit",
+      "passage-record",
+      "original-language-text"
+    ],
+    "chrysostom-hom-rom-27-context (Rom 15:1-3, 5-7; 16:25-27)": [
+      "passage-record"
+    ],
+    "durandus-rationale-6-advent-2 (extents [])": [
+      "scripture-extent",
+      "page-image-collation",
+      "passage-record",
+      "harvest-alias-group",
+      "quoted-text-attribution"
+    ],
+    "hilary-in-mt-11-pl9-ocr (Matt 11:2-8)": [
+      "work-record",
+      "verified-transcription",
+      "page-image-collation",
+      "passage-record"
+    ],
+    "jerome-in-is-10-pl24-isa-30-27-30": [
+      "verified-transcription",
+      "passage-record",
+      "retained-page-image"
+    ],
+    "jerome-in-is-4-pl24-isa-11-10 (analogue)": [
+      "verified-transcription",
+      "passage-record",
+      "retained-page-image"
+    ],
+    "jerome-in-is-9-pl24-isa-30-19": [
+      "verified-transcription",
+      "passage-record",
+      "retained-page-image"
+    ],
+    "jerome-in-mt-2-pl26-matt-11-2-6": [
+      "verified-transcription",
+      "passage-record",
+      "retained-page-image"
+    ],
+    "rupert-de-div-off-3-3 (extents [])": [
+      "scripture-extent",
+      "page-image-collation",
+      "passage-record",
+      "harvest-alias-group"
+    ],
+    "schuster-sacramentary-1-advent-2-text (extents [])": [
+      "scripture-extent",
+      "page-image-collation",
+      "passage-record",
+      "harvest-alias-group"
+    ],
+    "sicard-mitrale-5-2-advent-2 (extents [])": [
+      "scripture-extent",
+      "page-image-collation",
+      "passage-record",
+      "harvest-alias-group",
+      "quoted-text-attribution"
+    ]
+  },
+  "disposition": "PASS",
+  "iteration": 0,
+  "notes": "Generator scripts and logs are in .scratch/run03/workers/source-registration-0/build/ and check-sources.log. fragment-loci.yaml updated: bumped to 2026-11-29. The strict source-reader projection lives under .scratch/browser-data-work (default destination, not for commit).",
+  "paths": [
+    "src/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/research/source-dispositions.toml",
+    "src/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/research/scope.md",
+    "src/sources/commentary/fragment-loci.yaml",
+    "src/sources/works/gregory-the-great/homiliae-in-evangelia/editions/2026-09-17-wikisource/passages/6.1-6-matthew-11.toml",
+    "src/sources/works/augustine/enarrationes-in-psalmos/editions/2026-10-23-latin-migne-wikisource/passages/49.4-5.toml",
+    "src/sources/works/augustine/enarrationes-in-psalmos/editions/2026-10-23-latin-migne-wikisource/passages/49.6.toml",
+    "src/sources/works/augustine/enarrationes-in-psalmos/editions/2026-10-23-latin-migne-wikisource/passages/49.12.toml",
+    "src/sources/works/augustine/enarrationes-in-psalmos/editions/latin-migne-corpus-corporum-wikisource-web-2026-09-05/passages/84-8.toml",
+    "src/sources/works/robert-bellarmine/commentary-on-the-book-of-psalms/editions/2026-09-05-osullivan-ecatholic2000/passages/psalm-49-verse-2.toml",
+    "src/sources/works/robert-bellarmine/commentary-on-the-book-of-psalms/editions/2026-09-05-osullivan-ecatholic2000/passages/psalm-49-verse-3.toml",
+    "src/sources/works/robert-bellarmine/commentary-on-the-book-of-psalms/editions/2026-09-05-osullivan-ecatholic2000/passages/psalm-49-verse-5.toml",
+    "src/sources/works/robert-bellarmine/commentary-on-the-book-of-psalms/editions/2026-09-05-osullivan-ecatholic2000/passages/psalm-84-verse-7.toml",
+    "src/sources/works/robert-bellarmine/commentary-on-the-book-of-psalms/editions/2026-09-05-osullivan-ecatholic2000/passages/psalm-121-verse-1.toml",
+    "src/sources/works/john-chrysostom/homilies-on-romans/editions/2026-09-17-ccel-web/segments/homily-27.toml",
+    "src/sources/works/john-chrysostom/homilies-on-romans/editions/2026-09-17-ccel-web/segments/homily-28.toml",
+    "src/sources/works/john-chrysostom/homilies-on-romans/editions/2026-09-17-ccel-web/passages/27.rom-15.4.toml",
+    "src/sources/works/john-chrysostom/homilies-on-romans/editions/2026-09-17-ccel-web/passages/28.rom-15.8.toml",
+    "src/sources/works/john-chrysostom/homilies-on-romans/editions/2026-09-17-ccel-web/passages/28.rom-15.9.toml",
+    "src/sources/works/john-chrysostom/homilies-on-romans/editions/2026-09-17-ccel-web/passages/28.rom-15.10-12.toml",
+    "src/sources/works/john-chrysostom/homilies-on-romans/editions/2026-09-17-ccel-web/passages/28.rom-15.13.toml"
+  ],
+  "registered_sources": {
+    "new_passages_admitted": [
+      "passage.gregory-the-great.homiliae-in-evangelia.wikisource-web-2026-09-17.6.1-6-matthew-11 (Matt 11:2-10)",
+      "passage.augustine.enarrationes-in-psalmos.2026-10-23-latin-migne-wikisource.49.4-5 (Ps 49:2; text_date 412)",
+      "passage.augustine.enarrationes-in-psalmos.2026-10-23-latin-migne-wikisource.49.6 (Ps 49:3; 412)",
+      "passage.augustine.enarrationes-in-psalmos.2026-10-23-latin-migne-wikisource.49.12 (Ps 49:5; 412)",
+      "passage.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.84-8 (Ps 84:7; English version Coxe psalm-84-coxe-6, excerpt)",
+      "passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-49-verse-2 (Ps 49:2)",
+      "...psalm-49-verse-3 (Ps 49:3)",
+      "...psalm-49-verse-5 (Ps 49:5)",
+      "...psalm-84-verse-7 (Ps 84:7)",
+      "...psalm-121-verse-1 (Ps 121:1)",
+      "passage.john-chrysostom.homilies-on-romans.ccel-web-2026-09-17.27.rom-15.4 (Rom 15:4)",
+      "...28.rom-15.8 (Rom 15:8)",
+      "...28.rom-15.9 (Rom 15:9)",
+      "...28.rom-15.10-12 (Rom 15:10-12)",
+      "...28.rom-15.13 (Rom 15:13)"
+    ],
+    "new_segments": [
+      "segment.john-chrysostom.homilies-on-romans.ccel-web-2026-09-17.homily-27",
+      "segment.john-chrysostom.homilies-on-romans.ccel-web-2026-09-17.homily-28"
+    ],
+    "new_work_edition_artifact_records": [],
+    "reused_admitted_passages": [
+      "passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-79-coxe-1",
+      "...psalm-79-coxe-2",
+      "passage.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.84-9",
+      "passage.robert-bellarmine...psalm-79-verses-2-4",
+      "passage.robert-bellarmine...psalm-84-verse-8"
+    ]
+  },
+  "shared_defects": [
+    "Unchanged from research/scope.md 11, for their owners: the Latin provenance ledger has no advent-2 rows; the station control does not cover Advent II; formulary-loci.yaml has no advent-2 locus; the chronology tool reads the Introit as Isa 30:30 only; the corpus binds Ps 49 to the Nativity against the checked reception; no attribution rows for the Asaph and sons-of-Core psalms.",
+    "No Coxe (NPNF I.8) segment or passage records exist for Psalms L and CXXII (Vulgate 49, 121), so their English cannot yet be linked as english_versions.",
+    "The Bute 1908 Breviary edition names no translator, and its Office lessons are not under the Jerome/Gregory works, so the Gregory Hom. 6 English cannot be attached to the admitted Latin.",
+    "Hilary's Commentarius in Matthaeum has no work record of its own (held only inside PL 9).",
+    "scripts/build_profile_contract_manifest.py --check exits 1; the manifest is known stale on main and was not regenerated (host note)."
+  ],
+  "stage": "source-registration",
+  "summary": "Packet SHA-256 verified. All 60 research bindings disposed in research/source-dispositions.toml (67 rows: 8 admitted, 19 deferred, 27 not-commentary, 13 lead), pinned to binding-digests output and current fingerprints. Registered 15 new verified passages (Gregory Hom. in Ev. 6.1-6; Augustine Latin En. in Ps. 49.4-5, 49.6, 49.12, 84.8; Bellarmine Ps 49:2, 49:3, 49:5, 84:7, 121:1; Chrysostom Hom. in Rom. 27-28 on Rom 15:4, 8, 9, 10-12, 13) plus two constituent-homily segments, each copied mechanically from hash-checked artifacts, with 15 canonical edges appended to fragment-loci.yaml. Added scope.md section 14 and reconciled the witness register and section 13. No new work/edition/artifact needed; every tracked artifact and every remote receipt re-hashed and matched. All checks pass except the expected check-publication-inventories (leaf not yet in Claude inventory)."
+}

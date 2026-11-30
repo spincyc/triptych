@@ -103,8 +103,11 @@ PLACEHOLDER_PATH = re.compile(r"<[A-Za-z_][A-Za-z0-9_-]*(?: [A-Za-z0-9_-]+)*>/[^
 # findings is markup, not a POSIX root path; any slash inside the tag (such as
 # </home/user>) still fails the path scan.
 HTML_CLOSING_TAG = re.compile(r"</[A-Za-z][A-Za-z0-9:-]*>")
+# A relative glob segment such as gpt-*/CYCLES.md or pustet-*/p400 is not a
+# root path, so `*` joins the word characters, dots and separators that a root
+# slash may not follow; /tmp/*/x and a slash after a space still refuse.
 FILESYSTEM_PATH = re.compile(
-    r"(?<![\w./\\])/+[^/\s\"'`<>()[\]{},;|\\][^\s\"'`<>()[\]{},;|\\]*"
+    r"(?<![\w./\\*])/+[^/\s\"'`<>()[\]{},;|\\][^\s\"'`<>()[\]{},;|\\]*"
     r"|(?<!\w)[A-Za-z]:[\\/]"
     r"|(?<![\w./\\])\\{2,}[^\s\\/]+"
     r"|\bfile://", re.I)

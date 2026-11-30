@@ -24,7 +24,100 @@ subject_labels:
   critical.ephesians-later-disciple: Ephesians (later-disciple hypothesis)
   critical.gospel-of-matthew: Greek Matthew
   critical.gospel-of-mark: Mark
+  critical.book-of-baruch.final-formation: Book of Baruch
+  composition.epistle-to-the-romans: Romans
 contexts:
+  - scope: {book: Ps, chapter: 49, first: 2, last: 5}
+    label: From Zion God calls his covenant people to judgment
+    sources:
+      - bible:douay-rheims:Ps.49.2
+      - bible:douay-rheims:Ps.49.3
+      - bible:douay-rheims:Ps.49.4
+      - bible:douay-rheims:Ps.49.5
+      - bible:douay-rheims:Ps.49.6
+    basis: >-
+      The psalm places the manifestation in Zion and summons heaven and earth
+      to witness the judgment of God's people. It gives no dated occasion.
+  - scope: {book: Ps, chapter: 79, first: 2, last: 2}
+    label: Israel calls on Joseph’s Shepherd. The psalm recalls the vine brought from Egypt
+    sources:
+      - bible:douay-rheims:Ps.79.2
+      - bible:douay-rheims:Ps.79.9
+      - bible:douay-rheims:Ps.79.15
+    basis: >-
+      The prayer addresses the ruler of Israel as Joseph's shepherd. Later
+      the psalm recalls a vine brought out of Egypt and asks God to visit it.
+      That memory supplies no date or place for the prayer.
+  - scope: {book: Ps, chapter: 84, first: 7, last: 8}
+    label: Jacob’s people ask for new life and mercy in their land
+    sources:
+      - bible:douay-rheims:Ps.84.2
+      - bible:douay-rheims:Ps.84.3
+      - bible:douay-rheims:Ps.84.7
+      - bible:douay-rheims:Ps.84.8
+      - bible:douay-rheims:Ps.84.10
+    basis: >-
+      The people remember the Lord's favor to his land and his restoration
+      of Jacob. They ask for mercy and salvation. The remembered restoration
+      does not date the present petition.
+  - scope: {book: Ps, chapter: 121, first: 1, last: 1}
+    label: A pilgrim rejoices at an invitation to the Lord’s house in Jerusalem
+    sources:
+      - bible:douay-rheims:Ps.121.1
+      - bible:douay-rheims:Ps.121.2
+      - bible:douay-rheims:Ps.121.4
+      - bible:douay-rheims:Ps.121.9
+    basis: >-
+      The destination of the invitation becomes explicit in the next verse.
+      The tribes go up there to praise the Lord. No single pilgrimage is dated.
+  - scope: {book: Is, chapter: 30, first: 30, last: 30}
+    label: The Lord makes his voice heard against Assyria
+    sources:
+      - bible:douay-rheims:Is.30.19
+      - bible:douay-rheims:Is.30.29
+      - bible:douay-rheims:Is.30.30
+      - bible:douay-rheims:Is.30.31
+    basis: >-
+      Isaiah addresses the people of Zion in Jerusalem. Their rejoicing and
+      the Assyrian's fear are distinguished in verses 29–31. The passage
+      describes the biblical oracle, before its adaptation as a chant.
+  - scope: [{book: Bar, chapter: 4, first: 36, last: 36}, {book: Bar, chapter: 5, first: 5, last: 5}]
+    label: Jerusalem looks east to see her returning children
+    sources:
+      - bible:douay-rheims:Bar.4.36
+      - bible:douay-rheims:Bar.4.37
+      - bible:douay-rheims:Bar.5.5
+      - bible:douay-rheims:Bar.5.6
+    basis: >-
+      Both summonses address Jerusalem. Each tells her to look east, and the
+      following lines identify the children who return. The book's proposed
+      final editing date gives no date for their return.
+  - scope: {book: Matt, chapter: 11, first: 2, last: 10}
+    label: From prison John sends his disciples to question Jesus
+    sources:
+      - bible:douay-rheims:Matt.11.2
+      - bible:douay-rheims:Matt.11.3
+      - bible:douay-rheims:Matt.11.4
+      - bible:douay-rheims:Matt.11.7
+      - bible:douay-rheims:Matt.11.10
+    basis: >-
+      The disciples bring John's question, then leave with the answer. Jesus
+      speaks to the crowd about John. Matthew names neither the prison's
+      location nor the place where Jesus received the question.
+  - scope: {book: Rom, chapter: 15, first: 4, last: 13}
+    label: Paul asks the Christians in Rome to welcome one another
+    sources:
+      - bible:douay-rheims:Rom.1.1
+      - bible:douay-rheims:Rom.1.7
+      - bible:douay-rheims:Rom.15.7
+      - bible:douay-rheims:Rom.15.8
+      - bible:douay-rheims:Rom.15.9
+      - bible:douay-rheims:Rom.15.23
+      - bible:douay-rheims:Rom.15.24
+    basis: >-
+      Rome is the address of Paul's letter. He asks its hearers to receive
+      one another as Christ received them and hopes to visit on his journey
+      to Spain. This destination is distinct from the place of writing.
   - scope: {book: Mark, chapter: 13, first: 33, last: 37}
     label: On Mount Olivet Jesus tells the disciples to keep watch
     sources:
@@ -182,6 +275,16 @@ settings:
       Olivet by night. Matthew 24:3 and Mark 13:3 seat the same discourse on
       Mount Olivet. The place in Luke is by narrative continuity, and the two
       accounts' places are not harmonized here.
+  life-of-christ.embassy-of-john-from-prison:
+    relation: narrated-event
+    label: Galilee in Maas's harmony; Matthew names neither the cities nor the prison
+    sources: [bible:douay-rheims:Matt.11.1, bible:douay-rheims:Matt.11.2, artifact.catholic-encyclopedia.volume-8.new-york-1910.newadvent-08377a-f81e2c23-article-text]
+    basis: >-
+      Matthew 11:1 has Jesus pass on "to teach and to preach in their cities"
+      and 11:2 puts John "in prison"; Matthew names neither the cities nor the
+      prison. Maas places the episode on the Third Journey's "missionary tour
+      through Galilee" and names the prison Machaerus. The Galilean place is
+      his harmony's, not Matthew's words.
   composition.book-of-esther:
     relation: composition
     label: story at Susa; writing in Persia conjectured

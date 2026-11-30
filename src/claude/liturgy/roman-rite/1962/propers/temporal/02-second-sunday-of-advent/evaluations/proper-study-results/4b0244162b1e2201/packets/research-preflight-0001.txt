@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v20
+WORKFLOW_DIGEST: 81d5ea24d5b46f918fcf703ca2c7f13dd9b7154fa34b674219fac23785449f64
+RUN_ID: 4b0244162b1e2201
+COMMIT: 8a0c44c6bba7ae69451f5f1f5453a0fe20556f72
+STAGE: research-preflight
+ITERATION: 1
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"2026-12-06","proper":"liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent","provider":"claude","research_handoff":"none"}
+DOCUMENT_ROOT: src/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"RES-005","location":"research/interpretations.md lines 138-139 (reading 1, Four senses, Anagogical)","problem":"Reading 1's anagogical sense ('The one hidden in humility will come in majesty', Jerome on Isa 30:27; Augustine on Ps 49:3) is reading 3's thesis (hidden-then-manifest), drawn from reading 3's witnesses, not from reading 1's own carriers or argument. Its four senses are therefore less distinct and less textually grounded in that reading than the profile asks, and the material difference between readings 1 and 3 narrows at the point a reader of the concise study would notice.","required_result":"Ground reading 1's anagogy in its own carriers' argument, or mark it as editorial and cross-refer reading 3. Its own carriers give, for example, Gregory's and Jerome's forerunner who announces the coming one to those below, or Hilary's death and burial read toward resurrection.","severity":"advisory"},{"id":"RES-006","location":"research/scope.md section 4, Gradual verse rows (lines ~176-179) and section 7.4 lines 299-301","problem":"For Ps 49:5 the matrix gives Augustine (49.12) only 'those who set his promises above their own works', and section 7.4 lists 'Bellarmine (expl. 5) and Durandus: the angels gather' as a separate inference. Augustine 49.12, however, opens 'Vox divina et prophetica \u2026 exhortatur Angelos congregantes' and cites Mt 25:31-32. The angels-gather reading is Augustine's as well, and by section 8.6's own rule Bellarmine is not an independent second witness to it.","required_result":"Add Augustine's angels-gathering reading (49.12, with Mt 25:31-32) to the matrix row and section 7.4, and note under section 8.6 that Bellarmine's expl. 5 follows Augustine here.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

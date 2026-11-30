@@ -1,0 +1,13 @@
+{
+  "artifact_path": "build/web/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception.md",
+  "disposition": "PASS",
+  "finding_dispositions": [
+    {
+      "id": "WEB-001",
+      "outcome": "repaired"
+    }
+  ],
+  "iteration": 1,
+  "stage": "generate-web",
+  "summary": "Following shared converter fix at commit 06cb759350 (scripts/web-shim.tex, tools/web-edition, 154/154 tests passing) preserving italic emphasis across every paragraph of multi-paragraph latinproper environments, verified committed source checkpoint (6c150e45a21716d744bf5627c323a42b60ab67e4, uncommitted: false, 2026-11-29T23:35:54Z) across all three outputs, regenerated build/web/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception.md (646 lines, 18,699 words, 123,751 bytes), verified lines 194, 196, and 198 all render as italic Latin with upright Oratio., Secreta., and Postcommunio. <span class=\"nodecor\"> cues, and refreshed research/web-artifact.json (sha256=44fddab18a60702ecc1e0b7dd07db80a025c0561bea2e08d9cadb5cfdd4a5265)."
+}

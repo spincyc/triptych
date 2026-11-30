@@ -5,7 +5,153 @@ This is Triptych's provider-neutral operational memory. Read it together with
 handoff, and before reporting completion. “Published,” “built,” “committed,”
 “pushed,” “review copy,” and “complete” are different states.
 
-Last reconciled: 2026-11-28.
+Last reconciled: 2026-11-30.
+
+## Claude 1962 Second Sunday of Advent, 2026-12-06
+
+<!-- promised-deliverable: claude-1962-02-advent-2026-12-06 -->
+
+**Complete: pushed to `main`, deployed and verified live.** On 2026-11-29 the
+maintainer asked for the Claude 1962 proper-study documents for the upcoming
+Second Sunday of Advent, with publication to `main` on completion.
+
+Sunday, 6 December 2026 is the Second Sunday of Advent (I class, violet),
+permanent identity `02`,
+`liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent`. St
+Nicholas (III class) is not commemorated (RG 15, 95, 111 a); the FSSP and
+ICRSP France Ordos agree. The production plan records the one-provider
+authorization. This is an independent Claude production: another provider's
+publication of this identity reached `main` during the run and was closed to
+every stage.
+
+Run `4b0244162b1e2201` (`proper-study` v20) was seeded at the authorization
+commit `8a0c44c6bb`. It reached ACCEPTED with 54 packets, 54 results and 22
+interventions, with no escalations. It went through ten cycles, all content
+defects found by cold reviews:
+- research three times: unregistered Ordos and unsearched commentators, then read witnesses without records, then an Ambrose section claimed checked but unrecorded;
+- the study four times: closing roll calls, then a fixed formula and a coverage regression from the repair, then authors' names framing the study's own links;
+- the concise study once;
+- the homily twice: a false claim about Matthew and an unanswered scandal, then lectionary history in the note.
+
+The web review passed on its first try.
+
+| Commit | What it holds |
+| --- | --- |
+| `147e7b7418` | source registrations and the chronology event for John's embassy from prison |
+| `03c965607d` | the leaf; edition stamp `2026-11-30T03:52:51Z` |
+| `0d5b84a1d7` | the web receipt |
+| `7a2f96f779` | installation: catalog row 02's Claude cell, three release records, products re-recorded, 58 bindings refreshed |
+
+Thirteen advisories stand. WEB-001 (English psalm numbers labelled Hebrew),
+WEB-002 (Schuster credited with the Introit's station link) and WEB-003 (a
+stray quotation mark) are worth a first revision; the concise study already
+corrects the first two.
+
+Archiving needed one tooling change made after acceptance, as
+`workflows/OPERATOR.md` provides. The privacy audit of
+`tools/proper-study-run-archive` read glob segments in research 0's notes
+(`gpt-*/CYCLES.md`) as root paths; a slash after `*` now reads like a slash
+after a word character. The run is archived in the leaf; the driver's account,
+with the defects left for other owners, is
+[CYCLES.md](workflows/reviews/claude-1962-02-production-2026-11-29/CYCLES.md).
+
+After acceptance, the tooling change (`362db8e75a`) and the archive
+(`ee748ebb1b`) were committed.
+
+`origin/main` had moved by thirty commits, so they were merged
+(`de5520ffc8`). The merge took the following resolutions:
+- the work register, deliverable ledger and production plan kept both sides;
+- catalog row 02 took main's ChatGPT cell and bare marker with this branch's
+  Claude cell and `claude:` marker;
+- for thirteen source records both productions registered, main's published
+  versions were taken (same IDs; the same text, or a range containing this
+  branch's);
+- `fragment-loci.yaml` took main's edges plus the 35 this branch alone added;
+- the derived values took main's and were recomputed.
+
+These were then refreshed over the merged tree:
+- the source-family ledger's catalog pin (`ef73870286`);
+- the corpus and reader indexes (`44ff2aab99`);
+- browser products, 13 products and 31,429 files (`f5b1bce29a`);
+- release bindings, 58 changes (`31847b4281`);
+- the corpus index once more (`92e9efe38c`), the fixed point.
+
+On `92e9efe38c` these local gates passed:
+- `make check-deployment-sources`;
+- `make public-site`, with no staging-scan fault;
+- `public-alpha verify --deployment-target github-pages`;
+- `make check-release-bindings`, with 0 stale.
+
+`native-print-compile` typeset all three editions under pdftex and passed.
+
+`92e9efe38c` reached `main` as a fast-forward from `40e3345bd5`. Pages run
+[46366208672](https://github.com/spincyc/triptych/actions/runs/46366208672)
+passed the deployment source checks, the canonical index check, all eight
+print-compile shards, print-verify, build and deploy. These pages are
+byte-identical live and in the local build:
+- the three web readers;
+- the three print pages;
+- the Traditional Latin Mass catalog.
+
+Main changed the shared chronology in the editions' source closure, so the
+merge moved the study's and the concise study's derived "Last revised" stamp
+to `2026-11-30T05:31:09Z`; the homily keeps `2026-11-30T03:52:51Z`. The change
+was `7e8d0b066b`, from the GPT Advent II production. It gives the Advent II
+passages their biblical settings and removes the disputed Psalm 49 Nativity
+dating that this run reported to the corpus owner. The live study's generated
+Scriptural Date and Location appendix therefore differs from the reviewed
+conversion in those rows and the stamp. The study's own prose is the reviewed
+text, and none of it depends on the removed row.
+
+## Gemini *That Great and Terrible Commerce* and Feast of the Immaculate Conception suite, 2026-11-29
+
+<!-- promised-deliverable: gemini-commerce-and-immaculate-conception-2026-11-29 -->
+
+**Complete locally; reconciled onto `origin/main` (`9f2b3ecca7`) and validated for push to `main` (2026-11-29).** Following the push of Gemini Wave 3 to `origin/main` (`db77619623`), the maintainer authorized three new independent Gemini works with subagents permitted and authorized pushing them to `main` once verified: a full doctrinal-liturgical treatment of the Sacred Exchange (*admirabile commercium*), an illustrated dogmatic-historical monograph for the Feast of the Immaculate Conception, and the governed 1962 *Missale Romanum* liturgical proper study (`F03`) for Tuesday, 8 December 2026. All three were authored independently from locally tracked primary witnesses under `src/sources/` without cross-provider text reuse, audited by independent read-only cold reviewers, remediated in full, and re-verified to `PASS`:
+
+1. ***That Great and Terrible Commerce: The Sacred Exchange of Incarnation, Cross, and Altar* (`articles/faith/that-great-and-terrible-commerce`, `article-v1` / `article-faith`):** 33 pp. (0 overfull `\hbox`/`\vbox`), 74 verified schema-2 bindings (8 restricted, 0 reproduced), 21/21 references used, 89 endnotes, 0/543 (0.00%) original body sentences ≥45 words (mean 22.6 words), linked in [library/faith.md](library/faith.md). Cold review caught and remediated an interpolated `"to"` in Nazianzen *Or.* 2.95, Augustine *Sermo* 185.1 six vs. seven conditionals, Chrysostom *phrikōdestatē* at Hom. 82.1 *table* (not 82.5 *altar*), St. Leo *Sermo* 8 (col. 160) vs. *Sermo* 17.2 / *Sermo* 10, two unbound Latin parentheticals, Fray Luis de León Onís pages/dates (1914–1922, Vol. II 1917 p. 65, Vol. III 1922 p. 243) and Ephrem/Chrysostom translator credits, Table 1 authority-grading headers, reader-facing digitization/pipeline vocabulary, 14 pointing imperatives / 3 next-breath Q&As / 3 stress italics, Pseudo-Ambrose vs. Ambrosiaster attribution, and the Fourth Sunday after Easter Secret binding (`research/cold-review.md`).
+2. ***The Immaculate Conception of the Blessed Virgin Mary: Dogma, History, Liturgy, and Devotion* (`theology/mariology/immaculate-conception`, `theology-reference-v1` / `marian-monograph`):** Registered in `src/common/document-schemas/registry.toml`; 28 pp. (56.26 KiB/page, 0 overfull `\hbox`/`\vbox`), 2 bespoke 8-bit grayscale (`L`) monochrome graphite plates (`1264×848`, `plate-01-immaculate-ark.png` and `plate-02-new-eve-annunciation.png`, visually inspected, literal `\includegraphics`, explicit `\else` web equivalents, `research/artwork-audit.md`), 60 verified schema-2 bindings (7 restricted, 0 reproduced), 36/36 references used, single-page Dogmatic and Liturgical Synopsis, Ch. 7 prayers unified on one page, cadence reduced from 25.0% to 2.3% ≥45w (0 capitalized authorial divine pronouns), linked in [library/mariology.md](library/mariology.md). Cold review caught and remediated restricted *Lumen gentium* 53/56/60 wording overlap, Ch. 7 spliced devotional Collect (replaced with complete 1910 *Raccolta* No. 199), Ch. 6 1962/1922 Mame/1945 Lasance attributions, Ephrem Hymn `XII` (not `XI/XIII`), absent *Carmina Nisibena* 27.8 and unverified Augustine Latin, bracketed `[and Our own,]` in 1855 Murphy DS 2803, St. Pius X `fuisse immunem`, Trent Sess. V indirect phrasing, 6 vs. 11 Latin words, Judith Greek Septuagint vs. Hebrew, Postconciliar Communion Antiphon `"Modern"` label, Plate II Gabriel hand orientation, 6 Ch. 6 table copyright disclaimers and Appendix A scan jargon, ASS 40 LF vs. form-feed line numbers, orphaned Benedict XVI 2008 mention, 13 binding `inspected` ceilings, and Pandoc `scriptureblock` blank `>` lines (`research/cold-review.md`).
+3. **1962 *Missale Romanum* Proper Study — *In Conceptione Immaculata B.M.V.* (`liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception`, `F03`, Tuesday, 8 December 2026):** Registered permanent feast identity `F03` across `guidance/liturgy/roman-1962-propers.md`, `src/sources/calendars/roman-1962/propers.yaml`, `tools/check-calendar-masses`, `tools/check-proper-identity`, and `tools/tests/test_check_proper_identity.py` (18/18 tests passing) and recorded the Gemini authorization in `guidance/liturgy/propers-production-plan.md`. Governed `proper-study` v20 run `276dc455450761ad` (seed `04f1d1fce1`, full-text mode, `orientation-v3`) reached terminal **`ACCEPTED`** across 60 packets and 60 results (0 interventions, 0 escalations), producing Expansive Study (32 pp., 74 bindings across 80 dispositions, 23 refs, 0 overfull `\hbox`), Concise Study (12 pp., all 13 `triptych:concise:*` markers on target pages, 21 refs, 0 overfull `\hbox`), and Standalone Homily (5 pp., 1,451 spoken words, 11 refs, 0 overfull `\hbox`), linked in [library/traditional-latin-mass.md](library/traditional-latin-mass.md) and archived with `--redact-user-home` under [evaluations/proper-study-results/276dc455450761ad/record.md](src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/evaluations/proper-study-results/276dc455450761ad/record.md).
+4. **Shared web-edition fix (`WEB-001`):** Cold `web-review` iter 0 on `F03` caught Pandoc dropping italics after paragraph 1 in multi-paragraph `\begin{latinproper}` blocks; resolved in `scripts/web-shim.tex` and `tools/web-edition` via `triptychitalicblock` with regression coverage in `tools/tests/test_web_edition_conversion.py` (154/154 tests passing), after which cold `web-review` iter 1 returned `PASS` (0 findings).
+5. **Integration & verification:** Refreshed Gemini source inventories to 38 publications (`1,070` source-surface files, 7 owners), updated `browser-products`, `release-bindings`, and `corpus-index` to a clean fixed point, and verified all 5 new native-print editions against pinned `wasmtex-2026-47ff73bab1a2e548`, plus `make check-sources`, `tools/check-promised-deliverables`, `make public-site check-release-bindings`, and `tools/tpt public-alpha verify --deployment-target github-pages`.
+
+## GPT Second Sunday of Advent, 1962 Missal, 6 December 2026
+
+<!-- promised-deliverable: gpt-1962-advent-2-2026-12-06 -->
+
+The maintainer requested the full propers workflow and publication to main.
+The scope gate admitted temporal identity 02 for the GPT collection. The
+research stage collated eleven appointments and documented Chrysostom’s
+and Gregory’s readings of Matthew 11. The first independent review
+returned five findings. Its [revision record](workflows/reviews/gpt-1962-02-advent-2026-12-06/CYCLES.md)
+describes the corrections. The third independent review accepted the
+revised research after two further Latin readings were checked. Independent
+readers accepted the expansive study, the concise comparison and the
+homily. The independent web review checked 84 internal links and both
+desktop and mobile layouts. The TLM catalog includes the three entries, and
+their [native print receipts](workflows/reviews/gpt-1962-02-advent-2026-12-06/NATIVE-PRINT/summary.json)
+record 23, 10 and 3 pages respectively. The workflow reached **ACCEPTED**
+with all five independent reviews current. The [archive verification](workflows/reviews/gpt-1962-02-advent-2026-12-06/ARCHIVE-VERIFICATION.json)
+covers all 35 packets and 35 results. The global release check found no stale
+bindings. The editions reached `origin/main` in `ddfa580b44`. The production
+catalog and all three reader pages returned HTTP 200 after the
+[successful Pages deployment](https://github.com/spincyc/triptych/actions/runs/46306700806).
+Each reader displayed its own title and the 6 December 2026 date. The
+[production plan](guidance/liturgy/propers-production-plan.md) records the
+target. The [TLM catalog](library/traditional-latin-mass.md) links all three editions.
+
+## Gemini Wave 3 showcase publications (Lanes 1–6), 2026-11-28
+
+<!-- promised-deliverable: gemini-wave-three-showcase-2026-11-28 -->
+
+**Complete and pushed to `origin/main` (`db77619623`, reconciled atop `a24472a132`) (2026-11-29).** The maintainer authorized driving all six Wave 3 showcase lanes to completion with subagents permitted, extending Gemini across all seven top-level Library sections (opening `Law`, `Heresies`, `Formation / Prayer`, `Historical Accounts`, `1962 Assembly Reference`, and an illustrated 3-way `Rosary`). All eight new publications were authored independently from locally tracked primary witnesses under `src/sources/` without cross-provider text reuse, audited by independent read-only cold reviewers, remediated in full with durable `research/cold-review.md` records, and re-verified to `PASS`:
+
+1. **Lane 1 — *The Holy Rosary* (`theology/mariology/rosary`):** 27 pp. (68.3 KiB/page, 0 overfull `\hbox`), 5 bespoke 8-bit grayscale monochrome graphite plates (`1264×848`, 59-bead chaplet + all 20 mysteries) with TeX/TikZ overlays and web `studybox` equivalents, 7 collated Latin/English received prayers, 62 verified schema-2 bindings (5 restricted, 0 reproduced), 31/31 references used, linked in `library/mariology.md`. Cold review caught and resolved an `\else`-less `\ifdefined\TriptychPrintEdition` web-conversion heading drop, Bernard Washbourne 1909 verbatim alignment, Bede Rev 11:19–12:1 Christological/ecclesiological fidelity, Fatima Decade Prayer witness separation, Collect/Salve Regina/Creed collation, *Enchiridion Indulgentiarum* 1999 Norm 22 & "oratory", Cyril Sermon IV, Challoner TSV collation, Plate I TikZ clearance, and unused references.
+2. **Lane 2 — *Natural and Positive, Divine and Human Law* (`articles/canon-law/natural-positive-divine-human-law`):** 24 pp. (0 overfull `\hbox`), 60 verified schema-2 bindings (24 restricted, 0 reproduced), 25/25 references used, full `Legal Scope and Currentness` as of `2026-11-28` across CIC 1983 and CCEO 1990 through Leo XIV's *Mutua Concordia* (29 August 2026), linked in `library/law-and-church-discipline.md`. Cold review caught and resolved Trent Session XXI date (`16 July 1562`), Appendix A emergency marriage faculties (`CIC cc. 1079–1080` / `CCEO cc. 796–797` + *casus perplexus*), *De concordia inter Codices* Latin-only scope, privilege/indult/administrative-act/counsel distinctions, Lactantius *Divine Institutes* VI.8 & Augustine *Contra Faustum* mediation, `CCEO c. 795 §§1–2` and `cc. 891, 893`, cadence (3.7% ≥45w), and audit/binding parity.
+3. **Lane 3 — *Heresies in Catholic History* (`theology/heresies/heresies-in-catholic-history`):** 58 pp. (0 overfull `\hbox`), 84 controlling census entries (43 full dossiers, 8 compact notices, 18 aliases, 9 contexts, 6 exclusion classes), 124 unbundled monotonic chronological response-event rows through 2 July 2026, 86 verified schema-2 bindings (19 restricted, 0 reproduced), 30/30 references used, linked in `library/heresies.md`. Cold review caught and resolved restricted 1983 CIC c. 751 English wording, unattributed English quotes, 4 patristic quotes, 6 ASS/AAS line ranges, 6 historical facts (Clovis, Berengar April 1059, Basel *Tres veritates*, Boff title/dates, Leo II 682–683, Constantinople I c. 7), timeline bundling/inversions and Priscillianism Grade B, pipeline leakage, and read-aloud cadence.
+4. **Lane 4 — *Biblical Translation Histories: The Septuagint* (`01-septuagint`) & *The Vulgate* (`02-vulgate`):** First Gemini `historical-account-v1` series with shared Gemini `account-format.tex`; *The Septuagint* (`BT-01`, 24 pp., 0 overfull `\hbox`, 36 bindings, 30/30 refs) and *The Vulgate* (`BT-02`, 29 pp., 0 overfull `\hbox`, 55 bindings, 37/37 refs), linked in `library/historical-accounts.md`. Cold review caught and resolved Origen *Comm. Matt.* XV.14 binding/ANF attribution, Ps 39:7 Gallican `aures` vs. Heb 10:5 `corpus`, Aristeas/Philo/Scillitan unverified quotes, Pseudo-Justin/Justin/Symmachus/Challoner collation, corrupted Trent raw OCR quotes, rights wording, cadence (1.2% / 3.2% ≥45w), and timeline/evidence-map parity.
+5. **Lane 5 — *Assembling the Mass* (`liturgy/roman-rite/1962/reference/assembling-the-mass`):** 32 pp. (0 overfull `\hbox`), complete 28-row Table of Precedence (`RG 91`), 10 real-year worked cases across 25 distinct dates programmatically verified against `tools/calendar-days`, `tools/calendar-rubrics`, and `tools/mass-propers`, 69 verified schema-2 bindings (13 restricted, 0 reproduced), 13/13 references used, linked in `library/traditional-latin-mass.md`. Cold review caught and resolved III-class votive & Christmastide/Paschaltide ferial *Gloria*, `RG 111 a–d` ceilings, `RG 96` transfer & `96 b` All Souls, Sunday All Saints & Corpus Christi External Solemnity Trinity Preface, `RG 71–77`, Mount Carmel p. 587, calendar arithmetic, `RGMR 510 a–f`, pre-1960 anachronisms, `RGMR 385 a–c` / `489–490` / off-by-one citations, and St. Hedwig YAML-pointer leakage.
+6. **Lane 6 — *The First Novena: From Ascension to Pentecost* (`00-ascension-to-pentecost`) & derived *Daily Prayer Book* (`00-ascension-to-pentecost-daily-prayer`):** First Gemini `novena-v1` pair with shared Gemini `devotions/novenas/shared/` formatting; full guide (27 pp., 0 overfull `\hbox`, 9 distinct collated Missal Collects/Postcommunion + hymns/sequence, 45 bindings, 24/24 refs) and mechanically derived companion (11 pp., 0 overfull `\hbox`, 100% single-owner canonical prayer imports, 21 bindings), linked in `library/prayer.md`. Cold review caught and resolved `daily-invocation.tex` witness conflation & 1962 item `no. 1313`, Leo XIII *Divinum illud munus* & Gregory *Or.* 41.16 verbatim wording, Luke *homothymadon*, Old Gelasian/Gregorian Sacramentary provenance & tracked Wilson 1915 binding, Schuster Vol. 2 p. 382, and `Rubricae generales XVII, nn. 115–116` expansion loci.
 
 ## Gemini *The Creature Before God* trilogy and companion essays, 2026-11-28
 

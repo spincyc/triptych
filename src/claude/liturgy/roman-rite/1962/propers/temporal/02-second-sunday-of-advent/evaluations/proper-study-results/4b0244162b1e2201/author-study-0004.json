@@ -1,0 +1,15 @@
+{
+  "artifact_path": "src/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/main.tex",
+  "disposition": "PASS",
+  "finding_dispositions": [
+    {
+      "id": "STU-017",
+      "note": "sections/50 L148-151, sections/40 L155-158 and sections/20 L68-70 rewritten per the reviewer's rewrites, (2) with 'the Gradual's psalm' for clarity; attributions recorded in research/production-review.md, Author-study iteration 4.",
+      "outcome": "repaired"
+    }
+  ],
+  "iteration": 4,
+  "notes": "Paths to commit (whole leaf is untracked in this run): src/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/sections/20-forerunner-unto-death.tex, sections/40-hidden-then-manifest.tex, sections/50-angel-before-thy-face.tex, research/production-review.md, generation-metadata.tex. No author print proof was made this iteration, and the extent is unchanged from iteration 3 (about 14,100 words).",
+  "stage": "author-study",
+  "summary": "Rewrote the three sentences STU-017 named so that each author is named only for what he says at his own locus (Schuster p. 325 on the Misericordia, Gregory I.6.5 on ostendendo, Augustine En. in Ps. 49.6 on hidden/manifest, Gregory I.6.1 on auctor vitae), and the study's connection stands in a narrative sentence of its own. The reviewer's rewrites were adopted; (2) says 'the Gradual's psalm' because the paragraph before it quotes Augustine on Psalm 121. The Church is now said to wait for Christ as the one who is to come, not to ask whether he is. The STU-018 advisory is cleared: the Alleluia's words and Schuster's are in separate clauses. No other sentence, manifest, research record, lane or author list changed. A new iteration-4 entry in research/production-review.md records the corrected attributions, and this iteration's contribution line is in generation-metadata.tex. These all pass: refresh --check, _proper_study check (content/research/source with every require flag), check-proper-components, check-content-preflight (all checks plus provenance-matches-run) and the web-edition probe at build/tpt-runs/4b0244162b1e2201/artifacts/author-study-4/web-probe, where the appendix cross-reference renders as a titled link."
+}

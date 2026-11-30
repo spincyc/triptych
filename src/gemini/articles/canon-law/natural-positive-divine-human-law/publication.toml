@@ -1,0 +1,36 @@
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[document]
+type = "article-v1"
+pdftitle = "Natural and Positive, Divine and Human Law"
+pdfsubject = "Eternal, natural, divine positive, ecclesiastical, and civil law in Catholic jurisprudence and the living Latin and Eastern Codes"
+title = "Natural and Positive, Divine and Human Law"
+subtitle = "Why Rules Bind Differently in Conscience, the Church, and the Commonwealth"
+description = "A Study in Catholic Jurisprudence and Living Canon Law"
+note = "A study aid in jurisprudence and Catholic canon law as of 28 November 2026, not canonical counsel or civil legal advice. See Scope, Method, and Qualifications for governing codes, jurisdictions, and amendments checked."
+title-page = "stacked"
+tocdepth = "1"
+widows = "strict"
+notes = "endnotes"
+notes-parskip = "0.45em"
+closing = "footnotesize"
+
+[document.main]
+body = [
+  "sections/01-four-rules-one-conscience",
+  "sections/02-nature-reason-and-the-ancient-witness",
+  "sections/03-the-thomistic-synthesis",
+  "sections/04-two-powers-conscience-and-the-magisterium",
+  "sections/05-living-canon-law-latin-and-eastern",
+  "sections/06-concurrent-obligations-and-hard-cases",
+  '\clearpage',
+]
+appendices = [
+  '\clearpage',
+  { source = "sections/85-appendix-canons", roles = ["argument"] },
+  '\clearpage',
+  { source = "sections/90-scope-method-qualifications", roles = ["scope-appendix"] },
+  { source = "sections/99-references", roles = ["references"] },
+]

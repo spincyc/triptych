@@ -1,0 +1,511 @@
+{
+  "disposition": "PASS",
+  "findings": [
+    {
+      "id": "STU-019",
+      "location": "research/production-review.md L428-430 (author-study iteration 4, STU-017 paragraph) and L435-436 (Extent); against L336-348 and L355-364 (iteration-3 entry)",
+      "problem": "L428-430 says: \"The iteration-3 entry's 'No author is credited with any of these connections' was not true of (a) and (b) then; it is now.\" That sentence (L364) closes the iteration-3 STU-014 paragraph. It covers only the four texts added there: the Offertory with Gregory's auctor vitae, the Alleluia with Schuster, the Communion, and the Secret with Gregory's grace from above. Of the three STU-017 sentences, only (c), the auctor vitae sentence, is among them. (a), Schuster and ostendendo, and (b), Augustine and the Gospel's question, are STU-013 rewrites recorded at L343-348. That paragraph says each connection was stated 'after the author's words close' (L337-339). So the correction names the wrong claims. (a) and (b) belie L337-339, and (c) belies L364. The misreading began in study-review 3's own STU-017 text, which the author followed. Unlike the entries for iterations 0-3, the iteration-4 entry also has no 'Checks run' line and no proof page count, although a web probe exists in the run's author-study-4 artifact area. The reader-facing study is not affected.",
+      "required_result": "Correct L428-430 so that it names the claims each sentence belied, for example: \"In the iteration-3 entry, the STU-013 account (each connection stated 'after the author's words close') was not true of (a) and (b), and 'No author is credited with any of these connections' was not true of (c); both are true now.\" Add a 'Checks run' line for iteration 4 that states what was actually run (the web probe, any preflight). If nothing was rebuilt, say so. Give the proof page count if a proof was built.",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 4,
+  "observations": [
+    {
+      "location": "research/interpretations.md L165-174 (first interpretation: Alleluia, Offertory, Secret, Communion) and L558-562 (fourth interpretation: Offertory, Secret)",
+      "note": "The study-review 3 observation still stands, because research was not re-entered. The first interpretation's record still gives the Alleluia and the Communion as 'the joy of those not scandalized' and the Offertory through Augustine 84.9. The study now uses Schuster's announced homecoming, a joy announced before it arrives, and Gregory's auctor vitae. The fourth's record still makes the Secret 'the opposite of the soft garments', where the study uses Gregory's grace from above. No fragment says whether interpretations.md must follow the study's final editorial connections, which may be a criterion missing from the research-review or study-review fragment."
+    }
+  ],
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "roman-1962",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "opening",
+          "kind": "front-matter",
+          "path": "sections/00-opening.tex",
+          "references": [
+            "propers/verified.md",
+            "research/context.md",
+            "research/scope.md",
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "appointed-texts",
+          "kind": "appointed-text",
+          "path": "sections/05-appointed-texts.tex",
+          "references": [
+            "propers/verified.md",
+            "research/context.md"
+          ]
+        },
+        {
+          "depends_on": [
+            "appointed-texts"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "each-element",
+          "kind": "proper-treatment",
+          "path": "sections/10-each-element.tex",
+          "references": [
+            "propers/verified.md",
+            "research/scope.md"
+          ]
+        },
+        {
+          "depends_on": [
+            "each-element"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "forerunner-unto-death",
+          "kind": "interpretive-lane",
+          "path": "sections/20-forerunner-unto-death.tex",
+          "references": [
+            "research/interpretations.md",
+            "research/scope.md"
+          ]
+        },
+        {
+          "depends_on": [
+            "each-element"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "gentiles-glorify-for-mercy",
+          "kind": "interpretive-lane",
+          "path": "sections/30-gentiles-glorify-for-mercy.tex",
+          "references": [
+            "research/interpretations.md",
+            "research/scope.md"
+          ]
+        },
+        {
+          "depends_on": [
+            "each-element"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "hidden-then-manifest",
+          "kind": "interpretive-lane",
+          "path": "sections/40-hidden-then-manifest.tex",
+          "references": [
+            "research/interpretations.md",
+            "research/scope.md"
+          ]
+        },
+        {
+          "depends_on": [
+            "each-element"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "angel-before-thy-face",
+          "kind": "interpretive-lane",
+          "path": "sections/50-angel-before-thy-face.tex",
+          "references": [
+            "research/interpretations.md",
+            "research/scope.md"
+          ]
+        },
+        {
+          "depends_on": [
+            "forerunner-unto-death",
+            "gentiles-glorify-for-mercy",
+            "hidden-then-manifest",
+            "angel-before-thy-face"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "comparison",
+          "kind": "front-matter",
+          "path": "sections/60-comparison.tex",
+          "references": [
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "communion"
+          ],
+          "key": "scriptural-date-location",
+          "kind": "front-matter",
+          "path": "generated/scriptural-date-location.tex",
+          "references": [
+            "research/chronology-annotations.tex",
+            "research/chronology-table.tex",
+            "research/chronology.toml",
+            "research/scope.md"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "study-apparatus",
+          "kind": "terminal-apparatus",
+          "path": "sections/90-apparatus.tex",
+          "references": [
+            "propers/verified.md",
+            "research/context.md",
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        }
+      ],
+      "document": "liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent",
+      "element_keys": [
+        "introit",
+        "collect",
+        "epistle",
+        "gradual",
+        "alleluia",
+        "gospel",
+        "offertory",
+        "secret",
+        "communion",
+        "postcommunion"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "Gregory the Great",
+            "Jerome",
+            "Hilary of Poitiers",
+            "Ambrose of Milan",
+            "John Chrysostom",
+            "Cyril of Alexandria",
+            "Thomas Aquinas",
+            "Bede",
+            "Alfredo Ildefonso Schuster"
+          ],
+          "carrying_authors": [
+            "Gregory the Great",
+            "Jerome",
+            "Hilary of Poitiers",
+            "Ambrose of Milan"
+          ],
+          "component_keys": [
+            "forerunner-unto-death"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "forerunner-unto-death",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "authors": [
+            "John Chrysostom",
+            "Thomas Aquinas",
+            "Jerome",
+            "Ambrose of Milan",
+            "Augustine of Hippo",
+            "Hilary of Poitiers",
+            "Robert Bellarmine",
+            "Honorius Augustodunensis",
+            "Alfredo Ildefonso Schuster"
+          ],
+          "carrying_authors": [
+            "John Chrysostom",
+            "Thomas Aquinas"
+          ],
+          "component_keys": [
+            "gentiles-glorify-for-mercy"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "gentiles-glorify-for-mercy",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "authors": [
+            "Augustine of Hippo",
+            "Jerome",
+            "Thomas Aquinas",
+            "Robert Bellarmine",
+            "Hilary of Poitiers",
+            "John Chrysostom",
+            "Rupert of Deutz",
+            "William Durandus",
+            "Alfredo Ildefonso Schuster"
+          ],
+          "carrying_authors": [
+            "Augustine of Hippo",
+            "Jerome"
+          ],
+          "component_keys": [
+            "hidden-then-manifest"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "hidden-then-manifest",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "authors": [
+            "Gregory the Great",
+            "Ambrose of Milan",
+            "Jerome",
+            "John Chrysostom",
+            "Hilary of Poitiers",
+            "Thomas Aquinas",
+            "Augustine of Hippo",
+            "William Durandus",
+            "Alfredo Ildefonso Schuster"
+          ],
+          "carrying_authors": [
+            "Gregory the Great",
+            "Ambrose of Milan"
+          ],
+          "component_keys": [
+            "angel-before-thy-face"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "angel-before-thy-face",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-date-location",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent",
+    "files": {
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/generated/scriptural-date-location.tex": "176fae4b2585d862bb3290baf29651a06375558a65defc48f1c3bbac67009c47",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/main.tex": "3c52943d6c96d508b29aeb284c34323b43a6851d6030a468f9f1e46360ae96ec",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/propers/verified.md": "22086a31d3cdb05e5d6611fecc5f96b501cecc45960fe783f21222cd5c4037b7",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/research/chronology-annotations.tex": "4f0e69e4fbdcf5d6979b1cbeb06c17811333717d88d6a7130315d9dae58c0142",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/research/chronology-table.tex": "a03896926d6d789715e463149f9089040f8daf713f12c4f5b823838db5f9f1c0",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/research/chronology.toml": "c145a36857257fcd69638c1f276984aa06fabfc02374e588429d7b2a6913316f",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/research/context.md": "4b0c58cb4060114d50849a690ee6aeae0499a2957092f9d689d5ba1aebb876c3",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/research/interpretations.md": "f0a31c812994ef24bf406efb5fce90f66110f6bcb5b8841911b1ca14de1789d9",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/research/scope.md": "60bda84b51abeb121a0b9890d9878eae33f2d3c9e94596a8b7436a719bf8a05c",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/research/source-bindings.toml": "6c5b25a515efce4d815b0cc7d198779edc153b1b5cc417025d140c6a08aef30e",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/sections/00-opening.tex": "4a6eaf1167c7578314fbdd71d476ed08ebb97e2a4236f6dc0ddad07a08969796",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/sections/05-appointed-texts.tex": "d64fece79147c54b131f7e036d3f80a77c0f29304bad5cf68aafc86554d638f3",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/sections/10-each-element.tex": "e78e6d84400d0da70574cda051f3013bf4a0caf041e34372d63d0451bf012cd5",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/sections/20-forerunner-unto-death.tex": "87767b435b72042b32dbc1f4032d18536c4aa4b5ff1d541244044c90a053016f",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/sections/30-gentiles-glorify-for-mercy.tex": "285d1c5b1321ea96f39e4baaa190cbc49c54b8752d3dacd58d18bb872c3175b0",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/sections/40-hidden-then-manifest.tex": "7d2866daf95f557764b4c6f1ba99c339dc516a60af99e07325e67777a9b72e5d",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/sections/50-angel-before-thy-face.tex": "5d65ebdef04cd2f7f8ac5798b84ef7735184a7b1b6a7461800d58d469ad868fd",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/sections/60-comparison.tex": "bbd0d3dee49f89176c4fca6123f6f76801e0e002bb2b2805c292eb6aab13c3cb",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/sections/90-apparatus.tex": "e76eca024f59786ae61b5f8c9270910a16dc57c40d3f8815934f6d1777378e7b",
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/preamble.tex": "93c252c481a4938db4b70b9f09a0edeaa667a0db8bf94e643caa07e7f2b34619",
+      "src/common/propers-format.tex": "7fd57a91416b5e024011f781e2f124fa2fe07132fbec315abb6f5c0c323ceeec"
+    },
+    "generation_provenance": {
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "20",
+            "81d5ea24d5b46f918fcf703ca2c7f13dd9b7154fa34b674219fac23785449f64",
+            "4b0244162b1e2201",
+            "8a0c44c6bba7ae69451f5f1f5453a0fe20556f72",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "provider": "claude",
+    "review": "study",
+    "schema": 1
+  },
+  "stage": "study-review",
+  "summary": "Cold review, iteration 4, of the Claude expansive study of the 1962 Second Sunday of Advent (src/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent, main.tex). The appointed-text mode is complete, and it agrees with the manifest and the research. The packet SHA-256 and all 22 sealed input hashes match. Read in full: the review scope (sections/20, 40 and 50, research/production-review.md, generation-metadata.tex), with sections/00, 60 and 90 for context. A word diff of the author-study-3 and author-study-4 web probes shows that the only changes to reader prose are the three STU-017 sentences and the STU-018 Alleluia line. No text was dropped, and the rendered probe carries the new wording. Checked at their loci in tracked sources: (1) Gregory, Hom. in Ev. I.6.1 (the time-and-order resolution, ut pro hominibus auctor vitae moreretur, de mortis suae protinus humilitate) and I.6.5 (eum quem praecurrendo prophetaverat etiam ostendendo monstrabat), in the Wikisource Migne passage record. (2) Augustine, En. in Ps. 49.4-5, 49.6 and 49.12, in the Latin passage records (Occultus ergo Deus deorum; Qui venit occultus, veniet manifestus; non silet a monendo; exhortatur Angelos congregantes). (3) Schuster, The Sacramentary I pp. 323-325, in the 1924 machine text: the station, the Introit psalm, the Gradual, the Alleluia, the Offertory's Misericordia and the Communion. (4) Ambrose, In Luc. V.93-109 (supplementum scientiae, non fide sed pietate, plenitudo fidei, V.103 Non otiose, V.106-108, V.109 imitandum proponit). (5) Aquinas, Super Mt. 11, in the Venice 1745 OCR (non ut nuntiaret captivis conversionem, sed iustis, ut gauderent). (6) Chrysostom, Hom. in Mt. 36.3 and 37.1-2 (NPNF), and Cyril, sermon 37 (Payne Smith). (7) The Missal Latin of the Offertory, Alleluia, Secret and Communion as printed in sections/05. Limits: the following were not re-read, being unchanged since earlier rounds: Jerome's Latin (PL 24, 26), Hilary, Aquinas on the Psalms (restricted bytes, not retained), Bellarmine, Rupert, Durandus and Honorius. No print export was built and no network source was used. Consequential-difficulty test, first interpretation, Mt 11:3 at Gregory I.6.1. The words that prompt the question are tanquam si ignoret quem ostenderat. Gregory infers from the time and order of events that John in prison asks whether the one who came into the world in person will go down in person ad inferni claustra, ut qui nativitatis tuae praecursor exstiti, mortis etiam praecursor fiam. The consequence is that the reply answers de mortis suae humilitate, and the scandal is the death of the auctor vitae. sections/20 L4-35 and L52-70 report all three steps exactly and in Gregory's order, after L4-13 teaches the question. Jerome's separate route through venturus and the dissent of Chrysostom and Cyril are kept apart. Passed. A second test, on the third interpretation (Ps 49:3 at Augustine 49.5-6), also passed: sections/40 L18-48 gives in Augustine's order the question of which coming is meant, the hidden God of gods, and Qui venit occultus, veniet manifestus. Standing findings: STU-017 is repaired. (a) sections/50 L145-151 credits Schuster only with the Misericordia as Jesus and Gregory only with ostendendo as the reason John is more than a prophet. The link to John stands in its own sentence, and 'first' and the Gospel's supposed praise of the pointing are gone. (b) sections/40 L152-158 credits Augustine only with 'the one who came hidden will come manifest', and the Church now waits for Christ as the one who is to come. (c) sections/20 L68-70 names Gregory only for auctor vitae. All three now meet the scope appendix's rule (sections/90 L63-65). Neither 'does not speak of' nor 'the study sets' returns. STU-018 is cleared as proposed. Verdict: PASS. There is one advisory, STU-019: the iteration-4 audit entry names the wrong iteration-3 claim and records no checks. The iteration-3 observation on research/interpretations.md still stands and is carried forward."
+}

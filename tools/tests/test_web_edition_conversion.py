@@ -2553,6 +2553,35 @@ class WebEditionAuditTests(unittest.TestCase):
         self.assertIn("<em>[In finem.] Ad te, [qui deducis] levavi.</em>", rendered)
         self.assertIn("[<em>Unto the end.</em>] To thee, Lord.", rendered)
 
+    def test_multi_paragraph_latinproper_preserves_italics_and_upright_labels(self) -> None:
+        if not HAS_PANDOC:
+            self.skipTest("pandoc is unavailable")
+        with tempfile.NamedTemporaryFile("w", suffix=".lua", encoding="utf-8") as lua, \
+             tempfile.NamedTemporaryFile("w", suffix=".tex", encoding="utf-8") as tex:
+            lua.write(DRIVER.TABLE_FILTER)
+            lua.flush()
+            tex.write(
+                "\\newenvironment{latinproper}{\\begin{quote}\\begin{triptychitalicblock}}"
+                "{\\end{triptychitalicblock}\\end{quote}}\n"
+                "\\begin{document}\n"
+                "\\begin{latinproper}\n"
+                "\\textnormal{Oratio.} Excita, Domine, \\emph{corda} nostra.\n\n"
+                "\\textnormal{Secreta.} Placare, quaesumus, Domine.\n\n"
+                "\\textnormal{Postcommunio.} Repleti cibo spiritualis alimoniae.\n"
+                "\\end{latinproper}\n"
+                "\\end{document}\n"
+            )
+            tex.flush()
+            result = subprocess.run(
+                [DRIVER.pandoc_binary(), "-f", "latex", "-t", DRIVER.PROPER_STUDY_MARKDOWN_DIALECT,
+                 "--wrap=none", f"--lua-filter={lua.name}", tex.name],
+                capture_output=True, text=True, check=True,
+            )
+        self.assertIn('*<span class="nodecor">Oratio.</span> Excita, Domine, corda nostra.*', result.stdout)
+        self.assertIn('*<span class="nodecor">Secreta.</span> Placare, quaesumus, Domine.*', result.stdout)
+        self.assertIn('*<span class="nodecor">Postcommunio.</span> Repleti cibo spiritualis alimoniae.*', result.stdout)
+        self.assertNotIn("triptychitalicblock", result.stdout)
+
     def test_unattributed_span_is_reported(self) -> None:
         failures = DRIVER.audit_output(
             "Prose.",

@@ -1,0 +1,27 @@
+{
+  "artifact_path": "src/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/synthesis.tex",
+  "disposition": "PASS",
+  "iteration": 0,
+  "notes": {
+    "files_to_commit": [
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/publication.toml",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/synthesis.tex",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/generated/scriptural-date-location-page.tex",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/sections/concise/01-inventory.tex",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/sections/concise/02-overview.tex",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/sections/concise/04-themes.tex",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/sections/concise/10-commentary.tex",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/sections/concise/90-apparatus.tex",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/generation-metadata.tex",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/research/production-review.md"
+    ],
+    "scratch": "<worker-scratch>/workers/derive-synthesis-0 (build/, png/, make-doc.log)",
+    "shared_defects": [
+      "tools/print-document build --edition synthesis refuses while homily.tex is absent ('input has no existing file'); proof built with make doc instead (owner: print-document recipe loader).",
+      "Leaf-wide check-content-preflight (no --edition) errors at chronology-claims-supported because homily.tex is absent; all other checks pass and the synthesis-edition run passes (owner: content-preflight edition resolver; homily stage supplies the file).",
+      "Running head on p11 reads 'Scope and References' above the commentary's last paragraphs because the head uses the page's last mark (owner: shared propers format)."
+    ]
+  },
+  "stage": "derive-synthesis",
+  "summary": "Wrote the concise study of the Second Sunday of Advent: five concise components (inventory, four-row overview, Themes and Movement, a nine-unit commentary organized by cross-proper questions plus the four-senses comparison, scope appendix and References limited to cited loci), declared [document.synthesis] in publication.toml (opening = concise-inventory + concise-overview; body = concise-themes, \\clearpage, concise-commentary, \\Needspace, concise-apparatus), and ran tools/tpt document-types refresh, which wrote synthesis.tex and generated/scriptural-date-location-page.tex. No new evidence-dependent claim; every claim, quotation and locus comes from the expansive study, with the review corrections kept (Jerome's Mt 11:6 of the messengers; descent to the dead Gregory's and Jerome's, rejected by Chrysostom and Cyril, Aquinas answering for Gregory; Ambrose's pen, poor, garments and imitation; convertens vs conversus; Honorius and Durandus as stated). Author proof via make doc: 12 letter pages, no overfull/underfull/undefined; aux places inventory, overview and all four sense markers on p1, chronology p2, themes pp3-4, commentary start p5, apparatus/References/colophon end p12. PDF sha256 1a4482236316d679e653c2f8754795871cb68c473dc79e4ed4fedfe69b289f3a, aux c6058aedf137c119146e2525ee8ecfdfb87c0f76a3ba8fe1836760ebed5d2bbe, log b98ff4d9a478d5a516e1c2a8331359b5ef014da024f8d0f9090f2b61cfba04b9. Checks passed: document-types refresh --check; _proper_study.py check content synthesis and research (source mode, presentation/format/authority/orientation-v3/source-dispositions); check-proper-components content and artifacts (synthesis, with aux); every check-content-preflight check of the synthesis edition incl. references-used (19 entries, 13 held loci) and house-voice, plus provenance-matches-run for run 4b0244162b1e2201; check-generation-metadata; check-web-edition. Word counts: inventory 330, overview 230, themes 1531, commentary 4942, apparatus 894 (substantive body ~7,030). Contribution line added to generation-metadata.tex; audit entry 'Derive-synthesis, iteration 0' added to research/production-review.md."
+}

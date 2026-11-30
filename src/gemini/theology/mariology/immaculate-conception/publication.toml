@@ -1,0 +1,33 @@
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[[structure]]
+role = "artwork-audit"
+source = "research/artwork-audit.md"
+
+[document]
+type = 'theology-reference-v1'
+
+[document.main]
+pdftitle = 'The Immaculate Conception of the Blessed Virgin Mary: Dogma, History, Liturgy, and Devotion'
+pdfsubject = '''The defined dogma of the Immaculate Conception (Ineffabilis Deus, 1854), Sacred Scripture and typology, patristic witnesses, scholastic controversy and preservative redemption, the magisterial path and Lourdes, the 1962 and postconciliar liturgy of 8 December, canonical discipline for 2026, and devotional preparation'''
+title = 'The Immaculate Conception of the Blessed Virgin Mary'
+subtitle = 'Dogma, History, Liturgy, and Devotion'
+kind-line = 'A Dogmatic, Historical, and Liturgical Monograph\\From the Protoevangelium to the Solemnity of 8 December'
+note = 'Scope, source boundaries, and currentness qualifications appear in the terminal appendix.'
+emergencystretch = '2.5em'
+body = [
+  'sections/01-the-dogma-defined',
+  'sections/02-scripture-and-typology',
+  'sections/03-patristic-witness',
+  'sections/04-scholastic-debate-and-breakthrough',
+  'sections/05-magisterial-path-and-lourdes',
+  'sections/06-liturgy-and-discipline',
+  'sections/07-devotion-and-keeping-the-feast',
+  { source = 'sections/08-dogmatic-and-liturgical-synopsis', roles = ['synopsis'] },
+]
+appendix = [
+  { source = 'sections/90-scope-and-qualifications', roles = ['scope-appendix'] },
+  { source = 'sections/99-references', roles = ['references'] },
+]

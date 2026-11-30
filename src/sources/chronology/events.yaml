@@ -715,6 +715,68 @@ events:
               The named input has exactly one claim: Maas's A.U.C. 782 = A.D.
               29 equivalence. It is separate from the historical Crucifixion
               event and its several disputed dates.
+  - id: life-of-christ.embassy-of-john-from-prison
+    title: John the Baptist sends two disciples from prison to Jesus, and Jesus speaks of John to the multitudes
+    orientation_title: "John sends disciples from prison; Jesus speaks of John"
+    note: >-
+      Added 2026-11-29 by the Claude research stage (iteration 0) of the
+      Second Sunday of Advent (1962), whose Gospel is Matthew 11:2-10. The
+      subject is the embassy as Matthew narrates it: John, hearing in prison
+      of the works of Christ, sends two disciples to ask whether He is the one
+      to come; Jesus answers by His works, and as they go He speaks to the
+      multitudes concerning John (Matthew 11:2-19). Maas names the same
+      episode in his Third Journey, after the raising at Naim, and this claim
+      is derived from his heading exactly as the Naim event's is. It dates
+      the embassy and the speaking, not the prophecy of Malachias that verse
+      10 quotes, and no prophetic-referent binding is made.
+    dates:
+      - profile: catholic-traditional-v1
+        disposition: preferred
+        basis_class: derived
+        orientation_qualification: "Maas's chronology"
+        basis: >-
+          A. J. Maas, Jesus Christ, Catholic Encyclopedia VIII (1910),
+          III.B.3, printed p. 380, heads the Third Journey "About Pentecost,
+          A.U.C. 780- Autumn, 780" and writes that Jesus "resuscitates the son
+          of the widow at Naim, and shortly afterwards receives the messengers
+          sent by John from his prison in Machaerus" (the page prints
+          "Machaerus" with the ligature). The chapters he cites for the
+          journey are Luke 7-8, Mark 3-4 and Matthew 4, 8, 9, 12 and 13; he
+          does not cite Matthew 11, so the identification of Matthew's account
+          with this episode rests on its parallel, Luke 7:18-23, which follows
+          Naim in Luke's order. The same article expressly equates A.U.C. 782
+          with A.D. 29; applying that source-internal reckoning gives A.D. 27
+          for both bounds of the seasonal interval.
+        sources:
+          - bible:douay-rheims:Matt.11.2
+          - bible:douay-rheims:Matt.11.3
+          - bible:douay-rheims:Matt.11.7
+          - passage.catholic-encyclopedia.volume-8.new-york-1910.maas-journeys-three-five
+          - artifact.catholic-encyclopedia.volume-8.new-york-1910.newadvent-08377a-f81e2c23-article-text
+        note: >-
+          The source prints the Third Journey's interval only in Anno Urbis
+          Conditae. As for the Naim event, the structured A.D. value is an
+          explicit derivation from the single-claim Maas calibration anchor:
+          782 A.U.C. = A.D. 29, hence A.U.C. 780 = A.D. 27. The seasonal limits
+          remain verbatim in the label and basis; equal year endpoints do not
+          turn the interval into a day.
+        date:
+          precision: interval
+          from: {year: 27, era: ad}
+          to: {year: 27, era: ad}
+          label: >-
+            derived A.D. 27 from About Pentecost, A.U.C. 780- Autumn, 780
+          derivation:
+            rule: >-
+              Use Maas's express equivalence A.U.C. 782 = A.D. 29 as the
+              source-internal epoch and subtract 753 from each A.U.C. year;
+              preserve the source's seasonal bounds without converting them
+              into unsupported months or days.
+            inputs: [chronology.maas-auc-782-ad-29-calibration]
+            note: >-
+              The named input has exactly one claim: Maas's A.U.C. 782 = A.D.
+              29 equivalence. It is separate from the historical Crucifixion
+              event and its several disputed dates.
   - id: life-of-christ.bread-of-life-discourse-at-capharnaum
     title: The Bread of Life discourse at Capharnaum
     dates:

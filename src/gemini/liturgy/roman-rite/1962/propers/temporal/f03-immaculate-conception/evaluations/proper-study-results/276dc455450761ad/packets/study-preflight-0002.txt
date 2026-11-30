@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v20
+WORKFLOW_DIGEST: 81d5ea24d5b46f918fcf703ca2c7f13dd9b7154fa34b674219fac23785449f64
+RUN_ID: 276dc455450761ad
+COMMIT: 04f1d1fce10eced33821b79ad7cb8c3ac08700a2
+STAGE: study-preflight
+ITERATION: 2
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"2026-12-08","proper":"liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception","provider":"gemini","research_handoff":"none"}
+DOCUMENT_ROOT: src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"STU-009","location":"src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/research/production-review.md (lines 14, 21); sections/06-lane-judith.tex (line 28); sections/08-comparison.tex (line 17)","problem":"Two minor non-blocking items warrant cleanup when revising: (1) research/production-review.md lines 14 and 21 misdescribe the recorded contents of prior advisories RES-015 (citing Ambrose II.3/7/9/26-28 and Schuster p. 303 instead of evaluations/blocking-findings-v1.toml's actual RES-015 on Bede PL 92 col. 316 / Ambrose II.9 and Augustine Ps. 29 lines 7468-7481) and STU-006 (citing Ambrose De Viduis and Bellarmine instead of evaluations/blocking-findings-v1.toml's actual STU-006 on Dom Gueranger pp. 420-422 and the Douay-Rheims Luke 1:49 comma at 03-detailed-commentary.tex line 66, which was accurately fixed); (2) two isolated sentences still personify liturgical prayers or the Mass as 'answering' (sections/06-lane-judith.tex line 28: 'Tuesday's Advent II commemoration Secret answers from the same helplessness'; sections/08-comparison.tex line 17: 'The 1863 and 1962 Mass answers Aquinas directly on his own Christocentric ground').","repair_target":"study","required_result":"When updating research/production-review.md after repairing STU-004, STU-007, and STU-008, align its summaries of RES-015 and STU-006 with evaluations/blocking-findings-v1.toml, and optionally tighten the two isolated 'answers' clauses (e.g., 'prays from the same helplessness' in sections/06-lane-judith.tex line 28 and 'meets Aquinas directly on his own Christocentric ground' in sections/08-comparison.tex line 17).","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

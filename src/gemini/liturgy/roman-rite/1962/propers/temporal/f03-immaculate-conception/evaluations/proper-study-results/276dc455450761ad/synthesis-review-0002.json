@@ -1,0 +1,388 @@
+{
+  "disposition": "PASS",
+  "findings": [
+    {
+      "accepted_because": "Line 40 explicitly bounds Aquinas's concurrence to 'this superabundant interior fullness', and the concise study states Aquinas's explicit rejection of preservation at conception across sections/13-concise-themes.tex (line 7), sections/14-concise-commentary.tex (lines 66 and 80, quoting ST III q. 27 a. 2 and a. 5 ad 2 verbatim), and sections/15-concise-apparatus.tex (line 6); no reader is misled, and reopening settled prose at 12 physical pages for one clause would spend another repair round without correcting a misleading claim.",
+      "id": "SYN-012",
+      "location": "src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/sections/14-concise-commentary.tex (line 40)",
+      "problem": "When adding St. Peter Chrysologus to line 40 to clear advisory SYN-010, the sentence links St. Thomas Aquinas's concurrence on interior fullness of grace (ST III q. 27 a. 5 corpus/ad 1; III q. 30 a. 4) to Chrysologus via 'and St. Peter Chrysologus's preaching of Mary pledged in the womb (in utero pignorata) and given grace's fullness all at once (simul se totam) likewise supports this case for prevenient, intrinsic grace' without repeating the expansive study's local parenthetical caveat (sections/07-lane-redemption.tex line 24) that III q. 27 a. 5 ad 2 retains Aquinas's post-contraction account of her first sanctification.",
+      "required_result": "If sections/14-concise-commentary.tex is later reopened for substantive revision, separate the two clauses or restore a brief caveat beside Aquinas ('though III q. 27 a. 5 ad 2 retains his post-contraction view, treated below') so 'likewise supports this case for prevenient, intrinsic grace' clearly attaches prevenient grace to Chrysologus rather than Aquinas.",
+      "severity": "accepted"
+    },
+    {
+      "id": "SYN-013",
+      "location": "src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/research/production-review.md (lines 37-40, 52)",
+      "problem": "In the concise-study audit summary, line 40 still labels sections/14-concise-commentary.tex and sections/15-concise-apparatus.tex as 'Pages 5-11' even though line 52 records iteration 2's layout probe as 12 physical pages ('15 lines on Page 12'), and the per-section word counts on lines 37-40 (285, 245, 1,401, 3,786, 1,014) and totals on line 52 (~5,900 / 6,900) slightly trail the post-iteration-2 source text (~265, 205, 1,371, 3,844, and 1,022 prose words; ~5,685 substantive across sections/11-14 and ~6,707 total across sections/11-15).",
+      "required_result": "When research/production-review.md is next updated (for example during homily authoring), align line 40's page span to 'Pages 5-12' (matching line 52) and refresh the per-section and total word counts to match the final committed concise sections.",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 2,
+  "observations": [
+    {
+      "location": "src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/generated/scriptural-date-location-page.tex; research/chronology-table.tex; research/chronology-annotations.tex (lines 48-77)",
+      "note": "Concrete passage-to-occurrence/place/date lookups on generated Page 2 succeeded across all six directly appointed scriptural elements: Introit Ps. 29:2 (Vg.; Heb. 30) -> superscription setting of David's house at Jerusalem, c. 1048-1015 B.C. (Corbett's chronology; precise year unknown) and Psalms composition before c. 165 B.C.; Introit Is. 61:10 -> traditional attribution to Isaias in Judah and Jerusalem, B.C. 740-701, and composition of Isaiah 56-66 after the Babylonian exile; Gradual Jdt. 13:23, 15:10 -> Book of Judith composition c. B.C. 100; Lesson Prov. 8:22-35 -> final editorial formation early after the Exile ended, c. 538 B.C.; Alleluia Cant. 4:7 -> final formation after 538 B.C.; Gospel Luke 1:26-28 -> Narrated event: Date unresolved, and Gospel of St Luke composition disputed (c. A.D. 70; before Acts and the end of Paul's Roman imprisonment); Offertory Luke 1:28 -> same disputed composition dates. Two minor usability gaps belong to the shared orientation-v3 projection rather than this synthesis: unexpanded 'NABRE' on Prov. 8:22-35 (row-1cf1ea7a04aa1608) and a bare 'Narrated event' cell lacking episode/place identification ('Annunciation to Mary at Nazareth') on Luke 1:26-28 (row-a8cba13ed39ef9b7)."
+    },
+    {
+      "location": "src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/sections/11-concise-inventory.tex through sections/15-concise-apparatus.tex",
+      "note": "Verified directly against sections/02-appointed-text.tex, sections/09-scope.tex, propers/verified.md, and bound primary sources under src/sources/ that iteration 2 cleanly resolved SYN-007 (exact Lasance 1945 wording for Salutarem hostiam 'saving oblation', Communion 'spoken', Advent II Postcommunion 'to contemn earthly and love heavenly things', Postcommunion 'which', Gradual 'Virgo Maria', unquoted paraphrase of Jdt. 15:10, and exact Douay-Rheims Rom. 16:20 distinguishing Jerome's 'under our feet'), SYN-008 (accurate pre-1931 Missal variants for Mame 1922 / Desclee 1889 and Pustet 1862 bounded strictly to Advent II), SYN-009 (personified interpretation roll call and text-as-agent padding eliminated, 'He \"didst prepare\"' and 'Why?' fixed, and verbatim duplication between sections/13 and sections/14 removed), SYN-010 (Chrysologus linked to Preservative Redemption at 14:40), and SYN-011 (Last Gospel labeled, 'composed chant', plain 'on Ps. 86.6'/'on Ps. 29.1' on Page 1, Schuster's Matt. 5:8 beatitude explained in 13:15 and 14:70, and English psalm numbering Ps. 30 and Ps. 87 added to Augustine's NPNF I.8 entry in 15:20)."
+    }
+  ],
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "roman-1962",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "lesson",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "concise-inventory",
+          "kind": "front-matter",
+          "path": "sections/11-concise-inventory.tex",
+          "references": []
+        },
+        {
+          "depends_on": [
+            "concise-inventory"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "lesson",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "concise-overview",
+          "kind": "front-matter",
+          "path": "sections/12-concise-overview.tex",
+          "references": []
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "lesson",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory"
+          ],
+          "key": "concise-chronology",
+          "kind": "front-matter",
+          "path": "generated/scriptural-date-location-page.tex",
+          "references": [
+            "research/chronology-annotations.tex",
+            "research/chronology-table.tex"
+          ]
+        },
+        {
+          "depends_on": [
+            "concise-inventory",
+            "concise-overview"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "lesson",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "concise-themes",
+          "kind": "front-matter",
+          "path": "sections/13-concise-themes.tex",
+          "references": []
+        },
+        {
+          "depends_on": [
+            "concise-themes"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "lesson",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "concise-commentary",
+          "kind": "integrated-commentary",
+          "path": "sections/14-concise-commentary.tex",
+          "references": []
+        },
+        {
+          "depends_on": [
+            "concise-commentary"
+          ],
+          "element_keys": [],
+          "key": "concise-apparatus",
+          "kind": "terminal-apparatus",
+          "path": "sections/15-concise-apparatus.tex",
+          "references": []
+        }
+      ],
+      "document": "liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception",
+      "element_keys": [
+        "introit",
+        "collect",
+        "lesson",
+        "gradual",
+        "alleluia",
+        "gospel",
+        "offertory",
+        "secret",
+        "communion",
+        "postcommunion"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "Athanasius of Alexandria",
+            "Augustine of Hippo",
+            "Leo the Great",
+            "Ambrose of Milan",
+            "Thomas Aquinas",
+            "Robert Bellarmine",
+            "Cyril of Alexandria",
+            "Ephrem the Syrian",
+            "Alfredo Ildefonso Schuster",
+            "Prosper Gu\u00e9ranger"
+          ],
+          "carrying_authors": [
+            "Athanasius of Alexandria",
+            "Augustine of Hippo",
+            "Leo the Great"
+          ],
+          "component_keys": [
+            "lane-wisdom"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "lesson",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "eternal-wisdom-prepared-dwelling",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "authors": [
+            "Ambrose of Milan",
+            "Jerome",
+            "Peter Chrysologus",
+            "Thomas Aquinas",
+            "Alfredo Ildefonso Schuster",
+            "Prosper Gu\u00e9ranger"
+          ],
+          "carrying_authors": [
+            "Ambrose of Milan",
+            "Jerome",
+            "Peter Chrysologus"
+          ],
+          "component_keys": [
+            "lane-bride"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "lesson",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "bridal-garment-ecclesial-type",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "authors": [
+            "Irenaeus of Lyons",
+            "Ambrose of Milan",
+            "Gregory the Great",
+            "Bede",
+            "Jerome",
+            "Leo the Great",
+            "Ephrem the Syrian",
+            "Peter Chrysologus",
+            "Robert Bellarmine",
+            "Alfredo Ildefonso Schuster",
+            "Prosper Gu\u00e9ranger",
+            "Cornelius a Lapide"
+          ],
+          "carrying_authors": [
+            "Irenaeus of Lyons",
+            "Ambrose of Milan",
+            "Gregory the Great"
+          ],
+          "component_keys": [
+            "lane-judith"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "lesson",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "new-eve-judith-victory",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "authors": [
+            "Augustine of Hippo",
+            "Robert Bellarmine",
+            "Peter Chrysologus",
+            "Alfredo Ildefonso Schuster",
+            "Thomas Aquinas",
+            "Cornelius a Lapide",
+            "Prosper Gu\u00e9ranger"
+          ],
+          "carrying_authors": [
+            "Augustine of Hippo",
+            "Robert Bellarmine",
+            "Peter Chrysologus",
+            "Alfredo Ildefonso Schuster"
+          ],
+          "component_keys": [
+            "lane-redemption"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "lesson",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "preservative-redemption-healing",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-chronology",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception",
+    "files": {
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/preamble.tex": "93c252c481a4938db4b70b9f09a0edeaa667a0db8bf94e643caa07e7f2b34619",
+      "src/common/propers-format.tex": "7fd57a91416b5e024011f781e2f124fa2fe07132fbec315abb6f5c0c323ceeec",
+      "src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/generated/scriptural-date-location-page.tex": "554ee20cf897ea53ff382971a3ad4a9d4c44c9e3f5fc6c222d76ab7d12d5f2f8",
+      "src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/research/chronology-annotations.tex": "9fecfa88c11a69a4dacb8005ee7829b731bf56ea8b790de57d3d0e5e96677153",
+      "src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/research/chronology-table.tex": "86d9436d0599ce45229421d5ed4b439c41793f788247e01a76c4d18f0d76f056",
+      "src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/sections/11-concise-inventory.tex": "24041645867fc853a9f2de6b2a44d19b4eb4f1d91e396f5ac6527244b25a38e8",
+      "src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/sections/12-concise-overview.tex": "9b101e257ef7e7d7dc6deda5b9fc9c94853b26400e50d1319c7e50d8774be841",
+      "src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/sections/13-concise-themes.tex": "a2ebe4edeb4caf31cfec0757e2851d80a03dd67d0637b551658574d3e625b2bf",
+      "src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/sections/14-concise-commentary.tex": "7847304e81024ad25df0a45152a2069378da29b7b22e96fd053095b954625199",
+      "src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/sections/15-concise-apparatus.tex": "04483cce04258ab666d7a33028b5e3fb76e6f63d25890b7413db94a5ab566526",
+      "src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/synthesis.tex": "d9ee1298d6737a212f4660a7a0947d9b4698dc6bc8c65085dc09c8b2b65f8587"
+    },
+    "generation_provenance": {
+      "src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "20",
+            "81d5ea24d5b46f918fcf703ca2c7f13dd9b7154fa34b674219fac23785449f64",
+            "276dc455450761ad",
+            "04f1d1fce10eced33821b79ad7cb8c3ac08700a2",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "provider": "gemini",
+    "review": "synthesis",
+    "schema": 1
+  },
+  "stage": "synthesis-review",
+  "summary": "Independent cold review of the concise study for the Immaculate Conception of the Blessed Virgin Mary in the 1962 Roman Missal (src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/synthesis.tex and sections/11-concise-inventory.tex through sections/15-concise-apparatus.tex, with generated/scriptural-date-location-page.tex and research/production-review.md). All four interpretations' distinct exegetical questions, carrying patristic/Doctoral/liturgical reasoning, and whole-Mass answers were recovered independently from the concise prose alone before consulting main.tex and sections/01-10, and every quotation, liturgical English witness, attribution, and qualification was checked directly against the accepted expansive study and bound primary sources under src/sources/ (Athanasius, Ambrose, Leo, Augustine, Bellarmine, Cyril of Alexandria, Ephrem, Jerome, Gregory the Great, Bede, Irenaeus, Peter Chrysologus, Thomas Aquinas, Cornelius a Lapide, Bl. Schuster, Dom Gueranger, Pope Pius IX, Douay-Rheims Challoner, Lasance and Walsh 1945, and Lefebvre 1925). All iteration-1 blocking findings (SYN-007 through SYN-009) and advisories (SYN-010 through SYN-011) are cleanly repaired, the four cross-proper questions genuinely interleave authors and interpretations without introducing new source-dependent claims or register patterns, and concrete passage-to-occurrence/place/date lookups on generated Page 2 succeeded cleanly. Limits: this is a source/HTML review without independent visual inspection of a built print-export PDF (physical-page verification remains for a requested print export), and the open offline collation bound on the six scriptural proper bodies, unconsulted December 2026 institutional Ordo, and unverified verbatim Latin of RG 122 remain honestly disclosed in sections/15-concise-apparatus.tex. Verdict: PASS (0 blocking findings; 1 accepted finding SYN-012; 1 advisory finding SYN-013)."
+}

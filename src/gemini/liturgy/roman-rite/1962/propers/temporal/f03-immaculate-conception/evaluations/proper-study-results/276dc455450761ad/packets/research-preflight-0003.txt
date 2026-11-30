@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v20
+WORKFLOW_DIGEST: 81d5ea24d5b46f918fcf703ca2c7f13dd9b7154fa34b674219fac23785449f64
+RUN_ID: 276dc455450761ad
+COMMIT: 04f1d1fce10eced33821b79ad7cb8c3ac08700a2
+STAGE: research-preflight
+ITERATION: 3
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"2026-12-08","proper":"liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception","provider":"gemini","research_handoff":"none"}
+DOCUMENT_ROOT: src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"STU-006","location":"src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/sections/03-detailed-commentary.tex (lines 50, 66)","problem":"Two minor citation and quotation precisions in the element-by-element commentary: (1) At line 50, Dom Gu\u00e9ranger (The Liturgical Year, vol. 1, p. 420) is cited for why the Gospel stops at Luke 1:28 and the sentence parenthetically supplies the Greek participle 'kecharitomene'; in the bound text (lines 29674-29767), Gu\u00e9ranger discusses Gabriel's 'Full of Grace' before the Incarnation and 'the single word which he employs' on p. 420 without printing the Greek transliteration (which Cornelius a Lapide supplies on p. 20), and explicitly explains 'why the Church selected this portion of the Gospel' on p. 422. (2) At line 66, the English quotation of Douay-Rheims (Challoner) Luke 1:49 inserts an extraneous comma after 'mighty' ('Because he that is mighty, hath done great things to me'), whereas challoner-gutenberg-1581 prints 'Because he that is mighty hath done great things to me:'.","required_result":"Update the Gu\u00e9ranger citation at sections/03-detailed-commentary.tex line 50 to 'pp. 420-422' (without implying Gu\u00e9ranger himself prints the Greek transliteration) and remove the extraneous comma after 'mighty' in the Luke 1:49 Douay-Rheims quotation at line 66.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v20
+WORKFLOW_DIGEST: 81d5ea24d5b46f918fcf703ca2c7f13dd9b7154fa34b674219fac23785449f64
+RUN_ID: 4b0244162b1e2201
+COMMIT: 8a0c44c6bba7ae69451f5f1f5453a0fe20556f72
+STAGE: study-preflight
+ITERATION: 4
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"2026-12-06","proper":"liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent","provider":"claude","research_handoff":"none"}
+DOCUMENT_ROOT: src/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"STU-018","location":"sections/20-forerunner-unto-death.tex L188-191","problem":"The new Alleluia sentence sets the chant's English and Schuster's words side by side with only a comma between them: 'Schuster hears in the Alleluia, L\u00e6t\u00e1tus sum in his, qu\u00e6 dicta sunt mihi, \"I rejoiced at the things that were said to me,\" \"the joy of the soul at the announcement of its not far distant homecoming to the heavenly Jerusalem\" (p. 324).' Read aloud, the listener cannot tell where the psalm ends and Schuster begins. This is an isolated instance.","required_result":"Separate the chant from the commentator, for example: 'The Alleluia sings L\u00e6t\u00e1tus sum in his, qu\u00e6 dicta sunt mihi, \"I rejoiced at the things that were said to me,\" and Schuster hears in it \"the joy of the soul at the announcement of its not far distant homecoming to the heavenly Jerusalem\" (p. 324).'","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)
