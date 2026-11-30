@@ -28,8 +28,13 @@ catalogue leads. The [disposition record](src/gpt/liturgy/roman-rite/postconcili
 identifies 21 admitted commentary passages, 34 deferred candidates and one
 rejected OCR candidate. Bede's epistle commentary and Jerome's translation
 of Origen's homilies on Luke were preserved in a verified offline pack.
-The source-library and strict source-reader checks passed. Independent review,
-writing and publication are pending.
+The first independent review requested fuller treatment of the optional chant
+paths, exact boundaries for Luke, Irenaeus and Bede, and explicit roles in
+the chronology for the adapted entrance text and the psalm. The revision
+identifies the 1979 Solesmes printing and records both seasonal Simplex sets.
+The revised registration verified 86 deliveries and 66 admitted passages.
+The source-library, Catena and strict reader checks passed. Fresh independent
+review, writing and publication are pending.
 
 ## Claude 1962 Second Sunday of Advent, 2026-12-06
 
