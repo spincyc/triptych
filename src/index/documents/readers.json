@@ -1,5 +1,5 @@
 {
- "generation_commit": "ef7387028606e554bfe1fbe3a6b493c7e8dd9c07",
+ "generation_commit": "f3dbe3f854c0a3132376f209443eb2c091d808b1",
  "readers": {
   "claude/articles/canon-law/clerical-celibacy-chastity-and-continence": {
    "canonical": "articles/canon-law/clerical-celibacy-chastity-and-continence",
@@ -6370,6 +6370,156 @@
    "release_status": "alpha",
    "source_format": "latex",
    "title": "First Sunday of Advent: Concise Study (1962 Roman Missal)"
+  },
+  "gemini/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent": {
+   "canonical": "liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gemini/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "document": "liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent",
+    "eligibility": "eligible",
+    "inspected": "2026-11-30",
+    "inspected_by": "gemini (proper-study v20 run be9bb051f9d08e1d, cold web-review iteration 0)",
+    "inspection": "Independent cold web-review (iteration 0, PASS, 0 findings) verified the full converted Markdown (124,993 bytes, 709 lines, 19,467 words; sha256:fc62f58e34691e2c6582148f83e976fa17bbe91222180b4b1bf9072db41b5f29) and its rendered HTML via scripts/_markdown_render.py, scripts/_web_reader_markup.py, release/public-alpha/assets/site.css, and src/web/browser/shared/publication-reader.css in headless Chromium screenshots and DOM checks at 1280px, 760px, and 500px widths against canonical TeX sources (main.tex, sections/01-09, generated/scriptural-date-location.tex, research/chronology-table.tex, research/chronology-annotations.tex, propers/verified.md) with primary-witness spot-checks in src/sources/works/; synthesis and homily companions remain converter-verified only.",
+    "record_type": "web-edition",
+    "reviewed": "2026-11-29",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gemini/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/generation-metadata.tex",
+    "src/gemini/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/main.tex",
+    "src/gemini/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/proper-components.toml"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gemini/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent",
+   "edition": "main",
+   "entrypoint": "src/gemini/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gemini/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent",
+   "kind": "proper-1962",
+   "provider": "gemini",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Second Sunday of Advent: 1962 Roman Missal Study"
+  },
+  "gemini/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent-homily": {
+   "canonical": "liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gemini/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent-homily"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "document": "liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent",
+    "eligibility": "eligible",
+    "inspected": "2026-11-30",
+    "inspected_by": "gemini (proper-study v20 run be9bb051f9d08e1d, cold web-review iteration 0)",
+    "inspection": "Independent cold web-review (iteration 0, PASS, 0 findings) verified the full converted Markdown (124,993 bytes, 709 lines, 19,467 words; sha256:fc62f58e34691e2c6582148f83e976fa17bbe91222180b4b1bf9072db41b5f29) and its rendered HTML via scripts/_markdown_render.py, scripts/_web_reader_markup.py, release/public-alpha/assets/site.css, and src/web/browser/shared/publication-reader.css in headless Chromium screenshots and DOM checks at 1280px, 760px, and 500px widths against canonical TeX sources (main.tex, sections/01-09, generated/scriptural-date-location.tex, research/chronology-table.tex, research/chronology-annotations.tex, propers/verified.md) with primary-witness spot-checks in src/sources/works/; synthesis and homily companions remain converter-verified only.",
+    "record_type": "web-edition",
+    "reviewed": "2026-11-29",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gemini/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/generation-metadata.tex",
+    "src/gemini/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/homily.tex",
+    "src/gemini/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/proper-components.toml"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gemini/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent-homily",
+   "edition": "homily",
+   "entrypoint": "src/gemini/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/homily.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gemini/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent-homily",
+   "kind": "proper-1962",
+   "provider": "gemini",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Second Sunday of Advent: Homily (1962 Roman Missal)"
+  },
+  "gemini/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent-synthesis": {
+   "canonical": "liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gemini/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent-synthesis"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "document": "liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent",
+    "eligibility": "eligible",
+    "inspected": "2026-11-30",
+    "inspected_by": "gemini (proper-study v20 run be9bb051f9d08e1d, cold web-review iteration 0)",
+    "inspection": "Independent cold web-review (iteration 0, PASS, 0 findings) verified the full converted Markdown (124,993 bytes, 709 lines, 19,467 words; sha256:fc62f58e34691e2c6582148f83e976fa17bbe91222180b4b1bf9072db41b5f29) and its rendered HTML via scripts/_markdown_render.py, scripts/_web_reader_markup.py, release/public-alpha/assets/site.css, and src/web/browser/shared/publication-reader.css in headless Chromium screenshots and DOM checks at 1280px, 760px, and 500px widths against canonical TeX sources (main.tex, sections/01-09, generated/scriptural-date-location.tex, research/chronology-table.tex, research/chronology-annotations.tex, propers/verified.md) with primary-witness spot-checks in src/sources/works/; synthesis and homily companions remain converter-verified only.",
+    "record_type": "web-edition",
+    "reviewed": "2026-11-29",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gemini/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/generation-metadata.tex",
+    "src/gemini/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/proper-components.toml",
+    "src/gemini/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/synthesis.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gemini/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent-synthesis",
+   "edition": "synthesis",
+   "entrypoint": "src/gemini/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/synthesis.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gemini/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent-synthesis",
+   "kind": "proper-1962",
+   "provider": "gemini",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Second Sunday of Advent: Concise Study (1962 Roman Missal)"
   },
   "gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception": {
    "canonical": "liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception",
