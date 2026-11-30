@@ -7,6 +7,31 @@ handoff, and before reporting completion. “Published,” “built,” “commi
 
 Last reconciled: 2026-11-30.
 
+## Claude *That Great and Terrible Commerce* and Feast of the Immaculate Conception, 2026-11-30
+
+<!-- promised-deliverable: claude-commerce-and-immaculate-conception-2026-11-30 -->
+
+**In progress on `feature/triptych/docs`.** On 2026-11-30 the maintainer asked
+Claude for a full treatment of *That Great and Terrible Commerce* and for a
+document on the coming feast of the Immaculate Conception (Tuesday,
+8 December 2026), with subagents permitted, and chose both the 1962 proper
+study and a Marian monograph for the feast. Three independent Claude
+publications follow. None is a companion to or a derivative of the Gemini
+leaves with the same subjects, which every worker brief closes:
+
+1. `articles/faith/that-great-and-terrible-commerce`: a faith article on the
+   sacred exchange (*admirabile commercium*) under the articles profile.
+2. `theology/mariology/immaculate-conception`: a monograph on the dogma,
+   history, liturgy and devotion of the feast under the mariology profile.
+   It must not restate the Immaculate Conception chapter of the Claude
+   *Four Marian Dogmas* reference.
+3. `liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception`: the
+   1962 three-document proper study through `proper-study` v20, authorized in
+   the production plan for Claude alone.
+
+Publication to `main` has not been requested; the work stays on the
+workspace branch until it is.
+
 ## Claude 1962 Second Sunday of Advent, 2026-12-06
 
 <!-- promised-deliverable: claude-1962-02-advent-2026-12-06 -->

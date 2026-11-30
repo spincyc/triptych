@@ -1,6 +1,41 @@
 schema_version = 1
 
 [[deliverables]]
+id = "claude-commerce-and-immaculate-conception-2026-11-30"
+owner = "PROJECT-WORK.md"
+promise = "Independently author, cold-review, remediate and integrate three Claude publications on the workspace branch: the faith article That Great and Terrible Commerce, a mariology monograph on the Immaculate Conception, and the 1962 F03 Immaculate Conception three-document proper study for Tuesday 8 December 2026, with source, schema, reader and native-print gates passing."
+state = "in_progress"
+
+  [[deliverables.requirements]]
+  id = "claude-f03-authorized"
+  criterion = "The production plan records the maintainer's one-provider authorization for the exact Claude F03 identity."
+  status = "pass"
+  evidence = ["guidance/liturgy/propers-production-plan.md"]
+  check = "contains"
+  path = "guidance/liturgy/propers-production-plan.md"
+  needle = "- Authorized 2026-11-30: provider `claude`, identity `liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception`."
+
+  [[deliverables.requirements]]
+  id = "claude-that-great-and-terrible-commerce"
+  criterion = "src/claude/articles/faith/that-great-and-terrible-commerce is independently authored from tracked, verified witnesses under the articles profile, passes an independent blind cold review after remediation, is linked in library/faith.md, and passes its schema, source, reader-edition and native-print gates."
+  status = "open"
+
+  [[deliverables.requirements]]
+  id = "claude-immaculate-conception-monograph"
+  criterion = "src/claude/theology/mariology/immaculate-conception is independently authored from tracked, verified witnesses under the mariology profile without restating the Claude Four Marian Dogmas chapter, passes an independent blind cold review after remediation, is linked in library/mariology.md, and passes its schema, source, reader-edition and native-print gates."
+  status = "open"
+
+  [[deliverables.requirements]]
+  id = "claude-f03-native-acceptance"
+  criterion = "A real proper-study version-20 run for provider claude, identity liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception, date 2026-12-08, audience adult parish assembly, reaches ACCEPTED with every required fresh cold review, and its results are archived in the leaf with a cycles record."
+  status = "open"
+
+  [[deliverables.requirements]]
+  id = "claude-commerce-ic-integration"
+  criterion = "Claude source inventories, browser products, release bindings and the corpus index are current over the integrated branch, and the source, promised-deliverable, public-site and native-print gates pass on the committed branch head."
+  status = "open"
+
+[[deliverables]]
 id = "claude-1962-02-advent-2026-12-06"
 owner = "PROJECT-WORK.md"
 promise = "Complete the Claude 1962 Second Sunday of Advent (02) proper-study workflow for Sunday 6 December 2026: produce the expansive study, concise study and homily with independent cold reviews and their web readers, publish to main and verify the deployment."

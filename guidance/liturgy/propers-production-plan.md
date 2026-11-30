@@ -316,6 +316,16 @@ the 1962 Roman Rite calendar family and opens only this provider and identity.
 
 - Authorized 2026-11-29: provider `gemini`, identity `liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent`.
 
+The maintainer's 30 November 2026 request opens permanent 1962 identity `F03`
+(the Immaculate Conception of the Blessed Virgin Mary) for Claude for Tuesday,
+8 December 2026, under the current three-document contract. It is an
+independent Claude production, not a companion to or a derivative of the
+published Gemini leaf for the same identity or of any other leaf. It opens that
+one identity for that one provider and nothing else. Publication to main is not
+part of this decision.
+
+- Authorized 2026-11-30: provider `claude`, identity `liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception`.
+
 ### Reference-only publication scope
 
 An additional authorization here replaces full appointed-text reproduction
