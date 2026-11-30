@@ -62,8 +62,11 @@ records and the inspection identify the accepted editions. The source and
 document inventories include the new entries. The [native print receipts](workflows/reviews/gpt-pc-s02-b-advent-2026-12-06/NATIVE-PRINT/summary.json)
 record two successful passes per edition. The full study has 24 pages, the
 concise guide ten and the homily three. The regular print exporter also
-reproduced the concise guide's prescribed opening. Browser and release
-checks, terminal acceptance and live deployment remain open.
+reproduced the concise guide's prescribed opening. The complete browser
+record and check passed for 13 products and 31,560 files. The scoped
+release refresh bound 134 changed or newly admitted paths, including the
+two existing Catholic Encyclopedia and à Lapide witnesses used here.
+Terminal acceptance and live deployment remain open.
 
 On return to research, the whole-leaf chronology check tried to open the
 homily before its authoring stage. The check now follows each available
