@@ -868,3 +868,101 @@ minute range. That is arithmetic on the count; no delivery was timed.
   `386afe6ff54b7b70fbda4bfe6fcd6c72e0b4fe000e6827c6a38ed02dc0279861`
   (stamped with its build time, since the sources are uncommitted). The
   homily prints no `\ref`.
+
+## Reviews and gates recorded by the engine
+
+These are the engine's own recorded results for run `dcd652c81ff32c02`, as
+the run holds them when installation begins. No acceptance is claimed beyond
+them; the terminal publication gates had not run when this record was
+written. Each result's SHA-256 is the hash the engine recorded for that
+result, and each was re-hashed from the run directory and matched. The scope
+gate and every research, study, synthesis and homily preflight of the run
+passed.
+
+| Stage, iteration | Result | Findings and observations | Result SHA-256 |
+| --- | --- | --- | --- |
+| research-review 0 | CHANGES_REQUIRED | blocking RES-001, RES-002; advisory RES-003 to RES-005; four observations | `bfcc68e3d4e7f3d3851712a85206a98a37590c3f3fcbab1979aec6c61990d0c9` |
+| research-review 1 | PASS | advisory RES-006 to RES-008; four observations | `fde7e74ad7e1e1b43295262d80f10b2fe57250197d901a728e14a7e24129b083` |
+| study-review 0 | CHANGES_REQUIRED | blocking STU-001 to STU-005; advisory STU-006 to STU-008 | `d3bc4cc7f8dcb144f62bedeea5c0cdad5311e756f1e0bd0992c068aa277c1090` |
+| study-review 1 | CHANGES_REQUIRED | blocking STU-009, STU-010; advisory STU-011 to STU-016; one observation | `8daa9b4e2524ea3aa20fd86dc9406fc7de0b61dbcbf882416ef9db043149cafe` |
+| study-review 2 | PASS | advisory STU-017 to STU-021; one observation | `87289324b34a25210718e4cb1d37dd38953b043ebdea6f1aa891d31d8c5a3618` |
+| synthesis-review 0 | CHANGES_REQUIRED | blocking SYN-001; advisory SYN-002 to SYN-005; two observations | `25d416d48db77adfb7d0fbb46ef1534dbb0d796061c59ba4a3e528ab5dcda257` |
+| synthesis-review 1 | PASS | advisory SYN-006 to SYN-008; three observations | `0a457635d18a873f2bc17f58c3b350e6cdc3475838ea3c649a5fd61261fe25c9` |
+| homily-review 0 | CHANGES_REQUIRED | blocking HOM-001, HOM-002; advisory HOM-003 to HOM-005; two observations | `7e3c6a7c0212f39e719d39801c1542b8758505cc1ddb7530e625bc6397cb7dd5` |
+| homily-review 1 | CHANGES_REQUIRED | blocking HOM-006; advisory HOM-007 to HOM-009; one observation | `44a4bc54b6676f17ec44c064c4e18d4dc57698f2ee9a6a2f52ffc2cac5609a70` |
+| homily-review 2 | PASS | advisory HOM-010 | `3de26d03df63cf0898d0722056daa82d56e550c8ea87a17781a755a26e5c0e2c` |
+| build-artifacts 0 | PASS | worker stage; no print export requested, no PDF built | `7414442546eb097f0c9623a230137c8e02939da6f3c97dc9a5f91f2fd229afec` |
+| artifact-gates 0 | PASS | none | `97af5c9c6c70bfc4459030f6b4c4d3ef1c5d44f458a9759ff4ab5fcbb5607d3c` |
+| generate-web 0 | PASS | worker stage | `d6effed349493e7db48ae7c1de197394a63bb355fe04de1ee3d4d02f33781526` |
+| web-review 0 | PASS | no findings; two observations | `d7e1f6ca6a42cd99ef12b1a591b8b1e7d60ed28261674fc30781e38b5a1420ac` |
+
+- **Generate-web, iteration 0.** The canonical study alone was converted from
+  the committed sources (stamp 2026-11-30T18:40:46Z).
+  `research/web-artifact.json` records the conversion at SHA-256
+  `28fce44b1f639f542363c14385329121d7071dfc77db7d9c158baf5f6d4dee23`. The
+  stage also added the `reviewed` date to `web-edition.toml`, which the
+  declaration check requires, before the web review sealed it.
+- **Web review, iteration 0.** The reviewer reproduced the conversion byte
+  for byte, aligned the authored text word by word against the TeX in
+  order, checked its italics, Douay-Rheims verses, headings, anchors, tables
+  and links, and viewed it inside the site layout in headless Chromium at
+  1280 and 390 px. The sealed browser-products reader context refused
+  mid-run, so the reader's browse context was built by hand for this leaf
+  alone and the Generate PDF action was not exercised. Its two observations
+  concern shared owners, not this leaf's prose: the generated chronology
+  evidence wording that now reaches the reader page, and the shared map
+  table's first column head, `Element`, in `src/common/propers-format.tex`.
+
+## Install-publication, iteration 0 — 30 November 2026
+
+The worker is a fresh Anthropic Claude Code harness subagent
+(`claude-opus-5-5`) with no inherited conversation, dispatched at the
+packet's declared effort `high`, on Claude Code CLI 2.1.332. No reviewed
+source, evidence record, receipt or contribution line was changed at this
+stage. Nothing a reader sees changed, so the generation record gains no
+contribution.
+
+### Checks before publishing
+
+- The five review-input seals (research, study, synthesis, homily and web),
+  recomputed with `scripts/_proper_study.py seal`, equal the inputs each
+  passing review recorded, before and after this stage's records were
+  written.
+- `tools/tpt document-types refresh --check --leaf claude/<canonical-id>`:
+  current.
+- `scripts/_proper_study.py check --phase content` with presentation, format,
+  authority, orientation and orientation-v3, source mode, for the study and
+  the synthesis and homily editions: pass.
+- A fresh conversion of the canonical study with `tools/web-edition` into
+  scratch is byte-identical to the reviewed conversion and to the receipt
+  (`28fce44b…4dee23`), and carries the committed stamp.
+
+### Publication records
+
+- Release records. `tools/release-bindings add-publication --provider claude
+  --catalog library/novus-ordo-liturgy.md --status alpha`, once for each
+  declared output, wrote the bare ID, `-synthesis` and `-homily` records
+  under `release/publications/claude/…/temporal/`. Each holds only `status =
+  alpha` and the standing `perpetual-public-repository-2026` authorization;
+  the path derives the rest.
+- Catalog. In `library/novus-ordo-liturgy.md` the Claude cell of the Second
+  Sunday of Advent row now reads Year B and links the Full Study Guide,
+  Synthesis and Homily web readers in the manifest's order. It links no PDF.
+  The ChatGPT and Gemini cells are unchanged. The manifest's primary
+  provider is `gpt`, so the one canonical marker added is
+  `claude:<canonical-id>`.
+- Web inspection. `web-edition.toml` records web review 0 as the study
+  reader's inspection: `inspected = "2026-11-30"`, the reviewing provider and
+  run, and its method with the conversion hash. The synthesis and homily
+  readers carry no inspection and remain converter-verified.
+- `scripts/_proper_study.py check --phase publication` (source mode, with the
+  same requirements), `tools/check-web-edition` and `tools/tpt web-edition
+  check --leaf claude/<canonical-id>` (3 reader outputs) passed after these
+  records were written.
+
+This record was closed before the source inventories were refreshed and the
+browser products recorded, because the leaf's own files are inputs to both.
+The inventory refresh, the browser-product descriptor and the release-binding
+refresh that follow are their own records (`src/sources/inventories/`,
+`release/browser-products.json`, `release/public-alpha.json`), and the
+terminal publication gates are the engine's.
