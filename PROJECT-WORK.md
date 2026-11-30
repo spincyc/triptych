@@ -11,6 +11,8 @@ Last reconciled: 2026-11-30.
 
 <!-- promised-deliverable: gpt-pc-s02-b-2026-12-06 -->
 
+**Published to main and verified live.**
+
 The maintainer requested the U.S. Novus Ordo proper study for the upcoming
 Second Sunday of Advent and publication to main on completion. The USCCB
 calendar assigns Year B and Lectionary no. 5 to 6 December 2026. The
@@ -71,8 +73,12 @@ Both exports of the 96-file archive reproduced all 44 native packets,
 44 results and three interventions verbatim. The
 [production record](workflows/reviews/gpt-pc-s02-b-advent-2026-12-06/CYCLES.md)
 and [verification receipt](workflows/reviews/gpt-pc-s02-b-advent-2026-12-06/ARCHIVE-VERIFICATION.json)
-record the review cycles and the archive digest. The public build, push
-to main and live verification remain open.
+record the review cycles and the archive digest. The deployment source gates,
+local Pages build and verification passed. The Novus Ordo row and all
+three readers were checked locally and on the live site. The live readers
+were byte-identical to the verified build. The [Pages run](https://github.com/spincyc/triptych/actions/runs/46464956145)
+for `6f61ac43a8` passed all eight print partitions, source checks,
+build, verification and deploy.
 
 On return to research, the whole-leaf chronology check tried to open the
 homily before its authoring stage. The check now follows each available
