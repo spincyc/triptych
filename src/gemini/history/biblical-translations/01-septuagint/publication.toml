@@ -1,0 +1,32 @@
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[document]
+type = "historical-account-v1"
+
+[document.main]
+pdftitle = "The Septuagint: From the Greek Torah of Alexandria to the Church's Old Testament"
+pdfsubject = "A historical account of the ancient Greek Old Testament from Ptolemaic Alexandria to modern critical editions"
+family-format = "history/biblical-translations/account-format"
+title = "The Septuagint"
+subtitle = "From the Greek Torah of Alexandria to the Church's Old Testament"
+description = "A historical account of the ancient Greek Old Testament, from Ptolemaic Alexandria to the Church's canon and modern critical editions"
+series = "Biblical Translation Histories (BT-01)"
+body = [
+  "sections/00-question",
+  "sections/10-alexandria-and-torah",
+  "sections/20-aristeas-and-legend",
+  "sections/30-prophets-and-writings",
+  "sections/40-qumran-and-vorlage",
+  "sections/50-recensions-and-revisions",
+  "sections/60-apostles-and-fathers",
+  "sections/70-origen-hexapla-codices",
+  "sections/80-textual-case-studies",
+  "sections/90-editions-and-conclusion",
+]
+appendices = [
+  { source = "sections/100-scope-method", roles = ["scope-appendix"] },
+  { source = "sections/110-timeline", roles = ["timeline"] },
+  { source = "sections/120-references", roles = ["references"] },
+]

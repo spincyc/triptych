@@ -1,0 +1,740 @@
+schema = 1
+contract = "proper-study-source-dispositions-v1"
+document = "liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent"
+numbering = "vulgate"
+
+[[sources]]
+id = "missale-1962"
+binding_index = 1
+binding_sha256 = "9f9437e7a67ffcdaabde829d25aed16660b0e7808475bfcb37c6c99c6567dcd1"
+source_id = "artifact.catholic-church.missale-romanum.vatican-typica-1962.cmaa-facsimile-pdf"
+source_fingerprint = "sha256:489586789f24da05ee18ba23686f134dd71e18c7a91bd4b22190fa922d10dd76"
+locus = "RG 109, 111(a) p. XVIII; pp. [1]–4 nos. 1, 8, 11–20, p. 293 no. 1082, pp. 434–435 nos. 1852–61"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Target facsimile, calendar, text and junctions, including PDF pages 16, 82–85, 374 and 515–516. On p. 4 the Offertory (no. 17) reads conversus and the Postcommunion (no. 20) reads spiritualis."
+
+[[sources]]
+id = "pustet-1862-print"
+binding_index = 2
+binding_sha256 = "f14c5bbb2e1c100fad7cd18e8c75d873f09091c1e4942502444106295c94caeb"
+source_id = "artifact.catholic-church.missale-romanum.pustet-ratisbon-1862.ia-facsimile-pdf-363d6fc3"
+source_fingerprint = "sha256:53cf8c027d0647a872a62d51ef6884807380f4b5050ae98f65506b3578ce4fd8"
+locus = "pp. 1, 4–5, 251–252; PDF 87, 90–91, 337–338"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Earlier Latin witness for inherited words, doxology, ordinary and repeat. Page 5 reads convertens at the Offertory and spiritualis in the Postcommunion."
+
+[[sources]]
+id = "pustet-1862-ocr"
+binding_index = 3
+binding_sha256 = "2b17f7ebdcb6a83617d7df06a9af45fe77791b0b44305fbe67232fcabaca4fd2"
+source_id = "artifact.catholic-church.missale-romanum.pustet-ratisbon-1862.missale-romanum-1862-text-f34bc7cf"
+source_fingerprint = "sha256:efd4426beabe5385be4e5df4542255c488fe460dee069ab999231255702d5b0f"
+locus = "OCR lines 13515–13682, 40815–40884"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Finding aid only. Compared against the page images."
+
+[[sources]]
+id = "lasance-english"
+binding_index = 4
+binding_sha256 = "f96a86ba3ef5da5325dad10dc602d016696533ea9d157d84670937f91ef4efbb"
+source_id = "artifact.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.internet-archive-facsimile-pdf-6cf3c3d0"
+source_fingerprint = "sha256:376ca4e5db5bd3291c6c11b085c73dafdd1a09a8a7af523652257183cc25d645"
+locus = "pp. 103, 106–109, 772–774, 819"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Historical English, Psalm adaptations, three ordinary conclusions compared, and doxology and Preface boundaries. The Latin column on p. 109 has conversus at the Offertory and spiritualis in the Postcommunion."
+
+[[sources]]
+id = "lefebvre-english"
+binding_index = 5
+binding_sha256 = "e1bef88146fd4a96934e8c6e4fe46d7d014554c32379200a67bd1a2ee836b6a6"
+source_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.ccwatershed-scan-pdf"
+source_fingerprint = "sha256:8cd0bc719a2140fb1905a72b6aed4dd077d4b8807512340fb8087ab517fb9e4b"
+locus = "advent-2/collect"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Checked extent: p. 339 (PDF 373). Third-person Collect and its abbreviated ending."
+
+[[sources]]
+id = "lefebvre-collect-publication"
+binding_index = 6
+binding_sha256 = "761b9521207bad172bbe32df348dafec7b0f7f9855fbdd030ac37646c0c4c1f3"
+source_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.resume-orations-reader-completion-20261026-next17-publish-advent-2--main--collect--all--1"
+source_fingerprint = "sha256:85e01046b46b7ca6569db1149ae4ff1166e8dc7229377d7fefc5cfc938eed999"
+locus = "advent-2/collect"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Element-specific publication or verification basis, cross-checked at the corresponding facsimile page."
+
+[[sources]]
+id = "lefebvre-collect-verification"
+binding_index = 7
+binding_sha256 = "975b2130c13b652a420158afc5960c0892dbe44662f8f435cfdec07f5686626d"
+source_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.resume-orations-reader-completion-20261026-next17-verify-advent-2--main--collect--all--1"
+source_fingerprint = "sha256:0747c44a568911adef636ad5ca46c708d132ae05356ad3bd6b0b7a7fb90ce63f"
+locus = "advent-2/collect"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Element-specific publication or verification basis, cross-checked at the corresponding facsimile page."
+
+[[sources]]
+id = "lasance-secret-publication"
+binding_index = 8
+binding_sha256 = "f073e464e55ad08b33e2dfdec0e9da4c130db6b436c4c20bdf5989a6f40b0787"
+source_id = "passage.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.publish-phase1-advent-2--main--secret--all--1"
+source_fingerprint = "sha256:bf955be008412fb6d515fbae047d56ce0389ed8783df6624108ee7a107b7240f"
+locus = "advent-2/secret"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Element-specific publication or verification basis, cross-checked at the corresponding facsimile page."
+
+[[sources]]
+id = "lasance-secret-verification"
+binding_index = 9
+binding_sha256 = "e3566ef1be6a85ac689d5e5554019f74d6be6a969ebc07325306e383c2b7efd0"
+source_id = "passage.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.verify-phase1-advent-2--main--secret--all--1"
+source_fingerprint = "sha256:f88a9dae13b493bee9413479868afcc3dfe7eb2b9399888b064619ea965eeeff"
+locus = "advent-2/secret"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Element-specific publication or verification basis, cross-checked at the corresponding facsimile page."
+
+[[sources]]
+id = "lasance-postcommunion-publication"
+binding_index = 10
+binding_sha256 = "ff7f0a317429c454669aa038c4b43f7f79b67c37e4c2ad1c74b7cf6f795fe21f"
+source_id = "passage.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.publish-phase1-advent-2--main--postcommunion--all--1"
+source_fingerprint = "sha256:93e488a0ccdcf1d41ba9938203a0c75163fc008c1e4ae83d70851b630a29e067"
+locus = "advent-2/postcommunion"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Element-specific publication or verification basis, cross-checked at the corresponding facsimile page."
+
+[[sources]]
+id = "lasance-postcommunion-verification"
+binding_index = 11
+binding_sha256 = "ccfd23155d444e6c8893e4e29069a312a6766430ed95ec1a3077b7be736f0c57"
+source_id = "passage.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.verify-phase1-advent-2--main--postcommunion--all--1"
+source_fingerprint = "sha256:51287b2a4eefa9a01968d946317a0b637fae634876ae6ab2a023d95e784d0f65"
+locus = "advent-2/postcommunion"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Element-specific publication or verification basis, cross-checked at the corresponding facsimile page."
+
+[[sources]]
+id = "challoner-psalms"
+binding_index = 12
+binding_sha256 = "3713c2de630c48387edb809a340aecae6a27c4363e91d642b03a5141ad687162"
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-21-psalms-578f023d"
+source_fingerprint = "sha256:04b581584ed78f861cef34251b2da71ddc94429cd7228ea8cc6585a2aa4a5a41"
+locus = "Ps.49.1-23; Ps.79.1-20; Ps.84.1-14; Ps.121.1-9"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The complete biblical chapters supply the scriptural text and the literary boundaries around the appointed selections."
+
+[[sources]]
+id = "challoner-isaiah"
+binding_index = 13
+binding_sha256 = "6af580e3257a49ec14106a7368083c5947ad92beb02cae9402096c08e006e11d"
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-27-isaias-7c9a1228"
+source_fingerprint = "sha256:41639d5457be3a0a6446fe59d3c59c7561aacfef7bc43089f650a7353452bbf8"
+locus = "Is.30.1-33"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The complete biblical chapters supply the scriptural text and the literary boundaries around the appointed selections."
+
+[[sources]]
+id = "challoner-baruch"
+binding_index = 14
+binding_sha256 = "9a1aea1361925745b3cfc761889581e747adba9c84c94dc4731ff97cd667d5cd"
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-30-baruch-a4b30a6f"
+source_fingerprint = "sha256:2a323e59a8601e5f1b4b53c3f3eaff859d4a4da95208242932541c7518e5b223"
+locus = "Bar.4.1-37; Bar.5.1-9"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The complete biblical chapters supply the scriptural text and the literary boundaries around the appointed selections."
+
+[[sources]]
+id = "challoner-romans"
+binding_index = 15
+binding_sha256 = "f0c97e13ad4cc052c10999a64450870182227d5e9581bd9da046bccf2ff346e2"
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-52-romans-4d45c497"
+source_fingerprint = "sha256:1b6036a02c7bcc743d143f4f4e17bb6927cb1f4d8dfff9115aeb3250cf287c64"
+locus = "Rom.15.1-33"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The complete biblical chapters supply the scriptural text and the literary boundaries around the appointed selections."
+
+[[sources]]
+id = "challoner-matthew"
+binding_index = 16
+binding_sha256 = "ff62a1d7231184248db966bc2f92846df81e8343f484cc0881a31d1cce1adcae"
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-47-matthew-dd0ba183"
+source_fingerprint = "sha256:ed47ecb092ecb6256fb84450e8ad39d0debf2efe6c65442199a76a7fb1a8b98b"
+locus = "Matt.11.1-30"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The complete biblical chapters supply the scriptural text and the literary boundaries around the appointed selections."
+
+[[sources]]
+id = "clementine-psalms"
+binding_index = 17
+binding_sha256 = "16c4d97f1f51c37f7823e88aedea752e2a944c06659f704c450c3cded3f12831"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-21-psalms-d20e21f8"
+source_fingerprint = "sha256:1481d71b5253d2bf9644408f82c40a7cd90fce2191d6586d9fa24b0f62d49130"
+locus = "Ps.49.1-23; Ps.79.1-20; Ps.84.1-14; Ps.121.1-9"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The complete biblical chapters supply the scriptural text and the literary boundaries around the appointed selections. In Ps 84:7 the Clementine text gives tu conversus vivificabis nos."
+
+[[sources]]
+id = "clementine-isaiah"
+binding_index = 18
+binding_sha256 = "893f32effd10b108ae3b79ffd0951cae44a18f002eb7db5813353dfe8379a467"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-27-isaias-0eb1c68d"
+source_fingerprint = "sha256:c8ebe298666fd689c0132d046e7f8fa2dfd6c20878929f328179eceec44e8ef5"
+locus = "Is.30.1-33"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The complete biblical chapters supply the scriptural text and the literary boundaries around the appointed selections."
+
+[[sources]]
+id = "clementine-baruch"
+binding_index = 19
+binding_sha256 = "d2963f6d916842783db6191e0c42469a71ad97830f1def948c02fa287709c2f5"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-30-baruch-97262d58"
+source_fingerprint = "sha256:6a36235533263a567ac2fd0246f3ecb787151ea1055ecf5305291da9f135f71c"
+locus = "Bar.4.1-37; Bar.5.1-9"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The complete biblical chapters supply the scriptural text and the literary boundaries around the appointed selections."
+
+[[sources]]
+id = "clementine-romans"
+binding_index = 20
+binding_sha256 = "7bc8ff867852c355d16ff1f895b26efa68601a2b051f36a69199f82c7ecb9d3a"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-52-romans-b5092f0e"
+source_fingerprint = "sha256:ea1ee4fa64e6aba7f80af9f1c6ef053bdfaaed70f99b318dbe7d10ed2db4b697"
+locus = "Rom.15.1-33"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The complete biblical chapters supply the scriptural text and the literary boundaries around the appointed selections."
+
+[[sources]]
+id = "clementine-matthew"
+binding_index = 21
+binding_sha256 = "768f4fd979857a1d0ba3c4a147ee237b9a3f7c9a3560c95ffe2c56727c024455"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-47-matthew-2d02758d"
+source_fingerprint = "sha256:da1db83ff564af32d9e8dab7773456aa467a354ded799029638be74368323843"
+locus = "Matt.11.1-30"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The complete biblical chapters supply the scriptural text and the literary boundaries around the appointed selections."
+
+[[sources]]
+id = "chrysostom-matthew-36"
+binding_index = 22
+binding_sha256 = "c12bc4208183ff14bef46f9bc62bb1ea5803ac5a89c6ebc04d6639ac546353b1"
+source_id = "artifact.nicene-and-post-nicene-fathers.series-1-volume-10.ccel-web-2026-09-17.ccel-text-adb8f1c9"
+source_fingerprint = "sha256:0209917237dc0599614ab5b3a70d1563de63045007c4a8d4eb7776dd6ec37992"
+locus = "In Matthaeum XXXVI §§1–3, NPNF I.10, lines 22531–22818"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "The volume credits George Prevost and M. B. Riddle at lines 145–157. The existing exact CCEL constituent edition lacks the structured translator required by the Catena. Multiple publications pin its descendants; their reviewed fingerprints require separate reconciliation before that shared edition changes."
+missing_criteria = ["reconcile-ccel-constituent-translation-credit-with-pinned-consumers"]
+scripture_extents = [{ token = "Matt", first_chapter = 11, first_verse = 1, last_chapter = 11, last_verse = 6 }]
+
+[[sources]]
+id = "chrysostom-matthew-37"
+binding_index = 22
+binding_sha256 = "c12bc4208183ff14bef46f9bc62bb1ea5803ac5a89c6ebc04d6639ac546353b1"
+source_id = "artifact.nicene-and-post-nicene-fathers.series-1-volume-10.ccel-web-2026-09-17.ccel-text-adb8f1c9"
+source_fingerprint = "sha256:0209917237dc0599614ab5b3a70d1563de63045007c4a8d4eb7776dd6ec37992"
+locus = "In Matthaeum XXXVII §§1–2, lemmata and argument, NPNF I.10 lines 23011–23138"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "The volume credits George Prevost and M. B. Riddle at lines 145–157. The existing exact CCEL constituent edition lacks the structured translator required by the Catena. Multiple publications pin its descendants; their reviewed fingerprints require separate reconciliation before that shared edition changes."
+missing_criteria = ["reconcile-ccel-constituent-translation-credit-with-pinned-consumers"]
+scripture_extents = [{ token = "Matt", first_chapter = 11, first_verse = 7, last_chapter = 11, last_verse = 11 }]
+
+[[sources]]
+id = "chrysostom-romans-27"
+binding_index = 23
+binding_sha256 = "7222bbcbbba8312faeb6605063f1519afead965e1391100ab62503623f7a4c8c"
+source_id = "artifact.nicene-and-post-nicene-fathers.series-1-volume-11.ccel-web-2026-09-17.ccel-text-8bdb50c6"
+source_fingerprint = "sha256:7d98baa780dd6a78202b5e9f7bd92f641eae103c1a9e2deb89f324578bc47cab"
+locus = "In Romanos 27, Rom 15:4–7"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The named verified passage preserves the identified exposition under its exact witness and canonical Scripture edge."
+passage_ids = ["passage.john-chrysostom.homilies-on-romans.ccel-web-2026-09-17.27.rom-15.4", "passage.john-chrysostom.homilies-on-romans.ccel-web-2026-09-17.27.rom-15.5", "passage.john-chrysostom.homilies-on-romans.ccel-web-2026-09-17.27.rom-15.6", "passage.john-chrysostom.homilies-on-romans.ccel-web-2026-09-17.27.rom-15.7"]
+
+[[sources]]
+id = "chrysostom-romans-28"
+binding_index = 23
+binding_sha256 = "7222bbcbbba8312faeb6605063f1519afead965e1391100ab62503623f7a4c8c"
+source_id = "artifact.nicene-and-post-nicene-fathers.series-1-volume-11.ccel-web-2026-09-17.ccel-text-8bdb50c6"
+source_fingerprint = "sha256:7d98baa780dd6a78202b5e9f7bd92f641eae103c1a9e2deb89f324578bc47cab"
+locus = "In Romanos 28, Rom 15:8–13"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The named verified passage preserves the identified exposition under its exact witness and canonical Scripture edge."
+passage_ids = ["passage.john-chrysostom.homilies-on-romans.ccel-web-2026-09-17.28.rom-15.8", "passage.john-chrysostom.homilies-on-romans.ccel-web-2026-09-17.28.rom-15.9", "passage.john-chrysostom.homilies-on-romans.ccel-web-2026-09-17.28.rom-15.10-12", "passage.john-chrysostom.homilies-on-romans.ccel-web-2026-09-17.28.rom-15.13"]
+
+[[sources]]
+id = "gregory-gospel-homily-6"
+binding_index = 24
+binding_sha256 = "cff52d68d8e2ca0a038f7173e2b970ef9cb0b97798930d8b5fe5ed9ff5e4c07d"
+source_id = "artifact.gregory-the-great.homiliae-in-evangelia.wikisource-web-2026-09-17.complete-extracted-text-dc25dd69"
+source_fingerprint = "sha256:dd03fd6ff09944af5ba01e741418ae3278e9bc68a08acb4d0cd4538129984eea"
+locus = "Homilia VI §§1–6, Latin text lines 66–74; lemma and station lines 63–65"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The named verified passage preserves the identified exposition under its exact witness and canonical Scripture edge."
+passage_ids = ["passage.gregory-the-great.homiliae-in-evangelia.wikisource-web-2026-09-17.6.1-6-matthew-11"]
+
+[[sources]]
+id = "augustine-psalm-49"
+binding_index = 25
+binding_sha256 = "0b669b962ca6f20d2969f410e3a992754f94aa18d512a1fd26cdb9cc7f904ea8"
+source_id = "artifact.augustine.enarrationes-in-psalmos.english-npnf8-ccel-web-2026-09-05.ccel-npnf108-text-d6841950"
+source_fingerprint = "sha256:0a8fd6a45c963c52d5c8d09497820cfb88e5bf59d3a86a8a573856782e822f37"
+locus = "NPNF Psalm 50, §§4–7 and 11–12 (Vulgate Psalm 49)"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The named verified passage preserves the identified exposition under its exact witness and canonical Scripture edge."
+passage_ids = ["passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-49-coxe-4-7", "passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-49-coxe-11-12"]
+
+[[sources]]
+id = "augustine-psalm-79"
+binding_index = 25
+binding_sha256 = "0b669b962ca6f20d2969f410e3a992754f94aa18d512a1fd26cdb9cc7f904ea8"
+source_id = "artifact.augustine.enarrationes-in-psalmos.english-npnf8-ccel-web-2026-09-05.ccel-npnf108-text-d6841950"
+source_fingerprint = "sha256:0a8fd6a45c963c52d5c8d09497820cfb88e5bf59d3a86a8a573856782e822f37"
+locus = "NPNF Psalm 80, §§1–3 (Vulgate Psalm 79)"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The named verified passage preserves the identified exposition under its exact witness and canonical Scripture edge."
+passage_ids = ["passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-79-coxe-1", "passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-79-coxe-2", "passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-79-coxe-3"]
+
+[[sources]]
+id = "augustine-psalm-84"
+binding_index = 25
+binding_sha256 = "0b669b962ca6f20d2969f410e3a992754f94aa18d512a1fd26cdb9cc7f904ea8"
+source_id = "artifact.augustine.enarrationes-in-psalmos.english-npnf8-ccel-web-2026-09-05.ccel-npnf108-text-d6841950"
+source_fingerprint = "sha256:0a8fd6a45c963c52d5c8d09497820cfb88e5bf59d3a86a8a573856782e822f37"
+locus = "NPNF Psalm 85, §§5–6 (Vulgate Psalm 84)"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The named verified passage preserves the identified exposition under its exact witness and canonical Scripture edge."
+passage_ids = ["passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-84-coxe-6", "passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-84-coxe-5"]
+
+[[sources]]
+id = "augustine-psalm-121"
+binding_index = 25
+binding_sha256 = "0b669b962ca6f20d2969f410e3a992754f94aa18d512a1fd26cdb9cc7f904ea8"
+source_id = "artifact.augustine.enarrationes-in-psalmos.english-npnf8-ccel-web-2026-09-05.ccel-npnf108-text-d6841950"
+source_fingerprint = "sha256:0a8fd6a45c963c52d5c8d09497820cfb88e5bf59d3a86a8a573856782e822f37"
+locus = "NPNF Psalm 122, §§1–4 (Vulgate Psalm 121)"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The named verified passage preserves the identified exposition under its exact witness and canonical Scripture edge."
+passage_ids = ["passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-121-coxe-1-2", "passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-121-coxe-3", "passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-121-coxe-4"]
+
+[[sources]]
+id = "augustine-trinity-missions"
+binding_index = 26
+binding_sha256 = "1121ef88703b627b7de89e814633e61becbca52e8c18cff8cf8b95e737f29018"
+source_id = "artifact.augustine.de-trinitate.1887-haddan-english-web-2026-09-29.complete-page-text-07b2f4f0"
+source_fingerprint = "sha256:fdaf226e939cedaac6a306b7a55acd6578946135ecf5251e8e0028176e237aaf"
+locus = "De Trinitate III, preface §3 (Haddan), recapitulation before chapter 1"
+relationship = "doctrinal-illumination"
+disposition = "deferred"
+reason = "The preface recapitulates a previous argument by combining several Johannine and other biblical allusions. It illuminates divine missions in the Preface. No single governing lemmatic range has been established for the paragraph."
+missing_criteria = ["scripture-extent"]
+scripture_extents = []
+
+[[sources]]
+id = "bellarmine-psalm-49"
+binding_index = 27
+binding_sha256 = "543307bc1aba71a1d916c16f75a1f2ffae49df7a3a48c07d04cef233219e62cf"
+source_id = "artifact.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.historical-text-357551e1"
+source_fingerprint = "sha256:85b019a495120f1320c91743bdd127eef0ccb54126e0247bcb0298f9fb7c3344"
+locus = "Explanatio in Psalmos, Psalm 49, O’Sullivan explanations 2, 3 and 5"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The named verified passage preserves the identified exposition under its exact witness and canonical Scripture edge."
+passage_ids = ["passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-49-verses-2-3", "passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-49-verse-5"]
+
+[[sources]]
+id = "bellarmine-psalm-79"
+binding_index = 27
+binding_sha256 = "543307bc1aba71a1d916c16f75a1f2ffae49df7a3a48c07d04cef233219e62cf"
+source_id = "artifact.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.historical-text-357551e1"
+source_fingerprint = "sha256:85b019a495120f1320c91743bdd127eef0ccb54126e0247bcb0298f9fb7c3344"
+locus = "Explanatio in Psalmos, Psalm 79, O’Sullivan explanations 1, read within the continuous explanations 1–3"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The named verified passage preserves the identified exposition under its exact witness and canonical Scripture edge."
+passage_ids = ["passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-79-verses-2-4"]
+
+[[sources]]
+id = "bellarmine-psalm-84"
+binding_index = 27
+binding_sha256 = "543307bc1aba71a1d916c16f75a1f2ffae49df7a3a48c07d04cef233219e62cf"
+source_id = "artifact.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.historical-text-357551e1"
+source_fingerprint = "sha256:85b019a495120f1320c91743bdd127eef0ccb54126e0247bcb0298f9fb7c3344"
+locus = "Explanatio in Psalmos, Psalm 84, O’Sullivan explanations 6–7"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The named verified passage preserves the identified exposition under its exact witness and canonical Scripture edge."
+passage_ids = ["passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-84-verse-8", "passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-84-verse-7"]
+
+[[sources]]
+id = "bellarmine-psalm-121"
+binding_index = 27
+binding_sha256 = "543307bc1aba71a1d916c16f75a1f2ffae49df7a3a48c07d04cef233219e62cf"
+source_id = "artifact.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.historical-text-357551e1"
+source_fingerprint = "sha256:85b019a495120f1320c91743bdd127eef0ccb54126e0247bcb0298f9fb7c3344"
+locus = "Explanatio in Psalmos, Psalm 121, O’Sullivan explanations 1"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The named verified passage preserves the identified exposition under its exact witness and canonical Scripture edge."
+passage_ids = ["passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-121-verse-1"]
+
+[[sources]]
+id = "aquinas-romans-15"
+binding_index = 28
+binding_sha256 = "cb76d051bd3faee472d5aab298738b141215867942d60069b42df5b2d1d0133a"
+source_id = "artifact.thomas-aquinas.super-romanos.2026-11-22-corpus-thomisticum.chapters-12-16-1c3db878"
+source_fingerprint = "sha256:45760102c36687e07084712fb8d9f29daf6e5f10f078af15c4bc4f123374a57d"
+locus = "Super Romanos, cap. 15, lect. 1, §86228, from the strong bearing the weak through the prayer for hope"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "The Corpus Thomisticum HTML is a modern digital editorial witness with unresolved rights. Larcher’s 2012 English edition is cataloged; its modern translation has no established redistribution grant."
+missing_criteria = ["redistributable-witness-for-this-lecture"]
+scripture_extents = [{ token = "Rom", first_chapter = 15, first_verse = 1, last_chapter = 15, last_verse = 13 }]
+
+[[sources]]
+id = "aquinas-isaiah-30"
+binding_index = 29
+binding_sha256 = "c3350a7df6f767040243f8bc3c76a130f55b9d8d925f77eb35d01f00b729d5ab"
+source_id = "artifact.thomas-aquinas.expositio-super-isaiam-ad-litteram.latin-corpusthomisticum-web-2026-10-06.aquinas-isaiah-html-0ecdbd2b"
+source_fingerprint = "sha256:b0014250644ae2ea1994e763e6b0bf76484ecb81402f0c4e302549e5edb01fb7"
+locus = "Super Isaiam, cap. 30, §84990, Et auditam and the punishment of Assur"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "This held Latin is a restricted Corpus Thomisticum presentation. The historical Parma edition is cataloged separately. Its paragraph at this address has not been collated as an alternate controller."
+missing_criteria = ["redistributable-verified-latin-controller"]
+scripture_extents = [{ token = "Is", first_chapter = 30, first_verse = 30, last_chapter = 30, last_verse = 33 }]
+
+[[sources]]
+id = "jerome-isaiah-book-10"
+binding_index = 30
+binding_sha256 = "dc9e28232f0798bdaf16db003a3cb7ef7f569660670fc6b554aa80013f564547"
+source_id = "artifact.jerome.commentarii-in-isaiam.dco-latin-pars-3-2026-10-13.jerome-isaiah3-269d035c"
+source_fingerprint = "sha256:036dc1c8b08767d2097fba214aeb1f9e977e9012d34d311cfecd9268db740053"
+locus = "In Isaiam X, Pars 3, pp. 2–7, on Isa 30:27–33"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "The exact digital typesetting has no established distribution grant or identified underlying historical printing. The hash establishes the consulted delivery; it supplies neither a cleared text nor a control for a new English translation."
+missing_criteria = ["identified-redistributable-edition"]
+scripture_extents = [{ token = "Is", first_chapter = 30, first_verse = 27, last_chapter = 30, last_verse = 33 }]
+
+[[sources]]
+id = "irenaeus-anf-baruch"
+binding_index = 31
+binding_sha256 = "33a9fcb139342ff3485e1171f4f65531b5840507d1d160133dca9ba06c9e56f2"
+source_id = "artifact.ante-nicene-fathers.volume-1.ccel-web-2026-10-13.ccel-text-ee9c7f0a"
+source_fingerprint = "sha256:55185d261b4711561d2908f7ad9d4398cd02feb77eac70722120ef8090518990"
+locus = "Against Heresies V.35.1–2, CCEL lines 54265–54359; compare note 4770"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "The historical volume’s introduction credits Roberts for Books I–II and Rambaut for portions of III–IV. It leaves the translator of Book V unassigned. The complete English anthology is retained, but its editors and a distinct New Advent revision do not establish the voice of this particular constituent."
+missing_criteria = ["document-ccel-book-v-translation-attribution"]
+scripture_extents = [{ token = "Bar", first_chapter = 4, first_verse = 36, last_chapter = 5, last_verse = 9 }]
+
+[[sources]]
+id = "anthony-advent-2-prologue"
+binding_index = 32
+binding_sha256 = "19a1d86f81778db9d80ac0650c8f2d406e99727de2261ddc1a25198b62d20724"
+source_id = "artifact.anthony-of-padua.sermons-for-sundays-and-festivals.2026-09-05-spilsbury-hosted-compilation.compilation-pdf-3699ff43"
+source_fingerprint = "sha256:533c8a3b3ee1941ebfb0aeb49fce670f1f4920f455bfe2326f6fdb23ba7471e2"
+locus = "Second Sunday in Advent, §1, Isaiah 52:2"
+relationship = "analogue"
+disposition = "deferred"
+reason = "Spilsbury’s controlled modern translation cannot be redistributed. The registered Latin critical-apparatus holdings cover other Sundays."
+missing_criteria = ["redistributable-advent-ii-latin-or-english-witness"]
+scripture_extents = [{ token = "Is", first_chapter = 52, first_verse = 2, last_chapter = 52, last_verse = 2 }]
+
+[[sources]]
+id = "anthony-advent-2-lessons"
+binding_index = 32
+binding_sha256 = "19a1d86f81778db9d80ac0650c8f2d406e99727de2261ddc1a25198b62d20724"
+source_id = "artifact.anthony-of-padua.sermons-for-sundays-and-festivals.2026-09-05-spilsbury-hosted-compilation.compilation-pdf-3699ff43"
+source_fingerprint = "sha256:533c8a3b3ee1941ebfb0aeb49fce670f1f4920f455bfe2326f6fdb23ba7471e2"
+locus = "Second Sunday in Advent §§2–3, 12–15, 20, on the envoys, healings and praise of John, the Introit, and reciprocal welcome"
+relationship = "liturgical-commentary"
+disposition = "deferred"
+reason = "The complete Spilsbury compilation supplies this reading, with its Sunday divisions. No grant for its English prose was found."
+missing_criteria = ["redistributable-advent-ii-latin-or-english-witness"]
+scripture_extents = [{ token = "Matt", first_chapter = 11, first_verse = 2, last_chapter = 11, last_verse = 10 }, { token = "Rom", first_chapter = 15, first_verse = 4, last_chapter = 15, last_verse = 13 }, { token = "Is", first_chapter = 30, first_verse = 30, last_chapter = 30, last_verse = 30 }]
+
+[[sources]]
+id = "gueranger-advent-2-ocr"
+binding_index = 33
+binding_sha256 = "fa5263728362eb5849a4a9ed75427fa81fdc411fe99a30d0539407f5486b059f"
+source_id = "artifact.prosper-gueranger.the-liturgical-year.english-duffy-1870-volume-1.ia-djvu-text-45b59caa"
+source_fingerprint = "sha256:1d8034d8c49335cfa0b95c6473da3bab76378c97bf83cf22648ab1410635864c"
+locus = "Advent, Second Sunday, pp. 165, 169–175: the station and the introductions to the chants, lessons and prayers"
+relationship = "liturgical-commentary"
+disposition = "deferred"
+reason = "The series identity names Guéranger and continuators with French and English work languages. It cannot distinguish Guéranger’s French voice in this volume from Shepherd’s English. On pp. 169–170 the introduction expounds the Shepherd’s care for each sheep (Ps 79:2a). On p. 172 the introduction announces the Messiah’s manifestation in Jerusalem (Ps 49:2–3a). The English ‘by sacrifice’ in v. 5 belongs to the printed Gradual, and Ps 121:1 to the printed Alleluia. The two-column OCR also interleaves the source and translation."
+missing_criteria = ["resolve-volume-specific-author-and-translation-voice", "collate-two-column-ocr"]
+scripture_extents = [{ token = "Is", first_chapter = 30, first_verse = 30, last_chapter = 30, last_verse = 30 }, { token = "Ps", first_chapter = 79, first_verse = 2, last_chapter = 79, last_verse = 2 }, { token = "Ps", first_chapter = 49, first_verse = 2, last_chapter = 49, last_verse = 3 }, { token = "Rom", first_chapter = 15, first_verse = 4, last_chapter = 15, last_verse = 13 }, { token = "Matt", first_chapter = 11, first_verse = 2, last_chapter = 11, last_verse = 10 }, { token = "Ps", first_chapter = 84, first_verse = 7, last_chapter = 84, last_verse = 8 }, { token = "Bar", first_chapter = 4, first_verse = 36, last_chapter = 4, last_verse = 36 }, { token = "Bar", first_chapter = 5, first_verse = 5, last_chapter = 5, last_verse = 5 }]
+
+[[sources]]
+id = "gueranger-advent-2-ocr-printed-chants"
+binding_index = 33
+binding_sha256 = "fa5263728362eb5849a4a9ed75427fa81fdc411fe99a30d0539407f5486b059f"
+source_id = "artifact.prosper-gueranger.the-liturgical-year.english-duffy-1870-volume-1.ia-djvu-text-45b59caa"
+source_fingerprint = "sha256:1d8034d8c49335cfa0b95c6473da3bab76378c97bf83cf22648ab1410635864c"
+locus = "Advent, Second Sunday, printed p. 172, Gradual and Alleluia, Latin and English columns (Vulgate Ps 49:2–3a, 5 and Ps 121:1)"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The parallel columns supply the sung texts. The digitized text interleaves their lines. The facsimile establishes the English rendering of the covenant in Ps 49:5 and the invitation in Ps 121:1."
+
+[[sources]]
+id = "encyclopedia-isaias"
+binding_index = 34
+binding_sha256 = "8d73ec153df0b2d6e8f4b7b2965abb33ac33868d782b063f3d7630ea189e577b"
+source_id = "artifact.catholic-encyclopedia.volume-8.new-york-1910.newadvent-08179b-d4ee13fd-article-text"
+source_fingerprint = "sha256:f4d698ee3bc68e9257a7106cb2a663c8b5a4d2c78d05e3b3ad9cc535e938c5c8"
+locus = "Souvay, Isaias, Life and times; historical article-text line 11"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The historical reference article supplies a chronology hypothesis or contextual judgment for the orientation table."
+
+[[sources]]
+id = "encyclopedia-paul"
+binding_index = 35
+binding_sha256 = "813b32b4e6c04a9692482cfde8ce1d45a1730e4b295e8ef5d155f61f8a11c4e1"
+source_id = "artifact.catholic-encyclopedia.volume-11.new-york-1911.newadvent-11567b-bff0dda8-article-text"
+source_fingerprint = "sha256:83263e9b6b864dbc2776538285f276ac7740d8e39098d077148ce421ca998f4f"
+locus = "St. Paul, chronological tables; historical article-text line 45"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The historical reference article supplies a chronology hypothesis or contextual judgment for the orientation table."
+
+[[sources]]
+id = "encyclopedia-ephesians"
+binding_index = 36
+binding_sha256 = "c6edf37150cd73639c916c12c331c969ff1ea84057cfe5e373907fcd48f94ef9"
+source_id = "artifact.catholic-encyclopedia.volume-5.new-york-1909.newadvent-05485a-66d722ae-article-text"
+source_fingerprint = "sha256:1f1fff0c74949e159b7c41798a891333e64322a070bdbc6ded225800858f1456"
+locus = "Epistle to the Ephesians, dating relative to Romans; historical article-text line 69"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The historical reference article supplies a chronology hypothesis or contextual judgment for the orientation table."
+
+[[sources]]
+id = "encyclopedia-general-chronology"
+binding_index = 37
+binding_sha256 = "630f2a5433b8e3c71e1ec1e9591164ad052a4af54c9eff2fc1762fe1f2816d0a"
+source_id = "artifact.catholic-encyclopedia.volume-3.new-york-1908.newadvent-03738a-5eb03e5b-article-text"
+source_fingerprint = "sha256:f05c8e31ca06decdffb3ed7f5260eb25a1908d50ba9984368d7937e7044f6edf"
+locus = "Chronology, General, Christian Era; historical article-text line 33"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "A checked proposal for the year of Christ’s birth. It supplies no date for the Gradual."
+
+[[sources]]
+id = "encyclopedia-life-of-christ"
+binding_index = 38
+binding_sha256 = "1d881a55dd448a5f6040c63934ff377e64fc5b4bc41a86b30be31aff798461ae"
+source_id = "artifact.catholic-encyclopedia.volume-3.new-york-1908.newadvent-03731a-f5f96f04-article-text"
+source_fingerprint = "sha256:f8dd64daaeb2a33bcb9843f89a3b9572d7dda801f56a3c8092c534c536cc7eed"
+locus = "Chronology of the Life of Jesus Christ, the Nativity; historical article-text line 191"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "A checked proposal for the year of Christ’s birth. It supplies no date for the Gradual."
+
+[[sources]]
+id = "encyclopedia-matthew"
+binding_index = 39
+binding_sha256 = "122464d829dc467c20ebf74f20e8040b3b51dd9bd13df5f2b19209e993f27b2e"
+source_id = "artifact.catholic-encyclopedia.volume-10.new-york-1911.newadvent-10057a-e7b6ccef-article-text"
+source_fingerprint = "sha256:a5698ebe70292d9dc1c32df2c8cc440778cb8d0dc2f840f11d127482a4c4d5dd"
+locus = "Gospel of St. Matthew, date of composition; historical article-text line 201"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The historical reference article supplies a chronology hypothesis or contextual judgment for the orientation table."
+
+[[sources]]
+id = "encyclopedia-synoptics"
+binding_index = 40
+binding_sha256 = "bee23971707f76785114d87cdeed726c38b5a3afb9ea70ac156feeb61285412b"
+source_id = "artifact.catholic-encyclopedia.volume-14.new-york-1912.newadvent-14530a-0a19aa2c-article-text"
+source_fingerprint = "sha256:0a5a9e3b92db7d3a9953343ff8b1a04ec7baa2a01adbf31eadc28dc4e8f410d4"
+locus = "Synoptics, date of the first Gospel; historical article-text line 29"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The historical reference article supplies a chronology hypothesis or contextual judgment for the orientation table."
+
+[[sources]]
+id = "encyclopedia-psalms"
+binding_index = 41
+binding_sha256 = "3b9b8884d92625c39ee5338470d86bab82a964c0a133a703502df77307ba33cd"
+source_id = "artifact.catholic-encyclopedia.volume-12.new-york-1911.newadvent-12533a-cb9d9a25-article-text"
+source_fingerprint = "sha256:fb390d86dc25dc07c596f9fc077086505507490f09a054b5a5c25ff17ab4c7f7"
+locus = "Psalms, sons of Korah (article-text line 176) and the psalm-wide list concerning the Messiah’s coming (line 303)"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Drum dates the Korahite collection and lists Psalm 49 among psalms of the Messiah’s coming. His list identifies neither the particular verse nor the Nativity as its dated subject."
+
+[[sources]]
+id = "gueranger-advent-2-facsimile"
+binding_index = 42
+binding_sha256 = "a31e7df0dc5b98782783036799177eaa087072c46415a80949699ffaf0636af3"
+source_id = "artifact.prosper-gueranger.the-liturgical-year.english-duffy-1870-volume-1.ia-pdf-b1dac6bc"
+source_fingerprint = "sha256:da20f977d1d327a787b47a811a4913a4bdaa07e3a70a45a178d74eadf2add4bc"
+locus = "Advent, Second Sunday, pp. 165, 169–175: the station and the introductions to the chants, lessons and prayers"
+relationship = "liturgical-commentary"
+disposition = "deferred"
+reason = "The series identity names Guéranger and continuators with French and English work languages. It cannot distinguish Guéranger’s French voice in this volume from Shepherd’s English. On pp. 169–170 the introduction expounds the Shepherd’s care for each sheep (Ps 79:2a). On p. 172 the introduction announces the Messiah’s manifestation in Jerusalem (Ps 49:2–3a). The English ‘by sacrifice’ in v. 5 belongs to the printed Gradual, and Ps 121:1 to the printed Alleluia."
+missing_criteria = ["resolve-volume-specific-author-and-translation-voice"]
+scripture_extents = [{ token = "Is", first_chapter = 30, first_verse = 30, last_chapter = 30, last_verse = 30 }, { token = "Ps", first_chapter = 79, first_verse = 2, last_chapter = 79, last_verse = 2 }, { token = "Ps", first_chapter = 49, first_verse = 2, last_chapter = 49, last_verse = 3 }, { token = "Rom", first_chapter = 15, first_verse = 4, last_chapter = 15, last_verse = 13 }, { token = "Matt", first_chapter = 11, first_verse = 2, last_chapter = 11, last_verse = 10 }, { token = "Ps", first_chapter = 84, first_verse = 7, last_chapter = 84, last_verse = 8 }, { token = "Bar", first_chapter = 4, first_verse = 36, last_chapter = 4, last_verse = 36 }, { token = "Bar", first_chapter = 5, first_verse = 5, last_chapter = 5, last_verse = 5 }]
+
+[[sources]]
+id = "gueranger-advent-2-facsimile-printed-chants"
+binding_index = 42
+binding_sha256 = "a31e7df0dc5b98782783036799177eaa087072c46415a80949699ffaf0636af3"
+source_id = "artifact.prosper-gueranger.the-liturgical-year.english-duffy-1870-volume-1.ia-pdf-b1dac6bc"
+source_fingerprint = "sha256:da20f977d1d327a787b47a811a4913a4bdaa07e3a70a45a178d74eadf2add4bc"
+locus = "Advent, Second Sunday, printed p. 172, Gradual and Alleluia, Latin and English columns (Vulgate Ps 49:2–3a, 5 and Ps 121:1); p. 174, Offertory (Ps 84:7–8)"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The English Gradual renders the covenant in Ps 49:5 as made ‘by sacrifice’. The following Alleluia gives the invitation of Ps 121:1. Both belong to the chant translation printed opposite the Latin. In the Latin column on p. 174 the Offertory reads tu convertens vivificabis nos."
+
+[[sources]]
+id = "icrsp-ordo-december-6"
+binding_index = 43
+binding_sha256 = "e7f6f1d243dcb689d4452bf46d65ca61bf70f21b0729b39dfc440e11f9e8502b"
+source_id = "artifact.icrsp-france.ordo.2026-11-29-web.ordo-f65061d6"
+source_fingerprint = "sha256:66a21b94c634fdbadf2db3e78c546460092a5d58dd90143204df7549294c209c"
+locus = "entry j2026-12-06 and First Vespers preceding"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "French institutional calendar corroboration for the occurrence, including its district-specific papal prayer."
+
+[[sources]]
+id = "irenaeus-new-advent-baruch"
+binding_index = 44
+binding_sha256 = "02dbc96ca1b37a15076ba1eaad44f811ce1031ade12c82e3d8730d5931b9838b"
+source_id = "artifact.irenaeus.adversus-haereses.2026-11-29-new-advent.book-5-chapter-35-4dda7923"
+source_fingerprint = "sha256:a1d669d48a0aef546e99e63b27c7dbfc4c5ccd82f88e7a372e1e1431a069eb1b"
+locus = "Against Heresies V.35.1–2 (New Advent, complete chapter and attribution footer)"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "Kevin Knight’s modified digital translation is a separate exact witness to the Baruch quotation. Its site offers no affirmative distribution basis for that revision."
+missing_criteria = ["redistribution-rights-for-revised-translation"]
+scripture_extents = [{ token = "Bar", first_chapter = 4, first_verse = 36, last_chapter = 5, last_verse = 9 }]
+
+[[sources]]
+id = "nabre-psalms-introduction"
+binding_index = 45
+binding_sha256 = "34782b54e9ab173cec3934a578e47611e84bb6fa2e7cf5d2b699247ed3a51af9"
+source_id = "artifact.united-states-conference-of-catholic-bishops.new-american-bible-revised-edition.2026-11-29-usccb-web.psalms-introduction-43c6286a"
+source_fingerprint = "sha256:202c82af79539d133f8323f864a85bb3498684fc6ec0fe07addd05570c45af0c"
+locus = "superscriptions, no individual secure date and pre-Maccabean limit"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The introduction dates the Psalter’s general horizon and discusses the limitations of individual dating."
+
+[[sources]]
+id = "nabre-baruch-introduction"
+binding_index = 46
+binding_sha256 = "2f3b5635287d7d09a9c1409a912fe0c2e1faa31df169f2786a5241716ed82b13"
+source_id = "artifact.united-states-conference-of-catholic-bishops.new-american-bible-revised-edition.2026-11-29-usccb-web.baruch-introduction-0079ac6e"
+source_fingerprint = "sha256:5e8e79e90ddd1d51a4709b468e0b723e91bc00ac29a389c471f204082cd2aa44"
+locus = "opening paragraph on Babylonian setting and final editorial horizon"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The introduction distinguishes the fictional Babylonian setting from the proposed date of final editing."
+
+[[sources]]
+id = "jerome-isaiah-pars-2-extent"
+binding_index = 47
+binding_sha256 = "2c718f161a5f102daf715107f1f5c327cc17a10d7cdfa386a6a05d90b9b27d39"
+source_id = "artifact.jerome.commentarii-in-isaiam.2026-11-29-dco-latin-pars-2.pars-2-bdd69c9a"
+source_fingerprint = "sha256:f402f0951ac90a787a911011f3e0d1d2a3f51fa919250856292db191783c5128"
+locus = "DCO Pars 2, opening page on Isaiah 21:1, final page 236 before Pars 3"
+relationship = "direct-exegesis"
+disposition = "rejected"
+reason = "This volume ends before the lemma on Isaiah 30:30. The opening and closing pages establish only that the candidate fails for this verse; the separate Pars 3 witness contains its exposition."
+missing_criteria = ["candidate-does-not-contain-target-locus"]
+scripture_extents = [{ token = "Is", first_chapter = 30, first_verse = 30, last_chapter = 30, last_verse = 30 }]
+
+[[sources]]
+id = "gregory-bute-lesson-7"
+binding_index = 48
+binding_sha256 = "14a288a7dcf6e126d3d27e37ab85953f10a5c613ec3df586313114f5e6feec26"
+source_id = "passage.gregory-the-great.homiliae-in-evangelia.1908-bute-winter.advent-2-lesson-7"
+source_fingerprint = "sha256:4216d95feb0abf2ba2969919912f2fe164acb74ae763419529176a20ef6d0f93"
+locus = "Bute, Winter, p. 229, Advent II, Mattins lesson 7; excerpt of Gregory VI §1"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The named verified passage preserves the identified exposition under its exact witness and canonical Scripture edge."
+passage_ids = ["passage.gregory-the-great.homiliae-in-evangelia.1908-bute-winter.advent-2-lesson-7"]
+
+[[sources]]
+id = "gregory-bute-lesson-8"
+binding_index = 49
+binding_sha256 = "ed0072ceaf949119a5e9b37433d76553afcf17474d0dcb1dfaedec5a552ad347"
+source_id = "passage.gregory-the-great.homiliae-in-evangelia.1908-bute-winter.advent-2-lesson-8"
+source_fingerprint = "sha256:65837fa68c97e804b1c4be4130529b401b9f3c3431d66ee84c11d9ae79fac754"
+locus = "Bute, Winter, p. 229, Advent II, Mattins lesson 8; excerpt of Gregory VI §1"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The named verified passage preserves the identified exposition under its exact witness and canonical Scripture edge."
+passage_ids = ["passage.gregory-the-great.homiliae-in-evangelia.1908-bute-winter.advent-2-lesson-8"]
+
+[[sources]]
+id = "bellarmine-duffy-print-comparison"
+binding_index = 50
+binding_sha256 = "fd17151096ada61ba2fea8f54eef1d6c1e24045d89cce39a661e5d73f7a36c00"
+source_id = "artifact.robert-bellarmine.commentary-on-the-book-of-psalms.osullivan-duffy-1866.commons-ia-facsimile-78b290d4"
+source_fingerprint = "sha256:6221c39e003611f5ca8e53a39ee29224a806934ad8bbe85d5bf3d122911a1ac6"
+locus = "Psalms 49, 84 and 121, PDF pp. 162–163, 267, 408–409"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The facsimile’s text layer supplies print locations and a check on the sequence of the historical English paragraphs. The separately registered digital text controls the admitted fragments."
+
+[[sources]]
+id = "oxford-catena-gregory-matthew-11-7"
+binding_index = 51
+binding_sha256 = "ca48daed8ad5d81dfd2926b7653fd2bd899cab8e15c1ae5ffcfbb453f280b6b7"
+source_id = "passage.thomas-aquinas.catena-aurea-in-matthaeum.1842-english-oxford-ccel.gregory-on-matthew-11-7"
+source_fingerprint = "sha256:4318248a7b33313117a2be009b9017ff9125131cf13c174843672ed6140749b3"
+locus = "Matthew 11:7, Gregory (Hom. in Ev. 6.2, as the CCEL label reads Greg., Hom in Ev. vi. 2)"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "The exact CCEL passage already has a compiler-owned Catena edge and explicitly records inspection only. Its verified state has not been established for this handoff. The reader can consult the complete Latin homily and the separately attested Bute excerpts."
+missing_criteria = ["verified-constituent-passage-and-edition-control"]
+scripture_extents = [{ token = "Matt", first_chapter = 11, first_verse = 7, last_chapter = 11, last_verse = 7 }]
+
+[[sources]]
+id = "oxford-catena-gregory-matthew-11-9"
+binding_index = 52
+binding_sha256 = "554860611a734edf32de24dfe4975736f6f83fd5fb45ebdd21d7eb001a553e04"
+source_id = "passage.thomas-aquinas.catena-aurea-in-matthaeum.1842-english-oxford-ccel.gregory-on-matthew-11-9"
+source_fingerprint = "sha256:bcfd6f4bbebfd53ba0575adc151bd4cadcc8582f97feb1ed615c613962e15b17"
+locus = "Matthew 11:9, Gregory (Hom. in Ev. 6.5, as the CCEL label reads Greg, Hom. in Ev., vi. 5)"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "The exact CCEL passage already has a compiler-owned Catena edge and explicitly records inspection only. Its verified state has not been established for this handoff. The reader can consult the complete Latin homily and the separately attested Bute excerpts."
+missing_criteria = ["verified-constituent-passage-and-edition-control"]
+scripture_extents = [{ token = "Matt", first_chapter = 11, first_verse = 9, last_chapter = 11, last_verse = 9 }]

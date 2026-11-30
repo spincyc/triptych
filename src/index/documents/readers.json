@@ -1,5 +1,5 @@
 {
- "generation_commit": "0d7b6b63a5ccbfc355fa0811c980e7955323b560",
+ "generation_commit": "fb75fca1c91574035d2e50a0445da45391350936",
  "readers": {
   "claude/articles/canon-law/clerical-celibacy-chastity-and-continence": {
    "canonical": "articles/canon-law/clerical-celibacy-chastity-and-continence",
@@ -5131,6 +5131,53 @@
    "source_format": "latex",
    "title": "The Holy Rosary: Form, Mysteries, History, and Teaching"
   },
+  "gemini/articles/canon-law/natural-positive-divine-human-law": {
+   "canonical": "articles/canon-law/natural-positive-divine-human-law",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gemini/articles/canon-law/natural-positive-divine-human-law"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "contents": true,
+    "document": "articles/canon-law/natural-positive-divine-human-law",
+    "eligibility": "eligible",
+    "record_type": "web-edition",
+    "reviewed": "2026-11-28",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gemini/articles/canon-law/natural-positive-divine-human-law/generation-metadata.tex",
+    "src/gemini/articles/canon-law/natural-positive-divine-human-law/main.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gemini/articles/canon-law/natural-positive-divine-human-law",
+    "src/common"
+   ],
+   "document": "articles/canon-law/natural-positive-divine-human-law",
+   "edition": "main",
+   "entrypoint": "src/gemini/articles/canon-law/natural-positive-divine-human-law/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gemini/articles/canon-law/natural-positive-divine-human-law",
+   "kind": "article-canon-law",
+   "provider": "gemini",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Natural and Positive, Divine and Human Law"
+  },
   "gemini/articles/faith/against-the-instrumentalists": {
    "canonical": "articles/faith/against-the-instrumentalists",
    "command": [
@@ -5554,6 +5601,53 @@
    "source_format": "latex",
    "title": "Reading Metaphysics: How to Follow an Argument in Aristotle and St. Thomas Aquinas"
   },
+  "gemini/articles/faith/that-great-and-terrible-commerce": {
+   "canonical": "articles/faith/that-great-and-terrible-commerce",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gemini/articles/faith/that-great-and-terrible-commerce"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "contents": true,
+    "document": "articles/faith/that-great-and-terrible-commerce",
+    "eligibility": "eligible",
+    "record_type": "web-edition",
+    "reviewed": "2026-11-29",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gemini/articles/faith/that-great-and-terrible-commerce/generation-metadata.tex",
+    "src/gemini/articles/faith/that-great-and-terrible-commerce/main.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gemini/articles/faith/that-great-and-terrible-commerce",
+    "src/common"
+   ],
+   "document": "articles/faith/that-great-and-terrible-commerce",
+   "edition": "main",
+   "entrypoint": "src/gemini/articles/faith/that-great-and-terrible-commerce/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gemini/articles/faith/that-great-and-terrible-commerce",
+   "kind": "article-faith",
+   "provider": "gemini",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "That Great and Terrible Commerce"
+  },
   "gemini/articles/faith/the-due-return": {
    "canonical": "articles/faith/the-due-return",
    "command": [
@@ -5789,6 +5883,194 @@
    "source_format": "latex",
    "title": "Pope Saint Gregory the Great: Monk, Pastor, and Consul of God"
   },
+  "gemini/devotions/novenas/00-ascension-to-pentecost": {
+   "canonical": "devotions/novenas/00-ascension-to-pentecost",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gemini/devotions/novenas/00-ascension-to-pentecost"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "contents": true,
+    "document": "devotions/novenas/00-ascension-to-pentecost",
+    "eligibility": "eligible",
+    "record_type": "web-edition",
+    "reviewed": "2026-11-28",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gemini/devotions/novenas/00-ascension-to-pentecost/generation-metadata.tex",
+    "src/gemini/devotions/novenas/00-ascension-to-pentecost/main.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gemini/devotions/novenas/00-ascension-to-pentecost",
+    "src/common"
+   ],
+   "document": "devotions/novenas/00-ascension-to-pentecost",
+   "edition": "main",
+   "entrypoint": "src/gemini/devotions/novenas/00-ascension-to-pentecost/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gemini/devotions/novenas/00-ascension-to-pentecost",
+   "kind": "novena",
+   "provider": "gemini",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "The First Novena: From Ascension to Pentecost"
+  },
+  "gemini/devotions/novenas/00-ascension-to-pentecost-daily-prayer": {
+   "canonical": "devotions/novenas/00-ascension-to-pentecost-daily-prayer",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gemini/devotions/novenas/00-ascension-to-pentecost-daily-prayer"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "contents": true,
+    "document": "devotions/novenas/00-ascension-to-pentecost-daily-prayer",
+    "eligibility": "eligible",
+    "record_type": "web-edition",
+    "reviewed": "2026-11-28",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gemini/devotions/novenas/00-ascension-to-pentecost-daily-prayer/generation-metadata.tex",
+    "src/gemini/devotions/novenas/00-ascension-to-pentecost-daily-prayer/main.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gemini/devotions/novenas/00-ascension-to-pentecost-daily-prayer",
+    "src/common"
+   ],
+   "document": "devotions/novenas/00-ascension-to-pentecost-daily-prayer",
+   "edition": "main",
+   "entrypoint": "src/gemini/devotions/novenas/00-ascension-to-pentecost-daily-prayer/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gemini/devotions/novenas/00-ascension-to-pentecost-daily-prayer",
+   "kind": "novena-companion",
+   "provider": "gemini",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "The First Novena: From Ascension to Pentecost — Daily Prayer Book"
+  },
+  "gemini/history/biblical-translations/01-septuagint": {
+   "canonical": "history/biblical-translations/01-septuagint",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gemini/history/biblical-translations/01-septuagint"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "contents": true,
+    "document": "history/biblical-translations/01-septuagint",
+    "eligibility": "eligible",
+    "record_type": "web-edition",
+    "reviewed": "2026-11-28",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gemini/history/biblical-translations/01-septuagint/generation-metadata.tex",
+    "src/gemini/history/biblical-translations/01-septuagint/main.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gemini/history/biblical-translations/01-septuagint",
+    "src/common"
+   ],
+   "document": "history/biblical-translations/01-septuagint",
+   "edition": "main",
+   "entrypoint": "src/gemini/history/biblical-translations/01-septuagint/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gemini/history/biblical-translations/01-septuagint",
+   "kind": "history-translation",
+   "provider": "gemini",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "The Septuagint: From the Greek Torah of Alexandria to the Church's Old Testament"
+  },
+  "gemini/history/biblical-translations/02-vulgate": {
+   "canonical": "history/biblical-translations/02-vulgate",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gemini/history/biblical-translations/02-vulgate"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "contents": true,
+    "document": "history/biblical-translations/02-vulgate",
+    "eligibility": "eligible",
+    "record_type": "web-edition",
+    "reviewed": "2026-11-28",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gemini/history/biblical-translations/02-vulgate/generation-metadata.tex",
+    "src/gemini/history/biblical-translations/02-vulgate/main.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gemini/history/biblical-translations/02-vulgate",
+    "src/common"
+   ],
+   "document": "history/biblical-translations/02-vulgate",
+   "edition": "main",
+   "entrypoint": "src/gemini/history/biblical-translations/02-vulgate/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gemini/history/biblical-translations/02-vulgate",
+   "kind": "history-translation",
+   "provider": "gemini",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "The Vulgate: From Old Latin Plurality and Jerome's Workshop to the Nova Vulgata"
+  },
   "gemini/liturgy/roman-rite/1962/propers/temporal/01-first-sunday-of-advent": {
    "canonical": "liturgy/roman-rite/1962/propers/temporal/01-first-sunday-of-advent",
    "command": [
@@ -5938,6 +6220,203 @@
    "release_status": "alpha",
    "source_format": "latex",
    "title": "First Sunday of Advent: Concise Study (1962 Roman Missal)"
+  },
+  "gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception": {
+   "canonical": "liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "document": "liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception",
+    "eligibility": "eligible",
+    "inspected": "2026-11-30",
+    "inspected_by": "gemini (proper-study v20 run 276dc455450761ad, cold web-review iteration 1)",
+    "inspection": "Independent cold web-review (iteration 1, PASS, 0 findings) verified the full converted Markdown (123,751 bytes, 18,699 words, 646 lines; sha256:44fddab18a60702ecc1e0b7dd07db80a025c0561bea2e08d9cadb5cfdd4a5265; derived revision timestamp 2026-11-29T23:35:54Z on committed source closure 6c150e45a2) and its in-memory Python-Markdown HTML DOM (checked against release/public-alpha/assets/site.css and src/web/browser/shared/publication-reader.css; no live browser viewport render) against canonical TeX sources (main.tex, sections/01-10, generated/scriptural-date-location.tex, research/chronology-table.tex, research/chronology-annotations.tex, propers/verified.md), confirming WEB-001 resolved after commit 06cb759350; synthesis and homily companions remain converter-verified only.",
+    "record_type": "web-edition",
+    "reviewed": "2026-11-29",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/generation-metadata.tex",
+    "src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/main.tex",
+    "src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/proper-components.toml"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception",
+   "edition": "main",
+   "entrypoint": "src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception",
+   "kind": "proper-1962",
+   "provider": "gemini",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Immaculate Conception of the Blessed Virgin Mary: 1962 Roman Missal Study"
+  },
+  "gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception-homily": {
+   "canonical": "liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception-homily"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "document": "liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception",
+    "eligibility": "eligible",
+    "inspected": "2026-11-30",
+    "inspected_by": "gemini (proper-study v20 run 276dc455450761ad, cold web-review iteration 1)",
+    "inspection": "Independent cold web-review (iteration 1, PASS, 0 findings) verified the full converted Markdown (123,751 bytes, 18,699 words, 646 lines; sha256:44fddab18a60702ecc1e0b7dd07db80a025c0561bea2e08d9cadb5cfdd4a5265; derived revision timestamp 2026-11-29T23:35:54Z on committed source closure 6c150e45a2) and its in-memory Python-Markdown HTML DOM (checked against release/public-alpha/assets/site.css and src/web/browser/shared/publication-reader.css; no live browser viewport render) against canonical TeX sources (main.tex, sections/01-10, generated/scriptural-date-location.tex, research/chronology-table.tex, research/chronology-annotations.tex, propers/verified.md), confirming WEB-001 resolved after commit 06cb759350; synthesis and homily companions remain converter-verified only.",
+    "record_type": "web-edition",
+    "reviewed": "2026-11-29",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/generation-metadata.tex",
+    "src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/homily.tex",
+    "src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/proper-components.toml"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception-homily",
+   "edition": "homily",
+   "entrypoint": "src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/homily.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception-homily",
+   "kind": "proper-1962",
+   "provider": "gemini",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Immaculate Conception of the Blessed Virgin Mary: Homily (1962 Roman Missal)"
+  },
+  "gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception-synthesis": {
+   "canonical": "liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception-synthesis"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "document": "liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception",
+    "eligibility": "eligible",
+    "inspected": "2026-11-30",
+    "inspected_by": "gemini (proper-study v20 run 276dc455450761ad, cold web-review iteration 1)",
+    "inspection": "Independent cold web-review (iteration 1, PASS, 0 findings) verified the full converted Markdown (123,751 bytes, 18,699 words, 646 lines; sha256:44fddab18a60702ecc1e0b7dd07db80a025c0561bea2e08d9cadb5cfdd4a5265; derived revision timestamp 2026-11-29T23:35:54Z on committed source closure 6c150e45a2) and its in-memory Python-Markdown HTML DOM (checked against release/public-alpha/assets/site.css and src/web/browser/shared/publication-reader.css; no live browser viewport render) against canonical TeX sources (main.tex, sections/01-10, generated/scriptural-date-location.tex, research/chronology-table.tex, research/chronology-annotations.tex, propers/verified.md), confirming WEB-001 resolved after commit 06cb759350; synthesis and homily companions remain converter-verified only.",
+    "record_type": "web-edition",
+    "reviewed": "2026-11-29",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/generation-metadata.tex",
+    "src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/proper-components.toml",
+    "src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/synthesis.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception-synthesis",
+   "edition": "synthesis",
+   "entrypoint": "src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/synthesis.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception-synthesis",
+   "kind": "proper-1962",
+   "provider": "gemini",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Immaculate Conception of the Blessed Virgin Mary: Concise Study (1962 Roman Missal)"
+  },
+  "gemini/liturgy/roman-rite/1962/reference/assembling-the-mass": {
+   "canonical": "liturgy/roman-rite/1962/reference/assembling-the-mass",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gemini/liturgy/roman-rite/1962/reference/assembling-the-mass"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "contents": true,
+    "document": "liturgy/roman-rite/1962/reference/assembling-the-mass",
+    "eligibility": "eligible",
+    "record_type": "web-edition",
+    "reviewed": "2026-11-28",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gemini/liturgy/roman-rite/1962/reference/assembling-the-mass/generation-metadata.tex",
+    "src/gemini/liturgy/roman-rite/1962/reference/assembling-the-mass/main.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gemini/liturgy/roman-rite/1962/reference/assembling-the-mass",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/1962/reference/assembling-the-mass",
+   "edition": "main",
+   "entrypoint": "src/gemini/liturgy/roman-rite/1962/reference/assembling-the-mass/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gemini/liturgy/roman-rite/1962/reference/assembling-the-mass",
+   "kind": "assembly-reference",
+   "provider": "gemini",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Assembling the Mass: The 1962 Roman Missal and the 1960 Code of Rubrics"
   },
   "gemini/liturgy/roman-rite/1962/seasons/advent": {
    "canonical": "liturgy/roman-rite/1962/seasons/advent",
@@ -6465,6 +6944,53 @@
    "source_format": "latex",
    "title": "The City of Unseen Spirits: Catholic Angelology in Scripture, the Fathers, the Celestial Hierarchy, and St. Thomas Aquinas"
   },
+  "gemini/theology/heresies/heresies-in-catholic-history": {
+   "canonical": "theology/heresies/heresies-in-catholic-history",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gemini/theology/heresies/heresies-in-catholic-history"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "contents": true,
+    "document": "theology/heresies/heresies-in-catholic-history",
+    "eligibility": "eligible",
+    "record_type": "web-edition",
+    "reviewed": "2026-11-28",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gemini/theology/heresies/heresies-in-catholic-history/generation-metadata.tex",
+    "src/gemini/theology/heresies/heresies-in-catholic-history/main.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gemini/theology/heresies/heresies-in-catholic-history",
+    "src/common"
+   ],
+   "document": "theology/heresies/heresies-in-catholic-history",
+   "edition": "main",
+   "entrypoint": "src/gemini/theology/heresies/heresies-in-catholic-history/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gemini/theology/heresies/heresies-in-catholic-history",
+   "kind": "heresies",
+   "provider": "gemini",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Heresies in Catholic History: Condemned Propositions, Doctrinal Controversies, and Ecclesial Responses"
+  },
   "gemini/theology/mariology/ark-of-the-covenant": {
    "canonical": "theology/mariology/ark-of-the-covenant",
    "command": [
@@ -6511,6 +7037,100 @@
    "release_status": "alpha",
    "source_format": "latex",
    "title": "The Dwelling of the Living God: The Ark of the Covenant and the Mother of the Lord"
+  },
+  "gemini/theology/mariology/immaculate-conception": {
+   "canonical": "theology/mariology/immaculate-conception",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gemini/theology/mariology/immaculate-conception"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "contents": true,
+    "document": "theology/mariology/immaculate-conception",
+    "eligibility": "eligible",
+    "record_type": "web-edition",
+    "reviewed": "2026-11-29",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gemini/theology/mariology/immaculate-conception/generation-metadata.tex",
+    "src/gemini/theology/mariology/immaculate-conception/main.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gemini/theology/mariology/immaculate-conception",
+    "src/common"
+   ],
+   "document": "theology/mariology/immaculate-conception",
+   "edition": "main",
+   "entrypoint": "src/gemini/theology/mariology/immaculate-conception/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gemini/theology/mariology/immaculate-conception",
+   "kind": "marian-monograph",
+   "provider": "gemini",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "The Immaculate Conception of the Blessed Virgin Mary: Dogma, History, Liturgy, and Devotion"
+  },
+  "gemini/theology/mariology/rosary": {
+   "canonical": "theology/mariology/rosary",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gemini/theology/mariology/rosary"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "contents": true,
+    "document": "theology/mariology/rosary",
+    "eligibility": "eligible",
+    "record_type": "web-edition",
+    "reviewed": "2026-11-28",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gemini/theology/mariology/rosary/generation-metadata.tex",
+    "src/gemini/theology/mariology/rosary/main.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gemini/theology/mariology/rosary",
+    "src/common"
+   ],
+   "document": "theology/mariology/rosary",
+   "edition": "main",
+   "entrypoint": "src/gemini/theology/mariology/rosary/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gemini/theology/mariology/rosary",
+   "kind": "marian-rosary",
+   "provider": "gemini",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "The Crown of Mysteries: The Holy Rosary — Prayer, Contemplation, History, and Living Practice"
   },
   "gemini/theology/sacraments": {
    "canonical": "theology/sacraments",
@@ -10495,6 +11115,156 @@
    "release_status": "alpha",
    "source_format": "latex",
    "title": "First Sunday of Advent: The Lord Whom We Await"
+  },
+  "gpt/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent": {
+   "canonical": "liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "document": "liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent",
+    "eligibility": "eligible",
+    "inspected": "2026-11-29",
+    "inspected_by": "gpt, proper-study v20 run cdd38bf4c2c750eb, web-review iteration 0",
+    "inspection": "Compared 153 authored text blocks and 37 notes with the canonical TeX and checked the interpretations against Chrysostom and Gregory. Inspected the eleven appointments, both four-sense readings, chronology and all 84 in-article links in Chromium at 1280 and 390 CSS pixels. Conversion SHA-256 9847736bd5e7f3330d0e8209fded1ffac118fa4f090eb9a5716e1a4486f9c962.",
+    "record_type": "web-edition",
+    "reviewed": "2026-11-29",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/generation-metadata.tex",
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/main.tex",
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/proper-components.toml"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent",
+   "edition": "main",
+   "entrypoint": "src/gpt/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent",
+   "kind": "proper-1962",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Second Sunday of Advent: What John Sent His Disciples to See"
+  },
+  "gpt/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent-homily": {
+   "canonical": "liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent-homily"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "document": "liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent",
+    "eligibility": "eligible",
+    "inspected": "2026-11-29",
+    "inspected_by": "gpt, proper-study v20 run cdd38bf4c2c750eb, web-review iteration 0",
+    "inspection": "Compared 153 authored text blocks and 37 notes with the canonical TeX and checked the interpretations against Chrysostom and Gregory. Inspected the eleven appointments, both four-sense readings, chronology and all 84 in-article links in Chromium at 1280 and 390 CSS pixels. Conversion SHA-256 9847736bd5e7f3330d0e8209fded1ffac118fa4f090eb9a5716e1a4486f9c962.",
+    "record_type": "web-edition",
+    "reviewed": "2026-11-29",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/generation-metadata.tex",
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/homily.tex",
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/proper-components.toml"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent-homily",
+   "edition": "homily",
+   "entrypoint": "src/gpt/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/homily.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent-homily",
+   "kind": "proper-1962",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Second Sunday of Advent: What John Could Tell the Dead"
+  },
+  "gpt/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent-synthesis": {
+   "canonical": "liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent-synthesis"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "document": "liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent",
+    "eligibility": "eligible",
+    "inspected": "2026-11-29",
+    "inspected_by": "gpt, proper-study v20 run cdd38bf4c2c750eb, web-review iteration 0",
+    "inspection": "Compared 153 authored text blocks and 37 notes with the canonical TeX and checked the interpretations against Chrysostom and Gregory. Inspected the eleven appointments, both four-sense readings, chronology and all 84 in-article links in Chromium at 1280 and 390 CSS pixels. Conversion SHA-256 9847736bd5e7f3330d0e8209fded1ffac118fa4f090eb9a5716e1a4486f9c962.",
+    "record_type": "web-edition",
+    "reviewed": "2026-11-29",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/generation-metadata.tex",
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/proper-components.toml",
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/synthesis.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent-synthesis",
+   "edition": "synthesis",
+   "entrypoint": "src/gpt/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/synthesis.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent-synthesis",
+   "kind": "proper-1962",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Second Sunday of Advent: The Answer John Receives"
   },
   "gpt/liturgy/roman-rite/1962/propers/temporal/39-trinity-sunday": {
    "canonical": "liturgy/roman-rite/1962/propers/temporal/39-trinity-sunday",

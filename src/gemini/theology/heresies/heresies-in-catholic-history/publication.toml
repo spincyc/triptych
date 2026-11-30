@@ -1,0 +1,39 @@
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[document]
+type = 'theology-reference-v1'
+
+[document.main]
+pdftitle = 'Heresies in Catholic History: Condemned Propositions, Doctrinal Controversies, and Ecclesial Responses'
+pdfsubject = 'Historical reference on heresies, censured propositions, doctrinal controversies, and Catholic ecclesial responses from the Apostolic Age to 2026'
+title = 'Heresies in\\[0.2em]Catholic History'
+subtitle = 'Condemned Propositions, Doctrinal Controversies,\\and Ecclesial Responses from the Apostolic Age to the Present'
+kind-line = 'A historical and theological reference work\\in the Catholic canonical tradition'
+note = "Historical and doctrinal study aid; not a juridical determination of any living person's culpability. See Appendix~\\ref{app:scope}."
+tocdepth = '2'
+emergencystretch = '3em'
+headings = 'titlesec'
+penalties = 'strict'
+titlepage = 'qualified'
+closing = 'footnotesize'
+body = [
+  'sections/01-apostolic-boundary',
+  'sections/02-second-third-centuries',
+  'sections/03-trinitarian-christological-councils',
+  'sections/04-grace-church-sacraments-patristic',
+  'sections/05-byzantine-carolingian-controversies',
+  'sections/06-high-medieval-controversies',
+  'sections/07-late-medieval-reform-conciliarism',
+  'sections/08-reformation-trent',
+  'sections/09-post-reformation-controversies',
+  'sections/10-modern-contemporary-and-synthesis',
+  '\clearpage',
+]
+appendix = [
+  { source = 'appendices/01-response-timeline', roles = ['timeline'] },
+  { source = 'appendices/02-census-accounting', roles = ['exposition'] },
+  { source = 'appendices/90-scope', roles = ['scope-appendix'] },
+  { source = 'appendices/99-references', roles = ['references'] },
+]

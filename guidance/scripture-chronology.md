@@ -1495,8 +1495,12 @@ current component/locus and assertion to its one passage group.
 The passage display abbreviates book names from canonical tokens and names
 each Psalm's own numbering and its counterpart explicitly (`Vg.` / `Heb.`),
 with a legend. The corpus's `orientation.yaml` owns short subject labels,
-sourced, exactly scoped descriptions of episodes whose dates remain unresolved,
-and sourced geographic settings keyed to one temporal subject and relation.
+sourced descriptions of particular passages, and geographic settings keyed
+to one temporal subject and relation. A description must cover every verse
+in the row. It appears with the undated occasion or narrated event. Where
+the group has only a textual date, its opening row can carry the description.
+For example, Romans 15 identifies the people in Rome whom Paul asks to
+welcome one another. The date on that row belongs to the letter.
 Descriptions are not chronology assertions: Jesus telling a parable is the
 narrated episode, not a date assigned to its fictional characters. Different
 episodes do not merge just because both dates are unresolved. New labels need

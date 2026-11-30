@@ -4,10 +4,10 @@
 
 ## Biblical Translation Histories
 
-| Publication | ChatGPT | Claude | Coverage |
-| --- | --- | --- | --- |
-| BT-01 · **The Septuagint: The Making and Afterlife of the Greek Jewish Scriptures** | [PDF](../pdf/gpt/history/biblical-translations/01-septuagint.pdf) | [PDF](../pdf/claude/history/biblical-translations/01-septuagint.pdf) · [Read](../web/claude/history/biblical-translations/01-septuagint.html) | Torah translation, later Greek books, Jewish revisions, Christian codices, and modern editions. |
-| BT-02 · **The Vulgate: Jerome's Work and the Making of the Latin Bible** | [PDF](../pdf/gpt/history/biblical-translations/02-vulgate.pdf) · [Read](../web/gpt/history/biblical-translations/02-vulgate.html) | [PDF](../pdf/claude/history/biblical-translations/02-vulgate.pdf) · [Read](../web/claude/history/biblical-translations/02-vulgate.html) | Old Latin texts, Jerome's projects, medieval transmission, Roman editions, critical texts, and the *Nova Vulgata*. |
+| Publication | ChatGPT | Claude | Gemini | Coverage |
+| --- | --- | --- | --- | --- |
+| BT-01 · **The Septuagint: The Making and Afterlife of the Greek Jewish Scriptures** | [PDF](../pdf/gpt/history/biblical-translations/01-septuagint.pdf) | [PDF](../pdf/claude/history/biblical-translations/01-septuagint.pdf) · [Read](../web/claude/history/biblical-translations/01-septuagint.html) | [PDF](../pdf/gemini/history/biblical-translations/01-septuagint.pdf) · [Read](../web/gemini/history/biblical-translations/01-septuagint.html) | Torah translation, later Greek books, Jewish revisions, Christian codices, and modern editions. |
+| BT-02 · **The Vulgate: Jerome's Work and the Making of the Latin Bible** | [PDF](../pdf/gpt/history/biblical-translations/02-vulgate.pdf) · [Read](../web/gpt/history/biblical-translations/02-vulgate.html) | [PDF](../pdf/claude/history/biblical-translations/02-vulgate.pdf) · [Read](../web/claude/history/biblical-translations/02-vulgate.html) | [PDF](../pdf/gemini/history/biblical-translations/02-vulgate.pdf) · [Read](../web/gemini/history/biblical-translations/02-vulgate.html) | Old Latin texts, Jerome's projects, medieval transmission, Roman editions, critical texts, and the *Nova Vulgata*. |
 
 ## Catholic Parish Histories
 

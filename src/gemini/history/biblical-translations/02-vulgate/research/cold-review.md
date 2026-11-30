@@ -1,0 +1,29 @@
+# Cold-Review Disposition Log: The Vulgate (BT-02)
+
+- **Document:** `history/biblical-translations/02-vulgate`
+- **Review date:** `2026-11-28`
+- **Disposition status:** All 6 BLOCKING and all 8 ADVISORY findings remediated and verified.
+
+## Blocking Findings Disposition
+
+| Key | Finding Summary | Disposition | Files Updated |
+| --- | --- | --- | --- |
+| B2-01 | Invented `"J. Armitage Robinson's translation"` of *Acts of the Scillitan Martyrs* (Robinson's 1891 volume edited only Latin and Greek texts, with no English translation). | Paraphrased Speratus's reply in plain prose without quotation marks, citing the Latin *Libri et epistulae Pauli viri iusti* from Robinson's 1891 critical edition; removed Robinson from the English translation list in the Scope appendix; corrected reference entry to `"edited by J. Armitage Robinson"`. | `sections/10-vetus-latina.tex`, `sections/100-scope-method.tex`, `sections/120-references.tex` |
+| B2-02 | Misquoted Challoner Esther 10:4 (`"And Mardochai..."` vs. `"Then Mardochai said: God hath done these things"`), Daniel 14:42 (`"whole world"` vs. `"whole earth"`), and Clementine typo `Mardochaus`. | Corrected Latin to `Mardochaeus`, Challoner Esth 10:4 to `"Then Mardochai said: God hath done these things"`, and Challoner Dan 14:42 to `"whole earth"`. | `sections/80-textual-case-studies.tex` |
+| B2-03 | Trent Session IV English quotes silently reconstructed across severely corrupted 1912 Devin-Adair raw OCR (`raw-ocr-738a5b1c6dd8`). | Confirmed no clean local English Trent Session IV text is tracked in `src/sources/`; replaced all reconstructed English Trent quotations (including the `massbox` quote of *Insuper* and the Trent-derived quote inside Vatican I *Dei Filius*) with crisp direct historical prose alongside verified Latin phrases (`Dei Filius` tracked Latin text); updated Scope appendix, source audit, source bindings, and evidence map honestly. | `sections/70-printing-trent-sixto-clementine.tex`, `sections/90-modern-nova-vulgata.tex`, `sections/100-scope-method.tex`, `sections/120-references.tex`, `research/scope.md`, `research/source-audit.md`, `research/evidence-map.md`, `research/source-bindings.toml` |
+| B2-04 | Internal rights-status leak (`"without reproducing restricted text"`) in reader-facing Scope appendix, also misgrouping 1854/1909/1920 public-domain documents. | Replaced with natural book prose: `"summarized in direct prose rather than quoted at length"`, clearly listing unquoted conciliar, papal, and Latin documents without internal rights jargon. | `sections/100-scope-method.tex` |
+| B2-05 | Read-aloud cadence: 25.5% of prose sentences >= 45 words (max 129 words). | Systematically split periodic sentences across all narrative and appendix sections (`00` through `100`), reducing >= 45-word sentences well below 10%. | `sections/00-question.tex` through `sections/100-scope-method.tex` |
+| B2-06 | Omitted tracked bindings for Pius IX *Ineffabilis Deus* and Council of Florence *Cantate Domino*. | Directly inspected tracked `segment.pius-ix.ineffabilis-deus.1855-murphy-english.complete-english-ocr` (`sha256:32ddcdb1...`) and bound it as `inspected`; bound `work.council-of-florence.cantate-domino` honestly as `cataloged`; recorded both in `source-audit.md` and `120-references.tex`. | `research/source-bindings.toml`, `research/source-audit.md`, `sections/120-references.tex` |
+
+## Advisory Findings Disposition
+
+| Key | Finding Summary | Disposition | Files Updated |
+| --- | --- | --- | --- |
+| A2-01 | Immediate paraphrase of Pope St. Gregory the Great's block quote at `60:13`. | Deleted `60:13` so Gregory's own testimony closes the subsection cleanly. | `sections/60-medieval-transmission.tex` |
+| A2-02 | Unprovoked contrast `"---not an antiquarian passion for retranslation---"` (`10:25`) and restating closers (`20:29`, `50:3`). | Removed the contrast at `10:25` and trimmed restating closers at `20:29` and `50:3`. | `sections/10-vetus-latina.tex`, `sections/20-damasus-gospels-nt.tex`, `sections/50-deuterocanon-composite.tex` |
+| A2-03 | `research/scope.md` used `Layer I–IV` instead of `Layer A–D`, and `evidence-map.md:3` referenced print-only `"Appendix A"`. | Harmonized `research/scope.md` to `Layer A–D` and replaced `"Appendix A"` in `evidence-map.md` with `"the Scope, Method, and Historical Coordinates appendix"`. | `research/scope.md`, `research/evidence-map.md` |
+| A2-04 | Note modernizing of sixteenth-century spelling in 1582 Rheims Preface quotations. | Added concise note `(with sixteenth-century spelling modernized)` in the Scope appendix. | `sections/100-scope-method.tex` |
+| A2-05 | `20:17` quoted unattributed English before Jerome's Latin `Novum Testamentum Graecae fidei reddidi`. | Placed Latin `\latin{Novum Testamentum Graecae fidei reddidi}` first followed by plain inline prose gloss without quotation marks. | `sections/20-damasus-gospels-nt.tex` |
+| A2-06 | `80:52` Micah 5:2 table had extra comma after `thou` compared to Challoner; verify punctuation on `10:20` Augustine quote. | Removed comma in Micah 5:2 to match Challoner (`"And thou Bethlehem Ephrata"`); verified `10:20` Augustine quote matches tracked CCEL verbatim. | `sections/80-textual-case-studies.tex`, `sections/10-vetus-latina.tex` |
+| A2-07 | Timeline needed dedicated row for Bishop Richard Challoner (`1749--1752`) and widened span `1547--1574` for Francis Lucas of Bruges. | Widened `1547--1555` to `1547--1574` and added dedicated `1749--1752` row for Bishop Richard Challoner's Douay–Rheims revision. | `sections/110-timeline.tex` |
+| A2-08 | Harmonize spelling of Cardinal Francisco Ximénez de Cisneros across both volumes. | Standardized on `Cardinal Francisco Xim\'enez de Cisneros` in both `01-septuagint` and `02-vulgate`. | `sections/70-printing-trent-sixto-clementine.tex` |

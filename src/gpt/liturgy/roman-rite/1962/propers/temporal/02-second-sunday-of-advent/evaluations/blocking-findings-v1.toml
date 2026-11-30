@@ -1,0 +1,150 @@
+# Blocking findings standing against this publication, the
+# verdicts its evaluation lanes reached, and the observations
+# they recorded outside their own criteria. Written by tpt after
+# each evaluation of this leaf.
+#
+# One record, several stages. Every entry names the stage that
+# raised it, [[stages]] says what each stage last said, and an
+# evaluation replaces its own stage's entries and leaves every
+# other stage's alone -- so what the content evaluation found
+# still stands here after the synthesis evaluation has spoken. A
+# stage that looked and found nothing leaves an empty list
+# rather than no entry: "evaluated, nothing stands" and
+# "nobody has looked" are different facts, per stage.
+#
+# The keys directly below these comments describe the write that
+# last touched this file, and count every stage's entries
+# together. They are its summary line. What a given stage found
+# is in that stage's [[stages]] entry and in the entries naming
+# it -- reading the top-level stage as the record's one stage is
+# the mistake this schema exists to stop.
+#
+# It exists because a run's own results live under build/, which
+# is ignored, which `make clean` and `wt tidy` delete without
+# asking, and which nothing preserves between productions.
+#
+# Nothing reads this back into a run. Carrying findings from one
+# production into the next wants doing where the run's identity
+# can cover it -- a committed record, or this file's hash in the
+# run id and the acceptance audit -- and until then this is a
+# record for people.
+#
+# Escalations -- defects in artifacts no stage of the run may
+# write: guidance, the source library, the tools, the workflow --
+# are written here too, from the run's whole ledger, so that the
+# decision they ask of a maintainer outlives the run directory.
+#
+# Accepted findings are true defects a lane judged not worth a
+# repair round, with the reason it judged so. Advisories are
+# defects that did not merit blocking. Both are here because a
+# verdict that dies with the run is met again by the next cold
+# read as though nobody had ever weighed it, and weighed again --
+# which is how a document in good shape spends a whole iteration
+# budget. A later evaluation reads these before it raises.
+
+standing_findings_schema = 4
+record_type = "standing-blocking-findings"
+document = "liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent"
+provider = "gpt"
+run_id = "cdd38bf4c2c750eb"
+workflow = "proper-study"
+workflow_version = 20
+stage = "web-review"
+iteration = 0
+disposition = "PASS"
+standing = 0
+accepted_count = 0
+advisory_count = 4
+observation_count = 0
+
+[[stages]]
+stage = "homily-review"
+iteration = 0
+disposition = "PASS"
+run_id = "cdd38bf4c2c750eb"
+workflow = "proper-study"
+workflow_version = 20
+standing = 0
+accepted_count = 0
+advisory_count = 1
+observation_count = 0
+
+[[stages]]
+stage = "research-review"
+iteration = 2
+disposition = "PASS"
+run_id = "cdd38bf4c2c750eb"
+workflow = "proper-study"
+workflow_version = 20
+standing = 0
+accepted_count = 0
+advisory_count = 2
+observation_count = 0
+
+[[stages]]
+stage = "study-review"
+iteration = 1
+disposition = "PASS"
+run_id = "cdd38bf4c2c750eb"
+workflow = "proper-study"
+workflow_version = 20
+standing = 0
+accepted_count = 0
+advisory_count = 0
+observation_count = 0
+
+[[stages]]
+stage = "synthesis-review"
+iteration = 1
+disposition = "PASS"
+run_id = "cdd38bf4c2c750eb"
+workflow = "proper-study"
+workflow_version = 20
+standing = 0
+accepted_count = 0
+advisory_count = 0
+observation_count = 0
+
+[[stages]]
+stage = "web-review"
+iteration = 0
+disposition = "PASS"
+run_id = "cdd38bf4c2c750eb"
+workflow = "proper-study"
+workflow_version = 20
+standing = 0
+accepted_count = 0
+advisory_count = 1
+observation_count = 0
+
+[[advisories]]
+stage = "homily-review"
+id = "HOM-001"
+severity = "advisory"
+location = "sections/homily/10-body.tex lines 15 and 17, from Paul’s strong and weak to the visit during illness"
+problem = "The listener hears that the person beside the Romans is ‘still weak and needs their help,’ then hears about a loved one growing physically weaker. Romans 14:1–3, 13–15 gives a different first meaning to that weakness: a fellow Christian has scruples about what he may eat. The source note identifies the bedside visit as the preacher’s application, but the spoken transition leaves those two senses unusually close."
+required_result = "A brief concrete example would distinguish Paul’s concern from the bedside application in speech, such as ‘One Christian at their table can eat with a clear conscience what another cannot.’"
+
+[[advisories]]
+stage = "research-review"
+id = "RES-ENCYCLOPEDIA-TITLES"
+severity = "advisory"
+location = "research/scope.md, Dates and places, paragraphs 2–3. Corresponding source bindings and dispositions for Catholic Encyclopedia pages 03731a and 14530a."
+problem = "The research calls two articles “Chronology of the Life of Jesus Christ” and “Synoptics.” The registered articles are “Biblical Chronology,” under “Date of the nativity of Jesus Christ” at line 191, and Alfred Durand's “The New Testament,” under “Origin” at line 29. The bound artifacts, line numbers, and the substance of the dated statements all identify the right evidence."
+required_result = "Use the printed article titles and section headings in the research labels and in any reader-facing citations. Keep the existing source IDs and dates."
+
+[[advisories]]
+stage = "research-review"
+id = "RES-LAT-SPELLINGS"
+severity = "advisory"
+location = "propers/verified.md, introductory description and §§3 and 6. Pustet p. 4, PDF 90R, compared with Vatican 1962 p. 3, PDF 84R."
+problem = "The introduction says the entries record where the target differs from Pustet. Two spelling variants fall outside the stated normalizations. Pustet prints exurget in Romans 15:12 and expectamus in Matthew 11:3. The study correctly prints the target's exsurget and exspectamus. Neither changes the sense."
+required_result = "Mention the two historical spellings in the collation notes, or describe the notes as recording selected differences. Preserve the target wording in both readings."
+
+[[advisories]]
+stage = "web-review"
+id = "WEB-001"
+severity = "advisory"
+location = "Canonical Markdown lines 49–51 and 187–193, from sections/10-appointed-text.tex lines 8–12 and 134–142."
+problem = "Only the first paragraph in each multi-paragraph Latin quotation is italicized. The repeated Introit antiphon and the final three Preface exchanges switch to upright type in the same Latin block. The words, paragraph boundaries, and separate English quotations are intact."
+required_result = "Preserve the Latin quotation’s italic type across paragraph breaks so the repeated antiphon and all four Preface exchanges display consistently."

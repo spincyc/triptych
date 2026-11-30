@@ -492,9 +492,11 @@ def _row_note(row: wiring.OrientationRow, *, primary: str, names: dict[str, str]
     if group.anchor_context is not None:
         note += (" These dates belong to that event, not to the passage or its composition, "
                  "and the two could fall in the same year.")
-    if row.setting_label:
+    details = [wiring.tex_escape(label) for label in (row.context_label, row.setting_label) if label]
+    if details:
         sources = _sources_tex(row.context_sources, root)
-        note += " Place: " + wiring.tex_escape(row.setting_label) + (f" ({sources})" if sources else "") + "."
+        prefix = " Passage: " if row.context_label else " Place: "
+        note += prefix + "; ".join(details) + (f" ({sources})" if sources else "") + "."
     return note
 
 

@@ -1,0 +1,35 @@
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[document]
+type = "liturgy-reference-v1"
+
+[document.main]
+pdftitle = "Assembling the Mass: The 1962 Roman Missal and the 1960 Code of Rubrics"
+pdfsubject = "A practical liturgical reference for assembling Mass from the 1962 typical edition of the Roman Missal under the 1960 Codex rubricarum: the five ordered decisions (liturgical day, precedence, impediment and commemorations, Mass category admission, and part-by-part Mass assembly), the complete twenty-eight-row Table of Precedence, festive, votive, external-solemnity, ritual, and Requiem admission rules, ten worked civil-year cases (2026-2030), a sacristy verification checklist, scope and editions, and references."
+pdfkeywords = "1962 Roman Missal, Codex rubricarum, Rubricae generales, Table of Precedence, commemorations, votive Masses, Requiem Masses, external solemnity, resumed Sundays, Roman Rite, Mass assembly"
+title-style = "series-detail"
+series-line = "A Triptych Liturgical Reference"
+title = "Assembling the Mass"
+subtitle = "From the 1962 Roman Missal"
+title-detail = '''\textit{Missale Romanum}, \textit{editio typica} of 1962\\[0.35em]
+under the \textit{Codex rubricarum} of 25--26 July 1960'''
+title-notice = '''This study reference explains how to assemble texts under the 1962 Roman
+Missal; it is neither an official liturgical book nor a canonical opinion on
+present authorization to celebrate with that edition. See Appendix~A,
+\textit{Scope, Editions, and Qualifications}.'''
+body = [
+  'sections/01-the-five-decisions',
+  'sections/02-identifying-the-day',
+  'sections/03-precedence',
+  'sections/04-impediments-and-commemorations',
+  'sections/05-mass-category-admission',
+  'sections/06-assembly-map',
+  'sections/07-worked-cases',
+  'sections/08-sacristy-checklist',
+]
+apparatus = [
+  { source = 'sections/90-scope-and-qualifications', roles = ['scope-appendix'] },
+  { source = 'sections/99-references', roles = ['references'] },
+]

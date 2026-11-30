@@ -293,6 +293,21 @@ identity for that one provider and nothing else.
 
 - Authorized 2026-11-29: provider `claude`, identity `liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent`.
 
+The maintainer's 29 November 2026 request opens the GPT Second Sunday of
+Advent for Sunday, 6 December 2026, and authorizes publication of the
+reviewed three-document set to main.
+
+- Authorized 2026-11-29: provider `gpt`, identity `liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent`.
+
+The maintainer's 29 November 2026 request opens permanent 1962 identity `F03`
+(the Immaculate Conception of the Blessed Virgin Mary, 8 December) for Gemini
+for Tuesday, 8 December 2026, under the three-document contract, and authorizes
+independent review and publication of the validated result to main. It is an
+independent Gemini production under the 1962 calendar family and opens no other
+provider or identity.
+
+- Authorized 2026-11-29: provider `gemini`, identity `liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception`.
+
 ### Reference-only publication scope
 
 An additional authorization here replaces full appointed-text reproduction

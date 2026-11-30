@@ -4325,34 +4325,19 @@ bindings:
       - bible:douay-rheims:Ps.15.10
   - relation: prophetic-referent
     event: life-of-christ.nativity
-    scope:
-      - {book: Ps, chapter: 17}
-      - {book: Ps, chapter: 49}
+    scope: {book: Ps, chapter: 17}
     note: >-
-      NOT narrated-event and NOT the psalms' own setting, both of which are
-      authored separately where they exist. The Catholic Encyclopedia's article
-      on the Psalms states in its own voice that "The Fathers are unanimous in
-      interpreting many psalms as prophecies of the coming, kingdom, priesthood,
-      passion, death, and resurrection of the Messias. The coming of the Messias
-      is predicted in Pss. xviii, l, lxviii, xcvi-xcviii (xvii, xlix, lxvii,
-      xcv-xcvii)." The bracketed numbers are the Vulgate ones, so the two psalms
-      of that list falling in this range are Vulgate 17 and Vulgate 49, which
-      `_psalms` confirms are Hebrew 18 and Hebrew 50. One step in this binding is
-      the binding's own and is stated rather than hidden: the article says
-      "coming" and names no event, and the event this corpus holds for the coming
-      of the Messias is the Nativity. Nothing here asserts that either psalm
-      speaks of the circumstances of the Nativity, and nothing here dates either
-      psalm. Psalm 49's own text is what the article is reading — "God shall come
-      manifestly: our God shall come, and shall not keep silence" (Ps 49:3). The
-      same article's further list, "The kingdom of the Messias is predicted in
-      Pss. ii, xviii, xx, xxi, xlv, lxi, lxxii, lxxxix, cx, cxxxii (ii, xvii,
-      xix, xx, xliv, lx, lxxi, lxxxviii, cix, cxxxi)", is deliberately not
-      authored: this corpus holds no event for the kingdom of the Messias, and
-      inventing one to receive Vulgate 19, 20 and 44 would be manufacturing a
-      subject out of a sentence.
+      Drum, “Psalms,” in the Catholic Encyclopedia, article text line 303,
+      lists Vulgate Psalm 17 among psalms interpreted as predicting the
+      Messiah's coming. Identifying the coming with the Nativity is the
+      corpus's inference for this psalm. Drum supplies no Nativity date.
+      His list also includes Psalm 49, without identifying the coming
+      announced in verse 3 as Christ's birth. Augustine, Exposition on
+      Psalm L, sections 4–7 in NPNF I.8, and Bellarmine, Psalm 49,
+      explanation 3, identify that manifestation with judgment. The birth
+      dates are therefore not attached to Psalm 49.
     sources:
       - artifact.catholic-encyclopedia.volume-12.new-york-1911.newadvent-12533a-cb9d9a25
-      - bible:douay-rheims:Ps.49.3
   # === lane psalms-101-150 ===
   # --- Psalter, Vulgate 101-150 ------------------------------------------------
   # Four psalms out of fifty carry something a ranked source actually dates.

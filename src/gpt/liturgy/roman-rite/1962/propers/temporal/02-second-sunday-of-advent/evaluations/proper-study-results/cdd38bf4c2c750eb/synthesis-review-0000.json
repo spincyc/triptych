@@ -1,0 +1,305 @@
+{
+  "disposition": "CHANGES_REQUIRED",
+  "findings": [
+    {
+      "id": "SYN-001",
+      "location": "sections/concise/10-commentary.tex lines 8\u201310 and 36, on Jn 3:25\u201326 and Mt 11:2\u20136",
+      "problem": "The earlier complaint concerns people going to Jesus to be baptized. Line 10 makes one of the two envoys an individual who had counted those people as losses. Line 36 says the men must report what \u201cthose very people\u201d received, identifying the people healed in the later episode with the people who went for baptism. Neither Gospel identifies those individuals across the two episodes. Chrysostom, Homilies on Matthew 36.2, cites earlier complaints to explain jealousy among John\u2019s followers and describes John selecting two of them. The expansive study, sections/30-disciples.tex lines 7\u201311, preserves the difference. Line 8 of the concise study also initially preserves it, then the later wording undoes the qualification.",
+      "repair_target": "synthesis",
+      "required_result": "Distinguish the earlier complaint from the two envoys\u2019 own experience. For example, end line 10 with \u201cJohn\u2019s followers had worried about how many people were going to Jesus. The two messengers now see what it means for a blind man to receive his sight.\u201d At line 36, \u201cWhen the two return to John, they must tell him what Jesus has done for the sick.\u201d Keep the comparison with a strong Christian\u2019s ability to rejoice in someone else\u2019s good.",
+      "severity": "blocking"
+    },
+    {
+      "id": "SYN-002",
+      "location": "sections/concise/10-commentary.tex line 46, on the departure of the two disciples at Mt 11:7",
+      "problem": "The exposition assigns Chrysostom the explanation that the disciples might take Jesus\u2019 praise of John as an attempt to win their favor. Homilies on Matthew 37.1 gives the apparent flattery a different recipient, John himself. Chrysostom has just distinguished the departing disciples, whom the miracles have reassured, from the crowd, whose doubts about John Jesus now addresses. The expansive study, sections/30-disciples.tex line 17, retains both distinctions. The concise version changes the motive for the timing in a paragraph devoted to that question.",
+      "repair_target": "synthesis",
+      "required_result": "Restore John as the person whom Jesus could appear to flatter and the crowd as those who need reassurance. For example, \u201cBy waiting until the disciples have gone, Jesus can defend John before the crowd without seeming to flatter their master in their hearing.\u201d Continue with the crowd\u2019s own evidence from the wilderness.",
+      "severity": "blocking"
+    }
+  ],
+  "iteration": 0,
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "roman-1962",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "concise-inventory",
+          "kind": "front-matter",
+          "path": "sections/concise/01-inventory.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "concise-overview",
+          "kind": "front-matter",
+          "path": "sections/concise/02-overview.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "concise-chronology",
+          "kind": "front-matter",
+          "path": "generated/scriptural-date-location-page.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml",
+            "research/chronology.toml",
+            "research/chronology-annotations.tex",
+            "research/chronology-table.tex"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "concise-themes",
+          "kind": "front-matter",
+          "path": "sections/concise/04-themes.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "concise-commentary",
+          "kind": "integrated-commentary",
+          "path": "sections/concise/10-commentary.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [],
+          "key": "concise-apparatus",
+          "kind": "terminal-apparatus",
+          "path": "sections/concise/90-apparatus.tex",
+          "references": []
+        }
+      ],
+      "document": "liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent",
+      "element_keys": [
+        "introit",
+        "collect",
+        "epistle",
+        "gradual",
+        "alleluia",
+        "gospel",
+        "offertory",
+        "secret",
+        "preface",
+        "communion",
+        "postcommunion"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "John Chrysostom",
+            "Thomas Aquinas",
+            "Anthony of Padua",
+            "Augustine of Hippo",
+            "Prosper Gu\u00e9ranger"
+          ],
+          "carrying_authors": [
+            "John Chrysostom",
+            "Thomas Aquinas"
+          ],
+          "component_keys": [
+            "disciples"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "disciples",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/scope.md",
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "authors": [
+            "Gregory the Great",
+            "Augustine of Hippo",
+            "Jerome",
+            "Robert Bellarmine",
+            "Irenaeus of Lyons",
+            "Prosper Gu\u00e9ranger"
+          ],
+          "carrying_authors": [
+            "Gregory the Great",
+            "Augustine of Hippo"
+          ],
+          "component_keys": [
+            "descent"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "descent",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/scope.md",
+            "research/interpretations.md"
+          ]
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-chronology",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent",
+    "files": {
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/preamble.tex": "93c252c481a4938db4b70b9f09a0edeaa667a0db8bf94e643caa07e7f2b34619",
+      "src/common/propers-format.tex": "7fd57a91416b5e024011f781e2f124fa2fe07132fbec315abb6f5c0c323ceeec",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/generated/scriptural-date-location-page.tex": "48056d162247ec453b62a1c501f17ad384acc15b3b76d79f760c17420e316652",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/research/chronology-annotations.tex": "4769c064f7b42f8b7966d564ce113d70404935b225dcce79b0e58e1673a140cd",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/research/chronology-table.tex": "2b62ac00a0e739d1e826baed78c9b25e6d0f727e9938f62a0e674bbdbc3aa1dd",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/research/chronology.toml": "3a431176cf4b699f6b0f4a6ffe104fa97b7f1f73f009c42471937526296c0446",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/research/interpretations.md": "c3311abf3f6505a1c6658d4723b4f948aa03bfb98f08ecb7b62ea9892da3481f",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/research/scope.md": "96ea193c596f6c5ab5a1e930b5f005c842c053c788871b953a1922a6a36d412d",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/research/source-bindings.toml": "50ce3f5def169a8afeaad338654bde5c64dba3e9f8f43cb53980bfb197a4dc46",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/sections/concise/01-inventory.tex": "56931d875518b70935aae906388f76dd5a9556611d83045066934778c0badfe5",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/sections/concise/02-overview.tex": "e503ca72bfb34ab272108b239d1f4411f884a94ed9f409c4d5d37ac93beb093e",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/sections/concise/04-themes.tex": "54c47b0028d412e646ace583ed904f70215396aaebdb41897e2dbab521fcb9df",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/sections/concise/10-commentary.tex": "9eb8e5a4de83e9b4de5efc672c2d16ddd72f77d83040f72e23c739794bb103e2",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/sections/concise/90-apparatus.tex": "84c42d83a78dafa429c10365d8800f71a9078d4062a51338986c3824cdf47e9e",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/synthesis.tex": "795faa153e1092cc0102e25465a2d75dd7471e1e9be5ec3e4585ed3f3e898f33"
+    },
+    "generation_provenance": {
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "20",
+            "81d5ea24d5b46f918fcf703ca2c7f13dd9b7154fa34b674219fac23785449f64",
+            "cdd38bf4c2c750eb",
+            "a24472a1320e01a8037a1f7dffdb558c53f7492f",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "provider": "gpt",
+    "review": "synthesis",
+    "schema": 1
+  },
+  "stage": "synthesis-review",
+  "summary": "In The Answer John Receives, the concise study of the Second Sunday of Advent, the contrast is intelligible before consulting the expansive study. Chrysostom\u2019s messengers need to see whom they can follow, while Gregory\u2019s prisoner asks whether the Lord he already knows will come in person to the dead. I compared both answers, the eleven appointments, the four senses, and the terminal apparatus with the expansive study, the 1962 Missal pp. 3\u20134, Chrysostom on Matthew 36\u201337 and Romans 27, Gregory I.6, Aquinas on Romans 15, Augustine on Psalm 49, Anthony\u2019s Advent II \u00a715, Irenaeus V.35 and Gu\u00e9ranger pp. 169\u2013170, 174\u2013175. In the converted chronology table, Rom 15:4\u201313 leads directly to Paul\u2019s appeal to the Christians in Rome to welcome each other and to the proposed composition dates A.D. 57\u201358. This review covers the source and converted text. Physical pagination was outside its scope. Two changes to the concise commentary are required."
+}
