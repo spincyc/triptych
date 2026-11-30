@@ -1,5 +1,5 @@
 {
- "generation_commit": "fb75fca1c91574035d2e50a0445da45391350936",
+ "generation_commit": "ef7387028606e554bfe1fbe3a6b493c7e8dd9c07",
  "readers": {
   "claude/articles/canon-law/clerical-celibacy-chastity-and-continence": {
    "canonical": "articles/canon-law/clerical-celibacy-chastity-and-continence",
@@ -1488,6 +1488,156 @@
    "release_status": "alpha",
    "source_format": "latex",
    "title": "The First Sunday of Advent: A Concise Study of the Proper in the 1962 Roman Missal"
+  },
+  "claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent": {
+   "canonical": "liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "document": "liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent",
+    "eligibility": "eligible",
+    "inspected": "2026-11-29",
+    "inspected_by": "Anthropic Claude (claude-opus-5-5): proper-study v20 run 4b0244162b1e2201 independent web-review iteration 0",
+    "inspection": "Iteration 0 reconverted current sources with tools/web-edition (pandoc 3.11) and every converter fidelity audit, reproducing the reviewed bytes, and tools/check-web-edition found the leaf eligible. It compared every section's text word by word, and the sequence of italic and bold spans, with sections/*.tex; checked the headings and anchors, the proper-element anchors, the map and comparison tables, the four senses of each of the four interpretations, the Latin propers, the source notes, the generated chronology table and evidence, the scope appendix and References, every internal link and id, the revision stamp and the rights colophon; checked the psalm numbering with scripts/_psalms.py; and found 50 of 52 checkable quotation fragments in the registered witnesses. Because the sealed browser-products cache was stale, the site's render_page could not be used: the page was assembled with the site's own Markdown, table, reader-markup, publication-reader and layout primitives under a hand-built reader context, with site.css and the reader CSS, and rendered in headless Chromium at 1280 px and in a 390 px viewport (conversion SHA-256 4ea23d01bf9108ce510dd40fa31d6203304bbd62eff145eeafae99831972ba45). A full site build, the synthesis and homily readers and all PDFs were outside this inspection.",
+    "record_type": "web-edition",
+    "reviewed": "2026-11-29",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/generation-metadata.tex",
+    "src/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/main.tex",
+    "src/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/proper-components.toml"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent",
+   "edition": "main",
+   "entrypoint": "src/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent",
+   "kind": "proper-1962",
+   "provider": "claude",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "The Second Sunday of Advent: A Study of the Proper in the 1962 Roman Missal"
+  },
+  "claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent-homily": {
+   "canonical": "liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent-homily"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "document": "liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent",
+    "eligibility": "eligible",
+    "inspected": "2026-11-29",
+    "inspected_by": "Anthropic Claude (claude-opus-5-5): proper-study v20 run 4b0244162b1e2201 independent web-review iteration 0",
+    "inspection": "Iteration 0 reconverted current sources with tools/web-edition (pandoc 3.11) and every converter fidelity audit, reproducing the reviewed bytes, and tools/check-web-edition found the leaf eligible. It compared every section's text word by word, and the sequence of italic and bold spans, with sections/*.tex; checked the headings and anchors, the proper-element anchors, the map and comparison tables, the four senses of each of the four interpretations, the Latin propers, the source notes, the generated chronology table and evidence, the scope appendix and References, every internal link and id, the revision stamp and the rights colophon; checked the psalm numbering with scripts/_psalms.py; and found 50 of 52 checkable quotation fragments in the registered witnesses. Because the sealed browser-products cache was stale, the site's render_page could not be used: the page was assembled with the site's own Markdown, table, reader-markup, publication-reader and layout primitives under a hand-built reader context, with site.css and the reader CSS, and rendered in headless Chromium at 1280 px and in a 390 px viewport (conversion SHA-256 4ea23d01bf9108ce510dd40fa31d6203304bbd62eff145eeafae99831972ba45). A full site build, the synthesis and homily readers and all PDFs were outside this inspection.",
+    "record_type": "web-edition",
+    "reviewed": "2026-11-29",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/generation-metadata.tex",
+    "src/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/homily.tex",
+    "src/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/proper-components.toml"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent-homily",
+   "edition": "homily",
+   "entrypoint": "src/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/homily.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent-homily",
+   "kind": "proper-1962",
+   "provider": "claude",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "The Second Sunday of Advent: Blessed Is He That Shall Not Be Scandalized"
+  },
+  "claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent-synthesis": {
+   "canonical": "liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent-synthesis"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "document": "liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent",
+    "eligibility": "eligible",
+    "inspected": "2026-11-29",
+    "inspected_by": "Anthropic Claude (claude-opus-5-5): proper-study v20 run 4b0244162b1e2201 independent web-review iteration 0",
+    "inspection": "Iteration 0 reconverted current sources with tools/web-edition (pandoc 3.11) and every converter fidelity audit, reproducing the reviewed bytes, and tools/check-web-edition found the leaf eligible. It compared every section's text word by word, and the sequence of italic and bold spans, with sections/*.tex; checked the headings and anchors, the proper-element anchors, the map and comparison tables, the four senses of each of the four interpretations, the Latin propers, the source notes, the generated chronology table and evidence, the scope appendix and References, every internal link and id, the revision stamp and the rights colophon; checked the psalm numbering with scripts/_psalms.py; and found 50 of 52 checkable quotation fragments in the registered witnesses. Because the sealed browser-products cache was stale, the site's render_page could not be used: the page was assembled with the site's own Markdown, table, reader-markup, publication-reader and layout primitives under a hand-built reader context, with site.css and the reader CSS, and rendered in headless Chromium at 1280 px and in a 390 px viewport (conversion SHA-256 4ea23d01bf9108ce510dd40fa31d6203304bbd62eff145eeafae99831972ba45). A full site build, the synthesis and homily readers and all PDFs were outside this inspection.",
+    "record_type": "web-edition",
+    "reviewed": "2026-11-29",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/generation-metadata.tex",
+    "src/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/proper-components.toml",
+    "src/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/synthesis.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent-synthesis",
+   "edition": "synthesis",
+   "entrypoint": "src/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/synthesis.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent-synthesis",
+   "kind": "proper-1962",
+   "provider": "claude",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "The Second Sunday of Advent: A Concise Study of the Proper in the 1962 Roman Missal"
   },
   "claude/liturgy/roman-rite/1962/propers/temporal/48-eighth-after-pentecost": {
    "canonical": "liturgy/roman-rite/1962/propers/temporal/48-eighth-after-pentecost",
