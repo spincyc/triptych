@@ -11,7 +11,7 @@ Last reconciled: 2026-11-30.
 
 <!-- promised-deliverable: claude-pc-s02-advent-year-b-2026-12-06 -->
 
-**Accepted and archived; publication to `main` pending.** On 2026-11-30 the
+**Complete: pushed to `main`, deployed and verified live.** On 2026-11-30 the
 maintainer asked for the Claude Novus Ordo proper-study documents for the
 upcoming Second Sunday of Advent, with publication to `main` on completion.
 
@@ -52,6 +52,68 @@ hygiene validation as private paths; a bare top-level system directory name
 now reads as prose. The run is archived in the leaf; the driver's account,
 with the defects left for other owners, is
 [CYCLES.md](workflows/reviews/claude-pc-s02-production-2026-11-30/CYCLES.md).
+
+After acceptance, the tooling change (`d2ab2ce1dd`) and the archive
+(`8adcccd9b4`) were committed.
+
+`origin/main` had moved by eighteen commits, all of them the GPT production
+of this identity, so they were merged (`0e5c7ba118`). The merge took the
+following resolutions:
+- the work register, deliverable ledger and production plan kept both sides;
+- the catalog row took main's ChatGPT cell and bare marker with this
+  branch's Claude cell and `claude:` marker;
+- `events.yaml` kept both new events for John's preaching (main's dated
+  `life-of-christ.john-begins-preaching`, this branch's claimless
+  `life-of-christ.preaching-of-john-the-baptist`); merging them is left to
+  the chronology owner;
+- `fragment-loci.yaml` took main's edges plus the two Gregory edges this
+  branch alone added;
+- for the USCCB readings edition both runs registered, main's record was
+  taken; each leaf keeps its own artifact record for the same bytes, and the
+  Claude leaf's one binding to it and its source disposition were repinned
+  to the new fingerprint, since a binding's fingerprint covers the edition;
+- the derived values took main's and were recomputed.
+
+Git merged both runs' orientation contexts for Mark 1:1-8 without a
+conflict, which the chronology loader refuses as an overlap; main's context
+was kept (`80b08ef4ff`). These were then refreshed over the merged tree:
+- the source-family ledger's catalog pin (`459ec65fa3`);
+- the corpus and reader indexes (`b321e1955e`);
+- browser products, 13 products and 31,571 files (`cafe95afbf`);
+- release bindings, 80 changes (`3513ce9edf`);
+- the corpus index once more (`84ec6937ad`), the fixed point.
+
+On `84ec6937ad` these local gates passed:
+- `make check-deployment-sources`;
+- `make public-site`, with no staging-scan fault;
+- `public-alpha verify --deployment-target github-pages`;
+- `make check-release-bindings`, with 0 stale.
+
+`native-print-compile` typeset all three editions under pdftex and passed
+(33, 12 and 4 pages, as reviewed).
+
+`84ec6937ad` reached `main` as a fast-forward from `1f2f488a26`. Pages run
+[46512901078](https://github.com/spincyc/triptych/actions/runs/46512901078)
+passed the deployment source checks, the canonical index check, all eight
+print-compile shards, print-verify, build and deploy. These pages are
+byte-identical live and in the local build:
+- the three web readers;
+- the three print pages;
+- the Novus Ordo catalog.
+
+The merge changed the shared chronology in the editions' source closure, so
+the study's and the concise study's derived "Last revised" stamp moved to
+`2026-11-30T20:16:28Z`; the homily keeps `2026-11-30T18:40:46Z`. The live
+study's generated Scriptural Date and Location appendix therefore differs
+from the reviewed conversion in some rows and in the stamp:
+- main's orientation contexts now fill the psalm row and give 2 Peter its
+  place;
+- the Entrance Antiphon rows follow main's corrected citation (Isaiah 30:19
+  and 30:29);
+- the Gospel row shows main's dated event (A.D. 27-29, from Luke 3:1 and
+  the NABRE note) under main's label for Mark 1:1-8.
+The study's own prose is the reviewed text; it sends the reader to the
+appendix for dates and depends on none of these rows.
 
 ## GPT U.S. Second Sunday of Advent, Year B, 6 December 2026
 
