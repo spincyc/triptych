@@ -66,7 +66,13 @@ reproduced the concise guide's prescribed opening. The complete browser
 record and check passed for 13 products and 31,560 files. The scoped
 release refresh bound 134 changed or newly admitted paths, including the
 two existing Catholic Encyclopedia and à Lapide witnesses used here.
-Terminal acceptance and live deployment remain open.
+The proper-study run reached **ACCEPTED** with five independent reviews.
+Both exports of the 96-file archive reproduced all 44 native packets,
+44 results and three interventions verbatim. The
+[production record](workflows/reviews/gpt-pc-s02-b-advent-2026-12-06/CYCLES.md)
+and [verification receipt](workflows/reviews/gpt-pc-s02-b-advent-2026-12-06/ARCHIVE-VERIFICATION.json)
+record the review cycles and the archive digest. The public build, push
+to main and live verification remain open.
 
 On return to research, the whole-leaf chronology check tried to open the
 homily before its authoring stage. The check now follows each available

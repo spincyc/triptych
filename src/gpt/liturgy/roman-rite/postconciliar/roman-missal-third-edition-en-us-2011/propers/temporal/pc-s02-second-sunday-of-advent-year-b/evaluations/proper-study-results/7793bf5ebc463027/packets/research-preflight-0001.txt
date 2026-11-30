@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v20
+WORKFLOW_DIGEST: 81d5ea24d5b46f918fcf703ca2c7f13dd9b7154fa34b674219fac23785449f64
+RUN_ID: 7793bf5ebc463027
+COMMIT: 41b1e98c319386a25321c4d85e67d59d817aacd6
+STAGE: research-preflight
+ITERATION: 1
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"2026-12-06","proper":"liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b","provider":"gpt","research_handoff":"none"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"RES-004","location":"research/context.md, line 37; research/scope.md, Graduale Romanum witness row","problem":"The context cites \u201cSolesmes, 1974\u201d while the title page of the inspected delivery reads Solesmis MCMLXXIX. The scope table already records the later printing. The context leaves a reader unable to tell which printing supplies pp. 18\u201321.","required_result":"Identify the inspected 1979 printing in context. Retain a separately identified 1974 edition date if the source supports that bibliographic distinction.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

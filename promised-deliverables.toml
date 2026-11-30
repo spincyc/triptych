@@ -9,12 +9,26 @@ state = "in_progress"
   [[deliverables.requirements]]
   id = "gpt-pc-s02-b-workflow"
   criterion = "The dated PC-S02-B proper-study run reaches ACCEPTED with independent reviews of the evidence, study, concise guide, homily and web edition, and the accepted run is archived."
-  status = "open"
+  status = "pass"
+  evidence = [
+    "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/evaluations/proper-study-results/7793bf5ebc463027/record.md",
+    "workflows/reviews/gpt-pc-s02-b-advent-2026-12-06/ARCHIVE-VERIFICATION.json",
+    "workflows/reviews/gpt-pc-s02-b-advent-2026-12-06/CYCLES.md",
+  ]
 
   [[deliverables.requirements]]
   id = "gpt-pc-s02-b-publication"
   criterion = "The three editions pass source, print compilation and release checks, reach origin/main and are verified on the live site."
   status = "open"
+  evidence = [
+    "library/novus-ordo-liturgy.md",
+    "workflows/reviews/gpt-pc-s02-b-advent-2026-12-06/NATIVE-PRINT/summary.json",
+    "release/publications/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b.json",
+    "release/publications/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b-synthesis.json",
+    "release/publications/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b-homily.json",
+    "release/public-alpha.json",
+    "PROJECT-WORK.md",
+  ]
 
 [[deliverables]]
 id = "claude-1962-02-advent-2026-12-06"
