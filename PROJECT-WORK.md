@@ -46,6 +46,11 @@ and alternatives. The research record also identifies three working archive
 links verified against the original Bede and Jerome witnesses. Fresh reviews
 of the revised sources, the homily, web review and publication are pending.
 
+On return to research, the whole-leaf chronology check tried to open the
+homily before its authoring stage. The check now follows each available
+typed entrypoint through the live document assembly. A regression fixture
+covers the interval after the two studies are authored and before the homily.
+
 ## Claude 1962 Second Sunday of Advent, 2026-12-06
 
 <!-- promised-deliverable: claude-1962-02-advent-2026-12-06 -->
