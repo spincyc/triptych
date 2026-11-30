@@ -43,8 +43,12 @@ passages and Zion's petition. The resulting ten-page proof keeps the
 inventory and four senses on page 1, all dates and their key on page 2,
 themes on pages 3–4 and commentary on page 5. It retains the date claims
 and alternatives. The research record also identifies three working archive
-links verified against the original Bede and Jerome witnesses. Fresh reviews
-of the revised sources, the homily, web review and publication are pending.
+links verified against the original Bede and Jerome witnesses. Independent
+readers accepted the revised research and the full study. The concise guide
+now distinguishes the groups of readers Jerome reports for Isaiah 45:8 and
+explains à Lapide's reading of the messenger. An independent reviewer
+checked those distinctions and the ten-page proof and accepted the concise
+guide with no findings. The parish homily and publication stages are pending.
 
 On return to research, the whole-leaf chronology check tried to open the
 homily before its authoring stage. The check now follows each available

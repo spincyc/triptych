@@ -49,7 +49,7 @@ provider = "gpt"
 run_id = "7793bf5ebc463027"
 workflow = "proper-study"
 workflow_version = 20
-stage = "study-review"
+stage = "synthesis-review"
 iteration = 2
 disposition = "PASS"
 standing = 0
@@ -59,7 +59,7 @@ observation_count = 0
 
 [[stages]]
 stage = "research-review"
-iteration = 1
+iteration = 2
 disposition = "PASS"
 run_id = "7793bf5ebc463027"
 workflow = "proper-study"
@@ -71,6 +71,18 @@ observation_count = 0
 
 [[stages]]
 stage = "study-review"
+iteration = 3
+disposition = "PASS"
+run_id = "7793bf5ebc463027"
+workflow = "proper-study"
+workflow_version = 20
+standing = 0
+accepted_count = 0
+advisory_count = 0
+observation_count = 0
+
+[[stages]]
+stage = "synthesis-review"
 iteration = 2
 disposition = "PASS"
 run_id = "7793bf5ebc463027"
@@ -83,8 +95,8 @@ observation_count = 0
 
 [[advisories]]
 stage = "research-review"
-id = "RES-005"
+id = "RES-006"
 severity = "advisory"
-location = "research/context.md, line 30, final sentence on the unsung Entrance and Communion antiphons"
-problem = "The joint description of GIRM 48 and 87 leaves out a distinction concerning the words a congregation may hear. At the unsung Entrance, GIRM 48 allows the priest himself to adapt the Missal antiphon as an introductory explanation. GIRM 87 gives directions for reciting the Communion antiphon without that permission. The proper and its source are already correctly identified."
-required_result = "When describing the unsung route, mention the priest’s option under GIRM 48 alongside the usual recitation and keep it specific to the Entrance."
+location = "research/chronology-inputs.toml:29, the psalm label repeated in the two generated Psalm 84 rows"
+problem = "The shortened parenthesis in ‘strophes 9ab–14 (whole verses)’ can be read as describing what is sung. The Ordo, printed p. 6, and the dated U.S. reading both stop partway through verse 9. The full verse belongs to the chronology query, and the appointment record correctly preserves the distinction."
+required_result = "Make the parenthesis identify what is dated, for example ‘(whole verses dated)’, while keeping verse 8 identifiable as the response and 9ab as the opening of the strophes."

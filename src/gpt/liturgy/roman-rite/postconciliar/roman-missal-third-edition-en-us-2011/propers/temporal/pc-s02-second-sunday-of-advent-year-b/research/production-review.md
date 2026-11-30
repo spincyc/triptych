@@ -17,3 +17,29 @@ In revision 1 the study distinguishes the two requests in the psalm response fro
 The canonical edition's selected manifest, source roles, component checks, content preflight and generation provenance passed on revision. The canonical web probe with Pandoc and Python Markdown 3.10.3 preserved all twelve appointed-text targets in order. Validation across all three editions awaits the companion entrypoints.
 
 Revision 2 distinguishes the kiss promised in the U.S. psalm from the embrace in Cassiodorus’s text and the completed actions in Augustine’s. Cassiodorus’s friends meeting after a long separation illustrate the concord he sees between the Testaments. The research-edition manifest, component and content checks, and provenance check passed. Pandoc 3.11 and Python Markdown 3.10.3 converted the revised study with all twelve appointed texts in inventory order.
+
+## Concise study, first authoring
+
+The thematic pages contain 805 words of exposition and the developed comparison 2,727, for a total of 3,532 alphabetic words excluding headings, footnotes, inventory, overview, generated chronology and terminal apparatus. At the same psalm verse Augustine understands the earth first as the source of the mortal flesh Christ received through Mary, then as the sinner whose confession tells the truth about his injustice. The comparison distinguishes the shepherd carrying the weak from the work of someone able to remove an obstacle for another person.
+
+The selected synthesis manifest, component membership, source preflight and generation provenance passed. The selected web reader converted with its own entrypoint. The concise References use the archived copies of the Latin Jerome and Bede PDFs whose hashes were confirmed against the acquired copies. The original-host links in the expansive bibliography require its owner's attention.
+
+An 11-page local author proof placed the inventory and overview on page 1 and all 17 chronology rows on page 2. The generated explanatory legend moved to page 3. Themes therefore occupied pages 4–5 and the comparison began on page 6. The artifact checker identified the chronology end marker as the first incorrect position. Both breaks enclosing the chronology, the dates, the table and its legend belong to shared or generated sources. No upstream change or independent print acceptance is included in this authoring pass. The native recipe check passed, but its export still required the homily entrypoint at this stage.
+
+## Expansive study after the chronology revision
+
+The bibliography now links to archived copies of Jerome’s Isaiah commentary, parts II and III, and Bede’s commentary on the Catholic Epistles. The byte lengths and SHA-256 hashes of all three PDFs match the research copies. The discussion of Psalm 85 distinguishes the two requests in verse 8 and identifies the break after 9ab in the appointed strophes. The exposition totals 8,234 words by the same count as above.
+
+The research edition passed the selected manifest and component checks, content preflight and run-provenance check. Its generated chronology contains 17 rows. Pandoc 3.11 and Python Markdown 3.10.3 converted the study with the twelve appointed-text anchors and all three archived references.
+
+## Concise study after the chronology revision
+
+The revised themes contain 778 words and the developed comparison 2,551, for 3,329 words counted on the same basis as the first draft. The Mark comparison gives à Lapide's grammatical reason for joining the first two verses and the consequence he draws for John's preaching. The liturgical resolution identifies the Roman Gradual's two chants between the readings and the opening petitions of both Simple Gradual settings. The shepherd, the kiss of justice and peace, and the confession now retain their textual differences with fewer restatements. The wage illustration is the study's application of Augustine's question.
+
+The selected manifest, component and content checks passed. The selected reader converted from the concise entrypoint. The author proof has ten physical pages. The page markers place the inventory and four overview rows on page 1, the chronology and its legend on page 2, the themes on pages 3–4 and the start of commentary on page 5. Page images show the last four references, revision and rights notice together on page 10. The PDF passed the artifact and rendered metadata checks. The native print recipe check passed; its build still requires the homily entrypoint. This working proof used the canonical TeX and derived revision stamp.
+
+## Concise study, second revision
+
+At Isaiah 45:8 the concise study now distinguishes the two groups Jerome reports in book XIII, part III, p. 130. Some continue the passage about Cyrus and the captives. Others begin a prophecy of the Lord’s coming at this verse. The commentary identifies the different hearers to whom John gives practical instructions later in Luke and names justice as the friend whom peace kisses in Augustine’s psalm. The themes contain 778 words and the developed commentary 2,534, for 3,312 words counted on the same basis as before.
+
+The selected source manifest, component checks, content preflight and run provenance passed. The concise web conversion includes all three revisions. The ten-page working proof passed the physical-page marker and rendered metadata checks. Its opening occupies the prescribed four pages, and the last two references and rights notice appear on page 10. The native recipe check passed. The native export still awaits the homily entrypoint.
