@@ -49,13 +49,13 @@ provider = "claude"
 run_id = "4b0244162b1e2201"
 workflow = "proper-study"
 workflow_version = 20
-stage = "homily-review"
-iteration = 2
+stage = "web-review"
+iteration = 0
 disposition = "PASS"
 standing = 0
 accepted_count = 1
-advisory_count = 10
-observation_count = 5
+advisory_count = 13
+observation_count = 7
 
 [[stages]]
 stage = "homily-review"
@@ -104,6 +104,18 @@ standing = 0
 accepted_count = 1
 advisory_count = 6
 observation_count = 4
+
+[[stages]]
+stage = "web-review"
+iteration = 0
+disposition = "PASS"
+run_id = "4b0244162b1e2201"
+workflow = "proper-study"
+workflow_version = 20
+standing = 0
+accepted_count = 0
+advisory_count = 3
+observation_count = 2
 
 [[accepted]]
 stage = "synthesis-review"
@@ -194,6 +206,30 @@ location = "sections/concise/04-themes.tex L66 ('Psalm 68'), L75-76 ('Ps 17:50',
 problem = "Page 1 tells the reader that psalms are cited in the Vulgate numbering with the Hebrew in parentheses. The themes page does this for the four appointed psalms: Psalm 79 (80), 49 (50), 121 (122) and 84 (85). Five psalms quoted inside the lessons and commentaries carry only the Vulgate number. A reader who checks Ps 17:50 or Ps 24:10 in a Bible numbered from the Hebrew lands in the wrong psalm. The study has the same bare citations (sections/10-each-element.tex L66, L77, L80), so this is inherited."
 required_result = "Add the Hebrew numbers: 'Psalm 68 (69)', 'Ps 17:50 (18:50)', 'Ps 116:1 (117:1)', 'Ps 24:10 (25:10)', 'Psalm 44 (45)'. Alternatively, limit the page-1 note to the appointed psalms."
 
+[[advisories]]
+stage = "web-review"
+id = "WEB-001"
+severity = "advisory"
+location = "sections/00-opening.tex L77 and L105 (web Markdown L30 and L36: map-table rows Introit and Offertory)"
+problem = "The study's note at sections/05-appointed-texts.tex L27-28 (Markdown L45) says psalms are cited in the Missal's numbering 'with the Hebrew number in parentheses'. Yet the Introit verse is printed 'Ps 79:2 (80:1)' and the Offertory 'Ps 84:7–8 (85:6–7)'. Those parentheses use the traditional English verse numbers, which do not count the superscription. The Hebrew numbering is 80:2 and 85:7–8 (scripts/_psalms.py convert_point; guidance/versification.md on the superscription offset). A reader who opens a Hebrew-numbered Bible at 80:1 finds the psalm's title, not the verse. Gradual 49 (50) and Alleluia 121 (122) are unaffected because the two systems agree there. The conversion reproduces the source faithfully, so the defect is in the study's writing."
+required_result = "At the study's next revision the two citations read 'Ps 79:2 (80:2)' and 'Ps 84:7–8 (85:7–8)', matching the stated Hebrew convention. Alternatively, the note says the parenthesis gives English verse numbering. Either way the change is made in the study source, and this conversion is regenerated from it."
+
+[[advisories]]
+stage = "web-review"
+id = "WEB-002"
+severity = "advisory"
+location = "sections/00-opening.tex L21-27 (web Markdown L20: the station paragraph)"
+problem = "The paragraph says Schuster 'hears the name in the chants: the Introit is addressed to the \"people of Sion,\" the Alleluia ..., and the Communion ...', citing The Sacramentary, vol. 1, pp. 324-325. The bound witness (isidore-machine-text-e78f3515 source.txt, physical lines 18227-18330) ties the Sancta Hierusalem station to two chants only: the Alleluia ('with a graceful allusion to the Sancta Hierusalem where the station of to-day is held') and the Communion ('under the figure of the stational Hierusalem'). He closes with 'several graceful allusions to this title' in general. Of the Introit he says only that it is from Isaias xxx and Psalm lxxix, 'the psalm of the Apparitions'. So the Introit link is the study's own inference, presented as Schuster's."
+required_result = "The sentence attributes to Schuster only the Alleluia and Communion allusions, together with his general remark. Any link between the Introit's 'people of Sion' and the station is either removed or stated in the study's own voice."
+
+[[advisories]]
+stage = "web-review"
+id = "WEB-003"
+severity = "advisory"
+location = "sections/20-forerunner-unto-death.tex L85 (web Markdown L277: Hilary's gloss)"
+problem = "The English gloss of Hilary's 'non suae, sed discipulorum ignorantiae consulit' ends with the TeX \"disciples'''\". Pandoc and TeX's own ligature rules both read this as a closing double quote followed by an apostrophe. The web edition therefore prints '…but for his disciples”’ (In Matthaeum …)': the possessive apostrophe has become a stray mark outside the closed quotation. L130 of the same file uses the correct \"'\\,''\"."
+required_result = "The source reads \"disciples'\\,''\" (or equivalent), so the reader sees 'disciples’”' with the possessive inside the closing quotation mark."
+
 [[observations]]
 stage = "study-review"
 location = "research/interpretations.md L165-174 (first interpretation: Alleluia, Offertory, Secret, Communion) and L558-562 (fourth interpretation: Offertory, Secret)"
@@ -218,3 +254,13 @@ note = "Re-recorded from iteration 0 because it still holds. The Epistle row giv
 stage = "synthesis-review"
 location = "sections/00-opening.tex L21-27, L77, L105 and sections/05-appointed-texts.tex L27-28 (expansive study, outside this stage's scope)"
 note = "The accepted expansive study still has the two defects that SYN-003 and SYN-005 named in the concise. It cites Ps 79:2 (80:1) and Ps 84:7-8 (85:6-7) under a note that calls the parenthesis Hebrew, and it lists the Introit among the chants in which Schuster hears the name Jerusalem. The concise now departs from the study at both points, correctly by its sources, and production-review.md (derive-synthesis 1, 'Divergences from the sealed study') records this for the study's owner. No study stage runs after this one to make them agree."
+
+[[observations]]
+stage = "web-review"
+location = "web Markdown L559 (Scriptural Date and Location evidence, Gradual, Historical setting), generated by the shared orientation-v3 chronology appendix"
+note = "The generated entry reads 'No date: the chronology corpus has not yet dated this (research pending).' The phrases 'chronology corpus' and 'research pending' are production vocabulary rather than prose written for readers. This is shared generator output, not leaf writing or a conversion defect, and the same words will appear on every leaf with an undated setting. Recorded for the generator owner."
+
+[[observations]]
+stage = "web-review"
+location = "web Markdown L538 and L563 (Gradual Ps 49, prophetic referent row and evidence); research/scope.md L576-577, L728, L884-886"
+note = "The date table marks the Nativity as the Gradual's disputed prophetic referent, following the shared chronology corpus binding. The leaf's scope.md records three things about it: the step from 'coming' to the Nativity is the binding's own; the checked reception reads v. 3 of the second coming; and the binding was reported to the corpus owner but not repaired here, because it governs other leaves. The study's prose does not read the row as the Gradual's meaning, and the web edition carries the generated row faithfully. When the corpus is corrected, this edition needs regenerating."
