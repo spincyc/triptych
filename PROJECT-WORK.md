@@ -18,7 +18,12 @@ production plan opens GPT target `PC-S02-B`. Run `7793bf5ebc463027`
 passed scope and resolved the dated Mass under the 2011 U.S. Roman Missal.
 The [context and inventory](src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/research/context.md)
 identifies the twelve units, seasonal options and shared Missal owner.
-Research, writing, independent reviews, release and deployment are pending.
+Research produced two readings of the whole Mass and checked 68 source
+deliveries. The [research record](src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/research/scope.md)
+documents the Lectionary and Missal witnesses, exact coverage, textual
+differences and the limits of the available altar-book evidence. The chronology
+distinguishes John's preaching from the composition dates of the Gospels.
+Source registration, cold review, writing and publication are in progress.
 
 ## Claude 1962 Second Sunday of Advent, 2026-12-06
 

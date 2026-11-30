@@ -507,6 +507,23 @@ events:
             of: life-of-christ.nativity
             statement: when he was twelve years old
           label: "When he was twelve years old"
+  - id: life-of-christ.john-begins-preaching
+    title: John preaches repentance at the Jordan
+    dates:
+      - profile: catholic-traditional-v1
+        disposition: preferred
+        basis_class: scripture
+        sources: [bible:douay-rheims:Luke.3.1, bible:douay-rheims:Luke.3.2, bible:douay-rheims:Luke.3.3, artifact.united-states-conference-of-catholic-bishops.new-american-bible-revised-edition.2026-11-30-usccb-web.john-date-2e55d83f]
+        basis: >-
+          Luke places John's call to preach in Tiberius's fifteenth year.
+          The NABRE note on Luke 3:1 bounds its calendar equivalent by
+          alternative ways of counting the first regnal year.
+        date:
+          precision: range
+          from: {year: 27, era: ad}
+          to: {year: 29, era: ad}
+          label: "Tiberius’s fifteenth year, AD 27–29 by different reckonings"
+
   - id: life-of-christ.baptism
     title: The Baptism of Our Lord
     note: >-
