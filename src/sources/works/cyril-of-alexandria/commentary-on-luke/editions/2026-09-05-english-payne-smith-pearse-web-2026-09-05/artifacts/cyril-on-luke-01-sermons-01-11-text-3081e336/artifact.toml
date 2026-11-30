@@ -1,0 +1,20 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.cyril-of-alexandria.commentary-on-luke.english-payne-smith-pearse-web-2026-09-05.cyril-on-luke-01-sermons-01-11-text-3081e336"
+edition_id = "edition.cyril-of-alexandria.commentary-on-luke.english-payne-smith-pearse-web-2026-09-05"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "Payne Smith's 1859 translation is public domain in the United States by publication date. The parent page, retained unchanged as artifact.cyril-of-alexandria.commentary-on-luke.english-payne-smith-pearse-web-2026-09-05.cyril-on-luke-01-sermons-01-11-36441dbd, states: \"All material on this page is in the public domain - copy freely\"; that express dedication covers Roger Pearse's transcription, modernization and presentation, and so this mechanical text derivative of the page. Source words remain excluded from Triptych's CC BY 4.0 grant."
+rights_jurisdiction = "United States"
+provenance = "Derived on 2026-11-30 during source-registration from the tracked parent page, whose SHA-256 36441dbd2cbfb18d594f60b50af911ea7b5f7fe9146e99a14a8aa53ee1efb2ef and byte size 122,017 were recomputed and matched first. The parent was retrieved whole from the host on 2026-09-05. No source wording passed through a model."
+retrieved = "2026-09-05"
+sha256 = "3081e3366aaca3819da42670668c30aeccc1aa195f8d2ec218d6ff7f14d3ca56"
+byte_size = 106338
+indexable = true
+derived_from = "artifact.cyril-of-alexandria.commentary-on-luke.english-payne-smith-pearse-web-2026-09-05.cyril-on-luke-01-sermons-01-11-36441dbd"
+transformation = "pandoc 3.11 INPUT.html --from html --to plain --wrap=none -o OUTPUT.txt; complete source-page conversion, no editorial rewriting. Paragraph boundaries, the host's printed-page markers (|NNN), the translator's footnote calls (rendered as superscript digits) and all footnotes are retained."
+path = "src/sources/works/cyril-of-alexandria/commentary-on-luke/editions/2026-09-05-english-payne-smith-pearse-web-2026-09-05/artifacts/cyril-on-luke-01-sermons-01-11-text-3081e336/cyril-on-luke-01-sermons-01-11.txt"
+encoding = "utf-8"
+notes = "Plain-text projection of the complete host page for Sermons 1-11 (Luke 1-3, printed pp. 1-48), 411 physical lines. It exists so that passages can carry the English with its quotation marks; the parent's raw lines encode them as HTML entities. It is not the untouched 1859 printing: the host states that its online text modernizes the translation."

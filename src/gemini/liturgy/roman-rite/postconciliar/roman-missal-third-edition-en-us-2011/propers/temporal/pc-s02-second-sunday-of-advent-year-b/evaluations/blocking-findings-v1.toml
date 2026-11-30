@@ -1,0 +1,201 @@
+# Blocking findings standing against this publication, the
+# verdicts its evaluation lanes reached, and the observations
+# they recorded outside their own criteria. Written by tpt after
+# each evaluation of this leaf.
+#
+# One record, several stages. Every entry names the stage that
+# raised it, [[stages]] says what each stage last said, and an
+# evaluation replaces its own stage's entries and leaves every
+# other stage's alone -- so what the content evaluation found
+# still stands here after the synthesis evaluation has spoken. A
+# stage that looked and found nothing leaves an empty list
+# rather than no entry: "evaluated, nothing stands" and
+# "nobody has looked" are different facts, per stage.
+#
+# The keys directly below these comments describe the write that
+# last touched this file, and count every stage's entries
+# together. They are its summary line. What a given stage found
+# is in that stage's [[stages]] entry and in the entries naming
+# it -- reading the top-level stage as the record's one stage is
+# the mistake this schema exists to stop.
+#
+# It exists because a run's own results live under build/, which
+# is ignored, which `make clean` and `wt tidy` delete without
+# asking, and which nothing preserves between productions.
+#
+# Nothing reads this back into a run. Carrying findings from one
+# production into the next wants doing where the run's identity
+# can cover it -- a committed record, or this file's hash in the
+# run id and the acceptance audit -- and until then this is a
+# record for people.
+#
+# Escalations -- defects in artifacts no stage of the run may
+# write: guidance, the source library, the tools, the workflow --
+# are written here too, from the run's whole ledger, so that the
+# decision they ask of a maintainer outlives the run directory.
+#
+# Accepted findings are true defects a lane judged not worth a
+# repair round, with the reason it judged so. Advisories are
+# defects that did not merit blocking. Both are here because a
+# verdict that dies with the run is met again by the next cold
+# read as though nobody had ever weighed it, and weighed again --
+# which is how a document in good shape spends a whole iteration
+# budget. A later evaluation reads these before it raises.
+
+standing_findings_schema = 4
+record_type = "standing-blocking-findings"
+document = "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b"
+provider = "gemini"
+run_id = "573c2841e0ad0156"
+workflow = "proper-study"
+workflow_version = 20
+stage = "homily-review"
+iteration = 2
+disposition = "PASS"
+standing = 0
+accepted_count = 1
+advisory_count = 7
+observation_count = 6
+
+[[stages]]
+stage = "homily-review"
+iteration = 2
+disposition = "PASS"
+run_id = "573c2841e0ad0156"
+workflow = "proper-study"
+workflow_version = 20
+standing = 0
+accepted_count = 0
+advisory_count = 1
+observation_count = 0
+
+[[stages]]
+stage = "research-review"
+iteration = 3
+disposition = "PASS"
+run_id = "573c2841e0ad0156"
+workflow = "proper-study"
+workflow_version = 20
+standing = 0
+accepted_count = 0
+advisory_count = 2
+observation_count = 1
+
+[[stages]]
+stage = "study-review"
+iteration = 1
+disposition = "PASS"
+run_id = "573c2841e0ad0156"
+workflow = "proper-study"
+workflow_version = 20
+standing = 0
+accepted_count = 0
+advisory_count = 4
+observation_count = 2
+
+[[stages]]
+stage = "synthesis-review"
+iteration = 3
+disposition = "PASS"
+run_id = "573c2841e0ad0156"
+workflow = "proper-study"
+workflow_version = 20
+standing = 0
+accepted_count = 1
+advisory_count = 0
+observation_count = 3
+
+[[accepted]]
+stage = "synthesis-review"
+id = "SYN-013"
+severity = "accepted"
+location = "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/sections/synthesis/40-commentary.tex:23"
+problem = "The parenthetical English quotation of Nah. 1:9 prints 'affliction shall not rise up a second time' (carried verbatim from the accepted expansive study at sections/30-detailed-commentary.tex:22), whereas Challoner Douay-Rheims reads 'there shall not rise a double affliction' (matching Aquinas's Vulgate lemma 'Non surget duplex tribulatio' in Parma Vol. 14, p. 526) and KJV / 1895 Revised Version read 'affliction shall not rise up the second time' (with 'the' rather than 'a')."
+required_result = "If sections/synthesis/40-commentary.tex (and upstream sections/30-detailed-commentary.tex:22) is reopened, quote Challoner Douay-Rheims ('there shall not rise a double affliction') or paraphrase without quotation marks so every quoted biblical clause matches an identified public-domain study witness verbatim."
+accepted_because = "The wording is carried verbatim from settled prose in the accepted expansive study and was untouched by this revision; the sense of Nah. 1:9 and Aquinas's Sed contra objection is completely accurate, no reader is misled, and forcing a fourth derivation and review round over one article in a secondary cross-reference verse would cost the document more than the slip costs the reader."
+
+[[advisories]]
+stage = "homily-review"
+id = "HOM-007"
+severity = "advisory"
+location = "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/sections/homily/90-note.tex:11,41"
+problem = "Paragraph 8 of the spoken homily (sections/homily/10-homily.tex:15) expounds Isa. 40:4 as 'every mountain of pride is brought low and the humble are lifted up by grace until the way lies plain,' which draws on St. Gregory the Great, Homiliae in Evangelia XX §3 (src/sources/works/gregory-the-great/homiliae-in-evangelia/editions/2026-09-17-wikisource/passages/20.1-15-luke-3.toml: valleys signify the humble filled with grace, mountains and hills signify the proud; echoed by St. John Chrysostom, Homilies on Matthew X §3, and St. Jerome, In Isaiam XI, PL 24 col. 416). In sections/homily/90-note.tex:11 and References (line 41), however, Gregory's Homily XX is cited only at §7 (on Luke 3:6) and Jerome's In Isaiam XI cites cols. 414-415 and 418-419 (omitting col. 416), leaving that specific supporting locus unrecorded in the source note."
+required_result = "If sections/homily/90-note.tex is revised in a future pass, cite Homiliae in Evangelia XX §§3, 7 at lines 11 and 41 (noting §3 for the humble valleys and proud mountains of Isa. 40:4 / Luke 3:5), or include col. 416 in Jerome's In Isaiam XI locus at lines 9 and 43."
+
+[[advisories]]
+stage = "research-review"
+id = "RES-012"
+severity = "advisory"
+location = "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/research/scope.md (lines 11, 41, 167, 178, 180, 264), research/source-bindings.toml (lines 516, 767), research/source-dispositions.toml (lines 849, 1228), and src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/shared/formularies/pc-s02-second-sunday-of-advent/propers/verified.md (lines 45, 63)"
+problem = "Physical line citations for two bound whole-artifact OCR/text files containing form-feed (\\x0c) characters were computed with Python str.splitlines() (which splits on \\x0c as well as \\n) rather than the repository's canonical LF-delimited physical-line convention defined in tools/source-library (_physical_line_count and _decoded_physical_lines, text.split(\"\\n\"), which the research files follow correctly on Schuster's \\x0c-bearing isidore-machine-text-e78f3515/source.txt). Specifically: (1) in src/sources/works/catholic-church/sacramentarium-gregorianum-hadrianum/editions/wilson-1915/artifacts/pdf-text-layout-6ca97fd7/source.txt (20,619 LF lines; 432 \\x0c), Wilson 1915 p. 113 Dominica secunda stands at LF lines 7818-7830, Super oblata ('tuis nobis succurre praesidiis') at LF line 7826, and Ad complendum ('Repleti cibo') at LF lines 7827-7830 (while St. Felicitas stands at LF lines 7659-7661); str.splitlines() shifted these +170 to lines 7988-8000, 7996, and 7998-8000 (which in LF-delimited lines land on printed p. 117 In Dedicatione Ecclesiae / Alia. Prope esto... / Mentes nostras...) and led research/scope.md line 11 to state erroneously that LF lines 7827-7830 belong to St. Felicitas; (2) in src/sources/works/origen/homiliae-in-ezechielem/editions/2014-hooker/artifacts/complete-english-homily-pages-46dfd5c2/origen-ezekiel-english-pages.txt (7,286 LF lines; 195 \\x0c), Homily 13.2(2) stands at LF lines 6690-6744 ('Arise, Jerusalem,'39 at LF line 6733; fn. 39 'Isa. 51.17.' at LF line 6744); str.splitlines() shifted these +179 to lines 6868-6923, 6912, and 6923 (which in LF-delimited lines belong to Homily 13.2(8)-(10)). Both witnesses were genuinely inspected, their printed pages, section numbers, textual controls, non-substitution rules, and false-positive exclusion are substantively accurate, neither is registered as a ranged passage or segment record, and no shifted line number reaches reader-facing study prose."
+required_result = "If research files or the shared Missal formulary owner are reopened, replace the str.splitlines()-shifted line numbers with canonical LF-delimited physical lines matching tools/source-library: for Hadrianum pdf-text-layout-6ca97fd7/source.txt, use lines 7818-7830 for Dominica secunda, line 7826 for Super oblata ('tuis nobis succurre praesidiis'), and lines 7827-7830 for Ad complendum ('Repleti cibo'), removing the erroneous St. Felicitas correction claim in research/scope.md line 11 (and refreshing chronology artifacts if the shared owner changes); for Origen origen-ezekiel-english-pages.txt, use lines 6690-6744 (esp. line 6733 for 'Arise, Jerusalem,' and line 6744 for fn. 39)."
+
+[[advisories]]
+stage = "research-review"
+id = "RES-013"
+severity = "advisory"
+location = "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/research/interpretations.md (line 33)"
+problem = "The secondary-corroboration parenthetical in Lane 1 cites 'Gregory the Great [father], Hom. in Ev. VII §2 & XX §2 — John's baptism as umbra veritatis and imitatione sacramenti.' In the verified Latin passage src/sources/works/gregory-the-great/homiliae-in-evangelia/editions/wikisource-web-2026-09-17/passages/7.1-4-john-1.toml (line 14), imitatione sacramenti occurs in Homily VII §3, not §2 (§2 treats vox vs. Verbum; §3 treats John's water-baptism as imitatione sacramenti and the shoe-latchet ligatura mysterii). Research/scope.md (line 149) and research/interpretations.md (lines 91, 172) already cite Hom. VII §§2-3 / §3 accurately."
+required_result = "Update 'Hom. in Ev. VII §2 & XX §2' at research/interpretations.md line 33 to 'Hom. in Ev. VII §3 & XX §2' (or 'Hom. in Ev. VII §§2-3 & XX §2') if research/interpretations.md is edited again, and ensure downstream study prose cites Homily VII §3 for imitatione sacramenti."
+
+[[advisories]]
+stage = "study-review"
+id = "STU-001"
+severity = "advisory"
+location = "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/sections/50-lane-two-advents.tex:16,40"
+problem = "Both lines quote 2 Pet. 3:13 from Douay-Rheims as \"new heavens and a new earth, in which justice dwelleth\" (line 16) and \"new heavens and a new earth in which justice dwelleth\" (line 40), silently omitting \"according to his promises,\" from the verbatim Challoner text printed in sections/20-appointed-texts.tex:59 (\"But we look for new heavens and a new earth according to his promises, in which justice dwelleth.\")."
+required_result = "Insert an ellipsis (\"new heavens and a new earth ... in which justice dwelleth\"), restore \"according to his promises,\" or paraphrase without quotation marks so every quoted biblical clause matches the printed Douay-Rheims study text verbatim."
+
+[[advisories]]
+stage = "study-review"
+id = "STU-002"
+severity = "advisory"
+location = "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/sections/30-detailed-commentary.tex:32"
+problem = "The parenthetical Latin quotation for St. Augustine on Ps. 84:8 prints \\work{salutare tuum, id est, Christum tuum}, inserting \"id est,\" from Coxe's English translation (§6, \"that is, Thy Christ\"); the verified Latin passage (src/sources/works/augustine/enarrationes-in-psalmos/editions/latin-migne-corpus-corporum-wikisource-web-2026-09-05/passages/84-9.toml) reads \"salutare tuum, Christum tuum\" without \"id est,\"."
+required_result = "Render the italicized Latin tag strictly as \\work{salutare tuum, Christum tuum} (or place \"that is\" in English outside the Latin tag) so italicized Latin reproduces the verified Migne text verbatim."
+
+[[advisories]]
+stage = "study-review"
+id = "STU-003"
+severity = "advisory"
+location = "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/sections/30-detailed-commentary.tex:46"
+problem = "The cross-reference \"cf. Catena Aurea in Lucam on Luke 3:4\" is placed inside the sentence stating St. Gregory the Great's Last-Judgment exposition of \"all flesh\" in Luke 3:6 (Homiliae in Evangelia XX.7), whereas the bound passage (src/sources/works/thomas-aquinas/catena-aurea-in-lucam/editions/1843-1865-english-oxford-composite-ia/passages/gregory-on-luke-3-4.toml) excerpts Gregory Hom. VII.2 and XX.3 strictly on Luke 3:4 (\"Prepare ye the way of the Lord\") and does not discuss Luke 3:6 or the Last Judgment."
+required_result = "Move the Catena Aurea in Lucam (on Luke 3:4) citation to the preceding sentence discussing Luke 3:4, or clarify explicitly that it preserves Gregory's exposition of preparing the way in v. 4 rather than v. 6."
+
+[[advisories]]
+stage = "study-review"
+id = "STU-004"
+severity = "advisory"
+location = "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/sections/60-lane-incarnate-word.tex:24"
+problem = "The paragraph opens \"Other chants and prayers of the Mass sound the same catholic note,\" but its fourth and fifth sentences introduce Aquinas on the First Reading (Isa. 40:6-8, 11), which is a Scripture reading rather than a chant or prayer."
+required_result = "Broaden the opening sentence to \"Other parts of the Mass sound the same catholic note\" or move the two First Reading sentences into the preceding scriptural subsection so the paragraph's topic sentence matches its contents."
+
+[[observations]]
+stage = "research-review"
+location = "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/sections/"
+note = "Study-owned TeX files appear in REVIEW_SCOPE because they were drafted after research-review iteration 2, and they still reflect the pre-repair text cited by study-review iteration 0 (STU-001 through STU-008). Because REPAIR_TARGETS for research-review is strictly research, those study-owned defects are not duplicated here and remain for author-study to synchronize against the repaired research files."
+
+[[observations]]
+stage = "study-review"
+location = "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/sections/30-detailed-commentary.tex:74; sections/40-lane-penitential-highway.tex:28"
+note = "The sentence summarizing Dom Prosper Gueranger (The Liturgical Year, Vol. 1, p. 174) on Ierusalem, surge appears almost word-for-word identically in both sections; light rephrasing in 40-lane-penitential-highway.tex to highlight penitential detachment would avoid repetition."
+
+[[observations]]
+stage = "study-review"
+location = "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/sections/80-liturgical-resolution.tex:7,11; sections/90-scope.tex:8,12,14"
+note = "While the main commentary and lane prose now reads cleanly at 25-32 words per sentence, five technical sentences in the terminal appendices run 69-83 words and could be split into shorter sentences in any future editorial pass."
+
+[[observations]]
+stage = "synthesis-review"
+location = "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/generated/scriptural-date-location-page.tex (research/chronology-table.tex; research/chronology-annotations.tex)"
+note = "Passage-to-occurrence/place/date lookups succeed cleanly for Is. 40:1-5, 9-11, Is. 30:19, Is. 30:30, Bar. 5:5; 4:36, and Ps. 85 (Heb.; Vg. 84); in the shared orientation-v3 projection (not synthesis-owned), Mark 1:1-8's Narrated event row omits a text-internal episode/place cue and the Luke 3:4, 6 and 2 Pet. 3:8-14 rows omit composition-place notes."
+
+[[observations]]
+stage = "synthesis-review"
+location = "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/sections/40-lane-penitential-highway.tex:16,39; research/scope.md:93; research/interpretations.md:54; research/source-bindings.toml:299"
+note = "While SYN-009 remains cleanly resolved in the concise study, the benignitas/suavitas lemma conflation against Augustine's verified Latin Enarratio in Ps. 84 §15 (84-15.toml, reading suavitatem / suavitas) still stands in these already-accepted upstream records for any future upstream revision."
+
+[[observations]]
+stage = "synthesis-review"
+location = "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/sections/synthesis/30-themes.tex; sections/synthesis/40-commentary.tex; sections/synthesis/90-apparatus.tex"
+note = "The work-title macro \\work{...} is used for short Latin and Greek words and phrases (such as \\work{charis}, \\work{figura}, \\work{speudontas}, \\work{angelus}) rather than \\latin{...} or \\emph{...}; it renders identically today in print and web conversion, matching the accepted expansive study."
