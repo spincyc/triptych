@@ -1,6 +1,24 @@
 schema_version = 1
 
 [[deliverables]]
+id = "claude-pc-s02-correction-2026-11-30"
+owner = "PROJECT-WORK.md"
+promise = "Correct the published Claude postconciliar Second Sunday of Advent, Year B documents for every reader-facing standing advisory and the shared data defects the maintainer approved, with independent review, and publish the correction to main before Sunday 6 December 2026."
+state = "in_progress"
+
+  [[deliverables.requirements]]
+  id = "claude-pc-s02-correction-reviewed"
+  criterion = "An independent fresh review passes every changed sentence of the three documents and every changed shared record (chronology, propers.yaml advent-2, PL 24 containment, Bede In Marci locus pattern) against the sources and the reviewed text."
+  status = "open"
+  evidence = ["PROJECT-WORK.md"]
+
+  [[deliverables.requirements]]
+  id = "claude-pc-s02-correction-live"
+  criterion = "The corrected editions reach origin/main after the deploy gates pass locally, the Pages run succeeds, and the live reader routes match the local site build."
+  status = "open"
+  evidence = ["PROJECT-WORK.md"]
+
+[[deliverables]]
 id = "claude-pc-s02-advent-year-b-2026-12-06"
 owner = "PROJECT-WORK.md"
 promise = "Complete the Claude U.S. postconciliar Second Sunday of Advent, Year B (pc-s02) proper-study workflow for Sunday 6 December 2026: produce the expansive study, concise study and homily with independent cold reviews and their web readers, publish to main and verify the deployment."
