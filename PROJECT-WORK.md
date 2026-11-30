@@ -59,8 +59,11 @@ reader byte for byte. At 390 and 1280 pixels the web reviewer checked its
 review passed with one advisory on the appendix link label. The catalog's
 Second Sunday row now links all three GPT readers in Year B. Three release
 records and the inspection identify the accepted editions. The source and
-document inventories include the new entries. Browser and release checks,
-terminal acceptance and live deployment remain open.
+document inventories include the new entries. The [native print receipts](workflows/reviews/gpt-pc-s02-b-advent-2026-12-06/NATIVE-PRINT/summary.json)
+record two successful passes per edition. The full study has 24 pages, the
+concise guide ten and the homily three. The regular print exporter also
+reproduced the concise guide's prescribed opening. Browser and release
+checks, terminal acceptance and live deployment remain open.
 
 On return to research, the whole-leaf chronology check tried to open the
 homily before its authoring stage. The check now follows each available
