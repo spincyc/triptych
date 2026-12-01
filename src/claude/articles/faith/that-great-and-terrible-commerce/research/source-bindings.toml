@@ -492,7 +492,7 @@ role = "official-control"
 states = ["cataloged", "acquired", "inspected", "verified"]
 verified_on = "2026-11-30"
 source_fingerprint = "sha256:37864ea8b4812ed5540cfeafd15c1d90cfd53f06345f7c448369b0c3f2cfd791"
-context = "Catechism of the Catholic Church 526 with note 208, Holy See English IntraText page, fetched and read 2026-11-30."
+context = "Catechism of the Catholic Church 526 with note 208, Holy See English IntraText page, fetched and read 2026-11-30: the article quotes only the Catechism's own sentence on the marvellous exchange and reports its note citing the Liturgy of the Hours; the English antiphon that follows in the Catechism is not quoted."
 
 [[bindings]]
 source_id = "artifact.catholic-church.catechism.english-vatican-archive-2003.vatican-eng0015-p1o-html-6b6ac0af"
@@ -511,6 +511,48 @@ states = ["cataloged", "acquired", "inspected", "verified"]
 verified_on = "2026-11-30"
 source_fingerprint = "sha256:d8315f6aa15ae2b7faa0769b9635e5ebbac05ec575ed2998aabfd65498f30fad"
 context = "Missale Romanum 2002, Ordo Missae no. 24: the commixture prayer Per huius aquae et vini mysterium, read in the re-fetched hash-identical PDF on 2026-11-30; cited by its opening words only."
+
+[[bindings]]
+source_id = "artifact.catholic-church.missale-romanum.vatican-typica-tertia-2002.secondary-digital-pdf-0b458944"
+loci = ["In Nativitate Domini, Ad Missam in nocte, Super oblata Grata tibi sit, artifact PDF pp. 104-105", "Feria V infra octavam Paschae, Post communionem Exaudi, Domine, artifact PDF pp. 228-229, repeated on later Eastertide weekdays (PDF pp. 233, 239, 243, 249, 254)", "Dominica V Paschae, Super oblata Deus, qui nos, per huius sacrificii veneranda commercia, artifact PDF p. 247", "Die 29 decembris and Feriae temporis Nativitatis, Super oblata Suscipe, Domine, munera nostra, artifact PDF pp. 108, 115, 117", "Dominica XX per annum, Super oblata Suscipe, Domine, munera nostra, quibus exercentur commercia gloriosa, artifact PDF p. 284"]
+role = "currentness-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-11-30"
+source_fingerprint = "sha256:1cb25c1744f5977f70958c52c1b0cd3ee4aa100bdf216e36ae0da42b092fbce4"
+context = "Missale Romanum 2002 (hash-identical PDF re-read 2026-11-30): the commercium prayers the present Missal keeps or recasts. Cited only by words shared with the 1922 Missal or the Leonine Sacramentary; no 2002 English and no further 2002 Latin reproduced."
+notes = "The Christmas Night prayer reads Grata tibi sit for Accepta tibi sit and omits tua gratia largiente; the Easter Thursday prayer agrees with Mame 1922 p. 368 apart from punctuation; the Fifth Sunday of Easter prayer reads summaeque for summae; the Suscipe prayer recasts the Leonine Exercemus prayer."
+
+[[bindings]]
+source_id = "passage.catholic-church.sacramentarium-veronense.feltoe-1896.feltoe-exercemus-20261112-image"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-11-30"
+source_fingerprint = "sha256:b1db2ea093218425b3b5ab691392e26ea89ecef6aa6114bae297911c86ca52b3"
+context = "Feltoe's Sacramentarium Leonianum (1896), printed p. 10, April XXIII Item alia: Exercemus Dne gloriosa commercia offerimus quae dedisti ut te ipsum mereamur accipere per., re-read on the page image of the hash-identical PDF on 2026-11-30."
+
+[[bindings]]
+source_id = "passage.augustine-of-hippo.confessiones.1896-knoll-csel-33.10-43-70"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-11-30"
+source_fingerprint = "sha256:d6cd12a20802e7f9c8fabc02b3bfa2311d4891f320e0032b0b478b7efd3210c9"
+context = "Knöll, CSEL 33 (1896), printed p. 279: Latin of Confessiones X.43.70, cogito pretium meum et manduco et bibo et erogo, read on the page image."
+
+[[bindings]]
+source_id = "passage.acta-papal-archives.aas.083.1991-acta-aas-083.mos-iugiter-arts-2-7"
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-11-30"
+source_fingerprint = "sha256:5572e0d5e9a9826abe8019631f2e19f95c6c38b603715a0ad2eaa2e9c2676f1d"
+context = "Congregation for the Clergy, decree Mos iugiter (22 February 1991), AAS 83 (1991) 443-446: arts. 2 and 7 a), read on the page images and text layer of the hash-identical Holy See PDF."
+
+[[bindings]]
+source_id = "passage.dicastery-for-the-clergy.decree-on-the-discipline-of-mass-intentions-2025.2026-11-30-vatican-it.preamble-arts-1-6"
+role = "currentness-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-11-30"
+source_fingerprint = "sha256:6cb5cc3a293cc65ff1a1411906d3b7f96193ac18665ddc89e952cce00da94fee"
+context = "Dicastery for the Clergy, decree on Mass intentions approved 13 April 2025, in force 20 April 2025: preamble on the danger or appearance of commerce in sacred things, arts. 1 and 6 (Mos iugiter kept in force where no provincial decree), Italian PDF fetched from the Holy See 2026-11-30."
 
 [[bindings]]
 source_id = "artifact.catholic-church.codex-iuris-canonici-1983.latin-vatican-web-codex-2026-07-25.vatican-liber1-html"

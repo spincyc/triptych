@@ -28,6 +28,11 @@ the body, negative results, substitutions and open weaknesses.
 | CIC can. 1; Pascite gregem Dei | existing liber I artifact (hash-identical refetch); new restricted Latin HTML record | Can. 1 read; constitution's date and effective date read. |
 | CCC 460; 2118-2122 | two new restricted artifact records | Holy See pages fetched, hashed and read; bytes not retained. |
 | CIC Latin Book IV and Book VI; English Book VI | existing restricted artifacts | Re-fetched 2026-11-30; SHA-256 identical to the registered values; cann. 848, 945-947, 1380 read. |
+| Missale Romanum 2002, *commercium* prayers (verification round) | existing restricted PDF artifact, hash-identical | Christmas Night super oblata (PDF pp. 104-105), Easter Thursday postcommunion (pp. 228-229; repeated pp. 233, 239, 243, 249, 254), Easter V super oblata (p. 247), Suscipe ... commercia gloriosa (pp. 108, 115, 117, 284) read in the text layer. Cited only by words shared with Mame 1922 or Feltoe; no 2002 English used. |
+| Feltoe, Sacramentarium Leonianum 1896, p. 10 | existing verified passage (feltoe-exercemus image); PDF re-fetched, hash-identical | Page image read: April XXIII, *Exercemus Dne gloriosa commercia offerimus quae dedisti ut te ipsum mereamur accipere per.*, note 8 *Edd. exercentes*. |
+| Augustine, Confessiones X.43.70, Knöll CSEL 33 (1896), p. 279 | new passage on the registered PDF (re-fetched, hash-identical) | Page image read: *cogito pretium meum et manduco et bibo et erogo*. |
+| *Mos iugiter*, AAS 83 (1991) 443-446 | new passage on the registered AAS 83 PDF (re-fetched, hash-identical) | Pp. 443 and 446 read on page images, 444-445 in the text layer: art. 2 §§ 1-2, art. 7 a). |
+| Dicastery for the Clergy decree, 13 April 2025 | new work, edition, restricted artifact and passage | Italian PDF fetched from vatican.va, hashed and read whole: preamble, arts. 1-6, approval clause. |
 
 ## Authority classification used in the body
 
@@ -39,11 +44,15 @@ the body, negative results, substitutions and open weaknesses.
   are presented as images; Nazianzen's question is a theologian's question.
 - Council of Trent, Session VI ch. 7: conciliar teaching that Christ merited
   justification and made satisfaction to the Father, received in CCC 615.
-- St. Thomas: the theology of a Doctor ordering that teaching; II-II q. 100
+- St. Thomas: a Doctor writing three centuries before Trent, whose account the
+  Council's teaching can be read with and which is weighed beneath it; II-II q. 100
   a. 1 ad 3 kept to the human side (merit).
 - CCC: authoritative teaching in catechetical form.
 - CIC: universal law of the Latin Church (can. 1); Book VI as revised in 2021;
   Latin authoritative; stated as of 30 November 2026; CCEO named only.
+- *Mos iugiter* (1991) and the 2025 Dicastery for the Clergy decree:
+  complementary norms on Mass offerings, Latin and Italian controlling, with
+  the article's own English of the phrases quoted.
 - Editorial proposals, labeled in place: the title's reading; the double
   hearing of the pearl parable in reverse (Matt 13:45-46); the pairing of the
   Lent II Gospel and Secret as one commerce; the comparison of Thomas's first
@@ -111,4 +120,9 @@ the surfaces searched.
 - The Breviary claims are tied to the 1888/1908 books; whether the 1962
   Breviary keeps identical arrangements was not checked.
 - The present Liturgy of the Hours is cited only through CCC 526 and its note.
+  The ICEL antiphon itself was not consulted; the CCC 526 English antiphon was
+  removed on the reviewer's identification (CR2-001) and the policy's §3.4,
+  without needing that comparison.
+- The 2002 Missal prayers were read in the PDF text layer, not on page images.
+- The 2025 decree was read in Italian only; no Holy See English was located.
 - The Waterworth English of Trent is read in OCR, not on the page image.
