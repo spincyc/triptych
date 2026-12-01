@@ -1,0 +1,39 @@
+{
+  "artifact_path": "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/research/scope.md",
+  "disposition": "PASS",
+  "finding_dispositions": [
+    {
+      "id": "RES-001",
+      "note": "interpretations.md sections 1, 2 (two-clause controlling claim; Ambrose and Augustine carry the first clause only; Aquinas recast as principal witness to the difficulty, not a carrier), 5 (table rows) and 6 (carrying authors A = Ambrose, Augustine); scope.md 4.2 and witness register; De nat. et gr. and Summa bindings updated (Summa reply 4 added).",
+      "outcome": "repaired"
+    },
+    {
+      "id": "RES-002",
+      "note": "Mame PDF p. 412 = printed p. 298 read at 200 dpi plus a 400-dpi crop of its head and the foot of p. 411, from the registered scan re-hashed 9873693a...; 1962 PDF 375 re-read at 400 dpi. Words agree; differences Jesum/jubeas (j), no comma after jubeas, chant hyphens. Recorded in verified.md (provenance, publication basis, item 11), scope sections 2 item 4 and 11, the Mame binding, and a new pull 7 in retrieved.txt.",
+      "outcome": "repaired"
+    },
+    {
+      "id": "RES-003",
+      "note": "Lasance 1945 'Accounts of Feasts', printed p. 1751 (PDF 1780, read on the page image): 'Pius IX gave it (1863) new Breviary hours and a new Mass'. CE vol. 7 (25 December 1863) and AAS 1 (1909) date the Office only and are not applied to the Mass; no day is claimed. Gueranger's historical section searched (no date). All other uses of 1863 in scope, interpretations, verified.md, retrieved.txt and bindings recast to 'the Mass Gaudens gaudebo' or to the 1862 Pustet printing; scope sections 3, 9 and 13 agree. The Pustet supplement's following Festa novissima carry a Regensburg attestation dated 1866 (text layer), also recorded.",
+      "outcome": "repaired"
+    }
+  ],
+  "iteration": 1,
+  "notes": [
+    "Advisories cleared: RES-004 (Reading B's controlling claim restated so the carried clause is Wisdom preparing her own house, the flesh taken from the Virgin, in an economy prepared before the world, and the Founder making the mother; the one-decree clause and Marian application attributed to the Collect's habitaculum, Ineffabilis Deus and Gueranger; Augustine De civ. Dei XVII.20 (Dods 1871) and Leo Ep. 31.2 (NPNF II/12) read and added; Leo the Great (author-standing father) added as a third carrier of B). RES-005 (all six statements corrected: context does record (commemoratione); verified.md cross-references now scope 2.6/12.2 and 12.3/12.8; scope 10 names CE vol. 14 'The New Testament' (Durand) and adds the CE vol. 4 'King David' article, both read in their tracked article-text derivatives; Bernard refs to 4.10 and Durandus et al. to 4.9; bindings header now records the registered Ordos). RES-006 (Jerome read on the PL 24 page image, PDF p. 317 col. 626 C-D and p. 318 col. 627 A-B: 'Christi respondere sermonibus'; record corrected in scope 4.1, interpretations and bindings).",
+    "For the following source-registration stage: research/source-dispositions.toml no longer matches the bindings (the handoff check reports sources[4] binding_sha256 disagrees). Changed bindings: 4 (Mame scan), 7 (Pustet text), 8 (Lasance scan), 17 (NPNF I/5, De nat. et gr.), 18 (PL 24 OCR), 21 (Summa), 24 (Gueranger vol. 1), 34 (Schuster vol. 5). New bindings 40-44: PL 24 remote scan internet-archive-pdf-e55e8bd2 (reception, Jerome; may satisfy the Jerome deferral's page-image-collation criterion), Augustine De civ. Dei Dods 1871 pg45305-body-lf (reception, Prov 9:1), NPNF II/12 ccel-text-7bb1db6e (reception, Leo Ep. 31.2 on Prov 9:1), CE vol. 7 newadvent-07674d article text (context), AAS 1 (1909) historical-text-2b867bfd (context). No new source records were needed; all five are already registered.",
+    "Receipts (scratch, keep until source-registration finishes): PL 24 scan fetched whole from https://archive.org/download/sanctieusebiihie04jero/sanctieusebiihie04jero.pdf at .scratch/workers/research-1/dl/pl24.pdf, sha256 e55e8bd27f2609985fe45f25ffe65333378fb55f24e7bb3bd804701c2a437c44, 67,109,688 bytes, matched the registered record. Mame, 1962 and Lasance PDFs were read from research-0's receipts (.scratch/workers/research-0/dl/), re-hashed and matched (9873693a..., 648fdb8f..., 6cf3c3d0...). Page renders and crops: .scratch/workers/research-1/img/ (m200-0412, m400-0411/0412, c0412top, c0411top/bot, p400-0375, c0375end, l200-1780, pl24-300-317, pl24-317-rD, pl24-317-rfoot, pl24-150-318). Pull 7 extract: .scratch/workers/research-1/p7-mame-p412.txt. A fresh fetch of newadvent 14530a and 04642b did not match the registered hashes and was not used; the tracked article-text derivatives of the cited deliveries were read instead (the fetched files sit in .scratch/workers/research-1/dl/web/, unused).",
+    "Checks run: tools/source-library validate: valid (bindings=8112); python3 scripts/_proper_study.py check --phase research --mode source --date 2026-12-08: pass; tools/tpt source-reader structure --strict --check: current (20242 files); _proper_study.py source-dispositions: fails as expected until source-registration re-pins (above). Logs in .scratch/workers/research-1/.",
+    "Limits: the Mass's year rests on one hand missal's note (Lasance p. 1751), not on the decree, which remains unread; no day is claimed. Leo's and Augustine's Prov 9:1 loci are English only. The Pustet supplement and its 1866 attestation were read in the text layer only. Chronology records were not regenerated (no input changed). Shared defect reported in scope 12 item 2: the Latin provenance ledger also lacks a Preface row."
+  ],
+  "paths_to_commit": [
+    "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/research/interpretations.md",
+    "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/research/scope.md",
+    "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/research/source-bindings.toml",
+    "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/research/review-dependencies.toml",
+    "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/propers/verified.md",
+    "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/propers/retrieved.txt"
+  ],
+  "stage": "research",
+  "summary": "Repaired the three blocking research findings and cleared all three advisories. RES-001: Aquinas removed from Reading A's carrying authors (now Ambrose and Augustine, credited only with the clause that her singular fullness of grace is the Son's gift for his honour; preservation by the foreseen death is assigned to the Collect and Ineffabilis Deus; Aquinas kept as principal witness to the difficulty and disagreement, ad 2 and ad 4 read). RES-002: Mame 1922 PDF p. 412 (printed p. 298) read on page images from the hash-matched registered scan; the Preface's last line agrees word for word with 1962 p. 294, recorded in verified.md and scope sections 2 and 11. RES-003: the year 1863 for the Mass Gaudens gaudebo bound to Lasance 1945 p. 1751 (PDF 1780, page image), with Holweck CE vol. 7 and AAS 1 (1909) recorded as dating only the Office; every other '1863' recast to what the witnesses show, and section 9 agrees."
+}

@@ -1,0 +1,309 @@
+{
+  "disposition": "CHANGES_REQUIRED",
+  "findings": [
+    {
+      "id": "HOM-001",
+      "location": "sections/homily/10-homily.tex lines 31-33 ('In the next verse Mary is troubled at his words. St Ambrose says that she was troubled because she had never heard such a blessing: it had been read nowhere and known nowhere before.'); sections/homily/90-note.tex lines 92-96 (the Ambrose entry: 'quia benedictionis novam formulam mirabatur ... paraphrased closely')",
+      "problem": "The speech's first use of a Father gives him a reason he does not give. Ambrose explains two things and gives each its own cause (Expositio evangelii secundum Lucam II.8-9; registered Migne text, artifact luke-1-26-29-checked-605a4c17, lines 8-10). Mary's fear he puts down to a virgin's modesty: 'Trepidare virginum est, et ad omnes viri ingressus pavere ... Maria etiam salutationem angeli verebatur' (II.8). Of her pondering what the greeting could be (his lemma 'Erat tamen, inquit, cogitans, qualis esset haec salutatio') he says it was 'cum verecundia, quia pavebat: cum prudentia, quia benedictionis novam formulam mirabatur, quae nusquam lecta est, nusquam ante comperta' (II.9): with modesty, because she was afraid; with prudence, because she wondered at the new form of blessing. The homily drops 'wondered' and makes the newness of the blessing the cause of her trouble, which Ambrose explains otherwise. The note calls the line a close paraphrase of 'quia ... mirabatur', and it is not one. The study's own English of the clause keeps 'because she wondered at the new form of blessing' (sections/20-preserved-by-the-foreseen-death.tex lines 17-20), so the homily is where the verb is lost.",
+      "repair_target": "homily",
+      "required_result": "The speech credits Ambrose only with what II.8-9 says, and the note describes the speech's wording truthfully. For example: 'In the next verse Mary is troubled at his words, and she wonders what this greeting can be. St Ambrose says that she wondered at it because she had never heard such a blessing: it had been read nowhere and known nowhere before. It was kept for her alone.' Or, keeping her trouble as Ambrose explains it: 'St Ambrose says that she was afraid, as a modest virgin is when a stranger greets her, and that she wondered at the greeting because she had never heard such a blessing.' Correct the note's Ambrose entry to match the new wording, and update the spoken word count and pace in the note and in research/production-review.md if they change.",
+      "severity": "blocking"
+    },
+    {
+      "id": "HOM-002",
+      "location": "sections/homily/10-homily.tex lines 85-117 (the Introit and Communion paragraph, the Lesson paragraph and the Advent-Collect paragraph), with the long sentences at lines 33-36, 102-105 and 114-117",
+      "problem": "For a listener hearing it once, the second half carries the most material with the least help. Lines 85-117 bring in twelve quoted phrases in about 430 words: Isaiah, the Communion, Jerome, Lk 1:47, Prov 8:22, 8:24 and 9:1, the Advent Collect, Prov 8:34 and 8:35, and the Advent Secret. The Lesson paragraph introduces the second interpretation in three one-sentence statements in a row (the Fathers, Augustine, the Church). It then settles that interpretation in one 40-word sentence with three ideas (lines 102-105): in God's counsel before the world, chosen for the Son's sake, and prepared as the dwelling by his death. The Advent-Collect paragraph takes two steps. First come the shared verb and Christmas (lines 107-112). Then it returns to the end of the Lesson, quoted two paragraphs earlier, and in one sentence links 'watching' to 'stir' and to 'no support of merits' (lines 112-117). Ambrose's sentence at lines 33-36 (44 words) also holds three clauses. The movement can still be followed, so this is advisory.",
+      "required_result": "In this stretch, give each paragraph one step and each sentence one idea. For example: (a) lines 102-105: 'Before the world was made, she was in God's counsel with her Son, chosen for his sake. When her time came, God made her the worthy dwelling the Collect speaks of, and he did it by the death that Son would die.' (b) Start a new paragraph at 'The Lesson ended', and keep one of its two quotations: 'The Lesson ended by blessing the man who watches daily at Wisdom's gates. We need God to stir us even to watch, and the Secret of last Sunday, said again today, asks his help \"where no support of merits is at hand.\"' (c) lines 33-36: 'She alone is called full of grace, he says, because she alone obtained the grace which no other had merited. She received it so that she might be filled with the Author of grace, the Son she was to conceive.'",
+      "severity": "advisory"
+    },
+    {
+      "id": "HOM-003",
+      "location": "sections/homily/10-homily.tex lines 53-54 ('He held that Mary's purity was the highest of any creature's after Christ's') and lines 127-128 ('he will ask that her prayers may free us from all our sins')",
+      "problem": "Two theological statements are less exact than their sources. (1) In reporting Aquinas, the sentence ranks Christ's purity among the purity of creatures. Aquinas says that after Christ, who as the universal Saviour of all needed not to be saved, the purity of the Blessed Virgin holds the highest place (ST III q.27 a.2 ad 2, checked in the registered Dominican English). (2) The Secret asks God that we may be freed through her intercession: 'eius intercessione a culpis omnibus liberemur' (Lasance: 'through her intercession, we may be freed from all sin'). The speech makes her prayers the agent that frees from sin. Each occurs once, and most listeners will hear them rightly.",
+      "required_result": "(1) 'He held that, after Christ, Mary's purity was the highest of all.' (2) 'and he will ask that, through her prayers, we may be freed from all our sins.'",
+      "severity": "advisory"
+    },
+    {
+      "id": "HOM-004",
+      "location": "sections/homily/10-homily.tex lines 109-110 ('In the Latin the two prayers use the same verb.')",
+      "problem": "The speech has already given both verbs in English as 'prepared' (line 41) and 'to prepare' (line 108), and the next sentence draws the point in English, so the clause tells the listener nothing he can use. It is also the series' recurring device. In the Second Sunday of Advent homily the same Collect is followed by 'In the Latin, the Collect's verb for prepare is the verb of the Gospel's last line' (src/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/sections/homily/10-homily.tex line 115). The First Sunday's homily opens the same kind of remark with 'In the Latin' twice (lines 55 and 115). An assembly that heard Sunday's homily will hear 'In the Latin' attached to the same prayer two days later.",
+      "required_result": "Cut the clause and let the English make the pairing, for example: 'God prepared a dwelling for his Son in Mary; in last Sunday's Collect we ask him to stir up our hearts so that we may prepare his ways.' The note may keep the Latin fact (praeparasti beside praeparandas).",
+      "severity": "advisory"
+    },
+    {
+      "id": "HOM-005",
+      "location": "sections/homily/90-note.tex lines 51-70 ('Connections that are the preacher's own') and lines 120-121 (Schuster), against sections/homily/10-homily.tex lines 114-117 and 128-130",
+      "problem": "Two links that the speech draws are neither listed as the preacher's nor credited to anyone. (1) 'Even for that watching we need God to stir us' (lines 114-117) joins the Lesson's beatitude (Prov 8:34) to the Advent Collect's 'Stir up' and to the Advent Secret. The note lists only 'that the watching at Wisdom's gates is Advent's'. (2) 'The victim is the Son whose death, foreseen, preserved his mother at her conception' (lines 128-130) joins the Secret's saving victim to the Collect's death foreseen. Schuster says the Secret's sacrifice 'represents the price at which Jesus bought for his Blessed Mother the privilege' (The Sacramentary III, pp. 304-305, as research/scope.md 4.2 records), but the note credits Schuster only with the Introit (p. 301). The note is where a homily records which links are its own.",
+      "required_result": "Add both links to the note. List the first as the preacher's own. Credit the second to Schuster at his page, extending the References entry beyond p. 301, or list it as the preacher's own.",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 0,
+  "observations": [
+    {
+      "location": "sections/20-preserved-by-the-foreseen-death.tex lines 17-20; sections/concise/10-commentary.tex lines 21-23",
+      "note": "Both studies frame Ambrose II.9 as 'Mary was troubled, he says' / 'She was troubled, he says', followed by 'quia ... mirabatur'. Their English of the clause keeps 'because she wondered at the new form of blessing', but Ambrose puts her fear down to modesty (II.8) and ties the new form to her prudent wondering (II.9). The misattribution in HOM-001 grew from this frame."
+    }
+  ],
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "roman-1962",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "commemoration-collect",
+            "lesson",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "commemoration-secret",
+            "preface",
+            "communion",
+            "postcommunion",
+            "commemoration-postcommunion"
+          ],
+          "key": "homily-body",
+          "kind": "homily",
+          "path": "sections/homily/10-homily.tex",
+          "references": [
+            "propers/verified.md",
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "depends_on": [
+            "homily-body"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "commemoration-collect",
+            "lesson",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "commemoration-secret",
+            "preface",
+            "communion",
+            "postcommunion",
+            "commemoration-postcommunion"
+          ],
+          "key": "homily-note",
+          "kind": "terminal-apparatus",
+          "path": "sections/homily/90-note.tex",
+          "references": [
+            "propers/verified.md",
+            "research/interpretations.md",
+            "research/scope.md"
+          ]
+        }
+      ],
+      "document": "liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception",
+      "element_keys": [
+        "introit",
+        "collect",
+        "commemoration-collect",
+        "lesson",
+        "gradual",
+        "alleluia",
+        "gospel",
+        "offertory",
+        "secret",
+        "commemoration-secret",
+        "preface",
+        "communion",
+        "postcommunion",
+        "commemoration-postcommunion"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "Ambrose of Milan",
+            "Augustine of Hippo",
+            "Thomas Aquinas",
+            "Jerome",
+            "Cyril of Jerusalem",
+            "Alfredo Ildefonso Schuster"
+          ],
+          "carrying_authors": [
+            "Ambrose of Milan",
+            "Augustine of Hippo"
+          ],
+          "component_keys": [
+            "preserved-by-the-foreseen-death"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "commemoration-collect",
+            "lesson",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "commemoration-secret",
+            "preface",
+            "communion",
+            "postcommunion",
+            "commemoration-postcommunion"
+          ],
+          "key": "preserved-by-the-foreseen-death",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "authors": [
+            "Athanasius of Alexandria",
+            "Augustine of Hippo",
+            "Leo the Great",
+            "Ambrose of Milan",
+            "Alfredo Ildefonso Schuster",
+            "Prosper Gu\u00e9ranger"
+          ],
+          "carrying_authors": [
+            "Athanasius of Alexandria",
+            "Augustine of Hippo",
+            "Leo the Great"
+          ],
+          "component_keys": [
+            "wisdoms-dwelling-prepared"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "commemoration-collect",
+            "lesson",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "commemoration-secret",
+            "preface",
+            "communion",
+            "postcommunion",
+            "commemoration-postcommunion"
+          ],
+          "key": "wisdoms-dwelling-prepared",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "authors": [
+            "Ambrose of Milan",
+            "Jerome",
+            "Augustine of Hippo",
+            "Cyril of Jerusalem",
+            "Thomas Aquinas",
+            "Honorius Augustodunensis",
+            "Alfredo Ildefonso Schuster"
+          ],
+          "carrying_authors": [
+            "Ambrose of Milan",
+            "Jerome",
+            "Augustine of Hippo"
+          ],
+          "component_keys": [
+            "all-fair-bride-and-city"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "commemoration-collect",
+            "lesson",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "commemoration-secret",
+            "preface",
+            "communion",
+            "postcommunion",
+            "commemoration-postcommunion"
+          ],
+          "key": "all-fair-bride-and-city",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-date-location",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception",
+    "files": {
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/homily.tex": "a59e614ae91d1f9d2742635f98c7dd026240451ae60f4eb869ebf866c3c4dc26",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/propers/verified.md": "784d66fbb29a2e9a0ec5235e17ad73f29f48cf59e0d30460a0f37b8ea76a1aa0",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/research/interpretations.md": "98c59968bc6245a5ce1b067237328a3ca1713d79e420282f6709f28848993e9a",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/research/scope.md": "a57239efe014882b2896313653b820cf3420deca8b9339352c6977c1c1d2fe14",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/sections/homily/10-homily.tex": "556d108d4d009196f6121d54d0dfa8c8f9a197167f0cceab7d04d36f7b951fcf",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/sections/homily/90-note.tex": "48ece795020a15b23b0a6a68f935b2829fdc3cc803a3f8f8f13af780e98ab8af",
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/preamble.tex": "93c252c481a4938db4b70b9f09a0edeaa667a0db8bf94e643caa07e7f2b34619",
+      "src/common/propers-format.tex": "7fd57a91416b5e024011f781e2f124fa2fe07132fbec315abb6f5c0c323ceeec",
+      "src/common/propers-homily.tex": "bd8098dbbd899d7942bad73ffbe7f7dba30d63d59df363a81745a8f68125499b"
+    },
+    "generation_provenance": {
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "20",
+            "81d5ea24d5b46f918fcf703ca2c7f13dd9b7154fa34b674219fac23785449f64",
+            "fd80daa91a9048d8",
+            "cc06de1d42c21f6cf9c78949b33d20e037855bd8",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "provider": "claude",
+    "review": "homily",
+    "schema": 1
+  },
+  "stage": "homily-review",
+  "summary": "Cold review of the Claude 1962 homily for the Immaculate Conception (homily.tex with sections/homily/10-homily.tex and 90-note.tex; all ten sealed inputs matched their REVIEW_INPUTS hashes). The body was read through once as a listener would hear it, then checked against the sources at their loci: Ambrose, Expositio evangelii secundum Lucam II.8-9, in the registered Migne text; Aquinas, ST III q.27 a.2 with obj. 2 and ad 2, in the registered Dominican English; Jerome, Dialogue against the Pelagians I.16 (NPNF II/6); Augustine, De civitate Dei XVII.20 (Dods); Ineffabilis Deus in the 1855 English (the Wisdom application and the definition's 'Saviour of mankind'); every Missal, Lasance and Douay form against propers/verified.md; and the study's first two interpretations, its comparison and the limits in research/interpretations.md and scope.md. The speech belongs to this Mass and would not survive a change of readings. Its one argument is made in the preacher's voice. The Collect says Mary was kept from all stain by her Son's death, foreseen, which answers Aquinas's objection that a Mary never stained would not have needed Christ. Her purity is therefore her Saviour's first work, and the same death, offered in this Mass, is asked for the hearers. The one response is confession before Christmas, said once and drawn from the Collect's petition. No Latin is spoken, no date is given aloud, no anecdote or clerical identity is claimed, and Aquinas's disagreement is stated, not hidden. The spoken words were recounted at 1,309, about 10.1 to 10.9 minutes at 120 to 130 words a minute by arithmetic only; no delivery was timed. One blocking defect: the opening credits St Ambrose with a reason for Mary's trouble that he does not give. Five advisories cover the density of the second half, two imprecise theological sentences, a redundant 'In the Latin' clause that repeats the series' device, and two links missing from the note. Limits: Schuster's pages and the Lasance and Douay scans were not re-read on their page images (their recorded transcriptions in propers/verified.md and research/scope.md were used); no print or web output was inspected. Verdict: CHANGES_REQUIRED."
+}

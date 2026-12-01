@@ -1,0 +1,516 @@
+{
+  "disposition": "PASS",
+  "findings": [
+    {
+      "id": "STU-008",
+      "location": "sections/05-appointed-texts.tex line 120 (Lesson); propers/verified.md line 235",
+      "problem": "Unchanged since iterations 0 and 1. The study's Lesson reads 'cum f\u00edliis h\u00f3minum' and 'Nunc ergo, f\u00edlii', but the verified record reads 'filiis' and 'filii' without accents. The same record accents 'F\u00edlio' and 'F\u00edlii' in the Collect. The 1962 facsimile (cmaa-facsimile-pdf) is registered with storage = remote and no payload is held, so this review cannot settle which form the print has. No held witness of the Lesson (the Mame four-propers collation does not include it) decides it either.",
+      "required_result": "Check both words against the 1962 page image (p. 437), and make the study and propers/verified.md agree with the print.",
+      "severity": "advisory"
+    },
+    {
+      "id": "STU-016",
+      "location": "sections/20-preserved-by-the-foreseen-death.tex lines 206-214 and the fourSenses block, lines 216-237; research/interpretations.md lines 222-223 (Reading A); proper-components.toml, the preserved-by-the-foreseen-death lane's element_keys; research/production-review.md line 27",
+      "problem": "Since the STU-011(4) repair, the first interpretation names only the Collect and the Secret of the Advent feria (lines 206-211). The feria Postcommunion, Repl\u00e9ti cibo spiritu\u00e1lis alim\u00f3ni\u00e6, asks to be taught terr\u00e9na desp\u00edcere et am\u00e1re c\u00e6l\u00e9stia. It appears nowhere in section 20, its four senses included. Yet the lane declares commemoration-postcommunion among its element_keys. research/interpretations.md gives it a role in Reading A, marked editorial: 'the moral end of the cleansing asked'. production-review.md (line 27) says each interpretation touches all fourteen texts. The second and third interpretations each give it a clause (30 lines 172-173; 40 lines 179-180 and 208). The profile wants a text an interpretation touches lightly to get a clause, and this one gets none. The interpretation still deals with the feria commemoration through its other two orations, and no reader is misled, so this is advisory.",
+      "required_result": "Add one clause in section 20 that says what the feria Postcommunion asks and, in the study's own voice, what this interpretation takes from it. For example, after line 211: 'Their Postcommunion asks that the sacrament teach us terr\u00e9na desp\u00edcere et am\u00e1re c\u00e6l\u00e9stia, \"to despise earthly things and love heavenly ones\": the cleanness asked in the Collect has that love for its end.' Alternatively, end the Moral sense with: '... and ask, with the feria's Postcommunion, to be taught to love heavenly things.' Record the change in research/production-review.md.",
+      "severity": "advisory"
+    },
+    {
+      "id": "STU-017",
+      "location": "sections/40-all-fair-bride-and-city.tex lines 122-126 and 185-190, with sections/10-each-element.tex lines 195-199; 40 lines 151-155, with 10 lines 173-177; sections/30-wisdoms-dwelling-prepared.tex lines 113-116 and 119-123, with 10 lines 143-151; 30 lines 84-85; 40 lines 24-26",
+      "problem": "Several quotations are printed twice, and two sentences paraphrase a quotation the reader has just read. (1) Schuster's sentence on the Alleluia, 'This Spouse, as St Paul explains, is the Church, but the liturgy applies the verse to the Blessed Virgin, as being the most sublime example of the holiness which adorns the mystic Bride of the Saviour' (p. 303), is printed whole at 10 lines 196-199 and again at 40 lines 123-126. Its last clause appears a third time at 40 lines 189-190. That closing paragraph (40 lines 185-190) also restates the section's opening (lines 8-10: the Fathers read these images of the Church; the Mass gives them to Mary) and Ambrose's type (lines 17-26), so the interpretation ends on a summary of itself before its four senses. (2) Jerome's 'a type of the Church which cuts off the head of the devil' (Ep. 79.10) and Schuster's 'one of the most beautiful types of Mary' are printed at 10 lines 173-176 and again at 40 lines 153-155. (3) The Ineffabilis Deus passage 'to apply to the origin of that Virgin, which was preordained by one and the same decree with the incarnation of the Divine Wisdom' appears at 10 lines 146-148 and 30 lines 114-116. Schuster's 'is to be understood in a literal sense of the Everlasting Wisdom' appears at 10 lines 148-150 and 30 lines 122-123. (4) 30 lines 84-85 ('the Founder prepares the place of his own birth, as he made the woman of whom he would be born') and 40 lines 24-26 paraphrase the Augustine and Ambrose sentences quoted just before them. Each instance is short, and the interpretations reuse their evidence for arguments of their own. This is the same class as the glosses STU-015 listed and is advisory for the same reason. The settled practice of quoting Ambrose's 'Author of grace' once in each interpretation that reasons from it is not part of this finding.",
+      "required_result": "Print each quotation in one place and refer to it elsewhere without printing it again. Cut the paraphrases that only repeat. Rewrites: (a) 40 lines 185-190: end the paragraph at '\"the virgin's name was Mary.\"' and delete 'Ambrose makes her the type of the Church as the Virgin espoused; Schuster calls her \"the most sublime example of the holiness which adorns the mystic Bride.\"' (b) 10 lines 195-199: 'Schuster, on the Alleluia, reads the bride as the Church and says that the liturgy applies the verse to the Blessed Virgin (p. 303).' That leaves the full quotation at 40 lines 122-126, where the argument uses it. (c) 40 lines 153-155: 'Jerome and Schuster read Judith as a type, of the Church and of Mary (Ep. 79.10; p. 303).' (d) 30 lines 84-85: delete the sentence 'The mother is named as a likeness for the city: the Founder prepares the place of his own birth, as he made the woman of whom he would be born.'",
+      "severity": "advisory"
+    },
+    {
+      "id": "STU-018",
+      "location": "sections/40-all-fair-bride-and-city.tex lines 11-13",
+      "problem": "'St Ambrose supplies the link the other Fathers do not: the Virgin of the Gospel is, in his word, the type of the Church.' The study itself quotes Augustine setting the mother and the city side by side: 'As He created a mother of whom He would be born, so He founded a city in which He would be born' (Enarr. 86.6, 30 lines 80-85). It also quotes him making the Virgin's womb the Bridegroom's chamber (30 lines 138-144; 40 lines 181-183). The comparison table lists 'Augustine on the mother and the city' (60 lines 47-48). So a reader who has just read section 30 is told that no Father but Ambrose joins Mary to the Church's images. What Ambrose alone among the Fathers cited does is call her the Church's type.",
+      "required_result": "Narrow the sentence to what Ambrose alone says. For example: 'Of the Fathers cited here, St Ambrose alone calls the Virgin of the Gospel the type of the Church.'",
+      "severity": "advisory"
+    },
+    {
+      "id": "STU-019",
+      "location": "sections/20-preserved-by-the-foreseen-death.tex lines 181-183",
+      "problem": "The study prints: the newly baptized, who \"shall keep holy-day, clothed in the garment of salvation, even Jesus Christ\" (Catecheses XIX.10). The held NPNF II/7 text (Catechetical Lecture XIX.10, source.txt lines 20689-20696) reads 'but thou shalt keep holy-day, clothed in the garment of salvation, even Jesus Christ'. To fit its third-person sentence, the study changes 'shalt' to 'shall' inside the quotation marks. The sense is unchanged.",
+      "required_result": "Keep inside the quotation marks only words Cyril wrote. For example: 'St Cyril of Jerusalem tells the newly baptized that they will \"keep holy-day, clothed in the garment of salvation, even Jesus Christ\" (Catecheses XIX.10).'",
+      "severity": "advisory"
+    },
+    {
+      "id": "STU-020",
+      "location": "sections/40-all-fair-bride-and-city.tex lines 113-114 and 122-123; sections/30-wisdoms-dwelling-prepared.tex lines 125-137",
+      "problem": "Three isolated register points. (1) 40 lines 122-123: 'Schuster states the step the chant takes' credits the chant with the inference. The chant sings the verse with Mary's name and origin\u00e1lis; it is Schuster who says the liturgy applies the verse to her. (2) 40 lines 113-114: 'What the two Fathers give is the image and its subject' has the Fathers handing material to the study, the same form STU-012 removed at lines 69-74. (3) 30 lines 125-137 opens with 'The two senses stand together without merging', a sentence that announces what the next two sentences show. The passage then marks the same inference five times in thirteen lines: 'are heard of' (126), 'is also heard of' (129), 'On this interpretation' (132), 'may be heard as' (136) and 'can be heard the same way' (137). Each instance is local, so this is advisory.",
+      "required_result": "Rewrites. (1) 40 lines 122-123: 'Schuster, on the Alleluia, writes:' (or remove it with STU-017). (2) 40 lines 113-114: 'Ambrose and Jerome read the bride all fair as the Church, made spotless by Christ; Jerome holds that she is wholly so only at the end.' (3) 30 lines 125-137: 'In the literal sense the speaker is Wisdom, the Son. Read on this feast, the words are applied also to the one in whom he would dwell: Ego iam conc\u00e9pta eram, \"I was already conceived,\" is first the Son's word about his eternal origin, and today it is said also of his mother's conception, prepared in the same counsel and for his sake. The preparing, in this interpretation, was the work of the grace the Secret names ... The Alleluia's Tota pulchra es, \"thou art all fair,\" then praises a house made fit for its Dweller, and the Introit's bride \"adorned with her jewels\" is that house adorned.'",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 2,
+  "observations": [
+    {
+      "location": "src/sources/works/catholic-church/missale-romanum/editions/vatican-typica-1962/artifacts/cmaa-facsimile-pdf/artifact.toml",
+      "note": "The governing 1962 facsimile is still registered as storage = remote with no local payload. No study or review can settle STU-008's two accents until the page image is held, so this is a source-registration matter, not a study repair."
+    }
+  ],
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "roman-1962",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "commemoration-collect",
+            "lesson",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "commemoration-secret",
+            "preface",
+            "communion",
+            "postcommunion",
+            "commemoration-postcommunion"
+          ],
+          "key": "opening",
+          "kind": "front-matter",
+          "path": "sections/00-opening.tex",
+          "references": [
+            "propers/verified.md",
+            "research/context.md",
+            "research/scope.md",
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "commemoration-collect",
+            "lesson",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "commemoration-secret",
+            "preface",
+            "communion",
+            "postcommunion",
+            "commemoration-postcommunion"
+          ],
+          "key": "appointed-texts",
+          "kind": "appointed-text",
+          "path": "sections/05-appointed-texts.tex",
+          "references": [
+            "propers/verified.md",
+            "research/context.md"
+          ]
+        },
+        {
+          "depends_on": [
+            "appointed-texts"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "commemoration-collect",
+            "lesson",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "commemoration-secret",
+            "preface",
+            "communion",
+            "postcommunion",
+            "commemoration-postcommunion"
+          ],
+          "key": "each-element",
+          "kind": "proper-treatment",
+          "path": "sections/10-each-element.tex",
+          "references": [
+            "propers/verified.md",
+            "research/context.md",
+            "research/scope.md"
+          ]
+        },
+        {
+          "depends_on": [
+            "each-element"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "commemoration-collect",
+            "lesson",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "commemoration-secret",
+            "preface",
+            "communion",
+            "postcommunion",
+            "commemoration-postcommunion"
+          ],
+          "key": "preserved-by-the-foreseen-death",
+          "kind": "interpretive-lane",
+          "path": "sections/20-preserved-by-the-foreseen-death.tex",
+          "references": [
+            "research/interpretations.md",
+            "research/scope.md"
+          ]
+        },
+        {
+          "depends_on": [
+            "each-element"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "commemoration-collect",
+            "lesson",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "commemoration-secret",
+            "preface",
+            "communion",
+            "postcommunion",
+            "commemoration-postcommunion"
+          ],
+          "key": "wisdoms-dwelling-prepared",
+          "kind": "interpretive-lane",
+          "path": "sections/30-wisdoms-dwelling-prepared.tex",
+          "references": [
+            "research/interpretations.md",
+            "research/scope.md"
+          ]
+        },
+        {
+          "depends_on": [
+            "each-element"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "commemoration-collect",
+            "lesson",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "commemoration-secret",
+            "preface",
+            "communion",
+            "postcommunion",
+            "commemoration-postcommunion"
+          ],
+          "key": "all-fair-bride-and-city",
+          "kind": "interpretive-lane",
+          "path": "sections/40-all-fair-bride-and-city.tex",
+          "references": [
+            "research/interpretations.md",
+            "research/scope.md"
+          ]
+        },
+        {
+          "depends_on": [
+            "preserved-by-the-foreseen-death",
+            "wisdoms-dwelling-prepared",
+            "all-fair-bride-and-city"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "commemoration-collect",
+            "lesson",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "commemoration-secret",
+            "preface",
+            "communion",
+            "postcommunion",
+            "commemoration-postcommunion"
+          ],
+          "key": "comparison",
+          "kind": "front-matter",
+          "path": "sections/60-comparison.tex",
+          "references": [
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "lesson",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory"
+          ],
+          "key": "scriptural-date-location",
+          "kind": "front-matter",
+          "path": "generated/scriptural-date-location.tex",
+          "references": [
+            "research/chronology-annotations.tex",
+            "research/chronology-table.tex",
+            "research/chronology.toml",
+            "research/scope.md"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "commemoration-collect",
+            "lesson",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "commemoration-secret",
+            "preface",
+            "communion",
+            "postcommunion",
+            "commemoration-postcommunion"
+          ],
+          "key": "study-apparatus",
+          "kind": "terminal-apparatus",
+          "path": "sections/90-apparatus.tex",
+          "references": [
+            "propers/verified.md",
+            "research/context.md",
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        }
+      ],
+      "document": "liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception",
+      "element_keys": [
+        "introit",
+        "collect",
+        "commemoration-collect",
+        "lesson",
+        "gradual",
+        "alleluia",
+        "gospel",
+        "offertory",
+        "secret",
+        "commemoration-secret",
+        "preface",
+        "communion",
+        "postcommunion",
+        "commemoration-postcommunion"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "Ambrose of Milan",
+            "Augustine of Hippo",
+            "Thomas Aquinas",
+            "Jerome",
+            "Cyril of Jerusalem",
+            "Alfredo Ildefonso Schuster"
+          ],
+          "carrying_authors": [
+            "Ambrose of Milan",
+            "Augustine of Hippo"
+          ],
+          "component_keys": [
+            "preserved-by-the-foreseen-death"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "commemoration-collect",
+            "lesson",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "commemoration-secret",
+            "preface",
+            "communion",
+            "postcommunion",
+            "commemoration-postcommunion"
+          ],
+          "key": "preserved-by-the-foreseen-death",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "authors": [
+            "Athanasius of Alexandria",
+            "Augustine of Hippo",
+            "Leo the Great",
+            "Ambrose of Milan",
+            "Alfredo Ildefonso Schuster",
+            "Prosper Gu\u00e9ranger"
+          ],
+          "carrying_authors": [
+            "Athanasius of Alexandria",
+            "Augustine of Hippo",
+            "Leo the Great"
+          ],
+          "component_keys": [
+            "wisdoms-dwelling-prepared"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "commemoration-collect",
+            "lesson",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "commemoration-secret",
+            "preface",
+            "communion",
+            "postcommunion",
+            "commemoration-postcommunion"
+          ],
+          "key": "wisdoms-dwelling-prepared",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "authors": [
+            "Ambrose of Milan",
+            "Jerome",
+            "Augustine of Hippo",
+            "Cyril of Jerusalem",
+            "Thomas Aquinas",
+            "Honorius Augustodunensis",
+            "Alfredo Ildefonso Schuster"
+          ],
+          "carrying_authors": [
+            "Ambrose of Milan",
+            "Jerome",
+            "Augustine of Hippo"
+          ],
+          "component_keys": [
+            "all-fair-bride-and-city"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "commemoration-collect",
+            "lesson",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "commemoration-secret",
+            "preface",
+            "communion",
+            "postcommunion",
+            "commemoration-postcommunion"
+          ],
+          "key": "all-fair-bride-and-city",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-date-location",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception",
+    "files": {
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/generated/scriptural-date-location.tex": "dbacd51c0a9f1a679ffe9ccc493954053c882e9fbc407c5afd921f16f3f5bac1",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/main.tex": "e99a1a2e19beadfe076d96e1ae3a89bb8e31c0e54e2ee1e38e6db693bf84014c",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/propers/verified.md": "784d66fbb29a2e9a0ec5235e17ad73f29f48cf59e0d30460a0f37b8ea76a1aa0",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/research/chronology-annotations.tex": "9fecfa88c11a69a4dacb8005ee7829b731bf56ea8b790de57d3d0e5e96677153",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/research/chronology-table.tex": "86d9436d0599ce45229421d5ed4b439c41793f788247e01a76c4d18f0d76f056",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/research/chronology.toml": "2d2ccb6ea32990760b4d7058530a23ae13c6450e2311d8e6dcc1d21b40cf9c18",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/research/context.md": "d948ca608bb90f4cd38d58e123164f8608f0da22710e5482df433b97a4545c5e",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/research/interpretations.md": "98c59968bc6245a5ce1b067237328a3ca1713d79e420282f6709f28848993e9a",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/research/scope.md": "a57239efe014882b2896313653b820cf3420deca8b9339352c6977c1c1d2fe14",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/research/source-bindings.toml": "a9b6512dbb0e5dc234ccc6c597f2fb0334d65882cbd8002124cff6099e41b7b7",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/sections/00-opening.tex": "ea8c67872612f07f19c2e673617dbc1726b466300ac63573a0557292ea9ecaf2",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/sections/05-appointed-texts.tex": "a09b59797aff4d87cbbcb1dbe81017994454be00b48d5cdf22221c1b33427200",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/sections/10-each-element.tex": "d5429601536b7eaf4c10b0766e6c85a4443d972092e099f80664b730761e6f12",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/sections/20-preserved-by-the-foreseen-death.tex": "3a65de6e28990024e3e01563b19bacc10c1e5feab5a19205d0b6518b977da85e",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/sections/30-wisdoms-dwelling-prepared.tex": "07eb2549ee82538addb45b1ba65051a3755860b82a96dc35523bf05738a95655",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/sections/40-all-fair-bride-and-city.tex": "081acd0cf1fad35197453a94d089656205934c672f369b97e5298f15d41524a6",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/sections/60-comparison.tex": "658892fa26ab151c6cc493c2dfb57b88113a969fc420685215c61fb691d441ae",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/sections/90-apparatus.tex": "75a65f99555aa9fb1b95c76a25798e0b1eed4c2580a5a49a444120bdb8908bd2",
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/preamble.tex": "93c252c481a4938db4b70b9f09a0edeaa667a0db8bf94e643caa07e7f2b34619",
+      "src/common/propers-format.tex": "7fd57a91416b5e024011f781e2f124fa2fe07132fbec315abb6f5c0c323ceeec"
+    },
+    "generation_provenance": {
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "20",
+            "81d5ea24d5b46f918fcf703ca2c7f13dd9b7154fa34b674219fac23785449f64",
+            "fd80daa91a9048d8",
+            "cc06de1d42c21f6cf9c78949b33d20e037855bd8",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "provider": "claude",
+    "review": "study",
+    "schema": 1
+  },
+  "stage": "study-review",
+  "summary": "Cold review, iteration 2, of the Claude 1962 expansive study of the Immaculate Conception (src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception, main.tex). I read the whole study, concentrating on the files that changed (sections 20, 30, 40, 60 and 90, generation-metadata.tex, research/production-review.md). Sections 00, 05 and 10 were read for context and are unchanged. Appointed-text mode: publication.toml and proper-components.toml declare 'complete'. No research or propers record declares reference-only, and the production plan authorizes no reference-only target, so the derived label is Full PDF and the full Latin and public-domain English in section 05 are in order. The one blocking finding from the last round, STU-010, is repaired. The study now quotes only Leo's own words ('which was ordained from all eternity'; 'so that \"Wisdom building herself a house\" within her undefiled body, \"the Word became flesh\"'), and paraphrases the 'not yet' clause correctly. I checked this against the held NPNF II/12 text, Ep. 31.2, source.txt lines 5292-5296. The advisories STU-009 and STU-011 to STU-015 are repaired. STU-008 is still open and is carried forward, because the 1962 page image is not held. I checked every quotation in the changed sections against the held witnesses. NPNF English: Jerome (Ep. 22.38, 79.10; Adv. Jov. I.30-31; Dial. I.16, III.12-13), Ambrose (De fide III.7.46; De myst. 7.39; De exc. fr. II.119), Cyril (Cat. III.2, XIX.10), Augustine (De nat. et gr. 36.42; De doctr. chr. III.31.44; Serm. 91.8; In ep. Io. I.2; Enarr. 29.2, 86.1-6) and Athanasius (C. Ar. II.44-45, 74-75, NPNF II/4 OCR). Other witnesses: Dods, City of God XVII.20; the English Dominican Summa, III q.27 aa.1-2, including obj. 2 citing Cant 4:7; Eales, Bernard Ep. 174; the Murphy 1855 OCR of Ineffabilis Deus; Schuster vol. III OCR, pp. 301-303; Gueranger vol. 1 OCR on the Lesson; the third Annunciation homily in ANF 6; the Latin of Ambrose, Exp. Luc. II.7 and II.9; Jerome on Isa 61:10 in PL 24 OCR, including 'in quo introducitur Ecclesia' and the beginners and the perfect; Honorius, Sigillum, in PL 172 OCR. All match, except one altered word in a Cyril quotation (STU-019). Every ellipsis in the changed sections keeps the sense. Consequential-difficulty test. (1) First interpretation, Aquinas III q.27 a.2 and ad 2: the study states his premise and inference exactly. It teaches the question from the Collect's three claims and works through it in its own voice, citing the bull's report that the bishops held her 'redeemed in a more sublime manner'. Outcome: intelligible and accurately attributed. (2) Second interpretation, Athanasius C. Ar. II.44-45 and 74-75: the latent sense of the proverb, Wisdom's house as the body, and the image of the founded stone are conveyed accurately. The application to Mary's conception is credited to the Church (Ineffabilis Deus), not to Athanasius. Outcome: intelligible. (3) Third interpretation, Ambrose De myst. 7.39 and Jerome Dial. III.13 set against the Alleluia's 'macula originalis non est in te': the difference is kept (washed bride; bride spotless at the end; Mary now). Ambrose's 'Ecclesiae typus, immaculata sed nupta' links Mary to the Church. Outcome: intelligible. The three interpretations ask different questions and end in different moral senses. Each is carried by two or three Fathers who make developed contributions. Each has its own four senses. The comparison is truthful. Register is clean apart from the isolated points recorded as advisories. Five new advisories are recorded: STU-016 (the first interpretation gives no clause to the feria Postcommunion), STU-017 (quotations printed twice and a restating close), STU-018 (Ambrose credited with a link that Augustine also makes, by the study's own quotations), STU-019 (one altered word in a Cyril quotation) and STU-020 (three isolated register points). STU-008 is carried forward unchanged. Limits: the 1962 facsimile is remote and was not read. No PDF was built or inspected; the page extent rests on the author's proof. Research records were consulted only where the study depends on them. Verdict: PASS. No blocking defect remains."
+}
