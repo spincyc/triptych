@@ -358,6 +358,31 @@ async function testPrecedingPalmService(cdp, base) {
   }
 }
 
+async function testEpiphanyVigilHistoricalLatin(cdp, base) {
+  const roles = ['Collect', 'Secret', 'Postcommunion'].flatMap(role =>
+    [role + ' (S. Telesphori)', role + ' (De S. Maria)']);
+  for (const orations of ['la', 'en']) {
+    await navigate(cdp, base, state({date: '2027-01-05', missal: 'roman-pre-1955', orations}));
+    const shown = await evaluate(cdp, `(() => {
+      const prayers = [...document.querySelectorAll('[data-historical-prayer]')];
+      const consults = [...document.querySelectorAll('[data-historical-sources]')];
+      return {roles: prayers.map(n => n.dataset.historicalPrayer), text: prayers.map(n => n.innerText),
+        scans: prayers.map(n => n.closest('.proper').querySelector('.missal-rite-source').title),
+        sources: consults.map(n => n.querySelector('a').hash)};
+    })()`);
+    assert.deepEqual(shown.roles, orations === 'la' ? roles : []);
+    assert.equal(new Set(shown.sources).size, 6);
+    assert.ok(shown.sources.every(hash => hash.includes('1922-tours-mame') && hash.includes('vigil-epiphany-')));
+    if (orations === 'la') {
+      assert.ok(shown.text.every(text => text.includes('Historical Latin · Tours, Mame (1922)')));
+      assert.ok(shown.scans.every(title => title.includes('Bonn')));
+      assert.ok(shown.text[1].endsWith('Qui tecum.'));
+      assert.ok(shown.text[4].endsWith('Per Dóminum.'));
+      assert.ok(shown.text[5].endsWith('Per eúmdem Dóminum.'));
+    }
+  }
+}
+
 async function testCalendarChoices(cdp, base) {
   const cases = [
     ['2026-08-07', [
@@ -1086,6 +1111,7 @@ async function main() {
       cdp.send('Accessibility.enable')
     ]);
     await testPrecedingPalmService(cdp, base);
+    await testEpiphanyVigilHistoricalLatin(cdp, base);
     await testCalendarChoices(cdp, base);
     await testMemorialPrayerSources(cdp, base);
     await testProperForms(cdp, base);
@@ -1099,7 +1125,7 @@ async function main() {
     process.stdout.write(JSON.stringify({
       status: 'pass',
       assertions: [
-        'preceding-palm-service', 'calendar-formulary-choices', 'proper-form-choices', 'cold-read-validation',
+        'preceding-palm-service', 'epiphany-vigil-historical-latin', 'calendar-formulary-choices', 'proper-form-choices', 'cold-read-validation',
         'memorial-prayer-sources', 'multiple-ordinary-groups', 'conditioned-ordinary-groups', 'dismissal-forms', 'translation-witness-choices',
         'semantic-location-contract', 'study-mode-contract'
       ].map((name) => ({ name, status: 'pass' }))

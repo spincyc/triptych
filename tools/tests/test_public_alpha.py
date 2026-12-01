@@ -2832,6 +2832,37 @@ class PublicAlphaTest(unittest.TestCase):
             with self.assertRaises(self.tool.ReleaseError):
                 verify(mass, filename="vigil-nativity-lord")
 
+    def test_historical_latin_text_is_bound_to_its_passage_and_proper(self):
+        calendar = "roman-pre-1955"
+        key = "vigil-epiphany"
+        with mock.patch.object(self.tool, "ROOT", REPOSITORY_ROOT):
+            tables = self.tool._MissalBibliography().sources("propers", calendar)
+        mary, = (row for row in tables[0][key, "main"] if row.get("text")
+                 and row["proper_targets"][0]["role"] == "Postcommunion (De S. Maria)")
+        name = mary["proper_targets"][0]["role"]
+        proper = {"name": name, "form_id": "main", "historical_sources": [mary]}
+        mass = {"key": key, "date": "01-05", "propers": [proper]}
+        relative = f"src/web/data/structure/propers/mass/{calendar}/{key}.json"
+
+        def verify(candidate):
+            self.write_json(relative, {"schema": "triptych-propers-read-mass/v1",
+                                       "calendar": calendar, "mass": candidate})
+            self.tool.validate_liturgical_public_data(self.root / relative)
+
+        with mock.patch.object(self.tool._MissalBibliography, "sources", return_value=tables):
+            verify(mass)
+            for field, value in (("proper_targets", [{"role": name, "occurrence": True}]),
+                                 ("text", mary["text"] + " nostrum."), ("passage_id", "passage.other"),
+                                 ("url", mary["url"].replace("150", "151")),
+                                 ("edition_label", "Bonn 2004"), ("language", "en")):
+                with self.subTest(field=field), self.assertRaises(self.tool.ReleaseError):
+                    verify(mass | {"propers": [proper | {"historical_sources": [mary | {field: value}]}]})
+            for owner in (mass | {"date": "01-06"}, mass | {"key": "pentecost"}, mass | {"propers": [{"name": name}, proper]},
+                          mass | {"propers": [proper | {"name": "Collect"}]},
+                          mass | {"propers": [], "historical_sources": [mary]}):
+                with self.subTest(owner=owner.get("key")), self.assertRaises(self.tool.ReleaseError):
+                    verify(owner)
+
     def test_auxiliary_missal_links_are_bound_to_the_source_appointment(self):
         import copy
         link = {"source_id": "artifact.example.missal", "url": "https://example.org/missal#p1",

@@ -2744,6 +2744,8 @@ class _MissalBibliography:
                         target = {"role": place[1], "occurrence": occurrences[place]}
                         expected = [link for link in options if "passage_id" in link and target in link["proper_targets"]]
                         if (historical != expected or key not in source_masses
+                                or mass.get("date") != source_masses[key].get("date")
+                                or any(type(t["occurrence"]) is not int for link in historical for t in link["proper_targets"])
                                 or envelope and parts[-1] != f"{key}.json"
                                 or owner is not mass and place[0] != owner.get("id")):
                             raise ValueError("unregistered historical Proper passage at this form and occurrence")

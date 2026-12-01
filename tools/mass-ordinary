@@ -1349,24 +1349,26 @@ PROPER_RITE_FIELDS = {"id", "edition", "semantic_role", "own_conclusion", "locus
 PROPER_RITE_APPOINTMENT_FIELDS = {"mass", "form_id", "proper", "occurrence", "locus"}
 
 
-def january_ordinary(source: dict, appointments: dict, name: str) -> dict:
-    """Read the four earlier formularies' own directions for hymns and Preface."""
-    if "january_ordinary" not in source:
+def formulary_ordinary(source: dict, appointments: dict, name: str) -> dict:
+    """Read a formulary's explicit hymn, Preface and dismissal appointments."""
+    if "formulary_ordinary" not in source:
         return {}
-    rule = source["january_ordinary"]
-    keys = {"octave-saint-stephen", "octave-saint-john", "octave-holy-innocents", "vigil-epiphany"}
-    if (source["calendar"] != "roman-pre-1955" or not isinstance(rule, dict)
-            or set(rule) != {"locus", "formularies"} or not isinstance(rule["locus"], str)
-            or not rule["locus"].strip() or not isinstance(rule["formularies"], dict)
-            or set(rule["formularies"]) != keys):
-        raise SourceError(f"{name}: malformed January formulary directions")
+    rows = source["formulary_ordinary"]
+    keys = {"octave-saint-stephen", "octave-saint-john", "octave-holy-innocents", "vigil-epiphany",
+            "rogation-mass", "ss-philippi-iacobi-apostolorum", "invention-holy-cross", "apparition-saint-michael"}
+    if source["calendar"] != "roman-pre-1955" or not isinstance(rows, dict) or set(rows) != keys:
+        raise SourceError(f"{name}: malformed formulary Ordinary appointments")
     prefaces = {option["id"] for option in appointments.get("preface", {}).get("options", [])}
-    for key, row in rule["formularies"].items():
-        if (not isinstance(row, dict) or set(row) not in ({"creed", "preface"}, {"gloria", "creed", "preface"})
-                or not isinstance(row["preface"], str) or row["preface"] not in prefaces
-                or any(type(row[hymn]) is not bool for hymn in {"creed", "gloria"} & row.keys())):
-            raise SourceError(f"{name}: invalid hymn or Preface appointment for {key}")
-    return {"january_ordinary": rule}
+    for key, row in rows.items():
+        if (not isinstance(row, dict) or not {"locus", "creed"} <= set(row)
+                or set(row) - {"locus", "gloria", "creed", "preface", "dismissal"}
+                or not isinstance(row["locus"], str) or not row["locus"].strip()
+                or any(type(row[hymn]) is not bool for hymn in {"creed", "gloria"} & row.keys())
+                or ("preface" in row and (not isinstance(row["preface"], str) or row["preface"] not in prefaces))
+                or ("dismissal" in row and ("gloria" not in row or
+                    row["dismissal"] != ("ite" if row["gloria"] else "benedicamus")))):
+            raise SourceError(f"{name}: invalid Ordinary appointment for {key}")
+    return {"formulary_ordinary": rows}
 
 
 def nativity_vigil_ordinary(source: dict, appointments: dict, name: str) -> dict:
@@ -4084,7 +4086,7 @@ def calendar_structure(sources: Path, path: Path, library: dict[str, dict]) -> d
         **lesson_cues(source, library, name),
         **hymn_rule_table(source, sources, name),
         **nativity_vigil_ordinary(source, appointments, name),
-        **january_ordinary(source, appointments, name),
+        **formulary_ordinary(source, appointments, name),
         "translations": manifest,
         "sections": sections,
         "coverage": _missal_coverage.summarize(coverage_units, "ordinary"),

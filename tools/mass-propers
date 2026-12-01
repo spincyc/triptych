@@ -64,6 +64,7 @@ from _proper_latin import (  # noqa: E402
     target_document,
     _source_library_records,
 )
+from _proper_target_overrides import exact_body as retained_latin_line  # noqa: E402
 from _tooling import (  # noqa: E402
     Example,
     examples_live_on_the_verbs,
@@ -3828,7 +3829,7 @@ def mame_comparison_targets(root: Path, donor: str) -> dict:
 
 
 def missal_witness_links(root: Path, calendar: str, document: dict) -> dict:
-    """Locate an independent edition without admitting its words for redistribution."""
+    """Locate checked witnesses and read only explicitly pinned public-domain historical passages."""
     path = inventory_root(root) / f"{calendar}-missal-witness-links-v1.toml"
     if not path.is_file():
         return {}
@@ -3890,7 +3891,7 @@ def missal_witness_links(root: Path, calendar: str, document: dict) -> dict:
         key = entry["mass"], entry["form_id"]
         scope = entry.get("scope", "form")
         language = entry.get("language", "la")
-        identity = (*key, language, scope, entry["url"])
+        identity = (*key, language, scope, entry["url"], entry.get("passage_id"))
         source = records.get(entry["source_id"]) or {}
         url, separator, fragment = entry["url"].partition("#")
         section = scope == "section" and key[1] == "main" and key[0] in forms
@@ -3929,6 +3930,8 @@ def missal_witness_links(root: Path, calendar: str, document: dict) -> dict:
             if not link.get("proper_targets") or language != "la" or not isinstance(entry["reading"], str) or not entry["reading"].strip():
                 raise ValueError(f"{path.name}: witness reading requires a Latin Proper occurrence and wording for {key}")
             link["reading"] = entry["reading"]
+        if "inline_text_sha256" in entry and "passage_id" not in entry:
+            raise ValueError(f"{path.name}: inline Latin requires an exact passage at {key}")
         if "passage_id" in entry:
             passage = records.get(entry["passage_id"]) or {}
             artifact = records.get(passage.get("artifact_id")) or {}
@@ -3950,6 +3953,13 @@ def missal_witness_links(root: Path, calendar: str, document: dict) -> dict:
                 raise ValueError(f"{path.name}: historical text must be an exact published passage of the linked scan at {key}")
             link["passage_id"] = passage["id"]
             link["edition_id"] = passage["edition_id"]
+            if "inline_text_sha256" in entry:
+                if len(link["proper_targets"]) != 1:
+                    raise ValueError(f"{path.name}: each inline historical prayer needs one owner at {key}")
+                text = retained_latin_line(root.resolve().parents[2], passage, records)
+                if hashlib.sha256(text.encode()).hexdigest() != entry["inline_text_sha256"]:
+                    raise ValueError(f"{path.name}: historical prayer and its registered passage differ at {key}")
+                link["text"] = text
         if "prayer_roles" in entry:
             roles = entry["prayer_roles"]
             if (not isinstance(roles, list) or any(role not in ("Collect", "Prayer over the Offerings",
@@ -4491,7 +4501,8 @@ def calendar_structure(root: Path, calendar: str, tokens: dict[str, str], *,
             if "consultation_page" in carried:
                 page = carried["consultation_page"]
                 options = witness_links.get((mass["key"], current_form_id), [])
-                matches = [link for link in options if link["url"].endswith(f"#page={page}") and link["language"] == "la"]
+                matches = [link for link in options if link["url"].endswith(f"#page={page}")
+                           and link["language"] == "la" and "passage_id" not in link]
                 if type(page) is not int or page < 1 or len(matches) != 1 or not carried.get("notes"):
                     raise ValueError(f"{mass['key']}: consultation needs one registered facsimile page and a source note")
                 built_proper["source_consultation"] = {**matches[0], "note": carried["notes"]}
@@ -4643,7 +4654,7 @@ def calendar_structure(root: Path, calendar: str, tokens: dict[str, str], *,
         main_links = [link for link in witness_links.get((mass["key"], "main"), [])
                       if not source_forms or link["scope"] == "section"]
         if main_links:
-            built["missal_witness_links"] = main_links
+            built["missal_witness_links"] = [{k: v for k, v in link.items() if k != "text"} for link in main_links]
         if source_forms:
             built["forms"] = []
             for ordinal, form in enumerate(source_forms, 1):
@@ -4670,7 +4681,7 @@ def calendar_structure(root: Path, calendar: str, tokens: dict[str, str], *,
                 form_links = [link for link in witness_links.get((mass["key"], form["id"]), [])
                               if link["scope"] == "form"]
                 if form_links:
-                    built_form["missal_witness_links"] = form_links
+                    built_form["missal_witness_links"] = [{k: v for k, v in link.items() if k != "text"} for link in form_links]
                 built["forms"].append(built_form)
         # How the recension reached this mass, where the calendar is one.
         # `_calendars._stamp` puts this on every entry of a recension precisely

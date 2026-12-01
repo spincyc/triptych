@@ -688,7 +688,12 @@ class Year:
         # other temporal day on the same date still suppresses the borrowing.
         return any(
             entry["origin"] == "temporal"
-            and not (self.calendar == "roman-1962" and entry["key"] == "rogation-mass")
+            and not (entry["key"] == "rogation-mass" and (
+                self.calendar == "roman-1962" or
+                self.calendar == "roman-pre-1955" and any(
+                    row["key"] == "rogation-mass" for row in self.borrowed.get(when, [])
+                )
+            ))
             for entry in self.placements.get(when, [])
         )
 
@@ -924,6 +929,18 @@ def build_1962(
             f"the lesser Litanies: {name} before the Ascension, Easter +{offset}; "
             "a transfer by the local Ordinary is not computed",
         )
+    # These dates have no competing Office in the earlier general calendar.
+    # On Monday the Office and feria are thus the same for the private choice.
+    if target_calendar == "roman-pre-1955":
+        for offset in (36, 37):
+            when = easter + timedelta(days=offset)
+            if when.month != 5 or when.day not in (22, 23, 24):
+                continue
+            year.borrows(when, "rogation-mass",
+                         "Bonn PDF 30, 37 (Rubricae generales III.1), 477–478; Tours 1922 PDF 494–495. "
+                         "The Office on this uninscribed date is the feria. The ferial Office and the "
+                         "Rogation therefore appoint the same Mass, Exaudivit. The book distinguishes "
+                         "the commemorations for private, conventual and processional Masses.")
 
     # Universal Norms 7 belongs to the postconciliar calendar. It supplies
     # no territorial transfer for either older Roman calendar. The accepted
@@ -1038,7 +1055,8 @@ def build_1962(
                     "octava-nativitatis-domini",
                     CHRISTMASTIDE_FERIAL_RULE,
                 )
-    elif holy_name.weekday() == 6 and holy_name < date(ending, 1, 5):
+    elif (not {"octave-saint-stephen", "octave-saint-john", "octave-holy-innocents", "vigil-epiphany"}
+          <= known and holy_name.weekday() == 6 and holy_name < date(ending, 1, 5)):
         # Preserve the projection's existing fail-closed result. The pre-1955
         # target calendar remains uncollated here, and the 1962 page reading
         # above is not evidence for it.

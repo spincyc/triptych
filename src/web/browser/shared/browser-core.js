@@ -2852,6 +2852,10 @@ window.Triptych = (function () {
   /** "English translation unavailable: not publishable here (…)." */
   function absenceClause(owner, lang, scope) {
     const availability = typedAvailability(owner, lang);
+    if (lang === SOURCE_LANGUAGE && availability === 'unresolved' &&
+        (owner.historical_sources || []).some(witness => witness.text)) {
+      return {lang, availability, text: 'The target printing’s Latin wording remains unverified for local display.'};
+    }
     const subject = lang === SOURCE_LANGUAGE ? 'Latin text' : languageName(lang) + ' translation';
     return {
       lang: lang,
@@ -3737,8 +3741,9 @@ window.Triptych = (function () {
       note.appendChild(document.createTextNode(frameNote.text));
       if (frameNote.url) {
         note.appendChild(document.createTextNode(' '));
-        const link = el('a', 'missal-rite-source', '1962 facsimile');
+        const link = el('a', 'missal-rite-source', 'View the printed page');
         link.href = frameNote.url;
+        if (consultation) link.title = consultation.edition_label + ' · ' + consultation.locus;
         note.appendChild(link);
       }
       section.appendChild(note);
@@ -3817,7 +3822,7 @@ window.Triptych = (function () {
         if (!witness.text) continue;
         const quote = el('div', 'historical-prayer');
         quote.dataset.historicalPrayer = proper.name;
-        quote.appendChild(el('p', 'composed-note latin-source-credit', 'Historical Latin · ' + witness.edition_label));
+        quote.appendChild(el('p', 'composed-note', 'Historical Latin · ' + witness.edition_label));
         const body = el('p', 'composed', witness.text);
         body.lang = 'la';
         quote.appendChild(body);

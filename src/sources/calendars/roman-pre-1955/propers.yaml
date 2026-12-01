@@ -448,6 +448,9 @@ recension_coverage:
         stated. The conformed printing locates Angela Merici on May 31,
         John Mary Vianney on August 9 and Cyriacus and companions on August 8;
         it anticipates the Vigil of Lawrence when August 9 is Sunday.
+        January 2–5 follows the three simple octave days and the semidouble
+        Vigil of Epiphany. The dated May feasts of Philip and James, the Finding
+        of the Cross, and the Apparition of Michael follow their own inscriptions.
         The remainder of the temporal and sanctoral calendar is
         inherited from the 1962 typical edition without collation against the earlier kalendarium,
         including the octaves and vigils affected by the March 1955
@@ -1183,8 +1186,6 @@ attested_appointments:
     preface: {option: beata-maria-virgine, locus: "Bonn witness (registered 2004 reimpressio of the 28th edition iuxta typicam Vaticanam 1920), Proprium de Sanctis, artifact p. 683 / printed p. 579, raw page-local line 39; expected-target row roman-pre-1955:sanctoral-form:p681-l73:preface:p683-l39"}
   litania-maior:
     preface: {option: apostolis, locus: "Bonn witness (registered 2004 reimpressio of the 28th edition iuxta typicam Vaticanam 1920), Proprium de Sanctis, artifact p. 693 / printed p. 589, raw page-local line 64; expected-target row roman-pre-1955:sanctoral-form:p692-l14:preface:p693-l64"}
-  ss-philippi-iacobi-apostolorum:
-    preface: {option: apostolis, locus: "Bonn witness (registered 2004 reimpressio of the 28th edition iuxta typicam Vaticanam 1920), Proprium de Sanctis, artifact p. 703 / printed p. 599, raw page-local line 27; expected-target row roman-pre-1955:sanctoral-form:p701-l79:preface:p703-l27"}
   s-petri-caelestini-papae-confessoris:
     preface: {option: apostolis, locus: "Bonn witness (registered 2004 reimpressio of the 28th edition iuxta typicam Vaticanam 1920), Proprium de Sanctis, artifact p. 724 / printed p. 620, raw page-local line 57; expected-target row roman-pre-1955:sanctoral-form:p723-l11:preface:p724-l57"}
   s-barnabae-apostoli:
@@ -1322,6 +1323,209 @@ sections:
   seasonal:
     kind: seasonal
     masses:
+
+    - key: octave-saint-stephen
+      name: In Octava S. Stephani Protomartyris
+      registry: 1920-01-02-octave-saint-stephen
+      date: '01-02'
+      rank: Simplex
+      kind: seasonal
+      departure: added
+      basis: >-
+        Bonn PDF 26 and 150. The octave appoints the Mass of Stephen with the separate octave Collect on PDF 131, omits the Nativity commemoration and Creed, and takes the Nativity Preface.
+      propers:
+      - name: Introit
+        takes_from: {mass: second-day-within-octave-s-stephani, citation: "Bonn PDF 150 appoints the December feast Mass, PDF 131–133, for this octave."}
+      - name: Collect
+        source: composed
+        consultation_page: 131
+        notes: Separate octave Collect in the Stephen formulary, appointed on January 2 by Bonn PDF 150.
+        text_status:
+          state: unavailable
+          scope: proper-body
+          reasons:
+          - {kind: witness-gap, source_id: artifact.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920.ia-reimpressio-pdf-b676ce5c}
+      - name: Lesson
+        takes_from: {mass: second-day-within-octave-s-stephani, citation: "Bonn PDF 150 appoints the December feast Mass, PDF 131–133, for this octave."}
+      - name: Gradual
+        takes_from: {mass: second-day-within-octave-s-stephani, citation: "Bonn PDF 150 appoints the December feast Mass, PDF 131–133, for this octave."}
+      - name: Alleluia
+        takes_from: {mass: second-day-within-octave-s-stephani, citation: "The regular Alleluia at Bonn PDF 132 is the vision of the heavens opened. Bonn prints Acts 7:55; the resident Bible mapping uses 7:56."}
+      - name: Gospel
+        takes_from: {mass: second-day-within-octave-s-stephani, citation: "Bonn PDF 150 appoints the December feast Mass, PDF 131–133, for this octave."}
+      - name: Offertory
+        takes_from: {mass: second-day-within-octave-s-stephani, citation: "Bonn PDF 150 appoints the December feast Mass, PDF 131–133, for this octave."}
+      - name: Secret
+        takes_from: {mass: second-day-within-octave-s-stephani, citation: "Bonn PDF 150 appoints the December feast Mass, PDF 131–133, for this octave."}
+      - name: Communion
+        takes_from: {mass: second-day-within-octave-s-stephani, citation: "Bonn PDF 150 appoints the December feast Mass, PDF 131–133, for this octave."}
+      - name: Postcommunion
+        takes_from: {mass: second-day-within-octave-s-stephani, citation: "Bonn PDF 150 appoints the December feast Mass, PDF 131–133, for this octave."}
+
+    - key: octave-saint-john
+      name: In Octava S. Joannis Apostoli et Evangelistae
+      registry: 1920-01-03-octave-saint-john
+      date: '01-03'
+      rank: Simplex
+      kind: seasonal
+      departure: added
+      basis: >-
+        Bonn PDF 26 and 150. The octave appoints the Mass of John, omits the Nativity commemoration and Creed, and takes the Preface of the Apostles. The January Mass appoints the ordinary Alleluia after the Gradual.
+      propers:
+      - name: Introit
+        source: scripture
+        verses:
+        - book: Sirach
+          ranges:
+          - begin: {chapter: 15, verse: 5}
+            end: {chapter: 15, verse: 5}
+          ref: Sirach 15:5
+        - book: Psalms
+          ranges:
+          - begin: {chapter: 91, verse: 2}
+            end: {chapter: 91, verse: 2}
+          ref: Psalm 91:2
+        notes: Bonn PDF 133 prints the psalm verse after In medio; the January rubric refers here.
+      - name: Collect
+        takes_from: {mass: third-day-within-octave-s-ioannis, citation: "Bonn PDF 150 appoints the December feast Mass, PDF 133–135, for this octave."}
+      - name: Lesson
+        takes_from: {mass: third-day-within-octave-s-ioannis, citation: "Bonn PDF 150 appoints the December feast Mass, PDF 133–135, for this octave."}
+      - name: Gradual
+        takes_from: {mass: third-day-within-octave-s-ioannis, citation: "Bonn PDF 134 prints the verses from John 21 under the reference 23 and 19. The following quotation corresponds to 21:22 in the resident Bible mapping."}
+      - name: Alleluia
+        takes_from: {mass: third-day-within-octave-s-ioannis, citation: "Bonn PDF 150 appoints the December feast Mass, PDF 133–135, for this octave."}
+      - name: Gospel
+        takes_from: {mass: third-day-within-octave-s-ioannis, citation: "Bonn PDF 150 appoints the December feast Mass, PDF 133–135, for this octave."}
+      - name: Offertory
+        takes_from: {mass: third-day-within-octave-s-ioannis, citation: "Bonn PDF 150 appoints the December feast Mass, PDF 133–135, for this octave."}
+      - name: Secret
+        takes_from: {mass: third-day-within-octave-s-ioannis, citation: "Bonn PDF 150 appoints the December feast Mass, PDF 133–135, for this octave."}
+      - name: Communion
+        takes_from: {mass: third-day-within-octave-s-ioannis, citation: "Bonn PDF 150 appoints the December feast Mass, PDF 133–135, for this octave."}
+      - name: Postcommunion
+        takes_from: {mass: third-day-within-octave-s-ioannis, citation: "Bonn PDF 150 appoints the December feast Mass, PDF 133–135, for this octave."}
+
+    - key: octave-holy-innocents
+      name: In Octava Ss. Innocentium Martyrum
+      registry: 1920-01-04-octave-holy-innocents
+      date: '01-04'
+      rank: Simplex
+      kind: seasonal
+      departure: added
+      basis: >-
+        Bonn PDF 26 and 150. The octave appoints the Mass of the Innocents with Gloria, the Alleluia after the Gradual, Ite missa est and the Nativity Preface. The Nativity commemoration and Creed are omitted.
+      propers:
+      - name: Introit
+        takes_from: {mass: fourth-day-within-octave-ss-innocentium, citation: "Bonn PDF 150 appoints the December feast Mass, PDF 135–137, for this octave."}
+      - name: Collect
+        takes_from: {mass: fourth-day-within-octave-ss-innocentium, citation: "Bonn PDF 150 appoints the December feast Mass, PDF 135–137, for this octave."}
+      - name: Lesson
+        takes_from: {mass: fourth-day-within-octave-ss-innocentium, citation: "Bonn PDF 150 appoints the December feast Mass, PDF 135–137, for this octave."}
+      - name: Gradual
+        takes_from: {mass: fourth-day-within-octave-ss-innocentium, citation: "Bonn PDF 150 appoints the December feast Mass, PDF 135–137, for this octave."}
+      - name: Alleluia
+        takes_from: {mass: fourth-day-within-octave-ss-innocentium, citation: "Bonn PDF 150 appoints the December feast Mass, PDF 135–137, for this octave."}
+      - name: Gospel
+        takes_from: {mass: fourth-day-within-octave-ss-innocentium, citation: "Bonn PDF 150 appoints the December feast Mass, PDF 135–137, for this octave."}
+      - name: Offertory
+        takes_from: {mass: fourth-day-within-octave-ss-innocentium, citation: "Bonn PDF 150 appoints the December feast Mass, PDF 135–137, for this octave."}
+      - name: Secret
+        takes_from: {mass: fourth-day-within-octave-ss-innocentium, citation: "Bonn PDF 150 appoints the December feast Mass, PDF 135–137, for this octave."}
+      - name: Communion
+        takes_from: {mass: fourth-day-within-octave-ss-innocentium, citation: "Bonn PDF 150 appoints the December feast Mass, PDF 135–137, for this octave."}
+      - name: Postcommunion
+        takes_from: {mass: fourth-day-within-octave-ss-innocentium, citation: "Bonn PDF 150 appoints the December feast Mass, PDF 135–137, for this octave."}
+
+    - key: vigil-epiphany
+      name: In Vigilia Epiphaniae
+      registry: 1920-01-05-vigil-epiphany
+      date: '01-05'
+      rank: Semiduplex
+      kind: seasonal
+      departure: added
+      basis: >-
+        Bonn PDF 26 and 150–152. This Vigil has its own Gospel and separate prayers for Telesphorus and Our Lady. The common prayer and chant positions cited individually below also occur in the Sunday Mass within the Nativity octave (PDF 137–139).
+      propers:
+      - name: Introit
+        takes_from: {mass: sunday-within-octave-of-nativity, citation: "Bonn PDF 150–152, compared with the corresponding position of the Sunday within the Nativity octave on PDF 137–139."}
+      - name: Collect
+        takes_from: {mass: sunday-within-octave-of-nativity, citation: "Bonn PDF 150–152, compared with the corresponding position of the Sunday within the Nativity octave on PDF 137–139."}
+      - name: Collect (S. Telesphori)
+        source: composed
+        consultation_page: 150
+        notes: Separate prayer in the Vigil of Epiphany, under the printed heading S. Telesphori.
+        text_status:
+          state: unavailable
+          scope: proper-body
+          reasons:
+          - {kind: witness-gap, source_id: artifact.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920.ia-reimpressio-pdf-b676ce5c}
+      - name: Collect (De S. Maria)
+        source: composed
+        consultation_page: 150
+        notes: Separate prayer in the Vigil of Epiphany, under the printed heading De S. Maria.
+        text_status:
+          state: unavailable
+          scope: proper-body
+          reasons:
+          - {kind: witness-gap, source_id: artifact.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920.ia-reimpressio-pdf-b676ce5c}
+      - name: Epistle
+        takes_from: {mass: sunday-within-octave-of-nativity, citation: "Bonn PDF 150–152, compared with the corresponding position of the Sunday within the Nativity octave on PDF 137–139."}
+      - name: Gradual
+        takes_from: {mass: sunday-within-octave-of-nativity, citation: "Bonn PDF 150–152, compared with the corresponding position of the Sunday within the Nativity octave on PDF 137–139."}
+      - name: Alleluia
+        takes_from: {mass: sunday-within-octave-of-nativity, citation: "Bonn PDF 150–152, compared with the corresponding position of the Sunday within the Nativity octave on PDF 137–139."}
+      - name: Gospel
+        source: scripture
+        verses:
+        - book: Matthew
+          ranges:
+          - begin: {chapter: 2, verse: 19}
+            end: {chapter: 2, verse: 23}
+          ref: Matthew 2:19-23
+      - name: Offertory
+        takes_from: {mass: sunday-within-octave-of-nativity, citation: "Bonn PDF 151 and 138 print Deus firmavit, referenced as Psalm 92:1–2 in Bonn. Tours 1922, PDF 159, numbers this passage 92:2–3."}
+      - name: Secret
+        takes_from: {mass: sunday-within-octave-of-nativity, citation: "Bonn PDF 150–152, compared with the corresponding position of the Sunday within the Nativity octave on PDF 137–139."}
+      - name: Secret (S. Telesphori)
+        source: composed
+        consultation_page: 152
+        notes: Separate prayer in the Vigil of Epiphany, under the printed heading S. Telesphori.
+        text_status:
+          state: unavailable
+          scope: proper-body
+          reasons:
+          - {kind: witness-gap, source_id: artifact.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920.ia-reimpressio-pdf-b676ce5c}
+      - name: Secret (De S. Maria)
+        source: composed
+        consultation_page: 152
+        notes: Separate prayer in the Vigil of Epiphany, under the printed heading De S. Maria.
+        text_status:
+          state: unavailable
+          scope: proper-body
+          reasons:
+          - {kind: witness-gap, source_id: artifact.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920.ia-reimpressio-pdf-b676ce5c}
+      - name: Communion
+        takes_from: {mass: sunday-within-octave-of-nativity, citation: "Bonn PDF 150–152, compared with the corresponding position of the Sunday within the Nativity octave on PDF 137–139."}
+      - name: Postcommunion
+        takes_from: {mass: sunday-within-octave-of-nativity, citation: "Bonn PDF 150–152, compared with the corresponding position of the Sunday within the Nativity octave on PDF 137–139."}
+      - name: Postcommunion (S. Telesphori)
+        source: composed
+        consultation_page: 152
+        notes: Separate prayer in the Vigil of Epiphany, under the printed heading S. Telesphori.
+        text_status:
+          state: unavailable
+          scope: proper-body
+          reasons:
+          - {kind: witness-gap, source_id: artifact.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920.ia-reimpressio-pdf-b676ce5c}
+      - name: Postcommunion (De S. Maria)
+        source: composed
+        consultation_page: 152
+        notes: Separate prayer in the Vigil of Epiphany, under the printed heading De S. Maria.
+        text_status:
+          state: unavailable
+          scope: proper-body
+          reasons:
+          - {kind: witness-gap, source_id: artifact.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920.ia-reimpressio-pdf-b676ce5c}
 
     - key: palm-sunday
       name: Dominica in Palmis
@@ -1942,6 +2146,294 @@ sections:
   sanctoral:
     kind: sanctoral
     masses:
+
+    - key: ss-philippi-iacobi-apostolorum
+      name: Ss. Philippi et Jacobi Apostolorum
+      registry: 1920-05-01-ss-philippi-iacobi-apostolorum
+      date: '05-01'
+      rank: Duplex II classis
+      kind: sanctoral
+      departure: replaced
+      basis: >-
+        Bonn PDF 30 and 701–704. The feast falls on May 1. These are its Eastertide positions. The book separates the extra-seasonal formulary and gives distinct directions when the Rogations occur.
+      also:
+      - departure: moved
+        basis: The May 1 inscription is explicit in the Bonn altar missal, PDF 701.
+      ordinary_appointments:
+        preface: {option: apostolis, locus: "Bonn witness (registered 2004 reimpressio of the 28th edition iuxta typicam Vaticanam 1920), Proprium de Sanctis, artifact p. 703 / printed p. 599, raw page-local line 27; expected-target row roman-pre-1955:sanctoral-form:p701-l79:preface:p703-l27"}
+      propers:
+      - name: Introit
+        source: scripture
+        verses:
+        - book: Nehemiah
+          ranges:
+          - begin: {chapter: 9, verse: 27}
+            end: {chapter: 9, verse: 27}
+          ref: Nehemiah 9:27
+        - book: Psalms
+          ranges:
+          - begin: {chapter: 32, verse: 1}
+            end: {chapter: 32, verse: 1}
+          ref: Psalm 32:1
+      - name: Collect
+        source: composed
+        consultation_page: 702
+        notes: The Collect of the apostles in Eastertide.
+        text_status:
+          state: unavailable
+          scope: proper-body
+          reasons:
+          - {kind: witness-gap, source_id: artifact.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920.ia-reimpressio-pdf-b676ce5c}
+      - name: Lesson
+        source: scripture
+        verses:
+        - book: Wisdom
+          ranges:
+          - begin: {chapter: 5, verse: 1}
+            end: {chapter: 5, verse: 5}
+          ref: Wisdom 5:1-5
+      - name: Alleluia
+        source: scripture
+        verses:
+        - book: Psalms
+          ranges:
+          - begin: {chapter: 88, verse: 6}
+            end: {chapter: 88, verse: 6}
+          ref: Psalm 88:6
+        - book: John
+          ranges:
+          - begin: {chapter: 14, verse: 9}
+            end: {chapter: 14, verse: 9}
+          ref: John 14:9
+      - name: Gospel
+        source: scripture
+        verses:
+        - book: John
+          ranges:
+          - begin: {chapter: 14, verse: 1}
+            end: {chapter: 14, verse: 13}
+          ref: John 14:1-13
+      - name: Offertory
+        source: scripture
+        verses:
+        - book: Psalms
+          ranges:
+          - begin: {chapter: 88, verse: 6}
+            end: {chapter: 88, verse: 6}
+          ref: Psalm 88:6
+      - name: Secret
+        source: composed
+        consultation_page: 703
+        notes: The Secret of the apostles in Eastertide.
+        text_status:
+          state: unavailable
+          scope: proper-body
+          reasons:
+          - {kind: witness-gap, source_id: artifact.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920.ia-reimpressio-pdf-b676ce5c}
+      - name: Communion
+        source: scripture
+        verses:
+        - book: John
+          ranges:
+          - begin: {chapter: 14, verse: 9}
+            end: {chapter: 14, verse: 10}
+          ref: John 14:9-10
+      - name: Postcommunion
+        source: composed
+        consultation_page: 703
+        notes: The Postcommunion of the apostles in Eastertide.
+        text_status:
+          state: unavailable
+          scope: proper-body
+          reasons:
+          - {kind: witness-gap, source_id: artifact.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920.ia-reimpressio-pdf-b676ce5c}
+
+    - key: invention-holy-cross
+      name: In Inventione Sanctae Crucis
+      registry: 1920-05-03-invention-holy-cross
+      date: '05-03'
+      rank: Duplex II classis
+      kind: christological
+      departure: added
+      basis: >-
+        Bonn PDF 30 and 706–708. The Finding of the Cross has its own May 3 Mass and commemoration of Alexander and companions; the book gives separate choir and private Mass directions on Rogation weekdays.
+      ordinary_appointments:
+        preface: {option: sancta-cruce, locus: "Bonn PDF 708, printed p. 604. The Finding of the Cross appoints the Preface of the Cross."}
+      propers:
+      - name: Introit
+        source: scripture
+        verses:
+        - book: Galatians
+          ranges:
+          - begin: {chapter: 6, verse: 14}
+            end: {chapter: 6, verse: 14}
+          ref: Galatians 6:14
+        - book: Psalms
+          ranges:
+          - begin: {chapter: 66, verse: 2}
+            end: {chapter: 66, verse: 2}
+          ref: Psalm 66:2
+      - name: Collect
+        source: composed
+        consultation_page: 706
+        notes: The proper Collect of the Finding of the Cross.
+        text_status:
+          state: unavailable
+          scope: proper-body
+          reasons:
+          - {kind: witness-gap, source_id: artifact.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920.ia-reimpressio-pdf-b676ce5c}
+      - name: Epistle
+        source: scripture
+        verses:
+        - book: Philippians
+          ranges:
+          - begin: {chapter: 2, verse: 5}
+            end: {chapter: 2, verse: 11}
+          ref: Philippians 2:5-11
+      - name: Alleluia
+        source: composed
+        consultation_page: 707
+        notes: The Eastertide pair includes a psalm verse with a liturgical addition and the verse Dulce lignum.
+        text_status:
+          state: unavailable
+          scope: proper-body
+          reasons:
+          - {kind: witness-gap, source_id: artifact.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920.ia-reimpressio-pdf-b676ce5c}
+      - name: Gospel
+        source: scripture
+        verses:
+        - book: John
+          ranges:
+          - begin: {chapter: 3, verse: 1}
+            end: {chapter: 3, verse: 15}
+          ref: John 3:1-15
+      - name: Offertory
+        source: scripture
+        verses:
+        - book: Psalms
+          ranges:
+          - begin: {chapter: 117, verse: 16}
+            end: {chapter: 117, verse: 17}
+          ref: Psalm 117:16-17
+      - name: Secret
+        source: composed
+        consultation_page: 708
+        notes: The Secret of the Finding of the Cross.
+        text_status:
+          state: unavailable
+          scope: proper-body
+          reasons:
+          - {kind: witness-gap, source_id: artifact.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920.ia-reimpressio-pdf-b676ce5c}
+      - name: Communion
+        source: composed
+        consultation_page: 708
+        notes: The Communion of the Finding of the Cross.
+        text_status:
+          state: unavailable
+          scope: proper-body
+          reasons:
+          - {kind: witness-gap, source_id: artifact.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920.ia-reimpressio-pdf-b676ce5c}
+      - name: Postcommunion
+        source: composed
+        consultation_page: 708
+        notes: The Postcommunion of the Finding of the Cross.
+        text_status:
+          state: unavailable
+          scope: proper-body
+          reasons:
+          - {kind: witness-gap, source_id: artifact.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920.ia-reimpressio-pdf-b676ce5c}
+
+    - key: apparition-saint-michael
+      name: In Apparitione Sancti Michaelis Archangeli
+      registry: 1920-05-08-apparition-saint-michael
+      date: '05-08'
+      rank: Duplex majus
+      kind: sanctoral
+      departure: added
+      basis: >-
+        Bonn PDF 30 and 712–714. The Eastertide Mass of the Apparition on May 8 has its own Alleluia pair. The book distinguishes the votive use outside Eastertide at the end of this Mass.
+      propers:
+      - name: Introit
+        source: scripture
+        verses:
+        - book: Psalms
+          ranges:
+          - begin: {chapter: 102, verse: 20}
+            end: {chapter: 102, verse: 20}
+          ref: Psalm 102:20
+        - book: Psalms
+          ranges:
+          - begin: {chapter: 102, verse: 1}
+            end: {chapter: 102, verse: 1}
+          ref: Psalm 102:1
+      - name: Collect
+        source: composed
+        consultation_page: 712
+        notes: The Collect of the Apparition of Michael.
+        text_status:
+          state: unavailable
+          scope: proper-body
+          reasons:
+          - {kind: witness-gap, source_id: artifact.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920.ia-reimpressio-pdf-b676ce5c}
+      - name: Lesson
+        source: scripture
+        verses:
+        - book: Revelation
+          ranges:
+          - begin: {chapter: 1, verse: 1}
+            end: {chapter: 1, verse: 5}
+          ref: Revelation 1:1-5
+      - name: Alleluia
+        source: composed
+        consultation_page: 713
+        notes: The two Eastertide Alleluia verses for the Apparition.
+        text_status:
+          state: unavailable
+          scope: proper-body
+          reasons:
+          - {kind: witness-gap, source_id: artifact.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920.ia-reimpressio-pdf-b676ce5c}
+      - name: Gospel
+        source: scripture
+        verses:
+        - book: Matthew
+          ranges:
+          - begin: {chapter: 18, verse: 1}
+            end: {chapter: 18, verse: 10}
+          ref: Matthew 18:1-10
+      - name: Offertory
+        source: scripture
+        verses:
+        - book: Revelation
+          ranges:
+          - begin: {chapter: 8, verse: 3}
+            end: {chapter: 8, verse: 4}
+          ref: Revelation 8:3-4
+      - name: Secret
+        source: composed
+        consultation_page: 713
+        notes: The Secret of the Apparition.
+        text_status:
+          state: unavailable
+          scope: proper-body
+          reasons:
+          - {kind: witness-gap, source_id: artifact.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920.ia-reimpressio-pdf-b676ce5c}
+      - name: Communion
+        source: scripture
+        verses:
+        - book: Daniel
+          ranges:
+          - begin: {chapter: 3, verse: 58}
+            end: {chapter: 3, verse: 58}
+          ref: Daniel 3:58
+      - name: Postcommunion
+        source: composed
+        consultation_page: 714
+        notes: The Postcommunion of the Apparition.
+        text_status:
+          state: unavailable
+          scope: proper-body
+          reasons:
+          - {kind: witness-gap, source_id: artifact.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920.ia-reimpressio-pdf-b676ce5c}
 
     - key: s-angelae-mericiae-virginis
       departure: moved

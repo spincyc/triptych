@@ -728,3 +728,48 @@ cycle = "all"
 occurrence = 1
 reason = "recension-replaced"
 basis = "calendar-departure"
+
+# The restored Easter Vigil has its own Preface, Communicantes, and dismissal.
+# The earlier Holy Saturday entry records only its independently established Scripture.
+
+[[inherited_inapplicable]]
+record = "entry"
+mass = "easter-vigil"
+form_id = "main"
+proper = "Preface of the Easter Vigil"
+cycle = "all"
+occurrence = 1
+reason = "recension-replaced"
+basis = "calendar-departure"
+
+[[inherited_inapplicable]]
+record = "entry"
+mass = "easter-vigil"
+form_id = "main"
+proper = "Communicantes of the Easter Vigil"
+cycle = "all"
+occurrence = 1
+reason = "recension-replaced"
+basis = "calendar-departure"
+
+[[inherited_inapplicable]]
+record = "entry"
+mass = "easter-vigil"
+form_id = "main"
+proper = "Easter dismissal"
+cycle = "all"
+occurrence = 1
+reason = "recension-replaced"
+basis = "calendar-departure"
+
+# This dated Mass on 1 May uses the Paschal formulary in Bonn, pp. 701–703.
+# The second Collect belongs to the separately printed use outside Eastertide.
+[[inherited_inapplicable]]
+record = "entry"
+mass = "ss-philippi-iacobi-apostolorum"
+form_id = "main"
+proper = "Collect"
+cycle = "all"
+occurrence = 2
+reason = "recension-replaced"
+basis = "calendar-departure"

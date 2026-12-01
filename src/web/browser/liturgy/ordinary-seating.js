@@ -634,13 +634,14 @@
       hymns = {creed: use ? use.creed : null};
       held.preface = use ? use.preface : null;
     }
-    const january = file.january_ordinary;
-    if (january && rite && file.calendar === 'roman-pre-1955' && rite.calendar === file.calendar &&
-        rite.formId === 'main' && Object.hasOwn(january.formularies, rite.mass)) {
-      const use = january.formularies[rite.mass];
+    const directions = file.formulary_ordinary;
+    if (directions && rite && file.calendar === 'roman-pre-1955' && rite.calendar === file.calendar &&
+        rite.formId === 'main' && Object.hasOwn(directions, rite.mass)) {
+      const use = directions[rite.mass];
       hymns = Object.assign({}, hymns, {creed: use.creed});
       if (Object.hasOwn(use, 'gloria')) hymns.gloria = use.gloria;
-      held.preface = use.preface;
+      if (use.preface) held.preface = use.preface;
+      if (use.dismissal) Object.defineProperty(held, '__dismissal', {value: use.dismissal});
     }
     const lesson = lessonFrameFor(file, predicates && predicates['proper-rite-context']);
     Object.defineProperty(held, '__special', {value: specialMassFrame(file, predicates && predicates['proper-rite-context']), enumerable: false});
@@ -663,6 +664,22 @@
       frame.form_id === context.formId) || null;
   }
 
+  function appointedDismissal(element, selection) {
+    if (!selection || element.key !== 'conclusio/dominus-vobiscum-ite-missa-est') return element;
+    const translations = element.translations.map(side => {
+      const turn = side.turns.find(row => row.key === 'priest-2');
+      const separator = side.lang === 'en' ? ', (or) ' : ' (vel) ';
+      const phrases = turn && turn.text.split(separator);
+      if (!phrases || phrases.length !== 2 || !side.text.includes(turn.text)) {
+        throw new Error('The appointed dismissal must select one of the two printed alternatives');
+      }
+      const text = selection === 'ite' ? phrases[0] + '.' : phrases[1][0].toUpperCase() + phrases[1].slice(1);
+      return {...side, text: side.text.replace(turn.text, text),
+        turns: side.turns.map(row => row === turn ? {...row, text} : row)};
+    });
+    return {...element, translations};
+  }
+
   function resolveElements(file, wanted, predicates) {
     const selected = selectionMap(file, wanted);
     const appointed = appointedIn(file, predicates);
@@ -679,7 +696,7 @@
           if (appointed.__passion && appointed.__passion.request && element.key === appointed.__passion.reading_after) {
             shown.push({section, element: appointed.__passion.request});
           }
-          shown.push({ section: section, element: element });
+          shown.push({ section: section, element: appointedDismissal(element, appointed.__dismissal) });
         } else if (resolution.unresolved) {
           unresolved.push({
             section: section.key,

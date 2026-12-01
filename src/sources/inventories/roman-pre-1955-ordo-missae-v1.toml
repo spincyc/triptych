@@ -173,13 +173,18 @@ what = "The accepted pre-1955 Bonn witness prints these proper Communicantes and
 # that prints one option carries an `appointed` condition below; a day whose
 # appointment is not established shows a typed stand-in, never the common form.
 
-[january_ordinary]
-locus = "Bonn, Roman Missal conformed to the 1920 typical edition, PDF 150–152 (printed pp. 46–48). The three simple octave days omit the Creed. The octave of St John takes the Apostles’ Preface. The other two take the Nativity Preface. The Holy Innocents’ octave specifically appoints the Gloria and Ite, missa est. The Epiphany Vigil appoints the Gloria, Creed and Nativity Preface. Its Creed is also said if the Vigil is commemorated."
-[january_ordinary.formularies]
-octave-saint-stephen = {creed = false, preface = "nativitate"}
-octave-saint-john = {creed = false, preface = "apostolis"}
-octave-holy-innocents = {gloria = true, creed = false, preface = "nativitate"}
-vigil-epiphany = {gloria = true, creed = true, preface = "nativitate"}
+# Explicit directions from the earlier book for the formularies recovered here.
+# General Rubrics XIII (Bonn PDF 43) appoints Ite when the Gloria is said and
+# Benedicamus when it is omitted, subject to the exceptions printed there.
+[formulary_ordinary]
+octave-saint-stephen = {creed = false, preface = "nativitate", locus = "Bonn PDF 150, printed p. 46. St Stephen’s Mass with the octave Collect, no Creed, Nativity Preface."}
+octave-saint-john = {creed = false, preface = "apostolis", locus = "Bonn PDF 150, printed p. 46. St John’s Mass without the Creed, with the Preface of the Apostles."}
+octave-holy-innocents = {gloria = true, creed = false, preface = "nativitate", dismissal = "ite", locus = "Bonn PDF 150, printed p. 46. The octave expressly appoints the Gloria, Ite and Nativity Preface, and omits the Creed."}
+vigil-epiphany = {gloria = true, creed = true, preface = "nativitate", dismissal = "ite", locus = "Bonn PDF 150–152, printed pp. 46–48, and General Rubrics XIII, PDF 43. The Vigil has the Gloria, Creed and Nativity Preface. Its Creed is said even if the Vigil is only commemorated."}
+rogation-mass = {gloria = false, creed = false, preface = "paschalis", dismissal = "benedicamus", locus = "Bonn PDF 477–479, printed pp. 373–375, and General Rubrics XIII, PDF 43. The Rogation Mass omits Gloria and Creed. The Paschal Preface follows the rubrics."}
+ss-philippi-iacobi-apostolorum = {creed = true, preface = "apostolis", locus = "Bonn PDF 703. The Paschal festal Mass of Philip and James appoints the Creed and Apostles’ Preface."}
+invention-holy-cross = {creed = true, preface = "sancta-cruce", locus = "Bonn PDF 707–708. The feast appoints the Creed and Preface of the Holy Cross."}
+apparition-saint-michael = {creed = true, locus = "Bonn PDF 713, printed p. 609. The feast of the Apparition appoints the Creed after the Gospel."}
 
 [nativity_vigil_ordinary]
 mass = "vigil-nativity-lord"

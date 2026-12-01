@@ -147,7 +147,18 @@ class MissalWitnessLinks(unittest.TestCase):
                     }.items() for role, page in pages.items()}
         expected["vigil-nativity-lord", "main", "Alleluia"] = ("coldrev-1962-vigil-nativity-alleluia-la", "132")
         expected["lent-3-thursday", "main", "Introit"] = ("english-completion-20261029-temporal4-lent3-thursday-introit", "237")
+        for role, page in (("Collect", "158"), ("Secret", "159"), ("Postcommunion", "160")):
+            expected["vigil-epiphany", "main", role + " (S. Telesphori)"] = ("vigil-epiphany-telesphorus-" + role.lower(), page)
+            expected["vigil-epiphany", "main", role + " (De S. Maria)"] = ("vigil-epiphany-mary-" + role.lower(), "150")
         self.assertEqual(roles, expected)
+        inline = {row["proper_targets"][0]["role"]: row for group in links.values() for row in group if row.get("text")}
+        self.assertEqual(set(inline), {role for mass, form, role in expected if mass == "vigil-epiphany"})
+        self.assertTrue(all(row["edition_label"] == "Tours, Mame (1922)" for row in inline.values()))
+        self.assertIn("præstitísti", inline["Collect (De S. Maria)"]["text"])
+        self.assertIn("fœcúnda", inline["Collect (De S. Maria)"]["text"])
+        self.assertTrue(inline["Collect (De S. Maria)"]["text"].endswith("Qui tecum."))
+        self.assertTrue(inline["Postcommunion (S. Telesphori)"]["text"].endswith("Per Dóminum."))
+        self.assertTrue(inline["Postcommunion (De S. Maria)"]["text"].endswith("Per eúmdem Dóminum."))
 
     def test_published_prayer_links_require_the_exact_language_role_and_form(self):
         row = {"source_id": "artifact.test", "locus": "Dawn Mass, Collect", "mass": "nativity",
