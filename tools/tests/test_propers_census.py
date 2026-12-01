@@ -1477,14 +1477,21 @@ class FindingAidCoverageTests(unittest.TestCase):
         self.assertIn("missing", " ".join(row["resolution_errors"][0]["problems"]))
 
     def test_a_recension_diff_is_not_reported_as_its_effective_projection(self) -> None:
+        calendars = ROOT / "src" / "sources" / "calendars"
         rows = {
             row["calendar"]: row
-            for row in propers.finding_aid_coverages(
-                ROOT / "src" / "sources" / "calendars"
-            )
+            for row in propers.finding_aid_coverages(calendars)
         }
         recension = rows["roman-pre-1955"]
-        self.assertEqual(recension["effective_celebrations"], 490)
+        restored = {
+            "octave-saint-stephen", "octave-saint-john", "octave-holy-innocents",
+            "vigil-epiphany", "invention-holy-cross", "apparition-saint-michael",
+        }
+        raw = propers.load_calendar(calendars, "roman-pre-1955", effective=False)
+        departures = {mass["key"]: mass["departure"] for _, mass in propers.masses_of(raw)}
+        self.assertEqual({key for key in restored if departures.get(key) == "added"}, restored)
+        self.assertEqual(departures["ss-philippi-iacobi-apostolorum"], "replaced")
+        self.assertEqual(recension["effective_celebrations"], 490 + len(restored))
         self.assertEqual(rows["roman-1962"]["effective_celebrations"], 492)
         self.assertEqual(rows["postconciliar"]["effective_celebrations"], 619)
         self.assertLess(
