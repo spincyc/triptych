@@ -463,12 +463,13 @@ remain derived from the same inventory; reader order does not change
 evidentiary priority. Put optional and local branches beside the affected
 action rather than in an unconnected miscellany.
 
-The main-body design targets are 16--18 pages for Low Mass, 20--22 pages for
-Missa Cantata, and 20--24 pages for Solemn Mass. These are design controls,
-not authority to omit a cue, action, handoff, or branch or to use unreadable
-type. Child action text normally begins near 11.5--12 points; Latin responses
-or immediate commands may be larger. Cards retain their existing fixed type
-contract.
+The main-body design targets are 26--34 illustrated pages for Low Mass (with
+exact page-for-page parity between the child booklet and trainer manual),
+20--36 pages for Missa Cantata, and 20--34 pages for Solemn Mass. These are
+design controls, not authority to omit a cue, action, handoff, or branch or to
+use unreadable type. Child action text normally begins near 11.5--12 points;
+Latin responses or immediate commands may be larger. Cards retain their
+existing fixed type contract.
 
 Each substantive teaching publication ends with `Scope, Edition, and
 Qualifications`, references, and `Generation Metadata` as the final content
