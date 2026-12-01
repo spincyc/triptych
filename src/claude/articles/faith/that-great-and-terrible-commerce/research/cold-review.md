@@ -146,3 +146,92 @@ Paths are relative to the leaf; line numbers are those of the remediated files.
   - (d) the Latin of the Easter Thursday and Fourth Sunday after Easter prayers is now verified on the 1922 page images (pp. 368, 378) and cited (sections/60:13, 15; sections/99);
   - (e) Proverbs 19:17 is removed from the Douay list and recorded as quoted by Augustine (sections/99);
   - (f) Nazianzen's translators, Browne and Swallow, are named (sections/99).
+
+## Verification review
+
+2026-11-30 · independent blind reader · reviewed commit 4314d137ce
+
+Disposition: CHANGES_REQUIRED. Earlier findings: 25 verified, 1 not verified.
+New findings: 1 blocking, 13 revise.
+
+Paths are relative to the leaf; line numbers are those of the reviewed commit.
+Axes are numbered as above.
+
+### Earlier findings
+
+- CR-001 verified.
+- CR-002 verified. The wording of the as-of sentence, the referral and the complementary norms are new findings (CR2-012).
+- CR-003 verified.
+- CR-004 verified. The wording of the bounded result is a new finding (CR2-010).
+- CR-005 verified.
+- CR-006 not verified. The denials are gone, but the grading still takes whole sentences instead of a clause: sections/10-he-became-what-we-are.tex:7 ("In its catechetical way the *Catechism* hands on…"); sections/30-bought-with-a-great-price.tex:23, where "That Christ made satisfaction to the Father for our sins is the Church's conciliar teaching" follows the *Catechism*'s own words; and sections/30-bought-with-a-great-price.tex:27, 31. At 30:27 and 30:31 Thomas "had already ordered this teaching" and his reasons "are the theology that orders the Council's words", so a thirteenth-century Doctor is said to order the words of a sixteenth-century council; the appendix repeats the formula (sections/90-scope-method-qualifications.tex:18). Repair: let the *Catechism*'s words end "What the Church Teaches", introduce Thomas by date and kind in a clause ("Three centuries before the Council, Saint Thomas had argued…"), and drop "orders".
+- CR-007 verified.
+- CR-008 verified.
+- CR-009 verified. The dated name has become a repeated formula (CR2-014).
+- CR-010 verified.
+- CR-011 verified. Other maxims and restatements remain (CR2-004 to CR2-008).
+- CR-012 verified.
+- CR-013 verified.
+- CR-014 verified.
+- CR-015 verified.
+- CR-016 verified. The English antiphon raises a rights finding (CR2-001); the present Missal's own uses are still omitted (CR2-013).
+- CR-017 verified.
+- CR-018 verified.
+- CR-019 verified.
+- CR-020 verified.
+- CR-021 verified.
+- CR-022 verified.
+- CR-023 verified. Trent's clause is now a refrain (CR2-002).
+- CR-024 verified. The close still recaps Thomas and Trent (CR2-002).
+- CR-025 verified.
+- CR-026 verified. Items (a) to (f) are in the notes and References. For (d), the 1922 pages 368 and 378 are recorded in the binding but were not seen on the page images.
+
+### New findings
+
+| ID | File:line | Axis | Grade | Defect | Repair direction |
+| --- | --- | --- | --- | --- | --- |
+| CR2-001 | sections/85-he-bestowed-his-godhead.tex:9; sections/90-scope-method-qualifications.tex:29 | 7 | blocking | The English antiphon quoted from *Catechism* 526, "O marvellous exchange! Man's Creator has become man, born of the Virgin. We have been made sharers in the divinity of Christ who humbled himself to share our humanity", is the ICEL *Liturgy of the Hours* antiphon for 1 January ("O marvelous exchange! Man's Creator has become man, born of a virgin…") with one word changed. The *Catechism*'s English edition acknowledges excerpts from ICEL's *Liturgy of the Hours* (1973–75). The appendix treats the antiphon as the Holy See's *Catechism* prose and records no basis for it. The liturgical text publication policy (§3.4, and its standing row for these studies) keeps approved ICEL English out of Git distribution and PDF. | Quote only the *Catechism*'s own sentence ("Christmas is the mystery of this 'marvellous exchange'") with its Liturgy of the Hours citation, and let the Latin and Bute at the opening stand for the antiphon. Otherwise decide and record a per-text, per-surface basis under the policy before keeping the English. |
+| CR2-002 | sections/30-bought-with-a-great-price.tex:23; sections/40-to-whom-the-price.tex:47; sections/85-he-bestowed-his-godhead.tex:5 | 4, 8 | revise | Trent's clause "made satisfaction for us unto God the Father" is quoted three times: at 30:23, at 40:47 and at 85:5. The close at 85:5 also recaps Thomas's price, "paid to God and more than equal to the debt". The new material has become a refrain, and the close again re-argues a section. | Quote Trent once, in "What the Church Teaches". At 40:47 name the Council in a clause without quoting it again. At 85:5 go from *largitus est* to what the price bought, without the recap. |
+| CR2-003 | sections/10-he-became-what-we-are.tex:7 | 5, 2 | revise | The *Catechism* is said to gather the exchange "from Greek and Latin Fathers", but paragraph 460 quotes Irenaeus and Athanasius, who both wrote in Greek, and Saint Thomas. The paragraph then ends on a denial no one holds: "He does not become a fourth Person of the Trinity or a second God". | Describe what paragraph 460 quotes: Scripture, two Greek Fathers and Saint Thomas. End on the positive point, that man shares the divine nature by grace and becomes a son by adoption. |
+| CR2-004 | sections/70-thirty-pieces-of-silver.tex:7 | 4 | revise | "Judas sold the one who had come to buy him." follows Leo's sentence ("thou didst sell Him Who was the Redeemer, yea, even thine") and restates it as a maxim. The earlier review missed it. | End the paragraph on Leo's words. |
+| CR2-005 | sections/60-through-these-holy-dealings.tex:21 | 4 | revise | "Four verbs follow the ransom. He considers it; he eats and drinks it; and he distributes it." paraphrases the sentence just quoted. It also misses a moment the English hides. The Latin of *Confessions* X.43.70, *cogito pretium meum et manduco et bibo et erogo*, uses the noun and verb of *Pretium nostrum erogas* in Sermon 130, quoted in the paragraph before. | Cut the paraphrase. If the Latin of the *Confessions* is bound from a witness, give *pretium meum … erogo* beside *Pretium nostrum erogas* and stop. |
+| CR2-006 | sections/80-lend-to-the-lord.tex:19 | 4 | revise | After Thomas's reply is given in a block quotation, the next sentence restates it: "These are merit, and buying only in a wide sense: no gift of ours is worthy to be compared with the glory, and merit lies chiefly in the inward affection." | Keep only what the quotation does not say: that Leo's, Augustine's and Gregory's images are to be heard this way, and that Christ's own payment is a price in the full sense. |
+| CR2-007 | sections/40-to-whom-the-price.tex:25 | 4 | revise | Four sentences paraphrase Gregory Nazianzen's block quotation just read. The last of them, "Then Gregory stops, and says the rest is to be honoured by silence", restates the quotation's own last sentence. | Let Gregory's silence end the subsection, or say in one sentence what the quotation does not. |
+| CR2-008 | sections/50-how-terrible-is-this-place.tex:5 | 4, 1 | revise | After the Dedication Mass is told, a paragraph sums it up twice: "The Mass for the house of God thus puts three things together…", then the three again, ending "begins to trade differently". The Mass is the grammatical subject, and the paragraph repeats what the reader has just read. | Cut the paragraph, or keep one plain sentence that states a link the texts do not state themselves. |
+| CR2-009 | sections/10-he-became-what-we-are.tex:19; sections/50-how-terrible-is-this-place.tex:9, 11; sections/70-thirty-pieces-of-silver.tex:19; sections/00-the-dealing-here.tex:15; sections/20-the-merchant-from-the-skies.tex:23 | 1, 4 | revise | "Join" is used as a metaphor four times, three of them in an "in a single…" frame: "Leo joins the two halves of the commerce in one breath"; "One verse of Psalm 110 joins the price and the terror in a single line"; Nehemiah and Daniel "join the terror to the mercy in a single address"; "Saint Augustine joins this counterfeit to the temple's". The new "The antiphon names what passes each way" (00:15) recurs as "Augustine names what passed each way" (20:23). | Say what each text says (for example, "In Psalm 110 the redemption God sends and his terrible name stand in one verse"). Drop the "in a single…" frame. Give the antiphon's two clauses without the "names what passes each way" frame. |
+| CR2-010 | sections/90-scope-method-qualifications.tex:9, 29 | 1 | revise | The appendix narrates the search in tool terms. "Through general web search engines, without access to Google Books, found no earlier use of the phrase; that result is bounded by those surfaces" reads as a search diary, and "surfaces" is production vocabulary. "Glosses" and "the gloss" (90:29) are on the editorial guide's list of working words. | Keep the bounded negative result in a book's terms, naming the kind of sources searched, without tool access or "surfaces". Write "explains a single word" for "glosses". |
+| CR2-011 | sections/90-scope-method-qualifications.tex:33 | 8 | revise | "Saint John Chrysostom's treatise *On the Priesthood* is not used" names a work the body never mentions; this is a rejected-lead note in reader prose. The last sentence repeats the endnote at sections/70-thirty-pieces-of-silver.tex:3 on the misprint *Julae*. | Drop both sentences. The research records keep the unresolved lead, and the endnote keeps the misprint. |
+| CR2-012 | sections/90-scope-method-qualifications.tex:23, 25; sections/70-thirty-pieces-of-silver.tex:27, 29 | 6, 8 | revise | The new legal subsection has four gaps. (a) "The law is stated as the Holy See published it on 30 November 2026" reads as if the Holy See published the law on that day. (b) The body states a penalty (can. 1380) and the rule on offerings for the sacraments (can. 848), but no sentence refers a reader with a case to the competent authority or a qualified canonist, as the article profile requires. (c) The complementary norms on Mass offerings, which bear on cann. 945–947, are neither named nor excluded: the decree *Mos iugiter* (1991) and the Dicastery for the Clergy's decree on Mass intentions and offerings (approved 13 April 2025, in force 20 April 2025). (d) The profile names this section "Legal Scope and Currentness". | Write "The law is stated as of 30 November 2026, in the Latin text published by the Holy See." Add one sentence saying that the canons are set out for study and that a question about a penalty or an offering in a particular case belongs to the competent authority or a canonist. Check the complementary norms on Mass offerings, and name them or exclude them. Use the profile's heading. |
+| CR2-013 | sections/90-scope-method-qualifications.tex:5, 33; sections/60-through-these-holy-dealings.tex:11 | 4, 8 | revise | Full treatment. The governing question asks what the Church means by *commercium*, and the close says "The Church still prays it", yet the limits (90:33) leave out the present Roman Missal's own *commercium* prayers. The *Missale Romanum* of 2002, already cited for no. 24, keeps the Easter Thursday Postcommunion *Exaudi, Domine … sacrosancta commercia* and repeats it on several weekdays of Eastertide. For the Twentieth Sunday in Ordinary Time it gives the prayer over the offerings *Suscipe, Domine, munera nostra, quibus exercentur commercia gloriosa, ut, offerentes quae dedisti, teipsum mereamur accipere*. There, offering what God gave, the Church asks to receive God himself, which is the article's thesis in the present Missal's words. | Read these prayers in the 2002 edition and add them to section 60, in brief Latin quotation as for no. 24 and without the approved English. Adjust the limits to match. |
+| CR2-014 | sections/10-he-became-what-we-are.tex:23; sections/30-bought-with-a-great-price.tex:3; sections/50-how-terrible-is-this-place.tex:3; sections/60-through-these-holy-dealings.tex:11; sections/00-the-dealing-here.tex:17 | 5, 8 | revise | The dating of the older Missal has become a fixed formula. "The Missal of 1922 and 1962" (30:3, 50:3, 60:11) names two editions as one book. At 10:23, 1962 is called a reissue, though it is a new typical edition with its own rubrics and changes. "The Roman Missal of the same centuries" (00:17) dates nothing. | Name the books once, at first mention, in a sentence that distinguishes them: the Tours printing of 1922, which is quoted, and the typical edition of 1962, in which each prayer is also found. After that, refer to "the older Missal" or name the feast. |
+
+### Verification counts
+
+- Earlier findings: all 26 were checked against the change from 5c6ee331b5 and against the text at the reviewed commit. That includes the six reference repairs under CR-026. Result: 25 verified, 1 not verified.
+- Web edition: generated and compared with the source. All 82 endnotes, every heading, the table, the colophon and the revision line are present, and no divergence was found.
+- Quotations: about 160 quoted segments were checked against the registered witnesses. 124 matched by machine comparison. The rest were read at their loci: the article's own renderings, sources read online, and quotations split across lines.
+- New material checked at source:
+  - Trent, Session VI ch. 7: Latin, Tauchnitz p. 28; English, Waterworth p. 34.
+  - *Catechism* 460, 526, 615–616 and 2121–2122, on the Holy See pages.
+  - Gregory of Nyssa, *Great Catechism* 22, 23 (with the translators' note), 24 and 26.
+  - Augustine, *Tractates on John* 10.6, and Sermons 130.2 and 134.5–6.
+  - Acts 20:28 and Psalm 68:5 in the Douay, and the *sed contra* of III q. 48 a. 2.
+  - Order of Mass 2002, no. 24.
+  - Cann. 1, 848, 945–947 and 1380 in the Holy See Latin.
+  - Leo, Sermons 53.1 and 57.3, in the PL 54 optical text.
+- Other loci rechecked:
+  - Leo, Sermons 17.2–3, 21.2–3, 54.3–4 and 67.4.
+  - Chrysostom, *Homilies on Matthew* 80.3, 81 and 82.1, 5 and 6, with Riddle's note.
+  - *Summa theologiae* III q. 48 aa. 2 and 4, and II-II q. 100 a. 1.
+  - Augustine on Psalm 36, third discourse, 5.
+  - The Breviary antiphon and Bute.
+  - Lasance's English for eight prayers.
+  - Five *commercium* prayers in the 1962 Missal.
+  - Twelve Vulgate readings and the Douay verses.
+- Not reached:
+  - The page images of the 1922 Tours Missal, including pp. 368 and 378, and of the 1962 Missal.
+  - The page images of PL 38 and PL 54. The reading at PL 54, col. 317 was seen only in the optical text, as "Jule".
+  - The Latin of *Confessions* X.43.70 in a registered witness.
+  - The ICEL *Liturgy of the Hours* itself. The comparison at CR2-001 rests on published reproductions of the antiphon and on the *Catechism*'s acknowledgements.
+
+### Remediation
