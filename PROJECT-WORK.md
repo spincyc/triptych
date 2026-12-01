@@ -29,7 +29,9 @@ and identified Marcus Dods as translator of Augustine’s *City of God* X.6.
 The revised research compares the English and Latin witnesses and identifies
 the verses of Romans 12 Augustine quotes. The third independent reviewer
 accepted the research, including the distinction between the 1962 rank and
-the usage of the earlier handmissal. The expansive study is in preparation.
+the usage of the earlier handmissal. A second study reviewer accepted
+the [expansive study](src/gpt/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/main.tex)
+after six corrections. Its revised local print proof is 23 pages.
 
 ## Claude postconciliar Second Sunday of Advent, Year B, 2026-12-06
 

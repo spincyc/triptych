@@ -50,11 +50,11 @@ run_id = "ee78737ed037f9e7"
 workflow = "proper-study"
 workflow_version = 20
 stage = "study-review"
-iteration = 0
-disposition = "CHANGES_REQUIRED"
-standing = 6
+iteration = 1
+disposition = "PASS"
+standing = 0
 accepted_count = 0
-advisory_count = 1
+advisory_count = 2
 observation_count = 0
 
 [[stages]]
@@ -71,69 +71,15 @@ observation_count = 0
 
 [[stages]]
 stage = "study-review"
-iteration = 0
-disposition = "CHANGES_REQUIRED"
+iteration = 1
+disposition = "PASS"
 run_id = "ee78737ed037f9e7"
 workflow = "proper-study"
 workflow_version = 20
-standing = 6
+standing = 0
 accepted_count = 0
-advisory_count = 0
+advisory_count = 1
 observation_count = 0
-
-[[findings]]
-stage = "study-review"
-id = "STU-001"
-severity = "blocking"
-location = "sections/50-comparison.tex:3, from ‘the Judge to whom the wrong belongs’ through ‘He gave his Son for them’"
-problem = "The Judge standing among John’s hearers is Christ. The next two sentences make this same person the one who gave his Son for his enemies. In Chrysostom, Homilies on Philippians XIV on 4:7, it is the Father who gives his only-begotten Son. The study distinguishes them correctly in sections/30-joy.tex:25, then loses that distinction at the point where it sums up the argument."
-required_result = "Name the Father as the giver and Christ as the Son given for his enemies, the mediator already among the hearers and the Judge yet to come. Keep the injured petitioner’s reason for forbearance intelligible through that distinction."
-repair_target = "study"
-
-[[findings]]
-stage = "study-review"
-id = "STU-002"
-severity = "blocking"
-location = "sections/40-voice.tex:21–23, the first of Gregory’s two explanations of the sandal, and line 41"
-problem = "The reader learns only that removing a shoe ‘concerns a kinsman’s right to take a bride.’ Gregory VII.3 specifies what each man does. When the man entitled to marry declines, the relative who will marry removes the first man’s shoe. Omitting the actions leaves no way to see why John’s refusal to undo Christ’s sandal signifies his refusal to claim the Church. The phrase ‘let the Church take her husband’s name from him’ obscures the actors further."
-required_result = "Tell the custom in Gregory’s terms, identify whose shoe is removed and by whom, and show why John leaves Christ’s shoe fastened. Let John 3:29 identify the man to whom the bride belongs. Preserve the separate explanation from the leather and knot and the literal profession of unworthiness."
-repair_target = "study"
-
-[[findings]]
-stage = "study-review"
-id = "STU-003"
-severity = "blocking"
-location = "sections/20-commentary.tex:55, the past tenses of the Offertory"
-problem = "The account attributes to Bellarmine a general explanation about a prophet’s certainty. In his Psalm 84, explanations 1–4, the prophet speaks by revelation about God’s eternal decree to send his Son. Bellarmine distinguishes the decree, redemption through the Son, and the full release of the body at the resurrection. His explanation 4 makes the subsequent petition a prayer for the decree’s execution. The observation that the psalmist speaks of the future as if already accomplished is explicit in Augustine’s English Psalm 85 §§2, 4. The study’s wording makes it hard to recover Bellarmine’s own reasoning."
-required_result = "Explain Bellarmine’s account of the decree and its fulfillment with the Offertory’s actual words. If retaining the argument from future events spoken of as past, give Augustine his own explanation at §§2, 4. Own the subsequent comparison between the Offertory and Secret as the study’s inference."
-repair_target = "study"
-
-[[findings]]
-stage = "study-review"
-id = "STU-004"
-severity = "blocking"
-location = "sections/10-appointed-text.tex:2 and sections/30-joy.tex:17–21, on Phil 4:5"
-problem = "The gloss of ‘modesty’ as public gentleness and the move between Chrysostom and Anthony conceal a difference at the very clause on which this interpretation turns. Chrysostom XIV explicitly extends forbearance to opponents. Anthony, Third Sunday in Advent §4, reads moderation in terms of peace of mind and outward conduct before he connects the Lord’s nearness to John 1:26. The reader sees Anthony’s contribution at the next clause but cannot tell what he finds in this one."
-required_result = "At Phil 4:5 place Anthony’s account of a tranquil mind expressed in outward conduct beside Chrysostom’s account of how one treats a hostile person. Explain their different emphases in a sentence or two and retain Anthony’s own connection to the Gospel. Qualify the prefatory gloss sufficiently to accommodate both."
-repair_target = "study"
-
-[[findings]]
-stage = "study-review"
-id = "STU-005"
-severity = "blocking"
-location = "sections/20-commentary.tex:13, 15, 45, 47 and 69"
-problem = "Several commentary paragraphs announce that something matters or stop at an unspecified consequence. The Collect has ‘something very exact’ about it and ‘It matters that someone comes.’ The delegation learns ‘something that could govern its response.’ A distinction ‘matters for the question’ of humility. The Sanctus finally gives worshippers ‘a particular object of attention’ without telling them what that object is. This recurs across the Collect, Gospel and Preface even though the study has the concrete matter at hand."
-required_result = "Remove the announcements or state the inference they promise. For example, at line 13, ‘The people can already call on the Son by name. They ask him to open their darkened minds.’ At line 45, ‘The envoys can now tell their senders that John baptizes with water and that someone greater than John already stands among them.’ At line 69 name whom the worshippers can welcome in the Sanctus after hearing John, if that link is worth keeping. Apply the same reading test at the other cited sentences."
-repair_target = "study"
-
-[[findings]]
-stage = "study-review"
-id = "STU-006"
-severity = "blocking"
-location = "sections/90-apparatus.tex:3–7, Appendix: Scope and Qualifications"
-problem = "The appendix identifies editions, rights and some differences, but omits the pointers required by the 1962 profile to the paired collation and bounded research, and gives no account of the limits of the search for commentary directly on the orations. The information is already in propers/verified.md and research/scope.md. Conversely, the appendix narrates which other Advent Sunday Gregory preached on, information the three-document profile assigns to the research record."
-required_result = "Give the reader usable pointers to the two existing records, name the limits of direct reception of the orations and state the actual collation or review completed to date without claiming this review has passed. Cite Gregory at the shared Gospel and retain the other Sunday’s heading in the research record."
-repair_target = "study"
 
 [[advisories]]
 stage = "research-review"
@@ -142,3 +88,11 @@ severity = "advisory"
 location = "research/scope.md, Governing Mass and edition, pp. 110–113 of Lasance/Walsh"
 problem = "Lasance p. 110, digital leaf 111, heads the Mass “Sunday of the Second Class.” The research identifies the 1962 first-class rank correctly and notes the older additional prayers, but leaves this difference in the handmissal heading implicit."
 required_result = "When describing the older handmissal’s rubrics, give its second-class heading beside the first-class heading on p. 4 of the 1962 Missal. Keep the 1962 rank as the basis for precedence on 13 December."
+
+[[advisories]]
+stage = "study-review"
+id = "STU-007"
+severity = "advisory"
+location = "sections/20-commentary.tex:55, ‘In his love for the people of this land’"
+problem = "After the preceding paragraph names Jacob’s descendants and their return to their land, ‘the people of this land’ can sound as though Bellarmine means the inhabitants of Israel alone. In his first explanation of Psalm 84 he identifies the land as the earth God gave mankind to inhabit and expressly includes the nations grafted into Israel when he explains ‘Jacob’. His sequence from God’s decree to bodily resurrection is otherwise accurately presented."
+required_result = "If revisiting this paragraph, make Bellarmine’s own scope explicit. For example, ‘Bellarmine understands the blessed land here as the earth God gave mankind. Out of love for its people the Father determined to send his Son.’"
