@@ -47,3 +47,20 @@ The revised speech follows the sequence in John 1:19–34. John calls himself a 
 A silent reading for oral clarity shortened the passage on Paul's two co-workers. The person asked to help them shares in the prayer for peace (Phil 4:2–7). The Communion's “our God” and “save us” (Missal, no. 29, adapting Is 35:4) show why a Christian encouraging a frightened penitent can stand beside him and ask for mercy himself. The revised speech for an adult parish assembly contains **995 words**. At 100 words per minute the estimated delivery is **about ten minutes**. This estimate is based on the spoken body alone.
 
 The generated entrypoint was current. The homily component, generation record and content checks passed, including its three References entries. The revised homily converted from its own entrypoint with the note and References after the spoken body.
+
+## Source output validation
+
+The content-phase schema check ran the owning validators and reported zero errors for the three outputs declared by one publication manifest. The generated entrypoints match the component order in that manifest. The expansive study includes its chronology appendix before the scope and references. The concise study includes the chronology page between its four-sense overview and its thematic account. The homily places its spoken text before its source note. All three include the same generation record. The document-type currentness check passed for the entrypoints and chronology projections.
+
+Freshly calculated review inputs matched the accepted research review at iteration 2 and the expansive study, concise study and homily reviews at iteration 1. The SHA-256 digest of each accepted result also matched the workflow record.
+
+| Source identity | SHA-256 |
+| --- | --- |
+| Content (28 inputs) | `3c466101a2fa9b55561587c453023218d6cb60a10e99048b85201cefb5fb2d44` |
+| Evidence (235 inputs) | `ba604735e9e0e36ec13eb369b79c88bb47ba73b0a8021a70ab965dc314c5e645` |
+| Render inputs | `ca95afd9cd9e15f0749e5887604b0e5a65f7ee79a1aebb3a90fe74b4fc839686` |
+| Expansive study (`main.tex`) | `a0892756256b630c6e35063bd03fd268629153f78cd72b2034ae7cb9f2d8c230` |
+| Concise study (`synthesis.tex`) | `a70f62fc31b30b2bbcc5aa9ec517ad18fc333980e5319899f9aa676efa6ef801` |
+| Homily (`homily.tex`) | `15de16a11de07e44e555227220897f4c6e4ff7b6ff71f2937c948d97f5fb6933` |
+
+This stage validated the source editions. The packet requested no print export or physical-page inspection.
