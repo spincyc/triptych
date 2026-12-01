@@ -1,5 +1,5 @@
 {
- "generation_commit": "bcc7dd5f0d7a155ec9123e202ee444532ef95c53",
+ "generation_commit": "6fbff511ccdf0ec74ca02f5bb55fe7e8c1455012",
  "readers": {
   "claude/articles/canon-law/clerical-celibacy-chastity-and-continence": {
    "canonical": "articles/canon-law/clerical-celibacy-chastity-and-continence",
@@ -7299,6 +7299,156 @@
    "release_status": "alpha",
    "source_format": "latex",
    "title": "First Sunday of Advent, Year B: Concise Study"
+  },
+  "gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b": {
+   "canonical": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b",
+    "eligibility": "eligible",
+    "inspected": "2026-12-01",
+    "inspected_by": "gemini (gemini-4-neon, proper-study v20 run 573c2841e0ad0156, cold web-review iteration 1)",
+    "inspection": "Independent cold web-review (iteration 1, PASS, 0 blocking/advisory findings, 2 non-blocking observations) verified the canonical expansive study conversion (551 lines, 114,860 bytes, 18,361/18,361 words, 0 diffs; sha256:623c8b5033ee198708c2efe5493942bad19df39d882ac19c926bd931c8450901, source commit b4310c7518, derived revision 2026-12-01T00:59:41Z) against canonical TeX sources (main.tex, sections/10-95, generated/scriptural-date-location.tex, research/chronology-table.tex, research/chronology-annotations.tex), retrieved Scripture, and rights-limited records, rendered HTML via locked Markdown 3.10.3 (scripts/_markdown_render.py and scripts/_web_reader_markup.py), and inspected a standalone headless Chromium preview with release/public-alpha/assets/site.css and src/web/browser/shared/publication-reader.css across 1280px, 760px, 500px, and 375px viewports (full tools/public-alpha site toolbar/JS navigation not yet installed at review time). Synthesis and homily companion readers remain converter-verified only.",
+    "record_type": "web-edition",
+    "reviewed": "2026-11-30",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/generation-metadata.tex",
+    "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/main.tex",
+    "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/proper-components.toml"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b",
+   "edition": "main",
+   "entrypoint": "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b",
+   "kind": "proper-postconciliar",
+   "provider": "gemini",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Second Sunday of Advent, Year B: Expansive Study"
+  },
+  "gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b-homily": {
+   "canonical": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b-homily"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b",
+    "eligibility": "eligible",
+    "inspected": "2026-12-01",
+    "inspected_by": "gemini (gemini-4-neon, proper-study v20 run 573c2841e0ad0156, cold web-review iteration 1)",
+    "inspection": "Independent cold web-review (iteration 1, PASS, 0 blocking/advisory findings, 2 non-blocking observations) verified the canonical expansive study conversion (551 lines, 114,860 bytes, 18,361/18,361 words, 0 diffs; sha256:623c8b5033ee198708c2efe5493942bad19df39d882ac19c926bd931c8450901, source commit b4310c7518, derived revision 2026-12-01T00:59:41Z) against canonical TeX sources (main.tex, sections/10-95, generated/scriptural-date-location.tex, research/chronology-table.tex, research/chronology-annotations.tex), retrieved Scripture, and rights-limited records, rendered HTML via locked Markdown 3.10.3 (scripts/_markdown_render.py and scripts/_web_reader_markup.py), and inspected a standalone headless Chromium preview with release/public-alpha/assets/site.css and src/web/browser/shared/publication-reader.css across 1280px, 760px, 500px, and 375px viewports (full tools/public-alpha site toolbar/JS navigation not yet installed at review time). Synthesis and homily companion readers remain converter-verified only.",
+    "record_type": "web-edition",
+    "reviewed": "2026-11-30",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/generation-metadata.tex",
+    "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/homily.tex",
+    "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/proper-components.toml"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b-homily",
+   "edition": "homily",
+   "entrypoint": "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/homily.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b-homily",
+   "kind": "proper-postconciliar",
+   "provider": "gemini",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Second Sunday of Advent, Year B: Homily"
+  },
+  "gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b-synthesis": {
+   "canonical": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b-synthesis"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b",
+    "eligibility": "eligible",
+    "inspected": "2026-12-01",
+    "inspected_by": "gemini (gemini-4-neon, proper-study v20 run 573c2841e0ad0156, cold web-review iteration 1)",
+    "inspection": "Independent cold web-review (iteration 1, PASS, 0 blocking/advisory findings, 2 non-blocking observations) verified the canonical expansive study conversion (551 lines, 114,860 bytes, 18,361/18,361 words, 0 diffs; sha256:623c8b5033ee198708c2efe5493942bad19df39d882ac19c926bd931c8450901, source commit b4310c7518, derived revision 2026-12-01T00:59:41Z) against canonical TeX sources (main.tex, sections/10-95, generated/scriptural-date-location.tex, research/chronology-table.tex, research/chronology-annotations.tex), retrieved Scripture, and rights-limited records, rendered HTML via locked Markdown 3.10.3 (scripts/_markdown_render.py and scripts/_web_reader_markup.py), and inspected a standalone headless Chromium preview with release/public-alpha/assets/site.css and src/web/browser/shared/publication-reader.css across 1280px, 760px, 500px, and 375px viewports (full tools/public-alpha site toolbar/JS navigation not yet installed at review time). Synthesis and homily companion readers remain converter-verified only.",
+    "record_type": "web-edition",
+    "reviewed": "2026-11-30",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/generation-metadata.tex",
+    "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/proper-components.toml",
+    "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/synthesis.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b-synthesis",
+   "edition": "synthesis",
+   "entrypoint": "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/synthesis.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b-synthesis",
+   "kind": "proper-postconciliar",
+   "provider": "gemini",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Second Sunday of Advent, Year B: Concise Study"
   },
   "gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/advent": {
    "canonical": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/advent",
