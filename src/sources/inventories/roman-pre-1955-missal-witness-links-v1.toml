@@ -17,3 +17,78 @@ source_id = "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-qua
 url = "https://archive.org/download/missaleromanum0000unse/missaleromanum0000unse.pdf#page=319"
 edition_label = "Missale Romanum (Tours, 1922), pre-reform Latin witness"
 locus = "After the Mass, transfer of the Blessed Sacrament, stripping the altars and separate De Mandato. Printed pp. 204–207 (PDF pp. 318–321). The entry page shows the processional hymn and opening of the Mandatum."
+
+[[facsimiles]]
+source_id = "artifact.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920.ia-reimpressio-pdf-b676ce5c"
+sha256 = "b676ce5c9598b434ac6b356dd48a49c7e864deb49a45480db1f2a5068738ca1d"
+page_count = 1220
+edition_label = "Missale Romanum (c. 1954, 28th conformed edition, Bonn reprint 2004)"
+language = "la"
+pages = [
+  { mass = "palm-sunday", page = 275, rite_opening = true, locus = "Dominica in Palmis, opening of the blessing of palms before the procession and Mass" },
+  { mass = "palm-sunday", page = 282, locus = "Dominica in Palmis, printed p. 178, right column. Introit of the Mass after the procession" },
+  { mass = "blessing-of-palms", page = 275, rite_opening = true, locus = "Dominica in Palmis, opening rubric and Hosanna antiphon of the blessing of palms" },
+  { mass = "mass-of-the-lords-supper", page = 307, rite_opening = true, locus = "Feria V in Cœna Domini, opening of the Mass, Nos autem gloriari" },
+  { mass = "good-friday", page = 315, rite_opening = true, locus = "Feria VI in Parasceve, opening prostration and first lesson (Osee 6, 1–6)" },
+  { mass = "easter-vigil", page = 335, rite_opening = true, locus = "Sabbato Sancto, opening rubric and blessing of the new fire" },
+  # Page-image collation, 30 November 2026. The 29 dated identities below
+  # inherit a 1962 pointer to Si diligis in the model. Each first link
+  # follows the actual dated entry in this Bonn impression. A second link
+  # is included only where the printed referral identifies its destination.
+  # These are consultation links, not executable dates or chant conditions.
+  { mass = "comm-s-telesphori-papae-martyris", page = 152, locus = "5 January, Telesphorus. The dated commemoration directs the reader to Sacerdotes Dei, second Mass for one martyr, printed [4]. Printed p. 48." },
+  { mass = "comm-s-telesphori-papae-martyris", page = 970, locus = "Sacerdotes Dei, second Mass for one martyr bishop. Printed [4]." },
+  { mass = "comm-s-hygini-papae-martyris", page = 163, locus = "11 January, Hyginus. The dated entry appoints Statuit, first Mass for one martyr, printed [3]. Printed p. 59." },
+  { mass = "comm-s-hygini-papae-martyris", page = 969, locus = "Statuit, first Mass for one martyr bishop. Printed [3]." },
+  { mass = "s-marcelli-i-papae-martyris", page = 609, locus = "16 January, Marcellus I. The dated formulary opens with the Introit Si diligis me. The heading gives January although the running title says December. Printed p. 505." },
+  { mass = "comm-s-lucii-i-papae-martyris", page = 657, locus = "4 March, Lucius I. The separate entry after Casimir appoints Si diligis me with orations supplied at the dated entry. Printed p. 553." },
+  { mass = "comm-s-lucii-i-papae-martyris", page = 1022, locus = "Si diligis me, Common of one or more Supreme Pontiffs. The Mass opens at the foot of printed [56]. The orations and seasonal chants follow on [57]." },
+  { mass = "s-gregorii-i-papae-confessoris-ecclesiae", page = 664, locus = "12 March, Gregory I. The entry appoints Si diligis me with the following proper orations and the Creed. Printed p. 560." },
+  { mass = "s-gregorii-i-papae-confessoris-ecclesiae", page = 1022, locus = "Si diligis me, Common of one or more Supreme Pontiffs. The Mass opens at the foot of printed [56]. The orations and seasonal chants follow on [57]." },
+  { mass = "s-leonis-i-papae-confessoris-ecclesiae", page = 686, locus = "11 April, Leo I. The entry appoints Si diligis and the Creed and gives a Lenten commemoration rubric. Printed p. 582." },
+  { mass = "s-leonis-i-papae-confessoris-ecclesiae", page = 1022, locus = "Si diligis me, Common of one or more Supreme Pontiffs. The Mass opens at the foot of printed [56]. The orations and seasonal chants follow on [57]." },
+  { mass = "comm-s-aniceti-papae-martyris", page = 689, locus = "17 April, Anicetus. The entry appoints Si diligis from the Common of Supreme Pontiffs and gives a Lenten commemoration rubric. Printed p. 585." },
+  { mass = "comm-s-aniceti-papae-martyris", page = 1022, locus = "Si diligis me, Common of one or more Supreme Pontiffs. The Mass opens at the foot of printed [56]. The orations and seasonal chants follow on [57]." },
+  { mass = "ss-soteris-caii-paparum-martyrum", page = 690, locus = "22 April, Soter and Caius. The entry appoints Si diligis from the Common of Supreme Pontiffs with the following proper Collect. Printed p. 586." },
+  { mass = "ss-soteris-caii-paparum-martyrum", page = 1022, locus = "Si diligis me, Common of one or more Supreme Pontiffs. The Mass opens at the foot of printed [56]. The orations and seasonal chants follow on [57]." },
+  { mass = "ss-cleti-marcellini-paparum-martyrum", page = 694, locus = "26 April, Cletus and Marcellinus. The entry appoints Si diligis with the following proper Collect. Printed p. 590." },
+  { mass = "ss-cleti-marcellini-paparum-martyrum", page = 1022, locus = "Si diligis me, Common of one or more Supreme Pontiffs. The Mass opens at the foot of printed [56]. The orations and seasonal chants follow on [57]." },
+  { mass = "s-pii-v-papae-confessoris", page = 710, locus = "5 May, Pius V. The entry appoints Si diligis with the following proper Collect. Printed p. 606." },
+  { mass = "s-pii-v-papae-confessoris", page = 1022, locus = "Si diligis me, Common of one or more Supreme Pontiffs. The Mass opens at the foot of printed [56]. The orations and seasonal chants follow on [57]." },
+  { mass = "s-petri-caelestini-papae-confessoris", page = 723, locus = "19 May, Peter Celestine. The dated formulary prints its own opening, Si diligis me. Printed p. 619." },
+  { mass = "s-gregorii-vii-papae-confessoris", page = 726, locus = "25 May, Gregory VII. The entry appoints Si diligis with the following proper orations. Printed p. 622." },
+  { mass = "s-gregorii-vii-papae-confessoris", page = 1022, locus = "Si diligis me, Common of one or more Supreme Pontiffs. The Mass opens at the foot of printed [56]. The orations and seasonal chants follow on [57]." },
+  { mass = "comm-s-urbani-i-papae-martyris", page = 727, locus = "25 May, Urban I. The separate entry after Gregory VII appoints Si diligis with the first set of prayers. Printed p. 623." },
+  { mass = "comm-s-urbani-i-papae-martyris", page = 1022, locus = "Si diligis me, Common of one or more Supreme Pontiffs. The Mass opens at the foot of printed [56]. The orations and seasonal chants follow on [57]." },
+  { mass = "comm-s-eleutherii-papae-martyris", page = 729, locus = "26 May, Eleutherius. The separate entry appoints Si diligis with the first set of prayers. Printed p. 625." },
+  { mass = "comm-s-eleutherii-papae-martyris", page = 1022, locus = "Si diligis me, Common of one or more Supreme Pontiffs. The Mass opens at the foot of printed [56]. The orations and seasonal chants follow on [57]." },
+  { mass = "comm-s-ioannis-i-papae-martyris", page = 730, locus = "27 May, John I. The separate entry appoints Si diligis with the first set of prayers. Printed p. 626." },
+  { mass = "comm-s-ioannis-i-papae-martyris", page = 1022, locus = "Si diligis me, Common of one or more Supreme Pontiffs. The Mass opens at the foot of printed [56]. The orations and seasonal chants follow on [57]." },
+  { mass = "comm-s-felicis-i-papae-martyris", page = 732, locus = "30 May, Felix I. The entry appoints Si diligis from the Common of Supreme Pontiffs. Printed p. 628." },
+  { mass = "comm-s-felicis-i-papae-martyris", page = 1022, locus = "Si diligis me, Common of one or more Supreme Pontiffs. The Mass opens at the foot of printed [56]. The orations and seasonal chants follow on [57]." },
+  { mass = "comm-s-silverii-papae-martyris", page = 753, locus = "20 June, Silverius. The entry appoints Si diligis with a proper Epistle from Jude. Printed p. 649." },
+  { mass = "comm-s-silverii-papae-martyris", page = 1022, locus = "Si diligis me, Common of one or more Supreme Pontiffs. The Mass opens at the foot of printed [56]. The orations and seasonal chants follow on [57]." },
+  { mass = "comm-s-pii-i-papae-martyris", page = 791, locus = "11 July, Pius I. The printed referral names Si diligis but specifies the first Mass for one martyr, whose opening on [3] is Statuit. The page reference is [000]. These indications conflict. Printed p. 687." },
+  { mass = "comm-s-stephani-i-papae-martyris", page = 826, locus = "2 August, Stephen I. The separately headed entry appoints Si diligis from the Common of Supreme Pontiffs. Printed p. 722." },
+  { mass = "comm-s-stephani-i-papae-martyris", page = 1022, locus = "Si diligis me, Common of one or more Supreme Pontiffs. The Mass opens at the foot of printed [56]. The orations and seasonal chants follow on [57]." },
+  { mass = "comm-s-zephyrini-papae-martyris", page = 862, locus = "26 August, Zephyrinus. The entry appoints Si diligis from the Common of Supreme Pontiffs. Printed p. 758." },
+  { mass = "comm-s-zephyrini-papae-martyris", page = 1022, locus = "Si diligis me, Common of one or more Supreme Pontiffs. The Mass opens at the foot of printed [56]. The orations and seasonal chants follow on [57]." },
+  { mass = "s-lini-papae-martyris", page = 892, locus = "23 September, Linus. The entry appoints Si diligis with the commemoration of Thecla. Printed p. 788." },
+  { mass = "s-lini-papae-martyris", page = 1022, locus = "Si diligis me, Common of one or more Supreme Pontiffs. The Mass opens at the foot of printed [56]. The orations and seasonal chants follow on [57]." },
+  { mass = "comm-s-marci-papae-confessoris", page = 907, locus = "7 October, Mark. The separate entry appoints Si diligis with the following proper orations. Printed p. 803." },
+  { mass = "comm-s-marci-papae-confessoris", page = 1022, locus = "Si diligis me, Common of one or more Supreme Pontiffs. The Mass opens at the foot of printed [56]. The orations and seasonal chants follow on [57]." },
+  { mass = "s-callisti-i-papae-martyris", page = 915, locus = "14 October, Callistus I. The entry appoints Si diligis with the following proper Collect. Printed p. 811." },
+  { mass = "s-callisti-i-papae-martyris", page = 1022, locus = "Si diligis me, Common of one or more Supreme Pontiffs. The Mass opens at the foot of printed [56]. The orations and seasonal chants follow on [57]." },
+  { mass = "comm-s-evaristi-papae-martyris", page = 928, locus = "26 October, Evaristus. The entry appoints Si diligis and gives a Saturday exception for the anticipated vigil of Simon and Jude. Printed p. 824." },
+  { mass = "comm-s-evaristi-papae-martyris", page = 1022, locus = "Si diligis me, Common of one or more Supreme Pontiffs. The Mass opens at the foot of printed [56]. The orations and seasonal chants follow on [57]." },
+  { mass = "s-martini-i-papae-martyris", page = 954, locus = "12 November, Martin I. The entry appoints Si diligis from the Common of Supreme Pontiffs. Printed p. 850." },
+  { mass = "s-martini-i-papae-martyris", page = 1022, locus = "Si diligis me, Common of one or more Supreme Pontiffs. The Mass opens at the foot of printed [56]. The orations and seasonal chants follow on [57]." },
+  { mass = "comm-s-pontiani-papae-martyris", page = 958, locus = "19 November, Pontian. The entry appoints Si diligis from the Common of Supreme Pontiffs. Printed p. 854." },
+  { mass = "comm-s-pontiani-papae-martyris", page = 1022, locus = "Si diligis me, Common of one or more Supreme Pontiffs. The Mass opens at the foot of printed [56]. The orations and seasonal chants follow on [57]." },
+  { mass = "comm-s-melchiadis-papae-martyris", page = 601, locus = "10 December, Melchiades. The commemoration entry appoints Si diligis from the Common of one Supreme Pontiff. Printed p. 497." },
+  { mass = "comm-s-melchiadis-papae-martyris", page = 1022, locus = "Si diligis me, Common of one or more Supreme Pontiffs. The Mass opens at the foot of printed [56]. The orations and seasonal chants follow on [57]." },
+  { mass = "s-damasi-i-papae-confessoris", page = 601, locus = "11 December, Damasus I. The dated formulary prints its own opening, Si diligis me. Printed p. 497." },
+  { mass = "comm-s-silvestri-i-papae-confessoris", page = 144, locus = "31 December, Sylvester I. This witness prints a duplex feast with a dated Mass beginning Sacerdotes tui, Domine. Printed p. 40." },
+  { mass = "commune-summorum-pontificum", page = 1022, locus = "Si diligis me, Common of one or more Supreme Pontiffs. The Mass opens at the foot of printed [56]. The orations and seasonal chants follow on [57]." },
+  { mass = "commune-summorum-pontificum", page = 1023, locus = "Common of Supreme Pontiffs, printed [57]. Two Collects, Epistle and Gradual, with the post-Septuagesima Tract and separate Eastertide Alleluia rubric." },
+]

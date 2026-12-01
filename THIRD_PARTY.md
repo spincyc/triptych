@@ -1654,6 +1654,17 @@ distinct from the derived reading, and the response remains separate.
 does not license new whole prayers, change historical English or extend
 formula use to an unreviewed witness, appointment or unresolved prayer group.
 
+### Postconciliar dismissal witnesses (30 November 2026)
+
+The Latin of the first and fourth dismissal options comes from the Tours
+Mame printing (1922), pp. 352 and 740. The historical English comes from
+the revised Lasance hand missal (1946 printing), pp. 793 and 1245. In both
+languages the short peace option joins the words quoted in James 2:16 to
+the Ordinary's response. The U.S. public-domain findings for these witnesses
+apply to the transcribed words. The modern appointment is identified in the
+2008 *Variationes* at p. 372. The approved English can be consulted in the
+linked CBCEW comparison. [Mame transcription](src/sources/works/catholic-church/missale-romanum/editions/1922-tours-mame-editio-quarta-iuxta-typicam/artifacts/ordinary-dismissal-source-lines/artifact.toml) · [Lasance transcription](src/sources/works/francis-xavier-lasance/the-new-roman-missal/editions/1946-benziger-revised-1945/artifacts/ordinary-dismissal-source-lines/artifact.toml)
+
 ### Eastern Christian narrative panels (2026-11-24)
 
 The Walters Art Museum publishes its catalogue data under CC0. The retained

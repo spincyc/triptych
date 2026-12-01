@@ -31,6 +31,50 @@ class MissalWitnessLinks(unittest.TestCase):
                 patch.object(producer, "_source_library_records", return_value=({"artifact.test": self.artifact}, [])):
             return producer.missal_witness_links(self.root, "roman-1962", self.document)
 
+    def test_pre_1955_holy_week_opens_at_the_rite_in_the_bonn_witness(self):
+        calendar = "roman-pre-1955"
+        document = producer.load_calendar(self.root, calendar)
+        links = producer.missal_witness_links(self.root, calendar, document)
+        base = "https://archive.org/download/MissaleRomanum1920/MissaleRomanum1920.pdf#page="
+        for mass, page in {"palm-sunday": 275, "blessing-of-palms": 275,
+                           "mass-of-the-lords-supper": 307, "good-friday": 315,
+                           "easter-vigil": 335}.items():
+            with self.subTest(mass=mass):
+                opening, = (row for row in links[mass, "main"] if row.get("rite_opening"))
+                self.assertEqual(opening["url"], base + str(page))
+                self.assertEqual(opening["language"], "la")
+        self.assertTrue(any(row["url"] == base + "282" and not row.get("rite_opening")
+                            for row in links["palm-sunday", "main"]))
+
+    def test_pre_1955_papal_links_follow_the_dated_witness(self):
+        calendar = "roman-pre-1955"
+        document = producer.load_calendar(self.root, calendar)
+        links = producer.missal_witness_links(self.root, calendar, document)
+        keys = {mass["key"] for _, mass in producer.masses_of(document)
+                if (mass.get("takes_from") or {}).get("mass") == "commune-summorum-pontificum"}
+        self.assertEqual(len(keys), 29)
+        self.assertTrue(all((key, "main") in links for key in keys))
+
+        def pages(key):
+            return {int(row["url"].split("#page=")[1]): row["locus"]
+                    for row in links[key, "main"]}
+
+        for key, entry, common, name in [
+                ("comm-s-telesphori-papae-martyris", 152, 970, "Sacerdotes Dei"),
+                ("comm-s-hygini-papae-martyris", 163, 969, "Statuit")]:
+            witness = pages(key)
+            self.assertEqual(set(witness), {entry, common})
+            self.assertIn(name, witness[entry])
+            self.assertIn(name, witness[common])
+        self.assertEqual(set(pages("s-pii-v-papae-confessoris")), {710, 1022})
+        self.assertIn("Collect", pages("s-pii-v-papae-confessoris")[710])
+        ambiguous = pages("comm-s-pii-i-papae-martyris")
+        self.assertEqual(set(ambiguous), {791})
+        for name in ("Si diligis", "Statuit", "conflict"):
+            self.assertIn(name, ambiguous[791])
+        self.assertIn("Sacerdotes tui", pages("comm-s-silvestri-i-papae-confessoris")[144])
+        self.assertIn("Septuagesima", pages("commune-summorum-pontificum")[1023])
+
     def test_dawn_page_does_not_qualify_the_night_form(self):
         rows = self.project({"facsimiles": [self.facsimile]})
         self.assertEqual(set(rows), {("nativity", "dawn")})

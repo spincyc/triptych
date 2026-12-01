@@ -1,0 +1,19 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-dismissal-source-lines"
+edition_id = "edition.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam"
+artifact_type = "checked-transcription"
+media_type = "text/tab-separated-values; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_jurisdiction = "United States"
+rights_basis = "Faithful transcription of the 1922 Tours printing. Its publication-date and scan analysis is registered on the parent facsimile."
+provenance = "Read the two historical pages in the registered 1922 Tours Mame facsimile. Printed p. 352 has the simple dismissal in the In Festis Solemnibus chant and its response in the preceding Canon Missae text. Printed p. 740 has the three words of direct speech beginning the quotation in James 2:16 (St John Cantius). Read on the page images from the hash-verified parent on 2026-11-30."
+retrieved = "2026-11-30"
+sha256 = "c0348e904b54eca5eebd9c44acac20ee0283f8b08b7d9bec9082e973d9940adb"
+byte_size = 163
+path = "src/sources/works/catholic-church/missale-romanum/editions/1922-tours-mame-editio-quarta-iuxta-typicam/artifacts/ordinary-dismissal-source-lines/text.tsv"
+derived_from = "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ia-scan-pdf-9873693a"
+transformation = "Join the chant syllables in the first formula and render the source response glyph as R. Retain its stress accent. Select the three words of the biblical quotation before its comma, with terminal pointing for the bounded selection."
+indexable = true
+encoding = "utf-8"
