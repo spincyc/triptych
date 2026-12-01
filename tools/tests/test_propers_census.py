@@ -163,6 +163,8 @@ class CountingKeyTests(unittest.TestCase):
         # ferial Oratio super populum owners below, admitted with their Latin
         # and historical English by workflows/reviews/missal-reader-resume-
         # 2026-11-12/ferial-three/evidence/root-source-admission-original.json.
+        # Subsequent calendar-source revisions 79ce1bc506 through 7f90fc376a
+        # add fifty-nine roles across these sections, including the new Holy Week courses.
         ferial_three = {
             (mass["key"], proper["name"])
             for section in document["sections"].values()
@@ -183,19 +185,19 @@ class CountingKeyTests(unittest.TestCase):
                 for row in counted["sections"]
             },
             {
-                "seasonal": (128, 1427),
-                "christological": (8, 99),
-                "marian": (18, 163),
-                "sanctoral": (307, 1685),
+                "seasonal": (128, 1440),
+                "christological": (8, 103),
+                "marian": (18, 169),
+                "sanctoral": (307, 1721),
                 "common": (30, 382),
             },
         )
         self.assertEqual(counted["masses"], 491)
-        self.assertEqual(counted["propers"], 3756)
-        self.assertEqual(counted["substantive_propers"], 3756)
-        self.assertEqual(counted["propers_in_forms"], 211)
-        self.assertEqual(counted["scripture_bearing_propers"], 2270)
-        self.assertEqual(counted["slot_names"], 128)
+        self.assertEqual(counted["propers"], 3815)
+        self.assertEqual(counted["substantive_propers"], 3815)
+        self.assertEqual(counted["propers_in_forms"], 214)
+        self.assertEqual(counted["scripture_bearing_propers"], 2296)
+        self.assertEqual(counted["slot_names"], 143)
 
 
 class RankCensusTests(unittest.TestCase):
@@ -544,13 +546,13 @@ class EnglishCoverageTests(unittest.TestCase):
             ["roman-1962", "roman-pre-1955"],
         )
         self.assertTrue(rows["roman-pre-1955"]["translation_ledger_inherited"])
-        # 49 + the eight Queenship records the child recension removes
-        # (3cd718395); the accepted receipt workflows/reviews/missal-reader-
-        # completion-2026-10-26/source-review-final-source180-presentation-v2.json
-        # records 57.
-        self.assertEqual(
-            rows["roman-pre-1955"]["inherited_inapplicable_records"], 57
-        )
+        # Compare against the child's explicitly excluded parent coordinates.
+        child = ROOT / "src/sources/inventories/roman-pre-1955-proper-translations-v1.toml"
+        exclusions = tomllib.loads(child.read_text())["inherited_inapplicable"]
+        identities = {(r["record"], r["mass"], r["form_id"], r["proper"], r["cycle"], r["occurrence"])
+                      for r in exclusions}
+        self.assertEqual(len(identities), len(exclusions))
+        self.assertEqual(rows["roman-pre-1955"]["inherited_inapplicable_records"], len(identities))
 
     def test_translation_ledger_inheritance_follows_a_recension_chain(self) -> None:
         """A future middle recension must not cut its descendant off."""
@@ -792,6 +794,46 @@ class EnglishCoverageTests(unittest.TestCase):
                     identity = propers.untranslated_record_identity(row, path)
                     self.assertEqual(identity[3], row["cycle"])
                     self.assertEqual(identity[4], row["occurrence"])
+
+    def test_native_january_and_may_english_keeps_the_earlier_witness_and_actual_endings(self):
+        calendar = "roman-pre-1955"
+        root = ROOT / "src/sources/calendars"
+        source = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925"
+        inventory = root.parent / "inventories" / f"{calendar}-proper-translations-v1.toml"
+        declared = tomllib.loads(inventory.read_text())["entries"]
+        bounded = { (row["mass"], row["proper"]): row for row in declared
+                    if "native-january-and-may-sixteen-" in row.get("publication_artifact_id", "")}
+        vigil = "vigil-epiphany"
+        expected = {
+            vigil: {role + " (" + saint + ")" for role in ("Collect", "Secret", "Postcommunion")
+                    for saint in ("S. Telesphori", "De S. Maria")},
+            "octave-saint-stephen": {"Collect"},
+            "invention-holy-cross": {"Collect", "Alleluia", "Secret", "Communion", "Postcommunion"},
+            "apparition-saint-michael": {"Collect", "Alleluia", "Secret", "Postcommunion"},
+        }
+        self.assertEqual(set(bounded), {(key, role) for key, roles in expected.items() for role in roles})
+        self.assertEqual(len({row["publication_passage_id"] for row in bounded.values()}), 16)
+        self.assertEqual(len({row["passage_id"] for row in bounded.values()}), 16)
+        document = propers.load_calendar(root, calendar)
+        sources = propers.missal_witness_links(root, calendar, document)
+        for (key, role), row in bounded.items():
+            self.assertEqual((row["form_id"], row["cycle"], row["occurrence"]), ("main", "all", 1))
+            self.assertEqual(row["translations"][0]["source_id"], source)
+            propers.validate_translation_publication_binding(row, root, inventory)
+            link = propers.published_proper_source(sources[key, "main"], role, 1, [])
+            self.assertTrue(link["url"].endswith("#page=" + str(row["ia_leaf"] + 1)))
+            self.assertEqual(link["edition_label"], "Lefebvre, Daily Missal with Vespers (1925)")
+        def body(key, role):
+            return bounded[key, role]["translations"][0]["text"]
+        self.assertTrue(all("blessed N." in body(vigil, role) for role in expected[vigil] if "Telesphori" in role))
+        self.assertTrue(body(vigil, "Collect (De S. Maria)").endswith("Christ Thy Son."))
+        self.assertIn("thereon. to bear up", body("invention-holy-cross", "Alleluia"))
+        self.assertIn("for its sake may be spared", body("invention-holy-cross", "Secret"))
+        self.assertIn("The sea was shaken", body("apparition-saint-michael", "Alleluia"))
+        altered = copy.deepcopy(bounded[vigil, "Collect (S. Telesphori)"])
+        altered["translations"][0]["text"] = altered["translations"][0]["text"].replace("N.", "Telesphorus")
+        with self.assertRaisesRegex(ValueError, "body differs"):
+            propers.validate_translation_publication_binding(altered, root, inventory)
 
     def test_publication_bound_translations_fail_closed_on_any_stale_edge(self) -> None:
         path = (
@@ -1053,6 +1095,27 @@ class EnglishCoverageTests(unittest.TestCase):
             {(row["mass"], row["form_id"], row["proper"], row["cycle"], row["occurrence"])
              for row in expected},
         )
+        # Independently checked historical text artifacts identify their own
+        # form, role and occurrence. The three Easter Vigil texts entered in
+        # f5dcef1a7a, and the later 1962 source work added the Lasance cohorts.
+        lasance = ROOT / "src/sources/works/francis-xavier-lasance/the-new-roman-missal/editions"
+        artifacts = [
+            lasance / "1946-benziger-revised-1945/artifacts/coldrev-1962-propers-lasance-en",
+            lasance / "1946-benziger-revised-1945/artifacts/coldrev-1962-vigil-nativity-alleluia-en",
+            lasance / "benziger-revised-1945/artifacts/christmas-dawn-anastasia-9a76172a",
+            lasance / "benziger-revised-1945/artifacts/sanctoral-feast-chants-5a7d805f",
+            lasance / "benziger-revised-1945/artifacts/sanctoral-feast-chants-f01bd2d6",
+            ROOT / "src/sources/works/alexander-mazzinelli/the-office-of-holy-week/editions/baltimore-kelly-piet-1870/artifacts/vigil-en-2183a8b6",
+        ]
+        for folder in artifacts:
+            record = tomllib.loads((folder / "artifact.toml").read_text())
+            with (ROOT / record["path"]).open(encoding="utf-8") as stream:
+                attested = [(row["mass"], row["form_id"], row["proper"], row.get("cycle", "all"),
+                             int(row.get("occurrence", 1))) for row in csv.DictReader(stream, delimiter="\t")]
+            bound = [r for r in document["entries"] if r.get("publication_artifact_id") == record["id"]]
+            self.assertCountEqual([(r["mass"], r["form_id"], r["proper"], r["cycle"], r["occurrence"])
+                                   for r in bound], attested, record["id"])
+            expected += bound
         self.assertEqual(
             {
                 (
@@ -1414,14 +1477,29 @@ class FindingAidCoverageTests(unittest.TestCase):
         self.assertIn("missing", " ".join(row["resolution_errors"][0]["problems"]))
 
     def test_a_recension_diff_is_not_reported_as_its_effective_projection(self) -> None:
+        calendars = ROOT / "src" / "sources" / "calendars"
         rows = {
             row["calendar"]: row
-            for row in propers.finding_aid_coverages(
-                ROOT / "src" / "sources" / "calendars"
-            )
+            for row in propers.finding_aid_coverages(calendars)
         }
         recension = rows["roman-pre-1955"]
-        self.assertEqual(recension["effective_celebrations"], 490)
+        restored = {
+            "octave-saint-stephen", "octave-saint-john", "octave-holy-innocents",
+            "vigil-epiphany", "invention-holy-cross", "apparition-saint-michael",
+            "vigil-saint-matthias", "blessing-of-palms",
+        }
+        absent = {
+            "chrism-mass", "s-ioseph-opificis-sponsi-beatae-mariae", "beatae-mariae-virginis-reginae",
+            "s-gregorii-barbadici-episcopi-confessoris", "s-laurentii-brundusio-confessoris-ecclesiae-doctoris",
+            "s-antonii-mariae-claret-episcopi-confessoris",
+        }
+        raw = propers.load_calendar(calendars, "roman-pre-1955", effective=False)
+        departures = {mass["key"]: mass["departure"] for _, mass in propers.masses_of(raw)}
+        self.assertEqual({key for key, kind in departures.items() if kind == "added"}, restored)
+        self.assertEqual({key for key, kind in departures.items() if kind == "absent"}, absent)
+        self.assertEqual(departures["ss-philippi-iacobi-apostolorum"], "replaced")
+        self.assertEqual(recension["effective_celebrations"],
+                         rows["roman-1962"]["effective_celebrations"] + len(restored) - len(absent))
         self.assertEqual(rows["roman-1962"]["effective_celebrations"], 492)
         self.assertEqual(rows["postconciliar"]["effective_celebrations"], 619)
         self.assertLess(

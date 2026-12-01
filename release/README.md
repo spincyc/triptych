@@ -6,6 +6,9 @@ The generator discovers those records and their canonical source owners,
 deriving eligible reader editions and admitted print selections. Counts are
 generated rather than tracked.
 
+Name missal editions in release notes, audit tables and handoffs with the
+registry designators in [the missal naming guide](../guidance/missals.md#10-one-designator-for-each-coherent-missal). Use calendar keys in commands and URLs.
+
 An `alpha` record means the current declared publication may be included when
 its source integrity, rights and lawful distribution, safety, reproducibility,
 mechanical validity, and basic visual usability checks pass. A `hold` record is

@@ -1,0 +1,20 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.ebible-org.world-english-bible.catholic-eng-web-c.verse-aliases-e5813fe5"
+edition_id = "edition.ebible-org.world-english-bible.catholic-eng-web-c"
+artifact_type = "reference-table"
+media_type = "text/tab-separated-values; charset=utf-8"
+storage = "tracked"
+rights_status = "project-created"
+rights_basis = "Triptych-created reference facts and qualification prose; no third-party scripture body is copied into this table."
+rights_jurisdiction = "United States"
+projected_from = ["artifact.ebible-org.world-english-bible.catholic-eng-web-c.verse-aliases-748c36dc", "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.deuterocanon-numbering-26bad080", "artifact.ebible-org.world-english-bible.catholic-eng-web-c.verse-text-26-ecclesiasticus-189520da"]
+transformation = "Derive the bounded Ecclesiasticus 44–45 point and whole-range rows from the registered deuterocanonical concordance. Preserve the previous immutable table and unrelated coordinates."
+provenance = "1 December 2026. Image-independent collation of the received native verse bodies against the registered Douay and Clementine witnesses establishes the two-verse unit, the same-coordinate 45:4 and the Aaron verse. The remaining boundaries in the Vigil of St Matthias are qualified in the rows."
+retrieved = "2026-12-01"
+sha256 = "e5813fe5e6ad6861ad97fd84e8945821389753f7ac1b12f99ae1793a368ae5c6"
+byte_size = 424753
+path = "src/sources/works/ebible-org/world-english-bible/editions/catholic-eng-web-c/artifacts/verse-aliases-e5813fe5/verse-aliases.tsv"
+indexable = true
+encoding = "utf-8"
+notes = "Individual 45:2 and 45:3 must be refused. The complete pair is separately addressable. Verse words are read from the native edition, including its own textual variants."

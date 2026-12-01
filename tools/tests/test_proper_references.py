@@ -160,7 +160,7 @@ class ResolveProper(unittest.TestCase):
             )
         )
 
-    def test_real_unavailable_own_collects_keep_the_rest_of_the_common(self):
+    def test_later_universal_own_collects_keep_the_common_only_where_inscribed(self):
         cases = {
             "s-gregorii-barbadici-episcopi-confessoris":
                 "commune-confessoris-pontificis-1",
@@ -180,6 +180,11 @@ class ResolveProper(unittest.TestCase):
             index = _calendars.mass_index(calendar)
             for key, target_key in cases.items():
                 with self.subTest(calendar=calendar_name, mass=key):
+                    if calendar_name == "roman-pre-1955":
+                        # The Commons survive; the three later universal Offices do not.
+                        self.assertIn(target_key, index)
+                        self.assertNotIn(key, index)
+                        continue
                     target, target_problems = _calendars.resolve_propers(
                         calendar, index[target_key]
                     )
@@ -400,6 +405,7 @@ class ResolveProper(unittest.TestCase):
                 "commune-festorum-bmv",
                 "Alleluia (Tempore paschali)",
             ),
+            ("chrism-mass", "Agnus Dei (Chrism Mass)", "mass-of-the-lords-supper", "Agnus Dei"),
             (
                 "s-matthiae-apostoli",
                 "Alleluia (Tempore paschali)",
@@ -1920,6 +1926,22 @@ class ValidateProper(unittest.TestCase):
         checker.check_entry(entry, 0, problems)
         return problems
 
+    def test_only_a_cited_earlier_scripture_lesson_can_explain_its_printed_adaptation(self):
+        entry = {"name": "Lesson", "source": "scripture", "consultation_page": 967,
+                 "notes": "The Missal abridges the cited verses.",
+                 "verses": [{"book": "Sirach", "ref": "Sirach 45:2-4",
+                             "ranges": [{"begin": {"chapter": 45, "verse": 2},
+                                         "end": {"chapter": 45, "verse": 4}}]}]}
+        for calendar, changes, valid in [
+                ("roman-pre-1955", {}, True), ("roman-1962", {}, False),
+                ("roman-pre-1955", {"name": "Gospel"}, False),
+                ("roman-pre-1955", {"verses": []}, False),
+                ("roman-pre-1955", {"notes": ""}, False),
+                ("roman-pre-1955", {"consultation_page": 0}, False)]:
+            problems = []
+            checker.check_proper("Matthias", entry | changes, problems, calendar=calendar)
+            self.assertEqual(not problems, valid, (calendar, changes, problems))
+
     def test_a_mass_with_a_reference_needs_no_propers(self):
         self.assertEqual(
             self.check(
@@ -2360,12 +2382,24 @@ class ValidateProper(unittest.TestCase):
 
 
 class ProductionShapeRegression(unittest.TestCase):
+    def test_recension_validator_rejects_a_mass_as_a_preceding_service(self):
+        from copy import deepcopy
+        path = ROOT / "src/sources/calendars/roman-pre-1955/propers.yaml"
+        document = deepcopy(_calendars.load_document(path.parent.parent, "roman-pre-1955"))
+        masses = _calendars.mass_index(document)
+        masses["palm-sunday"]["preceding_service"]["mass"] = "easter-sunday"
+        problems = []
+        with patch.object(checker, "load_document", return_value=document):
+            checker.check_file(path, problems)
+        self.assertTrue(any("preceding_service must name a separate, native non-Mass service"
+                            in problem for problem in problems), problems)
+
     def test_pre_1955_departures_inherit_the_section_label_and_keep_typed_also_rows(self):
         path = ROOT / "src/sources/calendars/roman-pre-1955/propers.yaml"
         problems: list[str] = []
-        self.assertEqual(
-            checker.check_file(path, problems), {"masses": 8, "propers": 0}
-        )
+        shape = checker.check_file(path, problems)
+        self.assertGreaterEqual(shape["masses"], 14)
+        self.assertGreaterEqual(shape["propers"], 23)
         self.assertEqual(problems, [])
 
     def test_malformed_parent_aggregates_report_without_tracebacks(self):
@@ -2471,11 +2505,11 @@ class ValidateCommonDirection(unittest.TestCase):
                 for problem in self.check(common, checker.COMMON_KIND))
         )
 
-    def test_a_common_formulary_can_never_be_partial(self):
+    def test_a_partial_common_needs_separately_identified_forms(self):
         common = self.common()
         common["text_status"] = partial_text_status()
         self.assertTrue(
-            any("text_status.state must be one of ['unavailable']" in problem
+            any("partial Common requires separately identified forms" in problem
                 for problem in self.check(common, checker.COMMON_KIND))
         )
 

@@ -747,23 +747,30 @@ purpose still controls: this surface may identify itself only as an approximate
 finding aid and may not represent a resolved day as the unqualified pre-1955
 answer.
 
-### 10.3 What the current pre-1955 record actually claims
+### 10.3 What the 1920 typical edition coverage record establishes
 
-The canonical current statement is the coverage header itself, not a count in
-this prose. Its boundaries are:
+The calendar states its departures from the 1962 edition. They include the
+Holy Week changes, the absence of St Joseph the Worker and the Queenship in
+the accepted witness, the dates of St Angela Merici, St John Vianney and the
+martyrs Cyriacus and companions, and the anticipation of the Vigil of St Lawrence.
+Precedence still uses the disclosed linearization.
 
-- partial calendar structure: six stated Holy Week deltas plus the exact,
-  source-recorded absence of St Joseph the Worker and the Queenship of the
-  Blessed Virgin Mary from the registered pre-reform witness body;
-- partial precedence through the disclosed linearization;
-- exactly three Pentecost prayer bodies independently transcribed and
-  attested to the identified Bonn c1954 witness state, with generic target
-  relationship unresolved and no civil-date authority;
-- uncollated Commons inherited from `roman-1962`;
-- a partial Ordinary from an identified 1861 lay witness, not the 1920 typical
-  edition;
-- structural-only ceremonial evidence; and
-- uncollated mechanical inheritance for the remainder.
+Five Holy Week formularies have twenty-three Scripture appointments, with
+separate evidence for their unfilled ceremonial and prayer text. The Mass of
+the Litanies replaces two contiguous later chant groups with the single
+Alleluia printed between its Epistle and Gospel. A grouped replacement names
+every base group and role in printed order. A change to those positions
+requires fresh review. For these appointments the reader takes the actual
+words from the reader’s chosen Bible.
+
+Nine Common families have dated referrals with independently confirmed chant
+appointments. Attestation attaches to the named feast, donor, role and seasonal
+rubric. The calendar records separately whether the words of that role have
+been established. Other inherited words can be consulted with their edition
+of residence shown. Fourteen Latin prayer bodies have independent review
+against the Bonn witness and the 1922 Tours printing. The Ordinary draws in
+part on an 1861 lay witness. The coverage header reports what each domain
+supplies. [Calendar record](../src/sources/calendars/roman-pre-1955/propers.yaml)
 
 The maintainer's 2026-10-19 decision accepts the Bonn 2004 reimpressio of the
 conformed 28th edition of about 1954 as the pre-1955 witness, with the 1922 Mame

@@ -47,7 +47,7 @@ let shown = render(owner);
 assert.equal(notes(shown).length,1);
 assert.equal(notes(shown)[0].lang,'en');
 assert.equal(notes(shown)[0].attributes['data-target-witness-context'],context.scope);
-assert.match(notes(shown)[0].textContent,/no date-specific pre-1955 attribution/); count++;
+assert.match(notes(shown)[0].textContent,/its use on this civil date is unverified/); count++;
 shown = render(owner,{orations:'en'});
 assert.equal(shown.children[0].textContent,'Fixture English.');
 assert.equal(notes(shown).length,0); count++;

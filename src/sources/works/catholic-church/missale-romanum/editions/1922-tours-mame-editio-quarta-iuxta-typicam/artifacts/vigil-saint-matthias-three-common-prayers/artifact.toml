@@ -1,0 +1,19 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.vigil-saint-matthias-three-common-prayers"
+edition_id = "edition.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam"
+artifact_type = "image-checked-transcription"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "Three bounded prayers from a Roman Missal printed at Tours in 1922, in the United States public domain. The historical text is excluded from project licensing."
+rights_jurisdiction = "United States"
+provenance = "Transcribed from the physical 1922 Tours printing, Common for Vigils of Apostles, PDF pp. 879–880. The Vigil of St Matthias on PDF p. 652 explicitly refers to this Common. An independent reading, on 1 December 2026, confirmed all three printed bodies against their original columns and the referral against the February page."
+retrieved = "2026-12-01"
+sha256 = "e7b3af3e71634c542f4ad0c53e2473e210c32fd6bc9915c1fc79b81e4810a981"
+byte_size = 537
+path = "src/sources/works/catholic-church/missale-romanum/editions/1922-tours-mame-editio-quarta-iuxta-typicam/artifacts/vigil-saint-matthias-three-common-prayers/three-prayers.txt"
+derived_from = "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ia-scan-pdf-9873693a"
+transformation = "Join line wraps, regularize display initials and horizontal spacing, and encode printed accent-ligatures. Preserve N., the literal short conclusions and the printed punctuation. The alternate Collect for an occurrence of the Common of a Confessor Bishop is a separate text."
+indexable = true
+encoding = "utf-8"

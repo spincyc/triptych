@@ -3,16 +3,12 @@ from __future__ import annotations
 
 import sys
 import unittest
-from importlib.machinery import SourceFileLoader
-from importlib.util import module_from_spec, spec_from_loader
 from pathlib import Path
 from unittest.mock import patch
 
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / 'scripts'))
-loader = SourceFileLoader('_open_bounds_index_bible', str(ROOT / 'tools/index-bible'))
-index = module_from_spec(spec_from_loader(loader.name, loader))
-loader.exec_module(index)
+import _bible_reader as index
 
 
 def whole(chapter, first=None, last=None):

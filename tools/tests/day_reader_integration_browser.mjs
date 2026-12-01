@@ -141,7 +141,9 @@ function staticServer() {
       }
       if (missingEnglish && relative.endsWith('/structure/propers/index.json')) {
         const index = JSON.parse(body);
-        delete index.missals.find(row => row.id === 'roman-1962').read_payload;
+        const edition = index.missals.find(row => row.id === 'roman-1962');
+        delete edition.read_payload;
+        delete edition.reader_index;
         body = Buffer.from(JSON.stringify(index));
       }
       response.writeHead(200, {
@@ -545,7 +547,7 @@ async function beginGatedCandidate(cdp, base, state, matches, label) {
     await waitForGate(gate, label);
     await waitFor(cdp,
       `performance.getEntriesByType('navigation')[0]?.name === ${JSON.stringify(target)} && ` +
-        `window.dayReaderReady !== true`,
+        `typeof window.dayReaderDebug?.renders === 'number' && window.dayReaderReady !== true`,
       label + ' loading state');
     return gate;
   } catch (error) {
@@ -1121,8 +1123,9 @@ async function unitAbsenceAudit(cdp, calendar) {
       const notes = node ? [...node.querySelectorAll('.unit-absence')] : [];
       return {
         id: event.id, asked, la: state('la'), requested: state(asked),
-        composed: node ? [...node.querySelectorAll('.composed')].map(row => ({
-          lang: row.lang, original: row.dataset.unitOriginal || null })) : [],
+        composed: node ? [...node.querySelectorAll('.composed')].filter(row =>
+          !row.closest('.conclusion-source-quotation, .commemorated-oration, .translation-credits')).map(row => ({
+          lang: row.closest('[lang]')?.lang, original: row.dataset.unitOriginal || null })) : [],
         absences: notes.map(row => row.dataset.unitAbsence || null),
         notes: notes.map(row => row.textContent.trim())
       };
@@ -1566,7 +1569,7 @@ async function runAssertions(cdp, base) {
       assert.deepEqual(actual.events.map(row => row.id), expected.events.map(row => row.id));
       assert.deepEqual(actual.events.map(row => row.editionSlotLabel),
         expected.events.map(row => row.editionSlotLabel));
-      assert.deepEqual(actual.events.map(row => row.selected.references || []),
+      assert.deepEqual(actual.events.map(row => row.selected.references || row.selected.scriptureComponents?.references || []),
         expected.events.map(row => row.selected.references || []));
       assert.deepEqual(actual.coverage, expected.coverage);
       assert.deepEqual(actual.explicitAbsences, expected.explicitAbsences);
@@ -1588,7 +1591,7 @@ async function runAssertions(cdp, base) {
           collectCount: [...document.querySelectorAll('#reader-document .proper .proper-name')]
             .filter(row => row.childNodes[0]?.textContent.trim() === 'Collect').length,
           text: composed?.textContent.replace(/\\s+/g, ' ').trim() || '',
-          language: composed?.lang || '',
+          language: composed?.closest('[lang]')?.lang || '',
           note: collect?.querySelector('.composed-note')?.textContent.trim() || ''
         };
       })()`);
@@ -1620,7 +1623,8 @@ async function runAssertions(cdp, base) {
     assert.ok(typed && ABSENCE_WORDS[typed[1]], JSON.stringify(unavailable));
     assert.equal(unavailable.note, 'Latin text unavailable: ' + ABSENCE_WORDS[typed[1]] +
       (typed[1] === 'not-publishable' ? ' (its use is rights restricted)' : '') + '.');
-    assert.equal(unavailable.sectionText, 'Collect ' + unavailable.note);
+    assert.ok(unavailable.sectionText.startsWith('Collect ' + unavailable.note));
+    assert.match(unavailable.sectionText, /Read the Latin formulary/);
   });
 
   await test('explicit readable formulary and material coverage remain explicit', async () => {
@@ -1635,7 +1639,7 @@ async function runAssertions(cdp, base) {
       completeness: dayReaderDebug.semantic.coverage.map(row => row.completeness)
     })`);
     assert.equal(value.hidden, false);
-    assert.match(value.notice, /unavailable in the selected edition or language/i);
+    assert.match(value.notice, /Some appointed text is not held in this repository/i);
     assert.ok(value.completeness.includes('partial'));
   });
 
@@ -1735,7 +1739,7 @@ async function runAssertions(cdp, base) {
   await test('fresh and transitioned outcomes commit identical deterministic mode chrome', async () => {
     const cases = [
       ['invalid Eucharistic Prayer', STATES.invalidPrayer, 'missal', 'invalid', 'invalid', /explicit state rejected/i],
-      ['typed before-frame rite', STATES.ashBeforeFrame, 'missal', 'ready', 'ready', /1962/],
+      ['typed before-frame rite', STATES.ashBeforeFrame, 'missal', 'unresolved', 'unresolved', /1962/],
       ['Why apparatus', STATES.why, 'missal', 'ready', 'ready', /1962/],
       ['territorial branches', STATES.territorialCorpus, 'read', 'unresolved', 'unresolved', /territorial results/i],
       ['invalid Ordinary value', STATES.invalidOrdinary, null, 'invalid', 'invalid', /Mode unavailable.*explicit state rejected/i],
@@ -1892,17 +1896,8 @@ async function runAssertions(cdp, base) {
 
   await test('both editions preserve production event order and seat every appointed Proper once', async () => {
     const cases = [
-      // 2026-10-19 (C2 G5/G6): Pentecost X shows one Preface stand-in for
-      // the 25 unappointed Preface rows and loses the six excluded
-      // second-Postcommunion and Et famulos rows.
-      // 2026-10-19 (C2 Preface directions): Pentecost X seats its printed
-      // Trinity Preface (with the 1861 asterisk note and heading) in place of
-      // the one typed stand-in, so two more Ordinary events.
-      // 2026-10-19 (C3 Ordinary variables): the 1962 Canon continues the
-      // common Communicantes with canon/communicantes-continuatio, one more
-      // Ordinary event.
-      [STATES.romanMissal, 178, 6, 162, 10, 'proper/roman-1962/pentecost-10/010'],
-      [STATES.postMissal, 64, 7, 47, 10, 'proper/postconciliar/advent-1/010']
+      [STATES.romanMissal, 175, 6, 159, 10, 'proper/roman-1962/pentecost-10/010'],
+      [STATES.postMissal, 65, 7, 48, 10, 'proper/postconciliar/advent-1/010']
     ];
     for (const [state, total, sections, ordinary, propers, lastProper] of cases) {
       await navigateCandidate(cdp, base, state);
@@ -1941,8 +1936,8 @@ async function runAssertions(cdp, base) {
         await click(cdp, '[data-reader-action="contents"]');
         const contents = await evaluate(cdp,
           `[...document.querySelectorAll('[data-reader-contents]')][0].innerText`);
-        assert.match(contents, /Rites and divisions/i);
-        assert.match(contents, /Appointed propers/i);
+        assert.match(contents, /The Introductory Rites[\s\S]+The Liturgy of the Word[\s\S]+The Concluding Rites/i);
+        assert.match(contents, /Collect[\s\S]+First Reading[\s\S]+Gospel/);
         assert.match(contents, /Eucharistic Prayer: II/);
         await escape(cdp);
       } else {
@@ -1999,7 +1994,8 @@ async function runAssertions(cdp, base) {
             .map(row => [row.dataset.properChoiceOption, row.dataset.choiceStatus]),
           members: [...document.querySelectorAll('.proper-choice-member')]
             .map(row => row.dataset.properChoiceMemberEvent),
-          note: document.querySelector('.proper-choice-note')?.textContent || ''
+          prompt: document.querySelector('.proper-choice-controls legend')?.textContent || '',
+          selected: document.querySelector('.proper-choice-controls input:checked')?.value || null
         }
       };
     })()`);
@@ -2048,7 +2044,7 @@ async function runAssertions(cdp, base) {
       group: 'entrance-antiphon', state: 'required',
       options: [['spiritus-domini', 'available'], ['caritas-dei', 'available']],
       members: ['proper/postconciliar/pentecost/015', 'proper/postconciliar/pentecost/016'],
-      note: 'The source appoints one of these alternatives here. None is selected; the option groups below are not cumulative.'
+      prompt: 'Choose a source option', selected: null
     });
 
     await navigateCandidate(cdp, base, STATES.romanEmberLongerMissal);
@@ -2151,7 +2147,7 @@ async function runAssertions(cdp, base) {
             opening: opening ? opening.innerText.length : 0
           };
         })()`);
-        assert.ok(preface.marked && preface.marked.startsWith('['), JSON.stringify(preface));
+        assert.equal(preface.marked, '(this day)', JSON.stringify(preface));
         assert.equal(preface.note.length, 1, JSON.stringify(preface));
         assert.match(preface.note[0], /vigil of Pentecost/);
         assert.ok(preface.opening > 40, JSON.stringify(preface));
@@ -2179,7 +2175,7 @@ async function runAssertions(cdp, base) {
     assert.equal(await evaluate(cdp, 'dayReaderDebug.state.languages.ordinary'), 'la');
     const unavailableLatin = await evaluate(cdp,
       'document.querySelector("#reader-document").innerText');
-    assert.match(unavailableLatin, /The 1861 witness prints this block only in English — not in this source edition/);
+    assert.match(unavailableLatin, /Sacerdos paratus cum ingreditur ad altare/);
     // 2026-10-19 (C2 G6): both not-in-the-1962-ordo orations are excluded,
     // so that reason no longer stands at any emitted element.
     assert.doesNotMatch(unavailableLatin, /This older oration is outside the 1962 Ordinary — not in this source edition/);
@@ -2187,13 +2183,13 @@ async function runAssertions(cdp, base) {
     // Preface is appointed, so no typed "appointment not established" stands.
     assert.doesNotMatch(unavailableLatin, /This day’s Ordinary appointment is not established — appointment not yet modeled/);
     assert.match(unavailableLatin, /Qui cum unigenito Filio tuo/);
-    assert.match(unavailableLatin, /The 1861 lay witness supplies its own English heading or rubric — not in this source edition/);
+    assert.match(unavailableLatin, /1861 lay missal.s own apparatus/);
     assert.equal(await evaluate(cdp, 'document.querySelector("#coverage-notice").hidden'), false);
     await navigateCandidate(cdp, base, STATES.partial);
     assert.equal(await evaluate(cdp, 'dayReaderDebug.outcome'), 'ready');
     assert.match(await evaluate(cdp,
       'document.querySelector("#coverage-notice").textContent'),
-      /unavailable in the selected edition or language/i);
+      /Some appointed text is not held in this repository/i);
     await navigateCandidate(cdp, base, STATES.ashBeforeFrame);
     const ash = await evaluate(cdp, `(() => {
       const events = dayReaderDebug.semantic.events;
@@ -2212,7 +2208,7 @@ async function runAssertions(cdp, base) {
           .map(row => row.dataset.semanticEventId)
       };
     })()`);
-    assert.equal(ash.outcome, 'ready');
+    assert.equal(ash.outcome, 'unresolved');
     assert.deepEqual(ash.ids, Array.from({ length: 5 }, (_row, index) =>
       'proper/roman-1962/ash-wednesday/' + String(index + 1).padStart(3, '0')));
     assert.ok(ash.seats.every(row => row && row.placement === 'unseated' &&
@@ -2221,10 +2217,10 @@ async function runAssertions(cdp, base) {
       row.basis.trim().length > 0));
     assert.equal(ash.notes.length, 5);
     assert.ok(ash.notes.every(row => /before the ordinary Mass frame.*no Ordinary seat is invented/i.test(row)));
-    assert.equal(ash.ordinary, 0);
-    assert.equal(ash.frame.state, 'unavailable');
-    assert.match(ash.frame.reasons[0].basis, /Oratio super populum/i);
-    assert.match(ash.limitation, /Ordinary frame is unavailable/i);
+    assert.ok(ash.ordinary > 0);
+    assert.equal(ash.frame, undefined);
+    assert.equal(ash.limitation, '');
+    assert.equal(ash.domIds[5], 'ordinary-section/praeparatio');
     assert.deepEqual(ash.domIds,
       await evaluate(cdp, 'dayReaderDebug.semantic.events.map(row => row.id)'));
   });
@@ -2260,8 +2256,7 @@ async function runAssertions(cdp, base) {
     const fixedClock = await cdp.send('Page.addScriptToEvaluateOnNewDocument', { source: `
       (() => {
         const OriginalDate = Date;
-        // 23 October: Claret's own Collect is still withheld, so the first
-        // visit has a limitation to disclose even without the Ordinary.
+        // Claret's three Latin prayer bodies are represented alongside reconstructed Scripture.
         const fixed = new OriginalDate(2026, 9, 23, 12, 0, 0, 0).getTime();
         class FixedDate extends OriginalDate {
           constructor(...args) { super(...(args.length ? args : [fixed])); }
@@ -2282,7 +2277,7 @@ async function runAssertions(cdp, base) {
       assert.equal(state.requestedMode, 'read');
       assert.equal(await evaluate(cdp, 'document.querySelector("#coverage-notice").hidden'), false);
       assert.match(await evaluate(cdp,
-        'document.querySelector("#coverage-notice").textContent'), /unavailable/i);
+        'document.querySelector("#coverage-notice").textContent'), /Latin Propers: 3\/3 represented texts.*Bible reconstructions/i);
     } finally {
       await cdp.send('Page.removeScriptToEvaluateOnNewDocument', {
         identifier: fixedClock.identifier
@@ -2334,9 +2329,9 @@ async function runAssertions(cdp, base) {
             option: row.dataset.territorialBranch,
             label: row.querySelector('.territorial-branch-label').textContent.trim(),
             title: row.querySelector('h2').textContent.trim(),
-            formChoice: Boolean(row.querySelector('.proper-form-choice')),
-            formOptions: [...row.querySelectorAll('.proper-form-choice [data-choice-option]')]
-              .map(option => option.value),
+            formChoice: Boolean(row.querySelector('.day-reading-selector [data-form="vigil"]')),
+            formOptions: [...row.querySelectorAll('.day-reading-selector [data-form]')]
+              .map(option => option.dataset.form),
             locations: [...row.querySelectorAll('[data-semantic-location]')]
               .map(event => event.dataset.semanticLocation),
             eventIds: [...row.querySelectorAll('[data-semantic-event-id]')]
@@ -2354,12 +2349,12 @@ async function runAssertions(cdp, base) {
       value.branches.forEach((branch, index) => {
         const option = expected[index][0];
         assert.match(branch.label, new RegExp(option.replace(/-/g, ' '), 'i'));
-        assert.equal(branch.locations.length > 0, !expected[index][2], JSON.stringify(branch));
+        assert.ok(branch.locations.length > 0, JSON.stringify(branch));
         assert.ok(branch.locations.every(location => location.startsWith(`territory/${option}/`)),
           JSON.stringify(branch));
         assert.deepEqual(branch.eventIds, value.semantic[index].eventIds);
         assert.equal(value.semantic[index].prefix, `territory/${option}/`);
-        if (expected[index][2]) assert.deepEqual(branch.formOptions, ['vigil', 'day']);
+        if (expected[index][2]) assert.deepEqual(branch.formOptions.filter(Boolean), ['vigil', 'day']);
       });
     }
 
@@ -2525,7 +2520,7 @@ async function runAssertions(cdp, base) {
       assert.equal(before.state.edition.id, 'postconciliar');
       assert.equal(before.state.requestedMode, 'missal');
       assert.equal(before.semantic.resolved.formulary, 'advent-1');
-      assert.equal(before.semantic.events.length, 64);
+      assert.equal(before.semantic.events.length, 65);
       await settleResponseGate(cdp, gate);
       const after = await candidateOutcomeSnapshot(cdp);
       assert.deepEqual(after, before);
@@ -2559,7 +2554,7 @@ async function runAssertions(cdp, base) {
       })`);
       assert.equal(committed.open, true);
       assert.match(committed.text, /epiphany-january-6; epiphany-transferred-to-sunday/);
-      assert.match(committed.text, /current request is validated, but no formulary outcome has been selected/i);
+      assert.match(committed.text, /rendered territorial results alongside a branch-local formulary choice/i);
       assert.deepEqual(committed.headings,
         ['Selection', 'Reader outcome', 'Related reader', 'Elsewhere in Triptych']);
       await escape(cdp);
@@ -3034,47 +3029,25 @@ async function runAssertions(cdp, base) {
       `document.querySelector('[data-semantic-location="${semanticLocation}"]').scrollIntoView({block:'start'})`);
     await waitForVisualSettlement(cdp);
     const before = await evaluate(cdp, 'dayReaderDebug.renders');
-    await evaluate(cdp, `(() => {
-      const form = document.querySelector(
-        'section[data-territorial-branch="epiphany-transferred-to-sunday"] .proper-form-choice form');
-      const day = form.querySelector('input[value="day"]');
-      day.click();
-      form.requestSubmit();
-    })()`);
+    const branch = 'section[data-territorial-branch="epiphany-transferred-to-sunday"]';
+    await click(cdp, branch + ' .day-reading-selector summary');
+    await click(cdp, branch + ' [data-form="vigil"]');
     let selectedHash = updatedHash(STATES.territorialEpiphany, 'mass', 'epiphany');
-    selectedHash = updatedHash(selectedHash, 'form', 'day');
-    await waitForCommittedRender(cdp, before, selectedHash, 'territorial Epiphany day selection');
-    assert.equal(await evaluate(cdp, 'dayReaderDebug.outcome'), 'ready');
-    assert.equal(await evaluate(cdp,
-      `document.querySelectorAll('section.territorial-branch').length`), 2);
-    const selected = await evaluate(cdp, `(() => {
-      const row = document.querySelector(
-        'section[data-territorial-branch="epiphany-january-6"]');
-      const held = document.querySelector(
-        'section[data-territorial-branch="epiphany-transferred-to-sunday"]');
-      return {
-        rejectedLocations: row.querySelectorAll('[data-semantic-location]').length,
-        failure: row.querySelector('.candidate-failure')?.textContent || '',
-        heldLocations: held.querySelectorAll('[data-semantic-location]').length,
-        heldChoices: held.querySelectorAll('.proper-form-choice').length
-      };
-    })()`);
-    assert.equal(selected.rejectedLocations, 0);
-    assert.match(selected.failure, /requested readable formulary is not held on this Day branch/);
-    assert.match(selected.failure, /No locality, formulary, or liturgical text was substituted/);
-    assert.ok(selected.heldLocations > 0);
-    assert.equal(selected.heldChoices, 0);
+    selectedHash = updatedHash(selectedHash, 'form', 'vigil');
+    await waitForCommittedRender(cdp, before, selectedHash, 'territorial Epiphany vigil selection');
+    const branches = () => evaluate(cdp, `dayReaderDebug.semantic.map(row =>
+      [row.territory, row.document.resolved.formulary, row.document.resolved.form || 'main'])`);
+    const selections = [
+      ['epiphany-january-6', 'second-sunday-after-nativity', 'main'],
+      ['epiphany-transferred-to-sunday', 'epiphany', 'vigil']
+    ];
+    assert.deepEqual(await branches(), selections);
+    assert.equal(await evaluate(cdp, "document.querySelectorAll('section.territorial-branch .candidate-failure').length"), 0);
     await historyMove(cdp, 'back', STATES.territorialEpiphany);
-    assert.equal(await evaluate(cdp, 'dayReaderDebug.state.requestedMode'), 'read');
-    assert.equal(await evaluate(cdp,
-      `document.querySelector('[data-semantic-location="${semanticLocation}"]') !== null`), true);
-    assert.equal(await evaluate(cdp,
-      `document.querySelectorAll('.proper-form-choice').length`), 1);
+    assert.equal(await evaluate(cdp, `document.querySelector('[data-semantic-location="${semanticLocation}"]') !== null`), true);
+    assert.equal((await branches())[1][2], 'day');
     await historyMove(cdp, 'forward', selectedHash);
-    assert.equal(await evaluate(cdp, 'dayReaderDebug.state.form'), 'day');
-    assert.match(await evaluate(cdp, `document.querySelector(
-      'section[data-territorial-branch="epiphany-january-6"] .candidate-failure').textContent`),
-      /requested readable formulary is not held on this Day branch.*No locality, formulary, or liturgical text was substituted/s);
+    assert.deepEqual(await branches(), selections);
   });
 
   await test('mode switching preserves latent state, calendar derivation, semantic location, and history', async () => {
@@ -3295,7 +3268,9 @@ async function runAssertions(cdp, base) {
       const before = await evaluate(cdp, 'dayReaderDebug.renders');
       await click(cdp, '[data-reader-action="mode"]');
       await click(cdp, `[data-mode="${mode}"]`);
-      const target = await evaluate(cdp, 'location.hash');
+      await waitFor(cdp, `dayReaderDebug.committedRender?.generation > ${before} &&
+        dayReaderDebug.committedRender.mode === ${JSON.stringify(mode)}`, 'mode correspondence commit');
+      const target = await evaluate(cdp, 'dayReaderDebug.committedRender.hash');
       await waitForCommittedRender(cdp, before, target, `${mode} correspondence`,
         semanticEventId ? { semanticEventId } : {});
     }
@@ -3454,9 +3429,9 @@ async function runAssertions(cdp, base) {
           ['conclusio/deo-gratias', [['℟', 'Response — Server', 'R.', 'Thanks be to God.']]]
         ]],
         [STATES.romanLatinMissal, 'la', [
-          ['praeparatio/confiteor-sacerdotis', [['P', 'Priest', 'P.', 'Confiteor Deo omnipotenti, &c.']]],
+          ['praeparatio/confiteor-sacerdotis', [['P', 'Priest', null, 'Confiteor Deo omnipotenti, beatae Mariae']]],
           ['praeparatio/confiteor-ministrorum', [['℟', 'Response — Server', 'R.', 'Confiteor Deo omnipotenti, beatæ Mariæ']]],
-          ['oblatio/suscipiat-dominus', [['℟', 'Response — Server', 'R.', 'Suscipiat Dominus sacrificium']]],
+          ['oblatio/suscipiat-dominus', [['S', 'Server', null, 'Suscipiat Dominus sacrificium']]],
           ['conclusio/deo-gratias', [['℟', 'Response — Server', 'R.', 'Deo gratias.']]]
         ]],
         // Speakers only since 2026-10-19 (C4): the 2002 Ordo n. 29 (artifact
@@ -3746,7 +3721,7 @@ async function runAssertions(cdp, base) {
       actions: getComputedStyle(document.querySelector('.reader-actions')).display
     })`);
     assert.match(missal.option, /Eucharistic Prayer: II/);
-    assert.equal(missal.ordinary, 47);
+    assert.equal(missal.ordinary, 48);
     assert.equal(missal.propers, 10);
     assert.equal(missal.choice, 'none');
     assert.equal(missal.actions, 'none');

@@ -13,7 +13,7 @@ import re
 from _bible_artifacts import select_book_index
 from _bible_editions import EDITIONS, browser_print_offer
 from _loci import NOT_CARRIED, RESOLVED_IN, Divergences as _SharedDivergences
-from _projection import alias_rows, alias_table
+from _projection import alias_rows, alias_table, cited_runs, whole_runs
 from _psalms import addressing
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -83,18 +83,19 @@ class Bible:
     def __init__(self, artifacts: Path) -> None:
         self.books = load_books(artifacts)
         self.verses = load_verses(artifacts)
-        self.aliases = load_aliases(artifacts)
-        self.alias_notes = {
-            row.cited_locus: row.note
-            for row in alias_rows(artifacts.parent)
-            if not row.resolves_to
-        }
+        self._load_aliases(artifacts)
         self.chapters: dict[tuple[str, int], tuple[int, int]] = {}
         for token, chapter, verse in self.verses:
             here = (token, chapter)
             low, high = self.chapters.get(here, (verse, verse))
             self.chapters[here] = (min(low, verse), max(high, verse))
         self._load_open_bounds()
+
+    def _load_aliases(self, artifacts: Path) -> None:
+        self.aliases = load_aliases(artifacts)
+        rows = alias_rows(artifacts.parent)
+        self.alias_notes = {row.cited_locus: row.note for row in rows if not row.resolves_to}
+        self.whole_runs = whole_runs(rows)
 
     def _load_open_bounds(self) -> None:
         """Derive cited open bounds from this edition's native membership."""
@@ -187,16 +188,16 @@ class Bible:
             high = end.get("verse") if chapter == int(last) else None
             low = base if low is None else int(low)
             high = bound if high is None else int(high)
-            for verse in range(low, high + 1):
-                found = self.carrier(token, chapter, verse)
-                if found is None:
-                    return [], self.refusal(token, chapter, verse, bounds), (), ()
-                closed = (chapter, verse)
-                opened = opened or closed
-                if found == carried:
-                    continue
-                carried = found
-                texts.append(self.verses[found])
+            for verse, end_verse, group in cited_runs(self.whole_runs, token, chapter, low, high):
+                targets = group or (self.carrier(token, chapter, verse),)
+                for found in targets:
+                    if found is None or found not in self.verses:
+                        return [], self.refusal(token, chapter, verse, bounds), (), ()
+                    if found != carried:
+                        texts.append(self.verses[found])
+                        carried = found
+                opened = opened or (chapter, verse)
+                closed = (chapter, end_verse)
         return texts, "", opened, closed
 
     def passage(self, token: str, ranges: list) -> tuple[str, str]:

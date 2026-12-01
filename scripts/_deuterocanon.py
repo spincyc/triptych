@@ -42,8 +42,9 @@ in. That is the failure the psalm concordance still carries: its `hebrew` column
 records the Vulgate's division of a psalm under Hebrew numbers, which is a third
 thing and is named for neither.
 
-Six relations are expressible, and three of them the psalm table cannot say:
+The concordance can also express boundaries that move inside a run:
 
+    whole-range    corresponding complete runs with unaligned internal divisions
     one-to-one     equal-length runs, verse for verse
     split-right    one verse on the left becomes several on the right
     merged-right   several verses on the left become one on the right
@@ -87,7 +88,7 @@ CONCORDANCE_ROOT = (
     WORKS / "english-college-of-douay" / "douay-rheims-bible"
     / "editions" / "challoner-gutenberg-1581" / "artifacts"
 )
-CONCORDANCE_GLOB = "deuterocanon-numbering-*/deuterocanon-numbering.tsv"
+CONCORDANCE_GLOB = "deuterocanon-numbering-26bad080/deuterocanon-numbering.tsv"
 
 # The edition whose tracked verse text stands for each arrangement, and the
 # artifact directory it is read from. The witness is what the table is validated
@@ -111,8 +112,9 @@ MERGED_RIGHT = "merged-right"
 ABSENT_RIGHT = "absent-right"
 ABSENT_LEFT = "absent-left"
 NOT_RECORDED = "not-recorded"
+WHOLE_RANGE = "whole-range"
 RELATIONS = (
-    ONE_TO_ONE, SPLIT_RIGHT, MERGED_RIGHT, ABSENT_RIGHT, ABSENT_LEFT, NOT_RECORDED
+    ONE_TO_ONE, SPLIT_RIGHT, MERGED_RIGHT, ABSENT_RIGHT, ABSENT_LEFT, NOT_RECORDED, WHOLE_RANGE
 )
 
 # How many opening words a row records. Enough to identify the verse in any
@@ -285,6 +287,8 @@ def _check_shape(entry: Correspondence, where: str) -> None:
         raise ConcordanceUnavailable(f"{where}: {relation} needs a run on both sides")
     if left is None or right is None:
         return
+    if relation == WHOLE_RANGE and (left.length < 2 or right.length < 2 or not entry.note):
+        raise ConcordanceUnavailable(f"{where}: {WHOLE_RANGE} needs two multiverse runs and a boundary explanation")
     if relation == ONE_TO_ONE and left.length != right.length:
         raise ConcordanceUnavailable(
             f"{where}: {left} is {left.length} verses and {right} is {right.length}; "
@@ -472,6 +476,8 @@ def convert_verse(
             f"no correspondence is recorded between {source} and {target} for "
             f"{book} {chapter}:{verse}"
         )
+    if entry.relation == WHOLE_RANGE:
+        return None, f"{entry.left} corresponds to {entry.right} only as a whole. {entry.note}"
     if entry.relation == NOT_RECORDED:
         return None, f"{entry.left} is not mapped onto {target}: {entry.note}"
     if entry.relation == ABSENT_RIGHT:
@@ -691,6 +697,27 @@ def derive_aliases(edition: str) -> list[dict[str, str]]:
                 "note": problem or _renumbering_note(book, chapter, verse, target),
             }
         )
+    # A moved internal division cannot be derived from any of its point rows.
+    # Keep those refusals and publish the independently selectable complete run.
+    for row in _rows():
+        if row.relation != WHOLE_RANGE or row.pair != hops[:2]:
+            continue
+        left, right = row.left, row.right
+        print_points = []
+        for verse in range(right.first, right.last + 1):
+            native, reason = convert_through(right.book, right.chapter, verse, hops[1:])
+            if reason or native is None:
+                raise ConcordanceUnavailable(f"{edition}: cannot place complete {right}")
+            point = (native.book, native.chapter, native.first)
+            if point not in printed or point in departures:
+                raise ConcordanceUnavailable(f"{edition}: {right} crosses a native omission or departure")
+            print_points.append(point)
+        token, chapter, first = print_points[0]
+        if print_points != [(token, chapter, first + offset) for offset in range(len(print_points))]:
+            raise ConcordanceUnavailable(f"{edition}: {right} has no single contiguous native run")
+        rows.append({"cited_locus": f"{left.book}.{left.chapter}.{left.first}-{left.last}",
+                     "resolves_to": f"{token}.{chapter}.{first}-{print_points[-1][2]}",
+                     "kind": WHOLE_RANGE, "note": row.note})
     return rows
 
 

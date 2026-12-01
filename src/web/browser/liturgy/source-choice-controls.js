@@ -523,6 +523,93 @@
     });
   }
 
+  const formGlosses = new Map([
+    ['Ad primam Missam in nocte', 'First Mass at night'],
+    ['Ad secundam Missam in aurora', 'Second Mass at dawn'],
+    ['Ad tertiam Missam in die', 'Third Mass in the day']
+  ]);
+
+  function dayFormLabel(form) {
+    const name = form.name || form.id;
+    if (formGlosses.has(name)) return formGlosses.get(name) + ' · ' + name;
+    return form.celebrated && form.celebrated.when === 'evening-before'
+      ? name + ' (preceding evening)' : name;
+  }
+
+  function dayFormTitle(T, form) {
+    const title = T.el('span', 'reader-form-title');
+    const gloss = formGlosses.get(form.name);
+    if (gloss) {
+      title.appendChild(T.el('span', null, gloss));
+      const original = T.el('span', 'reader-form-original', ' ' + form.name);
+      original.lang = 'la';
+      title.appendChild(original);
+    } else title.textContent = dayFormLabel(form);
+    return title;
+  }
+
+  const dayStanding = {
+    said: 'Appointed Mass', option: 'Permitted choice', additional: 'Additional Mass',
+    commemorated: 'Commemorated', displaced: 'Displaced', unresolved: 'Precedence unresolved'
+  };
+
+  function readableLabel(row) {
+    return (row.label || row.name || row.key) + (row.state ? ' · ' + (dayStanding[row.state] || row.state) : '');
+  }
+
+  /** Keep each territorial branch’s readable Masses and the current Mass’s forms together. */
+  function dayReadingSelector(T, branch, mass, resolved, choose) {
+    const readable = branch.readable || [];
+    const forms = mass.forms || [];
+    const form = forms.find(one => one.id === resolved.form);
+    const otherForms = form && forms.length > 1;
+    if (!otherForms && readable.length < 2) return null;
+
+    const details = T.el('details', 'day-reading-selector');
+    const summary = T.el('summary');
+    const counts = [];
+    if (otherForms) counts.push(forms.length + ' Mass forms');
+    if (readable.length > 1) counts.push(readable.length + ' formularies');
+    const label = T.el('span', 'day-reading-label', counts.join(' · '));
+    summary.appendChild(label);
+    if (otherForms) {
+      const current = T.el('strong', 'day-reading-current');
+      current.appendChild(dayFormTitle(T, form));
+      summary.appendChild(current);
+    }
+    summary.appendChild(T.el('span', 'day-reading-action', 'Choose'));
+    details.appendChild(summary);
+
+    function optionGroup(name, options, current, kind) {
+      const group = T.el('div', 'day-reading-options');
+      group.setAttribute('role', 'group');
+      group.setAttribute('aria-label', name);
+      if (otherForms && readable.length > 1) group.appendChild(T.el('p', 'day-reading-label', name));
+      for (const option of options) {
+        const isForm = kind === 'form';
+        const key = isForm ? option.id : option.key;
+        const isCurrent = key === current;
+        const row = T.el(isCurrent ? 'span' : 'button', 'day-reading-option');
+        row.appendChild(isForm ? dayFormTitle(T, option) : T.el('span', null, option.label || option.key));
+        if (!isForm && option.state) row.appendChild(T.el('small', null, dayStanding[option.state] || option.state));
+        row.dataset[kind] = key;
+        if (isCurrent) {
+          row.setAttribute('aria-current', 'true');
+          row.appendChild(T.el('small', 'day-reading-selected', 'Reading'));
+        } else {
+          row.type = 'button';
+          row.addEventListener('click', () => choose(isForm ? mass.key : key, isForm ? key : null));
+        }
+        group.appendChild(row);
+      }
+      details.appendChild(group);
+    }
+
+    if (otherForms) optionGroup('Forms of this Mass', forms, resolved.form, 'form');
+    if (readable.length > 1) optionGroup('Formularies for this date', readable, mass.key, 'mass');
+    return details;
+  }
+
   /** Date-surface presentation over the Day controller's validated result. */
   function createDayDateControls(input) {
     const T = input.T;
@@ -571,7 +658,7 @@
       });
       // Keep manifest choices and the explicit missal visible after failure.
       T.fillSelect(missalSelect, (runtime.missals || []).map(function (row) {
-        return { value: row.id, label: row.label, title: row.edition || row.code || row.id };
+        return { value: row.id, label: row.label, title: T.missalLabel(row) };
       }));
       const asked = new URLSearchParams(root.location.hash.replace(/^#/, '')).get('missal');
       missalSelect.value = (runtime.missals || []).some(function (row) {
@@ -595,7 +682,7 @@
         return;
       }
       T.fillSelect(missalSelect, runtime.missals.map(function (row) {
-        return { value: row.id, label: row.label, title: row.edition || row.code || row.id };
+        return { value: row.id, label: row.label, title: T.missalLabel(row) };
       }));
       T.fillBibleSelect(bibleSelect, runtime.bibles);
       dateInput.value = state.civilDate;
@@ -615,7 +702,7 @@
       if (readable.length > 1 && runtime.result && runtime.result.resolved &&
           runtime.mode !== 'compare') {
         T.fillSelect(formularySelect, readable.map(function (row) {
-          return { value: row.key, label: (row.label || row.key) + ' — ' + row.state };
+          return { value: row.key, label: readableLabel(row) };
         }));
         formularySelect.value = state.selectedReadableFormulary
           ? state.selectedReadableFormulary.id
@@ -634,7 +721,7 @@
         if (forms.length > 1 && forms.some(function (form) { return form.id === selected; }) &&
             runtime.mode !== 'compare') {
           T.fillSelect(massFormSelect, forms.map(function (form) {
-            return { value: form.id, label: form.name };
+            return { value: form.id, label: dayFormLabel(form) };
           }));
           massFormSelect.value = selected;
           massFormField.hidden = false;
@@ -965,6 +1052,148 @@
       populate: populate, collectUpdates: collectUpdates });
   }
 
+  function precedingServiceHash(service, state) {
+    const query = new URLSearchParams({missal: service.calendar, type: service.kind, mass: service.mass,
+      bible: state.bible.id, orations: state.languages.orations, mode: 'read', ordinary: '0'});
+    if (service.form) query.set('form', service.form);
+    if (state.textDisplay) query.set('text-display', state.textDisplay);
+    if (state.scriptureCompanion) query.set('scripture-companion', state.scriptureCompanion.id);
+    return query.toString();
+  }
+
+  function partialReadingDescription(reading, editionName) {
+    if (reading.kind === 'rite-scripture') {
+      return 'These Scripture passages follow the appointments in this rite and use the selected Bible.' +
+        (reading.wholeVerseContext ? ' Where the printed reading starts or ends within a verse, the Bible gives the whole verse.' : '') +
+        ' The remaining prayers and ceremonies are not transcribed here.';
+    }
+    const referral = reading.referral ? 'This edition refers the formulary to ' + reading.referral.name + '. ' : '';
+    return referral + 'The following texts come through the ' + (reading.sourceLabel || editionName(reading.sourceEdition)) +
+      '. Their wording has not been fully compared with this edition. Sections whose use is uncertain are marked in place.';
+  }
+
+  function withheldPositions(reading) {
+    const groups = new Map();
+    for (const row of reading.withheld) {
+      if (!groups.has(row.beforeEventId)) groups.set(row.beforeEventId, []);
+      groups.get(row.beforeEventId).push(row);
+    }
+    return Array.from(groups, ([beforeEventId, rows]) => ({beforeEventId, rows,
+      label: rows.map(row => row.label).join(' · ')}));
+  }
+
+  function attachPartialReading(T, fragment, contents, result, mass, editionName, prefix) {
+    const reading = result.partialReading;
+    if (!reading) return;
+    const intro = T.el('section', 'candidate-choice');
+    intro.dataset.partialReading = reading.kind;
+    intro.appendChild(T.el('h2', null, reading.kind === 'rite-scripture' ? 'Scripture from this rite' : 'Partial formulary'));
+    intro.appendChild(T.el('p', null, partialReadingDescription(reading, editionName)));
+    const sources = T.el('details');
+    sources.appendChild(T.el('summary', null, 'Sources for these texts'));
+    if (reading.referral) sources.appendChild(T.el('p', null, reading.referral.citation + ' · ' + reading.referral.basis));
+    sources.appendChild(T.el('p', null, reading.basis));
+    for (const witness of T.missalWitnessLinks(mass, result.resolved.form)) {
+      const link = T.el('a', null, witness.edition_label + ' · ' + witness.locus);
+      link.href = witness.url;
+      const paragraph = T.el('p');
+      paragraph.appendChild(link);
+      sources.appendChild(paragraph);
+    }
+    intro.appendChild(sources);
+    fragment.prepend(intro);
+    for (const group of withheldPositions(reading)) {
+      const note = T.el('aside', 'candidate-choice-reason');
+      note.dataset.withheldPropers = group.rows.map(row => row.id).join(' ');
+      note.appendChild(T.el('strong', null, group.label));
+      note.appendChild(T.el('p', null, 'Use in this edition is unverified.'));
+      for (const row of group.rows) {
+        if (row.sourceComparison) {
+          const source = row.sourceComparison;
+          const link = T.el('a', null, source.proper + ' in ' + source.edition_short + ' · related Latin text');
+          link.href = 'index.html' + root.location.search + '#' + T.sourceComparisonHash(source, result.request.bible.id);
+          const paragraph = T.el('p'); paragraph.appendChild(link); note.appendChild(paragraph);
+        }
+        for (const witness of row.historicalSources || []) {
+          const passage = T.el('a', null, row.label + ' · ' + witness.edition_label);
+          passage.href = '../sources/index.html' + root.location.search + '#' + T.historicalPassageHash(witness);
+          const scan = T.el('a', null, witness.locus); scan.href = witness.url;
+          const paragraph = T.el('p'); paragraph.append(passage, ' · ', scan); note.appendChild(paragraph);
+        }
+      }
+      const details = T.el('details');
+      details.appendChild(T.el('summary', null, 'Appointment sources'));
+      for (const basis of new Set(group.rows.map(row => row.basis))) details.appendChild(T.el('p', null, basis));
+      note.appendChild(details);
+      const next = group.beforeEventId && contents.find(row => row.id === (prefix || '') + group.beforeEventId);
+      fragment.insertBefore(note, next ? next.element : null);
+    }
+  }
+
+  function formularyGapSection(T, result, mass, id) {
+    const gap = result.formularyGap;
+    const section = T.el('section', 'candidate-choice');
+    section.dataset.formularyGap = gap.kind;
+    const heading = T.el('h2', null, gap.title);
+    heading.id = id;
+    section.appendChild(heading);
+    gap.reasons.forEach(function (reason) {
+      section.appendChild(T.el('p', 'candidate-choice-reason', reason));
+    });
+    const sourceLink = mass && T.riteOpeningLink(mass, result.resolved?.form);
+    if (sourceLink) section.appendChild(sourceLink);
+    const witnesses = T.missalWitnessLinks(mass, result.resolved?.form)
+      .filter(link => !link.rite_opening);
+    const editions = new Map();
+    for (const witness of witnesses) {
+      if (!editions.has(witness.edition_label)) {
+        const references = T.el('div', 'formulary-gap-sources');
+        references.appendChild(T.el('h3', 'entry-meta', witness.edition_label));
+        const list = T.el('ul');
+        references.appendChild(list);
+        section.appendChild(references);
+        editions.set(witness.edition_label, list);
+      }
+      const entry = T.el('li');
+      const link = T.el('a', null, witness.locus);
+      link.href = witness.url;
+      entry.appendChild(link);
+      editions.get(witness.edition_label).appendChild(entry);
+    }
+    if (gap.basis || gap.source) {
+      const details = T.el('details');
+      details.appendChild(T.el('summary', null, gap.source ? 'Source for this appointment' : 'Source notes for this rite'));
+      details.appendChild(T.el('p', null, gap.basis || gap.source.basis));
+      section.appendChild(details);
+    }
+    return section;
+  }
+
+  function formularyGapDocument(T, result, branch, prefix, bible, mass, choose) {
+    const fragment = document.createDocumentFragment();
+    const id = 'formulary-gap' + (branch.option ? '-' + branch.option : '');
+    const section = formularyGapSection(T, result, mass, id);
+    function button(label, key) {
+      const control = T.el('button', 'candidate-choice-apply', label);
+      control.type = 'button';
+      control.addEventListener('click', () => choose(branch, key, null));
+      section.appendChild(control);
+    }
+    if (mass && result.resolved) {
+      const selector = dayReadingSelector(T, branch, mass, result.resolved,
+        (key, form) => choose(branch, key, form));
+      if (selector) fragment.appendChild(selector);
+      if (result.request.selectedReadableFormulary && result.resolved.standing !== 'said') {
+        button('Return to the calendar day', null);
+      }
+    } else {
+      (branch.readable || []).forEach(row => button('Read ' + readableLabel(row), row.key));
+    }
+    fragment.appendChild(section);
+    return { branch, result, prefix, fragment, bible,
+      contents: [{ id: id, label: result.formularyGap.title, element: section, group: 'Day selection' }] };
+  }
+
   /** Compact formulary option label for Propers select dropdowns. */
   function formularyOptionLabel(T, mass, language, mark) {
     const coverage = (mass.coverage && mass.coverage.languages || []).find(function (row) {
@@ -982,6 +1211,8 @@
     if (!result) return null;
     return {
       resolved: result.resolved,
+      ...(result.formularyGap ? {formularyGap: result.formularyGap} : {}),
+      ...(result.partialReading ? {partialReading: result.partialReading} : {}),
       calendarResult: result.calendarResult,
       events: (result.events || []).map(function (event) {
         const projected = {
@@ -1027,6 +1258,8 @@
   return Object.freeze({ adaptProperChoiceRequest: adaptProperChoiceRequest, renderProperChoice: renderProperChoice,
     attachSourcePathChoices: attachSourcePathChoices, attachMemorialPrayers: attachMemorialPrayers,
     januaryPrayerChooser: januaryPrayerChooser, votiveChantChooser: votiveChantChooser,
+    partialReadingDescription, withheldPositions, attachPartialReading, precedingServiceHash,
+    formularyGapSection: formularyGapSection, formularyGapDocument: formularyGapDocument, dayReadingSelector: dayReadingSelector, dayFormLabel: dayFormLabel, dayFormTitle: dayFormTitle, readableLabel: readableLabel,
     properChoiceRemovals: properChoiceRemovals, createDayDateControls: createDayDateControls,
     weekdayOrationControl: weekdayOrationControl, dedicationLocationControl: dedicationLocationControl,
     createDayIdentityBar: createDayIdentityBar, createPropersOrdinaryControls: createPropersOrdinaryControls,

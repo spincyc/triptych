@@ -125,11 +125,11 @@ module.exports = function liturgy(realm) {
     const offered = new Map((propers.missals || []).map((one) => [one.id, one]));
     return {
       calendars: (rubrics.calendars || []).filter((one) => offered.has(one.id || one.calendar)).map((one) => ({
-        id: one.id || one.calendar, edition: one.edition, short: one.edition_short, code: one.code,
+        id: one.id || one.calendar, edition: T.missalLabel(one), short: T.missalLabel(one, true), code: one.code,
         qualification: offered.get(one.id || one.calendar).edition_qualification || null,
       })),
       propersCalendars: (propers.missals || []).map((one) => ({
-        id: one.id, edition: one.edition, short: one.edition_short,
+        id: one.id, edition: T.missalLabel(one), short: T.missalLabel(one, true),
         qualification: one.edition_qualification || null,
       })),
       advisory: rubrics.advisory || null,
@@ -188,7 +188,7 @@ module.exports = function liturgy(realm) {
       choice: option.choice || null,
       conditions: option.conditions || [],
       winner: winner ? {
-        key: winner.key || null, name: winner.name, nature: winner.nature, class: winner.class || null,
+        key: winner.key || null, name: winner.name, nature: winner.nature, class: winner.class || null, grade: winner.grade || null,
         row: winner.row, rowLabel: winner.rowLabel, basisLabel: winner.basisLabel, locus: winner.locus,
         why: winner.why, optional: Boolean(winner.optional),
         formulary: winner.formulary ? { key: winner.formulary.key, kind: winner.formulary.kind,
@@ -231,7 +231,7 @@ module.exports = function liturgy(realm) {
             weekdayOrationOpen,
             preview,
             winner: option.winner ? { name: option.winner.name, nature: option.winner.nature,
-              class: option.winner.class || null, rowLabel: option.winner.rowLabel } : null,
+              class: option.winner.class || null, grade: option.winner.grade || null, rowLabel: option.winner.rowLabel } : null,
           };
         }),
       });
@@ -252,6 +252,17 @@ module.exports = function liturgy(realm) {
     const match = hook && /^([^/]+)\/([^/]+)\/(\d{3})$/.exec(hook.id);
     const mass = match && match[1] === owner.calendar && (owner.masses || []).find((row) => row.key === match[2]);
     return mass && (mass.propers || [])[Number(match[3]) - 1] || null;
+  }
+
+  function relatedReadings(label, comparison, historical, bibleId) {
+    const targets = [];
+    if (comparison) targets.push({label: label + ' · ' + comparison.edition_short + ' · related Latin text',
+      readerUrl: 'index.html#' + T.sourceComparisonHash(comparison, bibleId)});
+    for (const witness of historical || []) {
+      targets.push({label: label + ' · ' + witness.edition_label + ' · historical text',
+        passage: witness.passage_id, edition: witness.edition_id});
+    }
+    return targets;
   }
 
   function renderedProper(event, mass, owner, bible, fragments, state) { // day-reader.js:1834
@@ -275,7 +286,11 @@ module.exports = function liturgy(realm) {
     const languages = state.textDisplay === 'latin-and-selected' ? [...new Set(['la', state.orations])] : [state.orations];
     const available = offer && offer.scope === 'source-local-1970' && offer.state === 'available' &&
       languages.every(language => offer.languages[language] && offer.languages[language].state === 'source-derived-complete');
-    const consultations = [proper.source_consultation, proper.published_english_source, proper.published_latin_source]
+    const consultedRows = [proper, ...(event.orationGroups || []).flatMap(group => (group.members || [])
+      .filter(member => member.id !== event.id).map(member => sourceProper(member, owner)).filter(Boolean))];
+    const related = consultedRows.flatMap(row => relatedReadings(row.name, row.source_comparison, row.historical_sources, bible.id));
+    const consultations = [...consultedRows.flatMap(row => [...(row.witness_readings || []), ...(row.historical_sources || [])]),
+      proper.source_consultation, proper.published_english_source, proper.published_latin_source]
       .filter((source, i, all) => source && !all.slice(0, i).some(other => other && other.url === source.url));
     const seenRefs = new Set();
     const citations = [];
@@ -287,6 +302,7 @@ module.exports = function liturgy(realm) {
       }
     }
     return { blocks: realm.dom.read(section), ...(consultations.length ? {sourceConsultations: consultations} : {}),
+      ...(related.length ? {relatedReadings: related} : {}),
       ...(citations.length ? {citations} : {}),
       sourceLocalActorChoice: offer ? {
       scope: offer.scope, target: offer.target, available: Boolean(available),
@@ -374,6 +390,7 @@ module.exports = function liturgy(realm) {
     const owner = structure(calendar);
     const fragments = mass ? await T.fetchFragments(bible, T.citationsOf(mass), state, bibles()) : null;
     const elements = T.ordinaryElementIndex(ordinary || {});
+    const rite = {calendar, mass: mass && mass.key, formId: result.resolved?.form || 'main'};
     const sections = new Map(((ordinary && ordinary.sections) || []).map((one) => [one.key, one]));
     const out = [];
     for (const event of result.events || []) {
@@ -401,7 +418,8 @@ module.exports = function liturgy(realm) {
         out.push(Object.assign(base, { name: section ? section.name : key }));
       } else if (event.kind === 'ordinary-element') {
         const key = String(event.id).replace(/^ordinary-element\//, '');
-        const element = elements.get(key) || null;
+        const source = elements.get(key);
+        const element = source ? Seating.appointedFormularyElement(source, ordinary, rite) : null;
         const selected = event.selected || {};
         out.push(Object.assign(base, {
           blocks: renderedOrdinary(element, selected, ordinary, state, { calendar: calendar, formulary: mass && mass.key }),
@@ -473,7 +491,7 @@ module.exports = function liturgy(realm) {
     return out;
   }
 
-  function ordinaryContext(ordinary, state, applicability) {
+  function ordinaryContext(ordinary, state, applicability, results) {
     if (!ordinary) return null;
     const missalMode = Boolean(state && state.ordinary);
     const appMap = applicability || {};
@@ -481,7 +499,7 @@ module.exports = function liturgy(realm) {
       title: ordinary.title || null, edition: ordinary.edition || null,
       advisory: missalMode ? (ordinary.advisory || null) : null,
       languages: ordinary.languages || [],
-      variants: Seating.variantGroupsOf(ordinary).map((group) => {
+      variants: Seating.availableVariantGroups(ordinary, results).map((group) => {
         const groupApp = appMap[group.group] || {};
         return Object.assign({}, group, {
           options: (group.options || []).map((option) => (
@@ -537,7 +555,9 @@ module.exports = function liturgy(realm) {
         memorialPrayerSources: mass.memorial_prayer_sources || null,
         januaryWeekdays: mass.january_prayer_sources && mass.january_prayer_sources.weekdays
           .map((one) => ({weekday: one.weekday, label: one.label})) || null,
-        forms: (mass.forms || []).map((one) => ({ id: one.id, name: one.name, ordinal: one.ordinal })),
+        forms: (mass.forms || []).map((one) => ({
+          id: one.id, name: one.name, label: ChoiceControls.dayFormLabel(one), ordinal: one.ordinal
+        })),
         textStatus: mass.text_status || null,
         uncompiled: T.massIsUncompiled ? Boolean(T.massIsUncompiled(mass)) : false,
         recension: recension && recension.notice || null,
@@ -683,6 +703,27 @@ module.exports = function liturgy(realm) {
     return A.dayBranchRequest(asked, branch, branches);
   }
 
+  function gapStudy(gap) {
+    const fragment = document.createDocumentFragment();
+    for (const reason of gap.reasons) fragment.appendChild(T.el('p', null, reason));
+    if (gap.basis) fragment.appendChild(T.el('p', null, gap.basis));
+    if (gap.source) fragment.appendChild(T.el('p', null, gap.source.basis));
+    return realm.dom.read(fragment);
+  }
+
+  function partialStudy(result) {
+    if (!result.partialReading) return [];
+    const reading = result.partialReading;
+    const fragment = document.createDocumentFragment();
+    if (reading.referral) fragment.appendChild(T.el('p', null, reading.referral.citation + ' · ' + reading.referral.basis));
+    fragment.appendChild(T.el('p', null, reading.basis));
+    for (const group of ChoiceControls.withheldPositions(reading)) {
+      fragment.appendChild(T.el('h3', null, group.label));
+      for (const basis of new Set(group.rows.map(row => row.basis))) fragment.appendChild(T.el('p', null, basis));
+    }
+    return realm.dom.read(fragment);
+  }
+
   function studyDay(calendar, iso, options) {
     const state = normal(options);
     const bible = bibleFor(state.bible);
@@ -693,13 +734,16 @@ module.exports = function liturgy(realm) {
     if (!branches.length) throw new Error('the requested territorial branch is not held');
     return branches.map((branch) => {
       const asked = branchRequest(calendar, iso, state, bible, branch, branches);
-      const adapted = A.adaptDay({ request: asked, derived, structure: owner, rubrics: rubricsOf(calendar),
+      const adapted = A.adaptDayReading({ request: asked, derived, structure: owner, rubrics: rubricsOf(calendar),
         ordinary, nameExecutionUse: options && options.nameExecutionUse || null });
+      if (adapted.formularyGap) {
+        return {option: branch.option || null, blocks: gapStudy(adapted.formularyGap)};
+      }
       const choice = dayReader().primaryDayChoice(adapted, branch);
       if (choice) return {option: branch.option || null,
         blocks: realm.dom.read(T.el('p', 'candidate-choice-reason', choice.reason))};
       return { option: branch.option || null,
-        blocks: study(adapted, ordinary).concat(translationApparatus(adapted, owner, Object.assign({}, state, {witness: asked.languages.translationWitness}))) };
+        blocks: partialStudy(adapted).concat(study(adapted, ordinary), translationApparatus(adapted, owner, Object.assign({}, state, {witness: asked.languages.translationWitness}))) };
     });
   }
 
@@ -713,8 +757,9 @@ module.exports = function liturgy(realm) {
     if (state.cycle) asked.cycle = state.cycle;
     const owner = structure(calendar, key);
     const ordinary = ordinaryFor(calendar, state);
-    const result = A.adaptPropers({ request: asked, structure: owner, ordinary });
-    return study(result, ordinary).concat(translationApparatus(result, owner, state));
+    const result = A.adaptPropersReading({ request: asked, structure: owner, ordinary });
+    if (result.formularyGap) return gapStudy(result.formularyGap);
+    return partialStudy(result).concat(study(result, ordinary), translationApparatus(result, owner, state));
   }
 
   function common(result, adapted) {
@@ -722,6 +767,15 @@ module.exports = function liturgy(realm) {
       navigation: navigationFor(adapted),
       resolved: adapted.resolved || null,
       calendarResult: adapted.calendarResult || null,
+      ...(adapted.precedingService ? {precedingService: Object.assign({}, adapted.precedingService,
+        {readerUrl: 'index.html#' + ChoiceControls.precedingServiceHash(adapted.precedingService, adapted.request)})} : {}),
+      ...(adapted.partialReading ? {partialReading: Object.assign({}, adapted.partialReading, {
+        description: ChoiceControls.partialReadingDescription(adapted.partialReading, editionName),
+        positions: ChoiceControls.withheldPositions(adapted.partialReading).map(group => Object.assign({}, group, {
+          relatedReadings: group.rows.flatMap(row => relatedReadings(row.label, row.sourceComparison,
+            row.historicalSources, adapted.request.bible.id)),
+        })),
+      })} : {}),
       coverage: adapted.coverage || [],
       ...(adapted.executionSourceCoverage ? {executionSourceCoverage: adapted.executionSourceCoverage} : {}),
       ...(adapted.nameExecutionCoverage ? {nameExecutionCoverage: adapted.nameExecutionCoverage} : {}),
@@ -805,7 +859,7 @@ module.exports = function liturgy(realm) {
 
   function editionName(id) {
     const row = (data('structure/rubrics/index.json').calendars || []).find((one) => (one.id || one.calendar) === id);
-    return row && (row.edition || row.edition_short) || id;
+    return T.missalLabel(row);
   }
 
   function resolvedKey(adapted) {
@@ -837,12 +891,13 @@ module.exports = function liturgy(realm) {
     if (state.territory && !named.length) throw new Error('no territorial branch ' + state.territory + ' holds on ' + iso);
     const multiple = named.length > 1;
     const rows = [];
+    let applicability = null;
     for (const [ordinal, branch] of named.entries()) {
       const asked = branchRequest(calendar, iso, state, bible, branch, named);
       const heading = multiple ? headingOf(page, branch, ordinal) : null;
       let adapted;
       try {
-        adapted = A.adaptDay({ request: asked, derived, structure: owner, rubrics: rubricsOf(calendar), ordinary, nameExecutionUse: options && options.nameExecutionUse || null });
+        adapted = A.adaptDayReading({ request: asked, derived, structure: owner, rubrics: rubricsOf(calendar), ordinary, nameExecutionUse: options && options.nameExecutionUse || null });
       } catch (error) {
         // page: day-reader.js:1251-1262
         rows.push({ option: branch.option || null, heading, branch: branchSummary(branch),
@@ -859,25 +914,36 @@ module.exports = function liturgy(realm) {
         option: branch.option || null,
         prefix: page.locationPrefix(branch, multiple),
         heading,
-        title: page.resultHeading({ branch, result: adapted }, owner),
+        title: adapted.formularyGap && !branch.winner ? adapted.formularyGap.title
+          : page.resultHeading({ branch, result: adapted }, owner),
         branch: branchSummary(branch),
         mass: context,
         // withRecensionNotice, day-reader.js:195-198
-        notice: [context && context.recension, page.coverageMessage(adapted)].filter(Boolean).join(' '),
+        notice: adapted.formularyGap ? '' :
+          [context && context.recension, page.coverageMessage(adapted)].filter(Boolean).join(' '),
         // day-reader.js:1712-1716
         unsettled: adapted.resolved && adapted.resolved.standing === 'unresolved'
           ? (branch.unsettled || []).map((one) => [one.what, one.why].filter(Boolean).join(': ')) : [],
         reasoning: realm.dom.read(page.reasoningApparatus(branch, rubrics, owner, adapted, ordinary)),
       };
       common(row, adapted);
-      if (row.heading && adapted.resolved) row.heading.title = row.title;
       row.missalWitnessLinks = T.missalWitnessLinks(mass, adapted.resolved && adapted.resolved.form);
+      if (adapted.formularyGap) {
+        row.formularyGap = adapted.formularyGap;
+        if (context) row.title = context.name;
+        if (row.heading) row.heading.title = row.title;
+        row.events = [];
+        row.sourcePaths = [];
+        rows.push(row);
+        continue;
+      }
+      if (row.heading && adapted.resolved) row.heading.title = row.title;
       if (choice) {
         // The page presents a reading or celebration choice before its body.
         // Retain its source ID so the terminal's chooser selects the same Mass.
         row.primaryDayChoice = choice.id;
-        row.title = choice.id === 'calendar-reading' ? 'Choose a formulary to read'
-          : properFormChoice ? 'Choose a Mass form' : 'Choose a formulary';
+        row.title = properFormChoice ? context.name
+          : choice.id === 'calendar-reading' ? 'Choose a formulary to read' : 'Choose a formulary';
         row.resolved = properFormChoice ? adapted.resolved : null;
         row.events = [];
         row.sourcePaths = [];
@@ -919,23 +985,21 @@ module.exports = function liturgy(realm) {
       row.sourcePaths = sourcePathsFor(adapted, (next) => A.adaptDay({
         request: next, derived, structure: owner, ordinary, rubrics,
       }));
-      const probe = choiceProbe(asked, request => A.adaptDay({request, derived, structure: owner, ordinary, rubrics}));
+      const probe = choiceProbe(asked, request => A.adaptDayReading({request, derived, structure: owner, ordinary, rubrics}));
       row.events = await events(adapted, calendar, mass, bible, branchState, ordinary, probe);
       row.ordinaryWitnessLinks = T.ordinaryWitnessLinks(ordinary, adapted.events);
-      rows.push(row);
-    }
-    let applicability = null;
-    if (state.ordinary && ordinary && named.length) {
-      const probeBranch = named[0];
-      const baseAsked = branchRequest(calendar, iso, state, bible, probeBranch, named);
-      applicability = variantApplicability(ordinary, (group, optionId) => {
-        const nextAsked = Object.assign({}, baseAsked, {
-          options: Object.assign({}, baseAsked.options, {
-            legitimate: Object.assign({}, baseAsked.options.legitimate, { [group]: optionId }),
-          }),
+      const framed = adapted.events.some(event => event.kind === 'ordinary-section' || event.kind === 'ordinary-element');
+      if (state.ordinary && ordinary && framed) {
+        const branchApplicability = variantApplicability(ordinary, (group, optionId) => {
+          const options = Object.assign({}, asked.options, {
+            legitimate: Object.assign({}, asked.options.legitimate, {[group]: optionId})
+          });
+          return A.adaptDay({request: Object.assign({}, asked, {options}), derived, structure: owner, rubrics, ordinary});
         });
-        return A.adaptDay({ request: nextAsked, derived, structure: owner, rubrics, ordinary });
-      });
+        if (multiple) row.ordinaryVariants = ordinaryContext(ordinary, state, branchApplicability, [adapted]).variants;
+        else applicability = branchApplicability;
+      }
+      rows.push(row);
     }
     return {
       entrance: 'day', calendar, date: iso, multiple,
@@ -952,7 +1016,7 @@ module.exports = function liturgy(realm) {
         branches: derived.options.map(branchSummary),
       },
       bible: { id: bible.id, label: bible.label, language: bible.language, numbering: bible.numbering },
-      state, ordinary: ordinaryContext(ordinary, state, applicability), rows,
+      state, ordinary: ordinaryContext(ordinary, state, applicability, rows), rows,
     };
   }
 
@@ -986,11 +1050,11 @@ module.exports = function liturgy(realm) {
     });
     if (state.form) asked.form = state.form;
     if (state.cycle) asked.cycle = state.cycle;
-    const adapted = A.adaptPropers({ request: asked, structure: owner, ordinary });
+    const adapted = A.adaptPropersReading({ request: asked, structure: owner, ordinary });
     const { mass, context } = massContext(calendar, key);
     Object.assign(runtime, { structure: owner, ordinary, mode: state.ordinary ? 'missal' : 'read' });
     let applicability = null;
-    if (state.ordinary && ordinary) {
+    if (state.ordinary && ordinary && !adapted.formularyGap && !adapted.partialReading) {
       applicability = variantApplicability(ordinary, (group, optionId) => {
         const nextAsked = Object.assign({}, asked, {
           options: Object.assign({}, asked.options, {
@@ -1004,17 +1068,23 @@ module.exports = function liturgy(realm) {
       entrance: 'propers', calendar, key,
       votiveChants: mass.off_date_chants || [],
       bible: { id: bible.id, label: bible.label, language: bible.language, numbering: bible.numbering },
-      state, mass: context, ordinary: ordinaryContext(ordinary, state, applicability),
+      state, mass: context, ordinary: ordinaryContext(ordinary, state, applicability, [adapted]),
       // the page's own notice, recension first (propers-reader.js:783-795)
-      notice: propersReader(editionName).coverageMessage(adapted, mass, owner) || '',
+      notice: adapted.formularyGap ? context.recension || '' : propersReader(editionName).coverageMessage(adapted, mass, owner) || '',
     };
     common(result, adapted);
     result.missalWitnessLinks = T.missalWitnessLinks(mass, adapted.resolved && adapted.resolved.form);
+    if (adapted.formularyGap) {
+      result.formularyGap = adapted.formularyGap;
+      result.events = [];
+      result.sourcePaths = [];
+      return result;
+    }
     result.sourcePaths = sourcePathsFor(adapted, (next) => A.adaptPropers({ request: next, structure: owner, ordinary }));
     context.witnesses = witnessesFor(adapted, owner, state);
     result.cycles = PropersCompare.heldCycles(owner, asked);
-    result.comparisonOffers = comparisonOffers(owner, asked, adapted);
-    const probe = choiceProbe(asked, request => A.adaptPropers({request, structure: owner, ordinary}));
+    result.comparisonOffers = adapted.partialReading ? [] : comparisonOffers(owner, asked, adapted);
+    const probe = choiceProbe(asked, request => A.adaptPropersReading({request, structure: owner, ordinary}));
     result.events = await events(adapted, calendar, mass, bible, state, ordinary, probe);
     result.ordinaryWitnessLinks = T.ordinaryWitnessLinks(ordinary, adapted.events);
     return result;
@@ -1134,7 +1204,7 @@ module.exports = function liturgy(realm) {
     const view = built.view;
     const editions = view.sides.map((side) => {
       const row = missals.find((one) => one.id === side.result.resolved.edition);
-      return row && (row.edition || row.label) || side.id;
+      return T.missalLabel(row);
     });
     const unavailable = view.units.some((unit) => unit.sides.some((cell) => cell.status === 'text-unavailable'));
     return {
@@ -1184,17 +1254,18 @@ module.exports = function liturgy(realm) {
         const owner = structure(calendar, dayRootsFor(derived, state));
         for (const branch of derived.options) {
           const branchRequest = A.dayBranchRequest(asked, branch, derived.options);
-          A.adaptDay({ request: branchRequest, derived, structure: owner, rubrics: rubricsOf(calendar),
+          A.adaptDayReading({ request: branchRequest, derived, structure: owner, rubrics: rubricsOf(calendar),
             ordinary: ordinaryFor(calendar, state) });
         }
       } else {
-        const mass = (structure(calendar, anchor).masses || []).find((one) => one.key === anchor);
+        const owner = structure(calendar, anchor);
+        const mass = (owner.masses || []).find((one) => one.key === anchor);
         if (!mass) throw new Error('the requested formulary is not held');
         asked.civilDate = null;
         asked.formulary = { id: anchor, type: mass.kind || null };
         if (state.form) asked.form = state.form;
         if (state.cycle) asked.cycle = state.cycle;
-        A.adaptPropers({ request: asked, structure: structure(calendar), ordinary: ordinaryFor(calendar, state) });
+        A.adaptPropersReading({ request: asked, structure: owner, ordinary: ordinaryFor(calendar, state) });
       }
     }
     if (state.location) asked.semanticLocation = { eventId: state.location };
@@ -1291,7 +1362,7 @@ module.exports = function liturgy(realm) {
         intent.comparing = false;
         for (const branch of derived.options) {
           const branchRequest = A.dayBranchRequest(state, branch, derived.options);
-          const result = A.adaptDay({ request: branchRequest, derived, structure: owner, ordinary, rubrics: rubricsOf(calendar) });
+          const result = A.adaptDayReading({ request: branchRequest, derived, structure: owner, ordinary, rubrics: rubricsOf(calendar) });
           const prefix = dayReader().locationPrefix(branch, derived.options.length > 1);
           locations.push(...result.events.map((one) => prefix + one.id));
         }
@@ -1306,7 +1377,7 @@ module.exports = function liturgy(realm) {
         intent.comparison = { dimension: dim, primary: idOf(state.comparison.sides[0]), peer: idOf(state.comparison.sides[1]) };
         const compared = await comparePropers(calendar, intent.mass, intent, intent.comparison);
         locations = compared.sections.map((one) => one.id);
-      } else locations = A.adaptPropers({ request: state, structure: owner, ordinary }).events.map((one) => one.id);
+      } else locations = A.adaptPropersReading({ request: state, structure: owner, ordinary }).events.map((one) => one.id);
     }
     if (intent.location && !locations.includes(intent.location)) throw new Error('the explicit semantic location is absent from this reading');
     return { entrance, intent };
@@ -1320,7 +1391,9 @@ module.exports = function liturgy(realm) {
     return {
       calendar, edition: index.edition || null, short: index.edition_short || null, notes,
       rows: index.rows.map((row, ordinal) => ({
-        ordinal, key: row.key, form_id: row.form_id, form_name: row.form_name || null, name: row.name,
+        ordinal, key: row.key, form_id: row.form_id,
+        form_name: row.form_name ? ChoiceControls.dayFormLabel({id: row.form_id, name: row.form_name}) : null,
+        name: row.name,
         kind: row.kind, season: row.season || null, fixed_date: row.fixed_date || null,
         listSeason: S.listSeason(row), mark: S.listMark(row, notes),
         coverage: S.coverage(row),

@@ -185,7 +185,7 @@
   /** The recension caveat the Propers entrance states for the same structure. */
   function recensionFor(result) {
     return runtime.structure && T.recensionContext(runtime.structure, resultMass(result),
-      function (id) { const row = missalRow(id); return row && (row.edition || row.label) || id; });
+      function (id) { const row = missalRow(id); return T.missalLabel(row); });
   }
 
   function withRecensionNotice(result, text) {
@@ -208,6 +208,9 @@
     return {
       resolved: result.resolved,
       calendarResult: result.calendarResult,
+      formularyGap: result.formularyGap || null,
+      ...(result.partialReading ? {partialReading: result.partialReading} : {}),
+      ...(result.precedingService ? {precedingService: result.precedingService} : {}),
       events: (result.events || []).map(function (event) {
         const projected = {
           id: event.id,
@@ -401,7 +404,7 @@
     }).map(function (row) {
       return {
         id: row.calendar,
-        label: row.edition_short || row.edition || T.titleCase(row.calendar),
+        label: T.missalLabel(row, true),
         edition: row.edition || null,
         qualification: offered[row.calendar].edition_qualification || null,
         code: row.code || null
@@ -690,7 +693,7 @@
     selection.appendChild(T.el('h3', null, 'Selection'));
     selection.appendChild(definitionList([
       ['Date', state.civilDate],
-      ['Missal', missal && (missal.edition || missal.label) || state.edition.id],
+      ['Missal', T.missalLabel(missal)],
       ['Missal qualification', missal && missal.qualification],
       ['Territorial result', runtime.branches.length > 1
         ? runtime.branches.map(function (row) { return row.branch.option; }).join('; ')
@@ -728,7 +731,7 @@
       const winner = runtime.branch && runtime.branch.winner;
       calendar.appendChild(definitionList([
         ['Celebration', winner && winner.name],
-        ['Rank', winner && (winner.rank || winner.class || winner.grade)],
+        ['Rank', winner && (winner.rank || winner.grade || winner.class)],
         ['Color', winner && winner.color],
         ['Season', runtime.derived && runtime.derived.season && T.titleCase(runtime.derived.season)],
         ['Standing', runtime.result.resolved && runtime.result.resolved.standing]
@@ -811,6 +814,14 @@
       if (!result || !result.resolved) continue;
       links.push(...T.missalWitnessLinks(resultMass(result), result.resolved.form));
       links.push(...T.ordinaryWitnessLinks(runtime.ordinary, result.events));
+      for (const event of result.events || []) {
+        for (const group of event.orationGroups || []) {
+          for (const member of group.members) {
+            const proper = sourceProper(member, runtime.structure);
+            if (proper?.witness_readings) links.push(...proper.witness_readings);
+          }
+        }
+      }
       if (result.januaryPrayers) {
         const source = result.januaryPrayers;
         links.push({language: 'la', edition_label: 'Missale Romanum (2002)', url: source.latin_url, locus: source.label},
@@ -842,8 +853,8 @@
     onContentsJump: writeContentsLocation
   });
 
-  function ordinaryVariantGroups(ordinary) {
-    return ordinary ? window.OrdinarySeating.variantGroupsOf(ordinary) : [];
+  function ordinaryVariantGroups(ordinary, results) {
+    return ordinary ? window.OrdinarySeating.availableVariantGroups(ordinary, results) : [];
   }
 
   function ordinarySelectionMap(state, ordinary) {
@@ -853,7 +864,7 @@
   }
 
   function selectedOrdinaryOptionLabel(state, ordinary, results) {
-    const groups = ordinaryVariantGroups(ordinary);
+    const groups = ordinaryVariantGroups(ordinary, results);
     if (!groups.length) return state && state.edition && state.edition.id === 'roman-1962'
       ? 'Roman Canon' : null;
     const selected = ordinarySelectionMap(state, ordinary);
@@ -921,6 +932,7 @@
 
   function materialCoverageMessage(result) {
     const rows = (result && result.coverage) || [];
+    if (result.partialReading) return null;
     if (rows.every(function (row) {
       return row.state === 'supported' && row.completeness === 'complete';
     }) && !(result.unresolvedChoices || []).length) return null;
@@ -1141,7 +1153,7 @@
       lead.appendChild(document.createTextNode(winner.row !== null && winner.row !== undefined
         ? (winner.optional ? ' stands highest at ' : ' takes the day at ') +
           Model.placeWord(rubrics) + ' ' + winner.row +
-          (winner.class ? ', class ' + winner.class : '') + '.'
+          (winner.class && !winner.grade ? ', class ' + winner.class : '') + '.'
         : ' takes the day.'));
       body.appendChild(lead);
       if (winner.rowLabel) body.appendChild(reasoningParagraph(winner.rowLabel, winner.locus));
@@ -1331,7 +1343,7 @@
       const languages = Object.assign({}, branchState.languages);
       delete languages.translationWitness;
       const witnessless = Object.assign({}, branchState, { languages: languages });
-      const probe = Adapters.adaptDay({
+      const probe = Adapters.adaptDayReading({
         request: witnessless,
         derived: derived,
         rubrics: rubrics || runtime.rubrics,
@@ -1360,7 +1372,7 @@
     (derived.options || []).forEach(function (branch) {
       try {
         const branchState = Adapters.dayBranchRequest(state, branch, derived.options);
-        const result = Adapters.adaptDay({
+        const result = Adapters.adaptDayReading({
           rubrics: rubrics || runtime.rubrics,
           request: branchState,
           derived: derived,
@@ -1399,6 +1411,15 @@
     return Object.assign({}, witnessState, { choices: choices });
   }
 
+  function readDaySelection(branch, mass, form) {
+    readerShell.close({ restoreFocus: false, restoreScroll: false });
+    navigate({ mass: mass, form: form, location: null },
+      ['translation-witness', 'location'], {
+        location: { kind: 'top', id: null },
+        focus: { kind: 'day-choice-result', branch: branch.option }
+      });
+  }
+
   /** A valid Day whose source authorizes several identities and no default. */
   function unresolvedChoiceDocument(result, branch, structure, prefix) {
     const choice = primaryDayChoice(result, branch);
@@ -1425,7 +1446,7 @@
         return Object.assign({}, readable, { id: id, label: option.label || readable.label });
       }) : (branch.readable || []);
     const readable = new Map(offered.map(function (row) {
-      return [row.id || row.key, row];
+      return [properForm ? row.id : row.key || row.id, row];
     }));
     const optionIds = choice.options.map(function (option) { return option.id; });
     if (optionIds.indexOf('main') >= 0) {
@@ -1449,7 +1470,7 @@
       ? baseId + '-' + String(branch.option || 'universal').replace(/[^a-z0-9]+/gi, '-')
       : baseId;
     section.appendChild(heading);
-    section.appendChild(T.el('p', 'candidate-choice-reason', choice.reason));
+    if (!properForm) section.appendChild(T.el('p', 'candidate-choice-reason', choice.reason));
     const locus = (choice.sourceHooks || []).find(function (one) {
       return one.kind === 'locus';
     });
@@ -1458,9 +1479,9 @@
     const form = T.el('form', 'candidate-choice-form');
     form.dataset.choice = choice.id;
     const fieldset = T.el('fieldset');
-    fieldset.appendChild(T.el('legend', null,
+    fieldset.appendChild(T.el('legend', properForm ? 'visually-hidden' : null,
       readingChoice ? 'Readable formularies while calendar precedence is unsettled' :
-        properForm ? 'Source-authored forms of this Mass' : 'Authorized formularies for this date'));
+        properForm ? 'Mass forms' : 'Authorized formularies for this date'));
     const options = T.el('div', 'candidate-choice-options');
     choice.options.forEach(function (option) {
       const row = readable.get(option.id);
@@ -1471,7 +1492,8 @@
       input.value = option.id;
       input.dataset.choiceOption = option.id;
       label.appendChild(input);
-      label.appendChild(document.createTextNode(row.label || row.name || option.id));
+      label.appendChild(properForm ? window.TriptychSourceChoiceControls.dayFormTitle(T, row)
+        : document.createTextNode(row.label || row.name || option.id));
       options.appendChild(label);
     });
     fieldset.appendChild(options);
@@ -1488,35 +1510,21 @@
       event.preventDefault();
       const selected = form.querySelector('input[name="day-authorized-choice"]:checked');
       if (!selected) return;
-      readerShell.close({ restoreFocus: false, restoreScroll: false });
-      if (properForm) {
-        navigate({
-          mass: result.resolved.formulary, form: selected.value, location: null
-        }, ['location'], {
-          location: { kind: 'top', id: null }, focus: { kind: 'day-choice-result' }
-        });
-      } else {
-        navigate({ mass: selected.value, form: null, location: null },
-          ['form', 'location'], {
-            location: { kind: 'top', id: null }, focus: { kind: 'day-choice-result' }
-          });
-      }
+      readDaySelection(branch, properForm ? result.resolved.formulary : selected.value,
+        properForm ? selected.value : null);
     });
     section.appendChild(form);
-    const otherReadings = sourceChoice && (branch.readable || []).filter(function (row) {
-      return !readable.has(row.key);
+    const otherReadings = (properForm || sourceChoice) && (branch.readable || []).filter(function (row) {
+      return properForm ? row.key !== mass.key : !readable.has(row.key);
     });
     if (otherReadings && otherReadings.length) {
       const additional = T.el('details', 'candidate-other-readings');
       additional.appendChild(T.el('summary', null, 'Other formularies to read'));
       otherReadings.forEach(function (row) {
-        const button = T.el('button', 'candidate-choice-apply', (row.name || row.key) + ' · ' + row.state);
+        const button = T.el('button', 'candidate-choice-apply', window.TriptychSourceChoiceControls.readableLabel(row));
         button.type = 'button';
         button.addEventListener('click', function () {
-          readerShell.close({ restoreFocus: false, restoreScroll: false });
-          navigate({mass: row.key, form: null, location: null}, ['form', 'location'], {
-            location: {kind: 'top', id: null}, focus: {kind: 'day-choice-result'}
-          });
+          readDaySelection(branch, row.key, null);
         });
         additional.appendChild(button);
       });
@@ -1621,7 +1629,7 @@
       ? T.titleCase(String(branch.option).replace(/-/g, ' ')) : null;
 
     const uncompiled = T.massIsUncompiled(mass) ? T.uncompiledNote(mass) : null;
-    if (state.options.ordinary) {
+    if (state.options.ordinary && !result.partialReading) {
       const hasOrdinaryFrame = (result.events || []).some(function (event) {
         return event.kind === 'ordinary-section' || event.kind === 'ordinary-element';
       });
@@ -1686,7 +1694,7 @@
     Shell.attachSourcePathChoices({ T: T, root: documentFragment, result: result,
       state: state, prefix: prefix, navigate: navigate,
       adapt: function (request) {
-        return Adapters.adaptDay({ request: request, derived: runtime.derived,
+        return Adapters.adaptDayReading({ request: request, derived: runtime.derived,
           rubrics: runtime.rubrics,
           structure: structure, ordinary: ordinary });
       }
@@ -1702,7 +1710,33 @@
       documentFragment.prepend(choice);
     }
 
-    const notice = coverageMessage(result);
+    window.TriptychSourceChoiceControls.attachPartialReading(T, documentFragment, contents, result, mass,
+      id => T.missalLabel(missalRow(id)), prefix);
+    const selector = window.TriptychSourceChoiceControls.dayReadingSelector(
+      T, branch, mass, result.resolved,
+      (key, form) => readDaySelection(branch, key, form)
+    );
+    if (state.selectedReadableFormulary && result.resolved.standing !== 'said' &&
+        !(branch.readable || []).some(entry => entry.state === 'said')) {
+      const back = T.el('button', 'candidate-choice-apply', 'Return to the calendar day');
+      back.type = 'button';
+      back.addEventListener('click', () => readDaySelection(branch, null, null));
+      if (selector) selector.appendChild(back);
+      else documentFragment.prepend(back);
+    }
+    if (result.precedingService) {
+      const service = result.precedingService;
+      const link = T.el('a', null, 'Open the preceding ' + service.label);
+      link.dataset.precedingService = service.mass;
+      link.href = 'index.html' + window.location.search + '#' +
+        window.TriptychSourceChoiceControls.precedingServiceHash(service, state);
+      const line = T.el('p', 'missal-rite-source');
+      line.appendChild(link);
+      documentFragment.prepend(line);
+    }
+    if (selector) documentFragment.prepend(selector);
+
+    const notice = result.partialReading ? null : coverageMessage(result);
     return {
       branch: branch,
       result: result,
@@ -1753,7 +1787,7 @@
   function commitResultDocuments(rows, assembled, state, showWhy) {
     const multiple = rows.length > 1;
     const hasUnresolved = rows.some(function (row) {
-      return row.unresolved || Boolean(
+      return row.unresolved || Boolean(row.result && row.result.formularyGap) || Boolean(
         row.result && ((row.result.unresolvedChoices || []).length ||
           (row.result.ordinaryUnresolved || []).length ||
           row.result.resolved && row.result.resolved.standing === 'unresolved')
@@ -1848,8 +1882,8 @@
         : uncompiled[0].textContent);
       coverageNotice.hidden = false;
     } else {
-      const notice = withRecensionNotice(firstResult, notices.length
-        ? Array.from(new Set(notices)).join(' ') : '');
+      const branchNotices = Array.from(new Set(notices)).join(' ');
+      const notice = firstResult?.partialReading ? branchNotices : withRecensionNotice(firstResult, branchNotices);
       coverageNotice.textContent = notice;
       coverageNotice.hidden = !notice;
     }
@@ -2052,7 +2086,7 @@
       label: T.properChoiceLabel(event), state: state, navigate: navigate,
       location: location, focus: { kind: 'proper-choice-result', event: location.id },
       adapt: function (request) {
-        return Adapters.adaptDay({ request: request, derived: runtime.derived,
+        return Adapters.adaptDayReading({ request: request, derived: runtime.derived,
           rubrics: runtime.rubrics,
           structure: structure, ordinary: runtime.ordinary });
       },
@@ -2198,7 +2232,7 @@
       why: false
     });
 
-    const groups = ordinaryVariantGroups(ordinary);
+    const groups = ordinaryVariantGroups(ordinary, [result]);
     const sections = new Map();
     const elements = T.ordinaryElementIndex(ordinary);
     const groupSections = new Map();
@@ -2260,9 +2294,13 @@
         const ordinal = ordinals.get(event.id);
         const raw = elements.get(event.id.replace(/^ordinary-element\//, ''));
         if (!raw) throw new Error('production Ordinary element is missing for ' + event.id);
+        const element = window.OrdinarySeating.appointedFormularyElement(raw, ordinary, {
+          calendar: state.edition.id, mass: result.resolved.formulary,
+          formId: result.resolved.form || (mass && !mass.forms?.length ? 'main' : null)
+        });
         const node = exposeReaderLocus(
           semanticNode(
-            composeInstrumentAbsences(OrdinaryRenderer.renderElement(raw, ordinary, undefined,
+            composeInstrumentAbsences(OrdinaryRenderer.renderElement(element, ordinary, undefined,
               { calendar: state.edition.id, formulary: mass && mass.key })),
             event,
             ordinal,
@@ -2625,7 +2663,9 @@
             const branchState = Adapters.dayBranchRequest(normalized.state, branch, assembled.derived.options);
             const prefix = locationPrefix(branch, multiple);
             try {
-              const result = Adapters.adaptDay({ rubrics, request: branchState, derived, structure, ordinary: runtime.ordinary });
+              const result = Adapters.adaptDayReading({ rubrics, request: branchState, derived, structure, ordinary: runtime.ordinary });
+              if (result.formularyGap) return { ok: true, row: window.TriptychSourceChoiceControls.formularyGapDocument(
+                T, result, branch, prefix, bibleRow(branchState.bible.id), resultMass(result), readDaySelection) };
               if (primaryDayChoice(result, branch)) return { ok: true, row: { branch, result, prefix, state: branchState, unresolved: true } };
               if (!result.resolved) throw new Error('the production result leaves its formulary unresolved');
               const row = await buildResultDocument(result, structure, branch,
@@ -2884,8 +2924,13 @@
       const optionGroup = optionTarget.closest('[data-option-group]');
       (optionGroup || optionTarget).scrollIntoView({ block: 'start', behavior: 'auto' });
     } else if (held.focus && held.focus.kind === 'day-choice-result') {
-      const target = reading.querySelector('[data-semantic-event-id]');
-      if (target) target.focus({ preventScroll: true });
+      const branch = Array.from(reading.querySelectorAll('[data-territorial-branch]'))
+        .find(node => node.dataset.territorialBranch === held.focus.branch);
+      const target = (branch || reading).querySelector('[data-unresolved-choice], [data-semantic-event-id]');
+      if (target) {
+        if (branch) branch.scrollIntoView({ block: 'start' });
+        target.focus({ preventScroll: true });
+      }
     } else if (held.focus && ['translation-witness-result', 'proper-choice-result'].indexOf(held.focus.kind) >= 0) {
       const target = Array.from(reading.querySelectorAll('[data-semantic-location]')).find(
         function (node) { return node.dataset.semanticLocation === held.focus.event; }
@@ -2902,26 +2947,26 @@
     event.preventDefault();
     const previous = runtime.normalized && runtime.normalized.state;
     const hasFormControl = massFormField && !massFormField.hidden;
+    const resolved = runtime.result && runtime.result.resolved;
     const previousFormulary = previous && previous.selectedReadableFormulary
-      ? previous.selectedReadableFormulary.id
-      : (hasFormControl && runtime.result && runtime.result.resolved.formulary) || null;
-    const nextFormulary = formularyField.hidden
-      ? (hasFormControl ? previousFormulary : null) : formularySelect.value;
+      ? previous.selectedReadableFormulary.id : null;
+    const nextFormulary = formularyField.hidden || resolved && formularySelect.value === resolved.formulary
+      ? previousFormulary : formularySelect.value;
     const changedEdition = !previous || previous.edition.id !== missalSelect.value;
     const changedDay = changedEdition || previous.civilDate !== dateInput.value;
     const changedFormulary = previousFormulary !== nextFormulary;
-    const nextForm = hasFormControl ? massFormSelect.value : null;
+    const nextForm = hasFormControl ? massFormSelect.value : previous && previous.form;
     const changedForm = Boolean(!changedDay && !changedFormulary && nextForm &&
-      previous && previous.form !== nextForm);
+      hasFormControl && resolved && resolved.form !== nextForm);
     const changedOrations = !previous || previous.languages.orations !== orationsSelect.value;
     const updates = {
       date: dateInput.value,
       missal: missalSelect.value,
       bible: bibleSelect.value,
       orations: orationsSelect.value,
-      mass: nextFormulary
+      mass: nextFormulary || (changedForm ? resolved.formulary : null)
     };
-    if (!changedDay && !changedFormulary && nextForm) updates.form = nextForm;
+    if (!changedDay && !changedFormulary && (changedForm || previous && previous.form)) updates.form = nextForm;
     if (!ordinaryLangField.hidden) updates['ordinary-lang'] = ordinaryLangSelect.value;
     if (!changedEdition && !ordinaryOptionField.hidden && runtime.ordinary) {
       const groups = ordinaryVariantGroups(runtime.ordinary);

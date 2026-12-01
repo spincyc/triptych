@@ -281,13 +281,13 @@
     const index = await T.loadJSON(PROPERS_INDEX);
     runtime.missalNames = {};
     ((index && index.missals) || []).forEach((row) => {
-      runtime.missalNames[row.id] = { edition: row.edition || row.id, short: row.edition_short || row.id };
+      runtime.missalNames[row.id] = { edition: T.missalLabel(row), short: T.missalLabel(row, true) };
     });
     return runtime.missalNames;
   }
 
   function missalName(id) {
-    return (runtime.missalNames && runtime.missalNames[id]) || { edition: id, short: id };
+    return (runtime.missalNames && runtime.missalNames[id]) || { edition: T.missalLabel(null), short: T.missalLabel(null) };
   }
 
   function structurePath(edition) {

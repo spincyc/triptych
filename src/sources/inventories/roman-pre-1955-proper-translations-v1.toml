@@ -1,6 +1,7 @@
 # Exact inherited-ledger accounting for the historical pre-1955 recension.
 #
-# This sidecar carries no English text and does not restate the parent ledger.
+# The local entries hold witnessed English texts for native January, February, May and October positions.
+# Their quotations are bound to the registered early Lefebvre printing and its exact TSV lines.
 # The effective pre-1955 calendar replaces the restored Palm Sunday, Good
 # Friday, Holy Thursday and Easter Vigil formularies source-side, and removes the later
 # Chrism Mass, St Joseph the Worker, and the Queenship entirely. (The current parent
@@ -13,8 +14,39 @@ record_type = "calendar-proper-translations"
 calendar = "roman-pre-1955"
 target = "src/sources/calendars/roman-pre-1955/propers.yaml"
 recorded_on = "2026-08-27"
-merge = "Inherit the roman-1962 translation ledger, then suppress only the exact parent records listed as inherited_inapplicable."
-verification = "Text-free recension accounting. Every target is an inherited parent record, its raw child mass is a source-authored departure whose exact type is named by reason, and its exact identity is absent from the effective child source slots."
+merge = "Inherit the roman-1962 translation ledger, suppress only the exact parent records listed as inherited_inapplicable, then add independently bound local English records."
+verification = "Each suppressed parent record has an exact identity absent from the effective child slots. Each local English record has independent page-image evidence and a bounded publication artifact."
+
+[[inherited_inapplicable]]
+record = "entry"
+mass = "s-gregorii-barbadici-episcopi-confessoris"
+form_id = "main"
+proper = "Collect"
+cycle = "all"
+occurrence = 1
+reason = "recension-absent"
+basis = "calendar-departure"
+
+[[inherited_inapplicable]]
+record = "entry"
+mass = "s-antonii-mariae-claret-episcopi-confessoris"
+form_id = "main"
+proper = "Collect"
+cycle = "all"
+occurrence = 1
+reason = "recension-absent"
+basis = "calendar-departure"
+
+# The universal Office of Lawrence of Brindisi was inscribed in 1959.
+[[inherited_inapplicable]]
+record = "entry"
+mass = "s-laurentii-brundusio-confessoris-ecclesiae-doctoris"
+form_id = "main"
+proper = "Collect"
+cycle = "all"
+occurrence = 1
+reason = "recension-absent"
+basis = "calendar-departure"
 
 [[inherited_inapplicable]]
 record = "entry"
@@ -728,3 +760,491 @@ cycle = "all"
 occurrence = 1
 reason = "recension-replaced"
 basis = "calendar-departure"
+
+# The restored Easter Vigil has its own Preface, Communicantes, and dismissal.
+# The earlier Holy Saturday entry records only its independently established Scripture.
+
+[[inherited_inapplicable]]
+record = "entry"
+mass = "easter-vigil"
+form_id = "main"
+proper = "Preface of the Easter Vigil"
+cycle = "all"
+occurrence = 1
+reason = "recension-replaced"
+basis = "calendar-departure"
+
+[[inherited_inapplicable]]
+record = "entry"
+mass = "easter-vigil"
+form_id = "main"
+proper = "Communicantes of the Easter Vigil"
+cycle = "all"
+occurrence = 1
+reason = "recension-replaced"
+basis = "calendar-departure"
+
+[[inherited_inapplicable]]
+record = "entry"
+mass = "easter-vigil"
+form_id = "main"
+proper = "Easter dismissal"
+cycle = "all"
+occurrence = 1
+reason = "recension-replaced"
+basis = "calendar-departure"
+
+# This dated Mass on 1 May uses the Paschal formulary in Bonn, pp. 701–703.
+# The second Collect belongs to the separately printed use outside Eastertide.
+[[inherited_inapplicable]]
+record = "entry"
+mass = "ss-philippi-iacobi-apostolorum"
+form_id = "main"
+proper = "Collect"
+cycle = "all"
+occurrence = 2
+reason = "recension-replaced"
+basis = "calendar-departure"
+
+# English from the early Daily Missal with Vespers for these exact native appointments.
+[[entries]]
+mass = "vigil-epiphany"
+form_id = "main"
+proper = "Collect (S. Telesphori)"
+cycle = "all"
+occurrence = 1
+witness = "lefebvre-1925"
+printed_page = "219"
+ia_leaf = 252
+ia_leaf_range = [252, 252]
+artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.ccwatershed-scan-pdf"
+passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-vigil-epiphany-collect-s-telesphori-source"
+collated = "Christmastide, Vigil of Epiphany. Collect (S. Telesphori). English and facing Latin, printed pp. 219, physical PDF pp. 253."
+collation_result = "confirmed"
+publication_artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-january-and-may-sixteen-english-prayers-and-chants-e6f4f0ee"
+publication_artifact_sha256 = "e6f4f0ee09ba6250c3d8fa559118a4e723bf8ab818b70e46d22c3da17fe604f8"
+publication_passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-vigil-epiphany-collect-s-telesphori-english"
+witness_note = "The Vigil on PDF p. 472 explicitly appoints Telesphorus. The dated note sends the reader to Sacerdotes Dei, with the Refecti Postcommunion of the preceding Common. The English Common prints N. for the saint named at this Vigil."
+translations = [{ lang = "en", rights = "public-domain", source_id = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925", text = "O God, Who givest us joy by the annual solemnity of blessed N. Thy Martyr and Bishop, mercifully grant that we may rejoice in the protection of him whose birthday we celebrate. Through our Lord." }]
+
+[[entries]]
+mass = "vigil-epiphany"
+form_id = "main"
+proper = "Collect (De S. Maria)"
+cycle = "all"
+occurrence = 1
+witness = "lefebvre-1925"
+printed_page = "155-156"
+ia_leaf = 188
+ia_leaf_range = [188, 189]
+artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.ccwatershed-scan-pdf"
+passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-vigil-epiphany-collect-de-s-maria-source"
+collated = "Christmastide, Vigil of Epiphany. Collect (De S. Maria). English and facing Latin, printed pp. 155–156, physical PDF pp. 189–190."
+collation_result = "confirmed"
+publication_artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-january-and-may-sixteen-english-prayers-and-chants-e6f4f0ee"
+publication_artifact_sha256 = "e6f4f0ee09ba6250c3d8fa559118a4e723bf8ab818b70e46d22c3da17fe604f8"
+publication_passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-vigil-epiphany-collect-de-s-maria-english"
+witness_note = "The Vigil on PDF p. 472 appoints the seasonal prayers on printed pp. 155–156. The set is headed From Christmas to the Purification, Of the Blessed Virgin. The three printed English endings have different extents."
+translations = [{ lang = "en", rights = "public-domain", source_id = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925", text = "O God, Who through the fruitful virginity of Blessed Mary didst secure for mankind the reward of eternal salvation: grant, we beseech Thee, that we may experience her intercession for us, through whom we have been made worthy to receive the author of life, our Lord Jesus Christ Thy Son." }]
+
+[[entries]]
+mass = "vigil-epiphany"
+form_id = "main"
+proper = "Secret (S. Telesphori)"
+cycle = "all"
+occurrence = 1
+witness = "lefebvre-1925"
+printed_page = "221"
+ia_leaf = 254
+ia_leaf_range = [254, 254]
+artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.ccwatershed-scan-pdf"
+passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-vigil-epiphany-secret-s-telesphori-source"
+collated = "Christmastide, Vigil of Epiphany. Secret (S. Telesphori). English and facing Latin, printed pp. 221, physical PDF pp. 255."
+collation_result = "confirmed"
+publication_artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-january-and-may-sixteen-english-prayers-and-chants-e6f4f0ee"
+publication_artifact_sha256 = "e6f4f0ee09ba6250c3d8fa559118a4e723bf8ab818b70e46d22c3da17fe604f8"
+publication_passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-vigil-epiphany-secret-s-telesphori-english"
+witness_note = "The Vigil on PDF p. 472 explicitly appoints Telesphorus. The dated note sends the reader to Sacerdotes Dei, with the Refecti Postcommunion of the preceding Common. The English Common prints N. for the saint named at this Vigil."
+translations = [{ lang = "en", rights = "public-domain", source_id = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925", text = "Sanctify, O Lord, the offerings devoted to Thee: and, by the intercession of blessed N. Thy Martyr and Bishop, by the same look favourably upon us. Through our Lord." }]
+
+[[entries]]
+mass = "vigil-epiphany"
+form_id = "main"
+proper = "Secret (De S. Maria)"
+cycle = "all"
+occurrence = 1
+witness = "lefebvre-1925"
+printed_page = "156"
+ia_leaf = 189
+ia_leaf_range = [189, 189]
+artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.ccwatershed-scan-pdf"
+passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-vigil-epiphany-secret-de-s-maria-source"
+collated = "Christmastide, Vigil of Epiphany. Secret (De S. Maria). English and facing Latin, printed pp. 156, physical PDF pp. 190."
+collation_result = "confirmed"
+publication_artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-january-and-may-sixteen-english-prayers-and-chants-e6f4f0ee"
+publication_artifact_sha256 = "e6f4f0ee09ba6250c3d8fa559118a4e723bf8ab818b70e46d22c3da17fe604f8"
+publication_passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-vigil-epiphany-secret-de-s-maria-english"
+witness_note = "The Vigil on PDF p. 472 appoints the seasonal prayers on printed pp. 155–156. The set is headed From Christmas to the Purification, Of the Blessed Virgin. The three printed English endings have different extents."
+translations = [{ lang = "en", rights = "public-domain", source_id = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925", text = "By Thy mercy, O Lord, and by the intercession of blessed Mary ever a Virgin, may this offering avail us for welfare and peace now and for evermore. Through our Lord." }]
+
+[[entries]]
+mass = "vigil-epiphany"
+form_id = "main"
+proper = "Postcommunion (S. Telesphori)"
+cycle = "all"
+occurrence = 1
+witness = "lefebvre-1925"
+printed_page = "218-219"
+ia_leaf = 251
+ia_leaf_range = [251, 252]
+artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.ccwatershed-scan-pdf"
+passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-vigil-epiphany-postcommunion-s-telesphori-source"
+collated = "Christmastide, Vigil of Epiphany. Postcommunion (S. Telesphori). English and facing Latin, printed pp. 218–219, physical PDF pp. 252–253."
+collation_result = "confirmed"
+publication_artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-january-and-may-sixteen-english-prayers-and-chants-e6f4f0ee"
+publication_artifact_sha256 = "e6f4f0ee09ba6250c3d8fa559118a4e723bf8ab818b70e46d22c3da17fe604f8"
+publication_passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-vigil-epiphany-postcommunion-s-telesphori-english"
+witness_note = "The Vigil on PDF p. 472 explicitly appoints Telesphorus. The dated note sends the reader to Sacerdotes Dei, with the Refecti Postcommunion of the preceding Common. The English Common prints N. for the saint named at this Vigil."
+translations = [{ lang = "en", rights = "public-domain", source_id = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925", text = "Being refreshed with the participation of the holy gift, we beseech Thee, O Lord our God, that by the intercession of blessed N. Thy Martyr and Bishop, we may experience the effect of what we celebrate. Through our Lord." }]
+
+[[entries]]
+mass = "vigil-epiphany"
+form_id = "main"
+proper = "Postcommunion (De S. Maria)"
+cycle = "all"
+occurrence = 1
+witness = "lefebvre-1925"
+printed_page = "156"
+ia_leaf = 189
+ia_leaf_range = [189, 189]
+artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.ccwatershed-scan-pdf"
+passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-vigil-epiphany-postcommunion-de-s-maria-source"
+collated = "Christmastide, Vigil of Epiphany. Postcommunion (De S. Maria). English and facing Latin, printed pp. 156, physical PDF pp. 190."
+collation_result = "confirmed"
+publication_artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-january-and-may-sixteen-english-prayers-and-chants-e6f4f0ee"
+publication_artifact_sha256 = "e6f4f0ee09ba6250c3d8fa559118a4e723bf8ab818b70e46d22c3da17fe604f8"
+publication_passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-vigil-epiphany-postcommunion-de-s-maria-english"
+witness_note = "The Vigil on PDF p. 472 appoints the seasonal prayers on printed pp. 155–156. The set is headed From Christmas to the Purification, Of the Blessed Virgin. The three printed English endings have different extents."
+translations = [{ lang = "en", rights = "public-domain", source_id = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925", text = "May this communion, O Lord, cleanse us from all sin, and by the intercession of the Blessed Virgin Mary, Mother of God, may it make us partakers of this heavenly remedy. Through the same Lord." }]
+
+[[entries]]
+mass = "octave-saint-stephen"
+form_id = "main"
+proper = "Collect"
+cycle = "all"
+occurrence = 1
+witness = "lefebvre-1925"
+printed_page = "437"
+ia_leaf = 470
+ia_leaf_range = [470, 470]
+artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.ccwatershed-scan-pdf"
+passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-octave-saint-stephen-collect-source"
+collated = "Christmastide, octave day of Stephen. Collect. English and facing Latin, printed pp. 437, physical PDF pp. 471."
+collation_result = "confirmed"
+publication_artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-january-and-may-sixteen-english-prayers-and-chants-e6f4f0ee"
+publication_artifact_sha256 = "e6f4f0ee09ba6250c3d8fa559118a4e723bf8ab818b70e46d22c3da17fe604f8"
+publication_passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-octave-saint-stephen-collect-english"
+witness_note = "January 2 directs the reader to the feast Mass and prints this distinct octave Collect in full. Its English ends Who liveth."
+translations = [{ lang = "en", rights = "public-domain", source_id = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925", text = "O Almighty and everlasting God, Who didst consecrate the first-fruits of the martyrs in the blood of the blessed Levite Stephen: grant, we beseech Thee, that he may intercede for us, who even for his persecutors entreated our Lord Jesus Christ Thy Son: Who liveth." }]
+
+[[entries]]
+mass = "invention-holy-cross"
+form_id = "main"
+proper = "Collect"
+cycle = "all"
+occurrence = 1
+witness = "lefebvre-1925"
+printed_page = "1363"
+ia_leaf = 1398
+ia_leaf_range = [1398, 1398]
+artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.ccwatershed-scan-pdf"
+passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-invention-holy-cross-collect-source"
+collated = "Eastertide, Finding of the Holy Cross. Collect. English and facing Latin, printed pp. 1363, physical PDF pp. 1399."
+collation_result = "confirmed"
+publication_artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-january-and-may-sixteen-english-prayers-and-chants-e6f4f0ee"
+publication_artifact_sha256 = "e6f4f0ee09ba6250c3d8fa559118a4e723bf8ab818b70e46d22c3da17fe604f8"
+publication_passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-invention-holy-cross-collect-english"
+witness_note = "Own Eastertide Finding of the Holy Cross formulary on May 3. The nearby commemorated martyrs have separately headed orations."
+translations = [{ lang = "en", rights = "public-domain", source_id = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925", text = "O God, Who, in the remarkable finding of the saving cross, didst revive the miracles of Thy Passion, grant that by the price of the wood of life, we may obtain the suffrages of life eternal. Who livest and reignest." }]
+
+[[entries]]
+mass = "invention-holy-cross"
+form_id = "main"
+proper = "Alleluia"
+cycle = "all"
+occurrence = 1
+witness = "lefebvre-1925"
+printed_page = "1364"
+ia_leaf = 1399
+ia_leaf_range = [1399, 1399]
+artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.ccwatershed-scan-pdf"
+passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-invention-holy-cross-alleluia-source"
+collated = "Eastertide, Finding of the Holy Cross. Alleluia. English and facing Latin, printed pp. 1364, physical PDF pp. 1400."
+collation_result = "confirmed"
+publication_artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-january-and-may-sixteen-english-prayers-and-chants-e6f4f0ee"
+publication_artifact_sha256 = "e6f4f0ee09ba6250c3d8fa559118a4e723bf8ab818b70e46d22c3da17fe604f8"
+publication_passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-invention-holy-cross-alleluia-english"
+witness_note = "Both Eastertide verses are printed at this position. The English reads that hangs thereon. to bear up, with a full stop and lower-case to."
+translations = [{ lang = "en", rights = "public-domain", source_id = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925", text = "Alleluia, alleluia. ℣. Say ye among the Gentiles, that the Lord hath reigned from the wood. Alleluia. ℣. Sweet the wood, sweet the nails, sweet the load that hangs thereon. to bear up the King and Lord of heaven, no tree was worthy, save thou, O holy cross. Alleluia." }]
+
+[[entries]]
+mass = "invention-holy-cross"
+form_id = "main"
+proper = "Secret"
+cycle = "all"
+occurrence = 1
+witness = "lefebvre-1925"
+printed_page = "1366"
+ia_leaf = 1401
+ia_leaf_range = [1401, 1401]
+artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.ccwatershed-scan-pdf"
+passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-invention-holy-cross-secret-source"
+collated = "Eastertide, Finding of the Holy Cross. Secret. English and facing Latin, printed pp. 1366, physical PDF pp. 1402."
+collation_result = "confirmed"
+publication_artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-january-and-may-sixteen-english-prayers-and-chants-e6f4f0ee"
+publication_artifact_sha256 = "e6f4f0ee09ba6250c3d8fa559118a4e723bf8ab818b70e46d22c3da17fe604f8"
+publication_passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-invention-holy-cross-secret-english"
+witness_note = "The printed English has for its sake may be spared all the horrors of war. Its wording, including the omitted grammatical subject, is retained."
+translations = [{ lang = "en", rights = "public-domain", source_id = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925", text = "Regard in mercy, O Lord, the sacrifice we offer up: for its sake may be spared all the horrors of war, and, escaping the snares set for us by our enemies, may we, under the banner of the holy cross of Thy Son, be established in that peace which Thy protection ensures. Through the same Lord." }]
+
+[[entries]]
+mass = "invention-holy-cross"
+form_id = "main"
+proper = "Communion"
+cycle = "all"
+occurrence = 1
+witness = "lefebvre-1925"
+printed_page = "1366"
+ia_leaf = 1401
+ia_leaf_range = [1401, 1401]
+artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.ccwatershed-scan-pdf"
+passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-invention-holy-cross-communion-source"
+collated = "Eastertide, Finding of the Holy Cross. Communion. English and facing Latin, printed pp. 1366, physical PDF pp. 1402."
+collation_result = "confirmed"
+publication_artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-january-and-may-sixteen-english-prayers-and-chants-e6f4f0ee"
+publication_artifact_sha256 = "e6f4f0ee09ba6250c3d8fa559118a4e723bf8ab818b70e46d22c3da17fe604f8"
+publication_passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-invention-holy-cross-communion-english"
+witness_note = "Own Eastertide Finding of the Holy Cross formulary on May 3. The nearby commemorated martyrs have separately headed orations."
+translations = [{ lang = "en", rights = "public-domain", source_id = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925", text = "By the sign of the cross, deliver us from our enemies, O Thou our God, alleluia." }]
+
+[[entries]]
+mass = "invention-holy-cross"
+form_id = "main"
+proper = "Postcommunion"
+cycle = "all"
+occurrence = 1
+witness = "lefebvre-1925"
+printed_page = "1366"
+ia_leaf = 1401
+ia_leaf_range = [1401, 1401]
+artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.ccwatershed-scan-pdf"
+passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-invention-holy-cross-postcommunion-source"
+collated = "Eastertide, Finding of the Holy Cross. Postcommunion. English and facing Latin, printed pp. 1366, physical PDF pp. 1402."
+collation_result = "confirmed"
+publication_artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-january-and-may-sixteen-english-prayers-and-chants-e6f4f0ee"
+publication_artifact_sha256 = "e6f4f0ee09ba6250c3d8fa559118a4e723bf8ab818b70e46d22c3da17fe604f8"
+publication_passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-invention-holy-cross-postcommunion-english"
+witness_note = "Own Eastertide Finding of the Holy Cross formulary on May 3. The nearby commemorated martyrs have separately headed orations."
+translations = [{ lang = "en", rights = "public-domain", source_id = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925", text = "Filled now with bread from heaven, and quickened with the cup of the Spirit, we beseech Thee, O Almighty God, to save from the craft of the evil one, those whom Thou hast bidden to take part in the triumph of Thy Divine Son; for it was on the wood of the holy Cross, the instrument of Thy justice, that He wrought out the salvation of the whole world. Through our Lord." }]
+
+[[entries]]
+mass = "apparition-saint-michael"
+form_id = "main"
+proper = "Collect"
+cycle = "all"
+occurrence = 1
+witness = "lefebvre-1925"
+printed_page = "1671"
+ia_leaf = 1706
+ia_leaf_range = [1706, 1706]
+artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.ccwatershed-scan-pdf"
+passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-apparition-saint-michael-collect-source"
+collated = "Eastertide, Apparition of Michael. Collect. English and facing Latin, printed pp. 1671, physical PDF pp. 1707."
+collation_result = "confirmed"
+publication_artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-january-and-may-sixteen-english-prayers-and-chants-e6f4f0ee"
+publication_artifact_sha256 = "e6f4f0ee09ba6250c3d8fa559118a4e723bf8ab818b70e46d22c3da17fe604f8"
+publication_passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-apparition-saint-michael-collect-english"
+witness_note = "The May 8 Apparition explicitly refers to the September 29 dedication Mass on PDF p. 1409, apart from its own Eastertide chants."
+translations = [{ lang = "en", rights = "public-domain", source_id = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925", text = "O God, Who in a wonderful order hast established the ministry of Angels and of men, mercifully grant that even as Thy holy Angels ever do Thee service in heaven, so at all times they may succour us upon earth. Through our Lord." }]
+
+[[entries]]
+mass = "apparition-saint-michael"
+form_id = "main"
+proper = "Alleluia"
+cycle = "all"
+occurrence = 1
+witness = "lefebvre-1925"
+printed_page = "1373-1374"
+ia_leaf = 1408
+ia_leaf_range = [1408, 1409]
+artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.ccwatershed-scan-pdf"
+passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-apparition-saint-michael-alleluia-source"
+collated = "Eastertide, Apparition of Michael. Alleluia. English and facing Latin, printed pp. 1373–1374, physical PDF pp. 1409–1410."
+collation_result = "confirmed"
+publication_artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-january-and-may-sixteen-english-prayers-and-chants-e6f4f0ee"
+publication_artifact_sha256 = "e6f4f0ee09ba6250c3d8fa559118a4e723bf8ab818b70e46d22c3da17fe604f8"
+publication_passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-apparition-saint-michael-alleluia-english"
+witness_note = "The May 8 formulary replaces the Gradual and ordinary Alleluia with these two Eastertide verses. Both verses belong to this single chant."
+translations = [{ lang = "en", rights = "public-domain", source_id = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925", text = "Alleluia, alleluia. ℣. Holy Archangel Michael defend us in battle: that we may not perish in the dreadful judgment. Alleluia. ℣. The sea was shaken, and the earth trembled when the Archangel Michael came down from heaven. Alleluia." }]
+
+[[entries]]
+mass = "apparition-saint-michael"
+form_id = "main"
+proper = "Secret"
+cycle = "all"
+occurrence = 1
+witness = "lefebvre-1925"
+printed_page = "1673"
+ia_leaf = 1708
+ia_leaf_range = [1708, 1708]
+artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.ccwatershed-scan-pdf"
+passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-apparition-saint-michael-secret-source"
+collated = "Eastertide, Apparition of Michael. Secret. English and facing Latin, printed pp. 1673, physical PDF pp. 1709."
+collation_result = "confirmed"
+publication_artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-january-and-may-sixteen-english-prayers-and-chants-e6f4f0ee"
+publication_artifact_sha256 = "e6f4f0ee09ba6250c3d8fa559118a4e723bf8ab818b70e46d22c3da17fe604f8"
+publication_passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-apparition-saint-michael-secret-english"
+witness_note = "The May 8 Apparition explicitly refers to the September 29 dedication Mass on PDF p. 1409, apart from its own Eastertide chants."
+translations = [{ lang = "en", rights = "public-domain", source_id = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925", text = "We offer up to Thee, O Lord, the sacrifice of praise: and most humbly pray that, Thy holy Angels pleading for us, Thou wouldst graciously receive it and make it to avail to our salvation. Through our Lord." }]
+
+[[entries]]
+mass = "apparition-saint-michael"
+form_id = "main"
+proper = "Postcommunion"
+cycle = "all"
+occurrence = 1
+witness = "lefebvre-1925"
+printed_page = "1673"
+ia_leaf = 1708
+ia_leaf_range = [1708, 1708]
+artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.ccwatershed-scan-pdf"
+passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-apparition-saint-michael-postcommunion-source"
+collated = "Eastertide, Apparition of Michael. Postcommunion. English and facing Latin, printed pp. 1673, physical PDF pp. 1709."
+collation_result = "confirmed"
+publication_artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-january-and-may-sixteen-english-prayers-and-chants-e6f4f0ee"
+publication_artifact_sha256 = "e6f4f0ee09ba6250c3d8fa559118a4e723bf8ab818b70e46d22c3da17fe604f8"
+publication_passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-apparition-saint-michael-postcommunion-english"
+witness_note = "The May 8 Apparition explicitly refers to the September 29 dedication Mass on PDF p. 1409, apart from its own Eastertide chants."
+translations = [{ lang = "en", rights = "public-domain", source_id = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925", text = "Relying, O Lord, upon the intercession of Thy blessed Archangel Michael, we humbly beseech of Thee, that the sacrament which has passed our lips may quicken our souls. Through our Lord." }]
+
+# February Vigil of Matthias, Common Ego autem.
+[[entries]]
+mass = "vigil-saint-matthias"
+form_id = "main"
+proper = "Collect"
+cycle = "all"
+occurrence = 1
+witness = "lefebvre-1925"
+printed_page = "203"
+ia_leaf = 236
+ia_leaf_range = [236, 236]
+artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.ccwatershed-scan-pdf"
+passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-vigil-saint-matthias-collect-source"
+collated = "Vigil of St Matthias, from the Common for the Vigil of an Apostle. Collect. English and facing Latin, printed pp. 203, physical PDF pp. 237."
+collation_result = "confirmed"
+publication_artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.vigil-of-matthias-three-english-orations-e85129b2"
+publication_artifact_sha256 = "e85129b219e2113c902ac6a0015af30b46ba7d144211129031712b597d414bf8"
+publication_passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-vigil-saint-matthias-collect-english"
+witness_note = "The February 23/24 entry for the Vigil of St Mathias on PDF p. 1313 (printed p. 1277) refers to the Mass Ego autem on p. 202. The printed Common leaves N. for the name of the apostle. The default Collect and the separately rubricated alternative on p. 203 have different openings."
+translations = [{ lang = "en", rights = "public-domain", source_id = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925", text = "Grant, we beseech Thee, Almighty God, that the worshipful solemnity of blessed N. Thine Apostle, to which we look forward, may both increase our devotion and advance our salvation. Through our Lord." }]
+
+[[entries]]
+mass = "vigil-saint-matthias"
+form_id = "main"
+proper = "Secret"
+cycle = "all"
+occurrence = 1
+witness = "lefebvre-1925"
+printed_page = "205"
+ia_leaf = 238
+ia_leaf_range = [238, 238]
+artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.ccwatershed-scan-pdf"
+passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-vigil-saint-matthias-secret-source"
+collated = "Vigil of St Matthias, from the Common for the Vigil of an Apostle. Secret. English and facing Latin, printed pp. 205, physical PDF pp. 239."
+collation_result = "confirmed"
+publication_artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.vigil-of-matthias-three-english-orations-e85129b2"
+publication_artifact_sha256 = "e85129b219e2113c902ac6a0015af30b46ba7d144211129031712b597d414bf8"
+publication_passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-vigil-saint-matthias-secret-english"
+witness_note = "The February 23/24 entry for the Vigil of St Mathias on PDF p. 1313 (printed p. 1277) refers to the Mass Ego autem on p. 202. The printed Common leaves N. for the name of the apostle. The default Collect and the separately rubricated alternative on p. 203 have different openings."
+translations = [{ lang = "en", rights = "public-domain", source_id = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925", text = "Whilst offering unto Thee the sacred Mysteries in reverence of the exalted dignity of the apostleship, we beseech Thee, O Lord, that through the prayers of blessed N., Thine Apostle, to whose heavenly birthday we look forward, Thy people may ever pour out their desires, and obtain what they seek. Through our Lord." }]
+
+[[entries]]
+mass = "vigil-saint-matthias"
+form_id = "main"
+proper = "Postcommunion"
+cycle = "all"
+occurrence = 1
+witness = "lefebvre-1925"
+printed_page = "205"
+ia_leaf = 238
+ia_leaf_range = [238, 238]
+artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.ccwatershed-scan-pdf"
+passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-vigil-saint-matthias-postcommunion-source"
+collated = "Vigil of St Matthias, from the Common for the Vigil of an Apostle. Postcommunion. English and facing Latin, printed pp. 205, physical PDF pp. 239."
+collation_result = "confirmed"
+publication_artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.vigil-of-matthias-three-english-orations-e85129b2"
+publication_artifact_sha256 = "e85129b219e2113c902ac6a0015af30b46ba7d144211129031712b597d414bf8"
+publication_passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-vigil-saint-matthias-postcommunion-english"
+witness_note = "The February 23/24 entry for the Vigil of St Mathias on PDF p. 1313 (printed p. 1277) refers to the Mass Ego autem on p. 202. The printed Common leaves N. for the name of the apostle. The default Collect and the separately rubricated alternative on p. 203 have different openings."
+translations = [{ lang = "en", rights = "public-domain", source_id = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925", text = "We beseech Thee, O Lord, that, appeased by the supplication of Thy blessed Apostle N., Thou wouldst both grant us pardon and also confer upon us everlasting remedies. Through our Lord." }]
+
+# October 7, three prayers printed for Pope Mark.
+[[entries]]
+mass = "comm-s-marci-papae-confessoris"
+form_id = "main"
+proper = "Collect"
+cycle = "all"
+occurrence = 1
+witness = "lefebvre-1925"
+printed_page = "1693"
+ia_leaf = 1728
+ia_leaf_range = [1728, 1728]
+artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.ccwatershed-scan-pdf"
+passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-comm-s-marci-papae-confessoris-collect-source"
+collated = "October 7, St Mark, Pope and Confessor. Collect. English and facing Latin, printed p. 1693, physical PDF p. 1729."
+collation_result = "confirmed"
+publication_artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.october-mark-three-english-orations-6d410f31"
+publication_artifact_sha256 = "6d410f31b66e77166a1bb0aee53fbd7989adf9d519c24ad642f09b3e608b9534"
+publication_passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-comm-s-marci-papae-confessoris-collect-english"
+witness_note = "Lefebvre prints the three prayers of Mark on the October 7 page. The common Mass differs from the Bonn printing, but each of the specific Latin prayers on Bonn p. 907 has its counterpart on this page. The historical translation and abbreviated conclusion are retained."
+translations = [{ lang = "en", rights = "public-domain", source_id = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925", text = "Graciously hear our prayers, O Lord; and appeased by the intercession of blessed Mark, Thy confessor and bishop, vouchsafe unto us pardon and peace. Through our Lord." }]
+
+[[entries]]
+mass = "comm-s-marci-papae-confessoris"
+form_id = "main"
+proper = "Secret"
+cycle = "all"
+occurrence = 1
+witness = "lefebvre-1925"
+printed_page = "1693"
+ia_leaf = 1728
+ia_leaf_range = [1728, 1728]
+artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.ccwatershed-scan-pdf"
+passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-comm-s-marci-papae-confessoris-secret-source"
+collated = "October 7, St Mark, Pope and Confessor. Secret. English and facing Latin, printed p. 1693, physical PDF p. 1729."
+collation_result = "confirmed"
+publication_artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.october-mark-three-english-orations-6d410f31"
+publication_artifact_sha256 = "6d410f31b66e77166a1bb0aee53fbd7989adf9d519c24ad642f09b3e608b9534"
+publication_passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-comm-s-marci-papae-confessoris-secret-english"
+witness_note = "Lefebvre prints the three prayers of Mark on the October 7 page. The common Mass differs from the Bonn printing, but each of the specific Latin prayers on Bonn p. 907 has its counterpart on this page. The historical translation and abbreviated conclusion are retained."
+translations = [{ lang = "en", rights = "public-domain", source_id = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925", text = "May this offering, made by a people consecrated to Thee, find favour, O Lord, in Thy sight: it is in honour of Thy saints that we lay it before Thee, for as much, as by their merits, help in distress has full often come to us. Through our Lord." }]
+
+[[entries]]
+mass = "comm-s-marci-papae-confessoris"
+form_id = "main"
+proper = "Postcommunion"
+cycle = "all"
+occurrence = 1
+witness = "lefebvre-1925"
+printed_page = "1693"
+ia_leaf = 1728
+ia_leaf_range = [1728, 1728]
+artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.ccwatershed-scan-pdf"
+passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-comm-s-marci-papae-confessoris-postcommunion-source"
+collated = "October 7, St Mark, Pope and Confessor. Postcommunion. English and facing Latin, printed p. 1693, physical PDF p. 1729."
+collation_result = "confirmed"
+publication_artifact_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.october-mark-three-english-orations-6d410f31"
+publication_artifact_sha256 = "6d410f31b66e77166a1bb0aee53fbd7989adf9d519c24ad642f09b3e608b9534"
+publication_passage_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-1920-comm-s-marci-papae-confessoris-postcommunion-english"
+witness_note = "Lefebvre prints the three prayers of Mark on the October 7 page. The common Mass differs from the Bonn printing, but each of the specific Latin prayers on Bonn p. 907 has its counterpart on this page. The historical translation and abbreviated conclusion are retained."
+translations = [{ lang = "en", rights = "public-domain", source_id = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925", text = "To thy faithful people, vouchsafe, we beseech Thee, O Lord, ever to rejoice while venerating Thy saints: and to draw strength from their unceasing prayer. Through our Lord." }]
