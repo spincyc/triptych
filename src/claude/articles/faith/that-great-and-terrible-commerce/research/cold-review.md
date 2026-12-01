@@ -388,3 +388,7 @@ are those of the reviewed commit. Axes are numbered as in the first review.
 - Not reached: the Latin of *Cur Deus homo*; page images of *Mos iugiter* pp. 444–446 and of the 2002 Missal, which is a digitally typeset file.
 
 ### Remediation
+
+- CR4-001 — repaired: the Introduction, p. iii (PDF p. 9, page image) names James Gardiner Vose as translator of *Cur Deus Homo*; the credit now reads Vose at sections/40-to-whom-the-price.tex:39 (note), sections/90-scope-method-qualifications.tex:18 and 29, sections/99-references.tex:57, research/scope.md, research/source-audit.md and the binding context; the edition, artifact and passage records are corrected in place with the correction noted (ids kept under the artifact-identity rule).
+- CR4-002 — repaired: 40:39 now says that under the heading "How the devil had no justice on his side against man" Anselm "has his interlocutor Boso argue" the quoted words; the passage record notes Boso speaks from ch. VI to the end of ch. VII.
+- CR4-003 — repaired: 90:15, 90:29 and 99:24 now say the Missal of 2002 is cited by title and opening words and otherwise by words shared with older books; "the Leonine prayers" is plural (90:29); the Preface III heading and *Per quem hodie* incipit are recorded in research/source-audit.md as an identifying citation like Ordo Missae no. 24, with no further 2002 Latin or apparatus reproduced (policy §8.2).

@@ -45,7 +45,7 @@ juridic obligations; the canons are reported as law, Latin authoritative.
    22-26: ransom to the enemy, hook and bait); Nazianzen Or. 45.22 (refuses
    both); Irenaeus V.1.1; Augustine's mousetrap (Sermons 130 and 134); Thomas
    (paid to God), with Trent named in a clause, not re-quoted; Anselm, Cur
-   Deus homo I.7 (Deane 1903), in a clause: the devil has no right over man.
+   Deus homo I.7 (Vose's English, Open Court 1903), Boso's argument under the chapter heading: the devil has no right over man.
 6. "Terrible" in the scriptural and liturgical sense of awe (Gen 28:17 and the
    Dedication Mass; Pss 46, 98, 110 Vulgate; Heb 10:31; Chrysostom Hom. 82 on
    Matthew with Riddle's note on the Greek).
