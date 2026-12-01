@@ -126,7 +126,7 @@ EXAMPLES = {
             (
                 "2026-11-29",
                 "",
-                "roman-1962 — advent",
+                "Roman Missal, 1962 typical edition — advent",
                 "",
                 "  First Sunday of Advent",
                 "",
@@ -150,7 +150,7 @@ EXAMPLES = {
             (
                 "2026-07-31",
                 "",
-                "roman-1962 — after-pentecost",
+                "Roman Missal, 1962 typical edition — after-pentecost",
                 "",
                 "  S. Ignatii Confessoris (III)",
                 "",
@@ -227,7 +227,7 @@ EXAMPLES = {
             (
                 "2026-11-29",
                 "",
-                "roman-1962 — advent",
+                "Roman Missal, 1962 typical edition — advent",
                 "===================",
                 "  scripture read from Douay-Rheims (Challoner) (defaulted; name another with --bible)",
                 "",
@@ -2996,7 +2996,7 @@ def render(payload: object, arguments: argparse.Namespace) -> int:
 
     print(payload["date"])
     for day in payload["days"]:
-        head = f"{day['calendar']}"
+        head = _calendars.missal_name(day["calendar"])
         if day.get("season"):
             head += f" — {day['season']}"
             if day.get("week"):

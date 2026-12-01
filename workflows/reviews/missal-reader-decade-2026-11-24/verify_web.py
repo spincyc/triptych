@@ -76,7 +76,7 @@ async function inspect() {
       .match(/[\\p{L}\\p{M}]+/gu)?.join(' ');
     const localEvents = [];
     const branches = Array.isArray(state.semantic) ? state.semantic : [{document: state.semantic}];
-    const appointments = [], limitations = [];
+    const appointments = [], limitations = [], preceding = [];
     for (const branch of branches) {
       const result = branch.document;
       const host = branch.territory ? Array.from(doc.querySelectorAll('[data-territorial-branch]'))
@@ -123,6 +123,99 @@ async function inspect() {
         node => node.dataset.semanticEventId)));
       if (JSON.stringify(ids) !== JSON.stringify(result.events.map(event => event.id)))
         throw new Error('semantic event sequence differs from document');
+      const service = result.precedingService;
+      const serviceLink = host.querySelector('[data-preceding-service]');
+      if (entrance === 'day' && calendar === 'roman-pre-1955' && result.resolved.formulary === 'palm-sunday' &&
+          result.resolved.standing === 'said') {
+        const source = (await massSource(result.resolved.formulary)).preceding_service;
+        const target = new URL(serviceLink?.href || location.href);
+        const params = new URLSearchParams(target.hash.slice(1));
+        if (!source || !service || service.mass !== source.mass || service.basis !== source.basis ||
+            serviceLink?.dataset.precedingService !== source.mass || !serviceLink.textContent.includes(source.label) ||
+            !target.pathname.endsWith('/index.html') || params.get('mass') !== source.mass ||
+            params.get('missal') !== calendar || (params.get('form') || 'main') !== source.form_id ||
+            target.search !== location.search || result.resolved.formulary === source.mass)
+          throw new Error('incorrect preceding Palm Sunday service or target');
+        preceding.push(source.mass);
+      } else if (service || serviceLink) throw new Error('unappointed preceding service');
+      if (result.partialReading) {
+        const partial = result.partialReading, key = result.resolved.formulary, form = result.resolved.form || 'main';
+        const source = await massSource(key);
+        const srcRows = source.propers.map((proper, i) => ({proper,
+          id: 'proper/' + calendar + '/' + key + '/' + String(i+1).padStart(3,'0')}))
+          .filter(row => row.proper.form_id === form);
+        const note = host.querySelector('[data-partial-reading]');
+        if (note?.dataset.partialReading !== partial.kind || !note.textContent.includes(partial.basis) ||
+            !host.querySelector('.verse, .composed[lang]')) throw new Error('partial reading has no source notice or body');
+        if (partial.kind === 'related-edition-propers') {
+          const referral = partial.referral;
+          const donor = referral ? await massSource(referral.mass) : source;
+          if (donor.recension?.text_from !== partial.sourceEdition || partial.targetEdition !== calendar ||
+              referral && (source.takes_from?.mass !== donor.key || source.takes_from.citation !== referral.citation ||
+                donor.name !== referral.name || !note.textContent.includes(referral.citation)))
+            throw new Error('incorrect related edition or Common');
+          const excluded = srcRows.filter(row => row.proper.appointment_applicability);
+          const notes = Array.from(host.querySelectorAll('[data-withheld-propers]'));
+          if (JSON.stringify(notes.flatMap(node => node.dataset.withheldPropers.split(' '))) !==
+              JSON.stringify(excluded.map(row => row.id))) throw new Error('withheld positions differ from source');
+          for (const row of excluded) {
+            const position = notes.find(node => node.dataset.withheldPropers.split(' ').includes(row.id));
+            if (!position.textContent.includes(row.proper.name) ||
+                !position.textContent.includes(row.proper.appointment_applicability.basis))
+              throw new Error('missing source reason for ' + row.id);
+          }
+          const admitted = result.events.flatMap(event => event.kind === 'proper-choice' ?
+            event.options.flatMap(option => option.events.map(member => member.id)) : [event.id]).sort();
+          const nativeOmissions = new Set();
+          for (const omission of partial.nativeOmissions || []) {
+            const sourceRow = srcRows.find(row => row.id === omission.id)?.proper;
+            const disposition = sourceRow?.ordinary_disposition;
+            if (sourceRow?.appointment_applicability || !disposition?.when || disposition.when.fact !== omission.fact ||
+                disposition.basis !== omission.basis) throw new Error('unsubstantiated native omission');
+            nativeOmissions.add(omission.id);
+          }
+          const expected = srcRows.filter(row => !row.proper.appointment_applicability && row.proper.name !== 'Placeholder' && !nativeOmissions.has(row.id))
+            .map(row => row.id).sort();
+          if (JSON.stringify(admitted) !== JSON.stringify(expected)) throw new Error('related reading lost or admitted a source position');
+        } else {
+          if (partial.kind !== 'rite-scripture' || source.text_status?.state !== 'partial' ||
+              !srcRows.every(row => row.proper.source === 'scripture')) throw new Error('unsubstantiated rite extracts');
+          const chapters = window.decadeVerifierChapters ||= new Map();
+          const bibles = await (window.decadeVerifierBibles ||= fetch(data + '/bibles.json').then(response => response.json()));
+          const params = new URLSearchParams(hash);
+          const wanted = [params.get('bible'), params.get('scripture-companion')].filter(Boolean);
+          for (const {id, proper} of srcRows) {
+            const section = host.querySelector('[data-semantic-event-id="' + id + '"]');
+            for (const bibleId of new Set(wanted)) {
+              const bible = bibles.bibles.find(b => b.id === bibleId), expected = [];
+              for (const citation of proper.citations) {
+                for (const locus of citation.loci[bible.loci]) {
+                  const url = data + '/' + bible.id + '/chapters/' + citation.token + '/' + locus.chapter + '.json';
+                  if (!chapters.has(url)) chapters.set(url, fetch(url).then(response => response.json()));
+                  const chapter = await chapters.get(url);
+                  for (const [number, text] of Object.entries(chapter.verses)) {
+                    if (+number >= (locus.first ?? 0) && +number <= (locus.last ?? Infinity)) {
+                      expected.push([number, words(text)]);
+                    }
+                  }
+                }
+              }
+              const actual = Array.from(section.querySelectorAll('.passage[lang="' + bible.language + '"] .verse'), verse => {
+                const copy = verse.cloneNode(true), number = copy.querySelector('.verse-num').textContent;
+                copy.querySelectorAll('.verse-num,.visually-hidden').forEach(child => child.remove());
+                return [number, words(copy.textContent)];
+              });
+              if (!actual.length || JSON.stringify(actual) !== JSON.stringify(expected))
+                throw new Error('Scripture verse range or wording differs in ' + id + ' (' + bibleId + ')');
+            }
+          }
+        }
+        const links = [...(source.forms?.find(item => item.id === form)?.missal_witness_links || []),
+          ...(source.missal_witness_links || [])];
+        if (JSON.stringify(Array.from(note.querySelectorAll('a'), a => a.href)) !== JSON.stringify(links.map(link => link.url)))
+          throw new Error('partial formulary source links differ from edition and form');
+        limitations.push([branch.territory || null, key, form, partial.kind]);
+      }
       if (calendar === 'roman-1962') {
         const creed = ['credo-heading','credo-in-unum-deum','et-in-unum-dominum','et-in-spiritum-sanctum']
           .filter(key => ids.includes('ordinary-element/oblatio/' + key));
@@ -168,7 +261,7 @@ async function inspect() {
       id: form.dataset.choice,
       values: Array.from(form.querySelectorAll('input[data-choice-option]'), input => input.value)
     }));
-    done({appointments, limitations, choices, events: branches.reduce((n, branch) => n + (branch.document?.events?.length || 0), 0),
+    done({appointments, limitations, preceding, choices, events: branches.reduce((n, branch) => n + (branch.document?.events?.length || 0), 0),
       optionalPrayer: Boolean(doc.querySelector('[data-proper-choice="prayer-over-the-people"]')),
       localEvents, ms: elapsed});
   } catch (e) { done({error: String(e)}); }
@@ -225,7 +318,7 @@ def inspect_day(driver, defaults, expected):
     pending = collections.deque([{}])
     seen, rendered, times = set(), set(), []
     events, local_bodies = 0, 0
-    limitations = set()
+    limitations, preceding = set(), set()
     for _, mass, form in expected:
         pending.append(dict(mass=mass, **({"form": form} if form != "main" else {})))
     while pending:
@@ -243,6 +336,7 @@ def inspect_day(driver, defaults, expected):
         events += result["events"]
         local_bodies += 2 * len(result["localEvents"])
         rendered.update(map(tuple, result["appointments"]))
+        preceding.update(result["preceding"])
         limitations.update(map(tuple, result["limitations"]))
         for choice in result["choices"]:
             for value in choice["values"]:
@@ -254,7 +348,7 @@ def inspect_day(driver, defaults, expected):
     if rendered != planned:
         raise ValueError(f"{defaults['date']}: missing {sorted(planned - rendered, key=str)}, "
                          f"unexpected {sorted(rendered - planned, key=str)}")
-    return len(rendered), times, events, local_bodies, collections.Counter(row[-1] for row in limitations)
+    return len(rendered), times, events, local_bodies, collections.Counter(row[-1] for row in limitations), len(preceding)
 
 
 MEMORIAL_SOURCES = """
@@ -483,7 +577,8 @@ def main():
     appointments, events, local_bodies, times, failures = 0, 0, 0, [], []
     mass_keys = set(args.mass)
     standalone, source_counts = 0, {}
-    limitations = collections.Counter()
+    limitations, dates_with_gaps = collections.Counter(), collections.Counter()
+    preceding_services = 0
     with Chrome(options=options) as driver:
         driver.set_script_timeout(120)
         entry = args.day_url + "?" + urlencode({"data": args.data_url})
@@ -501,9 +596,11 @@ def main():
                                 for day in review_dates)
         for date in review_dates:
             try:
-                count, timings, event_count, body_count, gaps = inspect_day(driver, defaults | {"date": date}, plan[date])
+                count, timings, event_count, body_count, gaps, preceding = inspect_day(driver, defaults | {"date": date}, plan[date])
                 appointments += count
                 limitations.update(gaps)
+                dates_with_gaps.update(gaps.keys())
+                preceding_services += preceding
                 events += event_count
                 local_bodies += body_count
                 times.extend(timings)
@@ -517,7 +614,9 @@ def main():
     report = {"calendar": args.calendar, "mode": args.mode, "first": dates[0], "last": dates[-1], "dates": len(review_dates),
               "appointments": appointments, "dates_with_multiple_readings": multiple_readings,
               "views": len(times), "events": events, "verified_local_bodies": local_bodies, "standalone_forms": standalone,
-              "failures": failures, "source_limitations": limitations, **source_counts}
+              "failures": failures, "source_limitations": limitations, "dates_with_limitations": dates_with_gaps,
+              "dates_without_readable_appointments": sum(not plan[day] for day in review_dates),
+              "preceding_services": preceding_services, **source_counts}
     if args.timings:
         args.timings.write_text(json.dumps(times) + "\n", encoding="utf-8")
     if times:

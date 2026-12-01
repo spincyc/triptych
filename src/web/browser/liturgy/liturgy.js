@@ -215,12 +215,12 @@
    *   edition  "Roman Missal, 1962 typical edition" — the designator itself. It
    *            is what the page prints against the texts, because a page
    *            serving prayers must say which book they were read out of.
-   *   label    the id made readable, and only until the file has been fetched.
+   *   label    the supplied edition label until the full structure has been fetched.
    */
   function described(id, label, edition, short) {
     return {
       id: id,
-      label: label || T.titleCase(id),
+      label: T.missalLabel({id: id, label: label, edition: edition, short: short}, true),
       edition: edition || null,
       short: short || null
     };
@@ -241,18 +241,23 @@
    */
   async function discoverMissals() {
     const listed = T.params.get('missals');
-    if (listed) {
-      const named = listed.split(',').map((id) => id.trim()).filter(Boolean).map((id) => described(id));
-      return { missals: named, landing: named.length ? named[0].id : '' };
+    let file;
+    try {
+      file = await T.loadJSON(MISSAL_MANIFEST);
+    } catch (error) {
+      if (!listed) throw error;
     }
-
-    const file = await T.loadJSON(MISSAL_MANIFEST);
     const entries = (file && (file.missals || file.calendars)) || [];
     const missals = entries.map((entry) => {
       if (typeof entry === 'string') return described(entry);
       return described(
         entry.id, entry.label || entry.edition, entry.edition, entry.edition_short);
     });
+    if (listed) {
+      const named = listed.split(',').map(id => id.trim()).filter(Boolean)
+        .map(id => missals.find(row => row.id === id) || described(id));
+      return { missals: named, landing: named.length ? named[0].id : '' };
+    }
     const declared = (file && file.default) || '';
     return {
       missals: missals,
@@ -313,7 +318,7 @@
       label: missal.short || missal.edition || missal.label,
       // The full identification is a hover away, and is printed in full against
       // the propers themselves.
-      title: missal.edition || missal.id
+      title: T.missalLabel(missal)
     })));
     if (state.missalId) missalSelect.value = state.missalId;
   }

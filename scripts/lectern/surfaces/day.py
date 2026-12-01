@@ -176,6 +176,7 @@ class Day(MissalSurface):
         Binding("s", "choose", "choose"),
         Binding("r", "rubrics", "rubrics", show=False),
         Binding("p", "propers", "propers", show=False),
+        Binding("P", "preceding_service", "preceding service", show=False),
     ]
     CSS = """
     .day.focus #day-left { display: none; }
@@ -415,12 +416,14 @@ class Day(MissalSurface):
                                  self.date.isoformat()), answered)
 
     @work(thread=True, exclusive=True, group="day-open-url")
-    def open_link(self, value: str) -> None:
+    def open_link(self, value: str, return_from: str = "") -> None:
         try:
             target = bridge.call(ADAPTER, "openReaderLink", value, "day")
         except Refused as refusal:
             self.deliver(self.app.notify, str(refusal), severity="warning")
             return
+        if return_from and target["entrance"] == "propers":
+            target["intent"]["returnFromDay"] = return_from
         self.deliver(self.app.action_surface, target["entrance"], **target["intent"])
 
     def action_calendar(self) -> None:
@@ -658,6 +661,12 @@ class Day(MissalSurface):
             self.bible = ids[(ids.index(self.bible) + 1) % len(ids)] if self.bible in ids else ids[0]
             self.app.remember_pref("bible", self.bible)
             self.load()
+
+    def action_preceding_service(self) -> None:
+        for row in self.source_rows():
+            if service := row.get("precedingService"):
+                self.open_link(service["readerUrl"], row["title"])
+                return
 
     def action_propers(self) -> None:
         rows = (self.views.get(self.calendar) or {}).get("rows") or []
@@ -1070,7 +1079,7 @@ class Day(MissalSurface):
 
     def where(self) -> str:
         view = self.views.get(self.calendar) or {}
-        edition = next((one["short"] for one in self.calendars if one["id"] == self.calendar), self.calendar)
+        edition = next((one["short"] for one in self.calendars if one["id"] == self.calendar), "Missal edition")
         mode = "Compare" if self.comparing else ("Missal" if self.ordinary else "Read")
         language = "Bilingual" if self.text_display == "latin-and-selected" else ("English" if self.orations == "en" else "Latin")
         return f"{self.date.strftime('%a %d %b %Y')} · {edition} · {mode} · {language} · {view.get('title') or '—'}"
@@ -1122,8 +1131,8 @@ class Day(MissalSurface):
         self.navigation.pending = None
         self.compare_locations = []
         self.compare_focus = None
-        peer = next((one["short"] for one in self.calendars if one["id"] == self.peer()), self.peer())
-        edition = next((one["short"] for one in self.calendars if one["id"] == self.calendar), self.calendar)
+        peer = next((one["short"] for one in self.calendars if one["id"] == self.peer()), "Missal edition")
+        edition = next((one["short"] for one in self.calendars if one["id"] == self.calendar), "Missal edition")
         box.retitle(f"{compared.get('title') or 'Compare'} · {edition} & {peer}")
         language = "English" if self.orations == "en" else "Latin"
         territory = self.compare_territory or "universal"
@@ -1301,13 +1310,13 @@ class Day(MissalSurface):
                 ink.line(day[name], "italic $text-muted").line()
         text.update(ink.content())
         box.retitle("Why This Mass · " + next((one["short"] for one in self.calendars if one["id"] == view["calendar"]),
-                                              view["calendar"]))
+                                              "Missal edition"))
         box.scroll_home(animate=False)
 
     def show_reading(self, box_id: str, text_id: str, view: dict | None, calendar: str) -> None:
         box = self.query_one(box_id, ScrollPanel)
         text = self.query_one(text_id, Static)
-        edition = next((one["short"] for one in self.calendars if one["id"] == calendar), calendar)
+        edition = next((one["short"] for one in self.calendars if one["id"] == calendar), "Missal edition")
         ink = Ink()
         if not view:
             text.update("")
@@ -1433,13 +1442,13 @@ class Day(MissalSurface):
             recension = (row.get("mass") or {}).get("recension")
             notice = row.get("notice") or ""
             if configured:
-                if recension:
+                if recension and not row.get("partialReading"):
                     ink.line(recension, "italic $warning")
                 if row.get("dedicationSelection"):
                     ink.line("Celebration location: " + row["dedicationSelection"]["label"], "$text-muted")
                 if row.get("orationSelection"):
                     ink.line("Prayers from " + row["orationSelection"]["label"], "$text-muted")
-            elif notice and not missal.is_complete_notice(notice, recension=recension):
+            elif notice and not row.get("partialReading") and not missal.is_complete_notice(notice, recension=recension):
                 ink.line(missal.format_coverage_notice(notice), "italic $warning" if recension else "italic $text-muted")
             elif row.get("orationSelection"):
                 ink.line("Prayers from " + row["orationSelection"]["label"], "$text-muted")
@@ -1448,6 +1457,8 @@ class Day(MissalSurface):
             for unsettled in row.get("unsettled") or []:
                 ink.line(unsettled, "italic $warning")
 
+            if service := row.get("precedingService"):
+                ink("Open the preceding " + service["label"], "bold").line("  [P]", "bold $hotkey")
             missal.source_witness(ink, row)
             if not awaiting_form:
                 missal.choices(ink, context)
@@ -1458,6 +1469,7 @@ class Day(MissalSurface):
 
             emitted_any = False
             for event in context.get("events") or []:
+                missal.withheld_positions(ink, row, event["id"])
                 if not self.rubrics and (event.get("element") or {}).get("kind") == "rubric":
                     continue
                 for path in row.get("sourcePaths") or []:
@@ -1471,9 +1483,10 @@ class Day(MissalSurface):
                 ink._leading_blank = emitted_any
                 missal.events(ink, {**context, "events": [event]}, rubrics=self.rubrics, accent="$day-color")
                 emitted_any = True
+            missal.withheld_positions(ink, row, None)
         # The Ordinary's own advisory, at the foot only in Missal mode when unconfigured.
         if (not configured and state.get("ordinary") and (view.get("ordinary") or {}).get("advisory")
-                and any(not row.get("formularyGap") for row in rows)):
+                and any(not row.get("formularyGap") and not row.get("partialReading") for row in rows)):
             ink.line().line(view["ordinary"]["advisory"], "italic $text-muted")
         text.update(ink.content())
         self.navigation.finish(self, box, text)

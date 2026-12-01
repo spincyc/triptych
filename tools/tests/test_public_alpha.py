@@ -2473,10 +2473,11 @@ class PublicAlphaTest(unittest.TestCase):
         self.assertEqual(product["proper_appointment_facts"], facts)
         targets = {(a["appointment"]["mass"], a["appointment"]["form_id"], a["appointment"]["proper"]):
                    a["disposition"] for a in source["attested_proper_conditions"]}
+        direct_facts = {rule["when"]["fact"] for rule in targets.values()}
         self.assertEqual(set(targets), {(key, "main", "Alleluia") for key in
                          ("advent-1", "advent-2", "advent-3", "advent-4", "vigil-nativity-lord")})
         projected = [(mass["key"], proper) for mass in product["masses"] for proper in mass["propers"]
-                     if ((proper.get("ordinary_disposition") or {}).get("when") or {}).get("fact") in facts]
+                     if ((proper.get("ordinary_disposition") or {}).get("when") or {}).get("fact") in direct_facts]
         self.assertEqual(len(projected), len(targets))
         self.assertEqual({(key, proper["form_id"], proper["name"]): proper["ordinary_disposition"]
                           for key, proper in projected}, targets)
@@ -2490,6 +2491,26 @@ class PublicAlphaTest(unittest.TestCase):
         forged["structure"]["proper_appointment_facts"][next(iter(facts))]["edition"] = "roman-1962"
         self.write_json("src/web/data/" + catalog, forged)
         with self.assertRaisesRegex(self.tool.ReleaseError, "catalog structure differs"):
+            self.tool.validate_propers_read_payload_sources(data)
+
+    def test_palm_preceding_service_is_bound_to_its_source_and_distinct_reader_target(self) -> None:
+        calendar = "roman-pre-1955"
+        source = f"src/sources/calendars/{calendar}/propers.yaml"
+        self.write(source, (REPOSITORY_ROOT / source).read_bytes())
+        product = json.loads(product_data_path(f"structure/propers/{calendar}.json").read_bytes())
+        pair = {m["key"]: m for m in product["masses"] if m["key"] in {"palm-sunday", "blessing-of-palms"}}
+        palm, blessing = pair["palm-sunday"], pair["blessing-of-palms"]
+        self.assertEqual(palm["preceding_service"]["mass"], blessing["key"])
+        data = self.root / "src/web/data"
+        self.add_propers_reader_fixture(product | {"masses": [palm, blessing]})
+        self.tool.validate_propers_read_payload_sources(data)
+        for forged in [dict(palm, preceding_service=palm["preceding_service"] | {"basis": "unregistered"}),
+                       {k: v for k, v in palm.items() if k != "preceding_service"}]:
+            self.add_propers_reader_fixture(product | {"masses": [forged, blessing]})
+            with self.assertRaisesRegex(self.tool.ReleaseError, "unbound preceding-service"):
+                self.tool.validate_propers_read_payload_sources(data)
+        self.add_propers_reader_fixture(product | {"masses": [palm]})
+        with self.assertRaisesRegex(self.tool.ReleaseError, "unbound preceding-service"):
             self.tool.validate_propers_read_payload_sources(data)
 
     def test_1962_read_split_binds_execution_source_coverage(self) -> None:

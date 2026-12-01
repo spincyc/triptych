@@ -42,7 +42,9 @@ class Pre1955AdventUse(unittest.TestCase):
                 anchors.append(mass["key"])
         self.assertEqual(sorted(anchors), [f"advent-{i}" for i in range(1, 5)])
         vigil_fact = "roman-pre-1955-nativity-vigil-alleluia-use"
-        self.assertEqual(set(document["proper_appointment_facts"]), {FACT, vigil_fact})
+        direct = {item["disposition"]["when"]["fact"] for item in document["attested_proper_conditions"]}
+        self.assertEqual(direct, {FACT, vigil_fact})
+        self.assertTrue(direct.issubset(document["proper_appointment_facts"]))
         vigil = masses["vigil-nativity-lord"]["propers"][4]
         self.assertEqual(vigil["ordinary_disposition"]["when"], {"fact": vigil_fact, "in": ["chant-present"]})
         self.assertIs(vigil.source_proper, base["vigil-nativity-lord"]["propers"][4])

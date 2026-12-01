@@ -2339,6 +2339,142 @@
     };
   }
 
+  function inheritedCommonReferral(mass, rows, structure, source) {
+    const stamp = mass.recension, reference = mass.takes_from;
+    if (!stamp?.stated || stamp.calendar !== structure.calendar || stamp.text_from ||
+        !stamp.basis || !reference?.mass || !reference.citation) return null;
+    const common = structure.masses.find(owner => owner.key === reference.mass && owner.kind === 'common');
+    if (!common || common.recension?.text_from !== source) return null;
+    // The earlier missal names the Common. Check the literal row referral and
+    // its material independently; the referred Common can still be uncollated.
+    for (const {proper} of rows) {
+      const taken = proper.taken_from;
+      if (!taken?.mass || !taken.proper || !taken.citation) return null;
+      const direct = taken.mass === common.key && taken.citation === reference.citation;
+      const matches = common.propers.filter(candidate =>
+        candidate.name === (direct ? taken.proper : proper.name) &&
+        (candidate.form || '') === (direct ? taken.form || '' : proper.form || ''));
+      if (matches.length !== 1) return null;
+      const donor = matches[0];
+      // A Common may itself refer one reading to another Common. Its exact
+      // published referral survives unchanged on that recipient row.
+      if (!direct && !sameJson(taken, donor.taken_from)) return null;
+      const disposition = proper.ordinary_disposition;
+      const fact = disposition?.when && structure.proper_appointment_facts?.[disposition.when.fact];
+      const coordinate = proper.appointment_identity;
+      const nativeRule = !proper.appointment_applicability && donor.appointment_applicability &&
+        disposition?.basis && fact?.edition === structure.calendar && coordinate?.mass === common.key &&
+        coordinate.proper === donor.name && coordinate.form_id === (donor.form_id || 'main');
+      if (donor.source !== proper.source || donor.text !== proper.text ||
+          !sameJson(donor.citations, proper.citations) || !sameJson(donor.translations, proper.translations) ||
+          !(nativeRule || sameJson(donor.appointment_applicability, proper.appointment_applicability))) return null;
+    }
+    return {mass: common.key, name: common.name, citation: reference.citation, basis: stamp.basis};
+  }
+
+  // A related-edition reading is a consultation of the inherited Proper, never
+  // an executable Order of Mass. Only the producer can establish that relation.
+  // Keep original row ordinals and ordinary exclusive groups. Never ask a
+  // foreign condition, or a source path coupling several positions, to run.
+  function relatedProperReading(error, input, present, mass, rows, request, context) {
+    const source = error.appointmentApplicability;
+    const inheritance = input.structure.recension_coverage?.inheritance;
+    if (!present || !source || source.target !== request.edition.id ||
+        source.source !== inheritance?.source_calendar ||
+        !inheritance.basis || massTextStatus(mass)?.scope === 'missal-formulary' ||
+        (mass.proper_source_paths || []).length || rows.some(row => row.sourceMass) ||
+        request.languages.ordinaryWitness || Object.keys(request.options.legitimate || {}).length) return null;
+    const referral = source.source !== mass.recension?.text_from
+      ? inheritedCommonReferral(mass, rows, input.structure, source.source) : null;
+    if (!referral && source.source !== mass.recension?.text_from) return null;
+    const allowed = [], withheld = [], excludedGroups = new Set();
+    for (const row of rows) {
+      const marker = Seating.appointmentApplicabilityOf(row.proper, request.edition.id);
+      const disposition = Seating.dispositionOf(row.proper);
+      if (!marker) {
+        allowed.push(row);
+        continue;
+      }
+      if (marker.source_edition !== source.source) return null;
+      if (disposition) excludedGroups.add(disposition.group);
+      withheld.push({id: properEventId(request.edition.id, mass.key, row.sourceIndex),
+        label: row.proper.name, basis: marker.basis,
+        ...(row.proper.source_comparison ? {sourceComparison: row.proper.source_comparison} : {}),
+        ...(row.proper.historical_sources?.length ? {historicalSources: row.proper.historical_sources} : {})});
+    }
+    if (!allowed.length || !withheld.length || allowed.some(row =>
+        excludedGroups.has(row.proper.ordinary_disposition?.group))) return null;
+    const seated = seatedEvents(mass, allowed, request, input.structure, null, request.entrance, {}, context, null);
+    if (!seated.events.length) return null;
+    // A citation or witness remains attributable even when a reader jumps
+    // straight to a section. The donor's row ordinal is not established here.
+    function attribute(event) {
+      event.sourceHooks.push({kind: 'recension-text-source', id: source.source});
+      (event.options || []).forEach(option => (option.events || []).forEach(attribute));
+    }
+    seated.events.forEach(attribute);
+    assertExplicitWitnesses(seated.events, request, input.structure);
+    const visible = new Set(seated.events.map(event => event.id));
+    const wanted = request.semanticLocation?.eventId;
+    const prefix = context.territory && 'territory/' + context.territory + '/';
+    if (wanted && !visible.has(wanted) && !(prefix && wanted.startsWith(prefix) && visible.has(wanted.slice(prefix.length)))) {
+      throw new Error('the explicit location is absent from the related-edition reading');
+    }
+    // The first following retained unit anchors a notice in the original order,
+    // including when that unit is an exclusive group with several source rows.
+    const units = seated.events.map(event => ({id: event.id, index: Math.min(...(event.kind === 'proper-choice'
+      ? event.options.flatMap(option => option.events.map(member => Number(member.id.split('/').pop())))
+      : [Number(event.id.split('/').pop())]))}));
+    withheld.forEach(row => {
+      row.beforeEventId = units.find(unit => unit.index > Number(row.id.split('/').pop()))?.id || null;
+    });
+    const members = new Set(seated.events.flatMap(event => event.kind === 'proper-choice'
+      ? event.options.flatMap(option => option.events.map(member => member.id)) : [event.id]));
+    const nativeOmissions = allowed.filter(row => row.proper.ordinary_disposition?.when &&
+      !members.has(properEventId(request.edition.id, mass.key, row.sourceIndex))).map(row => ({
+      id: properEventId(request.edition.id, mass.key, row.sourceIndex),
+      fact: row.proper.ordinary_disposition.when.fact, basis: row.proper.ordinary_disposition.basis
+    }));
+    const partial = {kind: 'related-edition-propers', sourceEdition: source.source,
+      targetEdition: source.target, basis: inheritance.basis,
+      ...(inheritance.source_edition ? {sourceLabel: inheritance.source_edition} : {}),
+      ...(referral ? {referral} : {}), ...(nativeOmissions.length ? {nativeOmissions} : {}), withheld};
+    return {partialReading: partial, events: seated.events, ordinaryUnresolved: [],
+      coverage: [Contract.coverage('supported', 'formulary:' + mass.key, 'partial',
+        [{kind: 'partial-recension', sourceCalendar: source.source}]),
+        Contract.coverage('unsupported', 'proper-appointment', null,
+          [{kind: 'unsupported-object', repositoryTerm: 'foreign-source-applicability', count: withheld.length}])],
+      unresolvedChoices: unresolvedCommonSetChoices(input.structure, mass, request)
+        .concat(appointmentChoices(seated.prepared, mass, request, input.structure),
+          alternativeChoices(seated.events), translationChoices(seated.events))};
+  }
+
+  function precedingDayService(mass, structure, branch, readable) {
+    const reference = mass.preceding_service;
+    if (!reference || !branch.settled || readable.state !== 'said' || branch.winner?.key !== mass.key) return null;
+    const target = structure.masses.find(row => row.key === reference.mass);
+    if (!target || target === mass || !reference.label || !reference.basis || !reference.form_id) {
+      throw new Error('The preceding service has no exact same-edition source target');
+    }
+    const forms = target.forms || [];
+    const form = forms.find(row => row.id === reference.form_id);
+    if ((!forms.length && reference.form_id !== 'main') || (forms.length && !form) ||
+        ordinaryFrame(target, form).applicability !== 'none') {
+      throw new Error('The preceding service must identify a separate ceremony outside the Mass Ordinary');
+    }
+    return {calendar: structure.calendar, mass: target.key, kind: target.kind, label: reference.label,
+      form: form ? form.id : null, basis: reference.basis};
+  }
+
+  function riteScriptureReading(mass, frame, events, edition) {
+    const status = massTextStatus(mass);
+    if (status?.state !== 'partial' || status.scope !== 'missal-formulary' ||
+        frame.applicability === 'full' || !events.length || !events.every(event =>
+          event.kind === 'proper' && event.selected?.kind === 'scripture')) return null;
+    const wholeVerseContext = events.some(event => event.selected.references.some(ref => /\d[a-d]\b/.test(ref)));
+    return {kind: 'rite-scripture', targetEdition: edition, basis: frame.basis, wholeVerseContext, withheld: []};
+  }
+
   function unavailableFormularyText(mass, frame, events) {
     const status = massTextStatus(mass);
     if (events.length || status?.scope !== 'missal-formulary' || status.state !== 'unavailable') return null;
@@ -2486,10 +2622,21 @@
         }}, input.ordinary
       );
     } catch (error) {
+      const reading = relatedProperReading(error, input, presentSourceGap, mass, properRows,
+        adaptedRequest, {date: derived.date, season: derived.season, territory: branch.option,
+          formId: formSelection.id || 'main', usageContext: {calendar: derived.calendar, entrance: 'day',
+            mass, branch, readable, formId: formSelection.id || 'main'}});
+      if (reading) return Object.assign({entrance: 'day', request, resolved,
+        calendarResult: {calendar: derived.calendar, date: derived.date, territory: branch.option,
+          winner: branch.winner && branch.winner.id || null, selectedBranch: branch.option, settled: branch.settled},
+        explicitAbsences: explicitAbsencesFor(branch, lectionary)}, reading,
+        {unresolvedChoices: choices.concat(reading.unresolvedChoices)});
       const source = presentationAppointmentSource(error, request, presentSourceGap);
       return unresolvedDayResult(request, derived.calendar, derived.date, branch, choices, { resolved, source });
     }
-    let events = withOrationGroups(
+    const riteReading = presentSourceGap && riteScriptureReading(mass, frame, seated.events, request.edition.id);
+    const preceding = presentSourceGap && precedingDayService(mass, input.structure, branch, readable);
+    let events = riteReading ? seated.events : withOrationGroups(
       seated.events, branch, readable, mass, adaptedRequest, input.structure, null, {
         season: derived.season, properRows: dedicationSelection ? properRows : null,
         unresolvedDedicationContext: !dedicationSelection && Model && Model.dedicationAnniversaryChoices({
@@ -2521,6 +2668,8 @@
       },
       resolved: resolved,
       ...(textGap ? {formularyGap: textGap} : {}),
+      ...(riteReading ? {partialReading: riteReading} : {}),
+      ...(preceding ? {precedingService: preceding} : {}),
       ...(orationSelection ? {orationSelection: orationSelection} : {}),
       ...(dedicationSelection ? {dedicationSelection: dedicationSelection} : {}),
       ...(januaryPrayers ? {januaryPrayers: januaryPrayers} : {}),
@@ -3170,6 +3319,10 @@
         }), {conditionFacts: input.conditionFacts, formId: formSelection.id || 'main'}, input.ordinary
       );
     } catch (error) {
+      const reading = relatedProperReading(error, input, presentSourceGap, mass, formSelection.rows,
+        request, {formId: formSelection.id || 'main'});
+      if (reading) return Object.assign({entrance: 'propers', request, resolved, calendarResult: null}, reading,
+        {unresolvedChoices: (request.unresolvedChoices || []).concat(reading.unresolvedChoices)});
       const source = presentationAppointmentSource(error, request, presentSourceGap);
       return Object.assign({
         entrance: 'propers', request: request, calendarResult: null, events: [],
@@ -3185,6 +3338,7 @@
     }) : seated.events;
     events = withProperRiteExecution(events, request, input.structure);
     assertExplicitWitnesses(events, request, input.structure);
+    const riteReading = presentSourceGap && riteScriptureReading(mass, frame, events, request.edition.id);
     const textGap = presentSourceGap && unavailableFormularyText(mass, frame, events);
     return {
       entrance: 'propers',
@@ -3192,6 +3346,7 @@
       calendarResult: null,
       resolved: resolved,
       ...(textGap ? {formularyGap: textGap} : {}),
+      ...(riteReading ? {partialReading: riteReading} : {}),
       events: events,
       ...(nameExecutionCoverage(events).occurrences ? {nameExecutionCoverage: nameExecutionCoverage(events)} : {}),
       ...(executionSourceCoverage(events).petitions ? {executionSourceCoverage: executionSourceCoverage(events)} : {}),

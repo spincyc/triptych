@@ -19,6 +19,7 @@ ROOT = Path(__file__).resolve().parents[1]
 TOOLS = ROOT / "tools"
 sys.path.insert(0, str(ROOT / "scripts"))
 
+import _calendars  # noqa: E402
 from _tooling import Example, print_json, with_examples  # noqa: E402
 from _missal_coverage import (  # noqa: E402
     validate_bounded_form_text_slots,
@@ -68,7 +69,7 @@ EXAMPLES = {
             (
                 "complete-missal completeness: unresolved",
                 "placement span: 2020-2120",
-                "roman-pre-1955: 8 represented celebrations (recension-delta); at least 5629 modeled text slots; 13/15 dimensions unresolved",
+                "Roman Missal, 1920 typical edition: 8 represented celebrations (recension-delta); at least 5629 modeled text slots; 13/15 dimensions unresolved",
                 "... 23 more lines",
             ),
         ),
@@ -1157,7 +1158,7 @@ def render_text(report: dict) -> None:
             for dimension in family[group].values()
         )
         print(
-            f"{family['calendar']}: {represented['count']} represented celebrations "
+            f"{_calendars.missal_name(family['calendar'])}: {represented['count']} represented celebrations "
             f"({represented['scope']}); at least {modeled} modeled text slots; "
             f"{unresolved_count}/15 dimensions unresolved"
         )

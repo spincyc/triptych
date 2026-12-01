@@ -280,11 +280,14 @@
    * celebration arrives rather than being inscribed, and it beat the day.
    */
   function borrowedFormularies(year, rubrics, isoDate, present) {
+    const indexed = indexedFerialFormularies(year, rubrics, isoDate);
     const holdsAMass = present.some(
-      (one) => !one.suppressedBy && !(one.basis && one.basis.nature === 'commemoration')
+      (one) => !one.suppressedBy && !(one.basis && one.basis.nature === 'commemoration') &&
+        !(rubrics.calendar === 'roman-pre-1955' && one.basis?.nature === 'additional-mass' &&
+          indexed.some(row => row.key === one.key))
     );
     if (holdsAMass) return [];
-    return indexedFerialFormularies(year, rubrics, isoDate);
+    return indexed;
   }
 
   function indexedFerialFormularies(year, rubrics, isoDate) {

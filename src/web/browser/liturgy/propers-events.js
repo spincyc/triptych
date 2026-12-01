@@ -208,7 +208,7 @@
       state: state, navigate: navigate,
       location: { kind: 'event', id: event.id }, focus: 'event',
       adapt: function (request) {
-        return window.LiturgyReaderStateAdapters.adaptPropers({ request: request,
+        return window.LiturgyReaderStateAdapters.adaptPropersReading({ request: request,
           structure: runtime.structure, ordinary: runtime.ordinary });
       },
       renderMember: function (member) {

@@ -658,7 +658,7 @@
       });
       // Keep manifest choices and the explicit missal visible after failure.
       T.fillSelect(missalSelect, (runtime.missals || []).map(function (row) {
-        return { value: row.id, label: row.label, title: row.edition || row.code || row.id };
+        return { value: row.id, label: row.label, title: T.missalLabel(row) };
       }));
       const asked = new URLSearchParams(root.location.hash.replace(/^#/, '')).get('missal');
       missalSelect.value = (runtime.missals || []).some(function (row) {
@@ -682,7 +682,7 @@
         return;
       }
       T.fillSelect(missalSelect, runtime.missals.map(function (row) {
-        return { value: row.id, label: row.label, title: row.edition || row.code || row.id };
+        return { value: row.id, label: row.label, title: T.missalLabel(row) };
       }));
       T.fillBibleSelect(bibleSelect, runtime.bibles);
       dateInput.value = state.civilDate;
@@ -1052,6 +1052,84 @@
       populate: populate, collectUpdates: collectUpdates });
   }
 
+  function precedingServiceHash(service, state) {
+    const query = new URLSearchParams({missal: service.calendar, type: service.kind, mass: service.mass,
+      bible: state.bible.id, orations: state.languages.orations, mode: 'read', ordinary: '0'});
+    if (service.form) query.set('form', service.form);
+    if (state.textDisplay) query.set('text-display', state.textDisplay);
+    if (state.scriptureCompanion) query.set('scripture-companion', state.scriptureCompanion.id);
+    return query.toString();
+  }
+
+  function partialReadingDescription(reading, editionName) {
+    if (reading.kind === 'rite-scripture') {
+      return 'These Scripture passages follow the appointments in this rite and use the selected Bible.' +
+        (reading.wholeVerseContext ? ' Where the printed reading starts or ends within a verse, the Bible gives the whole verse.' : '') +
+        ' The remaining prayers and ceremonies are not transcribed here.';
+    }
+    const referral = reading.referral ? 'This edition refers the formulary to ' + reading.referral.name + '. ' : '';
+    return referral + 'The following texts come through the ' + (reading.sourceLabel || editionName(reading.sourceEdition)) +
+      '. Their wording has not been fully compared with this edition. Sections whose use is uncertain are marked in place.';
+  }
+
+  function withheldPositions(reading) {
+    const groups = new Map();
+    for (const row of reading.withheld) {
+      if (!groups.has(row.beforeEventId)) groups.set(row.beforeEventId, []);
+      groups.get(row.beforeEventId).push(row);
+    }
+    return Array.from(groups, ([beforeEventId, rows]) => ({beforeEventId, rows,
+      label: rows.map(row => row.label).join(' · ')}));
+  }
+
+  function attachPartialReading(T, fragment, contents, result, mass, editionName, prefix) {
+    const reading = result.partialReading;
+    if (!reading) return;
+    const intro = T.el('section', 'candidate-choice');
+    intro.dataset.partialReading = reading.kind;
+    intro.appendChild(T.el('h2', null, reading.kind === 'rite-scripture' ? 'Scripture from this rite' : 'Partial formulary'));
+    intro.appendChild(T.el('p', null, partialReadingDescription(reading, editionName)));
+    const sources = T.el('details');
+    sources.appendChild(T.el('summary', null, 'Sources for these texts'));
+    if (reading.referral) sources.appendChild(T.el('p', null, reading.referral.citation + ' · ' + reading.referral.basis));
+    sources.appendChild(T.el('p', null, reading.basis));
+    for (const witness of T.missalWitnessLinks(mass, result.resolved.form)) {
+      const link = T.el('a', null, witness.edition_label + ' · ' + witness.locus);
+      link.href = witness.url;
+      const paragraph = T.el('p');
+      paragraph.appendChild(link);
+      sources.appendChild(paragraph);
+    }
+    intro.appendChild(sources);
+    fragment.prepend(intro);
+    for (const group of withheldPositions(reading)) {
+      const note = T.el('aside', 'candidate-choice-reason');
+      note.dataset.withheldPropers = group.rows.map(row => row.id).join(' ');
+      note.appendChild(T.el('strong', null, group.label));
+      note.appendChild(T.el('p', null, 'Use in this edition is unverified.'));
+      for (const row of group.rows) {
+        if (row.sourceComparison) {
+          const source = row.sourceComparison;
+          const link = T.el('a', null, source.proper + ' in ' + source.edition_short + ' · related Latin text');
+          link.href = 'index.html' + root.location.search + '#' + T.sourceComparisonHash(source, result.request.bible.id);
+          const paragraph = T.el('p'); paragraph.appendChild(link); note.appendChild(paragraph);
+        }
+        for (const witness of row.historicalSources || []) {
+          const passage = T.el('a', null, row.label + ' · ' + witness.edition_label);
+          passage.href = '../sources/index.html' + root.location.search + '#' + T.historicalPassageHash(witness);
+          const scan = T.el('a', null, witness.locus); scan.href = witness.url;
+          const paragraph = T.el('p'); paragraph.append(passage, ' · ', scan); note.appendChild(paragraph);
+        }
+      }
+      const details = T.el('details');
+      details.appendChild(T.el('summary', null, 'Appointment sources'));
+      for (const basis of new Set(group.rows.map(row => row.basis))) details.appendChild(T.el('p', null, basis));
+      note.appendChild(details);
+      const next = group.beforeEventId && contents.find(row => row.id === (prefix || '') + group.beforeEventId);
+      fragment.insertBefore(note, next ? next.element : null);
+    }
+  }
+
   function formularyGapSection(T, result, mass, id) {
     const gap = result.formularyGap;
     const section = T.el('section', 'candidate-choice');
@@ -1134,6 +1212,7 @@
     return {
       resolved: result.resolved,
       ...(result.formularyGap ? {formularyGap: result.formularyGap} : {}),
+      ...(result.partialReading ? {partialReading: result.partialReading} : {}),
       calendarResult: result.calendarResult,
       events: (result.events || []).map(function (event) {
         const projected = {
@@ -1179,6 +1258,7 @@
   return Object.freeze({ adaptProperChoiceRequest: adaptProperChoiceRequest, renderProperChoice: renderProperChoice,
     attachSourcePathChoices: attachSourcePathChoices, attachMemorialPrayers: attachMemorialPrayers,
     januaryPrayerChooser: januaryPrayerChooser, votiveChantChooser: votiveChantChooser,
+    partialReadingDescription, withheldPositions, attachPartialReading, precedingServiceHash,
     formularyGapSection: formularyGapSection, formularyGapDocument: formularyGapDocument, dayReadingSelector: dayReadingSelector, dayFormLabel: dayFormLabel, dayFormTitle: dayFormTitle, readableLabel: readableLabel,
     properChoiceRemovals: properChoiceRemovals, createDayDateControls: createDayDateControls,
     weekdayOrationControl: weekdayOrationControl, dedicationLocationControl: dedicationLocationControl,

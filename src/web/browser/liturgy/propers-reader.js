@@ -135,11 +135,11 @@
 
   function described(entry) {
     if (typeof entry === 'string') {
-      return { id: entry, label: T.titleCase(entry), edition: null, qualification: null };
+      return { id: entry, label: T.missalLabel(null), edition: null, qualification: null };
     }
     return {
       id: entry.id,
-      label: entry.edition_short || entry.label || entry.edition || T.titleCase(entry.id),
+      label: T.missalLabel(entry, true),
       edition: entry.edition || null,
       qualification: entry.edition_qualification || null
     };
@@ -213,7 +213,7 @@
 
   function editionName(id) {
     const row = missalRow(id);
-    return row && (row.edition || row.label) || id;
+    return T.missalLabel(row);
   }
 
   function formRow(mass, id) {
@@ -827,7 +827,7 @@
         fragments: held, state: state
       });
     } else {
-      if (missalMode) {
+      if (missalMode && !result.partialReading) {
         const frame = (result.coverage || []).find(function (row) {
           return row.scope === 'ordinary-frame:' + state.edition.id;
         });
@@ -872,6 +872,7 @@
       });
     });
     }
+    window.TriptychSourceChoiceControls.attachPartialReading(T, fragment, contents, result, mass, editionName);
     const votiveChooser = window.TriptychSourceChoiceControls.votiveChantChooser({T: T, mass: mass,
       state: state, bible: bible, structure: runtime.structure, load: load, bibles: runtime.bibles});
     if (votiveChooser) fragment.appendChild(votiveChooser);
@@ -933,7 +934,7 @@
         return rightsLabel(row.kind) + (row.act ? ' · Act-history station: ' + row.act : '');
       }).join(', ')
     ]);
-    const notice = coverageMessage(result, mass, runtime.structure);
+    const notice = result.partialReading ? null : coverageMessage(result, mass, runtime.structure);
     if (uncompiled) {
       coverageNotice.replaceChildren(...uncompiled.childNodes);
       if (notice) coverageNotice.appendChild(document.createTextNode(' ' + notice));
@@ -960,7 +961,7 @@
 
   function fillMissals(value) {
     T.fillSelect(missalSelect, runtime.missals.map(function (row) {
-      return { value: row.id, label: row.label, title: row.edition || row.id };
+      return { value: row.id, label: row.label, title: T.missalLabel(row) };
     }));
     if (value) missalSelect.value = value;
   }
@@ -1006,7 +1007,7 @@
         const request = Object.assign({}, current, { languages: languages });
         delete request.comparison;
         if (request.requestedMode === 'compare') request.requestedMode = 'read';
-        const probe = Adapters.adaptPropers({ request: request, structure: structure, ordinary: runtime.ordinary });
+        const probe = Adapters.adaptPropersReading({ request: request, structure: structure, ordinary: runtime.ordinary });
         report = T.summarizeCoverage(T.selectedCoverageUnits(probe, structure));
       } catch (_error) {
         return { deterministic: null, choices: [], held: [] };
@@ -1254,7 +1255,7 @@
     const selection = T.el('section', 'details-section');
     selection.appendChild(T.el('h3', null, 'Selection'));
     selection.appendChild(definitionList([
-      ['Missal', missal?.edition || missal?.label || state.edition.id],
+      ['Missal', T.missalLabel(missal)],
       ['Missal qualification', missal?.qualification],
       ['Formulary type', state.formulary && groupRow(state.formulary.type)?.label],
       ['Formulary', runtime.mass?.name || runtime.mass?.key],

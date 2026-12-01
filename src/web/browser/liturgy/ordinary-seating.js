@@ -634,6 +634,14 @@
       hymns = {creed: use ? use.creed : null};
       held.preface = use ? use.preface : null;
     }
+    const january = file.january_ordinary;
+    if (january && rite && file.calendar === 'roman-pre-1955' && rite.calendar === file.calendar &&
+        rite.formId === 'main' && Object.hasOwn(january.formularies, rite.mass)) {
+      const use = january.formularies[rite.mass];
+      hymns = Object.assign({}, hymns, {creed: use.creed});
+      if (Object.hasOwn(use, 'gloria')) hymns.gloria = use.gloria;
+      held.preface = use.preface;
+    }
     const lesson = lessonFrameFor(file, predicates && predicates['proper-rite-context']);
     Object.defineProperty(held, '__special', {value: specialMassFrame(file, predicates && predicates['proper-rite-context']), enumerable: false});
     Object.defineProperty(held, '__passion', {value: passionFor(file, predicates && predicates['proper-rite-context']), enumerable: false});
@@ -2324,6 +2332,7 @@
     slotOf: slotOf,
     usableSlotOf: usableSlotOf,
     dispositionOf: dispositionOf,
+    appointmentApplicabilityOf: appointmentApplicabilityOf,
     prepareProperAppointments: prepareProperAppointments,
     projectProperUsage: projectProperUsage,
     validateProperSeating: validateProperSeating,

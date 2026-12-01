@@ -324,6 +324,40 @@ async function click(cdp, selector) {
   })()`);
 }
 
+async function testPrecedingPalmService(cdp, base) {
+  const date = '2027-03-21';
+  const service = 'blessing-of-palms';
+  const control = 'a[data-preceding-service="blessing-of-palms"]';
+  for (const mode of ['read', 'missal']) {
+    await navigate(cdp, base, state({date, missal: 'roman-pre-1955', mode, ordinary: mode === 'missal' ? '1' : '0'}));
+    const host = await evaluate(cdp, `(() => ({
+      href: location.href, links: document.querySelectorAll('${control}').length,
+      label: document.querySelector('${control}')?.textContent.trim(),
+      candidates: [...document.querySelectorAll('#reader-formulary option, [data-choice-option], [data-day-appointment]')]
+        .map(node => node.value || node.dataset.dayAppointment)
+    }))()`);
+    assert.equal(host.links, 1, mode);
+    assert.equal(host.label, 'Open the preceding Blessing and Procession of Palms');
+    assert.ok(!host.candidates.includes(service));
+    await click(cdp, control);
+    await waitFor(cdp, `window.propersReaderDebug?.ready && propersReaderDebug.outcome === 'ready' &&
+      document.querySelector('#reader-document')?.getAttribute('aria-busy') === 'false'`, 'Palm service in Propers');
+    const destination = await evaluate(cdp, `(() => ({
+      href: location.href,
+      readings: [...document.querySelectorAll('#reader-document [data-semantic-event-id]')].map(node => node.dataset.semanticEventId)
+    }))()`);
+    const url = new URL(destination.href);
+    const fields = new URLSearchParams(url.hash.slice(1));
+    assert.equal(url.searchParams.get('data'), DATA);
+    assert.deepEqual([fields.get('missal'), fields.get('type'), fields.get('mass'), fields.get('mode')],
+      ['roman-pre-1955', 'seasonal', service, 'read']);
+    assert.deepEqual(destination.readings, ['proper/roman-pre-1955/blessing-of-palms/001', 'proper/roman-pre-1955/blessing-of-palms/002']);
+    await evaluate(cdp, 'history.back(); true');
+    await waitFor(cdp, `location.href === ${JSON.stringify(host.href)} && window.dayReaderDebug?.ready &&
+      document.querySelectorAll('${control}').length === 1`, 'return to Palm Sunday Mass');
+  }
+}
+
 async function testCalendarChoices(cdp, base) {
   const cases = [
     ['2026-08-07', [
@@ -1051,6 +1085,7 @@ async function main() {
       cdp.send('Page.enable'), cdp.send('Runtime.enable'),
       cdp.send('Accessibility.enable')
     ]);
+    await testPrecedingPalmService(cdp, base);
     await testCalendarChoices(cdp, base);
     await testMemorialPrayerSources(cdp, base);
     await testProperForms(cdp, base);
@@ -1064,7 +1099,7 @@ async function main() {
     process.stdout.write(JSON.stringify({
       status: 'pass',
       assertions: [
-        'calendar-formulary-choices', 'proper-form-choices', 'cold-read-validation',
+        'preceding-palm-service', 'calendar-formulary-choices', 'proper-form-choices', 'cold-read-validation',
         'memorial-prayer-sources', 'multiple-ordinary-groups', 'conditioned-ordinary-groups', 'dismissal-forms', 'translation-witness-choices',
         'semantic-location-contract', 'study-mode-contract'
       ].map((name) => ({ name, status: 'pass' }))

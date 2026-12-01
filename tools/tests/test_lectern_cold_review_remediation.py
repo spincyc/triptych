@@ -255,13 +255,10 @@ class ColdReviewIntegrationTests(unittest.IsolatedAsyncioTestCase):
             await self.settle(app, pilot)
             row, = day.source_rows()
             self.assertEqual(row["resolved"]["standing"], "additional")
-            self.assertEqual(row["formularyGap"]["kind"], "source-applicability")
-            self.assertFalse(row["events"])
+            self.assertEqual(row["resolved"]["formulary"], "rogation-mass")
+            self.assertIn("Epistle", [event["slot"] for event in row["events"]])
+            self.assertIn("Gospel", [event["slot"] for event in row["events"]])
             self.assertIn("Additional Mass", _text(app, styles=False))
-            await pilot.press("d")
-            await self.settle(app, pilot)
-            self.assertIn(row["formularyGap"]["source"]["basis"], app.screen.body.plain)
-            await pilot.press("escape")
             await pilot.press("s")
             listing = app.screen.query_one(OptionList)
             index = next(i for i, (_, label) in enumerate(app.screen.options)
@@ -270,6 +267,103 @@ class ColdReviewIntegrationTests(unittest.IsolatedAsyncioTestCase):
             await pilot.press("enter")
             await self.settle(app, pilot)
             self.assertIsNone(day.source_rows()[0]["resolved"])
+
+    async def test_palm_sunday_opens_the_blessing_and_returns_to_the_same_dated_mass(self) -> None:
+        from lectern.app import TriptychApp
+
+        app = TriptychApp(start="day", intent={"calendar": "roman-pre-1955", "date": "2027-03-21"})
+        async with app.run_test(size=(100, 28)) as pilot:
+            await self.settle(app, pilot)
+            day = app.current()
+            initial, = day.source_rows()
+            self.assertEqual(initial["resolved"]["formulary"], "palm-sunday")
+            self.assertEqual(initial["precedingService"]["mass"], "blessing-of-palms")
+            self.assertNotIn("blessing-of-palms", [offer["key"] for offer in initial["branch"]["readable"]])
+            self.assertIn("Open the preceding Blessing and Procession of Palms", app.query_one("#day-text-a").content.plain)
+            await pilot.press("P")
+            await self.settle(app, pilot)
+            self.assertEqual(app.current().view["key"], "blessing-of-palms")
+            self.assertEqual(len(app.current().view["events"]), 2)
+            self.assertTrue(app.current().return_from_day)
+            await pilot.press("1")
+            await self.settle(app, pilot)
+            self.assertIs(app.current(), day)
+            self.assertEqual(day.date.isoformat(), "2027-03-21")
+            self.assertEqual(day.source_rows()[0]["resolved"]["formulary"], "palm-sunday")
+
+    async def test_earlier_dated_referral_names_the_common_and_keeps_its_disputed_appointments_in_study(self) -> None:
+        from lectern.app import TriptychApp
+
+        key = "comm-s-hygini-papae-martyris"
+        app = TriptychApp(start="day", intent={"calendar": "roman-pre-1955", "date": "2027-01-11", "mass": key})
+        async with app.run_test(size=(100, 28)) as pilot:
+            await self.settle(app, pilot)
+            row, = app.current().source_rows()
+            self.assertEqual(row["resolved"]["standing"], "commemorated")
+            partial = row["partialReading"]
+            self.assertEqual(partial["kind"], "related-edition-propers")
+            self.assertEqual(partial["sourceEdition"], "roman-1962")
+            self.assertEqual(partial["referral"]["mass"], "commune-unius-martyris-1")
+            self.assertIn(partial["referral"]["name"], partial["description"])
+            ids = {event["id"] for event in row["events"]}
+            self.assertTrue(ids)
+            self.assertTrue(partial["withheld"])
+            self.assertTrue(all(position["id"] not in ids for position in partial["withheld"]))
+            await pilot.press("d")
+            await self.settle(app, pilot)
+            self.assertIn(partial["withheld"][0]["basis"], app.screen.body.plain)
+            self.assertIn(partial["referral"]["citation"], app.screen.body.plain)
+
+    async def test_related_latin_readings_open_the_exact_donor_or_historical_passage(self) -> None:
+        from textual.widgets import OptionList
+        from lectern.app import TriptychApp
+
+        async def choose(app, pilot, predicate):
+            index = next(i for i, (value, label) in enumerate(app.screen.options) if predicate(value, str(label)))
+            listing = app.screen.query_one(OptionList)
+            listing.highlighted = listing.get_option_index(str(index))
+            await pilot.press("enter")
+            await self.settle(app, pilot)
+
+        samples = [("exaltatione-s-crucis", "Communion", "proper/roman-1962/exaltatione-s-crucis/009"),
+                   ("commune-confessoris-pontificis-1", "Alleluia (Tempore paschali)",
+                    "proper-choice/roman-1962/commune-confessoris-pontificis-1/main/confessoris-pontificis-1-post-epistle"),
+                   ("lent-3-thursday", "Introit", None)]
+        for key, role, location in samples:
+            with self.subTest(key=key):
+                app = TriptychApp(start="propers", intent={"calendar": "roman-pre-1955", "mass": key, "orations": "la"})
+                async with app.run_test(size=(100, 28)) as pilot:
+                    await self.settle(app, pilot)
+                    initial = app.current().view
+                    if location and location.startswith("proper-choice"):
+                        self.assertTrue(any(row["label"] == role and row.get("sourceComparison")
+                                            for row in initial["partialReading"]["withheld"]))
+                    if not location:
+                        witness = next(link for link in initial["missalWitnessLinks"] if link.get("passage_id"))
+                        await pilot.press("ctrl+o")
+                        await self.settle(app, pilot)
+                        if app.screen.__class__.__name__ == "Pick":
+                            await choose(app, pilot, lambda _value, label: witness["locus"] in label)
+                        self.assertEqual(app.screen.url, witness["url"])
+                        await pilot.press("escape")
+                    await pilot.press(",")
+                    await choose(app, pilot, lambda value, label: value == "related_readings")
+                    if app.screen.__class__.__name__ == "Pick":
+                        await choose(app, pilot, lambda _value, label: label.startswith(role + " · ") and
+                                     ("related Latin text" if location else "historical text") in label)
+                    if location:
+                        view = app.current().view
+                        self.assertEqual(view["calendar"], "roman-1962")
+                        self.assertEqual(view["state"]["orations"], "la")
+                        event = next(e for e in view["events"] if e["id"] == location)
+                        if location.startswith("proper-choice"):
+                            self.assertEqual(event["selection"]["option"], "paschal")
+                        else:
+                            self.assertEqual(event["slot"], role)
+                    else:
+                        self.assertEqual(app.current().surface_id(), "sources")
+                        self.assertIn("lent", str(app.current().passage).lower())
+                        self.assertIn("mame", str(app.current().passage).lower())
 
     async def test_ordinary_picker_follows_each_territory_and_requires_a_mass_ordinary(self) -> None:
         from textual.widgets import OptionList
@@ -344,7 +438,7 @@ class ColdReviewIntegrationTests(unittest.IsolatedAsyncioTestCase):
                             self.assertIsInstance(app.screen, MissalSource)
                             self.assertEqual(app.screen.url, link)
 
-    async def test_standalone_source_gap_keeps_its_witness_and_shares_the_exact_formulary(self) -> None:
+    async def test_partial_rite_reads_its_scripture_and_shares_the_exact_formulary(self) -> None:
         from lectern import bridge
         from lectern.app import TriptychApp
         from lectern.snapshot import _text
@@ -355,19 +449,22 @@ class ColdReviewIntegrationTests(unittest.IsolatedAsyncioTestCase):
         async with app.run_test(size=(100, 28)) as pilot:
             await self.settle(app, pilot)
             view = app.current().view
-            self.assertEqual(view["formularyGap"]["kind"], "formulary-text")
-            self.assertFalse(view["events"])
-            self.assertIn("Text unavailable for this rite", _text(app, styles=False))
+            partial = view["partialReading"]
+            self.assertEqual(partial["kind"], "rite-scripture")
+            self.assertEqual([event["slot"] for event in view["events"]], ["Epistle", "Gospel"])
+            self.assertTrue(all(event["selected"]["kind"] == "scripture" for event in view["events"]))
+            self.assertIn("Scripture from this rite", _text(app, styles=False))
             content = app.query_one("#propers-text").content
-            basis = view["formularyGap"]["basis"]
+            basis = partial["basis"]
             self.assertNotIn(basis, content.plain)
-            self.assertTrue(view["missalWitnessLinks"])
-            for link in view["missalWitnessLinks"]:
-                self.assertIn(link["locus"], content.plain)
-                self.assertTrue(any(link["url"] in str(span.style) for span in content.spans))
+            opening = next(link for link in view["missalWitnessLinks"] if link.get("rite_opening"))
+            self.assertIn(opening["locus"], content.plain)
+            self.assertTrue(any(opening["url"] in str(span.style) for span in content.spans))
             await pilot.press("d")
             await self.settle(app, pilot)
             self.assertIn(basis, app.screen.body.plain)
+            for link in view["missalWitnessLinks"]:
+                self.assertIn(link["locus"], app.screen.body.plain)
             route = bridge.call("liturgy", "readerUrl", "propers", calendar, mass, {}, None)
             intent = bridge.call("liturgy", "openReaderLink", route, "propers")["intent"]
             self.assertEqual((intent["calendar"], intent["mass"]), (calendar, mass))

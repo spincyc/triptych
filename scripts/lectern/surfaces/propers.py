@@ -25,7 +25,7 @@ _YEAR_RE = re.compile(r"\b(1\d{3}|2\d{3})\b")
 def _missal_chip(short: str) -> str:
     """Compact §10 year chip (`1962`, `2008`, `1920`) so pills always fit on one line."""
     match = _YEAR_RE.search(short or "")
-    return match.group(1) if match else (short or "").split()[0]
+    return match.group(1) if match else (short or "Missal").split()[0]
 
 
 def _ordinary_lang_label(entry: dict) -> str:
@@ -348,7 +348,7 @@ class Propers(MissalSurface):
     def _update_status(self, catalogue: dict, query: str) -> None:
         rows = catalogue["rows"]
         status = self.query_one("#propers-status", Static)
-        edition = catalogue.get("short") or self.calendar
+        edition = catalogue.get("short") or catalogue.get("edition") or "Missal edition"
         compact = self.has_class("short") or self.has_class("compact")
         if query.strip() and not self.shown:
             status.update(Ink()(f"No formulary in {edition} matches {query!r}. The search covers {SEARCHED}; "
@@ -413,7 +413,7 @@ class Propers(MissalSurface):
             listing.highlighted = next((index for index in range(listing.option_count)
                                         if not listing.get_option_at_index(index).disabled), None)
         self._update_status(catalogue, query)
-        edition = catalogue.get("short") or self.calendar
+        edition = catalogue.get("short") or catalogue.get("edition") or "Missal edition"
         self.query_one("#propers-list-box", Panel).retitle(f"Formularies · {edition}")
 
     def highlight_reading(self) -> bool:
@@ -588,7 +588,7 @@ class Propers(MissalSurface):
         ink.line(" · ".join(ribbon), "$text-muted")
         ink.line("─" * rule_w, "$rule")
 
-        if configured and mass.get("recension"):
+        if configured and mass.get("recension") and not view.get("partialReading"):
             ink.line(mass["recension"], "italic $warning")
         if view.get("formularyGap"):
             missal.formulary_gap(ink, view)
@@ -602,11 +602,12 @@ class Propers(MissalSurface):
         if not compared:
             missal.choices(ink, view)
         notice = view.get("notice") or ""
-        if notice and not configured:
+        if notice and not configured and not view.get("partialReading"):
             complete = missal.is_complete_notice(notice, recension=mass.get("recension"))
             style = "italic $text-muted" if complete else "italic $warning"
             ink.line(missal.format_coverage_notice(notice), style)
-        if not configured and not view.get("formularyGap") and state.get("ordinary") and (view.get("ordinary") or {}).get("advisory"):
+        if (not configured and not view.get("formularyGap") and not view.get("partialReading") and
+                state.get("ordinary") and (view.get("ordinary") or {}).get("advisory")):
             ink.line(view["ordinary"]["advisory"], "italic $text-muted")
         self.navigation.begin((view["calendar"], view["key"], state.get("form")), box, text)
         if compared:
@@ -636,6 +637,7 @@ class Propers(MissalSurface):
                 if not path.get("beforeEventId"):
                     missal.blocks(ink, path["blocks"], accent="$propers-color", pair_width=pair_w)
             for event in view.get("events") or []:
+                missal.withheld_positions(ink, view, event["id"])
                 if not self.rubrics and (event.get("element") or {}).get("kind") == "rubric":
                     continue
                 for path in view.get("sourcePaths") or []:
@@ -645,6 +647,7 @@ class Propers(MissalSurface):
                     label = missal.event_label(event, indent_children=bool(state.get("ordinary")))
                     self.navigation.mark(event["id"], label, ink)
                 missal.events(ink, {**view, "events": [event]}, rubrics=self.rubrics, accent="$propers-color")
+            missal.withheld_positions(ink, view, None)
         text.update(ink.content())
         if self.pending_source_role:
             locations = [event["id"] for event in view.get("events", [])

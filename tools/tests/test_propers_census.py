@@ -163,6 +163,8 @@ class CountingKeyTests(unittest.TestCase):
         # ferial Oratio super populum owners below, admitted with their Latin
         # and historical English by workflows/reviews/missal-reader-resume-
         # 2026-11-12/ferial-three/evidence/root-source-admission-original.json.
+        # Subsequent calendar-source revisions 79ce1bc506 through 7f90fc376a
+        # add fifty-nine roles across these sections, including the new Holy Week courses.
         ferial_three = {
             (mass["key"], proper["name"])
             for section in document["sections"].values()
@@ -183,19 +185,19 @@ class CountingKeyTests(unittest.TestCase):
                 for row in counted["sections"]
             },
             {
-                "seasonal": (128, 1427),
-                "christological": (8, 99),
-                "marian": (18, 163),
-                "sanctoral": (307, 1685),
+                "seasonal": (128, 1440),
+                "christological": (8, 103),
+                "marian": (18, 169),
+                "sanctoral": (307, 1721),
                 "common": (30, 382),
             },
         )
         self.assertEqual(counted["masses"], 491)
-        self.assertEqual(counted["propers"], 3756)
-        self.assertEqual(counted["substantive_propers"], 3756)
-        self.assertEqual(counted["propers_in_forms"], 211)
-        self.assertEqual(counted["scripture_bearing_propers"], 2270)
-        self.assertEqual(counted["slot_names"], 128)
+        self.assertEqual(counted["propers"], 3815)
+        self.assertEqual(counted["substantive_propers"], 3815)
+        self.assertEqual(counted["propers_in_forms"], 214)
+        self.assertEqual(counted["scripture_bearing_propers"], 2296)
+        self.assertEqual(counted["slot_names"], 143)
 
 
 class RankCensusTests(unittest.TestCase):
@@ -544,13 +546,13 @@ class EnglishCoverageTests(unittest.TestCase):
             ["roman-1962", "roman-pre-1955"],
         )
         self.assertTrue(rows["roman-pre-1955"]["translation_ledger_inherited"])
-        # 49 + the eight Queenship records the child recension removes
-        # (3cd718395); the accepted receipt workflows/reviews/missal-reader-
-        # completion-2026-10-26/source-review-final-source180-presentation-v2.json
-        # records 57.
-        self.assertEqual(
-            rows["roman-pre-1955"]["inherited_inapplicable_records"], 57
-        )
+        # Compare against the child's explicitly excluded parent coordinates.
+        child = ROOT / "src/sources/inventories/roman-pre-1955-proper-translations-v1.toml"
+        exclusions = tomllib.loads(child.read_text())["inherited_inapplicable"]
+        identities = {(r["record"], r["mass"], r["form_id"], r["proper"], r["cycle"], r["occurrence"])
+                      for r in exclusions}
+        self.assertEqual(len(identities), len(exclusions))
+        self.assertEqual(rows["roman-pre-1955"]["inherited_inapplicable_records"], len(identities))
 
     def test_translation_ledger_inheritance_follows_a_recension_chain(self) -> None:
         """A future middle recension must not cut its descendant off."""
@@ -1053,6 +1055,27 @@ class EnglishCoverageTests(unittest.TestCase):
             {(row["mass"], row["form_id"], row["proper"], row["cycle"], row["occurrence"])
              for row in expected},
         )
+        # Independently checked historical text artifacts identify their own
+        # form, role and occurrence. The three Easter Vigil texts entered in
+        # f5dcef1a7a, and the later 1962 source work added the Lasance cohorts.
+        lasance = ROOT / "src/sources/works/francis-xavier-lasance/the-new-roman-missal/editions"
+        artifacts = [
+            lasance / "1946-benziger-revised-1945/artifacts/coldrev-1962-propers-lasance-en",
+            lasance / "1946-benziger-revised-1945/artifacts/coldrev-1962-vigil-nativity-alleluia-en",
+            lasance / "benziger-revised-1945/artifacts/christmas-dawn-anastasia-9a76172a",
+            lasance / "benziger-revised-1945/artifacts/sanctoral-feast-chants-5a7d805f",
+            lasance / "benziger-revised-1945/artifacts/sanctoral-feast-chants-f01bd2d6",
+            ROOT / "src/sources/works/alexander-mazzinelli/the-office-of-holy-week/editions/baltimore-kelly-piet-1870/artifacts/vigil-en-2183a8b6",
+        ]
+        for folder in artifacts:
+            record = tomllib.loads((folder / "artifact.toml").read_text())
+            with (ROOT / record["path"]).open(encoding="utf-8") as stream:
+                attested = [(row["mass"], row["form_id"], row["proper"], row.get("cycle", "all"),
+                             int(row.get("occurrence", 1))) for row in csv.DictReader(stream, delimiter="\t")]
+            bound = [r for r in document["entries"] if r.get("publication_artifact_id") == record["id"]]
+            self.assertCountEqual([(r["mass"], r["form_id"], r["proper"], r["cycle"], r["occurrence"])
+                                   for r in bound], attested, record["id"])
+            expected += bound
         self.assertEqual(
             {
                 (

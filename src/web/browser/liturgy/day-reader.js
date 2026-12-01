@@ -185,7 +185,7 @@
   /** The recension caveat the Propers entrance states for the same structure. */
   function recensionFor(result) {
     return runtime.structure && T.recensionContext(runtime.structure, resultMass(result),
-      function (id) { const row = missalRow(id); return row && (row.edition || row.label) || id; });
+      function (id) { const row = missalRow(id); return T.missalLabel(row); });
   }
 
   function withRecensionNotice(result, text) {
@@ -209,6 +209,8 @@
       resolved: result.resolved,
       calendarResult: result.calendarResult,
       formularyGap: result.formularyGap || null,
+      ...(result.partialReading ? {partialReading: result.partialReading} : {}),
+      ...(result.precedingService ? {precedingService: result.precedingService} : {}),
       events: (result.events || []).map(function (event) {
         const projected = {
           id: event.id,
@@ -402,7 +404,7 @@
     }).map(function (row) {
       return {
         id: row.calendar,
-        label: row.edition_short || row.edition || T.titleCase(row.calendar),
+        label: T.missalLabel(row, true),
         edition: row.edition || null,
         qualification: offered[row.calendar].edition_qualification || null,
         code: row.code || null
@@ -691,7 +693,7 @@
     selection.appendChild(T.el('h3', null, 'Selection'));
     selection.appendChild(definitionList([
       ['Date', state.civilDate],
-      ['Missal', missal && (missal.edition || missal.label) || state.edition.id],
+      ['Missal', T.missalLabel(missal)],
       ['Missal qualification', missal && missal.qualification],
       ['Territorial result', runtime.branches.length > 1
         ? runtime.branches.map(function (row) { return row.branch.option; }).join('; ')
@@ -930,6 +932,7 @@
 
   function materialCoverageMessage(result) {
     const rows = (result && result.coverage) || [];
+    if (result.partialReading) return null;
     if (rows.every(function (row) {
       return row.state === 'supported' && row.completeness === 'complete';
     }) && !(result.unresolvedChoices || []).length) return null;
@@ -1340,7 +1343,7 @@
       const languages = Object.assign({}, branchState.languages);
       delete languages.translationWitness;
       const witnessless = Object.assign({}, branchState, { languages: languages });
-      const probe = Adapters.adaptDay({
+      const probe = Adapters.adaptDayReading({
         request: witnessless,
         derived: derived,
         rubrics: rubrics || runtime.rubrics,
@@ -1369,7 +1372,7 @@
     (derived.options || []).forEach(function (branch) {
       try {
         const branchState = Adapters.dayBranchRequest(state, branch, derived.options);
-        const result = Adapters.adaptDay({
+        const result = Adapters.adaptDayReading({
           rubrics: rubrics || runtime.rubrics,
           request: branchState,
           derived: derived,
@@ -1626,7 +1629,7 @@
       ? T.titleCase(String(branch.option).replace(/-/g, ' ')) : null;
 
     const uncompiled = T.massIsUncompiled(mass) ? T.uncompiledNote(mass) : null;
-    if (state.options.ordinary) {
+    if (state.options.ordinary && !result.partialReading) {
       const hasOrdinaryFrame = (result.events || []).some(function (event) {
         return event.kind === 'ordinary-section' || event.kind === 'ordinary-element';
       });
@@ -1691,7 +1694,7 @@
     Shell.attachSourcePathChoices({ T: T, root: documentFragment, result: result,
       state: state, prefix: prefix, navigate: navigate,
       adapt: function (request) {
-        return Adapters.adaptDay({ request: request, derived: runtime.derived,
+        return Adapters.adaptDayReading({ request: request, derived: runtime.derived,
           rubrics: runtime.rubrics,
           structure: structure, ordinary: ordinary });
       }
@@ -1707,13 +1710,33 @@
       documentFragment.prepend(choice);
     }
 
+    window.TriptychSourceChoiceControls.attachPartialReading(T, documentFragment, contents, result, mass,
+      id => T.missalLabel(missalRow(id)), prefix);
     const selector = window.TriptychSourceChoiceControls.dayReadingSelector(
       T, branch, mass, result.resolved,
       (key, form) => readDaySelection(branch, key, form)
     );
+    if (state.selectedReadableFormulary && result.resolved.standing !== 'said' &&
+        !(branch.readable || []).some(entry => entry.state === 'said')) {
+      const back = T.el('button', 'candidate-choice-apply', 'Return to the calendar day');
+      back.type = 'button';
+      back.addEventListener('click', () => readDaySelection(branch, null, null));
+      if (selector) selector.appendChild(back);
+      else documentFragment.prepend(back);
+    }
+    if (result.precedingService) {
+      const service = result.precedingService;
+      const link = T.el('a', null, 'Open the preceding ' + service.label);
+      link.dataset.precedingService = service.mass;
+      link.href = 'index.html' + window.location.search + '#' +
+        window.TriptychSourceChoiceControls.precedingServiceHash(service, state);
+      const line = T.el('p', 'missal-rite-source');
+      line.appendChild(link);
+      documentFragment.prepend(line);
+    }
     if (selector) documentFragment.prepend(selector);
 
-    const notice = coverageMessage(result);
+    const notice = result.partialReading ? null : coverageMessage(result);
     return {
       branch: branch,
       result: result,
@@ -1859,8 +1882,8 @@
         : uncompiled[0].textContent);
       coverageNotice.hidden = false;
     } else {
-      const notice = withRecensionNotice(firstResult, notices.length
-        ? Array.from(new Set(notices)).join(' ') : '');
+      const branchNotices = Array.from(new Set(notices)).join(' ');
+      const notice = firstResult?.partialReading ? branchNotices : withRecensionNotice(firstResult, branchNotices);
       coverageNotice.textContent = notice;
       coverageNotice.hidden = !notice;
     }
@@ -2063,7 +2086,7 @@
       label: T.properChoiceLabel(event), state: state, navigate: navigate,
       location: location, focus: { kind: 'proper-choice-result', event: location.id },
       adapt: function (request) {
-        return Adapters.adaptDay({ request: request, derived: runtime.derived,
+        return Adapters.adaptDayReading({ request: request, derived: runtime.derived,
           rubrics: runtime.rubrics,
           structure: structure, ordinary: runtime.ordinary });
       },

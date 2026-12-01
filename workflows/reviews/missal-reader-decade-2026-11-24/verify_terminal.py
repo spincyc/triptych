@@ -3,6 +3,7 @@
 import argparse
 from collections import Counter
 from datetime import date
+from functools import cache
 import json
 from pathlib import Path
 import statistics
@@ -123,7 +124,13 @@ def check_roman_creed(events, totals):
     totals["creed_included" if admitted[0] else "creed_omitted"] += 1
 
 
-def inspect_day(process, calendar, day, missal, totals, timings):
+@cache
+def mass_source(directory, calendar, key):
+    file = Path(directory) / "structure" / "propers" / "mass" / calendar / (key + ".json")
+    return json.loads(file.read_text())["mass"]
+
+
+def inspect_day(process, calendar, day, missal, totals, timings, directory):
     base = {"ordinary": missal, "ordinaryLang": "en", "orations": "en",
             "textDisplay": "latin-and-selected", "bible": "douay-rheims"}
     pending, visited, displayed = [{}], set(), set()
@@ -200,6 +207,55 @@ def inspect_day(process, calendar, day, missal, totals, timings):
             totals["readable_appointments"] += 1
             if not row["events"] or key != row["mass"]["key"]:
                 raise ValueError(f"{key}: missing reading or conflicting source owner")
+            if calendar == "roman-pre-1955" and key == "palm-sunday" and standing == "said":
+                service = row.get("precedingService") or {}
+                if service.get("mass") != "blessing-of-palms" or f"Open the preceding {service.get('label')}" not in text:
+                    raise ValueError("Palm Sunday lacks its separate preceding service")
+                if any(r["key"] == "blessing-of-palms" for r in row["branch"]["readable"]):
+                    raise ValueError("the blessing was introduced as an alternative Mass")
+                totals["preceding_services"] += 1
+            partial = row.get("partialReading")
+            if partial:
+                totals[partial["kind"]] += 1
+                mass = mass_source(directory, calendar, key)
+                source = [(f"proper/{calendar}/{key}/{i:03d}", proper) for i, proper in enumerate(mass["propers"], 1)
+                          if proper["form_id"] == form and proper["name"] != "Placeholder"]
+                if partial["description"] not in text:
+                    raise ValueError(f"{key}: partial reading description missing")
+                if partial["kind"] == "related-edition-propers":
+                    withheld = [(i, p) for i, p in source if p.get("appointment_applicability")]
+                    if [(one["id"], one["label"], one["basis"]) for one in partial["withheld"]] != [
+                            (i, p["name"], p["appointment_applicability"]["basis"]) for i, p in withheld]:
+                        raise ValueError(f"{key}: foreign positions differ from source")
+                    if any(group["label"] not in text for group in partial["positions"]):
+                        raise ValueError(f"{key}: a disputed position is missing from the reading")
+                    members = [i for event in row["events"] for i in (
+                        [member["id"] for option in event["options"] for member in option["members"]]
+                        if event["kind"] == "proper-choice" else [event["id"]])]
+                    native_omissions = set()
+                    source_rows = dict(source)
+                    for omission in partial.get("nativeOmissions", []):
+                        proper = source_rows[omission["id"]]
+                        disposition = proper.get("ordinary_disposition") or {}
+                        if (proper.get("appointment_applicability") or (disposition.get("when") or {}).get("fact") != omission["fact"]
+                                or disposition.get("basis") != omission["basis"]):
+                            raise ValueError(f"{key}: unsubstantiated native omission")
+                        native_omissions.add(omission["id"])
+                    if sorted(members) != sorted(i for i, p in source if not p.get("appointment_applicability") and i not in native_omissions):
+                        raise ValueError(f"{key}: related reading lost or admitted a source position")
+                    totals["related_positions"] += len(members)
+                    totals["withheld_positions"] += len(withheld)
+                    for i, proper in source:
+                        if i in members:
+                            if proper["source"] == "scripture" and proper.get("citations"):
+                                totals["related_scripture_positions"] += 1
+                            elif any(t.get("text") and t["lang"] == "en" for t in proper.get("translations") or []):
+                                totals["related_english_text_positions"] += 1
+                elif partial["kind"] != "rite-scripture" or mass["text_status"]["state"] != "partial" or any(
+                        p["source"] != "scripture" for _, p in source):
+                    raise ValueError(f"{key}: unsubstantiated rite extracts")
+                else:
+                    totals["rite_scripture_positions"] += len(source)
             if calendar == "roman-1962" and missal:
                 check_roman_creed(row["events"], totals)
             for event in row["events"]:
@@ -232,7 +288,7 @@ def main():
             for day, expected in plan.items():
                 wanted = set(map(tuple, expected))
                 try:
-                    seen = inspect_day(process, args.calendar, day, args.mode == "missal", counts, timings)
+                    seen = inspect_day(process, args.calendar, day, args.mode == "missal", counts, timings, directory)
                 except (ValueError, KeyError) as error:
                     errors.append({"date": day, "error": str(error)})
                     seen = set()

@@ -50,7 +50,7 @@
       results: root.document.getElementById('proper-search-results'),
       edition: function () { return missal.value; },
       editionLabel: function (id) {
-        const row = input.missalRow(id); return row && row.label || id;
+        const row = input.missalRow(id); return root.Triptych.missalLabel(row, true);
       },
       structure: structure,
       recension: function (id) {

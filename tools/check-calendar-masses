@@ -42,6 +42,7 @@ from _calendars import (
     designated_identity,
     load_document,
     mass_index,
+    preceding_services,
     partition,
     proper_family,
     read_yaml,
@@ -326,6 +327,7 @@ MASS_FIELDS = frozenset(
         "notes",
         "ordinary_frame",
         "ordinary_appointments",
+        "preceding_service",
         "propers",
         PROPER_SOURCE_PATHS,
         "rank",
@@ -2816,6 +2818,10 @@ def check_file(path: Path, problems: list[str]) -> dict[str, int]:
                 check_proper(f"{path}/replaced_chant_groups[{i}]", replacement.get("proper"), problems,
                              calendar=calendar)
     effective_masses = mass_index(effective)
+    try:
+        preceding_services(effective_masses, calendar)
+    except ValueError as error:
+        problems.append(f"{path}: {error}")
     for index, (section_kind, entry) in enumerate(masses):
         scoped: list[str] = []
         checked = entry

@@ -1,5 +1,6 @@
 """Finite qualified rights basis rejects changed authority and scope."""
 import copy
+import dataclasses
 import importlib.util
 import json
 from pathlib import Path
@@ -224,6 +225,12 @@ class QualifiedIntegrationTests(unittest.TestCase):
                 dest=root/artifact["path"];dest.parent.mkdir(parents=True,exist_ok=True)
                 dest.write_bytes((ROOT/artifact["path"]).read_bytes())
             library=copy.copy(self.library);library.root=root
+            # The cache fingerprints these independent roots as well as the
+            # permission files. Concurrent work in the checkout is outside this fixture.
+            library.source_root = root / "src/sources"
+            library.publication_roots = []
+            library.records = {key: dataclasses.replace(record, path=root / record.path.relative_to(ROOT))
+                               for key, record in self.library.records.items()}
             def qualified_readings(corpus):
                 return [passage["reading"] for work in corpus for edition in work["editions"]
                         for passage in edition["passages"] if passage["id"] in {s["source_id"] for s in Q.SCOPES}]

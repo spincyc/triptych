@@ -12,6 +12,7 @@ from __future__ import annotations
 
 import copy
 import json
+import subprocess
 import sys
 import tomllib
 import unittest
@@ -303,6 +304,10 @@ class HistoricalProperIntegrityTest(unittest.TestCase):
                 changed["replaced_chant_groups"][0][field] = value
                 with self.assertRaisesRegex(ValueError, "complete foreign groups"):
                     _calendars._apply_departures(changed, base, "roman-1962")
+
+    def test_january_octaves_and_epiphany_vigil_show_their_own_ordinary(self):
+        subprocess.run(["node", str(ROOT / "tools/tests/roman_1920_january_ordinary.cjs"),
+                        str(browser_data_root(ROOT))], check=True)
 
     def test_common_and_other_proper_references_resolve_in_both_states(self):
         """A Common is a source address, not a euphemism for missing material."""

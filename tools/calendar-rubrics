@@ -70,9 +70,9 @@ EXAMPLES = {
         Example(
             "tools/calendar-rubrics check --out .scratch/example-web",
             (
-                "postconciliar: 612 masses classified over 13 bases and 13 rows, 11 implied-day rules, 4 question... [+11 chars]",
-                "roman-1962: 461 masses classified over 28 bases and 28 rows, 9 implied-day rules, 5 questions le... [+7 chars]",
-                "roman-pre-1955: 459 masses classified over 33 bases and 25 rows, 9 implied-day rules, 6 questions left open",
+                "Roman Missal, 2002 third typical edition, 2008 emended reprint: 612 masses classified over 13 bases and 13 rows, 11 implied-day rules, 4 question... [+11 chars]",
+                "Roman Missal, 1962 typical edition: 461 masses classified over 28 bases and 28 rows, 9 implied-day rules, 5 questions le... [+7 chars]",
+                "Roman Missal, 1920 typical edition: 459 masses classified over 33 bases and 25 rows, 9 implied-day rules, 6 questions left open",
                 "solved cases: 45 of 45 verified against the browser's model",
                 "  asserting 6 of 21 fields the model returns; no case asserts absent, candidates, ceilings, choice, choiceRequired, conditions, extras, folded, option, oration_execution, remarks, season, sungDiffers, unsettled, winnerRule",
             ),
@@ -89,7 +89,7 @@ EXAMPLES = {
         Example(
             "tools/calendar-rubrics assign --calendar roman-1962",
             (
-                "roman-1962: 461 masses",
+                "Roman Missal, 1962 typical edition: 461 masses",
                 "  advent-1: row 6 — row-6-sunday",
                 "  advent-2: row 6 — row-6-sunday",
                 "  advent-3: row 6 — row-6-sunday",
@@ -108,7 +108,7 @@ EXAMPLES = {
         Example(
             "tools/calendar-rubrics day --date 2026-04-05 --calendar roman-1962 --out .scratch/example-web",
             (
-                "roman-1962 \u2014 paschaltide",
+                "Roman Missal, 1962 typical edition \u2014 paschaltide",
                 "  said         Easter Sunday",
                 "  displaced    S. Vincentii Ferrerii Confessoris",
             ),
@@ -126,9 +126,9 @@ EXAMPLES = {
         Example(
             "tools/calendar-rubrics check --out .scratch/example-web",
             (
-                "postconciliar: 612 masses classified over 13 bases and 13 rows, 11 implied-day rules, 4 question... [+11 chars]",
-                "roman-1962: 461 masses classified over 28 bases and 28 rows, 9 implied-day rules, 5 questions le... [+7 chars]",
-                "roman-pre-1955: 459 masses classified over 33 bases and 25 rows, 9 implied-day rules, 6 questions left open",
+                "Roman Missal, 2002 third typical edition, 2008 emended reprint: 612 masses classified over 13 bases and 13 rows, 11 implied-day rules, 4 question... [+11 chars]",
+                "Roman Missal, 1962 typical edition: 461 masses classified over 28 bases and 28 rows, 9 implied-day rules, 5 questions le... [+7 chars]",
+                "Roman Missal, 1920 typical edition: 459 masses classified over 33 bases and 25 rows, 9 implied-day rules, 6 questions left open",
                 "solved cases: 45 of 45 verified against the browser's model",
                 "  asserting 6 of 21 fields the model returns; no case asserts absent, candidates, ceilings, choice, choiceRequired, conditions, extras, folded, option, oration_execution, remarks, season, sungDiffers, unsettled, winnerRule",
             ),
@@ -2099,9 +2099,10 @@ def render(payload: object, arguments: argparse.Namespace) -> int:
     if arguments.json or arguments.format == "json":
         print_json(payload)
         return 0
+    root = Path(getattr(arguments, "root", DEFAULT_ROOT))
     if "days" in payload:
         for day in payload["days"]:
-            print(f"{day['calendar']} — {day.get('season') or 'no season'}")
+            print(f"{_calendars.missal_name(day['calendar'], root)} — {day.get('season') or 'no season'}")
             for branch in day["options"]:
                 if branch.get("option"):
                     print(f"  where the option is {branch['option']}")
@@ -2115,7 +2116,7 @@ def render(payload: object, arguments: argparse.Namespace) -> int:
         return 0
     if "assignments" in payload:
         for row in payload["assignments"]:
-            print(f"{row['calendar']}: {len(row['masses'])} masses")
+            print(f"{_calendars.missal_name(row['calendar'], root)}: {len(row['masses'])} masses")
             for mass in row["masses"]:
                 place = f"row {mass['row']}" if mass["row"] is not None else "no row"
                 print(f"  {mass['key']}: {place} — {mass['basis']}")
@@ -2127,7 +2128,7 @@ def render(payload: object, arguments: argparse.Namespace) -> int:
         return 0
     for row in payload["calendars"]:
         print(
-            f"{row['calendar']}: {row['masses_classified']} masses classified over "
+            f"{_calendars.missal_name(row['calendar'], root)}: {row['masses_classified']} masses classified over "
             f"{row['bases']} bases and {row['rows']} rows, "
             f"{row['implied_rules']} implied-day rules, {row['unsettled']} questions left open"
         )

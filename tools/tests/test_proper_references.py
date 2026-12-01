@@ -2124,7 +2124,7 @@ class ValidateProper(unittest.TestCase):
             }
         ]
         self.assertTrue(
-            any("partial Common requires separately identified forms" in problem
+            any("text_status.state must be one of ['unavailable']" in problem
                 for problem in self.check(mass))
         )
 
@@ -2361,6 +2361,18 @@ class ValidateProper(unittest.TestCase):
 
 
 class ProductionShapeRegression(unittest.TestCase):
+    def test_recension_validator_rejects_a_mass_as_a_preceding_service(self):
+        from copy import deepcopy
+        path = ROOT / "src/sources/calendars/roman-pre-1955/propers.yaml"
+        document = deepcopy(_calendars.load_document(path.parent.parent, "roman-pre-1955"))
+        masses = _calendars.mass_index(document)
+        masses["palm-sunday"]["preceding_service"]["mass"] = "easter-sunday"
+        problems = []
+        with patch.object(checker, "load_document", return_value=document):
+            checker.check_file(path, problems)
+        self.assertTrue(any("preceding_service must name a separate, native non-Mass service"
+                            in problem for problem in problems), problems)
+
     def test_pre_1955_departures_inherit_the_section_label_and_keep_typed_also_rows(self):
         path = ROOT / "src/sources/calendars/roman-pre-1955/propers.yaml"
         problems: list[str] = []
@@ -2476,7 +2488,7 @@ class ValidateCommonDirection(unittest.TestCase):
         common = self.common()
         common["text_status"] = partial_text_status()
         self.assertTrue(
-            any("text_status.state must be one of ['unavailable']" in problem
+            any("partial Common requires separately identified forms" in problem
                 for problem in self.check(common, checker.COMMON_KIND))
         )
 

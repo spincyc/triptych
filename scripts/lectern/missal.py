@@ -636,6 +636,32 @@ def event_source_readings(event: dict):
                 yield f"{option['label']} · {member['slot']}", link
 
 
+def event_related_readings(event: dict):
+    yield from event.get("relatedReadings") or []
+    selected = (event.get("selection") or {}).get("option")
+    for option in event.get("options") or []:
+        if not selected or option["id"] == selected:
+            for member in option.get("members") or []:
+                yield from member.get("relatedReadings") or []
+
+
+def related_readings(view: dict):
+    offered = [reading for event in view.get("events") or [] for reading in event_related_readings(event)]
+    for position in (view.get("partialReading") or {}).get("positions", []):
+        offered.extend(position.get("relatedReadings") or [])
+    for link in view.get("missalWitnessLinks") or []:
+        if link.get("passage_id") and link.get("edition_id"):
+            roles = " · ".join(dict.fromkeys(target["role"] for target in link.get("proper_targets", [])))
+            offered.append({"label": " · ".join(filter(None, (roles, link["edition_label"], "historical text"))),
+                            "passage": link["passage_id"], "edition": link["edition_id"]})
+    seen = set()
+    for target in offered:
+        identity = (target.get("readerUrl"), target.get("edition"), target.get("passage"))
+        if identity not in seen:
+            seen.add(identity)
+            yield target
+
+
 def witness_readings(view: dict):
     name = (view.get("mass") or {}).get("name") or ""
     for link in view.get("missalWitnessLinks") or []:
@@ -672,6 +698,14 @@ def memorial_sources(view: dict) -> dict:
     return (view.get("mass") or {}).get("memorialPrayerSources") or {}
 
 
+def withheld_positions(ink: Ink, view: dict, before: str | None) -> None:
+    for group in (view.get("partialReading") or {}).get("positions", []):
+        if group["beforeEventId"] == before:
+            ink.line().line(group["label"], "bold").line("Use in this edition is unverified.", "italic $text-muted")
+            for related in group.get("relatedReadings", []):
+                ink.line(related["label"] + "  [,] Reading settings", "$text-muted")
+
+
 def formulary_gap(ink: Ink, view: dict) -> None:
     gap = view["formularyGap"]
     if gap["title"] != view.get("title"):
@@ -692,11 +726,18 @@ def formulary_gap(ink: Ink, view: dict) -> None:
 
 def source_witness(ink: Ink, view: dict, *, detail: bool = False) -> None:
     links = list(witness_readings(view))
+    if view.get("partialReading") and not detail:
+        title = "Scripture from this rite" if view["partialReading"]["kind"] == "rite-scripture" else "Partial formulary"
+        ink.line(title, "bold").line(view["partialReading"]["description"])
+        ink.line("Appointment sources  [d] Study" + ("  ·  [,] Source texts" if links else ""), "$text-muted")
     opening = next((link for _, link in links if link.get("rite_opening")), None)
     if opening and not detail:
-        ink.line("Complete rite in facsimile", "bold").line(opening["locus"])
+        ink.line("Complete rite in facsimile", "bold")
         url = opening["url"]
-        ink.line(url, f'underline $primary link="{url}"').line()
+        if view.get("partialReading"):
+            ink.line(opening["locus"], f'underline $primary link="{url}"').line()
+        else:
+            ink.line(opening["locus"]).line(url, f'underline $primary link="{url}"').line()
     january = view.get("januarySelection")
     if january and detail:
         ink.line("January weekday prayers", "bold").line(january["label"] + " · " + january["phase"].replace("-", " "))

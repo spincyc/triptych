@@ -173,6 +173,14 @@ what = "The accepted pre-1955 Bonn witness prints these proper Communicantes and
 # that prints one option carries an `appointed` condition below; a day whose
 # appointment is not established shows a typed stand-in, never the common form.
 
+[january_ordinary]
+locus = "Bonn, Roman Missal conformed to the 1920 typical edition, PDF 150–152 (printed pp. 46–48). The three simple octave days omit the Creed. The octave of St John takes the Apostles’ Preface. The other two take the Nativity Preface. The Holy Innocents’ octave specifically appoints the Gloria and Ite, missa est. The Epiphany Vigil appoints the Gloria, Creed and Nativity Preface. Its Creed is also said if the Vigil is commemorated."
+[january_ordinary.formularies]
+octave-saint-stephen = {creed = false, preface = "nativitate"}
+octave-saint-john = {creed = false, preface = "apostolis"}
+octave-holy-innocents = {gloria = true, creed = false, preface = "nativitate"}
+vigil-epiphany = {gloria = true, creed = true, preface = "nativitate"}
+
 [nativity_vigil_ordinary]
 mass = "vigil-nativity-lord"
 form_id = "main"

@@ -253,7 +253,7 @@
     // two names the propers page shows and out of the same designator registry.
     return rows.map((row) => ({
       id: row.calendar,
-      label: row.edition_short || row.edition || T.titleCase(row.calendar),
+      label: T.missalLabel(row, true),
       edition: row.edition || null,
       code: row.code || null,
       commemorates: row.commemorates !== false
@@ -932,7 +932,7 @@
     if (held.text_from) {
       const base = missalNamed(held.text_from);
       head.appendChild(T.el('p', 'row-meta',
-        'Text served from ' + ((base && (base.edition || base.label)) || held.text_from) +
+        'Text served from ' + T.missalLabel(base) +
         '. This recension states no text of its own here.'));
     } else if (held.stated) {
       head.appendChild(T.el('p', 'row-meta',
@@ -2018,7 +2018,7 @@
     T.fillSelect(missalSelect, missals.map((one) => ({
       value: one.id,
       label: one.label,
-      title: one.edition || one.code || one.id
+      title: T.missalLabel(one)
     })));
 
     // One fetch, at start-up, for which missals have an Ordinary at all. It is

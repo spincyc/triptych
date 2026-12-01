@@ -140,7 +140,7 @@
       });
       return {
         id: side.id,
-        label: missal && (missal.edition || missal.label) || side.id,
+        label: root.Triptych.missalLabel(missal),
         structure: side.structure,
         mass: mass,
         bible: bible,
@@ -214,7 +214,7 @@
       const row = input.missals.find(function (one) {
         return one.id === side.result.resolved.edition;
       });
-      return row && (row.edition || row.label) || side.id;
+      return root.Triptych.missalLabel(row);
     });
     input.commitOutcomePresentation({
       mode: 'compare', outcome: 'ready', outcomeClass: 'ready',
@@ -347,7 +347,7 @@
       fill(peerSelect, input.runtime.missals.filter(function (row) {
         return row.id !== state.edition.id;
       }).map(function (row) {
-        return { id: row.id, label: row.edition || row.label || row.id };
+        return { id: row.id, label: root.Triptych.missalLabel(row) };
       }), 'Choose an edition');
       const existing = state.comparison;
       peerSelect.value = existing && existing.sides[1].edition.id || '';

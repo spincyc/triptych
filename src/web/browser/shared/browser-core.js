@@ -1855,6 +1855,27 @@ window.Triptych = (function () {
     return parts.join(' ');
   }
 
+  /** Show the full or compact designator supplied by the source registry. */
+  function missalLabel(row, compact) {
+    if (!row || typeof row !== 'object') return 'Missal edition';
+    const short = row.edition_short || row.short;
+    const label = row.label !== (row.id || row.calendar) ? row.label : null;
+    return (compact ? short || row.edition : row.edition || short) || label || 'Missal edition';
+  }
+
+  function sourceComparisonHash(comparison, bible) {
+    const params = new URLSearchParams({missal: comparison.calendar, type: comparison.kind, mass: comparison.mass,
+      orations: 'la', mode: 'read', ordinary: '0', location: comparison.location});
+    if (bible) params.set('bible', bible);
+    if (comparison.form_id !== 'main') params.set('form', comparison.form_id);
+    if (comparison.option) params.set('proper-choices', JSON.stringify({[comparison.location]: comparison.option}));
+    return params.toString();
+  }
+
+  function historicalPassageHash(witness) {
+    return new URLSearchParams({edition: witness.edition_id, passage: witness.passage_id}).toString();
+  }
+
   /** A source link belongs to the exact selected form, even on a calendar with several rites that day. */
   function missalWitnessLinks(mass, formId) {
     if (!mass) return [];
@@ -3221,7 +3242,7 @@ window.Triptych = (function () {
           owner.latin.provenance && owner.latin.provenance.status === 'collated' &&
           owner.latin.provenance.relationship === 'editorial-projection-exact-to-target') {
         const note = el('p', 'composed-note unit-witness-context',
-          context.label + ' · checked witness wording; no date-specific pre-1955 attribution is established.');
+          context.label + ' · checked witness wording; its use on this civil date is unverified.');
         note.lang = 'en';
         note.setAttribute('data-target-witness-context', context.scope);
         container.appendChild(note);
@@ -3790,6 +3811,43 @@ window.Triptych = (function () {
       source.dataset.publishedProper = proper.name;
       section.appendChild(source);
     }
+    if (held.orations === 'la' || held.textDisplay === 'latin-and-selected') {
+      const latinSide = section.querySelector('[data-text-language="la"]') || section;
+      for (const witness of proper.historical_sources || []) {
+        if (!witness.text) continue;
+        const quote = el('div', 'historical-prayer');
+        quote.dataset.historicalPrayer = proper.name;
+        quote.appendChild(el('p', 'composed-note latin-source-credit', 'Historical Latin · ' + witness.edition_label));
+        const body = el('p', 'composed', witness.text);
+        body.lang = 'la';
+        quote.appendChild(body);
+        latinSide.appendChild(quote);
+      }
+    }
+    if ((proper.historical_sources || []).length || proper.source_comparison) {
+      const note = el('details', 'witness-readings');
+      note.dataset.historicalSources = proper.name;
+      note.appendChild(el('summary', null, 'Consult other Latin witnesses'));
+      for (const witness of proper.historical_sources || []) {
+        const paragraph = el('p', 'composed-note');
+        const text = el('a', null, 'Read the Latin · ' + witness.edition_label);
+        text.href = '../sources/index.html' + window.location.search + '#' + historicalPassageHash(witness);
+        const scan = el('a', null, 'View the printed page');
+        scan.href = witness.url;
+        scan.title = witness.locus;
+        paragraph.append(text, document.createTextNode(' · '), scan);
+        note.appendChild(paragraph);
+      }
+      if (proper.source_comparison) {
+        const comparison = proper.source_comparison;
+        const link = el('a', null, 'Compare the ' + comparison.proper + ' in the ' + comparison.edition_short);
+        link.href = 'index.html' + window.location.search + '#' + sourceComparisonHash(comparison, bible && bible.id);
+        const paragraph = el('p', 'composed-note');
+        paragraph.appendChild(link);
+        note.appendChild(paragraph);
+      }
+      section.appendChild(note);
+    }
     if ((proper.witness_readings || []).length) {
       const note = el('details', 'witness-readings');
       note.open = held.orations === 'la' || held.textDisplay === 'latin-and-selected';
@@ -4131,6 +4189,9 @@ window.Triptych = (function () {
     executionWitnesses: executionWitnesses,
     coverageSummaryText: coverageSummaryText,
     coverageNoticeText: coverageNoticeText,
+    missalLabel: missalLabel,
+    sourceComparisonHash: sourceComparisonHash,
+    historicalPassageHash: historicalPassageHash,
     missalWitnessLinks: missalWitnessLinks,
     prayerWitness: prayerWitness,
     publishedPrayerLink: publishedPrayerLink,
