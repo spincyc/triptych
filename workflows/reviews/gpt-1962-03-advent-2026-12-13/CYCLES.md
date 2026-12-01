@@ -128,3 +128,32 @@ The full browser-data build reproduced all 13 products in two independent
 builds and verified 31,616 files. The final program gate checked the three
 edition identities, source release bindings, catalog and reader links, and
 current web conversions. The dated workflow reached `ACCEPTED`.
+
+## Integration with the published Missal reader
+
+The accepted sources were merged with main at `c75d203a36`. The merged
+history assigned a later revision time to the full and concise studies.
+An independent comparison reproduced every reader and found that single
+line changed in each study. The homily was byte-identical. All 103 internal
+links in the full study and all 56 in the concise edition resolved. The
+homily has no internal links.
+
+The [integration comparison](READERS-INTEGRATION.json) records the old
+and new reader and PDF hashes. In a 72 dpi comparison of all 36 printed
+pages, the only changed pixels fell within the time on the final page of
+each study. The [print receipts](NATIVE-PRINT/summary.json) correspond
+to the merged sources.
+
+Four corpus-wide examples for `scripture-chronology coverage` print
+different totals from those in the CLI help. All four commands returned
+identical output and exit codes on the incoming main revision
+`3b7a42cb11` and the merged revision. Both of this proper’s chronology
+records passed their currentness checks.
+
+The [independent research check](RESEARCH-INTEGRATION.json) compared the
+accepted research against the merged revision, including 1,833 distinct
+file hashes on each side. It verified all 66 bindings, 69 dispositions
+and 12 chronology citation identifiers and consulted the Missal images
+and the four principal commentary witnesses. The merged source projection
+passed its strict comparison over 20,343 files. The earlier handmissal’s
+rank remains a historical qualification in the study.

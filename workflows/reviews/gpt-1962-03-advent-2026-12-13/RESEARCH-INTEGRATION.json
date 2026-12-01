@@ -1,0 +1,190 @@
+{
+  "integration": "c75d203a36d0e8699971c65d74703dce623a6d79",
+  "premerge": "eb1f19977075ca2654958f897571e7a791101f59",
+  "upstream": "3b7a42cb11781588d26f4a50fc602fd4aa48a404",
+  "accepted": "ee78737ed037f9e7/research-review-0002",
+  "disposition": "PASS",
+  "archived_advisories": [
+    "RES-LASANCE-RANK"
+  ],
+  "verified_unique_file_digests_by_git_tree": {
+    "eb1f19977075ca2654958f897571e7a791101f59": 1833,
+    "c75d203a36d0e8699971c65d74703dce623a6d79": 1833
+  },
+  "seal_delta": {
+    "files": {
+      "before": 1814,
+      "after": 1814,
+      "changed": {
+        "src/sources/chronology/bindings.yaml": [
+          "3d7f2713aff85f568a8afdbb5683d84b6151b88d944600e0045c28a94b5ff7ca",
+          "beea124b62ae4101d2d5438f81f5282fbfa19ef1774af03a48b0320d8a0fd5a2"
+        ],
+        "src/sources/chronology/events.yaml": [
+          "ee6390c4616389e4a6080de0a3f74cd9523d5451fbc432301227e8e435946f5f",
+          "cfa830cd7301b6679b1276ef04885caef7095ca540244f587e8264b9db352663"
+        ],
+        "src/sources/inventories/missal-designators-v1.toml": [
+          "e3417302e2fd09b6436ddb8f617dd53e190136294894202bc04ae53cc598cf6b",
+          "30b90e68728b3d7b608ec2a2b82174fdc8848f555a219e42e6d97c8c8a9b4985"
+        ],
+        "src/sources/inventories/source-containment-v1.toml": [
+          "db951e22153ba0b981871bc423751cf45e488364e66ab515ec81140ed7bf6648",
+          "28d51c307f68ddc24adc50f5e7cfa3045593b954369a03ba47db6e2d237e63e6"
+        ]
+      },
+      "removed": {
+        "src/sources/works/english-college-of-douay/douay-rheims-bible/editions/challoner-gutenberg-1581/artifacts/deuterocanon-numbering-68ea757a/artifact.toml": "bcd520a16bdb0d673dfadc6fbd849349f92b0298168de735c0cb1a30119dd01e"
+      },
+      "added": {
+        "src/sources/works/english-college-of-douay/douay-rheims-bible/editions/challoner-gutenberg-1581/artifacts/deuterocanon-numbering-26bad080/artifact.toml": "7a8742efc148ebdec6d242a7df94074f596feb81217aaf05c1adf55370c5ef26"
+      }
+    },
+    "chronology_computation_inputs": {
+      "before": 16,
+      "after": 16,
+      "changed": {
+        "scripts/_bible_editions.py": [
+          "0d51c2f607a146ab5d248b23ee5382f5abd31f388eded4dece10d6458c994125",
+          "22ed0f55e05a9f4aa2d6ebe6145bb5cc0e90e88680ee5d3b6d7e4142558a837d"
+        ],
+        "scripts/_calendars.py": [
+          "297abf2ccbb44e5ef4c6058fe51c8d4cb1058de03afe83613cf37664d4351b55",
+          "75f5b37cef081767b179236fa21a0c3e9e2c1cad6a3a1a23115f09f5e536d553"
+        ],
+        "scripts/_deuterocanon.py": [
+          "4af9a1675dd8ddae6fcbde445a3406acc8b1662c1e9306361a5468609987efa1",
+          "b3a075dbb27eeaaed5e016a62009c25d649c9f566797f2b4d9e1e72e6ebbf2bc"
+        ],
+        "scripts/_loci.py": [
+          "c094c7bed0815e6224b20eeccc1d723c4f85c7202ef670a95d8d7fb8a93f33c2",
+          "80f7ed09410d3627b4936246af2fe584bf44779b57f89d6c06cdb01ad4d34fb9"
+        ],
+        "scripts/_projection.py": [
+          "3264d5b2d66b1cb8d033583cc98626c3ded45076d63ec59d1fc3526059c346b3",
+          "8db8afad82496882e4d1c1c35b888e455a905fc95ea5372ad1b944e4ececf252"
+        ]
+      },
+      "removed": {},
+      "added": {}
+    },
+    "source_admission_computation_inputs": {
+      "before": 8,
+      "after": 8,
+      "changed": {
+        "scripts/_loci.py": [
+          "c094c7bed0815e6224b20eeccc1d723c4f85c7202ef670a95d8d7fb8a93f33c2",
+          "80f7ed09410d3627b4936246af2fe584bf44779b57f89d6c06cdb01ad4d34fb9"
+        ],
+        "scripts/_projection.py": [
+          "3264d5b2d66b1cb8d033583cc98626c3ded45076d63ec59d1fc3526059c346b3",
+          "8db8afad82496882e4d1c1c35b888e455a905fc95ea5372ad1b944e4ececf252"
+        ]
+      },
+      "removed": {},
+      "added": {}
+    }
+  },
+  "non_file_seal_fields_identical": true,
+  "identical_chronology_sources": [
+    "artifact.catholic-encyclopedia.volume-11.new-york-1911.newadvent-11567b-bff0dda8",
+    "artifact.catholic-encyclopedia.volume-12.new-york-1911.newadvent-12008a-1e39e824",
+    "artifact.catholic-encyclopedia.volume-12.new-york-1911.newadvent-12008a-1e39e824-article-text",
+    "artifact.catholic-encyclopedia.volume-12.new-york-1911.newadvent-12533a-cb9d9a25",
+    "artifact.catholic-encyclopedia.volume-12.new-york-1911.newadvent-12533a-cb9d9a25-article-text",
+    "artifact.catholic-encyclopedia.volume-14.new-york-1912.newadvent-14530a-0a19aa2c",
+    "artifact.catholic-encyclopedia.volume-3.new-york-1908.newadvent-03315a-9cb437e2",
+    "artifact.catholic-encyclopedia.volume-3.new-york-1908.newadvent-03731a-f5f96f04",
+    "artifact.catholic-encyclopedia.volume-8.new-york-1910.newadvent-08179b-d4ee13fd-article-text",
+    "artifact.catholic-encyclopedia.volume-8.new-york-1910.newadvent-08438a-7620a92c",
+    "artifact.catholic-encyclopedia.volume-8.new-york-1910.newadvent-08438a-7620a92c-article-text",
+    "passage.united-states-conference-of-catholic-bishops.new-american-bible-revised-edition.english-usccb-web-2026-07-28.psalms-introduction"
+  ],
+  "exact_bindings": 66,
+  "dispositions": {
+    "not-commentary": 42,
+    "admitted": 15,
+    "deferred": 12
+  },
+  "admitted_distinct_passages": [
+    "passage.augustine.de-civitate-dei.ccel-web-2026-09-17.10.6",
+    "passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-79-coxe-1",
+    "passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-79-coxe-2",
+    "passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-79-coxe-3",
+    "passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-84-3",
+    "passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-84-4",
+    "passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-84-5",
+    "passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-84-coxe-1",
+    "passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-84-coxe-4",
+    "passage.gregory-the-great.homiliae-in-evangelia.1908-bute-winter.advent-3-lesson-7",
+    "passage.gregory-the-great.homiliae-in-evangelia.wikisource-web-2026-09-17.7.1-4-john-1",
+    "passage.john-chrysostom.homilies-on-philippians.ccel-web-2026-09-17.14",
+    "passage.nicene-and-post-nicene-fathers.series-1-volume-7.new-york-1888.augustine-tract-in-io-4.7",
+    "passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-79-verses-2-4",
+    "passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-84-verse-2",
+    "passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-84-verse-3",
+    "passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-84-verse-4",
+    "passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-84-verse-5"
+  ],
+  "changed_parsed_concordance_rows_only_in": [
+    [
+      "vulgate",
+      "Ecclus",
+      "44"
+    ],
+    [
+      "vulgate",
+      "Ecclus",
+      "45"
+    ]
+  ],
+  "verified_source_bytes": {
+    "artifact.catholic-church.missale-romanum.vatican-typica-1962.cmaa-facsimile-pdf": {
+      "sha256": "648fdb8fe830ed65a08aa4a95de6f94424c533ddf2398c8fc26b18735fd3518a",
+      "bytes": 82815941
+    },
+    "artifact.catholic-church.missale-romanum.pustet-ratisbon-1862.ia-facsimile-pdf-363d6fc3": {
+      "sha256": "363d6fc3f556bf596f3b56d4efcb7be849b7e9904304ba886b7977c39e8f7474",
+      "bytes": 102880787
+    },
+    "artifact.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.internet-archive-facsimile-pdf-6cf3c3d0": {
+      "sha256": "6cf3c3d01b853bc4a35c1cc9b0a4e54a0489a5ccf5d9a742bb681ac10608ce70",
+      "bytes": 75268976
+    },
+    "artifact.anthony-of-padua.sermons-for-sundays-and-festivals.2026-09-05-spilsbury-hosted-compilation.compilation-pdf-3699ff43": {
+      "sha256": "3699ff43c692b640ca48cbc2f0fb11af8a5cbe9da0c7d5497c0a531f3c6721be",
+      "bytes": 1556456
+    }
+  },
+  "appointments": [
+    "Introit",
+    "Collect",
+    "Epistle",
+    "Gradual",
+    "Alleluia",
+    "Gospel",
+    "Offertory",
+    "Secret",
+    "Communion",
+    "Postcommunion"
+  ],
+  "preface": {
+    "locus": "Missale Romanum 1962, registered CMAA facsimile, Proprium de tempore, artifact PDF p. 86, printed p. 5; explicit Praefatio de Ssma Trinitate rubric; appointment, not new preface formula; expected-target row roman-1962.temporal.advent-3:preface-trinity",
+    "option": "trinitate"
+  },
+  "selected_mass": "advent-3",
+  "commemorations": [],
+  "discovery_returned_works_by_query": {
+    "Philippians 4:4-4:6": 12,
+    "Philippians 4:4-4:7": 12,
+    "Psalms 79:2": 13,
+    "Psalms 79:2-79:3": 13,
+    "Psalms 79:3": 13,
+    "Psalms 84:2": 18,
+    "Psalms 84:2-84:3": 18,
+    "John 1:19-1:28": 17,
+    "Isaiah 35:4": 10,
+    "Isaiah 40:3": 10,
+    "Romans 12:1-12:6": 12
+  }
+}
