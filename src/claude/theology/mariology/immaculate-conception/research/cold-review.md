@@ -444,3 +444,6 @@ The web edition was generated with the pinned converter. It has 101 notes (the 9
 Departures from the source: one (CR4-002). Internal inconsistencies: none. Not reached: the complete text of *Cum praeexcelsa* outside Denzinger's abridgement, which may name the Office; and the 1910 print of Holweck's article.
 
 ### Remediation
+
+- CR4-001 repaired: the "two steps" sentence that repeated the paragraph above is cut. The remaining sentence on Scripture, the bishops and the Apostolic See now closes that paragraph (sections/40-from-sixtus-to-pius.tex:194-198).
+- CR4-002 repaired: DS 1400 was checked and says *instituta propterea ... Missas et alia divina officia*. The clause now says only that Sixtus IV indulgenced those who would say or attend the Masses and other divine Offices instituted for the Conception. The unsupported "approved a proper Office" is removed, and the note to DS 1400 and Murphy p. 64 now matches (sections/50-liturgy.tex:3-7).
