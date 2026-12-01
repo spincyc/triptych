@@ -1486,12 +1486,20 @@ class FindingAidCoverageTests(unittest.TestCase):
         restored = {
             "octave-saint-stephen", "octave-saint-john", "octave-holy-innocents",
             "vigil-epiphany", "invention-holy-cross", "apparition-saint-michael",
+            "vigil-saint-matthias", "blessing-of-palms",
+        }
+        absent = {
+            "chrism-mass", "s-ioseph-opificis-sponsi-beatae-mariae", "beatae-mariae-virginis-reginae",
+            "s-gregorii-barbadici-episcopi-confessoris", "s-laurentii-brundusio-confessoris-ecclesiae-doctoris",
+            "s-antonii-mariae-claret-episcopi-confessoris",
         }
         raw = propers.load_calendar(calendars, "roman-pre-1955", effective=False)
         departures = {mass["key"]: mass["departure"] for _, mass in propers.masses_of(raw)}
-        self.assertEqual({key for key in restored if departures.get(key) == "added"}, restored)
+        self.assertEqual({key for key, kind in departures.items() if kind == "added"}, restored)
+        self.assertEqual({key for key, kind in departures.items() if kind == "absent"}, absent)
         self.assertEqual(departures["ss-philippi-iacobi-apostolorum"], "replaced")
-        self.assertEqual(recension["effective_celebrations"], 490 + len(restored))
+        self.assertEqual(recension["effective_celebrations"],
+                         rows["roman-1962"]["effective_celebrations"] + len(restored) - len(absent))
         self.assertEqual(rows["roman-1962"]["effective_celebrations"], 492)
         self.assertEqual(rows["postconciliar"]["effective_celebrations"], 619)
         self.assertLess(

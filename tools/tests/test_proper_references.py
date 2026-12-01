@@ -160,7 +160,7 @@ class ResolveProper(unittest.TestCase):
             )
         )
 
-    def test_real_unavailable_own_collects_keep_the_rest_of_the_common(self):
+    def test_later_universal_own_collects_keep_the_common_only_where_inscribed(self):
         cases = {
             "s-gregorii-barbadici-episcopi-confessoris":
                 "commune-confessoris-pontificis-1",
@@ -180,6 +180,11 @@ class ResolveProper(unittest.TestCase):
             index = _calendars.mass_index(calendar)
             for key, target_key in cases.items():
                 with self.subTest(calendar=calendar_name, mass=key):
+                    if calendar_name == "roman-pre-1955":
+                        # The Commons survive; the three later universal Offices do not.
+                        self.assertIn(target_key, index)
+                        self.assertNotIn(key, index)
+                        continue
                     target, target_problems = _calendars.resolve_propers(
                         calendar, index[target_key]
                     )
@@ -1920,6 +1925,22 @@ class ValidateProper(unittest.TestCase):
         problems: list[str] = []
         checker.check_entry(entry, 0, problems)
         return problems
+
+    def test_only_a_cited_earlier_scripture_lesson_can_explain_its_printed_adaptation(self):
+        entry = {"name": "Lesson", "source": "scripture", "consultation_page": 967,
+                 "notes": "The Missal abridges the cited verses.",
+                 "verses": [{"book": "Sirach", "ref": "Sirach 45:2-4",
+                             "ranges": [{"begin": {"chapter": 45, "verse": 2},
+                                         "end": {"chapter": 45, "verse": 4}}]}]}
+        for calendar, changes, valid in [
+                ("roman-pre-1955", {}, True), ("roman-1962", {}, False),
+                ("roman-pre-1955", {"name": "Gospel"}, False),
+                ("roman-pre-1955", {"verses": []}, False),
+                ("roman-pre-1955", {"notes": ""}, False),
+                ("roman-pre-1955", {"consultation_page": 0}, False)]:
+            problems = []
+            checker.check_proper("Matthias", entry | changes, problems, calendar=calendar)
+            self.assertEqual(not problems, valid, (calendar, changes, problems))
 
     def test_a_mass_with_a_reference_needs_no_propers(self):
         self.assertEqual(
