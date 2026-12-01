@@ -3864,7 +3864,7 @@ def missal_witness_links(root: Path, calendar: str, document: dict) -> dict:
                     pages.append({"mass": common, **target})
                     located.add((common, "main", target["page"]))
                 for mass, referral in commons[common]["referrals"].items():
-                    for number, locus in [(referral["page"], f"Dated entry ({referral['date']}) referring to this Common"),
+                    for number, locus in [(referral["page"], referral.get("basis") or f"Dated entry ({referral['date']}) referring to this Common"),
                                           (target["page"], target["locus"])]:
                         identity = mass, "main", number
                         if identity not in located:

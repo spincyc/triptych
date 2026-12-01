@@ -1355,7 +1355,8 @@ def formulary_ordinary(source: dict, appointments: dict, name: str) -> dict:
         return {}
     rows = source["formulary_ordinary"]
     keys = {"octave-saint-stephen", "octave-saint-john", "octave-holy-innocents", "vigil-epiphany",
-            "rogation-mass", "ss-philippi-iacobi-apostolorum", "invention-holy-cross", "apparition-saint-michael"}
+            "rogation-mass", "ss-philippi-iacobi-apostolorum", "invention-holy-cross", "apparition-saint-michael",
+            "vigil-saint-matthias"}
     if source["calendar"] != "roman-pre-1955" or not isinstance(rows, dict) or set(rows) != keys:
         raise SourceError(f"{name}: malformed formulary Ordinary appointments")
     prefaces = {option["id"] for option in appointments.get("preface", {}).get("options", [])}

@@ -53,6 +53,23 @@ stands_before:
 # witness or language supplying its words. The source coordinates below were
 # collated in the registered Bonn reprint and the earlier Mame altar missal.
 proper_appointment_facts:
+  roman-pre-1955-march-joseph-chant-regime:
+    edition: roman-pre-1955
+    values: [outside-paschal, paschal]
+    season_values:
+      advent: null
+      christmastide: null
+      epiphanytide: null
+      septuagesima: null
+      lent: outside-paschal
+      passiontide: outside-paschal
+      triduum: null
+      paschaltide: paschal
+      after-pentecost: null
+    basis: >-
+      Bonn PDF 669, printed 565. The March feast appoints a Gradual and
+      Tract. When celebrated in Eastertide, it substitutes the two verses
+      of its own Alleluia. The separate votive Mass is identified on PDF 670.
   roman-pre-1955-january-martyr-chant-regime:
     edition: roman-pre-1955
     values: [advent, regular, tract, paschal]
@@ -171,6 +188,35 @@ attested_proper_conditions:
     basis: >-
       The Vigil's own Alleluia stands between its Gradual and Matthew Gospel
       only in its Sunday use. Bonn PDF 121 right, Mame PDF 132 left.
+
+- appointment: {mass: s-ioseph-sponsi-beatae-mariae-virginis, form_id: main, proper: Gradual, occurrence: 1}
+  verses: ['Psalms 20:4-5']
+  source_when: {fact: roman-1962-common-chant-regime, in: [advent, regular, tract]}
+  disposition:
+    kind: conditional
+    group: seasonal-gradual
+    when: {fact: roman-pre-1955-march-joseph-chant-regime, in: [outside-paschal]}
+    basis: Bonn PDF 669 (printed 565), March 19. The Paschal Alleluia replaces both the Gradual and the Tract.
+- appointment: {mass: s-ioseph-sponsi-beatae-mariae-virginis, form_id: main, proper: Tract, occurrence: 1}
+  verses: ['Psalms 111:1-3']
+  source_when: {fact: roman-1962-common-chant-regime, in: [advent, regular, tract]}
+  disposition:
+    kind: alternative
+    group: seasonal-acclamation
+    option: outside-paschal
+    anchor: {mass: s-ioseph-sponsi-beatae-mariae-virginis, form_id: main, proper: Tract, occurrence: 1}
+    when: {fact: roman-pre-1955-march-joseph-chant-regime, in: [outside-paschal]}
+    basis: Bonn PDF 669 (printed 565), March 19. The Paschal Alleluia replaces both the Gradual and the Tract.
+- appointment: {mass: s-ioseph-sponsi-beatae-mariae-virginis, form_id: main, proper: Alleluia (Tempore paschali), occurrence: 1}
+  verses: ['Sirach 45:9', 'Hosea 14:6']
+  source_when: {fact: roman-1962-common-chant-regime, in: [paschal]}
+  disposition:
+    kind: alternative
+    group: seasonal-acclamation
+    option: paschal
+    anchor: {mass: s-ioseph-sponsi-beatae-mariae-virginis, form_id: main, proper: Tract, occurrence: 1}
+    when: {fact: roman-pre-1955-march-joseph-chant-regime, in: [paschal]}
+    basis: Bonn PDF 669 (printed 565), March 19. The Paschal Alleluia replaces both the Gradual and the Tract.
 
 sunday_vigil_anticipation:
   mass: vigil-saint-lawrence
@@ -393,6 +439,32 @@ attested_common_chants:
         s-isidori-episcopi-confessoris-ecclesiae-doctoris: {date: "04-04", page: 685}
         s-anselmi-episcopi-confessoris-ecclesiae-doctoris: {date: "04-21", page: 689}
         s-alberti-magni-episcopi-confessoris-ecclesiae: {date: "11-15", page: 957}
+
+    commune-doctorum-non-pontificis:
+      basis: >-
+        The Common In medio in Bonn PDF 990–991 prints the same post-Epistle
+        chants for Doctors, distinguishing bishops and other Doctors at their
+        orations. The dated entries preserve the local prayers. The resident
+        Paschal pair borrows its words from the parallel bishop-Doctor entry.
+      wording_owners: {Alleluia (Tempore paschali): commune-doctorum-pontificis}
+      verses:
+        Gradual: ['Psalms 36:30-31']
+        Alleluia: ['Sirach 45:9']
+        Tract: ['Psalms 111:1-3']
+        Alleluia (Tempore paschali): ['Sirach 45:9', 'Hosea 14:6']
+      referrals:
+        s-petri-canisii-confessoris-ecclesiae-doctoris: {date: "04-27", page: 694}
+        s-bedae-venerabilis-confessoris-ecclesiae-doctoris: {date: "05-27", page: 729}
+        s-antonii-padua-confessoris-ecclesiae-doctoris:
+          date: "06-13"
+          page: 744
+          basis: >-
+            Bonn PDF 744 prints the former Mass Os justi. The Sacred Congregation
+            of Rites, June 1, 1946 (AAS 38, pp. 291–292), prescribes In medio
+            Ecclesiae with proper orations for June 13.
+        s-ephraem-syri-diaconi-confessoris-ecclesiae: {date: "06-18", page: 749}
+        s-hieronymi-presbyteri-confessoris-ecclesiae-doctoris: {date: "09-30", page: 898}
+        s-ioannis-a-cruce-confessoris-ecclesiae: {date: "11-24", page: 963}
 
 # The two earlier printings place one chant between the Epistle and Gospel
 # of the major and minor Litanies. The four later alternatives have no seat.
@@ -2435,6 +2507,122 @@ sections:
           reasons:
           - {kind: witness-gap, source_id: artifact.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920.ia-reimpressio-pdf-b676ce5c}
 
+    - key: vigil-saint-matthias
+      name: In Vigilia S. Matthiae Apostoli
+      registry: 1920-02-23-vigil-saint-matthias
+      date: '02-23'
+      kind: sanctoral
+      rank: Simplex
+      departure: added
+      basis: >-
+        Bonn PDF 652–653 and Tours 1922 PDF 652 appoint Ego autem from the
+        Common of Apostles’ Vigils for February 23, or February 24 in a leap
+        year. A Sunday Vigil is anticipated on Saturday. Outside Lent, with an
+        occurring feast, the Vigil Mass is sung in choir after None and the
+        feast is read outside choir after Terce. In Lent there is no conventual
+        Vigil Mass. The Vigil is commemorated except in the conventual Mass
+        of an occurring feast. Private Vigil Masses are permitted except on
+        Ash Wednesday. At the ferial Mass in Lent the Vigil Gospel is read at
+        the end. Bonn PDF 967–968 gives the Mass and its additional prayers.
+      propers:
+      - name: Introit
+        source: scripture
+        verses:
+        - book: Psalms
+          ranges:
+          - begin: {chapter: 51, verse: 10}
+            end: {chapter: 51, verse: 11}
+          ref: Psalm 51:10-11
+        - book: Psalms
+          ranges:
+          - begin: {chapter: 51, verse: 3}
+            end: {chapter: 51, verse: 3}
+          ref: Psalm 51:3
+        notes: Ego autem. Bonn PDF 967 expressly omits the Gloria.
+      - name: Collect
+        source: composed
+        consultation_page: 967
+        notes: If this prayer was already said in the Mass or commemoration of a Confessor Bishop, the Common substitutes the second Collect printed on Bonn PDF 967 and Lefebvre PDF 237. The applicable second and third prayers follow according to the rubrics.
+        text_status:
+          state: unavailable
+          scope: proper-body
+          reasons:
+          - {kind: witness-gap, source_id: artifact.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920.ia-reimpressio-pdf-b676ce5c}
+      - name: Lesson
+        source: scripture
+        verses:
+        - book: Sirach
+          ranges:
+          - begin: {chapter: 44, verse: 25}
+            end: {chapter: 44, verse: 27}
+          ref: Sirach 44:25-27
+        - book: Sirach
+          ranges:
+          - begin: {chapter: 45, verse: 2}
+            end: {chapter: 45, verse: 4}
+          ref: Sirach 45:2-4
+        - book: Sirach
+          ranges:
+          - begin: {chapter: 45, verse: 6}
+            end: {chapter: 45, verse: 9}
+          ref: Sirach 45:6-9
+        notes: Bonn PDF 967–968 prints a liturgical selection beginning Benedictio Domini super caput justi. Its text abridges and joins these Scripture ranges. Consult the Common for the words as read.
+      - name: Gradual
+        source: scripture
+        verses:
+        - book: Psalms
+          ranges:
+          - begin: {chapter: 91, verse: 13}
+            end: {chapter: 91, verse: 14}
+          ref: Psalm 91:13-14
+        - book: Psalms
+          ranges:
+          - begin: {chapter: 91, verse: 3}
+            end: {chapter: 91, verse: 3}
+          ref: Psalm 91:3
+      - name: Gospel
+        source: scripture
+        verses:
+        - book: John
+          ranges:
+          - begin: {chapter: 15, verse: 12}
+            end: {chapter: 15, verse: 16}
+          ref: John 15:12-16
+      - name: Offertory
+        source: scripture
+        verses:
+        - book: Psalms
+          ranges:
+          - begin: {chapter: 8, verse: 6}
+            end: {chapter: 8, verse: 7}
+          ref: Psalm 8:6-7
+      - name: Secret
+        source: composed
+        consultation_page: 968
+        notes: Vigil of an Apostle. The applicable second and third Secrets follow according to the rubrics.
+        text_status:
+          state: unavailable
+          scope: proper-body
+          reasons:
+          - {kind: witness-gap, source_id: artifact.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920.ia-reimpressio-pdf-b676ce5c}
+      - name: Communion
+        source: scripture
+        verses:
+        - book: Psalms
+          ranges:
+          - begin: {chapter: 20, verse: 6}
+            end: {chapter: 20, verse: 6}
+          ref: Psalm 20:6
+      - name: Postcommunion
+        source: composed
+        consultation_page: 968
+        notes: Vigil of an Apostle. The applicable second and third Postcommunions follow according to the rubrics.
+        text_status:
+          state: unavailable
+          scope: proper-body
+          reasons:
+          - {kind: witness-gap, source_id: artifact.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920.ia-reimpressio-pdf-b676ce5c}
+
     - key: s-angelae-mericiae-virginis
       departure: moved
       date: '05-31'
@@ -2520,6 +2708,131 @@ sections:
         hand missal (PDF 1114) also gives Si diligis me. The Bonn reprint
         (PDF 791) combines the later opening with the earlier Common title and
         an unresolved page number. Its intended reference remains uncertain.
+
+    - key: s-gregorii-barbadici-episcopi-confessoris
+      name: S. Gregorii Barbadici Episcopi et Confessoris
+      registry: '1962-06-17'
+      date: '06-17'
+      rank: III
+      kind: sanctoral
+      departure: absent
+      basis: >-
+        The universal Kalendarium in Bonn, PDF 30, leaves June 17 blank.
+        Its Sanctorale passes from June 15 to 18 (PDF 747–749).
+        Variationes in Breviario et Missali Romano, no. 9 b, AAS 52 (1960),
+        p. 707, enters Gregory Barbarigo in the universal calendar on June 17.
+        This does not determine an earlier particular calendar.
+        https://www.vatican.va/archive/aas/documents/AAS-52-1960-ocr.pdf#page=707
+
+    - key: s-antonii-mariae-claret-episcopi-confessoris
+      name: S. Antonii Mariae Claret Episcopi et Confessoris
+      registry: '1962-10-23'
+      date: '10-23'
+      rank: III
+      kind: sanctoral
+      departure: absent
+      basis: >-
+        The universal Kalendarium in Bonn, PDF 34, leaves October 23 blank.
+        Its Sanctorale passes from October 21 to 24 (PDF 922–923).
+        Variationes in Breviario et Missali Romano, no. 9 c, AAS 52 (1960),
+        p. 707, enters Anthony Mary Claret in the universal calendar on October 23.
+        https://www.vatican.va/archive/aas/documents/AAS-52-1960-ocr.pdf#page=707
+
+    - key: comm-s-marci-papae-confessoris
+      name: Pro S. Marco Papa et Confessore
+      registry: '1920-10-07-comm-s-marci-papae-confessoris'
+      date: '10-07'
+      rank: Comm.
+      kind: sanctoral
+      departure: replaced
+      basis: >-
+        Bonn PDF 905–907 directs a commemoration of Mark in the private Mass
+        of the Rosary. His own dated entry refers to the Common of Supreme
+        Pontiffs for the Mass and expressly excepts the three prayers printed
+        on PDF 907. The words of a generic papal oration do not fill those slots.
+      takes_from:
+        mass: commune-summorum-pontificum
+        citation: Bonn PDF 907 refers to Si diligis me and appoints its own three orations.
+        common_sets:
+          orations: {state: selected, option: c1-singular}
+      propers:
+      - name: Collect
+        source: composed
+        consultation_page: 907
+        notes: The dated Collect for Mark in Bonn, printed p. 803.
+        text_status:
+          state: unavailable
+          scope: proper-body
+          reasons:
+          - {kind: witness-gap, source_id: artifact.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920.ia-reimpressio-pdf-b676ce5c}
+      - name: Secret
+        source: composed
+        consultation_page: 907
+        notes: The dated Secret for Mark in Bonn, printed p. 803.
+        text_status:
+          state: unavailable
+          scope: proper-body
+          reasons:
+          - {kind: witness-gap, source_id: artifact.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920.ia-reimpressio-pdf-b676ce5c}
+      - name: Postcommunion
+        source: composed
+        consultation_page: 907
+        notes: The dated Postcommunion for Mark in Bonn, printed p. 803.
+        text_status:
+          state: unavailable
+          scope: proper-body
+          reasons:
+          - {kind: witness-gap, source_id: artifact.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920.ia-reimpressio-pdf-b676ce5c}
+
+    - key: s-birgittae-viduae
+      name: S. Birgittae Viduae
+      rank: Duplex
+      departure: renamed
+      basis: >-
+        The Bonn universal calendar (PDF 34) and October 8 entry (PDF 908,
+        printed p. 804) give Birgitta the rite duplex. The four martyrs appear
+        on October 7. Divino afflatu III.2 and III.5 appoint the minor Sunday
+        with commemoration of an occurring lesser double such as Birgitta.
+
+    - key: comm-ss-sergii-bacchi-marcelli-apuleii
+      departure: moved
+      date: '10-07'
+      basis: >-
+        Bonn PDF 34 and 905–908, printed pp. 801–804, place Sergius, Bacchus,
+        Marcellus and Apuleius on October 7 with Mark under the Most Holy Rosary.
+        The Rosary's private Mass commemorates Mark first and then the martyrs.
+        Their dated entry on PDF 907 refers to Sapientiam, the second Common of
+        several martyrs, and gives their own Collect, Secret and Postcommunion.
+        The later reference and three orations retain their later-source attribution.
+        Birgitta begins on October 8 on PDF 908.
+
+    - key: s-laurentii-brundusio-confessoris-ecclesiae-doctoris
+      name: S. Laurentii de Brundusio Confessoris et Ecclesiae Doctoris
+      registry: '1962-07-21'
+      date: '07-21'
+      rank: III
+      kind: sanctoral
+      departure: absent
+      basis: >-
+        The earlier universal calendar of the Bonn witness, PDF 32 and
+        804–806, inscribes only Praxedes on July 21. John XXIII's apostolic
+        letter Celsitudo ex humilitate, March 19, 1959 (AAS 51, pp. 456–459,
+        operative paragraph on p. 459), directs the universal Church to
+        observe Lawrence of Brindisi on July 21 as Confessor and Doctor.
+        Its particular-place appendix has a separate July 7 entry for
+        Lawrence as Confessor (PDF 1173).
+        https://www.vatican.va/content/john-xxiii/la/apost_letters/1959/documents/hf_j-xxiii_apl_19590319_celsitudo-humilitate.html
+
+    - key: comm-s-praxedis-virginis
+      name: S. Praxedis Virginis
+      rank: Simplex
+      departure: renamed
+      basis: >-
+        Bonn PDF 32 and 804–806, printed pp. 700–702, inscribe Praxedes
+        on July 21 as a simple feast and print her ten Proper positions.
+        The later commemoration under this key has the same cited Scripture
+        positions, including 1 Corinthians 7:25–34 and Matthew 13:44–52.
+        The wording carried through the later source retains its attribution.
 
     - key: s-ioseph-opificis-sponsi-beatae-mariae
       name: S. Ioseph Opificis, Sponsi Beatae Mariae Virginis, Confessoris

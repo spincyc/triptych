@@ -15,6 +15,7 @@ import json
 import subprocess
 import sys
 import unittest
+from unittest import mock
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -419,6 +420,48 @@ class AllYearsRemediationTests(unittest.TestCase):
 
     # ------------------------------------------------------------------ Non-regression
 
+    def test_four_privileged_ferias_keep_the_office_and_apply_each_native_feast_grade(self) -> None:
+        edition = "roman-pre-1955"
+        expected = {
+            "2027-02-10": ("ash-wednesday", "s-scholasticae-virginis", "commemorated", True),
+            "2028-04-11": ("holy-tuesday", "s-leonis-i-papae-confessoris-ecclesiae", "commemorated", True),
+            "2029-02-14": ("ash-wednesday", "comm-s-valentini-presbyteri-martyris", "commemorated", False),
+            "2030-04-17": ("holy-wednesday", "comm-s-aniceti-papae-martyris", "commemorated", False),
+            "2035-03-19": ("holy-monday", "s-ioseph-sponsi-beatae-mariae-virginis", "transferred", False),
+            "2066-02-24": ("ash-wednesday", "s-matthiae-apostoli", "transferred", False),
+        }
+        results = self.derive_batch([(date, edition, date) for date in expected])
+        for date, (principal, feast, disposition, at_sung) in expected.items():
+            with self.subTest(date=date):
+                branch = self._branch(results[date])
+                self.assertTrue(branch["settled"])
+                self.assertEqual(branch["winner"]["key"], principal)
+                self.assertEqual(next(r for r in branch["losers"] if r["id"] == feast)["disposition"], disposition)
+                low = [r["source_key"] for r in branch["orations"]["low_mass"]]
+                sung = [r["source_key"] for r in branch["orations"]["sung_non_conventual"]]
+                self.assertEqual(feast in low, disposition == "commemorated")
+                self.assertEqual(feast in sung, at_sung)
+                if disposition == "commemorated" and not at_sung:
+                    self.assertTrue(any("first Vespers" in r["what"] for r in branch["remarks"]))
+        result = self._branch(self.derive_batch([("chair", edition, "2034-02-22")])["chair"])
+        paul = "comm-s-pauli-apostoli"
+        self.assertEqual(next(r for r in result["readable"] if r["key"] == paul)["state"], "unresolved")
+        self.assertTrue(any("independent commemoration" in r["what"] for r in result["remarks"]))
+        self.assertNotIn(paul, [r["source_key"] for r in result["orations"]["low_mass"]])
+
+    def test_uncertain_feast_grade_limits_the_secondary_disposition_only(self) -> None:
+        edition = "roman-pre-1955"
+        feast = "s-scholasticae-virginis"
+        classification = self.rubrics[edition]["keys"][feast]
+        self.assertIs(classification["native_grade"], True)
+        with mock.patch.dict(classification, {"native_grade": False}):
+            branch = self._branch(self.derive_batch([("unknown", edition, "2027-02-10")])["unknown"])
+        self.assertTrue(branch["settled"])
+        self.assertEqual(branch["winner"]["key"], "ash-wednesday")
+        self.assertEqual(next(r for r in branch["readable"] if r["key"] == feast)["state"], "unresolved")
+        self.assertTrue(any("feast grade is unverified" in r["what"] for r in branch["remarks"]))
+        self.assertEqual([r["source_key"] for r in branch["orations"]["low_mass"]], ["ash-wednesday"])
+
     def test_palm_sunday_keeps_its_mass_when_the_annunciation_has_a_named_transfer(self) -> None:
         edition = "roman-pre-1955"
         feast = "annuntiatio-beatae-mariae-virginis"
@@ -433,14 +476,190 @@ class AllYearsRemediationTests(unittest.TestCase):
         monday = self._branch(results["annunciation"])
         self.assertEqual((monday["winner"]["key"], monday["winner"]["source"]), (feast, "arrived"))
 
-    def test_roman_pre_1955_unchanged_by_bissextile_or_general_transfers(self) -> None:
+    def test_earlier_missal_transfers_joseph_to_the_next_eligible_weekday(self) -> None:
+        edition = "roman-pre-1955"
+        feast = "s-ioseph-sponsi-beatae-mariae-virginis"
+        pairs = [
+            ("2028-03-19", "lent-3", "2028-03-20"),
+            ("2034-03-19", "lent-4", "2034-03-20"),
+            ("2035-03-19", "holy-monday", "2035-04-03"),
+        ]
+        dates = [d for source, _, target in pairs for d in (source, target)]
+        dates.extend(["2027-03-19", "2035-04-02"])
+        results = self.derive_batch([(day, edition, day) for day in dates])
+        for source, principal, target in pairs:
+            with self.subTest(source=source):
+                original = self._branch(results[source])
+                self.assertEqual(original["winner"]["key"], principal)
+                lost = next(row for row in original["losers"] if row["id"] == feast)
+                self.assertEqual((lost["disposition"], lost["destination"]), ("transferred", target))
+                arrived = self._branch(results[target])["winner"]
+                self.assertEqual((arrived["key"], arrived["source"]), (feast, "arrived"))
+        self.assertEqual(self._branch(results["2027-03-19"])["winner"]["key"], feast)
+        self.assertEqual(self._branch(results["2035-04-02"])["winner"]["key"], "annuntiatio-beatae-mariae-virginis")
+
+    def test_roman_pre_1955_bissextile_moves_only_the_two_named_feasts(self) -> None:
+        edition = "roman-pre-1955"
+        for year in (2027, 2028, 2032, 2036, 2100):
+            fixed = self.cd.fixed_dates(self.indices[edition], year)
+            for key, nominal in (("s-matthiae-apostoli", 24), ("s-gabrielis-a-virgine-perdolente-confessoris", 27)):
+                with self.subTest(year=year, key=key):
+                    placements = [(day, row["rule"]) for day, rows in fixed.items() for row in rows
+                                  if row["key"] == key]
+                    leap = year in (2028, 2032, 2036)
+                    self.assertEqual([(day.month, day.day) for day, _ in placements], [(2, nominal + leap)])
+                    self.assertEqual(placements[0][1], self.cd.EARLIER_BISSEXTILE_RULE if leap else self.cd.FIXED_DATE_RULE)
+        # The printed rule names individual feasts, not every entry in the date range.
+        extra = {"key": "another-feast", "date_parts": (2, 26)}
+        index = {**self.indices[edition], "masses": {extra["key"]: extra}}
+        self.assertEqual([day.day for day in self.cd.fixed_dates(index, 2028)], [26])
+
+    def test_earlier_matthias_vigil_keeps_its_appointments_and_ash_wednesday_exception(self) -> None:
+        vigil = "vigil-saint-matthias"
+        edition = "roman-pre-1955"
+        # 2031 anticipates a non-leap Sunday; 2036 anticipates a leap-year Sunday.
+        dates = ("2027-02-23", "2028-02-24", "2029-02-23", "2030-02-23", "2031-02-22",
+                 "2032-02-24", "2033-02-23", "2034-02-23", "2035-02-23", "2036-02-23",
+                 "2039-02-23", "2072-02-24")
+        result = self.derive_batch([(d, edition, d) for d in dates])
+        for d in dates:
+            with self.subTest(date=d):
+                branch = self._branch(result[d])
+                vigil_row = next(row for row in branch["readable"] if row["key"] == vigil)
+                if d in {"2039-02-23", "2072-02-24"}:
+                    self.assertEqual(branch["winner"]["key"], "ash-wednesday")
+                    self.assertNotIn(vigil_row["state"], ("option", "said", "additional"))
+                    self.assertFalse(branch["massChoices"])
+                elif d == "2028-02-24":
+                    self.assertEqual((branch["winner"]["key"], vigil_row["state"]), (vigil, "said"))
+                    self.assertFalse(branch["massChoices"])
+                else:
+                    self.assertEqual(vigil_row["state"], "option")
+                    self.assertIn("Bonn PDF 652", vigil_row["locus"])
+                    choices = branch["massChoices"][0]["among"]
+                    self.assertEqual(len(choices), len({row["key"] for row in choices}))
+                    self.assertIn(branch["winner"]["key"], [row["key"] for row in choices])
+                    if d in {"2027-02-23", "2029-02-23", "2034-02-23", "2035-02-23"}:
+                        self.assertEqual([row["id"] for row in choices], ["principal", "feria", "vigil"])
+                if d != "2028-02-24":
+                    for seats in branch["orations"].values():
+                        self.assertIn(vigil, [row["of"] for row in seats])
+                        if d == "2031-02-22":
+                            self.assertEqual([row["of"] for row in seats],
+                                             ["cathedrae-s-petri-apostoli", "comm-s-pauli-apostoli", vigil])
+                    loser = next(row for row in branch["losers"] if row["id"] == vigil)
+                    self.assertIn("conventual Mass of the occurring feast", loser["why"])
+                placements = self.cd.fixed_dates(self.indices[edition], int(d[:4]))
+                self.assertEqual([day.isoformat() for day, rows in placements.items()
+                                  if any(row["key"] == vigil for row in rows)], [d])
+        self.assertNotIn(vigil, self.indices["roman-1962"]["masses"])
+        self.assertNotIn(vigil, self.indices["postconciliar"]["masses"])
+
+    def test_later_universal_inscriptions_and_praxedes_across_the_decade(self) -> None:
+        earlier, later = "roman-pre-1955", "roman-1962"
+        gregory = "s-gregorii-barbadici-episcopi-confessoris"
+        lawrence = "s-laurentii-brundusio-confessoris-ecclesiae-doctoris"
+        claret = "s-antonii-mariae-claret-episcopi-confessoris"
+        praxedes = "comm-s-praxedis-virginis"
+        removals = {"06-17": gregory, "07-21": lawrence, "10-23": claret}
+        for key in removals.values():
+            self.assertNotIn(key, self.indices[earlier]["masses"])
+            self.assertIn(key, self.indices[later]["masses"])
+        queries = [(f"{cal}:{year}-{day}", cal, f"{year}-{day}")
+                   for year in range(2027, 2037) for day in removals for cal in (earlier, later)]
+        result = self.derive_batch(queries)
+        for identity, cal, date in queries:
+            with self.subTest(calendar=cal, date=date):
+                branch = self._branch(result[identity])
+                keys = {one["key"] for one in branch["candidates"]}
+                removed = removals[date[5:]]
+                if cal == later:
+                    self.assertIn(removed, keys)
+                    continue
+                self.assertNotIn(removed, keys)
+                winner = branch["winner"]
+                self.assertIsNotNone(winner)
+                if date.endswith("07-21"):
+                    if date.startswith(("2029", "2035")):
+                        self.assertEqual(winner["formulary"]["key"], "missa-de-s-maria-in-sabbato-5")
+                    elif date.startswith("2030"):
+                        self.assertEqual(winner["key"], "pentecost-6")
+                    else:
+                        self.assertEqual(winner["key"], praxedes)
+                    self.assertIn(praxedes, [row["of"] for row in branch["orations"]["low_mass"]])
+
+    def test_free_octave_weekdays_verify_both_the_feast_window_and_the_calendar(self) -> None:
+        cal = "roman-pre-1955"
+        corpus, heart = "corpus-christi", "sacred-heart"
+        appointed = {"2028-06-17": corpus, "2031-06-17": corpus, "2033-06-17": corpus,
+                     "2036-06-17": corpus, "2034-06-17": heart}
+        # June 16 is independently blank; June 18 has an occurring saint.
+        dates = [f"{year}-06-17" for year in range(2027, 2037)] + ["2028-06-16", "2028-06-18"]
+        appointed["2028-06-16"] = corpus
+        result = self.derive_batch([(d, cal, d) for d in dates])
+        for date in dates:
+            with self.subTest(date=date):
+                branch = self._branch(result[date])
+                winner = branch["winner"]
+                if date not in appointed:
+                    self.assertNotIn((winner or {}).get("id"),
+                                     ("implied:free-weekday-within-corpus-christi-octave",
+                                      "implied:free-weekday-within-sacred-heart-octave"))
+                    continue
+                mass = appointed[date]
+                self.assertEqual(winner["nature"], "day-within-an-octave")
+                self.assertEqual(winner["formulary"]["key"], mass)
+                said = next(one for one in branch["readable"] if one["state"] == "said")
+                self.assertEqual(said["key"], mass)
+                self.assertIn("Bonn PDF", said["locus"])
+                self.assertIn("third", said["why"])
+                if mass == corpus:
+                    self.assertIn("private read Mass", said["why"])
+
+    def test_october_rosary_private_orations_and_birgitta_date(self) -> None:
+        cal = "roman-pre-1955"
+        rosary, birgitta = "beatae-mariae-virginis-a-rosario", "s-birgittae-viduae"
+        mark, martyrs = "comm-s-marci-papae-confessoris", "comm-ss-sergii-bacchi-marcelli-apuleii"
+        dates = [f"{year}-10-{day}" for year in range(2027, 2037) for day in ("07", "08")]
+        result = self.derive_batch([(d, cal, d) for d in dates])
+        for date in dates:
+            with self.subTest(date=date):
+                branch = self._branch(result[date])
+                keys = [row["of"] for row in branch["orations"]["low_mass"]]
+                sung = [row["of"] for row in branch["orations"]["sung_non_conventual"]]
+                if date.endswith("08"):
+                    self.assertNotIn(martyrs, [one["key"] for one in branch["candidates"]])
+                    sunday = {"2028-10-08": "pentecost-18", "2034-10-08": "pentecost-19"}.get(date)
+                    self.assertEqual(branch["winner"]["key"], sunday or birgitta)
+                    self.assertIn(birgitta, keys)
+                    continue
+                sunday = {"2029-10-07": ["pentecost-20"], "2035-10-07": ["pentecost-21"]}.get(date, [])
+                self.assertEqual(branch["winner"]["key"], rosary)
+                self.assertEqual(keys, [rosary, *sunday, mark, martyrs])
+                self.assertEqual(sung, [rosary, *sunday])
+        for year in range(2027, 2037):
+            placed = self.cd.fixed_dates(self.indices["roman-1962"], year)
+            self.assertEqual([d.isoformat() for d, rows in placed.items() if any(r["key"] == martyrs for r in rows)],
+                             [f"{year}-10-08"])
+
+    def test_simple_saints_yield_only_to_an_occurring_saturday_office(self) -> None:
+        dates = ("2027-04-17", "2032-04-17", "2032-02-14", "2026-02-14")
+        result = self.derive_batch([(d, "roman-pre-1955", d) for d in dates])
+        for date in dates:
+            with self.subTest(date=date):
+                branch = self._branch(result[date])
+                saint = "comm-s-aniceti-papae-martyris" if date.endswith("04-17") else "comm-s-valentini-presbyteri-martyris"
+                self.assertIn(saint, [p["of"] for p in branch["orations"]["low_mass"]])
+                if date == "2032-02-14":
+                    self.assertEqual(branch["winner"]["key"], "saturday-after-ash-wednesday")
+                else:
+                    self.assertEqual(branch["winner"]["nature"], "office")
+
+    def test_roman_pre_1955_preserves_the_proper_seat_of_all_souls(self) -> None:
         res = self.derive_batch([
-            ("pre55-2028-24", "roman-pre-1955", "2028-02-24"),
             ("pre55-2036-1102", "roman-pre-1955", "2036-11-02"),
             ("pre55-2036-1103", "roman-pre-1955", "2036-11-03"),
         ])
-        # roman-pre-1955 stays untouched by 1962 bissextile rule
-        self.assertIn("s-matthiae-apostoli", [c["key"] for c in self._branch(res["pre55-2028-24"])["candidates"]])
         # All Souls proper seat still works in roman-pre-1955
         self.assertEqual(self._branch(res["pre55-2036-1102"])["winner"]["id"], "pentecost-22")
         self.assertEqual(self._branch(res["pre55-2036-1103"])["winner"]["id"], "commemoratione-omnium-fidelium-defunctorum")

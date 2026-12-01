@@ -395,6 +395,10 @@
     for (const rule of rubrics.implied || []) {
       if (!windowHolds(rule, owner, isoDate, season, weekday)) continue;
 
+      const octave = rule.free_octave_mass;
+      if (octave && (present.length ||
+          !(((rubrics.precedence || {}).uninscribed_octave_weekdays || {}).month_days || []).includes(monthDay(isoDate)))) continue;
+
       let basis = basisOf(rubrics, rule.basis);
       let office = null;
       // RG 78: on a Saturday carrying a fourth-class feria the Office is of Our
@@ -402,7 +406,7 @@
       // every third-class feast, so naming it changes what the day is called
       // without changing what wins.
       const saturday = rubrics.saturday_office;
-      let ownMass = null;
+      let ownMass = octave || null;
       if (
         saturday && !saturday.stated_only && weekday === 'saturday' &&
         basis && saturday.when_implied_basis === basis.id
@@ -537,21 +541,18 @@
   }
 
   function properSeatDestination(seat, owner, sourceDate) {
-    if (seat.seat_easter_offset != null) {
+    if (seat.impeded_when_weekday && weekdayOf(sourceDate) !== seat.impeded_when_weekday) return null;
+    const window = seat.impeded_when_easter_offset_between;
+    if (window || seat.seat_easter_offset != null) {
       const easter = anchor(owner, 'easter');
       if (!easter) return null;
-      const offset = Math.round((stamp(sourceDate) - stamp(easter)) / DAY);
-      const window = seat.impeded_when_easter_offset_between || [];
-      if (offset >= window[0] && offset <= window[1]) {
-        return shift(easter, seat.seat_easter_offset);
+      if (window) {
+        const offset = Math.round((stamp(sourceDate) - stamp(easter)) / DAY);
+        if (offset < window[0] || offset > window[1]) return null;
       }
-      return null;
+      if (seat.seat_easter_offset != null) return shift(easter, seat.seat_easter_offset);
     }
-    if (seat.seat_offset_days != null) {
-      if (!seat.impeded_when_weekday || weekdayOf(sourceDate) === seat.impeded_when_weekday) {
-        return shift(sourceDate, seat.seat_offset_days);
-      }
-    }
+    if (seat.seat_offset_days != null) return shift(sourceDate, seat.seat_offset_days);
     return null;
   }
 
@@ -963,7 +964,7 @@
     const allowed = [
       'candidate_key', 'candidate_key_matches', 'candidate_basis',
       'candidate_origin', 'candidate_wins', 'with_basis',
-      'with_precedence_place'
+      'with_precedence_place', 'unless_ferial_office_prescribed'
     ];
     const fields = Object.keys(when || {});
     const unknown = fields.filter((field) => allowed.indexOf(field) < 0);
@@ -1013,6 +1014,10 @@
       .filter(function (entry) {
         if (!entry.when || Boolean(entry.when.candidate_wins) !== Boolean(winnerScoped)) {
           return false;
+        }
+        if (entry.when.unless_ferial_office_prescribed) {
+          const privilege = privilegedObservance(rubrics, candidates);
+          if (privilege && privilege.rule.feast_occurrence) return false;
         }
         return unsettledConditionHolds(entry.when, candidates, winner);
       })
@@ -1197,6 +1202,14 @@
     return one.basis && one.basis.competes !== false && one.row != null;
   }
 
+  function privilegedObservance(rubrics, candidates) {
+    for (const rule of (rubrics.precedence || {}).privileged_observances || []) {
+      const holder = candidates.find(one => one.source === 'index' && rule.keys.includes(one.key));
+      if (holder) return {holder, rule};
+    }
+    return null;
+  }
+
   function rank(rubrics, candidates, unsettled, owner, isoDate) {
     const contest = [];
     const defeated = [];
@@ -1204,8 +1217,15 @@
     // table, so it can never take the day — but it is still due its collect.
     // Dropping it here for not competing is how a third collect goes missing.
     const standingAside = [];
+    const privileged = privilegedObservance(rubrics, candidates);
+    const feria = privileged && privileged.rule.feast_occurrence;
+    if (feria) privileged.holder.ferialOccurrence = feria;
 
     for (const one of candidates) {
+      if (feria && one.rule && one.rule.origin === 'fixed-date' && (!one.known || one.basis.nature === 'unknown')) {
+        standingAside.push(one);
+        continue;
+      }
       if (!one.known) {
         unsettled.push({
           what: one.id,
@@ -1291,6 +1311,16 @@
       }
     }
 
+    // Some named days take precedence over every competing feast. Their
+    // claim comes from the printed rule, independently of the numeric table.
+    const privilege = privilegedObservance(rubrics, contest);
+    if (privilege) {
+      for (const one of contest) {
+        if (one === privilege.holder || defeated.includes(one)) continue;
+        one.defeatedBy = {override: privilege.rule, by: privilege.holder.id};
+        defeated.push(one);
+      }
+    }
     const standing = contest.filter((one) => defeated.indexOf(one) < 0);
     if (!standing.length) return { winner: null, contest: contest, defeated: defeated, aside: standingAside };
 
@@ -1456,7 +1486,53 @@
     return rule;
   }
 
+  // The older Office table gives these four ferias the whole Office. Its
+  // secondary rulings depend on the earlier feast grade and, for simple
+  // feasts at solemn Mass, on the commemoration at first Vespers.
+  function disposeFerialFeasts(rubrics, winner, losers, owner, isoDate, sung, remarks, option, generalDestinations) {
+    const rule = winner.ferialOccurrence;
+    const isFeast = one => ['feast', 'commemoration', 'unknown'].includes(one.basis.nature);
+    const other = losers.filter(one => !isFeast(one));
+    const held = other.length ? dispose(rubrics, Object.assign({}, winner, {ferialOccurrence: null}),
+      other, owner, isoDate, sung, remarks, option, generalDestinations) : {losers: [], commemorations: []};
+    const out = held.losers;
+    const admitted = held.commemorations;
+    for (const loser of losers.filter(isFeast)) {
+      const result = {candidate: loser, id: loser.id, locus: rule.locus};
+      const native = (rubrics.keys[loser.key] || {}).native_grade;
+      const seat = matchingProperSeat(rubrics, loser.key, owner, isoDate);
+      const simple = native && rule.simple_rows.includes(loser.row);
+      if (seat || (native && rule.transfer_rows.includes(loser.row))) {
+        const move = transferOf(rubrics, loser, winner, owner, isoDate, option, generalDestinations);
+        Object.assign(result, move || {disposition: 'transferred', locus: rule.locus,
+          why: 'The occurring first- or second-class double transfers. Its destination is unverified.'});
+      } else if (native && (rule.commemorate_rows.includes(loser.row) || (simple && !sung))) {
+        result.disposition = 'commemorated';
+        result.kind = 'ordinary';
+        result.why = simple ? 'The simple feast is commemorated at private Mass.' :
+          'The Breviary commemorates this feast at the ferial Office. The Missal admits its commemoration at Mass.';
+        admitted.push(Object.assign({}, loser, {basis: Object.assign({}, loser.basis,
+          {commemoration_locus: rule.locus, why: result.why})}));
+        if (simple) remarks.push({what: loser.name + ' is commemorated at private Mass. At solemn Mass this requires a commemoration at first Vespers, which is unverified here.', locus: rule.locus});
+      } else {
+        result.disposition = 'unresolved';
+        result.why = simple ? 'Commemoration at solemn Mass depends on first Vespers, which is unverified.' :
+          'The earlier feast grade is unverified, so its commemoration or transfer is unresolved.';
+        if (rule.dependent && loser.key === rule.dependent.companion && losers.some(one => one.key === rule.dependent.host)) {
+          result.locus = rule.dependent.locus;
+          result.why = 'The named companion belongs to the Mass of its host. Its independent commemoration at the ferial Mass is unverified.';
+        }
+        if (!sung) remarks.push({what: loser.name + ' — ' + result.why, locus: result.locus});
+      }
+      out.push(result);
+    }
+    return {losers: out, commemorations: admitted.sort((a, b) => a.row - b.row), ceiling: null};
+  }
+
   function dispose(rubrics, winner, losers, owner, isoDate, sung, remarks, option, generalDestinations) {
+    if (winner && winner.ferialOccurrence) {
+      return disposeFerialFeasts(rubrics, winner, losers, owner, isoDate, sung, remarks, option, generalDestinations);
+    }
     const out = [];
     const admitted = [];
     const ceiling = ceilingFor(rubrics, winner, sung, isoDate);
@@ -1530,7 +1606,35 @@
     // Second pass: which of the rest may be commemorated, in the order RG 113
     // gives — the season first, then the table.
     const eligible = [];
+    const vigilRule = (rubrics.commemoration || {}).matthias_vigil;
+    const withVigil = vigilRule && winner && winner.source === 'index' &&
+      remaining.some(one => one.key === vigilRule.vigil && one.source === 'index') &&
+      (vigilRule.feast_hosts.includes(winner.key) || winner.basis.nature === 'feria');
+    const rosary = (rubrics.commemoration || {}).rosary_private_mass;
+    const privateRosary = rosary && winner && winner.source === 'index' &&
+      winner.key === rosary.principal && monthDay(isoDate) === rosary.month_day;
     for (const loser of remaining) {
+      if (privateRosary && loser.source === 'implied' && loser.basis.nature === 'office') {
+        out.push({candidate: loser, id: loser.id, disposition: 'omitted', locus: rosary.locus, why: rosary.why});
+        continue;
+      }
+      if (privateRosary && loser.source === 'index' && rosary.ordered.includes(loser.key)) {
+        if (sung) {
+          out.push({candidate: loser, id: loser.id, disposition: 'omitted', locus: rosary.locus, why: rosary.why});
+        } else {
+          eligible.push(Object.assign({}, loser, {properAdmission: true, properOrder: rosary.ordered.indexOf(loser.key),
+            basis: Object.assign({}, loser.basis, {why: rosary.why, commemoration_locus: rosary.locus})}));
+        }
+        continue;
+      }
+      if (withVigil && (loser.key === vigilRule.vigil ||
+          (winner.key === vigilRule.chair && loser.key === vigilRule.companion))) {
+        const first = loser.key === vigilRule.companion;
+        const why = first ? vigilRule.companion_why : vigilRule.vigil_why;
+        eligible.push(Object.assign({}, loser, {properAdmission: true, beforeOthers: first,
+          basis: Object.assign({}, loser.basis, {why, commemoration_locus: vigilRule.locus})}));
+        continue;
+      }
       if (loser.basis.commemoration === 'none') {
         out.push({
           candidate: loser,
@@ -1569,8 +1673,11 @@
     // the table and goes last.
     const LAST = Number.MAX_SAFE_INTEGER;
     eligible.sort(function (a, b) {
+      if (Boolean(a.beforeOthers) !== Boolean(b.beforeOthers)) return a.beforeOthers ? -1 : 1;
       const seasonal = (b.basis.de_tempore ? 1 : 0) - (a.basis.de_tempore ? 1 : 0);
-      return seasonal || ((a.row == null ? LAST : a.row) - (b.row == null ? LAST : b.row));
+      if (seasonal) return seasonal;
+      if (a.properOrder != null && b.properOrder != null) return a.properOrder - b.properOrder;
+      return (a.row == null ? LAST : a.row) - (b.row == null ? LAST : b.row);
     });
 
     const order = (rubrics.commemoration && rubrics.commemoration.order) || {};
@@ -1581,6 +1688,12 @@
 
     for (const loser of eligible) {
       const privileged = loser.basis.commemoration === 'privileged';
+      if (loser.properAdmission) {
+        admitted.push(loser);
+        out.push({candidate: loser, id: loser.id, disposition: 'commemorated', kind: 'ordinary',
+          locus: loser.basis.commemoration_locus, why: loser.basis.why});
+        continue;
+      }
       let refusal = null;
 
       if (!ceiling) {
@@ -1629,7 +1742,11 @@
       });
     }
 
-    if (order.gloss && admitted.length > 1) {
+    if (privateRosary) {
+      remarks.push({locus: rosary.locus, what: rosary.why});
+    } else if (withVigil) {
+      remarks.push({locus: vigilRule.locus, what: vigilRule.vigil_why});
+    } else if (order.gloss && admitted.length > 1) {
       remarks.push({ locus: order.locus, what: order.gloss });
     }
     return {
@@ -1638,7 +1755,7 @@
       // The ceiling that applied, whether or not it refused anything: "how many
       // collects, and why" is the question this page exists to answer, and the
       // answer is this rule even on a day where nothing was turned away.
-      ceiling: ceiling
+      ceiling: ceiling && !withVigil && !privateRosary
         ? {
             clause: ceiling.clause || null,
             max: ceiling.max,
@@ -1739,20 +1856,27 @@
       if (when.weekday && when.weekday !== weekday) continue;
       if (when.season && when.season !== entry.season) continue;
       if (when.winner_basis && when.winner_basis !== winner.basis.id) continue;
+      if ((when.except_winners || []).includes(winner.key)) continue;
       if (when.with_candidate &&
           !candidates.some((one) => one.key === when.with_candidate)) continue;
 
       const own = winner.formulary && winner.formulary.kind === 'own'
         ? winner.formulary.key : null;
-      const among = (entry.among || []).map(function (option) {
-        return {
-          id: option.id,
-          label: option.label,
-          key: option.takes === 'office_mass' ? own : (option.mass || null),
-          locus: option.locus || null,
-          why: option.why || null
-        };
-      }).filter((one) => one.key);
+      const among = [];
+      for (const option of entry.among || []) {
+        let key = option.mass || null;
+        if (option.takes === 'office_mass') key = own;
+        if (option.takes === 'principal_mass') key = candidateFormularyKey(winner);
+        if (option.takes === 'occurring_feria') {
+          const feria = candidates.find(one => one.source === 'index' && one.basis.nature === 'feria');
+          key = feria ? candidateFormularyKey(feria) : null;
+        }
+        if (!key || among.some(one => one.key === key)) continue;
+        among.push({
+          id: option.id, label: option.label, key: key,
+          locus: option.locus || null, why: option.why || null
+        });
+      }
       if (among.length < 2) continue;
 
       out.push({
@@ -1858,8 +1982,8 @@
         key: held && held.key ? held.key : winner.key,
         label: held && held.kind === 'borrowed' ? held.name : winner.name,
         state: 'said',
-        locus: candidateLocus(winner),
-        why: candidateWhy(winner)
+        locus: (winner.impliedBy && winner.impliedBy.free_octave_mass || {}).locus || candidateLocus(winner),
+        why: (winner.impliedBy && winner.impliedBy.free_octave_mass || {}).why || candidateWhy(winner)
       });
     } else {
       // A rubrically authorized choice is settled precisely because it is not
@@ -1904,7 +2028,8 @@
         id: one.id,
         key: candidateFormularyKey(candidate),
         label: candidate.name,
-        state: one.disposition === 'commemorated' || one.disposition === 'attached' ? 'commemorated' : 'displaced',
+        state: one.disposition === 'unresolved' ? 'unresolved' :
+          (one.disposition === 'commemorated' || one.disposition === 'attached' ? 'commemorated' : 'displaced'),
         disposition: one.disposition,
         locus: one.locus || null,
         why: one.why
@@ -2236,6 +2361,9 @@
     }
     const commemoratedSunday = low.commemorations.find(function (one) { return one.properCommemoration; });
     const vigilRule = commemoratedSunday && commemoratedSunday.properCommemoration;
+    const rosaryRule = (rubrics.commemoration || {}).rosary_private_mass;
+    const rosaryOffice = rosaryRule && winner && winner.source === 'index' &&
+      winner.key === rosaryRule.principal && monthDay(isoDate) === rosaryRule.month_day;
     const ceilings = commemorates
       ? { low_mass: low.ceiling, sung_non_conventual: sung ? sung.ceiling : null }
       : null;
@@ -2390,6 +2518,9 @@
       }} : vigilRule ? {oration_execution: {
         scope: 'dated-mass-of-office', occasion: 'nativity-vigil-on-sunday', principal: vigilRule.principal,
         commemorated: vigilRule.commemorated, slots: vigilRule.slots, locus: vigilRule.prayer_locus
+      }} : rosaryOffice ? {oration_execution: {
+        scope: 'dated-mass-of-office', occasion: 'private-mass-of-the-rosary', principal: rosaryRule.principal,
+        commemorated: rosaryRule.ordered, slots: ['Collect', 'Secret', 'Postcommunion'], locus: rosaryRule.locus
       }} : {}),
       ceilings: ceilings,
       extras: extras,

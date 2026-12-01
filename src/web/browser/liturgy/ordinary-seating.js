@@ -2113,40 +2113,61 @@
       throw error;
     }
     const execution = context.execution;
-    if (execution.occasion === 'nativity-vigil-on-sunday') {
+    const nativityVigil = execution.occasion === 'nativity-vigil-on-sunday';
+    const privateRosary = execution.occasion === 'private-mass-of-the-rosary';
+    if (nativityVigil || privateRosary) {
       const series = context.series || [];
+      const sunday = new Date(context.date + 'T00:00:00Z').getUTCDay() === 0;
+      const commemorations = series.slice(1);
+      const mark = 'comm-s-marci-papae-confessoris', martyrs = 'comm-ss-sergii-bacchi-marcelli-apuleii';
       if (context.calendar !== 'roman-pre-1955' || execution.scope !== 'dated-mass-of-office' ||
-          !/^\d{4}-12-24$/.test(context.date || '') || new Date(context.date + 'T00:00:00Z').getUTCDay() !== 0 ||
-          execution.principal !== 'vigil-nativity-lord' || context.mainKey !== execution.principal ||
-          execution.commemorated !== 'advent-4' || typeof execution.locus !== 'string' || !execution.locus.trim() ||
+          context.mainKey !== execution.principal || typeof execution.locus !== 'string' || !execution.locus.trim() ||
           JSON.stringify(execution.slots) !== JSON.stringify(['Collect', 'Secret', 'Postcommunion']) ||
-          series.length !== 2 || series[0].position !== 1 || series[0].source_key !== execution.principal ||
-          series[1].position !== 2 || series[1].source_key !== execution.commemorated ||
-          series[1].kind !== 'privileged commemoration') {
+          !series.length || series[0].source_key !== execution.principal ||
+          series.some(function (row, index) { return row.position !== index + 1; })) {
+        fail('unsupported-oration-context', 'the earlier dated Mass needs its admitted and ordered main-form series');
+      }
+      if (nativityVigil && (!/^\d{4}-12-24$/.test(context.date || '') || !sunday ||
+          execution.principal !== 'vigil-nativity-lord' || execution.commemorated !== 'advent-4' ||
+          commemorations.length !== 1 || commemorations[0].source_key !== execution.commemorated ||
+          commemorations[0].kind !== 'privileged commemoration')) {
         fail('unsupported-oration-context', 'Sunday Nativity Vigil needs the exact admitted Advent IV commemoration');
       }
-      const owners = (context.owners || []).filter(function (owner) { return owner.key === execution.commemorated; });
-      if (owners.length !== 1) fail('oration-source-slot-unbound', 'the Advent IV source formulary is missing or ambiguous');
+      if (privateRosary) {
+        const saints = commemorations.slice(sunday ? 1 : 0);
+        if (!/^\d{4}-10-07$/.test(context.date || '') || execution.principal !== 'beatae-mariae-virginis-a-rosario' ||
+            JSON.stringify(execution.commemorated) !== JSON.stringify([mark, martyrs]) ||
+            (sunday && (!commemorations.length || commemorations[0].kind !== 'privileged commemoration' ||
+              !/^pentecost-\d+$/.test(commemorations[0].source_key))) ||
+            saints.length !== 2 || saints[0].source_key !== mark || saints[1].source_key !== martyrs ||
+            saints.some(function (row) { return row.kind !== 'ordinary commemoration'; })) {
+          fail('unsupported-oration-context', 'the private Rosary Mass needs Mark and the four martyrs in printed order');
+        }
+      }
       return execution.slots.map(function (slot) {
-        const matches = function (list) {
-          return list.map(properRow).filter(function (row) {
+        function oneSlot(list) {
+          const matches = list.map(properRow).filter(function (row) {
             return row.proper.name === slot && formIdOf(row.proper) === 'main';
           });
-        };
-        const anchors = matches(rows), members = matches(owners[0].rows);
-        if (anchors.length !== 1 || members.length !== 1 ||
-            members[0].proper.appointment_applicability || members[0].proper.ordinary_disposition ||
-            members[0].proper.source_path_relation) {
-          fail('oration-source-slot-unbound', 'the Sunday Nativity Vigil needs one unqualified main-form ' + slot + ' in each Mass');
+          if (matches.length !== 1 || matches[0].proper.appointment_applicability ||
+              matches[0].proper.ordinary_disposition || matches[0].proper.source_path_relation ||
+              matches[0].proper.taken_from) {
+            fail('oration-source-slot-unbound', 'the dated Mass needs one proper, unqualified main-form ' + slot);
+          }
+          return matches[0];
         }
-        const member = {key: execution.commemorated, sourceIndex: members[0].sourceIndex,
-          proper: members[0].proper, of_name: series[1].of_name};
-        return {sourceIndex: anchors[0].sourceIndex, slot: slot, groups: [{
-          kind: 'commemoration', count: 1, position: 2, conclusion: series[1].conclusion,
-          locus: execution.locus, placement_locus: execution.locus, slot: slot,
-          conclusion_group: 2, conclusion_final: true, members: [member],
-          execution: {state: 'source-wording', unresolved: [], basis: execution.locus}
-        }]};
+        const anchor = oneSlot(rows);
+        const groups = commemorations.map(function (unit, index) {
+          const owners = (context.owners || []).filter(function (owner) { return owner.key === unit.source_key; });
+          if (owners.length !== 1) fail('oration-source-slot-unbound', 'the appointed prayer owner is missing or ambiguous');
+          const row = oneSlot(owners[0].rows);
+          const member = {key: unit.source_key, sourceIndex: row.sourceIndex, proper: row.proper, of_name: unit.of_name};
+          return {kind: 'commemoration', count: 1, position: unit.position, conclusion: unit.conclusion,
+            locus: execution.locus, placement_locus: execution.locus, slot: slot,
+            conclusion_group: 2, conclusion_final: index === commemorations.length - 1,
+            members: [member], execution: {state: 'source-wording', unresolved: [], basis: execution.locus}};
+        });
+        return {sourceIndex: anchor.sourceIndex, slot: slot, groups: groups};
       });
     }
     // This is the source-validated Dedication choice descriptor, not a list

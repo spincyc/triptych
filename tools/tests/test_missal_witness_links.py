@@ -79,6 +79,33 @@ class MissalWitnessLinks(unittest.TestCase):
         self.assertIn("Sacerdotes tui", pages("comm-s-silvestri-i-papae-confessoris")[144])
         self.assertIn("Septuagesima", pages("commune-summorum-pontificum")[1023])
 
+    def test_earlier_dated_saints_open_their_own_page_and_preserve_printed_exceptions(self):
+        calendar = "roman-pre-1955"
+        links = producer.missal_witness_links(
+            self.root, calendar, producer.load_calendar(self.root, calendar))
+        base = "https://archive.org/download/MissaleRomanum1920/MissaleRomanum1920.pdf#page="
+        for key, page, facts in [
+                ("s-franciscae-romanae-viduae", 662, ["March 9", "Cognovi", "Collect"]),
+                ("s-hermenegildi-martyris", 686, ["April 13", "In virtute", "Protexisti"]),
+                ("comm-ss-alexandri-eventii-theoduli-martyrum", 708, ["May 3", "Sancti tui", "votive", "Sapientiam"]),
+                ("s-venantii-martyris", 722, ["May 18", "Protexisti", "In virtute"]),
+                ("s-antonii-padua-confessoris-ecclesiae-doctoris", 744, ["June 13", "older Os justi", "1946"]),
+                ("comm-s-christophori-martyris", 811, ["July 25", "private Masses"]),
+                ("beatae-mariae-virginis-a-rosario", 905, ["October 7", "private Masses", "first Mark"]),
+                ("comm-ss-sergii-bacchi-marcelli-apuleii", 907, ["October 7", "Sapientiam"]),
+                ("comm-s-theodori-martyris", 950, ["November 9", "Private Masses", "Lætabitur"]),
+                ("s-ioannis-a-cruce-confessoris-ecclesiae", 963, ["November 24", "In medio", "Collect"])]:
+            with self.subTest(mass=key):
+                dated, = (row for row in links[key, "main"] if row["url"] == base + str(page))
+                self.assertEqual((dated["scope"], dated["language"]), ("form", "la"))
+                self.assertNotIn("proper_targets", dated)
+                for fact in facts:
+                    self.assertIn(fact, dated["locus"])
+        for later in ("s-gregorii-barbadici-episcopi-confessoris",
+                      "s-antonii-mariae-claret-episcopi-confessoris",
+                      "s-laurentii-brundusio-confessoris-ecclesiae-doctoris"):
+            self.assertFalse(any(row["url"].startswith(base) for row in links.get((later, "main"), [])))
+
     def test_advent_iv_collect_keeps_both_attributed_readings_at_their_own_pages(self):
         calendar = "roman-pre-1955"
         document = producer.load_calendar(self.root, calendar)
@@ -150,15 +177,31 @@ class MissalWitnessLinks(unittest.TestCase):
         for role, page in (("Collect", "158"), ("Secret", "159"), ("Postcommunion", "160")):
             expected["vigil-epiphany", "main", role + " (S. Telesphori)"] = ("vigil-epiphany-telesphorus-" + role.lower(), page)
             expected["vigil-epiphany", "main", role + " (De S. Maria)"] = ("vigil-epiphany-mary-" + role.lower(), "150")
+        for role, page in (("Collect", "879"), ("Secret", "880"), ("Postcommunion", "880")):
+            expected["vigil-saint-matthias", "main", role] = ("vigil-saint-matthias-" + role.lower(), page)
+        mark = "comm-s-marci-papae-confessoris"
+        for role in ("Collect", "Secret", "Postcommunion"):
+            expected[mark, "main", role] = ("october-mark-" + role.lower(), "847")
         self.assertEqual(roles, expected)
-        inline = {row["proper_targets"][0]["role"]: row for group in links.values() for row in group if row.get("text")}
-        self.assertEqual(set(inline), {role for mass, form, role in expected if mass == "vigil-epiphany"})
+        inline = {(mass, target["role"]): row for (mass, _form), group in links.items()
+                  for row in group if row.get("text") for target in row["proper_targets"]}
+        self.assertEqual(set(inline), {(mass, role) for mass, form, role in expected
+                                       if mass in {"vigil-epiphany", "vigil-saint-matthias", mark}})
         self.assertTrue(all(row["edition_label"] == "Tours, Mame (1922)" for row in inline.values()))
-        self.assertIn("præstitísti", inline["Collect (De S. Maria)"]["text"])
-        self.assertIn("fœcúnda", inline["Collect (De S. Maria)"]["text"])
-        self.assertTrue(inline["Collect (De S. Maria)"]["text"].endswith("Qui tecum."))
-        self.assertTrue(inline["Postcommunion (S. Telesphori)"]["text"].endswith("Per Dóminum."))
-        self.assertTrue(inline["Postcommunion (De S. Maria)"]["text"].endswith("Per eúmdem Dóminum."))
+        matthias = "vigil-saint-matthias"
+        self.assertTrue(inline[matthias, "Collect"]["text"].startswith("Da, quǽsumus, omnípotens Deus"))
+        self.assertTrue(inline[matthias, "Collect"]["text"].endswith("Per."))
+        for role in ("Secret", "Postcommunion"):
+            self.assertTrue(inline[matthias, role]["text"].endswith("Per Dóminum."))
+        self.assertIn("preces nostras: et, interveniénte", inline[mark, "Collect"]["text"])
+        self.assertIn("sacrátæ plebis", inline[mark, "Secret"]["text"])
+        self.assertTrue(inline[mark, "Postcommunion"]["text"].endswith("Per Dóminum nostrum."))
+        mary = inline["vigil-epiphany", "Collect (De S. Maria)"]["text"]
+        self.assertIn("præstitísti", mary)
+        self.assertIn("fœcúnda", mary)
+        self.assertTrue(mary.endswith("Qui tecum."))
+        self.assertTrue(inline["vigil-epiphany", "Postcommunion (S. Telesphori)"]["text"].endswith("Per Dóminum."))
+        self.assertTrue(inline["vigil-epiphany", "Postcommunion (De S. Maria)"]["text"].endswith("Per eúmdem Dóminum."))
 
     def test_published_prayer_links_require_the_exact_language_role_and_form(self):
         row = {"source_id": "artifact.test", "locus": "Dawn Mass, Collect", "mass": "nativity",

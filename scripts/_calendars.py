@@ -1545,8 +1545,9 @@ def _attest_recension_conditions(document: dict, base_name: str) -> None:
     facts = validate_proper_appointment_facts(document.get(PROPER_APPOINTMENT_FACTS), calendar, masses=masses)
     seen = set()
     for row in rows:
-        if not isinstance(row, dict) or set(row) != {"appointment", "incipit", "source_when", "disposition"}:
-            raise ValueError(f"{field} requires an exact appointment, incipit, source_when and disposition")
+        required = {"appointment", "source_when", "disposition"}
+        if not isinstance(row, dict) or set(row) - required not in ({"incipit"}, {"verses"}) or not required <= set(row):
+            raise ValueError(f"{field} requires an exact appointment, incipit or verses, source_when and disposition")
         coord = validate_appointment_coordinate(row["appointment"])
         token = _appointment_token(coord)
         if token in seen:
@@ -1576,12 +1577,17 @@ def _attest_recension_conditions(document: dict, base_name: str) -> None:
         else:
             when = validate_appointment_when(row["source_when"])
             matches_source = (marker and marker["source_edition"] == base_name and marker["target_edition"] == calendar
-                              and marker["basis"] == source_rule.get("basis") and source_rule.get("kind") == "conditional"
-                              and source_rule.get("when") == when and source_rule.get("group") == rule["group"])
-        if (not matches_source or getattr(proper, SOURCE_PATH_RELATION, None) or getattr(proper, "appointment_replacement", None)
-                or not isinstance(row["incipit"], str) or not row["incipit"]
-                or source.get("incipit") != row["incipit"] or proper.get("incipit") != row["incipit"]
-                or rule["kind"] != "conditional"):
+                              and marker["basis"] == source_rule.get("basis") and source_rule.get("when") == when
+                              and all(source_rule.get(k) == rule.get(k) for k in ("kind", "group", "anchor", "option")))
+        if "verses" in row:
+            matches_entry = (isinstance(row["verses"], list) and _common_chant_evidence(source, row["verses"])
+                             and _common_chant_evidence(proper, row["verses"]))
+        else:
+            matches_entry = (isinstance(row["incipit"], str) and row["incipit"]
+                             and source.get("incipit") == proper.get("incipit") == row["incipit"])
+        if (not matches_source or not matches_entry or getattr(proper, SOURCE_PATH_RELATION, None)
+                or getattr(proper, "appointment_replacement", None)
+                or rule["kind"] not in ({"conditional"} if row["source_when"] is None else {"conditional", "alternative"})):
             raise ValueError(f"{field} does not match the checked source condition at {token}")
         fact = facts.get(rule["when"]["fact"])
         if fact is None or not set(rule["when"]["in"]).issubset(fact["values"]):
@@ -1663,7 +1669,7 @@ def _attest_recension_common_chants(document: dict, base_name: str) -> None:
             or not isinstance(inventory["commons"], dict) or not inventory["commons"]):
         raise ValueError(f"{field} requires four named seasonal chant roles and their Commons")
     for key, common in inventory["commons"].items():
-        if (not isinstance(common, dict) or set(common) - {"fact"} != {"basis", "verses", "referrals"}
+        if (not isinstance(common, dict) or set(common) - {"fact", "wording_owners"} != {"basis", "verses", "referrals"}
                 or not isinstance(common["basis"], str) or not common["basis"].strip()
                 or not isinstance(common["verses"], dict)
                 or not isinstance(common["referrals"], dict) or not common["referrals"]):
@@ -1677,10 +1683,15 @@ def _attest_recension_common_chants(document: dict, base_name: str) -> None:
                 or any(not isinstance(values, list) or not values or not set(values) <= set(fact["values"])
                        for values in roles.values())):
             raise ValueError(f"{field} requires complete native seasonal evidence for {key}")
+        owners = common.get("wording_owners", {})
+        if (not isinstance(owners, dict) or not set(owners) <= expected_roles
+                or not all(isinstance(owner, str) and owner in masses for owner in owners.values())):
+            raise ValueError(f"{field}: invalid chant wording owner for {key}")
         for receiver, referral in common["referrals"].items():
             mass = masses.get(receiver, {})
             reference = reference_of(mass)
-            if (not isinstance(referral, dict) or set(referral) != {"date", "page"}
+            if (not isinstance(referral, dict) or set(referral) - {"basis"} != {"date", "page"}
+                    or ("basis" in referral and (not isinstance(referral["basis"], str) or not referral["basis"].strip()))
                     or type(referral["page"]) is not int or referral["page"] < 1
                     or not referral["date"] or mass.get("date") != referral["date"]
                     or not reference or reference.get("mass") != key or reference.get("form")
@@ -1696,25 +1707,39 @@ def _attest_recension_common_chants(document: dict, base_name: str) -> None:
                 if role not in expected_roles:
                     continue
                 coord = {"mass": key, "form_id": "main", "proper": role, "occurrence": 1}
+                owner = owners.get(role, key)
                 source = getattr(proper, "source_proper", proper)
                 source_rule = source.get(ORDINARY_DISPOSITION, {})
-                marker = getattr(proper, APPOINTMENT_APPLICABILITY, None) or {}
+                appointment = proper
+                if owner != key:
+                    # A Common may print its own appointment but refer to another
+                    # Common for the words. Verify that exact named referral.
+                    wrappers = [p for p in masses[key].get("propers", []) if p.get("name") == role]
+                    if len(wrappers) != 1 or reference_of(wrappers[0]) != {"mass": owner, "proper": role}:
+                        raise ValueError(f"{field}: missing named wording referral at {key}/{role}")
+                    appointment = wrappers[0]
+                appointed_source = getattr(appointment, "source_proper", appointment)
+                appointed_rule = appointed_source.get(ORDINARY_DISPOSITION, {})
+                marker = getattr(appointment, APPOINTMENT_APPLICABILITY, None) or {}
                 expected = {"fact": inventory["source_fact"], "in": roles[role]}
                 anchor = dict(coord, proper="Alleluia")
                 option = {"Alleluia": "regular", "Tract": "tract", "Alleluia (Tempore paschali)": "paschal"}.get(role)
                 expected_kind = "alternative" if option else "conditional"
-                if (role in appointments or label or not donor or donor.get("mass") != key
+                if (role in appointments or label or not donor or donor.get("mass") != owner
                         or donor.get("form") or donor.get("proper") != role
                         or marker.get("source_edition") != base_name or marker.get("target_edition") != calendar
-                        or marker.get("basis") != source_rule.get("basis") or source_rule.get("when") != expected
-                        or source_rule.get("kind") != expected_kind or source_rule.get("option") != option
-                        or source_rule.get("anchor") != (anchor if option else None)
+                        or marker.get("basis") != appointed_rule.get("basis") or appointed_rule.get("when") != expected
+                        or appointed_rule.get("kind") != expected_kind or appointed_rule.get("option") != option
+                        or appointed_rule.get("anchor") != (anchor if option else None)
+                        or any(source_rule.get(k) != appointed_rule.get(k) for k in ("kind", "option", "when"))
+                        or source_rule.get("anchor") != (dict(anchor, mass=owner) if option else None)
                         or not _common_chant_evidence(source, common["verses"][role])
                         or getattr(proper, SOURCE_PATH_RELATION, None) or getattr(proper, "appointment_replacement", None)):
                     raise ValueError(f"{field}: chant evidence differs at {receiver}/{key}/{role}")
-                rule = validate_ordinary_disposition(dict(source_rule, when=dict(expected, fact=fact_id),
-                    basis=f"{common['basis']} Dated referral in the same witness, PDF p. {referral['page']}."))
-                appointments[role] = (coord, rule)
+                referral_basis = referral.get("basis") or f"Dated referral in the same witness, PDF p. {referral['page']}."
+                rule = validate_ordinary_disposition(dict(appointed_rule, when=dict(expected, fact=fact_id),
+                    basis=f"{common['basis']} {referral_basis}"))
+                appointments[role] = (coord, rule, owner)
             if set(appointments) != expected_roles:
                 raise ValueError(f"{field}: incomplete referred chant group at {receiver}")
             mass[TAKES_FROM] = _AttestedCommonChants(reference, appointments)
@@ -2843,8 +2868,8 @@ def resolve_propers(
         projected = []
         for label, proper, donor in resolved:
             appointment = reference.appointments.get(proper.get("name"))
-            if appointment and donor and donor.get("mass") == reference["mass"]:
-                coord, rule = appointment
+            if appointment and donor and donor.get("mass") == appointment[2]:
+                coord, rule, _ = appointment
                 proper = _AppointmentProper(dict(proper, ordinary_disposition=rule), coord,
                                             getattr(proper, "source_proper", proper))
             projected.append((label, proper, donor))

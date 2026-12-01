@@ -131,3 +131,25 @@ for (const unresolved of [undated, wrong]) {
   assert(!includesOrdinary(unresolved, 'praefatio/praefatio-de-ss-trinitate'));
   for (const element of creedElements) assert(!includesOrdinary(unresolved, 'oblatio/' + element));
 }
+
+// The private Mass of the Rosary commemorates Mark and the four martyrs,
+// following the Sunday when one occurs. Each prayer belongs to its own source.
+const rosary = 'beatae-mariae-virginis-a-rosario';
+const mark = 'comm-s-marci-papae-confessoris', martyrs = 'comm-ss-sergii-bacchi-marcelli-apuleii';
+for (let year = 2027; year <= 2036; year++) {
+  const date = year + '-10-07';
+  const expected = year === 2029 ? ['pentecost-20', mark, martyrs] :
+    year === 2035 ? ['pentecost-21', mark, martyrs] : [mark, martyrs];
+  const events = day(date, rosary).events.filter(event => event.orationGroups);
+  assert.deepEqual(events.map(event => event.editionSlotLabel), ['Collect', 'Secret', 'Postcommunion']);
+  for (const event of events) {
+    assert.deepEqual(event.orationGroups.map(group => group.members[0].id.split('/')[2]), expected);
+    const appointedMark = event.orationGroups.find(group => group.members[0].id.split('/')[2] === mark).members[0];
+    assert.equal(appointedMark.selected.availability, 'held');
+    assert.match(appointedMark.selected.text, /Graciously hear our prayers|May this offering|To thy faithful people/);
+  }
+}
+const changedRosary = model.derive({date: '2028-10-07', year, rubrics});
+changedRosary.options[0].orations.low_mass.reverse();
+assert.throws(() => adapters.adaptDay({request: request(rosary, '2028-10-07'), derived: changedRosary,
+  structure, rubrics}), /ordered main-form series/);

@@ -2474,8 +2474,11 @@ class PublicAlphaTest(unittest.TestCase):
         targets = {(a["appointment"]["mass"], a["appointment"]["form_id"], a["appointment"]["proper"]):
                    a["disposition"] for a in source["attested_proper_conditions"]}
         direct_facts = {rule["when"]["fact"] for rule in targets.values()}
-        self.assertEqual(set(targets), {(key, "main", "Alleluia") for key in
-                         ("advent-1", "advent-2", "advent-3", "advent-4", "vigil-nativity-lord")})
+        advent = {(key, "main", "Alleluia") for key in
+                  ("advent-1", "advent-2", "advent-3", "advent-4", "vigil-nativity-lord")}
+        joseph = {("s-ioseph-sponsi-beatae-mariae-virginis", "main", role)
+                  for role in ("Gradual", "Tract", "Alleluia (Tempore paschali)")}
+        self.assertEqual(set(targets), advent | joseph)
         projected = [(mass["key"], proper) for mass in product["masses"] for proper in mass["propers"]
                      if ((proper.get("ordinary_disposition") or {}).get("when") or {}).get("fact") in direct_facts]
         self.assertEqual(len(projected), len(targets))

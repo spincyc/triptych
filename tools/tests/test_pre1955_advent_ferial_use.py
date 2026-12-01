@@ -43,13 +43,32 @@ class Pre1955AdventUse(unittest.TestCase):
         self.assertEqual(sorted(anchors), [f"advent-{i}" for i in range(1, 5)])
         vigil_fact = "roman-pre-1955-nativity-vigil-alleluia-use"
         direct = {item["disposition"]["when"]["fact"] for item in document["attested_proper_conditions"]}
-        self.assertEqual(direct, {FACT, vigil_fact})
+        self.assertEqual(direct, {FACT, vigil_fact, "roman-pre-1955-march-joseph-chant-regime"})
         self.assertTrue(direct.issubset(document["proper_appointment_facts"]))
         vigil = masses["vigil-nativity-lord"]["propers"][4]
         self.assertEqual(vigil["ordinary_disposition"]["when"], {"fact": vigil_fact, "in": ["chant-present"]})
         self.assertIs(vigil.source_proper, base["vigil-nativity-lord"]["propers"][4])
         reference = masses["commune-summorum-pontificum"]
         self.assertTrue(any(getattr(p, "appointment_applicability", None) for p in reference["propers"]))
+
+    def test_joseph_binds_the_printed_verses_and_both_alternative_identities(self):
+        key = "s-ioseph-sponsi-beatae-mariae-virginis"
+        expected = {"Gradual": "outside-paschal", "Tract": "outside-paschal",
+                    "Alleluia (Tempore paschali)": "paschal"}
+        effective = C._apply_departures(self.recension, self.base, "roman-1962")
+        for row in C.mass_index(effective)[key]["propers"]:
+            if row["name"] in expected:
+                self.assertEqual(row["ordinary_disposition"]["when"],
+                                 {"fact": "roman-pre-1955-march-joseph-chant-regime", "in": [expected[row["name"]]]})
+                self.assertIsNone(row.appointment_applicability)
+        for field, value in (("verses", ["Psalms 111:1-2"]), ("option", "paschal")):
+            with self.subTest(field=field):
+                recension = copy.deepcopy(self.recension)
+                tract = next(row for row in recension["attested_proper_conditions"]
+                             if row["appointment"]["mass"] == key and row["appointment"]["proper"] == "Tract")
+                (tract if field == "verses" else tract["disposition"])[field] = value
+                with self.assertRaisesRegex(ValueError, "does not match"):
+                    C._apply_departures(recension, self.base, "roman-1962")
 
     def test_another_source_row_or_predicate_cannot_release_a_foreign_condition(self):
         for key, replacement in (

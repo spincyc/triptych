@@ -52,6 +52,7 @@ class DatedCommonChants(unittest.TestCase):
             "commune-summorum-pontificum": 22, "commune-confessoris-pontificis-1": 7,
             "commune-confessoris-non-pontificis-1": 14, "commune-confessoris-non-pontificis-2": 5,
             "commune-abbatum": 9, "commune-virginum-3": 10, "commune-doctorum-pontificis": 7,
+            "commune-doctorum-non-pontificis": 6,
         })
         links = load_tool("mass-propers").missal_witness_links(self.source, self.edition, self.document)
         for common, group in commons.items():
@@ -65,7 +66,7 @@ class DatedCommonChants(unittest.TestCase):
                     entries = self.entries(key)
                     for role, evidence in group["verses"].items():
                         proper, donor = entries[role]
-                        self.assertEqual((donor["mass"], donor["proper"]), (common, role))
+                        self.assertEqual((donor["mass"], donor["proper"]), (group.get("wording_owners", {}).get(role, common), role))
                         self.assertEqual(proper.appointment_identity,
                                          {"mass": common, "proper": role, "form_id": "main", "occurrence": 1})
                         rule = proper["ordinary_disposition"]
@@ -77,6 +78,19 @@ class DatedCommonChants(unittest.TestCase):
                         self.assertEqual(proper.get("verses"), proper.source_proper.get("verses"))
                     if group.get("fact") == self.january:
                         self.assertTrue(entries["Epistle"][0].appointment_applicability)
+
+    def test_nonbishop_doctors_require_the_specific_terminal_paschaltide_referral(self):
+        family = "commune-doctorum-non-pontificis"
+        role = "Alleluia (Tempore paschali)"
+        altered = copy.deepcopy(self.raw)
+        altered["attested_common_chants"]["commons"][family]["wording_owners"][role] = "commune-summorum-pontificum"
+        with self.assertRaisesRegex(ValueError, "wording referral"):
+            calendars._apply_departures(altered, self.base, "roman-1962")
+        anthony = "s-antonii-padua-confessoris-ecclesiae-doctoris"
+        links = load_tool("mass-propers").missal_witness_links(self.source, self.edition, self.document)
+        self.assertTrue(any("AAS-38-1946-ocr.pdf#page=291" in row["url"] for row in links[anthony, "main"]))
+        self.assertTrue(any("Os justi" in row["locus"] for row in links[anthony, "main"]
+                            if row["url"].endswith("#page=744")))
 
     def test_direct_common_and_pope_with_own_mass_do_not_gain_the_seasonal_rule(self):
         for key in ["commune-summorum-pontificum", "s-damasi-i-papae-confessoris"]:

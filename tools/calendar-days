@@ -224,6 +224,23 @@ BISSEXTILE_FIXED_DATE_RULE = (
     "p. XLVI; AAS 52 (1960) p. 713)"
 )
 
+# The calendar of the 28th conformed edition explicitly names these two feasts.
+EARLIER_BISSEXTILE_FEASTS = {
+    ("s-matthiae-apostoli", 24),
+    ("s-gabrielis-a-virgine-perdolente-confessoris", 27),
+}
+EARLIER_BISSEXTILE_RULE = (
+    "the 1920-edition calendar places St Matthias on 25 February and "
+    "St Gabriel of Our Lady of Sorrows on 28 February in a leap year "
+    "(Bonn reimpression of the 28th conformed edition, Kalendarium, p. 27*)"
+)
+
+MATTHIAS_VIGIL_DATE_RULE = (
+    "the Vigil of St Matthias falls on February 23 (24 in a leap year); "
+    "if Sunday, it is anticipated on Saturday (Bonn, Kalendarium p. 27* "
+    "and Proprium Sanctorum pp. 548–549, PDF pp. 652–653)"
+)
+
 # Masses whose day the guidance does not fix. Never placed; reported by
 # `coverage` with the reason. A mass that is never placed and is absent from
 # this map is reported with a generic reason instead, so an index that grows a
@@ -1745,7 +1762,7 @@ def calendars(root: Path, only: str | None) -> list[str]:
 def fixed_dates(index: dict, civil_year: int) -> dict[date, list[dict]]:
     """Every mass the calendar pins to a civil date, placed in `civil_year`."""
     out: dict[date, list[dict]] = {}
-    bissextile = index["directory"] == "roman-1962" and calendar.isleap(civil_year)
+    leap_year = calendar.isleap(civil_year)
     anticipation = index.get("sunday_vigil_anticipation") or {}
     for mass in index["masses"].values():
         parts = mass.get("date_parts")
@@ -1753,9 +1770,18 @@ def fixed_dates(index: dict, civil_year: int) -> dict[date, list[dict]]:
             continue
         month, day = parts
         rule = FIXED_DATE_RULE
-        if bissextile and month == 2 and 24 <= day <= 28:
-            day += 1
-            rule = BISSEXTILE_FIXED_DATE_RULE
+        if leap_year and month == 2:
+            if index["directory"] == "roman-1962" and 24 <= day <= 28:
+                day += 1
+                rule = BISSEXTILE_FIXED_DATE_RULE
+            elif index["directory"] == "roman-pre-1955" and (mass["key"], day) in EARLIER_BISSEXTILE_FEASTS:
+                day += 1
+                rule = EARLIER_BISSEXTILE_RULE
+        matthias_vigil = (index["directory"] == "roman-pre-1955" and
+                          mass["key"] == "vigil-saint-matthias" and parts == (2, 23))
+        if matthias_vigil:
+            day = 24 if leap_year else 23
+            rule = MATTHIAS_VIGIL_DATE_RULE
         try:
             when = date(civil_year, month, day)
         except ValueError:
@@ -1763,9 +1789,12 @@ def fixed_dates(index: dict, civil_year: int) -> dict[date, list[dict]]:
             # is placed and nothing is invented. Every other month-day was
             # rejected when the calendar source was loaded.
             continue
-        if mass["key"] == anticipation.get("mass") and when.weekday() == calendar.SUNDAY:
-            when -= timedelta(days=1)
-            rule = anticipation["basis"]
+        if when.weekday() == calendar.SUNDAY:
+            if matthias_vigil:
+                when -= timedelta(days=1)
+            elif mass["key"] == anticipation.get("mass"):
+                when -= timedelta(days=1)
+                rule = anticipation["basis"]
         entry = {"key": mass["key"], "origin": "fixed-date", "rule": rule}
         option = FIXED_TERRITORIAL.get((index["builder"], mass["key"]))
         if option:
