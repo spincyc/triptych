@@ -1105,9 +1105,12 @@ def check_proper(
         return
     if "consultation_page" in proper:
         page = proper["consultation_page"]
-        if (type(page) is not int or page < 1 or proper.get("source") != "composed"
+        scripture_lesson = (calendar == "roman-pre-1955" and name == "Lesson"
+                            and proper.get("source") == "scripture" and bool(proper.get("verses")))
+        if (type(page) is not int or page < 1 or not (proper.get("source") == "composed" or scripture_lesson)
                 or not isinstance(proper.get("notes"), str) or not proper["notes"].strip()):
-            problems.append(f"{where}: prayer consultation needs a positive facsimile page and a source note")
+            problems.append(f"{where}: consultation needs a composed prayer or a cited historical Lesson, "
+                            "a positive facsimile page and a source note")
     unknown = field_names(set(proper) - PROPER_FIELDS)
     if unknown:
         problems.append(
