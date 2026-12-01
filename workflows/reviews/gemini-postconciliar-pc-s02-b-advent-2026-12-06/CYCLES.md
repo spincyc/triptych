@@ -106,11 +106,19 @@ the workflow packet's declared `high` or `xhigh` requirement);
    (`pdftex`, 2 passes each, `failed: []`, `problems: []`): canonical expansive
    study (`30` pages, `583,765` bytes), concise comparative study (`12` pages,
    `436,939` bytes), and spoken homily (`6` pages, `300,614` bytes).
-3. **Final index, browser-products, release-bindings, and Pages gates:**
-   Refreshed `src/sources/inventories/gemini-publications-v1.toml`,
-   `src/index/` (`tools/corpus-index refresh --readers`), `release/browser-products.json`
-   (`tools/browser-products record` and `check`), and `release/public-alpha.json`
-   (`tools/tpt release-bindings refresh --adopt-new-site-sources`) to the clean
-   fixed point, verified `make check-deployment-sources`, `make public-site`,
-   and `tools/public-alpha verify --deployment-target github-pages` locally, and
-   published cleanly to `origin/main`.
+3. **Reconciliation with `origin/main` (`8c938faea7`):** Merged `origin/main`
+   (`c6517f7460`, including GPT and Claude postconciliar Second Sunday of
+   Advent, Year B publications, two Advent faith articles, and `orientation.yaml`
+   Advent II episode/place labels including Mark 1:1–8 A.D. 27–29) into
+   `feature/triptych/propers`. Took `origin/main`'s published versions for the
+   4 overlapping L3 passage records (`20.18`, `psalm-84-coxe-7`,
+   `psalm-84-coxe-8`, `7.1-4-john-1`), merged our 5 unique new Catena edges
+   into `src/sources/commentary/fragment-loci.yaml` (`2,215` fragments),
+   regenerated `research/chronology.toml`, `research/chronology-annotations.tex`,
+   `research/chronology-table.tex`, and `generated/scriptural-date-location.tex`
+   against `main`'s updated chronology corpus (12 generated orientation rows,
+   leaving all reviewed authored prose untouched), refreshed Gemini source
+   inventories (`40` publications, `1,269` files) and `source-family-migration-v1.toml`
+   (`176` review units), and ran the full fixed-point corpus-index,
+   browser-products, release-bindings, native-print-compile, and Pages
+   deployment gates locally before pushing to `origin/main`.

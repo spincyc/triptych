@@ -567,9 +567,9 @@ key = "gospel-acclamation"
 name = "Gospel Acclamation"
 refs = ["Luke 3:4, 6"]
 loci = ["Luke.3.4", "Luke.3.6"]
-status = "composition-only"
+status = "dated"
 reason = ""
-publication_status = "composition-only"
+publication_status = "dated"
 publication_reason = ""
 
 [[elements.claims]]
@@ -618,6 +618,29 @@ locus = "Luke.3.6"
 inherited = true
 scope = "Luke"
 
+[[elements.claims]]
+relation = "narrated-event"
+subject = "life-of-christ.john-begins-preaching"
+title = "John preaches repentance at the Jordan"
+label = "Tiberius’s fifteenth year, AD 27–29 by different reckonings"
+date = "27 A.D.-29 A.D."
+precision = "range"
+disposition = "preferred"
+answerability = "answerable"
+basis_class = "scripture"
+profile = "catholic-traditional-v1"
+sources = ["bible:douay-rheims:Luke.3.1", "bible:douay-rheims:Luke.3.2", "bible:douay-rheims:Luke.3.3", "artifact.united-states-conference-of-catholic-bishops.new-american-bible-revised-edition.2026-11-30-usccb-web.john-date-2e55d83f"]
+
+[[elements.claims.reaches]]
+locus = "Luke.3.4"
+inherited = false
+scope = "Luke.3.1-6 Mark.1.1-8"
+
+[[elements.claims.reaches]]
+locus = "Luke.3.6"
+inherited = false
+scope = "Luke.3.1-6 Mark.1.1-8"
+
 [[elements.publication_claims]]
 relation = "composition"
 subject = "composition.gospel-of-luke"
@@ -663,15 +686,38 @@ scope = "Luke"
 locus = "Luke.3.6"
 inherited = true
 scope = "Luke"
+
+[[elements.publication_claims]]
+relation = "narrated-event"
+subject = "life-of-christ.john-begins-preaching"
+title = "John preaches repentance at the Jordan"
+label = "Tiberius’s fifteenth year, AD 27–29 by different reckonings"
+date = "27 A.D.-29 A.D."
+precision = "range"
+disposition = "preferred"
+answerability = "answerable"
+basis_class = "scripture"
+profile = "catholic-traditional-v1"
+sources = ["bible:douay-rheims:Luke.3.1", "bible:douay-rheims:Luke.3.2", "bible:douay-rheims:Luke.3.3", "artifact.united-states-conference-of-catholic-bishops.new-american-bible-revised-edition.2026-11-30-usccb-web.john-date-2e55d83f"]
+
+[[elements.publication_claims.reaches]]
+locus = "Luke.3.4"
+inherited = false
+scope = "Luke.3.1-6 Mark.1.1-8"
+
+[[elements.publication_claims.reaches]]
+locus = "Luke.3.6"
+inherited = false
+scope = "Luke.3.1-6 Mark.1.1-8"
 
 [[elements]]
 key = "gospel"
 name = "Gospel"
 refs = ["Mark 1:1-8"]
 loci = ["Mark.1.1", "Mark.1.2", "Mark.1.3", "Mark.1.4", "Mark.1.5", "Mark.1.6", "Mark.1.7", "Mark.1.8"]
-status = "composition-only"
+status = "dated"
 reason = ""
-publication_status = "composition-only"
+publication_status = "dated"
 publication_reason = ""
 
 [[elements.claims]]
@@ -992,6 +1038,59 @@ locus = "Mark.1.8"
 inherited = true
 scope = "Mark"
 
+[[elements.claims]]
+relation = "narrated-event"
+subject = "life-of-christ.john-begins-preaching"
+title = "John preaches repentance at the Jordan"
+label = "Tiberius’s fifteenth year, AD 27–29 by different reckonings"
+date = "27 A.D.-29 A.D."
+precision = "range"
+disposition = "preferred"
+answerability = "answerable"
+basis_class = "scripture"
+profile = "catholic-traditional-v1"
+sources = ["bible:douay-rheims:Luke.3.1", "bible:douay-rheims:Luke.3.2", "bible:douay-rheims:Luke.3.3", "artifact.united-states-conference-of-catholic-bishops.new-american-bible-revised-edition.2026-11-30-usccb-web.john-date-2e55d83f"]
+
+[[elements.claims.reaches]]
+locus = "Mark.1.1"
+inherited = false
+scope = "Luke.3.1-6 Mark.1.1-8"
+
+[[elements.claims.reaches]]
+locus = "Mark.1.2"
+inherited = false
+scope = "Luke.3.1-6 Mark.1.1-8"
+
+[[elements.claims.reaches]]
+locus = "Mark.1.3"
+inherited = false
+scope = "Luke.3.1-6 Mark.1.1-8"
+
+[[elements.claims.reaches]]
+locus = "Mark.1.4"
+inherited = false
+scope = "Luke.3.1-6 Mark.1.1-8"
+
+[[elements.claims.reaches]]
+locus = "Mark.1.5"
+inherited = false
+scope = "Luke.3.1-6 Mark.1.1-8"
+
+[[elements.claims.reaches]]
+locus = "Mark.1.6"
+inherited = false
+scope = "Luke.3.1-6 Mark.1.1-8"
+
+[[elements.claims.reaches]]
+locus = "Mark.1.7"
+inherited = false
+scope = "Luke.3.1-6 Mark.1.1-8"
+
+[[elements.claims.reaches]]
+locus = "Mark.1.8"
+inherited = false
+scope = "Luke.3.1-6 Mark.1.1-8"
+
 [[elements.publication_claims]]
 relation = "composition"
 subject = "composition.gospel-of-mark"
@@ -1309,6 +1408,59 @@ scope = "Mark"
 locus = "Mark.1.8"
 inherited = true
 scope = "Mark"
+
+[[elements.publication_claims]]
+relation = "narrated-event"
+subject = "life-of-christ.john-begins-preaching"
+title = "John preaches repentance at the Jordan"
+label = "Tiberius’s fifteenth year, AD 27–29 by different reckonings"
+date = "27 A.D.-29 A.D."
+precision = "range"
+disposition = "preferred"
+answerability = "answerable"
+basis_class = "scripture"
+profile = "catholic-traditional-v1"
+sources = ["bible:douay-rheims:Luke.3.1", "bible:douay-rheims:Luke.3.2", "bible:douay-rheims:Luke.3.3", "artifact.united-states-conference-of-catholic-bishops.new-american-bible-revised-edition.2026-11-30-usccb-web.john-date-2e55d83f"]
+
+[[elements.publication_claims.reaches]]
+locus = "Mark.1.1"
+inherited = false
+scope = "Luke.3.1-6 Mark.1.1-8"
+
+[[elements.publication_claims.reaches]]
+locus = "Mark.1.2"
+inherited = false
+scope = "Luke.3.1-6 Mark.1.1-8"
+
+[[elements.publication_claims.reaches]]
+locus = "Mark.1.3"
+inherited = false
+scope = "Luke.3.1-6 Mark.1.1-8"
+
+[[elements.publication_claims.reaches]]
+locus = "Mark.1.4"
+inherited = false
+scope = "Luke.3.1-6 Mark.1.1-8"
+
+[[elements.publication_claims.reaches]]
+locus = "Mark.1.5"
+inherited = false
+scope = "Luke.3.1-6 Mark.1.1-8"
+
+[[elements.publication_claims.reaches]]
+locus = "Mark.1.6"
+inherited = false
+scope = "Luke.3.1-6 Mark.1.1-8"
+
+[[elements.publication_claims.reaches]]
+locus = "Mark.1.7"
+inherited = false
+scope = "Luke.3.1-6 Mark.1.1-8"
+
+[[elements.publication_claims.reaches]]
+locus = "Mark.1.8"
+inherited = false
+scope = "Luke.3.1-6 Mark.1.1-8"
 
 [[elements]]
 key = "prayer-over-the-offerings"
