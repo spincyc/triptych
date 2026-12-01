@@ -11,6 +11,12 @@ Last reconciled: 2026-12-01.
 
 <!-- promised-deliverable: gpt-1962-advent-3-2026-12-13 -->
 
+**Published on main and verified live.** The [Pages deployment](https://github.com/spincyc/triptych/actions/runs/46682834912)
+published revision `0bdac66377`. Its source, site and native print
+jobs passed. The live Traditional Latin Mass catalog links all three
+editions, and each live reader matched the verified site artifact byte for
+byte. All three reader pages also passed desktop and mobile layout checks.
+
 The GPT version 20 workflow for Gaudete Sunday on 13 December 2026
 reached `ACCEPTED`. The 1962 Missal ranks this Sunday first class. The
 [context record](src/gpt/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/research/context.md) resolves its coincidence with
