@@ -795,6 +795,46 @@ class EnglishCoverageTests(unittest.TestCase):
                     self.assertEqual(identity[3], row["cycle"])
                     self.assertEqual(identity[4], row["occurrence"])
 
+    def test_native_january_and_may_english_keeps_the_earlier_witness_and_actual_endings(self):
+        calendar = "roman-pre-1955"
+        root = ROOT / "src/sources/calendars"
+        source = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925"
+        inventory = root.parent / "inventories" / f"{calendar}-proper-translations-v1.toml"
+        declared = tomllib.loads(inventory.read_text())["entries"]
+        bounded = { (row["mass"], row["proper"]): row for row in declared
+                    if "native-january-and-may-sixteen-" in row.get("publication_artifact_id", "")}
+        vigil = "vigil-epiphany"
+        expected = {
+            vigil: {role + " (" + saint + ")" for role in ("Collect", "Secret", "Postcommunion")
+                    for saint in ("S. Telesphori", "De S. Maria")},
+            "octave-saint-stephen": {"Collect"},
+            "invention-holy-cross": {"Collect", "Alleluia", "Secret", "Communion", "Postcommunion"},
+            "apparition-saint-michael": {"Collect", "Alleluia", "Secret", "Postcommunion"},
+        }
+        self.assertEqual(set(bounded), {(key, role) for key, roles in expected.items() for role in roles})
+        self.assertEqual(len({row["publication_passage_id"] for row in bounded.values()}), 16)
+        self.assertEqual(len({row["passage_id"] for row in bounded.values()}), 16)
+        document = propers.load_calendar(root, calendar)
+        sources = propers.missal_witness_links(root, calendar, document)
+        for (key, role), row in bounded.items():
+            self.assertEqual((row["form_id"], row["cycle"], row["occurrence"]), ("main", "all", 1))
+            self.assertEqual(row["translations"][0]["source_id"], source)
+            propers.validate_translation_publication_binding(row, root, inventory)
+            link = propers.published_proper_source(sources[key, "main"], role, 1, [])
+            self.assertTrue(link["url"].endswith("#page=" + str(row["ia_leaf"] + 1)))
+            self.assertEqual(link["edition_label"], "Lefebvre, Daily Missal with Vespers (1925)")
+        def body(key, role):
+            return bounded[key, role]["translations"][0]["text"]
+        self.assertTrue(all("blessed N." in body(vigil, role) for role in expected[vigil] if "Telesphori" in role))
+        self.assertTrue(body(vigil, "Collect (De S. Maria)").endswith("Christ Thy Son."))
+        self.assertIn("thereon. to bear up", body("invention-holy-cross", "Alleluia"))
+        self.assertIn("for its sake may be spared", body("invention-holy-cross", "Secret"))
+        self.assertIn("The sea was shaken", body("apparition-saint-michael", "Alleluia"))
+        altered = copy.deepcopy(bounded[vigil, "Collect (S. Telesphori)"])
+        altered["translations"][0]["text"] = altered["translations"][0]["text"].replace("N.", "Telesphorus")
+        with self.assertRaisesRegex(ValueError, "body differs"):
+            propers.validate_translation_publication_binding(altered, root, inventory)
+
     def test_publication_bound_translations_fail_closed_on_any_stale_edge(self) -> None:
         path = (
             ROOT
