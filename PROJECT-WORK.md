@@ -34,7 +34,10 @@ the [expansive study](src/gpt/liturgy/roman-rite/1962/propers/temporal/03-third-
 after six corrections. Its revised local print proof is 23 pages. The
 [concise companion](src/gpt/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/synthesis.tex)
 passed its second review. Its ten-page proof places the chronology on
-page 2 and begins the detailed commentary on page 5.
+page 2 and begins the detailed commentary on page 5. The revised
+[homily](src/gpt/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/homily.tex),
+*Drawing Near to the Judge*, also passed its second review. Its 995 spoken
+words take about ten minutes at 100 words per minute.
 
 ## Claude postconciliar Second Sunday of Advent, Year B, 2026-12-06
 
