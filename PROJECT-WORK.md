@@ -11,33 +11,25 @@ Last reconciled: 2026-12-01.
 
 <!-- promised-deliverable: gpt-1962-advent-3-2026-12-13 -->
 
-The maintainer requested the GPT propers workflow for temporal identity 03
-and publication to main. The [context record](src/gpt/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/research/context.md)
-locates eleven appointments in the Missal and resolves the coincidence with
-St Lucy. The [research record](src/gpt/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/research/scope.md)
-compares the Latin and English witnesses and locates the Offertory’s closing
-clause in Psalm 84:3. The two readings follow Paul’s call to rejoice and
-John’s testimony at the Jordan. Run `ee78737ed037f9e7` registered 61 witness
-bindings. Its [source dispositions](src/gpt/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/research/source-dispositions.toml)
-identify 17 passages admitted for reuse and the outstanding checks on 13
-deferred candidates. The first independent review returned four findings.
-The revision distinguishes the Communion’s vocative in the 1962 Missal
-from Pustet’s dative, identifies Guéranger’s translator and liturgical
-differences, and documents St Anthony’s standing from Pius XII’s apostolic
-letter. A second reviewer confirmed the appointments and both readings,
-and identified Marcus Dods as translator of Augustine’s *City of God* X.6.
-The revised research compares the English and Latin witnesses and identifies
-the verses of Romans 12 Augustine quotes. The third independent reviewer
-accepted the research, including the distinction between the 1962 rank and
-the usage of the earlier handmissal. A second study reviewer accepted
-the [expansive study](src/gpt/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/main.tex)
-after six corrections. Its revised local print proof is 23 pages. The
-[concise companion](src/gpt/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/synthesis.tex)
-passed its second review. Its ten-page proof places the chronology on
-page 2 and begins the detailed commentary on page 5. The revised
-[homily](src/gpt/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/homily.tex),
-*Drawing Near to the Judge*, also passed its second review. Its 995 spoken
-words take about ten minutes at 100 words per minute.
+The GPT version 20 workflow for Gaudete Sunday on 13 December 2026
+reached `ACCEPTED`. The 1962 Missal ranks this Sunday first class. The
+[context record](src/gpt/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/research/context.md) resolves its coincidence with
+St Lucy and locates the eleven appointments. The [research record](src/gpt/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/research/scope.md)
+compares the Latin and English witnesses. The final [source dispositions](src/gpt/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/research/source-dispositions.toml)
+cover 66 bindings, 18 admitted passages and 12 deferred candidates.
+Three independent readers reviewed the research across its revisions.
+The study, concise companion and homily each passed their second review.
+A separate reviewer checked the full study’s web conversion.
+
+The [Traditional Latin Mass catalog](library/traditional-latin-mass.md)
+links *The Lord Who Stands Among You*, *One Stands Among You* and
+*Drawing Near to the Judge*. Their [native print receipts](workflows/reviews/gpt-1962-03-advent-2026-12-13/NATIVE-PRINT/summary.json)
+record 23, 10 and 3 pages. The homily has 995 spoken words.
+
+The [run archive](src/gpt/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/evaluations/proper-study-results/ee78737ed037f9e7/record.md)
+reproduced byte for byte. The [cycle record](workflows/reviews/gpt-1962-03-advent-2026-12-13/CYCLES.md) describes
+what changed during review and the [verification](workflows/reviews/gpt-1962-03-advent-2026-12-13/ARCHIVE-VERIFICATION.json)
+records the packet and result counts.
 
 ## Claude postconciliar Second Sunday of Advent, Year B, 2026-12-06
 

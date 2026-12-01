@@ -1,0 +1,198 @@
+{
+  "disposition": "CHANGES_REQUIRED",
+  "findings": [
+    {
+      "id": "HOM-001",
+      "location": "sections/homily/10-body.tex:7, from \u201cEven John had to be shown who Jesus was\u201d through \u201che remembers what it took for him to recognize Jesus\u201d",
+      "problem": "The paragraph presents the sign as the moment John first recognized Jesus and tells the congregation what John was remembering during the envoys\u2019 visit. The evangelist records the Baptist\u2019s testimony about the sign on the following day (John 1:29, 31\u201334). He gives no account of the Baptist\u2019s thoughts during the earlier exchange. In a sermon drawing on Augustine immediately before and after this paragraph, the broader claim about recognition also obscures a distinction that the same preacher makes. In Tractate IV.15 Augustine observes that John recognized the Lord before the dove descended (Mt 3:14). In V.8\u20139 he explains that the dove showed John the authority Christ retains when his servants baptize.",
+      "repair_target": "homily",
+      "required_result": "Let the hearer hear what John actually learned and testified. For example, \u201cThe next day John tells how God showed him who baptizes with the Holy Spirit. He saw the Spirit come down upon Jesus and remain on him.\u201d Preserve the distinction between John\u2019s water and Christ\u2019s gift. The passage can move directly from that testimony to the Collect without assigning John a private recollection or deciding when he first recognized Jesus. Update the word count and estimate after editing.",
+      "severity": "blocking"
+    },
+    {
+      "id": "HOM-002",
+      "location": "sections/homily/10-body.tex:13, especially \u201cHe too was among those Paul addressed in his letter\u201d",
+      "problem": "After Paul asks a companion to help Evodia and Syntyche, several sentences track what the companion and the other listeners have heard. The final explanation of who received the letter repeats the reason the companion can already ask for peace himself. On one hearing it delays the move to Isaiah\u2019s neighbours.",
+      "required_result": "Keep Paul\u2019s public praise of both women, then carry the shared need for peace into the Communion paragraph in one sentence, for example, \u201cThe friend who goes to help them has heard Paul ask God to guard his heart too.\u201d",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 0,
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "roman-1962",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "homily-body",
+          "kind": "homily",
+          "path": "sections/homily/10-body.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [],
+          "key": "homily-apparatus",
+          "kind": "terminal-apparatus",
+          "path": "sections/homily/90-apparatus.tex",
+          "references": []
+        }
+      ],
+      "document": "liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent",
+      "element_keys": [
+        "introit",
+        "collect",
+        "epistle",
+        "gradual",
+        "alleluia",
+        "gospel",
+        "offertory",
+        "secret",
+        "preface",
+        "communion",
+        "postcommunion"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "John Chrysostom",
+            "Thomas Aquinas",
+            "Anthony of Padua",
+            "Augustine of Hippo",
+            "Prosper Gu\u00e9ranger"
+          ],
+          "carrying_authors": [
+            "John Chrysostom",
+            "Anthony of Padua"
+          ],
+          "component_keys": [
+            "joy"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "joy",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/scope.md",
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "authors": [
+            "Gregory the Great",
+            "Augustine of Hippo",
+            "Robert Bellarmine",
+            "Thomas Aquinas",
+            "Prosper Gu\u00e9ranger"
+          ],
+          "carrying_authors": [
+            "Gregory the Great",
+            "Augustine of Hippo"
+          ],
+          "component_keys": [
+            "voice"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "voice",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/scope.md",
+            "research/interpretations.md"
+          ]
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-chronology",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent",
+    "files": {
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/preamble.tex": "93c252c481a4938db4b70b9f09a0edeaa667a0db8bf94e643caa07e7f2b34619",
+      "src/common/propers-format.tex": "7fd57a91416b5e024011f781e2f124fa2fe07132fbec315abb6f5c0c323ceeec",
+      "src/common/propers-homily.tex": "bd8098dbbd899d7942bad73ffbe7f7dba30d63d59df363a81745a8f68125499b",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/homily.tex": "b079188c4a46d661c305f02de280499de5d69f62b1597e6bf607a55d172f4e50",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/research/interpretations.md": "bc95e010bd1d6ba7b95a2e938b5fb32378bcec9a3c62b47eea4836d93170d63e",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/research/scope.md": "f72e0ec81d0d816096b00c19d595747bdd4d71623edb9b8f3877781bf3ac0b20",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/research/source-bindings.toml": "423485d6a3b6271266665dffc1ac4e65f7dea143f12eba7889428ec567c2ca3a",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/sections/homily/10-body.tex": "cae091be9fc1a2360b8669d7ce4b481202a9b5ac4c9ab122a8711ff8b268c20c",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/sections/homily/90-apparatus.tex": "b039592a8a36d1cdbb3ef126d92fe430418d4713d0230982ca86c8e2215ffaef"
+    },
+    "generation_provenance": {
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "20",
+            "81d5ea24d5b46f918fcf703ca2c7f13dd9b7154fa34b674219fac23785449f64",
+            "ee78737ed037f9e7",
+            "b198ad76d6b473e129bc023086099fc347003ec1",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "provider": "gpt",
+    "review": "homily",
+    "schema": 1
+  },
+  "stage": "homily-review",
+  "summary": "In Drawing Near to the Judge, Augustine\u2019s herald and the Communion singers\u2019 \u201csave us\u201d give the hearer a reason to accompany a fellow penitent, but John\u2019s account of the sign needs revision. I checked the 1962 Missal (pp. 4\u20135), Lasance (p. 112), John 1:19\u201334, Isaiah 35:3\u20134 and 40:3, Philippians 4:2\u20137 and Augustine\u2019s Tractates IV\u2013V against the studies, and confirmed that 1,093 spoken words yield the estimated 10.4\u201310.9 minutes at 100\u2013105 words per minute."
+}
