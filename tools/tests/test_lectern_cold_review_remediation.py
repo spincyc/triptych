@@ -237,21 +237,28 @@ class ColdReviewIntegrationTests(unittest.IsolatedAsyncioTestCase):
             self.assertEqual(day.selection()["variants"], {"eucharistic-prayer": "ep-ii"})
             self.assertIn("Mass during the Day  [s] change form", _text(app, styles=False))
 
-    async def test_unappointed_feria_discloses_other_formularies_with_their_calendar_standing(self) -> None:
+    async def test_finding_of_the_cross_retains_the_additional_rogation_and_returns_to_the_feast(self) -> None:
         from textual.widgets import OptionList
         from lectern.app import TriptychApp
         from lectern.snapshot import _text
 
-        app = TriptychApp(start="day", intent={"calendar": "roman-pre-1955", "date": "2027-05-03"})
+        app = TriptychApp(start="day", intent={"calendar": "roman-pre-1955", "date": "2027-05-03",
+                                               "orations": "en"})
         async with app.run_test(size=(80, 24)) as pilot:
             await self.settle(app, pilot)
             day = app.current()
             row, = day.source_rows()
-            self.assertIsNone(row["resolved"])
-            drawn = _text(app, styles=False)
-            self.assertIn("Principal Mass formulary unavailable", drawn)
-            self.assertIn("Other formularies to read", drawn)
-            await pilot.press("s", "home", "enter")
+            row_on_calendar = row["resolved"]
+            self.assertEqual(row_on_calendar["formulary"], "invention-holy-cross")
+            self.assertEqual(row["resolved"]["standing"], "said")
+            proper = next(event for event in row["events"] if event.get("slot") == "Collect")
+            self.assertIn("in the remarkable finding of the saving cross", " ".join(
+                run["text"] for block in proper["blocks"] for run in block["runs"]))
+            await pilot.press("s")
+            index = next(i for i, (_, label) in enumerate(app.screen.options)
+                         if "Rogation" in label and "additional" in label)
+            app.screen.query_one(OptionList).highlighted = index
+            await pilot.press("enter")
             await self.settle(app, pilot)
             row, = day.source_rows()
             self.assertEqual(row["resolved"]["standing"], "additional")
@@ -266,7 +273,7 @@ class ColdReviewIntegrationTests(unittest.IsolatedAsyncioTestCase):
             listing.highlighted = listing.get_option_index(str(index))
             await pilot.press("enter")
             await self.settle(app, pilot)
-            self.assertIsNone(day.source_rows()[0]["resolved"])
+            self.assertEqual(day.source_rows()[0]["resolved"], row_on_calendar)
 
     async def test_palm_sunday_opens_the_blessing_and_returns_to_the_same_dated_mass(self) -> None:
         from lectern.app import TriptychApp
