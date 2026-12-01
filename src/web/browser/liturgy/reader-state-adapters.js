@@ -1303,7 +1303,7 @@
     properRows = prepared.rows;
     const riteContext = {calendar: request.edition.id, mass: mass.key,
       formId: dayContext && dayContext.formId || request.form || 'main', properRows: properRows,
-      properSelections: prepared.selections};
+      properSelections: prepared.selections, officeUsage: prepared.usage};
     const riteSource = ordinary || sourceOrdinary;
     if (riteSource) Seating.properRitesFor(riteSource, riteContext).bindings.forEach(function (binding) {
       riteBindings.set(binding.proper, binding.descriptor);
@@ -3643,7 +3643,7 @@
       return offer ? Object.assign(event, {sourceLocalActorOffer: offer}) : event;
     }
     const riteContext = {calendar: request.edition.id, mass: generatedMass.key,
-      formId: formSelection.id || 'main', properRows: prepared.rows, properSelections: prepared.selections};
+      formId: formSelection.id || 'main', properRows: prepared.rows, properSelections: prepared.selections, officeUsage: prepared.usage};
     const riteBindings = new WeakMap();
     const riteSource = input.ordinary || day.ordinary;
     if (riteSource && !riteSource.refused) Seating.properRitesFor(riteSource, riteContext).bindings.forEach(function (binding) {

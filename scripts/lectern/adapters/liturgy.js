@@ -275,7 +275,11 @@ module.exports = function liturgy(realm) {
     const languages = state.textDisplay === 'latin-and-selected' ? [...new Set(['la', state.orations])] : [state.orations];
     const available = offer && offer.scope === 'source-local-1970' && offer.state === 'available' &&
       languages.every(language => offer.languages[language] && offer.languages[language].state === 'source-derived-complete');
-    const consultations = [proper.source_consultation, proper.published_english_source, proper.published_latin_source]
+    const commemoratedWitnesses = (event.orationGroups || []).flatMap(group => (group.members || [])
+      .filter(member => member.id !== event.id)
+      .flatMap(member => sourceProper(member, owner)?.witness_readings || []));
+    const consultations = [...(proper.witness_readings || []), ...commemoratedWitnesses,
+      proper.source_consultation, proper.published_english_source, proper.published_latin_source]
       .filter((source, i, all) => source && !all.slice(0, i).some(other => other && other.url === source.url));
     const seenRefs = new Set();
     const citations = [];

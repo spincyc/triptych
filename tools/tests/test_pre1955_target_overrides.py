@@ -1,4 +1,4 @@
-"""Target-body admission is three exact Bonn witness owners, never inheritance.
+"""Target-body admission requires separately reviewed, exact Bonn witness owners.
 
 Accepted receipts below are isolated implementation fixtures. They are not an
 independent source acceptance of the real three-prayer proposal.
@@ -123,6 +123,20 @@ class TargetOverrideTests(unittest.TestCase):
             self.assertEqual({key: value for key, value in original.items() if key != "text"},
                              {key: value for key, value in updated.items()
                               if key not in {"text", "_target_witness_context"}})
+
+    def test_advent_cohort_releases_only_two_reviewed_short_prayers(self):
+        rows, problems = latin.target_overrides(self.calendar_root, target.CALENDAR,
+                                                document=self.document, registered_sources=self.registered)
+        self.assertEqual(problems, [])
+        self.assertEqual(len({r["source_id"] for r in rows}), 5)
+        self.assertEqual(len({r["target_passage_id"] for r in rows}), 5)
+        self.assertEqual(len({r["evidence_sha256"] for r in rows}), 5)
+        advent = [r for r in rows if r["mass"] == "advent-4"]
+        self.assertEqual([r["proper"] for r in advent], ["Secret", "Postcommunion"])
+        for row in advent:
+            self.assertTrue(row["text"].endswith("Per Dóminum."))
+            self.assertIn("Mame", row["provenance"]["publication_locator"])
+            self.assertNotEqual(row["base_text_sha256"], row["text_sha256"])
 
     def test_wrong_parent_body_is_refused(self):
         self.accepted_fixture()

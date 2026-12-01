@@ -1048,13 +1048,13 @@ async function assertions(cdp, base) {
 
   await check('pre-1955 coverage, inheritance, and departures remain visible and print-safe', async () => {
     await candidate(cdp, base, STATES.pre1955Advent);
-    const unresolved = await snapshot(cdp);
-    assert.equal(unresolved.outcome, 'unresolved');
-    assert.equal(unresolved.semantic.formularyGap.kind, 'source-applicability');
-    assert.equal(unresolved.semantic.formularyGap.source.target, 'roman-pre-1955');
-    assert.deepEqual(unresolved.semantic.events, []);
-    assert.equal(await evaluate(cdp, "document.querySelector('[data-formulary-gap] h2').textContent"),
-      'Appointment unverified in this edition');
+    const advent = await snapshot(cdp);
+    assert.equal(advent.outcome, 'ready');
+    assert.equal(advent.semantic.formularyGap, undefined);
+    assert.equal(advent.semantic.resolved.formulary, 'advent-1');
+    assert.ok(advent.semantic.events.some(row => row.editionSlotLabel === 'Gospel'));
+    assert.ok(advent.semantic.unresolvedChoices.some(row =>
+      row.id === 'proper-condition/roman-pre-1955/advent-1/main/advent-1-alleluia-use'));
     await candidate(cdp, base, STATES.pre1955Trinity);
     let value = await snapshot(cdp);
     assert.equal(value.sourceHidden, false);

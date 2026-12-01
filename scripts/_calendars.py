@@ -495,8 +495,11 @@ def validate_proper_appointment_facts(
                     raise ValueError(f"appointment fact {identifier!r} mass_values names an unheld source Mass {mass!r}")
         else:
             usages = fact["usage_values"]
-            if not isinstance(usages, dict) or set(usages) != {"own-sunday", "borrowed-feria"}:
-                raise ValueError(f"appointment fact {identifier!r} usage_values requires exactly own-sunday and borrowed-feria")
+            permitted = [{"own-sunday", "borrowed-feria"}]
+            if calendar == "roman-pre-1955":
+                permitted.append({"sunday-nativity-vigil", "weekday-nativity-vigil"})
+            if not isinstance(usages, dict) or set(usages) not in permitted:
+                raise ValueError(f"appointment fact {identifier!r} usage_values needs an exact supported usage pair")
             if any(not isinstance(answer, str) or answer not in values for answer in usages.values()):
                 raise ValueError(f"appointment fact {identifier!r} usage_values requires declared enum strings")
         if not isinstance(fact["basis"], str) or not fact["basis"].strip():
@@ -1510,17 +1513,22 @@ def _attest_recension_conditions(document: dict, base_name: str) -> None:
         index = indices[coord["occurrence"] - 1]
         proper = propers[index]
         marker = getattr(proper, APPOINTMENT_APPLICABILITY, None)
-        source = getattr(proper, "source_proper", {})
+        source = getattr(proper, "source_proper", proper)
         source_rule = source.get(ORDINARY_DISPOSITION) or {}
         rule = validate_ordinary_disposition(row["disposition"])
-        when = validate_appointment_when(row["source_when"])
-        if (not marker or marker["source_edition"] != base_name or marker["target_edition"] != calendar
-                or marker["basis"] != source_rule.get("basis")
-                or getattr(proper, SOURCE_PATH_RELATION, None) or getattr(proper, "appointment_replacement", None)
-                or source_rule.get("kind") != "conditional" or source_rule.get("when") != when
+        if row["source_when"] is None:
+            # The resident row is unconditional. A target rubric can qualify
+            # it only if no other rule, reference or unresolved trace is lost.
+            matches_source = not source_rule and not marker and reference_of(proper) is None
+        else:
+            when = validate_appointment_when(row["source_when"])
+            matches_source = (marker and marker["source_edition"] == base_name and marker["target_edition"] == calendar
+                              and marker["basis"] == source_rule.get("basis") and source_rule.get("kind") == "conditional"
+                              and source_rule.get("when") == when and source_rule.get("group") == rule["group"])
+        if (not matches_source or getattr(proper, SOURCE_PATH_RELATION, None) or getattr(proper, "appointment_replacement", None)
                 or not isinstance(row["incipit"], str) or not row["incipit"]
                 or source.get("incipit") != row["incipit"] or proper.get("incipit") != row["incipit"]
-                or rule["kind"] != "conditional" or source_rule.get("group") != rule["group"]):
+                or rule["kind"] != "conditional"):
             raise ValueError(f"{field} does not match the checked source condition at {token}")
         fact = facts.get(rule["when"]["fact"])
         if fact is None or not set(rule["when"]["in"]).issubset(fact["values"]):

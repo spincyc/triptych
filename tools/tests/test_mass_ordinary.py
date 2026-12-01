@@ -1204,6 +1204,19 @@ class OrdinaryTool(unittest.TestCase):
                     ordinary, propers, key, mass=key, full=True,
                 )
 
+    def test_nativity_vigil_ordinary_requires_native_office_and_known_prefaces(self):
+        tool = self.tool_module
+        path = ROOT / "src/sources/inventories/roman-pre-1955-ordo-missae-v1.toml"
+        source = tomllib.loads(path.read_text())
+        appointments = tool.appointment_table(source, path.name)
+        rule = tool.nativity_vigil_ordinary(source, appointments, path.name)["nativity_vigil_ordinary"]
+        self.assertEqual(rule["sunday-nativity-vigil"], {"creed": True, "preface": "trinitate"})
+        self.assertEqual(rule["weekday-nativity-vigil"], {"creed": False, "preface": "communis"})
+        for override in ({"calendar": "roman-1962"}, {"nativity_vigil_ordinary": rule | {"form_id": "other"}},
+                         {"nativity_vigil_ordinary": rule | {"weekday-nativity-vigil": {"creed": False, "preface": "unknown"}}}):
+            with self.subTest(override=override), self.assertRaises(tool.SourceError):
+                tool.nativity_vigil_ordinary(source | override, appointments, path.name)
+
     def test_hymns_depend_on_the_principal_1962_office_or_special_rite(self):
         tool = self.tool_module
         sources = ROOT / "src/sources"

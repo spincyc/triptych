@@ -812,6 +812,14 @@
       if (!result || !result.resolved) continue;
       links.push(...T.missalWitnessLinks(resultMass(result), result.resolved.form));
       links.push(...T.ordinaryWitnessLinks(runtime.ordinary, result.events));
+      for (const event of result.events || []) {
+        for (const group of event.orationGroups || []) {
+          for (const member of group.members) {
+            const proper = sourceProper(member, runtime.structure);
+            if (proper?.witness_readings) links.push(...proper.witness_readings);
+          }
+        }
+      }
       if (result.januaryPrayers) {
         const source = result.januaryPrayers;
         links.push({language: 'la', edition_label: 'Missale Romanum (2002)', url: source.latin_url, locus: source.label},

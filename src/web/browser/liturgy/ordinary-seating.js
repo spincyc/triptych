@@ -598,10 +598,12 @@
       return { show: false, unresolved: null };
     }
     const hymn = HYMN_ELEMENTS[element.key];
-    if (hymn && appointed.__hymns) {
+    if (hymn && appointed.__hymns && Object.hasOwn(appointed.__hymns, hymn)) {
       const state = appointed.__hymns[hymn];
       if (state !== true) return {show: false, unresolved: state === false ? null : {
-        kind: 'include-when-any', predicates: ['1962-office-' + hymn], locus: file.hymn_rules.locus
+        kind: 'include-when-any',
+        predicates: [file.hymn_rules ? '1962-office-' + hymn : 'sunday-nativity-vigil'],
+        locus: (file.hymn_rules || file.nativity_vigil_ordinary).locus
       }};
     }
     return conditionsResolve(element, selected, predicates, appointed);
@@ -620,7 +622,18 @@
     }
     Object.defineProperty(held, '__usage', {value: ordinaryUsageFacts(file, predicates), enumerable: false});
     Object.defineProperty(held, '__standIns', { value: standIns, enumerable: false });
-    const hymns = hymnAppointments(file, predicates);
+    let hymns = hymnAppointments(file, predicates);
+    const rule = file.nativity_vigil_ordinary;
+    const rite = predicates && predicates['proper-rite-context'];
+    if (rule && file.calendar === 'roman-pre-1955' && rite && rite.calendar === file.calendar &&
+        rule.mass === rite.mass && rule.form_id === rite.formId) {
+      // The calendar's selected Office supplies this usage; an undated or
+      // alternative Vigil reading has neither the Sunday nor the weekday rule.
+      const use = ['sunday-nativity-vigil', 'weekday-nativity-vigil'].includes(rite.officeUsage)
+        ? rule[rite.officeUsage] : null;
+      hymns = {creed: use ? use.creed : null};
+      held.preface = use ? use.preface : null;
+    }
     const lesson = lessonFrameFor(file, predicates && predicates['proper-rite-context']);
     Object.defineProperty(held, '__special', {value: specialMassFrame(file, predicates && predicates['proper-rite-context']), enumerable: false});
     Object.defineProperty(held, '__passion', {value: passionFor(file, predicates && predicates['proper-rite-context']), enumerable: false});
@@ -1277,7 +1290,7 @@
   }
 
   /** Project only positive canonical owner tuples; never resolve a calendar. */
-  function projectProperUsage(context) {
+  function projectProperUsage(context, date) {
     const owns = (record, keys) => record && typeof record === 'object' && !Array.isArray(record) &&
       keys.every((key) => Object.prototype.hasOwnProperty.call(record, key));
     if (!owns(context, ['calendar', 'entrance', 'branch', 'readable', 'mass', 'formId']) || !context || typeof context !== 'object' || Array.isArray(context) ||
@@ -1312,6 +1325,13 @@
     const candidate = candidates[0];
     if (!owns(candidate, ['id', 'key', 'source', 'nature', 'competes', 'certain', 'formulary', 'rule']) || candidate.competes !== true || candidate.certain !== true ||
         candidate.key !== winner.key || candidate.source !== winner.source || candidate.nature !== winner.nature) return null;
+    if (context.calendar === 'roman-pre-1955' && context.mass.key === 'vigil-nativity-lord' &&
+        winner.key === context.mass.key && winner.id === winner.key && winner.nature === 'vigil' &&
+        winner.source === 'index' && winner.formulary === null && candidate.formulary === null &&
+        owns(candidate.rule, ['origin', 'rule']) && candidate.rule.origin === 'fixed-date' &&
+        typeof candidate.rule.rule === 'string' && candidate.rule.rule && /^\d{4}-12-24$/.test(date || '')) {
+      return new Date(date + 'T00:00:00Z').getUTCDay() === 0 ? 'sunday-nativity-vigil' : 'weekday-nativity-vigil';
+    }
     if (winner.nature === 'sunday' && winner.source === 'index' &&
         winner.id === context.mass.key && winner.key === context.mass.key &&
         Object.prototype.hasOwnProperty.call(winner, 'formulary') && winner.formulary === null &&
@@ -1369,14 +1389,16 @@
             if (!key || key.trim() !== key) return true;
             const entry = fact[selector][key];
             if (selector === 'season_values') return entry !== null && !fact.values.includes(entry);
-            if (selector === 'usage_values') return !['own-sunday', 'borrowed-feria'].includes(key) || !fact.values.includes(entry);
+            if (selector === 'usage_values') return typeof entry !== 'string' || !fact.values.includes(entry);
             return !entry || typeof entry !== 'object' || Array.isArray(entry) ||
               Object.keys(entry).sort().join(',') !== 'basis,value' ||
               !fact.values.includes(entry.value) || typeof entry.basis !== 'string' || !entry.basis.trim();
           })) {
         throw new Error('Proper appointment fact is unheld, malformed or belongs to another edition');
       }
-      if (selector === 'usage_values' && Object.keys(fact.usage_values).sort().join(',') !== 'borrowed-feria,own-sunday') {
+      if (selector === 'usage_values' && Object.keys(fact.usage_values).sort().join(',') !== 'borrowed-feria,own-sunday' &&
+          !(supplied.calendar === 'roman-pre-1955' && Object.keys(fact.usage_values).sort().join(',') ===
+            'sunday-nativity-vigil,weekday-nativity-vigil')) {
         throw new Error('Proper usage selector requires exactly own-sunday and borrowed-feria source bindings');
       }
       if (when.in.some((value) => !fact.values.includes(value))) {
@@ -1399,9 +1421,9 @@
         const formIds = new Set(rows.map((row) => formIdOf(row.proper)));
         if (evidence && evidence.calendar === supplied.calendar && evidence.entrance === supplied.entrance &&
             evidence.mass && evidence.mass.key === supplied.mass && formIds.size === 1 && formIds.has(evidence.formId)) {
-          usage = projectProperUsage(evidence);
+          usage = projectProperUsage(evidence, supplied.date);
         }
-        if (usage !== null) value = fact.usage_values[usage];
+        if (usage !== null && Object.hasOwn(fact.usage_values, usage)) value = fact.usage_values[usage];
       } else if (selector === 'mass_values') {
         if (supplied.mass != null && (typeof supplied.mass !== 'string' || !supplied.mass || supplied.mass.trim() !== supplied.mass)) {
           throw new Error('Proper applicability requires an exact validated source Mass key or explicit unknown');
@@ -2055,6 +2077,42 @@
       throw error;
     }
     const execution = context.execution;
+    if (execution.occasion === 'nativity-vigil-on-sunday') {
+      const series = context.series || [];
+      if (context.calendar !== 'roman-pre-1955' || execution.scope !== 'dated-mass-of-office' ||
+          !/^\d{4}-12-24$/.test(context.date || '') || new Date(context.date + 'T00:00:00Z').getUTCDay() !== 0 ||
+          execution.principal !== 'vigil-nativity-lord' || context.mainKey !== execution.principal ||
+          execution.commemorated !== 'advent-4' || typeof execution.locus !== 'string' || !execution.locus.trim() ||
+          JSON.stringify(execution.slots) !== JSON.stringify(['Collect', 'Secret', 'Postcommunion']) ||
+          series.length !== 2 || series[0].position !== 1 || series[0].source_key !== execution.principal ||
+          series[1].position !== 2 || series[1].source_key !== execution.commemorated ||
+          series[1].kind !== 'privileged commemoration') {
+        fail('unsupported-oration-context', 'Sunday Nativity Vigil needs the exact admitted Advent IV commemoration');
+      }
+      const owners = (context.owners || []).filter(function (owner) { return owner.key === execution.commemorated; });
+      if (owners.length !== 1) fail('oration-source-slot-unbound', 'the Advent IV source formulary is missing or ambiguous');
+      return execution.slots.map(function (slot) {
+        const matches = function (list) {
+          return list.map(properRow).filter(function (row) {
+            return row.proper.name === slot && formIdOf(row.proper) === 'main';
+          });
+        };
+        const anchors = matches(rows), members = matches(owners[0].rows);
+        if (anchors.length !== 1 || members.length !== 1 ||
+            members[0].proper.appointment_applicability || members[0].proper.ordinary_disposition ||
+            members[0].proper.source_path_relation) {
+          fail('oration-source-slot-unbound', 'the Sunday Nativity Vigil needs one unqualified main-form ' + slot + ' in each Mass');
+        }
+        const member = {key: execution.commemorated, sourceIndex: members[0].sourceIndex,
+          proper: members[0].proper, of_name: series[1].of_name};
+        return {sourceIndex: anchors[0].sourceIndex, slot: slot, groups: [{
+          kind: 'commemoration', count: 1, position: 2, conclusion: series[1].conclusion,
+          locus: execution.locus, placement_locus: execution.locus, slot: slot,
+          conclusion_group: 2, conclusion_final: true, members: [member],
+          execution: {state: 'source-wording', unresolved: [], basis: execution.locus}
+        }]};
+      });
+    }
     // This is the source-validated Dedication choice descriptor, not a list
     // of slots a caller may waive. Its unresolved Secret has no source seat
     // until the actual celebration location is attested.

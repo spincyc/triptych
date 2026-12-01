@@ -1349,6 +1349,26 @@ PROPER_RITE_FIELDS = {"id", "edition", "semantic_role", "own_conclusion", "locus
 PROPER_RITE_APPOINTMENT_FIELDS = {"mass", "form_id", "proper", "occurrence", "locus"}
 
 
+def nativity_vigil_ordinary(source: dict, appointments: dict, name: str) -> dict:
+    """Bind the two printed Vigil uses to a Creed decision and an available Preface."""
+    if "nativity_vigil_ordinary" not in source:
+        return {}
+    rule = source["nativity_vigil_ordinary"]
+    uses = {"sunday-nativity-vigil", "weekday-nativity-vigil"}
+    if (source["calendar"] != "roman-pre-1955" or not isinstance(rule, dict) or
+            set(rule) != {"mass", "form_id", "locus"} | uses or
+            (rule["mass"], rule["form_id"]) != ("vigil-nativity-lord", "main") or
+            not isinstance(rule["locus"], str) or not rule["locus"].strip()):
+        raise SourceError(f"{name}: malformed Nativity Vigil Ordinary declaration")
+    prefaces = {option["id"] for option in appointments.get("preface", {}).get("options", [])}
+    for use in uses:
+        row = rule[use]
+        if (not isinstance(row, dict) or set(row) != {"creed", "preface"} or
+                type(row["creed"]) is not bool or not isinstance(row["preface"], str) or row["preface"] not in prefaces):
+            raise SourceError(f"{name}: {use} needs a Creed decision and an appointed Preface")
+    return {"nativity_vigil_ordinary": rule}
+
+
 def hymn_rule_table(source: dict, sources: Path, name: str) -> dict:
     """Classify the selected principal Mass independently of Sunday or octave overrides."""
     if "hymn_rules" not in source:
@@ -4043,6 +4063,7 @@ def calendar_structure(sources: Path, path: Path, library: dict[str, dict]) -> d
         **({"lesson_frames": lesson_frames} if lesson_frames else {}),
         **lesson_cues(source, library, name),
         **hymn_rule_table(source, sources, name),
+        **nativity_vigil_ordinary(source, appointments, name),
         "translations": manifest,
         "sections": sections,
         "coverage": _missal_coverage.summarize(coverage_units, "ordinary"),

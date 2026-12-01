@@ -3790,6 +3790,24 @@ window.Triptych = (function () {
       source.dataset.publishedProper = proper.name;
       section.appendChild(source);
     }
+    if ((proper.witness_readings || []).length) {
+      const note = el('details', 'witness-readings');
+      note.open = held.orations === 'la' || held.textDisplay === 'latin-and-selected';
+      note.appendChild(el('summary', null, 'Compare two Latin witnesses'));
+      const list = el('ul');
+      proper.witness_readings.forEach(function (witness) {
+        const item = el('li');
+        const link = el('a', null, witness.edition_label);
+        link.href = witness.url;
+        link.title = witness.locus;
+        const reading = el('span', null, witness.reading);
+        reading.lang = 'la';
+        item.append(link, document.createTextNode(' · '), reading);
+        list.appendChild(item);
+      });
+      note.appendChild(list);
+      section.appendChild(note);
+    }
     if (proper.published_latin_source && (held.orations === 'la' || held.textDisplay === 'latin-and-selected')) {
       const witness = proper.published_latin_source;
       const link = el('a', 'published-latin-link', 'Read the published Latin text');

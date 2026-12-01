@@ -1654,6 +1654,16 @@ distinct from the derived reading, and the response remains separate.
 does not license new whole prayers, change historical English or extend
 formula use to an unreviewed witness, appointment or unresolved prayer group.
 
+### Pre-1955 Advent IV prayers (30 November 2026)
+
+The Latin Secret and Postcommunion for the Fourth Sunday of Advent come
+from the 1922 Tours Mame *Missale Romanum*, printed p. 17 (PDF p. 131).
+The Triptych transcription retains the short conclusions printed there.
+The corresponding passages in the Bonn reprint identify the wording for
+this witness. The two books differ in the Collect, for which the reader
+supplies the source references. The 1922 source words are public domain
+in the United States. [Transcription and comparison record](src/sources/inventories/reviews/bonn-advent-iv-two-prayers-source-review-v1.toml)
+
 ### Postconciliar dismissal witnesses (30 November 2026)
 
 The Latin of the first and fourth dismissal options comes from the Tours

@@ -31,9 +31,11 @@ class Node {
   }
   contains(node) { return this === node || this.children.some((child) => child.contains(node)); }
   querySelectorAll(selector) {
-    assert.equal(selector, '[data-semantic-event-id]');
+    assert.ok(['[data-semantic-event-id]', '.witness-readings'].includes(selector));
+    const matches = child => selector === '.witness-readings' ?
+      child.className === 'witness-readings' : child.dataset.semanticEventId;
     return this.children.flatMap(child => [
-      ...(child.dataset.semanticEventId ? [child] : []), ...child.querySelectorAll(selector)
+      ...(matches(child) ? [child] : []), ...child.querySelectorAll(selector)
     ]);
   }
   get firstChild() { return this.children[0] || null; }
@@ -98,6 +100,15 @@ test('Day Study attaches calendar context before the unchanged source event sequ
   assert.equal(first.dataset.semanticLocation, 'branch/universal/' + result.events[0].id);
   assert.equal(first.children[0].tag, 'aside');
   assert.match(textOf(first.children[0]), /Source record/);
+});
+
+test('Study expands the attributed source readings alongside the affected prayer', () => {
+  const result = fixture('propers-roman-1962-advent-1');
+  const reading = readingOf(result);
+  const comparison = Triptych.el('details', 'witness-readings');
+  reading.contents[0].element.appendChild(comparison);
+  Study.attach({result, ...reading});
+  assert.equal(comparison.open, true);
 });
 
 test('Propers Study names its date-independent boundary without a calendar result', () => {

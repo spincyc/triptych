@@ -41,7 +41,11 @@ class Pre1955AdventUse(unittest.TestCase):
                 self.assertIs(row.source_proper, base[mass["key"]]["propers"][4])
                 anchors.append(mass["key"])
         self.assertEqual(sorted(anchors), [f"advent-{i}" for i in range(1, 5)])
-        self.assertEqual(set(document["proper_appointment_facts"]), {FACT})
+        vigil_fact = "roman-pre-1955-nativity-vigil-alleluia-use"
+        self.assertEqual(set(document["proper_appointment_facts"]), {FACT, vigil_fact})
+        vigil = masses["vigil-nativity-lord"]["propers"][4]
+        self.assertEqual(vigil["ordinary_disposition"]["when"], {"fact": vigil_fact, "in": ["chant-present"]})
+        self.assertIs(vigil.source_proper, base["vigil-nativity-lord"]["propers"][4])
         reference = masses["commune-summorum-pontificum"]
         self.assertTrue(any(getattr(p, "appointment_applicability", None) for p in reference["propers"]))
 
@@ -59,6 +63,12 @@ class Pre1955AdventUse(unittest.TestCase):
         target = copy.deepcopy(self.recension)
         target["attested_proper_conditions"][0]["disposition"]["when"]["fact"] = "roman-1962-advent-sunday-alleluia-use"
         with self.assertRaisesRegex(ValueError, "target-owned fact"):
+            C._apply_departures(target, self.base, "roman-1962")
+
+    def test_explicitly_unguarded_resident_row_cannot_consume_an_existing_rule(self):
+        target = copy.deepcopy(self.recension)
+        target["attested_proper_conditions"][0]["source_when"] = None
+        with self.assertRaisesRegex(ValueError, "checked source condition"):
             C._apply_departures(target, self.base, "roman-1962")
 
     def test_dated_sunday_ferial_reuse_and_other_offices(self):

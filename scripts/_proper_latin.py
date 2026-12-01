@@ -1008,8 +1008,8 @@ def target_overrides(calendar_root: Path, calendar: str, *, document: dict | Non
                      registered_sources: Mapping | None = None) -> tuple[list[dict], list[str]]:
     """The bounded, independently reviewed target-witness body overlay."""
     import _proper_target_overrides as target
-    path = calendar_root.parent / "inventories" / (calendar + target.SUFFIX)
-    if not path.is_file():
+    inventory_root = calendar_root.parent / "inventories"
+    if not any((inventory_root / (calendar + suffix)).is_file() for suffix, *_ in target.COHORTS):
         return [], []
     if document is None:
         document = _calendars.load_document(calendar_root, calendar)
@@ -1170,9 +1170,8 @@ def sidecar_problems(
                 problems.append(f"{path}: stale text hash for {key.label()}")
         for key in sorted(set(records) - set(expected)):
             problems.append(f"{path}: orphan entry for {key.label()}")
-        if (inventory_root / (calendar + "-proper-target-overrides-v1.toml")).is_file():
-            _, trouble = target_overrides(calendar_path.parent.parent, calendar)
-            problems.extend(trouble)
+        _, trouble = target_overrides(calendar_path.parent.parent, calendar)
+        problems.extend(trouble)
     return problems
 
 

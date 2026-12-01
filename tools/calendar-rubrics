@@ -610,6 +610,15 @@ def check_date_observances(document: dict, assigned: dict, where: str) -> list[s
                 and basis.get("commemoration") == "privileged"
                 and basis.get("de_tempore") is False):
             problems.append(f"{where}: dated commemoration must have a noncompeting privileged Mass-only basis")
+    rule = (document.get("commemoration") or {}).get("nativity_vigil_on_sunday")
+    if rule is not None:
+        if (not isinstance(rule, dict) or set(rule) != {"principal", "commemorated", "month_day", "weekday", "locus", "what", "slots", "prayer_locus"}
+                or document.get("calendar") != "roman-pre-1955" or rule["month_day"] != "12-24" or rule["weekday"] != "sunday"
+                or (rule["principal"], rule["commemorated"]) != ("vigil-nativity-lord", "advent-4")
+                or not {rule["principal"], rule["commemorated"]}.issubset(assigned)
+                or rule["slots"] != ["Collect", "Secret", "Postcommunion"]
+                or any(not isinstance(rule[k], str) or not rule[k].strip() for k in ("locus", "what", "prayer_locus"))):
+            problems.append(f"{where}: invalid Sunday Nativity Vigil commemoration")
     return problems
 
 

@@ -699,7 +699,7 @@ class TrackedRecensionTest(unittest.TestCase):
         self.assertEqual(coverage["inheritance"]["source_calendar"], "roman-1962")
         self.assertEqual(coverage["inheritance"]["status"], "partial")
         advisory = document["advisory"].lower()
-        self.assertIn("exactly three separately attested latin", advisory)
+        self.assertIn("exactly five separately attested latin", advisory)
         self.assertIn("witness-state-only", advisory)
         self.assertIn("no civil-date authority", advisory)
         self.assertIn("not a complete 1920 corpus", advisory)
@@ -717,7 +717,7 @@ class TrackedRecensionTest(unittest.TestCase):
             ["de-rubricis-simpliciorem-1955", "maxima-redemptionis-1955"],
         )
 
-    def test_only_the_three_reviewed_witness_bodies_have_latin_permission(self):
+    def test_only_the_five_reviewed_witness_bodies_have_latin_permission(self):
         import _proper_latin as latin
         import _proper_target_overrides as target
         import _missal_coverage as missal_coverage
@@ -738,6 +738,8 @@ class TrackedRecensionTest(unittest.TestCase):
                     if decision.permits(latin.STRUCTURE_SURFACES)}
         expected = {latin.LatinKey("pentecost", "", proper, "", "", 1)
                     for proper in ("Collect", "Secret", "Postcommunion")}
+        expected.update(latin.LatinKey("advent-4", "", proper, "", "", 1)
+                        for proper in ("Secret", "Postcommunion"))
         self.assertEqual(admitted, expected)
         self.assertGreater(len(decisions), len(admitted))
         for key, decision in decisions:

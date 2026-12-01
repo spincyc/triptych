@@ -1441,6 +1441,15 @@
     return null;
   }
 
+  function nativityVigilCommemoration(rubrics, winner, loser, isoDate) {
+    const rule = (rubrics.commemoration || {}).nativity_vigil_on_sunday;
+    if (!rule || rubrics.calendar !== 'roman-pre-1955' || !winner || !loser ||
+        winner.key !== rule.principal || loser.key !== rule.commemorated ||
+        winner.source !== 'index' || loser.source !== 'index' || loser.basis.nature !== 'sunday' ||
+        monthDay(isoDate) !== rule.month_day || weekdayOf(isoDate) !== rule.weekday) return null;
+    return rule;
+  }
+
   function dispose(rubrics, winner, losers, owner, isoDate, sung, remarks, option, generalDestinations) {
     const out = [];
     const admitted = [];
@@ -1529,6 +1538,12 @@
       const vigilDropped = dropVigil(rubrics, winner, loser);
       if (vigilDropped) { out.push(Object.assign({ candidate: loser, id: loser.id }, vigilDropped)); continue; }
 
+      const proper = nativityVigilCommemoration(rubrics, winner, loser, isoDate);
+      if (proper) {
+        eligible.push(Object.assign({}, loser, {basis: Object.assign({}, loser.basis,
+          {why: proper.what, commemoration_locus: proper.locus}), properCommemoration: proper}));
+        continue;
+      }
       const bar = excluded(rubrics, winner, loser);
       if (bar) {
         out.push({
@@ -1602,7 +1617,7 @@
         disposition: 'commemorated',
         kind: privileged ? 'privileged' : 'ordinary',
         locus: loser.basis.commemoration_locus || (rubrics.commemoration.privileged || {}).locus || null,
-        why: privileged
+        why: loser.properCommemoration ? loser.properCommemoration.what : privileged
           ? 'a privileged commemoration, made in every Mass'
           : 'an ordinary commemoration, made at Lauds, at the conventual Mass and at every Low Mass'
       });
@@ -2213,6 +2228,8 @@
         row.locus = orationSelection.locus;
       });
     }
+    const commemoratedSunday = low.commemorations.find(function (one) { return one.properCommemoration; });
+    const vigilRule = commemoratedSunday && commemoratedSunday.properCommemoration;
     const ceilings = commemorates
       ? { low_mass: low.ceiling, sung_non_conventual: sung ? sung.ceiling : null }
       : null;
@@ -2362,6 +2379,9 @@
         ...rubrics.orations.execution,
         slots: [{slot: 'Collect', locus: rubrics.orations.what_counts.locus}]
           .concat(rubrics.orations.tracked_by || [])
+      }} : vigilRule ? {oration_execution: {
+        scope: 'dated-mass-of-office', occasion: 'nativity-vigil-on-sunday', principal: vigilRule.principal,
+        commemorated: vigilRule.commemorated, slots: vigilRule.slots, locus: vigilRule.prayer_locus
       }} : {}),
       ceilings: ceilings,
       extras: extras,

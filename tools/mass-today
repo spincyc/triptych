@@ -2208,7 +2208,7 @@ def mass_events(
         "  const riteContext = sourceContext.calendar && sourceContext.mass ? {\n"
         "    calendar:sourceContext.calendar, mass:sourceContext.mass,\n"
         "    formId:sourceContext.formId || (formIds.length === 1 ? formIds[0] : null), properRows:appointments.rows,\n"
-        "    properSelections:appointments.selections\n"
+        "    properSelections:appointments.selections, officeUsage:appointments.usage\n"
         "  } : null;\n"
         "  predicates['proper-rite-context'] = riteContext;\n"
         "  const resolved = input.ordinary ? model.resolveElements(\n"

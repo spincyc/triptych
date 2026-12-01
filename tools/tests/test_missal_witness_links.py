@@ -75,6 +75,18 @@ class MissalWitnessLinks(unittest.TestCase):
         self.assertIn("Sacerdotes tui", pages("comm-s-silvestri-i-papae-confessoris")[144])
         self.assertIn("Septuagesima", pages("commune-summorum-pontificum")[1023])
 
+    def test_advent_iv_collect_keeps_both_attributed_readings_at_their_own_pages(self):
+        calendar = "roman-pre-1955"
+        document = producer.load_calendar(self.root, calendar)
+        sources = producer.missal_witness_links(self.root, calendar, document)["advent-4", "main"]
+        self.assertEqual([(row["url"].split("#")[-1], row["reading"]) for row in sources], [
+            ("page=119", "indulgéntiæ tuæ · Qui vivis et regnas."),
+            ("page=130", "indulgéntia tuæ · Qui vivis."),
+        ])
+        for source in sources:
+            self.assertEqual(source["proper_targets"], [{"role": "Collect", "occurrence": 1}])
+        self.assertIsNone(producer.published_proper_source(sources, "Collect", 1, [], "la"))
+
     def test_dawn_page_does_not_qualify_the_night_form(self):
         rows = self.project({"facsimiles": [self.facsimile]})
         self.assertEqual(set(rows), {("nativity", "dawn")})

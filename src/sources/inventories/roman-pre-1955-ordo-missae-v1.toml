@@ -173,6 +173,13 @@ what = "The accepted pre-1955 Bonn witness prints these proper Communicantes and
 # that prints one option carries an `appointed` condition below; a day whose
 # appointment is not established shows a typed stand-in, never the common form.
 
+[nativity_vigil_ordinary]
+mass = "vigil-nativity-lord"
+form_id = "main"
+locus = "Bonn, 28th edition conformed to the 1920 typical edition, 2004 reprint, PDF 121–122 (printed 17–18), and Tours Mame 1922, PDF 132. The Vigil on Sunday takes the Creed and Preface of the Trinity. On a weekday it omits the Creed and takes the Common Preface."
+sunday-nativity-vigil = { creed = true, preface = "trinitate" }
+weekday-nativity-vigil = { creed = false, preface = "communis" }
+
 [[appointments]]
 variable = "preface"
 name = "The Preface"

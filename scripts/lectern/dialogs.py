@@ -147,6 +147,8 @@ class MissalSource(Reading):
         self.url = link["url"]
         self.source_id = link.get("source_id") or ""
         ink = Ink().line(title, "bold").line(witness_label(link)).line(link["locus"])
+        if link.get("reading"):
+            ink.line(link["reading"], "italic")
         if passage is not None:
             if common:
                 ink.line(common["label"] + " · " + common["qualification"], "bold")

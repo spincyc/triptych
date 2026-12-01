@@ -1508,6 +1508,19 @@ html[data-reader-text-size]:not([data-reader-text-size="100"]) .reader-instrumen
   .reader-instrument .cycle-choice-controls { display: none; }
 }
 
+.witness-readings summary {
+  cursor: pointer;
+  font: .875rem/1.5 var(--instrument-sans);
+}
+.witness-readings ul {
+  margin: .3rem 0 .75rem;
+  padding-inline-start: 1.25rem;
+}
+.witness-readings li {
+  margin-block: .3rem;
+  font: .9375rem/1.55 var(--instrument-sans);
+}
+.witness-readings li [lang="la"] { font-family: var(--instrument-serif); }
 .published-prayer-link, .published-latin-link {
   display: inline-block;
   margin: .35rem .75rem .35rem 0;

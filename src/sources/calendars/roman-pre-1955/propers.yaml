@@ -27,7 +27,7 @@ calendar: roman-pre-1955
 # `text_from` is MECHANICAL and points at where text has been transcribed IN
 # THIS REPOSITORY. Every entry this file does not state is served from
 # `roman-1962` and stamped as such, because the 1962 typical edition supplies the resident complete Proper
-# corpus. A separate exact three-owner inventory now attests Pentecost prayers
+# corpus. Separate bounded inventories attest Pentecost and Fourth Sunday of Advent prayers
 # to the identified Bonn c1954 witness state, without moving residence. That is Rule 2a: a text resides in
 # the base, its witnesses are recorded per witness, and a text attested by only
 # one printing says so.
@@ -41,7 +41,7 @@ calendar: roman-pre-1955
 # below supports it. Flipping residence — moving 2,312 propers into this
 # directory and leaving 1962 as the departure file — is refused HERE and now for
 # one reason, stated in guidance/recensions.md section 6 as precondition 0:
-# corpus-wide per-witness attestation remains incomplete. Three Bonn Pentecost
+# corpus-wide per-witness attestation remains incomplete. Five bounded Bonn
 # prayer attestations do not establish every inherited Proper. Moving the
 # remaining transcriptions under a 1920 heading would assert a
 # provenance nobody established, which is the defect the whole apparatus exists
@@ -67,6 +67,16 @@ proper_appointment_facts:
       with its verse. Bonn p. 108/printed 4 and Mame p. 118/printed 4 distinguish
       ferias with a Proper of their own. Apply only to the selected Sunday or
       the actual ferial reuse of one of the four Masses named below.
+
+  roman-pre-1955-nativity-vigil-alleluia-use:
+    edition: roman-pre-1955
+    values: [chant-present, chant-omitted]
+    usage_values: {sunday-nativity-vigil: chant-present, weekday-nativity-vigil: chant-omitted}
+    basis: >-
+      The Nativity Vigil's own Mass prints its Alleluia and verse only when
+      the Vigil falls on a Sunday. Bonn c1954, 28th conformed edition, reprint
+      2004, PDF 121 (printed 17); Tours Mame 1922, fourth conformed edition,
+      PDF 132 (printed 18). The Vigil's Gradual is printed in either use.
 
 attested_proper_conditions:
 - appointment: {mass: advent-1, form_id: main, proper: Alleluia, occurrence: 1}
@@ -114,13 +124,25 @@ attested_proper_conditions:
       16) and Mame PDF 130 (printed 16). The Advent ferial repeat omits
       this Alleluia and its verse under Bonn PDF 106 and Mame PDF 116.
 
+- appointment: {mass: vigil-nativity-lord, form_id: main, proper: Alleluia, occurrence: 1}
+  incipit: "Crastina die delebitur"
+  source_when: null
+  disposition:
+    kind: conditional
+    group: nativity-vigil-alleluia-use
+    when: {fact: roman-pre-1955-nativity-vigil-alleluia-use, in: [chant-present]}
+    basis: >-
+      The Vigil's own Alleluia stands between its Gradual and Matthew Gospel
+      only in its Sunday use. Bonn PDF 121 right, Mame PDF 132 left.
+
 # This warning is public data, not renderer-owned copy. Consumers must preserve
 # it beside the coverage record so a projected 1962 formulary cannot be
 # described as a complete transcription of the target recension.
 advisory: >-
-  Partial pre-1955 projection with exactly three separately attested Latin
-  prayer bodies: Pentecost main Collect, Secret and Postcommunion, occurrence
-  one, in the Bonn 2004 reimpressio of a conformed edition of about 1954. This
+  Partial pre-1955 projection with exactly five separately attested Latin
+  prayer bodies in the Bonn 2004 reimpressio of a conformed edition of about
+  1954. Pentecost supplies its Collect, Secret and Postcommunion. The Fourth
+  Sunday of Advent supplies its Secret and Postcommunion. This
   witness-state-only attestation gives no civil-date authority or authenticated
   Vatican 1920 claim. Six Holy Week departures and the exact absences of St
   Joseph the Worker and the Queenship of the Blessed Virgin Mary are also
@@ -131,7 +153,7 @@ advisory: >-
 
 recension_coverage:
   schema: triptych-recension-coverage/v1
-  as_of: '2026-10-26'
+  as_of: '2026-11-30'
   status: partial
   domains:
     calendar:
@@ -151,10 +173,11 @@ recension_coverage:
     propers:
       state: partial
       basis: >-
-        A separate hash-bound inventory attests exactly Pentecost main Collect,
-        Secret and Postcommunion, occurrence one, to the identified Bonn 2004
-        reimpressio of a conformed edition of about 1954. Literal short endings
-        are retained. This establishes three witness-state bodies, without
+        Two hash-bound inventories attest the Pentecost Collect, Secret and
+        Postcommunion and the Fourth Sunday of Advent Secret and Postcommunion.
+        Each is the first occurrence of its main form in the identified Bonn
+        2004 reimpressio of a conformed edition of about 1954. Literal short
+        endings are retained. This establishes five witness-state bodies, without
         civil-date authority, an authenticated Vatican 1920 claim or generic
         exact-target identity. All other resident inherited prayer owners
         remain withheld; English dictionaries and inheritance are unchanged.
@@ -184,7 +207,7 @@ recension_coverage:
     status: partial
     basis: >-
       `text_from` remains a mechanical fallback to the resident roman-1962
-      altar-book corpus. Exactly three separately selected Pentecost prayer
+      altar-book corpus. Five separately selected Pentecost and Advent prayer
       bodies have current per-body Bonn witness-state attestations. Their
       generic relationship remains unresolved, collation collated and generic
       exact-target count zero. All other inherited wording remains uncollated
@@ -203,6 +226,18 @@ recension_coverage:
       whole-form completion or generic Vatican 1920 identity is inferred.
     witnesses:
     - edition.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920
+  - id: bonn-advent-iv-two-prayers
+    domains: [propers]
+    grade: page-image-collated
+    record: src/sources/inventories/roman-pre-1955-advent-4-proper-target-overrides-v1.toml
+    basis: >-
+      Bonn PDF p. 120 and Tours Mame 1922 PDF p. 131 agree on the words of
+      the Fourth Sunday of Advent Secret and Postcommunion, including the
+      short conclusion. The Collect on Bonn p. 119 differs from Mame p. 130
+      in the reading after præpédiunt and in the printed conclusion cue.
+    witnesses:
+    - edition.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920
+    - edition.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam
   - id: roman-holy-week-structure
     domains: [calendar, ceremonies, propers]
     grade: ocr-structure-read
@@ -265,7 +300,7 @@ recension_coverage:
       accepted Bonn 2004 reimpressio of the conformed 28th edition of about
       1954, with the 1922 Mame conformed printing as the control for later
       additions. The completed section-body inventory establishes identities,
-      not general wording agreement. Three Pentecost prayer attestations
+      not general wording agreement. Five Pentecost and Advent prayer attestations
       are separately accepted; the remainder stays open. An exact Vatican 1920
       impression remains unauthenticated; acquiring it is not a prerequisite
       under the maintainer's 2026-10-19 witness decision. OCR may locate text
@@ -320,11 +355,11 @@ ordering: departures in the order the Missal prints the days they fall on
 registry: src/sources/inventories/roman-holy-week-acts-v1.toml (unit-level record)
 psalm_numbering: vulgate
 citation_convention: Vulgate book names and Vulgate psalm numbering
-orthography: inherited Latin retains j and ae/oe digraphs; three separate Bonn prayer bodies retain their literal witness pointing and short cues, without generic 1920 attestation
+orthography: inherited Latin retains j and ae/oe digraphs; five separate Bonn prayer bodies retain their literal witness pointing and short cues, without generic 1920 attestation
 
 verification: |
-  Three Pentecost Latin bodies are separately attested in the bounded Bonn
-  target-override inventory; the rows below retain only structural departures.
+  Five Pentecost and Advent Latin bodies are separately attested in bounded
+  Bonn target-override inventories; the rows below retain only structural departures.
   NO TEXT IS TRANSCRIBED IN THIS FILE, and no row below carries a word of Latin
   read from any book. Every departure states an identity, a placement, or a
   structural fact, and cites the record that established it.
