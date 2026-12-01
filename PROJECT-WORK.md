@@ -31,7 +31,10 @@ the verses of Romans 12 Augustine quotes. The third independent reviewer
 accepted the research, including the distinction between the 1962 rank and
 the usage of the earlier handmissal. A second study reviewer accepted
 the [expansive study](src/gpt/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/main.tex)
-after six corrections. Its revised local print proof is 23 pages.
+after six corrections. Its revised local print proof is 23 pages. The
+[concise companion](src/gpt/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/synthesis.tex)
+passed its second review. Its ten-page proof places the chronology on
+page 2 and begins the detailed commentary on page 5.
 
 ## Claude postconciliar Second Sunday of Advent, Year B, 2026-12-06
 
