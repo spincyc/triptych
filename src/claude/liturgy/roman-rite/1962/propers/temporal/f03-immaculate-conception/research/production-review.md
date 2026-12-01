@@ -614,3 +614,92 @@ novam formulam mirabatur* as his reason that Mary was troubled; owners the
 study and the concise study), STU-008 (two Lesson accents, awaiting a held
 1962 page image), and the shared ledger defects reported at author-study
 iteration 0.
+
+## Install-publication, iteration 0 (1 December 2026)
+
+**Completed reviews.** The engine's recorded results for this run, by stage.
+The SHA-256 is that of the accepting result as the run state records it; every
+result file of the run still has the hash the run recorded. At installation
+every sealed review's current inputs still equalled the inputs it accepted:
+the research, study, synthesis, homily and web review seals, recomputed with
+the pipeline's own `scripts/_proper_study.py seal` commands, are identical to
+the inputs each accepting review sealed.
+
+| Review | Iterations and dispositions | Accepting result SHA-256 |
+| --- | --- | --- |
+| Research review | 0 changes required (3 blocking, 3 advisories, 5 observations); 1 changes required (4 blocking, 2 advisories, 9 observations); 2 changes required (1 blocking, 2 advisories, 9 observations); 3 pass, 3 advisories, 5 observations | `27b39092028b1d593a4681d5533dcdcc7a760cc0d91fc4b969b4fa165bc7330d` |
+| Study review | 0 changes required (5 blocking, 4 advisories, 1 observation); 1 changes required (1 blocking, 7 advisories, 1 observation); 2 pass, 6 advisories, 1 observation | `d9d6e5f52306553df6b133ec538811be6183e78dac6ba7ad43d43adfdba0d70b` |
+| Synthesis review | 0 changes required (2 blocking, 2 advisories, 3 observations); 1 pass, 5 advisories, 1 observation | `4c4949dd53f340d8780b62634b1bb6d326d1b058ec5d4cddbc862df4aaea3700` |
+| Homily review | 0 changes required (1 blocking, 4 advisories, 1 observation); 1 pass, 3 advisories | `eb58152540724abbadaaff435261a81bb17f4b09603450b29048fd8e4becc2d3` |
+| Artifact gates | 0 pass | `97af5c9c6c70bfc4459030f6b4c4d3ef1c5d44f458a9759ff4ab5fcbb5607d3c` |
+| Web review | 0 pass, 1 advisory (WEB-001), 2 observations | `5b3e606be4cc1050ef2e7514500d3f3d2a13774e70a168b9153ae27fcca3103a` |
+
+**Web edition.** Nothing is installed: the site converts the study and its
+companions from their canonical TeX when it is built. A fresh conversion of
+the canonical study with `tools/tpt web-edition --provider claude` into this
+stage's scratch area is byte-identical to the reviewed conversion
+`build/web/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception.md`
+(SHA-256 `4a9b6827018c5942e62e845b59fdb7bd3fcafbf26f12eb763e15c0e4ef343fd3`,
+equal to `research/web-artifact.json` and to the bytes web review 0 judged);
+its stamp is the committed revision time of the leaf, `2026-12-01T07:27:42Z`.
+`web-edition.toml` now records the web review as the canonical reader's
+inspection (`inspected`, `inspected_by`, `inspection`, with that conversion
+hash). Web review 0 compared the full reader with its sources word by word and
+paragraph by paragraph, matched the Latin and English bodies with
+`propers/verified.md`, read the registered 1962 facsimile at printed pages
+437-438, and rendered the page with the site's Markdown renderer, table
+post-processing and reader markup under the site and publication-reader
+stylesheets in headless Chromium at 1280 px and 390 px. It did not render the
+full site reader shell, which the leaf could not have before its release
+records existed; the inspection record says so. Those three fields lie outside
+the identities the reviews seal, and `reviewed` is unchanged: the web and
+study seals recomputed after the record was written still equal the accepted
+ones. The synthesis and homily readers are converter-verified: no review of
+their own conversions ran, so no companion inspection is recorded.
+
+**Release records and catalog.** `make add-publication` with
+`PROVIDER=claude`, `STATUS=alpha` and `CATALOG=library/traditional-latin-mass.md`,
+run once for each output ID, created the three records under
+`release/publications/claude/liturgy/roman-rite/1962/propers/temporal/` for
+the bare ID, `-synthesis` and `-homily`; none existed before. Each is `alpha`
+under the standing authorization `perpetual-public-repository-2026`. In
+`library/traditional-latin-mass.md`, row F03's Claude cell, which read
+`Planned`, now links Full Study Guide, Synthesis and Homily to the three
+readers in the document type's output order; no PDF is linked, because none
+is published. The page gains the one publication marker
+`claude:liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception`
+(the release's primary provider is `gpt`, so a Claude marker carries its
+provider prefix). The row's other provider cells and the page's other markers
+are unchanged.
+
+**Checks before the shared records.** `tools/tpt web-edition check --leaf`
+for this leaf: 3 reader outputs convert with every fidelity audit.
+`tools/tpt check-web-edition` for the leaf: valid, 1 eligible. The
+publication-phase `scripts/_proper_study.py check` in source mode for
+8 December 2026, with the presentation, format, authority, orientation and
+orientation-v3 requirements: pass.
+
+**Shared records.** The Claude publication inventory and its classification
+review, the source-family ledger, the browser-product descriptor and the
+scoped release bindings each bind this file's bytes, so this stage refreshes
+them after this entry is written, in that order. Their outcomes are reported
+in the stage's result and in the run record, not here. The publication gate
+decides acceptance.
+
+**Review findings and observations (not repaired here).** The web review's
+advisory WEB-001 stands for the study: the facsimile sets *fieret*, *filiis*
+and *filii* in the Lesson with the fi ligature, which cannot carry an accent;
+the study restores the accent in all three, while `propers/verified.md`
+accents the first and not the other two, although it says its Latin keeps the
+page's accents. It settles the question STU-008 left open, and the Latin a
+reader sees is correct. The web review's two observations belong to shared
+owners: the generated Scriptural Date and Location evidence uses repository
+and research-status wording ("the chronology corpus has not yet dated this
+(research pending)") that no stage of the run may change (owner: the shared
+chronology generator), and no repository command previews a single reader
+page before installation (owner: the web-review workflow and its tools). The
+standing advisories of the other reviews (RES-015 to RES-017, STU-008 and
+STU-016 to STU-020, SYN-005 to SYN-009, HOM-006 to HOM-008), their
+observations and the shared ledger defects reported at author-study
+iteration 0 remain in `evaluations/blocking-findings-v1.toml` and the entries
+above for their owners.

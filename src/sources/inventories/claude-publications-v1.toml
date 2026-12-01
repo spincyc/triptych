@@ -1,11 +1,11 @@
 inventory_schema = 1
 record_type = "publication-source-inventory"
 provider = "claude"
-audited_on = "2026-11-29"
+audited_on = "2026-12-01"
 discovery_rule = "src/claude/**/main.tex"
-publication_count = 71
-source_surface_file_count = 2801
-snapshot = "sha256:dfaa29936b089980c074ac039273935a7a8f3a75128b3e1b014ddc6e87621344"
+publication_count = 72
+source_surface_file_count = 2837
+snapshot = "sha256:1b36b22b4b975d4b453850fc4062bdd8363e4539c0e610adf331302990d6aa0e"
 
 [[owners]]
 id = "owner.articles.faith.four-last-things"
@@ -622,6 +622,17 @@ inventory_state = "sources-categorized"
 source_categories = ["finding-aid", "historical-primary", "institutional-current", "liturgical", "patristic", "repository-internal", "scholastic", "scripture", "secondary"]
 [[documents.record_owners]]
 id = "liturgy/roman-rite/1962/propers/temporal/f02-all-saints"
+relationship = "local"
+
+[[documents]]
+id = "liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"
+main = "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/main.tex"
+publication_kind = "canonical"
+source_mode = "local"
+inventory_state = "sources-categorized"
+source_categories = ["finding-aid", "historical-primary", "institutional-current", "liturgical", "magisterial", "patristic", "repository-internal", "scholastic", "scripture", "secondary"]
+[[documents.record_owners]]
+id = "liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"
 relationship = "local"
 
 [[documents]]
@@ -12634,6 +12645,222 @@ path = "src/claude/liturgy/roman-rite/1962/propers/temporal/f02-all-saints/web-e
 sha256 = "9f42ec71b5ec62ed238ecd2cb81f804d4b6d43ab6cfa7014f5fd60a2cff89046"
 kind = "rendered-content"
 owners = ["liturgy/roman-rite/1962/propers/temporal/f02-all-saints"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/evaluations/blocking-findings-v1.toml"
+sha256 = "cb564dcfdae833579dd59fde7e1e5d89248ea4fd85b633afe777fa6fea53dbde"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/generated/scriptural-date-location-page.tex"
+sha256 = "554ee20cf897ea53ff382971a3ad4a9d4c44c9e3f5fc6c222d76ab7d12d5f2f8"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/generated/scriptural-date-location.tex"
+sha256 = "dbacd51c0a9f1a679ffe9ccc493954053c882e9fbc407c5afd921f16f3f5bac1"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/homily.tex"
+sha256 = "a59e614ae91d1f9d2742635f98c7dd026240451ae60f4eb869ebf866c3c4dc26"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/main.tex"
+sha256 = "e99a1a2e19beadfe076d96e1ae3a89bb8e31c0e54e2ee1e38e6db693bf84014c"
+kind = "publication-main"
+owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/proper-components.toml"
+sha256 = "59a77270dfd03e416f856872b9c66f541ebf808e0236a18fecda1cb8bb970f17"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/propers/retrieved.txt"
+sha256 = "b239787a0fcc304fa03b77969eebd93108e0df8dff03b4a699c7f3076a4a261b"
+kind = "local-evidence-payload"
+owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/propers/verified.md"
+sha256 = "784d66fbb29a2e9a0ec5235e17ad73f29f48cf59e0d30460a0f37b8ea76a1aa0"
+kind = "proper-verification"
+owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/publication.toml"
+sha256 = "a754adb7e1a8be4fdb3bec7237bfe15118303643d0b03f533fb3d166183c389b"
+kind = "publication-contract"
+owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/research/chronology-annotations.tex"
+sha256 = "9fecfa88c11a69a4dacb8005ee7829b731bf56ea8b790de57d3d0e5e96677153"
+kind = "research-record"
+owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/research/chronology-table.tex"
+sha256 = "86d9436d0599ce45229421d5ed4b439c41793f788247e01a76c4d18f0d76f056"
+kind = "research-record"
+owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/research/chronology.toml"
+sha256 = "2d2ccb6ea32990760b4d7058530a23ae13c6450e2311d8e6dcc1d21b40cf9c18"
+kind = "research-record"
+owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/research/context.md"
+sha256 = "d948ca608bb90f4cd38d58e123164f8608f0da22710e5482df433b97a4545c5e"
+kind = "research-record"
+owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/research/interpretations.md"
+sha256 = "98c59968bc6245a5ce1b067237328a3ca1713d79e420282f6709f28848993e9a"
+kind = "research-record"
+owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/research/production-review.md"
+sha256 = "829149241d0aaa53eff611aa5ded198f95e3a1218366fcc5eebd32961ac64bb2"
+kind = "research-record"
+owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/research/review-dependencies.toml"
+sha256 = "708064baa34b9d1a5632c52654d1dff2d9afaee69ab9884bf1e5ac16c82c5af5"
+kind = "research-record"
+owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/research/scope.md"
+sha256 = "a57239efe014882b2896313653b820cf3420deca8b9339352c6977c1c1d2fe14"
+kind = "research-scope"
+owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/research/source-bindings.toml"
+sha256 = "a9b6512dbb0e5dc234ccc6c597f2fb0334d65882cbd8002124cff6099e41b7b7"
+kind = "source-binding"
+owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/research/source-dispositions.toml"
+sha256 = "58fefee0607d2fdd0972b08e2278743ab04149f0b1140288bc4993a4b18e287c"
+kind = "research-record"
+owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/sections/00-opening.tex"
+sha256 = "ea8c67872612f07f19c2e673617dbc1726b466300ac63573a0557292ea9ecaf2"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/sections/05-appointed-texts.tex"
+sha256 = "a09b59797aff4d87cbbcb1dbe81017994454be00b48d5cdf22221c1b33427200"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/sections/10-each-element.tex"
+sha256 = "d5429601536b7eaf4c10b0766e6c85a4443d972092e099f80664b730761e6f12"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/sections/20-preserved-by-the-foreseen-death.tex"
+sha256 = "3a65de6e28990024e3e01563b19bacc10c1e5feab5a19205d0b6518b977da85e"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/sections/30-wisdoms-dwelling-prepared.tex"
+sha256 = "07eb2549ee82538addb45b1ba65051a3755860b82a96dc35523bf05738a95655"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/sections/40-all-fair-bride-and-city.tex"
+sha256 = "081acd0cf1fad35197453a94d089656205934c672f369b97e5298f15d41524a6"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/sections/60-comparison.tex"
+sha256 = "658892fa26ab151c6cc493c2dfb57b88113a969fc420685215c61fb691d441ae"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/sections/90-apparatus.tex"
+sha256 = "75a65f99555aa9fb1b95c76a25798e0b1eed4c2580a5a49a444120bdb8908bd2"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/sections/concise/01-inventory.tex"
+sha256 = "e08d62259068f674030525a27d4cc30aa7fbadcaed461fec8b70728fdc8d028c"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/sections/concise/02-overview.tex"
+sha256 = "4637fdc0e2a3a92cdbb171a8c708c1081a98a0cea957520a656a789e394ee812"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/sections/concise/04-themes.tex"
+sha256 = "c34781ce44b50728067fde199433757f65721441a47312b9b91b43453cee2bf2"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/sections/concise/10-commentary.tex"
+sha256 = "bdc02e075676675050defd78e9ba250c6a82fc01eb63bc35d388f4d23c877139"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/sections/concise/90-apparatus.tex"
+sha256 = "4cd456dffab743979f05f6b21abcf522aa9fff47440b75cf5bf64e6e6ad54d16"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/sections/homily/10-homily.tex"
+sha256 = "ef706db6c8a1e0bfd6cef7939f9fdf248599f7a66202ff820a348bcd19ad5bcc"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/sections/homily/90-note.tex"
+sha256 = "a57cd0b20e38fd09d86e3f1686d60c0e4968269e6518a78581098e00f572730d"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/synthesis.tex"
+sha256 = "0c719f31b5c766de67c3ccb994c1287c5b6fe80ab3b084c5bb1fcf9f68a4f808"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/web-edition.toml"
+sha256 = "28db936fe4d4b26bd404996275a105fd783a8acc41453e2b5cefa7930698440e"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
 
 [[files]]
 path = "src/claude/liturgy/roman-rite/1962/reference/assembling-the-mass/format.tex"
