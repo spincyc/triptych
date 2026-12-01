@@ -18,7 +18,14 @@ the body, negative results, substitutions and open weaknesses.
 | NPNF and ANF (CCEL transcriptions) | tracked CCEL text artifacts | Read at the loci bound; state recorded as inspected, not verified against printed pages. |
 | Athanasius, De Incarnatione 54.3 | existing checked-text artifact | Text read and cross-read against the volume's tracked optical text. |
 | Summa theologiae, English Dominican translation | Gutenberg body artifacts | III q. 48 aa. 2, 4 and II-II q. 100 a. 1 read whole. |
-| Douay-Rheims; Clementine Vulgate | verse-text artifacts | Each quoted verse read in the TSV. |
+| Douay-Rheims; Clementine Vulgate | verse-text artifacts | Each quoted verse read in the TSV. After cold review, 2 Esdras 1:5 (*magne atque terribilis*) and Daniel 9:4 (*magne et terribilis*) re-read separately; Acts 20:28 and Ps 68:5 added. |
+| Gregory of Nyssa, Great Catechism, NPNF2-05 | new tracked CCEL whole-volume text (2026-11-30) | Chapters XXII-XXVI with notes 2000-2001 read. Inspected, not page-checked. |
+| Augustine, Tractates on John 10.6, NPNF1-07 | existing CCEL text | Section 6 read whole. |
+| Trent, Session VI ch. 7 | new remote leaf image (Tauchnitz p. 28); Waterworth OCR (hash-matched) | Latin read on the page image; Waterworth English p. 34 read in OCR; session date read in both. |
+| CCC 526, 615-616 | two new restricted artifact records | Holy See pages fetched, hashed and read. |
+| Missale Romanum 2002, Ordo Missae no. 24 | existing passage; restricted PDF re-fetched, hash-identical | Text of no. 24 read; cited by incipit only. |
+| Mame 1922 pp. 368, 378 | existing PDF artifact | Easter Thursday Postcommunion and Easter IV Secret read on page images after cold review. |
+| CIC can. 1; Pascite gregem Dei | existing liber I artifact (hash-identical refetch); new restricted Latin HTML record | Can. 1 read; constitution's date and effective date read. |
 | CCC 460; 2118-2122 | two new restricted artifact records | Holy See pages fetched, hashed and read; bytes not retained. |
 | CIC Latin Book IV and Book VI; English Book VI | existing restricted artifacts | Re-fetched 2026-11-30; SHA-256 identical to the registered values; cann. 848, 945-947, 1380 read. |
 
@@ -30,13 +37,18 @@ the body, negative results, substitutions and open weaknesses.
   named; prayers quoted in Latin with published English only.
 - Fathers: witnesses to faith and preaching; their images (merchant, mousetrap)
   are presented as images; Nazianzen's question is a theologian's question.
-- St. Thomas: theological ordering, explicitly not a definition of faith.
+- Council of Trent, Session VI ch. 7: conciliar teaching that Christ merited
+  justification and made satisfaction to the Father, received in CCC 615.
+- St. Thomas: the theology of a Doctor ordering that teaching; II-II q. 100
+  a. 1 ad 3 kept to the human side (merit).
 - CCC: authoritative teaching in catechetical form.
-- CIC: current law; Latin authoritative.
+- CIC: universal law of the Latin Church (can. 1); Book VI as revised in 2021;
+  Latin authoritative; stated as of 30 November 2026; CCEO named only.
 - Editorial proposals, labeled in place: the title's reading; the double
-  hearing of the pearl parable (Matt 13:45-46); the pairing of the Lent II
-  Gospel and Secret as one commerce; the link between Thomas's first reason
-  against simony and the Dedication Gradual.
+  hearing of the pearl parable in reverse (Matt 13:45-46); the pairing of the
+  Lent II Gospel and Secret as one commerce; the comparison of Thomas's first
+  reason against simony (his warrant is Prov 3:15) with the Dedication
+  Gradual.
 
 ## Negative results
 
@@ -56,15 +68,17 @@ cited.
 Second pass: "awful commerce" with Incarnation/Eucharist/redemption; "great and
 terrible" with "exchange" and "admirable exchange"; "that great and terrible"
 with "commerce". No source found. Repository search (other providers' trees
-excluded) found only the catalog row and the promise. Disposition: the title is
-presented as the article's own, with its scriptural basis.
+excluded) found only the catalog row and the promise. No registered corpus
+search was bound, so no originality claim is made: the body no longer
+discusses the title, and the appendix states the negative result bounded by
+the surfaces searched.
 
 ### Other bounded negatives
 
 - NPNF 2nd series vol. 12 does not translate Leo's Sermons 53 and 57; the
   article renders the two Latin sentences itself.
-- The PL 54 printing at col. 317 shows the name of Judas damaged ("Julae");
-  the article quotes around it.
+- The PL 54 printing at col. 317 misprints the name of Judas ("Julae"); the
+  article prints *[Judae]* and records the misprint in the note.
 - The Vatican English of can. 947 reads "tracking" where the Latin has
   *negotiationis*; the English page was not registered and is not quoted; the
   article renders the Latin itself.
@@ -83,10 +97,12 @@ presented as the article's own, with its scriptural basis.
 
 ## Unresolved leads (not used)
 
-- Gregory of Nyssa, Catechetical Oration 24 (fishhook): no tracked text.
 - Chrysostom, On the Priesthood III.4: no tracked text.
+- Origen on the ransom: reported only through the NPNF2-05 translators' note.
+- The 1983 wording of can. 1380 before the 2021 revision: no registered
+  witness; not stated.
 - Rupert of Deutz and Durandus on *O admirabile commercium*: OCR hits only.
-- CCC 517, 613-617 on redemption: not fetched.
+- CCC 517 and 613-614: not fetched.
 
 ## Weaknesses
 
@@ -94,3 +110,5 @@ presented as the article's own, with its scriptural basis.
 - The pearl-parable meditation and the reading of the title are editorial.
 - The Breviary claims are tied to the 1888/1908 books; whether the 1962
   Breviary keeps identical arrangements was not checked.
+- The present Liturgy of the Hours is cited only through CCC 526 and its note.
+- The Waterworth English of Trent is read in OCR, not on the page image.

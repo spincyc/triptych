@@ -79,3 +79,70 @@ The Breviary, Bute, Lasance and Fathers texts were checked on tracked
 transcriptions, not on printed pages.
 
 ## Remediation
+
+Paths are relative to the leaf; line numbers are those of the remediated files.
+
+- CR-001 repaired: the rendering of can. 1380 now ends "the penalties listed in canon 1336, §§ 2–4" (sections/70-thirty-pieces-of-silver.tex:29).
+- CR-002 repaired: the body dates the penal law as Book VI "as revised in 2021" and names the 1983 Code of the Latin Church (sections/70-thirty-pieces-of-silver.tex:27, 29). The note gives *Pascite gregem Dei* (23 May 2021, in force 8 December 2021) and names the Eastern code. A new appendix subsection covers can. 1, the CCEO boundary, the revision dates, the authoritative Latin and the as-of date of 30 November 2026 (sections/90-scope-method-qualifications.tex:23–25). New bindings cover CIC can. 1 and the Latin text of *Pascite gregem Dei*. The pre-2021 wording of can. 1380 is not stated: no registered witness holds it, and the appendix says so.
+- CR-003 repaired: Nehemiah 1:5 is now given as *magne atque terribilis* and Daniel 9:4 as *magne et terribilis*, after re-reading both verses in the bound Clementine Vulgate (sections/50-how-terrible-is-this-place.tex:11; sections/90-scope-method-qualifications.tex:9). The old statement in sections/00 is removed.
+- CR-004 repaired: both originality sentences are cut from the body. The appendix now states the negative result bounded by the surfaces searched (general web search; Google Books unavailable) and claims no originality beyond that (sections/90-scope-method-qualifications.tex:9).
+- CR-005 repaired: the three narrations of the title are removed (sections/00, sections/50:11 and 21). "Terrible" now takes its sense from Jacob, the Psalms, Nehemiah, Daniel, Hebrews and Chrysostom (sections/50-how-terrible-is-this-place.tex:9–11, 21). The title is accounted for in the appendix only.
+- CR-006 repaired: each authority is named once and what it teaches is stated:
+  - the *Catechism* "in its catechetical way hands on" (sections/10-he-became-what-we-are.tex:7);
+  - the pearl is given in one sentence, heard in reverse (sections/20-the-merchant-from-the-skies.tex:27);
+  - Thomas's reasons "are the theology that orders the Council's words" (sections/30-bought-with-a-great-price.tex:31);
+  - the closing synthesis is rewritten without denials (sections/40-to-whom-the-price.tex:47).
+- CR-007 repaired: three defensive clauses are dropped:
+  - "cannot be explained away" (sections/30-bought-with-a-great-price.tex:13);
+  - "kept honest" (sections/80-lend-to-the-lord.tex:19);
+  - "how far the language of trade can be trusted" (sections/90-scope-method-qualifications.tex:5).
+- CR-008 repaired: Thomas is now introduced positively, "Saint Thomas takes up the question these images raise" (sections/40-to-whom-the-price.tex:41).
+- CR-009 repaired: the books are now named and dated:
+  - "the Roman Breviary as printed at Ratisbon in 1888" (sections/00-the-dealing-here.tex:3);
+  - "the Roman Missal as printed in 1922 and as reissued in 1962" (sections/10-he-became-what-we-are.tex:23);
+  - "the Missal of 1922 and 1962" (sections/30:3, 50:3, 60:11).
+  A clause now says the mingling petition continues in the Order of Mass of 2002, no. 24, cited by its incipit (sections/10-he-became-what-we-are.tex:29).
+- CR-010 repaired: both claims about translators' intentions are removed. sections/00:17 now reports the renderings as true senses of *commercium*; sections/60:13 glosses *concilient* only.
+- CR-011 repaired: each listed maxim or denial is deleted, or rewritten as a plain point drawn from the source:
+  - sections/00:15 and 17;
+  - sections/10:19 ("Leo gives the second as the reason for guarding the first") and 10:31;
+  - sections/20:23;
+  - sections/50:5 and 25;
+  - sections/60:9 and 19–21;
+  - sections/60:23–27 (subsection removed, its adjectives folded into 60:15);
+  - sections/70:15 and 70:31 (both removed).
+- CR-012 repaired: the passage now says what Augustine says. Christ received birth, toil and death, gave rebirth, resurrection and the kingdom, "and by that traffic he bought us" (sections/20-the-merchant-from-the-skies.tex:23). "Loses", "wanted the goods" and the generalisation are gone (sections/20:27).
+- CR-013 repaired: ad 3 is kept to the human side (merit), and Christ's payment is called a price in the full sense (sections/80-lend-to-the-lord.tex:19). The close states Thomas's true price and Trent's satisfaction to the Father, and reads *largitus est* as what that price bought (sections/85-he-bestowed-his-godhead.tex:5).
+- CR-014 repaired: a new subsection, "What the Church Teaches", gives Trent Session VI ch. 7 (Latin from Tauchnitz p. 28, read on the page image; Waterworth's English, p. 34) and *Catechism* 615–616, graded as conciliar teaching (sections/30-bought-with-a-great-price.tex:21–23). Thomas is presented as the theology that orders it (sections/30:27, 31).
+- CR-015 repaired: Gregory of Nyssa, *Great Catechism* 22–24 and 26, is newly bound to a registered NPNF 2nd series vol. 5 text. It is expounded as the ransom-to-the-enemy view, with the hook and the bait (sections/40-to-whom-the-price.tex:11–15). Nazianzen's refusal follows (sections/40:17–25). Origen appears only through the translators' note.
+- CR-016 repaired:
+  - *Catechism* 526 and its Liturgy of the Hours citation (1 January) now close the work (sections/85-he-bestowed-his-godhead.tex:9).
+  - The mingling prayer of the 2002 Order of Mass, no. 24, is cited by its incipit, the Latin being identical to the public-domain 1922 text (sections/10-he-became-what-we-are.tex:29).
+  - The Liturgy of the Hours itself was not read. It is cited only as the *Catechism* cites it, and the appendix limits say so.
+- CR-017 repaired: Augustine's *Tractates on John* 10.6 now joins the temple sellers to Simon. It replaces the bridge sentences (sections/70-thirty-pieces-of-silver.tex:19; 70:13).
+- CR-018 repaired: Acts 20:28 is added (sections/30-bought-with-a-great-price.tex:13), and Psalm 68:5 is added as the *sed contra* of III q. 48 a. 2 (sections/30:27).
+- CR-019 repaired:
+  - (a) "In its second part he turns from the miracle to the trade" (sections/20:15), and the Bread of the Altar sentence is now used at sections/60:19;
+  - (b) the angels sentence is deleted, leaving Chrysostom's words (sections/50:21);
+  - (c) the sentence now follows the source, "the Lord's giving did not stop at the Incarnation" (sections/50:23);
+  - (d) "become God's creditor" (sections/80:3);
+  - (e) "Four verbs" (sections/60:21).
+- CR-020 repaired: the text now reads "accepts the received definition", with Proverbs 3:15 as Thomas's warrant. The Gradual is given only as a comparison (sections/70-thirty-pieces-of-silver.tex:21).
+- CR-021 repaired: the text now prints *illud impium [Judae] detestandumque commercium, quo ab eo, Judaeis persequentibus, …*, renders the whole clause, and records the misprint *Julae* in the note (sections/70-thirty-pieces-of-silver.tex:3).
+- CR-022 repaired: the duplicate English renderings of Leo 54.4 and Augustine 130.2 are removed. The Latin stands beside the published English, with glosses of *negotiator*, *commutatio*, *pretium* and *muscipula* (sections/20:9; sections/40:33). Authorship of the renderings is recorded once, in the appendix (sections/90:29).
+- CR-023 repaired: each text now has one home:
+  - Lasance's English is quoted in context only (sections/30, 60); sections/00:17 names the senses without the inventory;
+  - Nehemiah and Daniel appear once (sections/50:11);
+  - the offertory re-explanation at 60:25 is removed;
+  - Zacchaeus is told once (sections/50:3), with a reference back at sections/80:21;
+  - the Vespers direction appears once (sections/85:7);
+  - "lopsided" is removed.
+- CR-024 repaired: the roll call, the ascribed meaning and "answered" are cut. The close ends on *largitus est*, the Octave in the 1888 Breviary, and *Catechism* 526 (sections/85-he-bestowed-his-godhead.tex:1–9).
+- CR-025 repaired: the heading now uses Bute's wording, "Partakers of His Divine Nature" (sections/85:1). The clause is given in Bute's English, and only *largitus est* is glossed (sections/85:3). *animatum corpus* is now given as Bute's "a living body" (sections/00:15). The appendix states the single-word glosses accurately (sections/90:29).
+- CR-026 repaired:
+  - (a) the note for 134.5 is added at the bond sentence (sections/40:37);
+  - (b) Psalm 48:8–9 now appears in the references and the binding;
+  - (c) the Vulgate of Mark 10:45 is removed from the references, which now say that the Latin of Matthew 20:28 is the Missal's (sections/99:13);
+  - (d) the Latin of the Easter Thursday and Fourth Sunday after Easter prayers is now verified on the 1922 page images (pp. 368, 378) and cited (sections/60:13, 15; sections/99);
+  - (e) Proverbs 19:17 is removed from the Douay list and recorded as quoted by Augustine (sections/99);
+  - (f) Nazianzen's translators, Browne and Swallow, are named (sections/99).
