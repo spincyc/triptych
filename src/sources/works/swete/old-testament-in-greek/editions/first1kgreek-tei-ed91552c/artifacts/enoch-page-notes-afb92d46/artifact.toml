@@ -1,0 +1,20 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.swete.old-testament-in-greek.first1kgreek-tei-ed91552c.enoch-page-notes-afb92d46"
+edition_id = "edition.swete.old-testament-in-greek.first1kgreek-tei-ed91552c"
+artifact_type = "normalized-text"
+media_type = "text/tab-separated-values; charset=utf-8"
+rights_status = "licensed"
+rights_jurisdiction = "International"
+license = "CC-BY-SA-4.0"
+rights_basis = "Henry Barclay Swete (editor), Cambridge University Press, vol. 3 (1905). Digital Divide Data corrected and encoded the text for the First Thousand Years of Greek project. The individual TEI names Harvard College Library as digital publisher and expressly licenses redistribution under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Retain the edition header for contributors and bibliographic credits. Triptych’s adaptation is distributed under the same licence."
+derived_from = "artifact.swete.old-testament-in-greek.first1kgreek-tei-ed91552c.tei-tlg1463.tlg001.1st1k-grc1-97ef4242"
+transformation = "Extract each outer TEI footnote in source order with all internal text and marginal sigla; collapse whitespace. Give the note a 1-based ordinal and the most recent encoded pb n. The page marker records the digital page-break position, and does not align the note to a biblical verse."
+indexable = true
+notes = "Supplement to the Enoch main-text derivative. The notes preserve the longer parallel readings of Jude, Syncellus and the detached Panopolis fragment beside Swete’s critical apparatus. Some TEI notes interleave two columns or mix witness text and apparatus; use the cited facsimile in the original header to read the printed arrangement."
+storage = "tracked"
+retrieved = "2026-12-01"
+sha256 = "afb92d46514d68821a332f81e4bed9a740aecc2ec3994f896744e09a47e04fb2"
+byte_size = 26739
+path = "src/sources/works/swete/old-testament-in-greek/editions/first1kgreek-tei-ed91552c/artifacts/enoch-page-notes-afb92d46/enoch-page-notes.tsv"
+encoding = "utf-8"
