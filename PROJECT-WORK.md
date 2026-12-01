@@ -24,7 +24,10 @@ deferred candidates. The first independent review returned four findings.
 The revision distinguishes the Communion’s vocative in the 1962 Missal
 from Pustet’s dative, identifies Guéranger’s translator and liturgical
 differences, and documents St Anthony’s standing from Pius XII’s apostolic
-letter. A second independent review is pending.
+letter. A second reviewer confirmed the appointments and both readings,
+and identified Marcus Dods as translator of Augustine’s *City of God* X.6.
+The revised research compares the English and Latin witnesses and identifies
+the verses of Romans 12 Augustine quotes.
 
 ## Claude postconciliar Second Sunday of Advent, Year B, 2026-12-06
 
