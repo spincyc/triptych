@@ -387,3 +387,60 @@ Not reached:
   - sections/90-scope-status-qualifications.tex:17, 24-25, 50;
   - sections/99-references.tex:98.
 - CR3-007 repaired: the row reads "vigil and octave suppressed, with most others" (sections/50-liturgy.tex:288).
+
+## Fourth review (verification)
+
+2026-11-30, independent reviewer. Reviewed commit 490941c4f8.
+
+The third review and its remediation were read first, then the diff from
+810b9e28c9. Every section the diff touched was read whole, in manifest
+order, as its Catholic reader meets it. Each repair was then checked at the
+witness its binding names; every witness read matched its registered SHA-256.
+Last, the web edition was generated to an unsealed destination and the
+changed passages were compared with the source. Paths are relative to the
+leaf. Disposition: PASS.
+
+### Third-review items
+
+- CR2-015 verified: 30:90-93 quotes Holweck's "are quoted as opposing it" exactly, and the two propositions at 30:93-97 match his wording. The list is introduced as "among those", so leaving out Peter Damian is accurate.
+- CR3-001 verified: "For a century and a half after Bernard" covers only Peter Lombard, Alexander of Hales, Bonaventure and Albert the Great. No one earlier than Bernard is made his follower.
+- CR3-002 verified: 10:99-103 calls *Venite et videte* "the earlier of the book's two proper Masses". On the page images, p. [111] has the Introit from Psalm 65, the Collect *Deus, qui per Immaculatam ... qui eam ab omni labe praeservasti*, and the Lesson from Proverbs 8, and p. 371 also reads Proverbs 8. 50:3-17 now opens with Sixtus IV's grant (DS 1400: *instituta propterea in Dei Ecclesia Missas et alia divina officia*) and with Pius IX's "by a proper Office and Mass" (Murphy p. 64, image). The Tridentine Mass comes "instead". One clause of the new opening rests on a note that does not support it (CR4-002).
+- CR3-003 verified: Pustet pp. 371 and 372, read on the images, print *Conceptionis ejus votiva solemnitas* and *in Conceptionis ejus solemniis*, as 40:71 and 74 now do. No *eius* remains in any 1862 quotation, so the spelling statement at 90:72-76 holds.
+- CR3-004 verified: the Baptist sentence, the denial and "liturgical witness" are gone. "In keeping the feast, declared its object holy" matches Murphy p. 62 ("to be venerated as entirely holy, since the Church celebrates festival days only of what is holy"). "Worship cannot rest on a doubtful object" matches p. 67 ("cannot remain fixed and determined, if that be doubtful"). The new sentence restates the paragraph above it (CR4-001).
+- CR3-005 verified in all six places:
+  - 50:265-266 has "regulated";
+  - the Preface "gives thanks" (70:23);
+  - the Postcommunion "asks", and its quoted words are Shepherd's on p. 424 ("repair in us the wounds of that sin");
+  - "Its date places" (70:73-74);
+  - "made from two older texts" (90:82);
+  - CCC 492 applies Ephesians 1:3-4 to Mary: the Father "blessed Mary more than any other created person" and "chose her in Christ before the foundation of the world". The "first" at 70:39 reads as that primacy. The reading is no longer credited with the inference.
+- CR3-006 verified: none of the fifteen listed words remains. A scan of the sections for the editorial list finds only "glosses" (the Irish manuscript glosses, a term of art the subject needs) and "binding" in its legal sense.
+- CR3-007 verified: *Cum nostra*, AAS 47, p. 220, keeps two privileged vigils (n. 8) and five common ones, and suppresses *omnes aliae vigiliae* (n. 9). It keeps the octaves of Christmas, Easter and Pentecost, *suppressis omnibus aliis* (n. 11). "With most others" (50:288) is accurate and agrees with 50:131-137.
+
+No regression of the other kinds sought was found in the touched sections: no repeated replacement formula, no method narration, no defensive hedging, no maxim closer, no dropped content and no doctrinal imprecision. "Mary does not stand outside the redeemed" (70:45-46) answers the difficulty Thomas raises at 30:98-100. It states preservative redemption as the Collect does, by the foreseen merits of Christ's death. The only liturgical text newly printed is *ejus* from the Missal of 1862 and eight words of Shepherd's English of 1870, both public domain. Nothing of the Missal of 2002 was added.
+
+### New findings
+
+| ID | File:line | Axis | Grade | Defect | Repair direction |
+| --- | --- | --- | --- | --- | --- |
+| CR4-001 | sections/40-from-sixtus-to-pius.tex:196-198 | 4 pedagogy and read-aloud (say it once) | revise | "The argument thus has two steps: the Church, in keeping the feast, declared its object holy, and the popes, because worship cannot rest on a doubtful object, declared what that object is." Both steps were stated five lines above, at 176-178 (p. 62) and 190-192 (p. 67). The sentence summarizes the paragraph the reader has just finished. | Drop the summary sentence. Keep the new information, the constitution placing Scripture as read by the Fathers and the consent of the bishops beside the Church's worship, as the close of the paragraph before. |
+| CR4-002 | sections/50-liturgy.tex:3-6 | 5 source fidelity | revise | "Sixtus IV in 1477 ... approved a proper Office for the feast" rests on a note citing DS 1400 and Murphy p. 64. DS 1400 grants indulgences to those who say or attend the Masses and offices already instituted, and approves no Office. Murphy p. 64 speaks of "Our predecessors" without naming Sixtus. The approval is Holweck's ("The Office adopted by Sixtus IV was composed by Leonard de Nogarolis"), cited for it at 40:22-24. | Add Holweck, section on the controversy, to the note, or drop the clause, since 40:22-24 already states it. |
+
+### Verification
+
+About 21 claims and quotations were checked against the registered witness:
+
+- Holweck's article text: the opponents sentence, the two propositions, and the Office of Nogarolis (3);
+- DS 1400, in the registered Latin: the grant, and the absence of any approval of an Office (2);
+- Murphy's *Ineffabilis Deus*, pp. 62, 64 and 67, on the page images (3);
+- the Pustet Missal of 1862, on the page images: p. 371 (*ejus*, Proverbs 8), p. 372 (*ejus*), and p. [111] (Introit, Collect, Lesson) (6);
+- CCC 492 (1);
+- Shepherd's English of the Postcommunion, p. 424, on the page image (1);
+- *Cum nostra*, AAS 47, p. 220, Title II, nn. 4, 8, 9 and 11, in the text layer (4);
+- Leo XIV's prayer of 8 December 2025, for 60:105-106 (1).
+
+The web edition was generated with the pinned converter. It has 101 notes (the 99 of the third review and the new notes at 50:6 and 70:39), 13 boxes and the 21-row table. Every changed passage matches the source. The content preflight checks pass: bindings-valid, house-voice, identifiers-resolve, references-used and structural-meta-labels.
+
+Departures from the source: one (CR4-002). Internal inconsistencies: none. Not reached: the complete text of *Cum praeexcelsa* outside Denzinger's abridgement, which may name the Office; and the 1910 print of Holweck's article.
+
+### Remediation
