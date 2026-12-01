@@ -98,7 +98,6 @@ def invoke(tool: str, arguments: list[str]) -> dict:
         cwd=ROOT,
         capture_output=True,
         text=True,
-        timeout=240,
     )
     if finished.returncode != 0:
         detail = (finished.stderr or finished.stdout or "").strip().splitlines()
@@ -1256,7 +1255,7 @@ def main(argv: list[str] | None = None) -> int:
         report = build_report(*owning_reports())
         if arguments.readiness:
             report = build_readiness(report)
-    except (OSError, Refused, ValueError, subprocess.TimeoutExpired) as error:
+    except (OSError, Refused, ValueError) as error:
         print(f"complete-missal: {error}", file=sys.stderr)
         return 2
     if arguments.json:
