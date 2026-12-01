@@ -514,7 +514,7 @@
       .map((one) => Object.assign({}, one));
     if (sourceUnsettledOn(rubrics, candidates).length) return [];
     const gaps = [];
-    const ranked = rank(rubrics, candidates, gaps);
+    const ranked = rank(rubrics, candidates, gaps, sourceOwner, sourceDate);
     if (gaps.length || !ranked.winner || ranked.choice ||
         !sundayTransferRuleHolds(rule, sourceOwner, sourceDate, ranked.winner)) return [];
 
@@ -680,7 +680,7 @@
         if (implied) set.unshift(implied);
         if (sourceUnsettledOn(rubrics, set).length) continue;
         const gaps = [];
-        const ranked = rank(rubrics, set, gaps);
+        const ranked = rank(rubrics, set, gaps, dOwner, d);
         if (gaps.length || !ranked.winner || ranked.choice) continue;
 
         for (const one of ranked.contest || []) {
@@ -1197,7 +1197,7 @@
     return one.basis && one.basis.competes !== false && one.row != null;
   }
 
-  function rank(rubrics, candidates, unsettled) {
+  function rank(rubrics, candidates, unsettled, owner, isoDate) {
     const contest = [];
     const defeated = [];
     // An entry the calendar inscribes as a commemoration occupies no row of the
@@ -1213,7 +1213,10 @@
         });
         continue;
       }
-      if (one.suppressedBy) {
+      // A named transfer moves the celebration on its inscribed date. Keep it
+      // among the candidates so its disposition and destination remain visible.
+      const transferred = one.source === 'index' && matchingProperSeat(rubrics, one.key, owner, isoDate);
+      if (one.suppressedBy || transferred) {
         contest.push(one);
         defeated.push(one);
         continue;
@@ -2130,7 +2133,7 @@
     }
     let ranked = unsettled.length
       ? { winner: null, contest: [], defeated: [], aside: [] }
-      : rank(rubrics, effectiveCandidates, unsettled);
+      : rank(rubrics, effectiveCandidates, unsettled, owner, isoDate);
     if (!unsettled.length && ranked.winner) {
       const winnerScoped = sourceUnsettledOn(
         rubrics, effectiveCandidates, ranked.winner, true

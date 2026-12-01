@@ -419,6 +419,20 @@ class AllYearsRemediationTests(unittest.TestCase):
 
     # ------------------------------------------------------------------ Non-regression
 
+    def test_palm_sunday_keeps_its_mass_when_the_annunciation_has_a_named_transfer(self) -> None:
+        edition = "roman-pre-1955"
+        feast = "annuntiatio-beatae-mariae-virginis"
+        results = self.derive_batch([
+            ("palm", edition, "2029-03-25"),
+            ("annunciation", edition, "2029-04-09"),
+        ])
+        sunday = self._branch(results["palm"])
+        self.assertEqual(sunday["winner"]["key"], "palm-sunday")
+        transfer = next(row for row in sunday["losers"] if row["id"] == feast)
+        self.assertEqual((transfer["disposition"], transfer["destination"]), ("transferred", "2029-04-09"))
+        monday = self._branch(results["annunciation"])
+        self.assertEqual((monday["winner"]["key"], monday["winner"]["source"]), (feast, "arrived"))
+
     def test_roman_pre_1955_unchanged_by_bissextile_or_general_transfers(self) -> None:
         res = self.derive_batch([
             ("pre55-2028-24", "roman-pre-1955", "2028-02-24"),
