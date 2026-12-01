@@ -361,10 +361,9 @@ source_id = "artifact.nicene-and-post-nicene-fathers.series-1-volume-2.ccel-web-
 source_fingerprint = "sha256:d48d0173d4a33ee386cf96d9ed5275e8d78c8871b318188acd35db8860611a11"
 locus = "De civitate Dei X.6, NPNF I.2, lines 15777–15833"
 relationship = "doctrinal-illumination"
-disposition = "deferred"
-reason = "Augustine argues successively from the living sacrifice, renewal of the mind and the one body with its diverse gifts. The CCEL volume lacks a verified constituent passage and an edition-specific credit identifying the translator of Book X among the English contributors."
-missing_criteria = ["verify-ccel-book-x-translation-credit"]
-scripture_extents = [{ token = "Rom", first_chapter = 12, first_verse = 1, last_chapter = 12, last_verse = 6 }]
+disposition = "admitted"
+reason = "Book X is in Marcus Dods’s translation. Augustine draws his account of the Church’s sacrifice from Romans 12:1–6a. His chapter illuminates the Secret."
+passage_ids = ["passage.augustine.de-civitate-dei.ccel-web-2026-09-17.10.6"]
 
 [[sources]]
 id = "justin-dialogue-69"
@@ -757,3 +756,47 @@ locus = "Exulta, Lusitania felix, Memoratu pariter dignissimum, Quae cum ita sin
 relationship = "not-commentary"
 disposition = "not-commentary"
 reason = "Papal act establishing Anthony’s Doctor standing and recalling his canonization. The letter supplies the ecclesiastical judgment used by the inventory."
+
+[[sources]]
+id = "augustine-city-of-god-edinburgh-comparison"
+binding_index = 63
+binding_sha256 = "410c2dd0635c47ac95aadf558daabb130a53de8be437da66ad1bb1ec038722a7"
+source_id = "passage.augustine.de-civitate-dei.dods-1871.10.5-6"
+source_fingerprint = "sha256:656887cdeca9dd94a0c1de3e15400368956fa27922c7e981ce60aa90688d671c"
+locus = "De civitate Dei X.6, Edinburgh 1871, vol. I, lines 15553–15609, within X.5–6"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Dods’s Edinburgh English gives “is a sacrifice” at line 15565. Compared the translated chapter and its final account of the altar with the CCEL delivery. The stored excerpt in this X.5–6 record is the opening definition of X.6."
+
+[[sources]]
+id = "augustine-city-of-god-csel-comparison"
+binding_index = 64
+binding_sha256 = "a05945825dc3836bfa229070911b7153f985f323456504814bf082f39aa6fee3"
+source_id = "passage.augustine.de-civitate-dei.hoffmann-csel40-1899-1900.10.5-6"
+source_fingerprint = "sha256:f6e1e889bb4f2198ccebab9d7119d2edb9160c51892a0bc4fc9b8a202ab617b4"
+locus = "De civitate Dei X.6, CSEL 40.1, TEI lines 20074–20172, within X.5–6"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Hoffmann’s Latin has sacrificium est and ends ipsa offeratur. Compared the TEI text of X.6 with the English witnesses. The stored excerpt in this X.5–6 record is the opening definition of X.6."
+
+[[sources]]
+id = "douay-romans-12"
+binding_index = 65
+binding_sha256 = "1238b19eeaa3ee1bbb3825f2041c78658df907c039974765f39388c563e7dc23"
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-52-romans-4d45c497"
+source_fingerprint = "sha256:1b6036a02c7bcc743d143f4f4e17bb6927cb1f4d8dfff9115aeb3250cf287c64"
+locus = "Romans 12:1–6, especially the division within verse 6"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Douay-Rheims wording of Romans 12:1–6 establishes how far Augustine’s quotation of Paul extends. Verse 6 moves from differing gifts to the direction about prophecy."
+
+[[sources]]
+id = "clementine-romans-12"
+binding_index = 66
+binding_sha256 = "df5d09e1dc79251b7019ff0ed6127fb68356c305d97e6846b3d637f78362f851"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-52-romans-b5092f0e"
+source_fingerprint = "sha256:ea1ee4fa64e6aba7f80af9f1c6ef053bdfaaed70f99b318dbe7d10ed2db4b697"
+locus = "Romans 12:1–6, especially the division within verse 6"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Clementine wording of Romans 12:1–6 establishes how far Augustine’s quotation of Paul extends. Verse 6 moves from differing gifts to the direction about prophecy."

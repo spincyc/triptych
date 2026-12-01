@@ -493,3 +493,35 @@ states = ["cataloged", "acquired", "inspected"]
 context = "Pius XII recalls Gregory IX’s canonization of Anthony of Padua and declares him a Doctor of the universal Church. Authority for the standing inventory."
 source_fingerprint = "sha256:ab5f8b1356781ba8a013649a0f3ee5618a45cc5e50f6138e0197e1ed4ff2b48c"
 loci = ["Memoratu pariter dignissimum", "Quae cum ita sint", "Datum Romae"]
+
+[[bindings]]
+source_id = "passage.augustine.de-civitate-dei.dods-1871.10.5-6"
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+context = "Dods’s Edinburgh English gives “is a sacrifice” at line 15565. Compared the translated chapter and its final account of the altar with the CCEL delivery. The stored excerpt in this X.5–6 record is the opening definition of X.6."
+source_fingerprint = "sha256:656887cdeca9dd94a0c1de3e15400368956fa27922c7e981ce60aa90688d671c"
+loci = ["10.5-6"]
+
+[[bindings]]
+source_id = "passage.augustine.de-civitate-dei.hoffmann-csel40-1899-1900.10.5-6"
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+context = "Hoffmann’s Latin has sacrificium est and ends ipsa offeratur. Compared the TEI text of X.6 with the English witnesses. The stored excerpt in this X.5–6 record is the opening definition of X.6."
+source_fingerprint = "sha256:f6e1e889bb4f2198ccebab9d7119d2edb9160c51892a0bc4fc9b8a202ab617b4"
+loci = ["10.5-6"]
+
+[[bindings]]
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-52-romans-4d45c497"
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+context = "Douay-Rheims wording of Romans 12:1–6 establishes how far Augustine’s quotation of Paul extends. Verse 6 moves from differing gifts to the direction about prophecy."
+source_fingerprint = "sha256:1b6036a02c7bcc743d143f4f4e17bb6927cb1f4d8dfff9115aeb3250cf287c64"
+loci = ["Rom.12.1-6"]
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-52-romans-b5092f0e"
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+context = "Clementine wording of Romans 12:1–6 establishes how far Augustine’s quotation of Paul extends. Verse 6 moves from differing gifts to the direction about prophecy."
+source_fingerprint = "sha256:ea1ee4fa64e6aba7f80af9f1c6ef053bdfaaed70f99b318dbe7d10ed2db4b697"
+loci = ["Rom.12.1-6"]
