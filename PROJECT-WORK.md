@@ -11,7 +11,7 @@ Last reconciled: 2026-11-30.
 
 <!-- promised-deliverable: claude-pc-s02-correction-2026-11-30 -->
 
-**In progress: authorized.** On 2026-11-30, after the Claude postconciliar
+**Complete: pushed to `main`, deployed and verified live.** On 2026-11-30, after the Claude postconciliar
 Second Sunday of Advent, Year B was published, the maintainer decided to
 correct it now as a reviewed revision and publish it to `main`. In scope:
 - every reader-facing standing advisory: the Gregory source credit in both
@@ -36,6 +36,54 @@ A fresh author makes contained edits; a separate fresh reviewer checks every
 changed sentence and record. The sealed research records stay as they are.
 The date-appendix generator, the shared format, the document class and the
 homily word-count preflight stay with their owners.
+
+The correction went through these steps:
+- A fresh author edited the leaf and a fresh shared-data worker fixed the
+  shared records.
+- The first cold review returned one blocking finding and three advisories:
+  - COR-001: the production record understated the scope;
+  - COR-002: Jerome cites Lev 26:12 rather than alludes to it;
+  - COR-003: the Gregory transcription's CC BY-SA 3.0 licence was missing from
+    the Rights paragraph;
+  - COR-004: the `propers.yaml` note was rewritten in place instead of being
+    superseded by a dated note.
+  All four were repaired, and a second fresh review passed (`76829cd529`).
+- The study reader's conversion had changed since the run's web review, so a
+  fresh inspector reconverted it, checked it in full, and rendered it at 1280
+  and 390 px. It passed (sha256 `f53c271e...`; `cb697546da`).
+- The correction also refreshed the Claude publication inventory, which the
+  first refresh chain had missed (`c97ad8ad02`).
+
+`origin/main` had meanwhile gained the Gemini publication of this Sunday and two
+GPT faith articles. They were merged (`b514523ff9`):
+- source files merged cleanly, and the catalog row now has all three
+  providers;
+- derived files took main's values. The whole `src/index/` tree had to be
+  taken from main: git kept six index shards that only this branch had
+  changed, so their hashes no longer matched main's index (`5ab7f90952`).
+
+These were then recomputed:
+- browser products, 13 products and 31,591 files (`1bc76f968b`);
+- release bindings, 17 changes (`8665bcd44c`);
+- the corpus index once more (`9c72b7bbb8`), the fixed point.
+
+On `9c72b7bbb8` these local gates passed:
+- the three native print editions (33, 12 and 4 pages);
+- `make check-deployment-sources`;
+- `make public-site`;
+- `public-alpha verify --deployment-target github-pages`;
+- `make check-release-bindings`, with 0 stale.
+
+`9c72b7bbb8` reached `main` as a fast-forward from `1c303e85af`. Pages run
+[46646093951](https://github.com/spincyc/triptych/actions/runs/46646093951)
+passed every job. The three web readers, the three print pages and the Novus
+Ordo catalog are byte-identical live and in the local build. The editions'
+"Last revised" stamp is `2026-12-01T01:13:25Z`.
+
+Left for the chronology owner: the web inspector's advisory WEB-C01. GPT's
+event `life-of-christ.john-begins-preaching` prints its label "Tiberius's
+fifteenth year, AD 27-29 by different reckonings" as a quotation, but the
+source does not use those words.
 
 ## Bede In Marci locus pattern, Claude repins, 2026-11-30
 
