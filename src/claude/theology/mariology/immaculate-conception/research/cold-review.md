@@ -101,3 +101,134 @@ available text).
 - CR-033 repaired: the older Mass is described with its Isaias, Judith and Luke texts, and the unsourced motives are removed (sections/10-scripture-and-figure.tex:17-31, 118-121; 70-fruit.tex:23-42).
 - CR-034 repaired: "does not depend on the pronoun", and the constitution's Genesis passage is cut under CR-020 (sections/10-scripture-and-figure.tex:56-59).
 - CR-035 repaired: the column's origin is given from John Paul II's prayer of 8 December 1998, n. 3, newly registered and bound. The 1857 blessing date is not given, because Vatican booklets disagree between 8 September and 8 December (sections/60-devotion.tex:102-108).
+
+## Verification review
+
+2026-11-30, independent blind reader. Reviewed commit 29b85a1514.
+
+The whole work was read in manifest order as its Catholic reader meets it. The
+web edition was then generated to an unsealed destination and compared with the
+source: 101 notes and 14 witness boxes on both sides, the table intact, Latin in
+italics, and bold only in box titles and the appendix's run-in labels. Only then
+were the review above, the remediation diff and the witnesses opened. Paths are
+relative to the leaf. Disposition: CHANGES_REQUIRED.
+
+### Earlier findings
+
+- CR-001 verified: quoted exactly through "with Her Only-Begotten Son" (Murphy pp. 96-97); the reproach is gone.
+- CR-002 verified: Julian's charge and Augustine's answer match PL 45 (1845), cols. 1417-1418.
+- CR-003 verified: 00:106-115 gives the words to the earlier popes' Litany and Preface leave (Murphy p. 66).
+- CR-004 verified: all three orations carry over as the 2002 text shows; the Communion antiphon raises a new rights defect (CR2-001).
+- CR-005 verified: no verification or digitization vocabulary remains in the notes.
+- CR-006 verified.
+- CR-007 verified.
+- CR-008 verified at 20:72-80 (Holweck's 1910 account, with the Catholic Copts on 10 December); the same undated claim returns at 50:227-232 (CR2-002).
+- CR-009 verified against the Douay (Judith 13:23, 15:9-10).
+- CR-010 verified.
+- CR-011 verified against PL 159, 301C.
+- CR-012 verified against Holweck (council 1325, Canterbury restoration 1328).
+- CR-013 verified: the reversal is corrected; a smaller slip remains (CR2-017).
+- CR-014 verified: *Venite et videte* is named, its Collect is exact on p. [111], and the grant note is on p. xxxii; chapter 10 was not aligned (CR2-009).
+- CR-015 verified.
+- CR-016 verified.
+- CR-017 verified.
+- CR-018 not verified: the flagged sentence at 20:190-191 was rewritten as "Their judgment is the one followed here" (20:189), which still makes the writer the subject. Pointers at the plan remain at 30:110-111 and 50:21 and 208 (CR2-021).
+- CR-019 verified.
+- CR-020 verified: what remains in common with the sibling chapter (the *Sollicitudo* box, Thomas's reply to the third objection) is the feast's own matter.
+- CR-021 verified at the cited places; the remediation added a new maxim at 30:105 (CR2-022).
+- CR-022 verified for the six texts named; the remediation created new doublets (CR2-023).
+- CR-023 verified.
+- CR-024 verified.
+- CR-025 not verified. Shepherd's English is exact at Guéranger pp. 415, 422 and 424. Withdrawing the Occitan, which no registered witness carried, in favour of the decretal's Latin is sound. But translatorship is not recorded once: eleven local credits remain, seven of them note formulas added in remediation (CR2-014). The new *Venite et videte* Collect stands in Latin, with one phrase glossed (CR2-013).
+- CR-026 not verified: the record omits the Baius proposition rendered at 40:57-59 (DS 1973) and the Vigil rubric "where it has been granted" (50:57-58). A prayer gloss also returned at 50:44-45.
+- CR-027 verified.
+- CR-028 verified.
+- CR-029 verified against the 1991 decree and its 1992 confirmation.
+- CR-030 not verified. The 1863 row is right, and declining the "and Mass" premise is right, because Holweck dates only the Office. But the Monday rule is still dated 1969 from the 2002 Norms, and the *Newsletter* does not give the 1969 wording (CR2-011).
+- CR-031 verified.
+- CR-032 verified in the regenerated web edition.
+- CR-033 verified.
+- CR-034 verified.
+- CR-035 verified: John Paul II's prayer of 8 December 1998, n. 3, is quoted exactly, and the disputed date of the 1857 blessing is rightly left out.
+
+### New findings
+
+| ID | File:line | Axis | Grade | Defect | Repair direction |
+| --- | --- | --- | --- | --- | --- |
+| CR2-001 | sections/50-liturgy.tex:200-207; 90-scope-status-qualifications.tex:64-72; 99-references.tex:85-88 | 7 rights | blocking | The 2002 Communion antiphon is printed whole, in the 2002 spelling (*sol iustitiae*) and cited to the 2002 edition. It is the reform's joining of two older texts, and policy section 8.2 publishes nothing the reform recentonised. The appendix, the References and the 2002 source binding all say that only single words of the 2002 text are cited. | Do not print the 2002 antiphon. Say that it joins the old Communion's opening to the close of the Alleluia verse of the 1862 Mass of 8 December (p. 372), and quote that verse from 1862. Otherwise record a documented rights basis and correct all three statements. |
+| CR2-002 | sections/50-liturgy.tex:227-233; 20-origins.tex:10-11 | 5 and 6 currentness | blocking | "The Byzantine churches keep the Conception of Saint Anne on 9 December ... under its ancient title" is undated, present tense and covers the Byzantine Catholic Churches. Its only cited source, Holweck, says the opposite for them: "The Eastern Catholics have since 1854 changed the name of the feast ... to the 'Immaculate Conception of the Virgin Mary'". Chapter 20 (77-78) reports the same. The remediation removed this qualification from chapter 50 and left the claim standing. | Report Holweck's 1910 account, in which the Orthodox kept the title and the Eastern Catholics changed it, or support a present claim with dated current calendars. Better still, cut the subsection as a repetition of 20:10-21 and 62-70. |
+| CR2-003 | sections/60-devotion.tex:80-81 | 6 authority | blocking | "The judgment is a diocesan act and asks of the faithful the assent of human faith." The decretal in the note gives the judgment's own formula, *fideles certi ... esse possunt*: the faithful may be certain. That is a permission. The profile requires a legacy decision's exact formula and scope, and holds that private revelation never obliges belief. The remediation hardened the draft's "invites" into "asks of". | Say that the bishop permitted the faithful to hold the apparitions as certain and permitted the cult, and that the judgment obliges no one. |
+| CR2-004 | sections/70-fruit.tex:64-66 | 6 doctrinal precision | blocking | The text says that "At one point in human history ... sin had no hold at all, and that point became the beginning of the Redeemer's own human life". Read as written, this makes the moment of Mary's conception the start of Christ's human life, the common confusion of the Immaculate Conception with the virginal conception. | Say that she in whom sin never had a hold became the Mother from whom the Redeemer took his flesh. |
+| CR2-005 | sections/60-devotion.tex:83-84 | 5 | revise | "Pius XI joined Lourdes to the feast in the Church's own calendar." The act cited is a canonization held on 8 December 1933; no calendar act was made. | Say that he canonized Bernadette on the feast, in the basilica of the definition. |
+| CR2-006 | sections/50-liturgy.tex:12-16; 10-scripture-and-figure.tex:13-15 | 1 and 8 | revise | Global rights and method statements stand in the body and repeat 90:64-72; editorial.md assigns them to the terminal appendix. The chapter-50 paragraph is also inaccurate: one Collect box carries the 1962 spelling, and the antiphon is quoted from 2002. | Delete both paragraphs and keep one accurate statement in the appendix. |
+| CR2-007 | sections/50-liturgy.tex:203-207 | 4 missed moment; 5 | revise | The completing words are traced to "an Alleluia verse of the votive Mass of the Virgin" (p. xxxii). That page is the votive Mass of the Conception, in its Paschaltide verse. The borrowed Mass printed for 8 December itself sings as its Alleluia *Felix es, sacra virgo Maria ... quia ex te ortus est sol justitiae Christus Deus noster* (Pustet 1862, p. 372). The present antiphon therefore gives the feast back words it already sang. | Cite p. 372 and say so. If p. xxxii is kept, describe it correctly. |
+| CR2-008 | sections/10-scripture-and-figure.tex:136-139 | 5 and 4 | revise | The Gradual is given in the words of Judith 13:23, "Blessed art thou, O daughter". The 1862 leaves read *Benedicta es tu, Virgo Maria, a Domino Deo excelso*. Like the Alleluia at 10:126-129, the Gradual names Mary, and the chapter misses the parallel it draws there. | Give the Gradual's *Virgo Maria* from the 1862 leaves beside the Douay. |
+| CR2-009 | sections/10-scripture-and-figure.tex:6-7, 19 | 8 consistency | revise | Chapter 10 still speaks of "the feast's two Masses" and calls *Gaudens gaudebo* "the proper Mass that followed the definition". Chapter 50 now presents four Masses, and the appendix (90:60-62) declines to date *Gaudens gaudebo* from a primary witness. | Name the Masses compared, and drop "that followed the definition" or source it. |
+| CR2-010 | sections/00-what-the-feast-keeps.tex:109-112; 50-liturgy.tex:29-32, 59-61, 294 | 4 missed moment; 5 | revise | The constitution records that Pius IX, before the definition, confirmed a proper Office of the Immaculate Conception and "with a most joyful mind have granted the use of it to the universal Church" (Murphy pp. 66-67). Holweck names the Office that was abolished in 1863 as Passaglia's, "approved 2 Feb., 1849". The work says nothing of this grant, and it leaves *Venite et videte* undated without using either lead. | State the grant made before 1854. Use the 1849 date as a lead in dating *Venite et videte*, or say plainly that the date of the Mass is unknown. |
+| CR2-011 | sections/50-liturgy.tex:166-177, 298 | 5 and 6 dated law | revise | The Monday transfer is credited to "the General Roman Calendar of 1969", but the only text read is the Norms as printed in 2002, and source-audit.md records the 1969 wording as not compared. The *Newsletter* counts Sunday occurrences since 1969; it does not state the rule of 1969. One lead, not verified here, is that n. 5 in 1969 anticipated such a solemnity on the preceding Saturday. | Date the rule to the edition read, or verify the 1969 text (AAS 61 or the 1970 Missal) and date any change. |
+| CR2-012 | sections/50-liturgy.tex:69-73 | 5 | revise | The *Gaudens gaudebo* Collect box is labelled "1862 leaves; 1962 Missal" but prints the 1962 spelling (*immaculatam*, *eiusdem*, *eius*, *eundem*). The 1862 leaf reads *Immaculatam*, *ejusdem*, *ejus*, *eumdem*. The Secret box beside it and the appendix (90:64-70) use the nineteenth-century form. | Quote the 1862 spelling, or label the box as the 1962 text. |
+| CR2-013 | sections/50-liturgy.tex:37-47 | 4; 7 received prayer | revise | The *Venite et videte* Collect stands in Latin only, and one phrase of it is glossed ("purity of heart and body"). That is the partial gloss CR-025 and CR-026 objected to, and no received English is given. | Supply an identified human English. Failing that, describe the prayer in commentary that cannot serve as a translation, or quote only the half it shares with *Gaudens gaudebo*. |
+| CR2-014 | sections/00-what-the-feast-keeps.tex:99-100; 10-scripture-and-figure.tex:55-56; 20-origins.tex:59-60, 96-97; 50-liturgy.tex:151-152, 162-163; 60-devotion.tex:79-80 | 1 fixed formula; 8 | revise | Remediation added the closing formula "The translation(s) ... is/are the author's" to seven notes, raising the local translator credits from four to eleven. editorial.md records translatorship once, and 90:80-86 already does so. | Delete the note formulas. The "translated here" in box titles may stay as the frame's attribution. |
+| CR2-015 | sections/30-controversy.tex:91-93 | 5 attribution | revise | Holweck says only that Peter Damian, Peter Lombard, Alexander of Hales, Bonaventure and Albert "are quoted as opposing it". He does not give them the position "sanctified in the womb, but after contracting original sin"; he states that position generally, as one of the two propositions the opponents held. | Report Holweck's words, and give the position as his general description. |
+| CR2-016 | sections/30-controversy.tex:66-69 | 5 | revise | "The same contrast returns in the constitution of 1854" is unsupported. The constitution argues from worship and counts the universities and orders among the doctrine's defenders (Murphy pp. 62-69). It does not set devotion against the schools. | Say only that the constitution argued from the Church's worship. |
+| CR2-017 | sections/20-origins.tex:87-92 | 5 | revise | Stokes p. 129 prints *Mariae Virginis conceptio* as the LL gloss and then one LB gloss, which runs from *.i. haec inceptio eius* to *uel quaelibet alia feria eius*. "Another offers" splits the LB gloss in two, and *inceptio* (beginning) is rendered "conception". | Report one LL gloss and one LB gloss, and render *inceptio* as "beginning". |
+| CR2-018 | sections/60-devotion.tex:98-100 | 4 say it once; 5 | revise | The 1760 and 1846-1847 patronages are retold from 40:142-159, and the Spanish patronage is called "an act of local authority confirmed by the Holy See" without a source. Holweck, the source cited in chapter 40, says only that it "was declared". | Cut the sentence. If the agent is named, source it. |
+| CR2-019 | sections/00-what-the-feast-keeps.tex:43-50 | 4; 6 | revise | "matters more than any other" asserts significance. The paragraph says the definition says "nothing about the date", then begins "What the definition does say of the date". | Say that the definition fixes the first instant and nothing of the calendar, and that 8 December is reckoned from 8 September. |
+| CR2-020 | sections/00-what-the-feast-keeps.tex:100-101 | 2 hedging | revise | "Augustine's answer can be read in more than one way" names none of the readings. | Name the readings in a clause, or say that Augustine did not explain how the condition was dissolved in her case. |
+| CR2-021 | sections/20-origins.tex:189; 30-controversy.tex:110-111; 50-liturgy.tex:21, 208 | 3 voice; 8 | revise | The book narrates itself and points at its plan: "Their judgment is the one followed here", "see the next chapter", "described in the previous chapter", "set out in the second chapter". | End on Holweck's and Bishop's judgment as history, and link places by the thing itself. |
+| CR2-022 | sections/30-controversy.tex:105; 20-origins.tex:62; 70-fruit.tex:6-7 | 4 cadence | revise | Remediation added a maxim: "The difficulty was the difficulty of the feast." "What did the Greek feast celebrate? Holweck's answer ..." asks a question and answers it in the next breath. "Each answer keeps Christ at the centre" asserts what the sections should show. | Delete the maxim, lead with the answer, and let the sections show it. |
+| CR2-023 | sections/00-what-the-feast-keeps.tex:106-115 and 40-from-sixtus-to-pius.tex:175-191; 00:63-65, 10:89-91, 70:40-41; 50-liturgy.tex:121-122 and 70-fruit.tex:45-47; 00:11-12 and 50:237 | 4 say it once | revise | The CR-003 repair left "the law of faith ... the law of prayer", with its list of acts, in both 00 and 40. Ephesians 1:4 is quoted three times. The Postcommunion is paraphrased in nearly the same words twice, beside Shepherd's English. The 2026 date appears in 00 and 50, once as "second week" and once as "Second Week". | Keep the constitution's liturgical argument in 40, Ephesians 1:4 once, the Postcommunion once, and the 2026 date in 50. |
+| CR2-024 | sections/99-references.tex:25-27, 37-38, 42-43, 56-62, 89-92 | 8; 7 | revise | Augustine is filed under "Councils, popes and the Roman Curia". The rights notes are uneven: LG, SC, the Catechism, MPF and Leo XIV carry "Rights: Libreria Editrice Vaticana"; *Ad diem illum*, John Paul II's prayer of 1998, *Fulgens corona*, the Code, the 2025 note and the USCCB texts quoted in the body carry none, or only "brief quotation". | File Augustine with the Fathers or theologians, and give every quoted modern text the same form of rights note. |
+| CR2-025 | sections/60-devotion.tex:39-40 | 6 currentness; 8 | revise | "the indulgences now in force are those of the current *Enchiridion of Indulgences*" names current law without an edition or date, and the work is not in the References. | Cite the edition with its date and list it, or drop the clause. |
+
+### Verification
+
+About 140 claims and quotations were checked against the cited or registered
+witness. About 95 were checked in the blind reading, before the review above was
+opened. They comprise:
+
+- Augustine and Julian in PL 45;
+- *Venite et videte*, the p. xxxii note and the *Gaudens gaudebo* leaves in the Pustet Missal of 1862;
+- Shepherd's English and Guéranger's historical notes;
+- AAS 26 on Lourdes and the canonization homily;
+- Murphy's *Ineffabilis Deus*;
+- the 2002 Missal, the 1962 Missal and the 1981 Lectionary;
+- the *Raccolta*;
+- Eadmer in PL 159;
+- the Holy See texts of LG, MPF, John Paul II (1998), Leo XIV, *Ad diem illum* and *Fulgens corona*;
+- Glass;
+- about 20 Holweck claims.
+
+About 45 were checked afterwards. They comprise:
+
+- the borrowed Mass at Pustet pp. 371-372 and the 1862 Gradual and Collect spelling;
+- Murphy pp. 67 and 96-97;
+- Bishop's *Liturgica Historica*, pp. 239, 256 and 257;
+- the Bullarium, vol. 21, p. 338;
+- ASS 12, p. 332;
+- AAS 47, p. 220;
+- the 2025 Dicastery note and the USCCB *Newsletter*;
+- the USCCB decree on canon 1246 and its 2027 calendar, p. 12;
+- Stokes p. 129;
+- nine Douay verses;
+- further Holweck passages.
+
+Departures from the source: seven (CR2-002, CR2-003, CR2-007, CR2-008, CR2-012,
+CR2-015, CR2-017). Unsupported as stated: three (CR2-005, CR2-016, CR2-018).
+
+Not reached:
+
+- Delehaye's *Synaxarium*;
+- the Greek of PG 96, 97 and 100, and Rhalles-Potles;
+- Mazzocchi;
+- Bishop's *Origins* of 1904;
+- the Baltimore *Concilia*, which has no usable text layer;
+- *In excelsa* in the Bullarium, vol. 20;
+- the Denzinger Latin;
+- CCC, SC and can. 1246 in the Holy See texts;
+- Thomas;
+- the 1960 rubrics;
+- the Nestle count;
+- the 1969 General Norms, for which no witness is registered.
+
+### Remediation
