@@ -1476,6 +1476,60 @@ def _without_inherited_proper_appointments(mass: dict, source_edition: str, targ
     return carried
 
 
+def _attest_recension_conditions(document: dict, base_name: str) -> None:
+    """Bind a native rubric to an exact inherited row, without attesting its wording."""
+    field = "attested_proper_conditions"
+    if field not in document:
+        return
+    rows = document[field]
+    if not isinstance(rows, list) or not rows:
+        raise ValueError(f"{field} requires a nonempty list")
+    calendar = document["calendar"]
+    masses = mass_index(document)
+    facts = validate_proper_appointment_facts(document.get(PROPER_APPOINTMENT_FACTS), calendar, masses=masses)
+    seen = set()
+    for row in rows:
+        if not isinstance(row, dict) or set(row) != {"appointment", "incipit", "source_when", "disposition"}:
+            raise ValueError(f"{field} requires an exact appointment, incipit, source_when and disposition")
+        coord = validate_appointment_coordinate(row["appointment"])
+        token = _appointment_token(coord)
+        if token in seen:
+            raise ValueError(f"{field} repeats {token}")
+        seen.add(token)
+        mass = masses.get(coord["mass"], {})
+        forms = mass.get("forms") or []
+        holders = ([f for f in forms if f.get("id") == coord["form_id"]] if forms
+                   else [mass] if coord["form_id"] == "main" else [])
+        if (len(holders) != 1 or reference_of(mass) is not None
+                or (mass.get(RECENSION) or {}).get("text_from") != base_name):
+            raise ValueError(f"{field} needs a directly inherited form at {token}")
+        propers = holders[0].get("propers") or []
+        indices = [i for i, proper in enumerate(propers) if proper.get("name") == coord["proper"]]
+        if len(indices) < coord["occurrence"]:
+            raise ValueError(f"{field} cannot find {token}")
+        index = indices[coord["occurrence"] - 1]
+        proper = propers[index]
+        marker = getattr(proper, APPOINTMENT_APPLICABILITY, None)
+        source = getattr(proper, "source_proper", {})
+        source_rule = source.get(ORDINARY_DISPOSITION) or {}
+        rule = validate_ordinary_disposition(row["disposition"])
+        when = validate_appointment_when(row["source_when"])
+        if (not marker or marker["source_edition"] != base_name or marker["target_edition"] != calendar
+                or marker["basis"] != source_rule.get("basis")
+                or getattr(proper, SOURCE_PATH_RELATION, None) or getattr(proper, "appointment_replacement", None)
+                or source_rule.get("kind") != "conditional" or source_rule.get("when") != when
+                or not isinstance(row["incipit"], str) or not row["incipit"]
+                or source.get("incipit") != row["incipit"] or proper.get("incipit") != row["incipit"]
+                or rule["kind"] != "conditional" or source_rule.get("group") != rule["group"]):
+            raise ValueError(f"{field} does not match the checked source condition at {token}")
+        fact = facts.get(rule["when"]["fact"])
+        if fact is None or not set(rule["when"]["in"]).issubset(fact["values"]):
+            raise ValueError(f"{field} needs a target-owned fact and valid values at {token}")
+        # _apply_departures allocated the projected form's list. Carry its
+        # original wording owner while replacing only the appointment evidence.
+        propers[index] = _AppointmentProper(dict(proper, ordinary_disposition=rule), coord, source)
+
+
 def _apply_departures(document: dict, base: dict, base_name: str) -> dict:
     calendar = str(document.get("calendar") or "")
     stated: dict[str, dict] = {}
@@ -1597,6 +1651,7 @@ def _apply_departures(document: dict, base: dict, base_name: str) -> dict:
 
     out = {k: v for k, v in document.items() if k != "sections"}
     out["sections"] = merged
+    _attest_recension_conditions(out, base_name)
     return out
 
 

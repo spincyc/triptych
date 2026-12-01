@@ -51,6 +51,69 @@ stands_before:
 - de-rubricis-simpliciorem-1955
 - maxima-redemptionis-1955
 
+# A conditional appointment establishes use of the row, independently of the
+# witness or language supplying its words. The source coordinates below were
+# collated in the registered Bonn reprint and the earlier Mame altar missal.
+proper_appointment_facts:
+  roman-pre-1955-advent-sunday-alleluia-use:
+    edition: roman-pre-1955
+    values: [chant-present, chant-omitted]
+    usage_values: {own-sunday: chant-present, borrowed-feria: chant-omitted}
+    basis: >-
+      Bonn c1954, 28th conformed edition, reprinted 2004 (registered PDF
+      b676ce5c, p. 106/printed 2, right), and Tours Mame 1922, 4th conformed
+      edition (registered PDF 9873693a, p. 116/printed 2): an Advent feria
+      repeating the Sunday Mass takes the Gradual alone and omits the Alleluia
+      with its verse. Bonn p. 108/printed 4 and Mame p. 118/printed 4 distinguish
+      ferias with a Proper of their own. Apply only to the selected Sunday or
+      the actual ferial reuse of one of the four Masses named below.
+
+attested_proper_conditions:
+- appointment: {mass: advent-1, form_id: main, proper: Alleluia, occurrence: 1}
+  incipit: "Ostende nobis"
+  source_when: {fact: roman-1962-advent-sunday-alleluia-use, in: [chant-present]}
+  disposition:
+    kind: conditional
+    group: advent-1-alleluia-use
+    when: {fact: roman-pre-1955-advent-sunday-alleluia-use, in: [chant-present]}
+    basis: >-
+      Advent Sunday 1, Alleluia after the Gradual, Bonn PDF 106 (printed
+      2) and Mame PDF 116 (printed 2). The Advent ferial repeat omits
+      this Alleluia and its verse under Bonn PDF 106 and Mame PDF 116.
+- appointment: {mass: advent-2, form_id: main, proper: Alleluia, occurrence: 1}
+  incipit: "Laetatus sum"
+  source_when: {fact: roman-1962-advent-sunday-alleluia-use, in: [chant-present]}
+  disposition:
+    kind: conditional
+    group: advent-2-alleluia-use
+    when: {fact: roman-pre-1955-advent-sunday-alleluia-use, in: [chant-present]}
+    basis: >-
+      Advent Sunday 2, Alleluia after the Gradual, Bonn PDF 109 (printed
+      5) and Mame PDF 119 (printed 5). The Advent ferial repeat omits
+      this Alleluia and its verse under Bonn PDF 106 and Mame PDF 116.
+- appointment: {mass: advent-3, form_id: main, proper: Alleluia, occurrence: 1}
+  incipit: "Excita, Domine, potentiam tuam"
+  source_when: {fact: roman-1962-advent-sunday-alleluia-use, in: [chant-present]}
+  disposition:
+    kind: conditional
+    group: advent-3-alleluia-use
+    when: {fact: roman-pre-1955-advent-sunday-alleluia-use, in: [chant-present]}
+    basis: >-
+      Advent Sunday 3, Alleluia after the Gradual, Bonn PDF 110 (printed
+      6) and Mame PDF 121 (printed 7). The Advent ferial repeat omits
+      this Alleluia and its verse under Bonn PDF 106 and Mame PDF 116.
+- appointment: {mass: advent-4, form_id: main, proper: Alleluia, occurrence: 1}
+  incipit: "Veni, Domine"
+  source_when: {fact: roman-1962-advent-sunday-alleluia-use, in: [chant-present]}
+  disposition:
+    kind: conditional
+    group: advent-4-alleluia-use
+    when: {fact: roman-pre-1955-advent-sunday-alleluia-use, in: [chant-present]}
+    basis: >-
+      Advent Sunday 4, Alleluia after the Gradual, Bonn PDF 120 (printed
+      16) and Mame PDF 130 (printed 16). The Advent ferial repeat omits
+      this Alleluia and its verse under Bonn PDF 106 and Mame PDF 116.
+
 # This warning is public data, not renderer-owned copy. Consumers must preserve
 # it beside the coverage record so a projected 1962 formulary cannot be
 # described as a complete transcription of the target recension.
@@ -61,8 +124,10 @@ advisory: >-
   witness-state-only attestation gives no civil-date authority or authenticated
   Vatican 1920 claim. Six Holy Week departures and the exact absences of St
   Joseph the Worker and the Queenship of the Blessed Virgin Mary are also
-  established here. Other unstated wording remains mechanically inherited from
-  roman-1962 and uncollated for the target; this is not a complete 1920 corpus.
+  established here. The Alleluia on four Advent Sundays follows the pre-1955
+  Sunday or ferial-use rubric. Other unstated wording remains mechanically
+  inherited from roman-1962 and uncollated for the target; this is not a
+  complete 1920 corpus.
 
 recension_coverage:
   schema: triptych-recension-coverage/v1
