@@ -993,7 +993,8 @@ async function assertions(cdp, base) {
     assert.equal(value.outcome, 'unresolved');
     assert.deepEqual(await evaluate(cdp,
       `[...document.querySelectorAll('.proper-form-choice button')].map(row => row.textContent.trim())`),
-    ['Ad primam Missam in nocte', 'Ad secundam Missam in aurora', 'Ad tertiam Missam in die']);
+    ['First Mass at night Ad primam Missam in nocte', 'Second Mass at dawn Ad secundam Missam in aurora',
+      'Third Mass in the day Ad tertiam Missam in die']);
     await cdp.send('Emulation.setEmulatedMedia', { media: 'print' });
     assert.match(await evaluate(cdp, `document.querySelector('.proper-form-summary').textContent`),
       /Ad primam Missam in nocte.*Ad secundam Missam in aurora.*Ad tertiam Missam in die/);
@@ -1003,12 +1004,12 @@ async function assertions(cdp, base) {
       `propersReaderDebug.ready && propersReaderDebug.state.form === 'night'`,
       'source-authored form navigation');
     value = await snapshot(cdp);
-    assert.match(value.meta, /Form: Ad primam Missam in nocte/);
+    assert.match(value.meta, /Form: First Mass at night · Ad primam Missam in nocte/);
     assert.match(value.documentTitle, /Ad primam Missam in nocte/);
     assert.equal(await evaluate(cdp, `document.activeElement.id`), 'formulary-title');
     await cdp.send('Emulation.setEmulatedMedia', { media: 'print' });
     assert.match(await evaluate(cdp, `document.querySelector('#formulary-meta').textContent`),
-      /Form: Ad primam Missam in nocte/);
+      /Form: First Mass at night · Ad primam Missam in nocte/);
     await cdp.send('Emulation.setEmulatedMedia', { media: 'screen' });
     await click(cdp, '[data-reader-action="browse"]');
     const alternateBible = await evaluate(cdp, `(() => {
@@ -1024,14 +1025,36 @@ async function assertions(cdp, base) {
       'form retention after Bible change');
     assert.equal(await evaluate(cdp,
       `new URLSearchParams(location.hash.slice(1)).get('form')`), 'night');
-    assert.match((await snapshot(cdp)).meta, /Form: Ad primam Missam in nocte/);
+    assert.match((await snapshot(cdp)).meta, /Form: First Mass at night · Ad primam Missam in nocte/);
+  });
+
+  await check('pre-1955 source limits open the dated entry and its appointed Common', async () => {
+    for (const [mass, pages, name, mode] of [
+      ['comm-s-telesphori-papae-martyris', [152, 970], 'Sacerdotes Dei', 'read'],
+      ['comm-s-hygini-papae-martyris', [163, 969], 'Statuit', 'study'],
+      ['s-pii-v-papae-confessoris', [710, 1022], 'Si diligis', 'missal']
+    ]) {
+      await candidate(cdp, base, hash({missal: 'roman-pre-1955', type: 'sanctoral', mass,
+        bible: 'douay-rheims', orations: 'la', mode}));
+      const result = await snapshot(cdp);
+      assert.equal(result.outcome, 'unresolved');
+      assert.equal(result.semantic.resolved.formulary, mass);
+      assert.deepEqual(result.semantic.events, []);
+      const links = await evaluate(cdp, "Array.from(document.querySelectorAll('[data-formulary-gap] a'), a => [a.href, a.textContent])");
+      assert.deepEqual(links.map(([url]) => new URL(url).hash), pages.map(page => '#page=' + page));
+      assert.ok(links.every(([, label]) => label.includes(name)));
+    }
   });
 
   await check('pre-1955 coverage, inheritance, and departures remain visible and print-safe', async () => {
     await candidate(cdp, base, STATES.pre1955Advent);
-    assert.equal((await snapshot(cdp)).outcome, 'invalid');
-    assert.match(await evaluate(cdp, 'propersReaderDebug.error[0].message'),
-      /foreign-source Proper applicability.*source condition remains unresolved/);
+    const unresolved = await snapshot(cdp);
+    assert.equal(unresolved.outcome, 'unresolved');
+    assert.equal(unresolved.semantic.formularyGap.kind, 'source-applicability');
+    assert.equal(unresolved.semantic.formularyGap.source.target, 'roman-pre-1955');
+    assert.deepEqual(unresolved.semantic.events, []);
+    assert.equal(await evaluate(cdp, "document.querySelector('[data-formulary-gap] h2').textContent"),
+      'Appointment unverified in this edition');
     await candidate(cdp, base, STATES.pre1955Trinity);
     let value = await snapshot(cdp);
     assert.equal(value.sourceHidden, false);
@@ -1847,6 +1870,7 @@ async function assertions(cdp, base) {
     assert.deepEqual(value.choices.sort(), ['creed', 'eucharistic-prayer', 'penitential-act', 'private-preparation', 'salutatio-form']);
     assert.ok(value.unresolved.includes('ritus-initiales/gloria-in-excelsis'));
     assert.ok(value.unresolved.includes('symbolum/symbolum-nicaenum'));
+    assert.ok(await evaluate(cdp, "propersReaderDebug.semantic.events.some(row => row.id === 'ordinary-element/ritus-conclusionis/dimissio-appointed')"));
   });
 
   await check('C5 Ordinary variant control commits a URL choice and restores radio focus', async () => {

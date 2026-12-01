@@ -182,7 +182,7 @@ class OrdinaryStructure(unittest.TestCase):
             ("edition.catholic-church.missale-romanum.pustet-ratisbon-1862", "la"): 2,
             ("edition.anonymous.antiphonarium-wroclaw-r503.1375-1400-manuscript", "la"): 1,
             ("edition.anselm-schott.das-vollstandige-romische-messbuch.herder-second-revised-1929", "la"): 1,
-            ("edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946", "en"): 1,
+            ("edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946", "en"): 3,
             ("edition.triptych.postconciliar-ordinary-fraction-perceptio-study-english-20261114.study-english-20261114", "en"): 2,
             ("edition.triptych.postconciliar-ordinary-lava-me-study-english-20261112.study-english-20261112", "en"): 1,
             ("edition.triptych.postconciliar-ordinary-ancient-frames-study-english-20261030.study-english-20261030", "en"): 5,
@@ -197,7 +197,7 @@ class OrdinaryStructure(unittest.TestCase):
             ("edition.triptych.postconciliar-ordinary-peace-invitation-study-english-20261030.study-english-20261030", "en"): 1,
             ("edition.triptych.postconciliar-ordinary-supplices-study-english-20261030.study-english-20261030", "en"): 1,
             ("edition.catholic-church.vulgata-clementina.ebible-latvuc", "la"): 4,
-            ("edition.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam", "la"): 5,
+            ("edition.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam", "la"): 7,
             ("edition.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712", "la"): 1,
             ("edition.catholic-church.breviarium-romanum.pustet-ratisbon-pars-hiemalis-1888", "la"): 1,
         }
@@ -218,14 +218,14 @@ class OrdinaryStructure(unittest.TestCase):
                 1, "unresolved", "rights-unresolved"
             ),
             "approved-english-publication-restriction": (
-                10, "rights-restricted", "rights-withheld"
+                11, "rights-restricted", "rights-withheld"
             ),
             # 2026-11-14: Lava me holds the Wroclaw antiphonary Latin.
             "editio-typica-new-matter": (
-                11, "rights-restricted", "rights-withheld"
+                13, "rights-restricted", "rights-withheld"
             ),
             "element-spans-mixed-availability": (3, "unavailable", "model-gap"),
-            "element-spans-mixed-matter": (4, "unavailable", "model-gap"),
+            "element-spans-mixed-matter": (3, "unavailable", "model-gap"),
             "no-fixed-text": (3, "unavailable", "not-applicable"),
             # The n. 131 parent is now a text-free structural anchor in both
             # languages; its old quiet-prayer and divergence reasons move to
@@ -261,8 +261,8 @@ class OrdinaryStructure(unittest.TestCase):
         ]
         # Independent old-source joins do not publish the approved English;
         # the remaining restricted nodes retain text-free typed absences.
-        # 2026-11-14: the paschal dismissal's 1946 Lasance English leaves ten.
-        self.assertEqual(len(affected), 10)
+        # Two of the four ordinary dismissal formulas still need English.
+        self.assertEqual(len(affected), 11)
         for element in affected:
             self.assertFalse(
                 any(row["lang"] == "en" for row in (element["translations"] or [])),
@@ -279,14 +279,14 @@ class OrdinaryStructure(unittest.TestCase):
         # English. 2026-11-25: 8 historical Prefaces (LA+EN) and QPD Latin
         # communicantes (n. 86) bring totals to 48/80 EN and 45/80 LA.
         self.assertEqual((languages["en"]["held"], languages["en"]["elements"]),
-                         (48, 80))
+                         (50, 83))
         self.assertEqual((languages["la"]["held"], languages["la"]["elements"]),
-                         (45, 80))
-        self.assertEqual(languages["en"]["elements"] - languages["en"]["held"], 32)
-        self.assertEqual(languages["la"]["elements"] - languages["la"]["held"], 35)
+                         (47, 83))
+        self.assertEqual(languages["en"]["elements"] - languages["en"]["held"], 33)
+        self.assertEqual(languages["la"]["elements"] - languages["la"]["held"], 36)
         held_elements = [one for one in elements(file) if one["translations"]]
         wholly_absent = [one for one in elements(file) if not one["translations"]]
-        self.assertEqual((len(held_elements), len(wholly_absent)), (48, 32))
+        self.assertEqual((len(held_elements), len(wholly_absent)), (50, 33))
 
         self.assertEqual({row["lang"] for row in source["witnesses"]}, {"la", "en"})
         self.assertEqual(len({(row["id"], row["lang"]) for row in source["witnesses"]}),
@@ -311,6 +311,39 @@ class OrdinaryStructure(unittest.TestCase):
         self.assertEqual(english_keys - latin_keys,
                          {"domine-iesu-christe-qui-dixisti",
                           "fractio", "perceptio-corporis-et-sanguinis"})
+
+    def test_dismissal_bodies_follow_the_selected_formula_and_its_source(self) -> None:
+        file = self.files["postconciliar"]
+        group = next(group for group in file["variants"] if group["group"] == "dismissal-form")
+        self.assertEqual([opt["id"] for opt in group["options"]], [
+            "dismissal-mass-ended", "dismissal-gospel", "dismissal-glorifying", "dismissal-peace",
+        ])
+        rows = {
+            row["alternatives"][0]["option"]: row for row in elements(file)
+            if any(alt["group"] == "dismissal-form" for alt in row.get("alternatives", []))
+        }
+        self.assertEqual(set(rows), {opt["id"] for opt in group["options"]})
+        for option, row in rows.items():
+            with self.subTest(option=option):
+                self.assertEqual([(r["kind"], r["variable"]) for r in row["conditions"]],
+                                 [("unappointed", "dismissal")])
+                if option in {"dismissal-gospel", "dismissal-glorifying"}:
+                    self.assertFalse(row["translations"])
+                    self.assertEqual(row["absent"], {"english": "approved-english-publication-restriction",
+                                                    "latin": "editio-typica-new-matter"})
+                    continue
+                sides = {side["lang"]: side for side in row["translations"]}
+                first = option == "dismissal-mass-ended"
+                self.assertEqual(sides["la"]["text"].splitlines(),
+                                 ["Ite, missa est." if first else "Ite in pace.", "R. Deo grátias."])
+                self.assertEqual(sides["en"]["text"].splitlines(),
+                                 ["P. Go, the Mass is ended." if first else "Go in peace.", "R. Thanks be to God."])
+                self.assertEqual(sides["la"]["target_wording"], "word-exact")
+                self.assertEqual(sides["en"]["relation"], "antecedent")
+                for side in sides.values():
+                    self.assertEqual([turn["speaker"] for turn in side["turns"]], ["deacon-or-priest", "all"])
+                    if not first:
+                        self.assertIn("James 2:16", side["reading_note"])
 
     def test_modern_kyrie_keeps_the_historical_greek_in_six_target_turns(self) -> None:
         kyrie = next(item for item in elements(self.files["postconciliar"])
@@ -530,8 +563,8 @@ class OrdinaryStructure(unittest.TestCase):
               "ritus-communionis/domine-iesu-christe-qui-dixisti")} | {
             # 2026-11-14: the paschal dismissal's held Pustet 1862 Latin and
             # 1946 Lasance English each carry the dismissal and its response.
-            ("postconciliar", "ritus-conclusionis/dimissio-appointed", lang)
-            for lang in ("en", "la")
+            ("postconciliar", "ritus-conclusionis/" + key, lang)
+            for key in ("dimissio", "dimissio-in-pace", "dimissio-appointed") for lang in ("en", "la")
         }
         # C26 joins are independently checked single-actor Latin bodies;
         # Cummiskey's source-owned English has no new turn partition here.
@@ -897,7 +930,7 @@ class OrdinaryStructure(unittest.TestCase):
         self.assertEqual(
             [one["group"] for one in groups],
             ["penitential-act", "creed", "eucharistic-prayer", "salutatio-form",
-             "private-preparation"],
+             "private-preparation", "dismissal-form"],
         )
         self.assertTrue(all(one["mode"] == "one-of" for one in groups))
         defaults = {
@@ -912,6 +945,7 @@ class OrdinaryStructure(unittest.TestCase):
                 "eucharistic-prayer": ["ep-i"],
                 "salutatio-form": ["greeting-trinitarian"],
                 "private-preparation": ["preparation-domine"],
+                "dismissal-form": ["dismissal-mass-ended"],
             },
         )
         preparation = next(row for row in groups if row["group"] == "private-preparation")
@@ -3178,9 +3212,17 @@ process.stdout.write(JSON.stringify({
             "ritus-communionis/domine-fili-dei-vivi",
             "ritus-communionis/perceptio-corporis-et-sanguinis",
         }
+        new_children.update({
+            "prex-eucharistica/praefatio-" + preface for preface in (
+                "bvm-i", "christ-the-king", "dead-i", "exaltation-cross", "lent-iv", "nativity-i",
+                "saint-joseph-commemoration", "saint-joseph-solemnity",
+            )
+        })
+        new_children.update({"ritus-conclusionis/dimissio-" + form
+                             for form in ("evangelium", "glorificando", "in-pace")})
         all_keys = {element["key"] for section in pc["sections"]
                     for element in section["elements"]}
-        self.assertEqual(len(all_keys), 72)
+        self.assertEqual(len(all_keys), 83)
         self.assertEqual(all_keys & new_children, new_children)
         original_keys = sorted(all_keys - new_children)
         self.assertEqual(len(original_keys), 61)
@@ -3279,9 +3321,10 @@ process.stdout.write(JSON.stringify({
             # source note and the qualified notice; all 178 positions hold.
             # The 175-event source comparison above also adds the historical
             # incense rubric's Requiem qualification and English attribution.
+            # The current witnesses changed only the Sanctus, Communicantes and final dismissal rows.
             "pentecost_10_text": (
                 175,
-                "6ee672818c82af0eaf7be4da1945839d670baf7d500b7bc1175187ea70e75d5b",
+                "1111b5fc68efb9c88c61a17aefbad949b1f6dbed580b751009784fd9f074aecc",
             ),
             # Re-pinned 2026-10-19 (C4 step 2), diffed against HEAD 1107fdc1a:
             # the sequence is unchanged and only the Preface dialogue and the
@@ -3311,9 +3354,11 @@ process.stdout.write(JSON.stringify({
             # campaign admitted; their English and every other row hold.
             # The English source consultation for Eucharistic Prayer I is the
             # only addition to the upstream DOM text at these 74 positions.
+            # At row 72 the first ordinary dismissal now carries its historical
+            # wording and a link to the published English. Its position holds.
             "ot_18_text": (
                 74,
-                "5789419a897dc41c3c071378a2b195892a375167e500ea6090206fe4bcda3bb4",
+                "77e96b8a40cdd50378e9a063c96bf7b58232cb0039bb136da1cd1d2024dd8b55",
             ),
         }
         for key, (count, wanted_digest) in expected.items():
@@ -3439,7 +3484,7 @@ process.stdout.write(JSON.stringify({
     def test_partial_language_coverage_keeps_source_qualification_and_gaps(self) -> None:
         """Partial language coverage stays visible and never becomes fallback.
 
-        The 72-element Ordinary holds 40 English and 36 Latin-side readings.
+        The 83-element Ordinary holds 50 English and 47 Latin-side readings.
         The remaining sides keep their typed source limits. Its older Our Father preserves its
         source-only extent. Neither frame silently falls back to another side.
         """
@@ -3451,7 +3496,7 @@ process.stdout.write(JSON.stringify({
         # historical Latin and English (one more held side in each language).
         # 2026-11-14: the paschal dismissal, Lava me, Fraction and Perceptio.
         self.assertEqual(
-            [one["held"] for one in report["languages"]["postconciliar"]], [40, 36])
+            [one["held"] for one in report["languages"]["postconciliar"]], [50, 47])
         # 2026-11-12 Roman Ordinary admissions: the source-appointed prayer
         # over the people adds one cue element held in both languages, and
         # four complete historical Prefaces plus the final blessing gain
@@ -3461,7 +3506,7 @@ process.stdout.write(JSON.stringify({
         self.assertEqual(
             [one["held"] for one in report["languages"]["roman-1962"]], [201, 188])
         self.assertEqual([one["elements"] for one in
-                          report["languages"]["postconciliar"]], [72, 72])
+                          report["languages"]["postconciliar"]], [83, 83])
         # Chrism supplies one newly held side in each language. The two scoped
         # Joseph English offers occupy one counted element, not two elements.
         elements = report["languages"]["roman-1962"][1]["elements"]
@@ -3775,7 +3820,7 @@ process.stdout.write(JSON.stringify({
             # these two rows; the 1962 English derives from its own source turns.
             "praeparatio/confiteor-sacerdotis": [("P", "Priest", None)],
             "praeparatio/confiteor-ministrorum": [("℟", "Response — Server", "R.")],
-            "oblatio/suscipiat-dominus": [("℟", "Response — Server", "R.")],
+            "oblatio/suscipiat-dominus": [("S", "Server", None)],
             # Speakers only since 2026-10-19 (C4): n. 29 of the 2002 Ordo
             # prints no versicle or response mark; the antecedent's printed
             # R. retains its sign without assigning a target dialogue role.

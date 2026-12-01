@@ -31,9 +31,11 @@
     const labels = [];
     (choice.options || []).forEach(function (option) {
       const sourceForm = (mass.forms || []).find(function (row) { return row.id === option.id; });
-      const label = sourceForm && sourceForm.name || T.titleCase(option.id);
+      const label = sourceForm ? window.TriptychSourceChoiceControls.dayFormLabel(sourceForm) : T.titleCase(option.id);
       labels.push(label);
-      const button = T.el('button', null, label);
+      const button = T.el('button');
+      if (sourceForm) button.appendChild(window.TriptychSourceChoiceControls.dayFormTitle(T, sourceForm));
+      else button.textContent = label;
       button.type = 'button';
       button.addEventListener('click', function () {
         navigate({ form: option.id }, [], { location: null, focus: 'title' });
@@ -339,7 +341,7 @@
       }
     });
     const selection = window.OrdinarySeating.selectionMap(ordinary, state.options.legitimate || {});
-    window.OrdinarySeating.variantGroupsOf(ordinary).forEach(function (group) {
+    window.OrdinarySeating.availableVariantGroups(ordinary, [result]).forEach(function (group) {
       const keys = new Set();
       let sectionKey = null;
       (ordinary.sections || []).forEach(function (section) {

@@ -379,7 +379,31 @@ async function testCalendarChoices(cdp, base) {
     ['epiphany-transferred-to-sunday', 'epiphany', 'vigil']
   ]);
   assert.equal(territorial.failures, 0);
-  await navigate(cdp, base, state({ date: '2027-01-03', mass: 'most-holy-name-jesus' }));
+  const epiphany = '[data-territorial-branch="epiphany-transferred-to-sunday"]';
+  const branchChooser = epiphany + ' .day-reading-selector';
+  await click(cdp, branchChooser + ' summary');
+  assert.match(await evaluate(cdp, `document.querySelector('${branchChooser} [data-form="vigil"]').textContent`),
+    /preceding evening/);
+  await click(cdp, branchChooser + ' [data-form="day"]');
+  await waitFor(cdp, `dayReaderReady && dayReaderDebug.semantic[1].document?.resolved?.form === 'day'`,
+    'regional form switch');
+  assert.equal(await evaluate(cdp, `document.activeElement.closest('[data-territorial-branch]')?.dataset.territorialBranch`),
+    'epiphany-transferred-to-sunday');
+  assert.equal(await evaluate(cdp, 'dayReaderDebug.semantic[0].document.resolved.formulary'),
+    'second-sunday-after-nativity');
+  // The Date dialog has no single-branch Mass fields in this state.
+  await click(cdp, '[data-reader-action="date"]');
+  const beforeApply = await evaluate(cdp, 'dayReaderDebug.renders');
+  await click(cdp, '#date-form .surface-apply');
+  await waitFor(cdp, `dayReaderReady && dayReaderDebug.renders > ${beforeApply}`, 'regional Date Apply');
+  assert.equal(await evaluate(cdp, "new URLSearchParams(location.hash.slice(1)).get('mass')"), 'epiphany');
+  assert.equal(await evaluate(cdp, "new URLSearchParams(location.hash.slice(1)).get('form')"), 'day');
+  await click(cdp, branchChooser + ' summary');
+  await click(cdp, branchChooser + ' [data-mass="most-holy-name-jesus"]');
+  await waitFor(cdp, `dayReaderReady && dayReaderDebug.semantic[1].document?.resolved?.formulary === 'most-holy-name-jesus'`,
+    'open displaced formulary from its territorial result');
+  assert.match(await evaluate(cdp, `document.querySelector('${branchChooser} [aria-current]').textContent`), /Displaced/);
+  assert.equal(await evaluate(cdp, "new URLSearchParams(location.hash.slice(1)).has('form')"), false);
   const displaced = await evaluate(cdp, `[...document.querySelectorAll('.territorial-branch-heading')]
     .map(node => [node.querySelector('h2').textContent, node.querySelector('.entry-meta')?.textContent])`);
   assert.deepEqual(displaced, [
@@ -464,6 +488,12 @@ async function testRealFormReselection(cdp, base) {
     const initial = await snapshot(cdp);
     assert.equal(initial.outcome, 'unresolved');
     assert.deepEqual(initial.options, row.forms);
+    if (row.name === 'christmas-desktop') {
+      assert.deepEqual(await evaluate(cdp, `[...document.querySelectorAll('.candidate-choice-option [lang="la"]')]
+        .map(n=>n.parentElement.innerText.split('\\n').map(s=>s.trim()).filter(Boolean))`),
+        [['First Mass at night', 'Ad primam Missam in nocte'], ['Second Mass at dawn', 'Ad secundam Missam in aurora'],
+          ['Third Mass in the day', 'Ad tertiam Missam in die']]);
+    }
     assert.equal(await evaluate(cdp,
       `document.querySelectorAll('[data-choice-option]:checked').length`), 0);
     assert.equal(await evaluate(cdp,
@@ -475,6 +505,34 @@ async function testRealFormReselection(cdp, base) {
     row.name + ' first form');
     const first = await snapshot(cdp);
     assert.equal(first.resolved.formulary, row.mass);
+    const chooser = '.day-reading-selector';
+    const summary = chooser + ' summary';
+    const position = await evaluate(cdp, `document.querySelector('${summary}').getBoundingClientRect().toJSON()`);
+    assert.ok(position.top >= 0 && position.bottom <= row.height && position.height >= 44,
+      'form reselection is visible before opening Date');
+    assert.match(await evaluate(cdp, `document.querySelector('${summary}').textContent`), /3 Mass forms/);
+    const press = async function (key, code) {
+      for (const type of ['keyDown', 'keyUp']) await cdp.send('Input.dispatchKeyEvent', {
+        type, key, code: key, windowsVirtualKeyCode: code, nativeVirtualKeyCode: code,
+        ...(key === 'Enter' && type === 'keyDown' ? {text: '\r'} : {})
+      });
+    };
+    await evaluate(cdp, `document.querySelector('${summary}').focus()`);
+    await press('Enter', 13);
+    assert.equal(await evaluate(cdp, `document.querySelector('${chooser}').open`), true);
+    assert.deepEqual(await evaluate(cdp, `[...document.querySelectorAll('${chooser} [data-form]')].map(n=>n.dataset.form)`), row.forms);
+    assert.equal(await evaluate(cdp, `document.querySelector('${chooser} [data-form][aria-current]').dataset.form`), row.forms[0]);
+    await press('Tab', 9);
+    assert.equal(await evaluate(cdp, 'document.activeElement.dataset.form'), row.forms[1]);
+    await press('Enter', 13);
+    await waitFor(cdp, `dayReaderReady && dayReaderDebug.semantic?.resolved?.form === '${row.forms[1]}'`,
+      row.name + ' inline keyboard change');
+    await cdp.send('Emulation.setEmulatedMedia', {media:'print'});
+    assert.equal(await evaluate(cdp, `document.querySelector('.day-reading-current').checkVisibility()`), true);
+    assert.equal(await evaluate(cdp, `document.querySelector('.day-reading-action').checkVisibility()`), false);
+    await cdp.send('Emulation.setEmulatedMedia', {media:''});
+    await evaluate(cdp, 'history.back()');
+    await waitFor(cdp, `dayReaderReady && dayReaderDebug.semantic?.resolved?.form === '${row.forms[0]}'`, 'Back after inline form change');
     await click(cdp, '[data-reader-action="contents"]');
     await evaluate(cdp, `(() => {
       const buttons = [...document.querySelectorAll('[data-reader-contents] button')];
@@ -557,6 +615,19 @@ async function testRealFormReselection(cdp, base) {
     assert.deepEqual(await evaluate(cdp,
       `[...document.querySelector('#reader-mass-form').options].map(option => option.value)`), []);
   }
+  await navigate(cdp, base, state({ date: '2026-11-02', missal: 'roman-1962',
+    mass: 'commemoratione-omnium-fidelium-defunctorum', form: 'second', mode: 'missal' }));
+  await cdp.send('Emulation.setDeviceMetricsOverride', {width: 320, height: 852, deviceScaleFactor: 1, mobile: true});
+  await evaluate(cdp, `(() => {
+    const size = document.querySelector('#reader-text-size');
+    size.value = '200'; size.dispatchEvent(new Event('change', {bubbles: true}));
+    document.querySelector('.day-reading-selector summary').click();
+  })()`);
+  assert.deepEqual(await evaluate(cdp, `[document.documentElement.scrollWidth, document.documentElement.clientWidth,
+    getComputedStyle(document.documentElement).fontSize]`), [320, 320, '32px']);
+  await evaluate(cdp, "const size = document.querySelector('#reader-text-size'); size.value='100'; size.dispatchEvent(new Event('change', {bubbles:true}))");
+  await navigate(cdp, base, state({date: '2027-04-01'}));
+  assert.equal(await evaluate(cdp, "document.querySelector('.day-reading-selector') === null"), true);
   await cdp.send('Emulation.clearDeviceMetricsOverride');
 }
 
@@ -637,6 +708,38 @@ async function testMultipleOrdinaryGroups(cdp, base) {
   'reader-fixture-option');
 }
 
+async function testDismissalForms(cdp, base) {
+  const group = '[data-option-group="dismissal-form"]';
+  for (const language of ['en', 'la']) {
+    await navigate(cdp, base, state({date: '2026-12-25', mass: 'nativity', form: 'day', mode: 'missal',
+      'ordinary-lang': language, 'dismissal-form': 'dismissal-peace'}));
+    for (const [option, key, held] of [
+      ['dismissal-mass-ended', 'dimissio', true], ['dismissal-gospel', 'dimissio-evangelium', false],
+      ['dismissal-glorifying', 'dimissio-glorificando', false], ['dismissal-peace', 'dimissio-in-pace', true]
+    ]) {
+      const id = 'ordinary-element/ritus-conclusionis/' + key;
+      await click(cdp, group + ' input[value="' + option + '"]');
+      await waitFor(cdp, `dayReaderReady && dayReaderDebug.state.options.legitimate['dismissal-form'] === ${JSON.stringify(option)}`,
+        'dismissal ' + option);
+      const actual = await evaluate(cdp, `(() => {
+        const id = ${JSON.stringify(id)}, section = document.querySelector('[data-semantic-event-id="' + id + '"]');
+        const event = dayReaderDebug.semantic.events.find(row => row.id === id);
+        const url = new URLSearchParams(location.hash.slice(1));
+        return [document.querySelector('${group} input:checked').value, url.get('dismissal-form'), url.get('location'),
+          event.selected.availability, section.querySelector('a.published-prayer-link')?.href];
+      })()`);
+      assert.deepEqual(actual, [option, option, id, held ? 'held' : 'unavailable', language === 'en'
+        ? 'https://rmhealey.com/docs/RMU/#dismissal' : 'https://www.liturgyoffice.org.uk/Missal/Text/Compare-3-Peoples.pdf#page=12']);
+    }
+    for (const date of ['2027-03-28', '2027-05-16']) {
+      await navigate(cdp, base, state({date, mode: 'missal', 'ordinary-lang': language}));
+      assert.equal(await evaluate(cdp, `document.querySelector('${group}') === null`), true);
+      assert.match(await evaluate(cdp, `document.querySelector('[data-semantic-event-id$="/dimissio-appointed"]').innerText`),
+        /allel[uú][ij]a, allel[uú][ij]a/i);
+    }
+  }
+}
+
 async function testConditionedOrdinaryGroups(cdp, base) {
   await navigate(cdp, base, state({
     date: '2026-11-29', mass: 'advent-1', form: 'night', mode: 'missal',
@@ -645,7 +748,7 @@ async function testConditionedOrdinaryGroups(cdp, base) {
   const held = await snapshot(cdp);
   assert.equal(held.outcome, 'unresolved', JSON.stringify(held.error));
   assert.deepEqual(held.ordinaryOptionGroups,
-    ['salutatio-form', 'penitential-act', 'creed', 'eucharistic-prayer', 'private-preparation']);
+    ['salutatio-form', 'penitential-act', 'creed', 'eucharistic-prayer', 'private-preparation', 'dismissal-form']);
   assert.ok(held.ordinaryChecked.includes('eucharistic-prayer:ep-iv'));
   assert.deepEqual(held.ordinaryUnresolved, [
     'ritus-initiales/gloria-in-excelsis',
@@ -954,6 +1057,7 @@ async function main() {
     await testColdRead(cdp, base);
     await testMultipleOrdinaryGroups(cdp, base);
     await testConditionedOrdinaryGroups(cdp, base);
+    await testDismissalForms(cdp, base);
     await testTranslationWitnesses(cdp, base);
     await testSemanticLocations(cdp, base);
     await testStudyModeContract(cdp, base);
@@ -961,7 +1065,7 @@ async function main() {
       status: 'pass',
       assertions: [
         'calendar-formulary-choices', 'proper-form-choices', 'cold-read-validation',
-        'memorial-prayer-sources', 'multiple-ordinary-groups', 'conditioned-ordinary-groups', 'translation-witness-choices',
+        'memorial-prayer-sources', 'multiple-ordinary-groups', 'conditioned-ordinary-groups', 'dismissal-forms', 'translation-witness-choices',
         'semantic-location-contract', 'study-mode-contract'
       ].map((name) => ({ name, status: 'pass' }))
     }) + '\n');

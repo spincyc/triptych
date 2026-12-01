@@ -1420,11 +1420,16 @@
       note.setAttribute('data-text-absence', language.lang + ':' + selected.reason);
       section.appendChild(note);
     }
-    // Offer the complete selected prayer once at its opening. Its individual
-    // paragraphs share this source, as do the remaining elements in Browse.
-    if (language && language.lang === 'en' && /^prex-eucharistica\/(te-igitur|prex-eucharistica-(ii|iii|iv))$/.test(element.key)) {
-      const publisher = (element.missal_witness_links || []).find(link => link.url.startsWith('https://rmhealey.com/docs/RMU/#'));
-      if (publisher) section.appendChild(T.publishedPrayerLink(publisher));
+    // The publisher prints the Eucharistic Prayer in one place. Each dismissal
+    // owns a source link at its selected formula, including the two link-only texts.
+    const dismissal = (element.conditions || []).some(row => row.variable === 'dismissal');
+    const prayerOpening = /^prex-eucharistica\/(te-igitur|prex-eucharistica-(ii|iii|iv))$/.test(element.key);
+    if (language && (dismissal || prayerOpening && language.lang === 'en')) {
+      const links = (element.missal_witness_links || []).filter(link =>
+        (link.languages || [link.language]).includes(language.lang));
+      const source = links.find(link => link.url.startsWith('https://rmhealey.com/docs/RMU/#')) ||
+        (dismissal ? links[0] : null);
+      if (source) section.appendChild(T.publishedPrayerLink(source, true));
     }
     const anywhere = translations.length > 0;
     for (const one of languagesOf(file)) {

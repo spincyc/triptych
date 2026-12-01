@@ -69,6 +69,7 @@ class Node {
     if (selector.includes(':checked')) return held.find((node) => node.checked) || null;
     return held[0] || null;
   }
+  set textContent(value) { this.ownText = value; this.children = []; }
   get textContent() {
     return this.ownText + this.children.map((child) => child.textContent || '').join('');
   }
@@ -81,6 +82,7 @@ const document = {
   createTextNode(value) { return new Node('#text', '', String(value)); }
 };
 const T = { el(tag, className, value) { return new Node(tag, className, value); } };
+const window = {TriptychSourceChoiceControls: require('./src/web/browser/liturgy/source-choice-controls.js')};
 const navigations = [];
 const readerShell = { close(value) { this.closed = value; } };
 function navigate(updates, removals, state) { navigations.push({updates, removals, state}); }
@@ -374,10 +376,10 @@ class DayReaderIntegrationTests(unittest.TestCase):
             "submit.disabled = true",
             "optionIds.indexOf('main') >= 0",
             "source choice options do not match the readable identities",
-            "mass: result.resolved.formulary, form: selected.value, location: null",
+            "readDaySelection(branch, properForm ? result.resolved.formulary : selected.value",
             "readerShell.setContents([",
             "focus: { kind: 'day-choice-result' }",
-            "reading.querySelector('[data-semantic-event-id]')",
+            "(branch || reading).querySelector('[data-unresolved-choice], [data-semantic-event-id]')",
             "['Mass form', state.form ||",
         ):
             self.assertIn(token, source)
@@ -408,7 +410,7 @@ class DayReaderIntegrationTests(unittest.TestCase):
         self.assertEqual(value["proper"]["navigation"]["updates"], {
             "mass": "authored-mass", "form": "day", "location": None,
         })
-        self.assertEqual(value["proper"]["navigation"]["removals"], ["location"])
+        self.assertCountEqual(value["proper"]["navigation"]["removals"], ["translation-witness", "location"])
         self.assertEqual(value["calendar"]["headingId"], "calendar-formulary-choice")
         self.assertEqual(value["calendar"]["radioIds"], ["saint", "feria"])
         self.assertEqual(value["calendar"]["navigation"]["updates"], {

@@ -366,6 +366,22 @@ test('derived foreign applicability blocks execution without changing held wordi
   assert.throws(() => A.adaptPropers({request: foreignRequest(), structure}), /unsupported foreign-source Proper applicability/);
   const d = {...derived(), calendar: foreignEdition}; const req = foreignRequest('day');
   assert.throws(() => A.adaptDay({request: req, derived: d, structure}), /unsupported foreign-source Proper applicability/);
+  const page = A.adaptDayReading({request: req, derived: d, structure});
+  assert.deepEqual(page.events, []);
+  assert.equal(page.resolved.formulary, structure.masses[0].key);
+  assert.equal(page.formularyGap.kind, 'source-applicability');
+  assert.equal(page.formularyGap.source.basis, rows.find(row => row.appointment_applicability).appointment_applicability.basis);
+  assert.equal(page.coverage[0].state, 'unsupported');
+  const lookup = A.adaptPropersReading({request: foreignRequest(), structure});
+  assert.equal(lookup.resolved.formulary, page.resolved.formulary);
+  assert.deepEqual(lookup.events, []);
+  assert.deepEqual(lookup.formularyGap, page.formularyGap);
+  assert.deepEqual(lookup.coverage, page.coverage);
+  const semanticLocation = {eventId: 'proper/' + foreignEdition + '/' + page.resolved.formulary + '/001'};
+  assert.throws(() => A.adaptDayReading({request: {...req, semanticLocation}, derived: d, structure}),
+    /unsupported foreign-source Proper applicability/);
+  assert.throws(() => A.adaptPropersReading({request: {...foreignRequest(), semanticLocation}, structure}),
+    /unsupported foreign-source Proper applicability/);
   const payload = payloadFor(structure, req); payload.days[0].calendar = foreignEdition;
   assert.throws(() => A.adaptCli({request: req, derived: d, structure, payload}), /unsupported foreign-source Proper applicability/);
   assert.equal(JSON.stringify(structure), before);
@@ -388,7 +404,10 @@ test('foreign applicability marker has closed enums, exact edition context and s
     mutations.push((p) => { delete p.appointment_applicability[field]; });
   }
   for (const mutate of mutations) {
-    const rows = foreignFixture().masses[0].propers; mutate(rows[0]);
+    const structure = foreignFixture();
+    const rows = structure.masses[0].propers; mutate(rows[0]);
+    assert.throws(() => A.adaptPropersReading({request: foreignRequest(), structure}),
+      /appointment_applicability must retain exact unresolved foreign editions and source basis/);
     assert.throws(() => S.prepareProperAppointments(rows, {calendar: foreignEdition, entrance: 'propers'}),
       /appointment_applicability must retain exact unresolved foreign editions and source basis/);
   }

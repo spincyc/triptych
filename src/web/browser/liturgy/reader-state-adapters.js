@@ -2317,8 +2317,38 @@
     }]);
   }
 
-  function unresolvedDayResult(request, calendar, date, branch, choices) {
+  function presentationAppointmentSource(error, request, presentSourceGap) {
+    const source = error?.appointmentApplicability;
+    if (!presentSourceGap || !source || source.target !== request.edition.id ||
+        request.alternative || request.properChoices || request.semanticLocation ||
+        request.languages?.translationWitness || request.languages?.ordinaryWitness ||
+        Object.keys(request.options?.legitimate || {}).length) throw error;
+    return source;
+  }
+
+  function sourceApplicabilityGap(resolved, source) {
     return {
+      resolved: resolved,
+      formularyGap: {
+        kind: 'source-applicability', title: 'Appointment unverified in this edition',
+        reasons: ['This formulary includes a conditional text from another missal. The sources do not establish when it applies in this edition.'],
+        source: source
+      },
+      coverage: [Contract.coverage('unsupported', 'proper-appointment', null,
+        [{kind: 'unsupported-object', repositoryTerm: 'foreign-source-applicability'}])]
+    };
+  }
+
+  function unavailableFormularyText(mass, frame, events) {
+    const status = massTextStatus(mass);
+    if (events.length || status?.scope !== 'missal-formulary' || status.state !== 'unavailable') return null;
+    return {kind: 'formulary-text', title: 'Text unavailable for this rite',
+      reasons: ['The reader has no local text for this rite in the selected edition.'],
+      ...(frame.basis ? {basis: frame.basis} : {})};
+  }
+
+  function unresolvedDayResult(request, calendar, date, branch, choices, restriction) {
+    const result = {
       entrance: 'day',
       request: request,
       calendarResult: {
@@ -2336,9 +2366,29 @@
       unresolvedChoices: choices,
       ordinaryUnresolved: []
     };
+    if (restriction) {
+      Object.assign(result, sourceApplicabilityGap(restriction.resolved, restriction.source));
+    } else if (!choices.length) {
+      const missingAppointment = branch.settled === false && branch.winner === null &&
+        (branch.unsettled || []).length && (branch.readable || []).every(row => row.state === 'unresolved');
+      const missingFormulary = branch.settled === true && branch.winner &&
+        branch.winner.source === 'implied' && !branch.winner.key && !branch.winner.formulary;
+      if (!missingAppointment && !missingFormulary) {
+        throw new Error('Day branch has no deterministic or explicitly selected formulary');
+      }
+      result.formularyGap = missingAppointment ? {
+        kind: 'calendar-appointment', title: 'Mass appointment unresolved',
+        reasons: branch.unsettled.map(row => [row.what, row.why].filter(Boolean).join(': '))
+      } : {
+        kind: 'principal-formulary', title: 'Principal Mass formulary unavailable',
+        reasons: ['The calendar identifies ' + branch.winner.name +
+          ' but provides no principal Mass formulary for this date.']
+      };
+    }
+    return result;
   }
 
-  function adaptDay(input) {
+  function adaptDay(input, presentSourceGap) {
     const request = input.request;
     const checked = Contract.validateReaderState(request);
     if (!checked.ok || request.entrance !== 'day') throw new Error('invalid Day reader state');
@@ -2371,12 +2421,14 @@
     }
     const choices = branchChoices(branch, request);
     const readable = readableFor(branch, request);
-    if (choices.length && (!readable || !request.selectedReadableFormulary)) {
+    if (!readable && !choices.length && !presentSourceGap) {
+      throw new Error('Day branch has no deterministic or explicitly selected formulary');
+    }
+    if (!readable || (choices.length && !request.selectedReadableFormulary)) {
       return unresolvedDayResult(
         request, derived.calendar, derived.date, branch, choices
       );
     }
-    if (!readable) throw new Error('Day branch has no deterministic or explicitly selected formulary');
     let mass = (input.structure.masses || []).find(function (one) { return one.key === readable.key; });
     if (!mass) throw new Error('resolved Day formulary is absent from the selected edition structure');
     const formSelection = properFormSelection(mass, request, true);
@@ -2412,21 +2464,31 @@
     const frame = ordinaryFrame(mass, formSelection.form);
     const ordinary = request.options && request.options.ordinary && frame.applicability === 'full'
       ? (input.ordinary || null) : null;
-    const seated = seatedEvents(
-      mass, properRows,
-      adaptedRequest, input.structure, ordinary, 'day',
-      Seating.predicateFacts({
-        settled: branch.settled, weekday: derived.weekday,
-        season: derived.season, nature: branch.winner && branch.winner.nature,
-        date: derived.date,
-        office: {settled: branch.settled, winner: branch.winner, formulary: readable.key, standing: readable.state, weekday: derived.weekday},
-        anchors: derived.liturgicalYear && derived.liturgicalYear.anchors || null,
-        appointments: formularyAppointments(mass, formSelection.form, branch.winner)
-      }), {date: derived.date, season: derived.season, formId: formSelection.id || 'main', conditionFacts: input.conditionFacts, usageContext: {
-        calendar: derived.calendar, entrance: request.entrance, branch: branch, readable: readable,
-        mass: mass, formId: formSelection.id || 'main'
-      }}, input.ordinary
-    );
+    const resolved = {
+      edition: request.edition.id, formulary: mass.key, standing: readable.state
+    };
+    if (formSelection.id !== null) resolved.form = formSelection.id;
+    let seated;
+    try {
+      seated = seatedEvents(
+        mass, properRows,
+        adaptedRequest, input.structure, ordinary, 'day',
+        Seating.predicateFacts({
+          settled: branch.settled, weekday: derived.weekday,
+          season: derived.season, nature: branch.winner && branch.winner.nature,
+          date: derived.date,
+          office: {settled: branch.settled, winner: branch.winner, formulary: readable.key, standing: readable.state, weekday: derived.weekday},
+          anchors: derived.liturgicalYear && derived.liturgicalYear.anchors || null,
+          appointments: formularyAppointments(mass, formSelection.form, branch.winner)
+        }), {date: derived.date, season: derived.season, formId: formSelection.id || 'main', conditionFacts: input.conditionFacts, usageContext: {
+          calendar: derived.calendar, entrance: request.entrance, branch: branch, readable: readable,
+          mass: mass, formId: formSelection.id || 'main'
+        }}, input.ordinary
+      );
+    } catch (error) {
+      const source = presentationAppointmentSource(error, request, presentSourceGap);
+      return unresolvedDayResult(request, derived.calendar, derived.date, branch, choices, { resolved, source });
+    }
     let events = withOrationGroups(
       seated.events, branch, readable, mass, adaptedRequest, input.structure, null, {
         season: derived.season, properRows: dedicationSelection ? properRows : null,
@@ -2442,10 +2504,7 @@
     assertExplicitWitnesses(events, adaptedRequest, input.structure);
     const januaryPrayers = Model && Model.januaryWeekdayPrayers({mass: mass, derived: derived, branch: branch});
     if (januaryPrayers) events = Model.seatJanuaryPrayers(events, januaryPrayers);
-    const resolved = {
-      edition: request.edition.id, formulary: mass.key, standing: readable.state
-    };
-    if (formSelection.id !== null) resolved.form = formSelection.id;
+    const textGap = presentSourceGap && unavailableFormularyText(mass, frame, events);
     return {
       entrance: 'day',
       request: request,
@@ -2461,6 +2520,7 @@
         lectionary: lectionary
       },
       resolved: resolved,
+      ...(textGap ? {formularyGap: textGap} : {}),
       ...(orationSelection ? {orationSelection: orationSelection} : {}),
       ...(dedicationSelection ? {dedicationSelection: dedicationSelection} : {}),
       ...(januaryPrayers ? {januaryPrayers: januaryPrayers} : {}),
@@ -3024,7 +3084,7 @@
     });
   }
 
-  function adaptPropers(input) {
+  function adaptPropers(input, presentSourceGap) {
     const request = input.request;
     const checked = Contract.validateReaderState(request);
     if (!checked.ok || request.entrance !== 'propers') throw new Error('invalid Propers reader state');
@@ -3082,12 +3142,6 @@
     }
     const ordinary = wantsOrdinary && frame.applicability === 'full'
       ? input.ordinary : null;
-    const seated = seatedEvents(
-      mass, formSelection.rows, request, input.structure, ordinary, 'propers',
-      Seating.predicateFacts({
-        appointments: formularyAppointments(mass, formSelection.form, null)
-      }), {conditionFacts: input.conditionFacts, formId: formSelection.id || 'main'}, input.ordinary
-    );
     const relation = mass.oration_relation;
     if (relation && (Object.keys(relation).sort().join(',') !== 'companion,host,locus,scope,slots' ||
         relation.scope !== 'dated-mass-of-office' ||
@@ -3102,6 +3156,26 @@
         JSON.stringify(relation.slots) !== JSON.stringify(['Collect', 'Secret', 'Postcommunion']))) {
       throw new Error('invalid source-qualified inseparable oration relation');
     }
+    const resolved = {
+      edition: request.edition.id, formulary: mass.key, type: mass.kind || null
+    };
+    if (formSelection.id !== null) resolved.form = formSelection.id;
+    if (request.alternative) resolved.alternative = request.alternative.id;
+    let seated;
+    try {
+      seated = seatedEvents(
+        mass, formSelection.rows, request, input.structure, ordinary, 'propers',
+        Seating.predicateFacts({
+          appointments: formularyAppointments(mass, formSelection.form, null)
+        }), {conditionFacts: input.conditionFacts, formId: formSelection.id || 'main'}, input.ordinary
+      );
+    } catch (error) {
+      const source = presentationAppointmentSource(error, request, presentSourceGap);
+      return Object.assign({
+        entrance: 'propers', request: request, calendarResult: null, events: [],
+        unresolvedChoices: request.unresolvedChoices || [], ordinaryUnresolved: []
+      }, sourceApplicabilityGap(resolved, source));
+    }
     let events = relation ? seated.events.map(function (event) {
       if (event.kind !== 'proper' || relation.slots.indexOf(event.editionSlotLabel) < 0) return event;
       return Object.assign({}, event, {orationContext: {
@@ -3111,16 +3185,13 @@
     }) : seated.events;
     events = withProperRiteExecution(events, request, input.structure);
     assertExplicitWitnesses(events, request, input.structure);
-    const resolved = {
-      edition: request.edition.id, formulary: mass.key, type: mass.kind || null
-    };
-    if (formSelection.id !== null) resolved.form = formSelection.id;
-    if (request.alternative) resolved.alternative = request.alternative.id;
+    const textGap = presentSourceGap && unavailableFormularyText(mass, frame, events);
     return {
       entrance: 'propers',
       request: request,
       calendarResult: null,
       resolved: resolved,
+      ...(textGap ? {formularyGap: textGap} : {}),
       events: events,
       ...(nameExecutionCoverage(events).occurrences ? {nameExecutionCoverage: nameExecutionCoverage(events)} : {}),
       ...(executionSourceCoverage(events).petitions ? {executionSourceCoverage: executionSourceCoverage(events)} : {}),
@@ -3904,7 +3975,9 @@
     validationContext: validationContext,
     dayBranchRequest: dayBranchRequest,
     adaptDay: adaptDay,
+    adaptDayReading: function (input) { return adaptDay(input, true); },
     adaptPropers: adaptPropers,
+    adaptPropersReading: function (input) { return adaptPropers(input, true); },
     adaptCli: adaptCli
   });
 }));

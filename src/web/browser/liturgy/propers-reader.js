@@ -896,6 +896,12 @@
     reading.setAttribute('aria-busy', 'false');
     readerShell.setContents(contents);
 
+    setResultHeading(result, mass, bible, uncompiled);
+    return { semanticIds: semanticIds };
+  }
+
+  function setResultHeading(result, mass, bible, uncompiled) {
+    const state = runtime.normalized.state;
     const missal = missalRow(state.edition.id);
     const group = groupRow(state.formulary.type);
     const selectedForm = formRow(mass, result.resolved && result.resolved.form);
@@ -911,7 +917,7 @@
       T.languageName(state.languages.orations) + ' orations',
       state.requestedMode === 'missal' && state.languages.ordinary &&
         T.languageName(state.languages.ordinary) + ' Ordinary',
-      selectedForm && 'Form: ' + (selectedForm.name || selectedForm.id),
+      selectedForm && 'Form: ' + window.TriptychSourceChoiceControls.dayFormLabel(selectedForm),
       cycle
     ].filter(Boolean).join(' · ');
     setSourceContext([
@@ -938,11 +944,10 @@
     }
     document.title = [
       mass.name || mass.key,
-      selectedForm && (selectedForm.name || selectedForm.id),
+      selectedForm && window.TriptychSourceChoiceControls.dayFormLabel(selectedForm),
       state.requestedMode === 'missal' ? 'Missal' :
         (state.requestedMode === 'study' ? 'Study' : 'Propers'), 'Triptych'
     ].filter(Boolean).join(' — ');
-    return { semanticIds: semanticIds };
   }
 
   function placeholder(select, label) {
@@ -1032,7 +1037,7 @@
         state && state.requestedMode === 'compare' || forms.length < 2 ||
         !forms.some(function (row) { return row.id === selected; })) return;
     T.fillSelect(massFormSelect, forms.map(function (row) {
-      return { value: row.id, label: row.name || row.id };
+      return { value: row.id, label: window.TriptychSourceChoiceControls.dayFormLabel(row) };
     }));
     massFormSelect.value = selected;
     massFormField.hidden = false;
@@ -1253,7 +1258,7 @@
       ['Missal qualification', missal?.qualification],
       ['Formulary type', state.formulary && groupRow(state.formulary.type)?.label],
       ['Formulary', runtime.mass?.name || runtime.mass?.key],
-      ['Form', selectedForm?.name || selectedForm?.id ||
+      ['Form', selectedForm ? window.TriptychSourceChoiceControls.dayFormLabel(selectedForm) :
         ((runtime.mass?.forms || []).length > 1 ? 'Choice required' : null)],
       ['Bible', bible?.label || state.bible.id],
       ['Orations', T.languageName(state.languages.orations)],
@@ -1514,7 +1519,7 @@
 
       let result;
       try {
-        result = Adapters.adaptPropers({
+        result = Adapters.adaptPropersReading({
           request: normalized.state,
           structure: prepared.structure,
           ordinary: prepared.ordinary
@@ -1535,16 +1540,20 @@
       const hasUnresolvedForm = (result.unresolvedChoices || []).some(function (row) {
         return row && typeof row.id === 'string' && row.id.indexOf('proper-form:') === 0;
       });
-      if (hasUnresolvedForm) {
+      if (hasUnresolvedForm || result.formularyGap) {
         if (eventLocation(location)) {
           renderFailure([{
             code: 'invalid-semantic-location', path: 'location',
-            message: 'the explicit location is absent because this form choice is unresolved'
+            message: 'the explicit location is absent from this unresolved formulary'
           }]);
           return;
         }
         canonicalize(normalized, location, pendingLocationSet);
-        if (!unresolvedFormChoice(result, mass)) {
+        if (result.formularyGap) {
+          const section = window.TriptychSourceChoiceControls.formularyGapSection(T, result, mass, 'formulary-gap');
+          replaceReading(section);
+          setResultHeading(result, mass, bibleRow(normalized.state.bible.id), null);
+        } else if (!unresolvedFormChoice(result, mass)) {
           throw new Error('the unresolved form choice could not be presented');
         }
         runtime.outcome = 'unresolved';

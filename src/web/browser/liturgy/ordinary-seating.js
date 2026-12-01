@@ -22,6 +22,22 @@
     return file.variants || [];
   }
 
+  function availableVariantGroups(file, results) {
+    const groups = variantGroupsOf(file);
+    if (!results || !results.length) return groups;
+    const elements = (file.sections || []).flatMap(section => section.elements || []);
+    const byId = new Map(elements.map(element => ['ordinary-element/' + element.key, element]));
+    const appointments = results.map(result => new Set((result?.events || []).flatMap(event =>
+      (byId.get(event.id)?.conditions || []).filter(row => row.kind === 'appointed' && !row.or_unappointed)
+        .map(row => row.variable))));
+    return groups.filter(group => {
+      const owners = elements.filter(element => (element.alternatives || []).some(row => row.group === group.group) ||
+        (group.options || []).some(row => row.id === element.variant));
+      return !owners.length || appointments.some(appointed => owners.some(element =>
+        !(element.conditions || []).some(row => row.kind === 'unappointed' && appointed.has(row.variable))));
+    });
+  }
+
   function variantGroupOf(file) {
     return variantGroupsOf(file)[0] || null;
   }
@@ -1052,7 +1068,7 @@
       }
       const foreignRelation = relation.source_edition !== supplied.calendar;
       if (foreignRelation && !staticMarkers) {
-        throw new Error('unsupported foreign-source path applicability from ' + relation.source_edition + ' in ' + supplied.calendar);
+        throw foreignApplicabilityError('path', relation.source_edition, supplied.calendar, relation.basis);
       }
       const id = relation.form_id + '/' + relation.id;
       if (relationIds.has(id) || groups.has(id)) throw new Error('source relation id repeats or collides with an actual Proper group');
@@ -1247,11 +1263,17 @@
     return marker;
   }
 
+  function foreignApplicabilityError(type, source, target, basis) {
+    const error = new Error('unsupported foreign-source ' + type + ' applicability from ' + source +
+      ' in ' + target + '; source condition remains unresolved: ' + basis);
+    error.appointmentApplicability = {source, target, basis};
+    return error;
+  }
+
   function assertSupportedAppointmentApplicability(proper, calendar) {
     const marker = appointmentApplicabilityOf(proper, calendar);
     if (!marker) return;
-    throw new Error('unsupported foreign-source Proper applicability from ' + marker.source_edition +
-      ' in ' + marker.target_edition + '; source condition remains unresolved: ' + marker.basis);
+    throw foreignApplicabilityError('Proper', marker.source_edition, marker.target_edition, marker.basis);
   }
 
   /** Project only positive canonical owner tuples; never resolve a calendar. */
@@ -2228,6 +2250,7 @@
 
   return {
     variantGroupsOf: variantGroupsOf,
+    availableVariantGroups: availableVariantGroups,
     variantGroupOf: variantGroupOf,
     chosenOption: chosenOption,
     selectionMap: selectionMap,
