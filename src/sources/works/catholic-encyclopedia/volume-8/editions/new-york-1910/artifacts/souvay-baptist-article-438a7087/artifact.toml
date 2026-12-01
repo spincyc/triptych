@@ -1,0 +1,20 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.catholic-encyclopedia.volume-8.new-york-1910.souvay-baptist-article-438a7087"
+edition_id = "edition.catholic-encyclopedia.volume-8.new-york-1910"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "The volume was published at New York by Robert Appleton in 1910. Only the historical article, including its historical bibliography, is reproduced under the Catholic Encyclopedia article rights inventory. The modern website wrapper is excluded."
+rights_jurisdiction = "United States"
+source_url = "https://www.newadvent.org/cathen/08486b.htm"
+provenance = "Extracted directly from the measured HTML and compared with the source at the two paragraphs on the embassy."
+retrieved = "2026-12-01"
+sha256 = "438a70873e21ceb0bd784d45b5e5e30dd4226fa011c80331be766cdc8974a73b"
+byte_size = 34394
+indexable = true
+path = "src/sources/works/catholic-encyclopedia/volume-8/editions/new-york-1910/artifacts/souvay-baptist-article-438a7087/article.txt"
+encoding = "utf-8"
+derived_from = "artifact.catholic-encyclopedia.volume-8.new-york-1910.newadvent-08486b-00c35f38"
+transformation = "Read the H1 heading, its sibling article paragraphs and the Sources block. Exclude the support solicitation, advertisement containers and About this page apparatus. Preserve text node spacing, normalize whitespace within each paragraph, separate paragraphs by a blank line and terminate with LF."
