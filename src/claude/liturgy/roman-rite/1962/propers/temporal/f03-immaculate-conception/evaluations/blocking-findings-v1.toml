@@ -1,0 +1,277 @@
+# Blocking findings standing against this publication, the
+# verdicts its evaluation lanes reached, and the observations
+# they recorded outside their own criteria. Written by tpt after
+# each evaluation of this leaf.
+#
+# One record, several stages. Every entry names the stage that
+# raised it, [[stages]] says what each stage last said, and an
+# evaluation replaces its own stage's entries and leaves every
+# other stage's alone -- so what the content evaluation found
+# still stands here after the synthesis evaluation has spoken. A
+# stage that looked and found nothing leaves an empty list
+# rather than no entry: "evaluated, nothing stands" and
+# "nobody has looked" are different facts, per stage.
+#
+# The keys directly below these comments describe the write that
+# last touched this file, and count every stage's entries
+# together. They are its summary line. What a given stage found
+# is in that stage's [[stages]] entry and in the entries naming
+# it -- reading the top-level stage as the record's one stage is
+# the mistake this schema exists to stop.
+#
+# It exists because a run's own results live under build/, which
+# is ignored, which `make clean` and `wt tidy` delete without
+# asking, and which nothing preserves between productions.
+#
+# Nothing reads this back into a run. Carrying findings from one
+# production into the next wants doing where the run's identity
+# can cover it -- a committed record, or this file's hash in the
+# run id and the acceptance audit -- and until then this is a
+# record for people.
+#
+# Escalations -- defects in artifacts no stage of the run may
+# write: guidance, the source library, the tools, the workflow --
+# are written here too, from the run's whole ledger, so that the
+# decision they ask of a maintainer outlives the run directory.
+#
+# Accepted findings are true defects a lane judged not worth a
+# repair round, with the reason it judged so. Advisories are
+# defects that did not merit blocking. Both are here because a
+# verdict that dies with the run is met again by the next cold
+# read as though nobody had ever weighed it, and weighed again --
+# which is how a document in good shape spends a whole iteration
+# budget. A later evaluation reads these before it raises.
+
+standing_findings_schema = 4
+record_type = "standing-blocking-findings"
+document = "liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"
+provider = "claude"
+run_id = "fd80daa91a9048d8"
+workflow = "proper-study"
+workflow_version = 20
+stage = "homily-review"
+iteration = 1
+disposition = "PASS"
+standing = 0
+accepted_count = 0
+advisory_count = 17
+observation_count = 7
+
+[[stages]]
+stage = "homily-review"
+iteration = 1
+disposition = "PASS"
+run_id = "fd80daa91a9048d8"
+workflow = "proper-study"
+workflow_version = 20
+standing = 0
+accepted_count = 0
+advisory_count = 3
+observation_count = 0
+
+[[stages]]
+stage = "research-review"
+iteration = 3
+disposition = "PASS"
+run_id = "fd80daa91a9048d8"
+workflow = "proper-study"
+workflow_version = 20
+standing = 0
+accepted_count = 0
+advisory_count = 3
+observation_count = 5
+
+[[stages]]
+stage = "study-review"
+iteration = 2
+disposition = "PASS"
+run_id = "fd80daa91a9048d8"
+workflow = "proper-study"
+workflow_version = 20
+standing = 0
+accepted_count = 0
+advisory_count = 6
+observation_count = 1
+
+[[stages]]
+stage = "synthesis-review"
+iteration = 1
+disposition = "PASS"
+run_id = "fd80daa91a9048d8"
+workflow = "proper-study"
+workflow_version = 20
+standing = 0
+accepted_count = 0
+advisory_count = 5
+observation_count = 1
+
+[[advisories]]
+stage = "homily-review"
+id = "HOM-006"
+severity = "advisory"
+location = "sections/homily/10-homily.tex line 97 with line 101 (the Lesson: 'The Lesson took us back ...' and 'The next chapter of Proverbs begins'); lines 75-78 (Pius IX: 'he named its cause with the title on which Thomas's objection turned')"
+problem = "There are two places where a listener who hears the speech once cannot recover what is meant. (1) The Lesson is announced as Lectio libri Sapientiae (propers/verified.md item 4), and Lasance p. 851 prints 'Lesson from the Book of Wisdom', but the text is Prov 8:22-35. The speech never says that the Lesson comes from Proverbs. Line 98 says 'Wisdom speaks in it', and line 101 says 'The next chapter of Proverbs begins'. An assembly that heard the Lesson announced as from the Book of Wisdom cannot tell which book's next chapter is meant. Yet the step to Augustine's house of Wisdom depends on hearing Prov 9:1 as what follows the Lesson. (2) Lines 75-78 put five things into one sentence: the definition; 'its cause', whose antecedent is grammatically 'the doctrine' and not her preservation; the title; Thomas's objection; and the quotation that resolves them. The listener has to hold 'the title on which Thomas's objection turned' until after the colon to learn that the title is Saviour. Each problem occurs once, and the argument survives both, so this is advisory."
+required_result = "(1) Name the book where the Lesson is introduced, for example at line 97: 'The Lesson, from the eighth chapter of Proverbs, took us back before Mary's conception, before the world itself.' (2) Name the title before the quotation, in one plain clause, for example: 'When Pope Pius IX defined the doctrine, he gave Christ the title Thomas had been defending: she was preserved \"in virtue of the merits of Jesus Christ, the Saviour of mankind.\"' If the spoken word count changes, update it and the pace in the note and in research/production-review.md."
+
+[[advisories]]
+stage = "homily-review"
+id = "HOM-007"
+severity = "advisory"
+location = "sections/homily/90-note.tex lines 128-132 (Schuster, pp. 304-305: '... the privilege,'' quoted'), read against the note's convention at lines 78-80 and sections/homily/10-homily.tex lines 130-131; line 145 (References: 'PL~15')"
+problem = "There are two small inaccuracies in the apparatus. (1) The note says at lines 78-80 that each source is listed 'with the translation the speech uses', and it labels each item by how the speech gives it. The Augustine entry, for example, prints Dods's words and marks them 'paraphrased', because the speech tells them in its own words. The Schuster entry prints his sentence on the Secret, 'represents the price at which Jesus bought for his Blessed Mother the privilege' (vol. III p. 304, registered 1927 text), and marks it 'quoted'. The speech does not quote that sentence. It draws the link in its own words ('The victim is the Son whose death, foreseen, preserved his mother at her conception'), as the note's own Connections paragraph says (line 70: 'follows Schuster on the Secret'). (2) 'PL 15' in the Ambrose reference is the homily's only use of the abbreviation, and it is never expanded. The editorial standard asks that an unfamiliar abbreviation be expanded on first use in every independent edition, and SYN-007 raised the same point for the concise study. Each is a single instance in the apparatus, so this is advisory."
+required_result = "(1) Replace 'quoted' with a label that says what the speech does, for example: '... the privilege,\" which the speech follows in its own words.' (2) Expand the abbreviation, for example 'Patrologia Latina 15, Migne Latin text'."
+
+[[advisories]]
+stage = "homily-review"
+id = "HOM-008"
+severity = "advisory"
+location = "sections/20-preserved-by-the-foreseen-death.tex lines 17-20 ('Mary was troubled, he says, quia benedictionis novam formulam mirabatur ...'); sections/concise/10-commentary.tex lines 20-24 ('stops at the moment Mary is troubled. She was troubled, he says, quia ...'); reported in research/production-review.md, derive-homily iteration 1, 'Upstream defect reported, not repaired'"
+problem = "Both studies give Ambrose's clause as his reason that Mary was troubled. In the registered Migne text of Expositio evangelii secundum Lucam (artifact wikisource-liber-ii-4084596e, liber-02.wiki lines 25-28), Ambrose gives her fear another cause and puts the clause elsewhere. He puts her fear down to a virgin's modesty (II.8: 'Trepidare virginum est ... Maria etiam salutationem angeli verebatur'). Then, on the lemma 'Erat tamen, inquit, cogitans, qualis esset haec salutatio', he says that she pondered 'cum verecundia, quia pavebat: cum prudentia, quia benedictionis novam formulam mirabatur' (II.9): with modesty because she was afraid, and with prudence because she wondered at the new form of blessing. The studies' Latin and English of the clause are accurate. Only the frame is wrong: it attaches the clause to the first half of Lk 1:29, her trouble, instead of the second, her pondering. The homily now credits Ambrose correctly (10-homily.tex lines 31-34), so the speech and both studies now say different things about the same sentence of Ambrose. The derive-homily stage reported the defect for this review, and the iteration-0 homily review recorded it as an observation. It is advisory for three reasons. The substance the studies draw from Ambrose, a grace kept for Mary alone and given that she might be filled with the Author of grace, is unaffected. The error is one clause in each accepted study. And it lies outside this review's scope, with nothing new making it true now."
+required_result = "When the studies are next revised, attach the clause to her pondering. In the expansive study, for example: 'St Ambrose, expounding St Luke, stops at the angel's greeting. Mary asked herself what the greeting could be, and she did so with prudence, he says, quia benedictionis novam formulam mirabatur ..., \"because she wondered at the new form of blessing ...\"' In the concise study, for example: 'St Ambrose, expounding St Luke, stops where Mary asks herself what the greeting can be. She pondered it with prudence, he says, quia ...' Record the change in research/production-review.md."
+
+[[advisories]]
+stage = "research-review"
+id = "RES-015"
+severity = "advisory"
+location = "research/scope.md 4.6, the 'Three discourses on the Annunciation' entry (lines 784-795); research/source-bindings.toml binding 65 loci (lines 821-823); research/source-dispositions.toml rows pseudo-gregory-thaumaturgus-annunciation-homily-1, -2 and -3 (from line 1130; the homily-1 reason at line 1164)."
+problem = "The bindings and dispositions say the three pseudonymous homilies were read only at the search hits. For the First Homily that is line 5584, note [475], and its row says 'Read at the citation of the angel's greeting only'; for the Second, lines 6081 and 6140-6148; for the Third, lines 6334 and 6395-6410. Scope 4.6 quotes each of them from outside those loci (ANF 6 CCEL text): 'with her was laid up the full treasure of grace' (lines 5651-5652), 'a pure, and immaculate, and stainless image' (line 5910) and 'thou stainless mother of the Bridegroom' (line 6472). The quotations are accurate, so more was read than the records state. The same stretch of the Second Homily (lines 5940-5946) has the angel say that God 'has selected thee as the holy one and the wholly fair … since of all the race of man thou art by birth the holy one, and the more honourable, and the purer, and the more pious than any other'. Scope 4.6 sums up the homilies' purity language as 'that of virginity and virtue; none speaks of her conception'. The second clause stands. The first leaves out holiness 'by birth' and 'wholly fair'. In the newly searched volumes these are the words nearest to the Alleluia's Tota pulchra and to the question of 6.2, when her holiness began. The homilies carry nothing, so no reading is affected."
+required_result = "Extend binding 65's loci and the three disposition rows to the lines actually read, at least 5648-5656, 5905-5915, 5936-5948 and 6468-6474, and correct the First Homily's 'at the citation of the angel's greeting only'. In scope 4.6, quote the Second Homily's 'the holy one and the wholly fair … by birth the holy one … purer … than any other' with its line. State that it speaks of her birth, not her conception, and cites no verse of the Canticle."
+
+[[advisories]]
+stage = "research-review"
+id = "RES-016"
+severity = "advisory"
+location = "research/scope.md section 8: the heading of the iteration-3 item (line 1423), the table's 'Cant 4 (any verse)' row (line 1444) and the bound after the range check (lines 1467-1477); section 4 opening (lines 243-257); section 13, third bound (lines 1724-1735); research/source-bindings.toml binding 62 context (line 795) and binding 67 context (line 853)."
+problem = "(1) Section 13 says 'The NPNF and ANF English texts were searched … in iteration 2 the 58 held …; in iteration 3 the other ten volumes'. Section 8 heads the ten 'The ten volumes not then held as tracked text'. Six volumes of the same 38-volume set are neither held nor named: ANF 2, 8 and 10 and NPNF series 1 vols. 3, 4 and 9. The library has no work record for any of them. The volume lists are exact, so nothing is claimed for these six. But 'the other ten' reads as the rest of the set, and the omission is not stated where a later researcher would look for it. I fetched the six CCEL texts into my scratch and ran the record's queries on them. Nothing bears on the record: no citation or words of Cant 4:7, Isa 61:10, Ps 86:3, Lk 1:49 or Jdt 13:23/15:10 there is a Father's reading. ANF 8's 'honour of our people' is the Acts of Pilate, and ANF 10 is the index volume. No negative result changes. (2) The 'Cant 4 (any verse)' row says Tertullian on Cant 4:8 (Against Marcion IV.11) is among its 16 hits. He is not. His note prints 'Song of Sol. iv. 8' (ANF 3 line 34310), which the Cant citation queries do not match; the Isa 61:10 query found him at the same passage. Binding 62 says the same. That the Cant queries miss the 'Song of Sol.' form is not stated anywhere. I ran that form over all 68 texts and found only two notes, both Cant 4:8 (ANF 3 line 34310; NPNF II/10 line 26401), so the Cant 4:7 negative stands. (3) Binding 67 lists ANF 4's hits as Prov 8 and Lk 1:26-27 only. The Cant 4 row's 16 hits also include ANF 4 line 1074, an editor's note comparing Tertullian's 'unsealer' with Cant 4:12."
+required_result = "In sections 4, 8 and 13, name ANF 2, 8 and 10 and NPNF series 1 vols. 3, 4 and 9 as not held and not searched, and change 'the other ten volumes' to 'ten further volumes'. In the Cant 4 row and binding 62, say that the Isa 61:10 query found Tertullian on 4:8. State that the Cant citation queries do not match the 'Song of Sol.' form, and either record a run of that form or list the gap among what the search cannot reach. Add the ANF 4 Cant 4:12 note (line 1074) to binding 67's list of hits."
+
+[[advisories]]
+stage = "research-review"
+id = "RES-017"
+severity = "advisory"
+location = "research/source-dispositions.toml row jerome-epistula-54-3 (from line 1012); research/scope.md 4.5, 'Jerome, three expositions of the verse' (line 619), and the 4.0 Alleluia row (line 271); research/interpretations.md Reading C, Four senses, Moral (lines 602-605)."
+problem = "The row for Jerome's Ep. 54.3 gives relationship and disposition 'not-commentary', and its reason says 'it expounds neither'. The file's own legend reserves 'not-commentary' for liturgical text, Bible text, translation control, a dated Ordo, liturgical history, systematic or magisterial doctrine, a locating aid or a zero-hit search. A Father's application of an appointed verse is none of these. Scope 4.5 counts the same locus among Jerome's 'three expositions of the verse'. Reading C's moral sense rests on it: the soul that seeks no outward adorning 'hears \"thou art all fair\" (Jerome, Ep. 54.3)'. The parallel Ambrose locus, De virginibus I.7.38 on the virgin soul, is deferred as commentary (scope 5.1). As the records stand, a Father's reading of Cant 4:7 that the study uses leaves the Catena queue under a label the legend does not admit, and the three records disagree on what it is."
+required_result = "Make the three records agree. One way: dispose of Ep. 54.3 as deferred, with relationship 'direct-exegesis' or 'analogue', its Cant 4:7 extent and concrete missing criteria (constituent-segment, passage-record, natural-excerpt-boundary, harvest-alias-group), as De virginibus I.7.38 is. The other: keep 'not-commentary', explain in the row's reason why a Father's passing application belongs to that class, and call the locus a passing application, not an exposition, in scope 4.5."
+
+[[advisories]]
+stage = "study-review"
+id = "STU-008"
+severity = "advisory"
+location = "sections/05-appointed-texts.tex line 120 (Lesson); propers/verified.md line 235"
+problem = "Unchanged since iterations 0 and 1. The study's Lesson reads 'cum fíliis hóminum' and 'Nunc ergo, fílii', but the verified record reads 'filiis' and 'filii' without accents. The same record accents 'Fílio' and 'Fílii' in the Collect. The 1962 facsimile (cmaa-facsimile-pdf) is registered with storage = remote and no payload is held, so this review cannot settle which form the print has. No held witness of the Lesson (the Mame four-propers collation does not include it) decides it either."
+required_result = "Check both words against the 1962 page image (p. 437), and make the study and propers/verified.md agree with the print."
+
+[[advisories]]
+stage = "study-review"
+id = "STU-016"
+severity = "advisory"
+location = "sections/20-preserved-by-the-foreseen-death.tex lines 206-214 and the fourSenses block, lines 216-237; research/interpretations.md lines 222-223 (Reading A); proper-components.toml, the preserved-by-the-foreseen-death lane's element_keys; research/production-review.md line 27"
+problem = "Since the STU-011(4) repair, the first interpretation names only the Collect and the Secret of the Advent feria (lines 206-211). The feria Postcommunion, Repléti cibo spirituális alimóniæ, asks to be taught terréna despícere et amáre cæléstia. It appears nowhere in section 20, its four senses included. Yet the lane declares commemoration-postcommunion among its element_keys. research/interpretations.md gives it a role in Reading A, marked editorial: 'the moral end of the cleansing asked'. production-review.md (line 27) says each interpretation touches all fourteen texts. The second and third interpretations each give it a clause (30 lines 172-173; 40 lines 179-180 and 208). The profile wants a text an interpretation touches lightly to get a clause, and this one gets none. The interpretation still deals with the feria commemoration through its other two orations, and no reader is misled, so this is advisory."
+required_result = "Add one clause in section 20 that says what the feria Postcommunion asks and, in the study's own voice, what this interpretation takes from it. For example, after line 211: 'Their Postcommunion asks that the sacrament teach us terréna despícere et amáre cæléstia, \"to despise earthly things and love heavenly ones\": the cleanness asked in the Collect has that love for its end.' Alternatively, end the Moral sense with: '... and ask, with the feria's Postcommunion, to be taught to love heavenly things.' Record the change in research/production-review.md."
+
+[[advisories]]
+stage = "study-review"
+id = "STU-017"
+severity = "advisory"
+location = "sections/40-all-fair-bride-and-city.tex lines 122-126 and 185-190, with sections/10-each-element.tex lines 195-199; 40 lines 151-155, with 10 lines 173-177; sections/30-wisdoms-dwelling-prepared.tex lines 113-116 and 119-123, with 10 lines 143-151; 30 lines 84-85; 40 lines 24-26"
+problem = "Several quotations are printed twice, and two sentences paraphrase a quotation the reader has just read. (1) Schuster's sentence on the Alleluia, 'This Spouse, as St Paul explains, is the Church, but the liturgy applies the verse to the Blessed Virgin, as being the most sublime example of the holiness which adorns the mystic Bride of the Saviour' (p. 303), is printed whole at 10 lines 196-199 and again at 40 lines 123-126. Its last clause appears a third time at 40 lines 189-190. That closing paragraph (40 lines 185-190) also restates the section's opening (lines 8-10: the Fathers read these images of the Church; the Mass gives them to Mary) and Ambrose's type (lines 17-26), so the interpretation ends on a summary of itself before its four senses. (2) Jerome's 'a type of the Church which cuts off the head of the devil' (Ep. 79.10) and Schuster's 'one of the most beautiful types of Mary' are printed at 10 lines 173-176 and again at 40 lines 153-155. (3) The Ineffabilis Deus passage 'to apply to the origin of that Virgin, which was preordained by one and the same decree with the incarnation of the Divine Wisdom' appears at 10 lines 146-148 and 30 lines 114-116. Schuster's 'is to be understood in a literal sense of the Everlasting Wisdom' appears at 10 lines 148-150 and 30 lines 122-123. (4) 30 lines 84-85 ('the Founder prepares the place of his own birth, as he made the woman of whom he would be born') and 40 lines 24-26 paraphrase the Augustine and Ambrose sentences quoted just before them. Each instance is short, and the interpretations reuse their evidence for arguments of their own. This is the same class as the glosses STU-015 listed and is advisory for the same reason. The settled practice of quoting Ambrose's 'Author of grace' once in each interpretation that reasons from it is not part of this finding."
+required_result = "Print each quotation in one place and refer to it elsewhere without printing it again. Cut the paraphrases that only repeat. Rewrites: (a) 40 lines 185-190: end the paragraph at '\"the virgin's name was Mary.\"' and delete 'Ambrose makes her the type of the Church as the Virgin espoused; Schuster calls her \"the most sublime example of the holiness which adorns the mystic Bride.\"' (b) 10 lines 195-199: 'Schuster, on the Alleluia, reads the bride as the Church and says that the liturgy applies the verse to the Blessed Virgin (p. 303).' That leaves the full quotation at 40 lines 122-126, where the argument uses it. (c) 40 lines 153-155: 'Jerome and Schuster read Judith as a type, of the Church and of Mary (Ep. 79.10; p. 303).' (d) 30 lines 84-85: delete the sentence 'The mother is named as a likeness for the city: the Founder prepares the place of his own birth, as he made the woman of whom he would be born.'"
+
+[[advisories]]
+stage = "study-review"
+id = "STU-018"
+severity = "advisory"
+location = "sections/40-all-fair-bride-and-city.tex lines 11-13"
+problem = "'St Ambrose supplies the link the other Fathers do not: the Virgin of the Gospel is, in his word, the type of the Church.' The study itself quotes Augustine setting the mother and the city side by side: 'As He created a mother of whom He would be born, so He founded a city in which He would be born' (Enarr. 86.6, 30 lines 80-85). It also quotes him making the Virgin's womb the Bridegroom's chamber (30 lines 138-144; 40 lines 181-183). The comparison table lists 'Augustine on the mother and the city' (60 lines 47-48). So a reader who has just read section 30 is told that no Father but Ambrose joins Mary to the Church's images. What Ambrose alone among the Fathers cited does is call her the Church's type."
+required_result = "Narrow the sentence to what Ambrose alone says. For example: 'Of the Fathers cited here, St Ambrose alone calls the Virgin of the Gospel the type of the Church.'"
+
+[[advisories]]
+stage = "study-review"
+id = "STU-019"
+severity = "advisory"
+location = "sections/20-preserved-by-the-foreseen-death.tex lines 181-183"
+problem = "The study prints: the newly baptized, who \"shall keep holy-day, clothed in the garment of salvation, even Jesus Christ\" (Catecheses XIX.10). The held NPNF II/7 text (Catechetical Lecture XIX.10, source.txt lines 20689-20696) reads 'but thou shalt keep holy-day, clothed in the garment of salvation, even Jesus Christ'. To fit its third-person sentence, the study changes 'shalt' to 'shall' inside the quotation marks. The sense is unchanged."
+required_result = "Keep inside the quotation marks only words Cyril wrote. For example: 'St Cyril of Jerusalem tells the newly baptized that they will \"keep holy-day, clothed in the garment of salvation, even Jesus Christ\" (Catecheses XIX.10).'"
+
+[[advisories]]
+stage = "study-review"
+id = "STU-020"
+severity = "advisory"
+location = "sections/40-all-fair-bride-and-city.tex lines 113-114 and 122-123; sections/30-wisdoms-dwelling-prepared.tex lines 125-137"
+problem = "Three isolated register points. (1) 40 lines 122-123: 'Schuster states the step the chant takes' credits the chant with the inference. The chant sings the verse with Mary's name and originális; it is Schuster who says the liturgy applies the verse to her. (2) 40 lines 113-114: 'What the two Fathers give is the image and its subject' has the Fathers handing material to the study, the same form STU-012 removed at lines 69-74. (3) 30 lines 125-137 opens with 'The two senses stand together without merging', a sentence that announces what the next two sentences show. The passage then marks the same inference five times in thirteen lines: 'are heard of' (126), 'is also heard of' (129), 'On this interpretation' (132), 'may be heard as' (136) and 'can be heard the same way' (137). Each instance is local, so this is advisory."
+required_result = "Rewrites. (1) 40 lines 122-123: 'Schuster, on the Alleluia, writes:' (or remove it with STU-017). (2) 40 lines 113-114: 'Ambrose and Jerome read the bride all fair as the Church, made spotless by Christ; Jerome holds that she is wholly so only at the end.' (3) 30 lines 125-137: 'In the literal sense the speaker is Wisdom, the Son. Read on this feast, the words are applied also to the one in whom he would dwell: Ego iam concépta eram, \"I was already conceived,\" is first the Son's word about his eternal origin, and today it is said also of his mother's conception, prepared in the same counsel and for his sake. The preparing, in this interpretation, was the work of the grace the Secret names ... The Alleluia's Tota pulchra es, \"thou art all fair,\" then praises a house made fit for its Dweller, and the Introit's bride \"adorned with her jewels\" is that house adorned.'"
+
+[[advisories]]
+stage = "synthesis-review"
+id = "SYN-005"
+severity = "advisory"
+location = "sections/concise/10-commentary.tex lines 164-168 ('Whose voice speaks in the Lesson, and what house', Athanasius paragraph): 'And the words \"before He made the earth\" and \"before the mountains were settled\" mean that this grace \"had been prepared even before we came into being, nay, before the foundation of the world\" (II.75).'"
+problem = "In the concise, 'this grace' has no antecedent. In Athanasius (Orationes contra Arianos II.75; held NPNF II/4 text, lines 58628-58639) it is 'the grace which came to us from the Saviour', the economy of our salvation prepared in the Word. The expansive study keeps that antecedent (sections/30-wisdoms-dwelling-prepared.tex lines 42-44). In the concise, the sentence before this one is about the body the Word took from Mary, and the previous subsection is about Mary's singular grace. A reader can therefore take 'this grace' as hers and hear Athanasius say that her grace was prepared before the foundation of the world. That is the Church's step, which lines 192-195 rightly deny to him. The next paragraph's 'an economy prepared before the world' corrects the misreading for a careful reader, so this is advisory."
+required_result = "Name the grace in the sentence. For example: '... mean that the grace which came to us from the Saviour \"had been prepared even before we came into being, nay, before the foundation of the world\" (II.75).' Or: '... mean that the grace of our salvation, which appeared when he came among us, \"had been prepared even before we came into being ...\"'."
+
+[[advisories]]
+stage = "synthesis-review"
+id = "SYN-006"
+severity = "advisory"
+location = "sections/concise/04-themes.tex lines 122-123 (Preface paragraph): 'The Preface of the Blessed Virgin is said with the words Et te in Conceptióne immaculáta'. The same words, unchanged this round, appear in sections/concise/01-inventory.tex line 35 (Preface row, 'Et te in Conceptióne')."
+problem = "The Preface's words for the feast are left for the reader to construe. Pages 3-4 render every other Latin phrase where it stands, but not this one, here or on page 1. Yet the paragraph's point depends on what the words say: the Preface praises God on the feast of her Conception and gives the Son's conception as its reason. The study prints no English for these words in the prayer itself, as Lasance prints none. But the concise apparatus allows a literal rendering in a sentence ('Single words of a chant or an oration rendered literally in the sentence are not a version of the prayer'). This is a single instance, so it is advisory."
+required_result = "Render the words where they stand. For example: 'The Preface of the Blessed Virgin is said with the words Et te in Conceptióne immaculáta, so that it praises God \"on the Immaculate Conception\" of Mary ever virgin, and the reason it gives for praise is the Incarnation: ...'. If the inventory is next revised, it can read 'Of the Blessed Virgin, with Et te in Conceptióne (\"on the Immaculate Conception\")'."
+
+[[advisories]]
+stage = "synthesis-review"
+id = "SYN-007"
+severity = "advisory"
+location = "sections/concise/90-apparatus.tex lines 59-63 (Reception: 'less the volumes the expansive study names as unsearched') and the References at lines 107, 128 and 129 ('PL 15', 'PL 172', 'PL 24')"
+problem = "The concise apparatus leaves two facts it needs in the expansive study. (1) Its bound on the patristic search excludes 'the volumes the expansive study names as unsearched' without naming them, so a reader of the concise cannot tell which English volumes its negatives cover. The expansive apparatus names them in one clause (sections/90-apparatus.tex lines 90-93: Ante-Nicene Fathers vols. 2, 8 and 10; Nicene and Post-Nicene Fathers, first series, vols. 3, 4 and 9), and three of them are Augustine and Chrysostom volumes. (2) 'PL' is never expanded in the concise. The expansive Rights paragraph names 'Migne's Patrologia Latina' (sections/90-apparatus.tex line 111), but the concise Rights paragraph drops that list. A reader can work out NPNF and ANF from the Text and English paragraph, but not PL. The editorial standard requires an unfamiliar abbreviation to be expanded on first use in every independent edition, without assuming the reader has the companion volume. Both points are in the apparatus and are small, so this is advisory."
+required_result = "Name the six volumes in the Reception sentence, for example: '... covered the English Ante-Nicene and Nicene and Post-Nicene Fathers, except Ante-Nicene Fathers vols. 2, 8 and 10 and the first series of the Nicene and Post-Nicene Fathers vols. 3, 4 and 9, and not the Latin and Greek patrologies; its negatives reach only the volumes searched.' Expand PL once, for example in the Text and English paragraph ('Where Ambrose on Luke, Jerome on Isaiah or Honorius is quoted in Latin from Migne's Patrologia Latina (PL), ...'), or write 'Patrologia Latina 15' in the first References entry."
+
+[[advisories]]
+stage = "synthesis-review"
+id = "SYN-008"
+severity = "advisory"
+location = "sections/concise/10-commentary.tex lines 244-246 ('The bride clothed and the bride all fair'): 'Both read her as the Church, clothed by God with Christ and adorned for the bridegroom.' The same sentence stands in the accepted study at sections/40-all-fair-bride-and-city.tex lines 71-72."
+problem = "'Both' means Jerome and Augustine, and the sentence credits both with a bride 'clothed by God with Christ'. That clause is Jerome's (In Isaiam XVII on 61:10: Quotquot enim in Christo baptizati sumus, induimur Christo), and Cyril says the same, but Augustine does not. Augustine's cited loci say that one speaker, Christ, is bridegroom as Head and bride as body (De doctrina christiana III.31.44 and Serm. 91.8, checked in the held NPNF I/2 and I/6 texts). Neither says the bride is clothed with Christ. The three-document profile asks that each author be credited only with the clause he states. No reader is misled about Augustine's teaching, and the concise has inherited the sentence from the accepted study, so this is advisory."
+required_result = "Credit the clause to the author who states it. The simplest repair ends the sentence at 'Both read her as the Church.' Alternatively: 'Both read her as the Church; for Jerome her garment is Christ, put on in baptism.' If the study is next revised, make the same change at sections/40-all-fair-bride-and-city.tex lines 71-72."
+
+[[advisories]]
+stage = "synthesis-review"
+id = "SYN-009"
+severity = "advisory"
+location = "sections/concise/10-commentary.tex lines 361-370 ('What the prayers ask for those who pray', first and second interpretations) and lines 404-408 ('The four senses compared', moral paragraph)"
+problem = "About forty lines after the petitions subsection, the moral paragraph of the closing comparison states the first two interpretations' moral senses again in nearly the same words. For the first interpretation, both places give cleansing by the death that preserved her and the confession of mercy Jerome hears in the Magnificat (361-364 and 404-407). For the second, both give preparing the Son's ways and watching at Wisdom's gates (366-370 and 407-408). The third interpretation's moral sense in the comparison is new (the robe and the growth towards the bridegroom's beauty). The editorial standard asks that a closing comparison compare and not re-argue. The repetition is two sentences in a required four-sense comparison, so it is advisory."
+required_result = "Let one place carry each moral sense and let the other point to it. One way is to keep the petitions subsection and reduce the moral paragraph to the comparison itself: 'Their moral senses ask different things of those who pray: in the first, to confess that all they have is mercy and to ask to be made clean; in the second, the preparing and watching of Advent; in the third, to keep the baptismal robe, Christ himself in Jerome's and Cyril's words, and to grow from the bride's adornment towards the bridegroom's beauty.' Another way is to fold the first two petition paragraphs into the moral paragraph and cut them from the subsection."
+
+[[observations]]
+stage = "research-review"
+location = "research/scope.md 4.0, 4.5, 6.4, 7 item 6, 8, 9 and 13; research/interpretations.md Reading C and section 6; research/source-bindings.toml binding 61"
+note = "RES-013 is repaired. Over the ten new volumes I got every count in the iteration-3 table: Cant 4:7 2 (1), 4 (1) and 9 (3); Cant 4, any verse, 16 (3); Prov 8, 31 (7); Lk 1:26-28, 13 (6); Ps 86:3, 3 (2) and 1 (1); Lk 1:49, 1 (1) and 3 (3); Judith, 4 (1). My own range-aware check over all 68 texts finds for Cant 4:7 and Lk 1:49 only the notes the record lists. Against Jovinianus I.30-31, Ep. 54.3 and the Dialogue I.16 and III.12-13 read as quoted; Book III begins at line 51004, so the corrected III.12-13 numbering is right. The record credits Jerome only with the bride as the Church and with her stainlessness at the last day, and it marks the join to Mary as editorial."
+
+[[observations]]
+stage = "research-review"
+location = "research/source-bindings.toml, the Mame 1922 scan binding context (line 122)"
+note = "RES-011 is repaired. The context now gives majestatem, Jesum and jubeas, no comma after jubeas and a comma after Caeli, and points to propers/verified.md item 11."
+
+[[observations]]
+stage = "research-review"
+location = "propers/verified.md item 11 and English routes; research/scope.md section 11; source-bindings.toml binding 8"
+note = "RES-014 is repaired. The tracked Lasance text layer (artifact new-roman-missal-text-80b34759, lines 86444-86485) confirms the heading '11. Preface of the Blessed Virgin', the rubric and 'on the... of the blessed Mary'. No English is composed for the inserted words, and pp. 814-815 are not among the insert pages the rights holding excludes."
+
+[[observations]]
+stage = "research-review"
+location = "build/tpt-runs/fd80daa91a9048d8/packets/research-review-0003.txt REVIEW_INPUTS; research/review-dependencies.toml; gate-logs research-preflight-0004-*"
+note = "All 2002 sealed files match. The seal includes the ten new edition and artifact manifests, and each payload's SHA-256, recomputed by me, matches its manifest. review-dependencies.toml declares both work directories. Both research-preflight-0004 gates exit 0."
+
+[[observations]]
+stage = "research-review"
+location = "research/scope.md 4.1, 4.4, 4.6 and 4.7 (iteration-3 entries); source-bindings.toml bindings 62-64; author-standing-v1.toml theodoret-of-cyrus"
+note = "These loci read as the record quotes them: Tertullian, Against Marcion IV.11; Eusebius, Hist. eccl. X.4.7 and X.4.47-48; Theodoret, Ep. 151; the Oration on Simeon and Anna XIII (of the city and the Church, not Mary); Jerome's Ep. 22.38 and his Judith letters (79.10, 'a type of the Church which cuts off the head of the devil'). Theodoret's standing row records his censure, and Ep. 151 is not used."
+
+[[observations]]
+stage = "study-review"
+location = "src/sources/works/catholic-church/missale-romanum/editions/vatican-typica-1962/artifacts/cmaa-facsimile-pdf/artifact.toml"
+note = "The governing 1962 facsimile is still registered as storage = remote with no local payload. No study or review can settle STU-008's two accents until the page image is held, so this is a source-registration matter, not a study repair."
+
+[[observations]]
+stage = "synthesis-review"
+location = "generated/scriptural-date-location-page.tex (concise page 2), with research/chronology-table.tex and research/chronology-annotations.tex"
+note = "Lookup made on the generated table. Introit, Is 61:10: the sixth passage in canonical order. One row gives the traditional attribution (Isaias; Judah and Jerusalem; B.C. 740-701) and the next gives the composition of Isaiah 56-66 ('After the Babylonian exile'), so occurrence, place and date can be paired. Gradual, Jdt 13:23 and 15:10: only 'Composition: The Book of Judith, c. B.C. 100'; the narrated blessings by Ozias and by Joachim have no event or place row. Gospel, Lk 1:26-28: 'Narrated event' with no event or place named, and 'Date unresolved'; the composition of Luke is disputed (c. A.D. 70). Lesson, Prov 8:22-35, and Alleluia, Cant 4:7: final formation only, with no row for the traditional attribution the 1962 profile asks to foreground. Communion: no row, and the concise Chronology paragraph now says why (SYN-004 cleared). Passages can be found in canonical order and their composition dates pair cleanly, but for the narrated passages a reader cannot pair the occurrence with a place or date. These are gaps in the shared corpus and projection, not synthesis defects."
