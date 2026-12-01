@@ -335,3 +335,56 @@ Line numbers are those of the working tree after this remediation.
 - CR3-006 — repaired: "The English is the article's own" is cut from both decree endnotes (70:29); the appendix record at 90:29 stands.
 - CR3-007 — repaired: the rendering is the article's own literal English of the Vulgate; recorded once in the appendix (90:29) and in research/source-audit.md (the NPNF2-13 coincidence noted there).
 - CR3-008 — repaired: Anselm, *Cur Deus homo* I.7, is named in a clause before Thomas's objection, quoted from Deane's translation (Open Court, 1903, pp. 187–189), newly registered (edition, remote public-domain artifact with IA SHA-1 matched, verified passage read on page images) and bound (sections/40-to-whom-the-price.tex:39); appendix theology row, rights paragraph and References updated (90:18, 90:29, 99:57).
+
+## Fourth review (verification)
+
+2026-11-30 · independent reviewer · reviewed commit 611e4555b4
+
+Disposition: PASS. Third-review items: 8 verified, 0 not verified.
+New findings: 0 blocking, 3 revise.
+
+Paths are relative to the leaf unless they begin `src/sources/`; line numbers
+are those of the reviewed commit. Axes are numbered as in the first review.
+
+### Third-review items
+
+- CR3-001 verified: 60:19 gives 29 December, the Monday and Thursday Masses of the Christmastide weekdays, "which serve both before and after the Epiphany", and the Twentieth Sunday in Ordinary Time; the endnote and 99:24 agree. In the 2002 Missal *Suscipe, Domine, munera nostra, quibus exercentur commercia gloriosa* stands at exactly these four places (registered PDF pp. 108, 115, 117, 284), and the heading *In feriis temporis Nativitatis* (p. 114) sets these Masses from 2 January to the Saturday before the Baptism of the Lord, with the collect changed.
+- CR3-002 verified: 70:29 says the bishops of a province may permit collective intentions by decree, "always and only with the informed and free consent of every giver, which is never to be presumed", and that *Mos iugiter* still governs where they have decreed nothing. This matches the 2025 decree, art. 1 § 1 (*qualora – e soltanto qualora*), § 2 and art. 6, and agrees with 90:25. *Mos iugiter* arts. 2 §§ 1–2 and 7 a) (AAS 83, pp. 445–446) bear out the 1991 sentence.
+- CR3-003 verified: 00:17 tells the two books apart in a clause ("both in the Tours printing of 1922 quoted here and in the later typical edition of 1962 with its own rubrics"); "where seen" is gone from 90:15 and "read" from 90:25. No inspection state is reported in reader prose.
+- CR3-004 verified: 60:21 adds Preface III of the Nativity by heading and opening words, in Latin only, with the use its rubric gives (Christmas, the octave, the Christmastide weekdays). The 2002 Missal, p. 314, rubric 37, has the heading *De commercio in Incarnatione Verbi* and *Per quem hodie commercium nostrae reparationis effulsit*. Feltoe, pp. 162–163, December VI, under the Christmas heading (VIII Kal. Ian.), reads *quoniam magnificum nostrae commercium reparationis effulsit* … *mirando consortio reddis aeternos* on the page images. No approved English is printed. The appendix statements on the 2002 Missal and the Leonine prayers were not brought into line (CR4-003).
+- CR3-005 verified: 90:17 names Knöll for the *Confessions*; Knöll, CSEL 33, p. 279, reads *cogito pretium meum et manduco et bibo et erogo* on the page image, as 60:27 quotes it.
+- CR3-006 verified: neither decree endnote at 70:29 says the English is the article's own; 90:29 records it once.
+- CR3-007 verified: 90:29 lists the Vulgate of Acts 8:20 among the article's own renderings, and research/source-audit.md records the coincidence with the *Nicene and Post-Nicene Fathers*.
+- CR3-008 verified: Anselm is named before Thomas's objection (40:39) and quoted from a bound public-domain witness; both quotations match the 1903 Open Court volume, pp. 187 and 189, on the page images. Who translated the dialogue, and who speaks the quoted words, are new findings (CR4-001, CR4-002).
+
+### New findings
+
+| ID | File:line | Axis | Grade | Defect | Repair direction |
+| --- | --- | --- | --- | --- | --- |
+| CR4-001 | sections/40-to-whom-the-price.tex:39 (endnote); sections/90-scope-method-qualifications.tex:18, 29; sections/99-references.tex:57; research/scope.md:48; research/source-audit.md:35, 129; research/source-bindings.toml:547; src/sources/works/anselm-of-canterbury/cur-deus-homo/editions/english-deane-open-court-1903/edition.toml:7, 9, its artifacts/ia-pdf-07060b85/artifact.toml:9 and passages/1-7.toml:12 | 5, 8 | revise | The *Cur Deus homo* in the 1903 Open Court volume is not Deane's translation. The volume's Introduction (p. iii, read on the page image) says that Deane translated the *Proslogium*, the *Monologium* and the Appendix, and that "the Cur Deus Homo was rendered by James Gardiner Vose", first published in 1854 and 1855 in the *Bibliotheca Sacra*. The copyright notice on the verso of the title page covers only those three translations. The endnote, the References, the appendix row ("in Deane's English") and the rights paragraph ("Deane's *Cur Deus homo* of 1903") name the wrong translator, and the source and research records repeat it. The public-domain basis is unaffected. | Name James Gardiner Vose as the translator, reprinted in *St. Anselm: Proslogium; Monologium; An Appendix in Behalf of the Fool by Gaunilon; and Cur Deus Homo* (Chicago: Open Court, 1903), pp. 187–189, in the note, the References, the appendix row and the rights paragraph. Correct the translator in the edition record, the artifact's rights basis and the research records. |
+| CR4-002 | sections/40-to-whom-the-price.tex:39 | 5 | revise | The two sentences given as what Anselm "writes" are spoken by Boso, his interlocutor. In the 1903 volume Boso's speech begins at chapter VI ("Boso. This they greatly wonder at…", p. 185) and runs through the whole of chapter VII, which has no change of speaker; Anselm speaks again at the opening of chapter VIII (p. 190). The denial is the book's, and the chapter's title states it ("How the devil had no justice on his side against man"), but the body presents a speech in the dialogue as Anselm's own voice. | Say in a clause that Anselm gives the argument to Boso, for example "in *Why God Became Man* he has Boso argue that…", or ground the denial in the chapter's title. |
+| CR4-003 | sections/90-scope-method-qualifications.tex:15, 29; sections/99-references.tex:24 | 7, 8 | revise | The source and rights statements were not brought into line with the preface added under CR3-004. 90:15 and 99:24 say the Missal of 2002 is cited by the words its prayers share with the older books, and 90:29 says "only" by such words. But 60:21 quotes the 2002 heading *De commercio in Incarnatione Verbi* and the opening words *Per quem hodie*, which stand neither in the 1922 Missal nor in Feltoe's Leonine text (*Vere dign quoniam magnificum…*). 90:29 also says "the Leonine prayer is described rather than translated", though 90:15 now counts two Leonine prayers and both are described. | In all three places, say that the Missal of 2002 is cited by title and opening words and otherwise by the words its prayers share with the older books. Make "the Leonine prayers" plural at 90:29. |
+
+### Verification counts
+
+- Third-review items: all 8 were checked against the change from d27ab0ee47 and against the text at 611e4555b4. Result: 8 verified, 0 not verified.
+  - The only sentences removed are those that CR3-003 and CR3-006 named; what they recorded now stands in the appendix. No other content was lost.
+- Witnesses: each of six files was matched to its registered SHA-256 before it was read: the 2002 Missal, Feltoe 1896, the 1903 Open Court Anselm, the 2025 decree, AAS 83 and Knöll's CSEL 33.
+- Checked at source:
+  - The 2002 Missal, in its text layer: pp. 108, 114–117 and 284; pp. 312–314, Prefaces I–III of the Nativity with rubrics 35–37; the index of prefaces. A search of the whole file finds *commercia gloriosa* only on pp. 108, 115, 117 and 284.
+  - Feltoe, pp. 162–163, on the page images; the Christmas heading in the text layer.
+  - The Anselm volume: the title page, its verso, Introduction p. iii and pp. 186–189 on the page images; the speakers of chapters V to VIII in the text layer.
+  - The 2025 decree, whole: preamble, arts. 1 to 6 and the approval clause.
+  - *Mos iugiter*, arts. 1 to 7, pp. 444–446, in the text layer.
+  - Knöll, p. 279, on the page image.
+- Quotations in the changed passages: 13 fragments, all matching their witnesses.
+- Reader's reading: sections 00, 40, 60, 70, 90 and 99 were read whole. The changes add no repeated formula, method or pipeline narration, defensive hedging or maxim closer.
+- Restricted text: no ICEL or other approved English of the present Missal or the Liturgy of the Hours is printed in the touched sections. The 2002 Missal appears only in Latin headings and opening words, and the Leonine preface is described in the article's own words. The restricted-text gate reports 67 bound sources, 13 of them restricted, none reproduced; the references, bindings and house-voice gates also pass.
+- Web edition: generated with the pinned pandoc 3.11 and compared with the source.
+  - The source and the web edition both have 91 endnotes, each referenced once.
+  - Every heading, the table, the revision line and the colophon are present.
+  - Each changed paragraph, table row, reference and note (20 segments) occurs word for word in the web edition.
+  - The web-edition declaration check passes.
+- Not reached: the Latin of *Cur Deus homo*; page images of *Mos iugiter* pp. 444–446 and of the 2002 Missal, which is a digitally typeset file.
+
+### Remediation
