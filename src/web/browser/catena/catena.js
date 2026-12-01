@@ -161,22 +161,22 @@
     return true;
   }
 
-  function highlightVerses(linkCtx, span, scroll) {
-    if (!linkCtx) return;
+  function highlightVerses(linkCtx, spans, scroll) {
     for (const node of linkCtx.active) node.classList.remove('verse-active');
     linkCtx.active = [];
-    if (!span) return;
-    const lo = Math.max(1, span.start);
-    const hi = span.end !== null ? Math.min(span.end, linkCtx.maxVerse) : linkCtx.maxVerse;
-    for (let v = lo; v <= hi; v += 1) {
-      const node = linkCtx.nodes.get(v);
-      if (node) {
-        node.classList.add('verse-active');
-        linkCtx.active.push(node);
+    for (const { start, end } of spans || []) {
+      const hi = Math.min(end ?? linkCtx.maxVerse, linkCtx.maxVerse);
+      for (let v = Math.max(1, start); v <= hi; v += 1) {
+        const node = linkCtx.nodes.get(v);
+        if (node) {
+          node.classList.add('verse-active');
+          linkCtx.active.push(node);
+        }
       }
     }
     if (scroll && linkCtx.active.length) {
-      scrollScriptureTo(linkCtx.container, linkCtx.active[0]);
+      const focused = linkCtx.active.find((node) => node.classList.contains('verse-focused'));
+      scrollScriptureTo(linkCtx.container, focused || linkCtx.active[0]);
     }
   }
 
@@ -225,17 +225,18 @@
       const hit = linkCtx && linkCtx.map && linkCtx.map.byVerse[vKey];
       if (hit) {
         verse.classList.add('has-commentary');
-        const num = T.el('button', 'verse-num verse-trigger', vKey);
-        num.type = 'button';
+        const num = T.el('a', 'verse-num verse-trigger', vKey);
         const active = selectedVerses === vKey;
-        num.setAttribute('aria-pressed', String(active));
+        num.href = currentHashText(active ? '' : vKey);
         const label = 'Verse ' + vKey + ' — ' + hit.count +
           (hit.count === 1 ? ' commentary fragment' : ' commentary fragments') +
-          (active ? '; click to show whole chapter' : '; click to focus');
+          (active ? '; show whole chapter' : '; read commentary');
         num.setAttribute('aria-label', label);
         num.setAttribute('title', label);
-        num.addEventListener('click', () => {
-          if (selectedVerses === vKey) { resetVerses(); render(); }
+        num.addEventListener('click', (event) => {
+          if (event.button || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+          event.preventDefault();
+          if (selectedVerses === vKey) { resetVerses(); render('commentary'); }
           else {
             selectedVerses = verseInput.value = vKey;
             verseError.hidden = true;
@@ -345,7 +346,7 @@
       const versionsBox = T.el('div', 'paired-english');
       const apparatus = Array.from(details.children).find((c) => c.classList.contains('fragment-apparatus'));
       details.insertBefore(versionsBox, apparatus || null);
-      const labels = M.englishVersionLabels(versions, bookName);
+      const labels = M.englishVersionLabels(versions, bookName, canon.books);
       for (const [n, version] of versions.entries()) {
         const option = T.el('div');
         const button = T.el('button', 'link-button version-title', labels[n]);
@@ -373,11 +374,12 @@
     const details = version ? T.el('div', 'english-edition') : T.el('details', 'fragment-body');
     const sameWork = Boolean(version && parent &&
       fragment.author === parent.author && fragment.work === parent.work);
-    const extentText = M.formatExtent(fragment.extent, bookName);
+    const chapterSpans = M.fragmentChapterSpans(fragment, chapter);
+    const extentText = M.formatFragmentExtent(fragment, bookName, canon.books);
     if (!sameWork) {
       const head = T.el(version ? 'div' : 'summary', 'fragment-head');
       const extent = T.el('span', 'fragment-extent', extentText);
-      if (M.spansChapters(fragment.extent)) {
+      if (chapterSpans.some((span) => span.crossesBefore || span.crossesAfter)) {
         extent.appendChild(textNode(' '));
         extent.appendChild(T.el('span', 'spans', '— runs across the chapter boundary'));
       }
@@ -404,18 +406,21 @@
     if (code) text.lang = code;
     details.appendChild(text);
 
-    const span = !version && linkCtx ? M.fragmentChapterSpan(fragment, chapter) : null;
-    if (span) {
+    const spans = !version && linkCtx ? chapterSpans : [];
+    for (const span of spans) {
       const label = 'See ' + (span.end === null ? 'vv. ' + span.start + 'ff.'
         : span.end !== span.start ? 'vv. ' + span.start + '–' + span.end : 'v. ' + span.start);
       const jump = T.el('button', 'link-button fragment-jump', label);
       jump.type = 'button';
       jump.addEventListener('click', () => {
-        linkCtx.pinned = span;
-        highlightVerses(linkCtx, span, true);
-        if (linkCtx.container && linkCtx.container.scrollHeight <= linkCtx.container.clientHeight + 2 &&
-            typeof linkCtx.container.scrollIntoView === 'function') {
-          linkCtx.container.scrollIntoView({ behavior: reducedMotion() ? 'auto' : 'smooth', block: 'start' });
+        const target = linkCtx.nodes.get(span.start);
+        if (!target) return;
+        target.closest('details').open = true;
+        linkCtx.pinned = spans;
+        highlightVerses(linkCtx, spans, false);
+        target.querySelector('.verse-trigger').focus({ preventScroll: true });
+        if (!scrollScriptureTo(linkCtx.container, target)) {
+          target.scrollIntoView({ behavior: reducedMotion() ? 'auto' : 'smooth', block: 'center' });
         }
       });
       details.appendChild(jump);
@@ -538,16 +543,19 @@
       details.addEventListener('toggle', () => {
         if (details.open) {
           ensureText();
-          if (span) { linkCtx.pinned = span; highlightVerses(linkCtx, span, true); }
-        } else if (span && linkCtx.pinned === span) {
+          if (spans.length) { linkCtx.pinned = spans; highlightVerses(linkCtx, spans, true); }
+        } else if (spans.length && linkCtx.pinned === spans) {
           linkCtx.pinned = null;
           highlightVerses(linkCtx, null, false);
         }
       });
-      if (span) {
-        details.addEventListener('mouseenter', () => highlightVerses(linkCtx, span, false));
+      if (spans.length) {
+        details.addEventListener('mouseenter', () => highlightVerses(linkCtx, spans, false));
         details.addEventListener('mouseleave', () => highlightVerses(linkCtx, linkCtx.pinned, false));
-        details.addEventListener('focusin', () => highlightVerses(linkCtx, span, false));
+        details.addEventListener('focusin', () => highlightVerses(linkCtx, spans, false));
+        details.addEventListener('focusout', (event) => {
+          if (!details.contains(event.relatedTarget)) highlightVerses(linkCtx, linkCtx.pinned, false);
+        });
       }
     }
 
@@ -622,7 +630,7 @@
       chip.appendChild(T.el('span', null, 'Focused on ' + book.name + ' ' + chapter + ':' + selectedVerses));
       const clearBtn = T.el('button', 'link-button focus-clear', 'Show whole chapter');
       clearBtn.type = 'button';
-      clearBtn.addEventListener('click', () => { resetVerses(); render(); });
+      clearBtn.addEventListener('click', () => { resetVerses(); render('commentary'); });
       chip.appendChild(clearBtn);
       container.appendChild(chip);
     }
@@ -781,12 +789,10 @@
           item.appendChild(node);
           (group.undated ? undatedChain : chain).appendChild(item);
           rendered.push({ author: group.author, item });
-          if (groups.length > 1) {
-            toggleTargets.push({ item, node });
-            node.addEventListener('toggle', syncExpandLabel);
-          }
+          toggleTargets.push({ item, node });
         }
       }
+      for (const { node } of toggleTargets) node.addEventListener('toggle', syncExpandLabel);
       if (chain.children.length) container.insertBefore(chain, afterList);
       if (undated) container.insertBefore(undated, afterList);
       applyFilter();
@@ -977,7 +983,8 @@
         if (scripture.note) {
           scriptureColumn.appendChild(T.el('p', 'citation-recast', M.humanRecast(scripture.note)));
         }
-        const canonicalDirect = scripture.parts.length === 1 && !scripture.note && !refused;
+        const canonicalDirect = scripture.parts.length === 1 && !scripture.note && !refused &&
+          scripture.parts[0].book === token && scripture.parts[0].chapter === chapter;
         if (canonicalDirect) {
           const lines = M.chapterReading(scripture.parts[0].verses, scripture.parts[0].marks).lines;
           const maxVerse = lines.length ? lines[lines.length - 1].number : null;
@@ -1023,8 +1030,8 @@
           const checked = M.chapterReading(part.verses, part.marks);
           return !checked.versesUnread && checked.lines.length > 0;
         });
-      refocus();
-      if (destination === 'commentary') focusCommentary();
+      if (destination === 'commentary' || destination === 'verse-click') focusCommentary();
+      else refocus();
       if (linkCtx && linkCtx.focus && linkCtx.focus.first !== null) {
         const firstFocused = linkCtx.nodes.get(linkCtx.focus.first);
         if (firstFocused) scrollScriptureTo(scriptureColumn, firstFocused);
@@ -1183,10 +1190,10 @@
 
   let selfWrote = null;
 
-  function currentHashText() {
+  function currentHashText(verses = selectedVerses) {
     const parts = [];
     for (const pair of [['book', bookSelect.value], ['chapter', chapterSelect.value],
-                        ['bible', bibleSelect.value], ['voice', voiceSelect.value], ['verses', selectedVerses]]) {
+                        ['bible', bibleSelect.value], ['voice', voiceSelect.value], ['verses', verses]]) {
       if (pair[1]) parts.push(pair[0] + '=' + encodeURIComponent(pair[1]));
     }
     return parts.length ? '#' + parts.join('&') : '';

@@ -135,6 +135,29 @@ The maintainer decided on 2026-11-30 to widen it and have the Claude bindings
 reviewed and repinned, as commits held on the Claude branch until the GPT and
 Gemini owners repin theirs, since `make check-source-graph` is a deploy gate.
 
+## Catena sourcing, cross-references and reader navigation, 30 November 2026
+
+<!-- promised-deliverable: catena-held-loci-and-navigation-2026-11-30 -->
+
+The 30 November review accounted for all eleven passages held for multiple
+biblical loci and repaired four clipped source boundaries. The chain grew from
+2,210 to 2,250 fragments. The 40 additions include complete sections of
+Irenaeus and Justin, Latin and English witnesses to Leo, and commentaries on
+the empty tomb by Ambrose, Cyril and Theophylact. The edition records identify
+the inspected or collated witness and each translation's documented credit.
+Three held texts still need evidence. Alcuin's question 35 cites wording
+common to five verses. The Oxford John volume's historical translator credit
+remains under review for two excerpts.
+
+The web and Lectern readers can select discontiguous ranges while retaining
+one fragment identity. The web reader preserves the selected verse when
+opening commentary, supports direct Psalm verse links and keeps the finder
+usable at 320 CSS pixels. Chromium exercised focus, history, copying verse
+links and details expansion. Three shared navigation links measure 29–34 CSS
+pixels high under the project's existing 44-pixel enhanced-target advisory.
+The remaining verification on `feature/catena` is the full source gate,
+two independent browser-product builds, release bindings and indexed parity.
+
 ## Claude postconciliar Second Sunday of Advent, Year B, 2026-12-06
 
 <!-- promised-deliverable: claude-pc-s02-advent-year-b-2026-12-06 -->

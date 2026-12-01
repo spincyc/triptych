@@ -597,6 +597,83 @@ async function absenceRows(cdp, base) {
   });
 }
 
+async function verseNavigation(cdp, base, width) {
+  await cdp.send('Page.navigate', { url: 'about:blank' });
+  await cdp.send('Emulation.setDeviceMetricsOverride', {
+    width, height: 768, deviceScaleFactor: 1, mobile: false
+  });
+  await cdp.send('Emulation.setEmulatedMedia', {
+    features: [{ name: 'prefers-reduced-motion', value: 'reduce' }]
+  });
+  await cdp.send('Page.navigate', {
+    url: base + '/catena/index.html#book=Mark&chapter=1&bible=douay-rheims'
+  });
+  await waitFor(cdp, `document.querySelector('[data-verse="42"] .verse-trigger')`,
+    'the commentary on Mark 1:42');
+
+  await test('verse-to-commentary-and-back-' + width, async () => {
+    const address = await evaluate(cdp, `(() => {
+      const link = document.querySelector('[data-verse="42"] a');
+      link.click();
+      return link.href;
+    })()`);
+    if (!address.endsWith('#book=Mark&chapter=1&bible=douay-rheims&verses=42')) {
+      throw new Error('unexpected verse citation: ' + address);
+    }
+    await waitFor(cdp, "location.hash.includes('verses=42') && document.activeElement.matches('.chain-column')",
+      'the selected commentary to take focus');
+    const verse = await evaluate(cdp, `(() => {
+      const fragment = document.querySelector('.fragment-body');
+      fragment.closest('.author-body').open = true;
+      fragment.open = true;
+      document.querySelector('.chapter-body').open = false;
+      const jump = fragment.querySelector('.fragment-jump');
+      jump.focus();
+      jump.click();
+      return document.activeElement.closest('[data-verse]')?.dataset.verse;
+    })()`);
+    if (!verse) throw new Error('the Scripture jump did not focus its verse');
+    await waitFor(cdp, `(() => {
+      const rect = document.activeElement.getBoundingClientRect();
+      return document.querySelector('.chapter-body').open && rect.height && rect.top >= 0 && rect.bottom <= innerHeight;
+    })()`, 'the focused Scripture number to be in the viewport');
+    await evaluate(cdp, `document.querySelector('.focus-clear').click()`);
+    await waitFor(cdp, "!location.hash.includes('verses=') && document.activeElement.matches('.chain-column')",
+      'clearing the range to return to the whole chain');
+    return { verse };
+  });
+  await test('bulk-expansion-reflects-manual-disclosures-' + width, async () => {
+    await cdp.send('Page.navigate', {
+      url: base + '/catena/index.html#book=Mark&chapter=2&bible=douay-rheims'
+    });
+    await waitFor(cdp, `document.getElementById('reference').textContent === 'Mark 2'
+      && document.querySelector('#reading[aria-busy="false"] .author-body')`, 'Mark 2 commentary');
+    await evaluate(cdp, `document.querySelector('.author-body').open = false;
+      document.querySelector('.chain-expand').click()`);
+    await waitFor(cdp, `document.querySelector('.author-body').open
+      && [...document.querySelectorAll('.fragment-body')].every(d => d.open)
+      && document.querySelector('.chain-expand').textContent === 'Collapse all'`, 'expanded fragments');
+    await evaluate(cdp, `document.querySelector('.fragment-body > summary').click()`);
+    await waitFor(cdp, `document.querySelector('.chain-expand').textContent === 'Expand all'`,
+      'the bulk action to follow the manual closure');
+  });
+  if (width === 393) {
+    await cdp.send('Emulation.setDeviceMetricsOverride', {
+      width: 320, height: 852, deviceScaleFactor: 1, mobile: false
+    });
+    await test('chapter-finder-and-step-controls-reflow-at-double-text', async () => {
+      await evaluate(cdp, "document.documentElement.style.fontSize = '200%'");
+      for (const id of ['commentary-finder', 'controls-filter']) {
+        await evaluate(cdp, `document.getElementById('${id}').open = true`);
+        await waitFor(cdp, `document.getElementById('${id}').open
+          && document.documentElement.scrollWidth <= document.documentElement.clientWidth + 1`,
+          id + ' to fit at 320px with enlarged text');
+      }
+    });
+  }
+
+}
+
 async function main() {
   const chromeBinary = await browserBinary();
   if (!chromeBinary) {
@@ -661,6 +738,7 @@ async function main() {
     await successPath(cdp, base);
     await mousePath(cdp, base);
     await failurePath(cdp, base);
+    for (const width of [393, 1024]) await verseNavigation(cdp, base, width);
   } catch (error) {
     failures.push({ name: 'harness', message: String(error.stack || error) });
     process.stderr.write(String(error.stack || error) + '\n'

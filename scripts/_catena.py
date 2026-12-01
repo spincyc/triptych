@@ -33,10 +33,9 @@ worth less than an empty page:
   derived from the container would print Schaff as the author of Augustine.
 
 The author is derived here and stored nowhere. `work_id` names a work record and
-its `responsible` is the author; `work_alias` is the key into the harvest's
-`work-aliases.yaml`; the two must agree, and that agreement is the work-identity
-reconciliation `src/sources/commentary/README.md` asks for and nothing had
-performed — every `work_id` in the harvested index is still null.
+its `responsible` is the author. A reviewed `work_alias` reconciles that identity
+with the harvest's `work-aliases.yaml`. A source with no corresponding group
+records the reason in `no_harvest_alias`.
 """
 from __future__ import annotations
 
@@ -110,7 +109,6 @@ MODEL_RELATIVE = Path("src/web/browser/catena/catena-model.js")
 FRAGMENT_FIELDS = {
     "passage_id",
     "work_id",
-    "work_alias",
     "numbering",
     "extent",
     "basis",
@@ -124,7 +122,8 @@ FRAGMENT_FIELDS = {
 # composition date. Numeric overrides are refused when they restate the work.
 OPTIONAL_FRAGMENT_FIELDS = {
     "constituent_of", "text_date", "text_date_basis", "composition_date_unestablished",
-    "english_versions",
+    "english_versions", "additional_extents", "passage_translators",
+    "work_alias", "no_harvest_alias",
 }
 
 # Rule 15. One text the library holds under two or more disputed attributions
@@ -304,6 +303,14 @@ class Extent(NamedTuple):
     first_verse: int
     last_chapter: int
     last_verse: int
+
+    @property
+    def start(self) -> tuple[int, int]:
+        return self.first_chapter, self.first_verse
+
+    @property
+    def end(self) -> tuple[int, int]:
+        return self.last_chapter, self.last_verse
 
     def touches(self, chapter: int) -> bool:
         return self.first_chapter <= chapter <= self.last_chapter
@@ -1281,16 +1288,42 @@ def _author_equivalences(
 def _extent(value: Any) -> Extent | None:
     if not isinstance(value, dict) or set(value) != EXTENT_FIELDS:
         return None
-    try:
-        return Extent(
-            token=str(value["token"]),
-            first_chapter=int(value["first_chapter"]),
-            first_verse=int(value["first_verse"]),
-            last_chapter=int(value["last_chapter"]),
-            last_verse=int(value["last_verse"]),
-        )
-    except (TypeError, ValueError):
+    if (not isinstance(value["token"], str) or not value["token"]
+            or any(type(value[field]) is not int for field in EXTENT_FIELDS - {"token"})):
         return None
+    return Extent(**value)
+
+
+def fragment_extents(fragment: dict) -> tuple[Extent, ...]:
+    """The reviewed ranges in source order. Never substitute a hull across gaps."""
+    extra = fragment.get("additional_extents", [])
+    if not isinstance(extra, list) or ("additional_extents" in fragment and not extra):
+        return ()
+    extents = tuple(_extent(value) for value in (fragment.get("extent"), *extra))
+    if any(value is None for value in extents):
+        return ()
+    return extents
+
+
+def _fragment_extent_errors(root, fragment, label, ceilings):
+    extents = fragment_extents(fragment)
+    if not extents:
+        return [f"{label} extent needs exactly {', '.join(sorted(EXTENT_FIELDS))} "
+                "with integer coordinates; additional_extents, when supplied, must be a nonempty list of extents"]
+    errors = []
+    for i, extent in enumerate(extents):
+        errors.extend(_extent_errors(root, label, extent, ceilings))
+        if any(prior.token == extent.token and prior.start <= extent.end
+               and extent.start <= prior.end for prior in extents[:i]):
+            errors.append(f"{label}: separately recorded extents overlap")
+    return errors
+
+
+def _extent_fields(extents):
+    """Use the current book's first range as the primary display address."""
+    first, *extra = extents
+    return {"extent": first._asdict(),
+            **({"additional_extents": [item._asdict() for item in extra]} if extra else {})}
 
 
 def _english_version_problems(sources, fragments, *, passage_ids=None):
@@ -1312,7 +1345,7 @@ def _english_version_problems(sources, fragments, *, passage_ids=None):
             continue
         if language(identifier) in (None, "en"):
             yield identifier, (f"{identifier}: only a known non-English passage can link an English version")
-        extent = _extent(row.get("extent"))
+        extents = fragment_extents(row)
         seen = set()
         for link in versions:
             if (not isinstance(link, dict) or set(link) != {"passage_id", "basis", "coverage"}
@@ -1326,20 +1359,34 @@ def _english_version_problems(sources, fragments, *, passage_ids=None):
                 yield identifier, (f"{identifier}: {target_id} must be a distinct admitted English version of the same work")
                 continue
             seen.add(target_id)
-            other = _extent(target.get("extent"))
-            if (not extent or not other or other.token != extent.token
-                    or other.first_chapter > extent.first_chapter or other.last_chapter < extent.last_chapter
-                    or (other.first_chapter, other.first_verse) > (extent.last_chapter, extent.last_verse)
-                    or (other.last_chapter, other.last_verse) < (extent.first_chapter, extent.first_verse)):
+            others = fragment_extents(target)
+            def readable_in_each_chapter(extent):
+                overlapping = [other for other in others if other.token == extent.token
+                               and other.start <= extent.end and extent.start <= other.end]
+                return all(any(other.touches(chapter) for other in overlapping)
+                           for chapter in range(extent.first_chapter, extent.last_chapter + 1))
+
+            if not extents or not all(readable_in_each_chapter(extent) for extent in extents):
                 yield identifier, (f"{identifier}: {target_id} must overlap the locus and be readable in every source chapter")
-            elif link["coverage"] == "whole" and (
-                    (other.first_chapter, other.first_verse) > (extent.first_chapter, extent.first_verse)
-                    or (other.last_chapter, other.last_verse) < (extent.last_chapter, extent.last_verse)):
+            elif link["coverage"] == "whole" and not all(any(
+                    other.token == extent.token and other.start <= extent.start
+                    and other.end >= extent.end for other in others) for extent in extents):
                 yield identifier, (f"{identifier}: a whole English version must cover the full source locus")
 
 
 def _english_version_errors(sources, fragments, *, passage_ids=None) -> list[str]:
     return [message for _, message in _english_version_problems(sources, fragments, passage_ids=passage_ids)]
+
+
+def _publication_link_errors(root, sources, fragments, *, passage_ids=None):
+    errors = _english_version_errors(sources, fragments, passage_ids=passage_ids)
+    separated = [row for row in fragments if "additional_extents" in row
+                 and (passage_ids is None or row["passage_id"] in passage_ids)]
+    if separated:
+        ceilings = _chapter_ceiling(root)
+        for row in separated:
+            errors.extend(_fragment_extent_errors(root, row, row["passage_id"], ceilings))
+    return errors
 
 
 def validate(root: Path = ROOT) -> list[str]:
@@ -1359,9 +1406,10 @@ def validate(root: Path = ROOT) -> list[str]:
     scope = _catena_scope.Scope(root, works=sources.works)
     forms = book_forms(root)
     equivalent = _author_equivalences(data, where, errors)
+    aliases = _load_yaml(root / ALIASES_RELATIVE)
     groups = {
         (str(group.get("author")), str(group.get("work"))): group
-        for group in _load_yaml(root / ALIASES_RELATIVE).get("groups") or []
+        for group in aliases.get("groups") or []
     }
     ceilings = _chapter_ceiling(root)
 
@@ -1370,6 +1418,15 @@ def validate(root: Path = ROOT) -> list[str]:
         errors.append(f"{where}: fragments must be a nonempty list")
         return sorted(errors)
 
+    matched_works = {
+        entry["work_id"] for entry in (aliases.get("review") or {}).get("canonical_work_ids", [])
+        if isinstance(entry, dict) and isinstance(entry.get("work_id"), str)
+    }
+    matched_works.update(
+        row["work_id"] for row in fragments
+        if isinstance(row, dict) and isinstance(row.get("work_alias"), dict)
+        and isinstance(row.get("work_id"), str)
+    )
     seen: set[str] = set()
     for ordinal, fragment in enumerate(fragments, start=1):
         label = f"{where}: fragments[{ordinal}]"
@@ -1399,13 +1456,7 @@ def validate(root: Path = ROOT) -> list[str]:
         if not str(fragment.get("basis") or "").strip():
             errors.append(f"{label} needs a basis")
 
-        extent = _extent(fragment.get("extent"))
-        if extent is None:
-            errors.append(
-                f"{label} extent needs exactly {', '.join(sorted(EXTENT_FIELDS))}"
-            )
-        else:
-            errors.extend(_extent_errors(root, label, extent, ceilings))
+        errors.extend(_fragment_extent_errors(root, fragment, label, ceilings))
 
         # The work, and the author derived from it once.
         work_id = str(fragment["work_id"])
@@ -1426,7 +1477,19 @@ def validate(root: Path = ROOT) -> list[str]:
         errors.extend(_date_errors(label, fragment, work_id, work))
 
         alias = fragment.get("work_alias")
-        if not isinstance(alias, dict) or set(alias) != {"author", "work"}:
+        if "no_harvest_alias" in fragment:
+            reason = fragment["no_harvest_alias"]
+            titles = {str(title).casefold() for title in
+                      [(work or {}).get("title", ""), *((work or {}).get("alternate_titles") or [])] if title}
+            known_title = any(
+                group_author in (author, equivalent.get(author)) and any(
+                    title.casefold() in titles for title in [group_title, *group.get("titles", [])])
+                for (group_author, group_title), group in groups.items())
+            if not isinstance(reason, str) or not reason.strip() or "work_alias" in fragment:
+                errors.append(f"{label} needs either a work_alias or a specific no_harvest_alias reason")
+            elif work_id in matched_works or known_title:
+                errors.append(f"{label} no_harvest_alias contradicts a known harvest group")
+        elif not isinstance(alias, dict) or set(alias) != {"author", "work"}:
             errors.append(f"{label} work_alias needs exactly author and work")
         else:
             key = (str(alias["author"]), str(alias["work"]))
@@ -1652,7 +1715,9 @@ def _extent_errors(
         (extent.last_chapter, extent.last_verse),
     ):
         ceiling = _verse_ceiling(root, extent.token, chapter)
-        if ceiling is not None and (verse < 1 or verse > ceiling):
+        if ceiling is None and 1 <= chapter <= ceilings[extent.token]:
+            errors.append(f"{label} extent names {extent.token} {chapter} with no canonical verse bounds")
+        elif ceiling is not None and (verse < 1 or verse > ceiling):
             errors.append(
                 f"{label} extent names {extent.token} {chapter}:{verse}, past the "
                 f"canonical last verse {ceiling}"
@@ -1723,6 +1788,24 @@ def _voice_errors(
     return errors
 
 
+def is_container_work(work: dict) -> bool:
+    kind = str(work.get("work_type") or "")
+    return kind == "collected-volume" or "anthology" in kind or "collection" in kind
+
+
+def _passage_translators(fragment: dict, edition: dict) -> list[str]:
+    """Credit the hands responsible for this passage in a divided translation."""
+    roster = list(edition.get("translators") or ())
+    if "passage_translators" not in fragment:
+        return roster
+    names = fragment["passage_translators"]
+    if (not isinstance(names, list) or not names
+            or any(not isinstance(name, str) or name not in roster for name in names)
+            or len(set(names)) != len(names)):
+        raise ValueError("passage_translators must name distinct translators credited by the edition")
+    return names
+
+
 def _passage_errors(
     sources: Sources,
     label: str,
@@ -1790,7 +1873,7 @@ def _passage_errors(
                 f"{label} declares constituent_of {declared}, but the passage's "
                 f"edition is {edition_id}"
             )
-        elif "anthology" not in kind and "collection" not in kind:
+        elif not is_container_work(container_work):
             errors.append(
                 f"{label} declares constituent_of {declared}, whose work {reached} "
                 f"is {kind!r} and not a container"
@@ -1798,6 +1881,10 @@ def _passage_errors(
     if not str(edition.get("language") or "").strip():
         errors.append(f"{label}: {edition_id} declares no language")
     errors.extend(_voice_errors(sources, label, work_id, edition_id, edition))
+    try:
+        _passage_translators(fragment or {}, edition)
+    except ValueError as error:
+        errors.append(f"{label}: {error}")
 
     artifact = controlling_artifact(sources, passage, root=root)
     artifact_id = str((artifact or {}).get("id") or passage.get("segment_id")
@@ -2309,7 +2396,7 @@ def fragments_for_book(
     passage_ids=None,
     include_text_structure: bool = True,
     snippets=None,
-    validated_versions: bool = False,
+    validated_links: bool = False,
 ) -> list[dict[str, Any]]:
     """Every held fragment on a book, at its own extent, in chronological order.
 
@@ -2330,16 +2417,19 @@ def fragments_for_book(
             root, sources, data, passage_ids=passage_ids)
     else:
         snippet_errors = []
-    version_errors = ([] if validated_versions else
-                      _english_version_errors(sources, data.get("fragments") or [], passage_ids=passage_ids))
-    if snippet_errors or version_errors:
-        raise CatenaError("\n".join(snippet_errors + version_errors))
+    link_errors = ([] if validated_links else _publication_link_errors(
+        root, sources, data.get("fragments") or [], passage_ids=passage_ids))
+    if snippet_errors or link_errors:
+        raise CatenaError("\n".join(snippet_errors + link_errors))
     rows: list[dict[str, Any]] = []
     for fragment in data.get("fragments") or ():
         if passage_ids is not None and fragment.get("passage_id") not in passage_ids:
             continue
-        extent = _extent(fragment.get("extent"))
-        if extent is None or extent.token != token:
+        extents = fragment_extents(fragment)
+        if not extents:
+            raise CatenaError(f"{fragment.get('passage_id')}: invalid fragment extents")
+        local = [extent for extent in extents if extent.token == token]
+        if not local:
             continue
         passage = sources.passages.get(str(fragment["passage_id"])) or {}
         work_id = str(fragment["work_id"])
@@ -2382,7 +2472,7 @@ def fragments_for_book(
                 "voice": voice_of(work, edition),
                 "edition": str(edition.get("title") or ""),
                 "edition_published": str(edition.get("publication") or ""),
-                "translators": list(edition.get("translators") or ()),
+                "translators": _passage_translators(fragment, edition),
                 "locator": str(passage.get("locus") or ""),
                 **({"english_versions": fragment["english_versions"]} if "english_versions" in fragment else {}),
                 "rights": str(artifact.get("rights_status") or ""),
@@ -2403,18 +2493,12 @@ def fragments_for_book(
                 "container": str((fragment.get("constituent_of") or "")),
                 "basis": str(fragment.get("basis") or ""),
                 "text": passage_text,
-                "source_record": _catena_snippets.source_record(passage, artifact),
+                "source_record": _catena_snippets.source_record(passage, artifact, edition_id),
                 **({"snippets": _catena_snippets.project(
                     passage["text"], snippets[fragment["passage_id"]])}
                    if fragment["passage_id"] in snippets else {}),
                 **({"text_structure": structure_sidecar} if structure_sidecar is not None else {}),
-                "extent": {
-                    "token": extent.token,
-                    "first_chapter": extent.first_chapter,
-                    "first_verse": extent.first_verse,
-                    "last_chapter": extent.last_chapter,
-                    "last_verse": extent.last_verse,
-                },
+                **_extent_fields([local[0], *(e for e in extents if e != local[0])]),
             }
         )
     rows.sort(key=lambda row: (
@@ -2631,12 +2715,16 @@ def scripture_for_book(
             "unresolved": None,
         }
         begin, end = {"chapter": chapter}, {"chapter": chapter}
-        if token != _psalms.PSALMS_TOKEN:
-            path = root / BIBLES_RELATIVE / CANONICAL_BIBLE / "chapters" / token / f"{chapter}.json"
-            verses = json.loads(path.read_text(encoding="utf-8")).get("verses") or {}
-            numbers = sorted(int(key) for key in verses if str(key).isdigit())
-            if not numbers:
-                raise CatenaError(f"{path}: canonical chapter carries no numbered verses")
+        path = root / BIBLES_RELATIVE / CANONICAL_BIBLE / "chapters" / token / f"{chapter}.json"
+        verses = json.loads(path.read_text(encoding="utf-8")).get("verses") or {}
+        numbers = sorted(int(key) for key in verses if str(key).isdigit())
+        if not numbers:
+            raise CatenaError(f"{path}: canonical chapter carries no numbered verses")
+        if token == _psalms.PSALMS_TOKEN:
+            # Whole-psalm mappings must retain their open bounds through recasting.
+            # The verse picker separately needs the canonical printed endpoints.
+            citation["canonical_bounds"] = {"first": numbers[0], "last": numbers[-1]}
+        else:
             begin["verse"], end["verse"] = numbers[0], numbers[-1]
         try:
             converted = {
@@ -3116,9 +3204,9 @@ def _structure_files(
     discovery = _commentary_index(root)
     offered = offered_editions(root)
     snippets, snippet_errors = _catena_snippets.reviewed(root, sources, edges)
-    version_errors = _english_version_errors(sources, edges.get("fragments") or [])
-    if snippet_errors or version_errors:
-        raise CatenaError("\n".join(snippet_errors + version_errors))
+    link_errors = _publication_link_errors(root, sources, edges.get("fragments") or [])
+    if snippet_errors or link_errors:
+        raise CatenaError("\n".join(snippet_errors + link_errors))
     scope = _catena_scope.Scope(root, works=sources.works)
     scripture_editions = _scripture_editions(root)
     active_books: list[tuple[dict[str, Any], str, str, list[int], list[dict[str, Any]], dict[str, Any], list[dict[str, Any]], dict[str, dict[str, Any]]]] = []
@@ -3132,7 +3220,7 @@ def _structure_files(
         written.append(scripture_path)
         rows = fragments_for_book(
             root, token, scope=scope, sources=sources, edges=edges,
-            snippets=snippets, validated_versions=True,
+            snippets=snippets, validated_links=True,
         )
         leads = leads_for_book(root, token, book["name"], scope=scope, discovery=discovery)
         held_back = blocked_for_book(root, token, scope=scope, edges=edges)
@@ -3159,15 +3247,16 @@ def _structure_files(
             if not SAFE_ID.fullmatch(identifier):
                 raise CatenaError(f"passage id is not safe as a filename: {identifier!r}")
             path = texts / f"{identifier}.json"
-            files[path] = _serialise({"id": identifier, **carried})
-            written.append(path)
+            if path not in files:
+                files[path] = _serialise({"id": identifier, **carried})
+                written.append(path)
             # What the reader is about to fetch, said before they fetch it, and
             # in words rather than bytes: a reader chooses by length of reading.
             fragment["text_words"] = len(str(carried["text"]).split())
             metadata[identifier] = fragment
 
         active_books.append((book, token, folder, chapters, rows, leads, held_back, metadata))
-        batch_requests.append(([{"id": row["id"], "extent": row["extent"]} for row in rows], chapters))
+        batch_requests.append(([{"id": row["id"], **_extent_fields(fragment_extents(row))} for row in rows], chapters))
         batch_requests.append((
             [{"id": str(number), "extent": entry["extent"]} for number, entry in enumerate(held_back)],
             chapters,
@@ -3437,7 +3526,7 @@ const module_ = { exports: {} };
 new Function('module', 'exports', source)(module_, module_.exports);
 const cases = JSON.parse(fs.readFileSync(0, 'utf8'));
 const answers = cases.cases.map(function (one) {
-  return module_.exports.fragmentsOnChapter(cases.fragments, one.chapter).map(
+  return module_.exports.fragmentsOnChapter(cases.fragments, one.chapter, one.token).map(
     function (fragment) { return fragment.id; }
   );
 });
@@ -3461,8 +3550,9 @@ def replay_solved_chapters(root: Path = ROOT) -> tuple[list[str], str]:
     data = load_edges(root)
     cases = list(data.get("solved_chapters") or ())
     fragments = [
-        {"id": str(fragment["passage_id"]), "extent": fragment["extent"]}
+        {"id": str(fragment["passage_id"]), **_extent_fields(extents)}
         for fragment in data.get("fragments") or ()
+        if (extents := fragment_extents(fragment))
     ]
     # On stdin, not in argv. The payload carries every fragment's extent, and
     # at 1,351 fragments an argv of it exceeds the kernel's limit and the check
@@ -3510,7 +3600,7 @@ def _check(root: Path) -> int:
     data = load_edges(root)
     held = len(data.get("fragments") or ())
     books = {
-        str(fragment["extent"]["token"]) for fragment in data.get("fragments") or ()
+        extent.token for fragment in data.get("fragments") or () for extent in fragment_extents(fragment)
     }
     print(f"catena valid: fragments={held} books={len(books)} canon={len(canon(root))}")
     if skipped:

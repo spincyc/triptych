@@ -12,6 +12,19 @@ when an artifact manifest records an affirmative distribution basis. Those
 bytes keep their own status and are not offered under Triptych's CC BY 4.0
 license merely because they are committed beside project-created metadata.
 
+The Catena excerpt from Book XII of Cyril of Alexandria's *Commentary on John*
+reproduces Thomas Randell’s 1885 English translation of the exposition on
+John 20:1–9. The translation is public domain in the United States by publication
+date. Its source record identifies the two paragraphs on printed pages 650–651
+as preserved in the [Book XII transcription](https://www.tertullian.org/fathers/cyril_on_john_12_book12.htm).
+
+The Catena transcriptions of Theophylact of Ohrid on John 20:5–9 reproduce the
+Latin column of Migne’s *Patrologia Graeca* 124, Paris 1864, cols. 290–291. The
+historical translation by Johannes Oecolampadius, with revisions by Philippus
+Montanus and the Venetian editors, is public domain in the United States by
+publication date. The passage records identify the page images and textual bounds.
+[PG 123, editorial history](https://archive.org/details/bim_early-english-books-1641-1700_patrologiae-cursus-completus-_1864_123/page/n64/mode/1up)
+
 The bounded Basel 1525 *In Marcum* facsimile preserves Johannes Oecolampadius's
 Latin translation of Theophylact of Ohrid as printed by Andreas Cratander.
 Zentralbibliothek Zürich, B 82 | G, holds the digitized copy. The e-rara

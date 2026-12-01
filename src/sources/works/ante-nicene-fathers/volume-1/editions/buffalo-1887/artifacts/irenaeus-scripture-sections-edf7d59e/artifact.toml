@@ -1,0 +1,19 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.ante-nicene-fathers.volume-1.buffalo-1887.irenaeus-scripture-sections-edf7d59e"
+edition_id = "edition.ante-nicene-fathers.volume-1.buffalo-1887"
+artifact_type = "checked-transcription"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "English translation published in the United States in 1887, The Ante-Nicene Fathers, volume I (Buffalo, Christian Literature Publishing Company). The translation and its printed wording are in the U.S. public domain by publication date. The transcription contains only that historical text."
+rights_jurisdiction = "United States"
+provenance = "Complete selected numbered sections of Against Heresies, collated against printed pp. 477–479, 482–486 and 556 in the existing Internet Archive volume I facsimile. The complete PDF was reacquired from the archived source URL and its SHA-256 matched the existing artifact: b50e358eebf85f06794c4dba16777eb6d27a35688a6c7a828b46c9d2190be8cc. The tracked raw DjVu OCR furnished a locating and transcription aid."
+retrieved = "2026-11-30"
+sha256 = "edf7d59e666f1f79b12ab4fd78431b8da7f4e0d4ab1b331664815544fb62e67e"
+byte_size = 22818
+path = "src/sources/works/ante-nicene-fathers/volume-1/editions/buffalo-1887/artifacts/irenaeus-scripture-sections-edf7d59e/irenaeus-scripture-sections.txt"
+derived_from = "artifact.ante-nicene-fathers.volume-1.buffalo-1887.ia-facsimile-pdf-b50e358e"
+transformation = "Compare the tracked OCR with both columns of the facsimile page images rendered at 185 dpi. Follow printed section and chapter boundaries, repair optical glyph errors, drop running heads, section numerals, note signs and editorial footnotes, and retain brackets and the words of the body. Normalize quotation marks, horizontal spacing, line-end divisions and paragraph breaks, with one braced locator and its complete section per UTF-8 line."
+indexable = true
+encoding = "utf-8"

@@ -32,7 +32,11 @@ SPINE = {
         "english": {"author": "Author B", "work": "Synthetic translation", "date": 400,
                     "voice": "translation", "language": "en", "rights": "public-domain"},
     },
-    "fragments": [fragment("fixture.before", "latin", 1, 2),
+    "fragments": [{**fragment("fixture.before", "latin", 1, 2), "additional_extents": [
+                      {"token": "Gen", "first_chapter": 1, "last_chapter": 1,
+                       "first_verse": 11, "last_verse": 11},
+                      {"token": "2Kings", "first_chapter": 7, "last_chapter": 7,
+                       "first_verse": 14, "last_verse": 15}]},
                   fragment("fixture.touching", "latin", 2, 4),
                   fragment("fixture.english", "english", 3, 3),
                   fragment("fixture.after", "english", 7, 9),
@@ -124,6 +128,7 @@ class PassageReadersTest(unittest.TestCase):
         scenarios = [
             {"name": "focus", "hash": base + "&verses=3-4", "files": files,
              "steps": [{"do": "openEveryFragment", "label": "opened"}]},
+            {"name": "separate", "hash": base + "&verses=11&voice=original", "files": files},
             {"name": "voice", "hash": base + "&verses=3-4&voice=original", "files": files},
             {"name": "empty", "hash": base + "&verses=5-6", "files": files},
             {"name": "voice-empty", "hash": base + "&verses=1&voice=translation:en", "files": files},
@@ -171,6 +176,17 @@ class PassageReadersTest(unittest.TestCase):
                 for note in view["chain"]["notes"]:
                     self.assertIn(note, page["asideNotes"])
                 self.assertTrue(all(not group["open"] for group in page["authorGroups"]))
+
+    def test_focusing_a_second_range_preserves_every_address_in_both_readers(self):
+        page = self.pages["separate"]
+        self.assertEqual(page["fragmentIds"], ["fixture.before"])
+        label = "Genesis 1:1-2; Genesis 1:11; 2 Samuel 7:14-15"
+        self.assertEqual(page["extents"], [label])
+        view = self.adapter("view", "Gen", 1, "douay-rheims", "original", "11")
+        row, = view["chain"]["fragments"]
+        self.assertEqual(row["extent"], label)
+        self.assertEqual([(span["start"], span["end"]) for span in row["chapter_spans"]],
+                         [(1, 2), (11, 11)])
 
     def test_empty_focus_is_not_an_empty_chapter_and_does_not_fetch_text(self):
         page = self.pages["empty"]

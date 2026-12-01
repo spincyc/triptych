@@ -3631,7 +3631,7 @@ class ChronologyTest(ReplayTest):
         ("Severian of Gabala", "401", 6),
         ("Augustine of Hippo", "413", 3),
         ("Bede", "717", 35),
-        ("Alcuin of York", "796", 17),
+        ("Alcuin of York", "796", 18),
         ("Angelomus of Luxeuil", "845", 17),
         ("Remigius of Auxerre", "890", 11),
         ("Augustine of Hippo", None, 14),
@@ -3657,8 +3657,8 @@ class ChronologyTest(ReplayTest):
         groups = self.page("default")["authorGroups"]
         counts = [int(re.match(r"(\d+)", one["count"]).group(1)) for one in groups]
         self.assertEqual(counts, [count for _, _, count in self.EXPECTED])
-        self.assertEqual(sum(counts), 134)
-        self.assertEqual(self.page("default")["fragmentCount"], 134)
+        self.assertEqual(sum(counts), 135)
+        self.assertEqual(self.page("default")["fragmentCount"], 135)
 
     def test_every_expected_fragment_id_renders_exactly_once_in_order(self):
         # The correction review asked chronology to be proved by IDENTITY,
@@ -3709,13 +3709,13 @@ class VoiceCountTruthTest(ReplayTest):
         page = self.page("voice-held")
         self.assertEqual(
             page["tallyText"],
-            "134 fragments held · 28 in English translation"
+            "135 fragments held · 28 in English translation"
             " · 29 lead entries on the acquisition list")
 
     def test_the_unfiltered_tally_counts_the_corpus(self):
         self.assertEqual(
             self.page("default")["tallyText"],
-            "134 fragments held · 29 lead entries on the acquisition list")
+            "135 fragments held · 29 lead entries on the acquisition list")
 
     def test_a_chapter_with_nothing_says_nothing_held(self):
         self.assertEqual(self.page("nothing-held")["tallyText"], "Nothing held here")
@@ -3788,7 +3788,7 @@ class AuthorFilterRecoveryTest(ReplayTest):
 
     def test_a_partial_filter_is_reported_against_the_held_total(self):
         hidden = self.snapshot("hidden-author-carry", "hidden")
-        self.assertIn("134 fragments held here — 123 shown", hidden["sectionHeadings"])
+        self.assertIn("135 fragments held here — 124 shown", hidden["sectionHeadings"])
 
     def test_a_carried_exclusion_still_offers_the_switch_on_a_sole_author(self):
         gen42 = self.snapshot("hidden-author-carry", "gen42")
@@ -3962,9 +3962,9 @@ class RightsRenderingTest(ReplayTest):
                             for one in self.page("default")["sourceLines"]))
 
     def test_provenance_stands_whether_or_not_the_text_loads(self):
-        # Source lines exist for all 134 fragments before any text is fetched.
+        # Source lines exist for all 135 fragments before any text is fetched.
         self.assertEqual(len(self.page("voice-held")["snapshots"]["start"]["fetched"]), 7)
-        self.assertEqual(len(self.page("default")["sourceLines"]), 134)
+        self.assertEqual(len(self.page("default")["sourceLines"]), 135)
 
     def test_a_recorded_acknowledgement_renders_above_the_prose(self):
         """SYNTHETIC fixture: the notice arrives through the spine channel."""
@@ -4133,7 +4133,7 @@ class HashValidationTest(ReplayTest):
         recovered = self.snapshot("invalid-recovery", "recovered")
         self.assertFalse(recovered["errorSections"])
         self.assertEqual(recovered["referenceText"], "Genesis 1")
-        self.assertEqual(recovered["fragmentCount"], 134)
+        self.assertEqual(recovered["fragmentCount"], 135)
 
     def test_an_invalid_hashchange_replaces_rather_than_leaves_stale_content(self):
         broken = self.snapshot("hashchange-invalid", "broken")
@@ -4467,7 +4467,7 @@ class RecoveryFocusTest(ReplayTest):
         recovered = self.snapshot("keyboard-recovery", "recovered")
         self.assertFalse(recovered["errorSections"])
         self.assertEqual(recovered["referenceText"], "Genesis 1")
-        self.assertEqual(recovered["fragmentCount"], 134)
+        self.assertEqual(recovered["fragmentCount"], 135)
         self.assertEqual(recovered["activeElement"], "reading",
                          "focus must not be stranded on the removed link")
 
@@ -4564,7 +4564,7 @@ class CacheRecoveryTest(ReplayTest):
         self.assertTrue(any("could not be loaded" in one for one in failed["statusWrites"]))
         recovered = self.snapshot("spine-retry", "recovered")
         self.assertEqual(recovered["referenceText"], "Genesis 1")
-        self.assertEqual(recovered["fragmentCount"], 134)
+        self.assertEqual(recovered["fragmentCount"], 135)
         asked = [one for one in recovered["fetched"]
                  if one == "structure/catena/01-gen/001.json"]
         self.assertEqual(len(asked), 2, "the return visit must really ask again")
@@ -4646,10 +4646,10 @@ class TypedTruthStateTest(ReplayTest):
         page = self.page("blocked-with-held")
         self.assertEqual(
             page["tallyText"],
-            "134 fragments held · 1 work held, not renderable yet"
+            "135 fragments held · 1 work held, not renderable yet"
             " · 29 lead entries on the acquisition list")
         self.assertIn("Held, and not renderable yet", page["sectionHeadings"])
-        self.assertEqual(page["fragmentCount"], 134)
+        self.assertEqual(page["fragmentCount"], 135)
         self.assertEqual(len(page["blocked"]), 1)
 
     def test_true_absence_still_says_nothing_held(self):
@@ -4893,7 +4893,7 @@ class RecoveryFocusVisibilityTest(unittest.TestCase):
     """
 
     HARNESS = ROOT / "tools/tests/catena_recovery_focus_gate.mjs"
-    SITE = ROOT / "build/public-alpha/site"
+    SITE = Path(os.environ.get("TRIPTYCH_REVIEW_ROOT", ROOT / "build/public-alpha/site"))
 
     #: Every assertion the harness is required to make. A name that stops
     #: being reported is a weakened proof, and the run is checked against this
@@ -4915,6 +4915,11 @@ class RecoveryFocusVisibilityTest(unittest.TestCase):
         "the-recovery-really-failed",
         "failed-recovery-focus-is-visible-in-real-chromium",
         "the-failure-a-reader-is-standing-on-is-the-one-they-can-read",
+        "verse-to-commentary-and-back-393",
+        "verse-to-commentary-and-back-1024",
+        "bulk-expansion-reflects-manual-disclosures-393",
+        "bulk-expansion-reflects-manual-disclosures-1024",
+        "chapter-finder-and-step-controls-reflow-at-double-text",
     )
 
     @classmethod
@@ -5036,7 +5041,7 @@ class SupersededArrivalVoiceTest(ReplayTest):
         self.assertEqual(reader["voiceLabels"],
                          ["Everything held", "The author’s own language"],
                          "a Latin translation was never a voice of this page")
-        self.assertEqual(reader["fragmentCount"], 92)
+        self.assertEqual(reader["fragmentCount"], 93)
 
     def test_the_pushed_address_is_the_readers_own_route(self):
         reader = self.snapshot("parked-voice-superseded", "reader")
@@ -5051,7 +5056,7 @@ class SupersededArrivalVoiceTest(ReplayTest):
             self.rendered_state(self.snapshot("parked-voice-superseded", "reader")))
         self.assertEqual(
             self.page("parked-voice-superseded")["tallyText"],
-            "92 fragments held · 24 lead entries on the acquisition list")
+            "93 fragments held · 24 lead entries on the acquisition list")
 
 
 class SelfWriteEchoTest(ReplayTest):
@@ -5090,7 +5095,7 @@ class SelfWriteEchoTest(ReplayTest):
         page = self.page("echo-after-action")
         self.assertEqual(page["referenceText"], "Genesis 3")
         self.assertEqual(page["selectValues"]["chapter"], "3")
-        self.assertEqual(page["fragmentCount"], 92)
+        self.assertEqual(page["fragmentCount"], 93)
         self.assertEqual(page["hash"], GEN3)
         self.assertEqual(page["hashWrites"], [GEN2, GEN3],
                          "one write per commit, and no write for the echo")
@@ -5390,11 +5395,10 @@ class StaticDocumentTruthTest(unittest.TestCase):
         self.assertLess(self.page.index("</form>"), closing)
 
     def test_the_footer_agrees_with_what_actually_opens(self):
-        # Conditional on rendering, so it is also true with scripts off.
-        self.assertIn("Once the page renders, the chapter stands open", self.page)
-        self.assertIn("every commentator and fragment is closed until you open it", self.page)
-        self.assertNotIn("Everything here is closed until you open it", self.page)
-        self.assertNotIn("stand open on arrival", self.page)
+        footer = " ".join(self.page.split())
+        self.assertIn("A chapter with just one author opens that group for you", footer)
+        self.assertIn("find-in-page searches only the text you have opened", footer)
+        self.assertNotIn("every commentator and fragment is closed", footer)
 
     def test_the_footer_keeps_its_six_entrances(self):
         for entrance in ("../scripture/", "../liturgy/", "../history/",
@@ -6421,7 +6425,7 @@ class NumericVerseAndPathTest(ReplayTest):
         self.assertEqual(page["verseTexts"], [])
         self.assertEqual(page["chapterCounts"], [])
         self.assertTrue(any("extent is not present" in note for note in page["notices"]))
-        self.assertEqual(page["fragmentCount"], 134)
+        self.assertEqual(page["fragmentCount"], 135)
 
     def test_no_verse_value_is_coerced_into_scripture(self):
         # CORRECTED ORACLE (V6). This read `fragmentTexts` — the COMMENTARY —
@@ -6934,10 +6938,10 @@ class UnregressedScriptureTest(ReplayTest):
                          ["31 verses", "8 paragraphs"])
 
     def test_every_real_fragment_still_prints_its_tally(self):
-        # 134 fragments, 134 chips — asserted as a count of the chips
+        # 135 fragments, 135 chips — asserted as a count of the chips
         # THEMSELVES, which the deduplicated projection could never express.
         page = self.page("default")
-        self.assertEqual(page["fragmentCount"], 134)
+        self.assertEqual(page["fragmentCount"], 135)
         self.assertEqual(len(page["lengths"]), page["fragmentCount"])
 
 
@@ -7470,18 +7474,18 @@ class RootLanguageIdentityTest(ReplayTest):
             ["passage=en"])
 
     def test_every_language_attribute_written_is_a_language_subtag(self):
-        # The fragment sink, counted rather than deduplicated: 134 fragments
+        # The fragment sink, counted rather than deduplicated: 135 fragments
         # under Everything held, each carrying its own source's sound code,
         # and 28 under the English translation. `classes` and `dataStates`
         # are sets and would read the same for one attribute and for a
         # hundred; `langAttributes` is the whole journal in rendered order.
         held = self.page("bible-language-forms")["langAttributes"]
-        self.assertEqual(len(held), 134)
-        # Counted, so the three sinks account for all 134 and none is a
-        # substitute for another: 101 Latin, 28 English, 5 Greek.
+        self.assertEqual(len(held), 135)
+        # Counted, so the three sinks account for all 135 and none is a
+        # substitute for another: 102 Latin, 28 English, 5 Greek.
         self.assertEqual([held.count(one) for one in
                           ("fragment-text=la", "fragment-text=en", "fragment-text=grc")],
-                         [101, 28, 5])
+                         [102, 28, 5])
         voiced = self.page("bible-language-forms-voice")["langAttributes"]
         self.assertEqual(voiced, ["fragment-text=en"] * 28)
         for written in held + voiced:
@@ -7530,7 +7534,7 @@ class RootLanguageIdentityTest(ReplayTest):
                           "English translation", "Latin translation"])
         self.assertEqual(page["fragmentCount"], 28)
         self.assertEqual(page["tallyText"],
-                         "134 fragments held · 28 in English translation · "
+                         "135 fragments held · 28 in English translation · "
                          "29 lead entries on the acquisition list")
         self.assertEqual(page["filterLabels"],
                          ["Basil of Caesarea", "Gregory of Nyssa",
@@ -7610,15 +7614,15 @@ class EditionIdentityTest(ReplayTest):
         self.assertEqual(page["verseNumbers"], [str(n) for n in range(1, 32)])
         self.assertEqual(page["referenceText"], "Genesis 1")
         self.assertEqual(page["referenceBookText"], "Old Testament")
-        self.assertEqual(page["fragmentCount"], 134)
+        self.assertEqual(page["fragmentCount"], 135)
         self.assertEqual(page["tallyText"],
-                         "134 fragments held · 29 lead entries on the acquisition list")
+                         "135 fragments held · 29 lead entries on the acquisition list")
 
     def test_the_page_terminates(self):
         page = self.page("bible-identity-forms")
         self.assertEqual(page["busy"], "false")
         self.assertEqual(page["statusWrites"],
-                         ["Genesis 1, Douay-Rheims, 134 fragments held, "
+                         ["Genesis 1, Douay-Rheims, 135 fragments held, "
                           "29 lead entries on the acquisition list."])
         self.assertEqual(page["errorSections"], [])
 
@@ -7809,12 +7813,12 @@ class GenuinelyLateStaleWorkTest(ReplayTest):
                "blocked", "voice", "voiceLabels", "stepButtons", "classes",
                "langAttributes", "acknowledgements", "authorGroups")
 
-    GEN1_SPOKEN = ("Genesis 1, Douay-Rheims (Challoner), 134 fragments held,"
+    GEN1_SPOKEN = ("Genesis 1, Douay-Rheims (Challoner), 135 fragments held,"
                    " 29 lead entries on the acquisition list.")
-    GEN2_SPOKEN = ("Genesis 2, Douay-Rheims (Challoner), 108 fragments held,"
+    GEN2_SPOKEN = ("Genesis 2, Douay-Rheims (Challoner), 109 fragments held,"
                    " 24 lead entries on the acquisition list.")
-    GEN2_TALLY = "108 fragments held · 24 lead entries on the acquisition list"
-    GEN2_HEADINGS = ["108 fragments held here",
+    GEN2_TALLY = "109 fragments held · 24 lead entries on the acquisition list"
+    GEN2_HEADINGS = ["109 fragments held here",
                      "Believed to comment here — the acquisition list"]
 
     def steps_of(self, name: str) -> list:
@@ -7881,8 +7885,8 @@ class GenuinelyLateStaleWorkTest(ReplayTest):
         self.assertEqual(after["referenceText"], "Genesis 2")
         self.assertEqual(after["selectValues"],
                          {"book": "Gen", "chapter": "2", "bible": "douay-rheims"})
-        self.assertEqual(after["fragmentCount"], 108)
-        self.assertEqual(len(after["fragmentIds"]), 108)
+        self.assertEqual(after["fragmentCount"], 109)
+        self.assertEqual(len(after["fragmentIds"]), 109)
         self.assertEqual(after["fragmentIds"][0],
                          "passage.ambrose.hexameron.latin-migne-pl-14.6")
         self.assertEqual(
@@ -7912,7 +7916,7 @@ class GenuinelyLateStaleWorkTest(ReplayTest):
         self.assertEqual(after["referenceText"], "Genesis 2")
         self.assertEqual(after["selectValues"],
                          {"book": "Gen", "chapter": "2", "bible": "douay-rheims"})
-        self.assertEqual(after["fragmentCount"], 108)
+        self.assertEqual(after["fragmentCount"], 109)
         self.assertEqual(after["errorSections"], [])
         self.assertEqual(after["sectionHeadings"], self.GEN2_HEADINGS)
         for said in after["fragmentTexts"]:
@@ -7940,7 +7944,7 @@ class GenuinelyLateStaleWorkTest(ReplayTest):
         self.assertEqual(after["busy"], "false")
         self.assertEqual(after["activeElement"], "chapter-select")
         self.assertEqual(after["referenceText"], "Genesis 2")
-        self.assertEqual(after["fragmentCount"], 108)
+        self.assertEqual(after["fragmentCount"], 109)
         self.assertEqual(after["errorSections"], [])
         self.assertEqual(after["sectionHeadings"], self.GEN2_HEADINGS)
         # The refusal record belonged to the malformed Genesis 1 fixture; it
@@ -10074,7 +10078,7 @@ class V7UnreadableRootDomainClaimTest(ReplayTest):
         # commentary: the catena is rendered, counted and announced in full.
         page = self.page("v7-verses-list")
         self.assertEqual(page["tallyText"],
-                         "134 fragments held · 29 lead entries"
+                         "135 fragments held · 29 lead entries"
                          " on the acquisition list")
         self.assertEqual(page["errorSections"], [])
         self.assertEqual(page["hashWrites"], [])

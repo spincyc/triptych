@@ -106,7 +106,7 @@ class Scope:
             return _decision("unreviewed", "No intellectual work record establishes the commentary author.")
         kind = str(work.get("work_type") or "")
         responsible = str(work.get("responsible") or "")
-        if "anthology" in kind or kind == "patristic-collection" or re.search(r"\beditor\b", responsible, re.I):
+        if "anthology" in kind or kind in {"patristic-collection", "collected-volume"} or re.search(r"\beditor\b", responsible, re.I):
             return _decision("unreviewed", "Container/editor identity does not establish its constituent commentary author; use the constituent work.")
         result = self.author_decision(responsible)
         namespace_person = self.registry.for_work(work_id)

@@ -627,11 +627,51 @@
     return first <= wanted && wanted <= last;
   }
 
-  /** Every fragment standing under one chapter, in the order it was given. */
-  function fragmentsOnChapter(fragments, chapter) {
-    return records(fragments).filter(function (fragment) {
-      return touchesChapter(fragment.extent, chapter);
+  function normalizedExtent(value) {
+    const extent = bag(value);
+    return Object.freeze({
+      token: bookToken(ownData(extent, 'token')),
+      first_chapter: whole(ownData(extent, 'first_chapter')),
+      last_chapter: whole(ownData(extent, 'last_chapter')),
+      first_verse: whole(ownData(extent, 'first_verse')),
+      last_verse: whole(ownData(extent, 'last_verse'))
     });
+  }
+
+  function completeExtent(extent) {
+    return Boolean(extent.token && extent.first_chapter && extent.first_verse &&
+      extent.last_chapter && extent.last_verse && (extent.first_chapter < extent.last_chapter ||
+        (extent.first_chapter === extent.last_chapter && extent.first_verse <= extent.last_verse)));
+  }
+
+  function additionalExtents(row) {
+    const raw = ownData(bag(row), 'additional_extents');
+    if (!Array.isArray(raw)) return [];
+    const result = [];
+    for (let i = 0; i < raw.length; i++) {
+      const extent = normalizedExtent(ownData(raw, String(i)));
+      if (completeExtent(extent)) result.push(extent);
+    }
+    return result;
+  }
+
+  function fragmentExtents(fragment) {
+    const row = bag(fragment);
+    return [bag(ownData(row, 'extent')), ...additionalExtents(row)];
+  }
+
+  // The generator places the current book's first range at the head of its row.
+  // The other ranges remain visible in the label, including those in other books.
+  function bookExtents(fragment, token) {
+    const extents = fragmentExtents(fragment);
+    const book = token === undefined ? extents[0].token : token;
+    return extents.filter((extent) => extent.token === book);
+  }
+
+  /** Every fragment standing under one chapter, in the order it was given. */
+  function fragmentsOnChapter(fragments, chapter, token) {
+    return records(fragments).filter((fragment) => bookExtents(fragment, token)
+      .some((extent) => touchesChapter(extent, chapter)));
   }
 
   /** A focus is one inclusive verse range in this canonical chapter. Empty
@@ -665,8 +705,9 @@
   function passageSelection(file, chapter, verses, voice, excluded) {
     const all = chapterFragments(file);
     const focus = parseVerses(verses);
+    const token = ownData(bag(file), 'token');
     const overlapping = focus ? (focus.key
-      ? all.filter((row) => touchesPassage(row.extent, chapter, focus.key)) : all) : [];
+      ? all.filter((row) => bookExtents(row, token).some((extent) => touchesPassage(extent, chapter, focus.key))) : all) : [];
     const fragments = overlapping.filter((row) => matchesVoice(row, voice));
     const hidden = new Set(list(excluded).map(sound).filter(Boolean));
     const visible = fragments.filter((row) => !row.author || !hidden.has(row.author));
@@ -736,6 +777,14 @@
     }
     if (firstVerse === lastVerse) return book + ' ' + first;
     return book + ' ' + first + '-' + lastVerse;
+  }
+
+  function formatFragmentExtent(fragment, bookName, canon) {
+    const extents = fragmentExtents(fragment);
+    return extents.map((extent) => {
+      const book = extent.token === extents[0].token ? bookName : bookOf(canon, extent.token)?.name;
+      return formatExtent(extent, book);
+    }).join('; ');
   }
 
   /** Does this fragment cross a chapter boundary? The page says so when it does. */
@@ -886,12 +935,12 @@
     return versions;
   }
 
-  function englishVersionLabels(versions, bookName) {
+  function englishVersionLabels(versions, bookName, canon) {
     const rows = records(versions);
     const names = rows.map((version) => {
       const target = bag(version.fragment);
       return [version.coverage === 'whole' ? 'Whole passage in English' : 'English excerpt',
-        formatExtent(target.extent, bookName), rows.length > 1 ? sound(target.locator) : '']
+        formatFragmentExtent(target, bookName, canon), rows.length > 1 ? sound(target.locator) : '']
         .filter(Boolean).join(' · ');
     });
     return names.map((name, index) => {
@@ -979,7 +1028,7 @@
     // request asked the same question and the review did not answer it.
     if (!id && !author && !work) return null;
 
-    const extent = bag(said('extent'));
+    const extra = additionalExtents(own);
     const voice = sound(said('voice'));
     const rawDate = said('date');
     const composition = compositionDateMetadata({ date: rawDate,
@@ -1100,13 +1149,8 @@
       text_words: whole(said('text_words')),
       // The same four numbers the locus is printed from and the chapter
       // membership is decided by, asked once so the two cannot disagree.
-      extent: {
-        token: bookToken(ownData(extent, 'token')),
-        first_chapter: whole(ownData(extent, 'first_chapter')),
-        last_chapter: whole(ownData(extent, 'last_chapter')),
-        first_verse: whole(ownData(extent, 'first_verse')),
-        last_verse: whole(ownData(extent, 'last_verse'))
-      },
+      extent: normalizedExtent(said('extent')),
+      ...(extra.length ? {additional_extents: Object.freeze(extra)} : {}),
       locator: sound(said('locator')),
       edition: sound(said('edition')),
       edition_published: sound(said('edition_published')),
@@ -1761,7 +1805,6 @@
 
   /** One projected fragment row, sealed with the two members that are not scalar. */
   function freezeRow(row) {
-    Object.freeze(row.extent);
     Object.freeze(row.translators);
     return Object.freeze(row);
   }
@@ -2082,11 +2125,9 @@
     return blocks.length ? Object.freeze(blocks) : plainBlocks(full.slice(lo, hi));
   }
 
-  function fragmentChapterSpan(fragment, chapter) {
-    const row = bag(fragment);
+  function chapterSpan(ext, chapter) {
     const ch = whole(chapter);
     if (ch === null) return null;
-    const ext = bag(ownData(row, 'extent'));
     const fc = whole(ownData(ext, 'first_chapter')), lc = whole(ownData(ext, 'last_chapter'));
     const fv = whole(ownData(ext, 'first_verse')), lv = whole(ownData(ext, 'last_verse'));
     if (fc === null || lc === null || ch < fc || ch > lc) return null;
@@ -2096,6 +2137,15 @@
     const end = crossesAfter ? null : (lv === null ? start : lv);
     if (end !== null && end < start) return null;
     return Object.freeze({ start, end, crossesBefore, crossesAfter });
+  }
+
+  function fragmentChapterSpans(fragment, chapter) {
+    return bookExtents(fragment).map((extent) => chapterSpan(extent, chapter)).filter(Boolean)
+      .sort((a, b) => a.start - b.start || (a.end ?? Infinity) - (b.end ?? Infinity));
+  }
+
+  function fragmentChapterSpan(fragment, chapter) {
+    return fragmentChapterSpans(fragment, chapter)[0] || null;
   }
 
   /** Map canonical verse numbers in `chapter` to covering fragments from the
@@ -2108,22 +2158,22 @@
     const rows = records(fragments);
     const acc = new Map();
     for (const row of rows) {
-      const span = fragmentChapterSpan(row, ch);
-      if (!span) continue;
-      const lo = Math.max(1, span.start);
-      const hi = span.end !== null ? (maxV !== null ? Math.min(span.end, maxV) : span.end)
-        : (maxV !== null ? maxV : lo);
-      if (hi < lo) continue;
-      const id = ident(ownData(row, 'id'));
-      const author = sound(ownData(row, 'author'));
-      for (let v = lo; v <= hi; v += 1) {
-        let entry = acc.get(v);
-        if (!entry) {
-          entry = { ids: [], authors: [] };
-          acc.set(v, entry);
+      for (const span of fragmentChapterSpans(row, ch)) {
+        const lo = Math.max(1, span.start);
+        const hi = span.end !== null ? (maxV !== null ? Math.min(span.end, maxV) : span.end)
+          : (maxV !== null ? maxV : lo);
+        if (hi < lo) continue;
+        const id = ident(ownData(row, 'id'));
+        const author = sound(ownData(row, 'author'));
+        for (let v = lo; v <= hi; v += 1) {
+          let entry = acc.get(v);
+          if (!entry) {
+            entry = { ids: [], authors: [] };
+            acc.set(v, entry);
+          }
+          if (id && !entry.ids.includes(id)) entry.ids.push(id);
+          if (author && !entry.authors.includes(author)) entry.authors.push(author);
         }
-        if (id) entry.ids.push(id);
-        if (author && !entry.authors.includes(author)) entry.authors.push(author);
       }
     }
     const verses = Array.from(acc.keys()).sort((a, b) => a - b);
@@ -2212,23 +2262,15 @@
       const row = bag(ownData(rows, String(i)));
       const id = ownData(row, 'id'), start = ownData(row, 'start'), end = ownData(row, 'end');
       const locator = ownData(row, 'locator'), basis = ownData(row, 'basis');
-      const rawExtent = bag(ownData(row, 'extent'));
-      const extent = Object.create(null);
-      extent.token = bookToken(ownData(rawExtent, 'token'));
-      for (const key of ['first_chapter', 'first_verse', 'last_chapter', 'last_verse']) {
-        extent[key] = whole(ownData(rawExtent, key));
-      }
+      const extent = normalizedExtent(ownData(row, 'extent'));
       if (typeof id !== 'string' || !/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(id) || ids.has(id) ||
           !Number.isSafeInteger(start) || !Number.isSafeInteger(end) || start < 0 || end <= start ||
           (out.length && start < out[out.length - 1].end) ||
           end > text.length || !boundary(start) || !boundary(end) || !sound(text.slice(start, end)) ||
           (start > 0 && !/\s/u.test(text[start - 1])) || (end < text.length && !/\s/u.test(text[end])) ||
-          !sound(locator) || !sound(basis) || !extent.token ||
-          [extent.first_chapter, extent.first_verse, extent.last_chapter, extent.last_verse].some((n) => n === null) ||
-          extent.last_chapter < extent.first_chapter ||
-          (extent.first_chapter === extent.last_chapter && extent.last_verse < extent.first_verse)) return null;
+          !sound(locator) || !sound(basis) || !completeExtent(extent)) return null;
       ids.add(id);
-      out.push(Object.freeze({ id, start, end, extent: Object.freeze(extent), locator, basis,
+      out.push(Object.freeze({ id, start, end, extent, locator, basis,
         text: text.slice(start, end) }));
     }
     return Object.freeze(out);
@@ -2563,7 +2605,9 @@
       const citation = bag(bag(root.chapters)[String(chapter)]);
       const loci = list(bag(citation.loci).vulgate);
       const locus = bag(loci[0]);
-      const first = whole(locus.first), last = whole(locus.last);
+      const wholePsalm = token === 'Ps' && locus.first === null && locus.last === null;
+      const bounds = wholePsalm ? bag(citation.canonical_bounds) : locus;
+      const first = whole(bounds.first), last = whole(bounds.last);
       if (root.schema !== 'triptych-catena-scripture/v1' || root.token !== token ||
           citation.token !== token || citation.numbering !== 'vulgate' ||
           loci.length !== 1 || locus.chapter !== chapter || (locus.book && locus.book !== token) ||
@@ -3605,6 +3649,7 @@
     textPayload: textPayload,
     textBlocks: textBlocks,
     fragmentChapterSpan: fragmentChapterSpan,
+    fragmentChapterSpans: fragmentChapterSpans,
     verseCommentaryMap: verseCommentaryMap,
     commentaryByVerse: commentaryByVerse,
     dedupeNotes: dedupeNotes,
@@ -3617,6 +3662,7 @@
     failureSaid: failureSaid,
     TEXT_SCHEMA: TEXT_SCHEMA,
     formatExtent: formatExtent,
+    formatFragmentExtent: formatFragmentExtent,
     spansChapters: spansChapters,
     chapterVoices: chapterVoices,
     matchesVoice: matchesVoice,

@@ -1,0 +1,19 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.cyril-of-alexandria.commentary-on-john.english-pusey-randell-lfc-1874-1885.book-12-john-20-1-9-88dfc505"
+edition_id = "edition.cyril-of-alexandria.commentary-on-john.english-pusey-randell-lfc-1874-1885"
+artifact_type = "checked-transcription"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "The 1885 Library of Fathers English translation is in the United States public domain by publication date. This selection contains only the historical translation."
+rights_jurisdiction = "United States"
+provenance = "Two expository paragraphs following the John 20:1–9 lemma in Thomas Randell’s English of Book XII, printed pp. 650–651 as numbered by the registered electronic witness. Retrieved bytes match the registered Book XII HTML digest."
+retrieved = "2026-11-30"
+sha256 = "88dfc505865a869a78dca790dba8b856f6ed7fdc177904181c41c210eafe231d"
+byte_size = 2961
+path = "src/sources/works/cyril-of-alexandria/commentary-on-john/editions/english-pusey-randell-lfc-1874-1885/artifacts/book-12-john-20-1-9-88dfc505/john-20-1-9.txt"
+derived_from = "artifact.cyril-of-alexandria.commentary-on-john.english-pusey-randell-lfc-1874-1885.tertullian-org-book12-ec1fa9b7"
+transformation = "Select the two complete commentary paragraphs at HTML lines 438–440 after the John 20:1–9 lemma and before the next lemma (20:10–11). Remove markup and the embedded page marker, decode entities and collapse whitespace within each paragraph. Write each paragraph on one LF-terminated UTF-8 line."
+indexable = true
+encoding = "utf-8"
