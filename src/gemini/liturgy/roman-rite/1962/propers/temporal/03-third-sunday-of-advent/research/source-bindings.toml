@@ -1,0 +1,833 @@
+# Source bindings for Third Sunday of Advent (1962 Missale Romanum).
+# All source_id values and source_fingerprint digests resolved mechanically
+# against tools/source-library on 2026-12-01.
+
+schema = 2
+record_type = "bindings"
+document = "liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent"
+
+[[bindings]]
+source_id = "artifact.catholic-church.missale-romanum.vatican-typica-1962.cmaa-facsimile-pdf"
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["Proprium de tempore, Dominica tertia Adventus, printed pp. 4-5 (PDF pp. 85-86, units 21-30, opening heading/rank/station block, local rubrics)", "Rubricae generales, printed p. XX (PDF p. 18, RG 128 a, 131, 137)"]
+context = "Controlling 1962 Vatican typical edition facsimile PDF (SHA-256 648fdb8fe830ed65a08aa4a95de6f94424c533ddf2398c8fc26b18735fd3518a, 82,815,941 bytes; storage = remote, rights unresolved). Visually collated at 400 dpi on PDF pp. 85-86 (all ten proper bodies units 21-30, opening heading/rank/station DOMINICA TERTIA ADVENTUS / I classis / Statio ad S. Petrum, ferial Alleluia omission rubric, Credo cue, Praefatio de Ssma Trinitate, confirming Epistle v. 5 Dominus prope est without enim, exsuperat, intellegentias, Offertory cue Ps. 84, 2 with Ps 84:2-3a body, and Communion vocative Dicite: pusillanimes, confortamini et nolite timere) and at 300 dpi on PDF p. 18 (RG 128 a violet, RG 131 optional rose, RG 137 dalmatics/folded chasubles abolished). No PDF/PNG bytes tracked in Git; registered at text-free visual-collation passage passage.catholic-church.missale-romanum.vatican-typica-1962.temporal-advent-3-scriptural-propers-and-rubrics-collation-2026-12-01."
+source_fingerprint = "sha256:489586789f24da05ee18ba23686f134dd71e18c7a91bd4b22190fa922d10dd76"
+verified_on = "2026-12-01"
+notes = "Visual collation control only; preexisting Latin proper bodies travel lawfully under 17 U.S.C. 103(b) paired with registered public-domain pre-1931 Missals (Tours Mame 1922, Pustet 1862, Tournai 1889)."
+
+[[bindings]]
+source_id = "passage.catholic-church.missale-romanum.vatican-typica-1962.temporal-advent-3-scriptural-propers-and-rubrics-collation-2026-12-01"
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Registered text-free 400/300 dpi CMAA 1962 page-image visual-collation control covering the opening heading/rank/station block, all six scriptural proper bodies (units 21, 23, 24, 26, 27, 29), re-verification of units 22, 25, 28, and 30, local rubrics on PDF pp. 85-86 (printed pp. 4-5), and RG 128 a, 131, and 137 on PDF p. 18 (printed p. XX)."
+source_fingerprint = "sha256:79faa2a58f61ac1edd04d0de4c0df9ea6571d26656b00b21dbca3f53652ce181"
+verified_on = "2026-12-01"
+
+[[bindings]]
+source_id = "passage.catholic-church.missale-romanum.vatican-typica-1962.temporal-advent-3-orations"
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "200/400 dpi CMAA 1962 page-image collation verifying the Collect (unit 22, printed p. 4 L / PDF p. 85 L), Secret (unit 28, printed p. 5 R / PDF p. 86 R), and Postcommunion (unit 30, printed p. 5 R / PDF p. 86 R) of Dominica tertia Adventus; re-verified at 400 dpi on 2026-12-01."
+source_fingerprint = "sha256:023bead7fae850db86c30f1b495589207ffb539acea9f779248b1ec81a026a2a"
+verified_on = "2026-12-01"
+
+[[bindings]]
+source_id = "passage.catholic-church.missale-romanum.vatican-typica-1962.phase5-latin22-advent-3-alleluia"
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "200/400 dpi CMAA 1962 page-image collation verifying unit 25 Alleluia (Excita, Domine, potentiam tuam, et veni, ut salvos facias nos) on printed p. 5 L top / PDF p. 86 L top; re-verified at 400 dpi on 2026-12-01."
+source_fingerprint = "sha256:def46f1d6ec75a813d223b62d0929f18bce2694a76c204779e69d6131c85e690"
+verified_on = "2026-12-01"
+
+[[bindings]]
+source_id = "passage.catholic-church.missale-romanum.vatican-typica-1962.rubricae-generales-missalis"
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "1962 Missal front-matter Rubricae generales Missalis nn. 424-432 and 466-510: governs Prayers at Foot of Altar, Gloria Patri, Gloria omission in Advent (431-432), Credo (475-476), Secret (480-481), Trinity Preface (494 b), Roman Canon (500-501), Postcommunion (505), dismissal, and Last Gospel (509-510)."
+source_fingerprint = "sha256:33a6853806d9d65ee4a5e322277e7656ca592fb02d9b995f655c2767f992ce84"
+verified_on = "2026-12-01"
+
+[[bindings]]
+source_id = "passage.catholic-church.missale-romanum.vatican-typica-1962.temporal-s-luciae-virginis-martyris-orations"
+role = "context"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "1962 Missal Proprium Sanctorum control (printed pp. 439-440 / PDF pp. 520-521) identifying the occurring 3rd-class fixed feast S. Luciae Virginis et Martyris (13 December) impeded and wholly omitted without commemoration on Sunday, 13 December 2026 under RG 11 a, 15, 91, 109, and 111 a."
+source_fingerprint = "sha256:6dd4b8aa2cc54e3aba5eb7a3f543af319ba4817cadf01be3454c4cc9f213cd75"
+verified_on = "2026-12-01"
+
+[[bindings]]
+source_id = "segment.catholic-church.rubricae-breviarii-et-missalis-romani.latin-aas-52-1960.aas-52-1960-pages-597-740"
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Codex rubricarum (1960) promulgated in AAS 52 (1960), pp. 597-740 (RG 11 a, 15, 91, 95, 109, 111 a, 128 a, 131, 137; RGMR 299, 434 a, 454, 457 d, 480-481, 494 b, 505, 507; Variationes II.13, IV.18, pp. 708-709) governing dated occurrence 2026-12-13, rose vestments, dalmatics, abolition of pre-1955 seasonal orations, and ferial resumption."
+source_fingerprint = "sha256:99b9d84223f3698f1d43229d0b0e28b639070ce3f4be3c6dad3b841212af8650"
+verified_on = "2026-12-01"
+
+[[bindings]]
+source_id = "passage.holy-see.acta-apostolicae-sedis.volume-52-1960.rubricae-generales-n-11"
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Codex rubricarum (1960) RG 11 a (AAS 52 p. 598): Sundays I-IV of Advent are Sundays of the 1st class."
+source_fingerprint = "sha256:2e532db18520e09220660589cc9f884013594095145c3ddd201ea90b28108994"
+verified_on = "2026-12-01"
+
+[[bindings]]
+source_id = "passage.holy-see.acta-apostolicae-sedis.volume-52-1960.rubricae-generales-n-15"
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Codex rubricarum (1960) RG 15 (AAS 52 p. 598): a 1st-class Sunday takes precedence over any occurring feast except the Immaculate Conception (impeding St. Lucy on Sunday, 13 December 2026)."
+source_fingerprint = "sha256:f2d23dea01ef2313547285ec663d0c2cb798587609a9b3cc0a6ec26992939cc8"
+verified_on = "2026-12-01"
+
+[[bindings]]
+source_id = "passage.holy-see.acta-apostolicae-sedis.volume-52-1960.rubricae-generales-n-91-tabella"
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Codex rubricarum (1960) RG 91 Table of Precedence (AAS 52 pp. 610-612): places 1st-class Sundays of Advent (row 6) above 3rd-class universal feasts such as St. Lucy (row 24)."
+source_fingerprint = "sha256:481f0e79f6d8a63ff2e9e97c9c6c2da1c522327ccf6cbff1582c5fb45cdd56c7"
+verified_on = "2026-12-01"
+
+[[bindings]]
+source_id = "passage.holy-see.acta-apostolicae-sedis.volume-52-1960.rubricae-generales-n-109"
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Codex rubricarum (1960) RG 109 (AAS 52 p. 615): defines privileged vs. ordinary commemorations, classifying a 3rd-class saint's feast as an ordinary commemoration."
+source_fingerprint = "sha256:616918d69863262b141ac58be07855fe25091fdebe569306754e14496ab4de0e"
+verified_on = "2026-12-01"
+
+[[bindings]]
+source_id = "passage.holy-see.acta-apostolicae-sedis.volume-52-1960.rubricae-generales-n-111-a"
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Codex rubricarum (1960) RG 111 a (AAS 52 p. 615): on 1st-class liturgical days no commemoration is admitted except one privileged commemoration, wholly omitting St. Lucy on 2026-12-13."
+source_fingerprint = "sha256:69435d78b9b5e513062ff3e93539a3e41f383a77fdfc4298ed06719dfeeff32c"
+verified_on = "2026-12-01"
+
+[[bindings]]
+source_id = "passage.holy-see.acta-apostolicae-sedis.volume-52-1960.rubricae-generales-n-131"
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Codex rubricarum (1960) RG 131 (AAS 52 p. 620): permits rose-colored vestments (adhiberi possunt) on the Third Sunday of Advent and Fourth Sunday of Lent, strictly in the Office and Mass of the Sunday alone."
+source_fingerprint = "sha256:be44965aafdfd303cad3bc6848db14fa9c8c66406a1f9a86d38114411a856186"
+verified_on = "2026-12-01"
+
+[[bindings]]
+source_id = "passage.holy-see.acta-apostolicae-sedis.volume-52-1960.rubricae-generales-n-137"
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Codex rubricarum (1960) RG 137 (AAS 52 p. 621): deacon and subdeacon wear dalmatic and tunicle in Mass; folded chasubles (planetae plicatae) and broad stole are abolished."
+source_fingerprint = "sha256:efeba9361129f692653ca8f52bd0be548cfbf32d5b09ca68c5165d44f35f3af6"
+verified_on = "2026-12-01"
+
+[[bindings]]
+source_id = "passage.holy-see.acta-apostolicae-sedis.volume-52-1960.rubricae-generales-missalis-n-299"
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Codex rubricarum (1960) RGMR 299 (AAS 52 p. 648): governs ferial resumption of the Sunday Advent Mass on unimpeded ferias without proper Masses (Mon 14, Tue 15, Thu 17 Dec 2026: violet, no Alleluia, no Credo, Common Preface)."
+source_fingerprint = "sha256:ba322ea0a01a577dc7bc8136adc20aeef38de4e529b9bbfb48897b4e76a70d9c"
+verified_on = "2026-12-01"
+
+[[bindings]]
+source_id = "passage.holy-see.acta-apostolicae-sedis.volume-52-1960.rubricae-generales-missalis-n-507"
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Codex rubricarum (1960) RGMR 507 (AAS 52 pp. 680-681): prescribes Ite, missa est at the end of Mass (superseding pre-1960 Benedicamus Domino in ordinary non-Gloria Masses)."
+source_fingerprint = "sha256:b98b470c11092ed4a9ce240f8e7d67e68e33ad60bd21443966c35eee6b999935"
+verified_on = "2026-12-01"
+
+[[bindings]]
+source_id = "passage.acta-papal-archives.aas.050.1958-acta-aas-050.instructio-de-musica-sacra-n-81-a"
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Sacred Congregation of Rites, Instructio de musica sacra (3 Sept 1958), AAS 50 p. 654, n. 81 a: general prohibition of organ and musical instruments during Advent from First Vespers of Advent I through None of the Vigil of Christmas."
+source_fingerprint = "sha256:aa4cbc6a44838d8acb8ddb5d68b7e6d441922e77677d81ed44c7e316d2754f56"
+verified_on = "2026-12-01"
+
+[[bindings]]
+source_id = "passage.acta-papal-archives.aas.050.1958-acta-aas-050.instructio-de-musica-sacra-n-83"
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Sacred Congregation of Rites, Instructio de musica sacra (3 Sept 1958), AAS 50 p. 654, n. 83 b: permits the sound of the organ or harmonium alone on the Third Sunday of Advent and Fourth Sunday of Lent."
+source_fingerprint = "sha256:c89b0da27ea8af71b3a901ae92f09be92fe16d4984146ecdcfca6b343ed7f8d2"
+verified_on = "2026-12-01"
+
+[[bindings]]
+source_id = "artifact.fssp-france.ordo-du-mois.2026-11-29-web.ordo-84aa7cd5"
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["décembre 2026 table, HTML line 199 (<div class=\"wp-ordo wp-ordo-796287879\">, <p> entries 13-19 of 32: Dimanche 13 décembre through Samedi 19 décembre 2026)"]
+context = "FSSP France Ordo du mois (SHA-256 84aa7cd5d259b481e7de3d8cf99455293b6df6830c7c33f8769074f6df8a2081, 165,314 bytes, storage = restricted; raw HTML kept outside Git). Directly inspected on 2026-12-01: HTML line 199 <p> entry 13 confirms Dimanche 13 décembre : 3e dimanche de l'Avent (1ère classe, Rose) with St. Lucy omitted, and entries 14-19 on the same line confirm Mon 14/Tue 15 3rd-cl. ferias, Wed 16/Fri 18/Sat 19 2nd-cl. Ember Days, and Thu 17 2nd-cl. Greater Feria (all Violet). Registered at passage.fssp-france.ordo-du-mois.2026-11-29-web.advent-3-2026-12-13."
+source_fingerprint = "sha256:e193982cd0170411be34f8c9686dc4a4326a89467923a45e74acfbb14c6eb547"
+verified_on = "2026-12-01"
+notes = "Metadata and dated-occurrence verification only; raw HTML not copied into tracked repository paths."
+
+[[bindings]]
+source_id = "passage.fssp-france.ordo-du-mois.2026-11-29-web.advent-3-2026-12-13"
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Registered metadata-only institutional 1962 Ordo verification confirming Sunday, 13 December 2026 (3e dimanche de l'Avent, 1ère classe, Rose, St. Lucy omitted) and the Third Week of Advent schedule on HTML line 199 (<p> entries 13-19 of 32); raw HTML kept outside Git."
+source_fingerprint = "sha256:204e27c121e74f6567d129da08169e913f9532a0b921629d374d962202e1b5ab"
+verified_on = "2026-12-01"
+
+[[bindings]]
+source_id = "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ia-scan-pdf-9873693a"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["Proprium de Tempore, Dominica III Adventus, printed pp. 6-7 (PDF pp. 120-121)"]
+context = "Pre-1931 U.S. public-domain Roman Missal facsimile (Tours Mame 1922, SHA-256 9873693a2937c6a573ed050351b30c545b7464b87b06390785e504fb0aac7005, 51,720,493 bytes, storage = remote). Visually collated at 300 dpi across PDF pp. 120-121 on 2026-12-01: corroborates all ten proper bodies of Dominica III Adventus word-for-word against CMAA 1962 (differing only in declared orthography/pointing: consonantal j, intelligentias, minor pointing/abbreviated Collect and Postcommunion cues, and abolished pre-1960 seasonal-oration cross-references). Registered at passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.temporal-advent-3-ten-propers-collation-2026-12-01."
+source_fingerprint = "sha256:11fde86ecd5f8addfdc68c4cb278118f703a47704b35a8e5b415b311400fc070"
+verified_on = "2026-12-01"
+notes = "Establishes lawful U.S. public-domain Latin publication under 17 U.S.C. 103(b) for all ten proper elements."
+
+[[bindings]]
+source_id = "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.temporal-advent-3-ten-propers-collation-2026-12-01"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Registered public-domain pre-1931 visual-collation passage confirming all ten appointed Latin proper bodies of Dominica III Adventus on 300 dpi renders of Tours Mame 1922 PDF pp. 120-121 (printed pp. 6-7) under 17 U.S.C. 103(b)."
+source_fingerprint = "sha256:6f3adcf36573aa8d38981114a3e34b0cae18f564aafca71aee517c3eb5a6b0db"
+verified_on = "2026-12-01"
+
+[[bindings]]
+source_id = "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.coldrev-1962-ordinary-praefatio-de-ss-trinitate"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Public-domain Tours Mame 1922 Latin text of Praefatio de Sanctissima Trinitate (printed pp. 335-336 / PDF pp. 449-450), collated against CMAA 1962 n. 1082 (printed p. 293 / PDF p. 374)."
+source_fingerprint = "sha256:8a551581f6b017c183867bbee9125ef70fdbf307f26594b6ecab9023693e46e4"
+verified_on = "2026-12-01"
+
+[[bindings]]
+source_id = "artifact.catholic-church.missale-romanum.pustet-ratisbon-1862.missale-romanum-1862-text-f34bc7cf"
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+loci = ["Proprium de Tempore, Dominica III Adventus, printed pp. 5-6, physical lines 13678-13832"]
+context = "Tracked public-domain Pustet Ratisbon 1862 Missale Romanum text layer pulled into propers/retrieved.txt and collated against CMAA 1962: matches on core proper texts while differing in Epistle v. 5 (prints Dominus enim prope est) and Communion (prints dative Dicite pusillanimis : Confortamini), plus abolished pre-1960 seasonal-oration cross-references."
+source_fingerprint = "sha256:efd4426beabe5385be4e5df4542255c488fe460dee069ab999231255702d5b0f"
+
+[[bindings]]
+source_id = "passage.catholic-church.missale-romanum.pustet-ratisbon-1862.advent-3-orations"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Tracked public-domain Pustet 1862 passage for Advent III Collect, Secret, and Postcommunion (printed pp. 5-6, lines 13702-13709, 13800-13808, 13818-13824)."
+source_fingerprint = "sha256:dcc7abbb2f557aa6cb11f7ebf9911081d0efbc2654177e470c3ad73fe5e1273f"
+verified_on = "2026-12-01"
+
+[[bindings]]
+source_id = "passage.catholic-church.missale-romanum.pustet-ratisbon-1862.phase5-latin22-advent-3-alleluia"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Tracked public-domain Pustet 1862 passage for Advent III Alleluia (printed p. 6 / PDF p. 92 L top)."
+source_fingerprint = "sha256:21ff9bc84b2df8f3b59c0a0135422ffe41ce573232b345826e31e0fe2899f8c0"
+verified_on = "2026-12-01"
+
+[[bindings]]
+source_id = "artifact.catholic-church.missale-romanum.1889-tournai-desclee-leo-xiii-recognitum.ia-djvu-ocr-715f57fd"
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+loci = ["Proprium de Tempore, Dominica III Adventus, physical lines 11265-11500"]
+context = "Tracked public-domain Tournai Desclée 1889 Missale Romanum OCR pulled into propers/retrieved.txt and collated against CMAA 1962: agrees with 1962 on Epistle v. 5 (omits enim) and Communion vocative (Dicite : Pusillanimes), while printing abolished pre-1960 seasonal orations in full."
+source_fingerprint = "sha256:1e2fa64e68288f89f1e52927076ec6f28c9bbf68e9feabcb6ed4ba4235d194ce"
+
+[[bindings]]
+source_id = "passage.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-09-03.advent-3-collect"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Lawful public-domain Latin editorial projection for Advent III Collect (Aurem tuam) bound in roman-1962-proper-latin-provenance-v1.toml."
+source_fingerprint = "sha256:851bff6d8816ed9dd533d1b21b300def8999e380f1aee22fb9ae41018ef32175"
+verified_on = "2026-12-01"
+
+[[bindings]]
+source_id = "passage.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-09-03.advent-3-secret"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Lawful public-domain Latin editorial projection for Advent III Secret (Devotionis nostrae) bound in roman-1962-proper-latin-provenance-v1.toml."
+source_fingerprint = "sha256:8c226ed59b3db7063693d8e39443603dbafef6cb8526250b7312b7172fdf6a7a"
+verified_on = "2026-12-01"
+
+[[bindings]]
+source_id = "passage.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-09-03.advent-3-postcommunion"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Lawful public-domain Latin editorial projection for Advent III Postcommunion (Imploramus, Domine) bound in roman-1962-proper-latin-provenance-v1.toml."
+source_fingerprint = "sha256:080665ea241d2c470b7db61d7d6d38b65726392a0aa6e6d4d760a73e30f9b0cf"
+verified_on = "2026-12-01"
+
+[[bindings]]
+source_id = "passage.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-10-22.phase5-latin22-advent-3-alleluia"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Lawful public-domain Latin editorial projection for Advent III Alleluia (Excita, Domine) bound in roman-1962-proper-latin-provenance-v1.toml."
+source_fingerprint = "sha256:8f03d833fcf0884bb082d583d81d941f95a185021781052befc1c29246820e96"
+verified_on = "2026-12-01"
+
+[[bindings]]
+source_id = "passage.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.publish-phase1-advent-3--main--collect--all--1"
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Public-domain Lasance/Walsh 1945 checked English study text for Advent III Collect (printed p. 110 / PDF p. 111), verbatim; accurately renders direct Christological conclusion ('Who livest.'); not an official 1962 English translation."
+source_fingerprint = "sha256:776a02f6b17323988e1074e4b4a8e7f366c9ccfdbf917545c3e3dff5d78f8a49"
+verified_on = "2026-12-01"
+
+[[bindings]]
+source_id = "passage.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.publish-phase1-advent-3--main--secret--all--1"
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Public-domain Lasance/Walsh 1945 checked English study text for Advent III Secret (printed p. 112 / PDF p. 113), verbatim; not an official 1962 English translation."
+source_fingerprint = "sha256:0817c02775c795da317ad7807dfc8ba96e4c208fb632e3b327fc8327f62f436b"
+verified_on = "2026-12-01"
+
+[[bindings]]
+source_id = "passage.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.publish-phase1-advent-3--main--postcommunion--all--1"
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Public-domain Lasance/Walsh 1945 checked English study text for Advent III Postcommunion (printed p. 113 / PDF p. 114), verbatim; not an official 1962 English translation."
+source_fingerprint = "sha256:3d993285c5e36e49e8d2f4cd6c8bb5a16921c22fdb677877b3971e3a76f5bf6b"
+verified_on = "2026-12-01"
+
+[[bindings]]
+source_id = "passage.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.resume-orations-core39-2026-10-23-publish-advent-3--main--alleluia--all--1"
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Public-domain Lasance/Walsh 1945 checked English study text for Advent III Alleluia (printed p. 111 / PDF p. 112), verbatim; not an official 1962 English translation."
+source_fingerprint = "sha256:7f4fa7e3f73035b4342011f8bd437deb1d8576989d00a7254f7cde9e2a0b0fb8"
+verified_on = "2026-12-01"
+
+[[bindings]]
+source_id = "artifact.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.english-completion-20261029-ordinary-prefaces-complete-a-en"
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["praefatio-de-ss-trinitate, printed pp. 773-774 / PDF pp. 772-773"]
+context = "Public-domain Lasance/Walsh 1945 checked English study text for Preface of the Most Holy Trinity, verbatim; not an official 1962 English translation."
+source_fingerprint = "sha256:2d885558f4839ec03bb1cb2c25e440b4eb60564badf28151b0f75eadc7116f07"
+verified_on = "2026-12-01"
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-21-psalms-d20e21f8"
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+loci = ["Ps.79.1-20", "Ps.84.1-14"]
+context = "Clementine Vulgate canonical Latin biblical control for Gradual (Ps 79:2-3, 2), Alleluia adaptation (Ps 79:3b), Introit verse (Ps 84:2), and Offertory (Ps 84:2-3a), including surrounding psalm context."
+source_fingerprint = "sha256:1481d71b5253d2bf9644408f82c40a7cd90fce2191d6586d9fa24b0f62d49130"
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-27-isaias-0eb1c68d"
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+loci = ["Is.35.1-10", "Is.40.1-5"]
+context = "Clementine Vulgate canonical Latin biblical control for Communion (Isa 35:4, establishing dative pusillanimis, 2nd-person vester/vos, and omitted vengeance clause) and Isa 40:3 Gospel citation."
+source_fingerprint = "sha256:c8ebe298666fd689c0132d046e7f8fa2dfd6c20878929f328179eceec44e8ef5"
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-50-john-1542486b"
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+loci = ["John.1.1-34"]
+context = "Clementine Vulgate canonical Latin biblical control for Gospel (John 1:19-28) and immediate Prologue/Lamb-of-God context (John 1:1-18, 29-34)."
+source_fingerprint = "sha256:c270c6a7cd8dcc3b81e1a00becf4d7749677c846e7c0f8abfa315e1b11bf210d"
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-57-philippians-6a713d52"
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+loci = ["Phil.4.1-23"]
+context = "Clementine Vulgate canonical Latin biblical control for Introit antiphon (Phil 4:4-6) and Epistle (Phil 4:4-7), confirming omission of enim in v. 5, exuperat, intelligentias, and surrounding chapter context."
+source_fingerprint = "sha256:1fc788bbf3dabb568234efb74b3bd8af99bc07194b569682aa582748f2e47168"
+
+[[bindings]]
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-21-psalms-578f023d"
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["Ps.79.1-20", "Ps.84.1-14"]
+context = "Clean tracked public-domain Douay-Rheims (Challoner) English biblical text in Vulgate psalm numbering for Ps 79 and Ps 84, verified clean against american-1899-ebible OCR typos."
+source_fingerprint = "sha256:04b581584ed78f861cef34251b2da71ddc94429cd7228ea8cc6585a2aa4a5a41"
+verified_on = "2026-12-01"
+
+[[bindings]]
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-27-isaias-7c9a1228"
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["Is.35.1-10", "Is.40.1-5"]
+context = "Clean tracked public-domain Douay-Rheims (Challoner) English biblical text for Isa 35:4 (Communion) and Isa 40:3 context."
+source_fingerprint = "sha256:41639d5457be3a0a6446fe59d3c59c7561aacfef7bc43089f650a7353452bbf8"
+verified_on = "2026-12-01"
+
+[[bindings]]
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-50-john-27b8f3ed"
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["John.1.1-34"]
+context = "Clean tracked public-domain Douay-Rheims (Challoner) English biblical text for John 1:19-28 (Gospel) and immediate context, matching Vulgate vox clamantis in deserto ('crying in the wilderness')."
+source_fingerprint = "sha256:4498ea55e49e3577649969ed0bcf456423b8aec2f9edda55586c37190dfe77a4"
+verified_on = "2026-12-01"
+
+[[bindings]]
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-57-philippians-4ff760a7"
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["Phil.4.1-23"]
+context = "Clean tracked public-domain Douay-Rheims (Challoner) English biblical text for Phil 4:4-7 (Introit/Epistle) and surrounding chapter context."
+source_fingerprint = "sha256:54e63d9ca96234397f0c14d3931dc07c142fc0ee3372786d16091c899ccc0632"
+verified_on = "2026-12-01"
+
+[[bindings]]
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.american-edition-divergences-a814cbcb"
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+loci = ["John.1.19-28", "Ps.79.1-3", "Ps.84.1-5", "Is.35.4", "Phil.4.4-7"]
+context = "Tracked divergence ledger controlling challoner-gutenberg-1581 against the 1899/1914 American edition across all appointed Advent III verses."
+source_fingerprint = "sha256:aa7e3d0c2f9121d818e1c4bc123ade5bbd1b5ac049dc18480aa4cf125e7aab36"
+
+[[bindings]]
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.american-1899-ebible.verse-text-21-psalms-6d114c22"
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+loci = ["Ps.79.1-20", "Ps.84.1-14"]
+context = "Cross-checked Douay-Rheims American 1899 (eBible) Psalms textual control: confirms appointed verses while identifying two OCR typos in adjacent context verses (Ps 84:4 'best' for 'hast'; Ps 79:1 'he' for 'be'), settling preference for clean challoner-gutenberg-1581."
+source_fingerprint = "sha256:2c0c07bbac7a7e547fc0be807dfbb67f9a1746ea5ae62bd07c6f7e3015eaa05b"
+
+[[bindings]]
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.american-1899-ebible.verse-text-27-isaias-f26c8f11"
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+loci = ["Is.35.1-10", "Is.40.1-5"]
+context = "Cross-checked Douay-Rheims American 1899 (eBible) Isaias textual control across appointed Communion Isa 35:4 and Isa 40:3 context."
+source_fingerprint = "sha256:446371bcbfd01461668bda0fbd16d363513bd3087ff6348bf5ab8fc5169886e6"
+
+[[bindings]]
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.american-1899-ebible.verse-text-50-john-c90873e2"
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+loci = ["John.1.1-34"]
+context = "Cross-checked Douay-Rheims American 1899 (eBible) John textual control: identifies 'crying out in the wilderness' at John 1:23 vs challoner-gutenberg-1581 'crying in the wilderness' matching Vulgate vox clamantis in deserto."
+source_fingerprint = "sha256:9d79d90abbc2440ecde5739631b77eaa1366edef621ac16df8deb298dcd7d178"
+
+[[bindings]]
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.american-1899-ebible.verse-text-57-philippians-9181487a"
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+loci = ["Phil.4.1-23"]
+context = "Cross-checked Douay-Rheims American 1899 (eBible) Philippians textual control across appointed Introit/Epistle Phil 4:4-7 and surrounding chapter context."
+source_fingerprint = "sha256:4884cb1cc9729f2bdea5c6c80f8687bdf037e3cda5eca926557760e30f0ae448"
+
+[[bindings]]
+source_id = "artifact.catholic-church.sacramentarium-gregorianum-hadrianum.wilson-1915.pdf-text-layout-6ca97fd7"
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+loci = ["p. 114 (DOMINICA .III. AD SANCTUM PETRUM, lines 7858-7888)", "p. 116 (DIE DOMINICA UACAT, line 7959)"]
+context = "Tracked public-domain Gregorian Hadrianum Sacramentary (Wilson 1915): attests Dominica III at St. Peter's with Aurem tuam (main text 'gratia', apparatus n. 1 'gratie O : gratiae (e eras.) C', 'per.'), Devotionis nostrae (omitting 'in' before 'nobis'), and Imploramus ('haec divina subsidia', omitting Gelasian 'ieiuniorum'), followed by post-Ember Die Dominica vacat (p. 116, line 7959)."
+source_fingerprint = "sha256:0da5f3259e645fa4908aa632beef47483824fccf4e5b83ddc7e60b0f313fe9bb"
+
+[[bindings]]
+source_id = "artifact.catholic-church.sacramentarium-gregorianum-hadrianum.wilson-1915.advent-sundays-a3-checked-text-4215f99a"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["pp. 113-116 (Advent Sunday headings: DOMINICA .III. AD SANCTUM PETRUM & DIE DOMINICA UACAT)"]
+context = "Checked Latin extract of Gregorian Hadrianum Advent Sunday rubric headings confirming the St. Peter's station on Advent III and the post-Ember vacant Sunday."
+source_fingerprint = "sha256:7ef75a354b159045b1f320663cb9042ed0cbbcb870f9aef75547682a9f916660"
+verified_on = "2026-12-01"
+
+[[bindings]]
+source_id = "artifact.catholic-church.sacramentarium-gelasianum-vetus.wilson-1894.historical-book-ocr-e4500b54"
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+loci = ["I.xxv (Secunda Dominica in Quadragesima, pp. 30-33; Feria iii Hebdom. Secunda, p. 31, lines 7566-7577 & p. 33 n. 10, lines 7708-7710: Imploramus... haec divina ieiuniorum subsidia)", "II.lxxxii-lxxxiv (pp. 216-220, lines 20395-20566: absence of Aurem tuam in V., parallel Voci nostrae at II.lxxxiii, Devotionis nostrae without 'in' at II.lxxxiv)", "Appendix concordance of Gerbert's Frankish Gelasian (lines 30356-30363)"]
+context = "Tracked public-domain Old Gelasian Sacramentary (Wilson 1894): I.xxv (Secunda Dominica in Quadragesima, pp. 30-33; Feria iii Hebdom. Secunda, p. 31, lines 7566-7577) attests Imploramus with 'haec divina ieiuniorum subsidia' as the second Collect of Tuesday of the Second Week of Lent (with p. 33 n. 10 noting that Advent Postcommunion witnesses omit 'ieiuniorum'); II.lxxxiv (p. 219, line 20552) attests Devotionis nostrae without 'in'; II.lxxxii contains none of the three Advent III prayers, and Aurem tuam is absent from V. (II.lxxxiii transmits only the parallel Voci nostrae; Appendix line 30358 cites Gerbert's later Frankish Gelasian)."
+source_fingerprint = "sha256:2d64972c72d09c7bfef6a319f05023a9752ba6eb5a5da0a57c90829339f3f5b2"
+
+[[bindings]]
+source_id = "artifact.catholic-church.sacramentarium-gelasianum-vetus.wilson-1894.advent-missae-a3-checked-text-d4a8d64a"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["pp. 214-218 (Orationes de Adventum Domini, LXXX-LXXXIV)"]
+context = "Checked Latin extract of Old Gelasian five-Mass Advent series headings and Wilson's apparatus."
+source_fingerprint = "sha256:064101d0f1e91eb3478348ed662161dc60605a9b1f9b5e6bb4a371ef2c77b724"
+verified_on = "2026-12-01"
+
+[[bindings]]
+source_id = "passage.catholic-church.sacramentarium-veronense.feltoe-1896.legacy-study-review-20261112-advent-3-offerings-source"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Tracked page-image-collated public-domain Veronese (Leonine) Sacramentary passage (Feltoe 1896, printed p. 112 / PDF p. 136): directly verifies Devotionis nostrae reading 'salutare tuum nobis potenter operetur' (historical Roman prayer not yet appointed specifically to Advent III in the Veronese collection)."
+source_fingerprint = "sha256:5097d6d501d530d7dccdc96c52dbfea945857129956ce3223c01f07c132b624f"
+verified_on = "2026-12-01"
+
+[[bindings]]
+source_id = "artifact.catholic-church.sacramentarium-veronense.feltoe-1896.gap-campaign-20261114-advent-christmas-latin"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["text.tsv line 2 (advent-3-main-prayer-over-the-offerings, Feltoe p. 112)"]
+context = "Tracked public-domain Veronese (Leonine) Sacramentary Latin TSV corroborating 'Devotionis nostrae tibi Domine quaesumus hostia iugiter immoletur quae et sacri peragat instituta mysterii et salutare tuum nobis potenter operetur per.' (Feltoe p. 112)."
+source_fingerprint = "sha256:21c7abbf5e955e1a55c1650bb3c326fd28b161acc375b6918d2459e958a29af0"
+verified_on = "2026-12-01"
+
+[[bindings]]
+source_id = "artifact.gregory-the-great.homiliae-in-evangelia.latin-migne-pl76-garnier-1878.ia-djvu-text-13c0bbad"
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+loci = ["7.1-4"]
+context = "St. Gregory the Great (Father, carrying author for Interpretation 1): Homily 7 on John 1:19-28 preached at St. Peter's Basilica (headed Dominica quarta in Adventu Domini in older Roman numbering) — John's humility, Elijah spirit/person distinction, vox/Verbum, medius stetit, Levirate Bridegroom and Incarnation ligatura mysterii readings of corrigiam calceamenti, and humilitas custos virtutis."
+source_fingerprint = "sha256:d6e97546a3f4c28ab085c1a9ee0b1610fa5f9ad5380e1139335c24538542c9c2"
+
+[[bindings]]
+source_id = "artifact.gregory-the-great.homiliae-in-evangelia.wikisource-web-2026-09-17.complete-extracted-text-dc25dd69"
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+loci = ["7"]
+context = "Clean Latin transcription of St. Gregory the Great's Homily 7 corroborating PL 76 OCR (note: Latin text, not English)."
+source_fingerprint = "sha256:dd03fd6ff09944af5ba01e741418ae3278e9bc68a08acb4d0cd4538129984eea"
+
+[[bindings]]
+source_id = "artifact.nicene-and-post-nicene-fathers.series-1-volume-7.ccel-web-2026-09-17.ccel-text-266502c9"
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+loci = [
+  "St. Augustine, Tractates on John, Tractate IV on John 1:19-34 [CCEL heading: Chapter I. 19-33] (physical lines 1703-2170; body lines 1707-2135)",
+  "St. Augustine, Tractates on John, Tractate V on John 1:33 [analogue, esp. secs. 6-11] (physical lines 2173-2794; body lines 2177-2741; secs. 6-11 lines 2316-2466)"
+]
+context = "St. Augustine (Father, carrying author for Interpretations 1 & 4; corroborating witness for Interpretation 2): Tractate IV §§1-9 (direct on John 1:19-27: two Advents & two heralds John/Elijah, John as more than a prophet, Christ unrecognized in humility needing the lighted lamp, and §9 rebuking ministers who say 'We baptize; what we give is ours, and what is ours is holy'), Tractate IV §§10-14 (immediate Johannine continuation on John 1:29-34: Christ the sinless Lamb taking away sin and John's temporary water-baptism; §§15-16 explicitly defer the Matt 3:14 / John 1:33 question), and Tractate V §§6-11 (John 1:33 analogue, reinforced §§15, 18: Christ retained to Himself the power of baptizing and gave to His servants only the ministry, whether good or evil)."
+source_fingerprint = "sha256:10294711891b3ca7163bf578e02d0a027dbd110257bdaf2fb0b89b65ffe858de"
+
+[[bindings]]
+source_id = "artifact.augustine.enarrationes-in-psalmos.english-npnf8-ccel-web-2026-09-05.ccel-npnf108-text-d6841950"
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+loci = ["79.1-4", "84.1-13"]
+context = "St. Augustine (Father, carrying author for Interpretation 1): Ps 79 Shepherd enthroned on Cherubim (plenitudo scientiae / charity) and hidden strength seeming weak on the Cross and in the Jacob-wrestling type (Gen 32, §2) and veil of weakness (§3); Ps 84 [Heb. 85] NPNF1 English secs. 1-13 (corresponding to Latin PL secs. 1-16, lines 41518-41892): prophetic past tense, spiritual captivity of sin (Rom 7), remission of iniquity, and English sec. 13 (Latin §16) confession of sin as John's straight way."
+source_fingerprint = "sha256:0a8fd6a45c963c52d5c8d09497820cfb88e5bf59d3a86a8a573856782e822f37"
+
+[[bindings]]
+source_id = "artifact.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.wikisource-part-9-latin-text"
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+loci = ["84.1-16", "85.2"]
+context = "St. Augustine Latin Enarratio in Ps 84 (corroborating NPNF1 Vol. 8): verifies exact Latin wording of prophetic past tense, interior liberation (remissa iniquitate liberaris), and §16 explicit bridge to John the Baptist's Parate viam Domino. Note: part-9 covers Ps 84, not Ps 79."
+source_fingerprint = "sha256:4ec924c6b55bfe5458a51ad4efa23e437507b846582d1d62cca86f8d68cc730d"
+
+[[bindings]]
+source_id = "artifact.nicene-and-post-nicene-fathers.series-1-volume-13.english-ccel-web-2026-09-05.ccel-npnf113-text-54274dd9"
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+loci = ["St. John Chrysostom, Homilies on Philippians, Homily XIV on Phil 4:4-9 (opening lemma Phil 4:4-7, continuing through vv. 8-9; lines 22275-22561, text body 22279-22526)"]
+context = "St. John Chrysostom (Father, carrying author for Interpretation 2): resolves apparent contradiction between mourning Beatitude and 'Rejoice always', reads modestia/epieikes as forbearance toward adversaries, reads Dominus prope est eschatologically (imminent Judge), urges thanksgiving even in affliction, and expounds pax Dei primarily as God's inconceivable reconciliation and love in delivering up His Only-Begotten Son for His enemies (and secondarily Christ's command to be at peace with enemies); Homily XIV continues through vv. 8-9 and is registered and admitted to L3 Catena at passage.john-chrysostom.homilies-on-philippians.ccel-web-2026-09-17.14."
+source_fingerprint = "sha256:374d296602c0a52e4c252ad0e7704b9c9952d06f6b66b891bb391c8509c390db"
+
+[[bindings]]
+source_id = "artifact.jacques-paul-migne.patrologia-latina-volume-24.paris-1865.ia-djvu-ocr-7be28ebd"
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+loci = ["column-387", "column-388", "column-389", "column-390"]
+context = "St. Jerome (Father, carrying author for Interpretation 2): Commentarii in Isaiam Book X, cap. 35 (PL 24 cols. 387-390, lines 26358-26592 — closing Liber Decimus [opened line 24640] immediately before Liber Undecimus opens at col. 390 / line 26595; even-page running head over cols. 389-390 at line 26491 prints 'LIB. XI, CAP. XXXV.'): expounds Isa 35:4 'ultionem' as Christ the Judge who 'reddet unicuique secundum opera sua' (distinguishing the devil/lion at v. 9, line 26534), explicitly comments on LXX 1st-person 'salvabit nos' for 'apostoli' (line 26502) alongside Hebrew 'salvabit vos', and bridges LXX Isa 35:2 ('deserta Iordanis') directly to John the Baptist at the Jordan."
+source_fingerprint = "sha256:80a89a5452671287575c7cc8f44008906ff16cbcc370048c23fe2db70bff2284"
+
+[[bindings]]
+source_id = "artifact.nicene-and-post-nicene-fathers.series-2-volume-12.new-york-1895.leo-sermo-12.4-checked-text-a3e4663c"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["Sermon XII.4 (On the Fast of the Tenth Month)"]
+context = "St. Leo the Great (Father, carrying author for Interpretation 4): patristic Roman theology of the Tenth-Month fast (prayer, fasting, almsgiving, Wednesday/Friday fast, and Saturday vigil with St. Peter; does not mention Advent or the Nativity)."
+source_fingerprint = "sha256:c3ed8d456a7685bfcf5780b8593fe13a7f58b62ced8faf502abc66facc0bec6d"
+verified_on = "2026-12-01"
+
+[[bindings]]
+source_id = "artifact.nicene-and-post-nicene-fathers.series-2-volume-12.new-york-1895.leo-sermo-16.2-checked-text-cf1ec3f1"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["Sermon XVI.2 (On the Fast of the Tenth Month)"]
+context = "St. Leo the Great (Father, carrying author for Interpretation 4): Tenth-Month fast after ingathering of the crops — reasonable service of abstinence, open-handedness to the poor, and praying for forgiveness of sins with almsgiving and fasting (does not mention Advent or the Nativity)."
+source_fingerprint = "sha256:294789dee8f3d7280cd6b9861f582429ff7ca0491baa14447c99cc77571bebf2"
+verified_on = "2026-12-01"
+
+[[bindings]]
+source_id = "artifact.nicene-and-post-nicene-fathers.series-2-volume-12.new-york-1895.leo-sermo-17.1-checked-text-9655a21e"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["Sermon XVII.1 (On the Fast of the Tenth Month)"]
+context = "St. Leo the Great (Father, carrying author for Interpretation 4): solemn fast of the tenth month giving thanks to Divine bounty for the crops and uniting fasting with almsgiving (does not mention Advent or the Nativity)."
+source_fingerprint = "sha256:09411dca67b7b5aff311c642644ad75efae85742b007ee22f732044f4d5f8c66"
+verified_on = "2026-12-01"
+
+[[bindings]]
+source_id = "artifact.nicene-and-post-nicene-fathers.series-2-volume-12.new-york-1895.leo-sermo-19.2-four-fasts-checked-text-314abf31"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["Sermon XIX.2 (Four seasonal Ember fasts)"]
+context = "St. Leo the Great (Father, carrying author for Interpretation 4): apostolic institution and liturgical rhythm of the four seasonal fasts."
+source_fingerprint = "sha256:d4ca910442d59cf4d0570ce8a918ca89194a15fcfbde4d926bb9f1e633e6da4b"
+verified_on = "2026-12-01"
+
+[[bindings]]
+source_id = "artifact.nicene-and-post-nicene-fathers.series-2-volume-12.new-york-1895.leo-sermo-19.2-mind-fast-checked-text-e84769f5"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["Sermon XIX.2 (Interior fast of the mind)"]
+context = "St. Leo the Great (Father, carrying author for Interpretation 4): fasting of the mind from vice paired with bodily abstinence."
+source_fingerprint = "sha256:90b9af4d4e02199be49981b2eed791afc80a5c29a3e1890f822f559a35f83c1f"
+verified_on = "2026-12-01"
+
+[[bindings]]
+source_id = "artifact.nicene-and-post-nicene-fathers.series-2-volume-12.new-york-1895.leo-sermo-19.3-checked-text-e80febf6"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["Sermon XIX.3 (Ember fast and charity)"]
+context = "St. Leo the Great (Father, carrying author for Interpretation 4): joining prayer, fasting, and charity in the December Ember Week."
+source_fingerprint = "sha256:576f4fcae579f03ac0033f28edf98ef8a9f91d5dca2eda5895f6f6a4bd7bf3cd"
+verified_on = "2026-12-01"
+
+[[bindings]]
+source_id = "artifact.thomas-aquinas.in-omnes-pauli-epistolas-commentaria.dessain-volume-2-1857.book-ocr-2b7b11dc"
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+loci = ["Super Epistolam ad Philippenses, cap. 4 lect. 1 (Phil 4:1-9, lines 41985-42474; vv. 4-7 from line 42140)"]
+context = "St. Thomas Aquinas (Doctor, carrying author for Interpretation 3): joy from charity, modestia as temperance guarding joy from dissipation (contrasting Chrysostom), fivefold nearness of Dominus prope est (majesty, assumed flesh, indwelling grace, clemency, reward), mapping Phil 4:6's four terms onto the four parts of omnes orationes ecclesiae (without citing 1 Tim 2:1), and pax Dei as tranquillitas ordinis guarding corda (will/charity) and intellegentias (intellect/faith)."
+source_fingerprint = "sha256:fc0fe651fc1f34b1d124831a6538442a81cd47acb7ec6161c19a7bfb4269aadf"
+
+[[bindings]]
+source_id = "artifact.thomas-aquinas.opera-editio-altera-veneta-tomus-3.venice-bettinelli-1745.ia-djvu-ocr-10aa155e"
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+loci = ["Super Evangelium S. Ioannis lectura, cap. 1 lect. 12-13 (lines 56100-56800)"]
+context = "St. Thomas Aquinas (Doctor, carrying author for Interpretation 3): three actual solutions to Propheta es tu? Non (plus quam propheta, Deut 18:15 Prophet, and Elisha/Eliseus), four actual senses of medius autem vestrum stetit (human conversation in servant's form, divine omnipresence, intellect-illumination in the heart, and OT Scriptures — without 'Mediator'), unattributed literal slave-service plus Gregorian mortal-flesh/union and Levirate Bridegroom readings of corrigiam calceamenti, and Bethania (domus obedientiae) vs. Bethabora (domus praeparationis)."
+source_fingerprint = "sha256:9fcd48561f23ea12b2a7271b5cbcdeaee88f85652a5194fe6756bfb2b4aa558f"
+
+[[bindings]]
+source_id = "artifact.thomas-aquinas.opera-omnia-volume-14.1863-parma.ia-complete-ocr-02c6dc25"
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+loci = ["Expositio super Isaiam ad litteram, cap. 35 (lines 82901-83035)"]
+context = "St. Thomas Aquinas (Doctor, carrying author for Interpretation 3): contrasts metaphorical reading 'ad tempus post destructionem Assyriorum' with literal 'ad Christi adventum' (citing Matt 11:5), glosses Dicite pusillanimes solely via Luke 12:32 ('Nolite timere, pusillus grex'), and reads ultionem retributionis as 'remunerationem malorum, liberando ab hostibus'."
+source_fingerprint = "sha256:31b59669c8b760c4cdad3cd9e682a73e60b6f9f94fda17edb12e01095c3ae5cc"
+
+[[bindings]]
+source_id = "artifact.bonaventure.opera-omnia-quaracchi.1893-volume-6.ia-djvu-ocr-e7f54e11"
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+loci = ["volume-6"]
+context = "St. Bonaventure (Doctor, carrying author for Interpretation 3; supporting witness for Interpretation 1), Commentarius in Evangelium S. Ioannis, cap. 1, nn. 45-57 (Quaracchi Vol. 6, pp. 256-258, lines 43168-43556; loci field uses 'volume-6' to conform to work.bonaventure.opera-omnia-quaracchi locus_pattern 'volume-[1-9][0-9]*'): four formal properties of vox vs Verbum (n. 52), reconciling Dirigite viam with Jer 10:23 (directio from grace/charity alone, praeparatio cooperating insofar as lies in us), and corrigia calceamenti as 'unio naturarum' / 'mysterium unionis' uniting Divinitas humanata and humanitas Christi (n. 56)."
+source_fingerprint = "sha256:b680955c68dab3eadbe75bcc07332cc947b21dca4aff86aaabd463c2e554c225"
+
+[[bindings]]
+source_id = "artifact.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.historical-text-357551e1"
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+loci = ["Psalm 79 [Heb. 80] (lines 2831-2871)", "Psalm 84 [Heb. 85] (lines 2987-3018)"]
+context = "St. Robert Bellarmine (Doctor, carrying author for Interpretation 3): on Ps 79:2-3 expounds the sanctuary Mercy Seat / heavenly throne over all Israel (introducing Assyria/Salmanasar and Nabuchodonosor only at v. 14) ascending to Christ's Messianic visitation of the vineyard (vv. 15-19); on Ps 84:2-3 expounds reversal of Adam's curse in the Incarnation, liberation of the whole human race from sin's captivity, real extinction of sin in remisisti iniquitatem + operuisti like a healing plaster, and conversion to the heart (v. 9)."
+source_fingerprint = "sha256:85b019a495120f1320c91743bdd127eef0ccb54126e0247bcb0298f9fb7c3344"
+
+[[bindings]]
+source_id = "artifact.ildefonso-schuster.the-sacramentary.1924-burns-oates-washbourne-volume-1-english.isidore-machine-text-e78f3515"
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+loci = ["Vol. 1, Third Sunday of Advent, pp. 325-329 (lines 18329-18525)"]
+context = "Bl. Ildefonso Schuster (Blessed, carrying author for Interpretation 4 paired with Fathers St. Leo & St. Augustine): 10/10 exact match to 1962 proper texts; Vatican stational vigil at St. Peter's, Ember Week ordinations, Collect dispersing the shadow of sin, continual sacrifice in Devotionis nostrae, and Postcommunion warning that Jerusalem rejected the Messiah for want of preparation ad festa ventura. Historical medieval papal vigil notes distinguished from 1962 rubrics."
+source_fingerprint = "sha256:ba1999084cfbd51b025743c26d07fc6b441d12c5bdd506f9d5ce07c875628280"
+
+[[bindings]]
+source_id = "artifact.prosper-gueranger.the-liturgical-year.english-duffy-1870-volume-1.ia-djvu-text-45b59caa"
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+loci = ["vol-i-p-206", "vol-i-p-215"]
+context = "Dom Prosper Guéranger (Servant of God, supporting witness only — never carrying author): 10/10 exact match to 1962 proper texts; pre-1960 ceremonial and seasonal-oration notes distinguished from 1962 rubrics."
+source_fingerprint = "sha256:1d8034d8c49335cfa0b95c6473da3bab76378c97bf83cf22648ab1410635864c"
+
+[[bindings]]
+source_id = "artifact.cassiodorus.expositio-psalmorum.2026-11-30-latin-monumenta.cassiodorus-ps84-b6b528d3"
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+loci = ["84.1-4"]
+context = "Cassiodorus (ecclesiastical-writer, supporting witness only): Latin patristic-era commentary on Ps 84 supporting Interpretation 1."
+source_fingerprint = "sha256:ecb7dfb16cc0ca5e77258b4742e2d47210999772f931912d1c7172ac6432b283"
+
+[[bindings]]
+source_id = "artifact.thomas-aquinas.catena-aurea-in-ioannem.1874-english-oxford-ia.ocr-109bb1e4"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+loci = ["John 1:19-28 (Oxford 1874 Vol. 4 pp. 45-55, lines 2910-3593)"]
+context = "St. Thomas Aquinas, Catena Aurea in Ioannem: consulted strictly as a patristic leads map (confirming Gregory Hom. 7 and Augustine Tract. 4 directly inspected elsewhere, and flagging unheld Greek/early leads Chrysostom Hom. XVI-XVII, Origen Tom. VI, Theophylact, Alcuin without citing uninspected extracts as verified)."
+source_fingerprint = "sha256:61d9714279af1efaeba53d90e5e2975349217d2937ffb933a1a9238f4f25a8de"
+
+[[bindings]]
+source_id = "artifact.cornelius-a-lapide.commentaria-in-quatuor-evangelia.1908-grant-mossman.volume-5-ocr-19cdd18b"
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+loci = ["In Ioannem 1:19-28 (Vol. 5 pp. 55-61, lines 2771-3100)"]
+context = "Cornelius a Lapide (ecclesiastical-writer, supporting witness only): eightfold tropological examination on 'Who art thou?' and Bethany/Bethabara Jordan crossing geography."
+source_fingerprint = "sha256:52ff600e2fdd9cf5e92157d35b2f7ee874162dfefc4beeff58787084fd3eac1b"
+
+[[bindings]]
+source_id = "artifact.cornelius-a-lapide.commentaria-in-omnes-divi-pauli-epistolas.antwerp-1614.ia-djvu-text-197365b2"
+role = "corpus-boundary"
+states = ["cataloged", "acquired", "inspected"]
+loci = ["epistola-ad-galatas-argumentum", "Gal.3"]
+context = "Negative search verified on 2026-12-01: this Antwerp 1614 tracked OCR volume ends at Galatians and does not cover Philippians 4."
+source_fingerprint = "sha256:aa41c60535fe74b07ae88130bf2c70aba39ae301cac11cc10b42d19bc717db58"
+
+[[bindings]]
+source_id = "artifact.cornelius-a-lapide.commentaria-in-omnes-divi-pauli-epistolas.1908-grant-cobb.volume-7-ocr-c9d11cbf"
+role = "corpus-boundary"
+states = ["cataloged", "acquired", "inspected"]
+loci = ["epistola-i-ad-corinthios-argumentum", "1Cor.16"]
+context = "Negative corpus-boundary check verified on 2026-12-01: Grant/Cobb 1908 English Vol. 7 covers 1 Corinthians (ending at 1 Cor 16:24, p. 408) only and does not cover Philippians 4."
+source_fingerprint = "sha256:ad235207e7389b004138504101a8bac7c14e65cc3bdbd536ae8032b139b6c77b"
+
+[[bindings]]
+source_id = "artifact.cornelius-a-lapide.commentaria-in-omnes-divi-pauli-epistolas.1908-grant-cobb.volume-8-ocr-cf0d5c3e"
+role = "corpus-boundary"
+states = ["cataloged", "acquired", "inspected"]
+loci = ["epistola-ii-ad-corinthios-argumentum", "epistola-ad-galatas-argumentum", "Gal.6"]
+context = "Negative corpus-boundary check verified on 2026-12-01: Grant/Cobb 1908 English Vol. 8 covers 2 Corinthians and Galatians (ending at Gal 6, p. 346) only and does not cover Philippians 4."
+source_fingerprint = "sha256:241bb145c2470a521994538a160172f9a08ec8045b3029f828f740e9bfcfca81"
+
+[[bindings]]
+source_id = "artifact.bernard-of-clairvaux.st-bernards-sermons-for-the-seasons-volume-1.1921-dublin-browne-and-nolan.ia-djvu-text-a66ad9a3"
+role = "corpus-boundary"
+states = ["cataloged", "acquired", "inspected"]
+loci = ["Sermons for Advent I-VII (Browne & Nolan 1921 Vol. 1 OCR, stbernardssermon0001prie_y4z3_djvu.txt)"]
+context = "Inspected negative-relevance boundary check documented in research/scope.md §6.2: St. Bernard's Advent Sermons 1-7 treat general Advent themes (such as the threefold coming in Sermon 5 and Isaiah 7/11) rather than directly expounding Phil 4:4-7, John 1:19-28, Ps 84, Ps 79, or Isa 35:4; accordingly St. Bernard is not forced into a carrying role on this leaf."
+source_fingerprint = "sha256:7d7edebc95dca1e4cf1a7074359b2be96f8752ec435a17537ea6a4d303e02219"
+
+[[bindings]]
+source_id = "artifact.william-durandus.rationale-divinorum-officiorum.1612-lyon-tomus-secundus.ia-djvu-ocr-b9b266dd"
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+loci = ["Lib. VI, cap. 5, De tertia Dominica Adventus Domini (lines 1267-1323)"]
+context = "William Durandus (ecclesiastical-writer, non-carrying): audited element-by-element against 1962 — matches Introit, Collect, Gradual, Alleluia, mentions Offertory unquoted (line 1319), calls Communion Dicite pusillanimes 'Postcommunio' (line 1320), and notes aliae ecclesiae read Phil 4, while using 1 Cor 4 and Matt 11 as primary lessons. Strictly bounded to shared elements only."
+source_fingerprint = "sha256:5be12620687e1829e19de144d3c79009d8b9dce221c126174799a60e3facbb4a"
+
+[[bindings]]
+source_id = "artifact.rupert-of-deutz.de-divinis-officiis.latin-migne-pl-170.ia-djvu-ocr-2e2ca850"
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+loci = ["Lib. III, cap. 1, cap. 4-6, and cap. 11 (PL 170 cols. 55-68, lines 3732-3748, 4025-4250, and 4488-4579)"]
+context = "Rupert of Deutz (ecclesiastical-writer, non-carrying): audited element-by-element against 1962 — matches chants, Collect, St. Peter's Station, and Ember Week structure (cap. 4-6), but uses 1 Cor 4 and Matt 11 on Advent III while placing John 1:19-28 on Advent IV (cap. 11, lines 4488-4579). Strictly bounded to shared elements only."
+source_fingerprint = "sha256:7ec56124e31762f147f8aed197516894e92dc2d5ec7de99bcc91a9f11d1a98d3"
+
+[[bindings]]
+source_id = "artifact.honorius-augustodunensis.gemma-animae.1895-garnier-migne-pl-172.ia-djvu-ocr-2ebfcb5f"
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+loci = ["III.3"]
+context = "Honorius Augustodunensis (ecclesiastical-writer, non-carrying): brief medieval Advent III seasonal notice; does not expound the 10 proper texts individually."
+source_fingerprint = "sha256:665511bc1fd8296ba8431c2e3e3717b6e29df4fa145e1b6706a78bf81dafd667"
+
+[[bindings]]
+source_id = "artifact.sicard-of-cremona.mitrale.latin-migne-pl-213.ia-djvu-ocr-ea9fd813"
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+loci = ["Lib. V, cap. 3, Tertia Dominica de Adventu (PL 213 cols. 207-208, lines 15239-15265 [right col.] and 15270-15303 [left col.])"]
+context = "Sicard of Cremona (ecclesiastical-writer, non-carrying): matches Introit, Collect Aurem tuam (lines 15240-15243), Ps 79 Gradual/Alleluia, Ps 84 Offertory, Isa 35 Communion, and St. Peter's Station, diverges on Epistle 1 Cor 4:1-5 (lines 15243-15248), and witnesses the medieval two-tradition Gospel swap (naming both Miserunt Iudaei and vel cum audisset); strictly bounded to shared elements."
+source_fingerprint = "sha256:f7ef227833c6454f7bea588021ba7c000d14f6dc1220746e710f6f3d8a19f761"
+
+[[bindings]]
+source_id = "artifact.john-beleth.summa-de-ecclesiasticis-officiis.latin-migne-pl-202.ia-djvu-ocr-22b781bf"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+loci = ["Cap. LXIV-LXVI (PL 202 cols. 72-75, lines 4781-4960)"]
+context = "John Beleth (ecclesiastical-writer, non-carrying): general Advent witness only — expounds threefold Advent (in carne, in mente, in maiestate), St. Lucy date marker, and 3rd-week Ember fast; no proper-by-proper Advent III commentary."
+source_fingerprint = "sha256:8364cabda52e3c0490a6ba2aced518d8ebe2c2b59f25ad29727ddb7cd4156904"
+
+[[bindings]]
+source_id = "artifact.amalarius-of-metz.liber-officialis.latin-migne-pl-105.iii.40-gloria-checked-text-dc2ce7a0"
+role = "context"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["Lib. III, cap. 40 (PL 105 col. 1159)"]
+context = "Amalarius of Metz (ecclesiastical-writer, non-carrying; censured at the Synod of Quierzy [Kiersy] in 838 for his opinion on the signification of the parts of the divided Host at Mass): general historical witness on Advent omission of Gloria in excelsis only; censure explicitly noted and never cited on the censured point."
+source_fingerprint = "sha256:2f91625b09c2eb78aa4c99dd376c694458cc8a2f7e3ec158727232da135178e4"
+verified_on = "2026-12-01"
+notes = "Ecclesiastical censure (Quierzy 838) recorded in author-standing-v1.toml; structural/historical Advent context only."
+
+[[bindings]]
+source_id = "artifact.catholic-encyclopedia.volume-3.new-york-1908.newadvent-03315a-9cb437e2-article-text"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+loci = ["Catholic Encyclopedia Vol. 3 (1908), George Reid, Captivities of the Israelites (03315a, tracked article text)"]
+context = "Tracked public-domain article-text derivative derived from 03315a-9cb437e2, directly inspected locally for the 538 B.C. edict of Cyrus cited in src/sources/chronology/orientation.yaml for the c. 740-536 B.C. Korahite collection estimate on Introit/Offertory Ps 84:2."
+source_fingerprint = "sha256:3254b80370b68a4603c9cb337e17cd9c051ebbe56f5de893a18193d614dafc83"
+
+[[bindings]]
+source_id = "artifact.catholic-encyclopedia.volume-3.new-york-1908.newadvent-03731a-f5f96f04-article-text"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+loci = ["Catholic Encyclopedia Vol. 3 (1908), James Howlett, Biblical Chronology (03731a, tracked article text)"]
+context = "Tracked public-domain article-text derivative derived from 03731a-f5f96f04, directly inspected locally for the 536 B.C. return from exile cited in src/sources/chronology/orientation.yaml for the c. 740-536 B.C. Korahite collection estimate on Introit/Offertory Ps 84:2."
+source_fingerprint = "sha256:f8dd64daaeb2a33bcb9843f89a3b9572d7dda801f56a3c8092c534c536cc7eed"
+
+[[bindings]]
+source_id = "artifact.catholic-encyclopedia.volume-8.new-york-1910.newadvent-08179b-d4ee13fd-article-text"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+loci = ["Catholic Encyclopedia Vol. 8 (1910), Charles Souvay, Isaias (08179b, tracked article text)"]
+context = "Tracked public-domain article-text derivative cited in research/chronology.toml for traditional attribution era of Isaias (740-701 B.C., Souvay) on Communion Isa 35:4 and in orientation.yaml (740 B.C. lower bound) for the Korahite collection estimate on Ps 84:2."
+source_fingerprint = "sha256:f4d698ee3bc68e9257a7106cb2a663c8b5a4d2c78d05e3b3ad9cc535e938c5c8"
+
+[[bindings]]
+source_id = "artifact.catholic-encyclopedia.volume-8.new-york-1910.newadvent-08438a-7620a92c-article-text"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+loci = ["Catholic Encyclopedia Vol. 8 (1910), Leopold Fonck, Gospel of St. John (08438a, tracked article text)"]
+context = "Tracked public-domain article-text derivative derived from 08438a-7620a92c and cited in chronology_cited_sources, directly inspected locally for the disputed Gospel of John composition proposal (A.D. 96-100) and Ephesus tradition."
+source_fingerprint = "sha256:2d7748398f07ac0668c1cedf99f2140fdcbbeee432e46056d379c5b1e6d4dcfb"
+
+[[bindings]]
+source_id = "artifact.catholic-encyclopedia.volume-11.new-york-1911.newadvent-11567b-bff0dda8-article-text"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+loci = ["Catholic Encyclopedia Vol. 11 (1911), Ferdinand Prat, St. Paul (11567b, tracked article text)"]
+context = "Tracked public-domain article-text derivative derived from 11567b-bff0dda8, directly inspected locally for the disputed Philippians composition proposal (A.D. 61) cited in research/chronology.toml."
+source_fingerprint = "sha256:83263e9b6b864dbc2776538285f276ac7740d8e39098d077148ce421ca998f4f"
+
+[[bindings]]
+source_id = "artifact.catholic-encyclopedia.volume-12.new-york-1911.newadvent-12008a-1e39e824-article-text"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+loci = ["Catholic Encyclopedia Vol. 12 (1911), Achille Vander Heeren, Epistle to the Philippians (12008a, tracked article text)"]
+context = "Tracked public-domain article-text derivative derived from 12008a-1e39e824 and cited in chronology_cited_sources, directly inspected locally for the disputed Philippians composition proposal (at Rome, A.D. 62-64)."
+source_fingerprint = "sha256:2bf6d48ad3c4135e9ea5562cb4870a8eb49aec0099aa2af1f735f7a16c4b0711"
+
+[[bindings]]
+source_id = "artifact.catholic-encyclopedia.volume-12.new-york-1911.newadvent-12533a-cb9d9a25-article-text"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+loci = ["Catholic Encyclopedia Vol. 12 (1911), Walter Drum, Psalms (12533a, tracked article text)"]
+context = "Tracked public-domain article-text derivative derived from 12533a-cb9d9a25 and cited in chronology_cited_sources / orientation.yaml for the Korahite Psalms composition ('between the days of Isaias and the return from exile', c. 740-536 B.C.) on Introit/Offertory Ps 84:2."
+source_fingerprint = "sha256:fb390d86dc25dc07c596f9fc077086505507490f09a054b5a5c25ff17ab4c7f7"
+
+[[bindings]]
+source_id = "artifact.catholic-encyclopedia.volume-14.new-york-1912.newadvent-14530a-0a19aa2c-article-text"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+loci = ["Catholic Encyclopedia Vol. 14 (1912), Alfred Durand, The New Testament (14530a, tracked article text)"]
+context = "Tracked public-domain article-text derivative derived from 14530a-0a19aa2c, directly inspected locally for the disputed Gospel of John composition proposal (from the year 90 to 100 approximately, c. A.D. 90-100) cited in research/chronology.toml."
+source_fingerprint = "sha256:0a5a9e3b92db7d3a9953343ff8b1a04ec7baa2a01adbf31eadc28dc4e8f410d4"
+
+[[bindings]]
+source_id = "passage.united-states-conference-of-catholic-bishops.new-american-bible-revised-edition.english-usccb-web-2026-07-28.psalms-introduction"
+role = "context"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Restricted secondary reference introduction controlling the catholic-critical-v1 pre-Maccabean boundary (before c. 165 B.C.) for Gradual Ps 79:2-3 in research/chronology.toml without reproducing protected prose."
+source_fingerprint = "sha256:9d846d7a068a2f4ff21fbe83aa4460c0a7c96864afb26ad6692af23b96ab63df"
+verified_on = "2026-12-01"
+
+[[bindings]]
+source_id = "passage.catholic-church.caeremoniale-episcoporum.marietti-third-after-typical-1948.book-1.chapter-12"
+role = "corpus-boundary"
+states = ["cataloged", "acquired", "inspected"]
+context = "Inspected tracked Caeremoniale Episcoporum extract (Book I, chapter 12, nn. 10-11, faldstool rubrics only): confirms this tracked extract contains no Gaudete Sunday altar-flower rubric; full 1948 PDF remains an uninspected remote lead."
+source_fingerprint = "sha256:fe56e43ea67e8ab6cd72e07fabb5e13df68562720960fe13b70ae95f9d40b4f6"
+
+[[bindings]]
+source_id = "artifact.catholic-church.caeremoniale-episcoporum.marietti-third-after-typical-1948.libri-nostri-scan-pdf-af65e16a"
+role = "lead"
+states = ["cataloged"]
+context = "Remote uninspected PDF for primary altar-flower rubrics on Gaudete Sunday (bound tracked extract book-1.chapter-12 covers nn. 10-11 faldstool only); offline sandbox prevents acquisition, so no primary altar-flower rubric is claimed."
+
+[[bindings]]
+source_id = "artifact.nicene-and-post-nicene-fathers.series-1-volume-14.new-york-1889.ia-facsimile-pdf-a09a5d18"
+role = "lead"
+states = ["cataloged"]
+context = "Remote uninspected PDF holding St. John Chrysostom, Homilies on John XVI-XVII (John 1:19-28); tracked excerpts cover Homilies 85-87 only; not cited secondhand from Catena Aurea."
+
+[[bindings]]
+source_id = "artifact.cyril-of-alexandria.commentary-on-john.english-pusey-randell-lfc-1874-1885.ia-djvu-ocr-commentaryongosp01cyri"
+role = "lead"
+states = ["cataloged"]
+context = "Remote uninspected volume holding St. Cyril of Alexandria, Commentary on John Book 1 (John 1:19-28); tracked excerpts cover Book 12 (John 20) only; not cited secondhand."
