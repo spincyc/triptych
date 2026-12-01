@@ -342,6 +342,12 @@ provider and identity.
 
 - Authorized 2026-11-30: provider `gemini`, identity `liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b`.
 
+The maintainer's 1 December 2026 request opens the GPT Third Sunday of Advent
+in the 1962 Missal for Sunday, 13 December 2026, and authorizes publication of
+the reviewed study, concise companion and homily to main.
+
+- Authorized 2026-12-01: provider `gpt`, identity `liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent`.
+
 ### Reference-only publication scope
 
 An additional authorization here replaces full appointed-text reproduction

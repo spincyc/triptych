@@ -5,7 +5,15 @@ This is Triptych's provider-neutral operational memory. Read it together with
 handoff, and before reporting completion. “Published,” “built,” “committed,”
 “pushed,” “review copy,” and “complete” are different states.
 
-Last reconciled: 2026-11-30.
+Last reconciled: 2026-12-01.
+
+## GPT Third Sunday of Advent in the 1962 Missal, 13 December 2026
+
+<!-- promised-deliverable: gpt-1962-advent-3-2026-12-13 -->
+
+The maintainer requested the GPT propers workflow for temporal identity 03
+and publication to main. The production plan opens this target. Research,
+independent review, verification and publication are pending.
 
 ## Claude postconciliar Second Sunday of Advent, Year B, 2026-12-06
 

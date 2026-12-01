@@ -1,6 +1,22 @@
 schema_version = 1
 
 [[deliverables]]
+id = "gpt-1962-advent-3-2026-12-13"
+owner = "PROJECT-WORK.md"
+promise = "Run the GPT 1962 propers workflow for the Third Sunday of Advent on 13 December 2026 and publish the reviewed study, concise companion and homily to main."
+state = "in_progress"
+
+  [[deliverables.requirements]]
+  id = "gpt-1962-advent-3-workflow"
+  criterion = "The dated proper-study run reaches ACCEPTED with independent reviews of research, study, synthesis, homily and web conversion. The accepted archive reproduces."
+  status = "open"
+
+  [[deliverables.requirements]]
+  id = "gpt-1962-advent-3-publication"
+  criterion = "The TLM catalog links all three readers, the three native print compilations and release checks pass, and the validated editions reach origin/main."
+  status = "open"
+
+[[deliverables]]
 id = "claude-pc-s02-advent-year-b-2026-12-06"
 owner = "PROJECT-WORK.md"
 promise = "Complete the Claude U.S. postconciliar Second Sunday of Advent, Year B (pc-s02) proper-study workflow for Sunday 6 December 2026: produce the expansive study, concise study and homily with independent cold reviews and their web readers, publish to main and verify the deployment."
