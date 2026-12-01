@@ -12,8 +12,9 @@ Last reconciled: 2026-12-01.
 <!-- promised-deliverable: gpt-1962-advent-3-2026-12-13 -->
 
 The maintainer requested the GPT propers workflow for temporal identity 03
-and publication to main. The production plan opens this target. Research,
-independent review, verification and publication are pending.
+and publication to main. The [context record](src/gpt/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/research/context.md)
+locates eleven appointments in the Missal and resolves the coincidence with
+St Lucy. Research and review are under way in run `ee78737ed037f9e7`.
 
 ## Claude postconciliar Second Sunday of Advent, Year B, 2026-12-06
 
