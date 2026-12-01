@@ -3568,6 +3568,12 @@ window.Triptych = (function () {
     return result;
   }
 
+  function publishedProperLink(proper) {
+    const source = publishedPrayerLink(proper.published_english_source, true);
+    source.dataset.publishedProper = proper.name;
+    return source;
+  }
+
   function renderQuotedOrationState(container, owner, held, scope, parentSource) {
     const asked = held.orations || SOURCE_LANGUAGE;
     if (held.textDisplay !== 'latin-and-selected' || asked === SOURCE_LANGUAGE) {
@@ -3616,6 +3622,9 @@ window.Triptych = (function () {
     const result = renderSingleOrationState(selectedSide, owner,
       Object.assign({}, held, { separateOriginal: true }), scope, parentSource);
     orationCredits(selectedSide, result);
+    if (asked === 'en' && owner.published_english_source) {
+      selectedSide.appendChild(publishedProperLink(owner));
+    }
     pair.appendChild(originalSide);
     pair.appendChild(selectedSide);
     container.appendChild(pair);
@@ -3811,10 +3820,9 @@ window.Triptych = (function () {
       );
     }
 
-    if (held.orations === 'en' && proper.published_english_source) {
-      const source = publishedPrayerLink(proper.published_english_source, true);
-      source.dataset.publishedProper = proper.name;
-      section.appendChild(source);
+    if (held.orations === 'en' && proper.published_english_source &&
+        (!hasOrationState || held.textDisplay !== 'latin-and-selected')) {
+      section.appendChild(publishedProperLink(proper));
     }
     if (held.orations === 'la' || held.textDisplay === 'latin-and-selected') {
       const latinSide = section.querySelector('[data-text-language="la"]') || section;
