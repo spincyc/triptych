@@ -1,6 +1,36 @@
 schema_version = 1
 
 [[deliverables]]
+id = "septuagint-source-cross-index-2026-12-01"
+owner = "guidance/bibles-for-agents.md"
+promise = "Identify, source, index and cross-index the Septuagint with edition-native text and the Catena's book and commentary records."
+state = "in_progress"
+
+  [[deliverables.requirements]]
+  id = "witnesses"
+  criterion = "Every member of the selected Greek witness is accounted for with an authoritative edition identity, native locators and checked acquisition and reuse evidence. Material absent from the edition is named where it affects coverage."
+  status = "pass"
+  evidence = ["src/sources/works/swete/old-testament-in-greek", "THIRD_PARTY.md"]
+
+  [[deliverables.requirements]]
+  id = "cross-index"
+  criterion = "Offline lookups work in native and canonical directions, distinguish recensions and appendices, preserve native verse designations and use only reviewed verse correspondences."
+  status = "pass"
+  evidence = ["tools/index-bible", "docs/septuagint-index.md", "src/sources/inventories/septuagint-crosswalk-v1.toml"]
+
+  [[deliverables.requirements]]
+  id = "commentary"
+  criterion = "All 46 Catholic Old Testament books can be traced to their held Catena fragments and reviewed source leads, with specific witness qualifications."
+  status = "pass"
+  evidence = ["src/sources/commentary/septuagint-book-witnesses.yaml", "src/sources/commentary/fragment-loci.yaml"]
+
+  [[deliverables.requirements]]
+  id = "verification"
+  criterion = "Replay the coverage, source, resolver and generated-index checks on the local branch and record significant limitations."
+  status = "open"
+  evidence = ["PROJECT-WORK.md"]
+
+[[deliverables]]
 id = "catena-held-loci-and-navigation-2026-11-30"
 owner = "guidance/catena.md"
 promise = "Resolve documented Catena source and cross-reference holds where the witnesses permit, and repair reproducible reading and navigation defects."

@@ -7,6 +7,73 @@ handoff, and before reporting completion. “Published,” “built,” “commi
 
 Last reconciled: 2026-12-01.
 
+## Septuagint source and commentary indexes, 1 December 2026
+
+<!-- promised-deliverable: septuagint-source-cross-index-2026-12-01 -->
+
+The [book index](docs/septuagint-index.md) covers 57 Swete Greek texts and
+53 Brenton English books. All 30,094 Greek rows and 42 Enoch page notes can
+be reproduced from the 57 retained First1KGreek TEI files. The earlier
+Swete Ecclesiastes survives in the project's history. The identifiers preserve
+both Daniels and both forms of Susanna and Bel. The crosswalk identifies all
+46 Catholic Old Testament books and connects 414 distinct Clementine verses
+to 461 native Greek and 395 Brenton English addresses. Its 200 chapter
+correspondences identify larger units. Unreviewed verses remain searchable
+in their own edition.
+
+The commentary register supplies 84 references across the 46 canonical
+books and 16 references for Greek works or constituents. It distinguishes
+historical exegesis, evidence of reception, and modern scholarship.
+Rabanus’s complete first lemma on Esther 1:1–2 and Augustine’s exposition
+on Obadiah 1:17 and 1:21 are now in the Catena. Augustine also invokes
+Colossians 1:13. The result is 2,252 held fragments, with 19 Old Testament
+books and 13 New Testament books represented. The indexed count for every
+book includes every reviewed extent and deduplicates each passage ID.
+
+## Catena sourcing, cross-references and reader navigation, 30 November 2026
+
+<!-- promised-deliverable: catena-held-loci-and-navigation-2026-11-30 -->
+
+**Complete locally on `feature/catena`.** The review accounted for all eleven passages held for multiple
+biblical loci and repaired four clipped source boundaries. The chain grew from
+2,210 to 2,250 fragments, covering 3,307 verses in 164 chapters across 30 books.
+The 40 additions include complete sections of
+Irenaeus and Justin, Latin and English witnesses to Leo, and commentaries on
+the empty tomb by Ambrose, Cyril and Theophylact. The edition records identify
+the inspected or collated witness and each translation's documented credit.
+Three held texts still need evidence. Alcuin's question 35 cites wording
+common to five verses. Two extracts from the Oxford *Catena Aurea* on John
+lack an identified translator. Both parts of the 1845 John volume carry a
+collective advertisement, and its 1874 reprint also leaves the translator
+unnamed. The three individual acknowledgments in the other Gospel volumes
+identify translators of Matthew, Mark and Luke.
+[Oxford John, part I](https://archive.org/details/catenaaureacomme04thomuoft)
+and [part II](https://archive.org/details/p2catenaaureacomme04thom).
+Newman's letter to Anne Mozley, 28 April 1878, records his uncertainty about
+the John translator. He recalled that George Hay Forbes translated some of
+the work, without assigning him either excerpt.
+[*Letters and Diaries*, XXVIII, pp. 352–353](https://doi.org/10.1093/oseo/instance.00157353).
+
+The web and Lectern readers can select discontiguous ranges while retaining
+one fragment identity. Across the 40 additions, all 69 chapter memberships
+and 2,335 tested verse selections matched the reviewed bounds, including 2,166
+selections in gaps or other books. The 40 generated bodies matched the source
+passages, and the 17 underlying artifact digests matched their bytes.
+The web reader preserves the selected verse when
+opening commentary, supports direct Psalm verse links and keeps the finder
+usable at 320 CSS pixels. Chromium exercised focus, history, copying verse
+links and details expansion. Three shared navigation links measure 29–34 CSS
+pixels high under the project's existing 44-pixel enhanced-target advisory.
+The full source gate and all 413 production UI tests passed. Independent
+browser builds agreed across 31,650 files in 13 products. The public index,
+the generated files and the release descriptor agreed for all 40 new bodies,
+54 affected chapter files and the Psalms Scripture map. Chromium and Lectern
+displayed the complete credited Augustine and Justin passages from those
+release-verified bytes. The independent corpus-index check passed across
+89,230 files and 61,524 source records. The Catena checks confirmed all 2,900
+structure files and 5,548 paragraph files were current. The release-binding
+check reported zero stale bindings.
+
 ## GPT Third Sunday of Advent in the 1962 Missal, 13 December 2026
 
 <!-- promised-deliverable: gpt-1962-advent-3-2026-12-13 -->
@@ -134,50 +201,6 @@ fingerprint that 15 reviewed bindings pin:
 The maintainer decided on 2026-11-30 to widen it and have the Claude bindings
 reviewed and repinned, as commits held on the Claude branch until the GPT and
 Gemini owners repin theirs, since `make check-source-graph` is a deploy gate.
-
-## Catena sourcing, cross-references and reader navigation, 30 November 2026
-
-<!-- promised-deliverable: catena-held-loci-and-navigation-2026-11-30 -->
-
-**Complete locally on `feature/catena`.** The review accounted for all eleven passages held for multiple
-biblical loci and repaired four clipped source boundaries. The chain grew from
-2,210 to 2,250 fragments, covering 3,307 verses in 164 chapters across 30 books.
-The 40 additions include complete sections of
-Irenaeus and Justin, Latin and English witnesses to Leo, and commentaries on
-the empty tomb by Ambrose, Cyril and Theophylact. The edition records identify
-the inspected or collated witness and each translation's documented credit.
-Three held texts still need evidence. Alcuin's question 35 cites wording
-common to five verses. Two extracts from the Oxford *Catena Aurea* on John
-lack an identified translator. Both parts of the 1845 John volume carry a
-collective advertisement, and its 1874 reprint also leaves the translator
-unnamed. The three individual acknowledgments in the other Gospel volumes
-identify translators of Matthew, Mark and Luke.
-[Oxford John, part I](https://archive.org/details/catenaaureacomme04thomuoft)
-and [part II](https://archive.org/details/p2catenaaureacomme04thom).
-Newman's letter to Anne Mozley, 28 April 1878, records his uncertainty about
-the John translator. He recalled that George Hay Forbes translated some of
-the work, without assigning him either excerpt.
-[*Letters and Diaries*, XXVIII, pp. 352–353](https://doi.org/10.1093/oseo/instance.00157353).
-
-The web and Lectern readers can select discontiguous ranges while retaining
-one fragment identity. Across the 40 additions, all 69 chapter memberships
-and 2,335 tested verse selections matched the reviewed bounds, including 2,166
-selections in gaps or other books. The 40 generated bodies matched the source
-passages, and the 17 underlying artifact digests matched their bytes.
-The web reader preserves the selected verse when
-opening commentary, supports direct Psalm verse links and keeps the finder
-usable at 320 CSS pixels. Chromium exercised focus, history, copying verse
-links and details expansion. Three shared navigation links measure 29–34 CSS
-pixels high under the project's existing 44-pixel enhanced-target advisory.
-The full source gate and all 413 production UI tests passed. Independent
-browser builds agreed across 31,650 files in 13 products. The public index,
-the generated files and the release descriptor agreed for all 40 new bodies,
-54 affected chapter files and the Psalms Scripture map. Chromium and Lectern
-displayed the complete credited Augustine and Justin passages from those
-release-verified bytes. The independent corpus-index check passed across
-89,230 files and 61,524 source records. The Catena checks confirmed all 2,900
-structure files and 5,548 paragraph files were current. The release-binding
-check reported zero stale bindings.
 
 ## Claude postconciliar Second Sunday of Advent, Year B, 2026-12-06
 

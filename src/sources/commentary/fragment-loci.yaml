@@ -116,6 +116,47 @@ parallels:
     two printings are not collated as a whole. The notes of both passage records carry the
     evidence.'
 fragments:
+- passage_id: passage.augustine.de-civitate-dei.dods-1871.18.31-obadiah
+  work_id: work.augustine.de-civitate-dei
+  work_alias:
+    author: Augustine of Hippo
+    work: De civitate Dei
+  text_date: 413
+  text_date_basis: >-
+    The Dods 1871 introduction (volume I, normalized body, lines 239–243)
+    dates composition of the work from 413 to 426. The ordering key uses the
+    first year of this range, as for the other paragraphs from Book XVIII.
+    The pinned work record has no composed field.
+  passage_translators: [George Wilson]
+  numbering: vulgate
+  extent: {token: Abd, first_chapter: 1, first_verse: 17, last_chapter: 1, last_verse: 17}
+  additional_extents:
+  - {token: Abd, first_chapter: 1, first_verse: 21, last_chapter: 1, last_verse: 21}
+  basis: >-
+    Augustine expounds Obadiah’s deliverance and holiness on Sion and the kingdom
+    at the end of the prophecy. Notes 529–530 identify verses 17 and 21. The
+    paragraph neither interprets the intervening verses nor expounds Colossians
+    1:13, which it quotes in support.
+- passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-10-12-migne-pl109-wikisource.assuerus-regnum
+  work_id: work.rabanus-maurus.expositio-in-librum-esther
+  work_alias:
+    author: Rabanus Maurus
+    work: Expositio in librum Esther
+  text_date: 830
+  text_date_basis: >-
+    The dedication to Empress Judith is dated to late 830 or early 831 by Mayke de Jong,
+    ‘Exegesis for an Empress’, Medieval Transformations (2001), pp. 79–80. The early
+    Geneva manuscript is dated around 830 (https://www.e-codices.ch/en/list/one/bge/lat0022).
+    The older c. 834 date survives in Columbia’s Epistolae (https://epistolae.ctl.columbia.edu/letter/988.html).
+    The first year of the approximate range supplies the sorting key. Three existing
+    research bindings pin the undated work’s artifact fingerprint.
+  numbering: vulgate
+  extent: {token: Esth, first_chapter: 1, first_verse: 1, last_chapter: 1, last_verse: 2}
+  basis: >-
+    The first lemma of caput I covers the 127 provinces and the enthroned king.
+    Rabanus compares the king’s proposed historical identities. The following
+    lemma begins the discussion of Susa separately. The preface excludes the
+    appended Greek additions from this Latin commentary.
 - passage_id: passage.theophylact-of-ohrid.enarratio-in-evangelium-ioannis.migne-pg-124-latin-column-1864.john-20-cloths-collated
   work_id: work.theophylact-of-ohrid.enarratio-in-evangelium-ioannis
   work_alias:
