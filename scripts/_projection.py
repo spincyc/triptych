@@ -36,7 +36,7 @@ from typing import NamedTuple
 import _psalms
 from _bible_artifacts import AliasArtifactError, select_verse_aliases
 import _psalter
-from _deuterocanon import ALIAS_COLUMNS
+from _deuterocanon import ALIAS_COLUMNS, WHOLE_RANGE
 
 # The system a projection projects *into*. Vulgate, because both tracked
 # calendars cite in it, most tracked editions declare it, and the psalm
@@ -46,6 +46,7 @@ CANONICAL = "vulgate"
 
 # §8.0's vocabulary. `identity` is not here: identity writes no row at all.
 OVERRIDES = (
+    WHOLE_RANGE,    # corresponding runs with different internal verse boundaries
     "renumber",     # same text, different numbers
     "merge",        # the edition joins what the canon divides
     "split",        # the edition divides what the canon joins
@@ -59,6 +60,7 @@ OVERRIDES = (
 # cited locus stands — so the mapping is stated here rather than assumed, and an
 # unknown kind raises instead of defaulting to something plausible.
 ALIAS_KINDS = {
+    WHOLE_RANGE: WHOLE_RANGE,
     "merged-verse": "merge",
     "renumbered": "renumber",
     "not-in-this-edition": "absent",
@@ -184,8 +186,45 @@ def alias_table(edition_root: Path) -> dict[Locus, Locus | None]:
         point(row.cited_locus, where): (
             point(row.resolves_to, where) if row.resolves_to else None
         )
-        for row in alias_rows(edition_root)
+        for row in alias_rows(edition_root) if row.kind != WHOLE_RANGE
     }
+
+
+def whole_runs(rows: list[Row]) -> dict:
+    """A complete native run may be consulted only with its complete source run."""
+    groups = {}
+    members = set()
+    refusing = {row.cited_locus for row in rows if not row.resolves_to}
+    for row in rows:
+        if row.kind != WHOLE_RANGE:
+            continue
+        spans = []
+        for printed in (row.cited_locus, row.resolves_to):
+            start, separator, end = printed.partition("-")
+            first = point(start, printed)
+            if not separator or not end.isdecimal() or int(end) <= first.verse:
+                raise ProjectionError(f"{printed}: a whole-range alias needs a multiverse run")
+            spans.append(tuple(Locus(first.token, first.chapter, i) for i in range(first.verse, int(end) + 1)))
+        cited, native = spans
+        if any(f"{c.token}.{c.chapter}.{c.verse}" not in refusing or c in members for c in cited):
+            raise ProjectionError(f"{row.cited_locus}: a whole range needs disjoint, individually refused members")
+        members.update(cited)
+        groups[cited[0]] = (cited[-1].verse, native)
+    return groups
+
+
+def cited_runs(groups: dict, token: str, chapter: int, first: int, last: int):
+    """Yield intact registered runs and singletons in the requested order."""
+    verse = first
+    while verse <= last:
+        group = groups.get((token, chapter, verse))
+        if group and group[0] <= last:
+            end, targets = group
+            yield verse, end, targets
+            verse = end + 1
+        else:
+            yield verse, verse, ()
+            verse += 1
 
 
 def psalm_rows(numbering: str) -> list[Row]:

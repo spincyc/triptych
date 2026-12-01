@@ -92,7 +92,7 @@ EDITIONS: dict[str, dict[str, object]] = {
         # body of most psalms.
         "psalm_titles": "unnumbered",
         "artifacts": "church-of-england/king-james-version/editions/ebible-engkjv/artifacts",
-        "verse_aliases_artifact_id": "artifact.church-of-england.king-james-version.ebible-engkjv.verse-aliases-4c994ba5",
+        "verse_aliases_artifact_id": "artifact.church-of-england.king-james-version.ebible-engkjv.verse-aliases-4b109db4",
         "book_index_artifact_id": "artifact.church-of-england.king-james-version.ebible-engkjv.book-index-a902065b",
     },
     "world-english-bible-catholic": {
@@ -114,7 +114,7 @@ EDITIONS: dict[str, dict[str, object]] = {
         # the body of most psalms runs one or two lower than Hebrew numbering.
         "psalm_titles": "unnumbered",
         "artifacts": "ebible-org/world-english-bible/editions/catholic-eng-web-c/artifacts",
-        "verse_aliases_artifact_id": "artifact.ebible-org.world-english-bible.catholic-eng-web-c.verse-aliases-748c36dc",
+        "verse_aliases_artifact_id": "artifact.ebible-org.world-english-bible.catholic-eng-web-c.verse-aliases-e5813fe5",
         "book_index_artifact_id": "artifact.ebible-org.world-english-bible.catholic-eng-web-c.book-index-6e42c682",
     },
     # A modern-English translation made from the Sixto-Clementine Latin, so
@@ -158,7 +158,7 @@ EDITIONS: dict[str, dict[str, object]] = {
         "psalter": "masoretic",
         "psalm_titles": "unnumbered",
         "artifacts": "convocation-of-canterbury/revised-version/editions/ebible-eng-rv/artifacts",
-        "verse_aliases_artifact_id": "artifact.convocation-of-canterbury.revised-version.ebible-eng-rv.verse-aliases-cb6721c1",
+        "verse_aliases_artifact_id": "artifact.convocation-of-canterbury.revised-version.ebible-eng-rv.verse-aliases-4dd08153",
         "book_index_artifact_id": "artifact.convocation-of-canterbury.revised-version.ebible-eng-rv.book-index-063751e5",
     },
     # Licensed and not redistributable: its artifacts live outside this
