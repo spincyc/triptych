@@ -8,13 +8,31 @@ state = "in_progress"
 
   [[deliverables.requirements]]
   id = "claude-pc-s02-correction-reviewed"
-  criterion = "An independent fresh review passes every changed sentence of the three documents and every changed shared record (chronology, propers.yaml advent-2, PL 24 containment, Bede In Marci locus pattern) against the sources and the reviewed text."
+  criterion = "An independent fresh review passes every changed sentence of the three documents and every changed shared record (the retired chronology event, the propers.yaml advent-2 antiphon notes and their collation section, the PL 24 containment entry) against the sources and the reviewed text."
   status = "open"
   evidence = ["PROJECT-WORK.md"]
 
   [[deliverables.requirements]]
   id = "claude-pc-s02-correction-live"
   criterion = "The corrected editions reach origin/main after the deploy gates pass locally, the Pages run succeeds, and the live reader routes match the local site build."
+  status = "open"
+  evidence = ["PROJECT-WORK.md"]
+
+[[deliverables]]
+id = "claude-bede-in-marci-locus-pattern-2026-11-30"
+owner = "PROJECT-WORK.md"
+promise = "Widen the locus pattern of work.bede.in-marci-evangelium-expositio to the whole of Mark, with the six Claude leaves whose reviewed bindings pin its fingerprint reviewed and repinned, as the maintainer decided on 2026-11-30; held from main until the GPT and Gemini owners repin their nine bindings."
+state = "in_progress"
+
+  [[deliverables.requirements]]
+  id = "claude-bede-in-marci-claude-repins"
+  criterion = "The widened pattern and the reviewed repins of the six Claude leaves' bindings (1962 66, 67, 68; postconciliar pc-s01 Year B, pc-s02 Year B, pc-s55 Year A) are committed on the feature branch with an independent review."
+  status = "open"
+  evidence = ["PROJECT-WORK.md"]
+
+  [[deliverables.requirements]]
+  id = "claude-bede-in-marci-main"
+  criterion = "The change reaches origin/main after the GPT and Gemini owners have repinned their nine bindings and the deploy gates pass."
   status = "open"
   evidence = ["PROJECT-WORK.md"]
 

@@ -23,12 +23,39 @@ correct it now as a reviewed revision and publish it to `main`. In scope:
 - the advent-2 antiphon citations in `src/sources/calendars/postconciliar/propers.yaml`,
   from the run's own reading of the Missal;
 - the PL 24 containment entry (Origen's homilies, col. 935; the Appendicula,
-  col. 973) and the locus pattern of Bede's *In Marci evangelium expositio*.
+  col. 973).
+
+Widening the locus pattern of Bede's *In Marci evangelium expositio* was also
+asked for. A work record's edit moves the source fingerprint that 15 reviewed
+bindings pin: 6 Claude leaves, 7 GPT and 2 Gemini. Each moved fingerprint is a
+review obligation for its leaf. The maintainer decided to do it for the Claude
+leaves only, after this correction ships, as separate commits held back from
+`main` until the GPT and Gemini owners repin theirs. It is tracked below.
 
 A fresh author makes contained edits; a separate fresh reviewer checks every
 changed sentence and record. The sealed research records stay as they are.
 The date-appendix generator, the shared format, the document class and the
 homily word-count preflight stay with their owners.
+
+## Bede In Marci locus pattern, Claude repins, 2026-11-30
+
+<!-- promised-deliverable: claude-bede-in-marci-locus-pattern-2026-11-30 -->
+
+**Open: waits on the Advent II correction.** The record
+`work.bede.in-marci-evangelium-expositio` admits only Mark 10 loci, so no
+passage on Mark 1:1-8 can be registered. The proposed widening admits books
+I-IV, Mark 1-16, verses 1-72 and same-chapter ranges, and still matches every
+existing passage and binding. Any edit to the record moves the source
+fingerprint that 15 reviewed bindings pin:
+- Claude: 1962 `66`, `67` and `68`; postconciliar pc-s01 Year B, pc-s02 Year B
+  and pc-s55 Year A;
+- GPT: 1962 `66`, `67` and `68`; pc-s01 Year B, pc-s02 Year B and pc-s55
+  Year A (two bindings);
+- Gemini: pc-s01 Year B and the sacraments study.
+
+The maintainer decided on 2026-11-30 to widen it and have the Claude bindings
+reviewed and repinned, as commits held on the Claude branch until the GPT and
+Gemini owners repin theirs, since `make check-source-graph` is a deploy gate.
 
 ## Claude postconciliar Second Sunday of Advent, Year B, 2026-12-06
 
