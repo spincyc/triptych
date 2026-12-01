@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v20
+WORKFLOW_DIGEST: 81d5ea24d5b46f918fcf703ca2c7f13dd9b7154fa34b674219fac23785449f64
+RUN_ID: 573c2841e0ad0156
+COMMIT: 54efa3298667920f0a232c4ecc542e2b9e4b7f57
+STAGE: synthesis-preflight
+ITERATION: 2
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"2026-12-06","proper":"liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b","provider":"gemini","research_handoff":"none"}
+DOCUMENT_ROOT: src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"SYN-010","location":"src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/sections/synthesis/20-overview.tex:4-6; sections/synthesis/40-commentary.tex:27,44,67; sections/synthesis/90-apparatus.tex:23","problem":"Four minor citation-consistency and compression-precision details remain: (1) 40-commentary.tex:44 cites 'Ps. 49:3 in XX.24' in bare Vulgate numbering even though the concise study's Psalm-numbering notes (30-themes.tex:5 fn. 1; 90-apparatus.tex:9) explain only Ps. 85 = Vg. 84 and the cited English translation (Dods 1871, De civitate Dei XX.24) calls it 'the 50th Psalm'; (2) 20-overview.tex:4-6, 40-commentary.tex:27, and 90-apparatus.tex:23 switch to bare 'Ps. 84' without 'Vg.' right after introducing 'Ps. 85 (Vg. 84)'; (3) 90-apparatus.tex:23 lists only 'Mark 1:2; 2 Pet. 3:12' under Revised Version (1885/1895) although 30-themes.tex:17 quotes the Revised Version/KJV Hebrew rendering 'but let them not turn again to folly' at Ps. 85:8; and (4) 40-commentary.tex:67 condenses 'Water-baptism breaks self-justification for Spirit-remission (Chrysostom, Bede, Gregory, Ambrose)', whereas breaking self-justification is specifically Chrysostom's argument (Hom. Matt. X.2), while Bede, Gregory, and Ambrose focus on the sacramental and Law-versus-grace distinction.","required_result":"Write 'Ps. 50 (Vg. 49):3' at 40-commentary.tex:44, keep 'Vg.' explicit (or 'Ps. 85 [Vg. 84]') where Vulgate Ps. 84 is cited in 20-overview.tex:4-6, 40-commentary.tex:27, and 90-apparatus.tex:23, add 'Ps. 85:8' to the Revised Version entry at 90-apparatus.tex:23, and refine 40-commentary.tex:67 to 'Water-baptism breaks self-justification (Chrysostom) and foreshadows Spirit-remission (Bede, Gregory, Ambrose)'.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

@@ -243,6 +243,29 @@ homily before its authoring stage. The check now follows each available
 typed entrypoint through the live document assembly. A regression fixture
 covers the interval after the two studies are authored and before the homily.
 
+## Two ChatGPT articles for Advent, 30 November 2026
+
+<!-- promised-deliverable: gpt-commerce-and-december-8-2026 -->
+
+The feast article, *The Immaculate Conception in Advent*, follows the appointed
+U.S. readings for Tuesday, 8 December 2026 and the return to Luke 1 on the
+Fourth Sunday of Advent. The article and the [source audit](src/gpt/articles/faith/the-immaculate-conception-in-advent/research/source-audit.md)
+identify the first instant of Mary's conception, Christ's redemption and her
+free consent at the Annunciation. The independent reader cleared the revised
+text. The reader conversion and a five-page print proof passed.
+
+*That Great and Terrible Commerce* follows Paul's collection for Jerusalem
+from Corinth through the Incarnation, Passion and offering of the Mass, then
+back to the Christian who gives or receives alms. The [source audit](src/gpt/articles/faith/that-great-and-terrible-commerce/research/source-audit.md)
+identifies the Christmas antiphon and Messiaen's 1945 programme as distinct
+witnesses. Its seven sections carry thirty endnotes. The independent reader
+cleared the revised account of adoption, Calvary, Simon and the collection.
+Both articles are listed in the [Faith catalogue](library/faith.md). The
+selected native print builds settled in two passes, at ten pages for
+*Commerce* and five for the feast. Both reader conversions, all 35 source
+bindings and the repository source checks passed. The two cold builds produced
+identical library products.
+
 ## Claude 1962 Second Sunday of Advent, 2026-12-06
 
 <!-- promised-deliverable: claude-1962-02-advent-2026-12-06 -->

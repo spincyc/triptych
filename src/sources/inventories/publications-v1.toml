@@ -3,9 +3,9 @@ record_type = "publication-source-inventory"
 provider = "gpt"
 audited_on = "2026-11-30"
 discovery_rule = "src/gpt/**/main.tex"
-publication_count = 162
-source_surface_file_count = 4259
-snapshot = "sha256:2c567726c0e14f0507ae0d571733db8d59b64b4718363cbca5e0a1b6054c8c61"
+publication_count = 164
+source_surface_file_count = 4287
+snapshot = "sha256:65b59cf5a6c3d1c3d1411fc51288c29635bc722618379f21e33fb8859a7935d6"
 
 [[owners]]
 id = "owner.articles.faith.four-last-things"
@@ -234,6 +234,17 @@ id = "articles/faith/ontological-vertigo"
 relationship = "local"
 
 [[documents]]
+id = "articles/faith/that-great-and-terrible-commerce"
+main = "src/gpt/articles/faith/that-great-and-terrible-commerce/main.tex"
+publication_kind = "canonical"
+source_mode = "local"
+inventory_state = "sources-categorized"
+source_categories = ["historical-primary", "institutional-current", "liturgical", "magisterial", "patristic", "scholastic", "scripture"]
+[[documents.record_owners]]
+id = "articles/faith/that-great-and-terrible-commerce"
+relationship = "local"
+
+[[documents]]
 id = "articles/faith/the-due-return"
 main = "src/gpt/articles/faith/the-due-return/main.tex"
 publication_kind = "canonical"
@@ -242,6 +253,17 @@ inventory_state = "sources-categorized"
 source_categories = ["canon-law", "finding-aid", "magisterial", "patristic", "scholastic", "scripture"]
 [[documents.record_owners]]
 id = "articles/faith/the-due-return"
+relationship = "local"
+
+[[documents]]
+id = "articles/faith/the-immaculate-conception-in-advent"
+main = "src/gpt/articles/faith/the-immaculate-conception-in-advent/main.tex"
+publication_kind = "canonical"
+source_mode = "local"
+inventory_state = "sources-categorized"
+source_categories = ["canon-law", "institutional-current", "liturgical", "magisterial", "scripture"]
+[[documents.record_owners]]
+id = "articles/faith/the-immaculate-conception-in-advent"
 relationship = "local"
 
 [[documents]]
@@ -4163,6 +4185,102 @@ kind = "rendered-content"
 owners = ["articles/faith/ontological-vertigo"]
 
 [[files]]
+path = "src/gpt/articles/faith/that-great-and-terrible-commerce/main.tex"
+sha256 = "c8a1ba1ead674394b0281536438a04ffa336ad02b5968180bc38a7389a36469b"
+kind = "publication-main"
+owners = ["articles/faith/that-great-and-terrible-commerce"]
+
+[[files]]
+path = "src/gpt/articles/faith/that-great-and-terrible-commerce/publication.toml"
+sha256 = "5a6210edd7acb3f7005d13e7599c6e25623313ce14227c42c4f7349867bef9ae"
+kind = "publication-contract"
+owners = ["articles/faith/that-great-and-terrible-commerce"]
+
+[[files]]
+path = "src/gpt/articles/faith/that-great-and-terrible-commerce/research/cold-review.md"
+sha256 = "4e21dfaf583731d69b43296aea52ad2fae7964707f20caf917be482b32bc1397"
+kind = "research-record"
+owners = ["articles/faith/that-great-and-terrible-commerce"]
+
+[[files]]
+path = "src/gpt/articles/faith/that-great-and-terrible-commerce/research/scope.md"
+sha256 = "a95b725904c18e9ec3114874c78688c0c38b89afc59eac735462a5b36b90c0e6"
+kind = "research-scope"
+owners = ["articles/faith/that-great-and-terrible-commerce"]
+
+[[files]]
+path = "src/gpt/articles/faith/that-great-and-terrible-commerce/research/source-audit.md"
+sha256 = "b5ccb5cabd1ad86cc3efe913f0a7564ce6916a1f04ee00a8c9f9ba64938ff901"
+kind = "legacy-source-audit"
+owners = ["articles/faith/that-great-and-terrible-commerce"]
+
+[[files]]
+path = "src/gpt/articles/faith/that-great-and-terrible-commerce/research/source-bindings.toml"
+sha256 = "84084059b36cb760feee83dfa7ea0b39ed93ed4abc7fd001dc1efbcfdaf9343a"
+kind = "source-binding"
+owners = ["articles/faith/that-great-and-terrible-commerce"]
+
+[[files]]
+path = "src/gpt/articles/faith/that-great-and-terrible-commerce/sections/01-a-collection-for-the-saints.tex"
+sha256 = "63e1db7458d2520f767162c4a3b89a1c91db549d93cb63d2bf9be31aaf8a4d06"
+kind = "rendered-content"
+owners = ["articles/faith/that-great-and-terrible-commerce"]
+
+[[files]]
+path = "src/gpt/articles/faith/that-great-and-terrible-commerce/sections/02-what-the-child-receives.tex"
+sha256 = "a0ae936499f344f683c254fbbb0385082ad4b6d390a2dd6bafadd48e814e4d07"
+kind = "rendered-content"
+owners = ["articles/faith/that-great-and-terrible-commerce"]
+
+[[files]]
+path = "src/gpt/articles/faith/that-great-and-terrible-commerce/sections/03-the-merchant-in-the-garden.tex"
+sha256 = "a3714c02ec3aa70558f84b1d74797eab976c8b1518cb56287ca66375e901b3c9"
+kind = "rendered-content"
+owners = ["articles/faith/that-great-and-terrible-commerce"]
+
+[[files]]
+path = "src/gpt/articles/faith/that-great-and-terrible-commerce/sections/04-the-gifts-brought-forward.tex"
+sha256 = "f5fc35224aac6bbef40d3d05bbbb787acf7f57a862bb11c4a26d41c7d755a9bd"
+kind = "rendered-content"
+owners = ["articles/faith/that-great-and-terrible-commerce"]
+
+[[files]]
+path = "src/gpt/articles/faith/that-great-and-terrible-commerce/sections/05-a-place-at-the-table.tex"
+sha256 = "0dda7328e6c4679c58d31264590b98215e94f5a6d436d87ea4f7f11bf452d259"
+kind = "rendered-content"
+owners = ["articles/faith/that-great-and-terrible-commerce"]
+
+[[files]]
+path = "src/gpt/articles/faith/that-great-and-terrible-commerce/sections/06-what-simon-wanted.tex"
+sha256 = "e272ac83e84f8da8623e920ab6d5c78d5e51d6a20018173eb12d9794d5e60566"
+kind = "rendered-content"
+owners = ["articles/faith/that-great-and-terrible-commerce"]
+
+[[files]]
+path = "src/gpt/articles/faith/that-great-and-terrible-commerce/sections/07-the-return-from-jerusalem.tex"
+sha256 = "239ad4bfde4734cfcbafc11c64dc57af73ca32ac4f74f47836dc7ecc799d1cbd"
+kind = "rendered-content"
+owners = ["articles/faith/that-great-and-terrible-commerce"]
+
+[[files]]
+path = "src/gpt/articles/faith/that-great-and-terrible-commerce/sections/90-scope.tex"
+sha256 = "3b42eac0ecb11d4862fb359a7a4887635b8525d3eb75d5c5373ebdae024b4d48"
+kind = "rendered-content"
+owners = ["articles/faith/that-great-and-terrible-commerce"]
+
+[[files]]
+path = "src/gpt/articles/faith/that-great-and-terrible-commerce/sections/99-references.tex"
+sha256 = "d9ce19d03d07b59d404d6f52a20a8fe8711c1f2dc6c67e6f97034ea7249ed53e"
+kind = "rendered-content"
+owners = ["articles/faith/that-great-and-terrible-commerce"]
+
+[[files]]
+path = "src/gpt/articles/faith/that-great-and-terrible-commerce/web-edition.toml"
+sha256 = "0bc0193ff9130a60a76f5b38b1380aba0dfd613075df047f1495949969472459"
+kind = "rendered-content"
+owners = ["articles/faith/that-great-and-terrible-commerce"]
+
+[[files]]
 path = "src/gpt/articles/faith/the-due-return/main.tex"
 sha256 = "7164c9ad726094497e3cdc031a041a49f8f462dbdaf247c7531313978202c462"
 kind = "publication-main"
@@ -4293,6 +4411,78 @@ path = "src/gpt/articles/faith/the-due-return/web-edition.toml"
 sha256 = "2c9deb8ff11f6164e5aa112ac69785080639e6731318a4e7955818181ecf178f"
 kind = "rendered-content"
 owners = ["articles/faith/the-due-return"]
+
+[[files]]
+path = "src/gpt/articles/faith/the-immaculate-conception-in-advent/main.tex"
+sha256 = "a67c5fb544abdbded0c10cb9e1880548ad89f3e3c13fb9b5d5425e652bc91d2e"
+kind = "publication-main"
+owners = ["articles/faith/the-immaculate-conception-in-advent"]
+
+[[files]]
+path = "src/gpt/articles/faith/the-immaculate-conception-in-advent/publication.toml"
+sha256 = "cb8a2cbeb88f73f6b037246366dd4b7bc46fd01f54089e8cf09d4edcb6ba97e2"
+kind = "publication-contract"
+owners = ["articles/faith/the-immaculate-conception-in-advent"]
+
+[[files]]
+path = "src/gpt/articles/faith/the-immaculate-conception-in-advent/research/cold-review.md"
+sha256 = "8805ea7d5f151aaf4cd8f9db29faa818e05540ef6ecd7130e4546f070441f717"
+kind = "research-record"
+owners = ["articles/faith/the-immaculate-conception-in-advent"]
+
+[[files]]
+path = "src/gpt/articles/faith/the-immaculate-conception-in-advent/research/scope.md"
+sha256 = "de71341543616f18542b70985587307649e1ed5781329e7f28169735da5cfec3"
+kind = "research-scope"
+owners = ["articles/faith/the-immaculate-conception-in-advent"]
+
+[[files]]
+path = "src/gpt/articles/faith/the-immaculate-conception-in-advent/research/source-audit.md"
+sha256 = "763aac5522505f2bbca6ea85fa8d659032c847f154577ce7e99763c965c705f4"
+kind = "legacy-source-audit"
+owners = ["articles/faith/the-immaculate-conception-in-advent"]
+
+[[files]]
+path = "src/gpt/articles/faith/the-immaculate-conception-in-advent/research/source-bindings.toml"
+sha256 = "13800e2a1218cd4c04cbf6a6b264c9b7f94dfe847b5c7a9b15eb573f47319393"
+kind = "source-binding"
+owners = ["articles/faith/the-immaculate-conception-in-advent"]
+
+[[files]]
+path = "src/gpt/articles/faith/the-immaculate-conception-in-advent/sections/01-before-mary-speaks.tex"
+sha256 = "2967dba4f8aedbbbea2d2eb0d234f413d514e0d2335a112ca87b3aefc106721a"
+kind = "rendered-content"
+owners = ["articles/faith/the-immaculate-conception-in-advent"]
+
+[[files]]
+path = "src/gpt/articles/faith/the-immaculate-conception-in-advent/sections/02-the-song-at-mass.tex"
+sha256 = "56d619fdece4e9c37159d40f459bb086bd9888ac3d9c922d5bb9e7a266d7c377"
+kind = "rendered-content"
+owners = ["articles/faith/the-immaculate-conception-in-advent"]
+
+[[files]]
+path = "src/gpt/articles/faith/the-immaculate-conception-in-advent/sections/03-the-word-she-believed.tex"
+sha256 = "4d0dad8b5ea8fdf1631c2509ad7c53f51327360663264c102acd89f029ed1d97"
+kind = "rendered-content"
+owners = ["articles/faith/the-immaculate-conception-in-advent"]
+
+[[files]]
+path = "src/gpt/articles/faith/the-immaculate-conception-in-advent/sections/90-scope.tex"
+sha256 = "c7ce963f9c990c91faae0cf1dca1165079bae4992d1a77551689cb3f86a40103"
+kind = "rendered-content"
+owners = ["articles/faith/the-immaculate-conception-in-advent"]
+
+[[files]]
+path = "src/gpt/articles/faith/the-immaculate-conception-in-advent/sections/99-references.tex"
+sha256 = "01743cdef61364fbc16722348972329ea721c7bc5a06aa06889034dc6808b6ca"
+kind = "rendered-content"
+owners = ["articles/faith/the-immaculate-conception-in-advent"]
+
+[[files]]
+path = "src/gpt/articles/faith/the-immaculate-conception-in-advent/web-edition.toml"
+sha256 = "3ad20380bd092628fa005325a0353107bcb258aca91bcc2daec4ec3300f66f94"
+kind = "rendered-content"
+owners = ["articles/faith/the-immaculate-conception-in-advent"]
 
 [[files]]
 path = "src/gpt/articles/faith/trustful-surrender-to-divine-providence/format.tex"

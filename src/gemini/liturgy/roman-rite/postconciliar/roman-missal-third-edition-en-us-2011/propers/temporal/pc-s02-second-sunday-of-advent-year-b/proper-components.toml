@@ -1,0 +1,449 @@
+schema = 2
+appointed_text_completeness = "rights-limited"
+format_contract = "propers-format-v1"
+presentation_contract = "interpretive-pagination-v1"
+authority_contract = "authority-standing-v1"
+chronology_presentation = "orientation-v3"
+
+element_keys = [
+  "entrance-antiphon",
+  "collect",
+  "first-reading",
+  "responsorial-psalm",
+  "second-reading",
+  "gospel-acclamation",
+  "gospel",
+  "prayer-over-the-offerings",
+  "preface-of-advent-i",
+  "communion-antiphon",
+  "prayer-after-communion",
+  "solemn-blessing-advent",
+]
+
+[[components]]
+key = "opening"
+kind = "front-matter"
+path = "sections/10-opening.tex"
+modes = ["research"]
+element_keys = [
+  "entrance-antiphon",
+  "collect",
+  "first-reading",
+  "responsorial-psalm",
+  "second-reading",
+  "gospel-acclamation",
+  "gospel",
+  "prayer-over-the-offerings",
+  "preface-of-advent-i",
+  "communion-antiphon",
+  "prayer-after-communion",
+  "solemn-blessing-advent",
+]
+
+[[components]]
+key = "appointed-text"
+kind = "appointed-text"
+path = "sections/20-appointed-texts.tex"
+modes = ["research"]
+element_keys = [
+  "entrance-antiphon",
+  "collect",
+  "first-reading",
+  "responsorial-psalm",
+  "second-reading",
+  "gospel-acclamation",
+  "gospel",
+  "prayer-over-the-offerings",
+  "preface-of-advent-i",
+  "communion-antiphon",
+  "prayer-after-communion",
+  "solemn-blessing-advent",
+]
+
+[[components]]
+key = "proper-treatment"
+kind = "proper-treatment"
+path = "sections/30-detailed-commentary.tex"
+modes = ["research"]
+element_keys = [
+  "entrance-antiphon",
+  "collect",
+  "first-reading",
+  "responsorial-psalm",
+  "second-reading",
+  "gospel-acclamation",
+  "gospel",
+  "prayer-over-the-offerings",
+  "preface-of-advent-i",
+  "communion-antiphon",
+  "prayer-after-communion",
+  "solemn-blessing-advent",
+]
+depends_on = ["appointed-text"]
+
+[[components]]
+key = "lane-penitential-highway"
+kind = "interpretive-lane"
+path = "sections/40-lane-penitential-highway.tex"
+modes = ["research"]
+element_keys = [
+  "entrance-antiphon",
+  "collect",
+  "first-reading",
+  "responsorial-psalm",
+  "second-reading",
+  "gospel-acclamation",
+  "gospel",
+  "prayer-over-the-offerings",
+  "preface-of-advent-i",
+  "communion-antiphon",
+  "prayer-after-communion",
+  "solemn-blessing-advent",
+]
+depends_on = ["proper-treatment"]
+
+[[components]]
+key = "lane-two-advents"
+kind = "interpretive-lane"
+path = "sections/50-lane-two-advents.tex"
+modes = ["research"]
+element_keys = [
+  "entrance-antiphon",
+  "collect",
+  "first-reading",
+  "responsorial-psalm",
+  "second-reading",
+  "gospel-acclamation",
+  "gospel",
+  "prayer-over-the-offerings",
+  "preface-of-advent-i",
+  "communion-antiphon",
+  "prayer-after-communion",
+  "solemn-blessing-advent",
+]
+depends_on = ["proper-treatment"]
+
+[[components]]
+key = "lane-incarnate-word"
+kind = "interpretive-lane"
+path = "sections/60-lane-incarnate-word.tex"
+modes = ["research"]
+element_keys = [
+  "entrance-antiphon",
+  "collect",
+  "first-reading",
+  "responsorial-psalm",
+  "second-reading",
+  "gospel-acclamation",
+  "gospel",
+  "prayer-over-the-offerings",
+  "preface-of-advent-i",
+  "communion-antiphon",
+  "prayer-after-communion",
+  "solemn-blessing-advent",
+]
+depends_on = ["proper-treatment"]
+
+[[components]]
+key = "comparison"
+kind = "front-matter"
+path = "sections/70-comparison.tex"
+modes = ["research"]
+element_keys = [
+  "entrance-antiphon",
+  "collect",
+  "first-reading",
+  "responsorial-psalm",
+  "second-reading",
+  "gospel-acclamation",
+  "gospel",
+  "prayer-over-the-offerings",
+  "preface-of-advent-i",
+  "communion-antiphon",
+  "prayer-after-communion",
+  "solemn-blessing-advent",
+]
+depends_on = [
+  "lane-penitential-highway",
+  "lane-two-advents",
+  "lane-incarnate-word",
+]
+
+[[components]]
+key = "chronology-appendix"
+kind = "terminal-apparatus"
+path = "generated/scriptural-date-location.tex"
+modes = ["research"]
+references = [
+  "research/chronology-annotations.tex",
+  "research/chronology-table.tex",
+]
+
+[[components]]
+key = "liturgical-resolution"
+kind = "terminal-apparatus"
+path = "sections/80-liturgical-resolution.tex"
+modes = ["research"]
+
+[[components]]
+key = "scope-qualifications"
+kind = "terminal-apparatus"
+path = "sections/90-scope.tex"
+modes = ["research"]
+
+[[components]]
+key = "references"
+kind = "terminal-apparatus"
+path = "sections/95-references.tex"
+modes = ["research"]
+
+[[components]]
+key = "concise-inventory"
+kind = "front-matter"
+path = "sections/synthesis/10-inventory.tex"
+modes = ["synthesis"]
+element_keys = [
+  "entrance-antiphon",
+  "collect",
+  "first-reading",
+  "responsorial-psalm",
+  "second-reading",
+  "gospel-acclamation",
+  "gospel",
+  "prayer-over-the-offerings",
+  "preface-of-advent-i",
+  "communion-antiphon",
+  "prayer-after-communion",
+  "solemn-blessing-advent",
+]
+
+[[components]]
+key = "concise-overview"
+kind = "front-matter"
+path = "sections/synthesis/20-overview.tex"
+modes = ["synthesis"]
+element_keys = [
+  "entrance-antiphon",
+  "collect",
+  "first-reading",
+  "responsorial-psalm",
+  "second-reading",
+  "gospel-acclamation",
+  "gospel",
+  "prayer-over-the-offerings",
+  "preface-of-advent-i",
+  "communion-antiphon",
+  "prayer-after-communion",
+  "solemn-blessing-advent",
+]
+
+[[components]]
+key = "concise-chronology"
+kind = "front-matter"
+path = "generated/scriptural-date-location-page.tex"
+modes = ["synthesis"]
+references = [
+  "research/chronology-annotations.tex",
+  "research/chronology-table.tex",
+]
+
+[[components]]
+key = "concise-themes"
+kind = "front-matter"
+path = "sections/synthesis/30-themes.tex"
+modes = ["synthesis"]
+element_keys = [
+  "entrance-antiphon",
+  "collect",
+  "first-reading",
+  "responsorial-psalm",
+  "second-reading",
+  "gospel-acclamation",
+  "gospel",
+  "prayer-over-the-offerings",
+  "preface-of-advent-i",
+  "communion-antiphon",
+  "prayer-after-communion",
+  "solemn-blessing-advent",
+]
+
+[[components]]
+key = "concise-commentary"
+kind = "integrated-commentary"
+path = "sections/synthesis/40-commentary.tex"
+modes = ["synthesis"]
+element_keys = [
+  "entrance-antiphon",
+  "collect",
+  "first-reading",
+  "responsorial-psalm",
+  "second-reading",
+  "gospel-acclamation",
+  "gospel",
+  "prayer-over-the-offerings",
+  "preface-of-advent-i",
+  "communion-antiphon",
+  "prayer-after-communion",
+  "solemn-blessing-advent",
+]
+
+[[components]]
+key = "concise-apparatus"
+kind = "terminal-apparatus"
+path = "sections/synthesis/90-apparatus.tex"
+modes = ["synthesis"]
+
+[[components]]
+key = "homily-spoken"
+kind = "homily"
+path = "sections/homily/10-homily.tex"
+modes = ["homily"]
+element_keys = [
+  "entrance-antiphon",
+  "collect",
+  "first-reading",
+  "responsorial-psalm",
+  "second-reading",
+  "gospel-acclamation",
+  "gospel",
+  "prayer-over-the-offerings",
+  "preface-of-advent-i",
+  "communion-antiphon",
+  "prayer-after-communion",
+  "solemn-blessing-advent",
+]
+
+[[components]]
+key = "homily-note"
+kind = "terminal-apparatus"
+path = "sections/homily/90-note.tex"
+modes = ["homily"]
+
+[presentation]
+inventory = "concise-inventory"
+overview = "concise-overview"
+chronology = "concise-chronology"
+themes = "concise-themes"
+commentary = "concise-commentary"
+
+[[lanes]]
+key = "penitential-highway-confession"
+authors = [
+  "Augustine of Hippo",
+  "Bede",
+  "John Chrysostom",
+  "Leo the Great",
+  "Jerome",
+  "Gregory the Great",
+  "Alfredo Ildefonso Schuster",
+  "Rupert of Deutz",
+  "Prosper Guéranger",
+]
+carrying_authors = [
+  "Augustine of Hippo",
+  "Bede",
+  "John Chrysostom",
+  "Leo the Great",
+]
+senses = ["literal", "allegorical", "moral", "anagogical"]
+element_keys = [
+  "entrance-antiphon",
+  "collect",
+  "first-reading",
+  "responsorial-psalm",
+  "second-reading",
+  "gospel-acclamation",
+  "gospel",
+  "prayer-over-the-offerings",
+  "preface-of-advent-i",
+  "communion-antiphon",
+  "prayer-after-communion",
+  "solemn-blessing-advent",
+]
+component_keys = ["lane-penitential-highway"]
+sources = [
+  "research/interpretations.md",
+  "research/scope.md",
+  "research/source-bindings.toml",
+]
+
+[[lanes]]
+key = "two-advents-mercy-judgment"
+authors = [
+  "Jerome",
+  "Gregory the Great",
+  "Augustine of Hippo",
+  "Cyril of Jerusalem",
+  "Robert Bellarmine",
+  "Bede",
+  "Sicard of Cremona",
+  "William Durandus",
+]
+carrying_authors = [
+  "Jerome",
+  "Gregory the Great",
+  "Augustine of Hippo",
+  "Cyril of Jerusalem",
+  "Robert Bellarmine",
+]
+senses = ["literal", "allegorical", "moral", "anagogical"]
+element_keys = [
+  "entrance-antiphon",
+  "collect",
+  "first-reading",
+  "responsorial-psalm",
+  "second-reading",
+  "gospel-acclamation",
+  "gospel",
+  "prayer-over-the-offerings",
+  "preface-of-advent-i",
+  "communion-antiphon",
+  "prayer-after-communion",
+  "solemn-blessing-advent",
+]
+component_keys = ["lane-two-advents"]
+sources = [
+  "research/interpretations.md",
+  "research/scope.md",
+  "research/source-bindings.toml",
+]
+
+[[lanes]]
+key = "incarnate-word-catholic-gathering"
+authors = [
+  "Cyril of Alexandria",
+  "Thomas Aquinas",
+  "Bede",
+  "Ambrose of Milan",
+  "Augustine of Hippo",
+  "John Chrysostom",
+  "Honorius Augustodunensis",
+  "Alfredo Ildefonso Schuster",
+]
+carrying_authors = [
+  "Cyril of Alexandria",
+  "Thomas Aquinas",
+  "Bede",
+  "Ambrose of Milan",
+]
+senses = ["literal", "allegorical", "moral", "anagogical"]
+element_keys = [
+  "entrance-antiphon",
+  "collect",
+  "first-reading",
+  "responsorial-psalm",
+  "second-reading",
+  "gospel-acclamation",
+  "gospel",
+  "prayer-over-the-offerings",
+  "preface-of-advent-i",
+  "communion-antiphon",
+  "prayer-after-communion",
+  "solemn-blessing-advent",
+]
+component_keys = ["lane-incarnate-word"]
+sources = [
+  "research/interpretations.md",
+  "research/scope.md",
+  "research/source-bindings.toml",
+]
