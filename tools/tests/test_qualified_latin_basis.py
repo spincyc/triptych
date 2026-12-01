@@ -1,6 +1,7 @@
 """Finite qualified rights basis rejects changed authority and scope."""
 import copy
 import importlib.util
+import json
 from pathlib import Path
 import sys
 import tempfile
@@ -14,15 +15,29 @@ from importlib.util import module_from_spec, spec_from_loader
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "scripts"))
 import _proper_qualified_latin as Q
+import _proper_finite_latin_20261029 as finite
 
 
 class QualifiedLatinTests(unittest.TestCase):
     def test_received_owners_and_meaningful_mutations(self):
         sidecar = tomllib.loads((ROOT / "src/sources/inventories/roman-1962-proper-latin-provenance-v1.toml").read_text())
-        rows = [{**sidecar["defaults"], **row} for row in sidecar["entries"]
-                if row.get("publication_basis") == Q.BASIS]
-        self.assertEqual(len(rows), 2)
+        rights = tomllib.loads((ROOT / Q.RIGHTS_PATH).read_text())
+        authority = f"{rights['adoption']}#sha256:{rights['adoption_sha256']}"
+        inventory = [{**sidecar["defaults"], **row} for row in sidecar["entries"]]
+        rows = [row for row in inventory if row.get("publication_authority") == authority]
         self.assertEqual(Q.authority_problems(ROOT), [])
+        self.assertCountEqual([tuple(row[field] for field in Q.KEY_FIELDS) for row in rows],
+                              [tuple(scope["latin_key"]) for scope in rights["scopes"]])
+
+        successor = json.loads((ROOT / finite.ADOPTION_PATH).read_text())
+        later_rows = [row for row in inventory if row.get("publication_basis") == Q.BASIS
+                      and row.get("publication_authority") != authority]
+        self.assertCountEqual([tuple(row[field] for field in Q.KEY_FIELDS) for row in later_rows],
+                              [tuple(scope["key"]) for scope in successor["scopes"]])
+        for row in later_rows:
+            with self.subTest(owner=row["mass"], proper=row["proper"]):
+                self.assertTrue(finite.claims_row(row))
+                self.assertEqual(finite.row_problems(row), [])
         for row in rows:
             self.assertEqual(Q.row_problems(row), [])
             for field, value in [("text_sha256", "0" * 64),
