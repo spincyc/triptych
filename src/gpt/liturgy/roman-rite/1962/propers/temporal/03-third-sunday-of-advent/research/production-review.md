@@ -72,3 +72,14 @@ The accepted research review (iteration 2) checked the eleven appointments again
 The canonical web review passed at iteration 0. It compared the site-rendered article with the authored TeX and checked the source notes, appointed texts, four senses in each interpretation, tables and internal links. Ten external links responded. The Gutenberg link returned a temporary maintenance page. The reviewer inspected article HTML without a browser layout review. A separate conversion from the current sources reproduced the reviewed Markdown byte for byte (SHA-256 `9670501d217b4f64e419551d36cebc5d5efd430dffc607cb49155dfce01e3768`).
 
 The 1962 Sunday catalog links the full study, synthesis and homily. Each has its own source-release decision under the standing public-alpha authorization. The inspection in the web declaration applies to the full study. Both companion readers rely on the converter’s fidelity checks.
+
+## Main integration
+
+The upstream history brought new Missal reader and Scripture chronology work.
+An independent comparison of all three reader editions found a new revision
+timestamp on the full and concise studies. The homily and the bodies of both
+studies matched the accepted editions byte for byte. The updated full study
+has SHA-256 `1dd29642b8be22124f974b7633e4b96315e441f5eb617f3a810bd36aefa85089` and the concise companion
+has SHA-256 `c64a43f53ed4a1e5d2161a57c08eb607c1ba472a741875a3c4e99d28be99d718`. The original web digest and reviewed
+material remain in the accepted run archive. All three editions passed
+two native print passes again after integration.
