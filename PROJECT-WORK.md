@@ -14,7 +14,11 @@ Last reconciled: 2026-12-01.
 The maintainer requested the GPT propers workflow for temporal identity 03
 and publication to main. The [context record](src/gpt/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/research/context.md)
 locates eleven appointments in the Missal and resolves the coincidence with
-St Lucy. Research and review are under way in run `ee78737ed037f9e7`.
+St Lucy. The [research record](src/gpt/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/research/scope.md)
+compares the Latin and English witnesses and locates the Offertory’s closing
+clause in Psalm 84:3. The two readings follow Paul’s call to rejoice and
+John’s testimony at the Jordan. Run `ee78737ed037f9e7` has reached source
+registration.
 
 ## Claude postconciliar Second Sunday of Advent, Year B, 2026-12-06
 
