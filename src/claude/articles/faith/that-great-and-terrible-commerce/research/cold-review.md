@@ -324,3 +324,14 @@ Axes are numbered as above.
 - Not reached: no witness of Anselm is bound. CR3-008 rests on the section's own scope.
 
 ### Remediation
+
+Line numbers are those of the working tree after this remediation.
+
+- CR3-001 — repaired: checked in the 2002 PDF (pp. 108, 114–117, 284): *Suscipe … commercia gloriosa* stands on 29 December, at the Monday and Thursday Masses *In feriis temporis Nativitatis* (used before and after the Epiphany with the collect changed) and on the Twentieth Sunday; body and endnote corrected (sections/60-through-these-holy-dealings.tex:19), References corrected (sections/99-references.tex:24), binding loci split accordingly.
+- CR3-002 — repaired: the 2025 sentence now says the bishops of a province may permit collective intentions by decree, "always and only with the informed and free consent of every giver, which is never to be presumed", and that *Mos iugiter* still governs where they have decreed nothing (sections/70-thirty-pieces-of-silver.tex:29), per arts. 1 §§1–2 and 6.
+- CR3-003 — repaired: the method sentence at 00:17 is replaced by a clause in the reader's terms ("both in the Tours printing of 1922 quoted here and in the later typical edition of 1962 with its own rubrics"); "where seen" becomes "given in the notes" (sections/90-scope-method-qualifications.tex:15); "was read", "read in" are gone from 90:25.
+- CR3-004 — repaired: Preface III of the Nativity, *De commercio in Incarnatione Verbi*, is added by title, opening words and rubric (2002 PDF p. 314), with its older form quoted from Feltoe pp. 162–163, December VI (new verified passage on the tracked PDF, page images), described, not translated, and no approved English (60:21); appendix row and References updated (90:15, 99:24–25).
+- CR3-005 — repaired: the Fathers row names Knöll for the *Confessions* (90:17).
+- CR3-006 — repaired: "The English is the article's own" is cut from both decree endnotes (70:29); the appendix record at 90:29 stands.
+- CR3-007 — repaired: the rendering is the article's own literal English of the Vulgate; recorded once in the appendix (90:29) and in research/source-audit.md (the NPNF2-13 coincidence noted there).
+- CR3-008 — repaired: Anselm, *Cur Deus homo* I.7, is named in a clause before Thomas's objection, quoted from Deane's translation (Open Court, 1903, pp. 187–189), newly registered (edition, remote public-domain artifact with IA SHA-1 matched, verified passage read on page images) and bound (sections/40-to-whom-the-price.tex:39); appendix theology row, rights paragraph and References updated (90:18, 90:29, 99:57).

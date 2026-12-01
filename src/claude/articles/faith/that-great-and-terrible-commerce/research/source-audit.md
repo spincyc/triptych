@@ -32,6 +32,7 @@ the body, negative results, substitutions and open weaknesses.
 | Feltoe, Sacramentarium Leonianum 1896, p. 10 | existing verified passage (feltoe-exercemus image); PDF re-fetched, hash-identical | Page image read: April XXIII, *Exercemus Dne gloriosa commercia offerimus quae dedisti ut te ipsum mereamur accipere per.*, note 8 *Edd. exercentes*. |
 | Augustine, Confessiones X.43.70, Knöll CSEL 33 (1896), p. 279 | new passage on the registered PDF (re-fetched, hash-identical) | Page image read: *cogito pretium meum et manduco et bibo et erogo*. |
 | *Mos iugiter*, AAS 83 (1991) 443-446 | new passage on the registered AAS 83 PDF (re-fetched, hash-identical) | Pp. 443 and 446 read on page images, 444-445 in the text layer: art. 2 §§ 1-2, art. 7 a). |
+| Third review (2026-11-30) | 2002 PDF pp. 114-117 and 312-314; Feltoe PDF pp. 186-187; Deane 1903 PDF pp. 229-231 | Christmastide weekday structure (Monday and Thursday carry *Suscipe*) and the three Nativity preface rubrics read in the 2002 text layer; Feltoe December VI preface read on page images (new passage on the tracked PDF); Anselm I.7 read on page images (new edition, remote artifact and passage; IA SHA-1 matched). |
 | Dicastery for the Clergy decree, 13 April 2025 | new work, edition, restricted artifact and passage | Italian PDF fetched from vatican.va, hashed and read whole: preamble, arts. 1-6, approval clause. |
 
 ## Authority classification used in the body
@@ -125,4 +126,9 @@ the surfaces searched.
   without needing that comparison.
 - The 2002 Missal prayers were read in the PDF text layer, not on page images.
 - The 2025 decree was read in Italian only; no Holy See English was located.
+- Anselm is read in Deane's English only; the Latin of Cur Deus homo was not
+  consulted.
+- "Thy money be with thee unto perdition" (Acts 8:20) is the article's own
+  literal rendering of the Vulgate; the same words occur in NPNF2-13, which is
+  not cited for them.
 - The Waterworth English of Trent is read in OCR, not on the page image.

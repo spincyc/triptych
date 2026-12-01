@@ -44,7 +44,8 @@ juridic obligations; the canons are reported as law, Latin authoritative.
 5. The Fathers' disagreement on the payee: Gregory of Nyssa (Great Catechism
    22-26: ransom to the enemy, hook and bait); Nazianzen Or. 45.22 (refuses
    both); Irenaeus V.1.1; Augustine's mousetrap (Sermons 130 and 134); Thomas
-   (paid to God), with Trent named in a clause, not re-quoted.
+   (paid to God), with Trent named in a clause, not re-quoted; Anselm, Cur
+   Deus homo I.7 (Deane 1903), in a clause: the devil has no right over man.
 6. "Terrible" in the scriptural and liturgical sense of awe (Gen 28:17 and the
    Dedication Mass; Pss 46, 98, 110 Vulgate; Heb 10:31; Chrysostom Hom. 82 on
    Matthew with Riddle's note on the Greek).
@@ -53,8 +54,11 @@ juridic obligations; the canons are reported as law, Latin authoritative.
    Postcommunion; Easter IV and Pentecost XVIII Secret); the same prayers in
    the Missal of 2002 (Christmas Night; Easter Thursday and Eastertide
    weekdays; Easter V); the Leonine *Exercemus ... gloriosa commercia* (Feltoe
-   1896, p. 10) recast in 2002 as the *Suscipe* of 29 December, Christmastide
-   weekdays and the Twentieth Sunday per annum; Augustine "we drink our price";
+   1896, p. 10) recast in 2002 as the *Suscipe* of 29 December, the Monday
+   and Thursday Christmastide weekday Masses (before and after the Epiphany)
+   and the Twentieth Sunday per annum; Preface III of the Nativity, *De
+   commercio in Incarnatione Verbi* (cited by title and opening words), with
+   its older form in Feltoe pp. 162-163 (December VI); Augustine "we drink our price";
    Confessions X.43.70 with Knöll's Latin *pretium ... erogo* beside Sermon
    130's *Pretium nostrum erogas*.
 8. Counterfeits: Judas (Matthew, Zechariah; Leo Sermons 53, 57, 67, 54.3;
@@ -93,7 +97,8 @@ access); no originality claim is made beyond that.
   Ordo Missae no. 24 and the *commercium* prayers named in section 60, cited
   only by words shared with Mame 1922 or Feltoe 1896; the Liturgy of the Hours
   only as CCC 526 cites it. No survey of every 2002 use (e.g. Preface of the
-  Nativity III, *commercium nostrae reparationis*, was seen and not used).
+  Nativity III is now used; minor uses such as the Marian and 22 February
+  prayers are not).
 - Canon law: CIC 1983 for the Latin Church (can. 1); Book IV (cann. 848,
   945-947) and Book VI as revised by Pascite gregem Dei (23 May 2021, in force
   8 December 2021; Latin page fetched 2026-11-30) for can. 1380. CCEO named
