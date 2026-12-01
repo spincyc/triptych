@@ -1,0 +1,25 @@
+{
+  "artifact_path": "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/research/scope.md",
+  "disposition": "PASS",
+  "finding_dispositions": [
+    {
+      "id": "RES-001",
+      "note": "The conditional chant table distinguishes short and long options. Uncapped searches, checked testimony, chapter context, Clementine crosswalks and witness dispositions are recorded.",
+      "outcome": "repaired"
+    },
+    {
+      "id": "RES-002",
+      "note": "Separated the two Lukan notes, added Mark 16:19 and Psalm 109:1 to both Irenaeus candidates and recorded Bede\u2019s two distinct lemmata. Refreshed local binding pins.",
+      "outcome": "repaired"
+    },
+    {
+      "id": "RES-003",
+      "note": "Both generated Isaiah rows name the adaptation. Both split Psalm groups identify v. 8 as the response and vv. 9ab\u201314 as the strophes, and explicitly label the whole-verse dating span.",
+      "outcome": "repaired"
+    }
+  ],
+  "iteration": 1,
+  "notes": "Updated research/context.md, scope.md, interpretations.md, chronology-inputs.toml, chronology.toml, chronology-annotations.tex, review-dependencies.toml, source-bindings.toml and source-dispositions.toml. The unchanged generated chronology-table.tex resolves the corrected definitions in both editions. New restricted English Paul VI edition and artifact metadata in src/sources/works/paul-vi/marialis-cultus/editions/2026-11-30-vatican-english/. Source registration: .scratch/pc-advent2/research1/handoff.json lists all 82 checked artifact deliveries, with paths to retained bytes, URL, digest, size, and extent. The new complete Vatican response and HTTP receipt are .scratch/pc-advent2/research1/marialis.html and .scratch/pc-advent2/research1/marialis.headers. Existing source bytes remain at the paths in that manifest; .scratch/pc-advent2/registration0/with-derived.json preserves the previous registration receipt. Search receipts: .scratch/pc-advent2/research1/{discover,sunday-discover,formulary}.json. All 82 payloads were rehashed. Source-library validation, source-dispositions validation, chronology record and annotation checks, and generated section and page variant resolution passed. See the source disposition rows for outstanding historical print collation, rights and admission limits. Local singing remains unknown. The study and concise chronologies were checked in their TeX projections, without a PDF print export.",
+  "stage": "research",
+  "summary": "Resolved the Romanum and both seasonal Simplex sets to their chant passages and compared their biblical, patristic and later reception. Corrected the Luke, Irenaeus and Bede records, recorded the 1979 Solesmes witness, and verified the response, strophe and adaptation qualifiers in both generated chronologies."
+}

@@ -1,0 +1,196 @@
+{
+  "disposition": "PASS",
+  "findings": [
+    {
+      "id": "HOM-001",
+      "location": "sections/homily-10-spoken.tex:5, \u201cwhose sandals he scarcely dares to touch\u201d",
+      "problem": "Mark 1:7 gives John a judgment about his place before the stronger one. The homily turns it into hesitation about touching Jesus\u2019 sandals, losing the service John considers himself unworthy to perform.",
+      "required_result": "Keep the servant\u2019s action and John\u2019s judgment in the same spoken sentence, for example, \u201cJohn says that even untying Jesus\u2019 sandals is too great an honor for him.\u201d",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 0,
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "postconciliar",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "offerings",
+            "preface",
+            "communion",
+            "after-communion",
+            "advent-blessing"
+          ],
+          "key": "spoken",
+          "kind": "homily",
+          "path": "sections/homily-10-spoken.tex",
+          "references": [
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [],
+          "key": "homily-notes",
+          "kind": "terminal-apparatus",
+          "path": "sections/homily-90-notes.tex",
+          "references": []
+        }
+      ],
+      "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b",
+      "element_keys": [
+        "entrance",
+        "collect",
+        "first-reading",
+        "psalm",
+        "second-reading",
+        "acclamation",
+        "gospel",
+        "offerings",
+        "preface",
+        "communion",
+        "after-communion",
+        "advent-blessing"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "Irenaeus of Lyons",
+            "Jerome",
+            "Thomas Aquinas",
+            "Augustine of Hippo",
+            "Cyril of Jerusalem",
+            "Gregory the Great",
+            "Bede"
+          ],
+          "carrying_authors": [
+            "Irenaeus of Lyons",
+            "Jerome",
+            "Thomas Aquinas"
+          ],
+          "component_keys": [
+            "road-of-the-lord"
+          ],
+          "element_keys": [
+            "entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "offerings",
+            "preface",
+            "communion",
+            "after-communion",
+            "advent-blessing"
+          ],
+          "key": "road-of-the-lord",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ],
+          "title": "The Lord who carries the lambs"
+        },
+        {
+          "authors": [
+            "Augustine of Hippo",
+            "Bede",
+            "Thomas Aquinas",
+            "Jerome"
+          ],
+          "carrying_authors": [
+            "Augustine of Hippo",
+            "Bede"
+          ],
+          "component_keys": [
+            "time-to-repent"
+          ],
+          "element_keys": [
+            "entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "offerings",
+            "preface",
+            "communion",
+            "after-communion",
+            "advent-blessing"
+          ],
+          "key": "time-to-repent",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ],
+          "title": "The time God gives for repentance"
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-chronology",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b",
+    "files": {
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/preamble.tex": "93c252c481a4938db4b70b9f09a0edeaa667a0db8bf94e643caa07e7f2b34619",
+      "src/common/propers-format.tex": "7fd57a91416b5e024011f781e2f124fa2fe07132fbec315abb6f5c0c323ceeec",
+      "src/common/propers-homily.tex": "bd8098dbbd899d7942bad73ffbe7f7dba30d63d59df363a81745a8f68125499b",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/homily.tex": "aab20212b8005242542323e94025a71d153f9f01ec0445a33fd4565648b6b9f3",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/research/interpretations.md": "ea538ae617342cfb2b3140c5c2cf257cda2d230213ab185aa00dbdec08180af6",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/sections/homily-10-spoken.tex": "a3b88335dab12103fa347f5c6693be40795621656d5f5fe4c7909c4de4c7d8d5",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/sections/homily-90-notes.tex": "9348d0555c34804c2d66bc1775194e5bde01726f6b4113205548b532b3740a21"
+    },
+    "generation_provenance": {
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "20",
+            "81d5ea24d5b46f918fcf703ca2c7f13dd9b7154fa34b674219fac23785449f64",
+            "7793bf5ebc463027",
+            "41b1e98c319386a25321c4d85e67d59d817aacd6",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "provider": "gpt",
+    "review": "homily",
+    "schema": 1
+  },
+  "stage": "homily-review",
+  "summary": "The Second Sunday of Advent, Year B homily follows the study\u2019s argument for repentance: at line 13 Peter\u2019s \u201cpatient with you\u201d asks the listener who wants justice to examine what he owes, and the Prayer over the Offerings lets him seek mercy while his worker retains a claim to his wages. I checked the appointed U.S. readings, Augustine on Psalm 85 \u00a7\u00a711\u201313, Bede on 2 Peter 3:13\u201314 in PL 93, col. 83, and the U.S. bishops\u2019 commentary on the prayer; the spoken text and source note pass with one advisory, and 1,116 words at 105 words per minute gives the stated 10:38 estimate from the written text."
+}

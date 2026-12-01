@@ -1,0 +1,26 @@
+{
+  "artifact_path": "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/homily.tex",
+  "disposition": "PASS",
+  "files_to_commit": [
+    "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/sections/homily/10-homily.tex",
+    "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/sections/homily/90-note.tex",
+    "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/generation-metadata.tex",
+    "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/research/production-review.md"
+  ],
+  "finding_dispositions": [
+    {
+      "id": "HOM-001",
+      "note": "Difficulty closed in two steps in the preacher's voice (end of the Jerome paragraph; new paragraph after Augustine stating how the cross stands to the guilt Isaiah calls expiated when read to us). The note lists both inferences as the homily's own.",
+      "outcome": "repaired"
+    },
+    {
+      "id": "HOM-002",
+      "note": "All six instances rewritten in plain words ('formulary' and 'editorial synthesis' also removed); every reader fact kept; the OCR is no longer called a transcription anywhere.",
+      "outcome": "repaired"
+    }
+  ],
+  "iteration": 1,
+  "notes": "homily.tex and publication.toml are unchanged (the refresh check reports them current). No study, concise, research-evidence, manifest, format or web-edition file was touched. No shared defect was found. The proof PDF and web probe are in the worker scratch directory: proof SHA-256 6930f3da26282b42d0904b4d6d03427058f35dc7c0cddd8401efd8fee18a6d40, stamped with its build time. The homily prints no \\ref. The word count is 1,383 plus the net 57 words the repairs added, by the iteration 0 method. A plain whitespace count of the web text gives 1,443.",
+  "stage": "derive-homily",
+  "summary": "Repaired HOM-001 and HOM-002 in the homily components. HOM-001: the speech now closes the difficulty it raises about Jerusalem's double, in the preacher's own voice. First, after Jerome's order of causes: the comfort is a real pardon that does not pass over her sins, and Jerusalem is forgiven because her punishment is over. Then, after Augustine on the psalm: heard alone, Isaiah's verse is the end of a sentence served; the Church reads it to us beside this psalm; for us, the guilt Isaiah calls expiated has been atoned for by the sacrifice of the cross; so the notice the Church reads to us is not that we have served our sentence, but that Christ has died for our sins. The Prayer over the Offerings follows as its own sentence. Both links are listed in the note as the homily's own, and no Father is made to say them. HOM-002: the terminal note is rewritten in plain words, with the labels 'Relation to the studies' and 'Texts quoted', the compliance sentences cut, and the re-reading diary and the word 'transcription' replaced by a plain statement of whose English is given. Advisories HOM-003, HOM-004 and HOM-005 are cleared. The spoken body is now 1,440 words, about 11 to 12 minutes; no delivery was timed. The refresh check, the proper-study content check (research, synthesis and homily editions), the content preflight (homily edition and leaf), provenance-matches-run, check-metadata, check-generated-documents-current and check-proper-components all pass. A web probe and an informal 4-page proof were built in scratch."
+}

@@ -1,0 +1,36 @@
+{
+  "artifact_path": "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/main.tex",
+  "disposition": "PASS",
+  "iteration": 0,
+  "notes": [
+    "Study-preflight: document-types refresh --check current; _proper_study.py content check (research, source, --date 2026-12-06) pass; check-content-preflight references-used (26), identifiers-resolve, bindings-valid (77), restricted-not-reproduced, relation-coverage (3 lanes), unquoted-not-quoted, structural-meta-labels (103), house-voice, chronology-record-current, chronology-annotations-current, chronology-claims-supported, provenance-matches-run all pass.",
+    "Web probe: build/tpt-runs/dcd652c81ff32c02/artifacts/author-study-0/web-probe (all twelve proper-<key> anchors present; no raw TeX). No \\ref is used, so the known \\ref{sec:date-location} defect does not arise.",
+    "Informal proof: pdflatex, three passes, no overfull boxes, 34 pages, in the worker scratch directory .scratch/run04/workers/author-study-0/proof/study.pdf (proof-only revision stamp kept there).",
+    "Substantive exposition about 16,000 words (opening 1,371; appointed texts 2,982 incl. ~1,300 Douay; setting 2,239; interpretations 3,314/2,863/2,521; comparison 722), counted on markup-stripped sources and including quoted Latin beside its English; above the 6,000-10,000 planning range, which is not a quota.",
+    "Research advisories RES-006 (Jerome's 'non Israel ... sed populum Dei' reported without 'only') and RES-007 (both construals of the herald of Is 40:9) observed in the study; the research records themselves were not changed (advisories remain for the research owner).",
+    "Bounds: Augustine's join rests on via/ponet in via; Jerome's consolers are all in whom the Spirit dwells; dimissa/solutum presented as Jerome's reasoning on his texts against the Lectionary's expiata; 2 Pet 3:10 exurentur vs invenientur stated; Bede's Mark comments on 1:3-6 credited to Gregory and Jerome; Hezekiah, Jewish-reading and Gregory 20.3 two-peoples passages not used; medieval commentators only for the antiphons.",
+    "No shared defect newly found at this stage.",
+    "Independence kept: no other provider's propers leaf or record, no 1962 Advent leaf or production record, and no other worker's directory opened; no network used; no git run."
+  ],
+  "paths_to_commit": [
+    "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/publication.toml",
+    "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/proper-components.toml",
+    "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/format.tex",
+    "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/web-edition.toml",
+    "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/generation-metadata.tex",
+    "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/main.tex",
+    "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/generated/scriptural-date-location.tex",
+    "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/sections/00-opening.tex",
+    "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/sections/05-appointed-texts.tex",
+    "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/sections/10-texts-in-setting.tex",
+    "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/sections/20-voice-before-the-word.tex",
+    "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/sections/30-comfort-my-people.tex",
+    "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/sections/40-patience-and-the-day.tex",
+    "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/sections/50-comparison.tex",
+    "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/sections/85-liturgical-resolution.tex",
+    "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/sections/90-apparatus.tex",
+    "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/research/production-review.md"
+  ],
+  "stage": "author-study",
+  "summary": "Complete expansive study of PC-S02-B (Second Sunday of Advent, Year B, 6 Dec 2026): opening with twelve-row map; Douay-Rheims appointed texts with Lectionary-Latin notes and twelve proper-<key> anchors; each text in its setting (Praenotanda, tituli, Gelasian/Hadrianum antecedents, historical chant); three whole-Mass interpretations (voice-before-the-word: Gregory, Ambrose, Augustine, Jerome, Bede on 1:8; comfort-my-people: Jerome on Is 40, Augustine on Ps 84; patience-and-the-day: Bede on 2 Pet 3, Jerome, Gregory 20.7, Augustine) each with the rest of the Mass, strains and four senses; comparison keeping the Jerome/Gregory disagreement on Lk 3:6; generated date appendix, liturgical resolution, scope appendix and References. All study-preflight checks pass; web probe converts with all twelve anchors; informal pdflatex proof 34 pages."
+}

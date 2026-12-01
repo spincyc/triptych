@@ -40,6 +40,96 @@ state = "in_progress"
   evidence = ["PROJECT-WORK.md"]
 
 [[deliverables]]
+id = "claude-pc-s02-advent-year-b-2026-12-06"
+owner = "PROJECT-WORK.md"
+promise = "Complete the Claude U.S. postconciliar Second Sunday of Advent, Year B (pc-s02) proper-study workflow for Sunday 6 December 2026: produce the expansive study, concise study and homily with independent cold reviews and their web readers, publish to main and verify the deployment."
+state = "complete"
+
+  [[deliverables.requirements]]
+  id = "claude-pc-s02-authorized"
+  criterion = "The production plan records the maintainer's one-provider authorization for the exact Claude pc-s02 identity."
+  status = "pass"
+  evidence = ["guidance/liturgy/propers-production-plan.md"]
+  check = "contains"
+  path = "guidance/liturgy/propers-production-plan.md"
+  needle = "- Authorized 2026-11-30: provider `claude`, identity `liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b`."
+
+  [[deliverables.requirements]]
+  id = "claude-pc-s02-native-acceptance"
+  criterion = "A real proper-study version-20 run for provider claude, identity liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b, date 2026-12-06, audience adult parish assembly, reaches ACCEPTED with every required fresh cold review, and its results are archived in the leaf with a cycles record."
+  status = "pass"
+  evidence = ["PROJECT-WORK.md", "workflows/reviews/claude-pc-s02-production-2026-11-30/CYCLES.md", "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/evaluations/proper-study-results/dcd652c81ff32c02/record.md"]
+
+  [[deliverables.requirements]]
+  id = "claude-pc-s02-reviewed-publications"
+  criterion = "The expansive study, concise study and homily sources pass their gates and reviews; the web reader conversion is reviewed and current; the catalog, inventories and release records are current and the publication gates pass."
+  status = "pass"
+  evidence = ["PROJECT-WORK.md"]
+
+  [[deliverables.requirements]]
+  id = "claude-pc-s02-main-and-pages"
+  criterion = "The validated work reaches origin/main after the deploy gates pass locally, the Pages run (build, print-compile and deploy) succeeds, and the live reader routes match the local site build."
+  status = "pass"
+  evidence = ["PROJECT-WORK.md"]
+
+[[deliverables]]
+id = "gpt-pc-s02-b-2026-12-06"
+owner = "PROJECT-WORK.md"
+promise = "Produce the GPT U.S. Second Sunday of Advent Year B study, concise guide and homily for 6 December 2026 through proper-study and publish the accepted work to main."
+state = "complete"
+
+  [[deliverables.requirements]]
+  id = "gpt-pc-s02-b-workflow"
+  criterion = "The dated PC-S02-B proper-study run reaches ACCEPTED with independent reviews of the evidence, study, concise guide, homily and web edition, and the accepted run is archived."
+  status = "pass"
+  evidence = [
+    "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/evaluations/proper-study-results/7793bf5ebc463027/record.md",
+    "workflows/reviews/gpt-pc-s02-b-advent-2026-12-06/ARCHIVE-VERIFICATION.json",
+    "workflows/reviews/gpt-pc-s02-b-advent-2026-12-06/CYCLES.md",
+  ]
+
+  [[deliverables.requirements]]
+  id = "gpt-pc-s02-b-publication"
+  criterion = "The three editions pass source, print compilation and release checks, reach origin/main and are verified on the live site."
+  status = "pass"
+  evidence = [
+    "library/novus-ordo-liturgy.md",
+    "workflows/reviews/gpt-pc-s02-b-advent-2026-12-06/NATIVE-PRINT/summary.json",
+    "release/publications/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b.json",
+    "release/publications/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b-synthesis.json",
+    "release/publications/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b-homily.json",
+    "release/public-alpha.json",
+    "PROJECT-WORK.md",
+  ]
+
+[[deliverables]]
+id = "gpt-commerce-and-december-8-2026"
+owner = "PROJECT-WORK.md"
+promise = "Prepare an independent ChatGPT faith article on the sacred exchange and a companion for the U.S. Mass of the Immaculate Conception on 8 December 2026."
+state = "complete"
+
+  [[deliverables.requirements]]
+  id = "commerce-article"
+  criterion = "The full article traces the exchange through the Incarnation, Passion, Eucharist, priesthood and charity, with identified primary witnesses and an independent reader review."
+  status = "pass"
+  check = "path_exists"
+  evidence = ["src/gpt/articles/faith/that-great-and-terrible-commerce/publication.toml", "src/gpt/articles/faith/that-great-and-terrible-commerce/research/source-audit.md", "src/gpt/articles/faith/that-great-and-terrible-commerce/research/cold-review.md"]
+
+  [[deliverables.requirements]]
+  id = "december-8-article"
+  criterion = "The feast article explains the dogma through the appointed readings, the date and U.S. observance, with official sources and an independent reader review."
+  status = "pass"
+  check = "path_exists"
+  evidence = ["src/gpt/articles/faith/the-immaculate-conception-in-advent/publication.toml", "src/gpt/articles/faith/the-immaculate-conception-in-advent/research/source-audit.md", "src/gpt/articles/faith/the-immaculate-conception-in-advent/research/cold-review.md"]
+
+  [[deliverables.requirements]]
+  id = "reader-editions"
+  criterion = "Both works have source and reader declarations, render from their canonical text, and can be found in the Faith catalogue."
+  status = "pass"
+  check = "path_exists"
+  evidence = ["src/gpt/articles/faith/that-great-and-terrible-commerce/web-edition.toml", "src/gpt/articles/faith/the-immaculate-conception-in-advent/web-edition.toml", "library/faith.md"]
+
+[[deliverables]]
 id = "claude-1962-02-advent-2026-12-06"
 owner = "PROJECT-WORK.md"
 promise = "Complete the Claude 1962 Second Sunday of Advent (02) proper-study workflow for Sunday 6 December 2026: produce the expansive study, concise study and homily with independent cold reviews and their web readers, publish to main and verify the deployment."

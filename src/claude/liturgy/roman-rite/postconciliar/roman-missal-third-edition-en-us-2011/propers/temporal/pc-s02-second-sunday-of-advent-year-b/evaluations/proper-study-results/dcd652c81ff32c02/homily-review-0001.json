@@ -1,0 +1,291 @@
+{
+  "disposition": "CHANGES_REQUIRED",
+  "findings": [
+    {
+      "id": "HOM-006",
+      "location": "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/sections/homily/90-note.tex lines 22-26 (Length and pace); src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/research/production-review.md lines 731-733 and 737-739 (Derive-homily, iteration 1: 'Verification performed at this stage' and 'Length and pace')",
+      "problem": "The note states review facts about the final text that the production record does not support, and the two homily-owned records disagree about what was done. (1) Note lines 25-26: 'The text was read through in full in its final form for sense, sentence length and ease of speech, silently, not aloud.' The final form is the iteration-1 text. The record for that iteration says only 'The revised passages were read through in the speech's order for sense and for one hearing, silently, not aloud' (line 732). Neither iteration's record mentions a sentence-length check; iteration 0 has 'for sense and ease of speech' (line 645). The note therefore claims a complete read-through of this text, and a sentence-length check, that the record does not show were made. (2) Note line 22 and record line 737 give the spoken text as 1,440 words. The record says this figure is arithmetic ('1,383 plus the 57 words the repairs added, net'), not a count of the final text. Counted by the method the record itself states (whitespace-separated words, with comment lines and markup removed, here the five \\bigskip commands), the final spoken body has 1,443 words. The difference changes no pace conclusion, but the note presents an arithmetic figure as a count. The homily-review criteria require truthful review facts in the source-and-delivery note. The contract allows a claim only of verification actually performed, and the editorial standard forbids inventing a verification event.",
+      "repair_target": "homily",
+      "required_result": "Make the note and research/production-review.md state the same review facts, and only those actually performed on the final text. Recount the final spoken body by the stated method. Give that figure, with its pace arithmetic, in both places. This review counts 1,443 words: about 11.1 minutes at 130 words a minute, 11.5 at 125 and 12.0 at 120. Then choose one of two repairs. Either read the whole final text through and record that read-through, and what it was for, in the production record; or narrow the note's sentence to what the record shows was done. For example, note lines 22-26: 'The spoken text runs to 1,443 words: about eleven minutes at an unhurried 130 words a minute, eleven and a half at 125, and twelve at 120. These figures are estimates from the count; no delivery has been timed. The final text was read through silently for sense and ease of speech, not aloud.' The last sentence stands only if that read-through was made and is recorded. Keep 'sentence length' only if that check was made and is recorded. No spoken text needs to change for this finding.",
+      "severity": "blocking"
+    },
+    {
+      "id": "HOM-007",
+      "location": "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/sections/homily/10-homily.tex lines 85-89 (the paragraph beginning 'Heard alone, Isaiah's verse is the end of a sentence served')",
+      "problem": "Lines 86-87 state the claim: 'For us, the guilt Isaiah calls expiated has been atoned for by the sacrifice of the cross.' Lines 87-89 then say it again as an antithesis: 'So the notice the Church reads to us is not that we have served our sentence. It is that Christ has died for our sins.' These two sentences add no fact or step. They restate the previous sentence in the prisoner image's terms. That is the paragraph-closing restatement the register standard cuts ('Say it once'; delete the last sentence of a paragraph, and if nothing is lost it was the defect). The contrast itself is legitimate, because the speech itself raised the hearing of a sentence served. This is an isolated instance, introduced by the HOM-001 repair.",
+      "required_result": "State the claim once, take up the image once, and do it in one sentence. For example, replace lines 86-89 ('For us, ... died for our sins.') with: 'For us, the guilt Isaiah calls expiated was atoned for not by a sentence we served but by Christ's death on the cross.' The next paragraph's 'That is why' then refers back to this sentence. Keep the note's list of the homily's own connections in step.",
+      "severity": "advisory"
+    },
+    {
+      "id": "HOM-008",
+      "location": "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/sections/homily/10-homily.tex line 107 ('Set Jerome's sentence beside John's promise'), with lines 62, 85 and 88; and lines 35-36 ('hard to square with John's last words')",
+      "problem": "The repair made 'sentence' a prisoner's word three times in quick succession: 'his sentence has been served' (line 62), 'a sentence served' (line 85) and 'served our sentence' (line 88). Twenty lines later, line 107 says 'Set Jerome's sentence beside John's promise', meaning a sentence Jerome wrote. A listener who has just heard the word as a punishment meets it again in another sense, and 'Jerome's sentence' is a reader's phrase for a written text. Line 36 has a similar, weaker slip: 'hard to square with John's last words' can be heard as John's dying words, though it means the last words John speaks in today's Gospel.",
+      "required_result": "Use words the ear cannot misplace. For example, line 107: 'Put Jerome's words beside John's promise, and Isaiah's first command is spoken to you: comfort my people.' Lines 35-36: 'Mark says something about John's baptism that is hard to square with what John says at the end of today's Gospel.'",
+      "severity": "advisory"
+    },
+    {
+      "id": "HOM-009",
+      "location": "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/sections/homily/90-note.tex lines 133-135 (Prayer over the Offerings), lines 139-141 and References line 160 (Bede on 2 Peter 3:15), and References line 156 (Gregory)",
+      "problem": "Three details of the note's apparatus are less exact than the note claims. (1) Lines 133-135 give the Prayer over the Offerings' phrase as \\latin{tuae indulgentiae praesidiis}. The prayer reads 'tuae nobis indulgentiae succurre praesidiis'. The shared owner record, finding 6, gives the Gelasian wording and says the 2002 prayer differs from it only in word order earlier in the prayer. So two words are omitted inside a quoted Latin phrase without any mark. (2) Lines 139-141 and References line 160 cite Bede's one sentence on 2 Peter 3:15 ('ideo longanimiter exspectat, ut plures salventur') to PL 93, cols. 81-84, which is the span of his whole comment on 3:8-15. In the retained OCR the sentence stands on the page headed cols. 83-84. (3) References line 156 calls Gregory's text the 'Latin text of the Migne printing'. The witness actually read for Hom. 20.2 is the Latin Wikisource electronic edition. Its own edition record says its source is unknown and that it is not a certified Migne transcription. The library holds PL 76 witnesses, but no record shows Homily XX collated against them. The same Gregory entry also stands in both studies' References.",
+      "required_result": "(1) Give the Latin as the Missal has it, 'tuae nobis indulgentiae succurre praesidiis', or mark the omissions. (2) Narrow Bede's locus to the columns where the sentence stands, cols. 83-84, confirmed on the page image. (3) Either collate Hom. 20.2 with a PL 76 witness and cite PL 76 with its column, or describe the Gregory text without naming the Migne printing, for example 'Latin text, Latin Wikisource electronic edition'. The studies' identical Gregory entries belong to their own owners.",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 1,
+  "observations": [
+    {
+      "location": "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/sections/homily/90-note.tex line 22 (the spoken word count); src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/research/production-review.md line 737",
+      "note": "The note's word count is maintained by hand. After a repair it was carried forward by arithmetic rather than recounted, and it is now 3 words off by the method the record states. A preflight check that computes the spoken word count of sections/homily/10-homily.tex and compares it with the figure printed in the note would make this review fact mechanical. That is a missing check, not a defect of this document."
+    }
+  ],
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "postconciliar",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "homily-body",
+          "kind": "homily",
+          "path": "sections/homily/10-homily.tex",
+          "references": [
+            "format.tex",
+            "propers/verified.md",
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "depends_on": [
+            "homily-body"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "homily-note",
+          "kind": "terminal-apparatus",
+          "path": "sections/homily/90-note.tex",
+          "references": [
+            "format.tex",
+            "propers/verified.md",
+            "research/interpretations.md",
+            "research/scope.md"
+          ]
+        }
+      ],
+      "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b",
+      "element_keys": [
+        "entrance-antiphon",
+        "collect",
+        "first-reading",
+        "responsorial-psalm",
+        "second-reading",
+        "acclamation",
+        "gospel",
+        "prayer-over-offerings",
+        "preface",
+        "communion-antiphon",
+        "prayer-after-communion",
+        "solemn-blessing"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "Gregory the Great",
+            "Ambrose of Milan",
+            "Augustine of Hippo",
+            "Jerome",
+            "Bede",
+            "Thomas Aquinas"
+          ],
+          "carrying_authors": [
+            "Gregory the Great",
+            "Ambrose of Milan",
+            "Augustine of Hippo",
+            "Jerome"
+          ],
+          "component_keys": [
+            "voice-before-the-word"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "voice-before-the-word",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "authors": [
+            "Jerome",
+            "Augustine of Hippo",
+            "Gregory the Great",
+            "Thomas Aquinas"
+          ],
+          "carrying_authors": [
+            "Jerome",
+            "Augustine of Hippo"
+          ],
+          "component_keys": [
+            "comfort-my-people"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "comfort-my-people",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "authors": [
+            "Bede",
+            "Jerome",
+            "Gregory the Great",
+            "Augustine of Hippo",
+            "Thomas Aquinas"
+          ],
+          "carrying_authors": [
+            "Bede",
+            "Jerome",
+            "Gregory the Great",
+            "Augustine of Hippo"
+          ],
+          "component_keys": [
+            "patience-and-the-day"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "patience-and-the-day",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-date-location",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b",
+    "files": {
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/format.tex": "02c9015c9e34aeb91a0454fe93c282989289582e2db8d41ff3c44bd6541cf80d",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/homily.tex": "07574cf01f01e1f9e2d44430a19f13adfc724049a8b0672a6bf41f98bfcc0bf6",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/propers/verified.md": "1472f841448c82c1aad1502cc98381155f7397785ccaca4744d8cf334d13cb66",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/research/interpretations.md": "38ad90dd891c9294b6cb25919c3f9e0ba5ee0c3da27783bf64dbfd850a71514e",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/research/scope.md": "1a96c83d13744749542b8efa673e63bbe57be07acd2c8604d3e79f3c3246b4f8",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/sections/homily/10-homily.tex": "c62c1d509b7565db884bba8aeb3b6cd0c887562e92172373c69d3f33257773a9",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/sections/homily/90-note.tex": "366ec057ad8ce9b0789fe8c3c8614ceea41f7e6753e636fba1b2c2b5d6211cc2",
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/preamble.tex": "93c252c481a4938db4b70b9f09a0edeaa667a0db8bf94e643caa07e7f2b34619",
+      "src/common/propers-format.tex": "7fd57a91416b5e024011f781e2f124fa2fe07132fbec315abb6f5c0c323ceeec",
+      "src/common/propers-homily.tex": "bd8098dbbd899d7942bad73ffbe7f7dba30d63d59df363a81745a8f68125499b"
+    },
+    "generation_provenance": {
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "20",
+            "81d5ea24d5b46f918fcf703ca2c7f13dd9b7154fa34b674219fac23785449f64",
+            "dcd652c81ff32c02",
+            "c644f110294da49f26541e9ad97d9ed4b9d9112d",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "provider": "claude",
+    "review": "homily",
+    "schema": 1
+  },
+  "stage": "homily-review",
+  "summary": "Cold review of the homily edition of the Second Sunday of Advent, Year B (sections/homily/10-homily.tex, sections/homily/90-note.tex, the generation record and research/production-review.md). I read the speech straight through as a listener would, then checked every attribution at its source: Gregory, Hom. in Ev. 20.2 in the tracked Latin; Augustine, En. in Ps. 84.13 in the registered passage; Bede on Mark 1:8 in the tracked Latin; Bede on 2 Pet 3:15 and Jerome on Isa 40:1-2 and 40:9-10 in the retained PL 93 and PL 24 OCR (used as locators; the research stage's page-image readings were not repeated). I also checked the seven Douay quotations against the Challoner text, the United States Lectionary facts ('expiated', Zion as herald) against propers/verified.md, and the descriptions of the Prayer over the Offerings and the Communion Antiphon against their Latin. Every attribution holds, no approved English is reproduced, and check-content-preflight --edition homily passes. HOM-001 to HOM-005 are cleared. The speech now closes the difficulty of the double in its own voice: Jerusalem's pardon follows her punishment, and for us the cross atones. The note no longer uses production vocabulary, and the response has lost last Sunday's frame and names penance precisely. The speech is specific to this Sunday and moves intelligibly from attention through understanding to one response and hope. One blocking defect remains, in the note's review facts. The note says the final text was read through in full and checked for sentence length, and that it runs to 1,440 words. The production record shows only the revised passages read and a count reached by arithmetic. The final text counts 1,443 words. There are three advisories. The spoken length is about 11-12 minutes at 120-130 words a minute, an estimate from the count; no timed delivery is claimed and none is certified here. Verdict: CHANGES_REQUIRED."
+}

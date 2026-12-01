@@ -1,14 +1,14 @@
 migration_ledger_schema = 1
 record_type = "reviewed-source-family-migration-ledger"
-audited_on = "2026-12-01"
+audited_on = "2026-11-30"
 inventory_path = "src/sources/inventories/publications-v1.toml"
-inventory_snapshot = "sha256:2c3cc1446896172e26f18d6180f3f0a7f1af79c80c9f47314a152562e402d4be"
+inventory_snapshot = "sha256:65b59cf5a6c3d1c3d1411fc51288c29635bc722618379f21e33fb8859a7935d6"
 classification_review_path = "src/sources/inventories/classification-review-v1.toml"
-classification_snapshot = "sha256:7c5ddb2a141a0adc86dd4dcd0d150bc1c118f57af95b2fffff85789b9bee0bcb"
-canonical_catalog_snapshot = "sha256:326ec1c897e61bc36f0f2ad2b4396492065caf794e8713cf28c98beb7ae1a5cd"
+classification_snapshot = "sha256:1e794e1d7fcee818d31e51166430f4fab5bc5179f1299a975eba0fd1a0f10202"
+canonical_catalog_snapshot = "sha256:735136973a49e253559f397986e1d5af587125566198d95b3f218b53327b2754"
 coverage_granularity = "owner-record-family"
 atomic_citation_coverage = false
-snapshot = "sha256:511e7b699f13a275ec5db342d847d06edb90af71f01dd16bb66085c5af47dc99"
+snapshot = "sha256:54dd40e1ec5a07876d0e2e03ae92289d1749e38da6a55c627b495f4e6ce8d488"
 families = []
 
 [[review_units]]
@@ -82,8 +82,18 @@ surface_snapshot = "sha256:1f489f3956e3a24e8073a64d1e3d6ca8eb7149df24123fd13fc26
 review_state = "pending"
 
 [[review_units]]
+owner_id = "articles/faith/that-great-and-terrible-commerce"
+surface_snapshot = "sha256:93408030755cf5c1ae3483415b83fe8c0c16ab7143fcd47e2058a94320be50f3"
+review_state = "pending"
+
+[[review_units]]
 owner_id = "articles/faith/the-due-return"
 surface_snapshot = "sha256:a049758b110416bbd469cc6e4512dfda86b7ab5313de4a5a8283b808f33dcf63"
+review_state = "pending"
+
+[[review_units]]
+owner_id = "articles/faith/the-immaculate-conception-in-advent"
+surface_snapshot = "sha256:45fc78b329023c8318c60fe545dbf2012035fc9c87e6c563f0f24817722831cd"
 review_state = "pending"
 
 [[review_units]]
@@ -637,6 +647,11 @@ surface_snapshot = "sha256:5e4cf3469dbb21fba1a35aae83b5e661f161137a7a22e1a36c39a
 review_state = "pending"
 
 [[review_units]]
+owner_id = "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b"
+surface_snapshot = "sha256:e7262989f10a03d009955f91f96704eecf20782bdf2c6cf815b9ed552f24448f"
+review_state = "pending"
+
+[[review_units]]
 owner_id = "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s26-most-holy-trinity-year-a"
 surface_snapshot = "sha256:9f260deba19fcd70216812c5fe37d630b4618faa92c2c051ccfd885700379db0"
 review_state = "pending"
@@ -778,7 +793,7 @@ review_state = "pending"
 
 [[review_units]]
 owner_id = "owner.liturgy.roman-rite.postconciliar.roman-missal-third-edition-en-us-2011-propers"
-surface_snapshot = "sha256:bd87cd8a9dd5f4ab3d0fa422b86b709bcbbe77cf43c057ce6a140921b1f4e100"
+surface_snapshot = "sha256:8ed32f56acb5d9372b1d4ee5b7e4083abc2449682e526bdc43873fe4fd9b4951"
 review_state = "pending"
 
 [[review_units]]

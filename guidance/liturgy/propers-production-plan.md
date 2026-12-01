@@ -326,6 +326,22 @@ part of this decision.
 
 - Authorized 2026-11-30: provider `claude`, identity `liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception`.
 
+The maintainer's 30 November 2026 request opens the Claude U.S. postconciliar
+Second Sunday of Advent, Year B, for Sunday, 6 December 2026, under the current
+three-document contract. It is an independent Claude production, not a
+companion to or a derivative of any other leaf. It authorizes publication of
+the accepted three-document set to main, once the branch is reconciled with
+main and the deploy gates pass locally before the push. It opens that one
+identity for that one provider and nothing else.
+
+- Authorized 2026-11-30: provider `claude`, identity `liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b`.
+
+The maintainer's 30 November 2026 request opens the GPT U.S. postconciliar
+Second Sunday of Advent, Year B, for Sunday, 6 December 2026. It authorizes
+the three-document workflow and publication of the reviewed set to main.
+
+- Authorized 2026-11-30: provider `gpt`, identity `liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b`.
+
 ### Reference-only publication scope
 
 An additional authorization here replaces full appointed-text reproduction

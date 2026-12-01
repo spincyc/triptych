@@ -1,0 +1,28 @@
+{
+  "artifact_path": "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/synthesis.tex",
+  "disposition": "PASS",
+  "finding_dispositions": [
+    {
+      "id": "SYN-001",
+      "outcome": "repaired"
+    }
+  ],
+  "iteration": 1,
+  "paths_to_commit": [
+    "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/sections/concise/10-commentary.tex",
+    "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/sections/concise/04-themes.tex",
+    "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/generation-metadata.tex",
+    "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/research/production-review.md"
+  ],
+  "proof": {
+    "aux_sha256": "5c71d9c50d7701b28c3db16da45662798af98cb6bd3ccdb63b513327a6dcd0f5",
+    "location": "<worker-scratch>/workers/derive-synthesis-1/proof",
+    "log_sha256": "0bdc5607f2c11c585e246f634fcd82f86720f7e666af998081a6688d725495bf",
+    "pdf_sha256": "f61a9f764fdd29485da90a97b0f6ff9d9eafcf44b4f4fa5f55e9f244054b0161"
+  },
+  "stage": "derive-synthesis",
+  "summary": "SYN-001 repaired in sections/concise/10-commentary.tex: the three links credited to Jerome's sentences (Is 40:1-2, Is 30:18) and Augustine's (Ps 85 (84):12) are restated once each in the commentary's own voice with their reasons, in varied forms (an 'if' premise from Jerome, 'set beside Augustine's explanation', and Peter 3:9's own purpose as the ground for the Is 30:18 link), the 'wrote on another text' disclosures kept; one further instance of the construction (Communion Antiphon 'with Gregory's answer') now credits the link to the third interpretation, 'Gregory draws a warning from his answer' reworded, and Bede 'concludes' on v. 9. Advisories SYN-002 (opening denial deleted), SYN-003 (Honorius cited for the antiphon alone, rechecked in PL 172 OCR), SYN-004 (vv. 9-14) and SYN-005 (restating sentence deleted) cleared. Contribution line added to generation-metadata.tex; production record section added. Checks: document-types refresh --check current; _proper_study.py content check (synthesis) pass; check-content-preflight synthesis all checks and provenance-matches-run pass; check-proper-components synthesis content and artifacts (against proof) valid; make check-metadata and check-generated-documents-current pass. Informal pdflatex proof: 12 pages, no overfull boxes, zref markers p1/p2/p3-4/commentary p5, SHA-256 f61a9f764fdd29485da90a97b0f6ff9d9eafcf44b4f4fa5f55e9f244054b0161. No \\ref in the concise study; substantive length unchanged (~7,120 words).",
+  "upstream_defects": [
+    "tools owner (carried from iteration 0): tools/tpt web-edition check --leaf and make check-proper-components require homily.tex before derive-homily can write it"
+  ]
+}

@@ -1,0 +1,394 @@
+{
+  "disposition": "PASS",
+  "findings": [
+    {
+      "id": "SYN-006",
+      "location": "sections/concise/10-commentary.tex line 74 ('Bede, on the same verse, adds a sentence of his own.')",
+      "problem": "The sentence comes straight after the commentary's own inference about Jerome's comforters. 'Adds a sentence of his own' can therefore be read as Bede adding to that inference, or to Jerome, though Jerome was writing on Isaiah and not on Mark 1:8. The concise text does not say what Bede's sentence is 'his own' as against.",
+      "required_result": "Introduce Bede's sentence without the comparison. For example: 'Bede, on the same verse, says that the Lord baptizes his faithful in the Spirit ...'.",
+      "severity": "advisory"
+    },
+    {
+      "id": "SYN-007",
+      "location": "sections/concise/10-commentary.tex line 141 ('(Lev 26:12; \\work{Commentarii in Matthaeum} I, on Mt 3:3--4, PL~26, cols.~29--30)')",
+      "problem": "The scripture reference is placed first in the parenthesis that closes the quotation from Jerome. A reader can take Leviticus 26:12 as the source of the quoted words. In fact Jerome is alluding to that verse ('I will walk among them'), as the expansive study records.",
+      "required_result": "Show that the Leviticus reference is Jerome's allusion and not the source of the quotation. For example, place it after the words it glosses: 'in which the Lord was going to walk' (compare Lev 26:12). Alternatively, give the Jerome citation first.",
+      "severity": "advisory"
+    },
+    {
+      "id": "SYN-008",
+      "location": "sections/concise/10-commentary.tex line 176 ('Jerome's two Latin forms differ at the verb as well.')",
+      "problem": "'As well' implies an earlier difference between Jerome's two forms of Isaiah 40:2. The concise commentary has not stated one: lines 164-165 say only that he read the chapter in two forms. The comparison is left dangling.",
+      "required_result": "Delete 'as well', or name the earlier difference the text is pointing to. For example: 'Jerome's two Latin forms differ at the verb.'",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 1,
+  "observations": [
+    {
+      "location": "generated/scriptural-date-location-page.tex (concise physical page 2), from research/chronology-annotations.tex",
+      "note": "Page-2 lookup, performed for every appointed passage. Gospel Mk 1:1-8: the narrated event is John preaching and baptizing in the desert by the Jordan, date unresolved; composition is Mark, traditionally at Rome, with proposals from A.D. 38 to 70. Second Reading 2 Pet 3:8-14: composition A.D. 63-65, with no place given. First Reading Is 40:1-5, 9-11: attributed to Isaias in Judah and Jerusalem, B.C. 740-701; the prophecy is addressed to the exiles in Babylon and concerns the restoration to Jerusalem, toward the Exile's end, c. 538 B.C. Alleluia Lk 3:4, 6: date disputed, c. A.D. 70 or before Acts was finished. Communion Antiphon Bar 5:5; 4:36: final formation in the last two centuries B.C. Psalm 85 (84): occasion undated; Korahite, c. 740-536 B.C. The page is usable. Three quirks belong to the shared projection, not to this leaf: the Ps 84:9-14 row prints a bare 'Historical setting'; the Entrance Antiphon is split across the rows 'Is. 30:19,29' and 'Is. 30:30'; and 2 Peter has no place."
+    },
+    {
+      "location": "src/common/propers-format.tex lines 92-96 (concisemaptable header)",
+      "note": "The standing observation still applies. The shared concise map table heads its first column 'Element', production vocabulary that prints on page 1 of every concise study. It belongs to the shared format, not to this leaf."
+    },
+    {
+      "location": "Informal proof, physical page 11 (shared running-head behaviour in src/common)",
+      "note": "On page 11 the commentary's closing subsection, 'Three answers, four senses', and its table come before the appendix opens partway down the page. The running head nevertheless reads 'Appendix: Scope and Qualifications' because it takes the last heading set on the page. This is standard LaTeX mark behaviour in the shared format, not a defect of this leaf. It is recorded only so that a print reviewer is not surprised by it."
+    }
+  ],
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "postconciliar",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "concise-inventory",
+          "kind": "front-matter",
+          "path": "sections/concise/01-inventory.tex",
+          "references": [
+            "format.tex",
+            "propers/verified.md"
+          ]
+        },
+        {
+          "depends_on": [
+            "concise-inventory"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "concise-overview",
+          "kind": "front-matter",
+          "path": "sections/concise/02-overview.tex",
+          "references": [
+            "format.tex",
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance-antiphon",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "communion-antiphon"
+          ],
+          "key": "concise-date-location",
+          "kind": "front-matter",
+          "path": "generated/scriptural-date-location-page.tex",
+          "references": [
+            "format.tex",
+            "research/chronology-annotations.tex",
+            "research/chronology-table.tex",
+            "research/chronology.toml"
+          ]
+        },
+        {
+          "depends_on": [
+            "concise-overview"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "concise-themes",
+          "kind": "front-matter",
+          "path": "sections/concise/04-themes.tex",
+          "references": [
+            "format.tex",
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "depends_on": [
+            "concise-themes"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "concise-commentary",
+          "kind": "integrated-commentary",
+          "path": "sections/concise/10-commentary.tex",
+          "references": [
+            "format.tex",
+            "research/interpretations.md",
+            "research/scope.md"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "concise-apparatus",
+          "kind": "terminal-apparatus",
+          "path": "sections/concise/90-apparatus.tex",
+          "references": [
+            "format.tex",
+            "propers/verified.md",
+            "research/scope.md",
+            "research/interpretations.md"
+          ]
+        }
+      ],
+      "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b",
+      "element_keys": [
+        "entrance-antiphon",
+        "collect",
+        "first-reading",
+        "responsorial-psalm",
+        "second-reading",
+        "acclamation",
+        "gospel",
+        "prayer-over-offerings",
+        "preface",
+        "communion-antiphon",
+        "prayer-after-communion",
+        "solemn-blessing"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "Gregory the Great",
+            "Ambrose of Milan",
+            "Augustine of Hippo",
+            "Jerome",
+            "Bede",
+            "Thomas Aquinas"
+          ],
+          "carrying_authors": [
+            "Gregory the Great",
+            "Ambrose of Milan",
+            "Augustine of Hippo",
+            "Jerome"
+          ],
+          "component_keys": [
+            "voice-before-the-word"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "voice-before-the-word",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "authors": [
+            "Jerome",
+            "Augustine of Hippo",
+            "Gregory the Great",
+            "Thomas Aquinas"
+          ],
+          "carrying_authors": [
+            "Jerome",
+            "Augustine of Hippo"
+          ],
+          "component_keys": [
+            "comfort-my-people"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "comfort-my-people",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "authors": [
+            "Bede",
+            "Jerome",
+            "Gregory the Great",
+            "Augustine of Hippo",
+            "Thomas Aquinas"
+          ],
+          "carrying_authors": [
+            "Bede",
+            "Jerome",
+            "Gregory the Great",
+            "Augustine of Hippo"
+          ],
+          "component_keys": [
+            "patience-and-the-day"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "patience-and-the-day",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-date-location",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b",
+    "files": {
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/format.tex": "02c9015c9e34aeb91a0454fe93c282989289582e2db8d41ff3c44bd6541cf80d",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/generated/scriptural-date-location-page.tex": "1b74855b1b376dd453cf868631d65a7a141bde3a9483b449aade5b40da1cfd88",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/propers/verified.md": "1472f841448c82c1aad1502cc98381155f7397785ccaca4744d8cf334d13cb66",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/research/chronology-annotations.tex": "c029d1107107eb936200c874f076fee0c1218651e1275b1b4fb69e9d613282a0",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/research/chronology-table.tex": "5b28fca10c3a8d4ae16c99bf5736f6fd05804d2a08b17ceba8ea055b4d0b1b59",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/research/chronology.toml": "ef3b6391bf298cc4e7c1ee78d1fdb53af97161709f6485202fbbecca0f3fc335",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/research/interpretations.md": "38ad90dd891c9294b6cb25919c3f9e0ba5ee0c3da27783bf64dbfd850a71514e",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/research/scope.md": "1a96c83d13744749542b8efa673e63bbe57be07acd2c8604d3e79f3c3246b4f8",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/sections/concise/01-inventory.tex": "013198d13faff42d750e7a3da51418b60941e4b6b495f26f5d164fe4bb782e01",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/sections/concise/02-overview.tex": "c1998f0e966363ffacb98e443ec0da725b5eb4ff888e37a7d7fe1804f26e095e",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/sections/concise/04-themes.tex": "2eabd99f1f2f29e9676367d5078eb9885b16cb76e94d249d00527d94c7d81f25",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/sections/concise/10-commentary.tex": "3fcfe62b0bf4140a7381b57c88a46f8ba23f87d3063e3daedcc38b7c5f942cbf",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/sections/concise/90-apparatus.tex": "f60052fa3061083223367f7a17d67ee319c8d2252c25d43937af93844286802c",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/synthesis.tex": "89ad93647066ba771a21ab5bab1110c234ad08c400ee8521ba83b0ced11bc73c",
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/preamble.tex": "93c252c481a4938db4b70b9f09a0edeaa667a0db8bf94e643caa07e7f2b34619",
+      "src/common/propers-format.tex": "7fd57a91416b5e024011f781e2f124fa2fe07132fbec315abb6f5c0c323ceeec"
+    },
+    "generation_provenance": {
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "20",
+            "81d5ea24d5b46f918fcf703ca2c7f13dd9b7154fa34b674219fac23785449f64",
+            "dcd652c81ff32c02",
+            "c644f110294da49f26541e9ad97d9ed4b9d9112d",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "provider": "claude",
+    "review": "synthesis",
+    "schema": 1
+  },
+  "stage": "synthesis-review",
+  "summary": "Artifact: the concise synthesis edition of Claude's study of the Second Sunday of Advent, Year B (Roman Missal, third edition, en-US 2011), run dcd652c81ff32c02, as revised at derive-synthesis iteration 1. The review covered REVIEW_SCOPE: sections/concise/04-themes.tex, sections/concise/10-commentary.tex, generation-metadata.tex and research/production-review.md. Evidence checked: all 17 sealed REVIEW_INPUTS hash-match the working tree, and the synthesis preflight for iteration 1 passed. The SYN-001 repair holds at every place the finding named. Jerome's comforters (commentary lines 61-72), the pardon set beside Augustine on Psalm 85 (84):12 (lines 238-241) and the day waiting on the people's turning, joined to Jerome on Isaiah 30:18 (lines 386-389), are each now the commentary's own inference, stated once with its reason. Each Father is kept to what he wrote at his own passage. The same construction is repaired at the Communion Antiphon (lines 314 and 337), and Bede's verb is now 'concludes' (line 350). Every repaired passage and every quotation it carries was re-read in the tracked texts. Jerome on Isaiah, PL 24, comes from the OCR at cols. 357, 413-418 and the comment on 30:27-30. Augustine is read in the Enarrationes in Psalmos 84, sections 3, 9 and 12-16. The others are Gregory's Homiliae in Evangelia 7.2-3 and 20.2-7, Ambrose on Luke II.67-79, Bede on Mark 1:8, Bede on 2 Peter 3:8-15 in the PL 93 OCR, Rupert's De divinis officiis III.3, Durandus's Rationale VI.4, Augustine's De civitate Dei XX.18, and Honorius's Gemma animae IV.100 in the PL 172 OCR. All quotations match. The four advisories SYN-002 to SYN-005 are cleared. generation-metadata.tex line 6 and the production record describe the repair accurately. No new source-dependent claim was added, no qualification was dropped, and no evidence was upgraded. Three distinct answers can be recovered from the concise prose alone: (1) the way is made in the heart by repentance and confession, for one who gives what the preparation cannot; (2) the comfort is pardon after a judgment borne, carried by those in whom the Spirit dwells, and ending in God's coming as shepherd; (3) the delay is patience, and the day is awaited by those found holy and at peace. Authors and answers are interleaved across eight subsections, not recapped interpretation by interpretation. The Jerome-Gregory disagreement over Luke 3:6 is kept open. The four-sense table keeps the senses distinct. The themes section (concise pp. 3-4) is substantive and goes through the Mass in order. The commentary deepens the themes rather than repeating them. Page-2 lookup: done, and every appointed passage resolves (see observations). Limits: Jerome on Matthew (PL 26) and Aquinas's Super Isaiam were not re-read; they stand as the study review checked them. The PL 24 OCR is noisy but legible at the loci checked. This is a source review and makes no claim about release pagination. The reviewer built an informal pdflatex proof in its own scratch directory, two passes with a proof-only revision stamp. It has 12 physical pages and no overfull boxes. Its SHA-256 (f61a9f76...0161) matches the author's recorded proof. Page 2 is the date page, themes are on pages 3-4 and the commentary begins on page 5. Verdict: PASS, with three advisories on wording in the commentary and two observations on shared projections."
+}

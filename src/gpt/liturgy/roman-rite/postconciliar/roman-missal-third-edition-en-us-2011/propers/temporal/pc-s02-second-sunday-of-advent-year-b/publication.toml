@@ -1,0 +1,57 @@
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[[structure]]
+role = "review-dependencies"
+source = "research/review-dependencies.toml"
+
+[[structure]]
+role = "chronology-inputs"
+source = "research/chronology-inputs.toml"
+
+[document]
+type = "proper-study-v1"
+title = 'Second Sunday of Advent'
+source-line = 'Roman Missal, Third Edition --- United States, Year B'
+running-head = 'Second Sunday of Advent, Year B'
+
+[document.main]
+pdftitle = 'Second Sunday of Advent, Year B: The shepherd and the road through the desert'
+pdfsubject = 'Study of the United States Mass for 6 December 2026'
+subtitle = 'The shepherd and the road through the desert'
+occasion-line = '6 December 2026'
+front = 'none'
+body = [
+  { component = 'opening' },
+  { component = 'study-map' },
+  { component = 'texts' },
+  { component = 'treatment' },
+  { component = 'road-of-the-lord' },
+  { component = 'time-to-repent' },
+  { component = 'comparison' },
+]
+apparatus = [{ component = 'apparatus' }]
+
+[document.synthesis]
+pdftitle = 'Second Sunday of Advent, Year B: Concise study'
+pdfsubject = 'The coming of Christ and the time for repentance in the United States Mass for 6 December 2026'
+subtitle = 'Who needs a road through the desert?'
+occasion-line = 'Concise study --- 6 December 2026'
+opening = [
+  { component = 'concise-inventory' },
+  { component = 'concise-overview' },
+]
+body = [
+  { component = 'concise-themes' },
+  { component = 'concise-commentary' },
+  { component = 'concise-apparatus' },
+]
+
+[document.homily]
+pdftitle = 'Second Sunday of Advent, Year B: The time God gives us'
+pdfsubject = 'A homily on the patience of God, the people at the Jordan and the gift of the Holy Spirit'
+subtitle = 'The time God gives us'
+occasion-line = 'Homily --- 6 December 2026'
+homily = [{ component = 'spoken' }]
+apparatus = [{ component = 'homily-notes' }]

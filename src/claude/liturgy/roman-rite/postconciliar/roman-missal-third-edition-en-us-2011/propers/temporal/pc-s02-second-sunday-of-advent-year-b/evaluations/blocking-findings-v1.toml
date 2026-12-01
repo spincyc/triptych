@@ -1,0 +1,264 @@
+# Blocking findings standing against this publication, the
+# verdicts its evaluation lanes reached, and the observations
+# they recorded outside their own criteria. Written by tpt after
+# each evaluation of this leaf.
+#
+# One record, several stages. Every entry names the stage that
+# raised it, [[stages]] says what each stage last said, and an
+# evaluation replaces its own stage's entries and leaves every
+# other stage's alone -- so what the content evaluation found
+# still stands here after the synthesis evaluation has spoken. A
+# stage that looked and found nothing leaves an empty list
+# rather than no entry: "evaluated, nothing stands" and
+# "nobody has looked" are different facts, per stage.
+#
+# The keys directly below these comments describe the write that
+# last touched this file, and count every stage's entries
+# together. They are its summary line. What a given stage found
+# is in that stage's [[stages]] entry and in the entries naming
+# it -- reading the top-level stage as the record's one stage is
+# the mistake this schema exists to stop.
+#
+# It exists because a run's own results live under build/, which
+# is ignored, which `make clean` and `wt tidy` delete without
+# asking, and which nothing preserves between productions.
+#
+# Nothing reads this back into a run. Carrying findings from one
+# production into the next wants doing where the run's identity
+# can cover it -- a committed record, or this file's hash in the
+# run id and the acceptance audit -- and until then this is a
+# record for people.
+#
+# Escalations -- defects in artifacts no stage of the run may
+# write: guidance, the source library, the tools, the workflow --
+# are written here too, from the run's whole ledger, so that the
+# decision they ask of a maintainer outlives the run directory.
+#
+# Accepted findings are true defects a lane judged not worth a
+# repair round, with the reason it judged so. Advisories are
+# defects that did not merit blocking. Both are here because a
+# verdict that dies with the run is met again by the next cold
+# read as though nobody had ever weighed it, and weighed again --
+# which is how a document in good shape spends a whole iteration
+# budget. A later evaluation reads these before it raises.
+
+standing_findings_schema = 4
+record_type = "standing-blocking-findings"
+document = "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b"
+provider = "claude"
+run_id = "dcd652c81ff32c02"
+workflow = "proper-study"
+workflow_version = 20
+stage = "web-review"
+iteration = 0
+disposition = "PASS"
+standing = 0
+accepted_count = 0
+advisory_count = 12
+observation_count = 10
+
+[[stages]]
+stage = "homily-review"
+iteration = 2
+disposition = "PASS"
+run_id = "dcd652c81ff32c02"
+workflow = "proper-study"
+workflow_version = 20
+standing = 0
+accepted_count = 0
+advisory_count = 1
+observation_count = 0
+
+[[stages]]
+stage = "research-review"
+iteration = 1
+disposition = "PASS"
+run_id = "dcd652c81ff32c02"
+workflow = "proper-study"
+workflow_version = 20
+standing = 0
+accepted_count = 0
+advisory_count = 3
+observation_count = 4
+
+[[stages]]
+stage = "study-review"
+iteration = 2
+disposition = "PASS"
+run_id = "dcd652c81ff32c02"
+workflow = "proper-study"
+workflow_version = 20
+standing = 0
+accepted_count = 0
+advisory_count = 5
+observation_count = 1
+
+[[stages]]
+stage = "synthesis-review"
+iteration = 1
+disposition = "PASS"
+run_id = "dcd652c81ff32c02"
+workflow = "proper-study"
+workflow_version = 20
+standing = 0
+accepted_count = 0
+advisory_count = 3
+observation_count = 3
+
+[[stages]]
+stage = "web-review"
+iteration = 0
+disposition = "PASS"
+run_id = "dcd652c81ff32c02"
+workflow = "proper-study"
+workflow_version = 20
+standing = 0
+accepted_count = 0
+advisory_count = 0
+observation_count = 2
+
+[[advisories]]
+stage = "homily-review"
+id = "HOM-010"
+severity = "advisory"
+location = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/sections/homily/10-homily.tex lines 107-111 (the sentence beginning 'Saint Bede, writing on that last verse of Mark'), with lines 77-81 (the sentence beginning 'Justice looks down from heaven, Augustine says')"
+problem = "The Bede sentence is 58 words, the longest in the speech; the body averages 20 words over 71 sentences. It follows the paragraph's conclusion, 'Isaiah's first command is spoken to you: comfort my people', and the speech never says how Bede's daily baptism in the Spirit bears on that command. A listener hears a long report after the point has been made and must find the connection alone. 'That last verse of Mark' can also be heard as the end of Mark's Gospel, though it means Mark 1:8, the verse today's Gospel ends on. The Augustine sentence at lines 77-81 is a lesser second instance at 49 words: a semicolon, then 'and that this might happen', then a 'so that' clause, then the sacrifice named three times. Neither sentence misstates its source. The Bede sentence matches In Marc. I on 1:8 ('Baptizamur autem a Domino in Spiritu sancto, non solum ... verum etiam quotidie ... accendimur'), and the Augustine sentence matches En. in Ps. 84.13. The rest of the speech is written for one hearing, so these two sentences are isolated and the finding is advisory."
+required_result = "Split each sentence where a listener needs a breath, and keep each Father's point attributed to him. For Bede, also let the paragraph end on Isaiah's command by giving Bede before the conclusion. For example, lines 104-111: 'The Gospel ended today with John's promise that the one coming after him would baptize with the Holy Spirit. Everyone here who has been baptized has received that Spirit. Saint Bede, writing on that verse, says that the Lord baptizes his faithful in the Holy Spirit on the day of their baptism, when they are washed for the forgiveness of sins. And he baptizes them every day, Bede says, when by the grace of the same Spirit they are set on fire to do what pleases God. Put Jerome's words beside John's promise, and Isaiah's first command is spoken to you: comfort my people.' For Augustine, lines 77-81: 'Justice looks down from heaven, Augustine says, when men are made just by the grace of God. To bring that about, the truth was born of the Virgin Mary, so that he could offer a sacrifice for them: the sacrifice of his passion, the sacrifice of the cross.' If either change is made, recount the spoken words and restate the count and pace in the note and the production record."
+
+[[advisories]]
+stage = "research-review"
+id = "RES-006"
+severity = "advisory"
+location = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/research/scope.md section 3.2, Jerome row ('The people consoled per apostolos et viros ecclesiasticos is not Israel only but, as Zechariah 2:10-11 testifies, many nations turned into God's people')"
+problem = "At PL 24 col. 414 (PDF p. 211, right column, page image) Jerome writes: 'Quis sit autem iste populus, qui per apostolos et viros ecclesiasticos consolatur, non Israel, et Jacob et Juda, ut in aliis locis Scriptura commemorat, sed populum Dei, Zacharias propheta testatur ... Quo testimonio perspicue demonstratur, gentes plurimas in populum Dei esse vertendas.' He contrasts the names Israel, Jacob and Judah, used elsewhere, with 'the people of God' here, and proves from Zechariah that many nations are to be turned into God's people. The word 'only' is the record's, not Jerome's. The row softens his contrast while presenting the result as what he says at the locus. interpretations.md Reading 2 states the point accurately ('a people of God drawn from many nations')."
+required_result = "Report the contrast as Jerome makes it: the people consoled through the apostles and churchmen is not Israel, Jacob and Judah, as Scripture names it elsewhere, but the people of God, into which, by Zechariah 2:10-11, many nations are to be turned. Any framing that tempers it belongs to the study, under the editorial rule on presenting other peoples, and is not to be attributed to Jerome."
+
+[[advisories]]
+stage = "research-review"
+id = "RES-007"
+severity = "advisory"
+location = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/propers/verified.md finding 1, V. 9 ('he reads the herald as the choir of the apostles sent up the mountain'); src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/research/scope.md section 7, 'Isaiah 40:9, the herald'; src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/research/interpretations.md Reading 2, Four senses, Allegorical ('the herald is the apostles') and Limits ('Jerome's apostles are his reading of a word he calls ambiguous')"
+problem = "At col. 417 (PDF p. 213, page image) Jerome first applies the command to the choir of apostles, after his Septuagint lemma 'qui evangelizas Sion'. He then notes that the Hebrew and the other translators give the feminine and that the Greek is ambiguous. He concludes with both construals: 'Sive igitur nuntiat verbum Dei, et Domini salutare, Sion et Jerusalem: De Sion enim exivit lex, et verbum Domini de Jerusalem (Isa. ii, 3); sive nuntiatur eis per apostolos, debent excelsa conscendere' (cols. 417-418). Zion and Jerusalem as herald, the construal of the Nova Vulgata's feminine and of the United States text, is one of Jerome's two readings. The record gives him only the apostles, and scope.md section 7 mentions the other construal only as something the Greek allows, not as a reading Jerome himself gives."
+required_result = "Record that Jerome gives both construals of v. 9: either Zion and Jerusalem announce the word (with Isaiah 2:3), or the apostles announce it to them, and either way the heralds must go up the heights. In scope.md section 7 and in Reading 2, present the apostles as one of his two readings."
+
+[[advisories]]
+stage = "research-review"
+id = "RES-008"
+severity = "advisory"
+location = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/research/scope.md section 5, opening paragraph ('The receipts are kept in the research stage's scratch directory (`workers/research-0/dl/` of this run)') and the paragraph after the table ('whose receipts are in the context stage's scratch directory')"
+problem = "A tracked research record names a run-scratch path and gives scratch receipts as the place where evidence is kept. The contract keeps machine paths and scratch work out of tracked records, and a workspace tidy deletes that directory, so the pointer leads nowhere. The durable record is the registered artifacts with their hashes, which the section's table already gives."
+required_result = "Remove the scratch path and the statements that receipts are kept in scratch directories. Say only that each state was fetched whole, hashed before reading, and either registered or matched to a registered state, as the table records."
+
+[[advisories]]
+stage = "study-review"
+id = "STU-017"
+severity = "advisory"
+location = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/sections/40-patience-and-the-day.tex lines 148-150 ('The difference concerns what the day does to the works of the earth. On the day itself, its coming like a thief and the passing of the heavens, the two readings agree, and so do Augustine and Bede.') and lines 193-197 (second strain: 'Augustine's and Bede's account of the world's passing does not depend on it, since verses 10 and 12 still have the heavens passing and the elements melting in both forms; ...')"
+problem = "The same point is made twice, about forty-five lines apart. The first time is at 148-150, the second in the second strain at 193-197. The point is that the verse-10 variant (exurentur against invenientur) leaves the day and the passing of the heavens untouched, so Augustine's and Bede's account stands. The iteration-1 restatements (STU-010) are otherwise gone; this one remains. Lines 148-150 also call the two Latin forms of verse 10 'the two readings', which collides with the Mass's own readings (editorial.md, 'Use the reader's words')."
+required_result = "Say the point once. Either (a) end the paragraph at line 148 with '... laid open before the judge rather than consumed.' and leave the strain as it stands, or (b) keep lines 148-150 with 'the two readings' changed to 'the two Latin forms', and reduce the strain to: 'The second strain is that word in verse 10: the burning of \"the earth and the works which are in it\" is Augustine's and Bede's text, not the one proclaimed.'"
+
+[[advisories]]
+stage = "study-review"
+id = "STU-018"
+severity = "advisory"
+location = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/sections/30-comfort-my-people.tex lines 209-211 ('the verse sung on this Sunday still grounds the comfort in an iniquity dealt with and a double received')"
+problem = "Isaiah 40:2 belongs to the first reading, which is proclaimed, not sung. No chant of this Mass sets the verse: the Entrance Antiphon is Is 30:19, 30; the psalm is Ps 85 (84); the Alleluia verse is Lk 3:4, 6; and the Communion Antiphon is Bar 5:5 and 4:36. The phrase came verbatim from the iteration-1 prescription for STU-010 (c), and it misstates how the congregation hears the verse."
+required_result = "Replace 'the verse sung on this Sunday' with 'the verse proclaimed this Sunday' (or 'the verse read this Sunday')."
+
+[[advisories]]
+stage = "study-review"
+id = "STU-019"
+severity = "advisory"
+location = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/sections/40-patience-and-the-day.tex line 199 ('The warning Gregory joins to the seeing of all flesh'); sections/90-apparatus.tex line 12 (run-in label 'Text control.'), line 135 ('vol. I, no. 5, as witnessed by the United States Conference of Catholic Bishops ...') and line 174 ('read in their public deliveries (described; protected)')"
+problem = "Four residues of the production vocabulary that editorial.md ('Use the reader's words') lists: 'join'; 'witness' as a term of art; the repository's 'delivery' with a parenthetical status tag; and the label 'Text control.' They are different words, and only one is in the body. The iteration-1 repair removed 'join' from the reader prose, and the new third strain brought it back at line 199. The other three sit in single reference and appendix entries. None recurs through a section, so this is advisory, not a recurring pattern."
+required_result = "Use plain words. (a) 40:199: 'The warning that follows the seeing of all flesh in Gregory's homily is Luke's next verse, and Mark's reading ...'. (b) 90:174: 'introductions to Isaiah and to Baruch, read on the bishops' conference's website; the text is protected and is described, not quoted.' (c) 90:135: '... vol. I, no. 5, as given in the United States Conference of Catholic Bishops, Liturgical Calendar ... 2026 and 2027, and its page of readings ...'. (d) 90:12: a plain label such as 'The texts.' or 'Texts used.'"
+
+[[advisories]]
+stage = "study-review"
+id = "STU-020"
+severity = "advisory"
+location = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/sections/40-patience-and-the-day.tex lines 140-142 ('\\latin{Praeteriit enim figura hujus mundi, non substantia}, ``for it is the form of this world that passes away, not its substance'' (1~Cor 7:31)')"
+problem = "The citation (1 Cor 7:31) follows the whole sentence, including 'non substantia, not its substance'. That clause is Bede's addition, not Paul's: the verse says only 'the fashion of this world passeth away'. Bede's sentence is quoted correctly (PL 93 OCR), but a reader who checks 1 Cor 7:31 will not find 'not its substance', and the citation as placed gives Bede's gloss to the Apostle."
+required_result = "Mark where Paul's words end and Bede's addition begins. For example: 'Bede takes Paul's \"the fashion of this world passeth away\" (1 Cor 7:31) and adds non substantia, \"not its substance\": \\latin{Praeteriit enim figura hujus mundi, non substantia}.' Alternatively, place the citation directly after 'hujus mundi'."
+
+[[advisories]]
+stage = "study-review"
+id = "STU-021"
+severity = "advisory"
+location = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/sections/40-patience-and-the-day.tex lines 121-123 ('Read with Gregory, the gladness the antiphon puts in the future is the joy he gives the just when they see Christ at the judgment.')"
+problem = "'He' comes right after 'Gregory', so the sentence reads as though Gregory gives the joy. The meaning is the joy Gregory says the just will have in their reward (lines 108-109)."
+required_result = "Remove the ambiguous pronoun. For example: 'Read with Gregory, the gladness the antiphon puts in the future is the joy of the just when they see Christ at the judgment.'"
+
+[[advisories]]
+stage = "synthesis-review"
+id = "SYN-006"
+severity = "advisory"
+location = "sections/concise/10-commentary.tex line 74 ('Bede, on the same verse, adds a sentence of his own.')"
+problem = "The sentence comes straight after the commentary's own inference about Jerome's comforters. 'Adds a sentence of his own' can therefore be read as Bede adding to that inference, or to Jerome, though Jerome was writing on Isaiah and not on Mark 1:8. The concise text does not say what Bede's sentence is 'his own' as against."
+required_result = "Introduce Bede's sentence without the comparison. For example: 'Bede, on the same verse, says that the Lord baptizes his faithful in the Spirit ...'."
+
+[[advisories]]
+stage = "synthesis-review"
+id = "SYN-007"
+severity = "advisory"
+location = "sections/concise/10-commentary.tex line 141 ('(Lev 26:12; \\work{Commentarii in Matthaeum} I, on Mt 3:3--4, PL~26, cols.~29--30)')"
+problem = "The scripture reference is placed first in the parenthesis that closes the quotation from Jerome. A reader can take Leviticus 26:12 as the source of the quoted words. In fact Jerome is alluding to that verse ('I will walk among them'), as the expansive study records."
+required_result = "Show that the Leviticus reference is Jerome's allusion and not the source of the quotation. For example, place it after the words it glosses: 'in which the Lord was going to walk' (compare Lev 26:12). Alternatively, give the Jerome citation first."
+
+[[advisories]]
+stage = "synthesis-review"
+id = "SYN-008"
+severity = "advisory"
+location = "sections/concise/10-commentary.tex line 176 ('Jerome's two Latin forms differ at the verb as well.')"
+problem = "'As well' implies an earlier difference between Jerome's two forms of Isaiah 40:2. The concise commentary has not stated one: lines 164-165 say only that he read the chapter in two forms. The comparison is left dangling."
+required_result = "Delete 'as well', or name the earlier difference the text is pointing to. For example: 'Jerome's two Latin forms differ at the verb.'"
+
+[[observations]]
+stage = "research-review"
+location = "Consequential-difficulty test (reviewer's own); src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/research/interpretations.md, the consequential-difficulty test"
+note = "Reading 2 was re-tested against Jerome, PL 24 cols. 413-415, on page images rendered from a fresh whole download of the registered PDF (SHA-256 e55e8bd2 matched; PDF pp. 211-212). The checked loci were: the lemmas 'dimissa est iniquitas illius' and 'Solutum est peccatum illius'; 'Causaque consolationis, remissio peccatorum est: et causa remissionis, quoniam suscepit de manu Domini duplicia' with Luke 12:47; 'Omnisque qui habet in se habitatorem Spiritum sanctum ... consolator est, cui et nunc praecipitur'; 'Nec idem est solvi peccata, atque dimitti ... purgata sunt et soluta per poenas'; and 'juxta historiam ... semel a Babyloniis, secundo a Romanis'. Outcome: the test holds as now stated. Reading 1 holds against Gregory, Hom. 20.2, in the tracked Latin ('baptismum suum in remissionem peccatorum dare non potuit'). Jerome col. 357 ('Grandis clementia Dei, ut exspectet nostram poenitentiam'), relied on by Reading 3, matches the page image (PDF p. 183)."
+
+[[observations]]
+stage = "research-review"
+location = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/propers/verified.md findings 1-2 and Relationship classes; research/interpretations.md Readings 1-3; research/scope.md sections 3.1-3.3 and 7"
+note = "The standing items RES-001 to RES-005 are cleared at source. Augustine 84.16 (tracked line 90) reads praeibit. The Nova Vulgata 85 (84):14 reads 'Iustitia ante eum ambulabit et ponet in via gressus suos', and the Clementine 84:14 also has ambulabit. The readings page, byte-identical to 7c08338f, gives 'Justice shall walk before him, and prepare the way of his steps' and 'her guilt is expiated'. The Nova Vulgata Isaiah 40:2 reads 'expiata est iniquitas illius'. Jerome's lemmas of 40:5 at col. 415 read 'pariter quod os Domini locutum est' (Hebrew-based) and 'salutare Dei, quia Dominus locutus est' (Septuagint). Ambrose II.68 reads 'plerique sancto Joanni typum Legis imponunt'. No pre-repair wording remains in the seven changed records."
+
+[[observations]]
+stage = "research-review"
+location = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/research/chronology.toml, chronology-annotations.tex, chronology-table.tex"
+note = "Both the record and the annotations are current under --check, and the regenerated orientation-v3 table matches chronology-table.tex. The only iteration-1 change is the propers/verified.md appointment-dependency fingerprint. The rows keep Vg. 84 / Heb. 85 numbering, as the Nova Vulgata heading prints it. Isaiah 40 keeps its traditional attribution and its c. 538 B.C. prophecy row apart. The Gospel's narrated event stays unresolved, the acclamation has a composition row only, and the psalm composition bound is labelled as a Korahite collection estimate."
+
+[[observations]]
+stage = "research-review"
+location = "REVIEW_INPUTS seal against the working tree"
+note = "All 1,895 sealed file hashes match the working tree. Between the iteration-0 and iteration-1 seals only the seven leaf files in REVIEW_SCOPE changed. The proper-study research check (with --require-source-dispositions, --mode source) and tools/source-library validate both pass."
+
+[[observations]]
+stage = "study-review"
+location = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/generated/scriptural-date-location.tex lines 21, 26 and 48"
+note = "The generated appendix still prints 'Project Gutenberg eBook 1581' and 'the chronology corpus has not yet dated this (research pending)' on a reader surface. This was already observed at iteration 1, and it is the generator's output, not authored prose. Its persistence suggests that the chronology generator's lane lacks a criterion for the wording of reader-facing source labels and pending states."
+
+[[observations]]
+stage = "synthesis-review"
+location = "generated/scriptural-date-location-page.tex (concise physical page 2), from research/chronology-annotations.tex"
+note = "Page-2 lookup, performed for every appointed passage. Gospel Mk 1:1-8: the narrated event is John preaching and baptizing in the desert by the Jordan, date unresolved; composition is Mark, traditionally at Rome, with proposals from A.D. 38 to 70. Second Reading 2 Pet 3:8-14: composition A.D. 63-65, with no place given. First Reading Is 40:1-5, 9-11: attributed to Isaias in Judah and Jerusalem, B.C. 740-701; the prophecy is addressed to the exiles in Babylon and concerns the restoration to Jerusalem, toward the Exile's end, c. 538 B.C. Alleluia Lk 3:4, 6: date disputed, c. A.D. 70 or before Acts was finished. Communion Antiphon Bar 5:5; 4:36: final formation in the last two centuries B.C. Psalm 85 (84): occasion undated; Korahite, c. 740-536 B.C. The page is usable. Three quirks belong to the shared projection, not to this leaf: the Ps 84:9-14 row prints a bare 'Historical setting'; the Entrance Antiphon is split across the rows 'Is. 30:19,29' and 'Is. 30:30'; and 2 Peter has no place."
+
+[[observations]]
+stage = "synthesis-review"
+location = "src/common/propers-format.tex lines 92-96 (concisemaptable header)"
+note = "The standing observation still applies. The shared concise map table heads its first column 'Element', production vocabulary that prints on page 1 of every concise study. It belongs to the shared format, not to this leaf."
+
+[[observations]]
+stage = "synthesis-review"
+location = "Informal proof, physical page 11 (shared running-head behaviour in src/common)"
+note = "On page 11 the commentary's closing subsection, 'Three answers, four senses', and its table come before the appendix opens partway down the page. The running head nevertheless reads 'Appendix: Scope and Qualifications' because it takes the last heading set on the page. This is standard LaTeX mark behaviour in the shared format, not a defect of this leaf. It is recorded only so that a print reviewer is not surprised by it."
+
+[[observations]]
+stage = "web-review"
+location = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/generated/scriptural-date-location.tex lines 17, 21, 26 and 48 (web reader: Scriptural Date and Location > Evidence for each date)"
+note = "The web reader prints the generator's wording 'how the corpus weighs each answer', 'Project Gutenberg eBook 1581' and 'No date: the chronology corpus has not yet dated this (research pending)'. These are generated output, which the contract excludes from prose review, and study review has already observed them. They now reach the public reader page as well. Their recurrence suggests a missing criterion, in the chronology projection's own review, for the wording of reader-facing source labels and pending states."
+
+[[observations]]
+stage = "web-review"
+location = "src/common/propers-format.tex line 88 (maptable header), rendered as the first column head of 'The texts of the Mass at a glance' in the web reader"
+note = "The shared map table's first column head 'Element' is production vocabulary under editorial.md, 'Use the reader's words'. It carries into every proper study's web reader. It belongs to the shared format, not to this leaf, and synthesis review observed the same in the concise map table."

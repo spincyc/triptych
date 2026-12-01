@@ -1,5 +1,5 @@
 {
- "generation_commit": "f3dbe3f854c0a3132376f209443eb2c091d808b1",
+ "generation_commit": "bcc7dd5f0d7a155ec9123e202ee444532ef95c53",
  "readers": {
   "claude/articles/canon-law/clerical-celibacy-chastity-and-continence": {
    "canonical": "articles/canon-law/clerical-celibacy-chastity-and-continence",
@@ -4103,6 +4103,156 @@
    "source_format": "latex",
    "title": "First Sunday of Advent, Year B: A Concise Study of the Proper in the Roman Missal, Third Edition"
   },
+  "claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b": {
+   "canonical": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b",
+    "eligibility": "eligible",
+    "inspected": "2026-11-30",
+    "inspected_by": "Anthropic Claude (claude-opus-5-5): proper-study v20 run dcd652c81ff32c02 independent web-review iteration 0",
+    "inspection": "Reconverted the leaf with tools/web-edition and every converter fidelity audit and reproduced the reviewed bytes; aligned all 21,352 words of the authored sections, in main.tex order, against the Markdown and found all authored text present and in order; checked the 347 source italic spans against the rendered emphasis, the 41 Douay-Rheims verses of the seven English blocks against the tracked Challoner edition, the 11 H2 and 54 H3 headings against the source's sections and subsections, the three interpretations each with its own four-senses definition list, the seven blockquotes, the 12 proper-* appointed-text anchors, the four tables, the 11 contents links, the absence of TeX debris, unexpanded reader marks and model or run metadata, the revision stamp and the rights colophon; and rendered the article with the site's pinned Markdown pipeline inside the site layout template with site.css and the publication-reader CSS and JS in headless Chromium at 1280 and 390 px (conversion SHA-256 28fce44b1f639f542363c14385329121d7071dfc77db7d9c158baf5f6d4dee23). The sealed browser-products reader context, which refused mid-run and was built by hand for this leaf alone, the Generate PDF action, the deployed site, the synthesis and homily readers and all PDFs were outside this inspection.",
+    "record_type": "web-edition",
+    "reviewed": "2026-11-30",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/generation-metadata.tex",
+    "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/main.tex",
+    "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/proper-components.toml"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b",
+   "edition": "main",
+   "entrypoint": "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b",
+   "kind": "proper-postconciliar",
+   "provider": "claude",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Second Sunday of Advent, Year B: A Study of the Proper in the Roman Missal, Third Edition"
+  },
+  "claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b-homily": {
+   "canonical": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b-homily"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b",
+    "eligibility": "eligible",
+    "inspected": "2026-11-30",
+    "inspected_by": "Anthropic Claude (claude-opus-5-5): proper-study v20 run dcd652c81ff32c02 independent web-review iteration 0",
+    "inspection": "Reconverted the leaf with tools/web-edition and every converter fidelity audit and reproduced the reviewed bytes; aligned all 21,352 words of the authored sections, in main.tex order, against the Markdown and found all authored text present and in order; checked the 347 source italic spans against the rendered emphasis, the 41 Douay-Rheims verses of the seven English blocks against the tracked Challoner edition, the 11 H2 and 54 H3 headings against the source's sections and subsections, the three interpretations each with its own four-senses definition list, the seven blockquotes, the 12 proper-* appointed-text anchors, the four tables, the 11 contents links, the absence of TeX debris, unexpanded reader marks and model or run metadata, the revision stamp and the rights colophon; and rendered the article with the site's pinned Markdown pipeline inside the site layout template with site.css and the publication-reader CSS and JS in headless Chromium at 1280 and 390 px (conversion SHA-256 28fce44b1f639f542363c14385329121d7071dfc77db7d9c158baf5f6d4dee23). The sealed browser-products reader context, which refused mid-run and was built by hand for this leaf alone, the Generate PDF action, the deployed site, the synthesis and homily readers and all PDFs were outside this inspection.",
+    "record_type": "web-edition",
+    "reviewed": "2026-11-30",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/generation-metadata.tex",
+    "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/homily.tex",
+    "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/proper-components.toml"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b-homily",
+   "edition": "homily",
+   "entrypoint": "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/homily.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b-homily",
+   "kind": "proper-postconciliar",
+   "provider": "claude",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Second Sunday of Advent, Year B: Speak to the Heart of Jerusalem"
+  },
+  "claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b-synthesis": {
+   "canonical": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b-synthesis"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b",
+    "eligibility": "eligible",
+    "inspected": "2026-11-30",
+    "inspected_by": "Anthropic Claude (claude-opus-5-5): proper-study v20 run dcd652c81ff32c02 independent web-review iteration 0",
+    "inspection": "Reconverted the leaf with tools/web-edition and every converter fidelity audit and reproduced the reviewed bytes; aligned all 21,352 words of the authored sections, in main.tex order, against the Markdown and found all authored text present and in order; checked the 347 source italic spans against the rendered emphasis, the 41 Douay-Rheims verses of the seven English blocks against the tracked Challoner edition, the 11 H2 and 54 H3 headings against the source's sections and subsections, the three interpretations each with its own four-senses definition list, the seven blockquotes, the 12 proper-* appointed-text anchors, the four tables, the 11 contents links, the absence of TeX debris, unexpanded reader marks and model or run metadata, the revision stamp and the rights colophon; and rendered the article with the site's pinned Markdown pipeline inside the site layout template with site.css and the publication-reader CSS and JS in headless Chromium at 1280 and 390 px (conversion SHA-256 28fce44b1f639f542363c14385329121d7071dfc77db7d9c158baf5f6d4dee23). The sealed browser-products reader context, which refused mid-run and was built by hand for this leaf alone, the Generate PDF action, the deployed site, the synthesis and homily readers and all PDFs were outside this inspection.",
+    "record_type": "web-edition",
+    "reviewed": "2026-11-30",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/generation-metadata.tex",
+    "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/proper-components.toml",
+    "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/synthesis.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b-synthesis",
+   "edition": "synthesis",
+   "entrypoint": "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/synthesis.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b-synthesis",
+   "kind": "proper-postconciliar",
+   "provider": "claude",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Second Sunday of Advent, Year B: A Concise Study of the Proper in the Roman Missal, Third Edition"
+  },
   "claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s42-sixteenth-sunday-in-ordinary-time-year-a": {
    "canonical": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s42-sixteenth-sunday-in-ordinary-time-year-a",
    "command": [
@@ -8144,6 +8294,52 @@
    "source_format": "latex",
    "title": "Ontological Vertigo"
   },
+  "gpt/articles/faith/that-great-and-terrible-commerce": {
+   "canonical": "articles/faith/that-great-and-terrible-commerce",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/articles/faith/that-great-and-terrible-commerce"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "document": "articles/faith/that-great-and-terrible-commerce",
+    "eligibility": "eligible",
+    "record_type": "web-edition",
+    "reviewed": "2026-11-30",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/articles/faith/that-great-and-terrible-commerce/generation-metadata.tex",
+    "src/gpt/articles/faith/that-great-and-terrible-commerce/main.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/articles/faith/that-great-and-terrible-commerce",
+    "src/common"
+   ],
+   "document": "articles/faith/that-great-and-terrible-commerce",
+   "edition": "main",
+   "entrypoint": "src/gpt/articles/faith/that-great-and-terrible-commerce/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/articles/faith/that-great-and-terrible-commerce",
+   "kind": "article-faith",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "That Great and Terrible Commerce"
+  },
   "gpt/articles/faith/the-due-return": {
    "canonical": "articles/faith/the-due-return",
    "command": [
@@ -8189,6 +8385,52 @@
    "release_status": "alpha",
    "source_format": "latex",
    "title": "The Due Return"
+  },
+  "gpt/articles/faith/the-immaculate-conception-in-advent": {
+   "canonical": "articles/faith/the-immaculate-conception-in-advent",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/articles/faith/the-immaculate-conception-in-advent"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "document": "articles/faith/the-immaculate-conception-in-advent",
+    "eligibility": "eligible",
+    "record_type": "web-edition",
+    "reviewed": "2026-11-30",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/articles/faith/the-immaculate-conception-in-advent/generation-metadata.tex",
+    "src/gpt/articles/faith/the-immaculate-conception-in-advent/main.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/articles/faith/the-immaculate-conception-in-advent",
+    "src/common"
+   ],
+   "document": "articles/faith/the-immaculate-conception-in-advent",
+   "edition": "main",
+   "entrypoint": "src/gpt/articles/faith/the-immaculate-conception-in-advent/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/articles/faith/the-immaculate-conception-in-advent",
+   "kind": "article-faith",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "The Immaculate Conception in Advent"
   },
   "gpt/articles/faith/trustful-surrender-to-divine-providence": {
    "canonical": "articles/faith/trustful-surrender-to-divine-providence",
@@ -14525,6 +14767,156 @@
    "release_status": "alpha",
    "source_format": "latex",
    "title": "First Sunday of Advent, Year B: Concise study"
+  },
+  "gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b": {
+   "canonical": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b",
+    "eligibility": "eligible",
+    "inspected": "2026-11-30",
+    "inspected_by": "GPT, proper-study v20 run 7793bf5ebc463027, web-review iteration 0",
+    "inspection": "Compared the canonical conversion with the authored sections, 38 footnotes and their links, 12 appointed elements, 17 chronology rows, eight liturgical choices and the four senses of both interpretations. Inspected the rendered article in Chromium at widths of 390 and 1280 pixels. Markdown SHA-256 de6625a6bba573e53e7115a9d058bcd072163a20d3d80efa14054c50d544bb74.",
+    "record_type": "web-edition",
+    "reviewed": "2026-11-30",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/generation-metadata.tex",
+    "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/main.tex",
+    "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/proper-components.toml"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b",
+   "edition": "main",
+   "entrypoint": "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b",
+   "kind": "proper-postconciliar",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Second Sunday of Advent, Year B: The shepherd and the road through the desert"
+  },
+  "gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b-homily": {
+   "canonical": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b-homily"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b",
+    "eligibility": "eligible",
+    "inspected": "2026-11-30",
+    "inspected_by": "GPT, proper-study v20 run 7793bf5ebc463027, web-review iteration 0",
+    "inspection": "Compared the canonical conversion with the authored sections, 38 footnotes and their links, 12 appointed elements, 17 chronology rows, eight liturgical choices and the four senses of both interpretations. Inspected the rendered article in Chromium at widths of 390 and 1280 pixels. Markdown SHA-256 de6625a6bba573e53e7115a9d058bcd072163a20d3d80efa14054c50d544bb74.",
+    "record_type": "web-edition",
+    "reviewed": "2026-11-30",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/generation-metadata.tex",
+    "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/homily.tex",
+    "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/proper-components.toml"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b-homily",
+   "edition": "homily",
+   "entrypoint": "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/homily.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b-homily",
+   "kind": "proper-postconciliar",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Second Sunday of Advent, Year B: The time God gives us"
+  },
+  "gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b-synthesis": {
+   "canonical": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b-synthesis"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b",
+    "eligibility": "eligible",
+    "inspected": "2026-11-30",
+    "inspected_by": "GPT, proper-study v20 run 7793bf5ebc463027, web-review iteration 0",
+    "inspection": "Compared the canonical conversion with the authored sections, 38 footnotes and their links, 12 appointed elements, 17 chronology rows, eight liturgical choices and the four senses of both interpretations. Inspected the rendered article in Chromium at widths of 390 and 1280 pixels. Markdown SHA-256 de6625a6bba573e53e7115a9d058bcd072163a20d3d80efa14054c50d544bb74.",
+    "record_type": "web-edition",
+    "reviewed": "2026-11-30",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/generation-metadata.tex",
+    "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/proper-components.toml",
+    "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/synthesis.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b-synthesis",
+   "edition": "synthesis",
+   "entrypoint": "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/synthesis.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b-synthesis",
+   "kind": "proper-postconciliar",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Second Sunday of Advent, Year B: Concise study"
   },
   "gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s26-most-holy-trinity-year-a": {
    "canonical": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s26-most-holy-trinity-year-a",
