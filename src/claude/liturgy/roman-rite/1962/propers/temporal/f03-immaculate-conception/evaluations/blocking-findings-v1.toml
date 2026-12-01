@@ -49,13 +49,13 @@ provider = "claude"
 run_id = "fd80daa91a9048d8"
 workflow = "proper-study"
 workflow_version = 20
-stage = "homily-review"
-iteration = 1
+stage = "web-review"
+iteration = 0
 disposition = "PASS"
 standing = 0
 accepted_count = 0
-advisory_count = 17
-observation_count = 7
+advisory_count = 18
+observation_count = 9
 
 [[stages]]
 stage = "homily-review"
@@ -104,6 +104,18 @@ standing = 0
 accepted_count = 0
 advisory_count = 5
 observation_count = 1
+
+[[stages]]
+stage = "web-review"
+iteration = 0
+disposition = "PASS"
+run_id = "fd80daa91a9048d8"
+workflow = "proper-study"
+workflow_version = 20
+standing = 0
+accepted_count = 0
+advisory_count = 1
+observation_count = 2
 
 [[advisories]]
 stage = "homily-review"
@@ -241,6 +253,14 @@ location = "sections/concise/10-commentary.tex lines 361-370 ('What the prayers 
 problem = "About forty lines after the petitions subsection, the moral paragraph of the closing comparison states the first two interpretations' moral senses again in nearly the same words. For the first interpretation, both places give cleansing by the death that preserved her and the confession of mercy Jerome hears in the Magnificat (361-364 and 404-407). For the second, both give preparing the Son's ways and watching at Wisdom's gates (366-370 and 407-408). The third interpretation's moral sense in the comparison is new (the robe and the growth towards the bridegroom's beauty). The editorial standard asks that a closing comparison compare and not re-argue. The repetition is two sentences in a required four-sense comparison, so it is advisory."
 required_result = "Let one place carry each moral sense and let the other point to it. One way is to keep the petitions subsection and reduce the moral paragraph to the comparison itself: 'Their moral senses ask different things of those who pray: in the first, to confess that all they have is mercy and to ask to be made clean; in the second, the preparing and watching of Advent; in the third, to keep the baptismal robe, Christ himself in Jerome's and Cyril's words, and to grow from the bride's adornment towards the bridegroom's beauty.' Another way is to fold the first two petition paragraphs into the moral paragraph and cut them from the subsection."
 
+[[advisories]]
+stage = "web-review"
+id = "WEB-001"
+severity = "advisory"
+location = "sections/05-appointed-texts.tex lines 111 and 120 (Lesson: 'terra fíeret'; 'cum fíliis hóminum. Nunc ergo, fílii'), rendered at web Markdown line 93; propers/verified.md lines 226 and 235; sections/90-apparatus.tex line 31 ('Every Latin form is the 1962 page's')"
+problem = "The study review left advisory STU-008 open because the facsimile page image was not held. I read the CMAA facsimile myself (whole-file SHA-256 648fdb8fe830ed65a08aa4a95de6f94424c533ddf2398c8fc26b18735fd3518a, the registered cmaa-facsimile-pdf) at 400 dpi, PDF p. 518 (printed p. 437) and p. 519 (printed p. 438). The page sets 'terra fieret', 'cum filiis hóminum' and 'Nunc ergo, filii' with the fi ligature, which cannot carry an accent. The study restores the accent in all three words and does so consistently (fíeret, fíliis, fílii). propers/verified.md states that every Latin form, 'accents, ligatures', is the page's. Yet it records fíeret with the accent (line 226) and filiis and filii without it (line 235). The text-control record therefore contradicts itself, and it differs from the published Lesson at two words. The web conversion reproduces the study exactly. The Latin a reader sees is correct and conventionally accented, so no reader is misled."
+required_result = "Make propers/verified.md and the study's Lesson agree, using one convention for accents that the fi ligature cannot show, and state that convention once in verified.md's provenance. Either (a) keep the study's fíeret, fíliis and fílii, change verified.md line 235 to 'cum fíliis hóminum. Nunc ergo, fílii', and record that an accent hidden by the fi ligature is restored; or (b) print 'fieret', 'filiis' and 'filii' unaccented in both the study (lines 111 and 120) and verified.md (line 226)."
+
 [[observations]]
 stage = "research-review"
 location = "research/scope.md 4.0, 4.5, 6.4, 7 item 6, 8, 9 and 13; research/interpretations.md Reading C and section 6; research/source-bindings.toml binding 61"
@@ -275,3 +295,13 @@ note = "The governing 1962 facsimile is still registered as storage = remote wit
 stage = "synthesis-review"
 location = "generated/scriptural-date-location-page.tex (concise page 2), with research/chronology-table.tex and research/chronology-annotations.tex"
 note = "Lookup made on the generated table. Introit, Is 61:10: the sixth passage in canonical order. One row gives the traditional attribution (Isaias; Judah and Jerusalem; B.C. 740-701) and the next gives the composition of Isaiah 56-66 ('After the Babylonian exile'), so occurrence, place and date can be paired. Gradual, Jdt 13:23 and 15:10: only 'Composition: The Book of Judith, c. B.C. 100'; the narrated blessings by Ozias and by Joachim have no event or place row. Gospel, Lk 1:26-28: 'Narrated event' with no event or place named, and 'Date unresolved'; the composition of Luke is disputed (c. A.D. 70). Lesson, Prov 8:22-35, and Alleluia, Cant 4:7: final formation only, with no row for the traditional attribution the 1962 profile asks to foreground. Communion: no row, and the concise Chronology paragraph now says why (SYN-004 cleared). Passages can be found in canonical order and their composition dates pair cleanly, but for the narrated passages a reader cannot pair the occurrence with a place or date. These are gaps in the shared corpus and projection, not synthesis defects."
+
+[[observations]]
+stage = "web-review"
+location = "generated/scriptural-date-location.tex, subsection 'Evidence for each date' (web Markdown lines 556-590): its introductory sentence, the Gospel's narrated-event item, and the source labels"
+note = "The generated appendix shows the reader repository and research-status vocabulary: 'how the corpus weighs each answer', 'A subject the corpus does not date', 'No date: the chronology corpus has not yet dated this (research pending)', 'Catholic critical chronology' and 'USCCB web state (2026)'. Under the contract the document type writes this text and no stage of the run writes or reviews it as prose, so no admitted repair owner can change it. editorial.md, 'Use the reader's words', reaches it, but no lane's criteria do. That is a missing criterion for the wording of scripts/document_projections/scriptural_date_location.py."
+
+[[observations]]
+stage = "web-review"
+location = "workflows/fragments/proper-study/web-review.md ('Use the existing web-rendering preview when needed')"
+note = "I found no repository command that renders a single build/web reader page before installation, and `tools/web-edition check --leaf claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception` refuses with 'publication has no alpha or hold disposition'. This review built its own preview from scripts/_markdown_render.render_markdown, the site's table post-processing and scripts/_web_reader_markup.expand under the site stylesheets. A named pre-install preview command would make this step repeatable."
