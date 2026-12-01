@@ -11,7 +11,8 @@ Last reconciled: 2026-12-01.
 
 <!-- promised-deliverable: septuagint-source-cross-index-2026-12-01 -->
 
-The [book index](docs/septuagint-index.md) covers 57 Swete Greek texts and
+**Complete locally on `feature/catena`.** The [book index](docs/septuagint-index.md)
+covers 57 Swete Greek texts and
 53 Brenton English books. All 30,094 Greek rows and 42 Enoch page notes can
 be reproduced from the 57 retained First1KGreek TEI files. The earlier
 Swete Ecclesiastes survives in the project's history. The identifiers preserve
@@ -29,6 +30,14 @@ on Obadiah 1:17 and 1:21 are now in the Catena. Augustine also invokes
 Colossians 1:13. The result is 2,252 held fragments, with 19 Old Testament
 books and 13 New Testament books represented. The indexed count for every
 book includes every reviewed extent and deduplicates each passage ID.
+
+The full source gate and all 15 Septuagint-specific regression tests passed.
+Two independent browser builds agreed across 31,657 files in 13 products.
+All 2,904 Catena reader files matched the release hashes and sizes. The two
+new bodies matched their original source segments and appeared only at their
+reviewed verses. The final corpus and reader checks passed across 89,469
+files and 61,643 source records. The final release check found zero stale
+bindings.
 
 ## Catena sourcing, cross-references and reader navigation, 30 November 2026
 
