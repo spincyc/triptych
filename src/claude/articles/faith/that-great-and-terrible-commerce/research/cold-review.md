@@ -253,3 +253,74 @@ Paths are relative to the leaf; line numbers are those of the working tree after
 - CR2-012 — repaired: (a) as-of now reads "stated as of 30 November 2026, in the texts published by the Holy See" (90:25); (b) a body referral to the competent authority or a qualified canonist follows the penalty (70:33); (c) *Mos iugiter* (AAS 83 (1991) 443–446, arts. 2 and 7 a), new passage on the registered Holy See PDF) and the 2025 Dicastery for the Clergy decree (Italian vatican.va PDF, new work, edition, artifact and passage; preamble and arts. 1 and 6) are read, bound and set out (70:29, 90:19, 90:25); (d) the heading is "Legal Scope and Currentness" (90:23).
 - CR2-013 — repaired: from the hash-identical 2002 PDF, 60:17 shows the 2002 Missal keeping the Christmas Night, Easter Thursday and Easter (now Easter V) prayers, with their variants; 60:19 adds the *Suscipe … commercia gloriosa* (29 December, Christmastide weekdays, Twentieth Sunday per annum) as the 2002 recasting of the Leonine *Exercemus … gloriosa commercia*, quoted from Feltoe 1896, p. 10 (verified public-domain passage, re-read); the 2002 text is cited only by shared words, with no ICEL English, and the Leonine prayer is described, not translated; Limits adjusted (90:33).
 - CR2-014 — repaired: the books are named once, at their first mention, distinguishing the Tours printing of 1922 (quoted) from the typical edition of 1962 ("a later edition with its own rubrics", places given in the notes) (00:17); the text elsewhere reads "the older Missal" (10:23, 30:3, 60:11) or names the Mass (50:3); "reissued" is gone.
+
+## Third review
+
+2026-11-30 · independent blind reader · reviewed commit d27ab0ee47
+
+Disposition: CHANGES_REQUIRED. Round-two items: 15 verified, 0 not verified.
+New findings: 1 blocking, 7 revise.
+
+Paths are relative to the leaf; line numbers are those of the reviewed commit.
+Axes are numbered as above.
+
+### Round-two items
+
+- CR-006 verified: 10:7 grades the *Catechism* in a clause ("teaching every Catholic"); "What the Church Teaches" ends on the *Catechism*'s words (30:23); Thomas is introduced by date (30:27); "orders" is gone (30:31); the appendix row is rewritten (90:18).
+- CR2-001 verified: the ICEL antiphon is gone. 85:9 quotes only the *Catechism*'s own sentence and cites the Liturgy of the Hours by locus. No other approved liturgical English is printed anywhere in the leaf.
+- CR2-002 verified: Trent's clause is quoted once (30:23); 40:45 names the Council in a clause; 85:5 has no recap.
+- CR2-003 verified: 10:7 names Scripture, two Greek Fathers and the Angelic Doctor, and the paragraph ends on grace and adoption.
+- CR2-004 verified: 70:7 ends on Leo's words.
+- CR2-005 verified: the paraphrase is cut, and Knöll's Latin at 60:25 matches CSEL 33, p. 279.
+- CR2-006 verified: the restatement at 80:19 is cut.
+- CR2-007 verified: Gregory's silence ends the subsection (40:22).
+- CR2-008 verified: a single transitional sentence stands at 50:5.
+- CR2-009 verified: no "join" metaphor remains in the body, and the "names what passes" frame is gone (00:15, 20:21). Augustine's quoted words carry everything in the cut 20:23 restatement.
+- CR2-010 verified: 90:9 gives the bounded result in a book's terms, and "gloss" is gone from 90:29.
+- CR2-011 verified: both sentences are gone from 90:33, and the misprint stays in the 70:3 endnote.
+- CR2-012 verified: (a) 90:25; (b) the referral at 70:33; (c) both decrees were read at source, bound and set out (70:29, 90:19, 90:25), though one body sentence on the 2025 decree needs correcting (CR3-002); (d) the heading at 90:23.
+- CR2-013 verified: the 2002 prayers and the Leonine source stand at 60:17–19, in Latin only, and the limits are adjusted. The Christmastide placement in the note is wrong (CR3-001), and Preface III of the Nativity is still missing (CR3-004).
+- CR2-014 verified: the books are distinguished at first mention, and "the older Missal" or the named Mass follows (10:23, 30:3, 50:3, 60:11). The first-mention sentence narrates method (CR3-003).
+
+### New findings
+
+| ID | File:line | Axis | Grade | Defect | Repair direction |
+| --- | --- | --- | --- | --- | --- |
+| CR3-001 | sections/60-through-these-holy-dealings.tex:19; sections/99-references.tex:24 | 5 | blocking | The endnote places *Suscipe, Domine, munera nostra, quibus exercentur commercia gloriosa* on "weekdays of Christmastide before the Epiphany". The 2002 Missal sets it as the prayer over the offerings in four places: on 29 December; at the Monday and Thursday Masses of the Christmastide weekdays (*In feriis temporis Nativitatis*, 2 January to the Saturday before the Baptism of the Lord), which serve both before and after the Epiphany with only the collect changed; and on the Twentieth Sunday per annum. The body ("on weekdays of Christmastide") and the References ("weekdays of Christmastide") imply every weekday. | Give the places as the Missal sets them: 29 December; Monday and Thursday of the Christmastide weekdays, before and after the Epiphany; the Twentieth Sunday in Ordinary Time. Correct the body, the note and the References together. |
+| CR3-002 | sections/70-thirty-pieces-of-silver.tex:29 | 6, 5 | revise | "They allow collective intentions only where the bishops of a province so decree, and where the bishops have made no such provision, *Mos iugiter* remains in force." *Mos iugiter*, described two sentences earlier, itself allows collective intentions, so "only" contradicts the second clause. In the 2025 decree, art. 1 § 1 lets the provincial council or meeting of bishops permit collective intentions by decree. Its "only" (*qualora – e soltanto qualora*) governs the informed, free consent of every giver, which § 2 says is never presumed. Art. 6 keeps *Mos iugiter* where the province has decreed nothing. The appendix (90:25) states art. 6 correctly. | Say that the 2025 norms let the bishops of a province permit collective intentions by decree, always with the informed and free consent of every giver, and that *Mos iugiter* still governs where they have decreed nothing. |
+| CR3-003 | sections/00-the-dealing-here.tex:17; sections/90-scope-method-qualifications.tex:15, 25 | 1, 4 | revise | The CR2-014 repair put method narration into the opening of the body: "This article quotes that Missal from the Tours printing of 1922, and its notes give, where it was seen, the place of each prayer in the typical edition of 1962, a later edition with its own rubrics." "Where it was seen" reports the research's inspection state. The appendix repeats the formula: "given where seen in that book" at 90:15; "can. 848 was read", "read in the *Acta*" and "read in the Italian text" at 90:25. | Cut the body sentence, since the appendix row at 90:15 already names the editions. If the opening must tell the two books apart, do it in a clause in the reader's terms. In the appendix, name the texts used without "seen" or "read". |
+| CR3-004 | sections/60-through-these-holy-dealings.tex:17–19; sections/90-scope-method-qualifications.tex:33 | 4, 8 | revise | Missed moment. The 2002 Missal has a preface named for the article's subject: Preface III of the Nativity, *De commercio in Incarnatione Verbi*. It is said at Christmas, through the octave and on the Christmastide weekdays: *Per quem hodie commercium nostrae reparationis effulsit, quia, dum nostra fragilitas a tuo Verbo suscipitur, humana mortalitas non solum in perpetuum transit honorem, sed nos quoque, mirando consortio, reddit aeternos*. It is the antiphon's exchange in the present Missal's own words, yet section 60 presents the 2002 *commercium* prayers without it. The limits sentence ("does not survey every use") covers the minor uses, not this one. | Add the preface to section 60 in brief Latin, cited by its title and opening words and without the approved English, and bind it. |
+| CR3-005 | sections/90-scope-method-qualifications.tex:17 | 5, 8 | revise | The Fathers row says "Latin of Leo and Augustine from Migne where the wording matters". But the Latin of *Confessions* X.43.70 is Knöll's (CSEL 33), as 60:25, the References and the rights paragraph (90:29) all say. | Add Knöll to the row, for example: "Augustine from Migne and, for the *Confessions*, from Knöll's edition". |
+| CR3-006 | sections/70-thirty-pieces-of-silver.tex:29 | 1, 4 | revise | Both new endnotes, the one to *Mos iugiter* and the one to the 2025 decree, end "The English is the article's own." The appendix (90:29) records the same, and the article otherwise records its renderings only there (CR-022). Authorship is now stated three times. | Cut the two endnote sentences and let the appendix record stand. |
+| CR3-007 | sections/70-thirty-pieces-of-silver.tex:17; sections/90-scope-method-qualifications.tex:29 | 5 | revise | "*Pecunia tua tecum sit in perditionem*, 'Thy money be with thee unto perdition.'" This English is not the Douay, quoted in the sentence before ("Keep thy money to thyself, to perish with thee"). The appendix (90:29) does not list it among the article's own renderings. The same words occur in the registered text of the *Nicene and Post-Nicene Fathers*, 2nd series, vol. 13, which the article does not cite for them. Its authorship is unrecorded. | Record it once in the appendix as the article's own literal rendering, or cite the translation it follows. |
+| CR3-008 | sections/40-to-whom-the-price.tex:37–49 | 8 | revise | Full treatment. The section follows the question of the payee from Gregory of Nyssa to Thomas but passes over Saint Anselm. Anselm's *Cur Deus homo* (Book I, chapter 7) denies the devil any just claim on man, and its account of the satisfaction owed to God is the one Thomas takes up. A Catholic reader who knows the usual history will look for him between Augustine and Thomas. | Name Anselm in a clause, quoted from a public-domain witness that is bound for the article. |
+
+### Verification counts
+
+- Round-two items: all 15 were checked against the change from 4314d137ce and against the text at d27ab0ee47. Result: 15 verified, 0 not verified.
+  - Every sentence removed in round two is one that an item named: the restatements, the ICEL antiphon, two RSV phrases, two appendix sentences, and the recap of Trent and Thomas. No other content was lost.
+- Web edition: generated and compared with the source.
+  - The source and the web edition both have 88 endnotes.
+  - The 12 sections, every heading, the table, the colophon and the revision line are present.
+  - A word-level comparison found no divergence.
+  - The web-edition declaration check passes.
+- Quotations: 167 quoted fragments in all.
+  - 122 matched the registered witnesses by machine comparison.
+  - The rest were read at their loci: the article's own renderings, the Holy See's online texts, and quotations split across lines.
+- New material checked at source. Each downloaded witness was matched to its registered hash before it was read.
+  - *Mos iugiter*, arts. 2 and 7, in AAS 83 (1991), pp. 443–446.
+  - The 2025 decree, in the Italian text: the preamble, arts. 1, 2, 3 and 6, and the approval clause.
+  - The *Missale Romanum* of 2002:
+    - Christmas Night and 29 December;
+    - the Christmastide weekdays;
+    - Thursday within the Octave of Easter and the weekdays of Eastertide;
+    - the Fifth Sunday of Easter and the Twentieth Sunday per annum;
+    - Preface III of the Nativity.
+  - Feltoe, pp. 10 and 161.
+  - Knöll, CSEL 33, p. 279.
+  - Pustet's Latin and Bute's English of the Octave antiphon.
+  - *Catechism* 526 and 2122, and cann. 848 and 945–947.
+- Restricted text: no ICEL or other approved English of the present Missal or the Liturgy of the Hours is printed. The 2002 prayers appear in Latin only, and the Leonine prayer is described, not translated.
+- Not reached: no witness of Anselm is bound. CR3-008 rests on the section's own scope.
+
+### Remediation
