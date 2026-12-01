@@ -1,5 +1,5 @@
 {
- "generation_commit": "6fbff511ccdf0ec74ca02f5bb55fe7e8c1455012",
+ "generation_commit": "a316a742a2efcbc80f6ea3776da2bf0f52705cc5",
  "readers": {
   "claude/articles/canon-law/clerical-celibacy-chastity-and-continence": {
    "canonical": "articles/canon-law/clerical-celibacy-chastity-and-continence",
@@ -11957,6 +11957,156 @@
    "release_status": "alpha",
    "source_format": "latex",
    "title": "Second Sunday of Advent: The Answer John Receives"
+  },
+  "gpt/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent": {
+   "canonical": "liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "document": "liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent",
+    "eligibility": "eligible",
+    "inspected": "2026-12-01",
+    "inspected_by": "gpt, proper-study v20 run ee78737ed037f9e7, web-review iteration 0",
+    "inspection": "Compared the site-rendered article with 189 authored TeX section lines in order and checked 46 notes, eleven bilingual appointments, both interpretations and their four senses, two tables and all 103 internal link targets. The review covered article HTML. Conversion SHA-256 9670501d217b4f64e419551d36cebc5d5efd430dffc607cb49155dfce01e3768.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-01",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/generation-metadata.tex",
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/main.tex",
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/proper-components.toml"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent",
+   "edition": "main",
+   "entrypoint": "src/gpt/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent",
+   "kind": "proper-1962",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Third Sunday of Advent: The Lord Who Stands Among You"
+  },
+  "gpt/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent-homily": {
+   "canonical": "liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent-homily"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "document": "liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent",
+    "eligibility": "eligible",
+    "inspected": "2026-12-01",
+    "inspected_by": "gpt, proper-study v20 run ee78737ed037f9e7, web-review iteration 0",
+    "inspection": "Compared the site-rendered article with 189 authored TeX section lines in order and checked 46 notes, eleven bilingual appointments, both interpretations and their four senses, two tables and all 103 internal link targets. The review covered article HTML. Conversion SHA-256 9670501d217b4f64e419551d36cebc5d5efd430dffc607cb49155dfce01e3768.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-01",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/generation-metadata.tex",
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/homily.tex",
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/proper-components.toml"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent-homily",
+   "edition": "homily",
+   "entrypoint": "src/gpt/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/homily.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent-homily",
+   "kind": "proper-1962",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Third Sunday of Advent: Drawing Near to the Judge"
+  },
+  "gpt/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent-synthesis": {
+   "canonical": "liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent-synthesis"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "document": "liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent",
+    "eligibility": "eligible",
+    "inspected": "2026-12-01",
+    "inspected_by": "gpt, proper-study v20 run ee78737ed037f9e7, web-review iteration 0",
+    "inspection": "Compared the site-rendered article with 189 authored TeX section lines in order and checked 46 notes, eleven bilingual appointments, both interpretations and their four senses, two tables and all 103 internal link targets. The review covered article HTML. Conversion SHA-256 9670501d217b4f64e419551d36cebc5d5efd430dffc607cb49155dfce01e3768.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-01",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/generation-metadata.tex",
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/proper-components.toml",
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/synthesis.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent-synthesis",
+   "edition": "synthesis",
+   "entrypoint": "src/gpt/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/synthesis.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent-synthesis",
+   "kind": "proper-1962",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Third Sunday of Advent: One Stands Among You"
   },
   "gpt/liturgy/roman-rite/1962/propers/temporal/39-trinity-sunday": {
    "canonical": "liturgy/roman-rite/1962/propers/temporal/39-trinity-sunday",
