@@ -50,30 +50,29 @@ run_id = "ee78737ed037f9e7"
 workflow = "proper-study"
 workflow_version = 20
 stage = "research-review"
-iteration = 1
-disposition = "CHANGES_REQUIRED"
-standing = 1
+iteration = 2
+disposition = "PASS"
+standing = 0
 accepted_count = 0
-advisory_count = 0
+advisory_count = 1
 observation_count = 0
 
 [[stages]]
 stage = "research-review"
-iteration = 1
-disposition = "CHANGES_REQUIRED"
+iteration = 2
+disposition = "PASS"
 run_id = "ee78737ed037f9e7"
 workflow = "proper-study"
 workflow_version = 20
-standing = 1
+standing = 0
 accepted_count = 0
-advisory_count = 0
+advisory_count = 1
 observation_count = 0
 
-[[findings]]
+[[advisories]]
 stage = "research-review"
-id = "RES-CITY-OF-GOD-X6-CREDIT"
-severity = "blocking"
-location = "research/source-dispositions.toml:357–367, augustine-city-of-god-sacrifice"
-problem = "The sole missing criterion says the CCEL volume lacks an edition-specific credit identifying the translator of Book X. The bound NPNF I.2 text (ccel-text-5c973fed) credits Marcus Dods at line 63. At lines 186–213 Dods explains his responsibility and Schaff describes his reproduction of the Edinburgh translation. Lines 586–592 explicitly assign the other translators’ books to George Wilson (IV, XVII, XVIII) and J. J. Smith (V–VIII). Book X thus falls to Dods. The registered Edinburgh dods-1871 edition also states this allocation, and its existing 10.5-6 passage identifies the chapter at its exact independent controller. The recorded ground incorrectly withholds a public-domain witness used for the Secret in both readings."
-required_result = "Credit Marcus Dods for Book X on the evidence in the bound CCEL artifact. Verify the excerpt at X.6 and reconcile the CCEL constituent, the existing Edinburgh 10.5–6 record and its separate Hoffmann Latin parallel. Record the proper admission for the checked witness and its actual scriptural reach, or identify a different, demonstrated outstanding criterion if the admission checks still fail. Preserve the distinct controllers and the study’s Eucharistic use of the chapter."
-repair_target = "research"
+id = "RES-LASANCE-RANK"
+severity = "advisory"
+location = "research/scope.md, Governing Mass and edition, pp. 110–113 of Lasance/Walsh"
+problem = "Lasance p. 110, digital leaf 111, heads the Mass “Sunday of the Second Class.” The research identifies the 1962 first-class rank correctly and notes the older additional prayers, but leaves this difference in the handmissal heading implicit."
+required_result = "When describing the older handmissal’s rubrics, give its second-class heading beside the first-class heading on p. 4 of the 1962 Missal. Keep the 1962 rank as the basis for precedence on 13 December."

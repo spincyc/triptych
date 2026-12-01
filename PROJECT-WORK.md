@@ -27,7 +27,9 @@ differences, and documents St Anthony’s standing from Pius XII’s apostolic
 letter. A second reviewer confirmed the appointments and both readings,
 and identified Marcus Dods as translator of Augustine’s *City of God* X.6.
 The revised research compares the English and Latin witnesses and identifies
-the verses of Romans 12 Augustine quotes.
+the verses of Romans 12 Augustine quotes. The third independent reviewer
+accepted the research, including the distinction between the 1962 rank and
+the usage of the earlier handmissal. The expansive study is in preparation.
 
 ## Claude postconciliar Second Sunday of Advent, Year B, 2026-12-06
 
