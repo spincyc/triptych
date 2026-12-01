@@ -7,6 +7,56 @@ handoff, and before reporting completion. “Published,” “built,” “commi
 
 Last reconciled: 2026-11-30.
 
+## Claude postconciliar Advent II Year B correction, 2026-11-30
+
+<!-- promised-deliverable: claude-pc-s02-correction-2026-11-30 -->
+
+**In progress: authorized.** On 2026-11-30, after the Claude postconciliar
+Second Sunday of Advent, Year B was published, the maintainer decided to
+correct it now as a reviewed revision and publish it to `main`. In scope:
+- every reader-facing standing advisory: the Gregory source credit in both
+  studies' References (a Latin Wikisource text called "the Migne printing"),
+  STU-017 to STU-021, SYN-006 to SYN-008 and HOM-010;
+- retiring this production's claimless chronology event
+  `life-of-christ.preaching-of-john-the-baptist` and its Mark 1:4-8 binding,
+  which GPT's dated `life-of-christ.john-begins-preaching` covers;
+- the advent-2 antiphon citations in `src/sources/calendars/postconciliar/propers.yaml`,
+  from the run's own reading of the Missal;
+- the PL 24 containment entry (Origen's homilies, col. 935; the Appendicula,
+  col. 973).
+
+Widening the locus pattern of Bede's *In Marci evangelium expositio* was also
+asked for. A work record's edit moves the source fingerprint that 15 reviewed
+bindings pin: 6 Claude leaves, 7 GPT and 2 Gemini. Each moved fingerprint is a
+review obligation for its leaf. The maintainer decided to do it for the Claude
+leaves only, after this correction ships, as separate commits held back from
+`main` until the GPT and Gemini owners repin theirs. It is tracked below.
+
+A fresh author makes contained edits; a separate fresh reviewer checks every
+changed sentence and record. The sealed research records stay as they are.
+The date-appendix generator, the shared format, the document class and the
+homily word-count preflight stay with their owners.
+
+## Bede In Marci locus pattern, Claude repins, 2026-11-30
+
+<!-- promised-deliverable: claude-bede-in-marci-locus-pattern-2026-11-30 -->
+
+**Open: waits on the Advent II correction.** The record
+`work.bede.in-marci-evangelium-expositio` admits only Mark 10 loci, so no
+passage on Mark 1:1-8 can be registered. The proposed widening admits books
+I-IV, Mark 1-16, verses 1-72 and same-chapter ranges, and still matches every
+existing passage and binding. Any edit to the record moves the source
+fingerprint that 15 reviewed bindings pin:
+- Claude: 1962 `66`, `67` and `68`; postconciliar pc-s01 Year B, pc-s02 Year B
+  and pc-s55 Year A;
+- GPT: 1962 `66`, `67` and `68`; pc-s01 Year B, pc-s02 Year B and pc-s55
+  Year A (two bindings);
+- Gemini: pc-s01 Year B and the sacraments study.
+
+The maintainer decided on 2026-11-30 to widen it and have the Claude bindings
+reviewed and repinned, as commits held on the Claude branch until the GPT and
+Gemini owners repin theirs, since `make check-source-graph` is a deploy gate.
+
 ## Claude postconciliar Second Sunday of Advent, Year B, 2026-12-06
 
 <!-- promised-deliverable: claude-pc-s02-advent-year-b-2026-12-06 -->
