@@ -49,12 +49,12 @@ provider = "gpt"
 run_id = "ee78737ed037f9e7"
 workflow = "proper-study"
 workflow_version = 20
-stage = "study-review"
-iteration = 1
-disposition = "PASS"
-standing = 0
+stage = "synthesis-review"
+iteration = 0
+disposition = "CHANGES_REQUIRED"
+standing = 2
 accepted_count = 0
-advisory_count = 2
+advisory_count = 3
 observation_count = 0
 
 [[stages]]
@@ -81,6 +81,36 @@ accepted_count = 0
 advisory_count = 1
 observation_count = 0
 
+[[stages]]
+stage = "synthesis-review"
+iteration = 0
+disposition = "CHANGES_REQUIRED"
+run_id = "ee78737ed037f9e7"
+workflow = "proper-study"
+workflow_version = 20
+standing = 2
+accepted_count = 0
+advisory_count = 1
+observation_count = 0
+
+[[findings]]
+stage = "synthesis-review"
+id = "SYN-001"
+severity = "blocking"
+location = "sections/concise/04-themes.tex:11, closing sentence on the injured man and Paul. Compare sections/concise/10-commentary.tex:15 and the appointed Phil 4:4–7."
+problem = "The opening says Paul tells the injured man to whom he will answer for his own conduct. Paul names the Lord’s nearness and tells the Philippians to address their petitions to God. Chrysostom, Homily XIV on 4:5–6, infers judgment from that nearness and says it is the prosperous opponents who will give account. Compression both assigns the inference to Paul and changes the person whose accountability consoles the sufferer. The detailed commentary credits Chrysostom correctly."
+required_result = "Give the two voices and the parties their respective parts in the opening. For example, “Paul tells the injured man he can bring his hurt before God. Chrysostom hears in the Lord’s nearness a promise that those who wrong him will answer to the Judge.”"
+repair_target = "synthesis"
+
+[[findings]]
+stage = "synthesis-review"
+id = "SYN-002"
+severity = "blocking"
+location = "sections/concise/04-themes.tex:24 and sections/concise/10-commentary.tex:59, on the pronouns of Is 35:4 and the hope of judgment at Communion."
+problem = "The opening sets an unqualified “In Isaiah” against the antiphon, and the later comparison adds “How that form entered the chant is unknown.” The expansive study, sections/20-commentary.tex:77, specifies the Clementine and Challoner second person and documents the first person in Justin and Irenaeus. Those two early witnesses also retain recompense, which the antiphon omits. They establish an early biblical parallel. They cannot establish the state of all knowledge of the chant’s transmission. Dropping the recompense qualification matters here because the next application concerns redress for an injury."
+required_result = "Identify the second-person Bible witness at its first comparison. Replace the unsupported history sentence with the textual distinction the reader needs. For example, “In Challoner’s Isaiah the fearful hear ‘your God’ and ‘save you.’” Later, “Justin and Irenaeus also say ‘our God’ and ‘save us.’ Both speak of recompense. The Communion chant sings the promise of rescue.” The injured worshipper may then hear the promise in light of the Judge Chrysostom discerned in the Epistle."
+repair_target = "synthesis"
+
 [[advisories]]
 stage = "research-review"
 id = "RES-LASANCE-RANK"
@@ -96,3 +126,11 @@ severity = "advisory"
 location = "sections/20-commentary.tex:55, ‘In his love for the people of this land’"
 problem = "After the preceding paragraph names Jacob’s descendants and their return to their land, ‘the people of this land’ can sound as though Bellarmine means the inhabitants of Israel alone. In his first explanation of Psalm 84 he identifies the land as the earth God gave mankind to inhabit and expressly includes the nations grafted into Israel when he explains ‘Jacob’. His sequence from God’s decree to bodily resurrection is otherwise accurately presented."
 required_result = "If revisiting this paragraph, make Bellarmine’s own scope explicit. For example, ‘Bellarmine understands the blessed land here as the earth God gave mankind. Out of love for its people the Father determined to send his Son.’"
+
+[[advisories]]
+stage = "synthesis-review"
+id = "SYN-003"
+severity = "advisory"
+location = "sections/concise/10-commentary.tex:21, final two sentences on Evodia and Syntyche."
+problem = "The paragraph moves from Paul’s unnamed colleague to “One person may speak to another and so help the two women who once worked with him.” The reader has to decide whether “him” is Paul or this new speaker. Phil 4:3 explicitly says the women laboured with Paul."
+required_result = "Keep the historical actors named through the application, for example, “Paul asks his colleague to help the women who worked alongside him. The colleague can speak to them and pray for the concord he cannot give them.”"
