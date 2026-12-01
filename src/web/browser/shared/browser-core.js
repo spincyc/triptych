@@ -3329,7 +3329,7 @@ window.Triptych = (function () {
     },
     'edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925': {
       label: 'Daily Missal with Vespers (Saint André/Lohmann; early version dated to 1925 by its catalogue)',
-      qualification: 'Historical translation; not official 1962 or modern postconciliar English. Its prayer translator is unnamed. Wording and recension may differ from the selected Missal.'
+      qualification: 'Historical English from the Saint Andrew hand missal. Its translator is unnamed, and its wording follows that printing.'
     },
     'edition.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861': {
       label: 'The Roman Missal for the Laity (Cummiskey, 1861)',
