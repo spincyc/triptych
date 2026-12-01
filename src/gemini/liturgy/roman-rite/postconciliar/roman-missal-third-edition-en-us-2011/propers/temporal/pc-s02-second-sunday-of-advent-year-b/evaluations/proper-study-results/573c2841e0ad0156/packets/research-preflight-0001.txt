@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v20
+WORKFLOW_DIGEST: 81d5ea24d5b46f918fcf703ca2c7f13dd9b7154fa34b674219fac23785449f64
+RUN_ID: 573c2841e0ad0156
+COMMIT: 54efa3298667920f0a232c4ecc542e2b9e4b7f57
+STAGE: research-preflight
+ITERATION: 1
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"2026-12-06","proper":"liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b","provider":"gemini","research_handoff":"none"}
+DOCUMENT_ROOT: src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"RES-006","location":"src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/registry/occurrences-2026.md:45,63","problem":"Although the 2026-12-06 calendar resolution (Year B, Weekday Cycle I, St. Nicholas omitted under NUALC 59-60) is accurate, lines 45 and 63 of the sealed registry dependency still retain pre-research resolve-context status placeholders ('collation to be completed/verified in research'; 'remains open for research if online access is available...'), unlike the closed offline research wording used for the 2026-11-29 entry directly above it (lines 18, 37).","required_result":"Update lines 45 and 63 of occurrences-2026.md to state completed offline research bounds (matching the 2026-11-29 entry), keeping direct inspection of the 2027cal.pdf 6 December day entry and live 120626.cfm page recorded as open offline boundaries.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

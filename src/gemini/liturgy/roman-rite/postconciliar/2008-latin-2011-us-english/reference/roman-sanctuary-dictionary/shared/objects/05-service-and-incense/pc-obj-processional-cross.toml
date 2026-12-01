@@ -1,0 +1,76 @@
+schema_version = 1
+id = "pc-obj-processional-cross"
+category = "service-and-incense"
+sort_order = 501
+plate_id = "pc-plt-06-service"
+composition_plate_ids = ["pc-plt-01-sanctuary"]
+plate_position = "Top right, bearing sculpted figure of Christ crucified on a staff (Plate VI); altar cross at center (Plate I)"
+preferred_english_name = "Processional Cross"
+latin_headword = "Crux processionalis"
+alternate_english_names = ["Altar Cross", "Crucifix"]
+alternate_latin_names = ["Crux cum figura Christi crucifixi"]
+pronunciation_key = "krooks proh-ches-see-oh-NAH-lees"
+
+[edition_disposition]
+edition_locale = "2008-latin-2011-us-english"
+as_of = "2026-11-25"
+disposition = "required"
+scope_level = "universal-roman"
+territorial_note = ""
+
+[identification]
+summary = "The processional cross is the tall staff-mounted crucifix carried at the head of liturgical processions and often placed beside the altar to serve as the sole altar cross during Mass."
+appearance = "At top right of Plate VI, a Latin cross bearing the sculpted figure of Christ crucified sits in a ringed socket atop a slender wooden or metal staff, matching the standing crucifix centered on the altar in Plate I."
+placement_and_use = "During the entrance procession, an instituted acolyte or altar server carries the processional cross between two ministers bearing lighted candles (GIRM 120b). On reaching the sanctuary, it may stand in a floor stand near the altar as the sole altar cross. Otherwise it is put aside while a separate crucifix remains visible on or near the altar (GIRM 117, 122, 308). Fittingly, the cross with the figure of Christ crucified remains near the altar even outside liturgical celebrations (GIRM 308)."
+liturgical_colors = "Not governed by the seasonal colors; crafted in wood, brass, bronze, silver, or other noble metal with a visible sculpted figure of Christ crucified."
+
+[ministers_and_handling]
+ordinary_ministers = ["instituted-acolyte", "altar-server"]
+prepares = ["sacristan", "altar-server"]
+server_boundary = "carries"
+server_boundary_summary = "Carry upright with Christ facing forward; make a simple bow of the head instead of genuflecting; seat firmly in its stand."
+safety_warning = "Keep the tall staff clear of low doorways and hanging lights, and confirm that the weighted sanctuary floor stand is level and secure before releasing the cross."
+
+[audience_text]
+altar_server = "As cross-bearer (crucifer), hold the staff upright with both hands at a steady height so the figure of Christ crucified faces forward as you lead the ministers behind the thurifer. While carrying the cross, do not genuflect or make a profound bow; instead, make a simple bow of the head when reverencing the altar or tabernacle. When you reach the sanctuary, seat the staff firmly in its floor stand near the altar, or place it aside if a separate altar crucifix already stands on or near the altar."
+sacristan = "Prepare a processional cross bearing a clear sculpted figure of Christ crucified, or verify that an altar crucifix already stands visibly on or near the altar (GIRM 117, 308). Tighten the staff socket joint before Mass and set out a weighted, unobstructed floor stand only when the carried cross will serve as the single altar cross (GIRM 122)."
+general_reader = "At the start of Mass, the processional cross leads the ministers into the sanctuary, turning every eye toward Christ crucified. In the postconciliar Roman Rite, this carried crucifix often stands beside the altar throughout Mass as the single altar cross, keeping the Lord's saving Passion visibly before the assembly."
+
+[relationships]
+confusable_with = []
+related_objects = ["pc-obj-altar", "pc-obj-altar-candles", "pc-obj-thurible", "pc-obj-hist-1970-sanctuary-clarifications"]
+
+[symbolism]
+has_sourced_symbolism = true
+text = "The cross bearing the figure of Christ crucified stands before the assembly during Mass and outside liturgical celebrations to recall the saving Passion of the Lord (GIRM 308). St. Paul declares, “But we preach Christ crucified” (1 Cor 1:23) and “But God forbid that I should glory, save in the cross of our Lord Jesus Christ” (Gal 6:14). Through Him God reconciles all things, “making peace through the blood of his cross” (Col 1:20). St. Thomas Aquinas affirms that the consecration of the Eucharist, the acceptance of the sacrifice, and all its fruits flow from the virtue of the Cross of Christ."
+evidence_class = "liturgical-source"
+attribution = "GIRM 308; 1 Cor 1:23; Gal 6:14; Col 1:20; St. Thomas Aquinas, Summa Theologiae III, q. 83, a. 5, ad 3"
+
+[counterpart_1962]
+relationship = "changed use"
+locus_1962 = "Missale Romanum (1962), Rubricae Generales n. 527; Fortescue (1943), pp. 17, 71, 78–79"
+comparison = "The 1962 Roman Missal required a separate crucifix centered on the altar (Rubricae Generales 527) and did not ordinarily prescribe a processional cross at a priest's High Mass entrance. The 2002/2008 GIRM places the processional cross regularly in the entrance procession (GIRM 120b) and allows it to stand near the altar as the sole altar cross (GIRM 122, 308). The third typical edition also restored the explicit requirement of the sculpted corpus omitted in 1970 and 1975."
+
+[historical_transition]
+is_superseded = false
+period_range = ""
+controlling_act = ""
+current_status = ""
+
+[audiences]
+comprehensive = true
+altar_server = true
+sacristan = true
+general_reader = true
+
+[sources]
+note_key = "N25"
+primary_loci = ["GIRM 117", "GIRM 120b", "GIRM 122", "GIRM 188", "GIRM 274", "GIRM 308"]
+source_bindings = [
+  "work.catholic-church.institutio-generalis-missalis-romani",
+  "work.catholic-church.missale-romanum",
+  "work.adrian-fortescue.ceremonies-of-the-roman-rite-described",
+  "work.thomas-aquinas.summa-theologiae",
+]
+verification_state = "checked-against-primary-and-official-witness"
+rights_note = "Original analytical description; no protected liturgical wording reproduced verbatim."

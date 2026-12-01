@@ -483,6 +483,43 @@ locator = "as above: the index lists the same work under both of Bede's spelling
 basis = "Same work and evidence as the preceding row; repeated because the index carries it under 'Bede' as well as 'Bede the Venerable' and discover joins on the exact spelling."
 
 [[containers]]
+id = "work.jacques-paul-migne.patrologia-latina-volume-93"
+manifest_sha256 = "2130410cdbf730e4c9a2994dab3aa86efd0a944fe006cbbf542f20b9bd46a488"
+status = "partial"
+basis = "Work description, read off the volume's Elenchus (PDF p. 8, read on the image 2026-11-30): among Bede's genuine exegetical works, the exposition of the seven catholic epistles from col. 9 and the Explanatio Apocalypsis from col. 129; under Dubia et spuria, De sex dierum creatione, the Quaestiones on the Pentateuch, Joshua, Judges, Ruth and Kings, Variae quaestiones, De Psalmorum libro exegesis and shorter pieces, cols. 207-1129. Segment segment.bede.in-epistolas-septem-catholicas.1862-migne-pl-93.pl93-columns-9-130 points into the volume's scan."
+unresolved = "The works the Elenchus prints as Dubia et spuria (cols. 207-1129) are not matched to library records or to the commentary index here; the volume itself disputes their authorship. The Explanatio Apocalypsis constituent's extent was not collated beyond its opening on col. 129."
+
+[[containers.constituents]]
+author = "Bede the Venerable"
+title = "In epistolas septem catholicas"
+work_id = "work.bede.in-epistolas-septem-catholicas"
+whole = true
+locator = "PL 93 cols. 9-130 (PDF pp. 9-69); 2 Peter 3:8-15 at cols. 81-84 (PDF pp. 45-46)"
+basis = "Elenchus (Expositio super Epistolas Catholicas, prologue and the seven epistles from col. 9 to Jude at col. 123) and the page images of the opening on col. 9 and the close of Jude on col. 130, read 2026-11-30; registered segment pl93-columns-9-130."
+
+[[containers.constituents]]
+author = "Bede"
+title = "In epistolas septem catholicas"
+work_id = "work.bede.in-epistolas-septem-catholicas"
+whole = true
+locator = "as above: the index lists the same work under both of Bede's spellings"
+basis = "Same work and evidence as the preceding row; repeated because the index carries it under 'Bede' as well as 'Bede the Venerable' and discover joins on the exact spelling."
+
+[[containers.constituents]]
+author = "Bede the Venerable"
+title = "Expositio Apocalypseos"
+work_id = "work.bede.explanatio-apocalypsis"
+locator = "PL 93 from col. 129 (PDF p. 69)"
+basis = "Elenchus: Explanatio Apocalypsis, col. 129; the page image of PDF p. 69 shows its heading and the Epistola ad Eusebium below the close of Jude. The library record work.bede.explanatio-apocalypsis carries the same title and describes the same three-book commentary; the Elenchus's Ordo rerum divides it into three books. The index names the work 'Expositio Apocalypseos'."
+
+[[containers.constituents]]
+author = "Bede"
+title = "Expositio Apocalypseos"
+work_id = "work.bede.explanatio-apocalypsis"
+locator = "as above: the index lists the same work under both of Bede's spellings"
+basis = "Same work and evidence as the preceding row; repeated because the index carries it under 'Bede' as well as 'Bede the Venerable'."
+
+[[containers]]
 id = "work.jacques-paul-migne.patrologia-latina-volume-105"
 manifest_sha256 = "a631304dc87a19f02378754350604ef7c6036bed9e2ad415362d9e27aa5bd022"
 status = "partial"
@@ -1256,6 +1293,46 @@ whole = true
 basis = "edition.gregory-the-great.regula-pastoralis.english-npnf2-12-new-advent-web-2026-09-05."
 
 [[containers]]
+id = "work.nicene-and-post-nicene-fathers.series-2-volume-13"
+manifest_sha256 = "0e50f21e39789ce681eaf105b17427e56bf3d011b570d8cc41ea3503734dbb4c"
+status = "partial"
+basis = "Description and complete CCEL text (artifact.nicene-and-post-nicene-fathers.series-2-volume-13.ccel-web-2026-11-25.ccel-text-02dd51a2): James Barmby's translation of Gregory the Great's Selected Epistles (Books IX-XIV), John Gwynn's edition of selections from Ephrem the Syrian, and A. E. Johnston's translation of Select Demonstrations of Aphrahat."
+unresolved = "Individual selections within Gregory's Epistles IX-XIV, Ephrem's The Pearl and Three Homilies, and Aphrahat's eight selected Demonstrations are not separately segmented here."
+
+[[containers.constituents]]
+author = "Gregory the Great"
+title = "Selected Epistles (Books IX-XIV)"
+locator = "physical lines 46-10790 of artifact.nicene-and-post-nicene-fathers.series-2-volume-13.ccel-web-2026-11-25.ccel-text-02dd51a2"
+basis = "Container description and title page inside the tracked CCEL text."
+
+[[containers.constituents]]
+author = "Ephrem the Syrian"
+title = "Carmina Nisibena"
+work_id = "work.ephrem-the-syrian.carmina-nisibena"
+locator = "physical lines 14132-17876 (46 of 77 hymns, I-XXI in full)"
+basis = "segment.ephrem-the-syrian.carmina-nisibena.npnf2-13-gwynn-1898.ccel-text."
+
+[[containers.constituents]]
+author = "Ephrem the Syrian"
+title = "Hymni de Nativitate"
+work_id = "work.ephrem-the-syrian.hymni-de-nativitate"
+locator = "physical lines 17881-20949 (Nineteen Hymns on the Nativity of Christ in the Flesh)"
+basis = "segment.ephrem-the-syrian.hymni-de-nativitate.npnf2-13-gwynn-1898.ccel-text."
+
+[[containers.constituents]]
+author = "Ephrem the Syrian"
+title = "Hymni de Epiphania"
+work_id = "work.ephrem-the-syrian.hymni-de-epiphania"
+locator = "physical lines 20954-22757 (Fifteen Hymns for the Feast of the Epiphany)"
+basis = "segment.ephrem-the-syrian.hymni-de-epiphania.npnf2-13-gwynn-1898.ccel-text."
+
+[[containers.constituents]]
+author = "Aphrahat"
+title = "Select Demonstrations"
+locator = "physical lines 25844-31086 (eight selected Demonstrations)"
+basis = "Container description and editorial preface in the tracked CCEL text."
+
+[[containers]]
 id = "work.nicene-and-post-nicene-fathers.series-2-volume-14"
 manifest_sha256 = "9a62f98ef0484a0236f1615991050ca9fe86d678ed15e6dce436fb8f79a7387e"
 status = "partial"
@@ -1688,6 +1765,21 @@ work_id = "work.diocese-of-tarbes.mandement-apparition-lourdes-1862"
 whole = true
 locator = "printed pp. 397-409"
 basis = "edition.diocese-of-tarbes.mandement-apparition-lourdes-1862: 'Henri Lasserre, Notre-Dame de Lourdes, Paris: Victor Palme, 1870, pp. 397-409'."
+
+[[containers]]
+id = "work.hyperion-records.cda67351-2-booklet"
+manifest_sha256 = "6b8053510f64448a9d4d172a284ff0c775ed44c0ba0de79fec65d6826b13e526"
+status = "partial"
+basis = "Hyperion CDA67351/2 prints the programme from Yvonne Loriod's first complete performance of the Vingt Regards between Nigel Simeone's account of the occasion and a separate extract from Messiaen's spoken introduction."
+unresolved = "Other quoted material in Simeone's notes has not been inventoried independently."
+
+[[containers.constituents]]
+author = "Olivier Messiaen"
+title = "Vingt Regards sur l’Enfant-Jésus pour piano — programme for the first complete performance"
+work_id = "work.olivier-messiaen.vingt-regards-concert-programme"
+whole = true
+locator = "French pp. 18–19, English pp. 7–8"
+basis = "Both versions in the publisher's booklet (PDF SHA-256 a8b6ce6c20b7e9ef56122ad79aae79d13e3e544ce78718cfda8827e85c2ebf72) include the programme introduction and entries I–XX."
 
 [[containers]]
 id = "work.holy-see.message-of-fatima"
@@ -66063,3 +66155,17 @@ title = "Homiliae in Evangelia"
 work_id = "work.gregory-the-great.homiliae-in-evangelia"
 locator = "Luke 2:7 and 21:28, selected quotations"
 basis = "The source labels identify Gregory, and the checked words correspond to parts of Gospel homilies VIII.1 and I.3."
+
+[[containers]]
+id = "work.diocese-of-erie.office-for-divine-worship-newsletter-2024-12"
+manifest_sha256 = "5c8cb50155b72c91076588936f79b84edeffbfb1138dccbfee739b5920be00d5"
+status = "unresolved"
+basis = "Work description: 'Official diocesan issue with appended liturgical texts for the United States.' Restricted 57-page PDF artifact notes p. 49 prints confirmed U.S. English Common options and the May 10 Collect under its Roman Missal heading."
+unresolved = "Restricted diocesan periodical issue; its individual newsletter articles and appended liturgical excerpts are not separately enumerated as constituent works."
+
+[[containers]]
+id = "work.united-states-conference-of-catholic-bishops.divine-worship-newsletter-2019-11"
+manifest_sha256 = "4a0988577dc152f902382f0f62b74f90bd262a2910e233e59704eb8a5d509450"
+status = "unresolved"
+basis = "Work description: 'The official issue prints the confirmed proper texts for Saints John XXIII and John Paul II.' Restricted 8-page PDF artifact notes inspection of the Roman Missal heading and Collect."
+unresolved = "Restricted conference periodical issue; its individual newsletter items and appended confirmed liturgical texts are not separately enumerated as constituent works."

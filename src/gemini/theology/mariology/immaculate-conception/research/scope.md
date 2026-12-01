@@ -1,0 +1,35 @@
+# The Immaculate Conception of the Blessed Virgin Mary — Research Scope
+
+## Identity and Governing Question
+
+This record governs `src/gemini/theology/mariology/immaculate-conception/`.
+
+- **Provider and collection:** Gemini; `theology/mariology`.
+- **Kind and document type:** `marian-monograph`; `theology-reference-v1`.
+- **Governing profiles:** `guidance/editorial.md`, `guidance/theology/mariology.md`, `guidance/document-schemas.md`, and `guidance/liturgical-text-publication-policy.md` (for 1962 and postconciliar liturgical text boundaries).
+- **Intended reader:** A serious Catholic lay reader, catechist, seminarian, priest, or adult study group seeking a primary-source, doctrinally faithful, and liturgically usable monograph preparing for the Solemnity of the Immaculate Conception on **Tuesday, 8 December 2026**.
+- **Checked-through date:** 2026-11-29.
+- **Governing question:** What did Pope Pius IX solemnly define in *Ineffabilis Deus* (8 December 1854), how do Sacred Scripture, patristic witness, medieval scholastic debate, and papal legislation trace the unfolding of that mystery from the Protoevangelium to Lourdes and Vatican II, how do the 1962 and postconciliar Roman Rites celebrate 8 December under their respective calendars and laws (specifically for Tuesday, 8 December 2026), and how may the faithful prepare prayerfully for the feast?
+
+## Controlling Theological Synthesis
+
+Jesus Christ alone is the universal Redeemer and one Mediator between God and mankind (1 Tim 2:5, 4:10; *Lumen gentium* 60--62; CCC 970). The Immaculate Conception does not place Mary outside Christ's redemption; it confesses her as redeemed in the most sublime manner—preserved from every stain of original sin from the first instant of her passive conception by singular grace in view of the foreseen merits of Jesus Christ (*Ineffabilis Deus*, DS 2803). Her dignity is wholly created, graced, maternal, and subordinate to her Son. Public Revelation closed with the apostolic age (CCC 65--67); the 1858 Lourdes apparitions belong to approved private revelation confirming the Church's joy rather than adding to the deposit of faith.
+
+## Included Scope
+
+1. **Defined dogma (*Ineffabilis Deus*, 1854):** Exact Latin and public-domain English formula (1854 Rome *Acta*, 1855 Murphy bilingual edition with `[and Our own,]` explicitly bracketed, 1904 *Ad Diem Illum* clean Latin), passive conception, Christological-Trinitarian center, what the dogma defines and what it deliberately leaves open or does not confuse, and modern magisterial safeguards (*Lumen gentium* 53, 56, 60--62; CCC 65--67, 970; DDF *Mater Populi Fidelis*, 2025).
+2. **Sacred Scripture, textual history, and typology:** Gen 3:9--15, 20 (Hebrew/Septuagint masculine *he/ipse* attested via Brenton LXX, St. Jerome's *Quaestiones Hebraicae in Genesim*, and the 1981 *Ordo Lectionum Missae* rubric vs. Clementine Vulgate feminine *ipsa*); Luke 1:26--38 and Eph 1:3--6 (*kecharitomene* / *charitoo* verified via MorphGNT as occurring exactly twice in the New Testament); Ark of the Covenant and Rev 11:19--12:6; and clearly distinguished liturgical accommodations (Prov 8:22--35; Song 4:7; Jdt 13:23, 15:10; Isa 61:10).
+3. **Patristic witness without manufactured unanimity:** St. Justin Martyr (*Dial.* 100), St. Irenaeus (*Adv. haer.* III.22.4, V.19.1), St. Ephrem (*Hymns on the Nativity* XII and XV.23, 31, noting the local absence of *Carmina Nisibena* 27.8), St. Ambrose (*De institutione virginis* V.33, VIII.52, X.68; *Expositio in Lucam* II.9), St. Augustine (*De natura et gratia* 36.42 in its Pelagian context, with Latin verified inside *Ineffabilis Deus*), and St. John of Damascus (*De fide orthodoxa* IV.14 alongside III.2).
+4. **Medieval controversy and scholastic breakthrough:** Origins of the Eastern and Western Conception feast; St. Anselm's purity principle (*De conceptu virginali* 18 mediated via Aquinas, Pius IX, and Guéranger); St. Bernard's objection at Lyon; St. Thomas Aquinas's full treatment in *ST* III, q. 27, aa. 1--5 (honestly stating his sanctification-in-the-womb view in a. 2 alongside aa. 1, 4--5); and Bl. John Duns Scotus's preservative-redemption solution (*redemptio praeservativa*).
+5. **Magisterial path, Lourdes, and Vatican II:** Sixtus IV (attested via Alexander VII and Pius IX), Trent Session V exemption (1546), Alexander VII's *Sollicitudo omnium Ecclesiarum* (1661), Clement XI's *Commissi nobis* (1708), Pius IX's *Ubi primum* (1849), 1854 Consistory and *Ineffabilis Deus*, Lourdes (1858; 1862 Tarbes *Mandement*; 1904 *Ad Diem Illum*; 1907 universal feast decree; 1953/1957 Pius XII centenaries), Vatican II, and DDF *Mater Populi Fidelis* (2025).
+6. **Liturgy of 8 December and canonical discipline (checked through 2026-11-29):** Neutral side-by-side comparison of the 1962 Roman Missal (I classis, white; 1962 Latin propers collated verbally against 1922 Mame, 1945 Lasance English propers and bilingual BVM Preface with bracketed feast insertion; 1955/1960 abolition of Vigil and Octave; RG 15 & RG 91 precedence over the Second Sunday of Advent) and the postconciliar Roman Rite (Solemnity, white; Lectionary readings; shared Latin Collect and Postcommunion; Advent Sunday precedence and Monday transfer rule); CIC 1983 c. 1246 §1--2; U.S. Patroness history; and USCCB 2026 confirmation of Tuesday, 8 December 2026 as a binding Holy Day of Obligation across all U.S. Latin-rite dioceses including Hawaii.
+7. **Devotional preparation and received prayers:** Dom Prosper Guéranger's Advent *Aurora* synthesis (p. 393); the nine-day novena (29 November--7 December); and verbatim public-domain prayers (*Tota pulchra es*, versicle *In Conceptione tua*, and the complete bilingual devotional Collect from the 1910 *Raccolta*, pp. 178--179; Litany of Loreto invocation and Divine Praises from the 1889 Baltimore *Manual of Prayers*), distinguishing pious exercises from liturgy and current indulgence norms from superseded pre-1967 grants.
+8. **Two bespoke monochrome graphite plates** (`research/artwork-audit.md`), page-bounded dogmatic/liturgical synopsis, terminal apparatus, and independent cold-review audit (`research/cold-review.md`).
+
+## Exclusions and Boundaries
+
+- No verbatim reproduction of modern copyrighted or rights-withheld texts (*Lumen gentium*, CCC, CIC 1983, *Mater Populi Fidelis*, Pius XII centenary encyclicals, postconciliar Prayer over Offerings, Proper Preface, Communion Antiphon, or 2010 ICEL English Missal texts, USCCB 2026 calendar PDF).
+- No fabricated quotations from locally absent or catalog-only primary works (Ephrem *Carmina Nisibena* 27.8, Ambrose *In Ps. 118*, Cyril Ephesus *Hom. IV*, Andrew of Crete, Proclus, Bernard Ep. 174, Scotus *Ordinatio* III d. 3 q. 1, Eadmer, Sixtus IV standalone texts, 1862 Tarbes *Mandement*, 1846/1847 Baltimore decrees).
+- No promotion of a fifth Marian dogma or partisan preference between the 1962 and postconciliar Roman liturgical books.
+- Zero consultation of sibling provider leaves (`src/gpt/` or `src/claude/`).
+- No claim of ecclesiastical imprimatur or independent external specialist review.

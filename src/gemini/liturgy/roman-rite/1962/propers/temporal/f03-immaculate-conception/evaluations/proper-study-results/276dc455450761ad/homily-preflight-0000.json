@@ -1,0 +1,14 @@
+{
+  "disposition": "FAIL",
+  "findings": [
+    {
+      "check": "chronology-claims-supported",
+      "id": "GATE-CHRONOLOGY-CLAIMS-SUPPORTED",
+      "problem": "command exited 1: check-content-preflight error: chronology-claims-supported (homily edition): sections/21-homily-note.tex:6: manual chronology date 'A.D. 415' is absent from this proper's generated chronology record. Era-qualified date prose, including quoted labels and TeX-tied forms, must come from the default answer or a declared research/chronology-profile-comparisons.toml profile comparison.",
+      "required_result": "This edition must pass the owning chronology-claims-supported check.",
+      "severity": "blocking"
+    }
+  ],
+  "iteration": 0,
+  "stage": "homily-preflight"
+}

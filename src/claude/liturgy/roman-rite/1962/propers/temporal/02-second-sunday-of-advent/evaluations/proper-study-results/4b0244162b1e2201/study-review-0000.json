@@ -1,0 +1,551 @@
+{
+  "disposition": "CHANGES_REQUIRED",
+  "findings": [
+    {
+      "id": "STU-001",
+      "location": "sections/20-forerunner-unto-death.tex L198-200, L202-206, L216-219; sections/30-gentiles-glorify-for-mercy.tex L184, L208-210, L214-217; sections/40-hidden-then-manifest.tex L115-116, L127, L144-150, L168-171; sections/50-angel-before-thy-face.tex L183-212 (subsection 'Messengers in the Mass')",
+      "problem": "Each interpretation ends by sweeping the remaining proper texts. Each text in the sweep gets a role in the interpretation's argument, and several of these sentences credit a text or an author with the study's own link. Lane 1: L198-200 'The Christ asked for is the one the Gospel shows, who does wonders and does not disdain to suffer' gives the Offertory's petition the Gospel's Christ as its referent, which Augustine 84.9 does not do. L202-206 'Beside Gregory's argument the confession has a particular fitness ...' asserts a significance and builds a role for the Secret. L216-219 'on this interpretation the joy is that of those who were not scandalized' assigns the Communion and the Alleluia to the beatitude. Lane 2: L184 'The Gospel meets this interpretation at two points' asserts a fit. L208-210 'In the Secret every worshipper stands where Chrysostom puts the Gentiles.' L214-217 calls the Postcommunion 'the prayer of a people that has received one food' and says the love it asks for is 'the charity that Aquinas says makes faith living'. Aquinas spoke of Romans, not of this prayer. Lane 3: L115-116 'If the Gradual sings of the judge, the Mass's other texts take their place in the time between' is the 'take their place' claim the contract forbids, and the subsection then walks through the Collect, Epistle, Alleluia and Gospel. L127 'The Epistle names the virtue of that time.' L144-150 'In Augustine's terms the question was put to the hidden God by the man sent before his face'; Augustine 49.5-6 does not treat Mt 11:3. L168-171 'The Secret is the prayer of people who will be judged by their works and have none to plead.' Lane 4: L183-212 is a whole subsection that runs the Epistle, Gradual, Alleluia, Offertory, Secret, Communion and Postcommunion through Gregory's messenger. Its sentences include 'is doing what Paul asks', 'names a turning', 'the people who are told they may be called angels come to the altar with no merits of their own to plead' and 'the Postcommunion asks God to teach the disposition that the praise of John describes'. The Secret's clause 'ubi nulla suppetunt suffragia meritorum' gets a different built role in each of the four interpretations: the lowliness at which men took scandal, the position of the Gentiles, people judged without works, and messengers without merit. That shows these roles are applications, not development. Rupert's case at L123-125 is reported under STU-003. The pattern recurs in every interpretation.",
+      "repair_target": "study",
+      "required_result": "Give each lightly touched text one plain clause saying what it says, and what a named author says of it where he does. Delete the sentences that give it a role in the interpretation or claim a fit. Keep a link between two texts only where an author makes it, or where the prose says plainly that the study draws it and on which words. Remove the 'take their place' sentence. Break up the closing sweep of lane 4 so that what survives sits where the argument uses it. Do not move any of these links into a Father's mouth in the repair. Rewrites: (1) sections/40-hidden-then-manifest.tex L115-116: delete 'If the Gradual sings of the judge, the Mass's other texts take their place in the time between.' and begin the subsection 'The Collect asks the Father to stir up our hearts to prepare the ways of his Son ...'. (2) sections/20-forerunner-unto-death.tex L216-219: end with 'The Communion bids Jerusalem rise and see the joy that comes to her from her God, and the Alleluia sings of the pilgrim's joy on the road to the house of the Lord.' and drop 'on this interpretation the joy is that of those who were not scandalized.' (3) sections/30-gentiles-glorify-for-mercy.tex L208-210: 'In the Secret the people ask God's help \"where no support of merits is at hand.\"' Drop 'every worshipper stands where Chrysostom puts the Gentiles'. (4) sections/50-angel-before-thy-face.tex L207-212: 'The Communion bids Jerusalem rise and stand on high, and after it the people ask to be taught \"to contemn earthly and love heavenly things.\"' Drop the claim that the Postcommunion teaches what the praise of John describes.",
+      "severity": "blocking"
+    },
+    {
+      "id": "STU-002",
+      "location": "sections/90-apparatus.tex L33-35, L75-86, L91-93, L97-98, L106-107; References L139-140, L147-148, L149-151, L152-154, L166-167",
+      "problem": "The scope appendix and the References print repository and digitization mechanics. guidance/editorial.md bars this vocabulary from every reader-facing surface, scope appendices and References included, and says to cite published editions 'cleanly as a book does'. Instances: L34-35 'in their text layers, which were not checked against page images'. L75-82 'as transcribed or as uncorrected optical text, not collated with page images', 'on page images of Migne', 'in uncorrected optical text', 'the optical text of the Venice edition of 1745' and 'Migne's or the Lyon optical text'. L83-86 'Every principal author of an interpretation has a row in the repository's register of authorial standing' and '... none of them is a principal author'. L91-93 'generated from the repository's Scripture chronology corpus'. L98 'quoted from registered editions'. L107 'the repository's licence'. L140 'Project Gutenberg text' as the Douay-Rheims edition. Website provenance given as an edition statement: '(Wikisource)' at L148 and L167, and '(Wikisource and Corpus Corporum)' at L153. The pattern runs through the appendix.",
+      "repair_target": "study",
+      "required_result": "State text control and editions as a book does. Name the printed editions and loci. Where wording is uncertain, say so in scholarly terms ('not collated', 'spelling normalised'), not in terms of how the files were made. Name a web text only as an edition: Corpus Thomisticum with its editor may stand. Rewrites: (1) L75-82: 'Gregory, Ambrose, Augustine on Psalms 49 and 84, Hilary on Matthew, Jerome, Bede, Rupert and Honorius are quoted from Migne's Patrologia Latina; Hilary on the Psalms from Zingerle's Vienna edition; Durandus from the Lyon edition of 1612; Aquinas on Matthew from the Venice edition of 1745; Aquinas on Romans and on the Psalms from the Corpus Thomisticum text; the spelling of the medieval Latin is normalised.' Keep only what is true of each. (2) L83-86: 'Each interpretation rests on at least two Fathers or saints. Rupert of Deutz, William Durandus and Honorius of Autun are ecclesiastical writers, and with Blessed Ildefonso Schuster they support particular points only.' (3) L91-93: 'The dates in the Scriptural Date and Location appendix are drawn from the sources named there.' (4) L98: 'are quoted from the editions named in the References.' (5) L33-35: '... and the Tournai printing of 1889 also read convertens, by report; these were not collated.' (6) L140: cite the Challoner Douay-Rheims by a printed edition, not by its website. (7) L107: 'by the licence of this study'.",
+      "severity": "blocking"
+    },
+    {
+      "id": "STU-003",
+      "location": "sections/50-angel-before-thy-face.tex L188-193; sections/40-hidden-then-manifest.tex L123-125",
+      "problem": "Durandus, Rationale VI.4 (Lyon 1612, 'De secunda Dominica Adventus Domini, cap. IIII'), gives two glosses on the Gradual verse. The first reads 'Congregate, scilicet vos Angeli, illi sanctos ejus, id est, praedicatores bonos': the angels gather the saints, who are the good preachers. The second, introduced by 'vel', addresses the order to 'vos boni praedicatores, ut Paulus et alii'. He never says that the angels are preachers. The study says that Durandus 'takes the order as addressed to the angels and explains them as good preachers, ut Paulus'. It then adds 'Gregory states the same identity from the other side, calling every hearer who brings back his neighbour an angel' (L189-193). That 'identity' is the study's own, fused from two alternatives. It is then used to join the Gradual to Gregory's reading of this Gospel. guidance/liturgy/propers-three-documents.md L288-296 says never to cite a commentator whose Mass had another Gospel 'in support of a connection between that element and this formulary's Gospel'. Durandus's Gospel was Lk 21 (scope.md L388, L445). Research records the gloss correctly as an alternative (scope.md L473-474; interpretations.md L553). The evidence is in hand; the defect is the study's. Lane 3 L123-125 has the same class of fault: 'Rupert's explanation sets the prayer against the fear that the Gradual's fire might raise.' In his gloss on Excita (De div. off. III.3, PL 170), Rupert says nothing of the Gradual. The fire is Ps 49:3b, which the study itself says (L7-8) the chant does not sing. At the same place, Rupert's own gloss on the Gradual speaks of joy preached to the saints ('eamdem laetitiam sanctis ejus praedicat'), not of fear.",
+      "repair_target": "study",
+      "required_result": "Report Durandus's gloss as he gives it, cited at VI.4: two alternatives, the first making the saints the preachers, the second making the preachers the gatherers, 'ut Paulus'. Remove every sentence that uses it to support a link between the Gradual and Gregory's angel or this Gospel. If lane 4 keeps a link between the Gradual's gatherers and Gregory's messenger, the study states it in its own voice from the texts' words, without Durandus as warrant. In lane 3, delete L123-125 'Rupert's explanation sets the prayer against the fear that the Gradual's fire might raise: the hearts it asks God to stir are to go out toward the one who comes.' The quotation before it already says what Rupert says. Check every remaining Rupert, Durandus and Honorius citation in the four interpretations for the same two faults.",
+      "severity": "blocking"
+    },
+    {
+      "id": "STU-004",
+      "location": "sections/40-hidden-then-manifest.tex L70-72",
+      "problem": "Jerome, In Isaiam X on 30:27 (PL 24 col. 364, page image), identifies the name of the Lord with the one 'de quo in Psalmis dicitur: Benedictus qui venit in nomine Domini, Deus Dominus, et illuxit nobis' (Ps 117:26-27), then cites Jn 5:43. The study says 'as the Gospels say: \"Blessed is he that cometh in the name of the Lord\"', so Jerome's psalm citation is reported as a Gospel one.",
+      "required_result": "'Jerome identifies the name with the one of whom the psalm says, \"Blessed is he that cometh in the name of the Lord\" (Ps 117:26), and who says in the Gospel, \"I am come in the name of my Father\" (Jn 5:43).'",
+      "severity": "advisory"
+    },
+    {
+      "id": "STU-005",
+      "location": "sections/40-hidden-then-manifest.tex L87; sections/50-angel-before-thy-face.tex L191; sections/90-apparatus.tex L164-165, L175",
+      "problem": "Durandus is cited in the text as 'Rationale divinorum officiorum VI' with no chapter. The Lyon 1612 print numbers the chapter VI.4 ('De secunda Dominica Adventus Domini, cap. IIII'), and Book VI has more than a hundred chapters. Rupert's References entry 'De divinis officiis III.3, PL~170' gives no column.",
+      "required_result": "Cite Durandus as Rationale VI.4 in the text and the References, with the Lyon page. Give the PL 170 columns for Rupert III.3.",
+      "severity": "advisory"
+    },
+    {
+      "id": "STU-006",
+      "location": "sections/50-angel-before-thy-face.tex L176-181 (against sections/20-forerunner-unto-death.tex L155-161)",
+      "problem": "Ambrose V.109 'quem nobis Dominus imitandum proponit ... gloriosae paraverit passionis' is quoted and translated in full in lane 1. Lane 4 quotes it again and paraphrases the rest. The reader meets the same sentence twice, which is the restatement editorial.md's 'Say it once' bars.",
+      "required_result": "In lane 4, quote only the clause the interpretation uses, 'quem nobis Dominus imitandum proponit', and refer once to the fuller quotation in the first interpretation.",
+      "severity": "advisory"
+    },
+    {
+      "id": "STU-007",
+      "location": "sections/20-forerunner-unto-death.tex L174-188",
+      "problem": "Rom 15:12 quotes Isa 11:10 only as far as 'in him the Gentiles shall hope'. The clause Jerome explains as 'erit mors ejus gloriosa' ('his sepulchre shall be glorious' / LXX 'his rest shall be honour') is not in the Epistle. The prose moves from Paul's quotation to Jerome's comment on that clause without saying so. A reader will take the clause to be part of the Epistle's words.",
+      "required_result": "Add one clause, for example: 'Paul's quotation stops before the verse's last words, which the Vulgate renders \"and his sepulchre shall be glorious\"; Jerome explains them ...'.",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 0,
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "roman-1962",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "opening",
+          "kind": "front-matter",
+          "path": "sections/00-opening.tex",
+          "references": [
+            "propers/verified.md",
+            "research/context.md",
+            "research/scope.md",
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "appointed-texts",
+          "kind": "appointed-text",
+          "path": "sections/05-appointed-texts.tex",
+          "references": [
+            "propers/verified.md",
+            "research/context.md"
+          ]
+        },
+        {
+          "depends_on": [
+            "appointed-texts"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "each-element",
+          "kind": "proper-treatment",
+          "path": "sections/10-each-element.tex",
+          "references": [
+            "propers/verified.md",
+            "research/scope.md"
+          ]
+        },
+        {
+          "depends_on": [
+            "each-element"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "forerunner-unto-death",
+          "kind": "interpretive-lane",
+          "path": "sections/20-forerunner-unto-death.tex",
+          "references": [
+            "research/interpretations.md",
+            "research/scope.md"
+          ]
+        },
+        {
+          "depends_on": [
+            "each-element"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "gentiles-glorify-for-mercy",
+          "kind": "interpretive-lane",
+          "path": "sections/30-gentiles-glorify-for-mercy.tex",
+          "references": [
+            "research/interpretations.md",
+            "research/scope.md"
+          ]
+        },
+        {
+          "depends_on": [
+            "each-element"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "hidden-then-manifest",
+          "kind": "interpretive-lane",
+          "path": "sections/40-hidden-then-manifest.tex",
+          "references": [
+            "research/interpretations.md",
+            "research/scope.md"
+          ]
+        },
+        {
+          "depends_on": [
+            "each-element"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "angel-before-thy-face",
+          "kind": "interpretive-lane",
+          "path": "sections/50-angel-before-thy-face.tex",
+          "references": [
+            "research/interpretations.md",
+            "research/scope.md"
+          ]
+        },
+        {
+          "depends_on": [
+            "forerunner-unto-death",
+            "gentiles-glorify-for-mercy",
+            "hidden-then-manifest",
+            "angel-before-thy-face"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "comparison",
+          "kind": "front-matter",
+          "path": "sections/60-comparison.tex",
+          "references": [
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "communion"
+          ],
+          "key": "scriptural-date-location",
+          "kind": "front-matter",
+          "path": "generated/scriptural-date-location.tex",
+          "references": [
+            "research/chronology-annotations.tex",
+            "research/chronology-table.tex",
+            "research/chronology.toml",
+            "research/scope.md"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "study-apparatus",
+          "kind": "terminal-apparatus",
+          "path": "sections/90-apparatus.tex",
+          "references": [
+            "propers/verified.md",
+            "research/context.md",
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        }
+      ],
+      "document": "liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent",
+      "element_keys": [
+        "introit",
+        "collect",
+        "epistle",
+        "gradual",
+        "alleluia",
+        "gospel",
+        "offertory",
+        "secret",
+        "communion",
+        "postcommunion"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "Gregory the Great",
+            "Jerome",
+            "Hilary of Poitiers",
+            "Ambrose of Milan",
+            "John Chrysostom",
+            "Cyril of Alexandria",
+            "Thomas Aquinas",
+            "Bede",
+            "Augustine of Hippo",
+            "Alfredo Ildefonso Schuster"
+          ],
+          "carrying_authors": [
+            "Gregory the Great",
+            "Jerome",
+            "Hilary of Poitiers",
+            "Ambrose of Milan"
+          ],
+          "component_keys": [
+            "forerunner-unto-death"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "forerunner-unto-death",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "authors": [
+            "John Chrysostom",
+            "Thomas Aquinas",
+            "Jerome",
+            "Ambrose of Milan",
+            "Augustine of Hippo",
+            "Hilary of Poitiers",
+            "Robert Bellarmine",
+            "Honorius Augustodunensis",
+            "Alfredo Ildefonso Schuster"
+          ],
+          "carrying_authors": [
+            "John Chrysostom",
+            "Thomas Aquinas"
+          ],
+          "component_keys": [
+            "gentiles-glorify-for-mercy"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "gentiles-glorify-for-mercy",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "authors": [
+            "Augustine of Hippo",
+            "Jerome",
+            "Thomas Aquinas",
+            "Robert Bellarmine",
+            "Hilary of Poitiers",
+            "John Chrysostom",
+            "Rupert of Deutz",
+            "William Durandus",
+            "Alfredo Ildefonso Schuster"
+          ],
+          "carrying_authors": [
+            "Augustine of Hippo",
+            "Jerome"
+          ],
+          "component_keys": [
+            "hidden-then-manifest"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "hidden-then-manifest",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "authors": [
+            "Gregory the Great",
+            "Ambrose of Milan",
+            "Jerome",
+            "John Chrysostom",
+            "Hilary of Poitiers",
+            "Thomas Aquinas",
+            "Augustine of Hippo",
+            "Robert Bellarmine",
+            "William Durandus"
+          ],
+          "carrying_authors": [
+            "Gregory the Great",
+            "Ambrose of Milan"
+          ],
+          "component_keys": [
+            "angel-before-thy-face"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "angel-before-thy-face",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-date-location",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent",
+    "files": {
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/generated/scriptural-date-location.tex": "176fae4b2585d862bb3290baf29651a06375558a65defc48f1c3bbac67009c47",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/main.tex": "3c52943d6c96d508b29aeb284c34323b43a6851d6030a468f9f1e46360ae96ec",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/propers/verified.md": "22086a31d3cdb05e5d6611fecc5f96b501cecc45960fe783f21222cd5c4037b7",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/research/chronology-annotations.tex": "4f0e69e4fbdcf5d6979b1cbeb06c17811333717d88d6a7130315d9dae58c0142",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/research/chronology-table.tex": "a03896926d6d789715e463149f9089040f8daf713f12c4f5b823838db5f9f1c0",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/research/chronology.toml": "c145a36857257fcd69638c1f276984aa06fabfc02374e588429d7b2a6913316f",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/research/context.md": "4b0c58cb4060114d50849a690ee6aeae0499a2957092f9d689d5ba1aebb876c3",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/research/interpretations.md": "f0a31c812994ef24bf406efb5fce90f66110f6bcb5b8841911b1ca14de1789d9",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/research/scope.md": "60bda84b51abeb121a0b9890d9878eae33f2d3c9e94596a8b7436a719bf8a05c",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/research/source-bindings.toml": "6c5b25a515efce4d815b0cc7d198779edc153b1b5cc417025d140c6a08aef30e",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/sections/00-opening.tex": "4a6eaf1167c7578314fbdd71d476ed08ebb97e2a4236f6dc0ddad07a08969796",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/sections/05-appointed-texts.tex": "d64fece79147c54b131f7e036d3f80a77c0f29304bad5cf68aafc86554d638f3",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/sections/10-each-element.tex": "e78e6d84400d0da70574cda051f3013bf4a0caf041e34372d63d0451bf012cd5",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/sections/20-forerunner-unto-death.tex": "a45da93c43fa20f93aa276fdf1f4f4bd87c1e721821f71fbd209844f2b67d856",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/sections/30-gentiles-glorify-for-mercy.tex": "689dba26e1d01bdbdfb20bc62a74826b15c0db91976950036f17c7c6b8dcff91",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/sections/40-hidden-then-manifest.tex": "7f1554de8303e1a80499e01f7aa935d965157e458db531f7cbc00202562ff72f",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/sections/50-angel-before-thy-face.tex": "7b533bbbd0d0b6340dd3758496a97b051c7c8d34197acd1bb0c4c615bc3241ab",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/sections/60-comparison.tex": "fe83cf9924cc1cfe7716e9d91de2e5467baebfa07fce4dbc622d6866c1d937c9",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/sections/90-apparatus.tex": "50f38841853f0b3adb15729e449c0f6e3ae52ecd8b52f76d95d435c9e017d258",
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/preamble.tex": "93c252c481a4938db4b70b9f09a0edeaa667a0db8bf94e643caa07e7f2b34619",
+      "src/common/propers-format.tex": "7fd57a91416b5e024011f781e2f124fa2fe07132fbec315abb6f5c0c323ceeec"
+    },
+    "generation_provenance": {
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "20",
+            "81d5ea24d5b46f918fcf703ca2c7f13dd9b7154fa34b674219fac23785449f64",
+            "4b0244162b1e2201",
+            "8a0c44c6bba7ae69451f5f1f5453a0fe20556f72",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "provider": "claude",
+    "review": "study",
+    "schema": 1
+  },
+  "stage": "study-review",
+  "summary": "Reviewed the complete canonical study of the 1962 Second Sunday of Advent (src/claude/.../temporal/02-second-sunday-of-advent: proper-components.toml, sections 00-90, research/interpretations.md and research/scope.md) against its sources at locus: Gregory, Hom. in Ev. I.6 (Migne text); Jerome, In Matthaeum II on 11:2-10 (PL 26 cols. 68-70) and In Isaiam IV on 11:10, IX on 30:18, X on 30:27-30 (PL 24 cols. 152, 357, 364-366), read on the registered archive.org page images; Ambrose, In Lucam V.93-109; Hilary, In Matthaeum 11 (PL 9 text); Augustine, En. in Ps. 49.4-6, 49.12 and 84.8-9 (Latin) and on Pss 79 and 121 (NPNF 8); Chrysostom, Hom. in Mt. 36-37 and in Rom. 27-28 (NPNF 10, 11); Aquinas, Super Mt. 11 (Venice 1745); Bellarmine on Pss 49 and 84 (O'Sullivan); Rupert, De div. off. III.3 (PL 170); Durandus, Rationale VI.4 (Lyon 1612). Limits: Aquinas Super Rom. and Super Ps. 49 (no local text), Cyril, Bede, Honorius, Schuster and Hilary on Ps 121 were not checked at locus. Consequential-difficulty test, Mt 11:3 'Tu es qui venturus es', at Gregory I.6.1 and Jerome PL 26 col. 68, with Chrysostom 36.2-3 and Ambrose V.93-103: the study reports each inference accurately and the prose teaches the question (why the man who pointed out the Lamb asks; the tense of venturus; the descent to the dead; the beatitude as scandal at the death; Chrysostom's and Cyril's denial kept visible). Outcome: passes. The four interpretations are distinct, each carried by two eligible authors who contribute reasoning, each with its own four senses; appointed-text mode 'complete' is consistent. Verdict CHANGES_REQUIRED. Closing sweeps and manufactured roles recur in all four interpretations (STU-001). Repository and digitization vocabulary runs through the scope appendix and References (STU-002). Durandus and Rupert are credited with links they do not make, Durandus in support of a Gradual-Gospel connection (STU-003). There are four advisories."
+}

@@ -214,5 +214,9 @@ Every consequential episode must have an earliest located witness or an
 unresolved status. The publication and all four records must agree on chronology,
 tradition, rights, and maturity; historical core, reception, later tradition,
 critical reconstruction, and project synthesis must remain distinguishable.
+Apply the universal Catholic-voice, plain-prose, pedagogy, and blind-reader
+cold-review rules in `guidance/editorial.md` (no inline apparatus/edition
+clutter in narrative prose, no scolding or hagiographic sneers, and no internal
+pipeline or verification-process chatter in the scope appendix or references).
 Claim only the historical, theological, linguistic, archaeological, or
 ecclesiastical review that a named event records.

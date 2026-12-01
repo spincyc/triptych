@@ -17,13 +17,18 @@ Judge the whole assigned deliverable, including defects not named by the last
 review. Mechanical checks are necessary but do not prove source support,
 theological coherence, faithful comparison, depth, oral clarity, or beauty.
 
-Judge register as part of the deliverable. Read every reader-facing sentence
-against `guidance/editorial.md`, "Say what the texts say, plainly": maxim or
-paradox closers, asserted significance, antitheses against positions nobody
-holds, texts credited with the study's own inferences, production vocabulary,
-restatement, performed emphasis, and unearned homiletic devices are defects,
-and so is the flat opposite the section names: arguments handed wholesale to
-authorities, one-line verdicts strung by name, and Latin left to construe.
+Judge register, voice, and pedagogy as part of the deliverable. Read every
+reader-facing surface — body, notes, scope appendix, and references — against
+`guidance/editorial.md` ("Speaking from within the tradition", "Say what the
+texts say, plainly", and "Write to the reader with gravity and wonder"):
+AI-jargon and internal repo/OCR/pipeline leaks, secular-audience apologetics or
+defensive hedging, external third-person voice, maxim or paradox closers,
+asserted significance, antitheses against positions nobody holds, texts
+credited with the study's own inferences, production vocabulary, restatement,
+performed emphasis, weak pedagogical order, and unearned homiletic devices are
+defects, and so is the flat opposite the section names: arguments handed
+wholesale to authorities, one-line verdicts strung by name, and Latin left to
+construe.
 No screen checks them. Report a pattern as one finding that lists its
 instances by line and gives plain rewrites for at least two in
 `required_result`. A pattern that recurs through a section or the document is

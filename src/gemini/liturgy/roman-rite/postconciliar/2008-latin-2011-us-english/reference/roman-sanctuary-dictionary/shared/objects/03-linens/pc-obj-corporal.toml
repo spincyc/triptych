@@ -1,0 +1,76 @@
+schema_version = 1
+id = "pc-obj-corporal"
+category = "linens"
+sort_order = 302
+plate_id = "pc-plt-04-linens"
+composition_plate_ids = ["pc-plt-10-communion-sacramental"]
+plate_position = "Top left, shown unfolded in nine equal squares and folded beside it (Plate IV); beneath vessels (Plate X)"
+preferred_english_name = "Corporal"
+latin_headword = "Corporale"
+alternate_english_names = ["Altar corporal"]
+alternate_latin_names = ["Palla corporalis"]
+pronunciation_key = "kor-poh-RAH-leh"
+
+[edition_disposition]
+edition_locale = "2008-latin-2011-us-english"
+as_of = "2026-11-25"
+disposition = "required"
+scope_level = "universal-roman"
+territorial_note = "Universal Roman law requires a corporal beneath all Eucharistic vessels on the altar (GIRM 118c, 139, 306) and beneath unpurified vessels awaiting post-Mass purification (GIRM 279; USCCB Norms 53). While GIRM 118c commends the optional chalice veil, it does not mention the stiff burse, which remains a traditional accessory."
+
+[identification]
+summary = "The corporal is the square white linen cloth unfolded at the center of the altar during the Preparation of the Gifts so every vessel holding the Body and Blood of Christ rests upon it and any fragment is safely gathered."
+appearance = "At top left of Plate IV, the corporal appears both unfolded in a crisp nine-square crease grid and folded flat beside it. Plate X shows it spread beneath the principal chalice, paten, veiled ciborium, and Communion cups. Woven of fine white linen with a hemmed edge, it ordinarily bears a small stitched cross near the front border facing the priest."
+placement_and_use = "Prepared folded on the credence table (GIRM 118c), the corporal is carried to the altar at the Preparation of the Gifts and spread open at the center of the altar table by the deacon, instituted acolyte, or priest (GIRM 139, 178, 190). After Communion and vessel purification, the minister folds the sides carefully inward so the inner surface stays enclosed and no particle of the Sacred Host can scatter (GIRM 183, 192). Unpurified vessels left on the altar or credence table after Mass likewise rest covered on a corporal (GIRM 279)."
+liturgical_colors = "Pure white linen, customarily marked with a small white or red stitched cross near the front edge."
+
+[ministers_and_handling]
+ordinary_ministers = ["bishop", "priest", "deacon", "instituted-acolyte"]
+prepares = ["sacristan", "deacon", "instituted-acolyte", "altar-server"]
+server_boundary = "prepares"
+server_boundary_summary = "Bring a clean folded corporal to the altar at the offertory if needed; after consecration, never shake or casually refold it."
+safety_warning = "A used corporal may hold fine particles of the Sacred Host. Never shake it out or wash it directly in an ordinary sink; soak and hand-rinse it first in a dedicated basin and pour that rinse water into the sacrarium or onto clean earth before regular laundering (Redemptionis Sacramentum 120)."
+
+[audience_text]
+altar_server = "You can tell the corporal immediately by its square shape, nine-square fold grid, and small stitched cross near the front edge; never mistake it for the narrow triple-folded purificator or the soft hand towel. Before Mass, set the clean folded corporal on the credence table, and carry it to the altar at the Preparation of the Gifts if no deacon or instituted acolyte serves. Once consecrated Hosts have rested on it, never snap or shake it; let the priest, deacon, or instituted acolyte fold it inward, and carry it flat only when asked."
+sacristan = "Starch corporals lightly and press them crisply into nine equal squares folded inward (bottom over middle, top over middle, right over middle, left over middle) so the inner face stays enclosed and the stitched cross faces the priest when unfolded. Prepare one clean corporal on the credence table for Mass (GIRM 118c), and keep spare clean corporals ready for vessels awaiting post-Mass purification (GIRM 279) or Eucharistic Exposition."
+general_reader = "At the Preparation of the Gifts, this crisp square of white linen is unfolded at the center of the altar so that the chalice, paten, and ciboria rest upon it throughout the Eucharistic Prayer and Communion. Folded carefully inward afterward in nine equal squares, it guards even the tiniest particle of the Sacred Host."
+
+[relationships]
+confusable_with = ["pc-obj-purificator", "pc-obj-pall", "pc-obj-lavabo-towel", "pc-obj-altar-cloth"]
+related_objects = ["pc-obj-altar", "pc-obj-chalice", "pc-obj-paten", "pc-obj-ciborium", "pc-obj-communion-cup", "pc-obj-credence-table"]
+
+[symbolism]
+has_sourced_symbolism = true
+text = "Named from the Latin corpus (“body”), the corporal is woven of pure white linen because Christ's body was wrapped in a clean linen shroud at His burial. Matthew records, “And Joseph taking the body wrapped it up in a clean linen cloth” (Matt 27:59; cf. John 20:6, “and saw the linen cloths lying”). Following ancient Roman tradition, St. Thomas Aquinas teaches that this white linen signifies purity of conscience and recalls the Passion of Christ."
+evidence_class = "scriptural-patristic"
+attribution = "St. Thomas Aquinas, Summa Theologiae III, q. 83, a. 3, ad 7; Matt 27:59; John 20:6"
+
+[counterpart_1962]
+relationship = "continued"
+locus_1962 = "Missale Romanum (1962), Ritus Servandus I.1, II.2, VI.7"
+comparison = "The square white linen corporal folded inward in nine squares continues directly from the 1962 Roman Missal (Ritus Servandus I.1). In postconciliar Mass with a congregation, it comes to the altar at the Preparation of the Gifts rather than being drawn from a stiff burse at the start of Low Mass (1962 Ritus Servandus II.2), and GIRM 118c no longer mandates a burse."
+
+[historical_transition]
+is_superseded = false
+period_range = ""
+controlling_act = ""
+current_status = ""
+
+[audiences]
+comprehensive = true
+altar_server = true
+sacristan = true
+general_reader = true
+
+[sources]
+note_key = "N16"
+primary_loci = ["GIRM 118c, 139, 163, 178, 183, 190, 192, 279–280, 306", "Redemptionis Sacramentum 120", "USCCB Norms for Holy Communion under Both Kinds (2011) 53"]
+source_bindings = [
+  "edition.catholic-church.institutio-generalis-missalis-romani.latin-missale-romanum-typica-tertia-2002",
+  "edition.catholic-church.institutio-generalis-missalis-romani.english-us-2011-emended-2021",
+  "passage.catholic-church.missale-romanum.vatican-typica-1962.ritus-servandus-chalice-and-paten-preparation",
+  "work.thomas-aquinas.summa-theologiae",
+]
+verification_state = "checked-against-primary-and-official-witness"
+rights_note = "Original analytical description; no protected liturgical wording reproduced verbatim."

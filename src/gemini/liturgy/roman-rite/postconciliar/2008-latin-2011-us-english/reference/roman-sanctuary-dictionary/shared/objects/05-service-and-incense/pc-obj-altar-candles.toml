@@ -1,0 +1,75 @@
+schema_version = 1
+id = "pc-obj-altar-candles"
+category = "service-and-incense"
+sort_order = 502
+plate_id = "pc-plt-01-sanctuary"
+composition_plate_ids = ["pc-plt-01-sanctuary"]
+plate_position = "Flanking the freestanding altar (Plate I)"
+preferred_english_name = "Altar Candles"
+latin_headword = "Candelabra cum cereis"
+alternate_english_names = ["Altar Candlesticks", "Processional Candles"]
+alternate_latin_names = ["Cerei", "Candelabra"]
+pronunciation_key = "kahn-deh-LAH-brah koom CHEH-reh-ees"
+
+[edition_disposition]
+edition_locale = "2008-latin-2011-us-english"
+as_of = "2026-11-25"
+disposition = "required"
+scope_level = "universal-roman"
+territorial_note = "Guidance of the USCCB Committee on Divine Worship upholds real living flames of wax or oil rather than electric lights."
+
+[identification]
+summary = "Altar candles are lighted wax or oil candles set in candlesticks on or around the altar for every liturgical celebration, together with paired candlesticks carried in processions."
+appearance = "On Plate I, two slender footed candlesticks holding tall white wax tapers flank the central crucifix on the freestanding altar, each fitted with a shallow wax drip collar (bobeche) to catch melted wax."
+placement_and_use = "At every celebration of Mass, lighted candles stand on or around the altar: at least two candlesticks, or four or six especially on Sundays and Holy Days of Obligation, and seven when the Diocesan Bishop celebrates (GIRM 117). Candlesticks are arranged harmoniously with the sanctuary architecture so they never block the congregation's clear view of the altar table (GIRM 307). Two lighted candles also accompany the processional cross at the entrance and flank the Book of the Gospels during the Gospel procession and proclamation (GIRM 120b, 133, 175)."
+liturgical_colors = "Not governed by the seasonal colors; candles are traditionally white or unbleached beeswax in brass, bronze, silver, wood, or stone candlesticks."
+
+[ministers_and_handling]
+ordinary_ministers = ["instituted-acolyte", "altar-server"]
+prepares = ["sacristan", "altar-server"]
+server_boundary = "handles"
+server_boundary_summary = "Light before Mass and snuff afterward; carry processional candles level, making a simple bow of the head instead of genuflecting."
+safety_warning = "Keep open flames well clear of hair, albs, ribbons, vestments, and open book pages. Hold processional candles upright, watch for dripping hot wax, and extinguish flames with a brass snuffer rather than blowing melted wax onto the white altar cloth."
+
+[audience_text]
+altar_server = "Light the altar candles before Mass with a taper lighter and extinguish them afterward with a snuffer so hot wax never splatters across the white linen. When carrying a candle beside the processional cross or flanking the ambo for the Gospel, hold your candlestick upright at the same height as your partner's. While holding a lighted candle, do not genuflect or make a profound bow; make a simple bow of the head instead."
+sacristan = "Prepare the appointed number of trimmed wax or oil candles—two, four, or six, and seven when the Diocesan Bishop presides (GIRM 117)—arranged on or around the altar without obstructing sightlines across the altar table (GIRM 307). Check oil reservoirs or wax tubes for enough fuel, scrape hardened wax from drip collars (bobeches), and keep a lighter and snuffer ready in the sacristy."
+general_reader = "Lighted candles burn on or near the altar at every Mass, scaling from two on ordinary weekdays to four or six on Sundays and solemnities, and seven when the Diocesan Bishop celebrates. Carried beside the cross at the entrance and around the ambo for the Gospel, their living flames honor Christ present in His Word and His Eucharistic sacrifice."
+
+[relationships]
+confusable_with = ["pc-obj-sanctuary-lamp"]
+related_objects = ["pc-obj-altar", "pc-obj-processional-cross", "pc-obj-book-of-the-gospels", "pc-obj-altar-cloth"]
+
+[symbolism]
+has_sourced_symbolism = true
+text = "Lighted candles express reverence and festive honor before God at every liturgical celebration (GIRM 117, 307). Their living flame recalls Christ, who declares in the Gospel, “I am the light of the world. He that followeth me walketh not in darkness, but shall have the light of life” (John 8:12)."
+evidence_class = "liturgical-source"
+attribution = "GIRM 117, 307; John 8:12"
+
+[counterpart_1962]
+relationship = "materially changed"
+locus_1962 = "Missale Romanum (1962), Rubricae Generales n. 527; Ritus Servandus II.5, VI.5; Fortescue (1943), pp. 17, 89–90"
+comparison = "Both the 1962 Roman Missal (Rubricae Generales 527) and the 2002/2008 GIRM (117, 307) scale candle counts from two up to six, or seven for the Diocesan Bishop. In 1962, candlesticks stood directly on the altar or its stepped shelf flanking the crucifix, supplemented by Sanctus and elevation torches. Postconciliar GIRM 117, 122, and 307 allow candlesticks on or around the altar, including processional candlesticks set near it, to preserve a clear view of the altar table."
+
+[historical_transition]
+is_superseded = false
+period_range = ""
+controlling_act = ""
+current_status = ""
+
+[audiences]
+comprehensive = true
+altar_server = true
+sacristan = true
+general_reader = true
+
+[sources]
+note_key = "N26"
+primary_loci = ["GIRM 117", "GIRM 120b", "GIRM 122", "GIRM 133", "GIRM 175", "GIRM 274", "GIRM 307"]
+source_bindings = [
+  "work.catholic-church.institutio-generalis-missalis-romani",
+  "work.catholic-church.missale-romanum",
+  "work.adrian-fortescue.ceremonies-of-the-roman-rite-described",
+]
+verification_state = "checked-against-primary-and-official-witness"
+rights_note = "Original analytical description; no protected liturgical wording reproduced verbatim."

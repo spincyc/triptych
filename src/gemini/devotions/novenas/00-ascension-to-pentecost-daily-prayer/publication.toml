@@ -1,0 +1,46 @@
+[document]
+type = "novena-v1"
+title-page = "companion"
+pdftitle = "The First Novena: From Ascension to Pentecost — Daily Prayer Book"
+pdfsubject = "Condensed daily recitation companion with received Latin and English prayers for the Pentecost novena"
+title = "The First Novena: From Ascension to Pentecost"
+subtitle = "Nine Days of Received Latin and English Prayers of the Roman Rite"
+guide-title = "The First Novena: From Ascension to Pentecost"
+note = "Condensed devotional recitation companion using received public-domain prayers; not an official liturgical book."
+
+[document.main]
+preamble = [
+  '\input{devotions/novenas/shared/recitation-companion-format}',
+]
+body = [
+  "sections/01-order-and-common-prayers",
+  "sections/02-nine-days",
+  "sections/03-pentecost-sequence-and-feast-collect",
+]
+appendices = [
+  "appendices/90-scope-and-status",
+]
+
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[[structure]]
+role = "daily-prayers"
+data = "src/gemini/devotions/novenas/00-ascension-to-pentecost/prayers/day-*.tex"
+
+[[structure]]
+role = "common-prayers"
+data = "src/gemini/devotions/novenas/00-ascension-to-pentecost/prayers/daily-invocation.tex"
+
+[[structure]]
+role = "common-prayers"
+data = "src/gemini/devotions/novenas/00-ascension-to-pentecost/prayers/veni-creator.tex"
+
+[[structure]]
+role = "common-prayers"
+data = "src/gemini/devotions/novenas/00-ascension-to-pentecost/prayers/veni-sancte.tex"
+
+[[structure]]
+role = "common-prayers"
+data = "src/gemini/devotions/novenas/00-ascension-to-pentecost/prayers/pentecost-sunday-collect.tex"

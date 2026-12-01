@@ -1,0 +1,76 @@
+schema_version = 1
+id = "pc-obj-stole"
+category = "vesture-and-ministry"
+sort_order = 604
+plate_id = "pc-plt-08-vesture-ordained"
+composition_plate_ids = ["pc-plt-09-vesture-choir-solemn"]
+plate_position = "Hanging straight below priest's chasuble at left; worn diagonally from left shoulder to right hip on center deacon and under right deacon's dalmatic (Plate VIII)"
+preferred_english_name = "Stole"
+latin_headword = "Stola"
+alternate_english_names = ["Priestly Stole", "Diaconal Stole"]
+alternate_latin_names = []
+pronunciation_key = "STOH-lah"
+
+[edition_disposition]
+edition_locale = "2008-latin-2011-us-english"
+as_of = "2026-11-25"
+disposition = "required"
+scope_level = "universal-roman"
+territorial_note = "The stole's wearing and reservation to ordained ministers follow universal Roman law (GIRM 340; Redemptionis Sacramentum 123–126). United States adaptations permit white, violet, or black stoles for funerals and Masses for the Dead, and gold or silver on more solemn occasions (United States GIRM 346e, 346h)."
+
+[identification]
+summary = "The stole is the long woven band of liturgical color worn exclusively by ordained ministers—bishops, priests, and deacons—as the outward insignia of Holy Orders."
+appearance = "On Plate VIII, a narrow woven band with fringed ends hangs straight in parallel panels beneath the priest's chasuble at left. On the center deacon it crosses diagonally from left shoulder to right hip, and on the right deacon its tip peeks beneath the dalmatic."
+placement_and_use = "At Mass, the priest wears the stole around his neck hanging straight down in front of his chest—not crossed—over the alb and under the chasuble, matching the bishop's manner (GIRM 337, 340). The deacon wears it diagonally from his left shoulder across chest and back, fastened at his right side and always beneath the dalmatic when worn (GIRM 338, 340). A priest or deacon may never celebrate Mass in only a stole over street clothes or a monastic habit, nor replace the alb with a surplice when wearing only a stole (GIRM 336; Redemptionis Sacramentum 123–126). Laypersons—including instituted acolytes, instituted lectors, extraordinary ministers, and altar servers—never wear a stole (Redemptionis Sacramentum 126). Its color follows the liturgical day (GIRM 346)."
+liturgical_colors = "Follows GIRM 346 seasonal colors: white, red, green, violet, rose (Third Sunday of Advent and Fourth Sunday of Lent), black where customary for Masses for the Dead, and in the United States white, violet, or black for funerals and gold or silver on more solemn occasions (United States GIRM 346e, 346h)."
+
+[ministers_and_handling]
+ordinary_ministers = ["bishop", "priest", "deacon"]
+prepares = ["sacristan"]
+server_boundary = "clergy-reserved"
+server_boundary_summary = "Worn solely by bishops, priests, and deacons; never worn by servers or any lay minister."
+safety_warning = ""
+
+[audience_text]
+altar_server = "The stole tells you at a glance who is ordained in the sanctuary. A bishop or priest wears it around his neck hanging straight down in front under the chasuble; a deacon wears it diagonally from his left shoulder to his right hip under the dalmatic. Never put on a stole yourself, for it belongs exclusively to Holy Orders."
+sacristan = "Lay out the matching seasonal priestly stole with every chasuble and the matching diaconal stole (fastened at the right hip) with every dalmatic, following GIRM 346 and United States funeral and festive color options (United States GIRM 346e, 346h). Hang stoles flat without creasing their embroidered bands (orphreys), and keep a violet and white sacramental stole ready for Confessions and sick calls."
+general_reader = "More than any other vestment, the woven stole identifies an ordained minister at a glance. In the postconciliar Roman Rite, both bishop and priest wear it hanging straight down in front of the chest, while the deacon wears it like a sash from his left shoulder to his right hip beneath the dalmatic."
+
+[relationships]
+confusable_with = ["pc-obj-cincture", "pc-obj-humeral-veil"]
+related_objects = ["pc-obj-alb", "pc-obj-chasuble", "pc-obj-dalmatic", "pc-obj-cope", "pc-obj-hist-subdeacon-tunicle-maniple"]
+
+[symbolism]
+has_sourced_symbolism = true
+text = "The stole outwardly manifests ordained ministry within the Body of Christ, distinguishing episcopal and priestly order from diaconal order by how it is worn (GIRM 335, 340). In the traditional Roman vesting prayer, the minister asks the Lord to restore the robe of immortality lost by our first parents, while Amalarius of Metz sees in the stole the sweet yoke of the Gospel (Matt 11:29–30)."
+evidence_class = "liturgical-source"
+attribution = "GIRM 335, 340; traditional Roman sacristy vesting prayer (Ad Stolam); Matt 11:29–30; Amalarius of Metz, Liber Officialis II.20"
+
+[counterpart_1962]
+relationship = "changed use"
+locus_1962 = "Missale Romanum (1962), Rubricae Generales n. 137; Ritus Servandus I.3–4; Praeparatio ad Missam (Ad Stolam)"
+comparison = "The deacon's diagonal stole from left shoulder to right hip continues unchanged from 1962. In the 1962 Roman Missal, however, a priest celebrating Mass crossed the stole over his chest and anchored it with the cincture, leaving straight hanging to bishops and prelates (Ritus Servandus I.3–4). Under GIRM 340, every priest wears the stole hanging straight down."
+
+[historical_transition]
+is_superseded = false
+period_range = ""
+controlling_act = ""
+current_status = ""
+
+[audiences]
+comprehensive = true
+altar_server = true
+sacristan = true
+general_reader = true
+
+[sources]
+note_key = "N34"
+primary_loci = ["GIRM 119", "GIRM 336", "GIRM 337", "GIRM 338", "GIRM 340", "GIRM 346 (USCCB 346e, 346h)", "Redemptionis Sacramentum 123–126"]
+source_bindings = [
+  "work.catholic-church.institutio-generalis-missalis-romani",
+  "work.catholic-church.missale-romanum",
+  "work.catholic-church.rubricae-breviarii-et-missalis-romani",
+  "work.amalarius-of-metz.liber-de-ordine-antiphonarii",
+]
+verification_state = "checked-against-primary-and-official-witness"
+rights_note = "Original analytical description; no protected liturgical wording reproduced verbatim."

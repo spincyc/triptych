@@ -1,0 +1,76 @@
+schema_version = 1
+id = "pc-obj-alb"
+category = "vesture-and-ministry"
+sort_order = 601
+plate_id = "pc-plt-08-vesture-ordained"
+composition_plate_ids = ["pc-plt-09-vesture-choir-solemn"]
+plate_position = "Worn beneath chasuble, diagonal stole, and dalmatic across all three figures (Plate VIII), and under cope and humeral veil (Plate IX)"
+preferred_english_name = "Alb"
+latin_headword = "Alba"
+alternate_english_names = ["White Tunic"]
+alternate_latin_names = ["Tunica alba"]
+pronunciation_key = "AHL-bah"
+
+[edition_disposition]
+edition_locale = "2008-latin-2011-us-english"
+as_of = "2026-11-25"
+disposition = "required"
+scope_level = "universal-roman"
+territorial_note = "While GIRM 336 establishes the alb universally for ordained and instituted ministers, United States GIRM 339 permits altar servers, readers, and other lay ministers to wear either the alb or other appropriate attire suited to liturgical service."
+
+[identification]
+summary = "The alb is the full-length white liturgical tunic that serves as the common sacred garment of all ordained and instituted ministers of every rank."
+appearance = "Cut to ankle length with full sleeves in plain white linen or woven fabric, the alb appears on all three standing figures of Plate VIII: beneath the priest's chasuble, the center deacon's diagonal stole, and the right deacon's dalmatic. Plate IX also shows it beneath the cope and humeral veil."
+placement_and_use = "Under universal Roman law, bishops, priests, deacons, instituted acolytes, and instituted lectors wear the alb as their shared liturgical garment (GIRM 336; Redemptionis Sacramentum 121–122). It is fastened at the waist with a cincture unless tailored to fit smoothly without one, and preceded by an amice whenever its neckline leaves ordinary clothing visible at the collar (GIRM 336; Caeremoniale Episcoporum 65). A surplice—even over a cassock—may never replace the alb when a chasuble, a dalmatic, or a stole alone is worn (GIRM 336). In the United States, altar servers, readers, and extraordinary ministers may wear the alb or other approved attire (United States GIRM 339), never adding a stole, dalmatic, or chasuble over it (Redemptionis Sacramentum 126)."
+liturgical_colors = "Always white (GIRM 336), regardless of the liturgical season."
+
+[ministers_and_handling]
+ordinary_ministers = ["bishop", "priest", "deacon", "instituted-acolyte", "instituted-lector", "extraordinary-minister", "altar-server"]
+prepares = ["sacristan", "altar-server"]
+server_boundary = "handles"
+server_boundary_summary = "Wear a clean ankle-length alb where parish custom appoints it, tie a cincture if unfitted, and never add a clerical stole."
+safety_warning = "An alb hem that hangs below the ankles catches easily on sanctuary steps and poses a tripping hazard, especially when carrying lighted candles, cruets, or a hot thurible."
+
+[audience_text]
+altar_server = "Where your parish vests servers in albs, choose one whose hem sits at your ankles without brushing the floor. Keep ordinary shirt collars and long sleeves covered, tie a cincture around your waist if the alb is loose-fitting, and hang it straight on a hanger after Mass. Never wear a stole over an alb; the stole belongs exclusively to ordained bishops, priests, and deacons."
+sacristan = "Keep clean, pressed white albs stocked across sizes for clergy, instituted ministers, and servers, checking hems, collars, and cuffs regularly for wax drips or fraying. Store clergy albs separately from server albs, and keep clean amices and cinctures beside wide-necked or unfitted albs (GIRM 336)."
+general_reader = "Beneath the colored outer vestments of priest and deacon, every ordained and instituted minister in the sanctuary wears the same ankle-length white alb. In the United States, altar servers and lay readers often wear the alb as well, uniting everyone who serves around the altar in the white garment of Baptism."
+
+[relationships]
+confusable_with = ["pc-obj-cassock-surplice"]
+related_objects = ["pc-obj-cincture", "pc-obj-amice", "pc-obj-stole", "pc-obj-chasuble", "pc-obj-dalmatic", "pc-obj-cope", "pc-obj-humeral-veil"]
+
+[symbolism]
+has_sourced_symbolism = true
+text = "As the white garment shared by ordained and instituted ministers of every rank, the alb recalls our baptismal dignity in Christ (GIRM 335–336). St. Paul teaches, “For as many of you as have been baptized in Christ have put on Christ” (Gal 3:27), and the Apocalypse beholds the saints who “have washed their robes and have made them white in the blood of the Lamb” (Apoc 7:14). Putting on the alb, the traditional Roman vesting prayer asks the Lord to make the minister pure and white in the Blood of the Lamb, and Amalarius of Metz sees in its loose linen folds Christian freedom and bodily discipline."
+evidence_class = "liturgical-source"
+attribution = "GIRM 335–336; Gal 3:27; Apoc 7:13–14; traditional Roman sacristy vesting prayer (Ad Albam); Amalarius of Metz, Liber Officialis II.18"
+
+[counterpart_1962]
+relationship = "changed use"
+locus_1962 = "Missale Romanum (1962), Rubricae Generales Tit. XIX.1; Ritus Servandus I.2–3, II.1, VI.8; Praeparatio ad Missam (Ad Albam)"
+comparison = "In the 1962 Roman Missal, the alb was worn solely by ordained ministers at Mass (bishop, priest, deacon, and subdeacon, Ritus Servandus I.2–3), while servers and minor clerics wore cassock and surplice (Ritus Servandus II.1, VI.8). Under the 2002/2008 GIRM, the alb becomes the common garment of all ordained and instituted ministers and is never replaced by a surplice under a chasuble, dalmatic, or stole alone (GIRM 336). In the United States it is also permitted for servers and lay ministers (United States GIRM 339)."
+
+[historical_transition]
+is_superseded = false
+period_range = ""
+controlling_act = ""
+current_status = ""
+
+[audiences]
+comprehensive = true
+altar_server = true
+sacristan = true
+general_reader = true
+
+[sources]
+note_key = "N31"
+primary_loci = ["GIRM 119", "GIRM 335", "GIRM 336", "GIRM 339 (USCCB)", "Redemptionis Sacramentum 121–122, 126", "Caeremoniale Episcoporum (1984) 65"]
+source_bindings = [
+  "work.catholic-church.institutio-generalis-missalis-romani",
+  "work.catholic-church.missale-romanum",
+  "work.catholic-church.caeremoniale-episcoporum",
+  "work.amalarius-of-metz.liber-de-ordine-antiphonarii",
+]
+verification_state = "checked-against-primary-and-official-witness"
+rights_note = "Original analytical description; no protected liturgical wording reproduced verbatim."

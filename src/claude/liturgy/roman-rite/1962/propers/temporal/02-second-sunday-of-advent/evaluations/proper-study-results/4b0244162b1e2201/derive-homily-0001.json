@@ -1,0 +1,24 @@
+{
+  "artifact_path": "src/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/homily.tex",
+  "disposition": "PASS",
+  "finding_dispositions": [
+    {
+      "id": "HOM-001",
+      "note": "L21 now 'St Matthew tells us later in his Gospel why John was in prison'; L67 now 'Later Herod sent, and beheaded John in the prison'. The note states that Matthew gives the reason at 14:3-4, in the account opening at 14:1-2.",
+      "outcome": "repaired"
+    },
+    {
+      "id": "HOM-002",
+      "note": "Gregory I.6.1 'Nam tanto ... suscepit', Ambrose V.102's middle sentence and Chrysostom Hom. in Rom. 27's next sentence and his Mt 27:42 are now used, each recorded in the note's loci. The preacher's own statement: 'He did not save himself, because it was us he was saving. The death that men stumble at is what he did for us, and that is why the one who does not stumble at it is blessed.' The close's added sentence gives Rom 15:13. The resurrection was not added.",
+      "outcome": "repaired"
+    },
+    {
+      "id": "HOM-003",
+      "note": "The finding's rewrites (1) to (3) and (5) were applied. For (4), the 'What the text changes' paragraph was removed from the note and its statement kept in research/production-review.md. homily.tex was regenerated with tools/tpt document-types refresh.",
+      "outcome": "repaired"
+    }
+  ],
+  "iteration": 1,
+  "stage": "derive-homily",
+  "summary": "Repaired the homily against homily-review 0. HOM-001: Matthew's order is now told as he gives it ('tells us later in his Gospel'; 'Later Herod sent'). HOM-002: Gregory's I.6.1 sentence is rewritten so the pronouns are clear and gains his 'the more God took on unworthy things for men, the more worthily men must honour him'. Ambrose V.102 is given whole, with his witness of the one who offered himself for the whole world. Chrysostom on Rom 15:3 continues to 'looking to our good, he neglected his own' and his recollection of Mt 27:42. The preacher says once why the one who does not stumble at the death is blessed, and the close adds one sentence giving the Epistle's hope (Rom 15:13) to one whose prison is not opened, with no second response. HOM-003: the note's production vocabulary is replaced, the 'What the text changes' verdict paragraph is removed (the audit holds it), and the pdfsubject no longer credits Ambrose with answering Mt 27:42; homily.tex was regenerated. Advisories HOM-004 to HOM-006 were cleared. Some quotations were cut so the speech stays near twelve minutes: 1,492 words, 11.5 to 12.4 minutes at 120 to 130 words a minute. Every preflight and content check passes; the author proof is 4 letter pages. Files to commit (all under src/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/): sections/homily/10-homily.tex, sections/homily/90-note.tex, publication.toml, homily.tex (generated), generation-metadata.tex, research/production-review.md."
+}

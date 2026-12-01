@@ -1,0 +1,18 @@
+{
+  "artifact_path": "src/gemini/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/research/scope.md",
+  "disposition": "PASS",
+  "finding_dispositions": [
+    {
+      "id": "RES-011",
+      "outcome": "repaired"
+    },
+    {
+      "id": "RES-012",
+      "outcome": "repaired"
+    }
+  ],
+  "iteration": 2,
+  "notes": "Updated research/scope.md, research/interpretations.md, research/source-bindings.toml (bindings 31 and 89), research/source-dispositions.toml (149 rows covering all 108 bindings), and propers/verified.md. Reconciled Augustine Enarr. in Ps. CXXI to ccel-npnf108-text-d6841950 (removing unattested weight/fire-stone/hammer imagery) and Lapide on Rom 15:8 to ia-djvu-text-197365b2 lines 37214-37249 (Anselm vs. St. Chrysostom and Theophylact); also corrected Hadrianum OCR line references in pdf-text-layout-6ca97fd7 to lines 7818-7846 and clarified Wilson 1894 remote/unresolved scan PDF, AAS 52 qualified-public-domain rubric passages, and Doctor standing rules. Admitted 9 new verified L3 Catena passages in src/sources/works/ and src/sources/commentary/fragment-loci.yaml (total 2,140 fragments): Augustine English psalm-121-coxe-3..6 (Ps 121:2-3), Augustine English psalm-49-coxe-11 paired with Latin 49.11 (Ps 49:4), and Bellarmine psalm-49-verses-14-15 (Ps 49:14-15), psalm-49-verse-23 (Ps 49:23), and psalm-121-verse-2 (Ps 121:2), plus reconciled preexisting Bellarmine psalm-79-verses-15-19 (canonical Vulgate Ps 79:15-19 / O'Sullivan explanations 14-18) and explicit deferred surrounding-context rows for un-relied-upon ranges in bindings 64, 65, 66, and 77. Verified with tools/source-library validate, scripts/_catena.py check, scripts/_proper_study.py source-dispositions --mode source, scripts/_proper_study.py check --phase research --require-source-dispositions --mode source, tools/tpt source-reader structure --strict and --strict --check, and scripts/_proper_study.py seal --review research --review-contract proper-study-v5 --mode source.",
+  "stage": "research",
+  "summary": "Repaired RES-011 and RES-012 across src/gemini/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/ and src/sources/: reconciled Augustine Enarr. in Ps. CXXI and Cornelius a Lapide on Rom 15:8 strictly to held tracked witnesses, admitted 9 new verified L3 Catena passages alongside preexisting Bellarmine Ps 79:15-19, reconciled all 149 rows of research/source-dispositions.toml with updated binding digests, and tightened the three advisory notes."
+}

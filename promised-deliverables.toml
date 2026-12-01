@@ -1,6 +1,620 @@
 schema_version = 1
 
 [[deliverables]]
+id = "claude-pc-s02-advent-year-b-2026-12-06"
+owner = "PROJECT-WORK.md"
+promise = "Complete the Claude U.S. postconciliar Second Sunday of Advent, Year B (pc-s02) proper-study workflow for Sunday 6 December 2026: produce the expansive study, concise study and homily with independent cold reviews and their web readers, publish to main and verify the deployment."
+state = "complete"
+
+  [[deliverables.requirements]]
+  id = "claude-pc-s02-authorized"
+  criterion = "The production plan records the maintainer's one-provider authorization for the exact Claude pc-s02 identity."
+  status = "pass"
+  evidence = ["guidance/liturgy/propers-production-plan.md"]
+  check = "contains"
+  path = "guidance/liturgy/propers-production-plan.md"
+  needle = "- Authorized 2026-11-30: provider `claude`, identity `liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b`."
+
+  [[deliverables.requirements]]
+  id = "claude-pc-s02-native-acceptance"
+  criterion = "A real proper-study version-20 run for provider claude, identity liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b, date 2026-12-06, audience adult parish assembly, reaches ACCEPTED with every required fresh cold review, and its results are archived in the leaf with a cycles record."
+  status = "pass"
+  evidence = ["PROJECT-WORK.md", "workflows/reviews/claude-pc-s02-production-2026-11-30/CYCLES.md", "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/evaluations/proper-study-results/dcd652c81ff32c02/record.md"]
+
+  [[deliverables.requirements]]
+  id = "claude-pc-s02-reviewed-publications"
+  criterion = "The expansive study, concise study and homily sources pass their gates and reviews; the web reader conversion is reviewed and current; the catalog, inventories and release records are current and the publication gates pass."
+  status = "pass"
+  evidence = ["PROJECT-WORK.md"]
+
+  [[deliverables.requirements]]
+  id = "claude-pc-s02-main-and-pages"
+  criterion = "The validated work reaches origin/main after the deploy gates pass locally, the Pages run (build, print-compile and deploy) succeeds, and the live reader routes match the local site build."
+  status = "pass"
+  evidence = ["PROJECT-WORK.md"]
+
+[[deliverables]]
+id = "gpt-pc-s02-b-2026-12-06"
+owner = "PROJECT-WORK.md"
+promise = "Produce the GPT U.S. Second Sunday of Advent Year B study, concise guide and homily for 6 December 2026 through proper-study and publish the accepted work to main."
+state = "complete"
+
+  [[deliverables.requirements]]
+  id = "gpt-pc-s02-b-workflow"
+  criterion = "The dated PC-S02-B proper-study run reaches ACCEPTED with independent reviews of the evidence, study, concise guide, homily and web edition, and the accepted run is archived."
+  status = "pass"
+  evidence = [
+    "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/evaluations/proper-study-results/7793bf5ebc463027/record.md",
+    "workflows/reviews/gpt-pc-s02-b-advent-2026-12-06/ARCHIVE-VERIFICATION.json",
+    "workflows/reviews/gpt-pc-s02-b-advent-2026-12-06/CYCLES.md",
+  ]
+
+  [[deliverables.requirements]]
+  id = "gpt-pc-s02-b-publication"
+  criterion = "The three editions pass source, print compilation and release checks, reach origin/main and are verified on the live site."
+  status = "pass"
+  evidence = [
+    "library/novus-ordo-liturgy.md",
+    "workflows/reviews/gpt-pc-s02-b-advent-2026-12-06/NATIVE-PRINT/summary.json",
+    "release/publications/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b.json",
+    "release/publications/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b-synthesis.json",
+    "release/publications/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b-homily.json",
+    "release/public-alpha.json",
+    "PROJECT-WORK.md",
+  ]
+
+[[deliverables]]
+id = "gpt-commerce-and-december-8-2026"
+owner = "PROJECT-WORK.md"
+promise = "Prepare an independent ChatGPT faith article on the sacred exchange and a companion for the U.S. Mass of the Immaculate Conception on 8 December 2026."
+state = "complete"
+
+  [[deliverables.requirements]]
+  id = "commerce-article"
+  criterion = "The full article traces the exchange through the Incarnation, Passion, Eucharist, priesthood and charity, with identified primary witnesses and an independent reader review."
+  status = "pass"
+  check = "path_exists"
+  evidence = ["src/gpt/articles/faith/that-great-and-terrible-commerce/publication.toml", "src/gpt/articles/faith/that-great-and-terrible-commerce/research/source-audit.md", "src/gpt/articles/faith/that-great-and-terrible-commerce/research/cold-review.md"]
+
+  [[deliverables.requirements]]
+  id = "december-8-article"
+  criterion = "The feast article explains the dogma through the appointed readings, the date and U.S. observance, with official sources and an independent reader review."
+  status = "pass"
+  check = "path_exists"
+  evidence = ["src/gpt/articles/faith/the-immaculate-conception-in-advent/publication.toml", "src/gpt/articles/faith/the-immaculate-conception-in-advent/research/source-audit.md", "src/gpt/articles/faith/the-immaculate-conception-in-advent/research/cold-review.md"]
+
+  [[deliverables.requirements]]
+  id = "reader-editions"
+  criterion = "Both works have source and reader declarations, render from their canonical text, and can be found in the Faith catalogue."
+  status = "pass"
+  check = "path_exists"
+  evidence = ["src/gpt/articles/faith/that-great-and-terrible-commerce/web-edition.toml", "src/gpt/articles/faith/the-immaculate-conception-in-advent/web-edition.toml", "library/faith.md"]
+
+[[deliverables]]
+id = "claude-1962-02-advent-2026-12-06"
+owner = "PROJECT-WORK.md"
+promise = "Complete the Claude 1962 Second Sunday of Advent (02) proper-study workflow for Sunday 6 December 2026: produce the expansive study, concise study and homily with independent cold reviews and their web readers, publish to main and verify the deployment."
+state = "complete"
+
+  [[deliverables.requirements]]
+  id = "claude-02-authorized"
+  criterion = "The production plan records the maintainer's one-provider authorization for the exact Claude 02 identity."
+  status = "pass"
+  evidence = ["guidance/liturgy/propers-production-plan.md"]
+  check = "contains"
+  path = "guidance/liturgy/propers-production-plan.md"
+  needle = "- Authorized 2026-11-29: provider `claude`, identity `liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent`."
+
+  [[deliverables.requirements]]
+  id = "claude-02-native-acceptance"
+  criterion = "A real proper-study version-20 run for provider claude, identity liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent, date 2026-12-06, audience adult parish assembly, reaches ACCEPTED with every required fresh cold review, and its results are archived in the leaf with a cycles record."
+  status = "pass"
+  evidence = ["PROJECT-WORK.md", "workflows/reviews/claude-1962-02-production-2026-11-29/CYCLES.md", "src/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/evaluations/proper-study-results/4b0244162b1e2201/record.md"]
+
+  [[deliverables.requirements]]
+  id = "claude-02-reviewed-publications"
+  criterion = "The expansive study, concise study and homily sources pass their gates and reviews; the web reader conversion is reviewed and current; the catalog, inventories and release records are current and the publication gates pass."
+  status = "pass"
+  evidence = ["PROJECT-WORK.md"]
+
+  [[deliverables.requirements]]
+  id = "claude-02-main-and-pages"
+  criterion = "The validated work reaches origin/main after the deploy gates pass locally, the Pages run (build, print-compile and deploy) succeeds, and the live reader routes match the local site build."
+  status = "pass"
+  evidence = ["PROJECT-WORK.md"]
+
+[[deliverables]]
+id = "gemini-commerce-and-immaculate-conception-2026-11-29"
+owner = "PROJECT-WORK.md"
+promise = "Push Gemini Wave 3 to origin/main, then independently author, cold-review, remediate, integrate, and verify three new Gemini publications (That Great and Terrible Commerce faith essay; The Immaculate Conception of the Blessed Virgin Mary illustrated monograph; and the governed 1962 Missale Romanum F03 Immaculate Conception three-document proper study for Tuesday, 8 December 2026), refresh Gemini source inventories (38 publications), browser products, release bindings, and corpus index to a clean fixed point, verify all source, print, web, site, and pinned wasmtex gates, and push to origin/main."
+state = "complete"
+
+  [[deliverables.requirements]]
+  id = "that-great-and-terrible-commerce"
+  criterion = "src/gemini/articles/faith/that-great-and-terrible-commerce is independently authored from tracked primary witnesses, independently cold-reviewed and remediated to PASS, linked in library/faith.md, and passes schema, metadata, preflight, web-edition, and pinned wasmtex native-print-compile gates."
+  status = "pass"
+  evidence = [
+    "src/gemini/articles/faith/that-great-and-terrible-commerce/publication.toml",
+    "src/gemini/articles/faith/that-great-and-terrible-commerce/research/source-audit.md",
+    "src/gemini/articles/faith/that-great-and-terrible-commerce/research/cold-review.md",
+    "release/publications/gemini/articles/faith/that-great-and-terrible-commerce.json",
+    "library/faith.md",
+    "PROJECT-WORK.md",
+  ]
+
+  [[deliverables.requirements]]
+  id = "immaculate-conception-monograph"
+  criterion = "src/gemini/theology/mariology/immaculate-conception is registered in document-schemas/registry.toml, independently authored with 2 audited 8-bit grayscale monochrome graphite plates, independently cold-reviewed and remediated to PASS, linked in library/mariology.md, and passes schema, metadata, preflight, web-edition, and pinned wasmtex native-print-compile gates."
+  status = "pass"
+  evidence = [
+    "src/common/document-schemas/registry.toml",
+    "src/gemini/theology/mariology/immaculate-conception/publication.toml",
+    "src/gemini/theology/mariology/immaculate-conception/research/source-audit.md",
+    "src/gemini/theology/mariology/immaculate-conception/research/artwork-audit.md",
+    "src/gemini/theology/mariology/immaculate-conception/research/cold-review.md",
+    "release/publications/gemini/theology/mariology/immaculate-conception.json",
+    "library/mariology.md",
+    "PROJECT-WORK.md",
+  ]
+
+  [[deliverables.requirements]]
+  id = "1962-f03-immaculate-conception-proper-study"
+  criterion = "Permanent 1962 feast identity F03 is registered across calendar, guidance, and identity-check tools; governed proper-study v20 run 276dc455450761ad reaches terminal ACCEPTED with all three outputs (study, concise synthesis, standalone homily) verified and archived under evaluations/proper-study-results/276dc455450761ad, linked in library/traditional-latin-mass.md, and verified under pinned wasmtex native-print-compile."
+  status = "pass"
+  evidence = [
+    "guidance/liturgy/roman-1962-propers.md",
+    "src/sources/calendars/roman-1962/propers.yaml",
+    "src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/publication.toml",
+    "src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/research/production-review.md",
+    "src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/evaluations/proper-study-results/276dc455450761ad/record.md",
+    "release/publications/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception.json",
+    "release/publications/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception-synthesis.json",
+    "release/publications/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception-homily.json",
+    "library/traditional-latin-mass.md",
+    "PROJECT-WORK.md",
+  ]
+
+  [[deliverables.requirements]]
+  id = "web-edition-latinproper-italics-fix"
+  criterion = "Multi-paragraph latinproper italic preservation is fixed in scripts/web-shim.tex and tools/web-edition with regression coverage in tools/tests/test_web_edition_conversion.py and verified by independent cold web-review PASS on F03."
+  status = "pass"
+  evidence = [
+    "scripts/web-shim.tex",
+    "tools/web-edition",
+    "tools/tests/test_web_edition_conversion.py",
+    "src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/research/web-artifact.json",
+    "PROJECT-WORK.md",
+  ]
+
+  [[deliverables.requirements]]
+  id = "inventories-derived-indexes-and-verification"
+  criterion = "Gemini source inventories and classification review are updated to 38 publications, browser products, release bindings, and corpus index are refreshed to a clean fixed point, and all source, promised-deliverables, public-site, public-alpha, and pinned wasmtex native-print-compile gates pass on clean HEAD."
+  status = "pass"
+  evidence = [
+    "src/sources/inventories/gemini-publications-v1.toml",
+    "src/sources/inventories/gemini-classification-review-v1.toml",
+    "release/browser-products.json",
+    "release/public-alpha.json",
+    "release/rights/public-alpha-2026-07-15.md",
+    "src/index/corpus/index.json",
+    "PROJECT-WORK.md",
+  ]
+
+[[deliverables]]
+id = "gpt-1962-advent-2-2026-12-06"
+owner = "PROJECT-WORK.md"
+promise = "Run the GPT 1962 propers workflow for the Second Sunday of Advent on 6 December 2026 and publish the reviewed study, synthesis and homily to main."
+state = "complete"
+
+  [[deliverables.requirements]]
+  id = "gpt-1962-advent-2-workflow"
+  criterion = "The dated proper-study run reaches ACCEPTED with current independent reviews of the research, study, synthesis, homily and web conversion. Its archive reproduces."
+  status = "pass"
+  evidence = [
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/evaluations/proper-study-results/cdd38bf4c2c750eb/record.md",
+    "workflows/reviews/gpt-1962-02-advent-2026-12-06/ARCHIVE-VERIFICATION.json",
+    "workflows/reviews/gpt-1962-02-advent-2026-12-06/CYCLES.md",
+  ]
+
+  [[deliverables.requirements]]
+  id = "gpt-1962-advent-2-publication"
+  criterion = "The TLM catalog links all three readers, their native print compilations pass, the source and release checks pass, and the validated editions reach origin/main."
+  status = "pass"
+  evidence = [
+    "library/traditional-latin-mass.md",
+    "workflows/reviews/gpt-1962-02-advent-2026-12-06/NATIVE-PRINT/summary.json",
+    "release/publications/gpt/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent.json",
+    "release/publications/gpt/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent-synthesis.json",
+    "release/publications/gpt/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent-homily.json",
+    "release/public-alpha.json",
+    "PROJECT-WORK.md",
+  ]
+
+[[deliverables]]
+id = "gemini-wave-three-showcase-2026-11-28"
+owner = "PROJECT-WORK.md"
+promise = "Deliver all six Wave 3 Gemini showcase lanes (8 publications: illustrated Holy Rosary; Natural and Positive, Divine and Human Law; Heresies in Catholic History; Biblical Translation Histories BT-01 Septuagint and BT-02 Vulgate; 1962 Assembling the Mass; and The First Novena Ascension to Pentecost plus its derived Daily Prayer Book) independently authored from tracked primary witnesses, independently cold-reviewed, remediated, and re-verified, integrated into owning catalogs, Gemini source inventories, browser products, release bindings, and corpus index, verified across all content, native print, web, and site gates, and committed locally on feature/triptych/docs."
+state = "complete"
+
+  [[deliverables.requirements]]
+  id = "wave3-lane-1-holy-rosary"
+  criterion = "src/gemini/theology/mariology/rosary is independently authored with 5 audited 8-bit grayscale monochrome graphite plates, independently cold-reviewed, remediated, and passes schema, metadata, preflight, web-edition, and pinned wasmtex native-print-compile gates."
+  status = "pass"
+  evidence = [
+    "src/gemini/theology/mariology/rosary/publication.toml",
+    "src/gemini/theology/mariology/rosary/research/prayer-text-audit.md",
+    "src/gemini/theology/mariology/rosary/research/artwork-audit.md",
+    "src/gemini/theology/mariology/rosary/research/cold-review.md",
+    "release/publications/gemini/theology/mariology/rosary.json",
+    "library/mariology.md",
+    "PROJECT-WORK.md",
+  ]
+
+  [[deliverables.requirements]]
+  id = "wave3-lane-2-natural-positive-law"
+  criterion = "src/gemini/articles/canon-law/natural-positive-divine-human-law is independently authored with full CIC 1983 / CCEO 1990 Legal Scope and Currentness as of 2026-11-28, independently cold-reviewed, remediated, and passes schema, metadata, preflight, web-edition, and pinned wasmtex native-print-compile gates."
+  status = "pass"
+  evidence = [
+    "src/gemini/articles/canon-law/natural-positive-divine-human-law/publication.toml",
+    "src/gemini/articles/canon-law/natural-positive-divine-human-law/research/cold-review.md",
+    "release/publications/gemini/articles/canon-law/natural-positive-divine-human-law.json",
+    "library/law-and-church-discipline.md",
+    "PROJECT-WORK.md",
+  ]
+
+  [[deliverables.requirements]]
+  id = "wave3-lane-3-heresies"
+  criterion = "src/gemini/theology/heresies/heresies-in-catholic-history is independently authored with controlling corpus-inventory.md and monotonic 124-row timeline-audit.md, independently cold-reviewed, remediated, and passes schema, metadata, preflight, web-edition, and pinned wasmtex native-print-compile gates."
+  status = "pass"
+  evidence = [
+    "src/gemini/theology/heresies/heresies-in-catholic-history/publication.toml",
+    "src/gemini/theology/heresies/heresies-in-catholic-history/research/corpus-inventory.md",
+    "src/gemini/theology/heresies/heresies-in-catholic-history/research/timeline-audit.md",
+    "src/gemini/theology/heresies/heresies-in-catholic-history/research/cold-review.md",
+    "release/publications/gemini/theology/heresies/heresies-in-catholic-history.json",
+    "library/heresies.md",
+    "PROJECT-WORK.md",
+  ]
+
+  [[deliverables.requirements]]
+  id = "wave3-lane-4-biblical-translations"
+  criterion = "src/gemini/history/biblical-translations/01-septuagint and 02-vulgate are independently authored with shared Gemini account-format.tex and evidence-map.md records, independently cold-reviewed, remediated, and pass schema, metadata, preflight, web-edition, and pinned wasmtex native-print-compile gates."
+  status = "pass"
+  evidence = [
+    "src/gemini/history/biblical-translations/account-format.tex",
+    "src/gemini/history/biblical-translations/01-septuagint/publication.toml",
+    "src/gemini/history/biblical-translations/01-septuagint/research/cold-review.md",
+    "src/gemini/history/biblical-translations/02-vulgate/publication.toml",
+    "src/gemini/history/biblical-translations/02-vulgate/research/cold-review.md",
+    "release/publications/gemini/history/biblical-translations/01-septuagint.json",
+    "release/publications/gemini/history/biblical-translations/02-vulgate.json",
+    "library/historical-accounts.md",
+    "PROJECT-WORK.md",
+  ]
+
+  [[deliverables.requirements]]
+  id = "wave3-lane-5-assembling-the-mass"
+  criterion = "src/gemini/liturgy/roman-rite/1962/reference/assembling-the-mass is independently authored with tool-verified worked cases and rubric-index.md, independently cold-reviewed, remediated, and passes schema, metadata, preflight, web-edition, and pinned wasmtex native-print-compile gates."
+  status = "pass"
+  evidence = [
+    "src/gemini/liturgy/roman-rite/1962/reference/assembling-the-mass/publication.toml",
+    "src/gemini/liturgy/roman-rite/1962/reference/assembling-the-mass/research/rubric-index.md",
+    "src/gemini/liturgy/roman-rite/1962/reference/assembling-the-mass/research/worked-cases.md",
+    "src/gemini/liturgy/roman-rite/1962/reference/assembling-the-mass/research/cold-review.md",
+    "release/publications/gemini/liturgy/roman-rite/1962/reference/assembling-the-mass.json",
+    "library/traditional-latin-mass.md",
+    "PROJECT-WORK.md",
+  ]
+
+  [[deliverables.requirements]]
+  id = "wave3-lane-6-first-novena-pair"
+  criterion = "src/gemini/devotions/novenas/00-ascension-to-pentecost and mechanically derived 00-ascension-to-pentecost-daily-prayer are independently authored with shared Gemini novena formatting and 9 distinct collated received prayers, independently cold-reviewed, remediated, and pass schema, metadata, preflight, web-edition, and pinned wasmtex native-print-compile gates."
+  status = "pass"
+  evidence = [
+    "src/gemini/devotions/novenas/00-ascension-to-pentecost/publication.toml",
+    "src/gemini/devotions/novenas/00-ascension-to-pentecost/research/prayer-inventory.md",
+    "src/gemini/devotions/novenas/00-ascension-to-pentecost/research/cold-review.md",
+    "src/gemini/devotions/novenas/00-ascension-to-pentecost-daily-prayer/publication.toml",
+    "src/gemini/devotions/novenas/00-ascension-to-pentecost-daily-prayer/research/derivation.md",
+    "release/publications/gemini/devotions/novenas/00-ascension-to-pentecost.json",
+    "release/publications/gemini/devotions/novenas/00-ascension-to-pentecost-daily-prayer.json",
+    "library/prayer.md",
+    "PROJECT-WORK.md",
+  ]
+
+  [[deliverables.requirements]]
+  id = "wave3-integration-and-local-commit"
+  criterion = "All six owning catalogs, 35-publication Gemini source inventories and classification review, browser products, release bindings, and corpus index are refreshed to a clean fixed point, all deployment, source, public-site, public-alpha, and pinned wasmtex native-print-compile gates pass on clean HEAD, and validated commits land on local feature/triptych/docs."
+  status = "pass"
+  evidence = [
+    "src/sources/inventories/gemini-publications-v1.toml",
+    "src/sources/inventories/gemini-classification-review-v1.toml",
+    "release/browser-products.json",
+    "release/public-alpha.json",
+    "release/rights/public-alpha-2026-07-15.md",
+    "src/index/corpus/index.json",
+    "PROJECT-WORK.md",
+  ]
+
+[[deliverables]]
+id = "gemini-creature-before-god-2026-11-28"
+owner = "PROJECT-WORK.md"
+promise = "Author independent Gemini versions of all five The Creature Before God faith essays (Ontological Vertigo, The Due Return, At the End of Every Why, Against the Instrumentalists, and In Defense of the Particular), conduct independent read-only cold reviews and full remediation for each essay, harmonize across the five-essay series, update library/faith.md, Gemini source inventories, browser products, release bindings, and corpus index, verify all content/print/web/site gates on clean HEAD, and rebase/reconcile/push to origin/main."
+state = "complete"
+
+  [[deliverables.requirements]]
+  id = "gemini-cbg-part-1-ontological-vertigo"
+  criterion = "src/gemini/articles/faith/ontological-vertigo is independently authored, independently cold-reviewed and remediated, and passes schema, metadata, preflight, web-edition, and pinned wasmtex native-print-compile gates."
+  status = "pass"
+  evidence = [
+    "src/gemini/articles/faith/ontological-vertigo/publication.toml",
+    "src/gemini/articles/faith/ontological-vertigo/web-edition.toml",
+    "src/gemini/articles/faith/ontological-vertigo/research/cold-review.md",
+    "release/publications/gemini/articles/faith/ontological-vertigo.json",
+    "PROJECT-WORK.md",
+  ]
+
+  [[deliverables.requirements]]
+  id = "gemini-cbg-part-2-the-due-return"
+  criterion = "src/gemini/articles/faith/the-due-return is independently authored, independently cold-reviewed and remediated (including universal Latin canon-law legal scope and currentness), and passes schema, metadata, preflight, web-edition, and pinned wasmtex native-print-compile gates."
+  status = "pass"
+  evidence = [
+    "src/gemini/articles/faith/the-due-return/publication.toml",
+    "src/gemini/articles/faith/the-due-return/web-edition.toml",
+    "src/gemini/articles/faith/the-due-return/research/cold-review.md",
+    "release/publications/gemini/articles/faith/the-due-return.json",
+    "PROJECT-WORK.md",
+  ]
+
+  [[deliverables.requirements]]
+  id = "gemini-cbg-part-3-at-the-end-of-every-why"
+  criterion = "src/gemini/articles/faith/at-the-end-of-every-why is independently authored, independently cold-reviewed and remediated, and passes schema, metadata, preflight, web-edition, and pinned wasmtex native-print-compile gates."
+  status = "pass"
+  evidence = [
+    "src/gemini/articles/faith/at-the-end-of-every-why/publication.toml",
+    "src/gemini/articles/faith/at-the-end-of-every-why/web-edition.toml",
+    "src/gemini/articles/faith/at-the-end-of-every-why/research/cold-review.md",
+    "release/publications/gemini/articles/faith/at-the-end-of-every-why.json",
+    "PROJECT-WORK.md",
+  ]
+
+  [[deliverables.requirements]]
+  id = "gemini-cbg-companion-1-against-the-instrumentalists"
+  criterion = "src/gemini/articles/faith/against-the-instrumentalists is independently authored, independently cold-reviewed and remediated, and passes schema, metadata, preflight, web-edition, and pinned wasmtex native-print-compile gates."
+  status = "pass"
+  evidence = [
+    "src/gemini/articles/faith/against-the-instrumentalists/publication.toml",
+    "src/gemini/articles/faith/against-the-instrumentalists/web-edition.toml",
+    "src/gemini/articles/faith/against-the-instrumentalists/research/cold-review.md",
+    "release/publications/gemini/articles/faith/against-the-instrumentalists.json",
+    "PROJECT-WORK.md",
+  ]
+
+  [[deliverables.requirements]]
+  id = "gemini-cbg-companion-2-in-defense-of-the-particular"
+  criterion = "src/gemini/articles/faith/in-defense-of-the-particular is independently authored, independently cold-reviewed and remediated, and passes schema, metadata, preflight, web-edition, and pinned wasmtex native-print-compile gates."
+  status = "pass"
+  evidence = [
+    "src/gemini/articles/faith/in-defense-of-the-particular/publication.toml",
+    "src/gemini/articles/faith/in-defense-of-the-particular/web-edition.toml",
+    "src/gemini/articles/faith/in-defense-of-the-particular/research/cold-review.md",
+    "release/publications/gemini/articles/faith/in-defense-of-the-particular.json",
+    "PROJECT-WORK.md",
+  ]
+
+  [[deliverables.requirements]]
+  id = "gemini-cbg-catalog-release-and-main"
+  criterion = "library/faith.md links all five Gemini essays, Gemini source inventories and classification review are updated and valid, browser products, release bindings, and corpus index are refreshed to a clean fixed point, all deployment, source, public-site, and public-alpha gates pass on clean HEAD, and validated commits are pushed to origin/main."
+  status = "pass"
+  evidence = [
+    "library/faith.md",
+    "src/sources/inventories/gemini-publications-v1.toml",
+    "src/sources/inventories/gemini-classification-review-v1.toml",
+    "release/browser-products.json",
+    "release/public-alpha.json",
+    "release/rights/public-alpha-2026-07-15.md",
+    "src/index/corpus/index.json",
+    "PROJECT-WORK.md",
+  ]
+
+[[deliverables]]
+id = "gemini-advent-1-propers-2026-11-29"
+owner = "PROJECT-WORK.md"
+promise = "Add a Gemini column to the propers tables in both library/traditional-latin-mass.md and library/novus-ordo-liturgy.md (consolidating the postconciliar table to one row per week), drive proper-study v20 runs to terminal ACCEPTED for Sunday 29 November 2026 in both 1962 Roman Rite (01-first-sunday-of-advent) and U.S. postconciliar Roman Rite (pc-s01-first-sunday-of-advent-year-b), cold review all work, and publish validated commits to main."
+state = "complete"
+
+  [[deliverables.requirements]]
+  id = "gemini-propers-catalog-columns"
+  criterion = "Both library/traditional-latin-mass.md and library/novus-ordo-liturgy.md carry a Gemini column across their propers tables (with library/novus-ordo-liturgy.md consolidated to one row per week), supported by mobile CSS and publication checks, and link both completed Gemini First Sunday of Advent three-document editions."
+  status = "pass"
+  evidence = [
+    "library/traditional-latin-mass.md",
+    "library/novus-ordo-liturgy.md",
+    "release/public-alpha/assets/site.css",
+    "tools/public-alpha",
+    "tools/tests/test_public_alpha.py",
+    "tools/tests/test_calendar_computation_guidance.py",
+    "PROJECT-WORK.md",
+  ]
+
+  [[deliverables.requirements]]
+  id = "gemini-1962-advent-1-accepted"
+  criterion = "An independent proper-study v20 run for provider gemini, identity liturgy/roman-rite/1962/propers/temporal/01-first-sunday-of-advent, date 2026-11-29 reaches terminal ACCEPTED with all fresh cold reviews, archived run evidence, cycles record, and verified native print proofs."
+  status = "pass"
+  evidence = [
+    "guidance/liturgy/propers-production-plan.md",
+    "src/gemini/liturgy/roman-rite/1962/propers/temporal/01-first-sunday-of-advent/publication.toml",
+    "src/gemini/liturgy/roman-rite/1962/propers/temporal/01-first-sunday-of-advent/web-edition.toml",
+    "src/gemini/liturgy/roman-rite/1962/propers/temporal/01-first-sunday-of-advent/evaluations/proper-study-results/1166cebbde68c425/record.md",
+    "workflows/reviews/gemini-1962-01-advent-2026-11-29/CYCLES.md",
+    "release/publications/gemini/liturgy/roman-rite/1962/propers/temporal/01-first-sunday-of-advent.json",
+    "release/publications/gemini/liturgy/roman-rite/1962/propers/temporal/01-first-sunday-of-advent-synthesis.json",
+    "release/publications/gemini/liturgy/roman-rite/1962/propers/temporal/01-first-sunday-of-advent-homily.json",
+    "PROJECT-WORK.md",
+  ]
+
+  [[deliverables.requirements]]
+  id = "gemini-postconciliar-advent-1-accepted"
+  criterion = "An independent proper-study v20 run for provider gemini, identity liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s01-first-sunday-of-advent-year-b, date 2026-11-29 reaches terminal ACCEPTED with its own edition-locale registry and shared formulary owner, all fresh cold reviews, archived run evidence, cycles record, and verified native print proofs."
+  status = "pass"
+  evidence = [
+    "guidance/liturgy/propers-production-plan.md",
+    "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/registry/README.md",
+    "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/shared/formularies/pc-s01-first-sunday-of-advent/propers/verified.md",
+    "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s01-first-sunday-of-advent-year-b/publication.toml",
+    "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s01-first-sunday-of-advent-year-b/web-edition.toml",
+    "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s01-first-sunday-of-advent-year-b/evaluations/proper-study-results/6360bf57cd7d36ba/record.md",
+    "workflows/reviews/gemini-postconciliar-pc-s01-b-advent-2026-11-29/CYCLES.md",
+    "release/publications/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s01-first-sunday-of-advent-year-b.json",
+    "release/publications/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s01-first-sunday-of-advent-year-b-synthesis.json",
+    "release/publications/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s01-first-sunday-of-advent-year-b-homily.json",
+    "PROJECT-WORK.md",
+  ]
+
+  [[deliverables.requirements]]
+  id = "cold-review-gates-and-main"
+  criterion = "An independent cold review audits the full integrated work, all browser-product, release-binding, source-inventory, corpus-index, public-site, and unit-test gates pass on clean HEAD, and validated commits are published to origin/main."
+  status = "pass"
+  evidence = [
+    "release/browser-products.json",
+    "release/public-alpha.json",
+    "release/rights/public-alpha-2026-07-15.md",
+    "src/sources/inventories/gemini-publications-v1.toml",
+    "src/sources/inventories/gemini-classification-review-v1.toml",
+    "src/index/corpus/index.json",
+    "PROJECT-WORK.md",
+  ]
+
+[[deliverables]]
+id = "gemini-wave-two-showcase-2026-11-27"
+owner = "PROJECT-WORK.md"
+promise = "Deliver six parallel Gemini Wave 2 tracks with independent read-only cold reviews, full remediation, warranted guidance updates, and publication to main: (1) interactive postconciliar sanctuary picture dictionary gallery and provider source-inventory hygiene; (2) 1962 Christmas Seasonal Handbook; (3) Postconciliar Advent Seasonal Handbook; (4) Four Last Things quartet completion (Death, Judgment, Heaven); (5) The Seven Sacraments and At a Glance; and (6) canonical biographies of Saint Ambrose of Milan and Pope Saint Gregory the Great."
+state = "complete"
+
+  [[deliverables.requirements]]
+  id = "wave2-lane-1-postconciliar-gallery-and-hygiene"
+  criterion = "tools/public-alpha generates and verifies library/postconciliar-sanctuary-picture-dictionary.html without altering the 1962 gallery, tools/source-inventory supports the postconciliar sanctuary dictionary owner for gemini, catalog/docs links are updated, and cold review + unit/site tests pass."
+  status = "pass"
+  evidence = ["tools/public-alpha", "tools/tests/test_pictorial_gallery.py", "tools/source-inventory", "tools/tests/test_source_inventory.py", "library/novus-ordo-liturgy.md", "library/liturgy.md", "PROJECT-WORK.md"]
+
+  [[deliverables.requirements]]
+  id = "wave2-lane-2-1962-christmas-handbook"
+  criterion = "src/gemini/liturgy/roman-rite/1962/seasons/christmas passes schema, metadata, 100+ year calendar audit, house-voice, references-used, web-edition, pinned wasmtex native-print-compile, and independent cold review."
+  status = "pass"
+  evidence = ["src/gemini/liturgy/roman-rite/1962/seasons/christmas/publication.toml", "src/gemini/liturgy/roman-rite/1962/seasons/christmas/research/calendar-verification.md", "src/gemini/liturgy/roman-rite/1962/seasons/christmas/research/cold-review.md", "release/publications/gemini/liturgy/roman-rite/1962/seasons/christmas.json", "library/traditional-latin-mass.md", "PROJECT-WORK.md"]
+
+  [[deliverables.requirements]]
+  id = "wave2-lane-3-postconciliar-advent-handbook"
+  criterion = "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/advent passes schema, metadata, copyright policy, calendar audit, house-voice, references-used, web-edition, pinned wasmtex native-print-compile, and independent cold review."
+  status = "pass"
+  evidence = ["src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/advent/publication.toml", "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/advent/research/calendar-verification.md", "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/advent/research/cold-review.md", "release/publications/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/advent.json", "library/novus-ordo-liturgy.md", "PROJECT-WORK.md"]
+
+  [[deliverables.requirements]]
+  id = "wave2-lane-4-four-last-things-quartet"
+  criterion = "src/gemini/articles/faith/four-last-things-{01-death,02-judgment,04-heaven} pass schema, metadata, house-voice, references-used, web-edition, pinned wasmtex native-print-compile, and independent cold review, and update catalog links and calendar-guidance tests."
+  status = "pass"
+  evidence = ["src/gemini/articles/faith/four-last-things-01-death/publication.toml", "src/gemini/articles/faith/four-last-things-02-judgment/publication.toml", "src/gemini/articles/faith/four-last-things-04-heaven/publication.toml", "library/faith.md", "library/traditional-latin-mass.md", "tools/tests/test_calendar_computation_guidance.py", "PROJECT-WORK.md"]
+
+  [[deliverables.requirements]]
+  id = "wave2-lane-5-seven-sacraments"
+  criterion = "src/gemini/theology/sacraments and src/gemini/theology/sacraments-at-a-glance pass schema, metadata, 24-Church initiation verification, exact one-page summary boundaries, house-voice, references-used, web-edition, pinned wasmtex native-print-compile, and independent cold review."
+  status = "pass"
+  evidence = ["src/gemini/theology/sacraments/publication.toml", "src/gemini/theology/sacraments/sections/14-churches-initiation.tex", "src/gemini/theology/sacraments-at-a-glance/publication.toml", "release/publications/gemini/theology/sacraments.json", "release/publications/gemini/theology/sacraments-at-a-glance.json", "library/faith.md", "PROJECT-WORK.md"]
+
+  [[deliverables.requirements]]
+  id = "wave2-lane-6-biographies-ambrose-gregory"
+  criterion = "src/gemini/biographies/saint-ambrose-of-milan and src/gemini/biographies/saint-gregory-the-great pass schema, metadata, four-record biography discipline, house-voice, references-used, web-edition, pinned wasmtex native-print-compile, and independent cold review, and update library/biographies.md and guidance/biography-production-plan.md."
+  status = "pass"
+  evidence = ["src/gemini/biographies/saint-ambrose-of-milan/publication.toml", "src/gemini/biographies/saint-gregory-the-great/publication.toml", "release/publications/gemini/biographies/saint-ambrose-of-milan.json", "release/publications/gemini/biographies/saint-gregory-the-great.json", "library/biographies.md", "guidance/biography-production-plan.md", "PROJECT-WORK.md"]
+
+[[deliverables]]
+id = "claude-pc-s01-advent-year-b-2026-11-29"
+owner = "PROJECT-WORK.md"
+promise = "Complete the Claude U.S. postconciliar First Sunday of Advent, Year B (pc-s01) proper-study workflow for Sunday 29 November 2026: produce the expansive study, concise study and homily with independent cold reviews and their web readers, committed on the workspace branch and, as the maintainer authorized on 27 November 2026, published to main."
+state = "complete"
+
+  [[deliverables.requirements]]
+  id = "claude-pc-s01-authorized"
+  criterion = "The production plan records the maintainer's one-provider authorization for the exact Claude pc-s01 identity."
+  status = "pass"
+  evidence = ["guidance/liturgy/propers-production-plan.md"]
+  check = "contains"
+  path = "guidance/liturgy/propers-production-plan.md"
+  needle = "- Authorized 2026-11-26: provider `claude`, identity `liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s01-first-sunday-of-advent-year-b`."
+
+  [[deliverables.requirements]]
+  id = "claude-pc-s01-native-acceptance"
+  criterion = "A real proper-study version-20 run for provider claude, identity liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s01-first-sunday-of-advent-year-b, date 2026-11-29, audience adult parish assembly, reaches ACCEPTED with every required fresh cold review, and its results are archived in the leaf with a cycles record."
+  status = "pass"
+  evidence = ["PROJECT-WORK.md", "workflows/reviews/claude-pc-s01-production-2026-11-26/CYCLES.md", "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s01-first-sunday-of-advent-year-b/evaluations/proper-study-results/99f04ef5cf9b711b/record.md"]
+
+  [[deliverables.requirements]]
+  id = "claude-pc-s01-reviewed-publications"
+  criterion = "The expansive study, concise study and homily sources pass their gates and reviews; the web reader conversion is reviewed and current; the catalog, inventories and release records are current and the publication gates pass."
+  status = "pass"
+  evidence = ["PROJECT-WORK.md", "library/novus-ordo-liturgy.md"]
+
+  [[deliverables.requirements]]
+  id = "claude-pc-s01-main-and-pages"
+  criterion = "The validated work reaches origin/main after the deploy gates pass locally, the Pages run (build, print-compile and deploy) succeeds, and the live reader routes match the local site build."
+  status = "pass"
+  evidence = ["PROJECT-WORK.md", "guidance/liturgy/propers-production-plan.md"]
+
+[[deliverables]]
+id = "gemini-six-showcase-publications-2026-11-25"
+owner = "PROJECT-WORK.md"
+promise = "Enable gemini as Triptych's third first-class provider, author six showcase publication lanes under src/gemini/ in parallel isolated subagents (Ark of the Covenant, Postconciliar Illustrated Sanctuary Dictionary, Angelology, 1962 Advent Seasonal Handbook, Discursive Benchmarks, and Reading Metaphysics), cold-review every lane independently, apply warranted guidance improvements, commit coherently, and publish verified changes."
+state = "complete"
+
+  [[deliverables.requirements]]
+  id = "gemini-provider-infrastructure"
+  criterion = "The gemini provider is supported across schemas, document types, metadata checks, staleness, catalog/web readers, print recipes, and public-alpha policy, and the postconciliar pictorial dictionary profile is registered."
+  status = "pass"
+  evidence = ["scripts/_document_schema.py", "tools/public-alpha", "tools/check-generation-metadata", "tools/source-library", "scripts/_browser_product_recipes.py", "scripts/_reader_index.py", "src/common/document-schemas/registry.toml", "guidance/liturgy/postconciliar-pictorial-dictionaries.md", "tests/tools/research-staleness.test"]
+
+  [[deliverables.requirements]]
+  id = "lane-1-ark-of-the-covenant"
+  criterion = "src/gemini/theology/mariology/ark-of-the-covenant passes schema, metadata, TeX build, visual plate audit, and independent cold review."
+  status = "pass"
+  evidence = ["src/gemini/theology/mariology/ark-of-the-covenant/publication.toml", "src/gemini/theology/mariology/ark-of-the-covenant/research/source-bindings.toml", "src/gemini/theology/mariology/ark-of-the-covenant/research/artwork-audit.md", "release/publications/gemini/theology/mariology/ark-of-the-covenant.json", "library/mariology.md", "PROJECT-WORK.md"]
+
+  [[deliverables.requirements]]
+  id = "lane-2-postconciliar-dictionary"
+  criterion = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/roman-sanctuary-dictionary/ passes schema, metadata, TeX build, visual plate audit, and independent cold review."
+  status = "pass"
+  evidence = ["src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/roman-sanctuary-dictionary/comprehensive/publication.toml", "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/roman-sanctuary-dictionary/research/artwork-manifest.toml", "release/publications/gemini/liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/roman-sanctuary-dictionary/comprehensive.json", "library/novus-ordo-liturgy.md", "PROJECT-WORK.md"]
+
+  [[deliverables.requirements]]
+  id = "lane-3-angelology"
+  criterion = "src/gemini/theology/angelology passes schema, metadata, complete ST I qq. 50-64 and 106-114 census parity, TeX build, and independent cold review."
+  status = "pass"
+  evidence = ["src/gemini/theology/angelology/publication.toml", "src/gemini/theology/angelology/research/question-inventory.md", "src/gemini/theology/angelology/appendices/03-article-census.tex", "release/publications/gemini/theology/angelology.json", "library/faith.md", "PROJECT-WORK.md"]
+
+  [[deliverables.requirements]]
+  id = "lane-4-advent-handbook"
+  criterion = "src/gemini/liturgy/roman-rite/1962/seasons/advent passes schema, metadata, TeX build, and independent blind reader and accuracy cold reviews."
+  status = "pass"
+  evidence = ["src/gemini/liturgy/roman-rite/1962/seasons/advent/publication.toml", "src/gemini/liturgy/roman-rite/1962/seasons/advent/research/calendar-verification.md", "src/gemini/liturgy/roman-rite/1962/seasons/advent/research/cold-review.md", "release/publications/gemini/liturgy/roman-rite/1962/seasons/advent.json", "library/traditional-latin-mass.md", "PROJECT-WORK.md"]
+
+  [[deliverables.requirements]]
+  id = "lane-5-discursive-benchmarks"
+  criterion = "src/gemini/articles/faith/four-last-things-03-hell, articles/scripture/abraham-and-the-daylight-stars, and articles/scripture/the-linen-cloths-at-the-empty-tomb pass schema, metadata, TeX builds, and independent cold review."
+  status = "pass"
+  evidence = ["src/gemini/articles/faith/four-last-things-03-hell/publication.toml", "src/gemini/articles/scripture/abraham-and-the-daylight-stars/publication.toml", "src/gemini/articles/scripture/the-linen-cloths-at-the-empty-tomb/publication.toml", "library/faith.md", "library/scripture.md", "PROJECT-WORK.md"]
+
+  [[deliverables.requirements]]
+  id = "lane-6-reading-metaphysics"
+  criterion = "src/gemini/articles/faith/reading-metaphysics passes vertical-slice cold transfer test, 50-80 page nine-lesson TeX build, schema, metadata, and independent cold acceptance review."
+  status = "pass"
+  evidence = ["src/gemini/articles/faith/reading-metaphysics/publication.toml", "src/gemini/articles/faith/reading-metaphysics/research/vertical-slice-review.md", "src/gemini/articles/faith/reading-metaphysics/research/acceptance-tests.md", "release/publications/gemini/articles/faith/reading-metaphysics.json", "library/faith.md", "PROJECT-WORK.md"]
+
+  [[deliverables.requirements]]
+  id = "cold-review-and-integration"
+  criterion = "Every lane completes independent cold review with findings dispositioned, warranted guidance improvements are recorded, and repository deployment gates pass."
+  status = "pass"
+  evidence = ["PROJECT-WORK.md", "guidance/editorial.md", "guidance/articles.md", "guidance/theology/angelology.md", "guidance/liturgy/roman-1962-seasonal-handbooks.md", "guidance/liturgy/postconciliar-pictorial-dictionaries.md", "release/browser-products.json", "release/public-alpha.json", "src/index/corpus/index.json"]
+
+[[deliverables]]
 id = "claude-1962-01-advent-2026-11-29"
 owner = "PROJECT-WORK.md"
 promise = "Complete the Claude 1962 First Sunday of Advent (01) proper-study workflow for Sunday 29 November 2026: produce the expansive study, concise study and homily with independent cold reviews and their web readers, publish to main and verify the deployment."
@@ -3206,7 +3820,8 @@ state = "complete"
   evidence = ["library/novus-ordo-liturgy.md", "guidance/repository.md", "PROJECT-WORK.md"]
   check = "contains"
   path = "library/novus-ordo-liturgy.md"
-  needle = "| Sunday | Cycle | ChatGPT | Claude |"
+  needle = "| Sunday | ChatGPT | Claude | Gemini |"
+  note = "On 2026-11-25 the maintainer requested a Gemini column and one row per week with inline Year A/B/C cycle labels; provider column separation and cycle distinctions remain preserved."
 
   [[deliverables.requirements]]
   id = "validated-checkpoint"
@@ -3391,8 +4006,8 @@ state = "complete"
   evidence = ["library/novus-ordo-liturgy.md", "scripts/_proper_study.py", "tools/tests/test_workflow_proper_study.py"]
   check = "contains"
   path = "library/novus-ordo-liturgy.md"
-  needle = "| Sunday | Cycle | ChatGPT | Claude |"
-  note = "On 2026-09-28 the maintainer requested separate GPT and Claude columns. That presentation supersedes provider names repeated inside cycle cells; the attribution requirement and both gate regressions remain."
+  needle = "| Sunday | ChatGPT | Claude | Gemini |"
+  note = "On 2026-09-28 the maintainer requested separate GPT and Claude columns, and on 2026-11-25 requested a Gemini column and one row per week with inline Year A/B/C cycle labels. Provider column attribution and both gate regressions remain."
 
   [[deliverables.requirements]]
   id = "pc-s51-catalog-live"

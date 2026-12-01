@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v20
+WORKFLOW_DIGEST: 81d5ea24d5b46f918fcf703ca2c7f13dd9b7154fa34b674219fac23785449f64
+RUN_ID: 276dc455450761ad
+COMMIT: 04f1d1fce10eced33821b79ad7cb8c3ac08700a2
+STAGE: synthesis-preflight
+ITERATION: 1
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"2026-12-08","proper":"liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception","provider":"gemini","research_handoff":"none"}
+DOCUMENT_ROOT: src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"SYN-006","location":"src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/sections/14-concise-commentary.tex (line 53) and sections/15-concise-apparatus.tex (lines 15, 17, 19, 26, 32)","problem":"Minor citation and apparatus-tail inconsistencies carried over from the expansive study: sections/14-concise-commentary.tex:53 and sections/15-concise-apparatus.tex:17 cite Psalm 23:8-10 without its modern Hebrew number '(Heb. 24:8-10)' (contrary to guidance/liturgy/roman-1962-propers.md); sections/15-concise-apparatus.tex:15 lists Lasance and Walsh p. 107 and line 17 lists the 1899 American Douay-Rheims edition without explaining either in the concise scope note; line 19 cites Athanasius II.77-78 though only II.77 is used in prose; and lines 26 and 32 cite full chapter spans for Gu\u00e9ranger (pp. 415-424) and Schuster (pp. 298-305) where the concise prose cites pp. 415, 417-418, 420-422 and pp. 301-305 respectively.","required_result":"Add '(Heb. 24:8-10)' on first use of Psalm 23:8-10 in sections/14-concise-commentary.tex (and in sections/15-concise-apparatus.tex:17), and trim or briefly explain unused apparatus references (Lasance p. 107, 1899 American ed., Athanasius II.78, and cited vs. chapter page spans) in sections/15-concise-apparatus.tex.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

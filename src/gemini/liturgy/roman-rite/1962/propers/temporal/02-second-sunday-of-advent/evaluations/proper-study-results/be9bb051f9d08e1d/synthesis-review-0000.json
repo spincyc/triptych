@@ -1,0 +1,375 @@
+{
+  "disposition": "CHANGES_REQUIRED",
+  "findings": [
+    {
+      "id": "SYN-001",
+      "location": "src/gemini/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/sections/12-concise-themes.tex:21, 23; sections/13-concise-commentary.tex:23, 59, 76",
+      "problem": "Five source attributions were altered or conflated during concise derivation and contradict the bound primary witnesses and the accepted expansive study: (1) sections/13-concise-commentary.tex:23, inside the Matt. 11:7-10 subsection (The Desert, the Reed, and Kings' Houses), states that Cornelius a Lapide (Vol. 2, pp. 52-53) 'gathers Gregory's and Hilary's warnings beside these questions'; in the bound witness (src/sources/works/cornelius-a-lapide/commentaria-in-quatuor-evangelia/editions/1908-grant-mossman/artifacts/volume-2-ocr-8f5265d4/source.txt, lines 2841-2896), Lapide pp. 52-53 gathers St. Gregory (Hom. VI) and St. Hilary on verse 6 (the scandal of the Cross, as accurately reported in sections/04-lane-cross-scandal.tex:22), not beside vv. 7-8 (where pp. 53-54 cite Chrysostom and Augustine). (2) sections/12-concise-themes.tex:21 states that William Durandus 'explains why the Alleluia stays despite violet vestments and the silenced Gloria'; in Rationale VI.2, fol. 156v (src/sources/works/william-durandus/rationale-divinorum-officiorum/editions/1612-lyon-tomus-secundus/artifacts/ia-djvu-ocr-b9b266dd/rationalediuinor02dura_djvu.txt, lines 642-658), Durandus explains why Alleluia is retained amid Advent's fast and silenced joyful songs such as Gloria in excelsis, without appealing to violet vestments (an over-attribution already corrected in sections/06-lane-pilgrim-ascent.tex:8). (3) sections/12-concise-themes.tex:23 states that 'St. John Chrysostom rejects that explanation and, like St. Augustine, sees a pastoral cure for John's jealous disciples'; in Sermon 66 (src/sources/works/nicene-and-post-nicene-fathers/series-1-volume-6/editions/2026-09-17-ccel-web/artifacts/ccel-text-ce371798/source.txt, lines 29447-29615), St. Augustine never describes John's disciples as jealous (they revered John and marveled at his witness, so he sent them to be confirmed by the Judge, accurately given in sections/05-lane-praising-city.tex:22 and sections/13-concise-commentary.tex:17). (4) sections/13-concise-commentary.tex:59 credits Honorius Augustodunensis (Gemma Animae IV.100, PL 172, col. 728) with hearing 'the gathered nations answering with plural ibimus'; in the bound witness (src/sources/works/honorius-augustodunensis/gemma-animae/editions/1895-garnier-migne-pl-172/artifacts/ia-djvu-ocr-2ebfcb5f/patrologiaecursu0172mign_djvu.txt, lines 57462-57463), Honorius quotes In domum Domini laetantes ibimus without commenting on the plural verb, which was the study's own textual note in sections/05-lane-praising-city.tex:34. (5) sections/13-concise-commentary.tex:76 prints 'praising God una voce (\"with one voice,\" Rom. 15:6)', misattributing the Trinity Preface's una voce to Romans 15:6, which reads uno ore ('with one mouth', as kept distinct in sections/05-lane-praising-city.tex:36).",
+      "repair_target": "synthesis",
+      "required_result": "Restore exact witness fidelity at all five loci: move the Cornelius a Lapide (Vol. 2, pp. 52-53) reference on Gregory and Hilary back to Matt. 11:6's scandal of the Cross rather than vv. 7-8; remove violet vestments from Durandus's explanation in sections/12-concise-themes.tex:21; distinguish Chrysostom's diagnosis of jealous disciples from Augustine's confirmation-by-the-Judge reading in sections/12-concise-themes.tex:23; credit Honorius in sections/13-concise-commentary.tex:59 strictly with the nations' exultant answer while stating the plural-verb observation on ibimus in the study's own voice; and clarify in sections/13-concise-commentary.tex:76 that the Trinity Preface's una voce ('with one voice') echoes Paul's uno ore ('with one mouth,' Rom. 15:6).",
+      "severity": "blocking"
+    },
+    {
+      "id": "SYN-002",
+      "location": "src/gemini/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/sections/10-concise-inventory.tex:6, 12, 13; sections/11-concise-overview.tex:6, 7",
+      "problem": "Compression on physical page 1 distorts three appointed-text entries and two patristic clauses: (1) sections/10-concise-inventory.tex:6 summarizes the Collect as '\"Stir up our hearts\": asks the Father to prepare his Son's ways for purified service', reversing the subject of preparing the ways (Excita, Domine, corda nostra ad praeparandas Unigeniti tui vias asks the Father to stir up our hearts so that we prepare his Son's ways, as in sections/01-opening.tex:22 and Lefebvre 1925, p. 339). (2) sections/10-concise-inventory.tex:13 prints '\"Arise, O Jerusalem, and stand on high, and behold the joy that shall come to thee from thy God\"' inside double quotation marks as the Communion text; that wording adapts Douay-Rheims Bar. 4:36b ('and behold the joy that cometh to thee from God', sections/02-appointed-text.tex:108-110) into a newly composed future translation of the Latin antiphon (quae veniet tibi a Deo tuo), contrary to guidance/liturgy/roman-1962-propers.md ('English is never composed, translated, adapted, or paraphrased by the guide') and sections/14-concise-apparatus.tex:6. Similarly, sections/10-concise-inventory.tex:12 prints '\"Be appeased, O Lord\"' in quotation marks while silently omitting 'we beseech Thee,' from Lasance and Walsh (1945, p. 109). (3) sections/11-concise-overview.tex:6 (Allegorical) merges St. Bernard and Bl. Schuster into 'as salutare tuum (Augustine) he comes secretly (Bernard) by Rome's Cross relic (Schuster)'; neither Bernard (Sermons for Advent V: hidden middle coming in spirit and virtue within the soul) nor Schuster (The Sacramentary I, pp. 323-325: Roman station at Holy Cross in Jerusalem showing the Messiah's first coming in poverty as an expiatory victim) says Christ 'comes secretly by Rome's Cross relic'. (4) sections/11-concise-overview.tex:7 (Moral) reads 'receiving grace that converts hearts (convertens, Augustine) and turns God's favor (conversus, Bellarmine)', making grace the grammatical subject of 'turns God's favor' and garbling Bellarmine's exposition of Gallican conversus (God laying aside anger to turn back in favor to his people, Explanatio in Psalmos, Ps. 84, v. 6 [Vg. v. 7]).",
+      "repair_target": "synthesis",
+      "required_result": "In sections/10-concise-inventory.tex, state accurately that the Collect asks the Father to stir up our hearts to prepare his Son's ways; quote Lasance verbatim in the Secret ('\"Be appeased, we beseech Thee, O Lord\"' or unquoted summary prose); and replace the adapted Communion quotation either with unquoted summary prose noting the reversed verses and future veniet/tuo or with exact Douay-Rheims wording ('\"Arise, O Jerusalem, and stand on high\"' and '\"behold the joy that cometh to thee from God\"') beside an explicit note on the chant's future quae veniet tibi a Deo tuo. In sections/11-concise-overview.tex, separate Bernard's hidden middle coming in the soul from Schuster's stational Basilica of the Holy Cross in Jerusalem in the Allegorical row, and make God (not grace) the subject of Bellarmine's conversus in the Moral row, while preserving single-page fit for inventory and overview on physical page 1.",
+      "severity": "blocking"
+    },
+    {
+      "id": "SYN-003",
+      "location": "src/gemini/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/sections/13-concise-commentary.tex:89, 92",
+      "problem": "Two comparative-fidelity errors appear in the closing comparisontable: (1) the row labeled Four Senses (line 92) lists only three senses (Alleg., Moral, Anag.) in all three columns and omits the Literal sense altogether, contradicting its own heading and dropping the three interpretations' distinct literal emphases (sections/04-lane-cross-scandal.tex:43, sections/05-lane-praising-city.tex:41, sections/06-lane-pilgrim-ascent.tex:47); (2) the Rom. 15:4-13 row (line 89), column III (Pilgrim Ascent & Joy), lists 'Bearing the Lord's delay patiently (Rupert, Phil. 1:23) and abounding in hope', even though Rupert of Deutz is declared only under praising-city (Interpretation II) in proper-components.toml and sections/05-lane-praising-city.tex:28 and never appears in sections/06-lane-pilgrim-ascent.tex (where line 30 expounds Rom. 15:4, 13 directly from St. Paul).",
+      "repair_target": "synthesis",
+      "required_result": "Add a concise Lit. entry to all three columns of the Four Senses row (sections/13-concise-commentary.tex:92) matching each interpretation's accepted literal emphasis from sections/04-06, and align the Rom. 15:4-13 cell for Interpretation III (line 89) with sections/06-lane-pilgrim-ascent.tex:30 (Paul's patience and scriptural consolation under delay and his prayer for abounding joy and peace in the Holy Spirit, Rom. 15:4, 13, keeping Rupert's pastoral parallel clearly attributed to the shared-Epistle medieval commentary rather than as Interpretation III's sole cited Romans witness).",
+      "severity": "blocking"
+    },
+    {
+      "id": "SYN-004",
+      "location": "src/gemini/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/sections/12-concise-themes.tex:7, 11, 13, 19, 21, 23, 29, 31; sections/13-concise-commentary.tex:11, 23, 42, 53, 55, 72, 76, 82; sections/10-concise-inventory.tex:7",
+      "problem": "Four recurring register, pedagogy, and read-aloud defects violate guidance/editorial.md ('Plain is not flat', 'Translate in the sentence', 'Weigh the subject', 'Read it aloud', 'Let the work disappear') and guidance/liturgy/propers-three-documents.md ('Two pages of authorities with one-line verdicts orient no one'; 'Authors write no date prose, setting notes or date footnotes on either page or about it elsewhere'): (1) Runs of clipped one-line authority verdicts and overloaded periodic sentences fail read-aloud across sections/12-concise-themes.tex (L11 52-word collation chain plus rapid Jerome/Aquinas/Augustine one-liners; L19 Aquinas/Augustine/Bellarmine one-liners; L23 six Fathers in three clipped sentences; L31 a 47-word sentence stringing Ambrose, Honorius, Irenaeus, Jerome, and Augustine followed by a 62-word sentence stringing Gu\u00e9ranger, Schuster, Ite, missa est, and John 1:1-14) and sections/13-concise-commentary.tex (L11 74-word sentence nesting a Lapide parenthetical inside Gregory's v. 6 argument; L23 single 250-word unbroken paragraph; L42 53-word and 110-word chains; L72 142-word quote-and-gloss chain; L76 230-word unbroken paragraph with a 76-word Bernard sentence and mechanical 'In the first... In the second... In the third...' tick-off; L82 mechanical three-part tick-off). (2) sections/12-concise-themes.tex:7 closes with the print-only spatial self-reference '(Scriptural dates and settings appear on the preceding page, Scriptural Date and Location.)', violating the rule against writing prose pointers about the generated chronology page and failing in HTML where no preceding physical page exists. (3) Particular-year and weekday rubric mechanics already placed in the Page 1 inventory and terminal appendix intrude into thematic reflection in sections/12-concise-themes.tex:13 ('On Sunday, 6 December 2026, this first-class Sunday omits St. Nicholas, leaving this Collect alone'), L21 ('omitted without a Tract on weekdays'), L23 ('On Sunday, the Credo follows (omitted on weekdays)'), and L29 ('Common Preface on weekdays'). (4) Four Latin clauses are left untranslated on first appearance: Fratres: Quaecumque (sections/10-concise-inventory.tex:7, where Quaecumque is never translated in the concise study), ordinant (sections/12-concise-themes.tex:19), Ex Sion species decoris eius: Deus manifeste veniet (sections/13-concise-commentary.tex:53, where Ex Sion species decoris eius is never literally translated), and qui ordinaverunt testamentum eius super sacrificia (sections/13-concise-commentary.tex:55).",
+      "repair_target": "synthesis",
+      "required_result": "Revise sections/12-concise-themes.tex and the overcrowded paragraphs of sections/13-concise-commentary.tex into plain, read-aloud sentences carrying one idea at a time; replace strings of one-line authority verdicts with connected argument; remove the spatial chronology pointer at sections/12-concise-themes.tex:7 and the repeated 6 December 2026 / weekday rubric asides at sections/12-concise-themes.tex:13, 21, 23, 29 (retaining those facts in sections/10-concise-inventory.tex and sections/14-concise-apparatus.tex); break wall-of-text paragraphs (sections/13-concise-commentary.tex:23, 76) and 50+ word periodic chains (L11, L42, L72, L76) while keeping every exact citation and preserving settled 10-12-page pagination (with Themes and Movement substantively filling pages 3-4); and translate Quaecumque, ordinant, Ex Sion species decoris eius, and qui ordinaverunt testamentum eius super sacrificia where they stand. Two model plain rewrites: (a) for sections/12-concise-themes.tex:31: 'At Communion, the choir summons Jerusalem to stand on high and watch for the joy that will come from her God, reversing Baruch 5:5 and 4:36 and casting the promise in the future tense. St. Ambrose hears the call of penance putting off its mourning garment, while Honorius Augustodunensis hears the Church gathered from the nations. St. Irenaeus quotes Baruch for real bodily restoration, a hope St. Jerome and St. Augustine preserve while rejecting his earthly millennium. In the Gregorian Postcommunion, filled with spiritual food, the Church asks that this mystery teach us to contemn earthly things and love heavenly ones (terrena despicere et amare caelestia). Dom Prosper Gu\u00e9ranger reads that petition as the meaning of Jerusalem's high watch, and Bl. Alfredo Ildefonso Schuster grounds it in the sacred bread as the memorial of Christ's death.' (b) for sections/13-concise-commentary.tex:11: 'St. Gregory the Great (Homiliae in Evangelia, Homily VI, \u00a7 1, PL 76, cols. 1095-1096) carries John's question directly to the scandal of the Cross. Facing death, John asked whether the Lord himself would descend to free the righteous. Jesus answers with six works of power \u2014 including passive pauperes evangelizantur, which Cornelius a Lapide (Vol. 2, p. 52) reads of the poor eagerly receiving the Gospel \u2014 and ends with verse 6's warning. Citing 1 Cor. 1:23 (\"Christ crucified, unto the Jews indeed a stumblingblock, and unto the Gentiles foolishness\"), Gregory observes that men applaud miracles yet stumble at shame: Mira quidem facio, sed abjecta perpeti non dedignor (\"I do indeed marvellous things, but I do not disdain to suffer shameful things,\" Lapide, Vol. 2, p. 52).'",
+      "severity": "blocking"
+    },
+    {
+      "id": "SYN-005",
+      "location": "src/gemini/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/sections/12-concise-themes.tex:2-3; sections/13-concise-commentary.tex:2-3, 25-26, 46-47, 65-66; sections/14-concise-apparatus.tex:1-2, 10-11",
+      "problem": "Every authored section in sections/12-concise-themes.tex, sections/13-concise-commentary.tex, and sections/14-concise-apparatus.tex places \\runninghead{...} after \\section{...} instead of before it. Because src/common/propers-format.tex (lines 52-63) consumes and clears \\tptshortheadtext inside \\sectionmark, placing \\runninghead after \\section leaves the short title stale for the next section. In a compiled probe of synthesis.tex, Page 3 prints the unshortened 'The Propers: Themes and Movement', Page 5 (opening 'John's Question from Prison and Scandal (Matt. 11:2-10)') prints the wrong stale running head 'Themes and Movement', and Page 12 (opening 'References') prints the wrong stale running head 'Scope and Source Note'.",
+      "repair_target": "synthesis",
+      "required_result": "Move every \\runninghead{...} command immediately before its corresponding \\section{...} command in sections/12-concise-themes.tex, sections/13-concise-commentary.tex, and sections/14-concise-apparatus.tex (matching generated/scriptural-date-location-page.tex:6-7), keeping all triptych:concise:* zref markers on their required physical pages so Page 3 displays 'Themes and Movement', Page 5 displays 'John's Embassy and the Scandal of Lowliness', and Page 12 displays 'References'.",
+      "severity": "blocking"
+    },
+    {
+      "id": "SYN-006",
+      "location": "src/gemini/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/sections/14-concise-apparatus.tex:8, 29",
+      "problem": "Two minor apparatus details can be tightened: (1) line 29 cites St. Jerome, Commentarii in Isaiam, 'IX-X (Is. 30:18-19, 27-29), PL 24, cols. 357, 362, 364', omitting Is. 30:26 even though col. 362 (cited at sections/13-concise-commentary.tex:80 against chiliasm) belongs to v. 26 (compare sections/09-references.tex:34, which prints 'Is. 30:18-19, 26-29'); and (2) line 8 packs four scholarly notes into an 87-word sentence opening with audit-flavored wording ('Four controls govern cited authors:').",
+      "required_result": "Update sections/14-concise-apparatus.tex:29 to '(Is. 30:18-19, 26-29)' to match col. 362 and sections/09-references.tex:34, and split line 8 into two plain book-prose sentences opening with 'Four notes govern the cited authors:' rather than 'Four controls...'.",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 0,
+  "observations": [
+    {
+      "location": "src/gemini/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/generated/scriptural-date-location-page.tex; research/chronology-table.tex",
+      "note": "Page 2 (Scriptural Date and Location) is visually legible and usable on one page for passage-to-context/date lookup (verified on Matt. 11:2-10, Ps. 84:7-8, and Is. 30:30); three minor limits belong to the shared chronology projection rather than this synthesis: the Introit Isaiah row prints only Is. 30:30 (from the calendar citation) rather than centonized Is. 30:19, 29-30, Matt. 11:2-10 leaves the narrated event unnamed/unlocated beyond 'Date unresolved', and Rom. 15:4-13 displays no writer or recipient location."
+    }
+  ],
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "roman-1962",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "concise-inventory",
+          "kind": "front-matter",
+          "path": "sections/10-concise-inventory.tex",
+          "references": []
+        },
+        {
+          "depends_on": [
+            "concise-inventory"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "concise-overview",
+          "kind": "front-matter",
+          "path": "sections/11-concise-overview.tex",
+          "references": []
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "communion"
+          ],
+          "key": "concise-chronology",
+          "kind": "front-matter",
+          "path": "generated/scriptural-date-location-page.tex",
+          "references": [
+            "research/chronology-annotations.tex",
+            "research/chronology-table.tex"
+          ]
+        },
+        {
+          "depends_on": [
+            "concise-inventory",
+            "concise-overview"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "concise-themes",
+          "kind": "front-matter",
+          "path": "sections/12-concise-themes.tex",
+          "references": []
+        },
+        {
+          "depends_on": [
+            "concise-themes"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "concise-commentary",
+          "kind": "integrated-commentary",
+          "path": "sections/13-concise-commentary.tex",
+          "references": []
+        },
+        {
+          "depends_on": [
+            "concise-commentary"
+          ],
+          "element_keys": [],
+          "key": "concise-apparatus",
+          "kind": "terminal-apparatus",
+          "path": "sections/14-concise-apparatus.tex",
+          "references": []
+        }
+      ],
+      "document": "liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent",
+      "element_keys": [
+        "introit",
+        "collect",
+        "epistle",
+        "gradual",
+        "alleluia",
+        "gospel",
+        "offertory",
+        "secret",
+        "communion",
+        "postcommunion"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "Gregory the Great",
+            "Jerome",
+            "Hilary of Poitiers",
+            "Thomas Aquinas",
+            "Alfredo Ildefonso Schuster",
+            "Rabanus Maurus",
+            "Cornelius a Lapide"
+          ],
+          "carrying_authors": [
+            "Gregory the Great",
+            "Jerome",
+            "Hilary of Poitiers",
+            "Thomas Aquinas",
+            "Alfredo Ildefonso Schuster"
+          ],
+          "component_keys": [
+            "lane-cross-scandal"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "cross-scandal",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "authors": [
+            "John Chrysostom",
+            "Augustine of Hippo",
+            "Ambrose of Milan",
+            "Thomas Aquinas",
+            "Robert Bellarmine",
+            "Honorius Augustodunensis",
+            "Rupert of Deutz",
+            "Sicard of Cremona",
+            "Cornelius a Lapide"
+          ],
+          "carrying_authors": [
+            "John Chrysostom",
+            "Augustine of Hippo",
+            "Ambrose of Milan",
+            "Thomas Aquinas",
+            "Robert Bellarmine"
+          ],
+          "component_keys": [
+            "lane-praising-city"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "praising-city",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "authors": [
+            "Augustine of Hippo",
+            "Hilary of Poitiers",
+            "Robert Bellarmine",
+            "Ambrose of Milan",
+            "Irenaeus of Lyons",
+            "Bernard of Clairvaux",
+            "Prosper Gu\u00e9ranger",
+            "William Durandus"
+          ],
+          "carrying_authors": [
+            "Augustine of Hippo",
+            "Hilary of Poitiers",
+            "Robert Bellarmine",
+            "Ambrose of Milan",
+            "Irenaeus of Lyons"
+          ],
+          "component_keys": [
+            "lane-pilgrim-ascent"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "pilgrim-ascent",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-chronology",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent",
+    "files": {
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/preamble.tex": "93c252c481a4938db4b70b9f09a0edeaa667a0db8bf94e643caa07e7f2b34619",
+      "src/common/propers-format.tex": "7fd57a91416b5e024011f781e2f124fa2fe07132fbec315abb6f5c0c323ceeec",
+      "src/gemini/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/generated/scriptural-date-location-page.tex": "48056d162247ec453b62a1c501f17ad384acc15b3b76d79f760c17420e316652",
+      "src/gemini/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/research/chronology-annotations.tex": "239ae5958ffb1cf3af307f90d047358a2fee4a1872812b9cfb2bee727e530373",
+      "src/gemini/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/research/chronology-table.tex": "b63ec618771a30ccfd94a8e2e1cf8530ba323fcc6c67ec9825bc2b59f753a931",
+      "src/gemini/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/sections/10-concise-inventory.tex": "9754011948a709f820ae01da852ad38c654ab9e84e669733fc0e959176310c2f",
+      "src/gemini/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/sections/11-concise-overview.tex": "245cd05624501a87d34b91a423c5910a2a8d268c5cc7886db701fbd8a1735220",
+      "src/gemini/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/sections/12-concise-themes.tex": "13fa50ffd730e1c2c777319f6c7ac37ad7eab70f4ec1d10bb80da8c17c65c190",
+      "src/gemini/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/sections/13-concise-commentary.tex": "e814d1fb18cd5fbf772c724f933e76785e906697df8c5edef635be81e0c5e84f",
+      "src/gemini/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/sections/14-concise-apparatus.tex": "9905658733d8b5aa5f90caea5efcef4e803ebae2c3bf34feef94154687831304",
+      "src/gemini/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/synthesis.tex": "3fcd11dee8d68beb25e651f86e11a6c863eeb5aa07bc3027704a5be851f8a916"
+    },
+    "generation_provenance": {
+      "src/gemini/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "20",
+            "81d5ea24d5b46f918fcf703ca2c7f13dd9b7154fa34b674219fac23785449f64",
+            "be9bb051f9d08e1d",
+            "3837eac145d4b05e78f1285b52dc98ffa0309a6e",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "provider": "gemini",
+    "review": "synthesis",
+    "schema": 1
+  },
+  "stage": "synthesis-review",
+  "summary": "Independent cold review of the concise study (src/gemini/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/synthesis.tex and sections/10-concise-inventory.tex through sections/14-concise-apparatus.tex) against the accepted expansive study, bound primary witnesses in src/sources/works/, and the three-document, 1962 proper, and editorial profiles. Cold reading before consulting the expansive study recovered all three interpretations' distinct answers and four patristic disagreements, mechanical preflight and manifest checks passed, and a concrete passage-to-occurrence/place/date lookup on generated/scriptural-date-location-page.tex (Gospel Matt. 11:2-10 pairing unresolved narrated event, Semitic Matthew in Palestine c. A.D. 40-68, and Greek Matthew post-A.D. 70 comparison; Offertory Ps. 84:7-8 pairing unresolved setting and Korahite collection c. 740-536 B.C.; Introit Is. 30:30 pairing Isaiah's ministry in Judah and Jerusalem B.C. 740-701) confirmed Page 2 is legible and usable (this is a source/content synthesis review, not a formal print-export acceptance, though a disposable compilation probe confirmed the 12-page layout and exposed running-head drift). Verdict: CHANGES_REQUIRED on five synthesis-owned blocking findings (SYN-001 through SYN-005) covering compression-introduced source/attribution errors against Lapide, Durandus, Augustine, Honorius, and Rom. 15:6; Page 1 inventory and four-sense overview distortions (Collect subject, adapted Communion English in quotation marks, conflated Bernard/Schuster clause, and garbled Bellarmine subject); comparison-table defects (missing Literal sense in the Four Senses row and Rupert of Deutz shifted into Interpretation III); recurring register, read-aloud, calendar-aside, spatial-pointer, and untranslated-Latin defects; and misplaced \\runninghead commands printing stale headers on Pages 3, 5, and 12 (plus one advisory, SYN-006)."
+}

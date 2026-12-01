@@ -3237,6 +3237,43 @@ units:
           from: {year: 100, era: bc}
           label: "may have been written around 100 B.C."
 
+  - id: critical.gospel-of-luke
+    title: The Gospel of Luke in the NABRE introduction
+    scope: {book: Luke}
+    dates:
+      - profile: catholic-critical-v1
+        disposition: preferred
+        basis_class: catholic-critical
+        sources: [passage.united-states-conference-of-catholic-bishops.new-american-bible-revised-edition.english-usccb-web-2026-07-28.luke-introduction]
+        basis: >-
+          The introduction reports that many scholars propose AD 80–90 on
+          literary grounds including the use of Mark and apparent knowledge
+          of the destruction of Jerusalem. The interval dates the writing.
+        date:
+          precision: interval
+          from: {year: 80, era: ad}
+          to: {year: 90, era: ad}
+          label: "AD 80–90 proposed by many scholars"
+
+  - id: critical.second-epistle-of-peter
+    title: The later composition of Second Peter
+    scope: {book: 2Pet}
+    dates:
+      - profile: catholic-critical-v1
+        disposition: preferred
+        basis_class: catholic-critical
+        sources: [artifact.united-states-conference-of-catholic-bishops.new-american-bible-revised-edition.2026-11-30-usccb-web.peter-source-16f60e38]
+        basis: >-
+          The NABRE introduction, paragraphs on authorship, places the work
+          in the first or even second quarter of the second century on the
+          later-author account. It cites the apostles as a previous generation,
+          the collected Pauline letters and the literary relation with Jude.
+        date:
+          precision: interval
+          from: {year: 101, era: ad}
+          to: {year: 150, era: ad}
+          label: "First or second quarter of the second century AD (later author)"
+
   - id: critical.book-of-baruch.final-formation
     title: The final formation of the Book of Baruch
     relation: final-formation

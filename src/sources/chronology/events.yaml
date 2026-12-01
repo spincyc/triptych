@@ -507,6 +507,47 @@ events:
             of: life-of-christ.nativity
             statement: when he was twelve years old
           label: "When he was twelve years old"
+  - id: life-of-christ.preaching-of-john-the-baptist
+    title: John the Baptist preaches and baptizes in the desert by the Jordan
+    orientation_title: "John preaches and baptizes in the desert"
+    note: >-
+      NAMED, NOT DATED. Mark 1:4-8 narrates John baptizing in the desert,
+      the people of Judea and Jerusalem baptized by him in the Jordan
+      confessing their sins, his dress and food, and his preaching of one
+      mightier coming after him; Mark gives no year. Luke 3:1-3 dates the
+      word of God coming to John by the fifteenth year of Tiberius and other
+      synchronisms. Maas, "Jesus Christ" (Catholic Encyclopedia vol. 8, 1910,
+      the tracked article text), says that Luke 3:1 "assigns the beginning of
+      St. John the Baptist's mission to the 'fifteenth year of the Tiberius
+      Caesar'" and that this year is A.U.C. 782 reckoned from Tiberius's sole
+      reign or A.U.C. 778 reckoned from his association with Augustus; he
+      names no A.D. year and does not choose between the two except by
+      placing the public life of Jesus "about A.U.C. 779". This corpus
+      converts A.U.C. only through a stated derivation, and its ruling under
+      life-of-christ.baptism treats a value obtained from the associate-reign
+      reckoning as reported-excluded. Deriving a claim here would need a
+      profile ruling the research stage of PC-S02-B (2026-11-30) did not make,
+      so the subject holds no claim (guidance/scripture-chronology.md 6.1 and
+      15, step 6). The subject is named so that Mark's narrative of John's
+      preaching is bound to the event it narrates rather than left to the
+      Gospel's composition alone.
+  - id: life-of-christ.john-begins-preaching
+    title: John preaches repentance at the Jordan
+    dates:
+      - profile: catholic-traditional-v1
+        disposition: preferred
+        basis_class: scripture
+        sources: [bible:douay-rheims:Luke.3.1, bible:douay-rheims:Luke.3.2, bible:douay-rheims:Luke.3.3, artifact.united-states-conference-of-catholic-bishops.new-american-bible-revised-edition.2026-11-30-usccb-web.john-date-2e55d83f]
+        basis: >-
+          Luke places John's call to preach in Tiberius's fifteenth year.
+          The NABRE note on Luke 3:1 bounds its calendar equivalent by
+          alternative ways of counting the first regnal year.
+        date:
+          precision: range
+          from: {year: 27, era: ad}
+          to: {year: 29, era: ad}
+          label: "Tiberius’s fifteenth year, AD 27–29 by different reckonings"
+
   - id: life-of-christ.baptism
     title: The Baptism of Our Lord
     note: >-
@@ -698,6 +739,68 @@ events:
           remain verbatim in the label and basis. Equal year endpoints mean the
           event falls somewhere within the stated part of A.D. 27; they do not
           turn the seasonal interval into an exact day.
+        date:
+          precision: interval
+          from: {year: 27, era: ad}
+          to: {year: 27, era: ad}
+          label: >-
+            derived A.D. 27 from About Pentecost, A.U.C. 780- Autumn, 780
+          derivation:
+            rule: >-
+              Use Maas's express equivalence A.U.C. 782 = A.D. 29 as the
+              source-internal epoch and subtract 753 from each A.U.C. year;
+              preserve the source's seasonal bounds without converting them
+              into unsupported months or days.
+            inputs: [chronology.maas-auc-782-ad-29-calibration]
+            note: >-
+              The named input has exactly one claim: Maas's A.U.C. 782 = A.D.
+              29 equivalence. It is separate from the historical Crucifixion
+              event and its several disputed dates.
+  - id: life-of-christ.embassy-of-john-from-prison
+    title: John the Baptist sends two disciples from prison to Jesus, and Jesus speaks of John to the multitudes
+    orientation_title: "John sends disciples from prison; Jesus speaks of John"
+    note: >-
+      Added 2026-11-29 by the Claude research stage (iteration 0) of the
+      Second Sunday of Advent (1962), whose Gospel is Matthew 11:2-10. The
+      subject is the embassy as Matthew narrates it: John, hearing in prison
+      of the works of Christ, sends two disciples to ask whether He is the one
+      to come; Jesus answers by His works, and as they go He speaks to the
+      multitudes concerning John (Matthew 11:2-19). Maas names the same
+      episode in his Third Journey, after the raising at Naim, and this claim
+      is derived from his heading exactly as the Naim event's is. It dates
+      the embassy and the speaking, not the prophecy of Malachias that verse
+      10 quotes, and no prophetic-referent binding is made.
+    dates:
+      - profile: catholic-traditional-v1
+        disposition: preferred
+        basis_class: derived
+        orientation_qualification: "Maas's chronology"
+        basis: >-
+          A. J. Maas, Jesus Christ, Catholic Encyclopedia VIII (1910),
+          III.B.3, printed p. 380, heads the Third Journey "About Pentecost,
+          A.U.C. 780- Autumn, 780" and writes that Jesus "resuscitates the son
+          of the widow at Naim, and shortly afterwards receives the messengers
+          sent by John from his prison in Machaerus" (the page prints
+          "Machaerus" with the ligature). The chapters he cites for the
+          journey are Luke 7-8, Mark 3-4 and Matthew 4, 8, 9, 12 and 13; he
+          does not cite Matthew 11, so the identification of Matthew's account
+          with this episode rests on its parallel, Luke 7:18-23, which follows
+          Naim in Luke's order. The same article expressly equates A.U.C. 782
+          with A.D. 29; applying that source-internal reckoning gives A.D. 27
+          for both bounds of the seasonal interval.
+        sources:
+          - bible:douay-rheims:Matt.11.2
+          - bible:douay-rheims:Matt.11.3
+          - bible:douay-rheims:Matt.11.7
+          - passage.catholic-encyclopedia.volume-8.new-york-1910.maas-journeys-three-five
+          - artifact.catholic-encyclopedia.volume-8.new-york-1910.newadvent-08377a-f81e2c23-article-text
+        note: >-
+          The source prints the Third Journey's interval only in Anno Urbis
+          Conditae. As for the Naim event, the structured A.D. value is an
+          explicit derivation from the single-claim Maas calibration anchor:
+          782 A.U.C. = A.D. 29, hence A.U.C. 780 = A.D. 27. The seasonal limits
+          remain verbatim in the label and basis; equal year endpoints do not
+          turn the interval into a day.
         date:
           precision: interval
           from: {year: 27, era: ad}

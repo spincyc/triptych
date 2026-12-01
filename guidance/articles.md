@@ -30,7 +30,15 @@ comparative inventory that prose cannot audit reliably.
 
 In mixed work, theological reasons do not create juridic obligations, legal
 permission does not settle theology or prudence, and historical practice does
-not establish present law.
+not establish present law. When citing nineteenth-century manuals or pre-1962
+ritual books (such as the 1879/1908 Roman Breviary, the 1889 *Manual of
+Prayers*, or the 1921 *Baltimore Catechism*), verify whether the discipline
+was later revised — notably St.\ Pius X's 1911 *Divino afflatu* Psalter
+reform, Pope Pius XII's 1955 *Cum nostra hac aetate* suppression of octaves,
+Pope St.\ Paul VI's 1967 *Indulgentiarum doctrina* indulgence reform and 1972
+*Sacram unctionem infirmorum* anointing revision, and the 1983 *Code of Canon
+Law* — and state historical practice in its period rather than in timeless
+present tense.
 
 ## Voice and argumentative movement
 
@@ -92,7 +100,11 @@ being one.
 Work the original language, the Septuagint and the Vulgate where they
 bear, and the reception in both the Jewish and the Christian traditions
 where both are relevant — reading each witness at its own locus, never
-through a quotation in a later author. Preserve disagreement among them
+through a quotation in a later author. Summarizing a commentator's reading
+from a catalog-only metadata record (`edition.toml`) without inspecting the
+text at its locus does not satisfy this requirement; either inspect a
+witness at the locus or keep the study bounded to witnesses actually read.
+Preserve disagreement among them
 instead of harmonizing it. Report material negative results as findings:
 that the Fathers did not notice a difficulty, or that a widely repeated
 claim has no source behind it, is worth more to a reader than another
@@ -157,4 +169,7 @@ declares its title-page fields and section lists rather than writing
 The thesis must be answered from exact, fit-for-purpose sources; serious
 counterarguments and uncertainties must receive fair treatment; theological and
 legal authority levels must remain distinct; and every legal conclusion must be
-reproducible from the identified law, jurisdiction, facts, and date.
+reproducible from the identified law, jurisdiction, facts, and date. Apply the
+universal Catholic-voice, plain-prose, pedagogy, and blind-reader cold-review
+standards in `guidance/editorial.md` across the entire article, including
+textbooks, scope appendices, and references.

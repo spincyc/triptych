@@ -1,0 +1,80 @@
+schema_version = 1
+id = "pc-obj-humeral-veil"
+category = "vesture-and-ministry"
+sort_order = 609
+plate_id = "pc-plt-09-vesture-choir-solemn"
+composition_plate_ids = []
+plate_position = "Right figure, oblong fringed white cloth draped over shoulders with ends wrapping completely over both hands around a lidded ciborium (Plate IX)"
+preferred_english_name = "Humeral Veil"
+latin_headword = "Velum humerale"
+alternate_english_names = ["Benediction Veil"]
+alternate_latin_names = ["Velum"]
+pronunciation_key = "VEH-loom oo-meh-RAH-leh"
+
+[edition_disposition]
+edition_locale = "2008-latin-2011-us-english"
+as_of = "2026-11-25"
+disposition = "provided"
+scope_level = "universal-roman"
+territorial_note = ""
+
+[identification]
+summary = "The humeral veil is the long oblong fringed white cloth draped across the shoulders and clasped in front so its ends completely envelop the minister's hands when holding the monstrance or ciborium during Eucharistic Benediction and processions."
+appearance = "At right on Plate IX, over an alb and straight priestly stole, a broad rectangular white shawl with fringed ends wraps completely around both hands supporting a closed lidded ciborium so bare hands never grip the vessel."
+placement_and_use = "A bishop, priest, or deacon wears the Eucharistic humeral veil when imparting Benediction with the monstrance (over a white cope) or with a ciborium (Holy Communion and Worship of the Eucharist Outside Mass nn. 91–92). It is likewise required for solemn Eucharistic processions such as Corpus Christi and for transferring the Blessed Sacrament to the altar of reposition on Holy Thursday evening (Roman Missal, Holy Thursday). Extraordinary ministers and altar servers never impart Benediction and never wear the Eucharistic humeral veil. Distinguish it from the narrower shoulder veil (vimpa) worn by servers holding a bishop's miter or crosier at pontifical liturgies (Caeremoniale Episcoporum 1984)."
+liturgical_colors = "White, or gold on more solemn Eucharistic celebrations."
+
+[ministers_and_handling]
+ordinary_ministers = ["bishop", "priest", "deacon"]
+prepares = ["sacristan", "altar-server"]
+server_boundary = "presents"
+server_boundary_summary = "Place evenly across the priest's or deacon's shoulders and fasten the clasp for Benediction or Holy Thursday transfer; never wear it yourself."
+safety_warning = "Check that the front clasp or ties fasten smoothly without pulling at the collar, and keep the long fringed ends clear of lighted candles on the altar steps as the celebrant ascends to lift the monstrance or ciborium."
+
+[audience_text]
+altar_server = "This fringed white shawl wraps completely over the priest's or deacon's hands so he holds the sacred vessel through the cloth, showing that Christ Himself gives the blessing. You never wear it to carry the Blessed Sacrament, but you play an important supporting part at Benediction and on Holy Thursday. Step behind the kneeling priest or deacon when signaled, drape the veil evenly over his shoulders with its center cross straight down his back, fasten the front clasp gently, and step clear of its ends as he rises."
+sacristan = "Lay out a clean, pressed white humeral veil beside the credence table or sanctuary steps before Eucharistic Benediction, Corpus Christi processions, and the Holy Thursday Evening Mass of the Lord's Supper (Holy Communion and Worship of the Eucharist Outside Mass nn. 91–92). Check that its front clasp or ribbon ties fasten smoothly and that any inner hand-pockets are intact. Store narrower episcopal shoulder veils (vimpas) labeled apart from the Eucharistic humeral veil."
+general_reader = "During Eucharistic Benediction, Corpus Christi processions, and the Holy Thursday transfer of the Blessed Sacrament, the priest or deacon drapes this long fringed white shawl across his shoulders. He then wraps its ends completely around his hands before lifting the monstrance or ciborium."
+
+[relationships]
+confusable_with = ["pc-obj-cope", "pc-obj-stole"]
+related_objects = ["pc-obj-ciborium", "pc-obj-alb", "pc-obj-hist-subdeacon-tunicle-maniple"]
+
+[symbolism]
+has_sourced_symbolism = true
+text = "Covering the minister's hands in clean white cloth while raising the monstrance or ciborium expresses profound reverence before Christ's Real Presence and visibly shows that Christ Himself—not the human minister—imparts the Eucharistic blessing."
+evidence_class = "liturgical-source"
+attribution = "Holy Communion and Worship of the Eucharist Outside Mass (1973) nn. 91–92; Roman Missal (2008/2011), Evening Mass of the Lord's Supper"
+
+[counterpart_1962]
+relationship = "changed use"
+locus_1962 = "Missale Romanum (1962), Ritus Servandus VII.9, X.8; Holy Thursday Transfer"
+comparison = "In the 1962 Roman Missal, the humeral veil served both Eucharistic Benediction and processions and, at Solemn High Mass, the subdeacon, who wore it from the Offertory to the Our Father (Pater Noster) to hold the empty paten (Ritus Servandus VII.9, X.8). After Paul VI's Ministeria quaedam (1972) suppressed the subdiaconate and the revised Order of Mass omitted paten-holding, the humeral veil serves exclusively for Eucharistic Benediction, processions, and Holy Thursday transfer."
+
+[historical_transition]
+is_superseded = false
+period_range = ""
+controlling_act = ""
+current_status = ""
+
+[audiences]
+comprehensive = true
+altar_server = true
+sacristan = true
+general_reader = true
+
+[sources]
+note_key = "N39"
+primary_loci = [
+  "Holy Communion and Worship of the Eucharist Outside Mass (1973) 91–92",
+  "Roman Missal (2002/2008/2011), Holy Thursday Evening Mass of the Lord's Supper",
+  "Caeremoniale Episcoporum (1984)",
+  "Ministeria quaedam (1972)",
+]
+source_bindings = [
+  "edition.catholic-church.missale-romanum.vatican-typica-tertia-2002",
+  "edition.paul-vi.ministeria-quaedam.latin-vatican-web-2026-07-27",
+  "edition.catholic-church.missale-romanum.vatican-typica-1962",
+]
+verification_state = "checked-against-primary-and-official-witness"
+rights_note = "Original analytical description; no protected liturgical wording reproduced verbatim."

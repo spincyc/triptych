@@ -1,0 +1,84 @@
+schema_version = 1
+id = "pc-obj-tabernacle"
+category = "sanctuary-furnishings"
+sort_order = 105
+plate_id = "pc-plt-02-furnishings"
+composition_plate_ids = ["pc-plt-01-sanctuary"]
+plate_position = "Bottom right (Plate II); recessed rear niche (Plate I)"
+preferred_english_name = "Tabernacle"
+latin_headword = "Tabernaculum"
+alternate_english_names = ["Eucharistic Tabernacle"]
+alternate_latin_names = []
+pronunciation_key = "tah-behr-NAH-koo-loom"
+
+[edition_disposition]
+edition_locale = "2008-latin-2011-us-english"
+as_of = "2026-11-25"
+disposition = "required"
+scope_level = "universal-roman"
+territorial_note = ""
+
+[identification]
+summary = "The tabernacle is the immovable, solid, locked sacred shrine in which the Most Holy Eucharist is reserved for Viaticum (Holy Communion for the dying), Communion of the sick, and the adoration of the faithful."
+appearance = "At bottom right of Plate II stands a solid metal safe with lockable double doors bearing relief crosses atop a stone pedestal. Plate I shows a domed opaque metal tabernacle on a pillar inside a recessed rear sanctuary niche, paired in both views with a hanging sanctuary lamp."
+placement_and_use = "Universal law calls for ordinarily one tabernacle in a church, immovable, made of solid opaque material, securely locked against profanation, and blessed before use (GIRM 314; Code of Canon Law, can. 938; Redemptionis Sacramentum 130). Because the sign of Mass is clearer when the tabernacle stands apart from the altar of celebration, the Diocesan Bishop decides between two sites (GIRM 315). It may stand elsewhere in the sanctuary (including on a former high altar no longer used for Mass) or in an adoration chapel organically connected to the church and readily visible to the faithful. The pastor or rector must diligently safeguard the tabernacle key (Code of Canon Law, can. 938 §5)."
+liturgical_colors = "Ordinarily displayed in its noble metal finish; a fabric tabernacle veil (conopaeum) in white or the color of the day remains a lawful custom though no longer universally required by GIRM 314."
+
+[ministers_and_handling]
+ordinary_ministers = ["bishop", "priest", "deacon"]
+prepares = ["priest", "deacon"]
+server_boundary = "clergy-reserved"
+server_boundary_summary = "Genuflect on the right knee outside Mass and at its start and close; never open the tabernacle or touch its key."
+safety_warning = "Custody of the tabernacle key belongs to the pastor or rector (Code of Canon Law, can. 938 §5); never leave the key unattended or open the tabernacle without liturgical authority."
+
+[audience_text]
+altar_server = "Inside the locked tabernacle rests the Body of Christ Himself. Whenever the sanctuary lamp burns beside it, genuflect on your right knee when passing outside Mass, and at the beginning and end of Mass when the tabernacle stands in the sanctuary. If you carry the processional cross or lighted candles, make a simple bow of the head instead. Never open the tabernacle, hold its key, or reach inside; only clergy, instituted acolytes, or duly mandated extraordinary ministers for Communion handle the reserved Blessed Sacrament."
+sacristan = "Keep the exterior of the tabernacle, its stone pedestal, and the surrounding prayer area spotless while honoring the pastor's responsibility for the key (Code of Canon Law, can. 938 §5). Confirm with the clergy that a clean linen corporal lines the interior floor and that the oil or wax sanctuary lamp burns continuously whenever hosts are reserved (GIRM 316). On Good Friday, coordinate with the clergy to leave the tabernacle empty and open until the Easter Vigil."
+general_reader = "Set in a quiet place of honor, the tabernacle is the locked sacred dwelling where consecrated Hosts are kept after Mass. From it, Christ is carried without delay to the sick and the dying as Viaticum (food for the journey) and adored in silent prayer. Placing the tabernacle apart from the altar of celebration, either elsewhere in the sanctuary or in an adjoining chapel as the Diocesan Bishop decides, keeps clear the distinction between the sacrifice offered on the altar and Christ's abiding presence in reservation."
+
+[relationships]
+confusable_with = []
+related_objects = ["pc-obj-sanctuary-lamp", "pc-obj-ciborium", "pc-obj-pyx", "pc-obj-altar"]
+
+[symbolism]
+has_sourced_symbolism = true
+text = "The Church honors the tabernacle as the dwelling of Christ's abiding sacramental presence among His people, recalling the Lord's promise to Israel in Ex 25:8 (“And they shall make me a sanctuary, and I will dwell in the midst of them:”). Setting it apart from the altar keeps distinct the sign of reserved presence for adoration and Viaticum from the sacrificial action of Mass. St. Thomas Aquinas grounds Eucharistic reservation above all in bringing the sacrament to the sick without delay."
+evidence_class = "liturgical-source"
+attribution = "GIRM 314–315; Eucharisticum Mysterium (1967) 53–55; Ex 25:8; St. Thomas Aquinas, Summa Theologiae III, q. 83, a. 5, ad 11"
+
+[counterpart_1962]
+relationship = "materially changed"
+locus_1962 = "Codex Iuris Canonici (1917) cann. 1268–1269; Missale Romanum (1962), Ritus Servandus II.2"
+comparison = "Both the 1917 Code (cann. 1268–1269) and current law (1983 Code of Canon Law, can. 938; GIRM 314) mandate one immovable, solid, opaque, securely locked tabernacle. In 1917/1962 discipline, the veiled tabernacle ordinarily stood at the center of the high altar. Under GIRM 315, the Diocesan Bishop places it apart from the altar of celebration—either elsewhere in the sanctuary or in a connected adoration chapel—and a tabernacle veil is no longer universally required."
+
+[historical_transition]
+is_superseded = false
+period_range = ""
+controlling_act = ""
+current_status = ""
+
+[audiences]
+comprehensive = true
+altar_server = true
+sacristan = true
+general_reader = true
+
+[sources]
+note_key = "N05"
+primary_loci = [
+  "GIRM 274, 314–317",
+  "1983 Code of Canon Law, can. 938",
+  "Redemptionis Sacramentum (2004) 130–131",
+  "Eucharisticum Mysterium (1967) 52–55",
+]
+source_bindings = [
+  "edition.catholic-church.institutio-generalis-missalis-romani.latin-missale-romanum-typica-tertia-2002",
+  "edition.catholic-church.institutio-generalis-missalis-romani.english-us-2011-emended-2021",
+  "edition.catholic-church.codex-iuris-canonici-1983.latin-vatican-web-codex-2026-07-25",
+  "edition.acta-papal-archives.aas.096.2004-acta-aas-096",
+  "edition.catholic-church.codex-iuris-canonici-1917.vatican-polyglot-1918",
+  "edition.catholic-church.missale-romanum.vatican-typica-1962",
+  "edition.thomas-aquinas.summa-theologiae.english-dominicans-gutenberg-tertia-2006",
+]
+verification_state = "checked-against-primary-and-official-witness"
+rights_note = "Original analytical description; no protected liturgical wording reproduced verbatim."

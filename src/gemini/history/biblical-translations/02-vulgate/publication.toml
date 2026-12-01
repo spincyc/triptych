@@ -1,0 +1,32 @@
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[document]
+type = "historical-account-v1"
+
+[document.main]
+pdftitle = "The Vulgate: From Old Latin Plurality and Jerome's Workshop to the Nova Vulgata"
+pdfsubject = "A textual and ecclesial history of the Latin Bible"
+family-format = "history/biblical-translations/account-format"
+title = "The Vulgate"
+subtitle = "From Old Latin Plurality and Jerome's Workshop to the Nova Vulgata"
+description = "A textual and ecclesial history of the Latin Bible"
+series = "Biblical Translation Histories (BT-02)"
+body = [
+  "sections/00-question",
+  "sections/10-vetus-latina",
+  "sections/20-damasus-gospels-nt",
+  "sections/30-three-latin-psalters",
+  "sections/40-bethlehem-hebraica-augustine",
+  "sections/50-deuterocanon-composite",
+  "sections/60-medieval-transmission",
+  "sections/70-printing-trent-sixto-clementine",
+  "sections/80-textual-case-studies",
+  "sections/90-modern-nova-vulgata",
+]
+appendices = [
+  { source = "sections/100-scope-method", roles = ["scope-appendix"] },
+  { source = "sections/110-timeline", roles = ["timeline"] },
+  { source = "sections/120-references", roles = ["references"] },
+]

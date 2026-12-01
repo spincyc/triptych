@@ -1,0 +1,73 @@
+{
+  "artifact_path": "src/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/research/source-dispositions.toml",
+  "checks": [
+    "sha256sum packet = 2a22f28993d3565e5857d0805f90bbc5f22bf2052e3087bb99fe58b92d17cfed (match)",
+    "every tracked payload behind bindings 1-81 re-hashed: all match; every fingerprinted binding's tools/source-library fingerprint equals its pin (74 fingerprinted, 7 leads) (verify.log)",
+    "python3 scripts/_proper_study.py binding-digests: against source registration 2 only bindings 31 and 60 changed (research iteration 3), and research's re-pinned rows match; after this stage bindings 1-81 are unchanged and binding 82 is 7d21275664457865944d22c652080b81ff612dcb7c08ba2698062a1a4fa95f80",
+    "fde2303a (80,178 bytes), 0eb1c68d (173,214 bytes) and Catena on Luke OCR 1455eb5f re-hashed and matched before use; Catena lines 12200-12209 read for the V.109/V.110 placement",
+    "gen_ambrose.py asserts every kept word is the raw word in order and only section labels, the leading '.' and the column markers 1378-1382 were dropped",
+    "tools/source-library search 27-isaias-search-text-a5dddc97 salvandas: 0 lines (salvand: 1 line, Isa 63:1, confirming the tool sees the text)",
+    "python3 scripts/_proper_study.py source-dispositions --mode source: pass",
+    "python3 scripts/_proper_study.py check --phase research --mode source --require-source-dispositions: pass",
+    "tools/source-library validate: valid (artifact=11855, passage=12861, bindings=7266; replays binding 82's receipt)",
+    "python3 scripts/_catena.py check: catena valid (fragments=2146, was 2137)",
+    "tools/tpt source-reader structure --strict: written to the default .scratch/browser-data-work/structure/sources (20195 files); --strict --check: current",
+    "make -k check-sources: every target passes except check-publication-inventories (this leaf not yet in claude-publications-v1.toml; owned by install-publication); failure set identical to source registration 2's"
+  ],
+  "deferred_or_rejected": {
+    "unchanged from iteration 2": "pseudo-bede-in-mt-2-matt-11-2-6 (70, rejected: dependent-copy, work-record, page-image-collation); Aquinas Super Rom. 15 (49) and Super Ps. 49 (50): passage-record, retained-text; Hilary Tract. Ps. 121 (55); Honorius (63), Gueranger (65, 66) with scripture-extent; Aquinas Super Mt. 11 (68); Anthony of Padua (69); Bute lessons 5, 7, 8 (25-27); Chrysostom Hom. in Mt. 36-37 (28) and Hom. in Rom. 27 context (29); Hilary In Mt. 11 (30); Jerome In Mt. II (32) and In Is. IV, IX, X (33); Bellarmine Ps 49 expl. 4 (38); Rupert, Sicard, Durandus, Schuster (41-44); criteria as recorded in source-dispositions.toml"
+  },
+  "disposition": "PASS",
+  "iteration": 3,
+  "notes": "Advisories: RES-010 and RES-012 were cleared by research iteration 3. RES-013 is now met by its first option: the search is bound as a receipt (binding 82) over a text/plain representation registered here, and scope.md 2.3 and 3 cite it. The Ambrose wording is the dated Wikisource state of the Corpus Corporum transcription, copied mechanically; it was not collated with a page image of PL 15 or with Schenkl's CSEL text, as recorded in the artifact notes, the row reason and scope.md 14.9. The Clementine derivative is named 27-isaias-search-text-*, outside the verse-text-*, verse-aliases-* and book-index-* prefixes the bible tooling globs. Nothing was fetched from the network. interpretations.md, context.md, chronology records and src/sources/chronology/profile-contract-rereview-manifest.tsv were not touched; bindings 1-81 are unchanged. No sub-agents were used. Scratch: <worker-scratch>/workers/source-registration-3 (scripts/verify.py and verify.log; scripts/gen_ambrose.py and build/ambrose-registered.json; scripts/gen_isaias.py; scripts/edit_records.py; scripts/edit_scope.py; digests.txt, digests-2.txt, validate-*.log, checks-*.log, check-sources.log).",
+  "paths": [
+    "src/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/research/source-bindings.toml",
+    "src/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/research/source-dispositions.toml",
+    "src/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/research/scope.md",
+    "src/sources/commentary/fragment-loci.yaml",
+    "src/sources/works/ambrose/expositio-evangelii-secundum-lucam/editions/2026-09-05-latin-migne-wikisource-book-5/artifacts/luke-7-19-28-checked-e0f6644a/artifact.toml",
+    "src/sources/works/ambrose/expositio-evangelii-secundum-lucam/editions/2026-09-05-latin-migne-wikisource-book-5/artifacts/luke-7-19-28-checked-e0f6644a/text.txt",
+    "src/sources/works/ambrose/expositio-evangelii-secundum-lucam/editions/2026-09-05-latin-migne-wikisource-book-5/passages/luke-7-19-21.toml",
+    "src/sources/works/ambrose/expositio-evangelii-secundum-lucam/editions/2026-09-05-latin-migne-wikisource-book-5/passages/luke-7-22.toml",
+    "src/sources/works/ambrose/expositio-evangelii-secundum-lucam/editions/2026-09-05-latin-migne-wikisource-book-5/passages/luke-7-23.toml",
+    "src/sources/works/ambrose/expositio-evangelii-secundum-lucam/editions/2026-09-05-latin-migne-wikisource-book-5/passages/luke-7-24.toml",
+    "src/sources/works/ambrose/expositio-evangelii-secundum-lucam/editions/2026-09-05-latin-migne-wikisource-book-5/passages/luke-7-24-25.toml",
+    "src/sources/works/ambrose/expositio-evangelii-secundum-lucam/editions/2026-09-05-latin-migne-wikisource-book-5/passages/luke-7-25.toml",
+    "src/sources/works/ambrose/expositio-evangelii-secundum-lucam/editions/2026-09-05-latin-migne-wikisource-book-5/passages/luke-7-26-27.toml",
+    "src/sources/works/ambrose/expositio-evangelii-secundum-lucam/editions/2026-09-05-latin-migne-wikisource-book-5/passages/luke-7-28a.toml",
+    "src/sources/works/ambrose/expositio-evangelii-secundum-lucam/editions/2026-09-05-latin-migne-wikisource-book-5/passages/luke-7-28b.toml",
+    "src/sources/works/catholic-church/vulgata-clementina/editions/ebible-latvuc/artifacts/27-isaias-search-text-a5dddc97/artifact.toml",
+    "src/sources/works/catholic-church/vulgata-clementina/editions/ebible-latvuc/artifacts/27-isaias-search-text-a5dddc97/27-isaias.txt"
+  ],
+  "registered_sources": {
+    "bindings_added": [
+      "82: negative-search of 27-isaias-search-text-a5dddc97 for 'salvandas', raw-line-literal-casefold-v1, matching_line_count 0; row vulgata-clementina-isaias-no-salvandas (not-commentary)"
+    ],
+    "canonical_edges": "9 rows appended to src/sources/commentary/fragment-loci.yaml, Vulgate numbering: Luke 7:19-21 (V.93-99), 7:22 (100-101), 7:23 (102), 7:24 (103-106), 7:24-25 (107), 7:25 (108), 7:26-27 (109), 7:28 (110), 7:28 (111, first part). Extents follow the printing's lemmata; 109 and 110 (one lemma) are divided by their own references to vv. 27 and 28, where the Oxford Catena on Luke also places them (1455eb5f lines 12200-12203, 12204-12209). Each has composition_date_unestablished, as the work's other Migne passages do.",
+    "disposition_counts": "89 rows over 82 bindings: 13 admitted, 24 deferred, 1 rejected, 44 not-commentary, 7 lead",
+    "new_artifacts": [
+      "artifact.ambrose.expositio-evangelii-secundum-lucam.latin-migne-wikisource-book-5.luke-7-19-28-checked-e0f6644a (checked-transcription, tracked, public-domain; derived_from ...latin-migne-wikisource-book-5.wikisource-book-5-fde2303a; the exposition paragraphs at raw lines 77-98 one per line, line 95 divided at section 110, line 98 kept to the end of the first part of section 111; Migne column markers and section labels removed, nothing else changed; precedent luke-21-checked-8b4463fd of the same work; SHA-256 e0f6644aac783698e7f1007bc5944cbe522a233b20fa7e5b3d328f275b42e926, 13,695 bytes, 9 lines)",
+      "artifact.catholic-church.vulgata-clementina.ebible-latvuc.27-isaias-search-text-a5dddc97 (normalized-text, text/plain, tracked, public-domain; derived_from verse-text-27-isaias-0eb1c68d; header dropped, each row written as 'Is C:V text', wording unchanged; 1,292 lines; SHA-256 a5dddc97c3882c6b35e63c5b510892cb3ba0d203a43cfe22d3a8a77c48add3c4, 173,190 bytes)"
+    ],
+    "new_passages_admitted": [
+      "passage.ambrose.expositio-evangelii-secundum-lucam.latin-migne-wikisource-book-5.luke-7-19-21",
+      "passage.ambrose.expositio-evangelii-secundum-lucam.latin-migne-wikisource-book-5.luke-7-22",
+      "passage.ambrose.expositio-evangelii-secundum-lucam.latin-migne-wikisource-book-5.luke-7-23",
+      "passage.ambrose.expositio-evangelii-secundum-lucam.latin-migne-wikisource-book-5.luke-7-24",
+      "passage.ambrose.expositio-evangelii-secundum-lucam.latin-migne-wikisource-book-5.luke-7-24-25",
+      "passage.ambrose.expositio-evangelii-secundum-lucam.latin-migne-wikisource-book-5.luke-7-25",
+      "passage.ambrose.expositio-evangelii-secundum-lucam.latin-migne-wikisource-book-5.luke-7-26-27",
+      "passage.ambrose.expositio-evangelii-secundum-lucam.latin-migne-wikisource-book-5.luke-7-28a",
+      "passage.ambrose.expositio-evangelii-secundum-lucam.latin-migne-wikisource-book-5.luke-7-28b"
+    ],
+    "new_work_or_edition_records": [],
+    "rows_newly_admitted": [
+      "ambrose-in-luc-5-93-111-luke-7 (binding 31; binding unchanged, its passages controlled through derived_from)"
+    ]
+  },
+  "shared_defects": [
+    "Unchanged from research/scope.md section 11 and source registration 2, for their owners (Latin provenance ledger, station control, formulary-loci, the chronology tool's Introit reading, the Ps 49 Nativity binding, psalm-attribution rows, author-standing rows for Anthony of Padua and Alphonsus, the Anthony locus_pattern; the Bede Corpus Corporum edition note about PL 92 page images; the remote reason on wikisource-in-lucam-116db0ca; no work record for the Matthew exposition printed in PL 92 under Bede's name; print-mode research check needing the Gregory EPUB sidecar hydrated)."
+  ],
+  "stage": "source-registration",
+  "summary": "Packet SHA-256 verified. Re-verified all 81 bindings after research iteration 3 (tracked payloads re-hashed and matched, every fingerprint recomputed and equal to its pin; only bindings 31 and 60 changed digest, and research's re-pinned rows match). Admitted the deferred Ambrose row (binding 31, In Luc. V.93-111) as nine verified passages on a new tracked checked derivative of the bound Wikisource text, each with a canonical edge on Luke 7:19-28. Registered a text/plain representation of the Clementine Isaiah and bound the 'salvandas' negative search on it as binding 82 (0 lines, replayed by validation), with a not-commentary row. scope.md 2.3, 3, 5, 14 and 14.2 reconciled and 14.9 added. All required checks pass except the expected check-publication-inventories."
+}

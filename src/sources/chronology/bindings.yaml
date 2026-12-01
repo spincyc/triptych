@@ -8,6 +8,12 @@ numbering: vulgate
 updated: '2026-11-02'
 bindings:
   - relation: narrated-event
+    event: life-of-christ.john-begins-preaching
+    scope: [{book: Luke, chapter: 3, first: 1, last: 6}, {book: Mark, chapter: 1, first: 1, last: 8}]
+    sources: [bible:douay-rheims:Luke.3.1, bible:douay-rheims:Luke.3.2, bible:douay-rheims:Luke.3.3, bible:douay-rheims:Mark.1.3, bible:douay-rheims:Mark.1.4, bible:douay-rheims:Mark.1.5]
+    note: Luke supplies the synchronism for the two accounts of John's preaching and baptism at the Jordan. Neither range includes Jesus' baptism.
+
+  - relation: narrated-event
     event: life-of-christ.closing-charge-to-watch
     scope: {book: Mark, chapter: 13, first: 33, last: 37}
     sources:
@@ -561,6 +567,27 @@ bindings:
       - "bible:douay-rheims:Matt.3.16"
       - "bible:douay-rheims:Mark.1.9"
       - "bible:douay-rheims:Luke.3.21"
+
+  - relation: narrated-event
+    event: life-of-christ.preaching-of-john-the-baptist
+    scope: {book: Mark, chapter: 1, first: 4, last: 8}
+    note: >-
+      Mark 1:4 puts John in the desert baptizing and preaching the baptism of
+      penance; 1:5 brings the country of Judea and the people of Jerusalem to
+      him to be baptized in the river Jordan, confessing their sins; 1:6 gives
+      his clothing and food; 1:7-8 his preaching of one mightier coming after
+      him, who will baptize with the Holy Ghost. Verse 9 begins the separate
+      Baptism of Jesus, bound to life-of-christ.baptism. Verse 1 is the
+      Gospel's title and verses 2-3 its citation of the prophets; they narrate
+      no event and are not bound here. The event holds no date; this binding
+      carries none.
+    sources:
+      - "bible:douay-rheims:Mark.1.4"
+      - "bible:douay-rheims:Mark.1.5"
+      - "bible:douay-rheims:Mark.1.6"
+      - "bible:douay-rheims:Mark.1.7"
+      - "bible:douay-rheims:Mark.1.8"
+      - "bible:douay-rheims:Mark.1.9"
 
   - relation: narrated-event
     event: life-of-christ.ascension
@@ -4325,34 +4352,19 @@ bindings:
       - bible:douay-rheims:Ps.15.10
   - relation: prophetic-referent
     event: life-of-christ.nativity
-    scope:
-      - {book: Ps, chapter: 17}
-      - {book: Ps, chapter: 49}
+    scope: {book: Ps, chapter: 17}
     note: >-
-      NOT narrated-event and NOT the psalms' own setting, both of which are
-      authored separately where they exist. The Catholic Encyclopedia's article
-      on the Psalms states in its own voice that "The Fathers are unanimous in
-      interpreting many psalms as prophecies of the coming, kingdom, priesthood,
-      passion, death, and resurrection of the Messias. The coming of the Messias
-      is predicted in Pss. xviii, l, lxviii, xcvi-xcviii (xvii, xlix, lxvii,
-      xcv-xcvii)." The bracketed numbers are the Vulgate ones, so the two psalms
-      of that list falling in this range are Vulgate 17 and Vulgate 49, which
-      `_psalms` confirms are Hebrew 18 and Hebrew 50. One step in this binding is
-      the binding's own and is stated rather than hidden: the article says
-      "coming" and names no event, and the event this corpus holds for the coming
-      of the Messias is the Nativity. Nothing here asserts that either psalm
-      speaks of the circumstances of the Nativity, and nothing here dates either
-      psalm. Psalm 49's own text is what the article is reading — "God shall come
-      manifestly: our God shall come, and shall not keep silence" (Ps 49:3). The
-      same article's further list, "The kingdom of the Messias is predicted in
-      Pss. ii, xviii, xx, xxi, xlv, lxi, lxxii, lxxxix, cx, cxxxii (ii, xvii,
-      xix, xx, xliv, lx, lxxi, lxxxviii, cix, cxxxi)", is deliberately not
-      authored: this corpus holds no event for the kingdom of the Messias, and
-      inventing one to receive Vulgate 19, 20 and 44 would be manufacturing a
-      subject out of a sentence.
+      Drum, “Psalms,” in the Catholic Encyclopedia, article text line 303,
+      lists Vulgate Psalm 17 among psalms interpreted as predicting the
+      Messiah's coming. Identifying the coming with the Nativity is the
+      corpus's inference for this psalm. Drum supplies no Nativity date.
+      His list also includes Psalm 49, without identifying the coming
+      announced in verse 3 as Christ's birth. Augustine, Exposition on
+      Psalm L, sections 4–7 in NPNF I.8, and Bellarmine, Psalm 49,
+      explanation 3, identify that manifestation with judgment. The birth
+      dates are therefore not attached to Psalm 49.
     sources:
       - artifact.catholic-encyclopedia.volume-12.new-york-1911.newadvent-12533a-cb9d9a25
-      - bible:douay-rheims:Ps.49.3
   # === lane psalms-101-150 ===
   # --- Psalter, Vulgate 101-150 ------------------------------------------------
   # Four psalms out of fifty carry something a ranked source actually dates.
@@ -5328,6 +5340,29 @@ bindings:
       - bible:douay-rheims:Luke.7.12
       - bible:douay-rheims:Luke.7.15
       - bible:douay-rheims:Luke.7.16
+      - passage.catholic-encyclopedia.volume-8.new-york-1910.maas-journeys-three-five
+  - relation: narrated-event
+    event: life-of-christ.embassy-of-john-from-prison
+    scope:
+      - {book: Matt, chapter: 11, first: 2, last: 19}
+    note: >-
+      Inspected 2026-11-29 for the 1962 Second Sunday of Advent (Gospel
+      Matthew 11:2-10). Verse 2 opens the episode with John hearing in prison
+      of the works of Christ and sending two disciples; Jesus answers them
+      (verses 4-6), and "when they went their way" (verse 7) speaks to the
+      multitudes concerning John without a break through verse 19. Verse 1
+      is Matthew's transition from the mission discourse and verse 20 begins
+      a new address, the upbraiding of the cities; both are outside the
+      scope. Verse 10 quotes Malachias 3:1; the binding dates the embassy and
+      Jesus' speaking, never the prophecy's own time. The parallel, Luke
+      7:18-35, is not bound here.
+    sources:
+      - bible:douay-rheims:Matt.11.1
+      - bible:douay-rheims:Matt.11.2
+      - bible:douay-rheims:Matt.11.7
+      - bible:douay-rheims:Matt.11.10
+      - bible:douay-rheims:Matt.11.19
+      - bible:douay-rheims:Matt.11.20
       - passage.catholic-encyclopedia.volume-8.new-york-1910.maas-journeys-three-five
   - relation: narrated-event
     event: life-of-christ.bread-of-life-discourse-at-capharnaum

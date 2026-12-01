@@ -1,0 +1,14 @@
+{
+  "disposition": "FAIL",
+  "findings": [
+    {
+      "check": "source-projection-current",
+      "id": "GATE-SOURCE-PROJECTION-CURRENT",
+      "problem": "command exited 2: source-reader: <repo>/build/browser-data-work/structure/sources has drifted from the sources at editions/alexander-mazzinelli/the-office-of-holy-week/1870-baltimore-kelly-piet-1870.json, editions/amalarius-of-metz/liber-officialis/undated-latin-migne-pl-105.json, editions/anonymous/antiphonarium-wroclaw-r503/1375-1375-1400-manuscript.json (and 76 more); regenerate the working projection, review it, then record browser products explicitly",
+      "required_result": "The strict working source-library projection must reflect the registered records. Generate it after source registration; aggregate browser products wait until publication declarations and release records exist.",
+      "severity": "blocking"
+    }
+  ],
+  "iteration": 1,
+  "stage": "research-preflight"
+}

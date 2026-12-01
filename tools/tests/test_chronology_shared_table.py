@@ -246,6 +246,26 @@ class SharedTableTests(unittest.TestCase):
         self.assertEqual(len(events), 2)
         self.assertEqual(sum(not r.context_label for r in events), 1)
 
+    def test_scoped_contexts_cover_undated_psalms_and_dated_writings(self):
+        found = chronology.dossier(BASE + "02-second-sunday-of-advent", provider="gpt")
+        rows = chronology.orientation_rows(found, chronology.ORIENTATION_V3)
+        by_locus = {row.passages[0].loci[0]: row for row in rows if row.context_label}
+        for locus in ("Ps.49.2", "Ps.79.2", "Ps.84.7", "Ps.121.1"):
+            with self.subTest(locus=locus):
+                row = by_locus[locus]
+                self.assertEqual(row.group.relation, "historical-setting")
+                self.assertFalse(row.group.claims)
+                self.assertIn("bible:douay-rheims:" + locus, row.context_sources)
+        for locus, relation in (("Bar.4.36", "final-formation"), ("Rom.15.4", "composition"),
+                                ("Is.30.30", "traditional-attribution")):
+            with self.subTest(locus=locus):
+                row = by_locus[locus]
+                self.assertEqual(row.group.relation, relation)
+                self.assertTrue(row.group.claims)
+                self.assertIn(row.context_label, chronology.orientation_subject(row, chronology.ORIENTATION_V3))
+        self.assertFalse(any(row.group.relation == "prophetic-referent" for row in rows
+                             if "Ps.49.3" in row.passages[0].loci))
+
     def test_strict_subrange_comparison_partitions_the_default_passage(self):
         found = chronology.dossier(BASE + "61-twenty-first-after-pentecost", provider="claude")
         gospel = found.element("gospel")

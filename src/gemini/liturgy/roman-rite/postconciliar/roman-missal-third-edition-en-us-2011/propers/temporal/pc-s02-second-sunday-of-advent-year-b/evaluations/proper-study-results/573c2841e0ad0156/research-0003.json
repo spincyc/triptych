@@ -1,0 +1,26 @@
+{
+  "artifact_path": "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/research/scope.md",
+  "disposition": "PASS",
+  "finding_dispositions": [
+    {
+      "id": "STU-001",
+      "outcome": "repaired"
+    },
+    {
+      "id": "STU-002",
+      "outcome": "repaired"
+    },
+    {
+      "id": "STU-003",
+      "outcome": "repaired"
+    },
+    {
+      "id": "STU-004",
+      "outcome": "repaired"
+    }
+  ],
+  "iteration": 3,
+  "notes": "No new external bytes were downloaded offline; all primary checks read tracked payloads in src/sources/. Repaired repo-relative files: src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/research/scope.md, research/interpretations.md, research/source-bindings.toml, and research/source-dispositions.toml. Study-owned files (sections/*, publication.toml, proper-components.toml, generation-metadata.tex, web-edition.toml, main.tex, generated/*) were intentionally left untouched for author-study. Repairs verified against primary bytes: (1) STU-001: bound St. Cyril of Jerusalem Cat. Lect. XV.1-4 (ccel-text-56d84cfa, lines 16154-16275; XV.2 lines 16189-16196) strictly to Mal 3:1b-2 ('the Lord' coming to his temple for the First Coming and 'the Messenger of the covenant' coming like a refiner's fire for Christ himself in the Second Coming), explicitly distinguishing Mk 1:2's quotation of Mal 3:1a (John the Baptist as forerunner) without attributing Mk 1:2 or John-the-Baptist exegesis to Cyril; (2) STU-002: removed fabricated Bethlehem and eastward-looking glosses from William Durandus Rationale VI.4 (rationalediuinor02dura_djvu.txt, lines 1257-1258: single sentence 'Postcommunio : Hierusalem, &c. quae est Baruch. 4. & 5. c. est de utroque'), attributing eastward-looking imagery strictly to Bar 5:5; 4:36 itself; (3) STU-003: narrowed Prosper Gueranger Vol. 1 (liturgicalyear01gura_djvu.txt) loci in source-bindings.toml from vol-i-p-175 to ['vol-i-p-165', 'vol-i-p-169', 'vol-i-p-170', 'vol-i-p-174'] and narrowed Ierusalem, surge strictly to p. 174 lines 12191-12197 (detaching the soul from everything that is not God, her Spouse), explicitly excluding the non-shared preconciliar Postcommunion gloss at p. 174 lines 12209-12219 and all of p. 175; (4) STU-004: corrected Sicard of Cremona Mitrale V.2 (patrologiaecursu0213mign_djvu.txt) to PL 213 cols. 206-207 (col. 206 lines 15195-15199 for Populus Sion; col. 207 left column lines 15246-15257 for Ierusalem, surge and statio ad Hierusalem; excluding col. 208 Advent III and non-shared Postcommunion reference lines 15253-15254), replaced invented Bede Latin tags ('concordia sensus', 'unitas Spiritus') with Bede's actual Book I line 6 wording ('in utraque sententia concordia', 'eodem tamen sensu', 'uno spiritu locutos', 'et singula esse omnium, et omnia singulorum'), and replaced unattested 'Sun of Justice' with Bellarmine's actual Explanatio Ps 84 expl. 13 wording ('the sun and true light of the world' sending 'the rays of his justice and wisdom before him' to bring many pilgrims back to their country). Cleared research-side advisories: RES-011 in research/scope.md:162 (Catena Aurea in Marcum 01-02-03 attributions: Jerome Ep. 57 line 13 solely names Malachi; Pseudo-Chrys./Vict. Ant. lines 14-15 propose scribal slip or compressed dual prophecy; Pseudo-Aug. lines 16-17 elder prophet; Bede lines 18-19; Theophylact lines 22, 37 excluded from attribution crux); Schuster Vol. 1 pp. 323-325 corrected to physical lines 18226-18327 (p. 323 lines 18228-18235 for Sessorian Basilica/Santa Croce in Gerusalemme and Helena's Cross relic; p. 325 lines 18312-18316 New Testament charis on Placare, Domine, lines 18317-18320 Ierusalem, surge, lines 18324-18327 medieval name Sancta Hierusalem); full translation of Ambrose In Lucam VII.223 ('Undecimam, et quod superest diei, sacer producit adventus'); and explicit separation of copyright-restricted Preface body from uncollated offline Preface heading/rubric and antiphon texts. Handoff for source-registration iteration 3: all 142 bindings and 146 disposition rows are already synchronized (updated binding_sha256 digests on bindings 39, 48, 49, 54, 59, 60, 62, 64) and validated cleanly with exit 0; no new src/sources/ artifacts or L3 passage admissions are required.",
+  "stage": "research",
+  "summary": "Repaired all four research-owned blocking findings (STU-001 through STU-004) directly against tracked primary sources in research/scope.md, research/interpretations.md, research/source-bindings.toml, and research/source-dispositions.toml, cleared research-side advisories (RES-011 on Catena Aurea 01-02-03 and Schuster Vol. 1 p. 323 vs. p. 325 physical lines 18226-18327), recomputed all eight updated binding_sha256 digests, and verified exit 0 on source-library, source-dispositions, research-phase, chronology, and privacy checks without touching any study-owned files."
+}

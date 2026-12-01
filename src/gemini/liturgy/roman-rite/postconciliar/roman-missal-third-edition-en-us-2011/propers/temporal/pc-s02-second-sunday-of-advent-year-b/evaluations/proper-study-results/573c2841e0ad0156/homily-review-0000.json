@@ -1,0 +1,274 @@
+{
+  "disposition": "CHANGES_REQUIRED",
+  "findings": [
+    {
+      "id": "HOM-001",
+      "location": "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/sections/homily/10-homily.tex:5",
+      "problem": "Paragraph 3 attributes St. Gregory the Great's distinctive image 'shadow of the truth' (umbra veritatis) to St. John Chrysostom. The paragraph opens 'Saint John Chrysostom asked that question and saw what blocked John's listeners' and immediately continues in free indirect exposition of Chrysostom: 'Before Christ died on the Cross and poured out the Spirit, John's water could not wash a soul clean; it was only a shadow of the truth to come,' before re-tagging 'Chrysostom saw' two sentences later. Direct inspection of Chrysostom's Homilies on Matthew X \u00a72 (src/sources/works/nicene-and-post-nicene-fathers/series-1-volume-10/editions/2026-09-17-ccel-web/artifacts/ccel-text-adb8f1c9/source.txt, lines 6145-6243) and XI \u00a7\u00a75-6 (lines 6868-6969) confirms that Chrysostom asks how John's baptism could be for remission before the Cross and Spirit, but never calls it a 'shadow of the truth.' That phrase belongs specifically to St. Gregory the Great, Homiliae in Evangelia XX \u00a72 (src/sources/works/gregory-the-great/homiliae-in-evangelia/editions/2026-09-17-wikisource/passages/20.1-15-luke-3.toml, line 234: 'ipsum quoque ejus baptisma praecedendo fieret umbra veritatis'), as both sections/40-lane-penitential-highway.tex:10 and sections/homily/90-note.tex:9 record.",
+      "repair_target": "homily",
+      "required_result": "Separate St. Gregory the Great's phrase from St. John Chrysostom's exposition in sections/homily/10-homily.tex:5: either remove '; it was only a shadow of the truth to come' from Chrysostom's sentence so the paragraph states strictly Chrysostom's own reasoning (e.g., 'Before Christ died on the Cross and poured out the Spirit, John's water could not wash a soul clean; it only prepared the way for the baptism that forgives.'), or attribute 'shadow of the truth' explicitly to St. Gregory the Great in a distinct sentence, and keep sections/homily/90-note.tex:9 synchronized.",
+      "severity": "blocking"
+    },
+    {
+      "id": "HOM-002",
+      "location": "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/sections/homily/10-homily.tex:15,17,19,21",
+      "problem": "Four concrete oral-clarity, orientation, and transition failures in Paragraphs 8-11 break verbatim one-hearing comprehension for an adult parish assembly and leak study-desk framing into the pulpit: (1) Line 15 (Paragraph 8, sentences 6-7) interrupts a paragraph on divine patience in 2 Pet. 3:8-9 with 'In the chapter of Isaiah behind today's opening chant, the Lord's glorious voice strikes his enemies with terror while filling his own people with gladness of heart. God himself waits for our conversion, Saint Jerome remarked...' Calling Isaiah 30 'the chapter of Isaiah behind today's opening chant' assumes study apparatus absent in the pew\u2014parishioners heard Isaiah 40, not Isaiah 30, most U.S. parishes sing an entrance hymn under GIRM 48, and even the traditional chant Populus Sion omits the wrath/terror clauses of Isa. 30:30 and does not include Isa. 30:18\u2014while the terror-against-enemies clause disrupts the paragraph's focus on patient mercy. (2) Line 17 (Paragraph 9, sentence 5) says 'Saint Augustine and Saint Bede point to his comparison with Noah's Flood' as though the congregation just heard Peter mention the Flood, whereas the appointed Year B Second Reading begins at 2 Pet. 3:8 and omits the Flood comparison in 2 Pet. 3:5-7; Paragraph 9 also crowds four distinct topics and three named patristic authorities (Isaiah 40:10-11, Gregory on Luke 3:6, Peter's fire, and Augustine and Bede on the Flood and cosmic renewal) into one 137-word paragraph. (3) Line 19 (Paragraph 10, sentence 1) opens 'At this Mass, the Church puts that humility on our lips' directly after Paragraph 9's ending on cosmic fire and 'a renewed heaven and earth where justice dwells,' leaving 'that humility' with no antecedent in Paragraphs 8 or 9; moreover, sentence 2 summarizes the Collect (asking that earthly business not hinder our haste to meet Christ and that heavenly wisdom bring us into his fellowship), which does not speak of humility\u2014humility appears only in sentences 3-4 on Placare, Domine. (4) Line 21 (Paragraph 11, sentences 1-2) reads 'At Communion, the Church sings Baruch's words to Jerusalem after she watched her children marched into exile. She bids the city rise, stand on high, look east...' flipping the pronoun 'she/She' from Jerusalem to the Church across consecutive sentences.",
+      "repair_target": "homily",
+      "required_result": "Revise Paragraphs 8-11 of sections/homily/10-homily.tex so every sentence reads clearly aloud in one hearing without study-desk references or broken transitions: (1) At line 15, cut 'In the chapter of Isaiah behind today's opening chant' and the intrusive Isa. 30:30 terror-against-enemies sentence; either keep Paragraph 8 focused cleanly on 2 Pet. 3:8-9 or introduce Jerome's line from Isaiah 30 plainly as Isaiah's own promise of mercy (plain rewrite: 'Elsewhere in Isaiah, the prophet promises that God himself waits to show mercy to his people, and Saint Jerome calls blessed all who wait for the Lord who is waiting for them.'). (2) At line 17, orient the listener in a brief phrase that Peter drew the Flood comparison just before today's reading (plain rewrite: 'Just a few verses earlier in his letter, Peter compared the final day to Noah's Flood, and Saint Augustine and Saint Bede noticed what that comparison means.'), and trim or split Paragraph 9 so each paragraph carries one unhurried step. (3) At line 19, replace 'At this Mass, the Church puts that humility on our lips' with a transition that follows naturally from Paragraph 9 and matches the Collect first before turning to humility at the Offerings (plain rewrite: 'At this Mass, the Church teaches us how to pray while we wait for that day. In the opening prayer, we asked almighty and merciful God that no earthly business or distraction would slow us down as we hurry to meet his Son, and that heavenly wisdom would bring us into his fellowship. Soon, over the bread and wine, we put aside any boast of merit. We will ask him to accept our humble prayers and offerings...'). (4) At line 21, remove the 'she/She' referent shift (plain rewrite: 'At Communion, the Church takes up Baruch's words to Jerusalem after the city watched her children marched into exile. The prophet bids Jerusalem rise, stand on high, look east, and watch her children stream home from sunrise to sunset to behold joy coming from God.').",
+      "severity": "blocking"
+    },
+    {
+      "id": "HOM-003",
+      "location": "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/sections/homily/90-note.tex:9,19,33,43,53",
+      "problem": "The terminal Note on Sources and Delivery and its References contain two verifiable factual and source-accounting inaccuracies: (1) Lines 9, 33, 43, and 53 list three specific study sources and loci as informing the homily's governing spine and in References even though none of them appears anywhere in sections/homily/10-homily.tex: St. Ambrose of Milan, Expositio Evangelii secundum Lucam II.68, 79 ('contrasting the Law exposing sin without forgiving it,' lines 9 and 33\u2014the spoken homily never mentions the Mosaic Law or contrasts Law and grace); St. Gregory the Great, Homiliae in Evangelia VII \u00a73 ('calling John's washing an \"imitation of the sacrament\" [imitatione sacramenti],' lines 9 and 43\u2014never used in the spoken homily); and Rupert of Deutz, De divinis officiis III.3 ('identifies the addressee of Baruch's Communion chant as \"pilgrim Jerusalem\" [peregrina Jerusalem],' lines 9 and 53\u2014never used in the spoken homily). (2) Line 19 states that 'Lancelot Brenton's Septuagint (LXX) supplies the Greek of Isa. 40:5 echoed in Luke 3:6.' Direct inspection of the bound repository artifact (src/sources/works/lancelot-brenton/septuagint-english-translation/editions/ebible-eng-brenton/artifacts/verse-text-44-isaiah-35d29327/44-isaiah.tsv and artifact.toml) confirms it contains only Brenton's public-domain English translation of the Septuagint, with zero Greek text (as sections/90-scope.tex:8 accurately records); moreover, no Greek text of Isa. 40:5 is used in the homily or note.",
+      "repair_target": "homily",
+      "required_result": "Synchronize sections/homily/90-note.tex strictly with what the revised spoken homily actually uses (retaining the clearly marked paragraph-3 note on the two documented patristic/Doctoral disagreements): remove unused entries for St. Ambrose (In Lucam II.68, 79), St. Gregory's Homily VII \u00a73 (imitatione sacramenti), and Rupert of Deutz (De divinis officiis III.3) from line 9 and from References (lines 33, 43, 53) unless their arguments are actually spoken in 10-homily.tex; correct line 19 (and line 27 if retained) to identify Brenton's edition accurately as his public-domain English translation of the Septuagint (or omit Brenton if the homily does not rely on the Septuagint reading of Isa. 40:5); and update the spoken word count, paragraph count, and pace estimate in line 5 to match the revised 10-homily.tex exactly.",
+      "severity": "blocking"
+    },
+    {
+      "id": "HOM-004",
+      "location": "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/sections/homily/10-homily.tex:13",
+      "problem": "Paragraph 7 jumps abruptly mid-paragraph without an oral transition from St. Augustine's plough and sweetness image on Ps. 85 (Vg. 84):13 (sentences 1-3) across three separate verses of Isaiah 40\u2014v. 2 free pardon (sentence 4), v. 4 hills and valleys (sentence 5), and v. 11 Jerome's newly baptized lambs (sentence 6)\u2014packing four distinct steps into one 109-word paragraph. In addition, sentence 5's gloss 'the valleys of despair rise up' is ungrounded in the checked patristic reception and companion studies, where St. Gregory the Great (Hom. in Ev. XX \u00a73, 20.1-15-luke-3.toml line 235) explicitly identifies the valleys as the humble (humiles) exalted by grace and St. Jerome (In Isaiam XI, PL 24 lines 28319-28323) reads them as hearts filled with virtues rather than despair.",
+      "required_result": "Give Isaiah 40's comfort and Shepherd imagery a clean transition (or its own short paragraph) rather than grafting it abruptly onto Augustine's Psalm 85 plough image, and replace 'the valleys of despair rise up' with wording faithful to Isaiah's leveled road and the patristic tradition of the humble lifted up by grace.",
+      "severity": "advisory"
+    },
+    {
+      "id": "HOM-005",
+      "location": "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/sections/homily/10-homily.tex:17,21; sections/homily/90-note.tex:9,11,21",
+      "problem": "Four minor source-nuance and apparatus-clarity slips appear in the homily and terminal note: (1) 10-homily.tex:17 states that St. Gregory the Great notes that Luke 3:6 'reaches its completion on the Last Day,' slightly softening Gregory's actual argument in Hom. in Ev. XX \u00a77 (20.1-15-luke-3.toml line 239: 'in hac vita omnis homo videre non potuit'), which refers the prophecy directly to the Last Judgment rather than a partial present fulfillment completed later. (2) 10-homily.tex:21 and 90-note.tex:11 compress St. Thomas Aquinas's Expositio super Isaiam ad litteram chs. 49 and 60 (Parma Vol. 14, lines 87143 and 90011-90028) by attaching the pierced-side gloss across both chapters and directly to Bar. 4:36/5:5, whereas ch. 49 cites Bar. 4:36 solely for the reuniting of citizens (civium adunationem) and ch. 60 attaches the pierced-side gloss (Christi in cruce aperto, unde sacramenta salutis emanaverunt) to Isaiah 60:4's companion lemma 'de latere' beside Bar. 5:5, as sections/60-lane-incarnate-word.tex:22 preserved. (3) 90-note.tex:11 places 'waking believers from sluggishness' inside St. Gregory's Homiliae in Hiezechihelem I.6 citation, whereas PL 76 cols. 839-840 states that Scripture's horribilis aspectus strikes inestimable awe/terror into hearers ('inaestimabilem terrorem audientibus incutiunt')\u2014'sluggishness' is the study's moral distillation. (4) 90-note.tex:21 groups GIRM nn. 90 (optional Solemn Blessing) and 364-365 (Preface purpose and Eucharistic Prayer compatibility) under 'sung ... options,' and lines 9 and 11 contain single sentences running 287 words and 176 words.",
+      "required_result": "Refine these four points while revising the homily and note: state Gregory XX \u00a77 directly as referring Luke 3:6 to the Last Day; keep Aquinas's ch. 49 (Bar. 4:36 reuniting of citizens) and ch. 60 (Bar. 5:5 alongside Isa. 60:4's 'de latere' pierced-side gloss) accurate in 90-note.tex:11 (and write 'rising' or 'gathered' rather than 'born' if desired at 10-homily.tex:21); state Gregory's Hom. in Hiezechihelem I.6 accurately as striking holy awe/terror in hearers; separate sung chant options (GIRM 48, 61, 62, 87) from Preface/Eucharistic Prayer compatibility (GIRM 364-365) and the optional Solemn Blessing (GIRM 90) in 90-note.tex:21; and split the 287-word and 176-word sentences in 90-note.tex:9,11 into shorter readable sentences.",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 0,
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "postconciliar",
+      "components": [
+        {
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "gospel-acclamation",
+            "gospel",
+            "prayer-over-the-offerings",
+            "preface-of-advent-i",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing-advent"
+          ],
+          "key": "homily-spoken",
+          "kind": "homily",
+          "path": "sections/homily/10-homily.tex"
+        },
+        {
+          "key": "homily-note",
+          "kind": "terminal-apparatus",
+          "path": "sections/homily/90-note.tex"
+        }
+      ],
+      "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b",
+      "element_keys": [
+        "entrance-antiphon",
+        "collect",
+        "first-reading",
+        "responsorial-psalm",
+        "second-reading",
+        "gospel-acclamation",
+        "gospel",
+        "prayer-over-the-offerings",
+        "preface-of-advent-i",
+        "communion-antiphon",
+        "prayer-after-communion",
+        "solemn-blessing-advent"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "Augustine of Hippo",
+            "Bede",
+            "John Chrysostom",
+            "Leo the Great",
+            "Jerome",
+            "Gregory the Great",
+            "Alfredo Ildefonso Schuster",
+            "Rupert of Deutz",
+            "Prosper Gu\u00e9ranger"
+          ],
+          "carrying_authors": [
+            "Augustine of Hippo",
+            "Bede",
+            "John Chrysostom",
+            "Leo the Great"
+          ],
+          "component_keys": [
+            "lane-penitential-highway"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "gospel-acclamation",
+            "gospel",
+            "prayer-over-the-offerings",
+            "preface-of-advent-i",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing-advent"
+          ],
+          "key": "penitential-highway-confession",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "authors": [
+            "Jerome",
+            "Gregory the Great",
+            "Augustine of Hippo",
+            "Cyril of Jerusalem",
+            "Robert Bellarmine",
+            "Bede",
+            "Sicard of Cremona",
+            "William Durandus"
+          ],
+          "carrying_authors": [
+            "Jerome",
+            "Gregory the Great",
+            "Augustine of Hippo",
+            "Cyril of Jerusalem",
+            "Robert Bellarmine"
+          ],
+          "component_keys": [
+            "lane-two-advents"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "gospel-acclamation",
+            "gospel",
+            "prayer-over-the-offerings",
+            "preface-of-advent-i",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing-advent"
+          ],
+          "key": "two-advents-mercy-judgment",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "authors": [
+            "Cyril of Alexandria",
+            "Thomas Aquinas",
+            "Bede",
+            "Ambrose of Milan",
+            "Augustine of Hippo",
+            "John Chrysostom",
+            "Honorius Augustodunensis",
+            "Alfredo Ildefonso Schuster"
+          ],
+          "carrying_authors": [
+            "Cyril of Alexandria",
+            "Thomas Aquinas",
+            "Bede",
+            "Ambrose of Milan"
+          ],
+          "component_keys": [
+            "lane-incarnate-word"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "gospel-acclamation",
+            "gospel",
+            "prayer-over-the-offerings",
+            "preface-of-advent-i",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing-advent"
+          ],
+          "key": "incarnate-word-catholic-gathering",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-chronology",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b",
+    "files": {
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/preamble.tex": "93c252c481a4938db4b70b9f09a0edeaa667a0db8bf94e643caa07e7f2b34619",
+      "src/common/propers-format.tex": "7fd57a91416b5e024011f781e2f124fa2fe07132fbec315abb6f5c0c323ceeec",
+      "src/common/propers-homily.tex": "bd8098dbbd899d7942bad73ffbe7f7dba30d63d59df363a81745a8f68125499b",
+      "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/homily.tex": "27057ed16316ce8c92af49d8084880550b973c70a19f9a68d7a8c2219db9f35b",
+      "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/sections/homily/10-homily.tex": "14dbab59d434c5a6e54430cd36cd4ee0e163ed1ddfd902df4f083a55698f7de2",
+      "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/sections/homily/90-note.tex": "a894e4cb849b7f04d26e0e9b77b65df255b0ccc22e8ef362f9285baf4ed69eeb"
+    },
+    "generation_provenance": {
+      "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "20",
+            "81d5ea24d5b46f918fcf703ca2c7f13dd9b7154fa34b674219fac23785449f64",
+            "573c2841e0ad0156",
+            "54efa3298667920f0a232c4ecc542e2b9e4b7f57",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "provider": "gemini",
+    "review": "homily",
+    "schema": 1
+  },
+  "stage": "homily-review",
+  "summary": "Cold review of the standalone homily for the Second Sunday of Advent, Year B (src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/homily.tex, sections/homily/10-homily.tex, and sections/homily/90-note.tex) for an adult parish assembly on December 6, 2026. Verified independently against the Douay-Rheims (Challoner) study text, Clementine Vulgate, Brenton Septuagint English witness, primary patristic and Doctoral sources in src/sources/works/ (Chrysostom Hom. in Matt. X.2, XI.5-6; Augustine Enarr. in Ps. 84 \u00a7\u00a711-13 / Latin \u00a7\u00a714-16 and De civ. Dei XX.18, 24; Gregory the Great Hom. in Ev. VII.3, XX.2, XX.7 and Hom. in Hiezech. I.6; Jerome In Isaiam IX-XI; Bede In Marcum I and Catena Aurea in Marcum 13:28-31; Cyril of Alexandria Sermons 10-11; Aquinas In Isaiam chs. 49, 60; Leo Ep. 172; Bellarmine Ps. 84 expls. 10-13; Schuster Vol. 1 p. 325; Rupert De div. off. III.3), the shared Missal formulary owner, and the reviewed companion studies. The spoken body (verified 1,429 spoken words across 13 paragraphs, 72 sentences averaging 19.8 words, max 37 words; estimated 10.2-11.4 minutes at 125-140 wpm) passes the text-substitution test strongly, respects postconciliar copyright limits without reproducing or closely paraphrasing ICEL/CCD texts, avoids newly composed prayers and banned homiletic devices, and lands on a concrete pastoral invitation to the Sacrament of Penance. Three blocking homily-owned defects require repair before acceptance: (1) misattributing St. Gregory the Great's 'shadow of the truth' (umbra veritatis, Hom. XX \u00a72) to St. John Chrysostom in 10-homily.tex:5; (2) four oral-clarity and transition failures in 10-homily.tex:15,17,19,21, including study-desk reference to an unproclaimed chapter behind the opening chant, an unoriented reference to Noah's Flood (omitted from 2 Pet. 3:8-14), a broken 'that humility' bridge from cosmic fire into the Collect, and an audible 'she/She' pronoun flip; and (3) apparatus inaccuracies in 90-note.tex listing three unused study citations (Ambrose In Lucam II.68, 79; Gregory Hom. VII \u00a73; Rupert De div. off. III.3) as informing sources and References, and inaccurately stating that Brenton's English-only Septuagint translation supplies 'the Greek of Isa. 40:5.' Two advisory findings note Paragraph 7's multi-verse jump and ungrounded 'valleys of despair' gloss, plus minor patristic-nuance and apparatus-phrasing refinements. Open offline boundaries on printed Missal/Lectionary/calendar collation remain transparently declared. Verdict: CHANGES_REQUIRED (3 blocking, 2 advisory; all repair_target = homily)."
+}

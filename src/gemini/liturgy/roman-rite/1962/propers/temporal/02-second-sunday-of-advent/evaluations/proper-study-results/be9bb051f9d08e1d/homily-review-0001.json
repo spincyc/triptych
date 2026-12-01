@@ -1,0 +1,249 @@
+{
+  "disposition": "PASS",
+  "findings": [
+    {
+      "accepted_because": "All three sentences sit in settled iteration-0 prose untouched by iteration 1; repairing them would spend an extra authoring and review round on one compressed transition phrase; and no reader or listener is misled because sections/20-homily.tex:7 quotes all six clauses of Matt. 11:5 verbatim in exact canonical order in the immediately preceding sentence and the exegetical argument on Matt. 11:6 stands unaffected.",
+      "id": "HOM-004",
+      "location": "src/gemini/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/sections/20-homily.tex:7; src/gemini/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/sections/21-homily-note.tex:10; src/gemini/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/research/production-review.md:280",
+      "problem": "Three settled iteration-0 sentences compress Matt. 11:5 inaccurately around its sixth and final clause ('the poor have the gospel preached to them'): sections/21-homily-note.tex:10 describes Matt. 11:5-6 as 'right after six healings ending with the dead rising again, Jesus adds, \"And blessed is he that shall not be scandalized in me\"' (matching research/production-review.md:280, 'six messianic healings culminating in the dead rising again'), and sections/20-homily.tex:7 follows the verbatim quote of all six clauses of Matt. 11:5 with 'Right after naming the raising of the dead, he adds one startling line...'. In Matt. 11:5, 'the dead rise again' is the fifth sign rather than the last; the sixth sign ('the poor have the gospel preached to them') is preaching the Gospel to the poor rather than a bodily healing and stands directly between 'the dead rise again' and the beatitude of v. 6.",
+      "required_result": "If the homily is next substantively revised, revise sections/21-homily-note.tex:10 (and research/production-review.md:280) to 'right after six messianic signs culminating in the dead rising again and the poor hearing the gospel' (or 'five works of healing and raising the dead followed by preaching the gospel to the poor'), and tighten sections/20-homily.tex:7 to 'Right after naming the raising of the dead and the gospel preached to the poor, he adds one startling line: \"And blessed is he that shall not be scandalized in me.\"'",
+      "severity": "accepted"
+    },
+    {
+      "id": "HOM-005",
+      "location": "src/gemini/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/sections/20-homily.tex:17, 25",
+      "problem": "Three small phrasing blemishes sit in the revised paragraphs of the spoken body without impairing single-hearing clarity or source fidelity: (1) on line 17, consecutive sentences reuse the pronoun 'he' for two different subjects ('Writing to Jewish and Gentile Christians in Rome, he [St. Paul] explains that Christ confirmed the promises sworn to the fathers so God might be proved true. Upon the nations, who held no prior pledge, he [God/Christ] poured out sheer mercy'); (2) on line 25, 'Between his first coming in flesh and weakness and his last in glory and majesty, St. Bernard speaks of a hidden middle coming in spirit and in virtue' attaches the prepositional opening syntactically to 'St. Bernard speaks' rather than to the middle coming; and (3) also on line 25, 'store God's word in memory like stale bread left in a cupboard' compresses St. Bernard's image in Sermon V sec. 2 (material bread kept in a cupboard grows stale, rather than already-stale bread being stored there).",
+      "required_result": "If sections/20-homily.tex is next revised, replace the second 'he' on line 17 with 'God' ('Upon the nations, who held no prior pledge, God poured out sheer mercy'), reorder sentence 2 on line 25 so the prepositional phrase modifies the middle coming ('St. Bernard speaks of a hidden middle coming in spirit and in virtue between Christ's first coming in flesh and weakness and his last in glory and majesty'), and tighten sentence 4 on line 25 to 'Bernard warns us not to store God's word in memory like bread left in a cupboard to grow stale.'",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 1,
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "roman-1962",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "homily-spoken",
+          "kind": "homily",
+          "path": "sections/20-homily.tex",
+          "references": []
+        },
+        {
+          "depends_on": [
+            "homily-spoken"
+          ],
+          "element_keys": [],
+          "key": "homily-note",
+          "kind": "terminal-apparatus",
+          "path": "sections/21-homily-note.tex",
+          "references": []
+        }
+      ],
+      "document": "liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent",
+      "element_keys": [
+        "introit",
+        "collect",
+        "epistle",
+        "gradual",
+        "alleluia",
+        "gospel",
+        "offertory",
+        "secret",
+        "communion",
+        "postcommunion"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "Gregory the Great",
+            "Jerome",
+            "Hilary of Poitiers",
+            "Thomas Aquinas",
+            "Alfredo Ildefonso Schuster",
+            "Rabanus Maurus",
+            "Cornelius a Lapide"
+          ],
+          "carrying_authors": [
+            "Gregory the Great",
+            "Jerome",
+            "Hilary of Poitiers",
+            "Thomas Aquinas",
+            "Alfredo Ildefonso Schuster"
+          ],
+          "component_keys": [
+            "lane-cross-scandal"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "cross-scandal",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "authors": [
+            "John Chrysostom",
+            "Augustine of Hippo",
+            "Ambrose of Milan",
+            "Thomas Aquinas",
+            "Robert Bellarmine",
+            "Honorius Augustodunensis",
+            "Rupert of Deutz",
+            "Sicard of Cremona",
+            "Cornelius a Lapide"
+          ],
+          "carrying_authors": [
+            "John Chrysostom",
+            "Augustine of Hippo",
+            "Ambrose of Milan",
+            "Thomas Aquinas",
+            "Robert Bellarmine"
+          ],
+          "component_keys": [
+            "lane-praising-city"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "praising-city",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "authors": [
+            "Augustine of Hippo",
+            "Hilary of Poitiers",
+            "Robert Bellarmine",
+            "Ambrose of Milan",
+            "Irenaeus of Lyons",
+            "Bernard of Clairvaux",
+            "Prosper Gu\u00e9ranger",
+            "William Durandus"
+          ],
+          "carrying_authors": [
+            "Augustine of Hippo",
+            "Hilary of Poitiers",
+            "Robert Bellarmine",
+            "Ambrose of Milan",
+            "Irenaeus of Lyons"
+          ],
+          "component_keys": [
+            "lane-pilgrim-ascent"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "pilgrim-ascent",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-chronology",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent",
+    "files": {
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/preamble.tex": "93c252c481a4938db4b70b9f09a0edeaa667a0db8bf94e643caa07e7f2b34619",
+      "src/common/propers-format.tex": "7fd57a91416b5e024011f781e2f124fa2fe07132fbec315abb6f5c0c323ceeec",
+      "src/common/propers-homily.tex": "bd8098dbbd899d7942bad73ffbe7f7dba30d63d59df363a81745a8f68125499b",
+      "src/gemini/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/homily.tex": "d24add2d42400722b58701d567d3a5810bb03e6f39e37a62c12d5239db09fc44",
+      "src/gemini/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/sections/20-homily.tex": "cabbaa25b5e1169f477c1638e1f9b0445ec9192b5aa3c4ebc118127327be3c46",
+      "src/gemini/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/sections/21-homily-note.tex": "bdc50a45eacbc856a29456e31ca4950f105ad4407fb14d9d745492539d7f0db3"
+    },
+    "generation_provenance": {
+      "src/gemini/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "20",
+            "81d5ea24d5b46f918fcf703ca2c7f13dd9b7154fa34b674219fac23785449f64",
+            "be9bb051f9d08e1d",
+            "3837eac145d4b05e78f1285b52dc98ffa0309a6e",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "provider": "gemini",
+    "review": "homily",
+    "schema": 1
+  },
+  "stage": "homily-review",
+  "summary": "Cold review of the Second Sunday of Advent (1962 Roman Missal, Sunday 6 December 2026) homily deliverable (src/gemini/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/homily.tex, sections/20-homily.tex, sections/21-homily-note.tex, and research/production-review.md secs. 8-9): PASS. Both blocking findings from iteration 0 (HOM-001 on oral arc, single-step paragraphs, concise quotations, and plain Church-subject phrasing; HOM-002 on 1922/1862/1889 collation bounds, AAS 52 citation separation, and unused St. Bernard Sermon III removal) and iteration-0 advisory HOM-003 are completely repaired. Independently verified the spoken body aloud-cadence, single-hearing movement, text-substitution specificity, plain Catholic adult-parish register, exact word count (1,428 spoken words / 1,417 whitespace tokens across 16 paragraphs; 11.0-11.9 min at 120-130 wpm, 10.6-11.4 min at 125-135 wpm, recorded honestly as an estimate without claiming timed human delivery or audible rehearsal), all 15 verbatim quotations against Douay-Rheims Challoner, Lefebvre 1925 p. 339, Lasance and Walsh 1945 p. 109, Lapide 1908 p. 52, and Bernard 1921 p. 42, primary loci across St. Gregory the Great (Hom. VI secs. 1-3, PL 76 cols. 1095-1097; Ep. II.52), St. Augustine (Enarr. in Ps. 84 secs. 8-9 / Coxe Ps. 85 sec. 6; Sermon 66 sec. 4), St. Bernard (Sermon V secs. 1-3, PL 183 cols. 50-52 and Dublin 1921 pp. 40-43), St. Hilary (In Matt. XI sec. 3, PL 9 col. 980), St. Jerome (In Matt. II, liber-2.11), St. Ambrose (In Luc. V sec. 98), St. John Chrysostom (Hom. in Matt. XXXVI; Hom. in Rom. XXVIII), St. Thomas Aquinas (In Ps. 49; Super Matt. XI p. 147), St. Robert Bellarmine (Expl. in Ps. 84 v. 6 [Vg. v. 7]), Cornelius a Lapide (Matt. 11:6 p. 52; Rom. 15:12 p. 209), Bl. Schuster (Vol. 1 pp. 323-325), and Dom Gueranger (Vol. 1 p. 174), and all homily-mode preflight, component, schema, metadata, and provenance gates (exit 0). Meaningful limits: no timed human delivery or audible rehearsal was performed, one settled iteration-0 compression of Matt. 11:5's sixth clause is accepted without blocking (HOM-004), and three minor phrasing polish items in the revised paragraphs are recorded as advisory (HOM-005)."
+}

@@ -1,0 +1,333 @@
+{
+  "disposition": "CHANGES_REQUIRED",
+  "findings": [
+    {
+      "id": "HOM-001",
+      "location": "src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/sections/20-homily.tex (lines 5, 17, 19, 23)",
+      "problem": "Four concrete textual, theological, and attribution slips appear in the spoken body when checked against the reviewed studies and bound primary witnesses: (1) Line 23 explains the Introit's 'garments of salvation' and 'robe of justice' (Isa. 61:10) as 'garments placed upon her from outside'\u2014a phrase absent from the reviewed studies and cited sources that carries an unintended extrinsic-imputation resonance, directly cutting against the reviewed studies' explicit defense of inherent interior grace (sections/07-lane-redemption.tex line 24; sections/14-concise-commentary.tex line 40). (2) Line 17 places 'because from Christ Himself came the abundance of grace conferred upon her to overcome sin in every particular' inside St. Augustine's indirect speech ('wrote that...'), altering the grammar of the bound NPNF I.5 witness (De natura et gratia 42 [XXXVI], lines 17080-17085: 'out of honour to the Lord; for from Him we know what abundance of grace for overcoming sin in every particular was conferred upon her who had the merit to conceive and bear Him who undoubtedly had no sin') and dropping Augustine's actual concluding ground (conceiving and bearing the sinless Lord). (3) Line 19 alters the punctuation of the verbatim received-prayer Collect from Lasance and Walsh (1945, p. 851), inserting an extraneous comma in 'we beseech Thee, that Thou' where the verified witness reads 'we beseech Thee that Thou' (propers/verified.md line 64; sections/02-appointed-text.tex line 28; Lasance english.tsv line 12). (4) Line 5 quotes Douay-Rheims (Challoner) Prov. 8:22-24 ending 'The depths were not as yet, and I was already conceived.' without marking that v. 24 continues after a comma ('neither had the fountains of waters as yet sprung out.').",
+      "repair_target": "homily",
+      "required_result": "In sections/20-homily.tex: (1) replace 'garments placed upon her from outside' on line 23 with wording stating that God freely bestowed salvation and justice upon her rather than her earning them by human strength; (2) revise line 17 so Augustine's indirect speech stays strictly faithful to De natura et gratia 42 (NPNF I.5 lines 17080-17085)\u2014that out of honour to the Lord he raises no question of sin in Mary, because an abundance of grace to overcome sin in every particular was conferred upon her who conceived and bore Him who had no sin; (3) remove the extraneous comma after 'we beseech Thee' in the Lasance 1945 Collect quotation on line 19; and (4) either quote Prov. 8:24 in full through 'sprung out.' or end the quotation cleanly at v. 23 and paraphrase v. 24 without silently turning Challoner's comma into a period.",
+      "severity": "blocking"
+    },
+    {
+      "id": "HOM-002",
+      "location": "src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/sections/20-homily.tex (lines 25, 29)",
+      "problem": "Line 25 calls the 1962 Secret (Secreta, no. 1881) 'the prayer over the offerings', which is the official English name of the postconciliar Missal's Oratio super oblata rather than 1962 Roman Missal terminology (violating strict 1962/postconciliar separation in guidance/liturgy/propers-three-documents.md), and line 29 echoes 'Over the offerings' without naming the Secret. In addition, line 29 describes Tuesday's Advent II commemoration as 'the quiet prayers of the second week of Advent', which is liturgically inaccurate in the 1962 Missal: only the Secret is prayed silently, whereas the Advent II Collect and Postcommunion are prayed aloud right after the feast's Collect and Postcommunion.",
+      "repair_target": "homily",
+      "required_result": "In sections/20-homily.tex lines 25 and 29, use accurate 1962 terminology ('in the Secret' / 'in the Secret prayer' rather than the postconciliar title 'the prayer over the offerings'), and replace 'the quiet prayers of the second week of Advent' on line 29 with accurate wording describing the commemoration prayers of the second week of Advent (for example, 'the commemoration prayers of the second week of Advent' or 'the Advent prayers appointed alongside the feast').",
+      "severity": "blocking"
+    },
+    {
+      "id": "HOM-003",
+      "location": "src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/sections/20-homily.tex (lines 13, 17, 19, 21, 23, 25, 29, 31)",
+      "problem": "A recurring register and oral-readability pattern runs through the spoken body, violating guidance/editorial.md ('Speaking from within the tradition', 'Say what the texts say, plainly', and 'Read it aloud') and guidance/liturgy/propers-three-documents.md ('The homily'): (1) performed emphasis and asserted significance in line 19 ('Listen again to what we prayed together at the start of Mass:') and line 21 ('Hear those central words again:', immediately repeating a 17-word Collect clause just heard); (2) external third-person/seminar diction and text-as-agent phrasing in line 13 ('a serious objection rises inside Catholic teaching itself'), line 19 ('Today's opening prayer meets St. Thomas's concern directly on his own ground.'), line 23 ('At the Introit, the speaker rejoices...'), and line 25 ('The prayers at this altar teach the opposite.'); (3) restating closers after quotations in line 17 ('Mary's purity does not prove human self-sufficiency; it displays what Christ's grace alone can accomplish.') and line 23 ('Everything glorious in Mary comes from Him who is mighty, and from the Cross of His Son.'); and (4) spoken-delivery snags in line 23 (ungrammatical 'the choir sings that ``Glorious things are spoken of thee, O Mary...'''), line 29 (archaic 'to contemn earthly and love heavenly things' spoken aloud without gloss, easily misheard by an adult parish assembly as 'condemn'), and overlong multi-clause sentences in line 17 (53 spoken words) and line 31 (41 and 42 spoken words back-to-back).",
+      "repair_target": "homily",
+      "required_result": "Eliminate all listed instances of performed emphasis, asserted significance, text-as-agent/seminar phrasing, restating closers, broken direct-quote syntax, unglossed confusable archaic diction, and 40-53-word chains across sections/20-homily.tex, keeping every theological point and attribution intact. Plain rewrites illustrating the required register: (a) Lines 19-21: replace 'Today's opening prayer meets St. Thomas's concern directly on his own ground. Listen again to what we prayed together at the start of Mass: ... Hear those central words again: ...' with 'At the start of Mass the Church answered that very concern in prayer: ``O God, Who, by the Immaculate Conception of the Virgin...'' God preserved her ``by the death, foreseen by Thee, of the same Thy Son.'' There are two ways for a redeemer to save someone from a fall.' (b) Line 23: replace 'At the Introit, the speaker rejoices... garments placed upon her from outside. At Communion... the choir sings that ``Glorious things...'' Everything glorious in Mary comes from Him who is mighty, and from the Cross of His Son.' with 'At the Introit the Church takes up Isaiah's joy because God ``hath clothed me with the garments of salvation: and with the robe of justice he hath covered me''\u2014a robe given by God, never woven by human effort. At Communion, joining the psalm of the City of God to Mary's Magnificat, the choir sings: ``Glorious things are spoken of thee, O Mary: for He that is mighty hath done great things unto thee.''' (c) Line 29: paraphrase Lasance's 'contemn' without quotation marks (for example, 'to hold earthly things lightly and love the things of heaven') or gloss it cleanly in one phrase so listeners cannot hear 'condemn'; and break the 53-word sentence on line 17 and the 41- and 42-word sentences on line 31 into crisp, one-idea spoken sentences.",
+      "severity": "blocking"
+    },
+    {
+      "id": "HOM-004",
+      "location": "src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/sections/20-homily.tex (line 31; compare lines 25-29)",
+      "problem": "The closing paragraph opens with a stock homiletic wrapper ('Receive this feast as a call to plain honesty during these Advent weeks.') and then introduces an invitation to Confession ('Before Christmas arrives, look squarely at the settled habits where your mind has grown clouded or your will has grown weak, bring them honestly to Confession without making excuses') that is neither prepared by lines 1-29\u2014which never mention Confession, making excuses, or even quote the Secret's petition to be 'freed from all sin'\u2014and closely recycles the phrasing of the preceding Gemini Advent I homily (src/gemini/liturgy/roman-rite/1962/propers/temporal/01-first-sunday-of-advent/sections/20-homily.tex line 31, where two full body paragraphs on St. Augustine's 'plough of confession' had earned it), while repeating 'look squarely' from line 27 and 'honesty'/'honestly' twice in consecutive sentences. Under guidance/liturgy/propers-three-documents.md ('The homily' and 'Revise the three texts for their readers'), the closing response must grow from the particular words and argument this homily actually developed.",
+      "repair_target": "homily",
+      "required_result": "Cut 'Receive this feast as a call to plain honesty during these Advent weeks.' and remove the recycled 'settled habits ... without making excuses' formula on line 31. Either (a) bring the 1962 Secret's own petition ('so, through her intercession, we may be freed from all sin') into line 25 beside the Advent II Secret ('no support of merits is at hand') so that turning to Confession grows organically from the words this speech actually preached, or (b) ground the practicable closing invitation directly in the texts already developed\u2014disclaiming self-made merit, turning from earthly attachments to heavenly things, asking Mary's intercession to come to God pure in heart, and approaching Holy Communion in humility, prayer, and obedience as medicine for our clouded mind, weakened will, and disordered passions.",
+      "severity": "blocking"
+    },
+    {
+      "id": "HOM-005",
+      "location": "src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/sections/21-homily-note.tex (lines 4, 6, 10, 21); src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/research/production-review.md (line 56)",
+      "problem": "Three factual and bibliographic inaccuracies stand in the terminal note and homily audit: (1) Both sections/21-homily-note.tex line 4 and research/production-review.md line 56 report '1,505 spoken words' (11.1-12.0 min at 125-135 wpm; 11.6-12.5 min at 120-130 wpm), whereas the actual file sections/20-homily.tex contains 1,491 spoken words when normalizing TeX non-breaking spaces and em-dashes (1,493 splitting the two hyphenated compounds; 1,475 raw whitespace tokens), yielding ~11.0-11.9 min at 125-135 wpm (~11.5-12.4 min at 120-130 wpm). (2) Lines 6, 10, and 21 of sections/21-homily-note.tex truncate the Lesson citation strictly to 'Prov. 8:22--24' even though the appointed 1962 Lesson is Prov. 8:22-35 and sections/20-homily.tex line 11 draws explicitly on Prov. 8:25 ('settled the mountains', 'before the hills') and Prov. 8:29 ('bounded the sea'); likewise line 21 cites only 'Luke 1:26--28, 49' while omitting Luke 1:29-38, which sections/20-homily.tex line 3 directly summarizes (Mary's troubling, the kingdom without end, and her consent on the Annunciation). (3) Line 6 attributes '(written in 415)' for St. Augustine's De natura et gratia to 'As established in the two studies', whereas the two reviewed studies state 'Eight centuries before St. Thomas Aquinas' and the year 415 comes directly from the bound NPNF I.5 introduction (line 116) rather than from the two studies.",
+      "repair_target": "homily",
+      "required_result": "After revising sections/20-homily.tex, recount its exact spoken word count and recompute the estimated delivery ranges truthfully in both sections/21-homily-note.tex line 4 and research/production-review.md line 56; expand the Lesson and Gospel loci in sections/21-homily-note.tex lines 6, 10, and 21 to include Prov. 8:22-25, 29 (or the appointed Prov. 8:22-35) and Luke 1:26-38, 49; and on line 6 either remove '(written in 415)' or separate it from the 'As established in the two studies' clause so the note states only what the studies actually established.",
+      "severity": "blocking"
+    },
+    {
+      "id": "HOM-006",
+      "location": "src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/sections/20-homily.tex (line 27)",
+      "problem": "In line 27, the final sentence ('Because we cannot reach God by our own strength, the Church asks today that Holy Communion be our antidote against the poison of Eden.') attributes Bl. Ildefonso Schuster's commentary metaphor ('antidote against the poison ... of Eden', The Sacramentary, vol. 3, pp. 304-305) directly to what 'the Church asks today', whereas the Postcommunion text itself prays to 'heal in us the wounds of that sin' without using the words 'antidote' or 'poison of Eden'.",
+      "required_result": "Keep Schuster's vivid image clearly attributed to him (for example, 'asking that Holy Communion be, in Blessed Schuster's words, an antidote against the poison of Eden') so the distinction between the liturgical text and Schuster's commentary stays sharp.",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 0,
+  "observations": [
+    {
+      "location": "src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/sections/20-homily.tex (lines 1-31); homily.tex",
+      "note": "The homily passes the text-substitution test cleanly: its governing movement turns on feast-specific features of the 1962 Immaculate Conception formulary (Luke 1:26-28 halting at v. 28 before v. 29; Prov. 8:22-35 literal Divine Wisdom resolved via St. Athanasius Contra Arianos II.44-45, 77; St. Thomas Aquinas ST III q. 27 a. 2 met by the Collect's ex morte eiusdem Filii tui praevisa; and Bl. Schuster's Secret/Postcommunion altar arc). Manifest/entrypoint currency (proper-components.toml, publication.toml, homily.tex) and all check-content-preflight homily checks passed; no invented anecdotes, clerical persona claims, newly composed prayers, or pipeline/repo leaks were found."
+    },
+    {
+      "location": "src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/sections/07-lane-redemption.tex (line 14); sections/14-concise-commentary.tex (line 68)",
+      "note": "In both accepted upstream studies, the verbatim NPNF I.5 quotation of St. Augustine De natura et gratia 42 ('for from Him we know what abundance of grace for overcoming sin in every particular was conferred upon her who had the merit to conceive and bear Him who undoubtedly had no sin') stands immediately above the interpretive gloss ('every bit of her sin-conquering grace came from Him' / 'all Mary's sin-conquering grace came from Christ'), so readers of the studies see Augustine's exact words and are not misled; because the homily dropped the verbatim quotation and placed the gloss inside Augustine's indirect speech, the repair belongs cleanly to the homily without reopening the settled studies."
+    }
+  ],
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "roman-1962",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "lesson",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "homily-spoken",
+          "kind": "homily",
+          "path": "sections/20-homily.tex",
+          "references": []
+        },
+        {
+          "depends_on": [
+            "homily-spoken"
+          ],
+          "element_keys": [],
+          "key": "homily-note",
+          "kind": "terminal-apparatus",
+          "path": "sections/21-homily-note.tex",
+          "references": []
+        }
+      ],
+      "document": "liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception",
+      "element_keys": [
+        "introit",
+        "collect",
+        "lesson",
+        "gradual",
+        "alleluia",
+        "gospel",
+        "offertory",
+        "secret",
+        "communion",
+        "postcommunion"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "Athanasius of Alexandria",
+            "Augustine of Hippo",
+            "Leo the Great",
+            "Ambrose of Milan",
+            "Thomas Aquinas",
+            "Robert Bellarmine",
+            "Cyril of Alexandria",
+            "Ephrem the Syrian",
+            "Alfredo Ildefonso Schuster",
+            "Prosper Gu\u00e9ranger"
+          ],
+          "carrying_authors": [
+            "Athanasius of Alexandria",
+            "Augustine of Hippo",
+            "Leo the Great"
+          ],
+          "component_keys": [
+            "lane-wisdom"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "lesson",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "eternal-wisdom-prepared-dwelling",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "authors": [
+            "Ambrose of Milan",
+            "Jerome",
+            "Peter Chrysologus",
+            "Thomas Aquinas",
+            "Alfredo Ildefonso Schuster",
+            "Prosper Gu\u00e9ranger"
+          ],
+          "carrying_authors": [
+            "Ambrose of Milan",
+            "Jerome",
+            "Peter Chrysologus"
+          ],
+          "component_keys": [
+            "lane-bride"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "lesson",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "bridal-garment-ecclesial-type",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "authors": [
+            "Irenaeus of Lyons",
+            "Ambrose of Milan",
+            "Gregory the Great",
+            "Bede",
+            "Jerome",
+            "Leo the Great",
+            "Ephrem the Syrian",
+            "Peter Chrysologus",
+            "Robert Bellarmine",
+            "Alfredo Ildefonso Schuster",
+            "Prosper Gu\u00e9ranger",
+            "Cornelius a Lapide"
+          ],
+          "carrying_authors": [
+            "Irenaeus of Lyons",
+            "Ambrose of Milan",
+            "Gregory the Great"
+          ],
+          "component_keys": [
+            "lane-judith"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "lesson",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "new-eve-judith-victory",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "authors": [
+            "Augustine of Hippo",
+            "Robert Bellarmine",
+            "Peter Chrysologus",
+            "Alfredo Ildefonso Schuster",
+            "Thomas Aquinas",
+            "Cornelius a Lapide",
+            "Prosper Gu\u00e9ranger"
+          ],
+          "carrying_authors": [
+            "Augustine of Hippo",
+            "Robert Bellarmine",
+            "Peter Chrysologus",
+            "Alfredo Ildefonso Schuster"
+          ],
+          "component_keys": [
+            "lane-redemption"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "lesson",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "preservative-redemption-healing",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-chronology",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception",
+    "files": {
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/preamble.tex": "93c252c481a4938db4b70b9f09a0edeaa667a0db8bf94e643caa07e7f2b34619",
+      "src/common/propers-format.tex": "7fd57a91416b5e024011f781e2f124fa2fe07132fbec315abb6f5c0c323ceeec",
+      "src/common/propers-homily.tex": "bd8098dbbd899d7942bad73ffbe7f7dba30d63d59df363a81745a8f68125499b",
+      "src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/homily.tex": "a3257c222e07f2bfd78eab89ddc2a5cc9f753a41cf25d76fec1052b72f22b328",
+      "src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/sections/20-homily.tex": "0213b27e6dcbe773f56ee69b37496bd28278632e1842e0dcd219a137e2e8f36a",
+      "src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/sections/21-homily-note.tex": "fd21607334e20b4220cdfe369c37b9901a89ed3b573256d13ba8e2dfdca0a571"
+    },
+    "generation_provenance": {
+      "src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "20",
+            "81d5ea24d5b46f918fcf703ca2c7f13dd9b7154fa34b674219fac23785449f64",
+            "276dc455450761ad",
+            "04f1d1fce10eced33821b79ad7cb8c3ac08700a2",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "provider": "gemini",
+    "review": "homily",
+    "schema": 1
+  },
+  "stage": "homily-review",
+  "summary": "Independent cold review of the standalone 1962 Immaculate Conception homily (src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/homily.tex, sections/20-homily.tex, and sections/21-homily-note.tex) checked directly against the accepted expansive and concise studies, propers/verified.md, research/source-bindings.toml, research/production-review.md, and bound primary witnesses under src/sources/ (Lasance/Walsh 1945 English TSV passages, Challoner Douay-Rheims Gutenberg 1581, Athanasius Contra Arianos II.44-45 & 77 in NPNF II.4, Augustine De natura et gratia 42 in NPNF I.5, Ephrem Hymns on the Nativity IV in NPNF II.13, Thomas Aquinas ST III q. 27 a. 2 & a. 5 ad 2, Pope Pius IX Ineffabilis Deus Murphy 1855, Bl. Schuster Vol. 3 pp. 301-305, and Dom Gueranger Vol. 1 pp. 417-422). The homily passes the text-substitution test with a coherent, feast-specific exegetical spine uniting Luke 1:26-28 halting at v. 28, Proverbs 8:22-35 via Athanasius's architect image, St. Thomas Aquinas's 1 Tim. 4:10 objection, the Collect's foreseen-death preservation, and Bl. Schuster's altar exposition, with truthful non-timed delivery framing and no invented anecdotes or newly composed prayers; however, five blocking homily-owned defects require revision before acceptance (theological/attribution/quotation slips on Isa. 61:10, Augustine, the Collect, and Prov. 8:24; postconciliar 'prayer over the offerings' naming and inaccurate 'quiet prayers' description of the 1962 Advent commemoration; a recurring register and oral-cadence pattern; an unearned Confession invitation recycled from Advent I; and a stale 1,505-word count plus truncated Prov. 8 and Luke 1 loci in sections/21-homily-note.tex and research/production-review.md), alongside one advisory on Bl. Schuster's 'antidote' attribution."
+}

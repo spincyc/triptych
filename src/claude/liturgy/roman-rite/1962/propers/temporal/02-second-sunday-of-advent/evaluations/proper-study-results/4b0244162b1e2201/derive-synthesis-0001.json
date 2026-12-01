@@ -1,0 +1,21 @@
+{
+  "artifact_path": "src/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/synthesis.tex",
+  "disposition": "PASS",
+  "finding_dispositions": [
+    {
+      "id": "SYN-001",
+      "note": "All six instances handled in place: (1) restating sentence replaced by 'He gives both explanations of the one verse...'; the second's use given from the Epistle with the inference marked ('Read with Paul'); (2) Jerome on the poor cut; (3) V.103 attached to the first interpretation, with the call to take up the cross stated as what it asks of the hearer; (4) second interpretation named at the Offertory, the echo explained by Aquinas's joy shared with Israel (Jn 10:16), conclusion marked as inference; (5) Paul's prayer, Aquinas and Repleti moved to the close of the Epistle's argument; (6) Schuster moved to the Collect unit. No source or locus added.",
+      "outcome": "repaired"
+    }
+  ],
+  "iteration": 1,
+  "notes": [
+    "Files to commit (all under src/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/): sections/concise/10-commentary.tex, sections/concise/01-inventory.tex, sections/concise/02-overview.tex, sections/concise/04-themes.tex, generation-metadata.tex (one contribution line for derive-synthesis iteration 1), research/production-review.md (Derive-synthesis, iteration 1 entry). synthesis.tex and the generated page 2 are unchanged (refresh --check: current).",
+    "Divergences from the sealed expansive study, for its owner (not repaired here): the study's psalm note and citations Ps 79:2 (80:1) and Ps 84:7-8 (85:6-7) (sections/05-appointed-texts.tex L27-28; sections/00-opening.tex L77, L105) give English verse numbers under a note naming them Hebrew; the concise now gives 80:2 and 85:7-8. The study's station paragraph (sections/00-opening.tex L21-27) credits Schuster with the Introit; the concise now credits him only with the Alleluia and Communion (Sacramentary I pp. 324-325) and gives the Introit's Sion in its own voice.",
+    "Author proof (make doc, provider claude, BUILD_ROOT in the worker scratch): 12 letter pages; inventory, overview and four sense markers on page 1, chronology page 2, themes pages 3-4, commentary from page 5, appendix from page 11, colophon on page 12; no overfull/underfull box, no undefined reference. PDF 77bb286a7a1fa063960140d7ec01be2d186f725d3fbc5a15ee54708c4b43a40d, aux c6058aedf137c119146e2525ee8ecfdfb87c0f76a3ba8fe1836760ebed5d2bbe, log 3c4ea28d0e326eda3ef7f214e94d47c52d723260695dbef25f7c17c77773b76c. Not an independent print acceptance.",
+    "Checks passed: document-types refresh --check; _proper_study.py check content (synthesis and research, source mode, all requirement flags); check-proper-components content and artifacts (synthesis); every check-content-preflight check of the synthesis edition including provenance-matches-run for this run; check-generation-metadata; check-web-edition.",
+    "Word counts recorded in the audit use a slightly different tokenizer from iteration 0's (stated there): substantive body about 7,120 words; commentary 5,049."
+  ],
+  "stage": "derive-synthesis",
+  "summary": "Repaired SYN-001's six instances in the concise commentary: each authority or verbal echo is now either tied in the narrative voice to the interpretation it sits under (Augustine 49.12 on the promises, read with Rom 15:8-9; Honorius and Aquinas's one fold of Jn 10:16 on the Offertory's plebs tua laetabitur, under a named second interpretation; Ambrose V.103 joined to the first interpretation's passion clause, with its governing verb restored), or moved to the unit where it bears (Paul's closing prayer, Aquinas on charity and the Postcommunion's Repleti moved to the Epistle unit; Schuster's Communion sentence moved to the Collect unit), or cut (Jerome on the poor). The sentence restating Augustine's two quotations is replaced. Cleared advisories SYN-002 to SYN-005. Trimmed eight paragraph tails to keep the print proof at 12 pages with pages 1-5 in place; every check passes."
+}

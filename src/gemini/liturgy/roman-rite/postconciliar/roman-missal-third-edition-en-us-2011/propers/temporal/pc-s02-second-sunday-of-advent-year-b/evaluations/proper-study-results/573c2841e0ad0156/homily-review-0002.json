@@ -1,0 +1,243 @@
+{
+  "disposition": "PASS",
+  "findings": [
+    {
+      "id": "HOM-007",
+      "location": "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/sections/homily/90-note.tex:11,41",
+      "problem": "Paragraph 8 of the spoken homily (sections/homily/10-homily.tex:15) expounds Isa. 40:4 as 'every mountain of pride is brought low and the humble are lifted up by grace until the way lies plain,' which draws on St. Gregory the Great, Homiliae in Evangelia XX \u00a73 (src/sources/works/gregory-the-great/homiliae-in-evangelia/editions/2026-09-17-wikisource/passages/20.1-15-luke-3.toml: valleys signify the humble filled with grace, mountains and hills signify the proud; echoed by St. John Chrysostom, Homilies on Matthew X \u00a73, and St. Jerome, In Isaiam XI, PL 24 col. 416). In sections/homily/90-note.tex:11 and References (line 41), however, Gregory's Homily XX is cited only at \u00a77 (on Luke 3:6) and Jerome's In Isaiam XI cites cols. 414-415 and 418-419 (omitting col. 416), leaving that specific supporting locus unrecorded in the source note.",
+      "required_result": "If sections/homily/90-note.tex is revised in a future pass, cite Homiliae in Evangelia XX \u00a7\u00a73, 7 at lines 11 and 41 (noting \u00a73 for the humble valleys and proud mountains of Isa. 40:4 / Luke 3:5), or include col. 416 in Jerome's In Isaiam XI locus at lines 9 and 43.",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 2,
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "postconciliar",
+      "components": [
+        {
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "gospel-acclamation",
+            "gospel",
+            "prayer-over-the-offerings",
+            "preface-of-advent-i",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing-advent"
+          ],
+          "key": "homily-spoken",
+          "kind": "homily",
+          "path": "sections/homily/10-homily.tex"
+        },
+        {
+          "key": "homily-note",
+          "kind": "terminal-apparatus",
+          "path": "sections/homily/90-note.tex"
+        }
+      ],
+      "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b",
+      "element_keys": [
+        "entrance-antiphon",
+        "collect",
+        "first-reading",
+        "responsorial-psalm",
+        "second-reading",
+        "gospel-acclamation",
+        "gospel",
+        "prayer-over-the-offerings",
+        "preface-of-advent-i",
+        "communion-antiphon",
+        "prayer-after-communion",
+        "solemn-blessing-advent"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "Augustine of Hippo",
+            "Bede",
+            "John Chrysostom",
+            "Leo the Great",
+            "Jerome",
+            "Gregory the Great",
+            "Alfredo Ildefonso Schuster",
+            "Rupert of Deutz",
+            "Prosper Gu\u00e9ranger"
+          ],
+          "carrying_authors": [
+            "Augustine of Hippo",
+            "Bede",
+            "John Chrysostom",
+            "Leo the Great"
+          ],
+          "component_keys": [
+            "lane-penitential-highway"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "gospel-acclamation",
+            "gospel",
+            "prayer-over-the-offerings",
+            "preface-of-advent-i",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing-advent"
+          ],
+          "key": "penitential-highway-confession",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "authors": [
+            "Jerome",
+            "Gregory the Great",
+            "Augustine of Hippo",
+            "Cyril of Jerusalem",
+            "Robert Bellarmine",
+            "Bede",
+            "Sicard of Cremona",
+            "William Durandus"
+          ],
+          "carrying_authors": [
+            "Jerome",
+            "Gregory the Great",
+            "Augustine of Hippo",
+            "Cyril of Jerusalem",
+            "Robert Bellarmine"
+          ],
+          "component_keys": [
+            "lane-two-advents"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "gospel-acclamation",
+            "gospel",
+            "prayer-over-the-offerings",
+            "preface-of-advent-i",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing-advent"
+          ],
+          "key": "two-advents-mercy-judgment",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "authors": [
+            "Cyril of Alexandria",
+            "Thomas Aquinas",
+            "Bede",
+            "Ambrose of Milan",
+            "Augustine of Hippo",
+            "John Chrysostom",
+            "Honorius Augustodunensis",
+            "Alfredo Ildefonso Schuster"
+          ],
+          "carrying_authors": [
+            "Cyril of Alexandria",
+            "Thomas Aquinas",
+            "Bede",
+            "Ambrose of Milan"
+          ],
+          "component_keys": [
+            "lane-incarnate-word"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "gospel-acclamation",
+            "gospel",
+            "prayer-over-the-offerings",
+            "preface-of-advent-i",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing-advent"
+          ],
+          "key": "incarnate-word-catholic-gathering",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-chronology",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b",
+    "files": {
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/preamble.tex": "93c252c481a4938db4b70b9f09a0edeaa667a0db8bf94e643caa07e7f2b34619",
+      "src/common/propers-format.tex": "7fd57a91416b5e024011f781e2f124fa2fe07132fbec315abb6f5c0c323ceeec",
+      "src/common/propers-homily.tex": "bd8098dbbd899d7942bad73ffbe7f7dba30d63d59df363a81745a8f68125499b",
+      "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/homily.tex": "27057ed16316ce8c92af49d8084880550b973c70a19f9a68d7a8c2219db9f35b",
+      "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/sections/homily/10-homily.tex": "b58cdb4a4531c703b8d79c12f3eb8b640afdf685b4a0243700da69b4ef6565e8",
+      "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/sections/homily/90-note.tex": "d79c933fa90ee0408d4ed7437e8d7558dd09e8ccd5bc068fdb560e79f5f4e1a0"
+    },
+    "generation_provenance": {
+      "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "20",
+            "81d5ea24d5b46f918fcf703ca2c7f13dd9b7154fa34b674219fac23785449f64",
+            "573c2841e0ad0156",
+            "54efa3298667920f0a232c4ecc542e2b9e4b7f57",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "provider": "gemini",
+    "review": "homily",
+    "schema": 1
+  },
+  "stage": "homily-review",
+  "summary": "Cold review of the standalone homily for the Second Sunday of Advent, Year B (src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/homily.tex, sections/homily/10-homily.tex, and sections/homily/90-note.tex) for an adult parish assembly on December 6, 2026. Independently verified against the appointed Year B texts, the shared Missal formulary owner, the approved expansive and concise companion studies, held primary sources in src/sources/works/ (Challoner Douay-Rheims, Sixto-Clementine Vulgate, Brenton English Septuagint translation, 1895 Revised Version, Old Gelasian Sacramentary, St. John Chrysostom Hom. in Matt. X.2-3 and XI.5-6, St. Bede In Marcum I, In princ. Gen. II.74, and Catena Aurea in Marcum 13:28-31, St. Augustine Enarr. in Ps. 84 Latin \u00a7\u00a714-16, De civ. Dei XX.18, 24, and De Gen. ad litt. III.2, St. Leo the Great Ep. 172, St. Jerome In Isaiam IX and XI, St. Gregory the Great Hom. in Ev. XX \u00a7\u00a73, 7 and Hom. in Hiezech. I.6, St. Cyril of Alexandria Comm. on Luke Sermons 6, 10-11, St. Thomas Aquinas In Isaiam chs. 49, 60, St. Robert Bellarmine Explanatio Ps. 84 expls. 10-13, and Blessed Alfredo Ildefonso Schuster Vol. 1 p. 325), and read-only component and content-preflight gates (all checks pass). The sole standing blocking finding from iteration 1 (HOM-006) is cleanly resolved without introducing misattribution or dropping any qualification: the spoken body (verified 1,471 spoken words across 15 paragraphs, 75 sentences averaging 19.6 words, max 37 words; estimated 10.5-11.8 minutes at 125-140 wpm, 11.3 minutes at 130 wpm, with no timed human performance claimed) now speaks continuously in the preacher's own plain, adult Catholic voice, naming only St. John Chrysostom (line 5) and St. Augustine (line 11) aloud once each while preaching the other informing witnesses directly, removing the unattested word 'endless' from Jerome's Isa. 40:2 distinction, removing desk-bound attribution framing across lines 13, 15, 17, 19, 21, and 25, and synchronizing sections/homily/90-note.tex:5,9 exactly. All earlier iteration-0 findings (HOM-001 through HOM-005) remain resolved. The homily passes the text-substitution test decisively, avoids banned homiletic devices, invented anecdotes, clerical identity claims, and newly composed liturgical prayers, preserves genuine patristic/Doctoral disagreements and open offline printed-book collation boundaries transparently in 90-note.tex, and respects postconciliar copyright limits without reproducing or closely paraphrasing ICEL or CCD texts (all 8 short Scripture quotations match Challoner Douay-Rheims verbatim and are declared as non-proclaimed study English). One minor advisory (HOM-007) notes that 90-note.tex:11,41 does not yet add Gregory Hom. XX \u00a73 (or Jerome In Isaiam XI col. 416) beside \u00a77 for the Isa. 40:4 humble/proud wording at 10-homily.tex:15. Verdict: PASS (0 blocking, 1 advisory)."
+}

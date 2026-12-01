@@ -1,0 +1,79 @@
+schema_version = 1
+id = "pc-obj-sanctuary-lamp"
+category = "sanctuary-furnishings"
+sort_order = 106
+plate_id = "pc-plt-02-furnishings"
+composition_plate_ids = ["pc-plt-01-sanctuary"]
+plate_position = "Suspended beside the tabernacle at bottom right (Plate II) and in the rear niche (Plate I)"
+preferred_english_name = "Sanctuary Lamp"
+latin_headword = "Lampas peculiaris"
+alternate_english_names = ["Tabernacle Lamp", "Presence Lamp"]
+alternate_latin_names = ["Lampas sanctuarii", "Lucerna"]
+pronunciation_key = "LAHM-pahs peh-koo-lee-AH-rees"
+
+[edition_disposition]
+edition_locale = "2008-latin-2011-us-english"
+as_of = "2026-11-25"
+disposition = "required"
+scope_level = "universal-roman"
+territorial_note = ""
+
+[identification]
+summary = "The sanctuary lamp is the dedicated oil or wax lamp kept burning continuously near the tabernacle to announce and honor the Eucharistic presence of Christ."
+appearance = "At bottom right of Plate II and beside the rear niche in Plate I hangs a metal lamp bowl on three chains cradling a glass globe, traditionally red or clear, that shields a living oil or beeswax flame."
+placement_and_use = "Universal liturgical and canon law require a special lamp fed by oil or wax, not an electric bulb, to burn day and night beside every tabernacle where the Most Holy Eucharist is reserved (GIRM 316; Code of Canon Law, can. 940). It is extinguished only when the tabernacle is completely emptied, notably from the Evening Mass of the Lord's Supper on Holy Thursday until reservation resumes at the Easter Vigil."
+liturgical_colors = "Not governed by the seasonal colors; custom commonly uses a red or clear glass globe so the living flame stands out near the tabernacle."
+
+[ministers_and_handling]
+ordinary_ministers = ["priest", "sacristan"]
+prepares = ["sacristan"]
+server_boundary = "recognizes-only"
+server_boundary_summary = "Look for its flame to know Christ is reserved inside; never light, move, or extinguish it during Mass."
+safety_warning = "Never extinguish the sanctuary lamp while the Blessed Sacrament remains reserved in the tabernacle. Allow hot glass globes and oil reservoirs to cool completely before replacing a candle or refilling oil."
+
+[audience_text]
+altar_server = "Whenever you enter the sanctuary, look first toward the hanging lamp beside the tabernacle. Its steady living flame tells you immediately that the Blessed Sacrament is reserved inside, guiding when you genuflect. Never light, adjust, or extinguish the sanctuary lamp during Mass."
+sacristan = "Check the sanctuary lamp daily so a real oil or wax flame, never an electric substitute, burns without interruption whenever the Eucharist is reserved (GIRM 316; Code of Canon Law, can. 940). Change seven-day or fourteen-day beeswax cylinders or refill oil reservoirs before the flame burns low, and keep spare globes and wicks clean. Extinguish the lamp only when the tabernacle is emptied, as on Good Friday."
+general_reader = "Burning quietly beside the tabernacle, the sanctuary lamp is the Church's silent beacon announcing that Christ is sacramentally present inside. Fed day and night by real oil or wax in continuity with biblical and Roman tradition, its single steady flame invites everyone entering the church to pause, genuflect, and pray before the Lord."
+
+[relationships]
+confusable_with = ["pc-obj-altar-candles"]
+related_objects = ["pc-obj-tabernacle", "pc-obj-altar-candles"]
+
+[symbolism]
+has_sourced_symbolism = true
+text = "The continuously burning oil or wax lamp openly signals Christ's abiding presence in the tabernacle and renders silent honor to Him day and night. Exodus commands a perpetual flame before the Old Covenant sanctuary: “Command the children of Israel that they bring thee the purest oil of the olives, and beaten with a pestle: that a lamp may burn always, In the tabernacle of the testimony, without the veil that hangs before the testimony” (Ex 27:20–21). Leviticus likewise bids Israel “to furnish the lamps continually, Without the veil of the testimony in the tabernacle of the covenant” (Lev 24:2–3)."
+evidence_class = "liturgical-source"
+attribution = "GIRM 316; 1983 Code of Canon Law, can. 940; Ex 27:20–21; Lev 24:2–3"
+
+[counterpart_1962]
+relationship = "continued"
+locus_1962 = "Codex Iuris Canonici (1917) can. 1271"
+comparison = "Postconciliar law continues the 1917/1962 requirement without interruption: both the 1917 Code of Canon Law (can. 1271) and the 1983 Code of Canon Law (can. 940), along with GIRM 316, require a living flame of oil or wax to burn continually near the tabernacle whenever the Eucharist is reserved."
+
+[historical_transition]
+is_superseded = false
+period_range = ""
+controlling_act = ""
+current_status = ""
+
+[audiences]
+comprehensive = true
+altar_server = true
+sacristan = true
+general_reader = true
+
+[sources]
+note_key = "N06"
+primary_loci = [
+  "GIRM 316",
+  "1983 Code of Canon Law, can. 940",
+]
+source_bindings = [
+  "edition.catholic-church.institutio-generalis-missalis-romani.latin-missale-romanum-typica-tertia-2002",
+  "edition.catholic-church.institutio-generalis-missalis-romani.english-us-2011-emended-2021",
+  "edition.catholic-church.codex-iuris-canonici-1983.latin-vatican-web-codex-2026-07-25",
+  "edition.catholic-church.codex-iuris-canonici-1917.vatican-polyglot-1918",
+]
+verification_state = "checked-against-primary-and-official-witness"
+rights_note = "Original analytical description; no protected liturgical wording reproduced verbatim."

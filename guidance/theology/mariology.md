@@ -232,6 +232,9 @@ discipline and current judgments, not stable doctrine artificially.
 
 Publication and controlling records must agree exactly. Negative,
 precautionary, unresolved, ambiguous, received-without-fact-judgment, positive,
-legacy, and post-2024 categories remain distinct. Claim only recorded
+legacy, and post-2024 categories remain distinct. Apply the universal
+Catholic-voice, plain-prose, pedagogy, and blind-reader cold-review standards in
+`guidance/editorial.md` across body chapters, scope appendices, and references.
+Claim only recorded
 Mariological, historical, canonical, linguistic, medical, or ecclesiastical
 review.

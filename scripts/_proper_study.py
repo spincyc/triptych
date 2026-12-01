@@ -114,8 +114,8 @@ def identity(root: Path, document: str) -> str:
 
 
 def leaf_path(root: Path, provider: str, document: str) -> Path:
-    if provider not in {"gpt", "claude"}:
-        raise ValueError("provider must be gpt or claude")
+    if provider not in {"gpt", "claude", "gemini"}:
+        raise ValueError("provider must be gpt, claude, or gemini")
     leaf = root / "src" / provider / document
     if not leaf.resolve().is_relative_to(root / "src" / provider):
         raise ValueError("document resolves outside its provider")
@@ -384,12 +384,19 @@ def source_dispositions(root: Path, provider: str, document: str, *,
                 pending.extend(library_tool._dependency_ids(library.records[current]))
         return found
 
+    vulgata_book_indexes: list[Path] | None = None
+
     def canonical_evidence(extent) -> None:
+        nonlocal vulgata_book_indexes
         # These exact canonical bytes bound candidate and admitted Scripture
         # endpoints, including analogues outside this leaf's appointments.
-        paths.update(path for path in (root / "src/sources/works").glob(
-            "*/*/editions/*/artifacts/book-index-*/book-index.tsv")
-                     if "vulgata-clementina" in path.as_posix())
+        if vulgata_book_indexes is None:
+            vulgata_book_indexes = [
+                path for path in (root / "src/sources/works").glob(
+                    "*/*/editions/*/artifacts/book-index-*/book-index.tsv")
+                if "vulgata-clementina" in path.as_posix()
+            ]
+        paths.update(vulgata_book_indexes)
         for chapter in (extent.first_chapter, extent.last_chapter):
             path = root / _catena.BIBLES_RELATIVE / _catena.CANONICAL_BIBLE / "chapters" / extent.token / f"{chapter}.json"
             if path.is_file():
@@ -834,8 +841,8 @@ def source_state(root: Path, provider: str, document: str, *, run_gates: bool = 
             "document": document, "identities": _document_schema.identities(root, record)}
 
 
-PROVIDER_LABELS = {"gpt": "GPT", "claude": "Claude"}
-PROVIDER_COLUMNS = {"ChatGPT": "gpt", "Claude": "claude"}
+PROVIDER_LABELS = {"gpt": "GPT", "claude": "Claude", "gemini": "Gemini"}
+PROVIDER_COLUMNS = {"ChatGPT": "gpt", "Claude": "claude", "Gemini": "gemini"}
 CATALOG_LINK = re.compile(r"\[([^\]]*)\]\(\.\./(?:pdf|web)/([a-z]+)/[^)]*\)")
 
 
@@ -1008,7 +1015,7 @@ def main() -> int:
     parser.add_argument("action", choices=("identity", "check", "snapshot", "snapshot-web", "seal",
                                           "source-dispositions", "binding-digests"))
     parser.add_argument("--root", type=Path, default=ROOT)
-    parser.add_argument("--provider", choices=("gpt", "claude"), default="gpt")
+    parser.add_argument("--provider", choices=("gpt", "claude", "gemini"), default="gpt")
     parser.add_argument("--document", required=True)
     parser.add_argument("--phase", choices=("scope", "research", "content", "artifacts", "publication"))
     parser.add_argument("--edition", choices=tuple(EDITIONS))

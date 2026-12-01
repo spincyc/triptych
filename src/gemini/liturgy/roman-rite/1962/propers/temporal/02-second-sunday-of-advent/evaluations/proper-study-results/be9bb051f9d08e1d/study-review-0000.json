@@ -1,0 +1,496 @@
+{
+  "disposition": "CHANGES_REQUIRED",
+  "findings": [
+    {
+      "id": "STU-001",
+      "location": "src/gemini/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/research/interpretations.md:61, 124, 131, 165; src/gemini/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/research/scope.md:71",
+      "problem": "Two upstream research records state false primary-source evidence that propagated into the expansive study and would also mislead downstream synthesis and homily derivation: (1) research/interpretations.md:61 claims 'St. John Chrysostom's and St. Augustine's explicit rejection of the underworld-question reading of Matthew 11:3' and line 165 places Augustine (Sermon 66) under 'refuting underworld view', whereas verified Augustine Sermon 66 (NPNF1 Vol. 6 Sermon XVI) never mentions or refutes the underworld-descent interpretation \u2014 only St. John Chrysostom (Homily XXXVI) does. (2) research/scope.md:71 and research/interpretations.md:124, 131 describe St. Hilary of Poitiers, Tractatus in Psalmum CXXI \u00a7\u00a71-10 (PL 9 cols. 661-664) as a 'Song of Ascents of the soul rising to the heavenly Jerusalem' and 'the ascent of the soul ... climbing step by step', whereas in PL 9 cols. 661-664 Hilary never expounds the superscription Canticum graduum or a step-by-step climb; he opens \u00a71 with hope of heavenly desire (spe coelestis desiderii) illuminating the psalm, expounds the heavenly Jerusalem built of living stones (Eph. 2:19-20), identifies the feet standing in its courts as the Apostles holding the keys (\u00a73), traces its building across all ages until the fullness of the Gentiles enters (\u00a74), and treats ecclesial unity in idipsum (\u00a75).",
+      "repair_target": "research",
+      "required_result": "Correct research/interpretations.md:61 and 165 so explicit refutation of the underworld-descent reading of Matt. 11:3 is attributed solely to St. John Chrysostom (keeping St. Augustine Sermon 66 accurately described as teaching that John sent his disciples to be confirmed by Christ's works, without claiming he rejected the underworld view), and correct research/scope.md:71 and research/interpretations.md:124, 131 to state what St. Hilary actually teaches in Tractatus in Psalmum CXXI \u00a7\u00a71-10 (PL 9 cols. 661-664: heavenly desire, prophetic and apostolic announcement of the heavenly city of living stones, the Apostles in its courts, and ecclesial unity in idipsum) without attributing an exposition of Canticum graduum or a step-by-step climb to that locus.",
+      "severity": "blocking"
+    },
+    {
+      "id": "STU-002",
+      "location": "src/gemini/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/sections/03-detailed-commentary.tex:8; src/gemini/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/sections/04-lane-cross-scandal.tex:6, 18, 22, 28, 43",
+      "problem": "Four verified source-attribution defects occur in Section 3 and Interpretation I: (1) sections/04-lane-cross-scandal.tex:22 and 43 claim St. Gregory the Great's Registrum Epistolarum Book II, Ep. 52 (to Bishop Natalis of Salona) 'cites Christ's words about those who wear soft garments in kings' houses to rebuke clerical fondness for banquets and luxury: John the Baptist was neither a reed swayed by flattery and fear nor a courtier dressed in fine linen.' In the verified text (NPNF2 Vol. 12, Ep. II.52), Gregory never mentions Matt. 11:7-8, soft garments, a reed, or John the Baptist; he rebukes Natalis's defense of banquets via Gen. 18, Gen. 27:27, Matt. 11:19, and Rom. 14:3, and expounds Rom. 15:4 (which 04:32 omits). (2) sections/03-detailed-commentary.tex:8 and 04-lane-cross-scandal.tex:28 credit St. Thomas Aquinas (Expositio super Isaiam ad litteram, cap. XXX) alongside St. Jerome with explaining that Sion means 'watchtower' (speculatio). In Parma Vol. 14, Aquinas's Super Isaiam cap. XXX never mentions speculatio, specula, or 'watchtower' (his actual point on Is. 30:27 is that the Lord comes de longinquo because of the imperfection of human merits, Eph. 2:17). Jerome (PL 24 col. 358, Book IX on Is. 30:19, not Book X cols. 363-364) writes specula ('in specula videlicet, et visione pacis'), not speculatio. (3) sections/04-lane-cross-scandal.tex:18 credits St. Thomas Aquinas (Super Matthaeum cap. XI, Venice 1745 Vol. 3, pp. 147-149) on v. 6 with an invented 'anatomy of scandal' formula ('when men measure God by fleshly grandeur and refuse to recognize divinity beneath weakness'); at pp. 147-149 Aquinas instead cites 1 Cor. 1:23 and Heb. 13:12 literally and traces a six-step moral healing from blindness to poverty of spirit and peace (Ps. 118:165). (4) sections/04-lane-cross-scandal.tex:6 cites only Bl. Schuster (The Sacramentary, Vol. 1, pp. 323-325) for Constantine and the Titulus, whereas Schuster mentions only St. Helena and the True Cross; Constantine and the Title come from Dom Gueranger (The Liturgical Year, Vol. 1, p. 165).",
+      "repair_target": "study",
+      "required_result": "Remove the fabricated Matt. 11:7-8 citation from Gregory's Ep. II.52 at 04:22 and 04:43 (anchoring Matt. 11:7-8 solely to Homily VI \u00a7\u00a72-3, and either citing Ep. II.52 accurately on Rom. 15:4 in Interpretation I or removing Ep. II.52 from sections/09-references.tex:31); restrict Sion = 'watchtower' (specula, not speculatio) at 03:8 and 04:28 solely to Jerome Book IX (PL 24 col. 358 on Is. 30:19), and attribute to Aquinas Super Isaiam cap. XXX only what Parma Vol. 14 actually teaches (e.g., imperfection of human merits on Is. 30:27, or drop Aquinas from 03:8 and 04:28); replace the invented v. 6 formula at 04:18 with Aquinas's verified reasoning at pp. 147-149 (1 Cor. 1:23, Heb. 13:12, and his moral progression); and either cite Gueranger Vol. 1 p. 165 alongside Schuster at 04:6 for Constantine and the Titulus or limit 04:6 to what Schuster pp. 323-325 states.",
+      "severity": "blocking"
+    },
+    {
+      "id": "STU-003",
+      "location": "src/gemini/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/sections/05-lane-praising-city.tex:10, 12, 16, 20, 24, 26, 28; src/gemini/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/sections/06-lane-pilgrim-ascent.tex:32; src/gemini/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/sections/07-comparison.tex:20, 21",
+      "problem": "Five verified source misattributions distort Interpretation II, Interpretation III, and Comparison: (1) sections/05-lane-praising-city.tex:16 claims St. Augustine (Sermon 66) 'explicitly reject[s]' the underworld-descent reading of Matt. 11:3, and 07-comparison.tex:20 adds St. Hilary of Poitiers ('Chrysostom and St. Augustine (alongside St. Hilary of Poitiers) reject the underworld reading altogether'); only St. John Chrysostom (Homily XXXVI) mentions and rejects it, while neither Augustine (Sermon 66) nor Hilary (In Matthaeum XI, PL 9 cols. 979-980) mentions it at all. Also at 05:20, Augustine Sermon 66 calls Christ 'His Light' and 'that Sun', not 'the Day'. (2) sections/05-lane-praising-city.tex:12 attributes a four-stage 'crescendo' across the four OT citations in Rom. 15:9-12 to Chrysostom (Homily XXVIII), whereas Chrysostom quotes all four passages together with a single summary sentence on unity and humility; the four-stage progression belongs to Aquinas (Super Romanos XV, lect. 1), while 05:10 omits Aquinas's actual resolution of the Ps. 24:10 objection and reduces him to a generic restatement. (3) sections/05-lane-praising-city.tex:24 credits Augustine (Enarr. in Ps. 79 \u00a72) and Bellarmine (Expl. in Ps. 79) with teaching that 'Joseph ... recalls the patriarch sold by his brothers who nevertheless fed both his own family and the Gentile nations during famine --- a figure of Christ gathering Israel and the nations into a single flock'; neither author makes that Genesis famine-and-brothers argument (Augustine \u00a72 expounds Joseph as 'increase', augmentum, citing John 12:24; Bellarmine v. 1 notes only that Joseph nourished and ruled Israel's tribes in Egypt and fathered Ephraim and Manasses, treating Gentile engrafting via Rom. 11 only on v. 14). (4) sections/05-lane-praising-city.tex:28, 06-lane-pilgrim-ascent.tex:32, and 07-comparison.tex:21 credit Bellarmine on Ps. 49:5 (super sacrificia) with Augustine's comparative reading ('above Mosaic animal sacrifices' / 'passing from the shadowy animal victims'); on v. 5 Bellarmine explicitly adopts the Hebrew idiom (covenant ratified by sacrificing, covering circumcision and baptism) and treats the 'sacrifice of praise' only later on vv. 8 and 14-15, so this misattribution erases a real exegetical contrast documented in research/scope.md:70. (5) sections/05-lane-praising-city.tex:26 couples Rupert of Deutz (De divinis officiis III.3, PL 170 cols. 58-60) with Sicard of Cremona (Mitrale V.2, PL 213 cols. 206-207) on the Epistle as speaking 'on the salvation of the nations and the joy of the saints'; that exact phrase (de salute gentium et laetitia sanctorum) is Sicard's (PL 213 col. 206), whereas Rupert III.3 (PL 170 col. 59) reads Rom. 15:4-13 as correcting an impatient soul longing to be dissolved and be with Christ (Phil. 1).",
+      "repair_target": "study",
+      "required_result": "Restrict explicit rejection of the underworld-descent reading of Matt. 11:3 solely to Chrysostom (05:16, 07:20), describe Augustine (Sermon 66) and Hilary (In Matthaeum XI) accurately without claiming they refuted it, and correct 'the Day' to 'the Sun' or 'His Light' at 05:20; remove the four-stage crescendo from Chrysostom at 05:12 and develop Aquinas's verified Super Romanos XV lect. 1 reasoning in paraphrase at 05:10-12 (resolving the Ps. 24:10 objection and tracing the four OT citations); replace the invented Joseph-famine allegory at 05:24 with Augustine's augmentum / John 12:24 reading and Bellarmine's twelve-tribes / Rom. 11 vineyard reading; restore the philological distinction on Ps. 49:5 at 05:28, 06:32, and 07:21 (Augustine's comparative 'above sacrifices' vs. Bellarmine's Hebrew covenant-by-sacrifice on v. 5, citing Bellarmine vv. 14-15 if referencing the sacrifice of praise); and separate Rupert III.3 from Sicard V.2's Rom. 15 formula at 05:26.",
+      "severity": "blocking"
+    },
+    {
+      "id": "STU-004",
+      "location": "src/gemini/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/sections/06-lane-pilgrim-ascent.tex:16, 18, 30, 48; src/gemini/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/sections/07-comparison.tex:9; src/gemini/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/sections/09-references.tex:28",
+      "problem": "Both patristic expositions of the Alleluia (Ps. 121:1) in Interpretation III contain claims absent from their checked witnesses, along with a misquoted Latin verse and an overbroad bibliographic claim: (1) sections/06-lane-pilgrim-ascent.tex:16 asserts that St. Hilary of Poitiers (Tractatus in Psalmum CXXI \u00a7\u00a71-5, PL 9 cols. 661-663) 'begins with the psalm's title, a Song of Ascents (Canticum graduum). The steps of this climb are not stone stairs mounted by bodily feet, Hilary explains, but the upward strides of a soul rising above earthly habits toward the heavenly sanctuary.' In PL 9 cols. 661-663, Hilary never discusses Canticum graduum and never mentions stone stairs or bodily feet; he opens \u00a71 with hope of heavenly desire (spe coelestis desiderii) making the psalm clear, then expounds the heavenly city built of living stones (Eph. 2:19-20), the Apostles in its courts (\u00a73), its building until the fullness of the Gentiles enters (\u00a74), and ecclesial unity in idipsum (\u00a75). (2) sections/06-lane-pilgrim-ascent.tex:18 (echoed at 06:48 and 07:9) attributes to St. Augustine (Enarr. in Ps. 121 \u00a7\u00a71-6) three items absent from the sole bound witness (Coxe NPNF1 Vol. 8, Ps. 122 \u00a7\u00a71-6; no Latin Ps. 121 is bound or tracked): the etymology 'Jerusalem means vision of peace (visio pacis)', the quotation 'built as a city that is compact together (v. 3)', and the passage 'Here on earth, everything slips through our fingers: yesterday is gone, today passes while we speak, tomorrow has not yet come.' In the bound witness, Augustine's lemma is 'Jerusalem that is being built as a city ... Whose partaking is in the same' (not 'compact together'), 'vision of peace' does not appear, and Coxe abridges \u00a75 without the yesterday/today/tomorrow sentence; meanwhile 06:18 omits Augustine's actual core reasoning in \u00a7\u00a71-4 (holy love inflaming and raising the soul upward as living stones built onto Christ the heavenly foundation). (3) sections/06-lane-pilgrim-ascent.tex:30 misquotes Ps. 79:4 (in Augustine Enarr. in Ps. LXXIX \u00a73) as Converte nos, Domine instead of the Vulgate and Augustinian lemma Deus, converte nos ('O God, convert us'). (4) sections/09-references.tex:28 claims Augustine's Enarrationes in Psalmos was used 'alongside the Latin text' across all six listed psalms (Pss. 49, 71, 79, 84, 88, 121), whereas tracked Latin text is checked and bound only for Pss. 49, 84, and 88.",
+      "repair_target": "study",
+      "required_result": "Rewrite 06:16 strictly from Hilary's verified text at PL 9 cols. 661-663 (heavenly desire in \u00a71, prophets and apostles announcing the heavenly city of living stones in \u00a7\u00a71-3, and unity in idipsum in \u00a75); rewrite 06:18 (and update 06:48 and 07:9) from Augustine's actual bound text in Coxe Ps. 122 \u00a7\u00a71-6 (holy love raising the soul heavenward in \u00a71, living stones built upward onto Christ in \u00a74, and participation in God's unchangeable idipsum in \u00a7\u00a75-6, removing 'vision of peace', 'compact together', and the unverified yesterday/today/tomorrow claim); correct Converte nos, Domine to Deus, converte nos at 06:30; and restrict 'alongside the Latin text' at 09:28 strictly to Pss. 49, 84, and 88.",
+      "severity": "blocking"
+    },
+    {
+      "id": "STU-005",
+      "location": "src/gemini/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/sections/09-references.tex:7, 32, 36, 43, 44, 45",
+      "problem": "Multiple loci named in References are never cited anywhere in sections/01-08, violating the references-used locus rule in guidance/liturgy/propers-three-documents.md, and one entry omits its column locator: (1) 09:36 lists St. Robert Bellarmine's Explanatio in Psalmos 'on Pss. 49, 79, 84, and 121', but Bellarmine on Ps. 121 is never cited in sections/01-08 (even though his Ps. 121 exposition contrasting the joyful pilgrim with the sensual man and expounding John 14:2-3 was researched in research/interpretations.md:125). (2) 09:7 lists RGMR 424-426 (inside 424--434), 454, 457 d, and 505, none of which appear in sections/01-08. (3) 09:32 lists St. Hilary, Commentarius in Matthaeum XI \u00a72 and col. 979 (\u00a7\u00a72--5, cols. 979--981), whereas 04:20 and 08:29 cite only \u00a7\u00a73-5 (cols. 980-981). (4) 09:43 lists Cornelius a Lapide on Matthew pp. 50-55, whereas sections/03-04 cite only pp. 51-53. (5) 09:44 lists Dom Gueranger pp. 170-175, whereas sections/03 and 06 cite only pp. 165 and 173-174. (6) 09:45 lists Honorius Augustodunensis, Gemma Animae IV.100 in PL 172 without its column (col. 728).",
+      "repair_target": "study",
+      "required_result": "Either integrate Bellarmine's verified Ps. 121 exposition into Interpretation III (sections/06-lane-pilgrim-ascent.tex:16-18) or remove Ps. 121 from 09:36; align every rubric number, section, column, and page range in 09:7, 09:32, 09:43, and 09:44 with the exact loci cited in sections/01-08 (dropping uncited RGMR 424-426, 454, 457 d, 505, Hilary \u00a72 / col. 979, Lapide pp. 50, 54-55, and Gueranger pp. 170-172, 175 unless genuinely cited); and add col. 728 to Honorius at 09:45.",
+      "severity": "blocking"
+    },
+    {
+      "id": "STU-006",
+      "location": "src/gemini/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/sections/04-lane-cross-scandal.tex:24-36; src/gemini/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/sections/05-lane-praising-city.tex:22-34; src/gemini/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/sections/06-lane-pilgrim-ascent.tex:26-40; src/gemini/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/sections/07-comparison.tex:4",
+      "problem": "Recurring register/structure defect: all three interpretations close with a dedicated roll-call subsection that declares every remaining chant and prayer falls into one movement and then marches through them in liturgical sequence under bolded element headers, and Comparison opens with a blanket coverage declaration, directly violating guidance/liturgy/propers-three-documents.md ('The expansive study') and proper-study/study-review.md. Instances: 04:24-36 (lead claim at 04:26 'the chants and prayers of the Second Sunday of Advent fall into clear, solemn focus' followed by bolded Introit [28], Gradual [28], Collect [30], Epistle [32], Alleluia [34], Offertory [34], Secret [34], Preface [36], Communion [36], Postcommunion [36]); 05:22-34 (lead claim at 05:24 'the proper chants and prayers take on a rich corporate voice' followed by bolded Introit [24], Collect [26], Gradual [28], Alleluia [30], Offertory [30], Secret [32], Preface [32], Ierusalem, surge [34], Postcommunion [34]); 06:26-40 (lead claim at 06:28 'The remaining chants and prayers trace every step of this interior conversion' followed by bolded Introit [30], Collect [30], Epistle [32], Gradual [32], Gospel [34], Secret [36], Preface [36], Communion [38], Postcommunion [40]); and 07:4 ('Each of the three interpretations accounts for all ten proper prayers and chants of the Second Sunday of Advent without distorting them').",
+      "repair_target": "study",
+      "required_result": "Remove the coverage declarations at 04:26, 05:24, 06:28, and 07:4, and dissolve the closing bolded liturgical-order roll calls in 04:24-36, 05:22-34, and 06:26-40 so each chant or prayer enters organically where the interpretation's argument uses it (giving lightly touched elements a brief natural clause rather than a bolded inventory slot). Plain rewrites for two instances: (1) Replace 04:26 + 04:30 ('Read through the Basilica... fall into clear, solemn focus... The Collect (Excita, Domine) binds the preparation of the heart directly to the closing promise of the Gospel') with: 'In the Gospel, the Father calls John the messenger who \"shall prepare thy way before thee\" (Matt. 11:10); in the Collect, the Church asks the Father to stir up our hearts to prepare the ways of his Only-Begotten Son, because a drowsy heart expects royal comfort and stumbles when Christ arrives in lowliness.' (2) Replace 07:4 ('Each of the three interpretations accounts for all ten proper prayers and chants of the Second Sunday of Advent without distorting them, yet each starts from a different focal text...') with: 'The three interpretations start from different texts of this Mass and answer different questions: the first centers on the Roman station of the Holy Cross and John's prison embassy, the second on St. Paul's reconciliation of Jew and Gentile in Romans 15, and the third on the pilgrim psalms, Baruch's summons to Jerusalem, and the three Roman orations.'",
+      "severity": "blocking"
+    },
+    {
+      "id": "STU-007",
+      "location": "src/gemini/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/sections/01-opening.tex:9-11; src/gemini/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/sections/04-lane-cross-scandal.tex:8; src/gemini/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/sections/06-lane-pilgrim-ascent.tex:10",
+      "problem": "Recurring attribution/register pattern: five overview sentences bundle lists of five to eight individual-passage Fathers, Doctors, and liturgical writers beside a whole-Mass editorial thesis, crediting Fathers who expounded single biblical books or verses with an editorial synthesis of the entire 1962 Advent II formulary \u2014 directly violating guidance/liturgy/propers-three-documents.md ('Where an opening, overview or summary names a reading's authors beside its thesis, credit each only with the clause he states; a sentence of the form \"these Fathers carry it: <thesis>\" credits each with the whole synthesis, which none of them may hold'). Instances: 01:9 ('grounded in St. Gregory the Great, St. Jerome, St. Hilary of Poitiers, St. Thomas Aquinas, and Blessed Alfredo Ildefonso Schuster (with support from St. Rabanus Maurus and Cornelius a Lapide), this interpretation hears...'), 01:10 ('Grounded in St. John Chrysostom, St. Augustine, St. Ambrose, St. Thomas Aquinas, and St. Robert Bellarmine (alongside medieval liturgical commentators...), this interpretation turns on...'), 01:11 ('Grounded in St. Augustine, St. Hilary of Poitiers, St. Robert Bellarmine, St. Ambrose, and St. Irenaeus of Lyons (together with...), this interpretation follows...'), 04:8 ('The Fathers who ground this first interpretation --- St. Jerome, St. Gregory the Great, St. Hilary of Poitiers, and St. Thomas Aquinas, alongside Blessed Ildefonso Schuster... --- show that this tension lies at the heart of the two comings'), and 06:10 ('This third interpretation --- grounded in St. Augustine, St. Hilary of Poitiers, St. Robert Bellarmine, St. Ambrose of Milan, and St. Irenaeus of Lyons, with supporting illumination from... --- traces that interior pilgrimage across the psalms... and the three Roman orations of the Mass').",
+      "repair_target": "study",
+      "required_result": "Rewrite 01:9-11, 04:8, and 06:10 so no sentence bundles an author roster beside a whole-Mass editorial thesis; either state the interpretation's claim cleanly without a blanket list of names or credit each named author only with the specific passage he expounds. Plain rewrites for two instances: (1) Replace 04:8 with: 'St. Jerome, St. Gregory the Great, St. Hilary of Poitiers, and St. Thomas Aquinas read John's prison embassy and Christ's beatitude in Matthew 11 as a warning against stumbling at the Passion, while Bl. Alfredo Ildefonso Schuster sets this Sunday's chants directly beneath the relics of the True Cross in the stational basilica. Read together, they contrast Christ's hidden coming in lowliness with his open appearing in judgment.' (2) Replace 01:11 with: 'Drawing on St. Augustine and St. Robert Bellarmine on Psalms 84 and 121, St. Hilary on Psalm 121, St. Ambrose and St. Irenaeus on Baruch, and St. Bernard of Clairvaux on Christ's hidden middle coming in grace, this third interpretation follows the interior conversion in which God rouses torpid hearts, turns the soul back to life, and through the Eucharist teaches believers to despise earthly things and love heavenly ones.'",
+      "severity": "blocking"
+    },
+    {
+      "id": "STU-008",
+      "location": "src/gemini/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/sections/01-opening.tex:6; src/gemini/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/sections/04-lane-cross-scandal.tex:8, 30, 32, 34, 36; src/gemini/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/sections/05-lane-praising-city.tex:16, 20, 24, 32, 34; src/gemini/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/sections/06-lane-pilgrim-ascent.tex:14, 20, 30, 32, 36, 40",
+      "problem": "Recurring register pattern under guidance/editorial.md ('A text does what texts do'): prayers, chants, and readings are repeatedly made grammatical agents performing editorial inferences or trading moves as in a ledger instead of taking verbs of what texts actually do (say, ask, sing, quote, confess). Instances: 01:6 ('How can a Mass hold together'); 04:8 ('That pairing exposes the sharp edge'); 04:30 ('The Collect ... binds the preparation of the heart directly to'); 04:32 ('The Epistle ... supplies the exact virtue needed'); 04:34 ('the Secret ... strips away the last trace'); 04:36 ('the hidden humility of the Son is answered by the highest confession'; 'the Postcommunion ... translates the Gospel's contrast'); 05:16 ('This ecclesial focus sheds ... light'); 05:20 ('the Gospel enacts in living narrative'); 05:24 ('The Introit ... announces the theme ... by yoking'); 05:32 ('the Secret ... seals the humility'; 'the Preface ... lifts St. Paul's prayer ... into the liturgy of heaven'); 05:34 ('the antiphon ... completes the vision'); 06:14 ('Two psalms anchor'); 06:20 ('the Offertory ... exposes the secret root'); 06:30 ('The Collect ... names the first barrier'); 06:32 ('The Gradual ... tests the authenticity'); 06:36 ('The Preface ... opens the purified heart'); and 06:40 ('the Postcommunion ... gathers the entire pilgrimage').",
+      "repair_target": "study",
+      "required_result": "Rewrite every instance so each liturgical or scriptural text takes only verbs of what a text does (says, asks, sings, confesses, quotes, omits) and every cross-element inference is stated plainly in the study's own voice without shifting editorial links onto a Father. Plain rewrites for two instances: (1) Replace 04:36 ('At the Preface of the Most Holy Trinity, the hidden humility of the Son is answered by the highest confession of his divinity...') with: 'In the Preface of the Most Holy Trinity, the Church confesses that the same Son who accepted chains, scorn, and the Cross is worshipped with the Father and the Holy Spirit in \"distinctness in persons, oneness in essence, and equality in majesty.\"' (2) Replace 05:32 ('At the altar, the Secret ... seals the humility Paul demanded in Rom. 15:7--9... Then the Preface of the Most Holy Trinity lifts St. Paul's prayer ... into the liturgy of heaven') with: 'In the Secret (Placare, quaesumus, Domine), the assembly confesses before the altar that \"no support of merits is at hand,\" leaving neither Jew nor Gentile any boast of self-sufficiency; in the Preface of the Most Holy Trinity, the Church joins the angels and seraphim who praise the undivided Godhead \"with one voice\" (una voce), echoing Paul's prayer that believers glorify the Father \"with one mind and with one mouth\" (Rom. 15:6).'",
+      "severity": "blocking"
+    },
+    {
+      "id": "STU-009",
+      "location": "src/gemini/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/sections/03-detailed-commentary.tex:32, 68; src/gemini/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/sections/04-lane-cross-scandal.tex:8, 12, 18, 20, 28, 36; src/gemini/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/sections/05-lane-praising-city.tex:6, 16, 18, 20, 30, 32; src/gemini/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/sections/06-lane-pilgrim-ascent.tex:14, 18, 22, 36, 38, 40",
+      "problem": "Recurring register pattern under guidance/editorial.md ('Each sentence adds something', 'Show significance; do not assert it', 'Let emphasis come from content', 'Let the source have the last word'): paragraphs repeatedly close on restating maxims or borrow emphasis through evaluative adjectives, stage-directions, and stress italics. Instances: maxim/restating closers at 04:36 ('To despise earthly softness is to become unshaken by the wind and unoffended by the Cross.'), 05:32 ('That shared poverty leaves no room for faction.'), 06:18 ('Joy is not postponed until death; it starts on the road as soon as desire turns upward.'), 06:36 ('Real joy begins where self-sufficiency ends.'), and 06:40 (closing restatement of the Postcommunion quote just given); asserted significance at 03:32 ('Two textual details demand close attention.'), 04:8 ('lies at the heart of'), 04:12 ('The interpretive turning point is'), 05:6 ('At the heart of this Sunday's Epistle'), and 06:14 ('Both receive deep, sustained exposition from the Fathers and Doctors.'); performed emphasis at 03:68 and 04:28 ('Remarkably'), 04:18 ('with a razor-sharp distinction'), 04:20 ('with unmistakable directness'), 05:16 ('sheds an entirely different, equally patristic light'), 05:18 ('with exquisite pastoral wisdom', 'His \\emph{disciples}'), 05:20 ('with vivid clarity', 'a striking ecclesial note', '\\emph{two}'), 05:30 ('Notice the plural verb'), 06:22 ('And he adds a remarkable insight', 'rejoice \\emph{in thee}'), and 06:38 ('shines clearly at the Communion rail').",
+      "repair_target": "study",
+      "required_result": "Cut every restating maxim closer so paragraphs end where their evidence ends, remove asserted-significance and performed-emphasis tags ('Remarkably', 'Notice', 'demand close attention', 'razor-sharp', 'vivid clarity', 'exquisite', unnecessary stress italics), and let the texts and patristic reasoning establish weight plainly. Plain rewrites for two instances: (1) Replace 05:30 ('Notice the plural verb ibimus (\"we shall go\"): nobody enters the praising city as an isolated rival; Jew and Gentile climb together into one house.') with: 'The verb ibimus (\"we shall go\") is plural: the pilgrims enter the Lord's house together, Jew and Gentile in one company.' (2) Replace 06:36 ('...and the unadorned admission: \"where no support of merits is at hand, do Thou hasten to us with Thine aid\" (ubi nulla suppetunt suffragia meritorum, tuis nobis succurre praesidiis). Real joy begins where self-sufficiency ends.') with: '...and confesses \"where no support of merits is at hand, do Thou hasten to us with Thine aid\" (ubi nulla suppetunt suffragia meritorum, tuis nobis succurre praesidiis).'",
+      "severity": "blocking"
+    },
+    {
+      "id": "STU-010",
+      "location": "src/gemini/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/sections/01-opening.tex:6; src/gemini/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/sections/02-appointed-text.tex:4; src/gemini/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/sections/06-lane-pilgrim-ascent.tex:38; src/gemini/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/sections/07-comparison.tex:17; src/gemini/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/sections/08-scope.tex:20, 25, 31; src/gemini/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/sections/09-references.tex:18, 37",
+      "problem": "Recurring register pattern under guidance/editorial.md ('Speaking from within the tradition', 'State the finding, not the process that produced it', 'Use the reader's words'): internal digitization/repository labels, production-workflow jargon, disclaimed non-claims, and process narration leak across body prose, Scope and Qualifications, and References. Instances: digitization/repository vocabulary at 02:4 ('following the clean Gutenberg 1581 text'), 08:20 ('clean Project Gutenberg eBook 1581 text'; '1899 American electronic transcription, which introduces typographical corruptions'), and 09:18 ('Project Gutenberg eBook 1581'); production vocabulary and disclaimed non-claims at 08:25 ('The three interpretive sections are carried by Fathers of the Church...', echoing the manifest field carrying_authors, and 'serving as supporting authorities') and 08:31 ('In accordance with the Gospel text itself, no undocumented fortress name is supplied for St. John the Baptist's prison' \u2014 disclaiming an omitted claim in the reader's hearing, leaked from research/scope.md:127 \u2014 and 'consulted and cited strictly in paraphrase without verbatim quotation', repeated at 09:37); process narration and external third-person voice at 01:6 ('Catholic tradition answers from three distinct, well-grounded vantage points'), 06:38 ('Here an explicit doctrinal qualification is required:'), and 07:17 ('Catholic tradition is richer when real exegetical disagreements among the Fathers are stated candidly rather than smoothed into an artificial consensus.').",
+      "repair_target": "study",
+      "required_result": "Remove digitization/eBook/electronic-transcription references from 02:4, 08:20, and 09:18 (citing Bishop Richard Challoner's revision of the Douay-Rheims Bible cleanly as a published edition); replace 'carried by' and 'supporting authorities' at 08:25 with ordinary reader prose; delete the Machaerus non-claim disclaimer at 08:31 and state Aquinas's summary/paraphrase citation cleanly without workflow-guardrail phrasing at 08:31 and 09:37; and rewrite 01:6, 06:38, and 07:17 in direct insider Catholic prose without narrating editorial restraint or candor. Plain rewrites for two instances: (1) Replace 07:17 ('Catholic tradition is richer when real exegetical disagreements among the Fathers are stated candidly rather than smoothed into an artificial consensus. Four concrete points distinguish these interpretations:') with: 'The Fathers do not read every verse of this Sunday alike. Four questions divide their explanations:' (2) Replace 06:38 ('Here an explicit doctrinal qualification is required: while Irenaeus's witness to the realism and canonical weight of Baruch's hope stands firm, the Catholic tradition firmly sets aside his chiliastic expectation...') with: 'The Church receives Irenaeus's witness to the bodily realism of Baruch's hope while setting aside his expectation of a literal thousand-year earthly kingdom before the general resurrection, a view rejected by St. Jerome (Commentarii in Isaiam, Book IX, PL 24, col. 362) and corrected by St. Augustine (De civitate Dei, Book XX, chaps. 7--9).'",
+      "severity": "blocking"
+    },
+    {
+      "id": "STU-011",
+      "location": "src/gemini/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/sections/03-detailed-commentary.tex:58, 68, 72",
+      "problem": "Four isolated Latin liturgical terms or variant phrases in Section 3 are left untranslated on first use in running prose: 'tuae nobis indulgentiae succurre praesidiis' and 'Super oblata' (03:58), 'Ad complendum' (03:68), and 'Titulus' (03:72, which is not explained until 04:6).",
+      "required_result": "Add brief in-sentence English renderings on first use at 03:58 ('hasten to us with the aid of thy pardon'; 'over the offerings'), 03:68 ('at the completion'), and 03:72 ('the inscribed title-board of the Cross').",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 0,
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "roman-1962",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "opening",
+          "kind": "front-matter",
+          "path": "sections/01-opening.tex",
+          "references": []
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "appointed-text",
+          "kind": "appointed-text",
+          "path": "sections/02-appointed-text.tex",
+          "references": []
+        },
+        {
+          "depends_on": [
+            "appointed-text"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "proper-treatment",
+          "kind": "proper-treatment",
+          "path": "sections/03-detailed-commentary.tex",
+          "references": []
+        },
+        {
+          "depends_on": [
+            "appointed-text",
+            "proper-treatment"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "lane-cross-scandal",
+          "kind": "interpretive-lane",
+          "path": "sections/04-lane-cross-scandal.tex",
+          "references": []
+        },
+        {
+          "depends_on": [
+            "appointed-text",
+            "proper-treatment"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "lane-praising-city",
+          "kind": "interpretive-lane",
+          "path": "sections/05-lane-praising-city.tex",
+          "references": []
+        },
+        {
+          "depends_on": [
+            "appointed-text",
+            "proper-treatment"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "lane-pilgrim-ascent",
+          "kind": "interpretive-lane",
+          "path": "sections/06-lane-pilgrim-ascent.tex",
+          "references": []
+        },
+        {
+          "depends_on": [
+            "lane-cross-scandal",
+            "lane-praising-city",
+            "lane-pilgrim-ascent"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "comparison",
+          "kind": "terminal-apparatus",
+          "path": "sections/07-comparison.tex",
+          "references": []
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "communion"
+          ],
+          "key": "study-chronology",
+          "kind": "terminal-apparatus",
+          "path": "generated/scriptural-date-location.tex",
+          "references": [
+            "research/chronology-annotations.tex",
+            "research/chronology-table.tex"
+          ]
+        },
+        {
+          "depends_on": [
+            "appointed-text"
+          ],
+          "element_keys": [],
+          "key": "study-scope",
+          "kind": "terminal-apparatus",
+          "path": "sections/08-scope.tex",
+          "references": []
+        },
+        {
+          "depends_on": [
+            "proper-treatment",
+            "lane-cross-scandal",
+            "lane-praising-city",
+            "lane-pilgrim-ascent",
+            "comparison",
+            "study-scope"
+          ],
+          "element_keys": [],
+          "key": "study-references",
+          "kind": "terminal-apparatus",
+          "path": "sections/09-references.tex",
+          "references": []
+        }
+      ],
+      "document": "liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent",
+      "element_keys": [
+        "introit",
+        "collect",
+        "epistle",
+        "gradual",
+        "alleluia",
+        "gospel",
+        "offertory",
+        "secret",
+        "communion",
+        "postcommunion"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "Gregory the Great",
+            "Jerome",
+            "Hilary of Poitiers",
+            "Thomas Aquinas",
+            "Alfredo Ildefonso Schuster",
+            "Rabanus Maurus",
+            "Cornelius a Lapide"
+          ],
+          "carrying_authors": [
+            "Gregory the Great",
+            "Jerome",
+            "Hilary of Poitiers",
+            "Thomas Aquinas",
+            "Alfredo Ildefonso Schuster"
+          ],
+          "component_keys": [
+            "lane-cross-scandal"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "cross-scandal",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "authors": [
+            "John Chrysostom",
+            "Augustine of Hippo",
+            "Ambrose of Milan",
+            "Thomas Aquinas",
+            "Robert Bellarmine",
+            "Honorius Augustodunensis",
+            "Rupert of Deutz",
+            "Sicard of Cremona",
+            "Cornelius a Lapide"
+          ],
+          "carrying_authors": [
+            "John Chrysostom",
+            "Augustine of Hippo",
+            "Ambrose of Milan",
+            "Thomas Aquinas",
+            "Robert Bellarmine"
+          ],
+          "component_keys": [
+            "lane-praising-city"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "praising-city",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "authors": [
+            "Augustine of Hippo",
+            "Hilary of Poitiers",
+            "Robert Bellarmine",
+            "Ambrose of Milan",
+            "Irenaeus of Lyons",
+            "Bernard of Clairvaux",
+            "Prosper Gu\u00e9ranger",
+            "William Durandus"
+          ],
+          "carrying_authors": [
+            "Augustine of Hippo",
+            "Hilary of Poitiers",
+            "Robert Bellarmine",
+            "Ambrose of Milan",
+            "Irenaeus of Lyons"
+          ],
+          "component_keys": [
+            "lane-pilgrim-ascent"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "pilgrim-ascent",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-chronology",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent",
+    "files": {
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/preamble.tex": "93c252c481a4938db4b70b9f09a0edeaa667a0db8bf94e643caa07e7f2b34619",
+      "src/common/propers-format.tex": "7fd57a91416b5e024011f781e2f124fa2fe07132fbec315abb6f5c0c323ceeec",
+      "src/gemini/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/generated/scriptural-date-location.tex": "d86dfe5433f8ce4c9287d34ee55f285c4ac8ba0ce1bcda30965817f341ef6860",
+      "src/gemini/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/main.tex": "a6499fa2460cae1b4bb22fc581441ec06ef5a213d2d141e76ff5c64b4e3e6b1e",
+      "src/gemini/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/research/chronology-annotations.tex": "239ae5958ffb1cf3af307f90d047358a2fee4a1872812b9cfb2bee727e530373",
+      "src/gemini/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/research/chronology-table.tex": "b63ec618771a30ccfd94a8e2e1cf8530ba323fcc6c67ec9825bc2b59f753a931",
+      "src/gemini/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/research/interpretations.md": "acb6317d5eae8c9fd7cba84596da37d19de571c93715d93dd21974d255c07b07",
+      "src/gemini/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/research/scope.md": "83f4a72899bd0f9b8f67abbb90f74caefb772b9ac05f32d39e3cace048165bcd",
+      "src/gemini/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/research/source-bindings.toml": "39303dd13df8f8f4085bd17c65be104cc1742163b4f57c18621bce3818a06e8b",
+      "src/gemini/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/sections/01-opening.tex": "0b4dd6ac76de019fb90f4254cf52e9f49c10daded4313744fe3e2dfe2088aada",
+      "src/gemini/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/sections/02-appointed-text.tex": "c2408b149b0b27e832e1e8a1433ae8cec78f4166b296a85c7ce8533488b2eb5d",
+      "src/gemini/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/sections/03-detailed-commentary.tex": "bc362fbe96c903dd0c07c095d86b4b90e2a6c9424868ad68664469e06d2a202b",
+      "src/gemini/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/sections/04-lane-cross-scandal.tex": "6ba351900ff68d5d08b7f9883054d2a059aabe88560c88a99edbf80d7627b773",
+      "src/gemini/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/sections/05-lane-praising-city.tex": "fd1699a2b22742442eb00451c25426873d0740335045450e6496e0c0a30f98e6",
+      "src/gemini/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/sections/06-lane-pilgrim-ascent.tex": "a60e915681e2158bf802c1cabb9d7f5ed390dbd9ce0808464c1357795eb4fbed",
+      "src/gemini/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/sections/07-comparison.tex": "530f0e72e0ea7c38f9f05e545dd1e2aab59c14f77023de8a6669a6777f46d547",
+      "src/gemini/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/sections/08-scope.tex": "add5292f7338af68ea9a37c923b0804849d3602d9ef76c7a220177dd5a53a627",
+      "src/gemini/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/sections/09-references.tex": "981d8b2b6459e1203f1c041b445b2487dae80606d070fa1099b78fc1f5f384dd"
+    },
+    "generation_provenance": {
+      "src/gemini/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "20",
+            "81d5ea24d5b46f918fcf703ca2c7f13dd9b7154fa34b674219fac23785449f64",
+            "be9bb051f9d08e1d",
+            "3837eac145d4b05e78f1285b52dc98ffa0309a6e",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "provider": "gemini",
+    "review": "study",
+    "schema": 1
+  },
+  "stage": "study-review",
+  "summary": "Independent cold review of the expansive study for Dominica secunda Adventus (1962 Missale Romanum, Sunday 6 December 2026) at src/gemini/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent (main.tex, proper-components.toml, and sections/01-opening.tex through sections/09-references.tex; ~17,411 words). Cross-checked the full-text publication mode (appointed_text_completeness = complete, roman-1962 isolation) against guidance/liturgy/propers-production-plan.md and propers/verified.md (all ten appointed texts and the Trinity Preface match), verified that authored sections neither restate nor contradict dates in generated/scriptural-date-location.tex, and checked cited patristic, doctoral, and liturgical witnesses directly against tracked editions in src/sources/works/ (Jerome PL 24, Gregory PL 76 and Ep. II.52, Hilary PL 9, Aquinas Parma Vol. 14 and Venice 1745 Vol. 3, Chrysostom Matthew XXXVI-XXXVII and Romans XXVII-XXVIII, Augustine Enarrationes in Psalmos, Sermon 66, Tract. in Io. XXXI.11, and De civitate Dei XX.7-9, Ambrose In Lucam V and De Paenitentia I.9.43, Irenaeus Adv. Haer. V.35.1-2, Bellarmine Explanatio in Psalmos, Bernard PL 183 and 1921 English, Rabanus PL 107, Lapide, Schuster, Gueranger, Durandus, Honorius, Rupert, and Sicard). Consequential-difficulty test outcomes: (1) Matt. 11:2-6 (sections/04-lane-cross-scandal.tex:12-22): Jerome's and Gregory's underworld-precursor and Cross-scandal reasoning, Aquinas's defense against Chrysostom, and Hilary's \u00a7\u00a73-5 exposition are well taught, but Aquinas's v. 6 'fleshly grandeur' formula (04:18), Gregory's Ep. II.52 Matt. 11:7-8 citation (04:22, 04:43), and Aquinas's Super Isaiam speculatio attribution (03:8, 04:28) are unsupported by the cited texts. (2) Rom. 15:8-12 and Matt. 11:2-6 (sections/05-lane-praising-city.tex:6-20): Chrysostom's peacemaking logic and disciples-jealousy reading and Augustine's Cornerstone typology are clear, but Augustine (Sermon 66) and Hilary (In Matt. XI) are falsely credited with rejecting the underworld reading (originating in research/interpretations.md:61, 165), Aquinas's Ps. 24:10 resolution is omitted at 05:10 while his four-stage OT progression is attributed to Chrysostom at 05:12, and Augustine/Bellarmine on Ps. 79, Bellarmine on Ps. 49:5, and Rupert III.3 on Rom. 15 are misattributed. (3) Ps. 84:7 convertens vs. conversus and Ps. 121:1 (sections/06-lane-pilgrim-ascent.tex:12-24): the Ps. 84:7 textual-theological fork in Augustine and Bellarmine (06:20-24) passes cleanly, whereas both Ps. 121:1 expositions fail primary checks \u2014 Hilary PL 9 cols. 661-663 never expounds Canticum graduum or stone stairs/bodily feet (overstated in research/scope.md:71 and research/interpretations.md:124, expanded in 06:16), and Augustine's bound witness (NPNF1 Vol. 8 Ps. 122 \u00a7\u00a71-6) lacks 'vision of peace', 'compact together', and 'yesterday... today... tomorrow' (06:18, 06:48, 07:9). Meaningful limits: St. Thomas Aquinas's restricted Super Romanos XV lect. 1 and the remote Jerome PL 26 PDF were checked through the reviewed research records rather than direct local bytes; generated/scriptural-date-location.tex was not reviewed as authored prose. Verdict: CHANGES_REQUIRED on 10 blocking findings (1 research, 9 study covering primary-source misattributions, uncited References loci, closing bolded roll calls, thesis-by-author bundling, texts credited with inferences, maxim closers/performed emphasis, and digitization/audit leaks) and 1 advisory finding."
+}

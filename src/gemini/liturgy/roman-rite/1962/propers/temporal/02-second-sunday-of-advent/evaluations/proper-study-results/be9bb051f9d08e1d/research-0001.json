@@ -1,0 +1,55 @@
+{
+  "artifact_path": "src/gemini/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/research/interpretations.md",
+  "disposition": "PASS",
+  "finding_dispositions": [
+    {
+      "id": "RES-001",
+      "note": "Inspected the tracked Catholic Encyclopedia manifests and retained -article-text files; corrected titles, authors, IDs, loci, and chronology roles for 03738a (John Gerard, General Chronology), 05485a (Paulin Ladeuze, Epistle to the Ephesians), and 14530a (Alfred Durand, The New Testament, Matthew c. A.D. 50); bound and reconciled 03315a (George Reid, Captivities of the Israelites) plus retained -article-text derivatives for 10057a and 12533a; and updated research/scope.md and research/context.md to match all 14 sealed chronology sources.",
+      "outcome": "repaired"
+    },
+    {
+      "id": "RES-002",
+      "note": "Added research/chronology-profile-comparisons.toml declaring critical-matthew-composition (element = 'gospel', profile = 'catholic-critical-v1', relation = 'composition', subject = 'critical.gospel-of-matthew'), regenerated research/chronology.toml, research/chronology-annotations.tex, and research/chronology-table.tex (15 orientation-v3 rows), bound and reconciled the USCCB NABRE matthew-introduction passage in research/source-bindings.toml and research/source-dispositions.toml, and updated research/scope.md and research/context.md.",
+      "outcome": "repaired"
+    },
+    {
+      "id": "RES-003",
+      "note": "Added deferred dispositions with canonical Ps 84:11 extents for both English (augustine-enarr-ps84-en-v11, Coxe sec. 9, NPNF1-8 lines 41786-41808) and Latin (augustine-enarr-ps84-la-v11, Latin n. 12, line 86) witnesses of Augustine Enarr. in Ps. LXXXIV; fixed Coxe/Latin section labels in augustine-enarr-ps84-en-v7-8 (Coxe sec. 6, lines 41616-41671) and augustine-enarr-ps84-en-context (Coxe secs. 10-13, lines 41810-41892); removed the misplaced truth/mercy claim from the Ps 84:12-14 row; and reconciled overlapping passage IDs cleanly.",
+      "outcome": "repaired"
+    },
+    {
+      "id": "RES-004",
+      "note": "Updated NPNF physical line ranges in research/source-dispositions.toml for chrysostom-hom-rom-27-v4 through chrysostom-hom-rom-28-v13, augustine-enarr-ps49-en-v2-5, and augustine-enarr-ps121-en-v1 to match the exact physical_line_ranges in their admitted passage TOML files, and corrected the Chrysostom translator credit across all eight rows to J. B. Morris and W. H. Simcox, revised by George B. Stevens.",
+      "outcome": "repaired"
+    },
+    {
+      "id": "RES-005",
+      "note": "Revised research/scope.md, research/source-bindings.toml, and research/source-dispositions.toml so artifact ac4cb29d reports only what direct inspection verifies (Book XIII beginning at Matt 17:10, supplying no commentary on Matt 11:2-10), removing the unverified Matt 13:36 extent claim.",
+      "outcome": "repaired"
+    },
+    {
+      "id": "RES-006",
+      "note": "Replaced the erroneous col. 838 index reference with the verified Migne PL 24 (1865) col. 706 locus (lines 48726-48756; Vallarsi marginal cols. 833-834) for St. Jerome's Commentariorum in Jeremiam Prophetam Prologus across research/scope.md, research/source-bindings.toml, and research/source-dispositions.toml.",
+      "outcome": "repaired"
+    },
+    {
+      "id": "RES-007",
+      "note": "Corrected rights statements in research/scope.md, research/source-bindings.toml, and research/source-dispositions.toml to distinguish CC BY-SA 3.0 (Gregory dc25dd69) from CC BY-SA 4.0 (Augustine wikisource-part-5-latin and Ambrose wikisource-book-5-fde2303a).",
+      "outcome": "repaired"
+    },
+    {
+      "id": "RES-008",
+      "note": "Corrected research/scope.md and research/source-bindings.toml so St. Augustine's Sermon 66 (NPNF1-6 Sermon XVI, sec. 4) reports his actual argument on Matt 11:6 (warning John's doubting disciples, not John, to acknowledge the Doer of the works without taking offense), keeping the humility/Cross-scandal exposition attributed to Gregory Hom. VI, Jerome, and Hilary.",
+      "outcome": "repaired"
+    },
+    {
+      "id": "RES-009",
+      "note": "Removed workflow-stage and scratch-area phrasing from research/context.md, propers/retrieved.txt, propers/verified.md, and research/scope.md, citing the completed registered source IDs for the two December 2026 institutional Ordos and the 1962 CMAA / Tours Mame 1922 collation passages consistently with research/scope.md sec. 8.",
+      "outcome": "repaired"
+    }
+  ],
+  "iteration": 1,
+  "notes": "Changed files under src/gemini/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/: research/chronology-profile-comparisons.toml (created), research/chronology.toml (regenerated), research/chronology-annotations.tex (regenerated), research/chronology-table.tex (regenerated), research/source-bindings.toml, research/source-dispositions.toml, research/scope.md, research/context.md, research/interpretations.md, propers/retrieved.txt, and propers/verified.md. No new external downloads were required and no tracked source-library files under src/sources/ were modified. Also tightened Gu\u00e9ranger Vol. 1 Offertory/Secret page citations to p. 174 (Postcommunion pp. 174-175), noted Bellarmine's 1-verse O'Sullivan/Hebrew numbering offset on Psalm 84 (O'Sullivan v. 8 = Vulgate Ps 84:9), and preserved exact traditional-attribution and disputed chronology qualifications in research/scope.md and research/interpretations.md. Verified via tools/source-library validate, tools/tpt proper-chronology record --check, tools/tpt proper-chronology annotations --presentation orientation-v3 --check, tools/tpt check-proper-identity, scripts/_proper_study.py source_dispositions and review_inputs (proper-study-v5, 14 sealed chronology sources), and full-leaf grep audit.",
+  "stage": "research",
+  "summary": "Repaired all nine blocking research findings (RES-001 through RES-009) across the canonical leaf records under src/gemini/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/, added research/chronology-profile-comparisons.toml with regenerated orientation-v3 chronology files, reconciled all 14 sealed chronology sources and Augustine Ps 84 dispositions across research/source-bindings.toml (108 bindings) and research/source-dispositions.toml (133 entries), and cleared the minor Gu\u00e9ranger, Bellarmine, and chronology-qualification details."
+}

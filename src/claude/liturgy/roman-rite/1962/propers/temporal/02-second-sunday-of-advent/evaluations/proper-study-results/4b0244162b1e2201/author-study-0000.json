@@ -1,0 +1,34 @@
+{
+  "artifact_path": "src/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/main.tex",
+  "disposition": "PASS",
+  "files_to_commit": [
+    "src/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/publication.toml",
+    "src/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/proper-components.toml",
+    "src/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/main.tex",
+    "src/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/generation-metadata.tex",
+    "src/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/web-edition.toml",
+    "src/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/generated/scriptural-date-location.tex",
+    "src/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/sections/00-opening.tex",
+    "src/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/sections/05-appointed-texts.tex",
+    "src/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/sections/10-each-element.tex",
+    "src/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/sections/20-forerunner-unto-death.tex",
+    "src/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/sections/30-gentiles-glorify-for-mercy.tex",
+    "src/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/sections/40-hidden-then-manifest.tex",
+    "src/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/sections/50-angel-before-thy-face.tex",
+    "src/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/sections/60-comparison.tex",
+    "src/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/sections/90-apparatus.tex",
+    "src/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/research/production-review.md"
+  ],
+  "iteration": 0,
+  "notes": [
+    "Author proof: 30 pages (pdfLaTeX with a stub revision stamp in scratch; no errors, undefined references or overfull boxes). Substantive exposition about 14,100 words, above the 6,000-10,000 planning range (not a quota); recorded in research/production-review.md.",
+    "Cross-reference to the date appendix uses \\hyperref[sec:date-location]{Scriptural Date and Location}; it renders as a titled link in both the web probe and the PDF (no '(9)' or '()').",
+    "Offertory: Augustine's grace argument rests on convertens, which the 1962 Missal does not read; the study states the difference and uses only Bellarmine's explanation of conversus in the interpretations, per research/interpretations.md limits.",
+    "RES-014 followed from the source (Ambrose V.107 quoted with V.108). RES-015 (stale count in scope.md section 14) is research-owned and was not changed.",
+    "Shared defect (owner: print-document): tools/print-document build refuses a proper-study main or research edition while synthesis.tex is absent, so it cannot make an author-study proof.",
+    "Shared defect (owner: chronology corpus): the prophetic-referent binding of Ps 49 to the Nativity rests on the binding's own step; the study does not read it as the Gradual's meaning (already in research/scope.md section 11.5).",
+    "check-publication-inventories not run; expected to fail until install-publication adds this leaf. profile-contract-rereview-manifest.tsv not regenerated. No git, browser-products or tool changes made. Web probe output: build/tpt-runs/4b0244162b1e2201/artifacts/author-study-0/web-probe/."
+  ],
+  "stage": "author-study",
+  "summary": "Authored the complete expansive Claude 1962 study of the Second Sunday of Advent (6 December 2026): opening and map, the ten appointed texts in complete Latin with public-domain English, each text in its setting, four whole-Mass interpretations (forerunner-unto-death, gentiles-glorify-for-mercy, hidden-then-manifest, angel-before-thy-face) each with four senses, a comparison with table, the generated date appendix, scope appendix and References; all content, preflight and provenance checks pass and the web probe converts."
+}

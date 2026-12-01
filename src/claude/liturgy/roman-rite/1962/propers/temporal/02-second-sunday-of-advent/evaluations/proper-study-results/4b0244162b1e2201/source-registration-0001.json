@@ -1,0 +1,117 @@
+{
+  "artifact_path": "src/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/research/source-dispositions.toml",
+  "checks": [
+    "sha256sum packet = d2f0c804494d39732fea9c10a871882e1d4580d339c2d8d3eb2ded8cd7f1dcc2 (match)",
+    "re-hash of every tracked payload present behind bindings 1-69: all match. The Gregory EPUB 50cc6f72 behind binding 24 is a sidecar binary not hydrated here; its tracked extracted text matched.",
+    "receipts matched by full SHA-256 and byte size: cro12 1c3db878 (220,864), cps41 7879ef13 (286,376), CSEL 22 OCR 6b39d974 (2,729,218), PL 172 906be8c5 (10,347,580), Gueranger PDF b1dac6bc (30,976,933), Anthony 3699ff43 (1,556,456), FSSP 2dcfb624 (165,314), ICRSP 512a290d (119,743), missale62 648fdb8f (82,815,941), PL 26 0d889bd6 (63,426,233)",
+    "Augustinus.it Tavola cronologica refetched whole: a2938c5d..., 26,466 bytes, match; Psalm 45-49 and 121 rows read",
+    "python3 scripts/_proper_study.py binding-digests: unchanged (no binding edited)",
+    "python3 scripts/_proper_study.py source-dispositions --mode source: pass",
+    "tools/source-library validate: valid (passage=12840, segment=10866)",
+    "python3 scripts/_catena.py check: catena valid (fragments=2125, was 2117); _catena.py linkage: no errors, three Latin Ps 49 rows linked to English",
+    "tools/tpt source-reader structure --strict: written to default .scratch/browser-data-work/structure/sources (20174 files); --strict --check: current",
+    "python3 scripts/_proper_study.py check --phase research --mode source --require-source-dispositions: pass",
+    "make -k check-sources: every target passes except check-publication-inventories (this leaf not yet in claude-publications-v1.toml; owned by install-publication)"
+  ],
+  "deferred_or_rejected": {
+    "anthony-of-padua-sermon-advent-2 (binding 69)": [
+      "original-language-text",
+      "passage-record",
+      "author-standing-row"
+    ],
+    "aquinas-super-mt-11-matt-11-2-10 (binding 68)": [
+      "page-image-collation",
+      "verified-transcription",
+      "passage-record"
+    ],
+    "aquinas-super-ps-49-n1-3-ps-49-2-5 (binding 50)": [
+      "passage-record",
+      "retained-text"
+    ],
+    "aquinas-super-rom-15-l1-rom-15-4-13 (binding 49)": [
+      "passage-record",
+      "retained-text"
+    ],
+    "gueranger-liturgical-year-1-advent-2 (binding 65, extents [])": [
+      "scripture-extent",
+      "page-image-collation",
+      "passage-record",
+      "harvest-alias-group"
+    ],
+    "gueranger-liturgical-year-1-p174-image (binding 66, extents [])": [
+      "scripture-extent",
+      "passage-record",
+      "harvest-alias-group"
+    ],
+    "hilary-tract-ps-121-1-4 (binding 55)": [
+      "page-image-collation",
+      "verified-transcription",
+      "retained-text",
+      "passage-record"
+    ],
+    "honorius-gemma-animae-4-100 (binding 63, extents [])": [
+      "scripture-extent",
+      "retained-page-image",
+      "passage-record",
+      "harvest-alias-group"
+    ],
+    "iteration-0 deferred rows unchanged": "Bute lessons 5, 7, 8; Chrysostom Hom. in Mt. 36-37 and Hom. in Rom. 27 context; Hilary In Mt. 11; Ambrose In Luc. V; Jerome In Mt. II and In Is. IV, IX, X; Bellarmine Ps 49 expl. 4; Rupert, Sicard, Durandus, Schuster (criteria as in source-dispositions.toml)"
+  },
+  "disposition": "PASS",
+  "iteration": 1,
+  "notes": "Scratch: generator <worker-scratch>/workers/source-registration-1/gen.py (the text is copied mechanically as exact raw-line substrings), scope_edit.py, verify_bindings.py, the pandoc output build/cyril-on-luke-03.txt, the Tavola receipt dl/tavola.htm (+headers), source-reader.log and check-sources.log. Cyril derivative: the bound HTML encodes its quotation marks as &quot; in its raw lines, so passages on it could not carry the English as printed. The derivative follows the precedent of the Severian Pearse page, and its rights rest on the page's own public-domain dedication. Cyril's passages leave out the host's |NNN page markers and the translator's footnote calls. Corrected one false statement before validation: Augustine's Latin of Ps 121 is held, but only in the PL 37 facsimile container (not read), and the records now say so. The ADVISORY_FINDINGS RES-005 and RES-006 were already cleared by research iteration 1 (interpretations.md reading 1; scope.md 4, 7.4 and 8.6); nothing further was needed. research/interpretations.md, context.md, source-bindings.toml and src/sources/chronology/profile-contract-rereview-manifest.tsv were not touched. No sub-agents were used.",
+  "paths": [
+    "src/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/research/source-dispositions.toml",
+    "src/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/research/scope.md",
+    "src/sources/commentary/fragment-loci.yaml",
+    "src/sources/works/cyril-of-alexandria/commentary-on-luke/editions/2026-09-05-english-payne-smith-pearse-web-2026-09-05/artifacts/cyril-on-luke-03-sermons-26-38-text-be244a10/artifact.toml",
+    "src/sources/works/cyril-of-alexandria/commentary-on-luke/editions/2026-09-05-english-payne-smith-pearse-web-2026-09-05/artifacts/cyril-on-luke-03-sermons-26-38-text-be244a10/cyril-on-luke-03-sermons-26-38.txt",
+    "src/sources/works/cyril-of-alexandria/commentary-on-luke/editions/2026-09-05-english-payne-smith-pearse-web-2026-09-05/passages/sermon-37.toml",
+    "src/sources/works/cyril-of-alexandria/commentary-on-luke/editions/2026-09-05-english-payne-smith-pearse-web-2026-09-05/passages/sermon-38.toml",
+    "src/sources/works/augustine/enarrationes-in-psalmos/editions/1888-oxford-coxe/segments/psalm-l.toml",
+    "src/sources/works/augustine/enarrationes-in-psalmos/editions/1888-oxford-coxe/segments/psalm-cxxii.toml",
+    "src/sources/works/augustine/enarrationes-in-psalmos/editions/1888-oxford-coxe/passages/psalm-49.4-5.toml",
+    "src/sources/works/augustine/enarrationes-in-psalmos/editions/1888-oxford-coxe/passages/psalm-49.6.toml",
+    "src/sources/works/augustine/enarrationes-in-psalmos/editions/1888-oxford-coxe/passages/psalm-49.12.toml",
+    "src/sources/works/augustine/enarrationes-in-psalmos/editions/1888-oxford-coxe/passages/psalm-121.2.toml",
+    "src/sources/works/augustine/enarrationes-in-psalmos/editions/1888-oxford-coxe/passages/psalm-121.3.toml",
+    "src/sources/works/augustine/enarrationes-in-psalmos/editions/1888-oxford-coxe/passages/psalm-121.4.toml"
+  ],
+  "registered_sources": {
+    "disposition_counts": "76 rows: 11 admitted, 25 deferred, 32 not-commentary, 8 lead",
+    "english_versions_added": [
+      "Latin 49.4-5 -> Coxe psalm-49.4-5 (excerpt: Coxe abridges section 5 after the forty days)",
+      "Latin 49.6 -> Coxe psalm-49.6 (whole)",
+      "Latin 49.12 -> Coxe psalm-49.12 (whole)"
+    ],
+    "new_artifacts": [
+      "artifact.cyril-of-alexandria.commentary-on-luke.english-payne-smith-pearse-web-2026-09-05.cyril-on-luke-03-sermons-26-38-text-be244a10 (normalized-text, tracked, public-domain; derived_from ...cyril-on-luke-03-sermons-26-38-116f61ab; pandoc 3.11 --to plain --wrap=none; SHA-256 be244a10601b57ba96d4d4514512b3b8f855f8ea1d28f54f7919cde6e7d9c4a6, 100,753 bytes, 281 lines)"
+    ],
+    "new_passages_admitted": [
+      "passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-49.4-5 (Ps 49:2; text_date 412, as the Latin)",
+      "passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-49.6 (Ps 49:3; 412)",
+      "passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-49.12 (Ps 49:5; 412)",
+      "passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-121.2 (Ps 121:1; composition date unestablished: Zarb 412 vs La Bonnardiere 406)",
+      "passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-121.3 (Ps 121:2; unestablished)",
+      "passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-121.4 (Ps 121:3; unestablished)",
+      "passage.cyril-of-alexandria.commentary-on-luke.english-payne-smith-pearse-web-2026-09-05.sermon-37 (Luke 7:17-23; unestablished)",
+      "passage.cyril-of-alexandria.commentary-on-luke.english-payne-smith-pearse-web-2026-09-05.sermon-38 (Luke 7:24-28; unestablished)"
+    ],
+    "new_segments": [
+      "segment.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-l (lines 18588-19787 of ccel-npnf108-text-d6841950)",
+      "segment.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-cxxii (lines 60234-60539)"
+    ],
+    "new_work_or_edition_records": [],
+    "rows_newly_admitted": [
+      "augustine-en-ps-49-english (binding 35)",
+      "augustine-en-ps-121-english (binding 35)",
+      "cyril-in-luc-sermons-37-38-luke-7 (binding 59)"
+    ]
+  },
+  "shared_defects": [
+    "Unchanged from research/scope.md section 11, for their owners: no advent-2 rows in the Latin provenance ledger; the station control does not cover Advent II; no advent-2 locus in formulary-loci.yaml (candidates Rupert, Sicard, Durandus, Schuster, Honorius IV.100, Gueranger I pp. 165-175); the chronology tool reads the Introit as Isa 30:30 only; the corpus binds Ps 49 to the Nativity against the checked reception; no attribution rows for the Asaph and sons-of-Core psalms; no author-standing rows for Anthony of Padua or Alphonsus Liguori; the Anthony work's locus_pattern admits only the 11th and 12th Sundays after Pentecost.",
+    "python3 scripts/_proper_study.py check --phase research without --mode source (print mode, full evidence) fails with 'missing tracked source payload: ...wsexport-complete-epub-50cc6f72/gregory-whole.epub'. That is the sidecar binary behind the Gregory passage that iteration 0 admitted, and it is not hydrated in this checkout. Source mode passes. The payload needs explicit hydration (tools/artifact-store) before any full-evidence or print-mode check, which this stage was not assigned to run."
+  ],
+  "stage": "source-registration",
+  "summary": "Packet SHA-256 verified (d2f0c804...). Re-verified the evidence of all 69 bindings after research iteration 1: tracked payloads re-hashed, and every remote or restricted artifact research 1 added or changed matched by full SHA-256 and size through its receipt. No binding changed, so every pin stands. Admitted three deferred rows as 8 new verified passages with canonical edges. Coxe NPNF I.8 English: new segments psalm-l and psalm-cxxii, passages Ps 49 sections 4-5, 6 and 12 (Ps 49:2, 3, 5; linked as the English versions of the three Latin Psalm 49 rows) and Ps 121 sections 2-4 (Ps 121:1-3). Cyril, In Luc.: a pandoc 3.11 plain-text derivative of the tracked public-domain page, plus Sermons 37 and 38 (Luke 7:17-23 and 7:24-28). Corrected Hilary's row to add retained-text. Added scope.md section 14.5 and reconciled the witness register. All required checks pass except the expected check-publication-inventories."
+}

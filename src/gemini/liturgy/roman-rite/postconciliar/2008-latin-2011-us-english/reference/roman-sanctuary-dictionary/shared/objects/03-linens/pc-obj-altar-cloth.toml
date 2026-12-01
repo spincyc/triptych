@@ -1,0 +1,76 @@
+schema_version = 1
+id = "pc-obj-altar-cloth"
+category = "linens"
+sort_order = 301
+plate_id = "pc-plt-04-linens"
+composition_plate_ids = ["pc-plt-01-sanctuary", "pc-plt-02-furnishings"]
+plate_position = "Bottom right corner drape (Plate IV); dressing the altar (Plates I–II)"
+preferred_english_name = "Altar Cloth"
+latin_headword = "Mappa"
+alternate_english_names = ["Fair linen", "Altar linen"]
+alternate_latin_names = ["Mappa altaris", "Mappae", "Tobalea"]
+pronunciation_key = "MAHP-pah"
+
+[edition_disposition]
+edition_locale = "2008-latin-2011-us-english"
+as_of = "2026-11-25"
+disposition = "required"
+scope_level = "universal-roman"
+territorial_note = "In the Dioceses of the United States, the confirmed adaptation at GIRM 304 permits additional altar cloths beneath or alongside the white cloth in colors of Christian festive significance, provided the uppermost cloth covering the altar table is always white."
+
+[identification]
+summary = "The altar cloth is the clean white linen cloth that dresses the top surface of the altar for every celebration of Mass."
+appearance = "At bottom right of Plate IV, a finely hemmed corner of smooth white linen drapes over the stone edge of the altar table (mensa). Plates I and II show it dressing the entire freestanding altar, proportioned to its shape and size with restrained hemstitching or subtle lace."
+placement_and_use = "Laid smoothly over the altar table before Mass, at least one clean white cloth always covers the table of sacrifice (GIRM 117, 304). Any under-cloths, including festive colored cloths permitted in United States dioceses, lie smoothly beneath the white top cloth. Until the Preparation of the Gifts, the covered altar remains bare of cruets, stands, or loose papers (GIRM 306)."
+liturgical_colors = "Always white for the uppermost cloth (GIRM 117, 304); in the United States, additional under-cloths may bear festive liturgical colors (United States GIRM 304)."
+
+[ministers_and_handling]
+ordinary_ministers = ["bishop", "priest", "deacon"]
+prepares = ["sacristan", "instituted-acolyte", "altar-server"]
+server_boundary = "prepares"
+server_boundary_summary = "Help lay or smooth the clean cloth before Mass with clean hands; extinguish candles with a snuffer; report any Precious Blood spill immediately."
+safety_warning = "Never blot or wash a spill of the Precious Blood on the altar cloth yourself; notify the priest or deacon at once so the spot is washed with water and poured into the sacrarium (GIRM 280; Redemptionis Sacramentum 120). Guard the linen against candle flames and dripping wax."
+
+[audience_text]
+altar_server = "This smooth white linen cloth covers the altar table for every Mass. If asked to help lay or smooth a fresh cloth before Mass, make sure your hands are spotless and never lean on the dressed altar. After Mass, always use a brass snuffer to extinguish altar candles so melted wax never splatters onto the linen."
+sacristan = "Before every Mass, check that at least one spotless, freshly pressed white linen altar cloth fits the altar table (mensa) smoothly (GIRM 117, 304). Where festive colored under-cloths are used under United States GIRM 304, align hems evenly without wrinkles. Inspect regularly for wax drips or stains, and if the Precious Blood has touched the linen, hand-rinse the affected area first and pour that rinse water into the sacrarium or clean earth before ordinary laundering (GIRM 280; Redemptionis Sacramentum 120)."
+general_reader = "Before Mass begins, the bare stone or wood altar is vested in clean white linen. The Church prescribes at least one white altar cloth out of reverence for the memorial of Christ's sacrifice and the Eucharistic banquet offered upon it. In the United States, parishes may layer festive colored cloths underneath while always keeping white on top."
+
+[relationships]
+confusable_with = ["pc-obj-corporal", "pc-obj-lavabo-towel"]
+related_objects = ["pc-obj-altar", "pc-obj-corporal", "pc-obj-altar-candles"]
+
+[symbolism]
+has_sourced_symbolism = true
+text = "The white altar cloth expresses reverence for the Lord's memorial and the sacred banquet in which His Body and Blood are offered. St. Thomas Aquinas observes that the clean linen also evokes Christ's burial cloth—“And Joseph taking the body wrapped it up in a clean linen cloth” (Matt 27:59)—recalling purity of conscience and the Lord's Passion."
+evidence_class = "liturgical-source"
+attribution = "GIRM 304; St. Thomas Aquinas, Summa Theologiae III, q. 83, a. 3, ad 7; Matt 27:59"
+
+[counterpart_1962]
+relationship = "materially changed"
+locus_1962 = "Missale Romanum (1962), Rubricae Generales 526"
+comparison = "The 1962 Roman Missal required three blessed white linen cloths covering the altar, with the uppermost cloth reaching the floor at both ends (Rubricae Generales 526). Postconciliar law requires at least one white cloth suited to the altar's shape and size (GIRM 117, 304), and in the United States allows festive colored under-cloths beneath the white top cloth."
+
+[historical_transition]
+is_superseded = false
+period_range = ""
+controlling_act = ""
+current_status = ""
+
+[audiences]
+comprehensive = true
+altar_server = true
+sacristan = true
+general_reader = true
+
+[sources]
+note_key = "N15"
+primary_loci = ["GIRM 117, 304 (with USCCB territorial adaptation)", "GIRM 280, 306", "Redemptionis Sacramentum 120"]
+source_bindings = [
+  "edition.catholic-church.institutio-generalis-missalis-romani.latin-missale-romanum-typica-tertia-2002",
+  "edition.catholic-church.institutio-generalis-missalis-romani.english-us-2011-emended-2021",
+  "passage.catholic-church.missale-romanum.vatican-typica-1962.rubricae-generales-altar-preparation",
+  "work.thomas-aquinas.summa-theologiae",
+]
+verification_state = "checked-against-primary-and-official-witness"
+rights_note = "Original analytical description; no protected liturgical wording reproduced verbatim."

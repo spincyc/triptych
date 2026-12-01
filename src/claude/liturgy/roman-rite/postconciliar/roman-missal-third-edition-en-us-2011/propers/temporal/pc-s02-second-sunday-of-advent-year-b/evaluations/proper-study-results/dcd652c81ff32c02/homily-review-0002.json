@@ -1,0 +1,263 @@
+{
+  "disposition": "PASS",
+  "findings": [
+    {
+      "id": "HOM-010",
+      "location": "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/sections/homily/10-homily.tex lines 107-111 (the sentence beginning 'Saint Bede, writing on that last verse of Mark'), with lines 77-81 (the sentence beginning 'Justice looks down from heaven, Augustine says')",
+      "problem": "The Bede sentence is 58 words, the longest in the speech; the body averages 20 words over 71 sentences. It follows the paragraph's conclusion, 'Isaiah's first command is spoken to you: comfort my people', and the speech never says how Bede's daily baptism in the Spirit bears on that command. A listener hears a long report after the point has been made and must find the connection alone. 'That last verse of Mark' can also be heard as the end of Mark's Gospel, though it means Mark 1:8, the verse today's Gospel ends on. The Augustine sentence at lines 77-81 is a lesser second instance at 49 words: a semicolon, then 'and that this might happen', then a 'so that' clause, then the sacrifice named three times. Neither sentence misstates its source. The Bede sentence matches In Marc. I on 1:8 ('Baptizamur autem a Domino in Spiritu sancto, non solum ... verum etiam quotidie ... accendimur'), and the Augustine sentence matches En. in Ps. 84.13. The rest of the speech is written for one hearing, so these two sentences are isolated and the finding is advisory.",
+      "required_result": "Split each sentence where a listener needs a breath, and keep each Father's point attributed to him. For Bede, also let the paragraph end on Isaiah's command by giving Bede before the conclusion. For example, lines 104-111: 'The Gospel ended today with John's promise that the one coming after him would baptize with the Holy Spirit. Everyone here who has been baptized has received that Spirit. Saint Bede, writing on that verse, says that the Lord baptizes his faithful in the Holy Spirit on the day of their baptism, when they are washed for the forgiveness of sins. And he baptizes them every day, Bede says, when by the grace of the same Spirit they are set on fire to do what pleases God. Put Jerome's words beside John's promise, and Isaiah's first command is spoken to you: comfort my people.' For Augustine, lines 77-81: 'Justice looks down from heaven, Augustine says, when men are made just by the grace of God. To bring that about, the truth was born of the Virgin Mary, so that he could offer a sacrifice for them: the sacrifice of his passion, the sacrifice of the cross.' If either change is made, recount the spoken words and restate the count and pace in the note and the production record.",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 2,
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "postconciliar",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "homily-body",
+          "kind": "homily",
+          "path": "sections/homily/10-homily.tex",
+          "references": [
+            "format.tex",
+            "propers/verified.md",
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "depends_on": [
+            "homily-body"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "homily-note",
+          "kind": "terminal-apparatus",
+          "path": "sections/homily/90-note.tex",
+          "references": [
+            "format.tex",
+            "propers/verified.md",
+            "research/interpretations.md",
+            "research/scope.md"
+          ]
+        }
+      ],
+      "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b",
+      "element_keys": [
+        "entrance-antiphon",
+        "collect",
+        "first-reading",
+        "responsorial-psalm",
+        "second-reading",
+        "acclamation",
+        "gospel",
+        "prayer-over-offerings",
+        "preface",
+        "communion-antiphon",
+        "prayer-after-communion",
+        "solemn-blessing"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "Gregory the Great",
+            "Ambrose of Milan",
+            "Augustine of Hippo",
+            "Jerome",
+            "Bede",
+            "Thomas Aquinas"
+          ],
+          "carrying_authors": [
+            "Gregory the Great",
+            "Ambrose of Milan",
+            "Augustine of Hippo",
+            "Jerome"
+          ],
+          "component_keys": [
+            "voice-before-the-word"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "voice-before-the-word",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "authors": [
+            "Jerome",
+            "Augustine of Hippo",
+            "Gregory the Great",
+            "Thomas Aquinas"
+          ],
+          "carrying_authors": [
+            "Jerome",
+            "Augustine of Hippo"
+          ],
+          "component_keys": [
+            "comfort-my-people"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "comfort-my-people",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "authors": [
+            "Bede",
+            "Jerome",
+            "Gregory the Great",
+            "Augustine of Hippo",
+            "Thomas Aquinas"
+          ],
+          "carrying_authors": [
+            "Bede",
+            "Jerome",
+            "Gregory the Great",
+            "Augustine of Hippo"
+          ],
+          "component_keys": [
+            "patience-and-the-day"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "patience-and-the-day",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-date-location",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b",
+    "files": {
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/format.tex": "02c9015c9e34aeb91a0454fe93c282989289582e2db8d41ff3c44bd6541cf80d",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/homily.tex": "07574cf01f01e1f9e2d44430a19f13adfc724049a8b0672a6bf41f98bfcc0bf6",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/propers/verified.md": "1472f841448c82c1aad1502cc98381155f7397785ccaca4744d8cf334d13cb66",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/research/interpretations.md": "38ad90dd891c9294b6cb25919c3f9e0ba5ee0c3da27783bf64dbfd850a71514e",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/research/scope.md": "1a96c83d13744749542b8efa673e63bbe57be07acd2c8604d3e79f3c3246b4f8",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/sections/homily/10-homily.tex": "595a750cf1247eca5018fb90661b181d55f72f3f987d95d72496c3a8ca58e588",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/sections/homily/90-note.tex": "fc4960781fbe1927088d74e5b06909aba2a16cc2420d8712623979e48505de06",
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/preamble.tex": "93c252c481a4938db4b70b9f09a0edeaa667a0db8bf94e643caa07e7f2b34619",
+      "src/common/propers-format.tex": "7fd57a91416b5e024011f781e2f124fa2fe07132fbec315abb6f5c0c323ceeec",
+      "src/common/propers-homily.tex": "bd8098dbbd899d7942bad73ffbe7f7dba30d63d59df363a81745a8f68125499b"
+    },
+    "generation_provenance": {
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "20",
+            "81d5ea24d5b46f918fcf703ca2c7f13dd9b7154fa34b674219fac23785449f64",
+            "dcd652c81ff32c02",
+            "c644f110294da49f26541e9ad97d9ed4b9d9112d",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "provider": "claude",
+    "review": "homily",
+    "schema": 1
+  },
+  "stage": "homily-review",
+  "summary": "PASS. Artifact: the standalone homily of src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b (homily.tex, sections/homily/10-homily.tex and 90-note.tex), with its contribution line in generation-metadata.tex and the Derive-homily iteration-2 section of research/production-review.md. I read the spoken body through continuously as a listener would hear it. It makes one argument specific to this Sunday and would not survive a change of readings. Isaiah 40:1 commands comfort without naming who gives it. Set beside Jerome's comforters in whom the Spirit dwells and John's promise of the Spirit (Mark 1:8), that command is spoken to the baptized. The comfort it gives is a pardon that names the sins and rests on Christ's sacrifice. Augustine on Psalm 85 (84):12 and the Prayer over the Offerings carry that step. The comforter, like Gregory's John, preaches a forgiveness he cannot give and points to Christ, in the time of the Lord's patience (2 Peter 3:9 with Bede). The speech ends at the altar with Isaiah's shepherd. It uses none of the excluded devices, quotes no Latin aloud, gives no dates, and states each of its own inferences in the preacher's voice. The note lists those inferences as the homily's own. HOM-006 is cleared. The spoken body recounts at 1,430 words by the stated method (comment lines and the five \\bigskip commands removed), which is 11.0, 11.4 and 11.9 minutes at 130, 125 and 120 words a minute. The note and the production record now give the same figure and the same silent read-through, and claim no sentence-length check. The advisories HOM-007 to HOM-009 are cleared. Lines 85-88 state the expiation claim once. 'Jerome's sentence' and 'John's last words' are gone. The note gives the Prayer over the Offerings' Latin phrase whole, cites Bede's sentence to PL 93 cols. 83-84, and describes the Gregory text as the Latin Wikisource edition. Evidence checked: Gregory, Hom. in Ev. 20.2, in the tracked Wikisource Latin (line 234: quibusdam dedit ... dare non potuit ... praedicabat ... praecurreret); Augustine, En. in Ps. 84.13, in the verified passage record (Quid est veritas? Filius Dei. Quid est terra? Caro ... sacrificium crucis ... nisi a nobis sumeret carnem mortalem); Bede, In Marc. I on 1:8 (Baptizamur ... quotidie ... accendimur), in the tracked Latin; Bede on 2 Peter 3:15 (ideo longanimiter exspectat, ut plures salventur), in the retained PL 93 OCR under the col. 83 header and before col. 85; the Prayer over the Offerings in the shared owner's verified.md finding 6; every Douay-Rheims quotation against the repository's Challoner text, all exact; the Lectionary's 'expiated' and Zion as herald in the leaf's verified.md finding 1; Jerome's English against the study's sections/30-comfort-my-people.tex; the note's relation to the studies against sections/50-comparison.tex and the concise inference at sections/concise/10-commentary.tex lines 238-241. Mechanical results: the eleven sealed input hashes match the working tree; check-content-preflight --edition homily passes all checks, and provenance-matches-run passes for this run; tools/tpt document-types refresh --check reports the leaf current. Limits: Jerome's PL 24 loci were not re-read. The tracked OCR of PL 24 is unusable, the PDF is remote, and the packet admits no network source, so the speech's Jerome rests on the study's page-image reading, which the research review checked. The Lectionary page and the Missal page were not re-read. No delivery was timed or read aloud. One advisory, HOM-010, records two long sentences."
+}

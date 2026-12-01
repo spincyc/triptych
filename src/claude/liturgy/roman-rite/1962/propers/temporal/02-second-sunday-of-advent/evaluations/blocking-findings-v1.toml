@@ -1,0 +1,266 @@
+# Blocking findings standing against this publication, the
+# verdicts its evaluation lanes reached, and the observations
+# they recorded outside their own criteria. Written by tpt after
+# each evaluation of this leaf.
+#
+# One record, several stages. Every entry names the stage that
+# raised it, [[stages]] says what each stage last said, and an
+# evaluation replaces its own stage's entries and leaves every
+# other stage's alone -- so what the content evaluation found
+# still stands here after the synthesis evaluation has spoken. A
+# stage that looked and found nothing leaves an empty list
+# rather than no entry: "evaluated, nothing stands" and
+# "nobody has looked" are different facts, per stage.
+#
+# The keys directly below these comments describe the write that
+# last touched this file, and count every stage's entries
+# together. They are its summary line. What a given stage found
+# is in that stage's [[stages]] entry and in the entries naming
+# it -- reading the top-level stage as the record's one stage is
+# the mistake this schema exists to stop.
+#
+# It exists because a run's own results live under build/, which
+# is ignored, which `make clean` and `wt tidy` delete without
+# asking, and which nothing preserves between productions.
+#
+# Nothing reads this back into a run. Carrying findings from one
+# production into the next wants doing where the run's identity
+# can cover it -- a committed record, or this file's hash in the
+# run id and the acceptance audit -- and until then this is a
+# record for people.
+#
+# Escalations -- defects in artifacts no stage of the run may
+# write: guidance, the source library, the tools, the workflow --
+# are written here too, from the run's whole ledger, so that the
+# decision they ask of a maintainer outlives the run directory.
+#
+# Accepted findings are true defects a lane judged not worth a
+# repair round, with the reason it judged so. Advisories are
+# defects that did not merit blocking. Both are here because a
+# verdict that dies with the run is met again by the next cold
+# read as though nobody had ever weighed it, and weighed again --
+# which is how a document in good shape spends a whole iteration
+# budget. A later evaluation reads these before it raises.
+
+standing_findings_schema = 4
+record_type = "standing-blocking-findings"
+document = "liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent"
+provider = "claude"
+run_id = "4b0244162b1e2201"
+workflow = "proper-study"
+workflow_version = 20
+stage = "web-review"
+iteration = 0
+disposition = "PASS"
+standing = 0
+accepted_count = 1
+advisory_count = 13
+observation_count = 7
+
+[[stages]]
+stage = "homily-review"
+iteration = 2
+disposition = "PASS"
+run_id = "4b0244162b1e2201"
+workflow = "proper-study"
+workflow_version = 20
+standing = 0
+accepted_count = 0
+advisory_count = 1
+observation_count = 0
+
+[[stages]]
+stage = "research-review"
+iteration = 3
+disposition = "PASS"
+run_id = "4b0244162b1e2201"
+workflow = "proper-study"
+workflow_version = 20
+standing = 0
+accepted_count = 0
+advisory_count = 2
+observation_count = 0
+
+[[stages]]
+stage = "study-review"
+iteration = 4
+disposition = "PASS"
+run_id = "4b0244162b1e2201"
+workflow = "proper-study"
+workflow_version = 20
+standing = 0
+accepted_count = 0
+advisory_count = 1
+observation_count = 1
+
+[[stages]]
+stage = "synthesis-review"
+iteration = 1
+disposition = "PASS"
+run_id = "4b0244162b1e2201"
+workflow = "proper-study"
+workflow_version = 20
+standing = 0
+accepted_count = 1
+advisory_count = 6
+observation_count = 4
+
+[[stages]]
+stage = "web-review"
+iteration = 0
+disposition = "PASS"
+run_id = "4b0244162b1e2201"
+workflow = "proper-study"
+workflow_version = 20
+standing = 0
+accepted_count = 0
+advisory_count = 3
+observation_count = 2
+
+[[accepted]]
+stage = "synthesis-review"
+id = "SYN-012"
+severity = "accepted"
+location = "sections/concise/10-commentary.tex L216-256 (unit 'Truth to the fathers, mercy to the nations', which begins at Rom 15:8); sections/concise/04-themes.tex L67-70; against research/interpretations.md L239-243 (reading 2, controlling claim) and sections/30-gentiles-glorify-for-mercy.tex L18-52 ('Written for our learning', 'One mind and one mouth')"
+problem = "The second interpretation's controlling claim opens with this sentence: 'The Scriptures were written so that by patience and their comfort we might have hope.' The interpretation reads that verse through Chrysostom ('patience of hope, and hope of patience. And both of them are brought about by the Scriptures', Hom. in Rom. 27) and Aquinas (what is written 'either of Christ or of his members' shows the saints' patience and God's consolation, Super Rom. 15 lect. 1). It also takes Chrysostom's 'one mind and one mouth'. The concise carries all of this only as the Epistle's own words on page 3 (04-themes L67-70). Its commentary gives the second interpretation from Rom 15:8 onward and leaves out the Fathers' reasoning on Rom 15:4-6."
+required_result = "If anyone addresses it, add one sentence at the head of the Epistle unit. For example: 'Chrysostom and Aquinas begin where the lesson does: what was written was written so that through patience and the comfort of the Scriptures we might have hope. For Chrysostom these are \"patience of hope, and hope of patience,\" and for Aquinas what is written \"either of Christ or of his members\" shows the saints comforted in their patience (Homilies on Romans 27; Super Romanos 15, lect. 1).'"
+accepted_because = "The second interpretation's distinct answer can be fully recovered from the concise: truth to the fathers and mercy to the nations, Chrysostom's 'only' against Aquinas's qualification, both peoples humbled and received, and Sion read as the Church. The themes page states the verse itself, so a reader who never meets the Fathers' gloss on Rom 15:4 is not misled about the reading. The author proof sits at the 12-page ceiling after paragraph tails were already trimmed to hold it, and adding the reasoning would risk the page budget to restore an emphasis the comparison does not need."
+
+[[advisories]]
+stage = "homily-review"
+id = "HOM-010"
+severity = "advisory"
+location = "sections/homily/90-note.tex L28-54 ('Relation to the reviewed interpretations'), accounting for sections/homily/10-homily.tex L77-88"
+problem = "The note says that the homily 'draws on the first and fourth' of the four interpretations and lists, item by item, what it takes from each. It says the second interpretation (the nations received for mercy) is 'left to the studies', and that the only trace of it is Rom 15:13, 'quoted at the close of the speech without their comments'. But the speech's Epistle paragraph (L77-88) gives Chrysostom's explanation of Rom 15:3 from Homilies on Romans 27: Christ 'had the power not to suffer what he suffered, had he been minded to look to his own things. He was not so minded.' It then quotes Rom 15:4, 'written for our learning'. In the expansive study, that explanation and that verse stand in the second interpretation, sections/30-gentiles-glorify-for-mercy.tex L18-32 ('Written for our learning'). The comparison lists 'Chrysostom and Aquinas on Romans' as that interpretation's witnesses (sections/60-comparison.tex L49-52). Neither the first interpretation (sections/20) nor the fourth (sections/50) contains Rom 15:3 or Chrysostom on Romans. The note's Sources entry gives the locus exactly (Homilies on Romans 27), so no source is misdescribed. But this paragraph carries the step that gives the reason for the blessing. A reader who follows the note's map to find the fuller argument looks in the two interpretations it names and does not find it there. He is also told that the interpretation that holds it was left aside. This is one passage, and it does not block."
+required_result = "Let the relation paragraph say what the speech takes from the second interpretation as plainly as it says what it takes from the first and fourth. Keep that interpretation's own argument recorded as left to the studies. Plain rewrites: (a) after the fourth's list, add: 'From the second, The Nations Glorify God for His Mercy: One People Received by Christ, it takes only Chrysostom's explanation of Rom 15:3 and the Scriptures written for our learning (Rom 15:4).' (b) Change 'is left to the studies, as are ... the second interpretation (the nations received for mercy)' to '... the second interpretation's argument, that the Jews are received for God's truth and the nations for his mercy'. Change no sentence of the speech. If the derive-homily audit entry is touched, bring its account of the interpretations used into line."
+
+[[advisories]]
+stage = "research-review"
+id = "RES-014"
+severity = "advisory"
+location = "research/scope.md section 4, Ambrose In Luc. V.93-103 row (line 372) and Ambrose V.104-108 row (line 380); research/interpretations.md reading 1, Ambrose bullet (lines 101-112), and reading 4, Ambrose bullet (lines 507-512) and Postcommunion (line 565); research/source-dispositions.toml row ambrose-in-luc-5-93-111-luke-7, reason (line 487, 'soft garments as soft acts (107-108)')"
+problem = "Iteration 3 lets Ambrose's theme of the passion help carry readings 1 and 4 through V.109, and source registration admitted V.93-111 as nine verified passages. Two places in the same admitted text, on the appointed Gospel's vv. 7-8 (Lk 7:24-25), make the same point more fully, and no record gives them. V.107 (e0f6644a line 5; passage luke-7-24-25) opens 'Non hic Domini sermo de vestibus'. The soft garments are 'humana corpora quibus anima nostra vestitur', the body the Lord put off 'in passione' (Col 2:15), and 'Totus igitur hic locus exemplo nos prophetico ad virtutem subeundae passionis hortatur'. Only V.108 then adds 'Sunt etiam mollia indumenta deliciosi actus et mores'. V.103 (line 4; passage luke-7-24) has Christ turn to the crowds and call the poor to take up the cross. It ends: 'Non otiose igitur sancti Joannis hic persona laudatur, qui vitae amore posthabito, justitiae formam nec mortis terrore mutavit'. On the soft garments the records give only V.108's second sense. Section 4's V.104-108 row says 'soft garments are soft acts and ways'. Reading 4 says 'Soft garments are also soft acts and ways' and 'Ambrose: soft acts and ways'. The admitted row's reason says 'soft garments as soft acts (107-108)', which V.107 contradicts. No reading asserts anything false, and no count changes: the omitted sentences add support to readings 1 and 4, and the descent stays Gregory's and Jerome's. Still, a carrying Father's checked statement on an appointed verse is missing, and one admitted section is misdescribed."
+required_result = "Record V.107 in section 4 under Mt 11:7-10, in the V.104-108 row or a row of its own. For example: 'V.107: the soft garments are not clothing but human bodies; the Lord put his off in the passion (Col 2:15), so the whole passage exhorts us to the virtue of undergoing suffering. V.108 adds soft acts and ways.' Add V.103's close, for example: 'John is praised because, setting love of life aside, he did not change the form of justice even for fear of death.' Correct the disposition row's reason to 'soft garments as the body put off in the passion (107) and as soft acts and ways (108)'. Its binding need not change. In interpretations.md, either weigh V.107 and V.103 in reading 4, and in reading 1 where it speaks of the passion, or state why they are not used. For example, reading 4's Ambrose bullet: 'The soft garments are first the body, which the Lord put off in his passion, so that the passage exhorts us to the virtue of suffering (V.107); they are also soft acts and ways (V.108).' Keep this apart from the descent to the dead."
+
+[[advisories]]
+stage = "research-review"
+id = "RES-015"
+severity = "advisory"
+location = "research/scope.md section 14, opening paragraph, lines 1026-1028 ('for the present 81 bindings and 88 rows see 14.6')"
+problem = "Source registration iteration 3 extended this paragraph to name section 14.9, but the paragraph still sends the reader to 14.6 for 'the present 81 bindings and 88 rows'. There are now 82 bindings and 89 rows. Section 14.9 says so, and the two files hold that many."
+required_result = "Change the parenthesis to 'for the present 82 bindings and 89 rows see 14.9', or drop 'present' so that the 14.6 figures read as that iteration's."
+
+[[advisories]]
+stage = "study-review"
+id = "STU-019"
+severity = "advisory"
+location = "research/production-review.md L428-430 (author-study iteration 4, STU-017 paragraph) and L435-436 (Extent); against L336-348 and L355-364 (iteration-3 entry)"
+problem = "L428-430 says: \"The iteration-3 entry's 'No author is credited with any of these connections' was not true of (a) and (b) then; it is now.\" That sentence (L364) closes the iteration-3 STU-014 paragraph. It covers only the four texts added there: the Offertory with Gregory's auctor vitae, the Alleluia with Schuster, the Communion, and the Secret with Gregory's grace from above. Of the three STU-017 sentences, only (c), the auctor vitae sentence, is among them. (a), Schuster and ostendendo, and (b), Augustine and the Gospel's question, are STU-013 rewrites recorded at L343-348. That paragraph says each connection was stated 'after the author's words close' (L337-339). So the correction names the wrong claims. (a) and (b) belie L337-339, and (c) belies L364. The misreading began in study-review 3's own STU-017 text, which the author followed. Unlike the entries for iterations 0-3, the iteration-4 entry also has no 'Checks run' line and no proof page count, although a web probe exists in the run's author-study-4 artifact area. The reader-facing study is not affected."
+required_result = "Correct L428-430 so that it names the claims each sentence belied, for example: \"In the iteration-3 entry, the STU-013 account (each connection stated 'after the author's words close') was not true of (a) and (b), and 'No author is credited with any of these connections' was not true of (c); both are true now.\" Add a 'Checks run' line for iteration 4 that states what was actually run (the web probe, any preflight). If nothing was rebuilt, say so. Give the proof page count if a proof was built."
+
+[[advisories]]
+stage = "synthesis-review"
+id = "SYN-006"
+severity = "advisory"
+location = "sections/concise/10-commentary.tex L163-165 ('Aquinas and Bellarmine repeat Augustine's contrast in their own words.')"
+problem = "In the study (sections/40-hidden-then-manifest.tex L50-60) this sentence is followed by both men's words, so the contrast meant is plainly hidden against manifest. In the concise the quotations are gone, and the sentence now comes straight after Augustine's silence distinction, 'non silet a monendo, silet a vindicando'. The nearest contrast for 'Augustine's contrast' is therefore the wrong one. The sentence still matters, because it carries the interpretation's limit that Aquinas and Bellarmine are not independent witnesses to Augustine's inference (interpretations.md, reading 3, Limits). It should say what they repeat."
+required_result = "Name the contrast, and keep the sentence. For example, at L164-165: 'Aquinas and Bellarmine repeat, in their own words, his contrast between the hidden coming and the manifest one.' Alternatively, move the sentence to follow '(49.6).' at L159, before the silence distinction."
+
+[[advisories]]
+stage = "synthesis-review"
+id = "SYN-007"
+severity = "advisory"
+location = "sections/concise/10-commentary.tex L198-207, chiefly L203-207 ('The second takes this one with the Epistle ... Read with Paul, the saints who think of God's promises above their works are drawn from both peoples.')"
+problem = "This is a new editorial join that the study does not make. The study gives Augustine's 'who think of his promises above the works they do' (49.12) under the second interpretation without joining it to Rom 15:8-9 (sections/30-gentiles-glorify-for-mercy.tex L181-185; interpretations.md L278-280, L552-553). production-review.md L571-575 records the join as an inference this derivation introduced. propers-three-documents.md says: 'Introduce no new source-dependent claim: a needed new claim goes back through research and review of the expansive study.' The join also sits uneasily beside the concise's own Chrysostom at L228, 'The Gentiles had no promise.' It credits no Father, and 'Read with Paul' marks it as a reading. As a single instance, it is advisory."
+required_result = "Either cut L198-207: the unit's comparison stands on L184-196 and L209-214, and the themes page already gives the verse's covenant clause. Or keep only the clause the study supports, for example: 'He gives both explanations of the one verse, so the third and second interpretations take different sentences of his: the third, the angels' gathering of those who had compassion on the needy; the second, the saints who think of God's promises above their works.' Then end the paragraph. If the Epistle join is wanted, add it to the expansive study under review before the concise carries it."
+
+[[advisories]]
+stage = "synthesis-review"
+id = "SYN-008"
+severity = "advisory"
+location = "sections/concise/10-commentary.tex L369-372 (Collect, the Acts 15:9 echo)"
+problem = "The study quotes Peter whole: God 'put no difference between us and them, purifying their hearts by faith' (sections/30-gentiles-glorify-for-mercy.tex L208-212). That first clause is what ties the Collect's purificatis mentibus to the second interpretation: Jew and Gentile were purified alike. The concise keeps only 'purifying their hearts by faith', so the echo is left with less of its bearing than the study gives it."
+required_result = "Restore Peter's first clause. For example: 'has the verb St Peter used of the Gentile converts at the council of Jerusalem, when he said that God \"put no difference between us and them, purifying their hearts by faith,\" fide purificans corda eorum (Acts 15:9).'"
+
+[[advisories]]
+stage = "synthesis-review"
+id = "SYN-009"
+severity = "advisory"
+location = "sections/concise/10-commentary.tex L348-349 and L357-358 ('In the fourth, the sentence says what the Lord proposes for imitation.')"
+problem = "The closing sentence of the paragraph repeats the quotation from L344-346, 'whom the Lord proposes to us for imitation'. It adds nothing on the fourth interpretation that the reader has not just read, and editorial.md treats restatement as a defect. This is an isolated instance."
+required_result = "Cut L357-358's sentence and say once, at L348-349, what each interpretation takes from Ambrose. For example: 'The sentence serves two interpretations. The fourth takes from it the John whom the Lord proposes for imitation. In the first, John, who went before Christ at his birth, goes before him in the passion too; ...' Then end the paragraph at 'That call is what the first interpretation asks of the hearer.'"
+
+[[advisories]]
+stage = "synthesis-review"
+id = "SYN-010"
+severity = "advisory"
+location = "sections/concise/10-commentary.tex L407-408 (Offertory, one-sentence paragraph for the first interpretation); L431-441 (Joy unit, the third interpretation named only in the closing sentence); L435-437 against L450-452 (Augustine, En. in Ps. 121.2-3, in two paragraphs)"
+problem = "The last two units give the interpretations in successive short paragraphs, one per interpretation, and say little about how the answers relate. Each paragraph does state its bearing, so this is not SYN-001's defect. But the synthesis-review criterion asks that readings meet within each question. At L407-408, the first interpretation's reading of the Offertory's life is a free-standing sentence. At L431-441, three authorities (Rupert, Augustine, Chrysostom) come before the reader learns, in the paragraph's last sentence, which interpretation they serve. Augustine's one exposition of Ps 121 supplies both the third interpretation's pilgrim ('We sigh in our pilgrimage', L436) and the fourth's companions ('who summon us to run towards' the city, L451). The concise does not say so, although at L201-203 it makes that very comparison for Augustine on Ps 49. Two units are affected, and every paragraph gives its reason, so this is advisory."
+required_result = "Name the interpretation where it enters, and say where two answers share a source. Plain rewrites: (a) L431: open with 'In the third interpretation the joy is that of the Church between the two comings.' Then give Rupert, Augustine and Chrysostom, and cut the closing sentence at L440-441. (b) L450-452: 'In the fourth, the joy is reached in company. In the same exposition in which Augustine has the pilgrim sigh, he hears in those who said to the psalmist \"We shall go\" companions \"who summon us to run towards\" the city (121.2); they ask another to come with them, as Gregory asks of a hearer making for God.' (c) L407-410: join the first interpretation's sentence to the second's opening, so that the two readings of the Offertory's life meet: '... who died for men. In the second interpretation the verse belongs to the nations.' Add no source or locus the study does not give."
+
+[[advisories]]
+stage = "synthesis-review"
+id = "SYN-011"
+severity = "advisory"
+location = "sections/concise/04-themes.tex L66 ('Psalm 68'), L75-76 ('Ps 17:50', 'Ps 116:1'); sections/concise/10-commentary.tex L236 ('Ps 24:10'), L294 ('Psalm 44'); against sections/concise/01-inventory.tex L42-44 ('Psalms in the Vulgate numbering, the Hebrew in parentheses')"
+problem = "Page 1 tells the reader that psalms are cited in the Vulgate numbering with the Hebrew in parentheses. The themes page does this for the four appointed psalms: Psalm 79 (80), 49 (50), 121 (122) and 84 (85). Five psalms quoted inside the lessons and commentaries carry only the Vulgate number. A reader who checks Ps 17:50 or Ps 24:10 in a Bible numbered from the Hebrew lands in the wrong psalm. The study has the same bare citations (sections/10-each-element.tex L66, L77, L80), so this is inherited."
+required_result = "Add the Hebrew numbers: 'Psalm 68 (69)', 'Ps 17:50 (18:50)', 'Ps 116:1 (117:1)', 'Ps 24:10 (25:10)', 'Psalm 44 (45)'. Alternatively, limit the page-1 note to the appointed psalms."
+
+[[advisories]]
+stage = "web-review"
+id = "WEB-001"
+severity = "advisory"
+location = "sections/00-opening.tex L77 and L105 (web Markdown L30 and L36: map-table rows Introit and Offertory)"
+problem = "The study's note at sections/05-appointed-texts.tex L27-28 (Markdown L45) says psalms are cited in the Missal's numbering 'with the Hebrew number in parentheses'. Yet the Introit verse is printed 'Ps 79:2 (80:1)' and the Offertory 'Ps 84:7–8 (85:6–7)'. Those parentheses use the traditional English verse numbers, which do not count the superscription. The Hebrew numbering is 80:2 and 85:7–8 (scripts/_psalms.py convert_point; guidance/versification.md on the superscription offset). A reader who opens a Hebrew-numbered Bible at 80:1 finds the psalm's title, not the verse. Gradual 49 (50) and Alleluia 121 (122) are unaffected because the two systems agree there. The conversion reproduces the source faithfully, so the defect is in the study's writing."
+required_result = "At the study's next revision the two citations read 'Ps 79:2 (80:2)' and 'Ps 84:7–8 (85:7–8)', matching the stated Hebrew convention. Alternatively, the note says the parenthesis gives English verse numbering. Either way the change is made in the study source, and this conversion is regenerated from it."
+
+[[advisories]]
+stage = "web-review"
+id = "WEB-002"
+severity = "advisory"
+location = "sections/00-opening.tex L21-27 (web Markdown L20: the station paragraph)"
+problem = "The paragraph says Schuster 'hears the name in the chants: the Introit is addressed to the \"people of Sion,\" the Alleluia ..., and the Communion ...', citing The Sacramentary, vol. 1, pp. 324-325. The bound witness (isidore-machine-text-e78f3515 source.txt, physical lines 18227-18330) ties the Sancta Hierusalem station to two chants only: the Alleluia ('with a graceful allusion to the Sancta Hierusalem where the station of to-day is held') and the Communion ('under the figure of the stational Hierusalem'). He closes with 'several graceful allusions to this title' in general. Of the Introit he says only that it is from Isaias xxx and Psalm lxxix, 'the psalm of the Apparitions'. So the Introit link is the study's own inference, presented as Schuster's."
+required_result = "The sentence attributes to Schuster only the Alleluia and Communion allusions, together with his general remark. Any link between the Introit's 'people of Sion' and the station is either removed or stated in the study's own voice."
+
+[[advisories]]
+stage = "web-review"
+id = "WEB-003"
+severity = "advisory"
+location = "sections/20-forerunner-unto-death.tex L85 (web Markdown L277: Hilary's gloss)"
+problem = "The English gloss of Hilary's 'non suae, sed discipulorum ignorantiae consulit' ends with the TeX \"disciples'''\". Pandoc and TeX's own ligature rules both read this as a closing double quote followed by an apostrophe. The web edition therefore prints '…but for his disciples”’ (In Matthaeum …)': the possessive apostrophe has become a stray mark outside the closed quotation. L130 of the same file uses the correct \"'\\,''\"."
+required_result = "The source reads \"disciples'\\,''\" (or equivalent), so the reader sees 'disciples’”' with the possessive inside the closing quotation mark."
+
+[[observations]]
+stage = "study-review"
+location = "research/interpretations.md L165-174 (first interpretation: Alleluia, Offertory, Secret, Communion) and L558-562 (fourth interpretation: Offertory, Secret)"
+note = "The study-review 3 observation still stands, because research was not re-entered. The first interpretation's record still gives the Alleluia and the Communion as 'the joy of those not scandalized' and the Offertory through Augustine 84.9. The study now uses Schuster's announced homecoming, a joy announced before it arrives, and Gregory's auctor vitae. The fourth's record still makes the Secret 'the opposite of the soft garments', where the study uses Gregory's grace from above. No fragment says whether interpretations.md must follow the study's final editorial connections, which may be a criterion missing from the research-review or study-review fragment."
+
+[[observations]]
+stage = "synthesis-review"
+location = "generated/scriptural-date-location-page.tex (rows from research/chronology-annotations.tex L90-93), Gospel row"
+note = "Lookup performed on the actual table for Mt 11:2-10. It gives the occurrence 'Narrated event: John sends disciples from prison; Jesus speaks of John', the place 'Galilee in Maas's harmony; Matthew names neither the cities nor the prison', and the date 'A.D. 27 (derived; Maas's chronology)', all on one row, with 'Composition ... Proposals span c. A.D. 40-68' on the next row. The page is usable for this passage. The page source is unchanged since iteration 0 (seal 48056d16...)."
+
+[[observations]]
+stage = "synthesis-review"
+location = "generated/scriptural-date-location-page.tex, Introit Isaiah row ('Introit: Is. 30:30', research/chronology-annotations.tex L84), against sections/concise/01-inventory.tex L11 ('from Isa 30:19, 29--30') and 04-themes.tex L40"
+note = "Re-recorded from iteration 0 because it still holds. The page-2 row lists only Isa 30:30, while pages 1 and 3 cite Isa 30:19, 29-30, so a reader looking up 30:19 or 30:29 finds the Introit's Isaiah row only by its label. This belongs to the chronology record and the shared projection (scope.md section 11 records it as an adapter limit), not to this synthesis."
+
+[[observations]]
+stage = "synthesis-review"
+location = "generated/scriptural-date-location-page.tex, Epistle row (Rom. 15:4-13, research/chronology-annotations.tex L96) and Communion row (Bar. 5:5, Bar. 4:36, L87)"
+note = "Re-recorded from iteration 0 because it still holds. The Epistle row gives a composition date span but neither the place of writing nor a statement that it is unknown. The Communion row gives only a critical final-formation horizon, with no traditional attribution. roman-1962-propers.md L452 asks for the composition place and a foregrounded traditional attribution. Both rows come from the shared corpus and projection, not from this synthesis."
+
+[[observations]]
+stage = "synthesis-review"
+location = "sections/00-opening.tex L21-27, L77, L105 and sections/05-appointed-texts.tex L27-28 (expansive study, outside this stage's scope)"
+note = "The accepted expansive study still has the two defects that SYN-003 and SYN-005 named in the concise. It cites Ps 79:2 (80:1) and Ps 84:7-8 (85:6-7) under a note that calls the parenthesis Hebrew, and it lists the Introit among the chants in which Schuster hears the name Jerusalem. The concise now departs from the study at both points, correctly by its sources, and production-review.md (derive-synthesis 1, 'Divergences from the sealed study') records this for the study's owner. No study stage runs after this one to make them agree."
+
+[[observations]]
+stage = "web-review"
+location = "web Markdown L559 (Scriptural Date and Location evidence, Gradual, Historical setting), generated by the shared orientation-v3 chronology appendix"
+note = "The generated entry reads 'No date: the chronology corpus has not yet dated this (research pending).' The phrases 'chronology corpus' and 'research pending' are production vocabulary rather than prose written for readers. This is shared generator output, not leaf writing or a conversion defect, and the same words will appear on every leaf with an undated setting. Recorded for the generator owner."
+
+[[observations]]
+stage = "web-review"
+location = "web Markdown L538 and L563 (Gradual Ps 49, prophetic referent row and evidence); research/scope.md L576-577, L728, L884-886"
+note = "The date table marks the Nativity as the Gradual's disputed prophetic referent, following the shared chronology corpus binding. The leaf's scope.md records three things about it: the step from 'coming' to the Nativity is the binding's own; the checked reception reads v. 3 of the second coming; and the binding was reported to the corpus owner but not repaired here, because it governs other leaves. The study's prose does not read the row as the Gradual's meaning, and the web edition carries the generated row faithfully. When the corpus is corrected, this edition needs regenerating."

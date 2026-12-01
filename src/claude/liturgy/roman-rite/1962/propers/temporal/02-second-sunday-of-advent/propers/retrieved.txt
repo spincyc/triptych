@@ -1,0 +1,751 @@
+RETRIEVED -- Dominica secunda Adventus (Second Sunday of Advent), 1962 Missale Romanum,
+with its public-domain antecedents in the Pustet 1862 and Mame 1922 Missals and the 1945
+Lasance hand missal that prints the formulary in English
+Unedited finding aid. NOT publication text. Optical-reading errors are preserved deliberately.
+
+Four machine pulls follow. None controls any published wording. Every Latin form in
+propers/verified.md was read on page images: the 1962 facsimile at 200 dpi whole (PDF
+pp. 84-85) and in 400-dpi crops of each column section; the Pustet 1862 facsimile at
+200 dpi (PDF pp. 90-91) with the Offertory again at 400 dpi; the Mame 1922 scan at 200 dpi
+(PDF pp. 118-120) with the Offertory again at 400 dpi; the Lasance pages at 240 dpi (PDF
+pp. 107-110). The pulls are kept so that a later reader can see what each text layer
+gives and where it fails. Retrieved and recorded on 2026-11-29 in the research stage
+(iteration 0) of proper-study run 4b0244162b1e2201.
+
+Each pull is reproduced byte for byte between its BEGIN and END lines, form feeds included.
+Where an extract does not end in a line feed, one line feed is added before the END line;
+each stated extract SHA-256 is of the bytes as the tool emitted them.
+
+==============================================================================
+PULL 1 -- the controlling facsimile's own embedded text layer, the formulary
+==============================================================================
+Represented edition : Missale Romanum, editio typica (Typis Polyglottis Vaticanis, 1962)
+Artifact            : artifact.catholic-church.missale-romanum.vatican-typica-1962.cmaa-facsimile-pdf
+Retrieval URL       : https://media.churchmusicassociation.org/pdf/missale62.pdf
+Whole-file SHA-256  : 648fdb8fe830ed65a08aa4a95de6f94424c533ddf2398c8fc26b18735fd3518a
+                      82,815,941 bytes; fetched whole on 2026-11-29 by the resolve-context
+                      stage of the same run and re-hashed and matched by this stage before use.
+Method              : poppler pdftotext in -layout mode over artifact PDF pp. 84-85
+                      (printed pp. 3-4). The two-column layout is flattened line by line,
+                      so the columns interleave; drop capitals are detached or lost.
+Boundaries shown    : printed p. 3 opens under the running head Dominica secunda Adventus
+                      with the end of the first Sunday's ferial rubrics, then the heading
+                      DOMINICA SECUNDA ADVENTUS, I classis, Statio ad S. Crucem in Ierusalem,
+                      and nos. 11-16; printed p. 4, under the running head Dominica tertia
+                      Adventus, carries the end of no. 16 and nos. 17-20, then the ferial
+                      rubric and the heading of the third Sunday, which is not this formulary.
+Known misreadings   : drop capitals detached or lost (P of Populus, E of Excita, F of Fratres,
+                      I of In illo, Pl of Placare, R of Repleti); "Ant. adad Introitum";
+                      "exsiirget", "Ieriisalem", "ccepit", "nee", "tarn", "Hie", "turn",
+                      "sufFragia"; accents and ligatures as the layer renders them.
+Extract SHA-256     : 2f4eb2ca2ce21761369772cee9ec179930f50d72d0cc7a66ae16999f513d5386
+                      (7,344 bytes, exactly as the tool emitted them)
+---------------------------------------------------------------- BEGIN PULL 1
+                               Dominica secunda Adventus
+  orationes de dominica, quando de feria,     *J De feriis Adventus fit commemoratio
+  quae Missam propriam non habeat, facien- in omnibus Missis, tarn in cantu quam
+  da sit commemoratio iuxta rubricas.      lectis.
+
+       DOMINICA SECUNDA ADVENTUS
+                                         I classis
+                              Statio ad S. Crucem in Ierusalem
+
+  Ant.
+  Ant. adad Introitum              Isai. 30, 30 in gentibus, Domine, et nomini tuo can-
+
+
+
+  P
+11 V ^opulus Sion, ecce Dominus ve- tabo. Et iterum dicit: Laetamini gentes
+             niet ad salvandas gentes: et au- cum plebe eius. Et iterum: Laudate
+             ditam faciet Dominus gloriam omnes gentes Dominum: et magnifica-
+             vocis suae in laetitia cordis ve- te eum omnes populi. Et rursus Isaias
+  stri. Ps. 79, 2 Qui regis Israel, intende: ait: Erit radix Iesse, et qui exsiirget
+  qui deducis, velut ovem, Ioseph.              regere gentes, in eum gentes sperabunt.
+     V. Gloria Patri.                           Deus autem spei repleat vos omni gau-
+                                                dio et pace in credendo: ut abundetis
+                     Oratio
+                                                in spe et virtute Spiritus Sancti.
+  E    xcita, Domine, corda nostra ad prae-
+        parandas Unigeniti tui vias: ut, per Graduale
+  eius adventum, purificatis tibi mentibus         Ex  Sion   species
+                                                                           Ps. 49, 2-3 et 5 14
+                                                                      decoris  eius: Deus
+  servire mereamur: Qui tecum vivit et manifeste veniet.Y Congregate illi sanc-
+  regnat in unitate.                            tos eius, qui ordinaverunt testamentum
+                                                eius super sacrificia.
+  Lectio Epistolae beati Pauli Apostoli madam      T In feriis Adventus, quando per hebdo-
+                                                         adhibetur Missa de dominica, non
+     ad Romanos.              Rom. 15, 4-13 dicitur Alleluia, nee versus sequens, sed
+       ratres: Quaecumque scripta sunt, ad tantum graduale.
+  F     nostram doctrinam scripta sunt: ut         Alleluia, alleluia. V. Ps. 121, 1 Lae- 15
+  per patientiam, et consolationem Scrip- tatus sum in his, quae dicta sunt mihi:
+  turarum, spem habeamus. Deus autem in domum Domini ibimus. Alleluia.
+  patientiae, et solacii, det vobis idipsum
+  sapere in alterutrum secundum Iesum                Sequentia sancti Evangelii secun- 16
+  Christum: ut unanimes, uno ore hono-                dum Matthaeum.         Mt. 11, 2-10
+  rificetis Deum et Patrem Domini nostri
+  Iesu Christi. Propter quod suscipite         I  n illo tempore: Cum audisset Ioan-
+                                                    nes in vinculis opera Christi, mittens
+  invicem, sicut et Christus suscepit vos duos de discipulis suis, ait illi: Tu es,
+  in honorem Dei. Dico enim Christum qui venturus es, an alium exspectamus ?
+  Iesum ministrum fuisse circumcisionis Et respondens Iesus, ait illis: Euntes
+  propter veritatem Dei, ad confirmandas renuntiate Ioanni, quae audistis et vidi-
+  promissiones patrum: gentes autem su- stis. Caeci vident, claudi ambulant, le-
+  per misericordia honorare Deum, sicut prosi mundantur, surdi audiunt, mortui
+  scriptum est: Propterea confitebor tibi resurgunt, pauperes evangelizantur: et
+                                    Dominica tertia Adventus
+     beatus est, qui non fuerit scandalizatus                          Secreta
+                                                          icare, quaesumus, Domine, humi- 18
+     in me. Illis autem abeuntibus, ccepit
+     Iesus dicere ad turbas de Ioanne: Quid
+     existis in desertum videre? arundinem
+                                                    F     litatis nostrae precibus et hostiis:
+                                                    et, ubi nulla suppetunt sufFragia meri-
+     vento agitatam? Sed quid existis vide-         torum, tuis nobis succurre praesidiis.
+     re ? hominem mollibus vestitum ? Ecce          Per Dominum.
+     qui mollibus vestiuntur, in domibus re-            Praefatio de Ssma Trinitate.
+     gum sunt. Sed quid existis videre ? pro-
+     phetam ? Etiam dico vobis, et plus quam        Ant. adCommunionem Bar. 5, 5;4,36 19
+     prophetam. Hie est enim, de quo scrip-
+                                                       Ieriisalem, surge et sta in excelso,
+     turn est: Ecce ego mitto Angelum
+                                                    et vide iucunditatem, quae veniet tibi a
+     meum ante faciem tuam, qui praepa-
+                                                    Deo tuo.
+     rabit viam tuam ante te.         Credo.
+                                                                   Postcommunio
+17 Ant. ad Offertorium             Ps. 84, 7-8
+      Deus, tu conversus vivificabis nos, et
+   plebs tua laetabitur in te: ostende nobis,
+                                                    R    epleti cibo spiritualis alimoniae, sup- 20
+                                                         , plices te, Domine, deprecamur: ut,
+                                                    huius participatione mysterii, doceas
+   Domine, misericordiam tuam, et salu-             nos terrena despicere et amare caelestia.
+   tare tuum da nobis.                              Per Dominum.
+
+
+             DOMINICA TERTIA ADVENTUS
+                                            I classis
+                                       Statio ad S. Petrum
+21
+     Ant. ad Introitum               Phil. 4, 4-6   Lectio Epistolae beati Pauli Apostoli 23
+                                                       ad Philippenses.          Phil. 4, 4-7
+
+
+     G
+              audete in Domino semper: ite-
+                rum dico, gaudete. Modestia
+                vestra nota sit omnibus ho-
+                minibus: Dominus enim pro-
+                                                    F   ratres: Gaudete in Domino semper:
+                                                         iterum dico, gaudete. Modestia ve-
+                                                    stra nota sit omnibus hominibus: Do-
+     pe est. Nihil solliciti sitis: sed in omni     minus prope est. Nihil solliciti sitis: sed
+     oratione petitiones vestrae innotescant        in omni oratione et obsecratione, cum
+     apud Deum. Ps. 84, 2 Benedixisti, Do-          gratiarum actione, petitiones vestrae in-
+     mine, terram tuam: avertisti captivita-        notescant apud Deum. Et pax Dei, quae
+     tem Iacob. V. Gloria Patri.                    exsiiperat omnem sensum, custodiat
+                                                    corda vestra, et intellegentias vestras,
+                        Oratio                      in Christo Iesu Domino nostro.
+22     Aurem tuam, quaesumus, Domine,               Graduale                 Ps. 79, 2, 3 et 2 24
+     I I precibus nostris accommoda: et                Qui sedes, Domine, super Cherubim,
+     mentis nostrae tenebras gratia tuae vi-        excita potentiam tuam, et veni. V. Qui
+     sitationis illiistra: Qui vivis et regnas      regis Israel, intende: qui dediicis, velut
+     cum Deo Patre in unitate.                       ovem, Ioseph.
+
+---------------------------------------------------------------- END PULL 1
+
+==============================================================================
+PULL 2 -- the public-domain antecedent's tracked text layer
+==============================================================================
+Represented edition : Missale Romanum, Ratisbon: F. Pustet, 1862
+Artifact            : artifact.catholic-church.missale-romanum.pustet-ratisbon-1862.missale-romanum-1862-text-f34bc7cf
+Retrieval URL       : https://archive.org/download/bub_gb_E7sPAAAAIAAJ/bub_gb_E7sPAAAAIAAJ_djvu.txt
+Whole-file SHA-256  : f34bc7cf9293ffb353159e94118f4316bb4cc0a60230b315904dc77ba2502162
+                      tracked in the library; re-hashed and matched on 2026-11-29.
+Method              : the tracked text artifact's physical lines 13515-13679, unchanged.
+Boundaries shown    : from the heading Dominica II. Adventus. and Statio ad S. Crucem in
+                      Jerusalem to the Postcommunion's cue Per Dominum and the reference
+                      Aliae Postcommuniones ut in Dominica praecedenti, fol. 3; the running
+                      head of p. 5 (Dominica III. Adventus.) and the scanner's line
+                      "Digitized by Google" fall inside the Gospel and are kept.
+Known misreadings   : the Introit's citation and its psalm verse cue read "Ps.71)." for
+                      Ps. 79; the Offertory's citation reads "Ps. S-J." for Ps. 84; the
+                      Communion's citation reads "Lar." for Bar.; the Offertory's participle
+                      reads "conv6rtens", which the page image confirms as convertens
+                      (propers/verified.md); acute accents read as 6, & and other glyphs.
+Extract SHA-256     : e184c55264c30ef65ddadf46f730e9a2c14449a9dedb847cdd9a42651dce1be0
+                      (4,158 bytes, exactly as the tool emitted them)
+---------------------------------------------------------------- BEGIN PULL 2
+Dominica  II.  Adventiis. 
+
+Statio  ad  S.  Crncem  In  JeruMlem. 
+
+Plntroilns.  Is.  30.  v 
+
+Opulus  Sion:  ecce  Do- 
+minus  veniet  ad  sal- 
+v&ndas  gentes :  et 
+auditam  faciet  Dominus  glo- 
+riam  vocis  suse  in  totitia  cor- 
+dis  vestri. 
+
+Ps.71).  Qui  regis  Israel,  in- 
+tende:  qui  deducis?  velutoveni, 
+Joseph.  V.  Glona  Patri. 
+
+Non  dicitur  G16ria  in  ex- 
+celsis. 
+
+Oratio. 
+
+TlXcita,  Domine,  corda  no- 
+Jjj  stra  ad  prseparaudas  Uni- 
+geniti  tui  vias:  ut  per  ejus 
+adventum  purific&tis  tibi  men- 
+tibus  servire  mere&mur.  Qui 
+tecum  vivit, 
+
+Alia>  Orationos  ut  in  Domi- 
+nioa  pneoedenti.  fol.  1. 
+
+Lectio  Epistoke  be&ti  Pauli 
+Ap6stoli  ad  Rom&nos.  o.  15. 
+
+FRatres.  Qusecumque  scri- 
+pta  sunt,  ad  nostram  do- 
+ctrinam  scripta  sunt:  ut  per 
+patientiam,  et  consolationem 
+Scriptur&rum ,  spem  habed- 
+mus.  Deus  autem  patientise 
+et  sol&tii  det  vobis  idipsum 
+sapere  in  alterutrum  secundum 
+
+
+Jesum  Christum :  ut  un&nimes 
+uno  ore  honorificetis  Deum, 
+et  Patrem  D6mini  nostri  Jesu 
+Christi.  Propter  quod  susd- 
+pite  invicem,  sicut  et  Christus 
+suscepit  vos  in  hon6rem  Dei. 
+Dico  enim,  Christum  Jesum 
+ministrum  fuissc  circumcisi6- 
+nis  Dropter  verit&tem  Dei,  ad 
+connrm&ndas  promissi6nes  pa- 
+trum:  Gentes  autem  super 
+misericordia  honorare  Deum, 
+sicut  scriptum  est:  Propt6rea 
+confitebor  tibi  in  Gentibus 
+D6mine,  et  n6mini  tuo  can- 
+tdbo.  Et  iterum  dicit:  Laet£- 
+mini  Gentes  cum  plebe  ejus. 
+Et  iterurn:  Laua&te  omnes 
+Gentes  D6minum:  et  magni- 
+fic&te  eum  omnes  p6puli.  Et 
+rursus  Isaias  ait:  Erit  radix 
+Jesse,  et  qui  exurget  regere 
+Gentes,  in  eum  Gentes  spe- 
+r&bunt.  Deus  autem  spei  r6- 
+pleat  vos  omni  gauaio  et 
+pace  in  cred6ndo:  ut  abunde- 
+tis  in  spe,  et  virtute  Spiritus 
+sancti. 
+
+Graduale.  Ps.  49.  Ex  Sion 
+speeies  decoris  ejus:  Deus 
+manifeste  veiriet.  V.  Congre- 
+g&te  illi  sanctos  ejus,  <jui 
+ordinaverunttestamentum  ejus 
+super  sacrificia.  Alleluja,  al- 
+leluja. 
+
+V.  Ps.  121.  Lsetdtus  sum  in 
+his,  quse  dicta  sunt  mihi:  In 
+domum  Domini  ibimus.  Al- 
+leluja. 
+
+Sequentia  sancti  Evangelii  se- 
+cundum  Matthamm.   o.  11. 
+
+IN  illo  tempore :  Cum  audis- 
+set  Jodnnes  in  vinculis 
+opera  Christi,  mittens  duos 
+de  disripulis  suis,  ait  illi:  Tu 
+es,  qui  venturus  es,  an  Alium 
+expect&mus?   Et  respondens 
+
+Digitized  by  Google 
+
+
+Dominica  III.  Adventus. 
+
+
+Jesus,  ait  illis :  Euntes  renun- 
+tiite  Jo&nni,  guse  audistis  et 
+vidistis.  Caeci  vident,  claudi 
+imbulant,  Iepr6si  mund&ntur, 
+surdi  audiunt,  mortui  resur- 
+gunt,  pauperes  evangeliz&n- 
+tur:  et  be&tus  est,  qui  non 
+fuerit  scandaliz&tus  m  me. 
+Illis  autem  abeuntibus,  coepit 
+Jesus  dicere  ad  turbas  de 
+Jo&nne:  Quid  existis  in  de- 
+sertum  videre?  arundinem 
+vento  agit&tam?  ISed  quid 
+existis  videre?  h6minem  m61- 
+libus  vestftum?  Ecce  qui 
+mollibus  vestiuntur,  in  domi- 
+bus  regum  sunt.  Sed  quid 
+existis  vid6re  ?  Proph6tam  ? 
+Etiam  dico  vobis?  et  pfus  quam 
+Prophetam.  Hic  est  enim, 
+de  quo  scriptum  est:  Ecce 
+ego  mitto  Angelum  meum 
+ante  f&ciem  tuam,  qui  prse- 
+par&bit  viam  tuam  ante  te. 
+Credo. 
+
+Oflertorium.  Ps.  S-J.  Deus 
+tu  conv6rtens  vivific&bis  nos, 
+et  plebs  tua  Iset&bitur  in  te: 
+ostende  nobis,  D6mine,  mise- 
+ric6rdiam  tuam,  et  salut&re 
+tuura  da  nobis. 
+
+Sccrcta. 
+
+£Lacdre,  qucesumus  D6mine, 
+humilitAtis  nostrae  preci- 
+;  et  h6stiis:  et  ubi  nulla 
+suppetunt  suffrdgiamerit6rum, 
+tuis  nobis  succurre  praesidiis. 
+Per  D6minum. 
+
+•  Alke  Sccrct;c  ut  in  Donii- 
+nica  pncccdonti,  fol.  3. 
+Coumumio.  Lar.  4.  ct  5.  Je- 
+rusalem  surpe,  et  sta  in  ex- 
+celso:  et  vide  jucunditAtem, 
+qme  veniet  tibi  a  Deo  tuo. 
+Postconummio. 
+
+EEpleti  cibo  spirituftlis  ali- 
+i  moniae,  siipplices  te,  D6- 
+
+
+mine,  deprec&mur:  ut  hujus 
+participatione  mysterii,  doceas 
+nos  terrena  despicere,  et  am&- 
+re  coelestia.   Per  Dominum. 
+
+Alifo  Postcomnmnioncs  ut  in 
+Doniinica  pncccdenti,  fol.  3. 
+
+---------------------------------------------------------------- END PULL 2
+
+==============================================================================
+PULL 3 -- the Mame 1922 scan's embedded text layer, the formulary
+==============================================================================
+Represented edition : Missale Romanum, editio quarta iuxta typicam, Tours: A. Mame et
+                      fils, 1922
+Artifact            : artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ia-scan-pdf-9873693a
+Retrieval URL       : https://archive.org/download/missaleromanum0000unse/missaleromanum0000unse.pdf
+Whole-file SHA-256  : 9873693a2937c6a573ed050351b30c545b7464b87b06390785e504fb0aac7005
+                      51,720,493 bytes; fetched whole on 2026-11-29 by this stage from the
+                      registered source_url and matched to the registered SHA-256.
+Method              : poppler pdftotext in -layout mode over artifact PDF pp. 118-120
+                      (printed pp. 4-6). Columns interleave as in pull 1.
+Boundaries shown    : printed p. 4 opens with the end of the first Sunday's orations and
+                      rubrics, then DOMINICA II ADVENTUS, Statio ad S. Crucem in Jerusalem;
+                      the formulary runs to the Postcommunion on printed p. 6, which then
+                      opens DOMINICA III ADVENTUS, Statio ad S. Petrum, not this formulary.
+Known misreadings   : drop capitals detached ("ROTEGE", "BLATIS"); the third Sunday's
+                      heading reads "DOMINICA Ii] ADVENTUS"; ae and oe ligatures and accents
+                      as the layer renders them.
+Extract SHA-256     : 47e7834174630cf8cce2c535d010492d1c924fc62947c0831bf1cae89bbeef21
+                      (8,323 bytes, exactly as the tool emitted them)
+---------------------------------------------------------------- BEGIN PULL 3
+4                       Dominica         II Adventus
+    3*     contra     persecutores         sibi grege, salvet semper et
+         Ecclesie     © Secreta           muniat.      Per Dominum           no-
+   ROTEGE nos, Domine,                    strum.
+                                          anne
+    tuis mystériis servién-
+tes : ut, divinis rebus in-                 § Infra      hebdomadam,           si
+heréntes, et cérpore              tibi    dicenda sit Missa de Feria, re-
+famulémur et mente.               Per     sumitur Missa Dominice prze-
+                                          cedentis,     nisi   propria   Missa
+Dominum.                                  assignetur; et similiter su-
+    vel 3° pro Papa Secreta               muntur Orationes de Domi-
+     BLATIS,    quesumus,         Do-     nica, quando de Feria, qu
+    mine, placare munéri-                 Missam propriam non _ha-
+                                           beat, facienda sit Commemo-
+bus : et famulum tuum N.,                  ratio juxta Rubricas.
+quem     pastorem Ecclésize                   * Cum Tempore Adventus,
+tuz preeésse voluisti, assi-               Quadragesimz a die Cinerum
+dua .protectione gubérna.                  usque ad Sabbatum post Do-
+Per Dominum.                               minicam Passionis inclusive,
+                                           Quatuor Temporibus, in Vi-
+    2% de S. Maria                         giliis et Litantis tam majori-
+                     Postcommunio          bus quam minoribus dicitur
+    RATIAM           tuam, quésu-          Missa    de quolibet Festo,        ex-
+                                           tra Missam conventualem vel
+     mus, Domine, ménti-                    ‘antatam semper fit Comme-
+bus nostris infinde: ut qui,               moratio de Feria : qua etiam
+Angelo nuntiante, Christi                  fit in Missa conventuali et in
+Filii tui incarnatidénem co-               Missis    cantatis,   nisi alia    di-
+gnovimus: per passidnem                     -atur Missa pariter conven-
+ejus et crucem, ad resurre-                tualis yel cantata de Feria.
+ctionis gloriam     perduca-               Et pro Commemoratione Fe-
+                                           riarum Advyentus dicitur Ora-
+mur. (Per eumdem.)                         tio Dominice preecedentis, nisi
+     3°     contra      perseculores       sint Quatuor Tempora, in qui-
+ Ecclesize Posteommunio                    bus habetur Oratio propria.
+    u#suMUS, Domine Deus
+     noster : ut, quos divina                DOMINICA          Ii ADVENTUS
+tribuis participatione gau-                Statio   ad S. Crucem   in Jerusalem
+dére; humanis non sinas                          Introitus  Isai. 30, 30
+subjacére_   periculis. Per.                       OpuLus Sion, ecce Do-
+     vel 38 pro Papa                                minus véniet ad sal-
+                  Postcommunio     vandas gentes: et au-
+         2C nos, quesumus, Do-
+                             ditam faciet Déminus gl6-
+     mine, divini sacraménti riam vocis suze in letitia
+percéptio prétegat : et fa- ‘cordis vestri. Ps ar9eanen
+mulum        tuum N., quem         pa-     Qui regis Israél, inténde :
+storem Ecclésize tuz preeésse              qui deducis, velut ovem,
+voluisti; unacum commisso                  Joseph. ¥, Gloria Patri.
+                     Dominica   II Adventus                     5
+             Oratio              omnes    populi.   Et   rursus
+     xcITA, Domine,    corda     Isaias ait : Erit radix Jesse,
+      nostra ad przparandas     et qui exsurget régere gen-
+ Unigéniti tui vias : ut per    tes, in eum gentes spera-
+ ejus advéntum, purificatis     bunt. Deus autem spei ré-
+ tibi méntibus servire me-      pleat vos omni gaudio et
+ reamur : Qui tecum.            pace in credéndo : ut abun-
+    Orationes pro   diversitate détis in spe, et virtuite Spi-
+ Temporum assignate, ut in ritus Sancti.
+ Dominica I Adventus 3             Graduale. Ps. 49, 2-3 et
+                                5. Ex Sion spécies decoris
+ Léctio Epistole beati Pauli
+                                ejus : Deus maniféste vé-
+     Apostoli ad Romanos
+                                niet. ¥. Congregate illi san-
+        Rom,.15,    4-13        ctos ejus, qui ordinavérunt
+    RATRES         Quzcimque    testaméntum ejus super sa-
+ F scripta sunt, ad nostram    crificia.
+  doctrinam scripta sunt: ut      Alleluja, alleluja. ¥, Ps.
+  per patiéntiam, et consola- 121, 1. Leetatus sum in his,
+  tionem Scripturarum, spem quz dicta sunt mihi : in do-
+  habeamus. Deus autem pa- mum Domini ibimus. Alle-
+  tiéntiz et solatii det vo- lija.
+  bis idipsum sapere in al-
+  térutrum secindum Jesum 4; Sequéntia sancti Evan-
+  Christum      ut unanimes, gélii seeindum Mattheum
+  uno ore honorificétis Deum         _Matth. 11, 2-10
+ et Patrem Domini nostri         N illo tempore : Cum au-
+ Jesu Christi. Propter quod       disset Joannes in vincu-
+ suscipite invicem, sicut et lis Opera Christi, mittens
+ Christus suscépit vos in duos de discipulis suis, ait
+ honorem Dei. Dico enim illi : Tu es, qui venturus
+ Christum Jesum ministrum es, an alium exspectamus?
+ fuisse circumcisiénis prop- Et respondens Jesus, ait
+ ter veritatem Dei, ad con- illis        Euntes  renuntiate
+ firmandas promissiénes pa- Joanni que audistis, et vi-
+ trum : gentes autem super distis. Czeci vident, claudi
+ misericordia honorare De- ambulant, leprési mundan-
+um, sicut scriptum est        tur, surdi audiunt, mortui
+Proptérea confitébor tibi in resurgunt, pauperes evan-
+géntibus, Démine, et no- gelizantur : et beatus est,
+mini tuo cantabo. Et iterum qui non fuerit scandaliza-
+dicit : Latamini, gentes, tus in me. Illis autem ab-
+cum plebe ejus. Et iterum: euntibus, coepit Jesus di-
+Laudate, omnes gentes, D6- cere ad turbas de Joanne :
+minum: et magnificateeum, Quid existis in desértum
+6                Dominica   III Adventus
+vidére? arundinem vento despicere et amare czlestia.
+agitatam ? Sed quid existis Per Dominum.
+videre? hominem mollibus       Aliee Postecommuniones, ut
+vestitum? Ecce qui molli- supra 4
+bus vestiuntur, in démibus
+regum sunt. Sed quid exi-     DOMINICA Ii] ADVENTUS
+stis vidére?    prophéetam?         Statio ad S. Petrum
+Etiam dico vobis, et plus
+quam prophétam.. Hic est        Introitus     Phil. 4, 4-6
+enim de quo scriptum est :         AUDETE in Domino sem-
+Ecce ego mitto Angelum       ee per:          iterum>   dico;
+meum ante faciem tuam,              gaudéte. Modéstia ve-
+qui preparabit viam tuam stra nota sit omnibus ho-
+ante te. Credo.              minibus : Déminus enim
+   Offertorium. Ps. 84, 7-8. prope est. Nihil solliciti si-
+Deus, tu convérsus vivifi- tis : sed in omni oratione
+cabis nos, et plebs tua le- petitiones vestrze innoté-
+tabitur in te : osténde no- scant apud Deum. Ps. 84,
+bis, Domine, misericérdiam 2, Benedixisti, Domine, ter-
+tuam, et salutare tuum da ram tuam : avertisti capti-
+nobis.                       vitatem Jacob. }, Gloria
+          Secreta             Patri.
+   LACARE, quesumus, D6-                Oratio
+    mine, humilitatis no-         UREM tuam, quésumus,
+stre précibus et hdstiis : et A Domine, précibus no-
+ubi nulla suppetunt suffra- stris accommoda : et men-
+gia meritorum, tuis nobis       tis nostre ténebras, gratia
+succurre presidiis. Per Do-     tuz visitationis illustra
+minum.                          Qui vivis.
+  Alize Secrets, ut supra 3-4     Orationes     pro   diversilate
+  Prefatio de Ssina Trini-      Temporum      assignate,       ut in
+tate.                           Dominica     I Adventus    3
+   Communio. Bar, 5, 5; 4, Léctio Epistole beati Pauli
+36. Jerusalem, surge, et      Apostoli ad Philippénses
+sta in excélso, et vide ju-
+cunditatem, que véniet tibi          Phil. 4, 4-7
+a Deo tuo.                     RATRES : Gaudete in Do-
+                              ‘ mino semper : iterum
+       Posteommunio         dico, gaudéte. Modéstia ve-
+    EPLETI cibo spiritualis stra nota sit Omnibus ho-
+R alimoniz, supplices te, minibus : Déminus prope
+Domine, deprecamur : ut est. Nihil solliciti sitis : sed
+hujus participatiéne my- in omni oratiéne et obse-
+stérii, déceas nos terréna cratione, cum gratiarum
+
+---------------------------------------------------------------- END PULL 3
+
+==============================================================================
+PULL 4 -- the 1945 Lasance hand missal's embedded text layer, both columns
+==============================================================================
+Represented edition : F. X. Lasance and F. A. Walsh, The New Roman Missal, New York:
+                      Benziger Brothers, revised edition of 1945
+Artifact            : artifact.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.internet-archive-facsimile-pdf-6cf3c3d0
+Retrieval URL       : https://archive.org/download/fr-lasance-missal-1937/fr-lasance-missal-1937.pdf
+Whole-file SHA-256  : 6cf3c3d01b853bc4a35c1cc9b0a4e54a0489a5ccf5d9a742bb681ac10608ce70
+                      75,268,976 bytes; fetched whole on 2026-11-29 by this stage from the
+                      registered source_url and matched to the registered SHA-256.
+Method              : poppler pdftotext in -layout mode over artifact PDF pp. 107-110
+                      (printed pp. 106-109).
+Boundaries shown    : printed p. 106 opens with the end of the first Sunday (its Communion
+                      and Postcommunion), then Second Sunday of Advent (Purple), Station at
+                      the Church of the Holy Cross in Jerusalem; the formulary runs to the
+                      Postcommunion on printed p. 109.
+Known misreadings   : the station heading reads "JEIll1SALBIlI" and the running head
+                      "ADVE!I.\"T"; Latin accents and ligatures as the layer renders them;
+                      the Latin and English columns interleave.
+Extract SHA-256     : fdb6f69f573af263d4ff040bc8e0f3fca4f45233772de22eeb8f5c389bf0e0ff
+                      (10,487 bytes, exactly as the tool emitted them)
+---------------------------------------------------------------- BEGIN PULL 4
+106             SECOND SUNDAY OF ADVENT
+
+                 Communion. Ps. 84, 13
+  The Lord will give goodness:   DOmInus dab I t benlgn1-
+and our earth shall yIeld her tatem: et terra nostra dabit
+fruit.                         fructum BUum.
+                         Postcommunion
+£nAY we receive Thy mercy,            SUSCIPIAMUS DOmin.e mIs-
+~ 0 Lord, In the midst of           ericOrdiam t u a m in
+Thy temple, that with due rev- mMlo templl tuI: ut repara-
+erence we may prepare for the t10nls nostrlle ventura solem-
+coming festIval of our redemp- nIa cOngruis hon6ribus. prlll-
+tion. Through our Lord.        cedamus. Per D6minum.
+  Second Postcommunion Of our Blessed Lady, page 823; thirrJ,
+Prayer for the Church or for the Pope, page 826.
+   Concluding Prayers, page 793.
+  The Benedlcamus Domino (Let us praise the Lord) f8 sal4
+instead ·of the Ite, mlssa est (Go, the Mass has been said)
+whenever the Gloria In excelsls is not sairJ,.
+   On Weekdays in Advent the Mass of the preceding Sundal/ t8
+sair'L, omitting the Alleluias and the Verse after the Gradual.
+and also the Credo. The Common Preface is said. However,
+il a Feast is appointed for the day, the Mass Of the day t8
+said and the second Prayer is that of the preceding Bundal/.
+For fhe Ember Days fhere t8 a special Mass.
+
+
+           ~etonb ~unbll!, of Sffilbent (Purple)
+STATION AT THE CHURCH OF THE HOLY CROSS IN JEIll1SALBIlI
+                    Sunday 0/ the Second Class
+  The Beginning of Mass, page 756.
+
+                       Introit. Is. 30, 30
+"T;;\EOPLE of SIon, behold the ~OPULUS Sion, ecce DOmi-
+~ Lord shall come to save             .-1=
+                                  nus venlet ad salvan-
+the nations; and the Lord Shall das gentes: et aUditam faciet
+make the glory of Hts voIce to D6mInus gl6riam vocis SUIll
+be heard in the joy of your in 1Illtitia cordis vestr1. PII. 79,
+heart. Ps. 79, 2. Give ear, 0 2. Qui regis Israel, Intende:
+Thou that rulest Israel: Thou qui deducts, velut ovem, Jo.
+that leadest Joseph like a seph. .,. GlOria Patrl.
+sheep. ,. Glory.
+  Kyne, page 761.    Gloria is omitted.
+
+                               Prayer
+
+S     TIR up our hearts. 0
+                        Lord, c::JXCITA D 6 min e corda
+     to prepare the ways of q       nostra ad prmparandas
+Thine only-begotten Son, that Unlgeniti tui vias: ut per ejus
+
+
+                        http://ccwatershed.org
+                      SECOND SUNDAY OF ADVE!I."T                    107
+        a d v e n tum purificatis tibi through His coming we may be
+        mentibus servire mereamur. worthy to serve Thee with
+        Qui tecum.                     purified minds. Who livest.
+         Second Prayer of our Blessed Lady, page 823; third for the
+        Church or. for the Pope, pages 825, 826.
+
+                         Epistle. Rom. 15. 4-13
+            Lectio Epistolre beati Pauli    Lesson from the Epistle of
+        ap6stoli ad Romanos.             blessed Paul the apostle to the
+                                         Romans.
+         "'I:::1RATRES:     Qurecumque '-0 RE.THREN, what things so-
+        ,L:1 scripta sunt, ad no- ~ ever were written, were
+        stram doctrinam scripta written for our learning; that
+        sunt: ut per patientiam, et through patience and the com-
+~\      consolationem Scripturarum, fort of the Scriptures we might
+        spem habeamus. Deus autem have hope. Now the God of pa-
+        patientire et solatii, det vobis tience and of comfort ·grant
+"t      idipsum sapere in alterutrum you to be of one mind one to-
+~Ji."   secundum Jesum Christum; ward another, according to
+        ut unanimes, uno ore honor- Jesus Christ: that with one
+        ificetis Deum, et Patrem Do- mind, and with one mouth,
+
+?       mini nostri J e s u Christi. you may glorify God and the
+        Propter quod suscipite invi- Father of our Lord Jesus
+        cem, sicut et Christus sus- Christ. Wherefore receive one
+        cepit vos in honorem Dei. another; as Christ also hath
+        Dico enim Christum Jesum received you, unto the honor
+        ministrum f u iss e circum- of God. For I say that Christ
+        cisionis propter veritatem Jesus was minister of the cir-
+        Dei, ad conftrmandas promis- cumcision for the truth of God,
+        siones patrum: gentes autem to confirm the promises made
+        super misericordia honorare unto the fathers. But that the
+        Deum, sicut scriptum est: Gentiles are to glorify God for
+        Prepterea confitebor tibi in His mercy, as it is written:
+        gentibus Domine, et n6mini Therefore will I confess to
+        tuo cantabo. Et iterum dicit: Thee, 0 Lord, among the Gen-
+        Lretamini gentes cum plebe tiles, and will sing to Thy
+        ejus. Et iterum: Laudate om- name. And again He saith: Re-
+        nes gentes Dominum: et joice, ye Gentiles, with His
+        magniticate eum orones p6p- people. And again: Praise the
+        uli. Et rursus Isaias ait:Erit Lord, all ye Gentiles; and mag-
+        radiX Jesse, et qui exsurget nify Him, all ye people. And
+        regere gentes, in eum gentes again, Isaias saith: There shall
+        sperabunt. Deus autem spei be a root of Jesse; and He that
+        repleat vos oroni gaudio, et shall rise up to rule the Gen-
+         pace in credendo: ut abun- tiles, in Him the Gentiles shall
+         detis in spe, et v l.r t ute hope. Now the God of hope:fill
+         Spiritus Sancti.                yOU with all joy and peace in
+
+
+                             http://ccwatershed.org
+108           SECOND SUNDAY OF ADVENT
+
+believing; that you may abound in hope, and in the power of
+the Holy Ghost.
+  During the week, should the Mass of the Sunday be resumed,
+the alleluias and verse following are omitted, and only the
+Gradual is said.
+
+                 Gradual. Ps. 49, 2, 3, 5
+   Out of Sion the loveliness of     Ex Sion species decoris
+His beauty: God shall come ejus: Deus manifeste veniet.
+manifestly. J!. Gather ye to- J!. Congregate illi sanctos
+gether His saints to Him; who ejus, qui ordinaverunt testa-
+have set His covenant before mentum ejus super sacrificia.
+sacrifices.
+   Alleluia, alleluia. J!. Ps. 121, Alleluja, alleluja.J!. Ps.
+                                                                   1
+1. I rejoiced at the things that 121, 1. Lretatus sum in his,
+were said to me: we shall go qure dicta sunt mihi: in do-
+into the house of the Lord. mum Domini ibimus. Alle-
+Alleluia.                          luja.
+  Munda Cor Meum, page 763.
+
+                  Gospel. Matt. Il, 2-10
+  tIl Continuation of the holy     tIl Sequentia sanct! Evan-
+Gospel according to St. Mat- gelii, secundum Mattweum.
+thew.
+  "z::rT THAT time when John N ILLO tempore: Cum
+~ had heard in prison the        I     audisset Joannes in vin-
+works of Christ: sending two of culiB 6pera Christi, mittens
+his disciples, he said :to Him: duos de discipulis suis, ait
+ A.rt Thou He that art to come, illi: Tu es, qui ventllrus es,
+3r do we look for another? and an alium exspectamus? Et
+Jesus making answer, said to resp6ndens Jesus, ait illis:          {
+them, Go and relate to John EUntes renuntiate Joann!,                  '\
+what you have heard and seen. qure audistis, et vidistis, clllCi
+The blind see, the lame walk, vident, claudi ambulant, lep-
+the lepers are cleansed, the r6si mundantur, surdi audi-
+deaf hear, the dead rise again, unt, m6rtui resllrgunt. pau-
+the poor have the gospel peres evangeliz8.ntur:               et
+preached to them; and blessed beatus est, qui non fuerit
+is he that shall not be scan- scandaUzatus in me. Illis au-
+dalized in Me. And when they tem abel1ntibus, cmpit Jesus
+went their way, Jesus began to dicere ad turbas de Joanne:
+say to the multitudes concern- Quid existis in desertum vide-
+ing John, What went you out re? arl1ndinem vento agi-
+into the desert to see? a reed tatam? Sed quid exfst!s
+shaken with the Wind? But videre? hOminem mollibus                          I
+what went you out to see? a. vestitum? Ecce qui m6llibus               ,/
+
+man clothed in soft garments? VPlltil1ntur. in d6mibus regum
+
+
+                    http://ccwatershed.org                  .I
+                SECOND SUNDAY OF ADVENT                 109
+
+aunt. Sed quid exfstis videre? Behold they that are clothed
+propMtam? Etiam dico vo- in soft garments are in the
+bis, et plus quam prophetam. houses of kings. But what
+Hie est euim, de quo scrip- went you out to see? a pro-
+tum est: Ecce ego mitto phet? yea, I tell you, and
+Angelum meum ante fidem more than a prophet. For this
+tuam, qui prmparabit viam is He of whom it is written,
+tuam ante teo                  Behold I send My angel before
+                               Thy face, who snaIl prepare
+                               Thy way before. Thee.
+  Creed, page 765.
+
+                  Offertor,.. Ps.84, 7,8
+  Deus, tu conversus vivifi-     o God, turning, Thou wilt
+cabis nos, et plebs tua Imtab- bring us life; and Thy people
+itur in te; ostende nobis shall rejoice in Thee: show us,
+D6mine miseric6rdiam tuam, o Lord, Thy mercy, and grant
+et salutare tuum da nobis.     us Thy salvation.
+  Offertory Prayers, page 767.
+
+                                 Secret
+'T,;)LACARE,   qumsumus, D6- "It:) E APPEASED, we beseech
+,.I:::" mine, humilitatis nos- ~ Thee, 0 Lord, by the
+trill precibus et h6stiis: et prayers and otTerings of our
+ubi nulla suppetunt sutTra- lowliness, and where no sup-
+gia merit6rum, tuis nobis port of merits is at hand, do
+succlirre prmsidiis. Per D6- Thou hasten to us with Thine
+minum nostrum.                 aid. Through our Lord.
+
+ Second Secret of our Blessed Lady. page 823; third lor th9
+Church or jar the Pope, pages 825, 826.
+  Preface, page 773.
+
+               Communion. Bar. 5, 5; 4, 36
+  Jerusalem surge, et sta in   Arise, 0 Jerusalem, and
+excelso, et vide jucundi- stand on high: and behold the
+tatem, qum veniet tibi a Deo joy that cometh to thee from
+tuo.                         thy God.
+                        Postcommunion
+             cibo spiritualis !fILLED with the food of
+!i:
+       PLETI
+      alim6nim, suppl1ces te,       spiritual nourishing, we
+D6 .e, deprecamur: ut hu- hum ly beseech Thee, 0 Lord,
+jus participati6ne mysterii, that by our partaking of this
+d6ceas nos terrena despicere mystery Thou wouldst· teach
+et amare cmlestia. Per D6- us to contemn earthly and
+minum nostrum.                love heavenly things. Through
+                              our Lorlt.
+
+                      http://ccwatershed.org
+
+---------------------------------------------------------------- END PULL 4

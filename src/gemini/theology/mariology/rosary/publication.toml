@@ -1,0 +1,32 @@
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[[structure]]
+role = "artwork-audit"
+source = "research/artwork-audit.md"
+
+[document]
+type = 'theology-reference-v1'
+
+[document.main]
+pdftitle = 'The Crown of Mysteries: The Holy Rosary — Prayer, Contemplation, History, and Living Practice'
+pdfsubject = '''Complete received form of the Holy Rosary in Latin and English, five-decade chaplet guide, biblical and patristic exposition of all twenty Joyful, Luminous, Sorrowful, and Glorious Mysteries, historical formation, and current indulgence discipline'''
+title = 'The Crown of Mysteries'
+subtitle = 'The Holy Rosary: Prayer, Contemplation, History, and Living Practice'
+kind-line = 'A Biblical, Patristic, and Devotional Exposition\\The Complete Form, All Twenty Mysteries, and Ecclesial Discipline'
+note = 'Scope, source boundaries, and currentness qualifications appear in the terminal appendix.'
+emergencystretch = '2.5em'
+body = [
+  'sections/01-complete-form-and-chaplet',
+  'sections/02-origins-prayers-and-contemplation',
+  'sections/03-joyful-mysteries',
+  'sections/04-luminous-mysteries',
+  'sections/05-sorrowful-mysteries',
+  'sections/06-glorious-mysteries',
+  'sections/07-practice-and-discipline',
+]
+appendix = [
+  { source = 'sections/90-scope-and-qualifications', roles = ['scope-appendix'] },
+  { source = 'sections/99-references', roles = ['references'] },
+]

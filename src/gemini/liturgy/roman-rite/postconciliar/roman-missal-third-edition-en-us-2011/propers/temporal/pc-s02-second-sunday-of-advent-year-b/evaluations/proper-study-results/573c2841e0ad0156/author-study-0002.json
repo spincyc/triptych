@@ -1,0 +1,17 @@
+{
+  "artifact_path": "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/main.tex",
+  "disposition": "PASS",
+  "finding_dispositions": [
+    {
+      "id": "WEB-001",
+      "outcome": "repaired"
+    },
+    {
+      "id": "WEB-002",
+      "outcome": "repaired"
+    }
+  ],
+  "iteration": 2,
+  "stage": "author-study",
+  "summary": "Repaired WEB-001 and WEB-002 surgically across sections/10-opening.tex, sections/20-appointed-texts.tex, sections/30-detailed-commentary.tex, sections/60-lane-incarnate-word.tex, sections/80-liturgical-resolution.tex, and sections/90-scope.tex while leaving all research-sealed files, manifests, generated files, and companion sections untouched. For WEB-001, replaced all three Appendix~\\ref{sec:date-location} references (sections/10-opening.tex:8, sections/30-detailed-commentary.tex:4, sections/90-scope.tex:28) with explicit \\hyperref[sec:date-location]{Scriptural Date and Location} links; verified zero bare \\ref{...} remain across sections/10-95 and verified all three links render as [Scriptural Date and Location](#sec:date-location) pointing to #sec:date-location in the probe Markdown. For WEB-002, eliminated all 20 occurrences of 'offline', both audit-tag occurrences of 'lead' (sections/10-opening.tex:15, 24), the mid-argument audit parenthetical in sections/60-lane-incarnate-word.tex:24, and 'direct page-image confirmation' and 'direct visual confirmation' in sections/90-scope.tex:22-23, rewriting them into plain book-register prose while preserving every copyright distinction and printed-book verification bound. All 15 study-preflight checks (including web-edition probes to build/tpt-runs/573c2841e0ad0156/artifacts/study-web-probe and build/tpt-runs/573c2841e0ad0156/artifacts/author-study-2/web-probe) exited 0, the rendered probe Markdown carries zero residual defects, and the research-review seal remains byte-identical."
+}

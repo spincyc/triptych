@@ -1,0 +1,1308 @@
+# Generated. Do not edit.
+#
+# What the Scripture chronology corpus answers about this proper's appointed
+# loci, written by `tools/tpt proper-chronology record` and held
+# against the corpus by `check-content-preflight`. Every field
+# here is the corpus's, carried so that the guide's prose can be regenerated
+# without re-researching the fact: `guidance/scripture-chronology.md` §14.
+#
+# `formulary` is `appointed` when the calendar appoints this identity a Mass
+# formulary, and `no-calendar-formulary` when it does not — a ritual Mass,
+# appointed by a rite rather than by a day, which the calendar sources here do
+# not encode. In that state the record lists no element, `formulary_reason`
+# says why, and no date may be supplied from anywhere else to fill the gap.
+#
+# `label` is the source's own words and the only value a manually authored
+# guide may display. `date` is the normalized form, for comparison and never
+# for a manual page. The sole permitted display exception is the deterministic
+# `tools/tpt proper-chronology annotations` projection: it may render its
+# concise `display_label` because the same generated contract retains the raw
+# `label` and claim `profile`. No manual consumer may mint or edit one. An
+# element's `claims` are the full audit union of assertions resolved at any of
+# its appointed loci; each claim's nested `reaches` records every locus, corpus
+# scope, and inheritance route by which it was returned. `publication_claims`
+# is the exact across-all-loci intersection that the generated one-cell
+# annotation may display. `status` and `reason` summarize the audit answer;
+# `publication_status` and `publication_reason` describe that safe
+# intersection. An element with no `status` cites no Scripture; one whose
+# publication status is
+# `undated-in-tradition` or `research-pending` has no date to print, and the
+# guide states that absence rather than filling it. `nonuniform` means its loci
+# have chronology but share no one assertion an element-wide Date cell could
+# truthfully print.
+
+
+schema = 2
+record_type = "proper-chronology"
+document = "liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent"
+calendar = "roman-1962"
+mass = "advent-2"
+system = "vulgate"
+profile = "catholic-comprehensive-v1"
+formulary = "appointed"
+formulary_reason = ""
+generated_by = "tools/tpt proper-chronology record"
+
+[[elements]]
+key = "introit"
+name = "Introit"
+refs = ["Isaiah 30:30", "Psalm 79:2"]
+loci = ["Is.30.30", "Ps.79.2"]
+status = "composition-only"
+reason = ""
+publication_status = "nonuniform"
+publication_reason = "No single chronology assertion applies across every appointed locus (Is.30.30=attribution-only, Ps.79.2=composition-only); the element-wide Date cell must not print a locus-specific claim."
+
+[[elements.claims]]
+relation = "composition"
+subject = "critical.psalms.latest-composition-boundary"
+title = "The latest composition boundary shared by the Psalms"
+label = "before the Maccabean period, around 165 B.C.; no individual psalm can be dated securely"
+date = "before c. 165 B.C."
+precision = "boundary"
+disposition = "preferred"
+answerability = "answerable"
+basis_class = "catholic-critical"
+profile = "catholic-critical-v1"
+sources = ["passage.united-states-conference-of-catholic-bishops.new-american-bible-revised-edition.english-usccb-web-2026-07-28.psalms-introduction"]
+
+[[elements.claims.reaches]]
+locus = "Ps.79.2"
+inherited = true
+scope = "Ps"
+
+[[elements.claims]]
+relation = "traditional-attribution"
+subject = "israel.prophets.isaias-traditional-era"
+title = "Isaias (ministry in Souvay's traditional account)"
+label = "from the closing year of Ozias, King of Juda (740 B.C.); no prophecies appear to be later than 701 B.C."
+date = "740 B.C.-701 B.C."
+precision = "range"
+disposition = "preferred"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["artifact.catholic-encyclopedia.volume-8.new-york-1910.newadvent-08179b-d4ee13fd-article-text"]
+
+[[elements.claims.reaches]]
+locus = "Is.30.30"
+inherited = true
+scope = "Is"
+
+[[elements]]
+key = "collect"
+name = "Collect"
+refs = []
+loci = []
+status = ""
+reason = ""
+publication_status = ""
+publication_reason = ""
+
+[[elements]]
+key = "epistle"
+name = "Epistle"
+refs = ["Romans 15:4-13"]
+loci = ["Rom.15.4", "Rom.15.5", "Rom.15.6", "Rom.15.7", "Rom.15.8", "Rom.15.9", "Rom.15.10", "Rom.15.11", "Rom.15.12", "Rom.15.13"]
+status = "composition-only"
+reason = ""
+publication_status = "composition-only"
+publication_reason = ""
+
+[[elements.claims]]
+relation = "composition"
+subject = "composition.epistle-to-the-romans"
+title = "The Epistle to the Romans"
+label = "(Romans), 57"
+date = "57 A.D."
+precision = "year"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["artifact.catholic-encyclopedia.volume-11.new-york-1911.newadvent-11567b-bff0dda8"]
+
+[[elements.claims.reaches]]
+locus = "Rom.15.10"
+inherited = true
+scope = "Rom"
+
+[[elements.claims.reaches]]
+locus = "Rom.15.11"
+inherited = true
+scope = "Rom"
+
+[[elements.claims.reaches]]
+locus = "Rom.15.12"
+inherited = true
+scope = "Rom"
+
+[[elements.claims.reaches]]
+locus = "Rom.15.13"
+inherited = true
+scope = "Rom"
+
+[[elements.claims.reaches]]
+locus = "Rom.15.4"
+inherited = true
+scope = "Rom"
+
+[[elements.claims.reaches]]
+locus = "Rom.15.5"
+inherited = true
+scope = "Rom"
+
+[[elements.claims.reaches]]
+locus = "Rom.15.6"
+inherited = true
+scope = "Rom"
+
+[[elements.claims.reaches]]
+locus = "Rom.15.7"
+inherited = true
+scope = "Rom"
+
+[[elements.claims.reaches]]
+locus = "Rom.15.8"
+inherited = true
+scope = "Rom"
+
+[[elements.claims.reaches]]
+locus = "Rom.15.9"
+inherited = true
+scope = "Rom"
+
+[[elements.claims]]
+relation = "composition"
+subject = "composition.epistle-to-the-romans"
+title = "The Epistle to the Romans"
+label = "the Epistle to the Romans (58)"
+date = "58 A.D."
+precision = "year"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["artifact.catholic-encyclopedia.volume-5.new-york-1909.newadvent-05485a-66d722ae"]
+
+[[elements.claims.reaches]]
+locus = "Rom.15.10"
+inherited = true
+scope = "Rom"
+
+[[elements.claims.reaches]]
+locus = "Rom.15.11"
+inherited = true
+scope = "Rom"
+
+[[elements.claims.reaches]]
+locus = "Rom.15.12"
+inherited = true
+scope = "Rom"
+
+[[elements.claims.reaches]]
+locus = "Rom.15.13"
+inherited = true
+scope = "Rom"
+
+[[elements.claims.reaches]]
+locus = "Rom.15.4"
+inherited = true
+scope = "Rom"
+
+[[elements.claims.reaches]]
+locus = "Rom.15.5"
+inherited = true
+scope = "Rom"
+
+[[elements.claims.reaches]]
+locus = "Rom.15.6"
+inherited = true
+scope = "Rom"
+
+[[elements.claims.reaches]]
+locus = "Rom.15.7"
+inherited = true
+scope = "Rom"
+
+[[elements.claims.reaches]]
+locus = "Rom.15.8"
+inherited = true
+scope = "Rom"
+
+[[elements.claims.reaches]]
+locus = "Rom.15.9"
+inherited = true
+scope = "Rom"
+
+[[elements.publication_claims]]
+relation = "composition"
+subject = "composition.epistle-to-the-romans"
+title = "The Epistle to the Romans"
+label = "(Romans), 57"
+date = "57 A.D."
+precision = "year"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["artifact.catholic-encyclopedia.volume-11.new-york-1911.newadvent-11567b-bff0dda8"]
+
+[[elements.publication_claims.reaches]]
+locus = "Rom.15.10"
+inherited = true
+scope = "Rom"
+
+[[elements.publication_claims.reaches]]
+locus = "Rom.15.11"
+inherited = true
+scope = "Rom"
+
+[[elements.publication_claims.reaches]]
+locus = "Rom.15.12"
+inherited = true
+scope = "Rom"
+
+[[elements.publication_claims.reaches]]
+locus = "Rom.15.13"
+inherited = true
+scope = "Rom"
+
+[[elements.publication_claims.reaches]]
+locus = "Rom.15.4"
+inherited = true
+scope = "Rom"
+
+[[elements.publication_claims.reaches]]
+locus = "Rom.15.5"
+inherited = true
+scope = "Rom"
+
+[[elements.publication_claims.reaches]]
+locus = "Rom.15.6"
+inherited = true
+scope = "Rom"
+
+[[elements.publication_claims.reaches]]
+locus = "Rom.15.7"
+inherited = true
+scope = "Rom"
+
+[[elements.publication_claims.reaches]]
+locus = "Rom.15.8"
+inherited = true
+scope = "Rom"
+
+[[elements.publication_claims.reaches]]
+locus = "Rom.15.9"
+inherited = true
+scope = "Rom"
+
+[[elements.publication_claims]]
+relation = "composition"
+subject = "composition.epistle-to-the-romans"
+title = "The Epistle to the Romans"
+label = "the Epistle to the Romans (58)"
+date = "58 A.D."
+precision = "year"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["artifact.catholic-encyclopedia.volume-5.new-york-1909.newadvent-05485a-66d722ae"]
+
+[[elements.publication_claims.reaches]]
+locus = "Rom.15.10"
+inherited = true
+scope = "Rom"
+
+[[elements.publication_claims.reaches]]
+locus = "Rom.15.11"
+inherited = true
+scope = "Rom"
+
+[[elements.publication_claims.reaches]]
+locus = "Rom.15.12"
+inherited = true
+scope = "Rom"
+
+[[elements.publication_claims.reaches]]
+locus = "Rom.15.13"
+inherited = true
+scope = "Rom"
+
+[[elements.publication_claims.reaches]]
+locus = "Rom.15.4"
+inherited = true
+scope = "Rom"
+
+[[elements.publication_claims.reaches]]
+locus = "Rom.15.5"
+inherited = true
+scope = "Rom"
+
+[[elements.publication_claims.reaches]]
+locus = "Rom.15.6"
+inherited = true
+scope = "Rom"
+
+[[elements.publication_claims.reaches]]
+locus = "Rom.15.7"
+inherited = true
+scope = "Rom"
+
+[[elements.publication_claims.reaches]]
+locus = "Rom.15.8"
+inherited = true
+scope = "Rom"
+
+[[elements.publication_claims.reaches]]
+locus = "Rom.15.9"
+inherited = true
+scope = "Rom"
+
+[[elements]]
+key = "gradual"
+name = "Gradual"
+refs = ["Psalm 49:2-3", "Psalm 49:5"]
+loci = ["Ps.49.2", "Ps.49.3", "Ps.49.5"]
+status = "dated"
+reason = ""
+publication_status = "dated"
+publication_reason = ""
+
+[[elements.claims]]
+relation = "composition"
+subject = "critical.psalms.latest-composition-boundary"
+title = "The latest composition boundary shared by the Psalms"
+label = "before the Maccabean period, around 165 B.C.; no individual psalm can be dated securely"
+date = "before c. 165 B.C."
+precision = "boundary"
+disposition = "preferred"
+answerability = "answerable"
+basis_class = "catholic-critical"
+profile = "catholic-critical-v1"
+sources = ["passage.united-states-conference-of-catholic-bishops.new-american-bible-revised-edition.english-usccb-web-2026-07-28.psalms-introduction"]
+
+[[elements.claims.reaches]]
+locus = "Ps.49.2"
+inherited = true
+scope = "Ps"
+
+[[elements.claims.reaches]]
+locus = "Ps.49.3"
+inherited = true
+scope = "Ps"
+
+[[elements.claims.reaches]]
+locus = "Ps.49.5"
+inherited = true
+scope = "Ps"
+
+[[elements.claims]]
+relation = "prophetic-referent"
+subject = "life-of-christ.nativity"
+title = "The Nativity of Our Lord"
+label = "the year of Rome 750 which he styles 3 B.C."
+date = "3 B.C."
+precision = "year"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "reported-traditional"
+profile = "catholic-traditional-v1"
+sources = ["artifact.catholic-encyclopedia.volume-3.new-york-1908.newadvent-03738a-5eb03e5b"]
+
+[[elements.claims.reaches]]
+locus = "Ps.49.2"
+inherited = true
+scope = "Ps.17 Ps.49"
+
+[[elements.claims.reaches]]
+locus = "Ps.49.3"
+inherited = true
+scope = "Ps.17 Ps.49"
+
+[[elements.claims.reaches]]
+locus = "Ps.49.5"
+inherited = true
+scope = "Ps.17 Ps.49"
+
+[[elements.claims]]
+relation = "prophetic-referent"
+subject = "life-of-christ.nativity"
+title = "The Nativity of Our Lord"
+label = "probably the year 7 B.C."
+date = "about 7 B.C."
+precision = "approximate-year"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["artifact.catholic-encyclopedia.volume-3.new-york-1908.newadvent-03731a-f5f96f04"]
+
+[[elements.claims.reaches]]
+locus = "Ps.49.2"
+inherited = true
+scope = "Ps.17 Ps.49"
+
+[[elements.claims.reaches]]
+locus = "Ps.49.3"
+inherited = true
+scope = "Ps.17 Ps.49"
+
+[[elements.claims.reaches]]
+locus = "Ps.49.5"
+inherited = true
+scope = "Ps.17 Ps.49"
+
+[[elements.publication_claims]]
+relation = "composition"
+subject = "critical.psalms.latest-composition-boundary"
+title = "The latest composition boundary shared by the Psalms"
+label = "before the Maccabean period, around 165 B.C.; no individual psalm can be dated securely"
+date = "before c. 165 B.C."
+precision = "boundary"
+disposition = "preferred"
+answerability = "answerable"
+basis_class = "catholic-critical"
+profile = "catholic-critical-v1"
+sources = ["passage.united-states-conference-of-catholic-bishops.new-american-bible-revised-edition.english-usccb-web-2026-07-28.psalms-introduction"]
+
+[[elements.publication_claims.reaches]]
+locus = "Ps.49.2"
+inherited = true
+scope = "Ps"
+
+[[elements.publication_claims.reaches]]
+locus = "Ps.49.3"
+inherited = true
+scope = "Ps"
+
+[[elements.publication_claims.reaches]]
+locus = "Ps.49.5"
+inherited = true
+scope = "Ps"
+
+[[elements.publication_claims]]
+relation = "prophetic-referent"
+subject = "life-of-christ.nativity"
+title = "The Nativity of Our Lord"
+label = "the year of Rome 750 which he styles 3 B.C."
+date = "3 B.C."
+precision = "year"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "reported-traditional"
+profile = "catholic-traditional-v1"
+sources = ["artifact.catholic-encyclopedia.volume-3.new-york-1908.newadvent-03738a-5eb03e5b"]
+
+[[elements.publication_claims.reaches]]
+locus = "Ps.49.2"
+inherited = true
+scope = "Ps.17 Ps.49"
+
+[[elements.publication_claims.reaches]]
+locus = "Ps.49.3"
+inherited = true
+scope = "Ps.17 Ps.49"
+
+[[elements.publication_claims.reaches]]
+locus = "Ps.49.5"
+inherited = true
+scope = "Ps.17 Ps.49"
+
+[[elements.publication_claims]]
+relation = "prophetic-referent"
+subject = "life-of-christ.nativity"
+title = "The Nativity of Our Lord"
+label = "probably the year 7 B.C."
+date = "about 7 B.C."
+precision = "approximate-year"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["artifact.catholic-encyclopedia.volume-3.new-york-1908.newadvent-03731a-f5f96f04"]
+
+[[elements.publication_claims.reaches]]
+locus = "Ps.49.2"
+inherited = true
+scope = "Ps.17 Ps.49"
+
+[[elements.publication_claims.reaches]]
+locus = "Ps.49.3"
+inherited = true
+scope = "Ps.17 Ps.49"
+
+[[elements.publication_claims.reaches]]
+locus = "Ps.49.5"
+inherited = true
+scope = "Ps.17 Ps.49"
+
+[[elements]]
+key = "alleluia"
+name = "Alleluia"
+refs = ["Psalm 121:1"]
+loci = ["Ps.121.1"]
+status = "composition-only"
+reason = ""
+publication_status = "composition-only"
+publication_reason = ""
+
+[[elements.claims]]
+relation = "composition"
+subject = "critical.psalms.latest-composition-boundary"
+title = "The latest composition boundary shared by the Psalms"
+label = "before the Maccabean period, around 165 B.C.; no individual psalm can be dated securely"
+date = "before c. 165 B.C."
+precision = "boundary"
+disposition = "preferred"
+answerability = "answerable"
+basis_class = "catholic-critical"
+profile = "catholic-critical-v1"
+sources = ["passage.united-states-conference-of-catholic-bishops.new-american-bible-revised-edition.english-usccb-web-2026-07-28.psalms-introduction"]
+
+[[elements.claims.reaches]]
+locus = "Ps.121.1"
+inherited = true
+scope = "Ps"
+
+[[elements.publication_claims]]
+relation = "composition"
+subject = "critical.psalms.latest-composition-boundary"
+title = "The latest composition boundary shared by the Psalms"
+label = "before the Maccabean period, around 165 B.C.; no individual psalm can be dated securely"
+date = "before c. 165 B.C."
+precision = "boundary"
+disposition = "preferred"
+answerability = "answerable"
+basis_class = "catholic-critical"
+profile = "catholic-critical-v1"
+sources = ["passage.united-states-conference-of-catholic-bishops.new-american-bible-revised-edition.english-usccb-web-2026-07-28.psalms-introduction"]
+
+[[elements.publication_claims.reaches]]
+locus = "Ps.121.1"
+inherited = true
+scope = "Ps"
+
+[[elements]]
+key = "gospel"
+name = "Gospel"
+refs = ["Matthew 11:2-10"]
+loci = ["Matt.11.2", "Matt.11.3", "Matt.11.4", "Matt.11.5", "Matt.11.6", "Matt.11.7", "Matt.11.8", "Matt.11.9", "Matt.11.10"]
+status = "dated"
+reason = ""
+publication_status = "dated"
+publication_reason = ""
+
+[[elements.claims]]
+relation = "composition"
+subject = "composition.gospel-of-matthew"
+title = "Putative Semitic original of Matthew"
+label = "about the year 40-42"
+date = "40 A.D. to 42 A.D."
+precision = "interval"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["artifact.catholic-encyclopedia.volume-10.new-york-1911.newadvent-10057a-e7b6ccef"]
+
+[[elements.claims.reaches]]
+locus = "Matt.11.10"
+inherited = true
+scope = "Matt"
+
+[[elements.claims.reaches]]
+locus = "Matt.11.2"
+inherited = true
+scope = "Matt"
+
+[[elements.claims.reaches]]
+locus = "Matt.11.3"
+inherited = true
+scope = "Matt"
+
+[[elements.claims.reaches]]
+locus = "Matt.11.4"
+inherited = true
+scope = "Matt"
+
+[[elements.claims.reaches]]
+locus = "Matt.11.5"
+inherited = true
+scope = "Matt"
+
+[[elements.claims.reaches]]
+locus = "Matt.11.6"
+inherited = true
+scope = "Matt"
+
+[[elements.claims.reaches]]
+locus = "Matt.11.7"
+inherited = true
+scope = "Matt"
+
+[[elements.claims.reaches]]
+locus = "Matt.11.8"
+inherited = true
+scope = "Matt"
+
+[[elements.claims.reaches]]
+locus = "Matt.11.9"
+inherited = true
+scope = "Matt"
+
+[[elements.claims]]
+relation = "composition"
+subject = "composition.gospel-of-matthew"
+title = "Putative Semitic original of Matthew"
+label = "about the year 60-68"
+date = "60 A.D. to 68 A.D."
+precision = "interval"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["artifact.catholic-encyclopedia.volume-10.new-york-1911.newadvent-10057a-e7b6ccef"]
+
+[[elements.claims.reaches]]
+locus = "Matt.11.10"
+inherited = true
+scope = "Matt"
+
+[[elements.claims.reaches]]
+locus = "Matt.11.2"
+inherited = true
+scope = "Matt"
+
+[[elements.claims.reaches]]
+locus = "Matt.11.3"
+inherited = true
+scope = "Matt"
+
+[[elements.claims.reaches]]
+locus = "Matt.11.4"
+inherited = true
+scope = "Matt"
+
+[[elements.claims.reaches]]
+locus = "Matt.11.5"
+inherited = true
+scope = "Matt"
+
+[[elements.claims.reaches]]
+locus = "Matt.11.6"
+inherited = true
+scope = "Matt"
+
+[[elements.claims.reaches]]
+locus = "Matt.11.7"
+inherited = true
+scope = "Matt"
+
+[[elements.claims.reaches]]
+locus = "Matt.11.8"
+inherited = true
+scope = "Matt"
+
+[[elements.claims.reaches]]
+locus = "Matt.11.9"
+inherited = true
+scope = "Matt"
+
+[[elements.claims]]
+relation = "composition"
+subject = "composition.gospel-of-matthew"
+title = "Putative Semitic original of Matthew"
+label = "about the years 64-67"
+date = "64 A.D. to 67 A.D."
+precision = "interval"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "reported-traditional"
+profile = "catholic-traditional-v1"
+sources = ["artifact.catholic-encyclopedia.volume-10.new-york-1911.newadvent-10057a-e7b6ccef"]
+
+[[elements.claims.reaches]]
+locus = "Matt.11.10"
+inherited = true
+scope = "Matt"
+
+[[elements.claims.reaches]]
+locus = "Matt.11.2"
+inherited = true
+scope = "Matt"
+
+[[elements.claims.reaches]]
+locus = "Matt.11.3"
+inherited = true
+scope = "Matt"
+
+[[elements.claims.reaches]]
+locus = "Matt.11.4"
+inherited = true
+scope = "Matt"
+
+[[elements.claims.reaches]]
+locus = "Matt.11.5"
+inherited = true
+scope = "Matt"
+
+[[elements.claims.reaches]]
+locus = "Matt.11.6"
+inherited = true
+scope = "Matt"
+
+[[elements.claims.reaches]]
+locus = "Matt.11.7"
+inherited = true
+scope = "Matt"
+
+[[elements.claims.reaches]]
+locus = "Matt.11.8"
+inherited = true
+scope = "Matt"
+
+[[elements.claims.reaches]]
+locus = "Matt.11.9"
+inherited = true
+scope = "Matt"
+
+[[elements.claims]]
+relation = "composition"
+subject = "composition.gospel-of-matthew"
+title = "Putative Semitic original of Matthew"
+label = "about the year 50"
+date = "about 50 A.D."
+precision = "approximate-year"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["artifact.catholic-encyclopedia.volume-14.new-york-1912.newadvent-14530a-0a19aa2c"]
+
+[[elements.claims.reaches]]
+locus = "Matt.11.10"
+inherited = true
+scope = "Matt"
+
+[[elements.claims.reaches]]
+locus = "Matt.11.2"
+inherited = true
+scope = "Matt"
+
+[[elements.claims.reaches]]
+locus = "Matt.11.3"
+inherited = true
+scope = "Matt"
+
+[[elements.claims.reaches]]
+locus = "Matt.11.4"
+inherited = true
+scope = "Matt"
+
+[[elements.claims.reaches]]
+locus = "Matt.11.5"
+inherited = true
+scope = "Matt"
+
+[[elements.claims.reaches]]
+locus = "Matt.11.6"
+inherited = true
+scope = "Matt"
+
+[[elements.claims.reaches]]
+locus = "Matt.11.7"
+inherited = true
+scope = "Matt"
+
+[[elements.claims.reaches]]
+locus = "Matt.11.8"
+inherited = true
+scope = "Matt"
+
+[[elements.claims.reaches]]
+locus = "Matt.11.9"
+inherited = true
+scope = "Matt"
+
+[[elements.claims]]
+relation = "narrated-event"
+subject = "life-of-christ.embassy-of-john-from-prison"
+title = "John the Baptist sends two disciples from prison to Jesus, and Jesus speaks of John to the multitudes"
+label = "derived A.D. 27 from About Pentecost, A.U.C. 780- Autumn, 780"
+date = "27 A.D."
+precision = "interval"
+disposition = "preferred"
+answerability = "answerable"
+basis_class = "derived"
+profile = "catholic-traditional-v1"
+sources = ["bible:douay-rheims:Matt.11.2", "bible:douay-rheims:Matt.11.3", "bible:douay-rheims:Matt.11.7", "passage.catholic-encyclopedia.volume-8.new-york-1910.maas-journeys-three-five", "artifact.catholic-encyclopedia.volume-8.new-york-1910.newadvent-08377a-f81e2c23-article-text"]
+
+[[elements.claims.reaches]]
+locus = "Matt.11.10"
+inherited = false
+scope = "Matt.11.2-19"
+
+[[elements.claims.reaches]]
+locus = "Matt.11.2"
+inherited = false
+scope = "Matt.11.2-19"
+
+[[elements.claims.reaches]]
+locus = "Matt.11.3"
+inherited = false
+scope = "Matt.11.2-19"
+
+[[elements.claims.reaches]]
+locus = "Matt.11.4"
+inherited = false
+scope = "Matt.11.2-19"
+
+[[elements.claims.reaches]]
+locus = "Matt.11.5"
+inherited = false
+scope = "Matt.11.2-19"
+
+[[elements.claims.reaches]]
+locus = "Matt.11.6"
+inherited = false
+scope = "Matt.11.2-19"
+
+[[elements.claims.reaches]]
+locus = "Matt.11.7"
+inherited = false
+scope = "Matt.11.2-19"
+
+[[elements.claims.reaches]]
+locus = "Matt.11.8"
+inherited = false
+scope = "Matt.11.2-19"
+
+[[elements.claims.reaches]]
+locus = "Matt.11.9"
+inherited = false
+scope = "Matt.11.2-19"
+
+[[elements.publication_claims]]
+relation = "composition"
+subject = "composition.gospel-of-matthew"
+title = "Putative Semitic original of Matthew"
+label = "about the year 40-42"
+date = "40 A.D. to 42 A.D."
+precision = "interval"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["artifact.catholic-encyclopedia.volume-10.new-york-1911.newadvent-10057a-e7b6ccef"]
+
+[[elements.publication_claims.reaches]]
+locus = "Matt.11.10"
+inherited = true
+scope = "Matt"
+
+[[elements.publication_claims.reaches]]
+locus = "Matt.11.2"
+inherited = true
+scope = "Matt"
+
+[[elements.publication_claims.reaches]]
+locus = "Matt.11.3"
+inherited = true
+scope = "Matt"
+
+[[elements.publication_claims.reaches]]
+locus = "Matt.11.4"
+inherited = true
+scope = "Matt"
+
+[[elements.publication_claims.reaches]]
+locus = "Matt.11.5"
+inherited = true
+scope = "Matt"
+
+[[elements.publication_claims.reaches]]
+locus = "Matt.11.6"
+inherited = true
+scope = "Matt"
+
+[[elements.publication_claims.reaches]]
+locus = "Matt.11.7"
+inherited = true
+scope = "Matt"
+
+[[elements.publication_claims.reaches]]
+locus = "Matt.11.8"
+inherited = true
+scope = "Matt"
+
+[[elements.publication_claims.reaches]]
+locus = "Matt.11.9"
+inherited = true
+scope = "Matt"
+
+[[elements.publication_claims]]
+relation = "composition"
+subject = "composition.gospel-of-matthew"
+title = "Putative Semitic original of Matthew"
+label = "about the year 60-68"
+date = "60 A.D. to 68 A.D."
+precision = "interval"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["artifact.catholic-encyclopedia.volume-10.new-york-1911.newadvent-10057a-e7b6ccef"]
+
+[[elements.publication_claims.reaches]]
+locus = "Matt.11.10"
+inherited = true
+scope = "Matt"
+
+[[elements.publication_claims.reaches]]
+locus = "Matt.11.2"
+inherited = true
+scope = "Matt"
+
+[[elements.publication_claims.reaches]]
+locus = "Matt.11.3"
+inherited = true
+scope = "Matt"
+
+[[elements.publication_claims.reaches]]
+locus = "Matt.11.4"
+inherited = true
+scope = "Matt"
+
+[[elements.publication_claims.reaches]]
+locus = "Matt.11.5"
+inherited = true
+scope = "Matt"
+
+[[elements.publication_claims.reaches]]
+locus = "Matt.11.6"
+inherited = true
+scope = "Matt"
+
+[[elements.publication_claims.reaches]]
+locus = "Matt.11.7"
+inherited = true
+scope = "Matt"
+
+[[elements.publication_claims.reaches]]
+locus = "Matt.11.8"
+inherited = true
+scope = "Matt"
+
+[[elements.publication_claims.reaches]]
+locus = "Matt.11.9"
+inherited = true
+scope = "Matt"
+
+[[elements.publication_claims]]
+relation = "composition"
+subject = "composition.gospel-of-matthew"
+title = "Putative Semitic original of Matthew"
+label = "about the years 64-67"
+date = "64 A.D. to 67 A.D."
+precision = "interval"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "reported-traditional"
+profile = "catholic-traditional-v1"
+sources = ["artifact.catholic-encyclopedia.volume-10.new-york-1911.newadvent-10057a-e7b6ccef"]
+
+[[elements.publication_claims.reaches]]
+locus = "Matt.11.10"
+inherited = true
+scope = "Matt"
+
+[[elements.publication_claims.reaches]]
+locus = "Matt.11.2"
+inherited = true
+scope = "Matt"
+
+[[elements.publication_claims.reaches]]
+locus = "Matt.11.3"
+inherited = true
+scope = "Matt"
+
+[[elements.publication_claims.reaches]]
+locus = "Matt.11.4"
+inherited = true
+scope = "Matt"
+
+[[elements.publication_claims.reaches]]
+locus = "Matt.11.5"
+inherited = true
+scope = "Matt"
+
+[[elements.publication_claims.reaches]]
+locus = "Matt.11.6"
+inherited = true
+scope = "Matt"
+
+[[elements.publication_claims.reaches]]
+locus = "Matt.11.7"
+inherited = true
+scope = "Matt"
+
+[[elements.publication_claims.reaches]]
+locus = "Matt.11.8"
+inherited = true
+scope = "Matt"
+
+[[elements.publication_claims.reaches]]
+locus = "Matt.11.9"
+inherited = true
+scope = "Matt"
+
+[[elements.publication_claims]]
+relation = "composition"
+subject = "composition.gospel-of-matthew"
+title = "Putative Semitic original of Matthew"
+label = "about the year 50"
+date = "about 50 A.D."
+precision = "approximate-year"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["artifact.catholic-encyclopedia.volume-14.new-york-1912.newadvent-14530a-0a19aa2c"]
+
+[[elements.publication_claims.reaches]]
+locus = "Matt.11.10"
+inherited = true
+scope = "Matt"
+
+[[elements.publication_claims.reaches]]
+locus = "Matt.11.2"
+inherited = true
+scope = "Matt"
+
+[[elements.publication_claims.reaches]]
+locus = "Matt.11.3"
+inherited = true
+scope = "Matt"
+
+[[elements.publication_claims.reaches]]
+locus = "Matt.11.4"
+inherited = true
+scope = "Matt"
+
+[[elements.publication_claims.reaches]]
+locus = "Matt.11.5"
+inherited = true
+scope = "Matt"
+
+[[elements.publication_claims.reaches]]
+locus = "Matt.11.6"
+inherited = true
+scope = "Matt"
+
+[[elements.publication_claims.reaches]]
+locus = "Matt.11.7"
+inherited = true
+scope = "Matt"
+
+[[elements.publication_claims.reaches]]
+locus = "Matt.11.8"
+inherited = true
+scope = "Matt"
+
+[[elements.publication_claims.reaches]]
+locus = "Matt.11.9"
+inherited = true
+scope = "Matt"
+
+[[elements.publication_claims]]
+relation = "narrated-event"
+subject = "life-of-christ.embassy-of-john-from-prison"
+title = "John the Baptist sends two disciples from prison to Jesus, and Jesus speaks of John to the multitudes"
+label = "derived A.D. 27 from About Pentecost, A.U.C. 780- Autumn, 780"
+date = "27 A.D."
+precision = "interval"
+disposition = "preferred"
+answerability = "answerable"
+basis_class = "derived"
+profile = "catholic-traditional-v1"
+sources = ["bible:douay-rheims:Matt.11.2", "bible:douay-rheims:Matt.11.3", "bible:douay-rheims:Matt.11.7", "passage.catholic-encyclopedia.volume-8.new-york-1910.maas-journeys-three-five", "artifact.catholic-encyclopedia.volume-8.new-york-1910.newadvent-08377a-f81e2c23-article-text"]
+
+[[elements.publication_claims.reaches]]
+locus = "Matt.11.10"
+inherited = false
+scope = "Matt.11.2-19"
+
+[[elements.publication_claims.reaches]]
+locus = "Matt.11.2"
+inherited = false
+scope = "Matt.11.2-19"
+
+[[elements.publication_claims.reaches]]
+locus = "Matt.11.3"
+inherited = false
+scope = "Matt.11.2-19"
+
+[[elements.publication_claims.reaches]]
+locus = "Matt.11.4"
+inherited = false
+scope = "Matt.11.2-19"
+
+[[elements.publication_claims.reaches]]
+locus = "Matt.11.5"
+inherited = false
+scope = "Matt.11.2-19"
+
+[[elements.publication_claims.reaches]]
+locus = "Matt.11.6"
+inherited = false
+scope = "Matt.11.2-19"
+
+[[elements.publication_claims.reaches]]
+locus = "Matt.11.7"
+inherited = false
+scope = "Matt.11.2-19"
+
+[[elements.publication_claims.reaches]]
+locus = "Matt.11.8"
+inherited = false
+scope = "Matt.11.2-19"
+
+[[elements.publication_claims.reaches]]
+locus = "Matt.11.9"
+inherited = false
+scope = "Matt.11.2-19"
+
+[[elements]]
+key = "offertory"
+name = "Offertory"
+refs = ["Psalm 84:7-8"]
+loci = ["Ps.84.7", "Ps.84.8"]
+status = "composition-only"
+reason = ""
+publication_status = "composition-only"
+publication_reason = ""
+
+[[elements.claims]]
+relation = "composition"
+subject = "composition.psalms-of-the-sons-of-korah"
+title = "The Psalms of the Sons of Korah"
+label = "between the days of Isaias and the return from exile"
+date = "between the days of Isaias and the return from exile"
+precision = "relative"
+disposition = "preferred"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["artifact.catholic-encyclopedia.volume-12.new-york-1911.newadvent-12533a-cb9d9a25"]
+
+[[elements.claims.reaches]]
+locus = "Ps.84.7"
+inherited = true
+scope = "Ps.41 Ps.42 Ps.43 Ps.44 Ps.45 Ps.46 Ps.47 Ps.48 Ps.83 Ps.84 Ps.86 Ps.87"
+
+[[elements.claims.reaches]]
+locus = "Ps.84.8"
+inherited = true
+scope = "Ps.41 Ps.42 Ps.43 Ps.44 Ps.45 Ps.46 Ps.47 Ps.48 Ps.83 Ps.84 Ps.86 Ps.87"
+
+[[elements.publication_claims]]
+relation = "composition"
+subject = "composition.psalms-of-the-sons-of-korah"
+title = "The Psalms of the Sons of Korah"
+label = "between the days of Isaias and the return from exile"
+date = "between the days of Isaias and the return from exile"
+precision = "relative"
+disposition = "preferred"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["artifact.catholic-encyclopedia.volume-12.new-york-1911.newadvent-12533a-cb9d9a25"]
+
+[[elements.publication_claims.reaches]]
+locus = "Ps.84.7"
+inherited = true
+scope = "Ps.41 Ps.42 Ps.43 Ps.44 Ps.45 Ps.46 Ps.47 Ps.48 Ps.83 Ps.84 Ps.86 Ps.87"
+
+[[elements.publication_claims.reaches]]
+locus = "Ps.84.8"
+inherited = true
+scope = "Ps.41 Ps.42 Ps.43 Ps.44 Ps.45 Ps.46 Ps.47 Ps.48 Ps.83 Ps.84 Ps.86 Ps.87"
+
+[[elements]]
+key = "secret"
+name = "Secret"
+refs = []
+loci = []
+status = ""
+reason = ""
+publication_status = ""
+publication_reason = ""
+
+[[elements]]
+key = "communion"
+name = "Communion"
+refs = ["Baruch 5:5", "Baruch 4:36"]
+loci = ["Bar.5.5", "Bar.4.36"]
+status = "composition-only"
+reason = ""
+publication_status = "composition-only"
+publication_reason = ""
+
+[[elements.claims]]
+relation = "final-formation"
+subject = "critical.book-of-baruch.final-formation"
+title = "The final formation of the Book of Baruch"
+label = "may have been edited into final form during the last two centuries B.C."
+date = "200 B.C. to 1 B.C."
+precision = "interval"
+disposition = "preferred"
+answerability = "answerable"
+basis_class = "catholic-critical"
+profile = "catholic-critical-v1"
+sources = ["passage.united-states-conference-of-catholic-bishops.new-american-bible-revised-edition.english-usccb-web-2026-09-04.baruch-introduction"]
+
+[[elements.claims.reaches]]
+locus = "Bar.4.36"
+inherited = true
+scope = "Bar"
+
+[[elements.claims.reaches]]
+locus = "Bar.5.5"
+inherited = true
+scope = "Bar"
+
+[[elements.publication_claims]]
+relation = "final-formation"
+subject = "critical.book-of-baruch.final-formation"
+title = "The final formation of the Book of Baruch"
+label = "may have been edited into final form during the last two centuries B.C."
+date = "200 B.C. to 1 B.C."
+precision = "interval"
+disposition = "preferred"
+answerability = "answerable"
+basis_class = "catholic-critical"
+profile = "catholic-critical-v1"
+sources = ["passage.united-states-conference-of-catholic-bishops.new-american-bible-revised-edition.english-usccb-web-2026-09-04.baruch-introduction"]
+
+[[elements.publication_claims.reaches]]
+locus = "Bar.4.36"
+inherited = true
+scope = "Bar"
+
+[[elements.publication_claims.reaches]]
+locus = "Bar.5.5"
+inherited = true
+scope = "Bar"
+
+[[elements]]
+key = "postcommunion"
+name = "Postcommunion"
+refs = []
+loci = []
+status = ""
+reason = ""
+publication_status = ""
+publication_reason = ""

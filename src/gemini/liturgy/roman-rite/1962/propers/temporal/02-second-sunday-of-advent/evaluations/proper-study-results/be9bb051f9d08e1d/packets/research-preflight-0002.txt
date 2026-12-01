@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v20
+WORKFLOW_DIGEST: 81d5ea24d5b46f918fcf703ca2c7f13dd9b7154fa34b674219fac23785449f64
+RUN_ID: be9bb051f9d08e1d
+COMMIT: 3837eac145d4b05e78f1285b52dc98ffa0309a6e
+STAGE: research-preflight
+ITERATION: 2
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"2026-12-06","proper":"liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent","provider":"gemini","research_handoff":"none"}
+DOCUMENT_ROOT: src/gemini/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"RES-013","location":"src/gemini/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/propers/verified.md (line 70) and research/scope.md (lines 36, 101)","problem":"Three minor metadata/phrasing inaccuracies were noted during verification: (1) propers/verified.md (line 70) cites tracked passage advent-sundays-a3 alone as the early Roman Hadrianum witness for the Advent II Collect body, whereas advent-sundays-a3.toml preserves only the heading 'DOMINICA SECUNDA.' (the Collect body is attested in tracked OCR pdf-text-layout-6ca97fd7 lines 7988-7992, which scope.md line 67 already cites alongside advent-sundays-a3); (2) research/scope.md section 5 (line 101) paraphrases Registered Doctors as 'eligible carrying authors when paired with a Father or canonized saint', whereas guidance/liturgy/propers-three-documents.md treats Doctors as canonized saints who carry without pairing (the pairing requirement applies to blessed; no interpretation's standing is affected since all three interpretations carry multiple registered Fathers); and (3) research/scope.md section 2.2 (line 36) lists Wilson 1894 Gelasian under Public domain without noting that the underlying Google Books scan PDF artifact internet-archive-pdf-006a38a3 is storage = 'remote' and rights_status = 'unresolved' (with the two bound passages serving as text-free locus records of the public-domain 1894 Oxford printing), and section 2.2 does not separately note that the 11 bound AAS 52 (1960) checked rubric passages carry rights_status = 'qualified-public-domain'.","required_result":"During the repair pass for RES-011 and RES-012, optionally tighten these three notes: add pdf-text-layout-6ca97fd7 alongside advent-sundays-a3 on propers/verified.md line 70, correct the doctor standing-rule description on research/scope.md line 101, and clarify the Wilson 1894 scan PDF and AAS 52 qualified-public-domain status in research/scope.md section 2.2.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

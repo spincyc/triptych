@@ -1,0 +1,40 @@
+% Shared monochrome print formatting for mechanically derived Gemini novena
+% daily-prayer companions. Signatures mirror scripts/web-shim.tex and
+% src/common/document-types/novena-v1/title-page/companion.tex.
+
+\newcommand{\recitationcompaniontitle}[4]{%
+  \hypersetup{pageanchor=false}%
+  \begin{titlepage}
+  \thispagestyle{empty}
+  \centering
+  \vspace*{0.12\textheight}
+  {\Huge\bfseries #1\par}
+  \vspace{0.7em}
+  {\Large\itshape #2\par}
+  \vspace{0.7em}
+  {\large Daily Prayer Book\par}
+  \vspace{1.2em}
+  \begin{minipage}{0.86\linewidth}
+  \centering\normalsize
+  Condensed recitation companion to \textit{#3}. The full guide governs the
+  calendar, Scripture, meditation, doctrinal limits, translation status, and
+  review state.
+  \end{minipage}
+  \vfill
+  {\small #4\par}
+  \end{titlepage}
+}
+
+\newcommand{\recitationcompanionnotice}[1]{%
+  \begin{studybox}{Use with the full guide}
+  Only the vocal order and complete received prayer texts appear here. Use
+  \textit{#1} for each day's Scripture reading, silence, meditation,
+  examination, concrete act, calendar rules, and notes. No prayer is abridged;
+  recurring prayers are printed once and named in the order below.
+  \end{studybox}%
+}
+
+\newcommand{\recitationday}[2]{%
+  \Needspace{20\baselineskip}%
+  \section{Day #1: #2}%
+}

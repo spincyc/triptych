@@ -1,0 +1,9 @@
+schema = 1
+record_type = "web-edition"
+document = "liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent"
+eligibility = "eligible"
+blocking_constructs = []
+reviewed = "2026-11-29"
+inspected = "2026-11-30"
+inspected_by = "gemini (proper-study v20 run be9bb051f9d08e1d, cold web-review iteration 0)"
+inspection = "Independent cold web-review (iteration 0, PASS, 0 findings) verified the full converted Markdown (124,993 bytes, 709 lines, 19,467 words; sha256:fc62f58e34691e2c6582148f83e976fa17bbe91222180b4b1bf9072db41b5f29) and its rendered HTML via scripts/_markdown_render.py, scripts/_web_reader_markup.py, release/public-alpha/assets/site.css, and src/web/browser/shared/publication-reader.css in headless Chromium screenshots and DOM checks at 1280px, 760px, and 500px widths against canonical TeX sources (main.tex, sections/01-09, generated/scriptural-date-location.tex, research/chronology-table.tex, research/chronology-annotations.tex, propers/verified.md) with primary-witness spot-checks in src/sources/works/; synthesis and homily companions remain converter-verified only."

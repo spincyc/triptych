@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v20
+WORKFLOW_DIGEST: 81d5ea24d5b46f918fcf703ca2c7f13dd9b7154fa34b674219fac23785449f64
+RUN_ID: 7793bf5ebc463027
+COMMIT: 41b1e98c319386a25321c4d85e67d59d817aacd6
+STAGE: study-preflight
+ITERATION: 2
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"2026-12-06","proper":"liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b","provider":"gpt","research_handoff":"none"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"STU-PSA-002","location":"sections/40-time-to-repent.tex:15, first sentence; compare sections/20-texts.tex:44 and the USCCB readings for 6 December 2026, Psalm 85:11","problem":"\u2018In the Sunday psalm\u2019 introduces the meeting and kiss as actions already completed. This is the tense Augustine expounds in \u00a79 and the tense found in Challoner. The U.S. congregation sings of actions still to come. Elsewhere the study teaches this distinction accurately, and the argument about justice and peace is intelligible in either tense.","required_result":"Identify the historical wording here, for example \u2018In the psalm Augustine is preaching on, mercy and truth have met, and justice and peace have kissed.\u2019 Alternatively open with the promised meeting in the U.S. strophe and then turn to Augustine.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

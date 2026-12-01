@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v20
+WORKFLOW_DIGEST: 81d5ea24d5b46f918fcf703ca2c7f13dd9b7154fa34b674219fac23785449f64
+RUN_ID: 573c2841e0ad0156
+COMMIT: 54efa3298667920f0a232c4ecc542e2b9e4b7f57
+STAGE: synthesis-preflight
+ITERATION: 3
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"2026-12-06","proper":"liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b","provider":"gemini","research_handoff":"none"}
+DOCUMENT_ROOT: src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"SYN-012","location":"src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/sections/synthesis/20-overview.tex:5","problem":"The Moral overview row writes 'Peter's \"dread aspect\" urges holy conduct (2 Pet. 3:10--12; Gregory, Homiliae in Hiezechihelem I.6)'. Direct inspection of St. Gregory the Great's Homiliae in Hiezechihelem Prophetam I.6 (PL 76, cols. 839-840, src/sources/works/gregory-the-great/homiliae-in-evangelia/editions/1878-latin-migne-pl76-garnier/artifacts/ia-djvu-text-13c0bbad/patrologiaecursu76mign_djvu.txt, lines 65591-65656) confirms that 'dread aspect' (horribilis aspectus) is Gregory's own characterization of Sacred Scripture (sacra eloquia) speaking through St. Peter's words, not a phrase quoted from 2 Peter itself (as 40-commentary.tex:46 already states accurately as 'Scripture's \"dread aspect\"').","required_result":"Clarify the wording at sections/synthesis/20-overview.tex:5 so 'dread aspect' is attributed to Gregory describing Scripture in 2 Pet. 3:10-12 rather than appearing to quote St. Peter \u2014 for example: 'Scripture's \"dread aspect\" in 2 Pet. 3:10--12 (Gregory, Homiliae in Hiezechihelem I.6) urges holy conduct'.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

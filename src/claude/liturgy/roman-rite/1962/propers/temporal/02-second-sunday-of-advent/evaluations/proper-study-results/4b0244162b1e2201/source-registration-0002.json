@@ -1,0 +1,122 @@
+{
+  "artifact_path": "src/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/research/source-dispositions.toml",
+  "checks": [
+    "sha256sum packet = c1cb86f87d6c8b60c7158dccedda3c2323873937c432bb15cf917754c6ba91dd (match)",
+    "every tracked payload behind bindings 1-81 re-hashed: all match (the Gregory EPUB sidecar behind binding 24 is not hydrated; its tracked extracted text matched)",
+    "tools/source-library fingerprint for every fingerprinted binding: all equal to the pins in source-bindings.toml and source-dispositions.toml",
+    "remote Bede transcription 116db0ca: research iteration 2 receipt re-hashed, full SHA-256 and 973,336 bytes match",
+    "PL 26 facsimile fetched whole from its registered source_url: SHA-256 0d889bd6856adae5240b240a56a3717f278d1abf5aad26b03c53fe686a0245e4 and 63,426,233 bytes match; PDF pp. 42-43 rendered with pdftoppm (200 and 300 dpi) and read",
+    "python3 scripts/_proper_study.py binding-digests: unchanged (no binding edited)",
+    "python3 scripts/_proper_study.py source-dispositions --mode source: pass",
+    "python3 scripts/_proper_study.py check --phase research --mode source --require-source-dispositions: pass",
+    "tools/source-library validate: valid (passage=12852, was 12840)",
+    "python3 scripts/_catena.py check: catena valid (fragments=2137, was 2125)",
+    "tools/tpt source-reader structure --strict: written to the default .scratch/browser-data-work/structure/sources (20186 files); --strict --check: current",
+    "make -k check-sources: every target passes except check-publication-inventories (this leaf not yet in claude-publications-v1.toml; owned by install-publication)"
+  ],
+  "deferred_or_rejected": {
+    "anthony-of-padua-sermon-advent-2 (69)": [
+      "original-language-text",
+      "passage-record",
+      "author-standing-row"
+    ],
+    "aquinas-super-mt-11-matt-11-2-10 (68)": [
+      "page-image-collation",
+      "verified-transcription",
+      "passage-record"
+    ],
+    "aquinas-super-ps-49-n1-3-ps-49-2-5 (50)": [
+      "passage-record",
+      "retained-text"
+    ],
+    "aquinas-super-rom-15-l1-rom-15-4-13 (49)": [
+      "passage-record",
+      "retained-text"
+    ],
+    "gueranger-liturgical-year-1-advent-2 (65, extents [])": [
+      "scripture-extent",
+      "page-image-collation",
+      "passage-record",
+      "harvest-alias-group"
+    ],
+    "gueranger-liturgical-year-1-p174-image (66, extents [])": [
+      "scripture-extent",
+      "passage-record",
+      "harvest-alias-group"
+    ],
+    "hilary-tract-ps-121-1-4 (55)": [
+      "page-image-collation",
+      "verified-transcription",
+      "retained-text",
+      "passage-record"
+    ],
+    "honorius-gemma-animae-4-100 (63, extents [])": [
+      "scripture-extent",
+      "retained-page-image",
+      "passage-record",
+      "harvest-alias-group"
+    ],
+    "pseudo-bede-in-mt-2-matt-11-2-6 (binding 70, rejected)": [
+      "dependent-copy",
+      "work-record",
+      "page-image-collation"
+    ],
+    "unchanged from iterations 0-1": "Bute lessons 5, 7, 8 (25-27); Chrysostom Hom. in Mt. 36 and 37 (28); Chrysostom Hom. in Rom. 27 context (29); Hilary In Mt. 11 (30); Ambrose In Luc. V (31); Jerome In Mt. II (32) and In Is. IV, IX, X (33); Bellarmine Ps 49 expl. 4 (38); Rupert, Sicard, Durandus, Schuster (41-44); criteria as in source-dispositions.toml"
+  },
+  "disposition": "PASS",
+  "iteration": 2,
+  "notes": "Bede admission follows the same edition's own precedent (luke-21-checked-cd9a5956 and passages luke-21-28/29/32/33, whose edges credit Gregory and Augustine). Ancestry passes the handoff check through derived_from, as for Cyril in iteration 1. The wording is the dated Corpus Corporum transcription's, copied mechanically; it was not collated with the PL 92 page images, which are a separate edition record. English: the Oxford Catena on Luke vol. III carries English of Bede on vv. 18, 19, 22 and 28, but it is held only as uncorrected OCR (1455eb5f) with no checked passage, so no english_versions link was made; the work's translation-absence row stands. Corrections recorded in scope.md 14.7: Bede on v. 18 is his own wording of Jerome's envy reading, and the PL 26 images were reopened for Jerome (iteration 2's evidence bound said they were not). The Jerome sentences used for the comparison were read on the page images and kept only in scratch. ADVISORY_FINDINGS RES-008, RES-009 and RES-010 were already cleared by research iteration 2; RES-008's 'binding and a disposition' is now an admission. interpretations.md, context.md, source-bindings.toml and src/sources/chronology/profile-contract-rereview-manifest.tsv were not touched. No sub-agents were used. Scratch: <worker-scratch>/workers/source-registration-2 (scripts/verify.py and verify.log; scripts/compare.py, build/jerome-pl26-check.txt and build/compare.log; scripts/gen.py and build/registered.json; dl/pl26.pdf with headers and the rendered pages; validate.log, source-reader.log, check-sources.log, check-sources-final.log, final-checks.log).",
+  "paths": [
+    "src/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/research/source-dispositions.toml",
+    "src/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/research/scope.md",
+    "src/sources/commentary/fragment-loci.yaml",
+    "src/sources/works/bede/in-lucae-evangelium-expositio/editions/latin-migne-corpus-corporum-web-2026-07-25/artifacts/luke-7-18-28-checked-f274b23c/artifact.toml",
+    "src/sources/works/bede/in-lucae-evangelium-expositio/editions/latin-migne-corpus-corporum-web-2026-07-25/artifacts/luke-7-18-28-checked-f274b23c/text.txt",
+    "src/sources/works/bede/in-lucae-evangelium-expositio/editions/latin-migne-corpus-corporum-web-2026-07-25/passages/luke-7-18.toml",
+    "src/sources/works/bede/in-lucae-evangelium-expositio/editions/latin-migne-corpus-corporum-web-2026-07-25/passages/luke-7-19.toml",
+    "src/sources/works/bede/in-lucae-evangelium-expositio/editions/latin-migne-corpus-corporum-web-2026-07-25/passages/luke-7-21.toml",
+    "src/sources/works/bede/in-lucae-evangelium-expositio/editions/latin-migne-corpus-corporum-web-2026-07-25/passages/luke-7-22.toml",
+    "src/sources/works/bede/in-lucae-evangelium-expositio/editions/latin-migne-corpus-corporum-web-2026-07-25/passages/luke-7-23.toml",
+    "src/sources/works/bede/in-lucae-evangelium-expositio/editions/latin-migne-corpus-corporum-web-2026-07-25/passages/luke-7-24a.toml",
+    "src/sources/works/bede/in-lucae-evangelium-expositio/editions/latin-migne-corpus-corporum-web-2026-07-25/passages/luke-7-24b.toml",
+    "src/sources/works/bede/in-lucae-evangelium-expositio/editions/latin-migne-corpus-corporum-web-2026-07-25/passages/luke-7-25.toml",
+    "src/sources/works/bede/in-lucae-evangelium-expositio/editions/latin-migne-corpus-corporum-web-2026-07-25/passages/luke-7-26.toml",
+    "src/sources/works/bede/in-lucae-evangelium-expositio/editions/latin-migne-corpus-corporum-web-2026-07-25/passages/luke-7-27.toml",
+    "src/sources/works/bede/in-lucae-evangelium-expositio/editions/latin-migne-corpus-corporum-web-2026-07-25/passages/luke-7-28a.toml",
+    "src/sources/works/bede/in-lucae-evangelium-expositio/editions/latin-migne-corpus-corporum-web-2026-07-25/passages/luke-7-28b.toml"
+  ],
+  "registered_sources": {
+    "canonical_edges": "12 rows appended to src/sources/commentary/fragment-loci.yaml: Luke 7:18; 7:19; 7:21; 7:22; 7:23; 7:24 (24a, 24b); 7:25; 7:26; 7:27; 7:28 (28a, 28b). Each has composition_date_unestablished, as the other Bede passages do. Each basis credits the words Bede takes over: Jerome, In Mt. II (PL 26 cols. 69-72, read on the page images of PDF pp. 42-43) on vv. 19 (46 of 46 words of the descent sentence in order; 16 of 27 of the signs sentence), 21 (26/26), 22 (42/42), 24a (24/26) and 28a (62/76). Gregory, Hom. in Ev. 6 (tracked Latin dc25dd69) on v. 23 from 'Visis enim' (74 of the span's 77 words in order) and on vv. 24b (99/102), 25 (107/120), 26 (32/35) and 27 (112/123). v. 18 and v. 28b are not traced.",
+    "disposition_counts": "88 rows: 12 admitted, 25 deferred, 1 rejected, 43 not-commentary, 7 lead",
+    "new_artifacts": [
+      "artifact.bede.in-lucae-evangelium-expositio.latin-migne-corpus-corporum-web-2026-07-25.luke-7-18-28-checked-f274b23c (checked-transcription, tracked, public-domain; derived_from ...wikisource-in-lucam-116db0ca; lines 664-686 of the remote transcription, the twelve lemma paragraphs on Luke 7:18-28, Migne column markers removed and nothing else changed, the transformation of the in-edition precedent luke-21-checked-cd9a5956, which the same script reproduces byte for byte; SHA-256 f274b23c9a164e3723ad95d120acfe4de8ef88a21789f85ce4c157c2920d4b54, 7,179 bytes, 12 lines)"
+    ],
+    "new_passages_admitted": [
+      "passage.bede.in-lucae-evangelium-expositio.latin-migne-corpus-corporum-web-2026-07-25.luke-7-18",
+      "passage.bede.in-lucae-evangelium-expositio.latin-migne-corpus-corporum-web-2026-07-25.luke-7-19",
+      "passage.bede.in-lucae-evangelium-expositio.latin-migne-corpus-corporum-web-2026-07-25.luke-7-21",
+      "passage.bede.in-lucae-evangelium-expositio.latin-migne-corpus-corporum-web-2026-07-25.luke-7-22",
+      "passage.bede.in-lucae-evangelium-expositio.latin-migne-corpus-corporum-web-2026-07-25.luke-7-23",
+      "passage.bede.in-lucae-evangelium-expositio.latin-migne-corpus-corporum-web-2026-07-25.luke-7-24a",
+      "passage.bede.in-lucae-evangelium-expositio.latin-migne-corpus-corporum-web-2026-07-25.luke-7-24b",
+      "passage.bede.in-lucae-evangelium-expositio.latin-migne-corpus-corporum-web-2026-07-25.luke-7-25",
+      "passage.bede.in-lucae-evangelium-expositio.latin-migne-corpus-corporum-web-2026-07-25.luke-7-26",
+      "passage.bede.in-lucae-evangelium-expositio.latin-migne-corpus-corporum-web-2026-07-25.luke-7-27",
+      "passage.bede.in-lucae-evangelium-expositio.latin-migne-corpus-corporum-web-2026-07-25.luke-7-28a",
+      "passage.bede.in-lucae-evangelium-expositio.latin-migne-corpus-corporum-web-2026-07-25.luke-7-28b"
+    ],
+    "new_work_or_edition_records": [],
+    "rows_newly_admitted": [
+      "bede-in-luc-2-luke-7-18-28 (binding 60; binding unchanged, its passages controlled through derived_from)"
+    ]
+  },
+  "shared_defects": [
+    "Unchanged from research/scope.md section 11, for their owners (Latin provenance ledger, station control, formulary-loci, the chronology tool's Introit reading, the Ps 49 Nativity binding, psalm-attribution rows, author-standing rows for Anthony of Padua and Alphonsus, the Anthony locus_pattern).",
+    "edition.bede.in-lucae-evangelium-expositio.latin-migne-corpus-corporum-web-2026-07-25 notes still say no PL 92 page image at these columns was reachable and that the located scan holds only Matthew and Mark. The complete 528-page PL 92 PDF is now registered under the separate 1862 edition (ia-pdf-832f5281). Correcting the note moves the fingerprint of every binding pinned through that edition, so it was left for its owner.",
+    "artifact ...wikisource-in-lucam-116db0ca is remote with the reason 'the retrieved bytes are not redistributed from this repository', which is a disposition rather than the particular reason guidance/sources.md asks for. Bounded checked derivatives (Luke 21, Luke 24:12 and now Luke 7:18-28) already retain parts of it as public-domain text. Left unchanged because its fingerprint is pinned by bindings in several leaves.",
+    "The exposition of Matthew that PL 92 prints under Bede's name has no work record; the containment entry for the PL 92 text layer (2681d6ae) lists its Matthew constituent as unresolved. No record read here establishes its author, so none was created.",
+    "python3 scripts/_proper_study.py check --phase research in print mode (full evidence) still needs the Gregory EPUB sidecar (binding 24) hydrated, as source registration 1 reported."
+  ],
+  "stage": "source-registration",
+  "summary": "Packet SHA-256 verified (c1cb86f8...). Re-verified all 81 bindings after research iteration 2: every tracked payload re-hashed and matched, every bound fingerprint recomputed and equal to its pin, the remote Bede text matched through research's receipt, and the PL 26 facsimile fetched whole again and matched. No binding changed. Admitted the deferred Bede row (binding 60) as 12 verified passages on a new tracked checked derivative of the Bede text, each with a canonical edge whose basis credits the words Bede takes from Jerome (checked on the PL 26 page images) and Gregory (checked against the tracked Latin). Added scope.md 14.7. All required checks pass except the expected check-publication-inventories."
+}

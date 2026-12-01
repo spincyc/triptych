@@ -1,0 +1,1193 @@
+# Reusable-source dispositions for this leaf's research bindings
+# (proper-study-source-dispositions-v1). One or more rows per binding in
+# research/source-bindings.toml, pinned to that binding's digest and to its
+# source's reviewed fingerprint. Written by the source-registration stage
+# (iteration 0) of proper-study run 4b0244162b1e2201 on 2026-11-29, for the 60
+# bindings the research stage wrote; no binding was added or changed. The research
+# stage (iteration 1) of the same run changed bindings 1, 32, 48, 49, 50, 55, 59 and 60
+# and added 61-69 (research/source-bindings.toml header); it re-pinned those rows'
+# digests and wrote the rows for the changed and added bindings. Every
+# tracked bound artifact was re-hashed against its registered record and matched;
+# every remote one was matched through the research or resolve-context receipt.
+# binding_sha256 values come from scripts/_proper_study.py binding-digests.
+# The source-registration stage (iteration 1) of the same run re-verified every
+# binding's evidence (tracked payloads re-hashed; remote and restricted ones
+# matched through the research and resolve-context receipts), changed no binding,
+# and admitted three deferred rows: augustine-en-ps-49-english and
+# augustine-en-ps-121-english (binding 35, new Coxe segments and passages) and
+# cyril-in-luc-sermons-37-38-luke-7 (binding 59, a plain-text derivative and two
+# sermon passages). research/scope.md section 14.5 records it.
+#
+# The research stage (iteration 2) of the same run changed binding 60 from a
+# work-level lead into the clean Bede In Lucam text it read, re-wrote that row
+# (now bede-in-luc-2-luke-7-18-28, deferred) and wrote the rows for the bindings it
+# added, 70-81: the Matthew exposition printed under Bede's name (rejected as a
+# copy of Jerome), the PL 92 text layer as a locator, the Catena on Luke 7:18-28 as
+# a lead map, and the replayable PL 105 searches for Amalarius (not-commentary
+# negatives). research/scope.md section 14.6 records it.
+#
+# The source-registration stage (iteration 2) of the same run re-verified every
+# binding's evidence again (tracked payloads re-hashed, every fingerprint
+# recomputed and current, the remote Bede text matched through research's
+# receipt), changed no binding, and admitted bede-in-luc-2-luke-7-18-28
+# (binding 60) as twelve passages on a tracked checked derivative of the Bede
+# text, each with a canonical edge whose basis credits the words Bede takes
+# from Jerome and Gregory. research/scope.md section 14.7 records it.
+#
+# The research stage (iteration 3) of the same run widened binding 31 (Ambrose,
+# In Luc. V.93-111, after reading V.109-111 on Luke 7:26-28) and re-wrote its row
+# (now ambrose-in-luc-5-93-111-luke-7, still deferred, extent Luke 7:19-28);
+# aligned binding 60's context with Bede's clause on Ps 67:21 at Luke 7:23 and
+# re-pinned that row, which is otherwise unchanged. No binding or row was
+# added. research/scope.md section 14.8 records it.
+#
+# The source-registration stage (iteration 3) of the same run re-verified every
+# binding's evidence (tracked payloads re-hashed; every fingerprint recomputed
+# and current), admitted ambrose-in-luc-5-93-111-luke-7 (binding 31) as nine
+# passages on a tracked checked derivative of the Ambrose text, each with a
+# canonical edge, and wrote the row for the binding it added, 82, the replayable
+# search of the Clementine Isaiah for 'salvandas' (a not-commentary negative over
+# a new text/plain representation of binding 12's verse text). research/scope.md
+# section 14.9 records it.
+#
+# The source-registration stage (iteration 0) registered, in the shared library,
+# 15 new verified passages with
+# canonical edges in src/sources/commentary/fragment-loci.yaml: Gregory's Homily
+# VI on Matt 11:2-10; Augustine's Latin En. in Ps. 49.4-5, 49.6, 49.12 and 84.8;
+# Bellarmine (O'Sullivan) on Ps 49:2, 49:3, 49:5, 84:7 and 121:1; and Chrysostom's
+# Homilies on Romans XXVII-XXVIII on Rom 15:4, 8, 9, 10-12 and 13, with the two
+# constituent-homily segments that control them (research/scope.md 14).
+#
+# admitted        the verified passage named has a canonical Scripture edge in
+#                 src/sources/commentary/fragment-loci.yaml
+# deferred        read and used here, but not yet an admissible Catena fragment;
+#                 missing_criteria says what is still needed
+# rejected        read, and refused as a witness for the reason given
+# not-commentary  liturgical text, Bible text, translation control, a locating
+#                 aid, a lead map, a negative search, a reference article or a
+#                 chronology source
+# lead            catalog-only; not read
+#
+# Scripture extents are the source's own reach in canonical Vulgate numbering,
+# never the appointment that led this study to it: Ambrose is anchored to
+# Luke 7:19-28, Jerome on the Epistle's quotation to Isa 11:10, the Breviary's
+# Jerome to Isa 11:1, and the liturgical commentators, who expound the Mass and
+# not a pericope, to no extent (scripture-extent).
+#
+# Missing criteria used below:
+#   passage-record            no passage record holds the excerpt
+#   page-image-collation      read on OCR or a transcription, not collated with
+#                             a page image
+#   verified-transcription    read on page images or damaged OCR, but no checked
+#                             transcription exists to carry the wording
+#   retained-page-image       the page read is in a remote scan only; no page
+#                             of it is retained in the library
+#   original-language-text    read in translation; the original was not read
+#                             or is not held
+#   edition-translator-credit the edition record names no translator, so the
+#                             Catena refuses a translation fragment from it
+#   work-record               the work read has no work record of its own, or
+#                             is held only inside a book that is not a declared
+#                             anthology of it
+#   harvest-alias-group       work-aliases.yaml has no harvest group for the
+#                             work, so a Catena row could not name a work_alias
+#   quoted-text-attribution   the block carries another author's words beside
+#                             the author's own; a fragment must bound and credit
+#                             them
+#   scripture-extent          no single Scripture extent is expounded
+#   retained-text             the bytes read are remote or restricted and not
+#                             redistributed, so no checked text can be kept
+#   dependent-copy            the block reproduces another held author's
+#                             exposition nearly word for word; the original, read
+#                             at its own locus, is the witness
+
+schema = 1
+contract = "proper-study-source-dispositions-v1"
+document = "liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent"
+numbering = "vulgate"
+
+
+[[sources]]
+id = "missale-1962-advent-2-text-control"
+binding_index = 1
+binding_sha256 = "0b0db279916fa3e144b37cc9ee2228908d9b47024b5d35d07e88cbaa60f850e3"
+source_id = "artifact.catholic-church.missale-romanum.vatican-typica-1962.cmaa-facsimile-pdf"
+source_fingerprint = "sha256:489586789f24da05ee18ba23686f134dd71e18c7a91bd4b22190fa922d10dd76"
+locus = "Dominica secunda Adventus, printed pp. 3-4 (PDF pp. 84-85), nos. 11-20; Rubricae generales p. XVIII (PDF p. 16), no. 111 a; Calendarium p. LII (PDF p. 54); S. Nicolai, p. 434 (PDF p. 515), nos. 1852-1857"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The 1962 typical edition is the liturgical text studied and its text control, not commentary on Scripture. Its rights are unresolved and it stays remote. The resolve-context receipt of the whole file was re-hashed here against its registered SHA-256 and byte length (82,815,941 bytes) and matched. The research stage (iteration 1) re-hashed it again and read the occurrence loci on the page images: on a I-class day no commemoration is admitted but one privileged (no. 111 a), and St Nicholas (6 December, III classis) is therefore omitted."
+
+[[sources]]
+id = "missale-1962-advent-2-orations-record"
+binding_index = 2
+binding_sha256 = "53c422c088e7099ee0583020aec566ba0bf296f7e06072cd3dae63c0265a2ebe"
+source_id = "passage.catholic-church.missale-romanum.vatican-typica-1962.temporal-advent-2-orations"
+source_fingerprint = "sha256:72502bee0c804dbdcf289e404970a0523a61b505c3fb9661d2346b7951cef775"
+locus = "Collect no. 12; Secret no. 18; Postcommunion no. 20"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The registered 1962 orations record, carried by the same remote facsimile (matched above); liturgical text, not commentary."
+
+[[sources]]
+id = "pustet-1862-advent-2-facsimile"
+binding_index = 3
+binding_sha256 = "8b23d9d78b914371c90e29f6fb254bb2222b222e821d47e5fa109af292b29ec9"
+source_id = "artifact.catholic-church.missale-romanum.pustet-ratisbon-1862.ia-facsimile-pdf-363d6fc3"
+source_fingerprint = "sha256:53cf8c027d0647a872a62d51ef6884807380f4b5050ae98f65506b3578ce4fd8"
+locus = "Dominica II. Adventus, printed pp. 4-5 (PDF pp. 90-91)"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The 1862 Ratisbon missal is the public-domain antecedent of nine elements and a comparison witness for the Offertory, not commentary. Remote (public domain, 102,880,787 bytes); the research receipt was re-hashed here and matched."
+
+[[sources]]
+id = "pustet-1862-advent-2-text-layer"
+binding_index = 4
+binding_sha256 = "e879df232b7f70f1722600911f80da651eafa72f225abf2d9b4e217bb2eaf473"
+source_id = "artifact.catholic-church.missale-romanum.pustet-ratisbon-1862.missale-romanum-1862-text-f34bc7cf"
+source_fingerprint = "sha256:efd4426beabe5385be4e5df4542255c488fe460dee069ab999231255702d5b0f"
+locus = "lines 13515-13679, Dominica II. Adventus"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The tracked text layer of the same Pustet volume (hash recomputed and matched here), a locating aid for the page images; not commentary."
+
+[[sources]]
+id = "mame-1922-advent-2-facsimile"
+binding_index = 5
+binding_sha256 = "4becc003e5e697ace6f784fe0842d0576a8070152faaa0d01456e7a9a50c4466"
+source_id = "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ia-scan-pdf-9873693a"
+source_fingerprint = "sha256:11fde86ecd5f8addfdc68c4cb278118f703a47704b35a8e5b415b311400fc070"
+locus = "Dominica II Adventus, printed pp. 4-6 (PDF pp. 118-120)"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The 1922 Tours missal is the public-domain antecedent of all ten elements and the sole antecedent of the Offertory's conversus; liturgical text, not commentary. Remote (public domain, 51,720,493 bytes); the research receipt was re-hashed here and matched."
+
+[[sources]]
+id = "missale-1604-offertory-text-layer"
+binding_index = 6
+binding_sha256 = "fad3337d7120508cccd11a9086762494547500460c044fe2461a48c841590bfd"
+source_id = "artifact.catholic-church.missale-romanum.vatican-typica-1604.missale-romanum-1604-text-6d12feef"
+source_fingerprint = "sha256:85c11b5a5cc329885db8a51b7d4fb065a6a1b4a3ce1733dc29b1bdc52e0ae915"
+locus = "line 10374, Offertory of the second Sunday of Advent"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Tracked text layer of the 1604 Vatican missal (hash recomputed and matched here), read for the Offertory's convertens only; liturgical text, not commentary."
+
+[[sources]]
+id = "missale-1570-offertory-text-layer"
+binding_index = 7
+binding_sha256 = "97490f7dff79d0785e857d6d80d6686e2ce3247d8295d95e72577cdbd6c2cb77"
+source_id = "artifact.catholic-church.missale-romanum.venice-1570.missale-romanum-1570-text-563f4dd2"
+source_fingerprint = "sha256:e76b722596e6d4f31cf9ec2c7d4af5d34cbac1377e03b6926b67866f545a32d4"
+locus = "lines 6999-7003, Offertory of the second Sunday of Advent"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Tracked text layer of the 1570 Venice missal (hash recomputed and matched here), read for the Offertory's convertens only; liturgical text, not commentary."
+
+[[sources]]
+id = "missale-1889-offertory-ocr"
+binding_index = 8
+binding_sha256 = "91832b9cc02e215a4dc3a78a712c17db08d85a49127308ddb1eff4b3b97cd236"
+source_id = "artifact.catholic-church.missale-romanum.1889-tournai-desclee-leo-xiii-recognitum.ia-djvu-ocr-715f57fd"
+source_fingerprint = "sha256:1e2fa64e68288f89f1e52927076ec6f28c9bbf68e9feabcb6ed4ba4235d194ce"
+locus = "lines 11192-11193, Offertory of the second Sunday of Advent"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Tracked OCR of the 1889 Tournai missal (hash recomputed and matched here), read for the Offertory's convertens only; liturgical text, not commentary."
+
+[[sources]]
+id = "lasance-1945-advent-2-english"
+binding_index = 9
+binding_sha256 = "f5a2a00bf6c3760307469b3722b03abaaf1f47a15335afbc0743141911fc5e04"
+source_id = "artifact.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.internet-archive-facsimile-pdf-6cf3c3d0"
+source_fingerprint = "sha256:376ca4e5db5bd3291c6c11b085c73dafdd1a09a8a7af523652257183cc25d645"
+locus = "Second Sunday of Advent, printed pp. 106-109 (PDF pp. 107-110)"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Lasance's New Roman Missal controls the English of the proper; translation control, not commentary. Remote (unresolved rights, 75,268,976 bytes); the research receipt was re-hashed here and matched."
+
+[[sources]]
+id = "lefebvre-1925-advent-2-english"
+binding_index = 10
+binding_sha256 = "1d7b2f9b0248046be7b46aa035f309dbde29054eab65eedbc427895bd2d9cff1"
+source_id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.ccwatershed-scan-pdf"
+source_fingerprint = "sha256:8cd0bc719a2140fb1905a72b6aed4dd077d4b8807512340fb8087ab517fb9e4b"
+locus = "Mass Populus Sion, printed p. 339 (PDF p. 373)"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Lefebvre's Daily Missal controls the Collect's English; translation control, not commentary. Remote (unresolved rights, 46,410,818 bytes); the research receipt was re-hashed here and matched."
+
+[[sources]]
+id = "lefebvre-1925-advent-2-collect-record"
+binding_index = 11
+binding_sha256 = "fe2bbac29ee90e86e80b3626b841a26e937317d3c505d1ca76bc157de02249a0"
+source_id = "passage.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.resume-orations-reader-completion-20261026-next17-publish-advent-2--main--collect--all--1"
+source_fingerprint = "sha256:85e01046b46b7ca6569db1149ae4ff1166e8dc7229377d7fefc5cfc938eed999"
+locus = "advent-2/collect"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The translations ledger's tracked Collect passage (hash recomputed and matched here); liturgical English, not commentary."
+
+[[sources]]
+id = "vulgate-clementina-isaias"
+binding_index = 12
+binding_sha256 = "e8a35730383fdeb8bd1687baf1008c8349cb40b7b1bb21bf71a37de48bd8dc80"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-27-isaias-0eb1c68d"
+source_fingerprint = "sha256:c8ebe298666fd689c0132d046e7f8fa2dfd6c20878929f328179eceec44e8ef5"
+locus = "Isa 30:19, 29, 30; 11:10"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Clementine Vulgate verse text (hash recomputed and matched here), the Bible text compared with the Missal's forms; not commentary."
+
+[[sources]]
+id = "vulgate-clementina-psalms"
+binding_index = 13
+binding_sha256 = "9439c840ee5ef8cc5da5aaffe1f07a23a6a7ac374dd50464c6ce0549e5f8c85a"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-21-psalms-d20e21f8"
+source_fingerprint = "sha256:1481d71b5253d2bf9644408f82c40a7cd90fce2191d6586d9fa24b0f62d49130"
+locus = "Ps 49:1-5; 79:1-4; 84:5-8; 121:1"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Clementine Vulgate verse text (hash recomputed and matched here), the Bible text compared with the Missal's forms; not commentary."
+
+[[sources]]
+id = "vulgate-clementina-romans"
+binding_index = 14
+binding_sha256 = "954935bfc330fdcf43a6606f7039e8ab488c04089b27741fe07ad9b1db8552e4"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-52-romans-b5092f0e"
+source_fingerprint = "sha256:ea1ee4fa64e6aba7f80af9f1c6ef053bdfaaed70f99b318dbe7d10ed2db4b697"
+locus = "Rom 15:4-13"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Clementine Vulgate verse text (hash recomputed and matched here), the Bible text compared with the Missal's forms; not commentary."
+
+[[sources]]
+id = "vulgate-clementina-matthew"
+binding_index = 15
+binding_sha256 = "82aa59e2f81b7947ed4646beec2541c83e528da1e19a28d6ad7af2a96e7a3f7d"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-47-matthew-2d02758d"
+source_fingerprint = "sha256:da1db83ff564af32d9e8dab7773456aa467a354ded799029638be74368323843"
+locus = "Matt 11:2-10"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Clementine Vulgate verse text (hash recomputed and matched here), the Bible text compared with the Missal's forms; not commentary."
+
+[[sources]]
+id = "vulgate-clementina-baruch"
+binding_index = 16
+binding_sha256 = "788851e27c44399873e54db9e414fa20156879a86ba6873c1f9bb93307e13cf8"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-30-baruch-97262d58"
+source_fingerprint = "sha256:6a36235533263a567ac2fd0246f3ecb787151ea1055ecf5305291da9f135f71c"
+locus = "Bar 4:36; 5:5"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Clementine Vulgate verse text (hash recomputed and matched here), the Bible text compared with the Missal's forms; not commentary."
+
+[[sources]]
+id = "douay-isaias"
+binding_index = 17
+binding_sha256 = "2a32312b0cdb99dd3e4ca1f7990e1e6935ba9adfb2422ca99d3d912e737695e5"
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-27-isaias-7c9a1228"
+source_fingerprint = "sha256:41639d5457be3a0a6446fe59d3c59c7561aacfef7bc43089f650a7353452bbf8"
+locus = "Isa 30:1-33; 11:1-12"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Douay-Rheims (Challoner) verse text (hash recomputed and matched here), Bible text and English control; not commentary."
+
+[[sources]]
+id = "douay-psalms"
+binding_index = 18
+binding_sha256 = "36d0c9707d2efcac9db317e62b49457f54af36bd8a1442d3c53849590996b607"
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-21-psalms-578f023d"
+source_fingerprint = "sha256:04b581584ed78f861cef34251b2da71ddc94429cd7228ea8cc6585a2aa4a5a41"
+locus = "Ps 49, 79, 84, 121"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Douay-Rheims (Challoner) verse text (hash recomputed and matched here), Bible text and English control; not commentary."
+
+[[sources]]
+id = "douay-romans"
+binding_index = 19
+binding_sha256 = "ead86a89e6c1e5e2de938f01dc842b5c5327eab738532e8fd27332c3cbcd8a17"
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-52-romans-4d45c497"
+source_fingerprint = "sha256:1b6036a02c7bcc743d143f4f4e17bb6927cb1f4d8dfff9115aeb3250cf287c64"
+locus = "Rom 14:1-15:13"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Douay-Rheims (Challoner) verse text (hash recomputed and matched here), Bible text and English control; not commentary."
+
+[[sources]]
+id = "douay-matthew"
+binding_index = 20
+binding_sha256 = "8eb7ba6561ebadf47dcdd81024e410709e77a0cc995847025675a7eed6a537c8"
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-47-matthew-dd0ba183"
+source_fingerprint = "sha256:ed47ecb092ecb6256fb84450e8ad39d0debf2efe6c65442199a76a7fb1a8b98b"
+locus = "Matt 10:40-11:19"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Douay-Rheims (Challoner) verse text (hash recomputed and matched here), Bible text and English control; not commentary."
+
+[[sources]]
+id = "douay-baruch"
+binding_index = 21
+binding_sha256 = "39caaf42da8fe70270b4090ade232485543313c01d305d2421bceec727ffb05d"
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-30-baruch-a4b30a6f"
+source_fingerprint = "sha256:2a323e59a8601e5f1b4b53c3f3eaff859d4a4da95208242932541c7518e5b223"
+locus = "Bar 4:30-5:9"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Douay-Rheims (Challoner) verse text (hash recomputed and matched here), Bible text and English control; not commentary."
+
+[[sources]]
+id = "douay-luke"
+binding_index = 22
+binding_sha256 = "7555deceefd416b259ed32cbf6cb7ac964e2284f1a2e513c5e9f4afe25f7dec7"
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-49-luke-d8269c33"
+source_fingerprint = "sha256:b6acab91674d3bbe04726da30c835175a133104d3db53fcf3f8e45b1d5b4ba6e"
+locus = "Luke 7:11-35"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Douay-Rheims (Challoner) verse text (hash recomputed and matched here), Bible text and English control; not commentary."
+
+[[sources]]
+id = "douay-psalm-numbering"
+binding_index = 23
+binding_sha256 = "bb0959e840d1b8596cd93d2aa48f1fb2554de8d0faad50de62429f157e5207cc"
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.psalm-numbering-ee3c7757"
+source_fingerprint = "sha256:c3702f219d6641eb66186bd7d3d557375aec2843467d0d54aabe3397ec7e8fb7"
+locus = "Ps 49:2, 79:2, 84:7, 121:1"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The project-created psalm-numbering table (hash recomputed and matched here), a numbering aid; not commentary."
+
+[[sources]]
+id = "gregory-hom-ev-6-matthew-11"
+binding_index = 24
+binding_sha256 = "dc428808f606cefd520edeb526b617733699fed881ec3d119237248e3de7fe84"
+source_id = "artifact.gregory-the-great.homiliae-in-evangelia.wikisource-web-2026-09-17.complete-extracted-text-dc25dd69"
+source_fingerprint = "sha256:dd03fd6ff09944af5ba01e741418ae3278e9bc68a08acb4d0cd4538129984eea"
+locus = "Homiliae in Evangelia 6.1-6, physical lines 66-74 (page markers 67 and 70 excluded)"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Reread here whole (hash recomputed and matched here), with its heading, inscription and printed lection Matt 11:2-10 (lines 62-65): the descent question and the scandal of the death (§1), the reed (§2), soft garments (§§3-4), more than a prophet and angelus = nuntius (§5), every hearer an angel (§6). Registered by this stage as a new verified passage copied mechanically from whole raw lines, with its canonical edge on Matt 11:2-10 in fragment-loci.yaml. Its composition year is left unestablished (the collection c. 590-592; no year for this sermon). The Bute Breviary English of part of §1 (bindings 26-27) is not yet linked as its English version."
+passage_ids = ["passage.gregory-the-great.homiliae-in-evangelia.wikisource-web-2026-09-17.6.1-6-matthew-11"]
+
+[[sources]]
+id = "bute-breviary-advent-2-lesson-5-jerome"
+binding_index = 25
+binding_sha256 = "3318b7e9bd9bff04303aa31257f29515aaa0c8a35e963e03fc4125c1cdd7dd2c"
+source_id = "passage.catholic-church.breviarium-romanum.blackwood-bute-winter-1908.advent-primer-advent-2-mattins-lesson-5"
+source_fingerprint = "sha256:c44f8d16449e11355073fc7599f422fedb63f45ca8c7df8bf17e36d3badc0683"
+locus = "Breviary, Second Sunday of Advent, Matins lesson 5 (Jerome, In Is. IV on Isa 11:1); printed p. 228"
+relationship = "analogue"
+disposition = "deferred"
+reason = "Reread here (hash recomputed and matched here): Jerome reads the rod out of the root of Jesse as the Virgin Mary and the flower as the Redeemer, citing Isa 7:14 and Cant 2:1. It expounds Isa 11:1, the chapter whose v. 10 Rom 15:12 quotes, and is anchored there. Not admitted: the Breviary record is not under Jerome's work and the Breviary is not a declared anthology of it; the Bute breviary edition names no translator, so the Catena would refuse it as a translation; no passage of Jerome's In Isaiam holds this excerpt."
+missing_criteria = ["work-record", "edition-translator-credit", "passage-record"]
+scripture_extents = [{ token = "Is", first_chapter = 11, first_verse = 1, last_chapter = 11, last_verse = 1 }]
+
+[[sources]]
+id = "bute-breviary-advent-2-lesson-7-gregory"
+binding_index = 26
+binding_sha256 = "312bb81a96dc214aa8f28fd515b5cf140c51ca867ce841b7afa540162bd6e697"
+source_id = "passage.catholic-church.breviarium-romanum.blackwood-bute-winter-1908.advent-primer-advent-2-mattins-lesson-7"
+source_fingerprint = "sha256:9648a7f763f62f1bb7ff3e580e568167c8728514aeef2ff01abb15408ca06c61"
+locus = "Breviary, Second Sunday of Advent, Matins lesson 7 (Gregory, Hom. in Ev. 6.1, printed as the 10th homily); printed p. 229"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "Reread here (hash recomputed and matched here): after the Gospel's opening (Matt 11:2-3), the lesson gives Gregory's sentences on the signs that should have caused wonder and the unbelievers' stumbling at the cross (1 Cor 1:23), from §1 of the homily admitted at binding 24. Not admitted: the Breviary record is not under Gregory's work; the Bute breviary edition names no translator; no passage of Gregory's 1908-bute-winter edition holds this English, which is the route that would let it stand as the admitted Latin's English version without hanging one text twice."
+missing_criteria = ["work-record", "edition-translator-credit", "passage-record"]
+scripture_extents = [{ token = "Matt", first_chapter = 11, first_verse = 5, last_chapter = 11, last_verse = 6 }]
+
+[[sources]]
+id = "bute-breviary-advent-2-lesson-8-gregory"
+binding_index = 27
+binding_sha256 = "0b682a3b1afb3a6169791b04c20d6173628660ae871832d688e1177d28492fb3"
+source_id = "passage.catholic-church.breviarium-romanum.blackwood-bute-winter-1908.advent-primer-advent-2-mattins-lesson-8"
+source_fingerprint = "sha256:34bb891f9f2c2f6b783698e3c224c07c63f688468872f4ba5b6b6e5560a4190c"
+locus = "Breviary, Second Sunday of Advent, Matins lesson 8 (Gregory, homily continued); printed p. 229"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "Reread here (hash recomputed and matched here): Gregory on 'blessed is he whosoever shall not be offended in me' as the humbling of the death, the close of §1. Same gaps as lesson 7."
+missing_criteria = ["work-record", "edition-translator-credit", "passage-record"]
+scripture_extents = [{ token = "Matt", first_chapter = 11, first_verse = 6, last_chapter = 11, last_verse = 6 }]
+
+[[sources]]
+id = "chrysostom-hom-mt-36-matt-11-2-6"
+binding_index = 28
+binding_sha256 = "6e27be7f4e5eaa4401fbf2e7dff84c508684c0d25fa59a47c1b636ac519864e1"
+source_id = "artifact.nicene-and-post-nicene-fathers.series-1-volume-10.ccel-web-2026-09-17.ccel-text-adb8f1c9"
+source_fingerprint = "sha256:0209917237dc0599614ab5b3a70d1563de63045007c4a8d4eb7776dd6ec37992"
+locus = "Homiliae in Matthaeum 36.2-3 on Matt 11:2-6, physical lines 22531-22818 (NPNF I.10, CCEL)"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "Reread here (hash recomputed and matched here): Homily XXXVI, headed Matt. XI. 1, on John's question: John asks for his jealous disciples; Chrysostom refutes both the view that John did not know Christ would die (citing Isa 53, Isa 11:10, Ps 2, 21, 68) and the view that he asked so as to preach to the dead. Not admitted: the controlling CCEL edition names no translator, so the Catena refuses a translation fragment from it; no passage record; the Greek (PG 57, held only as OCR) was not read."
+missing_criteria = ["edition-translator-credit", "passage-record", "original-language-text"]
+scripture_extents = [{ token = "Matt", first_chapter = 11, first_verse = 2, last_chapter = 11, last_verse = 6 }]
+
+[[sources]]
+id = "chrysostom-hom-mt-37-matt-11-7-9"
+binding_index = 28
+binding_sha256 = "6e27be7f4e5eaa4401fbf2e7dff84c508684c0d25fa59a47c1b636ac519864e1"
+source_id = "artifact.nicene-and-post-nicene-fathers.series-1-volume-10.ccel-web-2026-09-17.ccel-text-adb8f1c9"
+source_fingerprint = "sha256:0209917237dc0599614ab5b3a70d1563de63045007c4a8d4eb7776dd6ec37992"
+locus = "Homiliae in Matthaeum 37.1-2 on Matt 11:7-9, physical lines 23011-23138 (NPNF I.10, CCEL)"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "Reread here: Homily XXXVII, headed Matt. XI. 7-9: Christ corrects the crowd's suspicion that John had wavered; John was not fickle by nature nor softened by luxury, as his garb, the desert and the prison show; greater than a prophet by nearness to the one who came. Same gaps as the row above."
+missing_criteria = ["edition-translator-credit", "passage-record", "original-language-text"]
+scripture_extents = [{ token = "Matt", first_chapter = 11, first_verse = 7, last_chapter = 11, last_verse = 9 }]
+
+[[sources]]
+id = "chrysostom-hom-rom-27-28-rom-15"
+binding_index = 29
+binding_sha256 = "581b81a9209d8b0ec4de0bfcc208f76370d1cf140332c91add621a743615c872"
+source_id = "artifact.nicene-and-post-nicene-fathers.series-1-volume-11.ccel-web-2026-09-17.ccel-text-8bdb50c6"
+source_fingerprint = "sha256:7d98baa780dd6a78202b5e9f7bd92f641eae103c1a9e2deb89f324578bc47cab"
+locus = "Homiliae in epistulam ad Romanos 27 on Rom 15:4 and 28 on Rom 15:8-13 (NPNF I.11, CCEL)"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Reread here (hash recomputed and matched here). Registered by this stage as two constituent-homily segments (XXVII, XXVIII) and five verified passages, each from the explicit NPNF lemma to the line before the next lemma, copied mechanically from whole stripped lines, with canonical edges: Rom 15:4 (patience and hope from the Scriptures), 15:8 (minister of the circumcision, the promises to the fathers), 15:9 (the Gentiles saved by mercy alone, most bound to glorify God), 15:10-12 (the quotations unite both and humble both) and 15:13 (the Spirit's abundance with our part). The last ends with the sentence on Saul; the moral exhortation that follows on the same line is excluded. Morris and Simcox are credited by the historical constituent. Composition year unestablished (Antioch argued, no year)."
+passage_ids = ["passage.john-chrysostom.homilies-on-romans.ccel-web-2026-09-17.27.rom-15.4", "passage.john-chrysostom.homilies-on-romans.ccel-web-2026-09-17.28.rom-15.8", "passage.john-chrysostom.homilies-on-romans.ccel-web-2026-09-17.28.rom-15.9", "passage.john-chrysostom.homilies-on-romans.ccel-web-2026-09-17.28.rom-15.10-12", "passage.john-chrysostom.homilies-on-romans.ccel-web-2026-09-17.28.rom-15.13"]
+
+[[sources]]
+id = "chrysostom-hom-rom-27-context"
+binding_index = 29
+binding_sha256 = "581b81a9209d8b0ec4de0bfcc208f76370d1cf140332c91add621a743615c872"
+source_id = "artifact.nicene-and-post-nicene-fathers.series-1-volume-11.ccel-web-2026-09-17.ccel-text-8bdb50c6"
+source_fingerprint = "sha256:7d98baa780dd6a78202b5e9f7bd92f641eae103c1a9e2deb89f324578bc47cab"
+locus = "Homiliae in epistulam ad Romanos 27 on Rom 16:25-27 (printed as 14:25-27) and 15:1-3, 5-7"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "Read by research as the context of v. 4 (the whole of Homily XXVII, lines 48198-48573; hash recomputed and matched here): the doxology Rom 16:25-27, which this printing sets after 14:23, and the lemmata Ver. 2, 3, 5, 6 and 7 on bearing the weak. No claim of this leaf rests on them, and this stage registered only the v. 4 unit. Not admitted: no passage record holds these units."
+missing_criteria = ["passage-record"]
+scripture_extents = [{ token = "Rom", first_chapter = 15, first_verse = 1, last_chapter = 15, last_verse = 3 }, { token = "Rom", first_chapter = 15, first_verse = 5, last_chapter = 15, last_verse = 7 }, { token = "Rom", first_chapter = 16, first_verse = 25, last_chapter = 16, last_verse = 27 }]
+
+[[sources]]
+id = "hilary-in-mt-11-pl9-ocr"
+binding_index = 30
+binding_sha256 = "ad0181b39ba5aa5ff74da46d9df14cbbc5e87e70c204bcd7febd683225d78ec8"
+source_id = "artifact.jacques-paul-migne.patrologia-latina-volume-9.1844-paris.ia-djvu-text-db389fea"
+source_fingerprint = "sha256:1ffb9ec5d69f6ca5e9957af74962f6045bdead5118c600449e3c1fce55bee5bd"
+locus = "Commentarius in Matthaeum, cap. XI, PL 9 cols. 978-980, physical lines 77493-77640 (OCR)"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "Reread here (hash recomputed and matched here): under CAPUT XI Hilary denies that John is ignorant; imprisoned, he is the figure of the bound Law; non suae, sed discipulorum ignorantiae consulit; v. 6 foretells the scandal of the cross; the reed and the soft garments. The two-column OCR is interleaved and damaged, so a reading turning on a letter is not claimed. Not admitted: Hilary's In Matthaeum has no work record of its own and is held only inside the PL 9 volume (source-containment inventory); no checked transcription or passage record; not collated with a page image; no English is held."
+missing_criteria = ["work-record", "verified-transcription", "page-image-collation", "passage-record"]
+scripture_extents = [{ token = "Matt", first_chapter = 11, first_verse = 2, last_chapter = 11, last_verse = 8 }]
+
+[[sources]]
+id = "ambrose-in-luc-5-93-111-luke-7"
+binding_index = 31
+binding_sha256 = "4ecdec8d0e56f6e0a71a7fffb0da8c6df379804356c1ee087e03baf88c929f76"
+source_id = "artifact.ambrose.expositio-evangelii-secundum-lucam.latin-migne-wikisource-book-5.wikisource-book-5-fde2303a"
+source_fingerprint = "sha256:c2006d04da072c4dc606413e5328a3048b3f97d28e8b04c19278bcb743ebc4b4"
+locus = "Expositio in Lucam V.93-111, physical lines 77-98 (lemmata Vers. 19 to Vers. 28; line 98 runs on from V.111 to V.117, on Matt. 11:12, which is not part of this locus)"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Reread in the research stage (iteration 3; hash recomputed and matched): under the printing's lemmata (Vers. 19.) at line 75 to (Vers. 28.) at line 96, Ambrose finds the simple sense insufficient and reads John as a figure of the Law sending to Christ for its fullness (95), the two disciples as the two peoples (96), the nonnulli who say John doubted pietate, not fide (98), the cross a scandal even to the elect (102), the reed made a pen (104-106) and soft garments as soft acts (107-108). Under (Vers. 26.) at line 93, V.109 (line 95): the Lord proposes John for our imitation, who prepared the Lord's way not only by the order of birth and as messenger of faith but praecursu quodam gloriosae passionis; more than a prophet as the end of the prophets, who foretold, saw and baptized Christ. V.110-111 (lines 95 and 98) are on v. 28: greatest among those born of woman, not of a virgin; less than the angels; V.111 then turns to Matt. 11:12. Until iteration 3 this row stopped at V.108 and Luke 7:25. It expounds Luke 7:19-28, the parallel of the appointed Gospel. Admitted by the source-registration stage (iteration 3), following the same work's precedent for Book X (luke-21-checked-8b4463fd, Migne via Corpus Corporum on Wikisource) and the Bede derivative of iteration 2: a tracked checked derivative of these bytes (luke-7-19-28-checked-e0f6644a, derived_from this artifact, 13,695 bytes) holds the exposition paragraphs at lines 77-98 one per line, line 95 divided at section 110 and line 98 kept only to the end of the first part of section 111 ('ut angelis scires esse cedendum'), with Migne's column markers and the section labels removed and nothing else changed. It controls nine verified passages, each with a canonical edge: sections 93-99 on Luke 7:19-21; 100-101 on 7:22; 102 on 7:23; 103-106 on 7:24; 107 on 7:24-25; 108 on 7:25; 109 on 7:26-27; 110 on 7:28; 111 (first part) on 7:28. The extents follow the printing's lemmata, except that 109 and 110, under one lemma, are divided by their own references to verses 27 and 28, as the Oxford Catena on Luke places them. The derivative retains only the ancient Latin of the Migne expression and no site matter. The wording is that of this dated web state, copied mechanically; it was not collated with a page image of PL 15 or with Schenkl's CSEL text, as for the precedents, and no reading turning on a single word of Ambrose is claimed. Composition date not established, as for the work's other Migne passages. The rest of section 111 and sections 112-117 (Matt. 11:12) are not part of this locus. English: the Oxford Catena on Luke gives Ambrose on vv. 27-28 (sections 109-110) in English, but only as uncorrected OCR (1455eb5f) with no checked passage, so no english_versions link was made; the work's translation-absence row stands."
+passage_ids = [
+  "passage.ambrose.expositio-evangelii-secundum-lucam.latin-migne-wikisource-book-5.luke-7-19-21",
+  "passage.ambrose.expositio-evangelii-secundum-lucam.latin-migne-wikisource-book-5.luke-7-22",
+  "passage.ambrose.expositio-evangelii-secundum-lucam.latin-migne-wikisource-book-5.luke-7-23",
+  "passage.ambrose.expositio-evangelii-secundum-lucam.latin-migne-wikisource-book-5.luke-7-24",
+  "passage.ambrose.expositio-evangelii-secundum-lucam.latin-migne-wikisource-book-5.luke-7-24-25",
+  "passage.ambrose.expositio-evangelii-secundum-lucam.latin-migne-wikisource-book-5.luke-7-25",
+  "passage.ambrose.expositio-evangelii-secundum-lucam.latin-migne-wikisource-book-5.luke-7-26-27",
+  "passage.ambrose.expositio-evangelii-secundum-lucam.latin-migne-wikisource-book-5.luke-7-28a",
+  "passage.ambrose.expositio-evangelii-secundum-lucam.latin-migne-wikisource-book-5.luke-7-28b",
+]
+
+[[sources]]
+id = "jerome-in-mt-2-pl26-matt-11-2-10"
+binding_index = 32
+binding_sha256 = "3ecdf6d99bc82c8d8f67d0d6f60b321d35e2e4d42c544423c7a199061d7caa34"
+source_id = "artifact.jacques-paul-migne.patrologia-latina-volume-26.paris-1845.internet-archive-google-pdf-0d889bd6"
+source_fingerprint = "sha256:1095d1f783cd68bdc017e71a2df9c85944875aa2184fa80ee60de0475e13b7df"
+locus = "Commentariorum in Matthaeum II on Matt 11:2-10, PL 26 cols. 69-72 (PDF pp. 42-43)"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "Read by research on the page image of the registered remote public-domain scan; its receipt (63,426,233 bytes) was re-hashed here and matched. Jerome: John asks not as one ignorant, as the Saviour asked where Lazarus lay; he sends disciples so that they may see and believe; tu es qui venturus es asks whether he should announce Christ to the dead; v. 6 strikes at the messengers. The research stage (iteration 1) re-hashed the same receipt and read PDF p. 43 (cols. 71-72) on vv. 7-10: the crowd thought John doubted; the reed; the austere life that shuns kings' courts; more than a prophet because he pointed Christ out with his finger and baptized him; angel by office, not by nature. Not admitted: no checked transcription and no passage record; the page read is in a remote scan only."
+missing_criteria = ["verified-transcription", "passage-record", "retained-page-image"]
+scripture_extents = [{ token = "Matt", first_chapter = 11, first_verse = 2, last_chapter = 11, last_verse = 10 }]
+
+[[sources]]
+id = "jerome-in-is-4-pl24-isa-11-10"
+binding_index = 33
+binding_sha256 = "bdf8715a970549258cb4d2cc3b0e20b493a5e1e07194c3bf33ba0b7f2a2baca6"
+source_id = "artifact.jacques-paul-migne.patrologia-latina-volume-24.paris-1865.internet-archive-pdf-e55e8bd2"
+source_fingerprint = "sha256:c6fb33bd194ee93902e3c4fa9109a1ee8938e91070b51ef6794d8a119a51a682"
+locus = "Commentariorum in Isaiam IV on Isa 11:10, PL 24 cols. 151-152 (PDF p. 80)"
+relationship = "analogue"
+disposition = "deferred"
+reason = "Read by research on the page image of the registered remote public-domain scan; its receipt (67,109,688 bytes) was re-hashed here and matched. Jerome sets the LXX form that Rom 15:12 quotes beside the Hebrew's erit sepulcrum ejus gloriosum, read as the glorious death. He expounds Isa 11:10, the verse the Epistle quotes, and is anchored there. Not admitted: no checked transcription and no passage record; the page read is in a remote scan only."
+missing_criteria = ["verified-transcription", "passage-record", "retained-page-image"]
+scripture_extents = [{ token = "Is", first_chapter = 11, first_verse = 10, last_chapter = 11, last_verse = 10 }]
+
+[[sources]]
+id = "jerome-in-is-9-pl24-isa-30-19"
+binding_index = 33
+binding_sha256 = "bdf8715a970549258cb4d2cc3b0e20b493a5e1e07194c3bf33ba0b7f2a2baca6"
+source_id = "artifact.jacques-paul-migne.patrologia-latina-volume-24.paris-1865.internet-archive-pdf-e55e8bd2"
+source_fingerprint = "sha256:c6fb33bd194ee93902e3c4fa9109a1ee8938e91070b51ef6794d8a119a51a682"
+locus = "Commentariorum in Isaiam IX on Isa 30:19, PL 24 col. 357 (PDF p. 183)"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "Read by research on the page image (receipt matched above): the Jews refer the promise to the time of Cyrus; Jerome refers what exceeds that time to Christ's coming, and the people freed by the passion dwells in Sion and Jerusalem, the Church. Isa 30:19 is the source of the Introit's opening. Same gaps as the row above."
+missing_criteria = ["verified-transcription", "passage-record", "retained-page-image"]
+scripture_extents = [{ token = "Is", first_chapter = 30, first_verse = 19, last_chapter = 30, last_verse = 19 }]
+
+[[sources]]
+id = "jerome-in-is-10-pl24-isa-30-27-30"
+binding_index = 33
+binding_sha256 = "bdf8715a970549258cb4d2cc3b0e20b493a5e1e07194c3bf33ba0b7f2a2baca6"
+source_id = "artifact.jacques-paul-migne.patrologia-latina-volume-24.paris-1865.internet-archive-pdf-e55e8bd2"
+source_fingerprint = "sha256:c6fb33bd194ee93902e3c4fa9109a1ee8938e91070b51ef6794d8a119a51a682"
+locus = "Commentariorum in Isaiam X on Isa 30:27-30, PL 24 cols. 363-366 (PDF pp. 186-187)"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "Read by research on the page images (receipt matched above): the name of the Lord comes from afar, ut quem in humilitate contempsimus, in majestate timeamus, citing Deus manifeste veniet (Ps 49:3); the song and gladness of heart of v. 29; the voice of the Lord heard at the time of retribution (v. 30). Same gaps as the rows above."
+missing_criteria = ["verified-transcription", "passage-record", "retained-page-image"]
+scripture_extents = [{ token = "Is", first_chapter = 30, first_verse = 27, last_chapter = 30, last_verse = 30 }]
+
+[[sources]]
+id = "pl24-ocr-locating-aid"
+binding_index = 34
+binding_sha256 = "1f0a98e7b5ad3214c52bcf3895fa646fd6b35dde8ddd49e6501589b1b9c91fcb"
+source_id = "artifact.jacques-paul-migne.patrologia-latina-volume-24.paris-1865.ia-djvu-ocr-7be28ebd"
+source_fingerprint = "sha256:80a89a5452671287575c7cc8f44008906ff16cbcc370048c23fe2db70bff2284"
+locus = "PL 24 OCR at cols. 151-152, 357, 364-366"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The tracked OCR of PL 24 (hash recomputed and matched here), too damaged to quote and used only to locate the columns read on the facsimile images; not used as commentary."
+
+[[sources]]
+id = "augustine-en-ps-79-english"
+binding_index = 35
+binding_sha256 = "0ca2634fc6899cf4304d0236850f0a009c7d00aa439f391df16e3e5791faa46b"
+source_id = "artifact.augustine.enarrationes-in-psalmos.english-npnf8-ccel-web-2026-09-05.ccel-npnf108-text-d6841950"
+source_fingerprint = "sha256:0a8fd6a45c963c52d5c8d09497820cfb88e5bf59d3a86a8a573856782e822f37"
+locus = "NPNF I.8 Psalm LXXX (Vulgate 79) 1-2 (Coxe)"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Reread here (hash recomputed and matched here): §1, the song of the Lord's Advent and of his vineyard, sung by Asaph; §2, he is invoked to come, and Joseph is the sheep. Both are already held as the verified passages psalm-79-coxe-1 (Ps 79:1) and psalm-79-coxe-2 (Ps 79:2-3), each with its canonical edge. Augustine's Latin of this psalm was not read."
+passage_ids = ["passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-79-coxe-1", "passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-79-coxe-2"]
+
+[[sources]]
+id = "augustine-en-ps-49-english"
+binding_index = 35
+binding_sha256 = "0ca2634fc6899cf4304d0236850f0a009c7d00aa439f391df16e3e5791faa46b"
+source_id = "artifact.augustine.enarrationes-in-psalmos.english-npnf8-ccel-web-2026-09-05.ccel-npnf108-text-d6841950"
+source_fingerprint = "sha256:0a8fd6a45c963c52d5c8d09497820cfb88e5bf59d3a86a8a573856782e822f37"
+locus = "NPNF I.8 Psalm L (Vulgate 49) 4-6, 12 (Coxe), physical lines 18698-18802 and 18995-19011"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Admitted by source registration (iteration 1), after the tracked text's hash and size were recomputed and matched. Segment psalm-l (lines 18588-19787) now bounds Coxe's Psalm L, and sections 4-5 (Sion and Luke 24:47; the hidden coming), 6 (the manifest coming) and 12 (the angels gathering; those who set his covenant above sacrifices) are verified passages, copied from whole raw lines, with canonical edges Ps 49:2, 49:3 and 49:5. Each is linked as the English version of the Latin passage admitted at binding 36: sections 6 and 12 whole, sections 4-5 an excerpt, since Coxe abridges section 5 after the forty days."
+passage_ids = ["passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-49.4-5", "passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-49.6", "passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-49.12"]
+
+[[sources]]
+id = "augustine-en-ps-121-english"
+binding_index = 35
+binding_sha256 = "0ca2634fc6899cf4304d0236850f0a009c7d00aa439f391df16e3e5791faa46b"
+source_id = "artifact.augustine.enarrationes-in-psalmos.english-npnf8-ccel-web-2026-09-05.ccel-npnf108-text-d6841950"
+source_fingerprint = "sha256:0a8fd6a45c963c52d5c8d09497820cfb88e5bf59d3a86a8a573856782e822f37"
+locus = "NPNF I.8 Psalm CXXII (Vulgate 121) 2-4 (Coxe), physical lines 60246-60316"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Admitted by source registration (iteration 1), after the tracked text's hash and size were recomputed and matched. Segment psalm-cxxii (lines 60234-60539) now bounds Coxe's Psalm CXXII, and sections 2 (the title and v. 1: the eternal Jerusalem, our sighing in pilgrimage, the companions who summon us), 3 (v. 2: Jerusalem our Mother, not the earthly shadow) and 4 (v. 3: the city building of living stones on Christ) are verified passages with canonical edges Ps 121:1, 121:2 and 121:3. Their composition date is recorded as not established: the Augustinus.it table (refetched and matched) gives Zarb's 412 against La Bonnardiere's 406. Augustine's Latin of this enarratio is held only in the PL 37 facsimile (work.jacques-paul-migne.patrologia-latina-volume-37, remote PDF afe6878f, Psalms 80-150 by the containment inventory) and was not read in this run, so no Latin passage is linked; that is not an admission criterion for the English."
+passage_ids = ["passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-121.2", "passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-121.3", "passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-121.4"]
+
+[[sources]]
+id = "augustine-en-ps-49-latin"
+binding_index = 36
+binding_sha256 = "3d6a8fb3ae19a6a147375d0b2c103e93191be16800f2bd19e06056fa17726d92"
+source_id = "artifact.augustine.enarrationes-in-psalmos.2026-10-23-latin-migne-wikisource.wikisource-part-5-latin"
+source_fingerprint = "sha256:16edefecc15179a8acb9a613c6fb0db5f298a8940ffbd524b3a8a1029bd0ee2c"
+locus = "Enarratio in Psalmum XLIX 4-6, 12, physical line 73"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Reread here (hash recomputed and matched here). Registered by this stage as three verified passages, each an exact substring of the one-line Psalm 49 enarratio from its section number to the next, with canonical edges: 49.4-5 on Ps 49:2 (sections 4-5 stand under the printing's [vers. 2.] heading; Ex Sion with Luke 24:47; the hidden coming), 49.6 on Ps 49:3 (Qui venit occultus, veniet manifestus) and 49.12 on Ps 49:5 (qui disponunt testamentum ejus super sacrificia). Dated 412 from the Psalms 45-49 row of the Augustinus.it chronology (Zarb, Lent 412), reacquired here whole and matched to its registered SHA-256."
+passage_ids = ["passage.augustine.enarrationes-in-psalmos.2026-10-23-latin-migne-wikisource.49.4-5", "passage.augustine.enarrationes-in-psalmos.2026-10-23-latin-migne-wikisource.49.6", "passage.augustine.enarrationes-in-psalmos.2026-10-23-latin-migne-wikisource.49.12"]
+
+[[sources]]
+id = "augustine-en-ps-84-latin"
+binding_index = 37
+binding_sha256 = "df5e32986c1629b49ee2ed9e0e0a97be89a239505c5e838f87cc31361c11f316"
+source_id = "artifact.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.wikisource-part-9-latin-text"
+source_fingerprint = "sha256:4ec924c6b55bfe5458a51ad4efa23e437507b846582d1d62cca86f8d68cc730d"
+locus = "Enarratio in Psalmum LXXXIV 8-9, physical lines 82-83"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Reread here (hash recomputed and matched here). §9 (Ps 84:8, salutare tuum = Christum tuum) was already a verified passage with its edge. This stage registered §8 (Ps 84:7, Deus, tu convertens vivificabis nos: God gives the conversion itself) as a new verified passage copied from the whole raw line 82, with its edge and Coxe's English §6 linked as an excerpt English version. Augustine's convertens is not the 1962 Offertory's conversus (research/scope.md 7.2). Composition year unestablished (Zarb: post 410)."
+passage_ids = ["passage.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.84-8", "passage.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.84-9"]
+
+[[sources]]
+id = "bellarmine-psalms-49-84-121"
+binding_index = 38
+binding_sha256 = "0166a27b275d5612002ec42064292c9a71533291ade553456ba2a168ff3f1dbf"
+source_id = "artifact.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.historical-text-357551e1"
+source_fingerprint = "sha256:85b019a495120f1320c91743bdd127eef0ccb54126e0247bcb0298f9fb7c3344"
+locus = "Explanatio in Psalmos, O'Sullivan English: Ps 49 expl. 2, 3, 5 (lines 1821, 1823, 1827); Ps 84 expl. 6 (line 3003); Ps 121 expl. 1 (line 4541)"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Reread here (hash recomputed and matched here). Registered by this stage as five verified passages, each one whole physical line, with canonical edges: Ps 49:2 (Sion, Luke 24:47), 49:3 (the second, manifest coming), 49:5 (the angels gather the saints), 84:7 (Thou wilt turn, by laying aside thy anger) and 121:1 (the return from captivity and Christ's happier message). O'Sullivan's abridged 1866 English; no Latin of the work is held. On Ps 49 Bellarmine follows Augustine's sequence without naming him (research/scope.md 8.6)."
+passage_ids = ["passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-49-verse-2", "passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-49-verse-3", "passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-49-verse-5", "passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-84-verse-7", "passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-121-verse-1"]
+
+[[sources]]
+id = "bellarmine-psalm-49-expl-4-context"
+binding_index = 38
+binding_sha256 = "0166a27b275d5612002ec42064292c9a71533291ade553456ba2a168ff3f1dbf"
+source_id = "artifact.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.historical-text-357551e1"
+source_fingerprint = "sha256:85b019a495120f1320c91743bdd127eef0ccb54126e0247bcb0298f9fb7c3344"
+locus = "Explanatio in Psalmos, O'Sullivan English, Ps 49 expl. 4 (line 1825)"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "Read by research within explanations 2-5 as context: the gathering of heaven and earth to judge his people (Ps 49:4). No claim of this leaf rests on it. Not admitted: no passage record holds it."
+missing_criteria = ["passage-record"]
+scripture_extents = [{ token = "Ps", first_chapter = 49, first_verse = 4, last_chapter = 49, last_verse = 4 }]
+
+[[sources]]
+id = "bellarmine-psalm-79-verses-2-4"
+binding_index = 39
+binding_sha256 = "e7b39ba6125f06af45140e66a48448d6f921aaaa30bb3d08e77d0d868188a34f"
+source_id = "passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-79-verses-2-4"
+source_fingerprint = "sha256:c8dd33737cc3e0c5e04b0e7faf222bb8bc48c5a7882d635af198efe6db88859c"
+locus = "Psalm 79, explanations 1-3"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The verified passage bound by research (hash recomputed and matched here); its canonical edge on Ps 79:2-4 exists."
+passage_ids = ["passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-79-verses-2-4"]
+
+[[sources]]
+id = "bellarmine-psalm-84-verse-8"
+binding_index = 40
+binding_sha256 = "2be5bed8bb01c3b6684e1b9f41c45ebd4dc090db0def493729747c9f57df046f"
+source_id = "passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-84-verse-8"
+source_fingerprint = "sha256:0fd361933dd54fbebaeec4a1fefeb0875c15954abb49cd45afab6714bf92f5ab"
+locus = "Psalm 84, explanation 7"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The verified passage bound by research (hash recomputed and matched here); its canonical edge on Ps 84:8 exists."
+passage_ids = ["passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-84-verse-8"]
+
+[[sources]]
+id = "rupert-de-div-off-3-3"
+binding_index = 41
+binding_sha256 = "01ebd21da3837ac0061bc4e4fba31d141a886dad66b3536f31996d83963d793b"
+source_id = "artifact.rupert-of-deutz.de-divinis-officiis.latin-migne-pl-170.ia-djvu-ocr-2e2ca850"
+source_fingerprint = "sha256:7ec56124e31762f147f8aed197516894e92dc2d5ec7de99bcc91a9f11d1a98d3"
+locus = "De divinis officiis III.3, De Dominica secunda (PL 170 OCR, lines 3893-4016)"
+relationship = "liturgical-commentary"
+disposition = "deferred"
+reason = "Reread here (hash recomputed and matched here): Rupert's chapter on the second Sunday quotes the Introit, the Collect Excita, the Epistle, the Gradual, the Offertory (as convertens), the Communion and the Postcommunion, and grounds the office's second-coming sense in his Gospel, Luke 21. He expounds the Mass, not a pericope, so no single Scripture extent is his. Not admitted: OCR not collated with page images; no passage record; no harvest group for De divinis officiis."
+missing_criteria = ["scripture-extent", "page-image-collation", "passage-record", "harvest-alias-group"]
+scripture_extents = []
+
+[[sources]]
+id = "sicard-mitrale-5-2-advent-2"
+binding_index = 42
+binding_sha256 = "21c386f43205497a9dc926476d7040707b6ce3a5b245cf915f32075b776810fb"
+source_id = "artifact.sicard-of-cremona.mitrale.latin-migne-pl-213.ia-djvu-ocr-ea9fd813"
+source_fingerprint = "sha256:f7ef227833c6454f7bea588021ba7c000d14f6dc1220746e710f6f3d8a19f761"
+locus = "Mitrale V.2, Dominica secunda de Adventu (PL 213 OCR, lines 15166-15262)"
+relationship = "liturgical-commentary"
+disposition = "deferred"
+reason = "Reread here (hash recomputed and matched here): Sicard reproduces Rupert (the station sentence, the Postcommunion's phrase) and adds that some churches read Cum audisset Joannes (line 15262). Same gaps as Rupert; his borrowed matter is not bounded."
+missing_criteria = ["scripture-extent", "page-image-collation", "passage-record", "harvest-alias-group", "quoted-text-attribution"]
+scripture_extents = []
+
+[[sources]]
+id = "durandus-rationale-6-advent-2"
+binding_index = 43
+binding_sha256 = "c67ed64c07e9a7f289595c1e45c1a9291b05071599ee37f3aa3a8b05c4db5963"
+source_id = "artifact.william-durandus.rationale-divinorum-officiorum.1612-lyon-tomus-secundus.ia-djvu-ocr-b9b266dd"
+source_fingerprint = "sha256:5be12620687e1829e19de144d3c79009d8b9dce221c126174799a60e3facbb4a"
+locus = "Rationale VI, second Sunday of Advent (1612 OCR, lines 1183-1266)"
+relationship = "liturgical-commentary"
+disposition = "deferred"
+reason = "Reread here (hash recomputed and matched here): Durandus assigns each element to the first or second coming and divides the Gradual; his Gospel is Luke 21, and his sentence on Matt 11 (line 1255) is Sicard's. Same gaps as Sicard."
+missing_criteria = ["scripture-extent", "page-image-collation", "passage-record", "harvest-alias-group", "quoted-text-attribution"]
+scripture_extents = []
+
+[[sources]]
+id = "schuster-sacramentary-1-advent-2-text"
+binding_index = 44
+binding_sha256 = "23479c0bd2a5d752fdc73e82d364667b1f548b53e4f3aad302efe532f5bb2bcf"
+source_id = "artifact.ildefonso-schuster.the-sacramentary.1924-burns-oates-washbourne-volume-1-english.isidore-machine-text-e78f3515"
+source_fingerprint = "sha256:ba1999084cfbd51b025743c26d07fc6b441d12c5bdd506f9d5ce07c875628280"
+locus = "The Sacramentary I, Second Sunday of Advent, pp. 323-325 (Isidore machine text, lines 18227-18330)"
+relationship = "liturgical-commentary"
+disposition = "deferred"
+reason = "Reread here (hash recomputed and matched here): Schuster describes each element of the Mass, from the station and the Introit to the Communion; his Postcommunion description fits another prayer (research/scope.md 8.5). Not admitted: the machine text was not collated with a page image; no passage record; no harvest group for The Sacramentary; no single Scripture extent is expounded."
+missing_criteria = ["scripture-extent", "page-image-collation", "passage-record", "harvest-alias-group"]
+scripture_extents = []
+
+[[sources]]
+id = "catholic-encyclopedia-jesus-christ-article"
+binding_index = 45
+binding_sha256 = "336e5cb06d3c61c3499909869bd6e9a64fa0c5cfe9e20ae00fbc7cc51d3544f4"
+source_id = "artifact.catholic-encyclopedia.volume-8.new-york-1910.newadvent-08377a-f81e2c23-article-text"
+source_fingerprint = "sha256:fe5c1682bc9df4a6ffe2e0a61f7ac28267f049a6ffef975b9a78bc795774f656"
+locus = "Maas, Jesus Christ, III.B.3, the third journey"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Reference article (hash recomputed and matched here) for the chronology event; not commentary."
+
+[[sources]]
+id = "catholic-encyclopedia-8-facsimile-p380"
+binding_index = 46
+binding_sha256 = "f376be87f6fc3b152d52cedbc715ff32ddab5a07df301d5a3893a4ab97b4fffb"
+source_id = "artifact.catholic-encyclopedia.volume-8.new-york-1910.ia-facsimile-pdf-ac62a7ca"
+source_fingerprint = "sha256:608610c16f284cd06c5f437c4a2ce18c84a359d25435498b1c0350c508e38e74"
+locus = "printed p. 380 = PDF p. 432"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The facsimile page of Maas's sentence; the research receipt (135,877,116 bytes) was re-hashed here and matched; a reference article, not commentary."
+
+[[sources]]
+id = "maas-journeys-three-five-passage"
+binding_index = 47
+binding_sha256 = "bd52bfc021d20ef26f1b922a1f898463127439d0d5d9b35c8b026964d66b3c78"
+source_id = "passage.catholic-encyclopedia.volume-8.new-york-1910.maas-journeys-three-five"
+source_fingerprint = "sha256:8e714d5f9db2e08f54da02b78a55723bf92afcbc30370a1d564e5a055158c41b"
+locus = "III.B.3, printed pp. 378 and 380"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The registered passage the chronology event cites (hash recomputed and matched here); not commentary."
+
+[[sources]]
+id = "catena-aurea-matt-11-2-6-lead-map"
+binding_index = 48
+binding_sha256 = "b87f49f2fbd0c557359884fd09a8dbb460cb16540790d3c137498526db066510"
+source_id = "passage.thomas-aquinas.catena-aurea-in-matthaeum.1842-english-oxford-ccel.11-02-06"
+source_fingerprint = "sha256:1eb4d7d81ddbd8e6acf31400a714edd31c1e4dc88c61334dde203a710ccb61f0"
+locus = "Catena aurea in Matthaeum on Matt 11:2-6 (Oxford English, 1842)"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Read by the research stage (iteration 1) as a lead map only, as the 1962 profile requires; the tracked artifact was re-hashed and matched. Each authority it names was checked at its own locus or recorded as not held (research/scope.md 3.2). Nothing is cited from the Catena, so it is a locating aid here, not a witness."
+
+
+[[sources]]
+id = "aquinas-super-rom-15-l1-rom-15-4-13"
+binding_index = 49
+binding_sha256 = "7bacf41a63de57ccfa31bd533300b390156e1425cb1772f45d72fe25015130d9"
+source_id = "artifact.thomas-aquinas.super-romanos.2026-11-22-corpus-thomisticum.chapters-12-16-1c3db878"
+source_fingerprint = "sha256:45760102c36687e07084712fb8d9f29daf6e5f10f078af15c4bc4f123374a57d"
+locus = "Super Rom. c. 15, lect. 1, paragraph [86228]"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "Fetched whole by the research stage (iteration 1) from the registered source_url and matched (220,864 bytes). Aquinas expounds Rom 15:4-13 verse by verse: Scripture written for our instruction (v. 4); Christ in person minister to the Jews for God's truth and the Gentiles received for mercy through his disciples, neither calling excluding the other attribute (vv. 8-9); four authorities (vv. 9-12); joy and peace as effects of charity (v. 13). Not admitted: the restricted web text is not retained and no passage record exists."
+missing_criteria = ["passage-record", "retained-text"]
+scripture_extents = [{ token = "Rom", first_chapter = 15, first_verse = 4, last_chapter = 15, last_verse = 13 }]
+
+
+[[sources]]
+id = "aquinas-super-ps-49-n1-3-ps-49-2-5"
+binding_index = 50
+binding_sha256 = "0c03af21b0afb10f17be5fa623e093635f601cc422f20180a8be204fa2fa53ee"
+source_id = "artifact.thomas-aquinas.super-psalmos.latin-corpusthomisticum-web-2026-07-28.cps41-html-7879ef13"
+source_fingerprint = "sha256:66f744004772a893ddc99e1fee0448e40bd7be7facf17846018a6edfdd0269e5"
+locus = "Super Psalmo 49, nn. 1-3, paragraphs [87271]-[87273]"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "Fetched whole by the research stage (iteration 1) from the registered source_url and matched (286,376 bytes). Aquinas on Ps 49:2-5: Sion where the apostles received the Spirit (v. 2); the first coming hidden in the infirmity of the humanity, the second manifest (v. 3); the angels' office of gathering the elect and several senses of super sacrificia (v. 5). Not admitted: the restricted web text is not retained and no passage record exists."
+missing_criteria = ["passage-record", "retained-text"]
+scripture_extents = [{ token = "Ps", first_chapter = 49, first_verse = 2, last_chapter = 49, last_verse = 5 }]
+
+
+[[sources]]
+id = "lead-aquinas-super-isaiam"
+binding_index = 51
+binding_sha256 = "a6384c800be45648cf4624532f25b53f229132166af10820953b65c2dc122d15"
+source_id = "work.thomas-aquinas.expositio-super-isaiam-ad-litteram"
+locus = "Aquinas on Isa 11 and 30"
+relationship = "lead"
+disposition = "lead"
+reason = "Catalog-only lead; not read by research or by this stage (research/scope.md 10). It supports no claim, and its reach at this passage is unverified."
+
+[[sources]]
+id = "lead-cassiodorus-expositio-psalmorum"
+binding_index = 52
+binding_sha256 = "28a5a6912e7f82d2299c0719299680c16bada20b166fcdffc1b65f6034ce6194"
+source_id = "work.cassiodorus.expositio-psalmorum"
+locus = "Cassiodorus on Pss 49, 79, 84 and 121"
+relationship = "lead"
+disposition = "lead"
+reason = "Catalog-only lead; not read by research or by this stage (research/scope.md 10). It supports no claim, and its reach at this passage is unverified."
+
+[[sources]]
+id = "lead-theodoret-in-psalmos"
+binding_index = 53
+binding_sha256 = "c873e2bc4fbdf0da851f1be2b858af3202b92523f6c56e7395408879a078e121"
+source_id = "work.theodoret-of-cyrus.interpretatio-in-psalmos"
+locus = "Theodoret on the four psalms"
+relationship = "lead"
+disposition = "lead"
+reason = "Catalog-only lead; not read by research or by this stage (research/scope.md 10). It supports no claim, and its reach at this passage is unverified."
+
+[[sources]]
+id = "lead-chrysostom-expositio-in-psalmos"
+binding_index = 54
+binding_sha256 = "bd377faaad29800c94d9326f7f3139b44e200437c866069ee13ffadb740a4647"
+source_id = "work.john-chrysostom.expositio-in-psalmos"
+locus = "Chrysostom's Expositiones in Psalmos on Ps 49 and 121"
+relationship = "lead"
+disposition = "lead"
+reason = "Catalog-only lead; not read by research or by this stage (research/scope.md 10). It supports no claim, and its reach at this passage is unverified."
+
+[[sources]]
+id = "hilary-tract-ps-121-1-4"
+binding_index = 55
+binding_sha256 = "3fdca40194002804894cbe96b3e2bc1c274584ab314a813122c3f8cfe17ff550"
+source_id = "artifact.hilary-of-poitiers.tractatus-super-psalmos.csel-22-zingerle-1891.ia-djvu-ocr-shilariiepiscopi22hilauoft"
+source_fingerprint = "sha256:270b160fa7bcdcdcc2553168c73f3cc4f1c72448c47c7ceb1e47a0942f69a540"
+locus = "Tractatus in Ps. CXXI, 1-4 (CSEL 22, printed pp. 570-572)"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "Fetched whole by the research stage (iteration 1) from the registered source_url and matched (2,729,218 bytes). Hilary expounds Ps 121:1-3: the house of the Lord to which we go is the free and heavenly Jerusalem, which is also Sion, built of living stones. Not admitted: uncorrected OCR not collated with a page image; no passage record. Source registration (iteration 1) adds that the OCR derivative is registered remote with its redistribution unresolved, so no checked text can be retained on it; a transcription checked against the printing's page image would be needed."
+missing_criteria = ["page-image-collation", "verified-transcription", "retained-text", "passage-record"]
+scripture_extents = [{ token = "Ps", first_chapter = 121, first_verse = 1, last_chapter = 121, last_verse = 3 }]
+
+
+[[sources]]
+id = "lead-athanasius-expositiones-in-psalmos"
+binding_index = 56
+binding_sha256 = "cd683daf754c3a83c81e967fd8a46105a61261ae5b876842e1aa68e0fcaf48a1"
+source_id = "work.athanasius-of-alexandria.expositiones-in-psalmos"
+locus = "Athanasius on Ps 79 and 84"
+relationship = "lead"
+disposition = "lead"
+reason = "Catalog-only lead; not read by research or by this stage (research/scope.md 10). It supports no claim, and its reach at this passage is unverified."
+
+[[sources]]
+id = "lead-cornelius-a-lapide-in-evangelia"
+binding_index = 57
+binding_sha256 = "a7a25293ab5279d6e6b8dd21ca070aee6953adecae0347a401575afab0cbf2fd"
+source_id = "work.cornelius-a-lapide.commentaria-in-quatuor-evangelia"
+locus = "Cornelius a Lapide on Matt. 11 and Luke 7"
+relationship = "lead"
+disposition = "lead"
+reason = "Catalog-only lead; not read by research or by this stage (research/scope.md 10). It supports no claim, and its reach at this passage is unverified."
+
+[[sources]]
+id = "lead-hugh-of-saint-cher-postilla"
+binding_index = 58
+binding_sha256 = "64c603a97b6418477ca718dc9d065dd97095faaa89d0bc44621f8a1703d1f04e"
+source_id = "work.hugh-of-saint-cher.postilla-in-totam-bibliam"
+locus = "Hugh of St Cher, the only held commentary on Bar 4:36 and 5:5 (restricted)"
+relationship = "lead"
+disposition = "lead"
+reason = "Catalog-only lead; not read by research or by this stage (research/scope.md 10). It supports no claim, and its reach at this passage is unverified."
+
+[[sources]]
+id = "cyril-in-luc-sermons-37-38-luke-7"
+binding_index = 59
+binding_sha256 = "a1ca69b7a185a0191df403d2453e32d16a4c3900e98b328bccc0c2668abb404c"
+source_id = "artifact.cyril-of-alexandria.commentary-on-luke.english-payne-smith-pearse-web-2026-09-05.cyril-on-luke-03-sermons-26-38-116f61ab"
+source_fingerprint = "sha256:c219531b0a4fd39b593a6bea6be233bebbdbb95133ae464021b0aa00fc60eaa5"
+locus = "Commentary on Luke, Sermons XXXVII (Luke 7:17-23) and XXXVIII (Luke 7:24-28), printed pp. 136-148"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Read by the research stage (iteration 1) in the tracked HTML, and read whole again by source registration (iteration 1) after the page's hash and size were recomputed and matched. Cyril expounds the Lucan parallel: John feigns ignorance so that his disciples may be convinced; the view that he asked whether Christ would come to Hades is to be rejected; v. 23, the Jews stumbled at the Word humbled to emptiness; the law's righteousness, of which John is the best, is beneath faith. Admitted as English translation: the page's quotation marks are HTML entities in its raw lines, so a pandoc 3.11 plain-text derivative of the whole page was registered beside it (cyril-on-luke-03-sermons-26-38-text-be244a10, derived_from the bound page, under the page's public-domain dedication), and both complete sermons are verified passages on it with canonical edges Luke 7:17-23 and 7:24-28. Their composition date is recorded as not established. The Greek and Syriac are not held; that is not an admission criterion for a translation."
+passage_ids = ["passage.cyril-of-alexandria.commentary-on-luke.english-payne-smith-pearse-web-2026-09-05.sermon-37", "passage.cyril-of-alexandria.commentary-on-luke.english-payne-smith-pearse-web-2026-09-05.sermon-38"]
+
+
+[[sources]]
+id = "bede-in-luc-2-luke-7-18-28"
+binding_index = 60
+binding_sha256 = "a2341250644e2d55d73fc1a49b63c255070ea464fa7f2caf013668e9d20e35cf"
+source_id = "artifact.bede.in-lucae-evangelium-expositio.latin-migne-corpus-corporum-web-2026-07-25.wikisource-in-lucam-116db0ca"
+source_fingerprint = "sha256:a8214a57556d9412ed34e019cedb24cfaeaa8a7160276453c7b23875c0214805"
+locus = "In Lucam II on Luke 7:18-28, PL 92 cols. 419A-421C (transcription lines 664-686)"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Read by the research stage (iteration 2) in the registered clean transcription, fetched whole and matched (973,336 bytes). Admitted by the source-registration stage (iteration 2), following the in-edition precedent of Bede on Luke 21: a tracked checked derivative of the same bytes (luke-7-18-28-checked-f274b23c, the twelve lemma paragraphs at lines 664-686, column markers removed, derived_from this artifact) controls twelve verified passages, one per lemma, each with a canonical edge at its own verse (Luke 7:18, 19, 21, 22, 23, 24 twice, 25, 26, 27, 28 twice). The derivative retains the ancient Latin of the Migne expression and no site matter, so retained-text is met. The wording is that of this dated edition, copied mechanically; it was not collated with the PL 92 page images, which belong to the separate 1862 edition record. Each edge's basis credits the words Bede takes over: Jerome, In Mt. II (read on the PL 26 page images, PDF pp. 42-43 of the hash-matched facsimile) on vv. 19, 21, 22, 24a and 28a; Gregory, Hom. in Ev. 6.1-6 (the tracked Latin dc25dd69) on v. 23 from Visis enim and on vv. 24b-27; v. 18 and v. 28b not traced. Composition date not established, as for the other Bede passages. The research stage (iteration 3) aligned binding 60's context with the clause Bede places on v. 23 between Jerome's rebuke of the messengers and Gregory's sentences (eidem Joanni quod quaerebat exponit, quia Deus salvos faciendi, et Domini exitus mortis, Ps 67:21), which is neither Jerome's nor Gregory's and is not traced, as the luke-7-23 edge already records; it re-pinned this row and changed nothing else in it."
+passage_ids = [
+  "passage.bede.in-lucae-evangelium-expositio.latin-migne-corpus-corporum-web-2026-07-25.luke-7-18",
+  "passage.bede.in-lucae-evangelium-expositio.latin-migne-corpus-corporum-web-2026-07-25.luke-7-19",
+  "passage.bede.in-lucae-evangelium-expositio.latin-migne-corpus-corporum-web-2026-07-25.luke-7-21",
+  "passage.bede.in-lucae-evangelium-expositio.latin-migne-corpus-corporum-web-2026-07-25.luke-7-22",
+  "passage.bede.in-lucae-evangelium-expositio.latin-migne-corpus-corporum-web-2026-07-25.luke-7-23",
+  "passage.bede.in-lucae-evangelium-expositio.latin-migne-corpus-corporum-web-2026-07-25.luke-7-24a",
+  "passage.bede.in-lucae-evangelium-expositio.latin-migne-corpus-corporum-web-2026-07-25.luke-7-24b",
+  "passage.bede.in-lucae-evangelium-expositio.latin-migne-corpus-corporum-web-2026-07-25.luke-7-25",
+  "passage.bede.in-lucae-evangelium-expositio.latin-migne-corpus-corporum-web-2026-07-25.luke-7-26",
+  "passage.bede.in-lucae-evangelium-expositio.latin-migne-corpus-corporum-web-2026-07-25.luke-7-27",
+  "passage.bede.in-lucae-evangelium-expositio.latin-migne-corpus-corporum-web-2026-07-25.luke-7-28a",
+  "passage.bede.in-lucae-evangelium-expositio.latin-migne-corpus-corporum-web-2026-07-25.luke-7-28b",
+]
+
+
+[[sources]]
+id = "fssp-ordo-2026-12-06"
+binding_index = 61
+binding_sha256 = "ba9d02d3986b5e7ed54b89737267df7752beeb5b0dd2c477d9736aebe5f5a5a8"
+source_id = "passage.fssp-france.ordo-du-mois.web-2026-11-29.2026-12-06"
+source_fingerprint = "sha256:42f5d6eb71169e47ddc1279c2c5d9f34973032df6b85bf9e6f2d77c01fa98448"
+locus = "December 2026; Sunday 6 December entry"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "A dated institutional Ordo entry: the occurrence chain's witness that 6 December 2026 is kept as the Second Sunday of Advent, I class, violet, with St Nicholas not named. Not commentary on Scripture. Registered metadata-only (restricted, rights unresolved); the resolve-context response was re-hashed and matched before it was read."
+
+
+[[sources]]
+id = "icrsp-ordo-2026-12-06"
+binding_index = 62
+binding_sha256 = "908e53cc4ad542fcf040bfcf0c45a7835057b7d899d96a67badbe366aa35e981"
+source_id = "passage.icrsp-france.ordo.web-2026-11-29.2026-12-06"
+source_fingerprint = "sha256:d3dfc110db15d6e7f01546a6f5a777714accc129c6cd25c6c7415c9e47214f4d"
+locus = "2026-12-06"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "A dated institutional Ordo entry: the occurrence chain's witness that 6 December 2026 is kept as the Second Sunday of Advent, I class, violet, Credo, Trinity Preface, no memorial. Not commentary on Scripture. Registered metadata-only (restricted, rights unresolved); the resolve-context response was re-hashed and matched before it was read."
+
+
+[[sources]]
+id = "honorius-gemma-animae-4-100"
+binding_index = 63
+binding_sha256 = "eb290f97614e4987128d5f07c526731de558c4bed4d1cab2913499ccc1862b2f"
+source_id = "artifact.honorius-augustodunensis.gemma-animae.1854-migne-pl-172.migne-facsimile-pdf-906be8c5"
+source_fingerprint = "sha256:bf5bb7ad8f19eef318d7c513f8ad396c399cced310150ced140257d16c5958a2"
+locus = "Gemma animae IV, cap. C, Dominica secunda in Adventu, PL 172 col. 728 (PDF p. 94)"
+relationship = "liturgical-commentary"
+disposition = "deferred"
+reason = "Fetched whole by the research stage (iteration 1) from the registered source_url and matched (10,347,580 bytes); the chapter was read on the page image. Honorius (ecclesiastical writer) expounds the Mass as the calling of the Gentiles, element by element, with Luke 21 as his Gospel and the Offertory printed conversus. He expounds the Mass, not a pericope, so no single Scripture extent is his. Not admitted: the host reserves rights in the facsimile, so no page image is retained; no passage record; no harvest group."
+missing_criteria = ["scripture-extent", "retained-page-image", "passage-record", "harvest-alias-group"]
+scripture_extents = []
+
+
+[[sources]]
+id = "honorius-gemma-animae-4-100-ocr"
+binding_index = 64
+binding_sha256 = "ec3503895ea8d635e84d38441e2a9e27a97ea4cf75e5fc83e450019ebdf156c8"
+source_id = "artifact.honorius-augustodunensis.gemma-animae.1895-garnier-migne-pl-172.ia-djvu-ocr-2ebfcb5f"
+source_fingerprint = "sha256:665511bc1fd8296ba8431c2e3e3717b6e29df4fa145e1b6706a78bf81dafd667"
+locus = "Gemma animae IV.100 (cap. C), physical lines 57446-57469"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Used only as a locating aid for Honorius's chapter (re-hashed and matched); every wording relied on was read on the page image, disposed under the facsimile row."
+
+
+[[sources]]
+id = "gueranger-liturgical-year-1-advent-2"
+binding_index = 65
+binding_sha256 = "4f6dc9f12b90851b78c684e21f69d06ef631654ac919079eb41018bd23b9f203"
+source_id = "artifact.prosper-gueranger.the-liturgical-year.english-duffy-1870-volume-1.ia-djvu-text-45b59caa"
+source_fingerprint = "sha256:1d8034d8c49335cfa0b95c6473da3bab76378c97bf83cf22648ab1410635864c"
+locus = "The Liturgical Year I (1870), The Second Sunday of Advent, printed pp. 165-175"
+relationship = "liturgical-commentary"
+disposition = "deferred"
+reason = "Read by the research stage (iteration 1) in the tracked text layer (re-hashed and matched). Gueranger (Servant of God) comments on every element of a Mass identical with the 1962 except the Offertory's convertens. He comments on the Mass, not a pericope, so no single Scripture extent is his. Not admitted: text layer not collated with page images beyond p. 174; no passage record; no harvest group."
+missing_criteria = ["scripture-extent", "page-image-collation", "passage-record", "harvest-alias-group"]
+scripture_extents = []
+
+
+[[sources]]
+id = "gueranger-liturgical-year-1-p174-image"
+binding_index = 66
+binding_sha256 = "5e13d7b2c415bcd628f1984a9574849d6f74eec597c5ff4621ecab05e6a07fb3"
+source_id = "artifact.prosper-gueranger.the-liturgical-year.english-duffy-1870-volume-1.ia-pdf-b1dac6bc"
+source_fingerprint = "sha256:da20f977d1d327a787b47a811a4913a4bdaa07e3a70a45a178d74eadf2add4bc"
+locus = "The Liturgical Year I (1870), printed p. 174 (PDF p. 190): Offertory, Secret, Communion"
+relationship = "liturgical-commentary"
+disposition = "deferred"
+reason = "Fetched whole by the research stage (iteration 1) from the registered source_url and matched (30,976,933 bytes); the page image confirms the Offertory printed Deus, tu convertens vivificabis nos and its English. A commentator's printing of the Mass, not a pericope; no single Scripture extent is his. Not admitted: no passage record; no harvest group."
+missing_criteria = ["scripture-extent", "passage-record", "harvest-alias-group"]
+scripture_extents = []
+
+
+[[sources]]
+id = "catena-aurea-matt-11-7-10-lead-map"
+binding_index = 67
+binding_sha256 = "4d4b84f99b0aa13860467c82c4c2c7f301e31fc592da63b7ad18aa8577762b39"
+source_id = "passage.thomas-aquinas.catena-aurea-in-matthaeum.1842-english-oxford-ccel.11-07-10"
+source_fingerprint = "sha256:9eb4fbcbc73b17fc072f13c871899b2d887f744e6ad3d5744d855d30d05ab982"
+locus = "Catena aurea in Matthaeum on Matt 11:7-10 (Oxford English, 1842)"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Read as a lead map only (re-hashed and matched); each authority it names was checked at its own locus or recorded as not held. Its Jerome on the desert and reed is Hilary's sentence, not Jerome's (research/scope.md 3.2). Nothing is cited from the Catena; it is a locating aid here."
+
+
+[[sources]]
+id = "aquinas-super-mt-11-matt-11-2-10"
+binding_index = 68
+binding_sha256 = "9a64164bb16f0d3c74e81c19e9fe2f7f9d58e45f8c9a38fd6a2a2290de396b2a"
+source_id = "artifact.thomas-aquinas.opera-editio-altera-veneta-tomus-3.venice-bettinelli-1745.ia-djvu-ocr-10aa155e"
+source_fingerprint = "sha256:9fcd48561f23ea12b2a7271b5cbcdeaee88f85652a5194fe6756bfb2b4aa558f"
+locus = "Super Matthaeum c. 11 on Matt 11:2-10, Venice 1745 tomus 3, physical lines 19529-19870"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "Read by the research stage (iteration 1) in the tracked text layer (re-hashed and matched). Aquinas expounds Matt 11:2-10, setting out Ambrose, Chrysostom and Gregory on why John asks and answering Chrysostom's objection to Gregory; v. 6 of those scandalized at sanctification by his own blood; vv. 7-10 of John's firmness, austerity and prophetic truth. Not admitted: uncorrected OCR with interleaved columns, not collated with page images; no passage record."
+missing_criteria = ["page-image-collation", "verified-transcription", "passage-record"]
+scripture_extents = [{ token = "Matt", first_chapter = 11, first_verse = 2, last_chapter = 11, last_verse = 10 }]
+
+
+[[sources]]
+id = "anthony-of-padua-sermon-advent-2"
+binding_index = 69
+binding_sha256 = "53d246f232bd3cc33b222eb134e4b772d00c9c658c88c2babd0ad51655a5f974"
+source_id = "artifact.anthony-of-padua.sermons-for-sundays-and-festivals.2026-09-05-spilsbury-hosted-compilation.compilation-pdf-3699ff43"
+source_fingerprint = "sha256:533c8a3b3ee1941ebfb0aeb49fce670f1f4920f455bfe2326f6fdb23ba7471e2"
+locus = "Sermones dominicales, Second Sunday in Advent, sections 1-20 (Spilsbury English, PDF pp. 57-58)"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "Fetched whole by the research stage (iteration 1) from the registered source_url and matched (1,556,456 bytes). Anthony expounds Matt 11:2-10 in three clauses, each concorded with a part of Rom 15:4-13, morally and for religious. Not admitted: a restricted modern English translation; the Latin text of this sermon is not held; no passage record; his standing has no inventory row."
+missing_criteria = ["original-language-text", "passage-record", "author-standing-row"]
+scripture_extents = [{ token = "Matt", first_chapter = 11, first_verse = 2, last_chapter = 11, last_verse = 10 }, { token = "Rom", first_chapter = 15, first_verse = 4, last_chapter = 15, last_verse = 13 }]
+
+
+[[sources]]
+id = "pseudo-bede-in-mt-2-matt-11-2-6"
+binding_index = 70
+binding_sha256 = "8c758ec47cd0e9439a2b82553b4ca9bb19fe9910a9f8162c1ac365fbadde3efa"
+source_id = "artifact.bede.in-lucae-evangelium-expositio.latin-migne-pl92-1862.ia-djvu-text-2681d6ae"
+source_fingerprint = "sha256:3135edf75956831e8041fdb00aad271d810c034f0c1d968932aa87f1ddd5d666"
+locus = "Expositio in Matthaei Evangelium II, printed in PL 92 under Bede's name, on Matt. 11:2-6 (text-layer lines 3915-3925 and 3945-3958)"
+relationship = "direct-exegesis"
+disposition = "rejected"
+reason = "Read by the research stage (iterations 1 and 2) in the tracked text layer (re-hashed and matched). Rejected as a witness: on Matt. 11:2-6 the exposition copies Jerome's In Mt. II nearly word for word ('Non quasi ignorans interrogat'; 'Manda, inquit, mihi: ad inferna descensurus sum ... qui nuntiavi superis'), so Jerome, read at his own locus on the page images (binding 32), is the witness and the copy adds nothing. It is also not this edition's work: the library has no work record for the Matthew exposition printed under Bede's name, and the layer is uncorrected OCR not collated with a page image."
+missing_criteria = ["dependent-copy", "work-record", "page-image-collation"]
+scripture_extents = [{ token = "Matt", first_chapter = 11, first_verse = 2, last_chapter = 11, last_verse = 6 }]
+
+
+[[sources]]
+id = "bede-in-luc-pl92-text-layer-luke-7-locator"
+binding_index = 71
+binding_sha256 = "df8e575a0b1b711d57efb3752177661819f480d0de7815ab4f96c072adc9a842"
+source_id = "artifact.bede.in-lucae-evangelium-expositio.latin-migne-pl92-1862.ia-djvu-text-2681d6ae"
+source_fingerprint = "sha256:3135edf75956831e8041fdb00aad271d810c034f0c1d968932aa87f1ddd5d666"
+locus = "In Lucam II on Luke 7:18-28, text-layer lines 30155-30355"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "A locating and collating aid (re-hashed and matched): the one line with 'interficiendus' (30196) finds Bede on Luke 7:19, and the interleaved columns around it agree with the clean transcription, disposed under binding 60. Its misrecognized lemma is why iteration 1 could not find the place."
+
+
+[[sources]]
+id = "catena-aurea-luke-7-18-28-lead-map"
+binding_index = 72
+binding_sha256 = "fd90c80ff7597fde8c4314e1b134b124197dd363810ec9e33966d8c1b2db775f"
+source_id = "artifact.thomas-aquinas.catena-aurea-in-lucam.1843-1865-english-oxford-composite-ia.ocr-1455eb5f"
+source_fingerprint = "sha256:7dcbae2b900619de9e61e3d836d7b2312ceab9d8753c79904921f8352c94040e"
+locus = "Catena aurea in Lucam on Luke 7:18-28 (Oxford English, vol. III, printed pp. 241-249)"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Read as a lead map only (re-hashed and matched); each authority it names was checked at its own locus or recorded as not held (research/scope.md 3.2). Iteration 1's negative for it came from single-spaced searches of an OCR that separates words by two spaces; it is withdrawn. Nothing is cited from the Catena."
+
+
+[[sources]]
+id = "amalarius-pl105-no-populus-sion"
+binding_index = 73
+binding_sha256 = "e284650828522fb93d5ff5a9991e87ea32b412e6918fca9052a1f027817083b1"
+source_id = "artifact.amalarius-of-metz.liber-de-ordine-antiphonarii.latin-migne-pl-105.ia-djvu-ocr-f6438466"
+source_fingerprint = "sha256:fee49e6e75127cc9264d6a1d1194669c283f53418d51dcb74c97df395e0e8481"
+locus = "PL 105 OCR, whole volume: no line has 'Populus Sion'"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "A negative search for a liturgical commentary on this Mass (re-hashed and matched; validation replays it). No line of the volume has the Introit's 'Populus Sion'. Amalarius's Liber officialis and Liber de ordine antiphonarii are liturgical commentary, but no locus of them is found expounding this Mass, so no Scripture relationship arises and nothing is admitted or deferred. Bounded by uncorrected OCR and literal line search (research/scope.md 3.3)."
+
+
+[[sources]]
+id = "amalarius-pl105-no-excita-domine"
+binding_index = 74
+binding_sha256 = "c4a4baefa1701d6f79039e143e496c3f1c0b717ce7b3823244bf952d77725d7c"
+source_id = "artifact.amalarius-of-metz.liber-de-ordine-antiphonarii.latin-migne-pl-105.ia-djvu-ocr-f6438466"
+source_fingerprint = "sha256:fee49e6e75127cc9264d6a1d1194669c283f53418d51dcb74c97df395e0e8481"
+locus = "PL 105 OCR, whole volume: no line has 'Excita, Domine'"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "A negative search for a liturgical commentary on this Mass (re-hashed and matched; validation replays it). No line of the volume has the Collect's 'Excita, Domine'. Amalarius's Liber officialis and Liber de ordine antiphonarii are liturgical commentary, but no locus of them is found expounding this Mass, so no Scripture relationship arises and nothing is admitted or deferred. Bounded by uncorrected OCR and literal line search (research/scope.md 3.3)."
+
+
+[[sources]]
+id = "amalarius-pl105-no-species-decoris"
+binding_index = 75
+binding_sha256 = "9565258e78cc90e87b8603a518249d7758eec8a4871a774b83ea663eeab63928"
+source_id = "artifact.amalarius-of-metz.liber-de-ordine-antiphonarii.latin-migne-pl-105.ia-djvu-ocr-f6438466"
+source_fingerprint = "sha256:fee49e6e75127cc9264d6a1d1194669c283f53418d51dcb74c97df395e0e8481"
+locus = "PL 105 OCR, whole volume: no line has 'species decoris'"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "A negative search for a liturgical commentary on this Mass (re-hashed and matched; validation replays it). No line of the volume has the Gradual's 'species decoris'. Amalarius's Liber officialis and Liber de ordine antiphonarii are liturgical commentary, but no locus of them is found expounding this Mass, so no Scripture relationship arises and nothing is admitted or deferred. Bounded by uncorrected OCR and literal line search (research/scope.md 3.3)."
+
+
+[[sources]]
+id = "amalarius-pl105-no-cum-audisset"
+binding_index = 76
+binding_sha256 = "69c2b22e521f4f8c3718a951bc1fad8435ca8b0dda433559599ae1756be10b8c"
+source_id = "artifact.amalarius-of-metz.liber-de-ordine-antiphonarii.latin-migne-pl-105.ia-djvu-ocr-f6438466"
+source_fingerprint = "sha256:fee49e6e75127cc9264d6a1d1194669c283f53418d51dcb74c97df395e0e8481"
+locus = "PL 105 OCR, whole volume: no line has 'Cum audisset'"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "A negative search for a liturgical commentary on this Mass (re-hashed and matched; validation replays it). No line of the volume has the Gospel's 'Cum audisset'. Amalarius's Liber officialis and Liber de ordine antiphonarii are liturgical commentary, but no locus of them is found expounding this Mass, so no Scripture relationship arises and nothing is admitted or deferred. Bounded by uncorrected OCR and literal line search (research/scope.md 3.3)."
+
+
+[[sources]]
+id = "amalarius-pl105-no-vivificabis"
+binding_index = 77
+binding_sha256 = "a4eef3f6d3171ab3949ce13027a5a66939ad496ef7b10036d4b4ee5190af5666"
+source_id = "artifact.amalarius-of-metz.liber-de-ordine-antiphonarii.latin-migne-pl-105.ia-djvu-ocr-f6438466"
+source_fingerprint = "sha256:fee49e6e75127cc9264d6a1d1194669c283f53418d51dcb74c97df395e0e8481"
+locus = "PL 105 OCR, whole volume: no line has 'vivificabis'"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "A negative search for a liturgical commentary on this Mass (re-hashed and matched; validation replays it). No line of the volume has the Offertory's 'vivificabis'. Amalarius's Liber officialis and Liber de ordine antiphonarii are liturgical commentary, but no locus of them is found expounding this Mass, so no Scripture relationship arises and nothing is admitted or deferred. Bounded by uncorrected OCR and literal line search (research/scope.md 3.3)."
+
+
+[[sources]]
+id = "amalarius-pl105-no-surge-et-sta"
+binding_index = 78
+binding_sha256 = "ae3e757fbc476d7e7a3c1105e0518bbde811f4990699c9fdc9180fce8eabc7b1"
+source_id = "artifact.amalarius-of-metz.liber-de-ordine-antiphonarii.latin-migne-pl-105.ia-djvu-ocr-f6438466"
+source_fingerprint = "sha256:fee49e6e75127cc9264d6a1d1194669c283f53418d51dcb74c97df395e0e8481"
+locus = "PL 105 OCR, whole volume: no line has 'surge, et sta'"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "A negative search for a liturgical commentary on this Mass (re-hashed and matched; validation replays it). No line of the volume has the Communion's 'surge, et sta'. Amalarius's Liber officialis and Liber de ordine antiphonarii are liturgical commentary, but no locus of them is found expounding this Mass, so no Scripture relationship arises and nothing is admitted or deferred. Bounded by uncorrected OCR and literal line search (research/scope.md 3.3)."
+
+
+[[sources]]
+id = "amalarius-pl105-laetatus-sum-office"
+binding_index = 79
+binding_sha256 = "4e1383da56b53abafa0fbc49af45130f2efac221d6e7d7a8b27cad1102b17383"
+source_id = "artifact.amalarius-of-metz.liber-de-ordine-antiphonarii.latin-migne-pl-105.ia-djvu-ocr-f6438466"
+source_fingerprint = "sha256:fee49e6e75127cc9264d6a1d1194669c283f53418d51dcb74c97df395e0e8481"
+locus = "PL 105 OCR, physical line 137663"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Part of the negative search for a commentary on this Mass (re-hashed and matched; validation replays it). The one line with the Alleluia verse's incipit, 'Laetatus sum', assigns that psalm to Vespers of the third feria in the Liber de ordine antiphonarii: the Office, not this Mass. No Scripture relationship to this Mass arises (research/scope.md 3.3)."
+
+
+[[sources]]
+id = "amalarius-pl105-de-adventu-domini"
+binding_index = 80
+binding_sha256 = "f2ec6dbc5c413b79252e20fcc0881f30b3205971dc7b2d77cfc47b3fec285c43"
+source_id = "artifact.amalarius-of-metz.liber-de-ordine-antiphonarii.latin-migne-pl-105.ia-djvu-ocr-f6438466"
+source_fingerprint = "sha256:fee49e6e75127cc9264d6a1d1194669c283f53418d51dcb74c97df395e0e8481"
+locus = "PL 105 OCR, physical lines 125572 and 131941"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Part of the negative search for a commentary on this Mass (re-hashed and matched; validation replays it). The two chapters headed 'De adventu Domini', Liber officialis III.40 and IV.30, were read: the first treats Advent's weeks, lessons and Gloria as a whole, the second the beginning of Advent in the Office. Neither expounds an element of this Mass. No Scripture relationship to this Mass arises (research/scope.md 3.3)."
+
+
+[[sources]]
+id = "amalarius-pl105-intuemini-office"
+binding_index = 81
+binding_sha256 = "974bf71fc617c552f3f38d441bc33c5022754d8f7f9801b514edb271752a3fde"
+source_id = "artifact.amalarius-of-metz.liber-de-ordine-antiphonarii.latin-migne-pl-105.ia-djvu-ocr-f6438466"
+source_fingerprint = "sha256:fee49e6e75127cc9264d6a1d1194669c283f53418d51dcb74c97df395e0e8481"
+locus = "PL 105 OCR, physical lines 136929-136932"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Part of the negative search for a commentary on this Mass (re-hashed and matched; validation replays it). The one line with 'Intuemini' is the Office responsory Intuemini quantus sit gloriosus iste, read of the king 'qui ingreditur ad salvandas gentes'. Its words meet the Introit's, but it belongs to the Office's Advent responsories. No Scripture relationship to this Mass arises (research/scope.md 3.3)."
+
+
+[[sources]]
+id = "vulgata-clementina-isaias-no-salvandas"
+binding_index = 82
+binding_sha256 = "7d21275664457865944d22c652080b81ff612dcb7c08ba2698062a1a4fa95f80"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.27-isaias-search-text-a5dddc97"
+source_fingerprint = "sha256:2d3bbee00cca3700aa93975263e9c903dd2c933b69f259eb04ebdf801e605455"
+locus = "Clementine Isaiah, whole book (1,292 verses): no verse has 'salvandas'"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Bible text: a negative search for the Introit's ad salvandas gentes in the Clementine Isaiah (validation replays it). No verse has 'salvandas', so the Introit's words of promise are not a verse of Isaiah in this edition (research/scope.md 2.3, 7.6). Searched over a text/plain representation of binding 12's verse text, registered by the source-registration stage (iteration 3) because the library accepts a negative search only over text/plain. No Scripture relationship of commentary arises; nothing is admitted or deferred. Bounded by literal, single-verse search of one edition."

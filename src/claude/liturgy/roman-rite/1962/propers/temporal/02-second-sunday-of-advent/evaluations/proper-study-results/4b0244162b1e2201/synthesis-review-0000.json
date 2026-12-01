@@ -1,0 +1,438 @@
+{
+  "disposition": "CHANGES_REQUIRED",
+  "findings": [
+    {
+      "id": "SYN-001",
+      "location": "sections/concise/10-commentary.tex L198-204 (Who gathers the saints, second interpretation); L260-262 (Truth to the fathers, Jerome on the poor); L344-348 (What the praise of John asks, closing Ambrose sentence); L393-400 (The turning and the life in the Offertory, Honorius and Laetamini); L430-435 (The joy that comes to Jerusalem, second interpretation); L440-442 (same unit, fourth interpretation)",
+      "problem": "In the later units of the commentary, an authority or a verbal echo is repeatedly placed beside an interpretation's claim with no reason given for how it bears on that claim. Twice it sits under a claim it does not support, so that nearness implies an agreement the source never states. The 1962 profile forbids implying consensus by proximity. editorial.md asks for the plain connection, not quotations left side by side. synthesis-review asks whether readings meet or are merely recapped in successive blocks. Instances: (1) L198-204: 'The second takes Augustine's explanation ... \"who think of his promises above the works they do\" (49.12)' never says what those promises have to do with truth to the fathers and mercy to the nations. The next sentence, 'Both sentences are Augustine's, on the same verse: the just whom the angels gather have had compassion on the needy, and those who set his covenant over sacrifices think of his promises above their works', restates both quotations the reader has just read. (2) L260-262: Jerome's 'poor in spirit or the poor in goods' is assigned to the second interpretation, but nothing connects it to the nations or the mercy. (3) L344-348: 'Earlier Ambrose had said that John is praised \"not idly\" ... and that ... Christ turned to the crowds and called the poor ...' is appended after the unit has made its point and is tied to neither interpretation. Yet it is the body's only support for the closing comparison's 'and to take up the cross (Ambrose)' (L462). (4) L393-400: the paragraph opens 'In the first interpretation', and Honorius's nations' Offertory that follows is never identified as the second interpretation's. 'The second, et plebs tua laetabitur in te ... has the two words of Paul's Laetamini gentes cum plebe eius' stops at the echo. The concise leaves out the Aquinas reading of that quotation (joy shared with Israel, the one fold of Jn 10:16; study sections/30-gentiles-glorify-for-mercy.tex L106-111) that gave the echo its meaning, so the reader must work out what the shared words show. (5) L430-435: under 'In the second, the city is shared', Paul's repleat with the Postcommunion's Repleti, and Aquinas's 'joy and peace are effects of charity ... lest their faith be unformed and dead', say nothing about a shared city. In the study they belong to the Epistle's closing prayer (30-gentiles-glorify-for-mercy.tex L121-130). (6) L440-442: under 'In the fourth, the joy is reached in company', Schuster's sentence that the Communion 'invites the soul ... to prepare itself to-day for the joys ... at the feast of Christmas' says nothing about company. The study uses it for the call to prepare (50-angel-before-thy-face.tex L18-22). The first four units place their authorities at shared points and state the reasoning. From the Gradual verse onward, the units drift toward one-line placements per interpretation, and the pattern recurs through five units.",
+      "repair_target": "synthesis",
+      "required_result": "For each instance, do one of three things: say in the work's own voice why the authority or echo bears on the interpretation it is placed under, marking it as the study's inference where it is one; move it to the unit where it does bear; or cut it. Name the interpretation at the point it enters, and cut sentences that restate quotations just read. Add no source or locus the study does not already give. Plain rewrites, for example: (a) L440-442: end the fourth paragraph at 'as Gregory asks of a hearer making for God.' and move Schuster to the Collect unit after L372: 'Schuster hears the same call at the end of the Mass: under the figure of the stational Jerusalem, he says, the Communion \"invites the soul ... to prepare itself to-day for the joys which our Lord has in store for it at the feast of Christmas\" (p. 325).' (b) L393-400: 'In the second interpretation the verse belongs to the nations. Honorius gives it to them: they offer themselves to Christ and say, rejoicing, Deus, tu conversus vivificabis nos (IV.100). He stops at the first clause. The second, et plebs tua laetabitur in te, \"and thy people shall rejoice in thee,\" uses the two words of the Epistle's Laetamini gentes cum plebe eius, \"Rejoice ye Gentiles, with his people,\" which Aquinas explains by the one fold of John 10:16. Read beside the Epistle, the people who rejoice in the Offertory include the nations.' (c) L430-435: end the second's paragraph after Honorius, and put Paul's prayer at the close of the 'Truth to the fathers, mercy to the nations' unit, where the Epistle's argument ends: 'The lesson ends with Paul's prayer that the God of hope repleat, \"fill,\" them with joy and peace in believing. Aquinas says that joy and peace are effects of charity, and that Paul prays their faith be formed by it, \"lest their faith be unformed and dead\"; after Communion the people say of themselves Repleti, \"filled.\"' (d) L201-204: replace the restating sentence with what it is there to say, for example 'Augustine gives both explanations of the one verse, so the second and third interpretations take different sentences of his and do not disagree.' Then either state the second's use plainly as the study's inference or reduce the paragraph to a clause. (e) L260-262: cut the Jerome clause unless its bearing on the nations or the mercy is stated. (f) L344-348: attach the V.103 sentence to the first interpretation's clause at L341-343, where it shows John going before Christ in the passion and supplies the closing comparison's 'take up the cross'.",
+      "severity": "blocking"
+    },
+    {
+      "id": "SYN-002",
+      "location": "sections/concise/10-commentary.tex L74-76",
+      "problem": "'The first interpretation follows Gregory, Jerome, Hilary and Ambrose, who in their different ways hear the question as pointing to a Christ who comes to die' credits Hilary with a reading of the question that he does not make. By the concise's own account, Hilary has John ask for his disciples: the bound Law sends its hearers to see in deeds what its words promised (L45-50). He hears the cross in the beatitude (L104-105), not in the question. The study says 'hear the question and its answer as pointing to a Christ who comes to die' (sections/20-forerunner-unto-death.tex L14-16), and compression dropped 'and its answer'. The reader meets Hilary's own view two paragraphs earlier, so the misattribution is small.",
+      "required_result": "Restore the study's 'the question and its answer', or say what each hears, for example: 'Gregory, Jerome and Ambrose hear the question as pointing to a Christ who comes to die, and Hilary hears it in the closing beatitude; the descent to the dead is Gregory's and Jerome's alone.'",
+      "severity": "advisory"
+    },
+    {
+      "id": "SYN-003",
+      "location": "sections/concise/01-inventory.tex L11 ('Ps 79:2 (80:1)'), L28 ('Ps 84:7--8 (85:6--7)'), L43-44 ('Psalms in the Vulgate numbering, the Hebrew in parentheses'); the study carries the same note and citations (sections/05-appointed-texts.tex L27-28; sections/00-opening.tex L77, L105)",
+      "problem": "For these two psalms, the verse numbers in parentheses follow the common English versification, not the Hebrew. The Hebrew counts the title as verse 1, so the Missal's Ps 79:2 is Hebrew 80:2 and Ps 84:7-8 is Hebrew 85:7-8. A reader who follows the note into a Bible numbered from the Hebrew, such as the New American Bible, lands on the psalm's title and on the verse before the Offertory's. The page-2 table's '(Vg.; Heb. 80)' gives only the psalm number and is unaffected.",
+      "required_result": "Either keep the note and give the Hebrew verse numbers (80:2; 85:7-8), or keep 80:1 and 85:6-7 and label the parenthesis as the common English numbering. Make the study's note and citations agree.",
+      "severity": "advisory"
+    },
+    {
+      "id": "SYN-004",
+      "location": "sections/concise/02-overview.tex L71-73; sections/concise/01-inventory.tex L12-13; sections/concise/10-commentary.tex L330-332, L345-348, L368-369",
+      "problem": "Isolated sentences that do not read aloud cleanly, and one retold illustration that adds a detail. (1) The Anagogical overview row's 'with joy for the just, says Aquinas for Gregory' does not read as a sentence. (2) The Introit row's 'the verse calls on the shepherd who \"leadest Joseph like a sheep\"' joins a third-person relative to the quotation's second-person verb. (3) L330-332, 'A man going to the baths, he says, invites an idle friend along': Gregory's man goes to the forum or perhaps to the baths and invites whomever he sees idle (quem otiosum esse considerat ut secum veniat invitat, Hom. 6.6). 'Friend' is added. (4) L345-348, 'called the poor \"with a humble spirit rather take up the cross than lift up the trappings of this world\"', lacks the verb that governs the quotation. Ambrose has Christ call the poor to virtue (coepit ad virtutem pauperes provocare ... sed humili spiritu crucem potius tollerent). (5) L368-369, 'takes from Rupert the way to go out to meet it', is obscure.",
+      "required_result": "Rewrite each, for example: (1) 'John goes before Christ to the dead (Gregory; Jerome), bringing joy to the just, as Aquinas says in Gregory's defence; Chrysostom and Cyril of Alexandria reject this.' (2) 'the verse calls on him \"that leadest Joseph like a sheep.\"' (3) 'A man going to the forum or the baths, he says, asks anyone he sees idle to come with him.' (4) 'called the poor to virtue, that they should \"with a humble spirit rather take up the cross than lift up the trappings of this world.\"' (5) 'The third interpretation, which looks to the judge's coming, takes Rupert's account of how to meet it: with love, not in flight.'",
+      "severity": "advisory"
+    },
+    {
+      "id": "SYN-005",
+      "location": "sections/concise/04-themes.tex L27-33; the study carries the same sentence (sections/00-opening.tex L21-27, the station paragraph)",
+      "problem": "'He hears the name in the chants: the Introit is addressed to the people of Sion, the Alleluia sings of going into the house of the Lord, and the Communion begins \"Arise, O Jerusalem\"' credits Schuster with the Introit. In The Sacramentary I (tracked machine text, source.txt L18253-18326; pp. 324-325), he names the Alleluia verse ('with a graceful allusion to the Sancta Hierusalem') and the Communion ('under the figure of the stational Hierusalem'). He also speaks generally of 'several graceful allusions to this title which occur in the liturgy of this day'. Of the Introit he says only that it is taken from Isaias xxx and Psalm lxxix. Placing the Introit's Sion in his list is the study's addition.",
+      "required_result": "Credit Schuster with the Alleluia and the Communion, and give the Introit in the work's own voice, for example: 'he hears the name in the Alleluia, which sings of going into the house of the Lord, and in the Communion, which begins \"Arise, O Jerusalem\"; the Introit, too, is addressed to the people of Sion.' Make the study's opening agree.",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 0,
+  "observations": [
+    {
+      "location": "generated/scriptural-date-location-page.tex (rows from research/chronology-table.tex), Gospel row",
+      "note": "Lookup performed: Mt 11:2-10 gives 'John sends disciples from prison; Jesus speaks of John', place 'Galilee in Maas's harmony; Matthew names neither the cities nor the prison', date 'A.D. 27 (derived; Maas's chronology)', with composition 'Proposals span c. A.D. 40-68' on the next row; occurrence, place and date pair across one row without crossing another column's paragraph."
+    },
+    {
+      "location": "generated/scriptural-date-location-page.tex, Introit Isaiah row ('Introit: Is. 30:30') against sections/concise/01-inventory.tex L11 ('from Isa 30:19, 29--30')",
+      "note": "The page-2 row lists only the Missal's printed reference, Isa 30:30, while page 1 cites Isa 30:19, 29-30, so a reader looking up 30:19 or 30:29 finds the Introit's Isaiah row only by its label; this belongs to the chronology record and shared projection, not to this synthesis."
+    },
+    {
+      "location": "generated/scriptural-date-location-page.tex, Epistle row (Rom. 15:4-13) and Communion row (Bar. 5:5, Bar. 4:36)",
+      "note": "The Epistle row gives a composition date span but neither the place of writing nor a statement that it is unknown, and the Communion row gives only a critical final-formation horizon with no traditional attribution, where the 1962 profile asks for the writer's place and a foregrounded traditional attribution; both are carried by the shared corpus and projection, not by this synthesis."
+    }
+  ],
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "roman-1962",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "concise-inventory",
+          "kind": "front-matter",
+          "path": "sections/concise/01-inventory.tex",
+          "references": [
+            "propers/verified.md"
+          ]
+        },
+        {
+          "depends_on": [
+            "concise-inventory"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "concise-overview",
+          "kind": "front-matter",
+          "path": "sections/concise/02-overview.tex",
+          "references": [
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "communion"
+          ],
+          "key": "concise-date-location",
+          "kind": "front-matter",
+          "path": "generated/scriptural-date-location-page.tex",
+          "references": [
+            "research/chronology-annotations.tex",
+            "research/chronology-table.tex",
+            "research/chronology.toml"
+          ]
+        },
+        {
+          "depends_on": [
+            "concise-overview"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "concise-themes",
+          "kind": "front-matter",
+          "path": "sections/concise/04-themes.tex",
+          "references": [
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "depends_on": [
+            "concise-themes"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "concise-commentary",
+          "kind": "integrated-commentary",
+          "path": "sections/concise/10-commentary.tex",
+          "references": [
+            "research/interpretations.md",
+            "research/scope.md"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "concise-apparatus",
+          "kind": "terminal-apparatus",
+          "path": "sections/concise/90-apparatus.tex",
+          "references": [
+            "propers/verified.md",
+            "research/scope.md",
+            "research/interpretations.md"
+          ]
+        }
+      ],
+      "document": "liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent",
+      "element_keys": [
+        "introit",
+        "collect",
+        "epistle",
+        "gradual",
+        "alleluia",
+        "gospel",
+        "offertory",
+        "secret",
+        "communion",
+        "postcommunion"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "Gregory the Great",
+            "Jerome",
+            "Hilary of Poitiers",
+            "Ambrose of Milan",
+            "John Chrysostom",
+            "Cyril of Alexandria",
+            "Thomas Aquinas",
+            "Bede",
+            "Alfredo Ildefonso Schuster"
+          ],
+          "carrying_authors": [
+            "Gregory the Great",
+            "Jerome",
+            "Hilary of Poitiers",
+            "Ambrose of Milan"
+          ],
+          "component_keys": [
+            "forerunner-unto-death"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "forerunner-unto-death",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "authors": [
+            "John Chrysostom",
+            "Thomas Aquinas",
+            "Jerome",
+            "Ambrose of Milan",
+            "Augustine of Hippo",
+            "Hilary of Poitiers",
+            "Robert Bellarmine",
+            "Honorius Augustodunensis",
+            "Alfredo Ildefonso Schuster"
+          ],
+          "carrying_authors": [
+            "John Chrysostom",
+            "Thomas Aquinas"
+          ],
+          "component_keys": [
+            "gentiles-glorify-for-mercy"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "gentiles-glorify-for-mercy",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "authors": [
+            "Augustine of Hippo",
+            "Jerome",
+            "Thomas Aquinas",
+            "Robert Bellarmine",
+            "Hilary of Poitiers",
+            "John Chrysostom",
+            "Rupert of Deutz",
+            "William Durandus",
+            "Alfredo Ildefonso Schuster"
+          ],
+          "carrying_authors": [
+            "Augustine of Hippo",
+            "Jerome"
+          ],
+          "component_keys": [
+            "hidden-then-manifest"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "hidden-then-manifest",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "authors": [
+            "Gregory the Great",
+            "Ambrose of Milan",
+            "Jerome",
+            "John Chrysostom",
+            "Hilary of Poitiers",
+            "Thomas Aquinas",
+            "Augustine of Hippo",
+            "William Durandus",
+            "Alfredo Ildefonso Schuster"
+          ],
+          "carrying_authors": [
+            "Gregory the Great",
+            "Ambrose of Milan"
+          ],
+          "component_keys": [
+            "angel-before-thy-face"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "angel-before-thy-face",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-date-location",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent",
+    "files": {
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/generated/scriptural-date-location-page.tex": "48056d162247ec453b62a1c501f17ad384acc15b3b76d79f760c17420e316652",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/propers/verified.md": "22086a31d3cdb05e5d6611fecc5f96b501cecc45960fe783f21222cd5c4037b7",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/research/chronology-annotations.tex": "4f0e69e4fbdcf5d6979b1cbeb06c17811333717d88d6a7130315d9dae58c0142",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/research/chronology-table.tex": "a03896926d6d789715e463149f9089040f8daf713f12c4f5b823838db5f9f1c0",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/research/chronology.toml": "c145a36857257fcd69638c1f276984aa06fabfc02374e588429d7b2a6913316f",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/research/interpretations.md": "f0a31c812994ef24bf406efb5fce90f66110f6bcb5b8841911b1ca14de1789d9",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/research/scope.md": "60bda84b51abeb121a0b9890d9878eae33f2d3c9e94596a8b7436a719bf8a05c",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/sections/concise/01-inventory.tex": "550c12037cfd4fcb78e4064f4998a059fabf5e71f4d9c9f1db837978d7a84ff8",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/sections/concise/02-overview.tex": "d3d0517121ffcc6cfbe3858db6b8a49dfd6be5dc9243c8e5155253e4422dec53",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/sections/concise/04-themes.tex": "1b7376ae86bf05d8c2e5bfb17ede760b2c0b6dffbcb6f1988fc7a64f8444ddaa",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/sections/concise/10-commentary.tex": "72aaf855ced7e2ee0ccccb8f5e2c10d15e72031d08fd659426939ff85fdc67b3",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/sections/concise/90-apparatus.tex": "be979e26844b8f08659c9cafd92fc97afc0f02a829211e61d474f3ca24e1c00d",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/synthesis.tex": "dedce2bd29db6dd22a0f4a274708731ec1aee6c6771e2108febefa864f24dc2b",
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/preamble.tex": "93c252c481a4938db4b70b9f09a0edeaa667a0db8bf94e643caa07e7f2b34619",
+      "src/common/propers-format.tex": "7fd57a91416b5e024011f781e2f124fa2fe07132fbec315abb6f5c0c323ceeec"
+    },
+    "generation_provenance": {
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "20",
+            "81d5ea24d5b46f918fcf703ca2c7f13dd9b7154fa34b674219fac23785449f64",
+            "4b0244162b1e2201",
+            "8a0c44c6bba7ae69451f5f1f5453a0fe20556f72",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "provider": "claude",
+    "review": "synthesis",
+    "schema": 1
+  },
+  "stage": "synthesis-review",
+  "summary": "Cold review of the concise study of the 1962 Second Sunday of Advent (synthesis.tex: sections/concise/01-inventory, 02-overview, 04-themes, 10-commentary, 90-apparatus, with the generated page 2), read first on its own and then against the accepted expansive study (sections/00-60, 90), research/interpretations.md and research/scope.md. Each interpretation's distinct answer was recoverable from the concise prose before the study was consulted: the question from prison heard toward a Christ who comes to die, with the descent to the dead Gregory's and Jerome's against Chrysostom and Cyril; truth to the fathers and mercy to the nations, with Chrysostom's 'only' against Aquinas's 'not wholly exclude'; hidden then manifest; the praise of John as what preparing the way asks. The first commentary units set the authorities side by side at the verse where they differ, every study-review correction survives compression, and no new source or locus is introduced. Exact loci spot-checked in the tracked witnesses: Schuster, Sacramentary I pp. 323-325 (Helena relic, Introit psalm, Collect, Gradual, Alleluia, Offertory, Secret, Communion); Bellarmine Ps 49 expl. 5 ('not on their faith, but on their works'); Gregory Hom. 6.6 (baths; 'profecto angelus existit'; 'vocari ab eo Angeli cum Joanne'); Ambrose In Luc. V.96, V.103, V.106-109; Durandus Rationale VI on Ps 49:5 (two explanations, 'ut Paulus et alii'). Limits: Aquinas Super Romanos is held as restricted with no retained bytes and was not re-read; Jerome on Isaiah was not re-read on the page images, which the research review recorded. No print edition is requested; for extent only, a reviewer build in my scratch area gave 12 letter pages with the inventory, overview and four sense markers on page 1, chronology on 2, themes 3-4 (both full) and commentary from 5. This is not a print acceptance. check-content-preflight --edition synthesis passes every check. Page-2 lookup on the generated table: Gospel Mt 11:2-10 gives 'John sends disciples from prison; Jesus speaks of John', 'Galilee in Maas's harmony; Matthew names neither the cities nor the prison', 'A.D. 27 (derived; Maas's chronology)', with composition 'Proposals span c. A.D. 40-68' on the next row. Occurrence, place and date pair across one row, so the page is usable. Verdict CHANGES_REQUIRED. One blocking pattern (SYN-001): in the commentary's later units, authorities and verbal echoes are set beside an interpretation's claim without the reason they bear on it, twice under a claim they do not support. Four advisories cover a Hilary attribution loosened in compression, a mislabelled psalm-numbering note, read-aloud slips, and a Schuster attribution inherited from the study."
+}

@@ -1,0 +1,82 @@
+schema_version = 1
+id = "pc-obj-ciborium"
+category = "sacred-vessels"
+sort_order = 203
+plate_id = "pc-plt-03-vessels"
+composition_plate_ids = ["pc-plt-10-communion-sacramental"]
+plate_position = "Top right (Plate III); draped in a white veil at rear right of the corporal (Plate X)"
+preferred_english_name = "Ciborium"
+latin_headword = "Pyxis"
+alternate_english_names = ["Host Vessel", "Covered Ciborium"]
+alternate_latin_names = ["Ciborium", "Vas"]
+pronunciation_key = "PEEK-sees"
+
+[edition_disposition]
+edition_locale = "2008-latin-2011-us-english"
+as_of = "2026-11-25"
+disposition = "provided"
+scope_level = "universal-roman"
+territorial_note = "Universal law calls for precious metal gilded inside where less precious than gold (GIRM 328). United States GIRM 329 also permits solid, non-breaking, non-absorbent materials such as ebony or hard wood; glass, clay, and fragile ceramic remain forbidden (Redemptionis Sacramentum 117)."
+
+[identification]
+summary = "The ciborium is the lidded sacred cup or deep bowl used to consecrate, distribute, and reserve the Sacred Hosts in the tabernacle."
+appearance = "At top right of Plate III stands a wide-bowled footed metal vessel with a domed lid topped by a small cross. Plate X shows a covered ciborium draped in a white silk veil at the back right of the corporal, and Plate IX shows a priest holding one enveloped in a humeral veil."
+placement_and_use = "In the Latin General Instruction, the words pyxis and pyxides (GIRM 118c, 306, 329; Code of Canon Law, can. 939) correspond to “ciborium” and “ciboria” in official English usage. Unconsecrated ciboria holding hosts for the congregation wait on the credence table or enter in the Procession of the Gifts, and empty bowls may be brought to the altar at the Fraction Rite for distribution (GIRM 118c, 139; USCCB Norms 37). Any ciborium used for tabernacle reservation needs a fitted lid, and reserved hosts must be renewed frequently (Code of Canon Law, can. 939). Covering a reserved ciborium with a white silk veil (conopaeum) remains a reverent custom though not universally mandated. Every ciborium is blessed before use (GIRM 333) and purified solely by the priest, deacon, or instituted acolyte (GIRM 279; Redemptionis Sacramentum 119; USCCB Norms 53)."
+liturgical_colors = "Precious metal gilded inside, or an approved solid non-absorbent material (United States GIRM 329); a customary reservation veil is white."
+
+[ministers_and_handling]
+ordinary_ministers = ["bishop", "priest", "deacon", "instituted-acolyte", "extraordinary-minister"]
+prepares = ["sacristan", "deacon", "instituted-acolyte", "altar-server"]
+server_boundary = "prepares"
+server_boundary_summary = "Bring empty or unconsecrated ciboria at the offertory or Fraction Rite; never touch or purify one holding consecrated Hosts."
+safety_warning = "Never open, lift, or carry a ciborium containing the Blessed Sacrament unless ordained, instituted as an acolyte, or deputed as an extraordinary minister for distribution. Leave used ciboria covered on a corporal for purification by a priest, deacon, or instituted acolyte."
+
+[audience_text]
+altar_server = "You can tell a ciborium from a chalice immediately by its wider, shallower bowl and its domed lid topped with a small cross. You may carry an empty or unconsecrated ciborium to the altar at the Preparation of the Gifts, or bring extra empty bowls at the Lamb of God when instructed. Once Hosts are consecrated, or whenever a ciborium comes from the tabernacle, leave it completely to the clergy and authorized ministers."
+sacristan = "Confirm that every ciborium is blessed (GIRM 333), clean, dry, and fitted with a secure cover when used for tabernacle reservation (Code of Canon Law, can. 939). Exclude earthenware, clay, and glass vessels (Redemptionis Sacramentum 117), and coordinate with the clergy to rotate reserved hosts regularly so they remain fresh."
+general_reader = "Shaped like a broad footed cup with a cross-topped lid, the ciborium holds the consecrated Hosts during Holy Communion and safeguards the Blessed Sacrament inside the tabernacle for the sick and for adoration. While the Latin Missal calls it by the ancient word pyxis, English usage distinguishes this larger altar ciborium from the small pocket pyx carried to the homebound."
+
+[relationships]
+confusable_with = ["pc-obj-chalice", "pc-obj-paten", "pc-obj-pyx"]
+related_objects = ["pc-obj-tabernacle", "pc-obj-corporal", "pc-obj-humeral-veil", "pc-obj-hist-fragile-vessels-pouring"]
+
+[symbolism]
+has_sourced_symbolism = false
+text = ""
+evidence_class = "none-practical"
+attribution = ""
+
+[counterpart_1962]
+relationship = "continued"
+locus_1962 = "Missale Romanum (1962), Ritus Servandus II.3, VII.3, X.6; 1917 Code of Canon Law, can. 1269"
+comparison = "Both the 1962 Roman Missal (pyxis or vas) and the 2008/2011 General Instruction (pyxis, rendered “ciborium”) appoint a blessed covered vessel for consecrating, distributing, and reserving the Sacred Hosts. Postconciliar practice also uses wide bowls alongside stemmed ciboria, permits approved solid noble non-metal materials in the United States (United States GIRM 329), and treats the silk ciborium veil as customary."
+
+[historical_transition]
+is_superseded = false
+period_range = ""
+controlling_act = ""
+current_status = ""
+
+[audiences]
+comprehensive = true
+altar_server = true
+sacristan = true
+general_reader = true
+
+[sources]
+note_key = "N10"
+primary_loci = [
+  "GIRM 118c, 163, 279, 306, 327–329, 333",
+  "USCCB GIRM 329",
+  "1983 Code of Canon Law, can. 939",
+  "Redemptionis Sacramentum 117–119",
+  "USCCB Norms for Holy Communion under Both Kinds (2011) 37, 53",
+]
+source_bindings = [
+  "edition.catholic-church.institutio-generalis-missalis-romani.latin-missale-romanum-typica-tertia-2002",
+  "edition.catholic-church.institutio-generalis-missalis-romani.english-us-2011-emended-2021",
+  "edition.catholic-church.codex-iuris-canonici-1983.english-vatican-web-codex-2026-07-25",
+  "edition.catholic-church.missale-romanum.vatican-typica-1962",
+]
+verification_state = "checked-against-primary-and-official-witness"
+rights_note = "Original analytical description; no protected liturgical wording reproduced verbatim."

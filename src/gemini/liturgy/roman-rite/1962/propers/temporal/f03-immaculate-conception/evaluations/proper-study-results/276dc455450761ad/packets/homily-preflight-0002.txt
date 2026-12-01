@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v20
+WORKFLOW_DIGEST: 81d5ea24d5b46f918fcf703ca2c7f13dd9b7154fa34b674219fac23785449f64
+RUN_ID: 276dc455450761ad
+COMMIT: 04f1d1fce10eced33821b79ad7cb8c3ac08700a2
+STAGE: homily-preflight
+ITERATION: 2
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"2026-12-08","proper":"liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception","provider":"gemini","research_handoff":"none"}
+DOCUMENT_ROOT: src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"HOM-006","location":"src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/sections/20-homily.tex (line 27)","problem":"In line 27, the final sentence ('Because we cannot reach God by our own strength, the Church asks today that Holy Communion be our antidote against the poison of Eden.') attributes Bl. Ildefonso Schuster's commentary metaphor ('antidote against the poison ... of Eden', The Sacramentary, vol. 3, pp. 304-305) directly to what 'the Church asks today', whereas the Postcommunion text itself prays to 'heal in us the wounds of that sin' without using the words 'antidote' or 'poison of Eden'.","required_result":"Keep Schuster's vivid image clearly attributed to him (for example, 'asking that Holy Communion be, in Blessed Schuster's words, an antidote against the poison of Eden') so the distinction between the liturgical text and Schuster's commentary stays sharp.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)
