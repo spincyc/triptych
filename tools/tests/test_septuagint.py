@@ -38,6 +38,10 @@ class SeptuagintTests(unittest.TestCase):
             self.assertEqual(link["points"]["native"]["chapter"], "")
             self.assertEqual(link["points"]["brenton"]["verse"], "2")
 
+    def test_separate_english_nehemiah_is_only_the_second_constituent(self):
+        self.assertEqual(set(self.lookup("brenton", "2Esd")["canonical_commentary"]), {"2Esd"})
+        self.assertEqual(set(self.lookup("brenton", "1Esd")["canonical_commentary"]), {"1Esd", "2Esd"})
+
     def test_chapter_correspondence_does_not_assert_a_verse_link(self):
         result = self.lookup("canonical", "Nehemiah", "1")
         self.assertIn("11", [x["chapter"] for x in result["chapter_links"]])

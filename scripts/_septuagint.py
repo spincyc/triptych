@@ -367,6 +367,12 @@ class Catalogue:
             locations = [
                 (r["key"], r["chapter"], None) for r in result["chapter_links"] if r["side"] == "canonical"
             ]
+        elif side == "brenton":
+            locations = []
+            for member in members:
+                row = self.native[member]
+                tokens = row.get("brenton_canonical_scope", {}).get(key, row["tokens"])
+                locations.extend((token, None, None) for token in tokens)
         else:
             locations = [(t, None, None) for k in members for t in self.native[k]["tokens"]]
         for t, ch, v in dict.fromkeys(locations):
@@ -574,6 +580,11 @@ class Catalogue:
                 and set(r["brenton_tokens"]) <= set(self.english_index),
                 f"unknown book in {r}",
             )
+            for english, tokens in r.get("brenton_canonical_scope", {}).items():
+                require(
+                    english in r["brenton_tokens"] and set(tokens) <= set(r["tokens"]),
+                    f"invalid canonical scope for {english} in {k}",
+                )
             if "native_chapter" in r:
                 require((k, r["native_chapter"]) not in parts, f"duplicate part in {r}")
                 parts.add((k, r["native_chapter"]))

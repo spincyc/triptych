@@ -40,7 +40,9 @@ tools/tpt index-bible septuagint --check
 A verse lookup shows the selected edition’s wording and any reviewed
 correspondences. A chapter correspondence identifies a larger division.
 For example, Swete’s Esdras B contains both Ezra and Nehemiah. The
-separate Esdras A has its own record. Old Greek and Theodotion each have
+separate Esdras A has its own record. The Brenton deposit includes the full
+Ezra–Nehemiah book and a separately numbered Nehemiah. These overlap in
+content and have different verse divisions. Old Greek and Theodotion each have
 their own records for Daniel, Susanna, and Bel. An ordinal locates an
 individual Greek row even when a verse label is repeated or absent.
 An empty text at a numbered marker records what the witness supplies.
