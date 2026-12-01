@@ -12,8 +12,11 @@ registered passage; none claims `verified`.
 
 | Witness | Artifact (SHA-256 prefix) | Locus | How read |
 |---|---|---|---|
-| *Ineffabilis Deus*, Murphy trans., Dublin 1855 | 1855 Murphy bilingual facsimile b543bb68 | pp. 62-69, 78-79, 95-96; p. 91 | image; p. 91 text only |
-| Denzinger, patristica.net Latin | patristica-latin-html 604f24c4 | DS 1400, 1425-1426, 1516, 1573, 1973, 2015-2017, 2803-2804 | text |
+| *Ineffabilis Deus*, Murphy trans., Dublin 1855 | 1855 Murphy bilingual facsimile b543bb68 | pp. 62-69, 91, 95-97 | image (pp. 62-63, 66, 91, 96-97 re-read in remediation) |
+| Denzinger, patristica.net Latin | patristica-latin-html 604f24c4 | DS 1400, 1425-1426, 1516, 1973, 2015-2017, 2803-2804 | text |
+| Augustine, *Opus imperfectum* 4.122, PL 45 (1845) | new, IA PDF 7a288d2b (leaf renders n0 c082141d, n216 6e8c4462) | cols. 1417-1418 | image |
+| Pius XI, canonization of Bernadette, 8 Dec 1933 | AAS 26 Vatican PDF 1c1c2531 (registered) | pp. 5, 7, 74-75 | image (pp. 5, 7, 75) |
+| John Paul II, prayer at Piazza di Spagna, 8 Dec 1998 | new, html 8414543a | n. 3 | text; same-day re-fetch identical |
 | Innocent XII, *In excelsa*, 15 May 1693 | Bullarium 20 facsimile 735b6cbc | p. 522 (PDF 556) | image |
 | Clement XI, *Commissi nobis*, 6 Dec 1708 | Bullarium 21 facsimile b5c23783 | p. 338 (PDF 368) | image |
 | SRC decree, 30 Nov 1879 | ASS 12 Vatican PDF 01700964 | p. 332 | image (retypeset PDF prints "Rolli") |
@@ -21,9 +24,9 @@ registered passage; none claims `verified`.
 | *Rubricae generales* 1960 | registered verified passages | nn. 15, 91 | registered transcription |
 | *Ad diem illum* (en) | new 2026-11-30 web state, 021b5e69 | nn. 5, 22-25 | text |
 | *Fulgens corona* (en) | new 2026-11-30 web state, 4acdab95 | nn. 20-21, 30 | text |
-| *Lumen Gentium* (en) | 2026-09-29 web artifact 7e0dccd5 | 53, 55, 56, 59, 60, 62, 65 | text |
+| *Lumen Gentium* (en) | 2026-09-29 web artifact 7e0dccd5 | 53, 55, 56, 60, 62, 65 | text |
 | *Sacrosanctum Concilium* (en) | 3cfc290b | 103 | text |
-| CCC (en) | new 2026-11-30 web state: __PH 63d10180, __P1C 3ce4c15f, __P1K 922e7da3 | 67; 410-411; 490-493, 508 | text |
+| CCC (en) | new 2026-11-30 web state: __PH 63d10180, __P1C 3ce4c15f, __P1K 922e7da3 | 67; 410-411; 492 | text |
 | *Mater Populi Fidelis* (en) | new 2026-11-30 web state, 8326475d | 14, 54, 67 | text |
 | DDW Note Prot. 51/25, 23 Jan 2025 | new, 03bcdf9a | n. 7 | text, whole |
 | CIC 1983 can. 1246 | registered verified passage | §§1-2 | registered transcription; the Latin governs |
@@ -33,12 +36,12 @@ registered passage; none claims `verified`.
 
 | Witness | Artifact | Locus | How read |
 |---|---|---|---|
-| Missale Romanum, Pustet 1862 | IA facsimile 363d6fc3 | pp. 371-373; inserted leaves PDF 899-901 | image; leaves undated |
-| Missale Romanum 1962 | CMAA facsimile 648fdb8f | printed pp. 437-438 (PDF 518-519) | image; second pass 2026-11-30 |
+| Missale Romanum, Pustet 1862 | IA facsimile 363d6fc3 | pp. 371-373; pp. [111]-[113] (PDF 781-783); p. xxxii (PDF 892); inserted leaves PDF 899-901 | image; inserted leaves undated |
+| Missale Romanum 1962 | CMAA facsimile 648fdb8f | printed pp. 437-438 (PDF 518-519) | image; Communion and Preface read in remediation |
 | Ordo Lectionum Missae 1981 | IA scan ed4bc14e | n. 689, p. 318 | image |
-| Missale Romanum 2002 | secondary digital PDF 0b458944 | Normae n. 5; calendar; Collect | text layer, not a facsimile |
+| Missale Romanum 2002 | secondary digital PDF 0b458944 | Normae n. 5; calendar; Mass of 8 December (antiphons, Collect, Super oblata, Preface, Post communionem) | text layer, not a facsimile |
 | USCCB complementary norm, can. 1246 | new, 6db87f62 | decree text | text, whole |
-| USCCB *Newsletter*, Feb 2025 | new, f269333c | printed p. 6 | text |
+| USCCB *Newsletter*, Feb 2025 | new, f269333c | printed p. 6 | text; now cited in the DDW note |
 | USCCB Liturgical Calendar 2027 | d7997b57 | p. 12 | text |
 | Delehaye, *Synaxarium* (1902; Louvain reprint 1954) | new, IA PDF a7235302 | col. 289, 9 December | image |
 | *Raccolta* (London 1910) | IA PDF c9809a19 | pp. 230, 234 | image; grants historical |
@@ -51,7 +54,7 @@ registered passage; none claims `verified`.
 | Eadmer, PL 159 (Paris: Garnier, 1903) | new, IA PDF bb68eb91 | cols. 301C-302C, 305C-306C | image |
 | Bishop, *Origins* (1904) | new, IA PDF 2e637789 | pp. 38-39; pp. 7-14 | image; text |
 | Bishop, *Liturgica Historica* (1918), essay X | new, IA PDF ff5191e9 | pp. 239, 256-258 | text layer; research-lane images |
-| Stokes, *Félire Óengusso* (1905) | new, IA PDF bd9cb150 | p. 122; p. 129 | image; text |
+| Stokes, *Félire Óengusso* (1905) | new, IA PDF bd9cb150 | p. 122; p. 129 note 3 | image |
 | *Concilia Provincialia Baltimori* (1851) | new, IA PDF 3841a536 | pp. 244, 255-256 | image |
 | PG 96 (1857), John of Euboea | not registered; IA patrologiaecursu96mign_0, e4e31322 | col. 1500A / 1499A | image (research lane) |
 | PG 97, Andrew of Crete, canon | not registered; IA patrologia-graeca_202105 97.pdf, 48a5173a | cols. 1305-1306 | image (research lane) |
@@ -60,7 +63,8 @@ registered passage; none claims `verified`.
 | Mazzocchi, *Kalendarium* vol. 3 (1744) | not registered; IA alexiisymmachima03mazz, 363d97ac | p. 990 | image (research lane) |
 | Holweck, CE 7 (1910) | tracked article text of newadvent 07674d | feast and controversy sections | text; attributed in notes |
 | Glass, CE 10 (1911), "Miraculous Medal" | new, newadvent 10115a 03467d0a | whole | text |
-| Guéranger, *Advent* (1870) | IA PDF b1dac6bc | pp. 400-404 (PDF 416-420) | image; second pass 2026-11-30 |
+| Guéranger, *Advent* (1870) | IA PDF b1dac6bc | pp. 400-404, 415, 422, 424 (PDF 416-420, 431, 438, 440) | image; Shepherd's English of the orations |
+| Thomas, *ST* III q. 27 a. 2 (English Dominican trans.) | tracked text 4597132e | corpus; reply to obj. 3 | text |
 | Nestle 1904 morphology CSV | 3beee6ab | Luke 1:28; Eph 1:6 | text; one tagged edition |
 | Douay-Rheims (Challoner, Gutenberg); Clementine Vulgate; KJV | tracked verse-text artifacts per book | verses as cited | text |
 
@@ -80,6 +84,36 @@ registered passage; none claims `verified`.
   confirmed in Rhalles-Potles. The Naples calendar is known through Mazzocchi's
   transcription. The Basil II calendar rests on Holweck alone.
 
+## What the cold-review remediation changed (2026-11-30)
+
+- *Ineffabilis Deus* p. 96-97: the Mediatrix sentence runs on to "with Her Only-Begotten
+  Son" (CR-001); p. 66: "that thus the law of faith should be established by the law of
+  prayer" states the purpose of earlier popes' Litany and Preface leave (CR-003); p. 62:
+  "the very words in which the Sacred Scriptures speak of the Uncreated Wisdom" (CR-010).
+- The Western question of original sin in Mary predates the feast: Julian and Augustine,
+  *Opus imperfectum* 4.122, read in PL 45 and registered (CR-002).
+- MR 2002 Mass of 8 December read in the text layer: Collect and Post communionem
+  identical to 1862; Super oblata adds *dignanter* and reads *profitemur immunem*; Entrance
+  antiphon *Gaudens gaudebo*; Communion antiphon *Gloriosa dicta sunt de te, Maria, quia ex
+  te ortus est sol iustitiae, Christus Deus noster* (1862/1962: *quia fecit tibi magna qui
+  potens est*); Preface *De mysterio Mariae et Ecclesiae*, new (CR-004, CR-015).
+- Pustet 1862 pp. [111]-[113]: an earlier proper Mass *Venite et videte* whose Collect
+  already reads *dignum Filio tuo habitaculum praeparasti ... qui eam ab omni labe
+  praeservasti*; p. xxxii calls it granted by Pius IX (CR-014). Its date was not found.
+- Holweck's 1910 Eastern dates include the Catholic Copts on 10 December; reported as his
+  (CR-008). Holweck dates the Canterbury council crediting Anselm to 1325 and the restored
+  Canterbury feast to 1328 (CR-012).
+- Judith 13:23 is Ozias's; 15:10 the blessing given with one voice when Joachim the high
+  priest came with his ancients (CR-009).
+- Félire p. 129 note 3 re-read: the objection about February or March is the glossator's,
+  against *alii* (CR-013). Eadmer 301C retranslated (CR-011).
+- Lourdes now rests on AAS 26 (1934); the decretal dates the Tarbes judgment *die octava
+  Ianuarii*, which the study does not repeat; the Occitan form of the self-identification,
+  which the study had from its companion and not from a registered witness, is withdrawn.
+- The Rome column's origin rests on John Paul II (1998, n. 3). Vatican booklets found by a
+  search disagree on whether it was blessed on 8 September or 8 December 1857; no date is
+  given.
+
 ## Negative results and open points
 
 - Thurston-Slater's 1904 Eadmer edition was not obtained: archive.org holds no copy, and
@@ -94,8 +128,10 @@ registered passage; none claims `verified`.
   follows the 1851 printing; the council number is read from its OCR heading.
 - Holweck's statement that Sixtus IV in 1476 "adopted the feast for the entire Latin
   Church" is not repeated.
-- The Pustet inserted leaves are undated. The date of the new Mass for the universal Church
-  was not established from a primary witness.
+- The Pustet inserted leaves are undated. The date of the Mass *Gaudens gaudebo* for the
+  universal Church was not established from a primary witness; Guéranger (1870) attests its
+  use and Holweck dates the new Office to 25 December 1863. The date of the grant of
+  *Venite et videte* was not found.
 - Not compared: the 1969 Normae wording, the 2008 Missal and the *Decreta authentica*
   printing of the 1879 decree.
 - Holy-day law is reported for the United States only.
