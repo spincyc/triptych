@@ -232,3 +232,33 @@ Not reached:
 - the 1969 General Norms, for which no witness is registered.
 
 ### Remediation
+
+- CR-018 repaired: "Their judgment is the one followed here" removed, so the Spanish paragraph ends on Bishop's quoted editor (sections/20-origins.tex:192); the remaining plan pointers are gone (sections/30-controversy.tex:108-112; sections/50-liturgy.tex:15, 190, 260).
+- CR-025 repaired: the seven note formulas and the four other local credits are removed (sections/00-what-the-feast-keeps.tex:97; 10-scripture-and-figure.tex:53, 58, 128; 20-origins.tex:56, 100; 30-controversy.tex:106, 126; 50-liturgy.tex:73, 137, 147; 60-devotion.tex:80). Translatorship is recorded once (sections/90-scope-status-qualifications.tex:87-110). No received English of the *Venite et videte* Collect is registered, so the Collect is described and not printed (sections/50-liturgy.tex:22-35).
+- CR-026 repaired: the record now lists the Baius proposition, the 1862 Vigil rubric, Trent, Gregory XV's rule, Mazzocchi, the 1879 decree, the 1969 and 2002 Norms and the Lourdes formula (sections/90-scope-status-qualifications.tex:100-110). The prayer gloss "purity of heart and body" is removed (sections/50-liturgy.tex:28-35).
+- CR-030 repaired: the 1969 *Calendarium Romanum* was read and registered. Its n. 5 anticipates the solemnity on the Saturday; the Monday transfer is dated to the 2002 printing, and *Mysterii paschalis* (AAS 61) is bound (sections/50-liturgy.tex:150-170, 285, 288).
+- CR2-001 repaired: the 2002 Communion antiphon is described, not printed. The only Latin given is the borrowed clause, quoted from Pustet 1862 p. 372 in its spelling *justitiae*. The appendix, the References and the 2002 and Pustet bindings now say exactly this (sections/50-liturgy.tex:193-210; 90-scope-status-qualifications.tex:72-85; 99-references.tex:83-86).
+- CR2-002 repaired: the Byzantine subsection of chapter 50 is cut. Chapter 20 now speaks of the Byzantine calendar, not of present churches, and reports Holweck's 1910 account: the Orthodox kept the title, and the Eastern Catholics changed it after 1854 (sections/20-origins.tex:10-13, 71-81).
+- CR2-003 repaired: the decretal's formula *certi ... esse possunt* is given as "may be certain", with the cult permitted. The text states that the judgment obliged no one to believe (sections/60-devotion.tex:73-82).
+- CR2-004 repaired: "she became the Mother from whom the Redeemer took his flesh" (sections/70-fruit.tex:61-63).
+- CR2-005 repaired: Pius XI "canonized Bernadette on the feast itself ... in the Vatican Basilica"; the calendar claim is gone (sections/60-devotion.tex:84-86).
+- CR2-006 repaired: both body method paragraphs are deleted. One accurate statement stands in the appendix (sections/90-scope-status-qualifications.tex:40-43, 72-85).
+- CR2-007 repaired: the clause is traced to the Alleluia of the borrowed Mass, Pustet p. 372, and p. xxxii is described correctly as the votive Mass of the Conception (sections/50-liturgy.tex:193-210).
+- CR2-008 repaired: the Gradual's *Benedicta es tu, Virgo Maria* is quoted from the 1862 leaf beside Ozias's Douay words (sections/10-scripture-and-figure.tex:133-143).
+- CR2-009 repaired: the two Masses are named, and "that followed the definition" is dropped (sections/10-scripture-and-figure.tex:6-8, 14-16, 166-167).
+- CR2-010 repaired: Pius IX's pre-1854 grant of a proper Office (Murphy pp. 66-67) is stated (sections/40-from-sixtus-to-pius.tex:187-190), with a table row (sections/50-liturgy.tex:279). Holweck's Passaglia Office of 2 February 1849 is reported (sections/50-liturgy.tex:48-52). *Venite et videte* is plainly undated, and neither date is applied to it (sections/50-liturgy.tex:25; 90-scope-status-qualifications.tex:63-70).
+- CR2-011 repaired: as CR-030 (sections/50-liturgy.tex:150-170, 285, 288).
+- CR2-012 repaired: the Collect is quoted from the 1862 leaf in its spelling (*Immaculatam*, *ut qui*, *ejusdem*, *ejus*, *eumdem*) under a label naming only the 1862 leaves (sections/50-liturgy.tex:58-62, 72).
+- CR2-013 repaired: the Latin-only box and the phrase gloss are gone. The prayer is described in commentary that cannot serve as a translation (sections/50-liturgy.tex:28-35).
+- CR2-014 repaired: as CR-025.
+- CR2-015 repaired: Holweck's "are quoted as opposing it" is reported, with his two propositions given as his general formulation (sections/30-controversy.tex:90-97).
+- CR2-016 repaired: the passage says only that the constitution also argued from the Church's worship (sections/30-controversy.tex:66-69).
+- CR2-017 repaired: one LL gloss and one LB gloss are reported, and *inceptio* is rendered "her beginning" (sections/20-origins.tex:86-100).
+- CR2-018 repaired: the retold patronage sentence is cut (sections/60-devotion.tex:97).
+- CR2-019 repaired: the definition is said to fix the first instant and nothing of the calendar, and 8 December is reckoned from 8 September (sections/00-what-the-feast-keeps.tex:42-47).
+- CR2-020 repaired: "Augustine did not explain how that condition was dissolved in her case" (sections/00-what-the-feast-keeps.tex:97-98).
+- CR2-021 repaired: as CR-018.
+- CR2-022 repaired: the maxim is deleted (sections/30-controversy.tex:108). The section now leads with Holweck's answer (sections/20-origins.tex:60), and the asserted centring is gone (sections/70-fruit.tex:6).
+- CR2-023 repaired: the liturgical argument stands in chapter 40 only (sections/00-what-the-feast-keeps.tex:103-107). Ephesians 1:4 is quoted once (sections/10-scripture-and-figure.tex:87), and the other uses are described (00:60; 60:115; 70:37). The Postcommunion and Collect paraphrases are removed from chapter 50 (sections/50-liturgy.tex:72-75, 107), and chapter 70 refers to the prayers without paraphrase (70:43). The 2026 date stands in chapter 50 only (sections/50-liturgy.tex:224).
+- CR2-024 repaired: Augustine is filed under "Fathers and later witnesses". Every quoted modern text carries one form of rights note, "Rights: Holy See (Libreria Editrice Vaticana); brief quotation." or the USCCB equivalent (sections/99-references.tex:19-90, 98-101).
+- CR2-025 repaired: the undated *Enchiridion* clause is dropped. The appendix keeps the 1910 grants as historical (sections/60-devotion.tex:37).

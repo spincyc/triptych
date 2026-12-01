@@ -57,13 +57,15 @@ unique mediation governs every statement.
 - The feast's Masses: the Tridentine borrowed Nativity Mass, the earlier proper Mass
   *Venite et videte* granted by Pius IX, and the proper Mass *Gaudens gaudebo* (all from a
   Pustet 1862 printing; Guéranger 1870 for its use and Shepherd's English of its
-  orations); what *Gaudens gaudebo* added (*ex morte eiusdem Filii tui praevisa*); the
-  1863 Office (Holweck); the 1879, 1955 and 1960 rank and precedence law; the Missal of
-  Paul VI, which keeps all three orations (Super oblata with *dignanter* and changed word
-  order), changes the Communion antiphon's second half and adds a new Preface (described);
-  the Monday transfer and Lectionary; the 2025 DDW note and the USCCB Newsletter on
-  obligation; the Byzantine feast; the 2026 occurrence; can. 1246 and the United States
-  norm; one table of dated acts with authority grades.
+  orations); what *Gaudens gaudebo* added (*ex morte ejusdem Filii tui praevisa*); Pius
+  IX's pre-1854 Office grant (Murphy) and the 1863 Office (Holweck); the 1879, 1955 and
+  1960 rank and precedence law; the Missal of Paul VI, which keeps all three orations
+  (Super oblata with *dignanter* and changed word order), takes for its Communion antiphon
+  the close of the 1862 Alleluia verse (described) and adds a new Preface (described); the
+  General Norms in two states, 1969 (Saturday anticipation) and 2002 (Monday transfer); the
+  2025 DDW note and the USCCB Newsletter on obligation; the 2026 occurrence; can. 1246 and
+  the United States norm; one table of dated acts with authority grades. The Byzantine feast
+  is treated once, in the origins chapter, with Holweck's 1910 account.
 - Devotion: Raccolta invocations (1910 grants marked historical), the Miraculous Medal
   (reported message; the archiepiscopal approval of 1832; the 1894 feast), Lourdes (from
   the 1933 canonization acts in AAS 26: the self-identification, the diocesan judgment, and
@@ -83,7 +85,8 @@ unique mediation governs every statement.
 - No illustration beyond one table of acts.
 - No reproduction of the postconciliar Preface or of English liturgical translations of
   the present Missal; the three orations it keeps are quoted from the public-domain 1862
-  witness, and the 2002 differences are cited as single words.
+  witness, the 2002 differences are cited as single words, and the 2002 Communion antiphon
+  and Preface are described, not quoted.
 
 ## Evidence classes kept distinct
 
@@ -97,16 +100,22 @@ earlier `\term` is withdrawn because the web shim deliberately renders it bold.
 
 ## Rights
 
-Public-domain witnesses are quoted freely (1855 Murphy, Pustet 1862, 1962 orations,
-Douay-Rheims, Vulgate, KJV, Raccolta 1910, PL 45, PL 159, Bishop, Bullarium, ASS 12,
+Public-domain witnesses are quoted freely (1855 Murphy, Pustet 1862, Douay-Rheims, Vulgate, KJV, Raccolta 1910, PL 45, PL 159, Bishop, Bullarium, ASS 12,
 Baltimore 1851, Catholic Encyclopedia, Guéranger and Shepherd 1870). Holy See texts after
 1931 (AAS 26, 47 and 52, LG, SC, CCC, MPF, Fulgens corona, John Paul II 1998, Leo XIV
-2025, OLM 1981, MR 2002, DDW 2025) and USCCB texts are quoted briefly with attribution.
+2025, MR 1962 rubrics, Calendarium Romanum 1969, OLM 1981, MR 2002, DDW 2025) and USCCB
+texts are quoted briefly with attribution, and each carries the same form of rights note in
+the References.
 Under `guidance/liturgical-text-publication-policy.md` §8.2, the 2002 Collect, Super
 oblata and Post communionem are established from the 1862 public-domain witness and
-quoted in that form; the edition-specific changes (*dignanter*, *profitemur immunem*, the
-Communion antiphon's *quia ex te ortus est sol iustitiae*, itself in the 1862 votive
-Mass) are cited singly; the newly composed Preface is described only. No liturgical
-prayer is translated or composed by the author; prayers in English are Shepherd's (1870),
-the Raccolta's, or the Holy See's. Translations of non-liturgical texts are the author's
-and recorded once in the scope appendix.
+quoted in that form, in the 1862 spelling, with ligatures as two letters and stress
+accents omitted (a recorded orthographic decision, not a silent one). The edition-specific
+changes (*dignanter*, *profitemur immunem*) are cited as single words. The 2002 Communion
+antiphon recentonises two older texts, so under §8.2 nothing of it is printed as 2002 text:
+it is described, and the 1862 Alleluia clause it borrows is quoted from p. 372 in the 1862
+spelling. The newly composed Preface is described only. No liturgical prayer, antiphon or
+chant text is translated or composed by the author; where no received English is
+registered (the *Venite et videte* Collect, the Gradual, the 1862 Alleluia verse) the text
+is described or set beside the Douay verse it adapts. Prayers in English are Shepherd's
+(1870), the Raccolta's, or the Holy See's. Translatorship is recorded once, in the scope
+appendix; no note carries a translator formula.

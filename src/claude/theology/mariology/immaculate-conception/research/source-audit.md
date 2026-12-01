@@ -12,9 +12,10 @@ registered passage; none claims `verified`.
 
 | Witness | Artifact (SHA-256 prefix) | Locus | How read |
 |---|---|---|---|
-| *Ineffabilis Deus*, Murphy trans., Dublin 1855 | 1855 Murphy bilingual facsimile b543bb68 | pp. 62-69, 91, 95-97 | image (pp. 62-63, 66, 91, 96-97 re-read in remediation) |
+| *Ineffabilis Deus*, Murphy trans., Dublin 1855 | 1855 Murphy bilingual facsimile b543bb68 | pp. 62-69, 91, 95-97 | image (pp. 62-63, 66, 91, 96-97 re-read in remediation; pp. 66-67 in verification remediation) |
 | Denzinger, patristica.net Latin | patristica-latin-html 604f24c4 | DS 1400, 1425-1426, 1516, 1973, 2015-2017, 2803-2804 | text |
 | Augustine, *Opus imperfectum* 4.122, PL 45 (1845) | new, IA PDF 7a288d2b (leaf renders n0 c082141d, n216 6e8c4462) | cols. 1417-1418 | image |
+| Paul VI, *Mysterii paschalis*, 14 Feb 1969 | AAS 61 Vatican PDF 21d29104 (registered) | pp. 222-226 | text layer; approves Norms and Calendar from 1 Jan 1970; does not print the Norms |
 | Pius XI, canonization of Bernadette, 8 Dec 1933 | AAS 26 Vatican PDF 1c1c2531 (registered) | pp. 5, 7, 74-75 | image (pp. 5, 7, 75) |
 | John Paul II, prayer at Piazza di Spagna, 8 Dec 1998 | new, html 8414543a | n. 3 | text; same-day re-fetch identical |
 | Innocent XII, *In excelsa*, 15 May 1693 | Bullarium 20 facsimile 735b6cbc | p. 522 (PDF 556) | image |
@@ -36,8 +37,9 @@ registered passage; none claims `verified`.
 
 | Witness | Artifact | Locus | How read |
 |---|---|---|---|
-| Missale Romanum, Pustet 1862 | IA facsimile 363d6fc3 | pp. 371-373; pp. [111]-[113] (PDF 781-783); p. xxxii (PDF 892); inserted leaves PDF 899-901 | image; inserted leaves undated |
-| Missale Romanum 1962 | CMAA facsimile 648fdb8f | printed pp. 437-438 (PDF 518-519) | image; Communion and Preface read in remediation |
+| Missale Romanum, Pustet 1862 | IA facsimile 363d6fc3 | pp. 371-373 (p. 372 = PDF 458); pp. [111]-[113] (PDF 781-783); p. xxxii (PDF 892); inserted leaves PDF 899-901 | image; inserted leaves undated; Collect, Gradual and p. 372 Alleluia re-read in verification remediation |
+| Calendarium Romanum, editio typica 1969 | new, IA PDF 745b2e78 | p. 12 (Normae n. 5); p. 32 (8 December) | image (p. 12, title page); text layer (p. 32) |
+| Missale Romanum 1962 | CMAA facsimile 648fdb8f | printed pp. 437-438 (PDF 518-519) | image; cited for rubrics and pages; its orations are quoted only in the 1862 form |
 | Ordo Lectionum Missae 1981 | IA scan ed4bc14e | n. 689, p. 318 | image |
 | Missale Romanum 2002 | secondary digital PDF 0b458944 | Normae n. 5; calendar; Mass of 8 December (antiphons, Collect, Super oblata, Preface, Post communionem) | text layer, not a facsimile |
 | USCCB complementary norm, can. 1246 | new, 6db87f62 | decree text | text, whole |
@@ -94,9 +96,10 @@ registered passage; none claims `verified`.
   *Opus imperfectum* 4.122, read in PL 45 and registered (CR-002).
 - MR 2002 Mass of 8 December read in the text layer: Collect and Post communionem
   identical to 1862; Super oblata adds *dignanter* and reads *profitemur immunem*; Entrance
-  antiphon *Gaudens gaudebo*; Communion antiphon *Gloriosa dicta sunt de te, Maria, quia ex
-  te ortus est sol iustitiae, Christus Deus noster* (1862/1962: *quia fecit tibi magna qui
-  potens est*); Preface *De mysterio Mariae et Ecclesiae*, new (CR-004, CR-015).
+  antiphon *Gaudens gaudebo*; the Communion antiphon keeps the opening of the 1862
+  Communion and replaces its Magnificat clause with the close of the Alleluia verse of the
+  1862 Mass of the Conception (p. 372); Preface *De mysterio Mariae et Ecclesiae*, new
+  (CR-004, CR-015). The 2002 antiphon is described, not quoted (CR2-001).
 - Pustet 1862 pp. [111]-[113]: an earlier proper Mass *Venite et videte* whose Collect
   already reads *dignum Filio tuo habitaculum praeparasti ... qui eam ab omni labe
   praeservasti*; p. xxxii calls it granted by Pius IX (CR-014). Its date was not found.
@@ -113,6 +116,32 @@ registered passage; none claims `verified`.
 - The Rome column's origin rests on John Paul II (1998, n. 3). Vatican booklets found by a
   search disagree on whether it was blessed on 8 September or 8 December 1857; no date is
   given.
+
+## What the verification remediation changed (2026-11-30)
+
+- The 2002 Communion antiphon is no longer printed. The study describes it and quotes the
+  1862 Alleluia clause it borrows, from p. 372, in the 1862 spelling (CR2-001, CR2-007).
+- Pustet p. xxxii is the votive Mass of the Conception, whose Paschaltide Alleluia repeats
+  the *Felix es* verse; the grant note for *Venite et videte* stands on the same page.
+- The *Gaudens gaudebo* Collect is quoted from the 1862 leaf (PDF 899) in its spelling,
+  *Immaculatam ... ut qui ... ejusdem ... ejus ... eumdem* (CR2-012). The Gradual reads
+  *Benedicta es tu, Virgo Maria, a Domino Deo excelso, prae omnibus mulieribus super
+  terram*, headed "Judith. 13, 25" in the leaf (CR2-008).
+- The *Venite et videte* Collect is described, not printed, since no received English is
+  registered (CR2-013).
+- Murphy pp. 66-67: Pius IX appointed a proper Office of the Immaculate Conception and
+  granted it to the universal Church before the definition (CR2-010).
+- Holweck, read again: the Greek Orthodox "continue to call it 'Conception of St. Anne'";
+  the Eastern Catholics "have since 1854 changed the name of the feast" (CR2-002); Peter
+  Damian to Albert the Great "are quoted as opposing it", and the two propositions are his
+  general formulation (CR2-015); Passaglia's Office "approved 2 Feb., 1849" (CR2-010).
+- AAS 26 p. 75: the judgment's formula is *fideles certi de apparitionis veritate esse
+  possunt*, with the cult permitted; reported as a permission that obliges no one (CR2-003).
+- Stokes p. 129 n. 3 prints one LL gloss and one LB gloss; *inceptio* is rendered
+  "beginning" (CR2-017).
+- The 1969 Calendarium Romanum registered: n. 5 anticipates on the Saturday; 8 December
+  *Sollemnitas* (CR2-011, CR-030).
+- Douay Psalm 65:5, 86:3 and Malachias 4:2 added to the Scripture bindings.
 
 ## Negative results and open points
 
@@ -131,9 +160,14 @@ registered passage; none claims `verified`.
 - The Pustet inserted leaves are undated. The date of the Mass *Gaudens gaudebo* for the
   universal Church was not established from a primary witness; Guéranger (1870) attests its
   use and Holweck dates the new Office to 25 December 1863. The date of the grant of
-  *Venite et videte* was not found.
-- Not compared: the 1969 Normae wording, the 2008 Missal and the *Decreta authentica*
-  printing of the 1879 decree.
+  *Venite et videte* was not found. Holweck's date for Passaglia's Office (2 February 1849)
+  and Pius IX's pre-1854 grant of a proper Office (Murphy pp. 66-67) are reported, and
+  neither is applied to the Masses.
+- The 1969 Normae (n. 5: *sabbato anticipantur*) and the 2002 printing (Monday transfer)
+  differ. The instrument and date of the change were not found; the study dates each rule
+  only by the witness read.
+- Not compared: the 2008 Missal and the *Decreta authentica* printing of the 1879 decree.
+- AAS 61 (1969) prints *Mysterii paschalis* but not the Norms or the Calendar.
 - Holy-day law is reported for the United States only.
 
 ## Claim-to-source rule
