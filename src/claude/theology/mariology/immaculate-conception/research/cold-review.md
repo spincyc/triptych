@@ -365,3 +365,25 @@ Not reached:
 - the Douay and Vulgate wording.
 
 ### Remediation
+
+- CR2-015 repaired: as CR3-001.
+- CR3-001 repaired: the "century and a half" sentence now covers only the theologians after Bernard. Holweck's list is given as his and without Peter Damian, whose place before Bernard no registered witness dates (sections/30-controversy.tex:90-93).
+- CR3-002 repaired: the chapter now opens with Sixtus IV's 1477 grant and approved Office, and with Pius IX's "proper Office and Mass" (Murphy p. 64). The Tridentine borrowed Mass is said to have come "instead", and *Venite et videte* is "the earlier" of the two proper Masses of 1862 (sections/50-liturgy.tex:3-17; 10-scripture-and-figure.tex:99-103).
+- CR3-003 repaired: *Conceptionis ejus* is printed as on Pustet pp. 371-372 (sections/40-from-sixtus-to-pius.tex:71, 74).
+- CR3-004 repaired: the Baptist sentence and the denial are removed. The constitution's two steps are stated as pp. 62 and 67 give them, without "liturgical witness" (sections/40-from-sixtus-to-pius.tex:196-201).
+- CR3-005 repaired: each sentence is rewritten on its own terms:
+  - table lead (sections/50-liturgy.tex:265-266);
+  - the Preface "gives thanks" (sections/70-fruit.tex:23-25);
+  - Ephesians is applied to Mary by the Catechism, CCC 492, not by the reading (sections/70-fruit.tex:36-39);
+  - the Postcommunion "asks" in Shepherd's words (sections/70-fruit.tex:43-45);
+  - "Its date places" (sections/70-fruit.tex:74-77);
+  - "made from two older texts" (sections/90-scope-status-qualifications.tex:82).
+- CR3-006 repaired: each residual instance is rewritten in plain words:
+  - sections/10-scripture-and-figure.tex:127, 150, 159;
+  - sections/20-origins.tex:23, 111;
+  - sections/30-controversy.tex:21-23, 86, 95;
+  - sections/50-liturgy.tex:32, 42, 52, 78, 86, 144, 242;
+  - sections/60-devotion.tex:3, 63, 106, 130;
+  - sections/90-scope-status-qualifications.tex:17, 24-25, 50;
+  - sections/99-references.tex:98.
+- CR3-007 repaired: the row reads "vigil and octave suppressed, with most others" (sections/50-liturgy.tex:288).
