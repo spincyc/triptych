@@ -178,6 +178,20 @@
     return target.href;
   }
 
+  function applyProgress(container, bar, fill, current, value) {
+    if (value === null) {
+      container.dataset.progress = 'indeterminate';
+      bar.removeAttribute('aria-valuenow');
+      fill.style.removeProperty('width');
+      return null;
+    }
+    const next = Math.max(current === null ? 0 : current, value);
+    container.dataset.progress = 'determinate';
+    bar.setAttribute('aria-valuenow', String(Math.round(next * 100)));
+    fill.style.width = (next * 100).toFixed(1) + '%';
+    return next;
+  }
+
   function install(root, descriptor, options) {
     if (installations.has(root)) return installations.get(root);
     options = options || {};
@@ -197,14 +211,56 @@
       progress.setAttribute('data-native-print-progress', '');
       status.after(progress);
     }
+    let bar = root.querySelector('[data-native-print-bar]');
+    let fill = bar ? bar.querySelector('[data-native-print-fill]') : null;
+    if (!bar) {
+      bar = document.createElement('div');
+      bar.className = 'native-print-bar';
+      bar.setAttribute('data-native-print-bar', '');
+      bar.setAttribute('role', 'progressbar');
+      bar.setAttribute('aria-label', 'PDF generation progress');
+      bar.setAttribute('aria-valuemin', '0');
+      bar.setAttribute('aria-valuemax', '100');
+      bar.hidden = true;
+      progress.after(bar);
+    }
+    if (!fill) {
+      fill = document.createElement('span');
+      fill.className = 'native-print-bar__fill';
+      fill.setAttribute('data-native-print-fill', '');
+      bar.appendChild(fill);
+    }
+    let hint = root.querySelector('[data-native-print-hint]');
+    if (!hint) {
+      hint = document.createElement('p');
+      hint.className = 'native-print-hint';
+      hint.setAttribute('data-native-print-hint', '');
+      hint.textContent = 'Keep this tab visible until it finishes.';
+      hint.hidden = true;
+      bar.after(hint);
+    }
     const filename = chosen.filename || fallbackName(chosen.id);
     let generation = 0;
     let active = null;
     let currentURL = null;
     let state = 'idle';
+    let share = null;
 
     function announce(message) {
       if (status.textContent !== message) status.textContent = message;
+    }
+
+    function setProgress(value) {
+      if (value === false) {
+        share = null;
+        bar.hidden = true;
+        delete root.dataset.progress;
+        bar.removeAttribute('aria-valuenow');
+        fill.style.removeProperty('width');
+        return;
+      }
+      bar.hidden = false;
+      share = applyProgress(root, bar, fill, share, value);
     }
 
     function render(next) {
@@ -214,8 +270,18 @@
       start.disabled = busy;
       cancel.hidden = !busy;
       download.hidden = !currentURL;
-      if (!currentURL) download.removeAttribute('href');
+      hint.hidden = !busy;
+      if (!currentURL) {
+        for (const name of ['href', 'download', 'target', 'rel', 'aria-label']) download.removeAttribute(name);
+      }
       if (!busy) progress.textContent = '';
+      if (busy) {
+        if (share === null) setProgress(null);
+      } else if (next === 'ready') {
+        setProgress(1);
+      } else {
+        setProgress(false);
+      }
     }
 
     // Move focus only when it is still with these controls (or was dropped to
@@ -235,14 +301,10 @@
 
     function report(message, detail) {
       if (detail && detail.stage === 'ready') return;
-      if (detail && typeof detail.stage === 'string' && Number.isFinite(detail.loadedBytes) &&
-          Number.isFinite(detail.totalBytes) && detail.totalBytes > 0) {
-        announce(detail.stage + '… Keep this page visible until it finishes.');
-        progress.textContent = mebibytes(detail.loadedBytes) + ' of ' + mebibytes(detail.totalBytes) + ' MiB';
-      } else {
-        announce(message);
-        progress.textContent = '';
-      }
+      const next = stage(message, detail);
+      if (next.label) announce(next.label);
+      progress.textContent = next.amount;
+      if (next.share !== null) setProgress(next.share);
     }
 
     // Abort an in-flight build only. A finished PDF is left alone.
@@ -261,8 +323,10 @@
       const ownGeneration = generation;
       if (active) active.abort();
       discard();
+      share = null;
       const controller = new AbortController();
       active = controller;
+      progress.textContent = '';
       render('preparing');
       announce('Preparing the TeX PDF…');
       focus(cancel);
@@ -278,6 +342,15 @@
         download.href = currentURL;
         download.download = filename;
         download.setAttribute('aria-label', 'Download PDF — ' + chosen.title);
+        // A service PDF is another origin, where `download` is ignored: open it
+        // beside this page rather than in place of it.
+        if (!currentURL.startsWith('blob:')) {
+          download.target = '_blank';
+          download.rel = 'noopener';
+        } else {
+          download.removeAttribute('target');
+          download.removeAttribute('rel');
+        }
         render('ready');
         announce('The TeX PDF is ready. Use Download PDF to open or save it.');
         focus(download);
@@ -510,6 +583,14 @@
   function showPopover(link) {
     popover();
     if (!parts.root.isConnected) document.body.appendChild(parts.root);
+    // The popover mounts on <body>, outside `.section-toned`, so mirror the
+    // link's inherited section colour onto it for the bar and action.
+    const style = link && link.isConnected ? getComputedStyle(link) : null;
+    for (const property of ['--section-ink', '--section-accent']) {
+      const value = style ? style.getPropertyValue(property).trim() : '';
+      if (value) parts.root.style.setProperty(property, value);
+      else parts.root.style.removeProperty(property);
+    }
     if (POPOVER_API) {
       if (parts.root.matches(':popover-open')) parts.root.hidePopover();
       // `source` puts the popover next to its link in the focus order where supported.
@@ -537,16 +618,7 @@
   }
 
   function setShare(job, value) {
-    if (value === null) {
-      parts.root.dataset.progress = 'indeterminate';
-      parts.bar.removeAttribute('aria-valuenow');
-      parts.fill.style.removeProperty('width');
-      return;
-    }
-    job.share = Math.max(job.share === null ? 0 : job.share, value);
-    parts.root.dataset.progress = 'determinate';
-    parts.bar.setAttribute('aria-valuenow', String(Math.round(job.share * 100)));
-    parts.fill.style.width = (job.share * 100).toFixed(1) + '%';
+    job.share = applyProgress(parts.root, parts.bar, parts.fill, job.share, value);
   }
 
   function announce(text) {

@@ -459,6 +459,57 @@ class InPlaceGenerationTests(unittest.TestCase):
         # No room below, so it sits above rather than over the link.
         self.assertLessEqual(observed["popoverBox"]["bottom"], observed["linkBox"]["top"], observed)
 
+    def test_popover_inherits_active_section_colour_and_notice_error_token(self):
+        gap = ' style="margin-top:110px"'
+        content = (
+            '<div class="section-toned section-green"><p><a id="green" class="page-action page-action--pdf" href="'
+            + rel(PRINT) + '?print=1">Generate PDF</a></p></div>'
+            '<div class="section-toned section-gold"' + gap + '><p><a id="gold" class="page-action page-action--pdf" href="'
+            + rel(OTHER) + '?print=1">Generate PDF</a></p></div>'
+            '<div' + gap + '><p><a id="plain" class="page-action page-action--pdf" href="'
+            + rel(PRINT) + '?print=1">Generate PDF</a></p></div>'
+        )
+        head, tail = native.link_extras(READER, content)
+        page = ('<!doctype html><html><head><meta charset="utf-8">'
+                '<link rel="stylesheet" href="' + rel("assets/site.css") + '">' + head + '</head>'
+                '<body>' + content + '<script>' + HOOK + '</script>' + tail + '</body></html>')
+        responses = {
+            **reader_page(),
+            READER: page,
+            "assets/site.css": (ROOT / "release/public-alpha/assets/site.css").read_text(),
+        }
+        tokens = """(()=>{const root=document.querySelector('[data-native-print-popover]'),
+          fill=root.querySelector('.native-print-popover__fill'),
+          action=root.querySelector('.native-print-popover__action'),
+          status=root.querySelector('.native-print-popover__status');
+          return {parentIsBody:root.parentElement===document.body,state:root.dataset.state,
+            inlineInk:root.style.getPropertyValue('--section-ink').trim(),
+            inlineAccent:root.style.getPropertyValue('--section-accent').trim(),
+            fillBg:getComputedStyle(fill).backgroundColor,
+            actionColor:getComputedStyle(action).color,
+            statusColor:getComputedStyle(status).color};})()"""
+        seen = drive({"responses": responses, "acts": [
+            *opened(),
+            {"do": "click", "selector": "#green"}, wait("calls.length===1"),
+            act("calls[0].release()"), wait("snap().state==='ready'"), act(tokens, "greenReady"),
+            {"do": "click", "selector": "#gold"}, wait("calls.length===2"),
+            act("calls[1].fail()"), wait("snap().state==='error'"), act(tokens, "goldError"),
+            {"do": "click", "selector": "#plain"}, wait("calls.length===3"),
+            act("calls[2].release()"), wait("snap().state==='ready'"), act(tokens, "plainReady"),
+        ]})
+        green = seen["greenReady"]
+        self.assertTrue(green["parentIsBody"], green)
+        self.assertEqual((green["fillBg"], green["actionColor"]), ("rgb(29, 87, 57)", "rgb(29, 87, 57)"), green)
+        self.assertEqual((green["inlineInk"], green["inlineAccent"]), ("#1d5739", "#2c7a51"), green)
+        gold = seen["goldError"]
+        self.assertTrue(gold["parentIsBody"], gold)
+        self.assertEqual((gold["fillBg"], gold["actionColor"], gold["statusColor"]),
+                         ("rgb(126, 88, 2)", "rgb(126, 88, 2)", "rgb(122, 47, 47)"), gold)
+        plain = seen["plainReady"]
+        self.assertTrue(plain["parentIsBody"], plain)
+        self.assertEqual((plain["inlineInk"], plain["inlineAccent"]), ("", ""), plain)
+        self.assertEqual((plain["fillBg"], plain["actionColor"]), ("rgb(111, 40, 49)", "rgb(111, 40, 49)"), plain)
+
 
 if __name__ == "__main__":
     unittest.main()

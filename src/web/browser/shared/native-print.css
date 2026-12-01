@@ -1,37 +1,134 @@
-/* The print page's Generate PDF controls. Every Generate PDF control — the
-   reader toolbar's, a source reader's in its breadcrumb row, and this page's
-   own button — is a page action, drawn once by site.css (`.page-action`,
-   guidance/corpus-browser-vision.md, "Page actions", 2026-11-17); this file
-   adds only the print page's layout and its states: busy, ready, status and
-   progress. Colours, focus and sizes come from the site's role tokens and the
-   page's section colour. The fallbacks only cover a page opened outside the
-   site. */
-.native-print-actions { border-block: 1px solid var(--hairline, var(--line, #b8b0a3)); padding-block: 1rem; margin-block: 1rem; }
-.native-print-actions__controls {
+/* The print page's Generate PDF controls and the in-place progress popover.
+   Every Generate PDF control — the reader toolbar's, a source reader's in its
+   breadcrumb row, and this page's own button — is a page action, drawn once by
+   site.css (`.page-action`, guidance/corpus-browser-vision.md, "Page actions",
+   2026-11-17); this file adds only the print page's layout and its states:
+   busy, ready, status and progress. Colours, focus, radii, typography and
+   sizes come from the site's role tokens and the page's section colour. The
+   fallbacks only cover a page opened outside the site. */
+.native-print-landing > header h1 {
+  margin: 0 0 .35rem;
+  color: var(--ink, #302d29);
+  font-size: clamp(1.75rem, 3vw, 2.5rem);
+  line-height: 1.16;
+}
+.native-print-landing .native-print-landing__label {
+  margin: 0 0 1rem;
+  color: var(--muted, #6a635a);
+  font: 600 .8125rem/1.4 var(--font-ui, sans-serif);
+}
+.native-print-landing .native-print-landing__reader {
+  margin: 1rem 0 0;
+  font: 600 .875rem/1.4 var(--font-ui, sans-serif);
+}
+
+.native-print-actions {
+  margin-block: 1rem;
+  padding-block: 1rem;
+  border-block: 1px solid var(--hairline, var(--line, #d2c8ba));
+}
+.native-print-actions .native-print-actions__controls {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
   gap: .375rem;
-  margin-block: .75rem 0;
+  margin: 0;
 }
 /* The finished PDF is the one filled control: the result, not another choice. */
-.native-print-actions .native-print-actions__download {
+.native-print-actions .native-print-actions__download,
+.native-print-actions a.page-action.page-action--pdf.native-print-actions__download {
   --page-action-surface: var(--section-ink, var(--rubric-dark, #6f2831));
   border-color: var(--section-ink, var(--rubric-dark, #6f2831));
   color: #fff;
 }
-.native-print-actions .native-print-actions__download:hover:not(:disabled) {
+.native-print-actions .native-print-actions__download:hover:not(:disabled),
+.native-print-actions a.page-action.page-action--pdf.native-print-actions__download:hover:not(:disabled) {
   --page-action-surface: var(--ink, #302d29);
   border-color: var(--ink, #302d29);
   color: #fff;
 }
 .native-print-actions [hidden] { display: none !important; }
-.native-print-actions [data-native-print-status] { min-height: 1.5em; margin-block: .5rem 0; }
+.native-print-actions .native-print-actions__status {
+  max-width: 28rem;
+  margin-top: .75rem;
+}
+.native-print-actions:is(:not([data-native-print-state]), [data-native-print-state="idle"]) .native-print-actions__status {
+  margin-top: 0;
+}
+.native-print-actions .native-print-actions__head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: .25rem .75rem;
+}
+.native-print-actions [data-native-print-status] {
+  flex: 1 1 auto;
+  min-width: 0;
+  margin: 0;
+  color: var(--ink, #302d29);
+  font: .875rem/1.45 var(--font-ui, sans-serif);
+}
+.native-print-actions > [data-native-print-status]:not(:empty) { margin-top: .75rem; }
 /* An empty status leaves no gap; the live region stays in place for later messages. */
 .native-print-actions [data-native-print-status]:empty { min-height: 0; margin: 0; }
-.native-print-progress { margin-block: .25rem 0; color: var(--muted, #6a635a); font-size: .9em; font-variant-numeric: tabular-nums; }
-.native-print-progress:empty { display: none; }
-.native-print-archive { font-size: .9em; margin-block: .75rem 0; }
+.native-print-actions .native-print-progress {
+  flex: none;
+  margin: 0;
+  color: var(--muted, #6a635a);
+  font: .875rem/1.45 var(--font-ui, sans-serif);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+.native-print-actions .native-print-progress:empty { display: none; }
+.native-print-actions .native-print-hint {
+  margin: .35rem 0 0;
+  color: var(--muted, #6a635a);
+  font: .8125rem/1.4 var(--font-ui, sans-serif);
+}
+.native-print-actions .native-print-archive {
+  margin: .75rem 0 0;
+  color: var(--muted, #6a635a);
+  font: .8125rem/1.45 var(--font-ui, sans-serif);
+}
+.native-print-actions noscript p {
+  margin: .75rem 0 0;
+  color: var(--muted, #6a635a);
+  font: .875rem/1.45 var(--font-ui, sans-serif);
+}
+.native-print-actions[data-native-print-state="error"] [data-native-print-status],
+.native-print-popover[data-state="error"] .native-print-popover__status {
+  color: var(--notice, #7a2f2f);
+}
+
+/* Shared progress bar for the print page and the in-place popover. */
+.native-print-bar,
+.native-print-popover__bar {
+  height: 4px;
+  border-radius: var(--radius, .2rem);
+  background: var(--hairline, var(--line, #d2c8ba));
+  overflow: hidden;
+}
+.native-print-bar { margin-top: .45rem; }
+.native-print-popover__bar { margin-top: .3rem; }
+.native-print-bar__fill,
+.native-print-popover__fill {
+  display: block;
+  width: 0;
+  height: 100%;
+  border-radius: inherit;
+  background: var(--section-ink, var(--rubric-dark, #6f2831));
+  transition: width .3s ease-out;
+}
+.native-print-actions[data-progress="indeterminate"] .native-print-bar__fill,
+.native-print-popover[data-progress="indeterminate"] .native-print-popover__fill {
+  width: 35%;
+  animation: native-print-sweep 1.3s ease-in-out infinite;
+}
+@keyframes native-print-sweep {
+  from { transform: translateX(-100%); }
+  to { transform: translateX(290%); }
+}
 
 /* The small popover a print link opens beside itself while it generates in
    place. The root never sets `display`, which would override the closed
@@ -44,8 +141,8 @@
   width: min(19rem, calc(100vw - 16px));
   margin: 0;
   padding: .4rem .45rem .5rem .65rem;
-  border: 1px solid var(--line, #d2c8ba);
-  border-radius: .3rem;
+  border: 1px solid var(--hairline-strong, var(--line, #d2c8ba));
+  border-radius: var(--radius, .2rem);
   background: var(--surface, #f8f5ef);
   box-shadow: 0 .4rem 1.2rem rgba(63, 52, 42, .16);
   color: var(--ink, #302d29);
@@ -60,54 +157,49 @@
   white-space: nowrap;
 }
 .native-print-popover__amount:empty { display: none; }
-.native-print-popover__action {
-  color: var(--rubric-dark, #6f2831);
+.native-print-popover .native-print-popover__action {
+  color: var(--section-ink, var(--rubric-dark, #6f2831));
   font-weight: 600;
   white-space: nowrap;
 }
 .native-print-popover__action[hidden] { display: none; }
 .native-print-popover__close {
+  display: inline-flex;
   flex: none;
+  align-items: center;
+  justify-content: center;
   width: 1.5rem;
   height: 1.5rem;
   padding: 0;
   border: 0;
-  border-radius: .2rem;
+  border-radius: var(--radius, .2rem);
   background: transparent;
   color: var(--muted, #6a635a);
   font: 1.15rem/1 var(--font-ui, sans-serif);
   cursor: pointer;
 }
-.native-print-popover__close:hover { color: var(--ink, #302d29); background: var(--line, #d2c8ba); }
-.native-print-popover :is(a, button):focus-visible { outline: 2px solid var(--focus-ring, #1f5d8b); outline-offset: 1px; }
-.native-print-popover__bar {
-  height: 4px;
-  margin-top: .3rem;
-  border-radius: 2px;
-  background: var(--line, #d2c8ba);
-  overflow: hidden;
+.native-print-popover__close:hover {
+  color: var(--ink, #302d29);
+  background: color-mix(in srgb, var(--section-accent, var(--rubric, #8f3540)) 9%, var(--surface, #f8f5ef));
 }
-.native-print-popover__fill {
-  display: block;
-  width: 0;
-  height: 100%;
-  border-radius: inherit;
-  background: var(--rubric-dark, #6f2831);
-  transition: width .3s ease-out;
-}
-.native-print-popover[data-progress="indeterminate"] .native-print-popover__fill {
-  width: 35%;
-  animation: native-print-sweep 1.3s ease-in-out infinite;
-}
-@keyframes native-print-sweep {
-  from { transform: translateX(-100%); }
-  to { transform: translateX(290%); }
-}
+.native-print-popover :is(a, button):focus-visible { outline: 3px solid var(--focus-ring, #1f5d8b); outline-offset: 2px; }
 .native-print-popover[data-state="error"] .native-print-popover__bar { display: none; }
 .native-print-popover__hint { margin: .3rem 0 0; color: var(--muted, #6a635a); font-size: .75rem; }
 .native-print-popover:not([data-state="preparing"]) .native-print-popover__hint { display: none; }
+
+@media (pointer: coarse) {
+  .native-print-popover__close {
+    width: var(--control-compact, 2.25rem);
+    height: var(--control-compact, 2.25rem);
+    min-width: var(--control-compact, 2.25rem);
+    min-height: var(--control-compact, 2.25rem);
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
+  .native-print-bar__fill,
   .native-print-popover__fill { transition: none; }
+  .native-print-actions[data-progress="indeterminate"] .native-print-bar__fill,
   .native-print-popover[data-progress="indeterminate"] .native-print-popover__fill {
     width: 100%;
     animation: none;
@@ -116,9 +208,15 @@
 }
 
 @media (forced-colors: active) {
-  .native-print-popover { border-color: CanvasText; }
+  .native-print-actions .native-print-actions__download,
+  .native-print-actions a.page-action.page-action--pdf.native-print-actions__download {
+    border-color: ButtonText;
+  }
+  .native-print-bar,
   .native-print-popover__bar { border: 1px solid CanvasText; }
+  .native-print-bar__fill,
   .native-print-popover__fill { background: Highlight; }
+  .native-print-popover { border-color: CanvasText; }
   .native-print-popover :is(a, button):focus-visible { outline-color: Highlight; }
 }
 @media print { :is(.native-print-actions, .native-print-popover, .print-actions, .native-print-action) { display: none !important; } }

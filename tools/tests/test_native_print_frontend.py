@@ -317,11 +317,18 @@ def interactive_fixture():
 
 
 SNAPSHOT = """(()=>{const root=document.querySelector('[data-native-print]'),q=s=>root.querySelector(s);
-  const download=q('[data-native-print-download]');
-  return {state:root.dataset.nativePrintState,status:q('[data-native-print-status]').textContent,
+  const download=q('[data-native-print-download]'),bar=q('[data-native-print-bar]'),hint=q('[data-native-print-hint]');
+  return {state:root.dataset.nativePrintState,progressState:root.dataset.progress||null,
+    status:q('[data-native-print-status]').textContent,
+    statusColor:getComputedStyle(q('[data-native-print-status]')).color,
     progress:q('[data-native-print-progress]').textContent,startDisabled:q('[data-native-print-start]').disabled,
     cancelHidden:q('[data-native-print-cancel]').hidden,downloadHidden:download.hidden,href:download.getAttribute('href'),
-    filename:download.download,focus:document.activeElement.dataset&&Object.keys(document.activeElement.dataset)[0]||document.activeElement.id||document.activeElement.tagName,
+    filename:download.download,target:download.getAttribute('target'),rel:download.getAttribute('rel'),
+    barHidden:bar?bar.hidden:null,barRole:bar?bar.getAttribute('role'):null,
+    valuenow:bar?bar.getAttribute('aria-valuenow'):null,
+    fillWidth:bar&&bar.querySelector('[data-native-print-fill]')?bar.querySelector('[data-native-print-fill]').style.width:null,
+    hintHidden:hint?hint.hidden:null,
+    focus:document.activeElement.dataset&&Object.keys(document.activeElement.dataset)[0]||document.activeElement.id||document.activeElement.tagName,
     calls:calls.length,aborted:calls.map(call=>call.aborted),hash:location.hash,announcements,downloads};})()"""
 
 
@@ -336,9 +343,13 @@ class NativeInteractionTests(unittest.TestCase):
         observed = drive({"responses": interactive_fixture(), "acts": [
             {"do": "navigate", "url": "/papal-documents/example.html"},
             wait("document.querySelector('[data-native-print]').dataset.nativePrintState==='idle'"),
-            act("(()=>{const style=getComputedStyle(document.querySelector('[data-native-print-start]'));"
+            act("(()=>{const q=s=>document.querySelector(s),style=getComputedStyle(q('[data-native-print-start]'));"
                 "return {font:style.fontFamily,border:style.borderTopStyle,radius:style.borderTopLeftRadius,"
-                "statusHeight:document.querySelector('[data-native-print-status]').getBoundingClientRect().height};})()", "style"),
+                "statusFont:getComputedStyle(q('[data-native-print-status]')).fontFamily,"
+                "progressFont:getComputedStyle(q('[data-native-print-progress]')).fontFamily,"
+                "hintFont:getComputedStyle(q('[data-native-print-hint]')).fontFamily,"
+                "downloadHasPdfClass:q('[data-native-print-download]').classList.contains('page-action--pdf'),"
+                "statusHeight:q('[data-native-print-status]').getBoundingClientRect().height};})()", "style"),
             {"do": "key", "key": "p", "code": "KeyP", "modifiers": 2},
             {"do": "key", "key": "p", "code": "KeyP", "modifiers": 10},
             held("afterKeys"),
@@ -361,15 +372,23 @@ class NativeInteractionTests(unittest.TestCase):
         # face the page reads in (corpus-browser-vision.md, "Page actions");
         # since 2026-12-02 the site ships self-hosted Triptych Sans first.
         self.assertIn("Triptych Sans", observed["style"]["font"], observed)
+        self.assertIn("Triptych Sans", observed["style"]["statusFont"], observed)
+        self.assertIn("Triptych Sans", observed["style"]["progressFont"], observed)
+        self.assertIn("Triptych Sans", observed["style"]["hintFont"], observed)
+        self.assertTrue(observed["style"]["downloadHasPdfClass"], observed)
         self.assertEqual(observed["style"]["border"], "solid")
         self.assertEqual(observed["style"]["statusHeight"], 0)
         self.assertEqual(observed["keys"], [{"prevented": False, "shift": False}, {"prevented": False, "shift": True},
                                             {"prevented": False, "shift": False}])
         self.assertEqual(observed["afterKeys"]["state"], "idle")
         self.assertEqual(observed["afterKeys"]["calls"], 0)
+        self.assertEqual((observed["afterKeys"]["barHidden"], observed["afterKeys"]["hintHidden"],
+                          observed["afterKeys"]["progressState"], observed["afterKeys"]["valuenow"]),
+                         (True, True, None, None), observed["afterKeys"])
         started = observed["started"]
-        self.assertEqual((started["state"], started["focus"], started["startDisabled"], started["cancelHidden"]),
-                         ("preparing", "nativePrintCancel", True, False), started)
+        self.assertEqual((started["state"], started["focus"], started["startDisabled"], started["cancelHidden"],
+                          started["barHidden"], started["barRole"], started["hintHidden"]),
+                         ("preparing", "nativePrintCancel", True, False, False, "progressbar", False), started)
         during = observed["duringNavigation"]
         self.assertEqual((during["state"], during["aborted"], during["calls"]), ("preparing", [False], 1), during)
         # Bytes went to the non-live line; the typesetting stage then cleared it.
@@ -377,9 +396,16 @@ class NativeInteractionTests(unittest.TestCase):
         self.assertIn("30.0 of 60.0 MiB", observed["progressTexts"])
         self.assertIn("60.0 of 60.0 MiB", observed["progressTexts"])
         self.assertIn("pass 2", during["status"])
+        self.assertNotIn("Keep this page visible", during["status"])
+        self.assertEqual((during["barHidden"], during["hintHidden"], during["progressState"], during["valuenow"]),
+                         (False, False, "determinate", "72"), during)
         ready = observed["ready"]
         self.assertEqual((ready["state"], ready["focus"], ready["downloadHidden"], ready["downloads"]),
                          ("ready", "nativePrintDownload", False, 1), ready)
+        self.assertEqual((ready["barHidden"], ready["hintHidden"], ready["progressState"], ready["valuenow"],
+                          ready["fillWidth"]),
+                         (False, True, "determinate", "100", "100%"), ready)
+        self.assertEqual((ready["target"], ready["rel"]), (None, None), ready)
         self.assertEqual(ready["filename"], "1891-05-15-rerum-novarum-en.pdf")
         self.assertEqual(ready["progress"], "")
         # Preparing, one byte stage, two typesetting passes and ready: not one per progress event.
@@ -412,23 +438,207 @@ class NativeInteractionTests(unittest.TestCase):
             act("calls[4].release()"), wait(state + "==='ready'"), held("readerMovedOn"),
         ]})
         left = observed["leftDuringBuild"]
-        self.assertEqual((left["state"], left["aborted"], left["startDisabled"], left["cancelHidden"]),
-                         ("cancelled", [True], False, True), left)
+        self.assertEqual((left["state"], left["aborted"], left["startDisabled"], left["cancelHidden"],
+                          left["barHidden"], left["hintHidden"], left["progressState"], left["valuenow"]),
+                         ("cancelled", [True], False, True, True, True, None, None), left)
         self.assertIn("left this page", left["status"])
         back = observed["returnedAfterBuildStopped"]
-        self.assertEqual((back["state"], back["downloadHidden"], back["startDisabled"]), ("cancelled", True, False), back)
+        self.assertEqual((back["state"], back["downloadHidden"], back["startDisabled"], back["barHidden"],
+                          back["hintHidden"]),
+                         ("cancelled", True, False, True, True), back)
         ready = observed["returnedToReady"]
-        self.assertEqual((ready["state"], ready["downloadHidden"], ready["cancelHidden"]), ("ready", False, True), ready)
+        self.assertEqual((ready["state"], ready["downloadHidden"], ready["cancelHidden"], ready["barHidden"],
+                          ready["hintHidden"], ready["valuenow"]),
+                         ("ready", False, True, False, True, "100"), ready)
         self.assertIn("ready", ready["status"])
         self.assertTrue(observed["blob"].startswith("%PDF-"))
         cancelled = observed["cancelled"]
-        self.assertEqual((cancelled["focus"], cancelled["downloadHidden"], cancelled["aborted"][2]),
-                         ("nativePrintStart", True, True), cancelled)
+        self.assertEqual((cancelled["focus"], cancelled["downloadHidden"], cancelled["aborted"][2],
+                          cancelled["barHidden"], cancelled["hintHidden"], cancelled["progressState"],
+                          cancelled["valuenow"]),
+                         ("nativePrintStart", True, True, True, True, None, None), cancelled)
         failed = observed["failed"]
-        self.assertEqual((failed["focus"], failed["downloadHidden"], failed["startDisabled"]),
-                         ("nativePrintStart", True, False), failed)
+        self.assertEqual((failed["focus"], failed["downloadHidden"], failed["startDisabled"],
+                          failed["barHidden"], failed["hintHidden"], failed["progressState"],
+                          failed["valuenow"]),
+                         ("nativePrintStart", True, False, True, True, None, None), failed)
+        self.assertEqual(failed["statusColor"], "rgb(122, 47, 47)", failed)
         self.assertIn("compilation failed", failed["status"])
         self.assertEqual(observed["readerMovedOn"]["focus"], "elsewhere")
+
+    def test_print_page_progress_bar_monotone_tokens_and_service_target(self):
+        identity = "publication:gpt/example"
+        row = {"id": identity, "output_id": identity, "document": identity, "edition": "main",
+               "title": "Canonical edition"}
+        context = {"documents": {identity: row}, "source_revision": "a" * 40, "endpoint": "", "archives": {},
+                   "native_catalog": {"selections": {identity: {
+                       "bundle_href": "native-tex/sources/" + "c" * 64 + ".json",
+                       "bundle_sha256": "c" * 64, "bundle_bytes": 123}},
+                       "runtime": {"href": "native-tex/runtime.json", "sha256": "d" * 64, "bytes": 456}}}
+        page = native.landing(identity, "print/gpt/example.html", context,
+                              label="ChatGPT edition · Full Text", reader="web/gpt/example.html")
+        hook = r"""
+          window.calls=[];window.valuenows=[];window.downloads=0;
+          window.TriptychNativeTeX={generate:(options)=>new Promise((resolve,reject)=>{
+            const call={};calls.push(call);
+            options.signal.addEventListener('abort',()=>reject(new DOMException('Cancelled','AbortError')),{once:true});
+            const keep=' Keep this page visible until it finishes.';
+            call.bytes=(stage,loaded,total)=>options.onProgress({stage,loadedBytes:loaded*1048576,totalBytes:total*1048576,
+              message:stage+' ('+loaded.toFixed(1)+' of '+total.toFixed(1)+' MiB)…'+keep});
+            call.say=(message)=>options.onProgress({message:message+keep});
+            call.release=async()=>{const bytes=new TextEncoder().encode('%PDF-1.4\nprint-page fixture\n%%EOF');
+              const hash=await crypto.subtle.digest('SHA-256',bytes);
+              resolve({bytes,byteLength:bytes.byteLength,
+                sha256:Array.from(new Uint8Array(hash),n=>n.toString(16).padStart(2,'0')).join('')});};
+            call.fail=()=>reject(new Error('Native TeX compilation failed.'));
+          })};
+          document.querySelector('[data-native-print-download]').addEventListener('click',e=>{e.preventDefault();downloads++;});
+          new MutationObserver(records=>{for(const record of records)if(record.target.matches('[data-native-print-bar]'))
+            valuenows.push(record.target.getAttribute('aria-valuenow'));})
+            .observe(document.body,{subtree:true,attributes:true,attributeFilter:['aria-valuenow']});
+        """
+        html_doc = ('<!doctype html><html><head><meta charset="utf-8">'
+                    '<link rel="stylesheet" href="../../assets/site.css">'
+                    '<link rel="stylesheet" href="../../shared/publication-reader.css">'
+                    + page["head_extra"] + '</head><body>'
+                    '<main class="page-shell reading section-toned section-green">'
+                    '<div class="publication-reader"><div class="publication-reader__layout">'
+                    '<div class="publication-reader__content">' + page["html"] + '</div>'
+                    '</div></div></main><script>' + hook + '</script>'
+                    '<script src="../../shared/native-print.js"></script></body></html>')
+        responses = {
+            "print/gpt/example.html": html_doc,
+            "assets/site.css": (ROOT / "release/public-alpha/assets/site.css").read_text(),
+            "shared/publication-reader.css": (ROOT / "src/web/browser/shared/publication-reader.css").read_text(),
+            "shared/native-print.css": (ROOT / "src/web/browser/shared/native-print.css").read_text(),
+            "shared/native-print.js": (ROOT / "src/web/browser/shared/native-print.js").read_text(),
+        }
+        probe = """(()=>{const root=document.querySelector('[data-native-print]'),q=s=>root.querySelector(s);
+          const bar=q('[data-native-print-bar]'),fill=q('[data-native-print-fill]'),
+            status=q('[data-native-print-status]'),progress=q('[data-native-print-progress]'),
+            hint=q('[data-native-print-hint]'),dl=q('[data-native-print-download]');
+          return {state:root.dataset.nativePrintState,progressState:root.dataset.progress||null,
+            status:status.textContent,progress:progress.textContent,
+            barHidden:bar.hidden,valuenow:bar.getAttribute('aria-valuenow'),fillWidth:fill.style.width,
+            hintHidden:hint.hidden,fillColor:getComputedStyle(fill).backgroundColor,
+            statusColor:getComputedStyle(status).color,statusFont:getComputedStyle(status).fontFamily,
+            statusMarginTop:getComputedStyle(status).marginTop,
+            progressFont:getComputedStyle(progress).fontFamily,hintFont:getComputedStyle(hint).fontFamily,
+            dlBg:getComputedStyle(dl).backgroundColor,dlColor:getComputedStyle(dl).color,
+            dlGlyph:getComputedStyle(dl,'::before').content,
+            dlHasPdf:dl.classList.contains('page-action--pdf'),
+            duplicateText:document.body.textContent.includes('The PDF uses this edition')};})()"""
+        steps = ("calls[0].bytes('Checking the original sources and print runtime',30,60)",
+                 "calls[0].bytes('Downloading original fonts and packages',5,10)",
+                 "calls[0].say('Typesetting with the original TeX layout (pass 2)…')",
+                 # A retry fetching more fonts must not move the bar backward.
+                 "calls[0].bytes('Downloading original fonts and packages',1,4)",
+                 "calls[0].say('Embedding the original fonts in the typeset PDF…')")
+        run_steps = "[" + ",".join("(" + step + "," + probe + ")" for step in steps) + "]"
+        observed = drive({"responses": responses, "acts": [
+            {"do": "navigate", "url": "/print/gpt/example.html"},
+            wait("document.querySelector('[data-native-print]').dataset.nativePrintState==='idle'"),
+            act(probe, "idle"),
+            {"do": "click", "selector": "[data-native-print-start]"},
+            wait("calls.length===1"), act(probe, "indeterminate"),
+            act(run_steps, "steps"),
+            act("calls[0].release()"),
+            wait("document.querySelector('[data-native-print]').dataset.nativePrintState==='ready'"),
+            act(probe, "ready"),
+            {"do": "click", "selector": "[data-native-print-start]"},
+            wait("calls.length===2"), act("calls[1].fail()"),
+            wait("document.querySelector('[data-native-print]').dataset.nativePrintState==='error'"),
+            act(probe, "error"),
+            act("valuenows", "valuenows"),
+        ]})
+        self.assertFalse(observed["idle"]["duplicateText"])
+        self.assertTrue(observed["idle"]["barHidden"])
+        self.assertTrue(observed["idle"]["hintHidden"])
+        self.assertIsNone(observed["idle"]["progressState"])
+        indeterminate = observed["indeterminate"]
+        self.assertEqual((indeterminate["state"], indeterminate["progressState"], indeterminate["barHidden"],
+                          indeterminate["valuenow"], indeterminate["hintHidden"]),
+                         ("preparing", "indeterminate", False, None, False), indeterminate)
+        self.assertEqual(indeterminate["fillColor"], "rgb(29, 87, 57)", indeterminate)
+        self.assertTrue(indeterminate["statusFont"].startswith("system-ui"), indeterminate)
+        self.assertTrue(indeterminate["progressFont"].startswith("system-ui"), indeterminate)
+        self.assertTrue(indeterminate["hintFont"].startswith("system-ui"), indeterminate)
+        self.assertEqual(indeterminate["statusMarginTop"], "0px", indeterminate)
+        steps_seen = observed["steps"]
+        self.assertEqual([step["status"] for step in steps_seen],
+                         ["Checking sources", "Downloading fonts", "Typesetting · pass 2",
+                          "Downloading fonts", "Embedding fonts"], steps_seen)
+        self.assertFalse(any("Keep this page visible" in step["status"] for step in steps_seen), steps_seen)
+        self.assertEqual(steps_seen[0]["progress"], "30.0 of 60.0 MiB")
+        self.assertEqual(steps_seen[2]["progress"], "")
+        values = [int(step["valuenow"]) for step in steps_seen]
+        self.assertEqual(values, sorted(values), values)
+        self.assertEqual(values[2], values[3], "a font retry must not move the progress bar backwards")
+        ready = observed["ready"]
+        self.assertEqual((ready["barHidden"], ready["hintHidden"], ready["progressState"], ready["valuenow"],
+                          ready["fillWidth"]),
+                         (False, True, "determinate", "100", "100%"), ready)
+        self.assertTrue(ready["dlHasPdf"], ready)
+        self.assertEqual((ready["dlBg"], ready["dlColor"], ready["dlGlyph"]),
+                         ("rgb(29, 87, 57)", "rgb(255, 255, 255)", '""'), ready)
+        error = observed["error"]
+        self.assertEqual((error["barHidden"], error["hintHidden"], error["progressState"], error["valuenow"],
+                          error["statusColor"]),
+                         (True, True, None, None, "rgb(122, 47, 47)"), error)
+        # Service-transport non-blob PDF sets target="_blank" rel="noopener" and clears on failure/cancel.
+        service_plan = plan(fixture(service_prefix=True))
+        service_plan["acts"].extend([
+            act("(()=>{const dl=document.querySelector('[data-native-print-download]');"
+                "return {target:dl.getAttribute('target'),rel:dl.getAttribute('rel'),label:dl.getAttribute('aria-label')};})()",
+                "attrs"),
+            act("window.fetch=async()=>new Response('{}',{status:503,headers:{'Content-Type':'application/json'}});"),
+            {"do": "click", "selector": "[data-native-print-start]"},
+            wait("document.querySelector('[data-native-print]').dataset.nativePrintState==='error'"),
+            act("(()=>{const dl=document.querySelector('[data-native-print-download]');"
+                "return {target:dl.getAttribute('target'),rel:dl.getAttribute('rel'),label:dl.getAttribute('aria-label'),"
+                "href:dl.getAttribute('href')};})()",
+                "cleared"),
+        ])
+        service_seen = drive(service_plan)
+        self.assertEqual(service_seen["attrs"], {"target": "_blank", "rel": "noopener",
+                                                 "label": "Download PDF — Canonical edition"}, service_seen)
+        self.assertEqual(service_seen["cleared"], {"target": None, "rel": None, "label": None, "href": None},
+                         service_seen)
+        # Minimal markup without bar/hint lazily creates them on install().
+        minimal_page = (
+            '<!doctype html><html><body>'
+            '<section class="native-print-actions" data-native-print="publication:gpt/example">'
+            '<button type="button" data-native-print-start>Generate PDF</button>'
+            '<button type="button" data-native-print-cancel hidden>Cancel</button>'
+            '<a data-native-print-download hidden>Download PDF</a>'
+            '<p data-native-print-status role="status"></p>'
+            '<script type="application/json" data-native-print-manifest>'
+            '{"schema":"triptych-native-print/v1","id":"publication:gpt/example","document":"publication:gpt/example",'
+            '"edition":"main","title":"Minimal","source_revision":"' + "a" * 40 + '","endpoint":""}'
+            '</script></section>'
+            '<script src="../shared/native-print.js"></script></body></html>'
+        )
+        minimal_seen = drive({
+            "responses": {
+                "print/minimal.html": minimal_page,
+                "shared/native-print.js": (ROOT / "src/web/browser/shared/native-print.js").read_text(),
+            },
+            "acts": [
+                {"do": "navigate", "url": "/print/minimal.html"},
+                wait("document.querySelector('[data-native-print]').dataset.nativePrintState==='idle'"),
+                act("(()=>{const root=document.querySelector('[data-native-print]');"
+                    "const bar=root.querySelector('[data-native-print-bar]'),"
+                    "fill=root.querySelector('[data-native-print-fill]'),"
+                    "hint=root.querySelector('[data-native-print-hint]');"
+                    "return {barRole:bar&&bar.getAttribute('role'),barHidden:bar&&bar.hidden,"
+                    "hasFill:Boolean(fill),hintHidden:hint&&hint.hidden,hintText:hint&&hint.textContent};})()",
+                    "minimal"),
+            ],
+        })
+        self.assertEqual(minimal_seen["minimal"], {
+            "barRole": "progressbar", "barHidden": True, "hasFill": True,
+            "hintHidden": True, "hintText": "Keep this tab visible until it finishes."
+        }, minimal_seen)
 
 
 if __name__ == "__main__":

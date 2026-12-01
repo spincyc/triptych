@@ -336,10 +336,10 @@ def landing(identity: str, route: str, context: dict, *, label: str, reader: str
     _need(isinstance(label, str) and label.strip(), "print page requires its edition label")
     wasm = context.get("native_catalog") is not None
     note = ("Generate PDF typesets this edition in your browser from its current TeX sources, "
-            "with the edition's own fonts and page layout. The first run downloads the "
+            "with the edition’s own fonts and page layout. The first run downloads the "
             "typesetting engine and can take a minute." if wasm else
             "Generate PDF requests this edition newly typeset from its current TeX sources, "
-            "with the edition's own fonts and page layout.")
+            "with the edition’s own fonts and page layout.")
     reading = ('<p class="native-print-landing__reader"><a href="' + _link(route, reader)
                + '">' + html.escape(reader_label) + '</a></p>') if reader else ""
     head, tail = extras(route, wasm=wasm)
@@ -457,13 +457,20 @@ def controls(identity: str, route: str, context: dict) -> str:
                       + html.escape(archive["snapshot"][:7])
                       + '). It may precede the current text.</p>')
     return ('<section class="native-print-actions" data-native-print="' + html.escape(identity, quote=True)
-            + '"><p>The PDF uses this edition’s original TeX typography, fonts and page layout.</p>'
-            + '<p class="native-print-actions__controls">'
+            + '"><p class="native-print-actions__controls">'
             + '<button type="button" class="page-action page-action--pdf" data-native-print-start>Generate PDF</button> '
             + '<button type="button" class="page-action" data-native-print-cancel hidden>Cancel</button> '
-            + '<a class="page-action native-print-actions__download" data-native-print-download hidden>Download PDF</a></p>'
+            + '<a class="page-action page-action--pdf native-print-actions__download" data-native-print-download hidden>Download PDF</a></p>'
+            + '<div class="native-print-actions__status">'
+            + '<div class="native-print-actions__head">'
             + '<p data-native-print-status role="status" aria-live="polite"></p>'
-            + '<p class="native-print-progress" data-native-print-progress></p>' + historical
+            + '<p class="native-print-progress" data-native-print-progress></p>'
+            + '</div>'
+            + '<div class="native-print-bar" data-native-print-bar role="progressbar" aria-label="PDF generation progress" aria-valuemin="0" aria-valuemax="100" hidden>'
+            + '<span class="native-print-bar__fill" data-native-print-fill></span>'
+            + '</div>'
+            + '<p class="native-print-hint" data-native-print-hint hidden>Keep this tab visible until it finishes.</p>'
+            + '</div>' + historical
             + '<noscript><p>JavaScript is required to request a newly typeset PDF.</p></noscript>'
             + '<script type="application/json" data-native-print-manifest>' + descriptor + '</script></section>')
 
