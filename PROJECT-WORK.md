@@ -89,21 +89,67 @@ source does not use those words.
 
 <!-- promised-deliverable: claude-bede-in-marci-locus-pattern-2026-11-30 -->
 
-**Open: waits on the Advent II correction.** The record
-`work.bede.in-marci-evangelium-expositio` admits only Mark 10 loci, so no
-passage on Mark 1:1-8 can be registered. The proposed widening admits books
-I-IV, Mark 1-16, verses 1-72 and same-chapter ranges, and still matches every
-existing passage and binding. Any edit to the record moves the source
-fingerprint that 15 reviewed bindings pin:
-- Claude: 1962 `66`, `67` and `68`; postconciliar pc-s01 Year B, pc-s02 Year B
-  and pc-s55 Year A;
-- GPT: 1962 `66`, `67` and `68`; pc-s01 Year B, pc-s02 Year B and pc-s55
-  Year A (two bindings);
-- Gemini: pc-s01 Year B and the sacraments study.
+**Open: the Claude repins are committed and reviewed on the Claude branch; the
+change waits on the GPT and Gemini repins before it can reach `main`.** The
+record `work.bede.in-marci-evangelium-expositio` admitted only Mark 10 loci, so
+no passage on Mark 1:1-8 could be registered. Its `locus_pattern` now admits
+books I-IV, Mark 1-16, verses 1-72 and same-chapter ranges, and still matches
+every existing passage and binding locus. It rejects chapter or verse 0,
+chapter 17 or higher, verse 73 or higher and cross-chapter ranges.
+
+The edit moves the source fingerprint (`sha256:838ec2d9...` to
+`sha256:5faa0658...`) that 16 reviewed bindings pin. With the old record
+restored in memory the fingerprint comes out at exactly the old pin, so the
+locus pattern is the only change.
+- Claude, reviewed and repinned here: 1962 `66`, `67` and `68`; postconciliar
+  pc-s01 Year B, pc-s02 Year B and pc-s55 Year A.
+- GPT, left to its owner: 1962 `66`, `67` and `68`; pc-s01 Year B, pc-s02
+  Year B and pc-s55 Year A (two bindings, one through a record under the
+  work).
+- Gemini, left to its owner: pc-s01 Year B, pc-s02 Year B (published
+  2026-11-30, after the first count of 15) and the sacraments study.
 
 The maintainer decided on 2026-11-30 to widen it and have the Claude bindings
 reviewed and repinned, as commits held on the Claude branch until the GPT and
 Gemini owners repin theirs, since `make check-source-graph` is a deploy gate.
+
+The Claude repins on 2026-12-01:
+- A fresh worker reviewed each binding: the bound text, its loci, role and
+  states. Each `source_fingerprint` was repinned with a dated
+  "Metadata review" note, in the form commit `26381d47c3` used.
+- Seven source-disposition rows in five leaves (pc-s55 has none) took the
+  new fingerprint and a recomputed `binding_sha256`. `work-locus-grammar`
+  came out of their `missing_criteria`, since the pattern now expresses their
+  loci. Each row stays deferred on its other criteria.
+- In leaf `66` the Honorius row (`sources[45]`, binding 35) had kept its pins
+  from before `26381d47c3`, which repinned the binding but not the row. That
+  leaf's `source-dispositions` check had failed since then. It is repinned
+  with a dated note.
+- A fresh cold review passed with five advisories. The one false statement,
+  "lines 4-11" in the pc-s02 note where Bede's comment on Mark 1:1-8 is lines
+  4-9, was corrected and the row's digest recomputed.
+
+After the repins:
+- `make check-source-graph` reports exactly the ten GPT and Gemini bindings
+  and no Claude one;
+- the per-leaf `source-dispositions` and `document-types refresh --check`
+  pass;
+- the Claude publication inventory is refreshed, and all three publication
+  inventories validate.
+
+The source-family ledger's `canonical_catalog_snapshot` is stale from the
+work record's edit alone. It is to be accepted with `source-family-migration
+refresh --accept-canonical-catalog` only once the source library validates,
+that is, after the other owners repin. The derived products, release bindings
+and corpus index are likewise refreshed then, before the deploy gates.
+
+Left for other owners:
+- **BED-002**, for the Claude 1962 `67` leaf: in row `bede-in-marc-i-4-30-34`
+  the reason says line 87 covers Mark 4:33-34, but those verses begin on line
+  88. The range in the research text is unchanged.
+- **BED-003**, for the f02 All Saints leaf: its Honorius row (`sources[99]`
+  against `bindings[65]`) has the same pin that `26381d47c3` left stale, and
+  its `source-dispositions` check fails.
 
 ## Claude postconciliar Second Sunday of Advent, Year B, 2026-12-06
 
