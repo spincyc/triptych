@@ -146,11 +146,20 @@ Irenaeus and Justin, Latin and English witnesses to Leo, and commentaries on
 the empty tomb by Ambrose, Cyril and Theophylact. The edition records identify
 the inspected or collated witness and each translation's documented credit.
 Three held texts still need evidence. Alcuin's question 35 cites wording
-common to five verses. The Oxford John volume's historical translator credit
-remains under review for two excerpts.
+common to five verses. Two extracts from the Oxford *Catena Aurea* on John
+lack an identified translator. Both parts of the 1845 John volume carry a
+collective advertisement, and its 1874 reprint also leaves the translator
+unnamed. The three individual acknowledgments in the other Gospel volumes
+identify translators of Matthew, Mark and Luke.
+[Oxford John, part I](https://archive.org/details/catenaaureacomme04thomuoft)
+and [part II](https://archive.org/details/p2catenaaureacomme04thom).
 
 The web and Lectern readers can select discontiguous ranges while retaining
-one fragment identity. The web reader preserves the selected verse when
+one fragment identity. Across the 40 additions, all 69 chapter memberships
+and 2,335 tested verse selections matched the reviewed bounds, including 2,166
+selections in gaps or other books. The 40 generated bodies matched the source
+passages, and the 17 underlying artifact digests matched their bytes.
+The web reader preserves the selected verse when
 opening commentary, supports direct Psalm verse links and keeps the finder
 usable at 320 CSS pixels. Chromium exercised focus, history, copying verse
 links and details expansion. Three shared navigation links measure 29–34 CSS
