@@ -12,8 +12,10 @@ from time import perf_counter
 
 ROOT = Path(__file__).resolve().parents[3]
 sys.path.insert(0, str(ROOT / "scripts"))
+from textual.geometry import Size
+from lectern import missal as formatter
 from lectern.reader_navigation import ReadingNavigation
-from lectern.surfaces.day import Day
+from lectern.surfaces.day import Day, standing_words
 
 
 PLAN = """
@@ -55,6 +57,16 @@ class Panel:
 
 
 class Capture:
+    size = Size(80, 24)
+    text_display = "latin-and-selected"
+    companion = None
+    resolved_key = staticmethod(Day.resolved_key)
+    _is_bilingual_spread = Day._is_bilingual_spread
+    pair_column_width = Day.pair_column_width
+
+    def has_class(self, name):
+        return False
+
     rubrics = True
     opening = {}
 
@@ -125,14 +137,16 @@ def inspect_day(process, calendar, day, missal, totals, timings):
         view = open_day(process, calendar, day, base | request)
         timings["adapter"].append(1000 * (perf_counter() - start))
         capture = Capture(calendar)
+        capture.views = {calendar: view}
         start = perf_counter()
         Day.show_reading(capture, "#panel", "#text", view, calendar)
         timings["content"].append(1000 * (perf_counter() - start))
         text = " ".join(capture.panel.content.plain.split())
         expected_ids = [(row.get("prefix") or "") + event["id"] for row in view["rows"]
-                        for event in row.get("events", [])]
+                        for event in row.get("events", []) if formatter.is_contents_event(event)]
         if expected_ids != [entry[0] for entry in capture.navigation.entries] or view["longDate"] not in text:
             raise ValueError("Contents order or rendered date disagrees with the resolved reading")
+        offers, _, _ = Day.offers(capture, calendar)
         totals["documents"] += 1
         for row in view["rows"]:
             if row.get("failed"):
@@ -141,16 +155,41 @@ def inspect_day(process, calendar, day, missal, totals, timings):
             key = Day.resolved_key(row)
             form = (row.get("resolved") or {}).get("form") or "main"
             chooser = row.get("primaryDayChoice")
+            on_branch = [value for value, _ in offers if value and value[1] == row.get("option")]
+            mass_options = {value[3] for value in on_branch if value[2] in ("calendar-formulary", chooser)}
+            form_options = [value[3] for value in on_branch if value[2] == "proper-form"]
+            if len(form_options) != len(set(form_options)):
+                raise ValueError(f"{key}: repeated Mass form in the terminal picker")
             if not request:
                 for reading in row["branch"]["readable"]:
-                    if reading.get("key") and (reading["key"] != key or chooser):
+                    if reading.get("key") and reading["key"] != key:
+                        if reading["key"] not in mass_options:
+                            raise ValueError(f"{reading['key']}: calendar reading missing from the terminal picker")
                         pending.append(territory | {"mass": reading["key"]})
                 for choice in row.get("unresolvedChoices", []):
                     if choice["id"] == chooser and not chooser.startswith("proper-form:"):
                         pending.extend(territory | {"mass": option["id"]} for option in choice["options"])
             for named in (row.get("mass") or {}).get("forms", []):
                 if key and not request.get("form") and (named["id"] != form or chooser):
+                    if named["id"] not in form_options:
+                        raise ValueError(f"{key}/{named['id']}: Mass form missing from the terminal picker")
                     pending.append(territory | {"mass": key, "form": named["id"]})
+            form_label = formatter.selected_form(row)
+            if form_label and form_label not in text:
+                raise ValueError(f"{key}/{form}: selected Mass form is not named in the reading")
+            standing = (row.get("resolved") or {}).get("standing")
+            if standing and standing != "said" and standing_words(standing) not in text and not (
+                    standing == "unresolved" and row.get("orationChoices") and "Prayers open" in text):
+                raise ValueError(f"{key}: selected calendar standing is missing")
+            gap = row.get("formularyGap")
+            if gap:
+                if row.get("events") or not all(reason in text for reason in gap["reasons"]):
+                    raise ValueError("source limitation differs from terminal reading")
+                if key and (row.get("option"), key, form) not in displayed:
+                    displayed.add((row.get("option"), key, form))
+                    totals["withheld_appointments"] += 1
+                totals[gap["kind"]] += 1
+                continue
             if chooser:
                 totals["choice_rows"] += 1
                 continue
@@ -158,9 +197,7 @@ def inspect_day(process, calendar, day, missal, totals, timings):
             if not key or appointment in displayed:
                 continue
             displayed.add(appointment)
-            standing = (row.get("resolved") or {}).get("standing")
-            if standing and standing != "said" and "Standing: " + standing not in text:
-                raise ValueError(f"{key}: selected calendar standing is missing")
+            totals["readable_appointments"] += 1
             if not row["events"] or key != row["mass"]["key"]:
                 raise ValueError(f"{key}: missing reading or conflicting source owner")
             if calendar == "roman-1962" and missal:
@@ -175,7 +212,7 @@ def inspect_day(process, calendar, day, missal, totals, timings):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("product_root", type=Path, help="Generated browser data directory containing structure/")
-    parser.add_argument("--calendar", choices=("roman-1962", "postconciliar"), required=True)
+    parser.add_argument("--calendar", choices=("roman-1962", "postconciliar", "roman-pre-1955"), required=True)
     parser.add_argument("--mode", choices=("read", "missal"), required=True)
     parser.add_argument("--first", type=date.fromisoformat, default=date(2026, 11, 24))
     parser.add_argument("--last", type=date.fromisoformat, default=date(2036, 11, 23))

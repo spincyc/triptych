@@ -152,8 +152,15 @@ class MissalSurface(Surface):
                 self.show_january_prayers(row["mass"]["key"], selected["weekday"], selected["phase"], event["slot"])
                 return
             if event.get("kind") == "ordinary-element":
-                choices.extend(((event.get("element") or {}).get("name") or "Ordinary", link)
-                               for link in event.get("sourceLinks") or [] if link["language"] == "en")
+                links = event.get("sourceLinks") or []
+                rendered = {run["href"] for block in event.get("blocks") or [] for run in block.get("runs", [])
+                            if run.get("href") and "published-prayer-link" in run.get("classes", [])}
+                language = (event.get("text") or {}).get("language") or self.ordinary_language
+                available = [link for link in links if link["url"] in rendered] or [
+                    link for link in links if language in (link.get("languages") or [link["language"]])]
+                title = (event.get("element") or {}).get("name") or "Ordinary"
+                choices.extend((title, link) for link in available)
+                passage = True
                 continue
             mass = row.get("mass") or {}
             owner = row.get("orationSelection") or {}
@@ -178,7 +185,7 @@ class MissalSurface(Surface):
         if choices:
             self.show_source_choices("Passage source" if passage else "English missal prayers", choices)
         else:
-            self.app.notify("No English missal source is identified for this passage.")
+            self.app.notify("No missal source is identified for this passage.")
 
     def january_rows(self):
         return [row for row in self.source_rows() if not row.get("primaryDayChoice") and
@@ -493,7 +500,12 @@ class ReadingNavigation:
         return ""
 
     def begin(self, identity: tuple, box, text) -> None:
-        self.saved = (self.current(box, text), box.scroll_y) if identity == self.identity else None
+        self.saved = None
+        if identity == self.identity:
+            # Resizing a reader still at its title must keep the title visible.
+            # Contents identifies the first event there, below the header.
+            anchor = self.current(box, text) if box.scroll_y > 0.5 or self.focused else None
+            self.saved = (anchor, box.scroll_y)
         self.identity = identity
         self.entries = []
         self.ink = None

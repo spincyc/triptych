@@ -177,6 +177,201 @@ class ColdReviewIntegrationTests(unittest.IsolatedAsyncioTestCase):
 
         await _settle(app, pilot)
 
+    async def test_all_souls_forms_appear_once_and_selected_form_follows_into_browse(self) -> None:
+        from textual.widgets import OptionList
+        from lectern.app import TriptychApp
+        from lectern.snapshot import _text
+
+        app = TriptychApp(start="propers", intent={"calendar": "postconciliar",
+                          "mass": "commemoration-all-faithful-departed-all-souls"})
+        async with app.run_test(size=(80, 24)) as pilot:
+            await self.settle(app, pilot)
+            self.assertIn("Choose a Mass form  [s]", _text(app, styles=False))
+            await pilot.press("s")
+            self.assertEqual([label for _, label in app.screen.options],
+                             ["First formulary", "Second formulary", "Third formulary"])
+            self.assertIsNone(app.screen.query_one(OptionList).highlighted)
+            await pilot.press("home", "down", "enter")
+            await self.settle(app, pilot)
+            self.assertIn("Second formulary  [s] change form", _text(app, styles=False))
+            await pilot.press("s")
+            self.assertEqual([label for _, label in app.screen.options],
+                             ["First formulary", "Second formulary (selected)", "Third formulary"])
+            await pilot.press("escape", "f")
+            await self.settle(app, pilot)
+            listing = app.query_one("#propers-list", OptionList)
+            self.assertIn("Second formulary", str(listing.highlighted_option.prompt))
+
+    async def test_christmas_form_change_discards_only_the_previous_forms_proper_choice(self) -> None:
+        from textual.widgets import OptionList
+        from lectern.app import TriptychApp
+        from lectern.snapshot import _text
+
+        app = TriptychApp(start="day", intent={"calendar": "postconciliar", "date": "2026-12-25",
+                          "ordinary": True, "variants": {"eucharistic-prayer": "ep-ii"}})
+        async with app.run_test(size=(80, 24)) as pilot:
+            await self.settle(app, pilot)
+            day = app.current()
+            self.assertIn("The Nativity of the Lord", _text(app, styles=False))
+            self.assertNotIn("Takes the Mass of", _text(app, styles=False))
+
+            async def select(kind, candidate):
+                await pilot.press("s")
+                options = app.screen.query_one(OptionList)
+                index = next(i for i, (value, _) in enumerate(app.screen.options)
+                             if value and value[2:4] == (kind, candidate))
+                options.highlighted = options.get_option_index(str(index))
+                await pilot.press("enter")
+                await self.settle(app, pilot)
+
+            await select("proper-form", "night")
+            self.assertIn("Mass during the Night  [s] change form", _text(app, styles=False))
+            antiphon = next(e for e in day.source_rows()[0]["events"] if e.get("kind") == "proper-choice")
+            await select("proper-choice", (antiphon["id"], antiphon["options"][0]["id"]))
+            self.assertIn(antiphon["id"], day.selection()["properChoices"])
+            await select("proper-form", "day")
+            row, = day.source_rows()
+            self.assertEqual(row["resolved"]["form"], "day")
+            self.assertTrue(row["events"])
+            self.assertNotIn("properChoices", day.selection())
+            self.assertEqual(day.selection()["variants"], {"eucharistic-prayer": "ep-ii"})
+            self.assertIn("Mass during the Day  [s] change form", _text(app, styles=False))
+
+    async def test_unappointed_feria_discloses_other_formularies_with_their_calendar_standing(self) -> None:
+        from textual.widgets import OptionList
+        from lectern.app import TriptychApp
+        from lectern.snapshot import _text
+
+        app = TriptychApp(start="day", intent={"calendar": "roman-pre-1955", "date": "2027-05-03"})
+        async with app.run_test(size=(80, 24)) as pilot:
+            await self.settle(app, pilot)
+            day = app.current()
+            row, = day.source_rows()
+            self.assertIsNone(row["resolved"])
+            drawn = _text(app, styles=False)
+            self.assertIn("Principal Mass formulary unavailable", drawn)
+            self.assertIn("Other formularies to read", drawn)
+            await pilot.press("s", "home", "enter")
+            await self.settle(app, pilot)
+            row, = day.source_rows()
+            self.assertEqual(row["resolved"]["standing"], "additional")
+            self.assertEqual(row["formularyGap"]["kind"], "source-applicability")
+            self.assertFalse(row["events"])
+            self.assertIn("Additional Mass", _text(app, styles=False))
+            await pilot.press("d")
+            await self.settle(app, pilot)
+            self.assertIn(row["formularyGap"]["source"]["basis"], app.screen.body.plain)
+            await pilot.press("escape")
+            await pilot.press("s")
+            listing = app.screen.query_one(OptionList)
+            index = next(i for i, (_, label) in enumerate(app.screen.options)
+                         if label == "Return to the calendar appointment")
+            listing.highlighted = listing.get_option_index(str(index))
+            await pilot.press("enter")
+            await self.settle(app, pilot)
+            self.assertIsNone(day.source_rows()[0]["resolved"])
+
+    async def test_ordinary_picker_follows_each_territory_and_requires_a_mass_ordinary(self) -> None:
+        from textual.widgets import OptionList
+        from lectern.app import TriptychApp
+
+        app = TriptychApp(start="day", intent={"calendar": "postconciliar", "date": "2027-05-30",
+                          "ordinary": True, "variants": {"penitential-act": "pa-ii"}})
+        async with app.run_test(size=(120, 36)) as pilot:
+            await self.settle(app, pilot)
+            day = app.current()
+            await pilot.press("s")
+            offers = [(index, value[1], label) for index, (value, label) in enumerate(app.screen.options)
+                      if value and value[2:4] == ("ordinary-variant", ("eucharistic-prayer", "ep-iv"))]
+            self.assertEqual([(territory, label) for _, territory, label in offers], [
+                ("corpus-christi-thursday", "IV"),
+                ("corpus-christi-transferred-to-sunday", "IV — applicability unresolved"),
+            ])
+            listing = app.screen.query_one(OptionList)
+            listing.highlighted = listing.get_option_index(str(offers[0][0]))
+            await pilot.press("enter")
+            await self.settle(app, pilot)
+            row, = day.source_rows()
+            self.assertEqual(row["option"], "corpus-christi-thursday")
+            self.assertIn("ordinary-element/prex-eucharistica/prex-eucharistica-iv",
+                          [event["id"] for event in row["events"]])
+            self.assertEqual(day.selection()["variants"]["penitential-act"], "pa-ii")
+
+            day.go(dt.date(2027, 3, 26))
+            await self.settle(app, pilot)
+            options, _, _ = day.offers("postconciliar")
+            self.assertFalse(any(value and value[2] == "ordinary-variant" for value, _ in options))
+
+            # The Paschal dismissal has already been appointed.
+            day.go(dt.date(2027, 5, 16))
+            await self.settle(app, pilot)
+            options, _, _ = day.offers("postconciliar")
+            offered = {value[3][0] for value, _ in options if value and value[2] == "ordinary-variant"}
+            self.assertIn("eucharistic-prayer", offered)
+            self.assertNotIn("dismissal-form", offered)
+
+    async def test_dismissal_opens_the_selected_language_source_in_each_reader(self) -> None:
+        from lectern.app import TriptychApp
+        from lectern.dialogs import MissalSource
+        from textual.widgets import OptionList
+
+        for entrance in ("day", "propers"):
+            for option, element in (("dismissal-gospel", "dimissio-evangelium"),
+                                    ("dismissal-glorifying", "dimissio-glorificando")):
+                for language, suffix in (("en", "#dismissal"), ("la", "#page=12")):
+                    with self.subTest(entrance=entrance, option=option, language=language):
+                        target = {"date": "2027-11-28"} if entrance == "day" else {"mass": "advent-1", "cycle": "B"}
+                        app = TriptychApp(start=entrance, intent=target | {
+                            "calendar": "postconciliar", "ordinary": True, "ordinaryLang": language,
+                            "textDisplay": "selected", "variants": {"dismissal-form": option}})
+                        async with app.run_test(size=(80, 30)) as pilot:
+                            await self.settle(app, pilot)
+                            surface = app.current()
+                            row, = surface.source_rows()
+                            event = next(e for e in row["events"] if e["id"].endswith("/" + element))
+                            links = {run["href"] for block in event["blocks"] for run in block["runs"]
+                                     if run.get("href") and "published-prayer-link" in run.get("classes", [])}
+                            self.assertEqual(len(links), 1)
+                            link, = links
+                            self.assertTrue(link.endswith(suffix), link)
+                            await pilot.press("i")
+                            index = next(i for i, (key, _) in enumerate(app.screen.options) if key.endswith(event["id"]))
+                            app.screen.query_one(OptionList).highlighted = index
+                            await pilot.press("enter")
+                            await self.settle(app, pilot)
+                            await pilot.press("ctrl+o")
+                            await self.settle(app, pilot)
+                            self.assertIsInstance(app.screen, MissalSource)
+                            self.assertEqual(app.screen.url, link)
+
+    async def test_standalone_source_gap_keeps_its_witness_and_shares_the_exact_formulary(self) -> None:
+        from lectern import bridge
+        from lectern.app import TriptychApp
+        from lectern.snapshot import _text
+
+        mass = "mass-of-the-lords-supper"
+        calendar = "roman-pre-1955"
+        app = TriptychApp(start="propers", intent={"calendar": calendar, "mass": mass})
+        async with app.run_test(size=(100, 28)) as pilot:
+            await self.settle(app, pilot)
+            view = app.current().view
+            self.assertEqual(view["formularyGap"]["kind"], "formulary-text")
+            self.assertFalse(view["events"])
+            self.assertIn("Text unavailable for this rite", _text(app, styles=False))
+            content = app.query_one("#propers-text").content
+            basis = view["formularyGap"]["basis"]
+            self.assertNotIn(basis, content.plain)
+            self.assertTrue(view["missalWitnessLinks"])
+            for link in view["missalWitnessLinks"]:
+                self.assertIn(link["locus"], content.plain)
+                self.assertTrue(any(link["url"] in str(span.style) for span in content.spans))
+            await pilot.press("d")
+            await self.settle(app, pilot)
+            self.assertIn(basis, app.screen.body.plain)
+            route = bridge.call("liturgy", "readerUrl", "propers", calendar, mass, {}, None)
+            intent = bridge.call("liturgy", "openReaderLink", route, "propers")["intent"]
+            self.assertEqual((intent["calendar"], intent["mass"]), (calendar, mass))
+
     async def test_60x16_day_shows_title_and_opening_liturgical_text_above_fold(self) -> None:
         from lectern.app import TriptychApp
         from lectern.snapshot import _text
@@ -203,6 +398,8 @@ class ColdReviewIntegrationTests(unittest.IsolatedAsyncioTestCase):
         async with app.run_test(size=(140, 40)) as pilot:
             await self.settle(app, pilot)
             drawn = _text(app, styles=False)
+            self.assertEqual(app.current().reading_panel().scroll_y, 0)
+            self.assertIn("Sunday 24 May 2026", drawn)
             self.assertIn("│", drawn)
             self.assertIn("Latin", drawn)
             self.assertIn("English", drawn)

@@ -470,15 +470,15 @@ def events(ink: Ink, view: dict, *, rubrics: bool = True, accent: str = "$primar
     pair_width = getattr(ink, "_pair_width", 0) or 0
     seen_notes = getattr(ink, "_seen_notes", None)
     leading_blank = getattr(ink, "_leading_blank", True)
-    rule_width = max(46, min(pair_width or 72, getattr(ink, "_rule_width", 72) or 72))
+    rule_width = min(pair_width or 72, getattr(ink, "_rule_width", 72) or 72)
     for index, event in enumerate(view.get("events") or []):
         kind = event.get("kind")
         if kind == "ordinary-section":
             if leading_blank or index > 0:
                 ink.line()
             name = event.get("name") or humanize_slug(event.get("id") or "")
-            tail = "─" * max(4, rule_width - len(name) - 4)
-            ink("── ", "$rule")(name, f"bold {accent}").line(f" {tail}", "$rule")
+            tail = "─" * max(0, rule_width - len(name) - 4)
+            ink("── ", "$rule")(name, f"bold {accent}").line(f" {tail}" if tail else "", "$rule")
             continue
         if kind == "ordinary-element":
             if not rubrics and (event.get("element") or {}).get("kind") == "rubric":
@@ -551,12 +551,57 @@ def option_label(choice: dict, option: dict, view: dict) -> str:
     if kind.startswith("proper-form"):
         for form in (view.get("mass") or {}).get("forms") or []:
             if form.get("id") == ident and form.get("name"):
-                return form["name"]
+                return form.get("label") or form["name"]
     if ident == "pray":
         return "Pray (optional)"
     if ident == "omit":
         return "Omit"
     return ident.replace("-", " ").capitalize() if ident else ""
+
+
+def has_ordinary_frame(view: dict) -> bool:
+    return any(event["kind"] in ("ordinary-section", "ordinary-element") for event in view.get("events") or [])
+
+
+def ordinary_variant_groups(ordinary: dict):
+    """Keep each source option's name, scope and availability in the picker."""
+    for group in ordinary.get("variants") or []:
+        group_id = group["group"]
+        selected = (ordinary.get("selection") or {}).get(group_id)
+        items = []
+        for option in group.get("options") or []:
+            applicability = option.get("applicability")
+            label = option["name"]
+            if applicability == "unresolved":
+                label += " — applicability unresolved"
+            elif applicability == "inapplicable":
+                label += " — not appointed here"
+            if option["id"] == selected:
+                label += " (selected)"
+            items.append((None if applicability == "inapplicable" else (group_id, option["id"]), label))
+        if items:
+            yield group.get("name") or group_id, items
+
+
+def selected_form(view: dict) -> str:
+    """The source's name for the elected form of a Mass with alternatives."""
+    forms = (view.get("mass") or {}).get("forms") or []
+    if len(forms) < 2:
+        return ""
+    selected = (view.get("resolved") or {}).get("form")
+    return next((form.get("label") or form["name"] for form in forms if form["id"] == selected), "")
+
+
+def form_options(view: dict) -> list[tuple[str, str]]:
+    """Offer a form once, from the open choice or the resolved Mass."""
+    for choice in view.get("unresolvedChoices") or []:
+        if choice["id"].startswith("proper-form:"):
+            return [(option["id"], option_label(choice, option, view)) for option in choice["options"]]
+    if selected_form(view):
+        selected = view["resolved"]["form"]
+        return [(form["id"], (form.get("label") or form["name"]) + (" (selected)" if form["id"] == selected else ""))
+                for form in view["mass"]["forms"]]
+    return []
 
 
 def choice_label(event: dict, option: dict) -> str:
@@ -625,6 +670,24 @@ def memorial_sources(view: dict) -> dict:
     if view.get("primaryDayChoice"):
         return {}
     return (view.get("mass") or {}).get("memorialPrayerSources") or {}
+
+
+def formulary_gap(ink: Ink, view: dict) -> None:
+    gap = view["formularyGap"]
+    if gap["title"] != view.get("title"):
+        ink.line(gap["title"], "bold")
+    for reason in gap["reasons"]:
+        ink.line(reason)
+    links = view.get("missalWitnessLinks") or []
+    if links:
+        ink.line("Source texts  [,] Reading settings", "bold")
+    for link in links:
+        url = link["url"]
+        if link.get("rite_opening"):
+            ink.line("Complete rite in facsimile", "bold")
+        ink(link["edition_label"] + " · ", "$text-muted").line(link["locus"], f'underline $primary link="{url}"')
+    if gap.get("source") or gap.get("basis"):
+        ink.line("Source and scope  [d] Study", "$text-muted")
 
 
 def source_witness(ink: Ink, view: dict, *, detail: bool = False) -> None:
@@ -718,6 +781,11 @@ def choices(ink: Ink, view: dict) -> Ink:
         ink.line(f"{len(open_choices)} unresolved source {noun} · {detail}", "bold $warning")
         return ink
     for choice in open_choices:
+        if choice["id"].startswith("proper-form:"):
+            ink("Choose a Mass form", "bold").line("  [s]", "bold $hotkey")
+            for option in choice.get("options") or []:
+                ink("   • ", "$text-muted").line(option_label(choice, option, view))
+            continue
         ink.line(f"⑂ {clean_choice_reason(choice, view)}", "bold $warning")
         for option in choice.get("options") or []:
             ink("   • ", "bold")(option_label(choice, option, view)).line()

@@ -85,6 +85,12 @@ order, Proper and Ordinary renderers, source witnesses, rights qualifications
 and coverage notices. Missal mode seats the Propers in the selected Ordinary.
 Missing text and unresolved source conditions remain explicit.
 
+At Christmas or on All Souls, press `s` to choose among the forms printed in
+the selected missal. The reading names the active form. On a date for which
+the calendar supplies no principal Mass, Day explains the gap. When the source
+lists other formularies, `s` opens them with their calendar standing and can
+return to the calendar appointment.
+
 | Key | Reading action |
 | --- | --- |
 | `c`, `o`, `b` | Next missal, oration language, or Bible edition |
