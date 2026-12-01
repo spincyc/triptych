@@ -404,6 +404,45 @@ class ColdReviewIntegrationTests(unittest.IsolatedAsyncioTestCase):
             self.assertIn("eucharistic-prayer", offered)
             self.assertNotIn("dismissal-form", offered)
 
+    async def test_earlier_priest_dismissal_shows_the_appointed_witness_turn(self) -> None:
+        from textual.widgets import OptionList
+        from lectern.app import TriptychApp
+        from lectern.snapshot import _text
+
+        appointments = [
+            ("day", "2027-01-04", "octave-holy-innocents", "latin-and-selected",
+             "Go, you are dismissed.", "Ite missa est.", "Let us bless the Lord."),
+            ("day", "2027-01-05", "vigil-epiphany", "selected",
+             "Go, you are dismissed.", None, "Let us bless the Lord."),
+            ("propers", None, "rogation-mass", "latin-and-selected",
+             "Let us bless the Lord.", "Benedicamus Domino.", "Go, you are dismissed."),
+        ]
+        for entrance, date, mass, display, english, latin, other in appointments:
+            with self.subTest(entrance=entrance, mass=mass):
+                intent = {"calendar": "roman-pre-1955", "mass": mass, "ordinary": True,
+                          "orations": "en", "ordinaryLang": "en", "textDisplay": display}
+                if date:
+                    intent["date"] = date
+                app = TriptychApp(start=entrance, intent=intent)
+                async with app.run_test(size=(120, 42)) as pilot:
+                    await self.settle(app, pilot)
+                    row, = app.current().source_rows()
+                    dismissal = next(e for e in row["events"] if e["id"].endswith("/dominus-vobiscum-ite-missa-est"))
+                    rendered = " ".join(run["text"] for block in dismissal["blocks"] for run in block["runs"])
+                    self.assertIn(english, dismissal["text"]["text"])
+                    self.assertIn(english, rendered)
+                    self.assertNotIn(other, rendered)
+                    self.assertNotIn("(or)", rendered)
+                    if latin:
+                        self.assertIn(latin, rendered)
+                        self.assertNotIn("(vel)", rendered)
+                    await pilot.press("i")
+                    index = next(i for i, (key, _) in enumerate(app.screen.options) if key.endswith(dismissal["id"]))
+                    app.screen.query_one(OptionList).highlighted = index
+                    await pilot.press("enter")
+                    await self.settle(app, pilot)
+                    self.assertIn(english, _text(app, styles=False))
+
     async def test_dismissal_opens_the_selected_language_source_in_each_reader(self) -> None:
         from lectern.app import TriptychApp
         from lectern.dialogs import MissalSource

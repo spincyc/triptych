@@ -188,7 +188,7 @@ module.exports = function liturgy(realm) {
       choice: option.choice || null,
       conditions: option.conditions || [],
       winner: winner ? {
-        key: winner.key || null, name: winner.name, nature: winner.nature, class: winner.class || null,
+        key: winner.key || null, name: winner.name, nature: winner.nature, class: winner.class || null, grade: winner.grade || null,
         row: winner.row, rowLabel: winner.rowLabel, basisLabel: winner.basisLabel, locus: winner.locus,
         why: winner.why, optional: Boolean(winner.optional),
         formulary: winner.formulary ? { key: winner.formulary.key, kind: winner.formulary.kind,
@@ -231,7 +231,7 @@ module.exports = function liturgy(realm) {
             weekdayOrationOpen,
             preview,
             winner: option.winner ? { name: option.winner.name, nature: option.winner.nature,
-              class: option.winner.class || null, rowLabel: option.winner.rowLabel } : null,
+              class: option.winner.class || null, grade: option.winner.grade || null, rowLabel: option.winner.rowLabel } : null,
           };
         }),
       });
@@ -390,6 +390,7 @@ module.exports = function liturgy(realm) {
     const owner = structure(calendar);
     const fragments = mass ? await T.fetchFragments(bible, T.citationsOf(mass), state, bibles()) : null;
     const elements = T.ordinaryElementIndex(ordinary || {});
+    const rite = {calendar, mass: mass && mass.key, formId: result.resolved?.form || 'main'};
     const sections = new Map(((ordinary && ordinary.sections) || []).map((one) => [one.key, one]));
     const out = [];
     for (const event of result.events || []) {
@@ -417,7 +418,8 @@ module.exports = function liturgy(realm) {
         out.push(Object.assign(base, { name: section ? section.name : key }));
       } else if (event.kind === 'ordinary-element') {
         const key = String(event.id).replace(/^ordinary-element\//, '');
-        const element = elements.get(key) || null;
+        const source = elements.get(key);
+        const element = source ? Seating.appointedFormularyElement(source, ordinary, rite) : null;
         const selected = event.selected || {};
         out.push(Object.assign(base, {
           blocks: renderedOrdinary(element, selected, ordinary, state, { calendar: calendar, formulary: mass && mass.key }),

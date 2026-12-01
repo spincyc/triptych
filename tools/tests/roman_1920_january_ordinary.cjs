@@ -19,6 +19,7 @@ for (let yearNumber = 2027; yearNumber <= 2036; yearNumber++) {
     const date = yearNumber + '-01-0' + (index + 2);
     const derived = model.derive({date, year, rubrics});
     if (derived.options[0].winner.key !== key) continue;
+    assert.equal(derived.options[0].winner.grade, key === 'vigil-epiphany' ? 'Semidouble vigil' : 'Simple', date);
     const request = {
       schema: state.STATE_SCHEMA, entrance: 'day', edition: {id: edition}, calendar: {id: edition},
       civilDate: date, requestedMode: 'missal', selectedReadableFormulary: {id: key},

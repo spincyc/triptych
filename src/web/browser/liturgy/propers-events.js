@@ -296,7 +296,11 @@
       element: function (event) {
         const raw = elements.get(event.id.replace(/^ordinary-element\//, ''));
         if (!raw) throw new Error('production Ordinary element is missing for ' + event.id);
-        const node = semanticNode(OrdinaryRenderer.renderElement(raw, ordinary, undefined,
+        const element = window.OrdinarySeating.appointedFormularyElement(raw, ordinary, {
+          calendar: state.edition.id, mass: result.resolved.formulary,
+          formId: result.resolved.form || (mass && !mass.forms?.length ? 'main' : null)
+        });
+        const node = semanticNode(OrdinaryRenderer.renderElement(element, ordinary, undefined,
               { calendar: state.edition.id, formulary: mass && mass.key }),
           event, ordinals.get(event.id));
         node.dataset.readerLocusMajor = division;

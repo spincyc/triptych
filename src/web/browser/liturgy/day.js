@@ -617,7 +617,7 @@
         branch.winner.row != null
           ? (branch.winner.optional ? ' stands highest at ' : ' takes the day at ') +
             Model.placeWord(rubrics) + ' ' + branch.winner.row +
-            (branch.winner.class ? ', class ' + branch.winner.class : '') + '.'
+            (branch.winner.class && !branch.winner.grade ? ', class ' + branch.winner.class : '') + '.'
           : ' takes the day.'));
       node.appendChild(took);
       if (branch.winner.rowLabel) {

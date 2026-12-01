@@ -216,6 +216,7 @@ overrides:
 # ---------------------------------------------------------------------------
 bases:
 - id: row-1-triduum
+  grade: Sacred Triduum
   constitutes_the_day: true
   label: a day of the Sacred Triduum
   de_tempore: true
@@ -227,6 +228,7 @@ bases:
   why: a day of the Sacred Triduum, the highest liturgical days
   locus: DA, Titulus II
 - id: row-2-duplex-i-lord
+  grade: Double of the first class
   label: a duplex I classis feast of the Lord
   of_the_lord: true
   row: 2
@@ -241,6 +243,7 @@ bases:
     octave days
   locus: DA, Titulus II
 - id: row-3-duplex-i-bvm
+  grade: Double of the first class
   label: a duplex I classis feast of the Blessed Virgin Mary
   row: 3
   nature: feast
@@ -250,6 +253,7 @@ bases:
   why: a duplex I classis feast of the Blessed Virgin Mary
   locus: DA, Titulus II
 - id: row-4-duplex-i-angels-apostles
+  grade: Double of the first class
   label: >-
     a duplex I classis feast of the Angels, St John Baptist, St Joseph, or the
     Apostles and Evangelists
@@ -263,6 +267,7 @@ bases:
     Apostles and Evangelists, ranked by personal dignity under criterion (c)
   locus: DA, Titulus II
 - id: row-5-duplex-i-other
+  grade: Double of the first class
   label: a duplex I classis feast of other saints
   row: 5
   nature: feast
@@ -272,6 +277,7 @@ bases:
   why: a duplex I classis feast not of the Lord, BVM, Angels, Apostles or Evangelists
   locus: DA, Titulus II
 - id: row-6-major-sunday
+  grade: Major Sunday
   constitutes_the_day: true
   label: a major Sunday of Advent, Lent or Passiontide
   de_tempore: true
@@ -285,6 +291,7 @@ bases:
     under criterion (a): it yields only to duplex I classis
   locus: DA, Titulus II
 - id: row-7-duplex-ii-lord
+  grade: Double of the second class
   label: a duplex II classis feast of the Lord
   of_the_lord: true
   row: 7
@@ -294,6 +301,7 @@ bases:
   why: a duplex II classis feast of the Lord
   locus: DA, Titulus II
 - id: row-8-duplex-ii-bvm
+  grade: Double of the second class
   label: a duplex II classis feast of the Blessed Virgin Mary
   row: 8
   nature: feast
@@ -302,6 +310,7 @@ bases:
   why: a duplex II classis feast of the Blessed Virgin Mary
   locus: DA, Titulus II
 - id: row-9-duplex-ii-angels-apostles
+  grade: Double of the second class
   label: >-
     a duplex II classis feast of the Angels, St John Baptist, St Joseph, or the
     Apostles and Evangelists
@@ -314,6 +323,7 @@ bases:
     Apostles and Evangelists
   locus: DA, Titulus II
 - id: row-10-duplex-ii-other
+  grade: Double of the second class
   label: a duplex II classis feast of other saints
   row: 10
   nature: feast
@@ -322,6 +332,7 @@ bases:
   why: a duplex II classis feast not of the Lord, BVM, Angels, Apostles or Evangelists
   locus: DA, Titulus II
 - id: row-11-duplex-majus-lord
+  grade: Greater double
   label: a duplex majus feast of the Lord
   of_the_lord: true
   row: 11
@@ -331,6 +342,7 @@ bases:
   why: a duplex majus feast of the Lord
   locus: DA, Titulus II
 - id: row-12-duplex-majus-bvm
+  grade: Greater double
   label: a duplex majus feast of the Blessed Virgin Mary
   row: 12
   nature: feast
@@ -339,6 +351,7 @@ bases:
   why: a duplex majus feast of the Blessed Virgin Mary
   locus: DA, Titulus II
 - id: row-13-duplex-majus-angels-apostles
+  grade: Greater double
   label: >-
     a duplex majus feast of the Angels, St John Baptist, St Joseph, or the
     Apostles and Evangelists
@@ -351,6 +364,7 @@ bases:
     Apostles and Evangelists
   locus: DA, Titulus II
 - id: row-14-duplex-majus-other
+  grade: Greater double
   label: a duplex majus feast of other saints
   row: 14
   nature: feast
@@ -359,6 +373,7 @@ bases:
   why: a duplex majus feast not of the Lord, BVM, Angels, Apostles or Evangelists
   locus: DA, Titulus II
 - id: row-15-duplex-minus-lord
+  grade: Lesser double
   label: a duplex minus feast of the Lord
   of_the_lord: true
   row: 15
@@ -368,6 +383,7 @@ bases:
   why: a duplex minus feast of the Lord
   locus: DA, Titulus II
 - id: row-16-duplex-minus-bvm
+  grade: Lesser double
   label: a duplex minus feast of the Blessed Virgin Mary
   row: 16
   nature: feast
@@ -376,6 +392,7 @@ bases:
   why: a duplex minus feast of the Blessed Virgin Mary
   locus: DA, Titulus II
 - id: row-17-duplex-minus-angels-apostles
+  grade: Lesser double
   label: >-
     a duplex minus feast of the Angels, St John Baptist, St Joseph, or the
     Apostles and Evangelists
@@ -388,6 +405,7 @@ bases:
     Apostles and Evangelists
   locus: DA, Titulus II
 - id: row-18-duplex-minus-other
+  grade: Lesser double
   label: a duplex minus feast of other saints
   row: 18
   nature: feast
@@ -396,6 +414,7 @@ bases:
   why: a duplex minus feast not of the Lord, BVM, Angels, Apostles or Evangelists
   locus: DA, Titulus II
 - id: row-19-minor-sunday
+  grade: Minor Sunday
   constitutes_the_day: true
   label: a minor Sunday
   de_tempore: true
@@ -409,6 +428,7 @@ bases:
     commemoration is privileged under criterion (a)
   locus: DA, Titulus II
 - id: row-20-privileged-feria
+  grade: Privileged feria
   constitutes_the_day: true
   label: a privileged feria or greater vigil
   de_tempore: true
@@ -422,6 +442,7 @@ bases:
     Day, Ash Wednesday, or a greater vigil
   locus: DA, Titulus II
 - id: row-21-semiduplex-lord-bvm
+  grade: Semidouble
   label: >-
     a semiduplex feast of the Lord, the Blessed Virgin Mary, the Angels, St
     John Baptist, St Joseph, or the Apostles and Evangelists
@@ -435,6 +456,7 @@ bases:
     (c)
   locus: DA, Titulus II
 - id: row-22-semiduplex-other
+  grade: Semidouble
   label: a semiduplex feast of other saints
   row: 22
   nature: feast
@@ -443,6 +465,7 @@ bases:
   why: a semiduplex feast not of the Lord, BVM, Angels, Apostles or Evangelists
   locus: DA, Titulus II
 - id: row-23-simplex-feast
+  grade: Simple
   label: a simplex feast or common vigil
   row: 23
   nature: feast
@@ -451,6 +474,7 @@ bases:
   why: a simplex feast or common vigil
   locus: DA, Titulus II
 - id: row-24-simplex-feria
+  grade: Simple feria
   constitutes_the_day: true
   label: a simplex feria
   de_tempore: true
@@ -462,6 +486,7 @@ bases:
   why: a simplex feria, every feria not named above
   locus: DA, Titulus II
 - id: row-25-our-lady-on-saturday
+  grade: Office of Our Lady on Saturday
   constitutes_the_day: true
   label: the Office of Our Lady on Saturday
   row: 25
@@ -474,6 +499,7 @@ bases:
     displaces it
   locus: DA, Titulus II; the pre-1955 Breviary rubrics
 - id: row-2-vigil
+  grade: Privileged vigil
   constitutes_the_day: true
   label: a privileged vigil of a duplex I classis feast of the Lord
   de_tempore: true
@@ -487,6 +513,7 @@ bases:
     classis
   locus: DA, Titulus II
 - id: row-2-octave-day
+  grade: Day of a privileged octave
   constitutes_the_day: true
   label: a day within the privileged octave of Easter or Pentecost, or an octave day
   de_tempore: true
@@ -500,6 +527,7 @@ bases:
     day of Easter (Low Sunday), which share the grade of the feast
   locus: DA, Titulus II
 - id: row-20-vigil
+  grade: Semidouble vigil
   constitutes_the_day: true
   label: a greater vigil
   de_tempore: true
@@ -512,6 +540,7 @@ bases:
     Peter and Paul — semiduplex in grade
   locus: DA, Titulus II
 - id: row-15-christmas-octave
+  grade: Within the octave of Christmas
   constitutes_the_day: true
   label: a day within the octave of the Nativity
   de_tempore: true

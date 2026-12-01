@@ -383,6 +383,38 @@ async function testEpiphanyVigilHistoricalLatin(cdp, base) {
   }
 }
 
+async function testHistoricalDismissal(cdp, base) {
+  const selector = '[data-semantic-event-id="ordinary-element/conclusio/dominus-vobiscum-ite-missa-est"]';
+  const cases = [
+    ['2027-01-04', 'octave-holy-innocents', 'Go, you are dismissed.', 'Ite missa est.'],
+    ['2027-01-05', 'vigil-epiphany', 'Go, you are dismissed.', 'Ite missa est.'],
+    ['2027-05-03', 'rogation-mass', 'Let us bless the Lord.', 'Benedicamus Domino.']
+  ];
+  for (const [date, mass, english, latin] of cases) {
+    for (const [language, display] of [['en', 'selected'], ['la', 'selected'], ['en', 'latin-and-selected']]) {
+      const fields = {missal: 'roman-pre-1955', mode: 'missal', mass, bible: 'douay-rheims',
+        ordinary: '1', orations: 'en', 'ordinary-lang': language, 'text-display': display};
+      for (const entrance of ['day', 'propers']) {
+        if (entrance === 'day') {
+          await navigate(cdp, base, state({...fields, date}));
+        } else {
+          const params = new URLSearchParams({...fields, type: 'seasonal'});
+          await cdp.send('Page.navigate', {url: base + '/src/web/browser/liturgy/index.html?data=' + DATA + '#' + params});
+          await waitFor(cdp, `window.propersReaderDebug?.ready && propersReaderDebug.semantic?.resolved.formulary === ${JSON.stringify(mass)} &&
+            document.getElementById('reader-document')?.getAttribute('aria-busy') === 'false'`, 'standalone Mass');
+        }
+        const visible = await evaluate(cdp, `document.querySelector(${JSON.stringify(selector)}).innerText`);
+        assert.doesNotMatch(visible, /\(or\)|\(vel\)/);
+        assert.equal(visible.includes(english), language === 'en');
+        assert.equal(visible.includes('Thanks be to God.'), language === 'en');
+        const showsLatin = language === 'la' || display === 'latin-and-selected';
+        assert.equal(visible.includes(latin), showsLatin);
+        assert.equal(visible.includes('Deo gratias.'), showsLatin);
+      }
+    }
+  }
+}
+
 async function testCalendarChoices(cdp, base) {
   const cases = [
     ['2026-08-07', [
@@ -1112,6 +1144,7 @@ async function main() {
     ]);
     await testPrecedingPalmService(cdp, base);
     await testEpiphanyVigilHistoricalLatin(cdp, base);
+    await testHistoricalDismissal(cdp, base);
     await testCalendarChoices(cdp, base);
     await testMemorialPrayerSources(cdp, base);
     await testProperForms(cdp, base);
@@ -1125,7 +1158,7 @@ async function main() {
     process.stdout.write(JSON.stringify({
       status: 'pass',
       assertions: [
-        'preceding-palm-service', 'epiphany-vigil-historical-latin', 'calendar-formulary-choices', 'proper-form-choices', 'cold-read-validation',
+        'preceding-palm-service', 'epiphany-vigil-historical-latin', 'historical-dismissal', 'calendar-formulary-choices', 'proper-form-choices', 'cold-read-validation',
         'memorial-prayer-sources', 'multiple-ordinary-groups', 'conditioned-ordinary-groups', 'dismissal-forms', 'translation-witness-choices',
         'semantic-location-contract', 'study-mode-contract'
       ].map((name) => ({ name, status: 'pass' }))

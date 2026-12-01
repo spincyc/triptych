@@ -189,8 +189,9 @@ async function inspect() {
             for (const bibleId of new Set(wanted)) {
               const bible = bibles.bibles.find(b => b.id === bibleId), expected = [];
               for (const citation of proper.citations) {
-                for (const locus of citation.loci[bible.loci]) {
-                  const url = data + '/' + bible.id + '/chapters/' + citation.token + '/' + locus.chapter + '.json';
+                const loci = citation.edition_loci?.[bible.id] || citation.loci[bible.loci];
+                for (const locus of loci) {
+                  const url = data + '/' + bible.id + '/chapters/' + (locus.book || citation.token) + '/' + locus.chapter + '.json';
                   if (!chapters.has(url)) chapters.set(url, fetch(url).then(response => response.json()));
                   const chapter = await chapters.get(url);
                   for (const [number, text] of Object.entries(chapter.verses)) {
@@ -215,6 +216,20 @@ async function inspect() {
         if (JSON.stringify(Array.from(note.querySelectorAll('a'), a => a.href)) !== JSON.stringify(links.map(link => link.url)))
           throw new Error('partial formulary source links differ from edition and form');
         limitations.push([branch.territory || null, key, form, partial.kind]);
+      }
+      if (calendar === 'roman-pre-1955' && new URLSearchParams(hash).get('ordinary') === '1' &&
+          (!result.resolved.form || result.resolved.form === 'main')) {
+        const ordinary = await (window.decadeVerifierHistoricalOrdinary ||= fetch(data + '/structure/ordinary/' +
+          calendar + '.json').then(response => response.json()));
+        const dismissal = ordinary.formulary_ordinary?.[result.resolved.formulary]?.dismissal;
+        if (dismissal) {
+          const element = host.querySelector('[data-semantic-event-id="ordinary-element/conclusio/dominus-vobiscum-ite-missa-est"]');
+          const text = element?.textContent || '';
+          const phrases = {ite: ['Ite missa est.', 'Go, you are dismissed.'],
+            benedicamus: ['Benedicamus Domino.', 'Let us bless the Lord.']}[dismissal];
+          if (!phrases.every(phrase => text.includes(phrase)) || text.includes('(or)') || text.includes('(vel)'))
+            throw new Error('the dismissal does not show the appointed English and Latin turn');
+        }
       }
       if (calendar === 'roman-1962') {
         const creed = ['credo-heading','credo-in-unum-deum','et-in-unum-dominum','et-in-spiritum-sanctum']
@@ -563,11 +578,15 @@ def main():
     parser.add_argument("--propers-url", help="Also check each standalone formulary and named Common on this Propers reader")
     parser.add_argument("--mass", action="append", default=[], metavar="KEY",
                         help="Check every appointment on dates containing this formulary and its standalone forms. Repeat for more formularies.")
+    parser.add_argument("--date", action="append", type=dt.date.fromisoformat,
+                        help="Limit dated verification to this civil date within the supplied span. Repeat for additional dates.")
     parser.add_argument("--timings", type=Path, help="Write individual dated navigation times in milliseconds as JSON")
     args = parser.parse_args()
     if args.last < args.first:
         parser.error("--last precedes --first")
-    dates = dates_inclusive(args.first, args.last)
+    if any(day < args.first or day > args.last for day in args.date or []):
+        parser.error("--date must lie between --first and --last")
+    dates = sorted({day.isoformat() for day in args.date}) if args.date else dates_inclusive(args.first, args.last)
     defaults = dict(missal=args.calendar, bible="douay-rheims", orations="en", ordinary="1" if args.mode == "missal" else "0", mode=args.mode,
                     **{"ordinary-lang": "en", "text-display": "latin-and-selected",
                        "scripture-companion": "clementine-vulgate"})

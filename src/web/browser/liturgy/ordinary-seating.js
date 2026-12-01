@@ -609,6 +609,14 @@
     return conditionsResolve(element, selected, predicates, appointed);
   }
 
+  function formularyOrdinary(file, rite) {
+    const directions = file.formulary_ordinary;
+    if (!directions || !rite || file.calendar !== 'roman-pre-1955' ||
+        rite.calendar !== file.calendar || rite.formId !== 'main' ||
+        !Object.hasOwn(directions, rite.mass)) return null;
+    return directions[rite.mass];
+  }
+
   function appointedIn(file, predicates) {
     const context = predicates && predicates['appointment-context'];
     const held = appointmentsFor(file, context && typeof context === 'object' ? context : null);
@@ -634,14 +642,11 @@
       hymns = {creed: use ? use.creed : null};
       held.preface = use ? use.preface : null;
     }
-    const directions = file.formulary_ordinary;
-    if (directions && rite && file.calendar === 'roman-pre-1955' && rite.calendar === file.calendar &&
-        rite.formId === 'main' && Object.hasOwn(directions, rite.mass)) {
-      const use = directions[rite.mass];
+    const use = formularyOrdinary(file, rite);
+    if (use) {
       hymns = Object.assign({}, hymns, {creed: use.creed});
       if (Object.hasOwn(use, 'gloria')) hymns.gloria = use.gloria;
       if (use.preface) held.preface = use.preface;
-      if (use.dismissal) Object.defineProperty(held, '__dismissal', {value: use.dismissal});
     }
     const lesson = lessonFrameFor(file, predicates && predicates['proper-rite-context']);
     Object.defineProperty(held, '__special', {value: specialMassFrame(file, predicates && predicates['proper-rite-context']), enumerable: false});
@@ -664,8 +669,13 @@
       frame.form_id === context.formId) || null;
   }
 
-  function appointedDismissal(element, selection) {
-    if (!selection || element.key !== 'conclusio/dominus-vobiscum-ite-missa-est') return element;
+  function appointedFormularyElement(element, file, rite) {
+    if (element.key !== 'conclusio/dominus-vobiscum-ite-missa-est') return element;
+    const direction = formularyOrdinary(file, rite);
+    if (!direction || !direction.dismissal) return element;
+    if (!['ite', 'benedicamus'].includes(direction.dismissal)) {
+      throw new Error('Unknown appointed dismissal');
+    }
     const translations = element.translations.map(side => {
       const turn = side.turns.find(row => row.key === 'priest-2');
       const separator = side.lang === 'en' ? ', (or) ' : ' (vel) ';
@@ -673,7 +683,7 @@
       if (!phrases || phrases.length !== 2 || !side.text.includes(turn.text)) {
         throw new Error('The appointed dismissal must select one of the two printed alternatives');
       }
-      const text = selection === 'ite' ? phrases[0] + '.' : phrases[1][0].toUpperCase() + phrases[1].slice(1);
+      const text = direction.dismissal === 'ite' ? phrases[0] + '.' : phrases[1][0].toUpperCase() + phrases[1].slice(1);
       return {...side, text: side.text.replace(turn.text, text),
         turns: side.turns.map(row => row === turn ? {...row, text} : row)};
     });
@@ -683,7 +693,8 @@
   function resolveElements(file, wanted, predicates) {
     const selected = selectionMap(file, wanted);
     const appointed = appointedIn(file, predicates);
-    const lesson = lessonFrameFor(file, predicates && predicates['proper-rite-context']);
+    const rite = predicates && predicates['proper-rite-context'];
+    const lesson = lessonFrameFor(file, rite);
     const shown = [];
     const unresolved = [];
     for (const section of file.sections || []) {
@@ -696,7 +707,7 @@
           if (appointed.__passion && appointed.__passion.request && element.key === appointed.__passion.reading_after) {
             shown.push({section, element: appointed.__passion.request});
           }
-          shown.push({ section: section, element: appointedDismissal(element, appointed.__dismissal) });
+          shown.push({ section: section, element: appointedFormularyElement(element, file, rite) });
         } else if (resolution.unresolved) {
           unresolved.push({
             section: section.key,
@@ -2343,6 +2354,7 @@
     appointmentsFor: appointmentsFor,
     conditionsShow: conditionsShow,
     resolveElements: resolveElements,
+    appointedFormularyElement: appointedFormularyElement,
     elementShows: elementShows,
     shownElements: shownElements,
     seats: seats,

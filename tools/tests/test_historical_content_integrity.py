@@ -120,6 +120,7 @@ ST_AUGUSTINE_ENGLISH_COLLECT = (
 sys.path.insert(0, str(ROOT / "scripts"))
 
 import _calendars  # noqa: E402
+import _missal_designators  # noqa: E402
 
 
 def load_mass_propers():
@@ -371,6 +372,11 @@ class HistoricalProperIntegrityTest(unittest.TestCase):
         # Public context names the bounded witness without exposing its
         # protected source-study identity. All other coverage facts survive.
         expected_coverage = copy.deepcopy(raw["recension_coverage"])
+        inheritance = expected_coverage["inheritance"]
+        source = _missal_designators.calendar_identity(ROOT, inheritance["source_calendar"])
+        self.assertIsNotNone(source)
+        inheritance["source_edition"] = source["edition"]
+        inheritance["source_edition_short"] = source["edition_short"]
         private_witness = (
             "edition.catholic-church.missale-romanum."
             "2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920"

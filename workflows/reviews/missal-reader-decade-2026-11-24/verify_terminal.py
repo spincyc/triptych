@@ -130,6 +130,12 @@ def mass_source(directory, calendar, key):
     return json.loads(file.read_text())["mass"]
 
 
+@cache
+def formulary_ordinary(directory, calendar):
+    path = Path(directory) / "structure" / "ordinary" / (calendar + ".json")
+    return json.loads(path.read_text()).get("formulary_ordinary", {})
+
+
 def inspect_day(process, calendar, day, missal, totals, timings, directory):
     base = {"ordinary": missal, "ordinaryLang": "en", "orations": "en",
             "textDisplay": "latin-and-selected", "bible": "douay-rheims"}
@@ -256,6 +262,16 @@ def inspect_day(process, calendar, day, missal, totals, timings, directory):
                     raise ValueError(f"{key}: unsubstantiated rite extracts")
                 else:
                     totals["rite_scripture_positions"] += len(source)
+            if calendar == "roman-pre-1955" and missal and form == "main":
+                dismissal = formulary_ordinary(directory, calendar).get(key, {}).get("dismissal")
+                if dismissal:
+                    event = next((e for e in row["events"] if e["id"].endswith("/dominus-vobiscum-ite-missa-est")), None)
+                    words = " ".join(run["text"] for block in (event or {}).get("blocks", []) for run in block["runs"])
+                    phrases = {"ite": ("Ite missa est.", "Go, you are dismissed."),
+                               "benedicamus": ("Benedicamus Domino.", "Let us bless the Lord.")}[dismissal]
+                    if not all(phrase in words for phrase in phrases) or "(or)" in words or "(vel)" in words:
+                        raise ValueError(f"{key}: the dismissal does not display the appointed Latin and English turn")
+                    totals["appointed_dismissals"] += 1
             if calendar == "roman-1962" and missal:
                 check_roman_creed(row["events"], totals)
             for event in row["events"]:
@@ -272,13 +288,19 @@ def main():
     parser.add_argument("--mode", choices=("read", "missal"), required=True)
     parser.add_argument("--first", type=date.fromisoformat, default=date(2026, 11, 24))
     parser.add_argument("--last", type=date.fromisoformat, default=date(2036, 11, 23))
+    parser.add_argument("--date", action="append", type=date.fromisoformat,
+                        help="Limit verification to this civil date within the supplied span. Repeat for additional dates.")
     parser.add_argument("--timings", type=Path, help="Optional JSON file for individual adapter and formatter timings in milliseconds")
     args = parser.parse_args()
     if args.first > args.last:
         parser.error("--last must be on or after --first")
+    if any(day < args.first or day > args.last for day in args.date or []):
+        parser.error("--date must lie between --first and --last")
     directory = str(args.product_root.resolve())
     plan = json.loads(subprocess.check_output(
         ["node", "-e", PLAN, directory, args.calendar, str(args.first), str(args.last)], cwd=ROOT, text=True))
+    if args.date:
+        plan = {day.isoformat(): plan[day.isoformat()] for day in sorted(set(args.date))}
     counts = Counter()
     timings = {"adapter": [], "content": []}
     missing, extra, errors = [], [], []

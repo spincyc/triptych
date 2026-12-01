@@ -510,6 +510,10 @@ def check_bases(document: dict, where: str) -> tuple[dict[str, int], list[str]]:
         if not basis.get("label"):
             problems.append(f"{where}: basis {identifier!r} carries no short label")
         row = basis.get("row")
+        if document.get("calendar") == "roman-pre-1955" and row is not None and not (
+            isinstance(basis.get("grade"), str) and basis["grade"].strip()
+        ):
+            problems.append(f"{where}: ranked basis {identifier!r} needs its native grade for display")
         if "sunday_privileges" in basis:
             if not isinstance(basis["sunday_privileges"], bool):
                 problems.append(f"{where}: basis {identifier!r} sunday_privileges must be boolean")

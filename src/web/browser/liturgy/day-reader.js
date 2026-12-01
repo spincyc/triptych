@@ -731,7 +731,7 @@
       const winner = runtime.branch && runtime.branch.winner;
       calendar.appendChild(definitionList([
         ['Celebration', winner && winner.name],
-        ['Rank', winner && (winner.rank || winner.class || winner.grade)],
+        ['Rank', winner && (winner.rank || winner.grade || winner.class)],
         ['Color', winner && winner.color],
         ['Season', runtime.derived && runtime.derived.season && T.titleCase(runtime.derived.season)],
         ['Standing', runtime.result.resolved && runtime.result.resolved.standing]
@@ -1153,7 +1153,7 @@
       lead.appendChild(document.createTextNode(winner.row !== null && winner.row !== undefined
         ? (winner.optional ? ' stands highest at ' : ' takes the day at ') +
           Model.placeWord(rubrics) + ' ' + winner.row +
-          (winner.class ? ', class ' + winner.class : '') + '.'
+          (winner.class && !winner.grade ? ', class ' + winner.class : '') + '.'
         : ' takes the day.'));
       body.appendChild(lead);
       if (winner.rowLabel) body.appendChild(reasoningParagraph(winner.rowLabel, winner.locus));
@@ -2294,9 +2294,13 @@
         const ordinal = ordinals.get(event.id);
         const raw = elements.get(event.id.replace(/^ordinary-element\//, ''));
         if (!raw) throw new Error('production Ordinary element is missing for ' + event.id);
+        const element = window.OrdinarySeating.appointedFormularyElement(raw, ordinary, {
+          calendar: state.edition.id, mass: result.resolved.formulary,
+          formId: result.resolved.form || (mass && !mass.forms?.length ? 'main' : null)
+        });
         const node = exposeReaderLocus(
           semanticNode(
-            composeInstrumentAbsences(OrdinaryRenderer.renderElement(raw, ordinary, undefined,
+            composeInstrumentAbsences(OrdinaryRenderer.renderElement(element, ordinary, undefined,
               { calendar: state.edition.id, formulary: mass && mass.key })),
             event,
             ordinal,

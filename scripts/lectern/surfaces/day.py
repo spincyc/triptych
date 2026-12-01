@@ -26,13 +26,11 @@ def tone(season: str | None) -> str:
     return f"$season-{season}" if season in SEASON_TONES else ""
 
 
-# Rank, in the derivation's own terms: a class where the code has classes
-# (1962, pre-1955), else the day's nature (the postconciliar Norms rank by
-# nature, not class). The glyph says it without colour; the legend names it in
-# the words of whichever missal is on screen.
+# Each calendar supplies its own grade, class, or nature for display.
 CLASS_MARKS = {"I": "◆", "II": "◇", "III": "•"}
 NATURE_MARKS = {"solemnity": "◆", "solemnity-or-sunday": "◆", "triduum": "◆", "feast": "◇",
                 "memorial": "•", "sunday": "○"}
+EARLIER_MARKS = {"sacred-triduum": "◆", "feast": "◇", "sunday": "○", "vigil": "•", "day-within-an-octave": "•"}
 OPEN_ORATION_MARK = "·"
 REFUSED = "×"
 
@@ -40,6 +38,8 @@ REFUSED = "×"
 def rank_glyph(winner: dict | None) -> str:
     if not winner:
         return " "
+    if winner.get("grade"):
+        return EARLIER_MARKS.get(winner.get("nature"), " ")
     if winner.get("class"):
         return CLASS_MARKS.get(winner["class"], " ")
     return NATURE_MARKS.get(winner.get("nature") or "", " ")
@@ -50,7 +50,11 @@ def legend_for(month: dict | None) -> Ink:
     days = (month or {}).get("days") or []
     classed = any((branch.get("winner") or {}).get("class") for day in days for branch in day.get("branches") or [])
     legend = Ink()
-    if classed:
+    if (month or {}).get("calendar") == "roman-pre-1955":
+        legend("◆", "bold")(" Triduum  ")("◇", "bold")(" Feast  ")("○", "bold").line(" Sunday")
+        legend("•", "bold").line(" Vigil or octave day", "$text-muted")
+        legend.line("blank: feria or other Office", "$text-muted")
+    elif classed:
         legend("◆", "bold")(" Class I  ")("◇", "bold")(" Class II  ")("•", "bold").line(" Class III")
         legend.line("blank: Class IV", "$text-muted")
     else:
@@ -73,6 +77,8 @@ def season_name(season: str | None) -> str:
 def rank_words(winner: dict | None) -> str:
     if not winner:
         return ""
+    if winner.get("grade"):
+        return winner["grade"]
     if winner.get("class"):
         return f"Class {winner['class']}"
     nature = winner.get("nature") or ""
