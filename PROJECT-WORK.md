@@ -139,9 +139,10 @@ Gemini owners repin theirs, since `make check-source-graph` is a deploy gate.
 
 <!-- promised-deliverable: catena-held-loci-and-navigation-2026-11-30 -->
 
-The 30 November review accounted for all eleven passages held for multiple
+**Complete locally on `feature/catena`.** The review accounted for all eleven passages held for multiple
 biblical loci and repaired four clipped source boundaries. The chain grew from
-2,210 to 2,250 fragments. The 40 additions include complete sections of
+2,210 to 2,250 fragments, covering 3,307 verses in 164 chapters across 30 books.
+The 40 additions include complete sections of
 Irenaeus and Justin, Latin and English witnesses to Leo, and commentaries on
 the empty tomb by Ambrose, Cyril and Theophylact. The edition records identify
 the inspected or collated witness and each translation's documented credit.
@@ -153,6 +154,10 @@ unnamed. The three individual acknowledgments in the other Gospel volumes
 identify translators of Matthew, Mark and Luke.
 [Oxford John, part I](https://archive.org/details/catenaaureacomme04thomuoft)
 and [part II](https://archive.org/details/p2catenaaureacomme04thom).
+Newman's letter to Anne Mozley, 28 April 1878, records his uncertainty about
+the John translator. He recalled that George Hay Forbes translated some of
+the work, without assigning him either excerpt.
+[*Letters and Diaries*, XXVIII, pp. 352–353](https://doi.org/10.1093/oseo/instance.00157353).
 
 The web and Lectern readers can select discontiguous ranges while retaining
 one fragment identity. Across the 40 additions, all 69 chapter memberships
@@ -164,8 +169,15 @@ opening commentary, supports direct Psalm verse links and keeps the finder
 usable at 320 CSS pixels. Chromium exercised focus, history, copying verse
 links and details expansion. Three shared navigation links measure 29–34 CSS
 pixels high under the project's existing 44-pixel enhanced-target advisory.
-The remaining verification on `feature/catena` is the full source gate,
-two independent browser-product builds, release bindings and indexed parity.
+The full source gate and all 413 production UI tests passed. Independent
+browser builds agreed across 31,650 files in 13 products. The public index,
+the generated files and the release descriptor agreed for all 40 new bodies,
+54 affected chapter files and the Psalms Scripture map. Chromium and Lectern
+displayed the complete credited Augustine and Justin passages from those
+release-verified bytes. The independent corpus-index check passed across
+89,230 files and 61,524 source records. The Catena checks confirmed all 2,900
+structure files and 5,548 paragraph files were current. The release-binding
+check reported zero stale bindings.
 
 ## Claude postconciliar Second Sunday of Advent, Year B, 2026-12-06
 

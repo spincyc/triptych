@@ -491,9 +491,9 @@ def request_journal(entries):
 
 GEN1 = "#book=Gen&chapter=1&bible=douay-rheims"
 GEN1_TRANSLATION_RESEARCH = (
-    "4 works standing here have no English this project may publish; "
+    "3 works standing here have no English this project may publish; "
     "1 has only a partly public domain English, not yet taken; "
-    "2 have been surveyed for English without a translation verified for inclusion"
+    "3 have been surveyed for English without a translation verified for inclusion"
 )
 
 GEN2 = "#book=Gen&chapter=2&bible=douay-rheims"
