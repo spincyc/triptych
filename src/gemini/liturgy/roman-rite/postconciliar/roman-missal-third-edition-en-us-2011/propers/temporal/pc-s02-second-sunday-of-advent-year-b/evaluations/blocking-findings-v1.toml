@@ -49,10 +49,10 @@ provider = "gemini"
 run_id = "573c2841e0ad0156"
 workflow = "proper-study"
 workflow_version = 20
-stage = "homily-review"
-iteration = 3
+stage = "web-review"
+iteration = 1
 disposition = "PASS"
-standing = 2
+standing = 0
 accepted_count = 2
 advisory_count = 7
 observation_count = 8
@@ -107,33 +107,15 @@ observation_count = 3
 
 [[stages]]
 stage = "web-review"
-iteration = 0
-disposition = "CHANGES_REQUIRED"
+iteration = 1
+disposition = "PASS"
 run_id = "573c2841e0ad0156"
 workflow = "proper-study"
 workflow_version = 20
-standing = 2
+standing = 0
 accepted_count = 0
 advisory_count = 0
 observation_count = 2
-
-[[findings]]
-stage = "web-review"
-id = "WEB-001"
-severity = "blocking"
-location = "build/web/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b.md lines 21, 158, 513 (from src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/sections/10-opening.tex:8, sections/30-detailed-commentary.tex:4, sections/90-scope.tex:28)"
-problem = "All three internal cross-references to the chronology section write Appendix~\\ref{sec:date-location}, which Pandoc converts to 'Appendix [8](#sec:date-location)' (rendering visibly as 'Appendix 8'). Because src/common/propers-format.tex sets \\setcounter{secnumdepth}{0} and main.tex invokes no \\appendix command, none of the 11 top-level headings carry section numbers, there are no Appendices 1-7, and the target heading reads 'Scriptural Date and Location' rather than 'Appendix 8' (8 is merely Pandoc's sequential count of \\section commands after seven body sections). In native LaTeX with secnumdepth=0, \\ref{sec:date-location} likewise expands to an empty string ('Appendix .'), leaving the cross-reference broken on both web and print surfaces."
-required_result = "Replace Appendix~\\ref{sec:date-location} in sections/10-opening.tex:8, sections/30-detailed-commentary.tex:4, and sections/90-scope.tex:28 with explicit titled links using \\hyperref[sec:date-location]{Scriptural Date and Location} (for example, 'gathered in the \\hyperref[sec:date-location]{Scriptural Date and Location} section.' and '\\hyperref[sec:date-location]{Scriptural Date and Location} gathers the historical settings, traditional attributions, and composition ranges for the scriptural passages below.'). Reconvert the canonical web edition and verify all three links render as '[Scriptural Date and Location](#sec:date-location)' pointing to #sec:date-location."
-repair_target = "study"
-
-[[findings]]
-stage = "web-review"
-id = "WEB-002"
-severity = "blocking"
-location = "build/web/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b.md lines 29, 37-40, 48, 130, 136, 146, 152, 162, 220, 224, 232, 356, 473, 481-482, 503, 507 (from sections/10-opening.tex:15, 23-26; sections/20-appointed-texts.tex:8, 94, 100, 110, 116; sections/30-detailed-commentary.tex:8, 66, 70, 78; sections/60-lane-incarnate-word.tex:24; sections/80-liturgical-resolution.tex:17, 25-26; sections/90-scope.tex:20, 23)"
-problem = "Internal production-environment, digitization, and research-inventory vocabulary recurs throughout reader-facing prose and tables across six sections: 'offline' appears 20 times ('uncollated offline' / 'collated offline' at web Markdown lines 29, 37, 38, 39, 40, 48, 130, 136, 146, 152, 162, 220, 224, 232 [twice], 356, 473, 481, 482, and 'operational offline collation limits' at line 503); the internal search-audit label 'lead' appears twice in the opening Map table ('Isa. 30:19, 30 lead' at line 29; 'Bar. 5:5; 4:36 lead' at line 38); and the digitization-pipeline phrase 'direct page-image confirmation' appears at line 507. On a published web edition, repeating 'uncollated offline' twenty times leaks the no-network authoring runtime into reader-facing prose and violates guidance/editorial.md ('Say what the texts say, plainly' and 'Write to the reader with gravity and wonder')."
-required_result = "Rewrite every listed instance in sections/10-opening.tex, sections/20-appointed-texts.tex, sections/30-detailed-commentary.tex, sections/60-lane-incarnate-word.tex, sections/80-liturgical-resolution.tex, and sections/90-scope.tex into plain book-register English while preserving every factual verification bound and the distinction between copyright restrictions and unverified printed liturgical books. Plain rewrites for representative instances: (1) sections/10-opening.tex:15 -> '\\work{Populus Sion} (``People of Zion''; adapting \\mbox{Isa.~30:19, 30})' and '(the modern 2002/2008 Latin and 2011 English Missal wording has not yet been verified directly against printed altar books; permitted U.S.\\ sung options stand under the General Instruction of the Roman Missal [GIRM], n.~48)'; (2) sections/10-opening.tex:24 -> '\\work{Ierusalem, surge} (``Arise, O Jerusalem''; adapting \\mbox{Bar.~5:5; 4:36})' with the same plain verification wording; (3) sections/60-lane-incarnate-word.tex:24 -> remove the mid-argument audit parenthetical '(whose modern Missal wording remains uncollated offline)' since the bound already stands in Appointed Texts, Detailed Commentary, and Appendix: Scope and Qualifications; (4) sections/90-scope.tex:20, 23 -> 'Apart from the copyright restrictions noted above, the following specific edition points have not yet been verified directly against the printed official liturgical books:' and 'direct confirmation from OLM (1981) n.~5 (p.~6)...'. Reconvert the canonical web edition and verify zero occurrences of 'offline', 'lead' as an audit tag, or 'page-image' remain on reader-facing surfaces without dropping any edition-verification qualification."
-repair_target = "study"
 
 [[accepted]]
 stage = "study-review"
@@ -241,10 +223,10 @@ note = "The work-title macro \\work{...} is used for short Latin and Greek words
 
 [[observations]]
 stage = "web-review"
-location = "generated/scriptural-date-location.tex lines 44, 48 (web Markdown lines 448, 452)"
-note = "The document-type chronology projection renders the raw source-passage slug 'responsa-i-ix' in reader-facing Evidence for each date entries for the 1912 Pontifical Biblical Commission decree; outside this leaf's authored prose because generated/scriptural-date-location.tex is generated deterministically from the shared chronology corpus."
+location = "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/generated/scriptural-date-location.tex:44,48 (build/web/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b.md:448,452)"
+note = "The shared deterministic chronology projection still emits the raw source-passage slug 'responsa-i-ix' in reader-facing Evidence for each date entries for the 1912 Pontifical Biblical Commission decree; outside this leaf's authored prose."
 
 [[observations]]
 stage = "web-review"
-location = "guidance/liturgy/propers-three-documents.md line 433"
-note = "The shared profile illustrates citing the chronology appendix with \\ref{sec:date-location}, although src/common/propers-format.tex sets \\setcounter{secnumdepth}{0} (producing empty text in LaTeX and an unnumbered sequential section count in Pandoc); updating the shared guidance example to \\hyperref[sec:date-location]{Scriptural Date and Location} would prevent future leaves from reproducing WEB-001."
+location = "guidance/liturgy/propers-three-documents.md:433"
+note = "The shared three-document profile still illustrates referencing the chronology appendix with \\ref{sec:date-location}, which yields empty text in LaTeX (under \\setcounter{secnumdepth}{0} in src/common/propers-format.tex) and an unnumbered sequential heading count in Pandoc; updating the guidance example to \\hyperref[sec:date-location]{Scriptural Date and Location} would prevent future leaves from reproducing WEB-001."

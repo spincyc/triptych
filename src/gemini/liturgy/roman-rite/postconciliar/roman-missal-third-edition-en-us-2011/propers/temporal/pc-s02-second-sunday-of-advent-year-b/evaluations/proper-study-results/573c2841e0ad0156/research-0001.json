@@ -1,0 +1,30 @@
+{
+  "artifact_path": "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/research/scope.md",
+  "disposition": "PASS",
+  "finding_dispositions": [
+    {
+      "id": "RES-001",
+      "outcome": "repaired"
+    },
+    {
+      "id": "RES-002",
+      "outcome": "repaired"
+    },
+    {
+      "id": "RES-003",
+      "outcome": "repaired"
+    },
+    {
+      "id": "RES-004",
+      "outcome": "repaired"
+    },
+    {
+      "id": "RES-005",
+      "outcome": "repaired"
+    }
+  ],
+  "iteration": 1,
+  "notes": "Handoff for source-registration iteration 1: (1) Gregory Homily XX passage was renamed from 20.1-14-luke-3.toml to src/sources/works/gregory-the-great/homiliae-in-evangelia/editions/2026-09-17-wikisource/passages/20.1-15-luke-3.toml and updated in src/sources/commentary/fragment-loci.yaml (already passing tools/source-library validate). (2) research/source-bindings.toml now holds 142 bindings and research/source-dispositions.toml has been pre-reconciled to 146 rows covering all 142 bindings with updated binding_index and binding_sha256 digests, passing source-dispositions --mode source and check --phase research --require-source-dispositions --mode source. (3) Refresh src/sources/inventories/gemini-publications-v1.toml, src/sources/inventories/gemini-classification-review-v1.toml, and src/sources/inventories/source-family-migration-v1.toml to reflect the updated leaf/shared/registry file hashes and updated catalog snapshot, and run tools/tpt source-reader structure --strict alongside tools/source-library validate.",
+  "stage": "research",
+  "summary": "Repaired all five blocking findings (RES-001 through RES-005) and cleared advisory RES-006 across the leaf, shared Missal formulary owner, 2026 occurrence registry, and Gregory Homily XX passage manifest. Removed all unverified Advent Preface I title, through-16-December rubric, and paraphrased wording assertions and unextracted OLM nn. 93-94 claims, adding src/sources/inventories/missal-expected-targets-v1.toml to review-dependencies.toml and regenerating chronology.toml and chronology-annotations.tex (--presentation orientation-v3). Corrected Placare, Domine across all records to the verified Old Gelasian/2002 wording (tuae nobis indulgentiae succurre praesidiis; word-order transposition humilitatis nostrae precibus vs. nostrae precibus humilitatis; conclusion cue Per. vs. Per Christum.). Fixed all six primary-locus, passage-boundary, quote, and discovery-count defects: Hadrianum lines 7998-8000 (block 7988-8000), Gregory Hom. XX renamed to 20.1-15-luke-3.toml (secs. 1-15 across lines 233-246, sec. 7 at line 239) and fragment-loci.yaml updated, Cyril of Jerusalem XV.1-4 lines 16154-16275, Chrysostom X.2-3 (6145-6318) and XI.5-6 (6868-6969), Jerome IX lines 24250-24398, Origen Hom. 13.2(2) (lines 6868-6923, loci=['13.2']), Leo Ep. CLXXII quote ad paenitentiam converti, and exact uncapped commentary-work-index discover counts. Directly verified and bound the four locally tracked Catholic Encyclopedia -article-text siblings (Vols. 9, 11, 12, and Vol. 14 'The New Testament' by Alfred Durand) while retaining the four remote parent HTML IDs cited by chronology.toml as cross-referenced leads. Added all 14 additional missing bindings (Berno Libellus V rejected false-positive, U.S. GIRM 62 and 79, Latin IGMR 53 and 68, OLM praenotanda-70-71, praenotanda-76, English praenotanda-65-69, Old Gelasian OCR e4500b54, and 5 remote calendar/Notitiae leads; 142 bindings and 146 disposition rows total) and corrected the five misdescribed GIRM/OLM controls (GIRM 51, 63, 64, 74; OLM 69). Closed RES-006 pending wording in occurrences-2026.md and context.md. All validators pass: tools/source-library validate, proper-chronology record --check, proper-chronology annotations --presentation orientation-v3 --check, _proper_study.py source-dispositions --mode source, and _proper_study.py check --phase research --require-source-dispositions --mode source."
+}

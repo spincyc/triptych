@@ -1,0 +1,336 @@
+{
+  "disposition": "CHANGES_REQUIRED",
+  "findings": [
+    {
+      "id": "SYN-011",
+      "location": "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/sections/synthesis/40-commentary.tex:27",
+      "problem": "Compression silently upgrades St. Cyril of Alexandria's undisputed Syriac Sermon 11 into corroborating the Gentile/ecclesiological sense of Luke 3:6 independently alongside St. John Chrysostom's Homily X.3: 'Because Sermon 6 carries editorial cautions on earlier lines, Chrysostom's Homily X.3 and Cyril's undisputed Syriac Sermon 11 (citing Luke 3:6 to show that \"flesh\" denotes every human being) corroborate the Gentile sense independently.' Direct inspection of Cyril of Alexandria, Commentary on Luke, Sermon 11 (Payne Smith, src/sources/works/cyril-of-alexandria/commentary-on-luke/editions/2026-09-05-english-payne-smith-pearse-web-2026-09-05/artifacts/cyril-on-luke-01-sermons-01-11-text-3081e336/cyril-on-luke-01-sermons-01-11.txt, lines 269-291, specifically line 277) confirms that Sermon 11 never mentions Gentiles, Israel, or the calling of the nations and does not argue for a Gospel-era reading of Luke 3:6 against the Last Judgment; Cyril quotes Luke 3:6 strictly while expounding John 1:14 ('And the Word was made flesh') to show lexically that Scripture uses 'flesh' to mean every human being ('meaning thereby that every man shall see it') \u2014 the exact same lexical premise St. Gregory the Great invokes in Homiliae in Evangelia XX.7 ('Quia omnis caro accipitur omnis homo') to reach the opposite, Last-Judgment conclusion. The accepted expansive study avoids making this claim (sections/30-detailed-commentary.tex:46 states only that Sermon 6 'is weighed alongside Chrysostom and beside Cyril's undisputed Syriac Sermon 11 (which cites Luke 3:6 to show that \"flesh\" means every human being)', and sections/60-lane-incarnate-word.tex:14 weighs Sermon 6 solely alongside Chrysostom). Making Sermon 11 a co-subject of 'corroborate the Gentile sense independently' misstates the primary witness and silently upgrades evidentiary support for the cautious catena Sermon 6 on the concise study's central patristic disagreement.",
+      "repair_target": "synthesis",
+      "required_result": "Rewrite the sentence at sections/synthesis/40-commentary.tex:27 so Chrysostom's Homily X.3 alone independently corroborates the Gentile/ecclesiological sense of Luke 3:6, while Cyril's undisputed Syriac Sermon 11 is credited strictly with the lexical point that 'flesh' in Luke 3:6 denotes every human being (without attributing the Gentile sense to Sermon 11) \u2014 for example: 'Because Sermon 6 carries editorial cautions on earlier lines, Chrysostom's Homily X.3 corroborates the Gentile sense independently, while Cyril's undisputed Syriac Sermon 11 confirms only the lexical point that \"flesh\" in Luke 3:6 denotes every human being.'",
+      "severity": "blocking"
+    },
+    {
+      "id": "SYN-012",
+      "location": "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/sections/synthesis/20-overview.tex:5",
+      "problem": "The Moral overview row writes 'Peter's \"dread aspect\" urges holy conduct (2 Pet. 3:10--12; Gregory, Homiliae in Hiezechihelem I.6)'. Direct inspection of St. Gregory the Great's Homiliae in Hiezechihelem Prophetam I.6 (PL 76, cols. 839-840, src/sources/works/gregory-the-great/homiliae-in-evangelia/editions/1878-latin-migne-pl76-garnier/artifacts/ia-djvu-text-13c0bbad/patrologiaecursu76mign_djvu.txt, lines 65591-65656) confirms that 'dread aspect' (horribilis aspectus) is Gregory's own characterization of Sacred Scripture (sacra eloquia) speaking through St. Peter's words, not a phrase quoted from 2 Peter itself (as 40-commentary.tex:46 already states accurately as 'Scripture's \"dread aspect\"').",
+      "required_result": "Clarify the wording at sections/synthesis/20-overview.tex:5 so 'dread aspect' is attributed to Gregory describing Scripture in 2 Pet. 3:10-12 rather than appearing to quote St. Peter \u2014 for example: 'Scripture's \"dread aspect\" in 2 Pet. 3:10--12 (Gregory, Homiliae in Hiezechihelem I.6) urges holy conduct'.",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 2,
+  "observations": [
+    {
+      "location": "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/generated/scriptural-date-location-page.tex (research/chronology-table.tex; research/chronology-annotations.tex)",
+      "note": "Passage-to-occurrence/place/date lookups succeed cleanly for Is. 40:1-5, 9-11, Is. 30:30, Bar. 5:5; 4:36, and Ps. 85 (Vg. 84); in the shared orientation-v3 projection (not synthesis-owned), Mark 1:1-8's Narrated event row omits a text-internal episode/place label and the Luke 3:4, 6 and 2 Pet. 3:8-14 rows omit composition-place notes."
+    },
+    {
+      "location": "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/sections/40-lane-penitential-highway.tex:16,39; research/scope.md:93; research/interpretations.md:54; research/source-bindings.toml:299",
+      "note": "While SYN-009 is now resolved in the concise study, the benignitas/suavitas lemma conflation against Augustine's verified Latin Enarratio in Ps. 84 \u00a715 (84-15.toml, reading suavitatem / suavitas) still stands in these already-accepted upstream records for any future upstream revision."
+    },
+    {
+      "location": "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/sections/synthesis/30-themes.tex; sections/synthesis/40-commentary.tex; sections/synthesis/90-apparatus.tex",
+      "note": "The work-title macro \\work{...} is used for short Latin and Greek words and phrases (such as \\work{charis}, \\work{figura}, \\work{speudontas}, \\work{angelus}) rather than \\latin{...} or \\emph{...}; it renders identically today in print and web conversion, matching the accepted expansive study."
+    }
+  ],
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "postconciliar",
+      "components": [
+        {
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "gospel-acclamation",
+            "gospel",
+            "prayer-over-the-offerings",
+            "preface-of-advent-i",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing-advent"
+          ],
+          "key": "concise-inventory",
+          "kind": "front-matter",
+          "path": "sections/synthesis/10-inventory.tex"
+        },
+        {
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "gospel-acclamation",
+            "gospel",
+            "prayer-over-the-offerings",
+            "preface-of-advent-i",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing-advent"
+          ],
+          "key": "concise-overview",
+          "kind": "front-matter",
+          "path": "sections/synthesis/20-overview.tex"
+        },
+        {
+          "key": "concise-chronology",
+          "kind": "front-matter",
+          "path": "generated/scriptural-date-location-page.tex",
+          "references": [
+            "research/chronology-annotations.tex",
+            "research/chronology-table.tex"
+          ]
+        },
+        {
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "gospel-acclamation",
+            "gospel",
+            "prayer-over-the-offerings",
+            "preface-of-advent-i",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing-advent"
+          ],
+          "key": "concise-themes",
+          "kind": "front-matter",
+          "path": "sections/synthesis/30-themes.tex"
+        },
+        {
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "gospel-acclamation",
+            "gospel",
+            "prayer-over-the-offerings",
+            "preface-of-advent-i",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing-advent"
+          ],
+          "key": "concise-commentary",
+          "kind": "integrated-commentary",
+          "path": "sections/synthesis/40-commentary.tex"
+        },
+        {
+          "key": "concise-apparatus",
+          "kind": "terminal-apparatus",
+          "path": "sections/synthesis/90-apparatus.tex"
+        }
+      ],
+      "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b",
+      "element_keys": [
+        "entrance-antiphon",
+        "collect",
+        "first-reading",
+        "responsorial-psalm",
+        "second-reading",
+        "gospel-acclamation",
+        "gospel",
+        "prayer-over-the-offerings",
+        "preface-of-advent-i",
+        "communion-antiphon",
+        "prayer-after-communion",
+        "solemn-blessing-advent"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "Augustine of Hippo",
+            "Bede",
+            "John Chrysostom",
+            "Leo the Great",
+            "Jerome",
+            "Gregory the Great",
+            "Alfredo Ildefonso Schuster",
+            "Rupert of Deutz",
+            "Prosper Gu\u00e9ranger"
+          ],
+          "carrying_authors": [
+            "Augustine of Hippo",
+            "Bede",
+            "John Chrysostom",
+            "Leo the Great"
+          ],
+          "component_keys": [
+            "lane-penitential-highway"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "gospel-acclamation",
+            "gospel",
+            "prayer-over-the-offerings",
+            "preface-of-advent-i",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing-advent"
+          ],
+          "key": "penitential-highway-confession",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "authors": [
+            "Jerome",
+            "Gregory the Great",
+            "Augustine of Hippo",
+            "Cyril of Jerusalem",
+            "Robert Bellarmine",
+            "Bede",
+            "Sicard of Cremona",
+            "William Durandus"
+          ],
+          "carrying_authors": [
+            "Jerome",
+            "Gregory the Great",
+            "Augustine of Hippo",
+            "Cyril of Jerusalem",
+            "Robert Bellarmine"
+          ],
+          "component_keys": [
+            "lane-two-advents"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "gospel-acclamation",
+            "gospel",
+            "prayer-over-the-offerings",
+            "preface-of-advent-i",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing-advent"
+          ],
+          "key": "two-advents-mercy-judgment",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "authors": [
+            "Cyril of Alexandria",
+            "Thomas Aquinas",
+            "Bede",
+            "Ambrose of Milan",
+            "Augustine of Hippo",
+            "John Chrysostom",
+            "Honorius Augustodunensis",
+            "Alfredo Ildefonso Schuster"
+          ],
+          "carrying_authors": [
+            "Cyril of Alexandria",
+            "Thomas Aquinas",
+            "Bede",
+            "Ambrose of Milan"
+          ],
+          "component_keys": [
+            "lane-incarnate-word"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "gospel-acclamation",
+            "gospel",
+            "prayer-over-the-offerings",
+            "preface-of-advent-i",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing-advent"
+          ],
+          "key": "incarnate-word-catholic-gathering",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-chronology",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b",
+    "files": {
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/preamble.tex": "93c252c481a4938db4b70b9f09a0edeaa667a0db8bf94e643caa07e7f2b34619",
+      "src/common/propers-format.tex": "7fd57a91416b5e024011f781e2f124fa2fe07132fbec315abb6f5c0c323ceeec",
+      "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/generated/scriptural-date-location-page.tex": "1b74855b1b376dd453cf868631d65a7a141bde3a9483b449aade5b40da1cfd88",
+      "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/research/chronology-annotations.tex": "498d0513ba332e6a5f79cf536fcda3c9eef2c1f12d5d2f80818d62d5edec44ae",
+      "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/research/chronology-table.tex": "222da6e26ad1bdca47365992d71e1aadefc54523a175bc8179163d31fb5abdd6",
+      "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/sections/synthesis/10-inventory.tex": "47db7c6e6b58ba6bb36c3f76fb8aba8725ac45e1cd28a182e192798be27cf0c8",
+      "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/sections/synthesis/20-overview.tex": "f2633962f63c6ccee49664d8b4f6d29555ec33c7b8781f5273e4555c56c4c128",
+      "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/sections/synthesis/30-themes.tex": "59c6b4333f75345c7eff266e30b07e14ac3b6e0338014465f097874499fd651c",
+      "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/sections/synthesis/40-commentary.tex": "ffa64b251e821b180ed479715ed549c687867887dff9a5d8b8db8dff7db24552",
+      "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/sections/synthesis/90-apparatus.tex": "7a60395357a2fd5e6dc79e15d2e1b88dea05fa2375be1870b2cd80801a2f1e96",
+      "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/synthesis.tex": "3456a4ad4c8c3a649f07b4f9581cb1ae10165f4e6cb7975da3e1b8af3c8f2028"
+    },
+    "generation_provenance": {
+      "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "20",
+            "81d5ea24d5b46f918fcf703ca2c7f13dd9b7154fa34b674219fac23785449f64",
+            "573c2841e0ad0156",
+            "54efa3298667920f0a232c4ecc542e2b9e4b7f57",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "provider": "gemini",
+    "review": "synthesis",
+    "schema": 1
+  },
+  "stage": "synthesis-review",
+  "summary": "Independent cold review (iteration 2) of the concise study for the Second Sunday of Advent, Year B (src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/synthesis.tex and its components sections/synthesis/10-inventory.tex, 20-overview.tex, 30-themes.tex, 40-commentary.tex, 90-apparatus.tex, plus generated/scriptural-date-location-page.tex; source/HTML review without claiming print pagination). Cold recovery before consulting the expansive study cleanly yields all three distinct interpretations (Confession and the Highway, Two Comings and Cosmic Fire, and One Son and Gathered Nations) with interleaved comparison by cross-proper question, complete opening semantic blocks, plain read-aloud Catholic prose, and honest copyright/collation bounds. Concrete passage-to-occurrence/place/date lookups on the generated Page 2 table (research/chronology-table.tex and research/chronology-annotations.tex) confirmed usability: First Reading Is. 40:1-5, 9-11 separates Traditional attribution (Isaias, Judah and Jerusalem, B.C. 740-701) from Prophecy given (NABRE Second Isaiah, exiles from Babylon and restoration to Jerusalem, c. 538 B.C.); Entrance Antiphon Is. 30:30 pairs 'The Lord makes his voice heard against Assyria' with Judah and Jerusalem and B.C. 740-701 separately from Is. 30:19; Communion Antiphon Bar. 5:5; 4:36 pairs 'Jerusalem looks east to see her returning children' with final formation during the last two centuries B.C.; and Responsorial Psalm Ps. 85 (Heb.; Vg. 84) and Gospel Mark 1:1-8 separate unresolved occasion/event dates from composition ranges (remaining episode/place omissions on Mark, Luke, and 2 Peter belong to the shared orientation-v3 projection). Read-only mechanical validation (tools/tpt check-content-preflight and check-proper-components for synthesis) passed across all checks. All prior iteration-1 findings were verified as repaired: SYN-008 (Ambrose In Lucam II.80-81 separated from Lane 3's moral call at 40-commentary.tex:19; Cyril of Jerusalem removed from Augustine/Bede's 2 Peter fire clause at 40-commentary.tex:71), SYN-009 (misattributed Vulgate lemma benignitas removed from Augustine's 'sweetness' sentence at 40-commentary.tex:35), and advisory SYN-010 (Ps. 50 [Vg. 49]:3 at 40-commentary.tex:44, explicit Vg. Ps. 84 markers across 20-overview.tex:4-6, 40-commentary.tex:27, and 90-apparatus.tex:23, Ps. 85:8 added to Revised Version at 90-apparatus.tex:23, and Chrysostom separated from Bede/Gregory/Ambrose at 40-commentary.tex:67). Direct verification against held primary witnesses (Ambrose In Lucam II.67-81, VII.222-223; Augustine Enarr. Ps. 84 Latin 84-15/16, De civ. Dei XX.18, 24, De Gen. ad litt. III.2, De consensu II.12 \u00a729; Bede In Marcum I, In princ. Gen. II.74; Bellarmine Ps. 84 expls. 8, 10-13; Chrysostom Hom. Matt. X.2-3; Cyril of Alexandria Sermons 6, 10-11; Cyril of Jerusalem Cat. 15.1-4; Gregory Hom. Ev. VII.3, XX.2, 7 and Hom. Hiez. I.6; Jerome In Isaiam IX, XI; Leo Ep. 172; Aquinas In Isaiam chs. 40, 49, 60 and Catena Aurea in Marcum 1:2-3, 13:28-31; Rupert III.3; Sicard V.2; Honorius III.100; Durandus VI.4; Gueranger p. 174; Schuster pp. 323, 325; Douay-Rheims and Revised Version TSVs) nonetheless identified one remaining synthesis-owned blocking evidence-upgrade defect inside REVIEW_SCOPE (SYN-011 at sections/synthesis/40-commentary.tex:27, claiming Cyril of Alexandria's undisputed Syriac Sermon 11 independently corroborates the Gentile sense of Luke 3:6 alongside Chrysostom X.3, whereas Sermon 11 never mentions Gentiles and cites Luke 3:6 solely on John 1:14 to show lexically that 'flesh' denotes every human being) plus one minor advisory attribution polish (SYN-012 at sections/synthesis/20-overview.tex:5). Verdict: CHANGES_REQUIRED (repair target: synthesis)."
+}
