@@ -49,12 +49,24 @@ provider = "gpt"
 run_id = "ee78737ed037f9e7"
 workflow = "proper-study"
 workflow_version = 20
-stage = "synthesis-review"
-iteration = 1
-disposition = "PASS"
-standing = 0
+stage = "homily-review"
+iteration = 0
+disposition = "CHANGES_REQUIRED"
+standing = 1
 accepted_count = 0
-advisory_count = 3
+advisory_count = 4
+observation_count = 0
+
+[[stages]]
+stage = "homily-review"
+iteration = 0
+disposition = "CHANGES_REQUIRED"
+run_id = "ee78737ed037f9e7"
+workflow = "proper-study"
+workflow_version = 20
+standing = 1
+accepted_count = 0
+advisory_count = 1
 observation_count = 0
 
 [[stages]]
@@ -92,6 +104,23 @@ standing = 0
 accepted_count = 0
 advisory_count = 1
 observation_count = 0
+
+[[findings]]
+stage = "homily-review"
+id = "HOM-001"
+severity = "blocking"
+location = "sections/homily/10-body.tex:7, from “Even John had to be shown who Jesus was” through “he remembers what it took for him to recognize Jesus”"
+problem = "The paragraph presents the sign as the moment John first recognized Jesus and tells the congregation what John was remembering during the envoys’ visit. The evangelist records the Baptist’s testimony about the sign on the following day (John 1:29, 31–34). He gives no account of the Baptist’s thoughts during the earlier exchange. In a sermon drawing on Augustine immediately before and after this paragraph, the broader claim about recognition also obscures a distinction that the same preacher makes. In Tractate IV.15 Augustine observes that John recognized the Lord before the dove descended (Mt 3:14). In V.8–9 he explains that the dove showed John the authority Christ retains when his servants baptize."
+required_result = "Let the hearer hear what John actually learned and testified. For example, “The next day John tells how God showed him who baptizes with the Holy Spirit. He saw the Spirit come down upon Jesus and remain on him.” Preserve the distinction between John’s water and Christ’s gift. The passage can move directly from that testimony to the Collect without assigning John a private recollection or deciding when he first recognized Jesus. Update the word count and estimate after editing."
+repair_target = "homily"
+
+[[advisories]]
+stage = "homily-review"
+id = "HOM-002"
+severity = "advisory"
+location = "sections/homily/10-body.tex:13, especially “He too was among those Paul addressed in his letter”"
+problem = "After Paul asks a companion to help Evodia and Syntyche, several sentences track what the companion and the other listeners have heard. The final explanation of who received the letter repeats the reason the companion can already ask for peace himself. On one hearing it delays the move to Isaiah’s neighbours."
+required_result = "Keep Paul’s public praise of both women, then carry the shared need for peace into the Communion paragraph in one sentence, for example, “The friend who goes to help them has heard Paul ask God to guard his heart too.”"
 
 [[advisories]]
 stage = "research-review"
