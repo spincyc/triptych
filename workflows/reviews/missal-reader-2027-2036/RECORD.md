@@ -94,4 +94,6 @@ tools/complete-missal --check --json
 tools/complete-missal --readiness --require-resolved --json
 ```
 
-The registered completeness check validates all 15 reporting dimensions. It identifies 39 unresolved cells across the three editions. The full decade browser and terminal runs returned zero unexpected rendering or appointment failures. Source-limited selections are included in the counts above. Independent review of the visual presentation and completeness of the three printed missals remains open.
+The registered completeness check validates its 15 reporting dimensions and identifies 39 unresolved cells across the three editions. The strict readiness command considers 1962 and postconciliar use and exits 1 for incomplete readiness. The full decade browser and terminal runs returned zero unexpected rendering or appointment failures. Source-limited selections are included in the counts above. Independent review of the visual presentation and completeness of the three printed missals remains open.
+
+The registered build reproduced 13 browser products and 31,211 files twice. Its aggregate identity is `a61865e19f06877486a7f4314107b2ad3ec4c492e97ca7c68784bd87632eee3b`. A comparison of 1,928 reader files confirmed every audited word and appointment. The final attribution names OpenAI Codex as the independent page-image reviewer for the two Advent IV prayers. The affected dated selections were replayed on the registered build in each year and mode. All 28 focused phone and desktop comparisons retained the same visible text and prayer order.

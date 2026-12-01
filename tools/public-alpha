@@ -2305,21 +2305,43 @@ class _MissalBibliography:
                 continue
             owners = [mass, *(mass.get("forms") or [])]
             if not (any("missal_witness_links" in owner or any(
-                    {"source_consultation", "published_english_source", "published_latin_source"} & proper.keys()
+                    {"source_consultation", "published_english_source", "published_latin_source",
+                     "witness_readings"} & proper.keys()
                     for proper in owner.get("propers", [])) for owner in owners)
                     or {"off_date_chants", "january_prayer_sources", "memorial_prayer_sources"} & mass.keys()):
                 continue
             links, memorials, january, votives, source_masses, form_id = self.sources("propers", calendar)
             key = mass.get("key")
+
+            def check_reading(row, candidates):
+                if (key not in source_masses or mass.get("date") != source_masses[key].get("date")
+                        or envelope and parts[-1] != f"{key}.json"
+                        or any(type(target["occurrence"]) is not int for target in row["proper_targets"])):
+                    raise ValueError("unregistered Proper witness reading owner or occurrence")
+                check(row, candidates, self.LINK_FIELDS | {"reading"}, language="la")
+
             for owner in owners:
                 for link in link_rows(owner, "missal_witness_links"):
-                    check(link, links.get((key, owner.get("id", "main")), []), self.LINK_FIELDS)
+                    candidates = links.get((key, owner.get("id", "main")), [])
+                    if isinstance(link, dict) and "reading" in link:
+                        check_reading(link, candidates)
+                    else:
+                        check(link, candidates, self.LINK_FIELDS)
                 occurrences = defaultdict(int)
                 for proper in owner.get("propers", []):
                     place = proper.get("form_id") or owner.get("id", "main"), proper.get("name")
                     occurrences[place] += 1
                     options = links.get((key, proper.get("form_id") or owner.get("id", "main")), [])
                     donor = proper.get("taken_from")
+                    readings = link_rows(proper, "witness_readings")
+                    if readings:
+                        target = {"role": place[1], "occurrence": occurrences[place]}
+                        expected = [link for link in options if "reading" in link and target in link["proper_targets"]]
+                        if (readings != expected or donor
+                                or owner is not mass and place[0] != owner.get("id")):
+                            raise ValueError("unregistered Proper witness readings for this form and occurrence")
+                        for reading in readings:
+                            check_reading(reading, expected)
                     if donor and donor.get("mass") in source_masses:
                         donor_id = form_id(source_masses[donor["mass"]], donor.get("form"))
                         options = options + links.get((donor["mass"], donor_id), [])
@@ -2762,6 +2784,11 @@ def _validate_liturgical_public_data(
             return
         if not isinstance(value, dict):
             return
+        if "witness_readings" in value:
+            rows = value["witness_readings"]
+            if (not isinstance(rows, list) or not rows
+                    or any(id(row) not in bibliography for row in rows)):
+                raise ReleaseError(f"{label} {location}: unregistered Proper witness readings")
         # The complete document already passed the quarantine fingerprint scan.
         # Only a positively registered link's bibliographic scalars may name
         # the consulted restricted edition. Its siblings and all bodies still
@@ -3187,7 +3214,7 @@ def _validate_proper_read_calendar(data_root: Path, row: dict, read, fail) -> tu
         fail("read_payload paths must name the fixed calendar catalog and Mass prefix")
     optional_structure_fields = {
         "roman-1962": {"proper_appointment_facts", "execution_source_coverage", "name_execution_source_coverage"},
-        "roman-pre-1955": {"advisory", "recension_coverage", "stands_before"},
+        "roman-pre-1955": {"advisory", "recension_coverage", "stands_before", "proper_appointment_facts"},
     }.get(calendar, set()) | {"edition_qualification"}
     monolith_path = proper_root / f"{calendar}.json"
     monolith, monolith_raw = read(monolith_path)
@@ -3204,7 +3231,7 @@ def _validate_proper_read_calendar(data_root: Path, row: dict, read, fail) -> tu
             or monolith.get("calendar") != calendar
             or monolith.get("schema") != "triptych-propers-structure/v1"
             or not isinstance(monolith.get("masses"), list)):
-        fail("structure has an invalid schema or Mass list")
+        fail(f"{monolith_path.relative_to(data_root)}: structure has an invalid schema or Mass list")
     generation = hashlib.sha256(monolith_raw).hexdigest()
     reader_proofs = {}
     if "reader_index" in row or "reader_file" in row:
