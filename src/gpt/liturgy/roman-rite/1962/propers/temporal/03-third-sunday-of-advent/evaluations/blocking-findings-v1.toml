@@ -1,0 +1,106 @@
+# Blocking findings standing against this publication, the
+# verdicts its evaluation lanes reached, and the observations
+# they recorded outside their own criteria. Written by tpt after
+# each evaluation of this leaf.
+#
+# One record, several stages. Every entry names the stage that
+# raised it, [[stages]] says what each stage last said, and an
+# evaluation replaces its own stage's entries and leaves every
+# other stage's alone -- so what the content evaluation found
+# still stands here after the synthesis evaluation has spoken. A
+# stage that looked and found nothing leaves an empty list
+# rather than no entry: "evaluated, nothing stands" and
+# "nobody has looked" are different facts, per stage.
+#
+# The keys directly below these comments describe the write that
+# last touched this file, and count every stage's entries
+# together. They are its summary line. What a given stage found
+# is in that stage's [[stages]] entry and in the entries naming
+# it -- reading the top-level stage as the record's one stage is
+# the mistake this schema exists to stop.
+#
+# It exists because a run's own results live under build/, which
+# is ignored, which `make clean` and `wt tidy` delete without
+# asking, and which nothing preserves between productions.
+#
+# Nothing reads this back into a run. Carrying findings from one
+# production into the next wants doing where the run's identity
+# can cover it -- a committed record, or this file's hash in the
+# run id and the acceptance audit -- and until then this is a
+# record for people.
+#
+# Escalations -- defects in artifacts no stage of the run may
+# write: guidance, the source library, the tools, the workflow --
+# are written here too, from the run's whole ledger, so that the
+# decision they ask of a maintainer outlives the run directory.
+#
+# Accepted findings are true defects a lane judged not worth a
+# repair round, with the reason it judged so. Advisories are
+# defects that did not merit blocking. Both are here because a
+# verdict that dies with the run is met again by the next cold
+# read as though nobody had ever weighed it, and weighed again --
+# which is how a document in good shape spends a whole iteration
+# budget. A later evaluation reads these before it raises.
+
+standing_findings_schema = 4
+record_type = "standing-blocking-findings"
+document = "liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent"
+provider = "gpt"
+run_id = "ee78737ed037f9e7"
+workflow = "proper-study"
+workflow_version = 20
+stage = "research-review"
+iteration = 0
+disposition = "CHANGES_REQUIRED"
+standing = 4
+accepted_count = 0
+advisory_count = 0
+observation_count = 0
+
+[[stages]]
+stage = "research-review"
+iteration = 0
+disposition = "CHANGES_REQUIRED"
+run_id = "ee78737ed037f9e7"
+workflow = "proper-study"
+workflow_version = 20
+standing = 4
+accepted_count = 0
+advisory_count = 0
+observation_count = 0
+
+[[findings]]
+stage = "research-review"
+id = "RES-COM-001"
+severity = "blocking"
+location = "propers/verified.md, Communion, line 132, and research/scope.md, lines 28 and 44"
+problem = "The collation treats the 1862 Missal as the historical Latin witness for the Communion without recording a change in how the exhortation is introduced. Pustet p. 6, right column (leaf 92), reads “Dicite pusillanimis: Confortamini”, as does the Clementine Isaiah text at the start of 35:4. The Vatican Missal p. 5, no. 29 (leaf 86), reads “Dicite: pusillanimes, confortamini”. This changes an instruction to speak to the fainthearted into a direct address to them within the words to be spoken. Moreover, the first-person ending is a difference from the Clementine and Douay text: Justin, Dialogue 69, and Irenaeus III.20.3 already quote Isaiah with “our God” and “save us”. The present unqualified contrast with “the biblical second person” conceals that distinction in the very Fathers the study uses."
+required_result = "Retain the controlling 1962 text and record the differing Latin forms, punctuation, and addressee at the exact loci. Identify the historical witness for the target form: Guéranger, Advent, Duffy 1870, p. 214 (leaf 230), and Lasance p. 112 (leaf 113) both print the vocative form. Describe the change of pronouns specifically against the Clementine/Douay comparison and distinguish the first-person wording already quoted by the Fathers. No historical dependence need be asserted."
+repair_target = "research"
+
+[[findings]]
+stage = "research-review"
+id = "RES-STA-001"
+severity = "blocking"
+location = "research/interpretations.md, lines 9–13, and src/sources/inventories/author-standing-v1.toml"
+problem = "The first interpretation explicitly counts Anthony of Padua as one of its two principal authors. The sealed standing inventory has no Anthony row. The repository query ‘tools/commentary-work-index standing --person anthony-of-padua’ reports that absence. The sermon proves his exegetical contribution, but the source of record cannot verify the standing that permits this named liturgical commentator to carry the reading."
+required_result = "Supply a sourced Anthony of Padua entry in the author-standing inventory, keyed to his existing work namespace, and verify that the standing query returns the eligible standing and its basis. Preserve the distinction between Anthony’s own explicit comparison of Phil 4:5 and John 1:26 and the study’s larger synthesis."
+repair_target = "research"
+
+[[findings]]
+stage = "research-review"
+id = "RES-LIT-001"
+severity = "blocking"
+location = "research/scope.md, liturgical-commentator comparison at lines 15–29"
+problem = "The matrix cites Guéranger at individual elements but does not record the differences in the Mass under his own Sunday heading, as the liturgical-commentator profile requires. Duffy’s Third Sunday of Advent explicitly directs additional Collects (p. 210), Secrets (p. 214) and Postcommunions (p. 215), absent from the 1962 Sunday. The matrix also assigns both intervening chants to p. 212: the Gradual and the opening Alleluias actually occupy p. 211, and only the Alleluia verse and its conclusion carry onto p. 212. The comparison therefore cannot be reproduced from the stated chant locator."
+required_result = "Record in the research scope which elements Guéranger prints or comments upon under his Third Sunday heading, which match this Mass, and which added directions differ. Cite pp. 211–212 with the chant break correctly placed. Confine his testimony to elements he treats and give the 1962 Missal as authority for its own branches and Preface."
+repair_target = "research"
+
+[[findings]]
+stage = "research-review"
+id = "RES-REG-001"
+severity = "blocking"
+location = "research/source-dispositions.toml, gueranger-advent-iii-ocr and gueranger-advent-iii-facsimile, lines 446–469"
+problem = "Both Guéranger rows defer on the ground that the Advent volume needs a volume-specific identity and translation credit. The facsimile row gives this as its sole missing criterion. Its own title page (leaf 9) explicitly names Prosper Guéranger, Dom Laurence Shepherd, translation from the French, Advent, Dublin, 1870, second edition. The bound edition record already names Shepherd in its structured translators field and identifies this volume as Guéranger’s own. The generic series metadata about continuators does not make the identity of this volume’s author and translator doubtful."
+required_result = "Correct the disposition reasons against the title page and edition. Admit a lawful, precisely collated excerpt if its criteria are established. If a specific structural obstacle prevents the Catena from representing the known author/translation, identify that actual obstacle and the remedy, distinguishing it from the established bibliographic evidence. Retain any genuine separate OCR collation limit."
+repair_target = "research"

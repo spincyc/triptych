@@ -17,13 +17,13 @@ reason = "Third Sunday of Advent, nos. 21–30, 1082; first-class Sunday, rose, 
 [[sources]]
 id = "pustet-1862-scan"
 binding_index = 2
-binding_sha256 = "3cf0f6340f0e2ccad8a8061f7192fd386ec88d3398d8f8b0b5dcc1a86c8abaab"
+binding_sha256 = "f73579ce88b29a3428e9cf7bdf0a62b123f78b8809247352219f2f500359fa0e"
 source_id = "artifact.catholic-church.missale-romanum.pustet-ratisbon-1862.ia-facsimile-pdf-363d6fc3"
 source_fingerprint = "sha256:53cf8c027d0647a872a62d51ef6884807380f4b5050ae98f65506b3578ce4fd8"
 locus = "pp. 1, 5–6 and 251–252"
 relationship = "not-commentary"
 disposition = "not-commentary"
-reason = "Older Latin, repeat, full Son conclusion, ordinary Preface; variant enim in the Epistle."
+reason = "Historical Latin control, including the addition of enim in the Epistle and the dative pusillanimis in the Communion."
 
 [[sources]]
 id = "pustet-1862-ocr"
@@ -39,13 +39,13 @@ reason = "Uncorrected Latin OCR extracted to retrieved.txt."
 [[sources]]
 id = "lasance-english-scan"
 binding_index = 4
-binding_sha256 = "5491c20787694baa0cfaa08fa434b74a2b8976288582adc11f004326d62469c7"
+binding_sha256 = "9e0f855fb5cdbb0a76bc57bb8ad301cc195beda439b959f0daa1601d3504b080"
 source_id = "artifact.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.internet-archive-facsimile-pdf-6cf3c3d0"
 source_fingerprint = "sha256:376ca4e5db5bd3291c6c11b085c73dafdd1a09a8a7af523652257183cc25d645"
 locus = "pp. 103, 110–113, 772–774, 819"
 relationship = "not-commentary"
 disposition = "not-commentary"
-reason = "Historical English and complete conclusions; the facing Latin at John 1:27 omits one clause retained by its English."
+reason = "Historical English, complete conclusions and Latin comparison at John 1:27 and the Communion."
 
 [[sources]]
 id = "lasance-collect-publication"
@@ -445,27 +445,27 @@ scripture_extents = [{ token = "Phil", first_chapter = 4, first_verse = 4, last_
 [[sources]]
 id = "gueranger-advent-iii-ocr"
 binding_index = 36
-binding_sha256 = "bdaee668631a54c680dc85399211fc621e1e49399db6a214d543de78a74ef086"
+binding_sha256 = "960012111695b9fcd7790f3e0250c4084968cf7518c66884398de765caa06f04"
 source_id = "artifact.prosper-gueranger.the-liturgical-year.english-duffy-1870-volume-1.ia-djvu-text-45b59caa"
 source_fingerprint = "sha256:1d8034d8c49335cfa0b95c6473da3bab76378c97bf83cf22648ab1410635864c"
 locus = "The Liturgical Year, Advent, Third Sunday, Mass, pp. 210–215"
 relationship = "liturgical-commentary"
 disposition = "deferred"
-reason = "The translated series includes continuators and records French and English as work languages. It needs a volume-specific identity and translation credit before a passage can be presented in Shepherd’s English voice. The two-column OCR intermingles texts and commentary."
-missing_criteria = ["resolve-advent-volume-translation-voice", "collate-contiguous-ocr-text"]
+reason = "Duffy’s title page (leaf 9) names Guéranger and his translator from the French, Dom Laurence Shepherd. OCR lines 15139–15143 match the wording of the Communion commentary on p. 214. The OCR interleaves columns in the adjacent bilingual prayers, so other text selected from these pages must be delimited and collated separately. The Catena treats English as original under the series work record and refuses the edition’s translator. A French-original Advent controller crediting Guéranger must resolve to this translated edition."
+missing_criteria = ["represent-french-original-advent-work-for-shepherd-edition", "collate-additional-ocr-excerpts-to-page-images"]
 scripture_extents = [{ token = "Phil", first_chapter = 4, first_verse = 4, last_chapter = 4, last_verse = 7 }, { token = "John", first_chapter = 1, first_verse = 19, last_chapter = 1, last_verse = 28 }, { token = "Ps", first_chapter = 84, first_verse = 2, last_chapter = 84, last_verse = 3 }, { token = "Is", first_chapter = 35, first_verse = 4, last_chapter = 35, last_verse = 4 }]
 
 [[sources]]
 id = "gueranger-advent-iii-facsimile"
 binding_index = 37
-binding_sha256 = "9afad8fbf0dd97cb6f1b48534ca1bd2e68bb4c0a0978488bcebb319e566ff08e"
+binding_sha256 = "1a699fbc1eb90b2e568b8b9d9b77d196cb5ba17234746cba6350ac11525ed056"
 source_id = "artifact.prosper-gueranger.the-liturgical-year.english-duffy-1870-volume-1.ia-pdf-b1dac6bc"
 source_fingerprint = "sha256:da20f977d1d327a787b47a811a4913a4bdaa07e3a70a45a178d74eadf2add4bc"
 locus = "The Liturgical Year, Advent, Third Sunday, Mass, pp. 210–215"
 relationship = "liturgical-commentary"
 disposition = "deferred"
-reason = "The translated series includes continuators and records French and English as work languages. It needs a volume-specific identity and translation credit before a passage can be presented in Shepherd’s English voice."
-missing_criteria = ["resolve-advent-volume-translation-voice"]
+reason = "The Duffy title page (leaf 9) identifies Guéranger’s Advent, translated from the French by Dom Laurence Shepherd. The public-domain paragraph immediately above Communion on p. 214 (leaf 230) expounds Isaiah 35:4 and was collated on the page image. Under Rule 11 the Catena compares the series work languages fr and en with the edition language en, derives original, and refuses Shepherd in the translators field. Represent Advent as Guéranger’s French-original work with this English edition and controller, then validate the paragraph as his commentary in Shepherd’s translation."
+missing_criteria = ["represent-french-original-advent-work-for-shepherd-edition"]
 scripture_extents = [{ token = "Phil", first_chapter = 4, first_verse = 4, last_chapter = 4, last_verse = 7 }, { token = "John", first_chapter = 1, first_verse = 19, last_chapter = 1, last_verse = 28 }, { token = "Ps", first_chapter = 84, first_verse = 2, last_chapter = 84, last_verse = 3 }, { token = "Is", first_chapter = 35, first_verse = 4, last_chapter = 35, last_verse = 4 }]
 
 [[sources]]
@@ -746,3 +746,14 @@ locus = "Psalm 84, explanations 1–4; PDF pp. 266–267"
 relationship = "not-commentary"
 disposition = "not-commentary"
 reason = "The scan’s optical layer locates the English comments on Psalm 84 within the historical printing. The checked digital text is the separate controller for the four admitted passages."
+
+[[sources]]
+id = "anthony-standing-pius-xii"
+binding_index = 62
+binding_sha256 = "ef689d73207624295081d6723f431c8fd08f0670950806856d61de1c66458d79"
+source_id = "artifact.papal.pius-xii.hf-p-xii-apl-19460116-antonio-di-padova.2026-10-26-vatican-la.html"
+source_fingerprint = "sha256:ab5f8b1356781ba8a013649a0f3ee5618a45cc5e50f6138e0197e1ed4ff2b48c"
+locus = "Exulta, Lusitania felix, Memoratu pariter dignissimum, Quae cum ita sint and concluding dateline"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Papal act establishing Anthony’s Doctor standing and recalling his canonization. The letter supplies the ecclesiastical judgment used by the inventory."

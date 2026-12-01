@@ -20,7 +20,11 @@ clause in Psalm 84:3. The two readings follow Paul’s call to rejoice and
 John’s testimony at the Jordan. Run `ee78737ed037f9e7` registered 61 witness
 bindings. Its [source dispositions](src/gpt/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/research/source-dispositions.toml)
 identify 17 passages admitted for reuse and the outstanding checks on 13
-deferred candidates. The source checks passed.
+deferred candidates. The first independent review returned four findings.
+The revision distinguishes the Communion’s vocative in the 1962 Missal
+from Pustet’s dative, identifies Guéranger’s translator and liturgical
+differences, and documents St Anthony’s standing from Pius XII’s apostolic
+letter. A second independent review is pending.
 
 ## Claude postconciliar Second Sunday of Advent, Year B, 2026-12-06
 

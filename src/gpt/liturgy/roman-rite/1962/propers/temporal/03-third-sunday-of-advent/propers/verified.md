@@ -129,7 +129,9 @@ name of the Lord. Hosanna in the highest.
 
 ## 10. Communion
 
-T 86R no. 29, P 92R, L 113. Isaiah 35:4 adapted. Both the invitation to courage and the promised divine coming remain. The chant leaves out vengeance and recompense; the biblical second person gives way to *noster* and *nos*. D witnesses the omitted clause and the address to “you.” L provides the appointed adaptation.
+T p. 5, no. 29 (leaf 86R), reads *Dicite: pusillanimes, confortamini*. The colon after *dicite* brings the vocative *pusillanimes* inside the words to be spoken: “Say: O fainthearted, take courage.” P p. 6 (leaf 92R) reads *Dicite pusillanimis: Confortamini*, placing the dative before the colon: “Say to the fainthearted: Take courage.” The Clementine Isaiah 35:4 has this latter construction, as does D. The Latin in Guéranger, *Advent*, Duffy 1870, p. 214 (leaf 230), and in L p. 112 (leaf 113) also witnesses the vocative and the colon after *dicite*. L supplies the received English below.
+
+Where the Clementine has *Deus vester* and *salvabit vos*, and D has “your God” and “will save you,” both P and T have *Deus noster* and *salvabit nos*. Both chants omit Isaiah’s intervening words about judgment and recompense. In the historical English of Justin, *Dialogue* 69, and Irenaeus, *Against Heresies* III.20.3, Isaiah already has “our God” and “save us,” alongside the words about recompense. These quotations attest the first-person wording in Christian reception of Isaiah. They do not establish how it reached either Missal.
 
 **Latin.** Dicite: pusillanimes, confortamini et nolite timere: ecce Deus noster veniet, et salvabit nos.
 

@@ -14,7 +14,7 @@ loci = ["pp. XVIII, XX, [1]–2, 4–5, 293, 439"]
 source_id = "artifact.catholic-church.missale-romanum.pustet-ratisbon-1862.ia-facsimile-pdf-363d6fc3"
 role = "textual-control"
 states = ["cataloged", "acquired", "inspected"]
-context = "Older Latin, repeat, full Son conclusion, ordinary Preface; variant enim in the Epistle."
+context = "Older Latin, repeat, full Son conclusion and ordinary Preface. The Epistle adds enim, and the Communion directs speech to the fainthearted using the dative."
 source_fingerprint = "sha256:53cf8c027d0647a872a62d51ef6884807380f4b5050ae98f65506b3578ce4fd8"
 loci = ["pp. 1, 5–6 and 251–252"]
 
@@ -30,7 +30,7 @@ loci = ["lines 13680–13833 and 40815–40884"]
 source_id = "artifact.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.internet-archive-facsimile-pdf-6cf3c3d0"
 role = "translation-control"
 states = ["cataloged", "acquired", "inspected"]
-context = "Historical English and complete conclusions; the facing Latin at John 1:27 omits one clause retained by its English."
+context = "Historical English and complete conclusions. The facing Latin at John 1:27 omits a clause retained by its English. The Latin Communion on p. 112 (leaf 113) uses the vocative."
 source_fingerprint = "sha256:376ca4e5db5bd3291c6c11b085c73dafdd1a09a8a7af523652257183cc25d645"
 loci = ["pp. 103, 110–113, 772–774, 819"]
 
@@ -283,7 +283,7 @@ source_fingerprint = "sha256:533c8a3b3ee1941ebfb0aeb49fce670f1f4920f455bfe2326f6
 source_id = "artifact.prosper-gueranger.the-liturgical-year.english-duffy-1870-volume-1.ia-djvu-text-45b59caa"
 role = "reception"
 states = ["cataloged", "acquired", "inspected"]
-context = "Third Sunday of Advent, Mass, pp. 210–215, read against the page images; actual reception of the Collect, Epistle, Gospel, Offertory, Communion and Postcommunion."
+context = "Third Sunday of Advent, Mass, pp. 210–215. The OCR interleaves bilingual prayers. Lines 15139–15143 preserve the complete paragraph on Isaiah 35:4 before the Communion antiphon, compared with the image of p. 214."
 source_fingerprint = "sha256:1d8034d8c49335cfa0b95c6473da3bab76378c97bf83cf22648ab1410635864c"
 loci = ["vol-i-p-210", "vol-i-p-211", "vol-i-p-212", "vol-i-p-213", "vol-i-p-214", "vol-i-p-215"]
 
@@ -291,7 +291,7 @@ loci = ["vol-i-p-210", "vol-i-p-211", "vol-i-p-212", "vol-i-p-213", "vol-i-p-214
 source_id = "artifact.prosper-gueranger.the-liturgical-year.english-duffy-1870-volume-1.ia-pdf-b1dac6bc"
 role = "reception"
 states = ["cataloged", "acquired", "inspected"]
-context = "Third Sunday of Advent, Mass, pp. 210–215, read against the page images; actual reception of the Collect, Epistle, Gospel, Offertory, Communion and Postcommunion."
+context = "Title page (leaf 9), Guéranger’s Advent in Shepherd’s translation from the French. Third Sunday of Advent, Mass, pp. 210–215. Checked the ten propers, differences in prayer directions, vocative at Communion and the preceding paragraph applying Isaiah 35:4 to the communicant."
 source_fingerprint = "sha256:da20f977d1d327a787b47a811a4913a4bdaa07e3a70a45a178d74eadf2add4bc"
 loci = ["vol-i-p-210", "vol-i-p-211", "vol-i-p-212", "vol-i-p-213", "vol-i-p-214", "vol-i-p-215"]
 
@@ -485,3 +485,11 @@ states = ["cataloged", "acquired", "inspected"]
 context = "The scan’s optical text locates and distinguishes the 1866 English explanations. The later historical-text transcription controls the admitted wording."
 source_fingerprint = "sha256:6221c39e003611f5ca8e53a39ee29224a806934ad8bbe85d5bf3d122911a1ac6"
 loci = ["Psalm 84, explanations 1–4; PDF pp. 266–267"]
+
+[[bindings]]
+source_id = "artifact.papal.pius-xii.hf-p-xii-apl-19460116-antonio-di-padova.2026-10-26-vatican-la.html"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+context = "Pius XII recalls Gregory IX’s canonization of Anthony of Padua and declares him a Doctor of the universal Church. Authority for the standing inventory."
+source_fingerprint = "sha256:ab5f8b1356781ba8a013649a0f3ee5618a45cc5e50f6138e0197e1ed4ff2b48c"
+loci = ["Memoratu pariter dignissimum", "Quae cum ita sint", "Datum Romae"]
