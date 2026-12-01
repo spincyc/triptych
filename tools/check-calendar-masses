@@ -3786,10 +3786,21 @@ def overlay_problems(paths: list[Path]) -> tuple[list[str], list[dict]]:
             history = act_history()
         source_rows: dict[str, dict] = {}
         source_alias_rows: dict[str, dict] = {}
-        source_payload = document.get("sources") or []
-        if not isinstance(source_payload, list):
-            problems.append(f"{sidecar}: sources must be an array of tables")
-            source_payload = []
+        study_tool = sibling("mass-propers")
+        try:
+            owners = study_tool.translation_ledger_calendars(path.parent.name, path.parent.parent)
+            inherited = [tomllib.loads((root / f"{owner}{OVERLAY_SUFFIX}").read_text(encoding="utf-8"))
+                         for owner in owners if owner != path.parent.name]
+        except (ValueError, OSError) as error:
+            problems.append(f"{sidecar}: cannot load inherited translation sources: {error}")
+            inherited = []
+        source_payload = []
+        for ledger in [*inherited, document]:
+            rows = ledger.get("sources") or []
+            if not isinstance(rows, list):
+                problems.append(f"{sidecar}: sources must be an array of tables")
+            else:
+                source_payload.extend(rows)
         for index, row in enumerate(source_payload):
             if not isinstance(row, dict):
                 problems.append(f"{sidecar}: sources[{index}] is not a table")
@@ -3855,7 +3866,6 @@ def overlay_problems(paths: list[Path]) -> tuple[list[str], list[dict]]:
         disagree: list[str] = []
         active_targets: set[tuple[object, ...]] = set()
         active_entries: list[tuple[str, dict]] = []
-        study_tool = sibling("mass-propers")
         study_context = None
         entry_payload = document.get("entries") or []
         if not isinstance(entry_payload, list):
