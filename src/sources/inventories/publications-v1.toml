@@ -1,11 +1,11 @@
 inventory_schema = 1
 record_type = "publication-source-inventory"
 provider = "gpt"
-audited_on = "2026-11-29"
+audited_on = "2026-11-30"
 discovery_rule = "src/gpt/**/main.tex"
-publication_count = 161
-source_surface_file_count = 4175
-snapshot = "sha256:2c3cc1446896172e26f18d6180f3f0a7f1af79c80c9f47314a152562e402d4be"
+publication_count = 164
+source_surface_file_count = 4287
+snapshot = "sha256:65b59cf5a6c3d1c3d1411fc51288c29635bc722618379f21e33fb8859a7935d6"
 
 [[owners]]
 id = "owner.articles.faith.four-last-things"
@@ -234,6 +234,17 @@ id = "articles/faith/ontological-vertigo"
 relationship = "local"
 
 [[documents]]
+id = "articles/faith/that-great-and-terrible-commerce"
+main = "src/gpt/articles/faith/that-great-and-terrible-commerce/main.tex"
+publication_kind = "canonical"
+source_mode = "local"
+inventory_state = "sources-categorized"
+source_categories = ["historical-primary", "institutional-current", "liturgical", "magisterial", "patristic", "scholastic", "scripture"]
+[[documents.record_owners]]
+id = "articles/faith/that-great-and-terrible-commerce"
+relationship = "local"
+
+[[documents]]
 id = "articles/faith/the-due-return"
 main = "src/gpt/articles/faith/the-due-return/main.tex"
 publication_kind = "canonical"
@@ -242,6 +253,17 @@ inventory_state = "sources-categorized"
 source_categories = ["canon-law", "finding-aid", "magisterial", "patristic", "scholastic", "scripture"]
 [[documents.record_owners]]
 id = "articles/faith/the-due-return"
+relationship = "local"
+
+[[documents]]
+id = "articles/faith/the-immaculate-conception-in-advent"
+main = "src/gpt/articles/faith/the-immaculate-conception-in-advent/main.tex"
+publication_kind = "canonical"
+source_mode = "local"
+inventory_state = "sources-categorized"
+source_categories = ["canon-law", "institutional-current", "liturgical", "magisterial", "scripture"]
+[[documents.record_owners]]
+id = "articles/faith/the-immaculate-conception-in-advent"
 relationship = "local"
 
 [[documents]]
@@ -1671,6 +1693,20 @@ inventory_state = "sources-categorized"
 source_categories = ["finding-aid", "historical-primary", "institutional-current", "liturgical", "magisterial", "patristic", "scholastic", "scripture", "secondary"]
 [[documents.record_owners]]
 id = "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s01-first-sunday-of-advent-year-b"
+relationship = "local"
+[[documents.record_owners]]
+id = "owner.liturgy.roman-rite.postconciliar.roman-missal-third-edition-en-us-2011-propers"
+relationship = "source-owner"
+
+[[documents]]
+id = "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b"
+main = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/main.tex"
+publication_kind = "proper-instance"
+source_mode = "mixed"
+inventory_state = "sources-categorized"
+source_categories = ["finding-aid", "historical-primary", "institutional-current", "liturgical", "magisterial", "patristic", "scholastic", "scripture", "secondary"]
+[[documents.record_owners]]
+id = "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b"
 relationship = "local"
 [[documents.record_owners]]
 id = "owner.liturgy.roman-rite.postconciliar.roman-missal-third-edition-en-us-2011-propers"
@@ -4149,6 +4185,102 @@ kind = "rendered-content"
 owners = ["articles/faith/ontological-vertigo"]
 
 [[files]]
+path = "src/gpt/articles/faith/that-great-and-terrible-commerce/main.tex"
+sha256 = "c8a1ba1ead674394b0281536438a04ffa336ad02b5968180bc38a7389a36469b"
+kind = "publication-main"
+owners = ["articles/faith/that-great-and-terrible-commerce"]
+
+[[files]]
+path = "src/gpt/articles/faith/that-great-and-terrible-commerce/publication.toml"
+sha256 = "5a6210edd7acb3f7005d13e7599c6e25623313ce14227c42c4f7349867bef9ae"
+kind = "publication-contract"
+owners = ["articles/faith/that-great-and-terrible-commerce"]
+
+[[files]]
+path = "src/gpt/articles/faith/that-great-and-terrible-commerce/research/cold-review.md"
+sha256 = "4e21dfaf583731d69b43296aea52ad2fae7964707f20caf917be482b32bc1397"
+kind = "research-record"
+owners = ["articles/faith/that-great-and-terrible-commerce"]
+
+[[files]]
+path = "src/gpt/articles/faith/that-great-and-terrible-commerce/research/scope.md"
+sha256 = "a95b725904c18e9ec3114874c78688c0c38b89afc59eac735462a5b36b90c0e6"
+kind = "research-scope"
+owners = ["articles/faith/that-great-and-terrible-commerce"]
+
+[[files]]
+path = "src/gpt/articles/faith/that-great-and-terrible-commerce/research/source-audit.md"
+sha256 = "b5ccb5cabd1ad86cc3efe913f0a7564ce6916a1f04ee00a8c9f9ba64938ff901"
+kind = "legacy-source-audit"
+owners = ["articles/faith/that-great-and-terrible-commerce"]
+
+[[files]]
+path = "src/gpt/articles/faith/that-great-and-terrible-commerce/research/source-bindings.toml"
+sha256 = "84084059b36cb760feee83dfa7ea0b39ed93ed4abc7fd001dc1efbcfdaf9343a"
+kind = "source-binding"
+owners = ["articles/faith/that-great-and-terrible-commerce"]
+
+[[files]]
+path = "src/gpt/articles/faith/that-great-and-terrible-commerce/sections/01-a-collection-for-the-saints.tex"
+sha256 = "63e1db7458d2520f767162c4a3b89a1c91db549d93cb63d2bf9be31aaf8a4d06"
+kind = "rendered-content"
+owners = ["articles/faith/that-great-and-terrible-commerce"]
+
+[[files]]
+path = "src/gpt/articles/faith/that-great-and-terrible-commerce/sections/02-what-the-child-receives.tex"
+sha256 = "a0ae936499f344f683c254fbbb0385082ad4b6d390a2dd6bafadd48e814e4d07"
+kind = "rendered-content"
+owners = ["articles/faith/that-great-and-terrible-commerce"]
+
+[[files]]
+path = "src/gpt/articles/faith/that-great-and-terrible-commerce/sections/03-the-merchant-in-the-garden.tex"
+sha256 = "a3714c02ec3aa70558f84b1d74797eab976c8b1518cb56287ca66375e901b3c9"
+kind = "rendered-content"
+owners = ["articles/faith/that-great-and-terrible-commerce"]
+
+[[files]]
+path = "src/gpt/articles/faith/that-great-and-terrible-commerce/sections/04-the-gifts-brought-forward.tex"
+sha256 = "f5fc35224aac6bbef40d3d05bbbb787acf7f57a862bb11c4a26d41c7d755a9bd"
+kind = "rendered-content"
+owners = ["articles/faith/that-great-and-terrible-commerce"]
+
+[[files]]
+path = "src/gpt/articles/faith/that-great-and-terrible-commerce/sections/05-a-place-at-the-table.tex"
+sha256 = "0dda7328e6c4679c58d31264590b98215e94f5a6d436d87ea4f7f11bf452d259"
+kind = "rendered-content"
+owners = ["articles/faith/that-great-and-terrible-commerce"]
+
+[[files]]
+path = "src/gpt/articles/faith/that-great-and-terrible-commerce/sections/06-what-simon-wanted.tex"
+sha256 = "e272ac83e84f8da8623e920ab6d5c78d5e51d6a20018173eb12d9794d5e60566"
+kind = "rendered-content"
+owners = ["articles/faith/that-great-and-terrible-commerce"]
+
+[[files]]
+path = "src/gpt/articles/faith/that-great-and-terrible-commerce/sections/07-the-return-from-jerusalem.tex"
+sha256 = "239ad4bfde4734cfcbafc11c64dc57af73ca32ac4f74f47836dc7ecc799d1cbd"
+kind = "rendered-content"
+owners = ["articles/faith/that-great-and-terrible-commerce"]
+
+[[files]]
+path = "src/gpt/articles/faith/that-great-and-terrible-commerce/sections/90-scope.tex"
+sha256 = "3b42eac0ecb11d4862fb359a7a4887635b8525d3eb75d5c5373ebdae024b4d48"
+kind = "rendered-content"
+owners = ["articles/faith/that-great-and-terrible-commerce"]
+
+[[files]]
+path = "src/gpt/articles/faith/that-great-and-terrible-commerce/sections/99-references.tex"
+sha256 = "d9ce19d03d07b59d404d6f52a20a8fe8711c1f2dc6c67e6f97034ea7249ed53e"
+kind = "rendered-content"
+owners = ["articles/faith/that-great-and-terrible-commerce"]
+
+[[files]]
+path = "src/gpt/articles/faith/that-great-and-terrible-commerce/web-edition.toml"
+sha256 = "0bc0193ff9130a60a76f5b38b1380aba0dfd613075df047f1495949969472459"
+kind = "rendered-content"
+owners = ["articles/faith/that-great-and-terrible-commerce"]
+
+[[files]]
 path = "src/gpt/articles/faith/the-due-return/main.tex"
 sha256 = "7164c9ad726094497e3cdc031a041a49f8f462dbdaf247c7531313978202c462"
 kind = "publication-main"
@@ -4279,6 +4411,78 @@ path = "src/gpt/articles/faith/the-due-return/web-edition.toml"
 sha256 = "2c9deb8ff11f6164e5aa112ac69785080639e6731318a4e7955818181ecf178f"
 kind = "rendered-content"
 owners = ["articles/faith/the-due-return"]
+
+[[files]]
+path = "src/gpt/articles/faith/the-immaculate-conception-in-advent/main.tex"
+sha256 = "a67c5fb544abdbded0c10cb9e1880548ad89f3e3c13fb9b5d5425e652bc91d2e"
+kind = "publication-main"
+owners = ["articles/faith/the-immaculate-conception-in-advent"]
+
+[[files]]
+path = "src/gpt/articles/faith/the-immaculate-conception-in-advent/publication.toml"
+sha256 = "cb8a2cbeb88f73f6b037246366dd4b7bc46fd01f54089e8cf09d4edcb6ba97e2"
+kind = "publication-contract"
+owners = ["articles/faith/the-immaculate-conception-in-advent"]
+
+[[files]]
+path = "src/gpt/articles/faith/the-immaculate-conception-in-advent/research/cold-review.md"
+sha256 = "8805ea7d5f151aaf4cd8f9db29faa818e05540ef6ecd7130e4546f070441f717"
+kind = "research-record"
+owners = ["articles/faith/the-immaculate-conception-in-advent"]
+
+[[files]]
+path = "src/gpt/articles/faith/the-immaculate-conception-in-advent/research/scope.md"
+sha256 = "de71341543616f18542b70985587307649e1ed5781329e7f28169735da5cfec3"
+kind = "research-scope"
+owners = ["articles/faith/the-immaculate-conception-in-advent"]
+
+[[files]]
+path = "src/gpt/articles/faith/the-immaculate-conception-in-advent/research/source-audit.md"
+sha256 = "763aac5522505f2bbca6ea85fa8d659032c847f154577ce7e99763c965c705f4"
+kind = "legacy-source-audit"
+owners = ["articles/faith/the-immaculate-conception-in-advent"]
+
+[[files]]
+path = "src/gpt/articles/faith/the-immaculate-conception-in-advent/research/source-bindings.toml"
+sha256 = "13800e2a1218cd4c04cbf6a6b264c9b7f94dfe847b5c7a9b15eb573f47319393"
+kind = "source-binding"
+owners = ["articles/faith/the-immaculate-conception-in-advent"]
+
+[[files]]
+path = "src/gpt/articles/faith/the-immaculate-conception-in-advent/sections/01-before-mary-speaks.tex"
+sha256 = "2967dba4f8aedbbbea2d2eb0d234f413d514e0d2335a112ca87b3aefc106721a"
+kind = "rendered-content"
+owners = ["articles/faith/the-immaculate-conception-in-advent"]
+
+[[files]]
+path = "src/gpt/articles/faith/the-immaculate-conception-in-advent/sections/02-the-song-at-mass.tex"
+sha256 = "56d619fdece4e9c37159d40f459bb086bd9888ac3d9c922d5bb9e7a266d7c377"
+kind = "rendered-content"
+owners = ["articles/faith/the-immaculate-conception-in-advent"]
+
+[[files]]
+path = "src/gpt/articles/faith/the-immaculate-conception-in-advent/sections/03-the-word-she-believed.tex"
+sha256 = "4d0dad8b5ea8fdf1631c2509ad7c53f51327360663264c102acd89f029ed1d97"
+kind = "rendered-content"
+owners = ["articles/faith/the-immaculate-conception-in-advent"]
+
+[[files]]
+path = "src/gpt/articles/faith/the-immaculate-conception-in-advent/sections/90-scope.tex"
+sha256 = "c7ce963f9c990c91faae0cf1dca1165079bae4992d1a77551689cb3f86a40103"
+kind = "rendered-content"
+owners = ["articles/faith/the-immaculate-conception-in-advent"]
+
+[[files]]
+path = "src/gpt/articles/faith/the-immaculate-conception-in-advent/sections/99-references.tex"
+sha256 = "01743cdef61364fbc16722348972329ea721c7bc5a06aa06889034dc6808b6ca"
+kind = "rendered-content"
+owners = ["articles/faith/the-immaculate-conception-in-advent"]
+
+[[files]]
+path = "src/gpt/articles/faith/the-immaculate-conception-in-advent/web-edition.toml"
+sha256 = "3ad20380bd092628fa005325a0353107bcb258aca91bcc2daec4ec3300f66f94"
+kind = "rendered-content"
+owners = ["articles/faith/the-immaculate-conception-in-advent"]
 
 [[files]]
 path = "src/gpt/articles/faith/trustful-surrender-to-divine-providence/format.tex"
@@ -20638,19 +20842,19 @@ owners = ["owner.liturgy.roman-rite.postconciliar.roman-missal-third-edition-en-
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/registry/README.md"
-sha256 = "b11e73fa4ce7ca027f7ffd13cc013c843c1f266bdbd35aa4958f4ff494f002b4"
+sha256 = "1ec74787922e2f471c417bd89bcdfa98cebf2544e019858dfda2c13b682c8e9f"
 kind = "edition-registry"
 owners = ["owner.liturgy.roman-rite.postconciliar.roman-missal-third-edition-en-us-2011-propers"]
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/registry/formula-dispositions.md"
-sha256 = "efbed96b0392920425b214f99df2fc1610a6056898cea7931b3fabf82e202657"
+sha256 = "a13ee12976b13f35230b06ef1c7472d67b3d3dd70a22f44196db56fa205da2f6"
 kind = "edition-registry"
 owners = ["owner.liturgy.roman-rite.postconciliar.roman-missal-third-edition-en-us-2011-propers"]
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/registry/occurrences-2026.md"
-sha256 = "38e8205edfb4732ace517b0547df5ee6805b4565b6e1023a60b2edacc51ea6f1"
+sha256 = "c2043231dfc72b5d8b9370cf396fa21e8667e484d3497dd25b006423e74bdc86"
 kind = "edition-registry"
 owners = ["owner.liturgy.roman-rite.postconciliar.roman-missal-third-edition-en-us-2011-propers"]
 
@@ -21193,6 +21397,504 @@ path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-u
 sha256 = "f12d07a0300f5652592ef9dca71c2deb42ff664477b1b22a61a7270f43297fe9"
 kind = "rendered-content"
 owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s01-first-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/evaluations/blocking-findings-v1.toml"
+sha256 = "19997f81d4cb84ed415fac851ce45fa5cf6977092ed2de3c880a0c74ccfd9097"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/evaluations/proper-study-results/7793bf5ebc463027/packets/artifact-gates-0000.txt"
+sha256 = "68f3568ddb57ddd3aabf01a1430722184ea57c6cd6bf0f34d4350ae38eb2202f"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/evaluations/proper-study-results/7793bf5ebc463027/packets/author-study-0000.txt"
+sha256 = "e0ce66db112980f7c86b8ad41f993fb2a291be495165dadc7c8c15804461d97d"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/evaluations/proper-study-results/7793bf5ebc463027/packets/author-study-0001.txt"
+sha256 = "00f1f1874b7ad526a9b787183a7f4cb688a194c866f423fee31491db0a111709"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/evaluations/proper-study-results/7793bf5ebc463027/packets/author-study-0002.txt"
+sha256 = "3a96dd57731e68da8b8adaa590e15001739d95babea7d895068713e5a2aefe3d"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/evaluations/proper-study-results/7793bf5ebc463027/packets/author-study-0003.txt"
+sha256 = "32442705a0a796a0d51da476aec0e001adc258c69f20dfe48806fbd5bf3eab03"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/evaluations/proper-study-results/7793bf5ebc463027/packets/build-artifacts-0000.txt"
+sha256 = "e76e3f62c91db0ae3920b7bb3b30ca2d4111fbbf83aab2ea3651a9aba77d038b"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/evaluations/proper-study-results/7793bf5ebc463027/packets/derive-homily-0000.txt"
+sha256 = "aec24cf0c9f22efe77d31b421ca53d78c8b4e7ef40f24aa88a9e3dd7cd8ad63e"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/evaluations/proper-study-results/7793bf5ebc463027/packets/derive-synthesis-0000.txt"
+sha256 = "6604de85f9aae2794ee3b974aa7dc66aa14d9dd19cd468b03856a0690ddb88c4"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/evaluations/proper-study-results/7793bf5ebc463027/packets/derive-synthesis-0001.txt"
+sha256 = "920f9f49423f7c94c4ec4333426591c79d99cda6b37bd2684751fb42a25e5d09"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/evaluations/proper-study-results/7793bf5ebc463027/packets/derive-synthesis-0002.txt"
+sha256 = "511571e8a83837788cc04962cc7a60c62f9036f32c5093a6b9115a21e6756692"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/evaluations/proper-study-results/7793bf5ebc463027/packets/generate-web-0000.txt"
+sha256 = "156bbdcc36f65406ca257b9abdb2350a314a5db47ce30a163fc7cd6318652232"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/evaluations/proper-study-results/7793bf5ebc463027/packets/homily-preflight-0000.txt"
+sha256 = "9d657e89f042d680b72ef0143ecce495fc9e3586084eb12280550660c2ceecc7"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/evaluations/proper-study-results/7793bf5ebc463027/packets/homily-review-0000.txt"
+sha256 = "4f064bb8c520cef5a49be0dbaf6b0c576f5d42f25db9e7dc1e216f9d8abc38d1"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/evaluations/proper-study-results/7793bf5ebc463027/packets/install-publication-0000.txt"
+sha256 = "3ea2764c0c0f5596cde7e0b7613ae7ede2be2598a01d490ec28d65c5184ee02b"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/evaluations/proper-study-results/7793bf5ebc463027/packets/publication-gates-0000.txt"
+sha256 = "33a469eae7330a2c2c7d875e23b54fabb61b94031ae14ad9789df5a8b74ec7d7"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/evaluations/proper-study-results/7793bf5ebc463027/packets/research-0000.txt"
+sha256 = "4a966cfc85e5f4e4b75deb0ff3ffb56e3e3da9f69320d64c50553d6951f5181f"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/evaluations/proper-study-results/7793bf5ebc463027/packets/research-0001.txt"
+sha256 = "dc275ae2b8c7e8d7892e575f93ffcc2c76755457a4c25c680e4ef86794513349"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/evaluations/proper-study-results/7793bf5ebc463027/packets/research-0002.txt"
+sha256 = "c238c578a4f3ccfeafe5f3240ca031df10f44b43245d54c5e20780004ccec76f"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/evaluations/proper-study-results/7793bf5ebc463027/packets/research-preflight-0000.txt"
+sha256 = "eb5067a7a47449601589a3bc1e0a1bdaa6df9af0982ff2f8ecdbd604032b6416"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/evaluations/proper-study-results/7793bf5ebc463027/packets/research-preflight-0001.txt"
+sha256 = "0fb4c54ee375146ca74b6ef2e8a2d5bed92ed24387b36120518b9ac3bcfcef3c"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/evaluations/proper-study-results/7793bf5ebc463027/packets/research-preflight-0002.txt"
+sha256 = "ba3535b8a82793fb280ba4a1cd036ef771a56adc2035330789c03863ca36d3e9"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/evaluations/proper-study-results/7793bf5ebc463027/packets/research-review-0000.txt"
+sha256 = "1051c3df9dd44b4678dbbe8d22f92d90d14866efdfba8cf43783784edea21266"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/evaluations/proper-study-results/7793bf5ebc463027/packets/research-review-0001.txt"
+sha256 = "ac0f7dd4561de02db2a7fd6c79051b20f6637671964dd3b1dc52b2eaf068f296"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/evaluations/proper-study-results/7793bf5ebc463027/packets/research-review-0002.txt"
+sha256 = "9a9afff72cf29566c35d0156e5ad12d9dc8e913f08b227b25348e407a78b4534"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/evaluations/proper-study-results/7793bf5ebc463027/packets/resolve-context-0000.txt"
+sha256 = "97aa55c7ea0467f8be949b85629c158745fe8ad521ccf604031ba8fac33871ca"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/evaluations/proper-study-results/7793bf5ebc463027/packets/scope-gate-0000.txt"
+sha256 = "d15ab2c59039d3d866cde25e88e009dd03e075acb22e518ced0de42e5522dfd4"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/evaluations/proper-study-results/7793bf5ebc463027/packets/source-registration-0000.txt"
+sha256 = "58a6bb68fc03342b64c56ea0df739f862e900514c31bf6464d80f287d2ea5953"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/evaluations/proper-study-results/7793bf5ebc463027/packets/source-registration-0001.txt"
+sha256 = "cd9d5fc6579d9d84b1c72ac2c13871c92fde1e46b0f3d4b1a48c401aa2a4cb27"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/evaluations/proper-study-results/7793bf5ebc463027/packets/source-registration-0002.txt"
+sha256 = "a6d825e472dafbdd4fa06cae9ac63c844aae8a8a76dc17653efd1da847b52afe"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/evaluations/proper-study-results/7793bf5ebc463027/packets/study-preflight-0000.txt"
+sha256 = "7f4ca38888cf221f463b18b844eae71b9907e0b4e20b6b4a64709ff09fd3486c"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/evaluations/proper-study-results/7793bf5ebc463027/packets/study-preflight-0001.txt"
+sha256 = "48044b91306932185ffbe2754245d184687bb9769a4ab7d8c0583f19bc6ed5bf"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/evaluations/proper-study-results/7793bf5ebc463027/packets/study-preflight-0002.txt"
+sha256 = "35116916f83323d4d278d305ea1c9b8bf6e5a2114d72e91a2eff69076905d4fe"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/evaluations/proper-study-results/7793bf5ebc463027/packets/study-preflight-0003.txt"
+sha256 = "979c842ce3c17e3a54192ce9ffaac7cc126a9640abbc6c7eac581c877f20fc59"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/evaluations/proper-study-results/7793bf5ebc463027/packets/study-review-0000.txt"
+sha256 = "3853cfc4a8d3d6fa2b0ff51795e25d680f5bd48886096385287b97b78a3e7c52"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/evaluations/proper-study-results/7793bf5ebc463027/packets/study-review-0001.txt"
+sha256 = "888c92e27491e0ba53e3d9e4d03c317d0292b761246bb48058635775e622d0e3"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/evaluations/proper-study-results/7793bf5ebc463027/packets/study-review-0002.txt"
+sha256 = "467e7671100495d17493605390016a298bba553c8b0e89e16396d076a0e0b99e"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/evaluations/proper-study-results/7793bf5ebc463027/packets/study-review-0003.txt"
+sha256 = "498251f8b4c77e7b0cd543d35af1ed5e34ef2ec150e5509d7c14bc70e5c667e4"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/evaluations/proper-study-results/7793bf5ebc463027/packets/synthesis-preflight-0000.txt"
+sha256 = "d78914336367127c62110f9ace9f79857e00e77925ec8ff8adb6602db9eddb5b"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/evaluations/proper-study-results/7793bf5ebc463027/packets/synthesis-preflight-0001.txt"
+sha256 = "cb7f70c41460155fde6b7a9100a1e6e93bbf0746b4e32beef67af41f36cb99e0"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/evaluations/proper-study-results/7793bf5ebc463027/packets/synthesis-preflight-0002.txt"
+sha256 = "e918736c365261026c5d0d72a55995a993abca8b4d703a81edaa9ade5e03c48c"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/evaluations/proper-study-results/7793bf5ebc463027/packets/synthesis-review-0000.txt"
+sha256 = "f442c80dcd99b1c94df235afa9b9a01d0d7b0a8490c37a2f920a682e1434acf6"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/evaluations/proper-study-results/7793bf5ebc463027/packets/synthesis-review-0001.txt"
+sha256 = "254b6d6cde9c0bcff878a609707687c6167303f805c4cfc96abc9d9f2d04a7bd"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/evaluations/proper-study-results/7793bf5ebc463027/packets/synthesis-review-0002.txt"
+sha256 = "258aa87c7a810e4e1966061b3aa3ccdd370001fcc33273601fd35f426c6ae5a7"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/evaluations/proper-study-results/7793bf5ebc463027/packets/web-review-0000.txt"
+sha256 = "3940d18941b0184c50e0f5361829cd3979f4f85a3ce19c90a2891617654fe3cf"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/evaluations/proper-study-results/7793bf5ebc463027/record.md"
+sha256 = "11910dd05c4f152ee9a76af62e2eacbab7432444294a1bb226c4231fc5c87418"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/generated/scriptural-date-location-page.tex"
+sha256 = "1b74855b1b376dd453cf868631d65a7a141bde3a9483b449aade5b40da1cfd88"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/generated/scriptural-date-location.tex"
+sha256 = "a9405fd34b76d299bb0e4b6d2a153e2cd8c2458166d32249240ffd91e3dafe83"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/homily.tex"
+sha256 = "aab20212b8005242542323e94025a71d153f9f01ec0445a33fd4565648b6b9f3"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/instance/manifest.md"
+sha256 = "91d15eb759c0c16bd2d678f5e76e15d0ae8e87d21b4cf91ea2bd7f0a54eab297"
+kind = "instance-manifest"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/main.tex"
+sha256 = "e2aa0ad78564d079839c0355a8175195e610601fc183eff1094500884807b6e1"
+kind = "publication-main"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/proper-components.toml"
+sha256 = "4c5ca8d297206bc070d6e2060d214290349afb52f1edb9218fb859569b2d631a"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/propers/verified.md"
+sha256 = "a6fb655a710af007e6c7d9668eba9278034ef78da77edf7b7f68101d8305395a"
+kind = "proper-verification"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/publication.toml"
+sha256 = "0d479cc0055a4d3262e0329934d342561c0f5218c95347d78ad638bf0cf33a58"
+kind = "publication-contract"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/research/chronology-annotations.tex"
+sha256 = "877f1defdf26ca43532891b1fbb9ea86a383a9b149c711659e6210dd4786ec79"
+kind = "research-record"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/research/chronology-inputs.toml"
+sha256 = "996bfc9664a7fd2ca72fffbd3a754b355a916f29ae730fd5c0d248f28a612937"
+kind = "research-record"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/research/chronology-profile-comparisons.toml"
+sha256 = "9e16548fc6ad555c46d0b521f1370b663a416adeec7103eb451fe49860956620"
+kind = "research-record"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/research/chronology-table.tex"
+sha256 = "4e45051cc56835220db54c4b18da7d963f5f191dd41da7ee8562cfd13a93f543"
+kind = "research-record"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/research/chronology.toml"
+sha256 = "f5490a4fe715fd0bac1f9a2cea3b8370211fc7f7d1d86942c8ba45e4ed36369c"
+kind = "research-record"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/research/context.md"
+sha256 = "4d3f2c83ca89fa8fcd3c1ed20c4b81142e22bf198201584d2255507a29114a00"
+kind = "research-record"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/research/interpretations.md"
+sha256 = "ea538ae617342cfb2b3140c5c2cf257cda2d230213ab185aa00dbdec08180af6"
+kind = "research-record"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/research/production-review.md"
+sha256 = "338678d0b7b394253ec779003f56dd098308fc1c924e09a07ee3f0822bcba9a9"
+kind = "research-record"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/research/review-dependencies.toml"
+sha256 = "796ea6b5498115016dc1ce8d0966428dbd5135735d8eb72ddc812648ba4445be"
+kind = "research-record"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/research/scope.md"
+sha256 = "af79777ccdaf099817671c53236aa29355c1662a509b694808458911a1574ec6"
+kind = "research-scope"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/research/source-bindings.toml"
+sha256 = "3733eeb613b58a4b0669104b7abc892d5163d066c583079cdb2ce69203bf875c"
+kind = "source-binding"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/research/source-dispositions.toml"
+sha256 = "0259a31d7479acac65b5f7b96ab3ddd1d3a7ac4284389f19f7027b37920eb633"
+kind = "research-record"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/sections/00-opening.tex"
+sha256 = "33375682f078ee2d2e9696bcd9e1bb92ac9036ddb07e249015fb5460500cadb5"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/sections/01-map.tex"
+sha256 = "8a5a8ab18c79f91c5cc826e0af05cbfdfbc02d556c689ea230d2a775eaee7569"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/sections/10-treatment.tex"
+sha256 = "020a8460676e97beaa4c18a5c9d3bb001d860947cda89aeab7d9b9873f7971cb"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/sections/20-texts.tex"
+sha256 = "492d2cd9b7f1b927ae177bbb33a8fef0589bc78909cd69871164d7f766a01552"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/sections/30-road-of-the-lord.tex"
+sha256 = "80c8cf2e5ef00304ac21974502978bf552473f467dbfeb4eaee73d84ea5ccdc0"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/sections/40-time-to-repent.tex"
+sha256 = "587c4b04cc8ec6b6ffa20b3411e37dc9ab2290cf825aedad8ade3df640612d46"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/sections/50-comparison.tex"
+sha256 = "f63a6c13bf69ffeb42d7f8b4b697e0d1b6fd6330b0327c6da7ab27de2f06d6d1"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/sections/90-apparatus.tex"
+sha256 = "9cb11e36d5f96255961faf6ea6cef29ac33c5137dbaa5249a3446b255ebf8db8"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/sections/homily-10-spoken.tex"
+sha256 = "a3b88335dab12103fa347f5c6693be40795621656d5f5fe4c7909c4de4c7d8d5"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/sections/homily-90-notes.tex"
+sha256 = "9348d0555c34804c2d66bc1775194e5bde01726f6b4113205548b532b3740a21"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/sections/synthesis-01-inventory.tex"
+sha256 = "544a5f5fa9249a1e25a76cd4cea1ca2d3ab8f3e92a9f2ed8036e39c5175eb84e"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/sections/synthesis-02-overview.tex"
+sha256 = "ce4cdd0827116e417eeae7b336a1a50206e9e0e37c3533b3748c3f4c6c86e27a"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/sections/synthesis-04-themes.tex"
+sha256 = "55cca0f5996aac94e6c755a7b7923f05edc397995590e53cba4714fae9ef174e"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/sections/synthesis-05-commentary.tex"
+sha256 = "21ba8c9c703a0272c69d01ffcf6d3c66b0b890a5acb352a6e897ddf57346719c"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/sections/synthesis-90-apparatus.tex"
+sha256 = "0c0348a1abbada1f444852846de454f00607d4dca7fcf368378268244337f309"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/synthesis.tex"
+sha256 = "71f69accb33328f8ac7d849ed6089ae1623bb11e5ac31bc7a44ed878acc85d20"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/web-edition.toml"
+sha256 = "28acf3a58ec62d0cb3daa393c628f55d553f6efe70557f4c017a09d2a7dc33bb"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b"]
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s26-most-holy-trinity-year-a/generated/scriptural-date-location-evidence.tex"
@@ -24371,6 +25073,12 @@ owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-201
 [[files]]
 path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/shared/formularies/pc-s01-first-sunday-of-advent/propers/verified.md"
 sha256 = "965cdeb11946487ad1c7979c309818f435decefc68661f1a1835f3cacd703940"
+kind = "proper-verification"
+owners = ["owner.liturgy.roman-rite.postconciliar.roman-missal-third-edition-en-us-2011-propers"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/shared/formularies/pc-s02-second-sunday-of-advent/propers/verified.md"
+sha256 = "81bba6053873b513ee03b33c7543269ae6dad289d9650e7545c24094f7881fd8"
 kind = "proper-verification"
 owners = ["owner.liturgy.roman-rite.postconciliar.roman-missal-third-edition-en-us-2011-propers"]
 

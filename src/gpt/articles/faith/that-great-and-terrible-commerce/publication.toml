@@ -1,0 +1,29 @@
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[document]
+type = "article-v1"
+pdftitle = "That Great and Terrible Commerce"
+pdfsubject = "Christ's poverty and the gifts of his Church"
+title = "That Great and Terrible Commerce"
+subtitle = "Christ's Poverty and the Gifts of His Church"
+title-page = "stacked"
+notes = "endnotes"
+
+[document.main]
+body = [
+  'sections/01-a-collection-for-the-saints',
+  'sections/02-what-the-child-receives',
+  'sections/03-the-merchant-in-the-garden',
+  'sections/04-the-gifts-brought-forward',
+  'sections/05-a-place-at-the-table',
+  'sections/06-what-simon-wanted',
+  'sections/07-the-return-from-jerusalem',
+  '\clearpage',
+]
+appendices = [
+  '\clearpage',
+  { source = 'sections/90-scope', roles = ['scope-appendix'] },
+  { source = 'sections/99-references', roles = ['references'] },
+]

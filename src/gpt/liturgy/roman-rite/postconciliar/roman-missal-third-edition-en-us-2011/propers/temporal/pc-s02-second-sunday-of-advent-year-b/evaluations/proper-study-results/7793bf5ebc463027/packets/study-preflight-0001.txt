@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v20
+WORKFLOW_DIGEST: 81d5ea24d5b46f918fcf703ca2c7f13dd9b7154fa34b674219fac23785449f64
+RUN_ID: 7793bf5ebc463027
+COMMIT: 41b1e98c319386a25321c4d85e67d59d817aacd6
+STAGE: study-preflight
+ITERATION: 1
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"2026-12-06","proper":"liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b","provider":"gpt","research_handoff":"none"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"STU-JER-001","location":"sections/30-road-of-the-lord.tex:15, Jerome, Commentary on Isaiah XI, part III, pp. 75\u201376","problem":"\u2018A bull can defend itself\u2019 sounds like Jerome\u2019s reason for distinguishing the lambs. In his actual comparison the strong animals recall Ezekiel 34, where those in strength feed and clothe themselves at the expense of the weak. The study accurately identifies the tender lambs as the newly baptized and accurately follows Jerome to Christ\u2019s charge to Peter, but the bull\u2019s self-defense is the study\u2019s observation.","required_result":"Either omit the sentence about a bull or give Jerome\u2019s Ezekiel comparison. His contrast between those who exploit a flock and Peter, charged to feed Christ\u2019s lambs, can make the pastoral consequence clear.","severity":"advisory"},{"id":"STU-ISA-001","location":"sections/10-treatment.tex:17, Isaiah 40:11 in the dated U.S. proclamation; compare sections/20-texts.tex:20","problem":"The description introduced as \u2018In the U.S. English\u2019 supplies nursing as a detail about the ewes. The appointed English describes ewes being led with care. Attention to their pace is a reasonable inference and nursing can explain the underlying image, but neither detail is explicit in the U.S. English being compared with Challoner here.","required_result":"Keep the edition comparison to the wording each reader hears. Attach any observation about pace or nursing to the shepherding image or a separately identified source.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

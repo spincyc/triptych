@@ -7,6 +7,215 @@ handoff, and before reporting completion. “Published,” “built,” “commi
 
 Last reconciled: 2026-11-30.
 
+## Claude postconciliar Second Sunday of Advent, Year B, 2026-12-06
+
+<!-- promised-deliverable: claude-pc-s02-advent-year-b-2026-12-06 -->
+
+**Complete: pushed to `main`, deployed and verified live.** On 2026-11-30 the
+maintainer asked for the Claude Novus Ordo proper-study documents for the
+upcoming Second Sunday of Advent, with publication to `main` on completion.
+
+Sunday, 6 December 2026 is the Second Sunday of Advent in Lectionary Year B
+(violet, Lectionary no. 5), permanent identity `pc-s02`,
+`liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b`.
+The optional memorial of Saint Nicholas is not celebrated (UN 60). The
+production plan records the one-provider authorization. This is an
+independent Claude production: another provider's publication of this
+identity reached `main` during the run and was closed to every stage.
+
+Run `dcd652c81ff32c02` (`proper-study` v20) was seeded at the authorization
+commit `c644f11029`. It reached ACCEPTED with 40 packets, 40 results and 17
+interventions, with no escalations. It went through six cycles, all content
+defects found by cold reviews:
+- research once: Augustine's join of Ps 85 to John read on the wrong word, and Jerome on Isaiah 40:1-2 misreported;
+- the study twice: closing roll calls, production vocabulary and Ambrose's own conclusion, then psalm numbering and a restatement pattern;
+- the concise study once: Fathers credited with its own links;
+- the homily twice: Jerusalem's "double" left unanswered in the preacher's voice, then a note claiming checks the record did not support.
+
+The web review passed on its first try.
+
+| Commit | What it holds |
+| --- | --- |
+| `fa421c7bad` | source registrations and the chronology event for John's preaching |
+| `1c1992e13e` | the leaf; edition stamp `2026-11-30T18:40:46Z` |
+| `6b5fd9ba4b` | the web receipt |
+| `1b965a310e` | installation: the Second Sunday of Advent row's Claude cell, three release records, products re-recorded, 81 bindings refreshed |
+
+Twelve advisories stand. The Gregory References entry (a Wikisource Latin
+called "the Migne printing") and STU-018 to STU-021 are worth a first
+revision.
+
+Archiving needed one tooling change made after acceptance, as
+`workflows/OPERATOR.md` provides. The privacy audit of
+`tools/proper-study-run-archive` read the bare tokens `/home` and `/tmp` in a
+hygiene validation as private paths; a bare top-level system directory name
+now reads as prose. The run is archived in the leaf; the driver's account,
+with the defects left for other owners, is
+[CYCLES.md](workflows/reviews/claude-pc-s02-production-2026-11-30/CYCLES.md).
+
+After acceptance, the tooling change (`d2ab2ce1dd`) and the archive
+(`8adcccd9b4`) were committed.
+
+`origin/main` had moved by eighteen commits, all of them the GPT production
+of this identity, so they were merged (`0e5c7ba118`). The merge took the
+following resolutions:
+- the work register, deliverable ledger and production plan kept both sides;
+- the catalog row took main's ChatGPT cell and bare marker with this
+  branch's Claude cell and `claude:` marker;
+- `events.yaml` kept both new events for John's preaching (main's dated
+  `life-of-christ.john-begins-preaching`, this branch's claimless
+  `life-of-christ.preaching-of-john-the-baptist`); merging them is left to
+  the chronology owner;
+- `fragment-loci.yaml` took main's edges plus the two Gregory edges this
+  branch alone added;
+- for the USCCB readings edition both runs registered, main's record was
+  taken; each leaf keeps its own artifact record for the same bytes, and the
+  Claude leaf's one binding to it and its source disposition were repinned
+  to the new fingerprint, since a binding's fingerprint covers the edition;
+- the derived values took main's and were recomputed.
+
+Git merged both runs' orientation contexts for Mark 1:1-8 without a
+conflict, which the chronology loader refuses as an overlap; main's context
+was kept (`80b08ef4ff`). These were then refreshed over the merged tree:
+- the source-family ledger's catalog pin (`459ec65fa3`);
+- the corpus and reader indexes (`b321e1955e`);
+- browser products, 13 products and 31,571 files (`cafe95afbf`);
+- release bindings, 80 changes (`3513ce9edf`);
+- the corpus index once more (`84ec6937ad`), the fixed point.
+
+On `84ec6937ad` these local gates passed:
+- `make check-deployment-sources`;
+- `make public-site`, with no staging-scan fault;
+- `public-alpha verify --deployment-target github-pages`;
+- `make check-release-bindings`, with 0 stale.
+
+`native-print-compile` typeset all three editions under pdftex and passed
+(33, 12 and 4 pages, as reviewed).
+
+`84ec6937ad` reached `main` as a fast-forward from `1f2f488a26`. Pages run
+[46512901078](https://github.com/spincyc/triptych/actions/runs/46512901078)
+passed the deployment source checks, the canonical index check, all eight
+print-compile shards, print-verify, build and deploy. These pages are
+byte-identical live and in the local build:
+- the three web readers;
+- the three print pages;
+- the Novus Ordo catalog.
+
+The merge changed the shared chronology in the editions' source closure, so
+the study's and the concise study's derived "Last revised" stamp moved to
+`2026-11-30T20:16:28Z`; the homily keeps `2026-11-30T18:40:46Z`. The live
+study's generated Scriptural Date and Location appendix therefore differs
+from the reviewed conversion in some rows and in the stamp:
+- main's orientation contexts now fill the psalm row and give 2 Peter its
+  place;
+- the Entrance Antiphon rows follow main's corrected citation (Isaiah 30:19
+  and 30:29);
+- the Gospel row shows main's dated event (A.D. 27-29, from Luke 3:1 and
+  the NABRE note) under main's label for Mark 1:1-8.
+The study's own prose is the reviewed text; it sends the reader to the
+appendix for dates and depends on none of these rows.
+
+## GPT U.S. Second Sunday of Advent, Year B, 6 December 2026
+
+<!-- promised-deliverable: gpt-pc-s02-b-2026-12-06 -->
+
+**Published to main and verified live.**
+
+The maintainer requested the U.S. Novus Ordo proper study for the upcoming
+Second Sunday of Advent and publication to main on completion. The USCCB
+calendar assigns Year B and Lectionary no. 5 to 6 December 2026. The
+production plan opens GPT target `PC-S02-B`. Run `7793bf5ebc463027`
+passed scope and resolved the dated Mass under the 2011 U.S. Roman Missal.
+The [context and inventory](src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/research/context.md)
+identifies the twelve units, seasonal options and shared Missal owner.
+Research produced two readings of the whole Mass and checked 68 source
+deliveries. The [research record](src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/research/scope.md)
+documents the Lectionary and Missal witnesses, exact coverage, textual
+differences and the limits of the available altar-book evidence. The chronology
+distinguishes John's preaching from the composition dates of the Gospels.
+Source registration checked 81 exact artifacts and distinguished four further
+catalogue leads. The [disposition record](src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/research/source-dispositions.toml)
+identifies 21 admitted commentary passages, 34 deferred candidates and one
+rejected OCR candidate. Bede's epistle commentary and Jerome's translation
+of Origen's homilies on Luke were preserved in a verified offline pack.
+The first independent review requested fuller treatment of the optional chant
+paths, exact boundaries for Luke, Irenaeus and Bede, and explicit roles in
+the chronology for the adapted entrance text and the psalm. The revision
+identifies the 1979 Solesmes printing and records both seasonal Simplex sets.
+The revised registration verified 86 deliveries and 66 admitted passages.
+The source-library, Catena and strict reader checks passed. A fresh reader
+accepted the research, including the corrected limits of the chant evidence.
+The full study passed its independent source review after two revisions.
+It distinguishes the future kiss in the U.S. psalm, Cassiodorus's embrace
+of friends and Augustine's completed kiss. The first concise proof placed
+the chronology key on page 3. Research shortened the labels for the
+passages and Zion's petition. The resulting ten-page proof keeps the
+inventory and four senses on page 1, all dates and their key on page 2,
+themes on pages 3–4 and commentary on page 5. It retains the date claims
+and alternatives. The research record also identifies three working archive
+links verified against the original Bede and Jerome witnesses. Independent
+readers accepted the revised research and the full study. The concise guide
+now distinguishes the groups of readers Jerome reports for Isaiah 45:8 and
+explains à Lapide's reading of the messenger. An independent reviewer
+checked those distinctions and the ten-page proof and accepted the concise
+guide with no findings. The independent reader of the homily, *The time
+God gives us*, verified Augustine, Bede and the Prayer over the Offerings.
+The delivery estimate is 10 minutes 38 seconds for its 1,116 spoken words.
+The reader passed the homily with one advisory on how it paraphrases
+John's unworthiness to untie Jesus' sandals. All three source editions
+passed schema validation. A separate conversion reproduced the canonical
+reader byte for byte. At 390 and 1280 pixels the web reviewer checked its
+38 footnotes, 17 chronology rows and both four-sense readings. The web
+review passed with one advisory on the appendix link label. The catalog's
+Second Sunday row now links all three GPT readers in Year B. Three release
+records and the inspection identify the accepted editions. The source and
+document inventories include the new entries. The [native print receipts](workflows/reviews/gpt-pc-s02-b-advent-2026-12-06/NATIVE-PRINT/summary.json)
+record two successful passes per edition. The full study has 24 pages, the
+concise guide ten and the homily three. The regular print exporter also
+reproduced the concise guide's prescribed opening. The complete browser
+record and check passed for 13 products and 31,560 files. The scoped
+release refresh bound 134 changed or newly admitted paths, including the
+two existing Catholic Encyclopedia and à Lapide witnesses used here.
+The proper-study run reached **ACCEPTED** with five independent reviews.
+Both exports of the 96-file archive reproduced all 44 native packets,
+44 results and three interventions verbatim. The
+[production record](workflows/reviews/gpt-pc-s02-b-advent-2026-12-06/CYCLES.md)
+and [verification receipt](workflows/reviews/gpt-pc-s02-b-advent-2026-12-06/ARCHIVE-VERIFICATION.json)
+record the review cycles and the archive digest. The deployment source gates,
+local Pages build and verification passed. The Novus Ordo row and all
+three readers were checked locally and on the live site. The live readers
+were byte-identical to the verified build. The [Pages run](https://github.com/spincyc/triptych/actions/runs/46464956145)
+for `6f61ac43a8` passed all eight print partitions, source checks,
+build, verification and deploy.
+
+On return to research, the whole-leaf chronology check tried to open the
+homily before its authoring stage. The check now follows each available
+typed entrypoint through the live document assembly. A regression fixture
+covers the interval after the two studies are authored and before the homily.
+
+## Two ChatGPT articles for Advent, 30 November 2026
+
+<!-- promised-deliverable: gpt-commerce-and-december-8-2026 -->
+
+The feast article, *The Immaculate Conception in Advent*, follows the appointed
+U.S. readings for Tuesday, 8 December 2026 and the return to Luke 1 on the
+Fourth Sunday of Advent. The article and the [source audit](src/gpt/articles/faith/the-immaculate-conception-in-advent/research/source-audit.md)
+identify the first instant of Mary's conception, Christ's redemption and her
+free consent at the Annunciation. The independent reader cleared the revised
+text. The reader conversion and a five-page print proof passed.
+
+*That Great and Terrible Commerce* follows Paul's collection for Jerusalem
+from Corinth through the Incarnation, Passion and offering of the Mass, then
+back to the Christian who gives or receives alms. The [source audit](src/gpt/articles/faith/that-great-and-terrible-commerce/research/source-audit.md)
+identifies the Christmas antiphon and Messiaen's 1945 programme as distinct
+witnesses. Its seven sections carry thirty endnotes. The independent reader
+cleared the revised account of adoption, Calvary, Simon and the collection.
+Both articles are listed in the [Faith catalogue](library/faith.md). The
+selected native print builds settled in two passes, at ten pages for
+*Commerce* and five for the feast. Both reader conversions, all 35 source
+bindings and the repository source checks passed. The two cold builds produced
+identical library products.
+
 ## Claude 1962 Second Sunday of Advent, 2026-12-06
 
 <!-- promised-deliverable: claude-1962-02-advent-2026-12-06 -->

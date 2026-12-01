@@ -1,0 +1,57 @@
+{
+  "artifact_path": "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/main.tex",
+  "disposition": "PASS",
+  "finding_dispositions": [
+    {
+      "id": "STU-001",
+      "note": "All three 'The rest of the Mass in this light' subsections removed; each element now has a clause or paragraph inside the argument (placements listed in research/production-review.md, iteration 1), with the reviewer's rewrites (a)-(d) adopted, (b) corrected to Augustine 84.9's actual wording (de misericordia Dei ... non de meritis ipsius). Named sourced material kept.",
+      "outcome": "repaired"
+    },
+    {
+      "id": "STU-002",
+      "note": "Paths, 'corpus', 'record(s)', 'audited', link-class label and retrieval reason removed; Records paragraph replaced by a plain review fact; Douay cited as Challoner's revision (no printing named in its source record), Clementine as Migne's 1880 text, KJV as the Oxford text of 1769; 'Vienna corpus' named as CSEL.",
+      "outcome": "repaired"
+    },
+    {
+      "id": "STU-003",
+      "note": "Every 'formulary' and 'join' in the reader prose and apparatus replaced (rewrites a-d adopted); two pointers to the plan removed.",
+      "outcome": "repaired"
+    },
+    {
+      "id": "STU-004",
+      "note": "II.68 re-read in the tracked Latin; the study now gives plerique's figure and reason, then Ambrose's own 'Ita Lex et Ecclesiae praenuntia, et gratiae poenitentia est'.",
+      "outcome": "repaired"
+    },
+    {
+      "id": "STU-005",
+      "note": "Comparison paragraph rewritten per (a)/(b); table cell per (c); heading now 'Where they agree and where they differ'.",
+      "outcome": "repaired"
+    }
+  ],
+  "iteration": 1,
+  "notes": [
+    "Checks: tools/tpt document-types refresh --check current; scripts/_proper_study.py --phase content --edition research (presentation, format, authority, orientation-v3, source mode) pass; tools/tpt check-content-preflight --edition research all checks pass, and provenance-matches-run passes for run dcd652c81ff32c02.",
+    "Web probe: build/tpt-runs/dcd652c81ff32c02/artifacts/author-study-1/web-probe converted; all twelve proper-<key> anchors once; no raw TeX. The study uses no \\ref, so the known \\ref{sec:date-location} rendering defect does not arise.",
+    "Informal proof (not a print review): pdflatex, two passes, no errors, no overfull boxes, no undefined references, 33 physical pages; built in the worker scratch directory .scratch/run04/workers/author-study-1/proof with a proof-only uncommitted revision stamp.",
+    "Substantive exposition about 15,500 words (opening 1,380; appointed texts 2,937; setting 2,166; interpretations 3,181 / 2,760 / 2,362; comparison 706).",
+    "Research defect for the cold reviewer to route (research owner, not changed here): research/interpretations.md Reading 1 Limits says Ambrose's figure of John as the Law 'should not be presented as his own', and the scope.md Ambrose row and the source-bindings.toml Ambrose context say only that he reports and explains it; at II.68 he draws the consequence in his own voice (Ita Lex et Ecclesiae praenuntia, et gratiae poenitentia est). The study now follows the source.",
+    "New textual observations in the study's own voice, verified in the tracked Clementine: Isaiah 40:9 'qui evangelizas Sion' beside Mark 1:1 'Initium Evangelii'; the scope appendix's relations paragraph now lists it among observations about the texts. Augustine 84.3 moved from the second to the third interpretation; Jerome on Isaiah 30:19 removed from 'Each text in its setting' so it has one home in the second interpretation.",
+    "Approved English avoided: the solemn blessing's virtues are described as 'faith, hope and charity made strong', not the approved triad; Repleti cibo spiritalis alimoniae rendered 'filled with spiritual food'. The Preface's and blessing's Latin beyond the recorded incipits was not asserted.",
+    "Generation metadata: iteration-1 contribution line appended.",
+    "Independence kept: no other provider's leaf or record, no 1962 Advent leaf or record, no other worker directory opened; no network; no git write."
+  ],
+  "paths_to_commit": [
+    "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/sections/05-appointed-texts.tex",
+    "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/sections/10-texts-in-setting.tex",
+    "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/sections/20-voice-before-the-word.tex",
+    "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/sections/30-comfort-my-people.tex",
+    "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/sections/40-patience-and-the-day.tex",
+    "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/sections/50-comparison.tex",
+    "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/sections/85-liturgical-resolution.tex",
+    "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/sections/90-apparatus.tex",
+    "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/generation-metadata.tex",
+    "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/research/production-review.md"
+  ],
+  "stage": "author-study",
+  "summary": "Repaired the five blocking study-review findings in the expansive study of PC-S02-B: removed the three closing 'rest of the Mass' roll calls and placed each of the twelve texts in the argument where a Father's reasoning bears on it (each interpretation still engages the whole Mass); removed repository, retrieval and corpus vocabulary from the appendices and cited the Bibles by version and printed text; replaced 'formulary' and 'join'; reported Ambrose's own conclusion at In Lucam II.68; and corrected the comparison's relations. Advisories STU-006 to STU-008 cleared."
+}

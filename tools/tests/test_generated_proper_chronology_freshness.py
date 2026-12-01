@@ -185,6 +185,17 @@ class AssemblyFreshnessTests(FreshnessFixture):
         self.assert_current()
         self.assertTrue(all(not path.exists() for path in generated))
 
+    def test_research_reentry_checks_declared_editions_before_the_homily(self):
+        manifest = self.leaf / "publication.toml"
+        manifest.write_text(manifest.read_text().split("[document.homily]", 1)[0])
+        (self.leaf / "homily.tex").unlink()
+        with preflight_operation():
+            problems, detail = PREFLIGHT.check_chronology_claims_supported(self.leaf, self.root)
+        self.assertEqual(problems, [])
+        self.assertIn("research:", detail)
+        self.assertIn("synthesis:", detail)
+        self.assertNotIn("homily:", detail)
+
     def test_stale_snapshots_do_not_replace_current_shared_content(self):
         generated = document_types.Assembly(self.root).files(self.leaf)
         for path in generated:

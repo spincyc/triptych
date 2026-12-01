@@ -1,0 +1,974 @@
+# Reusable-source dispositions for this leaf's research bindings
+# (proper-study-source-dispositions-v1). One or more rows per binding in
+# research/source-bindings.toml, pinned to that binding's digest and to its
+# source's reviewed fingerprint. Written on 2026-11-30 by the
+# source-registration stage (iteration 0) of proper-study run
+# dcd652c81ff32c02, after it registered the deliveries research and context
+# resolution read that the library did not hold (bindings 68-77), registered
+# Gregory's Homilies VII and XX as verified passages with Catena edges, and
+# reconciled the bindings.
+#
+# admitted        the verified passage named has a canonical Scripture edge in
+#                 src/sources/commentary/fragment-loci.yaml
+# deferred        read and used here, but not yet an admissible Catena fragment;
+#                 missing_criteria says what is still needed
+# rejected        a candidate witness of the extent given that cannot be
+#                 admitted (none in this leaf)
+# not-commentary  Bible text, liturgical text or law, calendar, sacramentary,
+#                 locating aid or encyclopedia; no fragment claim is made
+# lead            a catalog-only binding not read here
+#
+# Missing criteria used below:
+#   passage-record            no passage record holds the excerpt
+#   natural-excerpt-boundary  the excerpt's natural extent is not fixed
+#   verified-transcription    read on page images or in uncorrected OCR; no
+#                             checked transcription exists to carry the wording
+#   tracked-text-controller   the text read is a remote delivery; a passage
+#                             text needs a tracked, indexable controller
+#   edition-translator-credit the bound edition record names no translator,
+#                             so the Catena refuses a translation fragment
+#   original-language-text    read in translation; the original is not held
+#   work-locus-grammar        the work record's locus_pattern cannot express
+#                             the locus read
+#   quoted-text-attribution   part of the comment is another author's text
+#                             quoted in this work; a fragment would hang under
+#                             that author
+#   scripture-extent          the Scripture the source expounds is genuinely
+#                             unresolved; no extent is inferred from this leaf
+#   canonical-scripture-edge  no canonical edge exists or can yet be proposed
+#
+# Scripture extents are canonical Vulgate numbering (Catena Rule 3): Psalm 84
+# is Hebrew 85.
+#
+# In each reason, "carries" names the formulary element a witness bears on
+# (the first reading, the second reading, the Gospel, an antiphon), and
+# "interpretation N" names Reading N of research/interpretations.md. The
+# source-registration stage's iteration 1 (the same day) made that
+# distinction explicit after the research stage's iteration 1, re-pinned the
+# four bindings whose contexts it corrected (39, 41, 46 and 54) and changed no
+# disposition.
+
+schema = 1
+contract = "proper-study-source-dispositions-v1"
+document = "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b"
+numbering = "vulgate"
+
+[[sources]]
+id = "douay-isaias-30-40"
+binding_index = 1
+binding_sha256 = "d0762df7ae457ac373c3585604a1b01b4be4a774bb604d459fcf32aa1699d8ea"
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-27-isaias-7c9a1228"
+source_fingerprint = "sha256:41639d5457be3a0a6446fe59d3c59c7561aacfef7bc43089f650a7353452bbf8"
+locus = "Isaias 30:15-33 and 40:1-12 (Douay numbering)"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Public-domain or open study text of Scripture, bound as a translation or textual control; Bible text, not commentary."
+
+[[sources]]
+id = "douay-psalm-84"
+binding_index = 2
+binding_sha256 = "3392a12acdc857a549fc7c978339b4ab2b1f5f91873aefaad235e6d0c717820d"
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-21-psalms-578f023d"
+source_fingerprint = "sha256:04b581584ed78f861cef34251b2da71ddc94429cd7228ea8cc6585a2aa4a5a41"
+locus = "Psalm 84:1-14 (Douay numbering)"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Public-domain or open study text of Scripture, bound as a translation or textual control; Bible text, not commentary."
+
+[[sources]]
+id = "douay-2-peter-3"
+binding_index = 3
+binding_sha256 = "66cbc5ef958df7f34b19858afc7761afc481f0b1962a399669824c8a792300d6"
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-68-2-peter-287fb5f6"
+source_fingerprint = "sha256:190803ef266149b42b448f7f407a0274df8f7bf48b6aca256e0bf56b8db598ab"
+locus = "2 Peter 3:1-18"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Public-domain or open study text of Scripture, bound as a translation or textual control; Bible text, not commentary."
+
+[[sources]]
+id = "douay-mark-1"
+binding_index = 4
+binding_sha256 = "060b2bfe57ec3507084de725a60ca6a2e154951997f0d933659b103300b43072"
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-48-mark-69b4cb75"
+source_fingerprint = "sha256:2b4848908df9163a705b6532d1b80e55d35bc75bf2826f2ba03cb69b9f7ff025"
+locus = "Mark 1:1-15"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Public-domain or open study text of Scripture, bound as a translation or textual control; Bible text, not commentary."
+
+[[sources]]
+id = "douay-luke-3"
+binding_index = 5
+binding_sha256 = "c8640350eb09f3de2b4fded2063b1edffc9537a090ec13374fbd133fbdd177c7"
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-49-luke-d8269c33"
+source_fingerprint = "sha256:b6acab91674d3bbe04726da30c835175a133104d3db53fcf3f8e45b1d5b4ba6e"
+locus = "Luke 3:1-9"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Public-domain or open study text of Scripture, bound as a translation or textual control; Bible text, not commentary."
+
+[[sources]]
+id = "douay-baruch-4-5"
+binding_index = 6
+binding_sha256 = "a45c426628b55b756ed84b8a7ed376a416921e858caed3accf126bbb65a4246a"
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-30-baruch-a4b30a6f"
+source_fingerprint = "sha256:2a323e59a8601e5f1b4b53c3f3eaff859d4a4da95208242932541c7518e5b223"
+locus = "Baruch 4:30-5:9"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Public-domain or open study text of Scripture, bound as a translation or textual control; Bible text, not commentary."
+
+[[sources]]
+id = "douay-malachias-3-1"
+binding_index = 7
+binding_sha256 = "6d94e1e60d7c1e2a913f5fe359ed45608a0763f94c88862b3c61998d8edb7a99"
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-44-malachias-0085acf6"
+source_fingerprint = "sha256:9b9df8d7a2bbd53cddefaf98818bbd7b8f7876fa69a9177160e4552853a47455"
+locus = "Malachias 3:1"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Public-domain or open study text of Scripture, bound as a translation or textual control; Bible text, not commentary."
+
+[[sources]]
+id = "clementine-isaias-30-40"
+binding_index = 8
+binding_sha256 = "99a02487e1ef3b94bf984cb7682eec0b62d80c59efff06f57d2d8284af95eaf6"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-27-isaias-0eb1c68d"
+source_fingerprint = "sha256:c8ebe298666fd689c0132d046e7f8fa2dfd6c20878929f328179eceec44e8ef5"
+locus = "Isaias 30:15-33 and 40:1-12"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Public-domain or open study text of Scripture, bound as a translation or textual control; Bible text, not commentary."
+
+[[sources]]
+id = "clementine-psalm-84"
+binding_index = 9
+binding_sha256 = "45fa9b3dd0ad9017ce459822a1fb2b729fd45076a643c3c43b8baf2979b191b9"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-21-psalms-d20e21f8"
+source_fingerprint = "sha256:1481d71b5253d2bf9644408f82c40a7cd90fce2191d6586d9fa24b0f62d49130"
+locus = "Psalm 84:1-14"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Public-domain or open study text of Scripture, bound as a translation or textual control; Bible text, not commentary."
+
+[[sources]]
+id = "clementine-2-peter-3"
+binding_index = 10
+binding_sha256 = "3781931845fa4d3564b9c73f0cf189a20b51ea123494ee8ab99986ff846dc73d"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-68-2-peter-3b3ce893"
+source_fingerprint = "sha256:7604dfcce2e705790be3f65747a0855e88f785f02341702968fd3dbbc0ddce38"
+locus = "2 Peter 3:7-15"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Public-domain or open study text of Scripture, bound as a translation or textual control; Bible text, not commentary."
+
+[[sources]]
+id = "clementine-mark-1"
+binding_index = 11
+binding_sha256 = "3378cd327fadde2edef1af69a5de9cdfd77e87ba33a0dc41759ec9a3ba08f1e2"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-48-mark-ab7b8b95"
+source_fingerprint = "sha256:b735f8e604c3e75982f2a5b38d3f9340c60bf3764ae851e54be2a26cc50846fe"
+locus = "Mark 1:1-9"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Public-domain or open study text of Scripture, bound as a translation or textual control; Bible text, not commentary."
+
+[[sources]]
+id = "clementine-luke-3"
+binding_index = 12
+binding_sha256 = "714f0735a725d4c8d906881f85000346f58f73414161997acf3d50f77b558c99"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-49-luke-28ae5d9a"
+source_fingerprint = "sha256:c5eb7131bf4e265eeb034ea4bcbceb09f8cddff2c696746f2b4545321b823993"
+locus = "Luke 3:3-6"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Public-domain or open study text of Scripture, bound as a translation or textual control; Bible text, not commentary."
+
+[[sources]]
+id = "clementine-baruch-4-5"
+binding_index = 13
+binding_sha256 = "fd84fb57296ecbc0f0f2685cefc26056d71199437e3cf4b6568a67c7656f0344"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-30-baruch-97262d58"
+source_fingerprint = "sha256:6a36235533263a567ac2fd0246f3ecb787151ea1055ecf5305291da9f135f71c"
+locus = "Baruch 4:36-37 and 5:1-9"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Public-domain or open study text of Scripture, bound as a translation or textual control; Bible text, not commentary."
+
+[[sources]]
+id = "clementine-malachias-3-1"
+binding_index = 14
+binding_sha256 = "03292afc6cc7d2f3cb04bb0fe671c1fcd5640ed78810da819f9ac3384c110d8c"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-44-malachias-8fc54627"
+source_fingerprint = "sha256:1ff6bad3ca58822cbdbcb52b105060a36e3c70b3ceaa2f6f842fff20fe172acb"
+locus = "Malachias 3:1"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Public-domain or open study text of Scripture, bound as a translation or textual control; Bible text, not commentary."
+
+[[sources]]
+id = "clementine-exodus-23-20"
+binding_index = 15
+binding_sha256 = "d9427f8a4d76f0a00c425e1ba5888aff516d1cc9fa1be7a2684b185ebc5851ba"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-02-exodus-489219e2"
+source_fingerprint = "sha256:f66a5f177501b3101db81fae4b4549108e0ddb13478544d42bd760398f415a02"
+locus = "Exodus 23:20"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Public-domain or open study text of Scripture, bound as a translation or textual control; Bible text, not commentary."
+
+[[sources]]
+id = "clementine-matthew-3-11"
+binding_index = 16
+binding_sha256 = "de5bdf229a9d953e4963fa979206d71f852e761ecf30431adbdc865d5d355bf4"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-47-matthew-2d02758d"
+source_fingerprint = "sha256:da1db83ff564af32d9e8dab7773456aa467a354ded799029638be74368323843"
+locus = "Matthew 3:1-6 and 11:10"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Public-domain or open study text of Scripture, bound as a translation or textual control; Bible text, not commentary."
+
+[[sources]]
+id = "kjv-isaiah-30-19-40-9"
+binding_index = 17
+binding_sha256 = "24c25808bf4550277626f688b64cd34cd9dd180de5139ebfb3992dc751161896"
+source_id = "artifact.church-of-england.king-james-version.ebible-engkjv.verse-text-23-isaiah-1cfe2701"
+source_fingerprint = "sha256:56e9f08dd844a44e6c892ef09c7a8fd5eb6c1413983dc2703cf0bed6739ba024"
+locus = "Isaiah 30:19 and 40:9 (KJV)"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Public-domain King James text, compared for the Hebrew-based construal and numbering; Bible text, not commentary."
+
+[[sources]]
+id = "kjv-mark-1-2"
+binding_index = 18
+binding_sha256 = "e7b1c2dd8a85517c5dec6aaa7823ef1188762a13cfcf6887849cb515484d3573"
+source_id = "artifact.church-of-england.king-james-version.ebible-engkjv.verse-text-55-mark-cb871dc9"
+source_fingerprint = "sha256:6e9e7a8d55360d51c917bb29b591991a77923fd4df9a169db65bb4d3c250d9b1"
+locus = "Mark 1:2 (KJV)"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Public-domain King James text, compared for the Hebrew-based construal and numbering; Bible text, not commentary."
+
+[[sources]]
+id = "kjv-psalm-85-8"
+binding_index = 19
+binding_sha256 = "e6bdb35ea46a0f5f73bb935b3759a1659e25d8b07e4bbc807ef192ee2fe9ceed"
+source_id = "artifact.church-of-england.king-james-version.ebible-engkjv.verse-text-19-psalms-3b3e8ba7"
+source_fingerprint = "sha256:37b4aaf4c0e3abdeda3ef5e8af1097cdc8e75be8220b7687ebcb214aa5eab1ed"
+locus = "Psalm 85:8 (KJV numbering)"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Public-domain King James text, compared for the Hebrew-based construal and numbering; Bible text, not commentary."
+
+[[sources]]
+id = "kjv-malachi-3-1"
+binding_index = 20
+binding_sha256 = "b7fec59631eef4c8764ba616662b1eb9f776a2c3985093626d34207a4f9d9c2c"
+source_id = "artifact.church-of-england.king-james-version.ebible-engkjv.verse-text-39-malachi-74dea29e"
+source_fingerprint = "sha256:6da482c923072fc1b6559a16961e521ef7c0901bdb7ce1289c939d2bb8c60c1d"
+locus = "Malachi 3:1 (KJV)"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Public-domain King James text, compared for the Hebrew-based construal and numbering; Bible text, not commentary."
+
+[[sources]]
+id = "kjv-baruch-4-36-5-5"
+binding_index = 21
+binding_sha256 = "1ab62dbae932a36b1ea5c7aaec13a7ce64b138b2d0c4c14cd769babea27ded63"
+source_id = "artifact.church-of-england.king-james-version.ebible-engkjv.verse-text-47-baruch-a8b4c916"
+source_fingerprint = "sha256:378a1ad29909036b2bac2cade71be282cb4287902916241b727862becab6a820"
+locus = "Baruch 4:36 and 5:5 (KJV Apocrypha)"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Public-domain King James text, compared for the Hebrew-based construal and numbering; Bible text, not commentary."
+
+[[sources]]
+id = "nova-vulgata-isaiae-30-40"
+binding_index = 22
+binding_sha256 = "a2404592a1068befee36c97dd77292ae4dd3e1cab8e52018430922abe6397aff"
+source_id = "artifact.catholic-church.nova-vulgata.vatican-official-web.liber-isaiae-9c9c78c4"
+source_fingerprint = "sha256:7474801b08df997852f5b4e259bb9bde5ca768542176bebac839ced9b61c78bc"
+locus = "Liber Isaiae 30:15-33 and 40:1-31"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Official Nova Vulgata web state, the Lectionary's Latin Bible, bound as a textual control; restricted, identified not retained. Bible text, not commentary."
+
+[[sources]]
+id = "nova-vulgata-psalmus-84"
+binding_index = 23
+binding_sha256 = "ba22a491148b83d239d28aa43ec20a48f655465f3a52015ecbca74611e5a0d36"
+source_id = "artifact.catholic-church.nova-vulgata.vatican-official-web.liber-psalmorum-e508ed1c"
+source_fingerprint = "sha256:d7b77bb9bb036a5e365322b04439dbc2bd2d4f737ac7ed0a2e892a0533a3f8e9"
+locus = "Psalmus 84 (85)"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Official Nova Vulgata web state, the Lectionary's Latin Bible, bound as a textual control; restricted, identified not retained. Bible text, not commentary."
+
+[[sources]]
+id = "missale-romanum-2002-formulary"
+binding_index = 24
+binding_sha256 = "fce1467014b1886e7a79ce85c53aa561984bb45fedbd5551b062eecec0c6c872"
+source_id = "artifact.catholic-church.missale-romanum.vatican-typica-tertia-2002.secondary-digital-pdf-0b458944"
+source_fingerprint = "sha256:1cb25c1744f5977f70958c52c1b0cd3ee4aa100bdf216e36ae0da42b092fbce4"
+locus = "Missale Romanum 2002: formulary pp. 87-88, norms and calendar pp. 64-81, Preface I of Advent p. 311, p. 370"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Official liturgical book, calendar, law or institutional text bound as an official control; not commentary."
+
+[[sources]]
+id = "ordo-lectionum-1981-no-5"
+binding_index = 25
+binding_sha256 = "041673abd558511933e71b97824f253c2396fb9224e10e7f363abe8aeadc642c"
+source_id = "artifact.catholic-church.ordo-lectionum-missae.latin-editio-typica-altera-1981.internet-archive-scan-pdf-ed4bc14e"
+source_fingerprint = "sha256:2296f2ff27bc0f11a41b7dcd2fdc09291f317bb57991d7e0dad0c08f7e7d206e"
+locus = "Ordo lectionum Missae 1981: no. 5, nos. 173-174, Praenotanda 67-68, 93-94, 119, 123"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Official liturgical book, calendar, law or institutional text bound as an official control; not commentary."
+
+[[sources]]
+id = "usccb-calendar-2027"
+binding_index = 26
+binding_sha256 = "8ab5c5fc9be7df2279add0e5cd74336785344d9ed1afad7bdd095c97736f93d8"
+source_id = "artifact.united-states-conference-of-catholic-bishops.liturgical-calendar-dioceses-united-states.2027.usccb-pdf-d7997b57"
+source_fingerprint = "sha256:5968dc15a47039738f00ffdf0b412a94d165d0de22650fbe8bbf4327f4490fdc"
+locus = "USCCB liturgical calendar 2027: printed pp. 5, 7, 11-12, 46"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Official liturgical book, calendar, law or institutional text bound as an official control; not commentary."
+
+[[sources]]
+id = "usccb-calendar-2026"
+binding_index = 27
+binding_sha256 = "64c27505a62b7b1cf91502587eaf97fef6a29c8b04451ae575318d8e299fa069"
+source_id = "artifact.united-states-conference-of-catholic-bishops.liturgical-calendar-dioceses-united-states.2026.usccb-pdf-4bd9add0"
+source_fingerprint = "sha256:6b03a6d576295053daafb5d76c438d24b48393994e5795a1b2aad2a8dd0340c0"
+locus = "USCCB liturgical calendar 2026: printed p. 45"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Official liturgical book, calendar, law or institutional text bound as an official control; not commentary."
+
+[[sources]]
+id = "girm-chapter-ii"
+binding_index = 28
+binding_sha256 = "ca970f16e71429bf1923de0e5c21d06a6b744b64fb499c34443b29cdaf8be549"
+source_id = "artifact.catholic-church.institutio-generalis-missalis-romani.english-us-2011-emended-2021.usccb-chapter-ii-wayback-2026-10-15-b6bc5b79"
+source_fingerprint = "sha256:eb396fc25dcbf8037b0c03a666f014687759ad37558268f963a4e9b567a50d11"
+locus = "GIRM (US 2011) chapter II: nos. 48, 51, 53, 61-63, 66, 68, 74, 87"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Official liturgical book, calendar, law or institutional text bound as an official control; not commentary."
+
+[[sources]]
+id = "girm-chapter-vii"
+binding_index = 29
+binding_sha256 = "5478a23ca8d5d2d3ca3b696c7562d9282d2097d18e02cb0f863563dc3e685293"
+source_id = "artifact.catholic-church.institutio-generalis-missalis-romani.english-us-2011-emended-2021.usccb-chapter-vii-wayback-2026-06-13-e973bb8f"
+source_fingerprint = "sha256:d11e83592cd09bff2a5201e07275bfc8c7c6f983c6d0ed7525ac9d15659a9ab6"
+locus = "GIRM (US 2011) chapter VII: nos. 355, 363-365"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Official liturgical book, calendar, law or institutional text bound as an official control; not commentary."
+
+[[sources]]
+id = "girm-chapter-viii"
+binding_index = 30
+binding_sha256 = "e4897ad1e9595cda42efc9b929adab3b4cf893b3fda71a93cc5fe3cd70ade850"
+source_id = "artifact.catholic-church.institutio-generalis-missalis-romani.english-us-2011-emended-2021.usccb-chapter-viii-wayback-2026-06-18-dbdf98d9"
+source_fingerprint = "sha256:6a1dbfe7a21b7cc79cf19d3847735f71b56961fbcdb866daf707244a835b8a0b"
+locus = "GIRM (US 2011) chapter VIII: nos. 372, 374"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Official liturgical book, calendar, law or institutional text bound as an official control; not commentary."
+
+[[sources]]
+id = "notitiae-2008-variationes"
+binding_index = 31
+binding_sha256 = "367686e87886bbe47bc6da38e6765ddae7eeca148ca86df161aa59a5fad04c70"
+source_id = "artifact.holy-see.notitiae.volume-44-numbers-503-504-2008.official-pdf-74c8d174"
+source_fingerprint = "sha256:7aef8dc5b395801039529b65229dbc9b4cbe2dbf48ebf23452814b18af135031"
+locus = "Notitiae 44 (2008), printed p. 369"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Official liturgical book, calendar, law or institutional text bound as an official control; not commentary."
+
+[[sources]]
+id = "icel-antiphonary-locators"
+binding_index = 32
+binding_sha256 = "e7235f1ba11e45bd8c592c7b5a74c471f720ba6c6cfcaabd003f095898e52fc7"
+source_id = "artifact.catholic-church.missale-romanum.2010-english-icel-antiphonary.antiphonary-pdf"
+source_fingerprint = "sha256:3a0fc506c0d80243812d8c3fb34c5702b522cfe41a7cd70d4ab88948f44a4df5"
+locus = "ICEL antiphonary excerpt, printed p. 5"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Official liturgical book, calendar, law or institutional text bound as an official control; not commentary."
+
+[[sources]]
+id = "gelasian-wilson-pp-214-219"
+binding_index = 33
+binding_sha256 = "cbb2cad472dc285d7ee34e8964e284d7f6bcd1c97c4f4a27d6f1740b9aec342c"
+source_id = "artifact.catholic-church.sacramentarium-gelasianum-vetus.wilson-1894.internet-archive-pdf-006a38a3"
+source_fingerprint = "sha256:3c079cbeca2f2ff2e2691ea20542a0e220b52401f0ffe9de578d32c3d85952a7"
+locus = "Old Gelasian (Wilson 1894), printed pp. 214 and 219"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Sacramentary witness read as a direct witness of the prayers' antecedents; liturgical text, not commentary on Scripture."
+
+[[sources]]
+id = "gelasian-collect-advent-2"
+binding_index = 34
+binding_sha256 = "8558115b7e17482b08e9a06b5591391a12c48c39ad6eb50a0746dbe0c472d25a"
+source_id = "passage.catholic-church.sacramentarium-gelasianum-vetus.wilson-1894.gap-campaign-20261114-advent-christmas-advent-2-main-collect-1-study-source"
+source_fingerprint = "sha256:ab820793ce328ec1961e2386600ff6b7f758e162b75f408c05e99efe79f96cbb"
+locus = "Old Gelasian antecedent of the Collect (registered passage)"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Sacramentary witness read as a direct witness of the prayers' antecedents; liturgical text, not commentary on Scripture."
+
+[[sources]]
+id = "gelasian-offerings-advent-2"
+binding_index = 35
+binding_sha256 = "d7abf7fadd2c91ecc8a42b03cee25e627f5abc0e72c42479d1ab53ead9b8ff1d"
+source_id = "passage.catholic-church.sacramentarium-gelasianum-vetus.wilson-1894.legacy-study-review-20261112-advent-2-offerings-source"
+source_fingerprint = "sha256:dc0d002a30a5de6f5cf542760c2969a38272af58db53c50cc154425278f7f49f"
+locus = "Old Gelasian antecedent of the Prayer over the Offerings (registered passage)"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Sacramentary witness read as a direct witness of the prayers' antecedents; liturgical text, not commentary on Scripture."
+
+[[sources]]
+id = "hadrianum-wilson-p-113"
+binding_index = 36
+binding_sha256 = "569a8b1923e0821a504350cac4b14b616479c9cfa5041d235d7e8102f88d3ed4"
+source_id = "artifact.catholic-church.sacramentarium-gregorianum-hadrianum.wilson-1915.ia-pdf-96fd93c7"
+source_fingerprint = "sha256:b6b2f002fa1d0aecd709fb76d2379c4470e563def3d4c752cad2a2d1b1d6ffb0"
+locus = "Gregorian Hadrianum (Wilson 1915), printed p. 113, Dominica secunda"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Sacramentary witness read as a direct witness of the prayers' antecedents; liturgical text, not commentary on Scripture."
+
+[[sources]]
+id = "hadrianum-text-layer-locator"
+binding_index = 37
+binding_sha256 = "f636ba71bc338037a55d4932cee2ed2eea011f35fca095d1536cc178d117f7a5"
+source_id = "artifact.catholic-church.sacramentarium-gregorianum-hadrianum.wilson-1915.pdf-text-layout-6ca97fd7"
+source_fingerprint = "sha256:0da5f3259e645fa4908aa632beef47483824fccf4e5b83ddc7e60b0f313fe9bb"
+locus = "Hadrianum PDF text layer, physical lines 7804-7832"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Text layer of the sacramentary used only as a finding aid; the page image governs. Locating aid, not commentary."
+
+[[sources]]
+id = "hadrianum-checked-text-cross-check"
+binding_index = 38
+binding_sha256 = "4c5b4c815ac01d48613df9c7c83c7d400a56aaefa702dd448d7c926c66286461"
+source_id = "artifact.catholic-church.sacramentarium-gregorianum-hadrianum.wilson-1915.advent-sundays-a3-checked-text-4215f99a"
+source_fingerprint = "sha256:7ef75a354b159045b1f320663cb9042ed0cbbcb870f9aef75547682a9f916660"
+locus = "Hadrianum checked transcription, p. 113"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Checked transcription of sacramentary headings read as a cross-check; liturgical text, not commentary."
+
+[[sources]]
+id = "jerome-in-isaiam-30-40-pl24"
+binding_index = 39
+binding_sha256 = "3bd66a5400757fa14eb7916f0745dba573d52fd733b11449903ea1215c024f7a"
+source_id = "artifact.jacques-paul-migne.patrologia-latina-volume-24.paris-1865.internet-archive-pdf-e55e8bd2"
+source_fingerprint = "sha256:c6fb33bd194ee93902e3c4fa9109a1ee8938e91070b51ef6794d8a119a51a682"
+locus = "Commentarii in Isaiam IX-XI on Isaiah 30:18-19, 30:26-30 and 40:1-11, PL 24 cols. 357-358, 361-364, 413-418 (PDF pp. 183, 185-186, 211-214)"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "Read on page images of the remote Migne PDF, fetched whole and hash-matched; carries the Entrance antiphon (Isaiah 30:19, 30), the first reading (Isaiah 40:1-11, including the omitted vv. 6-8) and, on Isaiah 30:18, the Lord's waiting for repentance, which interpretation 3 sets beside the second reading (he does not comment on 2 Peter); used in interpretations 1-3. Cols. 413-416 were re-read on page images by the research stage's iteration 1 (his Hebrew-based and Septuagint lemmas of 40:1-5 side by side; salutare Dei is the Septuagint's). The tracked OCR of the volume is too poor to carry wording, no page is retained, and the lemma blocks inside each run were not separately bounded; the candidate extents are the runs read. No public-domain English of this commentary is held."
+missing_criteria = ["verified-transcription", "tracked-text-controller", "passage-record", "natural-excerpt-boundary"]
+scripture_extents = [{ token = "Is", first_chapter = 30, first_verse = 18, last_chapter = 30, last_verse = 19 }, { token = "Is", first_chapter = 30, first_verse = 26, last_chapter = 30, last_verse = 30 }, { token = "Is", first_chapter = 40, first_verse = 1, last_chapter = 40, last_verse = 11 }]
+
+[[sources]]
+id = "jerome-in-matthaeum-3-3-4-11-10"
+binding_index = 40
+binding_sha256 = "18e8de0e09a38f9dcf40628dfa44b1ede17b3872790e7537d445972719ede771"
+source_id = "artifact.jacques-paul-migne.patrologia-latina-volume-26.paris-1845.internet-archive-google-pdf-0d889bd6"
+source_fingerprint = "sha256:1095d1f783cd68bdc017e71a2df9c85944875aa2184fa80ee60de0475e13b7df"
+locus = "Commentariorum in Evangelium Matthaei I-II on Matthew 3:3-4 and 11:10, PL 26 cols. 29-30 and 71"
+relationship = "analogue"
+disposition = "deferred"
+reason = "Read on page images of the remote Migne PDF of PL 26, fetched whole and hash-matched, as the source Bede took over on Mark 1:2 and 1:6; carries the Gospel by parallel. Anchored to the Matthew verses Jerome expounds. No checked transcription carries the wording, no page is retained, and the comments were not bounded as excerpts."
+missing_criteria = ["verified-transcription", "tracked-text-controller", "passage-record", "natural-excerpt-boundary"]
+scripture_extents = [{ token = "Matt", first_chapter = 3, first_verse = 3, last_chapter = 3, last_verse = 4 }, { token = "Matt", first_chapter = 11, first_verse = 10, last_chapter = 11, last_verse = 10 }]
+
+[[sources]]
+id = "aquinas-super-isaiam-40-1-11"
+binding_index = 41
+binding_sha256 = "bcde75ed4ad8cab201653d189def3a648a1f1b4707f90574171f91dddb496001"
+source_id = "artifact.thomas-aquinas.opera-omnia-volume-14.1863-parma.ia-complete-ocr-02c6dc25"
+source_fingerprint = "sha256:31b59669c8b760c4cdad3cd9e682a73e60b6f9f94fda17edb12e01095c3ae5cc"
+locus = "Expositio super Isaiam ad litteram on Isaiah 40:1-11, Parma vol. 14 OCR physical lines 84105-84258"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "Read in the tracked public-domain OCR of the Parma Opera omnia; carries the first reading (the voice as John's; all flesh seeing; the arm and the shepherd) and supports interpretations 1-3 as a Doctor. The OCR is uncorrected, so no checked transcription carries the wording, and no passage record holds the exposition. The restricted Corpus Thomisticum states were not fetched."
+missing_criteria = ["verified-transcription", "passage-record"]
+scripture_extents = [{ token = "Is", first_chapter = 40, first_verse = 1, last_chapter = 40, last_verse = 11 }]
+
+[[sources]]
+id = "jerome-in-matthaeum-3-3-4-11-10-segment"
+binding_index = 42
+binding_sha256 = "333475db6232bb3faa49f051921989b961136655f50a119b6022a59c291e5386"
+source_id = "segment.jerome.commentariorum-in-evangelium-matthaei.vallarsi-migne-pl26-1845.pl26-columns-15-218"
+source_fingerprint = "sha256:b4b4c1532f3ece509e86983d588765108d73d82a8b03954bfa2a409fcf0cc41c"
+locus = "Commentariorum in Evangelium Matthaei I-II on Matthew 3:3-4 and 11:10, through segment pl26-columns-15-218"
+relationship = "analogue"
+disposition = "deferred"
+reason = "The same reading bound through the library's segment for Jerome's commentary inside PL 26; same criteria outstanding."
+missing_criteria = ["verified-transcription", "tracked-text-controller", "passage-record", "natural-excerpt-boundary"]
+scripture_extents = [{ token = "Matt", first_chapter = 3, first_verse = 3, last_chapter = 3, last_verse = 4 }, { token = "Matt", first_chapter = 11, first_verse = 10, last_chapter = 11, last_verse = 10 }]
+
+[[sources]]
+id = "gregory-hom-evang-20-luke-3-1-11"
+binding_index = 43
+binding_sha256 = "504985c6e9c0952c587b33aa872c564128d896bff140073712dca4d3ff7baa84"
+source_id = "artifact.gregory-the-great.homiliae-in-evangelia.wikisource-web-2026-09-17.complete-extracted-text-dc25dd69"
+source_fingerprint = "sha256:dd03fd6ff09944af5ba01e741418ae3278e9bc68a08acb4d0cd4538129984eea"
+locus = "Homiliae in Evangelia 20.1-14 (lectio Luke 3:1-11), tracked Latin physical lines 233-246"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Read whole at this stage in the tracked licensed Latin; carries the Alleluia verse (Luke 3:4, 6) and the Gospel's Isaian voice (the way to the heart; the valleys and mountains; all flesh seeing God's salvation at the judgment). Registered as a verified passage controlled by this text, with its canonical edge Luke 3:1-11 in fragment-loci.yaml."
+passage_ids = ["passage.gregory-the-great.homiliae-in-evangelia.wikisource-web-2026-09-17.20.1-14-luke-3"]
+
+[[sources]]
+id = "gregory-hom-evang-7-john-1-20-27"
+binding_index = 43
+binding_sha256 = "504985c6e9c0952c587b33aa872c564128d896bff140073712dca4d3ff7baa84"
+source_id = "artifact.gregory-the-great.homiliae-in-evangelia.wikisource-web-2026-09-17.complete-extracted-text-dc25dd69"
+source_fingerprint = "sha256:dd03fd6ff09944af5ba01e741418ae3278e9bc68a08acb4d0cd4538129984eea"
+locus = "Homiliae in Evangelia 7.1-4 (lectio John 1:19-28), tracked Latin physical lines 80-82"
+relationship = "analogue"
+disposition = "admitted"
+reason = "Read whole at this stage in the tracked licensed Latin; carries the Gospel by parallel (the voice that sounds before the Word; the way of the Lord made straight to the heart; John's baptism that could not remit sins; the sandal strap). Anchored to John 1:20-27, the range Gregory expounds; registered as a verified passage controlled by this text, with its canonical edge in fragment-loci.yaml."
+passage_ids = ["passage.gregory-the-great.homiliae-in-evangelia.wikisource-web-2026-09-17.7.1-4-john-1"]
+
+[[sources]]
+id = "bede-in-marcum-1-1-8"
+binding_index = 44
+binding_sha256 = "87432621f12116a3737e0fc4b415fe93c61be2d72b621701785d3532becc533b"
+source_id = "artifact.bede.in-marci-evangelium-expositio.2026-10-13-latin-wikisource-migne.latin-text-b8197766"
+source_fingerprint = "sha256:838ec2d9bdd3872f40f104399e97325542dc20fc47dd3b1b4d576e018c618fc2"
+locus = "In Marci evangelium expositio I on Mark 1:1-8, tracked Latin physical lines 4-11"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "Read whole in the tracked public-domain Latin; carries the Gospel. The work's locus_pattern admits only Mark 10 loci, so no passage record can carry this locus until the source library's owner widens it. Much of the block is other authors' text Bede takes over without naming them (Gregory, Hom. 7.2 and 20.2-3, on 1:3-4; Augustine, De consensu, on 1:2; Jerome on Matthew 11:10 and 3:4 on 1:2 and 1:6), so a fragment's natural boundary must be drawn around Bede's own sentences."
+missing_criteria = ["work-locus-grammar", "passage-record", "quoted-text-attribution", "natural-excerpt-boundary"]
+scripture_extents = [{ token = "Mark", first_chapter = 1, first_verse = 1, last_chapter = 1, last_verse = 8 }]
+
+[[sources]]
+id = "augustine-de-consensu-ii-mark-1-2-3"
+binding_index = 45
+binding_sha256 = "8fef47beadbf5f2860c4e11669ca01d57d33c400de470c4fc007b1c65d1a4db5"
+source_id = "artifact.nicene-and-post-nicene-fathers.series-1-volume-6.ccel-web-2026-09-17.ccel-text-ce371798"
+source_fingerprint = "sha256:7f21e16b88aa6eba6556891bfa99280fd5662bf42ef391de140ad6d2960b329a"
+locus = "De consensu evangelistarum II.6.18 and II.12.25 (NPNF 1/6, physical lines 10911-10945 and 11236-11260)"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "Read in the tracked public-domain NPNF English (Salmond); Augustine's argument, not the wording, is relied on. The bound NPNF volume edition names no translator, so the Catena refuses a translation fragment from it; the Latin is not held; no passage record holds the sections. Carries the Gospel's Isaian citation (Mark 1:2-3) and its Lukan parallel (Luke 3:4-6)."
+missing_criteria = ["edition-translator-credit", "original-language-text", "passage-record", "natural-excerpt-boundary"]
+scripture_extents = [{ token = "Mark", first_chapter = 1, first_verse = 1, last_chapter = 1, last_verse = 3 }, { token = "Luke", first_chapter = 3, first_verse = 4, last_chapter = 3, last_verse = 6 }]
+
+[[sources]]
+id = "augustine-de-consensu-iii-7-matt-27-9"
+binding_index = 45
+binding_sha256 = "8fef47beadbf5f2860c4e11669ca01d57d33c400de470c4fc007b1c65d1a4db5"
+source_id = "artifact.nicene-and-post-nicene-fathers.series-1-volume-6.ccel-web-2026-09-17.ccel-text-ce371798"
+source_fingerprint = "sha256:7f21e16b88aa6eba6556891bfa99280fd5662bf42ef391de140ad6d2960b329a"
+locus = "De consensu evangelistarum III.7.28-31 (NPNF 1/6, physical lines 18566-18730)"
+relationship = "analogue"
+disposition = "deferred"
+reason = "Read in the tracked public-domain NPNF English (Salmond); Augustine's argument, not the wording, is relied on. The bound NPNF volume edition names no translator, so the Catena refuses a translation fragment from it; the Latin is not held; no passage record holds the sections. Read for the analogous attribution question at Matthew 27:9 (Jeremiah for Zechariah) behind Mark 1:2's 'in Isaia propheta'; anchored to the verses Augustine expounds."
+missing_criteria = ["edition-translator-credit", "original-language-text", "passage-record", "natural-excerpt-boundary"]
+scripture_extents = [{ token = "Matt", first_chapter = 27, first_verse = 9, last_chapter = 27, last_verse = 10 }]
+
+[[sources]]
+id = "augustine-en-ps-84-latin-text"
+binding_index = 46
+binding_sha256 = "ee918929a0efb66d9e36717e53e419e548ad4e5dcad73993e3064934143bb7f1"
+source_id = "artifact.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.wikisource-part-9-latin-text"
+source_fingerprint = "sha256:4ec924c6b55bfe5458a51ad4efa23e437507b846582d1d62cca86f8d68cc730d"
+locus = "Enarratio in Psalmum 84.1-16, tracked Latin"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Read whole in the tracked Latin; carries the responsorial psalm (interpretations 1 and 2, and 84.3 in interpretation 3). The verified passages for sections 3, 9, 12, 13, 14 and 16 that the research relied on are controlled by this text and have canonical edges in fragment-loci.yaml."
+passage_ids = ["passage.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.84-3", "passage.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.84-9", "passage.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.84-12", "passage.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.84-13", "passage.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.84-14", "passage.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.84-16"]
+
+[[sources]]
+id = "augustine-en-ps-84-3-latin"
+binding_index = 47
+binding_sha256 = "0c623dce54780422316a8f10b75366037133378c56c0b8b066ec83cc2e4ecf5c"
+source_id = "passage.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.84-3"
+source_fingerprint = "sha256:cd45f2f9744330679057981ae341f9cc65b1c61a56695eef64b0edfabc61ec30"
+locus = "Enarrationes in Psalmos 84.3"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Existing verified Latin passage on v. 2 (past tenses for future things) with its canonical edge; carries the responsorial psalm."
+passage_ids = ["passage.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.84-3"]
+
+[[sources]]
+id = "augustine-en-ps-84-9-latin"
+binding_index = 48
+binding_sha256 = "4b724ce8c25b7e23c36cdaf13ab829737bad1645e7d9ad4928a95f964a6c0e2d"
+source_id = "passage.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.84-9"
+source_fingerprint = "sha256:25636de5bca634bcc0985b00cfd47c09b6edc0d951ab6aa27198c5a399fa8824"
+locus = "Enarrationes in Psalmos 84.9"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Existing verified Latin passage on v. 8 (salutare tuum as Christ) with its canonical edge; carries the responsorial psalm."
+passage_ids = ["passage.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.84-9"]
+
+[[sources]]
+id = "augustine-en-ps-84-12-latin"
+binding_index = 49
+binding_sha256 = "7394649a726734e2b0e8c943fda0a6adb297924ab671fb12958738a83bf85912"
+source_id = "passage.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.84-12"
+source_fingerprint = "sha256:aeb36e423254b39f49aa9425b3f32b17f603260e97109d4a5c746fa369dbca50"
+locus = "Enarrationes in Psalmos 84.12"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Existing verified Latin passage on v. 11 (mercy and truth, justice and peace) with its canonical edge; carries the responsorial psalm."
+passage_ids = ["passage.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.84-12"]
+
+[[sources]]
+id = "augustine-en-ps-84-13-latin"
+binding_index = 50
+binding_sha256 = "45028877b03470d94c126c2953b7233f36bec045aade1e33177dd3506ad56e19"
+source_id = "passage.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.84-13"
+source_fingerprint = "sha256:784f79ae91d9cb0bff413b31fe8334390bae00034dfa220ef6a1eff358f60f59"
+locus = "Enarrationes in Psalmos 84.13"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Existing verified Latin passage on v. 12 (Veritas de terra orta est) with its canonical edge; carries the responsorial psalm."
+passage_ids = ["passage.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.84-13"]
+
+[[sources]]
+id = "augustine-en-ps-84-14-latin"
+binding_index = 51
+binding_sha256 = "0e8e078561e5ab0046a76fa964c26b107877024fdbad333683c1814267194808"
+source_id = "passage.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.84-14"
+source_fingerprint = "sha256:8ff6746795f8dc174258e9d43d362c6de7dba0d7fda9a80717e6805e0caec2ee"
+locus = "Enarrationes in Psalmos 84.14"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Existing verified Latin passage on v. 12 (confession of sins) with its canonical edge; carries the responsorial psalm."
+passage_ids = ["passage.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.84-14"]
+
+[[sources]]
+id = "augustine-en-ps-84-16-latin"
+binding_index = 52
+binding_sha256 = "0f9260c17cf6035265e7c1a503591b3cba4ed755619b638e5657dd4b3199e8c3"
+source_id = "passage.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.84-16"
+source_fingerprint = "sha256:49d085a0e6b043d8436604d6d4d13b7f676c05f56a39a5861c0e5feff7e495a0"
+locus = "Enarrationes in Psalmos 84.16"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Existing verified Latin passage on v. 14 (justice before him; Parate viam Domino) with its canonical edge; carries the responsorial psalm."
+passage_ids = ["passage.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.84-16"]
+
+[[sources]]
+id = "augustine-civ-dei-20-18-2-pet-3"
+binding_index = 53
+binding_sha256 = "9b1a65d0f57423b4f9b0170818fa8aeef344fe339ef6fec9c9e25eadeb630ccc"
+source_id = "artifact.augustine.de-civitate-dei.hoffmann-csel40-1899-1900.csel40-2-tei"
+source_fingerprint = "sha256:c8c46915ec1d5dd7bf34a4332481bd214a4c8c42aadf62da985ec3fd29224b9a"
+locus = "De civitate Dei XX.18, CSEL 40.2 pp. 468-470 (tracked TEI)"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "Read in the tracked licensed CSEL TEI, notes removed for reading; Augustine's chapter-long exposition of 2 Peter 3:3-13 on the world's end by fire carries the second reading (interpretation 3), with his text exurentur and properantes ad praesentiam. No passage record holds the chapter."
+missing_criteria = ["passage-record"]
+scripture_extents = [{ token = "2Pet", first_chapter = 3, first_verse = 3, last_chapter = 3, last_verse = 13 }]
+
+[[sources]]
+id = "augustine-civ-dei-20-24-2-pet-3-10-11"
+binding_index = 53
+binding_sha256 = "9b1a65d0f57423b4f9b0170818fa8aeef344fe339ef6fec9c9e25eadeb630ccc"
+source_id = "artifact.augustine.de-civitate-dei.hoffmann-csel40-1899-1900.csel40-2-tei"
+source_fingerprint = "sha256:c8c46915ec1d5dd7bf34a4332481bd214a4c8c42aadf62da985ec3fd29224b9a"
+locus = "De civitate Dei XX.24, CSEL 40.2 pp. 491-492 (tracked TEI)"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "Read in the same TEI; Augustine returns to 2 Peter 3:10-11 within a chapter on Psalm 101 and other texts, so the excerpt on these verses is not bounded, and no passage record holds it."
+missing_criteria = ["passage-record", "natural-excerpt-boundary"]
+scripture_extents = [{ token = "2Pet", first_chapter = 3, first_verse = 10, last_chapter = 3, last_verse = 11 }]
+
+[[sources]]
+id = "ambrose-in-lucam-ii-67-82"
+binding_index = 54
+binding_sha256 = "96a87e555e2bd6b5e75bf20cb2329230ab47e4315c11537777e7384d9c5ebbfc"
+source_id = "artifact.ambrose.expositio-evangelii-secundum-lucam.latin-migne-corpus-corporum-web-2026-09-05.wikisource-liber-ii-4084596e"
+source_fingerprint = "sha256:3847ea12c5eedcafb3dc33024c78f997d518de28e1a0f88b547de5e54777886e"
+locus = "Expositio evangelii secundum Lucam II.67-82 on Luke 3:2-17, tracked Latin"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "Read in the tracked Latin; carries the Alleluia verse and the Gospel by parallel (interpretation 1): the desert as the Church; a figure of John as the Law that he reports many give (plerique, 68) and explains, not his own; the voice that precedes the Word, 73; the baptism of penance distinguished from grace, 79. He does not expound 3:5-6. No passage record holds these sections, and the natural excerpts within the sixteen sections were not fixed."
+missing_criteria = ["passage-record", "natural-excerpt-boundary"]
+scripture_extents = [{ token = "Luke", first_chapter = 3, first_verse = 2, last_chapter = 3, last_verse = 17 }]
+
+[[sources]]
+id = "catena-aurea-in-marcum-1-2-3"
+binding_index = 55
+binding_sha256 = "92db81c655fde9632887702a3f42a05661bee91f8051f8ebb74ddfad275a85cc"
+source_id = "passage.thomas-aquinas.catena-aurea-in-marcum.1842-english-oxford-ccel.01-02-03"
+source_fingerprint = "sha256:d3c54aaec9f78cc99662188397fb7d18260f94f75ef4091b69c5001a1ac32a41"
+locus = "Catena aurea in Marcum, Mark 1:2-3 (Oxford 1842)"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Existing verified passage with its canonical edge; read as a lead map to the Fathers, whose Bede was checked against Bede's own text. The attributions are Thomas's compilation's own."
+passage_ids = ["passage.thomas-aquinas.catena-aurea-in-marcum.1842-english-oxford-ccel.01-02-03"]
+
+[[sources]]
+id = "catena-aurea-in-marcum-1-4-8"
+binding_index = 56
+binding_sha256 = "b3695b0a21c42d5b960a9acfcf56e76096e02ce6b807e2251f958afe36512d09"
+source_id = "passage.thomas-aquinas.catena-aurea-in-marcum.1842-english-oxford-ccel.01-04-08"
+source_fingerprint = "sha256:d967f5ddbe4a1dbc8ca9d939f6cd12ca34fffac0a69e70ce2d5f924a28e3b0de"
+locus = "Catena aurea in Marcum, Mark 1:4-8 (Oxford 1842)"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Existing verified passage with its canonical edge; read as a lead map. It credits to Bede words that are at their source Gregory's (Hom. 20.2) and Jerome's (on Matthew 3:4); the attributions are the compilation's own and the leaf cites the sources."
+passage_ids = ["passage.thomas-aquinas.catena-aurea-in-marcum.1842-english-oxford-ccel.01-04-08"]
+
+[[sources]]
+id = "honorius-gemma-animae-iv-100"
+binding_index = 57
+binding_sha256 = "ba6d66395bc589b291b5e4719c86bb8bd1a3b08f1f6615b3ad40e9d5c13d6a08"
+source_id = "artifact.honorius-augustodunensis.gemma-animae.1895-garnier-migne-pl-172.ia-djvu-ocr-2ebfcb5f"
+source_fingerprint = "sha256:665511bc1fd8296ba8431c2e3e3717b6e29df4fa145e1b6706a78bf81dafd667"
+locus = "Gemma animae IV.100 and Sacramentarium XCI, PL 172 OCR physical lines 57446-57476 and 63056-63066"
+relationship = "liturgical-commentary"
+disposition = "deferred"
+reason = "Medieval liturgical commentary on this Sunday's Mass, read in tracked uncorrected OCR; it expounds the formulary's chants and prayers, not a bounded Scripture passage, so no Scripture extent is inferred from the antiphons' sources and no canonical edge can be proposed. The OCR carries no checked transcription."
+missing_criteria = ["scripture-extent", "canonical-scripture-edge", "verified-transcription", "passage-record"]
+scripture_extents = []
+
+[[sources]]
+id = "rupert-de-divinis-officiis-iii-1-3"
+binding_index = 58
+binding_sha256 = "880165391e0a58bebabb083f5c42cf3f425c086a4c4a091fa96c74a73a04c1e6"
+source_id = "artifact.rupert-of-deutz.de-divinis-officiis.latin-migne-pl-170.ia-djvu-ocr-2e2ca850"
+source_fingerprint = "sha256:7ec56124e31762f147f8aed197516894e92dc2d5ec7de99bcc91a9f11d1a98d3"
+locus = "De divinis officiis III.1 and III.3, PL 170 OCR physical lines 3688-3748 and 3895-4024"
+relationship = "liturgical-commentary"
+disposition = "deferred"
+reason = "Medieval liturgical commentary on this Sunday's Mass, read in tracked uncorrected OCR; it expounds the formulary's chants and prayers, not a bounded Scripture passage, so no Scripture extent is inferred from the antiphons' sources and no canonical edge can be proposed. The OCR carries no checked transcription."
+missing_criteria = ["scripture-extent", "canonical-scripture-edge", "verified-transcription", "passage-record"]
+scripture_extents = []
+
+[[sources]]
+id = "durandus-rationale-vi-advent-2"
+binding_index = 59
+binding_sha256 = "99e63de269502d5744c40483a07b729eef5291c7a594609ff426ec53511487a2"
+source_id = "artifact.william-durandus.rationale-divinorum-officiorum.1612-lyon-tomus-secundus.ia-djvu-ocr-b9b266dd"
+source_fingerprint = "sha256:5be12620687e1829e19de144d3c79009d8b9dce221c126174799a60e3facbb4a"
+locus = "Rationale divinorum officiorum VI, De secunda Dominica Adventus, 1612 Lyon OCR physical lines 1183-1266"
+relationship = "liturgical-commentary"
+disposition = "deferred"
+reason = "Medieval liturgical commentary on this Sunday's Mass, read in tracked uncorrected OCR; it expounds the formulary's chants and prayers, not a bounded Scripture passage, so no Scripture extent is inferred from the antiphons' sources and no canonical edge can be proposed. The OCR carries no checked transcription."
+missing_criteria = ["scripture-extent", "canonical-scripture-edge", "verified-transcription", "passage-record"]
+scripture_extents = []
+
+[[sources]]
+id = "sicard-mitrale-advent-2-introit"
+binding_index = 60
+binding_sha256 = "494e235b9e81009aedc31a650ba8c433b177db1821352e4e08add9c85753e78f"
+source_id = "artifact.sicard-of-cremona.mitrale.latin-migne-pl-213.ia-djvu-ocr-ea9fd813"
+source_fingerprint = "sha256:f7ef227833c6454f7bea588021ba7c000d14f6dc1220746e710f6f3d8a19f761"
+locus = "Mitrale on the Introit of the Second Sunday of Advent, PL 213 OCR physical lines 15184-15212"
+relationship = "liturgical-commentary"
+disposition = "deferred"
+reason = "Medieval liturgical commentary on this Sunday's Mass, read in tracked uncorrected OCR; it expounds the formulary's chants and prayers, not a bounded Scripture passage, so no Scripture extent is inferred from the antiphons' sources and no canonical edge can be proposed. The OCR carries no checked transcription."
+missing_criteria = ["scripture-extent", "canonical-scripture-edge", "verified-transcription", "passage-record"]
+scripture_extents = []
+
+[[sources]]
+id = "berno-libellus-negative"
+binding_index = 61
+binding_sha256 = "5f6c305926a05619a119349a0ddf5e28dfff2f13a53fb426732155e768e1df9a"
+source_id = "artifact.berno-of-reichenau.libellus-de-quibusdam-rebus-ad-missae-officium-pertinentibus.latin-migne-pl-142.ia-djvu-ocr-991758f7"
+source_fingerprint = "sha256:4778aee25531318267265263f4cd2dd69bb05dcae281e5fd650bbf8d6e3433d3"
+locus = "Berno of Reichenau, Libellus, physical lines 85804-85819 and 90310-90330"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Read as context: a weak formulary match to a different Collect and a tonary list naming the antiphon; neither expounds this Mass or any Scripture extent. Not commentary."
+
+[[sources]]
+id = "maas-jesus-christ-chronology"
+binding_index = 62
+binding_sha256 = "f53951208246bc33bf6c7ee7e4a0bf0c36c72b7f1c9a29cf24796a7efe600199"
+source_id = "artifact.catholic-encyclopedia.volume-8.new-york-1910.newadvent-08377a-f81e2c23-article-text"
+source_fingerprint = "sha256:fe5c1682bc9df4a6ffe2e0a61f7ac28267f049a6ffef975b9a78bc795774f656"
+locus = "Catholic Encyclopedia vol. 8, Maas, 'Jesus Christ', physical lines 18-22 and 86-90"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Chronology and harmony source for the narrated-event row; an encyclopedia article, not commentary on the passage."
+
+[[sources]]
+id = "bellarmine-ps-84-9-10-lead"
+binding_index = 63
+binding_sha256 = "71116da7d381319f077170197272de6a50dd4df9f530fd1219cf5c190965be70"
+source_id = "passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-84-verses-9-10"
+locus = "Bellarmine, Explanatio in Psalmos 84:9-10"
+relationship = "lead"
+disposition = "lead"
+reason = "Held in the library and bound as a catalog-only lead; not read at this stage."
+
+[[sources]]
+id = "bellarmine-ps-84-11-12-lead"
+binding_index = 64
+binding_sha256 = "0e9ffd5d09be92cfbf9f2b9a5574a23dfa2b5c1167c7f7ed34de2365b58d16d9"
+source_id = "passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-84-verses-11-12"
+locus = "Bellarmine, Explanatio in Psalmos 84:11-12"
+relationship = "lead"
+disposition = "lead"
+reason = "Held in the library and bound as a catalog-only lead; not read at this stage."
+
+[[sources]]
+id = "bellarmine-ps-84-13-lead"
+binding_index = 65
+binding_sha256 = "63f43d03625cb7bdc8835f083195fc842fe8383a15c9d24e4c9ed59f323c4724"
+source_id = "passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-84-verse-13"
+locus = "Bellarmine, Explanatio in Psalmos 84:13"
+relationship = "lead"
+disposition = "lead"
+reason = "Held in the library and bound as a catalog-only lead; not read at this stage."
+
+[[sources]]
+id = "bellarmine-ps-84-14-lead"
+binding_index = 66
+binding_sha256 = "7b37c0f4666c9cbc7bb925462908bea5a11af5b191dbe976c0338bf3cd28dcb3"
+source_id = "passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-84-verse-14"
+locus = "Bellarmine, Explanatio in Psalmos 84:14"
+relationship = "lead"
+disposition = "lead"
+reason = "Held in the library and bound as a catalog-only lead; not read at this stage."
+
+[[sources]]
+id = "catena-aurea-in-marcum-1-1-lead"
+binding_index = 67
+binding_sha256 = "1682a262c6f55dd410069bc5796dcb1b8a79d3f2c930b7de4e6447289f46f261"
+source_id = "passage.thomas-aquinas.catena-aurea-in-marcum.1842-english-oxford-ccel.01-01-01"
+locus = "Catena aurea in Marcum, Mark 1:1"
+relationship = "lead"
+disposition = "lead"
+reason = "Held in the library and bound as a catalog-only lead; not read at this stage."
+
+[[sources]]
+id = "nova-vulgata-marcum-1"
+binding_index = 68
+binding_sha256 = "5678133f9a7542f9455e6709347291f466465f99023dabdb23e0d13a75de7f19"
+source_id = "artifact.catholic-church.nova-vulgata.vatican-official-web.evangelium-secundum-marcum-46e2598d"
+source_fingerprint = "sha256:a26632972f9dbf0d183f4238d4d8cffb89fd2c2a1df9c32b0c34aa0b9ce585ba"
+locus = "Evangelium secundum Marcum 1:1-15"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Official Nova Vulgata web state, the Lectionary's Latin Bible, bound as a textual control; restricted, identified not retained. Bible text, not commentary. Registered at this stage from the research stage's re-hashed receipt."
+
+[[sources]]
+id = "nova-vulgata-lucam-3"
+binding_index = 69
+binding_sha256 = "071af0d7193310d0f6dacf39f07b3cdc55b30ba30df9819c1042ab6f2a7391f2"
+source_id = "artifact.catholic-church.nova-vulgata.vatican-official-web.evangelium-secundum-lucam-e87c89af"
+source_fingerprint = "sha256:858c73da6f5bf5955bd4d37b71ee5f833d56bec82a5542eca489c4e6fe65fd96"
+locus = "Evangelium secundum Lucam 3:1-9"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Official Nova Vulgata web state, the Lectionary's Latin Bible, bound as a textual control; restricted, identified not retained. Bible text, not commentary. Registered at this stage from the research stage's re-hashed receipt."
+
+[[sources]]
+id = "nova-vulgata-ii-petri"
+binding_index = 70
+binding_sha256 = "e9d0d943a0b7ee42fe03c6e69012c3c43d5f5d038a8fbfcd49c386e216bafaba"
+source_id = "artifact.catholic-church.nova-vulgata.vatican-official-web.epistula-ii-petri-be026c11"
+source_fingerprint = "sha256:cbf743c23e80db2607d0fd224b736bc2bd9e036368c4dd1c4a08597a4c87e54a"
+locus = "Epistula II Petri 1:1-3:18"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Official Nova Vulgata web state, the Lectionary's Latin Bible, bound as a textual control; restricted, identified not retained. Bible text, not commentary. Registered at this stage from the research stage's re-hashed receipt."
+
+[[sources]]
+id = "nova-vulgata-baruch-4-5"
+binding_index = 71
+binding_sha256 = "88524062a214353267831ba2a934d4ad3838ccc11396083618a9aeca2118bf0f"
+source_id = "artifact.catholic-church.nova-vulgata.vatican-official-web.liber-baruch-b09e9ca6"
+source_fingerprint = "sha256:f3bb183613f069c5cbdc759843f3e4abf360cae91ebdcb11fbcb61ad70bfeef3"
+locus = "Liber Baruch 4:30-5:9"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Official Nova Vulgata web state, the Lectionary's Latin Bible, bound as a textual control; restricted, identified not retained. Bible text, not commentary. Registered at this stage from the research stage's re-hashed receipt."
+
+[[sources]]
+id = "usccb-readings-2026-12-06"
+binding_index = 72
+binding_sha256 = "8245e793a2a0b16e4f31002bd096cb01e45bcf26917641f75705c394af244d2d"
+source_id = "artifact.united-states-conference-of-catholic-bishops.daily-readings.2026-11-30-page-for-2026-12-06.lectionary-5-7c08338f"
+source_fingerprint = "sha256:6c4fef49c35662c75e234441eebb9b270886bbde43a19a7989898649151c70aa"
+locus = "USCCB Daily Readings for 6 December 2026 (Lectionary 5), state of 2026-11-30"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Official liturgical book, calendar, law or institutional text bound as an official control; not commentary. The dated U.S. readings page, registered at this stage from the context stage's re-hashed receipt; restricted."
+
+[[sources]]
+id = "book-of-blessings-advent-wreath"
+binding_index = 73
+binding_sha256 = "9f2425f1593615fc062d4910a28f1be31fc730585dbc23ad3b03eb21d15d059b"
+source_id = "artifact.catholic-church.de-benedictionibus.2026-11-30-catholic-culture-1989-us-transcription.advent-wreath-html-86d3bcd2"
+source_fingerprint = "sha256:74cd0a53f05ede2d4b85292525e8111845f5d78f3edde88a54caa7e95fb24058"
+locus = "Book of Blessings, Order for the Blessing of an Advent Wreath, nos. 1509 and 1513 (transcription state of 2026-11-30)"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Ritual text in a third-party transcription, bound as context for the advent-wreath branch; registered at this stage from the context stage's re-hashed receipt. Liturgical text, not commentary."
+
+[[sources]]
+id = "bede-in-epistolas-catholicas-2-pet-3-8-15"
+binding_index = 74
+binding_sha256 = "8a9357e21eee0bbd5b37f582532718e7f47043f315e691181c6954f13a5cba5e"
+source_id = "artifact.jacques-paul-migne.patrologia-latina-volume-93.paris-1862.internet-archive-pdf-40ec766e"
+source_fingerprint = "sha256:4a9a348e0f1a579c3529c5e1e6b43a0f218dcc3413e3d5a34d23ce77eb512684"
+locus = "In epistolas septem catholicas on 2 Peter 3:8-15, PL 93 cols. 81-84 (PDF pp. 45-46)"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "Read by the research stage on page images of the remote PL 93 PDF, fetched whole and re-hashed at registration; carries the second reading (interpretation 3, with his 3:14 also cited in interpretation 1 and his 3:13 in interpretation 2): the day and the thousand years equal with the Creator; the Lord who does not delay; the heavens that pass; the world changed in figure, not substance; the holy vigils of 3:14; the patience that waits ut plures salventur (3:15). The volume's OCR is too poor to carry wording, no page is retained, and the lemma blocks were not bounded as excerpts; Bede makes no separate comment on 3:11-12. Whether any sentence is taken over from an earlier author was not collated. No English translation was found in bounded Internet Archive searches (recorded on the edition)."
+missing_criteria = ["verified-transcription", "tracked-text-controller", "passage-record", "natural-excerpt-boundary"]
+scripture_extents = [{ token = "2Pet", first_chapter = 3, first_verse = 8, last_chapter = 3, last_verse = 15 }]
+
+[[sources]]
+id = "pl93-ocr-locator"
+binding_index = 75
+binding_sha256 = "a63943db88376da0af6f81412560882400bf86c98936996e8e05324545fdf108"
+source_id = "artifact.jacques-paul-migne.patrologia-latina-volume-93.paris-1862.ia-djvu-ocr-36b5deeb"
+source_fingerprint = "sha256:07108ea4c7fe7cab5b816c1efae13a809f27d93df8e17c232ff3d57353f54180"
+locus = "PL 93 OCR, physical line 5487 (cols. 81-84)"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The Internet Archive OCR of the volume, registered and retained at this stage, used only to locate Bede on 2 Peter 3; the page images govern. Locating aid, not commentary."
+
+[[sources]]
+id = "bede-in-epistolas-catholicas-2-pet-3-8-15-segment"
+binding_index = 76
+binding_sha256 = "30754d3317b60b994099bb2be8ebe60920f0f986bf2797af018d19c6676eabe4"
+source_id = "segment.bede.in-epistolas-septem-catholicas.1862-migne-pl-93.pl93-columns-9-130"
+source_fingerprint = "sha256:82b9bee9bcf06b11642288c9c5dce1a924fa408cb8ce38600a82ec54065fb30a"
+locus = "In epistolas septem catholicas on 2 Peter 3:8-15, through segment pl93-columns-9-130 (registered at this stage)"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "The reading of row 'bede-in-epistolas-catholicas-2-pet-3-8-15' bound through the segment this stage registered for Bede's commentary inside PL 93, so that the witness carries Bede's work identity; same criteria outstanding."
+missing_criteria = ["verified-transcription", "tracked-text-controller", "passage-record", "natural-excerpt-boundary"]
+scripture_extents = [{ token = "2Pet", first_chapter = 3, first_verse = 8, last_chapter = 3, last_verse = 15 }]
+
+[[sources]]
+id = "jerome-in-isaiam-30-40-pl24-segment"
+binding_index = 77
+binding_sha256 = "92c273b774073f6f6cb126b2a928a6ce1835b97e24a47374c20747bbcecab57e"
+source_id = "segment.jerome.commentarii-in-isaiam.1865-vallarsi-migne-pl24.pl24-columns-17-704"
+source_fingerprint = "sha256:88df5d772d28159e47c37613d55e8b2d4ff677d8ab9923fc7a2b974054dfe33c"
+locus = "Commentarii in Isaiam IX-XI on Isaiah 30:18-19, 30:26-30 and 40:1-11, through segment pl24-columns-17-704 (registered at this stage)"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "The reading of row 'jerome-in-isaiam-30-40-pl24' bound through the segment this stage registered for Jerome's commentary inside PL 24, so that the witness carries Jerome's work identity; same criteria outstanding."
+missing_criteria = ["verified-transcription", "tracked-text-controller", "passage-record", "natural-excerpt-boundary"]
+scripture_extents = [{ token = "Is", first_chapter = 30, first_verse = 18, last_chapter = 30, last_verse = 19 }, { token = "Is", first_chapter = 30, first_verse = 26, last_chapter = 30, last_verse = 30 }, { token = "Is", first_chapter = 40, first_verse = 1, last_chapter = 40, last_verse = 11 }]

@@ -483,6 +483,43 @@ locator = "as above: the index lists the same work under both of Bede's spelling
 basis = "Same work and evidence as the preceding row; repeated because the index carries it under 'Bede' as well as 'Bede the Venerable' and discover joins on the exact spelling."
 
 [[containers]]
+id = "work.jacques-paul-migne.patrologia-latina-volume-93"
+manifest_sha256 = "2130410cdbf730e4c9a2994dab3aa86efd0a944fe006cbbf542f20b9bd46a488"
+status = "partial"
+basis = "Work description, read off the volume's Elenchus (PDF p. 8, read on the image 2026-11-30): among Bede's genuine exegetical works, the exposition of the seven catholic epistles from col. 9 and the Explanatio Apocalypsis from col. 129; under Dubia et spuria, De sex dierum creatione, the Quaestiones on the Pentateuch, Joshua, Judges, Ruth and Kings, Variae quaestiones, De Psalmorum libro exegesis and shorter pieces, cols. 207-1129. Segment segment.bede.in-epistolas-septem-catholicas.1862-migne-pl-93.pl93-columns-9-130 points into the volume's scan."
+unresolved = "The works the Elenchus prints as Dubia et spuria (cols. 207-1129) are not matched to library records or to the commentary index here; the volume itself disputes their authorship. The Explanatio Apocalypsis constituent's extent was not collated beyond its opening on col. 129."
+
+[[containers.constituents]]
+author = "Bede the Venerable"
+title = "In epistolas septem catholicas"
+work_id = "work.bede.in-epistolas-septem-catholicas"
+whole = true
+locator = "PL 93 cols. 9-130 (PDF pp. 9-69); 2 Peter 3:8-15 at cols. 81-84 (PDF pp. 45-46)"
+basis = "Elenchus (Expositio super Epistolas Catholicas, prologue and the seven epistles from col. 9 to Jude at col. 123) and the page images of the opening on col. 9 and the close of Jude on col. 130, read 2026-11-30; registered segment pl93-columns-9-130."
+
+[[containers.constituents]]
+author = "Bede"
+title = "In epistolas septem catholicas"
+work_id = "work.bede.in-epistolas-septem-catholicas"
+whole = true
+locator = "as above: the index lists the same work under both of Bede's spellings"
+basis = "Same work and evidence as the preceding row; repeated because the index carries it under 'Bede' as well as 'Bede the Venerable' and discover joins on the exact spelling."
+
+[[containers.constituents]]
+author = "Bede the Venerable"
+title = "Expositio Apocalypseos"
+work_id = "work.bede.explanatio-apocalypsis"
+locator = "PL 93 from col. 129 (PDF p. 69)"
+basis = "Elenchus: Explanatio Apocalypsis, col. 129; the page image of PDF p. 69 shows its heading and the Epistola ad Eusebium below the close of Jude. The library record work.bede.explanatio-apocalypsis carries the same title and describes the same three-book commentary; the Elenchus's Ordo rerum divides it into three books. The index names the work 'Expositio Apocalypseos'."
+
+[[containers.constituents]]
+author = "Bede"
+title = "Expositio Apocalypseos"
+work_id = "work.bede.explanatio-apocalypsis"
+locator = "as above: the index lists the same work under both of Bede's spellings"
+basis = "Same work and evidence as the preceding row; repeated because the index carries it under 'Bede' as well as 'Bede the Venerable'."
+
+[[containers]]
 id = "work.jacques-paul-migne.patrologia-latina-volume-105"
 manifest_sha256 = "a631304dc87a19f02378754350604ef7c6036bed9e2ad415362d9e27aa5bd022"
 status = "partial"
@@ -1728,6 +1765,21 @@ work_id = "work.diocese-of-tarbes.mandement-apparition-lourdes-1862"
 whole = true
 locator = "printed pp. 397-409"
 basis = "edition.diocese-of-tarbes.mandement-apparition-lourdes-1862: 'Henri Lasserre, Notre-Dame de Lourdes, Paris: Victor Palme, 1870, pp. 397-409'."
+
+[[containers]]
+id = "work.hyperion-records.cda67351-2-booklet"
+manifest_sha256 = "6b8053510f64448a9d4d172a284ff0c775ed44c0ba0de79fec65d6826b13e526"
+status = "partial"
+basis = "Hyperion CDA67351/2 prints the programme from Yvonne Loriod's first complete performance of the Vingt Regards between Nigel Simeone's account of the occasion and a separate extract from Messiaen's spoken introduction."
+unresolved = "Other quoted material in Simeone's notes has not been inventoried independently."
+
+[[containers.constituents]]
+author = "Olivier Messiaen"
+title = "Vingt Regards sur l’Enfant-Jésus pour piano — programme for the first complete performance"
+work_id = "work.olivier-messiaen.vingt-regards-concert-programme"
+whole = true
+locator = "French pp. 18–19, English pp. 7–8"
+basis = "Both versions in the publisher's booklet (PDF SHA-256 a8b6ce6c20b7e9ef56122ad79aae79d13e3e544ce78718cfda8827e85c2ebf72) include the programme introduction and entries I–XX."
 
 [[containers]]
 id = "work.holy-see.message-of-fatima"

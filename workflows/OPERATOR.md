@@ -545,7 +545,12 @@ relative glob segment such as `gpt-*/CYCLES.md` is not a root path either:
 a slash after `*` is read like a slash after a word character, while
 `/tmp/*/x` and a slash after a space still refuse. This reading was added
 after run `4b0244162b1e2201` reached ACCEPTED, for the glob segments its
-research 0 notes quoted.
+research 0 notes quoted. A bare top-level system directory name such as
+`/home` or `/tmp`, quoted without a subpath in a hygiene report ("no /home or
+/tmp string appears"), names no host detail and is read as prose too; `/home/`,
+`/home/user`, `/tmp/x`, `/tmpfoo` and `/tmp.d` still refuse. This reading was
+added after run `dcd652c81ff32c02` reached ACCEPTED, for its build-artifacts 0
+hygiene validation.
 
 `--redact-user-home` is a fifth, independent opt-in (receipt schema 5). Where a
 retained result string quotes the bare current user home directory token (for

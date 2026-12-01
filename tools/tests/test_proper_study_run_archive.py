@@ -504,6 +504,32 @@ class PublicDerivativeTests(Fixture):
                 self.retained_result(summary=text)
                 self.assertIn("private absolute filesystem path", self.refusal())
 
+    def test_bare_system_root_names_in_results_and_packets_are_not_filesystem_paths(self) -> None:
+        path, _ = self.retained_result(
+            validation={"no_host_paths": "No /home, /tmp or .scratch string appears in any file."},
+            notes=["Searched /usr and /etc for nothing; /var.", "Grep terms: '/home' \"/tmp\"."])
+        packet = self.run_dir / "packets/scope-gate-0000.txt"
+        packet.write_text("STAGE: scope-gate\nPRIOR_FINDINGS: "
+                          + json.dumps([{"problem": "A /home or /tmp string in the leaf."}]) + "\n")
+        self.state["packet_hashes"][0]["hash"] = sha(packet.read_bytes())
+        self.write_json("state.json", self.state)
+        dest = self.archived()
+        self.assertEqual((dest / path.name).read_bytes(), path.read_bytes())
+        self.assertEqual((dest / "packets/scope-gate-0000.txt").read_bytes(), packet.read_bytes())
+
+    def test_system_root_subpaths_and_longer_names_still_refuse(self) -> None:
+        for text in ("Kept in /home/user.",
+                     "Kept in /home/.",
+                     "Kept in /tmp/x.json.",
+                     "Kept in /tmpfoo.",
+                     "Kept in /tmp.d now.",
+                     "Kept in /opt/tool and /home.",
+                     "Searched /home /srv/data."):
+            with self.subTest(text=text):
+                self.build()
+                self.retained_result(summary=text)
+                self.assertIn("private absolute filesystem path", self.refusal())
+
     def test_derivative_still_verifies_original_hash_before_any_replacement(self) -> None:
         path, _ = self.retained_result(notes=f"Inspect {self.root}/research/evidence.md")
         path.write_bytes(path.read_bytes() + b"\n")

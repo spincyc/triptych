@@ -2928,7 +2928,11 @@ def check_chronology_claims_supported(leaf: Path, root: Path,
         # the whole leaf together both rejects a separate research appendix
         # as duplicate cells and lets that appendix hide a missing concise row.
         problems, details = [], []
+        # A typed study declares its editions as they are authored. Research
+        # can return for repair before the homily has an entrypoint.
         for mode in (RESEARCH_EDITION, SYNTHESIS_EDITION, HOMILY_EDITION):
+            if assembly is not None and not assembly.is_file(leaf / ENTRY_FILES[mode][0]):
+                continue
             found, detail = check_chronology_claims_supported(leaf, root, mode, assembly=assembly)
             problems.extend(f"{mode}: {problem}" for problem in found)
             details.append(f"{mode}: {detail}")
