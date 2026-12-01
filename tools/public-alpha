@@ -5780,7 +5780,7 @@ def page_classes(source_relative: str, output_relative: str) -> str:
         kind = "reader"
     elif source_relative == "README.md":
         kind = "home"
-    elif source_relative.startswith("library/"):
+    elif source_relative.startswith("library/") or output_relative.startswith("library/"):
         kind = "catalog"
     else:
         kind = "utility"
@@ -5831,6 +5831,8 @@ def liturgical_section(source_relative: str) -> str | None:
         "library/liturgy.md": "red",
         "library/traditional-latin-mass.md": "red",
         "library/novus-ordo-liturgy.md": "red",
+        PICTORIAL_MANIFEST_RELATIVE.as_posix(): "red",
+        POSTCONCILIAR_PICTORIAL_MANIFEST_RELATIVE.as_posix(): "red",
         "library/history.md": "green",
         "library/biographies.md": "green",
         "library/historical-accounts.md": "green",
@@ -5854,6 +5856,7 @@ def liturgical_section(source_relative: str) -> str | None:
         ("/theology/mariology/", "rose"),
         ("/history/biblical-translations/", "gold"),
         ("/articles/scripture/", "gold"),
+        ("/liturgy/roman-rite/comparative/", "white"),
         ("/liturgy/", "red"),
         ("/biographies/", "green"),
         ("/history/", "green"),
@@ -5978,9 +5981,12 @@ def navigation_state(source_relative: str) -> tuple[str, str, str]:
         return ("", "", ' aria-current="page"')
     if source_relative == "ABOUT.md":
         return ("", ' aria-current="page"', "")
-    if source_relative.startswith(("library/", "web/")):
-        # A shelf or a reading page is reached from the landing page, which is
-        # where the library lives.
+    if source_relative.startswith(("library/", "web/", "print/")) or source_relative in (
+        PICTORIAL_MANIFEST_RELATIVE.as_posix(),
+        POSTCONCILIAR_PICTORIAL_MANIFEST_RELATIVE.as_posix(),
+    ):
+        # A shelf, gallery, or reading/print page is reached from the landing
+        # page, which is where the library lives.
         return (' aria-current="page"', "", "")
     return ("", "", "")
 
@@ -6000,6 +6006,10 @@ def reader_shelf(source_relative: str) -> tuple[str, str] | None:
     shelf = source_reader_shelf(source_relative)
     if shelf is not None:
         return shelf[1], shelf[2]
+    if source_relative == PICTORIAL_MANIFEST_RELATIVE.as_posix():
+        return missal_designator("roman-1962"), "library/traditional-latin-mass.html"
+    if source_relative == POSTCONCILIAR_PICTORIAL_MANIFEST_RELATIVE.as_posix():
+        return missal_designator("postconciliar"), "library/novus-ordo-liturgy.html"
     if not source_relative.startswith(("web/", "print/")):
         return None
     # A missal's shelf is named by the book's designator, resolved only for
@@ -6009,7 +6019,7 @@ def reader_shelf(source_relative: str) -> tuple[str, str] | None:
         ("/liturgy/roman-rite/postconciliar/", "postconciliar", "library/novus-ordo-liturgy.html"),
     )
     routes = (
-        ("/liturgy/roman-rite/comparative/", "Liturgy", "library/liturgy.html"),
+        ("/liturgy/roman-rite/comparative/", "Faith", "library/faith.html"),
         ("/history/catholic-exorcism/", "Catholic Exorcism", "library/catholic-exorcism.html"),
         ("/curriculums/ecclesiastical-latin/", "Ecclesiastical Latin", "library/ecclesiastical-latin.html"),
         ("/biographies/", "Biographies", "library/biographies.html"),
@@ -6094,10 +6104,13 @@ def mark_catalogue_tables(rendered_html: str) -> str:
             "Contents", "Stable lessons and focus",
         }:
             classes.append("catalogue-table-notes")
+        is_handbooks = headers[:1] == ["Season and opening"] and len(headers) >= 4
+        if is_handbooks:
+            classes.append("catalogue-table-handbooks")
         proper_three = headers[-3:] == ["ChatGPT", "Claude", "Gemini"] and any(
-            label in headers for label in ("Sunday", "Celebration"))
+            label in headers for label in ("Sunday", "Celebration", "Guide"))
         proper = proper_three or (headers[-2:] == ["ChatGPT", "Claude"] and any(
-            label in headers for label in ("Sunday", "Celebration")))
+            label in headers for label in ("Sunday", "Celebration", "Guide")))
         if proper:
             classes.append("catalogue-propers")
         if proper_three:
@@ -6114,17 +6127,44 @@ def mark_catalogue_tables(rendered_html: str) -> str:
                 classes.append("catalogue-propers-id-wide")
         if proper and "Cycle" in headers:
             classes.append("catalogue-propers-cycle")
-        return ('<table class="' + " ".join(classes) + '">' + match.group(2)
-                + label_catalogue_cells(match.group(3)))
+        body = label_catalogue_cells(match.group(3))
+        if is_handbooks:
+            body = label_handbook_provider_cells(body, headers)
+        return '<table class="' + " ".join(classes) + '">' + match.group(2) + body
 
     return re.sub(r"(<table>)(\s*<thead>.*?</thead>)(.*?</table>)", mark, rendered_html,
                   flags=re.DOTALL)
 
 
-# A provider cell with no admitted edition says so in words (`Planned`, or a
-# dash); the class sets that status apart from the links beside it.
-CATALOGUE_ABSENT_CELL_RE = re.compile(r"<td([^>]*)>\s*(Planned|—)\s*</td>")
+# A provider cell with no admitted edition says so in words (`Planned`,
+# `Planned with Easter Sunday`, `Unresolved`, or a dash); the class sets that
+# status apart from the links beside it.
+CATALOGUE_ABSENT_CELL_RE = re.compile(
+    r"<td([^>]*)>\s*(Planned(?:\s+with\s+Easter\s+Sunday)?|Unresolved|—)\s*</td>"
+)
 CATALOGUE_CYCLE_LABEL_RE = re.compile(r"(<td>|<br\s*/?>\s*)(Year [ABC]):\s*")
+
+
+def label_handbook_provider_cells(body: str, headers: list[str]) -> str:
+    """Annotate Seasonal Handbooks provider cells so narrow screens stack them with labels."""
+    provider_labels = headers[1:-1]
+
+    def annotate_row(row_match: re.Match) -> str:
+        index = 0
+
+        def annotate_cell(cell_match: re.Match) -> str:
+            nonlocal index
+            current = index
+            index += 1
+            attrs = cell_match.group(1)
+            if 1 <= current <= len(provider_labels) and "data-label=" not in attrs:
+                label = html.escape(provider_labels[current - 1], quote=True)
+                return f'<td{attrs} data-label="{label}">'
+            return cell_match.group(0)
+
+        return re.sub(r"<td([^>]*)>", annotate_cell, row_match.group(0))
+
+    return re.sub(r"<tr\b[^>]*>.*?</tr>", annotate_row, body, flags=re.DOTALL)
 
 
 def label_catalogue_cells(body: str) -> str:
@@ -6927,7 +6967,7 @@ def render_print_page(relative: str, page: dict, preview: bool, authorization: d
     rendered = wrap_in_layout(
         relative, relative, page_classes(relative, relative), page["title"],
         breadcrumb(relative, relative), content, preview, authorization,
-        head_extra=page.get("head_extra", "") + reader_head, body_extra=page.get("body_extra", "") + reader_body,
+        head_extra=reader_head + page.get("head_extra", ""), body_extra=page.get("body_extra", "") + reader_body,
         actions=actions,
     )
     if len(rendered.encode("utf-8")) > PREVIEW_DOCUMENT_LIMIT:
@@ -7302,13 +7342,20 @@ def render_pictorial_gallery(preview: bool, authorization: dict) -> str:
                           f'<h3>{escape(context["name"])} <small>— shown in context</small></h3>'
                           f'<p>{escape(context["definition"])}</p>' + pictorial_definition_notes(context) + '</section>')
         blocks.append('</div></div></details></td></tr>')
+    companion_postconciliar = (
+        ' See also the <a href="postconciliar-sanctuary-picture-dictionary.html">'
+        'Postconciliar Sanctuary Picture Dictionary</a> for the postconciliar Roman Rite.'
+        if (ROOT / POSTCONCILIAR_PICTORIAL_MANIFEST_RELATIVE).is_file()
+        else ''
+    )
     blocks.extend([
         '<tr class="dictionary-empty" hidden><td colspan="4"><p class="dictionary-empty-message">No entries match. Try a shorter search or another grouping.</p></td></tr>',
         '</tbody></table></div>',
         '<details class="gallery-note"><summary>About the illustrations and sources</summary>',
         '<p>This selection covers the checked, illustrated portion of the dictionary. '
         'Drawings are resized independently. The book marker and Communion rail are identified within their illustrated settings. '
-        'Definitions and qualifications follow the cited sources; this is a study reference, not an official liturgical book or local direction.</p>',
+        'Definitions and qualifications follow the cited sources; this is a study reference, not an official liturgical book or local direction.'
+        + companion_postconciliar + '</p>',
         '<p>Project-created content follows the <a href="../license.html">Triptych licensing statement</a>. '
         'Source and third-party material follows the <a href="../third-party.html">third-party material notice</a>; '
         'individual image credits appear with the enlarged drawings.</p></details>',
@@ -7868,13 +7915,17 @@ class LinkParser(HTMLParser):
         self.links: list[str] = []
         self.anchors: list[str] = []
         self.ids: set[str] = set()
+        self.duplicate_ids: list[str] = []
 
     def handle_starttag(self, tag: str, attrs: list[tuple[str, str | None]]) -> None:
         values = dict(attrs)
         if tag == "a" and values.get("href"):
             self.anchors.append(values["href"])
-        if values.get("id"):
-            self.ids.add(values["id"] or "")
+        element_id = values.get("id")
+        if element_id:
+            if element_id in self.ids:
+                self.duplicate_ids.append(element_id)
+            self.ids.add(element_id)
         for attribute in ("href", "src"):
             if values.get(attribute):
                 self.links.append(values[attribute] or "")
@@ -7895,6 +7946,8 @@ def verify_links(output: Path, parse: Callable[[Path], LinkParser] = parsed_html
     output_resolved = output.resolve()
     for path_resolved, (relative, parser) in parsers.items():
         path = Path(path_resolved)
+        for duplicate in sorted(set(getattr(parser, "duplicate_ids", ()))):
+            errors.append(f"{relative}: duplicate HTML id attribute: {duplicate}")
         for href in parser.links:
             parts = urlsplit(href)
             if parts.scheme or parts.netloc or href.startswith("//"):
