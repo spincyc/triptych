@@ -18,6 +18,56 @@ url = "https://archive.org/download/missaleromanum0000unse/missaleromanum0000uns
 edition_label = "Missale Romanum (Tours, 1922), pre-reform Latin witness"
 locus = "After the Mass, transfer of the Blessed Sacrament, stripping the altars and separate De Mandato. Printed pp. 204–207 (PDF pp. 318–321). The entry page shows the processional hymn and opening of the Mandatum."
 
+[[entries]]
+mass = "comm-s-pii-i-papae-martyris"
+form_id = "main"
+language = "la"
+source_id = "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ia-scan-pdf-9873693a"
+url = "https://archive.org/download/missaleromanum0000unse/missaleromanum0000unse.pdf#page=768"
+edition_label = "1922 Tours, Mame altar missal"
+locus = "11 July, St Pius I. The Mass is Statuit, first Mass for one martyr, printed p. 654. (PDF p. 768.)"
+
+[[entries]]
+mass = "comm-s-pii-i-papae-martyris"
+form_id = "main"
+language = "la"
+source_id = "artifact.catholic-church.missale-romanum.unidentified-pre-1955-witness-ia-1947.latin-seven-20261026-philip-remote-pdf"
+url = "https://archive.org/download/missale-romanum-1947/MISSALE%20ROMANUM%201947_text.pdf#page=724"
+edition_label = "Benziger altar missal (approved 1942)"
+locus = "11 July, St Pius I. The dated Mass is Si diligis me of one Supreme Pontiff. The Collect and Secret appear below the referral, printed p. 648. (PDF p. 724.)"
+
+[[entries]]
+mass = "comm-s-pii-i-papae-martyris"
+form_id = "main"
+language = "en"
+source_id = "artifact.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946.ia-google-facsimile-pdf-4573991d"
+url = "https://archive.org/download/the-new-roman-missal/The%20New%20Roman%20Missal%20%281945%29_text.pdf#page=1114"
+edition_label = "Lasance hand missal (1946 printing)"
+locus = "11 July, St Pius I. The printed heading directs the reader to Si diligis me on p. 1302. Printed p. 1104. (PDF p. 1114.)"
+
+# The two editions appoint the same Psalm verse at Rogation and print different words.
+[[entries]]
+mass = "rogation-mass"
+form_id = "main"
+language = "la"
+proper_target = { role = "Alleluia", occurrence = 1 }
+source_id = "artifact.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920.ia-reimpressio-pdf-b676ce5c"
+url = "https://archive.org/download/MissaleRomanum1920/MissaleRomanum1920.pdf#page=478"
+edition_label = "Bonn (c. 1954, reprinted 2004)"
+locus = "Alleluia between James 5 and Luke 11, printed p. 374."
+reading = "Confitémini Dómino, quóniam bonus"
+
+[[entries]]
+mass = "rogation-mass"
+form_id = "main"
+language = "la"
+proper_target = { role = "Alleluia", occurrence = 1 }
+source_id = "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ia-scan-pdf-9873693a"
+url = "https://archive.org/download/missaleromanum0000unse/missaleromanum0000unse.pdf#page=496"
+edition_label = "Tours, Mame (1922)"
+locus = "Alleluia between James 5 and Luke 11, printed p. 382."
+reading = "Confitémini Dómino, quóniam in sǽculum misericórdia ejus."
+
 # Both page images preserve distinct Fourth Sunday Collect readings.
 [[entries]]
 mass = "advent-4"
@@ -41,6 +91,105 @@ edition_label = "Tours, Mame (1922)"
 locus = "Fourth Sunday of Advent, Collect. Printed p. 16, left column (PDF p. 130)."
 reading = "indulgéntia tuæ · Qui vivis."
 
+[[entries]]
+mass = "commemoratione-omnium-fidelium-defunctorum"
+form_id = "first"
+language = "la"
+proper_targets = [{ role = "Collect", occurrence = 1 }]
+source_id = "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ia-scan-pdf-9873693a"
+url = "https://archive.org/download/missaleromanum0000unse/missaleromanum0000unse.pdf#page=1002"
+edition_label = "Tours, Mame (1922)"
+locus = "All Souls, first Mass, Collect, printed p. 124*. The checked transcription contains the twelve source bodies for the three forms (PDF p. 1002)."
+passage_id = "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.all-souls-twelve-source-bodies-checked-2026-10-20"
+
+[[entries]]
+mass = "commemoratione-omnium-fidelium-defunctorum"
+form_id = "first"
+language = "la"
+proper_targets = [{ role = "Tract", occurrence = 1 }, { role = "Sequence", occurrence = 1 }]
+source_id = "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ia-scan-pdf-9873693a"
+url = "https://archive.org/download/missaleromanum0000unse/missaleromanum0000unse.pdf#page=1003"
+edition_label = "Tours, Mame (1922)"
+locus = "All Souls, first Mass, Tract and Sequence, printed p. 125*. The checked transcription contains the twelve source bodies for the three forms (PDF p. 1003)."
+passage_id = "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.all-souls-twelve-source-bodies-checked-2026-10-20"
+
+[[entries]]
+mass = "commemoratione-omnium-fidelium-defunctorum"
+form_id = "first"
+language = "la"
+proper_targets = [{ role = "Offertory", occurrence = 1 }, { role = "Secret", occurrence = 1 }]
+source_id = "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ia-scan-pdf-9873693a"
+url = "https://archive.org/download/missaleromanum0000unse/missaleromanum0000unse.pdf#page=1004"
+edition_label = "Tours, Mame (1922)"
+locus = "All Souls, first Mass, Offertory and Secret, printed p. 126*. The checked transcription contains the twelve source bodies for the three forms (PDF p. 1004)."
+passage_id = "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.all-souls-twelve-source-bodies-checked-2026-10-20"
+
+[[entries]]
+mass = "commemoratione-omnium-fidelium-defunctorum"
+form_id = "first"
+language = "la"
+proper_targets = [{ role = "Postcommunion", occurrence = 1 }]
+source_id = "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ia-scan-pdf-9873693a"
+url = "https://archive.org/download/missaleromanum0000unse/missaleromanum0000unse.pdf#page=1005"
+edition_label = "Tours, Mame (1922)"
+locus = "All Souls, first Mass, Postcommunion, printed p. 127*. The checked transcription contains the twelve source bodies for the three forms (PDF p. 1005)."
+passage_id = "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.all-souls-twelve-source-bodies-checked-2026-10-20"
+
+[[entries]]
+mass = "commemoratione-omnium-fidelium-defunctorum"
+form_id = "second"
+language = "la"
+proper_targets = [{ role = "Collect", occurrence = 1 }, { role = "Secret", occurrence = 1 }, { role = "Postcommunion", occurrence = 1 }]
+source_id = "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ia-scan-pdf-9873693a"
+url = "https://archive.org/download/missaleromanum0000unse/missaleromanum0000unse.pdf#page=1005"
+edition_label = "Tours, Mame (1922)"
+locus = "All Souls, second Mass, Collect, Secret and Postcommunion, printed p. 127*. The checked transcription contains the twelve source bodies for the three forms (PDF p. 1005)."
+passage_id = "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.all-souls-twelve-source-bodies-checked-2026-10-20"
+
+[[entries]]
+mass = "commemoratione-omnium-fidelium-defunctorum"
+form_id = "third"
+language = "la"
+proper_targets = [{ role = "Collect", occurrence = 1 }]
+source_id = "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ia-scan-pdf-9873693a"
+url = "https://archive.org/download/missaleromanum0000unse/missaleromanum0000unse.pdf#page=1005"
+edition_label = "Tours, Mame (1922)"
+locus = "All Souls, third Mass, Collect, printed p. 127*. The checked transcription contains the twelve source bodies for the three forms (PDF p. 1005)."
+passage_id = "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.all-souls-twelve-source-bodies-checked-2026-10-20"
+
+[[entries]]
+mass = "commemoratione-omnium-fidelium-defunctorum"
+form_id = "third"
+language = "la"
+proper_targets = [{ role = "Secret", occurrence = 1 }, { role = "Postcommunion", occurrence = 1 }]
+source_id = "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ia-scan-pdf-9873693a"
+url = "https://archive.org/download/missaleromanum0000unse/missaleromanum0000unse.pdf#page=1006"
+edition_label = "Tours, Mame (1922)"
+locus = "All Souls, third Mass, Secret and Postcommunion, printed p. 128*. The checked transcription contains the twelve source bodies for the three forms (PDF p. 1006)."
+passage_id = "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.all-souls-twelve-source-bodies-checked-2026-10-20"
+
+[[entries]]
+mass = "vigil-nativity-lord"
+form_id = "main"
+language = "la"
+proper_targets = [{ role = "Alleluia", occurrence = 1 }]
+source_id = "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ia-scan-pdf-9873693a"
+url = "https://archive.org/download/missaleromanum0000unse/missaleromanum0000unse.pdf#page=132"
+edition_label = "Tours, Mame (1922)"
+locus = "Christmas Vigil, Sunday Alleluia, Crastina die, printed p. 18, left column (PDF p. 132)."
+passage_id = "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.coldrev-1962-vigil-nativity-alleluia-la"
+
+[[entries]]
+mass = "lent-3-thursday"
+form_id = "main"
+language = "la"
+proper_targets = [{ role = "Introit", occurrence = 1 }]
+source_id = "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ia-scan-pdf-9873693a"
+url = "https://archive.org/download/missaleromanum0000unse/missaleromanum0000unse.pdf#page=237"
+edition_label = "Tours, Mame (1922)"
+locus = "Thursday of the third week of Lent, complete Introit from the checked page of the Mame printing (PDF p. 237)."
+passage_id = "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.english-completion-20261029-temporal4-lent3-thursday-introit"
+
 [[facsimiles]]
 source_id = "artifact.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920.ia-reimpressio-pdf-b676ce5c"
 sha256 = "b676ce5c9598b434ac6b356dd48a49c7e864deb49a45480db1f2a5068738ca1d"
@@ -54,15 +203,20 @@ pages = [
   { mass = "mass-of-the-lords-supper", page = 307, rite_opening = true, locus = "Feria V in Cœna Domini, opening of the Mass, Nos autem gloriari" },
   { mass = "good-friday", page = 315, rite_opening = true, locus = "Feria VI in Parasceve, opening prostration and first lesson (Osee 6, 1–6)" },
   { mass = "easter-vigil", page = 335, rite_opening = true, locus = "Sabbato Sancto, opening rubric and blessing of the new fire" },
+  { mass = "easter-vigil", page = 345, locus = "The twelve prophecies, from the creation in Genesis to the three young men in Daniel. Printed pp. 241–254." },
+  { mass = "easter-vigil", page = 370, locus = "At Mass, the Epistle from Colossians and the Gospel of the Resurrection according to Matthew. Printed p. 266." },
   # Page-image collation, 30 November 2026. The 29 dated identities below
-  # inherit a 1962 pointer to Si diligis in the model. Each first link
+  # had a 1962 pointer to Si diligis in the original model. Each first link
   # follows the actual dated entry in this Bonn impression. A second link
   # is included only where the printed referral identifies its destination.
   # These are consultation links, not executable dates or chant conditions.
   { mass = "comm-s-telesphori-papae-martyris", page = 152, locus = "5 January, Telesphorus. The dated commemoration directs the reader to Sacerdotes Dei, second Mass for one martyr, printed [4]. Printed p. 48." },
   { mass = "comm-s-telesphori-papae-martyris", page = 970, locus = "Sacerdotes Dei, second Mass for one martyr bishop. Printed [4]." },
+  { mass = "comm-s-telesphori-papae-martyris", page = 969, locus = "Opening rule for Epistles and Gospels from the same Common, with its exceptions. Printed [3]." },
+  { mass = "comm-s-telesphori-papae-martyris", page = 975, locus = "Additional Epistles and Gospel for one martyr outside Eastertide. Includes a further Epistle by referral to June 19. Printed [9]." },
   { mass = "comm-s-hygini-papae-martyris", page = 163, locus = "11 January, Hyginus. The dated entry appoints Statuit, first Mass for one martyr, printed [3]. Printed p. 59." },
-  { mass = "comm-s-hygini-papae-martyris", page = 969, locus = "Statuit, first Mass for one martyr bishop. Printed [3]." },
+  { mass = "comm-s-hygini-papae-martyris", page = 969, locus = "Statuit, first Mass for one martyr bishop, and the opening rule for Epistles and Gospels from the same Common with its exceptions. Printed [3]." },
+  { mass = "comm-s-hygini-papae-martyris", page = 975, locus = "Additional Epistles and Gospel for one martyr outside Eastertide. Includes a further Epistle by referral to June 19. Printed [9]." },
   { mass = "s-marcelli-i-papae-martyris", page = 609, locus = "16 January, Marcellus I. The dated formulary opens with the Introit Si diligis me. The heading gives January although the running title says December. Printed p. 505." },
   { mass = "comm-s-lucii-i-papae-martyris", page = 657, locus = "4 March, Lucius I. The separate entry after Casimir appoints Si diligis me with orations supplied at the dated entry. Printed p. 553." },
   { mass = "comm-s-lucii-i-papae-martyris", page = 1022, locus = "Si diligis me, Common of one or more Supreme Pontiffs. The Mass opens at the foot of printed [56]. The orations and seasonal chants follow on [57]." },
@@ -114,4 +268,24 @@ pages = [
   { mass = "comm-s-silvestri-i-papae-confessoris", page = 144, locus = "31 December, Sylvester I. This witness prints a duplex feast with a dated Mass beginning Sacerdotes tui, Domine. Printed p. 40." },
   { mass = "commune-summorum-pontificum", page = 1022, locus = "Si diligis me, Common of one or more Supreme Pontiffs. The Mass opens at the foot of printed [56]. The orations and seasonal chants follow on [57]." },
   { mass = "commune-summorum-pontificum", page = 1023, locus = "Common of Supreme Pontiffs, printed [57]. Two Collects, Epistle and Gradual, with the post-Septuagesima Tract and separate Eastertide Alleluia rubric." },
+  { mass = "s-angelae-mericiae-virginis", page = 732, locus = "31 May, Angela Merici, duplex. The dated Mass refers to Dilexisti from the third Common of Virgins with proper orations and a commemoration of Petronilla. Printed p. 628." },
+  { mass = "s-angelae-mericiae-virginis", page = 733, locus = "Completion of Angela's orations and separate commemoration Mass for Petronilla. Printed p. 629." },
+  { mass = "s-ioannis-mariae-vianney-confessoris", page = 837, locus = "9 August, John Mary Vianney, duplex. Os justi from the first Common of Confessors not Bishops, with his own Collect. The qualifications for private and conventual Mass continue on the facing page. Printed p. 733." },
+  { mass = "s-ioannis-mariae-vianney-confessoris", page = 838, locus = "John Mary Vianney, Romanus and the Vigil of Lawrence. Different prayer series in private and conventual Masses, provisions for the last Gospel, and the separate choral Vigil after None. Printed p. 734." },
+  { mass = "comm-ss-cyriaci-largi-smaragdi-martyrum", page = 836, locus = "8 August, Cyriacus, Largus and Smaragdus, semiduplex. The rubric directs anticipation of the Vigil of Lawrence when this feast is Saturday. Printed p. 732." },
+  { mass = "vigil-saint-lawrence", page = 836, locus = "Lawrence Vigil when 8 August falls on Saturday. Commemoration in nonconventual Mass and the Vigil Gospel. Printed p. 732." },
+  { mass = "vigil-saint-lawrence", page = 838, locus = "9 August, Vigil of Lawrence. Separate appointments for private and conventual Mass and the Vigil formulary beginning Dispersit dedit. Printed p. 734." },
 ]
+
+# Only the exact dated referrals collated in the recension receive these
+# additional Common chant links. Existing dated or more precise links take precedence.
+[facsimiles.common_chant_pages]
+commune-confessoris-pontificis-1 = {page = 987, locus = "Statuit, first Confessor Bishop, seasonal post-Epistle chants across printed [20]-[21]"}
+commune-summorum-pontificum = {page = 1023, locus = "Si diligis me, Common of Supreme Pontiffs, seasonal post-Epistle chants on printed [57]"}
+commune-confessoris-non-pontificis-1 = {page = 993, locus = "Os justi, first Confessor not a Bishop, seasonal post-Epistle chants across printed [26]-[27]"}
+commune-confessoris-non-pontificis-2 = {page = 994, locus = "Justus, second Confessor not a Bishop, seasonal post-Epistle chants on printed [28]"}
+commune-abbatum = {page = 996, locus = "Os justi, Common of Abbots, seasonal post-Epistle chants on printed [30]"}
+commune-virginum-3 = {page = 1002, locus = "Dilexisti, third Common of Virgins, seasonal post-Epistle chants on printed [36]"}
+commune-doctorum-pontificis = {page = 990, locus = "In medio, Common of Doctors, seasonal post-Epistle chants on printed [24], continuing on [25]"}
+commune-unius-martyris-1 = {page = 969, locus = "Statuit, first Common of a martyr, Gradual, regular Alleluia and post-Septuagesima Tract on printed [3]"}
+commune-unius-martyris-2 = {page = 971, locus = "Sacerdotes Dei, second Common of a martyr, Gradual, regular Alleluia and post-Septuagesima Tract on printed [5]"}

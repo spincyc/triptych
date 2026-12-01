@@ -73,12 +73,12 @@ EXAMPLES = {
             "tools/calendar-days day --date 2026-12-25",
             (
                 "2026-12-25",
-                "  postconciliar: christmas, liturgical year 2027",
+                "  Roman Missal, 2002 third typical edition, 2008 emended reprint: christmas, liturgical year 2027",
                 "    Lectionary B / I",
                 "    nativity: The Nativity of the Lord",
                 "    nativity-lord: The Nativity of the Lord",
                 "    unranked: more than one candidate, and no precedence is stated",
-                "  roman-1962: christmastide, liturgical year 2027",
+                "  Roman Missal, 1962 typical edition: christmastide, liturgical year 2027",
                 "    nativitate-domini-octave: In Nativitate Domini, with octave",
                 "... 3 more lines",
             ),
@@ -87,7 +87,7 @@ EXAMPLES = {
             "tools/calendar-days day --date 2026-04-05 --calendar roman-1962",
             (
                 "2026-04-05",
-                "  roman-1962: paschaltide, liturgical year 2026",
+                "  Roman Missal, 1962 typical edition: paschaltide, liturgical year 2026",
                 "    easter-sunday: Easter Sunday",
                 "    s-vincentii-ferrerii-confessoris: S. Vincentii Ferrerii Confessoris",
                 "    unranked: more than one candidate, and no precedence is stated",
@@ -99,9 +99,9 @@ EXAMPLES = {
         Example(
             "tools/calendar-days check --out .scratch/example-days --first 2026 --last 2026",
             (
-                "postconciliar: 754 placements",
-                "roman-1962: 248 placements",
-                "roman-pre-1955: 246 placements",
+                "Roman Missal, 2002 third typical edition, 2008 emended reprint: 754 placements",
+                "Roman Missal, 1962 typical edition: 248 placements",
+                "Roman Missal, 1920 typical edition: 246 placements",
                 "checked against the worked tables in guidance/liturgy/calendar-computation.md",
             ),
         ),
@@ -116,7 +116,7 @@ EXAMPLES = {
         Example(
             "tools/calendar-days coverage --calendar roman-1962 --first 2026 --last 2026",
             (
-                "roman-1962: 2026-2026",
+                "Roman Missal, 1962 typical edition: 2026-2026",
                 "  dates 365: 316 resolve to a mass, 49 to nothing, 123 carry unranked candidates",
                 "  ferial formulary on 242 dates; 0 dates reach no mass at all",
                 "  masses 491: 456 reachable, 8 never placed",
@@ -136,9 +136,9 @@ EXAMPLES = {
         Example(
             "tools/calendar-days check --out .scratch/example-days --first 2026 --last 2026",
             (
-                "postconciliar: 754 placements",
-                "roman-1962: 248 placements",
-                "roman-pre-1955: 246 placements",
+                "Roman Missal, 2002 third typical edition, 2008 emended reprint: 754 placements",
+                "Roman Missal, 1962 typical edition: 248 placements",
+                "Roman Missal, 1920 typical edition: 246 placements",
                 "checked against the worked tables in guidance/liturgy/calendar-computation.md",
             ),
             "read-only first: `check` verifies the same computation `structure` writes out",
@@ -1676,6 +1676,14 @@ def load_calendar(root: Path, name: str) -> dict:
     builder = temporal_base(root, name)
     if builder not in BUILDERS:
         raise ValueError(f"{name}: no temporal cycle is implemented for this calendar")
+    anticipation = raw_document.get("sunday_vigil_anticipation")
+    if anticipation is not None:
+        if (name != "roman-pre-1955" or not isinstance(anticipation, dict)
+                or set(anticipation) != {"mass", "date", "basis"}
+                or anticipation["mass"] != "vigil-saint-lawrence" or anticipation["date"] != "08-09"
+                or masses.get(anticipation["mass"], {}).get("date") != anticipation["date"]
+                or not isinstance(anticipation["basis"], str) or not anticipation["basis"].strip()):
+            raise ValueError(f"{path}: invalid Sunday Vigil anticipation")
     return {
         "calendar": document.get("calendar") or name,
         "directory": name,
@@ -1686,6 +1694,7 @@ def load_calendar(root: Path, name: str) -> dict:
         "edition": document.get("edition"),
         "masses": masses,
         "keys": set(masses),
+        "sunday_vigil_anticipation": anticipation,
         # The effective recension intentionally omits these base masses.  Keep
         # the exact typed departure from the raw source so an inherited year
         # builder can distinguish a sourced suppression from a rule that
@@ -1719,6 +1728,7 @@ def fixed_dates(index: dict, civil_year: int) -> dict[date, list[dict]]:
     """Every mass the calendar pins to a civil date, placed in `civil_year`."""
     out: dict[date, list[dict]] = {}
     bissextile = index["directory"] == "roman-1962" and calendar.isleap(civil_year)
+    anticipation = index.get("sunday_vigil_anticipation") or {}
     for mass in index["masses"].values():
         parts = mass.get("date_parts")
         if not parts:
@@ -1735,9 +1745,9 @@ def fixed_dates(index: dict, civil_year: int) -> dict[date, list[dict]]:
             # is placed and nothing is invented. Every other month-day was
             # rejected when the calendar source was loaded.
             continue
-        # One rule for the whole fixed-date layer, because the rule is the date
-        # the entry is filed under and repeating it per mass would put the
-        # calendar's whole sanctoral into every year's rule table.
+        if mass["key"] == anticipation.get("mass") and when.weekday() == calendar.SUNDAY:
+            when -= timedelta(days=1)
+            rule = anticipation["basis"]
         entry = {"key": mass["key"], "origin": "fixed-date", "rule": rule}
         option = FIXED_TERRITORIAL.get((index["builder"], mass["key"]))
         if option:
@@ -2829,12 +2839,13 @@ def render(payload: object, arguments: argparse.Namespace) -> int:
     if arguments.json or arguments.format == "json":
         print_json(payload)
         return 1 if payload.get("status") == "stale" else 0
+    root = Path(getattr(arguments, "root", DEFAULT_ROOT))
     if "coverage" in payload:
         for row in payload["coverage"]:
-            print(f"{row['calendar']}: {row['span']['first']}-{row['span']['last']}")
+            print(f"{_calendars.missal_name(row['calendar'], root)}: {row['span']['first']}-{row['span']['last']}")
             basis = row["placement_basis"]
             if basis["kind"] == "inherited":
-                print(f"  placement arithmetic inherited from {basis['calendar']}")
+                print(f"  placement arithmetic inherited from {_calendars.missal_name(basis['calendar'], root)}")
             print(
                 f"  dates {row['dates']}: {row['dates_resolved']} resolve to a mass, "
                 f"{row['dates_unresolved']} to nothing, "
@@ -2857,7 +2868,7 @@ def render(payload: object, arguments: argparse.Namespace) -> int:
         print(payload["date"])
         for row in payload["days"]:
             week = f" week {row['week']}" if row.get("week") else ""
-            print(f"  {row['calendar']}: {row['season']}{week}, liturgical year {row['year']}")
+            print(f"  {_calendars.missal_name(row['calendar'], root)}: {row['season']}{week}, liturgical year {row['year']}")
             if row.get("lectionary"):
                 print(f"    Lectionary {row['lectionary']['sunday']} / {row['lectionary']['weekday']}")
             for entry in row["candidates"]:
@@ -2881,7 +2892,7 @@ def render(payload: object, arguments: argparse.Namespace) -> int:
             print(f"  -> {path}")
         return 0
     for name, row in payload["calendars"].items():
-        print(f"{name}: {row['placements']} placements")
+        print(f"{_calendars.missal_name(name, root)}: {row['placements']} placements")
         for key in row["rules_without_a_mass"]:
             print(f"    a rule names {key}, which this calendar does not carry")
     print(f"checked against the worked tables in {GUIDANCE}")

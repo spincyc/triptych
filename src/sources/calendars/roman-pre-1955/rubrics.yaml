@@ -580,6 +580,8 @@ bases:
 # sanctoral -> of other saints (with Apostles etc. not distinguished).
 # ---------------------------------------------------------------------------
 assignment:
+- {basis: row-18-duplex-minus-other, keys: [s-angelae-mericiae-virginis, s-ioannis-mariae-vianney-confessoris], note: 'Bonn c. 1954, PDF 732 and 837, prints Duplex on Angela Merici (31 May) and John Mary Vianney (9 August). Their placement and grade belong to this witness.'}
+- {basis: row-22-semiduplex-other, keys: [comm-ss-cyriaci-largi-smaragdi-martyrum], note: 'Bonn c. 1954, PDF 836, prints Semiduplex for the three martyrs on 8 August. The same opening describes the separate Saturday conditions for the Vigil of Lawrence.'}
 # --- the five masses the pre-1955 calendar states explicitly ---
 - {basis: row-1-triduum, keys: [mass-of-the-lords-supper, good-friday, easter-vigil], note: 'the pre-1955 Triduum services, the highest liturgical days'}
 - {basis: alternative-formulary, keys: [blessing-of-palms], note: 'the pre-1955 blessing of palms is a service of fourteen units the 1962 book does not print; it precedes the Palm Sunday Mass and is not a competitor for the day'}
@@ -727,7 +729,7 @@ saturday_office:
     Saturday. Its Mass exists and may be sung, but any occurring feast
     displaces it, because row 25 sits below every semiduplex feast.
   mass:
-    locus: the pre-1955 Missal, Commune Sanctorum, Missae de S. Maria in sabbato
+    locus: 1920 typical edition, Commune Sanctorum, Missae de S. Maria in sabbato
     why: >-
       The Mass agrees with the Office of the day, and the Office is of Our
       Lady. This Saturday is not a simplex feria but the Office of Our Lady on
@@ -921,7 +923,7 @@ commemoration:
 # ---------------------------------------------------------------------------
 orations:
   what_counts:
-    locus: the pre-1955 Missal, Rubricae generales, De Orationibus
+    locus: 1920 typical edition, Rubricae generales, De Orationibus
     what: >-
       the oration of the Mass being celebrated; the orations of a commemorated
       Office and of any occurring commemoration; other orations the rubrics
@@ -953,28 +955,28 @@ orations:
       General Rubrics VII.7 governs its conclusions. The former 1960-style cap of three could
       silently truncate that series.
   conclusions:
-    locus: the pre-1955 Missal, Rubricae generales, De Orationibus
+    locus: 1920 typical edition, Rubricae generales, De Orationibus
     what: >-
       The Mass's own oration is said under its own conclusion unless another is
       joined to it; commemorations are said under a second conclusion.
   tracked_by:
-  - {slot: Secret, locus: the pre-1955 Missal, De Orationibus, what: 'as many as there were orations at the beginning of Mass'}
-  - {slot: Postcommunion, locus: the pre-1955 Missal, De Orationibus, what: 'the same number and order'}
+  - {slot: Secret, locus: "1920 typical edition, De Orationibus", what: 'as many as there were orations at the beginning of Mass'}
+  - {slot: Postcommunion, locus: "1920 typical edition, De Orationibus", what: 'the same number and order'}
   prayer_over_the_people:
-    locus: the pre-1955 Missal, Rubricae generales, De Orationibus
+    locus: 1920 typical edition, Rubricae generales, De Orationibus
     what: >-
       Added after the last postcommunion in Masses of the ferias of Lent and
       Passiontide, the Sacred Triduum excepted; under its own conclusion; said
       even when three postcommunions have preceded.
     applies_when_winner_basis: [row-20-privileged-feria]
   imposed_prayer:
-    locus: the pre-1955 Missal, Rubricae generales, De Orationibus
+    locus: 1920 typical edition, Rubricae generales, De Orationibus
     applied: false
     what: >-
       The local Ordinary may impose one prayer for a grave and public
       necessity. Whether one is imposed is a fact about a diocese.
   votive_prayer:
-    locus: the pre-1955 Missal, Rubricae generales, De Orationibus
+    locus: 1920 typical edition, Rubricae generales, De Orationibus
     applied: false
     what: >-
       The scoped optional additions described in additional_orations_limit
@@ -986,13 +988,13 @@ orations:
 # ---------------------------------------------------------------------------
 mass_category:
   assumed: the Mass of the Office of the day
-  locus: the pre-1955 Missal, Rubricae generales, De Missa
+  locus: 1920 typical edition, Rubricae generales, De Missa
   not_tested:
-  - {category: festive Mass, locus: the pre-1955 Missal, Rubricae generales}
-  - {category: votive Mass, locus: the pre-1955 Missal, Rubricae generales}
-  - {category: Requiem and funeral Mass, locus: the pre-1955 Missal, Rubricae generales}
-  - {category: ritual and nuptial Mass, locus: the pre-1955 Missal, Rubricae generales}
-  - {category: external solemnity, locus: the pre-1955 Missal, Rubricae generales}
+  - {category: festive Mass, locus: "1920 typical edition, Rubricae generales"}
+  - {category: votive Mass, locus: "1920 typical edition, Rubricae generales"}
+  - {category: Requiem and funeral Mass, locus: "1920 typical edition, Rubricae generales"}
+  - {category: ritual and nuptial Mass, locus: "1920 typical edition, Rubricae generales"}
+  - {category: external solemnity, locus: "1920 typical edition, Rubricae generales"}
   warning: >-
     A day's grade tells you only that a category is not excluded. What admits
     it is a separate fact, and permission is never inferred from rank.
@@ -1141,7 +1143,7 @@ unsettled:
   why: >-
     The Suffragium de omnibus Sanctis, the commemoratio de Cruce, and the
     seasonal orations of Advent, Lent and the Sundays are not modelled here.
-    A page serving pre-1955 from this file shows fewer orations than a
+    A page serving the 1920 typical edition from this file shows fewer orations than a
     pre-1955 hand missal prints.
 
 # ---------------------------------------------------------------------------
@@ -1197,7 +1199,7 @@ worked_cases:
   why: >-
     The Mass of the Lord's Supper, a day of the Sacred Triduum at row 1,
     displaces St Francis of Paola. The Chrism Mass is absent from the
-    pre-1955 Missal, so it is not offered.
+    1920 typical edition, so it is not offered.
   expect:
     winner: mass-of-the-lords-supper
     winner_row: 1

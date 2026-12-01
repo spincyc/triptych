@@ -678,7 +678,7 @@ class TrackedRecensionTest(unittest.TestCase):
     def test_the_pre_1955_recension_states_no_broken_departure(self):
         self.assertEqual(_calendars.recension_problems(self.root, "roman-pre-1955"), [])
 
-    def test_coverage_names_every_domain_and_the_exact_three_body_limit(self):
+    def test_coverage_names_every_domain_and_the_attested_body_limit(self):
         document = _calendars.load_document(self.root, "roman-pre-1955", effective=False)
         coverage = document["recension_coverage"]
         self.assertEqual(coverage["status"], "partial")
@@ -691,23 +691,23 @@ class TrackedRecensionTest(unittest.TestCase):
             {name: domain["state"] for name, domain in coverage["domains"].items()
              if name != "propers"},
             {"calendar": "partial", "precedence": "partial",
-             "commons": "inherited-uncollated", "ordinary": "partial",
+             "commons": "partial", "ordinary": "partial",
              "ceremonies": "structural-only"},
         )
-        self.assertEqual(coverage["domains"]["commons"]["state"], "inherited-uncollated")
+        self.assertIn("nine Commons", coverage["domains"]["commons"]["basis"])
         self.assertEqual(coverage["domains"]["precedence"]["state"], "partial")
         self.assertEqual(coverage["inheritance"]["source_calendar"], "roman-1962")
         self.assertEqual(coverage["inheritance"]["status"], "partial")
         advisory = document["advisory"].lower()
-        self.assertIn("exactly five separately attested latin", advisory)
+        self.assertIn("exactly fourteen separately attested latin", advisory)
         self.assertIn("witness-state-only", advisory)
         self.assertIn("no civil-date authority", advisory)
         self.assertIn("not a complete 1920 corpus", advisory)
         self.assertIn("six holy week departures", advisory)
         self.assertIn("st joseph the worker", advisory)
         self.assertIn("queenship of the blessed virgin mary", advisory)
-        self.assertIn("roman-1962", advisory)
-        self.assertIn("mechanically inherited from roman-1962 and uncollated", advisory)
+        self.assertIn("1962 typical edition", advisory)
+        self.assertIn("mechanically inherited from the 1962 typical edition and uncollated", advisory)
         self.assertIn(
             "implement-criteria-precedence",
             {row["id"] for row in coverage["blockers"]},
@@ -717,7 +717,7 @@ class TrackedRecensionTest(unittest.TestCase):
             ["de-rubricis-simpliciorem-1955", "maxima-redemptionis-1955"],
         )
 
-    def test_only_the_five_reviewed_witness_bodies_have_latin_permission(self):
+    def test_only_the_reviewed_witness_bodies_have_latin_permission(self):
         import _proper_latin as latin
         import _proper_target_overrides as target
         import _missal_coverage as missal_coverage
@@ -740,6 +740,8 @@ class TrackedRecensionTest(unittest.TestCase):
                     for proper in ("Collect", "Secret", "Postcommunion")}
         expected.update(latin.LatinKey("advent-4", "", proper, "", "", 1)
                         for proper in ("Secret", "Postcommunion"))
+        expected.update(latin.LatinKey(f"advent-{n}", "", proper, "", "", 1)
+                        for n in (1, 2, 3) for proper in ("Collect", "Secret", "Postcommunion"))
         self.assertEqual(admitted, expected)
         self.assertGreater(len(decisions), len(admitted))
         for key, decision in decisions:
@@ -819,7 +821,7 @@ class TrackedRecensionTest(unittest.TestCase):
         self.assertEqual(seasonal[at:at + 3], ["palm-sunday", "blessing-of-palms", "holy-monday"])
         self.assertEqual(seasonal.count("blessing-of-palms"), 1)
 
-    def test_holy_week_gaps_are_typed_absences_not_placeholder_propers(self):
+    def test_holy_week_departures_separate_partial_rites_from_the_absent_chrism_mass(self):
         """Structural departures never manufacture an appointed Proper slot."""
         document = _calendars.load_document(self.root, "roman-pre-1955", effective=False)
         holy_week = {
@@ -829,10 +831,15 @@ class TrackedRecensionTest(unittest.TestCase):
         for _, _, mass in _calendars.departures_of(document):
             if mass.get("key") not in holy_week:
                 continue
-            self.assertNotIn("propers", mass, mass.get("key"))
+            absent = mass["key"] == "chrism-mass"
+            if absent:
+                self.assertNotIn("propers", mass)
+            else:
+                self.assertTrue(mass["propers"])
+                self.assertTrue(all(p["source"] == "scripture" and p["verses"] for p in mass["propers"]))
             status = mass.get("text_status")
             self.assertIsInstance(status, dict, mass.get("key"))
-            self.assertEqual(status.get("state"), "unavailable", mass.get("key"))
+            self.assertEqual(status.get("state"), "unavailable" if absent else "partial", mass.get("key"))
             self.assertEqual(
                 status.get("scope"), "missal-formulary", mass.get("key")
             )
@@ -841,6 +848,25 @@ class TrackedRecensionTest(unittest.TestCase):
                 ["witness-gap"],
                 mass.get("key"),
             )
+
+    def test_palm_mass_names_the_separate_native_blessing_and_its_readings(self):
+        edition = "roman-pre-1955"
+        masses = _calendars.mass_index(_calendars.load_document(self.root, edition))
+        relations = _calendars.preceding_services(masses, edition)
+        self.assertEqual(set(relations), {"palm-sunday"})
+        relation = relations["palm-sunday"]
+        self.assertEqual((relation["mass"], relation["form_id"]), ("blessing-of-palms", "main"))
+        self.assertIn("275-282", relation["basis"])
+        service = masses[relation["mass"]]
+        self.assertEqual([r["verses"][0]["book"] for r in service["propers"]], ["Exodus", "Matthew"])
+        self.assertFalse(service.get("date"))
+        for change in ({"mass": "palm-sunday"}, {"mass": "holy-monday"}, {"form_id": "day"}):
+            bad = dict(masses, **{"palm-sunday": dict(masses["palm-sunday"],
+                                  preceding_service=relation | change)})
+            with self.subTest(change=change), self.assertRaisesRegex(ValueError, "preceding_service"):
+                _calendars.preceding_services(bad, edition)
+        self.assertEqual(_calendars.preceding_services(
+            _calendars.mass_index(_calendars.load_document(self.root, "roman-1962")), "roman-1962"), {})
 
     def test_holy_week_departure_stations_are_exact(self):
         document = _calendars.load_document(self.root, "roman-pre-1955", effective=False)

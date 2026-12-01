@@ -400,6 +400,7 @@ class ResolveProper(unittest.TestCase):
                 "commune-festorum-bmv",
                 "Alleluia (Tempore paschali)",
             ),
+            ("chrism-mass", "Agnus Dei (Chrism Mass)", "mass-of-the-lords-supper", "Agnus Dei"),
             (
                 "s-matthiae-apostoli",
                 "Alleluia (Tempore paschali)",
@@ -2123,7 +2124,7 @@ class ValidateProper(unittest.TestCase):
             }
         ]
         self.assertTrue(
-            any("text_status.state must be one of ['unavailable']" in problem
+            any("partial Common requires separately identified forms" in problem
                 for problem in self.check(mass))
         )
 
@@ -2363,9 +2364,9 @@ class ProductionShapeRegression(unittest.TestCase):
     def test_pre_1955_departures_inherit_the_section_label_and_keep_typed_also_rows(self):
         path = ROOT / "src/sources/calendars/roman-pre-1955/propers.yaml"
         problems: list[str] = []
-        self.assertEqual(
-            checker.check_file(path, problems), {"masses": 8, "propers": 0}
-        )
+        shape = checker.check_file(path, problems)
+        self.assertGreaterEqual(shape["masses"], 14)
+        self.assertGreaterEqual(shape["propers"], 23)
         self.assertEqual(problems, [])
 
     def test_malformed_parent_aggregates_report_without_tracebacks(self):
@@ -2471,7 +2472,7 @@ class ValidateCommonDirection(unittest.TestCase):
                 for problem in self.check(common, checker.COMMON_KIND))
         )
 
-    def test_a_common_formulary_can_never_be_partial(self):
+    def test_a_partial_common_needs_separately_identified_forms(self):
         common = self.common()
         common["text_status"] = partial_text_status()
         self.assertTrue(

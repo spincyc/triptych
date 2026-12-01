@@ -844,7 +844,7 @@ Wednesdays, both forms of each Ember Saturday, and Wednesday of the fourth
 week of Lent. Each `[[lesson_frames]]` entry identifies a Mass and form,
 the consecutive Proper occurrences following the Kyrie, the prayer following
 the greeting, and the final reading and chants. The printed locus establishes
-the posture cues and whether the Gloria intervenes. The pre-1955 calendar
+the posture cues and whether the Gloria intervenes. The calendar of the 1920 typical edition
 has its own `withheld_frames` entries at these coordinates.
 
 A fully seated special 1962 Mass can declare `full` with its source basis.
@@ -1061,54 +1061,57 @@ owns the canon. Both run inside `make check` and need PyYAML
 
 | Calendar | Section | Masses | Propers | Masses holding only placeholders |
 | --- | --- | ---: | ---: | ---: |
-| roman-pre-1955 | seasonal | 6 | 0 | 0 |
-| roman-pre-1955 | marian | 1 | 0 | 0 |
-| roman-pre-1955 | sanctoral | 1 | 0 | 0 |
-| roman-1962 | seasonal | 128 | 1440 | 0 |
-| roman-1962 | christological | 8 | 103 | 0 |
-| roman-1962 | marian | 18 | 169 | 0 |
-| roman-1962 | sanctoral | 307 | 1721 | 0 |
-| roman-1962 | common | 30 | 382 | 0 |
-| postconciliar | seasonal | 390 | 2860 | 0 |
-| postconciliar | christological | 7 | 96 | 0 |
-| postconciliar | marian | 14 | 99 | 0 |
-| postconciliar | sanctoral | 201 | 1229 | 0 |
-| postconciliar | common | 7 | 390 | 0 |
-| postconciliar | weekday-orations | 2 | 6 | 0 |
+| Roman Missal, 1920 typical edition | seasonal | 6 | 23 | 0 |
+| Roman Missal, 1920 typical edition | marian | 1 | 0 | 0 |
+| Roman Missal, 1920 typical edition | sanctoral | 7 | 0 | 0 |
+| Roman Missal, 1962 typical edition | seasonal | 128 | 1440 | 0 |
+| Roman Missal, 1962 typical edition | christological | 8 | 103 | 0 |
+| Roman Missal, 1962 typical edition | marian | 18 | 169 | 0 |
+| Roman Missal, 1962 typical edition | sanctoral | 307 | 1721 | 0 |
+| Roman Missal, 1962 typical edition | common | 30 | 382 | 0 |
+| Roman Missal, 2002 third typical edition, 2008 emended reprint | seasonal | 390 | 2860 | 0 |
+| Roman Missal, 2002 third typical edition, 2008 emended reprint | christological | 7 | 96 | 0 |
+| Roman Missal, 2002 third typical edition, 2008 emended reprint | marian | 14 | 99 | 0 |
+| Roman Missal, 2002 third typical edition, 2008 emended reprint | sanctoral | 201 | 1229 | 0 |
+| Roman Missal, 2002 third typical edition, 2008 emended reprint | common | 7 | 390 | 0 |
+| Roman Missal, 2002 third typical edition, 2008 emended reprint | weekday-orations | 2 | 6 | 0 |
 
 | Calendar | Rank | Entries | Celebrations |
 | --- | --- | ---: | ---: |
-| roman-pre-1955 | (no rank) | 6 | 6 |
-| roman-pre-1955 | I | 1 | 1 |
-| roman-pre-1955 | II | 1 | 1 |
-| roman-1962 | (no rank) | 93 | 93 |
-| roman-1962 | Comm. | 104 | 104 |
-| roman-1962 | I | 37 | 37 |
-| roman-1962 | II | 46 | 47 |
-| roman-1962 | III | 211 | 211 |
-| postconciliar | (no rank) | 396 | 394 |
-| postconciliar | All Souls commemoration | 1 | 1 |
-| postconciliar | Feast | 24 | 24 |
-| postconciliar | Memorial | 69 | 69 |
-| postconciliar | Optional memorial | 120 | 120 |
-| postconciliar | Solemnity | 11 | 11 |
+| Roman Missal, 1920 typical edition | (no rank) | 6 | 6 |
+| Roman Missal, 1920 typical edition | Comm. | 3 | 3 |
+| Roman Missal, 1920 typical edition | Duplex | 2 | 2 |
+| Roman Missal, 1920 typical edition | I | 1 | 1 |
+| Roman Missal, 1920 typical edition | II | 1 | 1 |
+| Roman Missal, 1920 typical edition | Semiduplex | 1 | 1 |
+| Roman Missal, 1962 typical edition | (no rank) | 93 | 93 |
+| Roman Missal, 1962 typical edition | Comm. | 104 | 104 |
+| Roman Missal, 1962 typical edition | I | 37 | 37 |
+| Roman Missal, 1962 typical edition | II | 46 | 47 |
+| Roman Missal, 1962 typical edition | III | 211 | 211 |
+| Roman Missal, 2002 third typical edition, 2008 emended reprint | (no rank) | 396 | 394 |
+| Roman Missal, 2002 third typical edition, 2008 emended reprint | All Souls commemoration | 1 | 1 |
+| Roman Missal, 2002 third typical edition, 2008 emended reprint | Feast | 24 | 24 |
+| Roman Missal, 2002 third typical edition, 2008 emended reprint | Memorial | 69 | 69 |
+| Roman Missal, 2002 third typical edition, 2008 emended reprint | Optional memorial | 120 | 120 |
+| Roman Missal, 2002 third typical edition, 2008 emended reprint | Solemnity | 11 | 11 |
 
-| Measure | roman-pre-1955 | roman-1962 | postconciliar |
+| Measure | Roman Missal, 1920 typical edition | Roman Missal, 1962 typical edition | Roman Missal, 2002 third typical edition, 2008 emended reprint |
 | --- | ---: | ---: | ---: |
-| Masses | 8 | 491 | 621 |
-| Propers | 0 | 3815 | 4680 |
+| Masses | 14 | 491 | 621 |
+| Propers | 23 | 3815 | 4680 |
 | — named `Placeholder` | 0 | 0 | 0 |
 | — inside a `forms` block | 0 | 214 | 639 |
 | — carrying a `cycles` mapping | 0 | 0 | 306 |
 | — carrying a `weekday_cycles` mapping | 0 | 0 | 410 |
 | Masses holding only placeholders | 0 | 0 | 0 |
-| Masses taking a formulary from another entry | 0 | 166 | 0 |
+| Masses taking a formulary from another entry | 2 | 166 | 0 |
 | Propers taking their text from another entry | 0 | 109 | 51 |
-| Propers that are not placeholders | 0 | 3815 | 4680 |
-| — of those, scripture-bearing | 0 | 2296 | 3061 |
-| Encoded passages | 0 | 2787 | 4040 |
-| Distinct books cited | 0 | 58 | 73 |
-| Distinct slot names | 0 | 143 | 117 |
+| Propers that are not placeholders | 23 | 3815 | 4680 |
+| — of those, scripture-bearing | 23 | 2296 | 3061 |
+| Encoded passages | 23 | 2787 | 4040 |
+| Distinct books cited | 14 | 58 | 73 |
+| Distinct slot names | 19 | 143 | 117 |
 
 Counted from `src/sources/calendars/*/propers.yaml` and written here by
 `tools/mass-propers census --write`, which is the only thing that writes the

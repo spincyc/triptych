@@ -70,6 +70,7 @@ EDITIONS: dict[str, dict[str, object]] = {
         "psalter": "gallican",
         "psalm_titles": "numbered",
         "artifacts": "catholic-church/vulgata-clementina/editions/ebible-latvuc/artifacts",
+        "verse_aliases_artifact_id": "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-aliases-721524f2",
     },
     "king-james-version": {
         "rank": 40,

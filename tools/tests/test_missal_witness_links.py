@@ -50,7 +50,8 @@ class MissalWitnessLinks(unittest.TestCase):
         calendar = "roman-pre-1955"
         document = producer.load_calendar(self.root, calendar)
         links = producer.missal_witness_links(self.root, calendar, document)
-        keys = {mass["key"] for _, mass in producer.masses_of(document)
+        base = producer.load_calendar(self.root, "roman-1962")
+        keys = {mass["key"] for _, mass in producer.masses_of(base)
                 if (mass.get("takes_from") or {}).get("mass") == "commune-summorum-pontificum"}
         self.assertEqual(len(keys), 29)
         self.assertTrue(all((key, "main") in links for key in keys))
@@ -59,17 +60,20 @@ class MissalWitnessLinks(unittest.TestCase):
             return {int(row["url"].split("#page=")[1]): row["locus"]
                     for row in links[key, "main"]}
 
-        for key, entry, common, name in [
-                ("comm-s-telesphori-papae-martyris", 152, 970, "Sacerdotes Dei"),
-                ("comm-s-hygini-papae-martyris", 163, 969, "Statuit")]:
+        for key, entry, common, chants, name in [
+                ("comm-s-telesphori-papae-martyris", 152, 970, 971, "Sacerdotes Dei"),
+                ("comm-s-hygini-papae-martyris", 163, 969, 969, "Statuit")]:
             witness = pages(key)
-            self.assertEqual(set(witness), {entry, common})
+            self.assertEqual(set(witness), {entry, common, chants, 969, 975})
             self.assertIn(name, witness[entry])
             self.assertIn(name, witness[common])
-        self.assertEqual(set(pages("s-pii-v-papae-confessoris")), {710, 1022})
+            self.assertIn("Epistles and Gospel", witness[975])
+        self.assertEqual(set(pages("s-pii-v-papae-confessoris")), {710, 1022, 1023})
         self.assertIn("Collect", pages("s-pii-v-papae-confessoris")[710])
         ambiguous = pages("comm-s-pii-i-papae-martyris")
-        self.assertEqual(set(ambiguous), {791})
+        self.assertEqual(set(ambiguous), {724, 768, 791, 1114})
+        self.assertIn("Statuit", ambiguous[768])
+        self.assertTrue(all("Si diligis me" in ambiguous[p] for p in (724, 1114)))
         for name in ("Si diligis", "Statuit", "conflict"):
             self.assertIn(name, ambiguous[791])
         self.assertIn("Sacerdotes tui", pages("comm-s-silvestri-i-papae-confessoris")[144])
@@ -113,6 +117,37 @@ class MissalWitnessLinks(unittest.TestCase):
         with self.assertRaises(ValueError):
             self.project({"entries": [original, original]})
 
+
+    def test_related_1962_links_open_an_admitted_standalone_role(self):
+        links = producer.mame_comparison_targets(self.root, "roman-1962")
+        for mass, role in (("commune-dedicationis-ecclesiae", "Gradual"), ("commune-festorum-bmv", "Gradual"),
+                           ("conversione-s-pauli-apostoli", "Alleluia"), ("conversione-s-pauli-apostoli", "Tract"),
+                           ("s-ioachim-patris-beatae-mariae-virginis", "Alleluia")):
+            self.assertNotIn((mass, "main", role, 1), links)
+        _, direct = links["exaltatione-s-crucis", "main", "Communion", 1]
+        self.assertEqual(direct["location"], "proper/roman-1962/exaltatione-s-crucis/009")
+        _, chosen = links["commune-confessoris-pontificis-1", "main", "Alleluia (Tempore paschali)", 1]
+        self.assertEqual(chosen["location"], "proper-choice/roman-1962/commune-confessoris-pontificis-1/main/confessoris-pontificis-1-post-epistle")
+        self.assertTrue(chosen["option"])
+
+    def test_tours_latin_consultations_name_the_exact_source_form_and_role(self):
+        calendar = "roman-pre-1955"
+        document = producer.load_calendar(self.root, calendar)
+        links = producer.missal_witness_links(self.root, calendar, document)
+        roles = {(mass, form, target["role"]): (row["passage_id"].split(".")[-1], row["url"].split("=")[-1])
+                 for (mass, form), items in links.items() for row in items if row.get("passage_id")
+                 for target in row["proper_targets"]}
+        souls = "commemoratione-omnium-fidelium-defunctorum"
+        expected = {(souls, form, role): ("all-souls-twelve-source-bodies-checked-2026-10-20", page)
+                    for form, pages in {
+                        "first": {"Collect": "1002", "Tract": "1003", "Sequence": "1003",
+                                  "Offertory": "1004", "Secret": "1004", "Postcommunion": "1005"},
+                        "second": dict.fromkeys(("Collect", "Secret", "Postcommunion"), "1005"),
+                        "third": {"Collect": "1005", "Secret": "1006", "Postcommunion": "1006"},
+                    }.items() for role, page in pages.items()}
+        expected["vigil-nativity-lord", "main", "Alleluia"] = ("coldrev-1962-vigil-nativity-alleluia-la", "132")
+        expected["lent-3-thursday", "main", "Introit"] = ("english-completion-20261029-temporal4-lent3-thursday-introit", "237")
+        self.assertEqual(roles, expected)
 
     def test_published_prayer_links_require_the_exact_language_role_and_form(self):
         row = {"source_id": "artifact.test", "locus": "Dawn Mass, Collect", "mass": "nativity",

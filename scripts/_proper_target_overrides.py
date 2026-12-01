@@ -22,10 +22,13 @@ BASE = "roman-1962"
 WITNESS_EDITION = "edition.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920"
 WITNESS_ARTIFACT = "artifact.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920.ia-reimpressio-pdf-b676ce5c"
 WITNESS_HASH = "b676ce5c9598b434ac6b356dd48a49c7e864deb49a45480db1f2a5068738ca1d"
+ORATIONS = ("Collect", "Secret", "Postcommunion")
 COHORTS = (
-    (SUFFIX, SCHEMA, "pentecost", ("Collect", "Secret", "Postcommunion")),
-    ("-advent-4" + SUFFIX, "triptych-bonn-advent-4-target-propers/v1", "advent-4",
-     ("Secret", "Postcommunion")),
+    (SUFFIX, SCHEMA, {"pentecost": ORATIONS}),
+    ("-advent-4" + SUFFIX, "triptych-bonn-advent-4-target-propers/v1",
+     {"advent-4": ("Secret", "Postcommunion")}),
+    ("-advent-1-3" + SUFFIX, "triptych-bonn-advent-1-3-target-propers/v1",
+     {"advent-1": ORATIONS, "advent-2": ORATIONS, "advent-3": ORATIONS}),
 )
 COORDINATE = ("mass", "form_id", "proper", "course", "cycle", "occurrence")
 PIN_FIELDS = (*COORDINATE, "base_text_sha256", "text_sha256", "source_id", "target_passage_id", "evidence_sha256")
@@ -150,10 +153,11 @@ def load(root: Path, calendar_root: Path, calendar: str, document: dict,
          sources: dict, *, row_problems, source_problems) -> tuple[list[dict], list[str]]:
     """Return only accepted, fully checked exact body replacements."""
     admitted, problems = [], []
-    for suffix, schema, mass, roles in COHORTS:
+    for suffix, schema, masses in COHORTS:
         path = calendar_root.parent / "inventories" / (calendar + suffix)
         if path.is_file():
-            targets = {(mass, "main", role, "", "", 1) for role in roles}
+            targets = {(mass, "main", role, "", "", 1)
+                       for mass, roles in masses.items() for role in roles}
             rows, errors = load_cohort(root, path, calendar, document, sources, schema, targets,
                                        row_problems=row_problems, source_problems=source_problems)
             admitted.extend(rows)

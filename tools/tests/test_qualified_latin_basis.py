@@ -129,7 +129,7 @@ class QualifiedIntegrationTests(unittest.TestCase):
         cls.sources={key:record.data for key,record in cls.library.records.items()}
         cls.calendar_root=ROOT/"src/sources/calendars"
 
-    def test_three_calendars_and_exact_Bonn_five_are_conserved(self):
+    def test_three_calendars_and_exact_Bonn_owners_are_conserved(self):
         import _proper_latin as L
         import _proper_target_overrides as target
         roman, problems=L.publication_records(self.calendar_root,"roman-1962",registered_sources=self.sources)
@@ -142,7 +142,7 @@ class QualifiedIntegrationTests(unittest.TestCase):
         self.assertEqual(len(child),len(roman))
         expected_overrides, problems=L.target_overrides(self.calendar_root,"roman-pre-1955",registered_sources=self.sources)
         self.assertEqual(problems, [])
-        self.assertEqual(len(expected_overrides),5)
+        self.assertEqual(len(expected_overrides),14)
         bonn={L.LatinKey.from_mapping(row["provenance"]):dict(row["provenance"],_target_context=dict(target.CONTEXT)) for row in expected_overrides}
         self.assertEqual({k:r for k,r in child.items() if r.get("publication_status")=="permitted"},bonn)
         for key,parent in roman.items():

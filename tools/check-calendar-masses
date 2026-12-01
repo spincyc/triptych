@@ -25,6 +25,9 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 from _calendars import (
     APPOINTED_ACROSS,
     COMMON_SETS,
+    DEPARTURE_OVERLAYS,
+    OVERLAY_FIELDS,
+    RECENSION,
     ORDINARY_DISPOSITION,
     REFERENCE_EXCLUDES,
     REFERENCE_FIELDS,
@@ -2798,9 +2801,37 @@ def check_file(path: Path, problems: list[str]) -> dict[str, int]:
     # identity and `restated_identity` holds every companion to it, so a rule
     # keyed on which calendar this is reads the same string every other rule does.
     calendar = str(document.get("calendar") or "")
+    # A recension owns the shape of its departures. Their references land in
+    # the effective calendar, which includes the Commons retained from its base.
+    effective = document
+    if document.get("text_from"):
+        try:
+            effective = load_document(path.parent.parent, calendar)
+        except (ValueError, OSError) as error:
+            problems.append(f"{path}: cannot resolve effective calendar: {error}")
+    replacements = document.get("replaced_chant_groups", [])
+    if isinstance(replacements, list):
+        for i, replacement in enumerate(replacements):
+            if isinstance(replacement, dict):
+                check_proper(f"{path}/replaced_chant_groups[{i}]", replacement.get("proper"), problems,
+                             calendar=calendar)
+    effective_masses = mass_index(effective)
     for index, (section_kind, entry) in enumerate(masses):
         scoped: list[str] = []
-        key = check_entry(entry, index, scoped, section_kind, calendar)
+        checked = entry
+        if document.get("text_from") and entry.get("departure") in (*DEPARTURE_OVERLAYS, "unrecorded"):
+            # Moves and renamings contain only the changed identity. The
+            # retained formulary satisfies the body and placement requirements.
+            # Reject any local body the projection would otherwise ignore.
+            allowed = {*OVERLAY_FIELDS, "departure", "act", "also", "basis", "registry", "kind"}
+            ignored = field_names(set(entry) - allowed)
+            if ignored:
+                scoped.append(f"{entry.get('key')}: {entry['departure']} departure cannot carry "
+                              f"unapplied field(s) {', '.join(ignored)}")
+            inherited = effective_masses.get(entry["key"], {}) if isinstance(entry.get("key"), str) else {}
+            checked = {**inherited, **entry}
+            checked.pop(RECENSION, None)
+        key = check_entry(checked, index, scoped, section_kind, calendar)
         problems.extend(f"{path}: {problem}" for problem in scoped)
         if key:
             keys.append(key)
@@ -2818,7 +2849,7 @@ def check_file(path: Path, problems: list[str]) -> dict[str, int]:
             f"{path}: duplicate registry IDs: {', '.join(duplicate_registries)}"
         )
     problems.extend(
-        f"{path}: {problem}" for problem in common_reference_problems(masses, document=document)
+        f"{path}: {problem}" for problem in common_reference_problems(iter_masses(effective), document=effective)
     )
     # Shape is not landing. `check_entry` proves a reference is well formed;
     # only resolving it proves the mass, form and proper it names exist and
@@ -2826,7 +2857,7 @@ def check_file(path: Path, problems: list[str]) -> dict[str, int]:
     # read that from `resolve_propers`, so neither can drift from the other.
     for _, entry in masses:
         try:
-            _, trouble = resolve_propers(document, entry)
+            _, trouble = resolve_propers(effective, effective_masses.get(entry.get("key"), entry))
         except (AttributeError, KeyError, TypeError, ValueError) as error:
             problems.append(
                 f"{path}: mass {entry.get('key', '<unnamed>')}: cannot resolve "

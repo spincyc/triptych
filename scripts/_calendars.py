@@ -824,6 +824,13 @@ def index_header(root: Path, calendar: str, field: str) -> str | None:
     return header(root / calendar / MASS_INDEX, field)
 
 
+def missal_name(calendar: str, root: Path | None = None) -> str:
+    """The book label for prose and controls. Keys remain available in structured output."""
+    if root is None:
+        root = Path(__file__).resolve().parents[1] / "src" / "sources" / "calendars"
+    return index_header(root, calendar, "edition") or "Missal edition"
+
+
 def partition(root: Path, calendar: str | None = None) -> tuple[list[Path], list[dict], list[str]]:
     """Split a calendar root into mass indexes, companions, and complaints.
 
@@ -1479,6 +1486,52 @@ def _without_inherited_proper_appointments(mass: dict, source_edition: str, targ
     return carried
 
 
+def _replace_recension_chant_groups(document: dict, base_name: str) -> None:
+    """Substitute an earlier book's printed chant for an entire later group."""
+    field = "replaced_chant_groups"
+    if field not in document:
+        return
+    replacements = document[field]
+    if not isinstance(replacements, list) or not replacements:
+        raise ValueError(f"{field} must be a nonempty list")
+    masses = mass_index(document)
+    for row in replacements:
+        if not isinstance(row, dict) or set(row) != {"mass", "source_groups", "source_roles", "proper", "basis"}:
+            raise ValueError(f"{field} requires mass, source_groups, source_roles, proper and basis")
+        if not all(isinstance(row[k], str) and row[k].strip() for k in ("mass", "basis")):
+            raise ValueError(f"{field} needs a named Mass and source basis")
+        mass = masses.get(row["mass"], {})
+        rows = mass.get("propers")
+        if ((mass.get(RECENSION) or {}).get("text_from") != base_name or reference_of(mass)
+                or mass.get("forms") or not isinstance(rows, list)):
+            raise ValueError(f"{field}: {row['mass']} must directly inherit its main form")
+        groups = row["source_groups"]
+        if (not isinstance(groups, list) or not groups or not all(isinstance(g, str) and g for g in groups)
+                or len(set(groups)) != len(groups)):
+            raise ValueError(f"{field}: expected distinct source group identifiers")
+        matched = set()
+        indices = []
+        for index, proper in enumerate(rows):
+            original = getattr(proper, "source_proper", proper)
+            group = (original.get(ORDINARY_DISPOSITION) or {}).get("group")
+            if group in groups:
+                matched.add(group)
+                indices.append(index)
+        if (not indices or matched != set(groups) or indices != list(range(indices[0], indices[-1] + 1))
+                or [rows[i]["name"] for i in indices] != row["source_roles"]
+                or not all(getattr(rows[i], APPOINTMENT_APPLICABILITY, None) for i in indices)):
+            raise ValueError(f"{field}: {row['mass']} must match the complete foreign groups in source order")
+        replacement = row["proper"]
+        if (not isinstance(replacement, dict) or set(replacement) != {"name", "incipit", "source", "verses"}
+                or not all(isinstance(replacement[k], str) and replacement[k].strip() for k in ("name", "incipit"))
+                or replacement["source"] != "scripture" or not isinstance(replacement["verses"], list)
+                or not replacement["verses"]):
+            raise ValueError(f"{field}: expected a named Scripture chant with its incipit and passages")
+        mass["propers"] = rows[:indices[0]] + [dict(replacement, notes=row["basis"])] + rows[indices[-1] + 1:]
+        mass["notes"] = row["basis"]
+        mass[RECENSION] = {**mass[RECENSION], "basis": row["basis"]}
+
+
 def _attest_recension_conditions(document: dict, base_name: str) -> None:
     """Bind a native rubric to an exact inherited row, without attesting its wording."""
     field = "attested_proper_conditions"
@@ -1536,6 +1589,135 @@ def _attest_recension_conditions(document: dict, base_name: str) -> None:
         # _apply_departures allocated the projected form's list. Carry its
         # original wording owner while replacing only the appointment evidence.
         propers[index] = _AppointmentProper(dict(proper, ordinary_disposition=rule), coord, source)
+
+
+def preceding_services(masses: dict, calendar: str) -> dict:
+    """Native references to distinct services preceding a Mass, in the same book."""
+    relations = {}
+    for key, mass in masses.items():
+        if "preceding_service" not in mass:
+            continue
+        row = mass["preceding_service"]
+        if (not isinstance(row, dict) or set(row) != {"mass", "form_id", "label", "basis"}
+                or not all(isinstance(v, str) and v.strip() for v in row.values())
+                or row["form_id"] != "main" or row["mass"] == key):
+            raise ValueError(f"{key}: invalid preceding_service")
+        target = masses.get(row["mass"], {})
+        if (not target or target.get("forms") or "preceding_service" in target
+                or mass.get("season") != target.get("season")
+                or (mass.get("ordinary_frame") or {}).get("applicability") == "none"
+                or (target.get("ordinary_frame") or {}).get("applicability") != "none"
+                or any((member.get(RECENSION) or {}).get("calendar", calendar) != calendar
+                       for member in (mass, target))):
+            raise ValueError(f"{key}: preceding_service must name a separate, native non-Mass service")
+        relations[key] = dict(row)
+    return relations
+
+
+class _AttestedCommonChants(dict):
+    """A dated referral carries its own chant authority, separate from the donor's words."""
+
+    def __init__(self, reference, appointments):
+        super().__init__(reference)
+        self.appointments = appointments
+
+
+def _common_chant_evidence(source: dict, evidence: dict | list) -> bool:
+    """Bind both the displayed citation and the verse range the Scripture reader selects."""
+    if isinstance(evidence, dict):
+        if (set(evidence) != {"refs", "text_sha256"} or source.get("source") not in {"mixed", "composed"}
+                or not source.get("text") or hashlib.sha256(source["text"].encode()).hexdigest() != evidence["text_sha256"]):
+            return False
+        refs = evidence["refs"]
+    else:
+        if source.get("source") != "scripture" or not evidence:
+            return False
+        refs = evidence
+    verses = source.get("verses") or []
+    if not isinstance(refs, list) or [verse.get("ref") for verse in verses] != refs:
+        return False
+    for verse in verses:
+        match = re.fullmatch(r"([A-Za-z ]+) (\d+):(\d+)(?:-(\d+))?", verse["ref"])
+        if not match:
+            return False
+        book, chapter, first, last = match.groups()
+        expected = [{"begin": {"chapter": int(chapter), "verse": int(first)},
+                     "end": {"chapter": int(chapter), "verse": int(last or first)}}]
+        if verse.get("book") != ("Psalms" if book == "Psalm" else book) or verse.get("ranges") != expected:
+            return False
+    return True
+
+
+def _attest_recension_common_chants(document: dict, base_name: str) -> None:
+    field = "attested_common_chants"
+    if field not in document:
+        return
+    inventory = document[field]
+    if not isinstance(inventory, dict) or set(inventory) != {"source_fact", "fact", "roles", "commons"}:
+        raise ValueError(f"{field} requires the source and native facts, roles and Commons")
+    calendar = document["calendar"]
+    masses = mass_index(document)
+    facts = validate_proper_appointment_facts(document[PROPER_APPOINTMENT_FACTS], calendar, masses=masses)
+    roles = inventory["roles"]
+    if (not isinstance(roles, dict) or set(roles) != {"Gradual", "Alleluia", "Tract", "Alleluia (Tempore paschali)"}
+            or not isinstance(inventory["commons"], dict) or not inventory["commons"]):
+        raise ValueError(f"{field} requires four named seasonal chant roles and their Commons")
+    for key, common in inventory["commons"].items():
+        if (not isinstance(common, dict) or set(common) - {"fact"} != {"basis", "verses", "referrals"}
+                or not isinstance(common["basis"], str) or not common["basis"].strip()
+                or not isinstance(common["verses"], dict)
+                or not isinstance(common["referrals"], dict) or not common["referrals"]):
+            raise ValueError(f"{field}: incomplete chant evidence for {key}")
+        fact_id = common.get("fact", inventory["fact"])
+        fact = facts.get(fact_id, {})
+        expected_roles = set(roles)
+        if (fact.get("season_values") or {}).get("paschaltide") is None:
+            expected_roles.discard("Alleluia (Tempore paschali)")
+        if (not fact.get("season_values") or set(common["verses"]) != expected_roles
+                or any(not isinstance(values, list) or not values or not set(values) <= set(fact["values"])
+                       for values in roles.values())):
+            raise ValueError(f"{field} requires complete native seasonal evidence for {key}")
+        for receiver, referral in common["referrals"].items():
+            mass = masses.get(receiver, {})
+            reference = reference_of(mass)
+            if (not isinstance(referral, dict) or set(referral) != {"date", "page"}
+                    or type(referral["page"]) is not int or referral["page"] < 1
+                    or not referral["date"] or mass.get("date") != referral["date"]
+                    or not reference or reference.get("mass") != key or reference.get("form")
+                    or isinstance(reference, _AttestedCommonChants)
+                    or (mass.get(RECENSION) or {}).get("calendar") not in {base_name, calendar}):
+                raise ValueError(f"{field}: unproved dated referral {receiver} to {key}")
+            entries, problems = resolve_propers(document, mass, masses=masses)
+            if problems:
+                raise ValueError(f"{field}: {receiver}: {'; '.join(problems)}")
+            appointments = {}
+            for label, proper, donor in entries:
+                role = proper.get("name")
+                if role not in expected_roles:
+                    continue
+                coord = {"mass": key, "form_id": "main", "proper": role, "occurrence": 1}
+                source = getattr(proper, "source_proper", proper)
+                source_rule = source.get(ORDINARY_DISPOSITION, {})
+                marker = getattr(proper, APPOINTMENT_APPLICABILITY, None) or {}
+                expected = {"fact": inventory["source_fact"], "in": roles[role]}
+                anchor = dict(coord, proper="Alleluia")
+                option = {"Alleluia": "regular", "Tract": "tract", "Alleluia (Tempore paschali)": "paschal"}.get(role)
+                expected_kind = "alternative" if option else "conditional"
+                if (role in appointments or label or not donor or donor.get("mass") != key
+                        or donor.get("form") or donor.get("proper") != role
+                        or marker.get("source_edition") != base_name or marker.get("target_edition") != calendar
+                        or marker.get("basis") != source_rule.get("basis") or source_rule.get("when") != expected
+                        or source_rule.get("kind") != expected_kind or source_rule.get("option") != option
+                        or source_rule.get("anchor") != (anchor if option else None)
+                        or not _common_chant_evidence(source, common["verses"][role])
+                        or getattr(proper, SOURCE_PATH_RELATION, None) or getattr(proper, "appointment_replacement", None)):
+                    raise ValueError(f"{field}: chant evidence differs at {receiver}/{key}/{role}")
+                rule = validate_ordinary_disposition(dict(source_rule, when=dict(expected, fact=fact_id),
+                    basis=f"{common['basis']} Dated referral in the same witness, PDF p. {referral['page']}."))
+                appointments[role] = (coord, rule)
+            if set(appointments) != expected_roles:
+                raise ValueError(f"{field}: incomplete referred chant group at {receiver}")
+            mass[TAKES_FROM] = _AttestedCommonChants(reference, appointments)
 
 
 def _apply_departures(document: dict, base: dict, base_name: str) -> dict:
@@ -1659,7 +1841,9 @@ def _apply_departures(document: dict, base: dict, base_name: str) -> dict:
 
     out = {k: v for k, v in document.items() if k != "sections"}
     out["sections"] = merged
+    _replace_recension_chant_groups(out, base_name)
     _attest_recension_conditions(out, base_name)
+    _attest_recension_common_chants(out, base_name)
     return out
 
 
@@ -2655,6 +2839,16 @@ def resolve_propers(
                 if document.get("calendar") == "roman-1962":
                     source = {**source, "latin_ending": inner["latin_ending"], "citation": inner["citation"]}
             resolved.append((label, taken, source))
+    if not chain and isinstance(reference, _AttestedCommonChants):
+        projected = []
+        for label, proper, donor in resolved:
+            appointment = reference.appointments.get(proper.get("name"))
+            if appointment and donor and donor.get("mass") == reference["mass"]:
+                coord, rule = appointment
+                proper = _AppointmentProper(dict(proper, ordinary_disposition=rule), coord,
+                                            getattr(proper, "source_proper", proper))
+            projected.append((label, proper, donor))
+        resolved = projected
     problems.extend(ordinary_disposition_group_problems(key, resolved))
     problems.extend(_appointment_contract_problems(document, key, resolved, masses=masses))
     problems.extend(_proper_source_path_problems(document, mass, resolved))
