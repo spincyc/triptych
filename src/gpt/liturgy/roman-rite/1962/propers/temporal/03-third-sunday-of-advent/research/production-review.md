@@ -64,3 +64,11 @@ Freshly calculated review inputs matched the accepted research review at iterati
 | Homily (`homily.tex`) | `15de16a11de07e44e555227220897f4c6e4ff7b6ff71f2937c948d97f5fb6933` |
 
 This stage validated the source editions. The packet requested no print export or physical-page inspection.
+
+## Independent source and web reviews, 1 December 2026
+
+The accepted research review (iteration 2) checked the eleven appointments against the 1962 Missal and the historical witnesses. The expansive, concise and homily reviews each passed at iteration 1. The accepted reports retain advisories concerning the older Lasance rank, Bellarmine’s use of “land,” the transition to the Gradual, and the hearers of John’s later testimony and the helper Paul addresses. At publication, the input records for all four reviews and the web review matched fresh calculations, and the five stored result digests matched the workflow record.
+
+The canonical web review passed at iteration 0. It compared the site-rendered article with the authored TeX and checked the source notes, appointed texts, four senses in each interpretation, tables and internal links. Ten external links responded. The Gutenberg link returned a temporary maintenance page. The reviewer inspected article HTML without a browser layout review. A separate conversion from the current sources reproduced the reviewed Markdown byte for byte (SHA-256 `9670501d217b4f64e419551d36cebc5d5efd430dffc607cb49155dfce01e3768`).
+
+The 1962 Sunday catalog links the full study, synthesis and homily. Each has its own source-release decision under the standing public-alpha authorization. The inspection in the web declaration applies to the full study. Both companion readers rely on the converter’s fidelity checks.
