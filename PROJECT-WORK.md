@@ -119,9 +119,8 @@ source does not use those words.
 
 <!-- promised-deliverable: claude-bede-in-marci-locus-pattern-2026-11-30 -->
 
-**Open: the Claude repins are committed and reviewed on the Claude branch; the
-change waits on the GPT and Gemini repins before it can reach `main`.** The
-record `work.bede.in-marci-evangelium-expositio` admitted only Mark 10 loci, so
+**In progress: all sixteen consumers are repinned and reviewed, and the change
+is being published to `main`.** The record `work.bede.in-marci-evangelium-expositio` admitted only Mark 10 loci, so
 no passage on Mark 1:1-8 could be registered. Its `locus_pattern` now admits
 books I-IV, Mark 1-16, verses 1-72 and same-chapter ranges, and still matches
 every existing passage and binding locus. It rejects chapter or verse 0,
@@ -131,17 +130,19 @@ The edit moves the source fingerprint (`sha256:838ec2d9...` to
 `sha256:5faa0658...`) that 16 reviewed bindings pin. With the old record
 restored in memory the fingerprint comes out at exactly the old pin, so the
 locus pattern is the only change.
-- Claude, reviewed and repinned here: 1962 `66`, `67` and `68`; postconciliar
+- Claude, reviewed and repinned 2026-12-01: 1962 `66`, `67` and `68`; postconciliar
   pc-s01 Year B, pc-s02 Year B and pc-s55 Year A.
-- GPT, left to its owner: 1962 `66`, `67` and `68`; pc-s01 Year B, pc-s02
+- GPT, repinned 2026-12-02 on the maintainer's authority: 1962 `66`, `67` and `68`; pc-s01 Year B, pc-s02
   Year B and pc-s55 Year A (two bindings, one through a record under the
   work).
-- Gemini, left to its owner: pc-s01 Year B, pc-s02 Year B (published
+- Gemini, repinned 2026-12-02 on the maintainer's authority: pc-s01 Year B, pc-s02 Year B (published
   2026-11-30, after the first count of 15) and the sacraments study.
 
 The maintainer decided on 2026-11-30 to widen it and have the Claude bindings
-reviewed and repinned, as commits held on the Claude branch until the GPT and
-Gemini owners repin theirs, since `make check-source-graph` is a deploy gate.
+reviewed and repinned. The commits were to stay on the Claude branch until the
+GPT and Gemini owners repinned theirs, since `make check-source-graph` is a
+deploy gate. On 2026-12-02 the maintainer authorized the Claude session to
+repin those as well (below).
 
 The Claude repins on 2026-12-01:
 - A fresh worker reviewed each binding: the bound text, its loci, role and
@@ -159,19 +160,10 @@ The Claude repins on 2026-12-01:
   "lines 4-11" in the pc-s02 note where Bede's comment on Mark 1:1-8 is lines
   4-9, was corrected and the row's digest recomputed.
 
-After the repins:
-- `make check-source-graph` reports exactly the ten GPT and Gemini bindings
-  and no Claude one;
-- the per-leaf `source-dispositions` and `document-types refresh --check`
-  pass;
-- the Claude publication inventory is refreshed, and all three publication
-  inventories validate.
-
-The source-family ledger's `canonical_catalog_snapshot` is stale from the
-work record's edit alone. It is to be accepted with `source-family-migration
-refresh --accept-canonical-catalog` only once the source library validates,
-that is, after the other owners repin. The derived products, release bindings
-and corpus index are likewise refreshed then, before the deploy gates.
+After the Claude repins, `make check-source-graph` reported exactly the ten
+GPT and Gemini bindings, the per-leaf `source-dispositions` and
+`document-types refresh --check` passed, and the Claude publication inventory
+was refreshed.
 
 Left for other owners:
 - **BED-002**, for the Claude 1962 `67` leaf: in row `bede-in-marc-i-4-30-34`
@@ -180,6 +172,40 @@ Left for other owners:
 - **BED-003**, for the f02 All Saints leaf: its Honorius row (`sources[99]`
   against `bindings[65]`) has the same pin that `26381d47c3` left stale, and
   its `source-dispositions` check fails.
+
+On 2026-12-02 the maintainer authorized the Claude session to re-pin the GPT and
+Gemini consumers as well, so that the change could reach `main`. Under
+guidance/staleness.md a cross-provider dependency authorizes inspection only
+until that authority is explicit. The authority covered source-pin metadata
+only:
+- each binding's `source_fingerprint`, with one dated note appended to its
+  context;
+- the pins that depend on it, which are each disposition row's
+  `source_fingerprint` and `binding_sha256`;
+- the GPT and Gemini publication inventories.
+
+How it was done:
+- A fresh worker restored the old work record in memory and reproduced both
+  old pins exactly: `838ec2d9...` for the artifact and `08958b54...` for GPT
+  pc-s55's passage under the work. So the pattern was the only change.
+- It repinned the ten bindings and the ten Bede disposition rows in seven of
+  those leaves.
+- A fresh cold review found the pins, their scope and the reproduction
+  correct. Its one blocking finding was that the source-family ledger still
+  pinned the GPT inventory and six GPT surface snapshots that the inventory
+  refresh had moved. `source-family-migration refresh --accept-canonical-catalog`
+  then moved exactly those pins, the catalog snapshot and the ledger
+  snapshot, and nothing else. The ledger check passes.
+- `make check-source-graph`, `tools/source-library validate`, every touched
+  leaf's `source-dispositions` check and both inventories pass.
+
+Left for the GPT and Gemini owners, since their text is outside that
+authority:
+- Each repinned disposition row still lists its locus-grammar criterion and
+  says the Mark 10 pattern cannot express its locus. The pattern now does.
+- Four bindings' text still describes the Mark 10 restriction: the notes of
+  Gemini pc-s01 `bindings[74]` and pc-s02 `bindings[49]`, and the context of
+  GPT `66` `bindings[15]` and `67` `bindings[16]`.
 
 ## Claude postconciliar Second Sunday of Advent, Year B, 2026-12-06
 
