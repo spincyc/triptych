@@ -37,7 +37,7 @@ if (check === 'read') {
   const text = flat(node);
   assert.ok(text.includes(selected.text), 'the literal prayer remains readable');
   assert.ok(text.includes('early version dated to 1925 by its catalogue'));
-  assert.ok(text.includes('Its prayer translator is unnamed.'));
+  assert.ok(text.includes('Its translator is unnamed, and its wording follows that printing.'));
   assert.equal(text.includes('whole OCR'), false);
   assert.equal(text.includes('whole-OCR'), false);
   assert.equal(text.includes('"method_path"'), false, 'routine research stays closed in Read');
@@ -58,6 +58,33 @@ if (check === 'study') {
     assert.ok(disclosure.querySelectorAll('p').some(p => p.textContent === selected.caution),
       key + ' ' + role + ' retains its complete entry-specific caution');
     assert.ok(flat(node).includes(selected.caution));
+  }
+}
+
+if (check === 'source_link') {
+  const earlier = JSON.parse(fs.readFileSync(productFixturePath(path.join(root,
+    'src/web/data/structure/propers/mass/roman-pre-1955/comm-s-marci-papae-confessoris.json')), 'utf8'));
+  const owner = earlier.mass.propers.find(row => row.name === 'Collect');
+  const published = owner.published_english_source;
+  assert.match(published.url, /#page=1729$/);
+  for (const [orations, textDisplay] of [['en', 'selected'], ['en', 'latin-and-selected'], ['la', 'selected']]) {
+    const node = T.renderProper(owner,
+      {}, null, {orations, textDisplay, translationWitness: witness});
+    const links = node.querySelectorAll('.published-prayer-link');
+    assert.equal(links.length, orations === 'en' ? 1 : 0);
+    if (!links.length) continue;
+    const link = links[0];
+    assert.equal(link.href, published.url);
+    assert.equal(link.textContent, published.edition_label);
+    assert.equal(link.dataset.publishedProper, owner.name);
+    if (textDisplay === 'latin-and-selected') {
+      assert.equal(link.parentNode.getAttribute('data-text-language'), 'en');
+      assert.ok(flat(link.parentNode).includes(T.orationFor(owner, 'en', witness).text));
+      const latin = node.querySelectorAll('.text-side').find(side => side.getAttribute('data-text-language') === 'la');
+      assert.equal(latin.querySelector('.published-prayer-link'), null);
+    } else {
+      assert.equal(link.parentNode, node);
+    }
   }
 }
 
@@ -98,6 +125,9 @@ class LefebvreTranslationPresentationTests(unittest.TestCase):
 
     def test_study_preserves_complete_easter_and_sabina_cautions(self) -> None:
         self.check_contract("study")
+
+    def test_published_source_link_stays_with_its_selected_english_prayer(self) -> None:
+        self.check_contract("source_link")
 
     def test_notices_unclassified_cautions_and_previous_witnesses_stay_visible(self) -> None:
         self.check_contract("boundaries")

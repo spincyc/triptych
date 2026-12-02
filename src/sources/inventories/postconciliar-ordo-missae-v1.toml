@@ -181,6 +181,7 @@ label = "Historical Latin antecedent (Mame, 1922), not the controlling 2008 Miss
 rights = "public-domain"
 caution = "A checked historical printing of the ancient prayer, with source spelling and explicit bounded source selection. It is not an authenticated complete 2008 target witness and is not a text for recitation."
 artifacts = [
+  "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-dismissal-source-lines",
   "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.english-completion-20261030-ordinary-supplices-la",
   "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.english-completion-20261030-ordinary-ecce-la",
   "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-dead-preface-latin-20261112",
@@ -350,7 +351,7 @@ what = "Four elements have public-domain antecedents in the 1861 Cummiskey hand 
 key = "element-spans-mixed-matter"
 label = "This element mixes inherited and changed wording"
 kind = "model-gap"
-what = "Seven elements combine inherited and changed matter inside a boundary whose complete target configuration an older witness cannot express. The Greeting carries four forms, of which the 1861 holds one; Penitential Act I carries an invitation the witness lacks and a Confiteor printed there only by incipit; the Gospel dialogue differs in both announcement and conclusion; the Blessing carries simple, solemn or prayer-over-the-people, and pontifical regimes; and the Dismissal combines ancient Ite missa est with three formulas added in 2008. Inside Eucharistic Prayer I, Communicantes adds Saint Joseph, makes part of its saints list optional, and has proper forms the antecedent lacks; Supplices reads target perferri against antecedent praeferri and makes its older conclusion optional. Each remains text-free until its target-owned and inherited parts can be modelled without silently editing the antecedent. Libera nos is not in this class because its ancient embolism itself differs; the Pax is already split at nn. 127 and 128."
+what = "Several elements combine inherited and changed matter inside a boundary whose complete target configuration an older witness cannot express. The Greeting carries four forms, of which the 1861 holds one; Penitential Act I carries an invitation the witness lacks and a Confiteor printed there only by incipit; the Gospel dialogue differs in both announcement and conclusion; the Blessing carries simple, solemn or prayer-over-the-people, and pontifical regimes. The four dismissals at n. 144 now have separate source dispositions. Inside Eucharistic Prayer I, Communicantes adds Saint Joseph, makes part of its saints list optional, and has proper forms the antecedent lacks; Supplices reads target perferri against antecedent praeferri and makes its older conclusion optional. Each remains text-free until its target-owned and inherited parts can be modelled without silently editing the antecedent. Libera nos is not in this class because its ancient embolism itself differs; the Pax is already split at nn. 127 and 128."
 
 [[absences]]
 key = "not-a-text"
@@ -2462,13 +2463,99 @@ absent_english = "approved-english-publication-restriction"
 key = "dimissio"
 kind = "dialogue"
 speaker = "all"
-name = "The Dismissal"
+name = "The dismissal (first formula)"
 latin_incipit = "Ite, missa est"
 missal_number = "n. 144"
-absent_latin = "element-spans-mixed-matter"
-note = "The 2008 emended reprint added three alternative formulas to Ite, missa est."
+alternatives = [{ group = "dismissal-form", option = "dismissal-mass-ended" }]
+conditions = [{ kind = "unappointed", variable = "dismissal", basis = "Ordo Missae n. 144 applies where the formulary does not appoint its own dismissal." }]
+note = "First printed formula. The historical Missals print this entire dialogue."
+turns_basis = "Ordo Missae n. 144 (registered 2002 PDF p. 370) assigns the dismissal to the deacon or priest and the answer to the people. Notitiae 44 (2008), p. 372, inserts the three alternatives before the same response; the CBCEW comparison p. 12 also prints one response after all four. The historical P. cue is source typography."
+latin_turns = [{ key = "dismissal", seq = [1], speaker = "deacon-or-priest" }, { key = "response", seq = [3], speaker = "all", dialogue_role = "response", printed_marker = "R." }]
+english_turns = [{ key = "dismissal", seq = [1], speaker = "deacon-or-priest", printed_marker = "P." }, { key = "response", seq = [3], speaker = "all", dialogue_role = "response", printed_marker = "R." }]
+
+[sections.elements.latin]
+witness = "edition.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam"
+artifact = "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-dismissal-source-lines"
+elements = ["ite-missa-est", "deo-gratias"]
+column = "latin"
+relation = "antecedent"
+collation = "collated"
+target_wording = "word-exact"
+collation_finding = "Mame 1922, printed p. 352. Both lines agree with Ordo Missae n. 144. Compared on 2026-11-30 with the registered 2002 secondary PDF p. 370 and Notitiae 44 (2008), p. 372, n. 144. Spoken words agree, allowing stress accents, punctuation and historical cue signs."
+reading_note = "Mame 1922, printed p. 352. Both lines agree with Ordo Missae n. 144."
+note = "Mame 1922, printed p. 352. Both lines agree with Ordo Missae n. 144."
+
+[sections.elements.english]
+witness = "edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946"
+artifact = "artifact.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946.ordinary-dismissal-source-lines"
+elements = ["ite-missa-est", "deo-gratias"]
+column = "english"
+relation = "antecedent"
+collation = "uncollated"
+reading_note = "Lasance 1946, printed p. 793. Historical English for the first dismissal and response. The approved English is available at the linked CBCEW comparison, p. 12."
+note = "Lasance 1946, printed p. 793. Historical English for the first dismissal and response. The approved English is available at the linked CBCEW comparison, p. 12."
+
+[[sections.elements]]
+key = "dimissio-evangelium"
+kind = "dialogue"
+speaker = "all"
+name = "The dismissal (proclamation of the Gospel)"
+latin_incipit = "Ite"
+missal_number = "n. 144"
+alternatives = [{ group = "dismissal-form", option = "dismissal-gospel" }]
+conditions = [{ kind = "unappointed", variable = "dismissal", basis = "Ordo Missae n. 144 applies where the formulary does not appoint its own dismissal." }]
+absent_latin = "editio-typica-new-matter"
 absent_english = "approved-english-publication-restriction"
-conditions = [{ kind = "unappointed", variable = "dismissal", basis = "The generic dismissal element stands where no formulary appointment names the day's dismissal; an appointed dismissal stands in its place at dimissio-appointed." }]
+note = "The 2008 Variationes, printed p. 372, add this alternative. The linked CBCEW comparison at p. 12 gives the parallel Latin and approved English."
+
+[[sections.elements]]
+key = "dimissio-glorificando"
+kind = "dialogue"
+speaker = "all"
+name = "The dismissal (glorifying the Lord by one’s life)"
+latin_incipit = "Ite"
+missal_number = "n. 144"
+alternatives = [{ group = "dismissal-form", option = "dismissal-glorifying" }]
+conditions = [{ kind = "unappointed", variable = "dismissal", basis = "Ordo Missae n. 144 applies where the formulary does not appoint its own dismissal." }]
+absent_latin = "editio-typica-new-matter"
+absent_english = "approved-english-publication-restriction"
+note = "The 2008 Variationes, printed p. 372, add this alternative. The linked CBCEW comparison at p. 12 gives the parallel Latin and approved English."
+
+[[sections.elements]]
+key = "dimissio-in-pace"
+kind = "dialogue"
+speaker = "all"
+name = "The dismissal (short peace formula)"
+latin_incipit = "Ite in pace"
+missal_number = "n. 144"
+alternatives = [{ group = "dismissal-form", option = "dismissal-peace" }]
+conditions = [{ kind = "unappointed", variable = "dismissal", basis = "Ordo Missae n. 144 applies where the formulary does not appoint its own dismissal." }]
+note = "Fourth printed formula. The historical sources supply its opening words in James 2:16 and the response in their Ordinary. The dismissal appointment comes from the 2008 Variationes."
+turns_basis = "Ordo Missae n. 144 (registered 2002 PDF p. 370) assigns the dismissal to the deacon or priest and the answer to the people. Notitiae 44 (2008), p. 372, inserts the three alternatives before the same response; the CBCEW comparison p. 12 also prints one response after all four. The historical P. cue is source typography."
+latin_turns = [{ key = "dismissal", seq = [2], speaker = "deacon-or-priest" }, { key = "response", seq = [3], speaker = "all", dialogue_role = "response", printed_marker = "R." }]
+english_turns = [{ key = "dismissal", seq = [2], speaker = "deacon-or-priest" }, { key = "response", seq = [3], speaker = "all", dialogue_role = "response", printed_marker = "R." }]
+
+[sections.elements.latin]
+witness = "edition.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam"
+artifact = "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-dismissal-source-lines"
+elements = ["ite-in-pace", "deo-gratias"]
+column = "latin"
+relation = "antecedent"
+collation = "collated"
+target_wording = "word-exact"
+collation_finding = "Mame 1922, James 2:16 on p. 740 and the dismissal response on p. 352. The 2008 Variationes appoint the three biblical words as a complete dismissal. Compared on 2026-11-30 with the registered 2002 secondary PDF p. 370 and Notitiae 44 (2008), p. 372, n. 144. Spoken words agree, allowing stress accents, punctuation and historical cue signs."
+reading_note = "Mame 1922, James 2:16 on p. 740 and the dismissal response on p. 352. The 2008 Variationes appoint the three biblical words as a complete dismissal."
+note = "Mame 1922, James 2:16 on p. 740 and the dismissal response on p. 352. The 2008 Variationes appoint the three biblical words as a complete dismissal."
+
+[sections.elements.english]
+witness = "edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946"
+artifact = "artifact.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946.ordinary-dismissal-source-lines"
+elements = ["ite-in-pace", "deo-gratias"]
+column = "english"
+relation = "antecedent"
+collation = "uncollated"
+reading_note = "Historical study selection from Lasance 1946. The three words from James 2:16 on p. 1245 and the response on p. 793 come from separate passages. The approved English is available at the linked CBCEW comparison, p. 12."
+note = "Historical study selection from Lasance 1946. The three words from James 2:16 on p. 1245 and the response on p. 793 come from separate passages. The approved English is available at the linked CBCEW comparison, p. 12."
 
 [[sections.elements]]
 key = "dimissio-appointed"
@@ -2753,8 +2840,8 @@ id = "edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-
 lang = "en"
 label = "Historical English (Lasance, 1946 printing of the 1945 revision), not approved postconciliar Missal English"
 rights = "public-domain"
-caution = "Historical human English of the paschal dismissal, facing Latin word-identical with the 2002 Missal's. Not an approved translation and not for recitation; the old book's ceremonial context is not transferred."
-artifacts = ["artifact.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946.dimissio-paschalis-en-20261114"]
+caution = "Historical English of the paschal and ordinary dismissals. The short peace option joins separately located biblical and Ordinary words. Not an approved translation and not for recitation; the old book's ceremonial context is not transferred."
+artifacts = ["artifact.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946.dimissio-paschalis-en-20261114", "artifact.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946.ordinary-dismissal-source-lines"]
 
 [[witnesses]]
 id = "edition.triptych.postconciliar-ordinary-fraction-perceptio-study-english-20261114.study-english-20261114"
@@ -2813,6 +2900,17 @@ label = "Triptych study English of the appointed Saint Joseph Prefaces (not appr
 rights = "project-created"
 caution = "Original AI-authored project study English over the 1922 Mame Latin Preface of Saint Joseph with the March 19 solemnity and May 1 commemoration occasion nouns. Not approved 2011 liturgical English and not for recitation."
 artifacts = ["artifact.triptych.postconciliar-coldrev-2026-11-25-prefaces.2026-11-25-joseph-prefaces-study-en.coldrev-pc-joseph-prefaces-study-en-d3ae8e17"]
+
+[[variants]]
+group = "dismissal-form"
+name = "Dismissal formula"
+what = "Ordo Missae n. 144 gives one dismissal followed by the people's response. Notitiae 44 (2008), p. 372, records three additional formulas in this order. The display defaults to the first printed option. An appointed paschal dismissal has its own formulas."
+options = [
+  { id = "dismissal-mass-ended", name = "First formula", default = true },
+  { id = "dismissal-gospel", name = "Proclamation of the Gospel", default = false },
+  { id = "dismissal-glorifying", name = "Glorifying the Lord by one’s life", default = false },
+  { id = "dismissal-peace", name = "Short peace formula", default = false },
+]
 
 [[ordinary_witness_links]]
 source_id = "artifact.catholic-church.missale-romanum.2011-english-cbcew-excerpts.ep1-a4-pdf"
@@ -2996,6 +3094,9 @@ languages = ["la", "en"]
 elements = [
   "ritus-conclusionis/benedictio",
   "ritus-conclusionis/dimissio",
+  "ritus-conclusionis/dimissio-evangelium",
+  "ritus-conclusionis/dimissio-glorificando",
+  "ritus-conclusionis/dimissio-in-pace",
 ]
 
 [[ordinary_witness_links]]
@@ -3236,6 +3337,9 @@ edition_label = "U.S. English Roman eMissal, Australian Liturgy (2021)"
 languages = ["en"]
 elements = [
   "ritus-conclusionis/dimissio",
+  "ritus-conclusionis/dimissio-evangelium",
+  "ritus-conclusionis/dimissio-glorificando",
+  "ritus-conclusionis/dimissio-in-pace",
   "ritus-conclusionis/dimissio-appointed",
   "ritus-conclusionis/recessus",
 ]

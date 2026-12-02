@@ -1855,6 +1855,27 @@ window.Triptych = (function () {
     return parts.join(' ');
   }
 
+  /** Show the full or compact designator supplied by the source registry. */
+  function missalLabel(row, compact) {
+    if (!row || typeof row !== 'object') return 'Missal edition';
+    const short = row.edition_short || row.short;
+    const label = row.label !== (row.id || row.calendar) ? row.label : null;
+    return (compact ? short || row.edition : row.edition || short) || label || 'Missal edition';
+  }
+
+  function sourceComparisonHash(comparison, bible) {
+    const params = new URLSearchParams({missal: comparison.calendar, type: comparison.kind, mass: comparison.mass,
+      orations: 'la', mode: 'read', ordinary: '0', location: comparison.location});
+    if (bible) params.set('bible', bible);
+    if (comparison.form_id !== 'main') params.set('form', comparison.form_id);
+    if (comparison.option) params.set('proper-choices', JSON.stringify({[comparison.location]: comparison.option}));
+    return params.toString();
+  }
+
+  function historicalPassageHash(witness) {
+    return new URLSearchParams({edition: witness.edition_id, passage: witness.passage_id}).toString();
+  }
+
   /** A source link belongs to the exact selected form, even on a calendar with several rites that day. */
   function missalWitnessLinks(mass, formId) {
     if (!mass) return [];
@@ -2831,6 +2852,10 @@ window.Triptych = (function () {
   /** "English translation unavailable: not publishable here (…)." */
   function absenceClause(owner, lang, scope) {
     const availability = typedAvailability(owner, lang);
+    if (lang === SOURCE_LANGUAGE && availability === 'unresolved' &&
+        (owner.historical_sources || []).some(witness => witness.text)) {
+      return {lang, availability, text: 'The target printing’s Latin wording remains unverified for local display.'};
+    }
     const subject = lang === SOURCE_LANGUAGE ? 'Latin text' : languageName(lang) + ' translation';
     return {
       lang: lang,
@@ -3221,7 +3246,7 @@ window.Triptych = (function () {
           owner.latin.provenance && owner.latin.provenance.status === 'collated' &&
           owner.latin.provenance.relationship === 'editorial-projection-exact-to-target') {
         const note = el('p', 'composed-note unit-witness-context',
-          context.label + ' · checked witness wording; no date-specific pre-1955 attribution is established.');
+          context.label + ' · checked witness wording; its use on this civil date is unverified.');
         note.lang = 'en';
         note.setAttribute('data-target-witness-context', context.scope);
         container.appendChild(note);
@@ -3304,7 +3329,7 @@ window.Triptych = (function () {
     },
     'edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925': {
       label: 'Daily Missal with Vespers (Saint André/Lohmann; early version dated to 1925 by its catalogue)',
-      qualification: 'Historical translation; not official 1962 or modern postconciliar English. Its prayer translator is unnamed. Wording and recension may differ from the selected Missal.'
+      qualification: 'Historical English from the Saint Andrew hand missal. Its translator is unnamed, and its wording follows that printing.'
     },
     'edition.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861': {
       label: 'The Roman Missal for the Laity (Cummiskey, 1861)',
@@ -3543,6 +3568,12 @@ window.Triptych = (function () {
     return result;
   }
 
+  function publishedProperLink(proper) {
+    const source = publishedPrayerLink(proper.published_english_source, true);
+    source.dataset.publishedProper = proper.name;
+    return source;
+  }
+
   function renderQuotedOrationState(container, owner, held, scope, parentSource) {
     const asked = held.orations || SOURCE_LANGUAGE;
     if (held.textDisplay !== 'latin-and-selected' || asked === SOURCE_LANGUAGE) {
@@ -3591,6 +3622,9 @@ window.Triptych = (function () {
     const result = renderSingleOrationState(selectedSide, owner,
       Object.assign({}, held, { separateOriginal: true }), scope, parentSource);
     orationCredits(selectedSide, result);
+    if (asked === 'en' && owner.published_english_source) {
+      selectedSide.appendChild(publishedProperLink(owner));
+    }
     pair.appendChild(originalSide);
     pair.appendChild(selectedSide);
     container.appendChild(pair);
@@ -3716,8 +3750,9 @@ window.Triptych = (function () {
       note.appendChild(document.createTextNode(frameNote.text));
       if (frameNote.url) {
         note.appendChild(document.createTextNode(' '));
-        const link = el('a', 'missal-rite-source', '1962 facsimile');
+        const link = el('a', 'missal-rite-source', 'View the printed page');
         link.href = frameNote.url;
+        if (consultation) link.title = consultation.edition_label + ' · ' + consultation.locus;
         note.appendChild(link);
       }
       section.appendChild(note);
@@ -3785,10 +3820,64 @@ window.Triptych = (function () {
       );
     }
 
-    if (held.orations === 'en' && proper.published_english_source) {
-      const source = publishedPrayerLink(proper.published_english_source, true);
-      source.dataset.publishedProper = proper.name;
-      section.appendChild(source);
+    if (held.orations === 'en' && proper.published_english_source &&
+        (!hasOrationState || held.textDisplay !== 'latin-and-selected')) {
+      section.appendChild(publishedProperLink(proper));
+    }
+    if (held.orations === 'la' || held.textDisplay === 'latin-and-selected') {
+      const latinSide = section.querySelector('[data-text-language="la"]') || section;
+      for (const witness of proper.historical_sources || []) {
+        if (!witness.text) continue;
+        const quote = el('div', 'historical-prayer');
+        quote.dataset.historicalPrayer = proper.name;
+        quote.appendChild(el('p', 'composed-note', 'Historical Latin · ' + witness.edition_label));
+        const body = el('p', 'composed', witness.text);
+        body.lang = 'la';
+        quote.appendChild(body);
+        latinSide.appendChild(quote);
+      }
+    }
+    if ((proper.historical_sources || []).length || proper.source_comparison) {
+      const note = el('details', 'witness-readings');
+      note.dataset.historicalSources = proper.name;
+      note.appendChild(el('summary', null, 'Consult other Latin witnesses'));
+      for (const witness of proper.historical_sources || []) {
+        const paragraph = el('p', 'composed-note');
+        const text = el('a', null, 'Read the Latin · ' + witness.edition_label);
+        text.href = '../sources/index.html' + window.location.search + '#' + historicalPassageHash(witness);
+        const scan = el('a', null, 'View the printed page');
+        scan.href = witness.url;
+        scan.title = witness.locus;
+        paragraph.append(text, document.createTextNode(' · '), scan);
+        note.appendChild(paragraph);
+      }
+      if (proper.source_comparison) {
+        const comparison = proper.source_comparison;
+        const link = el('a', null, 'Compare the ' + comparison.proper + ' in the ' + comparison.edition_short);
+        link.href = 'index.html' + window.location.search + '#' + sourceComparisonHash(comparison, bible && bible.id);
+        const paragraph = el('p', 'composed-note');
+        paragraph.appendChild(link);
+        note.appendChild(paragraph);
+      }
+      section.appendChild(note);
+    }
+    if ((proper.witness_readings || []).length) {
+      const note = el('details', 'witness-readings');
+      note.open = held.orations === 'la' || held.textDisplay === 'latin-and-selected';
+      note.appendChild(el('summary', null, 'Compare two Latin witnesses'));
+      const list = el('ul');
+      proper.witness_readings.forEach(function (witness) {
+        const item = el('li');
+        const link = el('a', null, witness.edition_label);
+        link.href = witness.url;
+        link.title = witness.locus;
+        const reading = el('span', null, witness.reading);
+        reading.lang = 'la';
+        item.append(link, document.createTextNode(' · '), reading);
+        list.appendChild(item);
+      });
+      note.appendChild(list);
+      section.appendChild(note);
     }
     if (proper.published_latin_source && (held.orations === 'la' || held.textDisplay === 'latin-and-selected')) {
       const witness = proper.published_latin_source;
@@ -4113,6 +4202,9 @@ window.Triptych = (function () {
     executionWitnesses: executionWitnesses,
     coverageSummaryText: coverageSummaryText,
     coverageNoticeText: coverageNoticeText,
+    missalLabel: missalLabel,
+    sourceComparisonHash: sourceComparisonHash,
+    historicalPassageHash: historicalPassageHash,
     missalWitnessLinks: missalWitnessLinks,
     prayerWitness: prayerWitness,
     publishedPrayerLink: publishedPrayerLink,

@@ -147,6 +147,8 @@ class MissalSource(Reading):
         self.url = link["url"]
         self.source_id = link.get("source_id") or ""
         ink = Ink().line(title, "bold").line(witness_label(link)).line(link["locus"])
+        if link.get("reading"):
+            ink.line(link["reading"], "italic")
         if passage is not None:
             if common:
                 ink.line(common["label"] + " · " + common["qualification"], "bold")
@@ -503,14 +505,14 @@ class Pick(ModalScreen[str | None]):
             if self.hint:
                 yield Static(self.hint)
             items = []
-            for index, (_, label) in enumerate(self.options):
+            for index, (value, label) in enumerate(self.options):
                 if index in self.sections:
                     header = Ink()
                     if index > 0:
                         header("─ ", "$rule")
                     header(self.sections[index], "bold $primary")
                     items.append(Option(header.content(), disabled=True))
-                items.append(Option(label, id=str(index)))
+                items.append(Option(label, id=str(index), disabled=value is None))
             yield OptionList(*items)
 
     def on_mount(self) -> None:

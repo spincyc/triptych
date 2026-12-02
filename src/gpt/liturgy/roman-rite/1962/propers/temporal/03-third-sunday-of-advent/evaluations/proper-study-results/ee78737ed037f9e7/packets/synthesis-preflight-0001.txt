@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v20
+WORKFLOW_DIGEST: 81d5ea24d5b46f918fcf703ca2c7f13dd9b7154fa34b674219fac23785449f64
+RUN_ID: ee78737ed037f9e7
+COMMIT: b198ad76d6b473e129bc023086099fc347003ec1
+STAGE: synthesis-preflight
+ITERATION: 1
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"2026-12-13","proper":"liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent","provider":"gpt","research_handoff":"none"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"SYN-003","location":"sections/concise/10-commentary.tex:21, final two sentences on Evodia and Syntyche.","problem":"The paragraph moves from Paul\u2019s unnamed colleague to \u201cOne person may speak to another and so help the two women who once worked with him.\u201d The reader has to decide whether \u201chim\u201d is Paul or this new speaker. Phil 4:3 explicitly says the women laboured with Paul.","required_result":"Keep the historical actors named through the application, for example, \u201cPaul asks his colleague to help the women who worked alongside him. The colleague can speak to them and pray for the concord he cannot give them.\u201d","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

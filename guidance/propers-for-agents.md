@@ -444,7 +444,7 @@ orations, the Antoninus Postcommunion, the John Gualbert Collect and the
 Gervasius and Protasius Secret.
 
 The trap this closes is real and cost a lane its whole result: the 1962 Easter
-Vigil follows four prophecies where the pre-1955 book has twelve, and its parts
+Vigil follows four prophecies where the 1920 typical edition has twelve, and its parts
 sit in a different order in a rite moved from morning to night, so a positional
 reading of that book reports absence everywhere while the texts are all present
 a few hundred leaves away. The Most Holy Name of Jesus is the same lesson in
@@ -736,9 +736,9 @@ structural departure rows. Known-different
 formularies whose target wording is not held use typed whole-Mass unavailable
 status, not pseudo-Proper placeholders, and every unstated formulary is
 mechanically inherited from `roman-1962` without target-recension collation.
-The file holds no independently transcribed target Proper wording. The inherited
-mass count is therefore an assembly result, not evidence that the pre-1955
-Missal agrees with 1962 or that either book is complete. Where the Triduum has
+The separately reviewed Pentecost and Fourth Sunday of Advent prayers have
+individual Bonn witness attestations. The inherited Mass count describes
+assembly only. Wording still requires per-owner collation. Where the Triduum has
 been examined, 20 of 38 modelled units do not survive the reform. The known
 distance to 1962 was made by four acts: the `stands_before` list names both
 explicit 1955 boundaries, while optional row-level `act` values preserve the

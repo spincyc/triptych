@@ -2,13 +2,13 @@ migration_ledger_schema = 1
 record_type = "reviewed-source-family-migration-ledger"
 audited_on = "2026-12-01"
 inventory_path = "src/sources/inventories/publications-v1.toml"
-inventory_snapshot = "sha256:65b59cf5a6c3d1c3d1411fc51288c29635bc722618379f21e33fb8859a7935d6"
+inventory_snapshot = "sha256:89dc1f49efd0952ffb16544200304491d57f020f50dcdee1207a35b842b19edb"
 classification_review_path = "src/sources/inventories/classification-review-v1.toml"
-classification_snapshot = "sha256:1e794e1d7fcee818d31e51166430f4fab5bc5179f1299a975eba0fd1a0f10202"
-canonical_catalog_snapshot = "sha256:d00ce10ef5e2e0734fde96a7629c53f1f0b007cbdf46ba7d8ec0594d9450578b"
+classification_snapshot = "sha256:6dae99e0c80710a6f685926128c3531d4b3e72e3ac552ab72a97c68d3a300f8c"
+canonical_catalog_snapshot = "sha256:4a5c5d1e90bfc01cb8a6f6e5f77938435c30b7f6a683c1c5ce3d7d62de8dcd41"
 coverage_granularity = "owner-record-family"
 atomic_citation_coverage = false
-snapshot = "sha256:53cdacff3ddc1a4f40a94ef5983bf6c2ea4aa750c43a511ea5e5fdceb2911ca8"
+snapshot = "sha256:4bf46483257a892449b932737af04139cf94271c1ae8c598738cc26300974470"
 families = []
 
 [[review_units]]
@@ -419,6 +419,11 @@ review_state = "pending"
 [[review_units]]
 owner_id = "liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent"
 surface_snapshot = "sha256:b949247f4fa43bb0687dbe0c01770d798cdc36f24578c3faff3935f4088ce71a"
+review_state = "pending"
+
+[[review_units]]
+owner_id = "liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent"
+surface_snapshot = "sha256:85a97b38d17411eff81a75c4e5013d7de2820449ada14a2c6400ca563e13b376"
 review_state = "pending"
 
 [[review_units]]

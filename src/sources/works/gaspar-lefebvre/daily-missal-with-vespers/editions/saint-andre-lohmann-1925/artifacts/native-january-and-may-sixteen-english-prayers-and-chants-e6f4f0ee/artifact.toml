@@ -1,0 +1,19 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.native-january-and-may-sixteen-english-prayers-and-chants-e6f4f0ee"
+edition_id = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925"
+artifact_type = "image-checked-transcription"
+media_type = "text/tab-separated-values; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "The separately transcribed English of this early Daily Missal with Vespers is in the United States public domain. The registered title leaf is undated. Its catalogue-supported 1925 date, approvals in 1924 and 1925, and physical January 1927 library accession bound this original expression before 1931. The sixteen settings occur on regular, continuously numbered pages in the registered early printing. The whole composite scan, modern wrappers and any unrelated inserts are outside this determination."
+rights_jurisdiction = "United States"
+derived_from = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.ccwatershed-scan-pdf"
+provenance = "The six Vigil of Epiphany prayers, Stephen octave Collect, five texts of the Finding of the Holy Cross and four texts of the Apparition of Michael were read from the English beside the Latin on the registered original page images. An independent OpenAI Codex coordinating agent compared all sixteen proposals with seven groups of primary page images on 1 December 2026. Every coordinate and page range has a separate verification passage."
+retrieved = "2026-12-01"
+sha256 = "e6f4f0ee09ba6250c3d8fa559118a4e723bf8ab818b70e46d22c3da17fe604f8"
+byte_size = 4461
+path = "src/sources/works/gaspar-lefebvre/daily-missal-with-vespers/editions/saint-andre-lohmann-1925/artifacts/native-january-and-may-sixteen-english-prayers-and-chants-e6f4f0ee/english.tsv"
+encoding = "utf-8"
+indexable = true
+transformation = "Join print line wraps and division hyphens, preserve lexical hyphens and typeset capitalization, regularize spaces adjacent to punctuation and represent the verse sign as ℣. Preserve every N., the printed short endings and the source’s wording. Omit rubrics, headings and the psalm citation from the chant body. Each independent historical English quotation occupies one TSV record."

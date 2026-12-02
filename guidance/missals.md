@@ -782,7 +782,7 @@ Missal, 1920 typical edition". The evidence:
 - the accepted Bonn 2004 reprint of the 28th conformed edition (about 1954)
   witnesses that state.
 
-The witness, the cut-off, the three collated Pentecost prayers and the
+The witness, the cut-off, the individually collated prayers and the
 uncollated inheritance from 1962 are limits. They belong in the qualification,
 not in the name. The superseded proposal "Bonn 2004 witness study" named a
 witness, and "2008 base with recorded additions" hedged. Both are refused. The
@@ -795,7 +795,7 @@ another book.
 `postconciliar`, every URL and stored preference, the recension catalog ids and
 every source-library id are unchanged. They are opaque. `roman-pre-1955` is the
 historical key, kept for compatibility although `recensions.md` Rule 5 would
-not coin it today. It is never displayed as a name. `recensions.json` no longer
+not coin it today. It is never displayed as a name. Use the registry designator in release notes, reports, reader and terminal copy, and CLI output. Tables and controls may use its registry-derived short form. Keep the key in commands, URLs and structured output. When a data source supplies no edition name, identify the missing label without turning its key into prose. `recensions.json` no longer
 labels a book state; only its interval gap describes itself, because a gap is
 not a book. Historical review records keep the labels they quote.
 

@@ -2463,6 +2463,59 @@ class PublicAlphaTest(unittest.TestCase):
             prepared_browser_data_root()
         )
 
+    def test_pre1955_read_split_binds_the_attested_alleluia_appointments(self) -> None:
+        import yaml
+        calendar = "roman-pre-1955"
+        relative = f"structure/propers/{calendar}.json"
+        product = json.loads(product_data_path(relative).read_bytes())
+        source = yaml.safe_load((REPOSITORY_ROOT / "src/sources/calendars" / calendar / "propers.yaml").read_bytes())
+        facts = source["proper_appointment_facts"]
+        self.assertEqual(product["proper_appointment_facts"], facts)
+        targets = {(a["appointment"]["mass"], a["appointment"]["form_id"], a["appointment"]["proper"]):
+                   a["disposition"] for a in source["attested_proper_conditions"]}
+        direct_facts = {rule["when"]["fact"] for rule in targets.values()}
+        advent = {(key, "main", "Alleluia") for key in
+                  ("advent-1", "advent-2", "advent-3", "advent-4", "vigil-nativity-lord")}
+        joseph = {("s-ioseph-sponsi-beatae-mariae-virginis", "main", role)
+                  for role in ("Gradual", "Tract", "Alleluia (Tempore paschali)")}
+        self.assertEqual(set(targets), advent | joseph)
+        projected = [(mass["key"], proper) for mass in product["masses"] for proper in mass["propers"]
+                     if ((proper.get("ordinary_disposition") or {}).get("when") or {}).get("fact") in direct_facts]
+        self.assertEqual(len(projected), len(targets))
+        self.assertEqual({(key, proper["form_id"], proper["name"]): proper["ordinary_disposition"]
+                          for key, proper in projected}, targets)
+
+        mass_keys = {key for key, _, _ in targets}
+        self.add_propers_reader_fixture(product | {"masses": [m for m in product["masses"] if m["key"] in mass_keys]})
+        data = self.root / "src/web/data"
+        self.tool.validate_propers_read_payload_sources(data)
+        catalog = f"structure/propers/catalog/{calendar}.json"
+        forged = json.loads((data / catalog).read_bytes())
+        forged["structure"]["proper_appointment_facts"][next(iter(facts))]["edition"] = "roman-1962"
+        self.write_json("src/web/data/" + catalog, forged)
+        with self.assertRaisesRegex(self.tool.ReleaseError, "catalog structure differs"):
+            self.tool.validate_propers_read_payload_sources(data)
+
+    def test_palm_preceding_service_is_bound_to_its_source_and_distinct_reader_target(self) -> None:
+        calendar = "roman-pre-1955"
+        source = f"src/sources/calendars/{calendar}/propers.yaml"
+        self.write(source, (REPOSITORY_ROOT / source).read_bytes())
+        product = json.loads(product_data_path(f"structure/propers/{calendar}.json").read_bytes())
+        pair = {m["key"]: m for m in product["masses"] if m["key"] in {"palm-sunday", "blessing-of-palms"}}
+        palm, blessing = pair["palm-sunday"], pair["blessing-of-palms"]
+        self.assertEqual(palm["preceding_service"]["mass"], blessing["key"])
+        data = self.root / "src/web/data"
+        self.add_propers_reader_fixture(product | {"masses": [palm, blessing]})
+        self.tool.validate_propers_read_payload_sources(data)
+        for forged in [dict(palm, preceding_service=palm["preceding_service"] | {"basis": "unregistered"}),
+                       {k: v for k, v in palm.items() if k != "preceding_service"}]:
+            self.add_propers_reader_fixture(product | {"masses": [forged, blessing]})
+            with self.assertRaisesRegex(self.tool.ReleaseError, "unbound preceding-service"):
+                self.tool.validate_propers_read_payload_sources(data)
+        self.add_propers_reader_fixture(product | {"masses": [palm]})
+        with self.assertRaisesRegex(self.tool.ReleaseError, "unbound preceding-service"):
+            self.tool.validate_propers_read_payload_sources(data)
+
     def test_1962_read_split_binds_execution_source_coverage(self) -> None:
         # The transport binds the exact source-owned value; the separate
         # per-file public gate validates its semantic and privacy contract.
@@ -2732,6 +2785,86 @@ class PublicAlphaTest(unittest.TestCase):
                             {"name": "Collect", "published_english_source": link | {"text": "body"}}):
                 with self.subTest(changed=changed), self.assertRaises(self.tool.ReleaseError):
                     verify(changed)
+
+    def test_advent_collect_witness_readings_remain_bound_to_their_source_occurrence(self):
+        calendar = "roman-pre-1955"
+        key = "advent-4"
+        with mock.patch.object(self.tool, "ROOT", REPOSITORY_ROOT):
+            tables = self.tool._MissalBibliography().sources("propers", calendar)
+        readings = tables[0][key, "main"]
+        self.assertEqual([row["url"].split("#")[-1] for row in readings], ["page=119", "page=130"])
+        self.assertEqual([row["reading"] for row in readings],
+                         ["indulgéntiæ tuæ · Qui vivis et regnas.", "indulgéntia tuæ · Qui vivis."])
+        collect = {"name": "Collect", "form_id": "main", "witness_readings": readings}
+        mass = {"key": key, "date": None, "missal_witness_links": readings, "propers": [collect]}
+
+        def verify(candidate, filename=key):
+            relative = f"src/web/data/structure/propers/mass/{calendar}/{filename}.json"
+            self.write_json(relative, {"schema": "triptych-propers-read-mass/v1", "calendar": calendar,
+                                       "mass": candidate})
+            self.tool.validate_liturgical_public_data(self.root / relative)
+
+        first, second = readings
+        with mock.patch.object(self.tool._MissalBibliography, "sources", return_value=tables):
+            verify(mass)
+            verify({"key": key, "propers": [collect]})
+            for label, changed in (
+                ("reworded", [first | {"reading": second["reading"]}, second]),
+                ("relocated", [first | {"url": second["url"]}, second]),
+                ("right", [first | {"rights_status": "public-domain"}, second]),
+                ("untargeted", [first | {"proper_targets": []}, second]),
+                ("boolean ordinal", [first | {"proper_targets": [{"role": "Collect", "occurrence": True}]}, second]),
+                ("repeated witness", [second, second]),
+                ("omitted witness", [second]),
+                ("whole prayer", [first | {"text": "Unsourced prayer"}, second]),
+            ):
+                with self.subTest(label=label), self.assertRaisesRegex(self.tool.ReleaseError, "consultation"):
+                    verify(mass | {"propers": [collect | {"witness_readings": changed}]})
+            for label, changed in (
+                ("date", mass | {"date": "12-24"}),
+                ("owner", mass | {"key": "vigil-nativity-lord"}),
+                ("form", mass | {"propers": [collect | {"form_id": "other"}]}),
+                ("slot", mass | {"propers": [collect | {"name": "Secret"}]}),
+                ("occurrence", mass | {"propers": [{"name": "Collect"}, collect]}),
+                ("donor", mass | {"propers": [collect | {"taken_from": {"mass": "advent-3"}}]}),
+                ("displaced", mass | {"witness_readings": [second]}),
+                ("mislabelled body source", mass | {"propers": [collect | {"published_latin_source": second}]}),
+            ):
+                with self.subTest(label=label), self.assertRaises(self.tool.ReleaseError):
+                    verify(changed)
+            with self.assertRaises(self.tool.ReleaseError):
+                verify(mass, filename="vigil-nativity-lord")
+
+    def test_historical_latin_text_is_bound_to_its_passage_and_proper(self):
+        calendar = "roman-pre-1955"
+        key = "vigil-epiphany"
+        with mock.patch.object(self.tool, "ROOT", REPOSITORY_ROOT):
+            tables = self.tool._MissalBibliography().sources("propers", calendar)
+        mary, = (row for row in tables[0][key, "main"] if row.get("text")
+                 and row["proper_targets"][0]["role"] == "Postcommunion (De S. Maria)")
+        name = mary["proper_targets"][0]["role"]
+        proper = {"name": name, "form_id": "main", "historical_sources": [mary]}
+        mass = {"key": key, "date": "01-05", "propers": [proper]}
+        relative = f"src/web/data/structure/propers/mass/{calendar}/{key}.json"
+
+        def verify(candidate):
+            self.write_json(relative, {"schema": "triptych-propers-read-mass/v1",
+                                       "calendar": calendar, "mass": candidate})
+            self.tool.validate_liturgical_public_data(self.root / relative)
+
+        with mock.patch.object(self.tool._MissalBibliography, "sources", return_value=tables):
+            verify(mass)
+            for field, value in (("proper_targets", [{"role": name, "occurrence": True}]),
+                                 ("text", mary["text"] + " nostrum."), ("passage_id", "passage.other"),
+                                 ("url", mary["url"].replace("150", "151")),
+                                 ("edition_label", "Bonn 2004"), ("language", "en")):
+                with self.subTest(field=field), self.assertRaises(self.tool.ReleaseError):
+                    verify(mass | {"propers": [proper | {"historical_sources": [mary | {field: value}]}]})
+            for owner in (mass | {"date": "01-06"}, mass | {"key": "pentecost"}, mass | {"propers": [{"name": name}, proper]},
+                          mass | {"propers": [proper | {"name": "Collect"}]},
+                          mass | {"propers": [], "historical_sources": [mary]}):
+                with self.subTest(owner=owner.get("key")), self.assertRaises(self.tool.ReleaseError):
+                    verify(owner)
 
     def test_auxiliary_missal_links_are_bound_to_the_source_appointment(self):
         import copy

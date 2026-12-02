@@ -1,0 +1,295 @@
+{
+  "disposition": "PASS",
+  "findings": [
+    {
+      "id": "SYN-004",
+      "location": "sections/concise/04-themes.tex:13, opening sentence after the revised close of line 11",
+      "problem": "\u201cIsrael makes just such a request\u201d now immediately follows Chrysostom\u2019s promise that the offender will answer to the Judge. A reader can briefly hear the Gradual as a request for judgment on an adversary before the paragraph identifies the actual plea for the Shepherd to come.",
+      "required_result": "Name the petition at the transition, for example, \u201cIn the Gradual Israel asks its Shepherd to come.\u201d",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 1,
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "roman-1962",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "concise-inventory",
+          "kind": "front-matter",
+          "path": "sections/concise/01-inventory.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "concise-overview",
+          "kind": "front-matter",
+          "path": "sections/concise/02-overview.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "concise-chronology",
+          "kind": "front-matter",
+          "path": "generated/scriptural-date-location-page.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml",
+            "research/chronology.toml",
+            "research/chronology-annotations.tex",
+            "research/chronology-table.tex"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "concise-themes",
+          "kind": "front-matter",
+          "path": "sections/concise/04-themes.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "concise-commentary",
+          "kind": "integrated-commentary",
+          "path": "sections/concise/10-commentary.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [],
+          "key": "concise-apparatus",
+          "kind": "terminal-apparatus",
+          "path": "sections/concise/90-apparatus.tex",
+          "references": []
+        }
+      ],
+      "document": "liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent",
+      "element_keys": [
+        "introit",
+        "collect",
+        "epistle",
+        "gradual",
+        "alleluia",
+        "gospel",
+        "offertory",
+        "secret",
+        "preface",
+        "communion",
+        "postcommunion"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "John Chrysostom",
+            "Thomas Aquinas",
+            "Anthony of Padua",
+            "Augustine of Hippo",
+            "Prosper Gu\u00e9ranger"
+          ],
+          "carrying_authors": [
+            "John Chrysostom",
+            "Anthony of Padua"
+          ],
+          "component_keys": [
+            "joy"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "joy",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/scope.md",
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "authors": [
+            "Gregory the Great",
+            "Augustine of Hippo",
+            "Robert Bellarmine",
+            "Thomas Aquinas",
+            "Prosper Gu\u00e9ranger"
+          ],
+          "carrying_authors": [
+            "Gregory the Great",
+            "Augustine of Hippo"
+          ],
+          "component_keys": [
+            "voice"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "voice",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/scope.md",
+            "research/interpretations.md"
+          ]
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-chronology",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent",
+    "files": {
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/preamble.tex": "93c252c481a4938db4b70b9f09a0edeaa667a0db8bf94e643caa07e7f2b34619",
+      "src/common/propers-format.tex": "7fd57a91416b5e024011f781e2f124fa2fe07132fbec315abb6f5c0c323ceeec",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/generated/scriptural-date-location-page.tex": "c23eeb7d0c6ad31f1394a8edc64ca010a8ac0819278f0845c7b6ae529e61151c",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/research/chronology-annotations.tex": "c55216a5fbcaf7dfbe5dcfc1f0e0cc5baf0f55679cbb405f85cb712445f328b4",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/research/chronology-table.tex": "fd9098cfa81d1f067c30512e4400254cfb5c5962cdf9af1d38a86c099b7d2dc3",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/research/chronology.toml": "a4b46a35ab8f7b89a21e6fced1aec8e827d17d1895f09730f51d8ec9c9241cf9",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/research/interpretations.md": "bc95e010bd1d6ba7b95a2e938b5fb32378bcec9a3c62b47eea4836d93170d63e",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/research/scope.md": "f72e0ec81d0d816096b00c19d595747bdd4d71623edb9b8f3877781bf3ac0b20",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/research/source-bindings.toml": "423485d6a3b6271266665dffc1ac4e65f7dea143f12eba7889428ec567c2ca3a",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/sections/concise/01-inventory.tex": "1bcf679d06b884a486e0eabafca5182f183fb82fb4fdb410b2c0104c66e0eaac",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/sections/concise/02-overview.tex": "28554a0bb8507f6599ee74dfd2d0b683ab6d4fc1386b5f3f80ddfb6bcc4ee921",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/sections/concise/04-themes.tex": "9cdde1cee9357c37487a5d4c10c5741cad512cf9a4a4a60e91d9a183ec5fced1",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/sections/concise/10-commentary.tex": "2fee960fedb7d79ed3db6274de22e2293927f20720df8b2a13a6f0542a88666d",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/sections/concise/90-apparatus.tex": "041bbd6a6c68b8fc5d3869666a6f37f13606e19a1ac4103906948aa6630ecd6b",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/synthesis.tex": "d4dba48be7c1ce2e422865c08d8c1559589cf28221af1e254ed972ab974588e2"
+    },
+    "generation_provenance": {
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "20",
+            "81d5ea24d5b46f918fcf703ca2c7f13dd9b7154fa34b674219fac23785449f64",
+            "ee78737ed037f9e7",
+            "b198ad76d6b473e129bc023086099fc347003ec1",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "provider": "gpt",
+    "review": "synthesis",
+    "schema": 1
+  },
+  "stage": "synthesis-review",
+  "summary": "The concise study earns a pass: before consulting the expansive study I could distinguish the injured Christian who can entrust judgment to Christ from the witness who can bring a neighbour to him, and the revisions preserve the distinctions in Phil 4:2\u20137, Chrysostom XIV, Anthony \u00a7\u00a73\u20134, Challoner\u2019s Is 35:4, Justin 69, Irenaeus III.20.3 and Missal no. 29. The ten-page working proof places the eleven appointments and four senses on p. 1, the themes on pp. 3\u20134 and developed commentary on p. 5; on p. 2 I could follow Jn 1:19\u201328 to John answering the Jerusalem envoys at Bethany beyond the Jordan, with the encounter undated and the traditional Ephesus composition proposals of approximately AD 90\u2013100 on their own line."
+}

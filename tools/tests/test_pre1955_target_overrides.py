@@ -1,4 +1,4 @@
-"""Target-body admission is three exact Bonn witness owners, never inheritance.
+"""Target-body admission requires separately reviewed, exact Bonn witness owners.
 
 Accepted receipts below are isolated implementation fixtures. They are not an
 independent source acceptance of the real three-prayer proposal.
@@ -124,6 +124,43 @@ class TargetOverrideTests(unittest.TestCase):
                              {key: value for key, value in updated.items()
                               if key not in {"text", "_target_witness_context"}})
 
+    def test_advent_cohort_releases_only_two_reviewed_short_prayers(self):
+        rows, problems = latin.target_overrides(self.calendar_root, target.CALENDAR,
+                                                document=self.document, registered_sources=self.registered)
+        self.assertEqual(problems, [])
+        advent = [r for r in rows if r["mass"] == "advent-4"]
+        self.assertEqual([r["proper"] for r in advent], ["Secret", "Postcommunion"])
+        for row in advent:
+            self.assertTrue(row["text"].endswith("Per Dóminum."))
+            self.assertIn("Mame", row["provenance"]["publication_locator"])
+            self.assertNotEqual(row["base_text_sha256"], row["text_sha256"])
+
+    def test_advent_i_through_iii_have_nine_separately_attested_prayers(self):
+        rows, problems = latin.target_overrides(self.calendar_root, target.CALENDAR,
+                                                document=self.document, registered_sources=self.registered)
+        self.assertEqual(problems, [])
+        self.assertEqual(len(rows), 14)
+        for field in ("source_id", "target_passage_id", "evidence_sha256"):
+            self.assertEqual(len({row[field] for row in rows}), len(rows))
+        advent = {(row["mass"], row["proper"]): row for row in rows
+                  if row["mass"] in ("advent-1", "advent-2", "advent-3")}
+        self.assertEqual(set(advent), {(f"advent-{n}", role) for n in (1, 2, 3)
+                                       for role in ("Collect", "Secret", "Postcommunion")})
+        for key, row in advent.items():
+            provenance = row["provenance"]
+            self.assertIn("Tours Mame 1922", provenance["publication_locator"])
+            self.assertIn("Bonn", provenance["verification_locator"])
+            self.assertIn("Mame", provenance["publication_locator"])
+            self.assertNotEqual(row["base_text_sha256"], row["text_sha256"])
+            needs_rule = key in {("advent-1", "Secret"), ("advent-2", "Postcommunion"),
+                                 ("advent-3", "Postcommunion")}
+            self.assertEqual(any(source.endswith(".latin-five-conclusion-rule-20261026")
+                                 for source in provenance["publication_source_ids"]), needs_rule)
+        self.assertTrue(advent["advent-1", "Collect"]["text"].endswith("sǽcula sæculórum. ℟. Amen."))
+        self.assertTrue(advent["advent-1", "Secret"]["text"].endswith("Per Dóminum nostrum."))
+        self.assertIn("sollémnia", advent["advent-1", "Postcommunion"]["text"])
+        self.assertTrue(advent["advent-2", "Postcommunion"]["text"].endswith("cœléstia. Per Dóminum nostrum."))
+
     def test_wrong_parent_body_is_refused(self):
         self.accepted_fixture()
         target.locate(self.doc, self.data["entries"][0])["text"] += " changed"
@@ -247,7 +284,7 @@ class TargetOverrideTests(unittest.TestCase):
         selected = tool.select_texts(proper,"la")
         self.assertEqual(selected[0][0],"Synthetic Latin fixture.")
         self.assertIn("Bonn 2004",selected[0][1])
-        self.assertIn("no civil-date-specific",selected[0][2])
+        self.assertIn("its use on this civil date is unverified",selected[0][2])
         english = tool.select_texts(proper,"en")
         self.assertEqual(english,[("Synthetic English fixture.","English witness","")])
 

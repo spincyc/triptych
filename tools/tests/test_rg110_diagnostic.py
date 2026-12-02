@@ -187,8 +187,7 @@ process.stdin.on('end', () => {
   const request = fixture.requested;
   request.civilDate = derived.date;
   delete request.selectedReadableFormulary;
-  let implicitError = null;
-  try { A.adaptDay({request, derived, structure}); } catch (error) { implicitError = String(error); }
+  const implicit = A.adaptDay({request, derived, structure});
   const sha = text => crypto.createHash('sha256').update(text).digest('hex');
   const explicit = ['cathedrae-s-petri-apostoli', 'comm-s-pauli-apostoli'].map(key => {
     const selected = Object.assign({}, request, {selectedReadableFormulary: {id: key}});
@@ -201,14 +200,20 @@ process.stdin.on('end', () => {
         sha(event.selected.text) === sha(held.find(one => one.name === event.editionSlotLabel).text)),
       ownEventsOnly: result.events.every(event => event.kind !== 'proper' || event.id.startsWith('proper/roman-1962/' + key + '/'))};
   });
-  process.stdout.write(JSON.stringify({implicitError, explicit}));
+  process.stdout.write(JSON.stringify({implicit, explicit}));
 });
 """
         result = subprocess.run(["node", "-e", harness, str(ROOT.resolve())],
                                 input=json.dumps(self.results["2027-02-22"]["result"]),
                                 capture_output=True, text=True, check=True)
         report = json.loads(result.stdout)
-        self.assertIn("no deterministic or explicitly selected formulary", report["implicitError"] or "")
+        implicit = report["implicit"]
+        self.assertIsNone(implicit["resolved"])
+        self.assertEqual(implicit["events"], [])
+        choice, = implicit["unresolvedChoices"]
+        self.assertEqual(choice["kind"], "unresolved-reading-choice")
+        self.assertEqual({option["id"] for option in choice["options"]},
+                         {row["key"] for row in self.branch("2027-02-22")["readable"]})
         for row in report["explicit"]:
             with self.subTest(key=row["key"]):
                 self.assertFalse(row["settled"])

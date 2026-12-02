@@ -1,0 +1,93 @@
+schema = "triptych-bonn-advent-4-target-propers/v1"
+calendar = "roman-pre-1955"
+base_calendar = "roman-1962"
+
+[target_context]
+scope = "witness-state-only"
+edition_id = "edition.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920"
+artifact_id = "artifact.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920.ia-reimpressio-pdf-b676ce5c"
+artifact_sha256 = "b676ce5c9598b434ac6b356dd48a49c7e864deb49a45480db1f2a5068738ca1d"
+label = "Bonn 2004 reimpressio of a conformed edition of about 1954"
+civil_date_authority = false
+
+[review]
+path = "src/sources/inventories/reviews/bonn-advent-iv-two-prayers-source-review-v1.toml"
+sha256 = "8d55438b89f7c1721980fd30abd0e6d546a97d043cab1ba60c5dd7e963c3b3e9"
+
+[[entries]]
+mass = "advent-4"
+form_id = "main"
+proper = "Secret"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "b40775b8ad1efddc01beeaf1a9000d7d852a7cea14109c3200d378eec2bdfe6e"
+text_sha256 = "f8918aa69f13a4d92defa0a7ad99d7931890bf9eac178de898ef6b1a9cb5636b"
+source_id = "passage.triptych.bonn-pre-1955-advent-iv-latin-projection.editorial-projection-2026-11-30.advent-iv-secret"
+target_passage_id = "passage.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920.advent-iv-secret"
+evidence_sha256 = "4e226446c087bb3e0096dc8a0c8ee90deb8433b0bf28a342121ccd7befbd8281"
+
+[entries.provenance]
+mass = "advent-4"
+form = ""
+proper = "Secret"
+course = ""
+cycle = ""
+occurrence = 1
+text_sha256 = "f8918aa69f13a4d92defa0a7ad99d7931890bf9eac178de898ef6b1a9cb5636b"
+provenance_status = "collated"
+source_id = "passage.triptych.bonn-pre-1955-advent-iv-latin-projection.editorial-projection-2026-11-30.advent-iv-secret"
+source_date = "Bonn 2004 reimpressio, conformed state c. 1954. Collated 2026-11-30."
+locator = "Fourth Sunday of Advent, editorial projection, line 1."
+relationship = "editorial-projection-exact-to-target"
+verification_source_id = "passage.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920.advent-iv-secret"
+verification_locator = "Dominica IV Adventus, Secret, Bonn PDF 120 (printed 16), right column."
+transformations = ["join printed line wraps", "regularize initials", "retain target stress, ligatures, pointing and literal short conclusion"]
+provenance_evidence = "Both witnesses print Sacrificiis praesentibus through Per Dominum. Mame places a comma before et saluti. Bonn omits it."
+provenance_authority = "Primary page images independently checked by the OpenAI Codex coordinating agent on 2026-11-30."
+provenance_confidence = "high"
+publication_status = "permitted"
+publication_basis = "public-domain"
+surfaces = ["cli", "corpus-data", "download", "print", "public-git", "web"]
+publication_source_ids = ["artifact.triptych.bonn-pre-1955-advent-iv-latin-projection.editorial-projection-2026-11-30.two-prayers-d7f0f447", "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.advent-iv-secret"]
+publication_locator = "Tours Mame 1922, printed p. 17, PDF 131, left column, Secret."
+publication_evidence = "The 1922 public-domain printing supplies the complete prayer and its short conclusion. The project editorial projection follows Bonn pointing and regularizes printed initials. The hash-bound independent review applies to these two bodies."
+
+[[entries]]
+mass = "advent-4"
+form_id = "main"
+proper = "Postcommunion"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "cb9947034e85a0168fb4ee3600e1a307157887070ede10944a5136170f24c93f"
+text_sha256 = "4ee2cd73385eade3faf77210fcb28951e4b1ba83fa4a523fb78edc1d8f6b5ef0"
+source_id = "passage.triptych.bonn-pre-1955-advent-iv-latin-projection.editorial-projection-2026-11-30.advent-iv-postcommunion"
+target_passage_id = "passage.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920.advent-iv-postcommunion"
+evidence_sha256 = "f4100b8ea7f35a99f74844e1b84f9880219e6145c38c90b41e6762e52d91ff89"
+
+[entries.provenance]
+mass = "advent-4"
+form = ""
+proper = "Postcommunion"
+course = ""
+cycle = ""
+occurrence = 1
+text_sha256 = "4ee2cd73385eade3faf77210fcb28951e4b1ba83fa4a523fb78edc1d8f6b5ef0"
+provenance_status = "collated"
+source_id = "passage.triptych.bonn-pre-1955-advent-iv-latin-projection.editorial-projection-2026-11-30.advent-iv-postcommunion"
+source_date = "Bonn 2004 reimpressio, conformed state c. 1954. Collated 2026-11-30."
+locator = "Fourth Sunday of Advent, editorial projection, line 2."
+relationship = "editorial-projection-exact-to-target"
+verification_source_id = "passage.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920.advent-iv-postcommunion"
+verification_locator = "Dominica IV Adventus, Postcommunion, Bonn PDF 120 (printed 16), right column."
+transformations = ["join printed line wraps", "regularize initials", "retain target stress, ligatures, pointing and literal short conclusion"]
+provenance_evidence = "Both witnesses print Sumptis muneribus through Per Dominum. Bonn places a comma after ut. Mame omits it."
+provenance_authority = "Primary page images independently checked by the OpenAI Codex coordinating agent on 2026-11-30."
+provenance_confidence = "high"
+publication_status = "permitted"
+publication_basis = "public-domain"
+surfaces = ["cli", "corpus-data", "download", "print", "public-git", "web"]
+publication_source_ids = ["artifact.triptych.bonn-pre-1955-advent-iv-latin-projection.editorial-projection-2026-11-30.two-prayers-d7f0f447", "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.advent-iv-postcommunion"]
+publication_locator = "Tours Mame 1922, printed p. 17, PDF 131, left column, Postcommunion."
+publication_evidence = "The 1922 public-domain printing supplies the complete prayer and its short conclusion. The project editorial projection follows Bonn pointing and regularizes printed initials. The hash-bound independent review applies to these two bodies."

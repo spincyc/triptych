@@ -949,7 +949,13 @@ sections:
         this file declares psalm_numbering hebrew. The Communion Antiphon and the
         Entrance Antiphon of this Mass were NOT read: the Missal prints them, the Ordo
         does not, and they are still model-generated leads. See
-        src/sources/inventories/postconciliar-seasonal-collation-v1.toml.'
+        src/sources/inventories/postconciliar-seasonal-collation-v1.toml.
+        On 2026-11-30 the citations of both antiphons were read in the registered
+        Missale Romanum 2002 digital reproduction, artifact pages 87-88, and the ICEL
+        2010 Antiphonary, artifact page 13 / printed page 5, superseding the statement
+        above that they were not read; each antiphon carries its own note, and the
+        reading is recorded in src/sources/inventories/postconciliar-seasonal-collation-v1.toml
+        under advent_2_sunday_antiphons_2026_11_30.'
       propers:
       - name: Entrance Antiphon
         incipit: Populus Sion
@@ -965,6 +971,7 @@ sections:
           - begin: {chapter: 30, verse: 30}
             end: {chapter: 30, verse: 30}
           ref: Isaiah 30:30
+        notes: "Source appointment antiphonary:advent-2|main|E|1 was checked in the held registered ICEL 2010 Antiphonary, artifact page 13 / printed page 5, on 2026-11-30, under the heading Second Sunday of Advent, which prints Cf. Is 30: 19, 30. The registered Missale Romanum 2002 digital reproduction prints the same citation, Cf. Is 30, 19.30, at artifact page 87; the 2008 variation list in Notitiae 44, artifact page 51, lists no change to this formulary, a bounded negative check and not a collation of the 2008 printing. The printed citation cue is retained as structural appointment metadata; compiler Graduale suggestions are excluded. No source wording, full approved English body, exact target-2008 Latin body, or publication permission is supplied. The book prints the citation with cf. The antiphon is an adaptation: compared with the tracked Clementine Vulgate and the Nova Vulgata, it keeps only the opening words of 30:19, naming the people of Zion; its clause that the Lord will come to save the nations stands in neither cited verse; it takes the glory of the Lord's voice from the opening of 30:30 and stops there; and its closing words on gladness of heart answer to 30:29, which the citation does not name. The printed Cf. is a comparison cue; this row does not prove that a selected Bible reconstructs the complete approved antiphon."
       - name: Collect
         incipit: Omnipotens et misericors Deus
         source: composed
@@ -1127,6 +1134,7 @@ sections:
           - begin: {chapter: 4, verse: 36}
             end: {chapter: 4, verse: 36}
           ref: Baruch 4:36
+        notes: "Source appointment antiphonary:advent-2|main|C|1 was checked in the held registered ICEL 2010 Antiphonary, artifact page 13 / printed page 5, on 2026-11-30, under the heading Second Sunday of Advent, which prints Bar 5: 5; 4: 36 without Cf. The registered Missale Romanum 2002 digital reproduction prints the same citation, Bar 5, 5; 4, 36, without Cf., at artifact page 88; the 2008 variation list in Notitiae 44, artifact page 51, lists no change to this formulary, a bounded negative check and not a collation of the 2008 printing. The printed citation cue is retained as structural appointment metadata; compiler Graduale suggestions are excluded. No source wording, full approved English body, exact target-2008 Latin body, or publication permission is supplied. Although printed without Cf., the antiphon rearranges its verses: compared with the tracked Clementine Vulgate and the Nova Vulgata, it takes the opening of 5:5 with Jerusalem named first, omits the rest of that verse, and continues from 4:36 with the joy coming to her from her God, recast as a clause in the future. The two verses stand in the order the book prints them. This row does not prove that a selected Bible reconstructs the complete approved antiphon."
       - name: Prayer after Communion
         incipit: Repleti cibo
         source: composed

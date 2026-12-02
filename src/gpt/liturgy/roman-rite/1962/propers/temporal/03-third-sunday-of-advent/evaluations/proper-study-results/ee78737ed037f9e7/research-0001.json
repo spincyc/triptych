@@ -1,0 +1,30 @@
+{
+  "artifact_path": "src/gpt/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/research/scope.md",
+  "disposition": "PASS",
+  "finding_dispositions": [
+    {
+      "id": "RES-COM-001",
+      "note": "Vatican, Pustet, Lasance and Duffy were checked on their page images. The Clementine and Douay forms and both patristic first-person quotations are distinguished.",
+      "outcome": "repaired"
+    },
+    {
+      "id": "RES-STA-001",
+      "note": "The standing query returns Anthony of Padua as Doctor from Exulta, Lusitania felix. The sermon\u2019s own comparison of Phil 4:5 and John 1:26 remains distinct from the editorial reading.",
+      "outcome": "repaired"
+    },
+    {
+      "id": "RES-LIT-001",
+      "note": "The scope identifies the ten matching propers, the three additional prayer directions, the precise chant break at pp. 211\u2013212 and the Missal\u2019s authority for its Preface and rubrics.",
+      "outcome": "repaired"
+    },
+    {
+      "id": "RES-REG-001",
+      "note": "The title page and edition record settle Gu\u00e9ranger\u2019s authorship and Shepherd\u2019s translation. The actual Catena voice check against this work and edition derives original and rejects the translator. The two deferred rows name the remedy and the OCR row distinguishes its remaining collation boundary.",
+      "outcome": "repaired"
+    }
+  ],
+  "iteration": 1,
+  "notes": "Source-registration handoff: .scratch/advent3/research1/register.json lists the new exact delivery, .scratch/advent3/research1/anthony-standing.html, with .scratch/advent3/research1/anthony-standing.headers and its registered source_id. The official Latin is bound as artifact.papal.pius-xii.hf-p-xii-apl-19460116-antonio-di-padova.2026-10-26-vatican-la.html. Its 45,254 restricted bytes remain private. Prior research receipts and bytes are in .scratch/advent3/research0/register.json, existing.json, and ledger.json, with the Basilica Latin in .scratch/advent3/registration0/anthony.html. Rehashed the comparison PDFs, matched 62 bindings against all 65 dispositions, and verified the standing query and chronology record and orientation-v3 annotations. The shared source library passed validation. The 1870 Advent witnesses remain deferred for the documented original-language versus translation-record inconsistency. The first-person Isaiah readings attest a textual parallel without proving a line of transmission. The workflow research-records preflight with source-disposition reconciliation passed. The subsequent registration stage owns the strict working projection and inventory refresh.",
+  "stage": "research",
+  "summary": "Corrected the Communion collation and Gu\u00e9ranger\u2019s Sunday comparison, verified Anthony of Padua\u2019s standing from Pius XII\u2019s declaration, and reproduced the Catena translation check preventing admission of Shepherd\u2019s English. Updated the research scope, interpretation, paired texts, source records and standing inventory."
+}

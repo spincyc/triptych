@@ -1,0 +1,366 @@
+schema = "triptych-bonn-advent-1-3-target-propers/v1"
+calendar = "roman-pre-1955"
+base_calendar = "roman-1962"
+
+[target_context]
+scope = "witness-state-only"
+edition_id = "edition.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920"
+artifact_id = "artifact.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920.ia-reimpressio-pdf-b676ce5c"
+artifact_sha256 = "b676ce5c9598b434ac6b356dd48a49c7e864deb49a45480db1f2a5068738ca1d"
+label = "Bonn 2004 reimpressio of a conformed edition of about 1954"
+civil_date_authority = false
+
+[review]
+path = "src/sources/inventories/reviews/bonn-advent-i-iii-nine-prayers-source-review-v1.toml"
+sha256 = "ae1b67e61a66a91922f5b88868ac138b8fa82b4c91db515be56560baabbd55e9"
+
+[[entries]]
+mass = "advent-1"
+form_id = "main"
+proper = "Collect"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "07f6579a440f66bab7ac72cb79bb64e973f2fa22aa8e00df6bb2f1e48d26da87"
+text_sha256 = "f1dfd378539c92a3c20ef40d686be7978005c89cdd7ed17df80dfb32f6381f1b"
+source_id = "passage.triptych.bonn-advent-i-iii-latin-projection.editorial-projection-2026-12-01.advent-i-collect"
+target_passage_id = "passage.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920.advent-i-collect"
+evidence_sha256 = "4e7a03057269e0e15837a5336827b1dfb0ce7e69f409a6fa919395020d5996cb"
+
+[entries.provenance]
+mass = "advent-1"
+form = ""
+proper = "Collect"
+course = ""
+cycle = ""
+occurrence = 1
+text_sha256 = "f1dfd378539c92a3c20ef40d686be7978005c89cdd7ed17df80dfb32f6381f1b"
+provenance_status = "collated"
+source_id = "passage.triptych.bonn-advent-i-iii-latin-projection.editorial-projection-2026-12-01.advent-i-collect"
+source_date = "Bonn 2004 reimpressio, conformed state c. 1954. Collated 2026-12-01."
+locator = "Dominica I Adventus, editorial projection, line 1."
+relationship = "editorial-projection-exact-to-target"
+verification_source_id = "passage.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920.advent-i-collect"
+verification_locator = "Bonn, Dominica I Adventus, Collect, printed p. 1, PDF p. 105, right column."
+transformations = ["join printed line wraps", "regularize initials", "retain target pointing, spelling and literal conclusion"]
+provenance_evidence = "Both books give the complete Qui vivis et regnas conclusion and the response Amen. The prayer begins after Orémus. The response sign is retained."
+provenance_authority = "Primary page images independently checked by the OpenAI Codex coordinating agent on 2026-12-01."
+provenance_confidence = "high"
+publication_status = "permitted"
+publication_basis = "public-domain"
+surfaces = ["cli", "corpus-data", "download", "print", "public-git", "web"]
+publication_source_ids = ["artifact.triptych.bonn-advent-i-iii-latin-projection.editorial-projection-2026-12-01.nine-prayers-a7d66ecf", "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.advent-i-collect"]
+publication_locator = "Tours Mame 1922, Dominica I Adventus, Collect, printed p. 1, PDF p. 115, right column."
+publication_evidence = "The 1922 printing independently supplies the prayer. Both books give the complete Qui vivis et regnas conclusion and the response Amen. The prayer begins after Orémus. The response sign is retained."
+
+[[entries]]
+mass = "advent-1"
+form_id = "main"
+proper = "Secret"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "b4d1baa89455aec0c4b6a4e1e67f6977a1bdbefde2b137cd221320cfb2740140"
+text_sha256 = "b3db1b652f333734350aa3098d436ae9039617c6e3b25e35ea22f0d2647bae97"
+source_id = "passage.triptych.bonn-advent-i-iii-latin-projection.editorial-projection-2026-12-01.advent-i-secret"
+target_passage_id = "passage.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920.advent-i-secret"
+evidence_sha256 = "4c2ff81d7b7f926ca7958b0abbe7692b6083967b14bf43e8a2ef0a1373f6defd"
+
+[entries.provenance]
+mass = "advent-1"
+form = ""
+proper = "Secret"
+course = ""
+cycle = ""
+occurrence = 1
+text_sha256 = "b3db1b652f333734350aa3098d436ae9039617c6e3b25e35ea22f0d2647bae97"
+provenance_status = "collated"
+source_id = "passage.triptych.bonn-advent-i-iii-latin-projection.editorial-projection-2026-12-01.advent-i-secret"
+source_date = "Bonn 2004 reimpressio, conformed state c. 1954. Collated 2026-12-01."
+locator = "Dominica I Adventus, editorial projection, line 2."
+relationship = "editorial-projection-exact-to-target"
+verification_source_id = "passage.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920.advent-i-secret"
+verification_locator = "Bonn, Dominica I Adventus, Secret, printed p. 3, PDF p. 107, left column."
+transformations = ["join printed line wraps", "regularize initials", "retain target pointing, spelling and literal conclusion"]
+provenance_evidence = "The local Mame cue is Per. Bonn prints Per Dóminum nostrum. The independently printed standard opening is in Mame, Rubricae generales IX.17."
+provenance_authority = "Primary page images independently checked by the OpenAI Codex coordinating agent on 2026-12-01."
+provenance_confidence = "high"
+publication_status = "permitted"
+publication_basis = "public-domain"
+surfaces = ["cli", "corpus-data", "download", "print", "public-git", "web"]
+publication_source_ids = ["artifact.triptych.bonn-advent-i-iii-latin-projection.editorial-projection-2026-12-01.nine-prayers-a7d66ecf", "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.advent-i-secret", "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.latin-five-conclusion-rule-20261026"]
+publication_locator = "Tours Mame 1922, Dominica I Adventus, Secret, printed p. 2, PDF p. 116, right column. Rubricae generales IX.17, printed xlii, PDF p. 54."
+publication_evidence = "The 1922 printing independently supplies the prayer. The local Mame cue is Per. Bonn prints Per Dóminum nostrum. The independently printed standard opening is in Mame, Rubricae generales IX.17."
+
+[[entries]]
+mass = "advent-1"
+form_id = "main"
+proper = "Postcommunion"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "268af7ef0a50bbf8fb293f69ab2f85be13177926fa4f95fb6b795aff86b4c603"
+text_sha256 = "02004d7e180d0f5304c8a791d8df1fbfa2163763ef19ab2d901e939aa28b8504"
+source_id = "passage.triptych.bonn-advent-i-iii-latin-projection.editorial-projection-2026-12-01.advent-i-postcommunion"
+target_passage_id = "passage.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920.advent-i-postcommunion"
+evidence_sha256 = "26991d70d7925e29fb20921e0cf5c55ae0b1a8d7e5bd6bd16cb16fab8876da86"
+
+[entries.provenance]
+mass = "advent-1"
+form = ""
+proper = "Postcommunion"
+course = ""
+cycle = ""
+occurrence = 1
+text_sha256 = "02004d7e180d0f5304c8a791d8df1fbfa2163763ef19ab2d901e939aa28b8504"
+provenance_status = "collated"
+source_id = "passage.triptych.bonn-advent-i-iii-latin-projection.editorial-projection-2026-12-01.advent-i-postcommunion"
+source_date = "Bonn 2004 reimpressio, conformed state c. 1954. Collated 2026-12-01."
+locator = "Dominica I Adventus, editorial projection, line 3."
+relationship = "editorial-projection-exact-to-target"
+verification_source_id = "passage.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920.advent-i-postcommunion"
+verification_locator = "Bonn, Dominica I Adventus, Postcommunion, printed p. 3, PDF p. 107, right column."
+transformations = ["join printed line wraps", "regularize initials", "retain target pointing, spelling and literal conclusion"]
+provenance_evidence = "The 1922 edition prints solémnia with one l. Bonn prints sollémnia. Both print Per Dóminum."
+provenance_authority = "Primary page images independently checked by the OpenAI Codex coordinating agent on 2026-12-01."
+provenance_confidence = "high"
+publication_status = "permitted"
+publication_basis = "public-domain"
+surfaces = ["cli", "corpus-data", "download", "print", "public-git", "web"]
+publication_source_ids = ["artifact.triptych.bonn-advent-i-iii-latin-projection.editorial-projection-2026-12-01.nine-prayers-a7d66ecf", "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.advent-i-postcommunion"]
+publication_locator = "Tours Mame 1922, Dominica I Adventus, Postcommunion, printed p. 3, PDF p. 117, left column."
+publication_evidence = "The 1922 printing independently supplies the prayer. The 1922 edition prints solémnia with one l. Bonn prints sollémnia. Both print Per Dóminum."
+
+[[entries]]
+mass = "advent-2"
+form_id = "main"
+proper = "Collect"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "9494beb0e946c834aee935f957f4194a507dd5911eb5fa6de6fa806c00a843ca"
+text_sha256 = "c8bc60b9f39251c32ce975145824513e8169880a714680c57bc336d7af4a929a"
+source_id = "passage.triptych.bonn-advent-i-iii-latin-projection.editorial-projection-2026-12-01.advent-ii-collect"
+target_passage_id = "passage.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920.advent-ii-collect"
+evidence_sha256 = "5f90ca8f442eed06dc4c21352a4e423c320f4b51791d787f8f5d3b42fffc3161"
+
+[entries.provenance]
+mass = "advent-2"
+form = ""
+proper = "Collect"
+course = ""
+cycle = ""
+occurrence = 1
+text_sha256 = "c8bc60b9f39251c32ce975145824513e8169880a714680c57bc336d7af4a929a"
+provenance_status = "collated"
+source_id = "passage.triptych.bonn-advent-i-iii-latin-projection.editorial-projection-2026-12-01.advent-ii-collect"
+source_date = "Bonn 2004 reimpressio, conformed state c. 1954. Collated 2026-12-01."
+locator = "Dominica II Adventus, editorial projection, line 4."
+relationship = "editorial-projection-exact-to-target"
+verification_source_id = "passage.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920.advent-ii-collect"
+verification_locator = "Bonn, Dominica II Adventus, Collect, printed p. 4, PDF p. 108, right column."
+transformations = ["join printed line wraps", "regularize initials", "retain target pointing, spelling and literal conclusion"]
+provenance_evidence = "Both books print Qui tecum. Their local headings identify the first prayer of the Second Sunday of Advent."
+provenance_authority = "Primary page images independently checked by the OpenAI Codex coordinating agent on 2026-12-01."
+provenance_confidence = "high"
+publication_status = "permitted"
+publication_basis = "public-domain"
+surfaces = ["cli", "corpus-data", "download", "print", "public-git", "web"]
+publication_source_ids = ["artifact.triptych.bonn-advent-i-iii-latin-projection.editorial-projection-2026-12-01.nine-prayers-a7d66ecf", "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.advent-ii-collect"]
+publication_locator = "Tours Mame 1922, Dominica II Adventus, Collect, printed p. 5, PDF p. 119, left column."
+publication_evidence = "The 1922 printing independently supplies the prayer. Both books print Qui tecum. Their local headings identify the first prayer of the Second Sunday of Advent."
+
+[[entries]]
+mass = "advent-2"
+form_id = "main"
+proper = "Secret"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "6253d869f95b3ff4c96db5a5981dbfc1f1efe47df1014206127065141e73154d"
+text_sha256 = "03fbc53fd9520cfa9949a57a1790f288406ba3403f323c7390423f3d8a3dbbcc"
+source_id = "passage.triptych.bonn-advent-i-iii-latin-projection.editorial-projection-2026-12-01.advent-ii-secret"
+target_passage_id = "passage.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920.advent-ii-secret"
+evidence_sha256 = "8cb0f6aa509a88bcc3e523cd2f69cb07a558ee150b990ca9cc92c09c459a2200"
+
+[entries.provenance]
+mass = "advent-2"
+form = ""
+proper = "Secret"
+course = ""
+cycle = ""
+occurrence = 1
+text_sha256 = "03fbc53fd9520cfa9949a57a1790f288406ba3403f323c7390423f3d8a3dbbcc"
+provenance_status = "collated"
+source_id = "passage.triptych.bonn-advent-i-iii-latin-projection.editorial-projection-2026-12-01.advent-ii-secret"
+source_date = "Bonn 2004 reimpressio, conformed state c. 1954. Collated 2026-12-01."
+locator = "Dominica II Adventus, editorial projection, line 5."
+relationship = "editorial-projection-exact-to-target"
+verification_source_id = "passage.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920.advent-ii-secret"
+verification_locator = "Bonn, Dominica II Adventus, Secret, printed p. 5, PDF p. 109, right column."
+transformations = ["join printed line wraps", "regularize initials", "retain target pointing, spelling and literal conclusion"]
+provenance_evidence = "Both books print Per Dóminum. Bonn places a comma after et before ubi, which Mame omits."
+provenance_authority = "Primary page images independently checked by the OpenAI Codex coordinating agent on 2026-12-01."
+provenance_confidence = "high"
+publication_status = "permitted"
+publication_basis = "public-domain"
+surfaces = ["cli", "corpus-data", "download", "print", "public-git", "web"]
+publication_source_ids = ["artifact.triptych.bonn-advent-i-iii-latin-projection.editorial-projection-2026-12-01.nine-prayers-a7d66ecf", "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.advent-ii-secret"]
+publication_locator = "Tours Mame 1922, Dominica II Adventus, Secret, printed p. 6, PDF p. 120, left column."
+publication_evidence = "The 1922 printing independently supplies the prayer. Both books print Per Dóminum. Bonn places a comma after et before ubi, which Mame omits."
+
+[[entries]]
+mass = "advent-2"
+form_id = "main"
+proper = "Postcommunion"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "f9c91dcffe9cfee1629c78f42da808bec86a2f9a3f29a1568041d93eeb8e1efe"
+text_sha256 = "2078860a43542c47fac79a8dbde21391aec727994b93c6bf4b1055d0b440261d"
+source_id = "passage.triptych.bonn-advent-i-iii-latin-projection.editorial-projection-2026-12-01.advent-ii-postcommunion"
+target_passage_id = "passage.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920.advent-ii-postcommunion"
+evidence_sha256 = "2ae8ef35506e0bb9dd4da35aee15611cbf8595f59daa4c98f1f1eff051b47ec6"
+
+[entries.provenance]
+mass = "advent-2"
+form = ""
+proper = "Postcommunion"
+course = ""
+cycle = ""
+occurrence = 1
+text_sha256 = "2078860a43542c47fac79a8dbde21391aec727994b93c6bf4b1055d0b440261d"
+provenance_status = "collated"
+source_id = "passage.triptych.bonn-advent-i-iii-latin-projection.editorial-projection-2026-12-01.advent-ii-postcommunion"
+source_date = "Bonn 2004 reimpressio, conformed state c. 1954. Collated 2026-12-01."
+locator = "Dominica II Adventus, editorial projection, line 6."
+relationship = "editorial-projection-exact-to-target"
+verification_source_id = "passage.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920.advent-ii-postcommunion"
+verification_locator = "Bonn, Dominica II Adventus, Postcommunion, printed p. 6, PDF p. 110, left column."
+transformations = ["join printed line wraps", "regularize initials", "retain target pointing, spelling and literal conclusion"]
+provenance_evidence = "Mame prints cæléstia and Per Dóminum. Bonn prints cœléstia and Per Dóminum nostrum. Mame, Rubricae generales IX.17, independently gives the words of the longer cue."
+provenance_authority = "Primary page images independently checked by the OpenAI Codex coordinating agent on 2026-12-01."
+provenance_confidence = "high"
+publication_status = "permitted"
+publication_basis = "public-domain"
+surfaces = ["cli", "corpus-data", "download", "print", "public-git", "web"]
+publication_source_ids = ["artifact.triptych.bonn-advent-i-iii-latin-projection.editorial-projection-2026-12-01.nine-prayers-a7d66ecf", "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.advent-ii-postcommunion", "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.latin-five-conclusion-rule-20261026"]
+publication_locator = "Tours Mame 1922, Dominica II Adventus, Postcommunion, printed p. 6, PDF p. 120, left foot and right top columns. Rubricae generales IX.17, printed xlii, PDF p. 54."
+publication_evidence = "The 1922 printing independently supplies the prayer. Mame prints cæléstia and Per Dóminum. Bonn prints cœléstia and Per Dóminum nostrum. Mame, Rubricae generales IX.17, independently gives the words of the longer cue."
+
+[[entries]]
+mass = "advent-3"
+form_id = "main"
+proper = "Collect"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "4ca05df345597df003e020149fc30eafe088b05c5f0ddcd5cca5df0302289a32"
+text_sha256 = "226624d9ee4b5fc31516e2d111687d377e3bf91d45086cd002b37b7db0207a68"
+source_id = "passage.triptych.bonn-advent-i-iii-latin-projection.editorial-projection-2026-12-01.advent-iii-collect"
+target_passage_id = "passage.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920.advent-iii-collect"
+evidence_sha256 = "fa117bf9b13d1175e1b96cf73d0cb1bc5413764bf96743163b97bff1e87bdba5"
+
+[entries.provenance]
+mass = "advent-3"
+form = ""
+proper = "Collect"
+course = ""
+cycle = ""
+occurrence = 1
+text_sha256 = "226624d9ee4b5fc31516e2d111687d377e3bf91d45086cd002b37b7db0207a68"
+provenance_status = "collated"
+source_id = "passage.triptych.bonn-advent-i-iii-latin-projection.editorial-projection-2026-12-01.advent-iii-collect"
+source_date = "Bonn 2004 reimpressio, conformed state c. 1954. Collated 2026-12-01."
+locator = "Dominica III Adventus, editorial projection, line 7."
+relationship = "editorial-projection-exact-to-target"
+verification_source_id = "passage.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920.advent-iii-collect"
+verification_locator = "Bonn, Dominica III Adventus, Collect, printed p. 6, PDF p. 110, left column."
+transformations = ["join printed line wraps", "regularize initials", "retain target pointing, spelling and literal conclusion"]
+provenance_evidence = "The prayer follows Dominica Tertia Adventus on the Bonn page shared with the end of the preceding Mass. Both print Qui vivis."
+provenance_authority = "Primary page images independently checked by the OpenAI Codex coordinating agent on 2026-12-01."
+provenance_confidence = "high"
+publication_status = "permitted"
+publication_basis = "public-domain"
+surfaces = ["cli", "corpus-data", "download", "print", "public-git", "web"]
+publication_source_ids = ["artifact.triptych.bonn-advent-i-iii-latin-projection.editorial-projection-2026-12-01.nine-prayers-a7d66ecf", "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.advent-iii-collect"]
+publication_locator = "Tours Mame 1922, Dominica III Adventus, Collect, printed p. 6, PDF p. 120, right column."
+publication_evidence = "The 1922 printing independently supplies the prayer. The prayer follows Dominica Tertia Adventus on the Bonn page shared with the end of the preceding Mass. Both print Qui vivis."
+
+[[entries]]
+mass = "advent-3"
+form_id = "main"
+proper = "Secret"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "e4c168f5f8e55daaf9a5aaed39eee30d64a0b4ca6c545171a0545e1536c07d93"
+text_sha256 = "7ebe2808182ac441e250821cd53ff409568a309446f064b8dbfd139e5ad2498d"
+source_id = "passage.triptych.bonn-advent-i-iii-latin-projection.editorial-projection-2026-12-01.advent-iii-secret"
+target_passage_id = "passage.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920.advent-iii-secret"
+evidence_sha256 = "99f5592f481fe4ad7b5a6abfcb8c0d8e5c7b5fb101a8c3fefcac0426eb5ca582"
+
+[entries.provenance]
+mass = "advent-3"
+form = ""
+proper = "Secret"
+course = ""
+cycle = ""
+occurrence = 1
+text_sha256 = "7ebe2808182ac441e250821cd53ff409568a309446f064b8dbfd139e5ad2498d"
+provenance_status = "collated"
+source_id = "passage.triptych.bonn-advent-i-iii-latin-projection.editorial-projection-2026-12-01.advent-iii-secret"
+source_date = "Bonn 2004 reimpressio, conformed state c. 1954. Collated 2026-12-01."
+locator = "Dominica III Adventus, editorial projection, line 8."
+relationship = "editorial-projection-exact-to-target"
+verification_source_id = "passage.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920.advent-iii-secret"
+verification_locator = "Bonn, Dominica III Adventus, Secret, printed p. 7, PDF p. 111, left column."
+transformations = ["join printed line wraps", "regularize initials", "retain target pointing, spelling and literal conclusion"]
+provenance_evidence = "Both books print Per Dóminum. The prayer ends before the notice about the other Secrets."
+provenance_authority = "Primary page images independently checked by the OpenAI Codex coordinating agent on 2026-12-01."
+provenance_confidence = "high"
+publication_status = "permitted"
+publication_basis = "public-domain"
+surfaces = ["cli", "corpus-data", "download", "print", "public-git", "web"]
+publication_source_ids = ["artifact.triptych.bonn-advent-i-iii-latin-projection.editorial-projection-2026-12-01.nine-prayers-a7d66ecf", "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.advent-iii-secret"]
+publication_locator = "Tours Mame 1922, Dominica III Adventus, Secret, printed p. 7, PDF p. 121, right column."
+publication_evidence = "The 1922 printing independently supplies the prayer. Both books print Per Dóminum. The prayer ends before the notice about the other Secrets."
+
+[[entries]]
+mass = "advent-3"
+form_id = "main"
+proper = "Postcommunion"
+course = ""
+cycle = ""
+occurrence = 1
+base_text_sha256 = "3a5c3f53e1624f16bf63ce32ca33c9df209d7504729cfa9d1f4a9cf5692d34b4"
+text_sha256 = "94b690ca0c8a7bbe7aa476a0c4cd49d1b3edbc6eef2fb7abb6ca4c3f55328af9"
+source_id = "passage.triptych.bonn-advent-i-iii-latin-projection.editorial-projection-2026-12-01.advent-iii-postcommunion"
+target_passage_id = "passage.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920.advent-iii-postcommunion"
+evidence_sha256 = "36d6a998916710a4e66144f774e3c6eb107aded0f397a7d3d302b0c135748568"
+
+[entries.provenance]
+mass = "advent-3"
+form = ""
+proper = "Postcommunion"
+course = ""
+cycle = ""
+occurrence = 1
+text_sha256 = "94b690ca0c8a7bbe7aa476a0c4cd49d1b3edbc6eef2fb7abb6ca4c3f55328af9"
+provenance_status = "collated"
+source_id = "passage.triptych.bonn-advent-i-iii-latin-projection.editorial-projection-2026-12-01.advent-iii-postcommunion"
+source_date = "Bonn 2004 reimpressio, conformed state c. 1954. Collated 2026-12-01."
+locator = "Dominica III Adventus, editorial projection, line 9."
+relationship = "editorial-projection-exact-to-target"
+verification_source_id = "passage.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920.advent-iii-postcommunion"
+verification_locator = "Bonn, Dominica III Adventus, Postcommunion, printed p. 7, PDF p. 111, right column."
+transformations = ["join printed line wraps", "regularize initials", "retain target pointing, spelling and literal conclusion"]
+provenance_evidence = "Bonn prints Per Dóminum. Mame prints Per Dñm., abbreviating the same word. The standard conclusion opening appears in full at Mame IX.17."
+provenance_authority = "Primary page images independently checked by the OpenAI Codex coordinating agent on 2026-12-01."
+provenance_confidence = "high"
+publication_status = "permitted"
+publication_basis = "public-domain"
+surfaces = ["cli", "corpus-data", "download", "print", "public-git", "web"]
+publication_source_ids = ["artifact.triptych.bonn-advent-i-iii-latin-projection.editorial-projection-2026-12-01.nine-prayers-a7d66ecf", "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.advent-iii-postcommunion", "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.latin-five-conclusion-rule-20261026"]
+publication_locator = "Tours Mame 1922, Dominica III Adventus, Postcommunion, printed p. 7, PDF p. 121, right column. Rubricae generales IX.17, printed xlii, PDF p. 54."
+publication_evidence = "The 1922 printing independently supplies the prayer. Bonn prints Per Dóminum. Mame prints Per Dñm., abbreviating the same word. The standard conclusion opening appears in full at Mame IX.17."

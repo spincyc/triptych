@@ -966,3 +966,237 @@ The inventory refresh, the browser-product descriptor and the release-binding
 refresh that follow are their own records (`src/sources/inventories/`,
 `release/browser-products.json`, `release/public-alpha.json`), and the
 terminal publication gates are the engine's.
+
+## Post-publication correction, 2026-11-30
+
+Made on 30 November 2026, after the three editions were published, by
+`claude-opus-5-5` in a fresh Claude Code harness subagent (dispatched
+reasoning effort high, Claude Code CLI 2.1.332), as post-publication
+correction 0. It is not a stage of `proper-study`: no packet was issued and
+run `dcd652c81ff32c02` stays archived as it was. The maintainer set the scope
+on 2026-11-30 (the top entry of `PROJECT-WORK.md`): in this leaf, the Gregory
+source credit in both studies and the standing advisories STU-017 to STU-021,
+SYN-006 to SYN-008 and HOM-010; outside this leaf, the retirement of the
+chronology event this production added, the advent-2 antiphon citations in
+the postconciliar propers calendar, and the PL 24 containment entry. Widening
+the locus pattern of Bede's *In Marci evangelium expositio* was also asked
+for and was deferred by the maintainer: it moves the source fingerprint that
+reviewed bindings of several leaves pin, and is to follow this correction as
+separate commits. A separate fresh reviewer checks every changed sentence and
+record. In this leaf only these files changed: `sections/90-apparatus.tex`,
+`sections/30-comfort-my-people.tex`, `sections/40-patience-and-the-day.tex`,
+`sections/concise/10-commentary.tex`, `sections/concise/90-apparatus.tex`,
+`sections/homily/10-homily.tex`, `sections/homily/90-note.tex`, the
+generation record's new contribution line and this section. No other
+research record, generated file, evaluation record, `publication.toml`,
+`web-edition.toml` or entrypoint of this leaf was changed.
+
+### Shared records changed with this correction
+
+These are recorded here because this leaf's sealed records name or rest on
+them; the records themselves were changed outside this leaf, by the
+correction's driver and its other worker.
+
+- **The chronology event this production added is retired.** In commit
+  `af16b35fdf` the claimless event `life-of-christ.preaching-of-john-the-baptist`
+  and its Mark 1:4–8 binding were removed from `src/sources/chronology/`.
+  The dated `life-of-christ.john-begins-preaching` already covers Mark 1:1–8
+  and is the event the Scriptural Date and Location appendix shows for the
+  Gospel and the Alleluia verse ("John preaches repentance at the Jordan",
+  A.D. 27–29); no other file depended on the retired ID, and the corpus
+  validates with 298 events. This leaf's sealed records are left as written
+  and now record history: `research/scope.md` section 8.2 still says that this
+  production's research stage added the event, and the context of the Maas
+  ("Jesus Christ", *Catholic Encyclopedia* vol. 8) binding in
+  `research/source-bindings.toml` still names it. The event no longer exists.
+- **Advent-2 antiphon citations.** In
+  `src/sources/calendars/postconciliar/propers.yaml` the Entrance Antiphon and
+  the Communion Antiphon of the Second Sunday of Advent each carry a note of
+  the citation checked in the Missale Romanum 2002 and the ICEL 2010
+  Antiphonary on 2026-11-30 (Cf. Is 30:19, 30; Bar 5:5; 4:36, without Cf.),
+  and the Mass note has a dated note superseding its statement that the two
+  antiphons were unread leads. The reading is recorded in
+  `src/sources/inventories/postconciliar-seasonal-collation-v1.toml` under
+  `advent_2_sunday_antiphons_2026_11_30`. It agrees with the shared
+  formulary's `propers/verified.md`, findings 1, 2 and 5.
+- **PL 24 containment.** `src/sources/inventories/source-containment-v1.toml`
+  now lists two further constituents of PL 24, read on page images of the
+  registered volume: Origen's *Homiliae in Isaiam* in Jerome's Latin (the
+  editors' Admonitio from col. 935, nine homilies from col. 937) and the
+  anonymous *Appendicula* on Isaiah 1:1–6 (cols. 973–978).
+- **Bede's *In Marci* locus pattern.** Deferred, as above; the work record is
+  unchanged.
+
+### Source credits
+
+- **Gregory, both studies.** The scope appendix of each study grouped
+  Gregory's *Homiliae in Evangelia* with Ambrose, Augustine and Bede as read
+  in "electronic Latin texts of the Migne printing" (expansive) or "the Latin
+  text of the Migne printing" (concise), and both References gave "Latin text
+  of the Migne printing". The text bound for Gregory is the Latin Wikisource
+  electronic edition of 17 September 2026, whose edition record lists its
+  printed source as unknown and calls it not a certified Migne transcription.
+  Gregory now stands in his own clause, "Gregory's homilies in the Latin
+  Wikisource electronic edition, which does not name its printed source", and
+  both References read "Latin text, Latin Wikisource electronic edition", the
+  wording the homily's References already used (HOM-009). The homily note
+  agrees and was not changed.
+- **The other credits, checked and left.** Each was followed from
+  `research/source-bindings.toml` to its edition record. Ambrose on Luke: the
+  Corpus Corporum transcription of Migne, PL 15 (1845), reproduced on Latin
+  Wikisource. Augustine on the psalms: the Corpus Corporum transcription of
+  the Maurist text in Migne, PL 36–37, reproduced on Latin Wikisource. Bede on
+  Mark: the Latin Wikisource page, which names Migne PL 92 and Corpus
+  Corporum. All three are electronic Latin texts of the Migne printing, as the
+  credits say. Jerome on Isaiah (PL 24, 1865), Jerome on Matthew (PL 26, 1845)
+  and Bede on 2 Peter (PL 93, 1862) are bound to the Internet Archive PDFs of
+  those volumes, read on page images, as the credits say. The *City of God*
+  is bound to the CSEL 40.2 text, Aquinas to the Parma volume 14, Honorius and
+  Rupert to the Migne volumes PL 172 and 170, Durandus to the Lyon edition of
+  1612, and the Clementine Vulgate to the electronic text whose catalogue
+  names Migne's edition of 1880. Each credit matches.
+
+### Standing advisories
+
+- **STU-017** (`sections/40-patience-and-the-day.tex`). The paragraph on the
+  two Latin forms of 2 Peter 3:10 now ends at "laid open before the judge
+  rather than consumed", option (a) of the finding. The two sentences that
+  followed, which said the point the second strain makes and called the two
+  forms "the two readings", are removed. The second strain stands unchanged.
+- **STU-018** (`sections/30-comfort-my-people.tex`). "The verse sung on this
+  Sunday" is "the verse proclaimed this Sunday": Isaiah 40:2 is in the first
+  reading, and no chant of this Mass sets it.
+- **STU-019.** (a) In section 40 the third strain reads "The warning that
+  follows the seeing of all flesh in Gregory's homily is Luke's next verse",
+  without "joins". (b) The *New American Bible* entry reads "read on the
+  bishops' conference's website; the text is protected and is described, not
+  quoted"; the chronology record binds the introductions in their USCCB web
+  states. (c) The Lectionary entry reads "as given in" for "as witnessed by".
+  (d) The run-in label "Text control." is "Texts used." Items (b) to (d) are
+  in `sections/90-apparatus.tex`.
+- **STU-020** (section 40). Bede's sentence is now introduced as Paul's words
+  with Bede's addition: "He takes Paul's 'the fashion of this world passeth
+  away' (1 Cor 7:31) and adds *non substantia*, 'not its substance':
+  *Praeteriit enim figura hujus mundi, non substantia*." The study's former
+  English of the whole sentence is not repeated, since its two halves are now
+  translated where they stand; the concise commentary already words it so.
+  Checked against the Douay–Rheims 1 Corinthians 7:31 ("For the fashion of
+  this world passeth away") and the PL 93 OCR at physical line 5602
+  (*Praeteriit enim figura hujus mundi, non substantia*, with no reference to
+  Paul in Migne's text).
+- **STU-021** (section 40). "The joy he gives the just" is "the joy of the
+  just", so that the joy is not Gregory's to give.
+- **SYN-006** (`sections/concise/10-commentary.tex`). "Bede, on the same
+  verse, adds a sentence of his own. The Lord baptizes his faithful…" is
+  "Bede, on the same verse, says that the Lord baptizes his faithful in the
+  Spirit 'not only…'"; the quotation is unchanged.
+- **SYN-007** (concise commentary). Jerome's citation now comes first, with
+  Leviticus named as the verse he cites: "(*Commentarii in Matthaeum* I, on
+  Mt 3:3–4, PL 26, cols. 29–30, citing Lev 26:12)". At col. 29 Jerome quotes
+  the verse outright (*dicens: Habitabo in eis, et inambulabo …*, with the
+  Migne reference *Levit. xxvi, 12*), as the correction's review read it on
+  the page image; the expansive study says that he cites the promise of
+  Leviticus 26:12, and research/scope.md section 3.1 gives the reference.
+  The first wording of this repair, "alluding to", understated the citation
+  and was corrected after review (COR-002).
+- **SYN-008** (concise commentary). "As well" is deleted: "Jerome's two Latin
+  forms differ at the verb."
+- **HOM-010** (`sections/homily/10-homily.tex`). The Augustine sentence (49
+  words) is two: "Justice looks down from heaven, Augustine says, when men are
+  made just by the grace of God. To bring that about, the truth was born of
+  the Virgin Mary, so that he could offer a sacrifice for them: the sacrifice
+  of his passion, the sacrifice of the cross." Checked against *Enarratio* 84.13
+  in the tracked Latin: *ut justitia de coelo prospiceret, id est, ut
+  justificarentur homines divina gratia, veritas nata est de Maria virgine; ut
+  posset pro illis justificandis offerre sacrificium, sacrificium passionis,
+  sacrificium crucis*. The Bede sentence (58 words) is two and now stands
+  before the paragraph's conclusion, directly after the sentence saying that
+  the Gospel ended with John's promise, so that "that verse" is Mark 1:8:
+  "Saint Bede, writing on that verse, says that the Lord baptizes his faithful
+  in the Holy Spirit on the day of their baptism, when they are washed for the
+  forgiveness of sins. And he baptizes them every day, Bede says, when by the
+  grace of the same Spirit they are set on fire to do what pleases God." The
+  paragraph then goes on as before, "Everyone here who has been baptized has
+  received that Spirit. Put Jerome's words beside John's promise, and
+  Isaiah's first command is spoken to you: comfort my people", and ends on
+  Isaiah's command. Checked against Bede on Mark 1:8 in the tracked Latin:
+  *Baptizamur autem a Domino in Spiritu sancto, non solum cum in die
+  baptismatis fonte vitae in remissionem peccatorum abluimur, verum etiam
+  quotidie cum per gratiam ejusdem Spiritus ad agenda quae Deo placent
+  accendimur*. Each Father's point stays under his name.
+
+### Homily note, length and pace
+
+The spoken body was recounted by the method stated at iteration 2
+(whitespace-separated words with comment lines and the five `\bigskip`
+commands removed): 1,430 words before this correction, as the note said, and
+1,429 after it. The note now gives 1,429; its pace figures still hold (about
+11.0 minutes at 130 words a minute, 11.4 at 125 and 11.9 at 120). Each of the
+two long sentences is now two: Augustine's of 17 and 31 words, Bede's of 32
+and 26, against a body average of about 20. After the last change, the whole spoken text was read through once,
+silently, for sense and ease of speech; it was not read aloud, as the note
+says. Every other statement of the note was checked against the final text
+and holds: the Fathers' points, the homily's own connections, the texts
+quoted and the exact loci are unchanged.
+
+### Checks and proof
+
+- `tools/tpt document-types refresh --check --leaf claude/<proper>`: current.
+- `make check-proper-components` and `tools/tpt web-edition check --leaf
+  claude/<proper>` (3 reader outputs): pass.
+- `scripts/_proper_study.py check --phase content --mode source` with
+  presentation, format, authority, orientation and orientation-v3
+  requirements, for the study and the synthesis and homily editions: pass.
+- `check-content-preflight` for the research, synthesis and homily editions,
+  all checks (references-used 26, 19 and 8 entries; structural-meta-labels
+  95, 25 and 7 headings; house-voice; restricted-not-reproduced 17 of 77
+  bound, none reproduced): pass.
+- `make check-metadata`: pass.
+- Web probe: the study converted with `tools/web-edition` into the worker's
+  scratch area; every changed passage, including the *Rights* clause added
+  after review, reads as written above (conversion SHA-256
+  `839f8d7049a180470b8307d4a8337e59968dcb3c392c80af548da0aa275c06dd`).
+- Informal author proofs (not a cold print review), built with
+  `tools/print-document build` outside the tree and stamped with their build
+  time, since the sources are uncommitted: study 33 physical pages, concise
+  study 12, homily 4, as reviewed; no overfull or underfull box and no LaTeX
+  warning beyond the shared `epstopdf` shell-escape notice. The study and the
+  concise study were rebuilt after the review repairs; the homily's inputs
+  did not change again. PDF SHA-256: study
+  `9fe88aadef9b471395c13c679c551b9b08a42e5f7eb761e1f38d9043c2c5971e`,
+  concise `222b44fa56e0f047d5cc48f5f7b7e6b9ffc881712a6575e33c583082afb18936`,
+  homily `fd4513344b3361f8ca72515bd8bebac5b295dd51ce746f01c6786fc45687cd54`.
+- All the checks above were run again after the review repairs, with the
+  same results.
+
+### Repairs after the correction's review
+
+The cold review of this correction returned CHANGES_REQUIRED with one
+blocking finding and two advisories for this leaf, and a lower-level note;
+all were repaired in the same session.
+
+- **COR-001.** This section first stated the maintainer's scope as the leaf
+  items only and said that no shared file was changed. Its opening now
+  states the whole scope and limits the file list to this leaf, and the
+  section *Shared records changed with this correction* records the retired
+  chronology event that the sealed `research/scope.md` section 8.2 and the
+  Maas binding still name, the advent-2 antiphon citations, the PL 24
+  containment entry and the deferred Bede locus pattern. No sealed record and
+  no shared file was edited from this leaf.
+- **COR-002.** "Alluding to Lev 26:12" is "citing Lev 26:12" in the concise
+  commentary, and the SYN-007 entry above and the contribution line say so.
+- **COR-003.** The expansive study's *Rights* paragraph had covered Gregory
+  under "the volumes of Migne" while the credit wrongly named Migne. It now
+  adds: "Gregory's Latin, an ancient text in the public domain, is quoted from
+  the Latin Wikisource transcription, which is offered under the Creative
+  Commons Attribution-ShareAlike 3.0 licence (or the GNU Free Documentation
+  License)." The bound artifact records the export as offered under CC BY-SA
+  3.0 Unported, alternatively the GNU FDL, with the repository electing
+  CC BY-SA 3.0 (`rights_status = "licensed"`). The concise study's rights
+  paragraph names only the protected texts and makes no public-domain
+  statement about any edition of the Fathers, so it carries no claim to
+  correct and was left unchanged; the homily note has no rights statement
+  beyond the Douay–Rheims.
+- **Sentence lengths.** "The two changed sentences are now 31 and 32 words"
+  described the longest of the four new sentences; the homily paragraph
+  above now gives all four.

@@ -1,4 +1,4 @@
-"""Three source-reviewed Bonn witness bodies, without changing inherited owners.
+"""Source-reviewed Bonn witness bodies, without changing inherited owners.
 
 This deliberately bounded schema is a target-witness attestation, not a calendar
 rule or a new transcription of the whole pre-1955 recension. Pending review is
@@ -22,8 +22,14 @@ BASE = "roman-1962"
 WITNESS_EDITION = "edition.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920"
 WITNESS_ARTIFACT = "artifact.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920.ia-reimpressio-pdf-b676ce5c"
 WITNESS_HASH = "b676ce5c9598b434ac6b356dd48a49c7e864deb49a45480db1f2a5068738ca1d"
-TARGETS = frozenset(("pentecost", "main", name, "", "", 1)
-                    for name in ("Collect", "Secret", "Postcommunion"))
+ORATIONS = ("Collect", "Secret", "Postcommunion")
+COHORTS = (
+    (SUFFIX, SCHEMA, {"pentecost": ORATIONS}),
+    ("-advent-4" + SUFFIX, "triptych-bonn-advent-4-target-propers/v1",
+     {"advent-4": ("Secret", "Postcommunion")}),
+    ("-advent-1-3" + SUFFIX, "triptych-bonn-advent-1-3-target-propers/v1",
+     {"advent-1": ORATIONS, "advent-2": ORATIONS, "advent-3": ORATIONS}),
+)
 COORDINATE = ("mass", "form_id", "proper", "course", "cycle", "occurrence")
 PIN_FIELDS = (*COORDINATE, "base_text_sha256", "text_sha256", "source_id", "target_passage_id", "evidence_sha256")
 CONTEXT = {
@@ -146,14 +152,25 @@ def locate(document: dict, row: dict):
 def load(root: Path, calendar_root: Path, calendar: str, document: dict,
          sources: dict, *, row_problems, source_problems) -> tuple[list[dict], list[str]]:
     """Return only accepted, fully checked exact body replacements."""
-    path = calendar_root.parent / "inventories" / (calendar + SUFFIX)
-    if not path.is_file():
-        return [], []
+    admitted, problems = [], []
+    for suffix, schema, masses in COHORTS:
+        path = calendar_root.parent / "inventories" / (calendar + suffix)
+        if path.is_file():
+            targets = {(mass, "main", role, "", "", 1)
+                       for mass, roles in masses.items() for role in roles}
+            rows, errors = load_cohort(root, path, calendar, document, sources, schema, targets,
+                                       row_problems=row_problems, source_problems=source_problems)
+            admitted.extend(rows)
+            problems.extend(errors)
+    return ([], problems) if problems else (admitted, [])
+
+
+def load_cohort(root, path, calendar, document, sources, schema, targets, *, row_problems, source_problems):
     try:
         data = tomllib.loads(path.read_text())
         if set(data) != {"schema", "calendar", "base_calendar", "target_context", "review", "entries"}:
             raise ValueError("target overlay has missing or unknown top-level fields")
-        if (data["schema"] != SCHEMA or calendar != CALENDAR
+        if (data["schema"] != schema or calendar != CALENDAR
                 or data["calendar"] != CALENDAR or data["base_calendar"] != BASE
                 or document.get("text_from") != BASE or data["target_context"] != CONTEXT):
             raise ValueError("target overlay calendar/base/witness-state context does not match")
@@ -182,14 +199,14 @@ def load(root: Path, calendar_root: Path, calendar: str, document: dict,
                 receipt["independent"] is not True or not str(receipt["reviewer"]).strip()):
             raise ValueError("accepted target source review must name an independent reviewer")
         entries = data["entries"]
-        if not isinstance(entries, list) or len(entries) != 3:
-            raise ValueError("this target overlay must preserve the exact three-owner cohort")
+        if not isinstance(entries, list) or len(entries) != len(targets):
+            raise ValueError("this target overlay must preserve the exact reviewed owner cohort")
         seen, checked, pins = set(), [], []
         for row in entries:
             if not isinstance(row, dict) or set(row) != {*PIN_FIELDS, "provenance"}:
                 raise ValueError("target entry has missing or unknown fields")
             identity = tuple(row[field] for field in COORDINATE)
-            if identity not in TARGETS or identity in seen:
+            if identity not in targets or identity in seen:
                 raise ValueError("target entry is outside the exact cohort or duplicated")
             seen.add(identity)
             locate(document, row)

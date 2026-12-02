@@ -154,9 +154,9 @@
       return {
         id: side.id, witness: chosen[index] || null,
         label: comparison.dimension === 'bible-edition' ? sideBibles[index].label : comparison.dimension === 'translation-witness' ? chosen[index].label : comparison.dimension === 'reading-alternative'
-          ? state.edition.id + ' · ' + input.T.titleCase(side.id) + ' reading'
+          ? input.T.missalLabel(input.structure) + ' · ' + input.T.titleCase(side.id) + ' reading'
           : comparison.dimension === 'lectionary-cycle'
-          ? state.edition.id + ' · Cycle ' + side.id
+          ? input.T.missalLabel(input.structure) + ' · Cycle ' + side.id
           : input.T.languageName(side.id) + ' orations',
         structure: input.structure, mass: mass, bible: sideBibles[index],
         fragments: loaded[index].fragments, companion: loaded[index].companion
@@ -212,7 +212,7 @@
     const alternatives = built.view.dimension === 'reading-alternative';
     input.typeLine.textContent = bibles ? 'Date-independent Bible renderings' : witnesses ? 'Date-independent translation witnesses' : alternatives ? 'Date-independent reading alternatives' :
       cycles ? 'Date-independent lectionary cycles' : 'Date-independent oration languages';
-    input.metaLine.textContent = input.state.edition.id + ' · ' +
+    input.metaLine.textContent = root.Triptych.missalLabel(input.structure) + ' · ' +
       built.view.sides.map(function (side) {
         return bibles || witnesses ? side.id : alternatives ? root.Triptych.titleCase(side.id) + ' reading' :
           cycles ? 'Cycle ' + side.id : root.Triptych.languageName(side.id);

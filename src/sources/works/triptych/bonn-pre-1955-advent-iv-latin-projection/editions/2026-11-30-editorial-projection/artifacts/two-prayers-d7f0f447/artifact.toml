@@ -1,0 +1,19 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.triptych.bonn-pre-1955-advent-iv-latin-projection.editorial-projection-2026-11-30.two-prayers-d7f0f447"
+edition_id = "edition.triptych.bonn-pre-1955-advent-iv-latin-projection.editorial-projection-2026-11-30"
+artifact_type = "editorial-projection"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "project-created"
+rights_basis = "Triptych offers its editorial transcription and normalization under CC BY 4.0. The Latin words and short endings are independently present in the public-domain Tours Mame 1922 printing. The Bonn layout, rubrics and arrangement are excluded."
+rights_jurisdiction = "United States"
+provenance = "Compared both complete prayers on Bonn printed p. 16 (PDF 120, right column) with Tours Mame printed p. 17 (PDF 131, left column). Both print Per Dóminum. The preceding Mass on Bonn PDF 119 and the distinct Advent IV Collect are outside these source bounds."
+retrieved = "2026-11-30"
+sha256 = "d7f0f447190514f47de8cf13f815e7759f08e4cc8d3fc2ca0bf1cdd93e6f73d7"
+byte_size = 256
+path = "src/sources/works/triptych/bonn-pre-1955-advent-iv-latin-projection/editions/2026-11-30-editorial-projection/artifacts/two-prayers-d7f0f447/two-prayers.txt"
+projected_from = ["artifact.catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920.ia-reimpressio-pdf-b676ce5c", "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ia-scan-pdf-9873693a"]
+transformation = "Join line wraps, regularize ornamental initials and typography, retain Bonn stress, ligatures, pointing and the printed short ending of each prayer. A physical line owns one prayer."
+indexable = true
+encoding = "utf-8"

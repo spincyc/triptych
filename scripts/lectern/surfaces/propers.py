@@ -13,6 +13,7 @@ from .. import bridge, missal
 from ..dialogs import Ask, Pick, Reading, StudyDialog
 from ..reader_navigation import MissalSurface, ReadingNavigation, share
 from ..repo import Refused
+from ..surface import COMPACT
 from ..widgets import Ink, MissalPanel, Panel, ScrollPanel
 
 ADAPTER = "liturgy"
@@ -24,7 +25,7 @@ _YEAR_RE = re.compile(r"\b(1\d{3}|2\d{3})\b")
 def _missal_chip(short: str) -> str:
     """Compact §10 year chip (`1962`, `2008`, `1920`) so pills always fit on one line."""
     match = _YEAR_RE.search(short or "")
-    return match.group(1) if match else (short or "").split()[0]
+    return match.group(1) if match else (short or "Missal").split()[0]
 
 
 def _ordinary_lang_label(entry: dict) -> str:
@@ -347,7 +348,7 @@ class Propers(MissalSurface):
     def _update_status(self, catalogue: dict, query: str) -> None:
         rows = catalogue["rows"]
         status = self.query_one("#propers-status", Static)
-        edition = catalogue.get("short") or self.calendar
+        edition = catalogue.get("short") or catalogue.get("edition") or "Missal edition"
         compact = self.has_class("short") or self.has_class("compact")
         if query.strip() and not self.shown:
             status.update(Ink()(f"No formulary in {edition} matches {query!r}. The search covers {SEARCHED}; "
@@ -408,20 +409,25 @@ class Propers(MissalSurface):
             ink("  " + " · ".join(detail_parts), "$text-muted")
             listing.add_option(Option(ink.content(), id=f"row-{ordinal}"))
         close_group()
-        active = None
-        if self.reading and self.reading[0] == calendar:
-            active = next((f"row-{ordinal}" for ordinal in ordinals if rows[ordinal]["key"] == self.reading[1]
-                           and (rows[ordinal].get("form_id") or "main") == (self.reading[2] or "main")), None)
-        first = (listing.get_option_index(active) if active else
-                 next((index for index in range(listing.option_count)
-                       if not listing.get_option_at_index(index).disabled), None))
-        if first is not None:
-            listing.highlighted = first
-            if active:
-                self.call_after_refresh(listing.scroll_to_highlight)
+        if not self.highlight_reading():
+            listing.highlighted = next((index for index in range(listing.option_count)
+                                        if not listing.get_option_at_index(index).disabled), None)
         self._update_status(catalogue, query)
-        edition = catalogue.get("short") or self.calendar
+        edition = catalogue.get("short") or catalogue.get("edition") or "Missal edition"
         self.query_one("#propers-list-box", Panel).retitle(f"Formularies · {edition}")
+
+    def highlight_reading(self) -> bool:
+        if not self.reading or self.reading[0] != self.calendar:
+            return False
+        rows = (self.catalogues.get(self.calendar) or {}).get("rows") or []
+        for ordinal in self.shown:
+            row = rows[ordinal]
+            if row["key"] == self.reading[1] and (row.get("form_id") or "main") == (self.reading[2] or "main"):
+                listing = self.query_one("#propers-list", OptionList)
+                listing.highlighted = listing.get_option_index(f"row-{ordinal}")
+                self.call_after_refresh(listing.scroll_to_highlight)
+                return True
+        return False
 
     def action_search(self) -> None:
         self.remove_class("focus")
@@ -454,6 +460,7 @@ class Propers(MissalSurface):
 
     def read(self, calendar: str, key: str, form: str | None) -> None:
         self.reading = (calendar, key, form)
+        self.highlight_reading()
         self.show_reading_pane()
         self.comparison = None
         self.fetch()
@@ -474,8 +481,6 @@ class Propers(MissalSurface):
         form = row.get("form_id")
         self.return_from_day = ""
         self.read(self.calendar, row["key"], None if form == "main" else form)
-        listing = self.query_one("#propers-list", OptionList)
-        listing.highlighted = listing.get_option_index(f"row-{ordinal}")
 
     def options(self) -> dict:
         calendar, key, form = self.reading
@@ -542,7 +547,7 @@ class Propers(MissalSurface):
         pair_w = self.pair_column_width() if self._is_wide_spread() else 0
         self._last_pair_width = pair_w
         term_w = self.size.width or (self.app.size.width if self.app else 78)
-        nav_shown = not self.has_class("compact") and not self.has_class("focus") and not compared
+        nav_shown = term_w >= COMPACT and not self.has_class("focus") and not compared
         avail_w = max(24, term_w - (48 if nav_shown else 10))
         rule_w = min(pair_w or 72, avail_w)
         ink._pair_width = pair_w
@@ -553,8 +558,6 @@ class Propers(MissalSurface):
         mode = "Missal" if state.get("ordinary") else "Read"
         language = "English" if state.get("orations") == "en" else "Latin"
         extra = []
-        if state.get("form"):
-            extra.append(f"form {state['form']}")
         if state.get("cycle"):
             extra.append(f"Year {state['cycle']}")
         if state.get("textDisplay") == "latin-and-selected":
@@ -573,6 +576,9 @@ class Propers(MissalSurface):
             ink.line(f"Opened from Day ({self.return_from_day}) · press 1 to return", "bold $day-color")
         # Ceremonial Hand-Missal Header (no raw slug; crisp title + identity ribbon + rule)
         ink.line(mass.get("name") or view["key"], "bold $propers-color")
+        form_name = missal.selected_form(view)
+        if form_name:
+            ink(form_name, "bold").line("  [s] change form", "$text-muted")
         ribbon = []
         if mass.get("kind"):
             ribbon.append(mass["kind"].replace("-", " ").capitalize())
@@ -582,9 +588,12 @@ class Propers(MissalSurface):
         ink.line(" · ".join(ribbon), "$text-muted")
         ink.line("─" * rule_w, "$rule")
 
-        if configured and mass.get("recension"):
+        if configured and mass.get("recension") and not view.get("partialReading"):
             ink.line(mass["recension"], "italic $warning")
-        missal.source_witness(ink, view)
+        if view.get("formularyGap"):
+            missal.formulary_gap(ink, view)
+        else:
+            missal.source_witness(ink, view)
         missal.ordinary_conditions(ink, view, compact=configured)
         for absence in view.get("explicitAbsences") or []:
             reason = absence.get("reason") or ""
@@ -593,11 +602,12 @@ class Propers(MissalSurface):
         if not compared:
             missal.choices(ink, view)
         notice = view.get("notice") or ""
-        if notice and not configured:
+        if notice and not configured and not view.get("partialReading"):
             complete = missal.is_complete_notice(notice, recension=mass.get("recension"))
             style = "italic $text-muted" if complete else "italic $warning"
             ink.line(missal.format_coverage_notice(notice), style)
-        if not configured and state.get("ordinary") and (view.get("ordinary") or {}).get("advisory"):
+        if (not configured and not view.get("formularyGap") and not view.get("partialReading") and
+                state.get("ordinary") and (view.get("ordinary") or {}).get("advisory")):
             ink.line(view["ordinary"]["advisory"], "italic $text-muted")
         self.navigation.begin((view["calendar"], view["key"], state.get("form")), box, text)
         if compared:
@@ -627,6 +637,7 @@ class Propers(MissalSurface):
                 if not path.get("beforeEventId"):
                     missal.blocks(ink, path["blocks"], accent="$propers-color", pair_width=pair_w)
             for event in view.get("events") or []:
+                missal.withheld_positions(ink, view, event["id"])
                 if not self.rubrics and (event.get("element") or {}).get("kind") == "rubric":
                     continue
                 for path in view.get("sourcePaths") or []:
@@ -636,6 +647,7 @@ class Propers(MissalSurface):
                     label = missal.event_label(event, indent_children=bool(state.get("ordinary")))
                     self.navigation.mark(event["id"], label, ink)
                 missal.events(ink, {**view, "events": [event]}, rubrics=self.rubrics, accent="$propers-color")
+            missal.withheld_positions(ink, view, None)
         text.update(ink.content())
         if self.pending_source_role:
             locations = [event["id"] for event in view.get("events", [])
@@ -938,10 +950,9 @@ class Propers(MissalSurface):
 
     def action_choose(self) -> None:
         view = self.view or {}
-        form_items: list = []
+        form_items = [(("proper-form", form), label) for form, label in missal.form_options(view)]
         proper_items: list = []
         cycle_items: list = []
-        ordinary_groups: list[tuple[str, list]] = []
 
         historical = [event.get("sourceLocalActorChoice") for event in view.get("events") or []
                       if (event.get("sourceLocalActorChoice") or {}).get("available")]
@@ -954,7 +965,7 @@ class Propers(MissalSurface):
         proper_choice_ids = {e["id"] for e in view.get("events") or [] if e.get("kind") == "proper-choice"}
         for choice in view.get("unresolvedChoices") or []:
             ident = choice.get("id") or ""
-            if ident in path_ids or ident in proper_choice_ids or ident.startswith(("proper-condition/", "common-set:")):
+            if ident in path_ids or ident in proper_choice_ids or ident.startswith(("proper-form:", "proper-condition/", "common-set:")):
                 continue
             reason = missal.clean_choice_reason(choice, view)
             for option in choice.get("options") or []:
@@ -964,9 +975,6 @@ class Propers(MissalSurface):
                 if not option["unavailable"] and option.get("properChoices"):
                     proper_items.append((("source-path", option["properChoices"]), option["label"]))
         cycles: list[str] = []
-        for form in (view.get("mass") or {}).get("forms") or []:
-            if form["id"] != (self.reading[2] or "main"):
-                form_items.append((("proper-form", form["id"]), f"{form['name']}"))
         for event in view.get("events") or []:
             selected = event.get("selected") or {}
             if selected.get("kind") == "cycle-alternatives":
@@ -988,29 +996,18 @@ class Propers(MissalSurface):
             cycle_items.append((("cycle", cycle), f"Cycle {cycle}{mark}"))
         if cur_cycle:
             cycle_items.append((("cycle", None), "Every cycle, kept apart (no year chosen)"))
-        ordinary = view.get("ordinary") or {}
-        for group in ordinary.get("variants") or []:
-            selected = (ordinary.get("selection") or {}).get(group["group"])
-            gname = group.get("name") or group["group"]
-            gitems = []
-            for option in group.get("options") or []:
-                mark = " (selected)" if option["id"] == selected else ""
-                app = option.get("applicability")
-                app_note = (" — applicability unresolved" if app == "unresolved"
-                            else (" — not appointed here" if app == "inapplicable" else ""))
-                gitems.append((("ordinary-variant", group["group"], option["id"]),
-                               f"{option['name']}{app_note}{mark}"))
-            if gitems:
-                ordinary_groups.append((gname, gitems))
+        ordinary = (view.get("ordinary") or {}) if missal.has_ordinary_frame(view) else {}
 
         groups: list[tuple[str, list]] = []
         if form_items:
-            groups.append(("Formulary Form", form_items))
+            groups.append(("Mass form", form_items))
         if cycle_items:
             groups.append(("Lectionary Cycle", cycle_items))
         if proper_items:
             groups.append(("Proper Options", proper_items))
-        groups.extend(ordinary_groups)
+        for name, options in missal.ordinary_variant_groups(ordinary):
+            groups.append((name, [(("ordinary-variant", *variant) if variant else None, label)
+                                  for variant, label in options]))
 
         offers: list = []
         sections: dict[int, str] = {}
@@ -1030,6 +1027,8 @@ class Propers(MissalSurface):
             kind = value[0]
             if kind.startswith("proper-form"):
                 self.reading = (self.reading[0], self.reading[1], value[1])
+                self.highlight_reading()
+                self.show_reading_pane()
             elif kind == "cycle":
                 selection["cycle"] = value[1]
             elif kind == "proper-choice":
@@ -1051,5 +1050,6 @@ class Propers(MissalSurface):
                 return
             self.again()
 
-        self.app.push_screen(Pick("Choose", offers, "The sources leave this open. Nothing is chosen by order.",
+        title = "Choose a Mass form" if form_items and len(groups) == 1 else "Choose"
+        self.app.push_screen(Pick(title, offers, "The sources leave this open. Nothing is chosen by order.",
                                   sections=sections or None), picked)

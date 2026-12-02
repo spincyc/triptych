@@ -1,0 +1,150 @@
+# Blocking findings standing against this publication, the
+# verdicts its evaluation lanes reached, and the observations
+# they recorded outside their own criteria. Written by tpt after
+# each evaluation of this leaf.
+#
+# One record, several stages. Every entry names the stage that
+# raised it, [[stages]] says what each stage last said, and an
+# evaluation replaces its own stage's entries and leaves every
+# other stage's alone -- so what the content evaluation found
+# still stands here after the synthesis evaluation has spoken. A
+# stage that looked and found nothing leaves an empty list
+# rather than no entry: "evaluated, nothing stands" and
+# "nobody has looked" are different facts, per stage.
+#
+# The keys directly below these comments describe the write that
+# last touched this file, and count every stage's entries
+# together. They are its summary line. What a given stage found
+# is in that stage's [[stages]] entry and in the entries naming
+# it -- reading the top-level stage as the record's one stage is
+# the mistake this schema exists to stop.
+#
+# It exists because a run's own results live under build/, which
+# is ignored, which `make clean` and `wt tidy` delete without
+# asking, and which nothing preserves between productions.
+#
+# Nothing reads this back into a run. Carrying findings from one
+# production into the next wants doing where the run's identity
+# can cover it -- a committed record, or this file's hash in the
+# run id and the acceptance audit -- and until then this is a
+# record for people.
+#
+# Escalations -- defects in artifacts no stage of the run may
+# write: guidance, the source library, the tools, the workflow --
+# are written here too, from the run's whole ledger, so that the
+# decision they ask of a maintainer outlives the run directory.
+#
+# Accepted findings are true defects a lane judged not worth a
+# repair round, with the reason it judged so. Advisories are
+# defects that did not merit blocking. Both are here because a
+# verdict that dies with the run is met again by the next cold
+# read as though nobody had ever weighed it, and weighed again --
+# which is how a document in good shape spends a whole iteration
+# budget. A later evaluation reads these before it raises.
+
+standing_findings_schema = 4
+record_type = "standing-blocking-findings"
+document = "liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent"
+provider = "gpt"
+run_id = "ee78737ed037f9e7"
+workflow = "proper-study"
+workflow_version = 20
+stage = "web-review"
+iteration = 0
+disposition = "PASS"
+standing = 0
+accepted_count = 0
+advisory_count = 4
+observation_count = 0
+
+[[stages]]
+stage = "homily-review"
+iteration = 1
+disposition = "PASS"
+run_id = "ee78737ed037f9e7"
+workflow = "proper-study"
+workflow_version = 20
+standing = 0
+accepted_count = 0
+advisory_count = 1
+observation_count = 0
+
+[[stages]]
+stage = "research-review"
+iteration = 2
+disposition = "PASS"
+run_id = "ee78737ed037f9e7"
+workflow = "proper-study"
+workflow_version = 20
+standing = 0
+accepted_count = 0
+advisory_count = 1
+observation_count = 0
+
+[[stages]]
+stage = "study-review"
+iteration = 1
+disposition = "PASS"
+run_id = "ee78737ed037f9e7"
+workflow = "proper-study"
+workflow_version = 20
+standing = 0
+accepted_count = 0
+advisory_count = 1
+observation_count = 0
+
+[[stages]]
+stage = "synthesis-review"
+iteration = 1
+disposition = "PASS"
+run_id = "ee78737ed037f9e7"
+workflow = "proper-study"
+workflow_version = 20
+standing = 0
+accepted_count = 0
+advisory_count = 1
+observation_count = 0
+
+[[stages]]
+stage = "web-review"
+iteration = 0
+disposition = "PASS"
+run_id = "ee78737ed037f9e7"
+workflow = "proper-study"
+workflow_version = 20
+standing = 0
+accepted_count = 0
+advisory_count = 0
+observation_count = 0
+
+[[advisories]]
+stage = "homily-review"
+id = "HOM-NARRATIVE-01"
+severity = "advisory"
+location = "sections/homily/10-body.tex, lines 7 and 13"
+problem = "“Then he tells them” can carry the Jerusalem envoys into the next day’s testimony, whose hearers John 1:29–34 leaves unnamed. “The friend who goes to help them” describes a response that Philippians 4:3 records only as Paul’s request. Neither detail is needed for the invitation to confession."
+required_result = "At line 7, “John describes how God showed him who would baptize with the Holy Spirit” leaves the audience open. At line 13, “When Paul prays for God’s peace to guard their hearts, he includes the friend he has asked to help them.”"
+
+[[advisories]]
+stage = "research-review"
+id = "RES-LASANCE-RANK"
+severity = "advisory"
+location = "research/scope.md, Governing Mass and edition, pp. 110–113 of Lasance/Walsh"
+problem = "Lasance p. 110, digital leaf 111, heads the Mass “Sunday of the Second Class.” The research identifies the 1962 first-class rank correctly and notes the older additional prayers, but leaves this difference in the handmissal heading implicit."
+required_result = "When describing the older handmissal’s rubrics, give its second-class heading beside the first-class heading on p. 4 of the 1962 Missal. Keep the 1962 rank as the basis for precedence on 13 December."
+
+[[advisories]]
+stage = "study-review"
+id = "STU-007"
+severity = "advisory"
+location = "sections/20-commentary.tex:55, ‘In his love for the people of this land’"
+problem = "After the preceding paragraph names Jacob’s descendants and their return to their land, ‘the people of this land’ can sound as though Bellarmine means the inhabitants of Israel alone. In his first explanation of Psalm 84 he identifies the land as the earth God gave mankind to inhabit and expressly includes the nations grafted into Israel when he explains ‘Jacob’. His sequence from God’s decree to bodily resurrection is otherwise accurately presented."
+required_result = "If revisiting this paragraph, make Bellarmine’s own scope explicit. For example, ‘Bellarmine understands the blessed land here as the earth God gave mankind. Out of love for its people the Father determined to send his Son.’"
+
+[[advisories]]
+stage = "synthesis-review"
+id = "SYN-004"
+severity = "advisory"
+location = "sections/concise/04-themes.tex:13, opening sentence after the revised close of line 11"
+problem = "“Israel makes just such a request” now immediately follows Chrysostom’s promise that the offender will answer to the Judge. A reader can briefly hear the Gradual as a request for judgment on an adversary before the paragraph identifies the actual plea for the Shepherd to come."
+required_result = "Name the petition at the transition, for example, “In the Gradual Israel asks its Shepherd to come.”"

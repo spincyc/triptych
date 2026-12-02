@@ -1,6 +1,8 @@
 """Finite qualified rights basis rejects changed authority and scope."""
 import copy
+import dataclasses
 import importlib.util
+import json
 from pathlib import Path
 import sys
 import tempfile
@@ -14,15 +16,29 @@ from importlib.util import module_from_spec, spec_from_loader
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "scripts"))
 import _proper_qualified_latin as Q
+import _proper_finite_latin_20261029 as finite
 
 
 class QualifiedLatinTests(unittest.TestCase):
     def test_received_owners_and_meaningful_mutations(self):
         sidecar = tomllib.loads((ROOT / "src/sources/inventories/roman-1962-proper-latin-provenance-v1.toml").read_text())
-        rows = [{**sidecar["defaults"], **row} for row in sidecar["entries"]
-                if row.get("publication_basis") == Q.BASIS]
-        self.assertEqual(len(rows), 2)
+        rights = tomllib.loads((ROOT / Q.RIGHTS_PATH).read_text())
+        authority = f"{rights['adoption']}#sha256:{rights['adoption_sha256']}"
+        inventory = [{**sidecar["defaults"], **row} for row in sidecar["entries"]]
+        rows = [row for row in inventory if row.get("publication_authority") == authority]
         self.assertEqual(Q.authority_problems(ROOT), [])
+        self.assertCountEqual([tuple(row[field] for field in Q.KEY_FIELDS) for row in rows],
+                              [tuple(scope["latin_key"]) for scope in rights["scopes"]])
+
+        successor = json.loads((ROOT / finite.ADOPTION_PATH).read_text())
+        later_rows = [row for row in inventory if row.get("publication_basis") == Q.BASIS
+                      and row.get("publication_authority") != authority]
+        self.assertCountEqual([tuple(row[field] for field in Q.KEY_FIELDS) for row in later_rows],
+                              [tuple(scope["key"]) for scope in successor["scopes"]])
+        for row in later_rows:
+            with self.subTest(owner=row["mass"], proper=row["proper"]):
+                self.assertTrue(finite.claims_row(row))
+                self.assertEqual(finite.row_problems(row), [])
         for row in rows:
             self.assertEqual(Q.row_problems(row), [])
             for field, value in [("text_sha256", "0" * 64),
@@ -114,7 +130,7 @@ class QualifiedIntegrationTests(unittest.TestCase):
         cls.sources={key:record.data for key,record in cls.library.records.items()}
         cls.calendar_root=ROOT/"src/sources/calendars"
 
-    def test_three_calendars_and_exact_Bonn_three_are_conserved(self):
+    def test_three_calendars_and_exact_Bonn_owners_are_conserved(self):
         import _proper_latin as L
         import _proper_target_overrides as target
         roman, problems=L.publication_records(self.calendar_root,"roman-1962",registered_sources=self.sources)
@@ -127,7 +143,7 @@ class QualifiedIntegrationTests(unittest.TestCase):
         self.assertEqual(len(child),len(roman))
         expected_overrides, problems=L.target_overrides(self.calendar_root,"roman-pre-1955",registered_sources=self.sources)
         self.assertEqual(problems, [])
-        self.assertEqual(len(expected_overrides),3)
+        self.assertEqual(len(expected_overrides),14)
         bonn={L.LatinKey.from_mapping(row["provenance"]):dict(row["provenance"],_target_context=dict(target.CONTEXT)) for row in expected_overrides}
         self.assertEqual({k:r for k,r in child.items() if r.get("publication_status")=="permitted"},bonn)
         for key,parent in roman.items():
@@ -209,6 +225,12 @@ class QualifiedIntegrationTests(unittest.TestCase):
                 dest=root/artifact["path"];dest.parent.mkdir(parents=True,exist_ok=True)
                 dest.write_bytes((ROOT/artifact["path"]).read_bytes())
             library=copy.copy(self.library);library.root=root
+            # The cache fingerprints these independent roots as well as the
+            # permission files. Concurrent work in the checkout is outside this fixture.
+            library.source_root = root / "src/sources"
+            library.publication_roots = []
+            library.records = {key: dataclasses.replace(record, path=root / record.path.relative_to(ROOT))
+                               for key, record in self.library.records.items()}
             def qualified_readings(corpus):
                 return [passage["reading"] for work in corpus for edition in work["editions"]
                         for passage in edition["passages"] if passage["id"] in {s["source_id"] for s in Q.SCOPES}]

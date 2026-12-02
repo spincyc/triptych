@@ -1,0 +1,19 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.vigil-epiphany-six-commemoration-prayers"
+edition_id = "edition.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam"
+artifact_type = "image-checked-transcription"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "Transcription of six bounded prayers in the Roman Missal printed at Tours by Mame in 1922, in the United States public domain. The historical text is excluded from project licensing."
+rights_jurisdiction = "United States"
+provenance = "Read from the physical page images of the 1922 Tours printing (PDF pp. 150, 158–160) and compared with the native Vigil positions in the Bonn conformed printing (PDF pp. 150–152). Independently reviewed from page images by the OpenAI Codex coordinating agent on 1 December 2026. Each passage identifies the actual location of its words and any separate appointment."
+retrieved = "2026-12-01"
+sha256 = "79c0a253602e90cf16096311dacbec5fd4213248d7489e87eb086f9ac14a116d"
+byte_size = 1205
+path = "src/sources/works/catholic-church/missale-romanum/editions/1922-tours-mame-editio-quarta-iuxta-typicam/artifacts/vigil-epiphany-six-commemoration-prayers/six-prayers.txt"
+derived_from = "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ia-scan-pdf-9873693a"
+transformation = "Join physical line wraps and regularize display initials, horizontal spaces and accent-ligature encoding. Omit red typographic parentheses around conclusions; preserve their actual words, spelling and punctuation. No short conclusion is expanded."
+indexable = true
+encoding = "utf-8"

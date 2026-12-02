@@ -253,7 +253,7 @@
     // two names the propers page shows and out of the same designator registry.
     return rows.map((row) => ({
       id: row.calendar,
-      label: row.edition_short || row.edition || T.titleCase(row.calendar),
+      label: T.missalLabel(row, true),
       edition: row.edition || null,
       code: row.code || null,
       commemorates: row.commemorates !== false
@@ -617,7 +617,7 @@
         branch.winner.row != null
           ? (branch.winner.optional ? ' stands highest at ' : ' takes the day at ') +
             Model.placeWord(rubrics) + ' ' + branch.winner.row +
-            (branch.winner.class ? ', class ' + branch.winner.class : '') + '.'
+            (branch.winner.class && !branch.winner.grade ? ', class ' + branch.winner.class : '') + '.'
           : ' takes the day.'));
       node.appendChild(took);
       if (branch.winner.rowLabel) {
@@ -932,7 +932,7 @@
     if (held.text_from) {
       const base = missalNamed(held.text_from);
       head.appendChild(T.el('p', 'row-meta',
-        'Text served from ' + ((base && (base.edition || base.label)) || held.text_from) +
+        'Text served from ' + T.missalLabel(base) +
         '. This recension states no text of its own here.'));
     } else if (held.stated) {
       head.appendChild(T.el('p', 'row-meta',
@@ -1420,11 +1420,16 @@
       note.setAttribute('data-text-absence', language.lang + ':' + selected.reason);
       section.appendChild(note);
     }
-    // Offer the complete selected prayer once at its opening. Its individual
-    // paragraphs share this source, as do the remaining elements in Browse.
-    if (language && language.lang === 'en' && /^prex-eucharistica\/(te-igitur|prex-eucharistica-(ii|iii|iv))$/.test(element.key)) {
-      const publisher = (element.missal_witness_links || []).find(link => link.url.startsWith('https://rmhealey.com/docs/RMU/#'));
-      if (publisher) section.appendChild(T.publishedPrayerLink(publisher));
+    // The publisher prints the Eucharistic Prayer in one place. Each dismissal
+    // owns a source link at its selected formula, including the two link-only texts.
+    const dismissal = (element.conditions || []).some(row => row.variable === 'dismissal');
+    const prayerOpening = /^prex-eucharistica\/(te-igitur|prex-eucharistica-(ii|iii|iv))$/.test(element.key);
+    if (language && (dismissal || prayerOpening && language.lang === 'en')) {
+      const links = (element.missal_witness_links || []).filter(link =>
+        (link.languages || [link.language]).includes(language.lang));
+      const source = links.find(link => link.url.startsWith('https://rmhealey.com/docs/RMU/#')) ||
+        (dismissal ? links[0] : null);
+      if (source) section.appendChild(T.publishedPrayerLink(source, true));
     }
     const anywhere = translations.length > 0;
     for (const one of languagesOf(file)) {
@@ -2013,7 +2018,7 @@
     T.fillSelect(missalSelect, missals.map((one) => ({
       value: one.id,
       label: one.label,
-      title: one.edition || one.code || one.id
+      title: T.missalLabel(one)
     })));
 
     // One fetch, at start-up, for which missals have an Ordinary at all. It is

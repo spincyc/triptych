@@ -78,7 +78,7 @@ author_aliases:
     Migne's Patrologia Latina 52 does ('SANCTI PETRI CHRYSOLOGI ARCHIEPISCOPI RAVENNATIS'), and the
     harvest names him without it. Both name the bishop of Ravenna whose sermons that volume prints.
 schema: triptych-commentary-fragment-loci/v1
-updated: '2026-11-30'
+updated: '2026-12-01'
 numbering: vulgate
 # ONE TEXT UNDER TWO NAMES (Rule 15). Where the library holds one text as two or
 # more passage records under disputed attributions, the catena hangs it once,
@@ -35969,6 +35969,11 @@ fragments:
     names the Ember Saturday before Christmas and the basilica but gives no year for this particular sermon. No
     individual year is established in these exact witnesses.
 - passage_id: passage.gregory-the-great.homiliae-in-evangelia.wikisource-web-2026-09-17.7.1-4-john-1
+  english_versions:
+  - passage_id: passage.gregory-the-great.homiliae-in-evangelia.1908-bute-winter.advent-3-lesson-7
+    coverage: excerpt
+    basis: Bute’s Advent III Mattins lesson VII renders the opening of Homily VII §1, from John’s humility
+      to his membership in Christ. It stops before the question of Elijah and translates none of §§2–4.
   work_id: work.gregory-the-great.homiliae-in-evangelia
   work_alias:
     author: Gregory the Great
@@ -36133,15 +36138,6 @@ fragments:
   work_alias:
     author: John Chrysostom
     work: Homiliae in epistulam ad Philippenses
-  composition_date_unestablished: >-
-    A numeric composition date for this individual homily has not been established. Pauline Allen's introduction
-    to John Chrysostom, Homilies on Paul's Letter to the Philippians (Society of Biblical Literature, 2013),
-    printed pages xii-xiii, read on 2026-10-23 in the actual publisher PDF registered as
-    artifact.john-chrysostom.homilies-on-philippians.2013-sbl-allen.publisher-pdf-861fbb6c, explains that the
-    individual homilies cannot be securely located or dated. The historical Oxford/NPNF preface's Constantinople
-    assignment was also read but supplies no secure year for Homily XIV; no locality, author-life, printing,
-    translation or retrieval date is substituted. This records the project's unresolved dating of the homily,
-    without calling its checked commentary text or received authorship uncertain.
   numbering: vulgate
   extent:
     token: Phil
@@ -36149,16 +36145,14 @@ fragments:
     first_verse: 4
     last_chapter: 4
     last_verse: 9
-  basis: >-
-    The complete historical English Homily XIV opens with Philippians 4:4-7 and continues with explicit lemmata
-    and exposition on Ver. 8 (line 22376) and Ver. 9 (line 22387) before its closing moral exhortation. Its
-    direct biblical unit therefore reaches Philippians 4:4-9 rather than stopping at the opening 4:4-7 lemma.
-    Checked body is retained at container physical lines 22279-22526 inside segment homily-14 (lines 22275-22561);
-    inline numeric footnote markers [671]-[676] and the separate editorial footnote block (lines 22529-22561)
-    stand outside the explicit transcription. Supporting biblical citations in the moral exhortation receive no
-    separate Scripture edges. The volume's own credits name W. C. Cotton as translator and John A. Broadus as
-    reviser and note author. This is the checked historical English witness, not an original-Greek or fresh
-    print-image collation.
+  basis: Complete Homily XIV, from the opening Philippians 4:4–7 lemma through the exposition of 4:8–9 and
+    the exhortation ending with the doxology. The next homily begins at line 22564. The edition’s inline reference
+    calls remain in its text; the separately printed Broadus notes follow the homily. The Oxford preface credits
+    W. C. Cotton with the English translation, revised by John A. Broadus (NPNF I.13, lines 16493–16495 and
+    16557–16559).
+  composition_date_unestablished: The section heading and Oxford preface give no year for Homily XIV. The
+    work record and the edition’s research on the dating of individual homilies leave its composition date
+    open.
 - passage_id: passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-84-verse-2
   work_id: work.robert-bellarmine.commentary-on-the-book-of-psalms
   work_alias:
@@ -36171,15 +36165,12 @@ fragments:
     first_verse: 2
     last_chapter: 84
     last_verse: 2
-  basis: >-
-    O'Sullivan's historical English, Psalm 84, explanation 1 (line 2993 of historical-text-357551e1), directly
-    expounding canonical Vulgate Psalm 84:2 ('Lord, thou hast blessed thy land... Thou hast turned away the
-    captivity of Jacob'; Hebrew-offset verse 1 because Vulgate verse 1 is the superscription). Checked complete
-    paragraph with neighboring explanations; wording follows the registered eCatholic historical-text derivative
-    without claiming 1866 Duffy page-image collation.
-  composition_date_unestablished: >-
-    The dedication describes work on the commentary in relation to Bellarmine's cardinalate. It does not date
-    this exposition. The translator's publication in 1866 is a separate event.
+  basis: Complete O’Sullivan English explanation 1 under Psalm 84, checked against the preceding heading and
+    adjacent explanations and located in the Duffy 1866 scan, physical PDF pages 266–267. The Vulgate numbers
+    the superscription as verse 1. The exact digital wording is from the tracked historical-text derivative.
+  composition_date_unestablished: The edition’s dedication relates the beginning of the commentary to Bellarmine’s
+    elevation to the cardinalate. Neither the dedication nor the heading gives a composition year for this
+    psalm exposition.
 - passage_id: passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-84-verse-3
   work_id: work.robert-bellarmine.commentary-on-the-book-of-psalms
   work_alias:
@@ -36192,15 +36183,106 @@ fragments:
     first_verse: 3
     last_chapter: 84
     last_verse: 3
-  basis: >-
-    O'Sullivan's historical English, Psalm 84, explanation 2 (line 2995 of historical-text-357551e1), directly
-    expounding canonical Vulgate Psalm 84:3 ('Thou hast forgiven the iniquity of thy people. Thou hast covered
-    all their sins'; Hebrew-offset verse 2 because Vulgate verse 1 is the superscription). Checked complete
-    paragraph with neighboring explanations; wording follows the registered eCatholic historical-text derivative
-    without claiming 1866 Duffy page-image collation.
-  composition_date_unestablished: >-
-    The dedication describes work on the commentary in relation to Bellarmine's cardinalate. It does not date
-    this exposition. The translator's publication in 1866 is a separate event.
+  basis: Complete O’Sullivan English explanation 2 under Psalm 84, checked against the preceding heading and
+    adjacent explanations and located in the Duffy 1866 scan, physical PDF pages 266–267. The Vulgate numbers
+    the superscription as verse 1. The exact digital wording is from the tracked historical-text derivative.
+  composition_date_unestablished: The edition’s dedication relates the beginning of the commentary to Bellarmine’s
+    elevation to the cardinalate. Neither the dedication nor the heading gives a composition year for this
+    psalm exposition.
+- passage_id: passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-84-verse-4
+  work_id: work.robert-bellarmine.commentary-on-the-book-of-psalms
+  work_alias:
+    author: Robert Bellarmine
+    work: Explanatio in Psalmos
+  numbering: vulgate
+  extent:
+    token: Ps
+    first_chapter: 84
+    first_verse: 4
+    last_chapter: 84
+    last_verse: 4
+  basis: Complete O’Sullivan English explanation 3 under Psalm 84, checked against the preceding heading and
+    adjacent explanations and located in the Duffy 1866 scan, physical PDF pages 266–267. The Vulgate numbers
+    the superscription as verse 1. The exact digital wording is from the tracked historical-text derivative.
+  composition_date_unestablished: The edition’s dedication relates the beginning of the commentary to Bellarmine’s
+    elevation to the cardinalate. Neither the dedication nor the heading gives a composition year for this
+    psalm exposition.
+- passage_id: passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-84-verse-5
+  work_id: work.robert-bellarmine.commentary-on-the-book-of-psalms
+  work_alias:
+    author: Robert Bellarmine
+    work: Explanatio in Psalmos
+  numbering: vulgate
+  extent:
+    token: Ps
+    first_chapter: 84
+    first_verse: 5
+    last_chapter: 84
+    last_verse: 5
+  basis: Complete O’Sullivan English explanation 4 under Psalm 84, checked against the preceding heading and
+    adjacent explanations and located in the Duffy 1866 scan, physical PDF pages 266–267. The Vulgate numbers
+    the superscription as verse 1. The exact digital wording is from the tracked historical-text derivative.
+  composition_date_unestablished: The edition’s dedication relates the beginning of the commentary to Bellarmine’s
+    elevation to the cardinalate. Neither the dedication nor the heading gives a composition year for this
+    psalm exposition.
+- passage_id: passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-84-coxe-1
+  work_id: work.augustine.enarrationes-in-psalmos
+  work_alias:
+    author: Augustine of Hippo
+    work: Enarrationes in Psalmos
+  numbering: vulgate
+  extent:
+    token: Ps
+    first_chapter: 84
+    first_verse: 1
+    last_chapter: 84
+    last_verse: 1
+  basis: The entire opening section in Coxe’s abridged English Psalm LXXXV explains the superscription and
+    the end as Christ. The NPNF heading is at line 41518. The next section begins to expound the first verse
+    after the title. Coxe’s ellipses and note calls are preserved. In canonical numbering the title is Psalm
+    84:1.
+  composition_date_unestablished: The NPNF heading and introduction do not date this particular exposition.
+    The 1888 printing is the date of the English edition.
+- passage_id: passage.gregory-the-great.homiliae-in-evangelia.1908-bute-winter.advent-3-lesson-7
+  work_id: work.gregory-the-great.homiliae-in-evangelia
+  work_alias:
+    author: Gregory the Great
+    work: Homiliae in Evangelia
+  numbering: vulgate
+  extent:
+    token: John
+    first_chapter: 1
+    first_verse: 20
+    last_chapter: 1
+    last_verse: 20
+  basis: Bute, Winter, p. 241, Advent III, Mattins lesson VII. The office lesson translates the opening of
+    Gregory VII §1, which expounds John’s confession in John 1:20. Its four sentences follow the Latin from
+    the commendation of John’s humility to his share in Christ’s greatness; the Latin then turns to Elijah.
+    The lesson heading and its Gospel incipit are excluded.
+  composition_date_unestablished: Gregory’s Latin heading places this sermon at St Peter’s on the Fourth Sunday
+    of Advent. Neither that heading nor Bute’s identification supplies the individual year of preaching.
+- passage_id: passage.augustine.de-civitate-dei.ccel-web-2026-09-17.10.6
+  work_id: work.augustine.de-civitate-dei
+  work_alias:
+    author: Augustine of Hippo
+    work: De civitate Dei
+  numbering: vulgate
+  extent:
+    token: Rom
+    first_chapter: 12
+    first_verse: 1
+    last_chapter: 12
+    last_verse: 6
+  text_date: 413
+  text_date_basis: Schaff’s preface in the controlling CCEL volume at lines 90–93
+    and Dods’s preface at 350–353 date the work to 413–426. The ordering year is the
+    start of that range. No separate year for X.6 is claimed.
+  basis: The chapter explains offering the body and renewing the mind in Romans 12:1–2
+    before Augustine quotes 12:3–6a and identifies the Church’s many members as one
+    offering in Christ. The biblical quotation ends with differing gifts according
+    to grace, before the direction about prophecy in verse 6. Compare CCEL lines 15792–15805,
+    15810–15833 and attached notes 15845–15851 with the Clementine and Douay text
+    of Romans 12. The liturgical Secret is this study’s doctrinal application.
 - passage_id: passage.cassiodorus.expositio-psalmorum.2026-11-30-latin-monumenta.cassiodorus-ps84-v2
   work_id: work.cassiodorus.expositio-psalmorum
   work_alias:
@@ -36239,26 +36321,6 @@ fragments:
   composition_date_unestablished: >-
     The present historical text and its web presentation do not date this psalm's exposition. No composition
     year appears on this work record.
-- passage_id: passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-84-coxe-1
-  work_id: work.augustine.enarrationes-in-psalmos
-  work_alias:
-    author: Augustine of Hippo
-    work: Enarrationes in Psalmos
-  composition_date_unestablished: >-
-    The Augustinus.it chronology table at Psalm 84 reports Zarb's date after 410 without an upper bound or
-    individual year; the CCEL NPNF text and its prefatory matter do not date this individual sermon.
-  numbering: vulgate
-  extent:
-    token: Ps
-    first_chapter: 84
-    first_verse: 1
-    last_chapter: 84
-    last_verse: 1
-  basis: >-
-    Complete English section 1 of Psalm LXXXV (Vulgate Psalm 84) in Coxe's condensed NPNF I.8 edition (lines
-    41520-41526), expounding the Vulgate Psalm 84:1 superscription 'A Psalm for the end, to the sons of Core'
-    with Rom 10:4 and John 14:6. Internal ellipses reflect Coxe's abridgment of Latin §1 and the second half
-    of Latin §2.
 - passage_id: passage.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.84-2
   english_versions:
   - passage_id: passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-84-coxe-1
