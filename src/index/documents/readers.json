@@ -1,5 +1,5 @@
 {
- "generation_commit": "55074ff843b1ca3994f906ba9870495bbcdca661",
+ "generation_commit": "e1802951903fbbcb674224e409f6070cd53d8c01",
  "readers": {
   "claude/articles/canon-law/clerical-celibacy-chastity-and-continence": {
    "canonical": "articles/canon-law/clerical-celibacy-chastity-and-continence",
@@ -6670,6 +6670,156 @@
    "release_status": "alpha",
    "source_format": "latex",
    "title": "Second Sunday of Advent: Concise Study (1962 Roman Missal)"
+  },
+  "gemini/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent": {
+   "canonical": "liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gemini/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "document": "liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent",
+    "eligibility": "eligible",
+    "inspected": "2026-12-02",
+    "inspected_by": "gemini (proper-study v20 run c7211069584a7010, cold web-review iteration 0)",
+    "inspection": "Independent cold web-review (iteration 0, PASS, 0 findings) verified the full converted Markdown (148,736 bytes, 808 lines, 22,709 words; sha256:9e0260a8fe7ba615acdc270bacf1a6901e5d513bd16420f6ebbef4193c3c60f0; derived revision timestamp 2026-12-01T23:47:34Z on committed source closure e8dbf2682a) and its rendered HTML via scripts/_markdown_render.py, scripts/_web_reader_markup.py, scripts/_publication_reader.py, release/public-alpha/layout.html, release/public-alpha/assets/site.css, and src/web/browser/shared/publication-reader.css in headless Chromium DOM audits and visual screenshots at 1280px, 760px, 500px, and 375px widths against canonical TeX sources (main.tex, sections/01-10, generated/scriptural-date-location.tex, research/chronology-table.tex, research/chronology-annotations.tex, generation-metadata.tex, propers/verified.md) with 23/23 primary-witness quotation spot-checks in src/sources/works/; synthesis (52,886 bytes) and homily (18,733 bytes) companions remain converter-verified only.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-01",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gemini/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/generation-metadata.tex",
+    "src/gemini/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/main.tex",
+    "src/gemini/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/proper-components.toml"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gemini/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent",
+   "edition": "main",
+   "entrypoint": "src/gemini/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gemini/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent",
+   "kind": "proper-1962",
+   "provider": "gemini",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Third Sunday of Advent: 1962 Roman Missal Study"
+  },
+  "gemini/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent-homily": {
+   "canonical": "liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gemini/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent-homily"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "document": "liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent",
+    "eligibility": "eligible",
+    "inspected": "2026-12-02",
+    "inspected_by": "gemini (proper-study v20 run c7211069584a7010, cold web-review iteration 0)",
+    "inspection": "Independent cold web-review (iteration 0, PASS, 0 findings) verified the full converted Markdown (148,736 bytes, 808 lines, 22,709 words; sha256:9e0260a8fe7ba615acdc270bacf1a6901e5d513bd16420f6ebbef4193c3c60f0; derived revision timestamp 2026-12-01T23:47:34Z on committed source closure e8dbf2682a) and its rendered HTML via scripts/_markdown_render.py, scripts/_web_reader_markup.py, scripts/_publication_reader.py, release/public-alpha/layout.html, release/public-alpha/assets/site.css, and src/web/browser/shared/publication-reader.css in headless Chromium DOM audits and visual screenshots at 1280px, 760px, 500px, and 375px widths against canonical TeX sources (main.tex, sections/01-10, generated/scriptural-date-location.tex, research/chronology-table.tex, research/chronology-annotations.tex, generation-metadata.tex, propers/verified.md) with 23/23 primary-witness quotation spot-checks in src/sources/works/; synthesis (52,886 bytes) and homily (18,733 bytes) companions remain converter-verified only.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-01",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gemini/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/generation-metadata.tex",
+    "src/gemini/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/homily.tex",
+    "src/gemini/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/proper-components.toml"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gemini/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent-homily",
+   "edition": "homily",
+   "entrypoint": "src/gemini/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/homily.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gemini/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent-homily",
+   "kind": "proper-1962",
+   "provider": "gemini",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Third Sunday of Advent: Homily (1962 Roman Missal)"
+  },
+  "gemini/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent-synthesis": {
+   "canonical": "liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gemini/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent-synthesis"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "document": "liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent",
+    "eligibility": "eligible",
+    "inspected": "2026-12-02",
+    "inspected_by": "gemini (proper-study v20 run c7211069584a7010, cold web-review iteration 0)",
+    "inspection": "Independent cold web-review (iteration 0, PASS, 0 findings) verified the full converted Markdown (148,736 bytes, 808 lines, 22,709 words; sha256:9e0260a8fe7ba615acdc270bacf1a6901e5d513bd16420f6ebbef4193c3c60f0; derived revision timestamp 2026-12-01T23:47:34Z on committed source closure e8dbf2682a) and its rendered HTML via scripts/_markdown_render.py, scripts/_web_reader_markup.py, scripts/_publication_reader.py, release/public-alpha/layout.html, release/public-alpha/assets/site.css, and src/web/browser/shared/publication-reader.css in headless Chromium DOM audits and visual screenshots at 1280px, 760px, 500px, and 375px widths against canonical TeX sources (main.tex, sections/01-10, generated/scriptural-date-location.tex, research/chronology-table.tex, research/chronology-annotations.tex, generation-metadata.tex, propers/verified.md) with 23/23 primary-witness quotation spot-checks in src/sources/works/; synthesis (52,886 bytes) and homily (18,733 bytes) companions remain converter-verified only.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-01",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gemini/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/generation-metadata.tex",
+    "src/gemini/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/proper-components.toml",
+    "src/gemini/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/synthesis.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gemini/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent-synthesis",
+   "edition": "synthesis",
+   "entrypoint": "src/gemini/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/synthesis.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gemini/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent-synthesis",
+   "kind": "proper-1962",
+   "provider": "gemini",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Third Sunday of Advent: 1962 Roman Missal Concise Study"
   },
   "gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception": {
    "canonical": "liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception",
