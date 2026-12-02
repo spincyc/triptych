@@ -5,7 +5,7 @@ This is Triptych's provider-neutral operational memory. Read it together with
 handoff, and before reporting completion. “Published,” “built,” “committed,”
 “pushed,” “review copy,” and “complete” are different states.
 
-Last reconciled: 2026-12-01.
+Last reconciled: 2026-12-02.
 
 ## Septuagint source and commentary indexes, 1 December 2026
 
@@ -27,7 +27,7 @@ books and 16 references for Greek works or constituents. It distinguishes
 historical exegesis, evidence of reception, and modern scholarship.
 Rabanus’s complete first lemma on Esther 1:1–2 and Augustine’s exposition
 on Obadiah 1:17 and 1:21 are now in the Catena. Augustine also invokes
-Colossians 1:13. The result is 2,252 held fragments, with 19 Old Testament
+Colossians 1:13. The 1 December workspace held 2,252 fragments, with 19 Old Testament
 books and 13 New Testament books represented. The indexed count for every
 book includes every reviewed extent and deduplicates each passage ID.
 
@@ -38,6 +38,14 @@ new bodies matched their original source segments and appeared only at their
 reviewed verses. The final corpus and reader checks passed across 89,469
 files and 61,643 source records. The final release check found zero stale
 bindings.
+
+On 2 December the Catena and Septuagint changes were rebased onto the main
+revision `8a32387e26`. The [book index](docs/septuagint-index.md) now counts
+2,270 distinct fragments across 32 biblical books. Gregory’s Advent III
+lesson VII was present on both branches. Its published source records and
+research bindings retain their original bytes. The Scripture record adds
+the separately checked evidence for the translation. Publication to main
+and the automatic Pages deployment are tracked with this deliverable.
 
 ## Catena sourcing, cross-references and reader navigation, 30 November 2026
 

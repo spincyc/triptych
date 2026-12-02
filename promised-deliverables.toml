@@ -4,7 +4,7 @@ schema_version = 1
 id = "septuagint-source-cross-index-2026-12-01"
 owner = "guidance/bibles-for-agents.md"
 promise = "Identify, source, index and cross-index the Septuagint with edition-native text and the Catena's book and commentary records."
-state = "complete"
+state = "candidate"
 
   [[deliverables.requirements]]
   id = "witnesses"
@@ -29,6 +29,12 @@ state = "complete"
   criterion = "Replay the coverage, source, resolver and generated-index checks on the local branch and record significant limitations."
   status = "pass"
   evidence = ["PROJECT-WORK.md", "tools/tests/test_septuagint.py", "tools/tests/test_septuagint_crosswalk.py", "release/browser-products.json", "src/index/corpus/index.json"]
+
+  [[deliverables.requirements]]
+  id = "main-publication"
+  criterion = "Reconcile the Catena and Septuagint changes with current main, push the verified tree to GitHub main, and verify the automatic Pages deployment and live Catena."
+  status = "open"
+  evidence = ["PROJECT-WORK.md", "docs/septuagint-index.md", "release/browser-products.json"]
 
 [[deliverables]]
 id = "catena-held-loci-and-navigation-2026-11-30"
