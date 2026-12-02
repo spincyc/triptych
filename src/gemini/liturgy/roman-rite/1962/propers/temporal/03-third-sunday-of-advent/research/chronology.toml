@@ -610,8 +610,8 @@ scope = "John"
 [[elements]]
 key = "offertory"
 name = "Offertory"
-refs = ["Psalm 84:2"]
-loci = ["Ps.84.2"]
+refs = ["Psalm 84:2", ""]
+loci = ["Ps.84.2", "Ps.84.3"]
 status = "composition-only"
 reason = ""
 publication_status = "composition-only"
@@ -635,6 +635,11 @@ locus = "Ps.84.2"
 inherited = true
 scope = "Ps.41 Ps.42 Ps.43 Ps.44 Ps.45 Ps.46 Ps.47 Ps.48 Ps.83 Ps.84 Ps.86 Ps.87"
 
+[[elements.claims.reaches]]
+locus = "Ps.84.3"
+inherited = true
+scope = "Ps.41 Ps.42 Ps.43 Ps.44 Ps.45 Ps.46 Ps.47 Ps.48 Ps.83 Ps.84 Ps.86 Ps.87"
+
 [[elements.publication_claims]]
 relation = "composition"
 subject = "composition.psalms-of-the-sons-of-korah"
@@ -650,6 +655,11 @@ sources = ["artifact.catholic-encyclopedia.volume-12.new-york-1911.newadvent-125
 
 [[elements.publication_claims.reaches]]
 locus = "Ps.84.2"
+inherited = true
+scope = "Ps.41 Ps.42 Ps.43 Ps.44 Ps.45 Ps.46 Ps.47 Ps.48 Ps.83 Ps.84 Ps.86 Ps.87"
+
+[[elements.publication_claims.reaches]]
+locus = "Ps.84.3"
 inherited = true
 scope = "Ps.41 Ps.42 Ps.43 Ps.44 Ps.45 Ps.46 Ps.47 Ps.48 Ps.83 Ps.84 Ps.86 Ps.87"
 

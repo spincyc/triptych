@@ -96,6 +96,24 @@ the workflow packet's declared `high` or `xhigh` requirement);
    `src/gemini/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/evaluations/proper-study-results/c7211069584a7010/`
    via `tools/proper-study-run-archive` without redaction flags (60/60 packets
    and 60/60 results verified byte-exact, zero machine-path or user-home leaks).
-2. **Native print compilation (`tools/native-print-compile`):** Verified after
-   archiving and `origin/main` integration (exact post-merge counts recorded
-   below once reconciliation completes).
+2. **Native print compilation (`tools/native-print-compile`):** All three admitted
+   editions compiled cleanly over the merged tree under pinned
+   `wasmtex-2026-47ff73bab1a2e548` (`pdftex`, 2 passes each, `failed: []`,
+   `problems: []`): canonical expansive study (`38` pages, `546,925` bytes),
+   concise comparative study (`12` pages, `394,156` bytes), and spoken homily
+   (`4` pages, `291,747` bytes).
+3. **Reconciliation with `origin/main` (`22d960d461`):** Merged `origin/main`
+   (`05a4a84ea5`, which gained GPT's 1962 Third Sunday of Advent publication,
+   Claude Advent II Year B corrections, 1920 Missal restorations, and commit
+   `18ff53ff73` distinguishing the Advent III Offertory citation from its
+   unnumbered closing clause) into `feature/triptych/propers`. Preserved both
+   GPT and Gemini authorizations in `guidance/liturgy/propers-production-plan.md`
+   and both provider cells and canonical markers in `library/traditional-latin-mass.md`,
+   adopted `origin/main`'s published versions of 5 overlapping source-library
+   records, merged 6 unique new Catena edges into `src/sources/commentary/fragment-loci.yaml`
+   (`2,229` fragments), regenerated Advent III generated chronology (`15`
+   generated orientation rows, zero authored prose edits), refreshed
+   `gemini-publications-v1.toml` and `source-family-migration-v1.toml`,
+   refreshed the corpus index, browser products, and release bindings to a fixed
+   point, and verified all local native-print and GitHub Pages deployment gates
+   before fast-forward pushing to `origin/main`.
