@@ -5,7 +5,16 @@ This is Triptych's provider-neutral operational memory. Read it together with
 handoff, and before reporting completion. “Published,” “built,” “committed,”
 “pushed,” “review copy,” and “complete” are different states.
 
-Last reconciled: 2026-12-01.
+Last reconciled: 2026-12-02.
+
+## GPT U.S. Third Sunday of Advent, Year B, 13 December 2026
+
+<!-- promised-deliverable: gpt-pc-s03-b-2026-12-13 -->
+
+The maintainer requested the Novus Ordo propers workflow and publication
+to main. The postconciliar registry assigns Lectionary no. 8 to `PC-S03-B`.
+The production plan opens the GPT target for 13 December. Research,
+independent review, the three readers and publication are pending.
 
 ## GPT Third Sunday of Advent in the 1962 Missal, 13 December 2026
 
