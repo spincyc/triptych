@@ -1,0 +1,34 @@
+{
+  "artifact_path": "src/gemini/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/homily.tex",
+  "disposition": "PASS",
+  "finding_dispositions": [
+    {
+      "id": "HOM-001",
+      "note": "Recast exegetical paragraphs in sections/20-homily.tex into the preacher's plain voice with four selective, non-consecutive patristic attributions (Chrysostom L5, Gregory L19, Augustine L23, Leo L27), removing all repeated 'Preaching...' formulas and detached Roman place cues while keeping full attributions in sections/21-homily-note.tex.",
+      "outcome": "repaired"
+    },
+    {
+      "id": "HOM-002",
+      "note": "Quoted Isaiah 35:4 verbatim first as the prophet's promise in sections/20-homily.tex L25 before describing what the choir sings at Communion (omitting vengeance, addressing the fainthearted directly, and singing communal 'our God'/'will save us' with the ancient Greek Bible), and updated sections/21-homily-note.tex L10 to neutral comparative wording citing the Septuagint noted by St. Jerome (PL 24, col. 389).",
+      "outcome": "repaired"
+    },
+    {
+      "id": "HOM-003",
+      "note": "Restored verbatim Douay-Rheims Luke 6:25 ('Woe to you that now laugh.') at L5, matched John 1:19 ('priests and Levites') at L11 while placing the Pharisaic identity and Gregory's Homily VII \u00a7 3 envy remark accurately on vv. 24-25 at L17, and attributed the shoe-unloosing marriage custom honestly at L19 to St. Gregory's recounting of ancient custom rather than Mosaic law.",
+      "outcome": "repaired"
+    },
+    {
+      "id": "HOM-004",
+      "note": "Qualified sections/20-homily.tex L1 to 'On this Sunday alone of Advent' and updated sections/21-homily-note.tex L4 and L20 (AAS 50, p. 654, nn. 81 a, 83 a-b) to clarify that optional rose (RG 131) and solo organ or harmonium (n. 83 b) distinguish Sunday from weekday repetitions of this Mass separately from Advent-feast organ permissions under n. 83 a.",
+      "outcome": "repaired"
+    },
+    {
+      "id": "HOM-005",
+      "note": "Restricted Augustine's integrated Tractate IV citation in sections/21-homily-note.tex L6 to \u00a7\u00a7 1, 3, 5-6 (matching L8's exclusion of IV \u00a7 9 and V \u00a7\u00a7 7-8, 11, aligned in L24), removed unused Leo Sermons XVI.2 and XVII.1 from L6 and L29, explicitly labeled Heb. Ps. 85 in L6, and removed the raw TeX whitespace token count from reader-facing L4.",
+      "outcome": "repaired"
+    }
+  ],
+  "iteration": 1,
+  "stage": "derive-homily",
+  "summary": "Repaired all five blocking findings (HOM-001 through HOM-005) and both advisories (HOM-006 and HOM-007) across sections/20-homily.tex and sections/21-homily-note.tex without modifying any sealed research, expansive study, or concise synthesis files. Recast the spoken body in the preacher's plain voice with four selective patristic attributions (once each for Chrysostom, Gregory, Augustine, and Leo), fixed the Isaiah 35:4 Communion narration and neutral Septuagint comparison, restored verbatim Luke 6:25 and accurate John 1:19/24-25 Pharisaic and Gregory Homily VII attributions, qualified the 1962 Advent Sunday organ rubric alongside AAS 50 n. 83 a, removed the Augustine Tractate IV \u00a7 9 contradiction, unused Leo Sermons XVI.2/XVII.1, unlabeled Hebrew psalm reference, and raw-token leak from the terminal note, and cleared all four oral-clarity points in HOM-006 plus the four secondary Gospel verses and exact Jerome/Schuster loci in HOM-007. Recounted 1,477 spoken words (10.9-11.8 min at 125-135 wpm; 11.4-12.3 min at 120-130 wpm), verified a balanced 4-page scratch homily PDF, and passed all homily preflight, provenance, metadata, web-edition, document-schema, and research/synthesis non-regression checks."
+}

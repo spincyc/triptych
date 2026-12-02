@@ -1,0 +1,376 @@
+{
+  "disposition": "CHANGES_REQUIRED",
+  "findings": [
+    {
+      "id": "SYN-009",
+      "location": "sections/14-concise-commentary.tex L23",
+      "problem": "Compressing St. Thomas Aquinas's liturgical comparison on Phil. 4:6 (Super Epistolam ad Philippenses lectura, cap. IV, lect. 1, Dessain 1857 Vol. 2, pp. 398-399, lines 42264-42298) distorts which Pauline term maps to the closing 'Per Dominum' of a Roman collect. The sentence lists Paul's four terms in verse order and appends ', closing Per Dominum (\"Through our Lord\")' onto 'and petitions (petitiones, Matt. 7:7) present specific needs'. In Aquinas's text (and in the accepted expansive study, sections/06-lane-ordered-joy.tex L29), the Church's collects arrange those four elements in a distinct liturgical order: first God is invoked (oratio), second a divine benefit is recalled (commemoratur divinum beneficium, corresponding to gratiarum actio), third a benefit is asked (petitiones), and fourth the obsecratio is placed ('Quarto ponitur obsecratio, per Dominum nostrum, etc.'). Because this sentence omits Aquinas's four-part collect order and attaches 'Per Dominum' to 'petitiones', it misrepresents Aquinas's attribution and leaves the next sentence's reference to 'a separate commemorative clause' ungrounded for a reader who has not consulted the expansive study.",
+      "repair_target": "synthesis",
+      "required_result": "Rewrite sections/14-concise-commentary.tex L23 so that Paul's four definitions remain distinct from Aquinas's four-part collect sequence, explicitly stating that Aquinas places the invocation first, the commemoration of a divine benefit second, the petition third, and the obsecratio ('Per Dominum', 'Through our Lord') fourth, so the comparison with today's three Roman orations (including the absence of a separate commemorative clause and the Secret/Postcommunion 'Per Dominum' obsecratio) is accurate and self-contained.",
+      "severity": "blocking"
+    },
+    {
+      "id": "SYN-010",
+      "location": "sections/14-concise-commentary.tex L25",
+      "problem": "An iteration-1 edit introduced an inaccurate page citation for St. Thomas Aquinas's exposition of Phil. 4:7 ('pax Dei' as 'tranquillitas ordinis', guarding 'corda' and 'intellegentias'), changing 'p. 399' to 'pp. 398--399'. In the bound tracked Dessain 1857 Vol. 2 witness (src/sources/works/thomas-aquinas/in-omnes-pauli-epistolas-commentaria/editions/1857-dessain-volume-2/artifacts/book-ocr-2b7b11dc/source.txt), printed p. 398 runs lines 42189-42290 (col. 1 header '398 AD PHI', col. 2 header 'LIPPENSES'), and printed p. 399 runs lines 42293-42394 (col. 1 header 'CAPUT' at line 42293, col. 2 header 'IV. 399' at line 42345). Aquinas's exposition of v. 7 ('Deinde cum dicit: Et pax, etc.', 'tranquillitas ordinis', and 'corda vestra' / 'intelligentias vestras', lines 42322-42374) lies wholly on p. 399, agreeing with sections/06-lane-ordered-joy.tex L31 ('p. 399').",
+      "repair_target": "synthesis",
+      "required_result": "Restore the Dessain 1857 Vol. 2 page citation at sections/14-concise-commentary.tex L25 from 'pp.~398--399' to 'p.~399', matching both the tracked Dessain 1857 Vol. 2 witness and sections/06-lane-ordered-joy.tex L31.",
+      "severity": "blocking"
+    },
+    {
+      "id": "SYN-011",
+      "location": "sections/06-lane-ordered-joy.tex L14; sections/14-concise-commentary.tex L13",
+      "out_of_scope_reason": "sections/14-concise-commentary.tex is within REVIEW_SCOPE; direct collation of its Aquinas Latin quotation on L13 against the bound Dessain 1857 Vol. 2 witness (p. 398, lines 42195-42197) showed that the ungrammatical Latin 'ne se effluat' and reflexive English 'pour itself out' originated upstream in sections/06-lane-ordered-joy.tex L14 from misreading the OCR abbreviation 'se.' (= 'sc.', scilicet), a raw OCR pattern not audited in prior rounds that requires study-level repair before synthesis can mirror the corrected quotation.",
+      "problem": "Both sections/06-lane-ordered-joy.tex L14 and sections/14-concise-commentary.tex L13 print an OCR-corrupted Latin quotation attributed to St. Thomas Aquinas on Phil. 4:5 ('ne se effluat per voluptates sicut facit gaudium mundi... quod non vertatur in dissolutionem') and translate the phantom reflexive 'se' into English as 'lest it pour itself out through pleasures as worldly joy does'. In the bound tracked Dessain 1857 Vol. 2 OCR witness (src/sources/works/thomas-aquinas/in-omnes-pauli-epistolas-commentaria/editions/1857-dessain-volume-2/artifacts/book-ocr-2b7b11dc/source.txt, p. 398, lines 42195-42197), the printed text reads 'Item debet esse moderatum, ne se. / eiflual per voluptates sicut facit gau> / dium mundi.' Across the exact same chapter of that OCR file (lines 42117, 42195, 42330, 42370, 42371, 42379), 'se.' with a period is the consistent OCR misreading of 'sc.' (scilicet, 'namely'). Furthermore, Latin effluo is intransitive and takes no reflexive accusative 'se'. Dropping the period turned the abbreviation 'sc.' into ungrammatical reflexive Latin ('ne se effluat') and distorted the English translation.",
+      "repair_target": "study",
+      "required_result": "Repair sections/06-lane-ordered-joy.tex L14 (and subsequently sections/14-concise-commentary.tex L13 during synthesis rederivation) to print Aquinas's actual Latin 'ne sc. effluat per voluptates sicut facit gaudium mundi' (or expanded 'ne scilicet effluat per voluptates sicut facit gaudium mundi') and revise the English rendering from reflexive 'lest it pour itself out' to non-reflexive 'lest it spill out' or 'lest it flow out' through pleasures as worldly joy does.",
+      "severity": "blocking"
+    },
+    {
+      "id": "SYN-012",
+      "location": "sections/14-concise-commentary.tex L15",
+      "problem": "Two minor compression imprecisions appear in L15: (1) 'optional rose vestments and solo organ or harmonium belong solely to Sunday, yielding to violet on Monday' grammatically links 'solo organ or harmonium' to 'yielding to violet', whereas rose yields to violet and solo organ yields to weekday silence or chant accompaniment; (2) joining Dom Prosper Gueranger's Mass-rites remark on p. 206 ('thinks it just to lessen somewhat the austerity of this penitential season by the innocent cheerfulness of her sacred rites') with 'so \"her tone is one of gladness\"' lightly telescopes p. 206 (Mass rites) and p. 207 (where 'her tone is one of gladness' describes the Night Office's new Invitatory, Prope est iam Dominus).",
+      "required_result": "While already editing sections/14-concise-commentary.tex, tighten L15 so rose vestments yield to violet and solo organ yields to weekday silence on Monday, and note briefly that Gueranger's 'her tone is one of gladness' (p. 207) describes the day's Night Office Invitatory alongside the Mass rites of p. 206.",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 1,
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "roman-1962",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "concise-inventory",
+          "kind": "front-matter",
+          "path": "sections/11-concise-inventory.tex",
+          "references": []
+        },
+        {
+          "depends_on": [
+            "concise-inventory"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "concise-overview",
+          "kind": "front-matter",
+          "path": "sections/12-concise-overview.tex",
+          "references": []
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "epistle",
+            "gradual",
+            "gospel",
+            "offertory",
+            "communion"
+          ],
+          "key": "concise-chronology",
+          "kind": "front-matter",
+          "path": "generated/scriptural-date-location-page.tex",
+          "references": [
+            "research/chronology-annotations.tex",
+            "research/chronology-table.tex"
+          ]
+        },
+        {
+          "depends_on": [
+            "concise-inventory",
+            "concise-overview"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "concise-themes",
+          "kind": "front-matter",
+          "path": "sections/13-concise-themes.tex",
+          "references": []
+        },
+        {
+          "depends_on": [
+            "concise-themes"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "concise-commentary",
+          "kind": "integrated-commentary",
+          "path": "sections/14-concise-commentary.tex",
+          "references": []
+        },
+        {
+          "depends_on": [
+            "concise-commentary"
+          ],
+          "element_keys": [],
+          "key": "concise-apparatus",
+          "kind": "terminal-apparatus",
+          "path": "sections/15-concise-apparatus.tex",
+          "references": []
+        }
+      ],
+      "document": "liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent",
+      "element_keys": [
+        "introit",
+        "collect",
+        "epistle",
+        "gradual",
+        "alleluia",
+        "gospel",
+        "offertory",
+        "secret",
+        "communion",
+        "postcommunion"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "Gregory the Great",
+            "Augustine of Hippo",
+            "Bonaventure",
+            "Cassiodorus"
+          ],
+          "carrying_authors": [
+            "Gregory the Great",
+            "Augustine of Hippo"
+          ],
+          "component_keys": [
+            "lane-hidden-presence"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "hidden-presence",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "authors": [
+            "John Chrysostom",
+            "Jerome",
+            "Augustine of Hippo",
+            "Rupert of Deutz",
+            "William Durandus"
+          ],
+          "carrying_authors": [
+            "John Chrysostom",
+            "Jerome"
+          ],
+          "component_keys": [
+            "lane-joy-under-trial"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "joy-under-trial",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "authors": [
+            "Thomas Aquinas",
+            "Robert Bellarmine",
+            "Bonaventure",
+            "Cornelius a Lapide"
+          ],
+          "carrying_authors": [
+            "Thomas Aquinas",
+            "Robert Bellarmine",
+            "Bonaventure"
+          ],
+          "component_keys": [
+            "lane-ordered-joy"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "ordered-joy",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "authors": [
+            "Alfredo Ildefonso Schuster",
+            "Leo the Great",
+            "Augustine of Hippo",
+            "Prosper Gu\u00e9ranger",
+            "John Beleth",
+            "Amalarius of Metz"
+          ],
+          "carrying_authors": [
+            "Alfredo Ildefonso Schuster",
+            "Leo the Great",
+            "Augustine of Hippo"
+          ],
+          "component_keys": [
+            "lane-stational-vigil"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "stational-vigil",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-chronology",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent",
+    "files": {
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/preamble.tex": "93c252c481a4938db4b70b9f09a0edeaa667a0db8bf94e643caa07e7f2b34619",
+      "src/common/propers-format.tex": "7fd57a91416b5e024011f781e2f124fa2fe07132fbec315abb6f5c0c323ceeec",
+      "src/gemini/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/generated/scriptural-date-location-page.tex": "c23eeb7d0c6ad31f1394a8edc64ca010a8ac0819278f0845c7b6ae529e61151c",
+      "src/gemini/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/research/chronology-annotations.tex": "41249ff0be746bebf0225b7e8fed073c22e7d16e82420333d80956fbb9828baf",
+      "src/gemini/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/research/chronology-table.tex": "b622ca3fbaf23fa1a26c186c848171f92da767577b8399e9da53d590dc113ffe",
+      "src/gemini/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/sections/11-concise-inventory.tex": "d471b12b86008b40a9e20dc4825fb3c51f287a360c3c442350e3563b5b1a03ba",
+      "src/gemini/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/sections/12-concise-overview.tex": "b7d68220142e960fff03d61b5c45d5289b88ecaa2616835f72910f971fdb4546",
+      "src/gemini/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/sections/13-concise-themes.tex": "30d985fbdab767f7a9a3eb6fa98a4443ddcf5169de8e5872ecade8cfb560e290",
+      "src/gemini/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/sections/14-concise-commentary.tex": "74a44f729406fedc41fe1e58f4e1a7645b3dc4c26e7ab4d825b7883dc1d7d9c1",
+      "src/gemini/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/sections/15-concise-apparatus.tex": "c7b52cb36c5d1ec677a64cf8b33a17b171da50297bbf7089620ff2f8f1261c06",
+      "src/gemini/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/synthesis.tex": "57eefd7f99160b40553b622226d242bf85d1c1bbb2f6b54785a816b7b90d61ad"
+    },
+    "generation_provenance": {
+      "src/gemini/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "20",
+            "81d5ea24d5b46f918fcf703ca2c7f13dd9b7154fa34b674219fac23785449f64",
+            "c7211069584a7010",
+            "8e7095fc7ec13d92b7b5bd86ce2a6a1e70cfb291",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "provider": "gemini",
+    "review": "synthesis",
+    "schema": 1
+  },
+  "stage": "synthesis-review",
+  "summary": "Independent cold review of the concise comparative study for liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent (synthesis.tex, sections/11-concise-inventory.tex through sections/15-concise-apparatus.tex, and generated/scriptural-date-location-page.tex; Sunday, 13 December 2026). Blind reading of sections/11-14 alone before consulting the expansive study recovered all four distinct interpretations (I Hidden Presence and Humility of the Voice; II Joy Under Trial and Nearness of the Judge; III Ordered Joy, Indwelling Grace, and Prayer; IV Vatican Station, Ministry, and Cleansing), their controlling questions, carrying authors, exegetical divergences, and pastoral bearings. Passage-to-occurrence/place/date lookups on rendered page 2 (generated/scriptural-date-location-page.tex via research/chronology-table.tex) confirmed usability: Epistle Phil. 4:4-7 pairs Composition (Philippians; Rome to Philippi in the cited account) with Proposals span A.D. 61-64; Communion Is. 35:4 pairs Traditional attribution (Isaias, ministry in Souvay's traditional account; Judah and Jerusalem) with B.C. 740-701; Gradual Ps. 79:2 (Vg.; Heb. 80) separates Historical setting (Occasion date unresolved) from Composition (Psalms; Before c. 165 B.C.); Gospel John 1:19-28 separates Narrated event (Date unresolved) from Composition (John; Ephesus traditionally; Proposals span c. A.D. 90-100); Vulgate/Hebrew numbering is explicit (shared-projection note: Offertory lists printed cue Ps. 84:2 rather than sung Ps. 84:2-3a, and Alleluia has no marginal Scripture cue in 1962). Independent source collation, content preflight (all 12 checks plus provenance-matches-run), document-types currency, component checks, and a settled 3-pass scratch PDF build (12 physical pages, embedded Latin Modern fonts, exact triptych:concise:* page markers on pp. 1, 2, 3-4, 5, zero warnings/overfull boxes, pages 1-5 and 12 visually inspected) verified all iteration-0 repairs (SYN-001 through SYN-008) cleanly, except for one newly introduced Dessain page-citation regression (SYN-010). Limit: Dessain 1857 Vol. 2 facsimile PDF is not hydrated locally, so Aquinas Philippians collation relies on the bound tracked Dessain 1857 Vol. 2 OCR witness (book-ocr-2b7b11dc). Verdict: CHANGES_REQUIRED for three blocking source/compression defects on St. Thomas Aquinas's Super Philippenses (SYN-009, SYN-010 owned by synthesis; SYN-011 originating upstream in study) plus one minor synthesis advisory (SYN-012)."
+}

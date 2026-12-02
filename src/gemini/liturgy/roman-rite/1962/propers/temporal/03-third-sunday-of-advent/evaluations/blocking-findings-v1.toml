@@ -49,8 +49,8 @@ provider = "gemini"
 run_id = "c7211069584a7010"
 workflow = "proper-study"
 workflow_version = 20
-stage = "homily-review"
-iteration = 2
+stage = "web-review"
+iteration = 0
 disposition = "PASS"
 standing = 0
 accepted_count = 0
@@ -96,6 +96,18 @@ observation_count = 0
 [[stages]]
 stage = "synthesis-review"
 iteration = 2
+disposition = "PASS"
+run_id = "c7211069584a7010"
+workflow = "proper-study"
+workflow_version = 20
+standing = 0
+accepted_count = 0
+advisory_count = 0
+observation_count = 0
+
+[[stages]]
+stage = "web-review"
+iteration = 0
 disposition = "PASS"
 run_id = "c7211069584a7010"
 workflow = "proper-study"

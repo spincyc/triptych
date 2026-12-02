@@ -1,0 +1,14 @@
+{
+  "artifact_path": "src/gemini/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/main.tex",
+  "disposition": "PASS",
+  "finding_dispositions": [
+    {
+      "id": "SYN-011",
+      "note": "Verified Dessain 1857 Vol. 2 p. 398 (book-ocr-2b7b11dc/source.txt, lines 42117, 42195-42197, 42330, 42370, 42371, 42379) confirming that 'se.' is the chapter-wide OCR misreading of 'sc.' (scilicet) and that Latin effluo is intransitive. Updated sections/06-lane-ordered-joy.tex L14 to print '\\latin{ne scilicet effluat per voluptates sicut facit gaudium mundi\\dots{} quod non vertatur in dissolutionem}' and non-reflexive English 'lest it flow out through pleasures as worldly joy does'. Swept sections/01-10 confirming no other occurrence of 'ne se effluat' or 'pour itself out'; concise synthesis files (sections/11-15, synthesis.tex) were intentionally left untouched for derive-synthesis iteration 2.",
+      "outcome": "repaired"
+    }
+  ],
+  "iteration": 5,
+  "stage": "author-study",
+  "summary": "Completed the surgical repair of the study-owned side of blocking finding SYN-011 in sections/06-lane-ordered-joy.tex L14 after directly verifying Dessain 1857 Vol. 2 p. 398 (lines 42117-42379 in src/sources/works/thomas-aquinas/in-omnes-pauli-epistolas-commentaria/editions/1857-dessain-volume-2/artifacts/book-ocr-2b7b11dc/source.txt), where 'se.' with a period is the consistent OCR misreading of 'sc.' (scilicet) and intransitive Latin effluo takes no reflexive accusative 'se'. Replaced ungrammatical '\\latin{ne se effluat per voluptates sicut facit gaudium mundi...}' with expanded '\\latin{ne scilicet effluat per voluptates sicut facit gaudium mundi...}' and revised reflexive 'lest it pour itself out through pleasures as worldly joy does' to non-reflexive 'lest it flow out through pleasures as worldly joy does', and appended the iteration-5 audit entry to research/production-review.md. Swept all of sections/01-10 confirming zero other occurrences of 'ne se effluat' or 'pour itself out'. Left all other study sections (sections/01-05, 07-10), all concise synthesis files (sections/11-15, synthesis.tex, owned by derive-synthesis iteration 2 next, including the synthesis side of SYN-011 and synthesis-only advisory SYN-012), and all sealed research files under propers/, research/ (other than research/production-review.md), and src/sources/ untouched. Substantive exposition totals 15,993 whitespace words (20,352 total across sections/01-10); all research-mode preflight gates (document-types refresh --check, _proper_study.py check, check-proper-components, check-content-preflight across all 12 checks plus provenance-matches-run, check-generation-metadata, check-web-edition) and the canonical web-edition probe (148,758 bytes, 22,711 whitespace tokens, 0 residual TeX commands, 0 metadata leaks, all 10 proper-* and 4 lane-* anchors present) passed with exit status 0."
+}

@@ -1,0 +1,534 @@
+{
+  "disposition": "CHANGES_REQUIRED",
+  "findings": [
+    {
+      "id": "STU-001",
+      "location": "src/gemini/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/sections/07-lane-stational-vigil.tex L14, L46",
+      "problem": "Two direct quotations in Interpretation IV do not match their checked primary witnesses. At L14, Dom Prosper Gu\u00e9ranger (The Liturgical Year, Vol. 1: Advent, Dublin 1870, pp. 206-215) is quoted as calling the day a \"pause of gladness\"; the word \"pause\" does not appear anywhere in the tracked volume (p. 206 writes that the Church thinks it just \"to lessen somewhat the austerity of this penitential season by the innocent cheerfulness of her sacred rites,\" and p. 207 writes \"her tone is one of gladness\"). At L46, Bl. Alfredo Ildefonso Schuster (The Sacramentary, Vol. 1, pp. 328-329) is quoted as writing \"no longer prophet, lawgiver, or scribe,\" ... \"but God Himself comes to save\"; Schuster's actual text reads \"it is no longer a prophet, a lawgiver, a scribe, as under the old Covenant, but God himself who comes to save you\" \u2014 silently dropping articles and \"as under the old Covenant,\" inserting \"or,\" altering capitalization, and omitting \"who\" inside double quotation marks without ellipses or brackets.",
+      "repair_target": "study",
+      "required_result": "Replace the invented quotation \"pause of gladness\" at L14 with plain unquoted prose or an exact verbatim phrase from Gu\u00e9ranger pp. 206-207, and revise L46 either to quote Schuster's exact wording verbatim (marking any omission with ellipses) or to state his point cleanly in unquoted paraphrase.",
+      "severity": "blocking"
+    },
+    {
+      "id": "STU-002",
+      "location": "src/gemini/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/sections/05-lane-joy-under-trial.tex L47, L60",
+      "problem": "St. Jerome's exposition of Septuagint Isaiah 35:2 (Commentarii in Isaiam, Book X, cap. XXXV, Migne PL 24) is cited at col. 388 in both L47 and L60, whereas the passage stands in the left column, col. 387 (tracked PL 24 text lines 26445-26459 under page header 387/388). Furthermore, L47 prints a verbatim Latin string (in Iordane fluvio poenitentiae baptismum accepisse, quod Dominus suo lavacro sacravit atque firmavit) and a direct quoted English translation (\"We can speak of John, who in the river Jordan received the baptism of repentance, which the Lord hallowed and confirmed by his own washing\") that cannot be verified from the sole inspected raw-OCR witness (ia-djvu-ocr-7be28ebd, lines 26449-26453: sedposbUiousdiccrcJoaiMii^ : la.Jord.sr.efluvio Docniieuiia; bapiismtinri uccoipiisiraii, qnoci Doii.iiuiS bt/o lavacrv* biijiuvii atijue (irmavii). No facsimile image of PL 24 cols. 387-388 is held locally, and the 14-character garbled OCR token uccoipiisiraii does not support verbatim accepisse (nor biijiuvii verbatim sacravit). Printing conjecturally reconstructed words inside quotation marks violates guidance/editorial.md.",
+      "repair_target": "study",
+      "required_result": "Correct the column reference in L47 and L60 from col. 388 to col. 387. Remove the unverified verbatim Latin reconstruction (accepisse, sacravit) and direct English quotation marks in L47, stating in plain paraphrase only what the legible lines 26445-26459 establish: that Jerome notes the Septuagint reading deserta Jordanis at Isaiah 35:2 and links it to St. John the Baptist's baptism of repentance in the Jordan, confirmed by the Lord's washing so that through the wilderness of the nations we come to the Savior's baptism.",
+      "severity": "blocking"
+    },
+    {
+      "id": "STU-003",
+      "location": "src/gemini/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/sections/06-lane-ordered-joy.tex L27",
+      "problem": "After quoting St. Thomas Aquinas's four parts of every collect (Super Philippenses, cap. IV, lect. 1: invocation of God, commemoration of a divine benefit, petition for a benefit, and obsecratio \"Through our Lord\"), L27 asserts: \"Every proper collect of today's Mass --- Aurem tuam, Devotionis nostrae, and Imploramus, Domine --- follows that exact ordered pattern.\" That claim is contradicted by all three Latin orations printed in Section 2: none of the three includes a commemorative relative clause recalling a past divine benefit (commemoratur divinum beneficium), and Aurem tuam addresses God the Son directly (Qui vivis et regnas cum Deo Patre in unitate) without the Per Dominum obsecratio. In addition, L27 cites Dessain 1857 Vol. 2 p. 399 for Novo enim Domino venienti porriguntur petitiones and for the start of habent omnes orationes ecclesiae, whereas both stand in the right column of p. 398 (lines 42263 and 42288-42289), wrapping onto p. 399 at enim invocatur Deus (lines 42295-42298).",
+      "repair_target": "study",
+      "required_result": "Replace the false sentence at L27 with an accurate comparison showing how the three Advent III prayers actually relate to Aquinas's account of the Church's collects: they open with invocation and press direct petitions (and the Secret and Postcommunion close with the Per Dominum obsecratio), while none adds a separate commemorative clause recalling a past divine deed and Aurem tuam addresses Christ directly with Qui vivis. Correct the Dessain 1857 page references in L27 to p. 398 (for Novo enim...) and pp. 398-399 (for the four-part collect parallel).",
+      "severity": "blocking"
+    },
+    {
+      "id": "STU-004",
+      "location": "src/gemini/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/sections/01-opening.tex L4, L6; sections/03-detailed-commentary.tex L14, L32, L64",
+      "problem": "Four concrete liturgical, textual, and grammatical errors appear in the opening and detailed commentary: (1) sections/01-opening.tex L4 states that \"Immediately after the joyful entrance song, the priest begs Christ in the Collect,\" skipping the ninefold Kyrie eleison (and Dominus vobiscum / Oremus) that stands between the Introit and the Collect in the 1962 Mass (only the Gloria in excelsis is omitted); (2) sections/03-detailed-commentary.tex L64 states that in Isaiah 35:4 \"the prophet addresses Israel's heralds in the third person: Dicite pusillanimis,\" and sections/01-opening.tex L6 calls it a \"third-person directive\" \u2014 grammatically false, because Dicite is second-person plural imperative (\"Say [ye]\") addressing the heralds in the second person about the fainthearted in the dative (pusillanimis, \"to the fainthearted\"), which the 1962 chant shifts into direct vocative address (Dicite: pusillanimes,) and first-person plural (noster/nos); (3) sections/03-detailed-commentary.tex L14 falsely claims that Psalm 84:5-8 was \"already heard as the Offertory of the Second Sunday of Advent\" (in the 1962 Missale Romanum, the Advent II Offertory Deus, tu conversus is Psalm 84:7-8, not vv. 5-8); and (4) sections/03-detailed-commentary.tex L32 loosely calls Psalm 79:2 the \"opening verse\" of Psalm 79 while treating v. 1 as the superscription elsewhere.",
+      "repair_target": "study",
+      "required_result": "Correct sections/01-opening.tex L4 so it does not skip the Kyrie (for example, \"After the entrance song and the ninefold Kyrie\"); fix sections/01-opening.tex L6 and sections/03-detailed-commentary.tex L64 to describe Vulgate Dicite pusillanimis accurately as a second-person command to Israel's heralds speaking to the fainthearted in the dative; correct sections/03-detailed-commentary.tex L14 to Psalm 84:7-8 (or omit the cross-Sunday aside entirely, per guidance/liturgy/propers-three-documents.md); and make sections/03-detailed-commentary.tex L32 precise (v. 2, the first verse after the superscription, or drop the cross-Sunday parenthetical).",
+      "severity": "blocking"
+    },
+    {
+      "id": "STU-005",
+      "location": "src/gemini/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/sections/08-comparison.tex L10, L14",
+      "problem": "The comparative table misstates which Augustine text and argument belong to Interpretation II and mismatches Cassiodorus's contribution in Interpretation I. At L14 (Row II, Joy Under Trial and Nearness of the Judge), the table writes: \"St. Augustine (Enarr. in Ps. 79, \u00a7\u00a7 2-3) grounds hope in Christ's hidden power beneath the weakness of the Cross.\" Interpretation II (sections/05-lane-joy-under-trial.tex) never cites Enarrationes in Psalmos on Psalm 79 (which belongs to Interpretation I at sections/04-lane-hidden-presence.tex L36); Interpretation II cites St. Augustine's Tractates on John, Tractate IV, \u00a7\u00a7 1-2, 5-6 (L8, L52: the silent lamb of the first coming vs. the Judge coming manifestly with fire and tempest, and John and Elijah as heralds of the two Advents). At L10 (Row I), Cassiodorus is summarized as highlighting \"God's prophetic certainty in forgiving sin,\" whereas sections/04-lane-hidden-presence.tex L28 actually cites Cassiodorus on the blessed land as Christ's assumed flesh and remittere as cancelling a debt out of sheer mercy shattering the devil's pride.",
+      "repair_target": "study",
+      "required_result": "Update sections/08-comparison.tex L14 to cite St. Augustine's actual contribution in Interpretation II (Tractates on John, Tractate IV, \u00a7\u00a7 1-2, 5-6, uniting the silent Redeemer of the first coming with the manifest Judge of the second under the two heralds John and Elijah), and align L10's summary of Cassiodorus with his actual exposition in sections/04-lane-hidden-presence.tex L28.",
+      "severity": "blocking"
+    },
+    {
+      "id": "STU-006",
+      "location": "src/gemini/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/sections/01-opening.tex L6; sections/03-detailed-commentary.tex L22; sections/04-lane-hidden-presence.tex L6, L8, L44; sections/05-lane-joy-under-trial.tex L39, L54; sections/07-lane-stational-vigil.tex L48",
+      "problem": "Recurring register pattern prohibited by guidance/liturgy/propers-three-documents.md and guidance/editorial.md (\"Show significance; do not assert it\"; \"A text does what texts do\"): Interpretations I and II end with closing coverage-certification roll calls that tick off every remaining Mass text in one wrap-up paragraph right before the Four Senses (sections/04-lane-hidden-presence.tex L44: \"That same vigilance against pride governs the altar prayers that frame St. John's testimony\" followed by Introit/Epistle, Offertory/Secret \"answering Christ's hidden presence with hidden interior grace,\" Communion, and Postcommunion; sections/05-lane-joy-under-trial.tex L54: \"The psalms and prayers carry that same endurance under pressure\" followed by Gradual/Alleluia, Offertory, Collect, Secret, and Postcommunion). Across the same body sections, texts are credited with inferences or \"answering\" and significance is asserted rather than shown: sections/01-opening.tex L6 (\"The texts themselves press that tension further\"), sections/03-detailed-commentary.tex L22 (\"preparing directly for St. Paul's mention of corda vestra, et intellegentias vestras in the Epistle that follows\"), sections/04-lane-hidden-presence.tex L6 (\"meets the central puzzle of Gaudete Sunday head-on\") and L8 (\"Why does a Sunday of rejoicing hinge on self-effacement and unseen presence?\"), sections/05-lane-joy-under-trial.tex L39 (\"lies at the heart of St. Jerome's commentary on Isaiah 35\"), and sections/07-lane-stational-vigil.tex L48 (\"seals that sacramental action with an equally revealing liturgical transposition\").",
+      "repair_target": "study",
+      "required_result": "Remove the closing roll-call paragraphs at sections/04-lane-hidden-presence.tex L44 and sections/05-lane-joy-under-trial.tex L54 by folding each remaining proper's genuine contribution (even a brief clause where touched lightly, without dropping any appointed text from either interpretation) into the subsections where the argument actually uses it, and replace every instance of asserted significance, \"answering,\" or texts credited with inferences. Plain rewrites for two instances: (1) Replace sections/04-lane-hidden-presence.tex L44's \"At the Offertory and Secret (Devotionis nostrae), the continual sacrifice asks God to work salvation wondrously in nobis ('within us'), answering Christ's hidden presence with hidden interior grace\" with: \"In the Secret (Devotionis nostrae), the priest asks that this continual sacrifice work God's salvation wondrously within us (in nobis); the grace requested at the altar is as hidden as the Lord standing among the crowd at the Jordan\" (and place the Postcommunion's a vitiis expiatos beside Gregory's bars of vice in L26, and the Introit/Epistle's Gaudete in Domino beside John's refusal of self-exaltation in L12). (2) Replace sections/05-lane-joy-under-trial.tex L54's \"The psalms and prayers carry that same endurance under pressure. The Gradual and Alleluia (Ps. 79:2-3) take up the plea of an afflicted people...\" by folding Ps. 79:2-3 and Ps. 84:2-3a directly beside Chrysostom's teaching on prayer amid affliction (L26) and the three orations where their petitions bear on darkness, continual sacrifice, and cleansing before the coming feast, writing plainly: \"Psalm 79 (80), sung at the Gradual and Alleluia, cries from a people fed with the bread of tears and mocked by neighbors (vv. 6-7), begging the Shepherd above the Cherubim to stir up his might and save them.\"",
+      "severity": "blocking"
+    },
+    {
+      "id": "STU-007",
+      "location": "src/gemini/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/sections/03-detailed-commentary.tex L8, L20, L26, L36, L44; sections/04-lane-hidden-presence.tex L8, L12; sections/05-lane-joy-under-trial.tex L35; sections/06-lane-ordered-joy.tex L35, L41, L47; sections/07-lane-stational-vigil.tex L6, L12, L18, L30, L40, L48, L54; sections/08-comparison.tex L4, L14, L22, L27",
+      "problem": "Recurring violations of guidance/editorial.md (\"Speaking from within the tradition\"; \"State the finding, not the process that produced it\"; \"Say what the texts say, plainly\"; \"Write to the reader with gravity and wonder\") across body sections: (a) internal inventory/production vocabulary and body-prose editorial self-narration: sections/03-detailed-commentary.tex L36 (\"calendar inventories accordingly list it as a composed liturgical text\"), sections/07-lane-stational-vigil.tex L6 (\"A fourth reading answers... Where this reading joins St. Leo's Tenth-Month fast... it does so explicitly as liturgical synthesis drawing on their sermons and tractates\" \u2014 uses \"reading\" for an interpretation, \"answers,\" and narrates the editor's own synthesis), L12 (\"cited here solely for his historical observation on Advent structure, never on that censured point\" \u2014 defensive guardrail leak), L18 (\"In the sermons cited here\"), L40 (\"by natural synthesis\"), L54 (\"so in liturgical synthesis\"), and sections/08-comparison.tex L4 (\"The four interpretations developed above... anchor points\"), L14 (\"witness how\"), L22 (\"by Schuster and liturgical synthesis\"; \"extended here by synthesis\"), L27 (\"leaving them intact sharpens the reading of the Mass instead of flattening it into a single paraphrase\" \u2014 narrating compliance with non-harmonization); (b) mild external institutional voice: sections/06-lane-ordered-joy.tex L35 (\"classic Catholic balance\") and L47 (\"the Catholic doctrine of real interior justification\"); (c) performed emphasis: sections/03-detailed-commentary.tex L44 (\"Notice a slight verbal shift\") and sections/04-lane-hidden-presence.tex L12 (\"Notice the Evangelist's emphatic phrasing\"); (d) straw-man antitheses against positions nobody holds and restating maxim closers after quotations: sections/03-detailed-commentary.tex L8 (\"neither effortless nor careless\"), L20 (\"neither simply winter night nor mere delay on the calendar\"), L26 (\"not cured by pretending troubles do not exist, nor by frantic wishing\"), sections/04-lane-hidden-presence.tex L8 (closing restatement aphorism), sections/05-lane-joy-under-trial.tex L35 (restating closer after Chrysostom), sections/06-lane-ordered-joy.tex L35 (\"Grace alone straightens the soul, yet grace does not leave human freedom idle\" restating Bonaventure's quote) and L41 (\"Sober self-knowledge prevents joy from turning into pride\"), sections/07-lane-stational-vigil.tex L30 (\"Joy on Sunday is not a holiday from penance; it is...\") and L48 (\"from warm sentiment into concrete conversion\"), and sections/08-comparison.tex L4 (\"not rival inventions imposed\").",
+      "repair_target": "study",
+      "required_result": "Remove internal inventory/production terms (\"calendar inventories,\" \"reading\" for interpretation, \"anchor points,\" \"witness\" as verb), cut body-prose process/guardrail narration while preserving every factual scope boundary in plain subject-centered prose (e.g., stating directly that St. Leo preaches on the Tenth-Month fast itself and Bl. Schuster links that fast to Christmas preparation, and that St. Augustine speaks of baptism while the altar prayers apply the same dependence on Christ), remove \"Notice\" cues, eliminate straw-man \"not X but Y\" foils, and end paragraphs when their information or quotation ends. Plain rewrites for three instances: (1) Replace sections/07-lane-stational-vigil.tex L6 (\"A fourth reading answers... it does so explicitly as liturgical synthesis...\") with: \"A fourth interpretation starts from the Roman Church's stational liturgy. Bl. Alfredo Ildefonso Schuster (The Sacramentary, Vol. 1, pp. 325-329) expounds all ten propers from the station at St. Peter's and the December Ember ordinations; St. Leo the Great (Sermons XII.4, XVI.2, XVII.1, XIX.2-3) preaches the fifth-century Roman theology of the Tenth-Month fast itself, which Schuster and the Advent liturgy link to preparation for Christmas; and St. Augustine (Tractates on John, IV, \u00a7\u00a7 9-16; V, \u00a7\u00a7 6-11) distinguishes Christ's power in baptism from the servant's ministry, a principle that also illuminates the priesthood and the Eucharistic altar.\" (2) Replace sections/07-lane-stational-vigil.tex L12's Amalarius guardrail clause with: \"Amalarius of Metz \u2014 whose later opinion on the signification of the divided Host at Mass was censured at the Synod of Quierzy in 838 \u2014 records that from ancient times the Gloria in excelsis Deo was omitted in Advent 'to signify the time of the Old Testament' (Liber officialis, III.40, PL 105, col. 1159).\" (3) Replace sections/03-detailed-commentary.tex L20 (\"Advent darkness here is neither simply winter night nor mere delay on the calendar; it is interior dimness...\") with: \"The darkness named here is interior dimness of mind and judgment, healed by the grace of Christ's visitation (gratia tuae visitationis).\" (And cut the restating closer after Bonaventure's quotation at sections/06-lane-ordered-joy.tex L35.)",
+      "severity": "blocking"
+    },
+    {
+      "id": "STU-008",
+      "location": "src/gemini/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/sections/01-opening.tex L11-14, L17; sections/03-detailed-commentary.tex L58, L66, L72, L76-78; sections/04-lane-hidden-presence.tex L16; sections/05-lane-joy-under-trial.tex L26; sections/06-lane-ordered-joy.tex L37, L41; sections/07-lane-stational-vigil.tex L12, L14, L36, L46, L48; sections/08-comparison.tex L6-23",
+      "problem": "Recurring read-aloud and \"Say it once\" defects under guidance/editorial.md (\"Read it aloud\": stacked inline rubric codes and habitual 45+-word periodic chains; \"Weigh the subject\": keeping calendar/legal mechanics out of opening reflection; \"Say it once\": avoiding multi-section repetition and avoiding re-arguing each section in the closing comparison). First, sections/01-opening.tex L17 stacks 18 inline rubric codes (RG 11 a, 15; RG 91, row 6; RG 91, row 24; RG 109; RG 111 a; RGMR 434 a; RG 95; RG 131; RG 128 a; nn. 81 a, 83 b; RG 137; RGMR 427-429, 431-432, 475-476, 494 b, 507, 509-510, 299) inside a single opening paragraph including a 96-word sentence \u2014 and the exact same rubric inventory is repeated in sections/03-detailed-commentary.tex L76-78, sections/07-lane-stational-vigil.tex L14, and sections/09-scope.tex L6-10. Second, the same Veronese/Old Gelasian/Hadrianum sacramentary evolution of the Secret and Postcommunion is narrated four separate times (sections/02-appointed-text.tex L86, L108; sections/03-detailed-commentary.tex L58, L72; sections/07-lane-stational-vigil.tex L46, L48; sections/09-scope.tex L14), while sections/01-opening.tex L11-14 gives four 115-170-word advance summaries that sections/08-comparison.tex L6-23 re-summarizes at comparable length instead of comparing concisely. Third, over forty body sentences exceed 60 words \u2014 including 154 words at sections/05-lane-joy-under-trial.tex L26, 108 words at sections/06-lane-ordered-joy.tex L37, 102 words at sections/07-lane-stational-vigil.tex L36, 101 words at sections/06-lane-ordered-joy.tex L41, 100 words at sections/01-opening.tex L13, 96 words at sections/01-opening.tex L17, 93 words at sections/04-lane-hidden-presence.tex L16, and 89 words at sections/07-lane-stational-vigil.tex L48.",
+      "repair_target": "study",
+      "required_result": "Distill sections/01-opening.tex L17 into a short, readable note on 13 December 2026 (first-class Sunday at St. Peter's, St. Lucy omitted, rose and solo organ permitted on Sunday alone, weekday repetition in violet without Alleluia or Credo) while leaving the exhaustive rubric-code roster in sections/09-scope.tex (or a compact note/table) rather than repeating it four times. Give each substantial historical argument (such as the Veronese/Old Gelasian/Hadrianum transmission of the Secret and Postcommunion) one fullest home rather than re-narrating it verbatim across four sections; tighten sections/01-opening.tex L11-14 into crisp orienting previews and make sections/08-comparison.tex L6-23 genuinely comparative rather than a second full summary; and break up the 60-154-word periodic chains so every body paragraph reads cleanly aloud. Plain rewrites for two instances: (1) Replace sections/01-opening.tex L17's 96-word rubric chain with: \"On Sunday, 13 December 2026, the Third Sunday of Advent holds first-class rank with the Roman station at St. Peter's Basilica, superseding the third-class feast of St. Lucy without commemoration. Rose vestments and solo organ or harmonium are permitted strictly on Sunday; the Gloria in excelsis is omitted, while the Credo, Preface of the Most Holy Trinity, and Ite, missa est are used. When this Mass is repeated on Monday, Tuesday, and Thursday of the coming week, violet returns and the Alleluia, Credo, and Trinity Preface give way to weekday usage (complete rubric citations appear in Scope and Qualifications).\" (2) Break sections/06-lane-ordered-joy.tex L37's 108-word chain into separate sentences: \"In Lectio 13 (Vol. 3, p. 440), St. Thomas gives four senses of medius autem vestrum stetit ('there hath stood one in the midst of you'). First, following Gregory, Chrysostom, and Augustine, Christ walked in ordinary human conversation in the form of a servant while his divinity lay hidden. Second and third, reporting Origen, the Word stands everywhere by divine omnipresence (Jer. 23:24) and enlightens every human intellect at the center of the heart (John 1:9). Fourth, Christ already stood in the Old Testament Scriptures that the Pharisees read daily without recognizing him (John 5:39).\"",
+      "severity": "blocking"
+    },
+    {
+      "id": "STU-009",
+      "location": "src/gemini/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/sections/03-detailed-commentary.tex L18; sections/04-lane-hidden-presence.tex L30, L40; sections/05-lane-joy-under-trial.tex L52; sections/06-lane-ordered-joy.tex L12, L21; sections/10-references.tex L27",
+      "problem": "Sections/01-opening.tex L19 states that psalms follow Vulgate numbering with Hebrew numbering added in parentheses where the two systems differ (per guidance/liturgy/roman-1962-propers.md), yet secondary Vulgate psalm citations omit the parenthetical Hebrew number: Ps. 85:1 and Enarr. in Ps. 85, \u00a7 2 (Heb. 86) at sections/03-detailed-commentary.tex L18, sections/04-lane-hidden-presence.tex L30, and sections/10-references.tex L27; Psalm 59:10 (Heb. 60:10) at sections/04-lane-hidden-presence.tex L40; Ps. 49:3 (Heb. 50:3) at sections/05-lane-joy-under-trial.tex L52; and Ps. 72:28 (Heb. 73:28) and Ps. 144:18 (Heb. 145:18) at sections/06-lane-ordered-joy.tex L12, L21. At sections/04-lane-hidden-presence.tex L28-30 and sections/10-references.tex L27, citing \"English Ps. 85\" for Vulgate Ps. 84 immediately beside Vulgate \"Ps. 85\" without \"(Heb. 86)\" creates an unnecessary numbering collision for readers.",
+      "required_result": "Add the parenthetical Hebrew/modern psalm numbers to every non-appointed Vulgate psalm citation where numbering differs \u2014 especially marking Vulgate Ps. 85 as Ps. 85 (86) in sections/03-detailed-commentary.tex L18, sections/04-lane-hidden-presence.tex L30, and sections/10-references.tex L27.",
+      "severity": "advisory"
+    },
+    {
+      "id": "STU-010",
+      "location": "src/gemini/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/sections/02-appointed-text.tex L119, L122; sections/07-lane-stational-vigil.tex L18, L44; sections/10-references.tex L45",
+      "problem": "Three minor bibliographic/orthographic discrepancies: (1) sections/02-appointed-text.tex L122 prints Tours Mame 1922 consonantal j (justum, majestate) in the Trinity Preface while L4 announces 1962 typical Missal Latin and all ten propers use 1962 consonantal i (Iacob, Iesu, Ioseph, Iudaei, iugiter); (2) sections/07-lane-stational-vigil.tex L18 and sections/10-references.tex L45 cite John Beleth, Summa de ecclesiasticis officiis, chaps. LXIV-LXVI as PL 202, cols. 72-75, whereas cap. LXIV opens in col. 71 (cols. 71-75); and (3) sections/07-lane-stational-vigil.tex L44 introduces Schuster's Collect quotation with \"turns directly to Christ in the Collect Aurem tuam, praying him 'to incline his ear...'\" whereas Schuster Vol. 1, p. 327 writes \"we pray God to incline his ear.\"",
+      "required_result": "Note the Mame 1922 i/j orthography in sections/02-appointed-text.tex L119 (or normalize justum/majestate to 1962 iustum/maiestate in L122 per the verified passage note), widen Beleth's PL 202 column span to cols. 71-75 in sections/07-lane-stational-vigil.tex L18 and sections/10-references.tex L45, and align the lead-in pronoun at sections/07-lane-stational-vigil.tex L44 with Schuster's \"pray God\" (noting separately that the Latin Collect itself addresses Christ).",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 0,
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "roman-1962",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "opening",
+          "kind": "front-matter",
+          "path": "sections/01-opening.tex",
+          "references": []
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "appointed-text",
+          "kind": "appointed-text",
+          "path": "sections/02-appointed-text.tex",
+          "references": []
+        },
+        {
+          "depends_on": [
+            "appointed-text"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "proper-treatment",
+          "kind": "proper-treatment",
+          "path": "sections/03-detailed-commentary.tex",
+          "references": []
+        },
+        {
+          "depends_on": [
+            "appointed-text",
+            "proper-treatment"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "lane-hidden-presence",
+          "kind": "interpretive-lane",
+          "path": "sections/04-lane-hidden-presence.tex",
+          "references": []
+        },
+        {
+          "depends_on": [
+            "appointed-text",
+            "proper-treatment"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "lane-joy-under-trial",
+          "kind": "interpretive-lane",
+          "path": "sections/05-lane-joy-under-trial.tex",
+          "references": []
+        },
+        {
+          "depends_on": [
+            "appointed-text",
+            "proper-treatment"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "lane-ordered-joy",
+          "kind": "interpretive-lane",
+          "path": "sections/06-lane-ordered-joy.tex",
+          "references": []
+        },
+        {
+          "depends_on": [
+            "appointed-text",
+            "proper-treatment"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "lane-stational-vigil",
+          "kind": "interpretive-lane",
+          "path": "sections/07-lane-stational-vigil.tex",
+          "references": []
+        },
+        {
+          "depends_on": [
+            "lane-hidden-presence",
+            "lane-joy-under-trial",
+            "lane-ordered-joy",
+            "lane-stational-vigil"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "comparison",
+          "kind": "terminal-apparatus",
+          "path": "sections/08-comparison.tex",
+          "references": []
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "epistle",
+            "gradual",
+            "gospel",
+            "offertory",
+            "communion"
+          ],
+          "key": "study-chronology",
+          "kind": "terminal-apparatus",
+          "path": "generated/scriptural-date-location.tex",
+          "references": [
+            "research/chronology-annotations.tex",
+            "research/chronology-table.tex"
+          ]
+        },
+        {
+          "depends_on": [
+            "appointed-text"
+          ],
+          "element_keys": [],
+          "key": "study-scope",
+          "kind": "terminal-apparatus",
+          "path": "sections/09-scope.tex",
+          "references": []
+        },
+        {
+          "depends_on": [
+            "proper-treatment",
+            "lane-hidden-presence",
+            "lane-joy-under-trial",
+            "lane-ordered-joy",
+            "lane-stational-vigil",
+            "comparison",
+            "study-scope"
+          ],
+          "element_keys": [],
+          "key": "study-references",
+          "kind": "terminal-apparatus",
+          "path": "sections/10-references.tex",
+          "references": []
+        }
+      ],
+      "document": "liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent",
+      "element_keys": [
+        "introit",
+        "collect",
+        "epistle",
+        "gradual",
+        "alleluia",
+        "gospel",
+        "offertory",
+        "secret",
+        "communion",
+        "postcommunion"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "Gregory the Great",
+            "Augustine of Hippo",
+            "Bonaventure",
+            "Cassiodorus"
+          ],
+          "carrying_authors": [
+            "Gregory the Great",
+            "Augustine of Hippo"
+          ],
+          "component_keys": [
+            "lane-hidden-presence"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "hidden-presence",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "authors": [
+            "John Chrysostom",
+            "Jerome",
+            "Augustine of Hippo",
+            "Rupert of Deutz",
+            "William Durandus"
+          ],
+          "carrying_authors": [
+            "John Chrysostom",
+            "Jerome"
+          ],
+          "component_keys": [
+            "lane-joy-under-trial"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "joy-under-trial",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "authors": [
+            "Thomas Aquinas",
+            "Robert Bellarmine",
+            "Bonaventure",
+            "Cornelius a Lapide"
+          ],
+          "carrying_authors": [
+            "Thomas Aquinas",
+            "Robert Bellarmine",
+            "Bonaventure"
+          ],
+          "component_keys": [
+            "lane-ordered-joy"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "ordered-joy",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "authors": [
+            "Alfredo Ildefonso Schuster",
+            "Leo the Great",
+            "Augustine of Hippo",
+            "Prosper Gu\u00e9ranger",
+            "John Beleth",
+            "Amalarius of Metz"
+          ],
+          "carrying_authors": [
+            "Alfredo Ildefonso Schuster",
+            "Leo the Great",
+            "Augustine of Hippo"
+          ],
+          "component_keys": [
+            "lane-stational-vigil"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "stational-vigil",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-chronology",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent",
+    "files": {
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/preamble.tex": "93c252c481a4938db4b70b9f09a0edeaa667a0db8bf94e643caa07e7f2b34619",
+      "src/common/propers-format.tex": "7fd57a91416b5e024011f781e2f124fa2fe07132fbec315abb6f5c0c323ceeec",
+      "src/gemini/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/generated/scriptural-date-location.tex": "f38ec594402f3a8c200642c5da980954e80ceefe3d4cc6e2a28059be2f69cc9d",
+      "src/gemini/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/main.tex": "c4c0894298b535968a88a9111f4fd38b5db49e34828ee68d4a6f9161c2eff8e8",
+      "src/gemini/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/research/chronology-annotations.tex": "41249ff0be746bebf0225b7e8fed073c22e7d16e82420333d80956fbb9828baf",
+      "src/gemini/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/research/chronology-table.tex": "b622ca3fbaf23fa1a26c186c848171f92da767577b8399e9da53d590dc113ffe",
+      "src/gemini/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/research/interpretations.md": "18b110eca29398bfe4a18f3d3bf0717f2cfe991059e68915ee3e82e9b2fc8b65",
+      "src/gemini/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/research/scope.md": "3d097d5b9a6ad74d1c9214f54923a7f2ad540d1810dca6972921fb9202f55840",
+      "src/gemini/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/research/source-bindings.toml": "1e350011152293630992dc6f30898de3b656284277e86fd8963523bbc06c063c",
+      "src/gemini/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/sections/01-opening.tex": "359b9da8bbf9c075ad8b5e7c42c63e2c87a6503d5b5975f45b83bc0a8a802943",
+      "src/gemini/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/sections/02-appointed-text.tex": "fba955ff3437b5466ca5c5c893479e1279eeabde29c6325cac194031ec34f3fd",
+      "src/gemini/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/sections/03-detailed-commentary.tex": "aebc2c813518dd4d7ecc496055090992f199453853d3e657ad2e4970996834f1",
+      "src/gemini/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/sections/04-lane-hidden-presence.tex": "0e4e4eacef58f1c7c01a695e14f1391f93c553d9e2cf3d157a54fef00a942dd3",
+      "src/gemini/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/sections/05-lane-joy-under-trial.tex": "cf9604ba4ec210f711413c2765b02e10b3498989287a8958bd8f378fe922e4e9",
+      "src/gemini/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/sections/06-lane-ordered-joy.tex": "296bec1ebc03a6e5c7998dcf27a27ba5a9d855dc22967e3db7164b70f9dd7628",
+      "src/gemini/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/sections/07-lane-stational-vigil.tex": "4176ba31e15ab59dc95793feba4bfaaa07f98e96bcd33e9fa402bb927247b7fc",
+      "src/gemini/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/sections/08-comparison.tex": "e96f7b788b9e575c58aa7822862debe59d0f7156b5770c5d3ec5ce402717956f",
+      "src/gemini/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/sections/09-scope.tex": "ade0ff02e1c7627ffc95a5095970970d59fe3d72ebce20b846107fd2183f6b47",
+      "src/gemini/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/sections/10-references.tex": "097dfad58a910a290f41d385410ae8b58e4bcf5968f58e7450463520b32671e7"
+    },
+    "generation_provenance": {
+      "src/gemini/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "20",
+            "81d5ea24d5b46f918fcf703ca2c7f13dd9b7154fa34b674219fac23785449f64",
+            "c7211069584a7010",
+            "8e7095fc7ec13d92b7b5bd86ce2a6a1e70cfb291",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "provider": "gemini",
+    "review": "study",
+    "schema": 1
+  },
+  "stage": "study-review",
+  "summary": "Cold study review of the expansive 1962 Third Sunday of Advent study (src/gemini/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/main.tex and sections/01-opening.tex through sections/10-references.tex; 38 pages in scratch verification, complete appointed-text mode matching guidance/liturgy/propers-production-plan.md). All research-mode mechanical gates passed (document-types refresh --check, _proper_study.py check, check-proper-components, all 12 check-content-preflight checks, check-generation-metadata, check-web-edition), 1962 liturgical isolation holds cleanly, generated/scriptural-date-location.tex is current with no contradictory dates in authored prose, and the four interpretations rest on genuinely distinct, substantively contributing carrying Fathers, Doctors, and Bl. Schuster with four senses per reading. Independent primary-source verification and consequential-difficulty testing confirmed strong reasoning on Gregory Hom. VII (PL 76 cols. 1099-1103) and Augustine Tract. IV/Enarr. Pss. 79, 84, 85 (Interpretation I), Chrysostom Hom. XIV on Phil. 4:4-7 and Jerome PL 24 col. 389 on Is. 35:4 (Interpretation II), Aquinas Super Phil./Super Ioann./Super Is., Bonaventure In Ioann. I nn. 52, 56, and Bellarmine Pss. 79, 84 (Interpretation III), and Leo Tenth-Month Sermons, Augustine Tract. IV-V baptismal theology, and the Veronese/Old Gelasian/Hadrianum sacramentaries (Interpretation IV). However, primary-source auditing exposed blocking source, quotation, attribution, and register defects: a fabricated Gu\u00e9ranger quotation and altered Schuster quotation (STU-001); a conjecturally reconstructed verbatim Latin/English quote from heavily corrupted raw OCR of Jerome PL 24 plus a wrong column citation (STU-002); a false claim that all three Advent III orations match Aquinas's four-part collect pattern plus a page-citation slip (STU-003); concrete liturgical, textual, and grammatical errors in sections 01 and 03 (STU-004); an Augustine work misattribution in the Comparison table for Interpretation II (STU-005); and three recurring register defects covering closing coverage roll calls and texts credited with inferences (STU-006), process self-narration, pipeline vocabulary, guardrail leaks, and maxim closers/straw-man antitheses (STU-007), and stacked inline rubric codes, cross-section repetition, and habitual 60-154-word periodic chains (STU-008), alongside two advisories (STU-009, STU-010). Offline bounds prevent fetching remote facsimiles such as PL 24 cols. 387-388 or unheld Greek commentaries, which are otherwise transparently bounded. Verdict: CHANGES_REQUIRED (8 blocking, 2 advisory; all study-owned)."
+}
