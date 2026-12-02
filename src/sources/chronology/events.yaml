@@ -507,6 +507,32 @@ events:
             of: life-of-christ.nativity
             statement: when he was twelve years old
           label: "When he was twelve years old"
+  - id: life-of-christ.visitation
+    title: Mary visits Elizabeth
+    dates:
+      - profile: catholic-traditional-v1
+        disposition: preferred
+        basis_class: scripture
+        basis: Luke places the visit after the news that Elizabeth was in her sixth month. Mary stays about three months. No absolute date for the encounter or composition date for the hymn follows from these intervals.
+        sources: [bible:douay-rheims:Luke.1.26, bible:douay-rheims:Luke.1.36, bible:douay-rheims:Luke.1.39, bible:douay-rheims:Luke.1.41, bible:douay-rheims:Luke.1.46, bible:douay-rheims:Luke.1.56, bible:douay-rheims:Luke.1.57]
+        date:
+          precision: relative
+          relative: {of: life-of-christ.nativity, statement: "Before Jesus’ birth, during Elizabeth’s pregnancy"}
+          label: "Before Jesus’ birth, during Elizabeth’s pregnancy"
+
+  - id: life-of-christ.jesus-reads-at-nazareth
+    title: Jesus reads Isaiah at Nazareth
+    dates:
+      - profile: catholic-traditional-v1
+        disposition: preferred
+        basis_class: scripture
+        basis: The sequence runs from Jesus returning from the Jordan through temptation, his return to Galilee and his speaking at Nazareth. Luke dates this Sabbath only by its place in the narrative.
+        sources: [bible:douay-rheims:Luke.4.1, bible:douay-rheims:Luke.4.2, bible:douay-rheims:Luke.4.13, bible:douay-rheims:Luke.4.14, bible:douay-rheims:Luke.4.16, bible:douay-rheims:Luke.4.18, bible:douay-rheims:Luke.4.21, bible:douay-rheims:Luke.4.29, bible:douay-rheims:Luke.4.30]
+        date:
+          precision: relative
+          relative: {of: life-of-christ.baptism, statement: "After the baptism and temptation in Luke"}
+          label: "After the baptism and temptation in Luke"
+
   - id: life-of-christ.john-begins-preaching
     title: John preaches repentance at the Jordan
     dates:

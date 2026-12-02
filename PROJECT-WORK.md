@@ -13,8 +13,12 @@ Last reconciled: 2026-12-02.
 
 The maintainer requested the Novus Ordo propers workflow and publication
 to main. The postconciliar registry assigns Lectionary no. 8 to `PC-S03-B`.
-The production plan opens the GPT target for 13 December. Research,
-independent review, the three readers and publication are pending.
+The dated U.S. calendar and Lectionary confirm the Sunday appointment.
+The [research record](src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b/research/scope.md)
+identifies 72 source deliveries and traces two readings of the Mass, one
+through the Baptist's witness and the other through Isaiah's image of
+being clothed in salvation. Source registration, independent review,
+the three readers and publication are pending.
 
 ## GPT Third Sunday of Advent in the 1962 Missal, 13 December 2026
 

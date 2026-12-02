@@ -1,0 +1,17 @@
+# Third Sunday of Advent — common U.S. Missal formulary
+
+This record controls the Missal elements in the U.S. English third edition (2011), across the three Sunday reading cycles. The Proper of Time page headed Third Sunday of Advent is printed p. 153 (PDF p. 151) in the complete digital witness, registered artifact `third-party-pdf-1cf11339`. Its transmission is through a third-party uploader. The English antiphons and their citations are also in the 2010 ICEL *Antiphonary*, printed p. 7 (PDF p. 15). The U.S. bishops publish the three orations under this Sunday's heading. Checked on 2 December 2026. [Digital U.S. Missal](https://archive.org/download/Roman-Missal-Third-Edition/Roman%20Missal.pdf#page=151) · [ICEL antiphons](https://www.liturgyoffice.org.uk/Missal/Music/Antiphonary.pdf#page=15) · [USCCB prayers](https://www.usccb.org/prayer-and-worship/liturgical-year-and-calendar/advent/commentary-on-advent-proper-prayers)
+
+| Liturgical place | Edition-specific locus |
+| --- | --- |
+| Entrance | *Gaudete in Domino*, Philippians 4:4–5. The Missal takes the repeated summons from v. 4 and the nearness of the Lord from v. 5. It leaves out the intervening exhortation about gentleness. |
+| Collect | *Deus, qui conspicis*. The petition joins the coming feast of the Nativity to the joy of salvation. The complete 2011 witness has the superseded long conclusion. The bishops' excerpt has the conclusion effective 17 February 2021. |
+| At the gifts | *Devotionis nostrae*. The priest asks that the offering continue and that God accomplish his saving work. |
+| Preface | The Sunday page refers to Prefaces I and II of Advent. The Order of Mass, no. 33 (printed p. 534) assigns I through 16 December. No. 34 (printed p. 536) assigns II from 17 through 24 December. The first concerns Christ's two comings, the second the expectation of Christ. Apply the actual date and the Eucharistic Prayer rubric. |
+| Communion | *Dicite: Pusillanimes*, cf. Isaiah 35:4. The antiphon preserves the appeal to the fearful and God's coming to save, with the biblical text adapted. |
+| After Communion | *Tuam, Domine, clementiam imploramus*. The prayer asks for cleansing and preparation for the approaching feasts through the food received. |
+| Concluding rites | The proper permits the solemn blessing. The Advent formula is in Solemn Blessings I.1 (printed p. 674, PDF p. 672). It has an invitation, three petitions with their responses, and the concluding blessing. |
+
+The Sunday page permits violet or rose, omits the Gloria and directs that the Creed be said. The Latin comparison witness is the 2002 third typical edition in digital reproduction, *Dominica III Adventus*, PDF pp. 92–93. The U.S. edition names the emended 2008 Latin edition as its base. The 2002 reproduction and the bishops' English excerpts provide distinct controls. Direct collation of an authenticated full 2008 exemplar and a publisher-issued U.S. altar-book Sunday page remains open. The bishops' February 2021 decree governs the English Collect conclusion. [Latin third edition](https://media.musicasacra.com/books/latin_missal2002.pdf#page=92) · [USCCB decree, pp. 7–8](https://www.usccb.org/resources/newsletter-2021-02.pdf)
+
+Appointed-text completeness is `rights-limited`. Use element locators, short identifiers and original commentary. The public-domain biblical contexts can be printed as study Scripture. The Missal orations and approved liturgical adaptations require separate permissions for reproduction.

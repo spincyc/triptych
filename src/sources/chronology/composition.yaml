@@ -687,7 +687,7 @@ units:
           precision: interval
           from: {year: 57, era: ad}
           to: {year: 58, era: ad}
-          label: "A.D. 57 or 58"
+          label: "the Caesarea hypothesis, A.D. 57 or 58"
       - profile: catholic-traditional-v1
         disposition: alternate
         basis_class: traditional-catholic
@@ -3298,6 +3298,58 @@ units:
           from: {year: 200, era: bc}
           to: {year: 1, era: bc}
           label: "may have been edited into final form during the last two centuries B.C."
+
+  - id: critical.philippians-imprisonment
+    title: Writing Philippians from Ephesus, Caesarea or Rome (proposed)
+    scope: {book: Phil}
+    dates:
+      - profile: catholic-critical-v1
+        disposition: disputed
+        basis_class: catholic-critical
+        basis: The NABRE introduction reports that many favor an Ephesian imprisonment because journeys to Philippi would have been easier.
+        sources: [artifact.united-states-conference-of-catholic-bishops.new-american-bible-revised-edition.2026-12-02-usccb-web.philippians-introduction-72cd43bd]
+        date:
+          precision: approximate-year
+          from: {year: 55, era: ad}
+          label: "the Ephesus hypothesis, around A.D. 55"
+
+      - profile: catholic-critical-v1
+        disposition: disputed
+        basis_class: catholic-critical
+        basis: The introduction reports a competing proposal based on the imprisonment in Caesarea described in Acts 23–26.
+        sources: [artifact.united-states-conference-of-catholic-bishops.new-american-bible-revised-edition.2026-12-02-usccb-web.philippians-introduction-72cd43bd]
+        date:
+          precision: interval
+          from: {year: 57, era: ad}
+          to: {year: 58, era: ad}
+          label: "the Caesarea hypothesis, A.D. 57 or 58"
+
+      - profile: catholic-critical-v1
+        disposition: disputed
+        basis_class: catholic-critical
+        basis: The introduction reports a Roman imprisonment as the traditional location and gives this range for that hypothesis.
+        sources: [artifact.united-states-conference-of-catholic-bishops.new-american-bible-revised-edition.2026-12-02-usccb-web.philippians-introduction-72cd43bd]
+        date:
+          precision: interval
+          from: {year: 59, era: ad}
+          to: {year: 63, era: ad}
+          label: "the Rome hypothesis, between A.D. 59 and 63"
+
+  - id: critical.gospel-of-john.final-editing
+    title: Final editing of John
+    relation: final-formation
+    scope: {book: John}
+    dates:
+      - profile: catholic-critical-v1
+        disposition: preferred
+        basis_class: catholic-critical
+        basis: The NABRE introduction dates the probable final arrangement. It distinguishes the Johannine evangelist’s work from the editing of the text in its received form.
+        sources: [artifact.united-states-conference-of-catholic-bishops.new-american-bible-revised-edition.2026-12-01-usccb-web.john-introduction-130f5e98]
+        date:
+          precision: interval
+          from: {year: 90, era: ad}
+          to: {year: 100, era: ad}
+          label: "probably between A.D. 90 and 100"
 
   - id: critical.third-isaiah-oracles
     title: Oracles in Isaiah 56–66
