@@ -57,12 +57,14 @@ from _proper_latin import (  # noqa: E402
     SURFACES,
     LatinKey,
     body_owners,
+    decision_for,
     publication_records,
     sanitize_mass,
     sanitize_proper,
     target_document,
     _source_library_records,
 )
+from _proper_target_overrides import exact_body as retained_latin_line  # noqa: E402
 from _tooling import (  # noqa: E402
     Example,
     examples_live_on_the_verbs,
@@ -136,9 +138,9 @@ EXAMPLES = {
         Example(
             "tools/mass-propers structure --out .scratch/example-propers",
             (
-                "postconciliar: 619 masses, 4076 citations",
-                "roman-1962: 491 masses, 4729 citations",
-                "roman-pre-1955: 489 masses, 4667 citations",
+                "Roman Missal, 2002 third typical edition, 2008 emended reprint: 619 masses, 4076 citations",
+                "Roman Missal, 1962 typical edition: 491 masses, 4729 citations",
+                "Roman Missal, 1920 typical edition: 489 masses, 4667 citations",
                 "  -> <repo>/.scratch/example-propers/structure/propers/postconciliar.json",
                 "  -> <repo>/.scratch/example-propers/structure/propers/search/postconciliar.json",
                 "  -> <repo>/.scratch/example-propers/structure/propers/roman-1962.json",
@@ -150,9 +152,9 @@ EXAMPLES = {
         Example(
             "tools/mass-propers structure --check --out .scratch/example-propers",
             (
-                "postconciliar: 619 masses, 4076 citations",
-                "roman-1962: 491 masses, 4729 citations",
-                "roman-pre-1955: 489 masses, 4667 citations",
+                "Roman Missal, 2002 third typical edition, 2008 emended reprint: 619 masses, 4076 citations",
+                "Roman Missal, 1962 typical edition: 491 masses, 4729 citations",
+                "Roman Missal, 1920 typical edition: 489 masses, 4667 citations",
                 "  499 generated file(s) are current",
             ),
             "writes nothing: exits 1 naming each generated file the sources no longer produce. The calendar-Mass check target runs this",
@@ -552,7 +554,7 @@ def find_mass(root: Path, calendar: str, key: str) -> dict:
                 _calendars.RECENSION_COVERAGE,
             ):
                 if field in document:
-                    payload[field] = (public_recension_coverage(document[field])
+                    payload[field] = (public_recension_coverage(document[field], root)
                                       if field == _calendars.RECENSION_COVERAGE
                                       else document[field])
             return payload
@@ -1057,10 +1059,16 @@ def public_ordinary_frame(value: object) -> dict:
     return projected
 
 
-def public_recension_coverage(value: dict) -> dict:
+def public_recension_coverage(value: dict, root: Path | None = None) -> dict:
     """Retain coverage evidence while naming the bounded witness publicly."""
     from _proper_target_overrides import PUBLIC_CONTEXT, WITNESS_EDITION
     projected = copy.deepcopy(value)
+    inheritance = projected.get("inheritance")
+    if root is not None and isinstance(inheritance, dict) and inheritance.get("source_calendar"):
+        for field in ("edition", "edition_short"):
+            name = _calendars.index_header(root, inheritance["source_calendar"], field)
+            if name:
+                inheritance["source_" + field] = name
     for evidence in projected.get("evidence") or []:
         if isinstance(evidence, dict) and isinstance(evidence.get("witnesses"), list):
             evidence["witnesses"] = [
@@ -3781,8 +3789,47 @@ def oration_relations(root: Path, calendar: str) -> dict[str, dict]:
     return relations
 
 
+def mame_comparison_targets(root: Path, donor: str) -> dict:
+    """Stable Propers addresses of admitted donor readings with a Tours 1922 publication source."""
+    document = load_calendar(root, donor)
+    records, problems = publication_records(root, donor)
+    if problems:
+        raise ValueError("; ".join(problems))
+    mame = "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam."
+    selected = {key: row for key, row in records.items() if not key.course and not key.cycle
+                and any(source.startswith(mame) for source in row.get("publication_source_ids", []))}
+    candidate_masses = {key.mass for key in selected}
+    owners = _calendars.mass_index(document)
+    targets = {}
+    for kind, mass in masses_of(document):
+        if mass["key"] not in candidate_masses:
+            continue
+        for index, (form, proper, taken) in enumerate(appointed_propers(document, mass, owner_masses=owners), 1):
+            if taken or not proper.get("text"):
+                continue
+            identity = source_slot_identity(document, mass, form, proper, None, owner_masses=owners)
+            key = LatinKey(mass["key"], form, proper["name"], "", "", identity[3])
+            if key not in selected or not decision_for(key, proper["text"], records).permits(STRUCTURE_SURFACES):
+                continue
+            disposition = proper.get(_calendars.ORDINARY_DISPOSITION) or {}
+            # Standalone Propers have no civil-date context for conditional rows.
+            if disposition.get("kind") == "conditional":
+                continue
+            if disposition.get("kind") == "alternative":
+                location = "/".join(("proper-choice", donor, mass["key"], identity[1], disposition["group"]))
+            else:
+                location = f"proper/{donor}/{mass['key']}/{index:03}"
+            targets[identity] = (selected[key]["text_sha256"], {
+                "calendar": donor, "edition": document["edition"], "edition_short": document["edition_short"],
+                "kind": kind, "mass": mass["key"], "form_id": identity[1], "proper": proper["name"],
+                "occurrence": identity[3], "location": location,
+                **({"option": disposition["option"]} if disposition.get("kind") == "alternative" else {}),
+            })
+    return targets
+
+
 def missal_witness_links(root: Path, calendar: str, document: dict) -> dict:
-    """Locate an independent edition without admitting its words for redistribution."""
+    """Locate checked witnesses and read only explicitly pinned public-domain historical passages."""
     path = inventory_root(root) / f"{calendar}-missal-witness-links-v1.toml"
     if not path.is_file():
         return {}
@@ -3802,7 +3849,28 @@ def missal_witness_links(root: Path, calendar: str, document: dict) -> dict:
                 artifact.get("sha256") != facsimile["sha256"] or type(facsimile.get("page_count")) is not int or
                 facsimile["page_count"] < 1 or not isinstance(facsimile.get("pages"), list)):
             raise ValueError(f"{path.name}: facsimile pages require the registered PDF fingerprint")
-        for page in facsimile["pages"]:
+        pages = list(facsimile["pages"])
+        if "common_chant_pages" in facsimile:
+            commons = (document.get("attested_common_chants") or {}).get("commons", {})
+            chart = facsimile["common_chant_pages"]
+            if not isinstance(chart, dict) or set(chart) != set(commons):
+                raise ValueError(f"{path.name}: Common chant pages must match the verified referral families")
+            located = {(page["mass"], page.get("form_id", "main"), page["page"]) for page in pages}
+            for common, target in chart.items():
+                if (not isinstance(target, dict) or set(target) != {"page", "locus"}
+                        or type(target["page"]) is not int or not target["locus"]):
+                    raise ValueError(f"{path.name}: invalid Common chant location for {common}")
+                if (common, "main", target["page"]) not in located:
+                    pages.append({"mass": common, **target})
+                    located.add((common, "main", target["page"]))
+                for mass, referral in commons[common]["referrals"].items():
+                    for number, locus in [(referral["page"], referral.get("basis") or f"Dated entry ({referral['date']}) referring to this Common"),
+                                          (target["page"], target["locus"])]:
+                        identity = mass, "main", number
+                        if identity not in located:
+                            pages.append({"mass": mass, "page": number, "locus": locus})
+                            located.add(identity)
+        for page in pages:
             number = page["page"]
             if type(number) is not int or not 1 <= number <= facsimile["page_count"]:
                 raise ValueError(f"{path.name}: page outside the checked facsimile")
@@ -3823,7 +3891,7 @@ def missal_witness_links(root: Path, calendar: str, document: dict) -> dict:
         key = entry["mass"], entry["form_id"]
         scope = entry.get("scope", "form")
         language = entry.get("language", "la")
-        identity = (*key, language, scope, entry["url"])
+        identity = (*key, language, scope, entry["url"], entry.get("passage_id"))
         source = records.get(entry["source_id"]) or {}
         url, separator, fragment = entry["url"].partition("#")
         section = scope == "section" and key[1] == "main" and key[0] in forms
@@ -3858,6 +3926,40 @@ def missal_witness_links(root: Path, calendar: str, document: dict) -> dict:
             if len({(target["role"], target["occurrence"]) for target in targets}) != len(targets):
                 raise ValueError(f"{path.name}: duplicate Proper witness target for {key}")
             link["proper_targets"] = targets
+        if "reading" in entry:
+            if not link.get("proper_targets") or language != "la" or not isinstance(entry["reading"], str) or not entry["reading"].strip():
+                raise ValueError(f"{path.name}: witness reading requires a Latin Proper occurrence and wording for {key}")
+            link["reading"] = entry["reading"]
+        if "inline_text_sha256" in entry and "passage_id" not in entry:
+            raise ValueError(f"{path.name}: inline Latin requires an exact passage at {key}")
+        if "passage_id" in entry:
+            passage = records.get(entry["passage_id"]) or {}
+            artifact = records.get(passage.get("artifact_id")) or {}
+            chain = artifact
+            visited = set()
+            while chain.get("derived_from") and chain["derived_from"] not in visited:
+                parent = chain["derived_from"]
+                visited.add(parent)
+                chain = records.get(parent) or {}
+                if parent == entry["source_id"]:
+                    break
+            if (language != "la" or "proper_targets" not in link or passage.get("record_type") != "passage"
+                    or passage.get("edition_id") != source.get("edition_id")
+                    or not {"inspected", "verified"} <= set(passage.get("states") or [])
+                    or artifact.get("rights_status") != "public-domain"
+                    or entry["source_id"] not in visited
+                    or passage.get("artifact_sha256") != artifact.get("sha256")
+                    or not artifact.get("indexable") or not artifact.get("media_type", "").startswith("text/plain")):
+                raise ValueError(f"{path.name}: historical text must be an exact published passage of the linked scan at {key}")
+            link["passage_id"] = passage["id"]
+            link["edition_id"] = passage["edition_id"]
+            if "inline_text_sha256" in entry:
+                if len(link["proper_targets"]) != 1:
+                    raise ValueError(f"{path.name}: each inline historical prayer needs one owner at {key}")
+                text = retained_latin_line(root.resolve().parents[2], passage, records)
+                if hashlib.sha256(text.encode()).hexdigest() != entry["inline_text_sha256"]:
+                    raise ValueError(f"{path.name}: historical prayer and its registered passage differ at {key}")
+                link["text"] = text
         if "prayer_roles" in entry:
             roles = entry["prayer_roles"]
             if (not isinstance(roles, list) or any(role not in ("Collect", "Prayer over the Offerings",
@@ -3877,7 +3979,8 @@ def published_proper_source(options: list[dict], name: str, occurrence: int, abs
                             language: str = "en") -> dict | None:
     """A whole-form index or another Proper's PDF page cannot attest this occurrence."""
     target = {"role": name, "occurrence": occurrence}
-    printed = [link for link in options if link["language"] == language and target in link.get("proper_targets", [])]
+    printed = [link for link in options if link["language"] == language and "reading" not in link
+               and target in link.get("proper_targets", [])]
     if len(printed) > 1:
         raise ValueError(f"conflicting printed {language} location for {name}, occurrence {occurrence}")
     if printed:
@@ -4135,12 +4238,17 @@ def calendar_structure(root: Path, calendar: str, tokens: dict[str, str], *,
         lambda: january_prayer_sources(root, calendar, document),
     )
     joined_orations = oration_relations(root, calendar)
+    preceding = _calendars.preceding_services(owner_masses, calendar)
     overlay, untranslated, stale, witnesses = (
         translation_overlay(calendar, root) if source_keys is None
         else translation_overlay(calendar, root, mass_keys=source_keys))
     body_targets = english_body_targets(overlay, untranslated)
     latin_records, _ = (publication_records(root, calendar) if source_keys is None
                         else publication_records(root, calendar, mass_keys=source_keys))
+    donor = document.get("text_from")
+    comparisons = (session_derived(("mame-comparison-targets", str(root), donor),
+                                   lambda: mame_comparison_targets(root, donor))
+                   if calendar == "roman-pre-1955" and donor == "roman-1962" else {})
     source = document.get("psalm_numbering")
     if source not in SYSTEMS:
         raise ValueError(f"{calendar} declares unknown psalm numbering {source!r}")
@@ -4374,14 +4482,31 @@ def calendar_structure(root: Path, calendar: str, tokens: dict[str, str], *,
                                                             identity[3], absence_records, lang)
                     if consulted:
                         built_proper[field] = consulted
+            readings = [link for link in witness_links.get((mass["key"], current_form_id), [])
+                        if "reading" in link and {"role": carried.get("name"), "occurrence": identity[3]}
+                        in link["proper_targets"]]
+            if readings:
+                built_proper["witness_readings"] = readings
+            historical = [link for link in witness_links.get((mass["key"], current_form_id), [])
+                          if "passage_id" in link and {"role": carried.get("name"), "occurrence": identity[3]}
+                          in link["proper_targets"]]
+            if historical:
+                built_proper["historical_sources"] = historical
+            comparison = comparisons.get(identity)
+            stamp = owner_masses[identity[0]].get(_calendars.RECENSION) or {}
+            if (comparison and stamp.get("text_from") == donor and not stamp.get("stated")
+                    and (built_proper.get("latin") or {}).get("withheld")
+                    and hashlib.sha256((proper.get("text") or "").encode()).hexdigest() == comparison[0]):
+                built_proper["source_comparison"] = comparison[1]
             if "consultation_page" in carried:
                 page = carried["consultation_page"]
                 options = witness_links.get((mass["key"], current_form_id), [])
-                matches = [link for link in options if link["url"].endswith(f"#page={page}") and link["language"] == "la"]
+                matches = [link for link in options if link["url"].endswith(f"#page={page}")
+                           and link["language"] == "la" and "passage_id" not in link]
                 if type(page) is not int or page < 1 or len(matches) != 1 or not carried.get("notes"):
                     raise ValueError(f"{mass['key']}: consultation needs one registered facsimile page and a source note")
                 built_proper["source_consultation"] = {**matches[0], "note": carried["notes"]}
-                if calendar == "roman-1962":
+                if calendar in ("roman-1962", "roman-pre-1955"):
                     english = published_proper_source(options, carried["name"], identity[3], [])
                     if english:
                         built_proper["published_english_source"] = english
@@ -4509,6 +4634,8 @@ def calendar_structure(root: Path, calendar: str, tokens: dict[str, str], *,
             built["memorial_prayer_sources"] = memorial_sources[mass["key"]]
         if mass.get("key") in joined_orations:
             built["oration_relation"] = joined_orations[mass["key"]]
+        if mass["key"] in preceding:
+            built["preceding_service"] = preceding[mass["key"]]
         # Absence means the normal full Mass frame.  Keep that default implicit:
         # browser adapters deliberately distinguish an omitted field from an
         # invalid explicit null.  Exceptional rites carry their source mapping
@@ -4527,7 +4654,7 @@ def calendar_structure(root: Path, calendar: str, tokens: dict[str, str], *,
         main_links = [link for link in witness_links.get((mass["key"], "main"), [])
                       if not source_forms or link["scope"] == "section"]
         if main_links:
-            built["missal_witness_links"] = main_links
+            built["missal_witness_links"] = [{k: v for k, v in link.items() if k != "text"} for link in main_links]
         if source_forms:
             built["forms"] = []
             for ordinal, form in enumerate(source_forms, 1):
@@ -4554,7 +4681,7 @@ def calendar_structure(root: Path, calendar: str, tokens: dict[str, str], *,
                 form_links = [link for link in witness_links.get((mass["key"], form["id"]), [])
                               if link["scope"] == "form"]
                 if form_links:
-                    built_form["missal_witness_links"] = form_links
+                    built_form["missal_witness_links"] = [{k: v for k, v in link.items() if k != "text"} for link in form_links]
                 built["forms"].append(built_form)
         # How the recension reached this mass, where the calendar is one.
         # `_calendars._stamp` puts this on every entry of a recension precisely
@@ -4646,7 +4773,7 @@ def calendar_structure(root: Path, calendar: str, tokens: dict[str, str], *,
         _calendars.RECENSION_COVERAGE,
     ):
         if field in document:
-            structure[field] = (public_recension_coverage(document[field])
+            structure[field] = (public_recension_coverage(document[field], root)
                                 if field == _calendars.RECENSION_COVERAGE
                                 else document[field])
     return structure
@@ -5920,15 +6047,15 @@ def coverage(root: Path) -> list[dict]:
     return rows
 
 
-def render_coverage(rows: list[dict]) -> list[str]:
+def render_coverage(rows: list[dict], root: Path = DEFAULT_ROOT) -> list[str]:
     """One line a calendar, for stderr. Never part of the block."""
     lines = []
     for row in rows:
         if "error" in row:
-            lines.append(f"# {row['calendar']} English: not derived: {row['error']}")
+            lines.append(f"# {_calendars.missal_name(row['calendar'], root)} English: not derived: {row['error']}")
             continue
         lines.append(
-            f"# {row['calendar']} English orations: {row['slots']} slots appointed, "
+            f"# {_calendars.missal_name(row['calendar'], root)} English orations: {row['slots']} slots appointed, "
             f"{row['with_english']} public-available, {row['rights_restricted']} "
             f"held rights-restricted, {row['ledgered_untranslated']} "
             f"ledgered untranslated, {row['unaccounted']} unaccounted; "
@@ -5940,13 +6067,13 @@ def render_coverage(rows: list[dict]) -> list[str]:
     return lines
 
 
-def render_latin_recension_coverage(row: dict | None) -> list[str]:
+def render_latin_recension_coverage(row: dict | None, root: Path = DEFAULT_ROOT) -> list[str]:
     """One provenance-qualified line for stderr, never for the census block."""
 
     if not row:
         return []
     return [
-        f"# {row['calendar']} Latin recension: {row['slots']} unique "
+        f"# {_calendars.missal_name(row['calendar'], root)} Latin recension: {row['slots']} unique "
         f"non-scriptural slots, {row['resident_bodies']} bodies resident; "
         f"{row['antecedent_substitute_bodies']} explicitly antecedent substitutes, "
         f"{row['resident_bodies_with_antecedent_relation']} other bodies with "
@@ -5997,16 +6124,17 @@ CENSUS_MEASURES = (
 CENSUS_MEASURES_WHEN_CARRIED = frozenset({"weekday_cycle_propers"})
 
 
-def render_census(counted: dict[str, dict]) -> str:
+def render_census(counted: dict[str, dict], root: Path = DEFAULT_ROOT) -> str:
     """The block the census document carries."""
     names = list(counted)
+    editions = {name: _calendars.missal_name(name, root) for name in names}
     lines = [CENSUS_BEGIN, ""]
     lines.append("| Calendar | Section | Masses | Propers | Masses holding only placeholders |")
     lines.append("| --- | --- | ---: | ---: | ---: |")
     for name in names:
         for row in counted[name]["sections"]:
             lines.append(
-                f"| {name} | {row['kind'] or row['section']} | {row['masses']} | "
+                f"| {editions[name]} | {row['kind'] or row['section']} | {row['masses']} | "
                 f"{row['propers']} | {row['placeholder_only_masses']} |"
             )
     lines.append("")
@@ -6015,10 +6143,10 @@ def render_census(counted: dict[str, dict]) -> str:
     for name in names:
         for row in counted[name]["ranks"]:
             lines.append(
-                f"| {name} | {row['rank']} | {row['entries']} | {row['celebrations']} |"
+                f"| {editions[name]} | {row['rank']} | {row['entries']} | {row['celebrations']} |"
             )
     lines.append("")
-    lines.append("| Measure | " + " | ".join(names) + " |")
+    lines.append("| Measure | " + " | ".join(editions.values()) + " |")
     lines.append("| --- |" + " ---: |" * len(names))
     for label, key in CENSUS_MEASURES:
         values = [counted[name].get(key, 0) for name in names]
@@ -6060,9 +6188,9 @@ def referrer_state(text: str) -> str:
 
 def run_census(arguments: argparse.Namespace) -> dict:
     """Derive the census; optionally rewrite or check the documents carrying it."""
-    counted = census(Path(arguments.root))
-    block = render_census(counted)
     root = Path(arguments.root)
+    counted = census(root)
+    block = render_census(counted, root)
     tokens = book_tokens()
     structures = [
         (name, calendar_structure(root, name, tokens))
@@ -6555,7 +6683,7 @@ def select_texts(
     context = latin.get("target_context") if isinstance(latin, dict) else None
     if lang == "la" and _missal_coverage.is_witness_state_body(latin):
         return [(str(proper.get("text") or ""), str(context["label"]),
-                 "Checked wording of this witness state; no civil-date-specific pre-1955 attribution is established.")]
+                 "Checked wording of this witness state; its use on this civil date is unverified.")]
     available = [
         translation
         for translation in proper.get("translations") or []
@@ -6770,10 +6898,10 @@ def main(argv: list[str] | None = None) -> int:
             # not gate teaches its operators to skim past its output.
             if not arguments.check:
                 reported = payload.get("english_coverage") or []
-                for line in render_coverage(reported):  # type: ignore[arg-type]
+                for line in render_coverage(reported, Path(arguments.root)):  # type: ignore[arg-type]
                     print(line, file=sys.stderr)
                 latin = payload.get("latin_recension_coverage")
-                for line in render_latin_recension_coverage(latin):  # type: ignore[arg-type]
+                for line in render_latin_recension_coverage(latin, Path(arguments.root)):  # type: ignore[arg-type]
                     print(line, file=sys.stderr)
             rows = payload.get("documents")
             if rows is None:

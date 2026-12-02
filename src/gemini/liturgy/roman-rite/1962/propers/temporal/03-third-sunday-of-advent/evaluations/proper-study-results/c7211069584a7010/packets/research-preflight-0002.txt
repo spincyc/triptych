@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v20
+WORKFLOW_DIGEST: 81d5ea24d5b46f918fcf703ca2c7f13dd9b7154fa34b674219fac23785449f64
+RUN_ID: c7211069584a7010
+COMMIT: 8e7095fc7ec13d92b7b5bd86ce2a6a1e70cfb291
+STAGE: research-preflight
+ITERATION: 2
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"2026-12-13","proper":"liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent","provider":"gemini","research_handoff":"none"}
+DOCUMENT_ROOT: src/gemini/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"RES-011","location":"propers/verified.md line 226; propers/retrieved.txt line 229; research/scope.md line 70; research/source-dispositions.toml line 779","problem":"Four isolated minor citation or cross-reference slips remain inside the research files: (1) propers/verified.md line 226 states that Lasance 1945's English Preface of the Most Holy Trinity (7161b9db...) appears 'verbatim in \u00a72 above', whereas \u00a72 (line 35) only identifies the artifact and page numbers without quoting the Preface text; (2) propers/retrieved.txt line 229 lists the non-existent path src/sources/works/catholic-church/missale-romanum/editions/1889-tournai-desclee-leo-xiii-recognitum/artifacts/ia-djvu-ocr-715f57fd/ia-djvu-ocr.txt instead of the actual tracked file .../missaleromanumex1889cath_djvu.txt; (3) research/scope.md line 70 attributes 'four/five Advent weeks' to Amalarius of Metz, Liber officialis III.40 (PL 105 col. 1159), whereas the bound checked extract (src/sources/works/amalarius-of-metz/liber-officialis/editions/latin-migne-pl-105/artifacts/iii.40-gloria-checked-text-dc2ce7a0/amalarius-lib-off-iii-40-gloria.txt) treats only the Advent omission of Gloria in excelsis Deo and dalmaticas (ad insinuandum tempus Veteris Testamenti); and (4) research/source-dispositions.toml line 779 describes St. Leo the Great Sermon XVI.2 as aligned with a 'no-scripture-commentary' verdict in src/sources/commentary/held-passage-review.yaml, whereas line 2727 of that file records disposition 'incidental-citation' (citing Prov 11:17 as a prooftext; 'not-commentary' for Advent III itself is accurate).","required_result":"In propers/verified.md line 226 remove 'verbatim in \u00a72 above' (referring to the bound Lasance 1945 TSV 7161b9db... identified in \u00a72, or quoting the verified Latin and English Preface texts verbatim); in propers/retrieved.txt line 229 correct the Tournai 1889 filename to missaleromanumex1889cath_djvu.txt; in research/scope.md line 70 limit Amalarius III.40 to the checked extract's actual content (Advent omission of Gloria in excelsis and dalmaticas); and in research/source-dispositions.toml line 779 update the parenthetical note on Leo Sermon XVI.2 to cite held-passage-review.yaml's 'incidental-citation' verdict.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

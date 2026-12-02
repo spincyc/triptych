@@ -127,6 +127,51 @@ class Reading(unittest.TestCase):
         """Da pacem Domine is the Vulgate's 36:18 and the Greek's 36:16."""
         self.assertEqual(self.where("Ecclus", 36, 18), "Ecclus 36:16")
 
+    def test_matthias_sirach_keeps_the_native_verse_boundaries(self):
+        from _bible_reader import Bible
+        from _loci import edition_readers, placed
+        from _projection import ProjectionError, Row, whole_runs
+
+        def span(first, last):
+            return {"begin": {"chapter": 45, "verse": first},
+                    "end": {"chapter": 45, "verse": last}}
+
+        readers = {reader.id: reader for reader in edition_readers()}
+        for edition, (_, where) in deuterocanon.ALIASED.items():
+            bible = Bible(deuterocanon.WORKS / where)
+            reader = readers[edition]
+            for first, last in [(2, 3), (2, 4), (4, 4), (7, 7)]:
+                with self.subTest(edition=edition, verses=(first, last)):
+                    low, high = (6, 6) if first == 7 else (first, last)
+                    actual, reason = bible.passage("Ecclus", [span(first, last)])
+                    self.assertEqual(reason, "")
+                    self.assertEqual(actual, " ".join(
+                        bible.verses["Ecclus", 45, i] for i in range(low, high + 1)))
+                    self.assertEqual(placed(reader, "Ecclus", [
+                        {"chapter": 45, "first": first, "last": last}]),
+                        ([{"chapter": 45, "first": low, "last": high}], ""))
+            for first, last, evidence in [(2, 2, "only as a whole"), (3, 3, "only as a whole"),
+                                          (3, 4, "only as a whole"), (6, 9, "voice and cloud"),
+                                          (8, 9, "breeches and ephod")]:
+                text, reason = bible.passage("Ecclus", [span(first, last)])
+                self.assertEqual(text, "")
+                self.assertIn(evidence, reason)
+                loci, reason = placed(reader, "Ecclus", [{"chapter": 45, "first": first, "last": last}])
+                self.assertEqual(loci, [])
+                self.assertIn(evidence, reason)
+            for low, high in [(None, 4), (4, None)]:
+                loci, reason = placed(reader, "Ecclus", [{"chapter": 45, "first": low, "last": high}])
+                self.assertEqual(loci, [])
+                self.assertIn("no exact selection", reason)
+            loci, reason = placed(reader, "Ecclus", [{"chapter": 44, "first": 25, "last": 27}])
+            self.assertEqual(loci, [])
+            self.assertIn("before Moses is named", reason)
+        row = Row("Ecclus.45.2-3", "Ecclus.45.2-3", "whole-range", "interior split")
+        with self.assertRaisesRegex(ProjectionError, "individually refused"):
+            whole_runs([row])
+        with self.assertRaisesRegex(ProjectionError, "multiverse"):
+            whole_runs([row._replace(resolves_to="Ecclus.45.2")])
+
     def test_the_world_english_edition_is_two_hops_away(self):
         hops = (VULGATE, GREEK, WEB)
         for book, chapter, verse, expected in (
@@ -159,7 +204,7 @@ class Validation(unittest.TestCase):
         """Load a doctored copy of the table and return the complaint."""
         directory = Path(tempfile.mkdtemp())
         self.addCleanup(lambda: None)
-        inside = directory / "deuterocanon-numbering-0000dead"
+        inside = directory / Path(deuterocanon.CONCORDANCE_GLOB).parent
         inside.mkdir()
         with (inside / "deuterocanon-numbering.tsv").open(
             "w", encoding="utf-8", newline=""

@@ -1,0 +1,24 @@
+{
+  "artifact_path": "src/gemini/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/homily.tex",
+  "disposition": "PASS",
+  "finding_dispositions": [
+    {
+      "id": "HOM-008",
+      "note": "Verified Migne PL 24 (Commentarii in Isaiam, Book X, cap. XXXV, cols. 388-389) directly: col. 388 retains Deus vester without variant and attaches (sive ut LXX transtulerunt, nos) strictly to salvabit vos, while col. 389 expounds salvabit vos ... sive nos without noting Deus noster or repeating LXX. Omitted the unbacked 'with the ancient Greek Bible' phrase in sections/20-homily.tex L25 (stating directly that the chant sings not 'your God' who 'will save you,' but 'our God' who 'will save us'), aligned sections/21-homily-note.tex L6 (cols. 388-389), L10 (citing Jerome strictly for Septuagint 'save us' noted at col. 388 and expounded at col. 389 without attributing Deus noster to Jerome), and L27 (esp. cols. 388-389), and updated research/production-review.md L377 and Section 12.",
+      "outcome": "repaired"
+    },
+    {
+      "id": "HOM-009",
+      "note": "Replaced 'a Roman garrison colony' with 'a Roman veteran colony' in sections/20-homily.tex L9; revised sections/21-homily-note.tex L8 to state without anachronism that Bl. Schuster expounds the Roman Mass of the Third Sunday of Advent as a whole whose ten proper texts match the 1962 Missal and that the homily's Gregorian synthesis links Homily VII \u00a7\u00a7 2 and 4 to the Collect and Offertory rather than the Postcommunion; and revised L12 (plus References L23) to report truthfully that the Collect and Postcommunion follow Lasance and Walsh (rev. 1945, pp. 110, 113) while the Secret is summarized in prose from the Latin prayer.",
+      "outcome": "repaired"
+    },
+    {
+      "id": "HOM-010",
+      "note": "Added inline plain-English renderings on first use for every non-title Latin phrase across sections/21-homily-note.tex: Statio ad S. Petrum ('Station at St. Peter's') and Gloria in excelsis ('Glory to God in the highest') at L4; salvabit nos ('will save us') at L6; ad festa ventura ('for the coming festival'), tranquillitas ordinis ('tranquility of order'), and medius stetit ('hath stood in the midst') at L8; and Qui vivis ('Who livest') and pusillanimis ('to the fainthearted') at L12; lightly trimmed duplicated bibliographic wording so the apparatus and colophon remain cleanly on 4 physical pages.",
+      "outcome": "repaired"
+    }
+  ],
+  "iteration": 2,
+  "stage": "derive-homily",
+  "summary": "Repaired all three blocking findings (HOM-008, HOM-009, HOM-010) and standing advisory HOM-011 surgically across sections/20-homily.tex, sections/21-homily-note.tex, and research/production-review.md without modifying any sealed research, expansive study, or concise synthesis files or manifests. Directly verified Migne PL 24 cols. 388-389 (Jerome retains Deus vester in col. 388 and attaches ut LXX transtulerunt, nos strictly to salvabit vos, expounded in col. 389), removed the unbacked 'with the ancient Greek Bible' phrase at sections/20-homily.tex L25, bounded Jerome at PL 24 cols. 388-389 strictly to Septuagint salvabit nos across sections/21-homily-note.tex L6/L10/L27, and aligned research/production-review.md L377 and Section 12. Corrected Philippi to 'a Roman veteran colony' (L9), removed the Bl. Schuster 1962 anachronism and corrected Gregory's Homily VII synthesis to the Collect and Offertory (L8), accurately reported Lasance and Walsh pp. 110, 113 for Collect and Postcommunion with the Secret summarized from Latin (L12, L23), and translated every non-title Latin expression inline on first use in sections/21-homily-note.tex (Statio ad S. Petrum, Gloria in excelsis, salvabit nos, ad festa ventura, tranquillitas ordinis, medius stetit, Qui vivis, pusillanimis). Also resolved all four oral-clarity items of advisory HOM-011 in sections/20-homily.tex (tightened L3 to 'live beside their Savior', added the Gregory \u00a7\u00a7 3-4 knowledge/ignorance bridge opening L21, named both the entrance psalm and Offertory at L23, and included verbatim Douay-Rheims 'Say to the fainthearted:' at L25). Recounted 1,487 spoken words (11.0-11.9 min at 125-135 wpm; 11.4-12.4 min at 120-130 wpm), confirmed a clean 4-page scratch homily PDF, and passed all homily preflight, provenance, metadata, web-edition, document-schema, and research/synthesis non-regression checks."
+}

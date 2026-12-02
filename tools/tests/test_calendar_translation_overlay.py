@@ -1169,7 +1169,7 @@ class RecoveredCummiskeyAntecedentProductionTests(unittest.TestCase):
             self.assertNotIn(key, gaps)
         # Gap campaign 2026-11-14 (DECISIONS 11f): these slots' identities were corrected to the
         # 2002 prayers; the Cummiskey English rendered the 1862 prayers and was withdrawn. Holy Name
-        # has no exemplar of the 2002 prayers; the epiphany-lord Prayer after Communion now carries
+        # has a publisher-hosted English exemplar with restricted publication rights. The Epiphany prayer carries
         # project study English of its admitted Caelesti lumine Latin.
         identity_corrected = {("most-holy-name-jesus", proper) for proper in
                               ("Collect", "Prayer over the Offerings", "Prayer after Communion")}
@@ -1177,7 +1177,9 @@ class RecoveredCummiskeyAntecedentProductionTests(unittest.TestCase):
         for key in identity_corrected:
             self.assertNotIn(key, positives)
             self.assertIn(key, gaps)
-            self.assertEqual(gaps[key]["reason"]["kind"], "no-exemplar")
+            self.assertEqual(gaps[key]["reason"]["kind"], "rights-withheld")
+            self.assertIn("australian-liturgy-us-emissal", gaps[key]["reason"]["source_id"])
+            self.assertNotIn("text", gaps[key])
         for key in study_replaced:
             self.assertIn(key, positives)
             self.assertEqual([(t["lang"], t["rights"]) for t in positives[key]["translations"]],
@@ -1205,7 +1207,8 @@ class RecoveredCummiskeyAntecedentProductionTests(unittest.TestCase):
             self.assertNotIn(key, positives)
             self.assertIn(key, gaps)
             self.assertEqual(gaps[key]["availability"], "unavailable")
-            self.assertEqual(gaps[key]["reason"]["kind"], "no-exemplar")
+            self.assertEqual(gaps[key]["reason"]["kind"], "rights-withheld")
+            self.assertIn("australian-liturgy-us-emissal", gaps[key]["reason"]["source_id"])
             self.assertNotIn("text", gaps[key])
 
     def test_exact_study_successors_preserve_rejected_cummiskey_routes(self) -> None:
@@ -1414,7 +1417,9 @@ class Official2008September8OfferingTests(unittest.TestCase):
         self.assertEqual(retained["text_status"]["reasons"], [{"kind": "no-exemplar"}])
         gap = next(row for row in self.overlay["untranslated"]
                    if row["mass"] == self.mass["key"] and row["proper"] == retained["name"])
-        self.assertEqual(gap["reason"], {"kind": "no-exemplar"})
+        self.assertEqual(gap["reason"]["kind"], "rights-withheld")
+        self.assertIn("australian-liturgy-us-emissal", gap["reason"]["source_id"])
+        self.assertIn("public-git", gap["reason"]["surfaces"])
         self.assertNotIn("text", gap)
 
     def test_the_body_and_ancient_reading_match_the_independent_review(self) -> None:

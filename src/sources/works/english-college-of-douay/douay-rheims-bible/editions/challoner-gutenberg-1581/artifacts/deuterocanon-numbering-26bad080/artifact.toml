@@ -1,0 +1,19 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.deuterocanon-numbering-26bad080"
+edition_id = "edition.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581"
+artifact_type = "reference-table"
+media_type = "text/tab-separated-values; charset=utf-8"
+storage = "tracked"
+rights_status = "project-created"
+rights_basis = "Triptych-created reference table. It records the identity, numbering, and naming of public-domain biblical books and verses, together with the opening words of a verse where those words are what identifies it; it carries no continuous scripture text. Triptych places it under the repository licence and claims no exclusive right in the underlying facts."
+projected_from = ["artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.deuterocanon-numbering-68ea757a", "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-26-ecclesiasticus-47e0c32c", "artifact.church-of-england.king-james-version.ebible-engkjv.verse-text-46-ecclesiasticus-5bdb6d4f", "artifact.convocation-of-canterbury.revised-version.ebible-eng-rv.verse-text-46-ecclesiasticus-51687050", "artifact.ebible-org.world-english-bible.catholic-eng-web-c.verse-text-26-ecclesiasticus-189520da", "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-26-ecclesiasticus-c9d262f0"]
+provenance = "Bounded revision compiled on 1 December 2026. The recorded 44–45 correspondences were checked in the Douay, Clementine, KJV, Revised Version and World English Bible Catholic verse text. Earlier relations outside the two chapter rows are carried from the preceding artifact."
+transformation = "Retain the prior concordance; split its two Vulgate/Greek Ecclesiasticus 44 and 45 unknown rows at the inspected boundaries. All numbered verses remain accounted for on both sides. The Greek/World English relation is an independent, already registered one-to-one run."
+retrieved = "2026-12-01"
+sha256 = "26bad0806c565a78eb7a6793145aef62483c9fd349d6f0f99572f6acc4766bc0"
+byte_size = 39554
+path = "src/sources/works/english-college-of-douay/douay-rheims-bible/editions/challoner-gutenberg-1581/artifacts/deuterocanon-numbering-26bad080/deuterocanon-numbering.tsv"
+indexable = true
+encoding = "utf-8"
+notes = "Whole-range admits an entire pair with a differently placed internal verse boundary and refuses either constituent alone. The one-to-one statements concern the division of the received texts and preserve the actual words of each printing. Other overlaps and variant content are stated in the rows."

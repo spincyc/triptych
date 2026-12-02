@@ -5,7 +5,37 @@ This is Triptych's provider-neutral operational memory. Read it together with
 handoff, and before reporting completion. “Published,” “built,” “committed,”
 “pushed,” “review copy,” and “complete” are different states.
 
-Last reconciled: 2026-11-30.
+Last reconciled: 2026-12-01.
+
+## GPT Third Sunday of Advent in the 1962 Missal, 13 December 2026
+
+<!-- promised-deliverable: gpt-1962-advent-3-2026-12-13 -->
+
+**Published on main and verified live.** The [Pages deployment](https://github.com/spincyc/triptych/actions/runs/46682834912)
+published revision `0bdac66377`. Its source, site and native print
+jobs passed. The live Traditional Latin Mass catalog links all three
+editions, and each live reader matched the verified site artifact byte for
+byte. All three reader pages also passed desktop and mobile layout checks.
+
+The GPT version 20 workflow for Gaudete Sunday on 13 December 2026
+reached `ACCEPTED`. The 1962 Missal ranks this Sunday first class. The
+[context record](src/gpt/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/research/context.md) resolves its coincidence with
+St Lucy and locates the eleven appointments. The [research record](src/gpt/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/research/scope.md)
+compares the Latin and English witnesses. The final [source dispositions](src/gpt/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/research/source-dispositions.toml)
+cover 66 bindings, 18 admitted passages and 12 deferred candidates.
+Three independent readers reviewed the research across its revisions.
+The study, concise companion and homily each passed their second review.
+A separate reviewer checked the full study’s web conversion.
+
+The [Traditional Latin Mass catalog](library/traditional-latin-mass.md)
+links *The Lord Who Stands Among You*, *One Stands Among You* and
+*Drawing Near to the Judge*. Their [native print receipts](workflows/reviews/gpt-1962-03-advent-2026-12-13/NATIVE-PRINT/summary.json)
+record 23, 10 and 3 pages. The homily has 995 spoken words.
+
+The [run archive](src/gpt/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/evaluations/proper-study-results/ee78737ed037f9e7/record.md)
+reproduced byte for byte. The [cycle record](workflows/reviews/gpt-1962-03-advent-2026-12-13/CYCLES.md) describes
+what changed during review and the [verification](workflows/reviews/gpt-1962-03-advent-2026-12-13/ARCHIVE-VERIFICATION.json)
+records the packet and result counts.
 
 ## Claude postconciliar Advent II Year B correction, 2026-11-30
 

@@ -135,11 +135,11 @@
 
   function described(entry) {
     if (typeof entry === 'string') {
-      return { id: entry, label: T.titleCase(entry), edition: null, qualification: null };
+      return { id: entry, label: T.missalLabel(null), edition: null, qualification: null };
     }
     return {
       id: entry.id,
-      label: entry.edition_short || entry.label || entry.edition || T.titleCase(entry.id),
+      label: T.missalLabel(entry, true),
       edition: entry.edition || null,
       qualification: entry.edition_qualification || null
     };
@@ -213,7 +213,7 @@
 
   function editionName(id) {
     const row = missalRow(id);
-    return row && (row.edition || row.label) || id;
+    return T.missalLabel(row);
   }
 
   function formRow(mass, id) {
@@ -827,7 +827,7 @@
         fragments: held, state: state
       });
     } else {
-      if (missalMode) {
+      if (missalMode && !result.partialReading) {
         const frame = (result.coverage || []).find(function (row) {
           return row.scope === 'ordinary-frame:' + state.edition.id;
         });
@@ -872,6 +872,7 @@
       });
     });
     }
+    window.TriptychSourceChoiceControls.attachPartialReading(T, fragment, contents, result, mass, editionName);
     const votiveChooser = window.TriptychSourceChoiceControls.votiveChantChooser({T: T, mass: mass,
       state: state, bible: bible, structure: runtime.structure, load: load, bibles: runtime.bibles});
     if (votiveChooser) fragment.appendChild(votiveChooser);
@@ -896,6 +897,12 @@
     reading.setAttribute('aria-busy', 'false');
     readerShell.setContents(contents);
 
+    setResultHeading(result, mass, bible, uncompiled);
+    return { semanticIds: semanticIds };
+  }
+
+  function setResultHeading(result, mass, bible, uncompiled) {
+    const state = runtime.normalized.state;
     const missal = missalRow(state.edition.id);
     const group = groupRow(state.formulary.type);
     const selectedForm = formRow(mass, result.resolved && result.resolved.form);
@@ -911,7 +918,7 @@
       T.languageName(state.languages.orations) + ' orations',
       state.requestedMode === 'missal' && state.languages.ordinary &&
         T.languageName(state.languages.ordinary) + ' Ordinary',
-      selectedForm && 'Form: ' + (selectedForm.name || selectedForm.id),
+      selectedForm && 'Form: ' + window.TriptychSourceChoiceControls.dayFormLabel(selectedForm),
       cycle
     ].filter(Boolean).join(' · ');
     setSourceContext([
@@ -927,7 +934,7 @@
         return rightsLabel(row.kind) + (row.act ? ' · Act-history station: ' + row.act : '');
       }).join(', ')
     ]);
-    const notice = coverageMessage(result, mass, runtime.structure);
+    const notice = result.partialReading ? null : coverageMessage(result, mass, runtime.structure);
     if (uncompiled) {
       coverageNotice.replaceChildren(...uncompiled.childNodes);
       if (notice) coverageNotice.appendChild(document.createTextNode(' ' + notice));
@@ -938,11 +945,10 @@
     }
     document.title = [
       mass.name || mass.key,
-      selectedForm && (selectedForm.name || selectedForm.id),
+      selectedForm && window.TriptychSourceChoiceControls.dayFormLabel(selectedForm),
       state.requestedMode === 'missal' ? 'Missal' :
         (state.requestedMode === 'study' ? 'Study' : 'Propers'), 'Triptych'
     ].filter(Boolean).join(' — ');
-    return { semanticIds: semanticIds };
   }
 
   function placeholder(select, label) {
@@ -955,7 +961,7 @@
 
   function fillMissals(value) {
     T.fillSelect(missalSelect, runtime.missals.map(function (row) {
-      return { value: row.id, label: row.label, title: row.edition || row.id };
+      return { value: row.id, label: row.label, title: T.missalLabel(row) };
     }));
     if (value) missalSelect.value = value;
   }
@@ -1001,7 +1007,7 @@
         const request = Object.assign({}, current, { languages: languages });
         delete request.comparison;
         if (request.requestedMode === 'compare') request.requestedMode = 'read';
-        const probe = Adapters.adaptPropers({ request: request, structure: structure, ordinary: runtime.ordinary });
+        const probe = Adapters.adaptPropersReading({ request: request, structure: structure, ordinary: runtime.ordinary });
         report = T.summarizeCoverage(T.selectedCoverageUnits(probe, structure));
       } catch (_error) {
         return { deterministic: null, choices: [], held: [] };
@@ -1032,7 +1038,7 @@
         state && state.requestedMode === 'compare' || forms.length < 2 ||
         !forms.some(function (row) { return row.id === selected; })) return;
     T.fillSelect(massFormSelect, forms.map(function (row) {
-      return { value: row.id, label: row.name || row.id };
+      return { value: row.id, label: window.TriptychSourceChoiceControls.dayFormLabel(row) };
     }));
     massFormSelect.value = selected;
     massFormField.hidden = false;
@@ -1249,11 +1255,11 @@
     const selection = T.el('section', 'details-section');
     selection.appendChild(T.el('h3', null, 'Selection'));
     selection.appendChild(definitionList([
-      ['Missal', missal?.edition || missal?.label || state.edition.id],
+      ['Missal', T.missalLabel(missal)],
       ['Missal qualification', missal?.qualification],
       ['Formulary type', state.formulary && groupRow(state.formulary.type)?.label],
       ['Formulary', runtime.mass?.name || runtime.mass?.key],
-      ['Form', selectedForm?.name || selectedForm?.id ||
+      ['Form', selectedForm ? window.TriptychSourceChoiceControls.dayFormLabel(selectedForm) :
         ((runtime.mass?.forms || []).length > 1 ? 'Choice required' : null)],
       ['Bible', bible?.label || state.bible.id],
       ['Orations', T.languageName(state.languages.orations)],
@@ -1514,7 +1520,7 @@
 
       let result;
       try {
-        result = Adapters.adaptPropers({
+        result = Adapters.adaptPropersReading({
           request: normalized.state,
           structure: prepared.structure,
           ordinary: prepared.ordinary
@@ -1535,16 +1541,20 @@
       const hasUnresolvedForm = (result.unresolvedChoices || []).some(function (row) {
         return row && typeof row.id === 'string' && row.id.indexOf('proper-form:') === 0;
       });
-      if (hasUnresolvedForm) {
+      if (hasUnresolvedForm || result.formularyGap) {
         if (eventLocation(location)) {
           renderFailure([{
             code: 'invalid-semantic-location', path: 'location',
-            message: 'the explicit location is absent because this form choice is unresolved'
+            message: 'the explicit location is absent from this unresolved formulary'
           }]);
           return;
         }
         canonicalize(normalized, location, pendingLocationSet);
-        if (!unresolvedFormChoice(result, mass)) {
+        if (result.formularyGap) {
+          const section = window.TriptychSourceChoiceControls.formularyGapSection(T, result, mass, 'formulary-gap');
+          replaceReading(section);
+          setResultHeading(result, mass, bibleRow(normalized.state.bible.id), null);
+        } else if (!unresolvedFormChoice(result, mass)) {
           throw new Error('the unresolved form choice could not be presented');
         }
         runtime.outcome = 'unresolved';

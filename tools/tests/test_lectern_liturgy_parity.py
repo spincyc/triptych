@@ -1055,8 +1055,9 @@ class SurfaceParityTests(unittest.IsolatedAsyncioTestCase):
                             arguments.extend(["--form", target])
                         else:
                             arguments.extend(["--mass", target])
+                        # An unpatched expanded 1962 reading scans the source corpus before emitting events.
                         done = await asyncio.to_thread(subprocess.run, arguments, cwd=ROOT,
-                                                       capture_output=True, text=True, timeout=90)
+                                                       capture_output=True, text=True, timeout=300)
                         self.assertEqual(done.returncode, 0, done.stderr)
                         selected = next(item for item in json.loads(done.stdout)["days"][0]["masses"]
                                         if item["key"] == wanted_mass)

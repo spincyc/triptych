@@ -1,0 +1,256 @@
+{
+  "disposition": "PASS",
+  "findings": [],
+  "iteration": 2,
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "roman-1962",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "homily-spoken",
+          "kind": "homily",
+          "path": "sections/20-homily.tex",
+          "references": []
+        },
+        {
+          "depends_on": [
+            "homily-spoken"
+          ],
+          "element_keys": [],
+          "key": "homily-note",
+          "kind": "terminal-apparatus",
+          "path": "sections/21-homily-note.tex",
+          "references": []
+        }
+      ],
+      "document": "liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent",
+      "element_keys": [
+        "introit",
+        "collect",
+        "epistle",
+        "gradual",
+        "alleluia",
+        "gospel",
+        "offertory",
+        "secret",
+        "communion",
+        "postcommunion"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "Gregory the Great",
+            "Augustine of Hippo",
+            "Bonaventure",
+            "Cassiodorus"
+          ],
+          "carrying_authors": [
+            "Gregory the Great",
+            "Augustine of Hippo"
+          ],
+          "component_keys": [
+            "lane-hidden-presence"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "hidden-presence",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "authors": [
+            "John Chrysostom",
+            "Jerome",
+            "Augustine of Hippo",
+            "Rupert of Deutz",
+            "William Durandus"
+          ],
+          "carrying_authors": [
+            "John Chrysostom",
+            "Jerome"
+          ],
+          "component_keys": [
+            "lane-joy-under-trial"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "joy-under-trial",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "authors": [
+            "Thomas Aquinas",
+            "Robert Bellarmine",
+            "Bonaventure",
+            "Cornelius a Lapide"
+          ],
+          "carrying_authors": [
+            "Thomas Aquinas",
+            "Robert Bellarmine",
+            "Bonaventure"
+          ],
+          "component_keys": [
+            "lane-ordered-joy"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "ordered-joy",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "authors": [
+            "Alfredo Ildefonso Schuster",
+            "Leo the Great",
+            "Augustine of Hippo",
+            "Prosper Gu\u00e9ranger",
+            "John Beleth",
+            "Amalarius of Metz"
+          ],
+          "carrying_authors": [
+            "Alfredo Ildefonso Schuster",
+            "Leo the Great",
+            "Augustine of Hippo"
+          ],
+          "component_keys": [
+            "lane-stational-vigil"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "stational-vigil",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-chronology",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent",
+    "files": {
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/preamble.tex": "93c252c481a4938db4b70b9f09a0edeaa667a0db8bf94e643caa07e7f2b34619",
+      "src/common/propers-format.tex": "7fd57a91416b5e024011f781e2f124fa2fe07132fbec315abb6f5c0c323ceeec",
+      "src/common/propers-homily.tex": "bd8098dbbd899d7942bad73ffbe7f7dba30d63d59df363a81745a8f68125499b",
+      "src/gemini/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/homily.tex": "cbd9d842aaeab930d280e7e8b6a572ec1c1a11251de3426f553fe5062accce56",
+      "src/gemini/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/sections/20-homily.tex": "4ad1e714eea079c42beebed0a6364b67fb8866b4cce6e816d5224a79a31127c3",
+      "src/gemini/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/sections/21-homily-note.tex": "cfda030799e372ed50d721e7fda3122a876bb58b044ee0260c1bc1cb1505174a"
+    },
+    "generation_provenance": {
+      "src/gemini/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "20",
+            "81d5ea24d5b46f918fcf703ca2c7f13dd9b7154fa34b674219fac23785449f64",
+            "c7211069584a7010",
+            "8e7095fc7ec13d92b7b5bd86ce2a6a1e70cfb291",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "provider": "gemini",
+    "review": "homily",
+    "schema": 1
+  },
+  "stage": "homily-review",
+  "summary": "Independent cold review of src/gemini/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/homily.tex across REVIEW_SCOPE (sections/20-homily.tex, sections/21-homily-note.tex, research/production-review.md) for Dominica tertia Adventus (Sunday, 13 December 2026, adult parish assembly). Read continuously first as a single-hearing listener, the spoken homily (1,487 spoken words across 16 paragraphs and 79 sentences, maximum sentence length 33 words, estimating 11.0-11.9 minutes at 125-135 wpm or 11.4-12.4 at 120-130 wpm) presents a unified, pastorally concrete exegetical argument that fails the text-substitution test because every step depends on the appointed 1962 Third Sunday of Advent texts: Gaudete and rose/solo-organ relief beside the silent Gloria and the Christological Collect Aurem tuam, Philippians 4:4-7 with the Introit's added causal enim and the Epistle's restored thanksgiving and veteran-colony guard image, John 1:19-28 (shrinking triple denial, the Elijah spirit-versus-person resolution, voice before eternal Word, Pharisaic envy, veiled presence, and the sandal strap as Bridegroom and Incarnation knot), Psalm 84 (85):2-3a at Introit and Offertory linked to confession opening God's road, the silent Secret Devotionis nostrae, Isaiah 35:4 at Communion omitting vengeance and shifting to direct communal address, and the Postcommunion Imploramus preparing for Christmas through the coming December Ember Days. Register, oral clarity, and Catholic insider voice meet editorial and homiletic standards without maxim closers, stock calls, relatable inventories, emphatic fragments, self-answered questions, invented anecdotes, clerical impersonation, or newly composed prayers; only four Fathers are named aloud (once each) and the single spoken Latin word (Gaudete) is glossed immediately. Independent checks confirmed verbatim fidelity of every quoted Scripture text against Douay-Rheims Challoner (Phil. 4:4-7, John 1:19-27, Ps. 84:3, Is. 35:4, Matt. 5:5, Matt. 11:14, Luke 1:17, Luke 6:25), Collect and Postcommunion against Lasance and Walsh (rev. 1945, pp. 110, 113, with the Secret accurately summarized in prose from the Latin), and St. Leo the Great (Sermons XII.4, XIX.2-3), as well as direct primary-witness accuracy for St. John Chrysostom (Homilies on Philippians XIV), St. Gregory the Great (Homiliae in Evangelia VII, \u00a7\u00a7 1-4, PL 76 cols. 1099-1103), St. Augustine (Tractates on John IV \u00a7\u00a7 1, 3, 5-6, 9 and V \u00a7\u00a7 7-8, 11; Enarrationes in Psalmos Ps. 84 Latin \u00a7\u00a7 3-5, 16 / NPNF I Vol. 8 Heb. Ps. 85 \u00a7\u00a7 2-3, 13), St. Jerome (Commentarii in Isaiam X, cap. XXXV, PL 24 cols. 388-389, properly bounding Septuagint ut LXX transtulerunt, nos to salvabit nos without attributing Deus noster to Jerome), St. Bonaventure (In Ioannem I, n. 52, Quaracchi Vol. 6 pp. 257-258), St. Thomas Aquinas (Super Philippenses IV, lect. 1, Dessain 1857 Vol. 2 pp. 397-399; Super Ioannem I, lect. 12-13, Venice 1745 Vol. 3 pp. 437-441), St. Robert Bellarmine (Explanatio in Psalmos Ps. 84, exp. 1-2), Bl. Alfredo Ildefonso Schuster (The Sacramentary Vol. 1 pp. 325-329, esp. p. 329), and 1962 liturgical rubrics (RG 131, RGMR 431-432, 1960 Variationes, and SCR Instructio de musica sacra AAS 50 p. 654 nn. 81 a, 83 a-b). Every non-title Latin phrase and technical acronym in sections/21-homily-note.tex is rendered or expanded on first use, all 14 References entries match used loci, research/production-review.md reports verified counts and iteration-2 dispositions accurately, and all homily preflight, component, schema, provenance, metadata, and web-edition checks pass. Meaningful limits: this is a written source and homiletic review only, claiming no audible or timed human delivery, no PDF visual-layout review, and no live web inspection; no primary 1962 altar-flower rubric is claimed, and unheld remote commentaries remain outside scope as disclosed in the reviewed studies. Verdict: PASS."
+}

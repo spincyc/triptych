@@ -1,0 +1,14 @@
+{
+  "artifact_path": "src/gemini/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/main.tex",
+  "disposition": "PASS",
+  "finding_dispositions": [
+    {
+      "id": "SYN-001",
+      "note": "Updated sections/03-detailed-commentary.tex L40 to keep the full 18-verse Johannine Prologue (John 1:1-18) distinct from the 1962 ordinary Last Gospel (John 1:1-14, RGMR 509-510), replacing 'heard at the end of every ordinary Mass as the Last Gospel' with 'whose first fourteen verses (1:1--14) are read at the close of Mass as the ordinary Last Gospel (RGMR~509--510)'. Verified across sections/01-10 that no other line carried this conflation (sections/09-scope.tex L10 already states John 1:1-14 per RGMR 509-510); concise synthesis files (sections/11-15, synthesis.tex) were intentionally left untouched for derive-synthesis iteration 1.",
+      "outcome": "repaired"
+    }
+  ],
+  "iteration": 4,
+  "stage": "author-study",
+  "summary": "Completed the surgical repair of study-owned blocking finding SYN-001 in sections/03-detailed-commentary.tex L40, distinguishing the full 18-verse Johannine Prologue (John 1:1-18) from the 1962 ordinary Last Gospel (John 1:1-14) per RGMR 509-510 ('whose first fourteen verses (1:1--14) are read at the close of Mass as the ordinary Last Gospel (RGMR~509--510)'), and appended the iteration-4 audit entry to research/production-review.md. Verified across all of sections/01-10 that no other line carried the Prologue/Last Gospel conflation (sections/09-scope.tex L10 already states John 1:1-14 per RGMR 509-510). Left all other study sections (sections/01-02, 04-10), all concise synthesis files (sections/11-15, synthesis.tex, owned by derive-synthesis iteration 1 next, including advisories SYN-007 and SYN-008), and all sealed research files under propers/, research/ (other than research/production-review.md), and src/sources/ untouched. Substantive exposition totals 15,994 whitespace words (20,353 total across sections/01-10); all research-mode preflight gates (document-types refresh --check, _proper_study.py check, check-proper-components, check-content-preflight across all 12 checks plus provenance-matches-run, check-generation-metadata, check-web-edition) and the canonical web-edition probe (148,759 bytes, 22,712 whitespace tokens, 0 residual TeX commands, all 10 proper-* and 4 lane-* anchors present) passed with exit status 0."
+}

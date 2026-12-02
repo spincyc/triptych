@@ -1,0 +1,388 @@
+{
+  "disposition": "CHANGES_REQUIRED",
+  "findings": [
+    {
+      "id": "STU-001",
+      "location": "sections/50-comparison.tex:3, from \u2018the Judge to whom the wrong belongs\u2019 through \u2018He gave his Son for them\u2019",
+      "problem": "The Judge standing among John\u2019s hearers is Christ. The next two sentences make this same person the one who gave his Son for his enemies. In Chrysostom, Homilies on Philippians XIV on 4:7, it is the Father who gives his only-begotten Son. The study distinguishes them correctly in sections/30-joy.tex:25, then loses that distinction at the point where it sums up the argument.",
+      "repair_target": "study",
+      "required_result": "Name the Father as the giver and Christ as the Son given for his enemies, the mediator already among the hearers and the Judge yet to come. Keep the injured petitioner\u2019s reason for forbearance intelligible through that distinction.",
+      "severity": "blocking"
+    },
+    {
+      "id": "STU-002",
+      "location": "sections/40-voice.tex:21\u201323, the first of Gregory\u2019s two explanations of the sandal, and line 41",
+      "problem": "The reader learns only that removing a shoe \u2018concerns a kinsman\u2019s right to take a bride.\u2019 Gregory VII.3 specifies what each man does. When the man entitled to marry declines, the relative who will marry removes the first man\u2019s shoe. Omitting the actions leaves no way to see why John\u2019s refusal to undo Christ\u2019s sandal signifies his refusal to claim the Church. The phrase \u2018let the Church take her husband\u2019s name from him\u2019 obscures the actors further.",
+      "repair_target": "study",
+      "required_result": "Tell the custom in Gregory\u2019s terms, identify whose shoe is removed and by whom, and show why John leaves Christ\u2019s shoe fastened. Let John 3:29 identify the man to whom the bride belongs. Preserve the separate explanation from the leather and knot and the literal profession of unworthiness.",
+      "severity": "blocking"
+    },
+    {
+      "id": "STU-003",
+      "location": "sections/20-commentary.tex:55, the past tenses of the Offertory",
+      "problem": "The account attributes to Bellarmine a general explanation about a prophet\u2019s certainty. In his Psalm 84, explanations 1\u20134, the prophet speaks by revelation about God\u2019s eternal decree to send his Son. Bellarmine distinguishes the decree, redemption through the Son, and the full release of the body at the resurrection. His explanation 4 makes the subsequent petition a prayer for the decree\u2019s execution. The observation that the psalmist speaks of the future as if already accomplished is explicit in Augustine\u2019s English Psalm 85 \u00a7\u00a72, 4. The study\u2019s wording makes it hard to recover Bellarmine\u2019s own reasoning.",
+      "repair_target": "study",
+      "required_result": "Explain Bellarmine\u2019s account of the decree and its fulfillment with the Offertory\u2019s actual words. If retaining the argument from future events spoken of as past, give Augustine his own explanation at \u00a7\u00a72, 4. Own the subsequent comparison between the Offertory and Secret as the study\u2019s inference.",
+      "severity": "blocking"
+    },
+    {
+      "id": "STU-004",
+      "location": "sections/10-appointed-text.tex:2 and sections/30-joy.tex:17\u201321, on Phil 4:5",
+      "problem": "The gloss of \u2018modesty\u2019 as public gentleness and the move between Chrysostom and Anthony conceal a difference at the very clause on which this interpretation turns. Chrysostom XIV explicitly extends forbearance to opponents. Anthony, Third Sunday in Advent \u00a74, reads moderation in terms of peace of mind and outward conduct before he connects the Lord\u2019s nearness to John 1:26. The reader sees Anthony\u2019s contribution at the next clause but cannot tell what he finds in this one.",
+      "repair_target": "study",
+      "required_result": "At Phil 4:5 place Anthony\u2019s account of a tranquil mind expressed in outward conduct beside Chrysostom\u2019s account of how one treats a hostile person. Explain their different emphases in a sentence or two and retain Anthony\u2019s own connection to the Gospel. Qualify the prefatory gloss sufficiently to accommodate both.",
+      "severity": "blocking"
+    },
+    {
+      "id": "STU-005",
+      "location": "sections/20-commentary.tex:13, 15, 45, 47 and 69",
+      "problem": "Several commentary paragraphs announce that something matters or stop at an unspecified consequence. The Collect has \u2018something very exact\u2019 about it and \u2018It matters that someone comes.\u2019 The delegation learns \u2018something that could govern its response.\u2019 A distinction \u2018matters for the question\u2019 of humility. The Sanctus finally gives worshippers \u2018a particular object of attention\u2019 without telling them what that object is. This recurs across the Collect, Gospel and Preface even though the study has the concrete matter at hand.",
+      "repair_target": "study",
+      "required_result": "Remove the announcements or state the inference they promise. For example, at line 13, \u2018The people can already call on the Son by name. They ask him to open their darkened minds.\u2019 At line 45, \u2018The envoys can now tell their senders that John baptizes with water and that someone greater than John already stands among them.\u2019 At line 69 name whom the worshippers can welcome in the Sanctus after hearing John, if that link is worth keeping. Apply the same reading test at the other cited sentences.",
+      "severity": "blocking"
+    },
+    {
+      "id": "STU-006",
+      "location": "sections/90-apparatus.tex:3\u20137, Appendix: Scope and Qualifications",
+      "problem": "The appendix identifies editions, rights and some differences, but omits the pointers required by the 1962 profile to the paired collation and bounded research, and gives no account of the limits of the search for commentary directly on the orations. The information is already in propers/verified.md and research/scope.md. Conversely, the appendix narrates which other Advent Sunday Gregory preached on, information the three-document profile assigns to the research record.",
+      "repair_target": "study",
+      "required_result": "Give the reader usable pointers to the two existing records, name the limits of direct reception of the orations and state the actual collation or review completed to date without claiming this review has passed. Cite Gregory at the shared Gospel and retain the other Sunday\u2019s heading in the research record.",
+      "severity": "blocking"
+    }
+  ],
+  "iteration": 0,
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "roman-1962",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "opening",
+          "kind": "front-matter",
+          "path": "sections/00-opening.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "appointed-text",
+          "kind": "appointed-text",
+          "path": "sections/10-appointed-text.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml",
+            "propers/verified.md"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "commentary",
+          "kind": "proper-treatment",
+          "path": "sections/20-commentary.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "joy",
+          "kind": "interpretive-lane",
+          "path": "sections/30-joy.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "voice",
+          "kind": "interpretive-lane",
+          "path": "sections/40-voice.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "comparison",
+          "kind": "front-matter",
+          "path": "sections/50-comparison.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "historical-appendix",
+          "kind": "front-matter",
+          "path": "generated/scriptural-date-location.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml",
+            "research/chronology.toml",
+            "research/chronology-annotations.tex",
+            "research/chronology-table.tex"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [],
+          "key": "study-apparatus",
+          "kind": "terminal-apparatus",
+          "path": "sections/90-apparatus.tex",
+          "references": []
+        }
+      ],
+      "document": "liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent",
+      "element_keys": [
+        "introit",
+        "collect",
+        "epistle",
+        "gradual",
+        "alleluia",
+        "gospel",
+        "offertory",
+        "secret",
+        "preface",
+        "communion",
+        "postcommunion"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "John Chrysostom",
+            "Thomas Aquinas",
+            "Anthony of Padua",
+            "Augustine of Hippo",
+            "Prosper Gu\u00e9ranger"
+          ],
+          "carrying_authors": [
+            "John Chrysostom",
+            "Anthony of Padua"
+          ],
+          "component_keys": [
+            "joy"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "joy",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/scope.md",
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "authors": [
+            "Gregory the Great",
+            "Augustine of Hippo",
+            "Robert Bellarmine",
+            "Thomas Aquinas",
+            "Prosper Gu\u00e9ranger"
+          ],
+          "carrying_authors": [
+            "Gregory the Great",
+            "Augustine of Hippo"
+          ],
+          "component_keys": [
+            "voice"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "voice",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/scope.md",
+            "research/interpretations.md"
+          ]
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-chronology",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent",
+    "files": {
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/preamble.tex": "93c252c481a4938db4b70b9f09a0edeaa667a0db8bf94e643caa07e7f2b34619",
+      "src/common/propers-format.tex": "7fd57a91416b5e024011f781e2f124fa2fe07132fbec315abb6f5c0c323ceeec",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/generated/scriptural-date-location.tex": "bb8a8dae3077a21e5aa5827de45eb5072ed57c87c2204887bcef5ecc64057355",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/main.tex": "828c5cf4841de7888b9bf0969f677296fc4024b995f182ddfc92644b99409b3f",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/propers/verified.md": "c725ffb122e6d4b9cf4098ba2280bb02fc3cc6a7e1f7e1ab0d188e8e796fc783",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/research/chronology-annotations.tex": "c55216a5fbcaf7dfbe5dcfc1f0e0cc5baf0f55679cbb405f85cb712445f328b4",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/research/chronology-table.tex": "fd9098cfa81d1f067c30512e4400254cfb5c5962cdf9af1d38a86c099b7d2dc3",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/research/chronology.toml": "a4b46a35ab8f7b89a21e6fced1aec8e827d17d1895f09730f51d8ec9c9241cf9",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/research/interpretations.md": "bc95e010bd1d6ba7b95a2e938b5fb32378bcec9a3c62b47eea4836d93170d63e",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/research/scope.md": "f72e0ec81d0d816096b00c19d595747bdd4d71623edb9b8f3877781bf3ac0b20",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/research/source-bindings.toml": "423485d6a3b6271266665dffc1ac4e65f7dea143f12eba7889428ec567c2ca3a",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/sections/00-opening.tex": "5aed21def31b4c82c63654f07506d69b76e346d3ca598402036f7a59dd0c1b1c",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/sections/10-appointed-text.tex": "621f1db8ad47564de17ca70e3eddd317bbc8c9b27811062b24228b7025715c24",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/sections/20-commentary.tex": "49b5c422c222610a4c8d218b7b6d47eb03466118f1ffc3379b14f8d4e8e22853",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/sections/30-joy.tex": "92f6f36b3925d6013dc9b2ab780ad2a6e2ff655c8f653ac9500a35704c172229",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/sections/40-voice.tex": "b4784f0e759913d7eeaf6ed93c6c268e4e68850eb72e7781e6aacc1218f3b883",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/sections/50-comparison.tex": "6c68e5d3699d2ebe87a8924478c60ba07d26effaeb45d36c2431911da6698a93",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/sections/90-apparatus.tex": "1c64fb021fd133a244be6c999c258cd824166aa69acb628eef5ae6428fcc73f4"
+    },
+    "generation_provenance": {
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "20",
+            "81d5ea24d5b46f918fcf703ca2c7f13dd9b7154fa34b674219fac23785449f64",
+            "ee78737ed037f9e7",
+            "b198ad76d6b473e129bc023086099fc347003ec1",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "provider": "gpt",
+    "review": "study",
+    "schema": 1
+  },
+  "stage": "study-review",
+  "summary": "I read the complete canonical expansive study, checked all eleven appointed slots against the paired record and Vatican Missal pp. 4\u20135 and 293, and compared both interpretations with their principal witnesses. Chrysostom XIV and Anthony \u00a7\u00a71, 3\u20134 support the different reasons for repeating \u2018rejoice,\u2019 and Augustine IV.7 supports the herald\u2019s unexpected invitation to approach the Judge. Gregory VII.3 exposes a missing step in the other interpretation, and the concluding comparison confuses the Father with the Son. This is a source review. The generated chronology and print presentation fall outside its verdict."
+}

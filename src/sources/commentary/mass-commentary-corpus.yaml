@@ -15,7 +15,7 @@ max_results_per_mass: 20
 mass_count: 1097
 covered_mass_count: 1096
 unresolved_passage_count: 353
-chapter_matched_passage_count: 3245
+chapter_matched_passage_count: 3246
 chapter_matched_passages:
 - 1 Chronicles 29:10; 29:11ab; 29:11d-29:12a; 29:12bcd
 - 1 Chronicles 29:10; 29:11abc; 29:11d-29:12a; 29:12bcd
@@ -2916,6 +2916,7 @@ chapter_matched_passages:
 - Psalms 84:13
 - Psalms 84:2
 - Psalms 84:2-84:4; 84:5-84:6; 84:7-84:8
+- Psalms 84:3
 - Psalms 84:7-84:8
 - Psalms 84:8
 - Psalms 84:8; 84:10; 84:11-84:12; 84:13-84:14
@@ -23075,6 +23076,11 @@ passages:
   mass_count: 1
   masses:
   - postconciliar::ot-16-tuesday
+  has_commentary: true
+- passage: Psalms 84:3
+  mass_count: 1
+  masses:
+  - roman-1962::advent-3
   has_commentary: true
 - passage: Psalms 84:7-84:8
   mass_count: 2
@@ -160758,42 +160764,45 @@ masses:
     date: '430'
     role: church-father
     confidence: 1.0
-    score: 4.0
+    score: 5.0
     passages:
     - Psalms 79:2
     - Psalms 79:2-79:3
     - Psalms 84:2
+    - Psalms 84:3
   - work_id: null
     author: Cornelius a Lapide
     title: Commentaria in Scripturam Sacram
     date: '1637'
     role: saintly
     confidence: 1.0
-    score: 3.1429
+    score: 3.2143
     passages:
     - Isaiah 35:4
     - John 1:19-1:28
     - Philippians 4:4-4:6
     - Philippians 4:4-4:7
     - Psalms 84:2
+    - Psalms 84:3
   - work_id: null
     author: Cassiodorus
     title: Expositio Psalmorum
     date: '585'
     role: saintly
     confidence: 1.0
-    score: 2.0
+    score: 2.5
     passages:
     - Psalms 79:2
     - Psalms 79:2-79:3
     - Psalms 84:2
+    - Psalms 84:3
   - work_id: null
     author: Nicholas of Lyra
     title: Postilla litteralis super totam Bibliam
     date: '1349'
     role: saintly
     confidence: 1.0
-    score: 1.9262
+    score: 2.0512
     passages:
     - Isaiah 35:4
     - John 1:19-1:28
@@ -160802,32 +160811,63 @@ masses:
     - Psalms 79:2
     - Psalms 79:2-79:3
     - Psalms 84:2
-  - work_id: null
-    author: Denis the Carthusian
-    title: Enarrationes in universam Bibliam
-    date: '1471'
-    role: saintly
-    confidence: 0.3333
-    score: 1.1076
-    passages:
-    - Isaiah 35:4
-    - John 1:19-1:28
-    - Philippians 4:4-4:6
-    - Philippians 4:4-4:7
-    - Psalms 79:2
-    - Psalms 79:2-79:3
-    - Psalms 84:2
+    - Psalms 84:3
   - work_id: work.robert-bellarmine.commentary-on-the-book-of-psalms
     author: Robert Bellarmine
     title: Explanatio in Psalmos
     date: '1621'
     role: doctor
     confidence: 1.0
-    score: 1.0667
+    score: 1.4
     passages:
     - Psalms 79:2
     - Psalms 79:2-79:3
     - Psalms 84:2
+    - Psalms 84:3
+  - work_id: null
+    author: Denis the Carthusian
+    title: Enarrationes in universam Bibliam
+    date: '1471'
+    role: saintly
+    confidence: 0.3333
+    score: 1.3076
+    passages:
+    - Isaiah 35:4
+    - John 1:19-1:28
+    - Philippians 4:4-4:6
+    - Philippians 4:4-4:7
+    - Psalms 79:2
+    - Psalms 79:2-79:3
+    - Psalms 84:2
+    - Psalms 84:3
+  - work_id: null
+    author: Hugh of Saint-Cher
+    title: Postillae in universa Biblia
+    date: '1263'
+    role: saintly
+    confidence: 0.6667
+    score: 1.0889
+    passages:
+    - Isaiah 35:4
+    - John 1:19-1:28
+    - Philippians 4:4-4:6
+    - Philippians 4:4-4:7
+    - Psalms 79:2
+    - Psalms 79:2-79:3
+    - Psalms 84:2
+    - Psalms 84:3
+  - work_id: null
+    author: Theodoret of Cyrus
+    title: Interpretatio in Psalmos
+    date: '458'
+    role: church-father
+    confidence: 1.0
+    score: 1.0833
+    passages:
+    - Psalms 79:2
+    - Psalms 79:2-79:3
+    - Psalms 84:2
+    - Psalms 84:3
   - work_id: null
     author: Albert the Great
     title: Postilla super Isaiam
@@ -160857,49 +160897,24 @@ masses:
     - Philippians 4:4-4:6
     - Philippians 4:4-4:7
   - work_id: null
-    author: Hugh of Saint-Cher
-    title: Postillae in universa Biblia
-    date: '1263'
-    role: saintly
-    confidence: 0.6667
-    score: 0.9778
-    passages:
-    - Isaiah 35:4
-    - John 1:19-1:28
-    - Philippians 4:4-4:6
-    - Philippians 4:4-4:7
-    - Psalms 79:2
-    - Psalms 79:2-79:3
-    - Psalms 84:2
-  - work_id: null
     author: Peter Lombard
     title: Commentarium in Psalmos
     date: '1160'
     role: saintly
     confidence: 0.8333
-    score: 0.8333
+    score: 1.0
     passages:
     - Psalms 79:2
     - Psalms 79:2-79:3
     - Psalms 84:2
-  - work_id: null
-    author: Theodoret of Cyrus
-    title: Interpretatio in Psalmos
-    date: '458'
-    role: church-father
-    confidence: 1.0
-    score: 0.8333
-    passages:
-    - Psalms 79:2
-    - Psalms 79:2-79:3
-    - Psalms 84:2
+    - Psalms 84:3
   - work_id: null
     author: Denis the Carthusian
     title: Enarrationes in omnes libros sacrae Scripturae
     date: '1471'
     role: saintly
     confidence: 0.6667
-    score: 0.7315
+    score: 0.7982
     passages:
     - John 1:19-1:28
     - Philippians 4:4-4:6
@@ -160907,6 +160922,31 @@ masses:
     - Psalms 79:2
     - Psalms 79:2-79:3
     - Psalms 84:2
+    - Psalms 84:3
+  - work_id: null
+    author: Albert the Great
+    title: Commentarii in Psalmos
+    date: '1280'
+    role: doctor
+    confidence: 0.1667
+    score: 0.5857
+    passages:
+    - Psalms 79:2
+    - Psalms 79:2-79:3
+    - Psalms 84:2
+    - Psalms 84:3
+  - work_id: null
+    author: Jerome
+    title: Tractatus in Psalmos
+    date: '420'
+    role: doctor
+    confidence: 0.6667
+    score: 0.5824
+    passages:
+    - Psalms 79:2
+    - Psalms 79:2-79:3
+    - Psalms 84:2
+    - Psalms 84:3
   - work_id: null
     author: Peter Lombard
     title: Collectanea in omnes divi Pauli epistolas
@@ -160918,27 +160958,17 @@ masses:
     - Philippians 4:4-4:6
     - Philippians 4:4-4:7
   - work_id: null
-    author: Albert the Great
-    title: Commentarii in Psalmos
-    date: '1280'
-    role: doctor
+    author: Athanasius of Alexandria
+    title: Expositiones in Psalmos
+    date: '373'
+    role: church-father
     confidence: 0.1667
-    score: 0.4857
+    score: 0.4545
     passages:
     - Psalms 79:2
     - Psalms 79:2-79:3
     - Psalms 84:2
-  - work_id: null
-    author: Jerome
-    title: Tractatus in Psalmos
-    date: '420'
-    role: doctor
-    confidence: 0.6667
-    score: 0.4396
-    passages:
-    - Psalms 79:2
-    - Psalms 79:2-79:3
-    - Psalms 84:2
+    - Psalms 84:3
   - work_id: null
     author: Theodoret of Cyrus
     title: Interpretatio in xiv epistulas sancti Pauli
@@ -160950,16 +160980,17 @@ masses:
     - Philippians 4:4-4:6
     - Philippians 4:4-4:7
   - work_id: null
-    author: Athanasius of Alexandria
-    title: Expositiones in Psalmos
-    date: '373'
+    author: Jerome
+    title: Commentarioli in Psalmos
+    date: '420'
     role: church-father
     confidence: 0.1667
-    score: 0.3636
+    score: 0.3875
     passages:
     - Psalms 79:2
     - Psalms 79:2-79:3
     - Psalms 84:2
+    - Psalms 84:3
   - work_id: null
     author: Cyril of Alexandria
     title: Commentarius in Ioannem
@@ -160969,16 +161000,7 @@ masses:
     score: 0.3333
     passages:
     - John 1:19-1:28
-  - work_id: null
-    author: Cyril of Alexandria
-    title: Commentarius in Isaiam
-    date: '444'
-    role: doctor
-    confidence: 1.0
-    score: 0.3333
-    passages:
-    - Isaiah 35:4
-  passage_count: 7
+  passage_count: 8
 - calendar: roman-1962
   mass_key: advent-4
   mass_name: Fourth Sunday of Advent

@@ -1,0 +1,288 @@
+{
+  "disposition": "CHANGES_REQUIRED",
+  "findings": [
+    {
+      "id": "HOM-008",
+      "location": "sections/21-homily-note.tex L10 (with sections/20-homily.tex L25 and research/production-review.md L377)",
+      "problem": "In sections/21-homily-note.tex L10, the note attributes the Communion antiphon's communal 'our God... save us' (Deus noster... salvabit nos) as 'agreeing with the Septuagint noted by St. Jerome, PL 24, col. 389, beside Vulgate \"your God... save you\"; Is. 35:4' (repeated in research/production-review.md L377). Direct inspection of Migne PL 24 (Commentarii in Isaiam, Book X, cap. XXXV) shows two source-attribution errors: (1) St. Jerome never notes Deus noster ('our God') as a Septuagint variant \u2014 his lemma in col. 388 retains Deus vester without variant and attaches the Septuagint note solely to salvabit nos ('et salvabit vos (sive ut LXX transtulerunt, nos)'); and (2) the explicit Septuagint attribution stands in col. 388, while col. 389 expounds 'Ipse veniet et salvabit vos ... sive nos, ut salutem cum credentibus apostoli dicant sibi esse communem' without repeating 'LXX' or mentioning Deus noster (contradicting L6's own accurate summary of Jerome strictly on salvabit nos). Moreover, no Septuagint witness is bound in research/source-bindings.toml or listed in sections/21-homily-note.tex References, leaving sections/20-homily.tex L25 ('sings with the ancient Greek Bible not \"your God\" who \"will save you,\" but \"our God\" who \"will save us\"') unbacked by any bound witness of this leaf for 'our God'.",
+      "repair_target": "homily",
+      "required_result": "In sections/21-homily-note.tex L10 (and L6/L27 for locus harmony), cite St. Jerome at Migne PL 24, cols. 388\u2013389 strictly for the Septuagint reading salvabit nos ('will save us', tagged ut LXX transtulerunt in col. 388 and expounded in col. 389) without attributing Deus noster ('our God') to Jerome; e.g., 'the Communion's omission of Isaiah's vengeance clause and communal \"our God... save us\" (Deus noster... salvabit nos, beside Vulgate \"your God... save you\"; St. Jerome notes the Septuagint \"save us\" at PL 24, col. 388, and expounds it at col. 389; Is. 35:4)'. In sections/20-homily.tex L25, confine any reference to 'the ancient Greek Bible' strictly to 'will save us' or omit the textual-transmission phrase and state directly that the chant sings 'not \"your God\" who \"will save you,\" but \"our God\" who \"will save us\"', and align research/production-review.md accordingly.",
+      "severity": "blocking"
+    },
+    {
+      "id": "HOM-009",
+      "location": "sections/20-homily.tex L9; sections/21-homily-note.tex L8, L12",
+      "problem": "Three factual or source-reporting misstatements remain in the homily and its terminal note: (1) sections/20-homily.tex L9 calls Philippi 'a Roman garrison colony', introducing an unsupported historical inaccuracy by conflating the reviewed study's 'Roman veteran colony accustomed to garrison soldiers' (sections/03-detailed-commentary.tex L28; sections/13-concise-themes.tex L13 'Roman colony of Philippi') \u2014 Philippi was a Roman veteran colony in unarmed senatorial Macedonia, not a standing garrison colony; (2) sections/21-homily-note.tex L8 states 'Gregory's Homily VII treats John 1:19--28 strictly (linking \u00a7\u00a7 2 and 4 to the Collect and Postcommunion is synthesis)', misdescribing the homily itself, which links Gregory \u00a7 4 to the Collect (L21) and \u00a7 2 to the Collect's blindness and the Offertory psalm (L23) while never linking Gregory \u00a7 2 to the Postcommunion (L27 draws on Bl. Schuster and St. Leo); L8 also anachronistically states that Bl. Schuster (published 1924, d. 1954) 'expounds this 1962 Mass as a whole'; and (3) sections/21-homily-note.tex L12 states 'Collect, Secret, and Postcommunion follow Lasance and Walsh, The New Roman Missal (rev. 1945, pp. 110--113)', whereas sections/20-homily.tex quotes Lasance and Walsh verbatim only for the Collect (L1, p. 110) and Postcommunion (L27, p. 113) while summarizing the Secret in original prose from the Latin ('fulfill Christ's mystery and wondrously work God's salvation within us', L25, vs. Lasance p. 112 'carry out Thy designs in this holy Mystery and wonderfully to work in us Thy salvation').",
+      "repair_target": "homily",
+      "required_result": "In sections/20-homily.tex L9, replace 'a Roman garrison colony' with 'a Roman veteran colony' (or 'a Roman colony familiar with soldiers'). In sections/21-homily-note.tex L8, state accurately that Bl. Schuster expounds the Roman Mass of the Third Sunday of Advent whose ten proper texts match the 1962 formulary, and report the homily's actual Gregorian synthesis accurately (linking Homily VII, \u00a7\u00a7 2 and 4 to the Collect and Offertory rather than the Postcommunion). In sections/21-homily-note.tex L12, state truthfully that the Collect and Postcommunion follow Lasance and Walsh (rev. 1945, pp. 110, 113) while the Secret is summarized in prose from the Latin prayer (or quote Lasance p. 112 verbatim if desired).",
+      "severity": "blocking"
+    },
+    {
+      "id": "HOM-010",
+      "location": "sections/21-homily-note.tex L4, L6, L8, L12",
+      "problem": "A recurring register defect appears across sections/21-homily-note.tex: under guidance/editorial.md ('Say what the texts say, plainly' and 'Write to the reader with gravity and wonder'), Latin expressions on reader-facing surfaces must be translated on first appearance with none left for the reader to construe. Four Latin phrases in sections/21-homily-note.tex are never translated anywhere in the homily edition \u2014 \\latin{Statio ad S.~Petrum} (L4), \\latin{tranquillitas ordinis} (L8), \\latin{Qui vivis} (L12), and \\latin{pusillanimis} (L12) \u2014 and three additional phrases appear untranslated on first use before a later paragraph renders them (\\latin{salvabit nos} at L6; \\latin{ad festa ventura} and \\latin{medius stetit} at L8, translated only at L10).",
+      "repair_target": "homily",
+      "required_result": "Translate every non-title Latin phrase inline on first use in sections/21-homily-note.tex so no Latin is left for the reader to construe. Plain rewrites for two instances: (1) L8: replace 'fivefold nearness, and \\latin{tranquillitas ordinis}' with 'fivefold nearness, and \\latin{tranquillitas ordinis} (\"tranquility of order\")', and render \\latin{ad festa ventura} (\"for the coming festival\") and \\latin{medius stetit} (\"hath stood in the midst\") where they first stand; (2) L12: replace 'Collect, \\latin{Aurem tuam} (to Christ, \\latin{Qui vivis})' with 'Collect, \\latin{Aurem tuam} (addressed to Christ, \\latin{Qui vivis}, \"Who livest\")' and 'dative \\latin{pusillanimis}' with 'dative \\latin{pusillanimis} (\"to the fainthearted\")'; likewise gloss \\latin{Statio ad S.~Petrum} (\"Station at St. Peter's\") at L4 and \\latin{salvabit nos} (\"will save us\") at L6.",
+      "severity": "blocking"
+    },
+    {
+      "id": "HOM-011",
+      "location": "sections/20-homily.tex L3, L19\u2013L21, L23, L25",
+      "problem": "On a single continuous hearing as an adult parishioner, four local spots would gain sharper oral clarity and Gospel precision: (1) L19 ends on 'Even a prophet filled with the Spirit cannot untie it' and L21 opens abruptly with 'Knowledge is a real virtue, yet humility must guard it' without St. Gregory's bridging thought (Homily VII, \u00a7\u00a7 3\u20134) that John, though shining with prophetic knowledge, openly confesses what he does not know; (2) L23 ('Twice today we praise God for turning away Jacob's captivity, and at the Offertory the choir adds...') omits the first location (the entrance psalm, Ps. 84:2), since P1 quoted only Phil. 4:4; (3) L25 introduces Isaiah 35:4 without its opening words 'Say to the fainthearted:', so 'The chant addresses the fainthearted directly' does not let a listener hear what shifted from Isaiah; and (4) L3 ('while religious men stand face to face with their Savior without knowing him') slightly overstates John 1:19\u201328, where v. 26 states 'there hath stood one in the midst of you, whom you know not' and Jesus approaches John 'the next day' (v. 29).",
+      "required_result": "While revising sections/20-homily.tex for HOM-008 and HOM-009, consider smoothing these four moments in plain spoken English: bridge L19\u2013L21 by noting that John, shining with prophetic knowledge, openly confesses what he does not know; name both places at L23 ('In the entrance psalm and again at the Offertory...'); include 'Say to the fainthearted:' at L25 so the shift to direct address is audible; and tighten L3 from 'stand face to face with their Savior' to 'stand in the midst of their Savior' (or 'live beside their Savior').",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 1,
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "roman-1962",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "homily-spoken",
+          "kind": "homily",
+          "path": "sections/20-homily.tex",
+          "references": []
+        },
+        {
+          "depends_on": [
+            "homily-spoken"
+          ],
+          "element_keys": [],
+          "key": "homily-note",
+          "kind": "terminal-apparatus",
+          "path": "sections/21-homily-note.tex",
+          "references": []
+        }
+      ],
+      "document": "liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent",
+      "element_keys": [
+        "introit",
+        "collect",
+        "epistle",
+        "gradual",
+        "alleluia",
+        "gospel",
+        "offertory",
+        "secret",
+        "communion",
+        "postcommunion"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "Gregory the Great",
+            "Augustine of Hippo",
+            "Bonaventure",
+            "Cassiodorus"
+          ],
+          "carrying_authors": [
+            "Gregory the Great",
+            "Augustine of Hippo"
+          ],
+          "component_keys": [
+            "lane-hidden-presence"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "hidden-presence",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "authors": [
+            "John Chrysostom",
+            "Jerome",
+            "Augustine of Hippo",
+            "Rupert of Deutz",
+            "William Durandus"
+          ],
+          "carrying_authors": [
+            "John Chrysostom",
+            "Jerome"
+          ],
+          "component_keys": [
+            "lane-joy-under-trial"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "joy-under-trial",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "authors": [
+            "Thomas Aquinas",
+            "Robert Bellarmine",
+            "Bonaventure",
+            "Cornelius a Lapide"
+          ],
+          "carrying_authors": [
+            "Thomas Aquinas",
+            "Robert Bellarmine",
+            "Bonaventure"
+          ],
+          "component_keys": [
+            "lane-ordered-joy"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "ordered-joy",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "authors": [
+            "Alfredo Ildefonso Schuster",
+            "Leo the Great",
+            "Augustine of Hippo",
+            "Prosper Gu\u00e9ranger",
+            "John Beleth",
+            "Amalarius of Metz"
+          ],
+          "carrying_authors": [
+            "Alfredo Ildefonso Schuster",
+            "Leo the Great",
+            "Augustine of Hippo"
+          ],
+          "component_keys": [
+            "lane-stational-vigil"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "stational-vigil",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-chronology",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent",
+    "files": {
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/preamble.tex": "93c252c481a4938db4b70b9f09a0edeaa667a0db8bf94e643caa07e7f2b34619",
+      "src/common/propers-format.tex": "7fd57a91416b5e024011f781e2f124fa2fe07132fbec315abb6f5c0c323ceeec",
+      "src/common/propers-homily.tex": "bd8098dbbd899d7942bad73ffbe7f7dba30d63d59df363a81745a8f68125499b",
+      "src/gemini/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/homily.tex": "cbd9d842aaeab930d280e7e8b6a572ec1c1a11251de3426f553fe5062accce56",
+      "src/gemini/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/sections/20-homily.tex": "60cbce700b44a3a905eb852dbe31fa2910cc2512c759e31b10e15de430788b44",
+      "src/gemini/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/sections/21-homily-note.tex": "b8ef4007827551fd0f2e77f9b4241741813bfac1e4f3fe6deabef70951174f66"
+    },
+    "generation_provenance": {
+      "src/gemini/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "20",
+            "81d5ea24d5b46f918fcf703ca2c7f13dd9b7154fa34b674219fac23785449f64",
+            "c7211069584a7010",
+            "8e7095fc7ec13d92b7b5bd86ce2a6a1e70cfb291",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "provider": "gemini",
+    "review": "homily",
+    "schema": 1
+  },
+  "stage": "homily-review",
+  "summary": "Independent cold review of the standalone 1962 Third Sunday of Advent homily (src/gemini/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/homily.tex, sections/20-homily.tex, sections/21-homily-note.tex, and research/production-review.md \u00a7 11) for an adult parish assembly on Sunday, 13 December 2026. The spoken body (1,477 spoken words across 16 paragraphs; estimated 10.9\u201311.8 min at 125\u2013135 wpm, max sentence 33 words; no timed delivery claimed) passes the text-substitution test, preaches in an authentic, clear, adult-parish Catholic voice free of excluded homiletic devices, names four Fathers naturally once each, preserves 1962 liturgical isolation and accurate Advent music/vestment rubrics, and matches Douay\u2013Rheims (Challoner), Lasance/Walsh (1945), St. John Chrysostom (Homily XIV on Philippians), St. Gregory the Great (Homily VII, PL 76 cols. 1099\u20131103), St. Augustine (Tractate IV on John and Enarr. in Ps. 84), St. Leo the Great (Sermons XII.4 and XIX.2\u20133), St. Bonaventure (In Ioannem I, n. 52), St. Thomas Aquinas (Super Ioannem I, lect. 13), and Bl. Schuster (Vol. 1, p. 329) where independently checked, with all homily mechanical gates passing. Verdict is CHANGES_REQUIRED for three homily-owned blocking defects (HOM-008 through HOM-010) and one advisory (HOM-011): false attribution of Septuagint Deus noster and omission of the col. 388 lemma locus in citing St. Jerome (PL 24, cols. 388\u2013389) alongside an unbound Septuagint claim for 'our God' in the spoken body; three factual misstatements in sections/20-homily.tex L9 ('Roman garrison colony') and sections/21-homily-note.tex L8 and L12 (misdescribed Gregorian synthesis, anachronistic 'this 1962 Mass' for Schuster, and claiming the Secret follows Lasance); and a recurring pattern of untranslated Latin phrases across sections/21-homily-note.tex. Review limits: printed PDF visual layout and audible human delivery remain outside this source-stage review, and unchanged upstream study/research files remain outside REVIEW_SCOPE."
+}

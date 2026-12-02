@@ -12,6 +12,15 @@ This roadmap does not authorize liturgical data, source acquisition,
 publication, deployment, or release on its own. Each workstream remains subject
 to the guidance that owns its data and artifacts.
 
+## Three-calendar reader review, 2027–2036
+
+The [ten-year cold review](../workflows/reviews/missal-reader-2027-2036/RECORD.md)
+records the dated browser and Lectern replays, days with multiple Masses or
+forms, and local English and Latin coverage. It includes pre-1955 appointments
+whose calendar standing, chant use or surviving text requires consulting the
+printed missal. The review leaves source-completeness and external visual
+acceptance open.
+
 ## Completion plan, 2026-10-19
 
 This section is the current recovery and execution plan. It supersedes the

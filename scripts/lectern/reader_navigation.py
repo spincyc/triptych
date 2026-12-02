@@ -13,9 +13,11 @@ from . import bridge
 from .dialogs import JanuaryReading, MissalSource, Pick, Reading
 from .missal import (
     event_source_readings,
+    event_related_readings,
     extract_scripture_citations,
     extract_study_references,
     memorial_sources,
+    related_readings,
     witness_label,
     witness_readings,
 )
@@ -115,16 +117,26 @@ class MissalSurface(Surface):
 
         self.show_source_choices("Source texts", choices)
 
+    def action_related_readings(self) -> None:
+        choices = [(item["label"], item) for row in self.source_rows() for item in related_readings(row)]
+        self.show_source_choices("Related readings", choices)
+
     def show_source_choices(self, heading: str, choices: list[tuple[str, dict]]) -> None:
         def display(index) -> None:
             if index is not None:
                 title, link = choices[index]
-                self.app.push_screen(MissalSource(title, link))
+                if link.get("readerUrl"):
+                    self.open_link(link["readerUrl"])
+                elif link.get("passage"):
+                    self.app.action_surface("sources", edition=link["edition"], passage=link["passage"])
+                else:
+                    self.app.push_screen(MissalSource(title, link))
 
         if len(choices) == 1:
             display(0)
         elif choices:
-            options = [(index, f"{name} · {witness_label(link)} · {link['locus']}")
+            options = [(index, name if link.get("readerUrl") or link.get("passage")
+                        else f"{name} · {witness_label(link)} · {link['locus']}")
                        for index, (name, link) in enumerate(choices)]
             self.app.push_screen(Pick(heading, options), display)
 
@@ -141,6 +153,10 @@ class MissalSurface(Surface):
             if current and prefix and not current.startswith(prefix):
                 continue
             event = next((e for e in row.get("events") or [] if prefix + e["id"] == current), {})
+            related = [(item["label"], item) for item in event_related_readings(event)]
+            if related:
+                passage = True
+                choices.extend(related)
             exact = list(event_source_readings(event))
             if exact:
                 passage = True
@@ -152,8 +168,15 @@ class MissalSurface(Surface):
                 self.show_january_prayers(row["mass"]["key"], selected["weekday"], selected["phase"], event["slot"])
                 return
             if event.get("kind") == "ordinary-element":
-                choices.extend(((event.get("element") or {}).get("name") or "Ordinary", link)
-                               for link in event.get("sourceLinks") or [] if link["language"] == "en")
+                links = event.get("sourceLinks") or []
+                rendered = {run["href"] for block in event.get("blocks") or [] for run in block.get("runs", [])
+                            if run.get("href") and "published-prayer-link" in run.get("classes", [])}
+                language = (event.get("text") or {}).get("language") or self.ordinary_language
+                available = [link for link in links if link["url"] in rendered] or [
+                    link for link in links if language in (link.get("languages") or [link["language"]])]
+                title = (event.get("element") or {}).get("name") or "Ordinary"
+                choices.extend((title, link) for link in available)
+                passage = True
                 continue
             mass = row.get("mass") or {}
             owner = row.get("orationSelection") or {}
@@ -178,7 +201,7 @@ class MissalSurface(Surface):
         if choices:
             self.show_source_choices("Passage source" if passage else "English missal prayers", choices)
         else:
-            self.app.notify("No English missal source is identified for this passage.")
+            self.app.notify("No missal source is identified for this passage.")
 
     def january_rows(self):
         return [row for row in self.source_rows() if not row.get("primaryDayChoice") and
@@ -406,6 +429,10 @@ class MissalSurface(Surface):
                 ("rubrics", _setting_row("Ordinary rubrics", "shown" if self.rubrics else "hidden", "r",
                                          accent=accent, muted_value=not self.rubrics)),
             ])
+        for row in self.source_rows():
+            if service := row.get("precedingService"):
+                options.append(("preceding_service", _setting_row("Preceding " + service["label"], "", "P", accent=accent)))
+                break
         if any(row.get("votiveChants") for row in self.source_rows()):
             options.append(("votive_chants", _setting_row("Seasonal & votive chants", "available", accent=accent)))
         if self.january_rows():
@@ -419,11 +446,20 @@ class MissalSurface(Surface):
                                        accent=accent, muted_value=not self.companion)),
         ])
 
-        if any(link for row in self.source_rows() for _, link in witness_readings(row)):
+        witnesses = any(link for row in self.source_rows() for _, link in witness_readings(row))
+        related = any(item for row in self.source_rows() for item in related_readings(row))
+        passages = any(link for row in self.source_rows() for event in row.get("events") or []
+                       for _, link in event_source_readings(event))
+        if witnesses or related or passages:
             sections[len(options)] = "Sources"
+        if related:
+            options.append(("related_readings", _setting_row("Related readings", "", accent=accent)))
+        if passages or related:
+            options.append(("prayer_source", _setting_row("Current passage sources", "", "Ctrl+O", accent=accent)))
+        if witnesses:
             if any(link.get("rite_opening") for row in self.source_rows() for _, link in witness_readings(row)):
                 options.append(("rite_source", _setting_row("Complete rite in facsimile", "", accent=accent)))
-            if any(link.get("prayer_roles") for row in self.source_rows() for _, link in witness_readings(row)):
+            if not (passages or related) and any(link.get("prayer_roles") for row in self.source_rows() for _, link in witness_readings(row)):
                 options.append(("prayer_source", _setting_row("English missal prayers", "", "Ctrl+O", accent=accent)))
             options.append(("missal_source", _setting_row("Read source texts", "", accent=accent)))
 
@@ -493,7 +529,12 @@ class ReadingNavigation:
         return ""
 
     def begin(self, identity: tuple, box, text) -> None:
-        self.saved = (self.current(box, text), box.scroll_y) if identity == self.identity else None
+        self.saved = None
+        if identity == self.identity:
+            # Resizing a reader still at its title must keep the title visible.
+            # Contents identifies the first event there, below the header.
+            anchor = self.current(box, text) if box.scroll_y > 0.5 or self.focused else None
+            self.saved = (anchor, box.scroll_y)
         self.identity = identity
         self.entries = []
         self.ink = None

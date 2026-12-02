@@ -1,0 +1,463 @@
+{
+  "disposition": "PASS",
+  "findings": [
+    {
+      "id": "STU-018",
+      "location": "src/gemini/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/sections/03-detailed-commentary.tex L26, L66",
+      "problem": "Two isolated sentences in sections/03-detailed-commentary.tex (unchanged outside iteration-5 REVIEW_SCOPE) attribute printing or spelling actions to a liturgical reading or chant rather than to the printed Missal: L26 writes 'It prints the stark Vulgate clause Dominus prope est' (with 'It' referring back to 'the Epistle'), and L66 writes that the Communion chant 'places the colon immediately after Dicite: and spells pusillanimes,'. Neither forms a recurring register pattern through the section or document, and neither misleads the reader.",
+      "required_result": "If sections/03-detailed-commentary.tex is edited again, change 'It prints' at L26 to 'It reads' (or 'The 1962 Missal prints') and recast L66 so the 1962 Missal prints the colon after Dicite: and the vocative spelling pusillanimes,.",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 5,
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "roman-1962",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "opening",
+          "kind": "front-matter",
+          "path": "sections/01-opening.tex",
+          "references": []
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "appointed-text",
+          "kind": "appointed-text",
+          "path": "sections/02-appointed-text.tex",
+          "references": []
+        },
+        {
+          "depends_on": [
+            "appointed-text"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "proper-treatment",
+          "kind": "proper-treatment",
+          "path": "sections/03-detailed-commentary.tex",
+          "references": []
+        },
+        {
+          "depends_on": [
+            "appointed-text",
+            "proper-treatment"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "lane-hidden-presence",
+          "kind": "interpretive-lane",
+          "path": "sections/04-lane-hidden-presence.tex",
+          "references": []
+        },
+        {
+          "depends_on": [
+            "appointed-text",
+            "proper-treatment"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "lane-joy-under-trial",
+          "kind": "interpretive-lane",
+          "path": "sections/05-lane-joy-under-trial.tex",
+          "references": []
+        },
+        {
+          "depends_on": [
+            "appointed-text",
+            "proper-treatment"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "lane-ordered-joy",
+          "kind": "interpretive-lane",
+          "path": "sections/06-lane-ordered-joy.tex",
+          "references": []
+        },
+        {
+          "depends_on": [
+            "appointed-text",
+            "proper-treatment"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "lane-stational-vigil",
+          "kind": "interpretive-lane",
+          "path": "sections/07-lane-stational-vigil.tex",
+          "references": []
+        },
+        {
+          "depends_on": [
+            "lane-hidden-presence",
+            "lane-joy-under-trial",
+            "lane-ordered-joy",
+            "lane-stational-vigil"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "comparison",
+          "kind": "terminal-apparatus",
+          "path": "sections/08-comparison.tex",
+          "references": []
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "epistle",
+            "gradual",
+            "gospel",
+            "offertory",
+            "communion"
+          ],
+          "key": "study-chronology",
+          "kind": "terminal-apparatus",
+          "path": "generated/scriptural-date-location.tex",
+          "references": [
+            "research/chronology-annotations.tex",
+            "research/chronology-table.tex"
+          ]
+        },
+        {
+          "depends_on": [
+            "appointed-text"
+          ],
+          "element_keys": [],
+          "key": "study-scope",
+          "kind": "terminal-apparatus",
+          "path": "sections/09-scope.tex",
+          "references": []
+        },
+        {
+          "depends_on": [
+            "proper-treatment",
+            "lane-hidden-presence",
+            "lane-joy-under-trial",
+            "lane-ordered-joy",
+            "lane-stational-vigil",
+            "comparison",
+            "study-scope"
+          ],
+          "element_keys": [],
+          "key": "study-references",
+          "kind": "terminal-apparatus",
+          "path": "sections/10-references.tex",
+          "references": []
+        }
+      ],
+      "document": "liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent",
+      "element_keys": [
+        "introit",
+        "collect",
+        "epistle",
+        "gradual",
+        "alleluia",
+        "gospel",
+        "offertory",
+        "secret",
+        "communion",
+        "postcommunion"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "Gregory the Great",
+            "Augustine of Hippo",
+            "Bonaventure",
+            "Cassiodorus"
+          ],
+          "carrying_authors": [
+            "Gregory the Great",
+            "Augustine of Hippo"
+          ],
+          "component_keys": [
+            "lane-hidden-presence"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "hidden-presence",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "authors": [
+            "John Chrysostom",
+            "Jerome",
+            "Augustine of Hippo",
+            "Rupert of Deutz",
+            "William Durandus"
+          ],
+          "carrying_authors": [
+            "John Chrysostom",
+            "Jerome"
+          ],
+          "component_keys": [
+            "lane-joy-under-trial"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "joy-under-trial",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "authors": [
+            "Thomas Aquinas",
+            "Robert Bellarmine",
+            "Bonaventure",
+            "Cornelius a Lapide"
+          ],
+          "carrying_authors": [
+            "Thomas Aquinas",
+            "Robert Bellarmine",
+            "Bonaventure"
+          ],
+          "component_keys": [
+            "lane-ordered-joy"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "ordered-joy",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "authors": [
+            "Alfredo Ildefonso Schuster",
+            "Leo the Great",
+            "Augustine of Hippo",
+            "Prosper Gu\u00e9ranger",
+            "John Beleth",
+            "Amalarius of Metz"
+          ],
+          "carrying_authors": [
+            "Alfredo Ildefonso Schuster",
+            "Leo the Great",
+            "Augustine of Hippo"
+          ],
+          "component_keys": [
+            "lane-stational-vigil"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "stational-vigil",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-chronology",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent",
+    "files": {
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/preamble.tex": "93c252c481a4938db4b70b9f09a0edeaa667a0db8bf94e643caa07e7f2b34619",
+      "src/common/propers-format.tex": "7fd57a91416b5e024011f781e2f124fa2fe07132fbec315abb6f5c0c323ceeec",
+      "src/gemini/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/generated/scriptural-date-location.tex": "f38ec594402f3a8c200642c5da980954e80ceefe3d4cc6e2a28059be2f69cc9d",
+      "src/gemini/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/main.tex": "c4c0894298b535968a88a9111f4fd38b5db49e34828ee68d4a6f9161c2eff8e8",
+      "src/gemini/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/research/chronology-annotations.tex": "41249ff0be746bebf0225b7e8fed073c22e7d16e82420333d80956fbb9828baf",
+      "src/gemini/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/research/chronology-table.tex": "b622ca3fbaf23fa1a26c186c848171f92da767577b8399e9da53d590dc113ffe",
+      "src/gemini/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/research/interpretations.md": "18b110eca29398bfe4a18f3d3bf0717f2cfe991059e68915ee3e82e9b2fc8b65",
+      "src/gemini/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/research/scope.md": "3d097d5b9a6ad74d1c9214f54923a7f2ad540d1810dca6972921fb9202f55840",
+      "src/gemini/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/research/source-bindings.toml": "1e350011152293630992dc6f30898de3b656284277e86fd8963523bbc06c063c",
+      "src/gemini/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/sections/01-opening.tex": "7d4c980c9ddcb7b9295960192194424f84408e691cadffb7bb0ff94a52bfc081",
+      "src/gemini/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/sections/02-appointed-text.tex": "7be3e5cafccec4731b3486445e3173650f92e532f35d9c24b8c56c7f3f0e6690",
+      "src/gemini/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/sections/03-detailed-commentary.tex": "65005f07d385172af13f9903d4e2823e0818a4043f1f0343d549b6008335e14e",
+      "src/gemini/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/sections/04-lane-hidden-presence.tex": "7cb2cae8d8819609f639e27006f26621b62a4aa5ab9b371fdd9be9da6456ca8a",
+      "src/gemini/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/sections/05-lane-joy-under-trial.tex": "ec983317b39e3dd899fc16b72aedfdd030ca98a257e9b8220ea6fefcf9be5c27",
+      "src/gemini/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/sections/06-lane-ordered-joy.tex": "52596d43275fd634426d54a9e616dd34db51588cae752ff77ea0a818d736b90c",
+      "src/gemini/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/sections/07-lane-stational-vigil.tex": "efc185d6d6bdf36fdb17170aae9fe8374bdf96d5aac7a284f4f41dceafa67ad9",
+      "src/gemini/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/sections/08-comparison.tex": "2fa6cf994ea713592040d7557ca6566ef36c0c52bdcb1d9d600622e3a8ede66f",
+      "src/gemini/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/sections/09-scope.tex": "d2f6a252caa4fb7ae20f0bf4c85de28da10619f58cc67ad08c8e406cfbd71977",
+      "src/gemini/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/sections/10-references.tex": "5c253a6b2023ad8158f883ee77fc07734f8f787731f053539c676cc5a0c52627"
+    },
+    "generation_provenance": {
+      "src/gemini/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "20",
+            "81d5ea24d5b46f918fcf703ca2c7f13dd9b7154fa34b674219fac23785449f64",
+            "c7211069584a7010",
+            "8e7095fc7ec13d92b7b5bd86ce2a6a1e70cfb291",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "provider": "gemini",
+    "review": "study",
+    "schema": 1
+  },
+  "stage": "study-review",
+  "summary": "Independent cold review of the expansive study for Dominica tertia Adventus (src/gemini/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/main.tex, sections/01-opening.tex through sections/10-references.tex, and research/production-review.md) passes with zero blocking findings and one unchanged standing advisory (STU-018). Cross-checked appointed_text_completeness = \"complete\" in proper-components.toml against guidance/liturgy/propers-production-plan.md (authorized 2026-12-01, full-text mode), research/context.md, research/scope.md, and sections/02-appointed-text.tex; all ten visually collated 1962 Latin proper bodies, the Sunday Trinity Preface, and lawful public-domain historical English study texts are present with strict 1962 liturgical isolation. Verified the iteration-5 repair of SYN-011 in sections/06-lane-ordered-joy.tex L14 directly against src/sources/works/thomas-aquinas/in-omnes-pauli-epistolas-commentaria/editions/1857-dessain-volume-2/artifacts/book-ocr-2b7b11dc/source.txt (cap. IV, lect. 1, pp. 397-399, lines 42117, 42195-42200, 42330, 42370-42371, 42379): the OCR-garbled 'ne se effluat' / 'pour itself out' is cleanly replaced with expanded grammatical Latin 'ne scilicet effluat per voluptates sicut facit gaudium mundi... quod non vertatur in dissolutionem' and non-reflexive English 'lest it flow out through pleasures as worldly joy does', with zero remaining occurrences of the corrupt string in sections/01-10. Executed consequential-difficulty tests directly against tracked primary witnesses for Interpretation III (sections/06-lane-ordered-joy.tex): (1) St. Thomas Aquinas, Super Philippenses IV, lect. 1 (Dessain 1857 Vol. 2, pp. 397-399, lines 42140-42375) on modestia as temperance vs. Chrysostom's forbearance, sollicitudo vs. Rom. 12:8, the four-part Roman collect parallel honestly tested against today's three collects, and pax Dei as tranquillitas ordinis guarding corda and intellegentias \u2014 outcome PASS; (2) St. Bonaventure, In Ioannem I, nn. 52, 56 (Quaracchi Vol. 6, pp. 257-258, lines 43339-43482) reconciling Dirigite viam with Jer. 10:23 and defining corrigia as unio naturarum, alongside St. Thomas Aquinas, Super Ioannem I, lect. 12-13 (Venice 1745 Vol. 3, pp. 437-441, lines 56135-56769) on John's denial of Propheta es tu? (including Elisha, 4 Kings 5:8) \u2014 outcome PASS; (3) St. Robert Bellarmine, Explanatio in Psalmos (O'Sullivan 1866, Pss. 79 and 84, lines 2837-2869, 2989-3007) on the Mercy Seat and real extinction of sin like a healing plaster, St. Thomas Aquinas, Super Isaiam XXXV (Parma 1863 Vol. 14, lines 82952-82966), Cornelius a Lapide Vol. 5 (pp. 56-60, lines 2835-3060), and all fourteen Douay-Rheims quotations in sections/06-lane-ordered-joy.tex \u2014 outcome PASS. Confirmed four distinguishable, substantively carried interpretations (verified in src/sources/inventories/author-standing-v1.toml), organic ten-element coverage without closing roll calls, distinct four senses per interpretation, clean Catholic plain-prose register across the reviewed scope, accurate iteration-5 audit entries in research/production-review.md section 8, zero authored chronology restatements or contradictions outside generated/scriptural-date-location.tex, exit-0 passage of all research-edition mechanical gates (document-types refresh --check, scripts/_proper_study.py check, check-proper-components, check-content-preflight including provenance-matches-run, check-generation-metadata, check-web-edition), and clean canonical web-edition conversion (148,758 bytes, all 16 anchors present, zero TeX or metadata leaks). Limits: this review covers the canonical expansive study only (not the concise study sections/11-15, where SYN-011 plus SYN-009 and SYN-010 await derive-synthesis iteration 2, and not a print PDF visual review or independent web-edition review); unconsulted patristic commentaries, the offline ICRSP Ordo bound, and the uninspected Caeremoniale Episcoporum altar-flower bound remain truthfully disclosed in sections/09-scope.tex."
+}

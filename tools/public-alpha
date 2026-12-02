@@ -2708,21 +2708,58 @@ class _MissalBibliography:
                 continue
             owners = [mass, *(mass.get("forms") or [])]
             if not (any("missal_witness_links" in owner or any(
-                    {"source_consultation", "published_english_source", "published_latin_source"} & proper.keys()
+                    {"source_consultation", "published_english_source", "published_latin_source",
+                     "witness_readings", "historical_sources"} & proper.keys()
                     for proper in owner.get("propers", [])) for owner in owners)
                     or {"off_date_chants", "january_prayer_sources", "memorial_prayer_sources"} & mass.keys()):
                 continue
             links, memorials, january, votives, source_masses, form_id = self.sources("propers", calendar)
             key = mass.get("key")
+
+            def check_reading(row, candidates):
+                if (key not in source_masses or mass.get("date") != source_masses[key].get("date")
+                        or envelope and parts[-1] != f"{key}.json"
+                        or any(type(target["occurrence"]) is not int for target in row["proper_targets"])):
+                    raise ValueError("unregistered Proper witness reading owner or occurrence")
+                check(row, candidates, self.LINK_FIELDS | {"reading"}, language="la")
+
             for owner in owners:
                 for link in link_rows(owner, "missal_witness_links"):
-                    check(link, links.get((key, owner.get("id", "main")), []), self.LINK_FIELDS)
+                    candidates = links.get((key, owner.get("id", "main")), [])
+                    if isinstance(link, dict) and "reading" in link:
+                        check_reading(link, candidates)
+                    elif isinstance(link, dict) and "passage_id" in link:
+                        index_links = [{k: v for k, v in row.items() if k != "text"} for row in candidates]
+                        check(link, index_links, self.LINK_FIELDS | {"edition_id", "passage_id"}, language="la")
+                    else:
+                        check(link, candidates, self.LINK_FIELDS)
                 occurrences = defaultdict(int)
                 for proper in owner.get("propers", []):
                     place = proper.get("form_id") or owner.get("id", "main"), proper.get("name")
                     occurrences[place] += 1
                     options = links.get((key, proper.get("form_id") or owner.get("id", "main")), [])
                     donor = proper.get("taken_from")
+                    historical = link_rows(proper, "historical_sources")
+                    if historical:
+                        target = {"role": place[1], "occurrence": occurrences[place]}
+                        expected = [link for link in options if "passage_id" in link and target in link["proper_targets"]]
+                        if (historical != expected or key not in source_masses
+                                or mass.get("date") != source_masses[key].get("date")
+                                or any(type(t["occurrence"]) is not int for link in historical for t in link["proper_targets"])
+                                or envelope and parts[-1] != f"{key}.json"
+                                or owner is not mass and place[0] != owner.get("id")):
+                            raise ValueError("unregistered historical Proper passage at this form and occurrence")
+                        for link in historical:
+                            check(link, expected, self.LINK_FIELDS | {"edition_id", "passage_id", "text"}, language="la")
+                    readings = link_rows(proper, "witness_readings")
+                    if readings:
+                        target = {"role": place[1], "occurrence": occurrences[place]}
+                        expected = [link for link in options if "reading" in link and target in link["proper_targets"]]
+                        if (readings != expected or donor
+                                or owner is not mass and place[0] != owner.get("id")):
+                            raise ValueError("unregistered Proper witness readings for this form and occurrence")
+                        for reading in readings:
+                            check_reading(reading, expected)
                     if donor and donor.get("mass") in source_masses:
                         donor_id = form_id(source_masses[donor["mass"]], donor.get("form"))
                         options = options + links.get((donor["mass"], donor_id), [])
@@ -3165,6 +3202,12 @@ def _validate_liturgical_public_data(
             return
         if not isinstance(value, dict):
             return
+        for field in ("witness_readings", "historical_sources"):
+            if field in value:
+                rows = value[field]
+                if (not isinstance(rows, list) or not rows
+                        or any(id(row) not in bibliography for row in rows)):
+                    raise ReleaseError(f"{label} {location}: unregistered Proper witness readings ({field})")
         # The complete document already passed the quarantine fingerprint scan.
         # Only a positively registered link's bibliographic scalars may name
         # the consulted restricted edition. Its siblings and all bodies still
@@ -3590,7 +3633,7 @@ def _validate_proper_read_calendar(data_root: Path, row: dict, read, fail) -> tu
         fail("read_payload paths must name the fixed calendar catalog and Mass prefix")
     optional_structure_fields = {
         "roman-1962": {"proper_appointment_facts", "execution_source_coverage", "name_execution_source_coverage"},
-        "roman-pre-1955": {"advisory", "recension_coverage", "stands_before"},
+        "roman-pre-1955": {"advisory", "recension_coverage", "stands_before", "proper_appointment_facts"},
     }.get(calendar, set()) | {"edition_qualification"}
     monolith_path = proper_root / f"{calendar}.json"
     monolith, monolith_raw = read(monolith_path)
@@ -3607,7 +3650,7 @@ def _validate_proper_read_calendar(data_root: Path, row: dict, read, fail) -> tu
             or monolith.get("calendar") != calendar
             or monolith.get("schema") != "triptych-propers-structure/v1"
             or not isinstance(monolith.get("masses"), list)):
-        fail("structure has an invalid schema or Mass list")
+        fail(f"{monolith_path.relative_to(data_root)}: structure has an invalid schema or Mass list")
     generation = hashlib.sha256(monolith_raw).hexdigest()
     reader_proofs = {}
     if "reader_index" in row or "reader_file" in row:
@@ -3649,6 +3692,18 @@ def _validate_proper_read_calendar(data_root: Path, row: dict, read, fail) -> tu
         fail("catalog structure differs from the public source")
 
     masses = monolith["masses"]
+    expected_preceding = {}
+    reader_mass_keys = {mass.get("key") for mass in masses
+                        if isinstance(mass, dict) and isinstance(mass.get("key"), str)}
+    if calendar == "roman-pre-1955":
+        import _calendars
+        sources = ROOT / "src/sources/calendars"
+        if (sources / calendar / "propers.yaml").is_file():
+            try:
+                native = _calendars.load_document(sources, calendar, effective=False)
+                expected_preceding = _calendars.preceding_services(_calendars.mass_index(native), calendar)
+            except ValueError as error:
+                fail(f"invalid preceding-service source: {error}")
     # The conditional relation is source-owned metadata, never an open-ended
     # Mass extension. Bind its complete value and membership to the public
     # rubric rule that the Proper producer consumed. This also detects a
@@ -3711,7 +3766,7 @@ def _validate_proper_read_calendar(data_root: Path, row: dict, read, fail) -> tu
         if calendar == "roman-1962":
             optional_mass_fields.add("off_date_chants")
         if calendar == "roman-pre-1955":
-            optional_mass_fields.add("recension")
+            optional_mass_fields.update({"recension", "preceding_service"})
         if (not isinstance(mass, dict)
                 or not common_mass_fields <= set(mass)
                 or not set(mass) <= common_mass_fields | optional_mass_fields):
@@ -3724,6 +3779,11 @@ def _validate_proper_read_calendar(data_root: Path, row: dict, read, fail) -> tu
                 or key in seen_keys):
             fail(f"source Mass {ordinal} has an unsafe or duplicate key")
         seen_keys.add(key)
+        if ("preceding_service" in mass) != (key in expected_preceding) or (
+            key in expected_preceding and (mass["preceding_service"] != expected_preceding[key]
+                                           or expected_preceding[key]["mass"] not in reader_mass_keys)
+        ):
+            fail(f"source Mass {key} has an unbound preceding-service relation")
         if ("oration_relation" in mass) != (key in expected_oration_relations) or (
             key in expected_oration_relations
             and mass["oration_relation"] != expected_oration_relations[key]

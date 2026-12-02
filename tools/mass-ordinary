@@ -237,9 +237,9 @@ EXAMPLES = {
         Example(
             "tools/mass-ordinary check --out .scratch/example-ordinary",
             (
-                "postconciliar: 7 sections, 70 elements, 14 witnesses, 4 variants, 12 slots; en 35 held/35 missing, la 32 held/38 missing; relations en antecedent/uncollated 26, en own/not-applicable 9, la antecedent/collated 5, la antecedent/uncollated 27; 0 target-recension exclusions",
-                "roman-1962: 6 sections, 200 elements, 10 witnesses, 0 variants, 9 slots; en 197 held/3 missing, la 126 held/74 missing; relations en antecedent/collated 1, en antecedent/uncollated 194, en own/not-applicable 3, la antecedent/collated 124, la antecedent/uncollated 2; 12 target-recension exclusions",
-                "roman-pre-1955: 6 sections, 209 elements, 4 witnesses, 0 variants, 9 slots; en 206 held/3 missing, la 113 held/96 missing; relations en antecedent/uncollated 206, la antecedent/uncollated 113; 0 target-recension exclusions",
+                "Roman Missal, 2002 third typical edition, 2008 emended reprint: 7 sections, 70 elements, 14 witnesses, 4 variants, 12 slots; en 35 held/35 missing, la 32 held/38 missing; relations en antecedent/uncollated 26, en own/not-applicable 9, la antecedent/collated 5, la antecedent/uncollated 27; 0 target-recension exclusions",
+                "Roman Missal, 1962 typical edition: 6 sections, 200 elements, 10 witnesses, 0 variants, 9 slots; en 197 held/3 missing, la 126 held/74 missing; relations en antecedent/collated 1, en antecedent/uncollated 194, en own/not-applicable 3, la antecedent/collated 124, la antecedent/uncollated 2; 12 target-recension exclusions",
+                "Roman Missal, 1920 typical edition: 6 sections, 209 elements, 4 witnesses, 0 variants, 9 slots; en 206 held/3 missing, la 113 held/96 missing; relations en antecedent/uncollated 206, la antecedent/uncollated 113; 0 target-recension exclusions",
                 "the written files are current",
             ),
             "check reads the inventories, joins the artifacts, and reports whether the tracked output is current; it writes nothing",
@@ -291,7 +291,7 @@ EXAMPLES = {
                 "",
                 "  Sign of the Cross",
                 "    [ Source note: Historical English (Cummiskey,1861); this is not approved",
-                "    postconciliar English. The source’s older wording and spelling are retained. ]",
+                "    Roman Missal, 2002 third typical edition, 2008 emended reprint English. The source’s older wording and spelling are retained. ]",
                 "    Priest: IN the Name of the Father, and of the Son, and of the Holy Ghost.",
                 "    All: Amen.",
                 "",
@@ -304,7 +304,7 @@ EXAMPLES = {
         Example(
             "tools/mass-ordinary coverage --calendar postconciliar",
             (
-                "postconciliar: 70 elements",
+                "Roman Missal, 2002 third typical edition, 2008 emended reprint: 70 elements",
                 "  en coverage: 35 held, 35 missing",
                 "  la coverage: 32 held, 38 missing",
                 "  en provenance: antecedent/uncollated 26",
@@ -332,7 +332,7 @@ EXAMPLES = {
         Example(
             "tools/mass-ordinary coverage --calendar roman-1962",
             (
-                "roman-1962: 200 elements",
+                "Roman Missal, 1962 typical edition: 200 elements",
                 "  en coverage: 197 held, 3 missing",
                 "  la coverage: 126 held, 74 missing",
                 "  en provenance: antecedent/collated 1",
@@ -360,9 +360,9 @@ EXAMPLES = {
         Example(
             "tools/mass-ordinary check --out .scratch/example-ordinary",
             (
-                "postconciliar: 7 sections, 70 elements, 14 witnesses, 4 variants, 12 slots; en 35 held/35 missing, la 32 held/38 missing; relations en antecedent/uncollated 26, en own/not-applicable 9, la antecedent/collated 5, la antecedent/uncollated 27; 0 target-recension exclusions",
-                "roman-1962: 6 sections, 200 elements, 10 witnesses, 0 variants, 9 slots; en 197 held/3 missing, la 126 held/74 missing; relations en antecedent/collated 1, en antecedent/uncollated 194, en own/not-applicable 3, la antecedent/collated 124, la antecedent/uncollated 2; 12 target-recension exclusions",
-                "roman-pre-1955: 6 sections, 209 elements, 4 witnesses, 0 variants, 9 slots; en 206 held/3 missing, la 113 held/96 missing; relations en antecedent/uncollated 206, la antecedent/uncollated 113; 0 target-recension exclusions",
+                "Roman Missal, 2002 third typical edition, 2008 emended reprint: 7 sections, 70 elements, 14 witnesses, 4 variants, 12 slots; en 35 held/35 missing, la 32 held/38 missing; relations en antecedent/uncollated 26, en own/not-applicable 9, la antecedent/collated 5, la antecedent/uncollated 27; 0 target-recension exclusions",
+                "Roman Missal, 1962 typical edition: 6 sections, 200 elements, 10 witnesses, 0 variants, 9 slots; en 197 held/3 missing, la 126 held/74 missing; relations en antecedent/collated 1, en antecedent/uncollated 194, en own/not-applicable 3, la antecedent/collated 124, la antecedent/uncollated 2; 12 target-recension exclusions",
+                "Roman Missal, 1920 typical edition: 6 sections, 209 elements, 4 witnesses, 0 variants, 9 slots; en 206 held/3 missing, la 113 held/96 missing; relations en antecedent/uncollated 206, la antecedent/uncollated 113; 0 target-recension exclusions",
                 "the written files are current",
             ),
             "read-only first: `check` validates the inventories and reports whether the explicit working output is current",
@@ -370,9 +370,9 @@ EXAMPLES = {
         Example(
             "tools/mass-ordinary structure --out .scratch/example-ordinary",
             (
-                "postconciliar: 7 sections, 70 elements, 14 witnesses, 4 variants, 12 slots; en 35 held/35 missing, la 32 held/38 missing; relations en antecedent/uncollated 26, en own/not-applicable 9, la antecedent/collated 5, la antecedent/uncollated 27; 0 target-recension exclusions",
-                "roman-1962: 6 sections, 200 elements, 10 witnesses, 0 variants, 9 slots; en 197 held/3 missing, la 126 held/74 missing; relations en antecedent/collated 1, en antecedent/uncollated 194, en own/not-applicable 3, la antecedent/collated 124, la antecedent/uncollated 2; 12 target-recension exclusions",
-                "roman-pre-1955: 6 sections, 209 elements, 4 witnesses, 0 variants, 9 slots; en 206 held/3 missing, la 113 held/96 missing; relations en antecedent/uncollated 206, la antecedent/uncollated 113; 0 target-recension exclusions",
+                "Roman Missal, 2002 third typical edition, 2008 emended reprint: 7 sections, 70 elements, 14 witnesses, 4 variants, 12 slots; en 35 held/35 missing, la 32 held/38 missing; relations en antecedent/uncollated 26, en own/not-applicable 9, la antecedent/collated 5, la antecedent/uncollated 27; 0 target-recension exclusions",
+                "Roman Missal, 1962 typical edition: 6 sections, 200 elements, 10 witnesses, 0 variants, 9 slots; en 197 held/3 missing, la 126 held/74 missing; relations en antecedent/collated 1, en antecedent/uncollated 194, en own/not-applicable 3, la antecedent/collated 124, la antecedent/uncollated 2; 12 target-recension exclusions",
+                "Roman Missal, 1920 typical edition: 6 sections, 209 elements, 4 witnesses, 0 variants, 9 slots; en 206 held/3 missing, la 113 held/96 missing; relations en antecedent/uncollated 206, la antecedent/uncollated 113; 0 target-recension exclusions",
                 "wrote 4 files",
                 "  -> <repo>/.scratch/example-ordinary/structure/ordinary/index.json",
             ),
@@ -1347,6 +1347,49 @@ def element_conditions(entry: dict, options: dict[str, str], key: str,
 
 PROPER_RITE_FIELDS = {"id", "edition", "semantic_role", "own_conclusion", "locus", "appointments"}
 PROPER_RITE_APPOINTMENT_FIELDS = {"mass", "form_id", "proper", "occurrence", "locus"}
+
+
+def formulary_ordinary(source: dict, appointments: dict, name: str) -> dict:
+    """Read a formulary's explicit hymn, Preface and dismissal appointments."""
+    if "formulary_ordinary" not in source:
+        return {}
+    rows = source["formulary_ordinary"]
+    keys = {"octave-saint-stephen", "octave-saint-john", "octave-holy-innocents", "vigil-epiphany",
+            "rogation-mass", "ss-philippi-iacobi-apostolorum", "invention-holy-cross", "apparition-saint-michael",
+            "vigil-saint-matthias"}
+    if source["calendar"] != "roman-pre-1955" or not isinstance(rows, dict) or set(rows) != keys:
+        raise SourceError(f"{name}: malformed formulary Ordinary appointments")
+    prefaces = {option["id"] for option in appointments.get("preface", {}).get("options", [])}
+    for key, row in rows.items():
+        if (not isinstance(row, dict) or not {"locus", "creed"} <= set(row)
+                or set(row) - {"locus", "gloria", "creed", "preface", "dismissal"}
+                or not isinstance(row["locus"], str) or not row["locus"].strip()
+                or any(type(row[hymn]) is not bool for hymn in {"creed", "gloria"} & row.keys())
+                or ("preface" in row and (not isinstance(row["preface"], str) or row["preface"] not in prefaces))
+                or ("dismissal" in row and ("gloria" not in row or
+                    row["dismissal"] != ("ite" if row["gloria"] else "benedicamus")))):
+            raise SourceError(f"{name}: invalid Ordinary appointment for {key}")
+    return {"formulary_ordinary": rows}
+
+
+def nativity_vigil_ordinary(source: dict, appointments: dict, name: str) -> dict:
+    """Bind the two printed Vigil uses to a Creed decision and an available Preface."""
+    if "nativity_vigil_ordinary" not in source:
+        return {}
+    rule = source["nativity_vigil_ordinary"]
+    uses = {"sunday-nativity-vigil", "weekday-nativity-vigil"}
+    if (source["calendar"] != "roman-pre-1955" or not isinstance(rule, dict) or
+            set(rule) != {"mass", "form_id", "locus"} | uses or
+            (rule["mass"], rule["form_id"]) != ("vigil-nativity-lord", "main") or
+            not isinstance(rule["locus"], str) or not rule["locus"].strip()):
+        raise SourceError(f"{name}: malformed Nativity Vigil Ordinary declaration")
+    prefaces = {option["id"] for option in appointments.get("preface", {}).get("options", [])}
+    for use in uses:
+        row = rule[use]
+        if (not isinstance(row, dict) or set(row) != {"creed", "preface"} or
+                type(row["creed"]) is not bool or not isinstance(row["preface"], str) or row["preface"] not in prefaces):
+            raise SourceError(f"{name}: {use} needs a Creed decision and an appointed Preface")
+    return {"nativity_vigil_ordinary": rule}
 
 
 def hymn_rule_table(source: dict, sources: Path, name: str) -> dict:
@@ -4043,6 +4086,8 @@ def calendar_structure(sources: Path, path: Path, library: dict[str, dict]) -> d
         **({"lesson_frames": lesson_frames} if lesson_frames else {}),
         **lesson_cues(source, library, name),
         **hymn_rule_table(source, sources, name),
+        **nativity_vigil_ordinary(source, appointments, name),
+        **formulary_ordinary(source, appointments, name),
         "translations": manifest,
         "sections": sections,
         "coverage": _missal_coverage.summarize(coverage_units, "ordinary"),
@@ -4858,9 +4903,10 @@ def render(payload: dict, arguments: argparse.Namespace) -> int:
             getattr(arguments, "rubrics", True),
             getattr(arguments, "variant", None),
         )
+    root = Path(getattr(arguments, "root", DEFAULT_SOURCES)) / "calendars"
     if "coverage" in payload:
         for row in payload["coverage"]:
-            print(f"{row['calendar']}: {row['elements']} elements")
+            print(f"{_calendars.missal_name(row['calendar'], root)}: {row['elements']} elements")
             for language in row["language_coverage"]:
                 print(
                     f"  {language['lang']} coverage: {language['held']} held, "
@@ -4896,7 +4942,7 @@ def render(payload: dict, arguments: argparse.Namespace) -> int:
             for one in row["relation_coverage"]
         ) or "none"
         print(
-            f"{row['calendar']}: {row['sections']} sections, {row['elements']} elements, "
+            f"{_calendars.missal_name(row['calendar'], root)}: {row['sections']} sections, {row['elements']} elements, "
             f"{row['witnesses']} witness{'' if row['witnesses'] == 1 else 'es'}, "
             f"{row['variants']} variants, {row['slots']} slots; {languages}; "
             f"relations {relations}; {row['exclusions']} target-recension exclusions"

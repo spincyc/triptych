@@ -31,9 +31,11 @@
     const labels = [];
     (choice.options || []).forEach(function (option) {
       const sourceForm = (mass.forms || []).find(function (row) { return row.id === option.id; });
-      const label = sourceForm && sourceForm.name || T.titleCase(option.id);
+      const label = sourceForm ? window.TriptychSourceChoiceControls.dayFormLabel(sourceForm) : T.titleCase(option.id);
       labels.push(label);
-      const button = T.el('button', null, label);
+      const button = T.el('button');
+      if (sourceForm) button.appendChild(window.TriptychSourceChoiceControls.dayFormTitle(T, sourceForm));
+      else button.textContent = label;
       button.type = 'button';
       button.addEventListener('click', function () {
         navigate({ form: option.id }, [], { location: null, focus: 'title' });
@@ -206,7 +208,7 @@
       state: state, navigate: navigate,
       location: { kind: 'event', id: event.id }, focus: 'event',
       adapt: function (request) {
-        return window.LiturgyReaderStateAdapters.adaptPropers({ request: request,
+        return window.LiturgyReaderStateAdapters.adaptPropersReading({ request: request,
           structure: runtime.structure, ordinary: runtime.ordinary });
       },
       renderMember: function (member) {
@@ -294,7 +296,11 @@
       element: function (event) {
         const raw = elements.get(event.id.replace(/^ordinary-element\//, ''));
         if (!raw) throw new Error('production Ordinary element is missing for ' + event.id);
-        const node = semanticNode(OrdinaryRenderer.renderElement(raw, ordinary, undefined,
+        const element = window.OrdinarySeating.appointedFormularyElement(raw, ordinary, {
+          calendar: state.edition.id, mass: result.resolved.formulary,
+          formId: result.resolved.form || (mass && !mass.forms?.length ? 'main' : null)
+        });
+        const node = semanticNode(OrdinaryRenderer.renderElement(element, ordinary, undefined,
               { calendar: state.edition.id, formulary: mass && mass.key }),
           event, ordinals.get(event.id));
         node.dataset.readerLocusMajor = division;
@@ -339,7 +345,7 @@
       }
     });
     const selection = window.OrdinarySeating.selectionMap(ordinary, state.options.legitimate || {});
-    window.OrdinarySeating.variantGroupsOf(ordinary).forEach(function (group) {
+    window.OrdinarySeating.availableVariantGroups(ordinary, [result]).forEach(function (group) {
       const keys = new Set();
       let sectionKey = null;
       (ordinary.sections || []).forEach(function (section) {

@@ -1,0 +1,19 @@
+{
+  "artifact_path": "src/gemini/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/main.tex",
+  "disposition": "PASS",
+  "finding_dispositions": [
+    {
+      "id": "STU-014",
+      "note": "Rewrote sections/04-lane-hidden-presence.tex L46 directly from the tracked Migne PL 76 (col. 1102) and Wikisource Latin witnesses of St. Gregory the Great, Homily VII, sec. 3, removing the capitalized 'life-giving Spirit' / 'takes flesh' misstatement and stating plainly how the eternal Word takes a body, how his supreme, life-giving divine spirit is united to a human soul within his mother's womb (quomodo summus et vivificator spiritus intra uterum matris animatur), and how he who has no beginning eternally exists and is conceived.",
+      "outcome": "repaired"
+    },
+    {
+      "id": "STU-015",
+      "note": "Verified H. A. Wilson (1894), Old Gelasian Sacramentary Book II, sections LXXX-LXXXIV (pp. 214-219), and corrected sections/03-detailed-commentary.tex L22 from 'Its third Advent Mass (II.lxxxiii, p. 217)' to 'The third Collect of its fourth Advent Mass (II.lxxxiii, p. 217, in a five-Mass Advent series)' for Voci nostrae.",
+      "outcome": "repaired"
+    }
+  ],
+  "iteration": 3,
+  "stage": "author-study",
+  "summary": "Completed surgical repairs for both blocking findings (STU-014, STU-015) and both advisory findings (STU-016, STU-017) while keeping all other verified sections (sections/01 and 05-10) undisturbed and touching zero sealed research files under propers/, research/ (other than appending the iteration-3 audit log to research/production-review.md), or src/sources/. In sections/04-lane-hidden-presence.tex L46 (STU-014), rewrote St. Gregory the Great's Homily VII, sec. 3 (PL 76, col. 1102) exposition directly from the bound Migne PL 76 and Wikisource witnesses to state how the eternal Word takes a body, how his supreme, life-giving divine spirit is united to a human soul within his mother's womb (quomodo summus et vivificator spiritus intra uterum matris animatur), and how he who has no beginning eternally exists and is conceived, eliminating any Trinitarian or Christological ambiguity. In sections/03-detailed-commentary.tex L22 (STU-015), corrected Wilson 1894 Old Gelasian Sacramentary II.lxxxiii (p. 217) to identify Voci nostrae accurately as the third Collect of the fourth Advent Mass in the five-Mass Advent series (II.lxxx-II.lxxxiv). Also cleared both advisories: aligned sections/03-detailed-commentary.tex L56 (STU-016) to verified Clementine Vulgate phrases and verses (per singulos dies jugiter, Exod. 29:38; holocaustum juge, Num. 28:6; juge sacrificium, Dan. 8:11), and updated sections/02-appointed-text.tex L97 (STU-017) and sections/03-detailed-commentary.tex L66 to describe the Roman Communion antiphon's three textual differences from the Clementine Vulgate neutrally without misstating historical dependence on the Septuagint-aligned first-person pronouns. Substantive exposition totals 15,988 whitespace words (17,086 plain words); all research-mode mechanical preflight gates (document-types refresh --check, _proper_study.py check, check-proper-components, check-content-preflight across all 12 checks including references-used and provenance-matches-run, check-generation-metadata, check-web-edition) and the canonical web-edition probe (148,703 bytes, 22,705 whitespace tokens, 0 residual TeX commands, all 10 proper-* and 4 lane-* anchors present) passed with exit status 0."
+}

@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v20
+WORKFLOW_DIGEST: 81d5ea24d5b46f918fcf703ca2c7f13dd9b7154fa34b674219fac23785449f64
+RUN_ID: c7211069584a7010
+COMMIT: 8e7095fc7ec13d92b7b5bd86ce2a6a1e70cfb291
+STAGE: synthesis-preflight
+ITERATION: 2
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"2026-12-13","proper":"liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent","provider":"gemini","research_handoff":"none"}
+DOCUMENT_ROOT: src/gemini/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"SYN-012","location":"sections/14-concise-commentary.tex L15","problem":"Two minor compression imprecisions appear in L15: (1) 'optional rose vestments and solo organ or harmonium belong solely to Sunday, yielding to violet on Monday' grammatically links 'solo organ or harmonium' to 'yielding to violet', whereas rose yields to violet and solo organ yields to weekday silence or chant accompaniment; (2) joining Dom Prosper Gueranger's Mass-rites remark on p. 206 ('thinks it just to lessen somewhat the austerity of this penitential season by the innocent cheerfulness of her sacred rites') with 'so \"her tone is one of gladness\"' lightly telescopes p. 206 (Mass rites) and p. 207 (where 'her tone is one of gladness' describes the Night Office's new Invitatory, Prope est iam Dominus).","required_result":"While already editing sections/14-concise-commentary.tex, tighten L15 so rose vestments yield to violet and solo organ yields to weekday silence on Monday, and note briefly that Gueranger's 'her tone is one of gladness' (p. 207) describes the day's Night Office Invitatory alongside the Mass rites of p. 206.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

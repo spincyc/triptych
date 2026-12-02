@@ -3,6 +3,8 @@
 from __future__ import annotations
 
 import json
+import re
+import subprocess
 import sys
 import tempfile
 import unittest
@@ -51,6 +53,37 @@ class RegistryTests(unittest.TestCase):
                 self.assertEqual((document["edition"], document["edition_short"]), (designator, short))
                 qualification = _missal_designators.calendar_identity(ROOT, calendar)["edition_qualification"]
                 self.assertTrue(qualification.strip())
+
+    def test_review_and_generated_census_name_the_books(self) -> None:
+        report = (ROOT / "workflows/reviews/missal-reader-2027-2036/RECORD.md").read_text()
+        census = (CALENDARS / "README.md").read_text().split("<!-- census:begin", 1)[1].split("<!-- census:end", 1)[0]
+        public_rows = [line for line in report.splitlines() if line.startswith("|")]
+        for key in READER:
+            identity = _missal_designators.calendar_identity(ROOT, key)
+            self.assertIn(identity["edition"], report.split("\n\n")[1])
+            self.assertIn("| " + identity["edition"] + " |", census)
+            for mode in ("Read", "Missal"):
+                self.assertTrue(any(line.startswith("| " + identity["edition_short"] + " · " + mode + " |")
+                                    for line in public_rows), (key, mode))
+            self.assertNotIn("| " + key + " ", census)
+        self.assertFalse(any(re.search(r"\b(pre[- ]1955|postconciliar)\b", line, re.I) for line in public_rows))
+
+    def test_browser_and_terminal_label_source_keeps_routing_keys_private(self) -> None:
+        core = ROOT / "src/web/browser/shared/browser-core.js"
+        code = """
+global.window = {location: {search: ''}};
+require(process.argv[1]);
+const name = window.Triptych.missalLabel;
+const row = JSON.parse(process.argv[2]);
+process.stdout.write(JSON.stringify([name(row), name(row, true),
+  name({id: row.id, label: row.id}), name(null)]));
+"""
+        for key in READER:
+            identity = _missal_designators.calendar_identity(ROOT, key)
+            run = subprocess.run(["node", "-e", code, str(core), json.dumps(dict(identity, id=key))],
+                                 capture_output=True, text=True, check=True)
+            self.assertEqual(json.loads(run.stdout), [identity["edition"], identity["edition_short"],
+                                                      "Missal edition", "Missal edition"])
 
     def test_no_calendar_index_restates_the_name(self) -> None:
         self.assertEqual(_calendars.restated_identity(CALENDARS), [])
@@ -140,6 +173,16 @@ sources = ["src/sources/inventories/evidence.toml#id=demo-book"]
         self.assertEqual(_missal_designators.problems(held, required=True), [])
         root = held / "src/sources/calendars"
         self.assertEqual(_calendars.index_header(root, "demo", "edition_short"), "1920 typical edition")
+
+    def test_inheritance_ships_its_donor_designator_in_single_edition_output(self) -> None:
+        held = self.repository(self.ROW.format(designator="Roman Missal, 1920 typical edition"))
+        coverage = {"inheritance": {"source_calendar": "demo", "status": "partial"}}
+        published = load_tool("mass-propers").public_recension_coverage(coverage, held / "src/sources/calendars")
+        self.assertEqual(published["inheritance"], {
+            "source_calendar": "demo", "status": "partial",
+            "source_edition": "Roman Missal, 1920 typical edition", "source_edition_short": "1920 typical edition",
+        })
+        self.assertNotIn("source_edition", coverage["inheritance"])
 
     def test_a_missal_without_an_act_row_must_say_so(self) -> None:
         held = self.repository(

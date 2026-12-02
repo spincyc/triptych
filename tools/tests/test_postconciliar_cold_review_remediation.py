@@ -158,12 +158,12 @@ class PostconciliarColdReviewRemediationTests(unittest.TestCase):
 
         # 1. Zero uncollated Latin elements remain anywhere in postconciliar Ordo Missae
         latin_elements = {k: el for k, el in elements.items() if "latin" in el}
-        self.assertEqual(len(latin_elements), 45)  # 36 prior + Communicantes + 8 Prefaces
+        self.assertEqual(len(latin_elements), 47)  # Includes two historical dismissal selections.
         uncollated = [k for k, el in latin_elements.items() if el["latin"].get("collation") != "collated"]
         self.assertEqual(uncollated, [])
         word_exact = [k for k, el in latin_elements.items() if el["latin"].get("target_wording") == "word-exact"]
-        # 4 prior + 27 promoted + 6 word-exact Prefaces = 37 word-exact
-        self.assertEqual(len(word_exact), 37)
+        # Includes the two n. 144 formulas witnessed independently of the modern book.
+        self.assertEqual(len(word_exact), 39)
 
         # 2. Honest non-word-exact collations for genuine divergences/extents
         for key in (

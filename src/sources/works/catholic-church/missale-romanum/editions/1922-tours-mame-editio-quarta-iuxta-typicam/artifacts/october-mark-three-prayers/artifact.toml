@@ -1,0 +1,19 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.october-mark-three-prayers"
+edition_id = "edition.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam"
+artifact_type = "image-checked-transcription"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "Three bounded Latin prayers from a Roman Missal printed at Tours in 1922, in the United States public domain. The historical text is excluded from project licensing."
+rights_jurisdiction = "United States"
+provenance = "Two independent readers checked the three prayers for St Mark, Pope and Confessor, against the right column of Tours PDF p. 847, printed p. 733. The neighboring Rosary propers in the left column are a different formulary."
+retrieved = "2026-12-01"
+sha256 = "200652b9edfdaa69301b392ac57a97f06bae91ab174c0617c176ab99f9d3f967"
+byte_size = 490
+path = "src/sources/works/catholic-church/missale-romanum/editions/1922-tours-mame-editio-quarta-iuxta-typicam/artifacts/october-mark-three-prayers/three-prayers.txt"
+derived_from = "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ia-scan-pdf-9873693a"
+transformation = "Join printed line wraps, regularize display initials and horizontal spacing, and encode accent-ligatures. Preserve the printed punctuation and the length of each conclusion."
+indexable = true
+encoding = "utf-8"

@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v20
+WORKFLOW_DIGEST: 81d5ea24d5b46f918fcf703ca2c7f13dd9b7154fa34b674219fac23785449f64
+RUN_ID: c7211069584a7010
+COMMIT: 8e7095fc7ec13d92b7b5bd86ce2a6a1e70cfb291
+STAGE: study-preflight
+ITERATION: 3
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"2026-12-13","proper":"liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent","provider":"gemini","research_handoff":"none"}
+DOCUMENT_ROOT: src/gemini/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"STU-016","location":"src/gemini/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/sections/03-detailed-commentary.tex L56","problem":"L56 states that the Secret's adverb iugiter \"echoes the Old Testament perpetual offering (iuge sacrificium, Exod. 29:42; Num. 28:6)\". In the Clementine Vulgate (src/sources/works/catholic-church/vulgata-clementina/editions/ebible-latvuc/artifacts/verse-text-02-exodus-489219e2/02-exodus.tsv lines 843, 847; verse-text-04-numbers-ffae0eab/04-numbers.tsv line 980; verse-text-32-daniel-3ca259b5/32-daniel.tsv lines 303-305, 398, 423), Exod. 29:38 uses the adverb jugiter (per singulos dies jugiter), Exod. 29:42 reads sacrificium est Domino, oblatione perpetua, and Num. 28:6 reads Holocaustum juge est, whereas the exact Vulgate noun phrase juge sacrificium occurs in Dan. 8:11-13, 11:31, and 12:11.","required_result":"While editing sections/03-detailed-commentary.tex, align the Latin phrase and verse citations \u2014 for example, citing \"(per singulos dies iugiter, Exod. 29:38; holocaustum iuge, Num. 28:6; iuge sacrificium, Dan. 8:11)\" or removing the exact-phrase parenthesis iuge sacrificium from Exod. 29:42; Num. 28:6.","severity":"advisory"},{"id":"STU-017","location":"src/gemini/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/sections/02-appointed-text.tex L97","problem":"L97 introduces the Communion antiphon's textual differences from Is. 35:4 as \"Three deliberate adaptations distinguish the Roman chant from the Clementine Vulgate\", including shifting second-person vester/vos to communal first-person noster/nos \"agreeing with the Septuagint reading discussed by St. Jerome\". Because the Roman chant's first-person noster/nos reflects an ancient Old Latin / Septuagint liturgical text long predating the 1592 Clementine Vulgate, describing all three differences as \"deliberate adaptations\" from the Clementine Vulgate slightly overstates the historical direction of dependence.","required_result":"If touching sections/02-appointed-text.tex, replace \"Three deliberate adaptations distinguish the Roman chant from the Clementine Vulgate\" with \"Three textual differences distinguish the Roman chant from the Clementine Vulgate\" (keeping the exact disclosure of the post-1862 vocative punctuation, the Septuagint-aligned first-person pronouns, and the omitted vengeance clause).","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

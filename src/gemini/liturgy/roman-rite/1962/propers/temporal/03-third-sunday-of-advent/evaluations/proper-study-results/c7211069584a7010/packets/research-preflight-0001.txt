@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v20
+WORKFLOW_DIGEST: 81d5ea24d5b46f918fcf703ca2c7f13dd9b7154fa34b674219fac23785449f64
+RUN_ID: c7211069584a7010
+COMMIT: 8e7095fc7ec13d92b7b5bd86ce2a6a1e70cfb291
+STAGE: research-preflight
+ITERATION: 1
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"2026-12-13","proper":"liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent","provider":"gemini","research_handoff":"none"}
+DOCUMENT_ROOT: src/gemini/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"RES-009","location":"propers/retrieved.txt line 21; propers/verified.md line 20; research/context.md lines 29, 95, 163, 194; research/scope.md line 110","problem":"Several provenance notes retain stale pre-research / pre-source-registration future tense ('pending source-registration', 'prepared for text-free visual-collation passage registration in source-registration', 'In the research stage, generate research/chronology.toml', 'For source-registration to add...'), even though those passages and chronology files are already generated, registered, and bound. In addition, research/context.md lines 29 and 95 still cite passage.catholic-church.missale-romanum.vatican-typica-1962.temporal-advent-2-scriptural-propers-and-rubrics-collation-2026-11-29 (not bound in source-bindings.toml) for RG 128 a, 131, 137 even though Advent III now carries its own registered collation passage (temporal-advent-3-scriptural-propers-and-rubrics-collation-2026-12-01).","required_result":"Update the stale future-tense phrasing in propers/retrieved.txt line 21, propers/verified.md line 20, research/context.md lines 163 and 194, and research/scope.md line 110 to reflect the completed registration state, and replace the unbound Advent II collation reference in research/context.md lines 29 and 95 with the bound Advent III passage temporal-advent-3-scriptural-propers-and-rubrics-collation-2026-12-01.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

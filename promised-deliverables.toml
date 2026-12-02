@@ -1,6 +1,36 @@
 schema_version = 1
 
 [[deliverables]]
+id = "gpt-1962-advent-3-2026-12-13"
+owner = "PROJECT-WORK.md"
+promise = "Run the GPT 1962 propers workflow for the Third Sunday of Advent on 13 December 2026 and publish the reviewed study, concise companion and homily to main."
+state = "complete"
+
+  [[deliverables.requirements]]
+  id = "gpt-1962-advent-3-workflow"
+  criterion = "The dated proper-study run reaches ACCEPTED with independent reviews of research, study, synthesis, homily and web conversion. The accepted archive reproduces."
+  status = "pass"
+  evidence = [
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/evaluations/proper-study-results/ee78737ed037f9e7/record.md",
+    "workflows/reviews/gpt-1962-03-advent-2026-12-13/ARCHIVE-VERIFICATION.json",
+    "workflows/reviews/gpt-1962-03-advent-2026-12-13/CYCLES.md",
+  ]
+
+  [[deliverables.requirements]]
+  id = "gpt-1962-advent-3-publication"
+  criterion = "The TLM catalog links all three readers, the three native print compilations and release checks pass, and the validated editions reach origin/main."
+  status = "pass"
+  evidence = [
+    "library/traditional-latin-mass.md",
+    "workflows/reviews/gpt-1962-03-advent-2026-12-13/NATIVE-PRINT/summary.json",
+    "release/publications/gpt/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent.json",
+    "release/publications/gpt/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent-synthesis.json",
+    "release/publications/gpt/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent-homily.json",
+    "release/public-alpha.json",
+    "PROJECT-WORK.md",
+  ]
+
+[[deliverables]]
 id = "claude-pc-s02-correction-2026-11-30"
 owner = "PROJECT-WORK.md"
 promise = "Correct the published Claude postconciliar Second Sunday of Advent, Year B documents for every reader-facing standing advisory and the shared data defects the maintainer approved, with independent review, and publish the correction to main before Sunday 6 December 2026."

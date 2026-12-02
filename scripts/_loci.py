@@ -380,6 +380,7 @@ class EditionReader(NamedTuple):
     addressing: str
     carried: dict
     chapters: frozenset
+    whole_runs: dict | None = None
 
 
 @functools.lru_cache(maxsize=1)
@@ -411,7 +412,7 @@ def edition_readers() -> tuple[EditionReader, ...]:
     The editions are `index-bible`'s register, read rather than restated, and
     each table is read through `_projection`, the one parser of it.
     """
-    from _projection import alias_rows, point  # noqa: PLC0415
+    from _projection import alias_rows, point, whole_runs, WHOLE_RANGE  # noqa: PLC0415
     from _psalms import addressing  # noqa: PLC0415
 
     register = _bible_register()
@@ -421,7 +422,10 @@ def edition_readers() -> tuple[EditionReader, ...]:
         if not edition["publishable"] or not artifacts.is_dir():
             continue
         carried: dict = {}
-        for row in alias_rows(artifacts.parent):
+        rows = alias_rows(artifacts.parent)
+        for row in rows:
+            if row.kind == WHOLE_RANGE:
+                continue
             cited = point(row.cited_locus, name)
             target = point(row.resolves_to, name) if row.resolves_to else None
             carried[tuple(cited)] = (None if target is None else tuple(target), row.note)
@@ -431,6 +435,7 @@ def edition_readers() -> tuple[EditionReader, ...]:
                 addressing=addressing(str(edition["numbering"]), str(edition["psalm_titles"])),
                 carried=carried,
                 chapters=frozenset((token, chapter) for token, chapter, _ in carried),
+                whole_runs=whole_runs(rows),
             )
         )
     return tuple(readers)
@@ -455,6 +460,24 @@ def placed(reader: EditionReader, token: str, loci: list[dict]) -> tuple[list[di
         chapter, first, last = locus["chapter"], locus.get("first"), locus.get("last")
         if (book, chapter) not in reader.chapters:
             moved.append(dict(locus))
+            continue
+        # Open selections in a chapter with an indivisible group must check
+        # every included point. Checking only the printed endpoint could pass
+        # through a neighboring refusal or stop inside the group.
+        if (first is None or last is None) and reader.whole_runs and any(
+                key[:2] == (book, chapter) for key in reader.whole_runs):
+            from _canon import CANONICAL_BIBLE
+
+            bounds = _edition_bible(CANONICAL_BIBLE).chapters.get((book, chapter))
+            if bounds is None:
+                return [], f"{book} {chapter}: canonical chapter extent is not recorded"
+            native, problem = placed(reader, token, [{
+                **locus, "first": bounds[0] if first is None else first,
+                "last": bounds[1] if last is None else last,
+            }])
+            if problem:
+                return [], problem
+            moved.extend(native)
             continue
         if first is None and last is None:
             if book == PSALMS_TOKEN:
@@ -505,8 +528,13 @@ def placed(reader: EditionReader, token: str, loci: list[dict]) -> tuple[list[di
                 "last": None if last is None else target[2],
             })
             continue
+        from _projection import cited_runs
+
         carriers: list[tuple] = []
-        for verse in range(int(first), int(last) + 1):
+        for verse, _end, group in cited_runs(reader.whole_runs or {}, book, chapter, int(first), int(last)):
+            if group:
+                carriers.extend(group)
+                continue
             target, note = carrier(verse)
             if target is None:
                 return [], f"{book} {chapter}:{verse} {NOT_CARRIED}: {note}"

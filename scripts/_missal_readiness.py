@@ -9,6 +9,7 @@ from __future__ import annotations
 
 from copy import deepcopy
 
+import _calendars
 from _missal_coverage import validate_summary
 
 SCHEMA = "triptych-daily-missal-readiness/v1"
@@ -144,7 +145,7 @@ def build_readiness(completeness: dict) -> dict:
 def render_text(report: dict) -> None:
     print(f"daily missal readiness: {report['status']}")
     for family in report["calendars"]:
-        print(f"{family['calendar']}: {family['status']}")
+        print(f"{_calendars.missal_name(family['calendar'])}: {family['status']}")
         inventory = family["source_inventory"]
         for scope in ("propers", "ordinary"):
             for row in inventory.get(scope, []):

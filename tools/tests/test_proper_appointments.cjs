@@ -353,6 +353,99 @@ test('shared semantic guard preserves distant valid groups and legacy unmapped b
   assert.throws(() => S.seatPropers(prepared.rows, unusable, null, prepared.selections),
     /one usable semantic Ordinary seat/);
 });
+test('an unavailable whole rite cannot inherit a body, scope or Ordinary frame from a later edition', () => {
+  const structure = foreignFixture(), mass = structure.masses[0], request = foreignRequest();
+  mass.propers = [];
+  mass.text_status = {scope: 'missal-formulary', state: 'unavailable'};
+  mass.ordinary_frame = {applicability: 'none', basis: 'Independent fixture for a non-Mass rite.'};
+  mass.recension = {text_from: edition};
+  structure.recension_coverage = {inheritance: {source_calendar: edition, basis: 'A different edition.'}};
+  const received = A.adaptPropersReading({request, structure});
+  const day = A.adaptDayReading({request: foreignRequest('day'), structure, derived: {...derived(), calendar: foreignEdition}});
+  for (const result of [received, day]) {
+    assert.equal(result.formularyGap.kind, 'formulary-text');
+    assert.ok(!result.partialReading);
+    assert.deepEqual(result.events, []);
+  }
+});
+
+test('an edition-owned inheritance record permits consultation of independent rows only', () => {
+  const structure = foreignFixture(), mass = structure.masses[0];
+  structure.recension_coverage = {inheritance: {source_calendar: edition, basis: 'Synthetic inheritance record.'}};
+  mass.recension = {text_from: edition};
+  const marked = mass.propers[0];
+  const gospel = sourceRow('Gospel'), other = sourceRow('Gospel (alternative)');
+  [gospel, other].forEach((row, i) => { row.ordinary_disposition = {
+    kind: 'alternative', group: 'gospel', option: i ? 'other' : 'primary', basis: 'Exclusive source group.'
+  }; });
+  mass.propers = [sourceRow('Introit'), marked, gospel, other, sourceRow('Communion')];
+  const before = JSON.stringify(structure), wanted = foreignRequest(), day = foreignRequest('day');
+  const received = A.adaptPropersReading({request: wanted, structure});
+  const dated = A.adaptDayReading({request: day, structure, derived: {...derived(), calendar: foreignEdition}});
+  const ids = ['001','002','003','004','005'].map(id => 'proper/' + foreignEdition + '/' + massKey + '/' + id);
+  const group = 'proper-choice/' + foreignEdition + '/' + massKey + '/main/gospel';
+  assert.deepEqual(received.partialReading, dated.partialReading);
+  assert.equal(dated.resolved.standing, 'said');
+  assert.deepEqual(received.partialReading.withheld, [{id: ids[1], label: 'Gradual',
+    basis: marked.appointment_applicability.basis, beforeEventId: group}]);
+  assert.deepEqual(received.events.map(e => e.id), [ids[0], group, ids[4]]);
+  assert.ok(received.events.every(event => event.sourceHooks.some(hook =>
+    hook.kind === 'recension-text-source' && hook.id === edition)));
+  assert.equal(received.coverage[0].completeness, 'partial');
+  assert.equal(received.events[1].selection.state, 'required');
+  assert.deepEqual(received.events[1].options.flatMap(o => o.events.map(e => e.id)).sort(), ids.slice(2,4));
+  const chosen = A.adaptPropersReading({request: {...wanted, properChoices: {[group]: 'other'}}, structure});
+  assert.equal(chosen.events[1].selection.option, 'other');
+  assert.throws(() => A.adaptPropersReading({request: {...wanted, semanticLocation:{eventId:ids[1]}}, structure}), /absent/);
+  assert.equal(A.adaptPropersReading({request: {...wanted, semanticLocation:{eventId:ids[0]}}, structure}).events.length, 3);
+  assert.throws(() => A.adaptPropersReading({request: {...wanted, semanticLocation:{eventId:'territory/foreign/' + ids[0]}}, structure}), /absent/);
+  assert.throws(() => A.adaptPropers({request:wanted, structure}), /unsupported foreign-source/);
+  assert.equal(JSON.stringify(structure), before);
+  const bad = copy(structure);
+  bad.masses[0].propers[4].appointment_applicability = {...marked.appointment_applicability, target_edition: edition};
+  assert.throws(() => A.adaptPropersReading({request:wanted,structure:bad}), /exact unresolved foreign editions/);
+  for (const edit of [
+    source => { delete source.masses[0].recension; },
+    source => { source.recension_coverage.inheritance.source_calendar = 'another-edition'; },
+    source => { source.masses[0].propers[2].appointment_applicability = marked.appointment_applicability; },
+  ]) {
+    const changed = copy(structure); edit(changed);
+    const refused = A.adaptPropersReading({request:wanted, structure:changed});
+    assert.deepEqual(refused.events, []);
+    assert.equal(refused.formularyGap.kind, 'source-applicability');
+  }
+});
+
+test('an earlier-edition referral keeps its actual Common and the separate inherited wording witness', () => {
+  const structure = foreignFixture(), mass = structure.masses[0], request = foreignRequest();
+  structure.recension_coverage = {inheritance: {source_calendar: edition, basis: 'Source of inherited material.'}};
+  mass.recension = {calendar: foreignEdition, stated: true, text_from: '', basis: 'Earlier missal refers to the second Common.'};
+  mass.takes_from = {mass: 'second-common', citation: 'Earlier missal, p. 90.'};
+  const row = mass.propers[0];
+  row.taken_from = {mass: 'first-common', proper: row.name, form: '', citation: 'Later missal cross-reference.'};
+  const introit = sourceRow('Introit');
+  mass.propers.unshift({...introit, taken_from: {mass: 'second-common', proper: 'Introit', form: '', citation: mass.takes_from.citation}});
+  structure.masses.push({key: 'second-common', name: 'Second Common', kind: 'common',
+    recension: {text_from: edition}, propers: [introit, copy(row)]});
+  const received = A.adaptPropersReading({request, structure});
+  assert.equal(received.partialReading.referral.mass, 'second-common');
+  assert.equal(received.partialReading.referral.citation, mass.takes_from.citation);
+  assert.equal(received.partialReading.sourceEdition, edition);
+  assert.deepEqual(received.events.map(event => event.editionSlotLabel), ['Introit']);
+  assert.throws(() => A.adaptPropers({request,structure}), /unsupported foreign-source/);
+  for (const alter of [
+    source => { source.masses[0].takes_from.mass = 'first-common'; },
+    source => { source.masses[0].propers[1].taken_from.citation = 'Different printed referral'; },
+    source => { source.masses[1].propers[0].text = 'Different wording'; },
+    source => { delete source.masses[1].recension.text_from; },
+  ]) {
+    const changed = copy(structure); alter(changed);
+    const gap = A.adaptPropersReading({request,structure:changed});
+    assert.equal(gap.formularyGap.kind, 'source-applicability');
+    assert.deepEqual(gap.events, []);
+  }
+});
+
 test('derived foreign applicability blocks execution without changing held wording or body state', () => {
   const structure = foreignFixture(); const rows = structure.masses[0].propers;
   const before = JSON.stringify(structure);
@@ -366,6 +459,22 @@ test('derived foreign applicability blocks execution without changing held wordi
   assert.throws(() => A.adaptPropers({request: foreignRequest(), structure}), /unsupported foreign-source Proper applicability/);
   const d = {...derived(), calendar: foreignEdition}; const req = foreignRequest('day');
   assert.throws(() => A.adaptDay({request: req, derived: d, structure}), /unsupported foreign-source Proper applicability/);
+  const page = A.adaptDayReading({request: req, derived: d, structure});
+  assert.deepEqual(page.events, []);
+  assert.equal(page.resolved.formulary, structure.masses[0].key);
+  assert.equal(page.formularyGap.kind, 'source-applicability');
+  assert.equal(page.formularyGap.source.basis, rows.find(row => row.appointment_applicability).appointment_applicability.basis);
+  assert.equal(page.coverage[0].state, 'unsupported');
+  const lookup = A.adaptPropersReading({request: foreignRequest(), structure});
+  assert.equal(lookup.resolved.formulary, page.resolved.formulary);
+  assert.deepEqual(lookup.events, []);
+  assert.deepEqual(lookup.formularyGap, page.formularyGap);
+  assert.deepEqual(lookup.coverage, page.coverage);
+  const semanticLocation = {eventId: 'proper/' + foreignEdition + '/' + page.resolved.formulary + '/001'};
+  assert.throws(() => A.adaptDayReading({request: {...req, semanticLocation}, derived: d, structure}),
+    /unsupported foreign-source Proper applicability/);
+  assert.throws(() => A.adaptPropersReading({request: {...foreignRequest(), semanticLocation}, structure}),
+    /unsupported foreign-source Proper applicability/);
   const payload = payloadFor(structure, req); payload.days[0].calendar = foreignEdition;
   assert.throws(() => A.adaptCli({request: req, derived: d, structure, payload}), /unsupported foreign-source Proper applicability/);
   assert.equal(JSON.stringify(structure), before);
@@ -388,7 +497,10 @@ test('foreign applicability marker has closed enums, exact edition context and s
     mutations.push((p) => { delete p.appointment_applicability[field]; });
   }
   for (const mutate of mutations) {
-    const rows = foreignFixture().masses[0].propers; mutate(rows[0]);
+    const structure = foreignFixture();
+    const rows = structure.masses[0].propers; mutate(rows[0]);
+    assert.throws(() => A.adaptPropersReading({request: foreignRequest(), structure}),
+      /appointment_applicability must retain exact unresolved foreign editions and source basis/);
     assert.throws(() => S.prepareProperAppointments(rows, {calendar: foreignEdition, entrance: 'propers'}),
       /appointment_applicability must retain exact unresolved foreign editions and source basis/);
   }
