@@ -177,6 +177,344 @@ class ColdReviewIntegrationTests(unittest.IsolatedAsyncioTestCase):
 
         await _settle(app, pilot)
 
+    async def test_all_souls_forms_appear_once_and_selected_form_follows_into_browse(self) -> None:
+        from textual.widgets import OptionList
+        from lectern.app import TriptychApp
+        from lectern.snapshot import _text
+
+        app = TriptychApp(start="propers", intent={"calendar": "postconciliar",
+                          "mass": "commemoration-all-faithful-departed-all-souls"})
+        async with app.run_test(size=(80, 24)) as pilot:
+            await self.settle(app, pilot)
+            self.assertIn("Choose a Mass form  [s]", _text(app, styles=False))
+            await pilot.press("s")
+            self.assertEqual([label for _, label in app.screen.options],
+                             ["First formulary", "Second formulary", "Third formulary"])
+            self.assertIsNone(app.screen.query_one(OptionList).highlighted)
+            await pilot.press("home", "down", "enter")
+            await self.settle(app, pilot)
+            self.assertIn("Second formulary  [s] change form", _text(app, styles=False))
+            await pilot.press("s")
+            self.assertEqual([label for _, label in app.screen.options],
+                             ["First formulary", "Second formulary (selected)", "Third formulary"])
+            await pilot.press("escape", "f")
+            await self.settle(app, pilot)
+            listing = app.query_one("#propers-list", OptionList)
+            self.assertIn("Second formulary", str(listing.highlighted_option.prompt))
+
+    async def test_christmas_form_change_discards_only_the_previous_forms_proper_choice(self) -> None:
+        from textual.widgets import OptionList
+        from lectern.app import TriptychApp
+        from lectern.snapshot import _text
+
+        app = TriptychApp(start="day", intent={"calendar": "postconciliar", "date": "2026-12-25",
+                          "ordinary": True, "variants": {"eucharistic-prayer": "ep-ii"}})
+        async with app.run_test(size=(80, 24)) as pilot:
+            await self.settle(app, pilot)
+            day = app.current()
+            self.assertIn("The Nativity of the Lord", _text(app, styles=False))
+            self.assertNotIn("Takes the Mass of", _text(app, styles=False))
+
+            async def select(kind, candidate):
+                await pilot.press("s")
+                options = app.screen.query_one(OptionList)
+                index = next(i for i, (value, _) in enumerate(app.screen.options)
+                             if value and value[2:4] == (kind, candidate))
+                options.highlighted = options.get_option_index(str(index))
+                await pilot.press("enter")
+                await self.settle(app, pilot)
+
+            await select("proper-form", "night")
+            self.assertIn("Mass during the Night  [s] change form", _text(app, styles=False))
+            antiphon = next(e for e in day.source_rows()[0]["events"] if e.get("kind") == "proper-choice")
+            await select("proper-choice", (antiphon["id"], antiphon["options"][0]["id"]))
+            self.assertIn(antiphon["id"], day.selection()["properChoices"])
+            await select("proper-form", "day")
+            row, = day.source_rows()
+            self.assertEqual(row["resolved"]["form"], "day")
+            self.assertTrue(row["events"])
+            self.assertNotIn("properChoices", day.selection())
+            self.assertEqual(day.selection()["variants"], {"eucharistic-prayer": "ep-ii"})
+            self.assertIn("Mass during the Day  [s] change form", _text(app, styles=False))
+
+    async def test_finding_of_the_cross_retains_the_additional_rogation_and_returns_to_the_feast(self) -> None:
+        from textual.widgets import OptionList
+        from lectern.app import TriptychApp
+        from lectern.snapshot import _text
+
+        app = TriptychApp(start="day", intent={"calendar": "roman-pre-1955", "date": "2027-05-03",
+                                               "orations": "en"})
+        async with app.run_test(size=(80, 24)) as pilot:
+            await self.settle(app, pilot)
+            day = app.current()
+            row, = day.source_rows()
+            row_on_calendar = row["resolved"]
+            self.assertEqual(row_on_calendar["formulary"], "invention-holy-cross")
+            self.assertEqual(row["resolved"]["standing"], "said")
+            proper = next(event for event in row["events"] if event.get("slot") == "Collect")
+            self.assertIn("in the remarkable finding of the saving cross", " ".join(
+                run["text"] for block in proper["blocks"] for run in block["runs"]))
+            await pilot.press("s")
+            index = next(i for i, (_, label) in enumerate(app.screen.options)
+                         if "Rogation" in label and "additional" in label)
+            app.screen.query_one(OptionList).highlighted = index
+            await pilot.press("enter")
+            await self.settle(app, pilot)
+            row, = day.source_rows()
+            self.assertEqual(row["resolved"]["standing"], "additional")
+            self.assertEqual(row["resolved"]["formulary"], "rogation-mass")
+            self.assertIn("Epistle", [event["slot"] for event in row["events"]])
+            self.assertIn("Gospel", [event["slot"] for event in row["events"]])
+            self.assertIn("Additional Mass", _text(app, styles=False))
+            await pilot.press("s")
+            listing = app.screen.query_one(OptionList)
+            index = next(i for i, (_, label) in enumerate(app.screen.options)
+                         if label == "Return to the calendar appointment")
+            listing.highlighted = listing.get_option_index(str(index))
+            await pilot.press("enter")
+            await self.settle(app, pilot)
+            self.assertEqual(day.source_rows()[0]["resolved"], row_on_calendar)
+
+    async def test_palm_sunday_opens_the_blessing_and_returns_to_the_same_dated_mass(self) -> None:
+        from lectern.app import TriptychApp
+
+        app = TriptychApp(start="day", intent={"calendar": "roman-pre-1955", "date": "2027-03-21"})
+        async with app.run_test(size=(100, 28)) as pilot:
+            await self.settle(app, pilot)
+            day = app.current()
+            initial, = day.source_rows()
+            self.assertEqual(initial["resolved"]["formulary"], "palm-sunday")
+            self.assertEqual(initial["precedingService"]["mass"], "blessing-of-palms")
+            self.assertNotIn("blessing-of-palms", [offer["key"] for offer in initial["branch"]["readable"]])
+            self.assertIn("Open the preceding Blessing and Procession of Palms", app.query_one("#day-text-a").content.plain)
+            await pilot.press("P")
+            await self.settle(app, pilot)
+            self.assertEqual(app.current().view["key"], "blessing-of-palms")
+            self.assertEqual(len(app.current().view["events"]), 2)
+            self.assertTrue(app.current().return_from_day)
+            await pilot.press("1")
+            await self.settle(app, pilot)
+            self.assertIs(app.current(), day)
+            self.assertEqual(day.date.isoformat(), "2027-03-21")
+            self.assertEqual(day.source_rows()[0]["resolved"]["formulary"], "palm-sunday")
+
+    async def test_earlier_dated_referral_names_the_common_and_keeps_its_disputed_appointments_in_study(self) -> None:
+        from lectern.app import TriptychApp
+
+        key = "comm-s-hygini-papae-martyris"
+        app = TriptychApp(start="day", intent={"calendar": "roman-pre-1955", "date": "2027-01-11", "mass": key})
+        async with app.run_test(size=(100, 28)) as pilot:
+            await self.settle(app, pilot)
+            row, = app.current().source_rows()
+            self.assertEqual(row["resolved"]["standing"], "commemorated")
+            partial = row["partialReading"]
+            self.assertEqual(partial["kind"], "related-edition-propers")
+            self.assertEqual(partial["sourceEdition"], "roman-1962")
+            self.assertEqual(partial["referral"]["mass"], "commune-unius-martyris-1")
+            self.assertIn(partial["referral"]["name"], partial["description"])
+            ids = {event["id"] for event in row["events"]}
+            self.assertTrue(ids)
+            self.assertTrue(partial["withheld"])
+            self.assertTrue(all(position["id"] not in ids for position in partial["withheld"]))
+            await pilot.press("d")
+            await self.settle(app, pilot)
+            self.assertIn(partial["withheld"][0]["basis"], app.screen.body.plain)
+            self.assertIn(partial["referral"]["citation"], app.screen.body.plain)
+
+    async def test_related_latin_readings_open_the_exact_donor_or_historical_passage(self) -> None:
+        from textual.widgets import OptionList
+        from lectern.app import TriptychApp
+
+        async def choose(app, pilot, predicate):
+            index = next(i for i, (value, label) in enumerate(app.screen.options) if predicate(value, str(label)))
+            listing = app.screen.query_one(OptionList)
+            listing.highlighted = listing.get_option_index(str(index))
+            await pilot.press("enter")
+            await self.settle(app, pilot)
+
+        samples = [("exaltatione-s-crucis", "Communion", "proper/roman-1962/exaltatione-s-crucis/009"),
+                   ("commune-confessoris-pontificis-1", "Alleluia (Tempore paschali)",
+                    "proper-choice/roman-1962/commune-confessoris-pontificis-1/main/confessoris-pontificis-1-post-epistle"),
+                   ("lent-3-thursday", "Introit", None)]
+        for key, role, location in samples:
+            with self.subTest(key=key):
+                app = TriptychApp(start="propers", intent={"calendar": "roman-pre-1955", "mass": key, "orations": "la"})
+                async with app.run_test(size=(100, 28)) as pilot:
+                    await self.settle(app, pilot)
+                    initial = app.current().view
+                    if location and location.startswith("proper-choice"):
+                        self.assertTrue(any(row["label"] == role and row.get("sourceComparison")
+                                            for row in initial["partialReading"]["withheld"]))
+                    if not location:
+                        witness = next(link for link in initial["missalWitnessLinks"] if link.get("passage_id"))
+                        await pilot.press("ctrl+o")
+                        await self.settle(app, pilot)
+                        if app.screen.__class__.__name__ == "Pick":
+                            await choose(app, pilot, lambda _value, label: witness["locus"] in label)
+                        self.assertEqual(app.screen.url, witness["url"])
+                        await pilot.press("escape")
+                    await pilot.press(",")
+                    await choose(app, pilot, lambda value, label: value == "related_readings")
+                    if app.screen.__class__.__name__ == "Pick":
+                        await choose(app, pilot, lambda _value, label: label.startswith(role + " · ") and
+                                     ("related Latin text" if location else "historical text") in label)
+                    if location:
+                        view = app.current().view
+                        self.assertEqual(view["calendar"], "roman-1962")
+                        self.assertEqual(view["state"]["orations"], "la")
+                        event = next(e for e in view["events"] if e["id"] == location)
+                        if location.startswith("proper-choice"):
+                            self.assertEqual(event["selection"]["option"], "paschal")
+                        else:
+                            self.assertEqual(event["slot"], role)
+                    else:
+                        self.assertEqual(app.current().surface_id(), "sources")
+                        self.assertIn("lent", str(app.current().passage).lower())
+                        self.assertIn("mame", str(app.current().passage).lower())
+
+    async def test_ordinary_picker_follows_each_territory_and_requires_a_mass_ordinary(self) -> None:
+        from textual.widgets import OptionList
+        from lectern.app import TriptychApp
+
+        app = TriptychApp(start="day", intent={"calendar": "postconciliar", "date": "2027-05-30",
+                          "ordinary": True, "variants": {"penitential-act": "pa-ii"}})
+        async with app.run_test(size=(120, 36)) as pilot:
+            await self.settle(app, pilot)
+            day = app.current()
+            await pilot.press("s")
+            offers = [(index, value[1], label) for index, (value, label) in enumerate(app.screen.options)
+                      if value and value[2:4] == ("ordinary-variant", ("eucharistic-prayer", "ep-iv"))]
+            self.assertEqual([(territory, label) for _, territory, label in offers], [
+                ("corpus-christi-thursday", "IV"),
+                ("corpus-christi-transferred-to-sunday", "IV — applicability unresolved"),
+            ])
+            listing = app.screen.query_one(OptionList)
+            listing.highlighted = listing.get_option_index(str(offers[0][0]))
+            await pilot.press("enter")
+            await self.settle(app, pilot)
+            row, = day.source_rows()
+            self.assertEqual(row["option"], "corpus-christi-thursday")
+            self.assertIn("ordinary-element/prex-eucharistica/prex-eucharistica-iv",
+                          [event["id"] for event in row["events"]])
+            self.assertEqual(day.selection()["variants"]["penitential-act"], "pa-ii")
+
+            day.go(dt.date(2027, 3, 26))
+            await self.settle(app, pilot)
+            options, _, _ = day.offers("postconciliar")
+            self.assertFalse(any(value and value[2] == "ordinary-variant" for value, _ in options))
+
+            # The Paschal dismissal has already been appointed.
+            day.go(dt.date(2027, 5, 16))
+            await self.settle(app, pilot)
+            options, _, _ = day.offers("postconciliar")
+            offered = {value[3][0] for value, _ in options if value and value[2] == "ordinary-variant"}
+            self.assertIn("eucharistic-prayer", offered)
+            self.assertNotIn("dismissal-form", offered)
+
+    async def test_earlier_priest_dismissal_shows_the_appointed_witness_turn(self) -> None:
+        from textual.widgets import OptionList
+        from lectern.app import TriptychApp
+        from lectern.snapshot import _text
+
+        appointments = [
+            ("day", "2027-01-04", "octave-holy-innocents", "latin-and-selected",
+             "Go, you are dismissed.", "Ite missa est.", "Let us bless the Lord."),
+            ("day", "2027-01-05", "vigil-epiphany", "selected",
+             "Go, you are dismissed.", None, "Let us bless the Lord."),
+            ("propers", None, "rogation-mass", "latin-and-selected",
+             "Let us bless the Lord.", "Benedicamus Domino.", "Go, you are dismissed."),
+        ]
+        for entrance, date, mass, display, english, latin, other in appointments:
+            with self.subTest(entrance=entrance, mass=mass):
+                intent = {"calendar": "roman-pre-1955", "mass": mass, "ordinary": True,
+                          "orations": "en", "ordinaryLang": "en", "textDisplay": display}
+                if date:
+                    intent["date"] = date
+                app = TriptychApp(start=entrance, intent=intent)
+                async with app.run_test(size=(120, 42)) as pilot:
+                    await self.settle(app, pilot)
+                    row, = app.current().source_rows()
+                    dismissal = next(e for e in row["events"] if e["id"].endswith("/dominus-vobiscum-ite-missa-est"))
+                    rendered = " ".join(run["text"] for block in dismissal["blocks"] for run in block["runs"])
+                    self.assertIn(english, dismissal["text"]["text"])
+                    self.assertIn(english, rendered)
+                    self.assertNotIn(other, rendered)
+                    self.assertNotIn("(or)", rendered)
+                    if latin:
+                        self.assertIn(latin, rendered)
+                        self.assertNotIn("(vel)", rendered)
+                    await pilot.press("i")
+                    index = next(i for i, (key, _) in enumerate(app.screen.options) if key.endswith(dismissal["id"]))
+                    app.screen.query_one(OptionList).highlighted = index
+                    await pilot.press("enter")
+                    await self.settle(app, pilot)
+                    self.assertIn(english, _text(app, styles=False))
+
+    async def test_dismissal_opens_the_selected_language_source_in_each_reader(self) -> None:
+        from lectern.app import TriptychApp
+        from lectern.dialogs import MissalSource
+        from textual.widgets import OptionList
+
+        for entrance in ("day", "propers"):
+            for option, element in (("dismissal-gospel", "dimissio-evangelium"),
+                                    ("dismissal-glorifying", "dimissio-glorificando")):
+                for language, suffix in (("en", "#dismissal"), ("la", "#page=12")):
+                    with self.subTest(entrance=entrance, option=option, language=language):
+                        target = {"date": "2027-11-28"} if entrance == "day" else {"mass": "advent-1", "cycle": "B"}
+                        app = TriptychApp(start=entrance, intent=target | {
+                            "calendar": "postconciliar", "ordinary": True, "ordinaryLang": language,
+                            "textDisplay": "selected", "variants": {"dismissal-form": option}})
+                        async with app.run_test(size=(80, 30)) as pilot:
+                            await self.settle(app, pilot)
+                            surface = app.current()
+                            row, = surface.source_rows()
+                            event = next(e for e in row["events"] if e["id"].endswith("/" + element))
+                            links = {run["href"] for block in event["blocks"] for run in block["runs"]
+                                     if run.get("href") and "published-prayer-link" in run.get("classes", [])}
+                            self.assertEqual(len(links), 1)
+                            link, = links
+                            self.assertTrue(link.endswith(suffix), link)
+                            await pilot.press("i")
+                            index = next(i for i, (key, _) in enumerate(app.screen.options) if key.endswith(event["id"]))
+                            app.screen.query_one(OptionList).highlighted = index
+                            await pilot.press("enter")
+                            await self.settle(app, pilot)
+                            await pilot.press("ctrl+o")
+                            await self.settle(app, pilot)
+                            self.assertIsInstance(app.screen, MissalSource)
+                            self.assertEqual(app.screen.url, link)
+
+    async def test_partial_rite_reads_its_scripture_and_shares_the_exact_formulary(self) -> None:
+        from lectern import bridge
+        from lectern.app import TriptychApp
+        from lectern.snapshot import _text
+
+        mass = "mass-of-the-lords-supper"
+        calendar = "roman-pre-1955"
+        app = TriptychApp(start="propers", intent={"calendar": calendar, "mass": mass})
+        async with app.run_test(size=(100, 28)) as pilot:
+            await self.settle(app, pilot)
+            view = app.current().view
+            partial = view["partialReading"]
+            self.assertEqual(partial["kind"], "rite-scripture")
+            self.assertEqual([event["slot"] for event in view["events"]], ["Epistle", "Gospel"])
+            self.assertTrue(all(event["selected"]["kind"] == "scripture" for event in view["events"]))
+            self.assertIn("Scripture from this rite", _text(app, styles=False))
+            content = app.query_one("#propers-text").content
+            basis = partial["basis"]
+            self.assertNotIn(basis, content.plain)
+            opening = next(link for link in view["missalWitnessLinks"] if link.get("rite_opening"))
+            self.assertIn(opening["locus"], content.plain)
+            self.assertTrue(any(opening["url"] in str(span.style) for span in content.spans))
+            await pilot.press("d")
+            await self.settle(app, pilot)
+            self.assertIn(basis, app.screen.body.plain)
+            for link in view["missalWitnessLinks"]:
+                self.assertIn(link["locus"], app.screen.body.plain)
+            route = bridge.call("liturgy", "readerUrl", "propers", calendar, mass, {}, None)
+            intent = bridge.call("liturgy", "openReaderLink", route, "propers")["intent"]
+            self.assertEqual((intent["calendar"], intent["mass"]), (calendar, mass))
+
     async def test_60x16_day_shows_title_and_opening_liturgical_text_above_fold(self) -> None:
         from lectern.app import TriptychApp
         from lectern.snapshot import _text
@@ -203,6 +541,8 @@ class ColdReviewIntegrationTests(unittest.IsolatedAsyncioTestCase):
         async with app.run_test(size=(140, 40)) as pilot:
             await self.settle(app, pilot)
             drawn = _text(app, styles=False)
+            self.assertEqual(app.current().reading_panel().scroll_y, 0)
+            self.assertIn("Sunday 24 May 2026", drawn)
             self.assertIn("│", drawn)
             self.assertIn("Latin", drawn)
             self.assertIn("English", drawn)

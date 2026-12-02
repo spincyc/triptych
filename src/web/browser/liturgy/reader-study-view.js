@@ -227,6 +227,7 @@
         typeof prefix !== 'string') {
       fail('a source-rendered DocumentFragment, Contents, and location prefix are required');
     }
+    fragment.querySelectorAll('.witness-readings').forEach(function (note) { note.open = true; });
     const byId = new Map();
     contents.forEach(function (row) {
       if (!row || !nonempty(row.id) || !row.element || byId.has(row.id)) {

@@ -25,6 +25,9 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 from _calendars import (
     APPOINTED_ACROSS,
     COMMON_SETS,
+    DEPARTURE_OVERLAYS,
+    OVERLAY_FIELDS,
+    RECENSION,
     ORDINARY_DISPOSITION,
     REFERENCE_EXCLUDES,
     REFERENCE_FIELDS,
@@ -39,6 +42,7 @@ from _calendars import (
     designated_identity,
     load_document,
     mass_index,
+    preceding_services,
     partition,
     proper_family,
     read_yaml,
@@ -323,6 +327,7 @@ MASS_FIELDS = frozenset(
         "notes",
         "ordinary_frame",
         "ordinary_appointments",
+        "preceding_service",
         "propers",
         PROPER_SOURCE_PATHS,
         "rank",
@@ -1100,9 +1105,12 @@ def check_proper(
         return
     if "consultation_page" in proper:
         page = proper["consultation_page"]
-        if (type(page) is not int or page < 1 or proper.get("source") != "composed"
+        scripture_lesson = (calendar == "roman-pre-1955" and name == "Lesson"
+                            and proper.get("source") == "scripture" and bool(proper.get("verses")))
+        if (type(page) is not int or page < 1 or not (proper.get("source") == "composed" or scripture_lesson)
                 or not isinstance(proper.get("notes"), str) or not proper["notes"].strip()):
-            problems.append(f"{where}: prayer consultation needs a positive facsimile page and a source note")
+            problems.append(f"{where}: consultation needs a composed prayer or a cited historical Lesson, "
+                            "a positive facsimile page and a source note")
     unknown = field_names(set(proper) - PROPER_FIELDS)
     if unknown:
         problems.append(
@@ -2798,9 +2806,41 @@ def check_file(path: Path, problems: list[str]) -> dict[str, int]:
     # identity and `restated_identity` holds every companion to it, so a rule
     # keyed on which calendar this is reads the same string every other rule does.
     calendar = str(document.get("calendar") or "")
+    # A recension owns the shape of its departures. Their references land in
+    # the effective calendar, which includes the Commons retained from its base.
+    effective = document
+    if document.get("text_from"):
+        try:
+            effective = load_document(path.parent.parent, calendar)
+        except (ValueError, OSError) as error:
+            problems.append(f"{path}: cannot resolve effective calendar: {error}")
+    replacements = document.get("replaced_chant_groups", [])
+    if isinstance(replacements, list):
+        for i, replacement in enumerate(replacements):
+            if isinstance(replacement, dict):
+                check_proper(f"{path}/replaced_chant_groups[{i}]", replacement.get("proper"), problems,
+                             calendar=calendar)
+    effective_masses = mass_index(effective)
+    try:
+        preceding_services(effective_masses, calendar)
+    except ValueError as error:
+        problems.append(f"{path}: {error}")
     for index, (section_kind, entry) in enumerate(masses):
         scoped: list[str] = []
-        key = check_entry(entry, index, scoped, section_kind, calendar)
+        checked = entry
+        if document.get("text_from") and entry.get("departure") in (*DEPARTURE_OVERLAYS, "unrecorded"):
+            # Moves and renamings contain only the changed identity. The
+            # retained formulary satisfies the body and placement requirements.
+            # Reject any local body the projection would otherwise ignore.
+            allowed = {*OVERLAY_FIELDS, "departure", "act", "also", "basis", "registry", "kind"}
+            ignored = field_names(set(entry) - allowed)
+            if ignored:
+                scoped.append(f"{entry.get('key')}: {entry['departure']} departure cannot carry "
+                              f"unapplied field(s) {', '.join(ignored)}")
+            inherited = effective_masses.get(entry["key"], {}) if isinstance(entry.get("key"), str) else {}
+            checked = {**inherited, **entry}
+            checked.pop(RECENSION, None)
+        key = check_entry(checked, index, scoped, section_kind, calendar)
         problems.extend(f"{path}: {problem}" for problem in scoped)
         if key:
             keys.append(key)
@@ -2818,7 +2858,7 @@ def check_file(path: Path, problems: list[str]) -> dict[str, int]:
             f"{path}: duplicate registry IDs: {', '.join(duplicate_registries)}"
         )
     problems.extend(
-        f"{path}: {problem}" for problem in common_reference_problems(masses, document=document)
+        f"{path}: {problem}" for problem in common_reference_problems(iter_masses(effective), document=effective)
     )
     # Shape is not landing. `check_entry` proves a reference is well formed;
     # only resolving it proves the mass, form and proper it names exist and
@@ -2826,7 +2866,7 @@ def check_file(path: Path, problems: list[str]) -> dict[str, int]:
     # read that from `resolve_propers`, so neither can drift from the other.
     for _, entry in masses:
         try:
-            _, trouble = resolve_propers(document, entry)
+            _, trouble = resolve_propers(effective, effective_masses.get(entry.get("key"), entry))
         except (AttributeError, KeyError, TypeError, ValueError) as error:
             problems.append(
                 f"{path}: mass {entry.get('key', '<unnamed>')}: cannot resolve "
@@ -3749,10 +3789,21 @@ def overlay_problems(paths: list[Path]) -> tuple[list[str], list[dict]]:
             history = act_history()
         source_rows: dict[str, dict] = {}
         source_alias_rows: dict[str, dict] = {}
-        source_payload = document.get("sources") or []
-        if not isinstance(source_payload, list):
-            problems.append(f"{sidecar}: sources must be an array of tables")
-            source_payload = []
+        study_tool = sibling("mass-propers")
+        try:
+            owners = study_tool.translation_ledger_calendars(path.parent.name, path.parent.parent)
+            inherited = [tomllib.loads((root / f"{owner}{OVERLAY_SUFFIX}").read_text(encoding="utf-8"))
+                         for owner in owners if owner != path.parent.name]
+        except (ValueError, OSError) as error:
+            problems.append(f"{sidecar}: cannot load inherited translation sources: {error}")
+            inherited = []
+        source_payload = []
+        for ledger in [*inherited, document]:
+            rows = ledger.get("sources") or []
+            if not isinstance(rows, list):
+                problems.append(f"{sidecar}: sources must be an array of tables")
+            else:
+                source_payload.extend(rows)
         for index, row in enumerate(source_payload):
             if not isinstance(row, dict):
                 problems.append(f"{sidecar}: sources[{index}] is not a table")
@@ -3818,7 +3869,6 @@ def overlay_problems(paths: list[Path]) -> tuple[list[str], list[dict]]:
         disagree: list[str] = []
         active_targets: set[tuple[object, ...]] = set()
         active_entries: list[tuple[str, dict]] = []
-        study_tool = sibling("mass-propers")
         study_context = None
         entry_payload = document.get("entries") or []
         if not isinstance(entry_payload, list):

@@ -1,0 +1,42 @@
+[document]
+type = "proper-study-v1"
+title = "Third Sunday of Advent"
+running-head = "Third Sunday of Advent"
+
+[document.main]
+pdftitle = "Third Sunday of Advent: The Lord Who Stands Among You"
+pdfsubject = "The Mass of Gaudete Sunday in the 1962 Roman Missal, 13 December 2026"
+subtitle = "The Lord Who Stands Among You"
+source-line = "1962 Roman Missal · Expansive study"
+occasion-line = "13 December 2026 · First-class Sunday"
+body = [
+  { component = "opening" },
+  { component = "appointed-text" },
+  { component = "commentary" },
+  { component = "joy" },
+  { component = "voice" },
+  { component = "comparison" },
+]
+apparatus = [{ component = "study-apparatus" }]
+
+[document.synthesis]
+pdftitle = "Third Sunday of Advent: One Stands Among You"
+pdfsubject = "A concise study of Gaudete Sunday in the 1962 Roman Missal, 13 December 2026"
+subtitle = "One Stands Among You"
+source-line = "1962 Roman Missal · Concise study"
+occasion-line = "13 December 2026 · First-class Sunday"
+opening = [{ component = "concise-inventory" }, { component = "concise-overview" }]
+body = [
+  { component = "concise-themes" },
+  { component = "concise-commentary" },
+  { component = "concise-apparatus" },
+]
+
+[document.homily]
+pdftitle = "Third Sunday of Advent: Drawing Near to the Judge"
+pdfsubject = "A homily for an adult parish assembly at the 1962 Mass on 13 December 2026"
+subtitle = "Drawing Near to the Judge"
+source-line = "1962 Roman Missal · Homily"
+occasion-line = "13 December 2026 · Adult parish assembly"
+homily = [{ component = "homily-body" }]
+apparatus = [{ component = "homily-apparatus" }]

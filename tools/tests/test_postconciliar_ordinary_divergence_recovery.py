@@ -10,6 +10,7 @@ import unittest
 import sys
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from _product_data import browser_data_root
+from _artifact_store import resolve
 
 ROOT = Path(__file__).resolve().parents[2]
 PUS = (
@@ -45,7 +46,7 @@ class PostconciliarOrdinaryDivergenceRecoveryTests(unittest.TestCase):
             with self.subTest(leaf=leaf):
                 artifact_dir = PUS / "artifacts" / f"ia-bookreader-leaf-{leaf}-{suffix}"
                 artifact = load_toml(artifact_dir / "artifact.toml")
-                image = artifact_dir / f"page-{leaf}.jpg"
+                image = resolve(ROOT, (artifact_dir / f"page-{leaf}.jpg").relative_to(ROOT))
                 passage = load_toml(PUS / "passages" / f"ordo-missae-leaf-{leaf}.toml")
 
                 self.assertEqual(hashlib.sha256(image.read_bytes()).hexdigest(), digest)
@@ -110,20 +111,20 @@ class PostconciliarOrdinaryDivergenceRecoveryTests(unittest.TestCase):
         pax, invitation = communion["elements"][pax_index : pax_index + 2]
         self.assertEqual(pax["missal_number"], "n. 127")
         self.assertEqual(pax["latin"]["relation"], "antecedent")
-        self.assertEqual(pax["latin"]["collation"], "uncollated")
-        self.assertIn("does not establish Et cum spiritu tuo", pax["latin"]["note"])
+        self.assertEqual(pax["latin"]["collation"], "collated")
+        self.assertIn("word-exact across both Priest versicle and People response", pax["latin"]["note"])
         self.assertEqual(invitation["missal_number"], "n. 128")
         self.assertEqual(invitation["latin"]["witness"],
                          "edition.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712")
         self.assertEqual(invitation["latin"]["relation"], "antecedent")
-        self.assertEqual(invitation["latin"]["collation"], "uncollated")
+        self.assertEqual(invitation["latin"]["collation"], "collated")
         self.assertEqual(invitation["english"]["relation"], "own")
         self.assertEqual(invitation["speaker"], "deacon-or-priest")
         self.assertEqual(invitation["english_turns"],
                          [{"key": "invitation", "seq": [1], "speaker": "deacon-or-priest"}])
         self.assertIn("separate source response is omitted", invitation["latin"]["reading_note"])
         self.assertIn("Not approved", invitation["english"]["reading_note"])
-        self.assertNotIn("target_wording", invitation["latin"])
+        self.assertEqual(invitation["latin"]["target_wording"], "word-exact")
         self.assertEqual(invitation["absent_english"], "approved-english-publication-restriction")
         self.assertIn("pro opportunitate", invitation["note"])
 
@@ -142,15 +143,14 @@ class PostconciliarOrdinaryDivergenceRecoveryTests(unittest.TestCase):
             "supplices", "memento-etiam", "nobis-quoque", "per-quem",
         ]
         self.assertEqual([element["key"] for element in ep_one], expected)
-        self.assertEqual(sum("latin" in element for element in ep_one), 10)
+        self.assertEqual(sum("latin" in element for element in ep_one), 11)
         self.assertEqual(
             [element["key"] for element in ep_one if element.get("latin", {}).get("collation") == "collated"],
-            ["quam-oblationem"],
+            [key for key in expected if key != "qui-pridie"],
         )
         self.assertEqual(
             {element["key"]: element.get("absent_latin") for element in ep_one if "latin" not in element},
             {
-                "communicantes": "element-spans-mixed-matter",
                 "qui-pridie": "editio-typica-new-matter",
             },
         )
@@ -158,14 +158,17 @@ class PostconciliarOrdinaryDivergenceRecoveryTests(unittest.TestCase):
         by_key = {element["key"]: element for element in ep_one}
         self.assertEqual(by_key["supplices"]["latin"]["witness"],
                          "edition.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam")
-        self.assertEqual(by_key["supplices"]["latin"]["collation"], "uncollated")
+        self.assertEqual(by_key["supplices"]["latin"]["collation"], "collated")
         self.assertIn("conclusion is omitted", by_key["supplices"]["latin"]["reading_note"])
         self.assertIn("common form only", by_key["communicantes"]["english"]["reading_note"])
         self.assertIn("Seasonal proper forms remain unfilled",
                       by_key["communicantes"]["english"]["reading_note"])
         self.assertNotIn("english", by_key["qui-pridie"])
-        self.assertTrue(all("target_wording" not in element.get("latin", {})
-                            for element in ep_one))
+        self.assertEqual(
+            {e["key"] for e in ep_one if e.get("latin", {}).get("target_wording") == "word-exact"},
+            {"te-igitur", "memento-domine", "hanc-igitur", "quam-oblationem",
+             "unde-et-memores", "supra-quae", "nobis-quoque"},
+        )
 
         def shown(option: str) -> list[str]:
             selected = []
@@ -190,30 +193,23 @@ class PostconciliarOrdinaryDivergenceRecoveryTests(unittest.TestCase):
 
     def test_generated_structure_has_the_settled_coverage(self) -> None:
         structure = json.loads(STRUCTURE.read_text(encoding="utf-8"))
-        # Original61 semantic IDs remain, plus nine source-complete children
-        # and, since the 2026-11-12 admissions, the two n. 131 alternatives.
-        # The first carries uncollated historical Latin and English; In
-        # spiritu humilitatis moves to collated Pustet 1862 Latin
-        # (ordinary-in-spiritu-2008-source-admission-2026-11-12.json).
-        self.assertEqual(sum(len(section["elements"]) for section in structure["sections"]), 72)
-        # 2026-11-14 (public-domain witness campaign; installed Lava me
-        # package): the paschal dismissal's collated Pustet 1862 Latin and
-        # 1946 Lasance English, Lava me's collated Wroclaw Latin and study
-        # English, and the Fraction and Perceptio study Englishes.
+        # The represented elements include the eight additional prefaces and
+        # all four ordinary dismissal formulas. Language coverage counts the
+        # two publisher-only dismissals as missing local wording.
+        self.assertEqual(sum(len(section["elements"]) for section in structure["sections"]), 83)
         self.assertEqual(
             structure["language_coverage"],
             [
-                {"absent": 32, "elements": 72, "held": 40, "lang": "en", "missing": 32},
-                {"absent": 37, "elements": 72, "held": 35, "lang": "la", "missing": 37},
+                {"absent": 33, "elements": 83, "held": 50, "lang": "en", "missing": 33},
+                {"absent": 36, "elements": 83, "held": 47, "lang": "la", "missing": 36},
             ],
         )
         self.assertEqual(
             structure["relation_coverage"],
             [
-                {"collation": "uncollated", "count": 28, "lang": "en", "relation": "antecedent"},
-                {"collation": "not-applicable", "count": 12, "lang": "en", "relation": "own"},
-                {"collation": "collated", "count": 8, "lang": "la", "relation": "antecedent"},
-                {"collation": "uncollated", "count": 27, "lang": "la", "relation": "antecedent"},
+                {"collation": "uncollated", "count": 36, "lang": "en", "relation": "antecedent"},
+                {"collation": "not-applicable", "count": 14, "lang": "en", "relation": "own"},
+                {"collation": "collated", "count": 47, "lang": "la", "relation": "antecedent"},
             ],
         )
         by_key = {element["key"]: element for section in structure["sections"]

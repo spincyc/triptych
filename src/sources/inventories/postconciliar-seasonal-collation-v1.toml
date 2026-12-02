@@ -3981,3 +3981,45 @@ printed_page = 105
 source_citation_cue = "Luke 2:19"
 source_condition = "none"
 numbering = "not-psalm"
+
+
+[advent_2_sunday_antiphons_2026_11_30]
+recorded_on = "2026-11-30"
+mass = "advent-2"
+form_id = "main"
+witness = "artifact.catholic-church.missale-romanum.2010-english-icel-antiphonary.antiphonary-pdf"
+witness_sha256 = "e6b82741acc77fb5e0d7c887813f6f2652b4ec088abc8526f5c77320e9762aca"
+witness_byte_size = 1120199
+missal_artifact = "artifact.catholic-church.missale-romanum.vatican-typica-tertia-2002.secondary-digital-pdf-0b458944"
+missal_sha256 = "0b458944824d2ee92854b9664f83e553af0342e0b15a9dc14b00e846405523d7"
+missal_byte_size = 3333382
+variation_artifact = "artifact.holy-see.notitiae.volume-44-numbers-503-504-2008.official-pdf-74c8d174"
+variation_sha256 = "74c8d1740284984d0f4d64b2223edf805dadfa55aec8a92f8cfba9ab901eca0f"
+variation_artifact_page = 51
+variation_printed_page = 369
+method = "Each registered PDF was fetched whole and matched to its registered SHA-256 before reading. The Missal's Dominica II Adventus was read at artifact pages 87-88 in page images and the text layer; the Antiphonary's Second Sunday of Advent at artifact page 13 / printed page 5 in a page image and the text layer; the Notitiae 2008 variation list's Advent subsection at artifact page 51. No antiphon wording is transcribed here."
+finding = "The Missal prints the Entrance Antiphon with Cf. Is 30, 19.30 and the Communion Antiphon with Bar 5, 5; 4, 36, without Cf.; the Antiphonary agrees in both citations and in the presence and absence of Cf. The 2008 variation list's Advent subsection names three changes, none in this formulary: a bounded negative check, not a collation of the 2008 printing. Compared phrase by phrase with the tracked Clementine Vulgate and the Nova Vulgata, the Entrance Antiphon adapts its verses and its close answers to Isaiah 30:29, which the citation does not name; the Communion Antiphon, printed without Cf., rearranges Baruch 5:5 and 4:36."
+correction = "Keep the Mass note's statement that these two antiphons were unread model-generated leads, append a dated note superseding it for them only, and give each antiphon a note stating the checked appointment and its printed Cf. or its absence. Their existing scripture source, verse ranges, reference strings, incipits and order already encode the printed citations and are unchanged; no 30:29 range is added, because the book does not cite it."
+qualification = "Only factual citation metadata is carried. No protected Latin or English wording, exact target-2008 Latin body, territorial adaptation or publication permission is supplied, and a selected Bible is not established as the antiphon's wording."
+collation_record = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/shared/formularies/pc-s02-second-sunday-of-advent/propers/verified.md, the table of appointed elements and findings 1, 2 and 5"
+earlier_scope = "The counts in what_remains and the scope note remain dated snapshots of the 2026-08-01 run; this section supersedes their unread status for these two antiphons only."
+
+[[advent_2_sunday_antiphons_2026_11_30.rows]]
+source_fact_id = "antiphonary:advent-2|main|E|1"
+proper = "Entrance Antiphon"
+occurrence = 1
+artifact_page = 13
+printed_page = 5
+missal_artifact_page = 87
+source_citation_cue = "Cf. Isaiah 30:19, 30"
+numbering = "not-psalm"
+
+[[advent_2_sunday_antiphons_2026_11_30.rows]]
+source_fact_id = "antiphonary:advent-2|main|C|1"
+proper = "Communion Antiphon"
+occurrence = 1
+artifact_page = 13
+printed_page = 5
+missal_artifact_page = 88
+source_citation_cue = "Baruch 5:5; 4:36"
+numbering = "not-psalm"

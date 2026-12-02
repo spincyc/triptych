@@ -1,0 +1,29 @@
+{
+  "artifact_path": "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/synthesis.tex",
+  "disposition": "PASS",
+  "finding_dispositions": [
+    {
+      "id": "SYN-001",
+      "outcome": "repaired"
+    },
+    {
+      "id": "SYN-002",
+      "outcome": "repaired"
+    },
+    {
+      "id": "SYN-003",
+      "outcome": "repaired"
+    },
+    {
+      "id": "SYN-004",
+      "outcome": "repaired"
+    },
+    {
+      "id": "SYN-005",
+      "outcome": "repaired"
+    }
+  ],
+  "iteration": 1,
+  "stage": "derive-synthesis",
+  "summary": "Repaired all five blocking findings (SYN-001 through SYN-005) and both advisories (SYN-006 and SYN-007) strictly within sections/synthesis/*.tex without modifying any research-sealed or study-sealed files. Separated all fused patristic and liturgical attributions in 20-overview.tex, 30-themes.tex, and 40-commentary.tex; corrected the Year A--C vs. Year B appointment count in 90-apparatus.tex; removed the earlier-Mass body note and excluded false-positive/Ordinary-Time entries from 40-commentary.tex and 90-apparatus.tex; stripped workflow/environment jargon and defensive caveats across all five files; broke long periodic chains into crisp read-aloud prose, moved edition/column numbers to References, fixed inverted patristic agency, and translated Secreta and Ad complendum; harmonized work titles and Ambrose's moral clause (SYN-006) and fixed the Bellarmine and Old Gelasian wording slips (SYN-007). Verified 12 settled pages in scratch pdflatex (zero overfull hboxes; Page 1 inventory+overview, Page 2 chronology, Pages 3--4 themes, Page 5+ commentary), all 14 synthesis-preflight checks passing, and unchanged research and study seals."
+}

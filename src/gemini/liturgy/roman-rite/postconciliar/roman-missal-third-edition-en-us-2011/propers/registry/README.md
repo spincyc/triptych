@@ -8,7 +8,7 @@
 - **Territory:** Dioceses of the United States of America (`en-US`).
 - **Stable registry:** [`guidance/liturgy/postconciliar-propers-registry.md`](../../../../../../../guidance/liturgy/postconciliar-propers-registry.md).
 - **Governing profile:** [`guidance/liturgy/postconciliar-propers.md`](../../../../../../../guidance/liturgy/postconciliar-propers.md).
-- **Currentness:** Initialized 2026-11-25 for the authorized Gemini First Sunday of Advent, Year B (`PC-S01-B`) target.
+- **Currentness:** Initialized 2026-11-25 for `PC-S01-B`; updated 2026-11-30 for the authorized Gemini Second Sunday of Advent, Year B (`PC-S02-B`) target.
 
 ## Records in this directory
 

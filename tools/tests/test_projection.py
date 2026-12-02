@@ -203,10 +203,14 @@ class EveryEditionProjectsTest(unittest.TestCase):
                 root = edition_root(name)
                 table = _projection.alias_table(root)
                 rows = _projection.alias_rows(root)
-                self.assertEqual(len(table), len(rows))
+                groups = _projection.whole_runs(rows)
+                self.assertEqual(len(table) + len(groups), len(rows))
                 bible = index_bible.Bible(root / "artifacts")
                 self.assertEqual(bible.aliases, table)
+                self.assertEqual(bible.whole_runs, groups)
                 for row in rows:
+                    if row.kind == _projection.WHOLE_RANGE:
+                        continue
                     cited = _projection.point(row.cited_locus, name)
                     if row.kind in ("absent", "unrecorded"):
                         self.assertIsNone(table[cited], row)

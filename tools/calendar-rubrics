@@ -70,9 +70,9 @@ EXAMPLES = {
         Example(
             "tools/calendar-rubrics check --out .scratch/example-web",
             (
-                "postconciliar: 612 masses classified over 13 bases and 13 rows, 11 implied-day rules, 4 question... [+11 chars]",
-                "roman-1962: 461 masses classified over 28 bases and 28 rows, 9 implied-day rules, 5 questions le... [+7 chars]",
-                "roman-pre-1955: 459 masses classified over 33 bases and 25 rows, 9 implied-day rules, 6 questions left open",
+                "Roman Missal, 2002 third typical edition, 2008 emended reprint: 612 masses classified over 13 bases and 13 rows, 11 implied-day rules, 4 question... [+11 chars]",
+                "Roman Missal, 1962 typical edition: 461 masses classified over 28 bases and 28 rows, 9 implied-day rules, 5 questions le... [+7 chars]",
+                "Roman Missal, 1920 typical edition: 459 masses classified over 33 bases and 25 rows, 9 implied-day rules, 6 questions left open",
                 "solved cases: 45 of 45 verified against the browser's model",
                 "  asserting 6 of 21 fields the model returns; no case asserts absent, candidates, ceilings, choice, choiceRequired, conditions, extras, folded, option, oration_execution, remarks, season, sungDiffers, unsettled, winnerRule",
             ),
@@ -89,7 +89,7 @@ EXAMPLES = {
         Example(
             "tools/calendar-rubrics assign --calendar roman-1962",
             (
-                "roman-1962: 461 masses",
+                "Roman Missal, 1962 typical edition: 461 masses",
                 "  advent-1: row 6 — row-6-sunday",
                 "  advent-2: row 6 — row-6-sunday",
                 "  advent-3: row 6 — row-6-sunday",
@@ -108,7 +108,7 @@ EXAMPLES = {
         Example(
             "tools/calendar-rubrics day --date 2026-04-05 --calendar roman-1962 --out .scratch/example-web",
             (
-                "roman-1962 \u2014 paschaltide",
+                "Roman Missal, 1962 typical edition \u2014 paschaltide",
                 "  said         Easter Sunday",
                 "  displaced    S. Vincentii Ferrerii Confessoris",
             ),
@@ -126,9 +126,9 @@ EXAMPLES = {
         Example(
             "tools/calendar-rubrics check --out .scratch/example-web",
             (
-                "postconciliar: 612 masses classified over 13 bases and 13 rows, 11 implied-day rules, 4 question... [+11 chars]",
-                "roman-1962: 461 masses classified over 28 bases and 28 rows, 9 implied-day rules, 5 questions le... [+7 chars]",
-                "roman-pre-1955: 459 masses classified over 33 bases and 25 rows, 9 implied-day rules, 6 questions left open",
+                "Roman Missal, 2002 third typical edition, 2008 emended reprint: 612 masses classified over 13 bases and 13 rows, 11 implied-day rules, 4 question... [+11 chars]",
+                "Roman Missal, 1962 typical edition: 461 masses classified over 28 bases and 28 rows, 9 implied-day rules, 5 questions le... [+7 chars]",
+                "Roman Missal, 1920 typical edition: 459 masses classified over 33 bases and 25 rows, 9 implied-day rules, 6 questions left open",
                 "solved cases: 45 of 45 verified against the browser's model",
                 "  asserting 6 of 21 fields the model returns; no case asserts absent, candidates, ceilings, choice, choiceRequired, conditions, extras, folded, option, oration_execution, remarks, season, sungDiffers, unsettled, winnerRule",
             ),
@@ -479,6 +479,27 @@ def check_precedence(document: dict, where: str) -> list[str]:
         problems.append(f"{where}: precedence.stated is false; this file exists to state it")
     if not table.get("locus"):
         problems.append(f"{where}: the precedence table carries no locus")
+    privileged_keys = set()
+    for group in table.get("privileged_observances", []):
+        keys = group.get("keys")
+        if (not isinstance(keys, list) or not keys or not all(isinstance(key, str) and key for key in keys)
+                or not group.get("locus") or not group.get("why")):
+            problems.append(f"{where}: privileged observances need named days, a source locus and its rule")
+            continue
+        if len(set(keys)) != len(keys) or privileged_keys.intersection(keys):
+            problems.append(f"{where}: a privileged observance is assigned more than once")
+        privileged_keys.update(keys)
+        if "feast_occurrence" in group:
+            rule = group["feast_occurrence"]
+            if (not isinstance(rule, dict) or "locus" not in rule or
+                    set(keys) != {"ash-wednesday", "holy-monday", "holy-tuesday", "holy-wednesday"}):
+                problems.append(f"{where}: privileged-feria dispositions require the four named ferias and a source")
+                continue
+            rows = [rule.get(field) for field in ("transfer_rows", "commemorate_rows", "simple_rows")]
+            if (not all(isinstance(group_rows, list) and group_rows and all(type(row) is int for row in group_rows)
+                        for group_rows in rows) or
+                    len({row for group_rows in rows for row in group_rows}) != sum(map(len, rows))):
+                problems.append(f"{where}: privileged-feria dispositions require separate lists of feast rows")
     rows = table.get("rows") or []
     numbers = [row.get("row") for row in rows]
     if numbers != list(range(1, len(rows) + 1)):
@@ -510,6 +531,10 @@ def check_bases(document: dict, where: str) -> tuple[dict[str, int], list[str]]:
         if not basis.get("label"):
             problems.append(f"{where}: basis {identifier!r} carries no short label")
         row = basis.get("row")
+        if document.get("calendar") == "roman-pre-1955" and row is not None and not (
+            isinstance(basis.get("grade"), str) and basis["grade"].strip()
+        ):
+            problems.append(f"{where}: ranked basis {identifier!r} needs its native grade for display")
         if "sunday_privileges" in basis:
             if not isinstance(basis["sunday_privileges"], bool):
                 problems.append(f"{where}: basis {identifier!r} sunday_privileges must be boolean")
@@ -553,6 +578,8 @@ def assign(document: dict, masses: dict[str, dict], where: str) -> tuple[dict[st
     for position, rule in enumerate(rules):
         if rule.get("basis") not in known:
             problems.append(f"{where}: assignment rule {position} names unknown basis {rule.get('basis')!r}")
+        if "native_grade" in rule and (rule["native_grade"] is not True or not rule.get("keys") or not rule.get("note")):
+            problems.append(f"{where}: an attested native grade requires named keys and a source note")
         if not any(field in rule for field in PREDICATE_FIELDS):
             problems.append(f"{where}: assignment rule {position} has no predicate and would take everything")
 
@@ -568,6 +595,7 @@ def assign(document: dict, masses: dict[str, dict], where: str) -> tuple[dict[st
                     "forms": mass["forms"],
                     "name": mass["name"],
                     "rule": position,
+                    **({"native_grade": True} if rule.get("native_grade") else {}),
                 }
                 break
         else:
@@ -610,6 +638,15 @@ def check_date_observances(document: dict, assigned: dict, where: str) -> list[s
                 and basis.get("commemoration") == "privileged"
                 and basis.get("de_tempore") is False):
             problems.append(f"{where}: dated commemoration must have a noncompeting privileged Mass-only basis")
+    rule = (document.get("commemoration") or {}).get("nativity_vigil_on_sunday")
+    if rule is not None:
+        if (not isinstance(rule, dict) or set(rule) != {"principal", "commemorated", "month_day", "weekday", "locus", "what", "slots", "prayer_locus"}
+                or document.get("calendar") != "roman-pre-1955" or rule["month_day"] != "12-24" or rule["weekday"] != "sunday"
+                or (rule["principal"], rule["commemorated"]) != ("vigil-nativity-lord", "advent-4")
+                or not {rule["principal"], rule["commemorated"]}.issubset(assigned)
+                or rule["slots"] != ["Collect", "Secret", "Postcommunion"]
+                or any(not isinstance(rule[k], str) or not rule[k].strip() for k in ("locus", "what", "prayer_locus"))):
+            problems.append(f"{where}: invalid Sunday Nativity Vigil commemoration")
     return problems
 
 
@@ -991,6 +1028,52 @@ def check_mass_choices(document: dict, masses: dict[str, dict], basis_index: dic
     if office and not office.get("locus"):
         problems.append(f"{where}: the Saturday Office's Mass carries no locus")
 
+    free_days = document["precedence"].get("uninscribed_octave_weekdays")
+    octaves = [rule for rule in document.get("implied") or [] if "free_octave_mass" in rule]
+    if free_days is not None or octaves:
+        days = ["05-21", "05-22", "05-23", "05-24", "06-01", "06-03", "06-07", "06-08", "06-16", "06-17"]
+        if (document.get("calendar") != "roman-pre-1955" or not isinstance(free_days, dict)
+                or set(free_days) != {"month_days", "locus"} or free_days["month_days"] != days
+                or not isinstance(free_days["locus"], str) or not free_days["locus"].strip()):
+            problems.append(f"{where}: unsupported calendar evidence for uninscribed octave weekdays")
+        offsets = {"corpus-christi": (1, 6), "sacred-heart": (9, 14)}
+        for rule in octaves:
+            mass = rule["free_octave_mass"]
+            key = mass.get("key") if isinstance(mass, dict) else None
+            interval = offsets.pop(key, None) if isinstance(key, str) else None
+            if (not interval or key not in masses or set(mass) != {"key", "locus", "why"}
+                    or not all(isinstance(mass[k], str) and mass[k].strip() for k in ("locus", "why"))
+                    or rule.get("season") != "after-pentecost" or rule.get("weekday_only") is not True
+                    or rule.get("certain") is not True or rule.get("basis") != "row-21-free-weekday-within-privileged-octave"
+                    or any(rule.get(field) != {"anchor": "body_and_blood_thursday_form", "offset_days": offset}
+                           for field, offset in zip(("from_anchor", "to_anchor"), interval))):
+                problems.append(f"{where}: invalid weekday octave Mass {key!r}")
+        if offsets:
+            problems.append(f"{where}: missing weekday octave Mass appointments {sorted(offsets)}")
+
+    rosary = (document.get("commemoration") or {}).get("rosary_private_mass")
+    if rosary is not None:
+        expected = {"principal", "month_day", "ordered", "locus", "why"}
+        if (document.get("calendar") != "roman-pre-1955" or not isinstance(rosary, dict)
+                or set(rosary) != expected or rosary["month_day"] != "10-07"
+                or rosary["principal"] != "beatae-mariae-virginis-a-rosario"
+                or rosary["ordered"] != ["comm-s-marci-papae-confessoris", "comm-ss-sergii-bacchi-marcelli-apuleii"]
+                or not all(key in masses for key in [rosary["principal"], *rosary["ordered"]])
+                or not all(isinstance(rosary[key], str) and rosary[key].strip() for key in ("locus", "why"))):
+            problems.append(f"{where}: invalid private Mass commemorations of the Most Holy Rosary")
+
+    vigil = (document.get("commemoration") or {}).get("matthias_vigil")
+    if vigil is not None:
+        expected = {"vigil", "feast_hosts", "chair", "companion", "locus", "vigil_why", "companion_why"}
+        if (document.get("calendar") != "roman-pre-1955" or not isinstance(vigil, dict)
+                or set(vigil) != expected or vigil["vigil"] != "vigil-saint-matthias"
+                or vigil["chair"] != "cathedrae-s-petri-apostoli" or vigil["companion"] != "comm-s-pauli-apostoli"
+                or vigil["feast_hosts"] != ["s-petri-damiani-episcopi-confessoris-ecclesiae", vigil["chair"]]
+                or not all(key in masses for key in [vigil["vigil"], vigil["companion"], *vigil["feast_hosts"]])
+                or not all(isinstance(vigil[key], str) and vigil[key].strip()
+                           for key in ("locus", "vigil_why", "companion_why"))):
+            problems.append(f"{where}: invalid St Matthias Vigil commemoration rule")
+
     for entry in document.get("mass_choices") or []:
         identifier = entry.get("id")
         if not identifier:
@@ -1022,6 +1105,9 @@ def check_mass_choices(document: dict, masses: dict[str, dict], basis_index: dic
                 f"{where}: mass choice {identifier!r} requires mass {held!r}, which this "
                 "calendar's index does not carry"
             )
+        exclusions = (entry.get("when") or {}).get("except_winners", [])
+        if not isinstance(exclusions, list) or any(not isinstance(key, str) or key not in masses for key in exclusions):
+            problems.append(f"{where}: mass choice {identifier!r} excludes an unknown principal")
         among = entry.get("among") or []
         if len(among) < 2:
             problems.append(
@@ -1047,6 +1133,9 @@ def check_mass_choices(document: dict, masses: dict[str, dict], basis_index: dic
                         f"{where}: option {option.get('id')!r} of {identifier!r} takes the "
                         "Saturday Office's Mass, and no such Mass is declared"
                     )
+            elif takes in {"principal_mass", "occurring_feria"}:
+                if not held or held not in masses:
+                    problems.append(f"{where}: {takes} in {identifier!r} needs an inscribed candidate")
             elif takes == "mass":
                 if option.get("mass") not in masses:
                     problems.append(
@@ -1056,7 +1145,7 @@ def check_mass_choices(document: dict, masses: dict[str, dict], basis_index: dic
             else:
                 problems.append(
                     f"{where}: option {option.get('id')!r} of {identifier!r} declares "
-                    f"takes={takes!r}; it must be 'office_mass' or 'mass'"
+                    f"unknown formulary source {takes!r}"
                 )
     return problems
 
@@ -1324,6 +1413,7 @@ def document_for(document: dict, assigned: dict[str, dict], basis_index: dict[st
             out["keys"] = {
                 key: {
                     "basis": basis_index[row["basis"]],
+                    **({"native_grade": True} if row.get("native_grade") else {}),
                     "forms": row["forms"],
                     "name": row["name"],
                 }
@@ -2090,9 +2180,10 @@ def render(payload: object, arguments: argparse.Namespace) -> int:
     if arguments.json or arguments.format == "json":
         print_json(payload)
         return 0
+    root = Path(getattr(arguments, "root", DEFAULT_ROOT))
     if "days" in payload:
         for day in payload["days"]:
-            print(f"{day['calendar']} — {day.get('season') or 'no season'}")
+            print(f"{_calendars.missal_name(day['calendar'], root)} — {day.get('season') or 'no season'}")
             for branch in day["options"]:
                 if branch.get("option"):
                     print(f"  where the option is {branch['option']}")
@@ -2106,7 +2197,7 @@ def render(payload: object, arguments: argparse.Namespace) -> int:
         return 0
     if "assignments" in payload:
         for row in payload["assignments"]:
-            print(f"{row['calendar']}: {len(row['masses'])} masses")
+            print(f"{_calendars.missal_name(row['calendar'], root)}: {len(row['masses'])} masses")
             for mass in row["masses"]:
                 place = f"row {mass['row']}" if mass["row"] is not None else "no row"
                 print(f"  {mass['key']}: {place} — {mass['basis']}")
@@ -2118,7 +2209,7 @@ def render(payload: object, arguments: argparse.Namespace) -> int:
         return 0
     for row in payload["calendars"]:
         print(
-            f"{row['calendar']}: {row['masses_classified']} masses classified over "
+            f"{_calendars.missal_name(row['calendar'], root)}: {row['masses_classified']} masses classified over "
             f"{row['bases']} bases and {row['rows']} rows, "
             f"{row['implied_rules']} implied-day rules, {row['unsettled']} questions left open"
         )

@@ -12,6 +12,7 @@ from __future__ import annotations
 
 import copy
 import json
+import subprocess
 import sys
 import tomllib
 import unittest
@@ -63,13 +64,17 @@ ROMAN_1962_EXCEPTIONAL_ORDINARY_FRAMES = {
     "easter-vigil": "full",
 }
 PLACEHOLDER_PROSE_PREFIX = "This entry is a placeholder"
-PRE_1955_TYPED_GAPS = {
-    "palm-sunday",
-    "blessing-of-palms",
-    "chrism-mass",
-    "mass-of-the-lords-supper",
-    "good-friday",
-    "easter-vigil",
+HOLY_WEEK_READINGS = {
+    "blessing-of-palms": ["Lesson", "Gospel"],
+    "palm-sunday": ["Epistle", "Passion according to Matthew"],
+    "mass-of-the-lords-supper": ["Epistle", "Gospel"],
+    "good-friday": ["First Lesson", "Second Lesson", "Passion according to John"],
+    "easter-vigil": [
+        f"{ordinal} Prophecy" for ordinal in (
+            "First", "Second", "Third", "Fourth", "Fifth", "Sixth", "Seventh",
+            "Eighth", "Ninth", "Tenth", "Eleventh", "Twelfth",
+        )
+    ] + ["Epistle", "Gospel"],
 }
 PRE_1955_WITNESS_GAP = (
     "artifact.catholic-church.missale-romanum.vatican-typica-1920."
@@ -115,6 +120,7 @@ ST_AUGUSTINE_ENGLISH_COLLECT = (
 sys.path.insert(0, str(ROOT / "scripts"))
 
 import _calendars  # noqa: E402
+import _missal_designators  # noqa: E402
 
 
 def load_mass_propers():
@@ -255,25 +261,54 @@ class HistoricalProperIntegrityTest(unittest.TestCase):
                         f"{generated_path} is stale",
                     )
 
-    def test_pre_1955_holy_week_gaps_are_typed_not_pseudo_propers(self):
-        """Structural evidence is retained without inventing liturgical text."""
-        document = _calendars.load_document(
-            CALENDARS, "roman-pre-1955", effective=False
-        )
-        source_masses = _calendars.mass_index(document)
-        self.assertLessEqual(PRE_1955_TYPED_GAPS, set(source_masses))
-        expected_status = {
-            "state": "unavailable",
-            "scope": "missal-formulary",
-            "reasons": [
-                {"kind": "witness-gap", "source_id": PRE_1955_WITNESS_GAP}
-            ],
-        }
-        for key in PRE_1955_TYPED_GAPS:
+    def test_1920_holy_week_serves_its_own_scripture_in_printed_order(self):
+        raw = _calendars.load_document(CALENDARS, "roman-pre-1955", effective=False)
+        source = _calendars.mass_index(raw)
+        effective = _calendars.mass_index(_calendars.load_document(CALENDARS, "roman-pre-1955"))
+        for key, roles in HOLY_WEEK_READINGS.items():
             with self.subTest(mass=key):
-                mass = source_masses[key]
-                self.assertEqual(mass.get("text_status"), expected_status)
-                self.assertEqual(list(direct_propers(mass)), [])
+                mass = effective[key]
+                self.assertEqual(source[key]["text_status"], {
+                    "state": "partial", "scope": "missal-formulary",
+                    "reasons": [{"kind": "witness-gap", "source_id": PRE_1955_WITNESS_GAP}],
+                })
+                self.assertEqual([proper["name"] for proper in mass["propers"]], roles)
+                self.assertTrue(all(proper["source"] == "scripture" and proper["verses"]
+                                    for proper in mass["propers"]))
+                self.assertIn(mass["ordinary_frame"]["applicability"], {"none", "unavailable"})
+        passion = effective["palm-sunday"]["propers"][-1]["verses"][0]
+        self.assertEqual(passion["ranges"], [
+            {"begin": {"chapter": 26, "verse": 1, "part": "b"},
+             "end": {"chapter": 27, "verse": 66}}
+        ])
+        flood = effective["easter-vigil"]["propers"][1]["verses"][0]
+        self.assertEqual(len(flood["ranges"]), 7)
+        self.assertEqual(flood["ranges"][-1]["end"], {"chapter": 8, "verse": 21, "part": "a"})
+        self.assertEqual(source["chrism-mass"]["departure"], "absent")
+        self.assertNotIn("chrism-mass", effective)
+
+    def test_rogation_has_the_earlier_books_single_chant_between_the_readings(self):
+        raw = _calendars.load_document(CALENDARS, "roman-pre-1955", effective=False)
+        base = _calendars.load_document(CALENDARS, "roman-1962")
+        document = _calendars._apply_departures(raw, base, "roman-1962")
+        propers = _calendars.mass_index(document)["rogation-mass"]["propers"]
+        epistle = next(i for i, row in enumerate(propers) if row["name"] == "Epistle")
+        gospel = next(i for i, row in enumerate(propers) if row["name"] == "Gospel")
+        self.assertEqual([(row["name"], row["verses"][0]["ref"]) for row in propers[epistle + 1:gospel]],
+                         [("Alleluia", "Psalm 117:1")])
+        self.assertIn("PDF 495–496", propers[epistle + 1]["notes"])
+        for field, value in (("source_roles", ["Gradual", "Tract"]),
+                             ("source_groups", ["rogation-post-epistle"]),
+                             ("source_groups", ["missing-group"])):
+            with self.subTest(field=field, value=value):
+                changed = copy.deepcopy(raw)
+                changed["replaced_chant_groups"][0][field] = value
+                with self.assertRaisesRegex(ValueError, "complete foreign groups"):
+                    _calendars._apply_departures(changed, base, "roman-1962")
+
+    def test_january_octaves_and_epiphany_vigil_show_their_own_ordinary(self):
+        subprocess.run(["node", str(ROOT / "tools/tests/roman_1920_january_ordinary.cjs"),
+                        str(browser_data_root(ROOT))], check=True)
 
     def test_common_and_other_proper_references_resolve_in_both_states(self):
         """A Common is a source address, not a euphemism for missing material."""
@@ -337,6 +372,11 @@ class HistoricalProperIntegrityTest(unittest.TestCase):
         # Public context names the bounded witness without exposing its
         # protected source-study identity. All other coverage facts survive.
         expected_coverage = copy.deepcopy(raw["recension_coverage"])
+        inheritance = expected_coverage["inheritance"]
+        source = _missal_designators.calendar_identity(ROOT, inheritance["source_calendar"])
+        self.assertIsNotNone(source)
+        inheritance["source_edition"] = source["edition"]
+        inheritance["source_edition_short"] = source["edition_short"]
         private_witness = (
             "edition.catholic-church.missale-romanum."
             "2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920"

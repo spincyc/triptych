@@ -1,0 +1,22 @@
+{
+  "artifact_path": "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/research/scope.md",
+  "disposition": "PASS",
+  "finding_dispositions": [
+    {
+      "id": "RES-003",
+      "outcome": "repaired"
+    },
+    {
+      "id": "RES-007",
+      "outcome": "repaired"
+    },
+    {
+      "id": "RES-008",
+      "outcome": "repaired"
+    }
+  ],
+  "iteration": 2,
+  "notes": "No new external bytes were retrieved offline; all primary checks read tracked repository payloads under src/sources/. Handoff for source-registration iteration 2: all 142 bindings in src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/research/source-bindings.toml now match their central src/sources/ manifest states with zero inflations (13 passage bindings downgraded from verified to inspected: Augustine liber-3, Bede 2-74, and U.S. GIRM 48, 51, 53, 61, 62, 63, 64, 68, 74, 87, 364; verified retained on U.S. GIRM 79, 90, 365-a through 365-d and all Latin IGMR/NUALC passages), and all 146 rows in research/source-dispositions.toml carry freshly reconciled binding_sha256 digests and corrected descriptions (Augustine liber-3 Flood-only 2 Pet 3:5-7 scope, Rupert extended checked lines 3688-3689, 3732-3748, 3895-3945, 3982-4022, and NABRE Isaiah Introduction orientation-anchor note). Changed repo-relative files: research/scope.md, research/interpretations.md, research/source-bindings.toml, research/source-dispositions.toml, research/context.md, research/chronology.toml, research/chronology-annotations.tex, and src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/shared/formularies/pc-s02-second-sunday-of-advent/propers/verified.md. All validation gates passed with exit 0 (tools/source-library validate, scripts/_proper_study.py source-dispositions --mode source, scripts/_proper_study.py check --phase research --require-source-dispositions --mode source, tools/tpt proper-chronology record --check, and annotations --presentation orientation-v3 --check).",
+  "stage": "research",
+  "summary": "Repaired all three blocking research-review findings (RES-003, RES-007, RES-008), cleared both advisories (RES-009, RES-010) and both minor observations, resynced all 15 affected binding_sha256 digests in research/source-dispositions.toml, regenerated research/chronology.toml and research/chronology-annotations.tex, and verified zero remaining state inflations across all 142 bindings."
+}

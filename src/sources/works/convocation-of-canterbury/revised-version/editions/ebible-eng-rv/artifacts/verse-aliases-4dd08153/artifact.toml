@@ -1,0 +1,20 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.convocation-of-canterbury.revised-version.ebible-eng-rv.verse-aliases-4dd08153"
+edition_id = "edition.convocation-of-canterbury.revised-version.ebible-eng-rv"
+artifact_type = "reference-table"
+media_type = "text/tab-separated-values; charset=utf-8"
+storage = "tracked"
+rights_status = "project-created"
+rights_basis = "Triptych-created reference facts and qualification prose; no third-party scripture body is copied into this table."
+rights_jurisdiction = "United States"
+projected_from = ["artifact.convocation-of-canterbury.revised-version.ebible-eng-rv.verse-aliases-cb6721c1", "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.deuterocanon-numbering-26bad080", "artifact.convocation-of-canterbury.revised-version.ebible-eng-rv.verse-text-46-ecclesiasticus-51687050"]
+transformation = "Derive the bounded Ecclesiasticus 44–45 point and whole-range rows from the registered deuterocanonical concordance. Preserve the previous immutable table and unrelated coordinates."
+provenance = "1 December 2026. Image-independent collation of the received native verse bodies against the registered Douay and Clementine witnesses establishes the two-verse unit, the same-coordinate 45:4 and the Aaron verse. The remaining boundaries in the Vigil of St Matthias are qualified in the rows."
+retrieved = "2026-12-01"
+sha256 = "4dd0815310be0994dcf681ea2b7d78bf2b43b0be54ecf2c6a1660bd419b85a16"
+byte_size = 429575
+path = "src/sources/works/convocation-of-canterbury/revised-version/editions/ebible-eng-rv/artifacts/verse-aliases-4dd08153/verse-aliases.tsv"
+indexable = true
+encoding = "utf-8"
+notes = "Individual 45:2 and 45:3 must be refused. The complete pair is separately addressable. Verse words are read from the native edition, including its own textual variants."

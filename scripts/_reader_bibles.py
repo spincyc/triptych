@@ -12,7 +12,6 @@ import json
 import threading
 
 import _loci
-import _projection
 import _psalms
 
 METADATA_PATH = "src/index/commentary/bibles.json"
@@ -93,10 +92,7 @@ def bible(root: Path, index, edition: str, *, addresses=None):
     result = register.Bible.__new__(register.Bible)
     result.books = register.load_books(artifacts)
     result.verses = _Verses(index, edition, books)
-    result.aliases = register.load_aliases(artifacts)
-    result.alias_notes = {row.cited_locus: row.note
-                          for row in _projection.alias_rows(artifacts.parent)
-                          if not row.resolves_to}
+    result._load_aliases(artifacts)
     result.chapters = {(token, int(chapter)): tuple(bounds[:2])
                        for token, chapters in books.items()
                        for chapter, bounds in chapters.items()}

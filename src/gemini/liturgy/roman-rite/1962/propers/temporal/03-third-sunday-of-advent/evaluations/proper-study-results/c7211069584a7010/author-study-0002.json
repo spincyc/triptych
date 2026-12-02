@@ -1,0 +1,24 @@
+{
+  "artifact_path": "src/gemini/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/main.tex",
+  "disposition": "PASS",
+  "finding_dispositions": [
+    {
+      "id": "STU-011",
+      "note": "Restored verbatim fidelity to the bound NPNF1 Vol. 8 and Latin Enarrationes in Psalmos witnesses in sections/04-lane-hidden-presence.tex: added explicit ellipses and verbatim NPNF1 wording at L32 (Ps. 84, Latin sec. 5 / English sec. 3); separated and restored source order at L34 (Ps. 84, Latin sec. 16 / English sec. 13) keeping the full John the Baptist sentence ('and would have men come to him repenting of their former deeds,') first and the sermon's closing lines second through 'that He may guide thee with His own footsteps'; and restored 'fulness' across all three quoted phrases at L40 (Ps. 79 [Heb. 80], sec. 2).",
+      "outcome": "repaired"
+    },
+    {
+      "id": "STU-012",
+      "note": "Corrected Wilson 1894 Old Gelasian Sacramentary II.lxxxiv page citation for Devotionis nostrae in sections/03-detailed-commentary.tex L58 from p. 219 to p. 218 (aligning II.lxxxiii Voci nostrae at L22 to p. 217), and updated sections/09-scope.tex L14 and sections/10-references.tex L11 from pp. 217-219 to pp. 217-218.",
+      "outcome": "repaired"
+    },
+    {
+      "id": "STU-013",
+      "note": "Expanded RGMR on first use in sections/02-appointed-text.tex L7 with a plain English gloss ('Rubricae generales Missalis Romani [RGMR] 427-429, General Rubrics of the Roman Missal') before subsequent occurrences at L53, L64, L86, and L119.",
+      "outcome": "repaired"
+    }
+  ],
+  "iteration": 2,
+  "stage": "author-study",
+  "summary": "Completed surgical repairs for all three blocking findings (STU-011, STU-012, STU-013) while keeping all other verified sections undisturbed and touching zero sealed research files under propers/, research/ (other than updating research/production-review.md), or src/sources/. In sections/04-lane-hidden-presence.tex, aligned St. Augustine's Enarrationes in Psalmos quotations verbatim against the bound NPNF1 Vol. 8 and Latin Migne/Wikisource witnesses (L32 verbatim NPNF1 English and Latin with explicit ellipses marking omitted intervening clauses; L34 restored in source order as two separate verbatim quotations preserving the complete John the Baptist sentence and closing sermon exhortation; L40 restored NPNF1 'fulness' across all three quoted occurrences). Corrected the Old Gelasian Sacramentary citation for Devotionis nostrae in sections/03-detailed-commentary.tex L58 from p. 219 to p. 218 (aligned Voci nostrae at L22 to p. 217, and updated sections/09-scope.tex L14 and sections/10-references.tex L11 to pp. 217-218). Expanded RGMR on first use with a plain English gloss in sections/02-appointed-text.tex L7 ahead of L53, L64, L86, and L119. Substantive exposition totals 15,941 whitespace words (16,996 plain words); all mechanical preflight checks (including provenance-matches-run and locus-aware references-used across all 27 entries) and the canonical web-edition probe passed with exit status 0."
+}

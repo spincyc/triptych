@@ -115,7 +115,7 @@ class NativeSourceJoinTests(unittest.TestCase):
 
     def test_partial_cross_book_rows_do_not_claim_complete_open_bounds(self):
         from unittest.mock import patch
-        index = register()
+        import _bible_reader as index
         # Three printed verses exist; the aliases cover only the first two,
         # plus one verse in another book. The missing third carrier prevents
         # treating cited 10--12 as the whole native chapter's domain.

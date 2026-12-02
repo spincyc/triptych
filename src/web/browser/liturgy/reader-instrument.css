@@ -856,6 +856,9 @@ html[data-reader-text-size]:not([data-reader-text-size="100"]) .reader-instrumen
 .reader-instrument .candidate-failure h2 { margin: 0 0 0.45rem; color: var(--instrument-ink); font: 600 1.25rem/1.3 var(--instrument-serif); }
 
 /* Dignified liturgical choice cards for All Souls, weekday prayers, dedication, and territorial choices. */
+.reader-form-title { display: grid; gap: 0.06rem; }
+.reader-form-original { color: var(--instrument-soft); font: italic 0.86em/1.35 var(--instrument-serif); }
+
 .reader-instrument .candidate-choice {
   max-width: 42rem;
   margin: 0 0 2rem;
@@ -880,6 +883,11 @@ html[data-reader-text-size]:not([data-reader-text-size="100"]) .reader-instrumen
   color: var(--instrument-ink);
   font: 550 1.35rem/1.25 var(--instrument-serif);
 }
+.reader-instrument .formulary-gap-sources { margin-block: 1rem; }
+.reader-instrument .formulary-gap-sources h3 { margin: 0 0 .4rem; }
+.reader-instrument .formulary-gap-sources ul { margin: 0; padding-inline-start: 1.15rem; }
+.reader-instrument .formulary-gap-sources li + li { margin-block-start: .55rem; }
+
 .reader-instrument .candidate-choice-reason {
   margin: 0 0 0.55rem;
   color: var(--instrument-soft);
@@ -1500,6 +1508,19 @@ html[data-reader-text-size]:not([data-reader-text-size="100"]) .reader-instrumen
   .reader-instrument .cycle-choice-controls { display: none; }
 }
 
+.witness-readings summary {
+  cursor: pointer;
+  font: .875rem/1.5 var(--instrument-sans);
+}
+.witness-readings ul {
+  margin: .3rem 0 .75rem;
+  padding-inline-start: 1.25rem;
+}
+.witness-readings li {
+  margin-block: .3rem;
+  font: .9375rem/1.55 var(--instrument-sans);
+}
+.witness-readings li [lang="la"] { font-family: var(--instrument-serif); }
 .published-prayer-link, .published-latin-link {
   display: inline-block;
   margin: .35rem .75rem .35rem 0;

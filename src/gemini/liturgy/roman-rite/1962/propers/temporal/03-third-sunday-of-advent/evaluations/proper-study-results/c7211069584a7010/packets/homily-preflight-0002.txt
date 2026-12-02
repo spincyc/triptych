@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v20
+WORKFLOW_DIGEST: 81d5ea24d5b46f918fcf703ca2c7f13dd9b7154fa34b674219fac23785449f64
+RUN_ID: c7211069584a7010
+COMMIT: 8e7095fc7ec13d92b7b5bd86ce2a6a1e70cfb291
+STAGE: homily-preflight
+ITERATION: 2
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"2026-12-13","proper":"liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent","provider":"gemini","research_handoff":"none"}
+DOCUMENT_ROOT: src/gemini/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"HOM-011","location":"sections/20-homily.tex L3, L19\u2013L21, L23, L25","problem":"On a single continuous hearing as an adult parishioner, four local spots would gain sharper oral clarity and Gospel precision: (1) L19 ends on 'Even a prophet filled with the Spirit cannot untie it' and L21 opens abruptly with 'Knowledge is a real virtue, yet humility must guard it' without St. Gregory's bridging thought (Homily VII, \u00a7\u00a7 3\u20134) that John, though shining with prophetic knowledge, openly confesses what he does not know; (2) L23 ('Twice today we praise God for turning away Jacob's captivity, and at the Offertory the choir adds...') omits the first location (the entrance psalm, Ps. 84:2), since P1 quoted only Phil. 4:4; (3) L25 introduces Isaiah 35:4 without its opening words 'Say to the fainthearted:', so 'The chant addresses the fainthearted directly' does not let a listener hear what shifted from Isaiah; and (4) L3 ('while religious men stand face to face with their Savior without knowing him') slightly overstates John 1:19\u201328, where v. 26 states 'there hath stood one in the midst of you, whom you know not' and Jesus approaches John 'the next day' (v. 29).","required_result":"While revising sections/20-homily.tex for HOM-008 and HOM-009, consider smoothing these four moments in plain spoken English: bridge L19\u2013L21 by noting that John, shining with prophetic knowledge, openly confesses what he does not know; name both places at L23 ('In the entrance psalm and again at the Offertory...'); include 'Say to the fainthearted:' at L25 so the shift to direct address is audible; and tighten L3 from 'stand face to face with their Savior' to 'stand in the midst of their Savior' (or 'live beside their Savior').","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

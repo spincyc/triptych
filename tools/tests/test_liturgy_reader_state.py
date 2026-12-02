@@ -3301,13 +3301,23 @@ class ParityTests(unittest.TestCase):
                                         for one in day["events"]))
 
     def test_unsettled_course_does_not_resolve_other_ambiguity(self) -> None:
-        for mutation in ("precedence", "coequal", "settled", "winner", "missing-winner"):
+        for mutation in ("precedence", "settled", "winner", "missing-winner"):
             with self.subTest(mutation=mutation):
                 with self.assertRaisesRegex(
                     AssertionError, "no deterministic or explicitly selected formulary"
                 ):
                     node_call({"op": "unsettled-day-course", "date": "2026-01-12",
                                "language": "en", "mutation": mutation})
+
+    def test_unsettled_reading_options_require_an_explicit_selection(self) -> None:
+        result = node_call({"op": "unsettled-day-course", "date": "2026-01-12",
+                            "language": "en", "mutation": "coequal"})
+        self.assertIsNone(result["day"]["resolved"])
+        self.assertEqual(result["day"]["events"], [])
+        choice, = result["day"]["unresolvedChoices"]
+        self.assertEqual(choice["id"], "calendar-reading")
+        self.assertEqual(len(choice["options"]), 2)
+        self.assertEqual(result["explicit"]["resolved"]["standing"], "unresolved")
 
     def test_postconciliar_2026_2027_weekday_and_sunday_cli_browser_cycle_parity(self) -> None:
         cases = (

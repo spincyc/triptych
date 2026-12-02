@@ -612,20 +612,20 @@ class CompleteMissalReportTests(unittest.TestCase):
             self.assertEqual(set(row), {"mass", "target", "group", "candidates"})
 
         english = pre_1955["textual"]["filled_text_slots"]["english"]
-        # The inherited ledger adds the nine collated Cummiskey orations for
-        # Pentecost 13-15 (1733ef528) and four Pentecost 19 slots (d34f6a2d8).
-        # Removing precisely those thirteen entries reproduces the former 86.
-        # 2026-10-19 (C3 1962 Pentecost): seven Pentecost entries (Cummiskey
-        # Collect, Secret and Postcommunion; Lasance Introit, Gospel, Offertory
-        # and Communion) are inherited too, giving 106; the Lasance Pentecost
-        # Alleluia bound the same day (G14 lane) gives 107. The 2026-10-21..26
-        # English recoveries gave 1168, as the accepted receipt
-        # workflows/reviews/missal-reader-completion-2026-10-26/
-        # source-review-final-source180-presentation-v2.json records.
-        # The accepted source-batch-checkpoint-v1.json epoch now binds 1373
-        # inherited uses; pre1955-inherited-exclusion-successor-v2.json
-        # (ec4ce81a...) conserves the exact inherited exclusion scope.
-        self.assertEqual(english["with_english"], 1373)
+        propers = next(row["propers"] for row in report["coverage"]
+                       if row["calendar"] == "roman-pre-1955")
+        availability = next(row for row in propers["languages"] if row["lang"] == "en")
+        # The effective translation ledger and the projected reader classify the
+        # same unique targets. Historical and study English both count as available.
+        self.assertGreaterEqual(english["slots"], 1413)
+        self.assertEqual(english["slots"], availability["targets"])
+        self.assertEqual(english["with_english"], availability["available_targets"])
+        self.assertEqual(english["with_english"], english["slots"])
+        self.assertEqual(english["ledgered_untranslated"], 0)
+        self.assertEqual(english["unaccounted"], 0)
+        self.assertGreater(availability["relationships"]["historical-antecedent"], 0)
+        self.assertGreater(availability["relationships"]["study-translation"], 0)
+        self.assertEqual(availability["exact_target_targets"], 0)
         self.assertEqual(
             english["translation_ledger_calendars"],
             ["roman-1962", "roman-pre-1955"],

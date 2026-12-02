@@ -1,5 +1,5 @@
 {
- "generation_commit": "38f6404377e7f1b65f929dc55b2be2a4c7298d25",
+ "generation_commit": "e1802951903fbbcb674224e409f6070cd53d8c01",
  "readers": {
   "claude/articles/canon-law/clerical-celibacy-chastity-and-continence": {
    "canonical": "articles/canon-law/clerical-celibacy-chastity-and-continence",
@@ -556,52 +556,6 @@
    "release_status": "alpha",
    "source_format": "latex",
    "title": "Ontological Vertigo"
-  },
-  "claude/articles/faith/that-great-and-terrible-commerce": {
-   "canonical": "articles/faith/that-great-and-terrible-commerce",
-   "command": [
-    "tools/tpt",
-    "print-document",
-    "build",
-    "--document",
-    "publication:claude/articles/faith/that-great-and-terrible-commerce"
-   ],
-   "declaration": {
-    "blocking_constructs": [],
-    "document": "articles/faith/that-great-and-terrible-commerce",
-    "eligibility": "eligible",
-    "record_type": "web-edition",
-    "reviewed": "2026-11-30",
-    "schema": 1
-   },
-   "dependencies": [
-    "Makefile",
-    "src/claude/articles/faith/that-great-and-terrible-commerce/generation-metadata.tex",
-    "src/claude/articles/faith/that-great-and-terrible-commerce/main.tex"
-   ],
-   "dependency_model": "selected Make target; recorder-checked during compilation",
-   "dependency_roots": [
-    "src/claude/articles/faith/that-great-and-terrible-commerce",
-    "src/common"
-   ],
-   "document": "articles/faith/that-great-and-terrible-commerce",
-   "edition": "main",
-   "entrypoint": "src/claude/articles/faith/that-great-and-terrible-commerce/main.tex",
-   "family": "publication",
-   "formats": [
-    "pdf"
-   ],
-   "id": "publication:claude/articles/faith/that-great-and-terrible-commerce",
-   "kind": "article-faith",
-   "provider": "claude",
-   "qualifications": [
-    "Canonical authored layout, figures and source notices are preserved.",
-    "Generated output is not a new visual-review or publication approval."
-   ],
-   "recipe": "make doc",
-   "release_status": "alpha",
-   "source_format": "latex",
-   "title": "That Great and Terrible Commerce"
   },
   "claude/articles/faith/the-due-return": {
    "canonical": "articles/faith/the-due-return",
@@ -3768,156 +3722,6 @@
    "source_format": "latex",
    "title": "All Saints: A Concise Study of the Proper in the 1962 Roman Missal"
   },
-  "claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception": {
-   "canonical": "liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception",
-   "command": [
-    "tools/tpt",
-    "print-document",
-    "build",
-    "--document",
-    "publication:claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"
-   ],
-   "declaration": {
-    "blocking_constructs": [],
-    "document": "liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception",
-    "eligibility": "eligible",
-    "inspected": "2026-12-01",
-    "inspected_by": "Anthropic Claude (claude-opus-5-5): proper-study v20 run fd80daa91a9048d8 independent web-review iteration 0",
-    "inspection": "Iteration 0 reconverted the committed sources with tools/web-edition (pandoc 3.11) and every converter fidelity audit, reproducing the reviewed bytes. It compared each source component in main.tex order, the generated Scriptural Date and Location appendix with its chronology annotation rows expanded, and the apparatus with the Markdown word by word and paragraph by paragraph, and found the complete text in order; checked the 10 H2 and 48 H3 headings, the fourteen proper-element anchors, the three interpretation anchors and the internal date-location link, each interpretation's four senses, the map, comparison and date tables, the 32 quotation blocks, and the absence of footnotes, TeX debris and model metadata, with the revision stamp and rights colophon present; matched the 14 Latin and 18 English bodies with propers/verified.md; and read the registered CMAA 1962 facsimile at printed pages 437-438. The page was rendered with the site's Markdown renderer, table post-processing and reader markup under site.css and the publication reader CSS in headless Chromium at 1280 px and 390 px (conversion SHA-256 4a9b6827018c5942e62e845b59fdb7bd3fcafbf26f12eb763e15c0e4ef343fd3). The full site reader shell, the synthesis and homily readers and all PDFs were outside this inspection.",
-    "record_type": "web-edition",
-    "reviewed": "2026-11-30",
-    "schema": 1
-   },
-   "dependencies": [
-    "Makefile",
-    "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/generation-metadata.tex",
-    "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/main.tex",
-    "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/proper-components.toml"
-   ],
-   "dependency_model": "selected Make target; recorder-checked during compilation",
-   "dependency_roots": [
-    "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception",
-    "src/common"
-   ],
-   "document": "liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception",
-   "edition": "main",
-   "entrypoint": "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/main.tex",
-   "family": "publication",
-   "formats": [
-    "pdf"
-   ],
-   "id": "publication:claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception",
-   "kind": "proper-1962",
-   "provider": "claude",
-   "qualifications": [
-    "Canonical authored layout, figures and source notices are preserved.",
-    "Generated output is not a new visual-review or publication approval."
-   ],
-   "recipe": "make doc",
-   "release_status": "alpha",
-   "source_format": "latex",
-   "title": "The Immaculate Conception of the Blessed Virgin Mary: A Study of the Proper in the 1962 Roman Missal"
-  },
-  "claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception-homily": {
-   "canonical": "liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception",
-   "command": [
-    "tools/tpt",
-    "print-document",
-    "build",
-    "--document",
-    "publication:claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception-homily"
-   ],
-   "declaration": {
-    "blocking_constructs": [],
-    "document": "liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception",
-    "eligibility": "eligible",
-    "inspected": "2026-12-01",
-    "inspected_by": "Anthropic Claude (claude-opus-5-5): proper-study v20 run fd80daa91a9048d8 independent web-review iteration 0",
-    "inspection": "Iteration 0 reconverted the committed sources with tools/web-edition (pandoc 3.11) and every converter fidelity audit, reproducing the reviewed bytes. It compared each source component in main.tex order, the generated Scriptural Date and Location appendix with its chronology annotation rows expanded, and the apparatus with the Markdown word by word and paragraph by paragraph, and found the complete text in order; checked the 10 H2 and 48 H3 headings, the fourteen proper-element anchors, the three interpretation anchors and the internal date-location link, each interpretation's four senses, the map, comparison and date tables, the 32 quotation blocks, and the absence of footnotes, TeX debris and model metadata, with the revision stamp and rights colophon present; matched the 14 Latin and 18 English bodies with propers/verified.md; and read the registered CMAA 1962 facsimile at printed pages 437-438. The page was rendered with the site's Markdown renderer, table post-processing and reader markup under site.css and the publication reader CSS in headless Chromium at 1280 px and 390 px (conversion SHA-256 4a9b6827018c5942e62e845b59fdb7bd3fcafbf26f12eb763e15c0e4ef343fd3). The full site reader shell, the synthesis and homily readers and all PDFs were outside this inspection.",
-    "record_type": "web-edition",
-    "reviewed": "2026-11-30",
-    "schema": 1
-   },
-   "dependencies": [
-    "Makefile",
-    "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/generation-metadata.tex",
-    "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/homily.tex",
-    "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/proper-components.toml"
-   ],
-   "dependency_model": "selected Make target; recorder-checked during compilation",
-   "dependency_roots": [
-    "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception",
-    "src/common"
-   ],
-   "document": "liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception-homily",
-   "edition": "homily",
-   "entrypoint": "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/homily.tex",
-   "family": "publication",
-   "formats": [
-    "pdf"
-   ],
-   "id": "publication:claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception-homily",
-   "kind": "proper-1962",
-   "provider": "claude",
-   "qualifications": [
-    "Canonical authored layout, figures and source notices are preserved.",
-    "Generated output is not a new visual-review or publication approval."
-   ],
-   "recipe": "make doc",
-   "release_status": "alpha",
-   "source_format": "latex",
-   "title": "The Immaculate Conception of the Blessed Virgin Mary: By the Death of Her Son, Foreseen"
-  },
-  "claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception-synthesis": {
-   "canonical": "liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception",
-   "command": [
-    "tools/tpt",
-    "print-document",
-    "build",
-    "--document",
-    "publication:claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception-synthesis"
-   ],
-   "declaration": {
-    "blocking_constructs": [],
-    "document": "liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception",
-    "eligibility": "eligible",
-    "inspected": "2026-12-01",
-    "inspected_by": "Anthropic Claude (claude-opus-5-5): proper-study v20 run fd80daa91a9048d8 independent web-review iteration 0",
-    "inspection": "Iteration 0 reconverted the committed sources with tools/web-edition (pandoc 3.11) and every converter fidelity audit, reproducing the reviewed bytes. It compared each source component in main.tex order, the generated Scriptural Date and Location appendix with its chronology annotation rows expanded, and the apparatus with the Markdown word by word and paragraph by paragraph, and found the complete text in order; checked the 10 H2 and 48 H3 headings, the fourteen proper-element anchors, the three interpretation anchors and the internal date-location link, each interpretation's four senses, the map, comparison and date tables, the 32 quotation blocks, and the absence of footnotes, TeX debris and model metadata, with the revision stamp and rights colophon present; matched the 14 Latin and 18 English bodies with propers/verified.md; and read the registered CMAA 1962 facsimile at printed pages 437-438. The page was rendered with the site's Markdown renderer, table post-processing and reader markup under site.css and the publication reader CSS in headless Chromium at 1280 px and 390 px (conversion SHA-256 4a9b6827018c5942e62e845b59fdb7bd3fcafbf26f12eb763e15c0e4ef343fd3). The full site reader shell, the synthesis and homily readers and all PDFs were outside this inspection.",
-    "record_type": "web-edition",
-    "reviewed": "2026-11-30",
-    "schema": 1
-   },
-   "dependencies": [
-    "Makefile",
-    "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/generation-metadata.tex",
-    "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/proper-components.toml",
-    "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/synthesis.tex"
-   ],
-   "dependency_model": "selected Make target; recorder-checked during compilation",
-   "dependency_roots": [
-    "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception",
-    "src/common"
-   ],
-   "document": "liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception-synthesis",
-   "edition": "synthesis",
-   "entrypoint": "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/synthesis.tex",
-   "family": "publication",
-   "formats": [
-    "pdf"
-   ],
-   "id": "publication:claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception-synthesis",
-   "kind": "proper-1962",
-   "provider": "claude",
-   "qualifications": [
-    "Canonical authored layout, figures and source notices are preserved.",
-    "Generated output is not a new visual-review or publication approval."
-   ],
-   "recipe": "make doc",
-   "release_status": "alpha",
-   "source_format": "latex",
-   "title": "The Immaculate Conception of the Blessed Virgin Mary: A Concise Study of the Proper in the 1962 Roman Missal"
-  },
   "claude/liturgy/roman-rite/1962/reference/assembling-the-mass": {
    "canonical": "liturgy/roman-rite/1962/reference/assembling-the-mass",
    "command": [
@@ -4312,9 +4116,9 @@
     "blocking_constructs": [],
     "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b",
     "eligibility": "eligible",
-    "inspected": "2026-11-30",
-    "inspected_by": "Anthropic Claude (claude-opus-5-5): proper-study v20 run dcd652c81ff32c02 independent web-review iteration 0",
-    "inspection": "Reconverted the leaf with tools/web-edition and every converter fidelity audit and reproduced the reviewed bytes; aligned all 21,352 words of the authored sections, in main.tex order, against the Markdown and found all authored text present and in order; checked the 347 source italic spans against the rendered emphasis, the 41 Douay-Rheims verses of the seven English blocks against the tracked Challoner edition, the 11 H2 and 54 H3 headings against the source's sections and subsections, the three interpretations each with its own four-senses definition list, the seven blockquotes, the 12 proper-* appointed-text anchors, the four tables, the 11 contents links, the absence of TeX debris, unexpanded reader marks and model or run metadata, the revision stamp and the rights colophon; and rendered the article with the site's pinned Markdown pipeline inside the site layout template with site.css and the publication-reader CSS and JS in headless Chromium at 1280 and 390 px (conversion SHA-256 28fce44b1f639f542363c14385329121d7071dfc77db7d9c158baf5f6d4dee23). The sealed browser-products reader context, which refused mid-run and was built by hand for this leaf alone, the Generate PDF action, the deployed site, the synthesis and homily readers and all PDFs were outside this inspection.",
+    "inspected": "2026-12-01",
+    "inspected_by": "Anthropic Claude (claude-opus-5-5): independent web inspection after the 2026-11-30 post-publication correction, fresh Claude Code harness subagent at reasoning effort xhigh",
+    "inspection": "Reconverted the leaf at commit 76829cd529 with tools/web-edition and every converter fidelity audit, and a second conversion was byte-identical. Against the previously inspected bytes it differs only in the post-publication correction's passages, the Scriptural Date and Location rows and evidence regenerated from main's chronology, and the revision stamp. Aligned all 18,736 words of the authored sections, in main.tex order, against the Markdown: all authored text is present and in order, and the only additions are the shared map and branch table headers. Aligned the 1,513 words of the generated Scriptural Date and Location section against the current projection of the chronology corpus and found no difference. Checked the 358 italic spans (348 authored, 10 generated) against the rendered emphasis; the 41 Douay-Rheims verses of the seven English blocks against the tracked Challoner edition; the 11 H2 and 54 H3 headings against the source's sections and subsections; the three four-senses definition lists; the seven blockquotes; the 12 proper-* appointed-text anchors and all 27 source labels; the four tables, the chronology now 15 rows; the 11 contents links and 77 fragment links; the absence of TeX debris, unexpanded reader marks and model or run metadata; the revision stamp 2026-12-01T01:13:25Z; and the rights colophon. Rendered the article with the site's pinned Markdown pipeline inside the site layout template, with site.css and the publication-reader CSS and JS, in headless Chromium at 1280 and 390 px CSS viewports (conversion SHA-256 f53c271e9ad9be1646f4c5d9d6da9cd2fddeb07de096bfdc6ecd702b0063ab1d). tools/tpt web-edition check --leaf and make check-web-editions passed. The reader's browse context and its Generate PDF link were built by hand for this leaf alone. The sealed browser-products reader context, the Generate PDF action's behaviour, the deployed site, the synthesis and homily readers (beyond the converter's audits) and all PDFs were outside this inspection.",
     "record_type": "web-edition",
     "reviewed": "2026-11-30",
     "schema": 1
@@ -4362,9 +4166,9 @@
     "blocking_constructs": [],
     "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b",
     "eligibility": "eligible",
-    "inspected": "2026-11-30",
-    "inspected_by": "Anthropic Claude (claude-opus-5-5): proper-study v20 run dcd652c81ff32c02 independent web-review iteration 0",
-    "inspection": "Reconverted the leaf with tools/web-edition and every converter fidelity audit and reproduced the reviewed bytes; aligned all 21,352 words of the authored sections, in main.tex order, against the Markdown and found all authored text present and in order; checked the 347 source italic spans against the rendered emphasis, the 41 Douay-Rheims verses of the seven English blocks against the tracked Challoner edition, the 11 H2 and 54 H3 headings against the source's sections and subsections, the three interpretations each with its own four-senses definition list, the seven blockquotes, the 12 proper-* appointed-text anchors, the four tables, the 11 contents links, the absence of TeX debris, unexpanded reader marks and model or run metadata, the revision stamp and the rights colophon; and rendered the article with the site's pinned Markdown pipeline inside the site layout template with site.css and the publication-reader CSS and JS in headless Chromium at 1280 and 390 px (conversion SHA-256 28fce44b1f639f542363c14385329121d7071dfc77db7d9c158baf5f6d4dee23). The sealed browser-products reader context, which refused mid-run and was built by hand for this leaf alone, the Generate PDF action, the deployed site, the synthesis and homily readers and all PDFs were outside this inspection.",
+    "inspected": "2026-12-01",
+    "inspected_by": "Anthropic Claude (claude-opus-5-5): independent web inspection after the 2026-11-30 post-publication correction, fresh Claude Code harness subagent at reasoning effort xhigh",
+    "inspection": "Reconverted the leaf at commit 76829cd529 with tools/web-edition and every converter fidelity audit, and a second conversion was byte-identical. Against the previously inspected bytes it differs only in the post-publication correction's passages, the Scriptural Date and Location rows and evidence regenerated from main's chronology, and the revision stamp. Aligned all 18,736 words of the authored sections, in main.tex order, against the Markdown: all authored text is present and in order, and the only additions are the shared map and branch table headers. Aligned the 1,513 words of the generated Scriptural Date and Location section against the current projection of the chronology corpus and found no difference. Checked the 358 italic spans (348 authored, 10 generated) against the rendered emphasis; the 41 Douay-Rheims verses of the seven English blocks against the tracked Challoner edition; the 11 H2 and 54 H3 headings against the source's sections and subsections; the three four-senses definition lists; the seven blockquotes; the 12 proper-* appointed-text anchors and all 27 source labels; the four tables, the chronology now 15 rows; the 11 contents links and 77 fragment links; the absence of TeX debris, unexpanded reader marks and model or run metadata; the revision stamp 2026-12-01T01:13:25Z; and the rights colophon. Rendered the article with the site's pinned Markdown pipeline inside the site layout template, with site.css and the publication-reader CSS and JS, in headless Chromium at 1280 and 390 px CSS viewports (conversion SHA-256 f53c271e9ad9be1646f4c5d9d6da9cd2fddeb07de096bfdc6ecd702b0063ab1d). tools/tpt web-edition check --leaf and make check-web-editions passed. The reader's browse context and its Generate PDF link were built by hand for this leaf alone. The sealed browser-products reader context, the Generate PDF action's behaviour, the deployed site, the synthesis and homily readers (beyond the converter's audits) and all PDFs were outside this inspection.",
     "record_type": "web-edition",
     "reviewed": "2026-11-30",
     "schema": 1
@@ -4412,9 +4216,9 @@
     "blocking_constructs": [],
     "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b",
     "eligibility": "eligible",
-    "inspected": "2026-11-30",
-    "inspected_by": "Anthropic Claude (claude-opus-5-5): proper-study v20 run dcd652c81ff32c02 independent web-review iteration 0",
-    "inspection": "Reconverted the leaf with tools/web-edition and every converter fidelity audit and reproduced the reviewed bytes; aligned all 21,352 words of the authored sections, in main.tex order, against the Markdown and found all authored text present and in order; checked the 347 source italic spans against the rendered emphasis, the 41 Douay-Rheims verses of the seven English blocks against the tracked Challoner edition, the 11 H2 and 54 H3 headings against the source's sections and subsections, the three interpretations each with its own four-senses definition list, the seven blockquotes, the 12 proper-* appointed-text anchors, the four tables, the 11 contents links, the absence of TeX debris, unexpanded reader marks and model or run metadata, the revision stamp and the rights colophon; and rendered the article with the site's pinned Markdown pipeline inside the site layout template with site.css and the publication-reader CSS and JS in headless Chromium at 1280 and 390 px (conversion SHA-256 28fce44b1f639f542363c14385329121d7071dfc77db7d9c158baf5f6d4dee23). The sealed browser-products reader context, which refused mid-run and was built by hand for this leaf alone, the Generate PDF action, the deployed site, the synthesis and homily readers and all PDFs were outside this inspection.",
+    "inspected": "2026-12-01",
+    "inspected_by": "Anthropic Claude (claude-opus-5-5): independent web inspection after the 2026-11-30 post-publication correction, fresh Claude Code harness subagent at reasoning effort xhigh",
+    "inspection": "Reconverted the leaf at commit 76829cd529 with tools/web-edition and every converter fidelity audit, and a second conversion was byte-identical. Against the previously inspected bytes it differs only in the post-publication correction's passages, the Scriptural Date and Location rows and evidence regenerated from main's chronology, and the revision stamp. Aligned all 18,736 words of the authored sections, in main.tex order, against the Markdown: all authored text is present and in order, and the only additions are the shared map and branch table headers. Aligned the 1,513 words of the generated Scriptural Date and Location section against the current projection of the chronology corpus and found no difference. Checked the 358 italic spans (348 authored, 10 generated) against the rendered emphasis; the 41 Douay-Rheims verses of the seven English blocks against the tracked Challoner edition; the 11 H2 and 54 H3 headings against the source's sections and subsections; the three four-senses definition lists; the seven blockquotes; the 12 proper-* appointed-text anchors and all 27 source labels; the four tables, the chronology now 15 rows; the 11 contents links and 77 fragment links; the absence of TeX debris, unexpanded reader marks and model or run metadata; the revision stamp 2026-12-01T01:13:25Z; and the rights colophon. Rendered the article with the site's pinned Markdown pipeline inside the site layout template, with site.css and the publication-reader CSS and JS, in headless Chromium at 1280 and 390 px CSS viewports (conversion SHA-256 f53c271e9ad9be1646f4c5d9d6da9cd2fddeb07de096bfdc6ecd702b0063ab1d). tools/tpt web-edition check --leaf and make check-web-editions passed. The reader's browse context and its Generate PDF link were built by hand for this leaf alone. The sealed browser-products reader context, the Generate PDF action's behaviour, the deployed site, the synthesis and homily readers (beyond the converter's audits) and all PDFs were outside this inspection.",
     "record_type": "web-edition",
     "reviewed": "2026-11-30",
     "schema": 1
@@ -5442,52 +5246,6 @@
    "release_status": "alpha",
    "source_format": "latex",
    "title": "Guadalupe: The Tepeyac Tradition, Its Documents, and Its Ecclesial Reception"
-  },
-  "claude/theology/mariology/immaculate-conception": {
-   "canonical": "theology/mariology/immaculate-conception",
-   "command": [
-    "tools/tpt",
-    "print-document",
-    "build",
-    "--document",
-    "publication:claude/theology/mariology/immaculate-conception"
-   ],
-   "declaration": {
-    "blocking_constructs": [],
-    "document": "theology/mariology/immaculate-conception",
-    "eligibility": "eligible",
-    "record_type": "web-edition",
-    "reviewed": "2026-11-30",
-    "schema": 1
-   },
-   "dependencies": [
-    "Makefile",
-    "src/claude/theology/mariology/immaculate-conception/generation-metadata.tex",
-    "src/claude/theology/mariology/immaculate-conception/main.tex"
-   ],
-   "dependency_model": "selected Make target; recorder-checked during compilation",
-   "dependency_roots": [
-    "src/claude/theology/mariology/immaculate-conception",
-    "src/common"
-   ],
-   "document": "theology/mariology/immaculate-conception",
-   "edition": "main",
-   "entrypoint": "src/claude/theology/mariology/immaculate-conception/main.tex",
-   "family": "publication",
-   "formats": [
-    "pdf"
-   ],
-   "id": "publication:claude/theology/mariology/immaculate-conception",
-   "kind": "marian-monograph",
-   "provider": "claude",
-   "qualifications": [
-    "Canonical authored layout, figures and source notices are preserved.",
-    "Generated output is not a new visual-review or publication approval."
-   ],
-   "recipe": "make doc",
-   "release_status": "alpha",
-   "source_format": "latex",
-   "title": "The Immaculate Conception: The Feast of the Eighth of December"
   },
   "claude/theology/mariology/la-salette": {
    "canonical": "theology/mariology/la-salette",
@@ -6913,6 +6671,156 @@
    "source_format": "latex",
    "title": "Second Sunday of Advent: Concise Study (1962 Roman Missal)"
   },
+  "gemini/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent": {
+   "canonical": "liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gemini/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "document": "liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent",
+    "eligibility": "eligible",
+    "inspected": "2026-12-02",
+    "inspected_by": "gemini (proper-study v20 run c7211069584a7010, cold web-review iteration 0)",
+    "inspection": "Independent cold web-review (iteration 0, PASS, 0 findings) verified the full converted Markdown (148,736 bytes, 808 lines, 22,709 words; sha256:9e0260a8fe7ba615acdc270bacf1a6901e5d513bd16420f6ebbef4193c3c60f0; derived revision timestamp 2026-12-01T23:47:34Z on committed source closure e8dbf2682a) and its rendered HTML via scripts/_markdown_render.py, scripts/_web_reader_markup.py, scripts/_publication_reader.py, release/public-alpha/layout.html, release/public-alpha/assets/site.css, and src/web/browser/shared/publication-reader.css in headless Chromium DOM audits and visual screenshots at 1280px, 760px, 500px, and 375px widths against canonical TeX sources (main.tex, sections/01-10, generated/scriptural-date-location.tex, research/chronology-table.tex, research/chronology-annotations.tex, generation-metadata.tex, propers/verified.md) with 23/23 primary-witness quotation spot-checks in src/sources/works/; synthesis (52,886 bytes) and homily (18,733 bytes) companions remain converter-verified only.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-01",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gemini/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/generation-metadata.tex",
+    "src/gemini/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/main.tex",
+    "src/gemini/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/proper-components.toml"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gemini/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent",
+   "edition": "main",
+   "entrypoint": "src/gemini/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gemini/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent",
+   "kind": "proper-1962",
+   "provider": "gemini",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Third Sunday of Advent: 1962 Roman Missal Study"
+  },
+  "gemini/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent-homily": {
+   "canonical": "liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gemini/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent-homily"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "document": "liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent",
+    "eligibility": "eligible",
+    "inspected": "2026-12-02",
+    "inspected_by": "gemini (proper-study v20 run c7211069584a7010, cold web-review iteration 0)",
+    "inspection": "Independent cold web-review (iteration 0, PASS, 0 findings) verified the full converted Markdown (148,736 bytes, 808 lines, 22,709 words; sha256:9e0260a8fe7ba615acdc270bacf1a6901e5d513bd16420f6ebbef4193c3c60f0; derived revision timestamp 2026-12-01T23:47:34Z on committed source closure e8dbf2682a) and its rendered HTML via scripts/_markdown_render.py, scripts/_web_reader_markup.py, scripts/_publication_reader.py, release/public-alpha/layout.html, release/public-alpha/assets/site.css, and src/web/browser/shared/publication-reader.css in headless Chromium DOM audits and visual screenshots at 1280px, 760px, 500px, and 375px widths against canonical TeX sources (main.tex, sections/01-10, generated/scriptural-date-location.tex, research/chronology-table.tex, research/chronology-annotations.tex, generation-metadata.tex, propers/verified.md) with 23/23 primary-witness quotation spot-checks in src/sources/works/; synthesis (52,886 bytes) and homily (18,733 bytes) companions remain converter-verified only.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-01",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gemini/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/generation-metadata.tex",
+    "src/gemini/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/homily.tex",
+    "src/gemini/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/proper-components.toml"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gemini/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent-homily",
+   "edition": "homily",
+   "entrypoint": "src/gemini/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/homily.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gemini/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent-homily",
+   "kind": "proper-1962",
+   "provider": "gemini",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Third Sunday of Advent: Homily (1962 Roman Missal)"
+  },
+  "gemini/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent-synthesis": {
+   "canonical": "liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gemini/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent-synthesis"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "document": "liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent",
+    "eligibility": "eligible",
+    "inspected": "2026-12-02",
+    "inspected_by": "gemini (proper-study v20 run c7211069584a7010, cold web-review iteration 0)",
+    "inspection": "Independent cold web-review (iteration 0, PASS, 0 findings) verified the full converted Markdown (148,736 bytes, 808 lines, 22,709 words; sha256:9e0260a8fe7ba615acdc270bacf1a6901e5d513bd16420f6ebbef4193c3c60f0; derived revision timestamp 2026-12-01T23:47:34Z on committed source closure e8dbf2682a) and its rendered HTML via scripts/_markdown_render.py, scripts/_web_reader_markup.py, scripts/_publication_reader.py, release/public-alpha/layout.html, release/public-alpha/assets/site.css, and src/web/browser/shared/publication-reader.css in headless Chromium DOM audits and visual screenshots at 1280px, 760px, 500px, and 375px widths against canonical TeX sources (main.tex, sections/01-10, generated/scriptural-date-location.tex, research/chronology-table.tex, research/chronology-annotations.tex, generation-metadata.tex, propers/verified.md) with 23/23 primary-witness quotation spot-checks in src/sources/works/; synthesis (52,886 bytes) and homily (18,733 bytes) companions remain converter-verified only.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-01",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gemini/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/generation-metadata.tex",
+    "src/gemini/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/proper-components.toml",
+    "src/gemini/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/synthesis.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gemini/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent-synthesis",
+   "edition": "synthesis",
+   "entrypoint": "src/gemini/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/synthesis.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gemini/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent-synthesis",
+   "kind": "proper-1962",
+   "provider": "gemini",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Third Sunday of Advent: 1962 Roman Missal Concise Study"
+  },
   "gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception": {
    "canonical": "liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception",
    "command": [
@@ -7541,6 +7449,156 @@
    "release_status": "alpha",
    "source_format": "latex",
    "title": "First Sunday of Advent, Year B: Concise Study"
+  },
+  "gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b": {
+   "canonical": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b",
+    "eligibility": "eligible",
+    "inspected": "2026-12-01",
+    "inspected_by": "gemini (gemini-4-neon, proper-study v20 run 573c2841e0ad0156, cold web-review iteration 1)",
+    "inspection": "Independent cold web-review (iteration 1, PASS, 0 blocking/advisory findings, 2 non-blocking observations) verified the canonical expansive study conversion (551 lines, 114,860 bytes, 18,361/18,361 words, 0 diffs; sha256:623c8b5033ee198708c2efe5493942bad19df39d882ac19c926bd931c8450901, source commit b4310c7518, derived revision 2026-12-01T00:59:41Z) against canonical TeX sources (main.tex, sections/10-95, generated/scriptural-date-location.tex, research/chronology-table.tex, research/chronology-annotations.tex), retrieved Scripture, and rights-limited records, rendered HTML via locked Markdown 3.10.3 (scripts/_markdown_render.py and scripts/_web_reader_markup.py), and inspected a standalone headless Chromium preview with release/public-alpha/assets/site.css and src/web/browser/shared/publication-reader.css across 1280px, 760px, 500px, and 375px viewports (full tools/public-alpha site toolbar/JS navigation not yet installed at review time). Synthesis and homily companion readers remain converter-verified only.",
+    "record_type": "web-edition",
+    "reviewed": "2026-11-30",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/generation-metadata.tex",
+    "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/main.tex",
+    "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/proper-components.toml"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b",
+   "edition": "main",
+   "entrypoint": "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b",
+   "kind": "proper-postconciliar",
+   "provider": "gemini",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Second Sunday of Advent, Year B: Expansive Study"
+  },
+  "gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b-homily": {
+   "canonical": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b-homily"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b",
+    "eligibility": "eligible",
+    "inspected": "2026-12-01",
+    "inspected_by": "gemini (gemini-4-neon, proper-study v20 run 573c2841e0ad0156, cold web-review iteration 1)",
+    "inspection": "Independent cold web-review (iteration 1, PASS, 0 blocking/advisory findings, 2 non-blocking observations) verified the canonical expansive study conversion (551 lines, 114,860 bytes, 18,361/18,361 words, 0 diffs; sha256:623c8b5033ee198708c2efe5493942bad19df39d882ac19c926bd931c8450901, source commit b4310c7518, derived revision 2026-12-01T00:59:41Z) against canonical TeX sources (main.tex, sections/10-95, generated/scriptural-date-location.tex, research/chronology-table.tex, research/chronology-annotations.tex), retrieved Scripture, and rights-limited records, rendered HTML via locked Markdown 3.10.3 (scripts/_markdown_render.py and scripts/_web_reader_markup.py), and inspected a standalone headless Chromium preview with release/public-alpha/assets/site.css and src/web/browser/shared/publication-reader.css across 1280px, 760px, 500px, and 375px viewports (full tools/public-alpha site toolbar/JS navigation not yet installed at review time). Synthesis and homily companion readers remain converter-verified only.",
+    "record_type": "web-edition",
+    "reviewed": "2026-11-30",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/generation-metadata.tex",
+    "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/homily.tex",
+    "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/proper-components.toml"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b-homily",
+   "edition": "homily",
+   "entrypoint": "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/homily.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b-homily",
+   "kind": "proper-postconciliar",
+   "provider": "gemini",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Second Sunday of Advent, Year B: Homily"
+  },
+  "gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b-synthesis": {
+   "canonical": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b-synthesis"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b",
+    "eligibility": "eligible",
+    "inspected": "2026-12-01",
+    "inspected_by": "gemini (gemini-4-neon, proper-study v20 run 573c2841e0ad0156, cold web-review iteration 1)",
+    "inspection": "Independent cold web-review (iteration 1, PASS, 0 blocking/advisory findings, 2 non-blocking observations) verified the canonical expansive study conversion (551 lines, 114,860 bytes, 18,361/18,361 words, 0 diffs; sha256:623c8b5033ee198708c2efe5493942bad19df39d882ac19c926bd931c8450901, source commit b4310c7518, derived revision 2026-12-01T00:59:41Z) against canonical TeX sources (main.tex, sections/10-95, generated/scriptural-date-location.tex, research/chronology-table.tex, research/chronology-annotations.tex), retrieved Scripture, and rights-limited records, rendered HTML via locked Markdown 3.10.3 (scripts/_markdown_render.py and scripts/_web_reader_markup.py), and inspected a standalone headless Chromium preview with release/public-alpha/assets/site.css and src/web/browser/shared/publication-reader.css across 1280px, 760px, 500px, and 375px viewports (full tools/public-alpha site toolbar/JS navigation not yet installed at review time). Synthesis and homily companion readers remain converter-verified only.",
+    "record_type": "web-edition",
+    "reviewed": "2026-11-30",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/generation-metadata.tex",
+    "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/proper-components.toml",
+    "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/synthesis.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b-synthesis",
+   "edition": "synthesis",
+   "entrypoint": "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/synthesis.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b-synthesis",
+   "kind": "proper-postconciliar",
+   "provider": "gemini",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Second Sunday of Advent, Year B: Concise Study"
   },
   "gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/advent": {
    "canonical": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/advent",
@@ -12049,6 +12107,156 @@
    "release_status": "alpha",
    "source_format": "latex",
    "title": "Second Sunday of Advent: The Answer John Receives"
+  },
+  "gpt/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent": {
+   "canonical": "liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "document": "liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent",
+    "eligibility": "eligible",
+    "inspected": "2026-12-01",
+    "inspected_by": "gpt, proper-study v20 run ee78737ed037f9e7, web-review iteration 0, and independent review after main integration",
+    "inspection": "Compared the site-rendered article with 189 authored TeX section lines in order and checked 46 notes, eleven bilingual appointments, both interpretations and their four senses, two tables and all 103 internal link targets. The review covered article HTML. After main integration, an independent comparison verified that only the revision timestamp changed. Current conversion SHA-256 1dd29642b8be22124f974b7633e4b96315e441f5eb617f3a810bd36aefa85089.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-01",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/generation-metadata.tex",
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/main.tex",
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/proper-components.toml"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent",
+   "edition": "main",
+   "entrypoint": "src/gpt/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent",
+   "kind": "proper-1962",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Third Sunday of Advent: The Lord Who Stands Among You"
+  },
+  "gpt/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent-homily": {
+   "canonical": "liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent-homily"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "document": "liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent",
+    "eligibility": "eligible",
+    "inspected": "2026-12-01",
+    "inspected_by": "gpt, proper-study v20 run ee78737ed037f9e7, web-review iteration 0, and independent review after main integration",
+    "inspection": "Compared the site-rendered article with 189 authored TeX section lines in order and checked 46 notes, eleven bilingual appointments, both interpretations and their four senses, two tables and all 103 internal link targets. The review covered article HTML. After main integration, an independent comparison verified that only the revision timestamp changed. Current conversion SHA-256 1dd29642b8be22124f974b7633e4b96315e441f5eb617f3a810bd36aefa85089.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-01",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/generation-metadata.tex",
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/homily.tex",
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/proper-components.toml"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent-homily",
+   "edition": "homily",
+   "entrypoint": "src/gpt/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/homily.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent-homily",
+   "kind": "proper-1962",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Third Sunday of Advent: Drawing Near to the Judge"
+  },
+  "gpt/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent-synthesis": {
+   "canonical": "liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent-synthesis"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "document": "liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent",
+    "eligibility": "eligible",
+    "inspected": "2026-12-01",
+    "inspected_by": "gpt, proper-study v20 run ee78737ed037f9e7, web-review iteration 0, and independent review after main integration",
+    "inspection": "Compared the site-rendered article with 189 authored TeX section lines in order and checked 46 notes, eleven bilingual appointments, both interpretations and their four senses, two tables and all 103 internal link targets. The review covered article HTML. After main integration, an independent comparison verified that only the revision timestamp changed. Current conversion SHA-256 1dd29642b8be22124f974b7633e4b96315e441f5eb617f3a810bd36aefa85089.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-01",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/generation-metadata.tex",
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/proper-components.toml",
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/synthesis.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent-synthesis",
+   "edition": "synthesis",
+   "entrypoint": "src/gpt/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/synthesis.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent-synthesis",
+   "kind": "proper-1962",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Third Sunday of Advent: One Stands Among You"
   },
   "gpt/liturgy/roman-rite/1962/propers/temporal/39-trinity-sunday": {
    "canonical": "liturgy/roman-rite/1962/propers/temporal/39-trinity-sunday",

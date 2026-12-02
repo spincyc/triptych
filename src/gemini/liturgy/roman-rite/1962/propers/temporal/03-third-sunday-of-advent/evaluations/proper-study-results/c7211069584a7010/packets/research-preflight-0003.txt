@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v20
+WORKFLOW_DIGEST: 81d5ea24d5b46f918fcf703ca2c7f13dd9b7154fa34b674219fac23785449f64
+RUN_ID: c7211069584a7010
+COMMIT: 8e7095fc7ec13d92b7b5bd86ce2a6a1e70cfb291
+STAGE: research-preflight
+ITERATION: 3
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"2026-12-13","proper":"liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent","provider":"gemini","research_handoff":"none"}
+DOCUMENT_ROOT: src/gemini/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"RES-013","location":"research/scope.md lines 43, 49; research/source-bindings.toml line 491; propers/retrieved.txt lines 271, 296","problem":"Two minor internal citation/prefix slips remain: (1) research/scope.md lines 43 and 49 give the NPNF1 Vol. 8 line range for St. Augustine's Enarratio on Ps 84 (Heb. 85) as L41518-41863, which stops inside English sec. 12 twenty-nine lines before English sec. 13 (Latin sec. 16, lines 41872-41892) containing Augustine's 'Prepare the way of the Lord' bridge to John the Baptist (whereas research/source-dispositions.toml line 691 already records the accurate endpoint 41892), and research/source-bindings.toml line 491 lists '84.1-16' on NPNF1 Vol. 8 (ccel-npnf108-text-d6841950) without noting that the NPNF1 English edition numbers Ps 84 as secs. 1-13 (corresponding to Latin PL secs. 1-16); and (2) propers/retrieved.txt lines 271 and 296 (inside Tournai Desclee 1889's abolished pre-1955 seasonal orations De S. Maria and Vel pro Papa) print truncated line-number prefixes '1304:' and '1329:' instead of '11304:' and '11329:' (the quoted OCR text itself matches lines 11304 and 11329 verbatim).","required_result":"Update NPNF1 8 L41518-41863 to L41518-41892 in research/scope.md lines 43 and 49, clarify the NPNF1 English section numbering ('84.1-13' corresponding to Latin '84.1-16') in research/source-bindings.toml line 491, and restore the missing leading '1' in the line-number prefixes '11304:' and '11329:' at propers/retrieved.txt lines 271 and 296.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

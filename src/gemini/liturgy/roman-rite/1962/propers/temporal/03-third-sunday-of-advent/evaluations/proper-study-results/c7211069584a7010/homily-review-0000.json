@@ -1,0 +1,311 @@
+{
+  "disposition": "CHANGES_REQUIRED",
+  "findings": [
+    {
+      "id": "HOM-001",
+      "location": "src/gemini/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/sections/20-homily.tex (L5, L7, L9, L11, L13, L17, L19, L21, L23, L27)",
+      "problem": "A recurring lecture-style authority-naming pattern runs through the spoken body: 10 of the 12 exegetical paragraphs (11 explicit attributions in total) hand the paragraph's exegetical move to a named Father rather than carrying the argument in the preacher's own plain voice: 'St. John Chrysostom faces' (L5), 'Chrysostom calls' (L7), 'Chrysostom explains' (L9), 'St. Gregory the Great notes' (L11), 'Preaching on this Gospel at St. Peter's Basilica in Rome, St. Gregory asks' (L13), 'St. Augustine explains' (L17), 'St. Gregory sees' (L19), 'St. Gregory draws' (L21), 'St. Gregory says' and 'Preaching on that psalm, St. Augustine joins' (L23), and 'Preaching in Rome on this December fast, St. Leo the Great sets' (L27). Chrysostom is named in three consecutive paragraphs (L5-L9), Gregory five times across seven paragraphs (L11-L23), and the seminar-style participle 'Preaching...' recurs three times (L13, L23, L27) with detached Roman place cues ('at St. Peter's Basilica in Rome', 'in Rome') even though the speech never introduces today's stational church. This violates the homily and plain-prose criteria in guidance/liturgy/propers-three-documents.md ('The homily') and guidance/editorial.md ('Say what the texts say, plainly'), under which a speech that hands nearly every step to a named authority reads as a lecture assembled from quotations.",
+      "repair_target": "homily",
+      "required_result": "Recast the exegetical paragraphs in sections/20-homily.tex so the preacher's own plain voice carries the argument, retaining only selective named patristic attributions (roughly three to five natural places where a Father's name genuinely serves the listener, such as once for Chrysostom on Philippians, once for Gregory on John the Baptist, once for Augustine on Christ's humility or confession, and once for Leo's quoted December fast rule), cutting the repeated 'Preaching...' lecture formulas and detached Roman location credentials, and keeping full patristic attributions in sections/21-homily-note.tex. Plain rewrites illustrating the required register: (1) L7 ('Thanking God when life runs smoothly costs little, whereas Chrysostom calls thanksgiving inside hardship the medicine that heals grief and distress.') -> 'Thanking God when life runs smoothly costs little; bringing our petitions to him with thanksgiving inside hardship is the medicine that heals grief and distress.'; (2) L21 ('From John's lowliness, St. Gregory draws a plain warning: knowledge is a virtue, and humility is the guardian of virtue. Whoever gathers virtues without humility carries dust into the wind, and is blinded the worse by the dust he carries.') -> 'Knowledge is a real virtue, yet humility must guard it. Whoever gathers good works without humility carries dust into the wind, and is blinded the worse by the very dust he carries.'; (3) L23 ('St. Gregory says the road to the heart is straightened when we hear God's word in humility and live by his commandments, whereas pride, greed, and impurity bolt the gates of the soul.') -> 'The road to the heart is straightened when we hear God's word in humility and live by his commandments, whereas pride, greed, and impurity bolt the gates of the soul.'",
+      "severity": "blocking"
+    },
+    {
+      "id": "HOM-002",
+      "location": "src/gemini/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/sections/20-homily.tex (L25) and sections/21-homily-note.tex (L10)",
+      "problem": "The Communion paragraph at sections/20-homily.tex L25 introduces an oral self-contradiction and a textual-dependence regression. First, it tells the assembly, 'At Communion the choir takes up Isaiah's words to the fainthearted: \"Take courage, and fear not: behold your God will bring the revenge of recompense: God himself will come and will save you.\"' That falsely attributes the full Douay-Rheims/Vulgate text of Is. 35:4 (including 'the revenge of recompense' and second-person 'your God... will save you') to what the choir sings at Communion, contradicting the 1962 Communion antiphon ('Dicite: pusillanimes, confortamini et nolite timere: ecce Deus noster veniet, et salvabit nos') and contradicting the very next two sentences ('At the altar rail, the Church leaves out the words about vengeance... changing \"your God\" to \"our God,\" and \"will save you\" to \"will save us.\"'). Second, 'changing \"your God\" to \"our God,\" and \"will save you\" to \"will save us\"' (L25) and 'shift from \"your God... save you\" to communal \"our God... save us\"' (sections/21-homily-note.tex L10) imply that the Roman chant altered the Vulgate's second-person pronouns into first-person ones, regressing against the reviewed studies' settled textual control (sections/02-appointed-text.tex L97; sections/03-detailed-commentary.tex L66; sections/13-concise-themes.tex L27): the chant's communal first-person 'Deus noster... salvabit nos' agrees with the ancient Septuagint reading discussed by St. Jerome (PL 24, col. 389).",
+      "repair_target": "homily",
+      "required_result": "Rewrite sections/20-homily.tex L25 so that Isaiah 35:4 is quoted first as the prophet's promise ('In the prophet Isaiah, God sends heralds to the fainthearted: \"Take courage, and fear not: behold your God will bring the revenge of recompense: God himself will come and will save you.\"'), and the following sentences state clearly what the choir actually sings at Communion: leaving out the clause about vengeance at the altar rail, addressing the fainthearted directly, and singing with the ancient Greek Bible not 'your God' who 'will save you' but 'our God' who 'will save us.' Update sections/21-homily-note.tex L10 from 'shift from \"your God... save you\" to communal \"our God... save us\"' to neutral comparative wording matching the reviewed studies (noting agreement with the Septuagint reading discussed by St. Jerome).",
+      "severity": "blocking"
+    },
+    {
+      "id": "HOM-003",
+      "location": "src/gemini/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/sections/20-homily.tex (L5, L11, L19)",
+      "problem": "Three spoken-body passages misquote Scripture or misstate Gospel/patristic sources against the tracked primary witnesses: (1) At L5, 'Jesus' own sayings, \"Blessed are they that mourn,\" and \"Woe to you that laugh.\"' omits 'now' from Douay-Rheims Luke 6:25 ('Woe to you that now laugh: for you shall mourn and weep.'; Clementine Vulgate 'qui ridetis nunc') while also diverging from Chrysostom's NPNF rendering ('woe unto them that laugh'), producing a hybrid quotation matching neither witness. (2) At L11, 'priests and Levites sent by the Pharisees come from Jerusalem and demand of John, \"Who art thou?\" St. Gregory the Great notes they asked out of envy, not eagerness for truth' commits two errors: John 1:19 and 1:24 in the 1962 Missal and Douay-Rheims state that 'the Jews sent from Jerusalem priests and Levites' and later clarify that 'they that were sent were of the Pharisees' ('erant ex pharisaeis'), not 'sent by the Pharisees'; and St. Gregory the Great (Homiliae in Evangelia, Homily VII, section 3, PL 76, col. 1100) makes his remark about envy rather than eagerness for truth specifically on the Pharisaic delegates' later hostile challenge 'Why then dost thou baptize?' (vv. 24-25), not on the opening question 'Who art thou?' (v. 19), as the reviewed studies correctly record (sections/04-lane-hidden-presence.tex L38). (3) At L19, 'Under Israel's old law, when a man declined to marry his dead brother's widow, the kinsman who claimed the bride unloosed his shoe' asserts St. Gregory's patristic recounting of an ancient custom ('Mos apud veteres fuit... ille ei calceamentum solveret qui ad hanc sponsus jure propinquitatis veniret', Homily VII, section 3, PL 76, col. 1101) as Mosaic law, contradicting Deuteronomy 25:9 (where the widow removes the refusing brother's shoe) and Ruth 4:7-8 (where the refusing kinsman takes off his own shoe).",
+      "repair_target": "homily",
+      "required_result": "Correct all three passages in sections/20-homily.tex: (1) At L5, quote Douay-Rheims Luke 6:25 verbatim ('\"Woe to you that now laugh.\"') or paraphrase cleanly without fabricated quotation wording. (2) At L11, describe the embassy accurately according to the 1962 Gospel ('priests and Levites from Jerusalem' at v. 19, noting at vv. 24-25 that those sent were of the Pharisees) and move Gregory's point about envy rather than eagerness for truth to the delegates' later challenge 'Why then dost thou baptize?' (around L17) rather than 'Who art thou?' (L11). (3) At L19, attribute the shoe-unloosing marriage custom honestly to Gregory's recounting of ancient custom ('In an ancient marriage custom Gregory recalls, when a man declined to take a kinswoman as wife, the kinsman who claimed her as bridegroom unloosed his shoe') rather than asserting it as 'Israel's old law.'",
+      "severity": "blocking"
+    },
+    {
+      "id": "HOM-004",
+      "location": "src/gemini/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/sections/20-homily.tex (L1) and sections/21-homily-note.tex (L4, L20)",
+      "problem": "At sections/20-homily.tex L1, the statement 'Today alone in Advent, the Church permits rose vestments and lets the organ sound on its own, yet she still keeps the Gloria silent' overstates 1962 musical rubrics. While optional rose vestments are confined to the Third Sunday of Advent alone during Advent (RG 131, AAS 52, p. 620), the tracked checked text of Sacred Congregation of Rites, Instructio de musica sacra et sacra liturgia (3 September 1958, AAS 50 [1958], p. 654, n. 83 a) expressly permits the organ (and other musical instruments) during Advent on holy days of obligation and feasts ('diebus festis de praecepto et feriatis', except Sundays) \u2014 including the Immaculate Conception on Tuesday, 8 December 2026, five days before this Sunday \u2014 as well as patronal, titular, and dedication feasts and extraordinary solemnities. Under n. 83 b, solo organ or harmonium is uniquely permitted to Gaudete Sunday among the Sundays (and seasonal days) of Advent, as sections/01-opening.tex L4 states ('On this Sunday alone in Advent').",
+      "repair_target": "homily",
+      "required_result": "Qualify sections/20-homily.tex L1 accurately so it does not deny the organ permission on Advent holy days and feasts \u2014 for example, 'On this Sunday alone of Advent, the Church permits rose vestments and lets the organ sound on its own, yet she still keeps the Gloria silent.' Align sections/21-homily-note.tex L4 (and L20 if n. 83 a is cited) so it clarifies that optional rose (RG 131) and solo organ or harmonium (AAS 50, nn. 81 a, 83 b) belong to Sunday rather than weekday repetitions of this Mass, without implying that Advent feasts under n. 83 a prohibit the organ.",
+      "severity": "blocking"
+    },
+    {
+      "id": "HOM-005",
+      "location": "src/gemini/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/sections/21-homily-note.tex (L4, L6, L8, L24, L29)",
+      "problem": "The terminal source-and-delivery note contains four factual, consistency, and reader-register defects: (1) Internal contradiction on St. Augustine's Tractate IV, section 9: L6 states that the speech integrates 'Tractatus in Ioannis Evangelium, Tractate IV, \u00a7\u00a7 1--9', whereas L8 explicitly states that 'IV, \u00a7 9; V, \u00a7\u00a7 7--8, 11' stay in the studies as excluded exegetical alternatives; in fact, sections/20-homily.tex draws only on Tractate IV, sections 1 and 3 (humble/hidden presence and John the lighted lamp at L17, compatibly with sections 5-6 alongside Gregory section 1) and never uses section 9 (anti-Donatist ministerial pride). (2) Unused St. Leo sermons claimed as integrated: L6 states the speech integrates 'Sermons XII.4, XVI.2, XVII.1, XIX.2--3' and L29 lists all four in References, yet tracked texts confirm that Sermons XVI.2 and XVII.1 treat thanksgiving for the ingathering of crops/harvest \u2014 material entirely absent from sections/20-homily.tex, which uses only XII.4 (prayer, fasting, almsgiving; Wed/Fri/Sat Ember observance) and XIX.2-3 (mind-fast quotation, judging earthly cares by the law of their King, feeding and clothing Christ's poor). (3) Unlabeled Hebrew psalm number at L6: 'Enarrationes in Psalmos, Ps. 84, \u00a7\u00a7 3--5, 16, NPNF I, Vol. 8, Ps. 85, \u00a7\u00a7 2--3, 13' omits 'Heb.' before 'Ps. 85' (unlike L24), making 'Ps. 85' read ambiguously like a second psalm (especially since the reviewed studies also cite Vulgate Ps. 85 [Heb. 86] on the Collect). (4) Internal pipeline vocabulary leak on a reader-facing surface: L4 prints '(1,472 raw TeX whitespace tokens)', violating guidance/editorial.md ('Use the reader's words', which forbids printing internal repository/pipeline vocabulary such as 'raw tokens' in any reader-facing note or appendix; raw TeX token counts belong strictly in research/production-review.md).",
+      "repair_target": "homily",
+      "required_result": "Update sections/21-homily-note.tex to: (1) restrict L6's speech citation of Augustine's Tractates on John to the sections actually integrated (e.g., Tractate IV, \u00a7\u00a7 1, 3, or \u00a7\u00a7 1, 3, 5--6) so it no longer contradicts L8's exclusion of IV, \u00a7 9 (keeping IV, \u00a7 9 and V, \u00a7\u00a7 7--8, 11 accurately listed in L8 and L24 as excluded alternatives noted in the note); (2) remove unused St. Leo Sermons XVI.2 and XVII.1 from L6 and L29, retaining Sermons XII.4 and XIX.2--3 (and keeping them exact to what the speech uses); (3) label the Hebrew psalm number explicitly in L6 (e.g., 'Ps. 84, Latin \u00a7\u00a7 3--5, 16; NPNF I, Vol. 8, Heb. Ps. 85, \u00a7\u00a7 2--3, 13'); and (4) remove '(1,472 raw TeX whitespace tokens)' from L4, reporting the updated spoken word count and speaking-pace estimate cleanly in reader-facing prose (keeping any raw TeX token telemetry strictly in research/production-review.md).",
+      "severity": "blocking"
+    },
+    {
+      "id": "HOM-006",
+      "location": "src/gemini/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/sections/20-homily.tex (L7, L11, L13, L19)",
+      "problem": "Four localized oral-clarity and precision points could be tightened while revising the speech: (1) At L11, 'John's answers shrink word by word: \"I am not the Christ.\" \"Art thou Elias?\" \"I am not.\" \"Art thou the prophet?\" \"No.\"' places two unattributed questions from the delegates inside a colon-introduced list of John's answers, which can momentarily blur speakers on a single hearing. (2) At L7, 'thanksgiving inside hardship the medicine that heals grief and distress' slightly narrows Chrysostom's Homily XIV wording ('Prayer, thanksgiving in all things'), which pairs prayer and thanksgiving together as the medicine. (3) At L13, switching immediately from quoted 'Elias' (L11, L13) to spoken 'Elijah' in the next sentence without bridging the spelling can momentarily puzzle an unfamiliar listener. (4) At L19, 'how God takes a body and is united to a human soul in his Mother's womb' is orthodox by communicatio idiomatum, but naming 'the eternal Word' or 'the Son' matches St. Gregory's 'quomodo corporatur Verbum' with cleaner Christological precision.",
+      "required_result": "If clearing this advisory during revision: add brief speaker cues before 'Art thou Elias?' and 'Art thou the prophet?' at L11; pair prayer with thanksgiving as the healing medicine at L7; bridge 'Elias' and 'Elijah' naturally (or use one consistent form outside verbatim quotations) at L13; and name 'the eternal Word' or 'the Son' at L19.",
+      "severity": "advisory"
+    },
+    {
+      "id": "HOM-007",
+      "location": "src/gemini/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/sections/21-homily-note.tex (L6, L22)",
+      "problem": "In sections/21-homily-note.tex, the Bible entry at L22 lists only the appointed proper passages plus Is. 40:3 and omits the four secondary Gospel verses directly quoted in sections/20-homily.tex (Matt. 5:5, Luke 6:25, Matt. 11:14, Luke 1:17). In addition, L6 cites only the full chapter/Sunday spans for St. Jerome (PL 24, cols. 387-390) and Bl. Schuster (Vol. 1, pp. 325-329) without pinpointing the exact loci informing the spoken body (Jerome, col. 389; Schuster, p. 329).",
+      "required_result": "If clearing this advisory during revision: add Matt. 5:5, Luke 6:25, Matt. 11:14, and Luke 1:17 to the Bible entry in L22, and include the exact informing loci for St. Jerome (col. 389 within cols. 387-390) and Bl. Schuster (p. 329 within pp. 325-329) in L6.",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 0,
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "roman-1962",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "homily-spoken",
+          "kind": "homily",
+          "path": "sections/20-homily.tex",
+          "references": []
+        },
+        {
+          "depends_on": [
+            "homily-spoken"
+          ],
+          "element_keys": [],
+          "key": "homily-note",
+          "kind": "terminal-apparatus",
+          "path": "sections/21-homily-note.tex",
+          "references": []
+        }
+      ],
+      "document": "liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent",
+      "element_keys": [
+        "introit",
+        "collect",
+        "epistle",
+        "gradual",
+        "alleluia",
+        "gospel",
+        "offertory",
+        "secret",
+        "communion",
+        "postcommunion"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "Gregory the Great",
+            "Augustine of Hippo",
+            "Bonaventure",
+            "Cassiodorus"
+          ],
+          "carrying_authors": [
+            "Gregory the Great",
+            "Augustine of Hippo"
+          ],
+          "component_keys": [
+            "lane-hidden-presence"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "hidden-presence",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "authors": [
+            "John Chrysostom",
+            "Jerome",
+            "Augustine of Hippo",
+            "Rupert of Deutz",
+            "William Durandus"
+          ],
+          "carrying_authors": [
+            "John Chrysostom",
+            "Jerome"
+          ],
+          "component_keys": [
+            "lane-joy-under-trial"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "joy-under-trial",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "authors": [
+            "Thomas Aquinas",
+            "Robert Bellarmine",
+            "Bonaventure",
+            "Cornelius a Lapide"
+          ],
+          "carrying_authors": [
+            "Thomas Aquinas",
+            "Robert Bellarmine",
+            "Bonaventure"
+          ],
+          "component_keys": [
+            "lane-ordered-joy"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "ordered-joy",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "authors": [
+            "Alfredo Ildefonso Schuster",
+            "Leo the Great",
+            "Augustine of Hippo",
+            "Prosper Gu\u00e9ranger",
+            "John Beleth",
+            "Amalarius of Metz"
+          ],
+          "carrying_authors": [
+            "Alfredo Ildefonso Schuster",
+            "Leo the Great",
+            "Augustine of Hippo"
+          ],
+          "component_keys": [
+            "lane-stational-vigil"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "stational-vigil",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-chronology",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent",
+    "files": {
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/preamble.tex": "93c252c481a4938db4b70b9f09a0edeaa667a0db8bf94e643caa07e7f2b34619",
+      "src/common/propers-format.tex": "7fd57a91416b5e024011f781e2f124fa2fe07132fbec315abb6f5c0c323ceeec",
+      "src/common/propers-homily.tex": "bd8098dbbd899d7942bad73ffbe7f7dba30d63d59df363a81745a8f68125499b",
+      "src/gemini/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/homily.tex": "cbd9d842aaeab930d280e7e8b6a572ec1c1a11251de3426f553fe5062accce56",
+      "src/gemini/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/sections/20-homily.tex": "f9b37dd4b3c7ae6bc08070cb531084a8772b04fab469966bb410421551b23e7d",
+      "src/gemini/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/sections/21-homily-note.tex": "a0004892697ad709ebe83f57918a187c93fb40ff69ecc9b910023afb9335fa8d"
+    },
+    "generation_provenance": {
+      "src/gemini/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "20",
+            "81d5ea24d5b46f918fcf703ca2c7f13dd9b7154fa34b674219fac23785449f64",
+            "c7211069584a7010",
+            "8e7095fc7ec13d92b7b5bd86ce2a6a1e70cfb291",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "provider": "gemini",
+    "review": "homily",
+    "schema": 1
+  },
+  "stage": "homily-review",
+  "summary": "Independent cold review of the Third Sunday of Advent (1962 Roman Missal, Sunday, 13 December 2026) homily deliverable (src/gemini/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/homily.tex, sections/20-homily.tex, and sections/21-homily-note.tex) checked first as a continuous adult-parish hearing and then against the reviewed studies, recent Gemini Advent homilies, and tracked primary sources (1962 Missal collation, AAS 52 RG 131, AAS 50 Instructio de musica sacra nn. 81 a and 83 a-c, Douay-Rheims Challoner 1581 and Clementine Vulgate, Lasance/Walsh 1945, St. Gregory the Great Homily VII, St. John Chrysostom Homily XIV on Philippians, St. Augustine Tractate IV on John and Enarratio on Ps. 84/85, St. Jerome PL 24 cols. 387-390, St. Leo the Great Sermons XII.4, XVI.2, XVII.1, XIX.2-3, St. Bonaventure In Ioannem I n. 52, St. Thomas Aquinas Super Ioannem I lect. 13, and Bl. Schuster Vol. 1 pp. 325-329). The homily has a clear exegetical arc, passes the text-substitution test, stays within the 10-12-minute word-count estimate (1,491 spoken words; no timed human delivery claimed), avoids excluded slogans and maxim closers, and lands concretely on the December Ember Days and Eucharistic reception; however, five blocking homily-owned defects require revision before acceptance: recurring lecture-style authority-naming across 10 of 12 exegetical paragraphs (HOM-001), an oral self-contradiction and Septuagint/Vulgate regression on the Communion antiphon (HOM-002), spoken-body Scriptural and patristic source-fidelity errors on Luke 6:25, John 1:19/24, Gregory Homily VII section 3, and Deut. 25:9 (HOM-003), a 1962 rubrical overstatement on solo organ during Advent against AAS 50 n. 83 a-b (HOM-004), and source-note contradictions, unused Leo loci, unlabeled Hebrew Ps. 85, and a raw-token pipeline leak in sections/21-homily-note.tex (HOM-005), alongside two advisories (HOM-006, HOM-007). Mechanical source/preflight/component checks pass; print visual rendering and timed human delivery are outside this source-review scope. Verdict: CHANGES_REQUIRED."
+}

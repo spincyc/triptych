@@ -1,0 +1,190 @@
+{
+  "disposition": "PASS",
+  "findings": [
+    {
+      "id": "HOM-NARRATIVE-01",
+      "location": "sections/homily/10-body.tex, lines 7 and 13",
+      "problem": "\u201cThen he tells them\u201d can carry the Jerusalem envoys into the next day\u2019s testimony, whose hearers John 1:29\u201334 leaves unnamed. \u201cThe friend who goes to help them\u201d describes a response that Philippians 4:3 records only as Paul\u2019s request. Neither detail is needed for the invitation to confession.",
+      "required_result": "At line 7, \u201cJohn describes how God showed him who would baptize with the Holy Spirit\u201d leaves the audience open. At line 13, \u201cWhen Paul prays for God\u2019s peace to guard their hearts, he includes the friend he has asked to help them.\u201d",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 1,
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "roman-1962",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "homily-body",
+          "kind": "homily",
+          "path": "sections/homily/10-body.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [],
+          "key": "homily-apparatus",
+          "kind": "terminal-apparatus",
+          "path": "sections/homily/90-apparatus.tex",
+          "references": []
+        }
+      ],
+      "document": "liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent",
+      "element_keys": [
+        "introit",
+        "collect",
+        "epistle",
+        "gradual",
+        "alleluia",
+        "gospel",
+        "offertory",
+        "secret",
+        "preface",
+        "communion",
+        "postcommunion"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "John Chrysostom",
+            "Thomas Aquinas",
+            "Anthony of Padua",
+            "Augustine of Hippo",
+            "Prosper Gu\u00e9ranger"
+          ],
+          "carrying_authors": [
+            "John Chrysostom",
+            "Anthony of Padua"
+          ],
+          "component_keys": [
+            "joy"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "joy",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/scope.md",
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "authors": [
+            "Gregory the Great",
+            "Augustine of Hippo",
+            "Robert Bellarmine",
+            "Thomas Aquinas",
+            "Prosper Gu\u00e9ranger"
+          ],
+          "carrying_authors": [
+            "Gregory the Great",
+            "Augustine of Hippo"
+          ],
+          "component_keys": [
+            "voice"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "voice",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/scope.md",
+            "research/interpretations.md"
+          ]
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-chronology",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent",
+    "files": {
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/preamble.tex": "93c252c481a4938db4b70b9f09a0edeaa667a0db8bf94e643caa07e7f2b34619",
+      "src/common/propers-format.tex": "7fd57a91416b5e024011f781e2f124fa2fe07132fbec315abb6f5c0c323ceeec",
+      "src/common/propers-homily.tex": "bd8098dbbd899d7942bad73ffbe7f7dba30d63d59df363a81745a8f68125499b",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/homily.tex": "b079188c4a46d661c305f02de280499de5d69f62b1597e6bf607a55d172f4e50",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/research/interpretations.md": "bc95e010bd1d6ba7b95a2e938b5fb32378bcec9a3c62b47eea4836d93170d63e",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/research/scope.md": "f72e0ec81d0d816096b00c19d595747bdd4d71623edb9b8f3877781bf3ac0b20",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/research/source-bindings.toml": "423485d6a3b6271266665dffc1ac4e65f7dea143f12eba7889428ec567c2ca3a",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/sections/homily/10-body.tex": "2cb8b23e7de4728a7229969e3208b16516643da3141a212c9a5d5c50e5be7f3b",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/sections/homily/90-apparatus.tex": "e3f5a2b659569e7d1fe0685b81e2fa1a50d2afb50308f42f82a868125d1ec4f2"
+    },
+    "generation_provenance": {
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "20",
+            "81d5ea24d5b46f918fcf703ca2c7f13dd9b7154fa34b674219fac23785449f64",
+            "ee78737ed037f9e7",
+            "b198ad76d6b473e129bc023086099fc347003ec1",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "provider": "gpt",
+    "review": "homily",
+    "schema": 1
+  },
+  "stage": "homily-review",
+  "summary": "In Drawing Near to the Judge, Augustine\u2019s herald in Tractate IV.7 explains why a sinner may approach Christ, and the Communion singers\u2019 \u201cour God\u201d and \u201csave us\u201d explain why the listener can take his own place beside another penitent. I checked the spoken text and note against the study, Augustine IV.2 and 7, John 1:19\u201334, Philippians 4:2\u20137, Isaiah 40:3 and 35:3\u20134, the 1962 Missal pp. 4\u20135 and Lasance and Walsh\u2019s prayers and Communion, and compared the preceding Advent invitations. The 995 spoken words give an estimated 9 minutes 57 seconds at the stated pace, without a timed performance. The homily passes with one advisory on two narrative details."
+}

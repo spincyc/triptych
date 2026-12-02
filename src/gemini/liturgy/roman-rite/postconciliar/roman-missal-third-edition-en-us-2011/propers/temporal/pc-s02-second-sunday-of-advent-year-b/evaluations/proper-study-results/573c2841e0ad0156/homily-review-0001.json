@@ -1,0 +1,244 @@
+{
+  "disposition": "CHANGES_REQUIRED",
+  "findings": [
+    {
+      "id": "HOM-006",
+      "location": "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/sections/homily/10-homily.tex:5,11,13,15,17,19,21,25; sections/homily/90-note.tex:5,9",
+      "problem": "A recurring register pattern turns the middle stretch of the spoken homily into a patristic commentary walkthrough rather than continuous preaching carried in the preacher's own plain voice, violating guidance/liturgy/propers-three-documents.md ('give the Fathers' arguments in the preacher's own plain speech. The preacher's voice carries the argument... a speech that hands every point to an authority is a lecture assembled from quotations, however plain its sentences') and guidance/editorial.md ('Say what the texts say, plainly'). Across 8 of the 10 substantive teaching paragraphs\u2014including an unbroken six-paragraph run in Paragraphs 6-11\u2014the speech names six distinct authorities twelve times and repeatedly introduces their points with commentary-desk framing: line 5 (Paragraph 3: 'Saint John Chrysostom asked... Chrysostom saw'), line 11 (Paragraph 6: 'Saint Augustine answered... he said... Augustine then turned to the closing verse... and quoted John the Baptist right beside it'), line 13 (Paragraph 7: 'Still preaching on that psalm, Augustine compares...'), line 15 (Paragraph 8: 'As Saint Jerome observes... Jerome recognizes...'), line 17 (Paragraph 9: '...and Saint Jerome calls blessed...'), line 19 (Paragraph 10: 'Saint Gregory the Great refers the verse we sang before the Gospel... directly to that Last Day... Gregory explains'), line 21 (Paragraph 11: '...and Saint Augustine and Saint Bede noticed what that comparison means'), and line 25 (Paragraph 13: 'Reading Baruch alongside Isaiah's promise of Zion's restoration, Saint Thomas Aquinas sees...'). In two of those sentences the desk-bound attribution also introduces minor clarity or precision friction: at line 15, 'As Saint Jerome observes, Christ does not make sinners pay down their guilt through endless penalties' puts the unattested word 'endless' into Jerome's mouth (PL 24, col. 415 contrasts temporal payment through penalties, solvi per poenas, with free forgiveness, dimitti); and at line 25, 'Reading Baruch alongside Isaiah's promise of Zion's restoration, Saint Thomas Aquinas sees those returning children as all the nations gathered into one Church. They come forth from the pierced side of Christ on the Cross...' drops Christ's pierced side into the listener's ear without the Isaiah 60:4 ('from the side', de latere) bridge that actually prompts Aquinas's gloss, while narrating Aquinas's cross-biblical method aloud. By contrast, Paragraphs 4 and 12 already show how cleanly the homily speaks when the preacher delivers Cyril's and Schuster's arguments directly in his own voice.",
+      "repair_target": "homily",
+      "required_result": "Carry the middle exposition in the preacher's own plain voice across sections/homily/10-homily.tex, retaining only two or three natural patristic attributions where naming the Father genuinely serves the parish listener (such as St. John Chrysostom at line 5 and St. Augustine once at line 11), and removing the recurring commentary-desk framing across lines 13, 15, 17, 19, 21, and 25 while preserving every exegetical argument and checking every rewritten sentence's attribution against its source. Concrete plain rewrites: (1) Line 13 (Paragraph 7): replace 'Still preaching on that psalm, Augustine compares confession to a plough breaking up stubborn soil so that the Lord can give his sweetness.' with 'Confession works like a plough breaking up stubborn soil so that the Lord can give his sweetness.' (2) Line 15 (Paragraph 8): replace 'As Saint Jerome observes, Christ does not make sinners pay down their guilt through endless penalties; he offers free pardon.' and 'Jerome recognizes the lambs lifted in the Shepherd's arm as the newly baptized...' with 'Christ does not leave sinners to pay off their guilt through penalty after penalty; he offers free pardon.' and 'Those tender lambs lifted in the Shepherd's arm are the newly baptized, carried close to his heart when they cannot walk the road alone.' (preserving Jerome's solvi per poenas vs. dimitti distinction without putting 'endless' in his mouth). (3) Line 19 (Paragraph 10): replace 'Saint Gregory the Great refers the verse we sang before the Gospel, ``all flesh shall see the salvation of God,'' directly to that Last Day. In this mortal life not every human being saw Christ, Gregory explains, but on the Day of Judgment every eye will behold him on his throne.' with 'That is why the verse we sang before the Gospel promises that ``all flesh shall see the salvation of God.'' Not every human being saw Christ in this mortal life, yet on the Day of Judgment every eye will behold him on his throne.' (4) Line 21 (Paragraph 11): replace 'Just a few verses earlier in his letter, Peter compared the final day to Noah's Flood, and Saint Augustine and Saint Bede noticed what that comparison means.' with 'Just a few verses earlier in his letter, Peter compared that final day to Noah's Flood.' (leading directly into 'Just as the floodwaters swept away a corrupt world...'). (5) Line 25 (Paragraph 13): replace 'Reading Baruch alongside Isaiah's promise of Zion's restoration, Saint Thomas Aquinas sees those returning children as all the nations gathered into one Church. They come forth from the pierced side of Christ on the Cross, from which the sacraments of salvation flow.' with 'Those returning children are all the nations gathered into one Church, drawn to life by the sacraments of salvation that flow from Christ's pierced side on the Cross.' (and similarly trim the third Jerome tag at line 17 to plain preaching voice, e.g., 'Elsewhere in Isaiah, the prophet promises that God himself waits to show mercy to his people: blessed are all who wait for the Lord who is already waiting for them.'). Synchronize sections/homily/90-note.tex:5 and 90-note.tex:9 with the exact revised spoken word count, pace estimate, and the exact list of Fathers named aloud in the spoken body, while keeping all informing primary witnesses (Chrysostom, Bede, Augustine, Leo, Jerome, Gregory, Cyril of Alexandria, Aquinas, Bellarmine, and Schuster) and their exact loci accurately documented in 90-note.tex and References.",
+      "severity": "blocking"
+    }
+  ],
+  "iteration": 1,
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "postconciliar",
+      "components": [
+        {
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "gospel-acclamation",
+            "gospel",
+            "prayer-over-the-offerings",
+            "preface-of-advent-i",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing-advent"
+          ],
+          "key": "homily-spoken",
+          "kind": "homily",
+          "path": "sections/homily/10-homily.tex"
+        },
+        {
+          "key": "homily-note",
+          "kind": "terminal-apparatus",
+          "path": "sections/homily/90-note.tex"
+        }
+      ],
+      "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b",
+      "element_keys": [
+        "entrance-antiphon",
+        "collect",
+        "first-reading",
+        "responsorial-psalm",
+        "second-reading",
+        "gospel-acclamation",
+        "gospel",
+        "prayer-over-the-offerings",
+        "preface-of-advent-i",
+        "communion-antiphon",
+        "prayer-after-communion",
+        "solemn-blessing-advent"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "Augustine of Hippo",
+            "Bede",
+            "John Chrysostom",
+            "Leo the Great",
+            "Jerome",
+            "Gregory the Great",
+            "Alfredo Ildefonso Schuster",
+            "Rupert of Deutz",
+            "Prosper Gu\u00e9ranger"
+          ],
+          "carrying_authors": [
+            "Augustine of Hippo",
+            "Bede",
+            "John Chrysostom",
+            "Leo the Great"
+          ],
+          "component_keys": [
+            "lane-penitential-highway"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "gospel-acclamation",
+            "gospel",
+            "prayer-over-the-offerings",
+            "preface-of-advent-i",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing-advent"
+          ],
+          "key": "penitential-highway-confession",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "authors": [
+            "Jerome",
+            "Gregory the Great",
+            "Augustine of Hippo",
+            "Cyril of Jerusalem",
+            "Robert Bellarmine",
+            "Bede",
+            "Sicard of Cremona",
+            "William Durandus"
+          ],
+          "carrying_authors": [
+            "Jerome",
+            "Gregory the Great",
+            "Augustine of Hippo",
+            "Cyril of Jerusalem",
+            "Robert Bellarmine"
+          ],
+          "component_keys": [
+            "lane-two-advents"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "gospel-acclamation",
+            "gospel",
+            "prayer-over-the-offerings",
+            "preface-of-advent-i",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing-advent"
+          ],
+          "key": "two-advents-mercy-judgment",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "authors": [
+            "Cyril of Alexandria",
+            "Thomas Aquinas",
+            "Bede",
+            "Ambrose of Milan",
+            "Augustine of Hippo",
+            "John Chrysostom",
+            "Honorius Augustodunensis",
+            "Alfredo Ildefonso Schuster"
+          ],
+          "carrying_authors": [
+            "Cyril of Alexandria",
+            "Thomas Aquinas",
+            "Bede",
+            "Ambrose of Milan"
+          ],
+          "component_keys": [
+            "lane-incarnate-word"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "gospel-acclamation",
+            "gospel",
+            "prayer-over-the-offerings",
+            "preface-of-advent-i",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing-advent"
+          ],
+          "key": "incarnate-word-catholic-gathering",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-chronology",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b",
+    "files": {
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/preamble.tex": "93c252c481a4938db4b70b9f09a0edeaa667a0db8bf94e643caa07e7f2b34619",
+      "src/common/propers-format.tex": "7fd57a91416b5e024011f781e2f124fa2fe07132fbec315abb6f5c0c323ceeec",
+      "src/common/propers-homily.tex": "bd8098dbbd899d7942bad73ffbe7f7dba30d63d59df363a81745a8f68125499b",
+      "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/homily.tex": "27057ed16316ce8c92af49d8084880550b973c70a19f9a68d7a8c2219db9f35b",
+      "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/sections/homily/10-homily.tex": "06a914cc16d0697fc34eb60144c18da204aeee863811938083cc26a561848a31",
+      "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/sections/homily/90-note.tex": "27db19d4f8de532c936e71003a3424ed80ec283b884516242388b1cafd54838b"
+    },
+    "generation_provenance": {
+      "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "20",
+            "81d5ea24d5b46f918fcf703ca2c7f13dd9b7154fa34b674219fac23785449f64",
+            "573c2841e0ad0156",
+            "54efa3298667920f0a232c4ecc542e2b9e4b7f57",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "provider": "gemini",
+    "review": "homily",
+    "schema": 1
+  },
+  "stage": "homily-review",
+  "summary": "Cold review of the Second Sunday of Advent, Year B homily (src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b/sections/homily/10-homily.tex and sections/homily/90-note.tex) verified against the appointed Year B texts, the shared Missal formulary owner, the approved expansive and concise studies, held primary sources (Challoner Douay-Rheims, Sixto-Clementine Vulgate, Brenton Septuagint translation, Old Gelasian Sacramentary, St. John Chrysostom, St. Augustine, St. Jerome, St. Leo the Great, St. Gregory the Great, St. Bede, St. Cyril of Alexandria, St. Thomas Aquinas, St. Robert Bellarmine, and Blessed Alfredo Ildefonso Schuster), and mechanical preflight/component gates (all 12 homily preflight checks and component validation pass; exact spoken count is 1,526 words across 15 paragraphs, 10.9-12.2 minutes at 125-140 wpm, with no timed human performance claimed and open printed-book collation boundaries preserved honestly). All three blocking findings from iteration 0 (HOM-001, HOM-002, HOM-003) and both advisories (HOM-004, HOM-005) are resolved cleanly: Chrysostom's Mark 1:4-8 reasoning is free of Gregory's umbra veritatis, the four oral-clarity and transition breaks in Paragraphs 8-11 are repaired, unused witnesses and the Brenton Greek error are removed from 90-note.tex, rights limits are respected without close ICEL paraphrase or newly composed prayer, and the argument passes the text-substitution test strongly. One blocking register defect remains (HOM-006, homily-owned): across 8 of the 10 teaching paragraphs (including six consecutive paragraphs, Paragraphs 6-11), the spoken body repeatedly hands exegetical points to six named authorities twelve times with study-desk commentary framing rather than carrying the Fathers' arguments in the preacher's own plain voice."
+}

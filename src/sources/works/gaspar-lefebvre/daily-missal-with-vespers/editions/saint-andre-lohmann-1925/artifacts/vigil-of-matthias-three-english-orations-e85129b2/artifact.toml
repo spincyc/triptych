@@ -1,0 +1,19 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.vigil-of-matthias-three-english-orations-e85129b2"
+edition_id = "edition.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925"
+artifact_type = "image-checked-transcription"
+media_type = "text/tab-separated-values; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "The separately transcribed English of this early Daily Missal with Vespers is in the United States public domain. The registered title leaf is undated. Its catalogue-supported 1925 date, approvals in 1924 and 1925, and physical January 1927 library accession bound this original expression before 1931. The three settings occur on regular, continuously numbered pages in the registered early printing. The whole composite scan, modern wrappers and any unrelated inserts are outside this determination."
+rights_jurisdiction = "United States"
+derived_from = "artifact.gaspar-lefebvre.daily-missal-with-vespers.saint-andre-lohmann-1925.ccwatershed-scan-pdf"
+provenance = "The dated February entry and three Common orations were checked on the original page images on 1 December 2026. The Common identifies the alternate Collect separately. Each retained English prayer has a page-image and a transcription passage."
+retrieved = "2026-12-01"
+sha256 = "e85129b219e2113c902ac6a0015af30b46ba7d144211129031712b597d414bf8"
+byte_size = 893
+path = "src/sources/works/gaspar-lefebvre/daily-missal-with-vespers/editions/saint-andre-lohmann-1925/artifacts/vigil-of-matthias-three-english-orations-e85129b2/english.tsv"
+encoding = "utf-8"
+indexable = true
+transformation = "Join print line wraps and division hyphens, preserve lexical hyphens and typeset capitalization, regularize spaces adjacent to punctuation and represent the verse sign as ℣. Preserve every N., the printed short endings and the source’s wording. Omit rubrics, headings and the psalm citation from the chant body. Each independent historical English quotation occupies one TSV record."

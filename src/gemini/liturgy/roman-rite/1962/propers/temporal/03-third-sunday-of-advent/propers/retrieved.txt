@@ -1,0 +1,467 @@
+# Machine-Readable Pull (Finding Aid Only — Not Publication Text)
+#
+# Target formulary: Dominica tertia Adventus (Third Sunday of Advent / Gaudete Sunday)
+# Liturgical edition: Missale Romanum ex decreto SS. Concilii Tridentini restitutum,
+#   Summorum Pontificum cura recognitum, editio typica (Vatican City: Typis
+#   Polyglottis Vaticanis, 1962; SCR decree Novo rubricarum corpore, 23 June 1962).
+# Canonical document identity: liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent
+# Calendar key: roman-1962 / advent-3 (registry '03')
+# Publication mode: full-text (appointed_text_completeness = "complete")
+# Pull recorded on: 2026-12-01
+#
+# Controlling 1962 facsimile witness (visually collated at 300/400 dpi on 2026-12-01):
+#   Source ID: artifact.catholic-church.missale-romanum.vatican-typica-1962.cmaa-facsimile-pdf
+#   URL: https://media.churchmusicassociation.org/pdf/missale62.pdf
+#   Registered SHA-256: 648fdb8fe830ed65a08aa4a95de6f94424c533ddf2398c8fc26b18735fd3518a
+#   Byte size: 82815941
+#   Printed locus: Proprium de tempore, printed pp. 4-5 (units 21-30); Rubricae generales p. XX (RG 128 a, 131, 137)
+#   PDF leaf range: artifact PDF pp. 85-86 (units 21-30); PDF p. 18 (RG 128 a, 131, 137)
+#   Expected-target row: roman-1962.temporal.advent-3 (src/sources/inventories/missal-expected-targets-v1.toml)
+#   Storage / Rights: storage = "remote", rights_status = "unresolved" (no PDF/PNG bytes tracked)
+#   Visual collation status (2026-12-01; registered at text-free visual-collation passage
+#     passage.catholic-church.missale-romanum.vatican-typica-1962.temporal-advent-3-scriptural-propers-and-rubrics-collation-2026-12-01):
+#     All ten appointed proper bodies (units 21-30), the opening heading/rank/station block
+#     (DOMINICA TERTIA ADVENTUS / I classis / Statio ad S. Petrum), all local rubrics
+#     (ferial Alleluia omission, Credo cue, Praefatio de Ssma Trinitate), and RG 128 a, 131, 137
+#     (violet seasonal color, optional rose vestments on Sunday III of Advent in Office and Mass
+#     of the Sunday alone, and abolition of folded chasubles) were visually collated at 300/400 dpi
+#     against the SHA-256-verified CMAA 1962 PDF outside Git. Specifically resolved:
+#       - Unit 23 (Epistle, Phil 4:5): prints "Dominus prope est." (omitting "enim", against
+#         Introit unit 21 and Pustet 1862); prints "exsuperat" and "intellegentias" (-e-).
+#       - Unit 27 (Offertory): prints marginal cue "Ps. 84, 2" while the printed antiphon body
+#         extends through Ps 84:3a ("remisisti iniquitatem plebis tuae").
+#       - Unit 29 (Communion, Isa 35:4): prints vocative "Dicite: pusillanimes, confortamini et
+#         nolite timere: ecce Deus noster veniet, et salvabit nos."
+#
+# Pre-1931 Public-Domain Visual Facsimile Witness Corroborating All Ten Proper Bodies:
+#   Source ID: artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ia-scan-pdf-9873693a
+#   Registered SHA-256: 9873693a2937c6a573ed050351b30c545b7464b87b06390785e504fb0aac7005
+#   Byte size: 51720493
+#   Printed locus: Proprium de Tempore, Dominica III Adventus, printed pp. 6-7 (PDF pp. 120-121)
+#   Storage / Rights: storage = "remote", rights_status = "public-domain"
+#   Visual collation status (2026-12-01): Inspected at 300 dpi across PDF pp. 120-121;
+#     word-for-word identical to CMAA 1962 on all ten proper bodies (differing only in
+#     consonantal j, intelligentias vs intellegentias, minor punctuation/capitalization,
+#     abbreviated Collect conclusion cue, and abolished pre-1960 seasonal-oration cross-references).
+#
+# Dated Institutional 1962 Ordo Witness for Sunday, 13 December 2026 (storage = "restricted";
+#   raw HTML not tracked in Git):
+#   Source ID: artifact.fssp-france.ordo-du-mois.2026-11-29-web.ordo-84aa7cd5
+#   URL: https://www.fssp.fr/ordo-du-mois/
+#   Registered SHA-256: 84aa7cd5d259b481e7de3d8cf99455293b6df6830c7c33f8769074f6df8a2081
+#   Byte size: 165314
+#   Locus: HTML line 199 under "décembre 2026" — confirms "Dimanche 13 décembre : 3e dimanche de
+#     l'Avent (1ère classe, Rose)" with St. Lucy omitted; followed by Mon 14 & Tue 15 ferias
+#     (3rd cl. Violet), Wed 16 Ember Wed (2nd cl. Violet), Thu 17 Greater Feria (2nd cl. Violet),
+#     Fri 18 & Sat 19 Ember Days (2nd cl. Violet).
+#   ICRSP France (ordo.php?d=2026-12-13): not acquired in this offline sandbox; disclosed as bound.
+#
+# Below are unedited machine-readable excerpts (including opening and closing boundary lines)
+# from two tracked pre-1931 public-domain Roman Missals in src/sources/works/ for mechanical
+# cross-checking. OCR noise in these finding aids is intentionally preserved unedited; verified
+# texts stand exclusively in propers/verified.md.
+
+========================================================================
+WITNESS 1: Pustet Ratisbon 1862 (Missale Romanum, editio typica)
+Source ID: artifact.catholic-church.missale-romanum.pustet-ratisbon-1862.missale-romanum-1862-text-f34bc7cf
+File: src/sources/works/catholic-church/missale-romanum/editions/pustet-ratisbon-1862/artifacts/missale-romanum-1862-text-f34bc7cf/missale-romanum-1862-text.txt
+Physical lines: 13678-13832 (printed pp. 5-6; includes Dominica II end and Feria IV Quatuor Temporum start)
+========================================================================
+13678: Doniinica  pncccdenti,  fol.  3. 
+13679: 
+13680: Dominica  III.  Ad  ventns. 
+13681: 
+13682: Statlo  ad  S.  Petruro. 
+13683: 
+13684: Gltittoiliis.  Phil.  1. 
+13685: 
+13686: Audetem  D6mino  sem- 
+13687: per:  iterum  dico,  gau- 
+13688: dete.  Modestia  ve- 
+13689: stra  nota  sit  6mnibus  ho- 
+13690: minibus :  Dominus  enim  prope 
+13691: est.  Nihil  soliciti  sitis:  sed 
+13692: in  omni  oratione  petitiones  ve- 
+13693: stne  innotescant  apud  Deum. 
+13694: Ps.  84.  Denedixisti,  Domine, 
+13695: terram  tuam:  avcrtisti  capti- 
+13696: vit^tem  Jacob. 
+13697: V.  Gloria  Patri. 
+13698: 
+13699: Non  dicitur  Gloria  in  ex- 
+13700: celsis. 
+13701: 
+13702: Oratio. 
+13703: 
+13704: AUrem  tuam,  qua*sumus  D6- 
+13705: mine ,  precibus  nostris 
+13706: accommoda :  et  mentis  nostne 
+13707: tenebras  gratia  tiue  visitatio- 
+13708: nis  illustra.  Qui  vivis  et  re- 
+13709: gnas  cum  Deo  Patre. 
+13710: AIi;c  ( )rationosutsuprain  Do- 
+13711: niinica  ]>rinia  Advcntus.  fol.  1. 
+13712: 
+13713: Lectio  Epistolic  beati  Pauli 
+13714: Apostoli  ad  Philippenses.  c.  4. 
+13715: 
+13716: rllatres.  (iaudete  in  Donii- 
+13717: no  semper:  fterum  dico, 
+13718: gaudete.  Mod6stia  vcstra  nota 
+13719: sit  6mnibus  hominibus :  D6mi- 
+13720: nus  enim  prope  est.  Nihil 
+13721: soliciti  sitis:  sed  in  omni  ora- 
+13722: tione,  et  obsecrati6ne ,  cum 
+13723: grati&rum  actione,  petitiones 
+13724: vestne  innotescant  apud  Deum. 
+13725: Et  pax  Dei,  quae  exsuperat 
+13726: 
+13727: 
+13728: Digitized  by  Google 
+13729: 
+13730: 
+13731: Vvr\:i  IV.  Quatuor 
+13732: 
+13733:  L 
+13734: 
+13735: 
+13736: Teiiiponiiu  Advenhis. 
+13737: 
+13738: 
+13739: omnem  sensnm,  cust6diat  cor- 
+13740: da  vestra,  et  intellig6ntias  ve- 
+13741: stras,  in  Christo  Jesu  Domino 
+13742: nostro. 
+13743: 
+13744: Craduale.  Ps.  71).  Qui  sedes, 
+13745: Domine,  super  Cherubim,  ex- 
+13746: cita  potentiam  tuam,  et  veni. 
+13747: \>.  Qui  regis  Israel,  intende: 
+13748: qui  deducis,  velut  ovem,  Jo- 
+13749: seph.  Alleluja,  alleluja. 
+13750: Vf.  Excita  Domine  potentiam 
+13751: tuam,  et  veni,  ut  salvos  facias 
+13752: nos.  Alleluja. 
+13753: 
+13754: Sequentia  sancti  Evangelii  se- 
+13755: cundum  Jo&nnem.  e.  1. 
+13756: 
+13757: IN  illo  tempore:  Miserunt 
+13758: Judaei  ab  Jcros61ymis  sa- 
+13759: cerdotes  et  levitas  ad  Jodn- 
+13760: nem,  ut  interrog&rent  eum:  Tu 
+13761: quis  es?  Et  confcssus  est,  et 
+13762: non  neg&vit:  et  conf6ssus  est  : 
+13763: Qxm  non  sum  ego  Christus. 
+13764: Et  interrogaverunt  eum :  Quid 
+13765: ergo?  EHas  es  tu?  Et  dixit: 
+13766: Non  sum.   Proph&a  es  tu? 
+13767: Et  resp6ndit:  Non.  Dix£runt 
+13768: ergo  ei:  Quis  es,  ut  respon- 
+13769: sum  demus  his,  qui  miserunt 
+13770: nos?   Quid  dicis  de  te  ipso? 
+13771: Ait :  Ego  vox  clamantis  in 
+13772: deserto:   Dirigite  viam  D6- 
+13773: mini,  sicut  dixit  Isaias  Pro- 
+13774: pheHa.   Et  qui  missi  fuerant, 
+13775: erant  ex  Pharisans.  Et  inter- 
+13776: rogaverunt  eum,  et  dixerunt 
+13777: ei:  Quid  ergo  baptizas,  si  tu 
+13778: non  es  Christus,  neque  Elias, 
+13779: neque  Propheta?  Resp6ndit 
+13780: eis  Jo&nnes,  dicens:  Ego  ba- 
+13781: ptizo  in  aqua:  medius  autem 
+13782: vestrum  stetit,  quem  vos  ne- 
+13783: stitis.   Ipse  est,  qui  post  me 
+13784: venturus  est,  qui  ante  me  fa- 
+13785: ctus  est:  cujus  ego  non  sum 
+13786: dignus,  ut  solvam  ejus  corri- 
+13787: tfiam  calceam6nti.    Haec  in 
+13788: Beth&nia  facta  sunt  trans  Jor- 
+13789: 
+13790: 
+13791: danem,  ubi  erat  Jo&nnes  ba- 
+13792: ptizans.  Credo. 
+13793: 
+13794: Oflertorium.  Ps.  81.  Pene- 
+13795: dixisti  Domine  terram  tuam: 
+13796: avertfsti  captivMtem  Jacob: 
+13797: remisfsti  iniquitdtem  plebis 
+13798: tuae. 
+13799: 
+13800: Scereta. 
+13801: 
+13802: PEvoti6nis  nostrae  tibi,  quae- 
+13803: sumus  Domine,  hostia 
+13804: jugiter  iramoletur :  quae  et  sa- 
+13805: cn  p6ragat  instituta  myste- 
+13806: ni,  et  salutdre  tuum  in  nobis 
+13807: mirabiliter  oper6tur.  Per  D6- 
+13808: minum. 
+13809: 
+13810: Ali;e  Seerono  ut  iu  l)« nniitiea 
+13811: priina  Advonius,  Jol.  3. 
+13812: 
+13813: Communio.  Is.  35.  Dicitepu- 
+13814: sill&nimis  :  Confort&mini ,  et 
+13815: nolite  tim6re:  ecce  Deus  no- 
+13816: ster  v6niet,  et  salv&bit  nos. 
+13817: 
+13818: Pnstcnmmunio. 
+13819: 
+13820: IMpIoramus,  Domine,  cle- 
+13821: mentiam  tuam :  ut  haec  di- 
+13822: vma  subsfdia,  a  vitiis  expidtos, 
+13823: ad  festa  ventura  nos  praepa- 
+13824: rent.   Per  Dominum. 
+13825: 
+13826: Aliio  Postcoinmuniones  ut  in 
+13827: Doininica  I.  Adventus,  fol.  3. 
+13828: 
+13829: 
+13830: Feria  Quarta 
+13831: 
+13832: Quatuor  Temporum  Adventus. 
+
+========================================================================
+WITNESS 2: Tournai Desclée 1889 (Missale Romanum, Leo XIII recognitum)
+Source ID: artifact.catholic-church.missale-romanum.1889-tournai-desclee-leo-xiii-recognitum.ia-djvu-ocr-715f57fd
+File: src/sources/works/catholic-church/missale-romanum/editions/1889-tournai-desclee-leo-xiii-recognitum/artifacts/ia-djvu-ocr-715f57fd/missaleromanumex1889cath_djvu.txt
+Physical lines: 11265-11500 (includes pre-1955 seasonal orations and Feria IV Quatuor Temporum boundary)
+========================================================================
+11265: 
+11266: Dominica  iii.  Hfiijcntus. 
+11267: 
+11268: Statio  ad  S.  Petrum. 
+11269: Introitus.  DBtiipp. 
+11270: 
+11271: Audete  in  Domino 
+11272: semper  :  iterum  dico 
+11273: gaudete.  Moddstia 
+11274: vestra  nota  sit  omni¬ 
+11275: bus  hominibus  :  Do- 
+11276: 
+11277: 
+11278: minus  enim  prope  est.  Nihil  sol¬ 
+11279: liciti  sitis  :  sed  in  omni  oratione 
+11280: petitiones  vestrae  innotescant 
+11281: apud  Deum.  Dsalmus  8^,  Benedi¬ 
+11282: xisti  Domine  terram  tuam  :  aver¬ 
+11283: tisti  captivitatem  Jacob.7i>.  Gloria 
+11284: Patri. 
+11285: 
+11286: Non  dicitur  Gloria  in  excelsis.  . 
+11287: 
+11288: 
+11289: Oratio. 
+11290: 
+11291: lUrem  tuam,  quaesumus 
+11292: Domine,  precibus  nostris 
+11293: accommoda  :  et  mentis  nostrae 
+11294: tenebras,  gratia  tuae  visitationis 
+11295: illustra :  Qui  vivis  et  regnas  cum 
+11296: Deo  Patre  in  unitate  Spiritus 
+11297: sanfti  Deus  :  per  omnia  saecula 
+11298: saeculorum.  Arnen. 
+11299: 
+11300: De  S.  Maria.  Oratio. 
+11301: f^^Eus,  qui  de  beatae  Mariae 
+11302: Virginis  utero.  Verbum 
+11303: tuum.  Angelo  nuntiante,  carnem 
+11304: suscipere  voluisti :  praesta  suppli¬ 
+11305: cibus  tuis ;  ut  qui  vere  eam  Geni¬ 
+11306: tricem  Dei  credimus,  ejus  apud 
+11307: te  intercessionibus  adjuvemur. 
+11308: 
+11309: Gontra  persecutores  Ecclesiae. 
+11310: 
+11311: Oratio. 
+11312: 
+11313: Cclesiae  tuae,  quaesumus 
+11314: Domine,  preces  placatus 
+11315: admitte:  ut,  destrudtis  adversitati¬ 
+11316: bus  et  erroribus  universis,  secura 
+11317: tibi  serviat  libertate.  Per  Domi¬ 
+11318: num  nostrum  Jesum  Christum 
+11319: Filium  tuum  :  Qui  tecum  vivit 
+11320: et  regnat  in  unitate  Spiritus  sandli 
+11321: Deus  :  per  omnia  saecula  saecu¬ 
+11322: lorum.  Arnen. 
+11323: 
+11324: Vel  pro  Papa.  Oratio. 
+11325: f^^Eus  omnium  fidelium  pastor 
+11326: et  redtor,  famulum  tuum 
+11327: N.  quem  pastorem  Ecclesiae  tuae 
+11328: praeesse  voluisti,  propitius  respi¬ 
+11329: ce  :  da  ei,  quaesumus,  verbo  et 
+11330: exemplo,  quibus  praeest,  profice¬ 
+11331: re;  ut  ad  vitam,  una  cum  grege 
+11332: sibi  credito,  perveniat  sempiter¬ 
+11333: nam.  Per  Dominum  nostrum 
+11334: Jesum  Christum  Filium  tuum. 
+11335: 
+11336: 
+11337: Domimca  tertia  HDtoentu^. 
+11338: 
+11339: 
+11340: Ledio  ecpifiltolac  beati  Pauli  Apo¬ 
+11341: stoli  ad  Philippenses.  Bgti»  a, 
+11342: Ratres  :  Gaudete  in  Domino 
+11343: semper  :  iterum  dico  gau¬ 
+11344: dete.  Modestia  vestra  nota  sit 
+11345: omnibus  hominibus  :  Dominus 
+11346: prope  est.  Nihil  solliciti  sitis  :  sed 
+11347: in  omni  oratione,  et  obsecratione, 
+11348: cum  gratiarum  adtione  petitiones 
+11349: vestrae  innotescant  apud  Deum. 
+11350: Et  pax  Dei,  quae  exsuperat  om¬ 
+11351: nem  sensum,  custodiat  corda  ve¬ 
+11352: stra,  et  intelligentias  vestras  in 
+11353: Christo  Jesii  Domino  nostro. 
+11354: GraUuale.  m.  79.  Qui  sedes  Domine 
+11355: super  Cherubim,  excita  poten¬ 
+11356: tiam  tuam,  et  veni.  Qui  regis 
+11357: Israel,  intende  :  qui  deducis  velut 
+11358: ovem  Joseph. 
+11359: 
+11360: Alleluia,  alleluia.  Excita 
+11361: Domine  potentiam  tuam,  et  veni, 
+11362: ut  salvos  facias  nos.  Alleluia. 
+11363: 
+11364: ^  Sequentia  g^auctl  GCbaugeln  se¬ 
+11365: cundum  Joannem.  aoamn  1.  r. 
+11366: 
+11367: »N  illo  tempore  :  Miserunt  Ju¬ 
+11368: daei  ab  J  erosolymis  sacerdo¬ 
+11369: tes  et  Levitas  ad  Joannem  ut  in¬ 
+11370: terrogarent  eum  :  -T u  quis  es  ?  Et 
+11371: confessus  est,  et  non  negavit  :  et 
+11372: confessus  est :  Quia  non  sum  ego 
+11373: Christus.  Et  interrogaverunt  eum : 
+11374: Quid  ergo?  Elias  es  tu?  Et  dixit: 
+11375: Non  sum.  Propheta  es  tu?  Et 
+11376: respondit  :  Non.  Dixerunt  ergo 
+11377: ei  :  Quis  es  ut  responsum  demus 
+11378: his,  qui  miserunt  nos?  quid  dicis 
+11379: de  teipso?  Ait :  Ego  vox  claman¬ 
+11380: tis  in  deserto  :  Dirigite  viam  Do¬ 
+11381: mini,  sicut  dixit  Isaias  propheta. 
+11382: Et  qui  missi  fuerant,  erant  ex 
+11383: Pharisaeis.  Et  interrogaverunt 
+11384: 
+11385: 
+11386: eum,  et  dixerunt  ei  :  Quid  ergo 
+11387: baptizas,  si  tu  non  es  Christus, 
+11388: neque  Elias,  neque  Propheta? 
+11389: Respondit  eis  Joannes,  dicens  : 
+11390: Ego  baptizo  in  aqua  :  medius 
+11391: autem  vestrum  stetit,  quem  vos 
+11392: nescitis.  Ipse  est,  qui  post  me 
+11393: venturus  est,  qui  ante  me  fadtus 
+11394: est  :  cujus  ego  non  sum  dignus 
+11395: ut  solvam  ejus  corrigiam  calcea¬ 
+11396: menti.  H  aec  in  Bethania  fadta 
+11397: sunt  trans  Jordanem,  ubi  erat 
+11398: Joannes  baptizans.  Credo, 
+11399: offertorium,  m,  84.  Benedixisti  Do¬ 
+11400: mine  terram  tuam  :  avertisti  capti¬ 
+11401: vitatem  Jacob  :  remisisti  iniquita¬ 
+11402: tem  plebis  tuae. 
+11403: 
+11404: Secreta. 
+11405: 
+11406: Evotionis  nostrae  tibi,  quae¬ 
+11407: sumus  Domine,  hostia  ju¬ 
+11408: giter  immoletur  :  quae  et  sacri 
+11409: peragat  instituta  mysterii,  et  sa¬ 
+11410: lutare  tuum  in  nobis  mirabiliter 
+11411: operetur.  Per  Dominum. 
+11412: 
+11413: De  S.  Maria.  Secreta. 
+11414: 
+11415: I,N  mentibus  nostris,  quaesu- 
+11416: I  mus  Domine,  verae  fidei  sa¬ 
+11417: cramenta  confirma  :  ut  qui  con¬ 
+11418: ceptum  de  Virgine  Deum  verum 
+11419: et  hominem  confitemur;  per  ejus 
+11420: salutiferae  resurredtionis  poten¬ 
+11421: tiam,  ad  aeternam  mereamur  per¬ 
+11422: venire  laetitiam. 
+11423: 
+11424: Contra  persecutores  Ecclesiae. 
+11425: Secreta. 
+11426: 
+11427: Rotege  nos  Domine,  tuis  my¬ 
+11428: steriis  servientes  :  ut  divinis 
+11429: rebus  inhaerentes,  et  corpore  tibi 
+11430: famulemur  et  mente.  Per  Do¬ 
+11431: minum. 
+11432: 
+11433: 
+11434: !r 
+11435: 
+11436: 
+11437: 8 
+11438: 
+11439: 
+11440: Hena  quarta  Quatuor  Semp.  HDPentus» 
+11441: 
+11442: 
+11443: Vel  pro  Papa.  Secreta. 
+11444: Blatis,  quaesumus  Domine, 
+11445: placare  muneribus  :  et  fa¬ 
+11446: mulum  tuum  N.  quem  pastorem 
+11447: Ecclesiae  tuae  praeesse  voluisti, 
+11448: assidua  proteftione  guberna.  Per 
+11449: Dominum. 
+11450: 
+11451: dommunio.  10.  35.  Dicite  :  Pusilla¬ 
+11452: nimes  confortamini,  et  nolite  ti¬ 
+11453: mere  :  ecce  Deus  noster  veniet, 
+11454: et  salvabit  nos. 
+11455: 
+11456: fiostcommunio. 
+11457: 
+11458: M ploramus  Domine  clemen¬ 
+11459: tiam  tuam  :  ut  haec  divina 
+11460: subsidia,  a  vitiis  expiatos,  ad  festa 
+11461: ventura  nos  praeparent.  Per  Do¬ 
+11462: minum. 
+11463: 
+11464: De  S.  Maria.  Postcommunio. 
+11465: 
+11466: SRatiam  tuam ,  quaesumus 
+11467: D  omine,  mentibus  nostris 
+11468: infunde  :  ut  qui.  Angelo  nun¬ 
+11469: tiante,  Christi  Filii  tui  incarna¬ 
+11470: tionem  cognovimus;  per  passio¬ 
+11471: nem  ejus  et  crucem,  ad  resurre- 
+11472: dtionis  gloriam  perducamur. 
+11473: Contra  persecutores  Ecclesiae. 
+11474: Postcommunio. 
+11475: 'Uaesumus  Domine  Deus  no¬ 
+11476: ster  :  ut,  quos  divina  tribuis 
+11477: participatione  gaudere,  humanis 
+11478: non  sinas  subjacere  periculis. 
+11479: Per  Dominum. 
+11480: 
+11481: Vel  pro  Papa.  Postcommunio. 
+11482: 
+11483: ■Aec  nos,  quaesumus  p  omi¬ 
+11484: ne,  divini  sacramenti  per¬ 
+11485: ceptio  protegat :  et  famulum  tuum 
+11486: N .  quem  pastorem  Ecclesiae  tuae 
+11487: praeesse  voluisti,  una  cum  com¬ 
+11488: misso  sibi  grege  salvet  semper,  et 
+11489: muniat.  Per  Dominum  nostrum. 
+11490: 
+11491: 
+11492: Eerta  Quarta 
+11493: 
+11494: Quatuor  Temporum  Adventus. 
+11495: 
+11496: Statio  ad  S.  Mariam  majorem. 
+11497: Introitus.  xs.  ^5. 
+11498: 
+11499: Orate  coeli  desuper, 
+11500: et  nubes  pluant  ju¬ 
