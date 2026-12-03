@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v20
+WORKFLOW_DIGEST: 81d5ea24d5b46f918fcf703ca2c7f13dd9b7154fa34b674219fac23785449f64
+RUN_ID: 064ec68e4dfdf252
+COMMIT: 842bae03aed1c5d7283fd5fe6bd90c359425d209
+STAGE: study-preflight
+ITERATION: 1
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"2026-12-20","proper":"liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b","provider":"gpt","research_handoff":"none"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"STU-005","location":"sections/30-davids-house.tex:9","problem":"The passage explains why an unfaithful son creates a difficulty for a Christian reading, then reports Augustine\u2019s solution about Christ\u2019s members without the textual reason he gives for it. City of God XVII.9 compares the singular son who commits a fault in Samuel with the children who forsake God\u2019s law in Psalm 89.","required_result":"Give the change from the singular son to his children in one sentence where Augustine\u2019s inference is made, preserving the separate historical sense for David\u2019s successors.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

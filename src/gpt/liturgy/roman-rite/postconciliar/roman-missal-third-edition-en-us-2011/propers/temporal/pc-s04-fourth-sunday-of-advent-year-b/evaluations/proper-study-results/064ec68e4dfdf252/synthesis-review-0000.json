@@ -1,0 +1,367 @@
+{
+  "disposition": "CHANGES_REQUIRED",
+  "findings": [
+    {
+      "id": "SYN-001",
+      "location": "sections/synthesis-04-themes.tex:4, 12, 21; sections/synthesis-05-commentary.tex:10, 20",
+      "problem": "The opening gives Nathan the statement that an individual son will reign forever. In the appointed 2 Samuel 7:12, 14a, 16 God promises an heir and pledges the lasting house, kingdom and throne to David. Gabriel is the one who says that Mary\u2019s son himself will reign forever in Luke 1:32\u201333. The opening collapses the difference that makes Augustine\u2019s question about Solomon intelligible. The concise study also omits Gabriel\u2019s reason in verse 35 for calling this particular child Son of God, although it discusses both the royal father\u2013son promise and the Spirit\u2019s work.",
+      "repair_target": "synthesis",
+      "required_result": "Give Nathan and Gabriel their respective claims. For example, \u201cGod promises David an heir and a throne that will endure. Gabriel tells Mary that her own son will reign over Jacob\u2019s house forever.\u201d Where the commentary brings the royal son and Mary\u2019s child together, explain how Luke 1:35 connects his title Son of God with the Spirit\u2019s action upon her. Both distinctions are already developed in the expansive study\u2019s treatment of the Gospel.",
+      "severity": "blocking"
+    },
+    {
+      "id": "SYN-002",
+      "location": "sections/synthesis-04-themes.tex:12, 14; sections/synthesis-05-commentary.tex:16",
+      "problem": "The explanation of the U.S. first strophe tells the reader the singer promises to sing the Lord\u2019s \u201cmercies.\u201d The U.S. Lectionary has \u201cpromises\u201d in that verse and \u201cgoodness\u201d in the people\u2019s refrain. \u201cMercies\u201d is the wording of the Vulgate tradition that Bellarmine expounds and Challoner translates. His placement of \u201cforever\u201d depends on the wording, as does the following image of mercy being built. The general edition note at the end leaves the reader unable to tell which words Bellarmine and the parish singers actually have before them.",
+      "repair_target": "synthesis",
+      "required_result": "Identify the U.S. cantor\u2019s promises and the assembly\u2019s goodness at the strophe. Introduce Bellarmine\u2019s mercies and the image of building mercy as the wording he reads in the Vulgate tradition. Keep his argument about the mortal singer and what outlasts him. The dated USCCB readings, Psalm 89:2\u20133, and Bellarmine, Psalm 88, explanations 1\u20132, establish the distinction.",
+      "severity": "blocking"
+    },
+    {
+      "id": "SYN-003",
+      "location": "sections/synthesis-04-themes.tex:19; sections/synthesis-05-commentary.tex:40, 42",
+      "problem": "The study repeatedly identifies Paul personally as composing the praise and declaring the formerly hidden mystery in Romans 16:25\u201327. The NABRE note cited in the commentary leaves authorship open. The generated table on page 2 explicitly says that the author and date of this doxology are uncertain. Its canonical place in the U.S. reading is secure and Chrysostom ascribes it to Paul, but neither establishes modern attribution.",
+      "repair_target": "synthesis",
+      "required_result": "Use the prayer, the closing verses of Romans or the apostolic reading as the speaker in the study\u2019s own exposition. It is accurate to describe what Chrysostom understands Paul to be doing. Keep the distinct manuscript placement and Thomas\u2019s two explanations of the mystery. A short note at their first comparison can explain the uncertainty if needed.",
+      "severity": "blocking"
+    },
+    {
+      "id": "SYN-004",
+      "location": "sections/synthesis-04-themes.tex:4, 21; sections/synthesis-05-commentary.tex:22, 50",
+      "problem": "The opening says Mary needed the explanation before she could give Gabriel her word. The closing application returns to someone unable to answer until she knows what service is being asked. Luke 1:31\u201334 has already told Mary what is to happen before she asks how. In Exposition of Luke II.14\u201315 Ambrose understands her very question as showing that she believes the announcement and is willing to serve. Verse 38 gives voice to this readiness and desire. Making understanding a prerequisite reverses the distinctive reason Ambrose gives for hearing faith in the earlier question.",
+      "repair_target": "synthesis",
+      "required_result": "Preserve the narrative order and distinguish it from a condition on Mary\u2019s willingness. For example, \u201cMary believes Gabriel\u2019s announcement and asks how she will conceive. He tells her of the Spirit, and she tells him how she desires the word to come true.\u201d In the conclusion, give the listener whose faith has questions a place at the altar without implying that faith or willingness has to wait for an explanation. Keep the different positions of Mary, Zechariah and Ahaz.",
+      "severity": "blocking"
+    },
+    {
+      "id": "SYN-005",
+      "location": "sections/synthesis-05-commentary.tex:24, 34, 42",
+      "problem": "Several comparisons end with a general instruction to appreciate a distinction the paragraph has already demonstrated, or start by promising a point in vague terms. After the concrete exchange with Ahaz, line 24 closes by recommending enough attention to distinguish the cases. Line 34 says twice that David\u2019s wish offers something to think about and says twice that a building cannot reply. Line 42 returns from the Roman table to the assurance that the news concerns people beside us. These passages weaken otherwise intelligible meetings between the two interpretations.",
+      "repair_target": "synthesis",
+      "required_result": "Keep the findings in the people\u2019s actual words and actions. At line 24, \u201cAhaz declines the sign God offers. Mary asks how she will conceive, and Gabriel himself offers news of Elizabeth.\u201d At line 34, \u201cAfter Nathan speaks, David sits before the Lord and asks him to do what he has promised. Mary too gives voice to what she desires.\u201d Proceed to the Directory\u2019s three houses and Thomas\u2019s distinct marriage argument as appropriate. At line 42, let Chrysostom\u2019s practical obligation toward the anxious Christian at table carry the conclusion, and put the manuscript placement alongside his identification. Preserve the attributions while removing the repeated commentary on the comparison.",
+      "severity": "blocking"
+    }
+  ],
+  "iteration": 0,
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "postconciliar",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance",
+            "gradual-entrance-psalm",
+            "collect",
+            "first-reading",
+            "psalm",
+            "gradual-responsory",
+            "second-reading",
+            "acclamation",
+            "gradual-alleluia",
+            "gospel",
+            "gradual-offertory-gabriel",
+            "gradual-offertory-elizabeth",
+            "offerings",
+            "preface",
+            "communion",
+            "gradual-communion-psalm",
+            "after-communion",
+            "advent-blessing"
+          ],
+          "key": "concise-inventory",
+          "kind": "front-matter",
+          "path": "sections/synthesis-01-inventory.tex",
+          "references": []
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance",
+            "gradual-entrance-psalm",
+            "collect",
+            "first-reading",
+            "psalm",
+            "gradual-responsory",
+            "second-reading",
+            "acclamation",
+            "gradual-alleluia",
+            "gospel",
+            "gradual-offertory-gabriel",
+            "gradual-offertory-elizabeth",
+            "offerings",
+            "preface",
+            "communion",
+            "gradual-communion-psalm",
+            "after-communion",
+            "advent-blessing"
+          ],
+          "key": "concise-overview",
+          "kind": "front-matter",
+          "path": "sections/synthesis-02-overview.tex",
+          "references": []
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance",
+            "gradual-entrance-psalm",
+            "collect",
+            "first-reading",
+            "psalm",
+            "gradual-responsory",
+            "second-reading",
+            "acclamation",
+            "gradual-alleluia",
+            "gospel",
+            "gradual-offertory-gabriel",
+            "gradual-offertory-elizabeth",
+            "offerings",
+            "preface",
+            "communion",
+            "gradual-communion-psalm",
+            "after-communion",
+            "advent-blessing"
+          ],
+          "key": "concise-chronology",
+          "kind": "front-matter",
+          "path": "generated/scriptural-date-location-page.tex",
+          "references": [
+            "research/chronology-annotations.tex",
+            "research/chronology-table.tex"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance",
+            "gradual-entrance-psalm",
+            "collect",
+            "first-reading",
+            "psalm",
+            "gradual-responsory",
+            "second-reading",
+            "acclamation",
+            "gradual-alleluia",
+            "gospel",
+            "gradual-offertory-gabriel",
+            "gradual-offertory-elizabeth",
+            "offerings",
+            "preface",
+            "communion",
+            "gradual-communion-psalm",
+            "after-communion",
+            "advent-blessing"
+          ],
+          "key": "concise-themes",
+          "kind": "front-matter",
+          "path": "sections/synthesis-04-themes.tex",
+          "references": []
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance",
+            "gradual-entrance-psalm",
+            "collect",
+            "first-reading",
+            "psalm",
+            "gradual-responsory",
+            "second-reading",
+            "acclamation",
+            "gradual-alleluia",
+            "gospel",
+            "gradual-offertory-gabriel",
+            "gradual-offertory-elizabeth",
+            "offerings",
+            "preface",
+            "communion",
+            "gradual-communion-psalm",
+            "after-communion",
+            "advent-blessing"
+          ],
+          "key": "concise-commentary",
+          "kind": "integrated-commentary",
+          "path": "sections/synthesis-05-commentary.tex",
+          "references": [
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [],
+          "key": "concise-apparatus",
+          "kind": "terminal-apparatus",
+          "path": "sections/synthesis-90-apparatus.tex",
+          "references": []
+        }
+      ],
+      "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b",
+      "element_keys": [
+        "entrance",
+        "gradual-entrance-psalm",
+        "collect",
+        "first-reading",
+        "psalm",
+        "gradual-responsory",
+        "second-reading",
+        "acclamation",
+        "gradual-alleluia",
+        "gospel",
+        "gradual-offertory-gabriel",
+        "gradual-offertory-elizabeth",
+        "offerings",
+        "preface",
+        "communion",
+        "gradual-communion-psalm",
+        "after-communion",
+        "advent-blessing"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "Augustine of Hippo",
+            "Robert Bellarmine",
+            "Thomas Aquinas",
+            "Jerome"
+          ],
+          "carrying_authors": [
+            "Augustine of Hippo",
+            "Robert Bellarmine"
+          ],
+          "component_keys": [
+            "davids-house"
+          ],
+          "element_keys": [
+            "entrance",
+            "gradual-entrance-psalm",
+            "collect",
+            "first-reading",
+            "psalm",
+            "gradual-responsory",
+            "second-reading",
+            "acclamation",
+            "gradual-alleluia",
+            "gospel",
+            "gradual-offertory-gabriel",
+            "gradual-offertory-elizabeth",
+            "offerings",
+            "preface",
+            "communion",
+            "gradual-communion-psalm",
+            "after-communion",
+            "advent-blessing"
+          ],
+          "key": "davids-house",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ],
+          "title": "The house that outlived its kings"
+        },
+        {
+          "authors": [
+            "Ambrose of Milan",
+            "Irenaeus of Lyons",
+            "Bernard of Clairvaux",
+            "Thomas Aquinas",
+            "John Chrysostom"
+          ],
+          "carrying_authors": [
+            "Ambrose of Milan",
+            "Irenaeus of Lyons"
+          ],
+          "component_keys": [
+            "marys-answer"
+          ],
+          "element_keys": [
+            "entrance",
+            "gradual-entrance-psalm",
+            "collect",
+            "first-reading",
+            "psalm",
+            "gradual-responsory",
+            "second-reading",
+            "acclamation",
+            "gradual-alleluia",
+            "gospel",
+            "gradual-offertory-gabriel",
+            "gradual-offertory-elizabeth",
+            "offerings",
+            "preface",
+            "communion",
+            "gradual-communion-psalm",
+            "after-communion",
+            "advent-blessing"
+          ],
+          "key": "marys-answer",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ],
+          "title": "The answer Gabriel waited to hear"
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-chronology",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b",
+    "files": {
+      "src/common/chronology-passage-table.tex": "926b94869cf246853ba77d723265cf9d466e5785169a941306776e4517f6ab3f",
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/preamble.tex": "93c252c481a4938db4b70b9f09a0edeaa667a0db8bf94e643caa07e7f2b34619",
+      "src/common/propers-format.tex": "7fd57a91416b5e024011f781e2f124fa2fe07132fbec315abb6f5c0c323ceeec",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/generated/scriptural-date-location-page.tex": "d2af49a932899dd3b0ac346b74ba1e339f72ef09145a17631f2e6c6921b32132",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/research/chronology-annotations.tex": "94d6cb0f1537787c476c52883b8bed7ea2229f435477998f775b6d1cff7ec2ff",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/research/chronology-table.tex": "c38b60d487b2360f239429b54c519642abdabee44add742387cdd1f5e1c8d53a",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/research/interpretations.md": "cad0e5782c102c836c44bb99915238f3d998db71ba41105b41a8a25b3c44c198",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/sections/synthesis-01-inventory.tex": "bc80398b9962e053961d6cdf9828501ecb8476277011f2ce8c244a59245a0810",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/sections/synthesis-02-overview.tex": "d6e30ff3ef3ea429389eb1d2b1019596cdc55afb383658d9203f5811872e4996",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/sections/synthesis-04-themes.tex": "a142c44148cf67e7270fd0ae8cd76c5963523e2ac46a1b3545cbcc68516d9f2a",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/sections/synthesis-05-commentary.tex": "0738ebe2634a92f7a964a81d10037ae660da8c246cc28e532892b182d268f3b8",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/sections/synthesis-90-apparatus.tex": "0abe07211bf63b4ab528aceeac528b6f58b10828d995490114a26e59b0471dcc",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/synthesis.tex": "be89178496024cdb1c687f18698ebca4e7b909c4aee3a87e373b0ec985c50fb5"
+    },
+    "generation_provenance": {
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "20",
+            "81d5ea24d5b46f918fcf703ca2c7f13dd9b7154fa34b674219fac23785449f64",
+            "064ec68e4dfdf252",
+            "842bae03aed1c5d7283fd5fe6bd90c359425d209",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "provider": "gpt",
+    "review": "synthesis",
+    "schema": 1
+  },
+  "stage": "synthesis-review",
+  "summary": "The ten-page concise study interleaves the durability of David\u2019s promise with Mary\u2019s freedom to answer it. I checked the appointed U.S. readings, the expansive study, Augustine XVII.8\u20139, Bellarmine on Psalm 88, Ambrose II.14\u201316, Irenaeus III.22, Thomas on Romans 16 and Chrysostom XXVII. The local proof has the map and four senses on page 1, chronology alone on 2, themes on 3\u20134 and commentary beginning on 5. On page 2, Luke 1:28b led directly to Gabriel at Nazareth in Elizabeth\u2019s sixth month, and 1:42b to Mary visiting Elizabeth in the hill country of Judah during Elizabeth\u2019s pregnancy. This was a content review with a local pagination check. Five synthesis revisions are required."
+}

@@ -11,57 +11,20 @@ Last reconciled: 2026-12-03.
 
 <!-- promised-deliverable: gpt-pc-s04-b-2026-12-20 -->
 
-The maintainer requested the Novus Ordo propers workflow and publication to
-main. The U.S. calendar and dated readings assign Lectionary no. 11 to this
-Sunday. The production plan opens the GPT study, concise guide and parish
-homily for independent review and publication.
-[U.S. readings for the day](https://bible.usccb.org/bible/readings/122026.cfm)
+The U.S. calendar appoints Lectionary no. 11 for the Fourth Sunday of Advent,
+Year B, on 20 December 2026. The full study and its companions follow the
+promise to David through Psalm 89 and the Annunciation, alongside the
+obedience of faith in Romans. [Research scope](src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/research/scope.md)
 
-Run `064ec68e4dfdf252` passed the scope gate. The context record identifies
-the five Lectionary units, the directions for Advent Preface II, and
-the seasonal alternatives.
-[Context and inventory](src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/research/context.md)
+Run `064ec68e4dfdf252` reached **ACCEPTED** after independent reviews of
+the research, full study, concise guide, homily and web reader. Two exports
+reproduced the archive byte for byte with 37 packets, 37
+results and 0 recorded interventions. [Production record](workflows/reviews/gpt-pc-s04-b-advent-2026-12-20/CYCLES.md)
+and [archive verification](workflows/reviews/gpt-pc-s04-b-advent-2026-12-20/ARCHIVE-VERIFICATION.json)
 
-The initial research examined David’s promised house and the obedience of
-faith. It handed 78 source deliveries to registration, including 59 with
-validated existing bindings. The one-page chronology locates Nathan’s
-oracle in Jerusalem and Gabriel’s visit in Nazareth in the sixth month of
-Elizabeth’s pregnancy. [Research record](src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/research/scope.md)
-
-Registration verified 88 source deliveries and admitted 118 passages across
-32 groups. The dated readings, chant alternatives and historical commentary
-have separate source dispositions. The Greek witness to Chrysostom on Romans
-was restored from the retained offline pack. The first research preflight
-returned the list of review dependencies for correction before independent
-review. [Source dispositions](src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/research/source-dispositions.toml)
-
-The first independent research review returned nine findings. The revision
-distinguishes the people’s response from the psalmist’s verses and the
-Gradual’s two Offertory greetings. Registration now accounts for 120 admitted
-passages. The research preflight passed on the revised record. A print proof
-placed all 31 chronology rows and their key on one letter page. The web
-conversion retained each date, and the 46 other chronology projections
-reproduced byte for byte against their pre-revision tables.
-
-A second review corrected the reading of Mary’s answer in Ambrose and
-Irenaeus and identified Francis’s reflection as his Sunday Angelus address.
-The printed Psalm 89 row now gives both proposals in Haydock, a captive
-mourning Jerusalem’s fall and David speaking as Ethan. Its four dates apply
-to the fall. Registration verified 89 source deliveries, and the research
-preflight passed again. [Interpretation sources](src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/research/interpretations.md)
-
-Independent review accepted the research and the 7,401-word full study. The
-first study review led to corrections on the Annunciation in Nazareth, the
-chants, the proposed setting of Psalm 89, and who prays or sings the options.
-The revised study covers 18 appointed elements. Its print proof has 24 pages
-and its web conversion retained all 18 text links. Work has begun on the
-concise guide. [Full study](src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/main.tex)
-
-The 10-page concise guide and 1,033-word homily passed independent review.
-The written homily estimates 10 minutes 20 seconds at 100 words per minute.
-All three edition sources passed validation. The full and concise readers
-rendered the same 31 chronology rows, and the homily converted from its own
-entrypoint. Publication verification is in progress. [Production review](src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/research/production-review.md)
+Native print compilation verified the 24-page full study,
+10-page concise guide and 3-page parish homily.
+[Print receipts](workflows/reviews/gpt-pc-s04-b-advent-2026-12-20/NATIVE-PRINT/summary.json)
 
 ## GPT U.S. Third Sunday of Advent, Year B, 13 December 2026
 

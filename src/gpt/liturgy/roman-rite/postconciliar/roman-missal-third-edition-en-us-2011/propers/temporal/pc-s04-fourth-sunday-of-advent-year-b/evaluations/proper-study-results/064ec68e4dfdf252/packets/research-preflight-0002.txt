@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v20
+WORKFLOW_DIGEST: 81d5ea24d5b46f918fcf703ca2c7f13dd9b7154fa34b674219fac23785449f64
+RUN_ID: 064ec68e4dfdf252
+COMMIT: 842bae03aed1c5d7283fd5fe6bd90c359425d209
+STAGE: research-preflight
+ITERATION: 2
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"2026-12-20","proper":"liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b","provider":"gpt","research_handoff":"none"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"RES-010","location":"propers/verified.md:11 and research/context.md:22","problem":"The Gospel collation records the variant at v. 28 but leaves the change at v. 26 implicit. The U.S. reading opens with Gabriel being sent, while the biblical chapter and Challoner begin with the sixth month. The Latin Ordo prints a liturgical incipit. The U.S. Gospel does mention Elizabeth\u2019s sixth month later at v. 36, so the event setting remains sound.","required_result":"Record the national incipit alongside the biblical opening and identify v. 36 as the place where the U.S. congregation hears the sixth-month reference.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)
