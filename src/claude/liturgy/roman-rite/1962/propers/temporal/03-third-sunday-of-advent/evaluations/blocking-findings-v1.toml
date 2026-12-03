@@ -49,12 +49,12 @@ provider = "claude"
 run_id = "8c9751d023c6a0bb"
 workflow = "proper-study"
 workflow_version = 20
-stage = "homily-review"
-iteration = 1
+stage = "web-review"
+iteration = 0
 disposition = "PASS"
 standing = 0
 accepted_count = 0
-advisory_count = 19
+advisory_count = 22
 observation_count = 0
 
 [[stages]]
@@ -103,6 +103,18 @@ workflow_version = 20
 standing = 0
 accepted_count = 0
 advisory_count = 4
+observation_count = 0
+
+[[stages]]
+stage = "web-review"
+iteration = 0
+disposition = "PASS"
+run_id = "8c9751d023c6a0bb"
+workflow = "proper-study"
+workflow_version = 20
+standing = 0
+accepted_count = 0
+advisory_count = 3
 observation_count = 0
 
 [[advisories]]
@@ -256,3 +268,27 @@ severity = "advisory"
 location = "src/claude/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/sections/concise/02-overview.tex lines 20-22 (Anagogical row)"
 problem = "\"By acknowledging his weakness John obtained the height of Christ, whose member he became (Gregory)\" speaks of something past and says nothing of the life to come. In the expansive study this interpretation's anagogical sense has a second sentence: those who are members of the same body may hope for that height in glory. The commentary keeps it (10-commentary.tex lines 287-290), and the overview does not."
 required_result = "Add the hope after the citation, so that it is not credited to Gregory: \"By acknowledging his weakness John obtained the height of Christ, whose member he became (Gregory), and those who are members of the same body may hope for it in glory.\""
+
+[[advisories]]
+stage = "web-review"
+id = "WEB-001"
+severity = "advisory"
+location = "build/web/claude/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent.md, The Appointed Texts, Gospel, closing note; src/claude/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/sections/05-appointed-texts.tex lines 176-179"
+problem = "The note gives the Missal's opening words, \"In illo témpore: Misérunt Iudǽi\", and then says \"The rest of the lesson agrees with the Vulgate.\" One more word differs. The Missal has \"levítas ad Ioánnem\" where the Clementine has \"Levitas ad eum\" (Jn 1:19). Both readings are on the page, the second as the Douay's \"priests and Levites to him\". research/context.md records the difference; the table in propers/verified.md leaves it out. The sense is not affected."
+required_result = "Name the second difference, for example: \"It also names John, ad Ioánnem, where the Vulgate has 'to him.' The rest of the lesson agrees with the Vulgate.\" Add the difference to the Gospel row in propers/verified.md."
+
+[[advisories]]
+stage = "web-review"
+id = "WEB-002"
+severity = "advisory"
+location = "build/web/claude/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent.md, Scriptural Date and Location, table"
+problem = "The section says that it covers \"Each passage the Mass reads or sings from Scripture\", but no row is labelled for the Alleluia. The study's own map and Appointed Texts give Ps 79:3 for it. The verse is dated, under the Gradual only. The cause is upstream: src/sources/calendars/roman-1962/propers.yaml marks this Alleluia as composed. research/scope.md already reports it."
+required_result = "Record the Alleluia's scriptural source (Ps 79:3) in the calendar record and regenerate the section, so that a row or label names the Alleluia."
+
+[[advisories]]
+stage = "web-review"
+id = "WEB-003"
+severity = "advisory"
+location = "build/web/claude/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent.md, Appendix: Scope and Qualifications, first paragraph; src/claude/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/sections/90-apparatus.tex lines 10-16"
+problem = "The rubrics are cited as \"RG\" and \"RGMR\", and neither abbreviation is explained anywhere in the reader. The References list \"Rubricae generales\" and \"Rubricae generales Missalis romani\" without linking them to the abbreviations."
+required_result = "Expand each at its first use, for example \"(Rubricae generales, RG, 11 a)\" and \"(Rubricae generales Missalis romani, RGMR, 432 a)\"."
