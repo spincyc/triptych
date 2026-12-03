@@ -18,7 +18,7 @@
    canon — which only this page shows — and this page's departures. */
 
 .law-page {
-  --weak-accent: color-mix(in srgb, var(--section-accent) 55%, var(--surface, #fbfaf7));
+  --weak-accent: color-mix(in srgb, var(--section-accent) 55%, var(--surface, #f8f5ef));
 }
 
 .field-wide { flex: 3 1 18rem; }
@@ -28,14 +28,13 @@
    Generate PDF, is (native-print.css): the section's accent edge and ink on the
    raised surface, a faint accent wash on hover, the shared size and radius. */
 .submit {
-  min-height: var(--control-min, 2.75rem);
-  padding: 0.5rem 1rem;
+  min-height: var(--control-compact, 2.25rem);
+  padding: 0.35rem 1rem;
   border: 1px solid var(--section-accent);
-  border-radius: var(--radius, 0.2rem);
+  border-radius: var(--radius, 0.25rem);
   background: var(--panel);
   color: var(--section-ink);
-  font: inherit;
-  font-weight: 600;
+  font: 600 0.875rem/1.25 var(--sans);
   cursor: pointer;
 }
 
@@ -61,25 +60,26 @@
 
 .canon-citation {
   margin: 0;
-  font-family: var(--serif);
-  font-size: 1.65rem;
+  font-family: var(--display);
+  font-size: 1.75rem;
+  font-weight: 600;
   line-height: 1.15;
 }
 
 .canon-name {
   margin: 0.2rem 0 0;
   font-family: var(--serif);
-  font-size: 1.05rem;
+  font-size: 1.08rem;
   color: var(--ink-soft);
 }
 
 .canon-line {
   margin: 0.35rem 0 0;
   font-family: var(--sans);
-  font-size: 0.74rem;
-  font-weight: 700;
-  letter-spacing: 0.09em;
-  text-transform: uppercase;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  font-variant-numeric: tabular-nums;
   color: var(--ink-faint);
 }
 
@@ -88,16 +88,15 @@
 .canon-place {
   margin: 0.45rem 0 0;
   font-family: var(--sans);
-  font-size: 0.83rem;
+  font-size: 0.84rem;
   color: var(--ink-soft);
 }
 
 .canon-place-kind {
   margin-right: 0.3rem;
-  font-size: 0.68rem;
-  font-weight: 700;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.01em;
   color: var(--ink-faint);
 }
 
@@ -128,14 +127,17 @@
 
 .canon-number {
   font-family: var(--sans);
-  font-size: 0.76rem;
-  font-weight: 700;
+  font-size: 0.78rem;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
   color: var(--ink-faint);
 }
 
 .canon-text {
   margin: 0;
   font-family: var(--serif);
+  font-size: 1.08rem;
+  line-height: 1.64;
   white-space: pre-wrap;
 }
 
@@ -183,10 +185,9 @@
 .canon-edition-name {
   margin: 0 0 0.2rem;
   font-family: var(--sans);
-  font-size: 0.72rem;
-  font-weight: 700;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  letter-spacing: 0.01em;
   color: var(--ink-faint);
 }
 
@@ -230,7 +231,8 @@
 .stop-meta {
   margin: 0 0 0.55rem;
   font-family: var(--sans);
-  font-size: 0.76rem;
+  font-size: 0.78rem;
+  font-variant-numeric: tabular-nums;
   color: var(--ink-faint);
 }
 
@@ -254,10 +256,9 @@
 .stop-side-title {
   margin: 0 0 0.25rem;
   font-family: var(--sans);
-  font-size: 0.68rem;
-  font-weight: 700;
-  letter-spacing: 0.09em;
-  text-transform: uppercase;
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.01em;
   color: var(--ink-faint);
 }
 
@@ -305,10 +306,10 @@
 
 .choice-line {
   font-family: var(--sans);
-  font-size: 0.7rem;
-  font-weight: 700;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  font-variant-numeric: tabular-nums;
   color: var(--ink-faint);
 }
 
@@ -336,16 +337,16 @@
 
 .division-kind {
   margin-right: 0.45rem;
-  font-size: 0.66rem;
-  font-weight: 700;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.01em;
   color: var(--ink-faint);
 }
 
 .division-count {
   margin-left: 0.5rem;
-  font-size: 0.72rem;
+  font-size: 0.75rem;
+  font-variant-numeric: tabular-nums;
   color: var(--ink-faint);
 }
 
@@ -411,7 +412,8 @@
 .act-meta {
   margin: 0.15rem 0 0;
   font-family: var(--sans);
-  font-size: 0.76rem;
+  font-size: 0.78rem;
+  font-variant-numeric: tabular-nums;
   color: var(--ink-faint);
 }
 

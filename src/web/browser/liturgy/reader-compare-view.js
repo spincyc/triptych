@@ -139,6 +139,23 @@
           (side.bible.numbering || null) !== input.view.sides[index].result.request.bible.numbering);
     })) fail('each side needs its matching structure, Mass, Bible, and fragments');
 
+    const EDITION_LABELS = Object.freeze({
+      'roman-1962': 'Roman Missal (1962)',
+      'postconciliar': 'Postconciliar Roman Missal',
+      'roman-pre-1955': 'Pre-1955 Roman Missal'
+    });
+    function humanSlug(value) {
+      if (!value) return '';
+      const cleaned = String(value).replace(/[-_]+/g, ' ').trim();
+      if (!cleaned) return '';
+      return typeof T.titleCase === 'function'
+        ? T.titleCase(cleaned)
+        : cleaned.charAt(0).toUpperCase() + cleaned.slice(1);
+    }
+    function humanEdition(id) {
+      return EDITION_LABELS[id] || humanSlug(id);
+    }
+
     const fragment = root.document.createDocumentFragment();
     const contents = [];
     const intro = T.el('section', 'compare-intro');
@@ -154,21 +171,26 @@
         'Fixed date: ' + projected.anchor.civilDate +
         ' · Territorial context: ' + projected.anchor.territorialContext));
     } else {
+      const formularyTitle = sides[0] && sides[0].mass && sides[0].mass.name;
       intro.appendChild(T.el('p', 'compare-anchor',
-        'Date-independent formulary: ' + projected.anchor.correspondingFormulary));
+        'Date-independent formulary: ' +
+        (formularyTitle
+          ? formularyTitle + ' (' + projected.anchor.correspondingFormulary + ')'
+          : projected.anchor.correspondingFormulary)));
     }
     if (projected.dimension === 'bible-edition') sides.forEach(function (side) {
       intro.appendChild(T.el('p', 'compare-evidence',
-        'Bible: ' + side.bible.id + ' · ' + side.bible.edition + ' · ' +
+        'Bible: ' + (side.bible.label || side.bible.id) + ' · ' + side.bible.edition + ' · ' +
         T.numberingLabel(side.bible) + ' · Rights: ' + side.bible.rights));
     });
     if (['translation-witness', 'bible-edition'].includes(projected.dimension)) {
       const formId = input.view.sides[0].result.resolved.form || 'main';
       const form = (sides[0].mass.forms || []).find(function (one) { return one.id === formId; });
-      intro.appendChild(T.el('p', 'compare-anchor', 'Edition: ' + sides[0].structure.calendar +
-        ' · Form: ' + (form && form.name || formId) + ' · Bible: ' +
+      const orationLang = input.view.sides[0].result.request.languages.orations;
+      intro.appendChild(T.el('p', 'compare-anchor', 'Edition: ' + humanEdition(sides[0].structure.calendar) +
+        ' · Form: ' + (form && form.name || humanSlug(formId)) + ' · Bible: ' +
         (sides[0].bible.name || sides[0].bible.label || sides[0].bible.id) +
-        ' · Orations: ' + input.view.sides[0].result.request.languages.orations));
+        ' · Orations: ' + (typeof T.languageName === 'function' ? T.languageName(orationLang) : orationLang)));
     }
     fragment.appendChild(intro);
 
@@ -187,11 +209,13 @@
       projected.calendars.forEach(function (row, index) {
         const side = sides[index];
         const item = T.el('div', 'compare-calendar-side');
-        item.appendChild(T.el('h3', null, side.label || side.id));
-        item.appendChild(T.el('p', null,
-          'Calendar: ' + row.calendar + ' · Winner: ' + (row.winner || 'unresolved') +
-          ' · Formulary: ' + (row.formulary || 'unresolved')));
+        item.appendChild(T.el('h3', null, side.label || humanEdition(side.id)));
         if (side.mass.name) item.appendChild(T.el('p', 'compare-calendar-name', side.mass.name));
+        item.appendChild(T.el('p', 'compare-calendar-meta',
+          'Edition: ' + humanEdition(row.calendar) +
+          ' · Appointed: ' + (row.winner ? humanSlug(row.winner) : 'Unresolved') +
+          (row.formulary && row.formulary !== row.winner
+            ? ' · Formulary: ' + humanSlug(row.formulary) : '')));
         list.appendChild(item);
       });
       calendar.appendChild(list);
@@ -233,7 +257,7 @@
               (cell.event.orationGroups || []).length || cell.event.orationContext)) {
           const proper = properFor(side, cell.event);
           const selected = cell.event.selected;
-          column.appendChild(T.renderProper(proper, side.bible, { fragments: side.fragments, companion: side.companion }, {
+          const renderedProper = T.renderProper(proper, side.bible, { fragments: side.fragments, companion: side.companion }, {
             numbering: side.structure.numbering || null,
             orations: input.view.sides[index].result.request.languages.orations,
             textDisplay: input.view.sides[index].result.request.textDisplay,
@@ -241,7 +265,15 @@
             heading: 'h4', cycle: selected.cycle || null,
             orationGroups: cell.event.orationGroups || null, orationContext: cell.event.orationContext || null,
             eventId: cell.event.id, structure: side.structure
-          }));
+          });
+          if (renderedProper && typeof renderedProper.querySelector === 'function' && renderedProper.classList) {
+            const innerHead = renderedProper.querySelector(':scope > .proper-name');
+            const innerName = innerHead && innerHead.firstChild && String(innerHead.firstChild.textContent || '').trim();
+            if (innerName && innerName.toLowerCase() === String(unit.label || '').trim().toLowerCase()) {
+              renderedProper.classList.add('compare-proper-redundant-head');
+            }
+          }
+          column.appendChild(renderedProper);
         } else {
           column.appendChild(T.el('p', 'compare-status', STATUS_NOTES[cell.status]));
         }
@@ -261,11 +293,12 @@
           ].filter(Boolean);
           facts.forEach(function (fact) {
             const p = T.el('p', 'compare-evidence');
-            const witnessMatch = /^(Witness: )((?:edition|artifact|passage)\.[a-z0-9_.-]+)$/i.exec(fact);
+            const witnessMatch = /^(Witness: )((?:edition|passage)\.[a-z0-9_.-]+)$/i.exec(fact);
             if (witnessMatch) {
               p.appendChild(root.document.createTextNode(witnessMatch[1]));
               const link = T.el('a', 'study-source-link', witnessMatch[2]);
-              link.href = '../sources/#' + encodeURIComponent(witnessMatch[2]);
+              const sourceKey = /^passage\./i.test(witnessMatch[2]) ? 'passage=' : 'edition=';
+              link.href = '../sources/#' + sourceKey + encodeURIComponent(witnessMatch[2]);
               p.appendChild(link);
             } else {
               p.textContent = fact;

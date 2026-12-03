@@ -500,6 +500,20 @@ const PROBES = {
   urlInventory() {
     const contract = require(path.join(BROWSER, 'liturgy/reader-state.js'));
     return contract.URL_INVENTORY;
+  },
+
+  /** The orthogonal reader workspace's cross-entrance Catena and Source Library links. */
+  workspaceLink(request) {
+    const workspace = require(path.join(BROWSER, 'liturgy/reader-workspace.js'));
+    const stubDoc = {
+      createElement(tag) {
+        return { tag, className: '', href: '', textContent: '', attrs: {}, setAttribute(k, v) { this.attrs[k] = v; } };
+      }
+    };
+    const node = request.kind === 'catena'
+      ? workspace.makeCatenaAnchor(stubDoc, request.ref, request.label)
+      : workspace.makeSourceAnchor(stubDoc, request.id, request.label);
+    return { href: node ? node.href : null, text: node ? node.textContent : null };
   }
 };
 
@@ -1181,6 +1195,104 @@ class CrossInstrumentLinkTest(unittest.TestCase):
     self.assertEqual(arriving_cat, {"record": "western:roman-1570"})
     self.assertLessEqual(set(arriving_cat), set(HISTORY_VIEW_HASH_KEYS["catalogue"]))
 
+  def test_liturgy_study_and_compare_link_typed_source_records_to_the_source_library(self):
+    sources_read = set(hash_keys_read_by("sources/sources.js"))
+    sources_written = set(probe(probe="writtenKeys", file="sources/sources.js")["literal"][0])
+    for record_id, expected_key in (
+      ("edition.missale-romanum.1962", "edition"),
+      ("passage.missale-romanum.1962.pentecost-collect", "passage"),
+    ):
+      with self.subTest(study_record=record_id):
+        url = probe(
+          probe="replay", file="liturgy/reader-study-view.js",
+          extract=["sourceHref"], call="sourceHref", args=[record_id],
+        )["returned"]
+        self.assertEqual(url, f"../sources/#{expected_key}={record_id}")
+        arriving = probe(probe="core", hash=url[len("../sources/"):])["read"]
+        self.assertEqual(arriving, {expected_key: record_id})
+        self.assertLessEqual(set(arriving), sources_read)
+        self.assertLessEqual(set(arriving), sources_written)
+      with self.subTest(compare_record=record_id):
+        written = probe(
+          probe="assigned", file="liturgy/reader-compare-view.js",
+          anchor="link.href =",
+          bindings={"sourceKey": expected_key + "=", "witnessMatch": ["", "", record_id]},
+        )
+        url = written["value"]
+        self.assertEqual(url, f"../sources/#{expected_key}={record_id}")
+        arriving = probe(probe="core", hash=url[len("../sources/"):])["read"]
+        self.assertEqual(arriving, {expected_key: record_id})
+        self.assertLessEqual(set(arriving), sources_read)
+        self.assertLessEqual(set(arriving), sources_written)
+    # Artifacts are not Source Library hash targets; Study declines to emit a broken link.
+    self.assertIsNone(
+      probe(
+        probe="replay", file="liturgy/reader-study-view.js",
+        extract=["sourceHref"], call="sourceHref", args=["artifact.example.scan"],
+      )["returned"]
+    )
+
+  def test_liturgy_workspace_links_scripture_to_catena_and_sources_to_the_source_library(self):
+    catena_read = set(hash_keys_read_by("catena/catena.js"))
+    catena_written = set(probe(probe="writtenKeys", file="catena/catena.js")["literal"][0])
+    catena_link = probe(
+      probe="workspaceLink", kind="catena",
+      ref={"book": "John", "chapter": 14, "verses": "23-31", "bibleId": "douay-rheims"},
+      label="John 14:23-31",
+    )
+    self.assertTrue(catena_link["href"].startswith("../catena/#"), catena_link)
+    arriving_catena = probe(probe="core", hash=catena_link["href"][len("../catena/"):])["read"]
+    self.assertEqual(
+      arriving_catena,
+      {"book": "John", "chapter": "14", "bible": "douay-rheims", "verses": "23-31"},
+    )
+    self.assertLessEqual(set(arriving_catena), catena_read)
+    self.assertLessEqual(set(arriving_catena), catena_written)
+
+    sources_read = set(hash_keys_read_by("sources/sources.js"))
+    sources_written = set(probe(probe="writtenKeys", file="sources/sources.js")["literal"][0])
+    for record_id, expected_key in (
+      ("edition.missale-romanum.1962", "edition"),
+      ("passage.lasance.1945.pentecost-collect", "passage"),
+    ):
+      with self.subTest(workspace_source=record_id):
+        source_link = probe(
+          probe="workspaceLink", kind="source", id=record_id, label="Open source",
+        )
+        self.assertEqual(source_link["href"], f"../sources/#{expected_key}={record_id}")
+        arriving_source = probe(probe="core", hash=source_link["href"][len("../sources/"):])["read"]
+        self.assertEqual(arriving_source, {expected_key: record_id})
+        self.assertLessEqual(set(arriving_source), sources_read)
+        self.assertLessEqual(set(arriving_source), sources_written)
+    self.assertIsNone(
+      probe(probe="workspaceLink", kind="source", id="artifact.example.scan", label="Open")["href"]
+    )
+
+  def test_historical_witness_links_resolve_to_edition_and_passage_in_the_source_library(self):
+    sources_read = set(hash_keys_read_by("sources/sources.js"))
+    sources_written = set(probe(probe="writtenKeys", file="sources/sources.js")["literal"][0])
+    witness = {"edition_id": "edition.missale-romanum.1570", "passage_id": "passage.mr1570.collect"}
+    expected_hash = probe(
+      probe="replay", file="shared/browser-core.js",
+      extract=["historicalPassageHash"], call="historicalPassageHash", args=[witness],
+    )["returned"]
+    for relative, expected_line in (
+      (
+        "liturgy/source-choice-controls.js",
+        "passage.href = '../sources/index.html' + root.location.search + '#' + T.historicalPassageHash(witness);",
+      ),
+      (
+        "shared/browser-core.js",
+        "text.href = '../sources/index.html' + window.location.search + '#' + historicalPassageHash(witness);",
+      ),
+    ):
+      with self.subTest(instrument=relative):
+        self.assertIn(expected_line, text_of(relative))
+        arriving = probe(probe="core", hash="#" + expected_hash)["read"]
+        self.assertEqual(arriving, {"edition": witness["edition_id"], "passage": witness["passage_id"]})
+        self.assertLessEqual(set(arriving), sources_read)
+        self.assertEqual(set(arriving), sources_written)
+
   def test_every_cross_entrance_deep_link_has_its_two_sided_contract_above(self):
     """Another link needs its own two-sided test; this catches its arrival.
 
@@ -1199,6 +1311,11 @@ class CrossInstrumentLinkTest(unittest.TestCase):
       "history/history.js",
       "liturgy/day.js",
       "liturgy/propers-reader.js",
+      "liturgy/reader-compare-view.js",
+      "liturgy/reader-workspace.js",
+      "liturgy/reader-workspace.js",
+      "liturgy/source-choice-controls.js",
+      "shared/browser-core.js",
       "sources/sources.js",
       "sources/sources.js",
       "sources/sources.js",

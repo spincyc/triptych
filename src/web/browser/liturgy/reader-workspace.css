@@ -1,0 +1,903 @@
+/* Orthogonal non-blocking Missal & Propers reader workbench.
+ * Composes beside the ivory folio without modal blackout, URL hash drift,
+ * or interference with the frozen four-action shell contract.
+ */
+
+/* ------------------------------------------------------------------
+ * 1. Calm 4-axis workspace strip below the masthead
+ * ------------------------------------------------------------------ */
+.reader-instrument .reader-workspace-bar {
+  position: relative;
+  z-index: 70;
+  border-bottom: 1px solid var(--instrument-line);
+  background: color-mix(in srgb, var(--instrument-band) 92%, var(--instrument-panel));
+  color: var(--instrument-ink);
+  font-family: var(--instrument-sans);
+  font-variant-numeric: tabular-nums;
+}
+
+.reader-instrument .ws-bar-inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.35rem 0.75rem;
+  max-width: 82rem;
+  margin-inline: auto;
+  padding: 0.38rem max(1.25rem, var(--reader-safe-right)) 0.38rem max(1.25rem, var(--reader-safe-left));
+}
+
+.reader-instrument .ws-axis {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.25rem;
+  min-width: 0;
+}
+
+.reader-instrument .ws-axis-left {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.35rem 0.65rem;
+  min-width: 0;
+}
+
+.reader-instrument .ws-axis-right {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.35rem 0.55rem;
+  min-width: 0;
+}
+
+.reader-instrument .ws-sep {
+  width: 1px;
+  height: 1.15rem;
+  background: var(--instrument-line);
+  flex: none;
+}
+
+/* Compact locus / date controls */
+.reader-instrument .ws-date-cluster {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.1rem;
+  padding: 0.1rem;
+  border: 1px solid var(--instrument-line);
+  border-radius: 0.3rem;
+  background: var(--instrument-panel);
+}
+
+.reader-instrument .ws-step-btn,
+.reader-instrument .ws-locus-chip,
+.reader-instrument .ws-today-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.3rem;
+  min-height: 1.75rem;
+  padding: 0.15rem 0.48rem;
+  border: 0;
+  border-radius: 0.2rem;
+  background: transparent;
+  color: var(--instrument-soft);
+  font: 500 0.76rem/1.2 var(--instrument-sans);
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background 120ms ease, color 120ms ease;
+}
+
+.reader-instrument .ws-step-btn {
+  min-width: 1.65rem;
+  padding-inline: 0.3rem;
+  font-size: 0.98rem;
+  color: var(--instrument-faint);
+}
+
+.reader-instrument .ws-locus-chip {
+  color: var(--instrument-ink);
+  font-weight: 600;
+  max-width: 18rem;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.reader-instrument .ws-today-btn {
+  color: var(--instrument-accent);
+  font-weight: 600;
+  padding-inline: 0.45rem;
+  border-left: 1px solid color-mix(in srgb, var(--instrument-line) 75%, transparent);
+  border-radius: 0;
+}
+
+.reader-instrument .ws-step-btn:hover,
+.reader-instrument .ws-locus-chip:hover,
+.reader-instrument .ws-today-btn:hover {
+  background: var(--instrument-accent-soft);
+  color: var(--instrument-accent);
+}
+
+/* Persistent active witness chip & popover anchor */
+.reader-instrument .ws-witness-wrap {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+}
+
+.reader-instrument .ws-witness-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.38rem;
+  min-height: 1.95rem;
+  max-width: 24rem;
+  padding: 0.2rem 0.62rem;
+  border: 1px solid var(--instrument-line);
+  border-radius: 0.3rem;
+  background: var(--instrument-panel);
+  color: var(--instrument-ink);
+  font: 500 0.76rem/1.2 var(--instrument-sans);
+  cursor: pointer;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  transition: border-color 120ms ease, background 120ms ease, color 120ms ease;
+}
+
+.reader-instrument .ws-witness-chip:hover,
+.reader-instrument .ws-witness-chip[aria-expanded="true"] {
+  border-color: var(--instrument-accent);
+  background: var(--instrument-accent-soft);
+  color: var(--instrument-accent);
+}
+
+.reader-instrument .ws-witness-chip.is-unresolved {
+  border-color: color-mix(in srgb, var(--instrument-accent) 60%, var(--instrument-line));
+  background: color-mix(in srgb, var(--instrument-accent-soft) 55%, var(--instrument-panel));
+}
+
+.reader-instrument .ws-dot-attention {
+  display: inline-block;
+  width: 0.45rem;
+  height: 0.45rem;
+  border-radius: 50%;
+  background: var(--instrument-accent);
+  flex: none;
+}
+
+.reader-instrument .ws-witness-edition {
+  color: var(--instrument-faint);
+  font-weight: 600;
+}
+
+.reader-instrument .ws-witness-name {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  color: inherit;
+}
+
+.reader-instrument .ws-witness-ratio {
+  padding: 0.04rem 0.34rem;
+  border-radius: 0.2rem;
+  background: var(--instrument-band);
+  color: var(--instrument-soft);
+  font-size: 0.7rem;
+  font-weight: 600;
+  flex: none;
+}
+
+.reader-instrument .ws-caret {
+  font-size: 0.68rem;
+  color: var(--instrument-faint);
+  flex: none;
+}
+
+/* Anchored non-blocking Witness Popover */
+.reader-instrument .workspace-popover {
+  position: absolute;
+  top: calc(100% + 0.4rem);
+  left: 0;
+  z-index: 85;
+  width: min(23.5rem, calc(100vw - 1.5rem));
+  max-height: min(72svh, 30rem);
+  overflow-y: auto;
+  padding: 0.85rem 0.95rem;
+  border: 1px solid var(--instrument-line);
+  border-top: 2px solid var(--instrument-accent);
+  border-radius: 0.35rem;
+  background: var(--instrument-panel);
+  box-shadow: 0 0.85rem 2.4rem rgb(44 40 36 / 16%);
+  color: var(--instrument-ink);
+  text-align: left;
+}
+
+.reader-instrument .ws-pop-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.5rem;
+  margin: 0 0 0.55rem;
+  padding-bottom: 0.45rem;
+  border-bottom: 1px solid var(--instrument-line);
+}
+
+.reader-instrument .ws-pop-title {
+  margin: 0;
+  color: var(--instrument-ink);
+  font: 600 1rem/1.25 var(--instrument-display, var(--instrument-serif));
+}
+
+.reader-instrument .ws-pop-sub {
+  margin: 0;
+  color: var(--instrument-faint);
+  font: 500 0.7rem/1.3 var(--instrument-sans);
+}
+
+.reader-instrument .ws-witness-cards {
+  display: grid;
+  gap: 0.4rem;
+}
+
+.reader-instrument .ws-witness-card {
+  display: grid;
+  gap: 0.22rem;
+  width: 100%;
+  padding: 0.55rem 0.65rem;
+  border: 1px solid var(--instrument-line);
+  border-radius: 0.28rem;
+  background: var(--instrument-band);
+  color: var(--instrument-ink);
+  text-align: left;
+  cursor: pointer;
+  transition: border-color 120ms ease, background 120ms ease;
+}
+
+.reader-instrument .ws-witness-card:hover {
+  border-color: var(--instrument-accent);
+  background: color-mix(in srgb, var(--instrument-accent-soft) 55%, var(--instrument-panel));
+}
+
+.reader-instrument .ws-witness-card[aria-pressed="true"] {
+  border-color: var(--instrument-accent);
+  background: var(--instrument-accent-soft);
+  box-shadow: inset 3px 0 0 var(--instrument-accent);
+}
+
+.reader-instrument .ws-wc-top {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.45rem;
+}
+
+.reader-instrument .ws-wc-title {
+  color: var(--instrument-ink);
+  font: 600 0.88rem/1.3 var(--instrument-serif);
+}
+
+.reader-instrument .ws-wc-check {
+  color: var(--instrument-accent);
+  font: 700 0.8rem/1 var(--instrument-sans);
+  flex: none;
+}
+
+.reader-instrument .ws-wc-bar {
+  width: 100%;
+  height: 3px;
+  border-radius: 2px;
+  background: color-mix(in srgb, var(--instrument-line) 80%, transparent);
+  overflow: hidden;
+}
+
+.reader-instrument .ws-wc-bar-fill {
+  display: block;
+  height: 100%;
+  background: var(--instrument-accent);
+}
+
+.reader-instrument .ws-wc-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.15rem 0.5rem;
+  color: var(--instrument-faint);
+  font: 500 0.71rem/1.35 var(--instrument-sans);
+}
+
+.reader-instrument .ws-pop-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin-top: 0.65rem;
+  padding-top: 0.55rem;
+  border-top: 1px solid var(--instrument-line);
+}
+
+.reader-instrument .ws-pop-action {
+  display: inline-flex;
+  align-items: center;
+  min-height: 1.9rem;
+  padding: 0.25rem 0.6rem;
+  border: 1px solid var(--instrument-control-line);
+  border-radius: 0.25rem;
+  background: var(--instrument-panel);
+  color: var(--instrument-ink);
+  font: 500 0.74rem/1.2 var(--instrument-sans);
+  cursor: pointer;
+}
+
+.reader-instrument .ws-pop-action:hover {
+  border-color: var(--instrument-accent);
+  background: var(--instrument-accent-soft);
+  color: var(--instrument-accent);
+}
+
+/* Inline Mode pills (plain button aria-pressed, NEVER role=radio) */
+.reader-instrument .ws-mode-group {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.1rem;
+  border: 1px solid var(--instrument-line);
+  border-radius: 0.3rem;
+  background: var(--instrument-panel);
+}
+
+.reader-instrument .ws-mode-pill {
+  display: inline-flex;
+  align-items: center;
+  min-height: 1.72rem;
+  padding: 0.15rem 0.52rem;
+  border: 0;
+  border-radius: 0.22rem;
+  background: transparent;
+  color: var(--instrument-soft);
+  font: 500 0.74rem/1.2 var(--instrument-sans);
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background 120ms ease, color 120ms ease;
+}
+
+.reader-instrument .ws-mode-pill:hover {
+  color: var(--instrument-ink);
+  background: var(--instrument-band);
+}
+
+.reader-instrument .ws-mode-pill[aria-pressed="true"] {
+  background: var(--instrument-accent-soft);
+  color: var(--instrument-accent);
+  font-weight: 600;
+}
+
+/* Orthogonal Reading Layer chips */
+.reader-instrument .ws-layer-chip,
+.reader-instrument .ws-wing-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  min-height: 1.9rem;
+  padding: 0.18rem 0.55rem;
+  border: 1px solid var(--instrument-line);
+  border-radius: 0.28rem;
+  background: var(--instrument-panel);
+  color: var(--instrument-soft);
+  font: 500 0.74rem/1.2 var(--instrument-sans);
+  cursor: pointer;
+  white-space: nowrap;
+  transition: border-color 120ms ease, background 120ms ease, color 120ms ease;
+}
+
+.reader-instrument .ws-layer-chip:hover,
+.reader-instrument .ws-wing-toggle:hover {
+  border-color: var(--instrument-accent);
+  color: var(--instrument-ink);
+}
+
+.reader-instrument .ws-layer-chip[aria-pressed="true"],
+.reader-instrument .ws-wing-toggle[aria-expanded="true"] {
+  border-color: color-mix(in srgb, var(--instrument-accent) 55%, var(--instrument-line));
+  background: var(--instrument-accent-soft);
+  color: var(--instrument-accent);
+  font-weight: 600;
+}
+
+.reader-instrument .ws-size-group {
+  display: inline-flex;
+  align-items: center;
+  border: 1px solid var(--instrument-line);
+  border-radius: 0.28rem;
+  background: var(--instrument-panel);
+  overflow: hidden;
+}
+
+.reader-instrument .ws-size-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 1.8rem;
+  min-height: 1.8rem;
+  padding: 0 0.35rem;
+  border: 0;
+  background: transparent;
+  color: var(--instrument-soft);
+  font: 600 0.72rem/1 var(--instrument-sans);
+  cursor: pointer;
+}
+
+.reader-instrument .ws-size-btn + .ws-size-btn {
+  border-left: 1px solid var(--instrument-line);
+}
+
+.reader-instrument .ws-size-btn:hover:not(:disabled) {
+  background: var(--instrument-accent-soft);
+  color: var(--instrument-accent);
+}
+
+.reader-instrument .ws-size-btn:disabled {
+  opacity: 0.38;
+  cursor: default;
+}
+
+/* ------------------------------------------------------------------
+ * 2. Non-Blocking Left Contents Wing & Right Inspector Wing
+ * ------------------------------------------------------------------ */
+.reader-instrument [data-workspace-panel] {
+  position: fixed;
+  top: 3.5rem;
+  bottom: 0;
+  z-index: 65;
+  display: flex;
+  flex-direction: column;
+  background: var(--instrument-panel);
+  color: var(--instrument-ink);
+  font-family: var(--instrument-sans);
+  box-shadow: 0 0.5rem 2rem rgb(44 40 36 / 10%);
+}
+
+.reader-instrument [data-workspace-panel][hidden] {
+  display: none !important;
+}
+
+.reader-instrument [data-workspace-panel="contents"] {
+  left: 0;
+  width: min(16.75rem, calc(100vw - 1.5rem));
+  border-right: 1px solid var(--instrument-line);
+}
+
+.reader-instrument [data-workspace-panel="inspector"] {
+  right: 0;
+  width: min(20rem, calc(100vw - 1.5rem));
+  border-left: 1px solid var(--instrument-line);
+}
+
+/* On wide desktop (>= 86rem), smoothly shift the reading canvas so open wings
+   frame the ivory folio cleanly without covering a single character of text! */
+@media (min-width: 86rem) {
+  .reader-instrument[data-workspace-contents="open"] {
+    padding-left: 16.75rem;
+  }
+  .reader-instrument[data-workspace-inspector="open"] {
+    padding-right: 20rem;
+  }
+  .reader-instrument[data-workspace-contents="open"] .reader-masthead {
+    margin-left: -16.75rem;
+  }
+  .reader-instrument[data-workspace-inspector="open"] .reader-masthead {
+    margin-right: -20rem;
+  }
+  .reader-instrument [data-workspace-panel] {
+    box-shadow: none;
+  }
+}
+
+.reader-instrument .ws-panel-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  padding: 0.72rem 0.9rem;
+  border-bottom: 1px solid var(--instrument-line);
+  background: color-mix(in srgb, var(--instrument-band) 70%, var(--instrument-panel));
+  flex: none;
+}
+
+.reader-instrument .ws-panel-title {
+  margin: 0;
+  color: var(--instrument-ink);
+  font: 600 1.06rem/1.2 var(--instrument-display, var(--instrument-serif));
+}
+
+.reader-instrument .ws-panel-count {
+  margin-left: 0.35rem;
+  color: var(--instrument-faint);
+  font: 500 0.7rem/1 var(--instrument-sans);
+}
+
+.reader-instrument .ws-panel-close {
+  display: inline-grid;
+  place-items: center;
+  width: 2rem;
+  height: 2rem;
+  padding: 0;
+  border: 1px solid var(--instrument-line);
+  border-radius: 0.25rem;
+  background: var(--instrument-panel);
+  color: var(--instrument-soft);
+  font: 400 1.15rem/1 var(--instrument-sans);
+  cursor: pointer;
+}
+
+.reader-instrument .ws-panel-close:hover {
+  border-color: var(--instrument-accent);
+  background: var(--instrument-accent-soft);
+  color: var(--instrument-accent);
+}
+
+.reader-instrument .ws-panel-body {
+  display: block;
+  flex: 1 1 auto;
+  min-height: 0;
+  overflow-y: auto;
+  overflow-x: hidden;
+  padding: 0.75rem 0.9rem 2rem;
+}
+
+.reader-instrument nav.ws-panel-body {
+  display: flex;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  align-items: stretch;
+  gap: 0.12rem;
+}
+
+/* Left Contents Outline inside Wing */
+.reader-instrument .ws-outline-group {
+  margin: 0.9rem 0 0.25rem;
+  color: var(--instrument-faint);
+  font: 600 0.66rem/1.3 var(--instrument-sans);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.reader-instrument .ws-outline-group:first-child {
+  margin-top: 0;
+}
+
+.reader-instrument .ws-outline-btn {
+  display: grid;
+  grid-template-columns: 1.5rem minmax(0, 1fr);
+  gap: 0.4rem;
+  width: 100%;
+  padding: 0.38rem 0.45rem;
+  border: 0;
+  border-left: 2.5px solid transparent;
+  border-radius: 0 0.22rem 0.22rem 0;
+  background: transparent;
+  color: var(--instrument-soft);
+  font: 0.88rem/1.32 var(--instrument-serif);
+  text-align: left;
+  cursor: pointer;
+  transition: background 120ms ease, color 120ms ease;
+}
+
+.reader-instrument .ws-outline-btn:hover {
+  background: var(--instrument-band);
+  color: var(--instrument-ink);
+}
+
+.reader-instrument .ws-outline-btn[aria-current="location"] {
+  border-left-color: var(--instrument-accent);
+  background: var(--instrument-accent-soft);
+  color: var(--instrument-ink);
+  font-weight: 600;
+}
+
+.reader-instrument .ws-outline-num {
+  color: var(--instrument-faint);
+  font: 500 0.66rem/1.6 var(--instrument-sans);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Right Inspector Wing Tabs & Content */
+.reader-instrument .ws-tabs {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  border-bottom: 1px solid var(--instrument-line);
+  background: var(--instrument-band);
+  flex: none;
+}
+
+.reader-instrument .ws-tab {
+  min-height: 2.3rem;
+  padding: 0.35rem 0.25rem;
+  border: 0;
+  border-bottom: 2px solid transparent;
+  background: transparent;
+  color: var(--instrument-soft);
+  font: 500 0.72rem/1.2 var(--instrument-sans);
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.reader-instrument .ws-tab:hover {
+  color: var(--instrument-ink);
+}
+
+.reader-instrument .ws-tab[aria-selected="true"] {
+  border-bottom-color: var(--instrument-accent);
+  background: var(--instrument-panel);
+  color: var(--instrument-accent);
+  font-weight: 600;
+}
+
+.reader-instrument .ws-sec {
+  margin: 0 0 1.05rem;
+  padding-bottom: 0.9rem;
+  border-bottom: 1px solid color-mix(in srgb, var(--instrument-line) 75%, transparent);
+}
+
+.reader-instrument .ws-sec:last-child {
+  margin-bottom: 0;
+  padding-bottom: 0;
+  border-bottom: 0;
+}
+
+.reader-instrument .ws-sec-title {
+  margin: 0 0 0.45rem;
+  color: var(--instrument-faint);
+  font: 600 0.68rem/1.3 var(--instrument-sans);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.reader-instrument .ws-kv {
+  display: grid;
+  gap: 0.38rem;
+  margin: 0;
+}
+
+.reader-instrument .ws-kv-row {
+  display: grid;
+  gap: 0.08rem;
+}
+
+.reader-instrument .ws-kv dt {
+  color: var(--instrument-faint);
+  font: 600 0.68rem/1.3 var(--instrument-sans);
+}
+
+.reader-instrument .ws-kv dd {
+  margin: 0;
+  color: var(--instrument-ink);
+  font: 0.88rem/1.42 var(--instrument-serif);
+  overflow-wrap: anywhere;
+}
+
+.reader-instrument .ws-note {
+  margin: 0.35rem 0 0;
+  color: var(--instrument-soft);
+  font: 0.76rem/1.45 var(--instrument-sans);
+}
+
+.reader-instrument .ws-layer-list {
+  display: grid;
+  gap: 0.35rem;
+}
+
+.reader-instrument .ws-layer-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  padding: 0.35rem 0.5rem;
+  border: 1px solid var(--instrument-line);
+  border-radius: 0.25rem;
+  background: var(--instrument-band);
+  color: var(--instrument-ink);
+  font: 500 0.78rem/1.3 var(--instrument-sans);
+  cursor: pointer;
+}
+
+.reader-instrument .ws-layer-row input {
+  width: 0.95rem;
+  height: 0.95rem;
+  accent-color: var(--instrument-accent);
+  flex: none;
+}
+
+.reader-instrument .ws-link-list {
+  display: grid;
+  gap: 0.38rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.reader-instrument .ws-link-item {
+  display: grid;
+  gap: 0.08rem;
+  padding: 0.42rem 0.55rem;
+  border: 1px solid color-mix(in srgb, var(--instrument-line) 75%, transparent);
+  border-radius: 0.25rem;
+  background: var(--instrument-band);
+}
+
+.reader-instrument .ws-link-kicker {
+  color: var(--instrument-faint);
+  font: 600 0.66rem/1.25 var(--instrument-sans);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.reader-instrument .ws-link-item a {
+  color: var(--instrument-accent);
+  font: 500 0.86rem/1.35 var(--instrument-serif);
+  text-decoration-thickness: 0.07em;
+}
+
+.reader-instrument .ws-link-item a:hover {
+  color: var(--instrument-ink);
+}
+
+.reader-instrument .ws-share-actions {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.45rem;
+  margin-top: 0.55rem;
+}
+
+.reader-instrument .ws-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 2.15rem;
+  padding: 0.35rem 0.65rem;
+  border: 1px solid var(--instrument-control-line);
+  border-radius: 0.25rem;
+  background: var(--instrument-band);
+  color: var(--instrument-ink);
+  font: 600 0.76rem/1.2 var(--instrument-sans);
+  cursor: pointer;
+}
+
+.reader-instrument .ws-btn:hover {
+  border-color: var(--instrument-accent);
+  background: var(--instrument-accent-soft);
+  color: var(--instrument-accent);
+}
+
+.reader-instrument .ws-btn.is-primary {
+  border-color: var(--instrument-accent);
+  background: var(--instrument-accent);
+  color: var(--instrument-panel);
+}
+
+.reader-instrument .ws-btn.is-primary:hover {
+  border-color: var(--rubric-dark, #6f2831);
+  background: var(--rubric-dark, #6f2831);
+  color: var(--instrument-panel);
+}
+
+/* ------------------------------------------------------------------
+ * 3. Inline Scripture -> Catena link & clickable Commemorations
+ * ------------------------------------------------------------------ */
+.reader-instrument .workspace-catena-link {
+  display: inline-flex;
+  align-items: center;
+  margin-left: 0.5rem;
+  color: var(--instrument-accent);
+  font: 500 0.72rem/1.3 var(--instrument-sans);
+  text-decoration: none;
+  border-bottom: 1px solid color-mix(in srgb, var(--instrument-accent) 35%, transparent);
+  white-space: nowrap;
+}
+
+.reader-instrument .workspace-catena-link:hover {
+  color: var(--instrument-ink);
+  border-bottom-color: var(--instrument-ink);
+}
+
+.reader-instrument .identity-chip.is-commemoration-link {
+  color: var(--instrument-accent);
+  text-decoration: underline;
+  text-underline-offset: 0.18em;
+}
+
+/* ------------------------------------------------------------------
+ * 4. Responsive compaction (< 56rem & 320px/400% zoom safe)
+ * ------------------------------------------------------------------ */
+@media (max-width: 71.999rem) {
+  .reader-instrument .ws-mode-group,
+  .reader-instrument .ws-size-group {
+    display: none;
+  }
+  .reader-instrument [data-workspace-panel] {
+    top: var(--reader-shell-height, 3.25rem);
+    bottom: calc(var(--reader-shell-height) + var(--reader-safe-bottom));
+    z-index: 84;
+  }
+}
+
+/* Suppress duplicate inner folio date chevrons when workspace bar is active */
+.reader-instrument:has(> .reader-workspace-bar) .day-step-controls {
+  display: none;
+}
+
+@media (max-width: 55.999rem) {
+  .reader-instrument .ws-bar-inner {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    scrollbar-width: none;
+    padding-block: 0.34rem;
+    padding-inline: max(0.75rem, var(--reader-safe-left)) max(1.25rem, var(--reader-safe-right));
+    gap: 0.35rem;
+    -webkit-mask-image: linear-gradient(to right, #000 calc(100% - 1.25rem), transparent 100%);
+    mask-image: linear-gradient(to right, #000 calc(100% - 1.25rem), transparent 100%);
+  }
+  .reader-instrument .ws-bar-inner::-webkit-scrollbar {
+    display: none;
+  }
+  .reader-instrument .ws-axis-left,
+  .reader-instrument .ws-axis-right,
+  .reader-instrument .ws-axis {
+    flex-wrap: nowrap;
+    flex: none;
+  }
+  .reader-instrument .ws-sep {
+    display: none;
+  }
+  .reader-instrument .ws-witness-chip {
+    max-width: 14rem;
+  }
+  .reader-instrument .workspace-popover {
+    position: fixed;
+    top: 4rem;
+    left: 0.75rem;
+    right: 0.75rem;
+    width: auto;
+    max-width: 24rem;
+    margin-inline: auto;
+  }
+}
+
+@media (max-width: 30rem) {
+  .reader-instrument .ws-bar-inner {
+    padding-inline: max(0.65rem, var(--reader-safe-left)) max(0.65rem, var(--reader-safe-right));
+  }
+  .reader-instrument .ws-locus-chip {
+    max-width: 10.5rem;
+  }
+}
+
+@media (forced-colors: active) {
+  .reader-instrument .reader-workspace-bar,
+  .reader-instrument .ws-date-cluster,
+  .reader-instrument .ws-witness-chip,
+  .reader-instrument .ws-layer-chip,
+  .reader-instrument .ws-wing-toggle,
+  .reader-instrument .ws-mode-group,
+  .reader-instrument .workspace-popover,
+  .reader-instrument [data-workspace-panel] {
+    border-color: CanvasText;
+  }
+  .reader-instrument .ws-layer-chip[aria-pressed="true"],
+  .reader-instrument .ws-mode-pill[aria-pressed="true"],
+  .reader-instrument .ws-wing-toggle[aria-expanded="true"],
+  .reader-instrument .ws-witness-card[aria-pressed="true"],
+  .reader-instrument .ws-outline-btn[aria-current="location"] {
+    outline: 2px solid Highlight;
+  }
+}
+
+@media print {
+  .reader-instrument .reader-workspace-bar,
+  .reader-instrument [data-workspace-panel],
+  .reader-instrument .workspace-popover,
+  .reader-instrument .workspace-catena-link {
+    display: none !important;
+  }
+  .reader-instrument[data-workspace-contents="open"],
+  .reader-instrument[data-workspace-inspector="open"] {
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+  }
+}

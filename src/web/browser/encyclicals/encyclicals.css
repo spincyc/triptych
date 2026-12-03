@@ -5,10 +5,10 @@
    library). Every class this page owns starts `enc-`; a shared component it
    retunes is reached from inside `.encyclicals-page`, never by its bare name. */
 
-/* The site frames reading browsers at 60rem. A row here carries a year, a pope,
-   a title, a summary, a column per language and a Vatican link, and squeezed to
-   60rem every summary becomes a ribbon two words wide. */
-#main-content.encyclicals-page { max-width: 86rem; }
+/* The site frames reading browsers at 72rem. A row here carries a year, a pope,
+   a title, a summary, a column per language and a Vatican link, so it takes the
+   88rem shell measure shared with the publication reader. */
+#main-content.encyclicals-page { max-width: 88rem; }
 
 .enc-catalogue {
   max-width: none;
@@ -115,13 +115,13 @@
 
 .enc-sort:hover { text-decoration: underline; }
 .enc-sort-mark { white-space: pre; }
-.enc-sort-idle { opacity: 0.55; }
+.enc-sort-idle { color: var(--muted); }
 
 .enc-year { width: 5.4rem; }
 
 .enc-year-figure {
   display: block;
-  font-weight: 700;
+  font-weight: 600;
   font-variant-numeric: tabular-nums;
 }
 
@@ -129,6 +129,7 @@
 .enc-undated {
   display: block;
   font-size: 0.78rem;
+  font-variant-numeric: tabular-nums;
   color: var(--ink-faint);
 }
 
@@ -139,9 +140,10 @@
 .enc-incipit {
   display: block;
   font-family: var(--serif);
-  font-size: 1.02rem;
+  font-size: 1.08rem;
   font-style: italic;
   font-weight: 600;
+  line-height: 1.32;
   color: var(--section-ink);
 }
 
@@ -153,6 +155,9 @@
 
 .enc-summary {
   min-width: 11rem;
+  font-family: var(--serif);
+  font-size: 0.98rem;
+  line-height: 1.48;
   color: var(--ink-soft);
 }
 
@@ -218,16 +223,15 @@
    and survives forced colours as a border. */
 .enc-extent {
   display: inline-block;
-  padding: 0 0.3rem;
+  padding: 0.05rem 0.4rem;
   border: 1px solid var(--notice);
-  border-radius: var(--radius, 0.2rem);
+  border-radius: var(--radius, 0.25rem);
   color: var(--notice);
   background: var(--notice-bg);
-  font-size: 0.72rem;
-  font-weight: 700;
-  letter-spacing: 0.03em;
-  text-transform: uppercase;
-  vertical-align: 0.1em;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  vertical-align: 0.08em;
 }
 
 .enc-none { color: var(--ink-faint); }
@@ -244,13 +248,13 @@
 
 /* Drawn as every control beside the filters is (browser-core.css, `.steps`). */
 .enc-reset {
-  min-height: var(--control-min, 2.75rem);
-  padding: 0.5rem 0.9rem;
-  font: inherit;
+  min-height: var(--control-compact, 2.25rem);
+  padding: 0.35rem 0.85rem;
+  font: 600 0.875rem/1.25 var(--sans);
   color: var(--ink);
   background: var(--panel);
   border: 1px solid var(--hairline-strong, var(--section-line));
-  border-radius: var(--radius, 0.2rem);
+  border-radius: var(--radius, 0.25rem);
   cursor: pointer;
 }
 

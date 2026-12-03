@@ -1067,7 +1067,7 @@
     const witnessState = formularyWitnessState(structure, mass, orationsSelect.value, state);
     if (witnessState.choices.length > 1) {
       T.fillSelect(witnessSelect, witnessState.choices.map(function (row) {
-        return { value: row.id, label: row.label, title: row.id };
+        return { value: row.id, label: window.TriptychSourceChoiceControls.compactWitnessOptionLabel(row.label, row.id), title: row.label };
       }));
       placeholder(witnessSelect, 'Choose a translation witness…');
       const selectedWitness = witness && witnessState.choices.find(function (row) {
@@ -1115,7 +1115,7 @@
       state.languages.translationWitness || null);
     fillFormularies(runtime.groups, typeSelect.value, currentMass);
     fillMassForms(mass, state.form);
-    ordinaryControls.populate(state, runtime.ordinary);
+    ordinaryControls.populate(state, runtime.ordinary, runtime);
     browseStatus.textContent = currentMass
       ? 'Changing missal or type revalidates the formulary.'
       : 'Choose a formulary to read; none is selected automatically.';
@@ -1303,6 +1303,7 @@
     const links = T.missalWitnessLinks(runtime.mass, resolved?.form)
       .concat(T.ordinaryWitnessLinks(runtime.ordinary, runtime.result?.events));
     T.displayMissalWitnessLinks(shellRoot, links);
+    window.TriptychSourceChoiceControls.syncPropers?.(T, runtime);
     runtime.detailsLoaded = false;
     detailsBody.replaceChildren(T.el('p', 'surface-note', 'Details load when this surface is opened.'));
     if (readerShell.openSurface() === 'details') populateDetails();

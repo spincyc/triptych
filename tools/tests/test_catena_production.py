@@ -85,22 +85,24 @@ BROWSER = ROOT / "src/web/browser"
 CATENA = BROWSER / "catena"
 NODE = shutil.which("node")
 
-# gzip -9, whole file, mtime pinned to zero. Measured 2026-11-26 in
-# guidance/catena.md: catena.css 6,039 B (4,474 B stripped),
-# catena.js 13,864 B (13,507 B stripped), with ~5% headroom.
-CSS_BUDGET_GZ = 6_400
+# gzip -9, whole file, mtime pinned to zero. Measured 2026-12-03 in
+# guidance/catena.md: catena.css 8,616 B (6,561 B stripped),
+# catena.js 17,815 B (17,463 B stripped), with ~5% headroom.
+CSS_BUDGET_GZ = 9_100
 
-JS_BUDGET_GZ = 14_600
+JS_BUDGET_GZ = 18_700
 
 # The same files with comments stripped: what the composition itself costs.
-# Base at main 9b9ff74a7: css 1,813 / js 6,450. The growth covers the sticky
-# wide composition, bidirectional verse linkage, structured textBlocks prose,
-# view/expansion controls, passage focus, chapter finder, paired English,
-# typed hash validation, rights facts, chronology grouping, and print/forced
-# colours.
-CSS_RULES_BUDGET_GZ = 4_700
+# Base at main 9b9ff74a7: css 1,813 / js 6,450. The growth covers the twin-folio
+# workbench (unified sticky workspace bar, floating supplemental panels, layout
+# switcher, mobile pane tabs, bidirectional verse/fragment cross-referencing,
+# cross-chapter extent jumps, top-mounted actions & paired English, preserved
+# view open states, verse dividers, section jump chips), structured textBlocks
+# prose, passage focus, chapter finder, typed hash validation, rights facts,
+# chronology grouping, and print/forced colours.
+CSS_RULES_BUDGET_GZ = 6_900
 
-JS_CODE_BUDGET_GZ = 14_200
+JS_CODE_BUDGET_GZ = 18_400
 
 # The review's protected distinctions. The composition deliberately specifies
 # no treatment for the `.absence-*` selectors (they render in the page's
@@ -5723,7 +5725,7 @@ class CompositionTest(ReplayTest):
     def test_the_wide_grid_uses_explicit_rows_and_no_magic_span(self):
         css = held(CATENA / "catena.css")
         self.assertIn("@media (min-width: 60rem)", css)
-        self.assertIn("grid-template-columns: minmax(19rem, 25rem) minmax(0, 44rem)", css)
+        self.assertIn("grid-template-columns: minmax(21rem, 43fr) minmax(0, 57fr)", css)
         self.assertIn("grid-template-rows: auto auto", css)
         self.assertIn("grid-row: 1 / -1", css)
         self.assertIn("position: sticky", css)

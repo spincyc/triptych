@@ -2,7 +2,7 @@
 
 [Return to the library](../README.md)
 
-[The Story of Salvation](../scripture/) offers three reading plans and a choice of translation.
+[The Story of Salvation](../scripture/) offers three reading plans and a choice of translation; [Catena Omnia](../catena/) pairs each chapter of Scripture with patristic and theological commentary, oldest first.
 For the history of complete versions, see [Biblical translation histories](historical-accounts.md#biblical-translation-histories).
 
 | Publication | ChatGPT | Claude | Gemini | Focus |

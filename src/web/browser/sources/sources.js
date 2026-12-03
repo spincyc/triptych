@@ -81,6 +81,13 @@
         (passage.locus || passage.id);
     }
   });
+  // Hide the passage print action while browsing the Finder or error views so
+  // it only appears when an edition with passages is actually open.
+  const printActions = printing.button && printing.button.parentElement;
+  function setPrintVisible(visible) {
+    if (printActions) printActions.hidden = !visible;
+  }
+  setPrintVisible(false);
 
   /* ---------------------------------------------------------------------
    * Labels. Every one of them says what the record says, or says nothing.
@@ -312,6 +319,7 @@
   async function openEdition(work, edition, wantedPassage, canonicalize) {
     printReady = false;
     printing.invalidate();
+    setPrintVisible(false);
     const token = T.beginRender();
     const path = M.editionPath(spine, work, edition);
     if (!path) {
@@ -375,6 +383,7 @@
   function showFinder() {
     printReady = false;
     printing.invalidate();
+    setPrintVisible(false);
     open = null;
     elements.reader.hidden = true;
     elements.controls.hidden = false;
@@ -405,6 +414,7 @@
     const edition = payload.edition || {};
     const passages = payload.passages || [];
 
+    setPrintVisible(passages.length > 0);
     T.clear(elements.reader);
 
     const back = T.el('button', 'back', '← Back to the corpus');
@@ -879,6 +889,7 @@
    */
   function reportPassageNotHere(passageId) {
     open = null;
+    setPrintVisible(false);
     showReader();
     T.clear(elements.reader);
     const back = T.el('button', 'back', '← Back to the corpus');
@@ -896,6 +907,7 @@
   /** An explicit edition id is a citation, not a finder filter. Refuse a miss. */
   function reportEditionNotHere(editionId) {
     open = null;
+    setPrintVisible(false);
     showReader();
     T.clear(elements.reader);
     const back = T.el('button', 'back', '← Back to the corpus');
@@ -976,6 +988,7 @@
       sort: sorts.has(askedSort) ? askedSort : 'author'
     };
     writeControls();
+    setPrintVisible(false);
     elements.reader.hidden = true;
     elements.controls.hidden = false;
     elements.finder.hidden = false;
