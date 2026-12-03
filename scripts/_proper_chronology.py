@@ -326,6 +326,13 @@ class Dossier(NamedTuple):
                 return item
         return None
 
+    def book_scoped_elements(self) -> set[str]:
+        """Mixed appointments that explicitly select a comparison by book."""
+        return {
+            item.element_key for item in self.profile_comparisons
+            if not item.covers_element(self.element(item.element_key))
+        }
+
 
 class AnnotationClaim(NamedTuple):
     """One corpus assertion in its audit and publication forms.
@@ -1532,10 +1539,7 @@ def annotations(found: Dossier, *, presentation: str | None = None) -> Annotatio
         comparison_dependencies=found.comparison_dependencies,
         presentation=selected,
         orientation_rows=orientation_rows(found, selected) if selected else (),
-        has_partial_comparisons=any(
-            not item.covers_element(found.element(item.element_key))
-            for item in found.profile_comparisons
-        ),
+        has_partial_comparisons=bool(found.book_scoped_elements()),
     )
 
 
@@ -1650,6 +1654,7 @@ def orientation_rows(found: Dossier, presentation: str | None = None) -> tuple[O
         raise ChronologyWiringError(f"unknown chronology presentation: {selected!r}")
     held: dict[str, tuple[AnnotationGroup, dict[str, set[str]]]] = {}
     contexts, passage_keys = _orientation_contexts_by_locus(found) if selected == ORIENTATION_V3 else ({}, {})
+    book_scoped = found.book_scoped_elements() if selected == ORIENTATION_V3 else set()
 
     def passage_signature(element: Element, locus: str) -> tuple:
         """Keep a passage's complete answer together, not one matching date.
@@ -1784,7 +1789,7 @@ def orientation_rows(found: Dossier, presentation: str | None = None) -> tuple[O
             refs = element.refs if whole else _passage_refs(loci)
             if selected != ORIENTATION_V1:
                 citations = _element_citations(element) if whole else _envelope_citations(loci)
-                if selected == ORIENTATION_V3 and not whole:
+                if not whole and element.key in book_scoped:
                     printed = _printed_partial_verses(element, loci)
                     if printed:
                         citations = printed

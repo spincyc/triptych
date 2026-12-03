@@ -1548,7 +1548,7 @@ Equal answers may share a row across appointed elements, including Gospel
 long/short forms. Different answers within one element receive separate rows;
 the Daniel and Psalm portions of an Introit cannot inherit each other's date
 or the legacy element-wide “no single date” message. Full appointed references
-are preserved for a complete element. A split row that contains all the
+are preserved for a complete element. In an appointment with a book-scoped comparison, a split row that contains all the
 appointed verses from one book retains their printed citation when it names
 a partial verse. Other split rows give the canonical whole-verse chronology
 query envelope. Partial-verse appointment limits remain

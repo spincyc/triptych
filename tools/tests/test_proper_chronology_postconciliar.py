@@ -101,6 +101,9 @@ class PostconciliarChronologyTests(unittest.TestCase):
                      '[[comparisons]]\nkey = "lukes-composition"\nelement = "acclamation"\n'
                      'profile = "catholic-critical-v1"\nrelation = "composition"\nsubject = "critical.gospel-of-luke"\n')
         path = self.leaf / chronology.COMPARISONS_INPUT
+        unscoped = chronology.annotations(self.dossier(), presentation=chronology.ORIENTATION_V3)
+        self.assertTrue(all("10b" not in ref for row in unscoped.orientation_rows
+                            for passage in row.passages if passage.element_key == key for ref in passage.refs))
         self.write(path, selection)
         with self.assertRaisesRegex(chronology.ChronologyWiringError, "at every locus"):
             self.dossier()
