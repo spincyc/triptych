@@ -40,6 +40,16 @@ accounts for the 92 previously queued Genesis identities and adds six leads,
 including Chrysostom’s eight early sermons. The two works of disputed
 authorship retain their own attribution review.
 The [Exodus catalogue review](src/sources/commentary/acquisitions/2026-12-03-exodus-catalogues.json) examines the 63 prior leads and locates five further works for Exodus. The catalogue evidence for Melito’s *Peri Pascha* joins the existing record.
+
+The following searches recorded each previously queued work and distinguished new book associations from corroborating evidence for existing ones.
+
+| Book and catalogue search | Previously queued works | New works for this book | Existing works corroborated |
+| --- | ---: | ---: | ---: |
+| [Leviticus](src/sources/commentary/acquisitions/2026-12-03-leviticus-catalogues.json) | 75 | 4 | 2 |
+| [Numbers](src/sources/commentary/acquisitions/2026-12-03-numbers-catalogues.json) | 67 | 5 | 1 |
+| [Deuteronomy](src/sources/commentary/acquisitions/2026-12-03-deuteronomy-catalogues.json) | 79 | 6 | 1 |
+| [Joshua](src/sources/commentary/acquisitions/2026-12-03-joshua-catalogues.json) | 63 | 6 | 3 |
+
 Verify accumulated changes in both readers before recording a reader release.
 
 ## Joshua through 2 Samuel, 3 December 2026

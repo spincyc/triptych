@@ -1,0 +1,2544 @@
+{
+  "schema": "triptych-commentary-acquisition/v1",
+  "audited_on": "2026-12-03",
+  "subject": "Deuteronomy whole-work catalogue discovery",
+  "selection": "Reviewed all 79 Deuteronomy queue identities from the pre-ledger snapshot, including eight registered works and their 151 admitted passages. Scanned two bibliographic corpora and the Sophia Scriptura release catalogue; examined named primary work and edition records. Six new work-book leads and one documentary corroboration are recorded.",
+  "catalogues": [
+    {
+      "id": "leipzig-csel",
+      "title": "Open Greek and Latin, Leipzig CSEL digital work catalogue",
+      "url": "https://github.com/OpenGreekAndLatin/csel-dev/tree/2813e3a52b4206df0324299e5110e5bd0d95cee4/data",
+      "edition": "Git tree 2813e3a52b4206df0324299e5110e5bd0d95cee4",
+      "checked_on": "2026-12-03",
+      "query": "Scan all 264 work titles (67 author groups) in the previously SHA-checked Git tree metadata, including candidate-specific searches after examining Deuteronomy texts: deuteronom|heptateu|octateu|faustum|de tobia|moysis|mosis. Author records are excluded. The catalogue identifies titles; Deuteronomy coverage must be established separately.",
+      "matched_titles": [
+        {
+          "urn": "urn:cts:latinLit:stoa0022.stoa044",
+          "title": "De Tobia",
+          "git_blob": "b7b717a5ef294fdb60efde4a8467b135eb6f1e7e",
+          "catalogue": "https://github.com/OpenGreekAndLatin/csel-dev/tree/2813e3a52b4206df0324299e5110e5bd0d95cee4/data/stoa0022/stoa044/__cts__.xml"
+        },
+        {
+          "urn": "urn:cts:latinLit:stoa0040.stoa024",
+          "title": "Contra Faustum",
+          "git_blob": "c86ac70b0c988a4e417f5ae0e0fb132dffe409df",
+          "catalogue": "https://github.com/OpenGreekAndLatin/csel-dev/tree/2813e3a52b4206df0324299e5110e5bd0d95cee4/data/stoa0040/stoa024/__cts__.xml"
+        },
+        {
+          "urn": "urn:cts:latinLit:stoa0040.stoa070",
+          "title": "Locutiones in Heptateuchum",
+          "git_blob": "4127e810ef7302bc41e61419f35659b5e659e146",
+          "catalogue": "https://github.com/OpenGreekAndLatin/csel-dev/tree/2813e3a52b4206df0324299e5110e5bd0d95cee4/data/stoa0040/stoa070/__cts__.xml"
+        },
+        {
+          "urn": "urn:cts:latinLit:stoa0040.stoa074",
+          "title": "Quaestiones in Heptateuchum",
+          "git_blob": "7656730cd5f7856bd4b5cca4ffc302a1c8b0f085",
+          "catalogue": "https://github.com/OpenGreekAndLatin/csel-dev/tree/2813e3a52b4206df0324299e5110e5bd0d95cee4/data/stoa0040/stoa074/__cts__.xml"
+        },
+        {
+          "urn": "urn:cts:latinLit:stoa0104c.stoa001",
+          "title": "Heptateuchos",
+          "git_blob": "88773819c7741ada3f3af55d93be768198527355",
+          "catalogue": "https://github.com/OpenGreekAndLatin/csel-dev/tree/2813e3a52b4206df0324299e5110e5bd0d95cee4/data/stoa0104c/stoa001/__cts__.xml"
+        }
+      ]
+    },
+    {
+      "id": "sc-2025",
+      "title": "Institut des Sources Chrétiennes and Éditions du Cerf, Liste des publications",
+      "url": "https://sourceschretiennes.org/sites/default/files/documents/sc_liste_numerique_13.pdf",
+      "edition": "March 2025 numerical catalogue",
+      "checked_on": "2026-12-03",
+      "query": "Search the existing text of the numerical catalogue for deutéronom, heptateu, octateu and mo[iï]se. SC 1 bis, La Vie de Moïse, identifies Gregory’s work. SC 271, Targum du Pentateuque: Deutéronome, is a distinct Targum translation outside this named commentary search.",
+      "sha256": "8e4ac38d96da15c9810d4a7825c837652106ba0f2f2e18507603bb5c6445b0aa"
+    },
+    {
+      "id": "pinakes-7955",
+      "title": "IRHT–CNRS Pinakes, Basilius Caesariensis, In illud: Attende tibi ipsi (Dt 15,9)",
+      "url": "https://pinakes.irht.cnrs.fr/notices/oeuvre/7955/",
+      "edition": "Work authority 7955, CPG 2847, PG 31, 197C–217B",
+      "checked_on": "2026-12-03",
+      "query": "Search Basil, Deuteronomy 15:9, Attende tibi ipsi and Πρόσεχε σεαυτῷ; inspect the attributed work, lemma, incipit and precise PG extent."
+    },
+    {
+      "id": "sophia-catalogue",
+      "title": "Sophia Scriptura, Data and coverage",
+      "url": "https://sophiascriptura.com/data/",
+      "edition": "Dated snapshot of a 972-work publisher catalogue; SHA-256 71d52cdc91965a69f4e4786f456cc999715dc0a9ad740fcd7501009fbaaf65e9",
+      "checked_on": "2026-12-03",
+      "query": "Search title/author and recording of completeness and editors in the entire table for Deuteronomy, Heptateuch, Octateuch, Life of Moses, Against Faustus, Dialogue with Trypho and On Tobit. Check the following individual works for their actual voice, provenance and bounds."
+    },
+    {
+      "id": "sophia-tobia",
+      "title": "Sophia Scriptura, Ambrose, On Tobit, §§39–69",
+      "url": "https://sophiascriptura.com/fathers/ambrose-tobia/39/#p-48",
+      "edition": "On Tobit, CSEL 32.2, Schenkl; bilingual digital edition",
+      "checked_on": "2026-12-03",
+      "query": "Read §§48–51, with the Latin In Deuteronomio, and compare the brother/foreigner and goods provisions with local Deut 23:19–20. The publisher’s entire work is catalogued in 93 numbered groups."
+    },
+    {
+      "id": "greg-moses",
+      "title": "Sophia Scriptura, Gregory of Nyssa, On the Life of Moses, PG 44 column 427",
+      "url": "https://sophiascriptura.com/fathers/gregory-nyssa-vita-moysis/427/#p-427",
+      "edition": "Digital bilingual release from PG 44; historical work also edited as SC 1 bis",
+      "checked_on": "2026-12-03",
+      "query": "Follow the historical ending at publisher label 325 and its interpretation at label 427. Read the account of death, the servant of the Lord and the unlocatable tomb; check Deut 34:5–7. Catalogue records loss of the last sentence ending in this scan."
+    },
+    {
+      "id": "aug-faust",
+      "title": "Augustine, Reply to Faustus the Manichaean, XIV",
+      "url": "https://www.newadvent.org/fathers/140614.htm",
+      "edition": "NPNF first series IV, trans. Richard Stothert, revised New Advent web edition",
+      "checked_on": "2026-12-03",
+      "query": "Read XIV.1 separately as Faustus’s charge and XIV.2–7 as Augustine’s response about the curse, including the rationale for the wording “everyone”. Compare Deut 21:23 and the use of Galatians."
+    },
+    {
+      "id": "justin-dialogue",
+      "title": "Justin Martyr, Dialogue with Trypho, chapters 89–108",
+      "url": "https://www.newadvent.org/fathers/01287.htm",
+      "edition": "Ante-Nicene Fathers I, Greek Fathers translated by Marcus Dods and George Reith; New Advent web edition",
+      "checked_on": "2026-12-03",
+      "query": "Read Trypho’s objection, then Justin’s exposition in XCI and XCV–XCVI. Verify the wording of the blessing for Joseph (Deut 33:13–17), the curse on transgression (27:26), and hanging (21:23)."
+    },
+    {
+      "id": "thomas-judicial",
+      "title": "Thomas Aquinas, Summa theologiae, I–II q.105",
+      "url": "https://www.newadvent.org/summa/2105.htm",
+      "edition": "Fathers of the English Dominican Province, English Dominican translation; work I–II q.105 a.1",
+      "checked_on": "2026-12-03",
+      "query": "Read the article on the rulers and especially the first and second replies. Check who chooses the king and the limits on kingship against Deut 17:14–20; distinguish the article’s objections from Thomas’s replies."
+    },
+    {
+      "id": "cua-octateuch",
+      "title": "Catholic University of America Press, Theodoret, Questions on the Octateuch, volume 2",
+      "url": "https://www.cuapress.org/9780813215013/questions-on-the-octateuch/",
+      "edition": "Library of Early Christianity, volume 2, Theodoret of Cyrus; publisher credits Robert Hill and John F. Petruccione",
+      "checked_on": "2026-12-03",
+      "query": "Inspect the volume subtitle and bibliographic credits. Deuteronomy belongs to volume 2, alongside Leviticus, Numbers, Joshua, Judges and Ruth."
+    },
+    {
+      "id": "ephrem-selection",
+      "title": "Sophia Scriptura, Commentary on Deuteronomy (passages on divorce and remarriage)",
+      "url": "https://sophiascriptura.com/fathers/ephrem-commentarius-deuteronomium/",
+      "edition": "Two selected English scholia from J. S. Assemani’s 1737 Latin translation, Syriac series vol. I; publisher marks authorship disputed",
+      "checked_on": "2026-12-03",
+      "query": "Resolve the catalogue’s generic Greek label against the edition’s explicit translation route. The Syriac was unavailable to this release, and the two selections concern Deut 22:13–19 and 24:1–4."
+    },
+    {
+      "id": "trinity-b24",
+      "title": "Trinity College Cambridge, James Catalogue, manuscript B.2.4",
+      "url": "https://mss-cat.trin.cam.ac.uk/Manuscript/B.2.4",
+      "edition": "Trinity B.2.4, James 47, 12th century; component 5, f.190",
+      "checked_on": "2026-12-03",
+      "query": "Inspect the collection title, historical Christ Church catalogue entry, and the contents separately. The entry for Deuteronomy is marked (Strabus) in a third and fourth hand."
+    }
+  ],
+  "catalogue_leads": [
+    {
+      "token": "Deut",
+      "author": "Basil of Caesarea",
+      "title": "In illud: Attende tibi ipsi",
+      "bibliographic_locator": "Pinakes work 7955 = CPG 2847; Patrologia Graeca 31, cols. 197C–217B.",
+      "coverage_basis": "The work authority explicitly attaches the homily’s Greek imperative to Deut 15:9. The local Clementine states the warning against a wicked thought and withholding help as remission approaches.",
+      "identity_limit": "Use the Greek title, incipit and CPG number. A generic sermon on attention or a similar injunction elsewhere in Deuteronomy is insufficient.",
+      "rights_limit": "PG is an old printing. Pinakes supplies manuscript and edition pointers, not a licensed full transcription or an English version.",
+      "next_action": "Obtain the right PG 31 leaves, enumerate the complete single homily and check a separately credited English edition.",
+      "source_ids": [
+        "pinakes-7955"
+      ],
+      "aliases": [
+        "Homily on the words Give heed to yourself",
+        "Πρόσεχε σεαυτῷ"
+      ]
+    },
+    {
+      "token": "Deut",
+      "author": "Ambrose of Milan",
+      "title": "De Tobia",
+      "bibliographic_locator": "Ambrose, De Tobia §§48–51; Schenkl, CSEL 32.2; CTS stoa0022.stoa044.",
+      "coverage_basis": "Ambrose quotes the Deuteronomic rule against exacting interest from a brother in money, food or goods. He attacks payment in kind as evasion and interprets the permission concerning an outsider. Deut 23:19–20.",
+      "identity_limit": "This is the single work De Tobia, about lending and usury. It is independent of the biblical book of Tobit and of the companion works De Ioseph and De patriarchis.",
+      "rights_limit": "Sophia dedicates its own English (Claude, an Anthropic AI model) to CC0; original-language editions retain their own terms. The catalogue and the inspected groups establish a lead, not a text acquisition or global proof of completeness.",
+      "next_action": "Acquire the complete Latin and separately the 93 publisher groups; compare physical printed cuts and English boundaries around §§48–51.",
+      "source_ids": [
+        "sophia-tobia",
+        "leipzig-csel",
+        "sophia-catalogue"
+      ],
+      "aliases": [
+        "On Tobit",
+        "On Tobias"
+      ]
+    },
+    {
+      "token": "Deut",
+      "author": "Gregory of Nyssa",
+      "title": "De vita Moysis",
+      "bibliographic_locator": "Gregory, Life of Moses, second book, PG 44 col. 427; Daniélou, SC 1 bis.",
+      "coverage_basis": "Gregory expounds Moses’s death on the mountain, designation as the Lord’s servant, unlocated tomb and bodily vigour. Check Deut 34:5–7; the first book also relates the final sight of the land.",
+      "identity_limit": "The local work is in two books; the online numeric group 427 indicates a Migne column. The 67 electronic groups do not represent Gregory’s native section numbers.",
+      "rights_limit": "The publisher advertises an incomplete final sentence in its scan-based release. SC provides critical-edition identification. The whole work requires an independent witness and edition-specific rights.",
+      "next_action": "Inspect both books of an integral source and verify the final chapter before signing an expression.",
+      "source_ids": [
+        "greg-moses",
+        "sc-2025",
+        "sophia-catalogue"
+      ],
+      "work_id": "work.gregory-of-nyssa.de-vita-moysis",
+      "aliases": [
+        "On the Life of Moses"
+      ]
+    },
+    {
+      "token": "Deut",
+      "author": "Augustine of Hippo",
+      "title": "Contra Faustum",
+      "bibliographic_locator": "Augustine, Contra Faustum XIV.1–7; Zycha, CSEL 25.1; CTS stoa0040.stoa024.",
+      "coverage_basis": "After reproducing the objection Augustine interprets the law’s curse on one hanged on a tree, Deut 21:23, in light of Christ’s actual mortality. XIV.6 addresses the inclusive wording.",
+      "identity_limit": "In this work the opponent speaks in XIV.1. The response belongs to Augustine. A citation extracted without its speaker can misrepresent the work.",
+      "rights_limit": "The ancient work and old printing are separable from the web transcription, editorial changes, and modern translations. Verify the specific retrievable artifact and terms before admission.",
+      "next_action": "Compare the original and separately identified English expression in the complete work. Preserve the argument/answer and their native divisions.",
+      "source_ids": [
+        "aug-faust",
+        "leipzig-csel",
+        "sophia-catalogue"
+      ],
+      "aliases": [
+        "Against Faustus the Manichaean",
+        "Contra Faustum Manichaeum"
+      ]
+    },
+    {
+      "token": "Deut",
+      "author": "Justin Martyr",
+      "title": "Dialogus cum Tryphone",
+      "bibliographic_locator": "Justin, Dialogue XCI, XCV–XCVI; ANF I, English; Archambault Greek identified in the Sophia work catalogue.",
+      "coverage_basis": "Justin reads Joseph’s horns as a figure of the cross (Deut 33:13–17) and treats the curses on failing the law (27:26) and hanging (21:23). The curse objection is Trypho’s; the explanation in chapter XCVI is Justin’s.",
+      "identity_limit": "This is the registered Dialogue, distinct from Justin’s Apologies and from the ANF collected volume.",
+      "rights_limit": "The ancient work and old printing are separable from the web transcription, editorial changes, and modern translations. Verify the specific retrievable artifact and terms before admission.",
+      "next_action": "Inspect the registered complete-work holdings, map the question and answer to their native chapters, and compare a complete permitted Greek and English witness.",
+      "source_ids": [
+        "justin-dialogue",
+        "sophia-catalogue"
+      ],
+      "work_id": "work.justin-martyr.dialogus-cum-tryphone",
+      "aliases": [
+        "Dialogue with Trypho"
+      ]
+    },
+    {
+      "token": "Deut",
+      "author": "Thomas Aquinas",
+      "title": "Summa theologiae",
+      "bibliographic_locator": "Summa theologiae I–II, q.105 a.1, especially replies to objections 1 and 2.",
+      "coverage_basis": "Thomas examines why the law permitted kingship and how the king was to be chosen, then the limits placed on horses, wives and wealth. The reply traces these provisions to Deut 17:14–20.",
+      "identity_limit": "Use the registered whole Summa and the exact question, article and reply as native units. A disputed proposition appearing in an objection is not Thomas’s conclusion.",
+      "rights_limit": "The ancient work and old printing are separable from the web transcription, editorial changes, and modern translations. Verify the specific retrievable artifact and terms before admission.",
+      "next_action": "Check the registered Latin and English witnesses at I-II.105.1.reply-1 and reply-2, including their context; retain the distinction between article, part and whole work.",
+      "source_ids": [
+        "thomas-judicial"
+      ],
+      "work_id": "work.thomas-aquinas.summa-theologiae"
+    },
+    {
+      "token": "Deut",
+      "author": "Theodoret of Cyrus",
+      "title": "Quaestiones in Octateuchum",
+      "bibliographic_locator": "Theodoret, Questions on the Octateuch, volume 2, On Leviticus, Numbers, Deuteronomy, Joshua, Judges, and Ruth.",
+      "coverage_basis": "The publisher expressly lists Deuteronomy in the second volume. The work’s identity corroborates the pre-existing book and chapter harvests.",
+      "identity_limit": "The English and Latin harvest titles refer to the Octateuch questions at work level. The modern second volume is one part of that work; keep its bibliographic identity separate from the different four sections by Augustine in another publisher and the two attributed to Ephrem.",
+      "rights_limit": "The modern CUA bilingual edition requires its own rights review; Sophia’s PG 80/Claude release is separately credited. Its claim to completeness does not establish manuscript coverage.",
+      "next_action": "Compare the Deuteronomy question roster in the two witnesses, then enumerate the complete Octateuch work across volumes.",
+      "source_ids": [
+        "cua-octateuch",
+        "sophia-catalogue"
+      ],
+      "aliases": [
+        "The Questions on the Octateuch"
+      ]
+    }
+  ],
+  "queue_review": {
+    "command": "tools/commentary-work-index queue --book Deut --json",
+    "scope": "Pre-integration report read on 2026-12-03 in the shared checkout at 2cccbc6fd44b39a7f5a29171c052e8682b196caf. Independent other source work may subsequently change counts.",
+    "totals": {
+      "actions": {
+        "enumerate-native-units": 1,
+        "excluded": 1,
+        "inspect-located-witness": 2,
+        "inspect-registered-edition": 3,
+        "locate-complete-edition": 24,
+        "original-verified-english-gap": 4,
+        "review-author-standing": 41,
+        "review-identity": 3
+      },
+      "book_attributions": 68,
+      "books": 1,
+      "queue_entries": 79,
+      "registered_works": 8,
+      "scope": {
+        "eligible": 37,
+        "excluded": 1,
+        "unreviewed": 41
+      },
+      "verified_expressions": 4,
+      "whole_expressions": 5
+    },
+    "discovery_class_counts": {
+      "admitted_passages": 8,
+      "book_attributions": 65,
+      "chapter_leads": 14,
+      "witnesses": 6
+    },
+    "rows": [
+      {
+        "key": "work.augustine.quaestiones-in-heptateuchum",
+        "author": "Augustine of Hippo",
+        "title": "Quaestiones in Heptateuchum",
+        "scope": "eligible",
+        "next_action": "enumerate-native-units",
+        "discovery_classes": [
+          "admitted_passages",
+          "witnesses"
+        ],
+        "observed_names": [
+          [
+            "Augustine of Hippo",
+            "Quaestiones in Heptateuchum"
+          ]
+        ],
+        "work_id": "work.augustine.quaestiones-in-heptateuchum",
+        "admitted_deuteronomy_passages": 18,
+        "audit_note": "Book V supplies actual Deuteronomy questions. The full-work source and admitted Deuteronomy units have separate review states."
+      },
+      {
+        "key": "work.ambrose.expositio-evangelii-secundum-lucam",
+        "author": "Ambrose of Milan",
+        "title": "Expositio evangelii secundum Lucam",
+        "scope": "eligible",
+        "next_action": "inspect-registered-edition",
+        "discovery_classes": [
+          "admitted_passages"
+        ],
+        "observed_names": [
+          [
+            "Ambrose of Milan",
+            "Expositio Evangelii secundum Lucam"
+          ],
+          [
+            "Ambrose of Milan",
+            "Expositio evangelii secundum Lucam"
+          ]
+        ],
+        "work_id": "work.ambrose.expositio-evangelii-secundum-lucam",
+        "admitted_deuteronomy_passages": 3,
+        "audit_note": "Held Gospel commentary has a secondary Deuteronomy address; retain the Gospel commentary identity."
+      },
+      {
+        "key": "work.irenaeus.adversus-haereses",
+        "author": "Irenaeus of Lyons",
+        "title": "Adversus haereses",
+        "scope": "eligible",
+        "next_action": "inspect-registered-edition",
+        "discovery_classes": [
+          "admitted_passages"
+        ],
+        "observed_names": [
+          [
+            "Irenaeus of Lyons",
+            "Against Heresies"
+          ]
+        ],
+        "work_id": "work.irenaeus.adversus-haereses",
+        "admitted_deuteronomy_passages": 1,
+        "audit_note": "A registered unit in the five-book work has a cross-book Deuteronomy edge; ANF vol. I is a container."
+      },
+      {
+        "key": "work.richard-challoner.old-testament-annotations",
+        "author": "Richard Challoner",
+        "title": "Annotations to the Douay Old Testament",
+        "scope": "eligible",
+        "next_action": "inspect-registered-edition",
+        "discovery_classes": [
+          "admitted_passages",
+          "witnesses"
+        ],
+        "observed_names": [
+          [
+            "Richard Challoner",
+            "Annotations to the Douay Old Testament"
+          ]
+        ],
+        "work_id": "work.richard-challoner.old-testament-annotations",
+        "admitted_deuteronomy_passages": 39,
+        "audit_note": "Registered English Deuteronomy notes are independently bounded. Neither one physical Bible nor these notes establish review of every annotated book."
+      },
+      {
+        "key": "lead:theodoret%20of%20cyrus/quaestiones%20in%20octateuchum",
+        "author": "Theodoret of Cyrus",
+        "title": "Quaestiones in Octateuchum",
+        "scope": "eligible",
+        "next_action": "inspect-located-witness",
+        "discovery_classes": [
+          "book_attributions",
+          "chapter_leads"
+        ],
+        "observed_names": [
+          [
+            "Theodoret of Cyrus",
+            "Quaestiones in Deuteronomium"
+          ],
+          [
+            "Theodoret of Cyrus",
+            "Quaestiones in Exodum"
+          ],
+          [
+            "Theodoret of Cyrus",
+            "Quaestiones in Genesim"
+          ],
+          [
+            "Theodoret of Cyrus",
+            "Quaestiones in Iosue"
+          ],
+          [
+            "Theodoret of Cyrus",
+            "Quaestiones in Leviticum"
+          ],
+          [
+            "Theodoret of Cyrus",
+            "Quaestiones in Numeros"
+          ],
+          [
+            "Theodoret of Cyrus",
+            "Quaestiones in Octateuchum"
+          ],
+          [
+            "Theodoret of Cyrus",
+            "Quaestiones in libros Paralipomenon"
+          ],
+          [
+            "Theodoret of Cyrus",
+            "Quaestiones in libros Regnorum"
+          ],
+          [
+            "Theodoret of Cyrus",
+            "Quaestiones in libros Regnorum et Paralipomenon"
+          ],
+          [
+            "Theodoret of Cyrus",
+            "Questions on Exodus"
+          ],
+          [
+            "Theodoret of Cyrus",
+            "Questions on Genesis"
+          ],
+          [
+            "Theodoret of Cyrus",
+            "Questions on Leviticus"
+          ]
+        ]
+      },
+      {
+        "key": "lead:theodoret%20of%20cyrus/the%20questions%20on%20the%20octateuch",
+        "author": "Theodoret of Cyrus",
+        "title": "The Questions on the Octateuch",
+        "scope": "eligible",
+        "next_action": "inspect-located-witness",
+        "discovery_classes": [
+          "witnesses"
+        ],
+        "observed_names": [
+          [
+            "Theodoret of Cyrus",
+            "The Questions on the Octateuch"
+          ]
+        ]
+      },
+      {
+        "key": "lead:augustine%20of%20hippo/quaestiones%20in%20heptateuchum",
+        "author": "Augustine of Hippo",
+        "title": "Quaestiones in Heptateuchum",
+        "scope": "eligible",
+        "next_action": "review-identity",
+        "discovery_classes": [
+          "book_attributions",
+          "chapter_leads"
+        ],
+        "observed_names": [
+          [
+            "Augustine of Hippo",
+            "Locutiones in Heptateuchum"
+          ],
+          [
+            "Augustine of Hippo",
+            "Quaestiones in Heptateuchum"
+          ],
+          [
+            "Augustine of Hippo",
+            "Quaestiones in Heptateuchum, liber IV: Quaestiones in Numeros"
+          ],
+          [
+            "Augustine of Hippo",
+            "Quaestiones in Numeros"
+          ],
+          [
+            "Augustine of Hippo",
+            "Questions on Exodus"
+          ],
+          [
+            "Augustine of Hippo",
+            "Questions on Leviticus"
+          ]
+        ]
+      },
+      {
+        "key": "lead:cornelius%20a%20lapide/commentaria%20in%20scripturam%20sacram",
+        "author": "Cornelius a Lapide",
+        "title": "Commentaria in Scripturam Sacram",
+        "scope": "eligible",
+        "next_action": "review-identity",
+        "discovery_classes": [
+          "book_attributions",
+          "chapter_leads"
+        ],
+        "observed_names": [
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Acta Apostolorum"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Acta Apostolorum, Epistolas Canonicas et Apocalypsin"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Acta Apostolorum, Epistolas canonicas et Apocalypsin"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Danielem prophetam"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Ecclesiasticum"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Epistolas Canonicas"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Esdram, Nehemiam, Tobiam, Iudith, Esther et Machabaeos"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Esdram, Nehemiam, Tobiam, Judith, Esther et Machabaeos"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Ieremiam prophetam"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Ieremiam, Threnos et Baruch"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Iosue, Iudicum, Ruth, IV libros Regum et II Paralipomenon"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Isaiam prophetam"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Jeremiam prophetam"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Numeros"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Omnes Divi Pauli Epistolas"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Pentateuchum Mosis"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Pentateuchum Mosis: In Exodum"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Pentateuchum Mosis: In Leviticum"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Pentateuchum Mosis: In Numeros"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Pentateuchum Mosis: in Genesim"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Proverbia Salomonis"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Sapientiam"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Scripturam Sacram"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in duodecim prophetas minores"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in epistolas canonicas"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in librum Iob"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in omnes divi Pauli epistolas"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in quatuor Evangelia"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in quatuor Evangelia: in Matthaeum"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentarius in Ecclesiasten"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentarius in Ecclesiasticum"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentarius in Evangelium secundum Matthaeum"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentarius in Librum Sapientiae"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentarius in epistolam ad Galatas"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentarius in quatuor Evangelia"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentary on Isaiah"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentary on the Gospel of John"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentary on the Pentateuch: Exodus"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentary on the Pentateuch: Genesis"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentary on the Pentateuch: Leviticus"
+          ]
+        ]
+      },
+      {
+        "key": "lead:hugh%20of%20saint-cher/postillae%20in%20universa%20biblia",
+        "author": "Hugh of Saint-Cher",
+        "title": "Postillae in universa Biblia",
+        "scope": "eligible",
+        "next_action": "review-identity",
+        "discovery_classes": [
+          "book_attributions",
+          "chapter_leads"
+        ],
+        "observed_names": [
+          [
+            "Hugh of Saint-Cher",
+            "Postilla in Acta Apostolorum"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postilla in Apocalypsim"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postilla in Danielem"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postilla in Ecclesiasticum"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postilla in Epistolam ad Romanos"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postilla in Evangelium secundum Matthaeum"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postilla in Ezechielem"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postilla in Ieremiam"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postilla in Psalterium"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postilla in Sophoniam"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postilla in epistolam ad Galatas"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postilla in epistolam ad Philippenses"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postilla in librum Iob"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postilla in totam Bibliam"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postilla on Isaiah"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postilla on Jeremiah"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postilla on the Whole Bible"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postilla super Actus Apostolorum"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postillae in Psalterium"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postillae in Universa Biblia"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postillae in totam Bibliam"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postillae in universa Biblia"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postillae in universa Biblia iuxta quadruplicem sensum"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postillae in universa Biblia: In Danielem"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postillae in universa Biblia: In Exodum"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postillae in universa Biblia: In Leviticum"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postillae in universa Biblia: In Osee"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postillae in universa Biblia: In librum Numerorum"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postillae in universa Biblia: in Osee"
+          ]
+        ]
+      },
+      {
+        "key": "lead:augustine%20of%20hippo/locutionum%20in%20heptateuchum%20libri%20septem%2C%20liber%20v%3A%20locutiones%20de%20deuteronomio",
+        "author": "Augustine of Hippo",
+        "title": "Locutionum in Heptateuchum libri septem, Liber V: Locutiones de Deuteronomio",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Augustine of Hippo",
+            "Locutionum in Heptateuchum libri septem, Liber V: Locutiones de Deuteronomio"
+          ]
+        ]
+      },
+      {
+        "key": "lead:augustine%20of%20hippo/quaestiones%20in%20heptateuchum%2C%20liber%20v%3A%20quaestiones%20de%20deuteronomio",
+        "author": "Augustine of Hippo",
+        "title": "Quaestiones in Heptateuchum, Liber V: Quaestiones de Deuteronomio",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Augustine of Hippo",
+            "Quaestiones in Heptateuchum, Liber V: Quaestiones de Deuteronomio"
+          ]
+        ]
+      },
+      {
+        "key": "lead:augustine%20of%20hippo/quaestiones%20in%20heptateuchum%2C%20liber%20v%3A%20quaestiones%20in%20deuteronomium",
+        "author": "Augustine of Hippo",
+        "title": "Quaestiones in Heptateuchum, Liber V: Quaestiones in Deuteronomium",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Augustine of Hippo",
+            "Quaestiones in Heptateuchum, Liber V: Quaestiones in Deuteronomium"
+          ]
+        ]
+      },
+      {
+        "key": "lead:cornelius%20a%20lapide/commentaria%20in%20pentateuchum%20mosis%3A%20in%20deuteronomium",
+        "author": "Cornelius a Lapide",
+        "title": "Commentaria in Pentateuchum Mosis: In Deuteronomium",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Pentateuchum Mosis: In Deuteronomium"
+          ]
+        ]
+      },
+      {
+        "key": "lead:cyril%20of%20alexandria/glaphyra%20in%20pentateuchum",
+        "author": "Cyril of Alexandria",
+        "title": "Glaphyra in Pentateuchum",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "book_attributions",
+          "chapter_leads"
+        ],
+        "observed_names": [
+          [
+            "Cyril of Alexandria",
+            "Glaphyra in Deuteronomium"
+          ],
+          [
+            "Cyril of Alexandria",
+            "Glaphyra in Exodum"
+          ],
+          [
+            "Cyril of Alexandria",
+            "Glaphyra in Genesim"
+          ],
+          [
+            "Cyril of Alexandria",
+            "Glaphyra in Leviticum"
+          ],
+          [
+            "Cyril of Alexandria",
+            "Glaphyra in Numeros"
+          ],
+          [
+            "Cyril of Alexandria",
+            "Glaphyra in Pentateuchum"
+          ],
+          [
+            "Cyril of Alexandria",
+            "Glaphyra on Exodus"
+          ],
+          [
+            "Cyril of Alexandria",
+            "Glaphyra on Genesis"
+          ],
+          [
+            "Cyril of Alexandria",
+            "Glaphyra on Leviticus"
+          ],
+          [
+            "Cyril of Alexandria",
+            "Glaphyrorum in Numeros liber"
+          ]
+        ]
+      },
+      {
+        "key": "lead:denis%20the%20carthusian/enarratio%20in%20librum%20deuteronomii",
+        "author": "Denis the Carthusian",
+        "title": "Enarratio in librum Deuteronomii",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Denis the Carthusian",
+            "Enarratio in librum Deuteronomii"
+          ]
+        ]
+      },
+      {
+        "key": "lead:denis%20the%20carthusian/enarrationes%20in%20omnes%20libros%20sacrae%20scripturae",
+        "author": "Denis the Carthusian",
+        "title": "Enarrationes in omnes libros sacrae Scripturae",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "chapter_leads"
+        ],
+        "observed_names": [
+          [
+            "Denis the Carthusian",
+            "Enarrationes in omnes libros sacrae Scripturae"
+          ]
+        ]
+      },
+      {
+        "key": "lead:denis%20the%20carthusian/enarrationes%20in%20universam%20bibliam",
+        "author": "Denis the Carthusian",
+        "title": "Enarrationes in universam Bibliam",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "chapter_leads"
+        ],
+        "observed_names": [
+          [
+            "Denis the Carthusian",
+            "Commentary on Exodus"
+          ],
+          [
+            "Denis the Carthusian",
+            "Commentary on the Gospel of John"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Acta Apostolorum"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Actus Apostolorum"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Danielem prophetam"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Ecclesiasten"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Ecclesiasticum"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Epistolam II ad Corinthios"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Epistolam ad Ephesios"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Epistolam ad Romanos"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Evangelium secundum Ioannem"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Evangelium secundum Lucam"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Evangelium secundum Marcum"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Evangelium secundum Matthaeum"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Exodum"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Genesim"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Isaiam"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Isaiam prophetam"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Jeremiam prophetam"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Leviticum"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Librum Sapientiae"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in epistolam I ad Thessalonicenses"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in epistolam I ad Timotheum"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in epistolam ad Colossenses"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in epistolam ad Galatas"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in epistolam ad Hebraeos"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in epistolam ad Philemonem"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in epistolam ad Philippenses"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in epistolam ad Titum"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in epistolam ii ad Thessalonicenses"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in librum Esther"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in librum Iob"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in librum Numerorum"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in librum Sapientiae"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in librum Tobiae"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in librum primum Regum"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarrationes in Psalmos"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarrationes in duodecim prophetas minores"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarrationes in quatuor Evangelistas"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarrationes in universam Bibliam"
+          ]
+        ]
+      },
+      {
+        "key": "lead:ephrem%20the%20syrian/explanatio%20in%20deuteronomium",
+        "author": "Ephrem the Syrian",
+        "title": "Explanatio in Deuteronomium",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Ephrem the Syrian",
+            "Explanatio in Deuteronomium"
+          ]
+        ]
+      },
+      {
+        "key": "lead:hugh%20of%20saint-cher/postillae%20in%20universa%20biblia%3A%20in%20deuteronomium",
+        "author": "Hugh of Saint-Cher",
+        "title": "Postillae in universa Biblia: In Deuteronomium",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Hugh of Saint-Cher",
+            "Postillae in universa Biblia: In Deuteronomium"
+          ]
+        ]
+      },
+      {
+        "key": "lead:isidore%20of%20seville/mysticorum%20expositiones%20sacramentorum%20seu%20quaestiones%20in%20vetus%20testamentum%3A%20in%20deuteronomium",
+        "author": "Isidore of Seville",
+        "title": "Mysticorum expositiones sacramentorum seu Quaestiones in Vetus Testamentum: In Deuteronomium",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Isidore of Seville",
+            "Mysticorum expositiones sacramentorum seu Quaestiones in Vetus Testamentum: In Deuteronomium"
+          ]
+        ]
+      },
+      {
+        "key": "lead:isidore%20of%20seville/quaestiones%20in%20vetus%20testamentum",
+        "author": "Isidore of Seville",
+        "title": "Quaestiones in Vetus Testamentum",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "book_attributions",
+          "chapter_leads"
+        ],
+        "observed_names": [
+          [
+            "Isidore of Seville",
+            "In Numeros"
+          ],
+          [
+            "Isidore of Seville",
+            "Mysticorum expositiones sacramentorum seu Quaestiones in Vetus Testamentum"
+          ],
+          [
+            "Isidore of Seville",
+            "Mysticorum expositiones sacramentorum seu Quaestiones in Vetus Testamentum: In Exodum"
+          ],
+          [
+            "Isidore of Seville",
+            "Mysticorum expositiones sacramentorum seu Quaestiones in Vetus Testamentum: In Genesim"
+          ],
+          [
+            "Isidore of Seville",
+            "Mysticorum expositiones sacramentorum seu Quaestiones in Vetus Testamentum: In Leviticum"
+          ],
+          [
+            "Isidore of Seville",
+            "Mysticorum expositiones sacramentorum seu Quaestiones in Vetus Testamentum: In Numeros"
+          ],
+          [
+            "Isidore of Seville",
+            "Quaestiones in Vetus Testamentum"
+          ],
+          [
+            "Isidore of Seville",
+            "Questions on the Old Testament: On Exodus"
+          ],
+          [
+            "Isidore of Seville",
+            "Questions on the Old Testament: On Genesis"
+          ],
+          [
+            "Isidore of Seville",
+            "Questions on the Old Testament: On Leviticus"
+          ]
+        ]
+      },
+      {
+        "key": "lead:nicholas%20of%20lyra/postilla%20litteralis%20super%20totam%20bibliam",
+        "author": "Nicholas of Lyra",
+        "title": "Postilla litteralis super totam Bibliam",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "book_attributions",
+          "chapter_leads"
+        ],
+        "observed_names": [
+          [
+            "Nicholas of Lyra",
+            "Literal Postill on Leviticus"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Literal Postill on the Whole Bible"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Literal Postill on the Whole Bible: Leviticus"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla Litteralis super Totam Bibliam"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis on Jeremiah"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis on Luke"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis super Evangelium Matthaei"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis super Genesim"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis super Isaiam"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis super Psalterium"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis super librum Sapientiae"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis super totam Bibliam"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis super totam Bibliam (in Michaeam)"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis super totam Bibliam: Genesis"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis super totam Bibliam: In Danielem"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis super totam Bibliam: In Exodum"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis super totam Bibliam: In Leviticum"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis super totam Bibliam: In Numeros"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis super totam Bibliam: In Osee"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis super totam Bibliam: In librum Numerorum"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis super totam Bibliam: in Osee"
+          ]
+        ]
+      },
+      {
+        "key": "lead:nicholas%20of%20lyra/postilla%20litteralis%20super%20totam%20bibliam%3A%20in%20deuteronomium",
+        "author": "Nicholas of Lyra",
+        "title": "Postilla litteralis super totam Bibliam: In Deuteronomium",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis super totam Bibliam: In Deuteronomium"
+          ]
+        ]
+      },
+      {
+        "key": "lead:origen/selecta%20in%20deuteronomium",
+        "author": "Origen",
+        "title": "Selecta in Deuteronomium",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Origen",
+            "Selecta in Deuteronomium"
+          ]
+        ]
+      },
+      {
+        "key": "lead:origen%20of%20alexandria/selecta%20in%20deuteronomium",
+        "author": "Origen of Alexandria",
+        "title": "Selecta in Deuteronomium",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Origen of Alexandria",
+            "Selecta in Deuteronomium"
+          ]
+        ]
+      },
+      {
+        "key": "lead:rabanus%20maurus/enarrationes%20in%20deuteronomium",
+        "author": "Rabanus Maurus",
+        "title": "Enarrationes in Deuteronomium",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "chapter_leads"
+        ],
+        "observed_names": [
+          [
+            "Rabanus Maurus",
+            "Enarrationes in Deuteronomium"
+          ]
+        ]
+      },
+      {
+        "key": "lead:rabanus%20maurus/enarrationes%20in%20librum%20deuteronomii",
+        "author": "Rabanus Maurus",
+        "title": "Enarrationes in librum Deuteronomii",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "book_attributions",
+          "chapter_leads"
+        ],
+        "observed_names": [
+          [
+            "Rabanus Maurus",
+            "Commentaria in Deuteronomium"
+          ],
+          [
+            "Rabanus Maurus",
+            "Enarrationes in librum Deuteronomii"
+          ]
+        ]
+      },
+      {
+        "key": "lead:rabanus%20maurus/enarrationum%20in%20librum%20deuteronomii%20libri%20quattuor",
+        "author": "Rabanus Maurus",
+        "title": "Enarrationum in librum Deuteronomii libri quattuor",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Rabanus Maurus",
+            "Enarrationum in librum Deuteronomii libri quattuor"
+          ]
+        ]
+      },
+      {
+        "key": "lead:rupert%20of%20deutz/de%20sancta%20trinitate%20et%20operibus%20eius",
+        "author": "Rupert of Deutz",
+        "title": "De sancta Trinitate et operibus eius",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "chapter_leads"
+        ],
+        "observed_names": [
+          [
+            "Rupert of Deutz",
+            "Commentaria in duodecim prophetas minores"
+          ],
+          [
+            "Rupert of Deutz",
+            "Commentary on Genesis"
+          ],
+          [
+            "Rupert of Deutz",
+            "De operibus Spiritus Sancti"
+          ],
+          [
+            "Rupert of Deutz",
+            "De sancta Trinitate et operibus eius"
+          ],
+          [
+            "Rupert of Deutz",
+            "De sancta Trinitate et operibus eius: In Genesim"
+          ],
+          [
+            "Rupert of Deutz",
+            "De sancta Trinitate et operibus eius: In Leviticum"
+          ],
+          [
+            "Rupert of Deutz",
+            "In Numeros"
+          ],
+          [
+            "Rupert of Deutz",
+            "In duodecim prophetas minores commentaria"
+          ],
+          [
+            "Rupert of Deutz",
+            "In duodecim prophetas minores commentarii"
+          ],
+          [
+            "Rupert of Deutz",
+            "On Exodus"
+          ],
+          [
+            "Rupert of Deutz",
+            "On the Holy Trinity and Its Works: On Genesis"
+          ]
+        ]
+      },
+      {
+        "key": "lead:rupert%20of%20deutz/de%20sancta%20trinitate%20et%20operibus%20eius%3A%20in%20deuteronomium%20libri%20duo",
+        "author": "Rupert of Deutz",
+        "title": "De sancta Trinitate et operibus eius: In Deuteronomium libri duo",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Rupert of Deutz",
+            "De sancta Trinitate et operibus eius: In Deuteronomium libri duo"
+          ]
+        ]
+      },
+      {
+        "key": "lead:rupert%20of%20deutz/in%20deuteronomium%20%28de%20trinitate%20et%20operibus%20eius%29",
+        "author": "Rupert of Deutz",
+        "title": "In Deuteronomium (De Trinitate et operibus eius)",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Rupert of Deutz",
+            "In Deuteronomium (De Trinitate et operibus eius)"
+          ]
+        ]
+      },
+      {
+        "key": "lead:walafrid%20strabo/glossa%20ordinaria",
+        "author": "Walafrid Strabo",
+        "title": "Glossa ordinaria",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "chapter_leads"
+        ],
+        "observed_names": [
+          [
+            "Walafrid Strabo",
+            "Glossa Ordinaria"
+          ],
+          [
+            "Walafrid Strabo",
+            "Glossa ordinaria"
+          ],
+          [
+            "Walafrid Strabo",
+            "Glossa ordinaria in Ieremiam"
+          ],
+          [
+            "Walafrid Strabo",
+            "Glossa ordinaria in Leviticum"
+          ],
+          [
+            "Walafrid Strabo",
+            "Glossa ordinaria in Zachariam"
+          ],
+          [
+            "Walafrid Strabo",
+            "Glossa ordinaria in duodecim prophetas minores"
+          ],
+          [
+            "Walafrid Strabo",
+            "Glossa ordinaria in libros Machabaeorum"
+          ],
+          [
+            "Walafrid Strabo",
+            "Glossa ordinaria in librum Sapientiae"
+          ],
+          [
+            "Walafrid Strabo",
+            "Glossa ordinaria on Exodus"
+          ],
+          [
+            "Walafrid Strabo",
+            "Glossa ordinaria on Isaiah"
+          ]
+        ]
+      },
+      {
+        "key": "lead:walafrid%20strabo/glossa%20ordinaria%20in%20deuteronomium",
+        "author": "Walafrid Strabo",
+        "title": "Glossa ordinaria in Deuteronomium",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Walafrid Strabo",
+            "Glossa ordinaria in Deuteronomium"
+          ]
+        ]
+      },
+      {
+        "key": "lead:adam%20clarke/the%20holy%20bible%20with%20a%20commentary%20and%20critical%20notes",
+        "author": "Adam Clarke",
+        "title": "The Holy Bible with a Commentary and Critical Notes",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Adam Clarke",
+            "The Holy Bible with a Commentary and Critical Notes"
+          ],
+          [
+            "Adam Clarke",
+            "The Holy Bible with a Commentary and Critical Notes: Jeremiah"
+          ]
+        ]
+      },
+      {
+        "key": "lead:adam%20clarke/the%20holy%20bible%20with%20a%20commentary%20and%20critical%20notes%3A%20deuteronomy",
+        "author": "Adam Clarke",
+        "title": "The Holy Bible with a Commentary and Critical Notes: Deuteronomy",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Adam Clarke",
+            "The Holy Bible with a Commentary and Critical Notes: Deuteronomy"
+          ]
+        ]
+      },
+      {
+        "key": "lead:alfonso%20tostado/commentaria%20in%20deuteronomium",
+        "author": "Alfonso Tostado",
+        "title": "Commentaria in Deuteronomium",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Alfonso Tostado",
+            "Commentaria in Deuteronomium"
+          ]
+        ]
+      },
+      {
+        "key": "lead:alonso%20tostado/commentaria%20in%20deuteronomium",
+        "author": "Alonso Tostado",
+        "title": "Commentaria in Deuteronomium",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Alonso Tostado",
+            "Commentaria in Deuteronomium"
+          ]
+        ]
+      },
+      {
+        "key": "lead:andrew%20of%20saint%20victor/expositio%20super%20heptateuchum%3A%20in%20deuteronomium",
+        "author": "Andrew of Saint Victor",
+        "title": "Expositio super Heptateuchum: In Deuteronomium",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Andrew of Saint Victor",
+            "Expositio super Heptateuchum: In Deuteronomium"
+          ]
+        ]
+      },
+      {
+        "key": "lead:andrew%20of%20saint%20victor/exposition%20on%20the%20heptateuch%3A%20genesis",
+        "author": "Andrew of Saint Victor",
+        "title": "Exposition on the Heptateuch: Genesis",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Andrew of Saint Victor",
+            "Expositio super Heptateuchum"
+          ],
+          [
+            "Andrew of Saint Victor",
+            "Exposition on the Heptateuch: Genesis"
+          ]
+        ]
+      },
+      {
+        "key": "lead:august%20dillmann/die%20b%C3%BCcher%20numeri%2C%20deuteronomium%20und%20josua",
+        "author": "August Dillmann",
+        "title": "Die Bücher Numeri, Deuteronomium und Josua",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "August Dillmann",
+            "Die Bücher Numeri, Deuteronomium und Josua"
+          ]
+        ]
+      },
+      {
+        "key": "lead:augustin%20calmet/commentaire%20litt%C3%A9ral%20sur%20tous%20les%20livres%20de%20l%27ancien%20et%20du%20nouveau%20testament",
+        "author": "Augustin Calmet",
+        "title": "Commentaire littéral sur tous les livres de l'Ancien et du Nouveau Testament",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Augustin Calmet",
+            "Commentaire Littéral sur Tous les Livres de l'Ancien et du Nouveau Testament"
+          ],
+          [
+            "Augustin Calmet",
+            "Commentaire litteral sur tous les livres de l'Ancien et du Nouveau Testament"
+          ],
+          [
+            "Augustin Calmet",
+            "Commentaire litteral sur tous les livres de l'Ancien et du Nouveau Testament: la Genese"
+          ],
+          [
+            "Augustin Calmet",
+            "Commentaire littéral sur Jérémie"
+          ],
+          [
+            "Augustin Calmet",
+            "Commentaire littéral sur la Genèse"
+          ],
+          [
+            "Augustin Calmet",
+            "Commentaire littéral sur le livre de Job"
+          ],
+          [
+            "Augustin Calmet",
+            "Commentaire littéral sur les Actes des Apôtres"
+          ],
+          [
+            "Augustin Calmet",
+            "Commentaire littéral sur tous les livres de l'Ancien et du Nouveau Testament"
+          ],
+          [
+            "Augustin Calmet",
+            "Commentaire littéral sur tous les livres de l'Ancien et du Nouveau Testament (Jérémie)"
+          ],
+          [
+            "Augustin Calmet",
+            "Commentaire littéral sur tous les livres de l'Ancien et du Nouveau Testament: Daniel"
+          ],
+          [
+            "Augustin Calmet",
+            "Commentaire littéral sur tous les livres de l'Ancien et du Nouveau Testament: L'Exode"
+          ],
+          [
+            "Augustin Calmet",
+            "Commentaire littéral sur tous les livres de l'Ancien et du Nouveau Testament: Le Lévitique"
+          ],
+          [
+            "Augustin Calmet",
+            "Commentaire littéral sur tous les livres de l'Ancien et du Nouveau Testament: Les Nombres"
+          ],
+          [
+            "Augustin Calmet",
+            "Commentaire littéral sur tous les livres de l'Ancien et du Nouveau Testament: Osée"
+          ],
+          [
+            "Augustin Calmet",
+            "Literal Commentary on All the Books of the Old and New Testament"
+          ],
+          [
+            "Augustin Calmet",
+            "Literal Commentary on All the Books of the Old and New Testament: Leviticus"
+          ],
+          [
+            "Augustin Calmet",
+            "Literal Commentary on Exodus"
+          ]
+        ]
+      },
+      {
+        "key": "lead:augustin%20calmet/commentaire%20litt%C3%A9ral%20sur%20tous%20les%20livres%20de%20l%27ancien%20et%20du%20nouveau%20testament%3A%20le%20deut%C3%A9ronome",
+        "author": "Augustin Calmet",
+        "title": "Commentaire littéral sur tous les livres de l'Ancien et du Nouveau Testament: Le Deutéronome",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Augustin Calmet",
+            "Commentaire littéral sur tous les livres de l'Ancien et du Nouveau Testament: Le Deutéronome"
+          ]
+        ]
+      },
+      {
+        "key": "lead:bruno%20of%20segni/expositio%20in%20pentateuchum",
+        "author": "Bruno of Segni",
+        "title": "Expositio in Pentateuchum",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Bruno of Segni",
+            "Expositio in Exodum"
+          ],
+          [
+            "Bruno of Segni",
+            "Expositio in Genesim"
+          ],
+          [
+            "Bruno of Segni",
+            "Expositio in Leviticum"
+          ],
+          [
+            "Bruno of Segni",
+            "Expositio in Numeros"
+          ],
+          [
+            "Bruno of Segni",
+            "Expositio in Pentateuchum"
+          ],
+          [
+            "Bruno of Segni",
+            "Expositio in Pentateuchum: In Numeros"
+          ],
+          [
+            "Bruno of Segni",
+            "Exposition on Genesis"
+          ],
+          [
+            "Bruno of Segni",
+            "Exposition on Leviticus"
+          ]
+        ]
+      },
+      {
+        "key": "lead:bruno%20of%20segni/expositio%20in%20pentateuchum%3A%20in%20deuteronomium",
+        "author": "Bruno of Segni",
+        "title": "Expositio in Pentateuchum: In Deuteronomium",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Bruno of Segni",
+            "Expositio in Pentateuchum: In Deuteronomium"
+          ]
+        ]
+      },
+      {
+        "key": "lead:carl%20friedrich%20keil/biblical%20commentary%20on%20the%20old%20testament%3A%20the%20pentateuch",
+        "author": "Carl Friedrich Keil",
+        "title": "Biblical Commentary on the Old Testament: The Pentateuch",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Carl Friedrich Keil",
+            "Biblical Commentary on the Old Testament: The Pentateuch"
+          ],
+          [
+            "Carl Friedrich Keil",
+            "Biblischer Commentar über die Bücher Mose's"
+          ]
+        ]
+      },
+      {
+        "key": "lead:carl%20friedrich%20keil/biblischer%20commentar%20%C3%BCber%20die%20b%C3%BCcher%20mose%27s%3A%20leviticus%2C%20numeri%20und%20deuteronomium",
+        "author": "Carl Friedrich Keil",
+        "title": "Biblischer Commentar über die Bücher Mose's: Leviticus, Numeri und Deuteronomium",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Carl Friedrich Keil",
+            "Biblischer Commentar über die Bücher Mose's: Leviticus, Numeri und Deuteronomium"
+          ]
+        ]
+      },
+      {
+        "key": "lead:george%20leo%20haydock/haydock%27s%20catholic%20family%20bible%20and%20commentary%3A%20deuteronomy",
+        "author": "George Leo Haydock",
+        "title": "Haydock's Catholic Family Bible and Commentary: Deuteronomy",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "George Leo Haydock",
+            "Haydock's Catholic Family Bible and Commentary: Deuteronomy"
+          ]
+        ]
+      },
+      {
+        "key": "lead:giovanni%20stefano%20menochio/brevis%20explicatio%20sensus%20litteralis%20totius%20scripturae%3A%20in%20deuteronomium",
+        "author": "Giovanni Stefano Menochio",
+        "title": "Brevis explicatio sensus litteralis totius Scripturae: In Deuteronomium",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Giovanni Stefano Menochio",
+            "Brevis explicatio sensus litteralis totius Scripturae: In Deuteronomium"
+          ]
+        ]
+      },
+      {
+        "key": "lead:hugh%20of%20saint%20victor/adnotationes%20elucidatoriae%20in%20pentateuchon%3A%20in%20deuteronomium",
+        "author": "Hugh of Saint Victor",
+        "title": "Adnotationes elucidatoriae in Pentateuchon: In Deuteronomium",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Hugh of Saint Victor",
+            "Adnotationes elucidatoriae in Pentateuchon: In Deuteronomium"
+          ]
+        ]
+      },
+      {
+        "key": "lead:hugh%20of%20saint%20victor/elucidatory%20notes%20on%20the%20pentateuch",
+        "author": "Hugh of Saint Victor",
+        "title": "Elucidatory Notes on the Pentateuch",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Hugh of Saint Victor",
+            "Adnotationes elucidatoriae in Pentateuchon"
+          ],
+          [
+            "Hugh of Saint Victor",
+            "Elucidatory Notes on the Pentateuch"
+          ]
+        ]
+      },
+      {
+        "key": "lead:jacobus%20tirinus/commentarius%20in%20sacram%20scripturam",
+        "author": "Jacobus Tirinus",
+        "title": "Commentarius in Sacram Scripturam",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Jacobus Tirinus",
+            "Commentarius in Acta Apostolorum"
+          ],
+          [
+            "Jacobus Tirinus",
+            "Commentarius in Sacram Scripturam"
+          ],
+          [
+            "Jacobus Tirinus",
+            "Commentarius in Vetus et Novum Testamentum"
+          ]
+        ]
+      },
+      {
+        "key": "lead:jacobus%20tirinus/commentarius%20in%20sacram%20scripturam%3A%20in%20deuteronomium",
+        "author": "Jacobus Tirinus",
+        "title": "Commentarius in Sacram Scripturam: In Deuteronomium",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Jacobus Tirinus",
+            "Commentarius in Sacram Scripturam: In Deuteronomium"
+          ]
+        ]
+      },
+      {
+        "key": "lead:jacques%20bonfr%C3%A8re/pentateuchus%20mosis%20commentario%20illustratus%3A%20in%20deuteronomium",
+        "author": "Jacques Bonfrère",
+        "title": "Pentateuchus Mosis commentario illustratus: In Deuteronomium",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Jacques Bonfrère",
+            "Pentateuchus Mosis commentario illustratus: In Deuteronomium"
+          ]
+        ]
+      },
+      {
+        "key": "lead:jacques%20bonfr%C3%A8re/pentateuchus%20moysis%20commentario%20illustratus",
+        "author": "Jacques Bonfrère",
+        "title": "Pentateuchus Moysis commentario illustratus",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Jacques Bonfrère",
+            "Pentateuchus Moysis commentario illustratus"
+          ]
+        ]
+      },
+      {
+        "key": "lead:jacques%20bonfr%C3%A8re/pentateuchus%20moysis%20commentario%20illustratus%3A%20in%20deuteronomium",
+        "author": "Jacques Bonfrère",
+        "title": "Pentateuchus Moysis commentario illustratus: In Deuteronomium",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Jacques Bonfrère",
+            "Pentateuchus Moysis commentario illustratus: In Deuteronomium"
+          ]
+        ]
+      },
+      {
+        "key": "lead:jer%C3%B3nimo%20de%20azambuja%20%28oleaster%29/commentaria%20in%20pentateuchum%20mosi%3A%20in%20deuteronomium",
+        "author": "Jerónimo de Azambuja (Oleaster)",
+        "title": "Commentaria in Pentateuchum Mosi: In Deuteronomium",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Jerónimo de Azambuja (Oleaster)",
+            "Commentaria in Pentateuchum Mosi: In Deuteronomium"
+          ]
+        ]
+      },
+      {
+        "key": "lead:john%20calvin/commentarii%20in%20quatuor%20reliquos%20libros%20mosis%20in%20formam%20harmoniae%20digesti",
+        "author": "John Calvin",
+        "title": "Commentarii in quatuor reliquos libros Mosis in formam harmoniae digesti",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "John Calvin",
+            "Commentarii in quatuor reliquos libros Mosis in formam harmoniae digesti"
+          ]
+        ]
+      },
+      {
+        "key": "lead:john%20calvin/mosis%20libri%20quinque%20cum%20commentariis%20in%20formam%20harmoniae%20congesti",
+        "author": "John Calvin",
+        "title": "Mosis libri quinque cum commentariis in formam harmoniae congesti",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "John Calvin",
+            "Mosis libri quinque cum commentariis in formam harmoniae congesti"
+          ]
+        ]
+      },
+      {
+        "key": "lead:john%20gill/an%20exposition%20of%20the%20old%20testament",
+        "author": "John Gill",
+        "title": "An Exposition of the Old Testament",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "John Gill",
+            "An Exposition of the New Testament"
+          ],
+          [
+            "John Gill",
+            "An Exposition of the Old Testament"
+          ],
+          [
+            "John Gill",
+            "An Exposition of the Old Testament (Micah)"
+          ],
+          [
+            "John Gill",
+            "An Exposition of the Old Testament: Leviticus"
+          ],
+          [
+            "John Gill",
+            "An Exposition of the Old Testament: Numbers"
+          ],
+          [
+            "John Gill",
+            "An Exposition of the Old and New Testament"
+          ],
+          [
+            "John Gill",
+            "An Exposition of the Old and New Testaments"
+          ]
+        ]
+      },
+      {
+        "key": "lead:john%20gill/an%20exposition%20of%20the%20old%20testament%3A%20deuteronomy",
+        "author": "John Gill",
+        "title": "An Exposition of the Old Testament: Deuteronomy",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "John Gill",
+            "An Exposition of the Old Testament: Deuteronomy"
+          ]
+        ]
+      },
+      {
+        "key": "lead:john%20wesley/explanatory%20notes%20upon%20the%20old%20testament",
+        "author": "John Wesley",
+        "title": "Explanatory Notes upon the Old Testament",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "John Wesley",
+            "Explanatory Notes upon the Old Testament"
+          ]
+        ]
+      },
+      {
+        "key": "lead:john%20wesley/explanatory%20notes%20upon%20the%20old%20testament%3A%20deuteronomy",
+        "author": "John Wesley",
+        "title": "Explanatory Notes upon the Old Testament: Deuteronomy",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "John Wesley",
+            "Explanatory Notes upon the Old Testament: Deuteronomy"
+          ]
+        ]
+      },
+      {
+        "key": "lead:matthew%20henry/an%20exposition%20of%20the%20old%20and%20new%20testament",
+        "author": "Matthew Henry",
+        "title": "An Exposition of the Old and New Testament",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Matthew Henry",
+            "An Exposition of the Old and New Testament"
+          ],
+          [
+            "Matthew Henry",
+            "An Exposition of the Old and New Testament (Micah)"
+          ],
+          [
+            "Matthew Henry",
+            "An Exposition of the Old and New Testament: Numbers"
+          ],
+          [
+            "Matthew Henry",
+            "An Exposition of the Old and New Testaments"
+          ]
+        ]
+      },
+      {
+        "key": "lead:matthew%20henry/an%20exposition%20of%20the%20old%20and%20new%20testament%3A%20deuteronomy",
+        "author": "Matthew Henry",
+        "title": "An Exposition of the Old and New Testament: Deuteronomy",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Matthew Henry",
+            "An Exposition of the Old and New Testament: Deuteronomy"
+          ]
+        ]
+      },
+      {
+        "key": "lead:matthew%20poole/annotations%20upon%20the%20holy%20bible",
+        "author": "Matthew Poole",
+        "title": "Annotations upon the Holy Bible",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Matthew Poole",
+            "Annotations upon the Holy Bible"
+          ],
+          [
+            "Matthew Poole",
+            "Synopsis Criticorum Aliorumque Sacrae Scripturae Interpretum"
+          ],
+          [
+            "Matthew Poole",
+            "Synopsis criticorum aliorumque Sacrae Scripturae interpretum"
+          ]
+        ]
+      },
+      {
+        "key": "lead:matthew%20poole/synopsis%20criticorum%20aliorumque%20sacrae%20scripturae%20interpretum%3A%20in%20deuteronomium",
+        "author": "Matthew Poole",
+        "title": "Synopsis criticorum aliorumque Sacrae Scripturae interpretum: In Deuteronomium",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Matthew Poole",
+            "Synopsis criticorum aliorumque Sacrae Scripturae interpretum: In Deuteronomium"
+          ]
+        ]
+      },
+      {
+        "key": "lead:medieval%20latin%20glossators/glossa%20ordinaria%20cum%20biblia%20latina",
+        "author": "Medieval Latin glossators",
+        "title": "Glossa ordinaria cum Biblia latina",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "witnesses"
+        ],
+        "observed_names": [
+          [
+            "Medieval Latin glossators",
+            "Glossa ordinaria cum Biblia latina"
+          ]
+        ]
+      },
+      {
+        "key": "lead:peter%20comestor/historia%20scholastica%3A%20historia%20libri%20deuteronomii",
+        "author": "Peter Comestor",
+        "title": "Historia scholastica: Historia libri Deuteronomii",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Peter Comestor",
+            "Historia scholastica: Historia libri Deuteronomii"
+          ]
+        ]
+      },
+      {
+        "key": "lead:procopius%20of%20gaza/commentarii%20in%20deuteronomium",
+        "author": "Procopius of Gaza",
+        "title": "Commentarii in Deuteronomium",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Procopius of Gaza",
+            "Commentarii in Deuteronomium"
+          ]
+        ]
+      },
+      {
+        "key": "lead:procopius%20of%20gaza/commentarii%20in%20octateuchum",
+        "author": "Procopius of Gaza",
+        "title": "Commentarii in Octateuchum",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions",
+          "chapter_leads"
+        ],
+        "observed_names": [
+          [
+            "Procopius of Gaza",
+            "Commentarii in Exodum"
+          ],
+          [
+            "Procopius of Gaza",
+            "Commentarii in Genesim"
+          ],
+          [
+            "Procopius of Gaza",
+            "Commentarii in Octateuchum"
+          ],
+          [
+            "Procopius of Gaza",
+            "Commentary on Genesis"
+          ],
+          [
+            "Procopius of Gaza",
+            "Commentary on the Octateuch"
+          ]
+        ]
+      },
+      {
+        "key": "lead:procopius%20of%20gaza/commentarii%20in%20octateuchum%3A%20in%20deuteronomium",
+        "author": "Procopius of Gaza",
+        "title": "Commentarii in Octateuchum: In Deuteronomium",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Procopius of Gaza",
+            "Commentarii in Octateuchum: In Deuteronomium"
+          ]
+        ]
+      },
+      {
+        "key": "lead:thomas%20cajetan/commentarii%20in%20quinque%20mosaicos%20libros%3A%20in%20deuteronomium",
+        "author": "Thomas Cajetan",
+        "title": "Commentarii in quinque Mosaicos libros: In Deuteronomium",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Thomas Cajetan",
+            "Commentarii in quinque Mosaicos libros: In Deuteronomium"
+          ]
+        ]
+      },
+      {
+        "key": "lead:thomas%20de%20vio%20%28cajetan%29/in%20pentateuchum%20mosis%20iuxta%20sensum%20litteralem%20commentarii",
+        "author": "Thomas de Vio (Cajetan)",
+        "title": "In Pentateuchum Mosis iuxta sensum litteralem commentarii",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Thomas de Vio (Cajetan)",
+            "In Pentateuchum Mosis iuxta sensum litteralem commentarii"
+          ]
+        ]
+      },
+      {
+        "key": "lead:thomas%20de%20vio%20cajetan/commentarii%20in%20quinque%20mosaicos%20libros%3A%20in%20deuteronomium",
+        "author": "Thomas de Vio Cajetan",
+        "title": "Commentarii in quinque Mosaicos libros: In Deuteronomium",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Thomas de Vio Cajetan",
+            "Commentarii in quinque Mosaicos libros: In Deuteronomium"
+          ]
+        ]
+      },
+      {
+        "key": "work.ambrose.de-ioseph",
+        "author": "Ambrose of Milan",
+        "title": "De Ioseph",
+        "scope": "eligible",
+        "next_action": "original-verified-english-gap",
+        "discovery_classes": [
+          "admitted_passages"
+        ],
+        "observed_names": [
+          [
+            "Ambrose of Milan",
+            "De Ioseph"
+          ]
+        ],
+        "work_id": "work.ambrose.de-ioseph",
+        "admitted_deuteronomy_passages": 1,
+        "audit_note": "An exegetical section of the Joseph treatise has a secondary Deuteronomy address; retain the complete independent work identification."
+      },
+      {
+        "key": "work.ambrose.de-patriarchis",
+        "author": "Ambrose of Milan",
+        "title": "De patriarchis",
+        "scope": "eligible",
+        "next_action": "original-verified-english-gap",
+        "discovery_classes": [
+          "admitted_passages",
+          "witnesses"
+        ],
+        "observed_names": [
+          [
+            "Ambrose of Milan",
+            "De patriarchis"
+          ]
+        ],
+        "work_id": "work.ambrose.de-patriarchis",
+        "admitted_deuteronomy_passages": 13,
+        "audit_note": "Moses’s blessings in Deuteronomy help interpret Jacob’s blessings; keep this work separate from the similarly titled Rufinus."
+      },
+      {
+        "key": "work.augustine.locutiones-in-heptateuchum",
+        "author": "Augustine of Hippo",
+        "title": "Locutionum in Heptateuchum libri septem",
+        "scope": "eligible",
+        "next_action": "original-verified-english-gap",
+        "discovery_classes": [
+          "admitted_passages",
+          "book_attributions",
+          "witnesses"
+        ],
+        "observed_names": [
+          [
+            "Augustine of Hippo",
+            "Locutiones in Heptateuchum, Book 1 (Genesis)"
+          ],
+          [
+            "Augustine of Hippo",
+            "Locutiones in Heptateuchum, Book 2 (Exodus)"
+          ],
+          [
+            "Augustine of Hippo",
+            "Locutiones in Heptateuchum, Book 3 (Leviticus)"
+          ],
+          [
+            "Augustine of Hippo",
+            "Locutiones in Heptateuchum, Book 4 (Numbers)"
+          ],
+          [
+            "Augustine of Hippo",
+            "Locutiones in Heptateuchum, Book 5 (Deuteronomy)"
+          ],
+          [
+            "Augustine of Hippo",
+            "Locutiones in Heptateuchum, Book 6 (Joshua)"
+          ],
+          [
+            "Augustine of Hippo",
+            "Locutiones in Heptateuchum, Book 7 (Judges)"
+          ],
+          [
+            "Augustine of Hippo",
+            "Locutionum in Heptateuchum libri septem"
+          ],
+          [
+            "Augustine of Hippo",
+            "Locutionum in Heptateuchum libri septem, liber IV: Locutiones de Numeris"
+          ]
+        ],
+        "work_id": "work.augustine.locutiones-in-heptateuchum",
+        "admitted_deuteronomy_passages": 75,
+        "audit_note": "The idioms of Deuteronomy belong to book V of the seven-book Locutiones, distinct from the Deuteronomy questions of the Quaestiones."
+      },
+      {
+        "key": "work.bede.in-regum-librum-xxx-quaestiones",
+        "author": "Bede the Venerable",
+        "title": "In Regum librum XXX quaestiones",
+        "scope": "eligible",
+        "next_action": "original-verified-english-gap",
+        "discovery_classes": [
+          "admitted_passages"
+        ],
+        "observed_names": [
+          [
+            "Bede the Venerable",
+            "In Regum librum XXX quaestiones"
+          ]
+        ],
+        "work_id": "work.bede.in-regum-librum-xxx-quaestiones",
+        "admitted_deuteronomy_passages": 1,
+        "audit_note": "A registered question on Kings cross-references Deuteronomy; this title is independent of Bede’s compilations and biblical text."
+      },
+      {
+        "key": "lead:martin%20luther/deuteronomion%20mosi%20cum%20annotationibus",
+        "author": "Martin Luther",
+        "title": "Deuteronomion Mosi cum annotationibus",
+        "scope": "excluded",
+        "next_action": "excluded",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Martin Luther",
+            "Deuteronomion Mosi cum annotationibus"
+          ]
+        ]
+      }
+    ]
+  },
+  "reconciliations": [
+    "Six additional Deuteronomy identities are Basil, Ambrose De Tobia, Gregory, Augustine Contra Faustum, Justin and Thomas. Gregory, Justin and Thomas already have canonical work IDs outside the pre-audit book queue. Theodoret is an existing harvest lead with new publisher proof.",
+    "Augustine’s seven-book Quaestiones and Locutiones are distinct CSEL identities. Book V in each establishes a constituent relation; harvest duplicates and vernacular title variants do not create further canonical works. Cyprianus Gallus’s Heptateuchos from the CSEL search is a separate poetic work; confirm an exegetical unit and standing before admission.",
+    "The church-father catalogue flags the Ephrem Deuteronomy title as disputed. Its two staged selections follow the Latin version of a purported Syriac source; the catalogue column labelling the language Greek cannot support a Greek original. Retain the harvested candidate for work-specific authorship review. The divorce extracts cannot establish complete ancient or English editions.",
+    "Trinity B.2.4 carries Hrabanus’s name for the volume and in a past list. The present itemized catalogue describes the Deuteronomy at f.190 under (Strabus), distinguishes scribal hands and gives an incipit. This is a concrete conflict: leave this particular witness unattached to the Hrabanus and Walahfrid harvest keys pending an edition comparison. Parenthetical Strabus does not establish authorship of the Glossa ordinaria either.",
+    "Cornelius a Lapide, Hugh, Denis, Nicholas of Lyra and Rupert recur under both a broad work or collection title and a book-specific label. A register note about Deuteronomy, a handwritten item, and an entire printed volume have different boundaries. Do not merge the 79 identities on the basis of a title match. Procopius and several early modern names remain unreviewed; the existing exclusion of Luther is retained.",
+    "SC 271, a Targum with French translation, is a textual tradition and does not establish a named-author Deuteronomy commentary in this scope. The scoped research did not establish a complete Deuteronomy homily series for Origen from the loose Selecta title."
+  ],
+  "bound": "Bounded documentary search of the named catalogues and selected primary texts. No new author standing, passage text, verse admission, translation licence for third-party editions, completeness receipt or count of all published Deuteronomy commentaries follows from this ledger."
+}
