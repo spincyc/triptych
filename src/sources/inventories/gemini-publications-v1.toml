@@ -1,11 +1,11 @@
 inventory_schema = 1
 record_type = "publication-source-inventory"
 provider = "gemini"
-audited_on = "2026-12-02"
+audited_on = "2026-12-03"
 discovery_rule = "src/gemini/**/main.tex"
 publication_count = 41
-source_surface_file_count = 1368
-snapshot = "sha256:d1bcdb3656de7ae5751a5929ed2beb990dcd298abf783ac299784fade4ed9c41"
+source_surface_file_count = 1372
+snapshot = "sha256:6960f41b1128db5dead0aa0c92e5d983bded5fc6bd0f09b5dad575cd55f9e38c"
 
 [[owners]]
 id = "owner.articles.faith.four-last-things"
@@ -36,6 +36,11 @@ roots = ["src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2011-us-english
 id = "owner.liturgy.roman-rite.postconciliar.roman-missal-third-edition-en-us-2011-propers"
 kind = "edition-proper-owner"
 roots = ["src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/registry", "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/shared", "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/shared"]
+
+[[owners]]
+id = "owner.theology.mariology.magnificat-icon"
+kind = "artwork-source-owner"
+roots = ["src/gemini/theology/mariology/magnificat-icon"]
 
 [[owners]]
 id = "owner.typesetting.common"
@@ -8421,6 +8426,30 @@ path = "src/gemini/theology/mariology/immaculate-conception/web-edition.toml"
 sha256 = "c86c4f0392b947315bb0a4f42a86a57714b6a16bf4cd1617fdde450c82bba4af"
 kind = "rendered-content"
 owners = ["theology/mariology/immaculate-conception"]
+
+[[files]]
+path = "src/gemini/theology/mariology/magnificat-icon/README.md"
+sha256 = "125bd03f337ee4a7ee62a515661fcc61220fbabf7af508df420396afd1b7b878"
+kind = "rendered-content"
+owners = ["owner.theology.mariology.magnificat-icon"]
+
+[[files]]
+path = "src/gemini/theology/mariology/magnificat-icon/research/iconographic-program-and-audit.md"
+sha256 = "94efd247345e4ec18eabe3b110262cbbf67ea6be83d29c9ffccc15b0b65695c8"
+kind = "research-record"
+owners = ["owner.theology.mariology.magnificat-icon"]
+
+[[files]]
+path = "src/gemini/theology/mariology/magnificat-icon/research/magnificat-theology.md"
+sha256 = "2bbc5fc3b3fa71721aeccccc5291f31e982dc31396893396fbb4511525628355"
+kind = "research-record"
+owners = ["owner.theology.mariology.magnificat-icon"]
+
+[[files]]
+path = "src/gemini/theology/mariology/magnificat-icon/research/scope.md"
+sha256 = "5a9708692a51c7f8fe7212c9a6607d1db27ff08183527c219650571835cd1cd5"
+kind = "research-scope"
+owners = ["owner.theology.mariology.magnificat-icon"]
 
 [[files]]
 path = "src/gemini/theology/mariology/rosary/format.tex"
