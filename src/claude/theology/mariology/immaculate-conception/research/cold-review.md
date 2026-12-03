@@ -471,3 +471,46 @@ Not changed:
 - Rhalles-Potles (Athens, 1852), PL 45 (Paris, 1845) and PL 159 (Paris: Garnier, 1903) were not re-dated; their dates were not in question.
 - The appendix's account of the Eastern sources (sections/90-scope-status-qualifications.tex:50-56) names no printing date and Combefis not at all, and was not changed. No translation was added, so the translation record stands.
 - The research records keep what was written before: `source-audit.md` and three contexts in `source-bindings.toml` (PG 96, PG 97, Mazzocchi) carry dated resolution sentences after the original text.
+
+### Correction review (independent), 2026-12-03
+
+2026-12-03, independent reviewer who had not seen the authoring
+conversation. Reviewed commit d8da011883 against c15926e937. Paths are
+relative to the leaf. Disposition: PASS.
+
+| ID | File:line | Grade | Defect | Repair direction |
+| --- | --- | --- | --- | --- |
+| PCR-001 | research/cold-review.md:463; research/source-audit.md:186-190; research/source-bindings.toml:460 | revise | The records say note 19 has one conditional, *si quidem legitima auctoritate ... fuisset arbitratus*, and the audit says its earlier "no other conditional wording" is corrected "to that extent". Note 19 has a second: *Afferrent multam lucem ... Georgii Nicomediensis luculentissimas tres orationes ... nisi tandem esset redimenda fides, obstricta Maximo* (col. 1306, PDF p. 644), "George of Nicomedia's three orations would bring much light, were it not that the pledge given to Maximus must at last be kept". It concerns George's orations, not the canon's author. The conclusion that nothing in either note qualifies Andrew's authorship stands, and so does the study's note. | After each of the three passages, add a dated sentence that names both conditionals, and remove nothing. The study needs no change. |
+
+Verified at source. The four `source_url`s were fetched whole, and every
+SHA-256 matched its artifact record (PG 96 e4e31322, PG 97 48a5173a, PG 100
+14f56cde, Mazzocchi 363d97ac). The pages below were read on images rendered
+from those bytes. PG 97, PDF pp. 644-645 (cols. 1305-1308), was read at 300
+dpi. The notes are headed *Combefisii notae*. Note 18 (*quos ejus ex variis
+Graecorum libris ecclesiasticis eruimus, Canones, Triodia, ac Troparia*) and
+note 19, through *ritu divino* on col. 1307, were read whole. Note 19 gives
+the canon as the reason (*siquidem*) the feast is far older among the Greeks
+than among the Latins. Nothing in either note qualifies Andrew's authorship,
+so the new clause says what Combefis says and no more. The title pages read
+as follows. PG 96 (PDF p. 5) is Garnier, 1891. PG 97 and PG 100 (PDF pp. 8
+and 10 of each) are Migne, 1865; the last digit was read at 400 dpi on all
+four pages, and it matches the PG 97 volume title page, where it is plainly
+a 5. Mazzocchi vol. 3 (PDF p. 5) reads *Neapoli an. MDCCLV*, and printed
+p. 990 (PDF p. 366), running head *Additamenta*, prints *CCEPTIO S. ANNE
+MARIE VIR.* The Internet Archive metadata gives 1857 for the PG 96 item and
+1744 for the Mazzocchi item, as the record says. No section still has 1857,
+1744 or "conditionally". The diff changes only the footnote clause, the
+Mazzocchi note and the two reference entries, and the new reference forms
+follow the PL 159 entry. The audit notes and binding contexts are dated and
+leave the earlier text in place. The contribution line is separate because
+its CLI version differs, and it names no path, user or session. Source-library
+validation, the leaf's content preflight (bindings-valid, house-voice,
+identifiers-resolve, references-used) and the generation-metadata check
+pass. The web edition, generated to a scratch destination, has 101 notes.
+Note 20, the Mazzocchi note and both reference entries render with their
+italics and en dashes. Not reached: the Combefis printing that the PG heading
+cites (*Combef.* p. 452). The PG 96 and PG 100 column loci were not re-read,
+because the correction did not touch them, and no print edition was built.
+
+Disposition: PASS. The reader-facing correction says what the witnesses say.
+PCR-001 is a repair to the research records only.
