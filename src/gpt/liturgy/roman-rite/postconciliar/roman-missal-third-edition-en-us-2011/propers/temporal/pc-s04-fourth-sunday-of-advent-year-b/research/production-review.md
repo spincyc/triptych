@@ -35,3 +35,18 @@ The decisive detail for a listener inclined to take a question about faith as a 
 Sources used were 2 Samuel 7:1–5, 8b–12, 14a, 16, Romans 16:25–27 and Luke 1:8–22, 26–45 (national appointment, U.S. Lectionary I, no. 11, with the earlier annunciation and the Visitation in Luke's surrounding text). Ambrose, *Exposition of Luke* II.14–16, distinguishes the questions and the service and desire in Mary's final reply. Bernard, fourth homily on *Missus est*, §8, pictures the listeners from Israel's and humanity's past (1909 London translation, pp. 68–69). The U.S. Missal, Third Edition, p. 159, Prayer over the Offerings for the Fourth Sunday of Advent, invokes the Spirit over the gifts and recalls his action in Mary.
 
 The homily component, generated-document, content preflight and run-provenance checks passed. The companion web conversion rendered each spoken paragraph in order with the delivery note and References in the terminal apparatus.
+
+## Source validation, 3 December 2026
+
+The publication content check and its owning validators reported one publication, three outputs and zero errors. All three entrypoints and both chronology projections matched the document type. The expansive study places the chronology before its terminal apparatus. The concise study places it between the four overview senses and the themes. The homily places the spoken text before the delivery and source notes. Each entrypoint imports the shared generation record, whose workflow, version, digest, run and seed commit passed the provenance check. The evidence inputs include the shared Fourth Sunday of Advent formulary.
+
+| Source identity | SHA-256 |
+| --- | --- |
+| Content, 33 inputs | `ca147e62518997bbbbbb0c28ebe9876c14d916ce5694b2d04612cf720baee674` |
+| Evidence metadata, 269 inputs | `c1c1565d32b61fbd450fe943e51edb78340ee7636d98f852a8258bef47f86140` |
+| Render inputs, 1,851 inputs | `bae3ced7c2853ad012ddc0c5a8d39555e3efd0a11e47e6c83f84f5f4df012407` |
+| Expansive study | `fb1f657df56d906ccdf37cccaf2facb1b8dddc519760ae0b2539abd9254297a5` |
+| Concise study | `d60b1cd22792071095c7b4e59229c61be3d8675097d27b7652acbb65183e082f` |
+| Homily | `440c82a9cf416dc3ad24a23461610ef86a5a6d44077c10d4278e355f20e9dc2e` |
+
+Fresh comparisons reproduced the accepted result hashes and all recorded review inputs for research review 2, expansive study review 1, concise study review 1 and homily review 0. This validation covers the source editions and their evidence metadata.
