@@ -57,6 +57,12 @@ The revised study covers 18 appointed elements. Its print proof has 24 pages
 and its web conversion retained all 18 text links. Work has begun on the
 concise guide. [Full study](src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/main.tex)
 
+The 10-page concise guide and 1,033-word homily passed independent review.
+The written homily estimates 10 minutes 20 seconds at 100 words per minute.
+All three edition sources passed validation. The full and concise readers
+rendered the same 31 chronology rows, and the homily converted from its own
+entrypoint. Publication verification is in progress. [Production review](src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/research/production-review.md)
+
 ## GPT U.S. Third Sunday of Advent, Year B, 13 December 2026
 
 <!-- promised-deliverable: gpt-pc-s03-b-2026-12-13 -->
