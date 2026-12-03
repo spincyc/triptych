@@ -66319,8 +66319,8 @@ basis = "The third title at n531 names the seven books. The last printing page, 
 id = "work.ambrose.opera-csel-32-2"
 manifest_sha256 = "681c9c13f311fcb45fb60db05e02db0c5d3f568463ef7037718e7e383a7f1c73"
 status = "partial"
-basis = "The 1897 volume title names ten constituents. Two title leaves, first text pages and endings have been checked in artifact.ambrose.opera-csel-32-2.1897-schenkl.harvard-google-pdf-924ff27b (SHA-256 924ff27b1e7135fdf08e78306202ef3b366b6d97e1666a25e02853981b20c799). Printed pp. 73–160 map to one-based PDF page = print page + 59, zero-based Archive leaf = print page + 58."
-unresolved = "Eight other works named on the title leaf await individual checks of their beginnings and ends. The historical title does not adjudicate disputed authorship."
+basis = "Named constituents below have independently checked titles, beginnings and endings in artifact.ambrose.opera-csel-32-2.1897-schenkl.harvard-google-pdf-924ff27b. Each locator states the correct mapping for its part of the scan."
+unresolved = "The remaining works named in the volume await individual checks of their titles and boundaries. The historical title does not adjudicate disputed authorship."
 
 [[containers.constituents]]
 author = "Ambrose of Milan"
@@ -66337,6 +66337,14 @@ work_id = "work.ambrose.de-patriarchis"
 whole = true
 locator = "Title on leaf n181, body pp. 125–160, scan leaves n183–n218."
 basis = "The first line is Primum omnium quantam discimus. Section 59 ends with ego plantaui, Apollo rigauit and the apparatus gives manuscript explicits. The next leaf is De fuga saeculi. https://archive.org/details/corpusscriptoru13wiengoog/page/n183/mode/1up and https://archive.org/details/corpusscriptoru13wiengoog/page/n218/mode/1up."
+
+[[containers.constituents]]
+author = "Ambrose of Milan"
+title = "De Tobia"
+work_id = "work.ambrose.de-tobia"
+whole = true
+locator = "Title p. 517 (leaf n587). Main text pp. 519–573 (n589–n643)."
+basis = "Schenkl identifies the separate title. Section 1 begins Lecto prophetico libro; §93 ends et usura perpetua. The colophon appears in the critical apparatus. https://archive.org/details/corpusscriptoru13wiengoog/page/n587/mode/1up https://archive.org/details/corpusscriptoru13wiengoog/page/n643/mode/1up"
 
 [[containers]]
 id = "work.john-chrysostom.in-genesim-nine-sermon-collection"

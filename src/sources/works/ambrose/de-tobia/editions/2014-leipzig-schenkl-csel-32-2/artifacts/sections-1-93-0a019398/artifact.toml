@@ -1,0 +1,21 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.ambrose.de-tobia.2014-leipzig-schenkl-csel-32-2.sections-1-93-0a019398"
+edition_id = "edition.ambrose.de-tobia.2014-leipzig-schenkl-csel-32-2"
+artifact_type = "checked-transcription"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+rights_jurisdiction = "International"
+license = "CC-BY-SA-4.0"
+rights_basis = "Jouve supplied the OCR, correction and encoding, published by the University of Leipzig in 2014 from Schenkl’s 1897 print. The TEI credits these contributors and grants CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/. The print-collated adaptation retains that license."
+source_url = "https://raw.githubusercontent.com/OpenGreekAndLatin/csel-dev/2813e3a52b4206df0324299e5110e5bd0d95cee4/data/stoa0022/stoa044/stoa0022.stoa044.opp-lat1.xml"
+provenance = "Complete Latin running text compared with pp. 519–573 of Schenkl’s 1897 edition, in artifact.ambrose.opera-csel-32-2.1897-schenkl.harvard-google-pdf-924ff27b. https://archive.org/details/corpusscriptoru13wiengoog/page/n589/mode/1up https://archive.org/details/corpusscriptoru13wiengoog/page/n643/mode/1up"
+retrieved = "2026-12-03"
+sha256 = "0a019398c2e10314350fe6de14b0724e0455ab467bcc3b5003ee13ddf26d8ade"
+byte_size = 71757
+path = "src/sources/works/ambrose/de-tobia/editions/2014-leipzig-schenkl-csel-32-2/artifacts/sections-1-93-0a019398/de-tobia-latin.txt"
+encoding = "utf-8"
+indexable = true
+transformation = "Remove the apparatus, running headers, margins and editorial section numbers, normalize spaces and give each verified printed section one line. Restore nine clause boundaries at §§14, 18, 22, 24, 37, 41, 75, 76 and 89. Restore Greek τόκους in §42, several Latin words and remove stray OCR marks. Retain Schenkl’s editorial supplements and the printed lacuna after Iacobo dicitur in §61."
+derived_from = "artifact.ambrose.de-tobia.2014-leipzig-schenkl-csel-32-2.tei-d8b0f549"

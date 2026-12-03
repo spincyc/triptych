@@ -11,6 +11,28 @@ schema: 1
 fragment_register: src/sources/commentary/fragment-loci.yaml
 harvest_register: src/sources/commentary/book-commentary-audit.yaml
 witnesses:
+  tobia-original:
+    work_id: work.ambrose.de-tobia
+    edition_id: edition.ambrose.de-tobia.2014-leipzig-schenkl-csel-32-2
+    artifact_id: artifact.ambrose.de-tobia.2014-leipzig-schenkl-csel-32-2.sections-1-93-0a019398
+    author: Ambrose of Milan
+    title: De Tobia
+    edition: De Tobia. Schenkl, CSEL 32.2, University of Leipzig digital edition
+    language: la
+    url: https://archive.org/details/corpusscriptoru13wiengoog/page/n589/mode/1up
+    rights: CC BY-SA 4.0, University of Leipzig and contributors.
+    tradition: Latin preaching on Tobit and on lending, with Old Latin biblical forms.
+  tobia-english:
+    work_id: work.ambrose.de-tobia
+    edition_id: edition.ambrose.de-tobia.2026-sophia-scriptura-claude
+    artifact_id: artifact.ambrose.de-tobia.2026-sophia-scriptura-claude.sections-1-93-3855a816
+    author: Ambrose of Milan
+    title: De Tobia
+    edition: On Tobit. Sophia Scriptura published English
+    language: en
+    url: https://sophiascriptura.com/fathers/ambrose-tobia/1/
+    rights: CC0-1.0, Sophia Scriptura.
+    tradition: English by Claude (Anthropic AI model, claude-opus-5-5), translated from Schenkl’s Latin.
   ambrose-ioseph-sophia-english:
     work_id: work.ambrose.de-ioseph
     edition_id: edition.ambrose.de-ioseph.2026-sophia-scriptura-claude
@@ -657,6 +679,18 @@ books:
     held_example: passage.augustine.quaestiones-in-heptateuchum.zycha-csel-28-2-leipzig-2014.4.3
   Deut:
     witnesses:
+    - id: tobia-original
+      status: text-inspected
+      locator: Section 48, Schenkl p. 546
+      url: https://archive.org/details/corpusscriptoru13wiengoog/page/n616/mode/1up
+      evidence: Ambrose reads the ban on interest in Deuteronomy 23:19–20 as an obligation between people sharing nature
+        and grace.
+    - id: tobia-english
+      status: text-inspected
+      locator: Section 48
+      url: https://sophiascriptura.com/fathers/ambrose-tobia/39/#p-48
+      evidence: Ambrose reads the ban on interest in Deuteronomy 23:19–20 as an obligation between people sharing nature
+        and grace.
     - id: ambrose-patriarchis-sophia-english
       status: text-inspected
       locator: Section 59
@@ -940,6 +974,16 @@ books:
         folios delimit the catalogue section.
   Tob:
     witnesses:
+    - id: tobia-original
+      status: text-inspected
+      locator: Section 2, Schenkl p. 519
+      url: https://archive.org/details/corpusscriptoru13wiengoog/page/n589/mode/1up
+      evidence: Tobit’s charity in captivity and his humility in prayer explain his patience.
+    - id: tobia-english
+      status: text-inspected
+      locator: Section 2
+      url: https://sophiascriptura.com/fathers/ambrose-tobia/1/#p-2
+      evidence: Tobit’s charity in captivity and his humility in prayer explain his patience.
     - id: glossa-irht
       status: text-inspected
       locator: Capitulum 1, marginal gloss 22_marg367
