@@ -1,0 +1,159 @@
+# Blocking findings standing against this publication, the
+# verdicts its evaluation lanes reached, and the observations
+# they recorded outside their own criteria. Written by tpt after
+# each evaluation of this leaf.
+#
+# One record, several stages. Every entry names the stage that
+# raised it, [[stages]] says what each stage last said, and an
+# evaluation replaces its own stage's entries and leaves every
+# other stage's alone -- so what the content evaluation found
+# still stands here after the synthesis evaluation has spoken. A
+# stage that looked and found nothing leaves an empty list
+# rather than no entry: "evaluated, nothing stands" and
+# "nobody has looked" are different facts, per stage.
+#
+# The keys directly below these comments describe the write that
+# last touched this file, and count every stage's entries
+# together. They are its summary line. What a given stage found
+# is in that stage's [[stages]] entry and in the entries naming
+# it -- reading the top-level stage as the record's one stage is
+# the mistake this schema exists to stop.
+#
+# It exists because a run's own results live under build/, which
+# is ignored, which `make clean` and `wt tidy` delete without
+# asking, and which nothing preserves between productions.
+#
+# Nothing reads this back into a run. Carrying findings from one
+# production into the next wants doing where the run's identity
+# can cover it -- a committed record, or this file's hash in the
+# run id and the acceptance audit -- and until then this is a
+# record for people.
+#
+# Escalations -- defects in artifacts no stage of the run may
+# write: guidance, the source library, the tools, the workflow --
+# are written here too, from the run's whole ledger, so that the
+# decision they ask of a maintainer outlives the run directory.
+#
+# Accepted findings are true defects a lane judged not worth a
+# repair round, with the reason it judged so. Advisories are
+# defects that did not merit blocking. Both are here because a
+# verdict that dies with the run is met again by the next cold
+# read as though nobody had ever weighed it, and weighed again --
+# which is how a document in good shape spends a whole iteration
+# budget. A later evaluation reads these before it raises.
+
+standing_findings_schema = 4
+record_type = "standing-blocking-findings"
+document = "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b"
+provider = "gpt"
+run_id = "064ec68e4dfdf252"
+workflow = "proper-study"
+workflow_version = 20
+stage = "research-review"
+iteration = 0
+disposition = "CHANGES_REQUIRED"
+standing = 9
+accepted_count = 0
+advisory_count = 1
+observation_count = 0
+
+[[stages]]
+stage = "research-review"
+iteration = 0
+disposition = "CHANGES_REQUIRED"
+run_id = "064ec68e4dfdf252"
+workflow = "proper-study"
+workflow_version = 20
+standing = 9
+accepted_count = 0
+advisory_count = 1
+observation_count = 0
+
+[[findings]]
+stage = "research-review"
+id = "RES-001"
+severity = "blocking"
+location = "research/chronology-inputs.toml:31 and chronology-annotations.tex:94"
+problem = "Both Psalm citations give 88 as the witness’s primary number. I checked U.S. Lectionary no. 11 for 20 December and Latin Ordo no. 11, p. 8. The national witness prints Psalm 89, including response 2a. It is the Latin Ordo which prints 88 and qualifies its refrain reference with cf. The table currently makes the national reference only a parenthetical counterpart and leaves the role of the second citation implicit."
+required_result = "Encode the strophes and response in the national witness’s Hebrew numbering. Regenerate and inspect the visible row so it identifies Psalm 89, its Vulgate counterpart 88, the strophe boundaries, and 2a as the response. Preserve the Latin Ordo’s distinct locator in the collation."
+repair_target = "research"
+
+[[findings]]
+stage = "research-review"
+id = "RES-002"
+severity = "blocking"
+location = "research/chronology-annotations.tex:94–97, research/scope.md:56, and src/sources/chronology/bindings.yaml:1111"
+problem = "The psalm’s only historical setting in the reader’s table is Jerusalem’s destruction under Sedecias. It lists four dates, then a Psalter-wide composition boundary. The heading names Ethan without giving an occasion. Haydock’s note at Psalm 88, PDF p. 793, reports a captive lamenting the fall as one explanation and David writing in Ethan’s person as another. The booked dates concern Jerusalem’s fall. The displayed table loses the uncertainty about which occasion the psalm recalls, and even the promise to David being sung there disappears."
+required_result = "Carry the source qualification into the generated row. Identify the covenant song and its undetermined occasion, qualify a Babylonian setting as a proposed reading, and attach the alternative dates only to the proposed background event. Keep the collection-wide boundary visibly separate. Make the change in the canonical chronology evidence or projection and regenerate both versions."
+repair_target = "research"
+
+[[findings]]
+stage = "research-review"
+id = "RES-003"
+severity = "blocking"
+location = "src/sources/chronology/orientation.yaml:46–49 and research/chronology-annotations.tex:133–136"
+problem = "The generated description credits Paul personally with composing the doxology that closes his letter. The study’s checked NABRE note to Romans 16:25–27 specifically leaves authorship open and reports several manuscript locations and omission. Chrysostom’s Homily XXVII actually expounds these verses before 15:1. Neither the prayer’s wording nor a date for Paul’s letter establishes the date or hand of this doxology."
+required_result = "Give the doxology a description of its praise, mystery, or placement in the appointed text. Preserve the distinction between the dates for Romans and the uncertain authorship and circulation of its ending in the research and generated evidence. Retain Chrysostom’s actual order."
+repair_target = "research"
+
+[[findings]]
+stage = "research-review"
+id = "RES-004"
+severity = "blocking"
+location = "research/chronology-annotations.tex:91 and research/chronology.toml:188–191"
+problem = "For the composition of Samuel, the reader gets only a latest possible date before Josiah’s reform. Bechtel’s Catholic Encyclopedia article, I–II Kings, section on authorship and date, states both a lower limit in Abiam’s reign and an upper limit before the reform. He calls a precise date unavailable, distinguishes a possibly later appendix and reports other views. The typed date itself retains both bounds, but the generated row drops the lower one and gives the upper bound without identifying whose judgment it is."
+required_result = "Restore both limits of Bechtel’s proposal concisely and attribute the estimate where a reader could otherwise take it as an agreed date. Preserve the distinction between proposed composition, possible revision and the NABRE’s description of reception following Jerusalem’s fall. The latter does not by itself establish a date of composition."
+repair_target = "research"
+
+[[findings]]
+stage = "research-review"
+id = "RES-005"
+severity = "blocking"
+location = "instance/manifest.md, ordered appointed elements, research/context.md:36, and research/chronology-inputs.toml"
+problem = "The Roman Gradual assigns scriptural texts directly under Dominica quarta Adventus, pp. 34–37. Its Gradual specifies Vulgate Psalm 144:18 and part of 21, its Offertory Luke 1:28 and 42, and the Entrance and Communion use Psalm 18. These fixed alternatives are correctly collated in the research, but the appointment inputs and generated dossiers cover only the Missal and dated Lectionary path. In particular the Gradual psalm, Elizabeth’s separate greeting at the Offertory and the Psalm 18 accompaniment have no row."
+required_result = "Represent the scripture specifically assigned by the Fourth Sunday Gradual under its conditional chant path, naming which elements use each citation and respecting partial verses. Reconcile the numbered inventory, verified owners, query inputs and generated table. Distinguish this book’s fixed Sunday appointments from open local choices, and preserve the absence of evidence about parish performance."
+repair_target = "research"
+
+[[findings]]
+stage = "research-review"
+id = "RES-006"
+severity = "blocking"
+location = "research/interpretations.md:14,32,35; U.S. General Instruction 61–62"
+problem = "The two arguments rely on the congregation singing words assigned to different ministers. On the usual responsorial path, the psalmist sings the oath and the son’s address and the people sing the response. At the Gospel acclamation everyone sings the Alleluia and the choir or cantor sings the verse containing Mary’s answer. Line 35 also implies that Mary’s reply would otherwise be heard at the preparation of gifts. No Missal Offertory is appointed here."
+required_result = "Preserve the interpretive sequence while assigning each text to the correct speaker and point in the rite. For example, the people answer the psalmist’s account of the oath with the refrain. Before the Gospel they sing Alleluia and hear the cantor or choir sing Mary’s assent. At the gifts the optional Gradual chant joins Gabriel’s and Elizabeth’s greetings."
+repair_target = "research"
+
+[[findings]]
+stage = "research-review"
+id = "RES-007"
+severity = "blocking"
+location = "research/scope.md:82, the GIRM II binding in source-bindings.toml, and source-dispositions.toml:74–81"
+problem = "The study assigns General Instruction nos. 48, 51 and 87 to its inspected numbered web extract ending in 15edcf23. I checked its full 17,448 bytes against the registered SHA-256. It contains nos. 61, 62 and 74 and ends in no. 79. Nos. 48, 51 and 87 never appear as retrieved sections. These govern Entrance, sprinkling, and Communion choices central to the branch inventory. The whole U.S. Missal and the live chapter offer independent routes to those sections."
+required_result = "Restrict the numbered-extract claim to the sections the exact bytes contain. Bind the missing numbers to a separately inspected exact witness such as the full national Missal or a fresh complete chapter capture. Correct the scope, binding and disposition together."
+repair_target = "research"
+
+[[findings]]
+stage = "research-review"
+id = "RES-008"
+severity = "blocking"
+location = "research/review-dependencies.toml:37–40; src/sources/inventories/postconciliar-latin-rights-v1.toml:34–47; research/context.md:7"
+problem = "The sealed Latin rights inventory identifies the 2021 decree implementing canon 838, nos. 2 and 3, as its controlling evidence. Neither registered passage nor its work appears in the research seal’s 1,987 files. The calendar paragraph also cites the Dicastery’s Calendarium Romanum index, but the exact registered index is in neither the bindings nor the seal. The U.S. calendar that establishes the occurrence is independently present."
+required_result = "Follow the adopted Latin rights finding to the actual records for both numbered paragraphs and include them in the new research seal. Reconcile the calendar index against actual use: if used, inspect and bind its exact registered delivery; if it supplied no evidence, identify it as a lead or remove the evidentiary citation. Inspect the resulting seal for the records controlling the retained claims."
+repair_target = "research"
+
+[[findings]]
+stage = "research-review"
+id = "RES-009"
+severity = "blocking"
+location = "research/source-bindings.toml:668–673, source-dispositions.toml:1234–1267, and interpretations.md:26"
+problem = "The historical CCEL ANF I binding explicitly claims Against Heresies III.21, III.22.1–4 and V.21.1. Its three dispositions cover III.21.4, III.22.4 and V.21.1 alone. III.22.1–2 supplies the actual argument that Christ takes flesh from Mary, explicitly used in the proposed interpretation. The CCEL text begins this argument at lines 43120ff. The separately deferred New Advent web delivery has a different controller and rights status."
+required_result = "Account under the actual CCEL binding for the additional checked and used native units, in particular III.22.1–2 on Christ’s flesh. Admit or defer each scholarly unit with its natural Scripture extent and concrete reason. If any wider chapter range meant surrounding context only, identify it as such and keep the claim of direct use bounded."
+repair_target = "research"
+
+[[advisories]]
+stage = "research-review"
+id = "RES-010"
+severity = "advisory"
+location = "propers/verified.md:11 and research/context.md:22"
+problem = "The Gospel collation records the variant at v. 28 but leaves the change at v. 26 implicit. The U.S. reading opens with Gabriel being sent, while the biblical chapter and Challoner begin with the sixth month. The Latin Ordo prints a liturgical incipit. The U.S. Gospel does mention Elizabeth’s sixth month later at v. 36, so the event setting remains sound."
+required_result = "Record the national incipit alongside the biblical opening and identify v. 36 as the place where the U.S. congregation hears the sixth-month reference."
