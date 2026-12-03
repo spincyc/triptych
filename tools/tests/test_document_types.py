@@ -2,17 +2,28 @@
 
 from __future__ import annotations
 
+import contextlib
+import importlib.machinery
+import importlib.util
 import shutil
+import subprocess
 import sys
 import tempfile
 import unittest
 from pathlib import Path
 from types import SimpleNamespace
+from unittest import mock
 
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "scripts"))
 
 import _document_types as types  # noqa: E402
+
+LOADER = importlib.machinery.SourceFileLoader("triptych_document_types_tool",
+                                              str(ROOT / "tools/document-types"))
+SPEC = importlib.util.spec_from_loader(LOADER.name, LOADER)
+TOOL = importlib.util.module_from_spec(SPEC)
+SPEC.loader.exec_module(TOOL)
 
 PUBLICATION = """\
 schema_version = 1
@@ -339,6 +350,57 @@ body = [{entry}]
         self.assertEqual(types.opted_in_leaves(self.root), [])
         self.declare()
         self.assertEqual(types.opted_in_leaves(self.root), [self.leaf])
+
+
+class LeafArgumentTests(unittest.TestCase):
+    """--leaf takes the forms an author has at hand; without it, the leaf they stand in."""
+
+    def setUp(self):
+        scratch = ROOT / ".scratch/tests/document-types"
+        scratch.mkdir(parents=True, exist_ok=True)
+        self.temp = tempfile.TemporaryDirectory(dir=scratch)
+        self.addCleanup(self.temp.cleanup)
+        self.root = Path(self.temp.name).resolve()
+        self.leaf = self.root / "src/claude/fixture/leaf"
+        (self.leaf / "sections").mkdir(parents=True)
+        (self.leaf / "publication.toml").write_text(PUBLICATION)
+        patcher = mock.patch.object(TOOL, "ROOT", self.root)
+        patcher.start()
+        self.addCleanup(patcher.stop)
+
+    def test_a_leaf_is_named_by_identity_repository_path_or_directory(self):
+        for value in ("claude/fixture/leaf", "src/claude/fixture/leaf", "src/claude/fixture/leaf/",
+                      str(self.leaf)):
+            with self.subTest(value=value):
+                self.assertEqual(TOOL._leaf(value), self.leaf)
+        with contextlib.chdir(self.leaf):
+            self.assertEqual(TOOL._leaf("."), self.leaf)
+        with contextlib.chdir(self.root / "src/claude"):
+            self.assertEqual(TOOL._leaf("fixture/leaf"), self.leaf)
+        for value, message in (("nope/leaf", "--leaf takes"), ("claude/../leaf", "--leaf takes"),
+                               ("claude/fixture", "claude/fixture: no publication.toml")):
+            with self.subTest(value=value), self.assertRaisesRegex(ValueError, message):
+                TOOL._leaf(value)
+
+    def test_without_a_name_the_working_directory_s_leaf_is_used(self):
+        for inside in (self.leaf, self.leaf / "sections"):
+            with self.subTest(cwd=inside), contextlib.chdir(inside):
+                self.assertEqual(TOOL._leaf_or_here(None), self.leaf)
+        (self.root / "src/common/thing").mkdir(parents=True)
+        (self.root / "src/common/thing/publication.toml").write_text("")
+        for outside in (self.root, self.root / "src", self.root / "src/claude/fixture",
+                        self.root / "src/common/thing"):
+            with (self.subTest(cwd=outside), contextlib.chdir(outside),
+                  self.assertRaisesRegex(ValueError, "run inside a publication leaf")):
+                TOOL._leaf_or_here(None)
+
+    def test_refresh_check_defaults_to_the_leaf_it_is_run_in(self):
+        leaf = ROOT / "src/claude/liturgy/roman-rite/1962/propers/temporal/f02-all-saints"
+        run = subprocess.run([sys.executable, str(ROOT / "tools/document-types"), "refresh", "--check"],
+                             cwd=leaf / "sections", capture_output=True, text=True)
+        self.assertEqual((run.returncode, run.stdout),
+                         (0, "claude/liturgy/roman-rite/1962/propers/temporal/f02-all-saints: current\n"),
+                         run.stderr)
 
 
 class RepositoryTypeTests(unittest.TestCase):
