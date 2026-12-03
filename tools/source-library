@@ -3248,7 +3248,8 @@ def _validate_loci(library: Library) -> None:
             if _is_string(pattern) and _is_string(record.data.get("locus")):
                 try:
                     if re.fullmatch(pattern, record.data["locus"]) is None:
-                        library.error(record.path, f"locus does not match {work.record_id} locus_pattern: {record.data['locus']}")
+                        library.error(record.path, f"locus does not match {work.record_id} locus_pattern: "
+                                                   f"{record.data['locus']} (locus_pattern '{pattern}')")
                 except (re.error, OverflowError, RecursionError):
                     pass
         states = record.data.get("states")
