@@ -245,6 +245,15 @@ boundary.
 > split at the boundary, because splitting would attribute to one chapter words
 > written about another.
 
+When the commentator directly sets two or more separated biblical passages
+beside one another, keep one fragment and record each address. The first
+is `extent`; the others go in `additional_extents` with the same canonical
+coordinates. Name the grounds for each in `basis`. A query in the space
+between two ranges acquires no commentary from the comparison. Augustine's
+*City of God* XVII.9, for example, reaches two parts of Psalm 88 and Nathan's
+promise in 2 Kings 7. His supporting quotation about Saul's persecution
+does not make the chapter a commentary on Acts.
+
 ---
 
 ## 4. Chronological order needs a stated rule, not a sort
@@ -425,6 +434,12 @@ Run `python3 scripts/_catena.py linkage --json` to see each admitted passage’s
 English coverage. An unlinked passage has no checked counterpart in the Catena.
 The link is available from each chapter in which the linked source stands.
 
+When an edition divides the translation between several people and identifies
+who translated a particular book, set `passage_translators` on the fragment
+to those names and cite the division of labor in its basis. Each name must
+already appear in the edition's translator credits. In the Edinburgh 1871
+*City of God*, for example, George Wilson translated Book XVII.
+
 ### The axis the reader chooses along is not the language code
 
 Settled 2026-08-01, on the maintainer's direction that the commentary control
@@ -491,6 +506,12 @@ translation and 9 in Latin translation [verified 2026-08-01].
   Holdings joins cannot fill this field automatically: they can identify a
   constituent of a broader harvested work. The commentary README owns the
   declaration and its duplicate, stale-name and missing-record refusals.
+
+  A held passage can establish commentary on a verse that the harvest never
+  suggested. When its work has no matching harvest group, use
+  `no_harvest_alias` on the edge and record which author and work titles were
+  checked. Where the group exists, use `work_alias`. Both cases require the
+  same eligible author, identified work, lawful text and reviewed extent.
 - **Editing an existing `artifact.toml` cascades a review obligation.** Its
   fingerprint feeds every segment, passage and corpus above it, and 101 tracked
   binding files carry pins. This is deliberate policy, not a bug. New records are
@@ -567,11 +588,12 @@ independently scrollable (`position: sticky`, `max-height: calc(100dvh - 2rem)`,
 `overflow-y: auto`) beside the commentary chain, so `1024×768` and wider
 viewports read Scripture alongside long commentary without losing the passage.
 When a chapter's displayed numbering matches its canonical Vulgate numbering
-directly (single native part, no recast note and no Rule 4 refusal), commented
-verses expose interactive `.verse-trigger` buttons that toggle `#verses=` focus,
-and opening or hovering a commentary fragment highlights and container-scrolls
-its canonical verse span in the Scripture pane without jumping outer page
-scroll. Under recast numbering or a Rule 4 refusal, no canonical verse numbers
+directly (single native part, no recast note and no Rule 4 refusal), each
+commented verse links to the shareable chapter address with that verse selected.
+Activating it moves focus to the matching commentary. The selected verse links
+back to the whole chapter. Opening a fragment highlights its reviewed verse
+ranges and scrolls within the wide Scripture pane. An explicit “See” action
+reopens Scripture and returns keyboard focus to the chosen range on either layout. Under recast numbering or a Rule 4 refusal, no canonical verse numbers
 are stamped onto native text.
 
 Fragment bodies and reviewed snippets render through the shared fail-closed

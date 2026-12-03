@@ -144,7 +144,7 @@ def report(root: Path = _catena.ROOT) -> dict[str, Any]:
             if not isinstance(row.get("passage_id"), str):
                 return False
             return field != "fragments" or (isinstance(row.get("work_id"), str)
-                                             and _catena._extent(row.get("extent")) is not None)
+                                             and bool(_catena.fragment_extents(row)))
         if not isinstance(rows, list) or any(not usable(row) for row in rows):
             errors.append(f"{_catena.EDGES_RELATIVE}: malformed {field} list")
             edges[field] = []
@@ -216,8 +216,7 @@ def report(root: Path = _catena.ROOT) -> dict[str, Any]:
             "scripture_applicability": "direct-commentary" if edge else (
                 review["disposition"] if review else "unestablished"),
             "commentator_scope": decision,
-            "owner_is_container": any(word in str(work.get("work_type", ""))
-                                      for word in ("anthology", "collection")),
+            "owner_is_container": _catena.is_container_work(kinds["work"].get(owner_id) or {}),
             "recorded_states": passage.get("states") or [],
             "explicit_text_characters": len(str(passage.get("text") or "")),
             "controller_id": controller.get("id"), "storage": controller.get("storage"),
@@ -225,7 +224,7 @@ def report(root: Path = _catena.ROOT) -> dict[str, Any]:
             "gates": gates,
         }
         if edge:
-            row["extent"] = edge["extent"]
+            row.update(_catena._extent_fields(_catena.fragment_extents(edge)))
         if review:
             row["review"] = review
         if identifier in parallels:
@@ -235,10 +234,18 @@ def report(root: Path = _catena.ROOT) -> dict[str, Any]:
     # A union of canonical verse addresses, not a count of fragment lengths.
     # Read actual printed verse keys: a maximum verse number is not a census.
     books = []
-    active = [row for row in passages if row["index_state"] == "indexed"]
+    indexed_books = {}
+    for row in passages:
+        if row["index_state"] != "indexed":
+            continue
+        by_book = {}
+        for extent in _catena.fragment_extents(row):
+            by_book.setdefault(extent.token, []).append(extent)
+        for token, extents in by_book.items():
+            indexed_books.setdefault(token, []).append((row, extents))
     for book in _catena.canon(root):
         token = book["token"]
-        selected = [row for row in active if row["extent"]["token"] == token]
+        selected = indexed_books.get(token, [])
         chapter_rows = []
         for chapter in range(1, book["last_chapter"] + 1):
             path = root / _catena.BIBLES_RELATIVE / _catena.CANONICAL_BIBLE / "chapters" / token / f"{chapter}.json"
@@ -247,14 +254,14 @@ def report(root: Path = _catena.ROOT) -> dict[str, Any]:
             except (OSError, ValueError, KeyError) as error:
                 errors.append(f"{path.relative_to(root)}: cannot enumerate verses ({type(error).__name__})")
                 verses = []
-            touched = [row for row in selected if row["extent"]["first_chapter"] <= chapter <= row["extent"]["last_chapter"]]
+            touched = [extents for _, extents in selected if any(e.touches(chapter) for e in extents)]
+            spans = [e for extents in touched for e in extents if e.touches(chapter)]
             covered = [verse for verse in verses if any(
-                (r["extent"]["first_chapter"], r["extent"]["first_verse"]) <= (chapter, verse) <=
-                (r["extent"]["last_chapter"], r["extent"]["last_verse"]) for r in touched)]
+                e.start <= (chapter, verse) <= e.end for e in spans)]
             chapter_rows.append({"chapter": chapter, "verses": len(verses),
                                  "verses_with_fragments": len(covered), "fragments": len(touched)})
         books.append({"token": token, "name": book["name"], "fragments": len(selected),
-                      "languages": dict(sorted(Counter(row["language"] for row in selected).items())),
+                      "languages": dict(sorted(Counter(row["language"] for row, _ in selected).items())),
                       "chapters": chapter_rows})
     totals = {
         "manifests": len(manifests),

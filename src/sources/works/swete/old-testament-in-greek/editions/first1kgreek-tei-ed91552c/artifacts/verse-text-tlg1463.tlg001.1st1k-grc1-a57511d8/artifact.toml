@@ -1,0 +1,20 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.swete.old-testament-in-greek.first1kgreek-tei-ed91552c.verse-text-tlg1463.tlg001.1st1k-grc1-a57511d8"
+edition_id = "edition.swete.old-testament-in-greek.first1kgreek-tei-ed91552c"
+artifact_type = "normalized-text"
+media_type = "text/tab-separated-values; charset=utf-8"
+rights_status = "licensed"
+rights_jurisdiction = "International"
+license = "CC-BY-SA-4.0"
+rights_basis = "Henry Barclay Swete (editor), Cambridge University Press, vol. 3 (1905). Digital Divide Data corrected and encoded the text for the First Thousand Years of Greek project. The individual TEI names Harvard College Library as digital publisher and expressly licenses redistribution under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Retain the edition header for contributors and bibliographic credits. Triptych’s adaptation is distributed under the same licence."
+derived_from = "artifact.swete.old-testament-in-greek.first1kgreek-tei-ed91552c.tei-tlg1463.tlg001.1st1k-grc1-97ef4242"
+transformation = "Visit the TEI edition div in document order. Preserve each chapter and verse n value verbatim, including strings and suffixes. Emit a stable 1-based ordinal, chapter, verse and text with a TSV header and LF endings. A blank address field has no corresponding printed TEI division. Keep text-bearing unnumbered headings and body blocks in order. Exclude editorial marginalia, footnotes and page/line milestone labels; the source XML retains all. Space adjacent verse-internal block elements and ordinary line breaks, collapse Unicode whitespace, retain textual deletions and printed editorial signs, and render an encoded gap as […]. Nested verse divs are emitted separately. Retain the digital word forms and their Unicode normalization. The last five verses of Enoch follow their own explicit Cap. incert. rubric."
+indexable = true
+notes = "Complete body in document order, including textual headings, prologues and other unnumbered blocks. Explicitly empty TEI verse markers retain their addresses with an empty text field. Use the local ordinal to distinguish multiple unnumbered blocks. No cross-edition verse assignments were made. Swete’s terminal marginal Cap. incert. identifies verses 1–5 as a separately transmitted fragment of uncertain chapter. Although the TEI nests it inside chapter 89, this table keeps the rubric as its own native address. The page-bottom parallel witnesses and apparatus are separately registered as Enoch page notes. The upstream transcription at times interleaves two column readings."
+storage = "tracked"
+retrieved = "2026-12-01"
+sha256 = "a57511d84d1ce359c1b7f7e4141092d17a62722dbff8475683e5ea63875b950c"
+byte_size = 71238
+path = "src/sources/works/swete/old-testament-in-greek/editions/first1kgreek-tei-ed91552c/artifacts/verse-text-tlg1463.tlg001.1st1k-grc1-a57511d8/tlg1463.tlg001.1st1K-grc1.tsv"
+encoding = "utf-8"

@@ -299,15 +299,16 @@ def _held(root: Path) -> tuple[
     counts: dict[tuple[str, str], int] = {}
     aliases: dict[str, set[tuple[str, str]]] = {}
     for fragment in _catena.load_edges(root).get("fragments") or ():
-        extent = _catena._extent(fragment.get("extent"))
-        if extent is None:
+        extents = _catena.fragment_extents(fragment)
+        if not extents:
             continue
         work_id = str(fragment.get("work_id") or "")
-        key = (work_id, extent.token)
-        chapters.setdefault(key, set()).update(
-            range(extent.first_chapter, extent.last_chapter + 1)
-        )
-        counts[key] = counts.get(key, 0) + 1
+        for extent in extents:
+            chapters.setdefault((work_id, extent.token), set()).update(
+                range(extent.first_chapter, extent.last_chapter + 1))
+        for token in {extent.token for extent in extents}:
+            key = (work_id, token)
+            counts[key] = counts.get(key, 0) + 1
         alias = fragment.get("work_alias")
         if isinstance(alias, dict):
             aliases.setdefault(work_id, set()).add(
@@ -320,17 +321,13 @@ def _held_reach(root: Path) -> dict[tuple[str, str], tuple[tuple[int, int], tupl
     """The first and last canonical point a work's held fragments reach, per book."""
     reach: dict[tuple[str, str], tuple[tuple[int, int], tuple[int, int]]] = {}
     for fragment in _catena.load_edges(root).get("fragments") or ():
-        extent = _catena._extent(fragment.get("extent"))
-        if extent is None:
-            continue
-        key = (str(fragment.get("work_id") or ""), extent.token)
-        first = (extent.first_chapter, extent.first_verse)
-        last = (extent.last_chapter, extent.last_verse)
-        if key in reach:
-            held_first, held_last = reach[key]
-            reach[key] = (min(held_first, first), max(held_last, last))
-        else:
-            reach[key] = (first, last)
+        for extent in _catena.fragment_extents(fragment):
+            key = (str(fragment.get("work_id") or ""), extent.token)
+            if key in reach:
+                held_first, held_last = reach[key]
+                reach[key] = (min(held_first, extent.start), max(held_last, extent.end))
+            else:
+                reach[key] = (extent.start, extent.end)
     return reach
 
 

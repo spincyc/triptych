@@ -1771,7 +1771,7 @@ class HeldFragments:
             )
         self.numbering = _coerce_str(data.get("numbering"))
         names = {book["token"]: name for name, book in self.books.books.items()}
-        self.rows: list[tuple[_containment.Span, dict[str, Any]]] = []
+        self.rows: list[tuple[list[_containment.Span], dict[str, Any]]] = []
         for fragment in data.get("fragments") or []:
             if not isinstance(fragment, dict):
                 continue
@@ -1779,27 +1779,22 @@ class HeldFragments:
                 continue
             # `catena check` refuses a malformed extent; one that reaches here
             # anyway is left out rather than guessed at.
-            extent = _catena._extent(fragment.get("extent"))
-            if extent is None or extent.token not in names:
+            extents = _catena.fragment_extents(fragment)
+            if not extents or any(extent.token not in names for extent in extents):
                 continue
-            book = names[extent.token]
-            first = _containment.Point(extent.first_chapter, extent.first_verse)
-            last = _containment.Point(extent.last_chapter, extent.last_verse)
-            record = {
-                "book": book,
-                "ranges": [{"begin": first._asdict(), "end": last._asdict()}],
-            }
-            self.rows.append(
-                (
-                    _containment.Span(book, first, last),
-                    {
-                        "passage_id": _coerce_str(fragment.get("passage_id")),
-                        "work_id": _coerce_str(fragment.get("work_id")),
-                        "extent": _normalize_ref_from_record(record),
-                        "numbering": _coerce_str(fragment.get("numbering")) or self.numbering,
-                    },
-                )
-            )
+            spans, labels = [], []
+            for extent in extents:
+                book = names[extent.token]
+                first, last = _containment.Point(*extent.start), _containment.Point(*extent.end)
+                spans.append(_containment.Span(book, first, last))
+                labels.append(_normalize_ref_from_record({
+                    "book": book, "ranges": [{"begin": first._asdict(), "end": last._asdict()}]}))
+            self.rows.append((spans, {
+                "passage_id": _coerce_str(fragment.get("passage_id")),
+                "work_id": _coerce_str(fragment.get("work_id")),
+                "extent": "; ".join(labels),
+                "numbering": _coerce_str(fragment.get("numbering")) or self.numbering,
+            }))
 
     def overlapping(self, record: dict[str, Any], cited_in: str) -> list[dict[str, Any]]:
         """The fragments whose extent shares a verse with `record`, in extent order.
@@ -1811,7 +1806,7 @@ class HeldFragments:
         """
         asked: dict[str, list[_containment.Span]] = {}
         found: list[tuple[_containment.Span, dict[str, Any]]] = []
-        for span, row in self.rows:
+        for spans, row in self.rows:
             system = row["numbering"]
             if system not in asked:
                 try:
@@ -1824,9 +1819,12 @@ class HeldFragments:
                     )
                 except NumberingError:
                     asked[system] = []
-            reach = self.books.coverage([span], asked[system])
+            reach = self.books.coverage(spans, asked[system])
             if reach in FRAGMENT_REACH:
-                found.append((span, {**row, "matched": "verses", "passage": reach}))
+                first_match = min(span for span in spans if any(
+                    span.book == query.book and span.begin <= query.end and query.begin <= span.end
+                    for query in asked[system]))
+                found.append((first_match, {**row, "matched": "verses", "passage": reach}))
         found.sort(key=lambda item: (item[0].begin, item[0].end, item[1]["passage_id"]))
         return [row for _, row in found]
 

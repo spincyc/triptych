@@ -68,6 +68,14 @@ class SnippetTests(CatenaFixture):
                 self.assertIn("beyond its parent", " ".join(self.review()[1]))
                 self.snippet["extent"][field] = previous
 
+    def test_snippet_must_fit_one_of_the_separately_reviewed_loci(self):
+        self.edges["fragments"][0]["additional_extents"] = [dict(
+            token="Gen", first_chapter=1, first_verse=9, last_chapter=1, last_verse=11)]
+        self.snippet["extent"].update(first_verse=9, last_verse=10)
+        self.assertEqual(self.review()[1], [])
+        self.snippet["extent"]["first_verse"] = 4
+        self.assertIn("beyond its parent", " ".join(self.review()[1]))
+
     def test_offsets_ids_order_and_basis_fail_closed(self):
         cases = [{"start": True}, {"end": len(self.text)+1}, {"start": 1},
                  {"id": "../escape"}, {"basis": ""}, {"extent": {}}]
@@ -107,7 +115,7 @@ class SnippetTests(CatenaFixture):
         passage = {"edition_id": "edition.constituent", "segment_id": "segment.constituent",
                    "artifact_sha256": "a" * 64, "physical_line_ranges": [[20, 30]],
                    "artifact_page_ranges": [[4, 6]]}
-        record = snippets.source_record(passage, {"id": "artifact.anthology"})
+        record = snippets.source_record(passage, {"id": "artifact.anthology"}, passage["edition_id"])
         self.assertEqual(record["artifact_id"], "artifact.anthology")
         self.assertEqual(record["edition_id"], "edition.constituent")
         self.assertEqual(record["segment_id"], "segment.constituent")
@@ -134,6 +142,10 @@ class SnippetTests(CatenaFixture):
         )
         report = snippets.audit(self.root)
         self.assertEqual(report["errors"], [])
+        expected = "edition.augustine.de-civitate-dei.dods-1871"
+        self.assertEqual(report["fragments"][0]["source_record"]["edition_id"], expected)
+        projected, = _catena.fragments_for_book(self.root, "Gen")
+        self.assertEqual(projected["source_record"]["edition_id"], expected)
         self.assertEqual(report["fragments"][0]["language"], "en")
         self.assertEqual(report["fragments"][0]["english_coverage"], "english-text")
 

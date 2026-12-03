@@ -1285,13 +1285,14 @@ id = "work.nicene-and-post-nicene-fathers.series-2-volume-12"
 manifest_sha256 = "1013aa0b59c57a8d1094e0ef826bdeff501d894fc2380cdde2f93aaf5556b1ca"
 status = "partial"
 basis = "Description: 'Charles Lett Feltoe's translation of the letters and sermons of Leo the Great together with works of Gregory the Great'. edition.gregory-the-great.regula-pastoralis.english-npnf2-12-new-advent-web-2026-09-05 cites this volume."
-unresolved = "Which of Leo's sermons and letters the volume prints is not stated; Gregory's works beyond the Regula pastoralis are not named."
+unresolved = "The full list of letters and sermons has not been compared with the Latin collections. Gregory's works beyond the Regula pastoralis are not named."
 
 [[containers.constituents]]
 author = "Leo the Great"
 title = "Sermones"
-extent_unresolved = "The description says 'the letters and sermons of Leo the Great' without saying whether the volume prints all of them or a selection."
-basis = "Description; edition notes: 'Feltoe numbers Leo's sermons and their internal sections'. Sermons XXI (On the Feast of the Nativity, I) and LIV (On the Passion, III) are read on printed pages 128-129 and 166 (PDF 186-187, 236), passages leo-sermo-21.1-3 and leo-sermo-54.4-wondrous-exchange."
+work_id = "work.leo-the-great.sermones"
+locator = "Selected sermons, including XIX.1 (p. 127), XXI.1–3 (pp. 128–129) and LIV.4 (p. 166)"
+basis = "Feltoe’s translation identifies the numbered sermons and sections on the printed pages. The retained CCEL text goes from Sermon III to IX at lines 12349–12510 and from XVII to XIX at lines 13233–13361."
 
 [[containers.constituents]]
 author = "Leo the Great"
@@ -65883,6 +65884,7 @@ unresolved = "The Ballerini general preface, Quesnel's prefaces, the Life by Ana
 [[containers.constituents]]
 author = "Leo the Great"
 title = "Sermones"
+work_id = "work.leo-the-great.sermones"
 whole = true
 locator = "Sermones in praecipuis anni festivitatibus, from col. 117; the nine De jejunio decimi mensis (Ballerini XII-XX) near their head: XII.4 cols. 171-172, XIII cols. 172-173, XIX cols. 185-186 (artifact PDF page p carries cols. 2p-13 and 2p-12)"
 basis = "Elenchus (col. 117); passages leo-sermo-12.4, -13 (two), -19.1, -19.2 read on PDF pages 92, 93 and 99."
@@ -66097,15 +66099,29 @@ unresolved = "Other constituent readings have not been systematically identified
 author = "Ambrose of Milan"
 title = "Expositio Evangelii secundum Lucam"
 work_id = "work.ambrose.expositio-evangelii-secundum-lucam"
-locator = "Winter pp. 252–253; Ember Friday, first lesson"
-basis = "The heading identifies Ambrose on Luke; the complete English selection corresponds to II.19."
+locator = "Winter p. 249 (Ember Wednesday, lesson I) and pp. 252–253 (Ember Friday, lesson I)"
+basis = "The readings correspond to Ambrose on Luke II.1 and II.19 respectively. The Wednesday selection opens with Mary’s betrothal."
 
 [[containers.constituents]]
 author = "Gregory the Great"
 title = "Homiliae in Evangelia"
 work_id = "work.gregory-the-great.homiliae-in-evangelia"
-locator = "Winter pp. 216–217, 276; First Sunday of Advent, lessons VII–IX, and Christmas, lesson VII"
-basis = "The headings identify Gregory’s Gospel homilies I and VIII."
+locator = "Winter pp. 216–217 (Advent I, lessons VII–IX), 241 (Advent III, lesson VII), 254 (Ember Saturday, lesson I), 259 (Advent IV, lesson VII) and 276 (Christmas, lesson VII)"
+basis = "The lessons translate selections from Gregory’s Gospel homilies I, VII.1, XX.1, XX.7 and VIII respectively."
+
+[[containers.constituents]]
+author = "Jerome"
+title = "Commentariorum in Isaiam libri XVIII"
+work_id = "work.jerome.commentarii-in-isaiam"
+locator = "Winter p. 228, Second Sunday of Advent, lesson V, lines 3–5 of the checked lesson"
+basis = "The lesson renders book IV on Isaiah 11:1. Jerome identifies the rod with Mary and the flower with Christ."
+
+[[containers.constituents]]
+author = "Leo the Great"
+title = "Sermones"
+work_id = "work.leo-the-great.sermones"
+locator = "Winter p. 215, First Sunday of Advent, lesson IV, lines 3–6 of the checked lesson"
+basis = "The lesson renders the first two sentences of XIX.1 through vicinus (PL 54, cols. 185–186). The 1879 Winter edition prints the same selection at p. 181."
 
 [[containers.constituents]]
 author = "Peter Chrysologus"

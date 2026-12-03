@@ -365,6 +365,7 @@ class CatenaExcerptReadingTests(unittest.IsolatedAsyncioTestCase):
         frag_b = self.fragment(ident="passage.b", author="Author Two", date=420,
                                extent="Philippians 1:1-3",
                                span={"start": 1, "end": 3, "crossesBefore": False, "crossesAfter": False})
+        frag_b["chapter_spans"] = [frag_b["span"], {"start": 18, "end": 20}]
         absences = {
             "summary": "1 work standing here has no English this project may publish",
             "rows": [{"author": "Ambrose", "work": "Hexameron", "finding": "in-copyright",
@@ -431,6 +432,9 @@ class CatenaExcerptReadingTests(unittest.IsolatedAsyncioTestCase):
                 # Structured Catena Aurea lemma/speaker/transition/notes render inside docked reader.
                 owner.open_reading(1, frag_b, structured_body)
                 await pilot.pause()
+                subtitle = str(owner.query_one("#catena-scripture").border_subtitle)
+                self.assertIn("v. 1–3", subtitle)
+                self.assertIn("v. 18–20", subtitle)
                 self.assertIn("Ver. 1: Gospel lemma.", owner._reader_text)
                 self.assertIn("Bede:", owner._reader_text)
                 self.assertIn("[ed. note: cf. Jerome]", owner._reader_text)
