@@ -33,7 +33,14 @@ KINDS = ("work", "edition", "artifact", "segment", "passage")
 def inventory(root: Path) -> tuple[list[dict], dict[str, dict], list[str]]:
     """Retain one row per physical manifest even when its identity is unusable."""
     rows, records, errors = [], {}, []
-    for path in sorted((root / "src/sources/works").rglob("*.toml")):
+    works = root / "src/sources/works"
+    for path in sorted(works.rglob("*.toml")):
+        parts = path.relative_to(works).parts
+        # As in source-library, each artifact directory has one manifest. Its
+        # payload can itself be TOML, e.g. a bilingual paragraph concordance.
+        if (len(parts) >= 7 and parts[2] == "editions" and parts[4] == "artifacts"
+                and parts[6:] != ("artifact.toml",)):
+            continue
         relative = path.relative_to(root).as_posix()
         row: dict[str, Any] = {"path": relative}
         rows.append(row)

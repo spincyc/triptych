@@ -43,6 +43,16 @@ class HeldCorpusAuditTests(unittest.TestCase):
         path.write_text(f'id = "{name}"\nrecord_type = "{kind}"\n{body}')
         return path
 
+    def test_artifact_toml_can_be_source_data(self):
+        directory = self.root / "src/sources/works/test/work/editions/latin/artifacts/concordance"
+        directory.mkdir(parents=True)
+        (directory / "artifact.toml").write_text('id = "a"\nrecord_type = "artifact"\n')
+        (directory / "concordance.toml").write_text('[[correspondences]]\nlatin_chapter = "1"\n')
+        rows, records, errors = audit.inventory(self.root)
+        self.assertEqual(errors, [])
+        self.assertEqual(list(records), ["a"])
+        self.assertEqual(len(rows), 1)
+
     def test_inventory_keeps_malformed_and_duplicate_manifests(self):
         self.manifest("w", "work")
         duplicate = self.manifest("dup", "work")
