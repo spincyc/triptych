@@ -108,6 +108,118 @@ release-verified bytes. The independent corpus-index check passed across
 structure files and 5,548 paragraph files were current. The release-binding
 check reported zero stale bindings.
 
+## Claude *That Great and Terrible Commerce* and Feast of the Immaculate Conception, 2026-11-30
+
+<!-- promised-deliverable: claude-commerce-and-immaculate-conception-2026-11-30 -->
+
+**Complete on `feature/triptych/docs`; not pushed.** On 2026-11-30 the
+maintainer asked Claude for a full treatment of *That Great and Terrible
+Commerce* and for a document on the coming feast of the Immaculate Conception
+(Tuesday, 8 December 2026), with subagents permitted, and chose both the 1962
+proper study and a Marian monograph for the feast. Three independent Claude
+publications follow. None is a companion to or a derivative of the Gemini
+leaves with the same subjects, which every worker brief closes, or of the
+ChatGPT articles *That Great and Terrible Commerce* and *The Immaculate
+Conception in Advent*, which reached `main` during the work:
+
+1. `articles/faith/that-great-and-terrible-commerce`: a faith article on the
+   sacred exchange (*admirabile commercium*) under the articles profile.
+2. `theology/mariology/immaculate-conception`: a monograph on the dogma,
+   history, liturgy and devotion of the feast under the mariology profile.
+   It must not restate the Immaculate Conception chapter of the Claude
+   *Four Marian Dogmas* reference.
+3. `liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception`: the
+   1962 three-document proper study through `proper-study` v20, authorized in
+   the production plan for Claude alone.
+
+The article and the monograph were each drafted in a separate worktree lane
+and went through four blind cold reviews, each followed by a remediation. The
+fourth review passed both. Each leaf's `research/cold-review.md` holds the
+four reviews and their remediations; `research/source-audit.md` holds the
+witnesses.
+
+| Review | Commerce | Monograph |
+| --- | --- | --- |
+| 1 | 3 blocking, 23 revise | 9 blocking of 35 |
+| 2 | 1 blocking (CR2-001, the ICEL antiphon reached through CCC 526), 13 revise; 1 earlier item not verified | 4 blocking of 25; 4 earlier items not verified |
+| 3 | 1 blocking (CR3-001, the *Suscipe* endnote), 7 revise | 2 blocking (CR3-001, Peter Damian; CR3-002, *Venite et videte*), 5 revise |
+| 4 | PASS; 3 revise items, repaired | PASS; 2 revise items, repaired |
+
+- Commerce: draft `5c6ee331b5`; reviews `7399ab82de`, `242659c0b5`,
+  `6dfe828430`, `db4d21fb1b`; remediations `4314d137ce`, `d27ab0ee47`,
+  `611e4555b4`, `9fab1bf045`; merged `d72dfa9611`. It has 67 source bindings
+  and 21 printed pages.
+- Monograph: draft `404b0827b1`; reviews `7c145117e5`, `acedd4ff44`,
+  `80f11b560d`, `4a41b57512`; remediations `29b85a1514`, `810b9e28c9`,
+  `490941c4f8`, `51a16acda6`; merged `f319db8655`. It has 59 source bindings
+  and 24 printed pages, and registers the 1969 *Calendarium Romanum*. Two
+  sets of witnesses remain unregistered:
+  - PG 96, 97 and 100, Rhalles-Potles and Mazzocchi were read from page
+    images, but none is a source record yet; they need containment entries.
+  - Thurston and Slater's 1904 Eadmer edition was not obtained.
+
+  The leaf's `research/source-audit.md` says so.
+
+F03 run `fd80daa91a9048d8` (`proper-study` v20) was seeded at the
+authorization commit `cc06de1d42`. It reached ACCEPTED with 47 packets, 47
+results and 26 interventions, and no escalations. It went through eight
+cycles: seven content defects found by cold reviews, and one projection
+failure the driver caused. The web review passed on its first try. Its
+commits:
+- sources, `5d4ff8dc68`;
+- the leaf, `8320761bdf`;
+- the web receipt, `01498970de`;
+- installation, `d3bc029b2c`;
+- the archive, `a7ee464181`.
+
+Printed, the study runs 29 pages, the concise study 12 and the homily 4.
+HOM-008 is the first revision to make: both studies give Ambrose's
+*mirabatur* as the reason Mary was troubled, though the homily is right. The
+driver's account, with the revision order and the defects left for other
+owners, is
+[CYCLES.md](workflows/reviews/claude-1962-f03-production-2026-11-30/CYCLES.md).
+
+`origin/main` had moved by forty-three commits, so it was merged
+(`7fa67f8100`). The merge took these resolutions:
+- the work register, deliverable ledger and production plan kept both sides;
+- the *Commerce* row of `library/faith.md` took main's ChatGPT cell with this
+  branch's Claude cell;
+- `fragment-loci.yaml` took main's file plus this branch's seven edges;
+- the derived values took main's and were recomputed.
+
+These were then refreshed over the merged tree:
+- the release records, the Claude classification review and inventory
+  (75 publications) and the source-family ledger's catalog pin
+  (`ec667bf00f`);
+- browser products, 13 products and 31,631 files (`808dd016d6`);
+- release bindings, 244 changes (`38f6404377`). Each of the 242 bindings was
+  traced first: 181 are paths this branch changes, and 61 are unchanged
+  records the new publications cite.
+- the corpus and reader indexes (`57bcfbeb24`), the fixed point.
+
+At `57bcfbeb24` these gates pass:
+- `make check-sources`, `check-document-schemas` (278 documents, 382 outputs,
+  0 errors), `check-web-editions`, `public-site` and
+  `check-release-bindings` (0 stale);
+- `tools/tpt public-alpha verify --deployment-target github-pages`;
+- native print of all five editions (90 pages).
+
+Since then `origin/main` has gained ten commits: the Gemini postconciliar
+Second Sunday of Advent production and its refreshes. None touches these
+leaves. They are to be merged, and the derived records refreshed again,
+when publication is requested.
+
+The lanes left these tooling notes for their owners:
+- `document-types --check` should default to the leaf;
+- `document-schema` should accept a `--leaf` alias;
+- `bindings-valid` should print the `locus_pattern`;
+- the guidance should say that an eligible web-edition record must not carry
+  `basis`;
+- `native-print-compile prepare` should name a missing release record.
+
+Publication to `main` has not been requested; the work stays on the
+workspace branch until it is.
+
 ## GPT Third Sunday of Advent in the 1962 Missal, 13 December 2026
 
 <!-- promised-deliverable: gpt-1962-advent-3-2026-12-13 -->

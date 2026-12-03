@@ -1,0 +1,415 @@
+{
+  "disposition": "CHANGES_REQUIRED",
+  "findings": [
+    {
+      "id": "SYN-001",
+      "location": "sections/concise/04-themes.tex line 73 (The Propers: Themes and Movement, Lesson paragraph): 'None of the Fathers reads the passage as Mary's words.'",
+      "problem": "Compression has turned a bounded negative into a universal one. The expansive study scopes the claim to the two Fathers who expound the verses (sections/30-wisdoms-dwelling-prepared.tex lines 54-55: 'Neither Father reads the verses as Mary's own words'), and its apparatus scopes it to the four cited (sections/90-apparatus.tex line 81: 'none of them reads the Lesson of Mary'). The research cannot support more. research/scope.md section 8 (lines 1412 and 1441) says the Prov 8:22-35 hits in the NPNF/ANF English were classified at the hit and not read ('none reads it of Mary at the hit'). Section 13 says the search did not reach the Greek or Syriac originals, the Eastern homilists, or the PL and PG volumes. The concise apparatus keeps the scope (sections/concise/90-apparatus.tex lines 52-55), but the body sentence claims all the Fathers, and the concise drops the expansive apparatus's warning that its negatives reach only the volumes searched (sections/90-apparatus.tex lines 87-93). The profile forbids claiming to have found every witness.",
+      "repair_target": "synthesis",
+      "required_result": "Limit the sentence to the Fathers the study cites, or delete it; the concise apparatus already states the scoped negative. For example: 'Athanasius and Ambrose, who expound these verses, read them of the Son, not of Mary.' Or: 'None of the Fathers cited here reads the passage as Mary's words.' If an unscoped negative about the Fathers is kept anywhere in the concise study, add the expansive apparatus's bound to the concise Reception paragraph: the negatives reach only the English volumes searched.",
+      "severity": "blocking"
+    },
+    {
+      "id": "SYN-002",
+      "location": "sections/concise/10-commentary.tex: (1) lines 364-371; (2) lines 374-377; (3) lines 382-384; (4) lines 390-391; (5) lines 136-141; (6) lines 154-157. The material repeated is in sections/concise/04-themes.tex and 10-commentary.tex as given in the problem.",
+      "problem": "The fragment asks whether the commentary explains and compares reasoning beyond the thematic opening rather than repeating it, and lists restatement as a defect. In these places the commentary retells what pages 3-4 (or its own earlier paragraphs) have just told the reader before it makes its point. (1) The opening paragraph of 'What the prayers ask for those who pray' restates the Collect's nos quoque and 'clean', the Secret's sicut ... ita and 'every taint', and the Postcommunion's 'wounds of that sin', all given at 04-themes lines 56-57, 112-115 and 137-139. It opens and closes on announcing sentences: 'The feast's three orations ask something for the people as well as saying something of Mary'; 'Each interpretation reads these petitions from its own question.' (2) Lines 374-377 quote again the feria Collect's 'with purified minds' and the feria Secret's 'where no support of merits is at hand' (04-themes lines 60-61 and 117-119). (3) Lines 382-384 quote again Wisdom's summons, 'Blessed is the man that heareth me, and that watcheth daily at my gates' (04-themes lines 67-69). (4) Lines 390-391, 'For Ambrose she is beautiful in the newly baptized, whose guilt has been washed away,' is the fourth statement of this point (04-themes lines 97-99; commentary lines 268 and 283). (5) Lines 136-141 retell three points before the paragraph's own point at lines 141-144: the Secret's prevenient grace that kept her free from every taint, the Postcommunion's verb and the singularity of the privilege, and the Alleluia's origin\u00e1lis naming the stain. The themes pages give all three (04-themes lines 112-115, 137-140, 93-96). (6) Lines 154-157 repeat 04-themes lines 71-73 almost word for word: Athanasius met verse 22 in the Greek Bible, and the Arians cited it to make the Son a creature. The pattern recurs within 'What the prayers ask' and across the commentary, so it is blocking. It costs about a third of a page in a document already at the top of its 10-12 page range, and in the petitions subsection it puts a recap in front of the new matter, the three interpretations' different readings of the petitions.",
+      "repair_target": "synthesis",
+      "required_result": "State each fact or quotation from the themes pages once, there. In the commentary, refer to it only as far as the argument needs, and spend the words on the reasoning the themes pages do not give. Rewrites: (a) Lines 364-371: replace the paragraph with 'Each interpretation hears the feast's three petitions, and the feria's after them, in its own way.' Or delete it and begin the subsection 'In the first, those who pray can come clean only by being cleansed by the death that preserved her.' (b) Lines 154-157: begin the paragraph 'To the Arians, who cited verse 22, \"The Lord created me,\" to prove the Son a creature, St Athanasius answers that a proverb speaks \"not `plainly,' but latent,\" ...' and drop the repeated account of the Greek Bible. (c) Lines 380-387: 'In the second, the feast's Collect says that God prepared, pr\u00e6par\u00e1sti, a dwelling for his Son, and the feria's Collect asks that we may prepare, pr\u00e6par\u00e1ndas, his ways; asking help where they have no merits and to be taught to love heavenly things, those who pray are the hearers Wisdom calls to watch at her gates.' (d) Lines 390-391: cut the Ambrose clause, since line 283 has just made the point, and begin with Cyril. (e) Lines 136-141: 'With the Secret's prevenient grace and the Postcommunion's singul\u00e1riter, the Mass itself states the whole of the Collect's claim.' Then go straight to 'Ambrose and Augustine support only the first part ...'. Keep every attribution exactly as the expansive study has it.",
+      "severity": "blocking"
+    },
+    {
+      "id": "SYN-003",
+      "location": "sections/concise/10-commentary.tex lines 303-305 (end of 'The bride clothed and the bride all fair')",
+      "problem": "The second interpretation's reading of both bridal chants comes as a bare conclusion in one sentence, after the subsection has given each of the other readings its Father or its reason: 'In the second interpretation the bride's beauty belongs to a house made fit for its Dweller: the Alleluia's \"all fair\" praises that house, and the Introit's bride adorned with her jewels is the same house adorned.' The expansive study (sections/30-wisdoms-dwelling-prepared.tex lines 132-137) gives the ground: the preparing was the work of the grace the Secret names, which kept her free from every taint. The opening words 'In the second interpretation' keep the claim the interpretation's own, so nothing is upgraded. But it reads as a verdict set beside the others, not as a reading with a reason, and it is the only one in the subsection.",
+      "required_result": "Give the ground in a clause. For example: 'In the second interpretation the bride's beauty is the work of the grace the Secret names, which made the house fit for its Dweller: the Alleluia's \"all fair\" praises that house, and the Introit's bride adorned with her jewels is the same house adorned.' Otherwise, cut the sentence and leave the second interpretation's use of the chants to 'The four senses compared'.",
+      "severity": "advisory"
+    },
+    {
+      "id": "SYN-004",
+      "location": "sections/concise/90-apparatus.tex lines 65-67 (Chronology), with sections/concise/01-inventory.tex (Communion row) and the generated Scriptural Date and Location page",
+      "problem": "The inventory gives the Communion as 'Ps 86:3 (87:3); Lk 1:49', but page 2 has no Communion row. The expansive apparatus tells the reader why (sections/90-apparatus.tex lines 101-103: 'The Communion cites no Scripture in the Missal and has no entry there'). The concise Chronology paragraph drops that sentence, so a reader of the concise study who looks up the Communion on page 2 finds neither a row nor a reason.",
+      "required_result": "Add the expansive study's sentence to the concise Chronology paragraph. For example: 'The Communion, which the Missal prints without a citation, has no entry there.'",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 0,
+  "observations": [
+    {
+      "location": "generated/scriptural-date-location-page.tex (concise page 2), lookup for the Gospel Lk 1:26-28 and the Communion",
+      "note": "Lookup made. The Introit's Is 61:10 resolves: Isaias, Judah and Jerusalem, B.C. 740-701, with composition after the exile. For the Gospel of 8 December 2026 (Lk 1:26-28), the Context cell reads only 'Narrated event', with no event named and no place (no Annunciation, no Nazareth), and the Date is 'Date unresolved'; only the composition of Luke is dated (disputed, c. A.D. 70). The Offertory's Lk 1:28 likewise has composition only. The Communion (Ps 86:3; Lk 1:49) has no row. These are shared chronology and projection gaps, already reported in research/scope.md section 12 item 5, not synthesis defects; SYN-004 asks only that the concise apparatus explain the Communion's absence."
+    },
+    {
+      "location": "sections/concise/10-commentary.tex lines 303-305, with sections/30-wisdoms-dwelling-prepared.tex lines 134-137 and standing advisory STU-020",
+      "note": "The concise study drops the expansive's 'may be heard' and 'can be heard the same way'. This follows the rewrite STU-020 proposed for the expansive passage. 'In the second interpretation' keeps the claim the interpretation's own, so I did not raise the dropped hedge as an upgrade of evidence. Only the missing ground is raised, under SYN-003."
+    },
+    {
+      "location": "sections/concise/04-themes.tex lines 70 and 97",
+      "note": "'The Fathers heard Wisdom as the Son of God' and 'The Fathers read the bride all fair as the Church' are general statements the expansive study itself makes (sections/00-opening.tex lines 63-64; sections/40-all-fair-bride-and-city.tex line 8), and research/scope.md section 8 supports them for the volumes searched. They are not new claims. Only the negative at line 73 goes beyond the record (SYN-001)."
+    }
+  ],
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "roman-1962",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "commemoration-collect",
+            "lesson",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "commemoration-secret",
+            "preface",
+            "communion",
+            "postcommunion",
+            "commemoration-postcommunion"
+          ],
+          "key": "concise-inventory",
+          "kind": "front-matter",
+          "path": "sections/concise/01-inventory.tex",
+          "references": [
+            "propers/verified.md"
+          ]
+        },
+        {
+          "depends_on": [
+            "concise-inventory"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "commemoration-collect",
+            "lesson",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "commemoration-secret",
+            "preface",
+            "communion",
+            "postcommunion",
+            "commemoration-postcommunion"
+          ],
+          "key": "concise-overview",
+          "kind": "front-matter",
+          "path": "sections/concise/02-overview.tex",
+          "references": [
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "lesson",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory"
+          ],
+          "key": "concise-date-location",
+          "kind": "front-matter",
+          "path": "generated/scriptural-date-location-page.tex",
+          "references": [
+            "research/chronology-annotations.tex",
+            "research/chronology-table.tex",
+            "research/chronology.toml"
+          ]
+        },
+        {
+          "depends_on": [
+            "concise-overview"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "commemoration-collect",
+            "lesson",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "commemoration-secret",
+            "preface",
+            "communion",
+            "postcommunion",
+            "commemoration-postcommunion"
+          ],
+          "key": "concise-themes",
+          "kind": "front-matter",
+          "path": "sections/concise/04-themes.tex",
+          "references": [
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "depends_on": [
+            "concise-themes"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "commemoration-collect",
+            "lesson",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "commemoration-secret",
+            "preface",
+            "communion",
+            "postcommunion",
+            "commemoration-postcommunion"
+          ],
+          "key": "concise-commentary",
+          "kind": "integrated-commentary",
+          "path": "sections/concise/10-commentary.tex",
+          "references": [
+            "research/interpretations.md",
+            "research/scope.md"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "commemoration-collect",
+            "lesson",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "commemoration-secret",
+            "preface",
+            "communion",
+            "postcommunion",
+            "commemoration-postcommunion"
+          ],
+          "key": "concise-apparatus",
+          "kind": "terminal-apparatus",
+          "path": "sections/concise/90-apparatus.tex",
+          "references": [
+            "propers/verified.md",
+            "research/scope.md",
+            "research/interpretations.md"
+          ]
+        }
+      ],
+      "document": "liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception",
+      "element_keys": [
+        "introit",
+        "collect",
+        "commemoration-collect",
+        "lesson",
+        "gradual",
+        "alleluia",
+        "gospel",
+        "offertory",
+        "secret",
+        "commemoration-secret",
+        "preface",
+        "communion",
+        "postcommunion",
+        "commemoration-postcommunion"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "Ambrose of Milan",
+            "Augustine of Hippo",
+            "Thomas Aquinas",
+            "Jerome",
+            "Cyril of Jerusalem",
+            "Alfredo Ildefonso Schuster"
+          ],
+          "carrying_authors": [
+            "Ambrose of Milan",
+            "Augustine of Hippo"
+          ],
+          "component_keys": [
+            "preserved-by-the-foreseen-death"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "commemoration-collect",
+            "lesson",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "commemoration-secret",
+            "preface",
+            "communion",
+            "postcommunion",
+            "commemoration-postcommunion"
+          ],
+          "key": "preserved-by-the-foreseen-death",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "authors": [
+            "Athanasius of Alexandria",
+            "Augustine of Hippo",
+            "Leo the Great",
+            "Ambrose of Milan",
+            "Alfredo Ildefonso Schuster",
+            "Prosper Gu\u00e9ranger"
+          ],
+          "carrying_authors": [
+            "Athanasius of Alexandria",
+            "Augustine of Hippo",
+            "Leo the Great"
+          ],
+          "component_keys": [
+            "wisdoms-dwelling-prepared"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "commemoration-collect",
+            "lesson",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "commemoration-secret",
+            "preface",
+            "communion",
+            "postcommunion",
+            "commemoration-postcommunion"
+          ],
+          "key": "wisdoms-dwelling-prepared",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "authors": [
+            "Ambrose of Milan",
+            "Jerome",
+            "Augustine of Hippo",
+            "Cyril of Jerusalem",
+            "Thomas Aquinas",
+            "Honorius Augustodunensis",
+            "Alfredo Ildefonso Schuster"
+          ],
+          "carrying_authors": [
+            "Ambrose of Milan",
+            "Jerome",
+            "Augustine of Hippo"
+          ],
+          "component_keys": [
+            "all-fair-bride-and-city"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "commemoration-collect",
+            "lesson",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "commemoration-secret",
+            "preface",
+            "communion",
+            "postcommunion",
+            "commemoration-postcommunion"
+          ],
+          "key": "all-fair-bride-and-city",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-date-location",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception",
+    "files": {
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/generated/scriptural-date-location-page.tex": "554ee20cf897ea53ff382971a3ad4a9d4c44c9e3f5fc6c222d76ab7d12d5f2f8",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/propers/verified.md": "784d66fbb29a2e9a0ec5235e17ad73f29f48cf59e0d30460a0f37b8ea76a1aa0",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/research/chronology-annotations.tex": "9fecfa88c11a69a4dacb8005ee7829b731bf56ea8b790de57d3d0e5e96677153",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/research/chronology-table.tex": "86d9436d0599ce45229421d5ed4b439c41793f788247e01a76c4d18f0d76f056",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/research/chronology.toml": "2d2ccb6ea32990760b4d7058530a23ae13c6450e2311d8e6dcc1d21b40cf9c18",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/research/interpretations.md": "98c59968bc6245a5ce1b067237328a3ca1713d79e420282f6709f28848993e9a",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/research/scope.md": "a57239efe014882b2896313653b820cf3420deca8b9339352c6977c1c1d2fe14",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/sections/concise/01-inventory.tex": "e08d62259068f674030525a27d4cc30aa7fbadcaed461fec8b70728fdc8d028c",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/sections/concise/02-overview.tex": "4637fdc0e2a3a92cdbb171a8c708c1081a98a0cea957520a656a789e394ee812",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/sections/concise/04-themes.tex": "7e5ff3725f6cc44092acc2a76e55f360a753583800b078bcfe9d7603cd6f4583",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/sections/concise/10-commentary.tex": "d026cdf378e6bd7e20c19492a6852974d0a1c6dd8bdc4c80fc677912b594f1f2",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/sections/concise/90-apparatus.tex": "58f8fc53c2cef69bd18231d18b4f07df6984ed0e1cc416bab60106b9b3310afe",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/synthesis.tex": "0c719f31b5c766de67c3ccb994c1287c5b6fe80ab3b084c5bb1fcf9f68a4f808",
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/preamble.tex": "93c252c481a4938db4b70b9f09a0edeaa667a0db8bf94e643caa07e7f2b34619",
+      "src/common/propers-format.tex": "7fd57a91416b5e024011f781e2f124fa2fe07132fbec315abb6f5c0c323ceeec"
+    },
+    "generation_provenance": {
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "20",
+            "81d5ea24d5b46f918fcf703ca2c7f13dd9b7154fa34b674219fac23785449f64",
+            "fd80daa91a9048d8",
+            "cc06de1d42c21f6cf9c78949b33d20e037855bd8",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "provider": "claude",
+    "review": "synthesis",
+    "schema": 1
+  },
+  "stage": "synthesis-review",
+  "summary": "Cold review of the Claude concise study of the 1962 Immaculate Conception (synthesis.tex with sections/concise/01-inventory, 02-overview, 04-themes, 10-commentary and 90-apparatus; Tuesday 8 December 2026). I compared it with the accepted expansive study (sections/00-90), research/scope.md (4.3, 8, 10, 12, 13), research/interpretations.md and production-review.md, and checked its patristic quotations against the held NPNF/ANF payloads. Each interpretation's answer can be recovered from the concise prose alone. The first says Mary is preserved by the Son's foreseen death, which answers Thomas. The second says Wisdom's house was prepared, and the Church carries that preparation back to her conception. The third makes Mary the type of the spotless Church, bride and city. The three meet within each question rather than in successive blocks: the greeting, the Lesson, the bride, the city, the petitions and the four senses. The material disagreements stand (Thomas and Bernard against the Collect; Jerome's last-day bride against Ambrose's baptized), and the quotations I checked match their sources. Verdict CHANGES_REQUIRED, for two synthesis-owned blocking defects: SYN-001, an unscoped negative about the Fathers and the Lesson that the evidence bounds; and SYN-002, the commentary repeating facts and quotations the themes pages have already given, recurring through two subsections and the document. Two advisories. Limits: (1) Augustine's Sermo 91.8 is not verified, because the NPNF I/6 payload is not in the checkout. (2) No print edition was requested, so this review checks source and HTML and makes no pagination claim. A scratch proof built for orientation (12 letter pages, SHA-256 eebe2184...e0e8) shows the inventory and four sense rows on page 1, the generated sheet alone on page 2, the themes on pages 3-4 and the commentary from page 5. (3) The wording of page 2 is not reviewed; the lookup made on it is recorded as an observation."
+}

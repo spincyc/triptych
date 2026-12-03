@@ -1,0 +1,82 @@
+{
+  "artifact_path": "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/research/source-dispositions.toml",
+  "disposition": "PASS",
+  "iteration": 3,
+  "notes": {
+    "admitted_passage_ids_new": [],
+    "admitted_passage_ids_standing": [
+      "passage.ambrose.expositio-evangelii-secundum-lucam.latin-migne-corpus-corporum-web-2026-09-05.luke-1-26-27",
+      "passage.ambrose.expositio-evangelii-secundum-lucam.latin-migne-corpus-corporum-web-2026-09-05.luke-1-28-29",
+      "passage.augustine.enarrationes-in-psalmos.1888-english-npnf-anonymous-first-thirty.29.1-2",
+      "passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-86.1-2",
+      "passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-86.5",
+      "passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-86.6",
+      "passage.augustine.de-civitate-dei.dods-1871.17.20-proverbs"
+    ],
+    "advisories": "RES-011 and RES-012 were already cleared by research iteration 2. This stage confirmed it: scope.md item 4 and verified.md record majest\u00e1tem and the comma after C\u00e6li, and the PL 24 negative is now bounded to the page read. Nothing further was done.",
+    "checks": [
+      "python3 scripts/_proper_study.py source-dispositions --mode source --provider claude --document liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception: pass (60 bindings, 77 rows, every pin current)",
+      "python3 scripts/_proper_study.py check --phase research --require-source-dispositions --mode source --date 2026-12-08: pass",
+      "tools/source-library validate: valid (passage=12907, bindings=8128)",
+      "python3 scripts/_catena.py check: catena valid, fragments=2186",
+      "tools/tpt source-reader structure --strict: wrote .scratch/browser-data-work/structure/sources (20243 files, 5561 readable)",
+      "tools/tpt source-reader structure --strict --check: current (20243 files)",
+      "make -k check-sources: every target passes except check-publication-inventories. That failure is expected and the same as in iterations 0-2: this leaf is not yet in claude-publications-v1.toml, which is updated at publication installation. check-catena-accounting (commentary-work-index audit) passes once the two withdrawn passages are gone; with them it failed, as recorded under withdrawn_this_iteration."
+    ],
+    "independence": "No src/gemini or src/gpt leaf, release/publications/{gemini,gpt}, workflows/reviews/{gemini,gpt}-* or Gemini PROJECT-WORK section was opened. No git command and no browser-products build, record or prune was run. No sub-agents.",
+    "new_rows": {
+      "deferred": {
+        "ambrose-de-excessu-fratris-2-119 (45)": "passage-record, harvest-alias-group; Cant 4:7-8 (segment exists; bounds lines 19817-19820; text date 379 establishable)",
+        "ambrose-de-fide-3-7-46 (45)": "constituent-segment, passage-record, harvest-alias-group; Prov 8:22",
+        "ambrose-de-mysteriis-7-39 (45)": "constituent-segment, passage-record, harvest-alias-group; Cant 4:7-8, Cant 7:6-7",
+        "ambrose-de-virginibus-1-7-38 (45)": "constituent-segment (no work record), passage-record, harvest-alias-group; Cant 4:7-8",
+        "ambrose-de-virginibus-2-2-11 (45)": "constituent-segment, passage-record, natural-excerpt-boundary, harvest-alias-group; Luke 1:28-38 (read at the hit, not used)",
+        "augustine-de-doctrina-christiana-3-31-44 (47)": "passage-record, harvest-alias-group; Is 61:10 (segment exists; bounds lines 48613-48624; text date 426 establishable from Retractations II.4 as quoted by the editor)",
+        "augustine-in-epistulam-ioannis-1-2 (49)": "analogue; constituent-segment (no work record), passage-record; 1 John 1:2, the lemma, with Ps 18:6 and Isa 61:10 expounded within it",
+        "augustine-sermo-91-8 (48)": "constituent-segment (no work record), passage-record, harvest-alias-group; Is 61:10",
+        "cyril-catecheses-14-4-psalm-29 (46)": "constituent-segment, passage-record, harvest-alias-group; Ps 29:2-6 (Vulgate, converted from the witness's Hebrew notes)",
+        "cyril-catecheses-isaias-61-10 (46)": "constituent-segment, passage-record, natural-excerpt-boundary, harvest-alias-group; Is 61:10",
+        "john-damascene-de-fide-orthodoxa-3-2 (50)": "doctrinal-illumination; author-standing, passage-record, harvest-alias-group; Luke 1:26-38",
+        "schuster-sacramentary-3-8-december (59) and -page-images (60)": "liturgical-commentary; passage-record, natural-excerpt-boundary, harvest-alias-group, plus checked-transcription on the OCR row; eight extents (Is 61:10, Prov 8:22-35, Jdt 13:23, Jdt 15:10, Cant 4:7, Luke 1:26-28, Ps 86:3, Luke 1:49). The harvest records only authors who died by 1900, so Schuster cannot get a group as it stands."
+      },
+      "new_missing_criteria_defined": "constituent-segment, harvest-alias-group (defined in the file header)",
+      "not_commentary": [
+        "ambrose-de-officiis-3-13-82-85 (45): moral exemplum on Judith",
+        "augustine-de-civitate-dei-psalm-86-3-citations (47): II.21, X.7, XI.1",
+        "augustine-de-consensu-2-25-58-psalm-86-3 (48)",
+        "chrysostom-homiliae-in-matthaeum-45-3 (51) and chrysostom-homiliae-in-ephesios-13-moral (52): passing applications",
+        "douay-rheims rows for bindings 53-58: translation control"
+      ]
+    },
+    "paths_to_commit": [
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/research/source-dispositions.toml",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/research/source-bindings.toml",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/research/scope.md",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/research/interpretations.md",
+      "plus the uncommitted paths from earlier iterations and research passes, which still stand"
+    ],
+    "receipts_rehashed": "research-2 Schuster vol. III scan .scratch/workers/research-2/dl/schuster3.pdf: sha256 410f6d11... and 158,333,284 bytes, matching the registered remote artifact. This stage rendered PDF p. 319 (printed p. 303) at 90 dpi and read the Gradual, Alleluia and Gospel comments as quoted. No network was used, and no source text was routed through a model.",
+    "registered_source_ids": [],
+    "repinned_after_reread": {
+      "17 augustine-de-natura-et-gratia-36-42": "reread at NPNF I/5 ch. 42 (lines 17069-17100); the row's reason already matched the new context; pin only",
+      "18 jerome-in-isaiam-17-61-10-11-ocr": "row consistent with the corrected context (respondens not printed by the PL 24 page); pin only",
+      "21 aquinas-summa-3-27-1-2": "pin, and the reason now says its premise is cited for the cause the Collect names, not for Reading A's first clause",
+      "33 schuster-sacramentary-1-negative": "pin, and the reason now points to the vol. III chapter (bindings 59 and 60)"
+    },
+    "research_corrections": [
+      "Cyril of Jerusalem has a row in src/sources/inventories/author-standing-v1.toml (id cyril-of-jerusalem, standing father). The research record said he had none. Corrected in scope.md section 4.1 and the section 5 register, in binding 46's context (so binding 46 is first pinned at its corrected digest), and in interpretations.md, Reading C (one parenthetical; the argument is unchanged). This change to a research-owned record is reported here for the following reviewer. John Damascene has no row, as the record says.",
+      "scope.md 4.0 matrix: added De consensu II.25.58 to the Communion row and De virginibus II.2.11 to the Gospel row, both inspected and not used."
+    ],
+    "scratch_logs": ".scratch/workers/source-registration-3/ (binding-digests.txt, dispositions.log, research-records.log, validate.log, catena.log, structure.log, structure-check.log, check-sources.log, make_passages.py, edit_disp.py, img/s3-319.png)",
+    "shared_defects_for_owners": [
+      "src/sources/commentary/formulary-loci.yaml has no locus for Schuster's chapter on 8 December (vol. III pp. 298-305, OCR lines 18695-19098). It holds his other vol. III chapters, and the missing locus is why `formulary` did not list the chapter. Not edited.",
+      "src/sources/commentary/work-aliases.yaml (derived from the harvest) has no group for De doctrina christiana, De excessu fratris, De mysteriis, De fide, De virginibus, Augustine's sermons, Cyril's Catecheses, Damascene's De fide orthodoxa or Schuster. That blocks Catena admission of the two ready candidates (De doctrina christiana III.31.44 and De excessu fratris II.119).",
+      "src/sources/commentary/held-passage-review.yaml (or the Catena harvest owner): registering a verified passage that has an eligible author but cannot yet take an edge needs a record-level applicability review there. That is why this stage did not register the two ready candidates.",
+      "author-standing-v1.toml has no row for John Damascene, and none for Bernard, Pius IX, Anselm, Scotus or Alphonsus (as before).",
+      "Unchanged from earlier iterations: the Latin provenance ledger lacks the scriptural rows and a Preface row; the translations ledger lacks the Lasance and Douay-Rheims rows; claude-publications-v1.toml must list this leaf at publication time."
+    ],
+    "withdrawn_this_iteration": "Verified passages were first written for De doctrina christiana III.31.44 and De excessu fratris II.119 over the existing constituent segments. They tripped `commentary-work-index audit` (check-catena-accounting): an eligible inspected text needs a fragment edge or a record-level applicability review in src/sources/commentary/held-passage-review.yaml. The edge is blocked by the missing alias group, and the review file is a shared record this stage does not write. Both passage files were deleted before finishing, so neither is in the tree. The rows give their bounds, text-date bases and segment ids, so that the work can resume once a harvest alias group exists."
+  },
+  "stage": "source-registration",
+  "summary": "Reconciled research/source-dispositions.toml with the research stage's iteration 2. Reread the four changed bindings (17, 18, 21, 33) against their rows and replaced their pins; no source fingerprint had moved. Wrote 24 disposition rows for the sixteen new bindings (45-60): 14 deferred with concrete missing criteria, 10 not-commentary. No passage was admitted or registered. The two candidates nearest admission (Augustine, De doctrina christiana III.31.44 on Isa 61:10; Ambrose, De excessu fratris II.119 on Cant 4:7-8) are blocked only by the missing harvest alias group. Corrected a research error: Cyril of Jerusalem does have an author-standing row. Updated scope.md sections 4.0, 4.1, 5, 5.1 and 12. The handoff, research-records, source-library, Catena and strict source-projection checks pass."
+}

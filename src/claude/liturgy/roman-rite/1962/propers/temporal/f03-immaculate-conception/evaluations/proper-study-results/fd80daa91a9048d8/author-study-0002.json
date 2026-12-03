@@ -1,0 +1,15 @@
+{
+  "artifact_path": "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/main.tex",
+  "disposition": "PASS",
+  "finding_dispositions": [
+    {
+      "id": "STU-010",
+      "note": "Leo's negated clause is paraphrased outside quotation marks and only his exact words are quoted; all other study ellipses audited, none reverses sense.",
+      "outcome": "repaired"
+    }
+  ],
+  "iteration": 2,
+  "notes": "Files to commit (under src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/): sections/20-preserved-by-the-foreseen-death.tex, sections/30-wisdoms-dwelling-prepared.tex, sections/40-all-fair-bride-and-city.tex, sections/60-comparison.tex, sections/90-apparatus.tex, generation-metadata.tex, research/production-review.md. publication.toml, proper-components.toml, web-edition.toml, main.tex, the generated appendix and sections 00, 05 and 10 unchanged. Shared defects still standing for their owners (unchanged from iterations 0-1): translations ledger's Advent Collect row names Lefebvre 1925 (unread); Latin provenance ledger lacks rows for the six scriptural chants/lessons and the Preface; Bernard of Clairvaux and Pius IX lack author-standing rows; STU-008 needs a 1962 page image and the propers/verified.md owner. Check logs in .scratch/workers/author-study-2/.",
+  "stage": "author-study",
+  "summary": "Revised the Claude 1962 Immaculate Conception expansive study for study-review 1. STU-010: Leo's Ep. 31.2 is no longer quoted with ellipses; checked against the held NPNF II/12 text (source.txt lines 5291-5296, sha256 7bb1db6e...), the negated clause is now plain paraphrase (the appearances to the patriarchs and prophets were figures; the mystery of our atonement was not fulfilled by them, because the Holy Spirit had not yet come upon the Virgin), and only Leo's exact words are quoted ('which was ordained from all eternity'; 'so that \"Wisdom building herself a house\" within her undefiled body, \"the Word became flesh\"'). Every other ellipsis in the study's quotations was audited against the research records and, for Athanasius and Augustine, the held NPNF texts; none removes a negation or reverses the sense; Jerome's Dialogue III.12 is now quoted whole. Advisories STU-009, 011, 012, 013, 014 and 015 cleared as the review proposed (Augustine's Ps 18 reading confirmed in the held NPNF I/7 text); STU-008 left (no 1962 page image; propers/verified.md not this stage's). All 15 study-preflight commands pass; web probe at build/tpt-runs/fd80daa91a9048d8/artifacts/author-study-2/web-probe converted; author proof 29 pages, no undefined references or overfull boxes (not a cold print review). Substantive exposition about 12,200 words."
+}

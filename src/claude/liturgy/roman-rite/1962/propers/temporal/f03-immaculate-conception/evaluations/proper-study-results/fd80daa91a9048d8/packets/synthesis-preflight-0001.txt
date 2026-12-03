@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v20
+WORKFLOW_DIGEST: 81d5ea24d5b46f918fcf703ca2c7f13dd9b7154fa34b674219fac23785449f64
+RUN_ID: fd80daa91a9048d8
+COMMIT: cc06de1d42c21f6cf9c78949b33d20e037855bd8
+STAGE: synthesis-preflight
+ITERATION: 1
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"2026-12-08","proper":"liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception","provider":"claude","research_handoff":"none"}
+DOCUMENT_ROOT: src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"SYN-003","location":"sections/concise/10-commentary.tex lines 303-305 (end of 'The bride clothed and the bride all fair')","problem":"The second interpretation's reading of both bridal chants comes as a bare conclusion in one sentence, after the subsection has given each of the other readings its Father or its reason: 'In the second interpretation the bride's beauty belongs to a house made fit for its Dweller: the Alleluia's \"all fair\" praises that house, and the Introit's bride adorned with her jewels is the same house adorned.' The expansive study (sections/30-wisdoms-dwelling-prepared.tex lines 132-137) gives the ground: the preparing was the work of the grace the Secret names, which kept her free from every taint. The opening words 'In the second interpretation' keep the claim the interpretation's own, so nothing is upgraded. But it reads as a verdict set beside the others, not as a reading with a reason, and it is the only one in the subsection.","required_result":"Give the ground in a clause. For example: 'In the second interpretation the bride's beauty is the work of the grace the Secret names, which made the house fit for its Dweller: the Alleluia's \"all fair\" praises that house, and the Introit's bride adorned with her jewels is the same house adorned.' Otherwise, cut the sentence and leave the second interpretation's use of the chants to 'The four senses compared'.","severity":"advisory"},{"id":"SYN-004","location":"sections/concise/90-apparatus.tex lines 65-67 (Chronology), with sections/concise/01-inventory.tex (Communion row) and the generated Scriptural Date and Location page","problem":"The inventory gives the Communion as 'Ps 86:3 (87:3); Lk 1:49', but page 2 has no Communion row. The expansive apparatus tells the reader why (sections/90-apparatus.tex lines 101-103: 'The Communion cites no Scripture in the Missal and has no entry there'). The concise Chronology paragraph drops that sentence, so a reader of the concise study who looks up the Communion on page 2 finds neither a row nor a reason.","required_result":"Add the expansive study's sentence to the concise Chronology paragraph. For example: 'The Communion, which the Missal prints without a citation, has no entry there.'","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

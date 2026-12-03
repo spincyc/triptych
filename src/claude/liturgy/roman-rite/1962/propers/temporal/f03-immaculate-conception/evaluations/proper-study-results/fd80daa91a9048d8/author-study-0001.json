@@ -1,0 +1,32 @@
+{
+  "artifact_path": "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/main.tex",
+  "disposition": "PASS",
+  "finding_dispositions": [
+    {
+      "id": "STU-001",
+      "outcome": "repaired"
+    },
+    {
+      "id": "STU-002",
+      "note": "The joining step is stated as the study's own reasoning ('Set out in order, the reasoning runs like this'), grounded in Ineffabilis Deus and Schuster; Scotus remains unread per research.",
+      "outcome": "repaired"
+    },
+    {
+      "id": "STU-003",
+      "outcome": "repaired"
+    },
+    {
+      "id": "STU-004",
+      "note": "Each listed instance rewritten individually rather than by one formula; the inference markers are varied.",
+      "outcome": "repaired"
+    },
+    {
+      "id": "STU-005",
+      "outcome": "repaired"
+    }
+  ],
+  "iteration": 1,
+  "notes": "Shared defects still standing for their owners (unchanged from iteration 0): translations ledger's Advent Collect row names Lefebvre 1925 (unread); Latin provenance ledger lacks rows for the six scriptural chants/lessons and the Preface; Bernard of Clairvaux and Pius IX lack author-standing rows. STU-008 (Lesson accents 'f\u00edliis'/'f\u00edlii' vs verified.md) needs a 1962 page image and a propers/verified.md owner. publication.toml, proper-components.toml, web-edition.toml, main.tex and the generated appendix unchanged.",
+  "stage": "author-study",
+  "summary": "Revised the Claude 1962 Immaculate Conception expansive study for study-review 0. STU-001: 'redeemed in a more sublime manner' now quoted only as Pius IX's report of the bishops' profession (lane 1), removed from the settings, definition quoted in its own words. STU-002: 'By the death foreseen' states in the study's own voice the step from preservation to redemption (daughter of Adam who would have contracted the stain, kept from it by her Son's death, so redeemed by him; Christ remains Saviour of all), grounded in the bull's Fathers' testimony ('flesh ... taken from Adam, did not admit the stains of Adam'), the bishops' profession, the definition's 'Saviour of mankind' and Schuster pp. 301-302; the 'theologians of the schools' sentence is gone; comparison revised. STU-003: Bernard given his own Ep. 174 reasons (existence before sanctity, concupiscence, Christ alone conceived holy); the redemption reason is Thomas's alone in lane and comparison. STU-004: text-credited argumentative moves rewritten as what each text says, inferences in the study's voice; comparison's Collect-architecture paragraph cut. STU-005: preserved/healed contrast stated once (Postcommunion in settings); listed antithesis closers cut or made plain; lanes 1 and 3 get moral/anagogical senses from their own authors (Jerome mercy-not-merit and Augustine vs. baptismal robe and Jerome's beginners/perfect); table rewritten. Advisories STU-006, 007, 009 cleared; STU-008 left (no 1962 page image; verified.md not this stage's). All 15 study-preflight commands pass; web probe at build/tpt-runs/fd80daa91a9048d8/artifacts/author-study-1/web-probe converted; author proof 29 pages, no undefined references or overfull boxes (not a cold print review). Substantive exposition about 12,250 words. Files to commit (under src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/): sections/00-opening.tex, sections/10-each-element.tex, sections/20-preserved-by-the-foreseen-death.tex, sections/30-wisdoms-dwelling-prepared.tex, sections/40-all-fair-bride-and-city.tex, sections/60-comparison.tex, sections/90-apparatus.tex, generation-metadata.tex, research/production-review.md."
+}
