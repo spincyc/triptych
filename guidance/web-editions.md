@@ -148,6 +148,16 @@ Declaring `eligible` against a document that uses a blocking construct is a
 gate failure, not a judgment call. Reclassify the leaf or remove the
 construct.
 
+The eligibility fixes the record's other fields, and `tools/check-web-edition`
+refuses any other combination. An `eligible` record writes
+`blocking_constructs = []` and **must not carry `basis` or `rationale`**; it
+is refused if it carries either, even an empty one. A `conditional` or
+`ineligible` record lists its constructs in a nonempty `blocking_constructs`
+and requires both: `basis`, a lowercase kebab-case token naming the obstacle
+(`diagram-dependent`, `page-size-ceiling`), and `rationale`, nonempty prose
+explaining it. Reclassifying a leaf as `eligible` therefore deletes both
+fields.
+
 Withdrawal is not an eligibility, and is never written as one. A publication
 the maintainer withdraws keeps its sources and its declaration, which adds
 `withdrawn = "YYYY-MM-DD"`, the date of the decision; its eligibility goes on
