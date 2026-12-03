@@ -49,12 +49,12 @@ provider = "gpt"
 run_id = "31147b2117c42595"
 workflow = "proper-study"
 workflow_version = 20
-stage = "homily-review"
-iteration = 1
+stage = "web-review"
+iteration = 0
 disposition = "PASS"
 standing = 0
 accepted_count = 0
-advisory_count = 6
+advisory_count = 8
 observation_count = 0
 
 [[stages]]
@@ -96,6 +96,18 @@ observation_count = 0
 [[stages]]
 stage = "synthesis-review"
 iteration = 2
+disposition = "PASS"
+run_id = "31147b2117c42595"
+workflow = "proper-study"
+workflow_version = 20
+standing = 0
+accepted_count = 0
+advisory_count = 2
+observation_count = 0
+
+[[stages]]
+stage = "web-review"
+iteration = 0
 disposition = "PASS"
 run_id = "31147b2117c42595"
 workflow = "proper-study"
@@ -152,3 +164,19 @@ severity = "advisory"
 location = "sections/synthesis-90-apparatus.tex:25"
 problem = "The reference for Jerome's Commentary on Isaiah specifies book XVII alone. The themes section also cites book X on Isaiah 35:3–10 in its account of the Communion antiphon. Its footnote gives the correct locus, but a reader starting in References sees only the book containing Isaiah 61."
 required_result = "List books X and XVII in the Isaiah entry, retaining the chapter-specific footnotes in the text."
+
+[[advisories]]
+stage = "web-review"
+id = "WEB-CHRONOLOGY-LINK-LABEL"
+severity = "advisory"
+location = "Canonical Markdown line 146, “Paul writes to people he knows”, from sections/10-treatment.tex line 5."
+problem = "The link labelled “8” in “Appendix 8” works, but the destination heading and the web contents both call it “Scriptural Date and Location” and display no number."
+required_result = "Give the link the destination’s visible title so readers can recognize it on arrival and in the contents."
+
+[[advisories]]
+stage = "web-review"
+id = "WEB-FORMULA-IDENTIFIER-ATTRIBUTION"
+severity = "advisory"
+location = "Canonical Markdown line 431, “Appendix: Liturgical Resolution”, from sections/90-apparatus.tex line 3."
+problem = "“The Proper of Time identifies the Sunday as PC-S03, formula PC-S03-B” makes Triptych’s catalogue identifiers sound like locators printed in the liturgical book. The stable and edition registries assign the codes. The usable book locators are Missal p. 153 and Lectionary no. 8."
+required_result = "Credit the two identifiers to the catalogue. For example, “The catalogue lists the Third Sunday of Advent as PC-S03 and its Year B formulary as PC-S03-B.”"
