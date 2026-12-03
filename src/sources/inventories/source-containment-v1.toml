@@ -66305,3 +66305,26 @@ title = "Locutionum in Heptateuchum libri septem"
 whole = true
 locator = "Printed pp. 505–629 (scan leaves n531–n655)."
 basis = "The third title at n531 names the seven books. The last printing page, p. 629, ends with the sixty-fourth entry on Judges and records the explicit of the seventh book. This is an independently named work in the book-level discovery register."
+
+[[containers]]
+id = "work.ambrose.opera-csel-32-2"
+manifest_sha256 = "681c9c13f311fcb45fb60db05e02db0c5d3f568463ef7037718e7e383a7f1c73"
+status = "partial"
+basis = "The 1897 volume title names ten constituents. Two title leaves, first text pages and endings have been checked in artifact.ambrose.opera-csel-32-2.1897-schenkl.harvard-google-pdf-924ff27b (SHA-256 924ff27b1e7135fdf08e78306202ef3b366b6d97e1666a25e02853981b20c799). Printed pp. 73–160 map to one-based PDF page = print page + 59, zero-based Archive leaf = print page + 58."
+unresolved = "Eight other works named on the title leaf await individual checks of their beginnings and ends. The historical title does not adjudicate disputed authorship."
+
+[[containers.constituents]]
+author = "Ambrose of Milan"
+title = "De Ioseph"
+work_id = "work.ambrose.de-ioseph"
+whole = true
+locator = "Title on leaf n129, body pp. 73–122, scan leaves n131–n180."
+basis = "The first line is Sanctorum uita ceteris norma uiuendi est. Section 85 ends with patrem uestrum and the apparatus gives manuscript explicits. The next leaf is De patriarchis. https://archive.org/details/corpusscriptoru13wiengoog/page/n131/mode/1up and https://archive.org/details/corpusscriptoru13wiengoog/page/n180/mode/1up."
+
+[[containers.constituents]]
+author = "Ambrose of Milan"
+title = "De patriarchis"
+work_id = "work.ambrose.de-patriarchis"
+whole = true
+locator = "Title on leaf n181, body pp. 125–160, scan leaves n183–n218."
+basis = "The first line is Primum omnium quantam discimus. Section 59 ends with ego plantaui, Apollo rigauit and the apparatus gives manuscript explicits. The next leaf is De fuga saeculi. https://archive.org/details/corpusscriptoru13wiengoog/page/n183/mode/1up and https://archive.org/details/corpusscriptoru13wiengoog/page/n218/mode/1up."

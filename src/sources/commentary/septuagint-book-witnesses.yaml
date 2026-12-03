@@ -11,6 +11,17 @@ schema: 1
 fragment_register: src/sources/commentary/fragment-loci.yaml
 harvest_register: src/sources/commentary/book-commentary-audit.yaml
 witnesses:
+  ambrose-ioseph-schenkl:
+    work_id: work.ambrose.de-ioseph
+    edition_id: edition.ambrose.de-ioseph.2014-leipzig-schenkl-csel-32-2
+    artifact_id: artifact.ambrose.de-ioseph.2014-leipzig-schenkl-csel-32-2.sections-1-85-e2941dae
+    author: Ambrose of Milan
+    title: De Ioseph
+    edition: Karl Schenkl, CSEL 32.2 (1897), pp. 73–122. University of Leipzig digital edition, 2014.
+    language: la
+    url: https://archive.org/details/corpusscriptoru13wiengoog/page/n129/mode/1up
+    rights: The Latin printing is public domain in the US. The Leipzig encoding and its adaptation carry CC BY-SA 4.0.
+    tradition: Ambrose reads Joseph’s life as a model of chastity and as a type of Christ.
   ambrose-patriarchis-schenkl:
     work_id: work.ambrose.de-patriarchis
     edition_id: edition.ambrose.de-patriarchis.2014-leipzig-schenkl-csel-32-2
@@ -241,6 +252,11 @@ witnesses:
 books:
   Gen:
     witnesses:
+    - id: ambrose-ioseph-schenkl
+      status: text-inspected
+      locator: "Chapter 1, §2, printed p. 74"
+      url: https://archive.org/details/corpusscriptoru13wiengoog/page/n132/mode/1up
+      evidence: Ambrose asks readers to see Joseph’s chastity in Jacob’s preference and the resentment it provoked.
     - id: augustine-inperfectus-image
       status: text-inspected
       locator: Sections 16.61–62, Genesis 1:26–27
