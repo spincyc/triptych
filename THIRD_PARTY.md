@@ -160,6 +160,15 @@ the Wikisource attribution and ShareAlike terms.
 [book XVII, revision 229802](https://la.wikisource.org/w/index.php?title=Commentaria_in_Isaiam_%28Hieronymus%29/17&oldid=229802)
 and [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 
+Book XI of Jerome’s *Commentaria in Ezechielem* is retained in the complete,
+unchanged raw Latin wikitext of revision 227380. Its source template credits
+Corpus Corporum and Migne’s 1845 printing. The historical Latin is public
+domain in the United States. The Latin Wikisource contributors’ edition carries
+the Attribution-ShareAlike 4.0 license. The separate page images reproduce
+PL 25, cols. 339–346, from the 1845 printing in the Alma College Library copy.
+[Wikisource revision 227380](https://la.wikisource.org/w/index.php?title=Commentaria_in_Ezechielem_%28Hieronymus%29/11&oldid=227380)
+and [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+
 The retained University of Leipzig/OpenGreekAndLatin CSEL 40.1--40.2 TEI files
 are governed by their recorded [Creative Commons Attribution-ShareAlike 4.0
 International License](https://creativecommons.org/licenses/by-sa/4.0/), not

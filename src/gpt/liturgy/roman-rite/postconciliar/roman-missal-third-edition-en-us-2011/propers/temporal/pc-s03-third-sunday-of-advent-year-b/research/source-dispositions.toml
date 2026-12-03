@@ -1376,7 +1376,7 @@ disposition = "rejected"
 reason = "The facsimile confirms the exact printed sections. A second display of this English expression would duplicate the same commentary already admitted from the collated text. The scan remains the independent check on the paragraph limits."
 missing_criteria = ["distinct-commentary-text"]
 scripture_extents = [{ token = "Ps", first_chapter = 22, first_verse = 1, last_chapter = 22, last_verse = 2 }, { token = "Ps", first_chapter = 22, first_verse = 5, last_chapter = 22, last_verse = 5 }, { token = "Ps", first_chapter = 33, first_verse = 9, last_chapter = 33, last_verse = 9 }]
-binding_sha256 = "1760ed637ef9e3845d3450e4ec95a607c1f22bacf3c48c0876b3fc57aa1c2735"
+binding_sha256 = "79f8f44e6bf0394755a17448cd6371fb977807a5d52741b7e17f70eb47a44386"
 
 [[sources]]
 id = "npnf-eight-communion-facsimile"
@@ -1389,7 +1389,7 @@ disposition = "rejected"
 reason = "The facsimile confirms the exact printed sections. A second display of this English expression would duplicate the same commentary already admitted from the collated text. The scan remains the independent check on the paragraph limits."
 missing_criteria = ["distinct-commentary-text"]
 scripture_extents = [{ token = "Ps", first_chapter = 22, first_verse = 1, last_chapter = 22, last_verse = 6 }, { token = "Ps", first_chapter = 33, first_verse = 9, last_chapter = 33, last_verse = 9 }]
-binding_sha256 = "f7fab3157035bc2d5831d84fa8fbc272d78b47a8a4bb8985af3e4cd815c93d93"
+binding_sha256 = "94781d762478dd6fe1b8f8b4e9e31fc1572cfc1315951b631f2eec24b9cfaee8"
 
 [[sources]]
 id = "npnf-seven-communion-facsimile"
@@ -1424,10 +1424,9 @@ source_id = "artifact.augustine.enarrationes-in-psalmos.english-npnf8-ccel-web-2
 source_fingerprint = "sha256:0a8fd6a45c963c52d5c8d09497820cfb88e5bf59d3a86a8a573856782e822f37"
 locus = "Psalm LI §12 on the hyssop verse (Vulgate Psalm 50:9), lines 20140–20161"
 relationship = "direct-exegesis"
-disposition = "deferred"
-reason = "The digital paragraph contains internal references and bracketed note calls. Its boundaries and Oxford translation of this psalm require checking against the 1888 page before a new English fragment is admitted."
-missing_criteria = ["historical-edition-collation"]
-scripture_extents = [{ token = "Ps", first_chapter = 50, first_verse = 9, last_chapter = 50, last_verse = 9 }]
+disposition = "admitted"
+reason = "NPNF I.8, pp. 193–194, confirms the whole of §12. The section follows both clauses of Vulgate Psalm 50:9 in the Oxford translation condensed by Coxe."
+passage_ids = ["passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-50.12"]
 
 [[sources]]
 id = "bellarmine-sprinkling-hyssop"
@@ -1437,10 +1436,9 @@ source_id = "artifact.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09
 source_fingerprint = "sha256:85b019a495120f1320c91743bdd127eef0ccb54126e0247bcb0298f9fb7c3344"
 locus = "Psalm 50, explanation 7 in O’Sullivan, on Vulgate 50:9, line 1877"
 relationship = "direct-exegesis"
-disposition = "deferred"
-reason = "The electronic text numbers the explanation 7. Its boundary and lemma need comparison with the 1866 Duffy printing before admitting an excerpt on Vulgate verse 9."
-missing_criteria = ["historical-edition-collation"]
-scripture_extents = [{ token = "Ps", first_chapter = 50, first_verse = 9, last_chapter = 50, last_verse = 9 }]
+disposition = "admitted"
+reason = "Duffy, p. 158, supplies the English lemma marked 7 and the boundaries of the explanation in O’Sullivan’s abridgment."
+passage_ids = ["passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-50-explanation-7"]
 
 [[sources]]
 id = "challoner-ezekiel"
@@ -1537,10 +1535,9 @@ source_id = "artifact.bede.super-epistolas-catholicas-expositio.latin-migne-pl93
 source_fingerprint = "sha256:5d2affcc16d0e26894eba6052db8efaaf3afc5817918dde4e5a1279bd7ef7a28"
 locus = "In primam epistolam Petri, cap. I, PL 93 cols. 42–43, scan pp. 17–18, lemmata at 1 Peter 1:3–5"
 relationship = "direct-exegesis"
-disposition = "deferred"
-reason = "The PL image was read at the lemmata on vv. 3–5. The scan has no text layer. A checked Latin transcription of the distinct lemmata and comments is required for a text fragment."
-missing_criteria = ["checked-transcription"]
-scripture_extents = [{ token = "1Pet", first_chapter = 1, first_verse = 3, last_chapter = 1, last_verse = 5 }]
+disposition = "admitted"
+reason = "The printed lemmata delimit five complete paragraphs in PL 93, cols. 42–43. Each Latin paragraph was transcribed and checked from the page images and attached to its own verse."
+passage_ids = ["passage.bede.super-epistolas-catholicas-expositio.latin-migne-pl93.first-peter-1-3-benedictus", "passage.bede.super-epistolas-catholicas-expositio.latin-migne-pl93.first-peter-1-3-regeneravit", "passage.bede.super-epistolas-catholicas-expositio.latin-migne-pl93.first-peter-1-4-incorruptibilem", "passage.bede.super-epistolas-catholicas-expositio.latin-migne-pl93.first-peter-1-4-conservatam", "passage.bede.super-epistolas-catholicas-expositio.latin-migne-pl93.first-peter-1-5-custodimini"]
 
 [[sources]]
 id = "cassian-sprinkling-parallels"
@@ -1554,3 +1551,105 @@ disposition = "deferred"
 reason = "The biblical references in the historical English include a defective chapter reference at XIII.9, note 695. Latin collation is needed to delimit these comparisons and identify the direct citation edges."
 missing_criteria = ["historical-edition-collation"]
 scripture_extents = [{ token = "Ezech", first_chapter = 11, first_verse = 19, last_chapter = 11, last_verse = 20 }, { token = "Ps", first_chapter = 50, first_verse = 9, last_chapter = 50, last_verse = 9 }, { token = "Ps", first_chapter = 50, first_verse = 12, last_chapter = 50, last_verse = 12 }]
+[[sources]]
+id = "duffy-sprinkling-hyssop-facsimile"
+binding_index = 95
+source_id = "artifact.robert-bellarmine.commentary-on-the-book-of-psalms.osullivan-duffy-1866.commons-ia-facsimile-78b290d4"
+source_fingerprint = "sha256:6221c39e003611f5ca8e53a39ee29224a806934ad8bbe85d5bf3d122911a1ac6"
+locus = "O’Sullivan, Psalm 50, explanation 7, Duffy p. 158"
+relationship = "direct-exegesis"
+disposition = "rejected"
+reason = "The printed lemma for the hyssop verse marks the two boundaries of the complete explanation in the English derivative. A second Catena excerpt from the scan would duplicate the admitted historical English text."
+missing_criteria = ["distinct-commentary-text"]
+scripture_extents = [{ token = "Ps", first_chapter = 50, first_verse = 9, last_chapter = 50, last_verse = 9 }]
+binding_sha256 = "79f8f44e6bf0394755a17448cd6371fb977807a5d52741b7e17f70eb47a44386"
+
+[[sources]]
+id = "npnf-eight-sprinkling-hyssop-facsimile"
+binding_index = 96
+source_id = "artifact.nicene-and-post-nicene-fathers.series-1-volume-8.new-york-1888.ia-facsimile-pdf-ed10ab29"
+source_fingerprint = "sha256:9a18bd2a5ab2c7fb10c479292d48144f0e36b480bee41fd768daf3aad20a4c21"
+locus = "NPNF I.8, Psalm LI §12, pp. 193–194"
+relationship = "direct-exegesis"
+disposition = "rejected"
+reason = "The hyssop section begins at the foot of p. 193 and ends before §13 in the first column of p. 194. A second Catena excerpt from the scan would duplicate the admitted historical English text."
+missing_criteria = ["distinct-commentary-text"]
+scripture_extents = [{ token = "Ps", first_chapter = 50, first_verse = 9, last_chapter = 50, last_verse = 9 }]
+binding_sha256 = "94781d762478dd6fe1b8f8b4e9e31fc1572cfc1315951b631f2eec24b9cfaee8"
+
+[[sources]]
+id = "jerome-sprinkling-ezekiel"
+binding_index = 106
+source_id = "artifact.jerome.commentarii-in-hiezechielem.2025-02-07-corpus-corporum-wikisource.book-xi-rev-227380-9a3e3e30"
+source_fingerprint = "sha256:4d1a594590fb601621cd45c6bbfd732ab278f801d1bb8d727501c48d54d7be66"
+locus = "Liber XI, Ezechiel 36:16–38, PL 25, cols. 340–345, especially 342–343 and 344; the embedded pagination reaches 425–430"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "The digital text preserves a single unit on 36:16–38, including two applications of the water. It also reads “inveniant cum” where PL 25 col. 345 reads “inveniant eum”. A checked transcription of the full unit must resolve the digital readings against the four printed leaves."
+missing_criteria = ["verified-transcription"]
+scripture_extents = [{ token = "Ezech", first_chapter = 36, first_verse = 16, last_chapter = 36, last_verse = 38 }]
+binding_sha256 = "0c660e0bcd603e0fa2ed3b60dfd1dc5f0af38a06879826da99c2034491cac278"
+
+[[sources]]
+id = "jerome-ezekiel-print-n169"
+binding_index = 107
+source_id = "artifact.jerome.commentarii-in-hiezechielem.migne-pl-25-paris-1845.ia-leaf-n169-5aa1afd3"
+source_fingerprint = "sha256:7aa3f5a84121656ca972b3caaf4bfaad7cf6915ecd13cdd3a0150722933ed8b6"
+locus = "Liber XI, PL 25, cols. 339–340, leaf n169"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "The lemma for 36:16–38 begins at the foot of col. 340. An independent transcription must join all four leaves to represent the complete unit."
+missing_criteria = ["verified-transcription"]
+scripture_extents = [{ token = "Ezech", first_chapter = 36, first_verse = 16, last_chapter = 36, last_verse = 38 }]
+binding_sha256 = "4e24dfce9c3a207e75c2f9dfcdcfbf946fb33546a87a6f11f6fb211fe3c13860"
+
+[[sources]]
+id = "jerome-ezekiel-print-n170"
+binding_index = 108
+source_id = "artifact.jerome.commentarii-in-hiezechielem.migne-pl-25-paris-1845.ia-leaf-n170-0416aa62"
+source_fingerprint = "sha256:f7ad3959ecb664c9ab9106e2cde12efcfc7f112a21c449c44388238b94643a17"
+locus = "Liber XI, PL 25, cols. 341–342, leaf n170"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "Column 342 begins the explanation and applies the water to Baptism. An independent transcription must join all four leaves to represent the complete unit."
+missing_criteria = ["verified-transcription"]
+scripture_extents = [{ token = "Ezech", first_chapter = 36, first_verse = 16, last_chapter = 36, last_verse = 38 }]
+binding_sha256 = "6d3c5deacf057fd06d4ee07d4ba63179a1659a17aae10890a789b438d864fd7e"
+
+[[sources]]
+id = "jerome-ezekiel-print-n171"
+binding_index = 109
+source_id = "artifact.jerome.commentarii-in-hiezechielem.migne-pl-25-paris-1845.ia-leaf-n171-ea32d11c"
+source_fingerprint = "sha256:8132ac1fded37c3a4bbd5a00145b89634d50bb7d77d69192297a2ca741ae5dfa"
+locus = "Liber XI, PL 25, cols. 343–344, leaf n171"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "The ecclesial reading continues and the tropological reading applies the water to penitents. An independent transcription must join all four leaves to represent the complete unit."
+missing_criteria = ["verified-transcription"]
+scripture_extents = [{ token = "Ezech", first_chapter = 36, first_verse = 16, last_chapter = 36, last_verse = 38 }]
+binding_sha256 = "6e3e1996b5276edda6d4e90738859670ab1611a1a458e9d4f0b50fcb1a90e942"
+
+[[sources]]
+id = "jerome-ezekiel-print-n172"
+binding_index = 110
+source_id = "artifact.jerome.commentarii-in-hiezechielem.migne-pl-25-paris-1845.ia-leaf-n172-3bfbf846"
+source_fingerprint = "sha256:3a9a32a844e5cd20d865d6ffa72c4b794310f230482c58da61dba84d2a7b1ee1"
+locus = "Liber XI, PL 25, cols. 345–346, leaf n172"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "Column 345 ends the interpretation immediately before the lemma on 37:1ff. An independent transcription must join all four leaves to represent the complete unit."
+missing_criteria = ["verified-transcription"]
+scripture_extents = [{ token = "Ezech", first_chapter = 36, first_verse = 16, last_chapter = 36, last_verse = 38 }]
+binding_sha256 = "3aee9184adf8194665a5ba9ff5588de2ed2ca03057954d4c46d73e377305086a"
+
+[[sources]]
+id = "bede-first-peter-sprinkling-transcription"
+binding_index = 111
+source_id = "artifact.bede.super-epistolas-catholicas-expositio.latin-migne-pl93.first-peter-1-3-5-8204f33f"
+source_fingerprint = "sha256:b379dc7cd8499a2d0ff956a5042b14676873708b6a91d9aaa62d4f1a36b5a084"
+locus = "In primam epistolam Petri, cap. I, PL 93 cols. 42–43, five successive lemmata on 1:3–5"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Five complete Latin paragraphs collated against the printed page images."
+passage_ids = ["passage.bede.super-epistolas-catholicas-expositio.latin-migne-pl93.first-peter-1-3-benedictus", "passage.bede.super-epistolas-catholicas-expositio.latin-migne-pl93.first-peter-1-3-regeneravit", "passage.bede.super-epistolas-catholicas-expositio.latin-migne-pl93.first-peter-1-4-incorruptibilem", "passage.bede.super-epistolas-catholicas-expositio.latin-migne-pl93.first-peter-1-4-conservatam", "passage.bede.super-epistolas-catholicas-expositio.latin-migne-pl93.first-peter-1-5-custodimini"]
+binding_sha256 = "e04a2df06371b64f352df859bd5b74ffc11ee73611f8d888fbf8a9f35f7f1547"
