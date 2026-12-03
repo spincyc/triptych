@@ -9,7 +9,7 @@ numbering_note: 'Psalm loci are vulgate numbering, not Hebrew, though the book n
   Psalms 24 is Ad te levavi. Every other book stands as its missal printed it, which is the
   Vulgate''s division for roman-1962 and the Lectionary''s for postconciliar; where those
   differ by a chapter the citation is listed under refused_loci or misrouted_citations below.'
-discovery_sha256: sha256:e7ea4feb0cc488e6481d69f08a3cde541609ae77ec6a5789701c6c5ffd1ca6e1
+discovery_sha256: sha256:83a19089313060db3f56f04449d474c01e193fb9e32c57d8f351fc5d18a7e9ec
 max_results_per_passage: 20
 max_results_per_mass: 20
 mass_count: 1097
@@ -31156,7 +31156,7 @@ masses:
     score: 1.0
     passages:
     - Matthew 1:1-1:17
-  - work_id: null
+  - work_id: work.ambrose.de-patriarchis
     author: Ambrose of Milan
     title: De patriarchis
     date: '397'
@@ -75835,7 +75835,7 @@ masses:
     score: 1.0
     passages:
     - Matthew 10:24-10:33
-  - work_id: null
+  - work_id: work.ambrose.de-patriarchis
     author: Ambrose of Milan
     title: De patriarchis
     date: '397'
@@ -282447,11 +282447,6 @@ corpus:
   role: doctor
 - work_id: null
   author: Ambrose of Milan
-  title: De patriarchis
-  date: '397'
-  role: church-father
-- work_id: null
-  author: Ambrose of Milan
   title: Explanatio Psalmorum XII
   date: '397'
   role: doctor
@@ -283160,6 +283155,11 @@ corpus:
   title: Interrogationes et responsiones in Genesim
   date: '804'
   role: saintly
+- work_id: work.ambrose.de-patriarchis
+  author: Ambrose of Milan
+  title: De patriarchis
+  date: '397'
+  role: church-father
 - work_id: work.ambrose.expositio-evangelii-secundum-lucam
   author: Ambrose of Milan
   title: Expositio Evangelii secundum Lucam
