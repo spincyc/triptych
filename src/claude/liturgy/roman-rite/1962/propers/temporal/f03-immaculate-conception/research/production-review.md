@@ -1202,3 +1202,20 @@ Disposition: `PASS` (0 blocking, 1 revise).
 The three apparatus mentions the review lists as not graded are left as they
 are. They name words outside the appointed texts, and under the propers
 guidance their accents are a transformation rather than a variant.
+
+### Web inspection advisory, 2026-12-03
+
+The independent inspection of the corrected study reader passed. It noted
+one advisory of the same kind as COR-003. Two passages give the Vulgate's
+*quasi sponsum decoratum corona*, the clause of Isa 61:10 that the Introit
+omits, with the Missal's accents. The Clementine Vulgate prints it bare
+(Is 61:10). Both now read *quasi sponsum decoratum corona*:
+`sections/05-appointed-texts.tex` line 59 and
+`sections/10-each-element.tex` line 65. Nothing else changed.
+
+The inspection's two other advisories are left for their owners. The
+generated date evidence prints "’David, King,’" with a closing mark at its
+start, which belongs to the shared chronology generator. The saved
+`research/chronology-annotations.tex` still says "The Gospel of St Luke"
+where main's chronology now says "Luke"; that file is a sealed research
+record and is not used for rendering.
