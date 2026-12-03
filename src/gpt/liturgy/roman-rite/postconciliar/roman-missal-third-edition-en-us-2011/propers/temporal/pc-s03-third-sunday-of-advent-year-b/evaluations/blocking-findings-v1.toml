@@ -49,12 +49,12 @@ provider = "gpt"
 run_id = "31147b2117c42595"
 workflow = "proper-study"
 workflow_version = 20
-stage = "research-review"
-iteration = 5
+stage = "study-review"
+iteration = 2
 disposition = "PASS"
 standing = 0
 accepted_count = 0
-advisory_count = 4
+advisory_count = 6
 observation_count = 0
 
 [[stages]]
@@ -83,14 +83,14 @@ observation_count = 0
 
 [[stages]]
 stage = "study-review"
-iteration = 1
+iteration = 2
 disposition = "PASS"
 run_id = "31147b2117c42595"
 workflow = "proper-study"
 workflow_version = 20
 standing = 0
 accepted_count = 0
-advisory_count = 1
+advisory_count = 3
 observation_count = 0
 
 [[stages]]
@@ -131,8 +131,24 @@ required_result = "Carry the Collect's object of joy into the opening sentence. 
 
 [[advisories]]
 stage = "study-review"
-id = "STU-NOTE-001"
+id = "STU-ISAIAH-SPEAKER"
 severity = "advisory"
-location = "research/interpretations.md:23, compared with sections/40-clothed-in-salvation.tex:11 and research/production-review.md:15"
-problem = "The research note still describes the people as thanking God for clothes that protect them from misery. The revised study correctly explains Aquinas's comparison at Isaiah 61:10. The distinction is worth keeping when the companions use the note."
-required_result = "When revising the research note, say that the people thank God for benefits that shelter them from misery as garments shelter their wearer. The study already gives that explanation."
+location = "sections/00-opening.tex:7, opening sentence"
+problem = "The opening puts Isaiah in the audience hearing an anointed messenger. Isaiah 61:1 gives the speaker’s commission in the first person and leaves his identity open. The study later explains that Aquinas allows Isaiah himself to speak."
+required_result = "Keep the question open in the introduction. For example, “In Isaiah, an anointed messenger announces release to captives.”"
+
+[[advisories]]
+stage = "study-review"
+id = "STU-LECTIONARY-SHARING"
+severity = "advisory"
+location = "sections/90-apparatus.tex:3, sentence on the five Lectionary units"
+problem = "Saying the five units are “particular to Year B” suggests that each is exclusive to this cycle. In fact, as sections/10-treatment.tex:29 correctly notes, the Ordo at no. 8 takes its Alleluia from no. 7. The U.S. entry for no. 9 also gives Isaiah 61:1 as cited in Luke 4:18."
+required_result = "Identify the group as the combination appointed in no. 8. For example, “Lectionary no. 8 gives the readings, canticle and Alleluia for Year B.”"
+
+[[advisories]]
+stage = "study-review"
+id = "STU-PSALM85-LAND"
+severity = "advisory"
+location = "sections/90-apparatus.tex:24, description of the sung Psalm 85 (Vulgate 84)"
+problem = "“The thirsty land” is presented alongside the meeting of justice and peace as something heard in this sung psalm. Verses 9–14 describe glory dwelling in the land, truth springing from it and the earth yielding fruit. They give no description of thirst."
+required_result = "Use an image from the sung strophes, such as truth springing from the earth in verse 12, or omit “the thirsty land” and keep the remaining two images."
