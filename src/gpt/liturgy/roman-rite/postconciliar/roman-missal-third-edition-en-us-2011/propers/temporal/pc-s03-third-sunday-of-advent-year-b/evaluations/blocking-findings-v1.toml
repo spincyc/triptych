@@ -49,12 +49,12 @@ provider = "gpt"
 run_id = "31147b2117c42595"
 workflow = "proper-study"
 workflow_version = 20
-stage = "study-review"
+stage = "synthesis-review"
 iteration = 2
 disposition = "PASS"
 standing = 0
 accepted_count = 0
-advisory_count = 6
+advisory_count = 8
 observation_count = 0
 
 [[stages]]
@@ -95,14 +95,14 @@ observation_count = 0
 
 [[stages]]
 stage = "synthesis-review"
-iteration = 1
+iteration = 2
 disposition = "PASS"
 run_id = "31147b2117c42595"
 workflow = "proper-study"
 workflow_version = 20
 standing = 0
 accepted_count = 0
-advisory_count = 0
+advisory_count = 2
 observation_count = 0
 
 [[advisories]]
@@ -152,3 +152,19 @@ severity = "advisory"
 location = "sections/90-apparatus.tex:24, description of the sung Psalm 85 (Vulgate 84)"
 problem = "“The thirsty land” is presented alongside the meeting of justice and peace as something heard in this sung psalm. Verses 9–14 describe glory dwelling in the land, truth springing from it and the earth yielding fruit. They give no description of thirst."
 required_result = "Use an image from the sung strophes, such as truth springing from the earth in verse 12, or omit “the thirsty land” and keep the remaining two images."
+
+[[advisories]]
+stage = "synthesis-review"
+id = "SYN-MARIAN-GREETING"
+severity = "advisory"
+location = "sections/synthesis-05-commentary.tex:10"
+problem = "The description of the Offertory passes from Gabriel's greeting to the blessing among women and then to Elizabeth's blessing of the child. A reader opening the modern U.S. biblical text finds the blessing among women at Luke 1:42 on Elizabeth's lips. Ambrose's text also gives that blessing to Gabriel at 1:28. The paragraph leaves the reason for the difference implicit."
+required_result = "In this paragraph or its existing footnote, say that Ambrose reads the blessing among women in both greetings, while the NABRE gives it to Elizabeth at Luke 1:42. Keep the existing distinction between the chant's ending and Elizabeth's further words."
+
+[[advisories]]
+stage = "synthesis-review"
+id = "SYN-JEROME-BIBLIOGRAPHY"
+severity = "advisory"
+location = "sections/synthesis-90-apparatus.tex:25"
+problem = "The reference for Jerome's Commentary on Isaiah specifies book XVII alone. The themes section also cites book X on Isaiah 35:3–10 in its account of the Communion antiphon. Its footnote gives the correct locus, but a reader starting in References sees only the book containing Isaiah 61."
+required_result = "List books X and XVII in the Isaiah entry, retaining the chapter-specific footnotes in the text."
