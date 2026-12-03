@@ -34,7 +34,14 @@ once in each chapter it interprets.
 [Book counts and witnesses](docs/septuagint-index.md) ·
 [Verse cross-references](src/sources/commentary/fragment-loci.yaml)
 
-Reader product, release binding and corpus-index verification are in progress.
+Source validation and all 183 Catena regression tests passed. The sealed
+release contains 33,108 files in 13 products. All 211 new passage texts and
+283 chapter memberships matched their source records, and 3,387 verse checks
+across 117 chapters confirmed the passages’ inclusion or absence. Chromium
+and Lectern each passed the same 66 verse and language checks and opened
+28 passage bodies, including the linked English excerpt of Ambrose III.30.
+The indexed reader covers 91,315 files and 62,568 source records. The work
+is committed locally on `feature/catena`.
 
 ## Pentateuch commentary, 3 December 2026
 

@@ -4,7 +4,7 @@ schema_version = 1
 id = "historical-books-catena-2026-12-03"
 owner = "guidance/catena.md"
 promise = "Source, ingest and cross-reference applicable commentary for Joshua, Judges, Ruth, 1 Samuel and 2 Samuel."
-state = "in_progress"
+state = "complete"
 
   [[deliverables.requirements]]
   id = "historical-books-texts"
@@ -15,7 +15,7 @@ state = "in_progress"
   [[deliverables.requirements]]
   id = "historical-books-readers"
   criterion = "The source validator, Catena accounting, regenerated book counts and reader projections agree on the new holdings."
-  status = "open"
+  status = "pass"
   evidence = ["docs/septuagint-index.md", "release/browser-products.json", "src/index/readers.json", "PROJECT-WORK.md"]
 
 [[deliverables]]
