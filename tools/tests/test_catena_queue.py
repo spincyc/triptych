@@ -3,6 +3,8 @@ import hashlib
 import json
 import sys
 import tempfile
+import tomllib
+from unittest.mock import patch
 import unittest
 from pathlib import Path
 
@@ -22,6 +24,42 @@ class TestQueueIdentities(unittest.TestCase):
         self.assertTrue(names.resolve("A", "Sermons")[0].startswith("lead:"))
         with self.assertRaisesRegex(ValueError, "Conflicting"):
             names.identify("A", "On Psalms", "work.a.second")
+
+
+class TestParagraphConcordance(unittest.TestCase):
+    def test_two_english_labels_in_one_passage_remain_distinct(self):
+        root = Path(__file__).resolve().parents[2]
+        work = root / "src/sources/works/augustine/de-genesi-ad-litteram-imperfectus-liber"
+        manifest = next(work.rglob("zycha-image-concordance-*/artifact.toml"))
+        concordance = root / queue.read_toml(manifest)["path"]
+        catalog = {"editions": {}, "artifacts": {}}
+        expressions = {}
+        register = queue.read_toml(root / queue.REGISTER)
+        for row in register["expressions"]:
+            if row["work_id"] != "work.augustine.de-genesi-ad-litteram-imperfectus-liber":
+                continue
+            eid = row["edition_id"]
+            edition = next(p for p in work.glob("editions/*/edition.toml") if queue.read_toml(p)["id"] == eid)
+            catalog["editions"][eid] = {"path": edition}
+            aid = row["artifact_id"]
+            artifact = next(p for p in edition.parent.glob("artifacts/*/artifact.toml") if queue.read_toml(p)["id"] == aid)
+            catalog["artifacts"][aid] = {"path": artifact}
+            assignments = {}
+            for source in edition.parent.glob("passages/*.toml"):
+                passage = queue.read_toml(source)
+                assignments[passage["locus"]] = [passage["id"]]
+            expressions[eid] = dict(row, admitted={**assignments, **row.get("bindings", {})}, non_exegetical={})
+        result = queue.paragraph_concordance(root, {"path": manifest}, catalog, expressions)
+        self.assertEqual(result["correspondences"], 63)
+        data = tomllib.loads(concordance.read_text())
+        first, second = [r for r in data["correspondences"] if r["english_locus"] in {"8.30", "9.30"}]
+        self.assertEqual(first["english_passage_id"], second["english_passage_id"])
+        self.assertNotEqual(first["latin_chapter"], second["latin_chapter"])
+        second["english_text_lines"] = first["english_text_lines"]
+        original = queue.read_toml
+        with patch.object(queue, "read_toml", side_effect=lambda p: data if p == concordance else original(p)):
+            with self.assertRaisesRegex(ValueError, "bounds for 9.30"):
+                queue.paragraph_concordance(root, {"path": manifest}, catalog, expressions)
 
 
 class TestCatalogueLeads(unittest.TestCase):

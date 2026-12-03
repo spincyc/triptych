@@ -29,10 +29,10 @@ areas awaiting collation and translation findings independently.
 | Bede, *Thirty Questions on Kings* | Giles, 1844, pp. 232–261 | Complete Latin letter and all 30 questions through *Amen*. The questions carry 72 discrete Scripture ranges. The English translation has its own recorded acquisition limit. |
 | Ambrose, *De patriarchis* | Schenkl, CSEL 32.2, pp. 125–160, via the Leipzig edition | All 59 sections in 12 chapters checked against the printing. Their 170 ranges reach 22 books. McHugh’s English has an identified reuse limit. |
 | Augustine, *De Genesi ad litteram imperfectus liber* | Isabella Image, revision 4, 2020 | All 63 printed section labels accounted for, including four prefatory units. The remaining 59 labels map to 46 reader passages. |
-| Augustine, same work in Latin | Zycha, CSEL 28.1, pp. 457–503, and Leipzig TEI | Complete Latin acquired. Collate the 16 native chapters against the Harvard copy. The English labels differ from Zycha’s divisions. |
+| Augustine, same work in Latin | Zycha, CSEL 28.1, pp. 457–503, and Leipzig TEI | All 16 Latin chapters checked against Harvard and Getty copies. One prefatory chapter and fifteen exegetical chapters are accounted for. The [concordance](src/sources/works/augustine/de-genesi-ad-litteram-imperfectus-liber/editions/zycha-csel-28-1-leipzig-2014/artifacts/zycha-image-concordance-df1db748/concordance.toml) maps the 63 print paragraphs to the English sections. |
 
-This intake adds 110 distinct fragments, taking source-level coverage to
-2,948 across 52 books. Continue the Genesis catalogue search, verify Ambrose’s
+The first intake added 110 distinct fragments. The complete Augustine Latin
+adds fifteen more, bringing source-level coverage to 2,963 across 52 books. Continue the Genesis catalogue search, verify Ambrose’s
 separate *De Ioseph*, and use the three-constituent CSEL 28.1 volume for
 Augustine’s other Genesis and Heptateuch works. The complete Leipzig witness
 of his *Locutiones* has 735 numbered entries across seven books (213, 160, 62,

@@ -1,0 +1,21 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.augustine.de-genesi-ad-litteram-imperfectus-liber.zycha-csel-28-1-leipzig-2014.complete-latin-text-2de5f35d"
+edition_id = "edition.augustine.de-genesi-ad-litteram-imperfectus-liber.zycha-csel-28-1-leipzig-2014"
+artifact_type = "checked-transcription"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+path = "src/sources/works/augustine/de-genesi-ad-litteram-imperfectus-liber/editions/zycha-csel-28-1-leipzig-2014/artifacts/complete-latin-text-2de5f35d/text.txt"
+encoding = "utf-8"
+sha256 = "2de5f35d5728e3abd54c9f1e814427d71c55a4d7912a5eb7daa1a4f4879cff99"
+byte_size = 69613
+source_url = "https://raw.githubusercontent.com/OpenGreekAndLatin/csel-dev/2813e3a52b4206df0324299e5110e5bd0d95cee4/data/stoa0040/stoa042/stoa0040.stoa042.opp-lat1.xml"
+rights_status = "licensed"
+license = "CC-BY-SA-4.0"
+rights_basis = "Adapted from the 2014 University of Leipzig TEI. Jouve performed the OCR, correction and encoding of Joseph Zycha’s 1894 CSEL 28.1 Latin text. The TEI header licenses this digital edition under Creative Commons Attribution-ShareAlike 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). This corrected, normalized transcription is distributed under the same license. The unchanged XML preserves the full credits."
+rights_jurisdiction = "International"
+provenance = "Complete running text of the sixteen numbered chapters, Zycha (1894), pp. 459–503, collated with the Harvard copy (artifact.augustine.de-genesi-ad-litteram-imperfectus-liber.zycha-csel-28-1-1894.harvard-google-pdf-981b8d40). The separately digitized Getty Research Institute copy, https://archive.org/download/sanctiaureliaugu281augu/sanctiaureliaugu281augu.pdf (PDF pp. 485–529, SHA-256 81afc2b961c5f7c6efec45c0a11e26f460b81469662f5f2ac21f49b687b6591a), was also compared. The title, variants, biblical references and information about the later addition remain in the underlying witnesses."
+retrieved = "2026-12-03"
+derived_from = "artifact.augustine.de-genesi-ad-litteram-imperfectus-liber.zycha-csel-28-1-leipzig-2014.tei-ca2d77b0"
+transformation = "Extract authorial paragraphs in order from the TEI body. Exclude editorial headings, references, apparatus, running furniture, XML line markers and pagination. Restore the printed paragraph before Et dixit deus: faciamus on p. 497, line 5. Keep the sixteen native numbered chapter boundaries in the passage records. One UTF-8 line per printed paragraph, joined across wrapped words. Standardize whitespace and reproduce the printed quotation marks and Greek. Repairs from the images include siue and Iesum (460), tu quis (461), tunc (463), χάος and nusquam (466), lingua (471), Φαίνων (480 and 487), Φαέθοντα (487), sol (489), confusione (491), the damaged final ut on p. 492 line 1, and similitudo (500). Remove the apparatus continuation om. V wrongly included by TEI on p. 493. Retain printed readings including caelum at terram (465), abysum (466), doctitantem (477), non ipsam rationem (478) and the shorter image passage (498)."
+indexable = true

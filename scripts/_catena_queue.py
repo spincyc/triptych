@@ -199,6 +199,53 @@ def expression_progress(root, row, library, edges, non_exegetical):
     }
 
 
+def paragraph_concordance(root, artifact, library, expressions):
+    manifest = read_toml(root / artifact["path"])
+    data = read_toml(root / manifest["path"])
+    if data.get("schema") != 1 or manifest["edition_id"] != data.get("latin_edition_id"):
+        raise ValueError(f"{manifest['id']}: unknown concordance schema or owning edition")
+    sides = {}
+    for language in ("latin", "english"):
+        eid = data[f"{language}_edition_id"]
+        aid = data[f"{language}_artifact_id"]
+        expression = expressions.get(eid, {})
+        if (expression.get("work_id") != data["work_id"] or expression.get("artifact_id") != aid
+                or expression.get("sha256") != data[f"{language}_sha256"]):
+            raise ValueError(f"{manifest['id']}: stale {language} expression")
+        source = read_toml(root / library["artifacts"][aid]["path"])
+        lines = (root / source["path"]).read_text(encoding="utf-8").splitlines()
+        edition = (root / library["editions"][eid]["path"]).parent
+        records = [read_toml(p) for p in (edition / "passages").glob("*.toml")]
+        sides[language] = (expression, lines, {p["id"]: p for p in records})
+    latin, latin_lines, latin_records = sides["latin"]
+    english, english_lines, english_records = sides["english"]
+    rows = data["correspondences"]
+    if ([r["english_locus"] for r in rows] != english["units"] or
+            [r["latin_paragraph_line"] for r in rows] != list(range(1, len(latin_lines) + 1))):
+        raise ValueError(f"{manifest['id']}: incomplete paragraph concordance")
+    latin_units = {**latin["admitted"], **latin["non_exegetical"]}
+    english_units = {**english["admitted"], **english["non_exegetical"]}
+    previous_print_end = (0, 0)
+    previous_english_end = 0
+    for row in rows:
+        line, chapter, unit = row["latin_paragraph_line"], row["latin_chapter"], row["english_locus"]
+        first, last = row["english_text_lines"]
+        pid = row["english_passage_id"]
+        start, end = tuple(row["latin_print_start"]), tuple(row["latin_print_end"])
+        if (len(start) != 2 or len(end) != 2 or min(*start, *end) < 1 or not previous_print_end < start <= end
+                or not previous_english_end < first <= last <= len(english_lines)
+                or not latin_lines[line - 1].startswith(row["latin_incipit"])
+                or not latin_lines[line - 1].endswith(row["latin_explicit"])
+                or not any(a <= line <= b for lid in latin_units.get(chapter, [])
+                           for a, b in latin_records[lid]["physical_line_ranges"])
+                or pid not in english_units.get(unit, [])
+                or not any(a <= first <= last <= b for a, b in english_records[pid]["physical_line_ranges"])
+                or not english_lines[first - 1].startswith(f"({unit})")):
+            raise ValueError(f"{manifest['id']}: inconsistent Latin or English bounds for {unit}")
+        previous_print_end, previous_english_end = end, last
+    return {"artifact_id": manifest["id"], "path": manifest["path"], "correspondences": len(rows)}
+
+
 def action(row):
     if row["scope"] == "excluded":
         return "excluded"
@@ -407,6 +454,12 @@ def report(root=_catena.ROOT, *, book=None, work=None):
         seen_editions.add(eid)
         entry(expression["work_id"])["expressions"].append(expression_progress(root, expression, library, edges, non_exegetical))
 
+    for artifact in library["artifacts"].values():
+        if artifact["artifact_type"] == "latin-english-paragraph-concordance":
+            row = entry(library["editions"][artifact["edition_id"]]["work_id"])
+            expressions = {e["edition_id"]: e for e in row["expressions"]}
+            row.setdefault("concordances", []).append(paragraph_concordance(root, artifact, library, expressions))
+
     # Containment records can name a work within another work; return the
     # documented locator and tentative identity without collapsing either row.
     containers = defaultdict(list)
@@ -496,6 +549,8 @@ def render(payload, *, focused):
                     print(f"  {len(exp['reviewed'])}/{len(exp['units'])} units signed off; next: {', '.join(exp['pending'][:5]) or 'none'}")
                 for unit, reason in exp["gaps"].items():
                     print(f"  {unit} — {reason}")
+            for concordance in row.get("concordances", []):
+                print(f"  Latin–English concordance ({concordance['correspondences']} paragraphs): {concordance['path']}")
             if row["next_action"] == "original-verified-english-gap":
                 for finding in row.get("translation_findings", []):
                     if finding["language"] == "en":

@@ -68,6 +68,12 @@ tools/tpt commentary-work-index queue --work work.bede.in-regum-librum-xxx-quaes
 tools/tpt index-bible septuagint --coverage
 ```
 
+For bilingual editions with different divisions, a source concordance can
+locate part of a passage in both expressions. The [Augustine Genesis concordance](../works/augustine/de-genesi-ad-litteram-imperfectus-liber/editions/zycha-csel-28-1-leipzig-2014/artifacts/zycha-image-concordance-df1db748/concordance.toml)
+pins both complete texts and identifies each of the 63 printed paragraphs.
+For example, Image’s 8.30 and 9.30 share one English passage record but
+correspond to opposite sides of a Latin chapter boundary.
+
 ## Account for held commentary
 
 `tools/tpt commentary-work-index audit` inventories every work, edition,
