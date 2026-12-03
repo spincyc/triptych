@@ -27,3 +27,15 @@ At concise revision 1 the author checked Thomas's two explanations of Isaiah 61 
 The adult parish homily for 13 December 2026 follows “Why the light has a witness.” The detail that changes the listener's understanding of the interview is John 1:7, where others are to believe *through* the Baptist. John's refusal of the Messiah's title leaves him with a real service to perform for the hearers Christ wishes to reach. Augustine, *Tractates on John* II.5–8, distinguishes the sunlit mountain from the sun. Chrysostom, *Homilies on John* VI.1–2, reads John 1:7 with 5:34 and asks who needs to hear the witness. The speech moves from John 1:19–28 to the next day's identification in 1:29, then to the grief addressed in 1 Thessalonians 4:13–18 and Paul's own prayer for his hearers in 5:23–24. The petition for joy in the Sunday Collect (U.S. Missal, p. 153) admits the person who misses a teacher of faith at Christmas.
 
 A silent reading for one hearing distinguished the next day's words from Sunday's proclamation, and checked the change of addressee as Paul begins to pray. The invitation to thank God by name for a person through whom one came to faith follows from John 1:7. The previous two parish homilies asked the listener to keep a promised visit and to pay money owed. TeXcount reports 1,054 words in the spoken component. Estimated delivery at 100 words per minute is 10 minutes 32 seconds. There was no timed human delivery.
+
+## Source validation
+
+At artifact validation 0, the content schema and its owning validators reported zero errors for the three outputs. The source contract passed, the generated entrypoints and chronology were current, and the shared generation record passed its provenance check. The content SHA-256 was `5ee1522a2dba4542226d6031373014b8a750e36b374edb0251566e9cb950f9e7` and the evidence metadata SHA-256 was `4bf1f5300d2c4b49656e12034f38698a597d8affc2d074ace0625742bf39653c`.
+
+| Entrypoint | Output identity (SHA-256) |
+| --- | --- |
+| `main.tex` | `1de8b02c2b2bc14e980f7b4b5dc4a5571ff13216bd64b3ccbf9a99a1bc17afb5` |
+| `synthesis.tex` | `27d6e98adc1a192f39cffad11f5bff1f9dc3d71673309c580e542c5edf4b320a` |
+| `homily.tex` | `e062a80598a7bc2e374521c820834b7b2c232d162b2214480a2aaff1f3f22cb0` |
+
+All four accepted review results matched their recorded file hashes. The current inputs matched the expansive and concise reviews at iteration 1 and the homily review at iteration 0. Research review 2 predates the corrections to the two English Jerome bindings and the corresponding disposition hashes. These two files account for the entire difference from its reviewed inputs. The corrected evidence needs fresh research review.
