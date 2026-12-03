@@ -102,6 +102,15 @@ def service_endpoint(root: Path) -> str:
     return value.rstrip("/")
 
 
+def _unreadable(identity: str, record: str, path: str, error: Exception) -> str:
+    """Name the admission record an output lacks, or the one that would not read."""
+    if isinstance(error, FileNotFoundError):
+        detail = f"no {record} {path}"
+    else:
+        detail = str(error) if path in str(error) else f"{path}: {error}"
+    return f"cannot read publication disposition: {identity}: {detail}"
+
+
 def _admitted_recipes(root: Path, inputs: set | None = None) -> list[dict]:
     """Every declared publication output and Bible, less withdrawals and holds."""
     from _print_document import recipes
@@ -113,10 +122,13 @@ def _admitted_recipes(root: Path, inputs: set | None = None) -> list[dict]:
             inputs.update((declared, disposition))
         try:
             declaration = tomllib.loads((root / declared).read_text(encoding="utf-8"))
+        except (OSError, ValueError) as error:
+            raise NativePrintError(_unreadable(recipe["id"], "web-edition declaration", declared, error)) from error
+        try:
             from _document_schema import release_record
             release = release_record(root, root / disposition)
         except (OSError, ValueError) as error:
-            raise NativePrintError("cannot read publication disposition: " + recipe["id"]) from error
+            raise NativePrintError(_unreadable(recipe["id"], "release record", disposition, error)) from error
         _need(release.get("id") == recipe["document"] and release.get("status") in {"alpha", "hold"},
               "publication release identity or disposition is invalid: " + recipe["id"])
         if not declaration.get("withdrawn") and release["status"] != "hold":

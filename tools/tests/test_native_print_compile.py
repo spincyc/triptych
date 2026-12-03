@@ -6,19 +6,23 @@ an engine skip where it is absent; the parsing and set checks never do.
 """
 from __future__ import annotations
 
+from contextlib import redirect_stderr
 import gzip
 import hashlib
+import io
 import json
 from pathlib import Path
 import shutil
 import sys
 import tempfile
 import unittest
+from unittest import mock
 
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "scripts"))
 import _native_print_bundles as bundles
 import _native_print_compile as gate
+import _print_document as print_document
 
 REVISION = "0" * 40
 IDENTITY = "publication:gpt/tests/synthetic"
@@ -146,6 +150,28 @@ class PureChecks(Workspace):
         with self.assertRaisesRegex(gate.CompileError, "did not prepare"):
             self.prepare()
         self.assertTrue((self.out / "keep.txt").is_file())
+
+    def test_prepare_names_the_admission_record_a_publication_lacks(self):
+        # A draft leaf is a print recipe before it has a release record; the
+        # refusal names the record to write rather than only the output.
+        identity = "publication:claude/articles/faith/no-release-yet"
+        for canonical, missing in (
+                ("articles/faith/ontological-vertigo",
+                 "no release record release/publications/claude/articles/faith/no-release-yet.json"),
+                ("articles/faith/no-such-leaf",
+                 "no web-edition declaration src/claude/articles/faith/no-such-leaf/web-edition.toml")):
+            def recipes(root, *, family=None, provider=None):
+                return [] if family != "publication" else [{
+                    "id": identity, "family": "publication", "provider": "claude", "canonical": canonical,
+                    "document": "articles/faith/no-release-yet", "edition": "main", "title": "Draft"}]
+            errors = io.StringIO()
+            with self.subTest(canonical=canonical), \
+                    mock.patch.object(print_document, "recipes", recipes), redirect_stderr(errors):
+                status = gate.main(["prepare", "--out", str(self.out), "--only", identity])
+                self.assertEqual(status, 2)
+                self.assertEqual(errors.getvalue(), "native-print-compile: cannot read publication "
+                                 f"disposition: {identity}: {missing}\n")
+        self.assertFalse(self.out.exists())
 
 
 class ShardChecks(Workspace):
