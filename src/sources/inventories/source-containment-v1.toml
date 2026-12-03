@@ -746,8 +746,8 @@ unresolved = "Only the Isaiah, Psalms and Jeremiah constituents are recorded her
 author = "Thomas Aquinas"
 title = "Expositio super Isaiam ad litteram"
 work_id = "work.thomas-aquinas.expositio-super-isaiam-ad-litteram"
-locator = "chapter 55 bounded by segment; the rest of the commentary is not claimed"
-basis = "Segments segment.thomas-aquinas.expositio-super-isaiam-ad-litteram.1863-parma.isaiah55-facsimile and .isaiah55-ocr."
+locator = "chapter 55 and the exposition of 35:3-6 (printed p. 519) bounded by segment; the rest of the commentary is not claimed"
+basis = "Segments segment.thomas-aquinas.expositio-super-isaiam-ad-litteram.1863-parma.isaiah55-facsimile, .isaiah55-ocr and .isaiah-35-3-6-checked-text."
 
 [[containers.constituents]]
 author = "Thomas Aquinas"
@@ -769,7 +769,7 @@ id = "work.thomas-aquinas.in-omnes-pauli-epistolas-commentaria"
 manifest_sha256 = "06bb6a660ea3e7d48fdfbf5c8bf685c8818454bc089eed657ae701e2449420cb"
 status = "partial"
 basis = "Description: 'Collected Latin commentaries on the Pauline epistles, published in multiple volumes; an acquired volume is not the complete collection.' Edition notes: 'Volume II begins with 2 Corinthians and contains Ephesians.'"
-unresolved = "Only volume II is held, and its contents beyond 2 Corinthians and Ephesians are not enumerated in the record."
+unresolved = "Only volume II is held, and its contents beyond 2 Corinthians, Ephesians and Philippians are not enumerated in the record."
 
 [[containers.constituents]]
 author = "Thomas Aquinas"
@@ -785,6 +785,14 @@ work_id = "work.thomas-aquinas.super-ephesios"
 scripture = ["Ephesians"]
 locator = "printed pp. 312-317 hold chapter 4 lectures 1-2"
 basis = "Segment segment.thomas-aquinas.super-ephesios.dessain-volume-2-1857.complete-commentary-ocr: 'Ephesians title, prologue and six chapters'."
+
+[[containers.constituents]]
+author = "Thomas Aquinas"
+title = "Super Epistolam B. Pauli ad Philippenses lectura"
+work_id = "work.thomas-aquinas.super-philippenses"
+scripture = ["Philippians"]
+locator = "printed pp. 397-399 hold the exposition of 4:4-7; OCR physical lines 38407-42832"
+basis = "The retained volume OCR (book-ocr-2b7b11dc) prints the title, the prologue and chapters 1-4, ending at the Colossians title. Segment segment.thomas-aquinas.super-philippenses.dessain-volume-2-1857.philippians-4-4-7-checked-text bounds the part that was read."
 
 [[containers]]
 id = "work.bonaventure.opera-omnia-quaracchi"
@@ -1569,6 +1577,7 @@ basis = "Description and edition notes. Which books, and so which chapters of Ma
 [[containers.constituents]]
 author = "Origen"
 title = "Commentarii in evangelium Ioannis"
+work_id = "work.origen.commentarii-in-iohannem"
 locator = "in John Patrick's translation"
 basis = "Description: 'Origen's commentaries on Matthew and John'. The extant books are not enumerated."
 
@@ -24358,6 +24367,14 @@ scripture = ["Galatians"]
 locator = "from PG 82:459"
 basis = "Edition notes. The record that owns this layer is the Galatians part of the Pauline commentary above."
 
+[[containers.constituents]]
+author = "Theodoret of Cyrus"
+title = "Interpretatio Epistolae ad Philippenses"
+work_id = "work.theodoret-of-cyrus.interpretatio-epistolae-ad-philippenses"
+scripture = ["Philippians"]
+locator = "PG 82, cols. 585-586, on Philippians 4:4-7"
+basis = "edition.theodoret-of-cyrus.interpretatio-epistolae-ad-philippenses.1864-migne-pg82-paris."
+
 [[containers]]
 id = "artifact.theodoret-of-cyrus.interpretatio-epistolae-ad-galatas.1864-migne-pg82-paris.wikimedia-pdf-7d6dd76e"
 manifest_sha256 = "57e868633bfeaa2fee3e074702be909370dd8dd6867b90ac9324919c19ab1f11"
@@ -24378,6 +24395,14 @@ work_id = "work.theodoret-of-cyrus.interpretatio-epistolae-ad-galatas"
 scripture = ["Galatians"]
 locator = "PG 82:479-484 on artifact pp. 233-235"
 basis = "Artifact notes."
+
+[[containers.constituents]]
+author = "Theodoret of Cyrus"
+title = "Interpretatio Epistolae ad Philippenses"
+work_id = "work.theodoret-of-cyrus.interpretatio-epistolae-ad-philippenses"
+scripture = ["Philippians"]
+locator = "PG 82, cols. 585-586, on Philippians 4:4-7"
+basis = "edition.theodoret-of-cyrus.interpretatio-epistolae-ad-philippenses.1864-migne-pg82-paris."
 
 [[containers]]
 id = "artifact.theodoret-of-cyrus.interpretatio-in-psalmos.migne-pg80-paris-1860.wikimedia-pdf-72ee8714"
@@ -66066,6 +66091,46 @@ work_id = "work.augustine.sermo-191"
 whole = true
 basis = "edition.augustine.sermo-191.1845-migne-pl38 (from column 1009)."
 
+[[containers.constituents]]
+author = "Augustine of Hippo"
+title = "Sermo XXI"
+work_id = "work.augustine.sermo-21"
+whole = true
+locator = "read at col. 143"
+basis = "edition.augustine.sermo-21.1845-migne-pl38."
+
+[[containers.constituents]]
+author = "Augustine of Hippo"
+title = "Sermo XLVI"
+work_id = "work.augustine.sermo-46"
+whole = true
+locator = "read at col. 284"
+basis = "edition.augustine.sermo-46.1845-migne-pl38."
+
+[[containers.constituents]]
+author = "Augustine of Hippo"
+title = "Sermo CLXXI"
+work_id = "work.augustine.sermo-171"
+whole = true
+locator = "read at cols. 933-935"
+basis = "edition.augustine.sermo-171.1845-migne-pl38."
+
+[[containers.constituents]]
+author = "Augustine of Hippo"
+title = "Sermo CCLXXXVIII"
+work_id = "work.augustine.sermo-288"
+whole = true
+locator = "read at cols. 1303-1304 and 1307-1308"
+basis = "edition.augustine.sermo-288.1845-migne-pl38."
+
+[[containers.constituents]]
+author = "Augustine of Hippo"
+title = "Sermo CCXCIII"
+work_id = "work.augustine.sermo-293"
+whole = true
+locator = "read at cols. 1329-1331"
+basis = "edition.augustine.sermo-293.1845-migne-pl38."
+
 [[containers]]
 id = "artifact.augustine.sermo-185.1845-migne-pl38.ia-pdf-829acec8"
 manifest_sha256 = "f62752eebf4a9c3c2b9b7db519d03c97da4d51e489f2d3a63075fe81d18b46d1"
@@ -66086,6 +66151,46 @@ title = "Sermo CXCI"
 work_id = "work.augustine.sermo-191"
 whole = true
 basis = "edition.augustine.sermo-191.1845-migne-pl38 (from column 1009)."
+
+[[containers.constituents]]
+author = "Augustine of Hippo"
+title = "Sermo XXI"
+work_id = "work.augustine.sermo-21"
+whole = true
+locator = "read at col. 143"
+basis = "edition.augustine.sermo-21.1845-migne-pl38."
+
+[[containers.constituents]]
+author = "Augustine of Hippo"
+title = "Sermo XLVI"
+work_id = "work.augustine.sermo-46"
+whole = true
+locator = "read at col. 284"
+basis = "edition.augustine.sermo-46.1845-migne-pl38."
+
+[[containers.constituents]]
+author = "Augustine of Hippo"
+title = "Sermo CLXXI"
+work_id = "work.augustine.sermo-171"
+whole = true
+locator = "read at cols. 933-935"
+basis = "edition.augustine.sermo-171.1845-migne-pl38."
+
+[[containers.constituents]]
+author = "Augustine of Hippo"
+title = "Sermo CCLXXXVIII"
+work_id = "work.augustine.sermo-288"
+whole = true
+locator = "read at cols. 1303-1304 and 1307-1308"
+basis = "edition.augustine.sermo-288.1845-migne-pl38."
+
+[[containers.constituents]]
+author = "Augustine of Hippo"
+title = "Sermo CCXCIII"
+work_id = "work.augustine.sermo-293"
+whole = true
+locator = "read at cols. 1329-1331"
+basis = "edition.augustine.sermo-293.1845-migne-pl38."
 
 [[containers]]
 id = "work.thomas-nimmo-taylor.soeur-therese-of-lisieux"
