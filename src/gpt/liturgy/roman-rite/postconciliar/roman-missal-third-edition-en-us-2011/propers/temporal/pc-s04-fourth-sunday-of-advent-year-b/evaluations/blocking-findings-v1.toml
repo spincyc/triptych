@@ -49,9 +49,21 @@ provider = "gpt"
 run_id = "064ec68e4dfdf252"
 workflow = "proper-study"
 workflow_version = 20
-stage = "synthesis-review"
-iteration = 1
+stage = "homily-review"
+iteration = 0
 disposition = "PASS"
+standing = 0
+accepted_count = 0
+advisory_count = 4
+observation_count = 0
+
+[[stages]]
+stage = "homily-review"
+iteration = 0
+disposition = "PASS"
+run_id = "064ec68e4dfdf252"
+workflow = "proper-study"
+workflow_version = 20
 standing = 0
 accepted_count = 0
 advisory_count = 2
@@ -92,6 +104,22 @@ standing = 0
 accepted_count = 0
 advisory_count = 0
 observation_count = 0
+
+[[advisories]]
+stage = "homily-review"
+id = "HOM-001"
+severity = "advisory"
+location = "sections/homily-10-spoken.tex, line 11, from “She has one thing more to say” through “we have her words”"
+problem = "The paragraph says three times that Mary wants the child. The listener must also hold “the first” and “the next” in mind to recover the two clauses that Ambrose explains. The paragraph has already established her willingness before the turn to telling children the Christmas story."
+required_result = "Let each clause lead straight to Ambrose’s point. For example, “When Mary calls herself the Lord’s servant, Ambrose hears her readiness to do what God asks. Then she asks for his word to come true in her. She wants to be the mother of this child.” The paragraph can end there."
+
+[[advisories]]
+stage = "homily-review"
+id = "HOM-002"
+severity = "advisory"
+location = "sections/homily-10-spoken.tex, line 13, “David had gone to his grave trusting that God would give his people a king”"
+problem = "The indefinite “a king” can sound as if David died still waiting for a successor. David lived to thank God for Solomon’s accession in 1 Kings 1:46–48. The earlier paragraph already identifies the enduring throne, and Bernard really does picture David pleading with Mary."
+required_result = "Name what remained to be fulfilled, for example, “God had promised David that his throne would endure forever.”"
 
 [[advisories]]
 stage = "study-review"
