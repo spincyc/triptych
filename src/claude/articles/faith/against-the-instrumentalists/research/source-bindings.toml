@@ -1,24 +1,334 @@
+# Source bindings for Against the Instrumentalists (Claude article).
+#
+# One binding for each library record the article quotes or relies on. The
+# verified state is kept for wording read on page images, and for Scripture.
+# Wording read in a transcription or text layer is inspected.
+
 schema = 2
 record_type = "bindings"
 document = "articles/faith/against-the-instrumentalists"
 
 [[bindings]]
-source_id = "edition.first-vatican-council.dei-filius.latin-vatican-web-2026-07-24"
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-21-psalms-578f023d"
+loci = ["Ps.93.9"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-03"
+source_fingerprint = "sha256:04b581584ed78f861cef34251b2da71ddc94429cd7228ea8cc6585a2aa4a5a41"
+context = "Douay-Rheims Bible, Challoner revision: verse quoted in the article."
+
+[[bindings]]
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-25-wisdom-2fe4073b"
+loci = ["Wis.11.21", "Wis.13.2", "Wis.13.6-7", "Wis.13.9"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-03"
+source_fingerprint = "sha256:ba6486854e8c3bfd51466a3a0992b72fe10788c371c5839b92799410b5cd21f7"
+context = "Douay-Rheims Bible, Challoner revision: verses quoted in the article."
+
+[[bindings]]
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-52-romans-4d45c497"
+loci = ["Rom.1.20"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-03"
+source_fingerprint = "sha256:1b6036a02c7bcc743d143f4f4e17bb6927cb1f4d8dfff9115aeb3250cf287c64"
+context = "Douay-Rheims Bible, Challoner revision: verse quoted in the article."
+
+[[bindings]]
+source_id = "passage.first-vatican-council.dei-filius.latin-vatican-web-2026-07-24.complete-text"
 loci = ["complete-text"]
 role = "textual-control"
-states = ["cataloged"]
-context = "The article quotes the chapter 2 definition (Eadem Sancta Mater Ecclesia tenet et docet...certo cognosci posse), canon 1 De revelatione, canon 2 De Deo (Si quis praeter materiam nihil esse affirmare non erubuerit), and from chapter 4 the duplex-ordo opening, the sentence nulla tamen umquam inter fidem et rationem vera dissensio esse potest, the mutual-aid sentence (opem quoque sibi mutuam ferunt...), the mysteries sentence (suapte natura intellectum creatum sic excedunt...), and the just-liberty clause (propriis utantur principiis et propria methodo). The authoring agent fetched the same Holy See Latin page publication-locally on 2026-07-24 and again on 2026-07-25 and extracted the quoted wording verbatim (see research/source-audit.md). This binding records the edition-level dependence without claiming to have replayed the central passage record's artifact fingerprint; the publication-local checks are the verification ceiling asserted here."
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:d5791bbb5c1e3838f70609a45b40ce1d36f7621aa6288358f61309d7ae29c116"
+context = "Dei Filius in Latin: control for the sense of the passages quoted in English."
 
 [[bindings]]
-source_id = "edition.catholic-church.catechism.english-vatican-web-2026-07-23"
-loci = ["31-35", "36-38", "39"]
-role = "textual-control"
-states = ["cataloged"]
-context = "The article quotes CCC 31 (converging and convincing arguments), CCC 36 (the official English rendering of the Dei Filius definition), and CCC 37-38 (hampered...disordered appetites; stands in need of being enlightened by God's revelation; with ease, with firm certainty and with no admixture of error), and uses checked paraphrases of 32-35 and 39. The authoring agent fetched the corresponding official Vatican English pages publication-locally on 2026-07-24; the registered edition is the 2026-07-23 dated web state, and no material difference was observed at the cited loci. No central artifact fingerprint is claimed; the publication-local check is the verification ceiling asserted here."
+source_id = "segment.first-vatican-council.dei-filius.1912-devin-adair-manning-english.complete-english-ocr"
+loci = ["complete-text"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:ded16ad0e4e4d6bef8488b473761ecf571b0ca84761cae481dcf1375cbcdf356"
+context = "Dei Filius in Cardinal Manning's English: chapters 2 and 4, canon 2 on God the Creator and canon 1 on revelation, read in the text layer."
 
 [[bindings]]
-source_id = "work.thomas-aquinas.summa-theologiae"
-loci = ["I.2.2.sed-contra", "I.2.2.corpus", "I.2.2.reply-1", "I.2.3.objection-1", "I.2.3.objection-2", "I.2.3.corpus-opening", "I.12.12.corpus"]
-role = "textual-control"
-states = ["cataloged"]
-context = "ST I, q. 2, aa. 2-3 and I, q. 12, a. 12 govern the article's adopted account of demonstration from effects, the praeambula fidei distinction (I.2.2 ad 1), the tradition's method of stating objections (I.2.3 arg. 1-2, quoted; the corpus quoted only at its opening formula, the five ways neither executed nor evaluated), and the sense-origin and limits of natural knowledge of God. The authoring agent checked the Latin corpora at the Corpus Thomisticum web presentation and the public-domain English Dominican translation at New Advent on 2026-07-24, and re-fetched the q. 2 pages on 2026-07-25 for the ad 1 and a. 3 loci (see research/source-audit.md). The repository's Leonine 1888 volume 4 edition record identifies a printed witness containing these questions, but no collation against that edition or its artifacts is claimed; this binding therefore remains at the work level with a publication-local verification ceiling."
+source_id = "passage.first-vatican-council.acta-et-decreta-collectio-lacensis-7.1892-herder.129-132"
+loci = ["cols. 129-132"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-03"
+source_fingerprint = "sha256:fd185fa7ba7a44931aaca3f62cf867668a01976b9d09d4cd03a528136b7fe2c0"
+context = "Gasser on traditionalism and on the word demonstrated."
+
+[[bindings]]
+source_id = "passage.first-vatican-council.acta-et-decreta-collectio-lacensis-7.1892-herder.79"
+loci = ["col. 79"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-03"
+source_fingerprint = "sha256:3d7f053fe9c2f02d48e9a8a69611756a17367f2ff4778fd8652f13f439ad7480"
+context = "The explanatory note: why the definition was thought necessary, the power it asserts, and what it leaves open."
+
+[[bindings]]
+source_id = "artifact.papal.pius-x.hf-p-x-motu-proprio-19100901-sacrorum-antistitum.2026-10-26-vatican-la.latin-text-f8bd98a36df8"
+loci = ["Iurisiurandi formula", "II-VII"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:1aaa4527cd21e046d210356aa64dba9bce97d40035232f753a8a7366cd772262"
+context = "The oath of 1910 on the knowledge of God as a cause through its effects, and those who had to take it."
+
+[[bindings]]
+source_id = "artifact.holy-see.acta-apostolicae-sedis.volume-59-1967.vatican-ocr-pdf-21502fa7"
+loci = ["1058"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:a35694611d53c316f65e4369fa8722264ed621d3a50eb4f7e05ea3b18e2efbaf"
+context = "The formula to be used from then on in place of the Tridentine profession of faith and the oath of 1910."
+
+[[bindings]]
+source_id = "artifact.third-plenary-council-of-baltimore.catechism-of-christian-doctrine-no-3.new-york-benziger-1921.ia-djvu-text-c5216d04"
+loci = ["Lesson 1, Q. 130", "Lesson 1, Q. 150"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:458db01900c3251f21aaa2c0fe8ff87b4cba3d6004fc88a82050398b4a7599f6"
+context = "The two questions quoted from the first lesson."
+
+[[bindings]]
+source_id = "artifact.nicene-and-post-nicene-fathers.series-1-volume-3.ccel-web-2026-12-03.ccel-text-cc8d3ff7"
+loci = ["Concerning Faith of Things Not Seen 1-3"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:67bf0b1398ebca27b986caf15bf78baef58a2efac660eff81738b597570aa6d9"
+context = "Augustine on a friend's will, with the translation's headnote for the date."
+
+[[bindings]]
+source_id = "segment.augustine-of-hippo.confessiones.ccel-web-2026-10-13.complete-work"
+loci = ["5.3.4", "5.3.5", "5.3.6", "5.4.7", "5.7.12", "5.7.13"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:f47f415a9d5cf7e75e5cd075b7218c9bcd89ea7dc6e935b655fbb77e86d59a86"
+context = "Confessions V, Pilkington's English: the astronomers, Faustus, and the man who owns the tree."
+
+[[bindings]]
+source_id = "artifact.thomas-aquinas.summa-theologiae.2006-english-dominicans-gutenberg-prima.pg17611-body-9c99a67a"
+loci = ["I.1.1.corpus", "I.1.8.corpus", "I.2.2.reply-3", "I.3.5.sed-contra", "I.4.2.corpus", "I.7.1.corpus", "I.12.12.corpus", "I.13.3.corpus", "I.44.1.objection-1", "I.44.1.reply-1"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:c17b98dc58cabd0086fc556359882738be070d90f21f2dbaebe7f8676128b3e7"
+context = "English Dominican translation, quoted in the article."
+
+[[bindings]]
+source_id = "passage.arthur-eddington.the-nature-of-the-physical-world.1930-cambridge-sixth-impression.251-254"
+loci = ["pp. 251-254"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-03"
+source_fingerprint = "sha256:d58fec262ea99e3f800e87855e62d4b017970716628f46f20c91c3a9daebcdb1"
+context = "The elephant on the hillside; pointer readings as the whole subject matter of exact science; the objection, his answer, and the difficulty for those who hold exact science all-sufficient."
+
+[[bindings]]
+source_id = "passage.arthur-eddington.the-nature-of-the-physical-world.1930-cambridge-sixth-impression.256"
+loci = ["p. 256"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-03"
+source_fingerprint = "sha256:ce3d34a1b112aaeb35f2cf9036e076b037608125a507205def3803343912f306"
+context = "The identity of the elephant; perhaps the creature answered to its name on both occasions."
+
+[[bindings]]
+source_id = "passage.david-hume.enquiry-concerning-human-understanding.1902-selby-bigge-second-edition.advertisement"
+loci = ["Advertisement of 1777"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:e08873ce14035ab11923bca7130d6d17aef127b21beb9968a63cf5aa82427417"
+context = "The author asks that the later pieces alone be taken to contain his philosophy."
+
+[[bindings]]
+source_id = "passage.david-hume.enquiry-concerning-human-understanding.1902-selby-bigge-second-edition.section-11-friend"
+loci = ["Section XI, pp. 136, 143-145"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:6ec2f1a2a54f1518735c36235e528bd1208a9dc99eb123846c8999c29ccce56e"
+context = "The friend on proportioning a cause to its effect, the building, the footprint, and a being under no species or genus."
+
+[[bindings]]
+source_id = "passage.david-hume.enquiry-concerning-human-understanding.1902-selby-bigge-second-edition.section-11"
+loci = ["Section XI, pp. 147-148"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-03"
+source_fingerprint = "sha256:967ebdd927b66a9b771e89746f8c4db3e51508121504d3d31bb0b61f89738726"
+context = "The difficulty proposed without insisting on it: whether the cause of a thing alone of its kind can be inferred."
+
+[[bindings]]
+source_id = "passage.david-hume.enquiry-concerning-human-understanding.1902-selby-bigge-second-edition.section-12-3"
+loci = ["Section XII, part III, pp. 162-164"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:b74d0865bbaf4af7100f797a37be494a7911c980d44519e6cc81de5ced86eb1b"
+context = "The stone, the fire and the origin of worlds; demonstration confined to quantity and number; the square of the hypothenuse; the non-existence of any being conceivable; the pebble and the sun."
+
+[[bindings]]
+source_id = "passage.david-hume.enquiry-concerning-human-understanding.1902-selby-bigge-second-edition.section-4-1"
+loci = ["Section IV, part I, pp. 25-28"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:c64abc43b1ffbcf29e73c7f594fbf814629b9c8864b99b06ff8802bedd6d30fb"
+context = "The contrary of a matter of fact is always conceivable; cause and effect are learned from experience alone; the bread, the man and the tiger."
+
+[[bindings]]
+source_id = "passage.david-hume.enquiry-concerning-human-understanding.1902-selby-bigge-second-edition.section-5-1"
+loci = ["Section V, part I, p. 43"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:56c79bc0cb3506990a2b2eff003ae78f72070e70c5c68884eb756e2824bb1282"
+context = "What reason concludes from one circle it would conclude from all."
+
+[[bindings]]
+source_id = "passage.david-hume.enquiry-concerning-human-understanding.1902-selby-bigge-second-edition.section-7"
+loci = ["Section VII, pp. 60-79"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:0e71a77269605e111dfef8192730e303279891ebc31d7bdebf7211d3615bffdf"
+context = "All ideas copied from impressions; no impression of power or connexion in bodies, in the will or in the mind; the definitions of a cause."
+
+[[bindings]]
+source_id = "passage.david-hume.enquiry-concerning-human-understanding.1902-selby-bigge-second-edition.section-8-1"
+loci = ["Section VIII, part I, p. 95"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:7dac6029a3e7fe04b06eefca23d1654141f96f36e0af8b9ab8c9de2abca29d44"
+context = "It is universally allowed that nothing exists without a cause; chance a mere negative word."
+
+[[bindings]]
+source_id = "passage.david-hume.treatise-of-human-nature.1896-selby-bigge.1-3-3"
+loci = ["Book I, part III, section III, pp. 78-82"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-03"
+source_fingerprint = "sha256:5aab6b763ccc42d2401da93ca02655849f24c9fad03c38acefb745d70a1b9e5c"
+context = "Why a cause is always necessary: the maxim denied to intuition and to demonstration, and three proofs of it examined."
+
+[[bindings]]
+source_id = "passage.david-hume.treatise-of-human-nature.1896-selby-bigge.1-3-14"
+loci = ["Book I, part III, section XIV, pp. 155-172"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:c670877d07dbcdd973e6d62f3aed80245b92df34cc25982a4beac9737ef78322"
+context = "The idea of necessary connexion traced to custom; the blind man and scarlet; two definitions of a cause, and what follows for the maxim that every beginning has one."
+
+[[bindings]]
+source_id = "passage.david-hume.treatise-of-human-nature.1896-selby-bigge.1-4-7"
+loci = ["Book I, part IV, section VII, p. 269"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-03"
+source_fingerprint = "sha256:7dfee4a6e4b3244d344a6fc558c066f063daf5f99dcc4587d2ba4fbcadc6ecda"
+context = "The questions that confound him, and the cure: to dine, play backgammon and be merry."
+
+[[bindings]]
+source_id = "passage.karl-pearson.the-grammar-of-science.1900-black-second-edition.108"
+loci = ["pp. 108-109"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-03"
+source_fingerprint = "sha256:3bd0d4718ed1fe6446812b0048f4d46885e3ccb017b98d5e1622672b3bc8662f"
+context = "What may lie beyond sense-impressions; revelation; natural theology called pseudo-science; the infinite spider."
+
+[[bindings]]
+source_id = "passage.karl-pearson.the-grammar-of-science.1900-black-second-edition.109-111"
+loci = ["pp. 109-111"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:3eb454b168efde0f174f26887c0b1ff687ef6f12037aa8aac197ce3b00c6729a"
+context = "Materialists and natural theologians; the meaning of the word knowledge; the supersensuous excluded by definition."
+
+[[bindings]]
+source_id = "passage.karl-pearson.the-grammar-of-science.1900-black-second-edition.120"
+loci = ["p. 120"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:3948ffa8567cb3aa2a87aa2c6c0ae7b910e709e31032c28b933ceebf90d936bc"
+context = "Science describes how motions take place, and the why remains a mystery."
+
+[[bindings]]
+source_id = "passage.karl-pearson.the-grammar-of-science.1900-black-second-edition.128"
+loci = ["p. 128"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:295c28e7bd92cdc928f5a18db6d2f5d470af8d4dbddc97220d336204c5a8c9aa"
+context = "Cause as originating or enforcing is meaningless; cause as a stage in a routine of experience."
+
+[[bindings]]
+source_id = "passage.karl-pearson.the-grammar-of-science.1900-black-second-edition.150"
+loci = ["p. 150"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:926270486d31e011a80d6bf749f43ccb0d5b81892eb1cd185a44e2c69a5be598"
+context = "The word know kept for conceptions and the word believe for perceptions."
+
+[[bindings]]
+source_id = "passage.karl-pearson.the-grammar-of-science.1900-black-second-edition.41"
+loci = ["p. 41"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:fa4000f0edaee4ae71d0f929d852210f9ce75d0a5106cc227da934c4d58d3c00"
+context = "The reality of a thing depends on its possible occurrence as a group of immediate sense-impressions."
+
+[[bindings]]
+source_id = "passage.karl-pearson.the-grammar-of-science.1900-black-second-edition.49-50"
+loci = ["pp. 49-50"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-03"
+source_fingerprint = "sha256:23c04fe79c4012a27cbcd7883c0e1098fd5d0d8d49949ad17529e0926e8b5387"
+context = "The inference to other minds; a nerve connection between two brains as a conceivable verification."
+
+[[bindings]]
+source_id = "passage.karl-pearson.the-grammar-of-science.1900-black-second-edition.57-58"
+loci = ["pp. 57-58"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:fb38d4de2d93fae784bb808552709ccd7626425a3d75592f79cd5f3a3cb46414"
+context = "Where consciousness may be inferred, and why not without a nervous system."
+
+[[bindings]]
+source_id = "passage.karl-pearson.the-grammar-of-science.1900-black-second-edition.59-62"
+loci = ["pp. 59-62"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-03"
+source_fingerprint = "sha256:841acb3225c42d3723926ac35593bff408147c690d66710dd751b68a4be9e385"
+context = "The canons of legitimate inference; the clerk in the telephone exchange; the reply to the reader who would trace the nerve."
+
+[[bindings]]
+source_id = "passage.karl-pearson.the-grammar-of-science.1900-black-second-edition.67-68"
+loci = ["pp. 67-68"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:b887c995afc6b4eb79d25c47a3f24f79e65bc65a710f9bda809b8c07be28715e"
+context = "Cause and effect not to be asserted beyond our experience; the impenetrable wall of sense-impressions."
+
+[[bindings]]
+source_id = "passage.karl-pearson.the-grammar-of-science.1900-black-second-edition.71"
+loci = ["p. 71"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:ff26cc9ffe656dc0e2c28430a4434783481bb74635b02c3b79a3b68bd13cf78f"
+context = "What the reality of a friend consists in for us."
+
+[[bindings]]
+source_id = "passage.karl-pearson.the-grammar-of-science.1900-black-second-edition.73"
+loci = ["p. 73"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:5195e6746156b78954fe86290bf599dc8a2e60f3ac9fa6ea7003c88f0cffabc4"
+context = "Whether it is wise to assume anything beyond sense-impressions."
+
+[[bindings]]
+source_id = "passage.karl-pearson.the-grammar-of-science.1900-black-second-edition.78"
+loci = ["p. 78"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:ed07cd5610a4644c8da1ed52fde3f90cc80705f4c533c3d3c3c7ea4b977906f8"
+context = "Philosophical and religious systems appeal to temperament; a formula like that of Newton convinces every rational mind."

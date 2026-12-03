@@ -5,28 +5,27 @@ source = "research/source-bindings.toml"
 [document]
 type = "article-v1"
 pdftitle = 'Against the Instrumentalists'
-pdfsubject = '''A discursive essay on verificationist exclusivism, its self-defeat, and the Catholic account of reason's natural reach toward God'''
+pdfsubject = 'Why measurement alone cannot settle what is real or what reason can know: Pearson and Hume answered from Saint Augustine, Saint Thomas and the First Vatican Council'
 kicker = 'A Triptych Article'
 title = 'Against the Instrumentalists'
-subtitle = 'Verification, Its Limits, and the Reach of Reason'
+subtitle = 'How Far Reason Can Be Led\\by the Things We See'
 tocdepth = '2'
+contents = "compact"
 notes = "endnotes"
 
 [document.main]
 body = [
-  'sections/00-the-case-for-the-instruments',
-  'sections/05-a-genealogy-of-the-criterion',
-  'sections/10-the-criterion-meets-itself',
-  'sections/20-what-the-laboratory-already-knows',
-  'sections/30-from-effects-to-their-ground',
-  'sections/40-what-the-church-stakes-on-reason',
-  'sections/45-the-scientistic-residue',
-  'sections/50-the-sciences-given-back',
+  'sections/00-an-elephant-on-a-hillside',
+  'sections/10-the-clerk-in-the-exchange',
+  'sections/20-thy-friends-will',
+  'sections/30-a-footprint',
+  'sections/40-a-loaf-on-the-table',
+  'sections/50-by-the-things-that-are-made',
+  'sections/60-the-man-who-owns-the-tree',
   '\clearpage',
 ]
 appendices = [
   '\clearpage',
-  { source = 'sections/85-positions-synopsis', roles = ['synopsis'] },
   { source = 'sections/90-scope-method-qualifications', roles = ['scope-appendix'] },
   { source = 'sections/99-references', roles = ['references'] },
 ]
