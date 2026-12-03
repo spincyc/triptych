@@ -1,0 +1,900 @@
+schema = 2
+record_type = "bindings"
+document = "liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent"
+
+# How this leaf's research used the source library. The research stage (iteration 0) of run
+# 8c9751d023c6a0bb made the first bindings on 2026-12-03. The source-registration stage added
+# and corrected bindings the same day. Research iteration 1 corrected contexts and added bindings, and
+# source-registration iteration 1 added the last three. 'inspected' means that the bound locus was read in the
+# bytes named. 'verified' means that it was read on a page image. Fingerprints are from
+# tools/source-library fingerprint. 'reception' is the role of a commentator on this Mass, and
+# also of exegetes whose library locus pattern has no form for the place read. Their context
+# names the place. research/source-dispositions.toml says what was admitted to the commentary
+# library.
+
+[[bindings]]
+source_id = "artifact.catholic-church.missale-romanum.vatican-typica-1962.cmaa-facsimile-pdf"
+loci = ["Dominica tertia Adventus, printed pp. 4-5 = artifact PDF pp. 85-86, marginal nos. 21-30", "Rubricae generales nos. 91, 95, 107-111, 128a and 131 = artifact PDF pp. 15, 16 and 18", "Calendarium, 13 December = artifact PDF p. 55", "Die 13 decembris, S. Luciae, printed p. 439 = artifact PDF p. 520"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-03"
+source_fingerprint = "sha256:489586789f24da05ee18ba23686f134dd71e18c7a91bd4b22190fa922d10dd76"
+context = "The 1962 formulary, all ten elements, read on 400-dpi page images; also the rubrics and calendar for the occurrence on 13 December 2026."
+
+[[bindings]]
+source_id = "artifact.catholic-church.missale-romanum.pustet-ratisbon-1862.ia-facsimile-pdf-363d6fc3"
+loci = ["Dominica III Adventus"]
+role = "rights-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-03"
+source_fingerprint = "sha256:53cf8c027d0647a872a62d51ef6884807380f4b5050ae98f65506b3578ce4fd8"
+context = "Public-domain antecedent of the Latin. Word for word the same in eight elements; it differs in the Epistle (enim) and the Communion (pusillanimis). See propers/verified.md."
+
+[[bindings]]
+source_id = "artifact.catholic-church.missale-romanum.pustet-ratisbon-1862.missale-romanum-1862-text-f34bc7cf"
+loci = ["Dominica III Adventus"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:efd4426beabe5385be4e5df4542255c488fe460dee069ab999231255702d5b0f"
+context = "Text layer of the 1862 Pustet, used to find the Mass and compare words; the page images control."
+
+[[bindings]]
+source_id = "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ia-scan-pdf-9873693a"
+loci = ["Dominica III Adventus, printed pp. 6-7 = artifact PDF pp. 120-121"]
+role = "rights-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-03"
+source_fingerprint = "sha256:11fde86ecd5f8addfdc68c4cb278118f703a47704b35a8e5b415b311400fc070"
+context = "Public-domain antecedent of all ten elements, word for word. Read on page images; it settles the Epistle and the Communion."
+
+[[bindings]]
+source_id = "artifact.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.internet-archive-facsimile-pdf-6cf3c3d0"
+loci = ["Third Sunday of Advent, printed pp. 110-113"]
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-03"
+source_fingerprint = "sha256:376ca4e5db5bd3291c6c11b085c73dafdd1a09a8a7af523652257183cc25d645"
+context = "Historical English for the chants and the three prayers, read on page images. Its Gospel Latin omits a clause and is not used."
+
+[[bindings]]
+source_id = "artifact.holy-see.acta-apostolicae-sedis.volume-52-1960.ia-microfilm-issue-pdf-51e41032"
+loci = ["AAS 52 (1960) 637, nos. 237-239 = artifact PDF p. 49"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-03"
+source_fingerprint = "sha256:75d50fdf3fc3a5cfb79b1863ee631d4670b0110592b6e87a878ca157cbc5522f"
+context = "Rubricae Breviarii 237-239 (Te Deum omitted in Advent), which governs the omission of the Gloria. Read on the page image."
+
+[[bindings]]
+source_id = "passage.catholic-church.missale-romanum.vatican-typica-1962.temporal-advent-3-orations"
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:023bead7fae850db86c30f1b495589207ffb539acea9f779248b1ec81a026a2a"
+context = "The three 1962 prayers as already recorded; compared with the page images."
+
+[[bindings]]
+source_id = "passage.catholic-church.missale-romanum.vatican-typica-1962.temporal-advent-3-scriptural-propers-and-rubrics-collation-2026-12-01"
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:79faa2a58f61ac1edd04d0de4c0df9ea6571d26656b00b21dbca3f53652ce181"
+context = "The 1962 chants, lessons and rubrics as already recorded; compared with the page images."
+
+[[bindings]]
+source_id = "passage.catholic-church.missale-romanum.vatican-typica-1962.phase5-latin22-advent-3-alleluia"
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:def46f1d6ec75a813d223b62d0929f18bce2694a76c204779e69d6131c85e690"
+context = "The 1962 Alleluia as already recorded; compared with the page images."
+
+[[bindings]]
+source_id = "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.temporal-advent-3-ten-propers-collation-2026-12-01"
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:6f3adcf36573aa8d38981114a3e34b0cae18f564aafca71aee517c3eb5a6b0db"
+context = "The recorded collation of Mame 1922, confirmed on the page images."
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-21-psalms-d20e21f8"
+loci = ["Ps.79.2-3", "Ps.84.2-3"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:1481d71b5253d2bf9644408f82c40a7cd90fce2191d6586d9fa24b0f62d49130"
+context = "Clementine verse text, compared with the Missal (propers/verified.md)."
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-27-isaias-0eb1c68d"
+loci = ["Isa.35.4"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:c8ebe298666fd689c0132d046e7f8fa2dfd6c20878929f328179eceec44e8ef5"
+context = "Clementine verse text, compared with the Missal (propers/verified.md)."
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-50-john-1542486b"
+loci = ["John.1.19-28"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:c270c6a7cd8dcc3b81e1a00becf4d7749677c846e7c0f8abfa315e1b11bf210d"
+context = "Clementine verse text, compared with the Missal (propers/verified.md)."
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-57-philippians-6a713d52"
+loci = ["Phil.4.4-7"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:1fc788bbf3dabb568234efb74b3bd8af99bc07194b569682aa582748f2e47168"
+context = "Clementine verse text, compared with the Missal (propers/verified.md)."
+
+[[bindings]]
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-05-deuteronomy-c99711de"
+loci = ["Deut.18.15-19"]
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:0d26c51a579102bfca198ef65eb9bdf23f21f93834ddb3582b391fb0eacb8c98"
+context = "Douay-Rheims (Challoner): English of the lessons and psalms, and their biblical contexts."
+
+[[bindings]]
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-21-psalms-578f023d"
+loci = ["Ps.79.1-20", "Ps.84.1-14"]
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:04b581584ed78f861cef34251b2da71ddc94429cd7228ea8cc6585a2aa4a5a41"
+context = "Douay-Rheims (Challoner): English of the lessons and psalms, and their biblical contexts."
+
+[[bindings]]
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-27-isaias-7c9a1228"
+loci = ["Isa.35.1-10", "Isa.40.1-11"]
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:41639d5457be3a0a6446fe59d3c59c7561aacfef7bc43089f650a7353452bbf8"
+context = "Douay-Rheims (Challoner): English of the lessons and psalms, and their biblical contexts."
+
+[[bindings]]
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-44-malachias-0085acf6"
+loci = ["Mal.3.1-3", "Mal.4.5-6"]
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:9b9df8d7a2bbd53cddefaf98818bbd7b8f7876fa69a9177160e4552853a47455"
+context = "Douay-Rheims (Challoner): English of the lessons and psalms, and their biblical contexts."
+
+[[bindings]]
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-47-matthew-dd0ba183"
+loci = ["Matt.3.1-12", "Matt.11.14", "Matt.17.10-13"]
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:ed47ecb092ecb6256fb84450e8ad39d0debf2efe6c65442199a76a7fb1a8b98b"
+context = "Douay-Rheims (Challoner): English of the lessons and psalms, and their biblical contexts."
+
+[[bindings]]
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-48-mark-69b4cb75"
+loci = ["Mark.1.1-8"]
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:2b4848908df9163a705b6532d1b80e55d35bc75bf2826f2ba03cb69b9f7ff025"
+context = "Douay-Rheims (Challoner): English of the lessons and psalms, and their biblical contexts."
+
+[[bindings]]
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-49-luke-d8269c33"
+loci = ["Luke.1.76-79", "Luke.3.1-18"]
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:b6acab91674d3bbe04726da30c835175a133104d3db53fcf3f8e45b1d5b4ba6e"
+context = "Douay-Rheims (Challoner): English of the lessons and psalms, and their biblical contexts."
+
+[[bindings]]
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-50-john-27b8f3ed"
+loci = ["John.1.1-37"]
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:4498ea55e49e3577649969ed0bcf456423b8aec2f9edda55586c37190dfe77a4"
+context = "Douay-Rheims (Challoner): English of the lessons and psalms, and their biblical contexts."
+
+[[bindings]]
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-57-philippians-4ff760a7"
+loci = ["Phil.1.1-24", "Phil.3.1-21", "Phil.4.1-9"]
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:54e63d9ca96234397f0c14d3931dc07c142fc0ee3372786d16091c899ccc0632"
+context = "Douay-Rheims (Challoner): English of the lessons and psalms, and their biblical contexts."
+
+[[bindings]]
+source_id = "artifact.gregory-the-great.homiliae-in-evangelia.wikisource-web-2026-09-17.complete-extracted-text-dc25dd69"
+loci = ["7.1-4"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:dd03fd6ff09944af5ba01e741418ae3278e9bc68a08acb4d0cd4538129984eea"
+context = "Gregory on the Gospel. Carries readings 1 and 2."
+
+[[bindings]]
+source_id = "artifact.augustine.in-iohannis-evangelium-tractatus.2026-12-02-augustinus-latin.tractate-4-d94655c2"
+loci = ["4.1", "4.2", "4.3", "4.4", "4.5", "4.6", "4.7", "4.8", "4.9", "4.10", "4.11", "4.12"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:045dac282aae40329902d2753006a3adbaef78bb8b9ef55982047e8297303a10"
+context = "Augustine on the Gospel. Carries readings 1 and 4; cited in reading 2's textual difficulty."
+
+[[bindings]]
+source_id = "artifact.augustine.sermo-185.1845-migne-pl38.ia-djvu-text-de2c5a46"
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:d0a7efbe88650877087935110e9f138f9a9ced13a1d616f30f185e0754174232"
+context = "Augustine's sermons in Migne (uncorrected OCR): Sermones 21.1-2, 46.23, 171.1-5, 288.2-5 and 293.3-7. The places quoted were then read on the page images. Most have their own bindings. 21.1, 288.3-4, the rest of 293.6 and 293.7 were read here only."
+
+[[bindings]]
+source_id = "artifact.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.wikisource-part-9-latin-text"
+loci = ["84.3-9"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:4ec924c6b55bfe5458a51ad4efa23e437507b846582d1d62cca86f8d68cc730d"
+context = "Augustine on Psalm 84, Latin. 84.9, on Ps 84:8, carries reading 3; 84.3 and 84.6 give his answer on the past tense of the Offertory's verses."
+
+[[bindings]]
+source_id = "artifact.augustine.enarrationes-in-psalmos.english-npnf8-ccel-web-2026-09-05.ccel-npnf108-text-d6841950"
+loci = ["80.1-4"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:0a8fd6a45c963c52d5c8d09497820cfb88e5bf59d3a86a8a573856782e822f37"
+context = "Augustine on Psalm 79, NPNF English. The Latin has its own binding."
+
+[[bindings]]
+source_id = "artifact.john-chrysostom.homilies-on-john.2026-12-02-new-advent.homily-16-2b1e7600"
+loci = ["16"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:9508b128ca2b03d61e82e6fa4b7f4f6dbf1b6040fbb82a7a08e9537deec6aefd"
+context = "Chrysostom on the Gospel (New Advent, NPNF English), as research read it. The retained NPNF text has its own bindings."
+
+[[bindings]]
+source_id = "artifact.john-chrysostom.homilies-on-philippians.2026-12-02-new-advent.homily-14-55170acd"
+loci = ["Hom. 14, on Phil 4:4-7"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:02085d727e510d0921079b2e4485ca538c3a158346b5b3651f775f57da724dce"
+context = "Chrysostom on the Epistle (New Advent, NPNF English), as research read it. The retained NPNF text has its own binding."
+
+[[bindings]]
+source_id = "artifact.jerome.commentarii-in-isaiam.2026-12-02-wikisource-migne.isaiah-35-3-10-text-aa20028a"
+loci = ["In Is. X, on 35:3-4"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:5bf8224582baee83c73ce6c06a3a0ea65ce494f925f73939e87d3ac03480d292"
+context = "Jerome on the Communion's verse. Carries reading 4."
+
+[[bindings]]
+source_id = "artifact.cyril-of-alexandria.commentary-on-john.english-pusey-randell-lfc-1874-1885.ia-djvu-ocr-commentaryongosp01cyri"
+loci = ["1"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:bafa0724e38a50bb4e7df52c8764444ca84c8203e2ef161e46896fcc2dc4ea7a"
+context = "Cyril of Alexandria on the Gospel (Pusey's English, uncorrected OCR), Book I ch. 10, pp. 126-129. The checked pages have their own bindings. Supports reading 1."
+
+[[bindings]]
+source_id = "artifact.origen.commentarii-in-iohannem.2026-12-02-new-advent.book-6-4cd22d8b"
+loci = ["Book VI"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:cc5d57803a725fc5a068a69bc8eb5a845b8833dae02e9a989883907b2bd8efb5"
+context = "Origen on the Gospel (New Advent, Menzies' English), as research read it. The retained text has its own binding. Supports reading 1; disagreements on the envoys and on Bethabara."
+
+[[bindings]]
+source_id = "artifact.bonaventure.opera-omnia-quaracchi.1893-volume-6.ia-djvu-ocr-e7f54e11"
+loci = ["volume-6"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:b680955c68dab3eadbe75bcc07332cc947b21dca4aff86aaabd463c2e554c225"
+context = "Bonaventure on the Gospel (Quaracchi, uncorrected OCR), In Ioannem cap. 1 nn. 45-57, pp. 256-258, on John's answers, the straight way and the latchet; and Collatio IV on John 1:26, pp. 540-542, which supports reading 1."
+
+[[bindings]]
+source_id = "artifact.thomas-aquinas.super-philippenses.latin-corpusthomisticum-web-2026-10-06.aquinas-phil-html-f84aea54"
+loci = ["Cap. 4 lect. 1"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:2924a9787014828e6a08052a1ea5e60aa24235d16250b3cdbc05535fee917606"
+context = "Aquinas on the Epistle (restricted web text): four marks of joy, and the nearnesses of the Lord. It lacks the words Item ad remunerandum, which the 1857 printing has. The printing has its own bindings."
+
+[[bindings]]
+source_id = "artifact.thomas-aquinas.super-evangelium-ioannis-lectura.2026-12-02-corpus-thomisticum.chapter-1-cbd03990"
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:a29289829085ac83e786045c445c8c5a5735021220108b3014660faaa076387e"
+context = "Aquinas on the Gospel (restricted web text): cap. 1 lect. 12-13, the senses of medius vestrum stetit. The 1745 printing has its own bindings."
+
+[[bindings]]
+source_id = "artifact.thomas-aquinas.expositio-super-isaiam-ad-litteram.2026-12-01-corpus-thomisticum.chapters-34-39-dfe2d40d"
+loci = ["Cap. 35"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:ce06acb793daca3609ec91fb09ccefc3f5a3e27fa19a0ff050d5fc155c1c630b"
+context = "Aquinas on Isaiah 35 (restricted web text): first Judaea after the Assyrians, then Christ's coming. The 1863 printing has its own bindings."
+
+[[bindings]]
+source_id = "artifact.thomas-aquinas.catena-aurea-in-ioannem.1874-english-oxford-ia.ocr-109bb1e4"
+loci = ["On John 1:19-28, printed pp. 45-53"]
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:61d9714279af1efaeba53d90e5e2975349217d2937ffb933a1a9238f4f25a8de"
+context = "The Catena on the Gospel, used only as a lead map; each lead's outcome is in research/scope.md 3.2."
+
+[[bindings]]
+source_id = "artifact.anthony-of-padua.sermons-for-sundays-and-festivals.2026-09-05-spilsbury-hosted-compilation.compilation-pdf-3699ff43"
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:533c8a3b3ee1941ebfb0aeb49fce670f1f4920f455bfe2326f6fdb23ba7471e2"
+context = "Anthony of Padua on this Sunday's Epistle, Third Sunday of Advent, sections 1-6 (Spilsbury's English). Carries readings 1 and 3; section 3 was read only here."
+
+[[bindings]]
+source_id = "artifact.bernard-of-clairvaux.st-bernards-sermons-for-the-seasons-volume-1.1921-dublin-browne-and-nolan.ia-djvu-text-a66ad9a3"
+loci = ["Fourth Sermon for Christmas Eve, pp. 344, 355-356", "Fifth Advent sermon, pp. 40-43"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:7d7edebc95dca1e4cf1a7074359b2be96f8752ec435a17537ea6a4d303e02219"
+context = "Bernard (1921 English). No standing row, so he supports only (readings 2 and 3)."
+
+[[bindings]]
+source_id = "artifact.alphonsus-liguori.the-incarnation-birth-and-infancy-of-jesus-christ.grimm-1886.ia-djvu-text-571b32b3"
+loci = ["Discourses IV and V for the Novena of Christmas, pp. 65-66 and 73-76"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:d2f5ccc31fcef24345024de7e8cfaa8c5e256a4ce96461c4a14e2b044b996118"
+context = "Alphonsus Liguori on the Communion's verse (Grimm's English). No standing row, so he supports only (reading 4)."
+
+[[bindings]]
+source_id = "artifact.cassiodorus.expositio-psalmorum.2026-11-30-latin-monumenta.cassiodorus-ps84-b6b528d3"
+loci = ["84.2-3"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:ecb7dfb16cc0ca5e77258b4742e2d47210999772f931912d1c7172ac6432b283"
+context = "Cassiodorus on Psalm 84. Supports readings 1 and 3."
+
+[[bindings]]
+source_id = "passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-79-verses-2-4"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:c8dd33737cc3e0c5e04b0e7faf222bb8bc48c5a7882d635af198efe6db88859c"
+context = "Bellarmine on the chants' psalms (O'Sullivan's English). Supports reading 3."
+
+[[bindings]]
+source_id = "passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-84-verse-2"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:4511d5fe9cb775fc8bf93cfec9e9615a492868de47ce656b9b6b92cbb1a4a564"
+context = "Bellarmine on the chants' psalms (O'Sullivan's English). Supports reading 3."
+
+[[bindings]]
+source_id = "passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-84-verse-3"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:426029f0e2a8599a8527ce84e2a25f8485f3a945b1e6edf75f10947473129ba1"
+context = "Bellarmine on the chants' psalms (O'Sullivan's English). Supports reading 3."
+
+[[bindings]]
+source_id = "artifact.athanasius-of-alexandria.expositiones-in-psalmos.migne-pg-27-paris.ia-djvu-ocr-969a381f"
+loci = ["On Ps 79:2-3", "On Ps 84:2-3"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:9279ccbfb0fa0acf382af6fa5ac592e89a63317cf9f7c0ba7221b5f2982d2c31"
+context = "The Expositiones in Psalmos printed under Athanasius (PG 27, Greek OCR, fetched whole and matched). Read on both psalms; authorship not examined, so it supports only."
+
+[[bindings]]
+source_id = "artifact.theodoret-of-cyrus.interpretatio-epistolae-ad-galatas.1864-migne-pg82-paris.ia-djvu-ocr-db2067fd"
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:a87476c2b0a367a5ea19bffcd2900f76722fb54389febaaa91e58f5606dfc2fa"
+context = "Theodoret on the Epistle, in the PG 82 text registered for Galatians (Greek OCR, fetched whole and matched). The page image controls and has its own binding."
+
+[[bindings]]
+source_id = "artifact.theophylact-of-ohrid.enarratio-in-evangelium-ioannis.migne-pg-124-latin-column-1864.ia-djvu-ocr-9a1fc730"
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:9d8c2ef6b6c88f79d2cd557bd40413b3605d2a5c93b949b6c0d22c341d950a17"
+context = "Theophylact on the Epistle, in the PG 124 text registered for John (OCR, fetched whole and matched); he follows Chrysostom. His commentary on John in this volume begins at 7:52."
+
+[[bindings]]
+source_id = "artifact.bede.in-lucae-evangelium-expositio.latin-migne-pl92-1862.ia-djvu-text-2681d6ae"
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:3135edf75956831e8041fdb00aad271d810c034f0c1d968932aa87f1ddd5d666"
+context = "Bede on the Gospel, in the PL 92 text registered for Luke (cols 646-648, poor OCR). He repeats Gregory's homily 7; his own remark is on Bethania."
+
+[[bindings]]
+source_id = "artifact.cornelius-a-lapide.commentaria-in-quatuor-evangelia.1908-grant-mossman.volume-5-ocr-19cdd18b"
+loci = ["On John 1:19-28, pp. 56-60"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:52ff600e2fdd9cf5e92157d35b2f7ee874162dfefc4beeff58787084fd3eac1b"
+context = "Cornelius a Lapide on the Gospel (Mossman's English): the place, and the time after the Baptism."
+
+[[bindings]]
+source_id = "artifact.rupert-of-deutz.de-divinis-officiis.latin-migne-pl-170.ia-djvu-ocr-2e2ca850"
+loci = ["De div. off. III.4 and III.11"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:7ec56124e31762f147f8aed197516894e92dc2d5ec7de99bcc91a9f11d1a98d3"
+context = "Rupert on this Mass (other lessons), with his explanation of the Collect, and on John 1:19-28 at the Fourth Sunday. Supports readings 3 and 4."
+
+[[bindings]]
+source_id = "artifact.sicard-of-cremona.mitrale.latin-migne-pl-213.ia-djvu-ocr-ea9fd813"
+loci = ["Mitrale V.3-4, cols 207-208; X, cols 713-714"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:f7ef227833c6454f7bea588021ba7c000d14f6dc1220746e710f6f3d8a19f761"
+context = "Sicard on this Sunday."
+
+[[bindings]]
+source_id = "artifact.william-durandus.rationale-divinorum-officiorum.1612-lyon-tomus-secundus.ia-djvu-ocr-b9b266dd"
+loci = ["Rationale VI.5, pp. 163-164; VI.11"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:5be12620687e1829e19de144d3c79009d8b9dce221c126174799a60e3facbb4a"
+context = "Durandus on this Sunday, with a remark on the Collect, and on the Fourth. Supports readings 2 and 3."
+
+[[bindings]]
+source_id = "artifact.honorius-augustodunensis.gemma-animae.1854-migne-pl-172.migne-facsimile-pdf-906be8c5"
+loci = ["IV.101", "IV.102"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:bf5bb7ad8f19eef318d7c513f8ad396c399cced310150ced140257d16c5958a2"
+context = "Honorius on this Mass, PL 172 cols 728-729 = PDF pp. 94-95, read on the page images."
+
+[[bindings]]
+source_id = "artifact.honorius-augustodunensis.gemma-animae.1895-garnier-migne-pl-172.ia-djvu-ocr-2ebfcb5f"
+loci = ["IV.101", "IV.102"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:665511bc1fd8296ba8431c2e3e3717b6e29df4fa145e1b6706a78bf81dafd667"
+context = "OCR of the same volume, used to find the chapter; the page images control."
+
+[[bindings]]
+source_id = "artifact.ildefonso-schuster.the-sacramentary.1924-burns-oates-washbourne-volume-1-english.isidore-machine-text-e78f3515"
+loci = ["Third Sunday of Advent, vol. I pp. 325-329"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:ba1999084cfbd51b025743c26d07fc6b441d12c5bdd506f9d5ce07c875628280"
+context = "Schuster on all ten elements."
+
+[[bindings]]
+source_id = "artifact.prosper-gueranger.the-liturgical-year.english-duffy-1870-volume-1.ia-djvu-text-45b59caa"
+loci = ["vol-i-p-206", "vol-i-p-207", "vol-i-p-208", "vol-i-p-209", "vol-i-p-210", "vol-i-p-211", "vol-i-p-212", "vol-i-p-213", "vol-i-p-214", "vol-i-p-215"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:1d8034d8c49335cfa0b95c6473da3bab76378c97bf83cf22648ab1410635864c"
+context = "Gueranger on all ten elements. Supports readings 1 and 4."
+
+[[bindings]]
+source_id = "artifact.amalarius-of-metz.liber-de-ordine-antiphonarii.latin-migne-pl-105.ia-djvu-ocr-f6438466"
+loci = ["De ordine antiphonarii X-XI, OCR lines 136825-136965"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:fee49e6e75127cc9264d6a1d1194669c283f53418d51dcb74c97df395e0e8481"
+context = "Amalarius on the Office of these weeks, not on this Mass. Supports reading 4."
+
+[[bindings]]
+source_id = "passage.catholic-church.breviarium-romanum.blackwood-bute-winter-1908.advent-primer-advent-3-mattins-lesson-4"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:d61bc367171801c82136ac5d9bb1a03303db19922131bfc26f457053fdc73cd3"
+context = "Mattins lesson of this Sunday: Leo on the fast (4-6), Gregory on the Gospel (7)."
+
+[[bindings]]
+source_id = "passage.catholic-church.breviarium-romanum.blackwood-bute-winter-1908.advent-primer-advent-3-mattins-lesson-5"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:8eee612f7160dc5d93e487b7082f745c594fb9f48f26644b8532bdffcc9d0f45"
+context = "Mattins lesson of this Sunday: Leo on the fast (4-6), Gregory on the Gospel (7)."
+
+[[bindings]]
+source_id = "passage.catholic-church.breviarium-romanum.blackwood-bute-winter-1908.advent-primer-advent-3-mattins-lesson-6"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:37eb8344e112f5d8ec6815a6b64fd7d601e697717457402e2c6bb8419372bd5c"
+context = "Mattins lesson of this Sunday: Leo on the fast (4-6), Gregory on the Gospel (7)."
+
+[[bindings]]
+source_id = "passage.gregory-the-great.homiliae-in-evangelia.1908-bute-winter.advent-3-lesson-7"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:cd297b1c326fa4d580f5f1a70eeede93fe278a680d4f3f696eb850d2356d9262"
+context = "Mattins lesson 7 of this Sunday: Gregory on the Gospel, in Bute's English."
+
+[[bindings]]
+source_id = "passage.catholic-encyclopedia.volume-8.new-york-1910.maas-first-journey"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:dce6316f4b04240b169d3bd8290c50bdf97dd79cb0aae4649a8f6afc5a088186"
+context = "A. J. Maas, \"Jesus Christ\", First Journey: the basis of the date given to the Gospel's event (research/scope.md 9.1)."
+
+[[bindings]]
+source_id = "passage.catholic-encyclopedia.volume-8.new-york-1910.maas-era-calibration-auc-782"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:eeb5d31669ea23a33bdd2bec50123294238fb058e77cf5dbfca33f19c9e746a4"
+context = "Maas's equation of A.U.C. 782 with A.D. 29, used to convert his date."
+
+[[bindings]]
+source_id = "passage.fssp-france.ordo-du-mois.2026-12-03-web.2026-12-13"
+role = "currentness-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:c2d74f45c6ee1b76e470bb7116db99d16fc6a35b055c39712b896d091a2e3b64"
+context = "Dated Ordo for 13 December 2026: the Third Sunday of Advent, I class, rose."
+
+[[bindings]]
+source_id = "passage.icrsp-france.ordo.2026-12-03-web.2026-12-13"
+role = "currentness-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:01cd1791c4db3246469a98b6eb9bb43ad6cfde26ece731e5c6351d4d45174365"
+context = "Dated Ordo for 13 December 2026: the Third Sunday of Advent, I class, rose or violet."
+
+[[bindings]]
+source_id = "work.theodoret-of-cyrus.interpretatio-in-psalmos"
+role = "lead"
+states = ["cataloged"]
+context = "Theodoret on Ps 79 and 84: a PG 80 scan without a text layer; not read."
+
+[[bindings]]
+source_id = "work.hugh-of-saint-cher.postilla-in-totam-bibliam"
+role = "lead"
+states = ["cataloged"]
+context = "Hugh of St Cher: the held files are Ps 83, 94 and 117; not read."
+
+[[bindings]]
+source_id = "work.alphonsus-liguori.sermoni-compendiati"
+role = "lead"
+states = ["cataloged"]
+context = "Alphonsus's Sunday sermons: catalogued, not held; not read."
+
+[[bindings]]
+source_id = "artifact.peter-lombard.magna-glossatura-in-psalmos.2026-11-30-morard-sacra-pagina.lombard-c63e4734"
+role = "lead"
+states = ["cataloged"]
+context = "Lombard on Ps 84: the live page no longer matches the registered bytes; not used."
+
+[[bindings]]
+source_id = "artifact.amalarius-of-metz.liber-de-ordine-antiphonarii.latin-migne-pl-105.ia-djvu-ocr-f6438466"
+role = "negative-search"
+states = ["cataloged", "acquired", "searched"]
+source_fingerprint = "sha256:fee49e6e75127cc9264d6a1d1194669c283f53418d51dcb74c97df395e0e8481"
+context = "Amalarius searched for a commentary on this Mass: no line of the PL 105 OCR has \"Dominus prope est\". Bounded: literal, within physical lines of uncorrected OCR; a broken or misread phrase is not found."
+search_scope = "The complete tracked OCR of Migne PL 105."
+searched_on = "2026-12-03"
+search_mode = "raw-line-literal-casefold-v1"
+query = "Dominus prope est"
+method = "tools/source-library search, casefolded physical-line literal search, replayed by validation."
+matching_line_count = 0
+
+[[bindings]]
+source_id = "artifact.amalarius-of-metz.liber-de-ordine-antiphonarii.latin-migne-pl-105.ia-djvu-ocr-f6438466"
+role = "negative-search"
+states = ["cataloged", "acquired", "searched"]
+source_fingerprint = "sha256:fee49e6e75127cc9264d6a1d1194669c283f53418d51dcb74c97df395e0e8481"
+context = "Amalarius searched for a commentary on this Mass: no line of the PL 105 OCR has \"Miserunt Jud\". Bounded: literal, within physical lines of uncorrected OCR; a broken or misread phrase is not found."
+search_scope = "The complete tracked OCR of Migne PL 105."
+searched_on = "2026-12-03"
+search_mode = "raw-line-literal-casefold-v1"
+query = "Miserunt Jud"
+method = "tools/source-library search, casefolded physical-line literal search, replayed by validation."
+matching_line_count = 0
+
+[[bindings]]
+source_id = "artifact.amalarius-of-metz.liber-de-ordine-antiphonarii.latin-migne-pl-105.ia-djvu-ocr-f6438466"
+role = "negative-search"
+states = ["cataloged", "acquired", "searched"]
+source_fingerprint = "sha256:fee49e6e75127cc9264d6a1d1194669c283f53418d51dcb74c97df395e0e8481"
+context = "Amalarius searched for a commentary on this Mass: no line of the PL 105 OCR has \"Benedixisti\". Bounded: literal, within physical lines of uncorrected OCR; a broken or misread phrase is not found."
+search_scope = "The complete tracked OCR of Migne PL 105."
+searched_on = "2026-12-03"
+search_mode = "raw-line-literal-casefold-v1"
+query = "Benedixisti"
+method = "tools/source-library search, casefolded physical-line literal search, replayed by validation."
+matching_line_count = 0
+
+[[bindings]]
+source_id = "artifact.amalarius-of-metz.liber-de-ordine-antiphonarii.latin-migne-pl-105.ia-djvu-ocr-f6438466"
+role = "negative-search"
+states = ["cataloged", "acquired", "searched"]
+source_fingerprint = "sha256:fee49e6e75127cc9264d6a1d1194669c283f53418d51dcb74c97df395e0e8481"
+context = "Amalarius searched for a commentary on this Mass: no line of the PL 105 OCR has \"Aurem tuam\". Bounded: literal, within physical lines of uncorrected OCR; a broken or misread phrase is not found."
+search_scope = "The complete tracked OCR of Migne PL 105."
+searched_on = "2026-12-03"
+search_mode = "raw-line-literal-casefold-v1"
+query = "Aurem tuam"
+method = "tools/source-library search, casefolded physical-line literal search, replayed by validation."
+matching_line_count = 0
+
+[[bindings]]
+source_id = "artifact.cornelius-a-lapide.commentaria-in-omnes-divi-pauli-epistolas.antwerp-1614.ia-djvu-text-197365b2"
+role = "negative-search"
+states = ["cataloged", "acquired", "searched"]
+source_fingerprint = "sha256:aa41c60535fe74b07ae88130bf2c70aba39ae301cac11cc10b42d19bc717db58"
+context = "Cornelius a Lapide on Paul, 1614: searched for Phil 4:5. The volume stops at Galatians. Literal, within physical lines of uncorrected OCR."
+search_scope = "The complete tracked OCR of the 1614 volume."
+searched_on = "2026-12-03"
+search_mode = "raw-line-literal-casefold-v1"
+query = "Dominus prope"
+method = "tools/source-library search, casefolded physical-line literal search, replayed by validation."
+matching_line_count = 0
+
+[[bindings]]
+source_id = "artifact.augustine.sermo-171.1845-migne-pl38.171.1-3-checked-text-2b65a751"
+loci = ["171.1-3"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-03"
+source_fingerprint = "sha256:db45e58ac268725b5f6fe0d76eaee718a5e08f6b6aeb107bfba52a1c85eed839"
+context = "Augustine, Sermo 171.1-3, on the Epistle, read on the page image. Carries reading 1."
+
+[[bindings]]
+source_id = "artifact.augustine.sermo-171.1845-migne-pl38.171.4-5-checked-text-86e480ef"
+loci = ["171.4-5"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-03"
+source_fingerprint = "sha256:a6922e4d4f7d33178b19bcef0645e95c45725ae7b26e2056d51e11c726c6c4a6"
+context = "Augustine, Sermo 171.4-5, on the Epistle, read on the page image."
+
+[[bindings]]
+source_id = "artifact.augustine.sermo-21.1845-migne-pl38.21.2-checked-text-0ee7d6eb"
+loci = ["21.2"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-03"
+source_fingerprint = "sha256:32ac9de8e421b5623e4e3440ffe13376f9f630a6c27c3024776f7a8833ec0cdd"
+context = "Augustine, Sermo 21.2, on the Lord who is near, read on the page image."
+
+[[bindings]]
+source_id = "artifact.augustine.sermo-46.1845-migne-pl38.46.23-checked-text-c0cbe587"
+loci = ["46.23"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-03"
+source_fingerprint = "sha256:0d237d08d73dc179c456f7bf25cbdd0c3235cc69c2a8509407dbecf7c3a7c56c"
+context = "Augustine, Sermo 46.23, on Ps 79:2-3, read on the page image."
+
+[[bindings]]
+source_id = "artifact.augustine.sermo-288.1845-migne-pl38.288.2-checked-text-378be8bf"
+loci = ["288.2"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-03"
+source_fingerprint = "sha256:0641087d9ba90d058aeaf195b6e8ac56714d3ad6504cfd01ff5b178d5beaa5c4"
+context = "Augustine, Sermo 288.2, on the voice and the Word, read on the page image."
+
+[[bindings]]
+source_id = "artifact.augustine.sermo-293.1845-migne-pl38.293.3-5-checked-text-9b701c94"
+loci = ["293.3", "293.5"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-03"
+source_fingerprint = "sha256:15288f03780cb3983b750a87db8faade425c90f15f90cbc5ab47a75c46dd6653"
+context = "Augustine, Sermo 293.3 and 293.5, on the Gospel, read on the page image. In 293.5 his words on Christ's own coming follow the Greek of Isa 63:9, with at most an echo of Isa 35:4, which is Migne's reference (research/scope.md, section 5)."
+
+[[bindings]]
+source_id = "artifact.augustine.sermo-171.latin-augustinus-it-web-2026-12-03.sermo-171-2354d4e7"
+loci = ["171.1-5"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:522a2568b28960dbf3af64afcee6dcb52d94f9c7fc3775aa23ffbbe90e2bc0ce"
+context = "Augustine, Sermo 171, Latin at augustinus.it, as research read it."
+
+[[bindings]]
+source_id = "artifact.augustine.sermo-288.latin-augustinus-it-web-2026-12-03.sermo-288-0eccbaba"
+loci = ["288.2-5"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:06eea3e6e4f2d906365cd7f29dfd1a3341ff97770522d1753f201bd938825588"
+context = "Augustine, Sermo 288, Latin at augustinus.it, as research read it."
+
+[[bindings]]
+source_id = "artifact.augustine.sermo-293.latin-augustinus-it-web-2026-12-03.sermo-293-2f07bfc9"
+loci = ["293.3-7"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:7799465fef855a35ef7a5a22132533f21a49bb419a47bcaf02f9609b982b045d"
+context = "Augustine, Sermo 293, Latin at augustinus.it, as research read it."
+
+[[bindings]]
+source_id = "artifact.augustine.sermo-293.latin-augustinus-it-web-2026-12-03.sermo-293-notes-b58e681f"
+loci = ["293.5"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:1682c081b2b83f786e1683bc8fdc3a095fc65f89f8335790f5b12684bf521d96"
+context = "The augustinus.it notes to Sermo 293. The note to 293.5 cites \"Is 25, 4\" and Migne Isa 35:4. Augustine's words are nearer to the Greek of Isa 63:9."
+
+[[bindings]]
+source_id = "artifact.augustine.enarrationes-in-psalmos.2026-12-03-latin-migne-wikisource.wikisource-part-8-latin-text"
+loci = ["79.1-4"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:16b6bd931cc8d47c8c4027712cd065055300b817e371a88ac4d44029bc704d4e"
+context = "Augustine on Psalm 79, Latin."
+
+[[bindings]]
+source_id = "passage.john-chrysostom.homilies-on-john.ccel-web-2026-12-03.16"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-03"
+source_fingerprint = "sha256:b3bc55268238f7ee15484eccb82fec13c54a2ed79c5901468c156febb65d62fb"
+context = "Chrysostom on John 1:19-27 (NPNF English). Carries reading 2."
+
+[[bindings]]
+source_id = "passage.john-chrysostom.homilies-on-john.ccel-web-2026-12-03.17"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-03"
+source_fingerprint = "sha256:02cfd76910d118adb748d0dd4ecfcf77cb7c68e04e8330938361817a26844e41"
+context = "Chrysostom on John 1:28 (NPNF English), on the place."
+
+[[bindings]]
+source_id = "passage.john-chrysostom.homilies-on-philippians.ccel-web-2026-09-17.14"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:7fcb75054546e683934836cb185fd776f623029ab5dc362161e98338f06f3978"
+context = "Chrysostom on the Epistle (NPNF English). Carries reading 4 and supports reading 3."
+
+[[bindings]]
+source_id = "segment.augustine.in-iohannis-evangelium-tractatus.1888-gibb-npnf-tractates-1-37.tractate-4"
+loci = ["4.5", "4.6", "4.8", "4.9"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-03"
+source_fingerprint = "sha256:a85d28746e07282dfb252bc50b6bba80d41b23af44f410f13315b5c3090c90a3"
+context = "Augustine, Tractate 4, sections 5, 6, 8 and 9 (Gibb's English)."
+
+[[bindings]]
+source_id = "passage.nicene-and-post-nicene-fathers.series-1-volume-7.new-york-1888.augustine-tract-in-io-4.7"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:ebbc4d5416f4a95ce3cc9e7a8643c9bf0b34b0c3f2f018d74bd22e39490b102b"
+context = "Augustine, Tractate 4.7 (Gibb's English), an excerpt on the voice in the wilderness."
+
+[[bindings]]
+source_id = "segment.origen.commentarii-in-iohannem.2026-12-03-menzies-anf9-ccel.book-6"
+loci = ["6.15", "6.22"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:03bf39e36583398591afc15419ab6d6a1dd3f7124b49066bd7aad029ec5d4398"
+context = "Origen on the Gospel, Book VI, sections 15 and 22 (Menzies' English)."
+
+[[bindings]]
+source_id = "passage.origen.commentarii-in-iohannem.2014-first1kgreek-preuschen.john-1-28-bethabara"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:8df29c8763667b11edbec3a8d423b3ea7f1959a36ba74ff89ce0cf8ad8813253"
+context = "Origen on Bethania and Bethabara, Greek."
+
+[[bindings]]
+source_id = "artifact.theodoret-of-cyrus.interpretatio-epistolae-ad-philippenses.1864-migne-pg82-paris.philippians-4-4-7-checked-text-727c2f07"
+loci = ["Philippians 4:4-7"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-03"
+source_fingerprint = "sha256:0ced7873adb53f39db959d2bb2bed43d34133d03e03cda170450faaf16f2e9b5"
+context = "Theodoret on the Epistle, Greek, read on the page image. Supports reading 4."
+
+[[bindings]]
+source_id = "artifact.cyril-of-alexandria.commentary-on-john.english-pusey-randell-lfc-1874-1885.book-1-john-1-22-23-checked-text-9f879cad"
+loci = ["1"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-03"
+source_fingerprint = "sha256:08a887adc4d05911991df0da7e1a566b3cb341d34d5ab2a3b3ce352023a209cd"
+context = "Cyril of Alexandria on John 1:22-23 (Pusey's English), read on the page image. Supports reading 1."
+
+[[bindings]]
+source_id = "artifact.cyril-of-alexandria.commentary-on-john.english-pusey-randell-lfc-1874-1885.book-1-john-1-26-28-checked-text-2292d0ee"
+loci = ["1"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-03"
+source_fingerprint = "sha256:4fa10096718cc39079996d5929c1417c40058c8613c8beb2ba66f069a9136734"
+context = "Cyril of Alexandria on John 1:26-28 (Pusey's English), read on the page image. Supports reading 1."
+
+[[bindings]]
+source_id = "artifact.anthony-of-padua.sermons-for-sundays-and-festivals.2026-12-03-basilica-latin.advent-3-557bd01c"
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:79a248863359ba29df1626d099868014cd39127b810a7e4a7e396563e1f77eb2"
+context = "Anthony of Padua on this Sunday's Epistle, sections 1-6, Latin. Section 3 is missing from the page. Carries readings 1 and 3."
+
+[[bindings]]
+source_id = "artifact.holy-see.acta-apostolicae-sedis.volume-52-1960.vatican-ocr-pdf-c734079d"
+loci = ["Rubricae Breviarii 238 a, p. 637"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:81a7d012c7b0dca864e8070cd06bc7377e30c50e4cfd6097ce32d667c7eefa7d"
+context = "Rubricae Breviarii 238 a, found in the text layer by resolve-context and then read on the page image of the registered microfilm."
+
+[[bindings]]
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.psalm-numbering-ee3c7757"
+loci = ["Ps.79.1-20", "Ps.84.1-14"]
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:c3702f219d6641eb66186bd7d3d557375aec2843467d0d54aabe3397ec7e8fb7"
+context = "The concordance of Hebrew and Vulgate psalm numbers behind the references to Ps 79 and Ps 84."
+
+[[bindings]]
+source_id = "artifact.thomas-aquinas.in-omnes-pauli-epistolas-commentaria.dessain-volume-2-1857.book-ocr-2b7b11dc"
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:fc0fe651fc1f34b1d124831a6538442a81cd47acb7ec6161c19a7bfb4269aadf"
+context = "Aquinas on the Epistle, Dessain's printing (uncorrected OCR, from line 41985), used to find the place."
+
+[[bindings]]
+source_id = "artifact.thomas-aquinas.in-omnes-pauli-epistolas-commentaria.dessain-volume-2-1857.book-facsimile-e8b81493"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-03"
+source_fingerprint = "sha256:5993ed59d9e013a7b20933ea5af49aeb557c9f345062673f91248f15f9c67ebf"
+context = "Aquinas on Phil 4:4-7, printed pp. 397-399 (book-facsimile pp. 401-403), read whole on the page images. Five nearnesses of the Lord, the last ad remunerandum. Supports readings 3 and 4."
+
+[[bindings]]
+source_id = "artifact.thomas-aquinas.opera-editio-altera-veneta-tomus-3.venice-bettinelli-1745.ia-djvu-ocr-10aa155e"
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:9fcd48561f23ea12b2a7271b5cbcdeaee88f85652a5194fe6756bfb2b4aa558f"
+context = "Aquinas on the Gospel, the Venice printing (uncorrected OCR, lines 56447-56530), used to find the place."
+
+[[bindings]]
+source_id = "artifact.thomas-aquinas.opera-editio-altera-veneta-tomus-3.venice-bettinelli-1745.internet-archive-google-pdf-adb333e0"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-03"
+source_fingerprint = "sha256:d7899f29a0c836a95f288f542cb1d25f6126057349cb6d32d24329b9b1eaf2fe"
+context = "Aquinas on John 1:26, printed p. 440 = PDF p. 458: the paragraph on medius vestrum stetit, read on the page image. Supports reading 1."
+
+[[bindings]]
+source_id = "artifact.thomas-aquinas.opera-omnia-volume-14.1863-parma.ia-complete-ocr-02c6dc25"
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:31b59669c8b760c4cdad3cd9e682a73e60b6f9f94fda17edb12e01095c3ae5cc"
+context = "Aquinas on Isaiah 35, the Parma printing (uncorrected OCR, about lines 82900-82985), used to find the place."
+
+[[bindings]]
+source_id = "artifact.thomas-aquinas.opera-omnia-volume-14.1863-parma.ia-complete-pdf-aab1181a"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-03"
+source_fingerprint = "sha256:a42e26ab5fc0594e9f21e18dc82065dbfc602aa7d9149895b4fc244d533173a2"
+context = "Aquinas on Isa 35:3-6, printed p. 519 = PDF p. 539, with the Latin verse printed over it, read on the page image. Cited in reading 4 and in propers/verified.md."
+
+[[bindings]]
+source_id = "artifact.swete.old-testament-in-greek.first1kgreek-tei-ed91552c.verse-text-tlg0527.tlg048.1st1k-grc1-aa37d126"
+loci = ["Isa.35.3", "Isa.63.9"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:4e47668b3c8e6354dcb1803b529df3ca5623b80147cfcddf257a7fd55957072b"
+context = "The Greek of Isa 35:4, which this file numbers 35:3, beside the Communion; and of Isa 63:9, which Augustine's Sermo 293.5 follows."
+
+[[bindings]]
+source_id = "artifact.jerome.commentarii-in-isaiam.2026-12-02-wikisource-migne.book-17-wikitext-e75c7efe"
+loci = ["In Is. XVII, on 63:8-9"]
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:daa991da1257434b65fb295d53f190ed8dffc3d4a2e6930d3149a1ed7937c973"
+context = "Jerome gives the Greek of Isa 63:9 in Latin: non legatus, neque Angelus, sed ipse salvavit eos. Compared with Augustine, Sermo 293.5."
+
+[[bindings]]
+source_id = "artifact.augustine.sermo-293.1845-migne-pl38.293.4-checked-text-f1aa526b"
+loci = ["293.4"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-03"
+source_fingerprint = "sha256:bff71cdcd0ccc4893d795d621074323c97e1db0c6c655bc946a096dc126e3b35"
+context = "Augustine, Sermo 293.4, on the lamp sent before the day, read on the page image. Carries reading 1."
+
+[[bindings]]
+source_id = "artifact.augustine.sermo-293.1845-migne-pl38.293.5-6-checked-text-ce9e3ca9"
+loci = ["293.5", "293.6"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-03"
+source_fingerprint = "sha256:a2942440ae71abca7e5ca36f6fbe1267273c09e1f4ac86588cb847c46848a32b"
+context = "Augustine, the close of Sermo 293.5 and the opening of 293.6, on God hidden in a man, read on the page image. Carries reading 1."
+
+[[bindings]]
+source_id = "artifact.augustine.sermo-288.1845-migne-pl38.288.5-checked-text-92bd9209"
+loci = ["288.5"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-03"
+source_fingerprint = "sha256:d4854ae5def15d9b6bb078712719d08367d072f6133d38ceb80d4ac301abcdf5"
+context = "Augustine, the close of Sermo 288.5, on the voice that gives way to the Word, read on the page image. Carries reading 1."

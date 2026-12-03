@@ -1,0 +1,1373 @@
+# What became of each bound source: admitted to the commentary library, deferred, rejected,
+# or not commentary. Written on 2026-12-03 by the source-registration stage (iterations 0 and 1) of
+# run 8c9751d023c6a0bb. binding_sha256 is from scripts/_proper_study.py binding-digests.
+
+schema = 1
+contract = "proper-study-source-dispositions-v1"
+document = "liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent"
+numbering = "vulgate"
+
+[[sources]]
+id = "missal-1962"
+binding_index = 1
+binding_sha256 = "2f8a43a51ad21cb18d19ff5bf7345b30a42f645b19560828a5e4052933e7821e"
+source_id = "artifact.catholic-church.missale-romanum.vatican-typica-1962.cmaa-facsimile-pdf"
+locus = "The ten elements; rubrics and calendar for 13 December"
+relationship = "not-commentary"
+disposition = "not-commentary"
+source_fingerprint = "sha256:489586789f24da05ee18ba23686f134dd71e18c7a91bd4b22190fa922d10dd76"
+reason = "The liturgical text itself, read on page images. Remote: the facsimile's redistribution rights are unresolved."
+
+[[sources]]
+id = "missal-1862"
+binding_index = 2
+binding_sha256 = "cf5fe8bac22e0396a8fead7e7a4204009fa336138d69a7230432a4ab05ac909e"
+source_id = "artifact.catholic-church.missale-romanum.pustet-ratisbon-1862.ia-facsimile-pdf-363d6fc3"
+locus = "Dominica III Adventus"
+relationship = "not-commentary"
+disposition = "not-commentary"
+source_fingerprint = "sha256:53cf8c027d0647a872a62d51ef6884807380f4b5050ae98f65506b3578ce4fd8"
+reason = "An older printing, read for the publication basis. Remote because of its size."
+
+[[sources]]
+id = "missal-1862-text"
+binding_index = 3
+binding_sha256 = "1db6388b33378bad6f6f43b1524a769ad237c468d7cb1aa1762e496fff193739"
+source_id = "artifact.catholic-church.missale-romanum.pustet-ratisbon-1862.missale-romanum-1862-text-f34bc7cf"
+locus = "Dominica III Adventus"
+relationship = "not-commentary"
+disposition = "not-commentary"
+source_fingerprint = "sha256:efd4426beabe5385be4e5df4542255c488fe460dee069ab999231255702d5b0f"
+reason = "The text layer of the 1862 printing, used to find the pages."
+
+[[sources]]
+id = "missal-1922"
+binding_index = 4
+binding_sha256 = "4f8bf50efaf5977f405245001bb348c4075c32601351a4c6f434f03548af4687"
+source_id = "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ia-scan-pdf-9873693a"
+locus = "Dominica III Adventus"
+relationship = "not-commentary"
+disposition = "not-commentary"
+source_fingerprint = "sha256:11fde86ecd5f8addfdc68c4cb278118f703a47704b35a8e5b415b311400fc070"
+reason = "The printing that has all ten elements in the 1962 words."
+
+[[sources]]
+id = "lasance-1945"
+binding_index = 5
+binding_sha256 = "05ec0b6f9b5fb2db7b9fa2a43ad0c9d6597cbf4c3abc04f1edde4efe8442f407"
+source_id = "artifact.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.internet-archive-facsimile-pdf-6cf3c3d0"
+locus = "Third Sunday of Advent"
+relationship = "not-commentary"
+disposition = "not-commentary"
+source_fingerprint = "sha256:376ca4e5db5bd3291c6c11b085c73dafdd1a09a8a7af523652257183cc25d645"
+reason = "The English of the chants and prayers."
+
+[[sources]]
+id = "aas-1960"
+binding_index = 6
+binding_sha256 = "1246d62c485bcd268ac6aa8b698e47ca03a03ee89442f0b4ae7cbf4ae81dabb5"
+source_id = "artifact.holy-see.acta-apostolicae-sedis.volume-52-1960.ia-microfilm-issue-pdf-51e41032"
+locus = "AAS 52 (1960), p. 637"
+relationship = "not-commentary"
+disposition = "not-commentary"
+source_fingerprint = "sha256:75d50fdf3fc3a5cfb79b1863ee631d4670b0110592b6e87a878ca157cbc5522f"
+reason = "The breviary rubric on the Te Deum, read on the page image."
+
+[[sources]]
+id = "missal-record-orations"
+binding_index = 7
+binding_sha256 = "a93e7e89af3b459034638b21f0cafc355c71d0ce41189cc3ec9fed5db76c0a99"
+source_id = "passage.catholic-church.missale-romanum.vatican-typica-1962.temporal-advent-3-orations"
+locus = "Third Sunday of Advent"
+relationship = "not-commentary"
+disposition = "not-commentary"
+source_fingerprint = "sha256:023bead7fae850db86c30f1b495589207ffb539acea9f779248b1ec81a026a2a"
+reason = "The registered orations of this Mass. It is liturgical text."
+
+[[sources]]
+id = "missal-record-scriptural-propers"
+binding_index = 8
+binding_sha256 = "afa20e36d4c49396d347ea31499c399f7755d891e0dea544b96aa28e56d0f4d2"
+source_id = "passage.catholic-church.missale-romanum.vatican-typica-1962.temporal-advent-3-scriptural-propers-and-rubrics-collation-2026-12-01"
+locus = "Third Sunday of Advent"
+relationship = "not-commentary"
+disposition = "not-commentary"
+source_fingerprint = "sha256:79faa2a58f61ac1edd04d0de4c0df9ea6571d26656b00b21dbca3f53652ce181"
+reason = "The registered chants, lessons and rubrics of this Mass. It is liturgical text."
+
+[[sources]]
+id = "missal-record-alleluia"
+binding_index = 9
+binding_sha256 = "1891e0e6cf9cb90a26745454f1891c0c3f007d8b73fc066535241bd16b5c97c8"
+source_id = "passage.catholic-church.missale-romanum.vatican-typica-1962.phase5-latin22-advent-3-alleluia"
+locus = "Third Sunday of Advent"
+relationship = "not-commentary"
+disposition = "not-commentary"
+source_fingerprint = "sha256:def46f1d6ec75a813d223b62d0929f18bce2694a76c204779e69d6131c85e690"
+reason = "The registered Alleluia. It is liturgical text."
+
+[[sources]]
+id = "missal-record-1922-collation"
+binding_index = 10
+binding_sha256 = "5a5392dd5fd06da37695896211e2ded43995b72eec2a4b46f22fed1c12a5efb0"
+source_id = "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.temporal-advent-3-ten-propers-collation-2026-12-01"
+locus = "Third Sunday of Advent"
+relationship = "not-commentary"
+disposition = "not-commentary"
+source_fingerprint = "sha256:6f3adcf36573aa8d38981114a3e34b0cae18f564aafca71aee517c3eb5a6b0db"
+reason = "The registered collation of the 1922 printing. It is liturgical text."
+
+[[sources]]
+id = "clementine-psalms"
+binding_index = 11
+binding_sha256 = "4799e17904150653c8f95655dd6d9e1a2a50348a657748fb68e116fdb993c44d"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-21-psalms-d20e21f8"
+locus = "The verses named in the binding"
+relationship = "not-commentary"
+disposition = "not-commentary"
+source_fingerprint = "sha256:1481d71b5253d2bf9644408f82c40a7cd90fce2191d6586d9fa24b0f62d49130"
+reason = "Bible text."
+
+[[sources]]
+id = "clementine-isaias"
+binding_index = 12
+binding_sha256 = "01b1f2147874291a6abb2eeb7d34bdb65ef023380b40ed39fd609bf09652bcca"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-27-isaias-0eb1c68d"
+locus = "The verses named in the binding"
+relationship = "not-commentary"
+disposition = "not-commentary"
+source_fingerprint = "sha256:c8ebe298666fd689c0132d046e7f8fa2dfd6c20878929f328179eceec44e8ef5"
+reason = "Bible text."
+
+[[sources]]
+id = "clementine-john"
+binding_index = 13
+binding_sha256 = "b6a0c9af1b6565010f524bfeaa4e315af1cd5d5a0fbc5428f8c4024d5c0d0488"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-50-john-1542486b"
+locus = "The verses named in the binding"
+relationship = "not-commentary"
+disposition = "not-commentary"
+source_fingerprint = "sha256:c270c6a7cd8dcc3b81e1a00becf4d7749677c846e7c0f8abfa315e1b11bf210d"
+reason = "Bible text."
+
+[[sources]]
+id = "clementine-philippians"
+binding_index = 14
+binding_sha256 = "cb5d4b302f59b73d7d54ce472cd8069d22e91a82920d2d7c7df12b8f455e9ced"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-57-philippians-6a713d52"
+locus = "The verses named in the binding"
+relationship = "not-commentary"
+disposition = "not-commentary"
+source_fingerprint = "sha256:1fc788bbf3dabb568234efb74b3bd8af99bc07194b569682aa582748f2e47168"
+reason = "Bible text."
+
+[[sources]]
+id = "douay-deuteronomy"
+binding_index = 15
+binding_sha256 = "ad378e48ce42f0b94debd3ebe1d8c9d40b5f45cb8f0ac99cddc859f8393ca898"
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-05-deuteronomy-c99711de"
+locus = "The verses named in the binding"
+relationship = "not-commentary"
+disposition = "not-commentary"
+source_fingerprint = "sha256:0d26c51a579102bfca198ef65eb9bdf23f21f93834ddb3582b391fb0eacb8c98"
+reason = "Bible text in English."
+
+[[sources]]
+id = "douay-psalms"
+binding_index = 16
+binding_sha256 = "3e1eb3097f6662e99ceb322fcd452ab6e47a627bb8070c5aed8d1188281b5d16"
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-21-psalms-578f023d"
+locus = "The verses named in the binding"
+relationship = "not-commentary"
+disposition = "not-commentary"
+source_fingerprint = "sha256:04b581584ed78f861cef34251b2da71ddc94429cd7228ea8cc6585a2aa4a5a41"
+reason = "Bible text in English."
+
+[[sources]]
+id = "douay-isaias"
+binding_index = 17
+binding_sha256 = "7f52f14a828cfee00e61b66633d6d2d95c98d603328916f9996fe12352074d60"
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-27-isaias-7c9a1228"
+locus = "The verses named in the binding"
+relationship = "not-commentary"
+disposition = "not-commentary"
+source_fingerprint = "sha256:41639d5457be3a0a6446fe59d3c59c7561aacfef7bc43089f650a7353452bbf8"
+reason = "Bible text in English."
+
+[[sources]]
+id = "douay-malachias"
+binding_index = 18
+binding_sha256 = "61be25ac5fdfd8c769ef9ebda3a36f78373ad3ad082f10a41a875338c52dea71"
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-44-malachias-0085acf6"
+locus = "The verses named in the binding"
+relationship = "not-commentary"
+disposition = "not-commentary"
+source_fingerprint = "sha256:9b9df8d7a2bbd53cddefaf98818bbd7b8f7876fa69a9177160e4552853a47455"
+reason = "Bible text in English."
+
+[[sources]]
+id = "douay-matthew"
+binding_index = 19
+binding_sha256 = "e39b08a523891ba0c35206b4c8847319fc9cd259d8dd1036ec7881ce91b7a0fe"
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-47-matthew-dd0ba183"
+locus = "The verses named in the binding"
+relationship = "not-commentary"
+disposition = "not-commentary"
+source_fingerprint = "sha256:ed47ecb092ecb6256fb84450e8ad39d0debf2efe6c65442199a76a7fb1a8b98b"
+reason = "Bible text in English."
+
+[[sources]]
+id = "douay-mark"
+binding_index = 20
+binding_sha256 = "92fce2c5b553180409912f2559c4996c436711684014584900f2aebb1df6d3ab"
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-48-mark-69b4cb75"
+locus = "The verses named in the binding"
+relationship = "not-commentary"
+disposition = "not-commentary"
+source_fingerprint = "sha256:2b4848908df9163a705b6532d1b80e55d35bc75bf2826f2ba03cb69b9f7ff025"
+reason = "Bible text in English."
+
+[[sources]]
+id = "douay-luke"
+binding_index = 21
+binding_sha256 = "13358ba8283e88ac76f9fd69f77775caec9c7745ed9ddc04114adfaecf5fc7f6"
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-49-luke-d8269c33"
+locus = "The verses named in the binding"
+relationship = "not-commentary"
+disposition = "not-commentary"
+source_fingerprint = "sha256:b6acab91674d3bbe04726da30c835175a133104d3db53fcf3f8e45b1d5b4ba6e"
+reason = "Bible text in English."
+
+[[sources]]
+id = "douay-john"
+binding_index = 22
+binding_sha256 = "004b011a97754c83e595a6a02bff1d46f536a87b9078f13d0dceeeffbea02348"
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-50-john-27b8f3ed"
+locus = "The verses named in the binding"
+relationship = "not-commentary"
+disposition = "not-commentary"
+source_fingerprint = "sha256:4498ea55e49e3577649969ed0bcf456423b8aec2f9edda55586c37190dfe77a4"
+reason = "Bible text in English."
+
+[[sources]]
+id = "douay-philippians"
+binding_index = 23
+binding_sha256 = "89892afbe4d4c4ab91f9803e64b571b0e1ee8b90823becbf79d460ac7b822a20"
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-57-philippians-4ff760a7"
+locus = "The verses named in the binding"
+relationship = "not-commentary"
+disposition = "not-commentary"
+source_fingerprint = "sha256:54e63d9ca96234397f0c14d3931dc07c142fc0ee3372786d16091c899ccc0632"
+reason = "Bible text in English."
+
+[[sources]]
+id = "gregory-homily-7"
+binding_index = 24
+binding_sha256 = "6f200f066390e044a44d5f71ee6262157bd3eee340246c66b6a79b31d777c8d4"
+source_id = "artifact.gregory-the-great.homiliae-in-evangelia.wikisource-web-2026-09-17.complete-extracted-text-dc25dd69"
+locus = "Homily 7.1-4"
+relationship = "direct-exegesis"
+disposition = "admitted"
+source_fingerprint = "sha256:dd03fd6ff09944af5ba01e741418ae3278e9bc68a08acb4d0cd4538129984eea"
+passage_ids = ["passage.gregory-the-great.homiliae-in-evangelia.wikisource-web-2026-09-17.7.1-4-john-1"]
+reason = "Gregory expounds the appointed Gospel."
+
+[[sources]]
+id = "augustine-tractate-4-latin"
+binding_index = 25
+binding_sha256 = "38ba1e903796d5e7c8a370cd9230f525f50fd9caeece2384737e865ac141735a"
+source_id = "artifact.augustine.in-iohannis-evangelium-tractatus.2026-12-02-augustinus-latin.tractate-4-d94655c2"
+locus = "Tractate 4.1-12"
+relationship = "direct-exegesis"
+disposition = "deferred"
+source_fingerprint = "sha256:045dac282aae40329902d2753006a3adbaef78bb8b9ef55982047e8297303a10"
+missing_criteria = ["retained-text", "edition-identity"]
+scripture_extents = [
+  { token = "John", first_chapter = 1, first_verse = 19, last_chapter = 1, last_verse = 28 },
+]
+reason = "The whole Latin tractate was read. The page names no edition and gives no licence, so its text is not retained. Sections 5-9 are admitted in English from other records."
+
+[[sources]]
+id = "augustine-sermons-ocr"
+binding_index = 26
+binding_sha256 = "c929c41eb7fe1d6cffad354a090a6e8d1cbe777760e445979b824dfbdfbca4ce"
+source_id = "artifact.augustine.sermo-185.1845-migne-pl38.ia-djvu-text-de2c5a46"
+locus = "Sermones 21.1, 288.3-4, the rest of 293.6, and 293.7"
+relationship = "direct-exegesis"
+disposition = "deferred"
+source_fingerprint = "sha256:d0a7efbe88650877087935110e9f138f9a9ced13a1d616f30f185e0754174232"
+missing_criteria = ["page-image-collation", "verified-transcription", "passage-record"]
+scripture_extents = [
+  { token = "John", first_chapter = 1, first_verse = 20, last_chapter = 1, last_verse = 27 },
+  { token = "Phil", first_chapter = 4, first_verse = 4, last_chapter = 4, last_verse = 6 },
+]
+reason = "These sections were read in uncorrected OCR and have no passage. The sections 171.1-5, 21.2, 46.23, 288.2, 288.5 (its close), 293.3-5 and the opening of 293.6 were read on page images and are admitted separately."
+
+[[sources]]
+id = "augustine-psalm-84"
+binding_index = 27
+binding_sha256 = "855fd71ce3257fad217aae3e870e1fb0365842ffe64fd7d8987f4ffc8951eca0"
+source_id = "artifact.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.wikisource-part-9-latin-text"
+locus = "En. in Ps. 84.3-9"
+relationship = "direct-exegesis"
+disposition = "admitted"
+source_fingerprint = "sha256:4ec924c6b55bfe5458a51ad4efa23e437507b846582d1d62cca86f8d68cc730d"
+passage_ids = ["passage.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.84-3", "passage.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.84-4", "passage.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.84-5", "passage.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.84-6", "passage.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.84-7", "passage.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.84-8", "passage.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.84-9"]
+reason = "Augustine on the verses of the Offertory and the Introit, and on Ps 84:8."
+
+[[sources]]
+id = "augustine-psalm-79-english"
+binding_index = 28
+binding_sha256 = "d29bc12aaa820fb19988f1ade03aecf3f862848de8604b369f98dd4a6bb2e75f"
+source_id = "artifact.augustine.enarrationes-in-psalmos.english-npnf8-ccel-web-2026-09-05.ccel-npnf108-text-d6841950"
+locus = "En. in Ps. 79.1-4, English sections 1-4"
+relationship = "direct-exegesis"
+disposition = "admitted"
+source_fingerprint = "sha256:0a8fd6a45c963c52d5c8d09497820cfb88e5bf59d3a86a8a573856782e822f37"
+passage_ids = ["passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-79-coxe-1", "passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-79-coxe-2", "passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-79-coxe-3", "passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-79-coxe-4"]
+reason = "Augustine on the verses of the Gradual and the Alleluia, in Coxe's English."
+
+[[sources]]
+id = "chrysostom-john-new-advent"
+binding_index = 29
+binding_sha256 = "368e9ebfd4c1a7b1a4cad736a4079665a766b7f056f52fefb2592704ab7710dd"
+source_id = "artifact.john-chrysostom.homilies-on-john.2026-12-02-new-advent.homily-16-2b1e7600"
+locus = "Homily 16"
+relationship = "direct-exegesis"
+disposition = "rejected"
+source_fingerprint = "sha256:9508b128ca2b03d61e82e6fa4b7f4f6dbf1b6040fbb82a7a08e9537deec6aefd"
+missing_criteria = ["dependent-copy"]
+scripture_extents = [
+  { token = "John", first_chapter = 1, first_verse = 19, last_chapter = 1, last_verse = 27 },
+]
+reason = "New Advent's revision of the NPNF English. The retained NPNF text is admitted separately."
+
+[[sources]]
+id = "chrysostom-philippians-new-advent"
+binding_index = 30
+binding_sha256 = "94d8de2d4f0926628ddaf7f17db69b82cce66e8cf1b55e4a1ad462019fca24fc"
+source_id = "artifact.john-chrysostom.homilies-on-philippians.2026-12-02-new-advent.homily-14-55170acd"
+locus = "Homily 14"
+relationship = "direct-exegesis"
+disposition = "rejected"
+source_fingerprint = "sha256:02085d727e510d0921079b2e4485ca538c3a158346b5b3651f775f57da724dce"
+missing_criteria = ["dependent-copy"]
+scripture_extents = [
+  { token = "Phil", first_chapter = 4, first_verse = 4, last_chapter = 4, last_verse = 7 },
+]
+reason = "New Advent's revision of the NPNF English. The retained NPNF text is admitted separately."
+
+[[sources]]
+id = "jerome-isaiah-35"
+binding_index = 31
+binding_sha256 = "13633c944fff223483d58abad645dd9442222b02c62c1045078523903b6a6f1d"
+source_id = "artifact.jerome.commentarii-in-isaiam.2026-12-02-wikisource-migne.isaiah-35-3-10-text-aa20028a"
+locus = "In Isaiam X, on 35:3-10"
+relationship = "direct-exegesis"
+disposition = "admitted"
+source_fingerprint = "sha256:5bf8224582baee83c73ce6c06a3a0ea65ce494f925f73939e87d3ac03480d292"
+passage_ids = ["passage.jerome.commentarii-in-isaiam.2026-12-02-wikisource-migne.isaiah-35-3-10"]
+reason = "Jerome on the verse of the Communion."
+
+[[sources]]
+id = "cyril-john-ocr"
+binding_index = 32
+binding_sha256 = "e223fcee3a10bdac64814cb2e4b6004f63eab96c831f2e21f48ff97dd48d9f55"
+source_id = "artifact.cyril-of-alexandria.commentary-on-john.english-pusey-randell-lfc-1874-1885.ia-djvu-ocr-commentaryongosp01cyri"
+locus = "Book I, chapter 10, pp. 126-129"
+relationship = "direct-exegesis"
+disposition = "deferred"
+source_fingerprint = "sha256:bafa0724e38a50bb4e7df52c8764444ca84c8203e2ef161e46896fcc2dc4ea7a"
+missing_criteria = ["page-image-collation", "passage-record"]
+scripture_extents = [
+  { token = "John", first_chapter = 1, first_verse = 19, last_chapter = 1, last_verse = 25 },
+]
+reason = "Uncorrected OCR. The comments on John 1:22-23 and 1:26-28 were read on page images and admitted separately. The comments on the other verses were not collated."
+
+[[sources]]
+id = "origen-john-new-advent"
+binding_index = 33
+binding_sha256 = "20290d8fe769d6b9831e0f9d31d22c16927114d2ea3c0349f262203de117c8ad"
+source_id = "artifact.origen.commentarii-in-iohannem.2026-12-02-new-advent.book-6-4cd22d8b"
+locus = "Book VI"
+relationship = "direct-exegesis"
+disposition = "rejected"
+source_fingerprint = "sha256:cc5d57803a725fc5a068a69bc8eb5a845b8833dae02e9a989883907b2bd8efb5"
+missing_criteria = ["dependent-copy"]
+scripture_extents = [
+  { token = "John", first_chapter = 1, first_verse = 19, last_chapter = 1, last_verse = 28 },
+]
+reason = "New Advent's copy of Menzies' English. Two sections of the retained text are admitted separately."
+
+[[sources]]
+id = "bonaventure-john"
+binding_index = 34
+binding_sha256 = "983bb57fc1111b71c7077f9c11481a63c99ff48a4580354254543a3fce7c0e86"
+source_id = "artifact.bonaventure.opera-omnia-quaracchi.1893-volume-6.ia-djvu-ocr-e7f54e11"
+locus = "In Ioannem 1, nn. 45-57, pp. 256-258; Collatio IV, pp. 540-542"
+relationship = "direct-exegesis"
+disposition = "deferred"
+source_fingerprint = "sha256:b680955c68dab3eadbe75bcc07332cc947b21dca4aff86aaabd463c2e554c225"
+missing_criteria = ["page-image-collation", "verified-transcription", "passage-record"]
+scripture_extents = [
+  { token = "John", first_chapter = 1, first_verse = 19, last_chapter = 1, last_verse = 28 },
+]
+reason = "Bonaventure expounds the appointed Gospel. The text read is uncorrected OCR."
+
+[[sources]]
+id = "aquinas-philippians"
+binding_index = 35
+binding_sha256 = "1a847f158bbefcff9f9052bf6eeb579be93f7235ec109ba228328b8b2b37f6b7"
+source_id = "artifact.thomas-aquinas.super-philippenses.latin-corpusthomisticum-web-2026-10-06.aquinas-phil-html-f84aea54"
+locus = "Chapter 4, lecture 1"
+relationship = "direct-exegesis"
+disposition = "rejected"
+source_fingerprint = "sha256:2924a9787014828e6a08052a1ea5e60aa24235d16250b3cdbc05535fee917606"
+missing_criteria = ["retained-text"]
+scripture_extents = [
+  { token = "Phil", first_chapter = 4, first_verse = 4, last_chapter = 4, last_verse = 7 },
+]
+reason = "The edition on the web page is restricted, so its text is not retained. Aquinas on Phil 4:4-7 is admitted from a printing of 1857."
+
+[[sources]]
+id = "aquinas-john"
+binding_index = 36
+binding_sha256 = "fc49eb584e39dbd68e9acd661fd9ebd2631828f605143f518dab874b821704f2"
+source_id = "artifact.thomas-aquinas.super-evangelium-ioannis-lectura.2026-12-02-corpus-thomisticum.chapter-1-cbd03990"
+locus = "Chapter 1, lectures 12-13"
+relationship = "direct-exegesis"
+disposition = "deferred"
+source_fingerprint = "sha256:a29289829085ac83e786045c445c8c5a5735021220108b3014660faaa076387e"
+missing_criteria = ["page-image-collation", "verified-transcription", "passage-record"]
+scripture_extents = [
+  { token = "John", first_chapter = 1, first_verse = 19, last_chapter = 1, last_verse = 28 },
+]
+reason = "The edition on the web page is restricted. The Venice printing of 1745 is in the public domain, but only its paragraph on John 1:26 has been read on the page image."
+
+[[sources]]
+id = "aquinas-isaiah"
+binding_index = 37
+binding_sha256 = "0a1f04c26381cf5cdff1fca3100495e3f9f24965f0488594b27fd2808bce2eb8"
+source_id = "artifact.thomas-aquinas.expositio-super-isaiam-ad-litteram.2026-12-01-corpus-thomisticum.chapters-34-39-dfe2d40d"
+locus = "Chapter 35"
+relationship = "direct-exegesis"
+disposition = "deferred"
+source_fingerprint = "sha256:ce06acb793daca3609ec91fb09ccefc3f5a3e27fa19a0ff050d5fc155c1c630b"
+missing_criteria = ["page-image-collation", "verified-transcription", "passage-record"]
+scripture_extents = [
+  { token = "Is", first_chapter = 35, first_verse = 1, last_chapter = 35, last_verse = 10 },
+]
+reason = "The edition on the web page is restricted. Aquinas on Isa 35:3-6 is admitted from the Parma printing of 1863. The rest of the chapter has not been read on its page images."
+
+[[sources]]
+id = "catena-aurea-john"
+binding_index = 38
+binding_sha256 = "dc1a206bbfb73c77030760447f0c7aa0273e0349b1c691ac6c550911b633c444"
+source_id = "artifact.thomas-aquinas.catena-aurea-in-ioannem.1874-english-oxford-ia.ocr-109bb1e4"
+locus = "On John 1:19-28, pp. 45-53"
+relationship = "direct-exegesis"
+disposition = "rejected"
+source_fingerprint = "sha256:61d9714279af1efaeba53d90e5e2975349217d2937ffb933a1a9238f4f25a8de"
+missing_criteria = ["dependent-copy", "quoted-text-attribution"]
+scripture_extents = [
+  { token = "John", first_chapter = 1, first_verse = 19, last_chapter = 1, last_verse = 28 },
+]
+reason = "Used as a map to its authors. The four that are held for these verses were checked at their own places. Theophylact on John 1 is not held."
+
+[[sources]]
+id = "anthony-advent-3-english"
+binding_index = 39
+binding_sha256 = "91fdccdb58c5572d115625d37fb16434f1534276a25db3b4474332b885f9716d"
+source_id = "artifact.anthony-of-padua.sermons-for-sundays-and-festivals.2026-09-05-spilsbury-hosted-compilation.compilation-pdf-3699ff43"
+locus = "Third Sunday of Advent, sections 1-6"
+relationship = "direct-exegesis"
+disposition = "deferred"
+source_fingerprint = "sha256:533c8a3b3ee1941ebfb0aeb49fce670f1f4920f455bfe2326f6fdb23ba7471e2"
+missing_criteria = ["retained-text", "passage-record"]
+scripture_extents = [
+  { token = "Phil", first_chapter = 4, first_verse = 4, last_chapter = 4, last_verse = 7 },
+]
+reason = "Anthony expounds the appointed Epistle. Spilsbury's translation is restricted."
+
+[[sources]]
+id = "bernard-sermons"
+binding_index = 40
+binding_sha256 = "8c48d50018a03a8ffb3d86f674b9a4b1a0ca0297c064791a646eddf7938faa51"
+source_id = "artifact.bernard-of-clairvaux.st-bernards-sermons-for-the-seasons-volume-1.1921-dublin-browne-and-nolan.ia-djvu-text-a66ad9a3"
+locus = "Christmas Eve sermon 4, pp. 344, 355-356; Advent sermon 5, pp. 40-43"
+relationship = "analogue"
+disposition = "deferred"
+source_fingerprint = "sha256:7d7edebc95dca1e4cf1a7074359b2be96f8752ec435a17537ea6a4d303e02219"
+missing_criteria = ["page-image-collation", "original-language-text", "passage-record"]
+scripture_extents = [
+  { token = "Phil", first_chapter = 4, first_verse = 5, last_chapter = 4, last_verse = 5 },
+]
+reason = "Bernard quotes Phil 4:5 of the coming glory. The text read is uncorrected OCR of an English version, and no Latin is held."
+
+[[sources]]
+id = "alphonsus-isaiah-35"
+binding_index = 41
+binding_sha256 = "7ec65ab95da538c24268b24c9bd1cbadcbc28b0f2b4b052a34a1ebb6392a8830"
+source_id = "artifact.alphonsus-liguori.the-incarnation-birth-and-infancy-of-jesus-christ.grimm-1886.ia-djvu-text-571b32b3"
+locus = "Discourses IV and V, pp. 65-66 and 73-76"
+relationship = "direct-exegesis"
+disposition = "deferred"
+source_fingerprint = "sha256:d2f5ccc31fcef24345024de7e8cfaa8c5e256a4ce96461c4a14e2b044b996118"
+missing_criteria = ["page-image-collation", "original-language-text", "passage-record"]
+scripture_extents = [
+  { token = "Is", first_chapter = 35, first_verse = 4, last_chapter = 35, last_verse = 4 },
+]
+reason = "Alphonsus preaches on the verse of the Communion. The text read is uncorrected OCR of an English version."
+
+[[sources]]
+id = "cassiodorus-psalm-84"
+binding_index = 42
+binding_sha256 = "d905689c75535019238e26c7b2707a9fca289dab9faba390c53940cd2a2c9437"
+source_id = "artifact.cassiodorus.expositio-psalmorum.2026-11-30-latin-monumenta.cassiodorus-ps84-b6b528d3"
+locus = "On Ps 84:2-3"
+relationship = "direct-exegesis"
+disposition = "admitted"
+source_fingerprint = "sha256:ecb7dfb16cc0ca5e77258b4742e2d47210999772f931912d1c7172ac6432b283"
+passage_ids = ["passage.cassiodorus.expositio-psalmorum.2026-11-30-latin-monumenta.cassiodorus-ps84-v2", "passage.cassiodorus.expositio-psalmorum.2026-11-30-latin-monumenta.cassiodorus-ps84-v3"]
+reason = "Cassiodorus on the verses of the Offertory and the Introit."
+
+[[sources]]
+id = "bellarmine-psalm-79-2-4"
+binding_index = 43
+binding_sha256 = "8de086efca3622d1d74fd92d4b475a243e1d5bf82dba003e3066fa3ee306eeee"
+source_id = "passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-79-verses-2-4"
+locus = "The bound passage"
+relationship = "direct-exegesis"
+disposition = "admitted"
+source_fingerprint = "sha256:c8dd33737cc3e0c5e04b0e7faf222bb8bc48c5a7882d635af198efe6db88859c"
+passage_ids = ["passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-79-verses-2-4"]
+reason = "Bellarmine on the psalm verses of this Mass."
+
+[[sources]]
+id = "bellarmine-psalm-84-2"
+binding_index = 44
+binding_sha256 = "01550837e0b6b0384446b4a68ca11f893e53e032f562ab605d77ee636e866607"
+source_id = "passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-84-verse-2"
+locus = "The bound passage"
+relationship = "direct-exegesis"
+disposition = "admitted"
+source_fingerprint = "sha256:4511d5fe9cb775fc8bf93cfec9e9615a492868de47ce656b9b6b92cbb1a4a564"
+passage_ids = ["passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-84-verse-2"]
+reason = "Bellarmine on the psalm verses of this Mass."
+
+[[sources]]
+id = "bellarmine-psalm-84-3"
+binding_index = 45
+binding_sha256 = "5ee82a4468b6c40dde1add0d7a0910a8cab1b2c8f0366793e03353c4b6d6b803"
+source_id = "passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-84-verse-3"
+locus = "The bound passage"
+relationship = "direct-exegesis"
+disposition = "admitted"
+source_fingerprint = "sha256:426029f0e2a8599a8527ce84e2a25f8485f3a945b1e6edf75f10947473129ba1"
+passage_ids = ["passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-84-verse-3"]
+reason = "Bellarmine on the psalm verses of this Mass."
+
+[[sources]]
+id = "expositiones-in-psalmos"
+binding_index = 46
+binding_sha256 = "34088ed937706a723054537d25f8a74c6c6cc6ad275d7f67c1c3d11d6aa20ec4"
+source_id = "artifact.athanasius-of-alexandria.expositiones-in-psalmos.migne-pg-27-paris.ia-djvu-ocr-969a381f"
+locus = "On Ps 79:2-3 and 84:2-3"
+relationship = "direct-exegesis"
+disposition = "deferred"
+source_fingerprint = "sha256:9279ccbfb0fa0acf382af6fa5ac592e89a63317cf9f7c0ba7221b5f2982d2c31"
+missing_criteria = ["quoted-text-attribution", "page-image-collation", "verified-transcription", "passage-record"]
+scripture_extents = [
+  { token = "Ps", first_chapter = 79, first_verse = 2, last_chapter = 79, last_verse = 3 },
+  { token = "Ps", first_chapter = 84, first_verse = 2, last_chapter = 84, last_verse = 3 },
+]
+reason = "Printed under Athanasius's name. Its authorship was not examined, and the Greek read is uncorrected OCR."
+
+[[sources]]
+id = "theodoret-philippians-ocr"
+binding_index = 47
+binding_sha256 = "163add8251bebdd6c253b4aa05f0a1d45478237ccb190d1a38958d6c99d62b0a"
+source_id = "artifact.theodoret-of-cyrus.interpretatio-epistolae-ad-galatas.1864-migne-pg82-paris.ia-djvu-ocr-db2067fd"
+locus = "On Phil 4:4-7"
+relationship = "direct-exegesis"
+disposition = "rejected"
+source_fingerprint = "sha256:a87476c2b0a367a5ea19bffcd2900f76722fb54389febaaa91e58f5606dfc2fa"
+missing_criteria = ["dependent-copy"]
+scripture_extents = [
+  { token = "Phil", first_chapter = 4, first_verse = 4, last_chapter = 4, last_verse = 7 },
+]
+reason = "Used to find the place. The Greek was read on the page image and is admitted separately."
+
+[[sources]]
+id = "theophylact-philippians"
+binding_index = 48
+binding_sha256 = "02cda8b406981ea5c02b43262d6dc24cadfbe0591b7592bfdec0073f0196caeb"
+source_id = "artifact.theophylact-of-ohrid.enarratio-in-evangelium-ioannis.migne-pg-124-latin-column-1864.ia-djvu-ocr-9a1fc730"
+locus = "On Phil 4:4-7, PG 124 cols. 1197-1200"
+relationship = "direct-exegesis"
+disposition = "deferred"
+source_fingerprint = "sha256:9d8c2ef6b6c88f79d2cd557bd40413b3605d2a5c93b949b6c0d22c341d950a17"
+missing_criteria = ["work-record", "page-image-collation", "verified-transcription", "passage-record"]
+scripture_extents = [
+  { token = "Phil", first_chapter = 4, first_verse = 4, last_chapter = 4, last_verse = 7 },
+]
+reason = "Theophylact follows Chrysostom on the Epistle. The text read is uncorrected OCR inside a volume registered for another work."
+
+[[sources]]
+id = "bede-john"
+binding_index = 49
+binding_sha256 = "bc87cfc601199de86e7f91a4cde836ead5f8dc7e11670b7684c2dac14871f3d6"
+source_id = "artifact.bede.in-lucae-evangelium-expositio.latin-migne-pl92-1862.ia-djvu-text-2681d6ae"
+locus = "On John 1:19-28, PL 92 cols. 646-648"
+relationship = "direct-exegesis"
+disposition = "deferred"
+source_fingerprint = "sha256:3135edf75956831e8041fdb00aad271d810c034f0c1d968932aa87f1ddd5d666"
+missing_criteria = ["work-record", "dependent-copy", "page-image-collation", "passage-record"]
+scripture_extents = [
+  { token = "John", first_chapter = 1, first_verse = 19, last_chapter = 1, last_verse = 28 },
+]
+reason = "Bede repeats Gregory's homily almost word for word up to 1:27. His own remark is on Bethania. The text read is poor OCR inside a volume registered for another work."
+
+[[sources]]
+id = "cornelius-john"
+binding_index = 50
+binding_sha256 = "9e2e6e523f03006b5296913a3338bc7bd10c9fda6a4882a44a326757b361443e"
+source_id = "artifact.cornelius-a-lapide.commentaria-in-quatuor-evangelia.1908-grant-mossman.volume-5-ocr-19cdd18b"
+locus = "On John 1:19-28, pp. 56-60"
+relationship = "direct-exegesis"
+disposition = "deferred"
+source_fingerprint = "sha256:52ff600e2fdd9cf5e92157d35b2f7ee874162dfefc4beeff58787084fd3eac1b"
+missing_criteria = ["page-image-collation", "original-language-text", "passage-record"]
+scripture_extents = [
+  { token = "John", first_chapter = 1, first_verse = 19, last_chapter = 1, last_verse = 28 },
+]
+reason = "Cornelius expounds the appointed Gospel. The text read is uncorrected OCR of an English version."
+
+[[sources]]
+id = "rupert-de-divinis-officiis"
+binding_index = 51
+binding_sha256 = "7d48ea3806217c68ca123a29ff43ddcdc0ce4b3e04d47722941203927b73a21a"
+source_id = "artifact.rupert-of-deutz.de-divinis-officiis.latin-migne-pl-170.ia-djvu-ocr-2e2ca850"
+locus = "III.4 and III.11"
+relationship = "liturgical-commentary"
+disposition = "deferred"
+source_fingerprint = "sha256:7ec56124e31762f147f8aed197516894e92dc2d5ec7de99bcc91a9f11d1a98d3"
+missing_criteria = ["scripture-extent", "page-image-collation", "passage-record", "harvest-alias-group"]
+scripture_extents = []
+reason = "Rupert comments on the chants and Collect of this Sunday, and at III.11 on John 1:19-28. The comment is on the Mass and not on a verse."
+
+[[sources]]
+id = "sicard-mitrale"
+binding_index = 52
+binding_sha256 = "0072d4c9752ae2029aa48c899db3f79e7f80d1f2ea3f52c5ef8ab64140b7e759"
+source_id = "artifact.sicard-of-cremona.mitrale.latin-migne-pl-213.ia-djvu-ocr-ea9fd813"
+locus = "V.3-4 and X"
+relationship = "liturgical-commentary"
+disposition = "deferred"
+source_fingerprint = "sha256:f7ef227833c6454f7bea588021ba7c000d14f6dc1220746e710f6f3d8a19f761"
+missing_criteria = ["scripture-extent", "page-image-collation", "passage-record", "harvest-alias-group"]
+scripture_extents = []
+reason = "Sicard comments on this Sunday and knows two Gospels for it. The comment is on the Mass and not on a verse."
+
+[[sources]]
+id = "durandus-rationale"
+binding_index = 53
+binding_sha256 = "352367e4cb2009a603d3b03e105e065e954da160460aa5c3b1743d9c3affb8f4"
+source_id = "artifact.william-durandus.rationale-divinorum-officiorum.1612-lyon-tomus-secundus.ia-djvu-ocr-b9b266dd"
+locus = "VI.5 and VI.11"
+relationship = "liturgical-commentary"
+disposition = "deferred"
+source_fingerprint = "sha256:5be12620687e1829e19de144d3c79009d8b9dce221c126174799a60e3facbb4a"
+missing_criteria = ["scripture-extent", "page-image-collation", "passage-record", "harvest-alias-group"]
+scripture_extents = []
+reason = "Durandus comments on this Sunday and the Fourth. The comment is on the Mass and not on a verse."
+
+[[sources]]
+id = "honorius-gemma-animae"
+binding_index = 54
+binding_sha256 = "9e3deb9e6d72abf35483773739d1aa9cbd39d5d95f5fbf9bd54e85c31e077461"
+source_id = "artifact.honorius-augustodunensis.gemma-animae.1854-migne-pl-172.migne-facsimile-pdf-906be8c5"
+locus = "IV.101-102, cols. 728-729"
+relationship = "liturgical-commentary"
+disposition = "deferred"
+source_fingerprint = "sha256:bf5bb7ad8f19eef318d7c513f8ad396c399cced310150ced140257d16c5958a2"
+missing_criteria = ["scripture-extent", "retained-page-image", "passage-record", "harvest-alias-group"]
+scripture_extents = []
+reason = "Honorius comments on this Mass. The scan is restricted, so the page image is not retained. The comment is on the Mass and not on a verse."
+
+[[sources]]
+id = "honorius-gemma-animae-ocr"
+binding_index = 55
+binding_sha256 = "467e3d60282673198fbf48da86e77081fc1c9022175f2a4ab7cf6f30662c7747"
+source_id = "artifact.honorius-augustodunensis.gemma-animae.1895-garnier-migne-pl-172.ia-djvu-ocr-2ebfcb5f"
+locus = "IV.101-102"
+relationship = "liturgical-commentary"
+disposition = "rejected"
+source_fingerprint = "sha256:665511bc1fd8296ba8431c2e3e3717b6e29df4fa145e1b6706a78bf81dafd667"
+missing_criteria = ["scripture-extent", "dependent-copy"]
+scripture_extents = []
+reason = "OCR of the same volume, used to find the chapter. The comment is on the Mass and not on a verse."
+
+[[sources]]
+id = "schuster-sacramentary"
+binding_index = 56
+binding_sha256 = "bc2e97b8f2f07259030349da236a14b53c3e2a745646a8035117b94f784b5882"
+source_id = "artifact.ildefonso-schuster.the-sacramentary.1924-burns-oates-washbourne-volume-1-english.isidore-machine-text-e78f3515"
+locus = "Volume I, pp. 325-329"
+relationship = "liturgical-commentary"
+disposition = "deferred"
+source_fingerprint = "sha256:ba1999084cfbd51b025743c26d07fc6b441d12c5bdd506f9d5ce07c875628280"
+missing_criteria = ["scripture-extent", "page-image-collation", "passage-record", "harvest-alias-group"]
+scripture_extents = []
+reason = "Schuster comments on all ten elements. The comment is on the Mass and not on a verse."
+
+[[sources]]
+id = "gueranger-liturgical-year"
+binding_index = 57
+binding_sha256 = "170d6eb9691a095daabea41bde2d36d92a098e565c38983320c541c0b58a021b"
+source_id = "artifact.prosper-gueranger.the-liturgical-year.english-duffy-1870-volume-1.ia-djvu-text-45b59caa"
+locus = "Volume I, pp. 206-215"
+relationship = "liturgical-commentary"
+disposition = "deferred"
+source_fingerprint = "sha256:1d8034d8c49335cfa0b95c6473da3bab76378c97bf83cf22648ab1410635864c"
+missing_criteria = ["scripture-extent", "page-image-collation", "passage-record", "harvest-alias-group"]
+scripture_extents = []
+reason = "Guéranger comments on all ten elements. The comment is on the Mass and not on a verse."
+
+[[sources]]
+id = "amalarius-office"
+binding_index = 58
+binding_sha256 = "b2d0d83bdba5bc2bdee94c3d2ae01ebc2b2a4f5781fc79dcc44efb3949dc4551"
+source_id = "artifact.amalarius-of-metz.liber-de-ordine-antiphonarii.latin-migne-pl-105.ia-djvu-ocr-f6438466"
+locus = "De ordine antiphonarii X-XI"
+relationship = "liturgical-commentary"
+disposition = "deferred"
+source_fingerprint = "sha256:fee49e6e75127cc9264d6a1d1194669c283f53418d51dcb74c97df395e0e8481"
+missing_criteria = ["scripture-extent", "page-image-collation", "passage-record", "harvest-alias-group"]
+scripture_extents = []
+reason = "Amalarius comments on the Office of these weeks. The comment is on the Mass and not on a verse."
+
+[[sources]]
+id = "breviary-lesson-4"
+binding_index = 59
+binding_sha256 = "0cb77e78c12d93cf2b55d0ad9f172e9619d0d21856892aaf49051735a0921b67"
+source_id = "passage.catholic-church.breviarium-romanum.blackwood-bute-winter-1908.advent-primer-advent-3-mattins-lesson-4"
+locus = "Mattins lesson 4"
+relationship = "not-commentary"
+disposition = "not-commentary"
+source_fingerprint = "sha256:d61bc367171801c82136ac5d9bb1a03303db19922131bfc26f457053fdc73cd3"
+reason = "Leo on the December fast. He does not expound a text of this Mass."
+
+[[sources]]
+id = "breviary-lesson-5"
+binding_index = 60
+binding_sha256 = "3ac5fc03c24e5dfa907702947c266e2b4937c58750f43fb6bbba5473fc81c11d"
+source_id = "passage.catholic-church.breviarium-romanum.blackwood-bute-winter-1908.advent-primer-advent-3-mattins-lesson-5"
+locus = "Mattins lesson 5"
+relationship = "not-commentary"
+disposition = "not-commentary"
+source_fingerprint = "sha256:8eee612f7160dc5d93e487b7082f745c594fb9f48f26644b8532bdffcc9d0f45"
+reason = "Leo on the December fast. He does not expound a text of this Mass."
+
+[[sources]]
+id = "breviary-lesson-6"
+binding_index = 61
+binding_sha256 = "ce98e86bac697cda0a3415263ef72b5eca2347a3948355414cfa0e597f53fcb6"
+source_id = "passage.catholic-church.breviarium-romanum.blackwood-bute-winter-1908.advent-primer-advent-3-mattins-lesson-6"
+locus = "Mattins lesson 6"
+relationship = "not-commentary"
+disposition = "not-commentary"
+source_fingerprint = "sha256:37eb8344e112f5d8ec6815a6b64fd7d601e697717457402e2c6bb8419372bd5c"
+reason = "Leo on the December fast. He does not expound a text of this Mass."
+
+[[sources]]
+id = "breviary-lesson-7"
+binding_index = 62
+binding_sha256 = "867e0d41a4df59926dbb1e057a210a5859dffe84c6de6a58977e93983002e1e4"
+source_id = "passage.gregory-the-great.homiliae-in-evangelia.1908-bute-winter.advent-3-lesson-7"
+locus = "Mattins lesson 7"
+relationship = "direct-exegesis"
+disposition = "admitted"
+source_fingerprint = "sha256:cd297b1c326fa4d580f5f1a70eeede93fe278a680d4f3f696eb850d2356d9262"
+passage_ids = ["passage.gregory-the-great.homiliae-in-evangelia.1908-bute-winter.advent-3-lesson-7"]
+reason = "Gregory on John 1:20, in Bute's English."
+
+[[sources]]
+id = "maas-first-journey"
+binding_index = 63
+binding_sha256 = "39cb9e309abeaebe30d7e34c4cf14c090bf5399d265d2c5b052922a1650a40f3"
+source_id = "passage.catholic-encyclopedia.volume-8.new-york-1910.maas-first-journey"
+locus = "First Journey"
+relationship = "not-commentary"
+disposition = "not-commentary"
+source_fingerprint = "sha256:dce6316f4b04240b169d3bd8290c50bdf97dd79cb0aae4649a8f6afc5a088186"
+reason = "The source of the date given to the Gospel's event."
+
+[[sources]]
+id = "maas-era"
+binding_index = 64
+binding_sha256 = "8944c0eb2d1d8b764fad4e1cf2d1a2b66929e269163837d38ba0e1382613237e"
+source_id = "passage.catholic-encyclopedia.volume-8.new-york-1910.maas-era-calibration-auc-782"
+locus = "The equation of A.U.C. 782 with A.D. 29"
+relationship = "not-commentary"
+disposition = "not-commentary"
+source_fingerprint = "sha256:eeb5d31669ea23a33bdd2bec50123294238fb058e77cf5dbfca33f19c9e746a4"
+reason = "Used to convert Maas's date."
+
+[[sources]]
+id = "ordo-fssp"
+binding_index = 65
+binding_sha256 = "227efe262f4363d11fb776df19842aeff65cc6e548091f71a76f6b83eac8c9ae"
+source_id = "passage.fssp-france.ordo-du-mois.2026-12-03-web.2026-12-13"
+locus = "13 December 2026"
+relationship = "not-commentary"
+disposition = "not-commentary"
+source_fingerprint = "sha256:c2d74f45c6ee1b76e470bb7116db99d16fc6a35b055c39712b896d091a2e3b64"
+reason = "A dated Ordo. It gives the Sunday, I class, rose. Its text is not retained, because its rights are unresolved."
+
+[[sources]]
+id = "ordo-icrsp"
+binding_index = 66
+binding_sha256 = "f6f5070b88d97aa08d5cbc5938aef9b1f88f5632383762810e8b81a728deb0f2"
+source_id = "passage.icrsp-france.ordo.2026-12-03-web.2026-12-13"
+locus = "13 December 2026"
+relationship = "not-commentary"
+disposition = "not-commentary"
+source_fingerprint = "sha256:01cd1791c4db3246469a98b6eb9bb43ad6cfde26ece731e5c6351d4d45174365"
+reason = "A dated Ordo. It gives the Sunday, I class, rose or violet. Its text is not retained, because its rights are unresolved."
+
+[[sources]]
+id = "lead-theodoret-psalms"
+binding_index = 67
+binding_sha256 = "3f52ae20d414b294fc792321737c0cdae568b70677ba0c2d4bfc62a681c66b73"
+source_id = "work.theodoret-of-cyrus.interpretatio-in-psalmos"
+locus = "On Ps 79 and 84"
+relationship = "lead"
+disposition = "lead"
+reason = "The held scan has no text layer and was not read."
+
+[[sources]]
+id = "lead-hugh-postilla"
+binding_index = 68
+binding_sha256 = "66cc0f31658983d9a0e49f27d14504b85047f983a3b1862623c938d46b866ee4"
+source_id = "work.hugh-of-saint-cher.postilla-in-totam-bibliam"
+locus = "Postilla"
+relationship = "lead"
+disposition = "lead"
+reason = "The held files are on other psalms and were not read."
+
+[[sources]]
+id = "lead-alphonsus-sunday-sermons"
+binding_index = 69
+binding_sha256 = "b84e26e176ea02489585e0e9c2ccfb5bf3a0750ed7064a884fee76e5bf17a7bb"
+source_id = "work.alphonsus-liguori.sermoni-compendiati"
+locus = "Sermoni compendiati"
+relationship = "lead"
+disposition = "lead"
+reason = "Catalogued and not held."
+
+[[sources]]
+id = "lead-lombard-psalm-84"
+binding_index = 70
+binding_sha256 = "36ba29870155a1be5b5440675d577c39114f1b53ca9c3e4bc62785604e63abd4"
+source_id = "artifact.peter-lombard.magna-glossatura-in-psalmos.2026-11-30-morard-sacra-pagina.lombard-c63e4734"
+locus = "On Ps 84"
+relationship = "lead"
+disposition = "lead"
+reason = "The live page no longer has the registered hash, and it was not used."
+
+[[sources]]
+id = "search-amalarius-dominus-prope"
+binding_index = 71
+binding_sha256 = "74b2ebbed38b209b4ebec62270dba2b9378b0696155167eb9d4bd92a412fcf95"
+source_id = "artifact.amalarius-of-metz.liber-de-ordine-antiphonarii.latin-migne-pl-105.ia-djvu-ocr-f6438466"
+locus = "PL 105, whole OCR"
+relationship = "not-commentary"
+disposition = "not-commentary"
+source_fingerprint = "sha256:fee49e6e75127cc9264d6a1d1194669c283f53418d51dcb74c97df395e0e8481"
+reason = "A search for a comment on this Mass. No line has \"Dominus prope est\". The OCR is uncorrected, so this does not prove that the words are absent."
+
+[[sources]]
+id = "search-amalarius-miserunt"
+binding_index = 72
+binding_sha256 = "2aa0656b2f6ace92e16f01e2402fe672e0d272bb723957fd2797d5efd353af0a"
+source_id = "artifact.amalarius-of-metz.liber-de-ordine-antiphonarii.latin-migne-pl-105.ia-djvu-ocr-f6438466"
+locus = "PL 105, whole OCR"
+relationship = "not-commentary"
+disposition = "not-commentary"
+source_fingerprint = "sha256:fee49e6e75127cc9264d6a1d1194669c283f53418d51dcb74c97df395e0e8481"
+reason = "A search for a comment on this Mass. No line has \"Miserunt Jud\". The OCR is uncorrected, so this does not prove that the words are absent."
+
+[[sources]]
+id = "search-amalarius-benedixisti"
+binding_index = 73
+binding_sha256 = "3e4c4ba120688d600f44c6e4267a0da1794be69b9e9db6e9c99c2d5f3cc6917f"
+source_id = "artifact.amalarius-of-metz.liber-de-ordine-antiphonarii.latin-migne-pl-105.ia-djvu-ocr-f6438466"
+locus = "PL 105, whole OCR"
+relationship = "not-commentary"
+disposition = "not-commentary"
+source_fingerprint = "sha256:fee49e6e75127cc9264d6a1d1194669c283f53418d51dcb74c97df395e0e8481"
+reason = "A search for a comment on this Mass. No line has \"Benedixisti\". The OCR is uncorrected, so this does not prove that the words are absent."
+
+[[sources]]
+id = "search-amalarius-aurem-tuam"
+binding_index = 74
+binding_sha256 = "8ca16d431c80326357eebc496980f0bed4830381a7a7666078c3373e1c49cd4f"
+source_id = "artifact.amalarius-of-metz.liber-de-ordine-antiphonarii.latin-migne-pl-105.ia-djvu-ocr-f6438466"
+locus = "PL 105, whole OCR"
+relationship = "not-commentary"
+disposition = "not-commentary"
+source_fingerprint = "sha256:fee49e6e75127cc9264d6a1d1194669c283f53418d51dcb74c97df395e0e8481"
+reason = "A search for a comment on this Mass. No line has \"Aurem tuam\". The OCR is uncorrected, so this does not prove that the words are absent."
+
+[[sources]]
+id = "search-cornelius-philippians"
+binding_index = 75
+binding_sha256 = "ec3d645811d27f780ece53a578bf896f8ff696ae4c078ca1797bc61e1d232fd7"
+source_id = "artifact.cornelius-a-lapide.commentaria-in-omnes-divi-pauli-epistolas.antwerp-1614.ia-djvu-text-197365b2"
+locus = "The 1614 volume, whole OCR"
+relationship = "not-commentary"
+disposition = "not-commentary"
+source_fingerprint = "sha256:aa41c60535fe74b07ae88130bf2c70aba39ae301cac11cc10b42d19bc717db58"
+reason = "A search for a comment on Phil 4:5. No line has \"Dominus prope\". The volume stops at Galatians."
+
+[[sources]]
+id = "augustine-sermon-171-1-3"
+binding_index = 76
+binding_sha256 = "024176d9f896ba54698c8b33ec0f41a527c9826dd010cbf30d25917c0c7c1b5f"
+source_id = "artifact.augustine.sermo-171.1845-migne-pl38.171.1-3-checked-text-2b65a751"
+locus = "Sermo 171.1-3"
+relationship = "direct-exegesis"
+disposition = "admitted"
+source_fingerprint = "sha256:db45e58ac268725b5f6fe0d76eaee718a5e08f6b6aeb107bfba52a1c85eed839"
+passage_ids = ["passage.augustine.sermo-171.1845-migne-pl38.171.1", "passage.augustine.sermo-171.1845-migne-pl38.171.2", "passage.augustine.sermo-171.1845-migne-pl38.171.3"]
+reason = "Augustine on the appointed words Gaudete in Domino semper."
+
+[[sources]]
+id = "augustine-sermon-171-4-5"
+binding_index = 77
+binding_sha256 = "60d083b0f1ef0f5294bab80c1dac818ea35cbff8302551c1951fb9166a304b69"
+source_id = "artifact.augustine.sermo-171.1845-migne-pl38.171.4-5-checked-text-86e480ef"
+locus = "Sermo 171.4-5"
+relationship = "direct-exegesis"
+disposition = "admitted"
+source_fingerprint = "sha256:a6922e4d4f7d33178b19bcef0645e95c45725ae7b26e2056d51e11c726c6c4a6"
+passage_ids = ["passage.augustine.sermo-171.1845-migne-pl38.171.4", "passage.augustine.sermo-171.1845-migne-pl38.171.5"]
+reason = "The close of the same sermon."
+
+[[sources]]
+id = "augustine-sermon-21"
+binding_index = 78
+binding_sha256 = "de5cd0a60bc23171d8f19dba130149997a443165c78f6061a8a13346b331fe9f"
+source_id = "artifact.augustine.sermo-21.1845-migne-pl38.21.2-checked-text-0ee7d6eb"
+locus = "Sermo 21.2"
+relationship = "analogue"
+disposition = "admitted"
+source_fingerprint = "sha256:32ac9de8e421b5623e4e3440ffe13376f9f630a6c27c3024776f7a8833ec0cdd"
+passage_ids = ["passage.augustine.sermo-21.1845-migne-pl38.21.2"]
+reason = "Augustine quotes Phil 4:5-6 while preaching on Psalm 63."
+
+[[sources]]
+id = "augustine-sermon-46"
+binding_index = 79
+binding_sha256 = "73e5983446cebeab8bc6ae3423534ad19aada03a52b79a3d34d6d7f9222a9908"
+source_id = "artifact.augustine.sermo-46.1845-migne-pl38.46.23-checked-text-c0cbe587"
+locus = "Sermo 46.23"
+relationship = "analogue"
+disposition = "admitted"
+source_fingerprint = "sha256:0d237d08d73dc179c456f7bf25cbdd0c3235cc69c2a8509407dbecf7c3a7c56c"
+passage_ids = ["passage.augustine.sermo-46.1845-migne-pl38.46.23"]
+reason = "Augustine quotes Ps 79:2-3 while preaching on Ezekiel 34."
+
+[[sources]]
+id = "augustine-sermon-288"
+binding_index = 80
+binding_sha256 = "bd21527fdbcd11408e4f21f66a67ba97fce3d52e1be9582f5e1d198c2b040e91"
+source_id = "artifact.augustine.sermo-288.1845-migne-pl38.288.2-checked-text-378be8bf"
+locus = "Sermo 288.2"
+relationship = "direct-exegesis"
+disposition = "admitted"
+source_fingerprint = "sha256:0641087d9ba90d058aeaf195b6e8ac56714d3ad6504cfd01ff5b178d5beaa5c4"
+passage_ids = ["passage.augustine.sermo-288.1845-migne-pl38.288.2"]
+reason = "Augustine on John's answer that he is the voice."
+
+[[sources]]
+id = "augustine-sermon-293"
+binding_index = 81
+binding_sha256 = "2ee4912ee0a242fa017f291e536edf13dda2e1f5cfb440fc9aecbd9e057f46d0"
+source_id = "artifact.augustine.sermo-293.1845-migne-pl38.293.3-5-checked-text-9b701c94"
+locus = "Sermo 293.3 and 293.5"
+relationship = "direct-exegesis"
+disposition = "admitted"
+source_fingerprint = "sha256:15288f03780cb3983b750a87db8faade425c90f15f90cbc5ab47a75c46dd6653"
+passage_ids = ["passage.augustine.sermo-293.1845-migne-pl38.293.3", "passage.augustine.sermo-293.1845-migne-pl38.293.5"]
+reason = "Augustine on John's answer, and on Christ's own coming in words that follow the Greek of Isa 63:9."
+
+[[sources]]
+id = "augustine-sermon-171-web"
+binding_index = 82
+binding_sha256 = "cd7d1774fe629f84ec91b2a5e800b10f8633910c3befd88b1c2d93ff1be652af"
+source_id = "artifact.augustine.sermo-171.latin-augustinus-it-web-2026-12-03.sermo-171-2354d4e7"
+locus = "Sermo 171"
+relationship = "direct-exegesis"
+disposition = "rejected"
+source_fingerprint = "sha256:522a2568b28960dbf3af64afcee6dcb52d94f9c7fc3775aa23ffbbe90e2bc0ce"
+missing_criteria = ["retained-text", "edition-identity"]
+scripture_extents = [
+  { token = "Phil", first_chapter = 4, first_verse = 4, last_chapter = 4, last_verse = 6 },
+]
+reason = "The page names no edition and gives no licence, so its text is not retained. The quoted sections agree with Migne apart from spelling and are admitted from his page."
+
+[[sources]]
+id = "augustine-sermon-288-web"
+binding_index = 83
+binding_sha256 = "7544a353a6a22b1a3796a41ca13dcf99f217fa576ddd098b0744355d39d54e79"
+source_id = "artifact.augustine.sermo-288.latin-augustinus-it-web-2026-12-03.sermo-288-0eccbaba"
+locus = "Sermo 288"
+relationship = "direct-exegesis"
+disposition = "rejected"
+source_fingerprint = "sha256:06eea3e6e4f2d906365cd7f29dfd1a3341ff97770522d1753f201bd938825588"
+missing_criteria = ["retained-text", "edition-identity"]
+scripture_extents = [
+  { token = "John", first_chapter = 1, first_verse = 20, last_chapter = 1, last_verse = 23 },
+]
+reason = "The page names no edition and gives no licence, so its text is not retained. The quoted sections agree with Migne apart from spelling and are admitted from his page."
+
+[[sources]]
+id = "augustine-sermon-293-web"
+binding_index = 84
+binding_sha256 = "b0914578c2435c14f4e470c1a0d35d7cbbcee9db19465d82e4e337938d866d93"
+source_id = "artifact.augustine.sermo-293.latin-augustinus-it-web-2026-12-03.sermo-293-2f07bfc9"
+locus = "Sermo 293"
+relationship = "direct-exegesis"
+disposition = "rejected"
+source_fingerprint = "sha256:7799465fef855a35ef7a5a22132533f21a49bb419a47bcaf02f9609b982b045d"
+missing_criteria = ["retained-text", "edition-identity"]
+scripture_extents = [
+  { token = "John", first_chapter = 1, first_verse = 20, last_chapter = 1, last_verse = 27 },
+  { token = "Is", first_chapter = 63, first_verse = 9, last_chapter = 63, last_verse = 9 },
+]
+reason = "The page names no edition and gives no licence, so its text is not retained. The quoted sections agree with Migne apart from spelling and are admitted from his page."
+
+[[sources]]
+id = "augustine-sermon-293-notes"
+binding_index = 85
+binding_sha256 = "0098a09c9e2dd19353c45e262521b38f6df5d4b2bd0ecb97a3acc09e49cf7d65"
+source_id = "artifact.augustine.sermo-293.latin-augustinus-it-web-2026-12-03.sermo-293-notes-b58e681f"
+locus = "Note to 293.5"
+relationship = "not-commentary"
+disposition = "not-commentary"
+source_fingerprint = "sha256:1682c081b2b83f786e1683bc8fdc3a095fc65f89f8335790f5b12684bf521d96"
+reason = "Modern reference notes. The note to 293.5 gives Is 25, 4, where Migne gives Isa 35:4."
+
+[[sources]]
+id = "augustine-psalm-79-latin"
+binding_index = 86
+binding_sha256 = "11f509ebfaf6fd9feca850a1c37bc5babc9069cb6748261e98e1c4f626859b8c"
+source_id = "artifact.augustine.enarrationes-in-psalmos.2026-12-03-latin-migne-wikisource.wikisource-part-8-latin-text"
+locus = "En. in Ps. 79.1-4"
+relationship = "direct-exegesis"
+disposition = "admitted"
+source_fingerprint = "sha256:16b6bd931cc8d47c8c4027712cd065055300b817e371a88ac4d44029bc704d4e"
+passage_ids = ["passage.augustine.enarrationes-in-psalmos.2026-12-03-latin-migne-wikisource.79.1", "passage.augustine.enarrationes-in-psalmos.2026-12-03-latin-migne-wikisource.79.2", "passage.augustine.enarrationes-in-psalmos.2026-12-03-latin-migne-wikisource.79.3", "passage.augustine.enarrationes-in-psalmos.2026-12-03-latin-migne-wikisource.79.4"]
+reason = "Augustine on the verses of the Gradual and the Alleluia, in Latin."
+
+[[sources]]
+id = "chrysostom-john-16"
+binding_index = 87
+binding_sha256 = "c6556ae2a48f0972ee1aaeaeb95e2b9d3a5732bd9e7710581d7f311668037ca9"
+source_id = "passage.john-chrysostom.homilies-on-john.ccel-web-2026-12-03.16"
+locus = "Homily 16, sections 1-3"
+relationship = "direct-exegesis"
+disposition = "admitted"
+source_fingerprint = "sha256:b3bc55268238f7ee15484eccb82fec13c54a2ed79c5901468c156febb65d62fb"
+passage_ids = ["passage.john-chrysostom.homilies-on-john.ccel-web-2026-12-03.16"]
+reason = "Chrysostom on the appointed Gospel."
+
+[[sources]]
+id = "chrysostom-john-17"
+binding_index = 88
+binding_sha256 = "7c763beb5d203cfd3dd5abbd64a6b9016af9e339775eb43dd24636ea277322b4"
+source_id = "passage.john-chrysostom.homilies-on-john.ccel-web-2026-12-03.17"
+locus = "Homily 17, opening"
+relationship = "direct-exegesis"
+disposition = "admitted"
+source_fingerprint = "sha256:02cfd76910d118adb748d0dd4ecfcf77cb7c68e04e8330938361817a26844e41"
+passage_ids = ["passage.john-chrysostom.homilies-on-john.ccel-web-2026-12-03.17"]
+reason = "Chrysostom on the place where John baptized."
+
+[[sources]]
+id = "chrysostom-philippians-14"
+binding_index = 89
+binding_sha256 = "3679d24abb7f6a4b6284275fc76d3c1c3f22442d79078297833e684a28f45c04"
+source_id = "passage.john-chrysostom.homilies-on-philippians.ccel-web-2026-09-17.14"
+locus = "Homily 14"
+relationship = "direct-exegesis"
+disposition = "admitted"
+source_fingerprint = "sha256:7fcb75054546e683934836cb185fd776f623029ab5dc362161e98338f06f3978"
+passage_ids = ["passage.john-chrysostom.homilies-on-philippians.ccel-web-2026-09-17.14"]
+reason = "Chrysostom on the appointed Epistle."
+
+[[sources]]
+id = "augustine-tractate-4-7"
+binding_index = 91
+binding_sha256 = "ff06a0a65bc5805325af9e0ee4e8cf9a0a844c807c111ddc25feac7b3a3e19c1"
+source_id = "passage.nicene-and-post-nicene-fathers.series-1-volume-7.new-york-1888.augustine-tract-in-io-4.7"
+locus = "Tractate 4.7"
+relationship = "direct-exegesis"
+disposition = "admitted"
+source_fingerprint = "sha256:ebbc4d5416f4a95ce3cc9e7a8643c9bf0b34b0c3f2f018d74bd22e39490b102b"
+passage_ids = ["passage.nicene-and-post-nicene-fathers.series-1-volume-7.new-york-1888.augustine-tract-in-io-4.7"]
+reason = "Augustine on the voice in the wilderness."
+
+[[sources]]
+id = "origen-bethabara"
+binding_index = 93
+binding_sha256 = "b9fec27f8443f9813039dfaf9439d34acb80e753a6aeca21d536a868d81a9255"
+source_id = "passage.origen.commentarii-in-iohannem.2014-first1kgreek-preuschen.john-1-28-bethabara"
+locus = "Book VI, on John 1:28"
+relationship = "direct-exegesis"
+disposition = "admitted"
+source_fingerprint = "sha256:8df29c8763667b11edbec3a8d423b3ea7f1959a36ba74ff89ce0cf8ad8813253"
+passage_ids = ["passage.origen.commentarii-in-iohannem.2014-first1kgreek-preuschen.john-1-28-bethabara"]
+reason = "Origen on the place-name."
+
+[[sources]]
+id = "augustine-tractate-4-english"
+binding_index = 90
+binding_sha256 = "2a3a2f6cc56a6942efda5482b40d2346ef86e682bdffae251fbd0e2731be028d"
+source_id = "segment.augustine.in-iohannis-evangelium-tractatus.1888-gibb-npnf-tractates-1-37.tractate-4"
+locus = "Tractate 4.5, 6, 8 and 9"
+relationship = "direct-exegesis"
+disposition = "admitted"
+source_fingerprint = "sha256:a85d28746e07282dfb252bc50b6bba80d41b23af44f410f13315b5c3090c90a3"
+passage_ids = ["passage.augustine.in-iohannis-evangelium-tractatus.1888-gibb-npnf-tractates-1-37.4.5", "passage.augustine.in-iohannis-evangelium-tractatus.1888-gibb-npnf-tractates-1-37.4.6", "passage.augustine.in-iohannis-evangelium-tractatus.1888-gibb-npnf-tractates-1-37.4.8", "passage.augustine.in-iohannis-evangelium-tractatus.1888-gibb-npnf-tractates-1-37.4.9"]
+reason = "Augustine on the appointed Gospel, in Gibb's English."
+
+[[sources]]
+id = "origen-john-english"
+binding_index = 92
+binding_sha256 = "3cd357d10025c6f60eb5478e86698f8a57f1a92e7ac5f29eb781ae43340f2649"
+source_id = "segment.origen.commentarii-in-iohannem.2026-12-03-menzies-anf9-ccel.book-6"
+locus = "Book VI, sections 15 and 22"
+relationship = "direct-exegesis"
+disposition = "admitted"
+source_fingerprint = "sha256:03bf39e36583398591afc15419ab6d6a1dd3f7124b49066bd7aad029ec5d4398"
+passage_ids = ["passage.origen.commentarii-in-iohannem.2026-12-03-menzies-anf9-ccel.6.15", "passage.origen.commentarii-in-iohannem.2026-12-03-menzies-anf9-ccel.6.22"]
+reason = "Origen on the one who stands in the midst, in Menzies' English."
+
+[[sources]]
+id = "theodoret-philippians"
+binding_index = 94
+binding_sha256 = "eef5dfaa4eedf68a48e5248d4da826d3a0a2a79d38a594577b3abfbdba4e5da5"
+source_id = "artifact.theodoret-of-cyrus.interpretatio-epistolae-ad-philippenses.1864-migne-pg82-paris.philippians-4-4-7-checked-text-727c2f07"
+locus = "On Phil 4:4-7"
+relationship = "direct-exegesis"
+disposition = "admitted"
+source_fingerprint = "sha256:0ced7873adb53f39db959d2bb2bed43d34133d03e03cda170450faaf16f2e9b5"
+passage_ids = ["passage.theodoret-of-cyrus.interpretatio-epistolae-ad-philippenses.1864-migne-pg82-paris.philippians-4-4-7"]
+reason = "Theodoret on the appointed Epistle, in Greek."
+
+[[sources]]
+id = "cyril-john-1-22-23"
+binding_index = 95
+binding_sha256 = "8487808779f04add39c13abd59e9b0a6e049c7c7399e71b1ea231bca3b49958d"
+source_id = "artifact.cyril-of-alexandria.commentary-on-john.english-pusey-randell-lfc-1874-1885.book-1-john-1-22-23-checked-text-9f879cad"
+locus = "Book I, on John 1:22-23"
+relationship = "direct-exegesis"
+disposition = "admitted"
+source_fingerprint = "sha256:08a887adc4d05911991df0da7e1a566b3cb341d34d5ab2a3b3ce352023a209cd"
+passage_ids = ["passage.cyril-of-alexandria.commentary-on-john.english-pusey-randell-lfc-1874-1885.book-1-john-1-22-23"]
+reason = "Cyril on the appointed Gospel, in Pusey's English."
+
+[[sources]]
+id = "cyril-john-1-26-28"
+binding_index = 96
+binding_sha256 = "938cff058b285cd806fb93bda5c918cad40b94070cf774ad328d24d67ad62a45"
+source_id = "artifact.cyril-of-alexandria.commentary-on-john.english-pusey-randell-lfc-1874-1885.book-1-john-1-26-28-checked-text-2292d0ee"
+locus = "Book I, on John 1:26-28"
+relationship = "direct-exegesis"
+disposition = "admitted"
+source_fingerprint = "sha256:4fa10096718cc39079996d5929c1417c40058c8613c8beb2ba66f069a9136734"
+passage_ids = ["passage.cyril-of-alexandria.commentary-on-john.english-pusey-randell-lfc-1874-1885.book-1-john-1-26-28"]
+reason = "Cyril on the appointed Gospel, in Pusey's English."
+
+[[sources]]
+id = "anthony-advent-3-latin"
+binding_index = 97
+binding_sha256 = "08be2d926df8ea111f156feb01d26cfd1f5f20f4c0b27bae1ea113f8454d5918"
+source_id = "artifact.anthony-of-padua.sermons-for-sundays-and-festivals.2026-12-03-basilica-latin.advent-3-557bd01c"
+locus = "Third Sunday of Advent, sections 1-6"
+relationship = "direct-exegesis"
+disposition = "deferred"
+source_fingerprint = "sha256:79a248863359ba29df1626d099868014cd39127b810a7e4a7e396563e1f77eb2"
+missing_criteria = ["retained-text", "passage-record"]
+scripture_extents = [
+  { token = "Phil", first_chapter = 4, first_verse = 4, last_chapter = 4, last_verse = 7 },
+]
+reason = "Anthony expounds the appointed Epistle. The web page grants no right to reproduce its text, and it repeats section 2 in the place of section 3."
+
+[[sources]]
+id = "aas-1960-text-layer"
+binding_index = 98
+binding_sha256 = "b13a1932e20dc572d7c281ee250b33a879c0264c91f3149b858efd091af01b47"
+source_id = "artifact.holy-see.acta-apostolicae-sedis.volume-52-1960.vatican-ocr-pdf-c734079d"
+locus = "Rubricae Breviarii 238 a"
+relationship = "not-commentary"
+disposition = "not-commentary"
+source_fingerprint = "sha256:81a7d012c7b0dca864e8070cd06bc7377e30c50e4cfd6097ce32d667c7eefa7d"
+reason = "The text layer in which the rubric was found."
+
+[[sources]]
+id = "psalm-numbering"
+binding_index = 99
+binding_sha256 = "e18fa13861ea86521ea6a927a87fedfcf1e668d347d799a4f879504a741d8174"
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.psalm-numbering-ee3c7757"
+locus = "Ps 79 and 84"
+relationship = "not-commentary"
+disposition = "not-commentary"
+source_fingerprint = "sha256:c3702f219d6641eb66186bd7d3d557375aec2843467d0d54aabe3397ec7e8fb7"
+reason = "A table of Hebrew and Vulgate psalm numbers."
+
+[[sources]]
+id = "aquinas-philippians-dessain-ocr"
+binding_index = 100
+binding_sha256 = "532fc54aa731cdec1ade819f76ce3a50ea742782a9d52698b10a4b505e0ad0eb"
+source_id = "artifact.thomas-aquinas.in-omnes-pauli-epistolas-commentaria.dessain-volume-2-1857.book-ocr-2b7b11dc"
+locus = "On Phil 4:4-7"
+relationship = "direct-exegesis"
+disposition = "rejected"
+source_fingerprint = "sha256:fc0fe651fc1f34b1d124831a6538442a81cd47acb7ec6161c19a7bfb4269aadf"
+missing_criteria = ["dependent-copy"]
+scripture_extents = [
+  { token = "Phil", first_chapter = 4, first_verse = 4, last_chapter = 4, last_verse = 7 },
+]
+reason = "Used to find the place. The Latin was read on the page images and is admitted separately."
+
+[[sources]]
+id = "aquinas-philippians-dessain"
+binding_index = 101
+binding_sha256 = "adc25e691d5e04c7827f152917e37818bbd3cd44289514c255a48908a6ba7347"
+source_id = "artifact.thomas-aquinas.in-omnes-pauli-epistolas-commentaria.dessain-volume-2-1857.book-facsimile-e8b81493"
+locus = "Printed pp. 397-399"
+relationship = "direct-exegesis"
+disposition = "admitted"
+source_fingerprint = "sha256:5993ed59d9e013a7b20933ea5af49aeb557c9f345062673f91248f15f9c67ebf"
+passage_ids = ["passage.thomas-aquinas.super-philippenses.dessain-volume-2-1857.philippians-4-4-7"]
+reason = "Aquinas on the appointed Epistle."
+
+[[sources]]
+id = "aquinas-john-venice-ocr"
+binding_index = 102
+binding_sha256 = "b6e95468fa9554006b555e0478584d59c20e21e66a3b5d4d7b67f1229cda333f"
+source_id = "artifact.thomas-aquinas.opera-editio-altera-veneta-tomus-3.venice-bettinelli-1745.ia-djvu-ocr-10aa155e"
+locus = "On John 1:26"
+relationship = "direct-exegesis"
+disposition = "rejected"
+source_fingerprint = "sha256:9fcd48561f23ea12b2a7271b5cbcdeaee88f85652a5194fe6756bfb2b4aa558f"
+missing_criteria = ["dependent-copy"]
+scripture_extents = [
+  { token = "John", first_chapter = 1, first_verse = 26, last_chapter = 1, last_verse = 26 },
+]
+reason = "Used to find the place. The Latin was read on the page image and has its own row."
+
+[[sources]]
+id = "aquinas-john-venice"
+binding_index = 103
+binding_sha256 = "c856b582c341fe5c477e182863ca6b19c17c839d89905945d472329e4b366433"
+source_id = "artifact.thomas-aquinas.opera-editio-altera-veneta-tomus-3.venice-bettinelli-1745.internet-archive-google-pdf-adb333e0"
+locus = "Printed p. 440"
+relationship = "direct-exegesis"
+disposition = "deferred"
+source_fingerprint = "sha256:d7899f29a0c836a95f288f542cb1d25f6126057349cb6d32d24329b9b1eaf2fe"
+missing_criteria = ["canonical-scripture-edge"]
+scripture_extents = [
+  { token = "John", first_chapter = 1, first_verse = 26, last_chapter = 1, last_verse = 26 },
+]
+reason = "Aquinas on the appointed Gospel. The passage is registered and was read on the page image. It has no place in the commentary library yet: the locus pattern of the commentary's work record has no form for lecture 13, and the library does not accept the 1745 volume's record as a container."
+
+[[sources]]
+id = "aquinas-isaiah-parma-ocr"
+binding_index = 104
+binding_sha256 = "b1cfae64fcfdc64459c88cfe27eab3066957130aa8360be6ec8541a7cd7ff421"
+source_id = "artifact.thomas-aquinas.opera-omnia-volume-14.1863-parma.ia-complete-ocr-02c6dc25"
+locus = "On Isa 35:3-6"
+relationship = "direct-exegesis"
+disposition = "rejected"
+source_fingerprint = "sha256:31b59669c8b760c4cdad3cd9e682a73e60b6f9f94fda17edb12e01095c3ae5cc"
+missing_criteria = ["dependent-copy"]
+scripture_extents = [
+  { token = "Is", first_chapter = 35, first_verse = 3, last_chapter = 35, last_verse = 6 },
+]
+reason = "Used to find the place. The Latin was read on the page image and is admitted separately."
+
+[[sources]]
+id = "aquinas-isaiah-parma"
+binding_index = 105
+binding_sha256 = "7eafe209a25504d7a745bf9a19c835194ed7eec5b09a4b75430db1384f0fa770"
+source_id = "artifact.thomas-aquinas.opera-omnia-volume-14.1863-parma.ia-complete-pdf-aab1181a"
+locus = "Printed p. 519"
+relationship = "direct-exegesis"
+disposition = "admitted"
+source_fingerprint = "sha256:a42e26ab5fc0594e9f21e18dc82065dbfc602aa7d9149895b4fc244d533173a2"
+passage_ids = ["passage.thomas-aquinas.expositio-super-isaiam-ad-litteram.1863-parma.isaiah-35-3-6"]
+reason = "Aquinas on the Communion's verse."
+
+[[sources]]
+id = "greek-isaiah"
+binding_index = 106
+binding_sha256 = "34c30e5f77f867da4419626009a2feb5f94e2031c018eb7dafac77aa926b168a"
+source_id = "artifact.swete.old-testament-in-greek.first1kgreek-tei-ed91552c.verse-text-tlg0527.tlg048.1st1k-grc1-aa37d126"
+locus = "Isa 35:4 and 63:9"
+relationship = "not-commentary"
+disposition = "not-commentary"
+source_fingerprint = "sha256:4e47668b3c8e6354dcb1803b529df3ca5623b80147cfcddf257a7fd55957072b"
+reason = "The Greek text of the two verses."
+
+[[sources]]
+id = "jerome-isaiah-63"
+binding_index = 107
+binding_sha256 = "40682e127935088424e279728adecc52525396c033804fad3dfda5dc87f3c27f"
+source_id = "artifact.jerome.commentarii-in-isaiam.2026-12-02-wikisource-migne.book-17-wikitext-e75c7efe"
+locus = "In Isaiam XVII, on 63:8-10"
+relationship = "direct-exegesis"
+disposition = "admitted"
+source_fingerprint = "sha256:daa991da1257434b65fb295d53f190ed8dffc3d4a2e6930d3149a1ed7937c973"
+passage_ids = ["passage.jerome.commentarii-in-isaiam.2026-12-02-wikisource-migne.isaiah-63-8-10"]
+reason = "Jerome on the verse whose Greek form Augustine follows in Sermo 293.5."
+
+[[sources]]
+id = "augustine-sermon-293-4"
+binding_index = 108
+binding_sha256 = "032580b7bc566177668638892cbcdc1a7f8afa78ee2525918fc67b2364334af0"
+source_id = "artifact.augustine.sermo-293.1845-migne-pl38.293.4-checked-text-f1aa526b"
+locus = "Sermo 293.4"
+relationship = "direct-exegesis"
+disposition = "admitted"
+source_fingerprint = "sha256:bff71cdcd0ccc4893d795d621074323c97e1db0c6c655bc946a096dc126e3b35"
+passage_ids = ["passage.augustine.sermo-293.1845-migne-pl38.293.4"]
+reason = "Augustine on John, the lamp prepared for Christ."
+
+[[sources]]
+id = "augustine-sermon-293-5-6"
+binding_index = 109
+binding_sha256 = "fb932e901d77a0f151a20cc8c65f6c0c1004964c00d6ec5fab83e4e8877b6615"
+source_id = "artifact.augustine.sermo-293.1845-migne-pl38.293.5-6-checked-text-ce9e3ca9"
+locus = "Sermo 293.5 (close) and 293.6 (opening)"
+relationship = "direct-exegesis"
+disposition = "admitted"
+source_fingerprint = "sha256:a2942440ae71abca7e5ca36f6fbe1267273c09e1f4ac86588cb847c46848a32b"
+passage_ids = ["passage.augustine.sermo-293.1845-migne-pl38.293.5-caro-factum", "passage.augustine.sermo-293.1845-migne-pl38.293.6"]
+reason = "Augustine on the Word made flesh and on John's unworthiness."
+
+[[sources]]
+id = "augustine-sermon-288-5"
+binding_index = 110
+binding_sha256 = "56c55822bc1c66627df5537980b8bc440001985c73b1dd85e4b70816d0b48852"
+source_id = "artifact.augustine.sermo-288.1845-migne-pl38.288.5-checked-text-92bd9209"
+locus = "Sermo 288.5 (close)"
+relationship = "direct-exegesis"
+disposition = "admitted"
+source_fingerprint = "sha256:d4854ae5def15d9b6bb078712719d08367d072f6133d38ceb80d4ac301abcdf5"
+passage_ids = ["passage.augustine.sermo-288.1845-migne-pl38.288.5"]
+reason = "Augustine on the words He must increase, but I must decrease."
