@@ -53,6 +53,18 @@ study's text control; `propers/retrieved.txt` keeps the unedited machine pulls.
     accent is not the page's, and this note supersedes it: read *fieret*. The
     study accented all three until the post-publication correction of that
     date gave them as the page does (research/production-review.md).
+  - **Three further forms (dated note, 3 December 2026).** The review of that
+    correction found three more forms below that are not the page's, and they
+    were seen again in enlarged crops of the same whole file. The Lesson's
+    *æthera* (item 4) is *ǽthera* on p. 437, with the accented *ǽ* of the
+    Collect's *quǽsumus*. The Gradual's *mulíeribus* (item 5) is *muliéribus*
+    on p. 438, broken *mu-*/*liéribus*, the form the Gospel and the Offertory
+    on that page also print. The Preface's *beátæ Maríæ* (item 11) is *beátæ
+    Mariæ*, without an accent, on p. 294. This note supersedes the three
+    forms: read *ǽthera*, *muliéribus* and *Mariæ*. With them and the *fi*
+    note above, the statement that every Latin form below is the page's
+    holds. The study's appointed texts, which had the same three forms, now
+    give the page's.
 - **Text layers.** The facsimile's own text layer (pp. 437-438, 425, 294), the
   text layers of Mame 1922 and Lasance 1945, and the registered Pustet 1862
   text lines that carry the Mass *Gaudens gaudebo* are kept, unedited, in
@@ -260,6 +272,8 @@ Rubric after the Collect: *Et fit commemoratio feriæ 425.*
 - Dated note, 3 December 2026: the page prints *fieret*, *filiis* and *filii*
   without an accent, under the *fi* ligature, and *fíeret* above is to be
   read *fieret*. The rule and its evidence are under Provenance.
+- Dated note, 3 December 2026: *æthera* above is to be read *ǽthera*, as the
+  page prints it; see Provenance (three further forms).
 - Mame 1922 (pp. 493-494): identical words; *jam*, *ex, antíquis*, *abjícere*,
   *quotídie*.
 - The Missal's words are the Clementine's for vv. 22-35, orthography and
@@ -316,6 +330,8 @@ Rubric after the Collect: *Et fit commemoratio feriæ 425.*
 - The Vulgate (Jdt 13:23) has *Benedicta es tu, filia, a Domino Deo excelso
   præ omnibus mulieribus super terram*; the Missal puts *Virgo María* for
   *filia*. Judith 15:10 is taken without change.
+- Dated note, 3 December 2026: *mulíeribus* above is to be read
+  *muliéribus*, as the page prints it; see Provenance (three further forms).
 - Mame 1922 (p. 494): identical words; *Jerúsalem*.
 - **English route: the hand missal for the adapted verse, the Douay-Rheims
   for the ℣.** The Douay of Jdt 13:23 is "Blessed art thou, O daughter, by the
@@ -459,6 +475,8 @@ words.
 
 - The insertion is the rubric's words placed at the page's \*\*\*; no page
   prints the assembled sentence.
+- Dated note, 3 December 2026: *Maríæ* above is to be read *Mariæ*, without
+  an accent, as the page prints it; see Provenance (three further forms).
 - Mame 1922 (pp. 296-298, PDF pp. 410-412): same rubric and every word of the
   body; *majestátem*, *Jesum*, *júbeas*; a comma after *Cæli* and none after
   *júbeas*; the chant setting's syllable hyphens. The publication carries the
@@ -501,6 +519,10 @@ words.
 - The antiphon joins Ps 86:3 (Vulgate *Gloriosa dicta sunt de te, civitas
   Dei*), with *María* for *cívitas Dei*, to Lk 1:49 (Vulgate *quia fecit mihi
   magna qui potens est*), with *tibi* for *mihi*.
+- Dated note, 3 December 2026: the words *María* replaces are the Vulgate's
+  just quoted, and are read *civitas Dei*, as the Vulgate prints them and as
+  the study now gives them. The Tract on this page prints the same verse with
+  *cívitas Dei*, which is the Missal's form.
 - Mame 1922 (p. 495): identical words, likewise uncited.
 - **English route: the hand missal, the departure disclosed.** The Douay of
   Ps 86:3 is "Glorious things are said of thee, O city of God." and of Lk
