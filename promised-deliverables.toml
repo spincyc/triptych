@@ -1,6 +1,48 @@
 schema_version = 1
 
 [[deliverables]]
+id = "claude-showcase-publications-2026-12-03"
+owner = "PROJECT-WORK.md"
+promise = "Rewrite the Claude Creature Before God trilogy, its two companion essays and the life of Saint Thomas Aquinas; write new Claude studies of the prayers of the 1962 Missal and of the virtues; and give the Claude angelology treatise a multi-page web edition, on the workspace branch."
+state = "in_progress"
+
+  [[deliverables.requirements]]
+  id = "claude-showcase-creature-trilogy"
+  criterion = "The three Claude parts of The Creature Before God are rewritten from sources read at their loci, pass an independent blind cold review after remediation, and pass their schema, source and reader-edition gates."
+  status = "open"
+  evidence = ["PROJECT-WORK.md"]
+
+  [[deliverables.requirements]]
+  id = "claude-showcase-creature-companions"
+  criterion = "Against the Instrumentalists and In Defense of the Particular are rewritten to the same standard and pass an independent blind cold review and the same gates."
+  status = "open"
+  evidence = ["PROJECT-WORK.md"]
+
+  [[deliverables.requirements]]
+  id = "claude-showcase-missal-prayers"
+  criterion = "articles/faith/what-the-church-asks studies the orations of the 1962 Missal across the year from the tracked Latin text, with every count reproducible from a recorded method, and passes an independent blind cold review and the same gates."
+  status = "open"
+  evidence = ["PROJECT-WORK.md"]
+
+  [[deliverables.requirements]]
+  id = "claude-showcase-angels-web"
+  criterion = "theology/angelology has a multi-page web edition within the site's per-page ceiling, linked from library/faith.md, with tests for the multi-page behavior."
+  status = "open"
+  evidence = ["PROJECT-WORK.md"]
+
+  [[deliverables.requirements]]
+  id = "claude-showcase-aquinas-life"
+  criterion = "biographies/saint-thomas-aquinas is rewritten under the biographies profile and passes an independent blind cold review and the same gates."
+  status = "open"
+  evidence = ["PROJECT-WORK.md"]
+
+  [[deliverables.requirements]]
+  id = "claude-showcase-virtues"
+  criterion = "theology/virtues exists for Claude with the records its profile requires, covers the controlling inventory, and passes an independent blind cold review and the same gates."
+  status = "open"
+  evidence = ["PROJECT-WORK.md"]
+
+[[deliverables]]
 id = "gpt-pc-s03-b-2026-12-13"
 owner = "PROJECT-WORK.md"
 promise = "Produce the GPT U.S. Third Sunday of Advent Year B study, concise guide and homily for 13 December 2026 through proper-study and publish the accepted work to main."

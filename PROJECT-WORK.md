@@ -7,6 +7,28 @@ handoff, and before reporting completion. “Published,” “built,” “commi
 
 Last reconciled: 2026-12-03.
 
+## Claude rewrites and new studies, 2026-12-03
+
+<!-- promised-deliverable: claude-showcase-publications-2026-12-03 -->
+
+On 2026-12-03 the maintainer asked for the whole recommended list of Claude
+work, carried out in parallel. **In progress; nothing here is published.**
+
+| Work | Kind | Leaf |
+| --- | --- | --- |
+| *The Creature Before God*, Parts I–III | rewrite | `articles/faith/ontological-vertigo`, `the-due-return`, `at-the-end-of-every-why` |
+| Its two companion essays | rewrite | `articles/faith/against-the-instrumentalists`, `in-defense-of-the-particular` |
+| The prayers of the 1962 Missal | new | `articles/faith/what-the-church-asks` |
+| *The Angels* | multi-page web edition | `theology/angelology` |
+| Saint Thomas Aquinas | rewrite | `biographies/saint-thomas-aquinas` |
+| The Virtues | new | `theology/virtues` |
+
+The work is on `feature/triptych/docs`. The request did not include pushing,
+merging to `main` or deployment. A comparison of the prayers of the two Missals
+is excluded, because the repository holds the text of only 69 of about 500
+postconciliar Collects. The Claude Third Sunday of Advent is being produced
+separately and is not part of this deliverable.
+
 ## GPT U.S. Third Sunday of Advent, Year B, 13 December 2026
 
 <!-- promised-deliverable: gpt-pc-s03-b-2026-12-13 -->
