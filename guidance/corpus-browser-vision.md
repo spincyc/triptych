@@ -182,16 +182,19 @@ horizontal page overflow.
 Canonical Day and Propers remain a protected surface family. They do not
 receive the literal global masthead, a fifth primary action, a second competing
 modal owner, additional sticky chrome, a print redesign, or site-wide Search
-inside the reader shell. Their accepted masthead and exactly four actions
-remain the public identity and navigation adapter: Date/Browse, Contents, Mode,
-and Details.
+inside the reader shell. Their accepted masthead structure and exactly four
+actions remain the public identity and navigation adapter: Date/Browse,
+Contents, Mode, and Details.
 
 Future low-chrome corpus context may use an accepted seam such as Details or a
 quiet terminal/footer treatment only after separate liturgy-specific design
-and visual acceptance. The accepted first viewport remains protected. The
-concurrent Live Reader — Ritual Flow & Orientation work is a separate
-deliverable; this corpus program neither supersedes it nor treats its
-work-in-progress state as a visual oracle.
+and visual acceptance. The 39.75rem Read axis and frozen visual-reset oracles
+(`reader-shell.css` and `reader-visual-reset-*`) remain protected. On
+2026-12-02, the maintainer directed a liturgy-reader visual and typography
+unification (summarized under [Semantic visual system](#semantic-visual-system))
+bringing the Liturgical Instrument onto Triptych's warm parchment/rubric
+palette and self-hosted editorial webfonts while preserving the four-action
+navigation adapter and frozen shell/oracle invariants.
 
 ### Footer
 
@@ -227,11 +230,24 @@ must preserve the role distinctions. Portal colors may orient their own
 catalogues but never replace the global accent, reduce contrast, or carry
 meaning alone.
 
-Use robust system and locally available fallback stacks. There is no accepted
-webfont dependency or assumption that Inter is installed. A self-hosted font
-requires a separately authorized work unit covering licensing, generator
-support, payload, layout shift, and full Latin, multilingual, and polytonic
-Greek coverage where applicable.
+Since 2026-12-02, the site ships self-hosted, unicode-range-subsetted WOFF2
+editorial webfonts under `release/public-alpha/assets/fonts/` with verbatim
+SIL OFL 1.1 licence files (`OFL-Libertinus.txt`, `OFL-Inter.txt`,
+`OFL-Junicode.txt`) and explicit allowlisting in `tools/public-alpha`:
+**Libertinus Serif** (regular, italic, semibold, bold; Latin and extended
+Latin/polytonic Greek with OpenType kerning, ligatures, and true small caps)
+for reading prose and Scripture (`--font-text`, `--scripture`); **Triptych
+Sans** (Inter variable 400–700) for interface controls and metadata
+(`--font-ui`); and **Triptych Marks** (Junicode subset for `℣`, `℟`, `☧`,
+`✠`, `❦`) for liturgical and section symbols (`--font-mark`, `--font-response`).
+Metric-adjusted local fallback stacks remain in place to minimize layout shift,
+and no external font CDN or network font request is permitted. All production
+stylesheets use exact CSS font weights (`400`, `500`, `600`, `700`) and avoid
+faux sans-serif `small-caps`. The Liturgical Instrument shares Triptych's warm
+parchment/rubric palette, self-hosted editorial typography, compact
+fine-pointer date controls, structured translation-witness radio lists, and
+reorganized Mode/Date/Details surfaces while preserving its protected
+four-action navigation adapter and 39.75rem Read axis.
 
 ### Composition rules
 
@@ -279,7 +295,18 @@ too: a papal document (`papal-documents/`) wears white with the breadcrumb
 Library › Papal Encyclicals, and a reading-plan volume (`reading-plans/`)
 wears gold with Library › The Story of Salvation, at the reading measure,
 instead of standing as unbranded full-width utility pages
-(`tools/public-alpha`, `SOURCE_READER_SHELVES`).
+(`tools/public-alpha`, `SOURCE_READER_SHELVES`). Since 2026-12-01 the two
+interactive sanctuary picture dictionaries (`library/sanctuary-picture-dictionary.html`
+and `library/postconciliar-sanctuary-picture-dictionary.html`) likewise wear
+`page-catalog`, `section-toned section-red`, `aria-current="page"` on Home,
+their rite breadcrumb (`Library › <missal designator>`), and symmetric
+cross-links; comparative liturgy (`liturgy/roman-rite/comparative/`) wears
+Faith's `section-white` and `Library › Faith` breadcrumb to match its owning
+catalog (`library/faith.md`); print pages (`print/…`) mark Home consistently
+and load `site.css`, `publication-reader.css`, then `native-print.css` in the
+same cascade order as web readers; `.section-white` page actions and filled
+download buttons darken `--section-ink` to `#70603a` (5.64:1 on surface, 6.20:1
+with white fill); and `verify_links()` rejects duplicate HTML `id` attributes.
 
 The browser instruments read the same roles (2026-11-16, superseding this
 section's first form, which left them on `browser-core.css`'s own copies).
@@ -289,15 +316,12 @@ its own, and its older names (`--serif`, `--sans`, `--mono`, `--ink-faint`,
 `--focus`, `--page`) are aliases of these roles. Its neutral values apply only
 to a page opened straight from the repository, without the site layout. The
 focus ring is therefore the one blue `--focus-ring` on every page, instruments
-included, and the quiet grey is the site's `--muted`. Liturgy's Day and
-Propers load `browser-core.css`, so a role change reaches them wherever their
-files read these names. The Instrument's own `--instrument-*` palette in
-`reader-instrument.css` is not aliased: that file and the other production
-files under `src/web/browser/liturgy/` are protected until the Live Reader
-ritual-flow deliverable releases them
-([master plan](corpus-browser-master-plan.md#non-negotiable-boundaries),
-boundary 4; [implementation](corpus-browser-implementation.md) §14, D2 and
-D18), and nothing in this section edits them.
+included, and the quiet grey is the site's `--muted`. Liturgy's Day and Propers load `browser-core.css`, so a role change reaches
+them wherever their files read these names. Since 2026-12-02, the Instrument's
+`--instrument-*` palette in `reader-instrument.css` also shares Triptych's warm
+parchment/rubric colour system and self-hosted editorial font families (with
+neutral fallbacks if opened standalone), while `reader-shell.css` and the
+`reader-visual-reset-*` oracle files remain frozen under SHA-256 verification.
 
 ### Controls
 
@@ -386,7 +410,14 @@ the browser can tell (a scroll-state container query), so it draws no band
 across a page's corner wash. Above the reflow width a cell of links is at
 least wide enough for its usual names (`Full Study Guide`, `Print edition`) to
 stand on one line, so the automatic layout no longer squeezes a provider column
-until such a name breaks in two; a long title still wraps.
+until such a name breaks in two; a long title still wraps. Since 2026-12-01
+Seasonal Handbooks tables (`catalogue-table-handbooks`), whose provider cells
+carry full publication titles, stack each provider row across the full width
+with an inline provider label below the 760px breakpoint so titles wrap cleanly
+without mid-word chopping; absent-edition styling (`catalogue-absent`) covers
+`Planned`, `Planned with Easter Sunday`, `Unresolved`, and `—`; and non-propers
+ID tables align detail cells under the title column rather than the narrow ID
+track.
 
 Breakpoints are discovered from content rather than assigned to device names.
 The foundation prototype's breakpoints are starting hypotheses. Real routes
@@ -649,7 +680,8 @@ debt, not permission for a framework or browser-stack rewrite.
 
 Until separately changed and tested:
 
-- no webfont dependency;
+- no external CDN webfont dependency (self-hosted WOFF2 fonts remain explicitly
+  allowlisted in `tools/public-alpha` beside their verbatim OFL licences);
 - no icon library;
 - no framework migration;
 - no root-relative link that breaks custom-domain-root or `/triptych/`

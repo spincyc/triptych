@@ -444,6 +444,20 @@ class SourceLibraryTests(unittest.TestCase):
                 SOURCE_LIBRARY.source_fingerprint(warm, PASSAGE_ID),
             )
 
+    def test_passage_locus_refusal_names_the_work_locus_pattern(self) -> None:
+        self.add_valid_vertical_fixture()
+        passage = self.root / "src/sources/works/augustine/de-civitate-dei/editions/npnf-dods/passages/10-6.toml"
+        text = passage.read_text(encoding="utf-8")
+        self.assertIn(f'locus = "{LOCUS}"', text)
+        passage.write_text(text.replace(f'locus = "{LOCUS}"', 'locus = "chapter-six"'), encoding="utf-8")
+        joined = "\n".join(SOURCE_LIBRARY.load_library(self.root).errors)
+        # The work's pattern is named, so an author can see what was expected.
+        self.assertIn(
+            f"locus does not match {WORK_ID} locus_pattern: chapter-six"
+            r" (locus_pattern 'book-[0-9]+\.chapter-[0-9]+')",
+            joined,
+        )
+
     def test_cache_namespace_change_does_not_replay_prior_validator_errors(self) -> None:
         self.add_valid_vertical_fixture()
         directory = self.root / ".scratch/versioned-source-cache"
@@ -2549,8 +2563,10 @@ class SourceLibraryTests(unittest.TestCase):
         self.assertIn("bindings[3].states contains duplicates", joined)
         self.assertIn("bindings[3].context must be a nonempty string", joined)
         self.assertIn("bindings[3].claim_keys must be a nonempty string array", joined)
+        # The work's pattern is named, so an author can see what was expected.
         self.assertIn(
-            f"bindings[3] locus does not match {WORK_ID}: not-a-valid-locus",
+            f"bindings[3] locus does not match {WORK_ID}: not-a-valid-locus"
+            r" (locus_pattern 'book-[0-9]+\.chapter-[0-9]+')",
             joined,
         )
         self.assertIn("document has no main.tex: theology/missing", joined)

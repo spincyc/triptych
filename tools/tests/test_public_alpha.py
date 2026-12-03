@@ -648,6 +648,10 @@ class PublicAlphaTest(unittest.TestCase):
             self.tool.navigation_state("web/gpt/work.md"),
             (' aria-current="page"', "", ""),
         )
+        self.assertEqual(
+            self.tool.navigation_state("print/gpt/work.html"),
+            (' aria-current="page"', "", ""),
+        )
 
     def test_reader_breadcrumb_uses_owning_subject_shelf(self) -> None:
         crumb = self.tool.breadcrumb(
@@ -4573,6 +4577,73 @@ class PublicAlphaTest(unittest.TestCase):
         self.assertNotIn("catalogue-propers-id-wide", marked_short)
         css = (Path(__file__).resolve().parents[2] / "release/public-alpha/assets/site.css").read_text(encoding="utf-8")
         self.assertIn(".catalogue-propers-3.catalogue-propers-id.catalogue-propers-id-wide tr", css)
+        self.assertIn(".catalogue-table-handbooks tbody tr > td[data-label]", css)
+        self.assertIn(".section-white .native-print-actions .native-print-actions__download", css)
+
+    def test_print_page_loads_reader_stylesheet_before_native_print_stylesheet(self) -> None:
+        page = {
+            "title": "Print edition",
+            "html": '<article class="native-print-landing"><h1>Title</h1></article>',
+            "head_extra": '<link rel="stylesheet" href="../../shared/native-print.css">',
+            "body_extra": '<script src="../../shared/native-print.js" defer></script>',
+        }
+        reader_head = '<link rel="stylesheet" href="../../shared/publication-reader.css">'
+        with (
+            mock.patch.object(
+                self.tool, "publication_reader_shell",
+                return_value=(page["html"], reader_head, '<script src="../../shared/publication-reader.js" defer></script>'),
+            ),
+            mock.patch.object(self.tool, "wrap_in_layout", return_value="<html>ok</html>") as wrap,
+        ):
+            self.tool.render_print_page("print/gpt/work.html", page, False, {})
+        head_extra = wrap.call_args.kwargs["head_extra"]
+        self.assertLess(head_extra.index("publication-reader.css"), head_extra.index("native-print.css"))
+
+    def test_verify_links_rejects_duplicate_html_ids(self) -> None:
+        with tempfile.TemporaryDirectory() as directory:
+            output = Path(directory)
+            (output / "index.html").write_text(
+                '<!doctype html><html><body><a id="dup"></a><h2 id="dup">Heading</h2></body></html>',
+                encoding="utf-8",
+            )
+            errors = self.tool.verify_links(output)
+        self.assertEqual(errors, ["index.html: duplicate HTML id attribute: dup"])
+
+    def test_comparative_liturgy_routes_to_faith_shelf_and_white_section(self) -> None:
+        for route in (
+            "web/gpt/liturgy/roman-rite/comparative/two-missals-one-sacrifice.md",
+            "print/claude/liturgy/roman-rite/comparative/two-missals-one-sacrifice.html",
+        ):
+            self.assertEqual(self.tool.liturgical_section(route), "white")
+            self.assertEqual(self.tool.reader_shelf(route), ("Faith", "library/faith.html"))
+
+    def test_catalogue_table_markings_cover_handbooks_guide_and_absent_statuses(self) -> None:
+        handbook = (
+            "<table><thead><tr><th>Season and opening</th><th>ChatGPT</th><th>Claude</th><th>Gemini</th><th>Focus</th></tr></thead>"
+            "<tbody><tr><td><strong>Advent</strong></td><td><a href=\"a.html\">Advent</a></td><td>Planned</td>"
+            "<td>Planned with Easter Sunday</td><td>Focus text</td></tr>"
+            "<tr><td><strong>Other</strong></td><td>Unresolved</td><td>—</td><td>Planned</td><td>More</td></tr></tbody></table>"
+        )
+        marked = self.tool.mark_catalogue_tables(handbook)
+        self.assertIn("catalogue-table-handbooks", marked)
+        self.assertIn('data-label="ChatGPT"', marked)
+        self.assertIn('class="catalogue-absent" data-label="Claude">Planned</td>', marked)
+        self.assertIn('class="catalogue-absent" data-label="Gemini">Planned with Easter Sunday</td>', marked)
+        self.assertIn('class="catalogue-absent" data-label="ChatGPT">Unresolved</td>', marked)
+        guide_table = (
+            "<table><thead><tr><th>ID</th><th>Guide</th><th>ChatGPT</th><th>Claude</th><th>Gemini</th></tr></thead>"
+            "<tbody><tr><td>M01</td><td><strong>The Nuptial Mass</strong></td><td><a href=\"m.html\">Full</a></td><td>—</td><td>—</td></tr></tbody></table>"
+        )
+        self.assertIn("catalogue-propers-id", self.tool.mark_catalogue_tables(guide_table))
+
+    def test_liturgy_portal_has_its_own_social_description_and_todays_missal_link(self) -> None:
+        liturgy_md = (REPOSITORY_ROOT / "library/liturgy.md").read_text(encoding="utf-8")
+        self.assertIn("[Today’s Missal](../liturgy/day.html)", liturgy_md)
+        import markdown
+        rendered = markdown.markdown(liturgy_md, extensions=self.tool.MARKDOWN_EXTENSIONS, output_format="html5")
+        desc = self.tool.social_description(rendered, "")
+        self.assertIn("1962 and postconciliar Roman rites", desc)
+        self.assertNotIn("Eucharistic Books Through History", desc)
 
 
 if __name__ == "__main__":

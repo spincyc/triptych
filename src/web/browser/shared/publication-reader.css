@@ -212,7 +212,7 @@
     padding: .2rem 0 0;
     border: 0;
     border-bottom: 1px solid var(--reader-line);
-    font: 550 .85rem/1.4 var(--reader-sans);
+    font: 500 .85rem/1.4 var(--reader-sans);
   }
 
   .publication-reader__identity {
@@ -225,6 +225,17 @@
     border-bottom: 1px solid var(--reader-line);
     color: var(--reader-muted);
     font: .75rem/1.5 var(--reader-sans);
+  }
+
+  .publication-reader:not(:has(> .publication-reader__treatments)) > .publication-reader__identity {
+    grid-column: 1 / -1;
+    padding-left: 0;
+  }
+
+  /* When a print landing omits both identity and treatments, keep the toolbar
+     visually separated from the heading without a double gap. */
+  .publication-reader:not(:has(> .publication-reader__treatments)):not(:has(> .publication-reader__identity)) > .publication-reader__toolbar {
+    margin-bottom: 1.25rem;
   }
 
   .publication-reader__treatments a {
@@ -271,7 +282,7 @@
     font: .8rem/1.5 var(--reader-sans);
   }
 
-  .publication-reader__toc summary {
+  .publication-reader__toc > summary {
     min-height: 2.75rem;
     padding: .75rem .35rem;
     border-bottom: 1px solid var(--reader-line);
@@ -280,7 +291,7 @@
     cursor: pointer;
   }
 
-  .publication-reader__toc summary::marker { color: var(--reader-accent); }
+  .publication-reader__toc > summary::marker { color: var(--reader-accent); }
 
   .publication-reader__toc nav {
     display: block;
@@ -301,6 +312,35 @@
   .publication-reader__toc .publication-reader__section-level-4 { padding-inline-start: 1.1rem; }
   .publication-reader__toc :is(ol, ul) :is(ol, ul) { padding-inline-start: .7rem; }
 
+  /* Long handbooks group child headings under per-chapter disclosures while
+     keeping every chapter heading link directly clickable. */
+  .publication-reader__toc-chapter { position: relative; }
+  .publication-reader__toc-chapter > a { padding-inline-end: 2.4rem; }
+  .publication-reader__toc-group { margin: 0; }
+  .publication-reader__toc-group > summary {
+    position: absolute;
+    top: 0;
+    right: 0;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 2.25rem;
+    min-height: 2.75rem;
+    padding: 0;
+    border: 0;
+    color: var(--reader-muted);
+    list-style: none;
+    cursor: pointer;
+  }
+  .publication-reader__toc-group > summary::-webkit-details-marker { display: none; }
+  .publication-reader__toc-group > summary::before {
+    content: "▸";
+    font-size: .85rem;
+    line-height: 1;
+  }
+  .publication-reader__toc-group[open] > summary::before { content: "▾"; }
+  .publication-reader__toc-group > ol { padding-inline-start: 0; }
+
   .publication-reader__toc a {
     display: block;
     min-height: 2.75rem;
@@ -315,7 +355,7 @@
     border-left-color: var(--reader-accent);
     background: color-mix(in srgb, var(--reader-accent) 6%, var(--reader-panel));
     color: var(--reader-accent);
-    font-weight: 650;
+    font-weight: 600;
   }
 
   .publication-reader__content {
@@ -422,6 +462,12 @@
     font: .87rem/1.65 var(--reader-sans);
   }
 
+  /* Avoid a duplicate screen TOC when the sticky sidebar Contents is shown;
+     the sealed body HTML stays unchanged and print/fallback views keep it. */
+  .publication-reader:has(> .publication-reader__layout > .publication-reader__toc) .publication-reader__content > .toc {
+    display: none;
+  }
+
   .publication-reader__content .toc::before { color: var(--reader-muted); }
   .publication-reader__content .toc li { margin-top: .25rem; }
 
@@ -514,7 +560,8 @@
 
   @media (hover: hover) {
     .publication-reader__browse > a:hover,
-    .publication-reader__toc a:hover {
+    .publication-reader__toc a:hover,
+    .publication-reader__toc-group > summary:hover {
       background: color-mix(in srgb, var(--reader-accent) 6%, var(--reader-panel));
       color: var(--reader-accent);
     }
@@ -544,8 +591,8 @@
       border-radius: .2rem;
     }
 
-    .publication-reader__toc summary { padding-inline: .85rem; }
-    .publication-reader__toc:not([open]) summary { border-bottom: 0; }
+    .publication-reader__toc > summary { padding-inline: .85rem; }
+    .publication-reader__toc:not([open]) > summary { border-bottom: 0; }
     .publication-reader__toc nav { padding: 0 .3rem .3rem; }
     .publication-reader__treatments,
     .publication-reader__identity { margin-bottom: 1.25rem; }
@@ -619,6 +666,9 @@
       margin: .5rem 0 0;
       padding: 0;
       border: 0;
+    }
+    .publication-reader:not(:has(> .publication-reader__treatments)) > .publication-reader__identity {
+      margin-bottom: .75rem;
     }
     .publication-reader__treatments {
       grid-column: 1 / -1;

@@ -514,6 +514,16 @@
   \newcommand{\LMLavaboHeight}{5.20cm}
 \fi
 
+\newcommand{\LMSceneEntrance}{%
+  \begin{center}\begin{tikzpicture}
+    \node[inner sep=0pt] (art) {\includegraphics[width=.88\linewidth,height=\LMPencilSceneHeight,keepaspectratio]{%
+      liturgy/roman-rite/1962/reference/altar-server-guides/shared/artwork/pencil/ASG-ART-032-lm-entrance-2026.png}};
+    \node[lm role tag,anchor=north] at ($(art.south west)!.15!(art.south east)+(0,-1mm)$) {SECOND};
+    \node[lm role tag,anchor=north] at ($(art.south west)!.35!(art.south east)+(0,-1mm)$) {FIRST};
+    \node[lm role tag,anchor=north] at ($(art.south west)!.56!(art.south east)+(0,-1mm)$) {PRIEST};
+  \end{tikzpicture}
+  \par\small Walking right to left from the sacristy: Second leads, First follows, then the priest with the covered chalice.\end{center}}
+
 \newcommand{\LMSceneStart}{%
   \begin{center}\begin{tikzpicture}
     \node[inner sep=0pt] (art) {\includegraphics[width=.85\linewidth,height=\LMPencilSceneHeight,keepaspectratio]{%
@@ -531,6 +541,46 @@
     \node[lm role tag,anchor=south] at ($(art.north west)!.50!(art.north east)+(0,1mm)$) {PRIEST};
     \node[lm role tag,anchor=north] at ($(art.south west)!.67!(art.south east)+(0,-1mm)$) {FIRST};
   \end{tikzpicture}\end{center}}
+
+\newcommand{\LMSceneAdiutorium}{%
+  \begin{center}\begin{tikzpicture}
+    \node[inner sep=0pt] (art) {\includegraphics[width=.85\linewidth,height=\LMPencilSceneHeight,keepaspectratio]{%
+      liturgy/roman-rite/1962/reference/altar-server-guides/shared/artwork/pencil/ASG-ART-033-lm-adiutorium-2026.png}};
+    \node[lm role tag,anchor=north] at ($(art.south west)!.22!(art.south east)+(0,-1mm)$) {SECOND};
+    \node[lm role tag,anchor=south] at ($(art.north west)!.37!(art.north east)+(0,1mm)$) {PRIEST};
+    \node[lm role tag,anchor=north] at ($(art.south west)!.56!(art.south east)+(0,-1mm)$) {FIRST};
+  \end{tikzpicture}
+  \par\small All three stay upright and make the Sign of the Cross at \emph{Adiutorium nostrum}.\end{center}}
+
+\newcommand{\LMScenePriestConfiteor}{%
+  \begin{center}\begin{tikzpicture}
+    \node[inner sep=0pt] (art) {\includegraphics[width=.85\linewidth,height=\LMPencilSceneHeight,keepaspectratio]{%
+      liturgy/roman-rite/1962/reference/altar-server-guides/shared/artwork/pencil/ASG-ART-034-lm-priest-confiteor-2026.png}};
+    \node[lm role tag,anchor=north] at ($(art.south west)!.51!(art.south east)+(0,-1mm)$) {SECOND};
+    \node[lm role tag,anchor=south] at ($(art.north west)!.66!(art.north east)+(0,1mm)$) {PRIEST};
+    \node[lm role tag,anchor=north] at ($(art.south west)!.81!(art.south east)+(0,-1mm)$) {FIRST};
+  \end{tikzpicture}
+  \par\small During the priest's Confiteor, the priest bows deeply while both servers kneel upright.\end{center}}
+
+\newcommand{\LMSceneServerConfiteor}{%
+  \begin{center}\begin{tikzpicture}
+    \node[inner sep=0pt] (art) {\includegraphics[width=.85\linewidth,height=\LMPencilSceneHeight,keepaspectratio]{%
+      liturgy/roman-rite/1962/reference/altar-server-guides/shared/artwork/pencil/ASG-ART-035-lm-server-confiteor-2026.png}};
+    \node[lm role tag,anchor=north] at ($(art.south west)!.51!(art.south east)+(0,-1mm)$) {SECOND};
+    \node[lm role tag,anchor=south] at ($(art.north west)!.66!(art.north east)+(0,1mm)$) {PRIEST};
+    \node[lm role tag,anchor=north] at ($(art.south west)!.81!(art.south east)+(0,-1mm)$) {FIRST};
+  \end{tikzpicture}
+  \par\small During your Confiteor, the priest stands upright while both servers bow deeply and strike the breast.\end{center}}
+
+\newcommand{\LMSceneFootVersicles}{%
+  \begin{center}\begin{tikzpicture}
+    \node[inner sep=0pt] (art) {\includegraphics[width=.85\linewidth,height=\LMPencilSceneHeight,keepaspectratio]{%
+      liturgy/roman-rite/1962/reference/altar-server-guides/shared/artwork/pencil/ASG-ART-036-lm-foot-versicles-2026.png}};
+    \node[lm role tag,anchor=north] at ($(art.south west)!.57!(art.south east)+(0,-1mm)$) {SECOND};
+    \node[lm role tag,anchor=south] at ($(art.north west)!.70!(art.north east)+(0,1mm)$) {PRIEST};
+    \node[lm role tag,anchor=north] at ($(art.south west)!.85!(art.south east)+(0,-1mm)$) {FIRST};
+  \end{tikzpicture}
+  \par\small From \emph{Deus, tu conversus} through \emph{Dominus vobiscum}, the priest and both servers stay moderately bowed together.\end{center}}
 
 \newcommand{\LMSceneNormalPlaces}{%
   \begin{center}\begin{tikzpicture}
@@ -555,19 +605,19 @@
   \begin{center}\begin{tikzpicture}
     \node[inner sep=0pt] (art) {\includegraphics[height=\LMPencilSceneHeight,keepaspectratio]{%
       liturgy/roman-rite/1962/reference/altar-server-guides/shared/artwork/pencil/ASG-ART-027-lm-gospel-opening-2026.png}};
-    \node[lm role tag,anchor=north] at ($(art.south west)!.165!(art.south east)+(0,-1mm)$) {SECOND};
-    \node[lm role tag,anchor=north] at ($(art.south west)!.235!(art.south east)+(0,-7mm)$) {FIRST};
+    \node[lm role tag,anchor=north] at ($(art.south west)!.10!(art.south east)+(0,-1mm)$) {FIRST};
     \node[lm role tag,anchor=south] at ($(art.north west)!.30!(art.north east)+(0,1mm)$) {PRIEST};
+    \node[lm role tag,anchor=north] at ($(art.south west)!.91!(art.south east)+(0,-1mm)$) {SECOND};
   \end{tikzpicture}
-  \par\small Both servers stand on Step 2 at the Gospel side.\end{center}}
+  \par\small Only First stands with the priest at the Gospel side, facing him to his left; Second stands on the Epistle side.\end{center}}
 
 \newcommand{\LMSceneCruetService}{%
   \begin{center}\begin{tikzpicture}
     \node[inner sep=0pt] (art) {\includegraphics[height=\LMPencilSceneHeight,keepaspectratio]{%
       liturgy/roman-rite/1962/reference/altar-server-guides/shared/artwork/pencil/ASG-ART-028-lm-offertory-formation-2026.png}};
-    \node[lm role tag,anchor=south] at ($(art.north west)!.802!(art.north east)+(0,1mm)$) {PRIEST};
-    \node[lm role tag,anchor=north] at ($(art.south west)!.854!(art.south east)+(0,-1mm)$) {FIRST: WINE};
-    \node[lm role tag,anchor=north] at ($(art.south west)!.915!(art.south east)+(0,-7mm)$) {SECOND: WATER};
+    \node[lm role tag,anchor=south] at ($(art.north west)!.81!(art.north east)+(0,1mm)$) {PRIEST};
+    \node[lm role tag,anchor=north] at ($(art.south west)!.85!(art.south east)+(0,-1mm)$) {FIRST: WINE};
+    \node[lm role tag,anchor=north] at ($(art.south west)!.93!(art.south east)+(0,-6.5mm)$) {SECOND: WATER};
   \end{tikzpicture}
   \par\small Side by side on Step 2; the priest stands on the predella.\end{center}}
 
@@ -646,9 +696,6 @@
       {2\quad FIRST:\\WINE, THEN WATER};
   \end{tikzpicture}\end{center}}
 
-% Both hand-action moments now share the same side-by-side plate above.
-\newcommand{\LMSceneFingerWashing}{}
-
 \newcommand{\LMScenePlateReturn}{%
   \LMBeginStripScene
     \begin{scope}
@@ -690,6 +737,17 @@
     \LMKneelingServerAt{19.1}{0.73}{FIRST}
   \LMEndScene}
 
+\newcommand{\LMSceneBlessing}{%
+  \ifTrainerManualGuide\def\LMBlessingHeight{3.00cm}\else\def\LMBlessingHeight{4.20cm}\fi
+  \begin{center}\begin{tikzpicture}
+    \node[inner sep=0pt] (art) {\includegraphics[width=.85\linewidth,height=\LMBlessingHeight,keepaspectratio]{%
+      liturgy/roman-rite/1962/reference/altar-server-guides/shared/artwork/pencil/ASG-ART-037-lm-blessing-2026.png}};
+    \node[lm role tag,anchor=north] at ($(art.south west)!.16!(art.south east)+(0,-1mm)$) {SECOND};
+    \node[lm role tag,anchor=south] at ($(art.north west)!.50!(art.north east)+(0,1mm)$) {PRIEST};
+    \node[lm role tag,anchor=north] at ($(art.south west)!.86!(art.south east)+(0,-1mm)$) {FIRST};
+  \end{tikzpicture}
+  \par\small Kneel on the first step, bow slightly, and make the Sign of the Cross during the blessing.\end{center}}
+
 \newcommand{\LMSceneLastGospel}{%
   \begin{center}\begin{tikzpicture}
     \node[inner sep=0pt] (art) {\includegraphics[height=\LMPencilSceneHeight,keepaspectratio]{%
@@ -704,15 +762,8 @@
   \begin{center}\begin{tikzpicture}
     \node[inner sep=0pt] (art) {\includegraphics[height=\LMPencilSceneHeight,keepaspectratio]{%
       liturgy/roman-rite/1962/reference/altar-server-guides/shared/artwork/pencil/ASG-ART-021-lm-recession-2026.png}};
-    \node[lm role tag,anchor=north] at ($(art.south west)!.447!(art.south east)+(0,-1mm)$) {PRIEST};
-    \node[lm role tag,anchor=north] at ($(art.south west)!.650!(art.south east)+(0,-1mm)$) {SECOND};
-    \node[lm role tag,anchor=north] at ($(art.south west)!.835!(art.south east)+(0,-1mm)$) {FIRST};
+    \node[lm role tag,anchor=north] at ($(art.south west)!.45!(art.south east)+(0,-1mm)$) {PRIEST};
+    \node[lm role tag,anchor=north] at ($(art.south west)!.66!(art.south east)+(0,-1mm)$) {FIRST};
+    \node[lm role tag,anchor=north] at ($(art.south west)!.85!(art.south east)+(0,-1mm)$) {SECOND};
   \end{tikzpicture}
-  \par\small Single-file departure: First leads, then Second, then the priest.\end{center}%
-  % The shared ceremony historically inserts a trainer-only null page before
-  % the appendices.  With compact matched plates that spacer is no longer
-  % needed; consume only that immediately following \null, then restore it.
-  \ifTrainerManualGuide
-    \global\let\LMSavedNull\null
-    \gdef\null{\global\let\null\LMSavedNull}%
-  \fi}
+  \par\small Single-file departure: Second leads, then First, then the priest with the covered chalice.\end{center}}

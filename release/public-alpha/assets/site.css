@@ -1,3 +1,111 @@
+/* Self-hosted editorial webfonts (SIL OFL 1.1; see assets/fonts/OFL-*.txt
+   and THIRD_PARTY.md). Core Latin slices load first; extended Latin and
+   polytonic Greek load on demand via unicode-range. */
+@font-face {
+  font-family: "Libertinus Serif";
+  src: url("fonts/libertinus-serif-regular-latin.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0020-007E, U+00A0-017F, U+2010-2027, U+2030-2044, U+2190-2193;
+}
+@font-face {
+  font-family: "Libertinus Serif";
+  src: url("fonts/libertinus-serif-regular-ext.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0180-024F, U+0300-03FF, U+1E00-1FFF, U+2070-209F, U+2100-214F, U+2627;
+}
+@font-face {
+  font-family: "Libertinus Serif";
+  src: url("fonts/libertinus-serif-italic-latin.woff2") format("woff2");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+  unicode-range: U+0020-007E, U+00A0-017F, U+2010-2027, U+2030-2044, U+2190-2193;
+}
+@font-face {
+  font-family: "Libertinus Serif";
+  src: url("fonts/libertinus-serif-italic-ext.woff2") format("woff2");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+  unicode-range: U+0180-024F, U+0300-03FF, U+1E00-1FFF, U+2070-209F, U+2100-214F, U+2627;
+}
+@font-face {
+  font-family: "Libertinus Serif";
+  src: url("fonts/libertinus-serif-semibold-latin.woff2") format("woff2");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0020-007E, U+00A0-017F, U+2010-2027, U+2030-2044, U+2190-2193;
+}
+@font-face {
+  font-family: "Libertinus Serif";
+  src: url("fonts/libertinus-serif-semibold-ext.woff2") format("woff2");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0180-024F, U+0300-03FF, U+1E00-1FFF, U+2070-209F, U+2100-214F, U+2627;
+}
+@font-face {
+  font-family: "Libertinus Serif";
+  src: url("fonts/libertinus-serif-bold-latin.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0020-007E, U+00A0-017F, U+2010-2027, U+2030-2044, U+2190-2193;
+}
+@font-face {
+  font-family: "Libertinus Serif";
+  src: url("fonts/libertinus-serif-bold-ext.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0180-024F, U+0300-03FF, U+1E00-1FFF, U+2070-209F, U+2100-214F, U+2627;
+}
+@font-face {
+  font-family: "Triptych Sans";
+  src: url("fonts/triptych-sans-vf-latin.woff2") format("woff2");
+  font-weight: 400 700;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0020-007E, U+00A0-017F, U+2010-2027, U+2030-2044, U+2190-2193;
+}
+@font-face {
+  font-family: "Triptych Sans";
+  src: url("fonts/triptych-sans-vf-ext.woff2") format("woff2");
+  font-weight: 400 700;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0180-024F, U+0300-03FF, U+1E00-1FFF, U+2070-209F, U+2100-214F, U+2627;
+}
+@font-face {
+  font-family: "Triptych Marks";
+  src: url("fonts/triptych-marks.woff2") format("woff2");
+  font-weight: 400 700;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+211F, U+2123, U+2627, U+2720, U+2766;
+}
+@font-face {
+  font-family: "Triptych Serif Fallback";
+  src: local("Georgia"), local("Liberation Serif"), local("Times New Roman");
+  ascent-override: 94%;
+  descent-override: 25%;
+  line-gap-override: 0%;
+  size-adjust: 98%;
+}
+@font-face {
+  font-family: "Triptych Sans Fallback";
+  src: local("Inter"), local("Segoe UI"), local("Helvetica Neue"), local("Arial");
+  ascent-override: 97%;
+  descent-override: 24%;
+  line-gap-override: 0%;
+  size-adjust: 100%;
+}
+
 :root {
   color-scheme: only light;
   --ink: #302d29;
@@ -24,16 +132,24 @@
   --ink-soft: #55504a;
   --notice: #7a2f2f;
   --notice-bg: #f8ecea;
-  --font-text: "Iowan Old Style", "Palatino Linotype", Palatino,
-    "Book Antiqua", Georgia, "Times New Roman", serif;
-  --font-ui: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue",
-    Arial, sans-serif;
-  --font-mono: ui-monospace, SFMono-Regular, Consolas, monospace;
-  --font-mark: Georgia, "Times New Roman", serif;
+  --font-text: "Libertinus Serif", "Triptych Serif Fallback", "Iowan Old Style",
+    "Palatino Linotype", Georgia, serif;
+  --font-ui: "Triptych Sans", "Triptych Sans Fallback", system-ui,
+    -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-mono: ui-monospace, "SFMono-Regular", Consolas, "Liberation Mono",
+    Menlo, monospace;
+  --font-mark: "Triptych Marks", "Libertinus Serif", Georgia, "Times New Roman",
+    serif;
+  --text-xs: 0.75rem;
+  --text-sm: 0.8125rem;
+  --text-ui: 0.875rem;
+  --text-base: 1rem;
+  --text-prose: 1.0625rem;
   --hairline: rgba(48, 45, 41, 0.13);
   --hairline-strong: rgba(48, 45, 41, 0.32);
   --focus-ring: #1f5d8b;
-  --radius: 0.2rem;
+  --radius: 0.25rem;
+  --radius-lg: 0.5rem;
   --control-min: 2.75rem;
   /* A page's top bar — the reader toolbar, the breadcrumb row with its page
      actions — sets its controls on one compact line. Under a coarse pointer
@@ -59,8 +175,10 @@ body {
     radial-gradient(circle at top left, rgba(173, 133, 64, 0.07), transparent 32rem),
     linear-gradient(180deg, #f0ece4 0, #e9e3da 34rem),
     var(--paper);
-  font-size: 1.04rem;
+  font-size: var(--text-prose);
   line-height: 1.72;
+  font-kerning: normal;
+  font-feature-settings: "kern" 1, "liga" 1;
 }
 
 a { color: var(--rubric); text-decoration-thickness: 0.08em; text-underline-offset: 0.16em; }
@@ -107,17 +225,17 @@ a:focus-visible { outline: 3px solid var(--focus-ring); outline-offset: 3px; }
 
 .brand { display: flex; flex-direction: column; line-height: 1.16; }
 .site-header > .brand { min-width: 0; overflow-wrap: anywhere; }
-.brand a { color: var(--ink); font-size: 1.55rem; font-weight: 700; text-decoration: none; letter-spacing: 0.015em; }
+.brand a { color: var(--ink); font-size: 1.55rem; font-weight: 600; text-decoration: none; letter-spacing: 0.01em; }
 .brand span {
   max-width: 42rem;
   color: var(--muted);
   font-family: var(--font-ui);
-  font-size: 0.73rem;
-  letter-spacing: 0.055em;
+  font-size: var(--text-xs);
+  letter-spacing: 0.03em;
   line-height: 1.35;
 }
 
-nav { display: flex; gap: 1.1rem; font-family: var(--font-ui); font-size: 0.9rem; font-weight: 650; }
+nav { display: flex; gap: 1.25rem; font-family: var(--font-ui); font-size: var(--text-ui); font-weight: 500; }
 nav a { color: var(--ink); text-decoration: none; }
 
 .release-banner {
@@ -160,7 +278,8 @@ nav a { color: var(--ink); text-decoration: none; }
 .page-home > h1,
 .page-catalog > h1 {
   font-variant-caps: small-caps;
-  letter-spacing: 0.025em;
+  font-feature-settings: "smcp" 1;
+  letter-spacing: 0.03em;
 }
 
 .page-catalog > h1::after,
@@ -425,7 +544,7 @@ html:has(.sanctuary-table) { scroll-behavior: auto; }
   background: transparent;
   color: inherit;
   font: inherit;
-  font-weight: 650;
+  font-weight: 600;
   text-align: left;
   cursor: pointer;
 }
@@ -433,7 +552,7 @@ html:has(.sanctuary-table) { scroll-behavior: auto; }
 .sanctuary-table th[aria-sort="ascending"] button::after { content: " ↑"; }
 .dictionary-table-region .sanctuary-table .dictionary-row { background: transparent; }
 .dictionary-table-region .sanctuary-table .dictionary-row.is-expanded { background: var(--table-row-hover); }
-.sanctuary-table .dictionary-row > :nth-child(2) { font-weight: 650; }
+.sanctuary-table .dictionary-row > :nth-child(2) { font-weight: 600; }
 .sanctuary-table .dictionary-row > th { color: var(--ink); }
 .sanctuary-table .dictionary-row .gallery-latin { display: block; margin-top: 0.2rem; font-size: 0.86rem; }
 .sanctuary-table .dictionary-row > th > br { display: none; }
@@ -484,7 +603,7 @@ html:has(.sanctuary-table) { scroll-behavior: auto; }
 .dictionary-notes { max-width: 75ch; }
 .dictionary-notes :is(h2, h3, h4) { margin: 1.2rem 0 0.5rem; padding: 0; color: var(--ink); font-size: 1.1rem; }
 .dictionary-notes dl { margin: 0; }
-.dictionary-notes dt { margin-top: 0.8rem; font-weight: 650; }
+.dictionary-notes dt { margin-top: 0.8rem; font-weight: 600; }
 .dictionary-notes dd { margin: 0.25rem 0 0; }
 .dictionary-notes p { margin: 0.6rem 0; }
 .dictionary-notes summary,
@@ -526,7 +645,10 @@ html:has(.sanctuary-table) { scroll-behavior: auto; }
   .dictionary-image-toggle[aria-expanded="true"] { outline-color: Highlight; }
 }
 
-.smallcaps { font-variant: small-caps; }
+.smallcaps {
+  font-variant-caps: small-caps;
+  font-feature-settings: "smcp" 1;
+}
 .nodecor { font-style: normal; }
 
 /* A long-form study keeps the print Contents as links to its top-level
@@ -583,15 +705,15 @@ th, td {
   text-align: left;
   vertical-align: top;
 }
-th { color: var(--ink); font-weight: 650; }
+th { color: var(--ink); font-weight: 600; }
 thead th {
   padding-block: 0.55rem;
   border-bottom: 1px solid var(--hairline-strong);
   color: var(--table-head-ink);
   background: transparent;
-  font-size: 0.8rem;
-  font-weight: 650;
-  letter-spacing: 0.02em;
+  font-size: var(--text-sm);
+  font-weight: 600;
+  letter-spacing: 0.015em;
   vertical-align: bottom;
 }
 tbody tr:last-child > :is(th, td) { border-bottom-color: var(--hairline-strong); }
@@ -643,7 +765,7 @@ html:has(.page-catalog, .page-home) { scroll-behavior: auto; }
 .page-home .catalogue-table:first-of-type a { color: var(--rubric-dark); }
 .catalogue-table td a {
   display: inline-block;
-  font-weight: 560;
+  font-weight: 500;
   text-decoration-color: color-mix(in srgb, currentColor 35%, transparent);
   scroll-margin-block: calc(var(--catalogue-heading-height, 10rem) + var(--catalogue-sticky-offset, 0px) + 0.5rem) 0.5rem;
 }
@@ -656,11 +778,12 @@ html:has(.page-catalog, .page-home) { scroll-behavior: auto; }
 @media (min-width: 761px) {
   .catalogue-table td:has(> a) { min-width: 10.5rem; }
 }
-/* A work's title: the one cell set in the reading face. */
-.catalogue-table tbody td:has(> strong) {
+/* A work's title: set in the reading face; descriptive last columns stay in
+   the interface face even when a row emphasises a description. */
+.catalogue-table tbody td:not(:last-child):has(> strong) {
   color: var(--ink);
   font-family: var(--font-text);
-  font-size: 1.02rem;
+  font-size: 1.05rem;
   line-height: 1.35;
 }
 .catalogue-table tbody td > strong { font-weight: 600; }
@@ -867,6 +990,16 @@ blockquote { margin-left: 0; padding-left: 1rem; border-left: 0.25rem solid var(
   border-color: var(--section-accent, var(--rubric));
   color: var(--section-ink, var(--rubric-dark));
 }
+/* White-section ink (#877545) sits below 4.5:1 AA on surface and white button
+   fills; darken page actions and filled download actions to #70603a (5.64:1 on
+   surface, 6.20:1 with white ink), matching `.section-white .catalogue-table`. */
+.section-white :is(a, button):is(.page-action--pdf, .page-action--print),
+.section-white :is(a, button).page-action:hover:not(:disabled),
+.section-white .native-print-actions .native-print-actions__download,
+.section-white .native-print-bar__fill,
+.section-white .native-print-popover .native-print-popover__action {
+  --section-ink: #70603a;
+}
 :is(a, button).page-action:hover:not(:disabled) {
   --page-action-surface: color-mix(in srgb, var(--section-accent, var(--rubric)) 9%, var(--surface));
   border-color: var(--section-accent, var(--rubric));
@@ -1022,27 +1155,77 @@ a.footnote-backref { text-decoration: none; }
   :is(.catalogue-details-2, .catalogue-details-3, .catalogue-details-4) thead tr { padding-block: 0.3rem; }
   :is(.catalogue-details-2, .catalogue-details-3, .catalogue-details-4) thead th { padding-block: 0.15rem; }
   .catalogue-table-id tbody td:first-child { width: auto; }
-  :is(.catalogue-details-2, .catalogue-details-3, .catalogue-details-4) tr > :first-child { grid-column: 1 / -1; grid-row: 1; }
-  :is(.catalogue-details-2, .catalogue-details-3, .catalogue-details-4) tr > :nth-child(n + 2) { grid-row: 2; }
+  :is(.catalogue-details-2, .catalogue-details-3, .catalogue-details-4):not(.catalogue-table-handbooks) tr > :first-child { grid-column: 1 / -1; grid-row: 1; }
+  :is(.catalogue-details-2, .catalogue-details-3, .catalogue-details-4):not(.catalogue-table-handbooks) tr > :nth-child(n + 2) { grid-row: 2; }
   .catalogue-table-id tr { grid-template-columns: 3rem repeat(var(--catalogue-detail-columns), minmax(0, 1fr)); }
   .catalogue-table-id tr > :first-child { grid-column: 1; }
   .catalogue-table-id tr > :nth-child(2) { grid-column: 2 / -1; grid-row: 1; }
-  .catalogue-table-notes.catalogue-details-2 tr {
+  /* Non-propers ID tables keep detail cells aligned under the title column
+     instead of auto-placing cell 3 into the narrow 3rem ID track. */
+  :where(.catalogue-table-id:not(.catalogue-table-notes)) tr > :nth-child(3) { grid-column: 2; }
+  :where(.catalogue-table-id:not(.catalogue-table-notes)) tr > :nth-child(4) { grid-column: 3; }
+  :where(.catalogue-table-id:not(.catalogue-table-notes)) tr > :nth-child(5) { grid-column: 4; }
+  :where(.catalogue-table-id:not(.catalogue-table-notes)) tr > :nth-child(6) { grid-column: 5; }
+  .catalogue-table-notes.catalogue-details-2:not(.catalogue-table-handbooks) tr {
     grid-template-columns: minmax(3rem, 1fr) minmax(0, 3fr);
   }
-  .catalogue-table-notes.catalogue-details-3 tr {
+  .catalogue-table-notes.catalogue-details-3:not(.catalogue-table-handbooks) tr {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
-  .catalogue-table-notes.catalogue-details-3 tr > :last-child {
+  .catalogue-table-notes.catalogue-details-3:not(.catalogue-table-handbooks) tr > :last-child {
     grid-column: 1 / -1;
     grid-row: 3;
   }
-  .catalogue-table-notes.catalogue-details-4 tr {
+  .catalogue-table-notes.catalogue-details-4:not(.catalogue-table-handbooks) tr {
     grid-template-columns: repeat(3, minmax(0, 1fr));
   }
-  .catalogue-table-notes.catalogue-details-4 tr > :last-child {
+  .catalogue-table-notes.catalogue-details-4:not(.catalogue-table-handbooks) tr > :last-child {
     grid-column: 1 / -1;
     grid-row: 3;
+  }
+  /* Seasonal handbooks list full publication titles per provider; stack each
+     provider row across the full width with an inline provider label so long
+     titles read cleanly at narrow widths without mid-word chopping. */
+  .catalogue-table-handbooks thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+  .catalogue-table-handbooks tbody tr {
+    grid-template-columns: minmax(0, 1fr);
+    padding-block: 0.55rem;
+  }
+  .catalogue-table-handbooks tbody tr > td {
+    grid-column: 1;
+    grid-row: auto;
+    padding-block: 0.22rem;
+    overflow-wrap: break-word;
+  }
+  .catalogue-table-handbooks tbody tr > td:first-child {
+    padding-bottom: 0.35rem;
+  }
+  .catalogue-table-handbooks tbody tr > td[data-label] {
+    display: grid;
+    grid-template-columns: 4.8rem minmax(0, 1fr);
+    align-items: baseline;
+    gap: 0.15rem 0.65rem;
+  }
+  .catalogue-table-handbooks tbody tr > td[data-label]::before {
+    content: attr(data-label);
+    color: var(--table-head-ink);
+    font-family: var(--font-ui);
+    font-size: 0.78rem;
+    font-weight: 600;
+    font-style: normal;
+    letter-spacing: 0.02em;
+  }
+  .catalogue-table-handbooks tbody tr > td:last-child {
+    grid-column: 1;
+    grid-row: auto;
+    padding-top: 0.4rem;
   }
   .catalogue-propers-cycle tr { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .catalogue-propers tr > :nth-last-child(2) { grid-column: 1; }
@@ -1154,6 +1337,12 @@ a.footnote-backref { text-decoration: none; }
      in a worked example — otherwise widens the document and sets every line of
      prose scrolling sideways. */
   body { overflow-wrap: break-word; }
+}
+
+@media (max-width: 24rem) {
+  .catalogue-table-handbooks tbody tr > td[data-label] {
+    grid-template-columns: minmax(0, 1fr);
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {

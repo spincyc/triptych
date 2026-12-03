@@ -92,8 +92,27 @@
         if (current) {
           current.links.forEach(function (link) { link.removeAttribute('aria-current'); });
         }
+        let activeGroup = null;
         if (active) {
-          active.links.forEach(function (link) { link.setAttribute('aria-current', 'location'); });
+          active.links.forEach(function (link) {
+            link.setAttribute('aria-current', 'location');
+            if (!activeGroup) {
+              activeGroup = link.closest('details.publication-reader__toc-group') ||
+                (link.parentElement && link.parentElement.querySelector(':scope > details.publication-reader__toc-group'));
+            }
+          });
+        }
+        if (toc) {
+          toc.querySelectorAll('details.publication-reader__toc-group[data-reader-auto-open]').forEach(function (group) {
+            if (group !== activeGroup) {
+              group.open = false;
+              group.removeAttribute('data-reader-auto-open');
+            }
+          });
+          if (activeGroup && !activeGroup.open) {
+            activeGroup.setAttribute('data-reader-auto-open', 'true');
+            activeGroup.open = true;
+          }
         }
         current = active;
       }
@@ -174,6 +193,11 @@
       });
       compact.addEventListener('change', resizeContents);
       contents.addEventListener('click', function (event) {
+        const groupSummary = event.target.closest && event.target.closest('details.publication-reader__toc-group > summary');
+        if (groupSummary && groupSummary.parentElement) {
+          groupSummary.parentElement.removeAttribute('data-reader-auto-open');
+          return;
+        }
         const link = event.target.closest && event.target.closest('a[href]');
         if (compact.matches && link && event.button === 0 && !event.metaKey &&
             !event.ctrlKey && !event.altKey && !event.shiftKey) contents.open = false;

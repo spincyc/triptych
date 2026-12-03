@@ -1,11 +1,11 @@
 # Artwork manifest: 1962 altar-server guides
 
-Original audit: 2026-07-27 (America/Chicago). Current replacement audit: 2026-11-05.
+Original audit: 2026-07-27 (America/Chicago). Current revision audit: 2026-12-01.
 
 The illustrations are project-created editorial teaching aids showing a
-generic ad-orientem Roman altar frontally from the nave. They do not establish
-a rubric, sanctuary arrangement, or ceremonial fact. TeX owns every role
-label, level marker, route, cue, and finish-state annotation.
+generic ad-orientem Roman altar from the nave or oblique rear-nave angles. They
+do not establish a rubric, sanctuary arrangement, or ceremonial fact. TeX owns
+every role label, level marker, route, cue, and finish-state annotation.
 
 Current policy reconciliation (2026-07-29): dated entries below may record
 that physical-use, intended-reader, independent ceremonial, priestly, or
@@ -14,7 +14,33 @@ Alpha admission gates. Only a concrete source, rights, safety,
 reproducibility, mechanical, or visual defect remains operative; nothing in
 this manifest implies external approval.
 
-## Current replacement set — 2026-11-05
+## Current addition and correction set — 2026-12-01
+
+Six new Low Mass plates (`ASG-ART-032` through `ASG-ART-037`) expand the
+sacristy entrance, *Adiutorium nostrum*, alternating Confiteor bows, foot-prayer
+versicles, and Final Blessing; five existing plates (`ASG-ART-020`, `021`,
+`027`, `028`, `030`) are replaced in place to fix the Gospel-opening formation
+(First alone with the priest facing him to his left; Second on the Epistle
+side), priest left-forearm maniple placement, inboard Offertory chalice on the
+corporal, and the Solemn Mass subdeacon's white amice and tunicle. Exact
+dimensions, bytes, normalized 8-bit grayscale SHA-256 hashes, and review bounds
+are recorded in [Artwork revision, 1 December 2026](artwork-revision-2026-12-01.md).
+
+| Logical ID | Selected file | Change on 2026-12-01 | Consumers |
+| --- | --- | --- | --- |
+| ASG-ART-020 | `shared/artwork/pencil/ASG-ART-020-lm-last-gospel-2026.png` | Replaced (removed right-arm maniple) | Low Mass child and trainer |
+| ASG-ART-021 | `shared/artwork/pencil/ASG-ART-021-lm-recession-2026.png` | Replaced (removed right-arm maniple; tags match entrance order) | Low Mass child and trainer |
+| ASG-ART-027 | `shared/artwork/pencil/ASG-ART-027-lm-gospel-opening-2026.png` | Replaced (First alone facing priest to left; Second on Epistle side) | Low Mass child and trainer |
+| ASG-ART-028 | `shared/artwork/pencil/ASG-ART-028-lm-offertory-formation-2026.png` | Replaced (left-arm maniple; chalice inboard on corporal) | Low Mass child and trainer |
+| ASG-ART-030 | `shared/artwork/pencil/ASG-ART-030-so-subdeacon-ablutions-2026.png` | Replaced (subdeacon in white amice, tunicle, and left-arm maniple) | Solemn Mass |
+| ASG-ART-032 | `shared/artwork/pencil/ASG-ART-032-lm-entrance-2026.png` | Added (sacristy entrance right-to-left: Second, First, Priest) | Low Mass child and trainer |
+| ASG-ART-033 | `shared/artwork/pencil/ASG-ART-033-lm-adiutorium-2026.png` | Added (*Adiutorium nostrum* upright Sign of the Cross) | Low Mass child and trainer |
+| ASG-ART-034 | `shared/artwork/pencil/ASG-ART-034-lm-priest-confiteor-2026.png` | Added (priest deeply bowed; servers kneeling upright) | Low Mass child and trainer |
+| ASG-ART-035 | `shared/artwork/pencil/ASG-ART-035-lm-server-confiteor-2026.png` | Added (priest upright; servers deeply bowed striking breast) | Low Mass child and trainer |
+| ASG-ART-036 | `shared/artwork/pencil/ASG-ART-036-lm-foot-versicles-2026.png` | Added (priest and servers moderately bowed together) | Low Mass child and trainer |
+| ASG-ART-037 | `shared/artwork/pencil/ASG-ART-037-lm-blessing-2026.png` | Added (Final Blessing with kneeling servers signing) | Low Mass child and trainer |
+
+## Prior replacement set — 2026-11-05
 
 The following nineteen files supersede the earlier image states for these logical
 IDs. Earlier image files listed here have no current consumers. The corresponding

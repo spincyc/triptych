@@ -359,10 +359,17 @@ class DayReaderIntegrationTests(unittest.TestCase):
         self.assertNotIn("runtime.bibles[0]", source)
         self.assertNotIn("navigate({ ordinary: '1'", source)
         for token in (
-            "function translationWitnessState", "validateExplicitTranslationWitness",
-            "dataset.translationWitness", "translation-witness-result",
+            "function translationWitnessState",
+            "validateExplicitTranslationWitness",
+            "TriptychSourceChoiceControls.renderTranslationWitnessChoice",
         ):
             self.assertIn(token, source)
+        controls_source = text(DATE_CONTROLS_JS)
+        for token in (
+            "dataset.translationWitness",
+            "translation-witness-result",
+        ):
+            self.assertIn(token, controls_source)
 
     def test_authorized_day_and_proper_form_choices_have_one_accessible_control(self) -> None:
         source = text(DAY_JS)

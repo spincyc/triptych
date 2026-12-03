@@ -169,6 +169,9 @@ a:hover { text-decoration-thickness: 2px; }
 .prose-line {
   margin: 0 0 0.9rem;
   max-width: var(--measure);
+  font-family: var(--serif);
+  font-size: 1.02rem;
+  line-height: 1.62;
   color: var(--ink-soft);
 }
 
@@ -179,13 +182,16 @@ a:hover { text-decoration-thickness: 2px; }
   padding: 0.15rem 0 0.15rem 1rem;
   max-width: var(--measure);
   border-left: 3px solid var(--section-pale);
+  font-family: var(--serif);
+  font-size: 1.02rem;
+  line-height: 1.62;
   color: var(--ink-soft);
 }
 
 .period-summary.prose-line,
 .period-summary.prose-aside {
   color: var(--ink);
-  font-size: 1.02rem;
+  font-size: 1.05rem;
 }
 
 /* ---- Orientation ---- */

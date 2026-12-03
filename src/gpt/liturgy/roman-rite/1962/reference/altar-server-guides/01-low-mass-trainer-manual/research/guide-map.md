@@ -14,26 +14,28 @@
 
 ## Page-matching contract
 
-The trainer manual has the same twenty-eight-page physical sequence as the
-child field guide. Page 1 is an edition-specific cover; pages 2--28 preserve
-the same lesson order, action identity, diagrams, and explicit page boundaries.
-Both main lanes render the same source words. Adult meanings, source notes,
-and correction detail appear only in the trainer rail, not as additions to
-the mirrored main lane.
+The trainer manual has the same thirty-page physical sequence as the child
+field guide. Page 1 is an edition-specific cover; pages 2--30 preserve the same
+lesson order, action identity, diagrams, and explicit page boundaries. Both
+main lanes render the same source words. Adult meanings, source notes, and
+correction detail appear only in the trainer rail, not as additions to the
+mirrored main lane.
 
 Instructional pages print `MATCHES CHILD PAGE n` in the left rail. The trainer
 uses fixed type sizes and a narrower main lane, with the same lesson on each
-physical page. Page 2 teaches vesting and gestures; page 3 is arrival; pages
-4--8 teach the initial prayers; page 9 contains the complete final-foot-prayer
-lesson. The explicit page-9 break keeps its heading, rail, and answers together.
+physical page. Page 2 teaches vesting and gestures; page 3 is sacristy entrance
+and arrival; pages 4--10 teach the initial prayers, *Adiutorium*, alternating
+Confiteor postures, and absolution; page 11 contains the complete
+final-foot-prayer lesson.
 
-Pages 10--13 cover normal places, Kyrie, Collect, Epistle, Missal transfer,
-Gospel, sermon, and Creed. Pages 14--16 cover cruets, Lavabo, *Orate, fratres*,
-and Preface; pages 17--18 cover bell and elevation service. Pages 19--22 cover
-post-Canon responses, Communion, ablutions, and veil/Missal exchange. Pages
-23--25 cover Postcommunion, dismissal, blessing, Last Gospel, and recession.
-Page 26 mirrors the local-route fields; page 27 mirrors the rehearsal checklist;
-page 28 carries terminal scope, sources, metadata, rights, and the trainer's
+Pages 12--15 cover normal places, Kyrie, Collect, Epistle, Missal transfer,
+Gospel (with only First beside the priest at the Gospel opening), sermon, and
+Creed. Pages 16--18 cover cruets, Lavabo, *Orate, fratres*, and Preface; pages
+19--20 cover bell and elevation service. Pages 21--24 cover post-Canon
+responses, Communion, ablutions, and veil/Missal exchange. Pages 25--27 cover
+Postcommunion, dismissal, Final Blessing, Last Gospel, and recession. Page 28
+mirrors the local-route fields; page 29 mirrors the rehearsal checklist; page
+30 carries terminal scope, sources, metadata, rights, and the trainer's
 flash-card instructions. The child guide map owns the full page-by-page order.
 
 ## Trainer responsibilities
@@ -41,10 +43,11 @@ flash-card instructions. The child guide map owns the full page-by-page order.
 Before a whole-Mass rehearsal, the trainer fixes the actual doorway, normal
 places, centre reverence, credence, Communion route, and conditional branches.
 The entrance and recession use the direct sacristy-doorway-to-foot route,
-single file with First leading and Second following; the pair forms side by
-side only after arriving at the foot. This Low-Mass model does not route the
-servers through the nave. The local doorway, turn, stopping point, and
-reverence remain trainer-completed fields.
+single file with Second leading, First following, and the priest last carrying
+the covered chalice; the pair forms side by side only after arriving at the
+foot. This Low-Mass model does not route the servers through the nave. The
+local doorway, turn, stopping point, and reverence remain trainer-completed
+fields.
 The first rehearsal is empty-handed. Cold objects follow only when the traffic
 is stable. Live fire, sacred vessels, the Communion plate, and unfamiliar
 steps remain under responsible adult supervision.
@@ -71,12 +74,12 @@ server transfers the chalice. The Missal's Epistle--Gospel--Epistle movement, th
 sanctuary, core branches, mandatory no-second-Confiteor correction, diagram
 policy, and exclusions are identical to the child guide map.
 
-The trainer renders the same pencil asset set and semantic TeX overlays as the
-page-matched child route, including the versioned model-correction plates
-`ASG-ART-027`--`029` and `ASG-ART-031`; superseded Low-Mass plates
-`ASG-ART-012`, `013`, `017`, `018`, and `019` no longer render here. The series artwork manifest
-owns each asset's provenance, normalized identity, rights, consumers, and
-review state.
+The trainer renders the same twenty-plate pencil asset set and semantic TeX
+overlays as the page-matched child route, including `ASG-ART-027`--`029`,
+`031`, and the 2026-12-01 additions `ASG-ART-032`--`037`; superseded Low-Mass
+plates `ASG-ART-012`, `013`, `017`, `018`, and `019` no longer render here.
+The series artwork manifest owns each asset's provenance, normalized identity,
+rights, consumers, and review state.
 
 Series-wide source, response, pronunciation, presentation, ceremonial,
 flash-card, rights, and production records are owned by the non-publishable
@@ -108,9 +111,10 @@ ecclesiastical approval.
 
 ## Current reconstruction and print map
 
-The current twenty-eight-page source supersedes the historical page counts
-above. The shared preparation lesson, explicit final-foot-prayer page, and
-reviewed `2026` scene replacements are common to both editions. The main-lane
-wording remains shared; figure sizes differ to fit each lane. Historical
-reviews do not attest the current output bytes. Exact final print receipts
-and page-review results belong to the series production record.
+The current thirty-page source (2026-12-01) supersedes the earlier
+twenty-eight-page map, adding the six new entrance/foot-prayer/blessing plates
+(`ASG-ART-032`--`037`) and revised Gospel-opening/vestment plates (`020`,
+`021`, `027`, `028`). The main-lane wording remains shared; figure sizes differ
+to fit each lane. Historical reviews do not attest the current output bytes.
+Exact final print receipts and page-review results belong to the series
+production record.

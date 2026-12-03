@@ -11,25 +11,24 @@ The Mass commonly called the *Novus Ordo*, studied in the 2008 Latin Roman Missa
 
 ## Core and Reference Works
 
-| Publication | ChatGPT | Claude | Books and territory |
-| --- | --- | --- | --- |
-| **The Order of Mass: A Mystagogy of the Postconciliar Roman Rite** | [PDF](../pdf/gpt/liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/ordinary/00-order-of-mass.pdf) · [Read](../web/gpt/liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/ordinary/00-order-of-mass.html) | [PDF](../pdf/claude/liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/ordinary/00-order-of-mass.pdf) · [Read](../web/claude/liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/ordinary/00-order-of-mass.html) | Complete Order from the 2008 Latin third typical edition and the 2011 U.S. English edition. |
-| **The Postconciliar Roman Liturgical Calendar** | [PDF](../pdf/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/reference/liturgical-calendar.pdf) · [Read](../web/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/reference/liturgical-calendar.html) | [PDF](../pdf/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/reference/liturgical-calendar.pdf) · [Read](../web/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/reference/liturgical-calendar.html) | Recurring universal and U.S. calendar for the third typical edition; current through 17 July 2026. |
+| Publication | ChatGPT | Claude | Gemini | Focus |
+| --- | --- | --- | --- | --- |
+| **The Order of Mass** | [PDF](../pdf/gpt/liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/ordinary/00-order-of-mass.pdf) · [Read](../web/gpt/liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/ordinary/00-order-of-mass.html) | [PDF](../pdf/claude/liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/ordinary/00-order-of-mass.pdf) · [Read](../web/claude/liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/ordinary/00-order-of-mass.html) | — | Complete Order from the 2008 Latin third typical edition and the 2011 U.S. English edition. |
+| **The Postconciliar Roman Liturgical Calendar** | [PDF](../pdf/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/reference/liturgical-calendar.pdf) · [Read](../web/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/reference/liturgical-calendar.html) | [PDF](../pdf/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/reference/liturgical-calendar.pdf) · [Read](../web/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/reference/liturgical-calendar.html) | — | Recurring universal and U.S. calendar for the third typical edition; current through 17 July 2026. |
 
 ## Seasonal Handbooks
 
 | Season and opening | ChatGPT | Claude | Gemini | Focus |
 | --- | --- | --- | --- | --- |
-| **Advent**<br>Evening Prayer I of the First Sunday of Advent | [Advent: Come, Lord Jesus](../web/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/advent.html) | Planned | [The Watch of the Coming Lord: A Handbook for Advent in the Postconciliar Roman Rite](../web/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/advent.html) · [PDF](../pdf/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/advent.pdf) | Christ’s return and the approach of the Nativity. |
+| **Advent**<br>Evening Prayer I of the First Sunday of Advent | [Advent: Come, Lord Jesus](../web/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/advent.html) | Planned | [The Watch of the Coming Lord: A Handbook for Advent in the Postconciliar Roman Rite](../web/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/advent.html) | Christ’s return and the approach of the Nativity. |
 | **Christmas Time**<br>Evening Prayer I of the Nativity | Planned | Planned | Planned | The Nativity, Epiphany and Baptism of the Lord. |
 | **Ordinary Time**<br>After the Baptism of the Lord and again on the Monday after Pentecost | Planned | Planned | Planned | The Sunday Gospels before Lent and after Easter Time. |
 | **Lent**<br>Ash Wednesday | Planned | Planned | Planned | Conversion, baptism and preparation for Easter. |
 | **Sacred Paschal Triduum**<br>Evening Mass of the Lord’s Supper | Planned | Planned | Planned | Holy Thursday through Evening Prayer on Easter Sunday. |
 | **Easter Time**<br>Easter Sunday of the Resurrection | Planned | Planned | Planned | The fifty days from the Resurrection through Pentecost. |
 
-[The liturgical year in the United States](https://www.usccb.org/prayer-worship/liturgical-year)
+Season boundaries follow [The liturgical year in the United States](https://www.usccb.org/prayer-worship/liturgical-year).
 
-<a id="sanctuary-pictorial-dictionaries"></a>
 ## Sanctuary Pictorial Dictionaries
 
 [Browse pictures and definitions](postconciliar-sanctuary-picture-dictionary.html)
@@ -77,6 +76,8 @@ Each Sunday occupies one row across the three-year Lectionary cycle; available e
 <!-- triptych-publication-id: liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s55-twenty-ninth-sunday-in-ordinary-time-year-a -->
 
 <!-- triptych-publication-id: liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s58-thirty-second-sunday-in-ordinary-time-year-a -->
+
+*Advent handbook* · [ChatGPT](../web/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/advent.html) · [Gemini](../web/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/advent.html) <!-- triptych-publication-reference: liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/advent --> <!-- triptych-publication-reference: gemini:liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/advent -->
 
 | Sunday | ChatGPT | Claude | Gemini |
 | --- | --- | --- | --- |

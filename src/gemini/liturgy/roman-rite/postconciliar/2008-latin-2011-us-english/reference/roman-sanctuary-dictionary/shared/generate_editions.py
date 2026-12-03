@@ -408,6 +408,16 @@ def render_plate_block(plate: dict, art: dict, hero: bool = False) -> str:
         f"{tex_escape(plate['web_alt_description'])}",
         "",
         f"\\textbf{{On this plate:}} {tex_escape(plate['position_key'])}",
+        *(
+            [
+                "",
+                "\\textbf{Illustrated plates:} View all ten monochrome graphite plates in the interactive "
+                "\\href{../../../../../../../../library/postconciliar-sanctuary-picture-dictionary.html}"
+                "{Postconciliar Sanctuary Picture Dictionary} or in the print edition.",
+            ]
+            if hero
+            else []
+        ),
         "\\fi",
         "",
     ]
@@ -508,10 +518,18 @@ def render_object_entry(obj: dict, objects: dict[str, dict], edition: str, editi
     else:
         head_line = f"\\PCDEntryHeadPlain{{{eng}}}{{{disp}}}{{{nkey}}}"
 
-    lines = [
-        f"\\label{{{obj['id']}}}",
-        head_line,
-    ]
+    if obj["id"] == "pc-obj-credence-table":
+        # Detach from the preceding \subsection heading so Pandoc does not
+        # bind the Credence Table entry ID onto the Plate I heading.
+        lines = [
+            "",
+            f"{head_line}\\label{{{obj['id']}}}",
+        ]
+    else:
+        lines = [
+            f"\\label{{{obj['id']}}}",
+            head_line,
+        ]
     if alt_parts:
         alt_joined = "; ".join(alt_parts)
         lines.append(f"\\PCDField{{Also called}}{{{alt_joined}}}")
@@ -1222,7 +1240,7 @@ def build_all_outputs(plates_cfg: dict, art_manifest: dict, objects: dict[str, d
         "\\subsection{Credence Table and Altar Candles (Plate I)}",
         *[render_object_entry(o, objects, "sacristan", sac_ids) for o in objs_by_ids(plate1_ids, "sacristan")],
         "\\clearpage",
-        "\\subsection{Principal Sanctuary Furnishings}",
+        "\\section{Principal Sanctuary Furnishings}",
         render_plate_block(plates_by_id["pc-plt-02-furnishings"], art_by_id["pc-art-02-altar-ambo-chair"]),
         *[render_object_entry(o, objects, "sacristan", sac_ids) for o in objs_by_ids(plate2_ids, "sacristan")],
     ])
@@ -1302,7 +1320,7 @@ def build_all_outputs(plates_cfg: dict, art_manifest: dict, objects: dict[str, d
         "\\subsection{Credence Table and Altar Candles (Plate I)}",
         *[render_object_entry(o, objects, "general-reader", gen_ids) for o in objs_by_ids(plate1_ids, "general_reader")],
         "\\clearpage",
-        "\\subsection{Principal Sanctuary Furnishings}",
+        "\\section{Principal Sanctuary Furnishings}",
         render_plate_block(plates_by_id["pc-plt-02-furnishings"], art_by_id["pc-art-02-altar-ambo-chair"]),
         *[render_object_entry(o, objects, "general-reader", gen_ids) for o in objs_by_ids(plate2_ids, "general_reader")],
     ])

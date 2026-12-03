@@ -55,8 +55,10 @@
 
 .work-title {
   margin: 0 0 0.2rem;
-  font-size: 1.02rem;
-  line-height: 1.25;
+  font-family: var(--serif);
+  font-size: 1.08rem;
+  font-weight: 600;
+  line-height: 1.28;
   color: var(--section-ink);
 }
 
@@ -68,8 +70,9 @@
 
 .work-kind {
   margin: 0 0 0.4rem;
-  font-size: 0.76rem;
-  font-variant: small-caps;
+  font-size: 0.72rem;
+  font-weight: 600;
+  text-transform: uppercase;
   letter-spacing: 0.06em;
   opacity: 0.8;
 }
@@ -127,9 +130,10 @@
 .edition-withheld {
   flex: 0 0 auto;
   font-size: 0.72rem;
-  font-variant: small-caps;
+  font-weight: 600;
+  text-transform: uppercase;
   letter-spacing: 0.05em;
-  opacity: 0.72;
+  opacity: 0.78;
 }
 
 /* --- The reader --------------------------------------------------------- */
@@ -162,6 +166,8 @@
 
 .reader-title {
   margin: 0 0 0.15rem;
+  font-family: var(--serif);
+  font-weight: 600;
   color: var(--section-ink);
 }
 
@@ -177,8 +183,9 @@
 
 .reader-facts {
   margin: 0 0 0.25rem;
-  font-size: 0.8rem;
-  font-variant: small-caps;
+  font-size: 0.74rem;
+  font-weight: 600;
+  text-transform: uppercase;
   letter-spacing: 0.05em;
   opacity: 0.85;
 }
@@ -202,8 +209,9 @@
 
 .source-history-title {
   margin: 0 0 0.35rem;
-  font-size: 0.78rem;
-  font-variant: small-caps;
+  font-size: 0.74rem;
+  font-weight: 600;
+  text-transform: uppercase;
   letter-spacing: 0.06em;
   color: var(--section-ink);
 }
@@ -266,10 +274,11 @@
 .passage-count {
   flex: 1 0 100%;
   margin: 0;
-  font-size: 0.75rem;
-  font-variant: small-caps;
+  font-size: 0.72rem;
+  font-weight: 600;
+  text-transform: uppercase;
   letter-spacing: 0.06em;
-  opacity: 0.75;
+  opacity: 0.78;
 }
 
 /* --- One passage -------------------------------------------------------- */
@@ -293,9 +302,10 @@
    and never summarised into a single word. */
 .passage-states {
   font-size: 0.72rem;
-  font-variant: small-caps;
+  font-weight: 600;
+  text-transform: uppercase;
   letter-spacing: 0.06em;
-  opacity: 0.75;
+  opacity: 0.78;
 }
 
 .passage-context {
@@ -344,7 +354,8 @@
 }
 
 .source-facts {
-  font-variant: small-caps;
+  font-size: 0.72rem;
+  text-transform: uppercase;
   letter-spacing: 0.05em;
   font-weight: 600;
 }
@@ -371,7 +382,9 @@
 
 .apparatus summary {
   cursor: pointer;
-  font-variant: small-caps;
+  font-size: 0.74rem;
+  font-weight: 600;
+  text-transform: uppercase;
   letter-spacing: 0.06em;
   color: var(--section-ink);
 }
@@ -397,7 +410,8 @@
 .artifact-type,
 .artifact-rights,
 .artifact-relationship {
-  font-variant: small-caps;
+  font-size: 0.72rem;
+  text-transform: uppercase;
   letter-spacing: 0.05em;
   font-weight: 600;
 }

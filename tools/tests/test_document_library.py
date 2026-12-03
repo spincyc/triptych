@@ -204,11 +204,51 @@ class TrackedCatalogueTests(unittest.TestCase):
 
     def test_every_offered_choice_selects_something(self) -> None:
         """A control that offers an empty answer is a control that lies."""
-        for kind in ("providers", "models", "sections"):
+        for kind in ("providers", "models", "sections", "categories"):
             self.assertTrue(self.catalogue[kind], kind)
             for row in self.catalogue[kind]:
                 with self.subTest(kind=kind, id=row["id"]):
                     self.assertGreater(row.get("documents", row.get("works", 0)), 0)
+
+    def test_liturgy_works_expose_categories_and_shelf_anchors(self) -> None:
+        by_leaf = {work["leaf"]: work for work in self.catalogue["works"]}
+        expected = {
+            "liturgy/roman-rite/1962/seasons/advent": (
+                "seasonal-handbook-1962", "seasonal-handbook", "Seasonal handbook",
+                "library/traditional-latin-mass.html#seasonal-handbooks",
+            ),
+            "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/advent": (
+                "seasonal-handbook-postconciliar", "seasonal-handbook", "Seasonal handbook",
+                "library/novus-ordo-liturgy.html#seasonal-handbooks",
+            ),
+            "liturgy/roman-rite/1962/ordinary/00-ordinary-of-the-mass": (
+                "mass-ordinary", "core-and-reference", "Core & reference",
+                "library/traditional-latin-mass.html#core-and-reference-works",
+            ),
+            "liturgy/roman-rite/1962/reference/altar-server-guides/01-low-mass": (
+                "server-low-mass", "altar-server-guide", "Altar server guide",
+                "library/traditional-latin-mass.html#altar-server-guides",
+            ),
+            "liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/roman-sanctuary-dictionary/comprehensive": (
+                "pictorial-dictionary-postconciliar", "sanctuary-dictionary", "Sanctuary dictionary",
+                "library/novus-ordo-liturgy.html#sanctuary-pictorial-dictionaries",
+            ),
+            "liturgy/roman-rite/1962/propers/temporal/01-first-sunday-of-advent": (
+                "proper-1962", "mass-propers", "Mass propers",
+                "library/traditional-latin-mass.html#sunday-propers-calendar",
+            ),
+            "liturgy/roman-rite/1962/propers/ritual/m01-nuptial-mass": (
+                "proper-1962", "mass-propers", "Mass propers",
+                "library/traditional-latin-mass.html#other-masses",
+            ),
+        }
+        for leaf, (kind, category_id, category, catalog_page) in expected.items():
+            with self.subTest(leaf=leaf):
+                work = by_leaf[leaf]
+                self.assertEqual(work["kind"], kind)
+                self.assertEqual(work["category_id"], category_id)
+                self.assertEqual(work["category"], category)
+                self.assertEqual(work["catalog_page"], catalog_page)
 
     def test_the_catalogue_carries_its_own_caution(self) -> None:
         """A consumer that has the file has the warning that belongs with it."""
@@ -248,6 +288,35 @@ class BrowserModelTests(unittest.TestCase):
         problems, _, _ = tool.replay_browser_model(built)
         self.assertTrue(problems)
         self.assertIn("documents", problems[0])
+
+    def test_browser_model_filters_by_category_and_searches_category_text(self) -> None:
+        script = (
+            "const fs = require('fs');"
+            "const holder = { exports: {} };"
+            "new Function('module', 'exports', fs.readFileSync(process.argv[1], 'utf8'))(holder, holder.exports);"
+            "const M = holder.exports;"
+            "const cat = JSON.parse(fs.readFileSync(process.argv[2], 'utf8'));"
+            "const byKind = M.narrow(cat.works, { section: 'liturgy', kind: 'seasonal-handbook' });"
+            "const byFind = M.narrow(cat.works, { section: 'liturgy', find: 'seasonal handbook' });"
+            "process.stdout.write(JSON.stringify({"
+            "  byKind: byKind.map(r => r.work.leaf).sort(),"
+            "  byFind: byFind.map(r => r.work.leaf).sort()"
+            "}));"
+        )
+        result = subprocess.run(
+            ["node", "-e", script, str(MODEL), str(_generated_catalogue())],
+            capture_output=True, text=True, check=False,
+        )
+        self.assertEqual(result.returncode, 0, result.stderr)
+        payload = json.loads(result.stdout)
+        self.assertGreaterEqual(len(payload["byKind"]), 3)
+        self.assertIn("liturgy/roman-rite/1962/seasons/advent", payload["byKind"])
+        self.assertIn("liturgy/roman-rite/1962/seasons/christmas", payload["byKind"])
+        self.assertIn(
+            "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/advent",
+            payload["byKind"],
+        )
+        self.assertEqual(payload["byKind"], payload["byFind"])
 
 
 

@@ -292,6 +292,91 @@ BROWSER_MODEL = Path("src/web/browser/texts/catalogue-model.js")
 # spelling of an edition the repository already calls something.
 PROVIDER_LABELS = {"claude": "Claude", "gemini": "Gemini", "gpt": "GPT"}
 
+# Reader-facing work categories derived deterministically from each leaf's
+# declared schema kind, plus catalog shelf anchors for liturgical works so
+# "in the catalogue" opens directly on the work's table.
+CATEGORY_BY_KIND: dict[str, tuple[str, str]] = {
+    "seasonal-handbook-1962": ("seasonal-handbook", "Seasonal handbook"),
+    "seasonal-handbook-postconciliar": ("seasonal-handbook", "Seasonal handbook"),
+    "mass-ordinary": ("core-and-reference", "Core & reference"),
+    "assembly-reference": ("core-and-reference", "Core & reference"),
+    "calendar-reference": ("core-and-reference", "Core & reference"),
+    "server-low-mass": ("altar-server-guide", "Altar server guide"),
+    "server-trainer": ("altar-server-guide", "Altar server guide"),
+    "server-sung": ("altar-server-guide", "Altar server guide"),
+    "server-cards": ("altar-server-guide", "Altar server guide"),
+    "pictorial-dictionary": ("sanctuary-dictionary", "Sanctuary dictionary"),
+    "pictorial-dictionary-postconciliar": ("sanctuary-dictionary", "Sanctuary dictionary"),
+    "proper-1962": ("mass-propers", "Mass propers"),
+    "proper-postconciliar": ("mass-propers", "Mass propers"),
+    "mass-comparison": ("comparative-liturgy", "Comparative liturgy"),
+    "article-faith": ("article", "Article"),
+    "article-scripture": ("article", "Article"),
+    "article-canon-law": ("article", "Article"),
+    "biography": ("biography", "Biography"),
+    "curriculum-guide": ("curriculum", "Curriculum"),
+    "curriculum-reference": ("curriculum", "Curriculum"),
+    "curriculum-memory": ("curriculum", "Curriculum"),
+    "curriculum-packet": ("curriculum", "Curriculum"),
+    "curriculum-poetry": ("curriculum", "Curriculum"),
+    "curriculum-assessment": ("curriculum", "Curriculum"),
+    "history-account": ("historical-account", "Historical account"),
+    "history-parish": ("historical-account", "Historical account"),
+    "history-translation": ("historical-account", "Historical account"),
+    "marian-apparition": ("mariology", "Mariology"),
+    "marian-authority": ("mariology", "Mariology"),
+    "marian-dogma": ("mariology", "Mariology"),
+    "marian-monograph": ("mariology", "Mariology"),
+    "marian-prayer": ("mariology", "Mariology"),
+    "marian-rosary": ("mariology", "Mariology"),
+    "novena": ("devotion-and-prayer", "Devotion & prayer"),
+    "novena-companion": ("devotion-and-prayer", "Devotion & prayer"),
+    "angelology": ("theological-reference", "Theological reference"),
+    "heresies": ("theological-reference", "Theological reference"),
+    "sacraments": ("theological-reference", "Theological reference"),
+    "sacraments-summary": ("theological-reference", "Theological reference"),
+    "virtues": ("theological-reference", "Theological reference"),
+}
+
+LITURGY_RITE_CATALOGS = frozenset({
+    "library/traditional-latin-mass.md",
+    "library/novus-ordo-liturgy.md",
+})
+
+
+def work_category(kind: str | None) -> tuple[str, str]:
+    """Return a stable (id, human label) pair derived from the document's kind."""
+    if not kind:
+        return ("other", "Other")
+    mapped = CATEGORY_BY_KIND.get(kind)
+    if mapped is not None:
+        return mapped
+    return (kind, kind.replace("-", " ").capitalize())
+
+
+def catalog_page_href(catalog: str | None, kind: str | None, leaf: str) -> str | None:
+    """Return the rendered catalog route, anchored to the work's shelf table for rites."""
+    if not (catalog and catalog.endswith(".md")):
+        return None
+    base = catalog[: -len(".md")] + ".html"
+    if catalog not in LITURGY_RITE_CATALOGS:
+        return base
+    if kind in {"seasonal-handbook-1962", "seasonal-handbook-postconciliar"}:
+        return base + "#seasonal-handbooks"
+    if kind in {"mass-ordinary", "assembly-reference", "calendar-reference"}:
+        return base + "#core-and-reference-works"
+    if kind in {"server-low-mass", "server-trainer", "server-sung", "server-cards"}:
+        return base + "#altar-server-guides"
+    if kind in {"pictorial-dictionary", "pictorial-dictionary-postconciliar"}:
+        return base + "#sanctuary-pictorial-dictionaries"
+    if kind == "proper-1962":
+        if "/propers/ritual/" in leaf:
+            return base + "#other-masses"
+        return base + "#sunday-propers-calendar"
+    if kind == "proper-postconciliar":
+        return base + "#sunday-propers-calendar"
+    return base
+
 # What the catalogue is, printed inside the catalogue, so that a consumer that
 # has the file has the caution that belongs with it.
 ADVISORY = (
@@ -515,7 +600,7 @@ const works = catalogue.works || [];
 
 function count(state) {
   return model.tally(model.narrow(works, Object.assign(
-    { author: '', edition: '', section: '', reading: '', sort: 'section', find: '' },
+    { author: '', edition: '', section: '', kind: '', reading: '', sort: 'section', find: '' },
     state
   )));
 }
@@ -525,6 +610,7 @@ const answer = {
   providers: {},
   models: {},
   sections: {},
+  categories: {},
   orders: {}
 };
 for (const provider of catalogue.providers || []) {
@@ -536,10 +622,13 @@ for (const one of catalogue.models || []) {
 for (const section of catalogue.sections || []) {
   answer.sections[section.id] = count({ section: section.id }).works;
 }
+for (const category of catalogue.categories || []) {
+  answer.categories[category.id] = count({ kind: category.id }).works;
+}
 // Every ordering must be a permutation of the same set: a sort that dropped or
 // duplicated a work would show a different corpus depending on the control.
 const everything = model.narrow(works, {
-  author: '', edition: '', section: '', reading: '', sort: 'section', find: ''
+  author: '', edition: '', section: '', kind: '', reading: '', sort: 'section', find: ''
 });
 for (const sort of ['section', 'title', 'revised', 'pages']) {
   const ordered = model.order(everything.slice(), sort);
@@ -662,6 +751,7 @@ def replay_browser_model(built: dict) -> tuple[list[str], str, dict]:
         ("providers", "documents", built["providers"]),
         ("models", "documents", built["models"]),
         ("sections", "works", built["sections"]),
+        ("categories", "works", built.get("categories", ())),
     ):
         for row in rows:
             selected_count = answer[kind].get(row["id"])
@@ -955,20 +1045,21 @@ def catalogue(rows: tuple[Document, ...], by_key: dict[tuple[str, str], Document
     works: dict[str, dict] = {}
     for document in rows:
         catalog = work_catalog(tuple(editions_of[document.leaf]))
+        category_id, category_label = work_category(document.kind)
         work = works.setdefault(
             document.leaf,
             {
                 "leaf": document.leaf,
                 "section": document.section,
+                "kind": document.kind,
+                "category_id": category_id,
+                "category": category_label,
                 "catalog": catalog,
-                # The site path of the collection page that carries this work.
+                # The site path of the collection page that carries this work,
+                # anchored to its liturgical shelf table where applicable.
                 # Computed here so the page does not have to know how a
                 # repository markdown path becomes a rendered one.
-                "catalog_page": (
-                    catalog[: -len(".md")] + ".html"
-                    if catalog and catalog.endswith(".md")
-                    else None
-                ),
+                "catalog_page": catalog_page_href(catalog, document.kind, document.leaf),
                 "editions": [],
             },
         )
@@ -984,8 +1075,11 @@ def catalogue(rows: tuple[Document, ...], by_key: dict[tuple[str, str], Document
             for model in edition["models"]:
                 models[model] = models.get(model, 0) + 1
     sections: dict[str, int] = {}
+    categories: dict[tuple[str, str], int] = {}
     for work in ordered:
         sections[work["section"]] = sections.get(work["section"], 0) + 1
+        cat_key = (work["category_id"], work["category"])
+        categories[cat_key] = categories.get(cat_key, 0) + 1
     providers: dict[str, int] = {}
     for work in ordered:
         for edition in work["editions"]:
@@ -1037,6 +1131,12 @@ def catalogue(rows: tuple[Document, ...], by_key: dict[tuple[str, str], Document
         ],
         "sections": [
             {"id": name, "works": count} for name, count in sorted(sections.items())
+        ],
+        "categories": [
+            {"id": cid, "label": label, "works": count}
+            for (cid, label), count in sorted(
+                categories.items(), key=lambda row: (row[0][1].lower(), row[0][0])
+            )
         ],
         "works": ordered,
     }

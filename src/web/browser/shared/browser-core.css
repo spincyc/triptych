@@ -95,11 +95,12 @@
   --section-row: #efece6;
   --section-line: #cdc6b8;
 
-  /* Biblical text keeps the same grotesque beside commentary on every instrument. */
-  --scripture: "Helvetica Neue", Helvetica, Arial, "Liberation Sans",
-    "Nimbus Sans", "Segoe UI", Roboto, sans-serif;
-  --font-response: "Noto Sans Symbols 2", "Segoe UI Symbol", "Apple Symbols",
-    "DejaVu Sans", var(--serif);
+  /* Biblical text shares the site's editorial serif beside commentary and
+     liturgical prose; superscript sans verse numbers preserve the apparatus
+     distinction without introducing a mismatched grotesque face. */
+  --scripture: var(--serif);
+  --font-response: "Triptych Marks", "Noto Sans Symbols 2", "Segoe UI Symbol",
+    "Apple Symbols", "DejaVu Sans", var(--serif);
   --measure: 65ch;
 }
 
@@ -253,6 +254,7 @@ body:not(:has(> .site-header)) .skip-link:focus { left: 0; }
   font-size: clamp(1.55rem, 4vw, 2.4rem);
   font-weight: 400;
   font-variant-caps: small-caps;
+  font-feature-settings: "smcp" 1;
   letter-spacing: 0.025em;
 }
 
@@ -276,6 +278,9 @@ body:not(:has(> .site-header)) .skip-link:focus { left: 0; }
 .lede {
   margin: 0;
   max-width: var(--measure);
+  font-family: var(--serif);
+  font-size: 1.04rem;
+  line-height: 1.58;
   color: var(--ink-soft);
 }
 
@@ -345,7 +350,7 @@ body:not(:has(> .site-header)) .skip-link:focus { left: 0; }
 .field-legend {
   font-family: var(--sans);
   font-size: 0.8rem;
-  font-weight: 650;
+  font-weight: 600;
   letter-spacing: 0.02em;
   color: var(--section-ink);
 }
@@ -538,8 +543,8 @@ body:not(:has(> .site-header)) .skip-link:focus { left: 0; }
 .passage {
   margin: 0 0 0.75rem;
   font-family: var(--scripture);
-  font-size: 0.94rem;
-  line-height: 1.55;
+  font-size: 1.05rem;
+  line-height: 1.66;
   hyphens: auto;
 }
 
