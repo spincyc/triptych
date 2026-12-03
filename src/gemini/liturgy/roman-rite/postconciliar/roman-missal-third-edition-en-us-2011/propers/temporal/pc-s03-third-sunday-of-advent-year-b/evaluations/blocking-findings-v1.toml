@@ -1,0 +1,158 @@
+# Blocking findings standing against this publication, the
+# verdicts its evaluation lanes reached, and the observations
+# they recorded outside their own criteria. Written by tpt after
+# each evaluation of this leaf.
+#
+# One record, several stages. Every entry names the stage that
+# raised it, [[stages]] says what each stage last said, and an
+# evaluation replaces its own stage's entries and leaves every
+# other stage's alone -- so what the content evaluation found
+# still stands here after the synthesis evaluation has spoken. A
+# stage that looked and found nothing leaves an empty list
+# rather than no entry: "evaluated, nothing stands" and
+# "nobody has looked" are different facts, per stage.
+#
+# The keys directly below these comments describe the write that
+# last touched this file, and count every stage's entries
+# together. They are its summary line. What a given stage found
+# is in that stage's [[stages]] entry and in the entries naming
+# it -- reading the top-level stage as the record's one stage is
+# the mistake this schema exists to stop.
+#
+# It exists because a run's own results live under build/, which
+# is ignored, which `make clean` and `wt tidy` delete without
+# asking, and which nothing preserves between productions.
+#
+# Nothing reads this back into a run. Carrying findings from one
+# production into the next wants doing where the run's identity
+# can cover it -- a committed record, or this file's hash in the
+# run id and the acceptance audit -- and until then this is a
+# record for people.
+#
+# Escalations -- defects in artifacts no stage of the run may
+# write: guidance, the source library, the tools, the workflow --
+# are written here too, from the run's whole ledger, so that the
+# decision they ask of a maintainer outlives the run directory.
+#
+# Accepted findings are true defects a lane judged not worth a
+# repair round, with the reason it judged so. Advisories are
+# defects that did not merit blocking. Both are here because a
+# verdict that dies with the run is met again by the next cold
+# read as though nobody had ever weighed it, and weighed again --
+# which is how a document in good shape spends a whole iteration
+# budget. A later evaluation reads these before it raises.
+
+standing_findings_schema = 4
+record_type = "standing-blocking-findings"
+document = "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b"
+provider = "gemini"
+run_id = "47b456bf260fd153"
+workflow = "proper-study"
+workflow_version = 20
+stage = "homily-review"
+iteration = 2
+disposition = "PASS"
+standing = 0
+accepted_count = 1
+advisory_count = 1
+observation_count = 5
+
+[[stages]]
+stage = "homily-review"
+iteration = 2
+disposition = "PASS"
+run_id = "47b456bf260fd153"
+workflow = "proper-study"
+workflow_version = 20
+standing = 0
+accepted_count = 1
+advisory_count = 1
+observation_count = 0
+
+[[stages]]
+stage = "research-review"
+iteration = 6
+disposition = "PASS"
+run_id = "47b456bf260fd153"
+workflow = "proper-study"
+workflow_version = 20
+standing = 0
+accepted_count = 0
+advisory_count = 0
+observation_count = 0
+
+[[stages]]
+stage = "study-review"
+iteration = 4
+disposition = "PASS"
+run_id = "47b456bf260fd153"
+workflow = "proper-study"
+workflow_version = 20
+standing = 0
+accepted_count = 0
+advisory_count = 0
+observation_count = 3
+
+[[stages]]
+stage = "synthesis-review"
+iteration = 2
+disposition = "PASS"
+run_id = "47b456bf260fd153"
+workflow = "proper-study"
+workflow_version = 20
+standing = 0
+accepted_count = 0
+advisory_count = 0
+observation_count = 2
+
+[[accepted]]
+stage = "homily-review"
+id = "HOM-014"
+severity = "accepted"
+location = "sections/homily/10-homily.tex L9 (P5)"
+problem = "The sentence \"John heralded Christ's first coming in mercy, Elijah his final coming in fire\" gaps the simple-past verb \"heralded\" across the second clause, grammatically placing Elijah's heralding of Christ's final coming in the past tense. Both cited Fathers (St. Augustine, Tractate IV on John, §§5–6: \"what John was to the first advent, that will Elias be to the second advent\"; St. Gregory the Great, Homily 7 on the Gospels, §1: \"sicut Elias secundum Domini adventum praeveniet... praecursor venturus est judicis\") and both upstream studies (sections/60-lane-vigilant-joy.tex L14; sections/synthesis/40-commentary.tex L38) keep Elijah's mission strictly in the future tense."
+required_result = "Supply the future verb explicitly for Elijah if P5 is later edited (for example, \"John heralded Christ's first coming in mercy, and Elijah will herald his final coming in fire\")."
+accepted_because = "The immediately preceding sentence (\"We live in that open Jubilee year of mercy between Christ's two comings\"), the phrase \"his final coming,\" and the following sentence (\"Had John claimed that name, hearers would have confused this age of pardon with the day of reckoning\") leave no listener misled about the future timing of the second coming, and repairing two words does not warrant touching settled prose or disturbing the exact 1,500-word two-column page balance."
+
+[[advisories]]
+stage = "homily-review"
+id = "HOM-015"
+severity = "advisory"
+location = "sections/homily/10-homily.tex L13 (P7)"
+problem = "The opening sentence of P7 (\"Today the Church sets John beside Mary to show how a creature points to God without blocking the view\") uses a single purposive clause (\"sets ... to show\") that slightly blurs liturgical juxtaposition with compositional intent, whereas research/interpretations.md L70 and sections/homily/90-note.tex L13 classify pairing Mary's Magnificat with John's Gospel witness as an editorial synthesis across the Year B compilation (the Magnificat being formally responsorial to Isa. 61:10). This is an isolated instance (one sentence of 97) and does not recur elsewhere in the homily."
+required_result = "If P7 is later revised, state the connection directly in the preacher's voice without attributing compositional purpose to the Church's pairing (for example, \"Standing beside Mary in today's Mass, John shows how a creature points to God without blocking the view\")."
+
+[[observations]]
+stage = "study-review"
+location = "sections/synthesis/40-commentary.tex L66 and sections/homily/10-homily.tex L23"
+note = "Downstream companion documents remain untouched from prior iterations and will require rederivation and independent review once study-review passes so that the HOM-001 Communion Antiphon separation, Matt. 5:4/5:5 numbering consistency, and corrected Jerome PL 24 col. 627 wording ('gathered in the Church') propagate cleanly."
+
+[[observations]]
+stage = "study-review"
+location = "research/interpretations.md L13 and L122"
+note = "Unchanged since research-review iteration 6; these internal planning lines still associate ultionem retributionis with the Communion Antiphon lead, whereas the canonical study now cleanly restricts that clause to the wider biblical verse Isa. 35:4 from already-bound records (Gueranger Vol. 1 p. 214, Schuster Vol. 1 pp. 328-329, shared verified.md §§2, 4)."
+
+[[observations]]
+stage = "study-review"
+location = "research/production-review.md L16"
+note = "Internal audit prose still carries the earlier-pass phrase 'declaring [document.main] at this stage' even though publication.toml already declares [document.synthesis] and [document.homily] (accurately described in L34 and §§5-6); can be harmonized during the upcoming companion rederivation audit update."
+
+[[observations]]
+stage = "synthesis-review"
+location = "generated/scriptural-date-location-page.tex (Entrance Antiphon: Phil. 4:4--5)"
+note = "Rendered Page-2 lookup cleanly pairs passage, place (Rome to Philippi), and composition span (A.D. 61--64), while the shared orientation.yaml context clause ('Paul bids the Philippians rejoice and bring their requests to God') extends to Phil. 4:6 beyond this Mass's Phil. 4:4--5 lead; this belongs to the shared chronology projection (already escalated upstream as RES-005), not to this synthesis."
+
+[[observations]]
+stage = "synthesis-review"
+location = "generated/scriptural-date-location-page.tex (First Reading: Is. 61:1--2a, 10--11; Responsorial Psalm: Luke 1:46--48, 49--50, 53--54; Second Reading: 1 Thess. 5:16--24)"
+note = "Rendered Page-2 lookups confirm clean column alignment and clear separation of traditional attribution, composition, and unresolved narrated-event dates across all eight scriptural entries, though the shared projection supplies no narrated-event or episode clause for Isa. 61, Mary's Visitation setting in Judah's hill country (Luke 1:46--54), or 1 Thess. 5:16--24; any enhancement belongs to the shared chronology projection rather than this synthesis."
+
+[[escalations]]
+stage = "research-review"
+iteration = 6
+id = "RES-005"
+severity = "escalation"
+location = "generated/scriptural-date-location.tex L49 and research/chronology-annotations.tex L103 (driven by src/sources/chronology/orientation.yaml L39-42 and scripts/_chronology.py L2035-2038)"
+problem = "For Entrance Antiphon: Phil. 4:4--5, the generated orientation-v3 table and evidence note print the shared orientation.yaml context label 'Paul bids the Philippians rejoice and bring their requests to God' (citing Phil. 4:6-7 alongside 4:4-5). The clause 'bring their requests to God' reflects Phil. 4:6, which lies beyond the postconciliar Entrance Antiphon's Phil. 4:4-5 appointment. Because scripts/_chronology.py (L2035-2038) forbids overlapping context scopes in src/sources/chronology/orientation.yaml and existing 1962 Gaudete leaves rely on the Phil. 4:4-7 entry, leaf-level research cannot narrow the label without modifying shared chronology tooling or disturbing 1962 consumers; research/scope.md (§7.3, L205) accurately documents this upstream boundary."
+required_result = "Maintainer decision on whether to extend scripts/_chronology.py to permit narrower-within-wider orientation.yaml context scopes (allowing a scope-exact Phil. 4:4-5 label alongside Phil. 4:4-7) or to retain the shared Phil. 4:4-7 description across both liturgical families."
+escalated_to = "maintainer (src/sources/chronology/orientation.yaml and scripts/_chronology.py)"
