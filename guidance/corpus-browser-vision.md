@@ -295,7 +295,18 @@ too: a papal document (`papal-documents/`) wears white with the breadcrumb
 Library › Papal Encyclicals, and a reading-plan volume (`reading-plans/`)
 wears gold with Library › The Story of Salvation, at the reading measure,
 instead of standing as unbranded full-width utility pages
-(`tools/public-alpha`, `SOURCE_READER_SHELVES`).
+(`tools/public-alpha`, `SOURCE_READER_SHELVES`). Since 2026-12-01 the two
+interactive sanctuary picture dictionaries (`library/sanctuary-picture-dictionary.html`
+and `library/postconciliar-sanctuary-picture-dictionary.html`) likewise wear
+`page-catalog`, `section-toned section-red`, `aria-current="page"` on Home,
+their rite breadcrumb (`Library › <missal designator>`), and symmetric
+cross-links; comparative liturgy (`liturgy/roman-rite/comparative/`) wears
+Faith's `section-white` and `Library › Faith` breadcrumb to match its owning
+catalog (`library/faith.md`); print pages (`print/…`) mark Home consistently
+and load `site.css`, `publication-reader.css`, then `native-print.css` in the
+same cascade order as web readers; `.section-white` page actions and filled
+download buttons darken `--section-ink` to `#70603a` (5.64:1 on surface, 6.20:1
+with white fill); and `verify_links()` rejects duplicate HTML `id` attributes.
 
 The browser instruments read the same roles (2026-11-16, superseding this
 section's first form, which left them on `browser-core.css`'s own copies).
@@ -399,7 +410,14 @@ the browser can tell (a scroll-state container query), so it draws no band
 across a page's corner wash. Above the reflow width a cell of links is at
 least wide enough for its usual names (`Full Study Guide`, `Print edition`) to
 stand on one line, so the automatic layout no longer squeezes a provider column
-until such a name breaks in two; a long title still wraps.
+until such a name breaks in two; a long title still wraps. Since 2026-12-01
+Seasonal Handbooks tables (`catalogue-table-handbooks`), whose provider cells
+carry full publication titles, stack each provider row across the full width
+with an inline provider label below the 760px breakpoint so titles wrap cleanly
+without mid-word chopping; absent-edition styling (`catalogue-absent`) covers
+`Planned`, `Planned with Easter Sunday`, `Unresolved`, and `—`; and non-propers
+ID tables align detail cells under the title column rather than the narrow ID
+track.
 
 Breakpoints are discovered from content rather than assigned to device names.
 The foundation prototype's breakpoints are starting hypotheses. Real routes

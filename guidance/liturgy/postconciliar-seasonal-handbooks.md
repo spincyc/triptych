@@ -6,7 +6,12 @@ and the Office. Keep one recurring volume per season and edition-locale at
 `src/<provider>/liturgy/roman-rite/postconciliar/<edition-locale>/seasons/<season>`.
 Use the `seasonal-handbook-postconciliar` kind and the shared
 `liturgy-reference-v1` document type. List available and planned volumes in
-liturgical order in `library/novus-ordo-liturgy.md`. A season spanning two
+liturgical order in `library/novus-ordo-liturgy.md`, naming the external
+season-boundary reference with a concise lead-in label. Since 2026-12-01,
+mirror the 1962 shelf by placing an `*Advent handbook*` reference cue
+immediately above the Sunday Propers Calendar table with
+`triptych-publication-reference` markers so the Seasonal Handbooks table
+remains each volume's single catalog owner. A season spanning two
 periods of the year can have one volume with two points of entry.
 
 ## Studying and keeping the season

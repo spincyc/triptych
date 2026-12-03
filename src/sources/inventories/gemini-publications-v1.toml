@@ -1,11 +1,11 @@
 inventory_schema = 1
 record_type = "publication-source-inventory"
 provider = "gemini"
-audited_on = "2026-12-02"
+audited_on = "2026-12-03"
 discovery_rule = "src/gemini/**/main.tex"
 publication_count = 41
-source_surface_file_count = 1368
-snapshot = "sha256:d1bcdb3656de7ae5751a5929ed2beb990dcd298abf783ac299784fade4ed9c41"
+source_surface_file_count = 1372
+snapshot = "sha256:17965b53a1963293173489d2cdf0839f038656683c6791e930be35a169ed83b8"
 
 [[owners]]
 id = "owner.articles.faith.four-last-things"
@@ -36,6 +36,11 @@ roots = ["src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2011-us-english
 id = "owner.liturgy.roman-rite.postconciliar.roman-missal-third-edition-en-us-2011-propers"
 kind = "edition-proper-owner"
 roots = ["src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/registry", "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/shared", "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/shared"]
+
+[[owners]]
+id = "owner.theology.mariology.magnificat-icon"
+kind = "artwork-source-owner"
+roots = ["src/gemini/theology/mariology/magnificat-icon"]
 
 [[owners]]
 id = "owner.typesetting.common"
@@ -5544,13 +5549,13 @@ owners = ["liturgy/roman-rite/1962/seasons/advent"]
 
 [[files]]
 path = "src/gemini/liturgy/roman-rite/1962/seasons/advent/sections/04-prayer-home-and-mercy.tex"
-sha256 = "d3efe035dad54143b602393736e751243165c1cc9d2aca49c2ef9b3eb1d704a5"
+sha256 = "d3a5a325f89b7b7a3cc9c4c75d56295db22cc6755daf38dd676f531352974321"
 kind = "rendered-content"
 owners = ["liturgy/roman-rite/1962/seasons/advent"]
 
 [[files]]
 path = "src/gemini/liturgy/roman-rite/1962/seasons/advent/sections/05-penance-confession-and-law.tex"
-sha256 = "e4dee7cd41343fc86e4ae2ed9d954a4eaa580571b295cce518d10224acd1d295"
+sha256 = "b5ffd32716ad551932d944b57e29fe3bafe77f6554a5a318e55540a729ef3bdb"
 kind = "rendered-content"
 owners = ["liturgy/roman-rite/1962/seasons/advent"]
 
@@ -5610,7 +5615,7 @@ owners = ["liturgy/roman-rite/1962/seasons/advent"]
 
 [[files]]
 path = "src/gemini/liturgy/roman-rite/1962/seasons/advent/sections/95-about-this-book.tex"
-sha256 = "14fd30fb8f47d177f10a7e33dd3c7bc3319b11fe594a9bf7d2b8d8af9262906c"
+sha256 = "193403e88ee82c1a1d6fda997114e34190c12e3ad44f4720035cebc5a2078ac8"
 kind = "rendered-content"
 owners = ["liturgy/roman-rite/1962/seasons/advent"]
 
@@ -5694,7 +5699,7 @@ owners = ["liturgy/roman-rite/1962/seasons/christmas"]
 
 [[files]]
 path = "src/gemini/liturgy/roman-rite/1962/seasons/christmas/sections/04-prayer-home-and-feasting.tex"
-sha256 = "bb6c2494946cdb504b1d73502b06d49f794a63e59bc5e8a881ecdfa96d5d88bb"
+sha256 = "fb0cd1ec6d8e423d3c1a82276fcd557b50cedfa311e6f7eb840430e70c7afe30"
 kind = "rendered-content"
 owners = ["liturgy/roman-rite/1962/seasons/christmas"]
 
@@ -5760,7 +5765,7 @@ owners = ["liturgy/roman-rite/1962/seasons/christmas"]
 
 [[files]]
 path = "src/gemini/liturgy/roman-rite/1962/seasons/christmas/sections/95-about-this-book.tex"
-sha256 = "8dc951e1a50e55cf4848c5bf0b7c75ba2bd77a796a49740d98db17e8a869ba1b"
+sha256 = "1b38494c5cd56bf0b212a10a728943326c7dd0ea278e79596164a54a7e192889"
 kind = "rendered-content"
 owners = ["liturgy/roman-rite/1962/seasons/christmas"]
 
@@ -5808,7 +5813,7 @@ owners = ["liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference
 
 [[files]]
 path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/roman-sanctuary-dictionary/altar-server/sections/00-server-key-and-sanctuary.tex"
-sha256 = "1e5439d34b7c749e29728c24515dce1d80adecc57d57505234ba5dea573f0103"
+sha256 = "f8d9a9aead0fb86c1e329c18f77660608d620a7b25b21ab4565f6f5a744afcd0"
 kind = "rendered-content"
 owners = ["liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/roman-sanctuary-dictionary/altar-server"]
 
@@ -5880,7 +5885,7 @@ owners = ["liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference
 
 [[files]]
 path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/roman-sanctuary-dictionary/comprehensive/sections/00-key-and-sanctuary.tex"
-sha256 = "b7403fd984521c74d1dc68b9a4372070a20f4af05d1882e64bf587bcdfb82d75"
+sha256 = "34d64f4c1d2ad469bc5f3970199ce84382530fb4e7066e469938704a848d0124"
 kind = "rendered-content"
 owners = ["liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/roman-sanctuary-dictionary/comprehensive"]
 
@@ -5988,7 +5993,7 @@ owners = ["liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference
 
 [[files]]
 path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/roman-sanctuary-dictionary/general-reader/sections/00-sanctuary-and-furnishings.tex"
-sha256 = "4cfe4f59eb05fd83e8b8dff5969b5a64aaa34f4c08796d26f7a88df64d17963f"
+sha256 = "30b8ea73b134819ec55744fb066f926784253a23864afd8ac4bedba3469acc09"
 kind = "rendered-content"
 owners = ["liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/roman-sanctuary-dictionary/general-reader"]
 
@@ -6114,7 +6119,7 @@ owners = ["liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference
 
 [[files]]
 path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/roman-sanctuary-dictionary/sacristan/sections/00-sacristan-key-and-sanctuary.tex"
-sha256 = "ade18dbf8f5b4b0ce0b76993c947f58fd93d1865f2f462fd1a74926cc8b23b3e"
+sha256 = "2300fe2a5245ad50b4271e0c2cccee51d867f1d6c4fcfcd94a66c27725e95b06"
 kind = "rendered-content"
 owners = ["liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/roman-sanctuary-dictionary/sacristan"]
 
@@ -8421,6 +8426,30 @@ path = "src/gemini/theology/mariology/immaculate-conception/web-edition.toml"
 sha256 = "c86c4f0392b947315bb0a4f42a86a57714b6a16bf4cd1617fdde450c82bba4af"
 kind = "rendered-content"
 owners = ["theology/mariology/immaculate-conception"]
+
+[[files]]
+path = "src/gemini/theology/mariology/magnificat-icon/README.md"
+sha256 = "125bd03f337ee4a7ee62a515661fcc61220fbabf7af508df420396afd1b7b878"
+kind = "rendered-content"
+owners = ["owner.theology.mariology.magnificat-icon"]
+
+[[files]]
+path = "src/gemini/theology/mariology/magnificat-icon/research/iconographic-program-and-audit.md"
+sha256 = "94efd247345e4ec18eabe3b110262cbbf67ea6be83d29c9ffccc15b0b65695c8"
+kind = "research-record"
+owners = ["owner.theology.mariology.magnificat-icon"]
+
+[[files]]
+path = "src/gemini/theology/mariology/magnificat-icon/research/magnificat-theology.md"
+sha256 = "2bbc5fc3b3fa71721aeccccc5291f31e982dc31396893396fbb4511525628355"
+kind = "research-record"
+owners = ["owner.theology.mariology.magnificat-icon"]
+
+[[files]]
+path = "src/gemini/theology/mariology/magnificat-icon/research/scope.md"
+sha256 = "5a9708692a51c7f8fe7212c9a6607d1db27ff08183527c219650571835cd1cd5"
+kind = "research-scope"
+owners = ["owner.theology.mariology.magnificat-icon"]
 
 [[files]]
 path = "src/gemini/theology/mariology/rosary/format.tex"

@@ -19,6 +19,23 @@ TOOL = ROOT / "tools/source-inventory"
 
 
 class SourceInventoryTests(unittest.TestCase):
+    def test_magnificat_artwork_research_has_a_provider_local_owner(self) -> None:
+        tool = runpy.run_path(str(TOOL))
+        dossier = "src/gemini/theology/mariology/magnificat-icon"
+        note = f"{dossier}/research/iconographic-program-and-audit.md"
+        self.write(note, "# Iconographic program\n")
+        owner = "owner.theology.mariology.magnificat-icon"
+
+        inventory = tool["_bootstrap_data"](self.root, "2026-12-03", "gemini")
+        self.assertEqual(inventory["documents"], [])
+        artwork = next(row for row in inventory["owners"] if row["id"] == owner)
+        self.assertEqual(artwork["roots"], [dossier])
+        research = next(row for row in inventory["files"] if row["path"] == note)
+        self.assertEqual(research["owners"], [owner])
+
+        other = tool["_bootstrap_data"](self.root, "2026-12-03", "gpt")
+        self.assertNotIn(owner, [row["id"] for row in other["owners"]])
+
     def test_four_last_things_shared_owner_serves_each_provider(self) -> None:
         # Each provider keeps its own series format under its own tree; the
         # owner is materialized per provider and never crosses providers.

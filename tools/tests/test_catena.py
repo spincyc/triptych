@@ -323,6 +323,19 @@ class IdentityTests(CatenaFixture):
         self.assertIn("contradicts a known harvest group", " ".join(self.errors()))
         self.write(_catena.ALIASES_RELATIVE.as_posix(), "groups: []\n")
         self.assertEqual(self.errors(), [])
+        chapter_review = {"author": "Augustine of Hippo", "work": "De civitate Dei",
+                          "work_id": "work.augustine.de-civitate-dei"}
+        self.write(_catena.ALIASES_RELATIVE.as_posix(), yaml.safe_dump({
+            "groups": [], "review": {"canonical_work_ids": [chapter_review]},
+        }))
+        self.assertEqual(self.errors(), [])
+        # A different book-harvest spelling still identifies the same held work.
+        self.write(_catena.ALIASES_RELATIVE.as_posix(), yaml.safe_dump({
+            "groups": [{"author": "Augustine of Hippo", "work": "City",
+                        "titles": ["A Book Harvest Title"]}],
+            "review": {"canonical_work_ids": [{**chapter_review, "work": "A Book Harvest Title"}]},
+        }))
+        self.assertIn("contradicts a known harvest group", " ".join(self.errors()))
         edges["fragments"][0]["no_harvest_alias"] = " "
         path.write_text(yaml.safe_dump(edges))
         self.assertIn("specific no_harvest_alias reason", " ".join(self.errors()))

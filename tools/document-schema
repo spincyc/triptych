@@ -146,7 +146,8 @@ def main(argv=None) -> int:
     parser.add_argument("command", choices=("check", "list", "show", "types", "propose", "identities"))
     parser.add_argument("--root", type=Path, default=ROOT)
     parser.add_argument("--provider", choices=schema.PROVIDERS)
-    parser.add_argument("--document", help="provider-relative leaf, or provider-qualified id")
+    parser.add_argument("--document", "--leaf", dest="document",
+                        help="provider-relative leaf, or provider-qualified id; --leaf is an alias")
     parser.add_argument("--phase", choices=("source", "content", "render"), default="source")
     parser.add_argument("--run-gates", action="store_true", help="run the existing owning validators; never builds")
     parser.add_argument("--allow-adapters", action="store_true", help="diagnosis only: permit missing publication.toml")

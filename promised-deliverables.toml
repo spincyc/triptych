@@ -136,6 +136,36 @@ state = "complete"
   evidence = ["PROJECT-WORK.md"]
 
 [[deliverables]]
+id = "claude-commerce-ic-followups-2026-12-03"
+owner = "PROJECT-WORK.md"
+promise = "Do every item left open when the Claude Commerce and Immaculate Conception publications were pushed, as the maintainer asked on 2026-12-03: correct the F03 study's first-revision advisories with independent review, register and bind the monograph's unregistered witnesses that can be lawfully obtained, carry out the lanes' tooling notes, remove the lane worktrees, and publish to main, verified live."
+state = "complete"
+
+  [[deliverables.requirements]]
+  id = "claude-f03-correction-reviewed"
+  criterion = "The eight first-revision advisories of the F03 CYCLES.md are corrected in every edition where they occur, an independent review passes every changed sentence and record, and a fresh inspection of the changed study reader passes."
+  status = "pass"
+  evidence = ["PROJECT-WORK.md", "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/research/production-review.md", "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/web-edition.toml"]
+
+  [[deliverables.requirements]]
+  id = "claude-ic-witnesses-registered"
+  criterion = "PG 96, 97 and 100, Rhalles-Potles vol. 1 and Mazzocchi vol. 3 are registered with containment entries and bound to the monograph; PL 159, Liturgica Historica and the 1851 Baltimore Concilia have containment entries; and the monograph defects the registration exposed are corrected under an independent review that passes."
+  status = "pass"
+  evidence = ["PROJECT-WORK.md", "src/sources/inventories/source-containment-v1.toml", "src/claude/theology/mariology/immaculate-conception/research/source-audit.md", "src/claude/theology/mariology/immaculate-conception/research/cold-review.md"]
+
+  [[deliverables.requirements]]
+  id = "claude-lane-tooling-notes"
+  criterion = "The five tooling notes the Commerce and monograph lanes left are implemented, each with a test that fails on the old code, or documented in the owning guidance."
+  status = "pass"
+  evidence = ["PROJECT-WORK.md", "guidance/web-editions.md"]
+
+  [[deliverables.requirements]]
+  id = "claude-commerce-ic-followups-live"
+  criterion = "The work reaches origin/main as a fast-forward after the deploy gates pass locally, the Pages run succeeds, and the live readers, print pages and source pages it changed match the local site build."
+  status = "pass"
+  evidence = ["PROJECT-WORK.md"]
+
+[[deliverables]]
 id = "septuagint-source-cross-index-2026-12-01"
 owner = "guidance/bibles-for-agents.md"
 promise = "Identify, source, index and cross-index the Septuagint with edition-native text and the Catena's book and commentary records."

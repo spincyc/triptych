@@ -66380,3 +66380,923 @@ basis = "Pinakes maps CPG 4410.1–8 to Brottier’s eight texts in SC 433. Mign
 id = "artifact.ambrose.de-noe.1896-schenkl-csel-32-1.facsimile-leaf-inventory-d02d8915"
 manifest_sha256 = "74d6013a62374d270aac18ffc92090954dd9a63fcfcc952d0185d8b323e99352"
 reason = "This 87-leaf index identifies two title pages and the 85 body pages of De Noe. It records a single work’s print witness and does not retain the other works in CSEL 32.1."
+# ---------------------------------------------------------------------------
+# Containers entered 2026-12-03 with the Immaculate Conception monograph's
+# witnesses
+#
+# Patrologia Graeca 96, 97 and 100, the first volume of the Rhalles-Potles
+# Syntagma and the third volume of Mazzocchi's commentary on the Naples marble
+# calendar were registered the same day for the monograph's citations of them.
+# Patrologia Latina 159, Bishop's Liturgica Historica and the 1851 Baltimore
+# Concilia were registered earlier, each under the one constituent it was
+# acquired for, on the pattern of the whole Migne volume layers above. Every
+# entry was read on page images rendered from the registered bytes: the
+# volume's own Elenchus, contents or index where it has one, and the opening
+# page of an item where the entry gives a PDF page for it. A figure the
+# volume's list prints is given as the list prints it unless the entry says
+# the list's figures are not relied on.
+# ---------------------------------------------------------------------------
+
+[[containers]]
+id = "work.jacques-paul-migne.patrologia-graeca-volume-96"
+manifest_sha256 = "371c25c8eaddd80638688ee4a7d5e56ff93370646b314c0279862e0f3b169f27"
+status = "resolved"
+basis = "The volume's own 'ELENCHUS AUCTORUM ET OPERUM QUI IN HOC TOMO XCVI CONTINENTUR', read in full on PDF p. 8 of artifact.jacques-paul-migne.patrologia-graeca-volume-96.1891-paris-garnier.ia-pdf-e4e31322; the title page (PDF p. 5) names the same four authors. The Elenchus marks no item as only mentioned or printed elsewhere. Its column figures are not relied on: the one it gives for John of Euboea's sermon on the Conception (1479) disagrees with the page, where the sermon's heading stands at col. 1459C, and the one for the Disputatio Saraceni cum Christiano (1395) falls out of sequence. The Elenchus says that the items from the Vita Barlaam et Joasaph onward were gathered by the Patrologia's editor as a supplement to Le Quien's edition; they are entered under John of Damascus because the volume prints them under his name, and nothing here judges their authorship. Editorial apparatus is not entered: Antonio Ballerini's Monitum on John of Euboea's sermon (from PDF p. 730)."
+
+[[containers.constituents]]
+author = "John of Damascus"
+title = "Sacra Parallela (continuatio)"
+locator = "the volume's first item, continuing the Sacra Parallela, as the Elenchus lists it"
+basis = "The Elenchus, under 'S. JOANNES DAMASCENUS', among the items from Le Quien's edition."
+
+[[containers.constituents]]
+author = "John of Damascus"
+title = "Excerpta ex Parallelis Rupefucaldinis"
+locator = "after the Sacra Parallela, as the Elenchus lists it"
+basis = "The Elenchus, under John of Damascus, from Le Quien's edition."
+
+[[containers.constituents]]
+author = "John of Damascus"
+title = "Homiliae"
+locator = "as the Elenchus lists them, without enumerating the homilies"
+basis = "The Elenchus, under John of Damascus, from Le Quien's edition. Which homilies the volume prints was not read, so none is joined to a registered work."
+
+[[containers.constituents]]
+author = "John of Damascus"
+title = "Precationes tres"
+locator = "as the Elenchus lists them"
+basis = "The Elenchus, under John of Damascus, from Le Quien's edition."
+
+[[containers.constituents]]
+author = "John of Damascus"
+title = "Carmina et Cantica"
+locator = "the last item from Le Quien's edition, as the Elenchus lists it"
+basis = "The Elenchus, under John of Damascus."
+
+[[containers.constituents]]
+author = "John of Damascus, as this volume places the work"
+title = "Vita Barlaam et Joasaph"
+locator = "the first item of the Patrologia editor's supplement, as the Elenchus lists it"
+basis = "The Elenchus, under John of Damascus, after its note 'Huc usque ex Editione R. P. Michaelis Lequien; quae nunc sequuntur collegit et supplementi vice addidit Patrologiae Editor'."
+
+[[containers.constituents]]
+author = "John of Damascus, as this volume places the work"
+title = "S. Artemii Passio"
+locator = "in the editor's supplement, as the Elenchus lists it"
+basis = "The Elenchus, under John of Damascus, in the supplement."
+
+[[containers.constituents]]
+author = "John of Damascus, as this volume places the work"
+title = "Joannis Orthodoxi Disputatio cum Manichaeo"
+locator = "in the editor's supplement, as the Elenchus lists it"
+basis = "The Elenchus, under John of Damascus, in the supplement."
+
+[[containers.constituents]]
+author = "John of Damascus, as this volume places the work"
+title = "Disputatio Saraceni cum Christiano"
+locator = "in the editor's supplement, as the Elenchus lists it"
+basis = "The Elenchus, under John of Damascus, in the supplement."
+
+[[containers.constituents]]
+author = "John of Damascus, as this volume places the work"
+title = "Liber adversus Iconoclastas"
+locator = "in the editor's supplement, as the Elenchus lists it"
+basis = "The Elenchus, under John of Damascus, in the supplement."
+
+[[containers.constituents]]
+author = "John of Damascus, as this volume places the work"
+title = "Hymni"
+locator = "in the editor's supplement, as the Elenchus lists them"
+basis = "The Elenchus, under John of Damascus, in the supplement."
+
+[[containers.constituents]]
+author = "John of Damascus, as this volume places the work"
+title = "Fragmenta in Matthaeum"
+locator = "the last item of the editor's supplement, as the Elenchus lists it"
+basis = "The Elenchus, under John of Damascus, in the supplement."
+
+[[containers.constituents]]
+author = "John, patriarch of Constantinople, as the volume names him"
+title = "Epistola ad Constantinum papam"
+locator = "as the Elenchus lists it, under 'JOANNES CP. PATRIARCHA'"
+basis = "The Elenchus; the title page names 'Joannes CP.'."
+
+[[containers.constituents]]
+author = "John, archbishop of Nicaea, as the volume names him"
+title = "De Nativitate Domini sermo"
+locator = "as the Elenchus lists it, under 'JOANNES NICAENUS ARCHIEPISCOPUS'"
+basis = "The Elenchus; the title page names 'Joannes Nicaenus'."
+
+[[containers.constituents]]
+author = "John of Euboea"
+title = "Sermo in Conceptionem Sanctissimae Virginis Deiparae"
+locator = "heading 'Joannis monachi et presbyteri Euboeae sermo in Conceptionem sanctae Deiparae' at col. 1459C (PDF p. 734), Greek in the even columns and Latin in the odd; the sermon ends at cols. 1499-1500 (PDF p. 754), where section XXIII names the ninth of December at col. 1500A (Greek) and col. 1499A (Latin)"
+basis = "The Elenchus, under 'JOANNES EUBOEENSIS', which titles it 'Sermo in Conceptionem Sanctissimae Virginis Deiparae'; the heading and cols. 1499-1500 read on the page images."
+
+[[containers.constituents]]
+author = "John of Euboea"
+title = "Sermo in SS. Innocentes et in Rachel"
+locator = "from col. 1501, the volume's last item, following the Conception sermon"
+basis = "The Elenchus, which gives col. 1501; cols. 1499-1500 (PDF p. 754) were read and the Conception sermon ends there."
+
+[[containers]]
+id = "work.jacques-paul-migne.patrologia-graeca-volume-97"
+manifest_sha256 = "1d812308b57e563f580080d466251c64e7a8cf6db957d8e6c9417d63467e4df7"
+status = "resolved"
+basis = "The volume's own 'ELENCHUS AUCTORUM ET OPERUM QUI IN HOC TOMO XCVII CONTINENTUR', read in full on PDF p. 11 of artifact.jacques-paul-migne.patrologia-graeca-volume-97.1865-paris.ia-pdf-48a5173a; the series and volume title pages (PDF pp. 8, 10) name the same authors. Two items the Elenchus lists are not printed here and are not entered: Andrew of Crete's Computus paschalis, which it marks 'memoratur tantum; exstat enim in append. ad Eusebii Pamphili Chronicon tomo XIX editum' and which cols. 1303-1304 (PDF p. 643) give only as a heading referring to tome XIX; and Elias of Crete's Scholia on Gregory Nazianzen's orations, which it says were first edited in tome XXXVI and which PDF pp. 713-714 give only as a Notitia from Fabricius and a heading, 'Exstant inter Opera S. Gregorii Nazianzeni, hujus Patrologiae t. XXXVI'. Editorial apparatus is not entered: Ludwig Dindorf's Praefatio and Humphrey Hody's Prolegomena to Malalas, the Notitiae on Elias and on Theodore Abu Qurra, and Combefis's notes. The Elenchus's column figures are not relied on: it gives 1366 for the Canones et Triodia, which begin at col. 1305 on the page."
+
+[[containers.constituents]]
+author = "John Malalas"
+title = "Chronographia"
+locator = "'Joannis Malalae Chronographia ex editione Bonnensi, additis Edm. Chilmeadi et Humfredi Hodii notis', as the Elenchus lists it"
+basis = "The Elenchus, under 'JOANNES MALALAS CHRONOGRAPHUS BYZANTINUS'."
+
+[[containers.constituents]]
+author = "Richard Bentley"
+title = "Epistola ad Joannem Millium de Joannis Malalae Chronographia"
+locator = "after the Chronographia, as the Elenchus lists it"
+basis = "The Elenchus: 'Richardi Bentleii Epistola ad Joannem Millium de Joannis Malalae Chronographia.'"
+
+[[containers.constituents]]
+author = "Andrew of Crete"
+title = "Homiliae XXI"
+locator = "'Homiliae XXI, ex editione Gallandii et Francisci Combefisii collectae et juxta ordinem analogicum dispositae', as the Elenchus lists them"
+basis = "The Elenchus, under 'S. ANDREAS CRETENSIS ARCHIEPISCOPUS'."
+
+[[containers.constituents]]
+author = "Andrew of Crete"
+title = "De sanctarum imaginum veneratione"
+locator = "cols. 1301-1302 (PDF p. 642), from Bandini's Anecdota, t. IV"
+basis = "The Elenchus, which lists it as 'De imaginibus'; the heading 'Andreae Cretensis de sanctarum imaginum veneratione' read on the page."
+
+[[containers.constituents]]
+author = "Andrew of Crete"
+title = "Canones et Triodia"
+locator = "from cols. 1305-1306 (PDF p. 644), headed 'Sancti Andreae Cretensis cognomento Hierosolymitani canones praecipui et triodia (Combef.)'; the first is the canon for 9 December, on the Conception of Anne"
+basis = "The Elenchus; the heading and cols. 1305-1308 read on the page images."
+
+[[containers.constituents]]
+author = "Andrew of Crete"
+title = "Idiomela"
+locator = "after the Canones et Triodia, as the Elenchus lists them"
+basis = "The Elenchus."
+
+[[containers.constituents]]
+author = "Andrew of Crete"
+title = "Iambi ad Agathonem"
+locator = "the last of Andrew's items, as the Elenchus lists it"
+basis = "The Elenchus."
+
+[[containers.constituents]]
+author = "Theodore Abu Qurra"
+title = "Opuscula"
+locator = "the volume's last item, which the Elenchus lists as 'Opuscula ascetica, ex editione Jacobi Gretseri' and whose heading at col. 1461 (PDF p. 722) reads 'Theodori Abucarae Carum episcopi contra haereticos, Judaeos et Saracenos varia opuscula', interpreted by Turrianus and Gretser"
+basis = "The Elenchus, under 'THEODORUS ABUCARA CARUM EPISCOPUS'; the heading read on the page image."
+
+[[containers]]
+id = "work.jacques-paul-migne.patrologia-graeca-volume-100"
+manifest_sha256 = "6f6a64bb9665d7f3f88274bf6dce6fd74daecd95007109b16b06bbcd0fee42de"
+status = "resolved"
+basis = "The volume's own 'ELENCHUS AUCTORUM ET OPERUM QUI IN HOC TOMO C CONTINENTUR', read in full on PDF p. 11 of artifact.jacques-paul-migne.patrologia-graeca-volume-100.1865-paris.ia-pdf-14f56cde; the series title page (PDF p. 8) names the principal authors. Three items the Elenchus lists are marked as printed elsewhere and are not entered: Christopher of Alexandria's Epistola ad Theophilum imp. ('memoratur tantum ut jam edita inter opera S. Joan. Damasceni, tom. XCV'), the Homilia de cruce et passione Christi listed under Methodius of Constantinople ('Est Methodii martyris, et edita exstat inter ejus opera, tom. XVIII'), and the Martyrium B. Dionysii Areopagitae ('Exstat inter Areopagitae opera, hujus Patrologiae tom. IV'). Editorial apparatus is not entered: the Notitia from Fabricius with Banduri's conspectus of Nicephorus's works, and the Notitiae on Methodius by Leo Allatius and from Fabricius. Several of the Elenchus's column figures are illegible or doubtful on this scan, so none is relied on."
+
+[[containers.constituents]]
+author = "Anonymous"
+title = "Vita S. Nicephori"
+locator = "'Vita S. Nicephori ex Actis Sanctorum Bollandianis', among the Prolegomena, as the Elenchus lists it"
+basis = "The Elenchus, which names no author."
+
+[[containers.constituents]]
+author = "Anonymous"
+title = "Oratio de exsilio S. Nicephori et translatione reliquiarum ejus"
+locator = "among the Prolegomena, as the Elenchus lists it"
+basis = "The Elenchus, which names no author."
+
+[[containers.constituents]]
+author = "Nicephorus of Constantinople"
+title = "Epistola ad Leonem III papam"
+locator = "the first of the 'Scripta S. Nicephori', ex Conciliis, as the Elenchus lists it"
+basis = "The Elenchus, under 'S. NICEPHORUS CP. PATRIARCHA'."
+
+[[containers.constituents]]
+author = "Nicephorus of Constantinople"
+title = "Antirrhetici tres adversus Constantinum Copronymum"
+locator = "ex editione card. Ang. Mai, as the Elenchus lists them"
+basis = "The Elenchus."
+
+[[containers.constituents]]
+author = "Nicephorus of Constantinople"
+title = "Apologeticus duplex pro sacris imaginibus"
+locator = "'Apologeticus duplex pro sacris imaginibus, ex eodem' (that is, from Mai), as the Elenchus lists it; the running head at col. 849 reads 'Apologeticus minor pro sacris imaginibus'"
+basis = "The Elenchus; cols. 847-850 (PDF pp. 433-434) read on the page images."
+
+[[containers.constituents]]
+author = "Nicephorus of Constantinople"
+title = "Demonstratio altera de sacris imaginibus"
+locator = "ending at col. 850 (PDF p. 434), headed 'Altera demonstratio de sanctis imaginibus'"
+basis = "The Elenchus; the heading read on the page image."
+
+[[containers.constituents]]
+author = "Nicephorus of Constantinople"
+title = "Canones"
+locator = "from col. 851 (PDF p. 435), headed 'Nicephori confessoris aliquot canones'"
+basis = "The Elenchus ('Canones, ex Conciliis'); the heading read on the page image."
+
+[[containers.constituents]]
+author = "Nicephorus of Constantinople"
+title = "Breviarium historicum de rebus gestis post Mauricii imperium"
+locator = "'ex editione Dionysii Petavii ab Immanuele Bekkero recognita', as the Elenchus lists it"
+basis = "The Elenchus."
+
+[[containers.constituents]]
+author = "Nicephorus of Constantinople"
+title = "Chronographia brevis"
+locator = "'Chronographia brevis, ab Adamo ad Michaelis et Theophili tempora, ab Augusto Carolo Credner Gissae anno 1832 auctior edita', as the Elenchus lists it"
+basis = "The Elenchus."
+
+[[containers.constituents]]
+author = "Nicephorus of Constantinople"
+title = "Epistola ad Theodosium monachum et inclusum"
+locator = "'continens quarumdam quaestionum solutionem, ex Leunclavii Jure Graeco-Romano', as the Elenchus lists it"
+basis = "The Elenchus."
+
+[[containers.constituents]]
+author = "Nicephorus of Constantinople"
+title = "Epistola ad eumdem de ligandi solvendique potestate"
+locator = "the last of Nicephorus's items, as the Elenchus lists it"
+basis = "The Elenchus."
+
+[[containers.constituents]]
+author = "Stephen the Deacon, of Constantinople"
+title = "Vita S. Stephani junioris, monachi et martyris"
+locator = "'ex Bernardi de Montefalconis et Jacobi Lopini, Benedictinorum monachorum, Analectis Graecis', as the Elenchus lists it"
+basis = "The Elenchus, under 'STEPHANUS DIACONUS CP.'."
+
+[[containers.constituents]]
+author = "Procopius, deacon and chartophylax of Constantinople"
+title = "Encomium in S. Marcum Evangelistam"
+locator = "'ex Actis SS. Bolland.', as the Elenchus lists it"
+basis = "The Elenchus, under 'PROCOPIUS DIACONUS CP. ET CHARTOPHYLAX'."
+
+[[containers.constituents]]
+author = "Gregory the Decapolite"
+title = "Sermo historicus de visione Saraceni"
+locator = "'Sermo historicus de visione quam cum habuisset Saracenus quidam, credidit, et propter Jesum Christum martyrio affectus fuit', as the Elenchus lists it"
+basis = "The Elenchus, under 'S. GREGORIUS DECAPOLITA'. The title here shortens the Elenchus's."
+
+[[containers.constituents]]
+author = "Christopher of Alexandria"
+title = "Paraenesis in usus animarum"
+locator = "'demonstrans cuinam similis sit vita haecce hominum et in quem finem desinat', as the Elenchus lists it"
+basis = "The Elenchus, under 'CHRISTOPHORUS ALEXANDRINUS PATRIARCHA'."
+
+[[containers.constituents]]
+author = "Anonymous contemporary of Methodius, in Leo Allatius's Latin"
+title = "Vita S. Methodii"
+locator = "'Vita S. Methodii auctore coaevo, interprete Leone Allatio, ex Actis SS. Bolland.', with the Notitiae, as the Elenchus lists it"
+basis = "The Elenchus, under 'S. METHODIUS CP. PATRIARCHA', which names the author only as a contemporary."
+
+[[containers.constituents]]
+author = "Methodius of Constantinople"
+title = "Oratio in sanctam Agatham"
+locator = "'ex Bibliotheca concionatoria Combefisii', as the Elenchus lists it"
+basis = "The Elenchus."
+
+[[containers.constituents]]
+author = "Methodius of Constantinople"
+title = "Epistola ad patriarcham Hierosolymitanum de depositione apostatarum sacerdotum"
+locator = "'ex Ang. Mai Bibliotheca nova Patrum', as the Elenchus lists it"
+basis = "The Elenchus."
+
+[[containers.constituents]]
+author = "Methodius of Constantinople"
+title = "Epistola contra Studitas"
+locator = "'ex ejusdem Spicilegio, sed addita interpretatione nostra', as the Elenchus lists it"
+basis = "The Elenchus."
+
+[[containers.constituents]]
+author = "Methodius of Constantinople"
+title = "De unitate Ecclesiae et obedientia pastoribus debita"
+locator = "as the Elenchus lists it, under Methodius"
+basis = "The Elenchus."
+
+[[containers.constituents]]
+author = "Methodius of Constantinople"
+title = "De iis qui abnegarunt"
+locator = "'De iis qui abnegarunt secundum diversas personas et aetates et ad orthodoxam veramque fidem revertuntur, ex Goari Rituali Graecorum', as the Elenchus lists it"
+basis = "The Elenchus. The title here shortens the Elenchus's."
+
+[[containers.constituents]]
+author = "George of Nicomedia"
+title = "Orationes"
+locator = "Oratio I, In oraculum conceptionis S. Deiparae, from col. 1335 (PDF p. 677) to cols. 1353A-1354A (PDF p. 686), where the editor's note 5 stands below; Oratio II, Laudatio in Conceptionem sanctae Annae, begins on the same page; the Elenchus lists the orations without number and the rest were not read"
+basis = "The Elenchus, under 'GEORGIUS NICOMEDIENSIS METROPOLITA'; cols. 1335-1336 and 1353-1354 read on the page images."
+
+[[containers.constituents]]
+author = "George of Nicomedia"
+title = "Idiomela"
+locator = "the volume's last item, as the Elenchus lists it"
+basis = "The Elenchus."
+
+[[containers]]
+id = "work.rhalles-potles-syntagma.volume-1"
+manifest_sha256 = "668142152b62723db8e27bca853dfdb54d27dbc4d2806e40cec11275afb2a043"
+status = "resolved"
+basis = "The volume has no general table of contents; its Pinax (PDF p. 44) covers the Nomocanon alone. The whole PDF of artifact.rhalles-potles-syntagma.volume-1.1852-athens.ia-pdf-8cddb228 was paged through on low-resolution page images for its section headings on 2026-12-03, and each heading found was read at a legible resolution; the volume title page (PDF p. 10) names the Nomocanon with Balsamon's scholia and the accounts of the synods by Germanus, Photius and Nilus, 'ktl.'. Greek titles are transliterated, and attributions are recorded as the headings make them. Not entered: the editors' preface Peri tes parouses ekdoseos (PDF pp. 12-30) and the list of subscribers (PDF pp. 430-438)."
+
+[[containers.constituents]]
+author = "Photius of Constantinople, as the volume names him"
+title = "Nomocanon"
+locator = "Photius's prologue from PDF p. 36 and the list of the synods and canons gathered from PDF p. 41; the Pinax of the fourteen titles from PDF p. 44; the fourteen titles with Balsamon's exegesis from PDF p. 62 to TELOS at PDF p. 368; title VII, chapter 1, at printed pp. 136-137 (PDF pp. 167-168)"
+basis = "The volume title page (PHOTIOU PATRIARCHOU KONSTANTINOUPOLEOS NOMOKANON) and the headings named, read on the page images; printed pp. 136-137 read on the images."
+
+[[containers.constituents]]
+author = "Theodore Balsamon"
+title = "Exegesis of the canons in the fourteen titles of the Nomocanon"
+locator = "interleaved with the Nomocanon from PDF p. 62, headed Exegesis ton hieron kai theion kanonon, to PDF p. 368; the scholion on title VII, chapter 1, which quotes Manuel Komnenos's novel on the days of rest, at printed pp. 136-137"
+basis = "The heading on PDF p. 62, which names Theodore Balsamon; the volume title page ('meta ton scholion Theodorou tou Balsamonos')."
+
+[[containers.constituents]]
+author = "Theodore Balsamon"
+title = "Verses on his exegesis of the Nomocanon"
+locator = "PDF pp. 32-35, headed Epe tou panagiotatou patriarchou Theoupoleos ... kyriou Theodorou tou Balsamonos, peri tes autou amphi ton Nomokanona exegeseos"
+basis = "The heading and the running head Stichoi Balsamonos, read on the page images."
+
+[[containers.constituents]]
+author = "Germanus, ecumenical patriarch, as the heading names him"
+title = "Narrative on the holy synods, addressed to the deacon Anthimus"
+locator = "PDF pp. 372-402, headed Tou en hagiois patros hemon Germanou oikoumenikou patriarchou pros Anthimon ton theophilestaton diakonon tes katholikes ekklesias, logos diegematikos peri te ton hagion synodon, after the half-title Peri ton hagion synodon (PDF p. 370)"
+basis = "The heading and the running head GERMANOU, read on the page images. Which Germanus is meant is not settled here."
+
+[[containers.constituents]]
+author = "Anonymous"
+title = "On the six ecumenical synods"
+locator = "PDF pp. 403-407, headed Adespoton peri ton hex oikoumenikon synodon"
+basis = "The heading, read on the page image; adespoton, 'without a master', is the volume's own word for the piece's lack of an author."
+
+[[containers.constituents]]
+author = "Photius of Constantinople"
+title = "On the seven ecumenical synods, from the letter to Michael, ruler of Bulgaria"
+locator = "PDF pp. 408-421, headed Photiou patriarchou Konstantinoupoleos ek tes pros Michael ton archonta Boulgarias epistoles, peri ton hepta oikoumenikon synodon"
+basis = "The heading, read on the page image. It is an extract, as the heading's 'ek' says."
+
+[[containers.constituents]]
+author = "Nilus of Rhodes"
+title = "Synoptic account of the holy and ecumenical synods"
+locator = "PDF pp. 422-429, headed Neilou metropolitou Rhodou diegesis synoptike peri ton hagion kai oikoumenikon synodon"
+basis = "The heading, read on the page image."
+
+[[containers]]
+id = "work.alessio-simmaco-mazzocchi.in-vetus-marmoreum-kalendarium-commentarius-volume-3"
+manifest_sha256 = "25d63fbcacdc51e8d0e7857ad3c6d8326784ba476eb358a3c02f8f02796973a1"
+status = "partial"
+basis = "The title page (PDF p. 5 of artifact.alessio-simmaco-mazzocchi.in-vetus-marmoreum-kalendarium-commentarius-volume-3.1755-naples.ia-pdf-363d97ac), which names the second part of June, the disquisition on Hegesippus, the addenda to the first six months, the indices and the engraved table; the whole PDF paged through on low-resolution page images for its headings, with each heading and the running heads of PDF pp. 150-181 and 255-280 read at a legible resolution. The volume has no table of contents. Not entered: the three indices (from printed p. 1014, PDF p. 390) and the author's notice Lectoribus auctor (PDF p. 474), which introduces the engraved table."
+unresolved = "The commentary was read only for its headings and running heads. Whether its articles print whole documents (saints' acts, inscriptions, other calendars) beyond the marble calendar's entries, and where the Digressio on Hegesippus begins and ends, were not established."
+
+[[containers.constituents]]
+author = "Alessio Simmaco Mazzocchi"
+title = "Commentary on the Naples marble calendar: Mensis Junii pars altera"
+locator = "from the heading 'Mensis Junii pars altera' (PDF p. 7) to 'Auctarii finis' at printed p. 904 (PDF p. 280), ending with the commentary on 29-30 June, Peter and Paul, and its Auctarium"
+basis = "The title page ('quo pars altera Junii continetur'); the headings and running heads read on the page images."
+
+[[containers.constituents]]
+author = "Alessio Simmaco Mazzocchi"
+title = "Digressio quod Egesippus idem qui Ambrosius"
+locator = "within the commentary on 29-30 June, under that running head from printed p. 781 (PDF p. 157) to p. 852, followed by a Pars altera, Diegematike, on the contest and passion of Peter and Paul with Simon 'ex Exjosippo (hoc est S. Ambrosio)', from printed p. 853 (PDF p. 229)"
+basis = "The title page's 'Accedit in Egesippi historiam Ambrosio vindicandam disquisitio'; the running heads and the Pars altera heading read on the page images. That the running head marks the disquisition the title page announces is a reading of the two together."
+
+[[containers.constituents]]
+author = "Alessio Simmaco Mazzocchi"
+title = "Additamenta quaedam ad sex priores menses"
+locator = "printed pp. 905-993 (PDF pp. 281-369), ending 'Additamentorum finis'; p. 990 (PDF p. 366) gives the marble's entry for 9 December"
+basis = "The headings read on the page images; the title page's 'Adtexuntur ad sex superiores menses addenda'."
+
+[[containers.constituents]]
+author = "Alessio Simmaco Mazzocchi"
+title = "Appendix Ambrosiana"
+locator = "from printed p. 993 (PDF p. 369), headed as an appendix to the commentary on 29 June, Part I, chapters V and VI, with an Admonitio, to the indices at p. 1014"
+basis = "The heading read on the page image. The title page does not name it."
+
+[[containers.constituents]]
+author = "Anonymous (the marble calendar of the Church of Naples)"
+title = "Kalendarium marmoreum Neapolitanum, July-December, engraved table"
+locator = "the engraved plate at the end of the volume (PDF p. 475); the calendar's entries are also quoted in the commentary, among them 'CCEPTIO S. ANNE MARIE VIR.' for 9 December at printed p. 990"
+basis = "The title page's 'in calce aenea sex posteriorum mensium tabula'; the plate and the author's notice before it (PDF p. 474) read on the page images. The plate reproduces the stone's text; it is entered so that the calendar's own text is found here and not only Mazzocchi's commentary on it."
+
+[[containers]]
+id = "artifact.eadmer.tractatus-de-conceptione-sanctae-mariae.latin-migne-pl-159.ia-pdf-bb68eb91"
+manifest_sha256 = "76d7a32ed63b1278701a04f2d5501a82a9d874a0dea0768ab8f606cac0058a6e"
+status = "resolved"
+basis = "Patrologia Latina 159 entire, filed under Eadmer's Tractatus de conceptione sanctae Mariae, which the volume prints among Anselm's spuria. The volume's own 'ELENCHUS AUCTORUM ET OPERUM QUI IN HOC TOMO CLIX CONTINENTUR', read in full on PDF p. 8 of this artifact; the opening page of every item it lists, except the Indices, was then read on the page images to see whether the volume prints the item or only refers to it. Five listed items are only referred to and are not entered: Eadmer's Vita S. Anselmi (col. 345, a heading with 'Vide supra in Anselmo'); Eadmer's Vita S. Odonis ('Exstat sub Osberni nomine Patrologiae tom. CXXXIII', a heading at col. 799); the Elucidarium ('Est Honorii Augustodunensis') and the Annulus ('Est Ruperti Tuitiensis'), whose headings at col. 341 refer elsewhere; and Valram's letter to Anselm on the variety of ceremonies (a heading at cols. 993-994, 'Vide Patrologiae tom. CLVIII'). A sixth, Gundulf's letter to Anselm at Lyons, the Elenchus refers to 'Epist. Anselm., col. 453', a column that in this volume falls within the Historia novorum; it is not entered. Editorial apparatus is not entered: the Praefatio ad novam editionem Operum Eadmeri (col. 345), Henschen's notes to the Historia novorum, John Selden's notes on it (col. 523), the Notitiae historicae, the Bollandists' commentary before the Vita S. Hugonis, and the Indices. Where the page's column differs from the Elenchus's figure, the page's is given."
+
+[[containers.constituents]]
+author = "Anselm of Canterbury"
+title = "Epistolae, liber tertius"
+locator = "'Epistolarum liber tertius, eas continens quas scripsit jam Cantuariensis archiepiscopus', from col. 9 (PDF p. 9); the book prints letters written to Anselm among his own, and only those the Elenchus names are entered separately"
+basis = "The Elenchus; the book's heading read on the page image."
+
+[[containers.constituents]]
+author = "Gundulf of Rochester"
+title = "Epistola ad monachos Beccenses"
+locator = "within Anselm's letters, book III, letter 3, col. 17 (PDF p. 13)"
+basis = "The Elenchus ('Exstat inter Epistolas Anselmi, hujus volum. col. 17'); the letter's heading 'Gondulfi episcopi ad monachos Beccenses' read on the page."
+
+[[containers.constituents]]
+author = "Gilbert of Limerick"
+title = "Epistola ad S. Anselmum"
+locator = "within Anselm's letters, book III, letter 86, col. 244 (PDF p. 126)"
+basis = "The Elenchus ('Est epist. 86 libri ult. Epist. S. Anselmi'); the heading 'Gisleberti Lunicensis ad Anselmum' read on the page."
+
+[[containers.constituents]]
+author = "Anonymous, printed among Anselm's spuria"
+title = "Dialogus B. Mariae et Anselmi de Passione Domini"
+locator = "col. 271 (PDF p. 140), opening the 'Appendix spuriorum'"
+basis = "The Elenchus, which misprints 'Diagolus'; the heading read on the page."
+
+[[containers.constituents]]
+author = "Anonymous, printed among Anselm's spuria"
+title = "De mensuratione crucis"
+locator = "col. 289 (PDF p. 149)"
+basis = "The Elenchus; the heading read on the page."
+
+[[containers.constituents]]
+author = "Eadmer of Canterbury"
+title = "Tractatus de conceptione sanctae Mariae"
+work_id = "work.eadmer.tractatus-de-conceptione-sanctae-mariae"
+locator = "'Tractatus de conceptione B. Mariae Virginis', cols. 301-318, among Anselm's spuria"
+basis = "The owning edition, whose artifact this is; the Elenchus. The volume prints it among Anselm's spuria; the library's work record names Eadmer."
+
+[[containers.constituents]]
+author = "Anonymous, printed among Anselm's spuria"
+title = "Sermo de conceptione beatae Mariae"
+locator = "col. 319 (PDF p. 164)"
+basis = "The Elenchus ('Sermo ejusdem argumenti'); the heading read on the page."
+
+[[containers.constituents]]
+author = "Anonymous, printed among Anselm's spuria"
+title = "Miraculum de conceptione sanctae Mariae"
+locator = "col. 323 (PDF p. 166)"
+basis = "The Elenchus; the heading read on the page."
+
+[[containers.constituents]]
+author = "Anonymous, printed among Anselm's spuria"
+title = "Passio SS. Guineri, Fingaris, Pialae et sociorum"
+locator = "col. 325 (PDF p. 167)"
+basis = "The Elenchus; the heading read on the page."
+
+[[containers.constituents]]
+author = "Anonymous, printed among Anselm's spuria"
+title = "Judicium de stabilitate monachi in loco quem posuit"
+locator = "col. 333 (PDF p. 171)"
+basis = "The heading read on the page; the Elenchus words it 'Judicium de stabilitate monachorum in locis in quibus se stabiles esse promiserunt'."
+
+[[containers.constituents]]
+author = "Anselm, as the heading names the work's editor; printed among Anselm's spuria"
+title = "Miraculum sancti Jacobi de milite"
+locator = "col. 335 (PDF p. 172), headed 'Miraculum sancti Jacobi a domino Anselmo editum'"
+basis = "The Elenchus; the heading read on the page. Which Anselm is meant is not settled here."
+
+[[containers.constituents]]
+author = "Anselm, as the Elenchus names the work's editor; printed among Anselm's spuria"
+title = "Miraculum grande sancti Jacobi de peregrino"
+locator = "col. 337 (PDF p. 173)"
+basis = "The Elenchus ('Miraculum grande S. Jacobi, ab Anselmo editum'); the heading read on the page. Which Anselm is meant is not settled here."
+
+[[containers.constituents]]
+author = "Eadmer of Canterbury"
+title = "Historia novorum"
+locator = "col. 347 (PDF p. 178), with Henschen's notes; Selden's notes follow at col. 523"
+basis = "The Elenchus; the heading 'Eadmeri Historia novorum' read on the page."
+
+[[containers.constituents]]
+author = "Eadmer of Canterbury"
+title = "De excellentia Virginis Mariae"
+locator = "col. 557 (PDF p. 283)"
+basis = "The Elenchus; the heading read on the page."
+
+[[containers.constituents]]
+author = "Eadmer of Canterbury"
+title = "De quatuor virtutibus quae fuerunt in beata Maria, ejusque sublimitate"
+locator = "col. 579 (PDF p. 294)"
+basis = "The Elenchus; the heading read on the page."
+
+[[containers.constituents]]
+author = "Eadmer of Canterbury"
+title = "De beatitudine coelestis patriae"
+locator = "col. 587 (PDF p. 298)"
+basis = "The Elenchus; the heading read on the page."
+
+[[containers.constituents]]
+author = "Eadmer of Canterbury"
+title = "De sancti Anselmi similitudinibus"
+locator = "col. 605 (PDF p. 307)"
+basis = "The Elenchus; the heading read on the page."
+
+[[containers.constituents]]
+author = "Eadmer of Canterbury"
+title = "Vita S. Wilfridi"
+locator = "col. 709 (PDF p. 359)"
+basis = "The Elenchus; the heading 'Vita S. Wilfridi Eboracensis episcopi auctore Eadmero' read on the page."
+
+[[containers.constituents]]
+author = "Eadmer of Canterbury"
+title = "Vita B. Bregwini"
+locator = "col. 753 (PDF p. 381)"
+basis = "The Elenchus; the heading read on the page."
+
+[[containers.constituents]]
+author = "Eadmer of Canterbury"
+title = "Vita S. Oswaldi"
+locator = "col. 761 (PDF p. 385)"
+basis = "The Elenchus; the heading read on the page."
+
+[[containers.constituents]]
+author = "Eadmer of Canterbury"
+title = "Vita S. Dunstani"
+locator = "beginning on cols. 785-786 (PDF p. 397); the Elenchus's figure reads 735, which falls within the Vita S. Wilfridi"
+basis = "The Elenchus; the heading 'Vita S. Dunstani archiepiscopi Cantuariensis auctore Eadmero monacho' read on the page."
+
+[[containers.constituents]]
+author = "Eadmer of Canterbury"
+title = "Epistola ad Glastonienses"
+locator = "col. 799 (PDF p. 404)"
+basis = "The Elenchus; the heading read on the page."
+
+[[containers.constituents]]
+author = "Eadmer of Canterbury"
+title = "Epistola ad monachos Wigornienses, de electione episcopi"
+locator = "col. 807 (PDF p. 408)"
+basis = "The Elenchus; the heading read on the page."
+
+[[containers.constituents]]
+author = "Nicholas, as the Elenchus names the writer"
+title = "Epistola ad Eadmerum, de primatu sedis Eboracensis in Scotia"
+locator = "col. 809 (PDF p. 409)"
+basis = "The Elenchus ('Nicolai Epistola ad Eadmerum, in S. Andreae cathedram electum'); the heading read on the page."
+
+[[containers.constituents]]
+author = "Anonymous monk of Rochester, a contemporary of Gundulf"
+title = "Vita Gundulfi"
+locator = "col. 813 (PDF p. 411)"
+basis = "The Elenchus and the heading, 'Vita Gundulfi episcopi Roffensis auctore monacho Roffensi coaetaneo'."
+
+[[containers.constituents]]
+author = "Philip I of France"
+title = "Epistolae et diplomata"
+locator = "col. 837 (PDF p. 423)"
+basis = "The Elenchus; the heading 'Philippi regis epistolae et diplomata' read on the page."
+
+[[containers.constituents]]
+author = "Philip I of France"
+title = "Juramentum"
+locator = "col. 839 (PDF p. 424), 'quo Bertradam pellicem, jubente pontifice Romano, se dimissurum pollicetur'"
+basis = "The Elenchus; the heading read on the page."
+
+[[containers.constituents]]
+author = "Anonymous"
+title = "Philippi I regis epitaphium triplex"
+locator = "col. 843 (PDF p. 426)"
+basis = "The Elenchus; the heading read on the page. The epitaphs are on Philip, not by him."
+
+[[containers.constituents]]
+author = "Hildebert of Le Mans"
+title = "Vita S. Hugonis"
+locator = "from cols. 845-846 (PDF p. 427), where the Bollandists' Commentarius praevius precedes it; the Elenchus gives 844"
+basis = "The Elenchus ('Vita S. Hugonis auctore Hildeberto, Cenomanensi episcopo, ex Aprili Bollandiano, tom. III'); the section heading read on the page."
+
+[[containers.constituents]]
+author = "Hugh of Cluny"
+title = "Epistolae"
+locator = "col. 927 (PDF p. 468), with letters of others to him"
+basis = "The Elenchus ('S. Hugonis Epistolae et variorum ad ipsum'); the heading read on the page."
+
+[[containers.constituents]]
+author = "Hugh of Cluny"
+title = "Statutum pro Alphonso rege Hispaniarum"
+locator = "col. 945 (PDF p. 477)"
+basis = "The Elenchus; the heading read on the page."
+
+[[containers.constituents]]
+author = "Hugh of Cluny"
+title = "Statuta quibus Lambertum abbatem S. Bertini veluti proprium Cluniaci monachum recipit"
+locator = "col. 945 (PDF p. 477)"
+basis = "The Elenchus; the heading read on the page."
+
+[[containers.constituents]]
+author = "Hugh of Cluny"
+title = "Exhortatio ad sanctimoniales Marciniacenses"
+locator = "col. 947 (PDF p. 478)"
+basis = "The Elenchus; the heading read on the page."
+
+[[containers.constituents]]
+author = "Hugh of Cluny"
+title = "Commonitorium ad successores suos pro iisdem sanctimonialibus"
+locator = "col. 949 (PDF p. 479)"
+basis = "The Elenchus; the heading read on the page."
+
+[[containers.constituents]]
+author = "Hugh of Cluny"
+title = "Imprecatio B. Hugonis abbatis"
+locator = "col. 951 (PDF p. 480)"
+basis = "The Elenchus; the heading read on the page."
+
+[[containers.constituents]]
+author = "Peter the Venerable"
+title = "Quid beatus Hugo narraverit in capitulo vigilia Natalis Domini"
+locator = "col. 953 (PDF p. 481), an extract"
+basis = "The Elenchus lists it under Hugh; the heading read on the page gives its source, 'Ex Petro Venerabili, lib. I Mirac., cap. 15'."
+
+[[containers.constituents]]
+author = "Anonymous (charters)"
+title = "Donationes piae Cluniacensibus factae sub regimine S. Hugonis"
+locator = "col. 955 (PDF p. 482)"
+basis = "The Elenchus; the heading read on the page."
+
+[[containers.constituents]]
+author = "Valram of Naumburg"
+title = "Epistola ad Ludovicum Thuringiae Landgravium"
+locator = "col. 985 (PDF p. 497)"
+basis = "The Elenchus; the heading 'Valrami epistola ad Ludovicum Thuringiae Landgravium cum refutatione' read on the page."
+
+[[containers.constituents]]
+author = "Stephen of Halberstadt"
+title = "Refutation of Valram's letter, issued under the Landgrave's name"
+locator = "with Valram's letter from col. 985 (PDF p. 497)"
+basis = "The heading: 'cum refutatione quam sub nomine Landgravii edidit Stephanus Halverstadiensis episcopus'; the Elenchus words it the same way."
+
+[[containers.constituents]]
+author = "Valram of Naumburg"
+title = "Epistola ad Ecclesiam Bambergensem"
+locator = "col. 991 (PDF p. 500)"
+basis = "The Elenchus; the heading read on the page."
+
+[[containers.constituents]]
+author = "Valram of Naumburg"
+title = "Epistola ad dominam Gertrudem, de vita S. Leonardi confessoris"
+locator = "col. 993 (PDF p. 501); the Elenchus's figure reads 983"
+basis = "The Elenchus; the heading 'Valrami epistola de vita S. Leonardi confessoris' read on the page."
+
+[[containers.constituents]]
+author = "Gilbert of Limerick"
+title = "Epistola ad episcopos Hiberniae de usu ecclesiastico"
+locator = "col. 995 (PDF p. 502)"
+basis = "The Elenchus; the heading read on the page."
+
+[[containers.constituents]]
+author = "Gilbert of Limerick"
+title = "De statu Ecclesiae"
+locator = "col. 997 (PDF p. 503)"
+basis = "The Elenchus; the heading 'Gilberti Lunicensis liber de statu Ecclesiae' read on the page."
+
+[[containers.constituents]]
+author = "Gilbert Crispin"
+title = "Disputatio Judaei cum Christiano de fide christiana"
+locator = "col. 1005 (PDF p. 507), with the epistola nuncupatoria to Anselm"
+basis = "The Elenchus, under 'GISLEBERTUS CRISPINUS ABBAS WESTMONASTERIENSIS', and its Aliena heading at col. 341, which refers forward to it; the heading read on the page."
+
+[[containers]]
+id = "artifact.edmund-bishop.on-the-origins-of-the-feast-of-the-conception.liturgica-historica-oxford-1918-essay-x.ia-pdf-ff5191e9"
+manifest_sha256 = "fa418f5c516673946aa5efeb6e701efcc3d7b20a6d8ed58a9e3c525114e24d0f"
+status = "resolved"
+basis = "Liturgica Historica (Oxford, 1918) entire, filed under its essay X. The volume's Contents (pp. xiii-xiv, PDF pp. 19-20 of this artifact), read in full on the page images: twenty-nine papers in two parts, Liturgical and Antiquarian, all by Edmund Bishop except VIII A, which the Contents ascribes to Mgr G. Mercati. Page figures are the Contents'. Not entered: the Addenda (p. 485), the General Index (p. 487) and the Index of MSS referred to (p. 503)."
+
+[[containers.constituents]]
+author = "Edmund Bishop"
+title = "The Genius of the Roman Rite"
+locator = "Part I, no. I, from p. 1"
+basis = "The Contents."
+
+[[containers.constituents]]
+author = "Edmund Bishop"
+title = "On the History of the Christian Altar"
+locator = "Part I, no. II, from p. 20"
+basis = "The Contents."
+
+[[containers.constituents]]
+author = "Edmund Bishop"
+title = "The Earliest Roman Mass Book (the Gelasianum)"
+locator = "Part I, no. III, from p. 39"
+basis = "The Contents."
+
+[[containers.constituents]]
+author = "Edmund Bishop"
+title = "On Some Early Manuscripts of the Gregorianum"
+locator = "Part I, no. IV, from p. 62"
+basis = "The Contents."
+
+[[containers.constituents]]
+author = "Edmund Bishop"
+title = "On the Early Texts of the Roman Canon"
+locator = "Part I, no. V, from p. 77"
+basis = "The Contents."
+
+[[containers.constituents]]
+author = "Edmund Bishop"
+title = "Kyrie Eleison: A Liturgical Consultation"
+locator = "Part I, no. VI, from p. 116"
+basis = "The Contents."
+
+[[containers.constituents]]
+author = "Edmund Bishop"
+title = "The Litany of Saints in the Stowe Missal"
+locator = "Part I, no. VII, from p. 137"
+basis = "The Contents."
+
+[[containers.constituents]]
+author = "Edmund Bishop"
+title = "'Spanish Symptoms'"
+locator = "Part I, no. VIII, from p. 165"
+basis = "The Contents."
+
+[[containers.constituents]]
+author = "Giovanni Mercati"
+title = "More 'Spanish Symptoms'"
+locator = "Part I, no. VIII A, from p. 203"
+basis = "The Contents: 'More \"Spanish Symptoms\" (by Mgr G. Mercati)'."
+
+[[containers.constituents]]
+author = "Edmund Bishop"
+title = "On the Origin of the Prymer"
+locator = "Part I, no. IX, from p. 211"
+basis = "The Contents."
+
+[[containers.constituents]]
+author = "Edmund Bishop"
+title = "On the Origins of the Feast of the Conception of the Blessed Virgin Mary"
+work_id = "work.edmund-bishop.on-the-origins-of-the-feast-of-the-conception"
+locator = "Part I, no. X, pp. 238-259"
+basis = "The owning edition, whose artifact this is; the Contents."
+
+[[containers.constituents]]
+author = "Edmund Bishop"
+title = "Origins of the Cope as a Church Vestment"
+locator = "Part I, no. XI, from p. 260"
+basis = "The Contents."
+
+[[containers.constituents]]
+author = "Edmund Bishop"
+title = "Holy Week Rites of Sarum, Hereford and Rouen Compared"
+locator = "Part I, no. XII, from p. 276"
+basis = "The Contents."
+
+[[containers.constituents]]
+author = "Edmund Bishop"
+title = "Of Six Candles on the Altar: An Enquiry"
+locator = "Part I, no. XIII, from p. 301"
+basis = "The Contents."
+
+[[containers.constituents]]
+author = "Edmund Bishop"
+title = "Angilbert's Ritual Order for Saint-Riquier"
+locator = "Part I, no. XIV, from p. 314"
+basis = "The Contents."
+
+[[containers.constituents]]
+author = "Edmund Bishop"
+title = "A Letter of Abbat Helisachar"
+locator = "Part I, no. XV, from p. 333"
+basis = "The Contents."
+
+[[containers.constituents]]
+author = "Edmund Bishop"
+title = "Some Ancient Benedictine Confraternity Books"
+locator = "Part II, no. XVI, from p. 349"
+basis = "The Contents."
+
+[[containers.constituents]]
+author = "Edmund Bishop"
+title = "A Benedictine Confrater of the Ninth Century"
+locator = "Part II, no. XVII, from p. 362"
+basis = "The Contents."
+
+[[containers.constituents]]
+author = "Edmund Bishop"
+title = "An Antiquary of the Ninth Century (Agnellus of Ravenna)"
+locator = "Part II, no. XVIII, from p. 370"
+basis = "The Contents."
+
+[[containers.constituents]]
+author = "Edmund Bishop"
+title = "About an Old Prayer Book"
+locator = "Part II, no. XIX, from p. 384"
+basis = "The Contents."
+
+[[containers.constituents]]
+author = "Edmund Bishop"
+title = "Gifts of Bishop Henry of Blois, Abbat of Glastonbury, to Winchester Cathedral"
+locator = "Part II, no. XX, from p. 392"
+basis = "The Contents."
+
+[[containers.constituents]]
+author = "Edmund Bishop"
+title = "From an Old Note-Book"
+locator = "Part II, no. XXI, from p. 402"
+basis = "The Contents."
+
+[[containers.constituents]]
+author = "Edmund Bishop"
+title = "How a Cathedral was Built in the Fourteenth Century (Milan Cathedral)"
+locator = "Part II, no. XXII, from p. 411"
+basis = "The Contents."
+
+[[containers.constituents]]
+author = "Edmund Bishop"
+title = "Character Sketches from Mediaeval Inventories"
+locator = "Part II, no. XXIII, from p. 422"
+basis = "The Contents."
+
+[[containers.constituents]]
+author = "Edmund Bishop"
+title = "Leaves from the Diary of a Papal Master of Ceremonies"
+locator = "Part II, no. XXIV, from p. 434"
+basis = "The Contents."
+
+[[containers.constituents]]
+author = "Edmund Bishop"
+title = "Pastor Dreygerwolt's Note-Book"
+locator = "Part II, no. XXV, from p. 444"
+basis = "The Contents."
+
+[[containers.constituents]]
+author = "Edmund Bishop"
+title = "Abbat Stengel"
+locator = "Part II, no. XXVI, from p. 453"
+basis = "The Contents."
+
+[[containers.constituents]]
+author = "Edmund Bishop"
+title = "Richelieu and the Benedictines"
+locator = "Part II, no. XXVII, from p. 462"
+basis = "The Contents."
+
+[[containers.constituents]]
+author = "Edmund Bishop"
+title = "Historical Critics on the Critical Art"
+locator = "Part II, no. XXVIII, from p. 475"
+basis = "The Contents."
+
+[[containers]]
+id = "artifact.sixth-provincial-council-of-baltimore.acta-et-decreta-1846.latin-concilia-provincialia-baltimori-1851.ia-pdf-3841a536"
+manifest_sha256 = "8e33aad9796ba544fe17fc02ce5de043028226ab821affd07205a1ee2f24baa1"
+status = "resolved"
+basis = "Concilia Provincialia Baltimori habita ab anno 1829 usque ad annum 1849 (Baltimore, 1851) entire, filed under the Sixth Provincial Council's acts and decrees, with the Plenary Council of 1852 bound after it. The collection's own 'INDEX ET ORDO PRAECIPUARUM RERUM, QUAE IN HOC LIBRO CONTINENTUR' (printed pp. 297-299, PDF pp. 301-303 of this artifact) and the 1852 council's title page (PDF p. 313) and 'INDEX ET ORDO RERUM' (PDF p. 377), read in full on the page images; the headings of the 1791 statutes and the 1810 articles read on their pages. Under each council the index lists its acts and decrees together with the synodal letters, papal briefs, letters of the Congregation de Propaganda Fide, responses of the Congregation of Rites and other documents printed with them. Each council is entered as one constituent holding what the index groups under it, as the library's record of the Sixth Council's acts and decrees includes the Holy See's approval; the documents within are named in the locators. Page figures are the index's, in each part's own pagination. Not entered: the Monitum (p. 9), and the lists of names and alphabetical index that close the 1852 part (PDF pp. 379-384)."
+
+[[containers.constituents]]
+author = "Diocesan Synod of Baltimore (1791)"
+title = "Statuta Synodi Baltimorensis anno 1791 celebratae"
+locator = "from p. 11 (PDF p. 13)"
+basis = "The index; the heading read on the page."
+
+[[containers.constituents]]
+author = "The Archbishop of Baltimore and the bishops of the United States (1810)"
+title = "Quidam ex articulis ecclesiasticae disciplinae, anno 1810 sanciti"
+locator = "from p. 25 (PDF p. 27)"
+basis = "The index; the heading, 'Quidam ex articulis ecclesiasticae disciplinae, quos Illmi ac Revmi DD. Archiepiscopus Baltimorensis et episcopi Americae Foederatae, communi consensu, anno 1810 sanxerunt', read on the page."
+
+[[containers.constituents]]
+author = "First Provincial Council of Baltimore"
+title = "Concilium Provinciale Baltimorense Primum"
+locator = "pp. 31-92: Epistola dedicatoria ad Summum Pontificem 31, Prooemium 33, Acta 34, Epistola synodalis 55, Epistola S. Congregationis de Propaganda Fide 60, Decretorum approbatio 61, Instructio circa Decreta 63, Decreta 72, Supplex libellus 86, a formula and three decrees on baptism and the paschal precept 87-92"
+basis = "The index, under 'CONCILIUM PROVINCIALE PRIMUM'."
+
+[[containers.constituents]]
+author = "Second Provincial Council of Baltimore"
+title = "Concilium Provinciale Baltimorense Secundum"
+locator = "pp. 95-117: Acta 95, Decreta 100, Epistola S. Congregationis de Propaganda Fide 107, Breve epistolare Gregorii PP. XVI 109, Bulla apostolica de dioecesum limitibus 111, Decretum de methodo servanda in episcoporum electione 117"
+basis = "The index, under 'CONCILIUM PROVINCIALE SECUNDUM'."
+
+[[containers.constituents]]
+author = "Third Provincial Council of Baltimore"
+title = "Concilium Provinciale Baltimorense Tertium"
+locator = "pp. 123-154: Acta 123, Epistola synodalis 133, Instructio circa Decreta 139, Decreta 141, Epistola S. Congregationis de Propaganda Fide 145, Decretorum approbatio 147, two dispensations and a letter on fasting 148-151, and two apostolic rescripts on the Caeremoniale and the Rituale Compendium 152-154"
+basis = "The index, under 'CONCILIUM PROVINCIALE TERTIUM'."
+
+[[containers.constituents]]
+author = "Fourth Provincial Council of Baltimore"
+title = "Concilium Provinciale Baltimorense Quartum"
+locator = "pp. 159-198: Acta 159, Decreta 169, Epistola synodalis 175, letters to the archbishops of Cologne and Posen 180 and to the Leopoldine Society 182, Breve epistolare Gregorii PP. XVI 184, Epistola S. Congregationis de Propaganda Fide 186, Decretorum approbatio 189, dispensations, offices and a response of the Congregation of Rites 190-195, Decretum circa bona ecclesiastica 198"
+basis = "The index, under 'CONCILIUM PROVINCIALE QUARTUM'."
+
+[[containers.constituents]]
+author = "Fifth Provincial Council of Baltimore"
+title = "Concilium Provinciale Baltimorense Quintum"
+locator = "pp. 207-228: Acta 207, Decreta 216, Epistola synodalis 220, Breve epistolare Gregorii PP. XVI 224, Epistola S. Congregationis de Propaganda Fide 226, Decretorum approbatio 228"
+basis = "The index, under 'CONCILIUM PROVINCIALE QUINTUM'."
+
+[[containers.constituents]]
+author = "Sixth Provincial Council of Baltimore"
+title = "Acta et decreta Concilii Provincialis Baltimorensis VI (1846)"
+work_id = "work.sixth-provincial-council-of-baltimore.acta-et-decreta-1846"
+locator = "pp. 233-258: Acta 233, Decreta 244, Conceduntur privilegia quaedam in honorem B. V. M. 246, Breve epistolare Pii PP. IX 248, Epistola S. Congregationis de Propaganda Fide 250, Decretorum approbatio 254, Decretum quo B. V. Maria harum Provinciarum Patrona instituitur 255, Responsa S. Congreg. Rituum circa festum Conceptionis B. V. M. 256, Formula juramenti ab Episcopis in Consecratione sua emittenda 258"
+basis = "The owning edition, whose artifact this is; the index, under 'CONCILIUM PROVINCIALE SEXTUM'."
+
+[[containers.constituents]]
+author = "Seventh Provincial Council of Baltimore"
+title = "Concilium Provinciale Baltimorense Septimum"
+locator = "pp. 263-291: Acta 263, Decreta 277, Petitio pro novis sedibus archiepiscopalibus erigendis 281, Epistola synodalis 282, Epistola ad Societatem Leopoldinam 285, Epistola S. Congregationis de Propaganda Fide 287, Decretorum approbatio 289, Decretum S. Congregat. circa episcoporum electionem 290, Decretum de finibus dioecesum Pittsburgensis et Philadelphiensis 291"
+basis = "The index, under 'CONCILIUM PROVINCIALE SEPTIMUM'."
+
+[[containers.constituents]]
+author = "Plenary Council of Baltimore (1852)"
+title = "Concilium Plenarium totius Americae Septentrionalis Foederatae, Baltimori habitum anno 1852"
+locator = "bound after the provincial councils from its own title page (PDF p. 313; Baltimore: John Murphy, 1853) and separately paginated: Breve apostolicum 3, Litterae indictionis 5, Acta 7, Decreta 43, Epistola Patrum ad Summum Pontificem 53, Decretum pro synodi confirmatione 56, a decree and two indults 57-59, and two letters of the Prefect of the Congregation de Propaganda Fide 61 and 63"
+basis = "The title page and the 'INDEX ET ORDO RERUM' (PDF p. 377), read on the page images."

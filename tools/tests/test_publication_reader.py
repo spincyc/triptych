@@ -84,6 +84,7 @@ class PublicationReaderTest(unittest.TestCase):
 
     def test_anchor_collisions_and_unsafe_labels_do_not_change_existing_ids(self):
         key = self.add("work", title='Title <script> & "quoted"')
+        self.add("work-other", title="Other")
         body = '<h2 id="reader-content">Text &lt;source&gt;</h2><p id="reader-content-2">A</p>'
         page = reader.wrap(body, self.contexts()[key], "web/gpt/work.html")
         self.assertIn('data-reader-content id="reader-content-3"', page)
@@ -172,6 +173,117 @@ class PublicationReaderTest(unittest.TestCase):
             self.assertEqual(tool.rewrite_links("library/test.md", "library/test.html",
                              "[Synthesis](../pdf/gpt/propers/temporal/66-companion.pdf)", {key}),
                              "[Homily](66-companion.html)")
+
+    def test_liturgical_series_ordering_and_prefix_trimming(self):
+        # 1962 seasonal handbooks follow liturgical-year order, not A-Z.
+        for slug in ("easter", "advent", "septuagesima", "christmas"):
+            self.add(f"liturgy/roman-rite/1962/seasons/{slug}", provider="gemini",
+                     roles=("canonical",), kind="seasonal-handbook-1962")
+        # Postconciliar seasonal handbooks follow liturgical-year order.
+        for slug in ("lent", "advent", "ordinary-time", "christmas-time"):
+            self.add(f"liturgy/roman-rite/postconciliar/en-us/seasons/{slug}", provider="gpt",
+                     roles=("canonical",), kind="seasonal-handbook-postconciliar")
+        # Altar server guides group across kinds in catalog order.
+        for slug, kind in (
+            ("03-solemn-mass-cue-cards", "server-cards"),
+            ("01-low-mass-flash-cards", "server-cards"),
+            ("02-missa-cantata", "server-sung"),
+            ("01-low-mass", "server-low-mass"),
+            ("01-low-mass-trainer-manual", "server-trainer"),
+        ):
+            self.add(f"liturgy/roman-rite/1962/reference/altar-server-guides/{slug}",
+                     roles=("canonical",), kind=kind)
+        # Sanctuary pictorial dictionaries order comprehensive first and trim shared long prefix.
+        prefix = "The Illustrated Dictionary of the Postconciliar Roman Sanctuary: "
+        for slug, suffix in (
+            ("sacristan", "Sacristan Edition"),
+            ("altar-server", "Altar Server Edition"),
+            ("comprehensive", "Comprehensive Edition"),
+            ("general-reader", "General Reader Edition"),
+        ):
+            self.add(f"liturgy/roman-rite/postconciliar/2008-latin/reference/roman-sanctuary-dictionary/{slug}",
+                     provider="gemini", roles=("canonical",),
+                     kind="pictorial-dictionary-postconciliar", title=prefix + suffix)
+        # Core & reference works group across ordinary/ and reference/ per rite.
+        self.add("liturgy/roman-rite/1962/reference/liturgical-calendar", roles=("canonical",), kind="calendar-reference")
+        self.add("liturgy/roman-rite/1962/ordinary/00-ordinary-of-the-mass", roles=("canonical",), kind="mass-ordinary")
+        self.add("liturgy/roman-rite/1962/reference/assembling-the-mass", roles=("canonical",), kind="assembly-reference")
+        self.add("liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/reference/liturgical-calendar",
+                 roles=("canonical",), kind="calendar-reference")
+        self.add("liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/ordinary/00-order-of-mass",
+                 roles=("canonical",), kind="mass-ordinary")
+
+        ctxs = self.contexts()
+        self.assertEqual(
+            [row["owner"].rsplit("/", 1)[-1] for row in ctxs[("gemini", "liturgy/roman-rite/1962/seasons/advent")]["choices"]],
+            ["advent", "christmas", "septuagesima", "easter"],
+        )
+        self.assertEqual(
+            [row["owner"].rsplit("/", 1)[-1] for row in ctxs[("gpt", "liturgy/roman-rite/postconciliar/en-us/seasons/advent")]["choices"]],
+            ["advent", "christmas-time", "ordinary-time", "lent"],
+        )
+        self.assertEqual(
+            [row["owner"].rsplit("/", 1)[-1] for row in ctxs[("gpt", "liturgy/roman-rite/1962/reference/altar-server-guides/01-low-mass")]["choices"]],
+            ["01-low-mass", "01-low-mass-trainer-manual", "01-low-mass-flash-cards", "02-missa-cantata", "03-solemn-mass-cue-cards"],
+        )
+        dict_ctx = ctxs[("gemini", "liturgy/roman-rite/postconciliar/2008-latin/reference/roman-sanctuary-dictionary/comprehensive")]
+        self.assertEqual(
+            [row["owner"].rsplit("/", 1)[-1] for row in dict_ctx["choices"]],
+            ["comprehensive", "altar-server", "sacristan", "general-reader"],
+        )
+        dict_page = reader.wrap('<h2 id="intro">Intro</h2>', dict_ctx,
+                                "web/gemini/liturgy/roman-rite/postconciliar/2008-latin/reference/roman-sanctuary-dictionary/comprehensive.html")
+        self.assertIn(f'title="{prefix}Comprehensive Edition" selected>Comprehensive Edition</option>', dict_page)
+        self.assertIn(f'title="{prefix}Sacristan Edition">Sacristan Edition</option>', dict_page)
+        self.assertEqual(
+            [row["owner"].rsplit("/", 1)[-1] for row in ctxs[("gpt", "liturgy/roman-rite/1962/ordinary/00-ordinary-of-the-mass")]["choices"]],
+            ["00-ordinary-of-the-mass", "assembling-the-mass", "liturgical-calendar"],
+        )
+        self.assertEqual(
+            [row["owner"].rsplit("/", 1)[-1] for row in ctxs[("gpt", "liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/ordinary/00-order-of-mass")]["choices"]],
+            ["00-order-of-mass", "liturgical-calendar"],
+        )
+
+    def test_single_choice_single_output_and_thin_print_omit_redundant_chrome(self):
+        solo = self.add("solo/doc", roles=("canonical",), kind="article")
+        ctxs = self.contexts()
+        web_page = reader.wrap('<h2 id="s1">One</h2>', ctxs[solo], "web/gpt/solo/doc.html")
+        self.assertNotIn("data-reader-document-select", web_page)
+        self.assertNotIn("publication-reader__treatments", web_page)
+        self.assertIn("publication-reader__identity", web_page)
+        self.assertIn("publication-reader__toc", web_page)
+        self.assertIn("data-reader-progress", web_page)
+        self.assertIn("data-reader-copy-link", web_page)
+
+        print_page = reader.wrap('<article class="native-print-landing"><h1>Title</h1></article>',
+                                 ctxs[solo], "print/gpt/solo/doc.html")
+        self.assertNotIn("publication-reader__toc", print_page)
+        self.assertNotIn("data-reader-progress", print_page)
+        self.assertNotIn("data-reader-copy-link", print_page)
+        self.assertNotIn("publication-reader__identity", print_page)
+        self.assertNotIn("publication-reader__treatments", print_page)
+        self.assertNotIn("publication-reader__toolbar", print_page)
+
+        # Multi-output print page keeps Treatments nav but does not mark a web/ route aria-current="page".
+        multi = self.add("propers/temporal/01-advent")
+        multi_print = reader.wrap('<article class="native-print-landing"><h1>Advent</h1></article>',
+                                  self.contexts()[multi], "print/gpt/propers/temporal/01-advent.html")
+        self.assertIn("publication-reader__treatments", multi_print)
+        self.assertNotIn('aria-current="page"', multi_print)
+        self.assertNotIn("publication-reader__toc", multi_print)
+
+    def test_long_handbook_toc_groups_subsections_under_chapter_disclosures(self):
+        key = self.add("liturgy/roman-rite/1962/seasons/advent", roles=("canonical",), kind="seasonal-handbook-1962")
+        parts = []
+        for chapter in range(1, 11):
+            parts.append(f'<h2 id="ch-{chapter}">Chapter {chapter}</h2>')
+            for sub in range(1, 5):
+                parts.append(f'<h3 id="ch-{chapter}-{sub}">Sub {chapter}.{sub}</h3>')
+        page = reader.wrap("".join(parts), self.contexts()[key], "web/gpt/liturgy/roman-rite/1962/seasons/advent.html")
+        self.assertIn('class="publication-reader__section-level-2 publication-reader__toc-chapter"', page)
+        self.assertIn('<a data-reader-section href="#ch-1">Chapter 1</a>', page)
+        self.assertIn('<details class="publication-reader__toc-group"><summary aria-label="Subsections of Chapter 1"></summary>', page)
+        self.assertIn('href="#ch-10-4">Sub 10.4</a>', page)
 
 
 if __name__ == "__main__":
