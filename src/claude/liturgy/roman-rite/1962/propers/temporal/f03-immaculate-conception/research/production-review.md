@@ -916,3 +916,77 @@ of the three editions cites the letter.
 - The study reader converts with every changed passage as written above. Its
   conversion is no longer the one web review 0 inspected, so `web-edition.toml`
   still records that inspection and the reader awaits a fresh one.
+
+### Correction review 1 (independent), 2026-12-03
+
+A fresh reviewer, who had not seen the correction being made, checked every
+changed sentence and record of the two correction commits at its witness.
+
+| ID | File:line | Grade | Defect | Repair direction |
+| --- | --- | --- | --- | --- |
+| COR-001 | `research/production-review.md` 883-885; 817-819 | blocking | The "Not changed" entry says that the page prints *æthera* in the Lesson without an accent and that both records follow the page there. The page prints *ǽthera*, with the same accented *æ* as *quǽsumus* in the Collect (printed p. 437, PDF p. 518, read at 400 dpi). The entry uses this misreading to limit the *fi* rule, and the WEB-001 paragraph's statement that the apparatus's "Every Latin form is the 1962 page's" is now "true without change" is false (COR-002). | Correct both statements in this section and record the repair. Remove the *æthera* reason for limiting the rule: the rule is then simply that the page's forms are given. |
+| COR-002 | `sections/05-appointed-texts.tex` 116, 160, 307; `propers/verified.md` 248, 312, 452; `sections/90-apparatus.tex` 31; `sections/concise/90-apparatus.tex` 23 | revise | Apart from the *fi* ligature, three Latin forms in the study's appointed texts and in the verified text are not the page's. The Lesson has *æthera* where the page has *ǽthera* (p. 437). The Gradual has *mulíeribus* where the page has *muliéribus* (p. 438), which is also how the Gospel and Offertory on that page, and both records, print the word. The Preface has *beátæ Maríæ semper Vírginis* where the page has *beátæ Mariæ*, without an accent (p. 294, PDF p. 375, read at 300 dpi). The "Every Latin form" statements in both studies' apparatus and in verified.md's Provenance are therefore still not true. These errors are older than the correction and of the same kind as WEB-001, and no reader is misled about any word. | Following the rule this correction adopted, print *ǽthera*, *muliéribus* and *Mariæ* in section 05. Extend verified.md's dated note so that it supersedes the three forms (Provenance, items 4, 5 and 11). Update this section and the contribution line. |
+| COR-003 | `sections/05-appointed-texts.tex` 356 | revise | The sentence quotes the Vulgate's Ps 86:3 without accents, *Gloriosa dicta sunt de te, civitas Dei*, and then names the words the antiphon replaces as *cívitas Dei*. The same two Vulgate words are printed two ways in one sentence. Under the rule of item 10, which gives the Vulgate's words as its text prints them, the second should read *civitas Dei*. Section 10 line 268 and concise themes line 137 are not defects. There the replaced words are the psalm's as the Missal itself prints them: the Tract on p. 438 has *cívitas Dei* (seen on the page image), and section 10 line 272 quotes it. | Print *civitas Dei* at line 356. In the dated note, record that verified.md lines 501-502 follow the same pattern. Replace the "Not changed" entry (lines 886-892) with this result. |
+| COR-004 | `sections/40-all-fair-bride-and-city.tex` 63-72 | revise | After the SYN-008 cut, the paragraph that begins at line 67 repeats the one before it. Lines 63-65 say that "Jerome and Augustine differ on what the bride stands for, the Church's beginners or the whole body united to its Head. They agree that she belongs to the Church". Lines 68-70 then say "Jerome's bride is the Church's beginners; Augustine's is the body … Both read the bride as the Church". The cut removed the only new matter the later sentence carried. | Say it once. Drop the restatement at lines 68-70, so that the paragraph goes from the Introit's verse to Mary in the bride's place, clothed with Christ. |
+| COR-005 | `research/production-review.md` 831; 842-848 | revise | The RES-017 note describes three of the records it names inexactly. First, the "Not commentary" listing of *Ep.* 54.3 is in `research/scope.md` section 5.1 (line 1167), not section 13. Second, the note says the letter takes the disposition the *De virginibus* I.7.38 row "already has", but that row has the extent Cant 4:7-8 and the missing criteria `constituent-segment`, `passage-record` and `harvest-alias-group`, without `natural-excerpt-boundary`. Third, the library has work records for Jerome's Letters 18, 78, 106 and 108, though none for Letter 54. | Cite section 5.1. Say that the letter takes the Ambrose locus's relationship and disposition with its own extent and criteria, and give the reason for `natural-excerpt-boundary`. Say "no work record of Letter 54". |
+| COR-006 | `research/production-review.md` 767-768; 781 | revise | The correction's own account has two slips. The STU-016 entry gives the feria's words as *purificátis méntibus*, the unmarked omission that item 9 corrects. The STU-019 entry says the concise commentary "already had this form", but the concise sets "keep holy-day" outside the quotation marks (`sections/concise/10-commentary.tex` 252-253). | Mark the omission at line 781, and say that the concise quotation begins at "clothed". Item 9 may also note that the sealed `research/scope.md` section 4.8 lists the phrase without *tibi*. |
+
+Verified at source. The 1962 facsimile was fetched whole, and it matched its
+recorded SHA-256 and byte length (82,815,941 bytes). PDF pp. 518, 519 and 506
+were rendered at 400 dpi and p. 375 at 300 dpi, and all four were read in
+enlarged crops. All 14 Latin bodies of the study's appointed texts were
+collated against them word by word and accent by accent:
+
+- 10 agree with the page;
+- the Secret leaves out the page's alternative *(commemoratióne)*, as the
+  apparatus says;
+- 3 differ (COR-002).
+
+On the page, *fieret*, *filiis* and *filii* are set without an accent under
+the *fi* ligature, *Fílio* and *Fílii* carry the accent, and *Sacrificiis* and
+*proficiant* (no. 1789) are set without one. The WEB-001 rule is therefore the
+page's. It agrees with the Claude records of the Fourteenth and Fifteenth
+Sundays after Pentecost, with the profile's text control, and with
+`guidance/propers-for-agents.md`, which counts accents as a transformation.
+It is applied wherever the three words occur: they stand only in the study's
+Lesson, and neither the concise study nor the homily quotes them. The two
+dated notes in verified.md add text and change none of its words. Item 9's
+*purificátis tibi méntibus* (no. 1782), the feria Postcommunion (no. 1784)
+and the Tract's *cívitas Dei* (p. 438) were read on the page images.
+
+Six tracked artifacts were hashed against their records and read at their
+loci:
+
+- Ambrose, *Expositio evangelii secundum Lucam* II.8-9 (HOM-008);
+- Cyril, *Catecheses* XIX.10 (STU-019);
+- Jerome, *Ep.* 54.3 (RES-017);
+- the Clementine Vulgate, Judith 13:23 (item 10);
+- Augustine, *De doctrina christiana* III.31.44 and Sermon 91.8, each in its
+  own NPNF volume (SYN-008).
+
+The records were also checked: the two disposition rows, scope sections 4.5,
+4.8 and 5.1, reading A of `research/interpretations.md`, and the witnesses
+that STU-018's sentence covers. Each of the eight advisories is resolved in
+substance in every edition it concerned. The changed reader-facing sentences
+read as plain prose and carry no pipeline language, and the new records hold
+no machine path or session identifier.
+
+The three readers were converted with `tools/web-edition` into a scratch
+directory. Their conversion SHA-256 values are: study
+`44ebe9ec3d518c2f20141f299773926003a6b756e0a4d4a00b0db12be65fd985`, concise
+`94f1a5f4dcedb10a4fb6ef49ff9679b3213474eb9ca3c1205ef47c10a5217f62`, homily
+`ea37deee488522b0017801c2837f2fd5312a38ae5e36e3807dedbc5c2fa2b69f`.
+`tools/tpt web-edition check` passed for the leaf's 3 outputs. Every changed
+passage renders with its italics and curly quotation marks. Each ellipsis is
+followed by a no-break space, as the leaf's other ellipses are.
+
+Not reached:
+
+- the PL 24 page image for Jerome on Isa 61:10 (his quotation is unchanged,
+  and its binding was relied on);
+- the Lasance and Mame page images (the English quoted is the study's
+  unchanged Lasance text);
+- native print, which was not rebuilt, so the page counts were not checked
+  again.
+
+Disposition: `CHANGES_REQUIRED` (1 blocking, 5 revise).
