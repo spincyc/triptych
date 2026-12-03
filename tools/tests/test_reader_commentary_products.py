@@ -90,6 +90,22 @@ class CommentaryReaderTests(unittest.TestCase):
             with self.subTest(path=path):
                 self.assert_product(path)
 
+    def test_disjoint_psalm_exposition_and_royal_promise_resolve_one_source(self):
+        identifier = "passage.augustine.de-civitate-dei.dods-1871.17.9"
+        expected = {("Ps", 88, 4, 88, 5), ("Ps", 88, 20, 88, 38), ("2Kings", 7, 14, 7, 15)}
+        for path, token in [("21-ps/088", "Ps"), ("10-kings-2/007", "2Kings")]:
+            spine = self.assert_product("structure/catena/" + path + ".json")
+            row, = (row for row in spine["fragments"] if row["id"] == identifier)
+            self.assertEqual(row["extent"]["token"], token)
+            self.assertEqual(set(_catena.fragment_extents(row)), expected)
+        body = self.assert_product(f"structure/catena/text/{identifier}.json")
+        passage = self.index.record(identifier)
+        source = body["source_record"]
+        self.assertEqual(body["text"], passage["text"])
+        self.assertEqual(source["edition_id"], passage["edition_id"])
+        self.assertEqual(source["artifact_sha256"], passage["artifact_sha256"])
+        self.assertEqual(source["physical_line_ranges"], passage["physical_line_ranges"])
+
     def test_selected_text_does_not_load_other_passage_bodies(self):
         path = next(path for path in self.expected
                     if path.startswith("structure/catena/text/") and "origen" in path)

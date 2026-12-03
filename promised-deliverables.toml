@@ -17,6 +17,72 @@ state = "in_progress"
   status = "open"
 
 [[deliverables]]
+id = "septuagint-source-cross-index-2026-12-01"
+owner = "guidance/bibles-for-agents.md"
+promise = "Identify, source, index and cross-index the Septuagint with edition-native text and the Catena's book and commentary records."
+state = "candidate"
+
+  [[deliverables.requirements]]
+  id = "witnesses"
+  criterion = "Every member of the selected Greek witness is accounted for with an authoritative edition identity, native locators and checked acquisition and reuse evidence. Material absent from the edition is named where it affects coverage."
+  status = "pass"
+  evidence = ["src/sources/works/swete/old-testament-in-greek", "THIRD_PARTY.md"]
+
+  [[deliverables.requirements]]
+  id = "cross-index"
+  criterion = "Offline lookups work in native and canonical directions, distinguish recensions and appendices, preserve native verse designations and use only reviewed verse correspondences."
+  status = "pass"
+  evidence = ["tools/index-bible", "docs/septuagint-index.md", "src/sources/inventories/septuagint-crosswalk-v1.toml"]
+
+  [[deliverables.requirements]]
+  id = "commentary"
+  criterion = "All 46 Catholic Old Testament books can be traced to their held Catena fragments and reviewed source leads, with specific witness qualifications."
+  status = "pass"
+  evidence = ["src/sources/commentary/septuagint-book-witnesses.yaml", "src/sources/commentary/fragment-loci.yaml"]
+
+  [[deliverables.requirements]]
+  id = "verification"
+  criterion = "Replay the coverage, source, resolver and generated-index checks on the local branch and record significant limitations."
+  status = "pass"
+  evidence = ["PROJECT-WORK.md", "tools/tests/test_septuagint.py", "tools/tests/test_septuagint_crosswalk.py", "release/browser-products.json", "src/index/corpus/index.json"]
+
+  [[deliverables.requirements]]
+  id = "main-publication"
+  criterion = "Reconcile the Catena and Septuagint changes with current main, push the verified tree to GitHub main, and verify the automatic Pages deployment and live Catena."
+  status = "open"
+  evidence = ["PROJECT-WORK.md", "docs/septuagint-index.md", "release/browser-products.json"]
+
+[[deliverables]]
+id = "catena-held-loci-and-navigation-2026-11-30"
+owner = "guidance/catena.md"
+promise = "Resolve documented Catena source and cross-reference holds where the witnesses permit, and repair reproducible reading and navigation defects."
+state = "complete"
+
+  [[deliverables.requirements]]
+  id = "source-review"
+  criterion = "The English source candidates reviewed have evidence-based dispositions. Any newly admitted text identifies its edition, translator, natural unit and publication basis."
+  status = "pass"
+  evidence = ["src/sources/commentary/held-passage-review.yaml", "src/sources/commentary/translation-absences.yaml", "src/sources/commentary/fragment-loci.yaml"]
+
+  [[deliverables.requirements]]
+  id = "multiple-loci"
+  criterion = "Review the eleven held multiple-locus candidates against their texts. The admitted relations reach each reviewed address in both readers, preserve a single fragment identity and exclude gaps and incidental citations."
+  status = "pass"
+  evidence = ["scripts/_catena.py", "src/web/browser/catena/catena-model.js", "tools/tests/test_catena_projection.py", "tools/tests/test_lectern_catena_snippets.py"]
+
+  [[deliverables.requirements]]
+  id = "reader-navigation"
+  criterion = "Reproduce and repair passage navigation and disclosure problems on the Catena reader and verify the resulting interactions."
+  status = "pass"
+  evidence = ["src/web/browser/catena/catena.js", "tools/tests/catena_recovery_focus_gate.mjs", "tools/tests/test_catena_production.py"]
+
+  [[deliverables.requirements]]
+  id = "integrated-checks"
+  criterion = "Verify the affected source, index, browser products and reading paths on the local workspace branch and record the measured outcome and remaining source limits."
+  status = "pass"
+  evidence = ["PROJECT-WORK.md", "release/browser-products.json", "src/index/readers.json", "src/index/commentary/catalog.json"]
+
+[[deliverables]]
 id = "gpt-1962-advent-3-2026-12-13"
 owner = "PROJECT-WORK.md"
 promise = "Run the GPT 1962 propers workflow for the Third Sunday of Advent on 13 December 2026 and publish the reviewed study, concise companion and homily to main."

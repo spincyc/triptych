@@ -1,0 +1,897 @@
+# Book- and edition-specific guides to Catholic and ancient Christian exegesis.
+# Each link describes the text or edition actually checked. A witness is a
+# bibliographic reference. Admission of a commentary body to the Catena is
+# recorded only in fragment-loci.yaml. The book-level harvest is a register
+# of leads. Both registers join on the canonical token. A held_example points
+# to one admitted passage; the complete list includes additional_extents.
+# Native keys identify members of edition.swete.old-testament-in-greek.first1kgreek-tei-ed91552c.
+# A native_chapter limits a witness to the named constituent of that member.
+# A reception parallel alone establishes neither Swete's readings nor a verse map.
+schema: 1
+fragment_register: src/sources/commentary/fragment-loci.yaml
+harvest_register: src/sources/commentary/book-commentary-audit.yaml
+witnesses:
+  glossa-irht:
+    author: Medieval Latin glossators
+    title: Glossa ordinaria cum Biblia latina
+    edition: Martin Morard et al., eds., Sacra Pagina, IRHT–CNRS, electronic edition
+    language: la
+    url: https://gloss-e.irht.cnrs.fr/php/editions.php?id=glo
+    rights: Modern electronic edition. References only.
+    tradition: Latin biblical text with marginal and interlinear exegesis. Attribution labels refer
+      to the gloss as printed.
+  theodoret-octateuch-cua:
+    author: Theodoret of Cyrus
+    title: The Questions on the Octateuch
+    edition: John F. Petruccione, Greek text; Robert C. Hill, English translation. The Catholic University
+      of America Press, 2007, 2 vols.
+    language: grc / en
+    url: https://toc.library.ethz.ch/objects/pdf/z01_978-0-8132-1498-6_01.pdf
+    rights: Modern edition. Title and contents consulted for bibliographic scope.
+    tradition: Greek patristic questions on the Octateuch. The contents establish book identity only.
+  theodoret-kingdoms-pg80:
+    author: Theodoret of Cyrus
+    title: Quaestiones in libros Regnorum et Paralipomenon
+    edition: J.-P. Migne, Patrologia Graeca 80; Greek electronic text with embedded PG columns, University
+      of the Aegean project
+    language: grc
+    url: https://www.matia.gr/pisth/pdf/pg_migne/Theodoretus_of_Cyrrhus_PG_80-84/Quaestiones_in_libros_Regnorum_et_Paralipomenon.pdf
+    rights: Historical PG print is public domain in the United States. Digital transcription referenced
+      only.
+    tradition: Greek questions following four Kingdoms and two Paralipomena. The prologue discusses
+      difficulties arising from translation.
+  cyril-twelve-pusey:
+    author: Cyril of Alexandria
+    title: In XII Prophetas
+    edition: Philip Edward Pusey, ed., Clarendon Press, Oxford, 1868, vols. I–II. Leipzig First1KGreek
+      EpiDoc edition (2016), CTS tlg4090.tlg001.1st1K-grc1.
+    language: grc
+    url: https://github.com/OpenGreekAndLatin/First1KGreek/blob/ed91552c52530c8f5a3ddf2dd767e899372a804c/data/tlg4090/tlg001/tlg4090.tlg001.1st1K-grc1.xml
+    rights: The TEI edition declares CC BY-SA 4.0. The 1868 printing is public domain in the United
+      States. References only.
+    tradition: Greek scriptural lemmata with continuous interpretation. A book heading places the
+      reader in Cyril’s text; fine-grained comparison with Swete requires a separate reading.
+  irenaeus-heresies-v35:
+    author: Irenaeus of Lyons
+    title: Against Heresies
+    edition: Book V, English version after Alexander Roberts and William Rambaut, edited for New Advent
+      by Kevin Knight.
+    language: en
+    url: https://www.newadvent.org/fathers/0103535.htm
+    rights: The retained New Advent delivery has unresolved redistribution rights. Reference only.
+    tradition: Reception of a passage identified by its wording. Irenaeus introduces it in the name
+      of Jeremiah.
+    work_id: work.irenaeus.adversus-haereses
+    edition_id: edition.irenaeus.adversus-haereses.2026-11-29-new-advent
+    artifact_id: artifact.irenaeus.adversus-haereses.2026-11-29-new-advent.book-5-chapter-35-4dda7923
+  rabanus-stockholm-a138:
+    author: Rabanus Maurus (catalogue attribution)
+    title: Commentaries on Maccabees, Ezra and Nehemiah, and Judith
+    edition: National Library of Sweden, A 138, thirteenth-century Latin manuscript; Manuscripta catalogue,
+      item 101126
+    language: la
+    url: https://manuscripta.se/ms/101126
+    rights: Manuscript described by its holding institution. Reference only.
+    tradition: Carolingian Latin exegesis in a later manuscript. The catalogue distinguishes the sections
+      and their incipits.
+  rabanus-esther-pl109:
+    author: Rabanus Maurus
+    title: Expositio in librum Esther
+    edition: J.-P. Migne, Patrologia Latina 109; text-only historical Latin retained from Wikisource.
+    language: la
+    url: https://la.wikisource.org/wiki/Expositio_in_librum_Esther_(Rabanus_Maurus)
+    rights: The retained text-only derivative is public domain in the United States; the delivery
+      wrapper is restricted.
+    tradition: The preface at 635C–636C expressly excludes the appended Greek additions from Rabanus’s
+      exposition.
+    work_id: work.rabanus-maurus.expositio-in-librum-esther
+    edition_id: edition.rabanus-maurus.expositio-in-librum-esther.2026-10-12-migne-pl109-wikisource
+    artifact_id: artifact.rabanus-maurus.expositio-in-librum-esther.2026-10-12-migne-pl109-wikisource.esther-text-6ee8f395
+  augustine-city-xviii:
+    author: Augustine of Hippo
+    title: De civitate Dei
+    edition: Marcus Dods, ed., The Works of Aurelius Augustine, Edinburgh, T. & T. Clark, 1871, vol.
+      II. Book XVIII translated by George Wilson.
+    language: en
+    url: https://www.gutenberg.org/ebooks/45305
+    rights: Public-domain Edinburgh text in the United States. The normalized historical text is held.
+    tradition: Latin Christian interpretation in an English edition. The three youths’ contest identifies
+      Greek Esdras A independently of its Latin title.
+    work_id: work.augustine.de-civitate-dei
+    edition_id: edition.augustine.de-civitate-dei.dods-1871
+    artifact_id: artifact.augustine.de-civitate-dei.dods-1871.pg45305-body-lf
+  athanasius-marcellinus:
+    author: Athanasius of Alexandria
+    title: Epistula ad Marcellinum de interpretatione Psalmorum
+    edition: J.-P. Migne, Patrologia Graeca 27, col. 37, Greek and Latin; Migne Reading Room transcription.
+    language: grc / la
+    url: https://www.mignereadingroom.org/PG/27/mt/epistola_ad_marcellinum/35-40.html#PG27-37
+    rights: Historical print public domain in the United States; modern translation and markup referenced
+      only.
+    tradition: An explicit use of the supernumerary Davidic Psalm in the Greek Psalter.
+  apostolic-constitutions:
+    author: Anonymous late-antique compiler
+    title: Apostolic Constitutions
+    edition: Ante-Nicene Fathers VII, trans. James Donaldson; New Advent revision by Kevin Knight.
+    language: en
+    url: https://www.newadvent.org/fathers/07152.htm
+    rights: Historical translation distinct from modern web revision. Reference only.
+    tradition: An early Christian church order which quotes and interprets a prayer. The apostolic
+      framing does not establish apostolic authorship.
+  origen-africanus:
+    author: Origen of Alexandria
+    title: Letter to Africanus
+    edition: Frederick Crombie, trans., Ante-Nicene Fathers IV; New Advent revision by Kevin Knight.
+    language: en
+    url: https://www.newadvent.org/fathers/0414.htm
+    rights: Historical translation distinct from modern web revision. Reference only.
+    tradition: Origen expressly distinguishes his copies of the Seventy and Theodotion. His own comparison
+      predates Swete’s edition.
+  tertullian-apparel:
+    author: Tertullian
+    title: De cultu feminarum
+    edition: S. Thelwall, trans., Ante-Nicene Fathers IV; New Advent revision by Kevin Knight.
+    language: en
+    url: https://www.newadvent.org/fathers/0402.htm
+    rights: Historical translation distinct from modern web revision. Reference only.
+    tradition: Early Latin reception of Enoch; the form of the text available to Tertullian is undetermined.
+  tertullian-scorpiace:
+    author: Tertullian
+    title: Scorpiace
+    edition: S. Thelwall, trans., Ante-Nicene Fathers III; New Advent revision by Kevin Knight.
+    language: en
+    url: https://www.newadvent.org/fathers/0318.htm
+    rights: Historical translation distinct from modern web revision. Reference only.
+    tradition: Early Latin reception of the letter to the exiles. Its verse divisions vary across
+      editions.
+  gregory-maccabees:
+    author: Gregory of Nazianzus
+    title: Oration XV, In praise of the Maccabees
+    edition: Greek text of Oration 15, also printed in J.-P. Migne, Patrologia Graeca 35, cols. 912–933.
+    language: grc
+    url: https://deltoi.com/grc/gregory-nazianzus/gregory-orations/chapter-15
+    rights: Historical Greek in public domain in the United States. Digital presentations referenced
+      only.
+    tradition: Greek Christian festival oration. The governing power of reason distinguishes the book
+      invoked from a generic reference to the martyrs.
+  swete-introduction:
+    author: Henry Barclay Swete
+    title: An Introduction to the Old Testament in Greek
+    edition: Cambridge University Press, historical introduction; Part II, chapter III, third book
+      of Maccabees, pp. 278–280. CCEL electronic edition.
+    language: en
+    url: https://www.ccel.org/ccel/swete/greekot.iv.iii.html#iv.iii-p46
+    rights: Historical printed edition, public domain in the United States. Reference only.
+    tradition: Modern scholarly notes on Greek manuscripts, lists and historical setting. Swete is
+      a modern Anglican scholar.
+  ryle-james-psalms-solomon:
+    author: Herbert Edward Ryle and Montague Rhodes James
+    title: Psalms of the Pharisees, commonly called the Psalms of Solomon
+    edition: Ryle and James, eds. and translators, Cambridge University Press, 1891. Revised Greek
+      text, English translation and notes.
+    language: grc / en
+    url: https://archive.org/details/psalmspharisees00jamegoog/page/4/mode/2up
+    rights: The 1891 printing is public domain in the United States. Reference only.
+    tradition: Modern scholarly edition of the distinct collection attributed to Solomon.
+books:
+  Gen:
+    witnesses:
+    - id: glossa-irht
+      status: text-inspected
+      locator: Capitulum 1, interlinear gloss 03_interl1
+      url: https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?id=liber&numLivre=03&chapitre=03_1#03_interl1
+      evidence: The interlinear gloss gives three readings of the beginning, including creation in
+        the Son.
+    - id: theodoret-octateuch-cua
+      status: edition-contents-inspected
+      locator: Vol. 1, Questions on Genesis, p. 1
+      url: https://toc.library.ethz.ch/objects/pdf/z01_978-0-8132-1498-6_01.pdf#page=2
+      evidence: The volume’s contents separately identify the questions on Genesis and give their
+        opening page.
+    held_example: passage.alcuin-of-york.interrogationes-et-responsiones-in-genesim.latin-migne-pl-100.88
+  Ex:
+    witnesses:
+    - id: glossa-irht
+      status: text-inspected
+      locator: Capitulum 1, interlinear gloss 04_interl2150
+      url: https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?id=liber&numLivre=04&chapitre=04_1#04_interl2150
+      evidence: The interlinear gloss reads the entry into Egypt beside the psalmist’s language of
+        innocence.
+    - id: theodoret-octateuch-cua
+      status: edition-contents-inspected
+      locator: Vol. 1, Questions on Exodus, p. 222
+      url: https://toc.library.ethz.ch/objects/pdf/z01_978-0-8132-1498-6_01.pdf#page=2
+      evidence: The volume’s contents separately identify the questions on Exodus and give their opening
+        page.
+    held_example: passage.irenaeus.adversus-haereses.roberts-rambaut-coxe-anf1-1887.4.14.3.checked
+  Lev:
+    witnesses:
+    - id: glossa-irht
+      status: text-inspected
+      locator: Capitulum 1, marginal gloss 05_marg1832
+      url: https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?id=liber&numLivre=05&chapitre=05_1#05_marg1832
+      evidence: The marginal gloss attributed to Hesychius explicitly compares the Septuagint verb
+        for calling Moses with the calling of Bezalel.
+    - id: theodoret-octateuch-cua
+      status: edition-contents-inspected
+      locator: Vol. 2, Questions on Leviticus, p. 2
+      url: https://toc.library.ethz.ch/objects/pdf/z01_978-0-8132-1498-6_01.pdf#page=4
+      evidence: The volume’s contents separately identify the questions on Leviticus and give their
+        opening page.
+  Num:
+    witnesses:
+    - id: glossa-irht
+      status: text-inspected
+      locator: Capitulum 1, interlinear gloss 06_interl6
+      url: https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?id=liber&numLivre=06&chapitre=06_1#06_interl6
+      evidence: The interlinear gloss on eligibility for the census reads maturity as a matter of
+        virtue as well as years.
+    - id: theodoret-octateuch-cua
+      status: edition-contents-inspected
+      locator: Vol. 2, Questions on Numbers, p. 86
+      url: https://toc.library.ethz.ch/objects/pdf/z01_978-0-8132-1498-6_01.pdf#page=4
+      evidence: The volume’s contents separately identify the questions on Numbers and give their
+        opening page.
+  Deut:
+    witnesses:
+    - id: glossa-irht
+      status: text-inspected
+      locator: Capitulum 1, marginal gloss 07_marg770
+      url: https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?id=liber&numLivre=07&chapitre=07_1#07_marg770
+      evidence: The marginal gloss attributed to Jerome explains how the opening names the speaker
+        of Deuteronomy.
+    - id: theodoret-octateuch-cua
+      status: edition-contents-inspected
+      locator: Vol. 2, Questions on Deuteronomy, p. 170
+      url: https://toc.library.ethz.ch/objects/pdf/z01_978-0-8132-1498-6_01.pdf#page=4
+      evidence: The volume’s contents separately identify the questions on Deuteronomy and give their
+        opening page.
+    held_example: passage.irenaeus.adversus-haereses.roberts-rambaut-coxe-anf1-1887.4.18.1.checked
+  Jos:
+    witnesses:
+    - id: glossa-irht
+      status: text-inspected
+      locator: Capitulum 1, interlinear gloss 08_interl3
+      url: https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?id=liber&numLivre=08&chapitre=08_1#08_interl3
+      evidence: An interlinear gloss alongside Joshua’s opening invokes Christ’s fulfillment of the
+        law.
+    - id: theodoret-octateuch-cua
+      status: edition-contents-inspected
+      locator: Vol. 2, Questions on Joshua, p. 260
+      url: https://toc.library.ethz.ch/objects/pdf/z01_978-0-8132-1498-6_01.pdf#page=4
+      evidence: The volume’s contents separately identify the questions on Joshua and give their opening
+        page.
+  Judg:
+    witnesses:
+    - id: glossa-irht
+      status: text-inspected
+      locator: Capitulum 1, marginal gloss 09_marg172
+      url: https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?id=liber&numLivre=09&chapitre=09_1#09_marg172
+      evidence: The margin compares the judges who follow Joshua with the apostles after Christ.
+    - id: theodoret-octateuch-cua
+      status: edition-contents-inspected
+      locator: Vol. 2, Questions on Judges, p. 308
+      url: https://toc.library.ethz.ch/objects/pdf/z01_978-0-8132-1498-6_01.pdf#page=4
+      evidence: The volume’s contents separately identify the questions on Judges and give their opening
+        page.
+  Ruth:
+    witnesses:
+    - id: glossa-irht
+      status: text-inspected
+      locator: Capitulum 1, marginal gloss 10_marg325
+      url: https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?id=liber&numLivre=10&chapitre=10_1#10_marg325
+      evidence: The opening famine is read as a scarcity of spiritual teachers and of the word of
+        God.
+    - id: theodoret-octateuch-cua
+      status: edition-contents-inspected
+      locator: Vol. 2, Questions on Ruth, p. 362
+      url: https://toc.library.ethz.ch/objects/pdf/z01_978-0-8132-1498-6_01.pdf#page=4
+      evidence: The volume’s contents separately identify the questions on Ruth and give their opening
+        page.
+  1Kings:
+    witnesses:
+    - id: glossa-irht
+      status: text-inspected
+      locator: Capitulum 1, marginal gloss 12_marg449
+      url: https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?id=liber&numLivre=12&chapitre=12_1#12_marg449
+      evidence: The opening margin discusses authorship of the first book of Kings up to Samuel’s
+        death and its continuation.
+    - id: theodoret-kingdoms-pg80
+      status: text-inspected
+      locator: I Kingdoms, opening; PG 80, col. 529–532
+      url: https://www.matia.gr/pisth/pdf/pg_migne/Theodoretus_of_Cyrrhus_PG_80-84/Quaestiones_in_libros_Regnorum_et_Paralipomenon.pdf#page=1
+      evidence: The first question asks whether Samuel was a priest or a Levite.
+    held_example: passage.augustine.de-civitate-dei.dods-1871.17.5
+  2Kings:
+    witnesses:
+    - id: glossa-irht
+      status: text-inspected
+      locator: Capitulum 1, marginal gloss 13_marg733
+      url: https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?id=liber&numLivre=13&chapitre=13_1#13_marg733
+      evidence: The gloss on the Amalekite reports an identification with the son of Doeg, under Rabanus’s
+        name.
+    - id: theodoret-kingdoms-pg80
+      status: text-inspected
+      locator: II Kingdoms, opening; PG 80, col. 597
+      url: https://www.matia.gr/pisth/pdf/pg_migne/Theodoretus_of_Cyrrhus_PG_80-84/Quaestiones_in_libros_Regnorum_et_Paralipomenon.pdf#page=18
+      evidence: The first question defends David’s response to the man who reported Saul’s death.
+    held_example: passage.augustine.de-civitate-dei.dods-1871.17.9
+  3Kings:
+    witnesses:
+    - id: glossa-irht
+      status: text-inspected
+      locator: Capitulum 1, marginal gloss 14_marg901
+      url: https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?id=liber&numLivre=14&chapitre=14_1#14_marg901
+      evidence: The margin addresses the aged David and the problem posed by taking the account only
+        at the literal level.
+    - id: theodoret-kingdoms-pg80
+      status: text-inspected
+      locator: III Kingdoms, opening; PG 80, col. 668
+      url: https://www.matia.gr/pisth/pdf/pg_migne/Theodoretus_of_Cyrrhus_PG_80-84/Quaestiones_in_libros_Regnorum_et_Paralipomenon.pdf#page=36
+      evidence: The opening asks what prompted Nathan to enlist Bathsheba after the feast.
+    held_example: passage.alcuin-of-york.interrogationes-et-responsiones-in-genesim.latin-migne-pl-100.177
+  4Kings:
+    witnesses:
+    - id: glossa-irht
+      status: text-inspected
+      locator: Capitulum 1, marginal gloss 15_marg1219
+      url: https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?id=liber&numLivre=15&chapitre=15_1#15_marg1219
+      evidence: The fall of Ochozias is treated as a figure of the synagogue.
+    - id: theodoret-kingdoms-pg80
+      status: text-inspected
+      locator: IV Kingdoms, opening; PG 80, col. 745
+      url: https://www.matia.gr/pisth/pdf/pg_migne/Theodoretus_of_Cyrrhus_PG_80-84/Quaestiones_in_libros_Regnorum_et_Paralipomenon.pdf#page=57
+      evidence: The first question interprets Moab’s revolt through its former tribute to Ahab.
+    - id: apostolic-constitutions
+      status: text-inspected
+      locator: Book II, ch. XXII; Manasses’ reign (4 Kings 21)
+      url: https://www.newadvent.org/fathers/07152.htm
+      evidence: The compiler names Fourth Kings and combines the account of the king’s acts with the
+        account of his repentance in Chronicles.
+  1Par:
+    witnesses:
+    - id: glossa-irht
+      status: text-inspected
+      locator: Capitulum 2, interlinear gloss 16_interl1750
+      url: https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?id=liber&numLivre=16&chapitre=16_2#16_interl1750
+      evidence: The genealogy’s interlinear note points readers back to Genesis.
+    - id: theodoret-kingdoms-pg80
+      status: text-inspected
+      locator: I Paralipomena, opening; PG 80, col. 801
+      url: https://www.matia.gr/pisth/pdf/pg_migne/Theodoretus_of_Cyrrhus_PG_80-84/Quaestiones_in_libros_Regnorum_et_Paralipomenon.pdf#page=71
+      evidence: The introduction reads the title as supplying matters omitted by the narrator of Kingdoms.
+    held_example: passage.alcuin-of-york.interrogationes-et-responsiones-in-genesim.latin-migne-pl-100.177
+  2Par:
+    witnesses:
+    - id: glossa-irht
+      status: text-inspected
+      locator: Capitulum 1, marginal gloss 17_marg1673
+      url: https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?id=liber&numLivre=17&chapitre=17_1#17_marg1673
+      evidence: The opening margin reads Solomon’s strengthening in relation to the victory over death.
+    - id: theodoret-kingdoms-pg80
+      status: text-inspected
+      locator: II Paralipomena, opening; PG 80, col. 820
+      url: https://www.matia.gr/pisth/pdf/pg_migne/Theodoretus_of_Cyrrhus_PG_80-84/Quaestiones_in_libros_Regnorum_et_Paralipomenon.pdf#page=76
+      evidence: The opening distinguishes the location of Moses’ tabernacle at Gibeon from that of
+        the ark.
+    - id: apostolic-constitutions
+      status: text-inspected
+      locator: Book II, ch. XXII; the captivity and restoration of Manasses (2 Chronicles 33)
+      url: https://www.newadvent.org/fathers/07152.htm
+      evidence: The compiler explicitly names the second book of Chronicles alongside the fourth book
+        of Kings. The account of repentance grounds his instruction to bishops.
+  1Esd:
+    witnesses:
+    - id: glossa-irht
+      status: text-inspected
+      locator: Capitulum 1, interlinear gloss 18_interl2
+      url: https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?id=liber&numLivre=18&chapitre=18_1#18_interl2
+      evidence: An interlinear gloss places fulfillment of the word of the Lord alongside Christ’s
+        teaching about fulfilling Scripture.
+    - id: rabanus-stockholm-a138
+      status: catalogue-only
+      locator: A 138, ff. 43r–79r
+      url: https://manuscripta.se/ms/101126
+      evidence: The holding library identifies a distinct section treating Ezra and Nehemiah. The
+        folios delimit the catalogue section.
+  2Esd:
+    witnesses:
+    - id: glossa-irht
+      status: text-inspected
+      locator: Capitulum 1, interlinear gloss 19_interl152
+      url: https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?id=liber&numLivre=19&chapitre=19_1#19_interl152
+      evidence: The interlinear gloss interprets Nehemiah’s name through divine consolation.
+    - id: rabanus-stockholm-a138
+      status: catalogue-only
+      locator: A 138, ff. 43r–79r
+      url: https://manuscripta.se/ms/101126
+      evidence: The holding library identifies a distinct section treating Ezra and Nehemiah. The
+        folios delimit the catalogue section.
+  Tob:
+    witnesses:
+    - id: glossa-irht
+      status: text-inspected
+      locator: Capitulum 1, marginal gloss 22_marg367
+      url: https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?id=liber&numLivre=22&chapitre=22_1#22_marg367
+      evidence: The first marginal note attributed to Bede distinguishes the narrative’s moral teaching
+        from a further level of interpretation.
+  Jdt:
+    witnesses:
+    - id: glossa-irht
+      status: text-inspected
+      locator: Capitulum 1, marginal gloss 23_marg439
+      url: https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?id=liber&numLivre=23&chapitre=23_1#23_marg439
+      evidence: The marginal gloss attributed to Rabanus reads Arphaxad as a figure of the proud.
+    - id: rabanus-stockholm-a138
+      status: catalogue-only
+      locator: A 138, ff. 79v–90v
+      url: https://manuscripta.se/ms/101126
+      evidence: The holding library identifies a distinct section treating Judith. The folios delimit
+        the catalogue section.
+  Esth:
+    witnesses:
+    - id: glossa-irht
+      status: text-inspected
+      locator: Capitulum 1, marginal gloss 24_marg506
+      url: https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?id=liber&numLivre=24&chapitre=24_1#24_marg506
+      evidence: The marginal gloss derives an ecclesial reading of Esther from Rabanus.
+    - id: rabanus-esther-pl109
+      status: text-inspected
+      locator: Caput I, first lemma and exposition, PL 109, 636C–637A; Esth 1:1–2
+      url: https://la.wikisource.org/wiki/Expositio_in_librum_Esther_(Rabanus_Maurus)
+      evidence: The paragraph compares the identification of Ahasuerus against Josephus, Ezra and
+        Eusebius. It closes before the following lemma on Susa.
+    - id: origen-africanus
+      status: text-inspected
+      locator: Letter to Africanus §3, the prayers of Mordecai and Esther and the two royal letters
+      url: https://www.newadvent.org/fathers/0414.htm
+      evidence: Origen distinguishes both prayers and the two royal letters in Greek Esther from the
+        Hebrew copies, and describes the prayers as edifying. His comparison addresses precisely the
+        additions Rabanus excluded.
+    held_example: passage.rabanus-maurus.expositio-in-librum-esther.2026-10-12-migne-pl109-wikisource.assuerus-regnum
+  Job:
+    witnesses:
+    - id: glossa-irht
+      status: text-inspected
+      locator: Capitulum 1, interlinear gloss 25_interl1862
+      url: https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?id=liber&numLivre=25&chapitre=25_1#25_interl1862
+      evidence: The interlinear gloss makes Job’s goodness among Gentiles part of his praise and compares
+        Lot in Sodom.
+    - id: origen-africanus
+      status: text-inspected
+      locator: Letter to Africanus §§3–4, the expanded speech of Job’s wife, the book’s close, and
+        omissions in the Greek
+      url: https://www.newadvent.org/fathers/0414.htm
+      evidence: Origen compares readings in Job with the Hebrew, Aquila and the copies used in the
+        churches. He discusses the longer speech by Job’s wife and distinguishes it from material
+        absent in Greek Job.
+  Ps:
+    witnesses:
+    - id: glossa-irht
+      status: text-inspected
+      locator: Psalmus 2, interlinear gloss 26_interl82
+      url: https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?id=liber&numLivre=26&chapitre=26_2#26_interl82
+      evidence: The interlinear gloss treats the king in the second psalm as Christ.
+    held_example: passage.augustine.de-civitate-dei.dods-1871.17.9
+  Prov:
+    witnesses:
+    - id: glossa-irht
+      status: text-inspected
+      locator: Capitulum 1, marginal gloss 28_marg9
+      url: https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?id=liber&numLivre=28&chapitre=28_1#28_marg9
+      evidence: The margin explains what the reader learns about faith and intention from parables.
+    held_example: passage.irenaeus.adversus-haereses.roberts-rambaut-coxe-anf1-1887.4.18.6.checked
+  Eccles:
+    witnesses:
+    - id: glossa-irht
+      status: text-inspected
+      locator: Capitulum 2, interlinear gloss 29_interl1777
+      url: https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?id=liber&numLivre=29&chapitre=29_2#29_interl1777
+      evidence: The interlinear note interprets the speaker as adopting a popular opinion to expose
+        its error.
+  Cant:
+    witnesses:
+    - id: glossa-irht
+      status: text-inspected
+      locator: Capitulum 1, interlinear gloss 30_interl2524
+      url: https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?id=liber&numLivre=30&chapitre=30_1#30_interl2524
+      evidence: The interlinear note reads the opening voice as that of the synagogue seeking Christ.
+  Wis:
+    witnesses:
+    - id: glossa-irht
+      status: text-inspected
+      locator: Capitulum 1, marginal gloss 31_marg1309
+      url: https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?id=liber&numLivre=31&chapitre=31_1#31_marg1309
+      evidence: The opening gloss labelled Rabanus discusses the historical attribution of Wisdom.
+        Its report is evidence for medieval interpretation.
+  Ecclus:
+    witnesses:
+    - id: glossa-irht
+      status: text-inspected
+      locator: Capitulum 1, marginal gloss 32_marg1501
+      url: https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?id=liber&numLivre=32&chapitre=32_1#32_marg1501
+      evidence: The margin on the opening words discusses the book’s title in Hebrew and Latin.
+    held_example: passage.alcuin-of-york.interrogationes-et-responsiones-in-genesim.latin-migne-pl-100.19
+  Is:
+    witnesses:
+    - id: glossa-irht
+      status: text-inspected
+      locator: Capitulum 1, marginal gloss 33_marg8
+      url: https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?id=liber&numLivre=33&chapitre=33_1#33_marg8
+      evidence: The marginal note distinguishes kinds of vision in interpreting Isaiah’s title.
+    held_example: passage.augustine.de-civitate-dei.dods-1871.20.22
+  Jer:
+    witnesses:
+    - id: glossa-irht
+      status: text-inspected
+      locator: Capitulum 1, marginal gloss 34_marg1630
+      url: https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?id=liber&numLivre=34&chapitre=34_1#34_marg1630
+      evidence: The Origen-labelled margin contrasts divine readiness to confer blessings with restraint
+        in punishment.
+  Lam:
+    witnesses:
+    - id: glossa-irht
+      status: text-inspected
+      locator: Capitulum 1, interlinear gloss 35_interl11171
+      url: https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?id=liber&numLivre=35&chapitre=35_1#35_interl11171
+      evidence: The interlinear gloss reads the city’s solitude as loss of divine and angelic aid.
+  Bar:
+    witnesses:
+    - id: irenaeus-heresies-v35
+      status: text-inspected
+      locator: V.35.1, second half; Baruch 4:36–5:9
+      url: https://www.newadvent.org/fathers/0103535.htm
+      evidence: Irenaeus quotes Jerusalem’s turn toward the east through the closing image of divine
+        mercy and righteousness. He applies the passage to restored Jerusalem and the resurrection.
+    - id: tertullian-scorpiace
+      status: text-inspected
+      locator: Ch. VIII, Jeremiah’s warning to the exiles about idols carried on shoulders
+      url: https://www.newadvent.org/fathers/0318.htm
+      evidence: Tertullian invokes the letter to explain the three young men’s refusal to worship
+        the golden image. He quotes the warning against the Babylonian procession and its instruction
+        to worship God inwardly.
+  Ezech:
+    witnesses:
+    - id: glossa-irht
+      status: text-inspected
+      locator: Capitulum 1, interlinear gloss 37_interl12138
+      url: https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?id=liber&numLivre=37&chapitre=37_1#37_interl12138
+      evidence: An interlinear gloss expressly discusses a word supplied by the Septuagint for clarity.
+    held_example: passage.origen.homiliae-in-ezechielem.2014-hooker.homily-1-section-6
+  Dan:
+    witnesses:
+    - id: glossa-irht
+      status: text-inspected
+      locator: Capitulum 1, interlinear gloss 38_interl16175
+      url: https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?id=liber&numLivre=38&chapitre=38_1#38_interl16175
+      evidence: The interlinear note distinguishes the beginning of tribute from the later capture
+        in the account of Jehoiakim.
+    - id: origen-africanus
+      status: text-inspected
+      locator: Letter §§2–3, comparison of Greek Daniel
+      url: https://www.newadvent.org/fathers/0414.htm
+      evidence: Origen compares his two Greek copies with the Hebrew and discusses Susanna, the end
+        of Daniel, and the furnace narrative.
+    held_example: passage.augustine.de-civitate-dei.dods-1871.18.34-daniel
+  Os:
+    witnesses:
+    - id: glossa-irht
+      status: text-inspected
+      locator: Capitulum 1, interlinear gloss 40_interl3547
+      url: https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?id=liber&numLivre=40&chapitre=40_1#40_interl3547
+      evidence: The interlinear gloss connects the word of the Lord with the Johannine Word.
+    - id: cyril-twelve-pusey
+      status: text-inspected
+      locator: Vol. I, p. 1; native commentary division hosea
+      url: https://github.com/OpenGreekAndLatin/First1KGreek/blob/ed91552c52530c8f5a3ddf2dd767e899372a804c/data/tlg4090/tlg001/tlg4090.tlg001.1st1K-grc1.xml#L107
+      evidence: The Greek edition has a separate commentary on Hosea with its own heading, introductory
+        exposition and running scriptural lemmata.
+  Joel:
+    witnesses:
+    - id: glossa-irht
+      status: text-inspected
+      locator: Capitulum 1, marginal gloss 41_marg2535
+      url: https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?id=liber&numLivre=41&chapitre=41_1#41_marg2535
+      evidence: The Jerome-labelled gloss explicitly compares the Septuagint form of the name of Joel’s
+        father.
+    - id: cyril-twelve-pusey
+      status: text-inspected
+      locator: Vol. I, p. 287; native commentary division joel
+      url: https://github.com/OpenGreekAndLatin/First1KGreek/blob/ed91552c52530c8f5a3ddf2dd767e899372a804c/data/tlg4090/tlg001/tlg4090.tlg001.1st1K-grc1.xml#L10602
+      evidence: The Greek edition has a separate commentary on Joel with its own heading, introductory
+        exposition and running scriptural lemmata.
+    held_example: passage.augustine.de-civitate-dei.dods-1871.18.30-joel
+  Amos:
+    witnesses:
+    - id: glossa-irht
+      status: text-inspected
+      locator: Capitulum 1, marginal gloss 42_marg2664
+      url: https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?id=liber&numLivre=42&chapitre=42_1#42_marg2664
+      evidence: The Jerome-labelled gloss distinguishes the address to Israel in Samaria from a prophecy
+        to Jerusalem.
+    - id: cyril-twelve-pusey
+      status: text-inspected
+      locator: Vol. I, p. 367; native commentary division amos
+      url: https://github.com/OpenGreekAndLatin/First1KGreek/blob/ed91552c52530c8f5a3ddf2dd767e899372a804c/data/tlg4090/tlg001/tlg4090.tlg001.1st1K-grc1.xml#L13621
+      evidence: The Greek edition has a separate commentary on Amos with its own heading, introductory
+        exposition and running scriptural lemmata.
+  Abd:
+    witnesses:
+    - id: glossa-irht
+      status: text-inspected
+      locator: Capitulum 1, interlinear gloss 43_interl5262
+      url: https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?id=liber&numLivre=43&chapitre=43_1#43_interl5262
+      evidence: The interlinear note reads the prophet’s vision as an understanding of words from
+        God.
+    - id: cyril-twelve-pusey
+      status: text-inspected
+      locator: Vol. I, p. 546; native commentary division obadiah
+      url: https://github.com/OpenGreekAndLatin/First1KGreek/blob/ed91552c52530c8f5a3ddf2dd767e899372a804c/data/tlg4090/tlg001/tlg4090.tlg001.1st1K-grc1.xml#L20542
+      evidence: The Greek edition has a separate commentary on Obadiah with its own heading, introductory
+        exposition and running scriptural lemmata.
+    held_example: passage.augustine.de-civitate-dei.dods-1871.18.31-obadiah
+  Jon:
+    witnesses:
+    - id: glossa-irht
+      status: text-inspected
+      locator: Capitulum 1, marginal gloss 44_marg2907
+      url: https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?id=liber&numLivre=44&chapitre=44_1#44_marg2907
+      evidence: The margin explains the opening conjunction as continuing the prophet’s train of thought.
+    - id: cyril-twelve-pusey
+      status: text-inspected
+      locator: Vol. I, p. 560; native commentary division jonah
+      url: https://github.com/OpenGreekAndLatin/First1KGreek/blob/ed91552c52530c8f5a3ddf2dd767e899372a804c/data/tlg4090/tlg001/tlg4090.tlg001.1st1K-grc1.xml#L21035
+      evidence: The Greek edition has a separate commentary on Jonah with its own heading, introductory
+        exposition and running scriptural lemmata.
+  Mich:
+    witnesses:
+    - id: glossa-irht
+      status: text-inspected
+      locator: Capitulum 1, marginal gloss 45_marg2983
+      url: https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?id=liber&numLivre=45&chapitre=45_1#45_marg2983
+      evidence: The margin discusses Micah’s place in the Hebrew ordering of the Twelve.
+    - id: cyril-twelve-pusey
+      status: text-inspected
+      locator: Vol. I, p. 599; native commentary division micah
+      url: https://github.com/OpenGreekAndLatin/First1KGreek/blob/ed91552c52530c8f5a3ddf2dd767e899372a804c/data/tlg4090/tlg001/tlg4090.tlg001.1st1K-grc1.xml#L22488
+      evidence: The Greek edition has a separate commentary on Micah with its own heading, introductory
+        exposition and running scriptural lemmata.
+  Nah:
+    witnesses:
+    - id: glossa-irht
+      status: text-inspected
+      locator: Capitulum 1, marginal gloss 46_marg3130
+      url: https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?id=liber&numLivre=46&chapitre=46_1#46_marg3130
+      evidence: The marginal gloss explicitly gives the Septuagint reading of the opening burden or
+        oracle.
+    - id: cyril-twelve-pusey
+      status: text-inspected
+      locator: Vol. II, p. 1; native commentary division nahum
+      url: https://github.com/OpenGreekAndLatin/First1KGreek/blob/ed91552c52530c8f5a3ddf2dd767e899372a804c/data/tlg4090/tlg001/tlg4090.tlg001.1st1K-grc1.xml#L27975
+      evidence: The Greek edition has a separate commentary on Nahum with its own heading, introductory
+        exposition and running scriptural lemmata.
+  Hab:
+    witnesses:
+    - id: glossa-irht
+      status: text-inspected
+      locator: Capitulum 1, marginal gloss 47_marg3213
+      url: https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?id=liber&numLivre=47&chapitre=47_1#47_marg3213
+      evidence: The margin explains the Hebrew term behind the prophetic burden.
+    - id: cyril-twelve-pusey
+      status: text-inspected
+      locator: Vol. II, p. 68; native commentary division habakkuk
+      url: https://github.com/OpenGreekAndLatin/First1KGreek/blob/ed91552c52530c8f5a3ddf2dd767e899372a804c/data/tlg4090/tlg001/tlg4090.tlg001.1st1K-grc1.xml#L30583
+      evidence: The Greek edition has a separate commentary on Habakkuk with its own heading, introductory
+        exposition and running scriptural lemmata.
+    held_example: passage.augustine.de-civitate-dei.dods-1871.18.32
+  Soph:
+    witnesses:
+    - id: glossa-irht
+      status: text-inspected
+      locator: Capitulum 1, marginal gloss 48_marg3304
+      url: https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?id=liber&numLivre=48&chapitre=48_1#48_marg3304
+      evidence: The margin reads the title as giving the prophet’s ancestry and time.
+    - id: cyril-twelve-pusey
+      status: text-inspected
+      locator: Vol. II, p. 167; native commentary division zephaniah
+      url: https://github.com/OpenGreekAndLatin/First1KGreek/blob/ed91552c52530c8f5a3ddf2dd767e899372a804c/data/tlg4090/tlg001/tlg4090.tlg001.1st1K-grc1.xml#L34478
+      evidence: The Greek edition has a separate commentary on Zephaniah with its own heading, introductory
+        exposition and running scriptural lemmata.
+  Agg:
+    witnesses:
+    - id: glossa-irht
+      status: text-inspected
+      locator: Capitulum 1, marginal gloss 49_marg3374
+      url: https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?id=liber&numLivre=49&chapitre=49_1#49_marg3374
+      evidence: The margin discusses the historical setting of the second year of Darius.
+    - id: cyril-twelve-pusey
+      status: text-inspected
+      locator: Vol. II, p. 241; native commentary division haggai
+      url: https://github.com/OpenGreekAndLatin/First1KGreek/blob/ed91552c52530c8f5a3ddf2dd767e899372a804c/data/tlg4090/tlg001/tlg4090.tlg001.1st1K-grc1.xml#L37314
+      evidence: The Greek edition has a separate commentary on Haggai with its own heading, introductory
+        exposition and running scriptural lemmata.
+    held_example: passage.augustine.de-civitate-dei.dods-1871.18.35-haggai
+  Zach:
+    witnesses:
+    - id: glossa-irht
+      status: text-inspected
+      locator: Capitulum 1, marginal gloss 50_marg3427
+      url: https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?id=liber&numLivre=50&chapitre=50_1#50_marg3427
+      evidence: The dated opening is related to Darius’s accession and the end of Babylonian rule.
+    - id: cyril-twelve-pusey
+      status: text-inspected
+      locator: Vol. II, p. 283; native commentary division zechariah
+      url: https://github.com/OpenGreekAndLatin/First1KGreek/blob/ed91552c52530c8f5a3ddf2dd767e899372a804c/data/tlg4090/tlg001/tlg4090.tlg001.1st1K-grc1.xml#L38912
+      evidence: The Greek edition has a separate commentary on Zechariah with its own heading, introductory
+        exposition and running scriptural lemmata.
+  Mal:
+    witnesses:
+    - id: glossa-irht
+      status: text-inspected
+      locator: Capitulum 1, interlinear gloss 51_interl7147
+      url: https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?id=liber&numLivre=51&chapitre=51_1#51_interl7147
+      evidence: The interlinear gloss relates Israel in the title to Judah and Benjamin.
+    - id: cyril-twelve-pusey
+      status: text-inspected
+      locator: Vol. II, p. 545; native commentary division malachi
+      url: https://github.com/OpenGreekAndLatin/First1KGreek/blob/ed91552c52530c8f5a3ddf2dd767e899372a804c/data/tlg4090/tlg001/tlg4090.tlg001.1st1K-grc1.xml#L49124
+      evidence: The Greek edition has a separate commentary on Malachi with its own heading, introductory
+        exposition and running scriptural lemmata.
+    held_example: passage.augustine.de-civitate-dei.dods-1871.20.29
+  1Mach:
+    witnesses:
+    - id: glossa-irht
+      status: text-inspected
+      locator: Capitulum 1, marginal gloss 52_marg3721
+      url: https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?id=liber&numLivre=52&chapitre=52_1#52_marg3721
+      evidence: The opening margin compares the first words of Maccabees with the opening of Ezekiel.
+    - id: rabanus-stockholm-a138
+      status: catalogue-only
+      locator: A 138, ff. 1r–42v
+      url: https://manuscripta.se/ms/101126
+      evidence: The holding library identifies a distinct section treating both books of Maccabees.
+        The folios delimit the catalogue section.
+  2Mach:
+    witnesses:
+    - id: glossa-irht
+      status: text-inspected
+      locator: Capitulum 1, marginal gloss 53_marg3902
+      url: https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?id=liber&numLivre=53&chapitre=53_1#53_marg3902
+      evidence: The opening margin compares the second book with the first in length and historical
+        narration.
+    - id: rabanus-stockholm-a138
+      status: catalogue-only
+      locator: A 138, ff. 1r–42v
+      url: https://manuscripta.se/ms/101126
+      evidence: The holding library identifies a distinct section treating both books of Maccabees.
+        The folios delimit the catalogue section.
+native_extras:
+  tlg0527.tlg017.1st1K-grc1:
+    witnesses:
+    - id: augustine-city-xviii
+      status: text-inspected
+      locator: Book XVIII, ch. 36, first paragraph and n. 572; Esdras A 3–4
+      url: https://www.gutenberg.org/ebooks/45305
+      evidence: Augustine interprets the third youth’s conclusion that truth prevails in the light
+        of Christ’s words in John. The cited narrative is absent from canonical Ezra and Nehemiah.
+  tlg0527.tlg027.1st1K-grc1:
+    witnesses:
+    - id: athanasius-marcellinus
+      status: text-inspected
+      locator: Letter to Marcellinus §25; PG 27, col. 37; Psalm 151
+      url: https://www.mignereadingroom.org/PG/27/mt/epistola_ad_marcellinum/35-40.html#PG27-37
+      evidence: Athanasius directs the person chosen to serve over brethren to sing David’s own psalm
+        in humility and thanksgiving.
+      native_chapter: '151'
+  tlg0527.tlg028.1st1K-grc1:
+    witnesses:
+    - id: apostolic-constitutions
+      status: text-inspected
+      locator: Book II, section III, ch. XXII; Prayer of Manasses
+      url: https://www.newadvent.org/fathers/07152.htm
+      evidence: The compiler quotes the prayer in the retelling of Manasses’ repentance and directs
+        bishops to receive penitents as God restored the king.
+      native_chapter: '8'
+    - id: origen-africanus
+      status: text-inspected
+      locator: Letter to Africanus §2; the prayer in the furnace
+      url: https://www.newadvent.org/fathers/0414.htm
+      evidence: Origen describes the prayer as part of the additional material in the Greek Daniel
+        narrative. This is reception of the shared composition in Daniel.
+      native_chapter: '9'
+    - id: origen-africanus
+      status: text-inspected
+      locator: Letter to Africanus §2; the hymn in the furnace
+      url: https://www.newadvent.org/fathers/0414.htm
+      evidence: Origen describes the hymn as part of the additional material in the Greek Daniel narrative.
+        This is reception of the shared composition in Daniel.
+      native_chapter: '10'
+  tlg0527.tlg054.1st1K-grc1:
+    witnesses:
+    - id: origen-africanus
+      status: text-inspected
+      locator: Letter to Africanus §§2–3
+      url: https://www.newadvent.org/fathers/0414.htm
+      evidence: Susanna occurs in the copy which Origen assigns to the Seventy.
+  tlg0527.tlg055.1st1K-grc1:
+    witnesses:
+    - id: origen-africanus
+      status: text-inspected
+      locator: Letter to Africanus §§2–3
+      url: https://www.newadvent.org/fathers/0414.htm
+      evidence: Origen also expressly identifies a copy following Theodotion and says it contains
+        Susanna.
+  tlg0527.tlg058.1st1K-grc1:
+    witnesses:
+    - id: origen-africanus
+      status: text-inspected
+      locator: Letter to Africanus §2
+      url: https://www.newadvent.org/fathers/0414.htm
+      evidence: Origen places the two concluding stories in the copies of the Seventy and Theodotion.
+  tlg0527.tlg059.1st1K-grc1:
+    witnesses:
+    - id: origen-africanus
+      status: text-inspected
+      locator: Letter to Africanus §2
+      url: https://www.newadvent.org/fathers/0414.htm
+      evidence: Origen identifies the terminal stories in both Greek editions, including Theodotion.
+  tlg0527.tlg056.1st1K-grc1:
+    witnesses:
+    - id: origen-africanus
+      status: text-inspected
+      locator: Letter to Africanus §2
+      url: https://www.newadvent.org/fathers/0414.htm
+      evidence: Origen sets out wording from his Greek copies for the furnace and notes the extent
+        omitted in the Hebrew.
+  tlg0527.tlg057.1st1K-grc1:
+    witnesses:
+    - id: origen-africanus
+      status: text-inspected
+      locator: Letter to Africanus §2
+      url: https://www.newadvent.org/fathers/0414.htm
+      evidence: Origen distinguishes his Theodotion copy while comparing readings in the furnace narrative.
+  tlg1463.tlg001.1st1K-grc1:
+    witnesses:
+    - id: tertullian-apparel
+      status: text-inspected
+      locator: Books I.2–3 and II.10; compare Enoch 8:1
+      url: https://www.newadvent.org/fathers/0402.htm
+      evidence: Tertullian appeals to Enoch for the angels’ instruction in metalwork, ornaments and
+        eye paint. These arts occur together in chapter 8 of the retained Greek fragments.
+  tlg0527.tlg052.1st1K-grc1:
+    witnesses:
+    - id: tertullian-scorpiace
+      status: text-inspected
+      locator: Ch. VIII, Jeremiah’s warning to the exiles about idols carried on shoulders
+      url: https://www.newadvent.org/fathers/0318.htm
+      evidence: Tertullian invokes the letter to explain the three young men’s refusal to worship
+        the golden image. He quotes the warning against the Babylonian procession and its instruction
+        to worship God inwardly.
+  tlg0527.tlg026.1st1K-grc1:
+    witnesses:
+    - id: gregory-maccabees
+      status: text-inspected
+      locator: Oration XV, opening, PG 35, cols. 912–913; compare 4 Maccabees 1:1
+      url: https://deltoi.com/grc/gregory-nazianzus/gregory-orations/chapter-15
+      evidence: Gregory directs hearers to the book about the martyrs which argues that reason governs
+        the passions, then praises Eleazar, the seven brothers and their mother.
+  tlg0527.tlg025.1st1K-grc1:
+    witnesses:
+    - id: swete-introduction
+      status: text-inspected
+      locator: Part II, ch. III, 3 Maccabees, pp. 278–280
+      url: https://www.ccel.org/ccel/swete/greekot.iv.iii.html#iv.iii-p46
+      evidence: Swete distinguishes the title Ptolemaica, discusses the Alexandrian setting, and considers
+        the festival in 7:11 as historical evidence.
+    review_note: Modern scholarly treatment identified. An ancient Christian commentary on the Ptolemaic
+      persecution in this book has yet to be verified here.
+  tlg0527.tlg035.1st1K-grc1:
+    witnesses:
+    - id: ryle-james-psalms-solomon
+      status: text-inspected
+      locator: Psalm I, p. 4, note on the cry of war in v. 2
+      url: https://archive.org/details/psalmspharisees00jamegoog/page/4/mode/2up
+      evidence: The editors compare the sudden alarm of war with Jeremiah and Psalm of Solomon 8,
+        then consider the historical occasion of the alarm.
+    review_note: Modern critical notes identified. An ancient Christian commentary on the eighteen
+      Psalms of Solomon has yet to be verified here.

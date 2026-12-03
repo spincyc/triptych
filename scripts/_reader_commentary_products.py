@@ -297,14 +297,17 @@ def _catena_product(relative, root, index, catalog):
     rows = _catena.fragments_for_book(root, book["token"], scope=scope,
         sources=sources, edges=edges, passage_ids=set(identifiers),
         include_text_structure=False)
-    if {row["id"] for row in rows} != set(identifiers):
-        raise ValueError(f"{relative}: commentary membership index is stale")
     here = [_metadata(row) for row in rows]
     discovery = _catena._load_yaml(root / _catena.INDEX_RELATIVE)
     leads = _catena.leads_for_book(root, book["token"], book["name"], scope=scope, discovery=discovery)
     blocked = _catena.blocked_for_book(root, book["token"], scope=scope, edges=edges)
-    standing = _catena.chapters_touched(root,
-        [{"id": str(number), "extent": row["extent"]} for number, row in enumerate(blocked)], [chapter])
+    selected, standing = _catena._chapters_touched_batch(root, [
+        ([{"id": row["id"], **_catena._extent_fields(_catena.fragment_extents(row))}
+          for row in here], [chapter]),
+        ([{"id": str(number), "extent": row["extent"]} for number, row in enumerate(blocked)], [chapter]),
+    ])
+    if set(selected[chapter]) != set(identifiers):
+        raise ValueError(f"{relative}: commentary membership index is stale")
     refused = {edition: [row for row in entries if row["chapter"] == chapter]
                for edition, entries in _catena.refusals_for_book(root, book["token"]).items()}
     shared, slim = _catena._fold_shared(here)

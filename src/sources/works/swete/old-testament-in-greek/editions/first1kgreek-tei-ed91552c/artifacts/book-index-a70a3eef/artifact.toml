@@ -1,0 +1,19 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.swete.old-testament-in-greek.first1kgreek-tei-ed91552c.book-index-a70a3eef"
+edition_id = "edition.swete.old-testament-in-greek.first1kgreek-tei-ed91552c"
+artifact_type = "book-index"
+media_type = "text/tab-separated-values; charset=utf-8"
+rights_status = "licensed"
+rights_jurisdiction = "International"
+license = "CC-BY-SA-4.0"
+rights_basis = "Greek and Latin member titles come from the CC BY-SA 4.0 TEI headers credited to the First Thousand Years of Greek project, Digital Divide Data and the University of Leipzig or Harvard College Library. The title list and the Triptych inventory adaptation are distributed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)."
+provenance = "Inventory of the 57 Swete source transcriptions, sorted by printed volume and first encoded numerical page milestone; parallel versions retain separate CTS edition identifiers. The table provides the exact immutable member URL and its registered artifact identifiers. The surviving Swete Ecclesiastes file is taken from the identified earlier commit. The separate current Hart Sirach and Ottley Isaiah are other editions and are excluded."
+indexable = true
+storage = "tracked"
+retrieved = "2026-12-01"
+sha256 = "a70a3eefb39f5b2c0e50c8ab302cce6df10ddb0f1885c34be816c037215a6c5e"
+byte_size = 32982
+path = "src/sources/works/swete/old-testament-in-greek/editions/first1kgreek-tei-ed91552c/artifacts/book-index-a70a3eef/book-index.tsv"
+encoding = "utf-8"
+notes = "Read source metadata from each exact TEI header. Count the chapter and verse divs and all rows in the corresponding derivative. An empty chapter field in a verse-only text is not counted as an additional chapter. Record unnumbered rows and empty text rows independently. In Swete Ecclesiastes 8 and 9, two additional parenthesized (1) labels are printed outside the source’s verse divs. Separate from the member roster, enoch-page-notes.tsv preserves 42 outer footnotes and their parallel readings and apparatus."

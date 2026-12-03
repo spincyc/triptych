@@ -11,6 +11,20 @@ apparatus exists to catch, and no resolution count will show it to you.
 
 ---
 
+## Septuagint identification and lookup
+
+Use `tools/tpt index-bible septuagint` for the Swete Greek, Brenton English
+and Clementine cross-index. Cite the edition, member and native labels.
+Maintain book, constituent, chapter and reviewed verse relationships in
+`src/sources/inventories/septuagint-crosswalk-v1.toml`. A new verse rule
+needs identifiable content in every edition it names. Preserve native
+headings, letters, missing numbers and textual recensions. Record the scope
+and evidence of a commentary lead in
+`src/sources/commentary/septuagint-book-witnesses.yaml`. Run
+`make check-septuagint` after changing either source.
+[Lookup examples](../docs/bibles.md#find-a-septuagint-book-or-passage)
+
+
 ## Do not assume
 
 - **Do not assume a chapter starts at verse 1.** Douay-Rheims Psalm 115 runs

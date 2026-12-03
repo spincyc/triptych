@@ -1,12 +1,13 @@
 schema: triptych-catena-held-passage-review/v1
-reviewed_on: '2026-11-19'
+reviewed_on: '2026-11-30'
 scope: 'Bounded record-level review of every pre-change unmapped passage with explicit text: 114 verified
   records and 202 inspected records, plus ten Luther passages removed from the active mapping. The controlling
   metadata, text, context and notes determine these dispositions. This is not new image collation, work-wide
   reading, source state promotion, or a claim that textless and unregistered units contain no commentary.
   Live source and index facts are derived independently by the exhaustive audit. The Alcuin pass subsequently
   read all numbered unmapped question bodies and checked admitted natural subjects against the held canonical
-  Genesis text; specifically noted multiple-locus and overlong-source units remain open. A subsequent
+  Genesis text. The November 30 review revisits all eleven multiple-locus candidates and
+  all four passage-boundary holds against the retained sources and Clementine verses. A subsequent
   exact-hash review records the acquired John 21:24-25 English Catena Aurea unit separately: its text
   is checked, but its translator credit remains unestablished. A 2026-11-18 record-level review of the
   Advent-primer acquisitions adds the eligible inspected units that took no fragment edge: liturgical
@@ -210,13 +211,12 @@ reviews:
     existing inspected transcription state is preserved; this is not new printed-page collation.
 - passage_id: passage.alcuin-of-york.interrogationes-et-responsiones-in-genesim.latin-migne-pl-100.121
   passage_sha256: 9d68fbbd98a2eded7ff3abcb0167f59d69450f5213405608ef5acb67e7e1206c
-  disposition: needs-admission
-  basis: The question explicitly asks about the animals' drinking water, de quo nihil dicit Scriptura,
-    and its response declines uncertain conjectures. Genesis 6:21 concerns food, but the question does
-    not identify that verse as its lemma; assigning it would replace the author's explicit silence with
-    a supplied anchor. A wider span over the ark narrative would likewise identify no passage actually
-    expounded. This is retained as an inspected inquiry with an unestablished verse relation, not evidence
-    that the library lacks the text.
+  disposition: no-scripture-commentary
+  basis: The whole question at transcription line 125 explicitly identifies the animals’ drinking water as
+    a point on which Scripture is silent. The response declines conjectures after discussing their sustenance.
+    Genesis 6:21 commands the storage of food; the question does not explain that command. The neighboring
+    questions shift from animal harmony to the raven. Treat the complete unit as discussion of a natural difficulty
+    prompted by the ark narrative without a verse-level exposition.
 - passage_id: passage.alcuin-of-york.interrogationes-et-responsiones-in-genesim.latin-migne-pl-100.122
   passage_sha256: acbee19ba96377211b633545426dd8f9a43d42666cfcf6c0c1fa1aa66a1dc97f
   disposition: direct-commentary
@@ -237,18 +237,18 @@ reviews:
     a claim of printed-page collation; incidental supporting references do not create other edges.
 - passage_id: passage.alcuin-of-york.interrogationes-et-responsiones-in-genesim.latin-migne-pl-100.124
   passage_sha256: 59aa9c857e4d8e28ca45d9e38d56ed1d11c722556358385bbbd80b07843bc2ca
-  disposition: needs-admission
-  basis: The complete question discusses amphibious creatures that need both water and dry rest, proposing
-    altered needs or a place outside the ark. It names no scriptural lemma or verse. Genesis 6:19-21 concerns
-    animals admitted and fed; 7:21-23 concerns deaths outside; the question does not settle which is its
-    primary unit. A combined span would bridge those distinct topics and assert a natural extent the text
-    does not supply. Review the question's source context before creating a primary edge.
+  disposition: no-scripture-commentary
+  basis: The whole question at transcription line 128, revision 264808 cols. 530C–D, asks how animals requiring
+    wet and dry habitats could subsist during the flood. The alternative answers propose temporarily altered
+    natures or resting places outside the ark. The preceding question concerns terrestrial deaths, the next
+    Genesis 8:1. Genesis 6:19–21 describes the animals to preserve; Genesis 7:21–23 describes deaths on dry
+    land. Neither describes the special accommodation whose possibility Alcuin considers. This is a natural-historical
+    inference about the narrative, not a second exposition of those neighboring verses.
 - passage_id: passage.alcuin-of-york.interrogationes-et-responsiones-in-genesim.latin-migne-pl-100.127
   passage_sha256: 4ba12c26667eac2e925091dee0dfaa5b85235fb37eeb2eac8d8b311e8cf4a7c1
-  disposition: deferred-multiple-loci
-  basis: The complete question directly compares separated scriptural episodes rather than expounding
-    one continuous extent. The current one-extent contract cannot express all its primary relationships
-    without overstatement; leave the natural question intact for a future reviewed multiple-locus relation.
+  disposition: direct-commentary
+  basis: The forty days of rain and the forty days before Noah opens the window are the two intervals explained.
+    The fasts of Moses, Elijah and Christ illustrate the answer.
 - passage_id: passage.alcuin-of-york.interrogationes-et-responsiones-in-genesim.latin-migne-pl-100.128
   passage_sha256: 7e9166f9e42f1fb75f8ef6994facfcd6de4af8c1722577d127a90acb6d0dc722
   disposition: direct-commentary
@@ -261,10 +261,9 @@ reviews:
     printed page.'
 - passage_id: passage.alcuin-of-york.interrogationes-et-responsiones-in-genesim.latin-migne-pl-100.129
   passage_sha256: e119ff20d6ac8c19b6bdec4c822169646e02a52b062a3a865a9b780c91659106
-  disposition: deferred-multiple-loci
-  basis: This question expressly compares distinct Scripture episodes, creation acts or dispersed named
-    persons. A single contiguous extent would overstate its natural scriptural relations. Preserve the
-    whole question pending reviewed multiple-locus support.
+  disposition: direct-commentary
+  basis: Alcuin sets the goodness of all that God made beside the divine distinction between clean and unclean
+    animals taken into the ark. His answer distinguishes goodness in itself from a comparison between creatures.
 - passage_id: passage.alcuin-of-york.interrogationes-et-responsiones-in-genesim.latin-migne-pl-100.13
   passage_sha256: 5c45201526279ade738ccf5edafe594c6be9d870638cf376f02402ebbb6ff96c
   disposition: no-scripture-commentary
@@ -413,10 +412,9 @@ reviews:
     this is not new printed-page collation.
 - passage_id: passage.alcuin-of-york.interrogationes-et-responsiones-in-genesim.latin-migne-pl-100.151
   passage_sha256: 0cfb7fdc2bc8fb183006b42af1a92efafe9846d32a6b941e3dabf4464b4a0b8d
-  disposition: deferred-multiple-loci
-  basis: This question expressly compares distinct Scripture episodes, creation acts or dispersed named
-    persons. A single contiguous extent would overstate its natural scriptural relations. Preserve the
-    whole question pending reviewed multiple-locus support.
+  disposition: direct-commentary
+  basis: The question reconciles God resting from creation with the division of languages at Babel. Psalm
+    2:9 supplies an example of the sound of a word in two languages.
 - passage_id: passage.alcuin-of-york.interrogationes-et-responsiones-in-genesim.latin-migne-pl-100.156
   passage_sha256: 83077698f6b2787ff167d0f170be2c01a92fd5105afa1d954142ac214f82bfa0
   disposition: direct-commentary
@@ -497,10 +495,9 @@ reviews:
     printed page.'
 - passage_id: passage.alcuin-of-york.interrogationes-et-responsiones-in-genesim.latin-migne-pl-100.177
   passage_sha256: abdf9d6ae9aa42aebf0ceab2f4d3e3de3e54b787951a9b81fcb7581e57c74642
-  disposition: deferred-multiple-loci
-  basis: This question expressly compares distinct Scripture episodes, creation acts or dispersed named
-    persons. A single contiguous extent would overstate its natural scriptural relations. Preserve the
-    whole question pending reviewed multiple-locus support.
+  disposition: direct-commentary
+  basis: Asked who was named before birth, Alcuin lists Ishmael, Isaac, Solomon and Josiah. Each address is
+    the announcement, including the name Pacificus for Solomon in Clementine 1 Paralipomenon.
 - passage_id: passage.alcuin-of-york.interrogationes-et-responsiones-in-genesim.latin-migne-pl-100.178
   passage_sha256: fa047e263c2e08a0eb507a99d442875f8516733dbb6d87c49178d268a8f77891
   disposition: direct-commentary
@@ -532,10 +529,10 @@ reviews:
     printed page.'
 - passage_id: passage.alcuin-of-york.interrogationes-et-responsiones-in-genesim.latin-migne-pl-100.182
   passage_sha256: 3e45605f60617a10002be78d67573e720ba616ab581b72ff41928b6ee2817515
-  disposition: deferred-multiple-loci
-  basis: The complete question directly compares separated scriptural episodes rather than expounding
-    one continuous extent. The current one-extent contract cannot express all its primary relationships
-    without overstatement; leave the natural question intact for a future reviewed multiple-locus relation.
+  disposition: direct-commentary
+  basis: Alcuin compares Abraham feeding the three visitors with Lot feeding the two angels. In the Clementine
+    account the first meal reaches cumque comedissent at 18:9. The destruction of the other houses illustrates
+    his lesson about hospitality.
 - passage_id: passage.alcuin-of-york.interrogationes-et-responsiones-in-genesim.latin-migne-pl-100.183
   passage_sha256: 1bd1322d8f9af7b4069a76378708f6f71111b17fe19b88cfd107b0df1257c859
   disposition: direct-commentary
@@ -588,10 +585,10 @@ reviews:
     printed page.'
 - passage_id: passage.alcuin-of-york.interrogationes-et-responsiones-in-genesim.latin-migne-pl-100.19
   passage_sha256: 39e8f10ab83df2266c8b8f808915076dcec77bacf08f269ada95ad1b3d3be0d7
-  disposition: deferred-multiple-loci
-  basis: This question expressly compares distinct Scripture episodes, creation acts or dispersed named
-    persons. A single contiguous extent would overstate its natural scriptural relations. Preserve the
-    whole question pending reviewed multiple-locus support.
+  disposition: direct-commentary
+  basis: Alcuin explains the quoted words creavit omnia simul as creation in unformed matter. His reference
+    to the six days summarizes the creation narrative. The question supplies no narrower Genesis lemma for
+    the acts of distinction or the renewal of creatures from seed.
 - passage_id: passage.alcuin-of-york.interrogationes-et-responsiones-in-genesim.latin-migne-pl-100.190
   passage_sha256: 78b906514655de3d01e52c916df6957e23cb9c269690a451d2661669f97605ae
   disposition: direct-commentary
@@ -604,10 +601,9 @@ reviews:
     printed page.'
 - passage_id: passage.alcuin-of-york.interrogationes-et-responsiones-in-genesim.latin-migne-pl-100.191
   passage_sha256: ff87671fb9bf3515ee1c61067b6a0a4567d770a1b51f3bf22811d48fc90082b4
-  disposition: deferred-multiple-loci
-  basis: The complete question directly compares separated scriptural episodes rather than expounding
-    one continuous extent. The current one-extent contract cannot express all its primary relationships
-    without overstatement; leave the natural question intact for a future reviewed multiple-locus relation.
+  disposition: direct-commentary
+  basis: Alcuin compares the flood deaths in the days of Noah with the destruction of Sodom by fire. The explanation
+    he gives for the choice of water or fire is his own interpretation.
 - passage_id: passage.alcuin-of-york.interrogationes-et-responsiones-in-genesim.latin-migne-pl-100.194
   passage_sha256: 5a693bb38273b2799b7ae1bd3df8f734bee6a36286f8cc660a901be638216666
   disposition: direct-commentary
@@ -1027,10 +1023,10 @@ reviews:
     printed page.'
 - passage_id: passage.alcuin-of-york.interrogationes-et-responsiones-in-genesim.latin-migne-pl-100.263
   passage_sha256: d8512fef26d1700e5725221c0b5a51c01dfb4f7af1c423e3a6172458af436883
-  disposition: deferred-multiple-loci
-  basis: The complete question directly compares separated scriptural episodes rather than expounding
-    one continuous extent. The current one-extent contract cannot express all its primary relationships
-    without overstatement; leave the natural question intact for a future reviewed multiple-locus relation.
+  disposition: direct-commentary
+  basis: Pharaoh and Herod each celebrate a birthday with a royal feast. Genesis names the banquet for Pharaoh’s
+    servants and Mark names the supper for Herod’s officials. Alcuin identifies the event without naming a
+    Gospel witness.
 - passage_id: passage.alcuin-of-york.interrogationes-et-responsiones-in-genesim.latin-migne-pl-100.267
   passage_sha256: 3d019869927d8dbf82ea37dc96ae58c58d12082f7fd19411edd2edc167417c02
   disposition: direct-commentary
@@ -1072,10 +1068,10 @@ reviews:
     printed page.'
 - passage_id: passage.alcuin-of-york.interrogationes-et-responsiones-in-genesim.latin-migne-pl-100.272
   passage_sha256: 8f95f5f05831cfec30b07e9f8f9459242adbf07ef5f7bea566fc76c05ffbfe5d
-  disposition: deferred-multiple-loci
-  basis: The complete question directly compares separated scriptural episodes rather than expounding
-    one continuous extent. The current one-extent contract cannot express all its primary relationships
-    without overstatement; leave the natural question intact for a future reviewed multiple-locus relation.
+  disposition: direct-commentary
+  basis: The question contrasts the seventy of Jacob’s house in Genesis with the seventy-five in Stephen’s
+    speech, explicitly citing Acts 7:14. Alcuin explains the different counts by the authority of the Septuagint
+    among Luke’s readers.
 - passage_id: passage.alcuin-of-york.interrogationes-et-responsiones-in-genesim.latin-migne-pl-100.274
   passage_sha256: aba245f1b5906076e6960a3915b9db2bfd52abae778ceb3024eca707addda6a9
   disposition: direct-commentary
@@ -1107,12 +1103,10 @@ reviews:
     inspected state is preserved: this is a transcription reading, not a new collation against Migne''s
     printed page.'
 - passage_id: passage.alcuin-of-york.interrogationes-et-responsiones-in-genesim.latin-migne-pl-100.280
-  passage_sha256: 155957ecebe6ff8f63925ce5bbace3ce2a14ac1dda9a13059004174d68c9fc46
-  disposition: needs-boundary-review
-  basis: This source passage extends beyond question 280 into separately headed texts, including the patriarchal
-    blessings, Dicta beati Albini and the Decalogue exposition. Its text boundary and constituent ownership
-    require correction; no single Genesis 48:22 extent can represent it. Source bytes and old evidence
-    states remain unchanged.
+  passage_sha256: 047552362f7255ec4a2c8c78776be5fbd12a6c7bae8b725b34ba742ebb5aa241
+  disposition: direct-commentary
+  basis: The complete question and response on line 284 explain the portion Jacob claims to have taken with
+    sword and bow in Genesis 48:22. A separately headed text begins on line 285.
 - passage_id: passage.alcuin-of-york.interrogationes-et-responsiones-in-genesim.latin-migne-pl-100.3
   passage_sha256: 481a3ad226c3e9ca15a0532d2485db917f6f72615ce831a4ad08634b5692aecc
   disposition: no-scripture-commentary
@@ -1173,11 +1167,14 @@ reviews:
 - passage_id: passage.alcuin-of-york.interrogationes-et-responsiones-in-genesim.latin-migne-pl-100.35
   passage_sha256: 4108bbba4be50342654892ba41189230265a80480da5a5ad33df41485ecf7606
   disposition: needs-admission
-  basis: The complete question asks the meaning of Vidit Deus quod esset bonum without identifying which
-    occurrence. Genesis 1 repeats this refrain; its position after question 34 about the first day suggests
-    1:4 but does not prove that limit. An extent of 1:4-31 would turn a possibly individual lemma into
-    a collective exposition of all occurrences, which the question does not state. Establish the intended
-    occurrence or a justified collective scope before admission.
+  basis: This is direct interpretation of a repeated lemma, with no unique or expressly collective extent in
+    the extant question. The exact neuter formula is printed in Clementine Genesis 1:10,12,18,21,25. Genesis
+    1:4 names light and uses a feminine adjective; 1:31 uses a plural and adds valde. Question 34 names v.5
+    and question 36 moves to v.26. Revision 264808, col. 520B, prints the complete question and answer with
+    no verse designation. Neither adjacency nor five identical wording matches proves that Alcuin intended
+    a particular one or an enumeration of all five. A parallel in Augustine, De Genesi ad litteram I.8, applies
+    a cognate statement both to light and to creation at large, but Augustine’s scope is not evidence of which
+    verse(s) Alcuin intended.
 - passage_id: passage.alcuin-of-york.interrogationes-et-responsiones-in-genesim.latin-migne-pl-100.37
   passage_sha256: 64d8f07f9346d727c87068bd339f66452b5e8c94115fda9d56415c63d5a6a16b
   disposition: direct-commentary
@@ -1439,10 +1436,9 @@ reviews:
     printed page.'
 - passage_id: passage.alcuin-of-york.interrogationes-et-responsiones-in-genesim.latin-migne-pl-100.88
   passage_sha256: 3560143459b36de68adf19bfe4797676ac6389aaac91ca8ca1147dbb111b83b0
-  disposition: deferred-multiple-loci
-  basis: This question expressly compares distinct Scripture episodes, creation acts or dispersed named
-    persons. A single contiguous extent would overstate its natural scriptural relations. Preserve the
-    whole question pending reviewed multiple-locus support.
+  disposition: direct-commentary
+  basis: The question compares the curse pronounced on Cain himself with the curse on the ground for Adam.
+    The distinction between the two sentences is the subject of the answer.
 - passage_id: passage.alcuin-of-york.interrogationes-et-responsiones-in-genesim.latin-migne-pl-100.89
   passage_sha256: 1319c889eae52a110d8bbdbabdd79b4b01e11c17df883c3aaf01a15b1abf21c7
   disposition: direct-commentary
@@ -1537,22 +1533,20 @@ reviews:
     inspected state is preserved: this is a transcription reading, not a new collation against Migne''s
     printed page.'
 - passage_id: passage.alcuin-of-york.interrogationes-et-responsiones-in-genesim.latin-migne-pl-100.praefatio
-  passage_sha256: 27c2e427d63b401575799067a8977de6971a72e64c28e4c6811d93f025956fdf
-  disposition: needs-boundary-review
-  basis: The prefatory record contains the dedication and the beginning of question 1 at its end. It is
-    not an independent commentary unit with a sound boundary. Retain the separately registered question
-    1; repair the prefatory boundary before any further reuse.
+  passage_sha256: 1cc4a405975e33cc6ecbf90471da848250f54a63d9d1168db7a9388df3eb9fbd
+  disposition: no-scripture-commentary
+  basis: The heading, salutation and letter to Sigewulf occupy lines 2–4 of the retained transcription. They
+    introduce the collection. Question 1 begins on line 5.
 - passage_id: passage.alphonsus-liguori.apparecchio-alla-morte.duffy-1843.17.1-prayer-perseverance
   passage_sha256: fcc6fa9d85b0e7cd5d665988b83e870ad65691ec7f95d3d4b51d3f0c2d59a39e
   disposition: no-scripture-commentary
   basis: The checked sentence is a prayer for perseverance and love, not a Scripture exposition.
 - passage_id: passage.ambrose.expositio-evangelii-secundum-lucam.latin-migne-corpus-corporum-web-2026-07-25.x.179
   passage_sha256: 63b0aaeffdc1a6940371dd72817867e987500e3f071d83475c3257566bbdf813
-  disposition: needs-admission
-  basis: The checked two sentences discuss Peter and John believing, but the recorded source lemma is
-    Luke 24:37 and 45, not Luke 24:12. The John 20:8 reference is editorial apparatus. Establish a natural
-    primary extent from the surrounding expository unit before mapping; a suggestive reference cannot
-    substitute for it.
+  disposition: redundant-container
+  basis: The two opening sentences are included in the complete section x.179-complete. Reading through the
+    following question and answer establishes the comparison of Luke 24:37 and 45 with John 20:8. The research
+    selection keeps its narrower scope.
 - passage_id: passage.angelomus-of-luxeuil.commentarius-in-genesim.latin-migne-pl-115.prooemium
   passage_sha256: aa5c5c97748b6cb9517aa2186a56fee1a70dcc8cb0644ed9c368d4c78af4cde2
   disposition: redundant-container
@@ -1587,11 +1581,10 @@ reviews:
     need its own reviewed record.
 - passage_id: passage.augustine.de-civitate-dei.dods-1871.17.9
   passage_sha256: b56f58cc48f1dbade183a2f91e1eba92949e61e964d98d768eaddb69d310144b
-  disposition: deferred-multiple-loci
-  basis: Complete chapter directly expounds canonical Psalm 88:4-5 and 88:20-38 and compares 2 Samuel
-    7:14-15. The checked text, context and notes establish these plural relationships. A single continuous
-    span would falsely claim intervening exposition; the current one-extent contract cannot retain the
-    natural chapter and all relations. Do not split or duplicate this source record to inflate voices.
+  disposition: direct-commentary
+  basis: Augustine interprets the oath concerning David’s seed, then the psalm’s promises and its correction
+    of the children, comparing the correction of the son in Nathan’s prophecy. The English witness numbers
+    this Psalm 89. The quotation from Acts about Saul serves his argument about the body of Christ.
 - passage_id: passage.augustine.de-civitate-dei.dods-1871.18.46
   passage_sha256: 91ce65d057693e25f3cc5ff91db1db72cf13075659fae74980b42066ea3680c5
   disposition: no-scripture-commentary
@@ -1656,17 +1649,15 @@ reviews:
     25:46 immediately before the excerpt. The excerpt is mapped to that directly expounded verse, not
     every other prooftext in the chapter; its inspected evidence status remains unchanged.
 - passage_id: passage.augustine.de-civitate-dei.dods-1871.21.26
-  passage_sha256: 2c1b01e9548cfae8e80daa421496b4325215eadc0acfe70be5653d2004770b14
-  disposition: needs-boundary-review
-  basis: The explicit excerpt starts with the second conditional clause of a longer sentence; the source
-    notes identify the omitted protasis. Restore a self-contained natural excerpt and its direct 1 Corinthians
-    3 relation before admission, preserving its inspected evidence ceiling.
+  passage_sha256: 06821dff0f709ea3bfcbcce342b6129823944900927404a98d6905e55c2316ff
+  disposition: direct-commentary
+  basis: The full chapter at lines 18321–18474 explains the foundation, the materials built upon it and the
+    testing of the work by fire in 1 Corinthians 3:11–15.
 - passage_id: passage.augustine.de-civitate-dei.dods-1871.21.9
-  passage_sha256: 3bdc0b41c15b6ed0c4a056317fd3d88b79a170b2319abed650099663128fdbee
-  disposition: needs-boundary-review
-  basis: The explicit excerpt begins with the clipped word all. from the preceding sentence. Its chapter
-    context compares the prophetic worm with the Marcan warnings. Repair the excerpt boundary and establish
-    its exact primary locus before admission; inspected surrounding chapter text is not the fragment body.
+  passage_sha256: a5bced5571413debad3db997c3b6346e1b209ca808d297ed6f6f052c8af9fd99
+  disposition: direct-commentary
+  basis: The full chapter at lines 17323–17392 interprets the repeated warning about the worm and the fire
+    in the sayings about the hand, foot and eye, canonical Mark 9:42–47.
 - passage_id: passage.augustine.de-civitate-dei.dods-1871.22.30
   passage_sha256: 5594dc5cc19f80595566822507477607f59759dc6e7d8d83f34228b8d3b51b73
   disposition: no-scripture-commentary
@@ -1843,11 +1834,11 @@ reviews:
     witness locator, not an independent commentary fragment.
 - passage_id: passage.cyril-of-alexandria.commentary-on-john.english-pusey-randell-lfc-1874-1885.book-12-jn-20.1-9
   passage_sha256: f894c3b40ffb03e7aca6daaefff48e3992fd71acaf9e667555d0f3f51a020742
-  disposition: needs-admission
-  basis: The checked passage reaches the John 20:1-9 lemma and the opening of 20:10-11, but its last sentence
-    ends at a printed page break and the source record explicitly calls it truncated. Complete and verify
-    the natural excerpt boundary against the controlling witness before admission; the filename alone
-    is not its full extent.
+  disposition: redundant-container
+  basis: The clipped research excerpt combines lines from two lemmata and retains its existing use. The whole
+    exposition of John 20:1–9, including Cyril’s comparison with Matthew 28:1, now has its own passage, book-12-john-20-1-9-complete,
+    in the same edition. The following John 20:10–11 lemma receives no edge from either the truncated sentence
+    or the new unit.
 - passage_id: passage.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.1cor-10.6-13
   passage_sha256: 3f150af2c2bcffeb54d1187ec83b38cce1e58582322b95e5f9c3a586dc3816d3
   disposition: no-scripture-commentary
@@ -2108,46 +2099,45 @@ reviews:
     or relabel its author. Westcott editorial voices, where present, remain distinct.
 - passage_id: passage.irenaeus.adversus-haereses.roberts-rambaut-coxe-anf1-1887.4.13.1-4.ocr
   passage_sha256: e541a6dc6643ac7c7b0562b63c205925b4259f55922854dc30255499ef13e8ee
-  disposition: needs-admission
-  basis: The record expressly retains raw OCR as a locator aid, not a corrected quotation or an independent
-    witness. The paired facsimile, exact excerpt, attribution and natural Scripture extent require collation
-    before admission. Inspected OCR is not promoted to verified text.
+  disposition: redundant-container
+  basis: ANF I (1887), pp. 477–478. The image-checked passages 4.13.1.checked, 4.13.3.checked and 4.13.4.checked
+    carry the readings of Matthew 5, Luke 6 and John 15. Section 2 explains the transition from servile to
+    free obedience without interpreting a further particular verse. The raw OCR remains a locating aid.
 - passage_id: passage.irenaeus.adversus-haereses.roberts-rambaut-coxe-anf1-1887.4.14.1.ocr
   passage_sha256: 3b6b18b6185d97a4ac8be415d83fe48e8a5ccd23362bcc679a62221f63d8f1d6
-  disposition: needs-admission
-  basis: The record expressly retains raw OCR as a locator aid, not a corrected quotation or an independent
-    witness. The paired facsimile, exact excerpt, attribution and natural Scripture extent require collation
-    before admission. Inspected OCR is not promoted to verified text.
+  disposition: redundant-container
+  basis: ANF I, pp. 478–479. The complete verified 4.14.1.checked carries the interpretations of John 17:5,
+    15:16, 17:24 and Matthew 24:28. The original OCR excerpt stops at the statement that God has no need of
+    human obedience.
 - passage_id: passage.irenaeus.adversus-haereses.roberts-rambaut-coxe-anf1-1887.4.14.2.ocr
   passage_sha256: 8e4bfcca85cb06c1188b34345a76917648d514470083212908e21d36e15efebc
-  disposition: needs-admission
-  basis: The record expressly retains raw OCR as a locator aid, not a corrected quotation or an independent
-    witness. The paired facsimile, exact excerpt, attribution and natural Scripture extent require collation
-    before admission. Inspected OCR is not promoted to verified text.
+  disposition: redundant-container
+  basis: ANF I, p. 479. The full section at 4.14.2.checked interprets the voice of many waters in Apocalypse
+    1:15. The historical survey and the fatted calf illustrate the many gifts of God.
 - passage_id: passage.irenaeus.adversus-haereses.roberts-rambaut-coxe-anf1-1887.4.14.3.ocr
   passage_sha256: f249d874771992dca58ec04591db55ab6b899701fc73ac08ced76c3b6efa1ac6
-  disposition: needs-admission
-  basis: The record expressly retains raw OCR as a locator aid, not a corrected quotation or an independent
-    witness. The paired facsimile, exact excerpt, attribution and natural Scripture extent require collation
-    before admission. Inspected OCR is not promoted to verified text.
+  disposition: redundant-container
+  basis: ANF I, p. 479. The full 4.14.3.checked interprets the mountain pattern of Exodus 25:40 and the instruction
+    through figures in 1 Corinthians 10:11. The raw OCR remains a locating aid.
 - passage_id: passage.irenaeus.adversus-haereses.roberts-rambaut-coxe-anf1-1887.4.17.1.ocr
   passage_sha256: 37bf1ce145a495ca8851a9629cb30062c1e30adf415d36a48ba779acfa352954
-  disposition: needs-admission
-  basis: The record expressly retains raw OCR as a locator aid, not a corrected quotation or an independent
-    witness. The paired facsimile, exact excerpt, attribution and natural Scripture extent require collation
-    before admission. Inspected OCR is not promoted to verified text.
+  disposition: redundant-container
+  basis: ANF I, pp. 482–483. The full 4.17.1.checked distinguishes the addresses in 1 Kings, three psalms in
+    Clementine numbering and Isaiah 1. The printed section explains how obedience, praise and justice fulfill
+    the purpose of sacrifice.
 - passage_id: passage.irenaeus.adversus-haereses.roberts-rambaut-coxe-anf1-1887.4.18.1-6.ocr
   passage_sha256: a3e34b23983510ab01acbfc9b2b823872389a59188e3fb90406085b4e65563f3
-  disposition: needs-admission
-  basis: The record expressly retains raw OCR as a locator aid, not a corrected quotation or an independent
-    witness. The paired facsimile, exact excerpt, attribution and natural Scripture extent require collation
-    before admission. Inspected OCR is not promoted to verified text.
+  disposition: redundant-container
+  basis: ANF I, pp. 484–486. The complete 4.18.1.checked, 4.18.3.checked and 4.18.6.checked passages interpret
+    reconciliation, the offerings of Cain and Abel and the giving of alms. Sections 2, 4 and 5 compare the
+    two covenants, defend the Church’s offering and argue for resurrection from eucharistic practice. The widow,
+    Philippians 4:18 and Mark 4:28 illustrate those arguments.
 - passage_id: passage.irenaeus.adversus-haereses.roberts-rambaut-coxe-anf1-1887.5.27.2.ocr
   passage_sha256: b790bbdde91502f49243b0c43d18b7e6bc79e03d726664e13f905836d6274c7a
-  disposition: needs-admission
-  basis: The record expressly retains raw OCR as a locator aid, not a corrected quotation or an independent
-    witness. The paired facsimile, exact excerpt, attribution and natural Scripture extent require collation
-    before admission. Inspected OCR is not promoted to verified text.
+  disposition: redundant-container
+  basis: ANF I, p. 556 (PDF p. 574). The old OCR window ends in the analogy of blindness. The complete 5.27.2.checked
+    follows the printed section through the two glosses on John 3:18 and the ensuing contrast of darkness and
+    light in verses 19–21.
 - passage_id: passage.jerome.de-viris-illustribus.english-richardson-npnf2-3.ch-2-gospel-of-the-hebrews
   passage_sha256: 6c8ba36f4328b73f6e37d025d64ff8c3f197062642850729e36cf4e55f3999d0
   disposition: no-scripture-commentary
@@ -2176,28 +2166,28 @@ reviews:
     reading; it is not admitted as an independent expository voice.
 - passage_id: passage.justin-martyr.first-apology.dods-reith-coxe-anf1-1887.61.ocr
   passage_sha256: 8b7af4f2a3c1be81025b89fee8c535788bd340b014a32603cdeba7a62d9e599e
-  disposition: needs-admission
-  basis: The record expressly retains raw OCR as a locator aid, not a corrected quotation or an independent
-    witness. The paired facsimile, exact excerpt, attribution and natural Scripture extent require collation
-    before admission. Inspected OCR is not promoted to verified text.
+  disposition: redundant-container
+  basis: ANF I, p. 183. The complete 61.checked interprets baptism through John 3:3–5 and the call to washing
+    and repentance in Isaiah 1:16–18, 20. The full checked chapter supersedes this raw optical excerpt for
+    reading.
 - passage_id: passage.justin-martyr.first-apology.dods-reith-coxe-anf1-1887.65.ocr
   passage_sha256: eb8a24528eedc01293dae0595463a01bf4440747a08c1b21bebccbdebb085e50
-  disposition: needs-admission
-  basis: The record expressly retains raw OCR as a locator aid, not a corrected quotation or an independent
-    witness. The paired facsimile, exact excerpt, attribution and natural Scripture extent require collation
-    before admission. Inspected OCR is not promoted to verified text.
+  disposition: no-scripture-commentary
+  basis: ANF I, p. 185. The entire chapter describes common prayer, the kiss, thanksgiving, the people’s assent
+    and distribution to the absent. It gives a Greek equivalent for the Hebrew word Amen in the assembly. It
+    identifies no Scripture passage as its object.
 - passage_id: passage.justin-martyr.first-apology.dods-reith-coxe-anf1-1887.66.ocr
   passage_sha256: 65cea4d1628b9d62cc7b3563e1ff223923cb876d767a6068fcc75b3501862edd
-  disposition: needs-admission
-  basis: The record expressly retains raw OCR as a locator aid, not a corrected quotation or an independent
-    witness. The paired facsimile, exact excerpt, attribution and natural Scripture extent require collation
-    before admission. Inspected OCR is not promoted to verified text.
+  disposition: redundant-container
+  basis: ANF I, p. 185. The complete 66.checked interprets the words over bread by identifying the food with
+    Christ’s flesh and blood. His reference to the Gospel memoirs and the command of remembrance identify Luke
+    22:19. Shared words about the cup do not identify an additional Gospel.
 - passage_id: passage.justin-martyr.first-apology.dods-reith-coxe-anf1-1887.67.ocr
   passage_sha256: 6e816143c2541268b607ba6eb201c47da162ec53f2d1928c4d22dad3d799bbac
-  disposition: needs-admission
-  basis: The record expressly retains raw OCR as a locator aid, not a corrected quotation or an independent
-    witness. The paired facsimile, exact excerpt, attribution and natural Scripture extent require collation
-    before admission. Inspected OCR is not promoted to verified text.
+  disposition: no-scripture-commentary
+  basis: ANF I, pp. 185–186. The entire chapter describes the Sunday readings, exhortation, Eucharist, almsgiving
+    and relief. The first day of creation and the Resurrection explain the day of assembly. Justin does not
+    expound a particular creation or resurrection passage.
 - passage_id: passage.martin-luther.lectures-on-genesis.lenker-minneapolis-1904.genesis-1
   passage_sha256: 76ad806496ea0b25758abab1a231e80c0ff5cc68e6486177361f2d728e45d0a4
   disposition: direct-commentary
@@ -2318,22 +2308,14 @@ reviews:
     passage.
 - passage_id: passage.theophylact-of-ohrid.enarratio-in-evangelium-ioannis.migne-pg-124-latin-column-1864.in-io-20-anti-theft
   passage_sha256: e29e2e7c3f98ddc92407bed99c777b3ba932d5616219f9cc8d0e6eff2af02df7
-  disposition: needs-admission
-  basis: The commentary is a direct exposition of the Johannine tomb narrative, but both passage records
-    explicitly retain repaired OCR without image collation. The Latin-column edition is a translation
-    of the Greek; its record names an editor and no translator, while the work languages currently include
-    Latin and would incorrectly derive original voice. Collate the repaired wording, establish translation
-    credit and correct the language/voice evidence with consumer review before admission. The Catholic
-    scope exception does not resolve these independent source gates.
+  disposition: redundant-container
+  basis: The inspected optical-text excerpt retains its earlier research uses. The complete selected argument,
+    checked against the 1864 Latin column 290, is now admitted once in the same edition as john-20-cloths-collated.
 - passage_id: passage.theophylact-of-ohrid.enarratio-in-evangelium-ioannis.migne-pg-124-latin-column-1864.in-io-20-credidit
   passage_sha256: f0dc5f414491cbc10314b778d7d81ee27f4ac2d93f2de8f1cf96d8092eb7efa5
-  disposition: needs-admission
-  basis: The commentary is a direct exposition of the Johannine tomb narrative, but both passage records
-    explicitly retain repaired OCR without image collation. The Latin-column edition is a translation
-    of the Greek; its record names an editor and no translator, while the work languages currently include
-    Latin and would incorrectly derive original voice. Collate the repaired wording, establish translation
-    credit and correct the language/voice evidence with consumer review before admission. The Catholic
-    scope exception does not resolve these independent source gates.
+  disposition: redundant-container
+  basis: The inspected optical-text excerpt retains its earlier research uses. The complete selected argument,
+    checked against the 1864 Latin column 291, is now admitted once in the same edition as john-20-belief-collated.
 - passage_id: passage.thomas-aquinas.catena-aurea-in-ioannem.1874-english-oxford-ia.john-21-24-25-text
   passage_sha256: f2a0f43d134e0c53949b409114cc7ca8de417717ce71caa56afb8dbbdd6f8bfb
   disposition: needs-admission
@@ -2667,7 +2649,7 @@ reviews:
     and register that credit before adding the known John 1:23 edge.'
 - passage_id: passage.augustine.enarrationes-in-psalmos.english-npnf8-ccel-web-2026-09-05.37.13
   passage_sha256: 23aa7e40bc405898cb64768e38d592dbb456cc7198c0c737e93db10134e61bf0
-  disposition: needs-admission
+  disposition: redundant-container
   basis: The inspected CCEL lines expound the lemma All my desire is before Thee (Vulgate Psalm 37:10) and would
     take that edge, but this digital edition names no translator, so it cannot pass the translation-credit gate.
     The same English, collated against printed page 107, is now held as the verified passage passage.nicene-and-post-nicene-fathers.series-1-volume-8.new-york-1888.augustine-enarr-in-ps-37.13,
@@ -2687,11 +2669,14 @@ reviews:
     is a teaching on prayer, not a bounded exposition of the verse; no edge is inferred from 1 Thessalonians 5:17.
 - passage_id: passage.nicene-and-post-nicene-fathers.series-1-volume-7.new-york-1888.augustine-tract-in-io-4.1
   passage_sha256: 299430afe0081fba3835226bfbc83e43fee29701a1d079c8afed0df61d1c60ca
-  disposition: needs-admission
-  basis: The checked opening of Tractate IV (on John 1:19-33) introduces the Baptist's humility and his office of
-    pointing Christ out. It quotes no lemma and does not identify which verse of the lection it treats; an extent
-    of the whole lection would assert that the section expounds verses it does not reach. Establish the section's
-    own scriptural limit before admission.
+  disposition: incidental-citation
+  basis: Printed p.25 gives the whole-tract superscription John I.19–33 followed by the complete unnumbered
+    opening. Augustine recalls John’s greatness, friendship with the Bridegroom, humility and witness to the
+    humbled Christ. The recognizable echoes include the friend of the Bridegroom in John 3:29 and greatness
+    among those born of women in Matthew 11:11 / Luke 7:28. On p.26 §2 treats the first and second advents
+    with the Psalm and Isaiah; §3 explicitly turns to the evangelist’s present passage and John’s confession
+    at John 1:19–20. Neither the later exegesis nor the tract superscription gives the opening a verse extent.
+    Keep as an introductory passage with incidental scriptural allusions.
 - passage_id: passage.nicene-and-post-nicene-fathers.series-2-volume-7.new-york-1894.cyril-catechesis-15.1
   passage_sha256: 568a5821888ae8b88a0649ad083ef5c522b3f15e2a8c1faa99c14e10018ec1c2
   disposition: incidental-citation
@@ -2744,12 +2729,10 @@ reviews:
     not its authorship.
 - passage_id: passage.nicene-and-post-nicene-fathers.series-2-volume-12.new-york-1895.leo-sermo-19.1
   passage_sha256: 32284da1fac5256b5c23e423edeee528adacc9c03d1a0080add50d1ffe594100
-  disposition: needs-admission
-  basis: The checked English sentences opens Leo's eighth sermon on the December fast by quoting the Saviour's warning
-    against hearts overcharged with surfeiting, drunkenness and the cares of this life (Luke 21:34) and applying
-    it to the near but hidden day. That is a direct application of Luke 21:34 and would take that edge. The library
-    holds no work record for Leo's Sermones, so the constituent cannot be named for a constituent_of edge or checked
-    for date and translation credit; register Leo's Sermones as a work and review the edge then.
+  disposition: direct-commentary
+  basis: Feltoe, NPNF Second Series XII, p. 127, Sermo XIX §I, opening three sentences. From the Lord’s warning
+    against surfeiting and worldly cares through Leo’s call to prepare for the day, they render the complete
+    admitted Latin excerpt.
 - passage_id: passage.nicene-and-post-nicene-fathers.series-2-volume-12.new-york-1895.leo-sermo-19.2-four-fasts
   passage_sha256: 25f832494b5a995ae8b5a14c7c76ba419554ad2f7e276174b5164c82739718ef
   disposition: no-scripture-commentary
@@ -2793,12 +2776,10 @@ reviews:
     is an eligible author, but the record is unmapped on its Scripture applicability, not its authorship.
 - passage_id: passage.jacques-paul-migne.patrologia-latina-volume-54.1881-paris-garnier.leo-sermo-19.1-cavete-ne-graventur
   passage_sha256: 053d39e7deb5633ff3b5ae61b9f3ebb3ad51fa1804b89faefed429777abf3f5e
-  disposition: needs-admission
-  basis: The checked Latin sentences opens Leo's eighth sermon on the December fast by quoting the Saviour's warning
-    against hearts overcharged with surfeiting, drunkenness and the cares of this life (Luke 21:34) and applying
-    it to the near but hidden day. That is a direct application of Luke 21:34 and would take that edge. The library
-    holds no work record for Leo's Sermones, so the constituent cannot be named for a constituent_of edge or checked
-    for date and translation credit; register Leo's Sermones as a work and review the edge then.
+  disposition: direct-commentary
+  basis: PL 54, cols. 185–186, Sermo XIX (older XVIII), the eighth on the December fast, chapter I, opening
+    three sentences. Leo quotes Luke 21:34 and explains why the warning applies to a hearer preparing for
+    the hidden day. The Ballerini editors place XIX within the genuine Sermones.
 - passage_id: passage.jacques-paul-migne.patrologia-latina-volume-54.1881-paris-garnier.leo-sermo-19.2-quatuor-jejunia
   passage_sha256: b25151a3206fab3b15e3ced61701070100e6b3ae657f959bd9d501072024baa3
   disposition: no-scripture-commentary
@@ -2808,53 +2789,33 @@ reviews:
     author, but the record is unmapped on its Scripture applicability, not its authorship.
 - passage_id: passage.catholic-church.breviarium-romanum.blackwood-bute-winter-1908.advent-primer-advent-1-mattins-lesson-4
   passage_sha256: 537cf48090f680aebc6be8a31b470d951ea4df12474f62e193dbfb8cb689ce13
-  disposition: needs-admission
-  basis: The checked Matins lesson in Bute's English Breviary opens Leo's eighth sermon on the December fast by
-    quoting the Saviour's warning against hearts overcharged with surfeiting, drunkenness and the cares of this
-    life (Luke 21:34) and applying it to the near but hidden day. That is a direct application of Luke 21:34 and
-    would take that edge. It is also a liturgical lesson in a book that is not a declared anthology, and the library
-    holds no work record for Leo's Sermones, so the constituent cannot be named for a constituent_of edge or checked
-    for date and translation credit; register Leo's Sermones as a work and review the edge then.
+  disposition: redundant-container
+  basis: The complete liturgical record includes the Breviary’s two-line heading; its sermon body, lines 3–6,
+    is separately indexed as passage.leo-the-great.sermones.1908-bute-winter.advent-1-lesson-4.
 - passage_id: passage.catholic-church.breviarium-romanum.blackwood-bute-winter-1908.advent-primer-advent-1-mattins-lesson-7
   passage_sha256: deff67bea09d07a9b00946edd6c5a0fccf35924115ffaeb952a7ac1861157060
-  disposition: needs-admission
-  basis: 'The checked Matins lesson in Bute''s English Breviary prints, under its own heading, Gregory the Great''s
-    exposition of the signs before the end (Homily I on the Gospels, after the incipit Luke 21:25); in substance
-    it is direct commentary on Luke 21:25-26. It cannot take an edge as it stands: the Breviary is a liturgical
-    book, not a declared anthology, so the Father''s work cannot be named through constituent_of, the edition names
-    no translator in its record, and a liturgical lesson may abridge the Father''s text. Admit the exposition through
-    the Father''s own work and edition, or declare the lesson''s constituent identity, translator credit and relation
-    to the source text, before adding the Luke 21:25-26 edge.'
+  disposition: redundant-container
+  basis: The Breviary lesson preserves the liturgical setting. Its commentary is admitted once under its author
+    in the same Bute English witness, passage.gregory-the-great.homiliae-in-evangelia.1908-bute-winter.advent-opening.
+    The Gospel announcement and liturgical rubric belong to the container.
 - passage_id: passage.catholic-church.breviarium-romanum.blackwood-bute-winter-1908.advent-primer-advent-2-mattins-lesson-5
   passage_sha256: c6509eeecab21e45040834d5695c64d743f3687b2220cc72462158f8d5c5b3d6
-  disposition: needs-admission
-  basis: 'The checked Matins lesson in Bute''s English Breviary prints, under its own heading, Jerome''s exposition
-    of the rod out of the root of Jesse and its flower (Commentary on Isaiah IV, on Isaiah 11:1); in substance it
-    is direct commentary on Isaiah 11:1. It cannot take an edge as it stands: the Breviary is a liturgical book,
-    not a declared anthology, so the Father''s work cannot be named through constituent_of, the edition names no
-    translator in its record, and a liturgical lesson may abridge the Father''s text. Admit the exposition through
-    the Father''s own work and edition, or declare the lesson''s constituent identity, translator credit and relation
-    to the source text, before adding the Isaiah 11:1 edge.'
+  disposition: redundant-container
+  basis: The Breviary lesson preserves the liturgical setting. Its commentary is admitted once under its author
+    in the same Bute English witness, passage.jerome.commentarii-in-isaiam.1908-bute-winter.advent-2-lesson-5.
+    The Gospel announcement and liturgical rubric belong to the container.
 - passage_id: passage.catholic-church.breviarium-romanum.blackwood-bute-winter-1908.advent-primer-advent-2-mattins-lesson-7
   passage_sha256: 62fbec4a6948dfaa9835ae598361e6d864bf0c1fb9d88ebdedda728eb7009db5
-  disposition: needs-admission
-  basis: 'The checked Matins lesson in Bute''s English Breviary prints, under its own heading, Gregory the Great''s
-    exposition of the works of Christ that became a stumbling-block (Homily VI on the Gospels, printed as X, after
-    the incipit Matthew 11:2-3); in substance it is direct commentary on Matthew 11:2-6. It cannot take an edge
-    as it stands: the Breviary is a liturgical book, not a declared anthology, so the Father''s work cannot be named
-    through constituent_of, the edition names no translator in its record, and a liturgical lesson may abridge the
-    Father''s text. Admit the exposition through the Father''s own work and edition, or declare the lesson''s constituent
-    identity, translator credit and relation to the source text, before adding the Matthew 11:2-6 edge.'
+  disposition: redundant-container
+  basis: The Breviary lesson preserves the liturgical setting. Its commentary is admitted once under its author
+    in the same Bute English witness, passage.gregory-the-great.homiliae-in-evangelia.1908-bute-winter.advent-2-lesson-7.
+    The Gospel announcement and liturgical rubric belong to the container.
 - passage_id: passage.catholic-church.breviarium-romanum.blackwood-bute-winter-1908.advent-primer-advent-2-mattins-lesson-8
   passage_sha256: e6088c6aaf2238d47478e9b368c93d8dd39ff084d2cdbd99b0e684876e80a293
-  disposition: needs-admission
-  basis: 'The checked Matins lesson in Bute''s English Breviary prints, under its own heading, Gregory the Great''s
-    exposition of blessed is he whosoever shall not be offended in Me (the homily continued); in substance it is
-    direct commentary on Matthew 11:6. It cannot take an edge as it stands: the Breviary is a liturgical book, not
-    a declared anthology, so the Father''s work cannot be named through constituent_of, the edition names no translator
-    in its record, and a liturgical lesson may abridge the Father''s text. Admit the exposition through the Father''s
-    own work and edition, or declare the lesson''s constituent identity, translator credit and relation to the source
-    text, before adding the Matthew 11:6 edge.'
+  disposition: redundant-container
+  basis: The Breviary lesson preserves the liturgical setting. Its commentary is admitted once under its author
+    in the same Bute English witness, passage.gregory-the-great.homiliae-in-evangelia.1908-bute-winter.advent-2-lesson-8.
+    The Gospel announcement and liturgical rubric belong to the container.
 - passage_id: passage.catholic-church.breviarium-romanum.blackwood-bute-winter-1908.advent-primer-advent-3-mattins-lesson-4
   passage_sha256: fc4221194ac53f4a87789b6614cd6d04a9e7d04388025289f7225e863f9b60ae
   disposition: no-scripture-commentary
@@ -2878,14 +2839,10 @@ reviews:
     on its Scripture applicability, not its authorship.
 - passage_id: passage.catholic-church.breviarium-romanum.blackwood-bute-winter-1908.advent-primer-advent-3-mattins-lesson-7
   passage_sha256: 8c8b6f6bd4e2e4ea29f3e1624f143c35ef63493b6d59e8087356c5d66a986310
-  disposition: needs-admission
-  basis: 'The checked Matins lesson in Bute''s English Breviary prints, under its own heading, Gregory the Great''s
-    exposition of the Baptist''s confession I am not the Christ (Homily VII on the Gospels, after the incipit John
-    1:19); in substance it is direct commentary on John 1:19-20. It cannot take an edge as it stands: the Breviary
-    is a liturgical book, not a declared anthology, so the Father''s work cannot be named through constituent_of,
-    the edition names no translator in its record, and a liturgical lesson may abridge the Father''s text. Admit
-    the exposition through the Father''s own work and edition, or declare the lesson''s constituent identity, translator
-    credit and relation to the source text, before adding the John 1:19-20 edge.'
+  disposition: redundant-container
+  basis: The Breviary lesson preserves the liturgical setting. Its commentary is admitted once under its author
+    in the same Bute English witness, passage.gregory-the-great.homiliae-in-evangelia.1908-bute-winter.advent-3-lesson-7.
+    The Gospel announcement and liturgical rubric belong to the container.
 - passage_id: passage.catholic-church.breviarium-romanum.blackwood-bute-winter-1908.advent-primer-advent-4-mattins-lesson-4
   passage_sha256: b56f3a4332720f18d277ff5d00bff45a2a3c4df15d4c08542f4069e4b6a257d9
   disposition: incidental-citation
@@ -2894,51 +2851,34 @@ reviews:
     the sermon's exhortation and is not expounded; no edge is inferred from it or from the allusion to Genesis 1:26.
 - passage_id: passage.catholic-church.breviarium-romanum.blackwood-bute-winter-1908.advent-primer-advent-4-mattins-lesson-7
   passage_sha256: e1c4231d4c37fea153d37692aaeaa49352b8776d51949b8896e4f87b1ecba9b3
-  disposition: needs-admission
-  basis: 'The checked Matins lesson in Bute''s English Breviary prints, under its own heading, Gregory the Great''s
-    exposition of O generation of vipers, who hath warned you to flee from the wrath to come? (Homily XX on the
-    Gospels); in substance it is direct commentary on Luke 3:7. It cannot take an edge as it stands: the Breviary
-    is a liturgical book, not a declared anthology, so the Father''s work cannot be named through constituent_of,
-    the edition names no translator in its record, and a liturgical lesson may abridge the Father''s text. Admit
-    the exposition through the Father''s own work and edition, or declare the lesson''s constituent identity, translator
-    credit and relation to the source text, before adding the Luke 3:7 edge.'
+  disposition: redundant-container
+  basis: The Breviary lesson preserves the liturgical setting. Its commentary is admitted once under its author
+    in the same Bute English witness, passage.gregory-the-great.homiliae-in-evangelia.1908-bute-winter.advent-4-lesson-7.
+    The Gospel announcement and liturgical rubric belong to the container.
 - passage_id: passage.catholic-church.breviarium-romanum.blackwood-bute-winter-1908.advent-primer-ember-friday-mattins-lesson-1
   passage_sha256: 803cad5b5ce8108dd06adf929b42077fba0179ec4b016a6e3ae1fae7f0adca3b
-  disposition: needs-admission
-  basis: 'The checked Matins lesson in Bute''s English Breviary prints, under its own heading, Ambrose''s exposition
-    of Mary''s going into the hill country (Commentary on Luke II, after the incipit Luke 1:39); in substance it
-    is direct commentary on Luke 1:39. It cannot take an edge as it stands: the Breviary is a liturgical book, not
-    a declared anthology, so the Father''s work cannot be named through constituent_of, the edition names no translator
-    in its record, and a liturgical lesson may abridge the Father''s text. Admit the exposition through the Father''s
-    own work and edition, or declare the lesson''s constituent identity, translator credit and relation to the source
-    text, before adding the Luke 1:39 edge.'
+  disposition: redundant-container
+  basis: The Breviary lesson preserves the liturgical setting. Its commentary is admitted once under its author
+    in the same Bute English witness, passage.ambrose.expositio-evangelii-secundum-lucam.1908-bute-winter.ember-friday.
+    The Gospel announcement and liturgical rubric belong to the container.
 - passage_id: passage.catholic-church.breviarium-romanum.blackwood-bute-winter-1908.advent-primer-ember-saturday-mattins-lesson-1
   passage_sha256: 9fd4e854a2341caaad7d5709614761da757725096758814ffc3f009efa875938
-  disposition: needs-admission
-  basis: 'The checked Matins lesson in Bute''s English Breviary prints, under its own heading, Gregory the Great''s
-    exposition of the rulers named at the Forerunner''s coming (Homily XX on the Gospels, after the incipit Luke
-    3:1); in substance it is direct commentary on Luke 3:1-2. It cannot take an edge as it stands: the Breviary
-    is a liturgical book, not a declared anthology, so the Father''s work cannot be named through constituent_of,
-    the edition names no translator in its record, and a liturgical lesson may abridge the Father''s text. Admit
-    the exposition through the Father''s own work and edition, or declare the lesson''s constituent identity, translator
-    credit and relation to the source text, before adding the Luke 3:1-2 edge.'
+  disposition: redundant-container
+  basis: The Breviary lesson preserves the liturgical setting. Its commentary is admitted once under its author
+    in the same Bute English witness, passage.gregory-the-great.homiliae-in-evangelia.1908-bute-winter.ember-saturday-lesson-1.
+    The Gospel announcement and liturgical rubric belong to the container.
 - passage_id: passage.catholic-church.breviarium-romanum.blackwood-bute-winter-1908.advent-primer-ember-wednesday-mattins-lesson-1
   passage_sha256: fd25443ac7e8a5c65da1cc73486284dec730103edaeaa872b6d516b075717721
-  disposition: needs-admission
-  basis: 'The checked Matins lesson in Bute''s English Breviary prints, under its own heading, Ambrose''s exposition
-    of why the Virgin was espoused (Commentary on Luke II, after the incipit Luke 1:26); in substance it is direct
-    commentary on Luke 1:26-27. It cannot take an edge as it stands: the Breviary is a liturgical book, not a declared
-    anthology, so the Father''s work cannot be named through constituent_of, the edition names no translator in
-    its record, and a liturgical lesson may abridge the Father''s text. Admit the exposition through the Father''s
-    own work and edition, or declare the lesson''s constituent identity, translator credit and relation to the source
-    text, before adding the Luke 1:26-27 edge.'
+  disposition: redundant-container
+  basis: The Breviary lesson preserves the liturgical setting. Its commentary is admitted once under its author
+    in the same Bute English witness, passage.ambrose.expositio-evangelii-secundum-lucam.1908-bute-winter.ember-wednesday-lesson-1.
+    The Gospel announcement and liturgical rubric belong to the container.
 - passage_id: passage.augustine.sermo-185.1845-migne-pl38.185.1
   passage_sha256: 3e26378ab57df72469adbbbff836658e4c57189ee6058db5ca089e49e31451f5
-  disposition: needs-admission
-  basis: The checked section quotes Veritas de terra orta est, et justitia de coelo prospexit (Psalm 84:12 Vulgate)
-    and expounds it clause by clause (Veritas quae est in sinu Patris, de terra orta est ...); that is a direct
-    exposition of Psalm 84:12 and would take that edge once the address is checked against the held Clementine Psalter.
-    Ephesians 5:14 (Surge, qui dormis) is quoted as a prooftext and takes no edge.
+  disposition: direct-commentary
+  basis: The complete checked Latin section repeatedly interprets both clauses of canonical Psalm 84:12 as
+    the Incarnation. The Ephesians quotation supports that reading. The edge records the Maurists’ attribution
+    and the contrary manuscript ascription.
 - passage_id: passage.augustine.sermo-191.1845-migne-pl38.191.1
   passage_sha256: 23e7a0928e928d60bb9a9c7a8f903141a2f21766ad8674b85df261f061c5ff5e
   disposition: incidental-citation
@@ -2947,24 +2887,21 @@ reviews:
     an expounded lemma; no edge is inferred.
 - passage_id: passage.gregory-the-great.homiliae-in-evangelia.latin-migne-pl76-garnier-1878.1.1
   passage_sha256: cd82b445c4b30a6dfd63d33dbde24ebc419aa1287f3deffab391bcc2e5c83d09
-  disposition: needs-admission
-  basis: The checked opening two sentences of Homily I, read after the printed lection Luke 21:25-32, say why the
-    Lord foretells the evils that follow the ageing world and the blows that precede its end (to restrain love of
-    the world, and to make the hearers fear the near judgment). They paraphrase the lection as a whole and quote
-    or expound no verse of it. The acquiring lane proposed a Luke 21:25-26 edge; it is not adopted, because these
-    sentences state the purpose of the whole prophecy rather than expounding the signs of verses 25-26, and the
-    excerpt does not settle whether its natural extent is the whole lection or those verses. Settle that extent
-    from the rest of section 1 (Huic etenim lectioni) before admitting an edge.
+  disposition: no-scripture-commentary
+  basis: The two retained sentences give the purpose of the prophecy and stop before Gregory begins to identify
+    the sayings. In the same printing §1 then distinguishes the earlier Luke 21:10 from the verse just read,
+    Luke 21:25, whose signs he explains. §2 introduces v.26. The retained sentences by themselves supply no
+    discrete verse exposition; the section-wide v.25 finding belongs to the whole section, already available
+    in the separately held Wikisource homily and its §1 snippet. The printed lection heading ends at v.32,
+    but its words actually include v.33.
 - passage_id: passage.gregory-the-great.homiliae-in-evangelia.latin-migne-pl76-garnier-1878.1.5
   passage_sha256: ff2c909fed649cf5f12d0f6b2c17c356316e3e472eae4cf78813f131dcba31e0
-  disposition: needs-admission
-  basis: The checked opening of Homily I section 5 (Ecce, fratres mei, jam cernimus quod audiebamus) applies the
-    foretold distress of nations of the lection to Rome's present calamities and, by the simile of an ageing body,
-    to the world's old age, ending Nolite ergo diligere quem videtis diu stare non posse. It quotes no verse and
-    expounds no lemma's wording; it is homiletic application of Luke 21:25-26, not exposition of it. The acquiring
-    lane proposed a Luke 21:25-26 edge; it is not adopted. Whether application without a quoted lemma takes an edge
-    is the open admission question (the Leo Sermo 19.1 reviews treat a quoted and applied verse as edge-bearing);
-    decide it before admitting one.
+  disposition: no-scripture-commentary
+  basis: After §4 explains Luke 21:32–33, the held portion of §5 applies the prophecy to Gregory’s hearers,
+    interprets their disasters by an analogy with an ageing body, and urges them to relinquish love of this
+    passing world. It does not interpret a distinct sign or Gospel saying. The explicit citation of 1 John
+    2:15 comes immediately after the frozen final sentence, followed by the recent storm. Neither that later
+    citation nor the lection heading supplies a verse edge for this excerpt.
 - passage_id: passage.gregory-the-great.homiliae-in-evangelia.latin-migne-pl76-garnier-1878.20-heading
   passage_sha256: 999662c56275cbdb6cb53feda5561321474c756d0dda604320a8bca3a9e8ed26
   disposition: no-scripture-commentary
@@ -2973,3 +2910,9 @@ reviews:
     place and day. It states where and when the homily was delivered and quotes or expounds no verse; the printed
     lection Luke 3:1-11 that follows is not part of the unit. No edge is inferred; this bounded finding concerns
     the heading, not the homily.
+- passage_id: passage.leo-the-great.sermones.1908-bute-winter.advent-1-lesson-4
+  passage_sha256: a1153c76bff6980ec7868ac6841154a81ddb9691157f04e0ac9fa66cb6695928
+  disposition: direct-commentary
+  basis: Bute, Winter, p. 215, Advent Sunday, Fourth Lesson, lines 3–6. Leo applies Luke 21:34 to his hearers.
+    The lesson closes with the near but hidden day, before the third sentence held in PL 54 and Feltoe. The
+    rubric and attribution on lines 1–2 belong to the complete Breviary lesson.

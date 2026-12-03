@@ -69,10 +69,15 @@ class TrackedScopeTests(unittest.TestCase):
         self.assertEqual(self.scope.author_decision("Unknown Byzantine exegete")["status"], "unreviewed")
 
     def test_anthology_editor_does_not_classify_constituent_authors(self):
-        result = self.scope.work_decision("work.nicene-and-post-nicene-fathers.series-2-volume-8")
-        self.assertEqual(result["status"], "unreviewed")
-        self.assertIn("constituent", result["reason"])
+        for container in ("work.nicene-and-post-nicene-fathers.series-2-volume-8",
+                          "work.nicene-and-post-nicene-fathers.series-2-volume-12",
+                          "work.jacques-paul-migne.patrologia-latina-volume-54"):
+            with self.subTest(container=container):
+                result = self.scope.work_decision(container)
+                self.assertEqual(result["status"], "unreviewed")
+                self.assertIn("constituent", result["reason"])
         self.assertTrue(self.scope.allowed_work("work.basil-of-caesarea.homiliae-in-hexaemeron"))
+        self.assertTrue(self.scope.allowed_work("work.leo-the-great.sermones"))
 
     def test_every_active_fragment_has_an_eligible_intellectual_author(self):
         data = yaml.safe_load((ROOT / "src/sources/commentary/fragment-loci.yaml").read_text())

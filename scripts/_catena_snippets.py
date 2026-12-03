@@ -72,8 +72,8 @@ def reviewed(root, sources, edges, *, passage_ids=None):
             errors.append(f"{label}: parent text has not been inspected")
         if row["text_sha256"] != hashlib.sha256(text.encode("utf-8")).hexdigest():
             errors.append(f"{label}: stale parent text hash; review the boundaries again")
-        parent = _catena._extent(parents[identifier].get("extent"))
-        if parent is None:
+        parent_extents = _catena.fragment_extents(parents[identifier])
+        if not parent_extents:
             errors.append(f"{label}: parent has no valid canonical extent")
             continue
         snippets = row["snippets"]
@@ -122,11 +122,8 @@ def reviewed(root, sources, edges, *, passage_ids=None):
                 errors.append(f"{at}: invalid canonical extent")
                 continue
             errors.extend(_catena._extent_errors(root, at, extent, ceilings))
-            if (extent.token != parent.token
-                    or (extent.first_chapter, extent.first_verse)
-                    < (parent.first_chapter, parent.first_verse)
-                    or (extent.last_chapter, extent.last_verse)
-                    > (parent.last_chapter, parent.last_verse)):
+            if not any(parent.token == extent.token and parent.start <= extent.start
+                       and extent.end <= parent.end for parent in parent_extents):
                 errors.append(f"{at}: snippet extends beyond its parent Scripture extent")
         result[identifier] = snippets
     return ({} if errors else result), sorted(errors)
@@ -140,9 +137,9 @@ def project(text, snippets):
             for row in snippets]
 
 
-def source_record(passage, artifact):
+def source_record(passage, artifact, edition_id):
     """The bounded parent witness, independent of its intellectual author."""
-    record = {"edition_id": passage.get("edition_id", ""),
+    record = {"edition_id": edition_id,
               "artifact_id": artifact.get("id", ""),
               "artifact_sha256": passage.get("artifact_sha256", "")}
     for field in ("segment_id", "physical_line_ranges", "artifact_page_ranges"):
@@ -175,7 +172,8 @@ def audit(root, *, minimum_words=1000):
         identifier = edge["passage_id"]
         passage = sources.passages.get(identifier, {})
         artifact = _catena.controlling_artifact(sources, passage, root=root) or {}
-        edition = sources.editions.get(_catena.passage_edition_id(sources, passage), {})
+        edition_id = _catena.passage_edition_id(sources, passage)
+        edition = sources.editions.get(edition_id, {})
         text = passage.get("text", "")
         versions = edge.get("english_versions", [])
         coverage = "unlinked"
@@ -189,8 +187,9 @@ def audit(root, *, minimum_words=1000):
         rows.append({"passage_id": identifier, "work_id": edge["work_id"],
                      "english_coverage": coverage,
                      "language": edition.get("language", ""), "extent": edge["extent"],
+                     **({"additional_extents": edge["additional_extents"]} if "additional_extents" in edge else {}),
                      "words": len(text.split()), "snippet_count": len(snippets.get(identifier, [])),
-                     "source_record": source_record(passage, artifact)})
+                     "source_record": source_record(passage, artifact, edition_id)})
     rows.sort(key=lambda row: (-row["words"], row["passage_id"]))
     long_rows = [row for row in rows if row["words"] >= minimum_words]
     pending = [row["passage_id"] for row in long_rows if not row["snippet_count"]]

@@ -1,0 +1,1963 @@
+# Book identities and checked citation correspondences for these three witnesses.
+# Book rows establish identity or scope. Only ranges authorize verse lookup.
+# Chapter rows identify corresponding chapters without licensing their verse numbers.
+# The native key is the edition member. Printed divisions are preserved even when
+# the XML gives a verse no number, or gives several units the same number.
+schema = "triptych-septuagint-crosswalk/v1"
+canonical_edition_id = "edition.catholic-church.vulgata-clementina.ebible-latvuc"
+greek_edition_id = "edition.swete.old-testament-in-greek.first1kgreek-tei-ed91552c"
+brenton_edition_id = "edition.lancelot-brenton.septuagint-english-translation.ebible-eng-brenton"
+# Swete’s volume headings, recensional labels, Odes and variant chapter divisions
+# are recorded in the source TEI or its printed page. Brenton’s eBible book index
+# identifies the supplementary English work and its separate selection of books.
+# The NETS editors’ tables distinguish Greek textual forms. Their edition and
+# the Copenhagen Alliance's generic LXX scheme do not supply Swete verse labels.
+# https://github.com/OpenGreekAndLatin/First1KGreek/tree/ed91552c52530c8f5a3ddf2dd767e899372a804c/data/tlg0527
+# https://ccat.sas.upenn.edu/nets/edition/
+# https://github.com/nida-institute/versification/tree/master/versification-mappings
+
+
+[[books]]
+member = "tlg0527.tlg001.1st1K-grc1"
+title = "Genesis"
+tokens = ["Gen"]
+brenton_tokens = ["Gen"]
+relation = "book"
+note = "The native member and the two book indexes identify the same biblical book. Numbered passage links require separate review."
+
+[[books]]
+member = "tlg0527.tlg002.1st1K-grc1"
+title = "Exodus"
+tokens = ["Ex"]
+brenton_tokens = ["Ex"]
+relation = "book"
+note = "The native member and the two book indexes identify the same biblical book. Numbered passage links require separate review."
+
+[[books]]
+member = "tlg0527.tlg003.1st1K-grc1"
+title = "Leviticus"
+tokens = ["Lev"]
+brenton_tokens = ["Lev"]
+relation = "book"
+note = "The native member and the two book indexes identify the same biblical book. Numbered passage links require separate review."
+
+[[books]]
+member = "tlg0527.tlg004.1st1K-grc1"
+title = "Numbers"
+tokens = ["Num"]
+brenton_tokens = ["Num"]
+relation = "book"
+note = "The native member and the two book indexes identify the same biblical book. Numbered passage links require separate review."
+
+[[books]]
+member = "tlg0527.tlg005.1st1K-grc1"
+title = "Deuteronomy"
+tokens = ["Deut"]
+brenton_tokens = ["Deut"]
+relation = "book"
+note = "The native member and the two book indexes identify the same biblical book. Numbered passage links require separate review."
+
+[[books]]
+member = "tlg0527.tlg006.1st1K-grc1"
+title = "Joshua"
+tokens = ["Jos"]
+brenton_tokens = ["Jos"]
+relation = "book"
+note = "This member carries one running Joshua text. An apparatus reading is not a separately addressable manuscript edition."
+
+[[books]]
+member = "tlg0527.tlg008.1st1K-grc1"
+title = "Judges"
+tokens = ["Judg"]
+brenton_tokens = ["Judg"]
+relation = "book"
+note = "This member carries one running Judges text. The Vatican and Alexandrian forms of Judges must be distinguished when comparing another edition."
+
+[[books]]
+member = "tlg0527.tlg010.1st1K-grc1"
+title = "Ruth"
+tokens = ["Ruth"]
+brenton_tokens = ["Ruth"]
+relation = "book"
+note = "The native member and the two book indexes identify the same biblical book. Numbered passage links require separate review."
+
+[[books]]
+member = "tlg0527.tlg011.1st1K-grc1"
+title = "First Kingdoms"
+tokens = ["1Kings"]
+brenton_tokens = ["1Kings"]
+relation = "book"
+note = "The local token follows the four books of Kingdoms. The modern book title is 1 Samuel."
+
+[[books]]
+member = "tlg0527.tlg012.1st1K-grc1"
+title = "Second Kingdoms"
+tokens = ["2Kings"]
+brenton_tokens = ["2Kings"]
+relation = "book"
+note = "The local token follows the four books of Kingdoms. The modern book title is 2 Samuel."
+
+[[books]]
+member = "tlg0527.tlg013.1st1K-grc1"
+title = "Third Kingdoms"
+tokens = ["3Kings"]
+brenton_tokens = ["3Kings"]
+relation = "book"
+note = "The local token follows the four books of Kingdoms. The modern book title is 1 Kings."
+
+[[books]]
+member = "tlg0527.tlg014.1st1K-grc1"
+title = "Fourth Kingdoms"
+tokens = ["4Kings"]
+brenton_tokens = ["4Kings"]
+relation = "book"
+note = "The local token follows the four books of Kingdoms. The modern book title is 2 Kings."
+
+[[books]]
+member = "tlg0527.tlg015.1st1K-grc1"
+title = "First Paralipomena (Chronicles)"
+tokens = ["1Par"]
+brenton_tokens = ["1Par"]
+relation = "book"
+note = "The native member and the two book indexes identify the same biblical book. Numbered passage links require separate review."
+
+[[books]]
+member = "tlg0527.tlg016.1st1K-grc1"
+title = "Second Paralipomena (Chronicles)"
+tokens = ["2Par"]
+brenton_tokens = ["2Par"]
+relation = "book"
+note = "The native member and the two book indexes identify the same biblical book. Numbered passage links require separate review."
+
+[[books]]
+member = "tlg0527.tlg017.1st1K-grc1"
+title = "Esdras A"
+tokens = []
+brenton_tokens = ["1Esdras"]
+relation = "outside-canon"
+note = "Greek First Esdras, printed as Third Esdras in the Clementine appendix. It reworks portions of Chronicles, Ezra and Nehemiah and includes the contest of the three guardsmen. It has no book among the local 46."
+
+[[books]]
+member = "tlg0527.tlg018.1st1K-grc1"
+title = "Esdras B"
+tokens = ["1Esd", "2Esd"]
+brenton_tokens = ["1Esd", "2Esd"]
+brenton_canonical_scope = { "2Esd" = ["2Esd"] }
+relation = "combined"
+note = "Esdras B contains Ezra and Nehemiah. Brenton’s 1Esd contains all 23 chapters, and 2Esd repeats its last thirteen under Nehemiah’s own numbering."
+
+[[books]]
+member = "tlg0527.tlg019.1st1K-grc1"
+title = "Esther"
+tokens = ["Esth"]
+brenton_tokens = ["Esth"]
+relation = "book"
+note = "The Greek additions occur within the story, including a native prologue. Clementine Esther collects additions after 10:3. This member supplies a single running Greek form, separate from the Alpha Text."
+
+[[books]]
+member = "tlg0527.tlg020.1st1K-grc1"
+title = "Judith"
+tokens = ["Jdt"]
+brenton_tokens = ["Jdt"]
+relation = "book"
+note = "The Latin and Greek Judith have materially different recensions and divisions. Shared chapter and verse numbers do not establish correspondence."
+
+[[books]]
+member = "tlg0527.tlg021.1st1K-grc1"
+title = "Tobit"
+tokens = ["Tob"]
+brenton_tokens = ["Tob"]
+relation = "book"
+note = "The Greek Tobit traditions include a short Vatican form and a longer Sinaitic form. This member is Swete’s running text. Neither a variant in the apparatus nor the Latin retelling supplies a second native witness."
+
+[[books]]
+member = "tlg0527.tlg023.1st1K-grc1"
+title = "First Maccabees"
+tokens = ["1Mach"]
+brenton_tokens = ["1Mach"]
+relation = "book"
+note = "The native member and the two book indexes identify the same biblical book. Numbered passage links require separate review."
+
+[[books]]
+member = "tlg0527.tlg024.1st1K-grc1"
+title = "Second Maccabees"
+tokens = ["2Mach"]
+brenton_tokens = ["2Mach"]
+relation = "book"
+note = "The native member and the two book indexes identify the same biblical book. Numbered passage links require separate review."
+
+[[books]]
+member = "tlg0527.tlg025.1st1K-grc1"
+title = "Third Maccabees"
+tokens = []
+brenton_tokens = ["3Mach"]
+relation = "outside-canon"
+note = "A separate Greek book outside the local Catholic Old Testament."
+
+[[books]]
+member = "tlg0527.tlg026.1st1K-grc1"
+title = "Fourth Maccabees"
+tokens = []
+brenton_tokens = ["4Mach"]
+relation = "outside-canon"
+note = "A separate Greek book outside the local Catholic Old Testament. Brenton places it at the end of his collection."
+
+[[books]]
+member = "tlg0527.tlg027.1st1K-grc1"
+title = "Psalms"
+tokens = ["Ps"]
+brenton_tokens = ["Ps"]
+relation = "book"
+note = "The numbered Psalter and an additional Psalm 151 share one member. Canonical Psalm numbers end at 150. Inscriptions and verse divisions must be checked in the actual witnesses."
+
+[[books]]
+member = "tlg0527.tlg028.1st1K-grc1"
+title = "Odes"
+tokens = []
+brenton_tokens = []
+relation = "collection"
+note = "Swete’s collection of biblical canticles, the Prayer of Manasses and the morning hymn. Each native division has its own source and standing."
+
+[[books]]
+member = "tlg0527.tlg029.1st1K-grc1"
+title = "Proverbs"
+tokens = ["Prov"]
+brenton_tokens = ["Prov"]
+relation = "book"
+note = "Swete’s chapter divisions and sequence differ in the later proverbs. Brenton distributes much of canonical Proverbs 30 among other chapters."
+
+[[books]]
+member = "tlg0527.tlg030.opp-grc2"
+title = "Ecclesiastes"
+tokens = ["Eccles"]
+brenton_tokens = ["Eccles"]
+relation = "book"
+note = "The native member and the two book indexes identify the same biblical book. Numbered passage links require separate review."
+
+[[books]]
+member = "tlg0527.tlg031.1st1K-grc1"
+title = "Song of Songs"
+tokens = ["Cant"]
+brenton_tokens = ["Cant"]
+relation = "book"
+note = "The native member and the two book indexes identify the same biblical book. Numbered passage links require separate review."
+
+[[books]]
+member = "tlg0527.tlg032.1st1K-grc1"
+title = "Job"
+tokens = ["Job"]
+brenton_tokens = ["Job"]
+relation = "book"
+note = "The Greek Job has a shorter textual history and a subscription. Matching numerals alone do not establish matching verses."
+
+[[books]]
+member = "tlg0527.tlg033.1st1K-grc1"
+title = "Wisdom of Solomon"
+tokens = ["Wis"]
+brenton_tokens = ["Wis"]
+relation = "book"
+note = "The native member and the two book indexes identify the same biblical book. Numbered passage links require separate review."
+
+[[books]]
+member = "tlg0527.tlg034.1st1K-grc2"
+title = "Sirach"
+tokens = ["Ecclus"]
+brenton_tokens = ["Ecclus"]
+relation = "book"
+note = "The Greek and Latin have substantial textual differences, including expansions and a transposition in the Greek manuscript tradition. The source is Swete’s Sirach, distinct from Hart’s edition."
+
+[[books]]
+member = "tlg0527.tlg035.1st1K-grc1"
+title = "Psalms of Solomon"
+tokens = []
+brenton_tokens = []
+relation = "outside-canon"
+note = "Eighteen separate psalms attributed to Solomon, outside the local canon. These are a different work from David’s Psalter and from the Wisdom of Solomon."
+
+[[books]]
+member = "tlg0527.tlg036.1st1K-grc1"
+title = "Hosea"
+tokens = ["Os"]
+brenton_tokens = ["Os"]
+relation = "book"
+note = "The native member and the two book indexes identify the same biblical book. Numbered passage links require separate review."
+
+[[books]]
+member = "tlg0527.tlg037.1st1K-grc1"
+title = "Amos"
+tokens = ["Amos"]
+brenton_tokens = ["Amos"]
+relation = "book"
+note = "The native member and the two book indexes identify the same biblical book. Numbered passage links require separate review."
+
+[[books]]
+member = "tlg0527.tlg038.1st1K-grc1"
+title = "Micah"
+tokens = ["Mich"]
+brenton_tokens = ["Mich"]
+relation = "book"
+note = "The native member and the two book indexes identify the same biblical book. Numbered passage links require separate review."
+
+[[books]]
+member = "tlg0527.tlg039.1st1K-grc1"
+title = "Joel"
+tokens = ["Joel"]
+brenton_tokens = ["Joel"]
+relation = "book"
+note = "Swete’s three Joel chapters and Brenton’s four divide the outpouring of the Spirit and the judgment of the nations differently."
+
+[[books]]
+member = "tlg0527.tlg040.1st1K-grc1"
+title = "Obadiah"
+tokens = ["Abd"]
+brenton_tokens = ["Abd"]
+relation = "book"
+note = "The native member and the two book indexes identify the same biblical book. Numbered passage links require separate review."
+
+[[books]]
+member = "tlg0527.tlg041.1st1K-grc1"
+title = "Jonah"
+tokens = ["Jon"]
+brenton_tokens = ["Jon"]
+relation = "book"
+note = "The native member and the two book indexes identify the same biblical book. Numbered passage links require separate review."
+
+[[books]]
+member = "tlg0527.tlg042.1st1K-grc1"
+title = "Nahum"
+tokens = ["Nah"]
+brenton_tokens = ["Nah"]
+relation = "book"
+note = "The native member and the two book indexes identify the same biblical book. Numbered passage links require separate review."
+
+[[books]]
+member = "tlg0527.tlg043.1st1K-grc1"
+title = "Habakkuk"
+tokens = ["Hab"]
+brenton_tokens = ["Hab"]
+relation = "book"
+note = "The native member and the two book indexes identify the same biblical book. Numbered passage links require separate review."
+
+[[books]]
+member = "tlg0527.tlg044.1st1K-grc1"
+title = "Zephaniah"
+tokens = ["Soph"]
+brenton_tokens = ["Soph"]
+relation = "book"
+note = "The native member and the two book indexes identify the same biblical book. Numbered passage links require separate review."
+
+[[books]]
+member = "tlg0527.tlg045.1st1K-grc1"
+title = "Haggai"
+tokens = ["Agg"]
+brenton_tokens = ["Agg"]
+relation = "book"
+note = "The native member and the two book indexes identify the same biblical book. Numbered passage links require separate review."
+
+[[books]]
+member = "tlg0527.tlg046.1st1K-grc1"
+title = "Zechariah"
+tokens = ["Zach"]
+brenton_tokens = ["Zach"]
+relation = "book"
+note = "The native member and the two book indexes identify the same biblical book. Numbered passage links require separate review."
+
+[[books]]
+member = "tlg0527.tlg047.1st1K-grc1"
+title = "Malachi"
+tokens = ["Mal"]
+brenton_tokens = ["Mal"]
+relation = "book"
+note = "Swete numbers four chapters. Brenton continues the material of the final chapter in chapter 3."
+
+[[books]]
+member = "tlg0527.tlg048.1st1K-grc1"
+title = "Isaiah"
+tokens = ["Is"]
+brenton_tokens = ["Is"]
+relation = "book"
+note = "The native member and the two book indexes identify the same biblical book. Numbered passage links require separate review."
+
+[[books]]
+member = "tlg0527.tlg049.1st1K-grc1"
+title = "Jeremiah"
+tokens = ["Jer"]
+brenton_tokens = ["Jer"]
+relation = "book"
+note = "The shorter Greek Jeremiah relocates the oracles against the nations. A matching chapter number after the oracles begin can lead to unrelated material."
+
+[[books]]
+member = "tlg0527.tlg050.1st1K-grc1"
+title = "Baruch"
+tokens = ["Bar"]
+brenton_tokens = ["Bar"]
+relation = "portion"
+note = "The first five chapters of the local six-chapter Baruch. Swete prints the Letter of Jeremiah separately."
+
+[[books]]
+member = "tlg0527.tlg051.1st1K-grc1"
+title = "Lamentations"
+tokens = ["Lam"]
+brenton_tokens = ["Lam"]
+relation = "book"
+note = "The native member and the two book indexes identify the same biblical book. Numbered passage links require separate review."
+
+[[books]]
+member = "tlg0527.tlg052.1st1K-grc1"
+title = "Letter of Jeremiah"
+tokens = ["Bar"]
+brenton_tokens = ["EpJer"]
+relation = "portion"
+note = "The Letter of Jeremiah corresponds in subject to Baruch 6. Swete’s prefatory words precede the first numbered paragraph."
+
+[[books]]
+member = "tlg0527.tlg053.1st1K-grc1"
+title = "Ezekiel"
+tokens = ["Ezech"]
+brenton_tokens = ["Ezech"]
+relation = "book"
+note = "The native member and the two book indexes identify the same biblical book. Numbered passage links require separate review."
+
+[[books]]
+member = "tlg0527.tlg054.1st1K-grc1"
+title = "Susanna (Old Greek)"
+tokens = ["Dan"]
+brenton_tokens = ["Sus"]
+relation = "alternate"
+note = "Old Greek form. Clementine Daniel 13 contains Susanna and ends with a change of kings. Brenton’s book token identifies the work at book level."
+
+[[books]]
+member = "tlg0527.tlg055.1st1K-grc1"
+title = "Susanna (Theodotion)"
+tokens = ["Dan"]
+brenton_tokens = ["Sus"]
+relation = "alternate"
+note = "Theodotion form. Clementine Daniel 13 contains Susanna and ends with a change of kings. Brenton’s book token identifies the work at book level."
+
+[[books]]
+member = "tlg0527.tlg056.1st1K-grc1"
+title = "Daniel (Old Greek)"
+tokens = ["Dan"]
+brenton_tokens = ["Dan"]
+relation = "alternate"
+note = "Old Greek form. The prayer and canticle occur within chapter 3. Susanna and Bel have their own Greek members. Brenton’s book token identifies the work at book level."
+
+[[books]]
+member = "tlg0527.tlg057.1st1K-grc1"
+title = "Daniel (Theodotion)"
+tokens = ["Dan"]
+brenton_tokens = ["Dan"]
+relation = "alternate"
+note = "Theodotion form. The prayer and canticle occur within chapter 3. Susanna and Bel have their own Greek members. Brenton’s book token identifies the work at book level."
+
+[[books]]
+member = "tlg0527.tlg058.1st1K-grc1"
+title = "Bel and the Dragon (Old Greek)"
+tokens = ["Dan"]
+brenton_tokens = ["Bel"]
+relation = "alternate"
+note = "Old Greek form. The Clementine account of Bel follows Susanna. The accession of Cyrus is numbered 13:65 in the local edition. Brenton’s book token identifies the work at book level."
+
+[[books]]
+member = "tlg0527.tlg059.1st1K-grc1"
+title = "Bel and the Dragon (Theodotion)"
+tokens = ["Dan"]
+brenton_tokens = ["Bel"]
+relation = "alternate"
+note = "Theodotion form. The Clementine account of Bel follows Susanna. The accession of Cyrus is numbered 13:65 in the local edition. Brenton’s book token identifies the work at book level."
+
+[[books]]
+member = "tlg1463.tlg001.1st1K-grc1"
+title = "Fragments of Enoch"
+tokens = []
+brenton_tokens = []
+relation = "outside-canon"
+note = "Swete’s appendix gives Greek fragments of Enoch. The member has no book in the local canon or in Brenton’s eBible text."
+
+[[parts]]
+member = "tlg0527.tlg027.1st1K-grc1"
+native_chapter = "151"
+title = "Psalm 151"
+relation = "outside-canon"
+tokens = []
+brenton_tokens = ["Ps"]
+note = "The superscription places this Davidic psalm outside the numbered Psalter. Brenton includes it as Psalm 151."
+
+[[parts]]
+member = "tlg0527.tlg028.1st1K-grc1"
+native_chapter = "1"
+title = "Song of Moses at the sea"
+relation = "canticle"
+tokens = ["Ex"]
+brenton_tokens = ["Ex"]
+note = "Swete collects the canticle drawn from Exodus 15 as an Ode. The source chapter and the Ode have different scopes."
+
+[[parts]]
+member = "tlg0527.tlg028.1st1K-grc1"
+native_chapter = "2"
+title = "Song of Moses before his death"
+relation = "canticle"
+tokens = ["Deut"]
+brenton_tokens = ["Deut"]
+note = "Swete collects the canticle drawn from Deuteronomy 32 as an Ode. The source chapter and the Ode have different scopes."
+
+[[parts]]
+member = "tlg0527.tlg028.1st1K-grc1"
+native_chapter = "3"
+title = "Prayer of Hannah"
+relation = "canticle"
+tokens = ["1Kings"]
+brenton_tokens = ["1Kings"]
+note = "Swete collects the canticle drawn from 1 Samuel 2 as an Ode. The source chapter and the Ode have different scopes."
+
+[[parts]]
+member = "tlg0527.tlg028.1st1K-grc1"
+native_chapter = "iva"
+title = "Song of Isaiah"
+relation = "canticle"
+tokens = ["Is"]
+brenton_tokens = ["Is"]
+note = "Swete collects the canticle drawn from Isaiah 5 as an Ode. The source chapter and the Ode have different scopes."
+
+[[parts]]
+member = "tlg0527.tlg028.1st1K-grc1"
+native_chapter = "ivb"
+title = "Prayer of Isaiah"
+relation = "canticle"
+tokens = ["Is"]
+brenton_tokens = ["Is"]
+note = "Swete collects the canticle drawn from Isaiah 26 as an Ode. The source chapter and the Ode have different scopes."
+
+[[parts]]
+member = "tlg0527.tlg028.1st1K-grc1"
+native_chapter = "5"
+title = "Prayer of Jonah"
+relation = "canticle"
+tokens = ["Jon"]
+brenton_tokens = ["Jon"]
+note = "Swete collects the canticle drawn from Jonah 2 as an Ode. The source chapter and the Ode have different scopes."
+
+[[parts]]
+member = "tlg0527.tlg028.1st1K-grc1"
+native_chapter = "6"
+title = "Prayer of Habakkuk"
+relation = "canticle"
+tokens = ["Hab"]
+brenton_tokens = ["Hab"]
+note = "Swete collects the canticle drawn from Habakkuk 3 as an Ode. The source chapter and the Ode have different scopes."
+
+[[parts]]
+member = "tlg0527.tlg028.1st1K-grc1"
+native_chapter = "7"
+title = "Prayer of Hezekiah"
+relation = "canticle"
+tokens = ["Is"]
+brenton_tokens = ["Is"]
+note = "Swete collects the canticle drawn from Isaiah 38 as an Ode. The source chapter and the Ode have different scopes."
+
+[[parts]]
+member = "tlg0527.tlg028.1st1K-grc1"
+native_chapter = "9"
+title = "Prayer of Azariah"
+relation = "canticle"
+tokens = ["Dan"]
+brenton_tokens = ["Dan"]
+note = "Swete collects the canticle drawn from Daniel 3 as an Ode. The source chapter and the Ode have different scopes."
+
+[[parts]]
+member = "tlg0527.tlg028.1st1K-grc1"
+native_chapter = "10"
+title = "Hymn of the three young men"
+relation = "canticle"
+tokens = ["Dan"]
+brenton_tokens = ["Dan"]
+note = "Swete collects the canticle drawn from Daniel 3 as an Ode. The source chapter and the Ode have different scopes."
+
+[[parts]]
+member = "tlg0527.tlg028.1st1K-grc1"
+native_chapter = "8"
+title = "Prayer of Manasses"
+relation = "outside-canon"
+tokens = []
+brenton_tokens = ["PrMan"]
+note = "Brenton prints this prayer as a separate book. The local Catholic Old Testament has no book or chapter for it."
+
+[[parts]]
+member = "tlg0527.tlg028.1st1K-grc1"
+native_chapter = "11"
+title = "Prayer of Mary"
+relation = "new-testament"
+tokens = []
+brenton_tokens = []
+note = "This canticle comes from Luke 1:46–55, outside the Old Testament book crosswalk."
+
+[[parts]]
+member = "tlg0527.tlg028.1st1K-grc1"
+native_chapter = "12"
+title = "Prayer of Simeon"
+relation = "new-testament"
+tokens = []
+brenton_tokens = []
+note = "This canticle comes from Luke 2:29–32, outside the Old Testament book crosswalk."
+
+[[parts]]
+member = "tlg0527.tlg028.1st1K-grc1"
+native_chapter = "13"
+title = "Prayer of Zechariah"
+relation = "new-testament"
+tokens = []
+brenton_tokens = []
+note = "This canticle comes from Luke 1:68–79, outside the Old Testament book crosswalk."
+
+[[parts]]
+member = "tlg0527.tlg028.1st1K-grc1"
+native_chapter = "14"
+title = "Morning hymn"
+relation = "liturgical"
+tokens = []
+brenton_tokens = []
+note = "The Gloria is a liturgical hymn. Its opening echoes Luke 2:14."
+
+[[chapters]]
+member = "tlg0527.tlg027.1st1K-grc1"
+token = "Ps"
+canonical = [1, 150]
+native = [1, 150]
+basis = "Swete numbers the same 150 psalm compositions as the local Clementine Psalter before his additional Psalm 151. This identifies compositions only, including chapters where the inscriptions or subdivisions differ."
+
+[[chapters]]
+member = "tlg0527.tlg018.1st1K-grc1"
+token = "1Esd"
+canonical = [1, 10]
+native = [1, 10]
+basis = "The first ten chapters of Esdras B narrate the return from exile and Ezra’s activity, ending with the list of mixed marriages."
+
+[[chapters]]
+member = "tlg0527.tlg018.1st1K-grc1"
+token = "2Esd"
+canonical = [1, 13]
+native = [11, 23]
+basis = "Esdras B 11 opens with Nehemiah’s first-person account at Susa. Its following thirteen chapters form Nehemiah in the local edition."
+
+[[chapters]]
+member = "tlg0527.tlg049.1st1K-grc1"
+token = "Jer"
+canonical = [26, 32]
+native = [33, 39]
+basis = "The sequence begins with the trial under Jehoiakim, includes the yoke, Hananiah, the letter to the exiles and restoration, and ends with the purchase of the field. Swete chapter 34 lacks the local introductory verse."
+
+[[chapters]]
+member = "tlg0527.tlg049.1st1K-grc1"
+token = "Jer"
+canonical = [33, 33]
+native = [40, 40]
+basis = "The second word to the imprisoned Jeremiah opens both chapters. Swete’s chapter ends after the shepherds and flocks, before the additional local promises."
+
+[[chapters]]
+member = "tlg0527.tlg049.1st1K-grc1"
+token = "Jer"
+canonical = [34, 43]
+native = [41, 50]
+basis = "The word concerning Zedekiah during the siege, the Rechabites, the scroll and the fall of Jerusalem lead into the account of the survivors and the journey to Egypt. Each Greek chapter has been checked for its corresponding narrative."
+
+[[chapters]]
+member = "tlg0527.tlg049.1st1K-grc1"
+token = "Jer"
+canonical = [48, 48]
+native = [31, 31]
+basis = "The Moab oracle begins with Nebo and Horonaim. Its conclusion is shorter in the Greek witness."
+
+[[chapters]]
+member = "tlg0527.tlg049.1st1K-grc1"
+token = "Jer"
+canonical = [50, 51]
+native = [27, 28]
+basis = "The two sections of the Babylon oracle extend from the proclamation of the fall to the sinking of the scroll."
+
+[[chapters]]
+member = "tlg0527.tlg049.1st1K-grc1"
+token = "Jer"
+canonical = [52, 52]
+native = [52, 52]
+basis = "The concluding account begins with Zedekiah’s reign and ends with Jehoiachin’s daily allowance."
+
+[[chapters]]
+member = "tlg0527.tlg050.1st1K-grc1"
+token = "Bar"
+canonical = [1, 5]
+native = [1, 5]
+basis = "The first five chapters share their divisions at the confession, covenant, prayer, book of the law and Jerusalem’s reclothing. The Letter of Jeremiah is a separate Greek member."
+
+[[ranges]]
+member = "tlg0527.tlg001.1st1K-grc1"
+token = "Gen"
+canonical = [1, 1, 5]
+native_chapter = "1"
+native = [1, 5]
+brenton = ["Gen", 1, 1, 5]
+basis = "The creation of heaven and earth, the Spirit over the waters, the command for light, its separation from darkness and the naming of day and night occupy five successive verses in each witness."
+
+[[ranges]]
+member = "tlg0527.tlg002.1st1K-grc1"
+token = "Ex"
+canonical = [1, 1, 2]
+native_chapter = "1"
+native = [1, 2]
+brenton = ["Ex", 1, 1, 2]
+basis = "Jacob’s sons enter Egypt with their households. The following verse names Reuben through Judah."
+
+[[ranges]]
+member = "tlg0527.tlg004.1st1K-grc1"
+token = "Num"
+canonical = [1, 1, 2]
+native_chapter = "1"
+native = [1, 2]
+brenton = ["Num", 1, 1, 2]
+basis = "The dated speech from the tent at Sinai and the order to count the men occupy consecutive verses."
+
+[[ranges]]
+member = "tlg0527.tlg005.1st1K-grc1"
+token = "Deut"
+canonical = [1, 1, 2]
+native_chapter = "1"
+native = [1, 2]
+brenton = ["Deut", 1, 1, 2]
+basis = "Moses addresses Israel across the Jordan. The next verse gives the eleven-day route from Horeb."
+
+[[ranges]]
+member = "tlg0527.tlg006.1st1K-grc1"
+token = "Jos"
+canonical = [1, 1, 2]
+native_chapter = "1"
+native = [1, 2]
+brenton = ["Jos", 1, 1, 2]
+basis = "God speaks to Joshua after Moses dies and orders him to cross the Jordan."
+
+[[ranges]]
+member = "tlg0527.tlg008.1st1K-grc1"
+token = "Judg"
+canonical = [1, 1, 2]
+native_chapter = "1"
+native = [1, 2]
+brenton = ["Judg", 1, 1, 2]
+basis = "Israel asks who will go against the Canaanites. The answer names Judah."
+
+[[ranges]]
+member = "tlg0527.tlg010.1st1K-grc1"
+token = "Ruth"
+canonical = [1, 1, 2]
+native_chapter = "1"
+native = [1, 2]
+brenton = ["Ruth", 1, 1, 2]
+basis = "The Bethlehem family moves to Moab in the famine. The next verse names its members."
+
+[[ranges]]
+member = "tlg0527.tlg011.1st1K-grc1"
+token = "1Kings"
+canonical = [1, 1, 2]
+native_chapter = "1"
+native = [1, 2]
+brenton = ["1Kings", 1, 1, 2]
+basis = "Elkanah’s ancestry and the contrast between Hannah and Peninnah begin First Kingdoms."
+
+[[ranges]]
+member = "tlg0527.tlg012.1st1K-grc1"
+token = "2Kings"
+canonical = [1, 2, 2]
+native_chapter = "1"
+native = [2, 2]
+brenton = ["2Kings", 1, 2, 2]
+basis = "On the third day a messenger from Saul’s camp arrives in torn clothing and bows before David."
+
+[[ranges]]
+member = "tlg0527.tlg013.1st1K-grc1"
+token = "3Kings"
+canonical = [1, 1, 2]
+native_chapter = "1"
+native = [1, 2]
+brenton = ["3Kings", 1, 1, 2]
+basis = "David cannot keep warm under the covers. His servants propose looking for a young attendant."
+
+[[ranges]]
+member = "tlg0527.tlg014.1st1K-grc1"
+token = "4Kings"
+canonical = [1, 1, 2]
+native_chapter = "1"
+native = [1, 2]
+brenton = ["4Kings", 1, 1, 2]
+basis = "Moab breaks away after Ahab’s death. The next verse recounts Ahaziah’s fall and inquiry."
+
+[[ranges]]
+member = "tlg0527.tlg015.1st1K-grc1"
+token = "1Par"
+canonical = [1, 1, 2]
+native_chapter = "1"
+native = [1, 2]
+brenton = ["1Par", 1, 1, 2]
+basis = "Two three-name lines give Adam, Seth and Enosh, followed by Kenan, Mahalalel and Jared."
+
+[[ranges]]
+member = "tlg0527.tlg016.1st1K-grc1"
+token = "2Par"
+canonical = [1, 1, 2]
+native_chapter = "1"
+native = [1, 2]
+brenton = ["2Par", 1, 1, 2]
+basis = "Solomon prospers as king and then addresses the leaders and judges of Israel."
+
+[[ranges]]
+member = "tlg0527.tlg019.1st1K-grc1"
+token = "Esth"
+canonical = [1, 2, 2]
+native_chapter = "1"
+native = [2, 2]
+brenton = ["Esth", 1, 2, 2]
+basis = "The king on his throne at Susa opens the second verse in all three witnesses."
+
+[[ranges]]
+member = "tlg0527.tlg023.1st1K-grc1"
+token = "1Mach"
+canonical = [1, 2, 2]
+native_chapter = "1"
+native = [2, 2]
+brenton = ["1Mach", 1, 2, 2]
+basis = "The verse recounts Alexander’s wars, strongholds and killed kings."
+
+[[ranges]]
+member = "tlg0527.tlg024.1st1K-grc1"
+token = "2Mach"
+canonical = [1, 1, 2]
+native_chapter = "1"
+native = [1, 2]
+brenton = ["2Mach", 1, 1, 2]
+basis = "The greeting from Judea to the Jews in Egypt precedes the blessing recalling the patriarchal covenant."
+
+[[ranges]]
+member = "tlg0527.tlg029.1st1K-grc1"
+token = "Prov"
+canonical = [1, 1, 1]
+native_chapter = "1"
+native = [1, 1]
+brenton = ["Prov", 1, 1, 1]
+basis = "All three witnesses identify the proverbs of Solomon, David’s son, king of Israel."
+
+[[ranges]]
+member = "tlg0527.tlg030.opp-grc2"
+token = "Eccles"
+canonical = [1, 1, 2]
+native_chapter = "1"
+native = [1, 2]
+brenton = ["Eccles", 1, 1, 2]
+basis = "The superscription names the royal son of David in Jerusalem. The next verse introduces the refrain of vanity."
+
+[[ranges]]
+member = "tlg0527.tlg032.1st1K-grc1"
+token = "Job"
+canonical = [1, 1, 2]
+native_chapter = "1"
+native = [1, 2]
+brenton = ["Job", 1, 1, 2]
+basis = "Job’s home and character precede the count of seven sons and three daughters."
+
+[[ranges]]
+member = "tlg0527.tlg033.1st1K-grc1"
+token = "Wis"
+canonical = [1, 1, 2]
+native_chapter = "1"
+native = [1, 2]
+brenton = ["Wis", 1, 1, 2]
+basis = "The appeal to rulers to love righteousness is followed by the assurance that God is found by those who trust him."
+
+[[ranges]]
+member = "tlg0527.tlg036.1st1K-grc1"
+token = "Os"
+canonical = [1, 1, 2]
+native_chapter = "1"
+native = [1, 2]
+brenton = ["Os", 1, 1, 2]
+basis = "The heading names Hosea and the kings. The next verse relates his command to marry."
+
+[[ranges]]
+member = "tlg0527.tlg037.1st1K-grc1"
+token = "Amos"
+canonical = [1, 1, 2]
+native_chapter = "1"
+native = [1, 2]
+brenton = ["Amos", 1, 1, 2]
+basis = "The heading names Tekoa and dates the prophecy before the earthquake. The second verse begins with the Lord’s voice from Zion."
+
+[[ranges]]
+member = "tlg0527.tlg038.1st1K-grc1"
+token = "Mich"
+canonical = [1, 1, 2]
+native_chapter = "1"
+native = [1, 2]
+brenton = ["Mich", 1, 1, 2]
+basis = "The heading names Micah, Samaria and Jerusalem. The appeal to all peoples invokes the Lord in his holy temple."
+
+[[ranges]]
+member = "tlg0527.tlg039.1st1K-grc1"
+token = "Joel"
+canonical = [1, 1, 2]
+native_chapter = "1"
+native = [1, 2]
+brenton = ["Joel", 1, 1, 2]
+basis = "Joel’s father is named before the appeal to the elders about their fathers’ days."
+
+[[ranges]]
+member = "tlg0527.tlg040.1st1K-grc1"
+token = "Abd"
+canonical = [1, 2, 2]
+native_chapter = "1"
+native = [2, 2]
+basis = "Edom is made small and despised among the nations. Brenton divides the opening call to arms differently."
+
+[[ranges]]
+member = "tlg0527.tlg041.1st1K-grc1"
+token = "Jon"
+canonical = [1, 1, 2]
+native_chapter = "1"
+native = [1, 2]
+brenton = ["Jon", 1, 1, 2]
+basis = "Jonah son of Amittai hears the word directing him to Nineveh."
+
+[[ranges]]
+member = "tlg0527.tlg042.1st1K-grc1"
+token = "Nah"
+canonical = [1, 1, 2]
+native_chapter = "1"
+native = [1, 2]
+brenton = ["Nah", 1, 1, 2]
+basis = "The oracle names Nineveh and Nahum. The next verse describes the Lord’s vengeance."
+
+[[ranges]]
+member = "tlg0527.tlg043.1st1K-grc1"
+token = "Hab"
+canonical = [1, 1, 2]
+native_chapter = "1"
+native = [1, 2]
+brenton = ["Hab", 1, 1, 2]
+basis = "The prophet’s oracle begins with his complaint that he cries out without an answer."
+
+[[ranges]]
+member = "tlg0527.tlg044.1st1K-grc1"
+token = "Soph"
+canonical = [1, 1, 2]
+native_chapter = "1"
+native = [1, 2]
+brenton = ["Soph", 1, 1, 2]
+basis = "The heading gives Zephaniah’s ancestry under Josiah. The following verse announces sweeping judgment."
+
+[[ranges]]
+member = "tlg0527.tlg045.1st1K-grc1"
+token = "Agg"
+canonical = [1, 1, 2]
+native_chapter = "1"
+native = [1, 2]
+brenton = ["Agg", 1, 1, 2]
+basis = "The dated word reaches Zerubbabel and Joshua. The people say the time for rebuilding has not come."
+
+[[ranges]]
+member = "tlg0527.tlg046.1st1K-grc1"
+token = "Zach"
+canonical = [1, 1, 2]
+native_chapter = "1"
+native = [1, 2]
+brenton = ["Zach", 1, 1, 2]
+basis = "Zechariah’s lineage and date under Darius precede the word concerning divine anger with the ancestors."
+
+[[ranges]]
+member = "tlg0527.tlg047.1st1K-grc1"
+token = "Mal"
+canonical = [1, 2, 2]
+native_chapter = "1"
+native = [2, 2]
+brenton = ["Mal", 1, 2, 2]
+basis = "The dialogue about divine love names the brothers Esau and Jacob."
+
+[[ranges]]
+member = "tlg0527.tlg048.1st1K-grc1"
+token = "Is"
+canonical = [1, 1, 2]
+native_chapter = "1"
+native = [1, 2]
+brenton = ["Is", 1, 1, 2]
+basis = "The vision over Judah and Jerusalem is followed by the summons to heaven and earth."
+
+[[ranges]]
+member = "tlg0527.tlg049.1st1K-grc1"
+token = "Jer"
+canonical = [1, 1, 2]
+native_chapter = "1"
+native = [1, 2]
+brenton = ["Jer", 1, 1, 2]
+basis = "Jeremiah’s ancestry at Anathoth precedes the first date of his call under Josiah."
+
+[[ranges]]
+member = "tlg0527.tlg050.1st1K-grc1"
+token = "Bar"
+canonical = [1, 1, 2]
+native_chapter = "1"
+native = [1, 2]
+brenton = ["Bar", 1, 1, 2]
+basis = "Baruch’s writing in Babylon and the date of the capture and burning of Jerusalem open the book."
+
+[[ranges]]
+member = "tlg0527.tlg051.1st1K-grc1"
+token = "Lam"
+canonical = [1, 2, 2]
+native_chapter = "1"
+native = [2, 2]
+brenton = ["Lam", 1, 2, 2]
+basis = "The personified city weeps at night, finding her friends have become enemies."
+
+[[ranges]]
+member = "tlg0527.tlg053.1st1K-grc1"
+token = "Ezech"
+canonical = [1, 1, 1]
+native_chapter = "1"
+native = [1, 1]
+brenton = ["Ezech", 1, 1, 1]
+basis = "The vision by the Chebar is dated in the thirtieth year."
+
+[[ranges]]
+member = "tlg0527.tlg003.1st1K-grc1"
+token = "Lev"
+canonical = [1, 1, 2]
+native_chapter = "1"
+native = [1, 2]
+basis = "God calls Moses from the tent and commands him to speak to Israel about offerings. Brenton places the address to Israel in his first verse."
+
+[[ranges]]
+member = "tlg0527.tlg031.1st1K-grc1"
+token = "Cant"
+canonical = [1, 1, 3]
+native_chapter = "1"
+native = [2, 4]
+brenton = ["Cant", 1, 2, 4]
+basis = "The kisses, poured ointment and invitation to follow occupy three verses after the separately numbered Greek and English title."
+
+[[ranges]]
+member = "tlg0527.tlg018.1st1K-grc1"
+token = "1Esd"
+canonical = [1, 1, 2]
+native_chapter = "1"
+native = [1, 2]
+brenton = ["1Esd", 1, 1, 2]
+basis = "The proclamation in Cyrus’s first year is followed by his commission to build the temple in Jerusalem."
+
+[[ranges]]
+member = "tlg0527.tlg018.1st1K-grc1"
+token = "2Esd"
+canonical = [1, 1, 3]
+native_chapter = "11"
+native = [1, 3]
+brenton = ["1Esd", 11, 1, 3]
+basis = "Nehemiah at Susa receives Hanani and hears about the burnt gates. Brenton’s combined Ezra and Nehemiah file gives the same three verses."
+
+[[ranges]]
+member = "tlg0527.tlg019.1st1K-grc1"
+token = "Esth"
+canonical = [11, 2, 12]
+native_chapter = "prologue"
+native = [1, 11]
+basis = "The first eleven Greek prologue verses recount Mordecai’s identity and captivity, the two dragons, the river from a small spring and his waking reflection. The local chapter starts with the translators’ colophon at verse 1."
+
+[[ranges]]
+member = "tlg0527.tlg052.1st1K-grc1"
+token = "Bar"
+canonical = [6, 1, 3]
+native_chapter = ""
+native = [1, 3]
+brenton = ["EpJer", 1, 2, 4]
+basis = "The warning of captivity, seven generations in Babylon and idols borne on shoulders follows the unnumbered Greek introduction. Brenton counts the introduction as verse 1."
+
+[[ranges]]
+member = "tlg0527.tlg052.1st1K-grc1"
+token = "Bar"
+canonical = [6, 4, 5]
+native_chapter = ""
+native = [4, 5]
+basis = "The warning against fear and the instruction to worship the Lord occupy these Greek divisions. Brenton moves the crowd clause across the boundary."
+
+[[ranges]]
+member = "tlg0527.tlg052.1st1K-grc1"
+token = "Bar"
+canonical = [6, 6, 7]
+native_chapter = ""
+native = [6, 7]
+brenton = ["EpJer", 1, 7, 8]
+basis = "The protecting angel and the speechless silvered idols follow in separate verses."
+
+[[ranges]]
+member = "tlg0527.tlg054.1st1K-grc1"
+token = "Dan"
+canonical = [13, 1, 3]
+native_chapter = "1"
+native = [1, 3]
+basis = "This Old Greek member begins with Joakim, Susanna daughter of Hilkiah and her instruction in the law. The later narrative must be checked separately."
+
+[[ranges]]
+member = "tlg0527.tlg055.1st1K-grc1"
+token = "Dan"
+canonical = [13, 1, 3]
+native_chapter = "1"
+native = [1, 3]
+brenton = ["Sus", 1, 1, 3]
+basis = "Joakim’s Babylonian home, his marriage to Susanna and her instruction in the law also open Brenton’s separate Susanna."
+
+[[ranges]]
+member = "tlg0527.tlg056.1st1K-grc1"
+token = "Dan"
+canonical = [1, 1, 2]
+native_chapter = "1"
+native = [1, 2]
+basis = "The Old Greek opening places the siege in Jehoiakim’s third year and follows it with the seizure of the temple vessels."
+
+[[ranges]]
+member = "tlg0527.tlg057.1st1K-grc1"
+token = "Dan"
+canonical = [1, 1, 2]
+native_chapter = "1"
+native = [1, 2]
+brenton = ["Dan", 1, 1, 2]
+basis = "The siege of Jerusalem under Jehoiakim and the transfer of the temple vessels begin Theodotion’s text and Brenton’s Daniel."
+
+[[ranges]]
+member = "tlg0527.tlg059.1st1K-grc1"
+token = "Dan"
+canonical = [13, 65, 65]
+native_chapter = "1"
+native = [1, 1]
+brenton = ["Bel", 1, 1, 1]
+basis = "Astyages dies and Cyrus succeeds him. Swete’s Theodotion and Brenton begin Bel here."
+
+[[ranges]]
+member = "tlg0527.tlg059.1st1K-grc1"
+token = "Dan"
+canonical = [14, 1, 4]
+native_chapter = "1"
+native = [2, 5]
+brenton = ["Bel", 1, 2, 5]
+basis = "Daniel at the king’s table, Bel’s daily provisions and Daniel’s refusal to worship a handmade idol follow the accession notice."
+
+[[ranges]]
+member = "tlg0527.tlg039.1st1K-grc1"
+token = "Joel"
+canonical = [2, 28, 32]
+native_chapter = "2"
+native = [28, 32]
+brenton = ["Joel", 3, 1, 5]
+basis = "The Spirit poured out, servants and handmaids, signs, darkness and deliverance on Zion occupy five consecutive divisions. Brenton begins a chapter at the outpouring."
+
+[[ranges]]
+member = "tlg0527.tlg047.1st1K-grc1"
+token = "Mal"
+canonical = [4, 1, 3]
+native_chapter = "4"
+native = [1, 3]
+brenton = ["Mal", 3, 19, 21]
+basis = "The burning day, sun of righteousness and trampling of the wicked precede the final instructions. Brenton continues chapter 3."
+
+[[ranges]]
+member = "tlg0527.tlg047.1st1K-grc1"
+token = "Mal"
+canonical = [4, 4, 4]
+native_chapter = "4"
+native = [6, 6]
+brenton = ["Mal", 3, 24, 24]
+basis = "The call to remember the law of Moses closes the Greek text, after the Elijah promise."
+
+[[ranges]]
+member = "tlg0527.tlg047.1st1K-grc1"
+token = "Mal"
+canonical = [4, 5, 6]
+native_chapter = "4"
+native = [4, 5]
+brenton = ["Mal", 3, 22, 23]
+basis = "The sending of Elijah and turning of hearts precede the reminder of Moses in both Septuagint witnesses."
+
+[[ranges]]
+member = "tlg0527.tlg038.1st1K-grc1"
+token = "Mich"
+canonical = [5, 1, 1]
+native_chapter = "5"
+native = [1, 1]
+brenton = ["Mich", 4, 14, 14]
+basis = "The siege and blow to the judge of Israel precede the Bethlehem oracle. Brenton places them at the end of chapter 4."
+
+[[ranges]]
+member = "tlg0527.tlg038.1st1K-grc1"
+token = "Mich"
+canonical = [5, 2, 3]
+native_chapter = "5"
+native = [2, 3]
+brenton = ["Mich", 5, 1, 2]
+basis = "The Bethlehem ruler and the woman giving birth open Brenton’s fifth chapter."
+
+[[ranges]]
+member = "tlg0527.tlg048.1st1K-grc1"
+token = "Is"
+canonical = [9, 2, 3]
+native_chapter = "9"
+native = [2, 3]
+brenton = ["Is", 9, 1, 2]
+basis = "The people in darkness see a great light and rejoice like those dividing spoils. Brenton begins chapter 9 with the light."
+
+[[ranges]]
+member = "tlg0527.tlg048.1st1K-grc1"
+token = "Is"
+canonical = [9, 6, 7]
+native_chapter = "9"
+native = [6, 7]
+brenton = ["Is", 9, 5, 6]
+basis = "The child’s birth and the enduring throne of David are separately numbered. The royal titles vary across the textual witnesses."
+
+[[ranges]]
+member = "tlg0527.tlg049.1st1K-grc1"
+token = "Jer"
+canonical = [31, 31, 34]
+native_chapter = "38"
+native = [31, 34]
+brenton = ["Jer", 38, 31, 34]
+basis = "The new covenant with Israel and Judah, the earlier exodus, the law written on hearts and the forgiveness of sins occur in that order in Greek chapter 38."
+
+[[ranges]]
+member = "tlg0527.tlg027.1st1K-grc1"
+token = "Ps"
+canonical = [1, 1, 6]
+native_chapter = "1"
+native = [1, 6]
+brenton = ["Ps", 1, 1, 6]
+basis = "The blessed man, his delight in the law, the tree, the chaff, the assembly and the two ways occupy six matching divisions."
+
+[[ranges]]
+member = "tlg0527.tlg027.1st1K-grc1"
+token = "Ps"
+canonical = [2, 1, 5]
+native_chapter = "2"
+native = [1, 5]
+brenton = ["Ps", 2, 1, 5]
+basis = "The nations, kings, broken bonds, heavenly laughter and speech in wrath align. The proclamation crosses a verse boundary after this passage."
+
+[[ranges]]
+member = "tlg0527.tlg027.1st1K-grc1"
+token = "Ps"
+canonical = [2, 8, 11]
+native_chapter = "2"
+native = [8, 11]
+brenton = ["Ps", 2, 8, 11]
+basis = "The inheritance of nations, iron rod, counsel to rulers and command to serve have matching boundaries."
+
+[[ranges]]
+member = "tlg0527.tlg027.1st1K-grc1"
+token = "Ps"
+canonical = [8, 2, 6]
+native_chapter = "8"
+native = [2, 6]
+brenton = ["Ps", 8, 2, 6]
+basis = "The divine name, infants, heavens and human dignity under the angels align. The placement of all things underfoot falls across a later boundary."
+
+[[ranges]]
+member = "tlg0527.tlg027.1st1K-grc1"
+token = "Ps"
+canonical = [21, 2, 2]
+native_chapter = "21"
+native = [2, 2]
+brenton = ["Ps", 21, 2, 2]
+basis = "The cry of abandonment and the words of the sufferer occupy the first body verse after the psalm heading."
+
+[[ranges]]
+member = "tlg0527.tlg027.1st1K-grc1"
+token = "Ps"
+canonical = [22, 2, 4]
+native_chapter = "22"
+native = [2, 4]
+brenton = ["Ps", 22, 2, 4]
+basis = "Pasture and water, restoration and the valley of death carry the same numbers."
+
+[[ranges]]
+member = "tlg0527.tlg027.1st1K-grc1"
+token = "Ps"
+canonical = [22, 6, 6]
+native_chapter = "22"
+native = [6, 6]
+brenton = ["Ps", 22, 6, 6]
+basis = "Mercy throughout life and dwelling in the Lord’s house close the psalm."
+
+[[ranges]]
+member = "tlg0527.tlg027.1st1K-grc1"
+token = "Ps"
+canonical = [39, 7, 9]
+native_chapter = "39"
+native = [7, 9]
+brenton = ["Ps", 39, 7, 9]
+basis = "The rejected sacrifice, coming in the written book and delight in the divine will align. The Greek and Latin preserve different readings about body and ears."
+
+[[ranges]]
+member = "tlg0527.tlg027.1st1K-grc1"
+token = "Ps"
+canonical = [49, 9, 15]
+native_chapter = "49"
+native = [9, 15]
+brenton = ["Ps", 49, 9, 15]
+basis = "The bull and he-goats, ownership of creatures, hunger, praise and calling for deliverance are separately numbered in all three."
+
+[[ranges]]
+member = "tlg0527.tlg027.1st1K-grc1"
+token = "Ps"
+canonical = [50, 3, 6]
+native_chapter = "50"
+native = [3, 6]
+brenton = ["Ps", 50, 3, 6]
+basis = "The plea for mercy and washing, acknowledgment of sin and confession follow the superscription."
+
+[[ranges]]
+member = "tlg0527.tlg027.1st1K-grc1"
+token = "Ps"
+canonical = [50, 18, 19]
+native_chapter = "50"
+native = [18, 19]
+brenton = ["Ps", 50, 18, 19]
+basis = "The rejection of offerings and acceptance of the broken spirit stand in consecutive verses."
+
+[[ranges]]
+member = "tlg0527.tlg027.1st1K-grc1"
+token = "Ps"
+canonical = [88, 4, 5]
+native_chapter = "88"
+native = [4, 5]
+brenton = ["Ps", 88, 4, 5]
+basis = "The oath to David and promise to establish his seed and throne occupy these two verses."
+
+[[ranges]]
+member = "tlg0527.tlg027.1st1K-grc1"
+token = "Ps"
+canonical = [88, 20, 38]
+native_chapter = "88"
+native = [20, 38]
+brenton = ["Ps", 88, 20, 38]
+basis = "From the vision and the choosing of David through his enduring throne, each verse was compared, including the sea and rivers, firstborn, punishment of his sons, oath, sun and moon."
+
+[[ranges]]
+member = "tlg0527.tlg027.1st1K-grc1"
+token = "Ps"
+canonical = [94, 2, 2]
+native_chapter = "94"
+native = [2, 2]
+brenton = ["Ps", 94, 2, 2]
+basis = "The summons to approach with thanksgiving and psalms occurs at verse 2."
+
+[[ranges]]
+member = "tlg0527.tlg027.1st1K-grc1"
+token = "Ps"
+canonical = [115, 2, 3]
+native_chapter = "115"
+native = [2, 3]
+brenton = ["Ps", 115, 2, 3]
+basis = "The declaration that every man is a liar and the question about recompense are numbered 2 and 3 in the local Clementine, Swete and Brenton."
+
+[[ranges]]
+member = "tlg0527.tlg027.1st1K-grc1"
+token = "Ps"
+canonical = [115, 7, 7]
+native_chapter = "115"
+native = [7, 7]
+brenton = ["Ps", 115, 7, 7]
+basis = "The servant born of a handmaid has his bonds loosened."
+
+[[ranges]]
+member = "tlg0527.tlg027.1st1K-grc1"
+token = "Ps"
+canonical = [115, 9, 10]
+native_chapter = "115"
+native = [9, 10]
+brenton = ["Ps", 115, 9, 10]
+basis = "The vows made before the people and the courts in Jerusalem close this separately numbered psalm."
+
+[[ranges]]
+member = "tlg0527.tlg027.1st1K-grc1"
+token = "Ps"
+canonical = [118, 2, 3]
+native_chapter = "118"
+native = [2, 3]
+brenton = ["Ps", 118, 2, 3]
+basis = "Those seeking the testimonies with a whole heart and the contrast with workers of iniquity follow the opening beatitude."
+
+[[ranges]]
+member = "tlg0527.tlg027.1st1K-grc1"
+token = "Ps"
+canonical = [147, 2, 9]
+native_chapter = "147"
+native = [2, 9]
+brenton = ["Ps", 147, 2, 9]
+basis = "The strengthened gates, peace and wheat, swift command, snow, frost, melting waters and law given to Israel follow the summons to Jerusalem. The local edition starts numbering this psalm at one."
+
+[[ranges]]
+member = "tlg0527.tlg027.1st1K-grc1"
+token = "Ps"
+canonical = [150, 2, 6]
+native_chapter = "150"
+native = [2, 6]
+brenton = ["Ps", 150, 2, 6]
+basis = "Praise for mighty acts, instruments, cymbals and the summons to everything that breathes close the canonical Psalter."
+
+[[ranges]]
+member = "tlg0527.tlg027.1st1K-grc1"
+token = "Ps"
+canonical = [115, 4, 4]
+native_chapter = "115"
+native = [4, 4]
+basis = "The cup of salvation and invocation of the divine name are Greek verse 4. Brenton’s retrieved verse 4 instead reads the payment of vows."
+
+[[ranges]]
+member = "tlg0527.tlg027.1st1K-grc1"
+token = "Ps"
+canonical = [115, 6, 6]
+native_chapter = "115"
+native = [5, 5]
+brenton = ["Ps", 115, 6, 6]
+basis = "The death of the saints is precious. Swete numbers this 5, then passes to 7. The local Clementine and Brenton both have 6."
+
+[[ranges]]
+member = "tlg0527.tlg020.1st1K-grc1"
+token = "Jdt"
+canonical = [8, 1, 4]
+native_chapter = "8"
+native = [1, 4]
+brenton = ["Jdt", 8, 1, 4]
+basis = "Judith’s genealogy, her husband’s death during harvest, his burial and the duration of her widowhood occupy four successive divisions. The witnesses differ over names and the number of months."
+
+[[ranges]]
+member = "tlg0527.tlg020.1st1K-grc1"
+token = "Jdt"
+canonical = [8, 7, 8]
+native_chapter = "8"
+native = [7, 8]
+brenton = ["Jdt", 8, 7, 8]
+basis = "Judith’s beauty and property precede her good reputation and fear of God."
+
+[[ranges]]
+member = "tlg0527.tlg020.1st1K-grc1"
+token = "Jdt"
+canonical = [16, 17, 17]
+native_chapter = "16"
+native = [14, 14]
+brenton = ["Jdt", 16, 14, 14]
+basis = "All creation is summoned to serve the one who spoke, sent the Spirit and cannot be resisted. This portion of the song has a different verse number in Greek and English."
+
+[[ranges]]
+member = "tlg0527.tlg021.1st1K-grc1"
+token = "Tob"
+canonical = [12, 8, 10]
+native_chapter = "12"
+native = [8, 10]
+brenton = ["Tob", 12, 8, 10]
+basis = "Raphael commends prayer with fasting and alms above gold, then the deliverance from death and sin by alms, then the harm sinners do themselves. The Greek and Latin differ in wording and expansion within these divisions."
+
+[[ranges]]
+member = "tlg0527.tlg034.1st1K-grc2"
+token = "Ecclus"
+canonical = [6, 5, 10]
+native_chapter = "6"
+native = [5, 10]
+brenton = ["Ecclus", 6, 5, 10]
+basis = "Sweet speech, a counsellor among a thousand, testing a friend, friendship in good times, enmity and a table companion occupy six consecutive verses."
+
+[[ranges]]
+member = "tlg0527.tlg001.1st1K-grc1"
+token = "Gen"
+canonical = [1, 8, 31]
+native_chapter = "1"
+native = [8, 31]
+brenton = ["Gen", 1, 8, 31]
+basis = "The naming of heaven, land and sea, vegetation, luminaries, living creatures, creation of mankind and their food were compared through the end of the sixth day. The command and its execution cross a boundary at verses 6–7."
+
+[[ranges]]
+member = "tlg0527.tlg001.1st1K-grc1"
+token = "Gen"
+canonical = [2, 1, 24]
+native_chapter = "2"
+native = [1, 24]
+brenton = ["Gen", 2, 1, 24]
+basis = "From the completion of creation through rest, Eden and its rivers, the command about the tree, the animals, the woman and the union of husband and wife, the three witnesses have corresponding numbered units. The next sentence is grouped with the serpent in the Greek TEI."
+
+[[ranges]]
+member = "tlg0527.tlg001.1st1K-grc1"
+token = "Gen"
+canonical = [3, 2, 24]
+native_chapter = "3"
+native = [2, 24]
+brenton = ["Gen", 3, 2, 24]
+basis = "From the woman’s answer through the expulsion and the cherubim, the three texts divide the exchange, punishments and expulsion into corresponding verses. The beginning of the chapter has a different boundary."
+
+[[ranges]]
+member = "tlg0527.tlg001.1st1K-grc1"
+token = "Gen"
+canonical = [4, 1, 8]
+native_chapter = "4"
+native = [1, 8]
+brenton = ["Gen", 4, 1, 8]
+basis = "The brothers’ births, occupations, offerings, the warning to Cain and the murder were checked. The account of the offering varies in the seventh verse."
+
+[[ranges]]
+member = "tlg0527.tlg001.1st1K-grc1"
+token = "Gen"
+canonical = [12, 1, 3]
+native_chapter = "12"
+native = [1, 3]
+brenton = ["Gen", 12, 1, 3]
+basis = "The call to leave home, the promise of a great nation and the blessings for the families of the earth occupy three verses."
+
+[[ranges]]
+member = "tlg0527.tlg001.1st1K-grc1"
+token = "Gen"
+canonical = [15, 1, 6]
+native_chapter = "15"
+native = [1, 6]
+brenton = ["Gen", 15, 1, 6]
+basis = "The reassurance to Abram, his response about an heir, the divine promise, the stars and the reckoning of faith occupy six verses."
+
+[[ranges]]
+member = "tlg0527.tlg001.1st1K-grc1"
+token = "Gen"
+canonical = [22, 1, 2]
+native_chapter = "22"
+native = [1, 2]
+brenton = ["Gen", 22, 1, 2]
+basis = "God calls Abraham and commands him to take his beloved son and offer him."
+
+[[ranges]]
+member = "tlg0527.tlg001.1st1K-grc1"
+token = "Gen"
+canonical = [22, 5, 7]
+native_chapter = "22"
+native = [5, 7]
+brenton = ["Gen", 22, 5, 7]
+basis = "The servants remain behind, father and son carry the materials and Isaac asks about the lamb."
+
+[[ranges]]
+member = "tlg0527.tlg001.1st1K-grc1"
+token = "Gen"
+canonical = [22, 10, 14]
+native_chapter = "22"
+native = [10, 14]
+brenton = ["Gen", 22, 10, 14]
+basis = "Abraham reaches for the knife, the angel calls and restrains him, the ram is offered and the place is named."
+
+[[ranges]]
+member = "tlg0527.tlg002.1st1K-grc1"
+token = "Ex"
+canonical = [3, 13, 15]
+native_chapter = "3"
+native = [13, 15]
+brenton = ["Ex", 3, 13, 15]
+basis = "Moses asks the name, receives the divine self-identification and is told the ancestral name to announce to Israel."
+
+[[ranges]]
+member = "tlg0527.tlg002.1st1K-grc1"
+token = "Ex"
+canonical = [15, 1, 3]
+native_chapter = "15"
+native = [1, 3]
+brenton = ["Ex", 15, 1, 3]
+basis = "The song at the sea begins with the horse and rider, the Lord as salvation and the Lord’s name."
+
+[[ranges]]
+member = "tlg0527.tlg005.1st1K-grc1"
+token = "Deut"
+canonical = [6, 5, 6]
+native_chapter = "6"
+native = [5, 6]
+brenton = ["Deut", 6, 5, 6]
+basis = "Love of the Lord with heart, soul and strength is followed by keeping these words in the heart."
+
+[[ranges]]
+member = "tlg0527.tlg005.1st1K-grc1"
+token = "Deut"
+canonical = [32, 2, 3]
+native_chapter = "32"
+native = [2, 3]
+brenton = ["Deut", 32, 2, 3]
+basis = "The speech likened to rain and dew precedes the call to magnify God’s name."
+
+[[ranges]]
+member = "tlg0527.tlg011.1st1K-grc1"
+token = "1Kings"
+canonical = [2, 2, 3]
+native_chapter = "2"
+native = [2, 3]
+brenton = ["1Kings", 2, 2, 3]
+basis = "Hannah praises the unique holiness of God and forbids proud words before the God of knowledge."
+
+[[ranges]]
+member = "tlg0527.tlg011.1st1K-grc1"
+token = "1Kings"
+canonical = [15, 22, 23]
+native_chapter = "15"
+native = [22, 23]
+brenton = ["1Kings", 15, 22, 23]
+basis = "Samuel contrasts obedience with sacrifice, then explains Saul’s rejection as king."
+
+[[ranges]]
+member = "tlg0527.tlg012.1st1K-grc1"
+token = "2Kings"
+canonical = [7, 12, 16]
+native_chapter = "7"
+native = [12, 16]
+brenton = ["2Kings", 7, 12, 16]
+basis = "The promise to David concerning his offspring, temple, fatherhood, steadfast mercy and enduring throne has five corresponding divisions."
+
+[[ranges]]
+member = "tlg0527.tlg027.1st1K-grc1"
+token = "Ps"
+canonical = [109, 2, 4]
+native_chapter = "109"
+native = [2, 4]
+brenton = ["Ps", 109, 2, 4]
+basis = "The sceptre from Zion, the day of power and the oath of priesthood in the order of Melchizedek occupy consecutive divisions."
+
+[[ranges]]
+member = "tlg0527.tlg048.1st1K-grc1"
+token = "Is"
+canonical = [1, 11, 11]
+native_chapter = "1"
+native = [11, 11]
+brenton = ["Is", 1, 11, 11]
+basis = "The Lord asks about the multitude of sacrifices and enumerates the offerings he does not desire."
+
+[[ranges]]
+member = "tlg0527.tlg048.1st1K-grc1"
+token = "Is"
+canonical = [1, 15, 20]
+native_chapter = "1"
+native = [15, 20]
+brenton = ["Is", 1, 15, 20]
+basis = "Spread hands, washing, justice for the orphan and widow, scarlet becoming white, obedience and refusal occupy six separate verses."
+
+[[ranges]]
+member = "tlg0527.tlg048.1st1K-grc1"
+token = "Is"
+canonical = [7, 13, 15]
+native_chapter = "7"
+native = [13, 15]
+brenton = ["Is", 7, 13, 15]
+basis = "The house of David is addressed before the sign of Emmanuel and the child’s food and discernment."
+
+[[ranges]]
+member = "tlg0527.tlg048.1st1K-grc1"
+token = "Is"
+canonical = [11, 1, 4]
+native_chapter = "11"
+native = [1, 4]
+brenton = ["Is", 11, 1, 4]
+basis = "The shoot of Jesse, the Spirit, discernment and judgment for the poor are numbered consecutively."
+
+[[ranges]]
+member = "tlg0527.tlg048.1st1K-grc1"
+token = "Is"
+canonical = [53, 1, 9]
+native_chapter = "53"
+native = [1, 9]
+brenton = ["Is", 53, 1, 9]
+basis = "The report and arm of the Lord, appearance, rejection, suffering, wrongdoing, wandering sheep, silence, removal and burial were compared across the three witnesses."
+
+[[ranges]]
+member = "tlg0527.tlg048.1st1K-grc1"
+token = "Is"
+canonical = [53, 12, 12]
+native_chapter = "53"
+native = [12, 12]
+brenton = ["Is", 53, 12, 12]
+basis = "The portion with the strong is linked to giving his life, the transgressors and the sins of many."
+
+[[ranges]]
+member = "tlg0527.tlg049.1st1K-grc1"
+token = "Jer"
+canonical = [48, 1, 3]
+native_chapter = "31"
+native = [1, 3]
+brenton = ["Jer", 31, 1, 3]
+basis = "The oracle against Moab opens with Nebo, Heshbon’s plot and the cry from Horonaim."
+
+[[ranges]]
+member = "tlg0527.tlg049.1st1K-grc1"
+token = "Jer"
+canonical = [50, 1, 4]
+native_chapter = "27"
+native = [1, 4]
+brenton = ["Jer", 27, 1, 4]
+basis = "The title against Babylon, the proclamation about Bel, the enemy from the north and the return of Israel and Judah open Greek chapter 27."
+
+[[ranges]]
+member = "tlg0527.tlg049.1st1K-grc1"
+token = "Jer"
+canonical = [51, 1, 4]
+native_chapter = "28"
+native = [1, 4]
+brenton = ["Jer", 28, 1, 4]
+basis = "The destructive wind against Babylon, the spoilers, the archers and the slain in Chaldea open Greek chapter 28."
+
+[[ranges]]
+member = "tlg0527.tlg056.1st1K-grc1"
+token = "Dan"
+canonical = [7, 13, 14]
+native_chapter = "7"
+native = [13, 14]
+basis = "The cloud vision of one like a son of man and the everlasting dominion occupy successive verses in Old Greek. The versions give different readings of the encounter with the Ancient of Days."
+
+[[ranges]]
+member = "tlg0527.tlg056.1st1K-grc1"
+token = "Dan"
+canonical = [3, 26, 28]
+native_chapter = "3"
+native = [26, 28]
+basis = "The address to the God of the fathers, his righteous acts and his judgment on Jerusalem begin Azariah’s prayer in Old Greek."
+
+[[ranges]]
+member = "tlg0527.tlg057.1st1K-grc1"
+token = "Dan"
+canonical = [7, 13, 14]
+native_chapter = "7"
+native = [13, 14]
+brenton = ["Dan", 7, 13, 14]
+basis = "The cloud vision of one like a son of man and the everlasting dominion occupy successive verses in Theodotion. The versions give different readings of the encounter with the Ancient of Days."
+
+[[ranges]]
+member = "tlg0527.tlg057.1st1K-grc1"
+token = "Dan"
+canonical = [3, 26, 28]
+native_chapter = "3"
+native = [26, 28]
+brenton = ["Dan", 3, 26, 28]
+basis = "The address to the God of the fathers, his righteous acts and his judgment on Jerusalem begin Azariah’s prayer in Theodotion."
+
+[[ranges]]
+member = "tlg0527.tlg028.1st1K-grc1"
+token = "Ex"
+canonical = [15, 2, 3]
+native_chapter = "1"
+native = [2, 3]
+brenton = ["Ex", 15, 2, 3]
+basis = "Ode 1 gives the helper and the Lord’s name in the same two divisions as the song at the sea."
+
+[[ranges]]
+member = "tlg0527.tlg028.1st1K-grc1"
+token = "Deut"
+canonical = [32, 1, 3]
+native_chapter = "2"
+native = [1, 3]
+brenton = ["Deut", 32, 1, 3]
+basis = "Ode 2 opens by addressing heaven and earth, comparing speech to rain, then invoking the divine name."
+
+[[ranges]]
+member = "tlg0527.tlg028.1st1K-grc1"
+token = "1Kings"
+canonical = [2, 2, 3]
+native_chapter = "3"
+native = [2, 3]
+brenton = ["1Kings", 2, 2, 3]
+basis = "Ode 3 repeats Hannah’s proclamation of divine holiness and her warning against proud words."
+
+[[ranges]]
+member = "tlg0527.tlg028.1st1K-grc1"
+token = "Dan"
+canonical = [3, 26, 28]
+native_chapter = "9"
+native = [26, 28]
+brenton = ["Dan", 3, 26, 28]
+basis = "Ode 9 includes Azariah’s address to the God of the fathers, the justice of his works and his judgment on Jerusalem."
+
+[[ranges]]
+member = "tlg0527.tlg019.1st1K-grc1"
+token = "Esth"
+canonical = [1, 1, 1]
+native_chapter = "1"
+native = [1, 1]
+basis = "After the separately numbered Greek prologue, the empire of 127 provinces opens the narrative. The Brenton file repeats its 1:1 label for the addition and the narrative."
+
+[[ranges]]
+member = "tlg0527.tlg048.1st1K-grc1"
+token = "Is"
+canonical = [5, 1, 4]
+native_chapter = "5"
+native = [1, 4]
+brenton = ["Is", 5, 1, 4]
+basis = "The song of the vineyard covers the hill, planting, appeal to Jerusalem and question about the fruit."
+
+[[ranges]]
+member = "tlg0527.tlg028.1st1K-grc1"
+token = "Is"
+canonical = [5, 1, 4]
+native_chapter = "iva"
+native = [1, 4]
+brenton = ["Is", 5, 1, 4]
+basis = "The collected canticle repeats this section. The song of the vineyard covers the hill, planting, appeal to Jerusalem and question about the fruit."
+
+[[ranges]]
+member = "tlg0527.tlg048.1st1K-grc1"
+token = "Is"
+canonical = [26, 10, 13]
+native_chapter = "26"
+native = [10, 13]
+brenton = ["Is", 26, 10, 13]
+basis = "The unrighteous, the raised arm and fire, the plea for peace and the name of the Lord occupy four divisions."
+
+[[ranges]]
+member = "tlg0527.tlg028.1st1K-grc1"
+token = "Is"
+canonical = [26, 10, 13]
+native_chapter = "ivb"
+native = [10, 13]
+brenton = ["Is", 26, 10, 13]
+basis = "The collected canticle repeats this section. The unrighteous, the raised arm and fire, the plea for peace and the name of the Lord occupy four divisions."
+
+[[ranges]]
+member = "tlg0527.tlg041.1st1K-grc1"
+token = "Jon"
+canonical = [2, 3, 5]
+native_chapter = "2"
+native = [3, 5]
+brenton = ["Jon", 2, 3, 5]
+basis = "The cry from the depths, casting into the sea and appeal toward the temple occupy three divisions."
+
+[[ranges]]
+member = "tlg0527.tlg028.1st1K-grc1"
+token = "Jon"
+canonical = [2, 3, 5]
+native_chapter = "5"
+native = [3, 5]
+brenton = ["Jon", 2, 3, 5]
+basis = "The collected canticle repeats this section. The cry from the depths, casting into the sea and appeal toward the temple occupy three divisions."
+
+[[ranges]]
+member = "tlg0527.tlg043.1st1K-grc1"
+token = "Hab"
+canonical = [3, 1, 2]
+native_chapter = "3"
+native = [1, 2]
+brenton = ["Hab", 3, 1, 2]
+basis = "The heading names Habakkuk’s prayer, followed by the report of the Lord’s works and his mercy."
+
+[[ranges]]
+member = "tlg0527.tlg028.1st1K-grc1"
+token = "Hab"
+canonical = [3, 1, 2]
+native_chapter = "6"
+native = [1, 2]
+brenton = ["Hab", 3, 1, 2]
+basis = "The collected canticle repeats this section. The heading names Habakkuk’s prayer, followed by the report of the Lord’s works and his mercy."
+
+[[ranges]]
+member = "tlg0527.tlg048.1st1K-grc1"
+token = "Is"
+canonical = [38, 10, 11]
+native_chapter = "38"
+native = [10, 11]
+brenton = ["Is", 38, 10, 11]
+basis = "Hezekiah speaks of the gates of Hades and his separation from the living."
+
+[[ranges]]
+member = "tlg0527.tlg028.1st1K-grc1"
+token = "Is"
+canonical = [38, 10, 11]
+native_chapter = "7"
+native = [10, 11]
+brenton = ["Is", 38, 10, 11]
+basis = "The collected canticle repeats this section. Hezekiah speaks of the gates of Hades and his separation from the living."
+
+[[ranges]]
+member = "tlg0527.tlg043.1st1K-grc1"
+token = "Hab"
+canonical = [3, 3, 3]
+native_chapter = "3"
+native = [3, 3]
+basis = "The Lord comes from Teman and Paran and his praise fills the earth. Brenton carries the final clause into verse 4."
+
+[[ranges]]
+member = "tlg0527.tlg028.1st1K-grc1"
+token = "Hab"
+canonical = [3, 3, 3]
+native_chapter = "6"
+native = [3, 3]
+basis = "The coming from Teman and Paran and the praise filling the earth share one verse in this collected canticle."
+
+[[ranges]]
+member = "tlg0527.tlg056.1st1K-grc1"
+token = "Dan"
+canonical = [3, 52, 57]
+native_chapter = "3"
+native = [52, 57]
+basis = "The Old Greek order runs from the name and temple through the royal throne, the cherubim, the firmament and the works of the Lord. The throne and cherubim match the Latin order."
+
+[[ranges]]
+member = "tlg0527.tlg057.1st1K-grc1"
+token = "Dan"
+canonical = [3, 52, 53]
+native_chapter = "3"
+native = [52, 53]
+brenton = ["Dan", 3, 52, 53]
+basis = "The blessing of the ancestral God and his name precedes the blessing in his temple."
+
+[[ranges]]
+member = "tlg0527.tlg057.1st1K-grc1"
+token = "Dan"
+canonical = [3, 54, 54]
+native_chapter = "3"
+native = [55, 55]
+brenton = ["Dan", 3, 55, 55]
+basis = "The royal throne follows the cherubim here, reversing the order of the local Latin and Old Greek."
+
+[[ranges]]
+member = "tlg0527.tlg057.1st1K-grc1"
+token = "Dan"
+canonical = [3, 55, 55]
+native_chapter = "3"
+native = [54, 54]
+brenton = ["Dan", 3, 54, 54]
+basis = "The blessing of the one who looks into the depths from the cherubim precedes the throne here."
+
+[[ranges]]
+member = "tlg0527.tlg057.1st1K-grc1"
+token = "Dan"
+canonical = [3, 56, 57]
+native_chapter = "3"
+native = [56, 57]
+brenton = ["Dan", 3, 56, 57]
+basis = "The firmament and summons to all works of the Lord follow the throne and cherubim."
+
+[[ranges]]
+member = "tlg0527.tlg028.1st1K-grc1"
+token = "Dan"
+canonical = [3, 52, 53]
+native_chapter = "10"
+native = [52, 53]
+brenton = ["Dan", 3, 52, 53]
+basis = "The blessing of the ancestral God and his name precedes the blessing in his temple."
+
+[[ranges]]
+member = "tlg0527.tlg028.1st1K-grc1"
+token = "Dan"
+canonical = [3, 54, 54]
+native_chapter = "10"
+native = [55, 55]
+brenton = ["Dan", 3, 55, 55]
+basis = "The royal throne follows the cherubim here, reversing the order of the local Latin and Old Greek."
+
+[[ranges]]
+member = "tlg0527.tlg028.1st1K-grc1"
+token = "Dan"
+canonical = [3, 55, 55]
+native_chapter = "10"
+native = [54, 54]
+brenton = ["Dan", 3, 54, 54]
+basis = "The blessing of the one who looks into the depths from the cherubim precedes the throne here."
+
+[[ranges]]
+member = "tlg0527.tlg028.1st1K-grc1"
+token = "Dan"
+canonical = [3, 56, 57]
+native_chapter = "10"
+native = [56, 57]
+brenton = ["Dan", 3, 56, 57]
+basis = "The firmament and summons to all works of the Lord follow the throne and cherubim."
