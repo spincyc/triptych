@@ -18,7 +18,7 @@
 # asserts a new alias ages the table and `harvest promote` refuses until the
 # new grouping has been looked at.
 schema: triptych-commentary-work-aliases/v1
-derived_on: '2026-09-23'
+derived_on: '2026-12-03'
 evidence_sha256: 506ced533d1151fd6c61e71b41dd2438db776cb9c03539790c4738a6adea59c3
 review:
   canonical_work_ids:
@@ -272,6 +272,16 @@ review:
     title: Caietanus
     reason: The same name, the cognomen alone.
   not_aliases:
+  - author: Theodoret of Cyrus
+    titles:
+    - Quaestiones in Octateuchum
+    - Quaestiones in libros Regnorum et Paralipomenon
+    reason: CPG 6200 covers Genesis through Ruth. CPG 6201 continues with the four
+      Kingdoms and Chronicles. Pinakes catalogues both works in a single carrier,
+      Paris BnF grec 842 (https://pinakes.irht.cnrs.fr/notices/cote/50429/).
+      They have separate Madrid critical editions, Fernández Marcos and Sáenz-Badillos,
+      1979, Textos y estudios Cardenal Cisneros 17, and Fernández Marcos and Busto
+      Saiz, 1984, volume 32.
   - author: Jerome
     titles:
     - Commentarioli in Psalmos
@@ -296,6 +306,14 @@ review:
     - Tractatus in librum Psalmorum
     reason: The same claim under a second of the Tractatus's titles.
   also_aliases:
+  - author: Theodoret of Cyrus
+    titles:
+    - Questions on the Octateuch
+    - The Questions on the Octateuch
+    reason: The Judges and Ruth catalogue searches cite Robert C. Hill’s English
+      edition under its title with the article. The two volumes of Library of Early
+      Christianity cover Genesis through Ruth (https://www.cuapress.org/9780813215013/questions-on-the-octateuch/),
+      the CPG 6200 work.
   - author: Jerome
     titles:
     - Tractatus in Psalmos
@@ -6950,12 +6968,10 @@ groups:
   - interpretatio psalmorum
 - author: Theodoret of Cyrus
   work: Quaestiones in Octateuchum
-  uses: 322
+  uses: 284
   attested_by: 10
   titles:
-  - interpretatio in libros regnorum
   - interpretatio in octateuchum
-  - interpretatio in paralipomena
   - interrogationes in exodum
   - interrogationes in genesim
   - quaestiones in deuteronomium
@@ -6967,31 +6983,19 @@ groups:
   - quaestiones in genesim, exodum, leviticum, numeros, deuteronomium, iosue, iudices, ruth
   - quaestiones in iosue
   - quaestiones in leviticum
-  - quaestiones in libros paralipomenon
-  - quaestiones in libros regnorum
-  - quaestiones in libros regnorum et paralipomenon
-  - quaestiones in libros regum
-  - quaestiones in libros regum et paralipomenon
   - quaestiones in numeros
   - quaestiones in octateuchum
-  - quaestiones in primum librum regum
-  - quaestiones in quartum librum regum
-  - quaestiones in secundum librum regum
-  - quaestiones in tertium librum regum
-  - questions on chronicles
   - questions on deuteronomy
   - questions on exodus
   - questions on genesis
   - questions on joshua
-  - questions on kings and chronicles
   - questions on leviticus
   - questions on numbers
-  - questions on the books of kings
-  - questions on the books of kings and chronicles
   - questions on the octateuch
   - questions on the octateuch, genesis
   - 'questions on the octateuch: exodus'
   - 'questions on the octateuch: genesis'
+  - the questions on the octateuch
 - author: Theodoret of Cyrus
   work: Interpretatio in xiv epistulas sancti Pauli
   uses: 254
@@ -7150,6 +7154,26 @@ groups:
   - interpretatio in ieremiam, baruch et lamentationes
   - interpretatio in jeremiam
   - interpretatio in jeremiam prophetam
+- author: Theodoret of Cyrus
+  work: Quaestiones in libros Regnorum et Paralipomenon
+  uses: 38
+  attested_by: 3
+  titles:
+  - interpretatio in libros regnorum
+  - interpretatio in paralipomena
+  - quaestiones in libros paralipomenon
+  - quaestiones in libros regnorum
+  - quaestiones in libros regnorum et paralipomenon
+  - quaestiones in libros regum
+  - quaestiones in libros regum et paralipomenon
+  - quaestiones in primum librum regum
+  - quaestiones in quartum librum regum
+  - quaestiones in secundum librum regum
+  - quaestiones in tertium librum regum
+  - questions on chronicles
+  - questions on kings and chronicles
+  - questions on the books of kings
+  - questions on the books of kings and chronicles
 - author: Theodoret of Cyrus
   work: Commentarius in Ezechielem
   uses: 24
