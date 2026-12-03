@@ -1039,6 +1039,96 @@ class UserHomeTests(Fixture):
         self.assertIn("private absolute filesystem path", self.refusal(redact_user_home=True))
 
 
+class QuotedSlashSuffixTests(Fixture):
+    """Single-quoted editorial slash-suffixes ('/grace') are prose, not paths."""
+
+    def test_single_quoted_lowercase_slash_suffix_stays_exact_in_results_and_packets(self) -> None:
+        path, _ = self.retained_result(
+            summary="Removed the unsupported '/grace' addition from Mode 3.")
+        packet = self.run_dir / "packets/scope-gate-0000.txt"
+        packet.write_text("PRIOR_FINDINGS: [{\"problem\":\"remove '/grace' from reason/grace\"}]\n")
+        self.state["packet_hashes"][0]["hash"] = sha(packet.read_bytes())
+        self.write_json("state.json", self.state)
+        expected_result, expected_packet = path.read_bytes(), packet.read_bytes()
+        dest = self.archived()
+        self.assertEqual((dest / path.name).read_bytes(), expected_result)
+        self.assertEqual((dest / "packets/scope-gate-0000.txt").read_bytes(), expected_packet)
+        self.assertFalse((dest / ARCHIVER.REDACTION_RECEIPT).exists())
+
+    def test_unquoted_subpaths_and_nonword_quoted_paths_still_refuse(self) -> None:
+        for sample in (
+            "Unquoted /grace still refuses.",
+            "Subpath '/grace/sub' still refuses.",
+            "Extension '/grace.txt' still refuses.",
+            "Hyphenated '/my-dir' still refuses.",
+            "System subpath '/home/user' still refuses.",
+            "Temp subpath '/tmp/x' still refuses.",
+        ):
+            with self.subTest(sample=sample):
+                self.retained_result(summary=sample)
+                self.assertIn("private absolute filesystem path", self.refusal())
+
+
+class RepositoryAncestorTests(Fixture):
+    """Elided strict ancestor prefixes (<ancestor>/...) in retained result strings."""
+
+    def test_existing_options_refuse_elided_repository_ancestor(self) -> None:
+        ancestor = self.root.resolve().parents[1].as_posix()
+        self.retained_result(observations=[{"location": "a", "note": f"Path ({ancestor}/...) leaked."}])
+        for options in ({}, {"redact_repository_paths": True}, {"redact_user_home": True}):
+            with self.subTest(options=options):
+                self.assertIn("private absolute filesystem path", self.refusal(**options))
+
+    def test_elided_repository_ancestor_becomes_placeholder_with_schema_6_receipt(self) -> None:
+        ancestor = self.root.resolve().parents[1].as_posix()
+        path, original = self.retained_result(
+            observations=[{
+                "location": "research/production-review.md",
+                "note": f"Records machine path ({ancestor}/...); https://example.test{ancestor}/... stays.",
+            }])
+        native, original_bytes = tree(self.run_dir), path.read_bytes()
+        dest = self.archived(redact_repository_ancestors=True)
+        self.assertEqual(json.loads((dest / path.name).read_text()), {
+            **original,
+            "observations": [{
+                "location": "research/production-review.md",
+                "note": f"Records machine path (<repository-ancestor>/...); https://example.test{ancestor}/... stays.",
+            }],
+        })
+        self.assertEqual(tree(self.run_dir), native)
+        receipt = json.loads((dest / ARCHIVER.REDACTION_RECEIPT).read_text())
+        self.assertEqual((receipt["schema"], receipt["run_id"]), (6, RUN))
+        self.assertEqual(receipt["operations"], [
+            {"policy": ARCHIVER.REPO_ANCESTOR_POLICY, "operation": ARCHIVER.REPO_ANCESTOR_OPERATION}])
+        row = next(item for item in receipt["files"] if item["path"] == path.name)
+        self.assertEqual(row["native_sha256"], sha(original_bytes))
+        self.assertEqual(row["archived_sha256"], sha((dest / path.name).read_bytes()))
+        self.assertEqual(row["changes"], [
+            {"json_pointer": "/observations/0/note", "replacements": 1,
+             "policy": ARCHIVER.REPO_ANCESTOR_POLICY}])
+        record = (dest / "record.md").read_text()
+        self.assertIn("`<repository-ancestor>/...`", record)
+        self.assertNotIn(ancestor, record)
+        self.assertNotIn(ancestor, (dest / ARCHIVER.REDACTION_RECEIPT).read_text())
+
+    def test_non_ancestors_and_non_elided_paths_and_packets_still_refuse(self) -> None:
+        ancestor = self.root.resolve().parents[1].as_posix()
+        for sample in (
+            f"Non-elided {ancestor}/sibling/file.txt refuses.",
+            f"Non-ancestor /unrelated/tree/... refuses.",
+        ):
+            with self.subTest(sample=sample):
+                self.retained_result(summary=sample)
+                self.assertIn("private absolute filesystem path",
+                              self.refusal(redact_repository_ancestors=True))
+        packet = self.run_dir / "packets/scope-gate-0000.txt"
+        packet.write_text(f"Check ({ancestor}/...)\n")
+        self.state["packet_hashes"][0]["hash"] = sha(packet.read_bytes())
+        self.write_json("state.json", self.state)
+        self.assertIn("private absolute filesystem path",
+                      self.refusal(redact_repository_ancestors=True))
+
+
 class PluralTests(Fixture):
     interventions = 2
 

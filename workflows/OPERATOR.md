@@ -563,6 +563,20 @@ without recording the home directory itself. This option was added after run
 `1166cebbde68c425` reached ACCEPTED, for the bare home-prefix grep terms left
 in three research/source-registration summaries.
 
+A single-quoted editorial slash-suffix such as `'/grace'` (quoting the suffix
+of a phrase like `reason/grace`, strictly `/` plus two or more lowercase ASCII
+letters closed by `'`) is read as prose; subpaths, extensions, punctuation,
+digits, and unquoted `/grace` still refuse. `--redact-repository-ancestors` is
+a sixth, independent opt-in (receipt schema 6): where a retained result string
+outside source URLs quotes an elided strict ancestor prefix of the current
+checkout (`<ancestor>/...` with at least two path components and a literal
+`/...`), it becomes `<repository-ancestor>/...`; non-ancestors, non-elided
+subpaths, and packets still refuse. The receipt records every changed JSON
+pointer and original/archived hashes without recording the private ancestor
+path. Both were added after run `47b456bf260fd153` reached ACCEPTED, for the
+quoted `'/grace'` finding phrase and the elided workspace ancestor prefix in
+`research-review-0005.json`.
+
 Archive tooling changes belong after terminal acceptance, not inside a live
 sealed run. The worker-scratch option was added after run `77c1ca91ef2d5e93`
 reached ACCEPTED, for the paths its workers left in `validation.worker_logs`.
