@@ -715,9 +715,11 @@ archived as it was. The scope is the eight standing advisories that the run's
 production record names as worth a first revision
 (`workflows/reviews/claude-1962-f03-production-2026-11-30/CYCLES.md`,
 "Findings that did not gate"), taken in its order: HOM-008, SYN-008, STU-019,
-STU-016, WEB-001 with STU-008, STU-018, SYN-006 and RES-017. A separate fresh
-reviewer checks every changed sentence. In this leaf only these files
-changed: `sections/05-appointed-texts.tex`,
+STU-016, WEB-001 with STU-008, STU-018, SYN-006 and RES-017. On the same day
+the integrator added items 9 and 10, two defects of quotation that this
+correction had found outside that scope. A separate fresh reviewer checks
+every changed sentence. In this leaf only these files changed:
+`sections/05-appointed-texts.tex`, `sections/10-each-element.tex`,
 `sections/20-preserved-by-the-foreseen-death.tex`,
 `sections/40-all-fair-bride-and-city.tex`, `sections/concise/04-themes.tex`,
 `sections/concise/10-commentary.tex`, `propers/verified.md` (two dated notes
@@ -848,6 +850,31 @@ C stand as written and now agree with it. The machine-read row still says
 `not-commentary` until the owner of the research records rewrites it. None
 of the three editions cites the letter.
 
+### Items 9 and 10, added on 3 December 2026
+
+- **Item 9: the feria Collect's *tibi*.** The 1962 *Tabula orationum* prints
+  the Collect of the second week of Advent (p. 425, no. 1782) as *ut, per
+  eius advéntum, purificátis tibi méntibus servíre mereámur*, read on the page
+  image (PDF p. 506) on 3 December 2026; `propers/verified.md` and the study's
+  appointed texts give the same words. Three places quoted the phrase as
+  *purificátis méntibus*, leaving out *tibi* without a mark. *Tibi* is the
+  object of *servíre*, "to serve Thee", which these sentences give as "serve
+  God" outside the quotation, so the omission is now marked as the study marks
+  omissions elsewhere (*ex morte \dots\ prævísa*, *sicut \dots\ ita*), and
+  the English "with purified minds" still renders every word quoted. In
+  `sections/10-each-element.tex` line 109, `sections/20-preserved-by-the-foreseen-death.tex`
+  line 209 and `sections/concise/04-themes.tex` line 61, "\latin{purificátis
+  méntibus}" is now "\latin{purificátis \dots\ méntibus}". No other edition
+  quotes the phrase.
+- **Item 10: the Vulgate's *filia*.** The appointed texts' note on the Gradual
+  (`sections/05-appointed-texts.tex` line 180) cited the Vulgate's word as
+  *fília*. The bound Clementine Vulgate (`verse-text-18-judith-c271f5df`,
+  Jdt 13:23) prints *Benedicta es tu, filia, a Domino Deo excelso* without
+  accents, and the study gives the Vulgate's other words as that text prints
+  them (*Tota pulchra es, amica mea*, *In mense autem sexto*, *Ave gratia
+  plena*). Following the witness, as the *fi* rule above does, the word is now
+  *filia*.
+
 ### Not changed
 
 - The concise inventory's Preface row keeps the incipit *Et te in
@@ -856,12 +883,13 @@ of the three editions cites the letter.
 - The page prints *æthera* in the Lesson without an accent although *æ* could
   carry one; both records follow the page there, so the *fi* rule is stated
   for the ligature only and not as a rule of accentuation.
-- Outside this correction's scope and left as they stand: the study's
-  *purificátis méntibus* quotes the feria Collect's *purificátis tibi
-  méntibus* without its *tibi* (sections 10 and 20 and the concise themes);
-  and
-  the Vulgate's *filia* is cited with an added accent as *fília* in the
-  appointed texts' note on the Gradual.
+- *cívitas Dei*, the words of Ps 86:3 that the Communion replaces, carries an
+  accent where the study names them (section 05 line 356, section 10 line 268
+  and the concise themes line 137), as in `propers/verified.md` and in the
+  study's quotation of the Tract on the same 1962 page (section 10 line 272);
+  section 05 line 356 also quotes the Vulgate's *civitas Dei* bare in the same
+  sentence. It was not checked on the page image here, is outside items 9 and
+  10, and is left for the owner.
 
 ### Checks and proof
 
@@ -881,6 +909,10 @@ of the three editions cites the letter.
   study's markers fall on the profile's pages: inventory and overview on
   page 1, chronology alone on page 2, themes from page 3 to page 4,
   commentary from page 5.
+- After items 9 and 10 the content-phase schema check with `--run-gates`,
+  `tools/check-web-edition`, the web-edition conversion check and native print
+  of the three editions were run again, with the same results and the same
+  page counts.
 - The study reader converts with every changed passage as written above. Its
   conversion is no longer the one web review 0 inspected, so `web-edition.toml`
   still records that inspection and the reader awaits a fresh one.
