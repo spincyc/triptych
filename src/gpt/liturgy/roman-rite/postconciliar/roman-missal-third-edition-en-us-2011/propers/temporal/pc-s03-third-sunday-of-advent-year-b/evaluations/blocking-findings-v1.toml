@@ -50,65 +50,48 @@ run_id = "31147b2117c42595"
 workflow = "proper-study"
 workflow_version = 20
 stage = "research-review"
-iteration = 0
+iteration = 1
 disposition = "CHANGES_REQUIRED"
-standing = 4
+standing = 3
 accepted_count = 0
-advisory_count = 1
+advisory_count = 0
 observation_count = 0
 
 [[stages]]
 stage = "research-review"
-iteration = 0
+iteration = 1
 disposition = "CHANGES_REQUIRED"
 run_id = "31147b2117c42595"
 workflow = "proper-study"
 workflow_version = 20
-standing = 4
+standing = 3
 accepted_count = 0
-advisory_count = 1
+advisory_count = 0
 observation_count = 0
 
 [[findings]]
 stage = "research-review"
-id = "RES-001"
+id = "RES-006"
 severity = "blocking"
-location = "research/context.md:33, research/scope.md:13 and 32; Graduale simplex, Praenotanda 15 and 21, Advent Missa I–II, printed pp. 53–63"
-problem = "The Simple Gradual matrix lists the five accompanying psalms but drops independently scripted antiphons. In Missa II the Entrance Rorate caeli on p. 59 sings Isaiah 45:8 before Psalm 18A. The Offertory Ave Maria on p. 62 sings the greeting and blessing of Mary before Psalm 24. Neither passage appears in the bounded passage search or in the matrix for these uses. The chants are printed in the edition already adopted, and its introductory rules permit their seasonal use. The unknown parish selection leaves them conditional."
-required_result = "Collate the fixed antiphons and their separate accompanying verses for both Advent formularies by liturgical place. Distinguish the greeting's scriptural witnesses and verse boundaries, including Luke 1:28 and the blessing also found at 1:42. Complete the bounded reception search for newly identified passages, including Isaiah 45:8. Record verified witnesses or concrete negative results, link repeated passages to each use, and reconcile any newly consulted sources with bindings and dispositions. Preserve the open choice of actual chants."
+location = "research/interpretations.md:23 and 31, research/scope.md:18, research/source-bindings.toml:198–202"
+problem = "In the account of who speaks at Isaiah 61:10 the comparison assigns the Church and the two wedding figures to Jerome, then gives Thomas only the people’s thanksgiving and calls these differences of identification. At Gaudens gaudebo in Super Isaiam 61 [85021], Thomas expressly allows the people or the Church as speaker. He also reads the bridegroom as the perfect in the Church acting in Christ’s place and the bride as the imperfect. This is material agreement on the very question that organizes the interpretation. Thomas’s additional historical reading at the opening of the chapter is a genuine distinction."
+required_result = "Give Thomas’s historical and ecclesial explanations at verse 10 and compare his two wedding figures with Jerome’s mature and beginning Christians. Preserve Jerome’s argument from the Hebrew and Septuagint and Thomas’s historical reading of the captives and their liberation. Carry the corrected attribution into the allegorical distillation and its supporting research records."
 repair_target = "research"
 
 [[findings]]
 stage = "research-review"
-id = "RES-002"
+id = "RES-007"
 severity = "blocking"
-location = "research/interpretations.md:23 and 31; Jerome, Commentarii in Isaiam XVII on Isaiah 61:10–11, admitted Latin passage isaiah-61-10-11"
-problem = "Jerome does hear the Church answer Christ at the Hebrew singular. The research then describes her appearing before the nations as the adorned bride, and presents the bride's answer as Jerome's own allegorical reading. In the very next sentences of the admitted passage he says the baptized have put on Christ and divides the two comparisons within the Church: the bridegroom figures the perfect and the bride those beginning. In v. 11 God brings forth justice and praise before the nations. Folding the two figures into a single bride changes what this carrying author makes of the appointed double simile."
-required_result = "Preserve Jerome's change of speaker, baptismal explanation and differentiated bridegroom/bride identifications in the research and its four-sense distillation. The author can still propose a broader bridal connection with John 3:29 or Aquinas on the sandal by identifying its source and the editor's inference. Retain Thomas's distinct explanation that the people receive the promise and give thanks."
+location = "research/scope.md:37–50 and research/context.md:31–33, Graduale simplex, Praenotanda 19–21"
+problem = "The new chant account attributes permission for an antiphon alone to no. 19. The cited rubric calls for the Entrance, Offertory and Communion antiphon with one or more psalm verses. U.S. GIRM 48 and 87 likewise describe the Simple Gradual option with its psalm. No. 20 gives a separate minimum of five verses for a psalm between readings where more are supplied. The account also stops its Communion inventory at the two seasonal settings. No. 21 expressly permits Psalm 33 with Alleluia or Gustate and directs the reader to p. 462. That page lists Psalm 22 with Ego sum panis vivus, Mary’s canticle with Sanctum nomen Domini, and Ubi caritas. These are specifically identified options in the witness the research has adopted."
+required_result = "Correct the verse rule for each liturgical position and distinguish the short Alleluia with its own verses from an alleluiatic psalm. Record the common Communion options in nos. 21 and pp. 454–462 as permitted, with no local selection claimed. Follow the book’s cross-references for the biblical texts and add the missing uses, exact extents, bounded reception and source dispositions to the research matrix. Identify the composed chant according to its own source and character."
 repair_target = "research"
 
 [[findings]]
 stage = "research-review"
-id = "RES-003"
+id = "RES-008"
 severity = "blocking"
-location = "research/chronology-annotations.tex:94 and 130; src/sources/chronology/orientation.yaml, Isaiah 61:1–11 and Philippians 4:4–7 context entries"
-problem = "The shared context for the Entrance tells the reader that Paul bids the Philippians bring their requests to God. That instruction starts at 4:6. The printed Entrance row says 4:4–5, and the U.S. Missal, p. 153, takes the repeated call to rejoice and the Lord's nearness from those verses. Likewise the separate refrain row carries the chapter-wide label about news of release. The actual Isaiah 61:10b refrain voices the speaker's joy in God. Isaiah 61:1–2 names release. The two current captions obscure the very distinctions the research makes in its collation."
-required_result = "Correct the source-owned context selection and regenerate the sealed chronology for both studies. A suitable Entrance caption is ‘Paul calls the Philippians to rejoice because the Lord is near.’ For the Isaiah refrain identify the response and its source in 61:10b, and describe the speaker rejoicing in God. Keep petition in 4:6 and the proclamation of release in Isaiah 61:1–2 at their proper loci. Check that these narrower rows do not change the meaning of longer appointments."
+location = "research/source-bindings.toml:45–51, research/source-dispositions.toml:73, research/scope.md:88"
+problem = "The binding declares §§48, 51, 61, 62, 74 and 87 inspected in the specific 17,448-byte USCCB chapter-II extract girm-ii-15edcf23. Its hash-matching bytes begin at web line 118, within §55, and end in §79. They contain §§61, 62 and 74. The reference in §74 to §48 does not supply §48, and this delivery contains neither §51 nor §87. The separate full Missal may support those provisions, but the bibliography and exact-source record credit the cropped extract with evidence it cannot contain."
+required_result = "Bind the numbered extract only to paragraphs actually present. For the other provisions, identify and inspect either the relevant pages in the already registered full U.S. Missal or an exact official delivery that contains their text. Reconcile the scope receipt, bindings and disposition pins to the actual witnesses and verify the source handoff."
 repair_target = "research"
-
-[[findings]]
-stage = "research-review"
-id = "RES-004"
-severity = "blocking"
-location = "research/scope.md:41; research/chronology-profile-comparisons.toml; research/chronology-annotations.tex:103 and 109"
-problem = "The research explicitly adopts the NABRE introduction's AD 80–90 proposal for the composition of Luke and acknowledges that both generated Luke composition groups drop it solely because the canticle and acclamation are composite Isaiah/Luke elements. Both groups show only c. AD 70 and the proposal before the close of Paul's Roman imprisonment. The shared corpus already has the sourced critical.gospel-of-luke assertion. Neither the concise page nor the generated evidence appendix can present the material distinction that the research found."
-required_result = "Carry the declared Catholic critical comparison through the generated Luke passage groups for the canticle and acclamation, including their generated evidence notes. Keep it attached only to Luke's composition, separately labeled from the traditional alternatives and from the Visitation and Nazareth events. Preserve the one liturgical owner per composite element and the Isaiah groups' own dates. An explanation only in the operational research file does not repair the generated pages."
-repair_target = "research"
-
-[[advisories]]
-stage = "research-review"
-id = "RES-005"
-severity = "advisory"
-location = "research/interpretations.md:11 and 27"
-problem = "Two pronouns can reverse an important Gospel relationship when drafting. ‘His senders’ after John's refusal appears to make the envoys the Baptist's commissioners, although God sends John and Jerusalem sends the delegation. ‘John refuses the honor that belongs to him’ can assign that honor to John."
-required_result = "State the parties explicitly. For example, ‘John can refuse the title and still answer those who questioned him.’ In the second reading, ‘John refuses the honor that belongs to Christ.’"
