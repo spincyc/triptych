@@ -50,7 +50,7 @@ run_id = "31147b2117c42595"
 workflow = "proper-study"
 workflow_version = 20
 stage = "research-review"
-iteration = 3
+iteration = 4
 disposition = "CHANGES_REQUIRED"
 standing = 1
 accepted_count = 0
@@ -71,7 +71,7 @@ observation_count = 0
 
 [[stages]]
 stage = "research-review"
-iteration = 3
+iteration = 4
 disposition = "CHANGES_REQUIRED"
 run_id = "31147b2117c42595"
 workflow = "proper-study"
@@ -107,11 +107,11 @@ observation_count = 0
 
 [[findings]]
 stage = "research-review"
-id = "RES-SPRINKLING-CHANTS"
+id = "STALE-RESEARCH-REVIEW"
 severity = "blocking"
-location = "research/context.md:34, research/scope.md:9–69, research/source-bindings.toml:32 and research/source-dispositions.toml:56; U.S. Roman Missal, GIRM 51 n. 55 and Appendix II, nos. 1–5, printed pp. 1453–1456, especially p. 1455."
-problem = "The context recognizes the Sunday sprinkling rite but stops at GIRM 51. Its footnote 55 directs the reader to the same Missal’s Appendix II. For a celebration outside Easter Time, no. 4 gives two antiphons, Psalm 51 (50):9 and Ezekiel 36:25–26, and a hymn identified as cf. 1 Peter 1:3–5. It also allows another suitable chant. The reception matrix and the recorded searches omit all three specified biblical texts. The Missal binding identifies GIRM 51 but records no inspection of the appendix. The postconciliar profile requires the matrix to cover book-identified antiphons and adaptations in every authorized branch."
-required_result = "Inspect Appendix II in the bound U.S. edition. Record where the substitution occurs, the outside-Easter choices, each chant’s actual biblical extent or adaptation, and the open choice of another suitable chant. Complete and document a bounded Scripture and reception check on the three named texts, and reconcile the underlying witnesses and dispositions. Keep their use conditional and retain the Sunday’s appointed readings and twelve proper elements."
+location = "research-review"
+problem = "Review inputs changed after this cold review packet was dispatched."
+required_result = "Stabilize the owning deliverable and obtain a new independent review."
 repair_target = "research"
 
 [[advisories]]
@@ -140,11 +140,11 @@ required_result = "Carry the Collect's object of joy into the opening sentence. 
 
 [[advisories]]
 stage = "research-review"
-id = "RES-CYRIL-PAGE-LOCATOR"
+id = "RES-WITNESS-LANGUAGES"
 severity = "advisory"
-location = "research/scope.md:21 and 142, research/source-bindings.toml:207, research/source-dispositions.toml:540."
-problem = "The page locator for Cyril groups the passages on Luke 4:16 and 4:18 under pp. 59–60. In Payne Smith, the 4:16 heading and opening of the admitted paragraph appear on p. 58 and the paragraph ends on p. 59. The separate 4:18 heading follows on p. 59. The exact excerpt’s record already gives the correct pages."
-required_result = "Cite pp. 58–59 for the complete paragraph attached to Luke 4:16. Identify the material consulted on 4:18 by its own heading and inspected pages, preserving its separate deferred disposition."
+location = "research/scope.md:11, read with lines 41–47 and the dispositions for Cyprian’s letters and Augustine on grace"
+problem = "The opening says Latin commentary was read in Latin. The sprinkling entries identify several Latin authors read in historical English, and their individual records explicitly leave Latin collation open. The individual witness records give a reliable account, but the opening generalization could lead a reader to credit additional original-language checks."
+required_result = "Say that the source entries identify the language and edition actually inspected. For the sprinkling, the research used Jerome and Bede in Latin and the named English editions for Cyprian, Augustine, Bellarmine, Cassian and Aquinas."
 
 [[advisories]]
 stage = "study-review"

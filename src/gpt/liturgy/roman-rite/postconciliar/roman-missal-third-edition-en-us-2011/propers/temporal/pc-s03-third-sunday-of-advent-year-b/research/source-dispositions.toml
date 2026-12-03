@@ -1287,10 +1287,9 @@ source_id = "artifact.ambrose.expositio-evangelii-secundum-lucam.latin-migne-cor
 source_fingerprint = "sha256:3847ea12c5eedcafb3dc33024c78f997d518de28e1a0f88b547de5e54777886e"
 locus = "Expositio Evangelii secundum Lucam II.8–9, lemma and exposition of Luke 1:28–29"
 relationship = "direct-exegesis"
-disposition = "deferred"
-reason = "The two numbered sections and their lemma are present in the full Migne transcription. The complete extract and its start and end lines still require agreement with the historical page before admission."
-missing_criteria = ["historical-edition-collation"]
-scripture_extents = [{ token = "Luke", first_chapter = 1, first_verse = 28, last_chapter = 1, last_verse = 29 }]
+disposition = "admitted"
+reason = "The verified passage reproduces sections 8–9 under the lemma on Luke 1:28–29. Its three Latin segments agree with book II lines 25, 26 and 28 after removal of section and column numbers. This checks the transcription against the registered digital text. A Migne page image was not collated."
+passage_ids = ["passage.ambrose.expositio-evangelii-secundum-lucam.latin-migne-corpus-corporum-web-2026-09-05.luke-1-28-29"]
 
 [[sources]]
 id = "ambrose-elizabeth"
