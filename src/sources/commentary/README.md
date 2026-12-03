@@ -13,6 +13,43 @@ preserve the bounded research evidence and future implementation constraints.
 They are research metadata, not an import, fragment-admission approval or
 completion of the parent-owned promise check.
 
+## Whole-Bible collection
+
+Work through the 73-book Catholic canon in order. Begin with Genesis, including
+works represented in earlier fragment batches. Use the book survey, uncapped
+passage discovery, registered works, aliases and volume constituents to identify
+the sources for each book. Record the catalogues and bibliographies examined,
+their dates and search limits. Add substantiated discoveries. A work treating
+several books has one identity, a separate record for each edition and a place
+under each book it expounds.
+
+For each work, establish the surviving text and its divisions from the edition
+itself. Record the opening and closing boundaries, intervening volumes or
+sections, omissions, and the reason for any lacuna. Obtain the complete
+eligible witness where available. Verify the source bytes and hydrate the
+specific supporting scans, Scripture witnesses, numbering evidence, and
+original or translated counterparts needed for the work. Record authors,
+editors, translators, edition locators, provenance and redistribution terms.
+An unfinished ancient work can have a complete surviving witness.
+
+Account for every natural unit. Give directly exegetical passages their checked
+canonical ranges, including separate ranges in other books. Account separately
+for introductory matter, incidental citations, variants and duplicated passages.
+Readings that require an unestablished verse correspondence retain that limit.
+Record separately what was found, what the library holds in full, what has been
+reviewed throughout, and what readers can open. An older excerpt can keep its
+identifier when the remainder of its work is acquired.
+
+At each coherent checkpoint, verify the source and cross-references and update
+the relevant catalogues, coverage, release products and reader indexes. Check
+the actual text in both readers. Keep the next actionable work and the reason
+for each outstanding gap recoverable from the collection records. If an
+edition is inaccessible, identify the edition sought, the sources checked and
+the evidence needed to reopen it, then continue with other available work.
+The completion review covers all 73 books and reports unavailable or restricted
+works and remaining verse gaps. The current operational entry is in the
+[project work register](../../../PROJECT-WORK.md#whole-bible-catena-collection-from-3-december-2026).
+
 ## Account for held commentary
 
 `tools/tpt commentary-work-index audit` inventories every work, edition,

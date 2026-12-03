@@ -1,6 +1,30 @@
 schema_version = 1
 
 [[deliverables]]
+id = "whole-bible-catena-collection"
+owner = "src/sources/commentary/README.md"
+promise = "Collect complete eligible commentary works for the 73-book Catholic Bible, account for every natural unit, cross-index the passages explained and verify the resulting reader holdings, proceeding book by book across local commits."
+state = "in_progress"
+
+  [[deliverables.requirements]]
+  id = "whole-bible-discovery"
+  criterion = "All 73 canonical books have a documented discovery scope and reviewed candidate identities. Cross-book works are reconciled, each acquired edition or outstanding lead has an evidenced disposition, and material discovery gaps remain visible."
+  status = "open"
+  evidence = ["src/sources/commentary/book-commentary-audit.yaml", "src/sources/commentary/work-aliases.yaml", "PROJECT-WORK.md"]
+
+  [[deliverables.requirements]]
+  id = "whole-bible-editions-and-units"
+  criterion = "For each eligible work, establish its surviving extent, obtain the complete lawfully accessible edition, verify source integrity and account for all natural units and their applicable verse ranges. Identify surviving gaps, unestablished readings, unavailable editions and translation or redistribution limits individually."
+  status = "open"
+  evidence = ["src/sources/works", "src/sources/commentary/fragment-loci.yaml", "src/sources/commentary/translation-absences.yaml"]
+
+  [[deliverables.requirements]]
+  id = "whole-bible-reader-coverage"
+  criterion = "Verify source dependencies, release bindings, book totals and the browser and terminal readings of the admitted units, including disjoint ranges and cross-book references. Document remaining source or coverage gaps and resolve all actionable items before closing the program."
+  status = "open"
+  evidence = ["docs/septuagint-index.md", "release/browser-products.json", "src/index/readers.json", "PROJECT-WORK.md"]
+
+[[deliverables]]
 id = "historical-books-catena-2026-12-03"
 owner = "guidance/catena.md"
 promise = "Source, ingest and cross-reference applicable commentary for Joshua, Judges, Ruth, 1 Samuel and 2 Samuel."

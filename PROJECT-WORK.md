@@ -7,6 +7,28 @@ handoff, and before reporting completion. “Published,” “built,” “commi
 
 Last reconciled: 2026-12-03.
 
+## Whole-Bible Catena collection, from 3 December 2026
+
+<!-- promised-deliverable: whole-bible-catena-collection -->
+
+The collection covers all 73 books in canonical order, beginning again at
+Genesis to account for earlier partial acquisitions. At the opening revision
+`f82c8f4ce3`, 2,838 admitted fragments reached 48 books. Those counts measure
+passages and leave whole-work completion open. The book-level survey already
+covers 73 books. The agreed discovery set comprises its registered leads and any eligible works
+identified in a documented search of each book. Record the search date,
+catalogue, terms, and bibliographic limits so later researchers can repeat it.
+
+Use the [collection procedure](src/sources/commentary/README.md#whole-bible-collection)
+and the [book coverage index](docs/septuagint-index.md). The first new Genesis
+acquisition is Ambrose’s *De patriarchis*. Complete the reader indexing of
+Augustine’s unfinished literal commentary on Genesis alongside its newly
+located Zycha Latin edition. The earlier Samuel acquisition holds
+11 of Bede’s 30 questions. Recover the outstanding nineteen from Giles,
+including the questions on the later books of Kings. The edition and passages
+already on the branch remain the identity authorities. Each coherent local
+commit records the sources, review and outstanding work.
+
 ## Joshua through 2 Samuel, 3 December 2026
 
 <!-- promised-deliverable: historical-books-catena-2026-12-03 -->
