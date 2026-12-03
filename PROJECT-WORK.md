@@ -7,6 +7,16 @@ handoff, and before reporting completion. “Published,” “built,” “commi
 
 Last reconciled: 2026-12-03.
 
+## GPT U.S. Fourth Sunday of Advent, Year B, 20 December 2026
+
+<!-- promised-deliverable: gpt-pc-s04-b-2026-12-20 -->
+
+The maintainer requested the Novus Ordo propers workflow and publication to
+main. The U.S. calendar and dated readings assign Lectionary no. 11 to this
+Sunday. The production plan opens the GPT study, concise guide and parish
+homily for independent review and publication.
+[U.S. readings for the day](https://bible.usccb.org/bible/readings/122026.cfm)
+
 ## GPT U.S. Third Sunday of Advent, Year B, 13 December 2026
 
 <!-- promised-deliverable: gpt-pc-s03-b-2026-12-13 -->

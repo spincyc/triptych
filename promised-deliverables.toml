@@ -1,6 +1,22 @@
 schema_version = 1
 
 [[deliverables]]
+id = "gpt-pc-s04-b-2026-12-20"
+owner = "PROJECT-WORK.md"
+promise = "Produce the GPT U.S. Fourth Sunday of Advent Year B study, concise guide and homily for 20 December 2026 through proper-study and publish the accepted work to main."
+state = "in_progress"
+
+  [[deliverables.requirements]]
+  id = "gpt-pc-s04-b-workflow"
+  criterion = "The dated PC-S04-B run reaches ACCEPTED after independent reviews of the research, study, concise guide, homily and canonical web edition. The accepted archive verifies."
+  status = "open"
+
+  [[deliverables.requirements]]
+  id = "gpt-pc-s04-b-publication"
+  criterion = "All three editions pass source, native print compilation and release checks, reach origin/main and are verified on the live site."
+  status = "open"
+
+[[deliverables]]
 id = "gpt-pc-s03-b-2026-12-13"
 owner = "PROJECT-WORK.md"
 promise = "Produce the GPT U.S. Third Sunday of Advent Year B study, concise guide and homily for 13 December 2026 through proper-study and publish the accepted work to main."
