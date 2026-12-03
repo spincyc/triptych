@@ -1188,3 +1188,17 @@ statements concern the appointed texts, and accents are a transformation
 under the propers guidance.
 
 Disposition: `PASS` (0 blocking, 1 revise).
+
+### Remediation of correction review 2, 2026-12-03
+
+- **COR2-001.** A dated comment, inserted above the row
+  `jerome-epistula-54-3` in `research/source-dispositions.toml`, points to
+  the RES-017 note in this record. It states the superseding relationship and
+  disposition (`direct-exegesis`, `deferred`, extent Cant 4:7). It also says
+  that rewriting the row so the tools read the new disposition is an open
+  item for the owner of this leaf's research records. Nothing in the row was
+  changed; the insertion adds only comment lines.
+
+The three apparatus mentions the review lists as not graded are left as they
+are. They name words outside the appointed texts, and under the propers
+guidance their accents are a transformation rather than a variant.
