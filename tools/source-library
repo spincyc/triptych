@@ -3284,7 +3284,8 @@ def _validate_loci(library: Library) -> None:
             if _is_string(locus):
                 try:
                     if re.fullmatch(pattern, locus) is None:
-                        library.error(binding.path, f"bindings[{binding.ordinal}] locus does not match {work.record_id}: {locus}")
+                        library.error(binding.path, f"bindings[{binding.ordinal}] locus does not match "
+                                      f"{work.record_id}: {locus} (locus_pattern '{pattern}')")
                 except (re.error, OverflowError, RecursionError):
                     break
 

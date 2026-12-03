@@ -2549,8 +2549,10 @@ class SourceLibraryTests(unittest.TestCase):
         self.assertIn("bindings[3].states contains duplicates", joined)
         self.assertIn("bindings[3].context must be a nonempty string", joined)
         self.assertIn("bindings[3].claim_keys must be a nonempty string array", joined)
+        # The work's pattern is named, so an author can see what was expected.
         self.assertIn(
-            f"bindings[3] locus does not match {WORK_ID}: not-a-valid-locus",
+            f"bindings[3] locus does not match {WORK_ID}: not-a-valid-locus"
+            r" (locus_pattern 'book-[0-9]+\.chapter-[0-9]+')",
             joined,
         )
         self.assertIn("document has no main.tex: theology/missing", joined)
