@@ -50,47 +50,21 @@ run_id = "064ec68e4dfdf252"
 workflow = "proper-study"
 workflow_version = 20
 stage = "research-review"
-iteration = 1
-disposition = "CHANGES_REQUIRED"
-standing = 2
+iteration = 2
+disposition = "PASS"
+standing = 0
 accepted_count = 0
-advisory_count = 1
+advisory_count = 0
 observation_count = 0
 
 [[stages]]
 stage = "research-review"
-iteration = 1
-disposition = "CHANGES_REQUIRED"
+iteration = 2
+disposition = "PASS"
 run_id = "064ec68e4dfdf252"
 workflow = "proper-study"
 workflow_version = 20
-standing = 2
+standing = 0
 accepted_count = 0
-advisory_count = 1
+advisory_count = 0
 observation_count = 0
-
-[[findings]]
-stage = "research-review"
-id = "RES-ANNUNCIATION"
-severity = "blocking"
-location = "research/interpretations.md:26 and 34, “What kind of answer does God seek?”"
-problem = "The argument puts both readiness and desire in Mary’s self-designation. Ambrose, Exposition of Luke II.16, assigns readiness for service to her first clause and desire for fulfillment to her second. In the same paragraph Irenaeus is said to describe Eve and Mary as both betrothed. Against Heresies III.22.4 says Eve already had Adam for a husband, Mary was betrothed, and both were virgins. It then explains why the law calls a betrothed woman a wife. The Communion comparison on line 34 also changes Mary’s question into a request for instructions about service after a sign. Luke 1:34–38 gives a different question and sequence."
-required_result = "Restore the distinct native claims in the research that guides the obedience reading. For example, “Ambrose hears readiness for service when Mary calls herself the Lord’s handmaid, and desire when she asks that his word be fulfilled.” Give Irenaeus’s actual parallel and his legal explanation if the marital comparison is retained. For the comparison with Ahaz, “Mary asks how she will conceive. Gabriel answers her, tells her about Elizabeth, and then hears her assent.”"
-repair_target = "research"
-
-[[findings]]
-stage = "research-review"
-id = "RES-ETHAN"
-severity = "blocking"
-location = "research/chronology-annotations.tex:140, Psalm 89 (Vulgate 88) setting row, compared with research/scope.md:56"
-problem = "The public row calls the psalm “David’s covenant song” and presents only the proposed Babylonian setting, followed by four datings of the same fall of Jerusalem. The title names Ethan. Haydock on Vulgate Psalm 88:1, PDF p. 793, also reports David writing in Ethan’s person. That is a materially different account of the poem, and the ambiguous possessive tells the reader neither who Ethan is nor that the Davidic and captive accounts are alternatives. The research itself already distinguishes them."
-required_result = "Restore the distinction in the source-owned concise wording and regenerate the research chronology. For example, identify a captive lamenting the fall under Sedecias as one proposal and David speaking in Ethan’s person as another. Attach the numerical dates to the fall alone, keep the actual occasion unresolved and retain the separate collection-wide composition bound. The reader should be able to recover both accounts from the generated page."
-repair_target = "research"
-
-[[advisories]]
-stage = "research-review"
-id = "RES-ANGELUS"
-severity = "advisory"
-location = "research/scope.md:25, Gospel reception"
-problem = "The row calls Francis’s 20 December 2020 address a homily. The checked Vatican text is his address at the Sunday Angelus in Saint Peter’s Square. The venue matters when this document is cited as evidence of reception of the same Sunday’s Gospel."
-required_result = "Identify it as the Angelus address or reflection on that Sunday’s Gospel. Keep Francis’s interpretation of the cost and desire expressed in Mary’s assent."
