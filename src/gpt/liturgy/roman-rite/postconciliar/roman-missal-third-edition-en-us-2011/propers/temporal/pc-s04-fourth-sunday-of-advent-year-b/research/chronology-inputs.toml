@@ -12,6 +12,12 @@ owner = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-
 citations = [{ ref = "Cf. Isaiah 45:8", citation = "Isaiah 45:8", system = "vulgate", kind = "adaptation" }]
 
 [[elements]]
+key = "gradual-entrance-psalm"
+name = "Gradual Entrance verse"
+owner = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/propers/verified.md"
+citations = [{ ref = "Psalm 18:2", citation = "Psalm 18:2", system = "vulgate", kind = "appointed" }]
+
+[[elements]]
 key = "collect"
 name = "Collect"
 owner = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/shared/formularies/pc-s04-fourth-sunday-of-advent/propers/verified.md"
@@ -26,9 +32,15 @@ citations = [{ ref = "2 Samuel 7:1-5,8b-12,14a,16", citation = "2 Samuel 7:1-5,8
 
 [[elements]]
 key = "psalm"
-name = "Responsorial psalm"
+name = "Psalm (response 2a)"
 owner = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/propers/verified.md"
-citations = [{ ref = "Psalm 88:2-3,4-5,27,29", citation = "Psalm 88:2-3,4-5,27,29", system = "vulgate", kind = "appointed" }, { ref = "Psalm 88:2a", citation = "Psalm 88:2a", system = "vulgate", kind = "response" }]
+citations = [{ ref = "Psalm 89:2-3, 4-5, 27, 29", citation = "Psalm 89:2-3, 4-5, 27, 29", system = "hebrew", kind = "appointed" }, { ref = "Psalm 89:2a", citation = "Psalm 89:2a", system = "hebrew", kind = "response" }]
+
+[[elements]]
+key = "gradual-responsory"
+name = "Gradual"
+owner = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/propers/verified.md"
+citations = [{ ref = "Psalm 144:18, 21ab", citation = "Psalm 144:18, 21ab", system = "vulgate", kind = "appointed" }]
 
 [[elements]]
 key = "second-reading"
@@ -43,10 +55,29 @@ owner = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-
 citations = [{ ref = "Luke 1:38", citation = "Luke 1:38", system = "vulgate", kind = "adaptation" }]
 
 [[elements]]
+key = "gradual-alleluia"
+name = "Roman Gradual Alleluia"
+owner = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/propers/verified.md"
+citations = []
+non_scriptural_reason = "The Roman Gradual cites no Scripture for this Sunday’s Alleluia verse."
+
+[[elements]]
 key = "gospel"
 name = "Gospel"
 owner = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/propers/verified.md"
 citations = [{ ref = "Luke 1:26-38", citation = "Luke 1:26-38", system = "vulgate", kind = "appointed" }]
+
+[[elements]]
+key = "gradual-offertory-gabriel"
+name = "Sung Offertory (Gabriel)"
+owner = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/propers/verified.md"
+citations = [{ ref = "Luke 1:28b", citation = "Luke 1:28b", system = "vulgate", kind = "adaptation" }]
+
+[[elements]]
+key = "gradual-offertory-elizabeth"
+name = "Sung Offertory (Elizabeth)"
+owner = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/propers/verified.md"
+citations = [{ ref = "Luke 1:42b", citation = "Luke 1:42b", system = "vulgate", kind = "adaptation" }]
 
 [[elements]]
 key = "offerings"
@@ -67,6 +98,12 @@ key = "communion"
 name = "Communion"
 owner = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/shared/formularies/pc-s04-fourth-sunday-of-advent/propers/verified.md"
 citations = [{ ref = "Isaiah 7:14", citation = "Isaiah 7:14", system = "vulgate", kind = "appointed" }]
+
+[[elements]]
+key = "gradual-communion-psalm"
+name = "Gradual Communion verses"
+owner = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/propers/verified.md"
+citations = [{ ref = "Psalm 18:2-7", citation = "Psalm 18:2-7", system = "vulgate", kind = "appointed" }]
 
 [[elements]]
 key = "after-communion"

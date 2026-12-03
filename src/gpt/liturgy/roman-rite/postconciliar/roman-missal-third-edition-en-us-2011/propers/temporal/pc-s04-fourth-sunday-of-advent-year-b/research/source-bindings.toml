@@ -52,10 +52,10 @@ source_fingerprint = "sha256:04b20dfeb8227e20c3f5cf6dc3e5b06f9f85eb64ad8e5a835cf
 
 [[bindings]]
 source_id = "artifact.catholic-church.institutio-generalis-missalis-romani.english-us-2011-emended-2021.girm-ii-15edcf23"
-loci = ["48", "51", "61", "62", "74", "87"]
+loci = ["61", "62", "74"]
 role = "official-control"
 states = ["cataloged", "acquired", "inspected"]
-context = "Permitted sung alternatives and sprinkling."
+context = "Numbered extract on the psalmist and people, the cantor or choir and the Alleluia, and the preparation chant. The full U.S. Missal controls nos. 48, 51 and 87."
 source_fingerprint = "sha256:997a572a275f6f800713443c61a49c339d1820e9d253aeb60b6899297d702cb4"
 
 [[bindings]]
@@ -668,8 +668,8 @@ source_fingerprint = "sha256:c8c46915ec1d5dd7bf34a4332481bd214a4c8c42aadf62da985
 source_id = "artifact.ante-nicene-fathers.volume-1.ccel-web-2026-10-13.ccel-text-ee9c7f0a"
 role = "reception"
 states = ["cataloged", "acquired", "inspected"]
-loci = ["Against Heresies III.21, III.22.1–4, V.21.1, Roberts–Rambaut translation, CCEL ANF I"]
-context = "Against Heresies III.21, III.22.1–4, V.21.1, Roberts–Rambaut translation, CCEL ANF I. Historical translation. The exposition of Luke 1:38 in III.22.4 compares the obedience of the Virgin with Eve’s disobedience. V.21.1 separately treats the victory over the enemy."
+loci = ["Against Heresies III.21.4, III.22.1–2 and 4, V.21.1, Roberts–Rambaut translation, CCEL ANF I"]
+context = "Against Heresies III.21.4, III.22.1–2 and 4, V.21.1, Roberts–Rambaut translation, CCEL ANF I. Historical translation. Surrounding portions of III.21–22 provide context. In III.22.1–2 birth from a woman, Davidic descent and bodily suffering establish the reality of the flesh taken from Mary. The exposition of Luke 1:38 in III.22.4 compares the obedience of the Virgin with Eve’s disobedience. V.21.1 separately treats the victory over the enemy."
 source_fingerprint = "sha256:55185d261b4711561d2908f7ad9d4398cd02feb77eac70722120ef8090518990"
 
 [[bindings]]
@@ -703,3 +703,27 @@ role = "context"
 states = ["cataloged", "acquired", "inspected"]
 context = "Pius XII recalls Alexander III’s canonization of Bernard of Clairvaux. The 1953 commemoration of eight centuries since Bernard’s death supplies 1153. The U.S. 2027 calendar lists him as abbot and Doctor on 20 August."
 source_fingerprint = "sha256:6eb77233b2a03f11ed0567402630e72bff5f176a1fe2e3e1e6e8804414709d9a"
+
+[[bindings]]
+source_id = "passage.congregation-for-divine-worship-and-the-discipline-of-the-sacraments.decree-implementing-canon-838-2021.english-press-office-bulletin-2021-10-22.2"
+loci = ["2"]
+role = "official-control"
+states = ["cataloged", "inspected"]
+context = "The Apostolic See claims copyright for Latin typical editions and applies the same principle to amended and augmented editions."
+source_fingerprint = "sha256:9d141837ae2372f4ef5551581972ec2be0f3d75a9010ea2cdf885c659e068ddb"
+
+[[bindings]]
+source_id = "passage.congregation-for-divine-worship-and-the-discipline-of-the-sacraments.decree-implementing-canon-838-2021.english-press-office-bulletin-2021-10-22.3"
+loci = ["3"]
+role = "official-control"
+states = ["cataloged", "inspected"]
+context = "Print and reprint licences and comparable internet permissions are required. Footnote 8 refers nonliturgical partial editions to canon 826 §3."
+source_fingerprint = "sha256:2eb81a52f45347f5ee0c421f48a5439a7afd5fc1317a8be8e614adba60a090f5"
+
+[[bindings]]
+source_id = "artifact.congregation-for-divine-worship-and-the-discipline-of-the-sacraments.decree-implementing-canon-838-2021.english-press-office-bulletin-2021-10-22.press-office-pdf-a4bafa61"
+loci = ["2", "3"]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected"]
+context = "Fresh Press Office delivery confirms the norms cited by the registered Latin rights audit. Its hash differs from the August bulletin delivery."
+source_fingerprint = "sha256:5c0af153dd85899dbf90d43050afdc1cfd5116cbe6bbf4da5811e45d25842730"

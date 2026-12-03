@@ -14,16 +14,22 @@
 | Order | Key | Appointment |
 | --- | --- | --- |
 | 1 | `entrance` | Cf. Isaiah 45:8 |
+| 1a | `gradual-entrance-psalm` | Roman Gradual, Isaiah 45:8 antiphon with Vulgate Psalm 18:2 |
 | 2 | `collect` | Fourth Sunday of Advent |
 | 3 | `first-reading` | 2 Samuel 7:1–5, 8b–12, 14a, 16 |
-| 4 | `psalm` | Psalm 89 (Vulgate 88):2–3, 4–5, 27, 29, response 2a |
+| 4 | `psalm` | Psalm 89 (Vulgate 88), strophes 2–3, 4–5, and 27 with 29. Response 2a. |
+| 4a | `gradual-responsory` | Roman Gradual, Vulgate Psalm 144:18 and part of 21, through the blessing of the holy name |
 | 5 | `second-reading` | Romans 16:25–27 |
 | 6 | `acclamation` | Luke 1:38 |
+| 6a | `gradual-alleluia` | Roman Gradual, no biblical verse cited |
 | 7 | `gospel` | Luke 1:26–38 |
+| 7a | `gradual-offertory-gabriel` | Roman Gradual Offertory, Gabriel’s greeting from Luke 1:28 |
+| 7b | `gradual-offertory-elizabeth` | Same Offertory, Elizabeth’s blessing from Luke 1:42 |
 | 8 | `offerings` | Fourth Sunday Prayer over the Offerings |
 | 9 | `preface` | Advent II |
 | 10 | `communion` | Isaiah 7:14 |
+| 10a | `gradual-communion-psalm` | Roman Gradual, Isaiah 7:14 antiphon with Vulgate Psalm 18:2–7 |
 | 11 | `after-communion` | Fourth Sunday Prayer after Communion |
 | 12 | `advent-blessing` | Optional solemn blessing for Advent |
 
-The [ordered inventory and alternatives](../research/context.md) place the permitted sprinkling and chant at Preparation, sung substitutions, Eucharistic Prayer choices and ordinary conclusion in ritual order. None has a recorded parish selection.
+The lettered entries identify fixed appointments if the Sunday chants of the Roman Gradual are used. Its Entrance and Communion antiphons draw on the same Isaiah passages as the Missal. The two Offertory entries are the two speakers in a single chant. The [ordered inventory and alternatives](../research/context.md) place the permitted sprinkling and chant at Preparation, sung substitutions, Eucharistic Prayer choices and ordinary conclusion in ritual order. None has a recorded parish selection.

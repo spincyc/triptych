@@ -39,14 +39,22 @@ contexts:
     label: Nathan promises David a house in Jerusalem
     sources: [bible:douay-rheims:2Kings.7.1, bible:douay-rheims:2Kings.7.2, bible:douay-rheims:2Kings.7.4, bible:douay-rheims:2Kings.7.8, bible:douay-rheims:2Kings.7.11, bible:douay-rheims:2Kings.7.12, bible:douay-rheims:2Kings.7.16]
     basis: David has brought the ark to Jerusalem and is settled in his house when the divine word redirects his proposal to build a temple.
+  - scope: {book: Ps, chapter: 18, first: 2, last: 7}
+    label: The heavens proclaim God’s glory
+    sources: [bible:douay-rheims:Ps.18.1, bible:douay-rheims:Ps.18.2, bible:douay-rheims:Ps.18.5, bible:douay-rheims:Ps.18.6, bible:douay-rheims:Ps.18.7]
+    basis: The heavens speak of the Creator and the sun runs its course. The heading names David and gives no particular occasion.
+  - scope: {book: Ps, chapter: 144, first: 18, last: 21}
+    label: The Lord is near those who call on him in truth
+    sources: [bible:douay-rheims:Ps.144.1, bible:douay-rheims:Ps.144.18, bible:douay-rheims:Ps.144.21]
+    basis: The psalm praises the king, asks all flesh to bless his name and identifies no specific occasion.
   - scope: {book: Ps, chapter: 88, first: 2, last: 29}
     label: The singer recalls God’s oath to David
     sources: [bible:douay-rheims:Ps.88.1, bible:douay-rheims:Ps.88.2, bible:douay-rheims:Ps.88.4, bible:douay-rheims:Ps.88.5, bible:douay-rheims:Ps.88.27, bible:douay-rheims:Ps.88.29, bible:douay-rheims:Ps.88.39, bible:douay-rheims:Ps.88.50]
     basis: The singer repeats the promise to David, including the father-son address and continuing mercy. The title names Ethan. A ruined throne and an appeal for the ancient mercies follow in verses 39–50.
   - scope: {book: Rom, chapter: 16, first: 25, last: 27}
-    label: Paul closes his letter with praise to God
-    sources: [bible:douay-rheims:Rom.16.25, bible:douay-rheims:Rom.16.26, bible:douay-rheims:Rom.16.27]
-    basis: The doxology addresses the God who can strengthen the Romans, and speaks of the disclosure to the nations in the prophetic writings.
+    label: Praise for the mystery now revealed. The doxology’s author and date are uncertain
+    sources: [bible:douay-rheims:Rom.16.25, bible:douay-rheims:Rom.16.26, bible:douay-rheims:Rom.16.27, artifact.united-states-conference-of-catholic-bishops.new-american-bible-revised-edition.2026-12-03-usccb-web.romans-16-d85a963b]
+    basis: The doxology addresses the God who can strengthen the Romans, and speaks of the disclosure to the nations in the prophetic writings. The NABRE note to Romans 16:25–27 reports the prayer after chapters 14, 15 or 16 and its absence in some manuscripts. It leaves Pauline authorship open. Dates of composition refer to the letter.
   - scope: {book: Luke, chapter: 1, first: 26, last: 38}
     label: Gabriel visits Mary at Nazareth
     sources: [bible:douay-rheims:Luke.1.26, bible:douay-rheims:Luke.1.27, bible:douay-rheims:Luke.1.32, bible:douay-rheims:Luke.1.33, bible:douay-rheims:Luke.1.35, bible:douay-rheims:Luke.1.36, bible:douay-rheims:Luke.1.38]
@@ -353,6 +361,11 @@ contexts:
 
 # Places qualify the named date relation; they never supply a date.
 settings:
+  israel.exile.third-captivity:
+    relation: historical-setting
+    label: possible Babylonian setting for the song of God’s covenant with David. Its occasion is unknown
+    sources: [passage.george-leo-haydock.douay-rheims-with-haydock-commentary.2014-loreto-feeney-memorial.psalm-88-ethan-attribution-and-reproach, bible:douay-rheims:Ps.88.1, bible:douay-rheims:Ps.88.4, bible:douay-rheims:Ps.88.5, bible:douay-rheims:Ps.88.39]
+    basis: Haydock reports both a Babylonian captive lamenting the fall of the monarchy and David writing in Ethan’s person. The title names Ethan and gives no occasion. The dates concern the fall of Jerusalem under the first interpretation.
   life-of-christ.visitation:
     relation: narrated-event
     label: hill country of Judah
