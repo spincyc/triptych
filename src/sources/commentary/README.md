@@ -50,6 +50,18 @@ The completion review covers all 73 books and reports unavailable or restricted
 works and remaining verse gaps. The current operational entry is in the
 [project work register](../../../PROJECT-WORK.md#whole-bible-catena-collection-from-3-december-2026).
 
+Use the work queue to resume a book or open a single work. The book table
+counts unique admitted passages touching each book, so a cross-book passage
+can appear in more than one row. The work view reports the evidence for
+each original or English expression and any units still awaiting review.
+
+```sh
+tools/tpt commentary-work-index queue
+tools/tpt commentary-work-index queue --book Gen
+tools/tpt commentary-work-index queue --work work.bede.in-regum-librum-xxx-quaestiones
+tools/tpt index-bible septuagint --coverage
+```
+
 ## Account for held commentary
 
 `tools/tpt commentary-work-index audit` inventories every work, edition,

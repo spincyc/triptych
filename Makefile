@@ -632,6 +632,7 @@ check-septuagint:
 # its checked Scripture edge or a current, explicit applicability disposition.
 check-catena-accounting:
 	@$(PYTHON) tools/tpt commentary-work-index audit
+	@$(PYTHON) tools/tpt commentary-work-index queue --plain > /dev/null
 
 # Adopted proper chronology remains current with the canonical corpus, including
 # older dossiers. This source-only gate neither migrates legacy prose nor prints.

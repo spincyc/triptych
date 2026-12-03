@@ -11,10 +11,32 @@ schema: 1
 fragment_register: src/sources/commentary/fragment-loci.yaml
 harvest_register: src/sources/commentary/book-commentary-audit.yaml
 witnesses:
+  ambrose-patriarchis-schenkl:
+    work_id: work.ambrose.de-patriarchis
+    edition_id: edition.ambrose.de-patriarchis.2014-leipzig-schenkl-csel-32-2
+    artifact_id: artifact.ambrose.de-patriarchis.2014-leipzig-schenkl-csel-32-2.sections-1-59-94b509ae
+    author: Ambrose of Milan
+    title: De patriarchis
+    edition: Karl Schenkl, CSEL 32.2 (1897), pp. 125–160. University of Leipzig digital edition, 2014.
+    language: la
+    url: https://archive.org/details/corpusscriptoru13wiengoog/page/n181/mode/1up
+    rights: The Latin printing is public domain in the US. The Leipzig encoding and its adaptation carry CC BY-SA 4.0.
+    tradition: Interpretation of Jacob’s blessings and their relationship to the blessings of Moses.
+  augustine-inperfectus-image:
+    work_id: work.augustine.de-genesi-ad-litteram-imperfectus-liber
+    edition_id: edition.augustine.de-genesi-ad-litteram-imperfectus-liber.2020-image-revision-4
+    artifact_id: artifact.augustine.de-genesi-ad-litteram-imperfectus-liber.2020-image-revision-4.complete-english-text-a72c9c03
+    author: Augustine of Hippo
+    title: De Genesi ad litteram imperfectus liber
+    edition: Isabella Image’s English translation, revision 4, edited by Roger Pearse, 2020.
+    language: en
+    url: https://roger-pearse.com/weblog/wp-content/uploads/2020/08/Augustine-De_Genesi_Imperfectum_Image-v4.pdf
+    rights: Public-domain release by the translator in the edition’s first footnote.
+    tradition: The early, unfinished literal exposition through Genesis 1:26–27.
   bede-kings-giles-1844:
     work_id: work.bede.in-regum-librum-xxx-quaestiones
     edition_id: edition.bede.in-regum-librum-xxx-quaestiones.1844-giles-volume-8
-    artifact_id: artifact.john-allen-giles.complete-works-of-venerable-bede-volume-8.1844-london.samuel-questions-1-10-and-30-121d682a
+    artifact_id: artifact.john-allen-giles.complete-works-of-venerable-bede-volume-8.1844-london.thirty-questions-complete-latin-04435ed3
     author: Bede the Venerable
     title: In Regum librum XXX quaestiones
     edition: J. A. Giles, ed., The Complete Works of Venerable Bede, vol. VIII (London, 1844), pp. 232–261.
@@ -219,6 +241,16 @@ witnesses:
 books:
   Gen:
     witnesses:
+    - id: augustine-inperfectus-image
+      status: text-inspected
+      locator: Sections 16.61–62, Genesis 1:26–27
+      url: https://roger-pearse.com/weblog/wp-content/uploads/2020/08/Augustine-De_Genesi_Imperfectum_Image-v4.pdf
+      evidence: The later addition compares the plural command with the singular account of what God did.
+    - id: ambrose-patriarchis-schenkl
+      status: text-inspected
+      locator: "Section 16, printed p. 133"
+      url: https://archive.org/details/corpusscriptoru13wiengoog/page/n191/mode/1up
+      evidence: The connection of Judah and Levi in Matthew’s genealogy and the full Judah oracle introduces the conjunction of priestly and royal descent. Hebrews’ declaration of the Lord’s descent from Judah is expressly adduced and explained.
     - id: augustine-zycha-heptateuch
       edition_id: edition.augustine.quaestiones-in-heptateuchum.zycha-csel-28-2-leipzig-2014
       artifact_id: artifact.augustine.quaestiones-in-heptateuchum.zycha-csel-28-2-leipzig-2014.book-1-questions-1-15-913d94f8
@@ -327,6 +359,11 @@ books:
     held_example: passage.augustine.quaestiones-in-heptateuchum.zycha-csel-28-2-leipzig-2014.4.3
   Deut:
     witnesses:
+    - id: ambrose-patriarchis-schenkl
+      status: text-inspected
+      locator: "Section 59, printed p. 160"
+      url: https://archive.org/details/corpusscriptoru13wiengoog/page/n218/mode/1up
+      evidence: Rest between the shoulders is read as good works. Issachar’s shoulder and Paul’s planting supply Ambrose’s closing comparison.
     - id: augustine-zycha-heptateuch
       edition_id: edition.augustine.quaestiones-in-heptateuchum.zycha-csel-28-2-1895
       artifact_id: artifact.augustine.quaestiones-in-heptateuchum.zycha-csel-28-2-1895.deuteronomy-questions-3fa9c200
@@ -480,6 +517,11 @@ books:
     held_example: passage.augustine.de-civitate-dei.dods-1871.17.9
   3Kings:
     witnesses:
+    - id: bede-kings-giles-1844
+      status: text-inspected
+      locator: "Question 11, opening on p. 241, on 3 Kings 6:2 and 2 Paralipomenon 3:4"
+      url: https://archive.org/details/CompleteWorksOfVenerableBedeV08/page/n254/mode/1up
+      evidence: The explanation compares the height of Solomon’s temple with the height of the porch. Two incorrect parenthetical addresses in Giles are preserved in the source text.
     - id: glossa-irht
       status: text-inspected
       locator: Capitulum 1, marginal gloss 14_marg901
@@ -494,6 +536,11 @@ books:
     held_example: passage.alcuin-of-york.interrogationes-et-responsiones-in-genesim.latin-migne-pl-100.177
   4Kings:
     witnesses:
+    - id: bede-kings-giles-1844
+      status: text-inspected
+      locator: "Question 18, opening on p. 249, on 4 Kings 11:6"
+      url: https://archive.org/details/CompleteWorksOfVenerableBedeV08/page/n262/mode/1up
+      evidence: Bede explains the sabbath rotations of the guards protecting Joas and identifies the corresponding groups in Chronicles.
     - id: glossa-irht
       status: text-inspected
       locator: Capitulum 1, marginal gloss 15_marg1219

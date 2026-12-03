@@ -11,23 +11,36 @@ Last reconciled: 2026-12-03.
 
 <!-- promised-deliverable: whole-bible-catena-collection -->
 
-The collection covers all 73 books in canonical order, beginning again at
-Genesis to account for earlier partial acquisitions. At the opening revision
-`f82c8f4ce3`, 2,838 admitted fragments reached 48 books. Those counts measure
-passages and leave whole-work completion open. The book-level survey already
-covers 73 books. The agreed discovery set comprises its registered leads and any eligible works
-identified in a documented search of each book. Record the search date,
-catalogue, terms, and bibliographic limits so later researchers can repeat it.
+The collection covers the 73 books of the Catholic Bible in canonical order.
+Its agreed scope includes registered leads and eligible works found in a
+documented search of each book. Record catalogue, query, date and search
+limits. The opening revision `f82c8f4ce3` had 2,838 distinct fragments in
+48 books. The book and chapter harvests supply leads for the current pass.
 
-Use the [collection procedure](src/sources/commentary/README.md#whole-bible-collection)
-and the [book coverage index](docs/septuagint-index.md). The first new Genesis
-acquisition is Ambrose’s *De patriarchis*. Complete the reader indexing of
-Augustine’s unfinished literal commentary on Genesis alongside its newly
-located Zycha Latin edition. The earlier Samuel acquisition holds
-11 of Bede’s 30 questions. Recover the outstanding nineteen from Giles,
-including the questions on the later books of Kings. The edition and passages
-already on the branch remain the identity authorities. Each coherent local
-commit records the sources, review and outstanding work.
+Use the [collection procedure](src/sources/commentary/README.md#whole-bible-collection),
+[edition and unit reviews](src/sources/inventories/catena-whole-work-reviews-v1.toml)
+and [book coverage table](docs/septuagint-index.md). Run
+`tools/tpt commentary-work-index queue --book Gen` for the Genesis queue.
+The work-specific view reports complete source holdings, verified sections,
+areas awaiting collation and translation findings independently.
+
+| Work | Edition reviewed | Evidence and next action |
+| --- | --- | --- |
+| Bede, *Thirty Questions on Kings* | Giles, 1844, pp. 232–261 | Complete Latin letter and all 30 questions through *Amen*. The questions carry 72 discrete Scripture ranges. The English translation has its own recorded acquisition limit. |
+| Ambrose, *De patriarchis* | Schenkl, CSEL 32.2, pp. 125–160, via the Leipzig edition | All 59 sections in 12 chapters checked against the printing. Their 170 ranges reach 22 books. McHugh’s English has an identified reuse limit. |
+| Augustine, *De Genesi ad litteram imperfectus liber* | Isabella Image, revision 4, 2020 | All 63 printed section labels accounted for, including four prefatory units. The remaining 59 labels map to 46 reader passages. |
+| Augustine, same work in Latin | Zycha, CSEL 28.1, pp. 457–503, and Leipzig TEI | Complete Latin acquired. Collate the 16 native chapters against the Harvard copy. The English labels differ from Zycha’s divisions. |
+
+This intake adds 110 distinct fragments, taking source-level coverage to
+2,948 across 52 books. Continue the Genesis catalogue search, verify Ambrose’s
+separate *De Ioseph*, and use the three-constituent CSEL 28.1 volume for
+Augustine’s other Genesis and Heptateuch works. The complete Leipzig witness
+of his *Locutiones* has 735 numbered entries across seven books (213, 160, 62,
+127, 78, 31 and 64). Its 434,770-byte XML has SHA-256
+`0aedd2c35c2d3ef2817ff813b4c9dc913e397ad4fa1f754bac6aa85940a54e5b`.
+Start the Genesis unit review against the shared 1894 scan.
+[Perseus edition record](https://catalog.perseus.org/catalog/urn%3Acts%3AlatinLit%3Astoa0040.stoa070.opp-lat1).
+Verify accumulated changes in both readers before recording a reader release.
 
 ## Joshua through 2 Samuel, 3 December 2026
 

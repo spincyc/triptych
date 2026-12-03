@@ -78,6 +78,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 
 import _calendars
 import _catena
+import _catena_queue
 import _catena_scope
 import _containment
 import _coverage
@@ -101,6 +102,21 @@ from _tooling import (
 
 # Captured transcripts, never composed; see scripts/_tooling.py.
 EXAMPLES = {
+    "queue": (
+        Example(
+            "tools/commentary-work-index queue --work work.bede.in-regum-librum-xxx-quaestiones --book 1Kings",
+            (
+                "Books 1  |  acquisition entries 1  |  registered works 1  |  whole expressions 1",
+                "original-verified-english-gap  Bede the Venerable — In Regum librum XXX quaestiones  [work.bede.in-regum-librum-xxx-quaestiones]",
+                "... 3 more lines",
+            ),
+        ),
+        Example(
+            "tools/commentary-work-index queue --book Invalid",
+            ("commentary-work-index: unknown canonical book token Invalid",),
+        ),
+    ),
+
     "audit": (
         Example(
             "tools/commentary-work-index audit",
@@ -2279,6 +2295,11 @@ def main(argv: list[str] | None = None) -> int:
     examples_live_on_the_verbs(parser, "commentary-work-index")
     sub = parser.add_subparsers(dest="command", required=True)
 
+    queue = with_examples(sub.add_parser(
+        "queue", help="Resume whole-work acquisition and native unit review by book or work.",
+        parents=[shared]), EXAMPLES["queue"])
+    queue.add_argument("--book", help="canonical book token, such as Gen or John")
+    queue.add_argument("--work", help="registered work id or unresolved lead key from this report")
     audit = with_examples(sub.add_parser("audit", help="Account for every held source manifest and passage without inventing Scripture links.", parents=[shared]), EXAMPLES["audit"])
     audit.add_argument("--root", type=Path, default=_catena.ROOT, help="repository root")
     audit.add_argument("--output", type=Path, help="write the complete reproducible JSON report")
@@ -2439,6 +2460,8 @@ def main(argv: list[str] | None = None) -> int:
     )
 
     def dispatch(arguments: argparse.Namespace):
+        if arguments.command == "queue":
+            return _catena_queue.report(book=arguments.book, work=arguments.work)
         if arguments.command == "audit":
             import json
             import _catena_audit
@@ -2472,12 +2495,17 @@ def main(argv: list[str] | None = None) -> int:
         if not isinstance(payload, dict):
             print("commentary-work-index error: invalid payload", file=sys.stderr)
             return 70
-        _render_payload(payload, _select_output_format(arguments))
+        output = _select_output_format(arguments)
+        if arguments.command == "queue" and output in (None, "text"):
+            _catena_queue.render(payload, focused=bool(arguments.book or arguments.work))
+        else:
+            _render_payload(payload, output)
         return 0 if payload.get("status") == "ok" else 1
 
     return run_verb_cli(
         parser=parser,
         handlers={
+            "queue": dispatch,
             "audit": dispatch,
             "discover": dispatch,
             "build-corpus": dispatch,

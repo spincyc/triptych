@@ -1,0 +1,106 @@
+"""Acquisition identity is distinct from a holding, and a receipt from a fragment."""
+import hashlib
+import sys
+import tempfile
+import unittest
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "scripts"))
+import _catena_queue as queue
+
+
+class TestQueueIdentities(unittest.TestCase):
+    def test_reviewed_alias_is_author_scoped(self):
+        aliases = {"review": {"same_authors": [{"author": "A", "also": "A senior"}],
+                              "ambiguous_titles": [{"author": "A", "title": "Sermons", "reason": "Two collections."}],
+                              "canonical_work_ids": [{"author": "A", "work": "Psalms", "work_id": "work.a.ps"}]},
+                   "groups": [{"author": "A", "work": "Psalms", "titles": ["Psalms", "On Psalms"]}]}
+        names = queue.Names(aliases)
+        self.assertEqual(names.resolve("A senior", "On Psalms")[0], "work.a.ps")
+        self.assertTrue(names.resolve("B", "Psalms")[0].startswith("lead:"))
+        self.assertTrue(names.resolve("A", "Sermons")[0].startswith("lead:"))
+        with self.assertRaisesRegex(ValueError, "Conflicting"):
+            names.identify("A", "On Psalms", "work.a.second")
+
+
+class TestExpression(unittest.TestCase):
+    def setUp(self):
+        scratch = tempfile.TemporaryDirectory()
+        self.addCleanup(scratch.cleanup)
+        self.root = Path(scratch.name)
+        self.body = self.root / "full.txt"
+        self.body.write_text("Introduction. Full first question.")
+        sha = hashlib.sha256(self.body.read_bytes()).hexdigest()
+        (self.root / "artifact.toml").write_text(
+            f'edition_id="edition.a"\nstorage="tracked"\nsha256="{sha}"\npath="full.txt"\n')
+        self.library = {"editions": {"edition.a": {"work_id": "work.a", "language": "en", "path": "edition.toml"}},
+                        "artifacts": {"artifact.a": {"path": "artifact.toml"}}, "segments": {}}
+        (self.root / "passages").mkdir()
+        self.passage, self.preface = "passage.a.question", "passage.a.intro"
+        self.edge = {self.passage: {"work_id": "work.a", "extent": {"token": "Gen", "first_verse": 1}}}
+        self.sha = {}
+        for pid, unit in [(self.passage, "1"), (self.preface, "preface")]:
+            path = self.root / "passages" / (unit + ".toml")
+            path.write_text(f'id="{pid}"\nedition_id="edition.a"\nlocus="{unit}"\n'
+                            'states=["inspected","verified"]\ntext="Retained words."\n')
+            self.sha[pid] = hashlib.sha256(path.read_bytes()).hexdigest()
+        self.non = {self.preface: {"passage_id": self.preface, "passage_sha256": self.sha[self.preface],
+                                    "disposition": "no-scripture-commentary", "basis": "The author introduces the questions."}}
+        self.row = {"work_id": "work.a", "edition_id": "edition.a", "artifact_id": "artifact.a", "sha256": sha,
+                    "basis": "From the letter through the end of question 1.", "role": "english-translation",
+                    "units": ["preface", "1"], "unit_basis": "Complete source order."}
+
+    def evaluate(self):
+        return queue.expression_progress(self.root, self.row, self.library, self.edge, self.non)
+
+    def sign(self):
+        units = self.row["reviewed"] = ["preface", "1"]
+        by_unit = {"1": [(self.passage, self.sha[self.passage])], "preface": [(self.preface, self.sha[self.preface])]}
+        self.row["review_sha256"] = queue.review_digest(units, by_unit, {**self.edge, **self.non}, self.row["sha256"])
+
+    def test_whole_source_and_published_fragments_do_not_close_unit_review(self):
+        result = self.evaluate()
+        self.assertEqual(result["pending"], ["preface", "1"])
+        self.assertEqual(result["admitted"], {"1": [self.passage]})
+        self.assertEqual(result["non_exegetical"], {"preface": [self.preface]})
+        self.assertEqual(result["state"], "whole-source-acquired")
+        self.sign()
+        self.assertEqual(self.evaluate()["state"], "all-units-and-edges-verified")
+        self.edge[self.passage]["extent"]["first_verse"] = 2
+        with self.assertRaisesRegex(ValueError, "stale unit review"):
+            self.evaluate()
+
+    def test_signed_units_cannot_hide_a_registered_unreviewed_text(self):
+        self.sign()
+        (self.root / "passages" / "uncounted.toml").write_text(
+            'id="passage.a.uncounted"\nedition_id="edition.a"\nlocus="2"\nstates=["inspected"]\ntext="Another question."\n')
+        with self.assertRaisesRegex(ValueError, "omits edition passage"):
+            self.evaluate()
+
+    def test_gap_stays_open_and_can_be_resumed(self):
+        self.row["gaps"] = {"preface": "Awaiting independent reading."}
+        self.assertEqual(self.evaluate()["gaps"], self.row["gaps"])
+        self.sign()
+        with self.assertRaisesRegex(ValueError, "invalid unit roster"):
+            self.evaluate()
+
+    def test_stale_or_foreign_bytes_and_binding_fail_closed(self):
+        self.non[self.preface]["passage_sha256"] = "0" * 64
+        with self.assertRaisesRegex(ValueError, "stale"):
+            self.evaluate()
+        self.non = {}
+        self.row["bindings"] = {"preface": [self.preface]}
+        with self.assertRaisesRegex(ValueError, "without reviewed text"):
+            self.evaluate()
+        self.body.write_text("New printing.")
+        with self.assertRaisesRegex(ValueError, "bytes differ"):
+            self.evaluate()
+
+    def test_original_and_english_receipts_are_independent(self):
+        self.row["role"] = "original"
+        with self.assertRaisesRegex(ValueError, "role disagrees"):
+            self.evaluate()
+        self.row["role"] = "english-translation"
+        self.library["editions"]["edition.a"]["work_id"] = "work.another"
+        with self.assertRaisesRegex(ValueError, "unknown or foreign"):
+            self.evaluate()

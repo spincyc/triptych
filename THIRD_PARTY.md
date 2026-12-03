@@ -1655,6 +1655,18 @@ Both translations remain excluded from Triptych’s CC BY 4.0 grant. Exact
 source URLs, hashes, translation credits, extent and inspection bounds reside
 in the adjacent source-library manifests and acquisition record.
 
+Ambrose of Milan’s *De patriarchis* follows Karl Schenkl’s edition in CSEL 32.2 (1897). Jouve supplied the OCR, correction and encoding for the University of Leipzig’s 2014 digital edition. Triptych retains its complete TEI and shares its adaptation of the 59 numbered sections under CC BY-SA 4.0. The adaptation omits the critical apparatus, normalizes layout and corrects readings and section divisions against the printed pages. [Digital edition and full credits](https://github.com/OpenGreekAndLatin/csel-dev/blob/2813e3a52b4206df0324299e5110e5bd0d95cee4/data/stoa0022/stoa019/stoa0022.stoa019.opp-lat1.xml) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · [Schenkl’s printing](https://archive.org/details/corpusscriptoru13wiengoog/page/n181/mode/1up)
+
+Joseph Zycha’s CSEL 28.1 (1894) prints Augustine’s unfinished book on
+pp. 457–503. The tracked Leipzig TEI (2014) credits Jouve with OCR,
+correction and encoding. The distributed XML retains all project credits.
+The XML and adaptations of that encoding carry CC BY-SA 4.0. The
+Harvard facsimile contains the public-domain printing, including the distinct
+twelve-book Genesis commentary and the seven books on idioms of the Heptateuch.
+[Leipzig TEI](https://raw.githubusercontent.com/OpenGreekAndLatin/csel-dev/2813e3a52b4206df0324299e5110e5bd0d95cee4/data/stoa0040/stoa042/stoa0040.stoa042.opp-lat1.xml) ·
+[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) ·
+[Harvard scan](https://archive.org/details/corpusscriptoru10wiengoog/page/n483/mode/1up)
+
 Origen, *Homiliae in Ezechielem*: the complete fourteen English homilies by
 Mischa Hooker, edited by Roger Pearse (Chieftain Publishing, 2014), are retained
 from the publisher’s PDF released on 24 July 2018. © Roger Pearse 2014.
