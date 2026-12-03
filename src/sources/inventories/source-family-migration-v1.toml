@@ -1,14 +1,14 @@
 migration_ledger_schema = 1
 record_type = "reviewed-source-family-migration-ledger"
-audited_on = "2026-12-02"
+audited_on = "2026-12-03"
 inventory_path = "src/sources/inventories/publications-v1.toml"
-inventory_snapshot = "sha256:89dc1f49efd0952ffb16544200304491d57f020f50dcdee1207a35b842b19edb"
+inventory_snapshot = "sha256:9eeda7d63ad05a5e00cd0de2ea2b3f6fe6f3333601773c039fded13b19c9f995"
 classification_review_path = "src/sources/inventories/classification-review-v1.toml"
-classification_snapshot = "sha256:6dae99e0c80710a6f685926128c3531d4b3e72e3ac552ab72a97c68d3a300f8c"
-canonical_catalog_snapshot = "sha256:e47fc5f9bd9348107de94043655fe03b3f30bebc6ec7aad7f3359ce94b532b95"
+classification_snapshot = "sha256:bb4c52288e15821972c3a4cd2357163441a5766e7bed44d3b26129e8ad8dc5db"
+canonical_catalog_snapshot = "sha256:1f83e33c6f3f0b26794c62dd1c66001626912edf9a70c8fa4fe862c49b930dfb"
 coverage_granularity = "owner-record-family"
 atomic_citation_coverage = false
-snapshot = "sha256:e80bc6c6ea7c50a7c20cc148f477c14bad376ea81c597077886b091927a53158"
+snapshot = "sha256:d160fbdc9af8930c51de74296e9d6c7b9943b90079949743c9bd3ec4cb07607b"
 families = []
 
 [[review_units]]
@@ -113,7 +113,7 @@ review_state = "pending"
 
 [[review_units]]
 owner_id = "articles/scripture/the-linen-cloths-at-the-empty-tomb"
-surface_snapshot = "sha256:2c40bc2548f998025a27ef1030e447b957956cb4cab84bbd22c3104555acd281"
+surface_snapshot = "sha256:374b862a0bd08868d2637b0b8f6cf2442f7d1b764158d5d312aa0c4546332dc4"
 review_state = "pending"
 
 [[review_units]]
@@ -528,17 +528,17 @@ review_state = "pending"
 
 [[review_units]]
 owner_id = "liturgy/roman-rite/1962/propers/temporal/66-resumed-fifth-after-epiphany"
-surface_snapshot = "sha256:be59f37bdd8768c467c0c8a13ced1a329772d7a3416f45fddcdf03e179901a6c"
+surface_snapshot = "sha256:d393bd14bc454e87fe91eeecc42f85b0b4474bd257e8317a75ec8691db7202e9"
 review_state = "pending"
 
 [[review_units]]
 owner_id = "liturgy/roman-rite/1962/propers/temporal/67-resumed-sixth-after-epiphany"
-surface_snapshot = "sha256:392aa87f957d6cb8a8b52f565ba1870a9d45c7259cccf5081a7e540fdaf09533"
+surface_snapshot = "sha256:d1f9629ad244c9207e3b52e8d82021678404c584ed754458e052bd62fed41e68"
 review_state = "pending"
 
 [[review_units]]
 owner_id = "liturgy/roman-rite/1962/propers/temporal/68-twenty-fourth-and-last-after-pentecost"
-surface_snapshot = "sha256:3a122882245aa96e4b7139a06f67453609f353a278ed734359eaa35d2708398d"
+surface_snapshot = "sha256:534073035ba01c3d588e3ccb879f5bb18c45f02c54e5f88ce84fe3e9d4462fde"
 review_state = "pending"
 
 [[review_units]]
@@ -648,12 +648,17 @@ review_state = "pending"
 
 [[review_units]]
 owner_id = "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s01-first-sunday-of-advent-year-b"
-surface_snapshot = "sha256:5e4cf3469dbb21fba1a35aae83b5e661f161137a7a22e1a36c39ad72ad6f00ab"
+surface_snapshot = "sha256:c37c8a3728ccb2013e40eee391032bc59581a4904ac94cf79011387f1872e284"
 review_state = "pending"
 
 [[review_units]]
 owner_id = "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b"
-surface_snapshot = "sha256:e7262989f10a03d009955f91f96704eecf20782bdf2c6cf815b9ed552f24448f"
+surface_snapshot = "sha256:2ab3816d920368b37b93a30889826d616aa68e98a78571cbea7a417bcd1939fe"
+review_state = "pending"
+
+[[review_units]]
+owner_id = "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b"
+surface_snapshot = "sha256:85df0630efb32d70ae2543048243a355c4232736f2d85cd0ba7b9cb6dddb3aa6"
 review_state = "pending"
 
 [[review_units]]
@@ -733,7 +738,7 @@ review_state = "pending"
 
 [[review_units]]
 owner_id = "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s55-twenty-ninth-sunday-in-ordinary-time-year-a"
-surface_snapshot = "sha256:93c9932c3bdd442d0f8d2aaad61e1ab7e72523af3f7beb7c9dccb1a69c685db0"
+surface_snapshot = "sha256:b4e7a235dff07c1ea1bd55501a5a1326cdd86f86c39c66d69becced5575d6c11"
 review_state = "pending"
 
 [[review_units]]
@@ -798,7 +803,7 @@ review_state = "pending"
 
 [[review_units]]
 owner_id = "owner.liturgy.roman-rite.postconciliar.roman-missal-third-edition-en-us-2011-propers"
-surface_snapshot = "sha256:8ed32f56acb5d9372b1d4ee5b7e4083abc2449682e526bdc43873fe4fd9b4951"
+surface_snapshot = "sha256:dc43409a4d8d773c221b77fe7238bd090645379106d1d4517fc5a83914e44c3f"
 review_state = "pending"
 
 [[review_units]]

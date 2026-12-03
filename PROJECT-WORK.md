@@ -5,7 +5,469 @@ This is Triptych's provider-neutral operational memory. Read it together with
 handoff, and before reporting completion. “Published,” “built,” “committed,”
 “pushed,” “review copy,” and “complete” are different states.
 
-Last reconciled: 2026-12-01.
+Last reconciled: 2026-12-03.
+
+## Claude 1962 Third Sunday of Advent, 2026-12-13
+
+<!-- promised-deliverable: claude-1962-03-advent-2026-12-13 -->
+
+**Accepted and archived; publication to `main` pending.** On 2026-12-03 the
+maintainer asked for the Claude 1962 proper-study documents for the Third
+Sunday of Advent, with publication to `main` on completion.
+
+Sunday, 13 December 2026 is the Third Sunday of Advent, permanent identity
+`03`, `liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent`.
+St Lucy's feast falls on the same date and is not commemorated (Rubricae
+generales 15, 95, 111 a). The production plan records the one-provider
+authorization. This is an independent Claude production; the published GPT and
+Gemini leaves for the same identity were closed to every stage.
+
+Run `8c9751d023c6a0bb` (`proper-study` v20) was seeded at the authorization commit
+`f5339c9335`. It reached ACCEPTED with 37 packets, 37 results and 25
+interventions, with no escalations. It went through five cycles, all content
+defects found by cold reviews:
+- research once: a misread quotation in Augustine, an interpretation its own witness contradicted, Anthony of Padua missing from a comparison, and Aquinas rows deferred without need;
+- the study twice: Fathers and appointed texts credited with the study's own inferences, John as the voice never explained, a difficulty left unanswered and English composed for two prayers, then one more credited claim;
+- the concise study once: a comparison that misled on which interpretation answers what;
+- the homily once: what the Lord's nearness is, and unclear pronouns.
+
+The web review passed on its first try.
+
+| Commit | What it holds |
+| --- | --- |
+| `d83fd90d8d` | source registrations and the chronology event for the Gospel |
+| `c317b7ac91` | the leaf; edition stamp `2026-12-03T17:51:36Z` |
+| `3ad4414aca` | the web receipt |
+| `2270706b1a` | installation: the Third Sunday row's Claude cell, three release records, products re-recorded, 120 binding paths refreshed |
+
+Advisories stand. SYN-002 (the study's scope appendix omits the Immaculate
+Conception exception), HOM-008, STU-023, STU-027 and WEB-001 are worth a first
+revision. The chronology event also adds a generated date row to the GPT and
+Gemini readers of this Sunday; their sources are unchanged. The run is archived
+in the leaf; the driver's account, with the defects left for other owners, is
+[CYCLES.md](workflows/reviews/claude-1962-03-production-2026-12-03/CYCLES.md).
+
+## GPT U.S. Third Sunday of Advent, Year B, 13 December 2026
+
+<!-- promised-deliverable: gpt-pc-s03-b-2026-12-13 -->
+
+The U.S. calendar appoints Lectionary no. 8 for the Third Sunday of Advent,
+Year B, on 13 December 2026. The study follows John the Baptist’s witness
+at the Jordan and Isaiah’s image of being clothed in salvation through
+the prayers, readings and chants of the Mass. Its research registered
+111 source deliveries and admitted 64 distinct commentary passages.
+[Research scope](src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b/research/scope.md)
+
+Run `31147b2117c42595` reached **ACCEPTED** after independent reviews of the
+research, full study, concise guide, homily and full web reader. The archive
+reproduced byte for byte with 60 packets, 60 results and
+2 recorded interventions. [Production record](workflows/reviews/gpt-pc-s03-b-advent-2026-12-13/CYCLES.md)
+and [archive verification](workflows/reviews/gpt-pc-s03-b-advent-2026-12-13/ARCHIVE-VERIFICATION.json)
+
+Native print compilation verified the 25-page full study, 11-page concise
+guide and three-page homily. The homily has 1,070 spoken words, an estimated
+10 minutes 42 seconds at 100 words per minute.
+[Print receipts](workflows/reviews/gpt-pc-s03-b-advent-2026-12-13/NATIVE-PRINT/summary.json)
+
+GitHub Pages deployed revision `7348380255`. All three links in the live
+Novus Ordo catalog opened the expected readers. Their HTML matched the
+verified local build byte for byte. [Pages deployment](https://github.com/spincyc/triptych/actions/runs/47051566973) and
+[Novus Ordo catalog](https://mystago.gy/library/novus-ordo-liturgy.html)
+
+## Septuagint source and commentary indexes, 1 December 2026
+
+<!-- promised-deliverable: septuagint-source-cross-index-2026-12-01 -->
+
+**Pushed to main and verified live.** The [Pages deployment](https://github.com/spincyc/triptych/actions/runs/46998877645) published revision `bf4f5fff6b`. The [book index](docs/septuagint-index.md)
+covers 57 Swete Greek texts and
+53 Brenton English books. All 30,094 Greek rows and 42 Enoch page notes can
+be reproduced from the 57 retained First1KGreek TEI files. The earlier
+Swete Ecclesiastes survives in the project's history. The identifiers preserve
+both Daniels and both forms of Susanna and Bel. The crosswalk identifies all
+46 Catholic Old Testament books and connects 414 distinct Clementine verses
+to 461 native Greek and 395 Brenton English addresses. Its 200 chapter
+correspondences identify larger units. Unreviewed verses remain searchable
+in their own edition.
+
+The commentary register supplies 84 references across the 46 canonical
+books and 16 references for Greek works or constituents. It distinguishes
+historical exegesis, evidence of reception, and modern scholarship.
+Rabanus’s complete first lemma on Esther 1:1–2 and Augustine’s exposition
+on Obadiah 1:17 and 1:21 are now in the Catena. Augustine also invokes
+Colossians 1:13. The 1 December workspace held 2,252 fragments, with 19 Old Testament
+books and 13 New Testament books represented. The indexed count for every
+book includes every reviewed extent and deduplicates each passage ID.
+
+The full source gate and all 15 Septuagint-specific regression tests passed.
+Two independent browser builds agreed across 31,657 files in 13 products.
+All 2,904 Catena reader files matched the release hashes and sizes. The two
+new bodies matched their original source segments and appeared only at their
+reviewed verses. The final corpus and reader checks passed across 89,469
+files and 61,643 source records. The final release check found zero stale
+bindings.
+
+On 2 December the Catena and Septuagint changes were rebased onto the main
+revision `8a32387e26`. The [book index](docs/septuagint-index.md) now counts
+2,270 distinct fragments across 32 biblical books. Gregory’s Advent III
+lesson VII was present on both branches. Its published source records and
+research bindings retain their original bytes. The Scripture record adds
+the separately checked evidence for the translation. The integrated source and reader checks passed across
+90,109 files and 61,791 source records. The two browser builds agreed across
+31,739 files in 13 products. The live Catena index and its Esther, Obadiah
+and John chapter files matched the release hashes. The book index in the
+public repository matched the committed Markdown.
+
+## Catena sourcing, cross-references and reader navigation, 30 November 2026
+
+<!-- promised-deliverable: catena-held-loci-and-navigation-2026-11-30 -->
+
+**Published with the Septuagint index on 2 December.** The review accounted for all eleven passages held for multiple
+biblical loci and repaired four clipped source boundaries. The chain grew from
+2,210 to 2,250 fragments, covering 3,307 verses in 164 chapters across 30 books.
+The 40 additions include complete sections of
+Irenaeus and Justin, Latin and English witnesses to Leo, and commentaries on
+the empty tomb by Ambrose, Cyril and Theophylact. The edition records identify
+the inspected or collated witness and each translation's documented credit.
+Three held texts still need evidence. Alcuin's question 35 cites wording
+common to five verses. Two extracts from the Oxford *Catena Aurea* on John
+lack an identified translator. Both parts of the 1845 John volume carry a
+collective advertisement, and its 1874 reprint also leaves the translator
+unnamed. The three individual acknowledgments in the other Gospel volumes
+identify translators of Matthew, Mark and Luke.
+[Oxford John, part I](https://archive.org/details/catenaaureacomme04thomuoft)
+and [part II](https://archive.org/details/p2catenaaureacomme04thom).
+Newman's letter to Anne Mozley, 28 April 1878, records his uncertainty about
+the John translator. He recalled that George Hay Forbes translated some of
+the work, without assigning him either excerpt.
+[*Letters and Diaries*, XXVIII, pp. 352–353](https://doi.org/10.1093/oseo/instance.00157353).
+
+The web and Lectern readers can select discontiguous ranges while retaining
+one fragment identity. Across the 40 additions, all 69 chapter memberships
+and 2,335 tested verse selections matched the reviewed bounds, including 2,166
+selections in gaps or other books. The 40 generated bodies matched the source
+passages, and the 17 underlying artifact digests matched their bytes.
+The web reader preserves the selected verse when
+opening commentary, supports direct Psalm verse links and keeps the finder
+usable at 320 CSS pixels. Chromium exercised focus, history, copying verse
+links and details expansion. Three shared navigation links measure 29–34 CSS
+pixels high under the project's existing 44-pixel enhanced-target advisory.
+The full source gate and all 413 production UI tests passed. Independent
+browser builds agreed across 31,650 files in 13 products. The public index,
+the generated files and the release descriptor agreed for all 40 new bodies,
+54 affected chapter files and the Psalms Scripture map. Chromium and Lectern
+displayed the complete credited Augustine and Justin passages from those
+release-verified bytes. The independent corpus-index check passed across
+89,230 files and 61,524 source records. The Catena checks confirmed all 2,900
+structure files and 5,548 paragraph files were current. The release-binding
+check reported zero stale bindings.
+
+## Claude Commerce and Immaculate Conception follow-ups, 2026-12-03
+
+<!-- promised-deliverable: claude-commerce-ic-followups-2026-12-03 -->
+
+**Complete: pushed to `main`, deployed and verified live.** On 2026-12-03 the
+maintainer asked Claude to do every item left open when the Commerce and
+Immaculate Conception publications (next section) were pushed:
+- the F03 revisions CYCLES.md puts first;
+- the monograph's unregistered witnesses;
+- the lanes' tooling notes;
+- removing the lane worktrees.
+
+Each item was done in its own lane by fresh workers. Every reader-facing
+change had a separate independent review.
+
+F03 correction (merged in `574041f750`):
+- **Scope.** The eight advisories CYCLES.md lists first, in every edition
+  where each occurs: HOM-008, SYN-008, STU-019, STU-016, WEB-001 with
+  STU-008, STU-018, SYN-006 and RES-017. Two further quotation slips were
+  added: the Advent Collect's omitted *tibi* is now marked, and the Vulgate's
+  *filia* is unaccented.
+- **Rule.** The appointed texts follow the 1962 page, so *fieret*, *filiis*
+  and *filii* are printed bare, as the fi ligature prints them. The rule is
+  stated in dated notes in the sealed `propers/verified.md`. Sealed records
+  are superseded by dated notes and are never rewritten in place.
+- **First review.** The first independent review required changes:
+  - COR-001, blocking: the record had misread the page's *ǽthera* as bare;
+  - COR-002: three older Latin forms were not the page's;
+  - COR-003 to COR-006: four revise findings.
+
+  All were repaired (`dedea3739a`).
+- **Second review.** A second independent review passed. Its one revise
+  finding, COR2-001, was remediated (`c077b9122e`).
+- **Reader inspection.** A fresh inspection of the study reader passed. Its
+  advisory, the Vulgate's *quasi sponsum decoratum corona* printed with the
+  Missal's accents, was fixed (`b46c4a47f1`) and confirmed. It is recorded in
+  `web-edition.toml` (`35e2240125`, conversion `e6ef32b0...`).
+- **Result.** Page counts are unchanged: study 29, concise study 12, homily 4.
+  The leaf's `research/production-review.md`, section "Post-publication
+  correction, 2026-12-03", holds the whole record.
+- **After the main merge.** The study reader differs from the inspected bytes
+  in two places, neither from this correction. Two generated Scriptural Date
+  rows for Is 61:10 now come from main's shared chronology, from a passage
+  claim the GPT Advent III production added. The revision stamp is now the
+  merge's, 2026-12-03T13:31:11Z.
+
+The monograph's witnesses (merged in `001b50597d`):
+- **Registered (`1503e740b0`).** Five volumes, each a remote public-domain
+  facsimile hashed whole, with a containment entry:
+  - Patrologia Graeca 96 (Paris: Garnier, 1891);
+  - Patrologia Graeca 97 and 100 (Paris, 1865);
+  - Rhalles-Potles, *Syntagma*, vol. 1 (Athens, 1852);
+  - Mazzocchi's *Kalendarium* commentary, vol. 3 (Naples, 1755). Its entry
+    is `partial`.
+
+  PL 159, *Liturgica Historica* and the 1851 Baltimore *Concilia* also have
+  containment entries now.
+- **Bound (`c15926e937`).** The monograph has five bindings to the new
+  records, and its audit has dated notes.
+- **Not obtained.** Thurston and Slater's 1904 Eadmer is still missing. The
+  Internet Archive, Google Books, HathiTrust, Gallica, MDZ and Dayton
+  eCommons were tried. None offered a copy without a challenge or login, and
+  none was circumvented.
+- **Correction (`d8da011883`).** Registration exposed three reader-facing
+  defects in the monograph, now corrected:
+  - Combefis's *siquidem* is "since": he takes the canon as Andrew's;
+  - the Patrologia Graeca dates are those of the printings read;
+  - Mazzocchi's vol. 3 is 1755.
+
+  An independent review passed. Its one revise finding, PCR-001, concerned
+  the records only and was remediated (`7ba418e188`). The print edition is
+  still 24 pages.
+
+Tooling notes (merged in `1c752fa9df`), six commits, each with a test that
+fails on the old code:
+- `document-types` accepts a leaf by path, or uses the current leaf;
+- `document-schema` accepts `--leaf`;
+- `source-library` names the `locus_pattern` when a binding or passage locus
+  fails it;
+- `guidance/web-editions.md` says that an eligible web-edition record
+  carries no `basis` or `rationale`;
+- `native-print-compile prepare` names a missing release record or
+  web-edition record.
+
+Integration and publication:
+- **Main merge (`2b1a182f55`).** `origin/main` had gained 55 commits. They
+  merged without conflict, and the derived records and `src/index/` were
+  exactly main's.
+- **Refreshes:**
+  - the inventory and family ledger (`9f1772f2bd`);
+  - browser products, 13 products and 31,872 files (`cffe1a2e72`);
+  - release bindings, 37 changes (`96d63a3ff1`). The 35 stale bindings were
+    traced first, and all are paths this branch changes: 20 recorded paths
+    and the 15 new witness records.
+  - a full rebuild of the indexes (`6afba8681a`).
+- **Checks on `6afba8681a`.** All passed:
+  - the corpus-index check;
+  - native print of the five editions (90 pages);
+  - `make check-deployment-sources`;
+  - `make public-site`;
+  - `make check-release-bindings` (0 stale);
+  - `public-alpha verify --deployment-target github-pages`;
+  - `tools/tpt check-promised-deliverables`.
+- **Push.** `6afba8681a` reached `main` as a fast-forward from `87116a1309`
+  (27 commits). Pages run
+  [47128837254](https://github.com/spincyc/triptych/actions/runs/47128837254)
+  passed every job, and hygiene run 47128837278 passed.
+- **Live checks against the local build:**
+  - Byte-identical (23 files):
+    - the web readers and print pages of all five editions;
+    - the five witnesses' source pages and three source-catalogue pages;
+    - the faith, mariology and Traditional Latin Mass library pages;
+    - `corpus.json` and `contributions.json`.
+  - `PUBLICATION-MANIFEST.json` parses to identical JSON; only its key
+    order differs.
+  - `SHA256SUMS` differs only for the manifest and for the same three
+    ark-of-the-covenant figures as at the previous push.
+- **Lanes.** The Commerce and monograph lanes, and this round's three lanes,
+  were removed after merging.
+
+Left for owners:
+- **F03:**
+  - rewriting the Jerome *Ep.* 54.3 disposition row so the tools read its
+    superseding note;
+  - three apparatus mentions without the page's accents (*Conceptione
+    immaculata* twice, *possedit*), which the review did not grade;
+  - the chronology generator printing "’David, King,’" with its quotation
+    mark at the start.
+- **Monograph:**
+  - Mazzocchi's containment entry, still `partial`;
+  - a Mazzocchi author-standing row;
+  - Thurston and Slater.
+- **Shared library:** the owner table in CYCLES.md is unchanged.
+
+## Claude *That Great and Terrible Commerce* and Feast of the Immaculate Conception, 2026-11-30
+
+<!-- promised-deliverable: claude-commerce-and-immaculate-conception-2026-11-30 -->
+
+**Complete: pushed to `main`, deployed and verified live.** On 2026-11-30 the
+maintainer asked Claude for a full treatment of *That Great and Terrible
+Commerce* and for a document on the coming feast of the Immaculate Conception
+(Tuesday, 8 December 2026), with subagents permitted, and chose both the 1962
+proper study and a Marian monograph for the feast. Three independent Claude
+publications follow. None is a companion to or a derivative of the Gemini
+leaves with the same subjects, which every worker brief closes, or of the
+ChatGPT articles *That Great and Terrible Commerce* and *The Immaculate
+Conception in Advent*, which reached `main` during the work:
+
+1. `articles/faith/that-great-and-terrible-commerce`: a faith article on the
+   sacred exchange (*admirabile commercium*) under the articles profile.
+2. `theology/mariology/immaculate-conception`: a monograph on the dogma,
+   history, liturgy and devotion of the feast under the mariology profile.
+   It must not restate the Immaculate Conception chapter of the Claude
+   *Four Marian Dogmas* reference.
+3. `liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception`: the
+   1962 three-document proper study through `proper-study` v20, authorized in
+   the production plan for Claude alone.
+
+The article and the monograph were each drafted in a separate worktree lane
+and went through four blind cold reviews, each followed by a remediation. The
+fourth review passed both. Each leaf's `research/cold-review.md` holds the
+four reviews and their remediations; `research/source-audit.md` holds the
+witnesses.
+
+| Review | Commerce | Monograph |
+| --- | --- | --- |
+| 1 | 3 blocking, 23 revise | 9 blocking of 35 |
+| 2 | 1 blocking (CR2-001, the ICEL antiphon reached through CCC 526), 13 revise; 1 earlier item not verified | 4 blocking of 25; 4 earlier items not verified |
+| 3 | 1 blocking (CR3-001, the *Suscipe* endnote), 7 revise | 2 blocking (CR3-001, Peter Damian; CR3-002, *Venite et videte*), 5 revise |
+| 4 | PASS; 3 revise items, repaired | PASS; 2 revise items, repaired |
+
+- Commerce: draft `5c6ee331b5`; reviews `7399ab82de`, `242659c0b5`,
+  `6dfe828430`, `db4d21fb1b`; remediations `4314d137ce`, `d27ab0ee47`,
+  `611e4555b4`, `9fab1bf045`; merged `d72dfa9611`. It has 67 source bindings
+  and 21 printed pages.
+- Monograph: draft `404b0827b1`; reviews `7c145117e5`, `acedd4ff44`,
+  `80f11b560d`, `4a41b57512`; remediations `29b85a1514`, `810b9e28c9`,
+  `490941c4f8`, `51a16acda6`; merged `f319db8655`. It has 59 source bindings
+  and 24 printed pages, and registers the 1969 *Calendarium Romanum*. Two
+  sets of witnesses remain unregistered:
+  - PG 96, 97 and 100, Rhalles-Potles and Mazzocchi were read from page
+    images, but none is a source record yet; they need containment entries.
+  - Thurston and Slater's 1904 Eadmer edition was not obtained.
+
+  The leaf's `research/source-audit.md` says so.
+
+F03 run `fd80daa91a9048d8` (`proper-study` v20) was seeded at the
+authorization commit `cc06de1d42`. It reached ACCEPTED with 47 packets, 47
+results and 26 interventions, and no escalations. It went through eight
+cycles: seven content defects found by cold reviews, and one projection
+failure the driver caused. The web review passed on its first try. Its
+commits:
+- sources, `5d4ff8dc68`;
+- the leaf, `8320761bdf`;
+- the web receipt, `01498970de`;
+- installation, `d3bc029b2c`;
+- the archive, `a7ee464181`.
+
+Printed, the study runs 29 pages, the concise study 12 and the homily 4.
+HOM-008 is the first revision to make: both studies give Ambrose's
+*mirabatur* as the reason Mary was troubled, though the homily is right. The
+driver's account, with the revision order and the defects left for other
+owners, is
+[CYCLES.md](workflows/reviews/claude-1962-f03-production-2026-11-30/CYCLES.md).
+
+`origin/main` had moved by forty-three commits, so it was merged
+(`7fa67f8100`). The merge took these resolutions:
+- the work register, deliverable ledger and production plan kept both sides;
+- the *Commerce* row of `library/faith.md` took main's ChatGPT cell with this
+  branch's Claude cell;
+- `fragment-loci.yaml` took main's file plus this branch's seven edges;
+- the derived values took main's and were recomputed.
+
+These were then refreshed over the merged tree:
+- the release records, the Claude classification review and inventory
+  (75 publications) and the source-family ledger's catalog pin
+  (`ec667bf00f`);
+- browser products, 13 products and 31,631 files (`808dd016d6`);
+- release bindings, 244 changes (`38f6404377`). Each of the 242 bindings was
+  traced first: 181 are paths this branch changes, and 61 are unchanged
+  records the new publications cite.
+- the corpus and reader indexes (`57bcfbeb24`), the fixed point.
+
+At `57bcfbeb24` these gates pass:
+- `make check-sources`, `check-document-schemas` (278 documents, 382 outputs,
+  0 errors), `check-web-editions`, `public-site` and
+  `check-release-bindings` (0 stale);
+- `tools/tpt public-alpha verify --deployment-target github-pages`;
+- native print of all five editions (90 pages).
+
+Publication:
+- On 2026-12-02 the maintainer asked for the branch to be reconciled and
+  pushed to `main`. It was reconciled by merge, not rebased. A rebase would
+  rewrite the authorization commit `cc06de1d42`, which the F03 run's archive
+  records as its seed, and every commit hash named here and in CYCLES.md.
+- `main` moved four more times before the push landed, and each move was
+  merged:
+  - `69cb19e0a8`, 107 commits, among them the Gemini postconciliar Second
+    Sunday of Advent, Year B and the Gemini 1962 Third Sunday of Advent;
+  - `c7bffb443b`, 11 commits, the Catena and Septuagint reconciliation;
+  - `5824b6055c`, 15 commits, the Bede *In Marci* re-pins. The first push
+    was refused because `main` moved to these while it ran.
+  - `56c7c005ad`, the Bede record, which touched only the registers.
+- Each merge kept both sides of the registers, kept `fragment-loci.yaml` as
+  main's file plus the seven edges, and took main's derived records. It took
+  `src/index/` whole from `main`, because in the first merge a textual merge
+  corrupted the shard `paths/f5440eb6a067dd9e9534.jsonl` (main's precedent is
+  `5ab7f90952`).
+- After each of the first three merges, these were recomputed in order: the
+  Claude classification review and inventory (75 publications) with the
+  family ledger's catalog pin, browser products, release bindings, and the
+  corpus and reader indexes. The commits:
+  - first merge: `b7030a3d41`, `bb67ae1753`, `e9c3437495`, `ebd4d2c21f`;
+  - Catena: `6acd422320`, `b9f6fe7c0e`, `f395013f1b`, `6a72a31d51`;
+  - Bede: `7c49c7c99e`, `599413c8e6`, `7edbdba7bd`, `21fde4906d`.
+- The Catena merge brought the `check-septuagint` gate. It found
+  `docs/septuagint-index.md` stale because of the seven new
+  `fragment-loci.yaml` edges, so the index was regenerated in `6acd422320`.
+- The stale release bindings were traced before each refresh:
+  - after the first merge, the same 242 as at `57bcfbeb24`;
+  - from the Catena merge on, 244: 181 paths this branch changes and 63
+    unchanged records the new publications reach.
+
+  The two new records are the ANF volume 1 Buffalo 1887 artifacts
+  `irenaeus-scripture-sections-edf7d59e` and
+  `justin-martyr-scripture-sections-5021df37`. `main` added them, and the
+  Commerce article reaches them through its ANF 1 binding. The Bede refresh
+  recorded 246 changes (`7edbdba7bd`).
+- The register-only merge changed no input, so the incremental index refresh
+  kept the documents readers anchored at `7edbdba7bd`. `check-corpus-index`
+  reads a merge against both parents, so it failed. `tools/corpus-index
+  refresh --readers --full` re-anchored the readers at the merge
+  (`53f4ec5de1`), changing five index files.
+- On `53f4ec5de1` these checks passed:
+  - `tools/tpt corpus-index check --readers`;
+  - native print of the five editions (90 pages);
+  - `make check-deployment-sources`;
+  - `make public-site`;
+  - `make check-release-bindings` (0 stale);
+  - `public-alpha verify --deployment-target github-pages`;
+  - `tools/tpt check-promised-deliverables`.
+- `53f4ec5de1` reached `main` as a fast-forward from `1409be73ee` (50
+  commits). Pages run
+  [47036079086](https://github.com/spincyc/triptych/actions/runs/47036079086)
+  passed every job, including the build, the eight print-compile shards,
+  print-verify, the source checks and deploy. Hygiene run 47036079025 also
+  passed.
+- Live checks against the local build of `53f4ec5de1`:
+  - These are byte-identical:
+    - the web readers and print pages of all five editions;
+    - the faith, mariology and Traditional Latin Mass library pages;
+    - `browse/structure/documents/corpus.json` and `contributions.json`.
+  - `PUBLICATION-MANIFEST.json` is the same size and parses to identical
+    JSON. Its bytes differ only in key order, which comes from the build
+    environment, as recorded for the Bede push.
+  - `SHA256SUMS` differs in four lines. One is the manifest. The other three
+    are figures of `theology/mariology/ark-of-the-covenant`, which differ by 3,
+    3 and 98 bytes because the renderer rounds clip-path coordinates
+    differently (141 locally, 142 live). This push does not change that leaf.
+
+The lanes left these tooling notes for their owners:
+- `document-types --check` should default to the leaf;
+- `document-schema` should accept a `--leaf` alias;
+- `bindings-valid` should print the `locus_pattern`;
+- the guidance should say that an eligible web-edition record must not carry
+  `basis`;
+- `native-print-compile prepare` should name a missing release record.
 
 ## GPT Third Sunday of Advent in the 1962 Missal, 13 December 2026
 
@@ -119,21 +581,126 @@ source does not use those words.
 
 <!-- promised-deliverable: claude-bede-in-marci-locus-pattern-2026-11-30 -->
 
-**Open: waits on the Advent II correction.** The record
-`work.bede.in-marci-evangelium-expositio` admits only Mark 10 loci, so no
-passage on Mark 1:1-8 can be registered. The proposed widening admits books
-I-IV, Mark 1-16, verses 1-72 and same-chapter ranges, and still matches every
-existing passage and binding. Any edit to the record moves the source
-fingerprint that 15 reviewed bindings pin:
-- Claude: 1962 `66`, `67` and `68`; postconciliar pc-s01 Year B, pc-s02 Year B
-  and pc-s55 Year A;
-- GPT: 1962 `66`, `67` and `68`; pc-s01 Year B, pc-s02 Year B and pc-s55
-  Year A (two bindings);
-- Gemini: pc-s01 Year B and the sacraments study.
+**Complete: pushed to `main`, deployed and verified live.** The record `work.bede.in-marci-evangelium-expositio` admitted only Mark 10 loci, so
+no passage on Mark 1:1-8 could be registered. Its `locus_pattern` now admits
+books I-IV, Mark 1-16, verses 1-72 and same-chapter ranges, and still matches
+every existing passage and binding locus. It rejects chapter or verse 0,
+chapter 17 or higher, verse 73 or higher and cross-chapter ranges.
+
+The edit moves the source fingerprint (`sha256:838ec2d9...` to
+`sha256:5faa0658...`) that 16 reviewed bindings pin. With the old record
+restored in memory the fingerprint comes out at exactly the old pin, so the
+locus pattern is the only change.
+- Claude, reviewed and repinned 2026-12-01: 1962 `66`, `67` and `68`; postconciliar
+  pc-s01 Year B, pc-s02 Year B and pc-s55 Year A.
+- GPT, repinned 2026-12-02 on the maintainer's authority: 1962 `66`, `67` and `68`; pc-s01 Year B, pc-s02
+  Year B and pc-s55 Year A (two bindings, one through a record under the
+  work).
+- Gemini, repinned 2026-12-02 on the maintainer's authority: pc-s01 Year B, pc-s02 Year B (published
+  2026-11-30, after the first count of 15) and the sacraments study.
 
 The maintainer decided on 2026-11-30 to widen it and have the Claude bindings
-reviewed and repinned, as commits held on the Claude branch until the GPT and
-Gemini owners repin theirs, since `make check-source-graph` is a deploy gate.
+reviewed and repinned. The commits were to stay on the Claude branch until the
+GPT and Gemini owners repinned theirs, since `make check-source-graph` is a
+deploy gate. On 2026-12-02 the maintainer authorized the Claude session to
+repin those as well (below).
+
+The Claude repins on 2026-12-01:
+- A fresh worker reviewed each binding: the bound text, its loci, role and
+  states. Each `source_fingerprint` was repinned with a dated
+  "Metadata review" note, in the form commit `26381d47c3` used.
+- Seven source-disposition rows in five leaves (pc-s55 has none) took the
+  new fingerprint and a recomputed `binding_sha256`. `work-locus-grammar`
+  came out of their `missing_criteria`, since the pattern now expresses their
+  loci. Each row stays deferred on its other criteria.
+- In leaf `66` the Honorius row (`sources[45]`, binding 35) had kept its pins
+  from before `26381d47c3`, which repinned the binding but not the row. That
+  leaf's `source-dispositions` check had failed since then. It is repinned
+  with a dated note.
+- A fresh cold review passed with five advisories. The one false statement,
+  "lines 4-11" in the pc-s02 note where Bede's comment on Mark 1:1-8 is lines
+  4-9, was corrected and the row's digest recomputed.
+
+After the Claude repins, `make check-source-graph` reported exactly the ten
+GPT and Gemini bindings, the per-leaf `source-dispositions` and
+`document-types refresh --check` passed, and the Claude publication inventory
+was refreshed.
+
+Left for other owners:
+- **BED-002**, for the Claude 1962 `67` leaf: in row `bede-in-marc-i-4-30-34`
+  the reason says line 87 covers Mark 4:33-34, but those verses begin on line
+  88. The range in the research text is unchanged.
+- **BED-003**, for the f02 All Saints leaf: its Honorius row (`sources[99]`
+  against `bindings[65]`) has the same pin that `26381d47c3` left stale, and
+  its `source-dispositions` check fails.
+
+On 2026-12-02 the maintainer authorized the Claude session to re-pin the GPT and
+Gemini consumers as well, so that the change could reach `main`. Under
+guidance/staleness.md a cross-provider dependency authorizes inspection only
+until that authority is explicit. The authority covered source-pin metadata
+only:
+- each binding's `source_fingerprint`, with one dated note appended to its
+  context;
+- the pins that depend on it, which are each disposition row's
+  `source_fingerprint` and `binding_sha256`;
+- the GPT and Gemini publication inventories.
+
+How it was done:
+- A fresh worker restored the old work record in memory and reproduced both
+  old pins exactly: `838ec2d9...` for the artifact and `08958b54...` for GPT
+  pc-s55's passage under the work. So the pattern was the only change.
+- It repinned the ten bindings and the ten Bede disposition rows in seven of
+  those leaves.
+- A fresh cold review found the pins, their scope and the reproduction
+  correct. Its one blocking finding was that the source-family ledger still
+  pinned the GPT inventory and six GPT surface snapshots that the inventory
+  refresh had moved. `source-family-migration refresh --accept-canonical-catalog`
+  then moved exactly those pins, the catalog snapshot and the ledger
+  snapshot, and nothing else. The ledger check passes.
+- `make check-source-graph`, `tools/source-library validate`, every touched
+  leaf's `source-dispositions` check and both inventories pass.
+
+Left for the GPT and Gemini owners, since their text is outside that
+authority:
+- Each repinned disposition row still lists its locus-grammar criterion and
+  says the Mark 10 pattern cannot express its locus. The pattern now does.
+- Four bindings' text still describes the Mark 10 restriction: the notes of
+  Gemini pc-s01 `bindings[74]` and pc-s02 `bindings[49]`, and the context of
+  GPT `66` `bindings[15]` and `67` `bindings[16]`.
+
+Publication:
+- `main` moved twice while this branch was open. Both merges were
+  reconciled: `e4798c31bb` brought in the Gemini 1962 Third Sunday of Advent
+  and Gaudete Sunday, and `0a62f2e8aa` brought in the Catena and Septuagint
+  witness review.
+- In the second merge the derived records conflicted. Each took `main`'s
+  value and was recomputed over the merged tree. Against `main`, only the 27
+  research files repinned here moved in the three inventories (11 Claude, 5
+  Gemini, 11 GPT). The family ledger moved only the snapshots named above.
+- These were then recomputed:
+  - the corpus and reader indexes (`ac690c4e21`);
+  - browser products, 13 products and 31,739 files (`7db34a7c89`);
+  - release bindings, 31 changes for the 29 stale paths, all in the branch's
+    diff (`c57b3f7fa7`);
+  - the index once more (`afe6780e0c`), the fixed point.
+- On `afe6780e0c` these local checks passed:
+  - `tools/check-promised-deliverables`;
+  - `make check-deployment-sources`;
+  - `make public-site`;
+  - `public-alpha verify --deployment-target github-pages`;
+  - `make check-release-bindings`, with 0 stale.
+- `afe6780e0c` reached `main` as a fast-forward from `7c2485a348`. Pages run
+  [47020640886](https://github.com/spincyc/triptych/actions/runs/47020640886)
+  passed every job.
+- Live checks against the local build:
+  - The Catena Mark 10 structure and Bede passage files are byte-identical,
+    as are the Claude Second Sunday of Advent readers and print pages and the
+    Novus Ordo catalog.
+  - `PUBLICATION-MANIFEST.json` is the same size and parses to identical
+    JSON. Its bytes differ only in the key order inside one object, which
+    comes from the build environment.
+- `research/` is outside the edition revision closure, so no edition's "Last
+  revised" stamp or reader changed.
 
 ## Claude postconciliar Second Sunday of Advent, Year B, 2026-12-06
 

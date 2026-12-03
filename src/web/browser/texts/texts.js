@@ -35,6 +35,7 @@
   const authorSelect = document.getElementById('author-select');
   const editionSelect = document.getElementById('edition-select');
   const sectionSelect = document.getElementById('section-select');
+  const kindSelect = document.getElementById('kind-select');
   const readingSelect = document.getElementById('reading-select');
   const sortSelect = document.getElementById('sort-select');
   const findInput = document.getElementById('find-input');
@@ -116,6 +117,7 @@
       author: authorSelect.value || M.ANY,
       edition: editionSelect.value || M.ANY,
       section: sectionSelect.value || M.ANY,
+      kind: kindSelect ? (kindSelect.value || M.ANY) : M.ANY,
       reading: readingSelect.value || M.ANY,
       sort: sortSelect.value || 'section',
       find: (findInput.value || '').trim().toLowerCase()
@@ -242,6 +244,7 @@
     const card = T.el('article', 'work');
     const head = T.el('p', 'work-head');
     head.appendChild(T.el('span', 'work-section', row.work.section));
+    if (row.work.category) head.appendChild(pill(row.work.category));
     head.appendChild(T.el('code', 'work-leaf', row.work.leaf));
     if (row.work.catalog_page) {
       head.appendChild(
@@ -348,6 +351,7 @@
     detail.appendChild(line('Extent', measure || 'page extent unmeasured'));
     detail.appendChild(line('Last revised', edition.revised || 'not recorded'));
     detail.appendChild(line('Section', work.section));
+    if (work.category) detail.appendChild(line('Type', work.category));
     if (work.catalog) detail.appendChild(line('Catalogued in', work.catalog));
 
     detail.appendChild(T.el('h3', 'record-heading', 'What produced it'));
@@ -507,6 +511,7 @@
       ['author', state.author],
       ['edition', state.edition],
       ['section', state.section],
+      ['kind', state.kind],
       ['reading', state.reading],
       ['sort', state.sort === 'section' ? '' : state.sort],
       ['find', state.find]
@@ -569,6 +574,16 @@
         };
       })
     ));
+    if (kindSelect) {
+      T.fillSelect(kindSelect, [{ value: M.ANY, label: 'All types' }].concat(
+        (catalogue.categories || []).map(function (category) {
+          return {
+            value: category.id,
+            label: category.label + ' (' + category.works + ')'
+          };
+        })
+      ));
+    }
     T.fillSelect(readingSelect, [
       { value: M.ANY, label: 'However held' },
       { value: M.READABLE, label: 'Readable here' },
@@ -599,12 +614,14 @@
     choose(authorSelect, hash.get('author'));
     choose(editionSelect, hash.get('edition'));
     choose(sectionSelect, hash.get('section'));
+    if (kindSelect) choose(kindSelect, hash.get('kind'));
     choose(readingSelect, hash.get('reading'));
     choose(sortSelect, hash.get('sort') || 'section');
     findInput.value = hash.get('find') || '';
   }
 
   async function start() {
+    const selects = [authorSelect, editionSelect, sectionSelect, kindSelect, readingSelect, sortSelect].filter(Boolean);
     T.setInlineNotice(
       'No data root could be reached, so this page has nothing to list. Serve ' +
         'the pages over HTTP with the data at "' + T.dataRoot + '".'
@@ -613,7 +630,7 @@
       catalogue = await T.loadJSON(CATALOGUE);
     } catch (error) {
       T.doneBootstrapping();
-      for (const control of [authorSelect, editionSelect, sectionSelect, readingSelect, sortSelect]) {
+      for (const control of selects) {
         T.fillSelect(control, [{ value: '', label: 'Unavailable — the catalogue could not be read' }]);
         control.disabled = true;
       }
@@ -625,7 +642,7 @@
 
     fill();
     restore();
-    for (const control of [authorSelect, editionSelect, sectionSelect, readingSelect, sortSelect]) {
+    for (const control of selects) {
       control.disabled = false;
       control.addEventListener('change', render);
     }

@@ -66,6 +66,24 @@ from _loci import (  # noqa: E402
 
 # Captured transcripts, never composed; see scripts/_tooling.py.
 EXAMPLES = {
+    "septuagint": (
+        Example(
+            "tools/index-bible septuagint --canonical Jer --chapter 31 --verse 31",
+            (
+                "edition.catholic-church.vulgata-clementina.ebible-latvuc  Jer",
+                "... 9 more lines",
+            ),
+            "Compare the new covenant at its local Clementine and Greek addresses.",
+        ),
+        Example(
+            "tools/index-bible septuagint --native 'Letter of Jeremiah' --chapter '' --verse 1",
+            (
+                "edition.swete.old-testament-in-greek.first1kgreek-tei-ed91552c  tlg0527.tlg052.1st1K-grc1",
+                "... 11 more lines",
+            ),
+            "The Greek member is chapterless. The English edition numbers its introduction.",
+        ),
+    ),
     "manifest": (
         Example(
             "tools/index-bible manifest --out .scratch/example-index",
@@ -762,6 +780,9 @@ def render(payload: object, arguments: argparse.Namespace) -> int:
     if arguments.json or arguments.format == "json":
         print_json(payload)
         return 0
+    if arguments.command == "septuagint":
+        from _septuagint import render as render_septuagint
+        return render_septuagint(payload)
     if "offered" in payload:
         print(f"offered: {', '.join(payload['offered'])} -> {payload['path']}")
         if payload["withheld"]:
@@ -866,6 +887,26 @@ def main(argv: list[str] | None = None) -> int:
     )
     with_examples(projection, EXAMPLES["projection"])
 
+    septuagint = sub.add_parser("septuagint", help="look up native Greek and English books and reviewed canonical links")
+    selectors = septuagint.add_mutually_exclusive_group()
+    selectors.add_argument("--canonical", help="canonical Old Testament book token")
+    selectors.add_argument("--native", help="Swete CTS member, URN, or exact book title")
+    selectors.add_argument("--brenton", help="Brenton English book token")
+    selectors.add_argument("--coverage", action="store_true", help="count held Catena fragments for every canonical book")
+    selectors.add_argument("--check", dest="check_catalogue", action="store_true", help="verify sources and links offline")
+    septuagint.add_argument("--chapter", help="edition-native chapter label, including an empty label")
+    septuagint.add_argument("--verse", help="edition-native verse label")
+    septuagint.add_argument("--notes", nargs="?", const="all", metavar="PAGE", help="supplementary notes, optionally by preceding TEI page marker")
+    septuagint.add_argument("--ordinal", type=int, help="one-based row within a Greek member")
+    septuagint.add_argument("--json", action="store_true", help="emit JSON")
+    septuagint.add_argument("--format", choices=("text", "json", "markdown"), default="text")
+
+    with_examples(septuagint, EXAMPLES["septuagint"])
+
+    def septuagint_lookup(arguments):
+        from _septuagint import run
+        return run(arguments)
+
     return run_verb_cli(
         parser=parser,
         handlers={
@@ -873,6 +914,7 @@ def main(argv: list[str] | None = None) -> int:
             "check": run_check,
             "manifest": run_manifest,
             "projection": run_projection,
+            "septuagint": septuagint_lookup,
         },
         renderer=render,
         prefix="index-bible",

@@ -1,0 +1,294 @@
+# Blocking findings standing against this publication, the
+# verdicts its evaluation lanes reached, and the observations
+# they recorded outside their own criteria. Written by tpt after
+# each evaluation of this leaf.
+#
+# One record, several stages. Every entry names the stage that
+# raised it, [[stages]] says what each stage last said, and an
+# evaluation replaces its own stage's entries and leaves every
+# other stage's alone -- so what the content evaluation found
+# still stands here after the synthesis evaluation has spoken. A
+# stage that looked and found nothing leaves an empty list
+# rather than no entry: "evaluated, nothing stands" and
+# "nobody has looked" are different facts, per stage.
+#
+# The keys directly below these comments describe the write that
+# last touched this file, and count every stage's entries
+# together. They are its summary line. What a given stage found
+# is in that stage's [[stages]] entry and in the entries naming
+# it -- reading the top-level stage as the record's one stage is
+# the mistake this schema exists to stop.
+#
+# It exists because a run's own results live under build/, which
+# is ignored, which `make clean` and `wt tidy` delete without
+# asking, and which nothing preserves between productions.
+#
+# Nothing reads this back into a run. Carrying findings from one
+# production into the next wants doing where the run's identity
+# can cover it -- a committed record, or this file's hash in the
+# run id and the acceptance audit -- and until then this is a
+# record for people.
+#
+# Escalations -- defects in artifacts no stage of the run may
+# write: guidance, the source library, the tools, the workflow --
+# are written here too, from the run's whole ledger, so that the
+# decision they ask of a maintainer outlives the run directory.
+#
+# Accepted findings are true defects a lane judged not worth a
+# repair round, with the reason it judged so. Advisories are
+# defects that did not merit blocking. Both are here because a
+# verdict that dies with the run is met again by the next cold
+# read as though nobody had ever weighed it, and weighed again --
+# which is how a document in good shape spends a whole iteration
+# budget. A later evaluation reads these before it raises.
+
+standing_findings_schema = 4
+record_type = "standing-blocking-findings"
+document = "liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent"
+provider = "claude"
+run_id = "8c9751d023c6a0bb"
+workflow = "proper-study"
+workflow_version = 20
+stage = "web-review"
+iteration = 0
+disposition = "PASS"
+standing = 0
+accepted_count = 0
+advisory_count = 22
+observation_count = 0
+
+[[stages]]
+stage = "homily-review"
+iteration = 1
+disposition = "PASS"
+run_id = "8c9751d023c6a0bb"
+workflow = "proper-study"
+workflow_version = 20
+standing = 0
+accepted_count = 0
+advisory_count = 5
+observation_count = 0
+
+[[stages]]
+stage = "research-review"
+iteration = 1
+disposition = "PASS"
+run_id = "8c9751d023c6a0bb"
+workflow = "proper-study"
+workflow_version = 20
+standing = 0
+accepted_count = 0
+advisory_count = 5
+observation_count = 0
+
+[[stages]]
+stage = "study-review"
+iteration = 2
+disposition = "PASS"
+run_id = "8c9751d023c6a0bb"
+workflow = "proper-study"
+workflow_version = 20
+standing = 0
+accepted_count = 0
+advisory_count = 5
+observation_count = 0
+
+[[stages]]
+stage = "synthesis-review"
+iteration = 1
+disposition = "PASS"
+run_id = "8c9751d023c6a0bb"
+workflow = "proper-study"
+workflow_version = 20
+standing = 0
+accepted_count = 0
+advisory_count = 4
+observation_count = 0
+
+[[stages]]
+stage = "web-review"
+iteration = 0
+disposition = "PASS"
+run_id = "8c9751d023c6a0bb"
+workflow = "proper-study"
+workflow_version = 20
+standing = 0
+accepted_count = 0
+advisory_count = 3
+observation_count = 0
+
+[[advisories]]
+stage = "homily-review"
+id = "HOM-007"
+severity = "advisory"
+location = "src/claude/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/sections/homily/10-homily.tex lines 33-36"
+problem = "The question that the rest of the speech works out is asked about us: \"Why, then, should it make us glad that the Lord is near?\" The difficulty that follows is told only of the people at the Jordan, who did not know that he was there. The paragraph before has just said that we do know his name. A listener has to supply the missing thought, that a nearness nobody can see does not gladden people as a friend's does. The study asks the question more clearly: \"Why should it make anyone glad that a hidden God is near?\""
+required_result = "Put the difficulty in the question, or say that it is ours too. For example: \"Why, then, should it make anyone glad that the Lord is near, if he cannot be seen?\""
+
+[[advisories]]
+stage = "homily-review"
+id = "HOM-008"
+severity = "advisory"
+location = "src/claude/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/sections/homily/10-homily.tex lines 35-36"
+problem = "\"Nothing they saw would have told them\" says more than the Gospels do. In the verses after this Gospel John says that he had seen the Spirit come down on Jesus (Jn 1:32-33), and Luke tells of the dove and the voice when all the people were baptized (Lk 3:21-22). research/scope.md section 9.1 puts the questioning after the Baptism. What the sources support is that he looked like any other man in the crowd (Gregory 7.3; Chrysostom, Homilies on John 16)."
+required_result = "Say what his appearance told them. For example: \"He looked like any other man in the crowd.\""
+
+[[advisories]]
+stage = "homily-review"
+id = "HOM-009"
+severity = "advisory"
+location = "src/claude/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/sections/homily/10-homily.tex lines 106-109"
+problem = "After quoting \"Lord, I am not worthy\" and giving it to the centurion, the speech says \"John said it too, in today's Gospel.\" John was speaking to the men from Jerusalem and not to Christ, and his words are \"the latchet of whose shoe I am not worthy to loose\" (Jn 1:27). Only \"I am not worthy\" is common to both, as the note correctly has it."
+required_result = "Quote only the words John used. For example: \"John too said ``I am not worthy,'' in today's Gospel, about untying Christ's shoe, which was a servant's work.\""
+
+[[advisories]]
+stage = "homily-review"
+id = "HOM-010"
+severity = "advisory"
+location = "src/claude/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/sections/homily/90-note.tex line 24"
+problem = "The note calls the study's fourth interpretation \"Courage Before the Judge\". That is its running head. Its title is \"The Judge Who Comes Is the Saviour\" (sections/50-courage-before-the-judge.tex line 2). The first and second interpretations are cited by their titles, so a reader looking for the fourth will not find a heading with this name."
+required_result = "Write \"In the fourth, \\textit{The Judge Who Comes Is the Saviour}, ...\"."
+
+[[advisories]]
+stage = "homily-review"
+id = "HOM-011"
+severity = "advisory"
+location = "src/claude/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/sections/homily/90-note.tex lines 31-42"
+problem = "The list of the preacher's own connections leaves out the one on which the speech ends: the men who would have seen only a man at the Jordan are set beside the people who will see only what looks like bread (10-homily.tex lines 115-118). It also leaves out the reason given for the kindness, that Christ did not wait for our apology before he came (lines 101-102). Neither is a Father's. The study comes near the first in \"The secret visit\", where it says that what the people can see at Communion is the sacrament, but it does not compare them with the men at the Jordan."
+required_result = "Add both to the list. For example: \"that the people at Communion, who see only what looks like bread, are like the men who would have seen only a man at the Jordan; that Christ did not wait for our apology\"."
+
+[[advisories]]
+stage = "research-review"
+id = "RES-013"
+severity = "advisory"
+location = "src/claude/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/research/interpretations.md, reading 1, Augustine (En. in Ps. 79.4); research/scope.md section 4, Gradual and Alleluia row"
+problem = "Both records say that \"Asaph did not recognize Christ when he was present on earth\". They leave out what Augustine says at 79.1, that Asaph's name signifies the Synagogue (\"cujus nomine nostis significari Synagogam\"). Without that, the sentence reads as a statement about the psalmist, who lived centuries before Christ. The same section goes on to say that Asaph did recognize him after the Resurrection and Ascension (\"agnovit, compunctus est\"), and the records omit that too."
+required_result = "Say that Augustine here takes Asaph as a figure of the Synagogue, and add that in 79.4 she comes to know Christ after he rose and ascended. Until the records say so, no document should repeat the sentence without both points."
+
+[[advisories]]
+stage = "research-review"
+id = "RES-014"
+severity = "advisory"
+location = "src/claude/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/research/interpretations.md, reading 3, Anthony of Padua and Bernard; research/scope.md section 5"
+problem = "Anthony's section 3 is the second carrying contribution to reading 3, and the record gives it two sentences. The source has more. It says that the riches of the first coming are poverty, humility, patience and obedience. It also reads Isa 51:9-10, \"Arise, arise, put on strength, O thou arm of the Lord\", as the Father's call to the Son to take flesh and redeem mankind. That prayer is close to the Alleluia's \"Excita potentiam tuam\". The record also lists Bernard as separate support, although Bernard's Fourth Sermon for Christmas Eve (p. 344) has the same explanation: its text is Prov 3:16, and it divides the double \"rejoice\" between the left hand and the right. Anthony is therefore repeating an older explanation."
+required_result = "Record the rest of Anthony's section 3, and mark any join with the Alleluia as editorial. State that Bernard gives the same explanation from the same verse, so that the two are not presented as independent. The Italian text of the Centro Studi Antoniani has the true section 3 and agrees with Spilsbury. It can be named as a second witness to the section that the Latin page lacks."
+
+[[advisories]]
+stage = "research-review"
+id = "RES-015"
+severity = "advisory"
+location = "src/claude/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/research/scope.md section 3.1 (Ps 79:2-3) and section 10"
+problem = "Cassiodorus on Psalm 79 is listed as unread because the library holds it only in a restricted CCSL scan. The host that supplied his Psalm 84 (monumenta.ch, the Migne text) also delivers Psalm 79, and I read it there. He expounds the appointed words directly. On \"Intende\": \"Supra nos lumen tuae pietatis infunde, ut qui per nos sumus tenebrosi, aspectus tui reddamur claritate conspicui\". On \"appare\": \"quoniam adhuc in secreto suae maiestatis erat, rogat ut beneficio sanctae incarnationis appareat\". Both bear on reading 1. He can only support, and no reading depends on him."
+required_result = "Read and bind Cassiodorus on Ps 79:2-3 from that host and add him to the reception matrix. If he is left out, give a reason other than the restricted scan."
+
+[[advisories]]
+stage = "research-review"
+id = "RES-016"
+severity = "advisory"
+location = "src/claude/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/research/interpretations.md, reading 4, Controlling claim and Carrying authors"
+problem = "The controlling claim is that the judge came first to be judged, and that his herald calls people to him while he is humble. Only Augustine says this (Tr. in Io. 4.5-7). Jerome says that the coming of Christ the judge, who saves, is the cause of courage. That is compatible, and the two can carry the reading. Chrysostom gives another reason: those who trouble the faithful will soon give account, and their fortunes will be reversed. The record describes each man correctly, but it does not say that Chrysostom answers the reading's question differently."
+required_result = "Add a sentence that says which clause each author holds. The studies should credit Chrysostom with the nearness of the judgment as relief for the afflicted, and not with the claim that the judge is the Saviour."
+
+[[advisories]]
+stage = "research-review"
+id = "RES-017"
+severity = "advisory"
+location = "src/claude/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/research/interpretations.md, reading 3 (Difficulty and disagreement) and reading 4 (Anagogical); research/scope.md section 6, Sicard"
+problem = "Two medieval attributions need a limit. (1) Sicard is credited with explaining the double \"rejoice\" by the calling of Jews and Gentiles. He reports it as other people's view (\"Aiunt quidam\", Mitrale V.3). His own remark on the Offertory, that the past tense stands for the future because the thing is certain, is the one Rupert makes, and it is not recorded. (2) Reading 4's anagogical sense cites Rupert for the witness that the true judge gives to the chosen. He says this of the Offertory, and \"witness\" looks back to the Gospel of Mt 11 in his Mass, which this Mass does not have."
+required_result = "Write that Sicard reports the explanation, and add his remark on the Offertory beside Rupert's. In reading 4, name the Offertory as the element on which Rupert says this, and do not let the sentence lean on John's testimony in this Gospel."
+
+[[advisories]]
+stage = "study-review"
+id = "STU-023"
+severity = "advisory"
+location = "src/claude/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/sections/20-near-and-unknown.tex lines 94-95"
+problem = "\"At Communion the people are told, ``behold our God.'' What they can see is the sacrament.\" The quotation stops in the middle of its clause. The antiphon is \"ecce Deus noster véniet, et salvábit nos\", in Lasance \"behold our God will come and will save us\". It promises that God will come; it does not point to something to be looked at. The study reads the Communion correctly elsewhere (sections/40-thanks-and-asking.tex lines 54-55, \"the antiphon still speaks of the future\"). This is one sentence. Neither the four senses nor the comparison table uses it, and the point from Guéranger that follows does not depend on it."
+required_result = "Quote the clause whole and state the link with the sacrament as the study's own. For example: \"The Communion promises that ``our God will come and will save us.'' He comes to the people then in the sacrament, where they cannot see him.\" The concise study and the homily should not use \"behold our God\" as a quotation of the antiphon."
+
+[[advisories]]
+stage = "study-review"
+id = "STU-024"
+severity = "advisory"
+location = "src/claude/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/sections/00-opening.tex lines 52-53; src/claude/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/sections/50-courage-before-the-judge.tex lines 38-40"
+problem = "\"St John Chrysostom tells the Philippians that the judgment will put right what they suffer\", and \"he tells the Philippians that they may be kind\". Chrysostom (Homilies on Philippians 14) is explaining Paul's words to his own hearers, three centuries later. It is Paul who tells the Philippians. A reader new to the Fathers will take the sentence at its word."
+required_result = "Say whose words they are. In the opening: \"St John Chrysostom explains that Paul comforts the Philippians with the judgment, which will put right what they suffer.\" In the fourth interpretation: \"and he says that the Philippians could be kind to people who plotted against them, because the plots would come to nothing in the end.\""
+
+[[advisories]]
+stage = "study-review"
+id = "STU-025"
+severity = "advisory"
+location = "src/claude/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/sections/30-humility-makes-the-way.tex lines 73-76"
+problem = "The study calls \"When you do good, brethren, always call to mind the wrong you have done\" Gregory's last advice in the homily, and gives as his reason that whoever gathers virtues without humility \"carries dust into the wind\". Both sentences are in Hom. in Ev. 7.4, but well apart. Gregory's reason for the first is in the same sentence: \"ut dum caute culpa conspicitur nunquam de bono opere incaute animus laetetur\". His last advice comes after the dust, where he tells his hearers to hold to humility as the root of a good work and to look at those above them. The thought is Gregory's; the order and the \"because\" are not."
+required_result = "For example: \"In the last part of the homily Gregory advises people who are doing well. ``When you do good, brethren, always call to mind the wrong you have done,'' he says, so that the mind may not be careless in its joy. Whoever gathers virtues without humility, he adds a little later, \\latin{in ventum pulverem portat}, ``carries dust into the wind'' (7.4).\""
+
+[[advisories]]
+stage = "study-review"
+id = "STU-026"
+severity = "advisory"
+location = "src/claude/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/sections/10-each-element.tex lines 37-38; src/claude/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/sections/30-humility-makes-the-way.tex lines 98-99"
+problem = "Two paragraphs end on a sentence that repeats what they have just said. \"He is writing to people who are waiting for someone\" follows Paul's own \"from whence also we look for the Saviour\". \"He did not think himself fit to untie a shoe, and he spoke up for the one who was to come after him\" restates \"John was humble and was not timid\" and the shoe of two subsections earlier. These are the only two clear instances found, so this is not a recurring pattern."
+required_result = "End the first paragraph at \"(Phil 3:18--20).\" End the second at \"have him to imitate.\""
+
+[[advisories]]
+stage = "study-review"
+id = "STU-027"
+severity = "advisory"
+location = "src/claude/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/sections/20-near-and-unknown.tex lines 10-12; src/claude/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/sections/90-apparatus.tex lines 40-43"
+problem = "\"See how near the Lord is, and we do not know him\" is word for word S. R. P. Spilsbury's published English of Anthony's section 4. The scope appendix names Spilsbury for section 3 only and says that the English is elsewhere a rendering made for this study. A literal version of \"Ecce quam prope est Dominus, et nos eum nescimus\" can fall into the same words by chance, but as printed the appendix and the sentence do not agree."
+required_result = "Render the Latin afresh, for example \"Behold how near the Lord is, and we know him not\", or name Spilsbury for this sentence in the appendix."
+
+[[advisories]]
+stage = "synthesis-review"
+id = "SYN-008"
+severity = "advisory"
+location = "src/claude/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/sections/concise/10-commentary.tex lines 57-59, 98-100 and 121-122"
+problem = "Three sentences tell the reader which source an interpretation uses instead of what it says: \"his explanation is used in the third interpretation\", \"The second interpretation, which starts from this order, learns it from Augustine and Gregory\", and \"For this the second interpretation turns to another sermon of Augustine's\". This is the study describing its own making. The commentary does have to say which interpretation holds which answer, and the other places where it names them (\"keeps both reasons\", \"has another reason for Christ's quiet coming\") do that. SYN-001 asked for that naming, so I do not treat it as a defect."
+required_result = "Say what the author says and let the interpretation be named with its answer. For example: \"That is also the third interpretation, which is about what God has given and what he has still to give.\" \"Augustine and Gregory explain it, and they do not say quite the same thing. The second interpretation starts from this order and takes both.\" \"The second interpretation is also about a God who bends down. In another sermon Augustine tells his people when he does it.\""
+
+[[advisories]]
+stage = "synthesis-review"
+id = "SYN-009"
+severity = "advisory"
+location = "src/claude/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/sections/concise/10-commentary.tex lines 212-214 and 231-232"
+problem = "Two sentences are loose about what the Mass sings. (1) \"The Gradual's prayer ... Augustine once quoted it ..., 'Stir up thy might, and come to save us'\": the Gradual stops at \"come\", as the themes pages say (04-themes.tex lines 70-72), and the clause about saving is the Alleluia's. The expansive study says that Augustine quoted the Gradual's psalm. (2) \"'Behold your God will bring the revenge of recompense' seems an odd way to calm anyone, and the Communion leaves it out\": the antiphon keeps \"behold our God\" and leaves out only the revenge. The paragraph also does not say that the words are Isaiah's. The themes pages state the omission correctly, so a reader is not left misinformed."
+required_result = "(1) \"The prayer of the Gradual and the Alleluia can be understood in the same way.\" (2) \"In Isaiah the fainthearted are told, ``behold your God will bring the revenge of recompense.'' It seems an odd way to calm anyone, and the Communion leaves the revenge out.\""
+
+[[advisories]]
+stage = "synthesis-review"
+id = "SYN-010"
+severity = "advisory"
+location = "src/claude/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/sections/concise/10-commentary.tex lines 14-16, 39-41, 57-58 and 157-159"
+problem = "Compression has blurred four reports. (1) Line 16, \"for the one in the midst, medius, is the mediator\", gives Anthony a reason. In his Latin, which I read on the Basilica's page, \"Dei et hominum mediator\" is a gloss beside \"Medius vestrum stetit\", and the expansive study has \"and\". (2) Lines 39-41: after \"Aquinas allows both explanations and adds others\", the two that follow read as the others, and they are the two already given. (3) Lines 57-58: Anthony explains the repeated \"rejoice\" by the two comings, not by the last alone, as the next sentences show. (4) Lines 158-159: \"God's face is not dark, he says\" meets a doubt nobody has raised, because the psalm's \"shew us thy face\" (Ps 79:4), on which Augustine says it, has dropped out."
+required_result = "(1) \"and the one in the midst\". (2) \"Aquinas allows both, that the Lord is near by taking flesh and that he is near in being ready to reward, and he adds others.\" (3) \"He explains by the two comings why Paul says ``rejoice'' twice.\" (4) \"In the next verse the psalm asks, ``shew us thy face.'' God's face is not dark, says Augustine, but God has put over it a cloud of flesh.\""
+
+[[advisories]]
+stage = "synthesis-review"
+id = "SYN-011"
+severity = "advisory"
+location = "src/claude/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/sections/concise/02-overview.tex lines 20-22 (Anagogical row)"
+problem = "\"By acknowledging his weakness John obtained the height of Christ, whose member he became (Gregory)\" speaks of something past and says nothing of the life to come. In the expansive study this interpretation's anagogical sense has a second sentence: those who are members of the same body may hope for that height in glory. The commentary keeps it (10-commentary.tex lines 287-290), and the overview does not."
+required_result = "Add the hope after the citation, so that it is not credited to Gregory: \"By acknowledging his weakness John obtained the height of Christ, whose member he became (Gregory), and those who are members of the same body may hope for it in glory.\""
+
+[[advisories]]
+stage = "web-review"
+id = "WEB-001"
+severity = "advisory"
+location = "build/web/claude/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent.md, The Appointed Texts, Gospel, closing note; src/claude/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/sections/05-appointed-texts.tex lines 176-179"
+problem = "The note gives the Missal's opening words, \"In illo témpore: Misérunt Iudǽi\", and then says \"The rest of the lesson agrees with the Vulgate.\" One more word differs. The Missal has \"levítas ad Ioánnem\" where the Clementine has \"Levitas ad eum\" (Jn 1:19). Both readings are on the page, the second as the Douay's \"priests and Levites to him\". research/context.md records the difference; the table in propers/verified.md leaves it out. The sense is not affected."
+required_result = "Name the second difference, for example: \"It also names John, ad Ioánnem, where the Vulgate has 'to him.' The rest of the lesson agrees with the Vulgate.\" Add the difference to the Gospel row in propers/verified.md."
+
+[[advisories]]
+stage = "web-review"
+id = "WEB-002"
+severity = "advisory"
+location = "build/web/claude/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent.md, Scriptural Date and Location, table"
+problem = "The section says that it covers \"Each passage the Mass reads or sings from Scripture\", but no row is labelled for the Alleluia. The study's own map and Appointed Texts give Ps 79:3 for it. The verse is dated, under the Gradual only. The cause is upstream: src/sources/calendars/roman-1962/propers.yaml marks this Alleluia as composed. research/scope.md already reports it."
+required_result = "Record the Alleluia's scriptural source (Ps 79:3) in the calendar record and regenerate the section, so that a row or label names the Alleluia."
+
+[[advisories]]
+stage = "web-review"
+id = "WEB-003"
+severity = "advisory"
+location = "build/web/claude/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent.md, Appendix: Scope and Qualifications, first paragraph; src/claude/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/sections/90-apparatus.tex lines 10-16"
+problem = "The rubrics are cited as \"RG\" and \"RGMR\", and neither abbreviation is explained anywhere in the reader. The References list \"Rubricae generales\" and \"Rubricae generales Missalis romani\" without linking them to the abbreviations."
+required_result = "Expand each at its first use, for example \"(Rubricae generales, RG, 11 a)\" and \"(Rubricae generales Missalis romani, RGMR, 432 a)\"."

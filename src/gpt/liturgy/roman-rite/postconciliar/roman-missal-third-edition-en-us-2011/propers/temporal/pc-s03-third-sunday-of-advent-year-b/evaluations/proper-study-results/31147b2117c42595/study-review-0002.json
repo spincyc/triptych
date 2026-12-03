@@ -1,0 +1,377 @@
+{
+  "disposition": "PASS",
+  "findings": [
+    {
+      "id": "STU-ISAIAH-SPEAKER",
+      "location": "sections/00-opening.tex:7, opening sentence",
+      "problem": "The opening puts Isaiah in the audience hearing an anointed messenger. Isaiah 61:1 gives the speaker\u2019s commission in the first person and leaves his identity open. The study later explains that Aquinas allows Isaiah himself to speak.",
+      "required_result": "Keep the question open in the introduction. For example, \u201cIn Isaiah, an anointed messenger announces release to captives.\u201d",
+      "severity": "advisory"
+    },
+    {
+      "id": "STU-LECTIONARY-SHARING",
+      "location": "sections/90-apparatus.tex:3, sentence on the five Lectionary units",
+      "problem": "Saying the five units are \u201cparticular to Year B\u201d suggests that each is exclusive to this cycle. In fact, as sections/10-treatment.tex:29 correctly notes, the Ordo at no. 8 takes its Alleluia from no. 7. The U.S. entry for no. 9 also gives Isaiah 61:1 as cited in Luke 4:18.",
+      "required_result": "Identify the group as the combination appointed in no. 8. For example, \u201cLectionary no. 8 gives the readings, canticle and Alleluia for Year B.\u201d",
+      "severity": "advisory"
+    },
+    {
+      "id": "STU-PSALM85-LAND",
+      "location": "sections/90-apparatus.tex:24, description of the sung Psalm 85 (Vulgate 84)",
+      "problem": "\u201cThe thirsty land\u201d is presented alongside the meeting of justice and peace as something heard in this sung psalm. Verses 9\u201314 describe glory dwelling in the land, truth springing from it and the earth yielding fruit. They give no description of thirst.",
+      "required_result": "Use an image from the sung strophes, such as truth springing from the earth in verse 12, or omit \u201cthe thirsty land\u201d and keep the remaining two images.",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 2,
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "postconciliar",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "offerings",
+            "preface",
+            "communion",
+            "after-communion",
+            "advent-blessing"
+          ],
+          "key": "opening",
+          "kind": "front-matter",
+          "path": "sections/00-opening.tex",
+          "references": []
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "offerings",
+            "preface",
+            "communion",
+            "after-communion",
+            "advent-blessing"
+          ],
+          "key": "study-map",
+          "kind": "front-matter",
+          "path": "sections/01-map.tex",
+          "references": []
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "offerings",
+            "preface",
+            "communion",
+            "after-communion",
+            "advent-blessing"
+          ],
+          "key": "texts",
+          "kind": "appointed-text",
+          "path": "sections/20-texts.tex",
+          "references": [
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "offerings",
+            "preface",
+            "communion",
+            "after-communion",
+            "advent-blessing"
+          ],
+          "key": "treatment",
+          "kind": "proper-treatment",
+          "path": "sections/10-treatment.tex",
+          "references": [
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "offerings",
+            "preface",
+            "communion",
+            "after-communion",
+            "advent-blessing"
+          ],
+          "key": "witness-to-the-light",
+          "kind": "interpretive-lane",
+          "path": "sections/30-witness-to-the-light.tex",
+          "references": [
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "offerings",
+            "preface",
+            "communion",
+            "after-communion",
+            "advent-blessing"
+          ],
+          "key": "clothed-in-salvation",
+          "kind": "interpretive-lane",
+          "path": "sections/40-clothed-in-salvation.tex",
+          "references": [
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "offerings",
+            "preface",
+            "communion",
+            "after-communion",
+            "advent-blessing"
+          ],
+          "key": "comparison",
+          "kind": "front-matter",
+          "path": "sections/50-comparison.tex",
+          "references": []
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "offerings",
+            "preface",
+            "communion",
+            "after-communion",
+            "advent-blessing"
+          ],
+          "key": "chronology",
+          "kind": "terminal-apparatus",
+          "path": "generated/scriptural-date-location.tex",
+          "references": [
+            "research/chronology-annotations.tex",
+            "research/chronology-table.tex"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [],
+          "key": "apparatus",
+          "kind": "terminal-apparatus",
+          "path": "sections/90-apparatus.tex",
+          "references": [
+            "research/scope.md"
+          ]
+        }
+      ],
+      "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b",
+      "element_keys": [
+        "entrance",
+        "collect",
+        "first-reading",
+        "psalm",
+        "second-reading",
+        "acclamation",
+        "gospel",
+        "offerings",
+        "preface",
+        "communion",
+        "after-communion",
+        "advent-blessing"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "Augustine of Hippo",
+            "John Chrysostom",
+            "Thomas Aquinas",
+            "Ambrose of Milan"
+          ],
+          "carrying_authors": [
+            "Augustine of Hippo",
+            "John Chrysostom"
+          ],
+          "component_keys": [
+            "witness-to-the-light"
+          ],
+          "element_keys": [
+            "entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "offerings",
+            "preface",
+            "communion",
+            "after-communion",
+            "advent-blessing"
+          ],
+          "key": "witness-to-the-light",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ],
+          "title": "Why the light has a witness"
+        },
+        {
+          "authors": [
+            "Jerome",
+            "Thomas Aquinas",
+            "Ambrose of Milan",
+            "Bede",
+            "John Chrysostom"
+          ],
+          "carrying_authors": [
+            "Jerome",
+            "Thomas Aquinas"
+          ],
+          "component_keys": [
+            "clothed-in-salvation"
+          ],
+          "element_keys": [
+            "entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "offerings",
+            "preface",
+            "communion",
+            "after-communion",
+            "advent-blessing"
+          ],
+          "key": "clothed-in-salvation",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ],
+          "title": "The people dressed for a wedding"
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-chronology",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b",
+    "files": {
+      "src/common/chronology-comparison-table.tex": "ae9672c312eb8243a94716a0c149cb816760b5c5fe536f3370e35ca7f0bb4e76",
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/preamble.tex": "93c252c481a4938db4b70b9f09a0edeaa667a0db8bf94e643caa07e7f2b34619",
+      "src/common/propers-format.tex": "7fd57a91416b5e024011f781e2f124fa2fe07132fbec315abb6f5c0c323ceeec",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b/generated/scriptural-date-location.tex": "4de3a42983fd3671cd35ddfe2ed9309549dd8bbfec63bbd5d5f4a2ee3e93a482",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b/main.tex": "08dcbe89652752fc3ae286df06c3235dc73934cd4fdefe1e340be69fe2d3fb74",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b/research/chronology-annotations.tex": "2e8455fe76f403e54e4ba48145f747e4dadba0ba70936595e70b25ef1c362999",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b/research/chronology-table.tex": "3ea28b8839882c70ab339d61603cc057452297a99044bdc7437912d8f32dd138",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b/research/interpretations.md": "614b1fca6238d41153584e3143c499895d69ace522f984d41f6d9e38774b5b8e",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b/research/scope.md": "c2171e8b1deed1a1813c388c230a7881ff37ef593badd8a16a882df47abcfc2d",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b/research/source-bindings.toml": "b19654b00dd552981bccc0c9694d59b0322d6eafc37a5913a2c42586b58b78d2",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b/sections/00-opening.tex": "4f929e729c222fd55d7b6d3af1e94804dc3e840c53333fa3a59e2e585633d3a8",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b/sections/01-map.tex": "7c622be9c12268ccd9d669116eaf37e74ccc23cff2d8f1e439502edc0afd03d5",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b/sections/10-treatment.tex": "1636a04160cf732cbbaf17fddbdc84c2b9be319f34c8f450feedc1df993ca8f4",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b/sections/20-texts.tex": "dc92fd85fa470cfe54f51c255ecd1da751b431b14e4c3eb9ad71b268c6651aa7",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b/sections/30-witness-to-the-light.tex": "abead7d80ae34a87143551b7cc950199b6930c0cb10bcfd11dd344ab535a589f",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b/sections/40-clothed-in-salvation.tex": "7ea5a29d944052a7416440bbcd8d5d8c1a50ab938f90f73b7c0eb3d87ef9dd5a",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b/sections/50-comparison.tex": "e4f9a0ca1bd3a972ebbf6589eeccea04a1e7fcc32de7ef9afc2c0468ebf70e87",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b/sections/90-apparatus.tex": "39dda220154fbd55d99292d9f247c1710d33cc3017f0836dd017fc876712b094"
+    },
+    "generation_provenance": {
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "20",
+            "81d5ea24d5b46f918fcf703ca2c7f13dd9b7154fa34b674219fac23785449f64",
+            "31147b2117c42595",
+            "2814a0bc01126b31684e72ff8b32fce048da606a",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "provider": "gpt",
+    "review": "study",
+    "schema": 1
+  },
+  "stage": "study-review",
+  "summary": "The expansive study for the U.S. Third Sunday of Advent, Year B, passes source review. In sections 30 and 40 the reader can follow why the witness helps those who cannot yet recognize Christ (Augustine, Tractate II.5\u20138, and Chrysostom, Homily VI on John), and why both wedding figures can describe Christians receiving a gift (Jerome, Isaiah XVII on 61:10\u201311, and Aquinas, Isaiah 61 \u00a785021). Both interpretations develop the Mass and their own four senses. I checked the national readings, the rights-limited presentation, and the revised explanations against the Missal\u2019s sprinkling rubric, Augustine on Psalm 51, Jerome on Ezekiel 36, Bede on 1 Peter 1, Ambrose on Luke 1, Irenaeus III.17 and Cyril on Luke 4. The three advisories below concern local wording. This verdict covers the study source and excludes print and web presentation."
+}

@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v20
+WORKFLOW_DIGEST: 81d5ea24d5b46f918fcf703ca2c7f13dd9b7154fa34b674219fac23785449f64
+RUN_ID: 31147b2117c42595
+COMMIT: 2814a0bc01126b31684e72ff8b32fce048da606a
+STAGE: synthesis-preflight
+ITERATION: 1
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"2026-12-13","proper":"liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b","provider":"gpt","research_handoff":"none"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"SYN-NAZARETH-005","location":"sections/synthesis-05-commentary.tex:28, final two sentences","problem":"The phrase \u201cthat knowledge becomes their reason for questioning how he can make such a claim at home\u201d assigns the Nazareth congregation a motive more confidently than the cited narrative or the expansive study does. Luke 4:22 reports their wonder and their question about Joseph. Jesus then anticipates their demand for deeds like those at Capernaum. The explicit anger follows his examples of the widow and Naaman in verses 25\u201328.","required_result":"Use the reported question about Joseph and, if needed, Jesus' answer about a prophet's reception at home. His neighbors' familiarity and the envoys' knowledge of John's baptism still make the comparison intelligible.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

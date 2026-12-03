@@ -1488,6 +1488,10 @@ class OrientationContext(NamedTuple):
     label: str
     sources: tuple[str, ...]
     basis: str
+    whole_passage: bool = False
+
+    def evidence(self) -> tuple:
+        return self.scope, self.label, self.sources, self.basis
 
 
 class OrientationSetting(NamedTuple):
@@ -2017,27 +2021,39 @@ def _load_orientation_contexts(root: Path, books: dict[str, int]) -> tuple[Orien
     if not isinstance(data.get("contexts"), list):
         raise ChronologyError("orientation: contexts must be a list")
     contexts = []
+    scopes = []
     for index, raw in enumerate(data["contexts"]):
         where = f"orientation context {index + 1}"
         if not isinstance(raw, dict):
             raise ChronologyError(f"{where}: expected a mapping")
-        _keys(raw, {"scope", "label", "sources", "basis"}, where)
+        _keys(raw, {"scope", "label", "sources", "basis", "whole_passage"}, where)
+        whole_passage = raw.get("whole_passage", False)
+        if not isinstance(whole_passage, bool):
+            raise ChronologyError(f"{where}: whole_passage must be a boolean")
         context = OrientationContext(
             _scope(raw.get("scope"), where, books),
             _text(raw, "label", where, required=True),
             _sources(raw, where, required=True),
-            _text(raw, "basis", where, required=True))
+            _text(raw, "basis", where, required=True),
+            whole_passage)
         if len(context.label) > 100 or re.search(r"[0-9]|[\\{}]", context.label):
             raise ChronologyError(f"{where}: label must be concise plain prose without dates")
+        verses = set()
         for span in context.scope:
             if span.system != CANONICAL_SYSTEM or span.chapter is None or span.first is None or span.last is None:
                 raise ChronologyError(f"{where}: context requires an exact canonical verse scope")
-            for previous in contexts:
-                if any(_scope_covers(previous.scope, span.token, span.chapter, verse)
-                       for verse in range(span.first, span.last + 1)):
-                    raise ChronologyError(f"{where}: overlapping orientation descriptions")
+            verses.update((span.token, span.chapter, verse) for verse in range(span.first, span.last + 1))
+        for previous, previous_whole in scopes:
+            if verses.isdisjoint(previous):
+                continue
+            # A shorter appointment may have its own caption inside a broader
+            # one. Two ordinary captions or two competing overrides are ambiguous.
+            short, broad = (verses, previous) if whole_passage else (previous, verses)
+            if whole_passage == previous_whole or not short < broad:
+                raise ChronologyError(f"{where}: overlapping orientation descriptions")
+        scopes.append((verses, whole_passage))
         contexts.append(context)
-    return tuple(contexts)
+    return tuple(sorted(contexts, key=lambda context: not context.whole_passage))
 
 
 def _load_orientation_subject_labels(root: Path, subjects: set[str]) -> dict[str, str]:

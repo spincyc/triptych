@@ -552,6 +552,24 @@ outputs = ["synthesis"]
         self.assertEqual(report["documents"], 1)
         self.assertEqual(report["status"], "error")
 
+    def test_cli_accepts_leaf_as_an_alias_for_document(self):
+        # document-types names the same leaf with --leaf; either spelling selects it here.
+        self.write()
+        command = [sys.executable, str(ROOT / "tools/document-schema"), "list", "--root", str(self.root), "--json"]
+        selected = {}
+        for option in ("--document", "--leaf"):
+            process = subprocess.run(command + [option, "gpt/articles/faith/example"],
+                                     capture_output=True, text=True)
+            self.assertEqual(process.returncode, 0, process.stdout + process.stderr)
+            selected[option] = json.loads(process.stdout)
+        self.assertEqual(selected["--leaf"], selected["--document"])
+        self.assertEqual([record["id"] for record in selected["--leaf"]["records"]],
+                         ["gpt/articles/faith/example"])
+        missing = subprocess.run(command + ["--leaf", "gpt/articles/faith/missing"],
+                                 capture_output=True, text=True)
+        self.assertEqual(missing.returncode, 2)
+        self.assertIn("no document matches gpt/articles/faith/missing", missing.stdout)
+
     def test_optional_neutral_sources_do_not_change_provider_census_or_default(self):
         self.write()
         command = [sys.executable, str(ROOT / "tools/document-schema"), "check", "--root", str(self.root), "--json"]

@@ -2,7 +2,9 @@
 
 [Return to the library](../README.md)
 
-[Browse Mass propers by missal and translation](../liturgy/).
+Seasonal handbooks, Orders of Mass, calendars, sanctuary dictionaries, and proper studies for the 1962 and postconciliar Roman rites.
+
+**[Today’s Missal](../liturgy/day.html)** · [Browse Mass propers by missal and translation](../liturgy/).
 
 **[Eucharistic Books Through History](../history/?view=timeline)** — follow approved
 missals, service books, and recensions across Catholic rites on a shared year axis,

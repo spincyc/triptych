@@ -1,6 +1,210 @@
 schema_version = 1
 
 [[deliverables]]
+id = "claude-1962-03-advent-2026-12-13"
+owner = "PROJECT-WORK.md"
+promise = "Complete the Claude 1962 Third Sunday of Advent (03) proper-study workflow for Sunday 13 December 2026: produce the expansive study, concise study and homily with independent cold reviews and their web readers, publish to main and verify the deployment."
+state = "in_progress"
+
+  [[deliverables.requirements]]
+  id = "claude-03-authorized"
+  criterion = "The production plan records the maintainer's one-provider authorization for the exact Claude 03 identity."
+  status = "pass"
+  evidence = ["guidance/liturgy/propers-production-plan.md"]
+  check = "contains"
+  path = "guidance/liturgy/propers-production-plan.md"
+  needle = "- Authorized 2026-12-03: provider `claude`, identity `liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent`."
+
+  [[deliverables.requirements]]
+  id = "claude-03-native-acceptance"
+  criterion = "A real proper-study version-20 run for provider claude, identity liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent, date 2026-12-13, audience adult parish assembly, reaches ACCEPTED with every required fresh cold review, and its results are archived in the leaf with a cycles record."
+  status = "pass"
+  evidence = ["PROJECT-WORK.md", "workflows/reviews/claude-1962-03-production-2026-12-03/CYCLES.md", "src/claude/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/evaluations/proper-study-results/8c9751d023c6a0bb/record.md"]
+
+  [[deliverables.requirements]]
+  id = "claude-03-reviewed-publications"
+  criterion = "The expansive study, concise study and homily sources pass their gates and reviews; the web reader conversion is reviewed and current; the catalog, inventories and release records are current and the publication gates pass."
+  status = "pass"
+  evidence = ["PROJECT-WORK.md"]
+
+  [[deliverables.requirements]]
+  id = "claude-03-main-and-pages"
+  criterion = "The validated work reaches origin/main after the deploy gates pass locally, the Pages run (build, print-compile and deploy) succeeds, and the live reader routes match the local site build."
+  status = "open"
+  evidence = ["PROJECT-WORK.md"]
+
+[[deliverables]]
+id = "gpt-pc-s03-b-2026-12-13"
+owner = "PROJECT-WORK.md"
+promise = "Produce the GPT U.S. Third Sunday of Advent Year B study, concise guide and homily for 13 December 2026 through proper-study and publish the accepted work to main."
+state = "complete"
+
+  [[deliverables.requirements]]
+  id = "gpt-pc-s03-b-workflow"
+  criterion = "The dated PC-S03-B run reaches ACCEPTED after independent reviews of the research, study, concise guide, homily and web edition. The accepted archive verifies."
+  status = "pass"
+  evidence = [
+    "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b/evaluations/proper-study-results/31147b2117c42595/record.md",
+    "workflows/reviews/gpt-pc-s03-b-advent-2026-12-13/ARCHIVE-VERIFICATION.json",
+    "workflows/reviews/gpt-pc-s03-b-advent-2026-12-13/CYCLES.md",
+  ]
+
+  [[deliverables.requirements]]
+  id = "gpt-pc-s03-b-publication"
+  criterion = "All three editions pass source, native print compilation and release checks, reach origin/main and are verified on the live site."
+  status = "pass"
+  evidence = [
+    "library/novus-ordo-liturgy.md",
+    "workflows/reviews/gpt-pc-s03-b-advent-2026-12-13/NATIVE-PRINT/summary.json",
+    "release/publications/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b.json",
+    "release/publications/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b-synthesis.json",
+    "release/publications/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b-homily.json",
+    "release/public-alpha.json",
+    "PROJECT-WORK.md",
+  ]
+
+[[deliverables]]
+id = "claude-commerce-and-immaculate-conception-2026-11-30"
+owner = "PROJECT-WORK.md"
+promise = "Independently author, cold-review, remediate and integrate three Claude publications on the workspace branch: the faith article That Great and Terrible Commerce, a mariology monograph on the Immaculate Conception, and the 1962 F03 Immaculate Conception three-document proper study for Tuesday 8 December 2026, with source, schema, reader and native-print gates passing; on 2026-12-02 the maintainer asked for the work to be reconciled and pushed to main."
+state = "complete"
+
+  [[deliverables.requirements]]
+  id = "claude-f03-authorized"
+  criterion = "The production plan records the maintainer's one-provider authorization for the exact Claude F03 identity."
+  status = "pass"
+  evidence = ["guidance/liturgy/propers-production-plan.md"]
+  check = "contains"
+  path = "guidance/liturgy/propers-production-plan.md"
+  needle = "- Authorized 2026-11-30: provider `claude`, identity `liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception`."
+
+  [[deliverables.requirements]]
+  id = "claude-that-great-and-terrible-commerce"
+  criterion = "src/claude/articles/faith/that-great-and-terrible-commerce is independently authored from tracked, verified witnesses under the articles profile, passes an independent blind cold review after remediation, is linked in library/faith.md, and passes its schema, source, reader-edition and native-print gates."
+  status = "pass"
+  evidence = ["PROJECT-WORK.md", "src/claude/articles/faith/that-great-and-terrible-commerce/research/cold-review.md", "src/claude/articles/faith/that-great-and-terrible-commerce/research/source-audit.md", "library/faith.md"]
+
+  [[deliverables.requirements]]
+  id = "claude-immaculate-conception-monograph"
+  criterion = "src/claude/theology/mariology/immaculate-conception is independently authored from tracked, verified witnesses under the mariology profile without restating the Claude Four Marian Dogmas chapter, passes an independent blind cold review after remediation, is linked in library/mariology.md, and passes its schema, source, reader-edition and native-print gates."
+  status = "pass"
+  evidence = ["PROJECT-WORK.md", "src/claude/theology/mariology/immaculate-conception/research/cold-review.md", "src/claude/theology/mariology/immaculate-conception/research/source-audit.md", "library/mariology.md"]
+
+  [[deliverables.requirements]]
+  id = "claude-f03-native-acceptance"
+  criterion = "A real proper-study version-20 run for provider claude, identity liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception, date 2026-12-08, audience adult parish assembly, reaches ACCEPTED with every required fresh cold review, and its results are archived in the leaf with a cycles record."
+  status = "pass"
+  evidence = ["PROJECT-WORK.md", "workflows/reviews/claude-1962-f03-production-2026-11-30/CYCLES.md", "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/evaluations/proper-study-results/fd80daa91a9048d8/record.md"]
+
+  [[deliverables.requirements]]
+  id = "claude-commerce-ic-integration"
+  criterion = "Claude source inventories, browser products, release bindings and the corpus index are current over the integrated branch, and the source, promised-deliverable, public-site and native-print gates pass on the committed branch head."
+  status = "pass"
+  evidence = ["PROJECT-WORK.md", "src/sources/inventories/claude-publications-v1.toml", "release/browser-products.json"]
+
+  [[deliverables.requirements]]
+  id = "claude-commerce-ic-live"
+  criterion = "The three publications reach origin/main as a fast-forward after the deploy gates pass locally, the Pages run succeeds, and the live web readers, print pages and library pages of all five editions match the local site build."
+  status = "pass"
+  evidence = ["PROJECT-WORK.md"]
+
+[[deliverables]]
+id = "claude-commerce-ic-followups-2026-12-03"
+owner = "PROJECT-WORK.md"
+promise = "Do every item left open when the Claude Commerce and Immaculate Conception publications were pushed, as the maintainer asked on 2026-12-03: correct the F03 study's first-revision advisories with independent review, register and bind the monograph's unregistered witnesses that can be lawfully obtained, carry out the lanes' tooling notes, remove the lane worktrees, and publish to main, verified live."
+state = "complete"
+
+  [[deliverables.requirements]]
+  id = "claude-f03-correction-reviewed"
+  criterion = "The eight first-revision advisories of the F03 CYCLES.md are corrected in every edition where they occur, an independent review passes every changed sentence and record, and a fresh inspection of the changed study reader passes."
+  status = "pass"
+  evidence = ["PROJECT-WORK.md", "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/research/production-review.md", "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/web-edition.toml"]
+
+  [[deliverables.requirements]]
+  id = "claude-ic-witnesses-registered"
+  criterion = "PG 96, 97 and 100, Rhalles-Potles vol. 1 and Mazzocchi vol. 3 are registered with containment entries and bound to the monograph; PL 159, Liturgica Historica and the 1851 Baltimore Concilia have containment entries; and the monograph defects the registration exposed are corrected under an independent review that passes."
+  status = "pass"
+  evidence = ["PROJECT-WORK.md", "src/sources/inventories/source-containment-v1.toml", "src/claude/theology/mariology/immaculate-conception/research/source-audit.md", "src/claude/theology/mariology/immaculate-conception/research/cold-review.md"]
+
+  [[deliverables.requirements]]
+  id = "claude-lane-tooling-notes"
+  criterion = "The five tooling notes the Commerce and monograph lanes left are implemented, each with a test that fails on the old code, or documented in the owning guidance."
+  status = "pass"
+  evidence = ["PROJECT-WORK.md", "guidance/web-editions.md"]
+
+  [[deliverables.requirements]]
+  id = "claude-commerce-ic-followups-live"
+  criterion = "The work reaches origin/main as a fast-forward after the deploy gates pass locally, the Pages run succeeds, and the live readers, print pages and source pages it changed match the local site build."
+  status = "pass"
+  evidence = ["PROJECT-WORK.md"]
+
+[[deliverables]]
+id = "septuagint-source-cross-index-2026-12-01"
+owner = "guidance/bibles-for-agents.md"
+promise = "Identify, source, index and cross-index the Septuagint with edition-native text and the Catena's book and commentary records."
+state = "complete"
+
+  [[deliverables.requirements]]
+  id = "witnesses"
+  criterion = "Every member of the selected Greek witness is accounted for with an authoritative edition identity, native locators and checked acquisition and reuse evidence. Material absent from the edition is named where it affects coverage."
+  status = "pass"
+  evidence = ["src/sources/works/swete/old-testament-in-greek", "THIRD_PARTY.md"]
+
+  [[deliverables.requirements]]
+  id = "cross-index"
+  criterion = "Offline lookups work in native and canonical directions, distinguish recensions and appendices, preserve native verse designations and use only reviewed verse correspondences."
+  status = "pass"
+  evidence = ["tools/index-bible", "docs/septuagint-index.md", "src/sources/inventories/septuagint-crosswalk-v1.toml"]
+
+  [[deliverables.requirements]]
+  id = "commentary"
+  criterion = "All 46 Catholic Old Testament books can be traced to their held Catena fragments and reviewed source leads, with specific witness qualifications."
+  status = "pass"
+  evidence = ["src/sources/commentary/septuagint-book-witnesses.yaml", "src/sources/commentary/fragment-loci.yaml"]
+
+  [[deliverables.requirements]]
+  id = "verification"
+  criterion = "Replay the coverage, source, resolver and generated-index checks on the local branch and record significant limitations."
+  status = "pass"
+  evidence = ["PROJECT-WORK.md", "tools/tests/test_septuagint.py", "tools/tests/test_septuagint_crosswalk.py", "release/browser-products.json", "src/index/corpus/index.json"]
+
+  [[deliverables.requirements]]
+  id = "main-publication"
+  criterion = "Reconcile the Catena and Septuagint changes with current main, push the verified tree to GitHub main, and verify the automatic Pages deployment and live Catena."
+  status = "pass"
+  evidence = ["PROJECT-WORK.md", "docs/septuagint-index.md", "release/browser-products.json"]
+
+[[deliverables]]
+id = "catena-held-loci-and-navigation-2026-11-30"
+owner = "guidance/catena.md"
+promise = "Resolve documented Catena source and cross-reference holds where the witnesses permit, and repair reproducible reading and navigation defects."
+state = "complete"
+
+  [[deliverables.requirements]]
+  id = "source-review"
+  criterion = "The English source candidates reviewed have evidence-based dispositions. Any newly admitted text identifies its edition, translator, natural unit and publication basis."
+  status = "pass"
+  evidence = ["src/sources/commentary/held-passage-review.yaml", "src/sources/commentary/translation-absences.yaml", "src/sources/commentary/fragment-loci.yaml"]
+
+  [[deliverables.requirements]]
+  id = "multiple-loci"
+  criterion = "Review the eleven held multiple-locus candidates against their texts. The admitted relations reach each reviewed address in both readers, preserve a single fragment identity and exclude gaps and incidental citations."
+  status = "pass"
+  evidence = ["scripts/_catena.py", "src/web/browser/catena/catena-model.js", "tools/tests/test_catena_projection.py", "tools/tests/test_lectern_catena_snippets.py"]
+
+  [[deliverables.requirements]]
+  id = "reader-navigation"
+  criterion = "Reproduce and repair passage navigation and disclosure problems on the Catena reader and verify the resulting interactions."
+  status = "pass"
+  evidence = ["src/web/browser/catena/catena.js", "tools/tests/catena_recovery_focus_gate.mjs", "tools/tests/test_catena_production.py"]
+
+  [[deliverables.requirements]]
+  id = "integrated-checks"
+  criterion = "Verify the affected source, index, browser products and reading paths on the local workspace branch and record the measured outcome and remaining source limits."
+  status = "pass"
+  evidence = ["PROJECT-WORK.md", "release/browser-products.json", "src/index/readers.json", "src/index/commentary/catalog.json"]
+
+[[deliverables]]
 id = "gpt-1962-advent-3-2026-12-13"
 owner = "PROJECT-WORK.md"
 promise = "Run the GPT 1962 propers workflow for the Third Sunday of Advent on 13 December 2026 and publish the reviewed study, concise companion and homily to main."
@@ -51,19 +255,19 @@ state = "complete"
 [[deliverables]]
 id = "claude-bede-in-marci-locus-pattern-2026-11-30"
 owner = "PROJECT-WORK.md"
-promise = "Widen the locus pattern of work.bede.in-marci-evangelium-expositio to the whole of Mark, with the six Claude leaves whose reviewed bindings pin its fingerprint reviewed and repinned, as the maintainer decided on 2026-11-30; held from main until the GPT and Gemini owners repin their nine bindings."
-state = "in_progress"
+promise = "Widen the locus pattern of work.bede.in-marci-evangelium-expositio to the whole of Mark, with the six Claude leaves whose reviewed bindings pin its fingerprint reviewed and repinned, as the maintainer decided on 2026-11-30; on 2026-12-02 the maintainer authorized the re-pin of the ten GPT and Gemini bindings so that it reaches main."
+state = "complete"
 
   [[deliverables.requirements]]
   id = "claude-bede-in-marci-claude-repins"
   criterion = "The widened pattern and the reviewed repins of the six Claude leaves' bindings (1962 66, 67, 68; postconciliar pc-s01 Year B, pc-s02 Year B, pc-s55 Year A) are committed on the feature branch with an independent review."
-  status = "open"
+  status = "pass"
   evidence = ["PROJECT-WORK.md"]
 
   [[deliverables.requirements]]
   id = "claude-bede-in-marci-main"
-  criterion = "The change reaches origin/main after the GPT and Gemini owners have repinned their nine bindings and the deploy gates pass."
-  status = "open"
+  criterion = "The change reaches origin/main, with the ten GPT and Gemini bindings re-pinned on the maintainer's 2026-12-02 authority, after the deploy gates pass, and is verified live."
+  status = "pass"
   evidence = ["PROJECT-WORK.md"]
 
 [[deliverables]]

@@ -365,10 +365,10 @@ class StudyPreflightTests(StudyLeaf, unittest.TestCase):
     def test_approximate_default_claim_does_not_authorize_exact_prose(self):
         self.write_provenance(version="6")
         self.corpus()
-        self.write("research", "The article gives A.D.~38--45.\n")
+        self.write("research", "The article gives A.D.~40--42.\n")
         problems, _ = self.check("chronology-claims-supported", "research")
         self.assertIn("manual chronology date", " ".join(problems))
-        self.write("research", "The article gives about A.D.~38--45.\n")
+        self.write("research", "The article gives about A.D.~40--42.\n")
         self.assertEqual(
             self.check("chronology-claims-supported", "research")[0], []
         )

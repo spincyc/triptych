@@ -1,0 +1,1251 @@
+# Reusable-source dispositions for this leaf's research bindings
+# (proper-study-source-dispositions-v1). One or more rows per binding in
+# research/source-bindings.toml, pinned to that binding's digest and to its
+# source's reviewed fingerprint. Written by the source-registration stage
+# (iteration 0) of run fd80daa91a9048d8 on 2026-11-30, for the 35 bindings the
+# research stage left and the four this stage appended (Eales's English of St
+# Bernard's letter to Lyons and the three dated Ordos). Reconciled by the same
+# stage's iteration 2 (2026-11-30) after the research stage's iteration 1
+# changed bindings 4, 7, 8, 17, 18, 21, 24 and 34 and appended bindings 40-44:
+# each changed binding was reread against its row before the pin was replaced;
+# Augustine's De civitate Dei XVII.20 on Prov 9:1-6 was admitted; and the
+# Jerome candidate moved to the page image of the PL 24 scan, with its natural
+# extent corrected to Isa 61:10-11 from the printed lemma (Vers. 10, 11.).
+# Reconciled again by the same stage's iteration 3 (2026-11-30) after the
+# research stage's iteration 2 changed bindings 17, 18, 21 and 33 and appended
+# bindings 45-60: the four changed bindings were reread against their rows
+# before their pins were replaced (no source fingerprint had moved); rows were
+# written for the sixteen new bindings; binding 46's context was corrected
+# (Cyril of Jerusalem has an author-standing row). No passage was registered:
+# the two best candidates (Augustine, De doctrina christiana III.31.44; Ambrose,
+# De excessu fratris II.119) lie inside constituent segments the library holds,
+# but neither work has a harvest alias group, so neither could take a Catena
+# edge, and a verified passage without an edge needs a record-level
+# applicability review in src/sources/commentary/held-passage-review.yaml,
+# a shared review record this stage does not write.
+# Reconciled again by the same stage's iteration 4 (2026-11-30) after the
+# research stage's iteration 3 changed bindings 4 (Mame 1922, the Preface's
+# differences listed) and 8 (Lasance, the Preface No. 11 at pp. 814-815): each
+# was reread against its row before its pin was replaced, and row 8 now names
+# the Preface. The ten NPNF and ANF CCEL texts that pass searched and read were
+# registered as tracked artifacts, and rows were written for their bindings
+# 61-70. No passage was registered or admitted: none of the new candidates has
+# a constituent segment, a work record (except Tertullian's Adversus
+# Marcionem) or a harvest alias group.
+#
+# admitted        the verified passage named has a canonical Scripture edge in
+#                 src/sources/commentary/fragment-loci.yaml; the seven admitted
+#                 here (Ambrose on Luke 1:26-29, Augustine on Psalms 29 and 86
+#                 and on Proverbs 9) were registered by this stage from the
+#                 bound tracked bytes
+# deferred        read here (and used, unless the row says otherwise), but not
+#                 yet an admissible Catena fragment; missing_criteria says what
+#                 is still needed
+# not-commentary  liturgical text, Bible text, translation control, a dated
+#                 Ordo, liturgical history, systematic or magisterial doctrine,
+#                 a locating aid, or a zero-hit search; no fragment claim is made
+#
+# Missing criteria used below:
+#   passage-record           no passage record holds the excerpt
+#   page-image-collation     read on an uncorrected OCR text layer, not collated
+#                            with a page image or a checked transcription
+#   natural-excerpt-boundary the excerpt's natural extent in the work is not fixed
+#   author-standing          the author has no row in
+#                            src/sources/inventories/author-standing-v1.toml, so
+#                            the Catena's Catholic-scope policy reports him
+#                            unreviewed
+#   source-attribution       the commentator's words at this locus reproduce an
+#                            earlier Father's, checked or suspected, and no
+#                            decision records how the borrowed wording is hung
+#   checked-transcription    the unit's bounds are fixed on the page image, but its
+#                            whole wording has not been transcribed and checked
+#   english-translation-record  no English witness of the unit has been sought,
+#                            and no absence is recorded in
+#                            src/sources/commentary/translation-absences.yaml
+#   constituent-segment      the bound container (an NPNF volume) prints the
+#                            work, but no edition and segment record identify
+#                            the constituent inside it, so no passage can be
+#                            controlled by these bytes; the row says when the
+#                            work record itself is missing
+#   harvest-alias-group      the work has no group in
+#                            src/sources/commentary/work-aliases.yaml, which
+#                            `catena check` requires a fragment's work_alias to
+#                            name; groups are derived from the commentary
+#                            harvest ledger, which this stage does not run, and
+#                            none is made by hand
+#   author-identity          the text is printed among a Father's dubious or
+#                            spurious writings; its author is not identified,
+#                            so no author-standing row can be found for it,
+#                            and its date of composition is not established
+#   scripture-extent         the candidate was read at a search hit inside a
+#                            whole homily, and the Scripture the whole unit
+#                            expounds has not been fixed, so no candidate
+#                            extent is given
+#   controller-wording       (rejected rows) the bound bytes cannot control the
+#                            excerpt's wording; the candidate is queued on another
+#                            binding
+#
+# rejected        the bound witness cannot control the candidate; the row names
+#                 the binding on which the same candidate is queued
+
+schema = 1
+contract = "proper-study-source-dispositions-v1"
+document = "liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"
+numbering = "vulgate"
+
+[[sources]]
+id = "missale-1962-immaculate-conception-text-control"
+binding_index = 1
+binding_sha256 = "1654bf6659691e3a7b6ecb50e7414c2fe6ab8adc9a20da00dde600f71a3f69f1"
+source_id = "artifact.catholic-church.missale-romanum.vatican-typica-1962.cmaa-facsimile-pdf"
+source_fingerprint = "sha256:489586789f24da05ee18ba23686f134dd71e18c7a91bd4b22190fa922d10dd76"
+locus = "In Conceptione immaculata B. M. V., printed pp. 437-438; Tabula orationum p. 425; Dominica II Adventus pp. 3-4; Praefatio de B. Maria Virgine p. 294"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The 1962 typical edition is the liturgical text studied and its text control; it is not commentary on Scripture."
+
+[[sources]]
+id = "missale-1962-immaculate-conception-collation-record"
+binding_index = 2
+binding_sha256 = "522532d7463711feec33d8f870b487b01de0c571d994f48a4ef8c95ce665899c"
+source_id = "passage.catholic-church.missale-romanum.vatican-typica-1962.immaculate-conception-selected-feast-four-propers-word-collation-2026-10-20"
+source_fingerprint = "sha256:2d2687a757e8e15ed0390ca372639a248044283d1fc35d1f018eafc68e219fb7"
+locus = "Collect, Secret, Communion and Postcommunion, PDF pp. 518-519"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "An earlier verification record of four of the feast's texts; liturgical text, not commentary."
+
+[[sources]]
+id = "missale-1962-advent-2-orations"
+binding_index = 3
+binding_sha256 = "dca130f832e071186c1834557bb12624393e5457c75f970509df8e1086948c7a"
+source_id = "passage.catholic-church.missale-romanum.vatican-typica-1962.temporal-advent-2-orations"
+source_fingerprint = "sha256:72502bee0c804dbdcf289e404970a0523a61b505c3fb9661d2346b7951cef775"
+locus = "Collect p. 3 no. 12; Secret p. 4 no. 18; Postcommunion p. 4 no. 20"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The 1962 home of the commemorated Advent orations; liturgical text, not commentary."
+
+[[sources]]
+id = "mame-1922-immaculate-conception-pages"
+binding_index = 4
+binding_sha256 = "f8e684f28cb2e217aa3b5a9ec84df9f6c9210be39993ea4871c0459583b86a67"
+source_id = "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ia-scan-pdf-9873693a"
+source_fingerprint = "sha256:11fde86ecd5f8addfdc68c4cb278118f703a47704b35a8e5b415b311400fc070"
+locus = "Die 8 decembris, printed pp. 493-495; Praefatio de B. Maria Virgine pp. 296-297, ending on p. 298"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The public-domain printing that carries the Latin of the feast and the Preface; liturgical text, not commentary."
+
+[[sources]]
+id = "mame-1922-immaculate-conception-four-propers-derivative"
+binding_index = 5
+binding_sha256 = "6bd97ebf7a96eee757067e9869cf35de4ae9d572c225174d997eae5de30d56f2"
+source_id = "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.immaculate-conception-four-propers-la-checked-18084e74"
+source_fingerprint = "sha256:e3c6620456fe366f80a5d008c9b62ddeb1f255e7c44f5537ccbb911ad5609d0c"
+locus = "Collect, Secret, Communion and Postcommunion"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Checked derivative of the Mame pages; liturgical text, not commentary."
+
+[[sources]]
+id = "editorial-projection-immaculate-conception-four-propers"
+binding_index = 6
+binding_sha256 = "4a0e990350d5da13df661885d00c1e05208c948d15a524acb20b1d4c9f031f6c"
+source_id = "artifact.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-10-20.immaculate-conception-four-propers-5f582ed9"
+source_fingerprint = "sha256:f6015d1bbbfc630a9d4137724b7d6a438ac1b6274f90efbd3c23a6fff39a58a2"
+locus = "Collect, Secret, Communion and Postcommunion"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The project's projection of the four bodies in 1962 spelling; liturgical text, not commentary."
+
+[[sources]]
+id = "pustet-1862-conception-masses"
+binding_index = 7
+binding_sha256 = "63d3ce7f8fa2f60334affd2ebdcda9e07aaf44c40283d021cbb9290225983e2d"
+source_id = "artifact.catholic-church.missale-romanum.pustet-ratisbon-1862.missale-romanum-1862-text-f34bc7cf"
+source_fingerprint = "sha256:efd4426beabe5385be4e5df4542255c488fe460dee069ab999231255702d5b0f"
+locus = "Festa Decembris, In Festo Conceptionis, pp. 371-373; Missae pro aliquibus locis, In Festo Immaculatae Conceptionis, about pp. [111]-[113]; the bound supplement Gaudens gaudebo and the following Festa novissima with their 1866 attestation; the publisher's note on the 1856 basis; the Advent II Collect"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Text layer of a typical-edition printing read for the formulary's transmission and for what it shows of the dating of the supplement; liturgical text and its printing history, not commentary."
+
+[[sources]]
+id = "lasance-1945-immaculate-conception-english"
+binding_index = 8
+binding_sha256 = "891b317242a53a0d76d2db5eb4400a2ba1cb7873d9af024e05112050c08777b7"
+source_id = "artifact.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.internet-archive-facsimile-pdf-6cf3c3d0"
+source_fingerprint = "sha256:376ca4e5db5bd3291c6c11b085c73dafdd1a09a8a7af523652257183cc25d645"
+locus = "Dec. 8, printed pp. 851-854; Second Sunday of Advent, pp. 106-107 and 109; Accounts of Feasts and Lives of Saints, Dec. 8, printed p. 1751; Special Prefaces, 11. Preface of the Blessed Virgin, printed pp. 814-815"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The English translation control of the Mass texts and of the Preface of the Blessed Virgin (No. 11, to which the feast page directs; it prints no English for the Conception's insertion), and the hand missal's note on the feast (p. 1751) read for the year of the Mass Gaudens gaudebo; a translation of liturgical text and a note of liturgical history, not commentary."
+
+[[sources]]
+id = "vulgate-isaias-61-62-context"
+binding_index = 9
+binding_sha256 = "065354d1774868fa3f33a2d9818e083a1cb973a77107e109115aa30498fa90fd"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-27-isaias-0eb1c68d"
+source_fingerprint = "sha256:c8ebe298666fd689c0132d046e7f8fa2dfd6c20878929f328179eceec44e8ef5"
+locus = "Is.61.1-11; Is.62.1-5"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Bible text read as the context of the Introit antiphon; not commentary."
+
+[[sources]]
+id = "vulgate-psalms-29-86-context"
+binding_index = 10
+binding_sha256 = "06afcab05d7dc24b68c419bfd3dd9253e3a408b8907321f2cbf772fefc6e68cb"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-21-psalms-d20e21f8"
+source_fingerprint = "sha256:1481d71b5253d2bf9644408f82c40a7cd90fce2191d6586d9fa24b0f62d49130"
+locus = "Ps.29.1-13; Ps.86.1-7"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Bible text read as the context of the Introit verse and the Communion; not commentary."
+
+[[sources]]
+id = "vulgate-proverbs-8-context"
+binding_index = 11
+binding_sha256 = "8b7a669ec72cc1d423d3f8369526542a8b7624e0cd8da3accc4f2151d452e793"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-22-proverbs-36a7353f"
+source_fingerprint = "sha256:d3e5b28e416db87362a8546947249ec430f2c20519e9ddd053a88449da263425"
+locus = "Prov.8.1-36"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Bible text read as the context of the Lesson; not commentary."
+
+[[sources]]
+id = "vulgate-judith-13-15-context"
+binding_index = 12
+binding_sha256 = "c9bb44893a644bffc7af8ed85f65fb41fe96f4e27719f795895a9f4b6d2befad"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-18-judith-c271f5df"
+source_fingerprint = "sha256:9ed4805df154dede90e044e7cc6813ae6d4236ba3b5392ad34796f8e36bee0bf"
+locus = "Jdt.13.14-31; Jdt.15.8-13"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Bible text read as the context of the Gradual; not commentary."
+
+[[sources]]
+id = "vulgate-canticle-4-context"
+binding_index = 13
+binding_sha256 = "298da9bdeb01f3eb1d20f9c7d8873132baf317292e26b957917f78e3626a1952"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-24-canticle-of-canticles-cbb93891"
+source_fingerprint = "sha256:f5b1259590b0a5b3904017bb478a20dde6861ca937559ef467c3b5ed49d8d681"
+locus = "Cant.4.1-8"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Bible text read as the context of the Alleluia; not commentary."
+
+[[sources]]
+id = "vulgate-luke-1-context"
+binding_index = 14
+binding_sha256 = "4de081e06eaecb4c3e0683e38c098061adae3ab6a68116763b1e46737c0719b4"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-49-luke-28ae5d9a"
+source_fingerprint = "sha256:c5eb7131bf4e265eeb034ea4bcbceb09f8cddff2c696746f2b4545321b823993"
+locus = "Luke.1.26-38; Luke.1.46-55"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Bible text read as the context of the Gospel, Offertory and Communion; not commentary."
+
+[[sources]]
+id = "ambrose-expositio-lucae-2-1-7"
+binding_index = 15
+binding_sha256 = "080a7d75ea8ca6572b11b305ae04011e606992e6ec986a2d704acb334f8d26fc"
+source_id = "artifact.ambrose.expositio-evangelii-secundum-lucam.latin-migne-corpus-corporum-web-2026-09-05.wikisource-liber-ii-4084596e"
+source_fingerprint = "sha256:3847ea12c5eedcafb3dc33024c78f997d518de28e1a0f88b547de5e54777886e"
+locus = "Book II, sections 1-7, under the lemma (Vers. 26, 27.); tracked wikitext lines 20 and 22"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Ambrose's own Latin under the printing's lemma on Luke 1:26-27, registered by this stage as a verified passage over a checked transcription of the tracked book II bytes, with its canonical edge Luke 1:26-27. Section 7 reads the betrothed virgin as the type of the Church, immaculata sed nupta; reading A and C."
+passage_ids = ["passage.ambrose.expositio-evangelii-secundum-lucam.latin-migne-corpus-corporum-web-2026-09-05.luke-1-26-27"]
+
+[[sources]]
+id = "ambrose-expositio-lucae-2-8-9"
+binding_index = 15
+binding_sha256 = "080a7d75ea8ca6572b11b305ae04011e606992e6ec986a2d704acb334f8d26fc"
+source_id = "artifact.ambrose.expositio-evangelii-secundum-lucam.latin-migne-corpus-corporum-web-2026-09-05.wikisource-liber-ii-4084596e"
+source_fingerprint = "sha256:3847ea12c5eedcafb3dc33024c78f997d518de28e1a0f88b547de5e54777886e"
+locus = "Book II, sections 8-9, under the lemma (Vers. 28, 29.); tracked wikitext lines 25, 26 and 28"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Ambrose's own Latin under the printing's lemma on Luke 1:28-29, registered by this stage as a verified passage with its canonical edge Luke 1:28-29: soli Mariae haec salutatio servabatur; she alone is called full of grace, ut gratiae repleretur auctore."
+passage_ids = ["passage.ambrose.expositio-evangelii-secundum-lucam.latin-migne-corpus-corporum-web-2026-09-05.luke-1-28-29"]
+
+[[sources]]
+id = "augustine-enarratio-29-1-2"
+binding_index = 16
+binding_sha256 = "cb9c6d3bc30462f10316322c3b151d07f0cd03da2526bc24705b8ef8ea1cd713"
+source_id = "artifact.augustine.enarrationes-in-psalmos.english-npnf8-ccel-web-2026-09-05.ccel-npnf108-text-d6841950"
+source_fingerprint = "sha256:0a8fd6a45c963c52d5c8d09497820cfb88e5bf59d3a86a8a573856782e822f37"
+locus = "Psalm XXX (Vulgate 29), first exposition, sections 1-2; CCEL lines 7470-7481"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Verified English passage in the anonymous NPNF translation of Psalms I-XXX, registered by this stage over a new segment of the bound CCEL text, with its canonical edge Ps 29:1-2: the title is the joy of the Resurrection of the Lord and of the whole Church, and it is whole Christ who speaks the verse."
+passage_ids = ["passage.augustine.enarrationes-in-psalmos.1888-english-npnf-anonymous-first-thirty.29.1-2"]
+
+[[sources]]
+id = "augustine-enarratio-86-1-2"
+binding_index = 16
+binding_sha256 = "cb9c6d3bc30462f10316322c3b151d07f0cd03da2526bc24705b8ef8ea1cd713"
+source_id = "artifact.augustine.enarrationes-in-psalmos.english-npnf8-ccel-web-2026-09-05.ccel-npnf108-text-d6841950"
+source_fingerprint = "sha256:0a8fd6a45c963c52d5c8d09497820cfb88e5bf59d3a86a8a573856782e822f37"
+locus = "Psalm LXXXVII (Vulgate 86), sections 1-2; CCEL lines 42920-42984"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Verified English passage in Coxe's condensed NPNF I.8, registered by this stage over a new segment of the bound CCEL text, with its canonical edge Ps 86:1: the city whose citizens we are, founded on the Apostles and Prophets with Christ the corner stone, the heavenly Jerusalem which is the mother of us all."
+passage_ids = ["passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-86.1-2"]
+
+[[sources]]
+id = "augustine-enarratio-86-5"
+binding_index = 16
+binding_sha256 = "cb9c6d3bc30462f10316322c3b151d07f0cd03da2526bc24705b8ef8ea1cd713"
+source_id = "artifact.augustine.enarrationes-in-psalmos.english-npnf8-ccel-web-2026-09-05.ccel-npnf108-text-d6841950"
+source_fingerprint = "sha256:0a8fd6a45c963c52d5c8d09497820cfb88e5bf59d3a86a8a573856782e822f37"
+locus = "Psalm LXXXVII (Vulgate 86), section 5; CCEL lines 43083-43119"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Verified English passage, registered by this stage, with its canonical edge Ps 86:3-4: very excellent things are spoken of the city of God because all nations are gathered into it; the earthly city exhibited the emblem. The Communion's Gloriosa dicta sunt de te is this verse."
+passage_ids = ["passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-86.5"]
+
+[[sources]]
+id = "augustine-enarratio-86-6"
+binding_index = 16
+binding_sha256 = "cb9c6d3bc30462f10316322c3b151d07f0cd03da2526bc24705b8ef8ea1cd713"
+source_id = "artifact.augustine.enarrationes-in-psalmos.english-npnf8-ccel-web-2026-09-05.ccel-npnf108-text-d6841950"
+source_fingerprint = "sha256:0a8fd6a45c963c52d5c8d09497820cfb88e5bf59d3a86a8a573856782e822f37"
+locus = "Psalm LXXXVII (Vulgate 86), section 6; CCEL lines 43121-43148"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Verified English passage, registered by this stage, with its canonical edge Ps 86:5: the man born in her is the Most High who founded her; as He created a mother of whom He would be born, so He founded a city in which He would be born."
+passage_ids = ["passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-86.6"]
+
+[[sources]]
+id = "augustine-de-natura-et-gratia-36-42"
+binding_index = 17
+binding_sha256 = "9d8a5c93bf6f4c164d1d6f06bf2cfc4b5b8c34a67218a1a93c064c4192951d85"
+source_id = "artifact.nicene-and-post-nicene-fathers.series-1-volume-5.ccel-web-2026-09-17.ccel-text-bf3dd167"
+source_fingerprint = "sha256:2faecd3dc73e33988e6c7ac3abd9fc216c3cce4161daa677940ab8a88e44baef"
+locus = "De natura et gratia, ch. 42 [XXXVI] (= 36.42)"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Anti-Pelagian argument excepting the Virgin from the question of sins; it expounds no passage of Scripture. The study uses it, in the NPNF English only, for Augustine's part of the first clause of Reading A (the exception from any question of sin, and the abundant grace to overcome sin conferred on her who conceived and bore the sinless One), not as a commentary fragment; out of honour to the Lord is his reason for raising no question of her sins, and he is not credited with the grace's source or motive."
+
+[[sources]]
+id = "jerome-in-isaiam-17-61-10-11-ocr"
+binding_index = 18
+binding_sha256 = "2e1f762a077fabf3bf4dcef2a4bb3ddf9b8cf1ab6e48fae8615c82fa93102d3e"
+source_id = "artifact.jacques-paul-migne.patrologia-latina-volume-24.paris-1865.ia-djvu-ocr-7be28ebd"
+source_fingerprint = "sha256:80a89a5452671287575c7cc8f44008906ff16cbcc370048c23fe2db70bff2284"
+locus = "Commentarii in Isaiam XVII, the comment under the lemma (Vers. 10, 11.), PL 24 cols. 626 B-627 B; OCR physical lines about 43284-43285 at the sentence read"
+relationship = "direct-exegesis"
+disposition = "rejected"
+reason = "The OCR text layer cannot control the wording of a Catena excerpt: at the sentence read it prints iniroiUiciusr Seclesia, Ciiriati reipondero seniionlbus for introducitur Ecclesia, Christi respondere sermonibus. Rejected as the controller only. The same candidate is queued on the page image of the registered scan (binding 40, row jerome-in-isaiam-17-61-10-11), and the OCR's use here as a locating and reception witness is unchanged."
+missing_criteria = ["controller-wording"]
+scripture_extents = [{ token = "Is", first_chapter = 61, first_verse = 10, last_chapter = 61, last_verse = 11 }]
+
+[[sources]]
+id = "athanasius-contra-arianos-2-44-45"
+binding_index = 19
+binding_sha256 = "025c7974b8be98c531c0acbedf7cb4429f8312ad2891109dcee5c156a7afab14"
+source_id = "artifact.nicene-and-post-nicene-fathers.series-2-volume-4.new-york-1892.ia-djvu-text-ae54c8ba"
+source_fingerprint = "sha256:5354531f039ee8d7dbd731740d8cca901f9a882e3c0e0590973d2786d408f7a7"
+locus = "Orationes contra Arianos II.44-45 (NPNF II/4 pp. 372-373)"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "Read in the NPNF English OCR text layer: the Septuagint's 'The Lord created me a beginning of His ways' is said of the Word's manhood and economy, and Wisdom's house is the body taken from Mary. Not collated with a page image; no passage record exists. He reads the Greek, not the Vulgate's possedit."
+missing_criteria = ["passage-record", "page-image-collation"]
+scripture_extents = [{ token = "Prov", first_chapter = 8, first_verse = 22, last_chapter = 8, last_verse = 22 }]
+
+[[sources]]
+id = "athanasius-contra-arianos-2-74-76"
+binding_index = 19
+binding_sha256 = "025c7974b8be98c531c0acbedf7cb4429f8312ad2891109dcee5c156a7afab14"
+source_id = "artifact.nicene-and-post-nicene-fathers.series-2-volume-4.new-york-1892.ia-djvu-text-ae54c8ba"
+source_fingerprint = "sha256:5354531f039ee8d7dbd731740d8cca901f9a882e3c0e0590973d2786d408f7a7"
+locus = "Orationes contra Arianos II.74-76 (NPNF II/4 pp. 388-389)"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "Read in the same OCR text: 'He founded me' is said when the Word put on the body taken from Mary, and grace was prepared before the foundation of the world. Same collation and passage gaps."
+missing_criteria = ["passage-record", "page-image-collation"]
+scripture_extents = [{ token = "Prov", first_chapter = 8, first_verse = 23, last_chapter = 8, last_verse = 23 }]
+
+[[sources]]
+id = "bede-in-lucam-1-26-27"
+binding_index = 20
+binding_sha256 = "de1462695026b7f68142d86f99328568578631634d030ad4c61f56c679c52604"
+source_id = "artifact.bede.in-lucae-evangelium-expositio.latin-migne-corpus-corporum-web-2026-07-25.wikisource-in-lucam-116db0ca"
+source_fingerprint = "sha256:a8214a57556d9412ed34e019cedb24cfaeaa8a7160276453c7b23875c0214805"
+locus = "In Lucae evangelium expositio I, lemma paragraphs on Luke 1:26 and 1:27, PL 92 cols. 315D-316D (registered remote wikitext, lines 72 and 74)"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "Read in the hash-matched wikitext: Gabriel as Dei fortitudo, the sixth month, four reasons for the betrothal. Part of the wording is an earlier Father's: malens aliquos de suo ortu quam de pudore dubitare parentis reproduces Ambrose, Expositio II.1 (checked in the tracked book II), and the lines on the angel's name resemble Gregory the Great's Homily 34 on the Gospels, which was not checked. No passage record holds the paragraphs."
+missing_criteria = ["passage-record", "source-attribution"]
+scripture_extents = [{ token = "Luke", first_chapter = 1, first_verse = 26, last_chapter = 1, last_verse = 27 }]
+
+[[sources]]
+id = "bede-in-lucam-1-28-29"
+binding_index = 20
+binding_sha256 = "de1462695026b7f68142d86f99328568578631634d030ad4c61f56c679c52604"
+source_id = "artifact.bede.in-lucae-evangelium-expositio.latin-migne-corpus-corporum-web-2026-07-25.wikisource-in-lucam-116db0ca"
+source_fingerprint = "sha256:a8214a57556d9412ed34e019cedb24cfaeaa8a7160276453c7b23875c0214805"
+locus = "In Lucae evangelium expositio I, lemma paragraphs on Luke 1:28 and 1:29, PL 92 cols. 316D-317A (registered remote wikitext, lines 76 and 78)"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "Read in the hash-matched wikitext. Bede's sentence on gratia plena is Ambrose II.9 with concipiat et generet for repleretur, and his paragraph on 1:29 copies Ambrose II.8-9 nearly word for word (checked against the tracked book II and the passage now admitted for Ambrose on Luke 1:28-29). Admitting it would show one text twice under two authors; no passage record exists."
+missing_criteria = ["passage-record", "source-attribution"]
+scripture_extents = [{ token = "Luke", first_chapter = 1, first_verse = 28, last_chapter = 1, last_verse = 29 }]
+
+[[sources]]
+id = "aquinas-summa-3-27-1-2"
+binding_index = 21
+binding_sha256 = "50dd9cbe5ccd99c6b63f8f482116039b131b441bd2f87fed76e463baf014286f"
+source_id = "artifact.thomas-aquinas.summa-theologiae.english-dominicans-gutenberg-tertia-2006.pg19950-body-4597132e"
+source_fingerprint = "sha256:44bb2918bacdd01a424eae980d78ad285fcea31c85426a00800aafd120952178"
+locus = "Summa theologiae III q.27 a.1 corpus; a.2 objection 2, corpus, replies 2, 3 and 4"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "A systematic question on the Virgin's sanctification. It cites Luke 1:28 and Cant 4:7 as authorities in the argument but expounds no passage of Scripture; the study uses it as the principal witness to Reading A's difficulty and to the disagreement on the moment of sanctification, and cites its premise (her purity is Christ's redemption, the highest after his) for the cause the Collect names, not for Reading A's first clause; not a commentary fragment."
+
+[[sources]]
+id = "bernard-super-missus-est-2"
+binding_index = 22
+binding_sha256 = "823aa4d29aa6f2183fab1ac438aa602ebffc168e37b56ea52b4aa8083328d4e0"
+source_id = "artifact.jacques-paul-migne.patrologia-latina-volume-183.1854-paris.ia-djvu-text-44995734"
+source_fingerprint = "sha256:ba80b44158f6808dfcaec11a477f2f009d5ed4c9442d5e82a226c07ce7e2f33d"
+locus = "Homiliae super Missus est II.2 and II.4 (PL 183 OCR)"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "Read in the OCR: singular grace preventing her on earth, immaculata of her virginity; a saeculo electam, ab Altissimo praecognitam, Gen 3:15 read of her. The homily's lemma boundary was not fixed in the OCR, which is not collated with the registered page images; no passage record exists; and Bernard has no author-standing row."
+missing_criteria = ["passage-record", "page-image-collation", "natural-excerpt-boundary", "author-standing"]
+scripture_extents = [{ token = "Luke", first_chapter = 1, first_verse = 26, last_chapter = 1, last_verse = 27 }]
+
+[[sources]]
+id = "bernard-super-missus-est-3"
+binding_index = 22
+binding_sha256 = "823aa4d29aa6f2183fab1ac438aa602ebffc168e37b56ea52b4aa8083328d4e0"
+source_id = "artifact.jacques-paul-migne.patrologia-latina-volume-183.1854-paris.ia-djvu-text-44995734"
+source_fingerprint = "sha256:ba80b44158f6808dfcaec11a477f2f009d5ed4c9442d5e82a226c07ce7e2f33d"
+locus = "Homiliae super Missus est III.2-4 (PL 183 OCR)"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "Read in the OCR: gratia plena unlike Stephen's fullness, the Lord with her, the grace of virginity and the glory of fruitfulness. Same collation, boundary, passage and standing gaps."
+missing_criteria = ["passage-record", "page-image-collation", "natural-excerpt-boundary", "author-standing"]
+scripture_extents = [{ token = "Luke", first_chapter = 1, first_verse = 28, last_chapter = 1, last_verse = 28 }]
+
+[[sources]]
+id = "ineffabilis-deus-murphy-1855"
+binding_index = 23
+binding_sha256 = "9305a737276b15f5d987a9a9ef8660caea92ed10452e590f3ef7e674616a104a"
+source_id = "segment.pius-ix.ineffabilis-deus.1855-murphy-english.complete-english-ocr"
+source_fingerprint = "sha256:32ddcdb1eee7314b6776176d5357ea56ff6bc1e7cd647366f1a9d7fcf9dab800"
+locus = "Ineffabilis Deus, 1855 Murphy English, segment lines 95-125, 425-445, 520-700, 935-1012"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The papal bull defining the doctrine, read as the doctrinal control. It gathers Scriptural figures (the city of God, the house of Wisdom, Gen 3:15, Luke 1:28 and 1:49) but expounds no passage as a commentary; not a commentary fragment."
+
+[[sources]]
+id = "gueranger-liturgical-year-8-december"
+binding_index = 24
+binding_sha256 = "cf460a1ccfae7b7cc07f55a14dc8c07ef450969eccb25f03ea85e213e016296c"
+source_id = "artifact.prosper-gueranger.the-liturgical-year.english-duffy-1870-volume-1.ia-djvu-text-45b59caa"
+source_fingerprint = "sha256:1d8034d8c49335cfa0b95c6473da3bab76378c97bf83cf22648ab1410635864c"
+locus = "The Liturgical Year vol. I (Duffy 1870), Mass of 8 December, pp. 415-424 (OCR)"
+relationship = "liturgical-commentary"
+disposition = "deferred"
+reason = "Element-by-element comment on the Mass read in the OCR: Mary's joy over Satan at the Introit, Mary united to her Son in the plan of the Incarnation at the Lesson, Judith as her type at the Gradual, the Spouse all fair at the Alleluia, the uniqueness of the salutation at the Gospel, the mystic city at the Communion. Not collated with a page image; the boundary of each element's comment has not been fixed; no passage record exists."
+missing_criteria = ["passage-record", "page-image-collation", "natural-excerpt-boundary"]
+scripture_extents = [{ token = "Is", first_chapter = 61, first_verse = 10, last_chapter = 61, last_verse = 10 }, { token = "Prov", first_chapter = 8, first_verse = 22, last_chapter = 8, last_verse = 35 }, { token = "Jdt", first_chapter = 13, first_verse = 23, last_chapter = 13, last_verse = 23 }, { token = "Jdt", first_chapter = 15, first_verse = 10, last_chapter = 15, last_verse = 10 }, { token = "Cant", first_chapter = 4, first_verse = 7, last_chapter = 4, last_verse = 7 }, { token = "Luke", first_chapter = 1, first_verse = 26, last_chapter = 1, last_verse = 28 }, { token = "Ps", first_chapter = 86, first_verse = 3, last_chapter = 86, last_verse = 3 }]
+
+[[sources]]
+id = "gueranger-liturgical-year-8-december-history"
+binding_index = 24
+binding_sha256 = "cf460a1ccfae7b7cc07f55a14dc8c07ef450969eccb25f03ea85e213e016296c"
+source_id = "artifact.prosper-gueranger.the-liturgical-year.english-duffy-1870-volume-1.ia-djvu-text-45b59caa"
+source_fingerprint = "sha256:1d8034d8c49335cfa0b95c6473da3bab76378c97bf83cf22648ab1410635864c"
+locus = "The Liturgical Year vol. I (Duffy 1870), 8 December, historical section pp. 393-415, searched and read at the hits on pp. 393-395, 398, 401, 403-404 (OCR)"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The history of the feast and of the definition (Sixtus IV in 1476, Pius V's Breviary in 1568, the octave, the definition of 1854), searched for a date of the new Mass and finding none; liturgical history, not Scripture commentary."
+
+[[sources]]
+id = "honorius-sigillum-cant-4-7"
+binding_index = 25
+binding_sha256 = "41a824f1090f3dbde2834135b2baf45812696f1eb14a33d50679c6bc18eb5b92"
+source_id = "artifact.honorius-augustodunensis.gemma-animae.1895-garnier-migne-pl-172.ia-djvu-ocr-2ebfcb5f"
+source_fingerprint = "sha256:665511bc1fd8296ba8431c2e3e3717b6e29df4fa145e1b6706a78bf81dafd667"
+locus = "Sigillum Beatae Mariae, on Cant 4:6-8 (PL 172 OCR, about col. 507)"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "Read in the OCR: the Canticle as read on Mary's feasts; tota es pulchra ... et quia in te non est peccati macula, veni de Libano, read of Mary's sinlessness. Not collated with a page image; the comment unit's boundary in the OCR was not fixed; no passage record exists."
+missing_criteria = ["passage-record", "page-image-collation", "natural-excerpt-boundary"]
+scripture_extents = [{ token = "Cant", first_chapter = 4, first_verse = 7, last_chapter = 4, last_verse = 8 }]
+
+[[sources]]
+id = "honorius-expositio-in-cantica-4-7"
+binding_index = 25
+binding_sha256 = "41a824f1090f3dbde2834135b2baf45812696f1eb14a33d50679c6bc18eb5b92"
+source_id = "artifact.honorius-augustodunensis.gemma-animae.1895-garnier-migne-pl-172.ia-djvu-ocr-2ebfcb5f"
+source_fingerprint = "sha256:665511bc1fd8296ba8431c2e3e3717b6e29df4fa145e1b6706a78bf81dafd667"
+locus = "Expositio in Cantica canticorum, on Cant 4:7 (PL 172 OCR)"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "Read in the OCR: the verse read of the Church of the nations. Not collated with a page image; no passage record exists."
+missing_criteria = ["passage-record", "page-image-collation"]
+scripture_extents = [{ token = "Cant", first_chapter = 4, first_verse = 7, last_chapter = 4, last_verse = 7 }]
+
+[[sources]]
+id = "durandus-rationale-7-feast-of-the-conception"
+binding_index = 26
+binding_sha256 = "f48c6bc04cba9ec499a8ff684694f09695c5c8f2ee8456298e34f2c81c97d64d"
+source_id = "artifact.william-durandus.rationale-divinorum-officiorum.1568-durandus-and-beleth-composite.ia-djvu-ocr-2bd5ccb5"
+source_fingerprint = "sha256:0743746c9c3b58e9410502e22024af6353831bc135a69f0530a4c7919a0a3b7e"
+locus = "Rationale VII, chapter on the Purification, on the feasts of Mary (1568 composite, OCR)"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "History of the feast and the medieval objection to it (conceived in sin, sanctified in the womb); he expounds no passage of Scripture and no Mass of the Conception. Liturgical history, not Scripture commentary."
+
+[[sources]]
+id = "durandus-1612-chapter-summary"
+binding_index = 27
+binding_sha256 = "9bf8546b0dc8892fba15699eebd0abd247869d4fe46270f6efacf59e65d06554"
+source_id = "artifact.william-durandus.rationale-divinorum-officiorum.1612-lyon-tomus-secundus.ia-djvu-ocr-b9b266dd"
+source_fingerprint = "sha256:5be12620687e1829e19de144d3c79009d8b9dce221c126174799a60e3facbb4a"
+locus = "Rationale VII, summary of the Purification chapter (1612 Lyon OCR)"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "A chapter summary read to locate the 1568 passage; a locating aid, not commentary."
+
+[[sources]]
+id = "beleth-summa-146-feast-of-the-conception"
+binding_index = 28
+binding_sha256 = "edab9b753f30f7f07a33f006274f413f0ef7a4cf8f7455cc08be7cd36da82c45"
+source_id = "artifact.john-beleth.summa-de-ecclesiasticis-officiis.latin-migne-pl-202.ia-djvu-ocr-22b781bf"
+source_fingerprint = "sha256:8364cabda52e3c0490a6ba2aced518d8ebe2c2b59f25ad29727ddb7cd4156904"
+locus = "Summa de ecclesiasticis officiis c. 146, with the PL editor's note (OCR)"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Reports that the feast is not authentic because she was conceived in sin; history of the feast, not Scripture commentary."
+
+[[sources]]
+id = "sicard-mitrale-9-43"
+binding_index = 29
+binding_sha256 = "884f9b13b60a7cf2a28aac7b509a2db5de0615a2034510b0418f574c0e868772"
+source_id = "artifact.sicard-of-cremona.mitrale.latin-migne-pl-213.ia-djvu-ocr-ea9fd813"
+source_fingerprint = "sha256:f7ef227833c6454f7bea588021ba7c000d14f6dc1220746e710f6f3d8a19f761"
+locus = "Mitrale IX.43, De conceptione et nativitate sanctae Mariae (PL 213 OCR, about cols. 421-422)"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The feast of the Conception reported as kept by some on a revelation and not authentic, and the Nativity's Gospel named; liturgical history, not Scripture commentary."
+
+[[sources]]
+id = "schuster-sacramentary-2-collect-list"
+binding_index = 30
+binding_sha256 = "792a721897c6ba486ed23fd659ada01bf1053f8f90b11068f62a3f8cc675f2c8"
+source_id = "artifact.ildefonso-schuster.the-sacramentary.1925-benziger-volume-2-english.isidore-machine-text-4f45cab9"
+source_fingerprint = "sha256:78ae492cc7d2542c62db179f3a6a41cc6e8cf66a5c7ccc7aa383fe65f77d157f"
+locus = "A list of collects, the Collect Deus qui per immaculatam Virginis Conceptionem (machine text about line 14916)"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The feast's Collect with an English rendering in a list; liturgical text, not commentary."
+
+[[sources]]
+id = "bede-in-lucam-pl92-ocr-locating"
+binding_index = 31
+binding_sha256 = "3aacfe4b9af6c92b71f3d2485508425f3cfc36db26788ff09a1dae52f31155a8"
+source_id = "artifact.bede.in-lucae-evangelium-expositio.latin-migne-pl92-1862.ia-djvu-text-2681d6ae"
+source_fingerprint = "sha256:3135edf75956831e8041fdb00aad271d810c034f0c1d968932aa87f1ddd5d666"
+locus = "PL 92 OCR, In Lucam I at Luke 1:26-29"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Searched to locate the passage, which the OCR does not yield; the passage was read in the registered wikitext (binding 20). A locating aid, not used for a fragment claim."
+
+[[sources]]
+id = "rupert-de-divinis-officiis-negative"
+binding_index = 32
+binding_sha256 = "a24d75295044375688d4040c873446100b1a970109e12f1a65d65e45af4be63f"
+source_id = "artifact.rupert-of-deutz.de-divinis-officiis.latin-migne-pl-170.ia-djvu-ocr-2e2ca850"
+source_fingerprint = "sha256:7ec56124e31762f147f8aed197516894e92dc2d5ec7de99bcc91a9f11d1a98d3"
+locus = "The whole PL 170 OCR; query conceptionis"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "A zero-hit search for a treatment of the feast; no fragment claim is made."
+
+[[sources]]
+id = "schuster-sacramentary-1-negative"
+binding_index = 33
+binding_sha256 = "52a8cbb6d72ae375bff43deda4499d055092484cf9f5ab76f70daaa4d5411f84"
+source_id = "artifact.ildefonso-schuster.the-sacramentary.1924-burns-oates-washbourne-volume-1-english.isidore-machine-text-e78f3515"
+source_fingerprint = "sha256:ba1999084cfbd51b025743c26d07fc6b441d12c5bdd506f9d5ce07c875628280"
+locus = "The whole machine text of vol. 1; query Immaculate"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "A zero-hit search; no fragment claim is made. Schuster's chapter on the feast is in vol. III, bound and disposed of at bindings 59 and 60."
+
+[[sources]]
+id = "schuster-sacramentary-5-negative"
+binding_index = 34
+binding_sha256 = "c319488e58b004a95b062b7d539ed2916b5713cec39b6aa9ffec9d2ee529b751"
+source_id = "artifact.ildefonso-schuster.the-sacramentary.burns-oates-washbourne-volume-5-english-1930.ia-volume-5-ocr-65192aa1"
+source_fingerprint = "sha256:e195464aa99196e7adecce391e1e921f36f27880f016c1eb9b2b12eb26379a51"
+locus = "The whole OCR of vol. 5; query Gaudens"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "A zero-hit search for the Introit incipit of the Mass Gaudens gaudebo; no fragment claim is made."
+
+[[sources]]
+id = "npnf-2-13-ephrem-negative"
+binding_index = 35
+binding_sha256 = "49ff43a3a05d4be3d23fb11520bbc72b3d0c06bafea783f7e829ee69959a7516"
+source_id = "artifact.nicene-and-post-nicene-fathers.series-2-volume-13.ccel-web-2026-11-25.ccel-text-02dd51a2"
+source_fingerprint = "sha256:433322775153c5d222ad80af22a06edfafdf8594ac6b3a0c7e90809c1535a021"
+locus = "The whole CCEL text of NPNF II/13; query no stain"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "A zero-hit search for the Nisibene praise of the stainless mother; no fragment claim is made."
+
+[[sources]]
+id = "bernard-letter-to-lyons-eales"
+binding_index = 36
+binding_sha256 = "ee687ef4c3587f9abdfb0728ffc38afeb9f648144b451fb82fe5a2d8d7b64003"
+source_id = "artifact.bernard-of-clairvaux.letters.eales-london-1904.ccel-text-848c778f"
+source_fingerprint = "sha256:204dc15c3a6afef7bd37266a7fbf4080fcd7b38b0dcff4484e73b4998d63e4f8"
+locus = "Letter LXV (heading misprinted XLV), To the Canons of Lyons, on the Conception of S. Mary, sections 1-8 and notes [100]-[101]; physical lines 8313-8530"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "A letter opposing the new feast and arguing that Mary was sanctified after her conception; it cites Ps 50:7 and other verses in the argument but expounds no passage of Scripture. Witness to the medieval disagreement, not a commentary fragment."
+
+[[sources]]
+id = "icrsp-ordo-2026-12-08"
+binding_index = 37
+binding_sha256 = "ceeb7edda3a442f831ef6e8f7af6843d5a7588519465c0378a35acf78cebe9d4"
+source_id = "passage.icrsp-france.ordo.2026-11-30-web.2026-12-08"
+source_fingerprint = "sha256:9db1d758f2fe82717a95f8b39d1282cb5b6d533947e924a40d485e640e66e566"
+locus = "2026-12-08"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "A dated institutional Ordo entry: the occurrence's witness that 8 December 2026 is kept as the Immaculate Conception, I class, white, with the feria's memorial, Gloria, Credo and the Preface of the Blessed Virgin. Not commentary on Scripture. Registered metadata-only (restricted, rights unresolved); the resolve-context response was re-hashed and matched before it was read."
+
+[[sources]]
+id = "fssp-ordo-du-mois-2026-12-08"
+binding_index = 38
+binding_sha256 = "0d7a4e0714b7e99d20f493c077c3e2ea1081c700d9ce5e945d06de3262dbd467"
+source_id = "passage.fssp-france.ordo-du-mois.2026-11-30-web.2026-12-08"
+source_fingerprint = "sha256:6bd02e2b2efdd37a0872f145d718ce8adecab228e48b99830fa77475c7e4974c"
+locus = "December 2026; Tuesday 8 December entry"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "A dated institutional Ordo entry: Immaculee Conception, 1st class, white. Not commentary on Scripture. Registered metadata-only (restricted, rights unresolved)."
+
+[[sources]]
+id = "fsspx-ordo-texts-2026-12-08"
+binding_index = 39
+binding_sha256 = "14e147cc766636e84b15ac12e20d2a510cf5d2b447e114fc49ba4cff47c0d135"
+source_id = "passage.fsspx.ordo.2026-11-30-web.2026-12-08-texts"
+source_fingerprint = "sha256:cf75e2f5f09e0ccd680a85ca4bb13685f4f70a1e41759ea994ad48561c40986d"
+locus = "2026-12-08, texts endpoint"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "A dated institutional Ordo response: the feast with the Advent feria's commemoration at the three orations and the Preface of the Blessed Virgin. Not commentary on Scripture. Registered metadata-only (restricted, rights unresolved)."
+
+[[sources]]
+id = "jerome-in-isaiam-17-61-10-11"
+binding_index = 40
+binding_sha256 = "65d58a3ba21fe6a26f37570a3edb94590d6cfc2fde00853d9282b0453efe134e"
+source_id = "artifact.jacques-paul-migne.patrologia-latina-volume-24.paris-1865.internet-archive-pdf-e55e8bd2"
+source_fingerprint = "sha256:c6fb33bd194ee93902e3c4fa9109a1ee8938e91070b51ef6794d8a119a51a682"
+locus = "Commentarii in Isaiam XVII, the lemma (Vers. 10, 11.) at col. 626 B and its comment to col. 627 B, ending quae in Ecclesia congregantur before the lemma (Cap. LXII.-Vers. 1 seqq.); PDF pp. 317-318"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "Read by the research stage (iteration 1) on the page images of the registered remote scan, fetched whole and matched to its SHA-256, at cols. 626 C-D and 627 A-B: the Church introduced answering Christ's words, the baptized clothed with Christ, the perfect compared to the bridegroom's beauty and beginners to the bride's adornment. This stage re-hashed the same file and rendered PDF pp. 317-318 to fix the unit's bounds: the printed lemma names verses 10 and 11, and the comment goes on to the earth and garden bringing forth justice before all the nations gathered in the Church, so the natural extent is Isa 61:10-11, where earlier rows gave 61:10 alone. No passage record or retained page extract holds the unit, its whole wording has not been transcribed and checked, and no English witness has been sought or its absence recorded."
+missing_criteria = ["passage-record", "checked-transcription", "english-translation-record"]
+scripture_extents = [{ token = "Is", first_chapter = 61, first_verse = 10, last_chapter = 61, last_verse = 11 }]
+
+[[sources]]
+id = "augustine-de-civitate-dei-17-20-proverbs-9"
+binding_index = 41
+binding_sha256 = "80813c30cc21ac51193a7d3292da1c1819ebe9251b65b2c855fcc0032588c02b"
+source_id = "artifact.augustine.de-civitate-dei.dods-1871.pg45305-body-lf"
+source_fingerprint = "sha256:6bd16ca34656e4a17b7967a6b8ce070ebb4fdffa9b8c855088ab3e08e30bf996"
+locus = "De civitate Dei XVII.20, the Proverbs 9 unit (Dods 1871 vol. 2, raw lines 8349-8371), read with the whole chapter, lines 8284-8418"
+relationship = "analogue"
+disposition = "admitted"
+reason = "Augustine's exposition of Prov 9:1-6 in George Wilson's English, registered by this stage as a verified passage over the bound tracked Gutenberg text, with its canonical edge Prov 9:1-6: the Wisdom of God, the Word co-eternal with the Father, has built him a house, a human body in the virgin womb, and joined the Church to it as members to a head. An analogue for this study: it expounds Prov 9, which Athanasius joins to the Lesson, not the Lesson's Prov 8:22-35. Reading B."
+passage_ids = ["passage.augustine.de-civitate-dei.dods-1871.17.20-proverbs"]
+
+[[sources]]
+id = "leo-epistula-31-2-proverbs-9-1"
+binding_index = 42
+binding_sha256 = "a9db68ea3a540099819a0f873785ed19b446fc02b0bb8db310d0759d15803b38"
+source_id = "artifact.nicene-and-post-nicene-fathers.series-2-volume-12.ccel-web-2026-09-28.ccel-text-7bb1db6e"
+source_fingerprint = "sha256:f46e21f750c46c8eabc5db09be985f0f6bbee42101c20dcdea2fc47b044e24bd"
+locus = "Leo the Great, Letter XXXI to Pulcheria Augusta, chapters I-II (NPNF II/12 CCEL text, physical lines about 5234-5304; editor's note [320] at line 5403)"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "A letter on the two natures against Eutyches. It applies Prov 9:1 in one clause (Wisdom building herself a house within the Virgin's undefiled body, the Word became flesh) inside a doctrinal argument, and expounds no passage of Scripture; the study uses it as a third carrier of Reading B's clause, not as a commentary fragment. English only; the Latin was not read."
+
+[[sources]]
+id = "catholic-encyclopedia-immaculate-conception-feast-history"
+binding_index = 43
+binding_sha256 = "b0cf04ab49483e8b0a72764331de7bb7bc69ef77dd63dda999b695948aaf21ab"
+source_id = "artifact.catholic-encyclopedia.volume-7.new-york-1910.newadvent-07674d-4380da11-article-text"
+source_fingerprint = "sha256:f7a7cf02e16c92e236931efe2631d16e934745515600af20003949a98cac5dd1"
+locus = "Immaculate Conception (Holweck), section The feast of the Immaculate Conception, lines 123-183"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "A 1910 reference article's history of the feast, read for the date of Pius IX's new Office (25 December 1863), which it does not apply to the Mass; liturgical history, not Scripture commentary."
+
+[[sources]]
+id = "aas-1-1909-conceptionist-office-rescript"
+binding_index = 44
+binding_sha256 = "4d21c3104e5e21ed9b98115f7525d54482f4f73836d3f568aa19e96c7ca0a69a"
+source_id = "artifact.acta-papal-archives.aas.001.historical-text-2b867bfd"
+source_fingerprint = "sha256:90ea233cdfefae639a47bcdc036366533622dc6dbe94c9614da255377297c77b"
+locus = "Acta Apostolicae Sedis 1 (1909), S. Rituum Congregatio, IV. Monialium Conceptionistarum, rescript of 4 December 1908, physical lines about 10952-10985"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "A rescript naming the Office of the Immaculate Conception approved by Pius IX in 1863; it dates the Office, not the Mass, and is not commentary on Scripture."
+
+[[sources]]
+id = "ambrose-de-mysteriis-7-39"
+binding_index = 45
+binding_sha256 = "f82b5cff71a71fffdd9f27fcd7c3d32b98ceb6e6e14d3f52eaae380c58460f29"
+source_id = "artifact.nicene-and-post-nicene-fathers.series-2-volume-10.ccel-web-2026-10-13.ccel-text-14fa05cc"
+source_fingerprint = "sha256:71c2da20461a210a60d7d1b536390ec6048ba02c13e0ded9ae509ae12ae1f926"
+locus = "De mysteriis 7.39 (On the Mysteries, chapter VII, section 39; CCEL NPNF II/10 physical lines 33234-33243; note 2878, Cant. iv. 7, 8; note 2879, Cant. vii. 6, 7), read with sections 37-41"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "Read in the tracked CCEL text: God the Word says to the Church, beautiful in the baptized, 'Thou art all fair, My love, and there is no blemish in thee', for guilt has been washed away, and calls her from Lebanon, renouncing the world, from the beginning of faith; the section goes on to Cant 7:6-7. Ambrose does not read the verse of Mary; the study weighs his washed Church against the Alleluia's originalis, cleansing against preservation. The library holds De mysteriis only in New Advent's delivery (edition english-npnf2-10-1896); no segment identifies the treatise inside this CCEL volume, no passage record holds the section, and the work has no harvest alias group."
+missing_criteria = ["constituent-segment", "passage-record", "harvest-alias-group"]
+scripture_extents = [{ token = "Cant", first_chapter = 4, first_verse = 7, last_chapter = 4, last_verse = 8 }, { token = "Cant", first_chapter = 7, first_verse = 6, last_chapter = 7, last_verse = 7 }]
+
+[[sources]]
+id = "ambrose-de-excessu-fratris-2-119"
+binding_index = 45
+binding_sha256 = "f82b5cff71a71fffdd9f27fcd7c3d32b98ceb6e6e14d3f52eaae380c58460f29"
+source_id = "artifact.nicene-and-post-nicene-fathers.series-2-volume-10.ccel-web-2026-10-13.ccel-text-14fa05cc"
+source_fingerprint = "sha256:71c2da20461a210a60d7d1b536390ec6048ba02c13e0ded9ae509ae12ae1f926"
+locus = "De excessu fratris Satyri II.119 (CCEL NPNF II/10 physical lines 19817-19820; note 1642, Cant. iv. 7, 8), read with sections 118 and 120-121"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "The Bride, the Church, called to come from Libanus, all fair and without fault in the Lord's judgment, with Cant 4:7-8 quoted; nothing of Mary. Ready but for the alias: the constituent segment of the tracked CCEL text exists (segment.ambrose.de-excessu-fratris-satyri.ccel-web-2026-10-13.complete-work), the section's bounds are fixed at lines 19817-19820 (the callout [1642] omitted), and its text date is establishable from the bytes: the editor's introduction dates Satyrus's death to 17 October 379 and this second discourse to a week after the funeral, later revised. De excessu fratris has no group in the harvest alias table, so a Catena row could not name its work_alias, and none is made by hand; no passage record is made until one can take its edge."
+missing_criteria = ["passage-record", "harvest-alias-group"]
+scripture_extents = [{ token = "Cant", first_chapter = 4, first_verse = 7, last_chapter = 4, last_verse = 8 }]
+
+[[sources]]
+id = "ambrose-de-virginibus-1-7-38"
+binding_index = 45
+binding_sha256 = "f82b5cff71a71fffdd9f27fcd7c3d32b98ceb6e6e14d3f52eaae380c58460f29"
+source_id = "artifact.nicene-and-post-nicene-fathers.series-2-volume-10.ccel-web-2026-10-13.ccel-text-14fa05cc"
+source_fingerprint = "sha256:71c2da20461a210a60d7d1b536390ec6048ba02c13e0ded9ae509ae12ae1f926"
+locus = "De virginibus I.7.38 (Concerning Virgins, Book I, chapter VII, section 38; CCEL NPNF II/10 physical lines 37325-37337; note 3196, Cant. iv. 7, 8)"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "Cant 4:7-8 quoted and expounded of the perfect and irreproachable beauty of a virgin soul, consecrated to God, not moved amidst the dens of spiritual wild beasts; nothing of Mary. No work record of De virginibus exists in the library, so no edition, segment or passage can be controlled by these bytes; the work has no harvest alias group."
+missing_criteria = ["constituent-segment", "passage-record", "harvest-alias-group"]
+scripture_extents = [{ token = "Cant", first_chapter = 4, first_verse = 7, last_chapter = 4, last_verse = 8 }]
+
+[[sources]]
+id = "ambrose-de-fide-3-7-46"
+binding_index = 45
+binding_sha256 = "f82b5cff71a71fffdd9f27fcd7c3d32b98ceb6e6e14d3f52eaae380c58460f29"
+source_id = "artifact.nicene-and-post-nicene-fathers.series-2-volume-10.ccel-web-2026-10-13.ccel-text-14fa05cc"
+source_fingerprint = "sha256:71c2da20461a210a60d7d1b536390ec6048ba02c13e0ded9ae509ae12ae1f926"
+locus = "De fide III.7.46 (Exposition of the Christian Faith, Book III, chapter VII, section 46; CCEL NPNF II/10 physical lines 25939-25950; note 2194, Prov. viii. 22), read with the chapter's argument and section 47"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "The prophecy of the Incarnation, 'The Lord created me the beginning of His ways for His works', means that the Lord Jesus was created of the Virgin for the redeeming of the Father's works; Christ's flesh is for the sake of things created, his Godhead before them. Ambrose reads the Septuagint's created, not the Vulgate's possedit. Supporter of Reading B. The work record of De fide has no edition or segment over this CCEL volume, no passage record holds the section, and the work has no harvest alias group."
+missing_criteria = ["constituent-segment", "passage-record", "harvest-alias-group"]
+scripture_extents = [{ token = "Prov", first_chapter = 8, first_verse = 22, last_chapter = 8, last_verse = 22 }]
+
+[[sources]]
+id = "ambrose-de-officiis-3-13-82-85"
+binding_index = 45
+binding_sha256 = "f82b5cff71a71fffdd9f27fcd7c3d32b98ceb6e6e14d3f52eaae380c58460f29"
+source_id = "artifact.nicene-and-post-nicene-fathers.series-2-volume-10.ccel-web-2026-10-13.ccel-text-14fa05cc"
+source_fingerprint = "sha256:71c2da20461a210a60d7d1b536390ec6048ba02c13e0ded9ae509ae12ae1f926"
+locus = "De officiis III.13.82-85 (Duties of the Clergy, Book III, chapter XIII; CCEL NPNF II/10 physical lines 9259-9290; notes 689, Judith xii. 20, and 690, Judith xv. 1 ff.)"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "A moral exemplum in a treatise on duties: Judith's courage and purity in Holofernes's camp told as an example of virtue. It retells the narrative and expounds no verse, and neither of the Gradual's verses (Jdt 13:23; 15:10) is quoted. Recorded for the Gradual's bounded negative (research/scope.md section 8); no fragment claim is made."
+
+[[sources]]
+id = "ambrose-de-virginibus-2-2-11"
+binding_index = 45
+binding_sha256 = "f82b5cff71a71fffdd9f27fcd7c3d32b98ceb6e6e14d3f52eaae380c58460f29"
+source_id = "artifact.nicene-and-post-nicene-fathers.series-2-volume-10.ccel-web-2026-10-13.ccel-text-14fa05cc"
+source_fingerprint = "sha256:71c2da20461a210a60d7d1b536390ec6048ba02c13e0ded9ae509ae12ae1f926"
+locus = "De virginibus II.2.11 (CCEL NPNF II/10 physical lines 37887-37894; note 3225, S. Luke i. 28), read at the search hit with sections 10 and 12"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "Gabriel found Mary alone; she was troubled as at the form of a man, recognised the angel by his name, kept silence when saluted and answered when addressed, and promised obedience: a portrait of her modesty drawn from Lk 1:28-38. Read at the hit and not used by the study. No work record of De virginibus exists, no passage record holds the section, the section's bounds within the portrait of Mary (II.2.6-17) as a comment on the Gospel are not fixed, and the work has no harvest alias group."
+missing_criteria = ["constituent-segment", "passage-record", "natural-excerpt-boundary", "harvest-alias-group"]
+scripture_extents = [{ token = "Luke", first_chapter = 1, first_verse = 28, last_chapter = 1, last_verse = 38 }]
+
+[[sources]]
+id = "cyril-catecheses-isaias-61-10"
+binding_index = 46
+binding_sha256 = "c309a1c3d1d9d322c78eeb496f252d3bb04fa402bab25e2d16d29c91f6c80e44"
+source_id = "artifact.nicene-and-post-nicene-fathers.series-2-volume-7.ccel-web-2026-10-06.ccel-text-56d84cfa"
+source_fingerprint = "sha256:1f357ee73bda8276cc25eb0133278376e91529929c0187de2d364f9c3b192261"
+locus = "Catecheses III.2 (CCEL NPNF II/7 physical lines 6301-6327; note 575, Is. lxi. 10); XIX (Mystagogic I).10 (CCEL NPNF II/7 physical lines 20689-20697; note 2391); XXII (Mystagogic IV).8 (CCEL NPNF II/7 physical lines 21440-21455; note 2467)"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "Three applications of Isa 61:10 to the baptized: the candidates' souls clothed with the garment of salvation and decked as a bride, not having spot or wrinkle (III.2); the newly baptized clothed in the garment of salvation, even Jesus Christ (XIX.10); the spiritually white garments, with the verse said with the blessed Esaias (XXII.8). Each is a sentence within a lecture on another subject. Cyril has an author-standing row (a Father). The library's Catechetical Lectures editions are New Advent deliveries; no edition or segment identifies the lectures inside this CCEL volume, no passage record holds the units, their natural extent as comments on the verse is not fixed, and the work has no harvest alias group (the only Cyril group is the Homily on the Paralytic)."
+missing_criteria = ["constituent-segment", "passage-record", "natural-excerpt-boundary", "harvest-alias-group"]
+scripture_extents = [{ token = "Is", first_chapter = 61, first_verse = 10, last_chapter = 61, last_verse = 10 }]
+
+[[sources]]
+id = "cyril-catecheses-14-4-psalm-29"
+binding_index = 46
+binding_sha256 = "c309a1c3d1d9d322c78eeb496f252d3bb04fa402bab25e2d16d29c91f6c80e44"
+source_id = "artifact.nicene-and-post-nicene-fathers.series-2-volume-7.ccel-web-2026-10-06.ccel-text-56d84cfa"
+source_fingerprint = "sha256:1f357ee73bda8276cc25eb0133278376e91529929c0187de2d364f9c3b192261"
+locus = "Catecheses XIV.4, the Psalm 29 unit (CCEL NPNF II/7 physical lines about 15144-15156; notes 1675-1678, Ps. xxx. 1, 3, 5 in the Hebrew numbering)"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "Among the psalms of the Resurrection: 'I will extol Thee, O Lord, for Thou hast lifted Me up' (Vulgate 29:2), 'Thou hast brought up My soul from hell' (29:4), and 'Weeping shall continue for the evening, and joy cometh in the morning' (29:6), read of the sorrow of the disciples and the joy of the resurrection. The witness's notes give the Hebrew numbering; the extent is converted to the Vulgate. Same constituent, passage and alias gaps as the row above."
+missing_criteria = ["constituent-segment", "passage-record", "harvest-alias-group"]
+scripture_extents = [{ token = "Ps", first_chapter = 29, first_verse = 2, last_chapter = 29, last_verse = 6 }]
+
+[[sources]]
+id = "augustine-de-doctrina-christiana-3-31-44"
+binding_index = 47
+binding_sha256 = "e1ed53fc602ab17affdde03406c9fd30fb679347fcdcaf2b2af4b79ca12d85ce"
+source_id = "artifact.nicene-and-post-nicene-fathers.series-1-volume-2.ccel-web-2026-09-17.ccel-text-5c973fed"
+source_fingerprint = "sha256:d48d0173d4a33ee386cf96d9ed5275e8d78c8871b318188acd35db8860611a11"
+locus = "De doctrina christiana III.31.44 (The First Rule of Tichonius; CCEL NPNF I/2 physical lines 48613-48624; note 1899, Isa. lxi. 10, LXX)"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "One person is represented as saying 'He hath decked me as a bridegroom with ornaments, and adorned me as a bride with jewels', and which clause refers to the head and which to the body, Christ or the Church, is a matter for interpretation. Ready but for the alias: the constituent segment exists (segment.augustine.de-doctrina-christiana.ccel-web-2026-09-17.complete-work), the section's bounds are fixed at lines 48613-48624 (the callouts [1898] and [1899] omitted), and its text date is establishable from the bytes: the editor's note quotes Retractations II.4, that book III was completed from the leaven quotation (III.25) in 426, so this section is of 426, though the work record's composed field is unknown. De doctrina christiana has no group in the harvest alias table, so a Catena row could not name its work_alias, and none is made by hand; no passage record is made until one can take its edge."
+missing_criteria = ["passage-record", "harvest-alias-group"]
+scripture_extents = [{ token = "Is", first_chapter = 61, first_verse = 10, last_chapter = 61, last_verse = 10 }]
+
+[[sources]]
+id = "augustine-de-civitate-dei-psalm-86-3-citations"
+binding_index = 47
+binding_sha256 = "e1ed53fc602ab17affdde03406c9fd30fb679347fcdcaf2b2af4b79ca12d85ce"
+source_id = "artifact.nicene-and-post-nicene-fathers.series-1-volume-2.ccel-web-2026-09-17.ccel-text-5c973fed"
+source_fingerprint = "sha256:d48d0173d4a33ee386cf96d9ed5275e8d78c8871b318188acd35db8860611a11"
+locus = "De civitate Dei II.21 (CCEL NPNF I/2 physical lines about 3773), X.7 (about 15865; note 398) and XI.1 (about 17560; note 446), each citing Ps 86:3 (Hebrew 87:3)"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Three citations of 'Glorious things are spoken of thee, O city of God' to name the city whose founder and ruler is Christ, the city of angels and men, and the city to which Scripture bears witness. Each cites the verse inside an argument and expounds nothing of it; the Communion's verse is expounded in the admitted Enarratio in Ps. 86. No fragment claim is made."
+
+[[sources]]
+id = "augustine-sermo-91-8"
+binding_index = 48
+binding_sha256 = "4f0825c84e5350b2bf245210726e2303a33e0d5848329ac290cd313a9941e111"
+source_id = "artifact.nicene-and-post-nicene-fathers.series-1-volume-6.ccel-web-2026-09-17.ccel-text-ce371798"
+source_fingerprint = "sha256:7f21e16b88aa6eba6556891bfa99280fd5662bf42ef391de140ad6d2960b329a"
+locus = "Sermon XLI on the New Testament (Benedictine 91), section 8 (CCEL NPNF I/6 physical lines 38527-38539; note 3068, Isa 61:10 in the Septuagint)"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "That the Bridegroom and the Bride are one according to the flesh of Christ: by Isaiah he said 'He hath bound a mitre on me as a bridegroom, and clothed me with ornaments as a bride'; he is at once the Bridegroom in himself as the Head and the Bride in the body. Used with the Introit in Reading C. The library has no work record for this sermon, so no edition, segment or passage can be controlled by these bytes, and the sermon has no harvest alias group."
+missing_criteria = ["constituent-segment", "passage-record", "harvest-alias-group"]
+scripture_extents = [{ token = "Is", first_chapter = 61, first_verse = 10, last_chapter = 61, last_verse = 10 }]
+
+[[sources]]
+id = "augustine-de-consensu-2-25-58-psalm-86-3"
+binding_index = 48
+binding_sha256 = "4f0825c84e5350b2bf245210726e2303a33e0d5848329ac290cd313a9941e111"
+source_id = "artifact.nicene-and-post-nicene-fathers.series-1-volume-6.ccel-web-2026-09-17.ccel-text-ce371798"
+source_fingerprint = "sha256:7f21e16b88aa6eba6556891bfa99280fd5662bf42ef391de140ad6d2960b329a"
+locus = "De consensu evangelistarum II.25.58 (CCEL NPNF I/6 physical lines about 12728-12740; note 918, Ps 87:3)"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "A harmonizing argument on Christ's own city, Capharnaum or Nazareth, which cites 'Glorious things are spoken of thee, O city of God' for many nations comprehended in one city; context only. It expounds nothing of the verse; no fragment claim is made."
+
+[[sources]]
+id = "augustine-in-epistulam-ioannis-1-2"
+binding_index = 49
+binding_sha256 = "5c800c67daebe76e9b2b2e9da6b178958f3575183df4316401bb14137ffb99f1"
+source_id = "artifact.nicene-and-post-nicene-fathers.series-1-volume-7.ccel-web-2026-09-17.ccel-text-266502c9"
+source_fingerprint = "sha256:10294711891b3ca7163bf578e02d0a027dbd110257bdaf2fb0b89b65ffe858de"
+locus = "In epistulam Ioannis ad Parthos tractatus I.2, on 1 John 1:2 (CCEL NPNF I/7 physical lines 37638-37676; notes 1998, Ps. xix. 4, 5, and 2002, Isa 61:10)"
+relationship = "analogue"
+disposition = "deferred"
+reason = "Under the lemma 'And we have seen and are witnesses' (1 John 1:2), the Word set his tabernacle in the sun; that Bridegroom's chamber was the Virgin's womb, where the Bridegroom, the Word, and the bride, the flesh, were joined; Isaiah, speaking in the person of Christ, says 'He hath set a mitre upon me as upon a bridegroom, and adorned me with an ornament as a bride': one seems to speak, at once Bridegroom and Bride, and to that flesh the Church is joined, the whole Christ, Head and body. An analogue: the section expounds 1 John 1:2, with Ps 18:6 and Isa 61:10 expounded within it, and the candidate extent is the lemma's. The Virgin's womb is the chamber, not the bride. A harvest alias group exists for the tractates, but the library has no work record for them, so no edition, segment or passage can be controlled by these bytes."
+missing_criteria = ["constituent-segment", "passage-record"]
+scripture_extents = [{ token = "1John", first_chapter = 1, first_verse = 2, last_chapter = 1, last_verse = 2 }]
+
+[[sources]]
+id = "john-damascene-de-fide-orthodoxa-3-2"
+binding_index = 50
+binding_sha256 = "64205f0ce38e92039ed8731565665b56fd99140b979089d78ba6b86ef82f7333"
+source_id = "artifact.nicene-and-post-nicene-fathers.series-2-volume-9.1898-edinburgh-ccel.ccel-complete-859ba34c"
+source_fingerprint = "sha256:4b493efcadaaaffe58256d8c1f349d082079813a8d8450d43610fc5f97fb4d6d"
+locus = "Exposition of the Orthodox Faith III.2 (CCEL NPNF II/9 physical lines 32854-32901; notes 1943-1951, Luke i. 27-38), inside the existing constituent segment of the volume"
+relationship = "doctrinal-illumination"
+disposition = "deferred"
+reason = "The Annunciation retold from Lk 1:26-38, then expounded: after the assent of the holy Virgin the Holy Spirit descended on her, purifying her, and granting her power to receive the divinity of the Word and power to bring forth; then she was overshadowed, and the Word formed flesh from her pure blood. He does not say from what she was purified and does not speak of her conception; recorded beside research/scope.md 6.2 as a witness for neither side. The edition and segment exist, but John of Damascus has no author-standing row, so the Catena's scope policy reports him unreviewed; no passage record holds the chapter, and the work has no harvest alias group."
+missing_criteria = ["author-standing", "passage-record", "harvest-alias-group"]
+scripture_extents = [{ token = "Luke", first_chapter = 1, first_verse = 26, last_chapter = 1, last_verse = 38 }]
+
+[[sources]]
+id = "chrysostom-homiliae-in-matthaeum-45-3"
+binding_index = 51
+binding_sha256 = "9ded6f82cd89f71ae6204be53b425082caa4fd041c792bca40c934213d8c9458"
+source_id = "artifact.nicene-and-post-nicene-fathers.series-1-volume-10.ccel-web-2026-09-17.ccel-text-adb8f1c9"
+source_fingerprint = "sha256:0209917237dc0599614ab5b3a70d1563de63045007c4a8d4eb7776dd6ec37992"
+locus = "Homilies on Matthew 45.3, moral exhortation (CCEL NPNF I/10 physical line about 26974), read at the search hit"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "A passing application in a moral exhortation on almsgiving: He clothed thee with a garment of salvation, do thou at least clothe Him. It expounds nothing of Isa 61:10, and the study does not use it; no fragment claim is made."
+
+[[sources]]
+id = "chrysostom-homiliae-in-ephesios-13-moral"
+binding_index = 52
+binding_sha256 = "38f48e932851937adfbcf02f3c92f363e360653a1608ac3b7a5b47f7492e8b87"
+source_id = "artifact.nicene-and-post-nicene-fathers.series-1-volume-13.english-ccel-web-2026-09-05.ccel-npnf113-text-54274dd9"
+source_fingerprint = "sha256:374d296602c0a52e4c252ad0e7704b9c9952d06f6b66b891bb391c8509c390db"
+locus = "Homilies on Ephesians 13, moral section (CCEL NPNF I/13 physical lines about 11063-11066), read at the search hit"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "A passing application in a moral section: never to put off the garment of righteousness, which the Prophet calls the garment of salvation (Isa. lxi. 10). It expounds nothing of the verse, and the study does not use it; no fragment claim is made."
+
+[[sources]]
+id = "douay-rheims-isaias-61-10"
+binding_index = 53
+binding_sha256 = "d0a450b446333dae064016e7f8b04d116103bae5b32e9473cfa6ac3d4954bcad"
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-27-isaias-7c9a1228"
+source_fingerprint = "sha256:41639d5457be3a0a6446fe59d3c59c7561aacfef7bc43089f650a7353452bbf8"
+locus = "Is.61.10"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Douay-Rheims (Challoner) Bible text, the public-domain Scripture English route for the Introit antiphon (propers/verified.md, English routes); translation control, not commentary."
+
+[[sources]]
+id = "douay-rheims-psalms-29-86"
+binding_index = 54
+binding_sha256 = "cdc9e371d2ed2edcdc8a2a5512529828b933436f803aad98322e6b01929aec64"
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-21-psalms-578f023d"
+source_fingerprint = "sha256:04b581584ed78f861cef34251b2da71ddc94429cd7228ea8cc6585a2aa4a5a41"
+locus = "Ps.29.1-3; Ps.86.1-5"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Douay-Rheims (Challoner) Bible text, the public-domain Scripture English route for the Introit verse, and the Communion's Ps 86:3 recorded beside its adapted form (propers/verified.md, English routes); translation control, not commentary."
+
+[[sources]]
+id = "douay-rheims-proverbs-8-22-36"
+binding_index = 55
+binding_sha256 = "58806fad6067552ef0f8cfbcc1d99792ab5a90b9551f4d6b4850a855b9aad13a"
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-22-proverbs-e8c05f66"
+source_fingerprint = "sha256:483bdfb997b52fe6fb5c5a8fe17893eca7b6ee57a54ae75da6c25b001a3b670c"
+locus = "Prov.8.22-36"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Douay-Rheims (Challoner) Bible text, the public-domain Scripture English route for the Lesson (propers/verified.md, English routes); translation control, not commentary."
+
+[[sources]]
+id = "douay-rheims-judith-13-15"
+binding_index = 56
+binding_sha256 = "469021bc2a8c07bd3c62b4b328240e4b01a92b6a5348d870f29997039e7aa366"
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-18-judith-9dfd5347"
+source_fingerprint = "sha256:ddd7681fab2b81a4ed671839459772c6cdbde43ff07639d860258dcb41113e6d"
+locus = "Jdt.13.20-24; Jdt.15.9-11"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Douay-Rheims (Challoner) Bible text, the public-domain Scripture English route for the Gradual's verse, and Jdt 13:23 beside its adapted first verse (propers/verified.md, English routes); translation control, not commentary."
+
+[[sources]]
+id = "douay-rheims-canticle-4-7-8"
+binding_index = 57
+binding_sha256 = "1413c8fb53a5418aa0ce6039f621594086bd3d51ea8352b5a568bc25b257d7b4"
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-24-canticle-of-canticles-147bc517"
+source_fingerprint = "sha256:12305302af5bd9468b6a70ea89400e21aa5b7f76c89fd30747beb3d2f7a32f9f"
+locus = "Cant.4.7-8"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Douay-Rheims (Challoner) Bible text, the public-domain Scripture English route for the Alleluia's verse, recorded beside its adapted form (propers/verified.md, English routes); translation control, not commentary."
+
+[[sources]]
+id = "douay-rheims-luke-1"
+binding_index = 58
+binding_sha256 = "93f24e3a625f6d0b74227915320dfa63bda55fdc37eaae7e9bdd61d9bebc53ee"
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-49-luke-d8269c33"
+source_fingerprint = "sha256:b6acab91674d3bbe04726da30c835175a133104d3db53fcf3f8e45b1d5b4ba6e"
+locus = "Luke.1.26-28; Luke.1.47; Luke.1.49"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Douay-Rheims (Challoner) Bible text, the public-domain Scripture English route for the Gospel, and the verses beside the adapted Offertory and Communion (propers/verified.md, English routes); translation control, not commentary."
+
+[[sources]]
+id = "schuster-sacramentary-3-8-december"
+binding_index = 59
+binding_sha256 = "0954db49fa8c421af977454c7f3679a78d1ba917dd4de31d6501e517e64c6c4f"
+source_id = "artifact.ildefonso-schuster.the-sacramentary.burns-oates-washbourne-english-1927.ia-volume-3-ocr-4d8c8988"
+source_fingerprint = "sha256:04f9c86491a663faa60eb325af91ca9056441e83aadb4608fbb0d8b87136a32f"
+locus = "The Sacramentary vol. III (1927), 'December 8. The Immaculate Conception of the Blessed Virgin Mary', printed pp. 298-305; the Mass commentary from the Introit (OCR line 18879) to the Postcommunion (line 19076 and following), read with the whole chapter, lines 18695-19098"
+relationship = "liturgical-commentary"
+disposition = "deferred"
+reason = "Element-by-element comment on this Mass: the Introit placed on Mary's lips, never deprived of the robe of salvation; the Collect's privilege, its price the merits of the passion and death foreknown; the Lesson in a literal sense of the Everlasting Wisdom, applied by the Church to the Virgin Mother; Judith a type of Mary; the Alleluia's Spouse the Church, applied by the liturgy to the Virgin; the Gospel, which taken by itself does not reveal what the definition discerns; the Offertory the angelic salutation; the Communion from Ps 86 and the Magnificat. Schuster is Blessed (author-standing row). Only the passages the study quotes were checked against the page images (binding 60); each element's comment unit has not been bounded or transcribed whole, no passage record exists, and the work has no harvest alias group, which the harvest cannot supply as it stands because it records only authors who died by 1900 (Schuster died in 1954). Its natural home is also a Mass-keyed locus in src/sources/commentary/formulary-loci.yaml, which has none for this chapter (research/scope.md section 12)."
+missing_criteria = ["passage-record", "natural-excerpt-boundary", "checked-transcription", "harvest-alias-group"]
+scripture_extents = [{ token = "Is", first_chapter = 61, first_verse = 10, last_chapter = 61, last_verse = 10 }, { token = "Prov", first_chapter = 8, first_verse = 22, last_chapter = 8, last_verse = 35 }, { token = "Jdt", first_chapter = 13, first_verse = 23, last_chapter = 13, last_verse = 23 }, { token = "Jdt", first_chapter = 15, first_verse = 10, last_chapter = 15, last_verse = 10 }, { token = "Cant", first_chapter = 4, first_verse = 7, last_chapter = 4, last_verse = 7 }, { token = "Luke", first_chapter = 1, first_verse = 26, last_chapter = 1, last_verse = 28 }, { token = "Ps", first_chapter = 86, first_verse = 3, last_chapter = 86, last_verse = 3 }, { token = "Luke", first_chapter = 1, first_verse = 49, last_chapter = 1, last_verse = 49 }]
+
+[[sources]]
+id = "schuster-sacramentary-3-8-december-page-images"
+binding_index = 60
+binding_sha256 = "c5ab388081934aa61acbf761b6f6c0c892bc460863f20ff16e8224f74cf334d5"
+source_id = "artifact.ildefonso-schuster.the-sacramentary.burns-oates-washbourne-english-1927.ia-scan-volume-3-410f6d11"
+source_fingerprint = "sha256:765e56515c01f4983b213615c6241c91fdb853e38d082a70ca61373369b43f6c"
+locus = "The Sacramentary vol. III (1927), registered remote scan, PDF pp. 314 and 317-321 = printed pp. 298 and 301-305"
+relationship = "liturgical-commentary"
+disposition = "deferred"
+reason = "The page images of the same chapter, the witness against which the OCR's wording was checked at every passage the study quotes; not a second candidate. The research stage fetched the scan whole and matched its SHA-256 and byte length; this stage re-hashed the same receipt (410f6d11..., 158,333,284 bytes) and rendered PDF p. 319, printed p. 303, which reads the Gradual, Alleluia and Gospel comments as quoted. The scan is remote, so a passage controlled by it would need a retained page extract; the same boundary and alias gaps apply as on the OCR row."
+missing_criteria = ["passage-record", "natural-excerpt-boundary", "harvest-alias-group"]
+scripture_extents = [{ token = "Is", first_chapter = 61, first_verse = 10, last_chapter = 61, last_verse = 10 }, { token = "Prov", first_chapter = 8, first_verse = 22, last_chapter = 8, last_verse = 35 }, { token = "Jdt", first_chapter = 13, first_verse = 23, last_chapter = 13, last_verse = 23 }, { token = "Jdt", first_chapter = 15, first_verse = 10, last_chapter = 15, last_verse = 10 }, { token = "Cant", first_chapter = 4, first_verse = 7, last_chapter = 4, last_verse = 7 }, { token = "Luke", first_chapter = 1, first_verse = 26, last_chapter = 1, last_verse = 28 }, { token = "Ps", first_chapter = 86, first_verse = 3, last_chapter = 86, last_verse = 3 }, { token = "Luke", first_chapter = 1, first_verse = 49, last_chapter = 1, last_verse = 49 }]
+
+[[sources]]
+id = "jerome-adversus-iovinianum-1-30"
+binding_index = 61
+binding_sha256 = "d00c62b0c6bea62d67f4d468c0cffa254aaace38bafdd38544ccbf1a6c2f3161"
+source_id = "artifact.nicene-and-post-nicene-fathers.series-2-volume-6.ccel-web-2026-11-30.ccel-text-53fb977f"
+source_fingerprint = "sha256:828b2d8775557a43536398e053ccd61da3892e0c996e73fe8e302bdc5a00cd1f"
+locus = "Against Jovinianus I.30 (CCEL NPNF II/6 physical lines 40295-40391; note 4460, printed Cant. iv. 6, at the sentence quoting Cant 4:7), read with I.31 (lines 40393-40412)"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "Jerome sets out to show that the Song of Songs contains the mysteries of virginity and walks through the bride's and bridegroom's words from Cant 1:10 (the likenesses of gold) to 5:1 (I have drunk my wine with my milk): the bridegroom goes to the mountain of myrrh, those who have mortified their bodies, and to the hill of frankincense, the crowds of pure virgins, and says to his bride, Thou art all fair, my love, and there is no spot in thee, whence the Apostle's glorious Church not having spot or wrinkle (Eph 5:27); Lebanon, whiteness, and the call to pass on from the beginning of faith (4:8). The bride is the Church in her virgins; nothing of Mary at 4:7. I.31 continues with 4:12-13, 5:10, 5:16 and 7:1, reading the garden shut up of the mother of the Lord, a mother and a Virgin. Text date 393, by the editor's introduction (line 38637). The library has no work record of Against Jovinianus, so no edition, segment or passage can be controlled by these bytes; no passage record holds the section; the work has no harvest alias group. A Father with a standing row (jerome). Read in the NPNF English only."
+missing_criteria = ["constituent-segment", "passage-record", "harvest-alias-group"]
+scripture_extents = [{ token = "Cant", first_chapter = 1, first_verse = 10, last_chapter = 5, last_verse = 1 }]
+
+# Superseded 2026-12-03 (post-publication correction, RES-017): this row's
+# not-commentary relationship and disposition are superseded by the dated note
+# "RES-017: Jerome, Letter 54.3" in research/production-review.md. That note
+# gives the letter direct-exegesis / deferred, with extent Cant 4:7. The row is
+# left as written. Rewriting it so the tools read the new disposition is an
+# open item for this leaf's research owner.
+[[sources]]
+id = "jerome-epistula-54-3"
+binding_index = 61
+binding_sha256 = "d00c62b0c6bea62d67f4d468c0cffa254aaace38bafdd38544ccbf1a6c2f3161"
+source_id = "artifact.nicene-and-post-nicene-fathers.series-2-volume-6.ccel-web-2026-11-30.ccel-text-53fb977f"
+source_fingerprint = "sha256:828b2d8775557a43536398e053ccd61da3892e0c996e73fe8e302bdc5a00cd1f"
+locus = "Letter LIV, to Furia, 3 (CCEL NPNF II/6 physical lines 13482-13502; note 1547, Cant. iv. 7)"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "In a letter urging a young widow not to remarry: if she has forgotten her people and her father's house (Ps 44:11-12), the king will desire her beauty and say, thou art all fair, my love; there is no spot in thee; what can be fairer than a soul called the daughter of God. A passing application of the two verses to a consecrated soul in an exhortation; it expounds neither. The study cites it as one of Jerome's three readings of Cant 4:7, none of Mary (research/scope.md 4.5); no fragment claim is made."
+
+[[sources]]
+id = "jerome-dialogus-adversus-pelagianos-3-13"
+binding_index = 61
+binding_sha256 = "d00c62b0c6bea62d67f4d468c0cffa254aaace38bafdd38544ccbf1a6c2f3161"
+source_id = "artifact.nicene-and-post-nicene-fathers.series-2-volume-6.ccel-web-2026-11-30.ccel-text-53fb977f"
+source_fingerprint = "sha256:828b2d8775557a43536398e053ccd61da3892e0c996e73fe8e302bdc5a00cd1f"
+locus = "Dialogue against the Pelagians III.13 (Book III begins at line 51004; CCEL NPNF II/6 physical lines 51590-51624; note 5336, Cant. iv. 7), read with III.12 (lines 51512-51588)"
+relationship = "doctrinal-illumination"
+disposition = "deferred"
+reason = "Atticus answers the claim that blessed are the undefiled in the way (Ps 118:1) proves sinlessness in this life: the clause is to be read by the next, walking in the law; Christ will present his Church without spot or wrinkle at the end of the world; true and stainless perfection is reserved for that day when the bridegroom shall say to the bride, Thou art all fair, my love; and there is no spot in thee. In III.12 perpetual freedom from sin is reserved for God only and for the Word made flesh. The section expounds Ps 118:1 and gives Cant 4:7 its time, the last day; the study weighs it against the Alleluia's present tense said to Mary (research/scope.md 4.5, 6.4, 7). The research record had cited these sections as I.12-13; they stand in Book III. Text date 417, by the editor's introduction (line 48395); the volume's chronological table lists the Dialogue under 416. The library has no work record of the Dialogue, no passage record holds the section, and the work has no harvest alias group."
+missing_criteria = ["constituent-segment", "passage-record", "harvest-alias-group"]
+scripture_extents = [{ token = "Ps", first_chapter = 118, first_verse = 1, last_chapter = 118, last_verse = 1 }, { token = "Cant", first_chapter = 4, first_verse = 7, last_chapter = 4, last_verse = 7 }]
+
+[[sources]]
+id = "jerome-dialogus-adversus-pelagianos-1-16"
+binding_index = 61
+binding_sha256 = "d00c62b0c6bea62d67f4d468c0cffa254aaace38bafdd38544ccbf1a6c2f3161"
+source_id = "artifact.nicene-and-post-nicene-fathers.series-2-volume-6.ccel-web-2026-11-30.ccel-text-53fb977f"
+source_fingerprint = "sha256:828b2d8775557a43536398e053ccd61da3892e0c996e73fe8e302bdc5a00cd1f"
+locus = "Dialogue against the Pelagians I.16 (Book I begins at line 48623; CCEL NPNF II/6 physical lines 49202-49274; note 5195, S. Luke i. 48 sq.), the sentences on Elizabeth, Zacharias and Mary"
+relationship = "doctrinal-illumination"
+disposition = "deferred"
+reason = "Against Critobulus's appeal to Elizabeth and Zacharias as righteous, Atticus says they may learn how far they are beneath the holiness of blessed Mary, the Lord's Mother, who, conscious that God was dwelling in her, proclaims Lk 1:48-51; she says she is blessed not by her own merit and virtue, but by the mercy of God dwelling in her. Read by the study as the one Father found on Lk 1:49 in the sixty-eight NPNF and ANF texts (research/scope.md 4.7, 8; Reading A, supporter). The Mary sentences are a few lines inside a section on degrees of righteousness, so the excerpt's boundary is not fixed. Text date 417, by the editor's introduction. No work record of the Dialogue exists, no passage record holds the excerpt, and the work has no harvest alias group."
+missing_criteria = ["constituent-segment", "passage-record", "natural-excerpt-boundary", "harvest-alias-group"]
+scripture_extents = [{ token = "Luke", first_chapter = 1, first_verse = 48, last_chapter = 1, last_verse = 51 }]
+
+[[sources]]
+id = "jerome-epistula-22-38"
+binding_index = 61
+binding_sha256 = "d00c62b0c6bea62d67f4d468c0cffa254aaace38bafdd38544ccbf1a6c2f3161"
+source_id = "artifact.nicene-and-post-nicene-fathers.series-2-volume-6.ccel-web-2026-11-30.ccel-text-53fb977f"
+source_fingerprint = "sha256:828b2d8775557a43536398e053ccd61da3892e0c996e73fe8e302bdc5a00cd1f"
+locus = "Letter XXII, to Eustochium, 38 (CCEL NPNF II/6 physical lines 6009-6060; note 631, Luke i. 28), the paragraph on Mary"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "Set before you the blessed Mary, whose surpassing purity made her meet to be the mother of the Lord: when Gabriel said Hail, thou that art highly favored, the Lord is with thee, she was terror-stricken and unable to reply, for she had never been saluted by a man before, and on learning who he was conversed fearlessly with an angel. An exemplum drawn from Lk 1:28-29 for a consecrated virgin; the study cites its first clause as a supporter of Reading A (research/scope.md 4.6). The library has no work record of Letter 22, no passage record holds the paragraph, its boundary inside section 38 is not fixed, and the letter has no harvest alias group. Its text date is not established from these bytes here."
+missing_criteria = ["constituent-segment", "passage-record", "natural-excerpt-boundary", "harvest-alias-group"]
+scripture_extents = [{ token = "Luke", first_chapter = 1, first_verse = 28, last_chapter = 1, last_verse = 29 }]
+
+[[sources]]
+id = "jerome-epistulae-judith-at-hits"
+binding_index = 61
+binding_sha256 = "d00c62b0c6bea62d67f4d468c0cffa254aaace38bafdd38544ccbf1a6c2f3161"
+source_id = "artifact.nicene-and-post-nicene-fathers.series-2-volume-6.ccel-web-2026-11-30.ccel-text-53fb977f"
+source_fingerprint = "sha256:828b2d8775557a43536398e053ccd61da3892e0c996e73fe8e302bdc5a00cd1f"
+locus = "Letters XXII.21 (lines 5365-5425; note 497), LIV.16 (lines 13862-13891; note 1609), LXXIX.10 (lines 20472-20539; note 2476) and CVIII.14 (lines 24003-24042; note 2869), CCEL NPNF II/6, at the search hits for Judith xiii and xv"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Passing mentions of Judith's deed: chaste Judith once more cut off the head of Holofernes (XXII.21); the widow who carries away Holofernes's head and puts on her mean dress again (LIV.16); Judith a type of the Church which cuts off the head of the devil (LXXIX.10). CVIII.14's note is Judges 15, Samson's well. None quotes or expounds Jdt 13:23 or 15:10; recorded for the Gradual's bounded negative (research/scope.md 4.4, 8). No fragment claim is made."
+
+[[sources]]
+id = "jerome-epistulae-canticle-4-other-verses-at-hits"
+binding_index = 61
+binding_sha256 = "d00c62b0c6bea62d67f4d468c0cffa254aaace38bafdd38544ccbf1a6c2f3161"
+source_id = "artifact.nicene-and-post-nicene-fathers.series-2-volume-6.ccel-web-2026-11-30.ccel-text-53fb977f"
+source_fingerprint = "sha256:828b2d8775557a43536398e053ccd61da3892e0c996e73fe8e302bdc5a00cd1f"
+locus = "Letters XV.1 (line 4294), XXII.25 (line 5530), XLVIII.21 (line 10540), LXIX.6 (line 17939) and LXXVI.2 (line 19442), CCEL NPNF II/6, at the search hits for Cant 4 (Cant 4:12, 4:12, 4:12, 4:2, 4:9)"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Read at the hits found by the query for any citation of Cant 4, to identify the verse: the sealed fountain and garden enclosed, hard to find among broken cisterns (XV.1, of the Church's faith); the same words said by Christ to the virgin who keeps her chamber (XXII.25); Mary is a garden enclosed, a fountain sealed (XLVIII.21, one clause in the defence of virginity); the teeth like a flock of shorn sheep (LXIX.6); the eye that ravishes the bridegroom's heart (LXXVI.2). Each applies another verse in passing; none touches Cant 4:7, and none is used by the study. No fragment claim is made."
+
+[[sources]]
+id = "tertullian-adversus-marcionem-4-11"
+binding_index = 62
+binding_sha256 = "23a97060db867b126cf2320447ef47a2ec0c6c02a251a1b9475a5ecfebafadc1"
+source_id = "artifact.ante-nicene-fathers.volume-3.ccel-web-2026-11-30.ccel-text-9299f3fa"
+source_fingerprint = "sha256:ca9be9b54efffc0238783b8cbfc37eba55d2ef759d86347290a3fd068e8b49d3"
+locus = "Against Marcion IV.11 (CCEL ANF 3 chapter XI, physical lines 34132-34352), at the hits, lines 34198-34215 (notes 3830, Isa. lxi. 10; 3834, Song of Sol. iv. 8)"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "Against Marcion's separation of Christ from the Creator: Christ is the bridegroom of the psalm; by Isaiah he says, He hath clothed me with the garment of salvation ... as a bridegroom, and hath put a mitre round about my head, as a bride; he appropriates the Church, and by Solomon calls this spouse from Lebanon (Cant 4:8), from the Gentiles' idolatry. Nothing of Mary; read at the hit and not used by the study (research/scope.md 4.1). Tertullian has no author-standing row, so the Catena's scope policy reports him unreviewed. The work record exists (work.tertullian.adversus-marcionem) with a New Advent edition only; no edition or segment identifies the work inside this CCEL volume; no passage record holds the excerpt, whose boundary in the chapter is not fixed; the work has no harvest alias group."
+missing_criteria = ["author-standing", "constituent-segment", "passage-record", "natural-excerpt-boundary", "harvest-alias-group"]
+scripture_extents = [{ token = "Is", first_chapter = 61, first_verse = 10, last_chapter = 61, last_verse = 10 }, { token = "Cant", first_chapter = 4, first_verse = 8, last_chapter = 4, last_verse = 8 }]
+
+[[sources]]
+id = "eusebius-historia-ecclesiastica-10-4-7"
+binding_index = 63
+binding_sha256 = "db16b8fdbc5c326d3967ccede3dc337e889ed508704c4d521fc4ad025323aae5"
+source_id = "artifact.nicene-and-post-nicene-fathers.series-2-volume-1.ccel-web-2026-11-30.ccel-text-b9104097"
+source_fingerprint = "sha256:01d432663b03c2d45ffcf661261aa451876f2b4bd78017f564c053ed3d5a8c28"
+locus = "Church History X.4.7 (CCEL NPNF II/1 physical lines 47018-47027; note 2825, Psa. lxxxvii. 3)"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "In the panegyric on the building of the churches: the newly built and God-constructed city, a church of the living God, of which another oracle says, Glorious things have been spoken of thee, oh city of God. A citation in an oration, applied to the Church; it expounds nothing of the verse and says nothing of Mary. Eusebius has no author-standing row; read at the hit, not used (research/scope.md 4.7). No fragment claim is made."
+
+[[sources]]
+id = "eusebius-historia-ecclesiastica-10-4-47-49"
+binding_index = 63
+binding_sha256 = "db16b8fdbc5c326d3967ccede3dc337e889ed508704c4d521fc4ad025323aae5"
+source_id = "artifact.nicene-and-post-nicene-fathers.series-2-volume-1.ccel-web-2026-11-30.ccel-text-b9104097"
+source_fingerprint = "sha256:01d432663b03c2d45ffcf661261aa451876f2b4bd78017f564c053ed3d5a8c28"
+locus = "Church History X.4.47-49 (CCEL NPNF II/1 physical lines 47397-47423; note 2890, Isa. lxi. 10, 11)"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "In the same panegyric the Church, formerly widowed and desolate, is made to sing Isa 61:10-11, My soul shall rejoice in the Lord, for he hath clothed me with a garment of salvation, and the Word, her heavenly bridegroom, answers her in the words of Isa 54. The prophecy is put on the restored Church's lips in an oration; it is not expounded, and nothing is said of Mary. Read at the hit, not used (research/scope.md 4.1). No fragment claim is made."
+
+[[sources]]
+id = "theodoret-epistula-151"
+binding_index = 64
+binding_sha256 = "b77a38716173d9cf064bcac564b0fb768b7a9d4bb37c5118c04dc049390d8fac"
+source_id = "artifact.nicene-and-post-nicene-fathers.series-2-volume-3.ccel-web-2026-11-30.ccel-text-2216b67e"
+source_fingerprint = "sha256:85c620b26bb3d2a695d3b01e2eb6c8b7722b1ed3a15b4004ea334ff73feeaae6"
+locus = "Letter CLI, to the monks of the Euphratensis, Osrhoene, Syria, Phoenicia and Cilicia (CCEL NPNF II/3, begins at physical line 34171), at the hit, lines 34481-34492 (note 2204, Luke i. 28)"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "A doctrinal letter on the two natures: the Virgin is called Mother of God and Mother of man, and for this reason is honoured and called full of grace, on account of Him who was born of her. The title is cited in passing to support an argument about names; no verse is expounded. Theodoret has an author-standing row; read at the hit, not used (research/scope.md 4.6). No fragment claim is made."
+
+[[sources]]
+id = "pseudo-gregory-thaumaturgus-annunciation-homily-3"
+binding_index = 65
+binding_sha256 = "b25aecf81b532d41a9df15981edde62a069ce7fbfdec46c81a521f9d9ca03ccd"
+source_id = "artifact.ante-nicene-fathers.volume-6.ccel-web-2026-11-30.ccel-text-cd739171"
+source_fingerprint = "sha256:dd2e8d38f21488710cc0cfe404c032217462327f520c165faac5fcc5e025cccb"
+locus = "Third Homily on the Annunciation, printed among the Dubious or Spurious Writings of Gregory Thaumaturgus (CCEL ANF 6, begins at physical line 6325; editor's note 550 gives its secondary title), at the hits, line 6334 (note 551, Luke i. 26, 27) and lines 6395-6410 (note 555, Ps. lxxxvii. 3)"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "God sends Gabriel: go to the Virgin Mary, to that animate city whereof the prophet spake, Glorious things were spoken of thee, O city of God; to my rational paradise, the sanctuary prepared for me, the pure chamber of my generation after the flesh. Ps 86:3 is given to Mary inside a homily on the Annunciation; the study records it as an anonymous witness to that reception, carrying nothing (research/scope.md 4.7; interpretations.md). Read at the hits only, so the Scripture the whole homily expounds is not fixed. Printed as dubious or spurious, its author and date are not established here; its Greek was not read. No work record exists for it, no passage record holds the excerpt, and it has no harvest alias group."
+missing_criteria = ["author-identity", "scripture-extent", "constituent-segment", "passage-record", "natural-excerpt-boundary", "harvest-alias-group"]
+scripture_extents = []
+
+[[sources]]
+id = "pseudo-gregory-thaumaturgus-annunciation-homily-2"
+binding_index = 65
+binding_sha256 = "b25aecf81b532d41a9df15981edde62a069ce7fbfdec46c81a521f9d9ca03ccd"
+source_id = "artifact.ante-nicene-fathers.volume-6.ccel-web-2026-11-30.ccel-text-cd739171"
+source_fingerprint = "sha256:dd2e8d38f21488710cc0cfe404c032217462327f520c165faac5fcc5e025cccb"
+locus = "Second Homily on the Annunciation, printed among the Dubious or Spurious Writings of Gregory Thaumaturgus (CCEL ANF 6, begins at physical line 5859; note 507), at the hits, line 6081 (note 530, Luke i. 26, 27) and lines 6140-6148 (the Magnificat with Lk 1:49)"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "The holy mother of God renders the song of prophecy, He that is mighty hath done to me great things, and holy is His name, and the homilist adds in her voice: for having made me the mother of God, He has also preserved me a virgin. Read at the hits only; not used for a reading. Printed as dubious or spurious; author and date not established; Greek not read. No work record, passage record or harvest alias group."
+missing_criteria = ["author-identity", "scripture-extent", "constituent-segment", "passage-record", "natural-excerpt-boundary", "harvest-alias-group"]
+scripture_extents = []
+
+[[sources]]
+id = "pseudo-gregory-thaumaturgus-annunciation-homily-1"
+binding_index = 65
+binding_sha256 = "b25aecf81b532d41a9df15981edde62a069ce7fbfdec46c81a521f9d9ca03ccd"
+source_id = "artifact.ante-nicene-fathers.volume-6.ccel-web-2026-11-30.ccel-text-cd739171"
+source_fingerprint = "sha256:dd2e8d38f21488710cc0cfe404c032217462327f520c165faac5fcc5e025cccb"
+locus = "First Homily on the Annunciation, printed among the Dubious or Spurious Writings of Gregory Thaumaturgus (CCEL ANF 6, begins at physical line 5552; note 467), at the hit, line 5584 (note 475, Luke i. 28)"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "Read at the citation of the angel's greeting only, to classify the hit; not used. The editor's note on the heading Four Homilies (note 466, line 5759) reports that Pellicia held this very homily spurious. Author and date not established; Greek not read. No work record, passage record or harvest alias group."
+missing_criteria = ["author-identity", "scripture-extent", "constituent-segment", "passage-record", "natural-excerpt-boundary", "harvest-alias-group"]
+scripture_extents = []
+
+[[sources]]
+id = "pseudo-methodius-oratio-de-simeone-et-anna-13"
+binding_index = 65
+binding_sha256 = "b25aecf81b532d41a9df15981edde62a069ce7fbfdec46c81a521f9d9ca03ccd"
+source_id = "artifact.ante-nicene-fathers.volume-6.ccel-web-2026-11-30.ccel-text-cd739171"
+source_fingerprint = "sha256:dd2e8d38f21488710cc0cfe404c032217462327f520c165faac5fcc5e025cccb"
+locus = "Oration concerning Simeon and Anna, printed among the works of Methodius (CCEL ANF 6, begins at physical line 36295), section XIII (lines 36989-37036; note 3097, Isa. lx. 1; Ps. lxxxvii. 3; Ps. cxxxii. 16)"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "A festal oration's chain of salutations: Hail, city sacred and elect of the Lord ... Hail, thou city most happy, for glorious things are spoken of thee ... rejoice, O Jerusalem, for the Lord reigneth in the midst of thee. Ps 86:3 is woven with Isa 60:1 and Ps 131:16 into a greeting of the city, the Church; nothing of Mary at this point. A passing application, not an exposition; its attribution to Methodius is the printing's, and Methodius has no author-standing row. Read at the hit, not used (research/scope.md 4.7). No fragment claim is made."
+
+[[sources]]
+id = "methodius-symposium-7-1-canticle-4"
+binding_index = 65
+binding_sha256 = "b25aecf81b532d41a9df15981edde62a069ce7fbfdec46c81a521f9d9ca03ccd"
+source_id = "artifact.ante-nicene-fathers.volume-6.ccel-web-2026-11-30.ccel-text-cd739171"
+source_fingerprint = "sha256:dd2e8d38f21488710cc0cfe404c032217462327f520c165faac5fcc5e025cccb"
+locus = "Banquet of the Ten Virgins, Discourse VII (Procilla) chapter I (CCEL ANF 6, begins at physical line 31244), at the hit, lines 31268-31290 (note 2685, Cant. iv. 9-12); with the allusions to Cant 4:16 in VIII.11 (line 32035) and 4:13 in IX.3 (line 32729), at the hits"
+relationship = "analogue"
+disposition = "deferred"
+reason = "Christ praises those established in virginity in the Song: As the lily among thorns, so is my love among the daughters (Cant 2:2), chastity like a spring flower; and Thou hast ravished my heart, my sister, my spouse ... A garden enclosed is my sister, my spouse (Cant 4:9-12). Other verses than the Alleluia's, read of virgins; VIII.11 and IX.3 allude to 4:16 and 4:13 of the Church's wilderness and fruits, in passing. Read at the hits and not used. Methodius has no author-standing row; the work record (work.methodius-of-olympus.symposium) has no edition; no passage record holds the excerpt, whose boundary inside the chapter is not fixed; the work has no harvest alias group."
+missing_criteria = ["author-standing", "constituent-segment", "passage-record", "natural-excerpt-boundary", "harvest-alias-group"]
+scripture_extents = [{ token = "Cant", first_chapter = 2, first_verse = 2, last_chapter = 2, last_verse = 2 }, { token = "Cant", first_chapter = 4, first_verse = 9, last_chapter = 4, last_verse = 12 }]
+
+[[sources]]
+id = "diatessaron-section-1-magnificat"
+binding_index = 66
+binding_sha256 = "e54a974111f0c01db1ecc99b0187b5a27ba4a60006276a980a0353a01297732d"
+source_id = "artifact.ante-nicene-fathers.volume-9.ccel-web-2026-11-30.ccel-text-3861096b"
+source_fingerprint = "sha256:bdca6bbdc94c04d9dd6168087715504ffaf5d61d55ac5ba32c8d2752b579325d"
+locus = "The Diatessaron of Tatian, Section I (CCEL ANF 9), lines 2238-2252, the Magnificat (notes 130-133, Luke i. 47-49)"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Gospel text in Tatian's harmony, in the English of the Arabic version: For he hath done great things for me, who is mighty, and holy is his name. Bible text, not commentary; recorded for the bounded negative on Lk 1:49 (research/scope.md 8)."
+
+[[sources]]
+id = "negative-search-anf-4-judith-15-10"
+binding_index = 67
+binding_sha256 = "182628d93de0e8ff7c206fd4a3c0a5ece636ec8ceeea676077e152cf575cc2b0"
+source_id = "artifact.ante-nicene-fathers.volume-4.ccel-web-2026-11-30.ccel-text-b9f385a0"
+source_fingerprint = "sha256:27e87be0c2cf31e80c6561e56973db5d150b90e01037b6ed592210686cafed37"
+locus = "The whole CCEL text of ANF vol. 4, query glory of jerusalem (raw-line-literal-casefold-v1), 0 matching lines"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "A zero-hit search for the words of the Gradual's verse Jdt 15:10, one of the queries run over the ten volumes searched in iteration 3 (research/scope.md 8); joy of israel and honour of our people also have no match. No fragment claim is made."
+
+[[sources]]
+id = "negative-search-npnf-2-2-judith-15-10"
+binding_index = 68
+binding_sha256 = "d08b94cc6f57d9bc5bc9595af7fe84e3cb5d4388a02c42a59d1df8d0dc606067"
+source_id = "artifact.nicene-and-post-nicene-fathers.series-2-volume-2.ccel-web-2026-11-30.ccel-text-b78d178b"
+source_fingerprint = "sha256:16aabccd78d6e0d1fe05cdf1b258bf00ef695d14ec8acd08fb7eddf0906f099f"
+locus = "The whole CCEL text of NPNF II/2, query glory of jerusalem (raw-line-literal-casefold-v1), 0 matching lines"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "A zero-hit search for the words of the Gradual's verse Jdt 15:10, one of the queries run over the ten volumes searched in iteration 3 (research/scope.md 8); joy of israel and honour of our people also have no match. No fragment claim is made."
+
+[[sources]]
+id = "negative-search-npnf-2-11-judith-15-10"
+binding_index = 69
+binding_sha256 = "6202404df344465751c9f42c49296633e13e17adf0187be911ec5fd3c6120d96"
+source_id = "artifact.nicene-and-post-nicene-fathers.series-2-volume-11.ccel-web-2026-11-30.ccel-text-8b1206d4"
+source_fingerprint = "sha256:e62e9360a68961c23fa8b4aefb637930818d3ae24d6a65595ef80154932b8e76"
+locus = "The whole CCEL text of NPNF II/11, query glory of jerusalem (raw-line-literal-casefold-v1), 0 matching lines"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "A zero-hit search for the words of the Gradual's verse Jdt 15:10, one of the queries run over the ten volumes searched in iteration 3 (research/scope.md 8); joy of israel and honour of our people also have no match. No fragment claim is made."
+
+[[sources]]
+id = "negative-search-npnf-2-14-judith-15-10"
+binding_index = 70
+binding_sha256 = "80a303506c8db2127ce4cfa996969c262befdd973e50228095a229fe283675d7"
+source_id = "artifact.nicene-and-post-nicene-fathers.series-2-volume-14.ccel-web-2026-11-30.ccel-text-5b8d0c65"
+source_fingerprint = "sha256:2c163b9a6d60e16df3bc5eb6fd336c7b89a00f7ea8ce13e66ca0430eea8d0763"
+locus = "The whole CCEL text of NPNF II/14, query glory of jerusalem (raw-line-literal-casefold-v1), 0 matching lines"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "A zero-hit search for the words of the Gradual's verse Jdt 15:10, one of the queries run over the ten volumes searched in iteration 3 (research/scope.md 8); joy of israel and honour of our people also have no match. No fragment claim is made."

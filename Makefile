@@ -264,7 +264,7 @@ override _TRIPTYCH_BOUNDED_PDF_JOB_OPTION = $(if $(strip $(_TRIPTYCH_MAKE_PARALL
 	check-metadata check-web-editions \
 	check-proper-components \
 	web-editions web-figures check-web-edition-conversions \
-	check-sources check-research-sources check-deployment-sources check-source-library \
+	check-septuagint check-sources check-research-sources check-deployment-sources check-source-library \
 	check-document-schemas check-document-content check-artifact-delivery \
 	check-snapshot-delivery check-papal-inputs \
 	prepare-browser-data check-browser-products check-corpus-index deployment-source-gates \
@@ -619,10 +619,14 @@ check-research-sources: check-deployment-sources check-source-evidence \
 
 # Ordinary source maintenance validates the metadata graph, inventory and
 # reviewed ledgers without requiring optional acquired binary evidence.
-check-sources: check-source-graph check-publication-inventories \
+check-sources: check-septuagint check-source-graph check-publication-inventories \
 		check-source-containment check-commentator-inventories check-commentary-corpus \
 		check-catena-accounting check-proper-chronology-current check-generated-documents-current
 	@$(PYTHON) $(SOURCE_FAMILY_MIGRATION_TOOL) check
+
+check-septuagint:
+	@$(PYTHON) tools/tpt index-bible septuagint --check
+	@$(PYTHON) -m unittest tools.tests.test_septuagint tools.tests.test_septuagint_crosswalk
 
 # Account for every held passage; newly inspected eligible text needs either
 # its checked Scripture edge or a current, explicit applicability disposition.

@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import json
+import subprocess
 import sys
 import unittest
 from pathlib import Path
@@ -41,6 +42,30 @@ class ChapterProjectionTests(unittest.TestCase):
         self.assertEqual(loci, [{"chapter": 51, "first": None, "last": None}])
         native = json.loads((ROOT / "src/sources/bibles/king-james-version/chapters/Ps/51.json").read_text())
         self.assertIn("Have mercy upon me", native["verses"]["1"])
+
+    def test_verse_focus_uses_canonical_psalm_bounds_and_preserves_native_numbering(self):
+        book = {"token": "Ps", "name": "Psalms", "path": "21-ps", "chapters": 150}
+        index = {"canon": [book], "scripture": "structure/catena/scripture/"}
+        probe = """
+          const M = require(process.argv[1]), fs = require('fs');
+          const {index, file} = JSON.parse(fs.readFileSync(0, 'utf8'));
+          const ask = verse => M.passageProblem(index, 'Ps', 88, verse, async () => file);
+          (async () => {
+            const valid = await ask('20-38'), invalid = await ask('1000');
+            delete file.chapters['88'].canonical_bounds;
+            console.log(JSON.stringify([valid, invalid.note, (await ask('20')).note]));
+          })();
+        """
+        payload = self.projected["Ps"]
+        done = subprocess.run(["node", "-e", probe, str(ROOT / _catena.MODEL_RELATIVE)],
+                              input=json.dumps({"index": index, "file": payload}), text=True,
+                              capture_output=True, check=True)
+        valid, outside, missing = json.loads(done.stdout)
+        self.assertIsNone(valid)
+        self.assertIn("outside", outside)
+        self.assertIn("bounds could not be read", missing)
+        self.assertEqual(self.native("Ps", 88, "king-james-version"),
+                         [{"chapter": 89, "first": None, "last": None}])
 
     def test_joined_psalm_retains_both_native_chapters(self) -> None:
         self.assertEqual(self.native("Ps", 9, "king-james-version"), [

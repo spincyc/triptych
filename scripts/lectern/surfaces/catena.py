@@ -116,35 +116,31 @@ def _render_block(ink: Ink, block: dict, *, lemma_prefix: str = "") -> Ink:
     return ink
 
 
-def _parse_verse_range(verses: str) -> tuple[int, int] | None:
-    text = (verses or "").strip()
-    if not text:
-        return None
-    match = re.fullmatch(r"([1-9][0-9]*)(?:-([1-9][0-9]*))?", text)
+VerseRanges = tuple[tuple[int, int | None], ...]
+
+
+def _selected_ranges(verses: str) -> VerseRanges:
+    match = re.fullmatch(r"([1-9][0-9]*)(?:-([1-9][0-9]*))?", (verses or "").strip())
     if not match:
-        return None
+        return ()
     first = int(match.group(1))
-    last = int(match.group(2)) if match.group(2) else first
-    return (first, last) if last >= first else None
+    last = int(match.group(2) or first)
+    return ((first, last),) if last >= first else ()
 
 
-def _span_bounds(span: dict | None) -> tuple[int, int | None] | None:
-    if not isinstance(span, dict):
-        return None
-    start = span.get("start")
-    end = span.get("end")
-    if not isinstance(start, int) or start < 1:
-        return None
-    if end is not None and (not isinstance(end, int) or end < start):
-        return None
-    return (start, end)
+def _fragment_ranges(fragment: dict) -> VerseRanges:
+    bounds = []
+    for span in fragment.get("chapter_spans", [fragment.get("span")]):
+        if not isinstance(span, dict):
+            continue
+        start, end = span.get("start"), span.get("end")
+        if isinstance(start, int) and start >= 1 and (end is None or isinstance(end, int) and end >= start):
+            bounds.append((start, end))
+    return tuple(bounds)
 
 
-def _verse_in_span(number: int, bounds: tuple[int, int | None] | None) -> bool:
-    if bounds is None:
-        return False
-    lo, hi = bounds
-    return number >= lo and (hi is None or number <= hi)
+def _verse_in_ranges(number: int, ranges: VerseRanges) -> bool:
+    return any(number >= lo and (hi is None or number <= hi) for lo, hi in ranges)
 
 
 def _match_snippet_block_index(blocks: list[dict], snippets: list[dict]) -> int | None:
@@ -417,7 +413,7 @@ class Catena(Surface):
         self._reader_text = ""
         self._chain_drawn_width = 0
         self._scripture_paragraphs: list[tuple[Static, dict, list[int]]] = []
-        self._active_span: tuple[int, int | None] | None = None
+        self._active_ranges: VerseRanges = ()
         self._preserve_on_bible_switch: tuple[float, str | None] | None = None
         self._has_printed_breaks = False
         self._has_projected_breaks = False
@@ -861,9 +857,9 @@ class Catena(Surface):
                 position = int(event.option.id[5:])
                 fragments = self.current["chain"]["fragments"]
                 if 0 <= position < len(fragments):
-                    self._sync_scripture_highlight(_span_bounds(fragments[position].get("span")))
+                    self._sync_scripture_highlight(_fragment_ranges(fragments[position]))
         elif self.reading_state is None:
-            self._sync_scripture_highlight(_parse_verse_range(self.verses), scroll=False)
+            self._sync_scripture_highlight(_selected_ranges(self.verses), scroll=False)
 
     def action_expand_all(self) -> None:
         if not self.current or not self.current.get("chain") or self.sort_by_verse:
@@ -941,7 +937,7 @@ class Catena(Surface):
         self._sync_drawer_classes()
         if self.reading_state is not None:
             self._sync_scripture_highlight(
-                _span_bounds(self.reading_state.fragment.get("span")),
+                _fragment_ranges(self.reading_state.fragment),
                 scroll=preserved is None,
             )
         self.app.refresh_where()
@@ -978,11 +974,11 @@ class Catena(Surface):
         )
 
     def _render_scripture_paragraph(self, paragraph: dict, by_verse: dict | None,
-                                    active: tuple[int, int | None] | None) -> Ink:
+                                    active: VerseRanges) -> Ink:
         text = Ink()
         for verse in paragraph["verses"]:
             num = verse["number"]
-            is_active = by_verse is not None and _verse_in_span(num, active)
+            is_active = by_verse is not None and _verse_in_ranges(num, active)
             has_commentary = by_verse is None or str(num) in by_verse
             sup = str(num).translate(SUPERSCRIPT)
             if is_active:
@@ -1007,12 +1003,37 @@ class Catena(Surface):
             parts.append("┃ printed ¶")
         if self._has_projected_breaks:
             parts.append("╏ projected ¶")
-        if view.get("verse_commentary") is not None and self._active_span is not None:
-            lo, hi = self._active_span
-            parts.append(f"v. {lo}" if hi == lo else (f"v. {lo}–{hi}" if hi else f"v. {lo}+"))
+        if view.get("verse_commentary") is not None:
+            for lo, hi in self._active_ranges:
+                parts.append(f"v. {lo}" if hi == lo else (f"v. {lo}–{hi}" if hi else f"v. {lo}+"))
         box.border_subtitle = " · ".join(parts)
 
-    def _sync_scripture_highlight(self, bounds: tuple[int, int | None] | None, *,
+    def _scroll_to_highlight(self, ranges: VerseRanges, verses: str) -> bool:
+        focus = _selected_ranges(verses)
+        target = None
+        for widget, _, numbers in self._scripture_paragraphs:
+            matches = [n for n in numbers if _verse_in_ranges(n, ranges)]
+            if not matches:
+                continue
+            if target is None:
+                target = widget
+            if any(_verse_in_ranges(n, focus) for n in matches):
+                target = widget
+                break
+        if target is None:
+            return False
+
+        box = self.query_one("#catena-scripture", ScrollPanel)
+
+        def jump() -> None:
+            if target.is_attached:
+                height = max(1, box.scrollable_content_region.height)
+                box.scroll_to(y=max(0, target.virtual_region.y - height // 3), animate=False)
+
+        box.call_after_refresh(jump)
+        return True
+
+    def _sync_scripture_highlight(self, bounds: VerseRanges, *,
                                   scroll: bool = True, force_scroll: bool = False) -> None:
         view = self.current
         if not view or view.get("problems") or not view.get("scripture", {}).get("ok"):
@@ -1020,41 +1041,29 @@ class Catena(Surface):
         verse_map = view.get("verse_commentary")
         if verse_map is None:
             # Never highlight canonical verse numbers under a refusal or recast shift.
-            self._active_span = None
+            self._active_ranges = ()
             self._update_scripture_subtitle(view)
             return
-        target = bounds if bounds is not None else _parse_verse_range(view.get("verses", ""))
-        previous = self._active_span
+        target = bounds or _selected_ranges(view.get("verses", ""))
+        previous = self._active_ranges
         if target == previous and not force_scroll:
             return
-        self._active_span = target
+        self._active_ranges = target
         by_verse = verse_map.get("byVerse", {})
-        scroll_widget: Static | None = None
         for widget, paragraph, numbers in self._scripture_paragraphs:
-            was_hit = any(_verse_in_span(n, previous) for n in numbers)
-            now_hit = any(_verse_in_span(n, target) for n in numbers)
+            was_hit = any(_verse_in_ranges(n, previous) for n in numbers)
+            now_hit = any(_verse_in_ranges(n, target) for n in numbers)
             if was_hit or now_hit:
                 widget.update(self._render_scripture_paragraph(paragraph, by_verse, target).content())
-            if scroll_widget is None and target is not None and now_hit:
-                scroll_widget = widget
         self._update_scripture_subtitle(view)
-        if scroll and scroll_widget is not None:
-            box = self.query_one("#catena-scripture", ScrollPanel)
-
-            def bring_into_upper_third(widget: Static = scroll_widget) -> None:
-                if not widget.is_attached:
-                    return
-                height = max(1, box.scrollable_content_region.height)
-                target_y = max(0, widget.virtual_region.y - height // 3)
-                box.scroll_to(y=target_y, animate=False)
-
-            box.call_after_refresh(bring_into_upper_third)
+        if scroll:
+            self._scroll_to_highlight(target, view.get("verses", ""))
 
     def show_scripture(self, view: dict, *, preserve_scroll: float | None = None) -> None:
         box = self.query_one("#catena-scripture", ScrollPanel)
         box.remove_children()
         self._scripture_paragraphs = []
-        self._active_span = None
+        self._active_ranges = ()
         self._has_printed_breaks = False
         self._has_projected_breaks = False
         bible = view["bible"]
@@ -1063,13 +1072,13 @@ class Catena(Surface):
         verse_map = view.get("verse_commentary")
         by_verse = verse_map.get("byVerse", {}) if verse_map is not None else None
         initial_active = (
-            _span_bounds(self.reading_state.fragment.get("span"))
+            _fragment_ranges(self.reading_state.fragment)
             if self.reading_state is not None
-            else _parse_verse_range(view.get("verses", ""))
+            else _selected_ranges(view.get("verses", ""))
         )
         if verse_map is None:
-            initial_active = None
-        self._active_span = initial_active
+            initial_active = ()
+        self._active_ranges = initial_active
 
         widgets = []
         if view.get("focusNote"):
@@ -1082,7 +1091,6 @@ class Catena(Surface):
         else:
             if scripture["note"]:
                 widgets.append(Static(Ink()(scripture["note"], "italic").content(), classes="note"))
-            scroll_target: Static | None = None
             for section in scripture["sections"]:
                 widgets.append(Static(Ink()(section["label"], "bold $catena-color").content()))
                 for paragraph in section["paragraphs"]:
@@ -1097,31 +1105,13 @@ class Catena(Surface):
                     widget = Static(text.content(), classes=classes)
                     numbers = [v["number"] for v in paragraph["verses"]]
                     self._scripture_paragraphs.append((widget, paragraph, numbers))
-                    if scroll_target is None and initial_active is not None:
-                        if any(_verse_in_span(n, initial_active) for n in numbers):
-                            scroll_target = widget
                     widgets.append(widget)
                 widgets.append(Static(Ink()(section["note"], "italic").content(), classes="note"))
         box.mount_all(widgets)
         self._update_scripture_subtitle(view)
         if preserve_scroll is not None:
             box.call_after_refresh(lambda y=preserve_scroll: box.scroll_to(y=y, animate=False))
-        elif scripture["ok"] and initial_active is not None:
-            target = next(
-                (w for w, _, nums in self._scripture_paragraphs
-                 if any(_verse_in_span(n, initial_active) for n in nums)),
-                None,
-            )
-            if target is not None:
-                def jump(widget: Static = target) -> None:
-                    if widget.is_attached:
-                        height = max(1, box.scrollable_content_region.height)
-                        box.scroll_to(y=max(0, widget.virtual_region.y - height // 3), animate=False)
-
-                box.call_after_refresh(jump)
-            else:
-                box.scroll_home(animate=False)
-        else:
+        elif not initial_active or not self._scroll_to_highlight(initial_active, view.get("verses", "")):
             box.scroll_home(animate=False)
 
     @staticmethod
@@ -1330,7 +1320,7 @@ class Catena(Surface):
                 if keep.startswith("frag-") and self.reading_state is None:
                     pos = int(keep[5:])
                     if 0 <= pos < len(fragments):
-                        self._sync_scripture_highlight(_span_bounds(fragments[pos].get("span")), scroll=False)
+                        self._sync_scripture_highlight(_fragment_ranges(fragments[pos]), scroll=False)
                 return
             except Exception:  # noqa: BLE001 - the kept row may be gone; fall through to the first
                 pass
@@ -1767,7 +1757,7 @@ class Catena(Surface):
         )
         self._sync_drawer_classes()
         self._render_docked_reader()
-        self._sync_scripture_highlight(_span_bounds(fragment.get("span")), force_scroll=True)
+        self._sync_scripture_highlight(_fragment_ranges(fragment), force_scroll=True)
         # Keep #catena-chain-list aligned with the active fragment for clean Esc return.
         if self.current and self.current.get("chain") and not self.sort_by_verse:
             for number, run in enumerate(self.groups(self.current["chain"]["fragments"])):

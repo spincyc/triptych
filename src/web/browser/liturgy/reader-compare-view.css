@@ -96,7 +96,7 @@
    Language pairs already move their rail to the outer edge. */
 @media screen and (min-width: 72rem) {
   .reader-instrument[data-reader-mode="compare"] .reader-document:not(:has(.text-pair)) {
-    --compare-rail-inset: calc(max(0.75rem, calc(50% - 34.5rem)) + 6.5rem);
+    --compare-rail-inset: calc(max(0.75rem, calc(50% - 33rem)) + 5.25rem);
     width: min(calc(100% - var(--compare-rail-inset) - 1.5rem), 70rem);
     margin-inline: var(--compare-rail-inset) 1.5rem;
   }

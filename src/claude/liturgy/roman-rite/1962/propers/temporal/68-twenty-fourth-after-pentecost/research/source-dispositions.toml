@@ -422,27 +422,27 @@ scripture_extents = [{ token = "Luke", first_chapter = 21, first_verse = 25, las
 [[sources]]
 id = "bede-in-marc-iii-mark-11-22-25"
 binding_index = 24
-binding_sha256 = "28db7d698a3057e06dc7b5c414b9fac5e3c85bb571f235a9a096e9af9a892205"
+binding_sha256 = "113bd51c16428afc55ebf8de8d57f845a9bd12c787221271cee88a9a05cb8ec0"
 source_id = "artifact.bede.in-marci-evangelium-expositio.2026-10-13-latin-wikisource-migne.latin-text-b8197766"
-source_fingerprint = "sha256:838ec2d9bdd3872f40f104399e97325542dc20fc47dd3b1b4d576e018c618fc2"
+source_fingerprint = "sha256:5faa0658dd17d4033de81f63ac4701d6ed12a0e188ab31e46d19f58eb115dbb7"
 locus = "In Marci evangelium expositio III on Mk 11:22-25, physical lines 338-339"
 relationship = "direct-exegesis"
 disposition = "deferred"
-reason = "Reread here in the tracked Latin text (hash recomputed and matched): line 338 under the lemma of 11:22-23 answers the pagans who say Christians moved no mountains (Gregory of Neocaesarea) and reads the mountain as the devil; line 339 under the lemma of 11:25 gives the notanda distinctio deprecantium, those of perfect faith moving spiritual mountains and the imperfect surely obtaining forgiveness if they forgive. Not admitted: no passage record, and the block has not been checked against Jerome and Augustine, from whom Bede's Mark draws without naming them (as research found on Mk 13), so whose words these are is not established; the work record's locus grammar (III.Mc.10.42-45 only) cannot express this locus."
-missing_criteria = ["passage-record", "quoted-text-attribution", "work-locus-grammar"]
+reason = "Reread here in the tracked Latin text (hash recomputed and matched): line 338 under the lemma of 11:22-23 answers the pagans who say Christians moved no mountains (Gregory of Neocaesarea) and reads the mountain as the devil; line 339 under the lemma of 11:25 gives the notanda distinctio deprecantium, those of perfect faith moving spiritual mountains and the imperfect surely obtaining forgiveness if they forgive. Not admitted: no passage record, and the block has not been checked against Jerome and Augustine, from whom Bede's Mark draws without naming them (as research found on Mk 13), so whose words these are is not established; the work record's locus grammar (III.Mc.10.42-45 only) cannot express this locus. Metadata review 2026-12-01: the work's locus_pattern was widened to books I-IV over the whole of Mark and now admits this locus, so work-locus-grammar is no longer a missing criterion; the row stays deferred for the others."
+missing_criteria = ["passage-record", "quoted-text-attribution"]
 scripture_extents = [{ token = "Mark", first_chapter = 11, first_verse = 22, last_chapter = 11, last_verse = 25 }]
 
 [[sources]]
 id = "bede-in-marc-iv-mark-13-14-31"
 binding_index = 24
-binding_sha256 = "28db7d698a3057e06dc7b5c414b9fac5e3c85bb571f235a9a096e9af9a892205"
+binding_sha256 = "113bd51c16428afc55ebf8de8d57f845a9bd12c787221271cee88a9a05cb8ec0"
 source_id = "artifact.bede.in-marci-evangelium-expositio.2026-10-13-latin-wikisource-migne.latin-text-b8197766"
-source_fingerprint = "sha256:838ec2d9bdd3872f40f104399e97325542dc20fc47dd3b1b4d576e018c618fc2"
+source_fingerprint = "sha256:5faa0658dd17d4033de81f63ac4701d6ed12a0e188ab31e46d19f58eb115dbb7"
 locus = "In Marci evangelium expositio IV on Mk 13:14-16 and 13:28-31, physical lines 390-391 and 400-401"
 relationship = "analogue"
 disposition = "deferred"
-reason = "Reread here: on Mk 13:14 and the fig tree and generatio Bede gives Jerome's words (In Mt. IV, cols. 177, 180) without naming him, beside his own Pella, spiritual flight, roof and house, Synagogue fig and airy heaven. The Scripture expounded is Mark's parallel of the Gospel, which is the extent recorded. Not admitted: no passage record; a fragment would have to bound Jerome's words from Bede's own; and the work record's locus grammar cannot express this locus."
-missing_criteria = ["passage-record", "quoted-text-attribution", "work-locus-grammar"]
+reason = "Reread here: on Mk 13:14 and the fig tree and generatio Bede gives Jerome's words (In Mt. IV, cols. 177, 180) without naming him, beside his own Pella, spiritual flight, roof and house, Synagogue fig and airy heaven. The Scripture expounded is Mark's parallel of the Gospel, which is the extent recorded. Not admitted: no passage record; a fragment would have to bound Jerome's words from Bede's own; and the work record's locus grammar cannot express this locus. Metadata review 2026-12-01: the work's locus_pattern was widened to books I-IV over the whole of Mark and now admits this locus, so work-locus-grammar is no longer a missing criterion; the row stays deferred for the others."
+missing_criteria = ["passage-record", "quoted-text-attribution"]
 scripture_extents = [{ token = "Mark", first_chapter = 13, first_verse = 14, last_chapter = 13, last_verse = 16 }, { token = "Mark", first_chapter = 13, first_verse = 28, last_chapter = 13, last_verse = 31 }]
 
 [[sources]]

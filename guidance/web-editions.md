@@ -148,6 +148,16 @@ Declaring `eligible` against a document that uses a blocking construct is a
 gate failure, not a judgment call. Reclassify the leaf or remove the
 construct.
 
+The eligibility fixes the record's other fields, and `tools/check-web-edition`
+refuses any other combination. An `eligible` record writes
+`blocking_constructs = []` and **must not carry `basis` or `rationale`**; it
+is refused if it carries either, even an empty one. A `conditional` or
+`ineligible` record lists its constructs in a nonempty `blocking_constructs`
+and requires both: `basis`, a lowercase kebab-case token naming the obstacle
+(`diagram-dependent`, `page-size-ceiling`), and `rationale`, nonempty prose
+explaining it. Reclassifying a leaf as `eligible` therefore deletes both
+fields.
+
 Withdrawal is not an eligibility, and is never written as one. A publication
 the maintainer withdraws keeps its sources and its declaration, which adds
 `withdrawn = "YYYY-MM-DD"`, the date of the decision; its eligibility goes on
@@ -453,7 +463,24 @@ IDs, footnote targets, revision and rights notices. Reader controls belong
 outside source-owned and print-verified content.
 
 Previous/next and selection controls expose admitted publications within their
-declared collection and provider. Treatment links come from the publication's
+declared collection and provider. Since 2026-12-01 liturgical series keep
+reader-facing order rather than raw filenames: seasonal handbooks follow the
+liturgical year (`advent` first), altar server guides group per `(provider,
+directory)` in catalog progression, sanctuary pictorial dictionaries place
+`comprehensive` first and trim shared leading `Prefix: ` titles (20+ chars) in
+selector `<option>` text while preserving full titles in `title` attributes,
+and core Missal references (`mass-ordinary`, `assembly-reference`,
+`calendar-reference`) group per `(provider, rite)` in catalog order. Redundant
+shell chrome is omitted: 1-item document selectors, 1-output `Treatments` bars,
+and—on thin `print/` landings with no section headings—the sidebar Contents,
+reading progress bar, Copy section link action, and duplicate identity line;
+`aria-current="page"` on `Treatments` marks only the output matching the
+current route. On screen, when the sticky sidebar Contents is present, the
+in-body `[TOC]` block is suppressed via CSS while preserving sealed body HTML
+and print/fallback visibility; documents with 40 or more headings and `h2`
+children group subsections under collapsible per-chapter `<details>` controls
+with directly clickable `h2` links and scroll-driven expansion of the active
+chapter. Treatment links come from the publication's
 declared outputs; unavailable outputs are never invented. Sunday names and
 civil dates remain distinct: do not infer a civil occurrence from a title or
 series number. Ordinary links and fragment addresses remain usable without

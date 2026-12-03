@@ -1,0 +1,112 @@
+{
+  "artifact_path": "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/research/source-dispositions.toml",
+  "disposition": "PASS",
+  "iteration": 4,
+  "notes": {
+    "admitted_passage_ids_new": [],
+    "admitted_passage_ids_standing": [
+      "passage.ambrose.expositio-evangelii-secundum-lucam.latin-migne-corpus-corporum-web-2026-09-05.luke-1-26-27",
+      "passage.ambrose.expositio-evangelii-secundum-lucam.latin-migne-corpus-corporum-web-2026-09-05.luke-1-28-29",
+      "passage.augustine.enarrationes-in-psalmos.1888-english-npnf-anonymous-first-thirty.29.1-2",
+      "passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-86.1-2",
+      "passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-86.5",
+      "passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-86.6",
+      "passage.augustine.de-civitate-dei.dods-1871.17.20-proverbs"
+    ],
+    "advisories": "RES-011 and RES-014 had already been cleared by research iteration 3. This stage confirmed it: the Mame binding context lists majestatem/maiestatem and the comma after Caeli, as verified.md item 11 does, and the Lasance Preface No. 11 was rendered and read. Nothing further was needed.",
+    "checks": [
+      "tools/source-library validate: valid (artifact=11877, edition=14604, passage=12907, bindings=8138); iteration 3 recorded 11867 artifacts and 14594 editions",
+      "python3 scripts/_proper_study.py source-dispositions --mode source --provider claude --document liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception: pass (70 bindings, 98 rows, every pin current)",
+      "python3 scripts/_proper_study.py check --phase research --require-source-dispositions --mode source --date 2026-12-08 --provider claude --document ...: pass",
+      "python3 scripts/_catena.py check: catena valid, fragments=2186",
+      "tools/tpt source-reader structure --strict: wrote .scratch/browser-data-work/structure/sources (20253 files)",
+      "tools/tpt source-reader structure --strict --check: current (20253 files)",
+      "make -k check-sources: every target passes except check-publication-inventories. This failure is expected and the same as in iterations 0-3: the leaf enters claude-publications-v1.toml at publication installation. The containment check, the held-corpus audit and the Catena accounting pass."
+    ],
+    "independence": "No src/gemini or src/gpt leaf, release/publications/{gemini,gpt}, workflows/reviews/{gemini,gpt}-* or Gemini PROJECT-WORK section was opened. No git command and no browser-products build, record or prune was run. No sub-agents. No network was used: every byte came from research-3's hash-matched receipts.",
+    "new_bindings": {
+      "61 NPNF II/6 (Jerome), reception": "Adv. Jovin. I.30-31; Ep. 54.3; Dial. adv. Pelag. III.13 with III.12, and I.16; Ep. 22.38; the Judith hits (Ep. 22.21, 54.16, 79.10, 108.14); the hits on other verses of Cant 4 (Ep. 15.1, 22.25, 48.21, 69.6, 76.2)",
+      "62 ANF 3 (Tertullian), reception": "Adv. Marc. IV.11 at the hits (Isa 61:10; Cant 4:8)",
+      "63 NPNF II/1 (Eusebius), reception": "HE X.4.7 (Ps 86:3), X.4.47-49 (Isa 61:10-11)",
+      "64 NPNF II/3 (Theodoret), reception": "Ep. 151 at the hit (Lk 1:28)",
+      "65 ANF 6, reception": "pseudo-Gregory Thaumaturgus, Annunciation homilies 1-3 at the hits; Oration on Simeon and Anna XIII; Methodius, Banquet VII.1 (with the allusions in VIII.11 and IX.3)",
+      "66 ANF 9 (Diatessaron), context": "Section I, the Magnificat (Lk 1:47-49)",
+      "67-70 ANF 4, NPNF II/2, II/11, II/14, negative-search": "glory of jerusalem, raw-line-literal-casefold-v1, 0 lines each (joy of israel and honour of our people also replayed at 0)"
+    },
+    "new_rows": {
+      "deferred": {
+        "jerome-adversus-iovinianum-1-30 (61)": "direct-exegesis; Cant 1:10-5:1; constituent-segment (no work record), passage-record, harvest-alias-group; text date 393 by the editor's introduction",
+        "jerome-dialogus-adversus-pelagianos-1-16 (61)": "doctrinal-illumination; Luke 1:48-51; constituent-segment, passage-record, natural-excerpt-boundary, harvest-alias-group",
+        "jerome-dialogus-adversus-pelagianos-3-13 (61)": "doctrinal-illumination; Ps 118:1, Cant 4:7; constituent-segment, passage-record, harvest-alias-group; 417 by the editor's introduction (the chronological table gives 416)",
+        "jerome-epistula-22-38 (61)": "direct-exegesis; Luke 1:28-29; constituent-segment, passage-record, natural-excerpt-boundary, harvest-alias-group",
+        "methodius-symposium-7-1-canticle-4 (65)": "analogue; Cant 2:2, Cant 4:9-12; author-standing, constituent-segment, passage-record, natural-excerpt-boundary, harvest-alias-group",
+        "pseudo-gregory-thaumaturgus-annunciation-homily-1, -2, -3 (65)": "direct-exegesis; scripture_extents = []; author-identity, scripture-extent, constituent-segment, passage-record, natural-excerpt-boundary, harvest-alias-group",
+        "tertullian-adversus-marcionem-4-11 (62)": "direct-exegesis; Is 61:10, Cant 4:8; author-standing, constituent-segment, passage-record, natural-excerpt-boundary, harvest-alias-group"
+      },
+      "new_missing_criteria_defined": "author-identity, scripture-extent (defined in the file header)",
+      "not_commentary": [
+        "jerome-epistula-54-3 (61): passing application of Cant 4:7 to a widow's soul",
+        "jerome-epistulae-judith-at-hits (61)",
+        "jerome-epistulae-canticle-4-other-verses-at-hits (61)",
+        "eusebius-historia-ecclesiastica-10-4-7 and -10-4-47-49 (63): citations in a panegyric",
+        "theodoret-epistula-151 (64)",
+        "pseudo-methodius-oratio-de-simeone-et-anna-13 (65)",
+        "diatessaron-section-1-magnificat (66): Gospel text",
+        "negative-search-anf-4/-npnf-2-2/-npnf-2-11/-npnf-2-14-judith-15-10 (67-70)"
+      ]
+    },
+    "paths_to_commit": [
+      "src/sources/works/ante-nicene-fathers/volume-3/editions/2026-11-30-ccel-web/ (edition.toml, artifacts/ccel-text-9299f3fa/{artifact.toml,source.txt})",
+      "src/sources/works/ante-nicene-fathers/volume-4/editions/2026-11-30-ccel-web/ (artifacts/ccel-text-b9f385a0)",
+      "src/sources/works/ante-nicene-fathers/volume-6/editions/2026-11-30-ccel-web/ (artifacts/ccel-text-cd739171)",
+      "src/sources/works/ante-nicene-fathers/volume-9/editions/2026-11-30-ccel-web/ (artifacts/ccel-text-3861096b)",
+      "src/sources/works/nicene-and-post-nicene-fathers/series-2-volume-1/editions/2026-11-30-ccel-web/ (artifacts/ccel-text-b9104097)",
+      "src/sources/works/nicene-and-post-nicene-fathers/series-2-volume-2/editions/2026-11-30-ccel-web/ (artifacts/ccel-text-b78d178b)",
+      "src/sources/works/nicene-and-post-nicene-fathers/series-2-volume-3/editions/2026-11-30-ccel-web/ (artifacts/ccel-text-2216b67e)",
+      "src/sources/works/nicene-and-post-nicene-fathers/series-2-volume-6/editions/2026-11-30-ccel-web/ (artifacts/ccel-text-53fb977f)",
+      "src/sources/works/nicene-and-post-nicene-fathers/series-2-volume-11/editions/2026-11-30-ccel-web/ (artifacts/ccel-text-8b1206d4)",
+      "src/sources/works/nicene-and-post-nicene-fathers/series-2-volume-14/editions/2026-11-30-ccel-web/ (artifacts/ccel-text-5b8d0c65)",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/research/source-bindings.toml",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/research/source-dispositions.toml",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/research/scope.md",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/research/interpretations.md",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/research/review-dependencies.toml",
+      "plus the uncommitted paths from earlier iterations and research passes, which still stand"
+    ],
+    "registered_source_ids": [
+      "artifact.ante-nicene-fathers.volume-3.ccel-web-2026-11-30.ccel-text-9299f3fa",
+      "artifact.ante-nicene-fathers.volume-4.ccel-web-2026-11-30.ccel-text-b9f385a0",
+      "artifact.ante-nicene-fathers.volume-6.ccel-web-2026-11-30.ccel-text-cd739171",
+      "artifact.ante-nicene-fathers.volume-9.ccel-web-2026-11-30.ccel-text-3861096b",
+      "artifact.nicene-and-post-nicene-fathers.series-2-volume-1.ccel-web-2026-11-30.ccel-text-b9104097",
+      "artifact.nicene-and-post-nicene-fathers.series-2-volume-2.ccel-web-2026-11-30.ccel-text-b78d178b",
+      "artifact.nicene-and-post-nicene-fathers.series-2-volume-3.ccel-web-2026-11-30.ccel-text-2216b67e",
+      "artifact.nicene-and-post-nicene-fathers.series-2-volume-6.ccel-web-2026-11-30.ccel-text-53fb977f",
+      "artifact.nicene-and-post-nicene-fathers.series-2-volume-11.ccel-web-2026-11-30.ccel-text-8b1206d4",
+      "artifact.nicene-and-post-nicene-fathers.series-2-volume-14.ccel-web-2026-11-30.ccel-text-5b8d0c65",
+      "plus their ten editions edition.<volume>.ccel-web-2026-11-30 (dated electronic witnesses; the catalog-level printing editions are unchanged and not collated)"
+    ],
+    "registration_checks": "Each receipt in .scratch/workers/research-3/dl/ was re-hashed and matched to scope.md section 12 item 13 and receipts.json (SHA-256, byte count, LF line count). Each weak ETag size component, in hex, equals its byte count, which is evidence of a whole retrieval. Each file decodes as UTF-8, and its header states Rights: Public Domain. The library was searched for existing holdings by work path, CCEL name, URL and hash: there was no retained text of any of the ten. The only related record is a remote NPNF II/14 PDF under the Council of Laodicea, which is a different artifact. The bytes were copied unchanged (the hash was checked after the copy). tracked, public-domain, United States, indexable.",
+    "repinned_after_reread": {
+      "4 Mame 1922 scan": "The context's list of Preface differences (majestatem, Jesum, jubeas; no comma after jubeas; comma after Caeli) agrees with propers/verified.md item 11. The row's locus and reason still stand, so only the pin changed.",
+      "8 Lasance scan": "The receipt was re-hashed (6cf3c3d0..., 75,268,976 bytes), and PDF p. 813 (printed p. 814) was rendered at 100 dpi and read: the heading 11. Preface of the Blessed Virgin and the English 'on the . . . of the blessed Mary'. The row's locus now adds Special Prefaces No. 11 (pp. 814-815), and its reason names the Preface English and the missing insertion English."
+    },
+    "research_corrections": [
+      "Jerome's Dialogue against the Pelagians: Book III begins at physical line 51004 of NPNF II/6, so the sections the record cited as I.12 and I.13 are III.12 (lines 51512-51588) and III.13 (lines 51590-51624). I.16 (lines 49202-49274) is correct. Corrected in scope.md (the opening summary and sections 4.0, 4.5, 4.7, 5, 6.4, 7, 8 and 9) and in interpretations.md (lines 175, 270, 498, 570, 609, 633, 670 and the source note at 726-731). The argument is unchanged. These are changes to research-owned records, reported here for the following reviewer.",
+      "scope.md: 'not yet registered' became registered and tracked (sections 4.0, 4.5, 5). Present-tense statements that the library holds no text of the ten volumes became past tense (the opening summary, section 4 opening, section 8). Section 12 item 13 now says the texts were registered. Section 5.1 gains an iteration-4 paragraph.",
+      "interpretations.md: the instruction not to quote Jerome's loci before registration was replaced with a statement that they are registered and bound.",
+      "review-dependencies.toml: the comment that the ten volumes are not in the repository now says they have since been registered. Its paths are unchanged."
+    ],
+    "scratch_logs": ".scratch/workers/source-registration-4/ (registered.tsv, fingerprints.txt, binding-digests-before.txt, binding-digests.txt, validate-1.log, validate.log, dispositions.log, research-records.log, catena.log, structure.log, structure-check.log, check-sources.log, scripts/{register.py,edit_disp.py,ref.py,bounds.py}, img/las-0813.png, img/las-0814.png)",
+    "shared_defects_for_owners": [
+      "src/sources/inventories/author-standing-v1.toml: no rows for Tertullian, Eusebius of Caesarea or Methodius of Olympus, and none can be made for the anonymous author of the Annunciation homilies printed as dubious or spurious under Gregory Thaumaturgus. None carries a reading here. Also standing from earlier iterations: John Damascene, Bernard, Pius IX, Anselm, Scotus, Alphonsus.",
+      "src/sources/works: there are no work records for Jerome's Against Jovinianus, the Dialogue against the Pelagians, or his Letters 22 and 54. There is none for Theodoret's letters or for the pseudonymous Annunciation homilies. work.methodius-of-olympus.symposium has no edition, and work.tertullian.adversus-marcionem has only a New Advent edition. So no segment or passage can yet be controlled by the new CCEL bytes.",
+      "src/sources/commentary/work-aliases.yaml (derived from the harvest): no groups for the works above.",
+      "src/sources/inventories/source-containment-v1.toml: the NPNF II/6 container row lists only Letter 108 and the Hebrew Questions preface. Against Jovinianus, the Dialogue and the letters read here could be entered now that the text is held. Not edited, and the work manifests that the rows pin did not change.",
+      "Edition identity: the CCEL headers give Print Basis 1886 for NPNF II/2 and 1892 for NPNF II/6, against 1890 and 1893 on the catalog-level printing editions. This is recorded in the new edition notes and not reconciled.",
+      "Unchanged from earlier iterations: the translations ledger lacks Lasance rows for the six scriptural elements and the Preface (scope 12 items 3 and 14); the Latin provenance ledger lacks the scriptural and Preface rows; formulary-loci.yaml lacks Schuster's 8 December chapter; claude-publications-v1.toml must list this leaf at publication time."
+    ]
+  },
+  "stage": "source-registration",
+  "summary": "Registered the ten CCEL plain texts that research iteration 3 searched and read (ANF 3, 4, 6, 9; NPNF II/1, 2, 3, 6, 11, 14) as tracked artifacts. Each went under a new dated edition of its volume's existing work record, after its receipt was hashed again and matched, and its size and line count were measured. The ETag size of each file equals its byte count. Bound the texts as bindings 61-70: six reception/context bindings with the loci reread in the registered bytes, and four negative-search bindings whose zero results the tool replayed. Wrote 21 disposition rows: 9 deferred with concrete missing criteria, 12 not-commentary. No passage was admitted. Reread the two bindings research changed (4 Mame, 8 Lasance), replaced their pins, and added the Preface No. 11 to row 8. Corrected a research locus error: Jerome's Dialogue against the Pelagians sections on Cant 4:7 and on perpetual freedom from sin are III.13 and III.12, not I.13 and I.12. All handoff, research, source-library, Catena and strict source-projection checks pass. make check-sources fails only on the expected publication-inventory target."
+}

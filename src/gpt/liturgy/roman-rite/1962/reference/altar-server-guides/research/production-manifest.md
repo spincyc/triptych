@@ -1,16 +1,43 @@
 # Production manifest: 1962 altar-server guides
 
-Latest source revision: 2026-11-05. The seven current source editions retain
+Latest source revision: 2026-12-01. The seven current source editions retain
 their shared owners and source-first, on-demand native printing. Generated
 PDFs are review artifacts, not tracked or installed publication inputs.
 
-This revision corrects child-facing gestures, the lay-server reverence model,
-sequential ablutions and the Solemn Gospel procession. New illustrations and
-their TeX labels are checked against the declared rubric/manual distinction.
-Exact generation provenance and the bounded independent scene review are in
-[`artwork-revision-2026-11-05.md`](artwork-revision-2026-11-05.md); source loci
-and conflicting manual allocations remain in `source-audit.md` and
-`ceremonial-inventory.md`.
+This revision adds six new Low Mass illustrations (`ASG-ART-032` through
+`ASG-ART-037`: right-to-left sacristy entrance with Second leading, First
+following, and Priest carrying the covered chalice; *Adiutorium nostrum* Sign
+of the Cross; alternating Confiteor bows; moderately bowed foot versicles; and
+Final Blessing), updates the Gospel-opening formation (`ASG-ART-027`) so only
+First Acolyte stands with the priest facing him to his left while Second stands
+on the Epistle side, fixes rubrical vestment and vessel details across
+`ASG-ART-020`, `021`, `028`, and `030`, restores the missing Sheet 1 front
+footer in `01-low-mass-flash-cards`, removes reader-facing internal jargon, and
+corrects the copy-pasted `web-edition.toml` rationales for the sung guides.
+Exact artwork hashes and review bounds are in
+[`artwork-revision-2026-12-01.md`](artwork-revision-2026-12-01.md).
+
+## Full-pass print review — 2026-12-01
+
+Both `01-low-mass` (child field guide) and `01-low-mass-trainer-manual` now
+share an exact 30-page matched sequence (`p. 1` cover through `p. 30` scope,
+sources, metadata, and rights), verified by per-page text-header parity checks
+and visual inspection of full-page rasters across all new and changed pages.
+`01-low-mass-flash-cards` retains its exact 7-page layout with the restored
+Sheet 1 front footer; `03-solemn-mass` retains its exact 31-page layout with
+the revised subdeacon ablutions plate on physical page 18 (printed page 17).
+Native-print artwork discovery (`scripts/_native_print_artwork.py`) selects all
+20 Low Mass plates, 6 Missa Cantata plates, and 5 Solemn Mass plates cleanly.
+
+| Leaf | Pages | Bytes | Reviewed PDF SHA-256 |
+| --- | ---: | ---: | --- |
+| `01-low-mass` | 30 | 9830384 | `ff5d2f465c8e2bff368b95674176753e5b4d0a00b87294f718deb1706f308cf6` |
+| `01-low-mass-trainer-manual` | 30 | 9847599 | `6144c07f510d1ba804b3530fdf57597f586083793b630e132c38166bf1284be8` |
+| `01-low-mass-flash-cards` | 7 | 353616 | `57c1ee82225bc7c07e157d1e68de366a909037dd2f206e8bfd1736a94bbf40f7` |
+| `03-solemn-mass` | 31 | 3559987 | `dc93510311a7fe146db7d31b2f295d6280555964bf7be2d67123b28f1d717253` |
+
+These are AI-agent screen and programmatic verification checks only, without
+physical-printer, child-reader, or external ecclesiastical review.
 
 All dated production records below describe their named historical snapshots.
 Their references to "current" or "installed" PDFs apply only within those

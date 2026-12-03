@@ -24,6 +24,7 @@ class Selection(NamedTuple):
     profile: str
     relation: str
     subject: str
+    book: str | None
 
 
 def load(
@@ -77,8 +78,8 @@ def load(
     allowed_row = {"key", "element", "profile", "relation", "subject"}
     for index, row in enumerate(rows, 1):
         where = f"{INPUT} comparison {index}"
-        if not isinstance(row, dict) or set(row) != allowed_row:
-            raise ValueError(f"{where}: requires exactly {sorted(allowed_row)}")
+        if not isinstance(row, dict) or set(row) - {"book"} != allowed_row:
+            raise ValueError(f"{where}: requires {sorted(allowed_row)} with optional book")
         key = row.get("key")
         element_key = row.get("element")
         profile = row.get("profile")
@@ -94,6 +95,11 @@ def load(
         element = by_key.get(element_key) if isinstance(element_key, str) else None
         if element is None or not element.loci:
             raise ValueError(f"{where}: element is not appointed Scripture")
+        book = row.get("book")
+        if "book" in row:
+            appointed_books = {locus.partition(".")[0] for locus in element.loci}
+            if not isinstance(book, str) or book not in appointed_books:
+                raise ValueError(f"{where}: book must be a canonical book token appointed in {element_key!r}")
         if not all(isinstance(value, str) and value for value in (
             profile, relation, subject
         )):
@@ -107,7 +113,7 @@ def load(
         if selection in seen_values:
             raise ValueError(f"{where}: duplicate comparison selection")
         seen_values.add(selection)
-        selections.append(Selection(key, element_key, profile, relation, subject))
+        selections.append(Selection(key, element_key, profile, relation, subject, book))
 
     dependency = (
         path.relative_to(root).as_posix(),

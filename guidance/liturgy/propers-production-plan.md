@@ -316,6 +316,16 @@ the 1962 Roman Rite calendar family and opens only this provider and identity.
 
 - Authorized 2026-11-29: provider `gemini`, identity `liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent`.
 
+The maintainer's 30 November 2026 request opens permanent 1962 identity `F03`
+(the Immaculate Conception of the Blessed Virgin Mary) for Claude for Tuesday,
+8 December 2026, under the current three-document contract. It is an
+independent Claude production, not a companion to or a derivative of the
+published Gemini leaf for the same identity or of any other leaf. It opens that
+one identity for that one provider and nothing else. Publication to main is not
+part of this decision.
+
+- Authorized 2026-11-30: provider `claude`, identity `liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception`.
+
 The maintainer's 30 November 2026 request opens the Claude U.S. postconciliar
 Second Sunday of Advent, Year B, for Sunday, 6 December 2026, under the current
 three-document contract. It is an independent Claude production, not a
@@ -358,6 +368,12 @@ identity.
 
 - Authorized 2026-12-01: provider `gemini`, identity `liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent`.
 
+The maintainer's 2 December 2026 request opens the GPT U.S. postconciliar
+Third Sunday of Advent, Year B, for Sunday, 13 December 2026, and authorizes
+publication of the reviewed study, concise guide and homily to main.
+
+- Authorized 2026-12-02: provider `gpt`, identity `liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b`.
+
 The maintainer's 2 December 2026 request opens the Gemini U.S. postconciliar
 Third Sunday of Advent, Year B, target (`PC-S03-B`) for Sunday, 13 December
 2026, under the three-document contract, and authorizes independent cold review
@@ -367,6 +383,17 @@ the 1962 calendar family or from any other provider; it opens only this
 provider and identity.
 
 - Authorized 2026-12-02: provider `gemini`, identity `liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b`.
+
+The maintainer's 3 December 2026 request opens the Claude 1962 Third Sunday
+of Advent, identity `03`, for Sunday, 13 December 2026, under the current
+three-document contract. It is an independent Claude production, not a
+companion to or a derivative of the published GPT and Gemini leaves for the
+same identity or of any other leaf. It authorizes publication of the accepted
+three-document set to main, once the branch is reconciled with main and the
+deploy gates pass locally before the push. It opens that one identity for that
+one provider and nothing else.
+
+- Authorized 2026-12-03: provider `claude`, identity `liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent`.
 
 ### Reference-only publication scope
 

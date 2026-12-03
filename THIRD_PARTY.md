@@ -12,6 +12,32 @@ when an artifact manifest records an affirmative distribution basis. Those
 bytes keep their own status and are not offered under Triptych's CC BY 4.0
 license merely because they are committed beside project-created metadata.
 
+The retained Greek TEI files reproduce Henry Barclay Swete’s *The Old
+Testament in Greek according to the Septuagint* (Cambridge, volume I, 1901,
+volume II, 1896, and volume III, 1905) as encoded for First1KGreek by Open
+Greek and Latin. Digital Divide Data corrected and encoded the text. The
+University of Leipzig and Harvard College Library are credited in the
+individual TEI headers. Triptych extracted edition-native text tables and
+preserved the source XML, including apparatus. The digital editions and
+those adaptations carry Creative Commons Attribution-ShareAlike 4.0.
+Each artifact records its revision, attribution and source.
+[First1KGreek source edition](https://github.com/OpenGreekAndLatin/First1KGreek/tree/ed91552c52530c8f5a3ddf2dd767e899372a804c),
+[archived Swete Ecclesiastes](https://github.com/OpenGreekAndLatin/First1KGreek/blob/2d023b8335f0b5c5ddaaea6ced4f751f907c4ab8/data/tlg0527/tlg030/tlg0527.tlg030.opp-grc2.xml)
+and [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+
+The Catena excerpt from Book XII of Cyril of Alexandria's *Commentary on John*
+reproduces Thomas Randell’s 1885 English translation of the exposition on
+John 20:1–9. The translation is public domain in the United States by publication
+date. Its source record identifies the two paragraphs on printed pages 650–651
+as preserved in the [Book XII transcription](https://www.tertullian.org/fathers/cyril_on_john_12_book12.htm).
+
+The Catena transcriptions of Theophylact of Ohrid on John 20:5–9 reproduce the
+Latin column of Migne’s *Patrologia Graeca* 124, Paris 1864, cols. 290–291. The
+historical translation by Johannes Oecolampadius, with revisions by Philippus
+Montanus and the Venetian editors, is public domain in the United States by
+publication date. The passage records identify the page images and textual bounds.
+[PG 123, editorial history](https://archive.org/details/bim_early-english-books-1641-1700_patrologiae-cursus-completus-_1864_123/page/n64/mode/1up)
+
 The bounded Basel 1525 *In Marcum* facsimile preserves Johannes Oecolampadius's
 Latin translation of Theophylact of Ohrid as printed by Andreas Cratander.
 Zentralbibliothek Zürich, B 82 | G, holds the digitized copy. The e-rara
@@ -109,6 +135,39 @@ template, link, heading, category, footnote, and column marker removed, together
 with the University of Zurich Corpus Corporum encoding note that identifies the
 encoder rather than the text. Those derivatives are transcriptions of a web
 witness of the printing and not collations against the printed column.
+
+Origen’s *Commentary on John* is retained in the University of Leipzig’s
+First1KGreek transcription of Erwin Preuschen’s 1903 Greek edition. Digital
+Divide Data corrected and encoded the text under project principals Gregory
+Crane and Monica Berti. The TEI header credits Matt Munson, Annette Geßner,
+Thibault Clérice, Bruce Robertson, Greta Franzini, and Simona Stoyanova in
+their project roles, names the European Social Fund Saxony as funder, and
+records Jack Duff’s 2016 revision. The full XML preserves that header. The
+separate excerpt of VI.204 removes empty editorial milestones and normalizes
+whitespace. The digital edition and its excerpt carry the same attribution
+and ShareAlike terms. [First1KGreek source file](https://github.com/OpenGreekAndLatin/First1KGreek/blob/ed91552c52530c8f5a3ddf2dd767e899372a804c/data/tlg2042/tlg005/tlg2042.tlg005.1st1K-grc1.xml)
+and [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+
+The Latin Wikisource contributors identify Corpus Corporum and Migne’s
+1845 printing as the sources for books X and XVII of Jerome’s *Commentaria
+in Isaiam*. Triptych retains the complete raw wikitext of each book.
+Three excerpts preserve the Latin lemmata, printed variants and commentary
+on Isaiah 35:3–10, 61:1–3 and 61:10–11. They omit the embedded column
+numbers. The ancient Latin and the historical printing are public domain
+in the United States. The contributor editions and their excerpts carry
+the Wikisource attribution and ShareAlike terms.
+[Book X, revision 229795](https://la.wikisource.org/w/index.php?title=Commentaria_in_Isaiam_%28Hieronymus%29/10&oldid=229795),
+[book XVII, revision 229802](https://la.wikisource.org/w/index.php?title=Commentaria_in_Isaiam_%28Hieronymus%29/17&oldid=229802)
+and [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+
+Book XI of Jerome’s *Commentaria in Ezechielem* is retained in the complete,
+unchanged raw Latin wikitext of revision 227380. Its source template credits
+Corpus Corporum and Migne’s 1845 printing. The historical Latin is public
+domain in the United States. The Latin Wikisource contributors’ edition carries
+the Attribution-ShareAlike 4.0 license. The separate page images reproduce
+PL 25, cols. 339–346, from the 1845 printing in the Alma College Library copy.
+[Wikisource revision 227380](https://la.wikisource.org/w/index.php?title=Commentaria_in_Ezechielem_%28Hieronymus%29/11&oldid=227380)
+and [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 
 The retained University of Leipzig/OpenGreekAndLatin CSEL 40.1--40.2 TEI files
 are governed by their recorded [Creative Commons Attribution-ShareAlike 4.0
@@ -1698,3 +1757,13 @@ Seventeen additional independently pixel-collated, bounded original-language lit
 - **West Syriac (`syr`)**: Five-unit consonantal Classical Syriac core Anaphora of the Twelve Apostles from the Rome 1594 Medici *Missale Chaldaicum Maronitarum* (`maronite-1594-anaphora`) and Beirut 1908 Maronite Press *Qurbono* (`maronite-1908-anaphora`), plus six-unit consonantal Classical Syriac core Anaphora of St. James from the Rome 1843 Propaganda Fide *Missale Syriacum* (`syriac-1843-anaphora`) and Patriarch Rahmani's Sharfeh 1922 *Missale Syriacum* (`syriac-1922-anaphora`), independently collated by `independent-collator-v2-syriac`.
 
 Each normalized text artifact and passage manifest declares its exact source facsimile hash, bounded page scope, excluded book divisions, normalization policy (including omission of Syriac vocalization/cantillation marks for scan-safe cross-edition diffing), and independent collation receipt. All seventeen underlying historical printings are public domain in the United States by publication date. These historical liturgical texts are not offered under Triptych's CC BY 4.0 license, do not constitute whole-book transcriptions or glyph-diplomatic critical editions, and are not authorized for contemporary liturgical recitation. Holding-library and scan-provider notices recorded above for the parent facsimiles remain intact and separate; users remain responsible for confirming legal status outside the United States.
+
+### Self-hosted web editorial fonts (2 December 2026)
+
+The public site ships self-hosted, `unicode-range`-subsetted WOFF2 webfonts under `release/public-alpha/assets/fonts/` alongside their verbatim SIL Open Font License 1.1 files, explicitly allowlisted by `tools/public-alpha` (no external CDN font requests):
+
+- **Libertinus Serif** (`libertinus-serif-{regular,italic,semibold,bold}-{latin,ext}.woff2`): subsetted with HarfBuzz (`libharfbuzz-subset`) and `woff2_compress` from the Libertinus font family (`LibertinusSerif-{Regular,Italic,Semibold,Bold}.otf`, version 7.051), retaining Latin, extended Latin, polytonic Greek, and OpenType `kern`, `liga`, `clig`, `smcp`, `c2sc`, `tnum`, `lnum`, `onum`, and `sups` features. Licensed under the SIL Open Font License 1.1 (`release/public-alpha/assets/fonts/OFL-Libertinus.txt`).
+- **Inter / Adwaita Sans** (`triptych-sans-vf-{latin,ext}.woff2`, served under the CSS family name `Triptych Sans`): variable-weight (`400–700`) WOFF2 subsets built from the Inter v4.001 variable distribution packaged as Adwaita Sans (`AdwaitaSans-Regular.ttf`, version 4.001;git-9221beed3), retaining Latin, extended Latin, Greek, and OpenType `kern`, `liga`, `clig`, `tnum`, and `lnum` features. Licensed under the SIL Open Font License 1.1 (`release/public-alpha/assets/fonts/OFL-Inter.txt`).
+- **Junicode liturgical marks** (`triptych-marks.woff2`, served under the CSS family name `Triptych Marks`): five-glyph subset (`U+211F` ℟, `U+2123` ℣, `U+2627` ☧, `U+2720` ✠, `U+2766` ❦) built from Junicode (`Junicode-Regular.otf`, TeX Live distribution). Licensed under the SIL Open Font License 1.1 (`release/public-alpha/assets/fonts/OFL-Junicode.txt`).
+
+These third-party font binaries remain governed by their respective SIL Open Font License 1.1 terms and are not offered under Triptych's CC BY 4.0 license. Exact source digests and subsetting details are recorded in `release/public-alpha/assets/fonts/README.md`.

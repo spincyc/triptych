@@ -1,0 +1,88 @@
+# Controlling external evidence this research reads outside its leaf and that
+# registered source bindings do not already seal (research/source-bindings.toml
+# seals every bound record and its ancestry). Declared on 2026-11-30 in the
+# research stage of run fd80daa91a9048d8. Every path is a tracked record under
+# src/ in the roman-1962 family or the provider-neutral source library.
+#
+# Rights, ledgers, standing and joins
+# - missale-romanum-1962-facsimile-rights-v1.toml: the 17 U.S.C. 103(b) holding
+#   on which the Latin's publication basis rests, with Mame 1922 as the witness
+#   for the feast and the Preface and Pustet 1862 (by the ledger) for the
+#   Advent orations (propers/verified.md; research/scope.md section 11).
+# - lasance-new-roman-missal-rights-v1.toml: the rights holding behind the
+#   Lasance English.
+# - roman-1962-proper-latin-provenance-v1.toml and
+#   roman-1962-proper-translations-v1.toml: same-family ledgers whose rows, and
+#   missing scriptural rows, research/context.md and research/scope.md section
+#   12 report.
+# - author-standing-v1.toml: the standing column of the witness register
+#   (research/scope.md section 5), the rows on which Ambrose, Augustine, Jerome,
+#   Athanasius and Leo the Great carry the readings, the row for Thomas Aquinas
+#   (a doctor, who carries none here: research/interpretations.md section 2),
+#   and the missing rows for Bernard, Pius IX, Anselm, Scotus and Alphonsus.
+#   Revised by the research stage's iteration 1 of the same run on 2026-11-30;
+#   the sources that iteration read are all bound in
+#   research/source-bindings.toml and need no declaration here. The Latin
+#   provenance ledger's lack of a Preface row is why the Preface's basis is
+#   this research's own Mame collation (research/scope.md section 11).
+# - source-containment-v1.toml and commentary/passage-commentary-index.yaml:
+#   the joins behind `commentary-work-index discover` for every appointed
+#   passage, including the empty entries for Jdt 13:23, Jdt 15:10 and Cant 4:7
+#   (research/scope.md sections 4 and 8).
+# - commentary/formulary-loci.yaml: the empty `formulary` result for this Mass
+#   and for advent-2 (research/scope.md section 8).
+# - calendars/roman-1962/propers.yaml and rubrics.yaml: the occurrence,
+#   commemoration and Preface inputs research/context.md adopts, and the
+#   Introit range research/scope.md section 12 reports.
+#
+# Ordinary and numbering
+# - The four 1962 Ordo Missae passage records research/context.md cites for the
+#   Ordinary's marginal numbers.
+# - The Douay-Rheims psalm-numbering concordance research/context.md uses for
+#   the Vulgate and Hebrew Psalm numbers.
+#
+# Dated ordo witnesses
+# The ICRSP, FSSP and FSSPX ordo texts for 8 December 2026 that
+# research/context.md reads were not registered when this record was declared.
+# The source-registration stage of the same run registered them and bound their
+# passages in research/source-bindings.toml (research/scope.md section 5.1), which
+# seals them; they need no declaration here.
+#
+# The held patristic corpus searched for the bounded negatives
+# research/scope.md section 8 bounds its negatives by the NPNF and ANF texts
+# the library holds as tracked plain text (the 58 searched in iteration 2 and
+# again, with a range-aware check of the citations, in iteration 3), and by
+# which volumes it does not hold. Declared by the research stage's iteration 3
+# of the same run on 2026-11-30: the two work directories below are the corpus
+# whose contents, and whose missing volumes, those statements describe. The
+# ten volumes searched in iteration 3 in CCEL plain texts fetched outside the
+# library were not in the repository when this was declared; their URLs and
+# hashes are in research/scope.md section 12, item 13. The source-registration
+# stage of the same run (iteration 4) has since registered all ten as tracked
+# artifacts under these two work directories and bound them in
+# research/source-bindings.toml (research/scope.md section 5.1).
+#
+# The Scripture chronology corpus
+# research/chronology.toml and research/chronology-annotations.tex were generated
+# with tools/tpt proper-chronology (research/scope.md section 10). The engine
+# seals every file that computation opens outside the leaf and every source the
+# record cites; those need no declaration and are not repeated here.
+paths = [
+  "src/sources/inventories/missale-romanum-1962-facsimile-rights-v1.toml",
+  "src/sources/inventories/lasance-new-roman-missal-rights-v1.toml",
+  "src/sources/inventories/roman-1962-proper-latin-provenance-v1.toml",
+  "src/sources/inventories/roman-1962-proper-translations-v1.toml",
+  "src/sources/inventories/author-standing-v1.toml",
+  "src/sources/inventories/source-containment-v1.toml",
+  "src/sources/commentary/formulary-loci.yaml",
+  "src/sources/commentary/passage-commentary-index.yaml",
+  "src/sources/calendars/roman-1962/propers.yaml",
+  "src/sources/calendars/roman-1962/rubrics.yaml",
+  "src/sources/works/catholic-church/missale-romanum/editions/vatican-typica-1962/passages/ordo-missae-ad-gradum.toml",
+  "src/sources/works/catholic-church/missale-romanum/editions/vatican-typica-1962/passages/ordo-missae-kyrie-gloria.toml",
+  "src/sources/works/catholic-church/missale-romanum/editions/vatican-typica-1962/passages/ordo-missae-credo.toml",
+  "src/sources/works/catholic-church/missale-romanum/editions/vatican-typica-1962/passages/ordo-missae-conclusio.toml",
+  "src/sources/works/english-college-of-douay/douay-rheims-bible/editions/challoner-gutenberg-1581/artifacts/psalm-numbering-ee3c7757",
+  "src/sources/works/ante-nicene-fathers",
+  "src/sources/works/nicene-and-post-nicene-fathers",
+]

@@ -1,0 +1,25 @@
+{
+  "artifact_path": "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/research/scope.md",
+  "disposition": "PASS",
+  "iteration": 0,
+  "notes": [
+    "Receipts for source-registration (scratch, keep until that stage finishes): .scratch/workers/research-0/dl/missale62.pdf (1962 CMAA facsimile, sha256 648fdb8f..., matched), .scratch/workers/research-0/dl/mame1922.pdf (Mame 1922 IA scan, sha256 9873693a..., matched), .scratch/workers/research-0/dl/lasance.pdf (Lasance 1945 IA scan, sha256 6cf3c3d0..., matched), .scratch/workers/research-0/dl/web/bede-in-lucam.wiki (registered remote Bede wikitext, sha256 116db0ca..., matched), .scratch/workers/research-0/dl/web/ccel-bernard-letters.txt (UNREGISTERED: Eales 1904 Some Letters of Saint Bernard, https://www.ccel.org/ccel/b/bernard/letters/cache/letters.txt, sha256 848c778fcacea733d275a512292a1636bda9cc4174a6998c1474b7d2b15dfe23, 627,211 bytes, retrieved 2026-11-30; Letter XLV = Ep. 174 at lines 8313-8505; edition record edition.bernard-of-clairvaux.letters.eales-london-1904 exists without an artifact).",
+    "Page renders and crops: .scratch/workers/research-0/img/ (1962 p200-*/p400-*/c05xx*, c0518Rtop, p300-375 and c0375body; Mame m200-*/m300-*/m400-*/mc*; Lasance l150-0850..0853 and l110-0107..0110). Text-layer pulls reproduced in propers/retrieved.txt: .scratch/workers/research-0/pulls/p1-p6 (and p7 Lasance Advent II, not reproduced). discover/formulary outputs: .scratch/workers/research-0/discover/. Ineffabilis Deus extract: .scratch/workers/research-0/ineff-en.txt. Fingerprint map: .scratch/workers/research-0/fingerprints.txt; binding generator: .scratch/workers/research-0/gen/bindings.py.",
+    "Unregistered material handed to source-registration: (1) the Lasance English of Introit, Lesson, Gradual, Alleluia, Gospel and Offertory (Lasance printed pp. 851-854 = PDF 850-853 of the registered remote scan; no translations-ledger rows); (2) the Eales/CCEL Bernard letters text above; (3) the dated Ordos read by resolve-context, receipts in .scratch/workers/resolve-context-0/wit/ (ICRSP sha 64b2e937..., FSSP b479ed13..., FSSPX JSON 87194c68...).",
+    "Shared-owner defects recorded in research/scope.md section 12 (not edited): author-standing lacks Bernard, Pius IX, Anselm, Scotus, Alphonsus; Latin provenance and translations ledgers lack the six scriptural rows; propers.yaml encodes Isa 61:10 entire; chronology loci give the Communion no Scripture and the Annunciation no event row; no dated Ordo passage registered; calendar-rubrics omits the p. 425 pointer.",
+    "Limits: Pustet supplement and pre-1863 Masses read only in the text layer; Mame Preface last line (PDF 412) not read; OCR column numbers for PL 24/172/213 approximate; Scotus, Anselm, Origen, Andrew of Crete, Chrysologus, Cyril on Luke, Catena aurea, Cassiodorus, Bellarmine and Gu\u00e9ranger's history section remain leads (scope section 9). Lefebvre (ledger English of the Advent Collect) was not read; Lasance pp. 106-107 given instead."
+  ],
+  "paths_to_commit": [
+    "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/propers/retrieved.txt",
+    "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/propers/verified.md",
+    "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/research/scope.md",
+    "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/research/interpretations.md",
+    "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/research/source-bindings.toml",
+    "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/research/review-dependencies.toml",
+    "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/research/chronology.toml",
+    "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/research/chronology-annotations.tex",
+    "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/research/chronology-table.tex"
+  ],
+  "stage": "research",
+  "summary": "Completed research for the 1962 Immaculate Conception Mass: text control on the 1962 page images (with corrections to context: the Advent Secret cue on p. 4 vs p. 425, the Secret's (commemoratione)), Mame 1922 basis for all ten feast elements and the Preface, Lasance English, transmission from Pustet 1862 (pre-1863 Masses and the 1863 Mass in a bound supplement), bounded reception with three readings (A preserved-by-the-foreseen-death: Ambrose, Augustine, Aquinas premise-only; B wisdoms-dwelling-prepared: Athanasius, Augustine; C all-fair-bride-and-city: Ambrose, Jerome, Augustine), 35 schema-2 bindings with real fingerprints, chronology generated, and the research-phase check passing."
+}

@@ -1,6 +1,22 @@
-/* Study apparatus stays in the reading column and prints with its evidence. */
+/* Study apparatus stays on one consistent editorial axis and prints with its evidence. */
+.reader-instrument[data-reader-mode="study"] .reader-identity,
 .reader-instrument[data-reader-mode="study"] .reader-document {
-  width: min(calc(100% - 3rem), 52rem);
+  width: min(calc(100% - 3rem), 46rem);
+}
+.reader-instrument[data-reader-mode="study"] .reader-document .proper,
+.reader-instrument[data-reader-mode="study"] .reader-document .proper-choice,
+.reader-instrument[data-reader-mode="study"] .reader-document .ordinary-frame > .annotated {
+  max-width: none;
+  margin-left: 0;
+}
+.reader-instrument[data-reader-mode="study"] .reader-document .proper-name,
+.reader-instrument[data-reader-mode="study"] .reader-document .ordinary-division {
+  margin-left: 0;
+  padding-left: 0;
+}
+.reader-instrument[data-reader-mode="study"] .reader-document .ordinary-frame > .ordinary-element {
+  max-width: none;
+  justify-content: start;
 }
 
 .reader-instrument .reader-document .study-intro,
@@ -53,8 +69,8 @@
   padding: 0.75rem 0.95rem;
   border: 1px solid color-mix(in srgb, var(--instrument-line) 75%, transparent);
   border-left: 2px solid var(--instrument-accent);
-  border-radius: 0.35rem;
-  background: color-mix(in srgb, var(--instrument-panel) 80%, transparent);
+  border-radius: 0.25rem;
+  background: color-mix(in srgb, var(--instrument-panel) 85%, transparent);
 }
 .reader-instrument .reader-document .study-technical {
   margin-top: 0.45rem;
@@ -64,7 +80,7 @@
   align-items: center;
   min-height: 36px;
   color: var(--instrument-faint);
-  font: 550 0.74rem/1.4 var(--instrument-sans);
+  font: 500 0.76rem/1.4 var(--instrument-sans);
   cursor: pointer;
 }
 .reader-instrument .reader-document .study-source-link {
@@ -111,7 +127,7 @@
 
 .reader-instrument .reader-document .study-facts dt {
   color: var(--instrument-faint);
-  font: 650 0.76rem/1.5 var(--instrument-sans);
+  font: 600 0.76rem/1.5 var(--instrument-sans);
 }
 
 .reader-instrument .reader-document .study-facts dd {

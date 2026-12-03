@@ -17,6 +17,50 @@ Everything below is checkable against files in this repository.
 
 ---
 
+## Find a Septuagint book or passage
+
+Browse the [book index and fragment counts](septuagint-index.md) for all 73 biblical books.
+The offline catalogue lists the Greek texts in Swete’s three volumes,
+the corresponding Brenton English books, and the local Catholic Old
+Testament tokens. Its final table gives the number of distinct held
+Catena fragments and the number of inspected or catalogued commentary
+witnesses for each canonical book.
+
+```sh
+tools/tpt index-bible septuagint
+tools/tpt index-bible septuagint --coverage
+tools/tpt index-bible septuagint --native "Fragments of Enoch" --ordinal 1
+tools/tpt index-bible septuagint --native "Fragments of Enoch" --notes 791
+tools/tpt index-bible septuagint --canonical Gen --chapter 1 --verse 1
+tools/tpt index-bible septuagint --brenton EpJer --chapter 1 --verse 2 --json
+tools/tpt index-bible septuagint --native "Letter of Jeremiah" --chapter '' --verse 1
+tools/tpt index-bible septuagint --check
+```
+
+A verse lookup shows the selected edition’s wording and any reviewed
+correspondences. A chapter correspondence identifies a larger division.
+For example, Swete’s Esdras B contains both Ezra and Nehemiah. The
+separate Esdras A has its own record. The Brenton deposit includes the full
+Ezra–Nehemiah book and a separately numbered Nehemiah. These overlap in
+content and have different verse divisions. Old Greek and Theodotion each have
+their own records for Daniel, Susanna, and Bel. An ordinal locates an
+individual Greek row even when a verse label is repeated or absent.
+An empty text at a numbered marker records what the witness supplies.
+
+The Greek catalogue includes appendices and recensions. Its row totals count
+edition-native textual units, including headings and empty markers. Brenton
+supplies an independent English edition. Each commentary entry describes the
+particular book, passage, or tradition that a source can attest. Catena counts
+use the independently reviewed Scripture extents of held fragments. Use
+`--json` to retrieve those passage IDs, edition identifiers, source links
+and evidence for individual correspondences.
+[Swete’s Greek digital edition](https://github.com/OpenGreekAndLatin/First1KGreek/tree/ed91552c52530c8f5a3ddf2dd767e899372a804c)
+and [Brenton’s English edition](https://ebible.org/eng-Brenton/).
+
+For Esdras A, Augustine discusses the three young men and the victory of
+truth in *The City of God* XVIII.36. George Wilson’s translation is available
+offline in the [retained second volume](../src/sources/works/augustine/de-civitate-dei/editions/dods-1871/artifacts/pg45305-body-lf/city-of-god-volume-2.txt).
+
 ## A citation is a three-part address, and only two parts are ever written down
 
 Write out `Isaiah 9:5` and you have named a book and a locus. You have not named

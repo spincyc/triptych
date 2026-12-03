@@ -50,6 +50,8 @@
   const ordinaryLangSelect = document.getElementById('reader-ordinary-lang');
   const ordinaryOptionField = document.getElementById('reader-ordinary-option-field');
   const ordinaryOptionSelect = document.getElementById('reader-ordinary-option');
+  const witnessField = document.getElementById('reader-witness-field');
+  const witnessSelect = document.getElementById('reader-witness');
   const contextLine = document.querySelector('.reader-context');
   const instrumentMode = document.querySelector('[data-instrument-mode]');
   const modeAction = document.querySelector('[data-reader-action="mode"]');
@@ -598,7 +600,8 @@
   }
 
   const dateControls = window.TriptychSourceChoiceControls.createDayDateControls({
-    T: T, runtime: runtime, resultMass: resultMass,
+    T: T, runtime: runtime, resultMass: resultMass, Adapters: Adapters,
+    resolvableWitnessState: resolvableTranslationWitnessState,
     ordinaryVariantGroups: ordinaryVariantGroups, ordinarySelectionMap: ordinarySelectionMap
   });
   function stepDate(delta) {
@@ -1953,47 +1956,10 @@
 
   function renderTranslationWitnessChoice(event, structure, state, prefix, result, locationEvent) {
     if (state.languages.translationWitness || state.languages.orations === T.SOURCE_LANGUAGE) return null;
-    const placement = witnessPlacement(result, structure, state);
-    if (placement.event !== event) return null;
-    const witnessState = placement.witnesses;
-    if (!witnessState.choices.length) {
-      const explanation = T.el('p', 'composed-note translation-witness-limitation',
-        'No public translation witness is available for this selection.');
-      explanation.dataset.translationWitnessLimitation = event.id;
-      return explanation;
-    }
-    const fieldset = T.el('fieldset', 'ordinary-choice translation-witness-choice');
-    fieldset.dataset.translationWitnessChoice = 'mass/' + result.request.edition.id + '/' +
-      result.resolved.formulary;
-    fieldset.appendChild(T.el('legend', null,
-      'Choose a translation witness for this Mass'));
-    fieldset.appendChild(T.el('p', 'ordinary-choice-note',
-      'This choice applies to every Proper in the Mass. Each witness supplies only its available portions; missing text remains explicit.'));
-    const options = T.el('div', 'ordinary-choice-options');
-    witnessState.choices.forEach(function (option) {
-      const label = T.el('label', 'ordinary-choice-option');
-      const input = document.createElement('input');
-      input.type = 'radio';
-      input.name = 'reader-' + (prefix || '').replace(/[^a-z0-9]+/gi, '-') +
-        event.id.replace(/[^a-z0-9]+/gi, '-') + '-translation-witness';
-      input.value = option.id;
-      input.dataset.translationWitness = option.id;
-      input.addEventListener('change', function () {
-        if (!input.checked) return;
-        const target = locationEvent || event;
-        const location = { kind: 'event', id: (prefix || '') + event.id };
-        if (target !== event) location.id = (prefix || '') + target.id;
-        navigate({ 'translation-witness': option.id }, [], {
-          location: location,
-          focus: { kind: 'translation-witness-result', event: location.id }
-        });
-      });
-      label.appendChild(input);
-      label.appendChild(document.createTextNode(option.label));
-      options.appendChild(label);
+    return window.TriptychSourceChoiceControls.renderTranslationWitnessChoice({
+      T: T, event: event, structure: structure, state: state, prefix: prefix, result: result,
+      locationEvent: locationEvent, placement: witnessPlacement(result, structure, state), navigate: navigate
     });
-    fieldset.appendChild(options);
-    return fieldset;
   }
 
   function renderProperMaterial(event, proper, structure, bible, fragments, state, heading, prefix, result, locationEvent) {
@@ -2976,6 +2942,13 @@
       (changedFormulary ? ['form', 'translation-witness', 'location'] :
         (changedForm ? ['translation-witness', 'location'] :
         (changedOrations ? ['translation-witness'] : [])));
+    if (!changedDay && !changedFormulary && !changedForm && !changedOrations &&
+        witnessField && !witnessField.hidden && witnessSelect) {
+      if (witnessSelect.value) updates['translation-witness'] = witnessSelect.value;
+      else if (previous && previous.languages && previous.languages.translationWitness) {
+        removals.push('translation-witness');
+      }
+    }
     // Discard outgoing edition variants when the missal changes.
     if (changedEdition) removals.push.apply(removals,
       variantKeys(runtime.manifests && runtime.manifests.ordinaryIndex));

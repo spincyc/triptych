@@ -18,10 +18,30 @@ class LowMassModelTests(unittest.TestCase):
         self.diagrams = (OWNER / "shared/low-mass-diagrams.tex").read_text()
         self.inventory = (OWNER / "research/ceremonial-inventory.md").read_text()
 
-    def test_gospel_wait_and_same_level_geometry_are_explicit(self) -> None:
+    def test_entrance_and_recession_order_are_explicit(self) -> None:
+        self.assertIn("Second leads, First follows", self.ceremony)
+        self.assertIn("Second leads and First follows", self.ceremony)
+        self.assertIn("Second leads, First follows", self.inventory)
+        self.assertIn(r"\LMSceneEntrance", self.ceremony)
+
+    def test_gospel_wait_and_first_only_opening_geometry_are_explicit(self) -> None:
         self.assertIn(r"\emph{In illo tempore}", self.ceremony)
-        self.assertIn("same step level but laterally clear", self.ceremony)
-        self.assertIn("First G/Step2; Second G/Step2 laterally clear", self.inventory)
+        self.assertIn("only First stands with the", self.ceremony)
+        self.assertIn("to the priest's left", self.ceremony)
+        self.assertIn("Only First G/Step1 to priest's left facing priest; Second E/Step1 facing Gospel", self.inventory)
+
+    def test_foot_prayer_posture_contrasts_and_blessing_are_explicit(self) -> None:
+        for macro in (
+            r"\LMSceneAdiutorium",
+            r"\LMScenePriestConfiteor",
+            r"\LMSceneServerConfiteor",
+            r"\LMSceneFootVersicles",
+            r"\LMSceneBlessing",
+        ):
+            self.assertIn(macro, self.ceremony)
+        self.assertIn("priest bows deeply while both servers kneel upright", self.diagrams)
+        self.assertIn("priest stands upright while both servers bow deeply", self.diagrams)
+        self.assertIn("moderately bowed", self.ceremony)
 
     def test_offertory_formation_and_first_only_ablutions_are_explicit(self) -> None:
         self.assertIn("Side by side on the second step", self.ceremony)
@@ -36,7 +56,7 @@ class LowMassModelTests(unittest.TestCase):
         self.assertIn("not an invented universal", self.ceremony)
 
     def test_corrected_low_mass_plates_replace_superseded_assets(self) -> None:
-        for asset in (27, 28, 29, 31):
+        for asset in (27, 28, 29, 31, 32, 33, 34, 35, 36, 37):
             self.assertIn(f"ASG-ART-0{asset}", self.diagrams)
         for asset in (
             "ASG-ART-012-lm-gospel-stations",

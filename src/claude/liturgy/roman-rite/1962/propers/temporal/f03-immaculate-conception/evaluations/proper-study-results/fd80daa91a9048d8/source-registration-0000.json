@@ -1,0 +1,83 @@
+{
+  "artifact_path": "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/research/source-dispositions.toml",
+  "disposition": "PASS",
+  "iteration": 0,
+  "notes": {
+    "admitted_passage_ids": [
+      "passage.ambrose.expositio-evangelii-secundum-lucam.latin-migne-corpus-corporum-web-2026-09-05.luke-1-26-27",
+      "passage.ambrose.expositio-evangelii-secundum-lucam.latin-migne-corpus-corporum-web-2026-09-05.luke-1-28-29",
+      "passage.augustine.enarrationes-in-psalmos.1888-english-npnf-anonymous-first-thirty.29.1-2",
+      "passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-86.1-2",
+      "passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-86.5",
+      "passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-86.6"
+    ],
+    "checks": [
+      "python3 scripts/_proper_study.py source-dispositions --mode source --provider claude --document liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception: pass",
+      "tools/source-library validate: valid (artifact=11867 passage=12906 segment=10871 bindings=8107)",
+      "tools/tpt source-reader structure --strict --out <worker scratch>/browser-data-work: 20242 files",
+      "tools/tpt source-reader structure --strict --check --out <worker scratch>/browser-data-work: current",
+      "make -k check-sources: every target passes except check-publication-inventories (this leaf not yet in src/sources/inventories/claude-publications-v1.toml; expected before publication, as in the Advent II run)",
+      "python3 scripts/_catena.py check: catena valid, fragments=2185"
+    ],
+    "deferred": {
+      "athanasius-contra-arianos-2-44-45": "passage-record, page-image-collation; Prov 8:22",
+      "athanasius-contra-arianos-2-74-76": "passage-record, page-image-collation; Prov 8:23",
+      "bede-in-lucam-1-26-27": "passage-record, source-attribution; Luke 1:26-27",
+      "bede-in-lucam-1-28-29": "passage-record, source-attribution; Luke 1:28-29",
+      "bernard-super-missus-est-2": "passage-record, page-image-collation, natural-excerpt-boundary, author-standing; Luke 1:26-27",
+      "bernard-super-missus-est-3": "passage-record, page-image-collation, natural-excerpt-boundary, author-standing; Luke 1:28",
+      "gueranger-liturgical-year-8-december": "passage-record, page-image-collation, natural-excerpt-boundary; Is 61:10, Prov 8:22-35, Jdt 13:23, Jdt 15:10, Cant 4:7, Luke 1:26-28, Ps 86:3",
+      "honorius-expositio-in-cantica-4-7": "passage-record, page-image-collation; Cant 4:7",
+      "honorius-sigillum-cant-4-7": "passage-record, page-image-collation, natural-excerpt-boundary; Cant 4:7-8",
+      "jerome-in-isaiam-17-61-10": "passage-record, page-image-collation; Is 61:10"
+    },
+    "other_leaf_edits": "scope.md: XLV corrected to LXV; Bernard row marked registered; witness register gains the bound context/locating rows and the dated Ordos; new section 5.1 records registrations, admissions, deferrals; section 12 items 6 and 8 updated; header notes the amendment. review-dependencies.toml: stale note that the Ordos were unregistered replaced (no path list change).",
+    "paths_to_commit": [
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/research/source-bindings.toml",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/research/source-dispositions.toml",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/research/scope.md",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/research/review-dependencies.toml",
+      "src/sources/commentary/fragment-loci.yaml",
+      "src/sources/works/ambrose/expositio-evangelii-secundum-lucam/editions/2026-09-05-latin-migne-corpus-corporum-web/artifacts/luke-1-26-29-checked-605a4c17/",
+      "src/sources/works/ambrose/expositio-evangelii-secundum-lucam/editions/2026-09-05-latin-migne-corpus-corporum-web/passages/",
+      "src/sources/works/augustine/enarrationes-in-psalmos/editions/1888-english-npnf-anonymous-first-thirty/segments/psalm-30.toml",
+      "src/sources/works/augustine/enarrationes-in-psalmos/editions/1888-english-npnf-anonymous-first-thirty/passages/29.1-2.toml",
+      "src/sources/works/augustine/enarrationes-in-psalmos/editions/1888-oxford-coxe/segments/psalm-lxxxvii.toml",
+      "src/sources/works/augustine/enarrationes-in-psalmos/editions/1888-oxford-coxe/passages/psalm-86.1-2.toml",
+      "src/sources/works/augustine/enarrationes-in-psalmos/editions/1888-oxford-coxe/passages/psalm-86.5.toml",
+      "src/sources/works/augustine/enarrationes-in-psalmos/editions/1888-oxford-coxe/passages/psalm-86.6.toml",
+      "src/sources/works/bernard-of-clairvaux/letters/work.toml",
+      "src/sources/works/bernard-of-clairvaux/letters/editions/eales-london-1904/edition.toml",
+      "src/sources/works/bernard-of-clairvaux/letters/editions/eales-london-1904/artifacts/ccel-text-848c778f/",
+      "src/sources/works/icrsp-france/ordo/editions/2026-11-30-web/",
+      "src/sources/works/fssp-france/ordo-du-mois/editions/2026-11-30-web/",
+      "src/sources/works/fsspx/ordo/editions/2026-11-30-web/"
+    ],
+    "receipts_rehashed": "ccel-bernard-letters.txt 848c778f (627211 B), bede-in-lucam.wiki 116db0ca (973336 B), icrsp-2026-12-08.html 64b2e937 (119812 B), fssp-ordo-du-mois.html b479ed13 (165313 B), fsspx-texts-2026-12-08.json 87194c68 (10020 B): all matched; no network used; no source text routed through a model.",
+    "registered_source_ids": [
+      "artifact.bernard-of-clairvaux.letters.eales-london-1904.ccel-text-848c778f",
+      "edition.icrsp-france.ordo.2026-11-30-web",
+      "artifact.icrsp-france.ordo.2026-11-30-web.html-64b2e937",
+      "passage.icrsp-france.ordo.2026-11-30-web.2026-12-08",
+      "edition.fssp-france.ordo-du-mois.2026-11-30-web",
+      "artifact.fssp-france.ordo-du-mois.2026-11-30-web.html-b479ed13",
+      "passage.fssp-france.ordo-du-mois.2026-11-30-web.2026-12-08",
+      "edition.fsspx.ordo.2026-11-30-web",
+      "artifact.fsspx.ordo.2026-11-30-web.texts-json-87194c68",
+      "passage.fsspx.ordo.2026-11-30-web.2026-12-08-texts",
+      "artifact.ambrose.expositio-evangelii-secundum-lucam.latin-migne-corpus-corporum-web-2026-09-05.luke-1-26-29-checked-605a4c17",
+      "segment.augustine.enarrationes-in-psalmos.1888-english-npnf-anonymous-first-thirty.psalm-30",
+      "segment.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-lxxxvii"
+    ],
+    "rejected": [],
+    "shared_defects_for_owners": [
+      "author-standing-v1.toml lacks Bernard, Pius IX, Anselm, Scotus, Alphonsus (blocks Bernard admission)",
+      "roman-1962-proper-latin-provenance-v1.toml lacks the six scriptural rows",
+      "roman-1962-proper-translations-v1.toml lacks the Lasance rows",
+      "calendars/roman-1962/propers.yaml carries Isa 61:10 entire; chronology gives the Communion no Scripture and the Annunciation no event row; calendar rubrics omit the p. 425 pointer (scope.md section 12)",
+      "claude-publications-v1.toml needs this leaf at publication time"
+    ]
+  },
+  "stage": "source-registration",
+  "summary": "Registered the sources the research read outside the library and recorded a disposition for all 39 bindings (47 rows). New registrations: Eales 1904 CCEL text of Bernard's letters (tracked, public domain; artifact.bernard-of-clairvaux.letters.eales-london-1904.ccel-text-848c778f; the Lyons letter is LXV in the contents, its CCEL heading misprints XLV, and the work record, edition record and scope.md are corrected); three dated Ordo responses for 2026-12-08 (restricted, rights unresolved, metadata-only) with factual passages passage.icrsp-france.ordo.2026-11-30-web.2026-12-08, passage.fssp-france.ordo-du-mois.2026-11-30-web.2026-12-08, passage.fsspx.ordo.2026-11-30-web.2026-12-08-texts. Admitted to the Catena with fragment-loci edges (composition_date_unestablished): Ambrose Expos. Luc. II.1-7 (Luke 1:26-27) and II.8-9 (Luke 1:28-29) over a checked transcription artifact of the tracked book II wikitext; Augustine Enarr. 29.1-2 (Ps 29:1-2) and Enarr. 86 sections 1-2, 5, 6 (Ps 86:1, 86:3-4, 86:5) over new segments of the tracked NPNF texts. Deferred: Jerome Isa 61:10; Athanasius Prov 8:22 and 8:23; Bede Luke 1:26-27 and 1:28-29 (source-attribution: copies Ambrose II.1, II.8-9); Bernard Super Missus est II (Luke 1:26-27) and III (Luke 1:28); Honorius Sigillum (Cant 4:7-8) and In Cantica (Cant 4:7); Gueranger Mass of 8 December (liturgical-commentary, seven extents). All other bindings not-commentary. Four bindings appended (36-39); bindings 1-35 and their digests unchanged. All required checks pass except the expected check-publication-inventories (leaf not yet in claude-publications-v1.toml, as in the Advent II run precedent)."
+}

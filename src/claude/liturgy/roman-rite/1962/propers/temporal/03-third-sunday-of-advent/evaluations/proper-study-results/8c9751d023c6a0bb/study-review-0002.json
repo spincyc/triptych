@@ -1,0 +1,523 @@
+{
+  "disposition": "PASS",
+  "findings": [
+    {
+      "id": "STU-023",
+      "location": "src/claude/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/sections/20-near-and-unknown.tex lines 94-95",
+      "problem": "\"At Communion the people are told, ``behold our God.'' What they can see is the sacrament.\" The quotation stops in the middle of its clause. The antiphon is \"ecce Deus noster v\u00e9niet, et salv\u00e1bit nos\", in Lasance \"behold our God will come and will save us\". It promises that God will come; it does not point to something to be looked at. The study reads the Communion correctly elsewhere (sections/40-thanks-and-asking.tex lines 54-55, \"the antiphon still speaks of the future\"). This is one sentence. Neither the four senses nor the comparison table uses it, and the point from Gu\u00e9ranger that follows does not depend on it.",
+      "required_result": "Quote the clause whole and state the link with the sacrament as the study's own. For example: \"The Communion promises that ``our God will come and will save us.'' He comes to the people then in the sacrament, where they cannot see him.\" The concise study and the homily should not use \"behold our God\" as a quotation of the antiphon.",
+      "severity": "advisory"
+    },
+    {
+      "id": "STU-024",
+      "location": "src/claude/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/sections/00-opening.tex lines 52-53; src/claude/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/sections/50-courage-before-the-judge.tex lines 38-40",
+      "problem": "\"St John Chrysostom tells the Philippians that the judgment will put right what they suffer\", and \"he tells the Philippians that they may be kind\". Chrysostom (Homilies on Philippians 14) is explaining Paul's words to his own hearers, three centuries later. It is Paul who tells the Philippians. A reader new to the Fathers will take the sentence at its word.",
+      "required_result": "Say whose words they are. In the opening: \"St John Chrysostom explains that Paul comforts the Philippians with the judgment, which will put right what they suffer.\" In the fourth interpretation: \"and he says that the Philippians could be kind to people who plotted against them, because the plots would come to nothing in the end.\"",
+      "severity": "advisory"
+    },
+    {
+      "id": "STU-025",
+      "location": "src/claude/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/sections/30-humility-makes-the-way.tex lines 73-76",
+      "problem": "The study calls \"When you do good, brethren, always call to mind the wrong you have done\" Gregory's last advice in the homily, and gives as his reason that whoever gathers virtues without humility \"carries dust into the wind\". Both sentences are in Hom. in Ev. 7.4, but well apart. Gregory's reason for the first is in the same sentence: \"ut dum caute culpa conspicitur nunquam de bono opere incaute animus laetetur\". His last advice comes after the dust, where he tells his hearers to hold to humility as the root of a good work and to look at those above them. The thought is Gregory's; the order and the \"because\" are not.",
+      "required_result": "For example: \"In the last part of the homily Gregory advises people who are doing well. ``When you do good, brethren, always call to mind the wrong you have done,'' he says, so that the mind may not be careless in its joy. Whoever gathers virtues without humility, he adds a little later, \\latin{in ventum pulverem portat}, ``carries dust into the wind'' (7.4).\"",
+      "severity": "advisory"
+    },
+    {
+      "id": "STU-026",
+      "location": "src/claude/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/sections/10-each-element.tex lines 37-38; src/claude/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/sections/30-humility-makes-the-way.tex lines 98-99",
+      "problem": "Two paragraphs end on a sentence that repeats what they have just said. \"He is writing to people who are waiting for someone\" follows Paul's own \"from whence also we look for the Saviour\". \"He did not think himself fit to untie a shoe, and he spoke up for the one who was to come after him\" restates \"John was humble and was not timid\" and the shoe of two subsections earlier. These are the only two clear instances found, so this is not a recurring pattern.",
+      "required_result": "End the first paragraph at \"(Phil 3:18--20).\" End the second at \"have him to imitate.\"",
+      "severity": "advisory"
+    },
+    {
+      "id": "STU-027",
+      "location": "src/claude/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/sections/20-near-and-unknown.tex lines 10-12; src/claude/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/sections/90-apparatus.tex lines 40-43",
+      "problem": "\"See how near the Lord is, and we do not know him\" is word for word S. R. P. Spilsbury's published English of Anthony's section 4. The scope appendix names Spilsbury for section 3 only and says that the English is elsewhere a rendering made for this study. A literal version of \"Ecce quam prope est Dominus, et nos eum nescimus\" can fall into the same words by chance, but as printed the appendix and the sentence do not agree.",
+      "required_result": "Render the Latin afresh, for example \"Behold how near the Lord is, and we know him not\", or name Spilsbury for this sentence in the appendix.",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 2,
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "roman-1962",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "opening",
+          "kind": "front-matter",
+          "path": "sections/00-opening.tex",
+          "references": [
+            "propers/verified.md",
+            "research/context.md",
+            "research/scope.md",
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "appointed-texts",
+          "kind": "appointed-text",
+          "path": "sections/05-appointed-texts.tex",
+          "references": [
+            "propers/verified.md",
+            "research/context.md"
+          ]
+        },
+        {
+          "depends_on": [
+            "appointed-texts"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "each-element",
+          "kind": "proper-treatment",
+          "path": "sections/10-each-element.tex",
+          "references": [
+            "propers/verified.md",
+            "research/scope.md"
+          ]
+        },
+        {
+          "depends_on": [
+            "each-element"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "near-and-unknown",
+          "kind": "interpretive-lane",
+          "path": "sections/20-near-and-unknown.tex",
+          "references": [
+            "research/interpretations.md",
+            "research/scope.md"
+          ]
+        },
+        {
+          "depends_on": [
+            "each-element"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "humility-makes-the-way",
+          "kind": "interpretive-lane",
+          "path": "sections/30-humility-makes-the-way.tex",
+          "references": [
+            "research/interpretations.md",
+            "research/scope.md"
+          ]
+        },
+        {
+          "depends_on": [
+            "each-element"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "thanks-and-asking",
+          "kind": "interpretive-lane",
+          "path": "sections/40-thanks-and-asking.tex",
+          "references": [
+            "research/interpretations.md",
+            "research/scope.md"
+          ]
+        },
+        {
+          "depends_on": [
+            "each-element"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "courage-before-the-judge",
+          "kind": "interpretive-lane",
+          "path": "sections/50-courage-before-the-judge.tex",
+          "references": [
+            "research/interpretations.md",
+            "research/scope.md"
+          ]
+        },
+        {
+          "depends_on": [
+            "near-and-unknown",
+            "humility-makes-the-way",
+            "thanks-and-asking",
+            "courage-before-the-judge"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "comparison",
+          "kind": "front-matter",
+          "path": "sections/60-comparison.tex",
+          "references": [
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "epistle",
+            "gradual",
+            "gospel",
+            "offertory",
+            "communion"
+          ],
+          "key": "scriptural-date-location",
+          "kind": "front-matter",
+          "path": "generated/scriptural-date-location.tex",
+          "references": [
+            "research/chronology-annotations.tex",
+            "research/chronology-table.tex",
+            "research/chronology.toml",
+            "research/scope.md"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "study-apparatus",
+          "kind": "terminal-apparatus",
+          "path": "sections/90-apparatus.tex",
+          "references": [
+            "propers/verified.md",
+            "research/context.md",
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        }
+      ],
+      "document": "liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent",
+      "element_keys": [
+        "introit",
+        "collect",
+        "epistle",
+        "gradual",
+        "alleluia",
+        "gospel",
+        "offertory",
+        "secret",
+        "communion",
+        "postcommunion"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "Augustine of Hippo",
+            "Anthony of Padua",
+            "Gregory the Great",
+            "Thomas Aquinas",
+            "Origen of Alexandria",
+            "Cyril of Alexandria",
+            "Cassiodorus",
+            "Prosper Gu\u00e9ranger"
+          ],
+          "carrying_authors": [
+            "Augustine of Hippo",
+            "Anthony of Padua",
+            "Gregory the Great"
+          ],
+          "component_keys": [
+            "near-and-unknown"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "near-and-unknown",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "authors": [
+            "Gregory the Great",
+            "Augustine of Hippo",
+            "John Chrysostom",
+            "Cyril of Alexandria"
+          ],
+          "carrying_authors": [
+            "Gregory the Great",
+            "Augustine of Hippo",
+            "John Chrysostom"
+          ],
+          "component_keys": [
+            "humility-makes-the-way"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "humility-makes-the-way",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "authors": [
+            "Augustine of Hippo",
+            "Anthony of Padua",
+            "John Chrysostom",
+            "Robert Bellarmine",
+            "Rupert of Deutz",
+            "Honorius Augustodunensis"
+          ],
+          "carrying_authors": [
+            "Augustine of Hippo",
+            "Anthony of Padua"
+          ],
+          "component_keys": [
+            "thanks-and-asking"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "thanks-and-asking",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "authors": [
+            "Jerome",
+            "John Chrysostom",
+            "Augustine of Hippo",
+            "Theodoret of Cyrus",
+            "Cassiodorus",
+            "Rupert of Deutz",
+            "William Durandus",
+            "Prosper Gu\u00e9ranger"
+          ],
+          "carrying_authors": [
+            "Jerome",
+            "John Chrysostom",
+            "Augustine of Hippo"
+          ],
+          "component_keys": [
+            "courage-before-the-judge"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "courage-before-the-judge",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-date-location",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent",
+    "files": {
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/generated/scriptural-date-location.tex": "5568eb56004fd6ebff84d358fc1d8611dd63798571325dfa37eecb1947480c81",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/main.tex": "3f0245f39a4b403343c46f0a6481768c3a6af8b1f28cdbc6572e7969fff329f1",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/propers/verified.md": "4dff820df6ddcd28cf9c4187c68a60e483556914d13e5c41c04d66164c2b6762",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/research/chronology-annotations.tex": "ca724f20ca9eddd717922c99512c2777340b59c2aec6c23941d40902daa1da6e",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/research/chronology-table.tex": "0f11854d79e4a9378292e293976f4e0cc9a9a51163035e2f32443742e941f0a7",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/research/chronology.toml": "211ce1ef29bb5c0f5d19172a41a8653d8a104ce85cf023ee82bd2ff4d8e9dea0",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/research/context.md": "9ea364c26eb0e7a72f51ee01a12e0ae5dac0f15e1f641cd0eadd0784cb0bc6cb",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/research/interpretations.md": "407ce45c8dbb547bc0043a151672cfbc84e5dad4cf842531d2c63663f0ec9f9d",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/research/scope.md": "1f22a0d94f97af253b5ead4fe905819a8bbecc812430037a2b44cd21bedb0aea",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/research/source-bindings.toml": "b332298b6bc559010124d217e853b7873000a907d9a6ac994bb3de0f475b25af",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/sections/00-opening.tex": "ea6326deee9e0a8496e22be92e514a2d569a2c2eb86025427e7dd10cb286556b",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/sections/05-appointed-texts.tex": "16eda02f415e069841e0f9201355fb22762d40d875272f4afa2f2b53f99168ec",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/sections/10-each-element.tex": "ca24cd4a06e527433ae884c6f5957b17a2f774af433881ce02712183d0606b5c",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/sections/20-near-and-unknown.tex": "99295544b5c2954fd2fa907a72909cc5e1d2ef16423df1e98dff2ce96872e7bf",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/sections/30-humility-makes-the-way.tex": "19162cfe31b711551b6ab97579ce970e5023044308fc53538921f9277e8b48ff",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/sections/40-thanks-and-asking.tex": "f7a969097f4f5ff0f6c2b0e8c7e6d210ef9d4ee9807790a329c4c47d3fe34c9b",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/sections/50-courage-before-the-judge.tex": "3c8584660b06d3e39fd3e6eb40b63811d8049e87fdbd25f1a8cb159a9adeaf59",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/sections/60-comparison.tex": "d8599e70df7fbc2d5178edc48438cac5913408c24d9ab072d61a930722f47a11",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/sections/90-apparatus.tex": "80f34017088cfc5b1127115bc3b352a7e4b6ab536938d8881ca2e3342154cfe4",
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/preamble.tex": "93c252c481a4938db4b70b9f09a0edeaa667a0db8bf94e643caa07e7f2b34619",
+      "src/common/propers-format.tex": "7fd57a91416b5e024011f781e2f124fa2fe07132fbec315abb6f5c0c323ceeec"
+    },
+    "generation_provenance": {
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "20",
+            "81d5ea24d5b46f918fcf703ca2c7f13dd9b7154fa34b674219fac23785449f64",
+            "8c9751d023c6a0bb",
+            "f5339c9335108b1bfe6d8c19cae0a4aa566cfb60",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "provider": "claude",
+    "review": "study",
+    "schema": 1
+  },
+  "stage": "study-review",
+  "summary": "PASS. Artifact: the expansive study of the 1962 Third Sunday of Advent (main.tex, all its sections, the manifest and the production record), after the repair of STU-014. No blocking defect was found; five advisories are filed. STU-014 is repaired in the body, the moral sense and the comparison table. The manifest's complete appointed-text mode agrees with research/context.md. The displayed Latin and English agree with propers/verified.md, and the Douay-Rheims quotations and verse numbers with the retained verse text. Each of the four interpretations uses all ten texts, has its own four senses, and develops at least two eligible Fathers or saints. The Gospel's part in the third is brief. Consequential-difficulty test: (1) how the Lord can be near and unknown, Jn 1:26: Augustine, Sermo 293.4-6, and Anthony, Advent III 4; (2) John's \"I am not\" beside Christ's \"he is Elias\": Gregory, Hom. in Ev. 7.1; (3) Psalm 84's past tense beside its petition: Augustine, En. in Ps. 84.6 and 84.9; (4) courage because the judge comes: Jerome, In Isaiam X on 35:3-4. At each locus the author makes the inference reported, and the prose explains the question and the inference. Also read at their cited loci: the study's other passages of Augustine, with Chrysostom, Cyril, Theodoret, Origen, Aquinas, Cassiodorus, Bellarmine, Bernard, Alphonsus, Rupert, Durandus, Honorius, Gu\u00e9ranger and Schuster, and Anthony's section 3 in Spilsbury's English (bytes matching the registered SHA-256). Limits: the Latin of Anthony's section 4 was read on the live page, whose bytes differ from the registered state; the opening of Sermo 293.3 was read in uncorrected OCR of PL 38; no print proof was judged."
+}

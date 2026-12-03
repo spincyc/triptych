@@ -1,0 +1,64 @@
+{
+  "artifact_path": "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/research/source-dispositions.toml",
+  "disposition": "PASS",
+  "iteration": 2,
+  "notes": {
+    "admitted_passage_ids_new": [
+      "passage.augustine.de-civitate-dei.dods-1871.17.20-proverbs (canonical edge Prov 9:1-6; relationship analogue; text_date 413 with the basis used by the existing City of God rows; raw lines 8349-8371 of the tracked Dods vol. 2 text, re-hashed 9cb737d9...)"
+    ],
+    "admitted_passage_ids_standing": [
+      "passage.ambrose.expositio-evangelii-secundum-lucam.latin-migne-corpus-corporum-web-2026-09-05.luke-1-26-27",
+      "passage.ambrose.expositio-evangelii-secundum-lucam.latin-migne-corpus-corporum-web-2026-09-05.luke-1-28-29",
+      "passage.augustine.enarrationes-in-psalmos.1888-english-npnf-anonymous-first-thirty.29.1-2",
+      "passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-86.1-2",
+      "passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-86.5",
+      "passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-86.6"
+    ],
+    "advisories": "RES-004, RES-005 and RES-006 were cleared by research iteration 1. This stage confirmed that the bindings header no longer calls the Ordos unregistered (RES-005 item 6) and that Jerome's respondere is read on the page image (RES-006). It also found and corrected the Jerome extent: the printed lemma covers 61:10-11.",
+    "checks": [
+      "python3 scripts/_proper_study.py source-dispositions --mode source --provider claude --document liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception: pass (44 bindings, every pin current)",
+      "python3 scripts/_proper_study.py check --phase research --require-source-dispositions --mode source --date 2026-12-08: pass",
+      "tools/source-library validate: valid (passage=12907, bindings=8112)",
+      "python3 scripts/_catena.py check: catena valid, fragments=2186",
+      "tools/tpt source-reader structure --strict: wrote .scratch/browser-data-work/structure/sources (20243 files, 5561 readable)",
+      "tools/tpt source-reader structure --strict --check: current (20243 files)",
+      "make -k check-sources: every target passes except check-publication-inventories. That failure is expected: this leaf is not yet in src/sources/inventories/claude-publications-v1.toml, which is updated at publication installation. Iterations 0 and 1 got the same result."
+    ],
+    "deferred_keys_and_missing_criteria": {
+      "athanasius-contra-arianos-2-44-45": "passage-record, page-image-collation; Prov 8:22 (unchanged)",
+      "athanasius-contra-arianos-2-74-76": "passage-record, page-image-collation; Prov 8:23 (unchanged)",
+      "bede-in-lucam-1-26-27 / 1-28-29": "passage-record, source-attribution (unchanged)",
+      "bernard-super-missus-est-2 / -3": "passage-record, page-image-collation, natural-excerpt-boundary, author-standing (unchanged)",
+      "gueranger-liturgical-year-8-december": "passage-record, page-image-collation, natural-excerpt-boundary; seven extents (unchanged; re-pinned)",
+      "honorius-sigillum-cant-4-7 / honorius-expositio-in-cantica-4-7": "unchanged",
+      "jerome-in-isaiam-17-61-10-11 (binding 40, PL 24 scan)": "passage-record, checked-transcription, english-translation-record; Is 61:10-11 (was Is 61:10 on binding 18). Bounds fixed on page images: the lemma (Vers. 10, 11.) at col. 626 B, the comment ending col. 627 B before (Cap. LXII.-Vers. 1 seqq.)"
+    },
+    "new_not_commentary_rows": [
+      "gueranger-liturgical-year-8-december-history (binding 24, historical section pp. 393-415)",
+      "leo-epistula-31-2-proverbs-9-1 (binding 42: one clause of a letter on the two natures applies Prov 9:1; no exposition; English only)",
+      "catholic-encyclopedia-immaculate-conception-feast-history (binding 43)",
+      "aas-1-1909-conceptionist-office-rescript (binding 44)"
+    ],
+    "paths_to_commit": [
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/research/source-dispositions.toml",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/research/scope.md",
+      "src/sources/works/augustine/de-civitate-dei/editions/dods-1871/passages/17.20-proverbs.toml",
+      "src/sources/commentary/fragment-loci.yaml",
+      "plus the uncommitted paths from iterations 0 and 1 and from research 1, which still stand: the rest of the leaf, the Ambrose, Augustine, Bernard and Ordo source records, and the Bernard work and edition edits"
+    ],
+    "receipts_rehashed": "research-1 PL 24 scan .scratch/workers/research-1/dl/pl24.pdf e55e8bd2... (67,109,688 B), matched; this stage rendered PDF pp. 317-318 at 200 dpi into its own scratch. Dods vol. 2 tracked text 9cb737d9... (1,388,090 B) and vol. 1 5aa1e8ef..., and NPNF II/12 CCEL text 7bb1db6e..., matched. No network used. No source text was routed through a model.",
+    "registered_source_ids": [
+      "passage.augustine.de-civitate-dei.dods-1871.17.20-proverbs"
+    ],
+    "rejected": {
+      "jerome-in-isaiam-17-61-10-11-ocr (binding 18)": "controller-wording: the corrupted OCR cannot control the excerpt's wording. Rejected as controller only; the candidate is queued on binding 40, and the OCR's reception and locating use stands."
+    },
+    "scratch_logs": ".scratch/workers/source-registration-2/ (binding-digests.txt, dispositions.log, research-records.log, validate.log, catena.log, structure.log, structure-check.log, check-sources.log, make_1720.py, edit_disp.py, edit_scope.py, img/)",
+    "shared_defects_for_owners": [
+      "Unchanged from iterations 0 and 1. author-standing-v1.toml lacks Bernard, Pius IX, Anselm, Scotus and Alphonsus. The Latin provenance ledger lacks the six scriptural rows and a Preface row. The translations ledger lacks the Lasance rows. Calendar and chronology issues are listed in scope.md section 12. claude-publications-v1.toml must list this leaf at publication time.",
+      "Bindings 18 and 40 still describe Jerome's locus as 'on Isa 61:10'. The bindings were left unedited so that their reviewed digests do not move. The 61:10-11 extent is recorded in the dispositions and in scope.md sections 4.1 and 5.1, for a later research pass to carry into the bindings if wanted."
+    ]
+  },
+  "stage": "source-registration",
+  "summary": "Reconciled research/source-dispositions.toml with the research stage's iteration-1 bindings. Reread the eight changed bindings (4, 7, 8, 17, 18, 21, 24, 34) against their rows, updated loci and reasons, and replaced the binding pins; no source fingerprint had moved. Recorded dispositions for the five new bindings (40-44). Admitted Augustine, De civitate Dei XVII.20, on Prov 9:1-6 (new verified passage and Catena edge). Moved the Jerome candidate to the page image of the PL 24 scan and corrected its extent from Isa 61:10 to Isa 61:10-11, following the printed lemma (Vers. 10, 11.). Updated scope.md sections 4.1 and 5.1. The handoff, research-records, source-library, Catena and strict source-projection checks pass."
+}

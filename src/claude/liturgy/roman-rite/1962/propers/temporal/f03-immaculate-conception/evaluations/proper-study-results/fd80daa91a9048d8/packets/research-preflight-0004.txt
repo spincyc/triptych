@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v20
+WORKFLOW_DIGEST: 81d5ea24d5b46f918fcf703ca2c7f13dd9b7154fa34b674219fac23785449f64
+RUN_ID: fd80daa91a9048d8
+COMMIT: cc06de1d42c21f6cf9c78949b33d20e037855bd8
+STAGE: research-preflight
+ITERATION: 4
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"2026-12-08","proper":"liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception","provider":"claude","research_handoff":"none"}
+DOCUMENT_ROOT: src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"RES-011","location":"research/source-bindings.toml line 101, the context of the Mame 1922 scan binding (artifact ...1922-tours-mame-editio-quarta-iuxta-typicam.ia-scan-pdf-9873693a).","problem":"Most of RES-011 is repaired. Scope section 2 item 4 (lines 110-114) and verified.md (lines 133-139 and 438) now list majest\u00e1tem against maiest\u00e1tem and the comma after C\u00e6li, and they say the publication carries the 1962 forms. The binding's context has not changed. It still closes 'agrees with 1962 p. 294 (Jesum, jubeas; no comma after jubeas; chant hyphens)', so its list of differences leaves out both forms that the other two records now give.","required_result":"In the Mame binding's context, add majest\u00e1tem/maiest\u00e1tem and the comma after C\u00e6li to the parenthesis, or replace the list with a pointer to verified.md item 11.","severity":"advisory"},{"id":"RES-014","location":"propers/verified.md item 11 (Preface), line 441; 'English routes', line 537; research/scope.md section 11, the English route (lines 1226-1229).","problem":"The Preface is a published element: verified.md item 11 gives its Latin on 1962 p. 294 and Mame pp. 296-298. No English witness for it has been read. Scope section 11 routes 'the orations' to Lasance 1945. verified.md says 'Lasance directs \"Preface No. 11, page 814\" (p. 854); its Preface page was not read in this stage', and repeats at line 537 that the page was not read. The translations-ledger rows it names cover the orations and the Communion only. The profile sends every non-scriptural proper text to a registered public-domain hand missal, and where none exists it gives the Latin incipit with a description. As the record stands, an author quoting the Preface in English would be quoting an unread page. This is an isolated gap, and the record discloses it rather than inventing a reading.","required_result":"Read Lasance's Preface No. 11 (printed p. 814) on the registered scan. Record its English with the insertion for the Immaculate Conception and any difference from the 1962 Latin, and name it as the Preface's English route in scope section 11 and verified.md. Otherwise, record that the study gives the Preface in Latin with its incipit and a description, and say why.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

@@ -8,8 +8,9 @@ A document type is a directory under `src/common/document-types/`: a
 `[document]` table in its `publication.toml`; its edition entrypoints and
 every deterministic page its templates slot are then generated, never
 authored. `refresh` writes them; `refresh --check` refuses any that differs
-from its regeneration. `guidance/document-schemas.md` § Document types is the
-convention.
+from its regeneration. `render` and `refresh` act on the leaf the working
+directory is in unless `--leaf` (or `--all`) names others.
+`guidance/document-schemas.md` § Document types is the convention.
 """
 
 from __future__ import annotations
@@ -31,6 +32,8 @@ from _tooling import (  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 PREFIX = "document-types error"
+LEAF_HELP = ("<provider>/<document> (claude/liturgy/...), src/<provider>/<document> or the "
+             "leaf's directory; default: the leaf the working directory is in")
 
 # Captured transcripts, never composed; see scripts/_tooling.py.
 EXAMPLES = {
@@ -130,13 +133,48 @@ EXAMPLES = {
 
 
 def _leaf(value: str) -> Path:
-    provider, _, document = value.partition("/")
+    """A leaf named as <provider>/<document>, as src/<provider>/<document>, or by its path."""
+    named = value.rstrip("/")
+    path = Path(named)
+    if named and path.is_dir() and path.resolve().is_relative_to(ROOT / "src"):
+        named = path.resolve().relative_to(ROOT / "src").as_posix()
+    named = named.removeprefix("src/")
+    provider, _, document = named.partition("/")
     if provider not in types.PROVIDERS or not document or ".." in Path(document).parts:
-        raise ValueError(f"--leaf takes <provider>/<document>, not {value!r}")
+        raise ValueError(f"--leaf takes <provider>/<document> or the leaf's path, not {value!r}")
     leaf = ROOT / "src" / provider / document
     if not (leaf / types.PUBLICATION).is_file():
-        raise ValueError(f"{value}: no publication.toml")
+        raise ValueError(f"{named}: no publication.toml")
     return leaf
+
+
+def _leaf_here() -> Path | None:
+    """The publication leaf the working directory is in, if it is in one."""
+    source = ROOT / "src"
+    here = Path.cwd().resolve()
+    if not here.is_relative_to(source):
+        return None
+    for directory in (here, *here.parents):
+        if directory == source:
+            return None
+        if (directory / types.PUBLICATION).is_file():
+            return directory if directory.relative_to(source).parts[0] in types.PROVIDERS else None
+    return None
+
+
+def _leaf_or_here(value: str | None) -> Path:
+    """The named leaf; without a name, the leaf the working directory is in."""
+    if value:
+        return _leaf(value)
+    leaf = _leaf_here()
+    if leaf is None:
+        raise ValueError("name a leaf with --leaf <provider>/<document> or its path, "
+                         "or run inside a publication leaf")
+    return leaf
+
+
+def _identity(leaf: Path) -> str:
+    return leaf.relative_to(ROOT / "src").as_posix()
 
 
 def _type_payload(found: types.DocumentType) -> dict[str, object]:
@@ -168,30 +206,34 @@ def types_verb(arguments: argparse.Namespace) -> dict[str, object]:
 
 def render_verb(arguments: argparse.Namespace) -> dict[str, object]:
     """One edition's entrypoint as the leaf's declaration renders it."""
-    leaf = _leaf(arguments.leaf)
+    leaf = _leaf_or_here(arguments.leaf)
+    name = _identity(leaf)
     decl = types.declaration(ROOT, leaf)
     if decl is None:
-        raise ValueError(f"{arguments.leaf}: declares no [{types.DECLARATION}] type")
+        raise ValueError(f"{name}: declares no [{types.DECLARATION}] type")
     if arguments.edition not in decl.editions:
-        raise ValueError(f"{arguments.leaf}: declares no edition {arguments.edition!r}")
+        raise ValueError(f"{name}: declares no edition {arguments.edition!r}")
     text, slots = types.render_edition(decl, arguments.edition)
-    return {"status": "ok", "leaf": arguments.leaf, "edition": arguments.edition,
+    return {"status": "ok", "leaf": name, "edition": arguments.edition,
             "slots": slots, "output": text}
 
 
 def refresh_verb(arguments: argparse.Namespace) -> dict[str, object]:
     """Write optional snapshots, or validate the current source assembly."""
-    if arguments.all == bool(arguments.leaf):
-        raise ValueError("name leaves with --leaf, or use --all")
-    leaves = types.opted_in_leaves(ROOT) if arguments.all else [_leaf(item) for item in arguments.leaf]
+    if arguments.all and arguments.leaf:
+        raise ValueError("name leaves with --leaf, or use --all, not both")
+    if arguments.all:
+        leaves = types.opted_in_leaves(ROOT)
+    else:
+        leaves = [_leaf(item) for item in arguments.leaf] or [_leaf_or_here(None)]
     if arguments.check:
         assembly = types.Assembly(ROOT)
         results = []
         for leaf in leaves:
             if types.declaration(ROOT, leaf) is None:
-                raise ValueError(f"{leaf.relative_to(ROOT / 'src')}: declares no [{types.DECLARATION}] type")
+                raise ValueError(f"{_identity(leaf)}: declares no [{types.DECLARATION}] type")
             files = assembly.files(leaf)
-            results.append({"leaf": leaf.relative_to(ROOT / "src").as_posix(),
+            results.append({"leaf": _identity(leaf),
                             "changed": [], "current": len(files), "removed": []})
         return {"status": "ok", "stale": 0, "leaves": results}
     results = types.refresh(ROOT, leaves, check=False)
@@ -258,13 +300,13 @@ def main(argv: list[str] | None = None) -> int:
     with_examples(listing, EXAMPLES["types"])
 
     show = sub.add_parser("render", help="print one edition's generated entrypoint")
-    show.add_argument("--leaf", required=True, help="<provider>/<document>, e.g. claude/liturgy/...")
+    show.add_argument("--leaf", help=LEAF_HELP)
     show.add_argument("--edition", required=True, help="an edition the leaf declares (main, synthesis, ...)")
     show.add_argument("--json", action="store_true", help="emit one compact key-sorted JSON object (cli-v1)")
     with_examples(show, EXAMPLES["render"])
 
     writer = sub.add_parser("refresh", help="write optional snapshots, or --check the live assembly")
-    writer.add_argument("--leaf", action="append", default=[], help="<provider>/<document>; repeatable")
+    writer.add_argument("--leaf", action="append", default=[], help=LEAF_HELP + "; repeatable")
     writer.add_argument("--all", action="store_true", help="every leaf whose publication.toml declares a type")
     writer.add_argument("--check", action="store_true", help="validate live assembly without requiring current snapshots")
     writer.add_argument("--json", action="store_true", help="emit one compact key-sorted JSON object (cli-v1)")

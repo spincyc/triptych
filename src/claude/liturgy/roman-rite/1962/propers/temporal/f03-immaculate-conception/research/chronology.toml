@@ -1,0 +1,648 @@
+# Generated. Do not edit.
+#
+# What the Scripture chronology corpus answers about this proper's appointed
+# loci, written by `tools/tpt proper-chronology record` and held
+# against the corpus by `check-content-preflight`. Every field
+# here is the corpus's, carried so that the guide's prose can be regenerated
+# without re-researching the fact: `guidance/scripture-chronology.md` §14.
+#
+# `formulary` is `appointed` when the calendar appoints this identity a Mass
+# formulary, and `no-calendar-formulary` when it does not — a ritual Mass,
+# appointed by a rite rather than by a day, which the calendar sources here do
+# not encode. In that state the record lists no element, `formulary_reason`
+# says why, and no date may be supplied from anywhere else to fill the gap.
+#
+# `label` is the source's own words and the only value a manually authored
+# guide may display. `date` is the normalized form, for comparison and never
+# for a manual page. The sole permitted display exception is the deterministic
+# `tools/tpt proper-chronology annotations` projection: it may render its
+# concise `display_label` because the same generated contract retains the raw
+# `label` and claim `profile`. No manual consumer may mint or edit one. An
+# element's `claims` are the full audit union of assertions resolved at any of
+# its appointed loci; each claim's nested `reaches` records every locus, corpus
+# scope, and inheritance route by which it was returned. `publication_claims`
+# is the exact across-all-loci intersection that the generated one-cell
+# annotation may display. `status` and `reason` summarize the audit answer;
+# `publication_status` and `publication_reason` describe that safe
+# intersection. An element with no `status` cites no Scripture; one whose
+# publication status is
+# `undated-in-tradition` or `research-pending` has no date to print, and the
+# guide states that absence rather than filling it. `nonuniform` means its loci
+# have chronology but share no one assertion an element-wide Date cell could
+# truthfully print.
+
+
+schema = 2
+record_type = "proper-chronology"
+document = "liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"
+calendar = "roman-1962"
+mass = "conceptione-immaculata-beatae-mariae-virginis"
+system = "vulgate"
+profile = "catholic-comprehensive-v1"
+formulary = "appointed"
+formulary_reason = ""
+generated_by = "tools/tpt proper-chronology record"
+
+[[elements]]
+key = "introit"
+name = "Introit"
+refs = ["Isaiah 61:10", "Psalms 29:2"]
+loci = ["Is.61.10", "Ps.29.2"]
+status = "dated"
+reason = ""
+publication_status = "nonuniform"
+publication_reason = "No single chronology assertion applies across every appointed locus (Is.61.10=composition-only, Ps.29.2=dated); the element-wide Date cell must not print a locus-specific claim."
+
+[[elements.claims]]
+relation = "composition"
+subject = "critical.psalms.latest-composition-boundary"
+title = "The latest composition boundary shared by the Psalms"
+label = "before the Maccabean period, around 165 B.C.; no individual psalm can be dated securely"
+date = "before c. 165 B.C."
+precision = "boundary"
+disposition = "preferred"
+answerability = "answerable"
+basis_class = "catholic-critical"
+profile = "catholic-critical-v1"
+sources = ["passage.united-states-conference-of-catholic-bishops.new-american-bible-revised-edition.english-usccb-web-2026-07-28.psalms-introduction"]
+
+[[elements.claims.reaches]]
+locus = "Ps.29.2"
+inherited = true
+scope = "Ps"
+
+[[elements.claims]]
+relation = "composition"
+subject = "critical.third-isaiah-oracles"
+title = "Oracles in Isaiah 56–66"
+label = "postexilic period"
+date = "after the Babylonian exile"
+precision = "boundary"
+disposition = "preferred"
+answerability = "answerable"
+basis_class = "catholic-critical"
+profile = "catholic-critical-v1"
+sources = ["passage.united-states-conference-of-catholic-bishops.new-american-bible-revised-edition.english-usccb-web-2026-09-21.isaiah-introduction"]
+
+[[elements.claims.reaches]]
+locus = "Is.61.10"
+inherited = true
+scope = "Is.56 Is.57 Is.58 Is.59 Is.60 Is.61 Is.62 Is.63 Is.64 Is.65 Is.66"
+
+[[elements.claims]]
+relation = "superscription-setting"
+subject = "israel.monarchy.david-house-built"
+title = "The building of David's house at Jerusalem"
+label = "and they built a house for David"
+date = "But David took the castle of Sion, the same is the city of David ... Hiram the king of Tyre sent messengers to David, and cedar trees, and carpenters, and masons for walls: and they built a house for David"
+precision = "relative"
+disposition = "preferred"
+answerability = "answerable"
+basis_class = "scripture"
+profile = "catholic-traditional-v1"
+sources = ["bible:douay-rheims:2Kings.5.7", "bible:douay-rheims:2Kings.5.11", "artifact.catholic-encyclopedia.volume-4.new-york-1908.newadvent-04642b-f1c0bed3"]
+
+[[elements.claims.reaches]]
+locus = "Ps.29.2"
+inherited = true
+scope = "Ps.29"
+
+[[elements.claims]]
+relation = "traditional-attribution"
+subject = "israel.prophets.isaias-traditional-era"
+title = "Isaias (ministry in Souvay's traditional account)"
+label = "from the closing year of Ozias, King of Juda (740 B.C.); no prophecies appear to be later than 701 B.C."
+date = "740 B.C.-701 B.C."
+precision = "range"
+disposition = "preferred"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["artifact.catholic-encyclopedia.volume-8.new-york-1910.newadvent-08179b-d4ee13fd-article-text"]
+
+[[elements.claims.reaches]]
+locus = "Is.61.10"
+inherited = true
+scope = "Is"
+
+[[elements]]
+key = "collect"
+name = "Collect"
+refs = []
+loci = []
+status = ""
+reason = ""
+publication_status = ""
+publication_reason = ""
+
+[[elements]]
+key = "lesson"
+name = "Lesson"
+refs = ["Proverbs 8:22-35"]
+loci = ["Prov.8.22", "Prov.8.23", "Prov.8.24", "Prov.8.25", "Prov.8.26", "Prov.8.27", "Prov.8.28", "Prov.8.29", "Prov.8.30", "Prov.8.31", "Prov.8.32", "Prov.8.33", "Prov.8.34", "Prov.8.35"]
+status = "composition-only"
+reason = ""
+publication_status = "composition-only"
+publication_reason = ""
+
+[[elements.claims]]
+relation = "final-formation"
+subject = "critical.book-of-proverbs.final-formation"
+title = "The final editorial formation of the Book of Proverbs"
+label = "edited as a whole in the early postexilic period"
+date = "edited as a whole in the early postexilic period"
+precision = "boundary"
+disposition = "preferred"
+answerability = "answerable"
+basis_class = "catholic-critical"
+profile = "catholic-critical-v1"
+sources = ["passage.united-states-conference-of-catholic-bishops.new-american-bible-revised-edition.english-usccb-web-2026-08-20.proverbs-introduction"]
+
+[[elements.claims.reaches]]
+locus = "Prov.8.22"
+inherited = true
+scope = "Prov"
+
+[[elements.claims.reaches]]
+locus = "Prov.8.23"
+inherited = true
+scope = "Prov"
+
+[[elements.claims.reaches]]
+locus = "Prov.8.24"
+inherited = true
+scope = "Prov"
+
+[[elements.claims.reaches]]
+locus = "Prov.8.25"
+inherited = true
+scope = "Prov"
+
+[[elements.claims.reaches]]
+locus = "Prov.8.26"
+inherited = true
+scope = "Prov"
+
+[[elements.claims.reaches]]
+locus = "Prov.8.27"
+inherited = true
+scope = "Prov"
+
+[[elements.claims.reaches]]
+locus = "Prov.8.28"
+inherited = true
+scope = "Prov"
+
+[[elements.claims.reaches]]
+locus = "Prov.8.29"
+inherited = true
+scope = "Prov"
+
+[[elements.claims.reaches]]
+locus = "Prov.8.30"
+inherited = true
+scope = "Prov"
+
+[[elements.claims.reaches]]
+locus = "Prov.8.31"
+inherited = true
+scope = "Prov"
+
+[[elements.claims.reaches]]
+locus = "Prov.8.32"
+inherited = true
+scope = "Prov"
+
+[[elements.claims.reaches]]
+locus = "Prov.8.33"
+inherited = true
+scope = "Prov"
+
+[[elements.claims.reaches]]
+locus = "Prov.8.34"
+inherited = true
+scope = "Prov"
+
+[[elements.claims.reaches]]
+locus = "Prov.8.35"
+inherited = true
+scope = "Prov"
+
+[[elements.publication_claims]]
+relation = "final-formation"
+subject = "critical.book-of-proverbs.final-formation"
+title = "The final editorial formation of the Book of Proverbs"
+label = "edited as a whole in the early postexilic period"
+date = "edited as a whole in the early postexilic period"
+precision = "boundary"
+disposition = "preferred"
+answerability = "answerable"
+basis_class = "catholic-critical"
+profile = "catholic-critical-v1"
+sources = ["passage.united-states-conference-of-catholic-bishops.new-american-bible-revised-edition.english-usccb-web-2026-08-20.proverbs-introduction"]
+
+[[elements.publication_claims.reaches]]
+locus = "Prov.8.22"
+inherited = true
+scope = "Prov"
+
+[[elements.publication_claims.reaches]]
+locus = "Prov.8.23"
+inherited = true
+scope = "Prov"
+
+[[elements.publication_claims.reaches]]
+locus = "Prov.8.24"
+inherited = true
+scope = "Prov"
+
+[[elements.publication_claims.reaches]]
+locus = "Prov.8.25"
+inherited = true
+scope = "Prov"
+
+[[elements.publication_claims.reaches]]
+locus = "Prov.8.26"
+inherited = true
+scope = "Prov"
+
+[[elements.publication_claims.reaches]]
+locus = "Prov.8.27"
+inherited = true
+scope = "Prov"
+
+[[elements.publication_claims.reaches]]
+locus = "Prov.8.28"
+inherited = true
+scope = "Prov"
+
+[[elements.publication_claims.reaches]]
+locus = "Prov.8.29"
+inherited = true
+scope = "Prov"
+
+[[elements.publication_claims.reaches]]
+locus = "Prov.8.30"
+inherited = true
+scope = "Prov"
+
+[[elements.publication_claims.reaches]]
+locus = "Prov.8.31"
+inherited = true
+scope = "Prov"
+
+[[elements.publication_claims.reaches]]
+locus = "Prov.8.32"
+inherited = true
+scope = "Prov"
+
+[[elements.publication_claims.reaches]]
+locus = "Prov.8.33"
+inherited = true
+scope = "Prov"
+
+[[elements.publication_claims.reaches]]
+locus = "Prov.8.34"
+inherited = true
+scope = "Prov"
+
+[[elements.publication_claims.reaches]]
+locus = "Prov.8.35"
+inherited = true
+scope = "Prov"
+
+[[elements]]
+key = "gradual"
+name = "Gradual"
+refs = ["Judith 13:23", "Judith 15:10"]
+loci = ["Jdt.13.23", "Jdt.15.10"]
+status = "composition-only"
+reason = ""
+publication_status = "composition-only"
+publication_reason = ""
+
+[[elements.claims]]
+relation = "composition"
+subject = "critical.book-of-judith"
+title = "The Book of Judith"
+label = "may have been written around 100 B.C."
+date = "about 100 B.C."
+precision = "approximate-year"
+disposition = "preferred"
+answerability = "answerable"
+basis_class = "catholic-critical"
+profile = "catholic-critical-v1"
+sources = ["passage.united-states-conference-of-catholic-bishops.new-american-bible-revised-edition.english-usccb-web-2026-09-04.judith-introduction"]
+
+[[elements.claims.reaches]]
+locus = "Jdt.13.23"
+inherited = true
+scope = "Jdt"
+
+[[elements.claims.reaches]]
+locus = "Jdt.15.10"
+inherited = true
+scope = "Jdt"
+
+[[elements.publication_claims]]
+relation = "composition"
+subject = "critical.book-of-judith"
+title = "The Book of Judith"
+label = "may have been written around 100 B.C."
+date = "about 100 B.C."
+precision = "approximate-year"
+disposition = "preferred"
+answerability = "answerable"
+basis_class = "catholic-critical"
+profile = "catholic-critical-v1"
+sources = ["passage.united-states-conference-of-catholic-bishops.new-american-bible-revised-edition.english-usccb-web-2026-09-04.judith-introduction"]
+
+[[elements.publication_claims.reaches]]
+locus = "Jdt.13.23"
+inherited = true
+scope = "Jdt"
+
+[[elements.publication_claims.reaches]]
+locus = "Jdt.15.10"
+inherited = true
+scope = "Jdt"
+
+[[elements]]
+key = "alleluia"
+name = "Alleluia"
+refs = ["Song of Songs 4:7"]
+loci = ["Cant.4.7"]
+status = "composition-only"
+reason = ""
+publication_status = "composition-only"
+publication_reason = ""
+
+[[elements.claims]]
+relation = "final-formation"
+subject = "critical.canticle-of-canticles.final-formation"
+title = "The final formation of the Canticle of Canticles"
+label = "after the Babylonian exile ended in 538 B.C."
+date = "after the Babylonian exile ended in 538 B.C."
+precision = "boundary"
+disposition = "preferred"
+answerability = "answerable"
+basis_class = "catholic-critical"
+profile = "catholic-critical-v1"
+sources = ["passage.united-states-conference-of-catholic-bishops.new-american-bible-revised-edition.english-usccb-web-2026-09-04.song-of-songs-introduction"]
+
+[[elements.claims.reaches]]
+locus = "Cant.4.7"
+inherited = true
+scope = "Cant"
+
+[[elements.publication_claims]]
+relation = "final-formation"
+subject = "critical.canticle-of-canticles.final-formation"
+title = "The final formation of the Canticle of Canticles"
+label = "after the Babylonian exile ended in 538 B.C."
+date = "after the Babylonian exile ended in 538 B.C."
+precision = "boundary"
+disposition = "preferred"
+answerability = "answerable"
+basis_class = "catholic-critical"
+profile = "catholic-critical-v1"
+sources = ["passage.united-states-conference-of-catholic-bishops.new-american-bible-revised-edition.english-usccb-web-2026-09-04.song-of-songs-introduction"]
+
+[[elements.publication_claims.reaches]]
+locus = "Cant.4.7"
+inherited = true
+scope = "Cant"
+
+[[elements]]
+key = "gospel"
+name = "Gospel"
+refs = ["Luke 1:26-28"]
+loci = ["Luke.1.26", "Luke.1.27", "Luke.1.28"]
+status = "composition-only"
+reason = ""
+publication_status = "composition-only"
+publication_reason = ""
+
+[[elements.claims]]
+relation = "composition"
+subject = "composition.gospel-of-luke"
+title = "The Gospel of St Luke"
+label = "About the year 70"
+date = "about 70 A.D."
+precision = "approximate-year"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["artifact.catholic-encyclopedia.volume-14.new-york-1912.newadvent-14530a-0a19aa2c"]
+
+[[elements.claims.reaches]]
+locus = "Luke.1.26"
+inherited = true
+scope = "Luke"
+
+[[elements.claims.reaches]]
+locus = "Luke.1.27"
+inherited = true
+scope = "Luke"
+
+[[elements.claims.reaches]]
+locus = "Luke.1.28"
+inherited = true
+scope = "Luke"
+
+[[elements.claims]]
+relation = "composition"
+subject = "composition.gospel-of-luke"
+title = "The Gospel of St Luke"
+label = "before the end of the Roman imprisonment, when the Acts was finished"
+date = "before the Acts of the Apostles, and therefore before the end of the Roman imprisonment, and not as late as the destruction of Jerusalem"
+precision = "relative"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["passage.pontifical-biblical-commission.de-auctore-tempore-et-veritate-evangeliorum-marci-et-lucae.latin-aas-4-1912.responsa-i-ix"]
+
+[[elements.claims.reaches]]
+locus = "Luke.1.26"
+inherited = true
+scope = "Luke"
+
+[[elements.claims.reaches]]
+locus = "Luke.1.27"
+inherited = true
+scope = "Luke"
+
+[[elements.claims.reaches]]
+locus = "Luke.1.28"
+inherited = true
+scope = "Luke"
+
+[[elements.publication_claims]]
+relation = "composition"
+subject = "composition.gospel-of-luke"
+title = "The Gospel of St Luke"
+label = "About the year 70"
+date = "about 70 A.D."
+precision = "approximate-year"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["artifact.catholic-encyclopedia.volume-14.new-york-1912.newadvent-14530a-0a19aa2c"]
+
+[[elements.publication_claims.reaches]]
+locus = "Luke.1.26"
+inherited = true
+scope = "Luke"
+
+[[elements.publication_claims.reaches]]
+locus = "Luke.1.27"
+inherited = true
+scope = "Luke"
+
+[[elements.publication_claims.reaches]]
+locus = "Luke.1.28"
+inherited = true
+scope = "Luke"
+
+[[elements.publication_claims]]
+relation = "composition"
+subject = "composition.gospel-of-luke"
+title = "The Gospel of St Luke"
+label = "before the end of the Roman imprisonment, when the Acts was finished"
+date = "before the Acts of the Apostles, and therefore before the end of the Roman imprisonment, and not as late as the destruction of Jerusalem"
+precision = "relative"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["passage.pontifical-biblical-commission.de-auctore-tempore-et-veritate-evangeliorum-marci-et-lucae.latin-aas-4-1912.responsa-i-ix"]
+
+[[elements.publication_claims.reaches]]
+locus = "Luke.1.26"
+inherited = true
+scope = "Luke"
+
+[[elements.publication_claims.reaches]]
+locus = "Luke.1.27"
+inherited = true
+scope = "Luke"
+
+[[elements.publication_claims.reaches]]
+locus = "Luke.1.28"
+inherited = true
+scope = "Luke"
+
+[[elements]]
+key = "offertory"
+name = "Offertory"
+refs = ["Luke 1:28"]
+loci = ["Luke.1.28"]
+status = "composition-only"
+reason = ""
+publication_status = "composition-only"
+publication_reason = ""
+
+[[elements.claims]]
+relation = "composition"
+subject = "composition.gospel-of-luke"
+title = "The Gospel of St Luke"
+label = "About the year 70"
+date = "about 70 A.D."
+precision = "approximate-year"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["artifact.catholic-encyclopedia.volume-14.new-york-1912.newadvent-14530a-0a19aa2c"]
+
+[[elements.claims.reaches]]
+locus = "Luke.1.28"
+inherited = true
+scope = "Luke"
+
+[[elements.claims]]
+relation = "composition"
+subject = "composition.gospel-of-luke"
+title = "The Gospel of St Luke"
+label = "before the end of the Roman imprisonment, when the Acts was finished"
+date = "before the Acts of the Apostles, and therefore before the end of the Roman imprisonment, and not as late as the destruction of Jerusalem"
+precision = "relative"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["passage.pontifical-biblical-commission.de-auctore-tempore-et-veritate-evangeliorum-marci-et-lucae.latin-aas-4-1912.responsa-i-ix"]
+
+[[elements.claims.reaches]]
+locus = "Luke.1.28"
+inherited = true
+scope = "Luke"
+
+[[elements.publication_claims]]
+relation = "composition"
+subject = "composition.gospel-of-luke"
+title = "The Gospel of St Luke"
+label = "About the year 70"
+date = "about 70 A.D."
+precision = "approximate-year"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["artifact.catholic-encyclopedia.volume-14.new-york-1912.newadvent-14530a-0a19aa2c"]
+
+[[elements.publication_claims.reaches]]
+locus = "Luke.1.28"
+inherited = true
+scope = "Luke"
+
+[[elements.publication_claims]]
+relation = "composition"
+subject = "composition.gospel-of-luke"
+title = "The Gospel of St Luke"
+label = "before the end of the Roman imprisonment, when the Acts was finished"
+date = "before the Acts of the Apostles, and therefore before the end of the Roman imprisonment, and not as late as the destruction of Jerusalem"
+precision = "relative"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["passage.pontifical-biblical-commission.de-auctore-tempore-et-veritate-evangeliorum-marci-et-lucae.latin-aas-4-1912.responsa-i-ix"]
+
+[[elements.publication_claims.reaches]]
+locus = "Luke.1.28"
+inherited = true
+scope = "Luke"
+
+[[elements]]
+key = "secret"
+name = "Secret"
+refs = []
+loci = []
+status = ""
+reason = ""
+publication_status = ""
+publication_reason = ""
+
+[[elements]]
+key = "communion"
+name = "Communion"
+refs = []
+loci = []
+status = ""
+reason = ""
+publication_status = ""
+publication_reason = ""
+
+[[elements]]
+key = "postcommunion"
+name = "Postcommunion"
+refs = []
+loci = []
+status = ""
+reason = ""
+publication_status = ""
+publication_reason = ""

@@ -248,6 +248,11 @@ class PictorialGalleryTest(unittest.TestCase):
         self.assertNotIn("Objects within this image are not to common scale", rendered)
         self.assertFalse(markup.find(css_class="gallery-view"))
         self.assertNotIn("Return to", rendered)
+        self.assertIn("page-catalog section-toned section-red", rendered)
+        self.assertIn('href="../index.html" aria-current="page">Home</a>', rendered)
+        self.assertIn('<nav class="breadcrumb" aria-label="Breadcrumb">', rendered)
+        self.assertIn('href="traditional-latin-mass.html">Roman Missal, 1962 typical edition</a>', rendered)
+        self.assertIn('href="postconciliar-sanctuary-picture-dictionary.html"', rendered)
         self.assertIn('href="../license.html"', rendered)
         self.assertIn('href="../third-party.html"', rendered)
         self.assertIn("Public Domain Rijksmuseum image", rendered)
@@ -710,6 +715,14 @@ class PostconciliarPictorialGalleryTest(unittest.TestCase):
         self.assertIn('href="../license.html"', rendered)
         self.assertIn('href="../third-party.html"', rendered)
         self.assertIn('href="sanctuary-picture-dictionary.html"', rendered)
+        self.assertIn("page-catalog section-toned section-red", rendered)
+        self.assertIn('href="../index.html" aria-current="page">Home</a>', rendered)
+        self.assertIn('<nav class="breadcrumb" aria-label="Breadcrumb">', rendered)
+        self.assertIn(
+            'href="novus-ordo-liturgy.html">Roman Missal, 2002 third typical edition, 2008 emended reprint</a>',
+            rendered,
+        )
+        self.assertNotIn("Return to", rendered)
         scripts = [
             node
             for node in markup.find("script")
@@ -1028,6 +1041,10 @@ class PostconciliarPictorialGalleryTest(unittest.TestCase):
             "release/public-alpha/" + tool.PICTORIAL_SCRIPT_ASSET,
             (REPOSITORY_ROOT / "release/public-alpha" / tool.PICTORIAL_SCRIPT_ASSET).read_bytes(),
         )
+        fixture.write(
+            "src/sources/inventories/missal-designators-v1.toml",
+            (REPOSITORY_ROOT / "src/sources/inventories/missal-designators-v1.toml").read_bytes(),
+        )
         tool.PAGE_MAP.update(
             {
                 "LICENSE": "license.html",
@@ -1035,7 +1052,12 @@ class PostconciliarPictorialGalleryTest(unittest.TestCase):
                 "library/novus-ordo-liturgy.md": "library/novus-ordo-liturgy.html",
             }
         )
-        tool.SITE_SOURCE_PATHS.update({"LICENSE", "THIRD_PARTY.md", "library/novus-ordo-liturgy.md"})
+        tool.SITE_SOURCE_PATHS.update({
+            "LICENSE",
+            "THIRD_PARTY.md",
+            "library/novus-ordo-liturgy.md",
+            "src/sources/inventories/missal-designators-v1.toml",
+        })
 
         # Seed a minimal valid postconciliar dictionary (1 plate, 2 current objects, 1 superseded form).
         owner_rel = tool.POSTCONCILIAR_PICTORIAL_ROOT_RELATIVE.as_posix()

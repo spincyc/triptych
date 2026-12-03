@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v20
+WORKFLOW_DIGEST: 81d5ea24d5b46f918fcf703ca2c7f13dd9b7154fa34b674219fac23785449f64
+RUN_ID: fd80daa91a9048d8
+COMMIT: cc06de1d42c21f6cf9c78949b33d20e037855bd8
+STAGE: research-preflight
+ITERATION: 3
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"2026-12-08","proper":"liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception","provider":"claude","research_handoff":"none"}
+DOCUMENT_ROOT: src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"RES-011","location":"research/scope.md section 2, item 4 (the Preface collation); propers/verified.md lines 108-121 and 350-352.","problem":"The Preface collation is said to be word for word with 1962 p. 294 on the page images. It records the differences as 'Jesum and j\u00fabeas \u2026, the chant setting's syllable hyphens, and pointing (1962 has a comma after i\u00fabeas, Mame none)'. On the page images, Mame p. 297 also prints 'majest\u00e1tem' where 1962 has 'maiest\u00e1tem', the same j/i class as the recorded Jesum and j\u00fabeas. Mame also prints 'C\u00e6-li, c\u00e6-lor\u00famque' with a comma after C\u00e6li, and 1962 has none, which is a pointing difference in the other direction. Neither is recorded. The Preface is published on Mame (scope section 11), so the omitted differences reach the published Latin.","required_result":"List majest\u00e1tem/maiest\u00e1tem and the comma after C\u00e6li among the Preface's orthography and pointing differences, and say which form the publication carries.","severity":"advisory"},{"id":"RES-012","location":"research/scope.md section 4.1, line 245.","problem":"The record says 'The page reads respondere, where the earlier record had given respondens, which no witness prints.' Only one witness of Jerome's In Isaiam was read: the PL 24 page image. On that page, col. 626 C, the word is legible as respondere or respondero, with poor glyphs; the same line prints 'est' as 'ost'. 'Which no witness prints' asserts a negative across witnesses that were not consulted.","required_result":"Restrict the statement to the witness read, for example 'which the PL 24 page does not print'. Optionally note that the glyphs are damaged and that respondere is the reading adopted.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

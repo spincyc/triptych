@@ -507,6 +507,32 @@ events:
             of: life-of-christ.nativity
             statement: when he was twelve years old
           label: "When he was twelve years old"
+  - id: life-of-christ.visitation
+    title: Mary visits Elizabeth
+    dates:
+      - profile: catholic-traditional-v1
+        disposition: preferred
+        basis_class: scripture
+        basis: Luke places the visit after the news that Elizabeth was in her sixth month. Mary stays about three months. No absolute date for the encounter or composition date for the hymn follows from these intervals.
+        sources: [bible:douay-rheims:Luke.1.26, bible:douay-rheims:Luke.1.36, bible:douay-rheims:Luke.1.39, bible:douay-rheims:Luke.1.41, bible:douay-rheims:Luke.1.46, bible:douay-rheims:Luke.1.56, bible:douay-rheims:Luke.1.57]
+        date:
+          precision: relative
+          relative: {of: life-of-christ.nativity, statement: "Before Jesus’ birth, during Elizabeth’s pregnancy"}
+          label: "Before Jesus’ birth, during Elizabeth’s pregnancy"
+
+  - id: life-of-christ.jesus-reads-at-nazareth
+    title: Jesus reads Isaiah at Nazareth
+    dates:
+      - profile: catholic-traditional-v1
+        disposition: preferred
+        basis_class: scripture
+        basis: The sequence runs from Jesus returning from the Jordan through temptation, his return to Galilee and his speaking at Nazareth. Luke dates this Sabbath only by its place in the narrative.
+        sources: [bible:douay-rheims:Luke.4.1, bible:douay-rheims:Luke.4.2, bible:douay-rheims:Luke.4.13, bible:douay-rheims:Luke.4.14, bible:douay-rheims:Luke.4.16, bible:douay-rheims:Luke.4.18, bible:douay-rheims:Luke.4.21, bible:douay-rheims:Luke.4.29, bible:douay-rheims:Luke.4.30]
+        date:
+          precision: relative
+          relative: {of: life-of-christ.baptism, statement: "After the baptism and temptation in Luke"}
+          label: "After the baptism and temptation in Luke"
+
   - id: life-of-christ.john-begins-preaching
     title: John preaches repentance at the Jordan
     dates:
@@ -653,6 +679,65 @@ events:
           precision: year
           from: {year: 29, era: ad}
           label: "A.U.C. 782 = A.D. 29"
+  - id: life-of-christ.embassy-of-the-jews-to-john-the-baptist
+    title: The Jews send priests and Levites from Jerusalem to ask John the Baptist who he is
+    orientation_title: "John answers the envoys from Jerusalem"
+    note: >-
+      Added 2026-12-03 by the Claude research stage (iteration 0) of the
+      Third Sunday of Advent (1962), whose Gospel is John 1:19-28. The subject
+      is the questioning as the evangelist narrates it, from the sending of
+      the priests and Levites to the naming of the place. It is not the
+      Baptism, which this Gospel does not narrate, and not the embassy John
+      himself later sends from prison. John 1:23 quotes Isaias 40:3; no
+      prophetic-referent binding is made.
+    dates:
+      - profile: catholic-traditional-v1
+        disposition: preferred
+        basis_class: derived
+        orientation_qualification: "Maas's chronology"
+        basis: >-
+          A. J. Maas, "Jesus Christ", Catholic Encyclopedia VIII (1910), heads
+          the First Journey of the public life "December, A.U.C. 778 - Spring,
+          779". Within it, after the Baptism and the forty days' fast, he
+          writes that Jesus "dwells in the neighbourhood of the Baptist's
+          ministry, and receives the latter's second and third testimony; here
+          too He wins His first disciples, with whom He journeys to the
+          wedding feast at Cana". He does not name the priests and Levites.
+          The episode falls inside the journey by St John's own order: "The
+          next day" (1:29) John points Jesus out, and the next day again
+          (1:35) the first disciples follow Him. The same article equates
+          A.U.C. 782 with A.D. 29; applying that source-internal reckoning
+          gives A.D. 25-26 for the encompassing journey.
+        sources:
+          - bible:douay-rheims:John.1.19
+          - bible:douay-rheims:John.1.28
+          - bible:douay-rheims:John.1.29
+          - bible:douay-rheims:John.1.35
+          - artifact.catholic-encyclopedia.volume-8.new-york-1910.newadvent-08377a-f81e2c23-article-text
+        note: >-
+          The questioning falls within this journey; it did not last for the
+          interval. The A.D. endpoints are a project derivation, not a printed
+          A.D. date or a consensus chronology, and they follow the article's
+          reckoning of the public life rather than any date held on the
+          Baptism. The source's own month and season stay in the label and are
+          not converted into days.
+        date:
+          precision: interval
+          from: {year: 25, era: ad}
+          to: {year: 26, era: ad}
+          label: >-
+            derived A.D. 25-26 from December, A.U.C. 778 - Spring, 779
+          derivation:
+            rule: >-
+              Use Maas's express equivalence A.U.C. 782 = A.D. 29 as the
+              source-internal epoch and subtract 753 from each A.U.C. year;
+              retain the encompassing journey's stated bounds without
+              inventing a more precise date for the questioning.
+            inputs: [chronology.maas-auc-782-ad-29-calibration]
+            note: >-
+              The named input has exactly one claim, the source's era
+              equivalence; it neither chooses a disputed Crucifixion date nor
+              inherits the dates held on that historical event.
   - id: life-of-christ.healing-of-the-rulers-son-at-cana
     title: The healing of the ruler's son at Cana
     dates:

@@ -1,0 +1,95 @@
+{
+  "artifact_path": "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/research/source-dispositions.toml",
+  "disposition": "PASS",
+  "finding_dispositions": [
+    {
+      "id": "GATE-SOURCE-PROJECTION-CURRENT",
+      "note": "Iteration 0 wrote the projection to its own scratch with --out. This iteration ran `tools/tpt source-reader structure --strict` with no --out, so it wrote to the default working destination .scratch/browser-data-work/structure/sources (20242 files: 11116 works, 14594 editions, 11867 artifacts, 12906 passages, 5560 readable). The gate command `tools/tpt source-reader structure --strict --check` then reported it current, and still did after make check-sources. The restricted Ordo records project as identity only (readable=false, withheld=rights).",
+      "outcome": "repaired"
+    }
+  ],
+  "iteration": 1,
+  "notes": {
+    "admitted_passage_ids": [
+      "passage.ambrose.expositio-evangelii-secundum-lucam.latin-migne-corpus-corporum-web-2026-09-05.luke-1-26-27",
+      "passage.ambrose.expositio-evangelii-secundum-lucam.latin-migne-corpus-corporum-web-2026-09-05.luke-1-28-29",
+      "passage.augustine.enarrationes-in-psalmos.1888-english-npnf-anonymous-first-thirty.29.1-2",
+      "passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-86.1-2",
+      "passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-86.5",
+      "passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-86.6"
+    ],
+    "checks": [
+      "python3 scripts/_proper_study.py source-dispositions --mode source --provider claude --document liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception: pass",
+      "python3 scripts/_proper_study.py binding-digests: 39 bindings; the dispositions handoff accepts every binding_sha256 pin",
+      "python3 scripts/_proper_study.py check --phase research --require-source-dispositions --mode source --date 2026-12-08 (research-records gate): pass",
+      "tools/source-library validate: valid (artifact=11867 corpus=5 edition=14594 passage=12906 segment=10871 work=11116 bindings=8107)",
+      "python3 scripts/_catena.py check: catena valid, fragments=2185",
+      "sha256sum of tracked payloads: Ambrose luke-1-26-29 text.txt 605a4c17 (7595 B), Bernard Eales CCEL source.txt 848c778f (627211 B), parent Ambrose liber-02.wiki 4084596e (85289 B): all match their records",
+      "Ambrose checked transcription vs parent lines 20, 22, 25, 26, 28: token diff shows only the declared removals (column markers 1282-1285, section labels 2-9, the stray full stops before sections 4, 5, 8, 9; the line-20 lemma and the label 1 are outside the compared span)",
+      "tools/tpt source-reader structure --strict: wrote .scratch/browser-data-work/structure/sources (20242 files)",
+      "tools/tpt source-reader structure --strict --check: current (20242 files), run twice, the second time after make check-sources",
+      "make -k check-sources: every target passes except check-publication-inventories, because this leaf is not yet in src/sources/inventories/claude-publications-v1.toml. That shared inventory belongs to publication installation, and iteration 0 got the same result."
+    ],
+    "deferred_keys_and_missing_criteria": {
+      "athanasius-contra-arianos-2-44-45": "passage-record, page-image-collation; Prov 8:22",
+      "athanasius-contra-arianos-2-74-76": "passage-record, page-image-collation; Prov 8:23",
+      "bede-in-lucam-1-26-27": "passage-record, source-attribution; Luke 1:26-27",
+      "bede-in-lucam-1-28-29": "passage-record, source-attribution; Luke 1:28-29",
+      "bernard-super-missus-est-2": "passage-record, page-image-collation, natural-excerpt-boundary, author-standing; Luke 1:26-27",
+      "bernard-super-missus-est-3": "passage-record, page-image-collation, natural-excerpt-boundary, author-standing; Luke 1:28",
+      "gueranger-liturgical-year-8-december": "passage-record, page-image-collation, natural-excerpt-boundary; Is 61:10, Prov 8:22-35, Jdt 13:23, Jdt 15:10, Cant 4:7, Luke 1:26-28, Ps 86:3",
+      "honorius-expositio-in-cantica-4-7": "passage-record, page-image-collation; Cant 4:7",
+      "honorius-sigillum-cant-4-7": "passage-record, page-image-collation, natural-excerpt-boundary; Cant 4:7-8",
+      "jerome-in-isaiam-17-61-10": "passage-record, page-image-collation; Is 61:10"
+    },
+    "files_changed_this_iteration": "None tracked. The only output is the untracked working projection at .scratch/browser-data-work (outside Git by contract). No source record, binding, disposition, scope, inventory, tool, registry or calendar file was edited.",
+    "paths_to_commit": [
+      "No new paths this iteration. Iteration 0's list stands unchanged:",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/research/source-bindings.toml",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/research/source-dispositions.toml",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/research/scope.md",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/research/review-dependencies.toml",
+      "src/sources/commentary/fragment-loci.yaml",
+      "src/sources/works/ambrose/expositio-evangelii-secundum-lucam/editions/2026-09-05-latin-migne-corpus-corporum-web/artifacts/luke-1-26-29-checked-605a4c17/",
+      "src/sources/works/ambrose/expositio-evangelii-secundum-lucam/editions/2026-09-05-latin-migne-corpus-corporum-web/passages/",
+      "src/sources/works/augustine/enarrationes-in-psalmos/editions/1888-english-npnf-anonymous-first-thirty/segments/psalm-30.toml",
+      "src/sources/works/augustine/enarrationes-in-psalmos/editions/1888-english-npnf-anonymous-first-thirty/passages/29.1-2.toml",
+      "src/sources/works/augustine/enarrationes-in-psalmos/editions/1888-oxford-coxe/segments/psalm-lxxxvii.toml",
+      "src/sources/works/augustine/enarrationes-in-psalmos/editions/1888-oxford-coxe/passages/psalm-86.1-2.toml",
+      "src/sources/works/augustine/enarrationes-in-psalmos/editions/1888-oxford-coxe/passages/psalm-86.5.toml",
+      "src/sources/works/augustine/enarrationes-in-psalmos/editions/1888-oxford-coxe/passages/psalm-86.6.toml",
+      "src/sources/works/bernard-of-clairvaux/letters/work.toml",
+      "src/sources/works/bernard-of-clairvaux/letters/editions/eales-london-1904/edition.toml",
+      "src/sources/works/bernard-of-clairvaux/letters/editions/eales-london-1904/artifacts/ccel-text-848c778f/",
+      "src/sources/works/icrsp-france/ordo/editions/2026-11-30-web/",
+      "src/sources/works/fssp-france/ordo-du-mois/editions/2026-11-30-web/",
+      "src/sources/works/fsspx/ordo/editions/2026-11-30-web/"
+    ],
+    "registered_source_ids": [
+      "artifact.bernard-of-clairvaux.letters.eales-london-1904.ccel-text-848c778f",
+      "edition.icrsp-france.ordo.2026-11-30-web",
+      "artifact.icrsp-france.ordo.2026-11-30-web.html-64b2e937",
+      "passage.icrsp-france.ordo.2026-11-30-web.2026-12-08",
+      "edition.fssp-france.ordo-du-mois.2026-11-30-web",
+      "artifact.fssp-france.ordo-du-mois.2026-11-30-web.html-b479ed13",
+      "passage.fssp-france.ordo-du-mois.2026-11-30-web.2026-12-08",
+      "edition.fsspx.ordo.2026-11-30-web",
+      "artifact.fsspx.ordo.2026-11-30-web.texts-json-87194c68",
+      "passage.fsspx.ordo.2026-11-30-web.2026-12-08-texts",
+      "artifact.ambrose.expositio-evangelii-secundum-lucam.latin-migne-corpus-corporum-web-2026-09-05.luke-1-26-29-checked-605a4c17",
+      "segment.augustine.enarrationes-in-psalmos.1888-english-npnf-anonymous-first-thirty.psalm-30",
+      "segment.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-lxxxvii"
+    ],
+    "rejected": [],
+    "scratch_logs": ".scratch/workers/source-registration-1/ (dispositions.log, binding-digests.txt, validate.log, catena.log, structure.log, structure-check.log, research-records.log, check-sources.log, ambrose_check.py)",
+    "shared_defects_for_owners": [
+      "author-standing-v1.toml lacks Bernard, Pius IX, Anselm, Scotus, Alphonsus (blocks Bernard admission)",
+      "roman-1962-proper-latin-provenance-v1.toml lacks the six scriptural rows",
+      "roman-1962-proper-translations-v1.toml lacks the Lasance rows",
+      "calendars/roman-1962/propers.yaml carries Isa 61:10 entire; chronology gives the Communion no Scripture and the Annunciation no event row; calendar rubrics omit the p. 425 pointer (scope.md section 12)",
+      "claude-publications-v1.toml needs this leaf at publication time (sole check-sources failure)"
+    ]
+  },
+  "stage": "source-registration",
+  "summary": "Generated the strict source-reader working projection at the default working destination (.scratch/browser-data-work/structure/sources, 20242 files) with `tools/tpt source-reader structure --strict`, and `--strict --check` now reports it current against the registered records. Iteration 0's registrations, admissions and dispositions were rechecked and are unchanged: the handoff, research-records gate, source-library and Catena validators pass, the tracked payloads rehash to their recorded digests, and the Ambrose checked transcription was compared token by token with its parent wikitext, differing only by the removals its transformation declares."
+}

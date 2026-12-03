@@ -287,6 +287,14 @@ class WebEditionTreeTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "must not declare a basis"):
             self.audit("articles/faith/overdeclared")
 
+        # guidance/web-editions.md "Eligibility" states both halves of this rule.
+        self.write_leaf(
+            "articles/faith/overexplained",
+            declaration=record("articles/faith/overexplained", rationale='"Nothing blocks it."'),
+        )
+        with self.assertRaisesRegex(ValueError, "must not declare a rationale"):
+            self.audit("articles/faith/overexplained")
+
     def test_rejects_malformed_schema_type_document_and_date(self) -> None:
         cases = {
             "schema": ({"schema": "2"}, "must declare schema = 1"),

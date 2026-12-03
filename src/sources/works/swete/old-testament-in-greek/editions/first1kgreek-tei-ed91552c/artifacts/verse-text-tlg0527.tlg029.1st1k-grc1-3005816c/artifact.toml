@@ -1,0 +1,20 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.swete.old-testament-in-greek.first1kgreek-tei-ed91552c.verse-text-tlg0527.tlg029.1st1k-grc1-3005816c"
+edition_id = "edition.swete.old-testament-in-greek.first1kgreek-tei-ed91552c"
+artifact_type = "normalized-text"
+media_type = "text/tab-separated-values; charset=utf-8"
+rights_status = "licensed"
+rights_jurisdiction = "International"
+license = "CC-BY-SA-4.0"
+rights_basis = "Henry Barclay Swete (editor), Cambridge University Press, vol. 2 (1896). Digital Divide Data corrected and encoded the text for the First Thousand Years of Greek project. The individual TEI names Harvard College Library as digital publisher and expressly licenses redistribution under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Retain the edition header for contributors and bibliographic credits. Triptych’s adaptation is distributed under the same licence."
+derived_from = "artifact.swete.old-testament-in-greek.first1kgreek-tei-ed91552c.tei-tlg0527.tlg029.1st1k-grc1-d8889670"
+transformation = "Visit the TEI edition div in document order. Preserve each chapter and verse n value verbatim, including strings and suffixes. Emit a stable 1-based ordinal, chapter, verse and text with a TSV header and LF endings. A blank address field has no corresponding printed TEI division. Keep text-bearing unnumbered headings and body blocks in order. Exclude editorial marginalia, footnotes and page/line milestone labels; the source XML retains all. Space adjacent verse-internal block elements and ordinary line breaks, collapse Unicode whitespace, retain textual deletions and printed editorial signs, and render an encoded gap as […]. Nested verse divs are emitted separately. Retain the digital word forms and their Unicode normalization. The last five verses of Enoch follow their own explicit Cap. incert. rubric."
+indexable = true
+notes = "Complete body in document order, including textual headings, prologues and other unnumbered blocks. Explicitly empty TEI verse markers retain their addresses with an empty text field. Use the local ordinal to distinguish multiple unnumbered blocks. No cross-edition verse assignments were made."
+storage = "tracked"
+retrieved = "2026-12-01"
+sha256 = "3005816c0fcc8363e600532c6f0ed255237690e65a228c879ce896ce46bc3e89"
+byte_size = 150938
+path = "src/sources/works/swete/old-testament-in-greek/editions/first1kgreek-tei-ed91552c/artifacts/verse-text-tlg0527.tlg029.1st1k-grc1-3005816c/tlg0527.tlg029.1st1K-grc1.tsv"
+encoding = "utf-8"

@@ -7,6 +7,7 @@ The 1962 Missal and Breviary are the books studied here. The Mass is also known 
 [Core and reference works](#core-and-reference-works) ·
 [Seasonal handbooks](#seasonal-handbooks) ·
 [Altar server guides](#altar-server-guides) ·
+[Sanctuary pictorial dictionaries](#sanctuary-pictorial-dictionaries) ·
 [Sunday propers calendar](#sunday-propers-calendar) ·
 [Other Masses](#other-masses)
 
@@ -24,8 +25,8 @@ The 1962 Missal and Breviary are the books studied here. The Mass is also known 
 
 | Season and opening | ChatGPT | Claude | Gemini | Focus |
 | --- | --- | --- | --- | --- |
-| **Advent**<br>First Vespers of the First Sunday of Advent | [Advent: Keeping Watch for Christ](../web/gpt/liturgy/roman-rite/1962/seasons/advent.html) | [Advent: A Primer for the Season of the Lord's Coming](../web/claude/liturgy/roman-rite/1962/seasons/advent.html) | [Keeping Advent: A Companion to the 1962 Roman Rite](../web/gemini/liturgy/roman-rite/1962/seasons/advent.html) · [PDF](../pdf/gemini/liturgy/roman-rite/1962/seasons/advent.pdf) | Mass, the Hours and daily prayer through Christmas Eve. |
-| **Christmas**<br>First Vespers of the Nativity | Planned | Planned | [Keeping Christmas: A Companion to the 1962 Roman Rite](../web/gemini/liturgy/roman-rite/1962/seasons/christmas.html) · [PDF](../pdf/gemini/liturgy/roman-rite/1962/seasons/christmas.pdf) | The three Christmas Masses and the saints of the octave. |
+| **Advent**<br>First Vespers of the First Sunday of Advent | [Advent: Keeping Watch for Christ](../web/gpt/liturgy/roman-rite/1962/seasons/advent.html) | [Advent: A Primer for the Season of the Lord's Coming](../web/claude/liturgy/roman-rite/1962/seasons/advent.html) | [Keeping Advent: A Companion to the 1962 Roman Rite](../web/gemini/liturgy/roman-rite/1962/seasons/advent.html) | Mass, the Hours and daily prayer through Christmas Eve. |
+| **Christmas**<br>First Vespers of the Nativity | Planned | Planned | [Keeping Christmas: A Companion to the 1962 Roman Rite](../web/gemini/liturgy/roman-rite/1962/seasons/christmas.html) | The three Christmas Masses and the saints of the octave. |
 | **Epiphany**<br>First Vespers of Epiphany | Planned | Planned | Planned | The Magi, Christ’s baptism and the wedding at Cana. |
 | **Time after Epiphany**<br>January 14 | Planned | Planned | Planned | The Sunday Gospels before Septuagesima. |
 | **Septuagesima**<br>First Vespers of Septuagesima Sunday | Planned | Planned | Planned | Three Sundays of preparation for Lent. |
@@ -36,30 +37,28 @@ The 1962 Missal and Breviary are the books studied here. The Mass is also known 
 | **Octave of Pentecost**<br>Mass of the Vigil of Pentecost | Planned | Planned | Planned | The gift of the Holy Spirit and the Ember Days. |
 | **Time after Pentecost**<br>First Vespers of Trinity Sunday | Planned | Planned | Planned | The Sunday Gospels and the Sundays resumed from after Epiphany. |
 
-[General Rubrics, nos. 71–77](https://archive.org/download/sim_acta-apostolicae-sedis_1960-08-15_52_10/sim_acta-apostolicae-sedis_1960-08-15_52_10.pdf#page=19)
+Season boundaries follow the [General Rubrics, nos. 71–77](https://archive.org/download/sim_acta-apostolicae-sedis_1960-08-15_52_10/sim_acta-apostolicae-sedis_1960-08-15_52_10.pdf#page=19).
 
-<a id="altar-server-guides"></a>
 ## Altar Server Guides
 
-| Form | ChatGPT | Claude | Best for |
-| --- | --- | --- | --- |
-| **Low Mass Child Booklet** | [Booklet](../pdf/gpt/liturgy/roman-rite/1962/reference/altar-server-guides/01-low-mass.pdf) · [Trainer manual](../pdf/gpt/liturgy/roman-rite/1962/reference/altar-server-guides/01-low-mass-trainer-manual.pdf) · [Flash cards](../pdf/gpt/liturgy/roman-rite/1962/reference/altar-server-guides/01-low-mass-flash-cards.pdf) | — | Ages 8–10; a two-server route, trainer notes, and response cards. |
-| **Serving Missa Cantata** | [Booklet](../pdf/gpt/liturgy/roman-rite/1962/reference/altar-server-guides/02-missa-cantata.pdf) · [Cue cards](../pdf/gpt/liturgy/roman-rite/1962/reference/altar-server-guides/02-missa-cantata-cue-cards.pdf) | — | Ages 8–14; role practice and a trainer chronology. |
-| **Serving Solemn Mass** | [Booklet](../pdf/gpt/liturgy/roman-rite/1962/reference/altar-server-guides/03-solemn-mass.pdf) · [Cue cards](../pdf/gpt/liturgy/roman-rite/1962/reference/altar-server-guides/03-solemn-mass-cue-cards.pdf) | — | Ages 8–14; role practice and a trainer chronology. |
+| Form | ChatGPT | Claude | Gemini | Best for |
+| --- | --- | --- | --- | --- |
+| **Low Mass Child Booklet** | [Booklet](../pdf/gpt/liturgy/roman-rite/1962/reference/altar-server-guides/01-low-mass.pdf) · [Trainer manual](../pdf/gpt/liturgy/roman-rite/1962/reference/altar-server-guides/01-low-mass-trainer-manual.pdf) · [Flash cards](../pdf/gpt/liturgy/roman-rite/1962/reference/altar-server-guides/01-low-mass-flash-cards.pdf) | — | — | Ages 8–10; a two-server route, trainer notes, and response cards. |
+| **Serving Missa Cantata** | [Booklet](../pdf/gpt/liturgy/roman-rite/1962/reference/altar-server-guides/02-missa-cantata.pdf) · [Cue cards](../pdf/gpt/liturgy/roman-rite/1962/reference/altar-server-guides/02-missa-cantata-cue-cards.pdf) | — | — | Ages 8–14; role practice and a trainer chronology. |
+| **Serving Solemn Mass** | [Booklet](../pdf/gpt/liturgy/roman-rite/1962/reference/altar-server-guides/03-solemn-mass.pdf) · [Cue cards](../pdf/gpt/liturgy/roman-rite/1962/reference/altar-server-guides/03-solemn-mass-cue-cards.pdf) | — | — | Ages 8–14; role practice and a trainer chronology. |
 
-<a id="sanctuary-pictorial-dictionaries"></a>
 ## Sanctuary Pictorial Dictionaries
 
 [Browse pictures and definitions](sanctuary-picture-dictionary.html)
 
-| Edition | PDF | Focus |
-| --- | --- | --- |
-| **Comprehensive dictionary** | [PDF](../pdf/gpt/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/comprehensive.pdf) | Shared inventory and historical boundary. |
-| **Altar server** | [PDF](../pdf/gpt/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/altar-server.pdf) | Recognition, proximity, and handling. |
-| **Sacristan** | [PDF](../pdf/gpt/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/sacristan.pdf) | Preparation, placement, and storage. |
-| **MC and trainer** | [PDF](../pdf/gpt/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/mc-trainer.pdf) | Roles, handoffs, and ceremonial relationships. |
-| **General reader** | [PDF](../pdf/gpt/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/general-reader.pdf) | Identity, symbolism, status, and period. |
-| **Pontifical ceremonies** | [PDF](../pdf/gpt/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/pontifical-ceremonies.pdf) | Vesture, insignia, furnishings, and ministers. |
+| Edition | ChatGPT | Claude | Gemini | Focus |
+| --- | --- | --- | --- | --- |
+| **Comprehensive dictionary** | [PDF](../pdf/gpt/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/comprehensive.pdf) | — | — | Shared inventory and historical boundary. |
+| **Altar server** | [PDF](../pdf/gpt/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/altar-server.pdf) | — | — | Recognition, proximity, and handling. |
+| **Sacristan** | [PDF](../pdf/gpt/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/sacristan.pdf) | — | — | Preparation, placement, and storage. |
+| **MC and trainer** | [PDF](../pdf/gpt/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/mc-trainer.pdf) | — | — | Roles, handoffs, and ceremonial relationships. |
+| **General reader** | [PDF](../pdf/gpt/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/general-reader.pdf) | — | — | Identity, symbolism, status, and period. |
+| **Pontifical ceremonies** | [PDF](../pdf/gpt/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/pontifical-ceremonies.pdf) | — | — | Vesture, insignia, furnishings, and ministers. |
 
 ## Sunday Propers Calendar
 
@@ -74,6 +73,7 @@ Pentecost. The winter guide is planned. [1962 Missal, RGMR 298](https://www.cler
 <!-- triptych-publication-id: claude:liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent -->
 <!-- triptych-publication-id: gemini:liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent -->
 <!-- triptych-publication-id: liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent -->
+<!-- triptych-publication-id: claude:liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent -->
 <!-- triptych-publication-id: gemini:liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent -->
 <!-- triptych-publication-id: liturgy/roman-rite/1962/propers/temporal/39-trinity-sunday -->
 <!-- triptych-publication-id: liturgy/roman-rite/1962/propers/temporal/41-second-after-pentecost -->
@@ -113,6 +113,7 @@ Pentecost. The winter guide is planned. [1962 Missal, RGMR 298](https://www.cler
 <!-- triptych-publication-id: claude:liturgy/roman-rite/1962/propers/temporal/f01-christ-the-king -->
 <!-- triptych-publication-id: liturgy/roman-rite/1962/propers/temporal/f02-all-saints -->
 <!-- triptych-publication-id: claude:liturgy/roman-rite/1962/propers/temporal/f02-all-saints -->
+<!-- triptych-publication-id: claude:liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception -->
 <!-- triptych-publication-id: gemini:liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception -->
 <!-- triptych-publication-id: liturgy/roman-rite/1962/propers/temporal/66-resumed-fifth-after-epiphany -->
 <!-- triptych-publication-id: claude:liturgy/roman-rite/1962/propers/temporal/66-resumed-fifth-after-epiphany -->
@@ -121,13 +122,13 @@ Pentecost. The winter guide is planned. [1962 Missal, RGMR 298](https://www.cler
 <!-- triptych-publication-id: liturgy/roman-rite/1962/propers/temporal/68-twenty-fourth-and-last-after-pentecost -->
 <!-- triptych-publication-id: claude:liturgy/roman-rite/1962/propers/temporal/68-twenty-fourth-after-pentecost -->
 
-*Advent handbook* · [ChatGPT](../web/gpt/liturgy/roman-rite/1962/seasons/advent.html) · [Claude](../web/claude/liturgy/roman-rite/1962/seasons/advent.html) · [Gemini](../web/gemini/liturgy/roman-rite/1962/seasons/advent.html) <!-- triptych-publication-reference: liturgy/roman-rite/1962/seasons/advent --> <!-- triptych-publication-reference: claude:liturgy/roman-rite/1962/seasons/advent --> <!-- triptych-publication-reference: gemini:liturgy/roman-rite/1962/seasons/advent -->
+*Advent handbook* · [ChatGPT](../web/gpt/liturgy/roman-rite/1962/seasons/advent.html) · [Claude](../web/claude/liturgy/roman-rite/1962/seasons/advent.html) · [Gemini](../web/gemini/liturgy/roman-rite/1962/seasons/advent.html)<br>*Christmas handbook* · [Gemini](../web/gemini/liturgy/roman-rite/1962/seasons/christmas.html) <!-- triptych-publication-reference: liturgy/roman-rite/1962/seasons/advent --> <!-- triptych-publication-reference: claude:liturgy/roman-rite/1962/seasons/advent --> <!-- triptych-publication-reference: gemini:liturgy/roman-rite/1962/seasons/advent --> <!-- triptych-publication-reference: gemini:liturgy/roman-rite/1962/seasons/christmas -->
 
 | ID | Sunday | ChatGPT | Claude | Gemini |
 | ---: | --- | --- | --- | --- |
 | 01 | **First Sunday of Advent** | [Full Study Guide](../web/gpt/liturgy/roman-rite/1962/propers/temporal/01-first-sunday-of-advent.html) · [Synthesis](../web/gpt/liturgy/roman-rite/1962/propers/temporal/01-first-sunday-of-advent-synthesis.html) · [Homily](../web/gpt/liturgy/roman-rite/1962/propers/temporal/01-first-sunday-of-advent-homily.html) | [Full Study Guide](../web/claude/liturgy/roman-rite/1962/propers/temporal/01-first-sunday-of-advent.html) · [Synthesis](../web/claude/liturgy/roman-rite/1962/propers/temporal/01-first-sunday-of-advent-synthesis.html) · [Homily](../web/claude/liturgy/roman-rite/1962/propers/temporal/01-first-sunday-of-advent-homily.html) | [Full Study Guide](../web/gemini/liturgy/roman-rite/1962/propers/temporal/01-first-sunday-of-advent.html) · [Synthesis](../web/gemini/liturgy/roman-rite/1962/propers/temporal/01-first-sunday-of-advent-synthesis.html) · [Homily](../web/gemini/liturgy/roman-rite/1962/propers/temporal/01-first-sunday-of-advent-homily.html) |
 | 02 | **Second Sunday of Advent** | [Full Study Guide](../web/gpt/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent.html) · [Synthesis](../web/gpt/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent-synthesis.html) · [Homily](../web/gpt/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent-homily.html) | [Full Study Guide](../web/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent.html) · [Synthesis](../web/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent-synthesis.html) · [Homily](../web/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent-homily.html) | [Full Study Guide](../web/gemini/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent.html) · [Synthesis](../web/gemini/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent-synthesis.html) · [Homily](../web/gemini/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent-homily.html) |
-| 03 | **Third Sunday of Advent** | [Full Study Guide](../web/gpt/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent.html) · [Synthesis](../web/gpt/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent-synthesis.html) · [Homily](../web/gpt/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent-homily.html) | Planned | [Full Study Guide](../web/gemini/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent.html) · [Synthesis](../web/gemini/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent-synthesis.html) · [Homily](../web/gemini/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent-homily.html) |
+| 03 | **Third Sunday of Advent** | [Full Study Guide](../web/gpt/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent.html) · [Synthesis](../web/gpt/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent-synthesis.html) · [Homily](../web/gpt/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent-homily.html) | [Full Study Guide](../web/claude/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent.html) · [Synthesis](../web/claude/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent-synthesis.html) · [Homily](../web/claude/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent-homily.html) | [Full Study Guide](../web/gemini/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent.html) · [Synthesis](../web/gemini/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent-synthesis.html) · [Homily](../web/gemini/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent-homily.html) |
 | 04 | **Fourth Sunday of Advent** | Planned | Planned | Planned |
 | 05 | **Vigil of the Nativity of the Lord (Dec 24)** | Planned | Planned | Planned |
 | 06 | **Nativity of the Lord (Dec 25)** | Planned | Planned | Planned |
@@ -221,10 +222,10 @@ for the Sundays of Advent.
 | ---: | --- | --- | --- | --- |
 | F01 | **Christ the King (Last Sunday of October)** | [Full Study Guide](../pdf/gpt/liturgy/roman-rite/1962/propers/temporal/f01-christ-the-king.pdf) · [Synthesis](../pdf/gpt/liturgy/roman-rite/1962/propers/temporal/f01-christ-the-king-synthesis.pdf) · [Homily](../pdf/gpt/liturgy/roman-rite/1962/propers/temporal/f01-christ-the-king-homily.pdf) · [Read](../web/gpt/liturgy/roman-rite/1962/propers/temporal/f01-christ-the-king.html) | [Full Study Guide](../pdf/claude/liturgy/roman-rite/1962/propers/temporal/f01-christ-the-king.pdf) · [Synthesis](../pdf/claude/liturgy/roman-rite/1962/propers/temporal/f01-christ-the-king-synthesis.pdf) · [Homily](../pdf/claude/liturgy/roman-rite/1962/propers/temporal/f01-christ-the-king-homily.pdf) · [Read](../web/claude/liturgy/roman-rite/1962/propers/temporal/f01-christ-the-king.html) | Planned |
 | F02 | **All Saints (November 1)** | [Full Study Guide](../pdf/gpt/liturgy/roman-rite/1962/propers/temporal/f02-all-saints.pdf) · [Synthesis](../pdf/gpt/liturgy/roman-rite/1962/propers/temporal/f02-all-saints-synthesis.pdf) · [Homily](../pdf/gpt/liturgy/roman-rite/1962/propers/temporal/f02-all-saints-homily.pdf) · [Read](../web/gpt/liturgy/roman-rite/1962/propers/temporal/f02-all-saints.html) | [Full Study Guide](../pdf/claude/liturgy/roman-rite/1962/propers/temporal/f02-all-saints.pdf) · [Synthesis](../pdf/claude/liturgy/roman-rite/1962/propers/temporal/f02-all-saints-synthesis.pdf) · [Homily](../pdf/claude/liturgy/roman-rite/1962/propers/temporal/f02-all-saints-homily.pdf) · [Read](../web/claude/liturgy/roman-rite/1962/propers/temporal/f02-all-saints.html) | Planned |
-| F03 | **Immaculate Conception (December 8)** | Planned | Planned | [Full Study Guide](../web/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception.html) · [Synthesis](../web/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception-synthesis.html) · [Homily](../web/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception-homily.html) |
+| F03 | **Immaculate Conception (December 8)** | Planned | [Full Study Guide](../web/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception.html) · [Synthesis](../web/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception-synthesis.html) · [Homily](../web/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception-homily.html) | [Full Study Guide](../web/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception.html) · [Synthesis](../web/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception-synthesis.html) · [Homily](../web/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception-homily.html) |
 
 ## Other Masses
 
-| ID | Guide | ChatGPT | Claude | Gemini |
+| ID | Celebration | ChatGPT | Claude | Gemini |
 | --- | --- | --- | --- | --- |
 | M01 | **The Nuptial Mass** | [Full Study Guide](../pdf/gpt/liturgy/roman-rite/1962/propers/ritual/m01-nuptial-mass.pdf) | — | — |
