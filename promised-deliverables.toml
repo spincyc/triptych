@@ -1,6 +1,22 @@
 schema_version = 1
 
 [[deliverables]]
+id = "pentateuch-catena-2026-12-03"
+owner = "guidance/catena.md"
+promise = "Source, ingest and cross-reference applicable commentary for Genesis, Exodus, Leviticus, Numbers and Deuteronomy."
+state = "in_progress"
+
+  [[deliverables.requirements]]
+  id = "pentateuch-texts"
+  criterion = "Each of the five books gains commentary with complete, edition-identified units, explicit reuse terms and checked canonical verse links."
+  status = "open"
+
+  [[deliverables.requirements]]
+  id = "pentateuch-readers"
+  criterion = "The source validator, Catena accounting, regenerated book counts and reader projections agree on the new holdings."
+  status = "open"
+
+[[deliverables]]
 id = "gpt-pc-s03-b-2026-12-13"
 owner = "PROJECT-WORK.md"
 promise = "Produce the GPT U.S. Third Sunday of Advent Year B study, concise guide and homily for 13 December 2026 through proper-study and publish the accepted work to main."

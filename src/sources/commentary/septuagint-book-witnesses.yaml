@@ -11,6 +11,26 @@ schema: 1
 fragment_register: src/sources/commentary/fragment-loci.yaml
 harvest_register: src/sources/commentary/book-commentary-audit.yaml
 witnesses:
+  augustine-zycha-heptateuch:
+    work_id: work.augustine.quaestiones-in-heptateuchum
+    author: Augustine of Hippo
+    title: Quaestiones in Heptateuchum
+    edition: Joseph Zycha, ed., CSEL 28.2 (1895). Leipzig TEI (2014) and the Harvard copy of the print edition.
+    language: la
+    url: https://archive.org/details/corpusscriptoru31wissgoog
+    rights: The print is public domain in the United States. The Leipzig digital edition and its adaptations carry CC BY-SA 4.0.
+    tradition: Questions on difficult readings of the Heptateuch, often comparing Latin and Greek wording.
+  challoner-old-testament-notes:
+    work_id: work.richard-challoner.old-testament-annotations
+    edition_id: edition.richard-challoner.old-testament-annotations.gutenberg-1581
+    artifact_id: artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.gutenberg-text-7d10da78
+    author: Richard Challoner
+    title: Annotations to the Douay Old Testament
+    edition: The Challoner revision in Project Gutenberg eBook 1581, checked against the numbered notes of the American edition.
+    language: en
+    url: https://www.gutenberg.org/ebooks/1581
+    rights: Historical English annotations are public domain in the United States.
+    tradition: Explanatory notes keyed to individual verses in the English Catholic Bible.
   glossa-irht:
     author: Medieval Latin glossators
     title: Glossa ordinaria cum Biblia latina
@@ -176,6 +196,18 @@ witnesses:
 books:
   Gen:
     witnesses:
+    - id: augustine-zycha-heptateuch
+      edition_id: edition.augustine.quaestiones-in-heptateuchum.zycha-csel-28-2-leipzig-2014
+      artifact_id: artifact.augustine.quaestiones-in-heptateuchum.zycha-csel-28-2-leipzig-2014.book-1-questions-1-15-913d94f8
+      status: text-inspected
+      locator: Book I, question 1, CSEL 28.2, p. 4
+      url: https://archive.org/details/corpusscriptoru31wissgoog/page/4/mode/1up
+      evidence: Cain’s city and the unnamed sons and daughters of Adam.
+    - id: challoner-old-testament-notes
+      status: text-inspected
+      locator: Gen 1:6, verse annotation
+      url: https://drbo.org/chapter/01001.htm
+      evidence: The firmament and the position of the waters.
     - id: glossa-irht
       status: text-inspected
       locator: Capitulum 1, interlinear gloss 03_interl1
@@ -191,6 +223,18 @@ books:
     held_example: passage.alcuin-of-york.interrogationes-et-responsiones-in-genesim.latin-migne-pl-100.88
   Ex:
     witnesses:
+    - id: augustine-zycha-heptateuch
+      edition_id: edition.augustine.quaestiones-in-heptateuchum.zycha-csel-28-2-leipzig-2014
+      artifact_id: artifact.augustine.quaestiones-in-heptateuchum.zycha-csel-28-2-leipzig-2014.book-2-questions-1-17-0331b147
+      status: text-inspected
+      locator: Book II, question 1, CSEL 28.2, p. 92
+      url: https://archive.org/details/corpusscriptoru31wissgoog/page/92/mode/1up
+      evidence: Why God rewarded the midwives who saved the boys.
+    - id: challoner-old-testament-notes
+      status: text-inspected
+      locator: Ex 3:14, verse annotation
+      url: https://drbo.org/chapter/02003.htm
+      evidence: The divine name spoken to Moses at the bush.
     - id: glossa-irht
       status: text-inspected
       locator: Capitulum 1, interlinear gloss 04_interl2150
@@ -206,6 +250,18 @@ books:
     held_example: passage.irenaeus.adversus-haereses.roberts-rambaut-coxe-anf1-1887.4.14.3.checked
   Lev:
     witnesses:
+    - id: augustine-zycha-heptateuch
+      edition_id: edition.augustine.quaestiones-in-heptateuchum.zycha-csel-28-2-leipzig-2014
+      artifact_id: artifact.augustine.quaestiones-in-heptateuchum.zycha-csel-28-2-leipzig-2014.reviewed-leviticus-questions-fa4cea27
+      status: text-inspected
+      locator: Book III, question 4, CSEL 28.2, p. 237
+      url: https://archive.org/details/corpusscriptoru31wissgoog/page/237/mode/1up
+      evidence: The two birds brought for the offering and the order of sacrifice.
+    - id: challoner-old-testament-notes
+      status: text-inspected
+      locator: Lev 1:3, verse annotation
+      url: https://drbo.org/chapter/03001.htm
+      evidence: The meaning of a whole burnt offering.
     - id: glossa-irht
       status: text-inspected
       locator: Capitulum 1, marginal gloss 05_marg1832
@@ -218,8 +274,21 @@ books:
       url: https://toc.library.ethz.ch/objects/pdf/z01_978-0-8132-1498-6_01.pdf#page=4
       evidence: The volume’s contents separately identify the questions on Leviticus and give their
         opening page.
+    held_example: passage.augustine.quaestiones-in-heptateuchum.zycha-csel-28-2-leipzig-2014.3.4
   Num:
     witnesses:
+    - id: augustine-zycha-heptateuch
+      edition_id: edition.augustine.quaestiones-in-heptateuchum.zycha-csel-28-2-leipzig-2014
+      artifact_id: artifact.augustine.quaestiones-in-heptateuchum.zycha-csel-28-2-leipzig-2014.reviewed-numbers-questions-2cfe9f8b
+      status: text-inspected
+      locator: Book IV, question 3, CSEL 28.2, p. 315
+      url: https://archive.org/details/corpusscriptoru31wissgoog/page/315/mode/1up
+      evidence: Who counts as an outsider when the Levites take down or raise the tent.
+    - id: challoner-old-testament-notes
+      status: text-inspected
+      locator: Num 21:9, verse annotation
+      url: https://drbo.org/chapter/04021.htm
+      evidence: The bronze serpent read with Christ’s words in John 3.
     - id: glossa-irht
       status: text-inspected
       locator: Capitulum 1, interlinear gloss 06_interl6
@@ -232,8 +301,21 @@ books:
       url: https://toc.library.ethz.ch/objects/pdf/z01_978-0-8132-1498-6_01.pdf#page=4
       evidence: The volume’s contents separately identify the questions on Numbers and give their
         opening page.
+    held_example: passage.augustine.quaestiones-in-heptateuchum.zycha-csel-28-2-leipzig-2014.4.3
   Deut:
     witnesses:
+    - id: augustine-zycha-heptateuch
+      edition_id: edition.augustine.quaestiones-in-heptateuchum.zycha-csel-28-2-1895
+      artifact_id: artifact.augustine.quaestiones-in-heptateuchum.zycha-csel-28-2-1895.deuteronomy-questions-3fa9c200
+      status: text-inspected
+      locator: Book V, question 1, CSEL 28.2, p. 370
+      url: https://archive.org/details/corpusscriptoru31wissgoog/page/370/mode/1up
+      evidence: Moses’ encouragement to Israel and the Lord who fights for his people.
+    - id: challoner-old-testament-notes
+      status: text-inspected
+      locator: Deut 15:4, verse annotation
+      url: https://drbo.org/chapter/05015.htm
+      evidence: How the command to relieve poverty relates to the continuing presence of the poor.
     - id: glossa-irht
       status: text-inspected
       locator: Capitulum 1, marginal gloss 07_marg770

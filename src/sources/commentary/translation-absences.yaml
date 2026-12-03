@@ -41,7 +41,7 @@
 #   not-surveyed          nobody has looked; this is data, not an estimate
 #   no-verified-translation  a bounded search found no eligible English counterpart
 schema: triptych-commentary-translation-absences/v1
-updated: 2026-12-01
+updated: 2026-12-03
 
 question: >-
   for each work the catena holds, is there a public-domain English translation
@@ -76,6 +76,25 @@ bound: >-
   Fathers, Giles's Bede and Dods's Augustine, read volume by volume.
 
 absences:
+- work_id: work.augustine.quaestiones-in-heptateuchum
+  language: en
+  finding: in-copyright
+  checked_on: '2026-12-03'
+  aliases_searched:
+  - Augustine, Questions on the Heptateuch
+  - Quaestionum in Heptateuchum libri septem
+  - Augustine, Questions on Genesis and Exodus
+  - Writings on the Old Testament I/14
+  reason: Joseph T. Lienhard and Sean Doyle translated all seven books for New City Press. The 2016 edition
+    carries the Augustinian Heritage Institute’s copyright. No permission to republish those English texts
+    or separate redistributable translation of these complete units was established.
+  evidence: The title, copyright and contents pages of Writings on the Old Testament I/14 (https://biblia.com/api/plugins/embeddedpreview?resourceName=LLS:AGSTNWRTGSOT01)
+    distinguish the two translators of the Questions from the credits for Expressions, identify the copyright
+    holder and list Books I–VII. O’Donnell’s earlier bibliography, II.16, lists no older English version
+    (https://faculty.georgetown.edu/jod/twayne/twaynebib.html). The Patristic Bible Commentary page on Genesis
+    has English text but records neither its translation source nor terms permitting reuse (https://historicalchristianfaith.github.io/Litteral-Patristic-Bible-Commentary/home/genesis/augustine-questions-on-genesis/).
+  overturned_by: A grant covering the 2016 translation or a separately verified redistributable English
+    witness to the same questions.
 - work_id: work.rabanus-maurus.expositio-in-librum-esther
   language: en
   finding: in-copyright

@@ -66219,3 +66219,38 @@ manifest_sha256 = "4a0988577dc152f902382f0f62b74f90bd262a2910e233e59704eb8a5d509
 status = "unresolved"
 basis = "Work description: 'The official issue prints the confirmed proper texts for Saints John XXIII and John Paul II.' Restricted 8-page PDF artifact notes inspection of the Roman Missal heading and Collect."
 unresolved = "Restricted conference periodical issue; its individual newsletter items and appended confirmed liturgical texts are not separately enumerated as constituent works."
+
+[[containers]]
+id = "work.english-college-of-douay.douay-rheims-bible"
+manifest_sha256 = "33a0a06dd333ec0a2105e8904a7383b02cfeddcd7c3149f102704a6b95fa0dbc"
+status = "partial"
+basis = "The Gutenberg 1581 edition of this work (artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.gutenberg-text-7d10da78) distinguishes the Douay-Rheims Scripture from the accompanying annotations. The annotations in the five books of Moses are separately registered under Richard Challoner."
+unresolved = "This entry identifies the Pentateuch annotations. Annotations elsewhere and the original-spelling appendix material are outside this review."
+
+[[containers.constituents]]
+author = "Richard Challoner"
+title = "Annotations to the Douay Old Testament"
+work_id = "work.richard-challoner.old-testament-annotations"
+locator = "The separate verse-note paragraphs between the Genesis and Josue book headings in eBook 1581; the five book segments list their physical lines."
+basis = "The numbered verses in the original delivery and the separately numbered notes of the American edition identify these as commentary. The holder’s edition record identifies the mixed-printing electronic witness."
+
+[[containers]]
+id = "artifact.augustine.quaestiones-in-heptateuchum.zycha-csel-28-2-1895.harvard-google-pdf-d03c5ca0"
+manifest_sha256 = "1640b2926fd0e42b329a4ffc2c4c2f6a72ded7bc34d1431d450f284b259cd5e8"
+status = "resolved"
+basis = "The 1895 work title page (https://archive.org/details/corpusscriptoru31wissgoog/page/n11/mode/1up) lists two works by Augustine, Quaestionum in Heptateuchum libri VII and Adnotationum in Iob liber unus. This registered remote facsimile contains both."
+
+[[containers.constituents]]
+author = "Augustine of Hippo"
+title = "Quaestiones in Heptateuchum"
+work_id = "work.augustine.quaestiones-in-heptateuchum"
+whole = true
+locator = "Printed pp. 3–506 (scan leaves n37–n540)."
+basis = "The main text opens under Quaestionum in Heptateuchum libri VII, Liber primus, Quaest. de Genesi (n37). Book VII ends with the final question on Judges, LVI, and its closing Amen on printed p. 506 (n540)."
+
+[[containers.constituents]]
+author = "Augustine of Hippo"
+title = "Adnotationes in Iob"
+whole = true
+locator = "Printed pp. 509–628 (scan leaves n543–n662)."
+basis = "The second work opens under Adnotationum in Iob liber unus on p. 509 (https://archive.org/details/corpusscriptoru31wissgoog/page/n543/mode/1up). Its closing Amen and the witnesses' explicit occur on p. 628 (https://archive.org/details/corpusscriptoru31wissgoog/page/n662/mode/1up). This is a facsimile locator for the work; no Job passage text has been registered from it."

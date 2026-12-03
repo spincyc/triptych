@@ -2,7 +2,7 @@
 
 The Greek edition contains 57 texts and the English edition contains 53 books. The cross-index identifies all 46 Catholic Old Testament books and records checked verse correspondences for 414 distinct Clementine verses. Greek texts include recensions and appendix works.
 
-The Catena holds **2,302 distinct fragments** across **33 of 73 biblical books**. A fragment counts once in each book its reviewed Scripture extents reach. Zero means that the Catena has yet to admit a fragment for that book. The witness links lead to inspected texts or edition records. Each witness’s locator, scope and rights appear in the [commentary register](../src/sources/commentary/septuagint-book-witnesses.yaml).
+The Catena holds **2,627 distinct fragments** across **39 of 73 biblical books**. A fragment counts once in each book its reviewed Scripture extents reach. Zero means that the Catena has yet to admit a fragment for that book. The witness links lead to inspected texts or edition records. Each witness’s locator, scope and rights appear in the [commentary register](../src/sources/commentary/septuagint-book-witnesses.yaml).
 
 [Old Testament](#old-testament) · [Swete Greek texts](#swete-greek-texts) · [New Testament](#new-testament) · [Lookup examples](bibles.md#find-a-septuagint-book-or-passage)
 
@@ -10,11 +10,11 @@ The Catena holds **2,302 distinct fragments** across **33 of 73 biblical books**
 
 | Book | Held Catena fragments | Swete Greek text | Commentary sources |
 | --- | ---: | --- | --- |
-| <a id="book-Gen"></a>Genesis (`Gen`) | 1,499 | [Genesis](#swete-1) | [Medieval Latin glossators](https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?id=liber&numLivre=03&chapitre=03_1#03_interl1), [Theodoret of Cyrus](https://toc.library.ethz.ch/objects/pdf/z01_978-0-8132-1498-6_01.pdf#page=2) |
-| <a id="book-Ex"></a>Exodus (`Ex`) | 1 | [Exodus](#swete-2), [Odes (constituent)](#swete-25) | [Medieval Latin glossators](https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?id=liber&numLivre=04&chapitre=04_1#04_interl2150), [Theodoret of Cyrus](https://toc.library.ethz.ch/objects/pdf/z01_978-0-8132-1498-6_01.pdf#page=2) |
-| <a id="book-Lev"></a>Leviticus (`Lev`) | 0 | [Leviticus](#swete-3) | [Medieval Latin glossators](https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?id=liber&numLivre=05&chapitre=05_1#05_marg1832), [Theodoret of Cyrus](https://toc.library.ethz.ch/objects/pdf/z01_978-0-8132-1498-6_01.pdf#page=4) |
-| <a id="book-Num"></a>Numbers (`Num`) | 0 | [Numbers](#swete-4) | [Medieval Latin glossators](https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?id=liber&numLivre=06&chapitre=06_1#06_interl6), [Theodoret of Cyrus](https://toc.library.ethz.ch/objects/pdf/z01_978-0-8132-1498-6_01.pdf#page=4) |
-| <a id="book-Deut"></a>Deuteronomy (`Deut`) | 1 | [Deuteronomy](#swete-5), [Odes (constituent)](#swete-25) | [Medieval Latin glossators](https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?id=liber&numLivre=07&chapitre=07_1#07_marg770), [Theodoret of Cyrus](https://toc.library.ethz.ch/objects/pdf/z01_978-0-8132-1498-6_01.pdf#page=4) |
+| <a id="book-Gen"></a>Genesis (`Gen`) | 1,606 | [Genesis](#swete-1) | [Augustine of Hippo](https://archive.org/details/corpusscriptoru31wissgoog/page/4/mode/1up), [Richard Challoner](https://drbo.org/chapter/01001.htm), [Medieval Latin glossators](https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?id=liber&numLivre=03&chapitre=03_1#03_interl1), [Theodoret of Cyrus](https://toc.library.ethz.ch/objects/pdf/z01_978-0-8132-1498-6_01.pdf#page=2) |
+| <a id="book-Ex"></a>Exodus (`Ex`) | 76 | [Exodus](#swete-2), [Odes (constituent)](#swete-25) | [Augustine of Hippo](https://archive.org/details/corpusscriptoru31wissgoog/page/92/mode/1up), [Richard Challoner](https://drbo.org/chapter/02003.htm), [Medieval Latin glossators](https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?id=liber&numLivre=04&chapitre=04_1#04_interl2150), [Theodoret of Cyrus](https://toc.library.ethz.ch/objects/pdf/z01_978-0-8132-1498-6_01.pdf#page=2) |
+| <a id="book-Lev"></a>Leviticus (`Lev`) | 42 | [Leviticus](#swete-3) | [Augustine of Hippo](https://archive.org/details/corpusscriptoru31wissgoog/page/237/mode/1up), [Richard Challoner](https://drbo.org/chapter/03001.htm), [Medieval Latin glossators](https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?id=liber&numLivre=05&chapitre=05_1#05_marg1832), [Theodoret of Cyrus](https://toc.library.ethz.ch/objects/pdf/z01_978-0-8132-1498-6_01.pdf#page=4) |
+| <a id="book-Num"></a>Numbers (`Num`) | 59 | [Numbers](#swete-4) | [Augustine of Hippo](https://archive.org/details/corpusscriptoru31wissgoog/page/315/mode/1up), [Richard Challoner](https://drbo.org/chapter/04021.htm), [Medieval Latin glossators](https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?id=liber&numLivre=06&chapitre=06_1#06_interl6), [Theodoret of Cyrus](https://toc.library.ethz.ch/objects/pdf/z01_978-0-8132-1498-6_01.pdf#page=4) |
+| <a id="book-Deut"></a>Deuteronomy (`Deut`) | 54 | [Deuteronomy](#swete-5), [Odes (constituent)](#swete-25) | [Augustine of Hippo](https://archive.org/details/corpusscriptoru31wissgoog/page/370/mode/1up), [Richard Challoner](https://drbo.org/chapter/05015.htm), [Medieval Latin glossators](https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?id=liber&numLivre=07&chapitre=07_1#07_marg770), [Theodoret of Cyrus](https://toc.library.ethz.ch/objects/pdf/z01_978-0-8132-1498-6_01.pdf#page=4) |
 | <a id="book-Jos"></a>Joshua (`Jos`) | 0 | [Joshua](#swete-6) | [Medieval Latin glossators](https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?id=liber&numLivre=08&chapitre=08_1#08_interl3), [Theodoret of Cyrus](https://toc.library.ethz.ch/objects/pdf/z01_978-0-8132-1498-6_01.pdf#page=4) |
 | <a id="book-Judg"></a>Judges (`Judg`) | 0 | [Judges](#swete-7) | [Medieval Latin glossators](https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?id=liber&numLivre=09&chapitre=09_1#09_marg172), [Theodoret of Cyrus](https://toc.library.ethz.ch/objects/pdf/z01_978-0-8132-1498-6_01.pdf#page=4) |
 | <a id="book-Ruth"></a>Ruth (`Ruth`) | 0 | [Ruth](#swete-8) | [Medieval Latin glossators](https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?id=liber&numLivre=10&chapitre=10_1#10_marg325), [Theodoret of Cyrus](https://toc.library.ethz.ch/objects/pdf/z01_978-0-8132-1498-6_01.pdf#page=4) |
@@ -30,7 +30,7 @@ The Catena holds **2,302 distinct fragments** across **33 of 73 biblical books**
 | <a id="book-Jdt"></a>Judith (`Jdt`) | 0 | [Judith](#swete-18) | [Medieval Latin glossators](https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?id=liber&numLivre=23&chapitre=23_1#23_marg439), [Rabanus Maurus (catalogue attribution)](https://manuscripta.se/ms/101126) |
 | <a id="book-Esth"></a>Esther (`Esth`) | 1 | [Esther](#swete-17) | [Medieval Latin glossators](https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?id=liber&numLivre=24&chapitre=24_1#24_marg506), [Rabanus Maurus](https://la.wikisource.org/wiki/Expositio_in_librum_Esther_(Rabanus_Maurus)), [Origen of Alexandria](https://www.newadvent.org/fathers/0414.htm) |
 | <a id="book-Job"></a>Job (`Job`) | 0 | [Job](#swete-29) | [Medieval Latin glossators](https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?id=liber&numLivre=25&chapitre=25_1#25_interl1862), [Origen of Alexandria](https://www.newadvent.org/fathers/0414.htm) |
-| <a id="book-Ps"></a>Psalms (`Ps`) | 166 | [Psalms](#swete-24) | [Medieval Latin glossators](https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?id=liber&numLivre=26&chapitre=26_2#26_interl82) |
+| <a id="book-Ps"></a>Psalms (`Ps`) | 168 | [Psalms](#swete-24) | [Medieval Latin glossators](https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?id=liber&numLivre=26&chapitre=26_2#26_interl82) |
 | <a id="book-Prov"></a>Proverbs (`Prov`) | 2 | [Proverbs](#swete-26) | [Medieval Latin glossators](https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?id=liber&numLivre=28&chapitre=28_1#28_marg9) |
 | <a id="book-Eccles"></a>Ecclesiastes (`Eccles`) | 0 | [Ecclesiastes](#swete-27) | [Medieval Latin glossators](https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?id=liber&numLivre=29&chapitre=29_2#29_interl1777) |
 | <a id="book-Cant"></a>Song of Songs (`Cant`) | 0 | [Song of Songs](#swete-28) | [Medieval Latin glossators](https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?id=liber&numLivre=30&chapitre=30_1#30_interl2524) |
@@ -42,7 +42,7 @@ The Catena holds **2,302 distinct fragments** across **33 of 73 biblical books**
 | <a id="book-Bar"></a>Baruch (`Bar`) | 0 | [Baruch](#swete-47), [Letter of Jeremiah](#swete-49) | [Irenaeus of Lyons](https://www.newadvent.org/fathers/0103535.htm), [Tertullian](https://www.newadvent.org/fathers/0318.htm) |
 | <a id="book-Ezech"></a>Ezekiel (`Ezech`) | 3 | [Ezekiel](#swete-50) | [Medieval Latin glossators](https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?id=liber&numLivre=37&chapitre=37_1#37_interl12138) |
 | <a id="book-Dan"></a>Daniel (`Dan`) | 1 | [Susanna (Old Greek)](#swete-51), [Susanna (Theodotion)](#swete-52), [Daniel (Old Greek)](#swete-53), [Daniel (Theodotion)](#swete-54), [Bel and the Dragon (Old Greek)](#swete-55), [Bel and the Dragon (Theodotion)](#swete-56), [Odes (constituent)](#swete-25) | [Medieval Latin glossators](https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?id=liber&numLivre=38&chapitre=38_1#38_interl16175), [Origen of Alexandria](https://www.newadvent.org/fathers/0414.htm) |
-| <a id="book-Os"></a>Hosea (`Os`) | 0 | [Hosea](#swete-33) | [Medieval Latin glossators](https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?id=liber&numLivre=40&chapitre=40_1#40_interl3547), [Cyril of Alexandria](https://github.com/OpenGreekAndLatin/First1KGreek/blob/ed91552c52530c8f5a3ddf2dd767e899372a804c/data/tlg4090/tlg001/tlg4090.tlg001.1st1K-grc1.xml#L107) |
+| <a id="book-Os"></a>Hosea (`Os`) | 1 | [Hosea](#swete-33) | [Medieval Latin glossators](https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?id=liber&numLivre=40&chapitre=40_1#40_interl3547), [Cyril of Alexandria](https://github.com/OpenGreekAndLatin/First1KGreek/blob/ed91552c52530c8f5a3ddf2dd767e899372a804c/data/tlg4090/tlg001/tlg4090.tlg001.1st1K-grc1.xml#L107) |
 | <a id="book-Joel"></a>Joel (`Joel`) | 1 | [Joel](#swete-36) | [Medieval Latin glossators](https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?id=liber&numLivre=41&chapitre=41_1#41_marg2535), [Cyril of Alexandria](https://github.com/OpenGreekAndLatin/First1KGreek/blob/ed91552c52530c8f5a3ddf2dd767e899372a804c/data/tlg4090/tlg001/tlg4090.tlg001.1st1K-grc1.xml#L10602) |
 | <a id="book-Amos"></a>Amos (`Amos`) | 0 | [Amos](#swete-34) | [Medieval Latin glossators](https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?id=liber&numLivre=42&chapitre=42_1#42_marg2664), [Cyril of Alexandria](https://github.com/OpenGreekAndLatin/First1KGreek/blob/ed91552c52530c8f5a3ddf2dd767e899372a804c/data/tlg4090/tlg001/tlg4090.tlg001.1st1K-grc1.xml#L13621) |
 | <a id="book-Abd"></a>Obadiah (`Abd`) | 1 | [Obadiah](#swete-37) | [Medieval Latin glossators](https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?id=liber&numLivre=43&chapitre=43_1#43_interl5262), [Cyril of Alexandria](https://github.com/OpenGreekAndLatin/First1KGreek/blob/ed91552c52530c8f5a3ddf2dd767e899372a804c/data/tlg4090/tlg001/tlg4090.tlg001.1st1K-grc1.xml#L20542) |
@@ -144,14 +144,14 @@ The locators identify the passage a witness cites or discusses.
 
 | Book | Held Catena fragments |
 | --- | ---: |
-| Matthew (`Matt`) | 320 |
+| Matthew (`Matt`) | 324 |
 | Mark (`Mark`) | 111 |
 | Luke (`Luke`) | 99 |
-| John (`John`) | 23 |
+| John (`John`) | 25 |
 | Acts (`Acts`) | 1 |
 | Romans (`Rom`) | 17 |
-| 1 Corinthians (`1Cor`) | 15 |
-| 2 Corinthians (`2Cor`) | 0 |
+| 1 Corinthians (`1Cor`) | 16 |
+| 2 Corinthians (`2Cor`) | 1 |
 | Galatians (`Gal`) | 5 |
 | Ephesians (`Eph`) | 0 |
 | Philippians (`Phil`) | 3 |
@@ -162,8 +162,8 @@ The locators identify the passage a witness cites or discusses.
 | 2 Timothy (`2Tim`) | 0 |
 | Titus (`Tit`) | 0 |
 | Philemon (`Philem`) | 0 |
-| Hebrews (`Heb`) | 0 |
-| James (`James`) | 0 |
+| Hebrews (`Heb`) | 1 |
+| James (`James`) | 1 |
 | 1 Peter (`1Pet`) | 5 |
 | 2 Peter (`2Pet`) | 2 |
 | 1 John (`1John`) | 0 |

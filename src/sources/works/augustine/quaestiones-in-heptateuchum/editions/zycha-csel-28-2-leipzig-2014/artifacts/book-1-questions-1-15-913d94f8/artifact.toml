@@ -1,0 +1,21 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.augustine.quaestiones-in-heptateuchum.zycha-csel-28-2-leipzig-2014.book-1-questions-1-15-913d94f8"
+edition_id = "edition.augustine.quaestiones-in-heptateuchum.zycha-csel-28-2-leipzig-2014"
+storage = "tracked"
+artifact_type = "checked-transcription"
+media_type = "text/plain; charset=utf-8"
+rights_status = "licensed"
+rights_jurisdiction = "International"
+license = "CC-BY-SA-4.0"
+rights_basis = "The digital edition credits Jouve with OCR, correction and encoding and the University of Leipzig as publisher in 2014. Its TEI header licenses the file under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). The original Latin is by Augustine of Hippo. Joseph Zycha edited the 1895 printing (CSEL 28.2). Triptych’s extracted and print-corrected text is shared under the same terms."
+source_url = "https://raw.githubusercontent.com/OpenGreekAndLatin/csel-dev/2813e3a52b4206df0324299e5110e5bd0d95cee4/data/stoa0040/stoa074/stoa0040.stoa074.opp-lat1.xml"
+derived_from = "artifact.augustine.quaestiones-in-heptateuchum.zycha-csel-28-2-leipzig-2014.tei-4309fac2"
+transformation = "One line per complete numbered question, in print order. Extract the full body from the TEI book/chapter divisions. Omit lists, headings, Roman section labels, apparatus and milestones, collapse whitespace, and check the body against the print. Joins the split obtinuit in I.11 (p. 8). Quotation marks and punctuation are normalized at evident transcription errors; type spacing, emphasis and line-end divisions are omitted."
+provenance = "Augustine, Questions on Genesis, 1–15, CSEL 28.2, pp. 4–9; each complete question was compared with its image on 2026-12-03 in artifact.augustine.quaestiones-in-heptateuchum.zycha-csel-28-2-1895.harvard-google-pdf-d03c5ca0 (PDF SHA-256 d03c5ca0ef40f5fc9a7b60c81769ac8a8e2b126c18b06d12afe5c1eaf3d1e536). In these leaves PDF page = print page + 35 and Internet Archive leaf = print page + 34. https://archive.org/details/corpusscriptoru31wissgoog. The raw XML retains the uncorrected digital witness."
+indexable = true
+retrieved = "2026-12-03"
+sha256 = "913d94f8b926c070c8d46872c89c7c57cccf5366f4382aa7744d16928198cc86"
+byte_size = 7733
+path = "src/sources/works/augustine/quaestiones-in-heptateuchum/editions/zycha-csel-28-2-leipzig-2014/artifacts/book-1-questions-1-15-913d94f8/book-1-questions-1-15.txt"
+encoding = "utf-8"

@@ -7,6 +7,33 @@ handoff, and before reporting completion. “Published,” “built,” “commi
 
 Last reconciled: 2026-12-03.
 
+## Pentateuch commentary, 3 December 2026
+
+<!-- promised-deliverable: pentateuch-catena-2026-12-03 -->
+
+The five books gained 325 distinct commentary passages. The Latin holdings
+are 73 complete numbered questions from Augustine’s *Quaestiones in
+Heptateuchum*, collated with Joseph Zycha’s 1895 printing. The selection is
+I.1–15, II.1–17, III.4–6 and 10–19, IV.3–15, and V.1–8 and 16–22.
+Question V.20 compares the Greek and Hebrew-based renderings of the
+third-year tithe in Deuteronomy 14:28–29.
+
+The 252 English notes are Richard Challoner’s annotations to the
+Pentateuch in the registered Gutenberg witness. Each of its 246 note
+paragraphs was checked against the separately numbered American notes in
+120 chapters. Five paragraphs contain eleven separately headed annotations.
+The verse links distinguish the passage under discussion from a passing citation.
+For example, Challoner compares the bed and the staff in Genesis 47:31 and
+Hebrews 11:21. The two works have independent authorship and edition records.
+[Augustine’s editions](src/sources/works/augustine/quaestiones-in-heptateuchum/) ·
+[Challoner’s annotations](src/sources/works/richard-challoner/old-testament-annotations/) ·
+[Book counts and witnesses](docs/septuagint-index.md)
+
+The integrated Catena has 2,627 distinct fragments across 39 books.
+Genesis has 1,606, Exodus 76, Leviticus 42, Numbers 59 and Deuteronomy 54.
+A fragment is counted once in each book it interprets. The source and reader
+checks are in progress.
+
 ## GPT U.S. Third Sunday of Advent, Year B, 13 December 2026
 
 <!-- promised-deliverable: gpt-pc-s03-b-2026-12-13 -->

@@ -12,6 +12,22 @@ when an artifact manifest records an affirmative distribution basis. Those
 bytes keep their own status and are not offered under Triptych's CC BY 4.0
 license merely because they are committed beside project-created metadata.
 
+The Pentateuch Catena includes selections from Augustine’s *Quaestiones in
+Heptateuchum*, edited by Joseph Zycha in CSEL 28.2 (1895). For Books I–IV,
+Triptych retains the Leipzig TEI and extracts the numbered questions, removing
+markup and correcting readings against the printing. Jouve supplied the OCR,
+correction and encoding for the University of Leipzig. The TEI and its
+adaptations carry the same Attribution-ShareAlike license. The text of
+Book V was transcribed directly from the public-domain printing.
+[Digital edition and full credits](https://github.com/OpenGreekAndLatin/csel-dev/blob/2813e3a52b4206df0324299e5110e5bd0d95cee4/data/stoa0040/stoa074/stoa0040.stoa074.opp-lat1.xml)
+· [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+· [Zycha’s printing](https://archive.org/details/corpusscriptoru31wissgoog)
+
+Richard Challoner’s English annotations come from the registered Douay-Rheims
+Bible. The historical annotations are public domain in the United States.
+The retained file carries the Gutenberg header and license. Passage records
+identify the physical lines of each note. [Project Gutenberg edition](https://www.gutenberg.org/ebooks/1581)
+
 The retained Greek TEI files reproduce Henry Barclay Swete’s *The Old
 Testament in Greek according to the Septuagint* (Cambridge, volume I, 1901,
 volume II, 1896, and volume III, 1905) as encoded for First1KGreek by Open
