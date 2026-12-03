@@ -1313,10 +1313,9 @@ source_id = "artifact.augustine.enarrationes-in-psalmos.english-npnf8-ccel-web-2
 source_fingerprint = "sha256:0a8fd6a45c963c52d5c8d09497820cfb88e5bf59d3a86a8a573856782e822f37"
 locus = "NPNF I.8, Psalm XXIII, §§1–6, Vulgate Ps 22"
 relationship = "direct-exegesis"
-disposition = "deferred"
-reason = "The numbered English exposition is identifiable. Compare all six sections with the corresponding historical edition before admitting the complete passages."
-missing_criteria = ["historical-edition-collation"]
-scripture_extents = [{ token = "Ps", first_chapter = 22, first_verse = 1, last_chapter = 22, last_verse = 6 }]
+disposition = "admitted"
+reason = "The six numbered expositions in the anonymous Oxford translation were collated against NPNF I.8, pp. 60–61. Each has its own biblical verse."
+passage_ids = ["passage.augustine.enarrationes-in-psalmos.1888-english-npnf-anonymous-first-thirty.psalm-22-section-1", "passage.augustine.enarrationes-in-psalmos.1888-english-npnf-anonymous-first-thirty.psalm-22-section-2", "passage.augustine.enarrationes-in-psalmos.1888-english-npnf-anonymous-first-thirty.psalm-22-section-3", "passage.augustine.enarrationes-in-psalmos.1888-english-npnf-anonymous-first-thirty.psalm-22-section-4", "passage.augustine.enarrationes-in-psalmos.1888-english-npnf-anonymous-first-thirty.psalm-22-section-5", "passage.augustine.enarrationes-in-psalmos.1888-english-npnf-anonymous-first-thirty.psalm-22-section-6"]
 
 [[sources]]
 id = "augustine-common-taste"
@@ -1326,10 +1325,9 @@ source_id = "artifact.augustine.enarrationes-in-psalmos.english-npnf8-ccel-web-2
 source_fingerprint = "sha256:0a8fd6a45c963c52d5c8d09497820cfb88e5bf59d3a86a8a573856782e822f37"
 locus = "NPNF I.8, Psalm XXXIV, §11, on the opening half of Hebrew-numbered v. 8"
 relationship = "direct-exegesis"
-disposition = "deferred"
-reason = "The commentary treats the tasting invitation and quotes John 6 in explanation. Compare the complete numbered English section with the historical edition before admission."
-missing_criteria = ["historical-edition-collation"]
-scripture_extents = [{ token = "Ps", first_chapter = 33, first_verse = 9, last_chapter = 33, last_verse = 9 }]
+disposition = "admitted"
+reason = "NPNF I.8, p. 75, confirms the boundary between §11 on tasting and §12 on trust."
+passage_ids = ["passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-33-coxe-11"]
 
 [[sources]]
 id = "bellarmine-common-shepherd"
@@ -1339,10 +1337,9 @@ source_id = "artifact.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09
 source_fingerprint = "sha256:85b019a495120f1320c91743bdd127eef0ccb54126e0247bcb0298f9fb7c3344"
 locus = "O’Sullivan, Psalm 22, explanations 1 and 5"
 relationship = "direct-exegesis"
-disposition = "deferred"
-reason = "The explanatory paragraphs concern respectively confidence in the shepherd and the table prepared amid adversity. The corresponding Duffy printing and full paragraph boundaries remain to be collated."
-missing_criteria = ["historical-edition-collation"]
-scripture_extents = [{ token = "Ps", first_chapter = 22, first_verse = 1, last_chapter = 22, last_verse = 1 }, { token = "Ps", first_chapter = 22, first_verse = 5, last_chapter = 22, last_verse = 5 }]
+disposition = "admitted"
+reason = "The complete explanations were checked against Duffy, pp. 55–56. Explanation 1 continues into the pasture of v. 2 and explanation 5 interprets all three images of v. 5."
+passage_ids = ["passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-22-explanation-1", "passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-22-verse-5"]
 
 [[sources]]
 id = "bellarmine-common-taste"
@@ -1352,10 +1349,9 @@ source_id = "artifact.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09
 source_fingerprint = "sha256:85b019a495120f1320c91743bdd127eef0ccb54126e0247bcb0298f9fb7c3344"
 locus = "O’Sullivan, Psalm 33, explanation 8, the invitation to taste"
 relationship = "direct-exegesis"
-disposition = "deferred"
-reason = "The numbered explanation treats the verse counted as 9 in the Challoner text. The complete paragraph on tasting still requires comparison with the historical printing."
-missing_criteria = ["historical-edition-collation"]
-scripture_extents = [{ token = "Ps", first_chapter = 33, first_verse = 9, last_chapter = 33, last_verse = 9 }]
+disposition = "admitted"
+reason = "Duffy, pp. 91–92, confirms the explanation marked 8. It expounds both halves of Challoner Psalm 33:9."
+passage_ids = ["passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-33-verse-9"]
 
 [[sources]]
 id = "augustine-common-living-bread"
@@ -1365,7 +1361,58 @@ source_id = "artifact.nicene-and-post-nicene-fathers.series-1-volume-7.ccel-web-
 source_fingerprint = "sha256:10294711891b3ca7163bf578e02d0a027dbd110257bdaf2fb0b89b65ffe858de"
 locus = "NPNF I.7, Tractate on John XXVI.13, lines 13589–13622"
 relationship = "direct-exegesis"
-disposition = "deferred"
-reason = "The complete numbered section comments on the opening of John 6:51 and continues through the gift of flesh for the world, in Challoner vv. 51–52. Collate with the printed historical section before admitting an excerpt."
-missing_criteria = ["historical-edition-collation"]
+disposition = "admitted"
+reason = "The Latin of §13, Gibb’s historical translation in NPNF I.7, p. 172, and the CCEL text establish the complete exposition of John 6:51–52 in Vulgate numbering."
+passage_ids = ["passage.augustine.in-iohannis-evangelium-tractatus.1888-gibb-npnf-tractates-1-37.26.13"]
+
+[[sources]]
+id = "duffy-communion-facsimile"
+binding_index = 95
+source_id = "artifact.robert-bellarmine.commentary-on-the-book-of-psalms.osullivan-duffy-1866.commons-ia-facsimile-78b290d4"
+source_fingerprint = "sha256:6221c39e003611f5ca8e53a39ee29224a806934ad8bbe85d5bf3d122911a1ac6"
+locus = "O’Sullivan, Psalm 22, explanations 1 and 5, printed pp. 55–56, and Psalm 33, explanation 8, pp. 91–92"
+relationship = "direct-exegesis"
+disposition = "rejected"
+reason = "The facsimile confirms the exact printed sections. A second display of this English expression would duplicate the same commentary already admitted from the collated text. The scan remains the independent check on the paragraph limits."
+missing_criteria = ["distinct-commentary-text"]
+scripture_extents = [{ token = "Ps", first_chapter = 22, first_verse = 1, last_chapter = 22, last_verse = 2 }, { token = "Ps", first_chapter = 22, first_verse = 5, last_chapter = 22, last_verse = 5 }, { token = "Ps", first_chapter = 33, first_verse = 9, last_chapter = 33, last_verse = 9 }]
+binding_sha256 = "1760ed637ef9e3845d3450e4ec95a607c1f22bacf3c48c0876b3fc57aa1c2735"
+
+[[sources]]
+id = "npnf-eight-communion-facsimile"
+binding_index = 96
+source_id = "artifact.nicene-and-post-nicene-fathers.series-1-volume-8.new-york-1888.ia-facsimile-pdf-ed10ab29"
+source_fingerprint = "sha256:9a18bd2a5ab2c7fb10c479292d48144f0e36b480bee41fd768daf3aad20a4c21"
+locus = "NPNF I.8, printed pp. 60–61 and 75, Psalm XXIII §§1–6 and XXXIV §11"
+relationship = "direct-exegesis"
+disposition = "rejected"
+reason = "The facsimile confirms the exact printed sections. A second display of this English expression would duplicate the same commentary already admitted from the collated text. The scan remains the independent check on the paragraph limits."
+missing_criteria = ["distinct-commentary-text"]
+scripture_extents = [{ token = "Ps", first_chapter = 22, first_verse = 1, last_chapter = 22, last_verse = 6 }, { token = "Ps", first_chapter = 33, first_verse = 9, last_chapter = 33, last_verse = 9 }]
+binding_sha256 = "f7fab3157035bc2d5831d84fa8fbc272d78b47a8a4bb8985af3e4cd815c93d93"
+
+[[sources]]
+id = "npnf-seven-communion-facsimile"
+binding_index = 97
+source_id = "artifact.nicene-and-post-nicene-fathers.series-1-volume-7.new-york-1888.ia-facsimile-pdf-5d162561"
+source_fingerprint = "sha256:fc39dfecee5f688355dde1faee519771b4cb8b459f98ebbc0e891ab65b704914"
+locus = "NPNF I.7, printed p. 172, Tractate XXVI §13"
+relationship = "direct-exegesis"
+disposition = "rejected"
+reason = "The facsimile confirms the exact printed sections. A second display of this English expression would duplicate the same commentary already admitted from the collated text. The scan remains the independent check on the paragraph limits."
+missing_criteria = ["distinct-commentary-text"]
 scripture_extents = [{ token = "John", first_chapter = 6, first_verse = 51, last_chapter = 6, last_verse = 52 }]
+binding_sha256 = "79a5c2d06b96e04a29af44822af44d83741f09016c2fa795f577ecac5d565874"
+
+[[sources]]
+id = "augustine-common-living-bread-latin"
+binding_index = 98
+source_id = "artifact.augustine.in-iohannis-evangelium-tractatus.latin-augustinus-it-web-2026-09-05.augustinus-it-omelia-026-4b20c30b"
+source_fingerprint = "sha256:855f2643bc014e53325202a83e795dc72153ed711957ff36d27d5eaa5b50c2a5"
+locus = "26.13"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "The complete numbered Latin section is present. Redistribution rights for this modern transcription remain unresolved."
+missing_criteria = ["reproduction-rights"]
+scripture_extents = [{ token = "John", first_chapter = 6, first_verse = 51, last_chapter = 6, last_verse = 52 }]
+binding_sha256 = "5c55bf9810e202b89289d3449d768ac5d976f8b0c4b9bfe87d4bade289e95109"

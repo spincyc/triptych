@@ -2,7 +2,7 @@
 
 The Greek edition contains 57 texts and the English edition contains 53 books. The cross-index identifies all 46 Catholic Old Testament books and records checked verse correspondences for 414 distinct Clementine verses. Greek texts include recensions and appendix works.
 
-The Catena holds **2,277 distinct fragments** across **32 of 73 biblical books**. A fragment counts once in each book its reviewed Scripture extents reach. Zero means that the Catena has yet to admit a fragment for that book. The witness links lead to inspected texts or edition records. Each witness’s locator, scope and rights appear in the [commentary register](../src/sources/commentary/septuagint-book-witnesses.yaml).
+The Catena holds **2,288 distinct fragments** across **32 of 73 biblical books**. A fragment counts once in each book its reviewed Scripture extents reach. Zero means that the Catena has yet to admit a fragment for that book. The witness links lead to inspected texts or edition records. Each witness’s locator, scope and rights appear in the [commentary register](../src/sources/commentary/septuagint-book-witnesses.yaml).
 
 [Old Testament](#old-testament) · [Swete Greek texts](#swete-greek-texts) · [New Testament](#new-testament) · [Lookup examples](bibles.md#find-a-septuagint-book-or-passage)
 
@@ -30,7 +30,7 @@ The Catena holds **2,277 distinct fragments** across **32 of 73 biblical books**
 | <a id="book-Jdt"></a>Judith (`Jdt`) | 0 | [Judith](#swete-18) | [Medieval Latin glossators](https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?id=liber&numLivre=23&chapitre=23_1#23_marg439), [Rabanus Maurus (catalogue attribution)](https://manuscripta.se/ms/101126) |
 | <a id="book-Esth"></a>Esther (`Esth`) | 1 | [Esther](#swete-17) | [Medieval Latin glossators](https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?id=liber&numLivre=24&chapitre=24_1#24_marg506), [Rabanus Maurus](https://la.wikisource.org/wiki/Expositio_in_librum_Esther_(Rabanus_Maurus)), [Origen of Alexandria](https://www.newadvent.org/fathers/0414.htm) |
 | <a id="book-Job"></a>Job (`Job`) | 0 | [Job](#swete-29) | [Medieval Latin glossators](https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?id=liber&numLivre=25&chapitre=25_1#25_interl1862), [Origen of Alexandria](https://www.newadvent.org/fathers/0414.htm) |
-| <a id="book-Ps"></a>Psalms (`Ps`) | 150 | [Psalms](#swete-24) | [Medieval Latin glossators](https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?id=liber&numLivre=26&chapitre=26_2#26_interl82) |
+| <a id="book-Ps"></a>Psalms (`Ps`) | 160 | [Psalms](#swete-24) | [Medieval Latin glossators](https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?id=liber&numLivre=26&chapitre=26_2#26_interl82) |
 | <a id="book-Prov"></a>Proverbs (`Prov`) | 1 | [Proverbs](#swete-26) | [Medieval Latin glossators](https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?id=liber&numLivre=28&chapitre=28_1#28_marg9) |
 | <a id="book-Eccles"></a>Ecclesiastes (`Eccles`) | 0 | [Ecclesiastes](#swete-27) | [Medieval Latin glossators](https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?id=liber&numLivre=29&chapitre=29_2#29_interl1777) |
 | <a id="book-Cant"></a>Song of Songs (`Cant`) | 0 | [Song of Songs](#swete-28) | [Medieval Latin glossators](https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?id=liber&numLivre=30&chapitre=30_1#30_interl2524) |
@@ -147,7 +147,7 @@ The locators identify the passage a witness cites or discusses.
 | Matthew (`Matt`) | 320 |
 | Mark (`Mark`) | 111 |
 | Luke (`Luke`) | 97 |
-| John (`John`) | 22 |
+| John (`John`) | 23 |
 | Acts (`Acts`) | 1 |
 | Romans (`Rom`) | 17 |
 | 1 Corinthians (`1Cor`) | 15 |
