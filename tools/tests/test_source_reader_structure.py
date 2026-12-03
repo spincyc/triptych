@@ -35,6 +35,48 @@ class StructureOutputTests(unittest.TestCase):
     def arguments(self, **values):
         return argparse.Namespace(**{"out": None, "check": False, **values})
 
+    def test_versions_require_review_and_readable_endpoints_in_both_directions(self):
+        # The English excerpt is filed under an anthology and translates two
+        # separately reviewed original passages. Equal loci confer no link.
+        def edition(ident, passages, language, translators=()):
+            return dict(id=ident, title=ident, date=None, language=language,
+                        translators=list(translators),
+                        passages=[dict(id=pid, locus="1", reading={"readable": allowed})
+                                  for pid, allowed in passages])
+
+        works = [
+            {"editions": [edition("latin", [("a", True), ("b", True), ("secret", False)], "la")]},
+            {"editions": [edition("anthology", [("e", True), ("elsewhere", True)], "en", ["Smith", "Jones"]),
+                          edition("later", [("f", True), ("withheld", False)], "en", ["Brown"])]},
+        ]
+        register = self.root / "src/sources/commentary/fragment-loci.yaml"
+        register.parent.mkdir(parents=True)
+        register.write_text("""fragments:
+- passage_id: a
+  english_versions:
+  - {passage_id: e, coverage: excerpt, basis: collated}
+  - {passage_id: f, coverage: whole, basis: collated}
+  - {passage_id: withheld, coverage: whole, basis: collated}
+- passage_id: b
+  english_versions: [{passage_id: e, coverage: excerpt, basis: collated}]
+- passage_id: secret
+  english_versions: [{passage_id: e, coverage: whole, basis: collated}]
+- {passage_id: e, passage_translators: [Jones]}
+- {passage_id: f}
+- {passage_id: withheld}
+""")
+        versions = reader.reviewed_versions(self.root, works)
+        outgoing = versions["latin"]["passages"]["a"]
+        self.assertEqual([(row["passage_id"], row["coverage"]) for row in outgoing],
+                         [("e", "excerpt"), ("f", "whole")])
+        self.assertEqual(outgoing[0]["translators"], ["Jones"])
+        incoming = versions["anthology"]["passages"]
+        self.assertEqual(set(incoming), {"e"})
+        self.assertEqual([(row["passage_id"], row["role"], row["coverage"]) for row in incoming["e"]],
+                         [("a", "original", "excerpt"), ("b", "original", "excerpt")])
+        self.assertEqual(set(versions["latin"]["passages"]), {"a", "b"})
+        self.assertEqual(set(versions["later"]["passages"]), {"f"})
+
     def test_cold_producer_needs_no_descriptor_or_previous_projection(self):
         target = self.root / ".scratch/new-working-data"
         with mock.patch.object(reader, "ROOT", self.root), mock.patch.object(reader, "load", return_value=object()), mock.patch.object(reader, "corpus", return_value=[]), mock.patch("_browser_products.load_manifest", side_effect=AssertionError("old descriptor required")):

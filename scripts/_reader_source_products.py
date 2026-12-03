@@ -3,6 +3,7 @@ from __future__ import annotations
 
 import importlib.machinery
 import importlib.util
+import json
 import sys
 from functools import lru_cache
 from pathlib import Path
@@ -76,7 +77,14 @@ def resolve(relative: str, root: Path, index) -> bytes | None:
     work = next(one for one in works if one['id'] == work_id)
     projected = next(one for one in work['editions'] if one['id'] == edition_id)
     if passage_id is None:
-        body = reader.edition_payload(work, projected)
+        version_root = 'src/index/sources/versions/'
+        manifest = version_root + 'index.json'
+        # Older bound generations have no reviewed version metadata. A file
+        # named by the new manifest is mandatory and must pass index.read.
+        editions_with_versions = json.loads(index.read(manifest)) if manifest in index.paths(manifest) else []
+        versions = (json.loads(index.read(version_root + edition_id + '.json'))
+                    if edition_id in editions_with_versions else None)
+        body = reader.edition_payload(work, projected, versions)
     else:
         passage = next((one for one in projected['passages'] if one['id'] == passage_id), None)
         if passage is None or not passage['reading']['readable']:

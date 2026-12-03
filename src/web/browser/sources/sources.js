@@ -760,6 +760,21 @@
       prose.appendChild(block);
     }
     body.appendChild(prose);
+    const versions = M.passageVersions(open.payload, passage.id);
+    if (versions.length) {
+      const nav = T.el('nav', 'passage-versions');
+      nav.setAttribute('aria-label', 'Related passage versions');
+      const list = T.el('ul');
+      for (const version of versions) {
+        const item = T.el('li');
+        const link = T.el('a', null, version.label);
+        link.href = '#' + new URLSearchParams({edition: version.editionId, passage: version.passageId});
+        item.appendChild(link);
+        list.appendChild(item);
+      }
+      nav.appendChild(list);
+      body.appendChild(nav);
+    }
     appendNativeReferences(body, passage.id);
     // A successful transport with no body is not a complete printable passage.
     printReady = typeof text.text === 'string' && Boolean(text.text.trim());

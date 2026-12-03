@@ -374,6 +374,32 @@
     return { id: bible.id, label: bible.label, href: offer.href };
   }
 
+  /** Labels and destinations for both readers. Coverage is relative to the original. */
+  function passageVersions(payload, passageId) {
+    const versions = payload && payload.versions;
+    if (!versions || !versions.passages[passageId]) return [];
+    const links = versions.passages[passageId].map(function (row) {
+      const edition = versions.editions[row.edition_id];
+      const original = row.role === 'original';
+      const relation = original ? 'Original passage' : 'English translation';
+      const coverage = row.coverage === 'excerpt' ? 'English excerpt' : 'whole passage';
+      const credit = row.translators || edition.translators || [];
+      const label = [relation + ' (' + coverage + ')', edition.title || row.edition_id,
+        edition.date, credit.join(', '), row.locus].filter(Boolean).join(' · ');
+      return {passageId: row.passage_id, editionId: row.edition_id, label: label};
+    });
+    const labels = new Set();
+    const repeated = new Set();
+    for (const link of links) {
+      if (labels.has(link.label)) repeated.add(link.label);
+      labels.add(link.label);
+    }
+    for (const link of links) {
+      if (repeated.has(link.label)) link.label += ' · ' + link.passageId;
+    }
+    return links;
+  }
+
   return {
     ANY: ANY,
     catalogue: catalogue,
@@ -388,6 +414,7 @@
     tally: tally,
     editionPath: editionPath,
     openingEdition: openingEdition,
+    passageVersions: passageVersions,
     biblePrintForEdition: biblePrintForEdition
   };
 }));

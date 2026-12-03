@@ -301,6 +301,7 @@ module.exports = function sources(realm) {
       return said;
     }
     said.acknowledgement = one.acknowledgement || ''; // sources.js:511-516, above the words
+    said.versions = M.passageVersions(found.payload, one.id);
     said.words = one.words;
     said.source = one.source || '';
     said.language = text.language || (found.payload.edition || {}).language || 'en';

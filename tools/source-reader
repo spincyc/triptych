@@ -950,16 +950,62 @@ def read_discovery(target: Path) -> dict:
     return {**built, "works": works}
 
 
+def reviewed_versions(root: Path, works: list[dict]) -> dict:
+    """Group explicitly reviewed passage pairs by the edition a reader has opened."""
+    from _catena import EDGES_RELATIVE, _load_yaml, _passage_translators
+    register = root / EDGES_RELATIVE
+    if not register.is_file():
+        return {}
+    fragments = {row["passage_id"]: row for row in _load_yaml(register)["fragments"]}
+    readable = {passage["id"]: (edition, passage)
+                for work in works for edition in work["editions"] for passage in edition["passages"]
+                if passage["reading"]["readable"]}
+    versions = {}
+
+    def add(source_id, target_id, role, coverage):
+        source_edition, _ = readable[source_id]
+        edition, passage = readable[target_id]
+        shard = versions.setdefault(source_edition["id"], {"editions": {}, "passages": {}})
+        shard["editions"][edition["id"]] = {
+            "title": edition["title"], "language": edition["language"], "date": edition["date"],
+            "translators": edition["translators"]}
+        link = {"passage_id": target_id, "edition_id": edition["id"], "locus": passage.get("locus") or passage.get("locator") or target_id,
+                "role": role, "coverage": coverage}
+        if "passage_translators" in fragments[target_id]:
+            link["translators"] = _passage_translators(fragments[target_id], edition)
+        shard["passages"].setdefault(source_id, []).append(link)
+
+    for original, row in fragments.items():
+        for link in row.get("english_versions", ()):
+            english = link["passage_id"]
+            if original in readable and english in readable and english in fragments:
+                add(original, english, "english", link["coverage"])
+                add(english, original, "original", link["coverage"])
+    return versions
+
+
+def reader_index_files(library, works) -> dict[str, str]:
+    files = discovery_files(spine(works, tally(works)))
+    versions = reviewed_versions(library.root, works) if works else {}
+    files["versions/index.json"] = catalogue_bytes(sorted(versions))
+    for edition_id, shard in versions.items():
+        if not SAFE_ID.fullmatch(edition_id):
+            raise ReaderError(f"edition id is not safe as a filename: {edition_id!r}")
+        files[f"versions/{edition_id}.json"] = catalogue_bytes(shard)
+    return files
+
+
 def run_index(arguments: argparse.Namespace) -> dict:
     """Explicitly regenerate or replay the tracked, prose-free discovery view."""
-    works = corpus(load(arguments))
+    library = load(arguments)
+    works = corpus(library)
     counted = tally(works)
-    files = discovery_files(spine(works, counted))
+    files = reader_index_files(library, works)
     target = Path(getattr(arguments, "out", None) or ROOT / DISCOVERY)
     if not target.is_absolute():
         target = ROOT / target
     files[target.name] = files.pop(INDEX_NAME)
-    held = {path.relative_to(target.parent).as_posix() for path in (target.parent / "catalogue").glob("*.json")}
+    held = {path.relative_to(target.parent).as_posix() for directory in ("catalogue", "versions") for path in (target.parent / directory).glob("*.json")}
     expected = set(files) - {target.name}
     if arguments.check:
         if held != expected or any(not (target.parent / name).is_file() or
@@ -1019,7 +1065,7 @@ def _artifact_payload(one: dict, *, edition_owned: bool) -> dict:
     }
 
 
-def edition_payload(work: dict, edition: dict) -> dict:
+def edition_payload(work: dict, edition: dict, versions: dict | None = None) -> dict:
     """One edition in full, with every passage and no words.
 
     The work's own record is carried here rather than in the spine, so that a
@@ -1104,6 +1150,7 @@ def edition_payload(work: dict, edition: dict) -> dict:
         },
         "artifacts": artifacts,
         "passages": passages,
+        **({"versions": versions} if versions else {}),
     }
 
 
@@ -1126,13 +1173,14 @@ def run_structure(arguments: argparse.Namespace) -> dict:
     built = spine(works, counted)
 
     files: dict[str, str] = discovery_files(built)
+    versions = reviewed_versions(library.root, works) if works else {}
     from _septuagint import CROSSWALK, native_browser_product
     if works and (library.root / CROSSWALK).is_file():
         files["native-scripture.json"] = _serialise(native_browser_product(library.root))
     for work in works:
         for edition in work["editions"]:
             where = edition["directory"] + edition["file"]
-            files[where] = _serialise(edition_payload(work, edition))
+            files[where] = _serialise(edition_payload(work, edition, versions.get(edition["id"])))
             for passage in edition["passages"]:
                 reading = passage["reading"]
                 if not reading["readable"]:
