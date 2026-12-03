@@ -1,61 +1,349 @@
-schema = 1
+# Source bindings for Ontological Vertigo (Claude article, edition of 2026-12-03).
+#
+# One binding per library record the article quotes or relies on. Scripture read
+# in the verse-text tables, Holy See pages and page images carry the verified
+# state; transcriptions and OCR read at the loci named carry inspected.
+# Fingerprints were computed by tools/source-library fingerprint on 2026-12-03.
+
+schema = 2
 record_type = "bindings"
 document = "articles/faith/ontological-vertigo"
 
 [[bindings]]
-source_id = "work.thomas-aquinas.summa-theologiae"
-loci = [
-  "I.2.3.corpus",
-  "I.3.4.corpus",
-  "I.8.1.corpus",
-  "I.13.7.corpus",
-  "I.13.7.reply-5",
-  "I.13.11.corpus",
-  "I.19.3.corpus",
-  "I.20.2.sed-contra",
-  "I.20.2.corpus",
-  "I.20.2.reply-1",
-  "I.32.1.corpus",
-  "I.44.1.corpus",
-  "I.44.2.corpus",
-  "I.45.3.corpus",
-  "I.46.2.corpus",
-  "I.46.2.reply-7",
-  "I.104.1.corpus",
-  "I.105.5.corpus",
-  "I.105.5.reply-1",
-  "I.105.5.reply-2",
-  "II-II.84.1.corpus",
-  "II-II.84.1.reply-1",
-  "II-II.129.1.corpus",
-  "II-II.129.3.reply-4",
-  "II-II.161.1.corpus",
-  "II-II.161.1.reply-5",
-  "II-II.161.2.corpus",
-  "II-II.161.2.reply-2",
-  "II-II.161.3.corpus",
-]
-role = "textual-control"
-states = ["cataloged"]
-context = "These loci govern the article's adopted metaphysical and moral framework: the First Way with its limits and the per se / accidental series distinction, essence and existence, the creation of primary matter and the history of causes, creation as a relation in the creature, innermost presence, the one-sided real relation with its reply on divine lordship, the name signifying present existence, the non-necessity of God's willing things other than himself, divine love as creative of goodness with its scriptural warrant and Dionysian gloss, the Trinity boundary, participation, the non-demonstrability of a temporal beginning, conservation, primary and secondary causality, adoration, and the humility-magnanimity pairing. The authoring agent checked the English Dominican translation at New Advent for every locus, and the Corpus Thomisticum Latin for the Prima Pars loci quoted in Latin, on 2026-07-24 (first edition) and again on 2026-07-25, when the loci added in the deepened edition (I.13.7.reply-5, I.13.11, I.19.3, I.20.2 sed contra and reply 1, I.44.2, I.45.3, I.46.2 reply 7, I.105.5 with replies 1-2, II-II.84.1 corpus, II-II.129.1, II-II.161.2 reply 2, II-II.161.3) were read for the first time (see research/source-audit.md). The repository's registered Leonine edition record covers only ST I qq. 1-49, so this binding remains at the work level; no collation against a printed edition or registered artifact is claimed, and the publication-local check is the verification ceiling asserted here."
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-01-genesis-4f9a0975"
+loci = ["Gen.2.2-3", "Gen.3.5"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-03"
+source_fingerprint = "sha256:aba8e34331af3fc19e272bdef11140f842ca4e75fb2d097f1c8211b637d4fe94"
+context = "Douay-Rheims Bible, Challoner revision: verse text quoted or cited in the body."
 
 [[bindings]]
-source_id = "edition.irenaeus.adversus-haereses.roberts-rambaut-coxe-anf1-1887"
-loci = ["2.34.3", "2.34.4", "4.39.2"]
-role = "textual-control"
-states = ["cataloged"]
-context = "The registered ANF edition identifies the translation quoted for the patristic conservation witness: creatures continue according to the will of God, life bestowed rather than arising from our nature (II.34.3), the soul partaking in life bestowed by God (II.34.4), and the creature/Creator asymmetry stated in the deepened edition (IV.39.2: 'you did not make God, but God you'; creation the attribute of God's goodness, to be created that of human nature). The publication-local audit checked the New Advent transcription of this translation on 2026-07-24 for the Book II loci and on 2026-07-25 for all three, confirming the section numbers from the page markers; no verification against the registered facsimile or OCR artifacts is claimed."
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-02-exodus-56072879"
+loci = ["Exod.3.14", "Exod.5.14"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-03"
+source_fingerprint = "sha256:2cf6c449848a14ea55e8a13f58e765a62bd457d60ed057db356b06fbf9d35227"
+context = "Douay-Rheims Bible, Challoner revision: verse text quoted or cited in the body."
 
 [[bindings]]
-source_id = "edition.first-vatican-council.dei-filius.latin-vatican-web-2026-07-24"
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-20-job-3d1fe0a4"
+loci = ["Job.1.18-19", "Job.2.7", "Job.6.9", "Job.10.8-12", "Job.23.13-15", "Job.26.7", "Job.38.4-7"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-03"
+source_fingerprint = "sha256:2ed5a3d23d0cca2bd42c9b8510c560a4abe5975fa6061714c691b9ee141f86b3"
+context = "Douay-Rheims Bible, Challoner revision: verse text quoted or cited in the body."
+
+[[bindings]]
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-21-psalms-578f023d"
+loci = ["Ps.3.6", "Ps.120.4", "Ps.138.7-10"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-03"
+source_fingerprint = "sha256:04b581584ed78f861cef34251b2da71ddc94429cd7228ea8cc6585a2aa4a5a41"
+context = "Douay-Rheims Bible, Challoner revision: verse text quoted or cited in the body."
+
+[[bindings]]
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-23-ecclesiastes-5c6495db"
+loci = ["Eccl.3.14"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-03"
+source_fingerprint = "sha256:62c3290c4cf6b175a6dc8427f2444bcbab10412c3e6645e4a5069afa6a875086"
+context = "Douay-Rheims Bible, Challoner revision: verse text quoted or cited in the body."
+
+[[bindings]]
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-25-wisdom-2fe4073b"
+loci = ["Wis.1.14", "Wis.11.16-27"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-03"
+source_fingerprint = "sha256:ba6486854e8c3bfd51466a3a0992b72fe10788c371c5839b92799410b5cd21f7"
+context = "Douay-Rheims Bible, Challoner revision: verse text quoted or cited in the body."
+
+[[bindings]]
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-46-2-machabees-44d3912b"
+loci = ["2Mac.7.1-42"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-03"
+source_fingerprint = "sha256:c72a227cdc083dffa38e61ba847204b3c40683941aa7a80fb899fc4fbae63243"
+context = "Douay-Rheims Bible, Challoner revision: verse text quoted or cited in the body."
+
+[[bindings]]
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-49-luke-d8269c33"
+loci = ["Luke.12.6-7"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-03"
+source_fingerprint = "sha256:b6acab91674d3bbe04726da30c835175a133104d3db53fcf3f8e45b1d5b4ba6e"
+context = "Douay-Rheims Bible, Challoner revision: verse text quoted or cited in the body."
+
+[[bindings]]
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-50-john-27b8f3ed"
+loci = ["John.5.1-17"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-03"
+source_fingerprint = "sha256:4498ea55e49e3577649969ed0bcf456423b8aec2f9edda55586c37190dfe77a4"
+context = "Douay-Rheims Bible, Challoner revision: verse text quoted or cited in the body."
+
+[[bindings]]
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-51-acts-73f7a420"
+loci = ["Acts.17.22-34"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-03"
+source_fingerprint = "sha256:dd87be0f13bd98112feedd55e3532a9a4dcbbfe28dee45371197dbc842acd2da"
+context = "Douay-Rheims Bible, Challoner revision: verse text quoted or cited in the body."
+
+[[bindings]]
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-52-romans-4d45c497"
+loci = ["Rom.11.32-33"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-03"
+source_fingerprint = "sha256:1b6036a02c7bcc743d143f4f4e17bb6927cb1f4d8dfff9115aeb3250cf287c64"
+context = "Douay-Rheims Bible, Challoner revision: verse text quoted or cited in the body."
+
+[[bindings]]
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-65-hebrews-78520956"
+loci = ["Heb.1.3"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-03"
+source_fingerprint = "sha256:0c686e9320485622fa117ab272c9fdd8858abc5e2473747a5b8ee6557bd89d3b"
+context = "Douay-Rheims Bible, Challoner revision: verse text quoted or cited in the body."
+
+[[bindings]]
+source_id = "artifact.nicene-and-post-nicene-fathers.series-2-volume-8.1895-edinburgh-ccel.ccel-complete-4f21a589"
+loci = ["Basil, Hexaemeron I.8-10", "Basil, Hexaemeron III.1", "Introduction to the Hexaemeron"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:6b4fc47be934f5dd10293c54425531d28993b5515c9146fd0647d5509e1dd22a"
+context = "Basil on what the earth rests upon, his congregation of tradesmen, and Jackson's note that the sermons are Lenten."
+
+[[bindings]]
+source_id = "artifact.jacques-paul-migne.patrologia-graeca-volume-29.1860-paris.pdf-page-417-image"
+loci = ["cols. 21-22, Hexaemeron I.8"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-03"
+source_fingerprint = "sha256:2a279a359844130c902d9e712523abccba6ff8b37a3f0fa59d4c4ef0b43415aa"
+context = "The Greek verb behind 'the mind would reel' and the facing Latin with vertigo."
+notes = "Read on the page image, with the column numbers in the header."
+
+[[bindings]]
+source_id = "artifact.jacques-paul-migne.patrologia-graeca-volume-29.1860-paris.pdf-page-678-image"
+loci = ["cols. 539-540, Adversus Eunomium I.12"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-03"
+source_fingerprint = "sha256:6996c101f9dd88eb0186b0d74cbb0fbada46adaf89795c523fd98e504e5e967d"
+context = "Paul turned dizzy before the depth of the divine plan; the same Greek verb. Described in the body and not quoted."
+notes = "Read on the page image, with the column numbers in the header."
+
+[[bindings]]
+source_id = "artifact.ambrose.hexameron.latin-migne-pl-14.hexameron-latin-text-638e695e"
+loci = ["1"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:6cc39a5659eda4dbf3bf6753463d6849b13162d8485af23e39433084d6690360"
+context = "Book I, chapter 6, section 22: the earth held by God's will; the English is the article's own."
+
+[[bindings]]
+source_id = "artifact.augustine.de-genesi-ad-litteram.migne-pl-34.degenesi-latin-text-ec363ece"
+loci = ["4.12"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:484aa4562151ceb4dcf64faa1be38053a839d19ec8b695ce4886bc3fb35b6895"
+context = "Section 22: God's rest and his continuing work; the builder. The English is the article's own."
+
+[[bindings]]
+source_id = "artifact.augustine.de-civitate-dei.dods-1871.pg45304-body-lf"
+loci = ["12.25"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:3b6e07da2d1ed3cedf883f7671a37d82f99427badc4daa23239366798e78d34b"
+context = "No mother creates her own offspring."
+
+[[bindings]]
+source_id = "artifact.augustine.de-civitate-dei.dods-1871.pg45305-body-lf"
+loci = ["14.13"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:6bd16ca34656e4a17b7967a6b8ce070ebb4fdffa9b8c855088ab3e08e30bf996"
+context = "The fall: the soul becoming an end to itself; man did not become absolutely nothing."
+
+[[bindings]]
+source_id = "artifact.nicene-and-post-nicene-fathers.series-1-volume-1.ccel-web-2026-10-13.ccel-text-21000696"
+loci = ["Confessions III.6.11", "Confessions VII.10.16", "Confessions VII.11.17", "Confessions X.6.9"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:8107c8312db683f3a6bfab04fe1f0992df14d62972def172358894ca9f8ac889"
+context = "Augustine's account of what he saw, and his questioning of created things."
+
+[[bindings]]
+source_id = "artifact.nicene-and-post-nicene-fathers.series-2-volume-4.new-york-1892.ia-facsimile-pdf-d2dde55f"
+loci = ["p. 26, Contra Gentes 41.2"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-03"
+source_fingerprint = "sha256:f605f39adbed97f260b57d4de77d2a5d1fb40c0581ea4716b2cd23e5240edefd"
+context = "Athanasius on the goodness that does not grudge existence."
+notes = "Read on the page image (PDF p. 122)."
+
+[[bindings]]
+source_id = "artifact.nicene-and-post-nicene-fathers.series-1-volume-11.ccel-web-2026-09-17.ccel-text-8bdb50c6"
+loci = ["Homily 38 on Acts"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:7d98baa780dd6a78202b5e9f7bd92f641eae103c1a9e2deb89f324578bc47cab"
+context = "Chrysostom on Paul's speech at Athens."
+
+[[bindings]]
+source_id = "artifact.gregory-the-great.moralia-in-iob.2026-10-12-library-of-fathers-lectionarycentral.complete-text-d9f9ed86"
+loci = ["9.48.73", "9.49.74", "16.37.45"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:f86bcd2a0e74aedfede4a2a00415c5e8a1a545c525df8ba06e480a9fd97a0e42"
+context = "With the letter to Leander, 1-2 and 5. Gregory on Job 23:13, on the plea of Job 10, and on his own illness."
+notes = "The record's notes say that the dedicatory epistle is not in this text; it is, from line 506."
+
+[[bindings]]
+source_id = "artifact.ante-nicene-fathers.volume-8.ccel-web-2026-12-03.ccel-text-fc3df549"
+loci = ["Melito, fragment V", "Introductory notice on the Syriac fragments"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:de773ff890e8b6eb7fa9223594577c60a5b97aa0f6623c472770c7c20000ff74"
+context = "One sentence of Melito's sermon On Pascha (section 96), in Pratten's English from the Syriac."
+
+[[bindings]]
+source_id = "artifact.melito-of-sardis.on-pascha.kerux-1989-english.kerux-html-8c3bd7c3"
+loci = ["93-98"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:374b4b8923d3d9c95963535273f038dafd240d5b3b767d4dfabea043a7749054"
+context = "Identifies the Syriac fragment V as part of On Pascha; its sentence is section 96. Not quoted."
+notes = "Read in the fetched page; the bytes are not retained."
+
+[[bindings]]
+source_id = "artifact.melito-of-sardis.on-pascha.hall-1979-oxford.boston-college-extracts-6e317e4b"
+loci = ["93, 97-100"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:b1e007b05cf346f9663cfa838b0553427a3860ddcef75364f07e242c3c09cada"
+context = "Sections around 96 in the English of the critical edition agree with the Syriac fragment. Not quoted."
+notes = "Read in the fetched page; the bytes are not retained."
+
+[[bindings]]
+source_id = "artifact.thomas-aquinas.summa-theologiae.2006-english-dominicans-gutenberg-prima.pg17611-body-9c99a67a"
+loci = ["I.3.4.corpus", "I.8.1.corpus", "I.12.12.corpus", "I.19.4.sed-contra", "I.19.4.corpus", "I.20.2.sed-contra", "I.20.2.corpus", "I.20.2.reply-3", "I.20.2.reply-4", "I.21.4.corpus", "I.22.3.corpus", "I.83.1.reply-3", "I.104.1.corpus", "I.104.1.reply-4", "I.104.3.corpus", "I.104.3.reply-3", "I.104.4.sed-contra", "I.104.4.corpus", "I.105.5.corpus"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:c17b98dc58cabd0086fc556359882738be070d90f21f2dbaebe7f8676128b3e7"
+context = "Preservation in being, God's will as the cause of things, his presence in things, the causality of creatures, and God's love for all that exists."
+
+[[bindings]]
+source_id = "segment.first-vatican-council.dei-filius.1912-devin-adair-manning-english.complete-english-ocr"
 loci = ["complete-text"]
-role = "textual-control"
-states = ["cataloged"]
-context = "The article quotes the chapter 1 creation sentence (in se et ex se beatissimus; non ad augendam suam beatitudinem, nec ad acquirendam; liberrimo consilio simul ab initio temporis utramque de nihilo condidit creaturam; Universa vero, quae condidit, Deus providentia sua tuetur atque gubernat) and relies on canon 5 De Deo rerum omnium creatore condemning creation otherwise than by a will free from all necessity (voluntate ab omni necessitate libera). The authoring agent fetched the same Holy See Latin page publication-locally on 2026-07-24 and again on 2026-07-25, extracting the quoted wording verbatim on both dates (see research/source-audit.md). English renderings in the article are labeled working glosses governed by the Latin. This binding records the edition-level dependence without claiming to have replayed any central artifact fingerprint; the publication-local check is the verification ceiling asserted here."
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:ded16ad0e4e4d6bef8488b473761ecf571b0ca84761cae481dcf1375cbcdf356"
+context = "Chapter 1, canon 5 on God the Creator, canon 1 on Revelation, and the dating clause. Manning's English of the constitution, with its date of 24 April 1870."
+notes = "Uncorrected OCR; the quoted sentences have no defect beyond line-end word breaks."
 
 [[bindings]]
-source_id = "edition.catholic-church.catechism.english-vatican-web-2026-07-23"
-loci = ["300", "301"]
-role = "textual-control"
-states = ["cataloged"]
-context = "The article quotes CCC 301 (With creation, God does not abandon his creatures to themselves... upholds and sustains them in being, enables them to act and brings them to their final end; Recognizing this utter dependence with respect to the Creator is a source of wisdom and freedom, of joy and confidence) with its closing quotation of Wisdom 11:24-26 in the Catechism's own rendering, and uses a checked reading of CCC 300 (transcendence and intimate presence, quoting Confessions III.6.11). The authoring agent fetched the official Vatican English page for these paragraphs publication-locally on 2026-07-24 and again on 2026-07-25; the registered edition is the 2026-07-23 dated web state, and no material difference was observed at the cited loci. No central artifact fingerprint is claimed; the publication-local check is the verification ceiling asserted here."
+source_id = "artifact.first-vatican-council.dei-filius.latin-vatican-web-2026-07-24.historical-latin-text-1577b504"
+loci = ["complete-text"]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:cadfa054445c5ceb7764e430f82ff9e357466ad837f0e874307239e34f4651e4"
+context = "Chapter 1, canon 5 on God the Creator and canon 1 on Revelation. Latin control for the English quoted."
+
+[[bindings]]
+source_id = "artifact.catholic-church.catechism.english-vatican-archive-2003.vatican-eng0015-p19-html-9dcfd754"
+loci = ["297", "301"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-03"
+source_fingerprint = "sha256:48535369728a444474297b80b0166ea657eaeb1b09b6de06b8eb47108397abda"
+context = "Creation out of nothing as a truth full of promise and hope; God upholding his creatures at every moment."
+notes = "Read in the fetched Holy See page; the bytes are not retained."
+
+[[bindings]]
+source_id = "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ia-scan-pdf-9873693a"
+loci = ["p. 435, Eighth Sunday after Pentecost, Collect"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-03"
+source_fingerprint = "sha256:11fde86ecd5f8addfdc68c4cb278118f703a47704b35a8e5b415b311400fc070"
+context = "The Collect Largire nobis."
+notes = "Read on the page image (PDF p. 549)."
+
+[[bindings]]
+source_id = "artifact.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.internet-archive-facsimile-pdf-6cf3c3d0"
+loci = ["p. 666, Eighth Sunday after Pentecost, Collect"]
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-03"
+source_fingerprint = "sha256:376ca4e5db5bd3291c6c11b085c73dafdd1a09a8a7af523652257183cc25d645"
+context = "English of the Collect."
+notes = "Read on the page image."
+
+[[bindings]]
+source_id = "artifact.isabel-florence-hapgood.service-book.1906-houghton-mifflin.page-221-image"
+loci = ["p. 221, Great Saturday, canon, theme-song III"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-03"
+source_fingerprint = "sha256:d80f3e54f705db321c091b71b20ec5d2b96c0d4b30f6fa6f27929e01f4bcad00"
+context = "The hymn on creation beholding its maker on the Cross."
+notes = "Read on the page image."
+
+[[bindings]]
+source_id = "artifact.metropolitan-cantor-institute.matins-for-holy-and-great-saturday.2026-03-pdf.complete-pdf-4a804df4"
+loci = ["Canon, ode 3, irmos"]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:f065cc9042d4f3c9c517d80e061cc798c02921dd225d961567a09e7f81a1366e"
+context = "The same verse in a present-day Byzantine Catholic book. Not quoted."
+notes = "Read in the text layer; the bytes are not retained."
+
+[[bindings]]
+source_id = "artifact.raymond-of-capua.vita-sanctae-catharinae-senensis.acta-sanctorum-aprilis-3-palme-1866.page-869-image"
+loci = ["no. 25"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-03"
+source_fingerprint = "sha256:f6044a813c766c5dc12edf44b6d063a58a67575b0dc9d8728478bc3d38da4f51"
+context = "Catherine a dyer's daughter."
+
+[[bindings]]
+source_id = "artifact.raymond-of-capua.vita-sanctae-catharinae-senensis.acta-sanctorum-aprilis-3-palme-1866.page-885-image"
+loci = ["nos. 92-95"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-03"
+source_fingerprint = "sha256:3d2b2741a71982cd1c603444440513b36876d62ca9b90f19b805bbe52a22ae7b"
+context = "The words spoken to Catherine, and Raymond's comment. The English is the article's own."
+
+[[bindings]]
+source_id = "artifact.raymond-of-capua.vita-sanctae-catharinae-senensis.acta-sanctorum-aprilis-3-palme-1866.page-886-image"
+loci = ["nos. 95-99"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-03"
+source_fingerprint = "sha256:3c3b55227c65eb0d65a74341d998901fe8143c4b0e46c598e7c36a5e898c2db5"
+context = "The word spoken to Moses, the promise to Catherine, her question, and its use one night at sea. The English is the article's own."
+
+[[bindings]]
+source_id = "artifact.raymond-of-capua.vita-sanctae-catharinae-senensis.acta-sanctorum-aprilis-3-palme-1866.page-887-image"
+loci = ["no. 99"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-03"
+source_fingerprint = "sha256:b7f424472653f8e2b362a321355c4a0a25d7b2d73ee204a737b86c200c02234e"
+context = "The soul that trusts the Creator works as much as it loves."

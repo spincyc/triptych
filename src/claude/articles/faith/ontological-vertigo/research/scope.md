@@ -1,72 +1,110 @@
-# Ontological Vertigo — Research Scope and Qualification Record
+# Scope: Ontological Vertigo
 
-## Work identity and governing question
+## Publication
 
-- **Provider and collection:** Anthropic Claude; faith and theology articles. Provider: Anthropic Claude.
-- **Genre and profile:** discursive metaphysical and theological article; `guidance/articles.md` governs.
-- **Series position:** Part I of *The Creature Before God*, a three-part Claude series. Part I establishes received being, present conservation made concrete, the reflexive arrest named ontological vertigo, the one-sided real relation, the fork of recoil or consent, and the analogical judgment that God loves all existing things, ending at the natural-reason boundary. Part II is to carry the lived, embodied form of the response (adoration taken up by a whole creaturely life); Part III is to carry what revelation adds and what grace makes of consenting creatures. Part I names those continuations in one closing paragraph and otherwise stands complete.
-- **Series relationship:** an independent Claude edition of the leaf `articles/faith/ontological-vertigo`. It shares the leaf title and subject territory with the GPT edition but is an independent work: its research, argument order, examples, section structure, and prose were produced without reading the GPT edition's sections or main file; only that edition's `research/scope.md` was consulted, for topic parity and boundary parity (no Kalam or temporal-first-instant claims; no Trinity from natural reason).
-- **Language, rite, jurisdiction, and currentness:** English; no liturgical rite, civil jurisdiction, canonical jurisdiction, or mutable discipline governs the argument. All online witnesses were checked on 2026-07-24.
-- **Intended reader:** a serious general reader able to follow careful metaphysical distinctions but not presumed to know scholastic terminology.
-- **Governing question:** What does a creature apprehend when the metaphysics of received being is recognized reflexively as the present truth about the knower, and must that apprehension end in recoil, or can it be consented to without self-deception?
-- **Thesis:** existence in creatures is received, not possessed; the reception is presently and continuously sustained (conservation); the dependence is asymmetric, the sustaining source receiving nothing in return (the one-sided real relation); recoil misreads the asymmetry through a same-floor rivalry picture that the argument itself excludes; consent reads it as gift and terminates naturally in the analogical judgment that God loves all existing things, where natural reason reaches its boundary.
+- Leaf: `articles/faith/ontological-vertigo` (provider `claude`).
+- Profile: `guidance/articles.md`; document type `article-v1`.
+- Series: Part I of *The Creature Before God*, with *The Due Return* (Part II)
+  and *At the End of Every Why* (Part III).
+- Edition: complete rewrite of 2026-12-03 from the sources. It replaces the
+  edition of July 2026 and uses neither its argument nor its prose. No other
+  provider's files were read.
 
-## Adopted terms and argument
+## Governing question
 
-- **Ontological vertigo** is a project coinage, defined in the body: the reflexive apprehension of asymmetric dependence in the order of being — the arrest when the metaphysics stops being about things and is recognized by a particular knower as presently true of himself. An act of intellect, not a required feeling; not doubt; proportional to the argument's success.
-- **Recoil** is a project term: not the initial shudder but the hardened interpretation of total dependence as a threat to creaturely reality, met with the will's withdrawal.
-- **Consent** is a project term: the will's agreement with the truth of creaturehood; not resignation, quietism, or supernatural faith.
-- **Cause of becoming / cause of being** (house/song, lamp/lit air) frames the argument; **existential inertia** names the live rival position, engaged but not exhaustively refuted.
-- The body moves in epistemic order, in eight sections after the 2026-07-25 deepening: (1) the becoming/being distinction with the rival options stated at full strength (existential inertia, brute fact, and the incoherence of self-causation) and the observational underdetermination of the question, no theological premises; (2) the Greeks worked at their loci — Aristotle on potency and act (Met. IX.8), the refusal of an endless series of causes (Met. II.2), and the mover whose essence is actuality (Met. XII.6–7); Plato on participation (Phaedo 100c–e), the Good as source of being (Republic 508e–509b), and the ordering craftsman (Timaeus 28a–30a) — closing with an explicit subsection on what the Greeks did not reach, anchored in those texts and in Aquinas's own history of causes (ST I.44.2); (3) the essence–existence distinction worked from De ente et essentia ch. 4 (Latin, with labeled working glosses) alongside ST I.3.4, I.44.1–2, and I.13.11, with the thirteenth-century rival accounts (Giles, Henry, Godfrey) and the modern denial that existence is a property reported at named encyclopedic ceilings; (4) the First Way in full (ST I.2.3) with a limits subsection — the per se / accidental distinction (I.46.2 ad 7), the deferred identification (qq. 3–11, by article title), the non-demonstrability of a beginning (I.46.2), and the distinction from Kalam-type arguments at a reported ceiling; (5) conservation as its own section: I.104.1 worked fully (including Aquinas's own builder-and-house case), creation as a relation in the creature (I.45.3), innermost presence (I.8.1), the patristic witnesses expanded (Irenaeus AH II.34.3–4 and IV.39.2; Athanasius CG 41–42), then Dei Filius ch. 1 with canon 5 and CCC 300–301 as received teaching with the seam marked; (6) the reflexive turn with Augustine (Conf. III.6.11; VII.10.16; VII.11.17; VII.15.21; VII.17.23), the coinage with four clarifications, and the one-sided real relation (I.13.7 with ad 5) in its own subsection with four misreadings named and refused; (7) recoil transcribed at greater length and diagnosed via noncompetitive causality (I.105.5 quoted with ad 1–2), with humility (II-II.161.1–3) and magnanimity (II-II.129.1 and 129.3 ad 4) at exact loci; (8) consent worked at length, divine freedom as argued by Aquinas (I.19.3) placed beside the essay's own seam, the analogical judgment of divine love (I.20.2 with sed contra and ad 1), the Trinity boundary (I.32.1), apophatic restraint (Mystical Theology 1–2 and 5), adoration named (II-II.84.1), and the series pointer. A synopsis appendix tabulates the positions engaged and their treatment.
+What has a creature seen when it sees that it is being held in being now, and
+what does that sight tell it of the God who holds it?
 
-## Evidence and authority structure
+Governing discipline: faith and theology. No canon-law claim is made.
 
-1. **Ancient philosophy:** Ross's 1908 public-domain Metaphysica translation (Internet Archive scan of the 1908 Clarendon printing; re-downloaded 2026-07-25 and byte-identical to the earlier copy) and Jowett's public-domain Phaedo, Republic, and Timaeus (Project Gutenberg nos. 1658, 1497, 1572). Quoted at exact loci; the limits are stated from the texts themselves in the section that uses them, and disputed readings (the mover as efficient cause; *epekeina tes ousias*; the Timaeus's temporality) are named and not relied on.
-2. **Thomistic framework:** De ente et essentia ch. 4 (Leonine numbering; = ch. 3 of the Baur–Koch text consulted), quoted in Latin from Corpus Thomisticum with labeled working glosses; ST I.2.3, I.3.4, I.8.1, I.13.7 (with ad 5), I.13.11, I.19.3, I.20.2 (with sed contra and ad 1), I.32.1, I.44.1, I.44.2, I.45.3, I.46.2 (with ad 7), I.104.1, I.105.5 (with ad 1–2); II-II.84.1 (corpus and ad 1), II-II.129.1, II-II.129.3 ad 4, II-II.161.1–3. English Dominican translation at New Advent; Latin checked at Corpus Thomisticum for the Prima Pars loci quoted in Latin. The article titles of I.3.7, I.7.1, and I.11.3 are used only to identify where the deferred identification is done; their corpora are not used and no claim is made about them.
-3. **Patristic witness:** Irenaeus AH II.34.3–4 and IV.39.2 (ANF 1, Roberts–Rambaut) and Athanasius CG 41–42 (NPNF 2/4, Robertson) attest present-tense conservation and the creature/Creator asymmetry; Augustine Conf. III.6.11, VII.10.16, VII.11.17, VII.15.21, VII.17.23 (NPNF 1/1, Pilkington; Latin phrase at The Latin Library) supplies the first-person record, including divine non-need; Pseudo-Dionysius MT 1, 2, and 5 (Parker 1897, CCEL) supplies apophatic restraint and is identified as pseudonymous.
-4. **Authoritative Catholic teaching:** Dei Filius ch. 1 with canon 5 (Holy See Latin web text; English as labeled working glosses) on God most blessed in and of himself, free creation from nothing, creation not for increasing divine beatitude, and providence guarding and governing what was made; CCC 300–301 (official Vatican English web text) on transcendence, intimacy, conservation, and the joy of recognizing dependence, with its quotation of Wisdom 11:24–26. Cited as received teaching, expressly beyond what the philosophical thread proved.
-5. **Secondary witnesses at stated reported ceilings:** three Stanford Encyclopedia of Philosophy entries, each cited with its revision date and used only for what it states — Wippel, "Godfrey of Fontaines," §6 (the thirteenth-century dispute over the distinction: Giles of Rome, Henry of Ghent, Godfrey); Nelson, "Existence" (the modern denial that existence is a property of individuals); Reichenbach, "Cosmological Argument," §§2 and 4 (the typology of cosmological arguments; the live state of the essentially-ordered-series debate). No primary text of the positions so reported was collated, and no claim finer than each witness supports is made.
-6. **Project synthesis:** the coinages, the song and spring, the development of the traditional house and lit-air images, the borrower/owner and pie images, the transcription of recoil, the synopsis table, the map/country close, and all final formulations are original synthesis attributed to no source.
+## Claim, in the order of the article
 
-## Included scope
+1. *Upon Nothing*: Job 26:7 and Basil's question about what the earth rests on
+   (Hexaemeron I.8-10). Each support needs a support; the mind turns dizzy.
+   Ambrose (Hexameron I.6.22): all things rest in God's will. We know what keeps
+   the earth in its path; what keeps there being an earth? The question is put to
+   Job (Job 38).
+2. *I Know Not How You Were Formed*: the mother of the seven brothers
+   (2 Machabees 7), and the third brother's hands; no parent creates (City of God
+   XII.25; Summa I.104.1); creation out of nothing (*Dei Filius*, canon 5; CCC 297)
+   as a ground of hope.
+3. *My Father Worketh until Now*: God's present action (John 5; Augustine, De
+   Genesi ad litteram IV.12.22; Hebrews 1:3). What a lily is does not contain its
+   existence, at noon any more than at dawn, so it is being given existence now
+   (I.3.4; I.104.1). God's being is what he is (Exodus 3:14). The reader lying awake
+   looks for what is keeping him.
+4. *When I Consider Him*: what it is to see this. "I am who am" heard by Gregory in
+   Job 23 (Moralia XVI.37.45), by Augustine (Confessions VII) and by Catherine of
+   Siena, in Raymond of Capua, with the promise made to her.
+5. *Thy Right Hand Shall Hold Me*: Psalm 138. The fall as possible to a nature made
+   out of nothing (City of God XIV.13). Creatures have their own action and their
+   own choice (I.105.5, I.22.3, I.83.1 ad 3, I.8.1).
+6. *Thy Hands Have Made Me*: Job asks God to make an end of him, and then pleads
+   against it (Job 6, 10), with Gregory. God could let things go, and does not (I.104.3-4;
+   Ecclesiastes 3:14; Wisdom 1:14).
+7. *Thou Lovest All Things That Are*: Wisdom 11 gives both steps. What exists is
+   willed (I.19.4), and to be willed a good is to be loved (I.20.2). Men can
+   return his love (I.20.2 ad 3). With I.21.4, *Dei Filius* chapter 1, Contra
+   Gentes 41.2 and CCC 301.
+8. *To the Unknown God*: Paul at Athens. Reason reaches the Creator (*Dei Filius*,
+   canon 1 on Revelation; Confessions X.6.9) and cannot reach what he is (I.12.12)
+   or what he wants with creatures who can love him. The crucified and risen man is told, not found out
+   (Acts 17:31; Melito; the canon of Holy Saturday; Romans 11; Basil, Adversus
+   Eunomium I.12).
 
-1. causes of becoming vs. causes of being; existential inertia, brute fact, and self-causation as the rival options; the observational underdetermination of the question;
-2. Aristotle on potency/act, the priority of actuality, and the refusal of an endless series of causes; Plato on participation and the Good as source of being; the Greek limits argued from the Timaeus and Metaphysics XII themselves and from ST I.44.2;
-3. the real distinction of essence and existence argued from De ente et essentia; the medieval rival accounts and the modern denial of existence as a property, both at reported ceilings; beings by participation; the creation of primary matter; "He Who Is" as signifying present existence;
-4. the First Way in full with the per se / accidental distinction, the deferred identification, the non-demonstrability of a beginning, and the distinction from Kalam-type arguments;
-5. conservation, creation as a relation in the creature, and divine innermost presence, philosophically argued and patristically attested;
-6. the dogmatic teaching of free creation ex nihilo and CCC 300–301, cited as received teaching;
-7. the reflexive turn, Augustine's record, the coinage, and the one-sided real relation with four refused misreadings;
-8. recoil at full strength and its diagnosis via primary and secondary causality; humility with magnanimity;
-9. consent; divine freedom as argued by Aquinas beside the essay's own seam; the analogical judgment that God loves all things; the Trinity boundary; apophatic restraint; adoration named; a synopsis of the positions engaged.
+## Boundary with the other parts
 
-## Excluded scope and material limits
+- Part I keeps creation out of nothing, preservation in being, the creature's own
+  causality, and God's love for everything that exists. It says that
+  men can return God's love and leaves open what he wants with them, which is the
+  matter of Part III.
+- Acts 17:25, that God needs nothing from men's hands, stands near the end and
+  leads into Part II.
+- Part II keeps what the creature owes: Psalm 115, thanksgiving, religion,
+  sacrifice and mercy.
+- Part III keeps friendship with God, charity, hope and the vision of God.
+- The article ends with revelation announced and not expounded.
 
-Excluded are: any Kalam or temporal-first-instant argument (the essay states ST I.46.2, reports the typology so the reader can place its own argument, and builds nothing on a beginning); physical cosmology; exhaustive answers to existential inertia and brute-fact objections; engagement with the quantificational account of existence; adjudication among the medieval and later schools on the real distinction; assessment of the contemporary literature on essentially ordered series; the technical reconciliation of analogy with apophatic negation; divine concurrence and freedom beyond what the recoil diagnosis requires; theodicy; the bodily acts of adoration and the virtue of religion (Part II); grace, mysticism, beatitude, and deification (reserved to Parts II–III); Trinitarian theology; independent exegesis of Scripture; and judgments about particular persons' responses.
+## Title
 
-The essay does not present revealed claims as philosophical conclusions (free creation and the sustaining Word are labeled received/confessional); does not make any affective experience normative; does not equate recoil with the initial shudder; does not treat consent as quietism; does not claim the analogical judgment discloses the divine inner life.
+The dizziness is Basil's word, used of the man who looks for the earth's support
+and of Paul before the depth of God's counsels. No claim is made about the
+history of the phrase "ontological vertigo"; no search for it was made.
 
-## Rights and source boundary
+## Claims made as the article's own
 
-Ross (1908), Jowett, the English Dominican Summa translation, Pilkington, Roberts–Rambaut, Robertson, Parker, the Latin of Dei Filius (1870 conciliar act), and the Latin Library Confessions text are public domain. The Catechism quotations are brief excerpts of the official Vatican English web text with attribution, and the Stanford Encyclopedia entries are quoted only in short clauses with author, section, and revision date recorded. Corpus Thomisticum is used as a checked Latin witness by link, for both the Summa and De ente et essentia, with no bulk text incorporated. Official texts and third-party translations remain outside the project's CC BY 4.0 grant; project-created prose, coinages, and organization fall under the repository's project-content terms.
+- That Basil's question about the earth leads to the question why there is an
+  earth.
+- The lily, the lamp, the sleepless man and the two teachers as illustrations of Thomas.
+- That Thomas's account of how God gives a creature its act describes the
+  youngest brother's refusal.
+- That Melito's sentence answers Job 26:7. The fragment does not cite Job.
+
+## Excluded
+
+- Trinity, Incarnation, grace and sacraments, except as the thing reason has to
+  be told.
+- The problem of suffering, beyond what Job does with his belief.
+- The controversy over premotion and concurrence.
+- Arguments for God's existence as such. One short argument from essence and
+  existence is given with Thomas's locus.
+- The age of the world, and whether its beginning in time can be proved.
+- The accusation against Israel that surrounds Melito's sentence. It is neither
+  quoted nor used.
+
+## Rights
+
+Public domain: Douay-Rheims (Challoner), the Fathers and Aquinas in the
+translations named, Manning's *Dei Filius*, the Latin and Greek printings, the
+Missal of 1922, Hapgood's *Service Book* and Lasance's missal (United States). The
+Catechism is quoted briefly with attribution. English of Ambrose, Augustine's
+De Genesi ad litteram and Raymond of Capua is this article's own.
 
 ## Review state
 
-Completed (2026-07-24, first edition, 14 rendered pages): claim-driven source research with same-day verification of every quoted witness (see `research/source-audit.md`); epistemic-order review (no God-premise before the participation section's final step; received teaching labeled at every appearance); boundary review against the series parity constraints (no Kalam, no Trinity from natural reason); rights review; internal argumentative, source-consistency, and quotation review; multipass build with clean fatal-error, undefined-reference, and layout scans; generation-metadata gate; and page-by-page raster review.
-
-Completed (2026-07-25, deepened edition, 31 rendered pages): a deepening by added verified substance, not by padding — the ancient antecedents built out as a full section with a limits subsection quoting the Timaeus and Metaphysics XII directly; De ente et essentia ch. 4 quoted in Latin as its own subsection, with the rival medieval accounts and the modern denial of existence as a property reported at named encyclopedic ceilings; a new section on the First Way with its limits, including the per se / accidental distinction and the explicit distinction from Kalam-type arguments; conservation expanded into a full section with Aquinas's own builder-and-house case, creation as a relation in the creature, the patristic witnesses at length, and Dei Filius with CCC 300–301; Augustine's Book VII arrest scenes worked more fully; the one-sided real relation given its own subsection with four misreadings named and refused; recoil, the paired virtues, consent, and apophasis all expanded at exact loci; and a synopsis appendix added. Every witness used in the first edition was re-fetched and re-read on 2026-07-25, and the newly used witnesses were checked that day; the first edition's unwitnessed mention of Scotist and Suarezian accounts was removed and replaced with a checked report of the thirteenth-century dispute. The same review sequence was repeated for this revision: epistemic-order, boundary, rights, argumentative, source-consistency, and quotation review; two-pass build with a clean log (no overfull or underfull boxes, no missing characters, no undefined references); generation-metadata gate; source-library validation; web-edition eligibility check; and page-by-page raster review of all 31 pages.
-
-Outstanding: independent philosophical, patristic, Thomistic, theological, literary, and ecclesiastical review; Parts II and III of the series. No imprimatur, nihil obstat, ecclesiastical approval, or completion of independent review is claimed. Internal checking is not independent review.
-
-## Research-staleness verdict — 2026-07-26
-
-Both candidates and the changed Catechism, Irenaeus, and Aquinas records were
-compared. No consequential metaphysical, theological, or moral claim changes.
-This edition is ready for rebaselining.
-
-## Research-staleness verdict — 2026-07-27
-
-The three treatments were compared against new Eucharistic loci in the
-Catechism and Aquinas and additional Irenaeus passages. They do not change the
-participation argument, its epistemic seam, or its moral conclusion. No
-consequential claim changes; no material change.
+Written, sourced and checked by one agent on 2026-12-03. Each quotation in
+English was compared by script or by eye with its source text. The generated web
+edition was read from beginning to end. Two independent readers reviewed the text on
+the same day; the findings and what was done about them are in `cold-review.md`. The
+changes made after the second review have not been reviewed. No ecclesiastical approval is claimed. The
+print edition was not compiled.

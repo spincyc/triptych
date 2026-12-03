@@ -1,62 +1,270 @@
-schema = 1
+# Source bindings for The Due Return (Claude article).
+#
+# One binding per library record the article quotes or relies on, read at the
+# places named on 2026-12-03. Verse texts, checked texts and page images carry the
+# verified state; transcriptions and text layers carry inspected. Fingerprints were
+# computed by tools/source-library fingerprint on 2026-12-03.
+
+schema = 2
 record_type = "bindings"
 document = "articles/faith/the-due-return"
 
 [[bindings]]
-source_id = "work.thomas-aquinas.summa-theologiae"
-loci = [
-  "II-II.58.1.corpus",
-  "II-II.80.1.corpus",
-  "II-II.81.1.corpus",
-  "II-II.81.1.reply-1",
-  "II-II.81.2.corpus",
-  "II-II.81.4.corpus",
-  "II-II.81.5.corpus",
-  "II-II.81.5.reply-1",
-  "II-II.81.6.corpus",
-  "II-II.81.7.corpus",
-  "II-II.82.1.corpus",
-  "II-II.83.2.corpus",
-  "II-II.84.2.corpus",
-  "II-II.84.2.reply-2",
-  "II-II.85.1.sed-contra",
-  "II-II.85.1.corpus",
-  "II-II.85.1.reply-1",
-  "II-II.85.2.corpus",
-  "II-II.106.1.corpus",
-  "II-II.106.6.corpus",
-  "II-II.106.6.reply-1",
-  "II-II.106.6.reply-2",
-  "II-II.106.6.reply-3",
-]
-role = "textual-control"
-states = ["cataloged"]
-context = "These loci govern the article's adopted analysis of justice, the annexed virtues, religion, its elicited acts, sacrifice, and gratitude: the definition of justice (58.1), religion unable to render the equal due (80.1, citing Ps 115:12), religion's relation to God with its elicited and commanded acts (81.1), its status as virtue (81.2), special virtue (81.4), moral rather than theological virtue commanded by the theological virtues (81.5), chief of the moral virtues (81.6), worship profiting the worshipper alone (81.7), devotion (82.1), prayer within providence (83.2), twofold adoration and the profession of prostration (84.2), sacrifice of the natural law with its positive determination (85.1) and its sign-structure (85.2), and the ranked causes of debt with the exceeding, limitless debt of gratitude (106.1, 106.6). The authoring agent checked the English Dominican translation at New Advent for every locus and the Corpus Thomisticum Latin for II-II.58.1, 80.1, 81.7, 82.1, 83.2, and 85.1, all on 2026-07-24 (see research/source-audit.md). The repository's registered Leonine edition record covers only ST I qq. 1-49, so this binding remains at the work level; no collation against a printed edition or registered artifact is claimed, and the publication-local check is the verification ceiling asserted here."
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-01-genesis-4f9a0975"
+loci = ["Gen.22.6-13"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-03"
+source_fingerprint = "sha256:aba8e34331af3fc19e272bdef11140f842ca4e75fb2d097f1c8211b637d4fe94"
+context = "Douay-Rheims Bible, Challoner revision: text quoted or cited in the article."
 
 [[bindings]]
-source_id = "edition.augustine.de-civitate-dei.dods-1871"
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-13-1-paralipomenon-5919e86c"
+loci = ["1Par.29.3-14"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-03"
+source_fingerprint = "sha256:c6cbea59541d6788362c21a0e619f9773182a20979dbd4b60532d7605c6bf5dd"
+context = "Douay-Rheims Bible, Challoner revision: text quoted or cited in the article."
+
+[[bindings]]
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-21-psalms-578f023d"
+loci = ["Ps.49.13-14", "Ps.115.10-19"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-03"
+source_fingerprint = "sha256:04b581584ed78f861cef34251b2da71ddc94429cd7228ea8cc6585a2aa4a5a41"
+context = "Douay-Rheims Bible, Challoner revision: text quoted or cited in the article."
+
+[[bindings]]
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-47-matthew-dd0ba183"
+loci = ["Matt.5.23-24", "Matt.18.23-35", "Matt.20.22", "Matt.22.15-22", "Matt.26.17-42", "Matt.26.56"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-03"
+source_fingerprint = "sha256:ed47ecb092ecb6256fb84450e8ad39d0debf2efe6c65442199a76a7fb1a8b98b"
+context = "Douay-Rheims Bible, Challoner revision: text quoted or cited in the article."
+
+[[bindings]]
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-48-mark-69b4cb75"
+loci = ["Mark.12.41-44", "Mark.14.12-26"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-03"
+source_fingerprint = "sha256:2b4848908df9163a705b6532d1b80e55d35bc75bf2826f2ba03cb69b9f7ff025"
+context = "Douay-Rheims Bible, Challoner revision: text quoted or cited in the article."
+
+[[bindings]]
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-49-luke-d8269c33"
+loci = ["Luke.1.38", "Luke.17.11-19", "Luke.22.7-39"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-03"
+source_fingerprint = "sha256:b6acab91674d3bbe04726da30c835175a133104d3db53fcf3f8e45b1d5b4ba6e"
+context = "Douay-Rheims Bible, Challoner revision: text quoted or cited in the article."
+
+[[bindings]]
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-51-acts-73f7a420"
+loci = ["Acts.12.1-2"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-03"
+source_fingerprint = "sha256:dd87be0f13bd98112feedd55e3532a9a4dcbbfe28dee45371197dbc842acd2da"
+context = "Douay-Rheims Bible, Challoner revision: text quoted or cited in the article."
+
+[[bindings]]
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-52-romans-4d45c497"
+loci = ["Rom.12.1-17", "Rom.13.6-7"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-03"
+source_fingerprint = "sha256:1b6036a02c7bcc743d143f4f4e17bb6927cb1f4d8dfff9115aeb3250cf287c64"
+context = "Douay-Rheims Bible, Challoner revision: text quoted or cited in the article."
+
+[[bindings]]
+source_id = "artifact.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.ordo-communio-checked-english-v1"
+loci = ["p. 791, Quid retribuam"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-03"
+source_fingerprint = "sha256:d5a1564dcb2345c12f30ef1d17ddf076a9cea81edd3bd43b95806180541f2b55"
+context = "English of the priest's Quid retribuam."
+
+[[bindings]]
+source_id = "artifact.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.ordo-canon-checked-english-v1"
+loci = ["Te igitur", "Unde et memores", "Memento etiam"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-03"
+source_fingerprint = "sha256:3ae6dce3a01e00c0d7c1406b1f4ee3712403831971fe7cc026264ccf62e79a23"
+context = "English of the Roman Canon."
+
+[[bindings]]
+source_id = "artifact.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.new-roman-missal-text-80b34759"
+loci = ["p. 762, Gloria", "p. 791, Latin of Quid retribuam"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:244feaa4640a598b268f6a3c82130d020246340db5f96e6b147ce2ba800e4c88"
+context = "The Gloria, and the Latin of the priest's prayer, read in the text layer."
+
+[[bindings]]
+source_id = "passage.catholic-church.missale-romanum.vatican-typica-1962.ordo-missae-communio"
+loci = ["Ordo Missae, Pater noster through Corpus tuum, artifact PDF pp. 393-403 (printed pp. 312-322), marginal nn. 1113-1131"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-03"
+source_fingerprint = "sha256:04386467e98f0a9471df08aadf1fa9205661f6c91630f720310cea966d7b0035"
+context = "Text of the prayer and its rubric in the Missal of 1962, no. 1128."
+
+[[bindings]]
+source_id = "passage.catholic-church.missale-romanum.vatican-typica-1962.ritus-servandus-priests-communion"
+loci = ["Ritus servandus in celebratione Missae X.4-5, printed p. LXII, artifact PDF p. 64"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:8694da71c14254b168d21e2924f6b2c0004cd49471f79ed3c8abb55c215334b1"
+context = "What the priest does while he says Quid retribuam and Calicem salutaris."
+
+[[bindings]]
+source_id = "passage.catholic-church.ordo-lectionum-missae.latin-editio-typica-altera-1981.missa-in-cena-domini-39"
+loci = ["n. 39, printed p. 29, artifact PDF p. 83"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:f6de398bf3afdae30ace823447dc3aca73cc60db0e321ef62567aafda0b37e37"
+context = "The psalm sung at the Mass of the Lord's Supper on Holy Thursday."
+
+[[bindings]]
+source_id = "artifact.papal.pius-xii.hf-p-xii-enc-20111947-mediator-dei.2026-10-26-vatican-en.official-html-894506a7"
+loci = ["72"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:7aab6ffcdd2cfb3c1d5ab6f8f6ea59d50e8f647358cd012b1613f2575567646e"
+context = "The worthy return of gratitude made by Christ alone. Read on vatican.va, 2026-12-03."
+
+[[bindings]]
+source_id = "artifact.council-of-trent.canones-et-decreta.english-waterworth.ia-cu31924029369760-djvu-text"
+loci = ["sessio-6-decretum-16", "sessio-14-decretum-8", "sessio-21-decretum-3", "sessio-22-decretum-1", "sessio-22-decretum-2"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:fad10a7a64327fb376b6db2a13f45cd77effbe2c20dc3751823181aa5684843d"
+context = "Waterworth's English; downloaded text matches the registered hash."
+
+[[bindings]]
+source_id = "artifact.nicene-and-post-nicene-fathers.series-2-volume-10.ccel-web-2026-10-13.ccel-text-14fa05cc"
+loci = ["Ambrose, De fide V.8.107-111"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:71c2da20461a210a60d7d1b536390ec6048ba02c13e0ded9ae509ae12ae1f926"
+context = "Christ as the speaker of Psalm 115."
+
+[[bindings]]
+source_id = "artifact.augustine.enarrationes-in-psalmos.english-npnf8-ccel-web-2026-09-05.ccel-npnf108-text-d6841950"
+loci = ["102.1-3", "115.9-14"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:0a8fd6a45c963c52d5c8d09497820cfb88e5bf59d3a86a8a573856782e822f37"
+context = "Augustine on the two psalms."
+
+[[bindings]]
+source_id = "artifact.nicene-and-post-nicene-fathers.series-1-volume-1.ccel-web-2026-10-13.ccel-text-21000696"
+loci = ["Confessions IX.1.1", "IX.13.35-37"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:8107c8312db683f3a6bfab04fe1f0992df14d62972def172358894ca9f8ac889"
+context = "Augustine's conversion and mother, with Psalm 115."
+
+[[bindings]]
+source_id = "artifact.nicene-and-post-nicene-fathers.series-1-volume-7.ccel-web-2026-09-17.ccel-text-266502c9"
+loci = ["Homilies on 1 John 5.4"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:10294711891b3ca7163bf578e02d0a027dbd110257bdaf2fb0b89b65ffe858de"
+context = "What the psalmist found to render."
+
+[[bindings]]
+source_id = "artifact.nicene-and-post-nicene-fathers.series-1-volume-5.ccel-web-2026-09-17.ccel-text-bf3dd167"
+loci = ["Against Two Letters of the Pelagians III.5"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:2faecd3dc73e33988e6c7ac3abd9fc216c3cce4161daa677940ab8a88e44baef"
+context = "The two prayers of the baptized."
+
+[[bindings]]
+source_id = "artifact.augustine.de-civitate-dei.dods-1871.pg45304-body-lf"
 loci = ["10.5-6"]
-role = "textual-control"
-states = ["cataloged"]
-context = "The article quotes De civitate Dei X.5 (divine non-need; the fountain and the light; the visible sacrament or sacred sign of an invisible sacrifice) and X.6 (the true-sacrifice definition; the redeemed city offered through the great High Priest; the sacrifice of Christians; the Church offered in the offering she makes) from the Dods 1871 translation. The authoring agent read the quoted wording on 2026-07-24 in this edition's tracked transcription artifact (pg45304-body-lf) at lines 15482-15609, the bounds recorded by the registered passage for locus 10.5-6, whose checked transcription of the true-sacrifice sentence the article's quotation matches exactly; the same wording was cross-checked against the New Advent transcription of the NPNF revision of this translation (see research/source-audit.md). This binding records the edition-level dependence without claiming to have replayed any central artifact fingerprint; the publication-local check is the verification ceiling asserted here."
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:3b6e07da2d1ed3cedf883f7671a37d82f99427badc4daa23239366798e78d34b"
+context = "The fountain and the light; true sacrifice; the redeemed city offered."
 
 [[bindings]]
-source_id = "edition.first-vatican-council.dei-filius.latin-vatican-web-2026-07-24"
-loci = ["complete-text"]
-role = "textual-control"
-states = ["cataloged"]
-context = "The article quotes the chapter 3 dependence sentence (Quum homo a Deo tamquam Creatore et Domino suo totus dependeat, et ratio creata increatae Veritati penitus subiecta sit, plenum revelanti Deo intellectus et voluntatis obsequium fide praestare tenemur) and inherits Part I's use of the chapter 1 creation teaching. The authoring agent fetched the same Holy See Latin page publication-locally on 2026-07-24 and extracted the quoted wording verbatim (see research/source-audit.md); the English rendering in the article is a labeled working gloss governed by the Latin. The page's chapter 3 prints 'psius' for 'ipsius' in a clause the article does not quote; this delivery-state defect is recorded in the audit rather than corrected silently. This binding records the edition-level dependence without claiming to have replayed any central artifact fingerprint; the publication-local check is the verification ceiling asserted here."
+source_id = "artifact.ante-nicene-fathers.volume-5.ccel-web-2026-10-13.ccel-text-a02b61c3"
+loci = ["Cyprian, Epistle 62.13", "Epistle 76.2-4", "Epistle 77.3", "Epistle 82.1", "Pontius, Life and Passion of Cyprian 18"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:2734f36495223970e22cee6bcc810142a01d0e91785405ceebecc202c3a92e46"
+context = "The mixed chalice; the letter to the mines and a reply; Cyprian's own martyrdom."
 
 [[bindings]]
-source_id = "edition.catholic-church.catechism.english-vatican-web-2026-07-23"
-loci = ["2095-2109"]
-role = "textual-control"
-states = ["cataloged"]
-context = "The article quotes CCC 2095 (charity leads us to render to God what we as creatures owe him in all justice; the virtue of religion), 2096-2097 (adoration the first act; the nothingness of the creature; worship setting man free from turning in on himself), 2100 (the one perfect sacrifice of Christ), and 2106 (immunity from coercion), and uses checked readings of 2098-2105 and 2107-2109 (prayer, sacrifice quoting Augustine, promises and vows with the CIC c. 1191 quotation, the social duty of religion, and religious freedom). The authoring agent fetched the official Vatican English page for these paragraphs publication-locally on 2026-07-24; the registered edition is the 2026-07-23 dated web state, and no material difference was observed at the cited loci. No central artifact fingerprint is claimed; the publication-local check is the verification ceiling asserted here."
+source_id = "artifact.nicene-and-post-nicene-fathers.series-2-volume-12.ccel-web-2026-09-28.ccel-text-7bb1db6e"
+loci = ["Leo, Letter 124.4"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:f46e21f750c46c8eabc5db09be985f0f6bbee42101c20dcdea2fc47b044e24bd"
+context = "The righteous have received, not given, crowns."
 
 [[bindings]]
-source_id = "edition.second-vatican-council.dignitatis-humanae.english-vatican-web-2026-07-23"
-loci = ["1-3"]
-role = "textual-control"
-states = ["cataloged"]
-context = "The article quotes Dignitatis humanae n. 1 (the untouched traditional Catholic doctrine on the moral duty toward the true religion; all men bound to seek and hold the truth), n. 2 (the declared right to religious freedom as immunity from coercion, persisting even in those who do not fulfill the obligation to seek the truth), and n. 3 (religious acts as internal, voluntary and free acts that no merely human power can command or prohibit). The authoring agent fetched the same Holy See English page publication-locally on 2026-07-24; the registered edition is the 2026-07-23 dated web state, no translator is named on the page, and the promulgated Latin remains the authoritative text, as the article's note states. No central artifact fingerprint is claimed; the publication-local check is the verification ceiling asserted here."
+source_id = "artifact.rupert-of-deutz.de-divinis-officiis.latin-migne-pl-170.ia-djvu-ocr-2e2ca850"
+loci = ["II.6, col. 38"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-03"
+source_fingerprint = "sha256:7ec56124e31762f147f8aed197516894e92dc2d5ec7de99bcc91a9f11d1a98d3"
+context = "Read on the page image."
+
+[[bindings]]
+source_id = "artifact.benedict-of-nursia.regula-benedicti.latin-wikisource-web-2026-09-05.regula-latin-text"
+loci = ["58", "59"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:7437374ba0f7d381913f9581217e7f4d5d89a11a6b9475f572c4f23d2949cc27"
+context = "The promise laid on the altar; the offering of a child."
+
+[[bindings]]
+source_id = "artifact.bernard-of-clairvaux.de-diligendo-deo.patmore-1884.ia-ocr-8a4037c2"
+loci = ["chs. 5-6, pp. 26-28"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:33a7ba7759553b251f15cb3e4acdb0e8fde063c56105412f5717b695fc9c1080"
+context = "The double debt, and how Bernard means to pay it."
+
+[[bindings]]
+source_id = "artifact.bernard-of-clairvaux.st-bernards-sermons-for-the-seasons-volume-1.1921-dublin-browne-and-nolan.ia-djvu-text-a66ad9a3"
+loci = ["Fifteenth Sermon on Psalm 90, pp. 280-281"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:7d7edebc95dca1e4cf1a7074359b2be96f8752ec435a17537ea6a4d303e02219"
+context = "God burdens us by unburdening us."
+
+[[bindings]]
+source_id = "artifact.thomas-aquinas.summa-theologiae.2006-english-dominicans-gutenberg-secunda-secundae.pg18755-body-13b14d17"
+loci = ["II-II.80.1.corpus", "II-II.82.3.corpus", "II-II.83.3.corpus"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:a85980f155106dc475c0a698619c509a12e9ec9f175ff42dd4f11734323234e9"
+context = "Religion, what helps devotion, and prayer."
+
+[[bindings]]
+source_id = "artifact.thomas-aquinas.summa-theologiae.english-dominicans-gutenberg-tertia-2006.pg19950-body-4597132e"
+loci = ["III.63.6.corpus"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:44bb2918bacdd01a424eae980d78ad285fcea31c85426a00800aafd120952178"
+context = "Baptism as the door of the sacraments."
+
+[[bindings]]
+source_id = "artifact.john-lightfoot.horae-hebraicae-et-talmudicae.gandell-oxford-1859.ia-djvu-ocr-vol-2-b203446c"
+loci = ["pp. 353, 455"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:1102cbd6e49750b421160bd2c39ccb052190b64f8a59fffd62770954d4ff7280"
+context = "The Passover hymn in the rabbis; downloaded text matches the registered hash."

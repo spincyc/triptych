@@ -1,60 +1,292 @@
-schema = 1
+# Source bindings for At the End of Every Why (Claude article).
+#
+# One binding per library record the article quotes or relies on. Scripture
+# verses carry verified; transcriptions and OCR read at the loci named carry
+# inspected. Fingerprints were computed by tools/source-library fingerprint on
+# 2026-12-03.
+
+schema = 2
 record_type = "bindings"
 document = "articles/faith/at-the-end-of-every-why"
 
 [[bindings]]
-source_id = "work.thomas-aquinas.summa-theologiae"
-loci = [
-  "I-II.1.4.corpus",
-  "I-II.1.6.corpus",
-  "I-II.1.7.corpus",
-  "I-II.2.8.corpus",
-  "I-II.3.8.corpus",
-  "I-II.5.5.corpus",
-  "I-II.5.5.reply-2",
-  "I.12.1.corpus",
-  "I.12.2.corpus",
-  "I.12.4.corpus",
-  "I.12.5.corpus",
-  "II-II.17.1.corpus",
-  "II-II.17.2.corpus",
-  "II-II.23.1.sed-contra",
-  "II-II.23.1.corpus",
-  "II-II.23.1.reply-1",
-  "II-II.23.6.corpus",
-  "II-II.23.8.corpus",
-  "II-II.24.2.sed-contra",
-  "II-II.24.2.corpus",
-  "II-II.106.6.reply-2",
-]
-role = "textual-control"
-states = ["cataloged"]
-context = "These loci govern the article's adopted analysis of the last end, beatitude, the vision of God, hope, and charity as friendship: the necessity of a last end (I-II.1.4) with desire under the aspect of good (1.6) and the formal agreement of all (1.7); no created good constituting happiness, with the universal-good and participation argument (2.8); beatitude as vision of the divine essence (3.8); the incapacity of natural powers with the nobility of assisted capacity (5.5 with ad 2); the natural desire and the blessed seeing God's essence (I.12.1), the light of glory (12.2), grace-union (12.4), and the deiform blessed (12.5, quoting 1 Jn 3:2); hope's object and its leaning on the divine help (II-II.17.1) with nothing less than God Himself as its proper hope (17.2); charity as the friendship of man for God founded on communicated beatitude (23.1 with the Jn 15:15 sed contra and the twofold-life reply), its primacy and form-giving role cited summarily (23.6, 23.8); its infusion as participation of the Holy Spirit (24.2 with the Rom 5:5 sed contra); and the inherited gratitude arrow (106.6 ad 2, quoted in Part II and re-read for this part). The authoring agent checked the English Dominican translation at New Advent for every locus and the Corpus Thomisticum Latin for I-II.1.4, 2.8, 3.8, 5.5, I.12.1-2, I.12.5, II-II.17.2, 23.1, and 24.2, all on 2026-07-25 (see research/source-audit.md). This binding remains at the work level; no collation against a printed edition or registered artifact is claimed, and the publication-local check is the verification ceiling asserted here."
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-21-psalms-578f023d"
+loci = ["Ps.21.25", "Ps.30.6", "Ps.40.10", "Ps.115.13"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-03"
+source_fingerprint = "sha256:04b581584ed78f861cef34251b2da71ddc94429cd7228ea8cc6585a2aa4a5a41"
+context = "Douay-Rheims Bible, Challoner revision: verse text quoted in the body."
 
 [[bindings]]
-source_id = "edition.augustine.de-civitate-dei.dods-1871"
-loci = ["22.30"]
-role = "textual-control"
-states = ["cataloged"]
-context = "The article quotes De civitate Dei XXII.30 (God Himself the reward, having promised Himself; 'I shall be their satisfaction'; the end of our desires seen without end, loved without cloy, praised without weariness; one thing to be God, another to be a partaker of God; the perfected freedom unable to sin; good works rather His than ours; the redeemed as the seventh day; 'There we shall rest and see, see and love, love and praise. This is what shall be in the end without end.') from the Dods 1871 translation. The authoring agent located the chapter with scripts/source-library search and read the complete chapter on 2026-07-25 in this edition's tracked transcription artifact (pg45305-body-lf) at lines 21430-21588, the bounds recorded by the passage registered for locus 22.30 with this revision, whose checked transcription of the closing sentences the article's quotation matches exactly. A New Advent cross-check fetch returned content truncated before chapter 30 and is recorded as a failed cross-check, not substituted. This binding records the edition-level dependence without claiming to have replayed any central artifact fingerprint; the publication-local check is the verification ceiling asserted here."
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-26-ecclesiasticus-c9d262f0"
+loci = ["Ecclus.6.11"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-03"
+source_fingerprint = "sha256:3452d146cbe0f6865d02307cba892923e69b6ebdb18489b2dffee07628210ffb"
+context = "Douay-Rheims Bible, Challoner revision: verse text quoted in the body."
 
 [[bindings]]
-source_id = "edition.first-vatican-council.dei-filius.latin-vatican-web-2026-07-24"
-loci = ["complete-text"]
-role = "textual-control"
-states = ["cataloged"]
-context = "The article quotes the chapter 2 supernatural-end sentence (Non hac tamen de causa revelatio absolute necessaria dicenda est, sed quia Deus ex infinita bonitate sua ordinavit hominem ad finem supernaturalem, ad participanda scilicet bona divina, quae humanae mentis intelligentiam omnino superant; siquidem oculus non vidit... 1 Cor. II, 9) and inherits Parts I-II's use of chapters 1 and 3. The authoring agent fetched the same Holy See Latin page publication-locally on 2026-07-25 and extracted the quoted wording verbatim (see research/source-audit.md); the English rendering in the article is a labeled working gloss governed by the Latin, with the internal scriptural clause given in the Douay-Rheims wording of 1 Cor 2:9, separately checked. This binding records the edition-level dependence without claiming to have replayed any central artifact fingerprint; the publication-local check is the verification ceiling asserted here."
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-47-matthew-dd0ba183"
+loci = ["Matt.25.40", "Matt.26.30", "Matt.26.37-50", "Matt.26.72", "Matt.27.46"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-03"
+source_fingerprint = "sha256:ed47ecb092ecb6256fb84450e8ad39d0debf2efe6c65442199a76a7fb1a8b98b"
+context = "Douay-Rheims Bible, Challoner revision: verse text quoted in the body."
+
+[[bindings]]
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-49-luke-d8269c33"
+loci = ["Luke.22.15", "Luke.22.19", "Luke.22.61", "Luke.23.46"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-03"
+source_fingerprint = "sha256:b6acab91674d3bbe04726da30c835175a133104d3db53fcf3f8e45b1d5b4ba6e"
+context = "Douay-Rheims Bible, Challoner revision: verse text quoted in the body."
+
+[[bindings]]
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-50-john-27b8f3ed"
+loci = ["John.13.2-30", "John.13.36-38", "John.14.5-9", "John.14.22-23", "John.15.13-16", "John.16.12-24", "John.16.30", "John.17.1", "John.17.20-26", "John.20.22-23", "John.21.15-19"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-03"
+source_fingerprint = "sha256:4498ea55e49e3577649969ed0bcf456423b8aec2f9edda55586c37190dfe77a4"
+context = "Douay-Rheims Bible, Challoner revision: verse text quoted in the body. Chapters 13-17 read whole."
+
+[[bindings]]
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-52-romans-4d45c497"
+loci = ["Rom.5.5"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-03"
+source_fingerprint = "sha256:1b6036a02c7bcc743d143f4f4e17bb6927cb1f4d8dfff9115aeb3250cf287c64"
+context = "Douay-Rheims Bible, Challoner revision: verse text quoted in the body."
+
+[[bindings]]
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-53-1-corinthians-ffc4f260"
+loci = ["1Cor.11.28-29"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-03"
+source_fingerprint = "sha256:86aa4aafa5cb1a66218d81b3f7735715d33eac0a1b62c9c471499728c0838a11"
+context = "Douay-Rheims Bible, Challoner revision: verse text quoted in the body."
+
+[[bindings]]
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-68-2-peter-287fb5f6"
+loci = ["2Pet.1.4"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-03"
+source_fingerprint = "sha256:190803ef266149b42b448f7f407a0274df8f7bf48b6aca256e0bf56b8db598ab"
+context = "Douay-Rheims Bible, Challoner revision: verse text quoted in the body."
+
+[[bindings]]
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-69-1-john-109bfb9f"
+loci = ["1John.3.2"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-03"
+source_fingerprint = "sha256:49cb9b0f5c004489d8ca8d01109560c49c03b9b6ef95aa7d441c06fb1d9bc9b1"
+context = "Douay-Rheims Bible, Challoner revision: verse text quoted in the body."
+
+[[bindings]]
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-73-apocalypse-9ae5c352"
+loci = ["Apoc.22.3-4"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-03"
+source_fingerprint = "sha256:b28bde358a8ffc3aa2486baeeeda9bb23021b0bab1a8dccd447d33b2f7225cdb"
+context = "Douay-Rheims Bible, Challoner revision: verse text quoted in the body."
+
+[[bindings]]
+source_id = "artifact.nicene-and-post-nicene-fathers.series-1-volume-7.ccel-web-2026-09-17.ccel-text-266502c9"
+loci = ["Augustine, Tractates on the Gospel of John 56.1-4", "Augustine, Tractates on the Gospel of John 66.1-2", "Augustine, Tractates on the Gospel of John 84.1", "Augustine, Tractates on the Gospel of John 85.1", "Augustine, Tractates on the Gospel of John 101.1", "Augustine, Tractates on the Gospel of John 101.4-6", "Augustine, Tractates on the Gospel of John 111.1", "Augustine, Tractates on the Gospel of John 123.4", "Augustine, Homilies on the First Epistle of John 10.3", "Augustine, Homilies on the First Epistle of John 10.8"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:10294711891b3ca7163bf578e02d0a027dbd110257bdaf2fb0b89b65ffe858de"
+context = "NPNF 1st series vol. 7: Augustine on the supper discourse, Peter's denial, the end that satisfies and the one body."
+
+[[bindings]]
+source_id = "artifact.augustine.enarrationes-in-psalmos.english-npnf8-ccel-web-2026-09-05.ccel-npnf108-text-d6841950"
+loci = ["42.16", "44.2"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:0a8fd6a45c963c52d5c8d09497820cfb88e5bf59d3a86a8a573856782e822f37"
+context = "NPNF 1st series vol. 8 (abridged): the cry of forsakenness spoken by the Head in our name. Loci use the edition's Hebrew psalm numbers, Vulgate 41 and 43."
+
+[[bindings]]
+source_id = "artifact.ante-nicene-fathers.volume-1.ccel-web-2026-10-13.ccel-text-ee9c7f0a"
+loci = ["Ignatius, Epistle to the Romans 7 (shorter form)"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:55185d261b4711561d2908f7ad9d4398cd02feb77eac70722120ef8090518990"
+context = "The desire for the bread of God."
+
+[[bindings]]
+source_id = "artifact.ante-nicene-fathers.volume-3.ccel-web-2026-11-30.ccel-text-9299f3fa"
+loci = ["Passion of Perpetua and Felicitas, introductory notice", "Passion of Perpetua and Felicitas I.1", "Passion of Perpetua and Felicitas V.2", "Passion of Perpetua and Felicitas VI.1-3"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:ca9be9b54efffc0238783b8cbfc37eba55d2ef759d86347290a3fd068e8b49d3"
+context = "Felicity's labour and answer; Perpetua lifting her up in the amphitheatre; the date about 202."
+
+[[bindings]]
+source_id = "artifact.john-cassian.conlationes.gibson-english-ccel-2026-11-20.primary-text-c2fddbfe"
+loci = ["IV.2", "IV.3", "IV.4"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:8d9fcdd76a562d5fbb2bec0c60b09f38040d48dae064ff0985a7205ba60ea20a"
+context = "Abbot Daniel on the causes of dryness."
+
+[[bindings]]
+source_id = "artifact.aristotle.ethica-nicomachea.english-ross-1925-mit-complete-2026-12-03.mit-body-623e4971"
+loci = ["VIII.5", "VIII.7"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:082a3a2c94bc4a9b1c10242cd37975be9df675d360261cd2a5c633c1669aa493"
+context = "Friends live together; friendship with God judged impossible. The record was created on the same day by another publication's work."
+
+[[bindings]]
+source_id = "artifact.thomas-aquinas.summa-theologiae.2006-english-dominicans-gutenberg-secunda-secundae.pg18755-body-13b14d17"
+loci = ["II-II.23.1.objection-1", "II-II.23.1.corpus", "II-II.23.1.reply-1", "II-II.23.1.reply-2", "II-II.24.2.corpus"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:a85980f155106dc475c0a698619c509a12e9ec9f175ff42dd4f11734323234e9"
+context = "Charity as friendship founded on the communication of God's happiness, and as a participation of the Holy Ghost."
+
+[[bindings]]
+source_id = "artifact.thomas-aquinas.summa-theologiae.english-dominicans-gutenberg-tertia-2006.pg19950-body-4597132e"
+loci = ["III.73.3.corpus", "III.75.1.corpus", "III.80.4.corpus"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:44bb2918bacdd01a424eae980d78ad285fcea31c85426a00800aafd120952178"
+context = "The Eucharist possessed in desire; Christ's bodily presence and friendship; reception in mortal sin."
+
+[[bindings]]
+source_id = "artifact.thomas-aquinas.super-evangelium-ioannis-lectura.2026-12-02-corpus-thomisticum.chapters-13-17-74f9d4a6"
+loci = ["13.2", "14.3", "14.6", "15.3", "16.6"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:11c57e3169c24bfefd0cc1e3af5abdabe3d0b1de6d3cb1c08fb3d71491252253"
+context = "Latin lectures on the supper discourse, read at the paragraphs used; paraphrased in the body, with one phrase quoted in Latin."
+
+[[bindings]]
+source_id = "artifact.bernard-of-clairvaux.de-diligendo-deo.patmore-1884.ia-ocr-8a4037c2"
+loci = ["I"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:33a7ba7759553b251f15cb3e4acdb0e8fde063c56105412f5717b695fc9c1080"
+context = "God himself the motive of our love to him."
+
+[[bindings]]
+source_id = "artifact.teresa-of-avila.libro-de-la-vida.lewis-zimmerman-1904.ia-ocr-3b63bc87"
+loci = ["7.1", "7.17", "8.1-2", "8.6-10", "11.14-19"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:4bf3afe998c687e14f41c824e9999030dd911161d3699ccd69f1a31259f96334"
+context = "Giving up prayer, prayer as friendship, the dry well. Lewis's hour-glass at 8.10 is not used."
+
+[[bindings]]
+source_id = "artifact.john-of-the-cross.noche-oscura.lewis-zimmerman-1908.ia-ocr-250eb25a"
+loci = ["I.1.2", "I.9.1-13", "I.10.4-5"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:c552ac1f587be3cb505acc273ca338c00a9666d2538b5041e1cb896ae704c33e"
+context = "The weaned child, the three signs, loving attention."
+
+[[bindings]]
+source_id = "artifact.john-of-the-cross.cantico-espiritual.lewis-zimmerman-1909.ia-ocr-f9fb1414"
+loci = ["introduction, p. xvi"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:94a7bb725500d0df22210681cf0557725398916250710b59263fe00310ba263c"
+context = "Magdalen of the Holy Ghost on the poems written in the prison at Toledo."
+
+[[bindings]]
+source_id = "artifact.john-of-the-cross.llama-de-amor-viva.lewis-zimmerman-1919.ia-ocr-1ed85511"
+loci = ["Poems, pp. 273-275"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:d50ff1d17bdad68cf67b9ec55563b53237bcc070c7bfa4237e87532652b28fb1"
+context = "I know the fountain well; the last stanzas checked on the page image of p. 275."
+
+[[bindings]]
+source_id = "artifact.nicene-and-post-nicene-fathers.series-1-volume-14.ccel-web-2026-12-03.homily-70-3d27eea7"
+loci = ["Chrysostom, Homilies on the Gospel of John 70"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:edf955a0c25e138c5b18f1cc25077c25fcf675e759bb93ac76c1f839ccb24235"
+context = "Judas washed first, before Peter."
+
+[[bindings]]
+source_id = "artifact.david-lewis.life-of-st-john-of-the-cross.baker-1897.ia-ocr-521fa0e3"
+loci = ["VII, pp. 105, 109", "VIII, p. 115"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:45010f6214037889e06a2ce814d00b0d6d5ad3c684d014e7b71be39efbc14275"
+context = "Toledo: the feast, the eight months and the fall from the window. Everything else is taken from the depositions."
+
+[[bindings]]
+source_id = "artifact.thomas-nimmo-taylor.soeur-therese-of-lisieux.burns-oates-fifteenth-thousand.ia-djvu-text-ec4a347d"
+loci = ["Autobiography, ch. IX, pp. 138-142", "Autobiography, ch. X, pp. 167-169", "Epilogue, dates of 3 April 1896 and 30 September 1897"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:c79fa8e9a2488991245ab65d7663583a1bc512da3a7f54bba04f37ad8dd59b32"
+context = "The night of the soul and Sister Saint Peter. The words quoted, on pp. 140-142 and 167-169, were checked on the page images of the same scan; the rest was read in the OCR."
 
 [[bindings]]
 source_id = "edition.catholic-church.catechism.english-vatican-web-2026-07-23"
-loci = ["1023-1029", "1718-1729"]
-role = "textual-control"
+loci = ["1023"]
+role = "direct-witness"
 states = ["cataloged"]
-context = "The article quotes CCC 1023 (including its quotation of the Benedictus Deus definition), 1024 (heaven as communion of life and love with the Trinity; ultimate end and fulfillment of the deepest human longings), 1028 (the beatific vision; God opening his mystery and giving the capacity), 1029 (the blessed continuing to fulfill God's will), 1718 (the desire of divine origin), 1720 (the Catechism's own rendering of De civ. Dei 22, 30), 1721-1723, and uses checked readings of 1025-1027 and 1725-1729. The authoring agent fetched the official Vatican English archive pages for these paragraphs publication-locally on 2026-07-25; the registered edition is the 2026-07-23 dated web state, and no material difference was observed at the cited loci. IntraText delivery artifacts (lowercased sentence-initial articles; spaced hyphens for dashes) are recorded in the audit and do not affect any quoted wording. No central artifact fingerprint is claimed; the publication-local check is the verification ceiling asserted here."
+context = "Official English quoted briefly; page __P2M re-read at the Holy See's website on 2026-12-03."
 
 [[bindings]]
-source_id = "edition.benedict-xii.benedictus-deus.latin-denzinger"
-loci = ["complete-text"]
-role = "textual-control"
-states = ["cataloged"]
-context = "The article quotes the central definition of Benedictus Deus (1336) in Latin (vident divinam essentiam visione intuitiva et etiam faciali, nulla mediante creatura in ratione obiecti visi se habente, sed divina essentia immediate se nude, clare et aperte eis ostendente; sunt vere beatae et habent vitam et requiem aeternam) and in the English given by CCC 1023, with remaining renderings as labeled working glosses. The authoring agent read the Latin phrases on 2026-07-25 at a public bilingual transcription of Denzinger-Hunermann nn. 1000-1002 (ldysinger.com), which cites the Denzinger 43rd edition, and consulted the unattributed English translation at papalencyclicals.net as a finding aid only (see research/source-audit.md). This catalog-level binding records the dependence on the received Denzinger Latin text; no printed edition was collated, no artifact is retained or hashed, and the publication-local check is the verification ceiling asserted here."
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-20-job-3d1fe0a4"
+loci = ["Job.10.2", "Job.38.4", "Job.42.5"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-03"
+source_fingerprint = "sha256:2ed5a3d23d0cca2bd42c9b8510c560a4abe5975fa6061714c691b9ee141f86b3"
+context = "Douay-Rheims Bible, Challoner revision: verse text quoted in the body."
+
+[[bindings]]
+source_id = "artifact.teresa-of-avila.libro-de-la-vida.silverio-burgos-1915.ia-ocr-cbaa5aba"
+loci = ["VII, pp. 41-42, 46", "VIII, pp. 55-59", "XI, pp. 79-81"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:9ad35b580d07b813849063adcfbd61e8e6f5a0b584c9e26a1c31c469b641b013"
+context = "The Spanish, read against Lewis. Teresa listens for the clock (p. 58)."
+
+[[bindings]]
+source_id = "artifact.john-of-the-cross.procesos-de-beatificacion.silverio-burgos-1931.ia-ocr-20cb758a"
+loci = ["Martín de la Asunción, pp. 95-96", "Leonor de Jesús, p. 158", "Francisca de San Eliseo, p. 164", "Juan de Santa María, pp. 290-291", "Alonso de la Madre de Dios, pp. 387-388"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:1f142014851736823445199c4816907d647307f209731d8728b885ae6d761c41"
+context = "Toledo: the closet, the prior's visit, our Lady's promise, the rope, the escape, the friars well spoken of."
+
+[[bindings]]
+source_id = "artifact.augustine.in-iohannis-evangelium-tractatus.2026-12-02-augustinus-latin.tractate-101-f1fe5f83"
+loci = ["101.5"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:5d07289c3685da305516ab15c62ed8939322e2ac394081278afa1987239980b5"
+context = "The vision that is wanted for its own sake, and the end that has no end."
+
+[[bindings]]
+source_id = "artifact.therese-of-lisieux.histoire-dune-ame.french-1912-wikisource.chapter-9-115cedb3"
+loci = ["ch. IX"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:62c21bf9abe80c38aa1552fa711a50ee7278c404f4a9d3634ad607f0b7029e3c"
+context = "The French behind 'what I wish to believe', and the souls who lost faith and hope."
+
+[[bindings]]
+source_id = "artifact.john-lightfoot.horae-hebraicae-et-talmudicae.gandell-oxford-1859.ia-djvu-ocr-vol-2-b203446c"
+loci = ["p. 455"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:1102cbd6e49750b421160bd2c39ccb052190b64f8a59fffd62770954d4ff7280"
+context = "The hymn after the supper. The downloaded text matches the registered hash."
