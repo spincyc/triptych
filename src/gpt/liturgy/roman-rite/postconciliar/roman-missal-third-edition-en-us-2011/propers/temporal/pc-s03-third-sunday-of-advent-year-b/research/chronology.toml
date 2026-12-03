@@ -79,7 +79,7 @@ sha256 = "b1926f89059204ac17daa909a741626d00381962a9a6799428ffc54f27808a3e"
 
 [[comparison_dependencies]]
 path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b/research/chronology-profile-comparisons.toml"
-sha256 = "634316e72ac0e2a9b4f763d2378cc449cf6eff95a3bb0c4b2cb3f58fbe80feed"
+sha256 = "b2fa155d08d5a65f8d0962b8f2d50144c03c6170af2b3b9e36d2f493a860fe9d"
 
 [[elements]]
 key = "entrance"
@@ -1508,3 +1508,89 @@ scope = "Phil"
 locus = "Phil.4.5"
 inherited = true
 scope = "Phil"
+
+[[profile_comparisons]]
+book = "Luke"
+key = "luke-canticle"
+element_key = "psalm"
+requested_profile = "catholic-critical-v1"
+relation = "composition"
+subject = "critical.gospel-of-luke"
+status = "composition-only"
+reason = ""
+
+[[profile_comparisons.claims]]
+relation = "composition"
+subject = "critical.gospel-of-luke"
+title = "The Gospel of Luke in the NABRE introduction"
+label = "AD 80–90 proposed by many scholars"
+date = "80 A.D. to 90 A.D."
+precision = "interval"
+disposition = "preferred"
+answerability = "answerable"
+basis_class = "catholic-critical"
+profile = "catholic-critical-v1"
+sources = ["passage.united-states-conference-of-catholic-bishops.new-american-bible-revised-edition.english-usccb-web-2026-07-28.luke-introduction"]
+
+[[profile_comparisons.claims.reaches]]
+locus = "Luke.1.46"
+inherited = true
+scope = "Luke"
+
+[[profile_comparisons.claims.reaches]]
+locus = "Luke.1.47"
+inherited = true
+scope = "Luke"
+
+[[profile_comparisons.claims.reaches]]
+locus = "Luke.1.48"
+inherited = true
+scope = "Luke"
+
+[[profile_comparisons.claims.reaches]]
+locus = "Luke.1.49"
+inherited = true
+scope = "Luke"
+
+[[profile_comparisons.claims.reaches]]
+locus = "Luke.1.50"
+inherited = true
+scope = "Luke"
+
+[[profile_comparisons.claims.reaches]]
+locus = "Luke.1.53"
+inherited = true
+scope = "Luke"
+
+[[profile_comparisons.claims.reaches]]
+locus = "Luke.1.54"
+inherited = true
+scope = "Luke"
+
+[[profile_comparisons]]
+book = "Luke"
+key = "luke-nazareth"
+element_key = "acclamation"
+requested_profile = "catholic-critical-v1"
+relation = "composition"
+subject = "critical.gospel-of-luke"
+status = "composition-only"
+reason = ""
+
+[[profile_comparisons.claims]]
+relation = "composition"
+subject = "critical.gospel-of-luke"
+title = "The Gospel of Luke in the NABRE introduction"
+label = "AD 80–90 proposed by many scholars"
+date = "80 A.D. to 90 A.D."
+precision = "interval"
+disposition = "preferred"
+answerability = "answerable"
+basis_class = "catholic-critical"
+profile = "catholic-critical-v1"
+sources = ["passage.united-states-conference-of-catholic-bishops.new-american-bible-revised-edition.english-usccb-web-2026-07-28.luke-introduction"]
+
+[[profile_comparisons.claims.reaches]]
+locus = "Luke.4.18"
+inherited = true
+scope = "Luke"

@@ -35,6 +35,11 @@ subject_labels:
   critical.second-epistle-of-peter: Second Peter (later author)
   israel.exile.second-isaias-oracles: The prophet of the exile
 contexts:
+  - scope: {book: Is, chapter: 61, first: 10, last: 10}
+    whole_passage: true
+    label: In the response the speaker rejoices in God
+    sources: [bible:douay-rheims:Is.61.10]
+    basis: The refrain takes the speaker's first-person joy in God from the opening of verse 10, before the account of being clothed.
   - scope: {book: Is, chapter: 61, first: 1, last: 11}
     label: Good news of Zion’s release
     sources: [bible:douay-rheims:Is.61.1, bible:douay-rheims:Is.61.2, bible:douay-rheims:Is.61.3, bible:douay-rheims:Is.61.10, bible:douay-rheims:Is.61.11]
@@ -59,6 +64,11 @@ contexts:
     label: At Bethany beyond the Jordan, John answers the envoys from Jerusalem
     sources: [bible:douay-rheims:John.1.19, bible:douay-rheims:John.1.23, bible:douay-rheims:John.1.26, bible:douay-rheims:John.1.28]
     basis: The evangelist distinguishes the place where John baptizes from the city that sent the priests and Levites. The meeting beginning the next day belongs to another scene.
+  - scope: {book: Phil, chapter: 4, first: 4, last: 5}
+    whole_passage: true
+    label: Paul calls the Philippians to rejoice because the Lord is near
+    sources: [bible:douay-rheims:Phil.1.1, bible:douay-rheims:Phil.4.4, bible:douay-rheims:Phil.4.5]
+    basis: The Entrance joins the repeated invitation to joy in verse 4 to the Lord's nearness in verse 5. The instruction to bring requests to God follows in verse 6.
   - scope: {book: Phil, chapter: 4, first: 4, last: 7}
     label: Paul bids the Philippians rejoice and bring their requests to God
     sources: [bible:douay-rheims:Phil.1.1, bible:douay-rheims:Phil.4.2, bible:douay-rheims:Phil.4.4, bible:douay-rheims:Phil.4.5, bible:douay-rheims:Phil.4.6, bible:douay-rheims:Phil.4.7]
