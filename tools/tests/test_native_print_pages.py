@@ -52,7 +52,16 @@ class PrintPageTests(unittest.TestCase):
         self.assertIn("<h1>Canonical &lt;edition&gt;</h1>", body)
         self.assertIn("ChatGPT edition · Synthesis", body)
         self.assertIn("in your browser", body)
+        self.assertIn("edition’s own fonts and page layout", body)
+        self.assertNotIn("edition's", body)
+        self.assertNotIn("The PDF uses this edition", body)
         self.assertIn("data-native-print-start", body)
+        self.assertIn('class="page-action page-action--pdf native-print-actions__download"', body)
+        self.assertIn('class="native-print-bar" data-native-print-bar role="progressbar" '
+                      'aria-label="PDF generation progress" aria-valuemin="0" aria-valuemax="100" hidden', body)
+        self.assertIn('class="native-print-bar__fill" data-native-print-fill', body)
+        self.assertIn('class="native-print-hint" data-native-print-hint hidden>'
+                      'Keep this tab visible until it finishes.</p>', body)
         self.assertIn("Download earlier TeX PDF", body)
         self.assertIn('href="../../web/gpt/example.html">Read this edition online', body)
         self.assertIn("shared/native-tex.js", page["body_extra"])
@@ -65,6 +74,9 @@ class PrintPageTests(unittest.TestCase):
         page = native.landing(identity, "print/gpt/example-synthesis.html", value, label="Synthesis")
         self.assertNotIn("Read this edition online", page["html"])
         self.assertNotIn("in your browser", page["html"])
+        self.assertIn("edition’s own fonts and page layout", page["html"])
+        self.assertNotIn("edition's", page["html"])
+        self.assertNotIn("The PDF uses this edition", page["html"])
         self.assertNotIn("native-tex.js", page["body_extra"])
         with self.assertRaises(native.NativePrintError):
             native.landing("publication:gpt/held", "print/gpt/held.html", value, label="Held")

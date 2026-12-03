@@ -17,46 +17,61 @@
 ## Reader order
 
 1. Page 1: title and immediate use boundary.
-2. Page 2, `Preparation`: cassock and surplice, joined hands, bows,
-   genuflection, signs of the Cross, and sacristy departure.
-3. Pages 3--9, `Foot/Altar`: arrive and kneel; Psalm 42; the priest's and
-   servers' Confiteors; absolution prayers; then a separate page for the
-   final foot-prayer versicles. Both editions put that complete final lesson
-   on page 9, including its heading and the trainer's corresponding rail.
-4. Pages 10--13, `Readings`: normal places and Kyrie; Collect and Epistle;
-   Missal transfer; Gospel responses, sermon, and Creed.
-5. Pages 14--16: Offertory greeting and cruets; Lavabo; *Orate, fratres*
-   and the complete Preface dialogue.
-6. Pages 17--18, `Canon`: bell plan and elevation assistance.
-7. Pages 19--22, `Communion`: responses after the Canon; faithful-Communion
-   branch and plate service; First-only ablutions; veil and Missal exchange.
-8. Pages 23--25, `Ending`: Postcommunion and dismissal; blessing and Last
-   Gospel responses; Last Gospel facing and the single-file recession.
-9. Page 26: real-church mapping fields and role summary. Page 27: cumulative
-   rehearsal checklist. Page 28: scope, sources, metadata, and rights.
+2. Page 2, `Preparation`: cassock and surplice, joined hands, three bows (head,
+   moderate, and profound), genuflection, signs of the Cross, and sacristy
+   departure (Second leads, First follows, priest with covered chalice).
+3. Pages 3--11, `Foot/Altar`: entrance from sacristy and arrival at the foot
+   (p. 3); kneel and begin prayers (`Introibo`, `Iudica me`, p. 4); continue
+   Psalm 42 (p. 5); repeated `Introibo` and `Adiutorium nostrum` Sign of the
+   Cross (p. 6); priest's Confiteor (priest deeply bowed, servers upright) and
+   `Misereatur tui` (p. 7); servers' Confiteor Part 1 (priest upright, servers
+   deeply bowed striking breast, p. 8); servers' Confiteor Parts 2--3 (p. 9);
+   absolution prayers (p. 10); final foot-prayer versicles moderately bowed
+   together (p. 11).
+4. Pages 12--15, `Readings`: normal places and Kyrie (p. 12); Collect and
+   Epistle (p. 13); Missal transfer and Gospel-opening station (only First
+   stands with the priest at the Gospel side facing him to his left; Second
+   stands on the Epistle side, p. 14); Gospel responses, sermon, and Creed
+   (p. 15).
+5. Pages 16--18: Offertory greeting and cruets (p. 16); Lavabo (p. 17);
+   *Orate, fratres* and complete Preface dialogue (p. 18).
+6. Pages 19--20, `Canon`: bell plan (p. 19) and elevation assistance (p. 20).
+7. Pages 21--24, `Communion`: responses after the Canon including the no-*Amen*
+   warning after *Sed libera nos a malo* (p. 21); faithful-Communion branch and
+   plate service (p. 22); First-only ablutions (p. 23); veil and Missal
+   exchange (p. 24).
+8. Pages 25--27, `Ending`: Postcommunion and dismissal (p. 25); Final Blessing
+   illustration and Last Gospel responses (p. 26); Last Gospel facing and
+   single-file recession (Second leads, First follows, priest with covered
+   chalice, p. 27).
+9. Page 28: real-church mapping fields and role summary. Page 29: cumulative
+   rehearsal checklist. Page 30: scope, sources, metadata, and rights.
 
 Numbered priest-to-server dialogue lanes stay in chronological order.
 The child sees the canonical response and a pronunciation aid when a response
 first occurs; repeats retain the complete cue and response. Meanings and
 correction detail remain in the page-aligned trainer layer instead of competing
 with the child's immediate speaking and movement task.
-Pages 6--7 give the servers' complete Confiteor as three full-width
-phrase-ladder sections. Original front-view sanctuary diagrams appear only where
-positions, step levels, objects, or role traffic materially change.
+Pages 8--9 give the servers' complete Confiteor as three full-width
+phrase-ladder sections. Pencil sanctuary illustrations appear wherever
+positions, step levels, postures, objects, or role traffic materially change.
 
-The continuous route consumes pencil assets `ASG-ART-001`, `ASG-ART-002`,
-`ASG-ART-005`, `ASG-ART-006`, selected `ASG-ART-011`--`ASG-ART-021`,
-`ASG-ART-026`, and the versioned model-correction plates `ASG-ART-027`--`029`
-and `ASG-ART-031`.
-`ASG-ART-027` shows the selected LM-017 opening state: First remains by the
-book while the priest begins reading and Second is laterally clear at the same
-level. `ASG-ART-028` shows the side-by-side Offertory service formation;
-`ASG-ART-029` supplies both First-only ablution moments, and `ASG-ART-031`
-shows the simultaneous veil/Missal exchange. Superseded
-`ASG-ART-012`, `013`, `017`, `018`, and `019` no longer render in Low Mass. TeX supplies semantic role and object labels outside the replacement scenes.
-Departure and close-view captions identify the pictured moment; local routes
-are taught in the words and rehearsed at the actual altar. The series artwork manifest owns the assets'
-provenance, normalized identities, rights, consumers, and review state.
+The continuous route consumes twenty pencil assets: `ASG-ART-001`, `002`,
+`005`, `006`, `011`, `014`, `015`, `020`, `021`, `026`, `027`--`029`, `031`,
+and the six 2026-12-01 additions `ASG-ART-032`--`037` (sacristy entrance,
+*Adiutorium nostrum*, priest's Confiteor, servers' Confiteor, foot-prayer
+versicles, and Final Blessing). `ASG-ART-027` shows the revised LM-017 opening
+state: only First stands with the priest on the Gospel side facing him to his
+left, while Second stands separately on the Epistle side facing the Gospel.
+`ASG-ART-028` shows the side-by-side Offertory service formation with left-arm
+maniple and inboard chalice on the corporal; `ASG-ART-029` supplies both
+First-only ablution moments; `ASG-ART-031` shows the simultaneous veil/Missal
+exchange. Superseded `ASG-ART-012`, `013`, `017`, `018`, and `019` no longer
+render in Low Mass. TeX supplies semantic role and object labels outside the
+scenes. Departure and close-view captions identify the pictured moment; local
+routes are taught in the words and rehearsed at the actual altar. The series
+artwork manifest owns the assets' provenance, normalized identities, rights,
+consumers, and review state.
 
 ## Declared two-server model
 
@@ -91,10 +106,11 @@ markedly lower head position.
 
 Entrance and recession travel is single file and uses the direct route between
 the local sacristy doorway and the foot of the altar; it does not travel
-through the nave. First leads and Second follows. Their picture-right and
-picture-left pairing governs the stationary formation at the foot, not
-side-by-side travel. The actual doorway, turn, stopping point, and reverence
-remain local rehearsal decisions.
+through the nave. Second leads, First follows, and the priest follows both
+carrying the covered chalice. Their picture-right and picture-left pairing
+governs the stationary formation at the foot, not side-by-side travel. The
+actual doorway, turn, stopping point, and reverence remain local rehearsal
+decisions.
 
 ## Branch boundary
 
@@ -151,10 +167,11 @@ manifest. Those records do not imply official or ecclesiastical approval.
 
 ## Current reconstruction and print map
 
-The current source has twenty-eight matched pages. The added preparation
-lesson and explicit final-foot-prayer page supersede the earlier twenty-six-page
-map. The `2026` replacement plates correct actor stations, supported objects,
-fingertip washing, and veiled-chalice placement; the Last Gospel now uses its
-reviewed figurative plate. Historical review entries above describe earlier
-artifacts, not validation of the current bytes. Exact final print receipts
-and page-review results belong to the series production record.
+The current source (2026-12-01) has thirty matched pages, expanding the
+twenty-eight-page map with dedicated illustrations for the right-to-left
+sacristy entrance, *Adiutorium nostrum*, alternating Confiteor postures,
+moderately bowed foot-prayer versicles, and Final Blessing, alongside the
+revised First-only Gospel-opening plate (`ASG-ART-027`) and rubrically
+corrected plates (`020`, `021`, `028`). Historical review entries above
+describe earlier artifacts, not validation of the current bytes. Exact final
+print receipts and page-review results belong to the series production record.

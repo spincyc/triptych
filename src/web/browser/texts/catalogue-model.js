@@ -152,6 +152,8 @@
     return [
       work.leaf,
       work.section,
+      work.category || '',
+      work.kind || '',
       edition.title || '',
       edition.subject || '',
       edition.provider,
@@ -181,6 +183,7 @@
     const kept = [];
     for (const work of works || []) {
       if (state.section && work.section !== state.section) continue;
+      if (state.kind && work.category_id !== state.kind && work.kind !== state.kind) continue;
       const editions = (work.editions || []).filter(function (one) {
         return matches(work, one, state);
       });

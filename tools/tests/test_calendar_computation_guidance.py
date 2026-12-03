@@ -247,6 +247,19 @@ class CalendarComputationGuidanceTest(unittest.TestCase):
     for provider in ("gpt", "claude", "gemini"):
       self.assertIn(f"](../web/{provider}/{leaf}.html)", rows[0])
     self.assertIn("[Seasonal handbooks](#seasonal-handbooks)", landing.split("## Core and Reference Works", 1)[0])
+    self.assertIn("[Sanctuary pictorial dictionaries](#sanctuary-pictorial-dictionaries)", landing.split("## Core and Reference Works", 1)[0])
+    # No manual duplicate anchors beside identical headings; keep legacy seasonal-primers alias.
+    self.assertNotIn('<a id="altar-server-guides"></a>', landing)
+    self.assertNotIn('<a id="sanctuary-pictorial-dictionaries"></a>', landing)
+    # Christmas handbook cue also accompanies the Advent cue without creating a second owner.
+    christmas_leaf = "liturgy/roman-rite/1962/seasons/christmas"
+    self.assertIn("*Christmas handbook*", cue)
+    self.assertIn(f"[Gemini](../web/gemini/{christmas_leaf}.html)", cue)
+    self.assertIn(f"<!-- triptych-publication-reference: gemini:{christmas_leaf} -->", cue)
+    # Non-proper tables use consistent 5-column provider structure and Celebration header on Other Masses.
+    self.assertIn("| Form | ChatGPT | Claude | Gemini | Best for |", landing)
+    self.assertIn("| Edition | ChatGPT | Claude | Gemini | Focus |", landing)
+    self.assertIn("| ID | Celebration | ChatGPT | Claude | Gemini |", landing.split("## Other Masses", 1)[1])
 
     # One owner: the Seasonal Handbooks row, not the cue line.
     from importlib.machinery import SourceFileLoader
@@ -261,6 +274,7 @@ class CalendarComputationGuidanceTest(unittest.TestCase):
     for provider in ("gpt", "claude", "gemini"):
       self.assertEqual(publications[(provider, leaf)]["catalog"], "library/traditional-latin-mass.md")
       self.assertEqual(occurrences[(provider, leaf)], ["library/traditional-latin-mass.md"])
+    self.assertEqual(occurrences[("gemini", christmas_leaf)], ["library/traditional-latin-mass.md"])
 
   def test_postconciliar_seasonal_handbooks(self):
     landing = (ROOT / "library/novus-ordo-liturgy.md").read_text()
@@ -273,7 +287,34 @@ class CalendarComputationGuidanceTest(unittest.TestCase):
     self.assertNotRegex(re.sub(r"\]\([^)]+\)", "]", section), r"\b20\d\d\b")
     leaf = "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/advent"
     self.assertIn(f"](../web/gpt/{leaf}.html)", rows[0])
+    self.assertIn(f"](../web/gemini/{leaf}.html)", rows[0])
+    self.assertNotIn("../pdf/gemini/", rows[0])
     self.assertIn("[Seasonal handbooks](#seasonal-handbooks)", landing.split("## Core", 1)[0])
+    self.assertNotIn('<a id="sanctuary-pictorial-dictionaries"></a>', landing)
+    self.assertIn("| Publication | ChatGPT | Claude | Gemini | Focus |", landing)
+    self.assertIn("| **The Order of Mass** |", landing)
+    # Advent handbook reference cue sits directly above the Sunday Propers Calendar table.
+    calendar = landing.split("## Sunday Propers Calendar", 1)[1].split("### Sunday replacements", 1)[0]
+    before_table, _ = calendar.split("\n| Sunday | ChatGPT |", 1)
+    cue = before_table.rstrip("\n").rsplit("\n", 1)[-1]
+    self.assertTrue(cue.startswith("*Advent handbook*"))
+    for provider, label, prefix in (("gpt", "ChatGPT", ""), ("gemini", "Gemini", "gemini:")):
+      self.assertIn(f"[{label}](../web/{provider}/{leaf}.html)", cue)
+      marker = f"<!-- triptych-publication-reference: {prefix}{leaf} -->"
+      self.assertIn(marker, cue)
+      self.assertEqual(landing.count(marker), 1)
+    from importlib.machinery import SourceFileLoader
+    from importlib.util import module_from_spec, spec_from_loader
+    loader = SourceFileLoader("pc_advent_handbook_catalog", str(ROOT / "tools/public-alpha"))
+    tool = module_from_spec(spec_from_loader(loader.name, loader))
+    loader.exec_module(tool)
+    manifest = tool.load_manifest()
+    primary, providers = tool.declared_providers(manifest)
+    publications = tool.publication_map(manifest)
+    occurrences = tool.catalog_occurrences(primary, providers, publications)[0]
+    for provider in ("gpt", "gemini"):
+      self.assertEqual(publications[(provider, leaf)]["catalog"], "library/novus-ordo-liturgy.md")
+      self.assertEqual(occurrences[(provider, leaf)], ["library/novus-ordo-liturgy.md"])
 
   def test_postconciliar_registry_and_reader_calendar_arithmetic(self):
     registry = (

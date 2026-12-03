@@ -990,6 +990,16 @@ blockquote { margin-left: 0; padding-left: 1rem; border-left: 0.25rem solid var(
   border-color: var(--section-accent, var(--rubric));
   color: var(--section-ink, var(--rubric-dark));
 }
+/* White-section ink (#877545) sits below 4.5:1 AA on surface and white button
+   fills; darken page actions and filled download actions to #70603a (5.64:1 on
+   surface, 6.20:1 with white ink), matching `.section-white .catalogue-table`. */
+.section-white :is(a, button):is(.page-action--pdf, .page-action--print),
+.section-white :is(a, button).page-action:hover:not(:disabled),
+.section-white .native-print-actions .native-print-actions__download,
+.section-white .native-print-bar__fill,
+.section-white .native-print-popover .native-print-popover__action {
+  --section-ink: #70603a;
+}
 :is(a, button).page-action:hover:not(:disabled) {
   --page-action-surface: color-mix(in srgb, var(--section-accent, var(--rubric)) 9%, var(--surface));
   border-color: var(--section-accent, var(--rubric));
@@ -1145,27 +1155,77 @@ a.footnote-backref { text-decoration: none; }
   :is(.catalogue-details-2, .catalogue-details-3, .catalogue-details-4) thead tr { padding-block: 0.3rem; }
   :is(.catalogue-details-2, .catalogue-details-3, .catalogue-details-4) thead th { padding-block: 0.15rem; }
   .catalogue-table-id tbody td:first-child { width: auto; }
-  :is(.catalogue-details-2, .catalogue-details-3, .catalogue-details-4) tr > :first-child { grid-column: 1 / -1; grid-row: 1; }
-  :is(.catalogue-details-2, .catalogue-details-3, .catalogue-details-4) tr > :nth-child(n + 2) { grid-row: 2; }
+  :is(.catalogue-details-2, .catalogue-details-3, .catalogue-details-4):not(.catalogue-table-handbooks) tr > :first-child { grid-column: 1 / -1; grid-row: 1; }
+  :is(.catalogue-details-2, .catalogue-details-3, .catalogue-details-4):not(.catalogue-table-handbooks) tr > :nth-child(n + 2) { grid-row: 2; }
   .catalogue-table-id tr { grid-template-columns: 3rem repeat(var(--catalogue-detail-columns), minmax(0, 1fr)); }
   .catalogue-table-id tr > :first-child { grid-column: 1; }
   .catalogue-table-id tr > :nth-child(2) { grid-column: 2 / -1; grid-row: 1; }
-  .catalogue-table-notes.catalogue-details-2 tr {
+  /* Non-propers ID tables keep detail cells aligned under the title column
+     instead of auto-placing cell 3 into the narrow 3rem ID track. */
+  :where(.catalogue-table-id:not(.catalogue-table-notes)) tr > :nth-child(3) { grid-column: 2; }
+  :where(.catalogue-table-id:not(.catalogue-table-notes)) tr > :nth-child(4) { grid-column: 3; }
+  :where(.catalogue-table-id:not(.catalogue-table-notes)) tr > :nth-child(5) { grid-column: 4; }
+  :where(.catalogue-table-id:not(.catalogue-table-notes)) tr > :nth-child(6) { grid-column: 5; }
+  .catalogue-table-notes.catalogue-details-2:not(.catalogue-table-handbooks) tr {
     grid-template-columns: minmax(3rem, 1fr) minmax(0, 3fr);
   }
-  .catalogue-table-notes.catalogue-details-3 tr {
+  .catalogue-table-notes.catalogue-details-3:not(.catalogue-table-handbooks) tr {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
-  .catalogue-table-notes.catalogue-details-3 tr > :last-child {
+  .catalogue-table-notes.catalogue-details-3:not(.catalogue-table-handbooks) tr > :last-child {
     grid-column: 1 / -1;
     grid-row: 3;
   }
-  .catalogue-table-notes.catalogue-details-4 tr {
+  .catalogue-table-notes.catalogue-details-4:not(.catalogue-table-handbooks) tr {
     grid-template-columns: repeat(3, minmax(0, 1fr));
   }
-  .catalogue-table-notes.catalogue-details-4 tr > :last-child {
+  .catalogue-table-notes.catalogue-details-4:not(.catalogue-table-handbooks) tr > :last-child {
     grid-column: 1 / -1;
     grid-row: 3;
+  }
+  /* Seasonal handbooks list full publication titles per provider; stack each
+     provider row across the full width with an inline provider label so long
+     titles read cleanly at narrow widths without mid-word chopping. */
+  .catalogue-table-handbooks thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+  .catalogue-table-handbooks tbody tr {
+    grid-template-columns: minmax(0, 1fr);
+    padding-block: 0.55rem;
+  }
+  .catalogue-table-handbooks tbody tr > td {
+    grid-column: 1;
+    grid-row: auto;
+    padding-block: 0.22rem;
+    overflow-wrap: break-word;
+  }
+  .catalogue-table-handbooks tbody tr > td:first-child {
+    padding-bottom: 0.35rem;
+  }
+  .catalogue-table-handbooks tbody tr > td[data-label] {
+    display: grid;
+    grid-template-columns: 4.8rem minmax(0, 1fr);
+    align-items: baseline;
+    gap: 0.15rem 0.65rem;
+  }
+  .catalogue-table-handbooks tbody tr > td[data-label]::before {
+    content: attr(data-label);
+    color: var(--table-head-ink);
+    font-family: var(--font-ui);
+    font-size: 0.78rem;
+    font-weight: 600;
+    font-style: normal;
+    letter-spacing: 0.02em;
+  }
+  .catalogue-table-handbooks tbody tr > td:last-child {
+    grid-column: 1;
+    grid-row: auto;
+    padding-top: 0.4rem;
   }
   .catalogue-propers-cycle tr { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .catalogue-propers tr > :nth-last-child(2) { grid-column: 1; }
@@ -1277,6 +1337,12 @@ a.footnote-backref { text-decoration: none; }
      in a worked example — otherwise widens the document and sets every line of
      prose scrolling sideways. */
   body { overflow-wrap: break-word; }
+}
+
+@media (max-width: 24rem) {
+  .catalogue-table-handbooks tbody tr > td[data-label] {
+    grid-template-columns: minmax(0, 1fr);
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
