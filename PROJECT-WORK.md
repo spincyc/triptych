@@ -43,6 +43,13 @@ placed all 31 chronology rows and their key on one letter page. The web
 conversion retained each date, and the 46 other chronology projections
 reproduced byte for byte against their pre-revision tables.
 
+A second review corrected the reading of Mary’s answer in Ambrose and
+Irenaeus and identified Francis’s reflection as his Sunday Angelus address.
+The printed Psalm 89 row now gives both proposals in Haydock, a captive
+mourning Jerusalem’s fall and David speaking as Ethan. Its four dates apply
+to the fall. Registration verified 89 source deliveries, and the research
+preflight passed again. [Interpretation sources](src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/research/interpretations.md)
+
 ## GPT U.S. Third Sunday of Advent, Year B, 13 December 2026
 
 <!-- promised-deliverable: gpt-pc-s03-b-2026-12-13 -->
