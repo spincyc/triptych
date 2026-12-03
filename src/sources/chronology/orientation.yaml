@@ -35,6 +35,30 @@ subject_labels:
   critical.second-epistle-of-peter: Second Peter (later author)
   israel.exile.second-isaias-oracles: The prophet of the exile
 contexts:
+  - scope: {book: 2Kings, chapter: 7, first: 1, last: 16}
+    label: Nathan promises David a house in Jerusalem
+    sources: [bible:douay-rheims:2Kings.7.1, bible:douay-rheims:2Kings.7.2, bible:douay-rheims:2Kings.7.4, bible:douay-rheims:2Kings.7.8, bible:douay-rheims:2Kings.7.11, bible:douay-rheims:2Kings.7.12, bible:douay-rheims:2Kings.7.16]
+    basis: David has brought the ark to Jerusalem and is settled in his house when the divine word redirects his proposal to build a temple.
+  - scope: {book: Ps, chapter: 88, first: 2, last: 29}
+    label: The singer recalls God’s oath to David
+    sources: [bible:douay-rheims:Ps.88.1, bible:douay-rheims:Ps.88.2, bible:douay-rheims:Ps.88.4, bible:douay-rheims:Ps.88.5, bible:douay-rheims:Ps.88.27, bible:douay-rheims:Ps.88.29, bible:douay-rheims:Ps.88.39, bible:douay-rheims:Ps.88.50]
+    basis: The singer repeats the promise to David, including the father-son address and continuing mercy. The title names Ethan. A ruined throne and an appeal for the ancient mercies follow in verses 39–50.
+  - scope: {book: Rom, chapter: 16, first: 25, last: 27}
+    label: Paul closes his letter with praise to God
+    sources: [bible:douay-rheims:Rom.16.25, bible:douay-rheims:Rom.16.26, bible:douay-rheims:Rom.16.27]
+    basis: The doxology addresses the God who can strengthen the Romans, and speaks of the disclosure to the nations in the prophetic writings.
+  - scope: {book: Luke, chapter: 1, first: 26, last: 38}
+    label: Gabriel visits Mary at Nazareth
+    sources: [bible:douay-rheims:Luke.1.26, bible:douay-rheims:Luke.1.27, bible:douay-rheims:Luke.1.32, bible:douay-rheims:Luke.1.33, bible:douay-rheims:Luke.1.35, bible:douay-rheims:Luke.1.36, bible:douay-rheims:Luke.1.38]
+    basis: Luke names the Galilean town, calls Joseph a descendant of David, and places the visit in the sixth month of Elizabeth’s pregnancy.
+  - scope: {book: Is, chapter: 7, first: 14, last: 14}
+    label: Isaiah gives the house of David a sign
+    sources: [bible:douay-rheims:Is.7.1, bible:douay-rheims:Is.7.3, bible:douay-rheims:Is.7.13, bible:douay-rheims:Is.7.14, bible:douay-rheims:Is.7.16]
+    basis: The two kings threaten Jerusalem. Isaiah meets Ahaz at the upper pool and addresses the house of David before announcing Emmanuel.
+  - scope: {book: Is, chapter: 45, first: 8, last: 8}
+    label: Heaven and earth are called to bring forth salvation
+    sources: [bible:douay-rheims:Is.45.1, bible:douay-rheims:Is.45.5, bible:douay-rheims:Is.45.8, bible:douay-rheims:Is.45.13]
+    basis: The oracle addresses Cyrus, names the creator and speaks of release for the captives and the rebuilding of God’s city.
   - scope: {book: Is, chapter: 61, first: 10, last: 10}
     whole_passage: true
     label: In the response the speaker rejoices in God

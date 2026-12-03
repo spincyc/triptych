@@ -507,6 +507,33 @@ events:
             of: life-of-christ.nativity
             statement: when he was twelve years old
           label: "When he was twelve years old"
+  - id: life-of-christ.annunciation
+    title: Gabriel visits Mary at Nazareth
+    dates:
+      - profile: catholic-traditional-v1
+        disposition: preferred
+        basis_class: scripture
+        basis: Luke identifies the sixth month as that of Elizabeth’s pregnancy. Gabriel announces the conception of Jesus at Nazareth before Mary visits Elizabeth. This relative interval supplies no independent calendar year.
+        sources: [bible:douay-rheims:Luke.1.24, bible:douay-rheims:Luke.1.26, bible:douay-rheims:Luke.1.27, bible:douay-rheims:Luke.1.35, bible:douay-rheims:Luke.1.36, bible:douay-rheims:Luke.1.38]
+        date:
+          precision: relative
+          relative: {of: life-of-christ.visitation, statement: "In Elizabeth’s sixth month, before the Visitation"}
+          label: "In Elizabeth’s sixth month"
+
+  - id: israel.divided-kingdom.syro-ephraimite-crisis
+    title: The Syro-Ephraimite war
+    dates:
+      - profile: catholic-critical-v1
+        disposition: preferred
+        basis_class: catholic-critical
+        basis: The NABRE introduction dates the war and explicitly identifies it as the original occasion of the oracles in Isaiah 7–8 addressed to Ahaz. The interval dates the crisis; the particular day of the sign remains unspecified.
+        sources: [passage.united-states-conference-of-catholic-bishops.new-american-bible-revised-edition.english-usccb-web-2026-09-21.isaiah-introduction, bible:douay-rheims:Is.7.1, bible:douay-rheims:Is.7.3, bible:douay-rheims:Is.7.13, bible:douay-rheims:Is.7.14]
+        date:
+          precision: interval
+          from: {year: 735, era: bc}
+          to: {year: 732, era: bc}
+          label: "735–732 B.C."
+
   - id: life-of-christ.visitation
     title: Mary visits Elizabeth
     dates:
@@ -4565,6 +4592,19 @@ events:
           from: {year: 1055, era: bc}
           to: {year: 1015, era: bc}
           label: "reigned from 1055 to 1015 B.C."
+
+  - id: israel.monarchy.nathan-dynastic-oracle
+    title: Nathan announces a dynasty to David in Jerusalem
+    dates:
+      - profile: catholic-traditional-v1
+        disposition: preferred
+        basis_class: scripture
+        basis: The ark is already in the city of David. Nathan receives the oracle at night after the king has taken up residence and gained rest from his enemies. The narrative places the promise within the Jerusalem reign without naming a regnal year.
+        sources: [bible:douay-rheims:2Kings.5.5, bible:douay-rheims:2Kings.6.16, bible:douay-rheims:2Kings.7.1, bible:douay-rheims:2Kings.7.2, bible:douay-rheims:2Kings.7.4, bible:douay-rheims:2Kings.7.11, bible:douay-rheims:2Kings.7.16]
+        date:
+          precision: relative
+          relative: {of: israel.monarchy.david-reign, statement: "After the ark enters Jerusalem, during David’s reign"}
+          label: "After the ark enters Jerusalem"
 
   - id: israel.monarchy.david-reign
     title: The reign of David

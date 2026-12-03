@@ -439,6 +439,21 @@ units:
           from: {year: 64, era: ad}
           label: "the year 64 is the most probable date"
 
+  - id: critical.romans-from-greece
+    title: Paul writes Romans from Greece, probably Corinth
+    scope: {book: Rom}
+    dates:
+      - profile: catholic-critical-v1
+        disposition: preferred
+        basis_class: catholic-critical
+        basis: The NABRE introduction places Paul's writing from Greece, likely Corinth, between A.D. 56 and 58, before his trip to Jerusalem with the collection. The date belongs to the letter, without determining the separate textual history of its doxology.
+        sources: [artifact.united-states-conference-of-catholic-bishops.new-american-bible-revised-edition.2026-12-03-usccb-web.romans-introduction-99ec3a39]
+        date:
+          precision: interval
+          from: {year: 56, era: ad}
+          to: {year: 58, era: ad}
+          label: "A.D. 56–58"
+
   - id: composition.epistle-to-the-romans
     title: The Epistle to the Romans
     scope: {book: Rom}

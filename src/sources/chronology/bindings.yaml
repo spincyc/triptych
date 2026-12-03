@@ -8,6 +8,24 @@ numbering: vulgate
 updated: '2026-11-02'
 bindings:
   - relation: narrated-event
+    event: israel.monarchy.nathan-dynastic-oracle
+    scope: {book: 2Kings, chapter: 7, first: 1, last: 17}
+    sources: [bible:douay-rheims:2Kings.5.5, bible:douay-rheims:2Kings.6.16, bible:douay-rheims:2Kings.7.1, bible:douay-rheims:2Kings.7.2, bible:douay-rheims:2Kings.7.4, bible:douay-rheims:2Kings.7.11, bible:douay-rheims:2Kings.7.16]
+    note: The ark is already in the city of David. Nathan receives the oracle at night after the king has taken up residence and gained rest from his enemies. The narrative places the promise within the Jerusalem reign without naming a regnal year.
+
+  - relation: narrated-event
+    event: life-of-christ.annunciation
+    scope: {book: Luke, chapter: 1, first: 26, last: 38}
+    sources: [bible:douay-rheims:Luke.1.24, bible:douay-rheims:Luke.1.26, bible:douay-rheims:Luke.1.27, bible:douay-rheims:Luke.1.35, bible:douay-rheims:Luke.1.36, bible:douay-rheims:Luke.1.38]
+    note: Gabriel speaks the promise beginning at verse 30, explains it, and receives Mary’s answer in verse 38. Verses 26–29 introduce the mission and greeting. Verses 26 and 36 establish the relative date without supplying a calendar year.
+
+  - relation: historical-setting
+    event: israel.divided-kingdom.syro-ephraimite-crisis
+    scope: {book: Is, chapter: 7, first: 1, last: 17}
+    sources: [passage.united-states-conference-of-catholic-bishops.new-american-bible-revised-edition.english-usccb-web-2026-09-21.isaiah-introduction, bible:douay-rheims:Is.7.1, bible:douay-rheims:Is.7.3, bible:douay-rheims:Is.7.13, bible:douay-rheims:Is.7.14]
+    note: The threat to Judah in the reign of Ahaz supplies the original setting of the offered sign. The Christian prophetic referent remains a separate relation.
+
+  - relation: narrated-event
     event: life-of-christ.visitation
     scope: {book: Luke, chapter: 1, first: 39, last: 56}
     sources: [bible:douay-rheims:Luke.1.26, bible:douay-rheims:Luke.1.36, bible:douay-rheims:Luke.1.39, bible:douay-rheims:Luke.1.41, bible:douay-rheims:Luke.1.46, bible:douay-rheims:Luke.1.56, bible:douay-rheims:Luke.1.57]
