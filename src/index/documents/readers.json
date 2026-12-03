@@ -1,5 +1,5 @@
 {
- "generation_commit": "e29ce319bfaa2d67bbfa0e0a80743ae25469ad18",
+ "generation_commit": "54393a9533f3db8d3895d510bdcf7f7eb64610d7",
  "readers": {
   "claude/articles/canon-law/clerical-celibacy-chastity-and-continence": {
    "canonical": "articles/canon-law/clerical-celibacy-chastity-and-continence",
@@ -6284,6 +6284,100 @@
    "source_format": "latex",
    "title": "Abraham and the Daylight Stars"
   },
+  "gemini/articles/scripture/cleopas-emmaus-and-the-two-josephs": {
+   "canonical": "articles/scripture/cleopas-emmaus-and-the-two-josephs",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gemini/articles/scripture/cleopas-emmaus-and-the-two-josephs"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "contents": true,
+    "document": "articles/scripture/cleopas-emmaus-and-the-two-josephs",
+    "eligibility": "eligible",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-03",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gemini/articles/scripture/cleopas-emmaus-and-the-two-josephs/generation-metadata.tex",
+    "src/gemini/articles/scripture/cleopas-emmaus-and-the-two-josephs/main.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gemini/articles/scripture/cleopas-emmaus-and-the-two-josephs",
+    "src/common"
+   ],
+   "document": "articles/scripture/cleopas-emmaus-and-the-two-josephs",
+   "edition": "main",
+   "entrypoint": "src/gemini/articles/scripture/cleopas-emmaus-and-the-two-josephs/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gemini/articles/scripture/cleopas-emmaus-and-the-two-josephs",
+   "kind": "article-scripture",
+   "provider": "gemini",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Cleopas, Emmaus, and the Two Josephs"
+  },
+  "gemini/articles/scripture/john-6-bread-from-heaven": {
+   "canonical": "articles/scripture/john-6-bread-from-heaven",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gemini/articles/scripture/john-6-bread-from-heaven"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "contents": true,
+    "document": "articles/scripture/john-6-bread-from-heaven",
+    "eligibility": "eligible",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-03",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gemini/articles/scripture/john-6-bread-from-heaven/generation-metadata.tex",
+    "src/gemini/articles/scripture/john-6-bread-from-heaven/main.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gemini/articles/scripture/john-6-bread-from-heaven",
+    "src/common"
+   ],
+   "document": "articles/scripture/john-6-bread-from-heaven",
+   "edition": "main",
+   "entrypoint": "src/gemini/articles/scripture/john-6-bread-from-heaven/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gemini/articles/scripture/john-6-bread-from-heaven",
+   "kind": "article-scripture",
+   "provider": "gemini",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Bread from Heaven: John 6, Bethlehem, and the Manger"
+  },
   "gemini/articles/scripture/the-linen-cloths-at-the-empty-tomb": {
    "canonical": "articles/scripture/the-linen-cloths-at-the-empty-tomb",
    "command": [
@@ -6424,6 +6518,100 @@
    "release_status": "alpha",
    "source_format": "latex",
    "title": "Pope Saint Gregory the Great: Monk, Pastor, and Consul of God"
+  },
+  "gemini/biographies/saint-john-chrysostom": {
+   "canonical": "biographies/saint-john-chrysostom",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gemini/biographies/saint-john-chrysostom"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "contents": true,
+    "document": "biographies/saint-john-chrysostom",
+    "eligibility": "eligible",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-03",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gemini/biographies/saint-john-chrysostom/generation-metadata.tex",
+    "src/gemini/biographies/saint-john-chrysostom/main.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gemini/biographies/saint-john-chrysostom",
+    "src/common"
+   ],
+   "document": "biographies/saint-john-chrysostom",
+   "edition": "main",
+   "entrypoint": "src/gemini/biographies/saint-john-chrysostom/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gemini/biographies/saint-john-chrysostom",
+   "kind": "biography",
+   "provider": "gemini",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Saint John Chrysostom: Preacher of Antioch, Archbishop of Constantinople, and Doctor of the Church"
+  },
+  "gemini/biographies/saint-john-of-damascus": {
+   "canonical": "biographies/saint-john-of-damascus",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gemini/biographies/saint-john-of-damascus"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "contents": true,
+    "document": "biographies/saint-john-of-damascus",
+    "eligibility": "eligible",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-03",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gemini/biographies/saint-john-of-damascus/generation-metadata.tex",
+    "src/gemini/biographies/saint-john-of-damascus/main.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gemini/biographies/saint-john-of-damascus",
+    "src/common"
+   ],
+   "document": "biographies/saint-john-of-damascus",
+   "edition": "main",
+   "entrypoint": "src/gemini/biographies/saint-john-of-damascus/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gemini/biographies/saint-john-of-damascus",
+   "kind": "biography",
+   "provider": "gemini",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Saint John of Damascus: Monk of Palestine, Defender of Icons, and Doctor of the Church"
   },
   "gemini/devotions/novenas/00-ascension-to-pentecost": {
    "canonical": "devotions/novenas/00-ascension-to-pentecost",
@@ -6612,6 +6800,53 @@
    "release_status": "alpha",
    "source_format": "latex",
    "title": "The Vulgate: From Old Latin Plurality and Jerome's Workshop to the Nova Vulgata"
+  },
+  "gemini/history/catholic-exorcism/01-history-and-current-practice": {
+   "canonical": "history/catholic-exorcism/01-history-and-current-practice",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gemini/history/catholic-exorcism/01-history-and-current-practice"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "contents": true,
+    "document": "history/catholic-exorcism/01-history-and-current-practice",
+    "eligibility": "eligible",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-03",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gemini/history/catholic-exorcism/01-history-and-current-practice/generation-metadata.tex",
+    "src/gemini/history/catholic-exorcism/01-history-and-current-practice/main.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gemini/history/catholic-exorcism/01-history-and-current-practice",
+    "src/common"
+   ],
+   "document": "history/catholic-exorcism/01-history-and-current-practice",
+   "edition": "main",
+   "entrypoint": "src/gemini/history/catholic-exorcism/01-history-and-current-practice/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gemini/history/catholic-exorcism/01-history-and-current-practice",
+   "kind": "history-account",
+   "provider": "gemini",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Catholic Exorcism: History, Discipline, and Pastoral Practice"
   },
   "gemini/liturgy/roman-rite/1962/propers/temporal/01-first-sunday-of-advent": {
    "canonical": "liturgy/roman-rite/1962/propers/temporal/01-first-sunday-of-advent",
@@ -7354,6 +7589,53 @@
    "source_format": "latex",
    "title": "Keeping Christmas: A Companion to the 1962 Roman Rite"
   },
+  "gemini/liturgy/roman-rite/comparative/two-missals-one-sacrifice": {
+   "canonical": "liturgy/roman-rite/comparative/two-missals-one-sacrifice",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gemini/liturgy/roman-rite/comparative/two-missals-one-sacrifice"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "contents": true,
+    "document": "liturgy/roman-rite/comparative/two-missals-one-sacrifice",
+    "eligibility": "eligible",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-03",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gemini/liturgy/roman-rite/comparative/two-missals-one-sacrifice/generation-metadata.tex",
+    "src/gemini/liturgy/roman-rite/comparative/two-missals-one-sacrifice/main.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gemini/liturgy/roman-rite/comparative/two-missals-one-sacrifice",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/comparative/two-missals-one-sacrifice",
+   "edition": "main",
+   "entrypoint": "src/gemini/liturgy/roman-rite/comparative/two-missals-one-sacrifice/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gemini/liturgy/roman-rite/comparative/two-missals-one-sacrifice",
+   "kind": "mass-comparison",
+   "provider": "gemini",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Two Missals, One Sacrifice: The 1962 and Postconciliar Roman Missals Compared"
+  },
   "gemini/liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/roman-sanctuary-dictionary/altar-server": {
    "canonical": "liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/roman-sanctuary-dictionary/altar-server",
    "command": [
@@ -7889,6 +8171,53 @@
    "source_format": "latex",
    "title": "The Watch of the Coming Lord: A Handbook for Advent in the Postconciliar Roman Rite"
   },
+  "gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/christmas": {
+   "canonical": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/christmas",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/christmas"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "contents": true,
+    "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/christmas",
+    "eligibility": "eligible",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-03",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/christmas/generation-metadata.tex",
+    "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/christmas/main.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/christmas",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/christmas",
+   "edition": "main",
+   "entrypoint": "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/christmas/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/christmas",
+   "kind": "seasonal-handbook-postconciliar",
+   "provider": "gemini",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "The Word Made Flesh: A Handbook for Christmas Time in the Postconciliar Roman Rite"
+  },
   "gemini/theology/angelology": {
    "canonical": "theology/angelology",
    "command": [
@@ -8029,6 +8358,53 @@
    "release_status": "alpha",
    "source_format": "latex",
    "title": "The Dwelling of the Living God: The Ark of the Covenant and the Mother of the Lord"
+  },
+  "gemini/theology/mariology/guadalupe": {
+   "canonical": "theology/mariology/guadalupe",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gemini/theology/mariology/guadalupe"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "contents": true,
+    "document": "theology/mariology/guadalupe",
+    "eligibility": "eligible",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-03",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gemini/theology/mariology/guadalupe/generation-metadata.tex",
+    "src/gemini/theology/mariology/guadalupe/main.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gemini/theology/mariology/guadalupe",
+    "src/common"
+   ],
+   "document": "theology/mariology/guadalupe",
+   "edition": "main",
+   "entrypoint": "src/gemini/theology/mariology/guadalupe/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gemini/theology/mariology/guadalupe",
+   "kind": "marian-apparition",
+   "provider": "gemini",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Our Lady of Guadalupe: History, Documentary Strata, Inculturated Theology, Sacred Image, and Ecclesial Judgment"
   },
   "gemini/theology/mariology/immaculate-conception": {
    "canonical": "theology/mariology/immaculate-conception",
@@ -8174,6 +8550,57 @@
    "release_status": "alpha",
    "source_format": "latex",
    "title": "The Seven Sacraments"
+  },
+  "gemini/theology/virtues": {
+   "canonical": "theology/virtues",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gemini/theology/virtues"
+   ],
+   "declaration": {
+    "basis": "wide-matrix",
+    "blocking_constructs": [
+     "landscape"
+    ],
+    "contents": true,
+    "document": "theology/virtues",
+    "eligibility": "conditional",
+    "rationale": "Appendix B sets the fifty-one-row Synoptic Table of the Virtues in a five-column landscape table; the web reader renders it as a scrollable wide table.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-03",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gemini/theology/virtues/generation-metadata.tex",
+    "src/gemini/theology/virtues/main.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gemini/theology/virtues",
+    "src/common"
+   ],
+   "document": "theology/virtues",
+   "edition": "main",
+   "entrypoint": "src/gemini/theology/virtues/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gemini/theology/virtues",
+   "kind": "virtues",
+   "provider": "gemini",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "The Virtues: An Aristotelian, Augustinian, and Thomistic Reference Work"
   },
   "gpt/articles/canon-law/clerical-celibacy-chastity-and-continence": {
    "canonical": "articles/canon-law/clerical-celibacy-chastity-and-continence",
