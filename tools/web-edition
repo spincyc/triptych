@@ -1262,6 +1262,13 @@ def assemble(
             raise ConversionError(f"cannot resolve \\input{{{name}}}")
         target = target.resolve()
         nested = assembly.read_text(target)
+        if target == (SRC / "common/chronology-passage-table.tex").resolve():
+            # The PDF measures and spans cells. The web reader uses the shared
+            # accessible three-column table and the same generated row data.
+            nested = (r"\newcommand{\chronologystartpassage}[1]{#1}" "\n"
+                      r"\newcommand{\chronologypassagecells}[2]{#1 & #2}" "\n"
+                      r"\newcommand{\chronologyendpassage}[1]{}" "\n"
+                      r"\newenvironment{chronologypassagetable}{}{}")
         nested = select_web_branches(nested, proper=proper)
         if seen is not None:
             seen[target] = nested
@@ -1385,10 +1392,19 @@ def expand_chronology_annotations(
         if key.strip() not in orientation:
             raise ConversionError(f"no generated chronology orientation row for: {key}")
         projected = chronology_projection(orientation[key.strip()].replace("#1", place))
+        # Keep a real three-column row in HTML for each relation. Print spans
+        # the first cell over all the rows that belong to the same passage.
+        projected = replace_grouped_macro(projected, "chronologystartpassage", 1,
+                                          lambda args: args[0])
+        projected = replace_grouped_macro(projected, "chronologypassagecells", 2,
+                                          lambda args: args[0] + " & " + args[1])
+        projected = projected.replace(r"\chronologyendpassage{}", "")
         cells = re.sub(r"\\\\\*?(?:\[[^]]*\])?\s*%?\s*$", "", projected)
         expected.extend(cell.strip() for cell in split_top_level(cells, re.compile(r"&")))
         return projected
 
+    body = body.replace(r"\begin{chronologypassagetable}", r"\begin{chronologysharedtable}")
+    body = body.replace(r"\end{chronologypassagetable}", r"\end{chronologysharedtable}")
     return replace_grouped_macro(body, "chronologyorientationrow", 2, resolve_row), expected
 
 

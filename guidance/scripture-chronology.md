@@ -1422,6 +1422,10 @@ to just one book of a mixed appointment, the shared print layout widens the
 Context column for its additional profile labels at the same type size. All cells, rows and their order
 are generated. Identical appointments and evidence selections produce identical
 tables across providers; differing appointments or profiles are not harmonized.
+For tables with more than 24 relation/date rows, the print edition gives
+each passage label the height of its complete group. A long date can use
+space beside a short context. Each relation keeps its own date, and the
+web reader retains an ordinary three-column row for each one.
 Preflight refuses altered, reordered, omitted, additional or provider-authored
 rows. `--format table-tex` previews the complete table without writing it.
 

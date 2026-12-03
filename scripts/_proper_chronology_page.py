@@ -595,7 +595,15 @@ def render(found: wiring.AnnotationProjection | None, *, document: str, variant:
             lines.append("\\par}")
     else:
         if not why:
-            lines += ["\\smallskip", "{\\footnotesize\\noindent " + PAGE_LEGEND + " " + PAGE_POINTER + "\\par}"]
+            if wiring.passage_block_table(found):
+                legend = (r"\emph{c.} = approximately. Spans can include gaps; disputed dates have no preferred answer. "
+                          "An author's era does not date a poem.")
+                if any('(derived)' in claim.display_label for row in found.orientation_rows for claim in row.group.claims):
+                    legend += r" \emph{(derived)} marks a calculated date."
+                pointer = r"Sources: see \emph{Scriptural Date and Location} in the full study."
+            else:
+                legend, pointer = PAGE_LEGEND, PAGE_POINTER
+            lines += ["\\smallskip", "{\\footnotesize\\noindent " + legend + " " + pointer + "\\par}"]
         lines.append("\\zlabel{triptych:concise:chronology:end}")
         # Page 2's running head is its own (propers-format's
         # \closerunninghead): a following page with no mark of its own (a

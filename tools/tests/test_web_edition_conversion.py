@@ -168,6 +168,8 @@ def shared_format_files() -> dict[str, str]:
         "propers-format.tex": format_text.replace(
             "\\input{common/chronology-table}", "\\input{studies/subject/chronology-table}"),
         "chronology-table.tex": (ROOT / "src/common/chronology-table.tex").read_text(encoding="utf-8"),
+        "../../../common/chronology-passage-table.tex": (
+            ROOT / "src/common/chronology-passage-table.tex").read_text(encoding="utf-8"),
     }
 
 
@@ -1174,6 +1176,22 @@ class WebEditionConversionTests(unittest.TestCase):
         self.assertNotIn("*[.1em]", markdown)
         self.assertNotIn("chronologyorientationrow", markdown)
         self.assertEqual(markdown.count("Gospel: Matt. 18:23–35"), 1)
+
+    def test_spanning_print_passages_keep_separate_web_dates(self) -> None:
+        import _proper_chronology as chronology
+        document = ("liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/"
+                    "propers/temporal/pc-s04-fourth-sunday-of-advent-year-b")
+        projection = chronology.annotations(chronology.dossier(document, provider="gpt"),
+                                            presentation=chronology.ORIENTATION_V3)
+        table = chronology.render_orientation_table(projection)
+        body = (r"\subsection{Prayer}\label{proper-collect} Prayer." + "\n"
+                + chronology.render_annotations_tex(projection)
+                + table)
+        markdown = self.convert_shared_dossier(body, shared=False)
+        for label in ("Sung Offertory (Gabriel)", "Sung Offertory (Elizabeth)", "Catholic critical"):
+            self.assertIn(label, markdown)
+        self.assertEqual(markdown.replace("\N{NO-BREAK SPACE}", " ").count("A.D. 80–90"), 4)
+        self.assertNotIn("chronologypassage", markdown)
 
     def test_generated_chronology_with_tex_quotation_marks_survives(self) -> None:
         markdown = self.convert(

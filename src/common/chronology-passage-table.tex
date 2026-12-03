@@ -1,0 +1,28 @@
+% In a long appointment list, the passage label spans its relation/date rows.
+% The inner table measures the whole group against the height of the label.
+\newenvironment{chronologypassagetable}
+  {\fontsize{9.5}{11.5}\selectfont\renewcommand{\arraystretch}{1.0}%
+   \setlength{\LTpre}{.1em}\setlength{\LTpost}{0pt}%
+   \begin{longtable}{@{}>{\raggedright\arraybackslash}p{.20\linewidth}@{\hspace{2\tabcolsep}}p{\dimexpr.80\linewidth-2\tabcolsep\relax}@{}}
+   \toprule\textbf{Passage} & \begin{tabular}[t]{@{}p{.38\textwidth}l@{}}\textbf{Context} & \textbf{Date}\end{tabular}\\
+   \midrule\endhead}
+  {\bottomrule\end{longtable}}
+\newcommand{\chronologystartpassage}[1]{#1 &
+  \begin{tabular}[t]{@{}l@{}>{\raggedright\arraybackslash}p{.38\textwidth}>{\raggedright\arraybackslash}p{\dimexpr.42\textwidth-4\tabcolsep\relax}@{}}}
+\newcommand{\chronologyendpassage}[1]{\end{tabular}\\}
+% A short question and a long date may share their unused horizontal space.
+% Keep the usual column boundary whenever the date fits its column.
+\newsavebox{\chronologycontextbox}
+\newsavebox{\chronologydatebox}
+\newcommand{\chronologypassagecells}[2]{%
+  \multicolumn{2}{@{}l@{}}{%
+    \sbox{\chronologycontextbox}{#1}%
+    \sbox{\chronologydatebox}{#2}%
+    \ifdim\wd\chronologydatebox>\dimexpr.42\textwidth-4\tabcolsep\relax
+      \ifdim\dimexpr\wd\chronologycontextbox+\wd\chronologydatebox+2\tabcolsep\relax<\dimexpr.80\textwidth-2\tabcolsep\relax
+        \hbox to \dimexpr.80\textwidth-2\tabcolsep\relax{\usebox{\chronologycontextbox}\hfill\usebox{\chronologydatebox}}%
+      \else\chronologyfixedcells{#1}{#2}\fi
+    \else\chronologyfixedcells{#1}{#2}\fi}}
+\newcommand{\chronologyfixedcells}[2]{%
+  \parbox[t]{.38\textwidth}{\raggedright #1}\hspace{2\tabcolsep}%
+  \parbox[t]{\dimexpr.42\textwidth-4\tabcolsep\relax}{\raggedright #2}}

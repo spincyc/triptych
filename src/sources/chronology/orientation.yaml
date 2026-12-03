@@ -5,6 +5,10 @@ numbering: vulgate
 # Presentation names for these existing temporal subjects. The source title,
 # all original claim labels and source citations remain in the audit record.
 subject_labels:
+  israel.monarchy.nathan-dynastic-oracle: Nathan’s oracle to David, Jerusalem
+  composition.second-book-of-kings: 2 Samuel (2 Kings)
+  israel.exile.third-captivity: Jerusalem falls under Sedecias
+  critical.romans-from-greece: Romans, Greece (probably Corinth)
   israel.prophets.isaias-traditional-era: Isaiah’s ministry
   critical.philippians-imprisonment: Philippians, disputed prison site
   critical.gospel-of-john.final-editing: John
@@ -44,6 +48,7 @@ contexts:
     sources: [bible:douay-rheims:Ps.18.1, bible:douay-rheims:Ps.18.2, bible:douay-rheims:Ps.18.5, bible:douay-rheims:Ps.18.6, bible:douay-rheims:Ps.18.7]
     basis: The heavens speak of the Creator and the sun runs its course. The heading names David and gives no particular occasion.
   - scope: {book: Ps, chapter: 144, first: 18, last: 21}
+    whole_passage: true
     label: The Lord is near those who call on him in truth
     sources: [bible:douay-rheims:Ps.144.1, bible:douay-rheims:Ps.144.18, bible:douay-rheims:Ps.144.21]
     basis: The psalm praises the king, asks all flesh to bless his name and identifies no specific occasion.
@@ -52,7 +57,7 @@ contexts:
     sources: [bible:douay-rheims:Ps.88.1, bible:douay-rheims:Ps.88.2, bible:douay-rheims:Ps.88.4, bible:douay-rheims:Ps.88.5, bible:douay-rheims:Ps.88.27, bible:douay-rheims:Ps.88.29, bible:douay-rheims:Ps.88.39, bible:douay-rheims:Ps.88.50]
     basis: The singer repeats the promise to David, including the father-son address and continuing mercy. The title names Ethan. A ruined throne and an appeal for the ancient mercies follow in verses 39–50.
   - scope: {book: Rom, chapter: 16, first: 25, last: 27}
-    label: Praise for the mystery now revealed. The doxology’s author and date are uncertain
+    label: Doxology of the revealed mystery; author and date uncertain
     sources: [bible:douay-rheims:Rom.16.25, bible:douay-rheims:Rom.16.26, bible:douay-rheims:Rom.16.27, artifact.united-states-conference-of-catholic-bishops.new-american-bible-revised-edition.2026-12-03-usccb-web.romans-16-d85a963b]
     basis: The doxology addresses the God who can strengthen the Romans, and speaks of the disclosure to the nations in the prophetic writings. The NABRE note to Romans 16:25–27 reports the prayer after chapters 14, 15 or 16 and its absence in some manuscripts. It leaves Pauline authorship open. Dates of composition refer to the letter.
   - scope: {book: Luke, chapter: 1, first: 26, last: 38}
@@ -363,7 +368,7 @@ contexts:
 settings:
   israel.exile.third-captivity:
     relation: historical-setting
-    label: possible Babylonian setting for the song of God’s covenant with David. Its occasion is unknown
+    label: possible setting of David’s covenant song; its occasion is unknown
     sources: [passage.george-leo-haydock.douay-rheims-with-haydock-commentary.2014-loreto-feeney-memorial.psalm-88-ethan-attribution-and-reproach, bible:douay-rheims:Ps.88.1, bible:douay-rheims:Ps.88.4, bible:douay-rheims:Ps.88.5, bible:douay-rheims:Ps.88.39]
     basis: Haydock reports both a Babylonian captive lamenting the fall of the monarchy and David writing in Ethan’s person. The title names Ethan and gives no occasion. The dates concern the fall of Jerusalem under the first interpretation.
   life-of-christ.visitation:
