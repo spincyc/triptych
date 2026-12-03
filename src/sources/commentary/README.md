@@ -50,6 +50,12 @@ The completion review covers all 73 books and reports unavailable or restricted
 works and remaining verse gaps. The current operational entry is in the
 [project work register](../../../PROJECT-WORK.md#whole-bible-catena-collection-from-3-december-2026).
 
+When a commentator expounds a clause that occurs only in a Greek witness,
+record the Swete member, native verse and row ordinal. The Sources reader
+links the Greek row to the commentary passage in both directions. Each entry
+identifies whether the reading occurs in the running text or in the apparatus.
+[Native fragment register](septuagint-native-fragments.yaml).
+
 Store dated catalogue searches in `acquisitions/` with the catalogue edition,
 query, date and URL. Link each `catalogue_leads` entry to those searches and
 record its bibliographic locator, Scripture scope, attribution and rights

@@ -133,6 +133,33 @@ class TestExpression(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "stale unit review"):
             self.evaluate()
 
+    def test_native_review_signs_distinct_evidence_and_preserves_canonical_summary(self):
+        finding = {"passage_id": self.passage, "passage_sha256": self.sha[self.passage],
+                   "work_id": "work.a", "edition_id": "edition.a", "locus": "1",
+                   "kind": "septuagint-native", "source_extent": {"physical_line_ranges": [[2, 2]]},
+                   "addresses": [{"member": "Greek", "ordinal": 7, "evidence": "apparatus"}]}
+        native = {self.passage: finding}
+        with self.assertRaisesRegex(ValueError, "conflicting dispositions"):
+            queue.expression_progress(self.root, self.row, self.library, self.edge, self.non, native)
+        self.edge = {}
+        self.row["reviewed"] = ["preface", "1"]
+        assignments = {"preface": [(self.preface, self.sha[self.preface])], "1": [(self.passage, self.sha[self.passage])]}
+        self.row["review_sha256"] = queue.review_digest(
+            self.row["reviewed"], assignments, {**native, **self.non}, self.row["sha256"])
+        def evaluate():
+            return queue.expression_progress(self.root, self.row, self.library, self.edge, self.non, native)
+        result = evaluate()
+        self.assertEqual(result["state"], "all-units-and-edges-verified")
+        self.assertEqual(result["admitted"], {})
+        self.assertEqual(result["non_exegetical"], {"preface": [self.preface]})
+        self.assertEqual(result["native_admitted"], {"1": [finding]})
+        finding["addresses"][0]["evidence"] = "running-text"
+        with self.assertRaisesRegex(ValueError, "stale unit review checksum"):
+            evaluate()
+        finding["passage_sha256"] = "0" * 64
+        with self.assertRaisesRegex(ValueError, "stale or foreign"):
+            evaluate()
+
     def test_signed_units_cannot_hide_a_registered_unreviewed_text(self):
         self.sign()
         (self.root / "passages" / "uncounted.toml").write_text(

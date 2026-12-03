@@ -31,16 +31,10 @@ areas awaiting collation and translation findings independently.
 | Ambrose, *De Ioseph* | Schenkl, CSEL 32.2, pp. 73–122, via the Leipzig edition | All 85 sections in 14 chapters held. The proem has its own disposition. The remaining 84 sections have 221 Scripture ranges across 26 books, including Philemon. The print volume also holds *De patriarchis*. McHugh’s English translation is in copyright. |
 | Augustine, *De Genesi ad litteram imperfectus liber* | Isabella Image, revision 4, 2020 | All 63 printed section labels accounted for, including four prefatory units. The remaining 59 labels map to 46 reader passages. |
 | Augustine, same work in Latin | Zycha, CSEL 28.1, pp. 457–503, and Leipzig TEI | All 16 Latin chapters checked against Harvard and Getty copies. One prefatory chapter and fifteen exegetical chapters are accounted for. The [concordance](src/sources/works/augustine/de-genesi-ad-litteram-imperfectus-liber/editions/zycha-csel-28-1-leipzig-2014/artifacts/zycha-image-concordance-df1db748/concordance.toml) maps the 63 print paragraphs to the English sections. |
+| Augustine, *Locutionum in Heptateuchum libri septem* | Zycha, CSEL 28.1, pp. 505–629, and the complete 2014 Leipzig TEI | The opening notice and 735 numbered observations are accounted for. Of these 736 units, 677 expound 792 discrete Clementine ranges, 54 contain an opening notice or an unglossed lemma, and five expound an independently verified Greek reading. The [native verse links](src/sources/commentary/septuagint-native-fragments.yaml) preserve the Greek row, textual layer and print page. Lienhard’s published English translation has a recorded rights limit. |
 
-Source-level coverage now stands at 3,047 distinct fragments across 53 books.
-The first intake added 110, Augustine’s complete Latin added 15, and
-Ambrose’s *De Ioseph* added 84. Continue the Genesis catalogue search and
-use the three-constituent CSEL 28.1 volume for Augustine’s other Genesis and Heptateuch works. The complete Leipzig witness
-of his *Locutiones* has 735 numbered entries across seven books (213, 160, 62,
-127, 78, 31 and 64). Its 434,770-byte XML has SHA-256
-`0aedd2c35c2d3ef2817ff813b4c9dc913e397ad4fa1f754bac6aa85940a54e5b`.
-Start the Genesis unit review against the shared 1894 scan.
-[Perseus edition record](https://catalog.perseus.org/catalog/urn%3Acts%3AlatinLit%3Astoa0040.stoa070.opp-lat1).
+Source-level coverage now stands at 3,724 distinct fragments across 54 books in the Clementine index. The five Greek-only observations are tracked separately. Before *Locutiones* was added, the count was 3,047 fragments across 53 books. All seven books of the Latin work were checked against the 1894 printing. [Perseus edition record](https://catalog.perseus.org/catalog/urn%3Acts%3AlatinLit%3Astoa0040.stoa070.opp-lat1).
+
 The [Genesis catalogue review](src/sources/commentary/acquisitions/2026-12-03-genesis-catalogues.json)
 accounts for the 92 previously queued Genesis identities and adds six leads,
 including Chrysostom’s eight early sermons. The two works of disputed

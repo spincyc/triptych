@@ -18,6 +18,7 @@ import yaml
 import _catena
 import _catena_scope
 import _reviewed_permissions
+import _septuagint
 
 SCHEMA = "triptych-catena-held-corpus-audit/v1"
 REVIEW_PATH = Path("src/sources/commentary/held-passage-review.yaml")
@@ -160,6 +161,14 @@ def report(root: Path = _catena.ROOT) -> dict[str, Any]:
     blocked = {row["passage_id"]: row for row in edges.get("blocked") or []}
     parallels = {identifier: row["hung"] for row in edges.get("parallels") or []
                  for identifier in row["passage_ids"] if identifier != row["hung"]}
+    try:
+        native = _septuagint.Catalogue(root).native_reviews_by_passage()
+    except (OSError, ValueError, TypeError, KeyError, AttributeError, yaml.YAMLError) as error:
+        native = {}
+        errors.append(f"{_septuagint.NATIVE_FRAGMENTS}: {error}")
+    for identifier in native:
+        if identifier not in kinds["passage"] or identifier in mapped or identifier in blocked or identifier in parallels or identifier in reviews:
+            errors.append(f"{identifier}: missing passage or conflicting disposition for native-only Scripture review")
     # The ordinary gate, rather than a weaker local reconstruction, owns edge
     # admission. Report all errors and preserve the inventory on failure.
     try:
@@ -173,6 +182,7 @@ def report(root: Path = _catena.ROOT) -> dict[str, Any]:
     passages = []
     for identifier, passage in sorted(kinds["passage"].items()):
         edge = mapped.get(identifier)
+        native_review = native.get(identifier)
         edition_id = passage.get("edition_id")
         if passage.get("segment_id"):
             edition_id = (kinds["segment"].get(passage["segment_id"]) or {}).get("edition_id", edition_id)
@@ -184,7 +194,12 @@ def report(root: Path = _catena.ROOT) -> dict[str, Any]:
         decision = scope.work_decision(work_id)
         state = "indexed" if edge else "blocked" if identifier in blocked else (
             "parallel" if identifier in parallels else "unindexed")
-        if edge and not decision["eligible"]:
+        if native_review:
+            if (native_review["work_id"] != owner_id or native_review["edition_id"] != edition_id or
+                    native_review["passage_sha256"] != by_id[identifier]["sha256"]):
+                errors.append(f"{identifier}: native Scripture review disagrees with source inventory")
+            state = "native-indexed"
+        if (edge or native_review) and not decision["eligible"]:
             state = "excluded" if decision["status"] == "excluded" else "scope-unreviewed"
         review = reviews.get(identifier)
         if (review and review.get("disposition") == "direct-commentary"
@@ -214,13 +229,15 @@ def report(root: Path = _catena.ROOT) -> dict[str, Any]:
             gates.append("publication-rights-not-established")
         if not decision["eligible"]:
             gates.append("commentator-" + decision["status"])
+        if native_review and gates:
+            errors.append(f"{identifier}: native Scripture passage fails admission: {', '.join(gates)}")
         row = {
             "passage_id": identifier, "path": by_id[identifier]["path"],
             "sha256": by_id[identifier]["sha256"], "edition_id": edition_id,
-            "owning_work_id": owner_id, "commentator_work_id": work_id if edge else None,
+            "owning_work_id": owner_id, "commentator_work_id": work_id if edge or native_review else None,
             "author": work.get("responsible", ""), "work": work.get("title", ""),
             "language": edition.get("language", ""), "index_state": state,
-            "scripture_applicability": "direct-commentary" if edge else (
+            "scripture_applicability": "direct-commentary" if edge or native_review else (
                 review["disposition"] if review else "unestablished"),
             "commentator_scope": decision,
             "owner_is_container": _catena.is_container_work(kinds["work"].get(owner_id) or {}),
@@ -232,6 +249,8 @@ def report(root: Path = _catena.ROOT) -> dict[str, Any]:
         }
         if edge:
             row.update(_catena._extent_fields(_catena.fragment_extents(edge)))
+        if native_review:
+            row["native_review"] = native_review
         if review:
             row["review"] = review
         if identifier in parallels:
@@ -279,6 +298,7 @@ def report(root: Path = _catena.ROOT) -> dict[str, Any]:
         "passages_by_index_state": dict(sorted(Counter(row["index_state"] for row in passages).items())),
         "passages_by_language": dict(sorted(Counter(row["language"] for row in passages).items())),
         "passages_by_applicability": dict(sorted(Counter(row["scripture_applicability"] for row in passages).items())),
+        "native_only_passages": sum(row["index_state"] == "native-indexed" for row in passages),
         "books_with_fragments": sum(bool(book["fragments"]) for book in books),
         "chapters_with_fragments": sum(bool(chapter["fragments"]) for book in books for chapter in book["chapters"]),
         "verses_with_fragments": sum(chapter["verses_with_fragments"] for book in books for chapter in book["chapters"]),
@@ -289,13 +309,14 @@ def report(root: Path = _catena.ROOT) -> dict[str, Any]:
             lead_counts[scope.lead_decision(lead)["status"]] += 1
     totals["chapter_leads_by_scope"] = dict(sorted(lead_counts.items()))
     inputs = [_catena.EDGES_RELATIVE, _catena.ALIASES_RELATIVE, _catena.INDEX_RELATIVE,
-              _catena.ABSENCES_RELATIVE, REVIEW_PATH,
+              _catena.ABSENCES_RELATIVE, REVIEW_PATH, _septuagint.NATIVE_FRAGMENTS,
               *(Path(path) for path in _catena_scope.INPUTS)]
     return {
         "schema": SCHEMA, "status": "invalid" if errors else "ok", "numbering": _catena._projection.CANONICAL,
         "basis": {
             "manifest_universe": "all *.toml recursively under src/sources/works",
             "edges": _catena.EDGES_RELATIVE.as_posix(),
+            "native_edges": _septuagint.NATIVE_FRAGMENTS.as_posix(),
             "scope": "All registrations and languages; biblical coverage counts only eligible typed fragments.",
             "unindexed_means": "No canonical fragment edge; biblical applicability is unestablished unless separately reviewed. This is not proof of a missing commentary or of no Scripture relevance.",
             "gates_mean": "Recorded impediments, not a complete admission checklist or a new verification event.",

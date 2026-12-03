@@ -36,6 +36,16 @@
   const M = window.ReaderModel;
 
   const SPINE = 'structure/sources/index.json';
+  const NATIVE_SCRIPTURE = 'structure/sources/native-scripture.json';
+  let nativeScripturePromise;
+
+  function nativeScripture() {
+    if (!nativeScripturePromise) {
+      nativeScripturePromise = T.loadJSON(NATIVE_SCRIPTURE).catch(function () { return null; });
+    }
+    return nativeScripturePromise;
+  }
+
   const HISTORY_XREFS = 'structure/act-history/edition-cross-references.json';
   let historyXrefsPromise = null;
 
@@ -309,7 +319,7 @@
     return value;
   }
 
-  async function openEdition(work, edition, wantedPassage, canonicalize) {
+  async function openEdition(work, edition, wantedPassage, canonicalize, nativeKey) {
     printReady = false;
     printing.invalidate();
     const token = T.beginRender();
@@ -328,9 +338,9 @@
     T.clear(elements.reader);
     elements.reader.appendChild(T.el('p', 'placeholder', 'Loading the edition…'));
 
-    let payload;
+    let payload, scripture;
     try {
-      payload = await loadCached(editionCache, 24, path);
+      [payload, scripture] = await Promise.all([loadCached(editionCache, 24, path), nativeScripture()]);
     } catch (error) {
       if (!T.isCurrentRender(token)) return;
       T.clear(elements.reader);
@@ -357,7 +367,15 @@
         return;
       }
     }
-    open = { work: work, edition: edition, payload: payload, at: at };
+    const greek = scripture && scripture.greek_edition_id === edition.id;
+    if (nativeKey && (wantedPassage || !greek || !Object.hasOwn(scripture.rows, nativeKey))) {
+      open = null;
+      T.clear(elements.reader);
+      elements.reader.appendChild(T.el('p', 'error', 'The requested native Greek row has no reviewed entry here.'));
+      return;
+    }
+    open = { work: work, edition: edition, payload: payload, at: at, scripture: scripture,
+             greek: greek, nativeKey: nativeKey || '' };
     // Opening from the finder names the first passage just as exactly as a
     // deep link does. This matters most for a one-passage edition: there is no
     // Next button whose later use could accidentally finish the address.
@@ -435,6 +453,13 @@
     elements.reader.appendChild(historySlot);
     renderHistoryLinks(edition.id, historySlot);
 
+    if (open.greek) {
+      elements.reader.appendChild(renderNativeRows());
+      if (!passages.length || open.nativeKey) {
+        renderApparatus();
+        return;
+      }
+    }
     if (!passages.length) {
       elements.reader.appendChild(
         T.el('p', 'placeholder',
@@ -451,6 +476,63 @@
     elements.reader.appendChild(body);
     renderPassage();
     renderApparatus();
+  }
+
+  function nativeLabel(row) {
+    return row.title + ' ' + (row.chapter ? row.chapter + ':' : '') + row.verse +
+      ' (row ' + row.ordinal + ')';
+  }
+
+  function nativeLink(key, row) {
+    const link = T.el('a', 'native-row-link', nativeLabel(row));
+    link.href = '#' + new URLSearchParams({edition: open.scripture.greek_edition_id, native: key});
+    return link;
+  }
+
+  function renderNativeRows() {
+    const section = T.el('section', 'native-scripture');
+    const rows = open.scripture.rows;
+    if (!open.nativeKey) {
+      section.appendChild(T.el('h3', null, 'Greek passages with commentary'));
+      const list = T.el('ul');
+      for (const [key, row] of Object.entries(rows)) {
+        const item = T.el('li');
+        item.appendChild(nativeLink(key, row));
+        list.appendChild(item);
+      }
+      section.appendChild(list);
+      return section;
+    }
+    const row = rows[open.nativeKey];
+    section.appendChild(T.el('h3', null, nativeLabel(row)));
+    const greek = T.el('p', 'native-running-text', row.text);
+    greek.lang = 'grc';
+    section.appendChild(T.el('p', 'acknowledgement', row.rights_basis));
+    section.appendChild(greek);
+    for (const item of row.commentary) {
+      const link = T.el('a', 'native-commentary-link', item.author + ', ' + item.title + ' ' + item.locus);
+      link.href = '#' + new URLSearchParams({passage: item.passage_id});
+      section.appendChild(link);
+      const layer = {'running-text': 'Running text', 'apparatus': 'Critical apparatus',
+                     'running-text-and-apparatus': 'Running text and critical apparatus'}[item.evidence];
+      section.appendChild(T.el('p', 'native-evidence', layer + '. ' + item.basis));
+      const print = T.el('a', null, 'Swete, printed page ' + item.print_page);
+      print.href = item.print_url;
+      print.rel = 'noreferrer';
+      section.appendChild(print);
+    }
+    return section;
+  }
+
+  function appendNativeReferences(body, passageId) {
+    if (!open.scripture) return;
+    for (const [key, row] of Object.entries(open.scripture.rows)) {
+      if (row.commentary.some(item => item.passage_id === passageId)) {
+        const reference = T.el('p', 'native-source-reference', 'Greek Scripture: ');
+        reference.appendChild(nativeLink(key, row));
+        body.appendChild(reference);
+      }
+    }
   }
 
   function renderHistoryLinks(editionId, host) {
@@ -678,6 +760,7 @@
       prose.appendChild(block);
     }
     body.appendChild(prose);
+    appendNativeReferences(body, passage.id);
     // A successful transport with no body is not a complete printable passage.
     printReady = typeof text.text === 'string' && Boolean(text.text.trim());
 
@@ -802,7 +885,8 @@
       const passage = (open.payload.passages || [])[open.at];
       T.writeHash([
         ['edition', open.edition.id],
-        ['passage', passage ? passage.id : '']
+        ['passage', passage && !open.nativeKey ? passage.id : ''],
+        ['native', open.nativeKey]
       ]);
       return;
     }
@@ -823,7 +907,8 @@
     const passage = open && (open.payload.passages || [])[open.at];
     T.replaceHash([
       ['edition', open && open.edition.id],
-      ['passage', passage ? passage.id : '']
+      ['passage', passage && !open.nativeKey ? passage.id : ''],
+      ['native', open.nativeKey]
     ]);
   }
 
@@ -928,6 +1013,14 @@
     ++finderRequest;
     const editionId = hash.get('edition');
     const passageId = hash.get('passage');
+    const nativeKey = hash.get('native');
+    if (nativeKey && (!editionId || passageId)) {
+      open = null;
+      showReader();
+      T.clear(elements.reader);
+      elements.reader.appendChild(T.el('p', 'error', 'A native Greek row belongs to its stated Scripture edition.'));
+      return;
+    }
     if (editionId || passageId) {
       T.statusLine('Looking up the source address…');
       try { await discovery.all(); }
@@ -942,7 +1035,7 @@
       for (const work of spine.works || []) {
         for (const edition of work.editions || []) {
           if (edition.id === editionId) {
-            await openEdition(work, edition, passageId, true);
+            await openEdition(work, edition, passageId, true, nativeKey);
             return;
           }
         }

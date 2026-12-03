@@ -1,0 +1,21 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.augustine.locutiones-in-heptateuchum.zycha-csel-28-1-leipzig-2014.book-1-c8f16cd1"
+edition_id = "edition.augustine.locutiones-in-heptateuchum.zycha-csel-28-1-leipzig-2014"
+artifact_type = "checked-transcription"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+path = "src/sources/works/augustine/locutiones-in-heptateuchum/editions/zycha-csel-28-1-leipzig-2014/artifacts/book-1-c8f16cd1/text.txt"
+encoding = "utf-8"
+sha256 = "c8f16cd1a446304c68858896768e5b84583e9cdcb322c20e8fe404135b89b87c"
+byte_size = 41620
+source_url = "https://raw.githubusercontent.com/OpenGreekAndLatin/csel-dev/2813e3a52b4206df0324299e5110e5bd0d95cee4/data/stoa0040/stoa070/stoa0040.stoa070.opp-lat1.xml"
+rights_status = "licensed"
+rights_jurisdiction = "International"
+license = "CC-BY-SA-4.0"
+rights_basis = "Adapted from the 2014 University of Leipzig digital edition. Jouve is credited with OCR, correction and encoding of the text edited by Joseph Zycha. The TEI header licenses the digital text under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); the checked transcription is shared on the same terms."
+provenance = "The opening notice and 213 numbered observations of Book I occupy CSEL 28.1, pp. 507–540. The Leipzig TEI was compared with the Harvard and Getty copies of Zycha’s 1894 printing and the corresponding numbered list on Augustinus.it. The two copies of the same printing were used to discriminate transcription errors from readings preserved in print, including mulie at I.77 and nobisum at I.97."
+retrieved = "2026-12-03"
+derived_from = "artifact.augustine.locutiones-in-heptateuchum.zycha-csel-28-1-leipzig-2014.tei-0aedd2c3"
+transformation = "Preserve the opening notice and all 213 numbered sections in order, with one unit per line. Omit running heads, numerals and critical notes. Normalize line layout and quotation marks. Restore Latin and Greek where the print was misread in the digital encoding, including the participle ἰδοῦσα in I.52 and the four Greek contrasts in I.203."
+indexable = true

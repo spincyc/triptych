@@ -22,6 +22,7 @@ import _catena_audit
 import _catena_scope
 import _containment
 import _coverage
+import _septuagint
 
 
 SCHEMA = "triptych-catena-acquisition-queue/v1"
@@ -104,7 +105,8 @@ def review_digest(units, by_unit, edges, artifact_sha256):
     return hashlib.sha256(raw).hexdigest()
 
 
-def expression_progress(root, row, library, edges, non_exegetical):
+def expression_progress(root, row, library, edges, non_exegetical, native_reviews=None):
+    native_reviews = {} if native_reviews is None else native_reviews
     wid, eid, aid = (row[key] for key in ("work_id", "edition_id", "artifact_id"))
     edition = library["editions"].get(eid, {})
     if edition.get("work_id") != wid or aid not in library["artifacts"]:
@@ -158,7 +160,16 @@ def expression_progress(root, row, library, edges, non_exegetical):
         if "inspected" not in record["states"]:
             continue
         passage_sha = hashlib.sha256(raw).hexdigest()
-        if pid in edges and edges[pid]["work_id"] == wid and "verified" in record["states"]:
+        if pid in native_reviews:
+            finding = native_reviews[pid]
+            if pid in edges or pid in non_exegetical:
+                raise ValueError(f"{pid}: conflicting dispositions for a native-only passage")
+            if (finding["passage_sha256"] != passage_sha or finding["work_id"] != wid
+                    or finding["edition_id"] != eid or finding["locus"] != record["locus"]
+                    or "verified" not in record["states"] or not finding["addresses"]):
+                raise ValueError(f"{pid}: stale or foreign native-only Scripture review")
+            evidence[pid] = finding
+        elif pid in edges and edges[pid]["work_id"] == wid and "verified" in record["states"]:
             evidence[pid] = edges[pid]
         elif pid not in edges and pid in non_exegetical:
             finding = non_exegetical[pid]
@@ -192,6 +203,8 @@ def expression_progress(root, row, library, edges, non_exegetical):
         "source": manifest.get("source_url") or manifest.get("path"),
         "segment_id": row.get("segment_id"), "unit_basis": row.get("unit_basis"),
         "units": units, "admitted": {u: [pid for pid, _ in ids if pid in edges] for u, ids in by_unit.items() if any(p in edges for p, _ in ids)},
+        "native_admitted": {u: [native_reviews[pid] for pid, _ in ids if pid in native_reviews]
+                            for u, ids in by_unit.items() if any(p in native_reviews for p, _ in ids)},
         "non_exegetical": {u: [pid for pid, _ in ids if pid in non_exegetical] for u, ids in by_unit.items() if any(p in non_exegetical for p, _ in ids)},
         "reviewed": reviewed, "gaps": gaps, "pending": pending,
         "state": ("all-units-and-edges-verified" if units and len(reviewed) == len(units)
@@ -443,6 +456,7 @@ def report(root=_catena.ROOT, *, book=None, work=None):
             {key: str(row[key]) for key in ("language", "finding", "checked_on", "reason", "note", "acquisition") if key in row})
     non_exegetical = {r["passage_id"]: r for r in _catena._load_yaml(root / _catena_audit.REVIEW_PATH)["reviews"]
                       if r["disposition"] in ("no-scripture-commentary", "incidental-citation")}
+    native_reviews = _septuagint.Catalogue(root).native_reviews_by_passage()
     receipt = read_toml(root / REGISTER)
     if receipt["schema"] != 1:
         raise ValueError(f"{REGISTER}: unsupported schema")
@@ -452,7 +466,8 @@ def report(root=_catena.ROOT, *, book=None, work=None):
         if eid in seen_editions:
             raise ValueError(f"{eid}: expression recorded twice")
         seen_editions.add(eid)
-        entry(expression["work_id"])["expressions"].append(expression_progress(root, expression, library, edges, non_exegetical))
+        entry(expression["work_id"])["expressions"].append(expression_progress(
+            root, expression, library, edges, non_exegetical, native_reviews))
 
     for artifact in library["artifacts"].values():
         if artifact["artifact_type"] == "latin-english-paragraph-concordance":
@@ -547,6 +562,11 @@ def render(payload, *, focused):
                 print(f"  {exp['role']} ({exp['language']}, {exp['storage']}): {exp['state']}, {exp['source']}")
                 if exp["units"]:
                     print(f"  {len(exp['reviewed'])}/{len(exp['units'])} units signed off; next: {', '.join(exp['pending'][:5]) or 'none'}")
+                for unit, findings in exp["native_admitted"].items():
+                    for finding in findings:
+                        for address in finding["addresses"]:
+                            print(f"  {unit}  {address['member']} {address['chapter']}:{address['verse']} "
+                                  f"(row {address['ordinal']}, {address['evidence']})")
                 for unit, reason in exp["gaps"].items():
                     print(f"  {unit} — {reason}")
             for concordance in row.get("concordances", []):

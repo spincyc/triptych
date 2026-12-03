@@ -26,6 +26,9 @@ def resolve(relative: str, root: Path, index) -> bytes | None:
     if not relative.startswith(prefix):
         return None
     reader = _reader()
+    if relative == prefix + 'native-scripture.json':
+        from _septuagint import native_browser_product
+        return reader._serialise(native_browser_product(root, index=index)).encode('utf-8')
     if relative == prefix + 'index.json' or (
             relative.startswith(prefix + 'catalogue/') and relative.endswith('.json')):
         return index.read('src/index/sources/' + relative[len(prefix):])

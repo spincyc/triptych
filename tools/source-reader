@@ -1126,6 +1126,9 @@ def run_structure(arguments: argparse.Namespace) -> dict:
     built = spine(works, counted)
 
     files: dict[str, str] = discovery_files(built)
+    from _septuagint import CROSSWALK, native_browser_product
+    if works and (library.root / CROSSWALK).is_file():
+        files["native-scripture.json"] = _serialise(native_browser_product(library.root))
     for work in works:
         for edition in work["editions"]:
             where = edition["directory"] + edition["file"]

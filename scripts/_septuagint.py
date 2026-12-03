@@ -7,6 +7,7 @@ import hashlib
 import io
 import json
 import tomllib
+from urllib.parse import quote
 from collections import defaultdict
 from functools import cached_property, lru_cache
 from pathlib import Path
@@ -21,6 +22,7 @@ from _safe_files import read_file
 ROOT = Path(__file__).resolve().parents[1]
 SOURCES = Path("src/sources")
 CROSSWALK = SOURCES / "inventories/septuagint-crosswalk-v1.toml"
+NATIVE_FRAGMENTS = SOURCES / "commentary/septuagint-native-fragments.yaml"
 WITNESSES = SOURCES / "commentary/septuagint-book-witnesses.yaml"
 GREEK = SOURCES / "works/swete/old-testament-in-greek/editions/first1kgreek-tei-ed91552c"
 BRENTON = SOURCES / "works/lancelot-brenton/septuagint-english-translation/editions/ebible-eng-brenton"
@@ -44,13 +46,18 @@ def unique_index(items, key):
 class Tables:
     """Read only manifest-owned, rights-cleared, digest-verified files from one edition."""
 
-    def __init__(self, root, edition, edition_id):
+    def __init__(self, root, edition, edition_id, *, index=None):
         self.root = root
         self.id = edition_id
+        self.read = index.read if index is not None else lambda path: read_file(root, path)
         self.paths = {}
         manifests = []
-        for path in sorted((root / edition / "artifacts").glob("*/artifact.toml")):
-            manifest = tomllib.loads(read_file(root, str(path.relative_to(root))).decode())
+        directory = edition / "artifacts"
+        paths = (index.paths(str(directory) + "/", "/artifact.toml") if index is not None else
+                 (str(path.relative_to(root)) for path in (root / directory).glob("*/artifact.toml")))
+        for relative in sorted(paths):
+            path = root / relative
+            manifest = tomllib.loads(self.read(relative).decode())
             require(manifest["edition_id"] == edition_id, f"wrong edition at {path}")
             manifests.append(manifest)
             self.paths[manifest["id"]] = path.parent.relative_to(root)
@@ -69,7 +76,7 @@ class Tables:
         )
         path = Path(item["path"])
         require(path.parent == self.paths[identifier], f"{identifier}: payload outside owning directory")
-        data = read_file(self.root, str(path))
+        data = self.read(str(path))
         require(
             len(data) == item["byte_size"] and hashlib.sha256(data).hexdigest() == item["sha256"],
             f"{identifier}: source bytes differ from manifest",
@@ -81,7 +88,135 @@ class Tables:
         return list(csv.DictReader(io.StringIO(self.data(identifier).decode()), delimiter="\t"))
 
 
-class Catalogue:
+class NativeFragments:
+    """The Greek witness and commentaries linked to its native addresses."""
+
+    def __init__(self, root, greek_id, *, index=None):
+        self.root = root
+        self.read = index.read if index is not None else lambda path: read_file(root, path)
+        self.greek = Tables(root, GREEK, greek_id, index=index)
+        self.greek_index = unique_index(self.greek.index, "member")
+
+    @cached_property
+    def native_fragment_rows(self):
+        register = yaml.safe_load(self.read(str(NATIVE_FRAGMENTS)))
+        require(register["schema"] == 1, "unknown native fragment schema")
+        require(register["greek_edition_id"] == self.greek.id, "native fragments belong to a different edition")
+        by_member = defaultdict(list)
+        seen = set()
+        for row in register["fragments"]:
+            key = row["member"]
+            witness = self.greek_index.get(key)
+            require(witness and witness["artifact_id"] == row["artifact_id"], f"{key}: wrong native row artifact")
+            require(row["evidence"] in {"running-text", "apparatus", "running-text-and-apparatus"},
+                    f"{key}: unknown witness layer")
+            require(row["basis"].strip() and row["print_url"].startswith("https://") and row["print_page"] > 0,
+                    f"{key}: missing edition evidence")
+            ordinal = row["ordinal"]
+            rows = self.greek.rows(row["artifact_id"])
+            require(type(ordinal) is int and 1 <= ordinal <= len(rows), f"{key}: unknown native row {ordinal}")
+            actual = rows[ordinal - 1]
+            require((actual["ordinal"], actual["chapter"], actual["verse"]) ==
+                    (str(ordinal), row["chapter"], row["verse"]), f"{key}: stale native fragment address {ordinal}")
+            identity = (key, ordinal, row["passage_id"])
+            require(identity not in seen, f"{key}: duplicate native fragment {identity}")
+            seen.add(identity)
+            by_member[key].append(row)
+        return by_member
+
+    @lru_cache(maxsize=512)
+    def native_source_passage(self, record_path, passage_id, digest):
+        path = Path(record_path)
+        require(path.is_relative_to(SOURCES / "works") and path.parent.name == "passages" and
+                path.parent.parent.parent.name == "editions" and path.suffix == ".toml",
+                f"{passage_id}: expected a source-library passage manifest")
+        data = self.read(record_path)
+        require(hashlib.sha256(data).hexdigest() == digest, f"{passage_id}: stale native passage review")
+        passage = tomllib.loads(data.decode())
+        edition_dir = path.parent.parent
+        edition = tomllib.loads(self.read(str(edition_dir / "edition.toml")).decode())
+        work = tomllib.loads(self.read(str(edition_dir.parent.parent / "work.toml")).decode())
+        require(passage["record_type"] == "passage" and passage["id"] == passage_id and
+                passage["edition_id"] == edition["id"] and edition["work_id"] == work["id"] and
+                {"inspected", "verified"} <= set(passage["states"]) and passage["text"].strip(),
+                f"{passage_id}: unverified or foreign source passage")
+        return {
+            "passage_id": passage_id,
+            "work_id": work["id"],
+            "edition_id": edition["id"],
+            "title": work["title"],
+            "author": work["responsible"],
+            "locus": passage["locus"],
+            "source_extent": {k: passage[k] for k in ("artifact_id", "artifact_sha256", "segment_id",
+                                                       "physical_line_ranges") if k in passage},
+            "passage_sha256": digest,
+            "source_reader": "sources/#passage=" + quote(passage_id, safe=""),
+        }
+
+    def native_fragments(self, key, chapter=None, verse=None, ordinal=None):
+        matches = []
+        for row in self.native_fragment_rows.get(key, ()):
+            if ((chapter is not None and chapter != row["chapter"]) or
+                    (verse is not None and verse != row["verse"]) or
+                    (ordinal is not None and ordinal != row["ordinal"])):
+                continue
+            passage = self.native_source_passage(row["passage_path"], row["passage_id"], row["passage_sha256"])
+            address = {field: row[field] for field in
+                       ("member", "chapter", "verse", "ordinal", "artifact_id", "evidence",
+                        "print_page", "print_url", "basis")}
+            matches.append({
+                **address, **passage, "greek_edition_id": self.greek.id,
+                "greek_artifact_sha256": self.greek.artifacts[row["artifact_id"]]["sha256"],
+                "native_reader": "sources/#edition=" + quote(self.greek.id, safe="") + "&native=" +
+                                 quote(f"{key}/{row['ordinal']}", safe=""),
+            })
+        return matches
+
+    def native_reviews_by_passage(self):
+        """Pin the source extent and each distinct piece of edition-native evidence."""
+        by_passage = {}
+        for member in sorted(self.native_fragment_rows):
+            for link in self.native_fragments(member):
+                pid = link["passage_id"]
+                record = by_passage.setdefault(pid, {
+                    "kind": "septuagint-native", "work_id": link["work_id"], "edition_id": link["edition_id"],
+                    "passage_id": pid, "passage_sha256": link["passage_sha256"], "locus": link["locus"],
+                    "source_extent": link["source_extent"], "addresses": [],
+                })
+                require(record["passage_sha256"] == link["passage_sha256"],
+                        f"{pid}: inconsistent source passage in native reviews")
+                record["addresses"].append({k: link[k] for k in (
+                    "greek_edition_id", "member", "chapter", "verse", "ordinal", "artifact_id",
+                    "greek_artifact_sha256", "evidence", "print_page", "print_url", "basis")})
+        for record in by_passage.values():
+            record["addresses"].sort(key=lambda a: (a["member"], a["ordinal"]))
+        return by_passage
+
+    def browser_product(self):
+        rows = {}
+        for member in self.native_fragment_rows:
+            for entry in self.native_fragments(member):
+                ordinal = entry["ordinal"]
+                key = f"{member}/{ordinal}"
+                artifact = self.greek.artifacts[entry["artifact_id"]]
+                row = rows.setdefault(key, {
+                    "member": member, "title": self.greek_index[member]["title"], "ordinal": ordinal,
+                    "chapter": entry["chapter"], "verse": entry["verse"],
+                    "text": self.greek.rows(artifact["id"])[ordinal - 1]["text"],
+                    "rights_basis": artifact["rights_basis"], "commentary": [],
+                })
+                row["commentary"].append({k: entry[k] for k in (
+                    "passage_id", "author", "title", "locus", "evidence", "print_page", "print_url", "basis")})
+        return {"greek_edition_id": self.greek.id, "rows": rows}
+
+
+def native_browser_product(root, *, index=None):
+    read = index.read if index is not None else lambda path: read_file(root, path)
+    greek_id = tomllib.loads(read(str(CROSSWALK)).decode())["greek_edition_id"]
+    return NativeFragments(root, greek_id, index=index).browser_product()
+
+
+class Catalogue(NativeFragments):
     def __init__(self, root):
         self.root = root
         self.map = tomllib.loads(read_file(root, str(CROSSWALK)).decode())
@@ -89,9 +224,8 @@ class Catalogue:
         self.native = unique_index(self.map["books"], "member")
         self.all_books = canon_books(root)
         self.canon = {x["token"]: x for x in self.all_books if x["testament"] == "old"}
-        self.greek = Tables(root, GREEK, self.map["greek_edition_id"])
+        super().__init__(root, self.map["greek_edition_id"])
         self.brenton = Tables(root, BRENTON, self.map["brenton_edition_id"])
-        self.greek_index = unique_index(self.greek.index, "member")
         self.english_index = unique_index(self.brenton.index, "token")
         self.english_files = {
             Path(v["path"]).name: k
@@ -348,6 +482,7 @@ class Catalogue:
             "chapter_links": [],
             "canonical_commentary": {},
             "native_commentary": {},
+            "native_fragments": self.native_fragments(key, chapter, verse, ordinal) if side == "native" else [],
         }
         if chapter is not None:
             result["chapter_links"] = self.chapter_links(side, key, chapter)
@@ -646,7 +781,9 @@ class Catalogue:
             read_file(self.root, "docs/septuagint-index.md").decode() == self.markdown(),
             "refresh docs/septuagint-index.md with index-bible septuagint --format markdown",
         )
+        native_count = sum(len(self.native_fragments(member)) for member in self.native_fragment_rows)
         return {
+            "native_fragment_links": native_count,
             "greek_members": len(self.native),
             "greek_rows": sum(int(r["rows"]) for r in self.greek.index),
             "brenton_books": len(self.english_index),
@@ -762,6 +899,14 @@ def render(payload):
             print(f"Book-level commentary witnesses for {t}:")
             for w in cat["book_witnesses"]:
                 print(f"  {w['author']}, {w['title']}  /  {w['locator']}  {w['url']}")
+        for fragment in payload["native_fragments"]:
+            layer = fragment["evidence"].replace("-", " ")
+            print(f"  {fragment['author']}, {fragment['title']} {fragment['locus']}  /  "
+                  f"{fragment['chapter']}:{fragment['verse']} [row {fragment['ordinal']}, {layer}]")
+            print(f"  {fragment['basis']}")
+            print(f"  Swete p. {fragment['print_page']} {fragment['print_url']}")
+            print(f"  Read the Greek row: {fragment['native_reader']}")
+            print(f"  Read the source: {fragment['source_reader']}")
         native_leads = defaultdict(list)
         for k, leads in payload["native_commentary"].items():
             for w in leads:

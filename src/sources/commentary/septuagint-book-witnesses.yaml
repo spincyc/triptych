@@ -11,6 +11,90 @@ schema: 1
 fragment_register: src/sources/commentary/fragment-loci.yaml
 harvest_register: src/sources/commentary/book-commentary-audit.yaml
 witnesses:
+  augustine-locutiones-gen:
+    work_id: work.augustine.locutiones-in-heptateuchum
+    edition_id: edition.augustine.locutiones-in-heptateuchum.zycha-csel-28-1-leipzig-2014
+    artifact_id: artifact.augustine.locutiones-in-heptateuchum.zycha-csel-28-1-leipzig-2014.book-1-c8f16cd1
+    author: Augustine of Hippo
+    title: Locutiones in Heptateuchum, Book 1 (Genesis)
+    edition: Joseph Zycha, CSEL 28.1 (1894); University of Leipzig digital edition, 2014.
+    language: la
+    url: https://archive.org/details/corpusscriptoru10wiengoog/page/n533/mode/1up
+    rights: The 1894 printing is in the US public domain. The Leipzig TEI and the collated reading carry CC BY-SA
+      4.0.
+    tradition: Augustine compares the diction of Genesis in Greek and Latin biblical witnesses.
+  augustine-locutiones-ex:
+    work_id: work.augustine.locutiones-in-heptateuchum
+    edition_id: edition.augustine.locutiones-in-heptateuchum.zycha-csel-28-1-leipzig-2014
+    artifact_id: artifact.augustine.locutiones-in-heptateuchum.zycha-csel-28-1-leipzig-2014.book-2-d1a9d137
+    author: Augustine of Hippo
+    title: Locutiones in Heptateuchum, Book 2 (Exodus)
+    edition: Joseph Zycha, CSEL 28.1 (1894); University of Leipzig digital edition, 2014.
+    language: la
+    url: https://archive.org/details/corpusscriptoru10wiengoog/page/n567/mode/1up
+    rights: The 1894 printing is in the US public domain. The Leipzig TEI and the collated reading carry CC BY-SA
+      4.0.
+    tradition: Augustine compares the diction of Exodus in Greek and Latin biblical witnesses.
+  augustine-locutiones-lev:
+    work_id: work.augustine.locutiones-in-heptateuchum
+    edition_id: edition.augustine.locutiones-in-heptateuchum.zycha-csel-28-1-leipzig-2014
+    artifact_id: artifact.augustine.locutiones-in-heptateuchum.zycha-csel-28-1-leipzig-2014.book-3-3a340572
+    author: Augustine of Hippo
+    title: Locutiones in Heptateuchum, Book 3 (Leviticus)
+    edition: Joseph Zycha, CSEL 28.1 (1894); University of Leipzig digital edition, 2014.
+    language: la
+    url: https://archive.org/details/corpusscriptoru10wiengoog/page/n596/mode/1up
+    rights: The 1894 printing is in the US public domain. The Leipzig TEI and the collated reading carry CC BY-SA
+      4.0.
+    tradition: Augustine compares the diction of Leviticus in Greek and Latin biblical witnesses.
+  augustine-locutiones-num:
+    work_id: work.augustine.locutiones-in-heptateuchum
+    edition_id: edition.augustine.locutiones-in-heptateuchum.zycha-csel-28-1-leipzig-2014
+    artifact_id: artifact.augustine.locutiones-in-heptateuchum.zycha-csel-28-1-leipzig-2014.book-4-e345bf40
+    author: Augustine of Hippo
+    title: Locutiones in Heptateuchum, Book 4 (Numbers)
+    edition: Joseph Zycha, CSEL 28.1 (1894); University of Leipzig digital edition, 2014.
+    language: la
+    url: https://archive.org/details/corpusscriptoru10wiengoog/page/n608/mode/1up
+    rights: The 1894 printing is in the US public domain. The Leipzig TEI and the collated reading carry CC BY-SA
+      4.0.
+    tradition: Augustine compares the diction of Numbers in Greek and Latin biblical witnesses.
+  augustine-locutiones-deut:
+    work_id: work.augustine.locutiones-in-heptateuchum
+    edition_id: edition.augustine.locutiones-in-heptateuchum.zycha-csel-28-1-leipzig-2014
+    artifact_id: artifact.augustine.locutiones-in-heptateuchum.zycha-csel-28-1-leipzig-2014.book-5-cce3d124
+    author: Augustine of Hippo
+    title: Locutiones in Heptateuchum, Book 5 (Deuteronomy)
+    edition: Joseph Zycha, CSEL 28.1 (1894); University of Leipzig digital edition, 2014.
+    language: la
+    url: https://archive.org/details/corpusscriptoru10wiengoog/page/n627/mode/1up
+    rights: The 1894 printing is in the US public domain. The Leipzig TEI and the collated reading carry CC BY-SA
+      4.0.
+    tradition: Augustine compares the diction of Deuteronomy in Greek and Latin biblical witnesses.
+  augustine-locutiones-jos:
+    work_id: work.augustine.locutiones-in-heptateuchum
+    edition_id: edition.augustine.locutiones-in-heptateuchum.zycha-csel-28-1-leipzig-2014
+    artifact_id: artifact.augustine.locutiones-in-heptateuchum.zycha-csel-28-1-leipzig-2014.book-6-0be157bf
+    author: Augustine of Hippo
+    title: Locutiones in Heptateuchum, Book 6 (Joshua)
+    edition: Joseph Zycha, CSEL 28.1 (1894); University of Leipzig digital edition, 2014.
+    language: la
+    url: https://archive.org/details/corpusscriptoru10wiengoog/page/n639/mode/1up
+    rights: The 1894 printing is in the US public domain. The Leipzig TEI and the collated reading carry CC BY-SA
+      4.0.
+    tradition: Augustine compares the diction of Joshua in Greek and Latin biblical witnesses.
+  augustine-locutiones-judg:
+    work_id: work.augustine.locutiones-in-heptateuchum
+    edition_id: edition.augustine.locutiones-in-heptateuchum.zycha-csel-28-1-leipzig-2014
+    artifact_id: artifact.augustine.locutiones-in-heptateuchum.zycha-csel-28-1-leipzig-2014.book-7-d504f878
+    author: Augustine of Hippo
+    title: Locutiones in Heptateuchum, Book 7 (Judges)
+    edition: Joseph Zycha, CSEL 28.1 (1894); University of Leipzig digital edition, 2014.
+    language: la
+    url: https://archive.org/details/corpusscriptoru10wiengoog/page/n646/mode/1up
+    rights: The 1894 printing is in the US public domain. The Leipzig TEI and the collated reading carry CC BY-SA
+      4.0.
+    tradition: Augustine compares the diction of Judges in Greek and Latin biblical witnesses.
   ambrose-ioseph-schenkl:
     work_id: work.ambrose.de-ioseph
     edition_id: edition.ambrose.de-ioseph.2014-leipzig-schenkl-csel-32-2
@@ -252,6 +336,13 @@ witnesses:
 books:
   Gen:
     witnesses:
+    - id: augustine-locutiones-gen
+      status: text-inspected
+      locator: Book 1, §2, printed p. 507
+      url: https://archive.org/details/corpusscriptoru10wiengoog/page/n533/mode/1up
+      evidence: Zycha, CSEL 28.1, Genesis, §2, printed p. 507. Augustine compares the repeated preposition in the birds’
+        relation to the firmament and humanity’s relation to the divine image. He records the rendering ad imaginem
+        in Latin copies.
     - id: ambrose-ioseph-schenkl
       status: text-inspected
       locator: "Chapter 1, §2, printed p. 74"
@@ -294,6 +385,12 @@ books:
     held_example: passage.alcuin-of-york.interrogationes-et-responsiones-in-genesim.latin-migne-pl-100.88
   Ex:
     witnesses:
+    - id: augustine-locutiones-ex
+      status: text-inspected
+      locator: Book 2, §2, printed p. 541
+      url: https://archive.org/details/corpusscriptoru10wiengoog/page/n567/mode/1up
+      evidence: Book 2, entry 2, on Exodus, Zycha, CSEL 28.1 (1894), p. 541. Augustine reads the midwives’ houses as
+        household means, comparing them to Jacob’s own house and the growth of Laban’s wealth.
     - id: augustine-zycha-heptateuch
       edition_id: edition.augustine.quaestiones-in-heptateuchum.zycha-csel-28-2-leipzig-2014
       artifact_id: artifact.augustine.quaestiones-in-heptateuchum.zycha-csel-28-2-leipzig-2014.book-2-questions-1-17-0331b147
@@ -321,6 +418,12 @@ books:
     held_example: passage.irenaeus.adversus-haereses.roberts-rambaut-coxe-anf1-1887.4.14.3.checked
   Lev:
     witnesses:
+    - id: augustine-locutiones-lev
+      status: text-inspected
+      locator: Book 3, §1, printed p. 570
+      url: https://archive.org/details/corpusscriptoru10wiengoog/page/n596/mode/1up
+      evidence: Book 3, entry 1, on Leviticus, Zycha, CSEL 28.1 (1894), p. 570. Augustine studies the wording “Homo
+        ex uobis si obtulerit dona domino a pecoribus…” in the biblical passage.
     - id: augustine-zycha-heptateuch
       edition_id: edition.augustine.quaestiones-in-heptateuchum.zycha-csel-28-2-leipzig-2014
       artifact_id: artifact.augustine.quaestiones-in-heptateuchum.zycha-csel-28-2-leipzig-2014.reviewed-leviticus-questions-fa4cea27
@@ -348,6 +451,12 @@ books:
     held_example: passage.augustine.quaestiones-in-heptateuchum.zycha-csel-28-2-leipzig-2014.3.4
   Num:
     witnesses:
+    - id: augustine-locutiones-num
+      status: text-inspected
+      locator: Book 4, §2, printed p. 582
+      url: https://archive.org/details/corpusscriptoru10wiengoog/page/n608/mode/1up
+      evidence: Book 4, entry 2, on Numbers, Zycha, CSEL 28.1 (1894), p. 582. Augustine studies the wording “Filiis
+        Symeon secundum propinquitates eorum. secundum populos eorum, secundum…” in the biblical passage.
     - id: augustine-zycha-heptateuch
       edition_id: edition.augustine.quaestiones-in-heptateuchum.zycha-csel-28-2-leipzig-2014
       artifact_id: artifact.augustine.quaestiones-in-heptateuchum.zycha-csel-28-2-leipzig-2014.reviewed-numbers-questions-2cfe9f8b
@@ -375,6 +484,12 @@ books:
     held_example: passage.augustine.quaestiones-in-heptateuchum.zycha-csel-28-2-leipzig-2014.4.3
   Deut:
     witnesses:
+    - id: augustine-locutiones-deut
+      status: text-inspected
+      locator: Book 5, §1, printed p. 601
+      url: https://archive.org/details/corpusscriptoru10wiengoog/page/n627/mode/1up
+      evidence: 'Book 5, entry 1, on Deuteronomy, Zycha, CSEL 28.1 (1894), p. 601. Augustine studies the wording “Usque
+        ad flumen magnum, flumen Euphraten. non dixit: usque…” in the biblical passage.'
     - id: ambrose-patriarchis-schenkl
       status: text-inspected
       locator: "Section 59, printed p. 160"
@@ -407,6 +522,12 @@ books:
     held_example: passage.irenaeus.adversus-haereses.roberts-rambaut-coxe-anf1-1887.4.18.1.checked
   Jos:
     witnesses:
+    - id: augustine-locutiones-jos
+      status: text-inspected
+      locator: Book 6, §1, printed p. 613
+      url: https://archive.org/details/corpusscriptoru10wiengoog/page/n639/mode/1up
+      evidence: Book 6, entry 1, on Joshua, Zycha, CSEL 28.1 (1894), p. 613. Augustine studies the wording “Uos autem
+        transibitis expediti priores fratribus uestris, omnis fortis…” in the biblical passage.
     - id: challoner-old-testament-notes
       status: text-inspected
       locator: Josue 8:12, verse annotation
@@ -434,6 +555,12 @@ books:
     held_example: passage.augustine.quaestiones-in-heptateuchum.zycha-csel-28-2-leipzig-2014.6.1
   Judg:
     witnesses:
+    - id: augustine-locutiones-judg
+      status: text-inspected
+      locator: Book 7, §1, printed p. 620
+      url: https://archive.org/details/corpusscriptoru10wiengoog/page/n646/mode/1up
+      evidence: Book 7, entry 1, on Judges, Zycha, CSEL 28.1 (1894), p. 620. Augustine studies the wording “Et factum
+        est, postquam defunctus est Iesus, interrogabant filii…” in the biblical passage.
     - id: challoner-old-testament-notes
       status: text-inspected
       locator: Judges 13:13, verse annotation
