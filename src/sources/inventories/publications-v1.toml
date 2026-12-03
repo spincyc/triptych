@@ -4,8 +4,8 @@ provider = "gpt"
 audited_on = "2026-12-02"
 discovery_rule = "src/gpt/**/main.tex"
 publication_count = 166
-source_surface_file_count = 4392
-snapshot = "sha256:e7a4d391bd338f72b9daf445c4143d8198e7c0b17df94a0d78ad38e948eeb6a6"
+source_surface_file_count = 4402
+snapshot = "sha256:436eccacafe712efe04af114dc70a6b1f4c8e4aaa542a1230c01b11b205a2691"
 
 [[owners]]
 id = "owner.articles.faith.four-last-things"
@@ -22379,13 +22379,25 @@ owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-201
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b/evaluations/blocking-findings-v1.toml"
-sha256 = "b65495589287a71ae5129b4698fee6ccaf4fb704a90add7de99922206129feab"
+sha256 = "1633fad9c9bce0609aa7e3f52eb34095b23a1838023b13a0157c711c0a5b84f9"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b/generated/scriptural-date-location-page.tex"
+sha256 = "7ad76288cc772fa35ca04c1227ef03e2a36b80ec5e30a700ecf8a63ccd3febcb"
 kind = "rendered-content"
 owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b"]
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b/generated/scriptural-date-location.tex"
 sha256 = "4de3a42983fd3671cd35ddfe2ed9309549dd8bbfec63bbd5d5f4a2ee3e93a482"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b/homily.tex"
+sha256 = "f3508e3ea9c3d32c3cbefa22d7186de3e9fb858a7673da230e67ebfbb64259a6"
 kind = "rendered-content"
 owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b"]
 
@@ -22415,7 +22427,7 @@ owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-201
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b/publication.toml"
-sha256 = "89f225f333af6487328a6e44fb73cb6db730ed996c0a1e2ea967684788e3699c"
+sha256 = "efafee3f06327d307c259b26575bfa755d4a45a8e4ee527d40cc7e83742dd56f"
 kind = "publication-contract"
 owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b"]
 
@@ -22457,13 +22469,13 @@ owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-201
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b/research/interpretations.md"
-sha256 = "1c5ce6512a8ee6adaad0c0b3cf00ff7d9d21b94160df9ea44b17ccc16104575d"
+sha256 = "808965e443d7888752b371166be02e4d472b9ea242048261b5c9d6745a7945ef"
 kind = "research-record"
 owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b"]
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b/research/production-review.md"
-sha256 = "acbf670da49b31744721778531274fd35ebc0ba103d5d4c930d1bdc33785fcc9"
+sha256 = "d1851757bbd0def29ea34226e6db3215f21192b840b8ff315816e2d6278c9672"
 kind = "research-record"
 owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b"]
 
@@ -22475,19 +22487,19 @@ owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-201
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b/research/scope.md"
-sha256 = "c2a69af69cf8da1809766d16be0705b3e87d4f24965514dbc990418f96bafc35"
+sha256 = "ba59ae624996e2d44d7828ce0b510017881661069d67e21fca3aec055760cf41"
 kind = "research-scope"
 owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b"]
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b/research/source-bindings.toml"
-sha256 = "1c52b78a6b341cba832e4af7a4654828945c81656e7d66b83203e64463849102"
+sha256 = "b3d1d9114bba7db7255d1077d175d922f2fa959e77cc4bc60db763cee97c4fe7"
 kind = "source-binding"
 owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b"]
 
 [[files]]
 path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b/research/source-dispositions.toml"
-sha256 = "71fa6ff7b1d41a95657897f4114c4fd08265cfcc509db727d94404bb1f06df4c"
+sha256 = "9c757ffdff15eac1bc9c13a13d47e76809440baa0e186e4447044d9614fcd802"
 kind = "research-record"
 owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b"]
 
@@ -22536,6 +22548,54 @@ owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-201
 [[files]]
 path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b/sections/90-apparatus.tex"
 sha256 = "6232551b481b3f945d200fe454fd50bc5b294af01672a813b2b341a003741676"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b/sections/homily-10-spoken.tex"
+sha256 = "b281facb995b7bf045b6634cf6691450b1f62ebbadfb843daa417067c5b3a369"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b/sections/homily-90-notes.tex"
+sha256 = "c63087e22a3021862c3c3b4f2871e2a26e8f3a7b8495640a59cb70dea65756e0"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b/sections/synthesis-01-inventory.tex"
+sha256 = "2b6eafb939f30a96ed06fd402aa0b8c8d66eff5322812f870bf74893feff5f93"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b/sections/synthesis-02-overview.tex"
+sha256 = "983fb13c8f258be8a3912ed0a4ec93d4e89a7f11e71683485b9e7bc880245527"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b/sections/synthesis-04-themes.tex"
+sha256 = "29cce85a06d9079774938d7732cda9bcce956acd5e342253945a7965fd4b9f5e"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b/sections/synthesis-05-commentary.tex"
+sha256 = "6962f12d53ab1b0e0194b23ae8b73f5ae847fa44e766f48ca103e419c7da3650"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b/sections/synthesis-90-apparatus.tex"
+sha256 = "4aa18554120dd62f1bd4c5fac88026ee1b896d46a6fd562ef9cf65b792dbbf93"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b"]
+
+[[files]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b/synthesis.tex"
+sha256 = "19efaa00e8db07daf1f4c604f795fcd52005cc25be24b9cba82ca48516ba7ddf"
 kind = "rendered-content"
 owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b"]
 
