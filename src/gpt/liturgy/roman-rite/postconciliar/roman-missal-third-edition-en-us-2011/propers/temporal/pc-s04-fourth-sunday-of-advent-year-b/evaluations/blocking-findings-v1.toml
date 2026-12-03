@@ -49,10 +49,10 @@ provider = "gpt"
 run_id = "064ec68e4dfdf252"
 workflow = "proper-study"
 workflow_version = 20
-stage = "study-review"
-iteration = 1
-disposition = "PASS"
-standing = 0
+stage = "synthesis-review"
+iteration = 0
+disposition = "CHANGES_REQUIRED"
+standing = 5
 accepted_count = 0
 advisory_count = 2
 observation_count = 0
@@ -80,6 +80,63 @@ standing = 0
 accepted_count = 0
 advisory_count = 2
 observation_count = 0
+
+[[stages]]
+stage = "synthesis-review"
+iteration = 0
+disposition = "CHANGES_REQUIRED"
+run_id = "064ec68e4dfdf252"
+workflow = "proper-study"
+workflow_version = 20
+standing = 5
+accepted_count = 0
+advisory_count = 0
+observation_count = 0
+
+[[findings]]
+stage = "synthesis-review"
+id = "SYN-001"
+severity = "blocking"
+location = "sections/synthesis-04-themes.tex:4, 12, 21; sections/synthesis-05-commentary.tex:10, 20"
+problem = "The opening gives Nathan the statement that an individual son will reign forever. In the appointed 2 Samuel 7:12, 14a, 16 God promises an heir and pledges the lasting house, kingdom and throne to David. Gabriel is the one who says that Mary’s son himself will reign forever in Luke 1:32–33. The opening collapses the difference that makes Augustine’s question about Solomon intelligible. The concise study also omits Gabriel’s reason in verse 35 for calling this particular child Son of God, although it discusses both the royal father–son promise and the Spirit’s work."
+required_result = "Give Nathan and Gabriel their respective claims. For example, “God promises David an heir and a throne that will endure. Gabriel tells Mary that her own son will reign over Jacob’s house forever.” Where the commentary brings the royal son and Mary’s child together, explain how Luke 1:35 connects his title Son of God with the Spirit’s action upon her. Both distinctions are already developed in the expansive study’s treatment of the Gospel."
+repair_target = "synthesis"
+
+[[findings]]
+stage = "synthesis-review"
+id = "SYN-002"
+severity = "blocking"
+location = "sections/synthesis-04-themes.tex:12, 14; sections/synthesis-05-commentary.tex:16"
+problem = "The explanation of the U.S. first strophe tells the reader the singer promises to sing the Lord’s “mercies.” The U.S. Lectionary has “promises” in that verse and “goodness” in the people’s refrain. “Mercies” is the wording of the Vulgate tradition that Bellarmine expounds and Challoner translates. His placement of “forever” depends on the wording, as does the following image of mercy being built. The general edition note at the end leaves the reader unable to tell which words Bellarmine and the parish singers actually have before them."
+required_result = "Identify the U.S. cantor’s promises and the assembly’s goodness at the strophe. Introduce Bellarmine’s mercies and the image of building mercy as the wording he reads in the Vulgate tradition. Keep his argument about the mortal singer and what outlasts him. The dated USCCB readings, Psalm 89:2–3, and Bellarmine, Psalm 88, explanations 1–2, establish the distinction."
+repair_target = "synthesis"
+
+[[findings]]
+stage = "synthesis-review"
+id = "SYN-003"
+severity = "blocking"
+location = "sections/synthesis-04-themes.tex:19; sections/synthesis-05-commentary.tex:40, 42"
+problem = "The study repeatedly identifies Paul personally as composing the praise and declaring the formerly hidden mystery in Romans 16:25–27. The NABRE note cited in the commentary leaves authorship open. The generated table on page 2 explicitly says that the author and date of this doxology are uncertain. Its canonical place in the U.S. reading is secure and Chrysostom ascribes it to Paul, but neither establishes modern attribution."
+required_result = "Use the prayer, the closing verses of Romans or the apostolic reading as the speaker in the study’s own exposition. It is accurate to describe what Chrysostom understands Paul to be doing. Keep the distinct manuscript placement and Thomas’s two explanations of the mystery. A short note at their first comparison can explain the uncertainty if needed."
+repair_target = "synthesis"
+
+[[findings]]
+stage = "synthesis-review"
+id = "SYN-004"
+severity = "blocking"
+location = "sections/synthesis-04-themes.tex:4, 21; sections/synthesis-05-commentary.tex:22, 50"
+problem = "The opening says Mary needed the explanation before she could give Gabriel her word. The closing application returns to someone unable to answer until she knows what service is being asked. Luke 1:31–34 has already told Mary what is to happen before she asks how. In Exposition of Luke II.14–15 Ambrose understands her very question as showing that she believes the announcement and is willing to serve. Verse 38 gives voice to this readiness and desire. Making understanding a prerequisite reverses the distinctive reason Ambrose gives for hearing faith in the earlier question."
+required_result = "Preserve the narrative order and distinguish it from a condition on Mary’s willingness. For example, “Mary believes Gabriel’s announcement and asks how she will conceive. He tells her of the Spirit, and she tells him how she desires the word to come true.” In the conclusion, give the listener whose faith has questions a place at the altar without implying that faith or willingness has to wait for an explanation. Keep the different positions of Mary, Zechariah and Ahaz."
+repair_target = "synthesis"
+
+[[findings]]
+stage = "synthesis-review"
+id = "SYN-005"
+severity = "blocking"
+location = "sections/synthesis-05-commentary.tex:24, 34, 42"
+problem = "Several comparisons end with a general instruction to appreciate a distinction the paragraph has already demonstrated, or start by promising a point in vague terms. After the concrete exchange with Ahaz, line 24 closes by recommending enough attention to distinguish the cases. Line 34 says twice that David’s wish offers something to think about and says twice that a building cannot reply. Line 42 returns from the Roman table to the assurance that the news concerns people beside us. These passages weaken otherwise intelligible meetings between the two interpretations."
+required_result = "Keep the findings in the people’s actual words and actions. At line 24, “Ahaz declines the sign God offers. Mary asks how she will conceive, and Gabriel himself offers news of Elizabeth.” At line 34, “After Nathan speaks, David sits before the Lord and asks him to do what he has promised. Mary too gives voice to what she desires.” Proceed to the Directory’s three houses and Thomas’s distinct marriage argument as appropriate. At line 42, let Chrysostom’s practical obligation toward the anxious Christian at table carry the conclusion, and put the manuscript placement alongside his identification. Preserve the attributions while removing the repeated commentary on the comparison."
+repair_target = "synthesis"
 
 [[advisories]]
 stage = "study-review"
