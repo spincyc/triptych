@@ -160,6 +160,21 @@ the Wikisource attribution and ShareAlike terms.
 [book XVII, revision 229802](https://la.wikisource.org/w/index.php?title=Commentaria_in_Isaiam_%28Hieronymus%29/17&oldid=229802)
 and [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 
+The Latin Wikisource contributors’ book III, revision 229788 (14 March 2025),
+comes from Corpus Corporum’s transcription of Migne (1845). Triptych preserves
+the complete raw revision and six Latin lemma units at Isaiah 7:10–16. The
+extract removes embedded pagination numbers 106–112. The transcription and
+extract carry the same attribution and ShareAlike terms.
+[Book III, revision 229788](https://la.wikisource.org/w/index.php?title=Commentaria_in_Isaiam_%28Hieronymus%29/3&oldid=229788)
+and [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+
+**John Chrysostom, Homilies on Romans I–XXXII.** University of the Aegean,
+Department of Cultural Technology and Communication, Cultural Heritage
+Management Laboratory, *Paths of Faith – Digital Patrology*, © 2006. The
+Greek PDF permits free use of its material with acknowledgment of the source.
+The retained offline edition preserves the complete file with its attribution
+and permission notice. [Greek Patrology III delivery](https://greekdownloads3.wordpress.com/wp-content/uploads/2014/08/in-epistulam-ad-romanos.pdf).
+
 Book XI of Jerome’s *Commentaria in Ezechielem* is retained in the complete,
 unchanged raw Latin wikitext of revision 227380. Its source template credits
 Corpus Corporum and Migne’s 1845 printing. The historical Latin is public
