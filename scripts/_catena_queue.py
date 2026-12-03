@@ -230,6 +230,30 @@ def action(row):
     return "locate-complete-edition"
 
 
+def catalogue_leads(directory):
+    """Read documented searches independently of voted book and chapter leads."""
+    for path in sorted(directory.glob("*.json")):
+        audit = json.loads(path.read_bytes())
+        if "catalogue_leads" not in audit:
+            continue
+        if audit.get("schema") != "triptych-commentary-acquisition/v1":
+            raise ValueError(f"{path.name}: unknown catalogue acquisition schema")
+        sources = {}
+        for source in audit["catalogues"]:
+            if source["id"] in sources or not all(source.get(key) for key in
+                    ("id", "title", "url", "checked_on", "query", "edition")):
+                raise ValueError(f"{path.name}: incomplete or duplicate catalogue search")
+            sources[source["id"]] = source
+        for lead in audit["catalogue_leads"]:
+            if not all(lead.get(key) for key in ("author", "title", "token", "bibliographic_locator",
+                    "coverage_basis", "identity_limit", "rights_limit", "next_action")):
+                raise ValueError(f"{path.name}: incomplete catalogue lead")
+            ids = distinct_strings(lead["source_ids"], "source_ids")
+            if not ids or any(key not in sources for key in ids):
+                raise ValueError(f"{path.name}: catalogue lead has no matching search")
+            yield lead, {"audit": path.name, **lead, "searches": [sources[key] for key in ids]}
+
+
 def report(root=_catena.ROOT, *, book=None, work=None):
     root = Path(root)
     canon = _canon.books(root)
@@ -329,6 +353,8 @@ def report(root=_catena.ROOT, *, book=None, work=None):
         for lead in block["works"]:
             b = mark(lead_row(lead), block["token"])
             b["book_attributions"] = b.get("book_attributions", 0) + 1
+    for lead, evidence in catalogue_leads(root / BASE / "acquisitions"):
+        mark(lead_row(lead), lead["token"]).setdefault("catalogue_leads", []).append(evidence)
     for chapter in chapters:
         name, number = chapter["passage"].rsplit(" ", 1)
         token = by_name[name]
@@ -460,6 +486,10 @@ def render(payload, *, focused):
     else:
         for row in payload["works"]:
             print(f"{row['next_action']}  {row['author']} — {row['title']}  [{row['key']}]")
+            for token, facts in row["books"].items():
+                for lead in facts.get("catalogue_leads", []):
+                    print(f"  {token} • {lead['bibliographic_locator']}")
+                    print(f"  {lead['next_action']}")
             for exp in row["expressions"]:
                 print(f"  {exp['role']} ({exp['language']}, {exp['storage']}): {exp['state']}, {exp['source']}")
                 if exp["units"]:

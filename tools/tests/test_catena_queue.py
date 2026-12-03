@@ -1,5 +1,6 @@
 """Acquisition identity is distinct from a holding, and a receipt from a fragment."""
 import hashlib
+import json
 import sys
 import tempfile
 import unittest
@@ -21,6 +22,30 @@ class TestQueueIdentities(unittest.TestCase):
         self.assertTrue(names.resolve("A", "Sermons")[0].startswith("lead:"))
         with self.assertRaisesRegex(ValueError, "Conflicting"):
             names.identify("A", "On Psalms", "work.a.second")
+
+
+class TestCatalogueLeads(unittest.TestCase):
+    def test_discovery_preserves_scope_and_requires_a_reproducible_search(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            (root / "historical.json").write_text('{"selection": "older acquisition"}')
+            search = dict(id="edition", title="Edition catalogue", url="https://example.org/catalogue",
+                          checked_on="2026-12-03", query="Genesis sermons", edition="2025")
+            lead = dict(author="Disputed author", title="Two homilies", token="Gen", aliases=[],
+                        bibliographic_locator="Vol. II", coverage_basis="Creation of humanity",
+                        identity_limit="Authorship disputed", rights_limit="Edition requires review",
+                        next_action="Compare the attribution in the introduction", source_ids=["edition"])
+            audit = dict(schema="triptych-commentary-acquisition/v1", catalogues=[search], catalogue_leads=[lead])
+            record = root / "research.json"
+            record.write_text(json.dumps(audit))
+            [(observed, evidence)] = queue.catalogue_leads(root)
+            self.assertEqual(observed, lead)
+            self.assertEqual(evidence["searches"], [search])
+            self.assertNotIn("book_attributions", evidence)
+            lead["source_ids"] = ["absent"]
+            record.write_text(json.dumps(audit))
+            with self.assertRaisesRegex(ValueError, "no matching search"):
+                list(queue.catalogue_leads(root))
 
 
 class TestExpression(unittest.TestCase):

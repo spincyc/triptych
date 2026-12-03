@@ -50,6 +50,12 @@ The completion review covers all 73 books and reports unavailable or restricted
 works and remaining verse gaps. The current operational entry is in the
 [project work register](../../../PROJECT-WORK.md#whole-bible-catena-collection-from-3-december-2026).
 
+Store dated catalogue searches in `acquisitions/` with the catalogue edition,
+query, date and URL. Link each `catalogue_leads` entry to those searches and
+record its bibliographic locator, Scripture scope, attribution and rights
+limits, and next action. The queue displays these findings under the books
+they address. See the [Genesis catalogue review](acquisitions/2026-12-03-genesis-catalogues.json).
+
 Use the work queue to resume a book or open a single work. The book table
 counts unique admitted passages touching each book, so a cross-book passage
 can appear in more than one row. The work view reports the evidence for

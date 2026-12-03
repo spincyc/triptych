@@ -40,6 +40,10 @@ of his *Locutiones* has 735 numbered entries across seven books (213, 160, 62,
 `0aedd2c35c2d3ef2817ff813b4c9dc913e397ad4fa1f754bac6aa85940a54e5b`.
 Start the Genesis unit review against the shared 1894 scan.
 [Perseus edition record](https://catalog.perseus.org/catalog/urn%3Acts%3AlatinLit%3Astoa0040.stoa070.opp-lat1).
+The [Genesis catalogue review](src/sources/commentary/acquisitions/2026-12-03-genesis-catalogues.json)
+accounts for the 92 previously queued Genesis identities and adds six leads,
+including Chrysostom’s eight early sermons. The two works of disputed
+authorship retain their own attribution review.
 Verify accumulated changes in both readers before recording a reader release.
 
 ## Joshua through 2 Samuel, 3 December 2026
