@@ -545,14 +545,14 @@ scripture_extents = [{ token = "Ps", first_chapter = 129, first_verse = 1, last_
 [[sources]]
 id = "bede-in-marc-11-22-25"
 binding_index = 32
-binding_sha256 = "a43447609f3eda8cc6b12f95aede60a4e22857a9b678b2aa9c3c94fd87b0b4b4"
+binding_sha256 = "298698c1d99acef802a2ae2e8d5952ae692a11cdba7761de9820a61fc9196903"
 source_id = "artifact.bede.in-marci-evangelium-expositio.2026-10-13-latin-wikisource-migne.latin-text-b8197766"
-source_fingerprint = "sha256:838ec2d9bdd3872f40f104399e97325542dc20fc47dd3b1b4d576e018c618fc2"
+source_fingerprint = "sha256:5faa0658dd17d4033de81f63ac4701d6ed12a0e188ab31e46d19f58eb115dbb7"
 locus = "In Marci evangelium expositio III, the comments on Mk 11:22-23 and 11:25, physical lines 338-339"
 relationship = "direct-exegesis"
 disposition = "deferred"
-reason = "Read in the bound Latin text: Notanda distinctio deprecantium; the not-yet-perfect obtain forgiveness if they first forgive. The two consecutive paragraphs are a natural unit (11:22-25). Not admitted: the work record's locus_pattern admits only Mk 10:32-45, so neither the binding nor a passage can carry this locus, and widening it would move the reviewed fingerprints of the work's other consumers; the comment was not collated with a PL 92 page image. No passage record."
-missing_criteria = ["work-locus-grammar", "page-image-collation", "passage-record"]
+reason = "Read in the bound Latin text: Notanda distinctio deprecantium; the not-yet-perfect obtain forgiveness if they first forgive. The two consecutive paragraphs are a natural unit (11:22-25). Not admitted: the work record's locus_pattern admits only Mk 10:32-45, so neither the binding nor a passage can carry this locus, and widening it would move the reviewed fingerprints of the work's other consumers; the comment was not collated with a PL 92 page image. No passage record. Metadata review 2026-12-01: the work's locus_pattern was widened to books I-IV over the whole of Mark and now admits this locus, so work-locus-grammar is no longer a missing criterion; the row stays deferred for the others."
+missing_criteria = ["page-image-collation", "passage-record"]
 scripture_extents = [{ token = "Mark", first_chapter = 11, first_verse = 22, last_chapter = 11, last_verse = 25 }]
 
 [[sources]]
@@ -584,13 +584,13 @@ scripture_extents = [{ token = "Jer", first_chapter = 29, first_verse = 11, last
 [[sources]]
 id = "honorius-speculum-ecclesiae-dominica-tercia-tares"
 binding_index = 35
-binding_sha256 = "5908acc393515145adb07c8bd822f79f44dd3eb75bc5c9165ea5eb0640122865"
+binding_sha256 = "8c490c4135dd8aeaec7613f15cc5152963530c1e7fc9ac317eab3573dff8e57a"
 source_id = "segment.honorius-augustodunensis.speculum-ecclesiae.1895-garnier-migne-pl-172.whole-work"
-source_fingerprint = "sha256:3169f039907f526dc65ad11455a64c935002a9e039028d02a7e7b72c33adeae7"
+source_fingerprint = "sha256:d674b090ef1fb10f93a3aeca8eed023ebd4113bc85abb8b213e2ad29c9bd8da7"
 locus = "Speculum Ecclesiae, sermon headed Dominica tercia, physical lines 70286-70395"
 relationship = "direct-exegesis"
 disposition = "deferred"
-reason = "Read in the uncorrected OCR: the sermon opens on Ps 84:9 and expounds the parable of the tares (the servants are prelates; the mixture is willed so that the good are exercised and rewarded for patience). Registered by this stage as its own work, edition and whole-work segment over the PL 172 layer formerly bound under Gemma animae. Not collated with a page image; no passage record. Added in iteration 1: work-aliases.yaml has no harvest group for this work, so a Catena row could not name a work_alias."
+reason = "Read in the uncorrected OCR: the sermon opens on Ps 84:9 and expounds the parable of the tares (the servants are prelates; the mixture is willed so that the good are exercised and rewarded for patience). Registered by this stage as its own work, edition and whole-work segment over the PL 172 layer formerly bound under Gemma animae. Not collated with a page image; no passage record. Added in iteration 1: work-aliases.yaml has no harvest group for this work, so a Catena row could not name a work_alias. Metadata review 2026-12-01: re-pinned to the binding's fingerprint and context as reviewed on 2026-11-18 (the PL 172 text layer's notes and the Gemma animae locus_pattern changed; the sermon read here is unaffected and its bytes are unchanged); this disposition is unchanged."
 missing_criteria = ["page-image-collation", "passage-record", "harvest-alias-group"]
 scripture_extents = [{ token = "Matt", first_chapter = 13, first_verse = 24, last_chapter = 13, last_verse = 30 }, { token = "Ps", first_chapter = 84, first_verse = 9, last_chapter = 84, last_verse = 9 }]
 

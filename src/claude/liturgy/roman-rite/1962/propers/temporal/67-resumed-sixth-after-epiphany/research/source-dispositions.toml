@@ -614,27 +614,27 @@ scripture_extents = [{ token = "Luke", first_chapter = 13, first_verse = 20, las
 [[sources]]
 id = "bede-in-marc-i-4-30-34"
 binding_index = 32
-binding_sha256 = "af90fac4537a1cd993ae4496be1c091a4341f10a530f2526a9c2828db5a7d37b"
+binding_sha256 = "9a8e249372db2bd8492f60bac8a7a505f4ef68dd0a787796a6b7c1985ac585e4"
 source_id = "artifact.bede.in-marci-evangelium-expositio.2026-10-13-latin-wikisource-migne.latin-text-b8197766"
-source_fingerprint = "sha256:838ec2d9bdd3872f40f104399e97325542dc20fc47dd3b1b4d576e018c618fc2"
+source_fingerprint = "sha256:5faa0658dd17d4033de81f63ac4701d6ed12a0e188ab31e46d19f58eb115dbb7"
 locus = "In Marci evangelium expositio I on Mk 4:30-34, physical lines 85-87"
 relationship = "analogue"
 disposition = "deferred"
-reason = "Reread in the tracked Latin text: lines 85-86 expound Mk 4:30-32 after Jerome (the preaching least, the philosophers' herbs) and add the tree's height, breadth and duration; line 87 expounds Mk 4:33-34 (the crowds taught in parables). The Scripture expounded is Mark's parallel, which is the extent recorded. Not admitted: the work's locus_pattern admits only its Mark 10 loci, so a passage here needs a work-record change that moves every fingerprint above it; the transcription was not collated with a page image; Bede's letter marks inherited patristic material and much of this block is Jerome's wording; no passage record."
-missing_criteria = ["work-locus-grammar", "page-image-collation", "quoted-text-attribution", "passage-record"]
+reason = "Reread in the tracked Latin text: lines 85-86 expound Mk 4:30-32 after Jerome (the preaching least, the philosophers' herbs) and add the tree's height, breadth and duration; line 87 expounds Mk 4:33-34 (the crowds taught in parables). The Scripture expounded is Mark's parallel, which is the extent recorded. Not admitted: the work's locus_pattern admits only its Mark 10 loci, so a passage here needs a work-record change that moves every fingerprint above it; the transcription was not collated with a page image; Bede's letter marks inherited patristic material and much of this block is Jerome's wording; no passage record. Metadata review 2026-12-01: the work's locus_pattern was widened to books I-IV over the whole of Mark and now admits this locus, so work-locus-grammar is no longer a missing criterion; the row stays deferred for the others."
+missing_criteria = ["page-image-collation", "quoted-text-attribution", "passage-record"]
 scripture_extents = [{ token = "Mark", first_chapter = 4, first_verse = 30, last_chapter = 4, last_verse = 34 }]
 
 [[sources]]
 id = "bede-in-marc-iii-11-22-25"
 binding_index = 32
-binding_sha256 = "af90fac4537a1cd993ae4496be1c091a4341f10a530f2526a9c2828db5a7d37b"
+binding_sha256 = "9a8e249372db2bd8492f60bac8a7a505f4ef68dd0a787796a6b7c1985ac585e4"
 source_id = "artifact.bede.in-marci-evangelium-expositio.2026-10-13-latin-wikisource-migne.latin-text-b8197766"
-source_fingerprint = "sha256:838ec2d9bdd3872f40f104399e97325542dc20fc47dd3b1b4d576e018c618fc2"
+source_fingerprint = "sha256:5faa0658dd17d4033de81f63ac4701d6ed12a0e188ab31e46d19f58eb115dbb7"
 locus = "In Marci evangelium expositio III on Mk 11:22-25, physical lines 338-339"
 relationship = "direct-exegesis"
 disposition = "deferred"
-reason = "Reread: line 338 expounds the lemma of 11:22-23 and line 339 that of 11:25, distinguishing the perfect, whose faith working through love moves spiritual mountains, from those not yet perfect, who obtain forgiveness if they forgive. Not admitted, for the work-locus-grammar, page-image-collation and passage-record gaps of the row on Mk 4:30-34."
-missing_criteria = ["work-locus-grammar", "page-image-collation", "passage-record"]
+reason = "Reread: line 338 expounds the lemma of 11:22-23 and line 339 that of 11:25, distinguishing the perfect, whose faith working through love moves spiritual mountains, from those not yet perfect, who obtain forgiveness if they forgive. Not admitted, for the work-locus-grammar, page-image-collation and passage-record gaps of the row on Mk 4:30-34. Metadata review 2026-12-01: the work's locus_pattern was widened to books I-IV over the whole of Mark and now admits this locus, so work-locus-grammar is no longer a missing criterion; the row stays deferred for the others."
+missing_criteria = ["page-image-collation", "passage-record"]
 scripture_extents = [{ token = "Mark", first_chapter = 11, first_verse = 22, last_chapter = 11, last_verse = 25 }]
 
 [[sources]]
