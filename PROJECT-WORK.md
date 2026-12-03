@@ -52,6 +52,8 @@ The following searches recorded each previously queued work and distinguished ne
 | [Numbers](src/sources/commentary/acquisitions/2026-12-03-numbers-catalogues.json) | 67 | 5 | 1 |
 | [Deuteronomy](src/sources/commentary/acquisitions/2026-12-03-deuteronomy-catalogues.json) | 79 | 6 | 1 |
 | [Joshua](src/sources/commentary/acquisitions/2026-12-03-joshua-catalogues.json) | 63 | 6 | 3 |
+| [Judges](src/sources/commentary/acquisitions/2026-12-03-judges-catalogues.json) | 74 | 3 | 3 |
+| [Ruth](src/sources/commentary/acquisitions/2026-12-03-ruth-catalogues.json) | 60 | 7 | 2 |
 
 Verify accumulated changes in both readers before recording a reader release.
 
