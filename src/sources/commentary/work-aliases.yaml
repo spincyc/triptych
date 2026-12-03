@@ -272,6 +272,55 @@ review:
     title: Caietanus
     reason: The same name, the cognomen alone.
   not_aliases:
+  - author: Isidore of Seville
+    titles:
+    - Quaestiones in Vetus Testamentum
+    - In libros Veteris ac Novi Testamenti prooemia
+    reason: CPL 1192 gives book-level introductions (PL 83, cols. 155–180). CPL 1195 expounds
+      selected passages of the historical books (PL 83, cols. 207–424). These are separate
+      works in the same volume. See https://voarchadumia.com/PatrologiaLatina/Pages/083.
+  - author: Isidore of Seville
+    titles:
+    - Mysticorum expositiones sacramentorum seu Quaestiones in Vetus Testamentum
+    - In libros Veteris ac Novi Testamenti prooemia
+    reason: CPL 1192 gives book-level introductions (PL 83, cols. 155–180). CPL 1195 expounds
+      selected passages of the historical books (PL 83, cols. 207–424). These are separate
+      works in the same volume. See https://voarchadumia.com/PatrologiaLatina/Pages/083.
+  - author: Isidore of Seville
+    titles:
+    - Quaestiones in Vetus Testamentum
+    - Allegoriae quaedam Sacrae Scripturae
+    reason: CPL 1190 interprets biblical names (PL 83, cols. 97–130). CPL 1195 expounds selected
+      passages of the historical books (PL 83, cols. 207–424). These are separate works in
+      the same volume. See https://voarchadumia.com/PatrologiaLatina/Pages/083.
+  - author: Isidore of Seville
+    titles:
+    - Quaestiones in Genesim
+    - Allegoriae quaedam Sacrae Scripturae
+    reason: CPL 1190 interprets biblical names (PL 83, cols. 97–130). CPL 1195 expounds selected
+      passages of the historical books (PL 83, cols. 207–424). These are separate works in
+      the same volume. See https://voarchadumia.com/PatrologiaLatina/Pages/083.
+  - author: Isidore of Seville
+    titles:
+    - 'Quaestiones in Vetus Testamentum: In Genesim'
+    - Allegoriae quaedam Sacrae Scripturae
+    reason: CPL 1190 interprets biblical names (PL 83, cols. 97–130). CPL 1195 expounds selected
+      passages of the historical books (PL 83, cols. 207–424). These are separate works in
+      the same volume. See https://voarchadumia.com/PatrologiaLatina/Pages/083.
+  - author: Isidore of Seville
+    titles:
+    - Quaestiones in Exodum
+    - Allegoriae quaedam Sacrae Scripturae
+    reason: CPL 1190 interprets biblical names (PL 83, cols. 97–130). CPL 1195 expounds selected
+      passages of the historical books (PL 83, cols. 207–424). These are separate works in
+      the same volume. See https://voarchadumia.com/PatrologiaLatina/Pages/083.
+  - author: Isidore of Seville
+    titles:
+    - 'Questions on the Old Testament: On Genesis'
+    - Allegoriae quaedam Sacrae Scripturae
+    reason: CPL 1190 interprets biblical names (PL 83, cols. 97–130). CPL 1195 expounds selected
+      passages of the historical books (PL 83, cols. 207–424). These are separate works in
+      the same volume. See https://voarchadumia.com/PatrologiaLatina/Pages/083.
   - author: Theodoret of Cyrus
     titles:
     - Quaestiones in Octateuchum
@@ -306,6 +355,20 @@ review:
     - Tractatus in librum Psalmorum
     reason: The same claim under a second of the Tractatus's titles.
   also_aliases:
+  - author: Isidore of Seville
+    titles:
+    - Quaestiones in Vetus Testamentum
+    - 'Quaestiones in Vetus Testamentum: In librum Esdrae'
+    reason: In Esdram is a three-chapter constituent of CPL 1195 between fourth Kings and Maccabees.
+      BnF Latin 2822, ff. 77v–78v (https://iiif.biblissima.fr/collections/manifest/9047058fefb1845f77ad109c09ccea5da364638d);
+      PL 83, cols. 421–424.
+  - author: Isidore of Seville
+    titles:
+    - In libros Veteris ac Novi Testamenti prooemia
+    - Prooemia in libros Veteris ac Novi Testamenti
+    reason: The reordered Latin title labels CPL 1192, the same separately bounded text in
+      PL 83, cols. 155–180. Wolfenbüttel, Herzog August Bibliothek, Cod. Guelf. 532 Helmst.,
+      ff. 56v–62v, explicitly distinguishes it from the Allegoriae at ff. 72v–82r.
   - author: Theodoret of Cyrus
     titles:
     - Questions on the Octateuch
@@ -335,6 +398,11 @@ review:
     - Praelectiones in Jeremiam prophetam
     reason: The third of the same three, joined for the same reason.
   canonical_titles:
+  - author: Isidore of Seville
+    instead_of: In libros Veteris ac Novi Testamenti prooemia
+    title: Prooemia in libros Veteris ac Novi Testamenti
+    reason: This is the work title of CPL 1192 in the PL 83 online edition. Its Ezra survey
+      is the distinct section De Esdra 84.
   - author: Albert the Great
     instead_of: Commentarii in Amos prophetam
     title: Commentarii in duodecim prophetas minores
@@ -4386,7 +4454,6 @@ groups:
   attested_by: 10
   titles:
   - allegoriae in genesim
-  - allegoriae quaedam sacrae scripturae
   - allegorical expositions on genesis
   - allegorical questions on genesis
   - allegories on genesis
@@ -4401,7 +4468,6 @@ groups:
   - in genesin
   - in leviticum
   - in leviticum expositio
-  - in libros veteris ac novi testamenti prooemia
   - in librum iosue expositio
   - in numeros
   - in numeros expositio
@@ -4434,6 +4500,7 @@ groups:
   - 'quaestiones in vetus testamentum: in genesim'
   - 'quaestiones in vetus testamentum: in genesin'
   - 'quaestiones in vetus testamentum: in leviticum'
+  - 'quaestiones in vetus testamentum: in librum esdrae'
   - questions on exodus
   - questions on genesis
   - questions on the old testament
@@ -4442,6 +4509,13 @@ groups:
   - 'questions on the old testament: on genesis'
   - 'questions on the old testament: on leviticus'
   - 'questions on the old testament: on numbers'
+- author: Isidore of Seville
+  work: Prooemia in libros Veteris ac Novi Testamenti
+  uses: 0
+  attested_by: 0
+  titles:
+  - in libros veteris ac novi testamenti prooemia
+  - prooemia in libros veteris ac novi testamenti
 - author: Jacobus Bonfrerius
   work: Pentateuchus Moysis commentario illustratus
   uses: 1
