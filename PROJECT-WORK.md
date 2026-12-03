@@ -28,6 +28,13 @@ validated existing bindings. The one-page chronology locates Nathan’s
 oracle in Jerusalem and Gabriel’s visit in Nazareth in the sixth month of
 Elizabeth’s pregnancy. [Research record](src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/research/scope.md)
 
+Registration verified 88 source deliveries and admitted 118 passages across
+32 groups. The dated readings, chant alternatives and historical commentary
+have separate source dispositions. The Greek witness to Chrysostom on Romans
+was restored from the retained offline pack. The first research preflight
+returned the list of review dependencies for correction before independent
+review. [Source dispositions](src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/research/source-dispositions.toml)
+
 ## GPT U.S. Third Sunday of Advent, Year B, 13 December 2026
 
 <!-- promised-deliverable: gpt-pc-s03-b-2026-12-13 -->
