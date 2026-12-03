@@ -31,8 +31,14 @@ Hebrews 11:21. The two works have independent authorship and edition records.
 
 The integrated Catena has 2,627 distinct fragments across 39 books.
 Genesis has 1,606, Exodus 76, Leviticus 42, Numbers 59 and Deuteronomy 54.
-A fragment is counted once in each book it interprets. The source and reader
-checks are in progress.
+A fragment is counted once in each book it interprets.
+
+The source checks passed. Independent builds agreed across 32,593 files
+in 13 products. Verification compared all 325 new bodies and all 373
+chapter memberships with the registered records. Chromium and Lectern
+each passed 53 verse and language checks, including the gaps between
+distinct verse ranges. The indexed reader covers 91,081 files and
+62,338 source records. The holdings are committed locally on `feature/catena`.
 
 ## GPT U.S. Third Sunday of Advent, Year B, 13 December 2026
 

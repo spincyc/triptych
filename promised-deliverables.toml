@@ -4,17 +4,19 @@ schema_version = 1
 id = "pentateuch-catena-2026-12-03"
 owner = "guidance/catena.md"
 promise = "Source, ingest and cross-reference applicable commentary for Genesis, Exodus, Leviticus, Numbers and Deuteronomy."
-state = "in_progress"
+state = "complete"
 
   [[deliverables.requirements]]
   id = "pentateuch-texts"
   criterion = "Each of the five books gains commentary with complete, edition-identified units, explicit reuse terms and checked canonical verse links."
-  status = "open"
+  status = "pass"
+  evidence = ["src/sources/commentary/fragment-loci.yaml", "src/sources/commentary/septuagint-book-witnesses.yaml", "THIRD_PARTY.md"]
 
   [[deliverables.requirements]]
   id = "pentateuch-readers"
   criterion = "The source validator, Catena accounting, regenerated book counts and reader projections agree on the new holdings."
-  status = "open"
+  status = "pass"
+  evidence = ["docs/septuagint-index.md", "release/browser-products.json", "src/index/readers.json", "PROJECT-WORK.md"]
 
 [[deliverables]]
 id = "gpt-pc-s03-b-2026-12-13"
