@@ -49,13 +49,13 @@ provider = "gemini"
 run_id = "47b456bf260fd153"
 workflow = "proper-study"
 workflow_version = 20
-stage = "homily-review"
-iteration = 2
+stage = "web-review"
+iteration = 0
 disposition = "PASS"
 standing = 0
 accepted_count = 1
-advisory_count = 1
-observation_count = 5
+advisory_count = 2
+observation_count = 8
 
 [[stages]]
 stage = "homily-review"
@@ -105,6 +105,18 @@ accepted_count = 0
 advisory_count = 0
 observation_count = 2
 
+[[stages]]
+stage = "web-review"
+iteration = 0
+disposition = "PASS"
+run_id = "47b456bf260fd153"
+workflow = "proper-study"
+workflow_version = 20
+standing = 0
+accepted_count = 0
+advisory_count = 1
+observation_count = 3
+
 [[accepted]]
 stage = "homily-review"
 id = "HOM-014"
@@ -121,6 +133,14 @@ severity = "advisory"
 location = "sections/homily/10-homily.tex L13 (P7)"
 problem = "The opening sentence of P7 (\"Today the Church sets John beside Mary to show how a creature points to God without blocking the view\") uses a single purposive clause (\"sets ... to show\") that slightly blurs liturgical juxtaposition with compositional intent, whereas research/interpretations.md L70 and sections/homily/90-note.tex L13 classify pairing Mary's Magnificat with John's Gospel witness as an editorial synthesis across the Year B compilation (the Magnificat being formally responsorial to Isa. 61:10). This is an isolated instance (one sentence of 97) and does not recur elsewhere in the homily."
 required_result = "If P7 is later revised, state the connection directly in the preacher's voice without attributing compositional purpose to the Church's pairing (for example, \"Standing beside Mary in today's Mass, John shows how a creature points to God without blocking the view\")."
+
+[[advisories]]
+stage = "web-review"
+id = "WEB-001"
+severity = "advisory"
+location = "build/web/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b.md L569 (sections/95-references.tex L42)"
+problem = "The final References entry ('Censured, Excluded, and Negative Passages Cited in Scope') contains three clipped audit-style phrases ('scoped to the December Ember Week fast', 'checked negative, zero shared Mass elements', and 'negative check for Philippians and 1 Thessalonians'). Although confined to the terminal bibliography and free of repository paths, checksums, or pipeline terms, the phrasing reads slightly more like internal audit shorthand than the clean book-style bibliography used in the rest of References."
+required_result = "If sections/95-references.tex is later edited, smooth those three parenthetical clauses into ordinary bibliographic prose (for example, 'addressed to the December Ember Week fast', 'examined; shares no Mass texts with this Sunday', and 'ends at Galatians, without commentary on Philippians or 1 Thessalonians')."
 
 [[observations]]
 stage = "study-review"
@@ -146,6 +166,21 @@ note = "Rendered Page-2 lookup cleanly pairs passage, place (Rome to Philippi), 
 stage = "synthesis-review"
 location = "generated/scriptural-date-location-page.tex (First Reading: Is. 61:1--2a, 10--11; Responsorial Psalm: Luke 1:46--48, 49--50, 53--54; Second Reading: 1 Thess. 5:16--24)"
 note = "Rendered Page-2 lookups confirm clean column alignment and clear separation of traditional attribution, composition, and unresolved narrated-event dates across all eight scriptural entries, though the shared projection supplies no narrated-event or episode clause for Isa. 61, Mary's Visitation setting in Judah's hill country (Luke 1:46--54), or 1 Thess. 5:16--24; any enhancement belongs to the shared chronology projection rather than this synthesis."
+
+[[observations]]
+stage = "web-review"
+location = "build/web/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b.md L490–501 (scripts/web-shim.tex; src/common/propers-format.tex L156)"
+note = "Branch IDs wrapped in \\bid{...} inside branchtable render in proportional table text rather than monospace because scripts/web-shim.tex maps \\branchid to \\texttt{#1} but defines no equivalent rule for \\bid; all 12 IDs remain legible and match sibling schema-2 web editions."
+
+[[observations]]
+stage = "web-review"
+location = "build/web/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b.md L482 (sections/80-liturgical-resolution.tex L9)"
+note = "The parenthetical cross-reference '(see Appendix: Scope and Qualifications)' is plain text rather than a clickable internal link to #appendix-scope-and-qualifications, unlike the three Scriptural Date and Location hyperlinks; the referenced appendix begins immediately below."
+
+[[observations]]
+stage = "web-review"
+location = "build/web/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b.md L429, L438–474 (generated/scriptural-date-location.tex)"
+note = "The deterministic scriptural-date-location projection emits shared repository strings ('Project Gutenberg eBook 1581', 'USCCB web state (2026)', 'research pending', and the Phil. 4:4–7 context clause already escalated upstream as RES-005); these belong to the shared chronology projection and corpus rather than leaf prose."
 
 [[escalations]]
 stage = "research-review"
