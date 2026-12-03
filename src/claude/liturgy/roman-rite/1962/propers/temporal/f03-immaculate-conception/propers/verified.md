@@ -36,6 +36,23 @@ study's text control; `propers/retrieved.txt` keeps the unedited machine pulls.
     PDF p. 375, read at 200 dpi and its body again at 300 dpi.
   - Every Latin form below, accents, ligatures, capitals, pointing and
     conclusion cues included, is the page's.
+  - **The *fi* ligature carries no accent (dated note, 3 December 2026).** The
+    page's text face sets *fi* as a ligature with no room for an accent over
+    the *i*, so a word whose stress falls on that *i* is printed bare. In this
+    Mass that happens three times, all in the Lesson: *terra fieret* (p. 437)
+    and *cum filiis hóminum* and *Nunc ergo, filii* (p. 438). A capital *F*
+    does not ligate, and the Collect on p. 437 prints *Fílio* and *Fílii* with
+    the accent; p. 425 prints *Sacrificiis* bare for the same reason (no.
+    1789, the Secret of the fourth week of Advent). The rule is the page's:
+    the three words are given without an accent, as the Claude records of the
+    Fourteenth and Fifteenth Sundays after Pentecost give *fidei*, *filius*
+    and their like. These words were read again on 3 December 2026 in the same
+    whole file, matched to the SHA-256 and byte length above, in enlarged
+    crops of the page images. Item 4 below, as this record was sealed, prints
+    *fíeret* with an accent beside *filiis* and *filii* without one; that
+    accent is not the page's, and this note supersedes it: read *fieret*. The
+    study accented all three until the post-publication correction of that
+    date gave them as the page does (research/production-review.md).
 - **Text layers.** The facsimile's own text layer (pp. 437-438, 425, 294), the
   text layers of Mame 1922 and Lasance 1945, and the registered Pustet 1862
   text lines that carry the Mass *Gaudens gaudebo* are kept, unedited, in
@@ -240,6 +257,9 @@ Rubric after the Collect: *Et fit commemoratio feriæ 425.*
 
 - The Lesson ends at v. 35 and omits v. 36 (*Qui autem in me peccáverit, lædet
   ánimam suam*).
+- Dated note, 3 December 2026: the page prints *fieret*, *filiis* and *filii*
+  without an accent, under the *fi* ligature, and *fíeret* above is to be
+  read *fieret*. The rule and its evidence are under Provenance.
 - Mame 1922 (pp. 493-494): identical words; *jam*, *ex, antíquis*, *abjícere*,
   *quotídie*.
 - The Missal's words are the Clementine's for vv. 22-35, orthography and
