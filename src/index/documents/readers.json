@@ -1,5 +1,5 @@
 {
- "generation_commit": "e29ce319bfaa2d67bbfa0e0a80743ae25469ad18",
+ "generation_commit": "b29942d47afc323416b6225571c25c2e4f50985b",
  "readers": {
   "claude/articles/canon-law/clerical-celibacy-chastity-and-continence": {
    "canonical": "articles/canon-law/clerical-celibacy-chastity-and-continence",
@@ -1684,6 +1684,156 @@
    "release_status": "alpha",
    "source_format": "latex",
    "title": "The Second Sunday of Advent: A Concise Study of the Proper in the 1962 Roman Missal"
+  },
+  "claude/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent": {
+   "canonical": "liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:claude/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "document": "liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent",
+    "eligibility": "eligible",
+    "inspected": "2026-12-03",
+    "inspected_by": "Anthropic Claude (claude-opus-5-5): proper-study v20 run 8c9751d023c6a0bb independent web-review iteration 0",
+    "inspection": "Iteration 0 reconverted current sources with tools/web-edition, reproducing the reviewed bytes, and read the whole conversion. A word-by-word comparison with the TeX sections found no difference in the body, the scope appendix or the References; the generated Scriptural Date and Location section was compared by eye. It checked the headings, the internal links, the four senses of each of the four interpretations, the three tables and the absence of TeX debris and production metadata, and compared the cited sources with the texts retained in the library, with the exceptions its result names. It viewed screenshots of a page made with the site's Markdown renderer, layout and stylesheets in headless Chromium, without site JavaScript and with a made-up navigation context: at 1280 px the opening, part of the appointed texts, one four-senses block, the comparison, the date table and the end; at about 485 px the top only, with a measurement showing no horizontal page scroll (conversion SHA-256 b10de1bb2f3d5569bdf8b647befcf40a969ebd2283108c1e9593adedff99d41c). The full site build, the synthesis and homily readers and all PDFs were outside this inspection.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-03",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/claude/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/generation-metadata.tex",
+    "src/claude/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/main.tex",
+    "src/claude/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/proper-components.toml"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/claude/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent",
+   "edition": "main",
+   "entrypoint": "src/claude/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:claude/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent",
+   "kind": "proper-1962",
+   "provider": "claude",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "The Third Sunday of Advent: A Study of the Proper in the 1962 Roman Missal"
+  },
+  "claude/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent-homily": {
+   "canonical": "liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:claude/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent-homily"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "document": "liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent",
+    "eligibility": "eligible",
+    "inspected": "2026-12-03",
+    "inspected_by": "Anthropic Claude (claude-opus-5-5): proper-study v20 run 8c9751d023c6a0bb independent web-review iteration 0",
+    "inspection": "Iteration 0 reconverted current sources with tools/web-edition, reproducing the reviewed bytes, and read the whole conversion. A word-by-word comparison with the TeX sections found no difference in the body, the scope appendix or the References; the generated Scriptural Date and Location section was compared by eye. It checked the headings, the internal links, the four senses of each of the four interpretations, the three tables and the absence of TeX debris and production metadata, and compared the cited sources with the texts retained in the library, with the exceptions its result names. It viewed screenshots of a page made with the site's Markdown renderer, layout and stylesheets in headless Chromium, without site JavaScript and with a made-up navigation context: at 1280 px the opening, part of the appointed texts, one four-senses block, the comparison, the date table and the end; at about 485 px the top only, with a measurement showing no horizontal page scroll (conversion SHA-256 b10de1bb2f3d5569bdf8b647befcf40a969ebd2283108c1e9593adedff99d41c). The full site build, the synthesis and homily readers and all PDFs were outside this inspection.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-03",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/claude/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/generation-metadata.tex",
+    "src/claude/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/homily.tex",
+    "src/claude/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/proper-components.toml"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/claude/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent-homily",
+   "edition": "homily",
+   "entrypoint": "src/claude/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/homily.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:claude/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent-homily",
+   "kind": "proper-1962",
+   "provider": "claude",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "The Third Sunday of Advent: The Lord Is Nigh"
+  },
+  "claude/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent-synthesis": {
+   "canonical": "liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:claude/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent-synthesis"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "document": "liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent",
+    "eligibility": "eligible",
+    "inspected": "2026-12-03",
+    "inspected_by": "Anthropic Claude (claude-opus-5-5): proper-study v20 run 8c9751d023c6a0bb independent web-review iteration 0",
+    "inspection": "Iteration 0 reconverted current sources with tools/web-edition, reproducing the reviewed bytes, and read the whole conversion. A word-by-word comparison with the TeX sections found no difference in the body, the scope appendix or the References; the generated Scriptural Date and Location section was compared by eye. It checked the headings, the internal links, the four senses of each of the four interpretations, the three tables and the absence of TeX debris and production metadata, and compared the cited sources with the texts retained in the library, with the exceptions its result names. It viewed screenshots of a page made with the site's Markdown renderer, layout and stylesheets in headless Chromium, without site JavaScript and with a made-up navigation context: at 1280 px the opening, part of the appointed texts, one four-senses block, the comparison, the date table and the end; at about 485 px the top only, with a measurement showing no horizontal page scroll (conversion SHA-256 b10de1bb2f3d5569bdf8b647befcf40a969ebd2283108c1e9593adedff99d41c). The full site build, the synthesis and homily readers and all PDFs were outside this inspection.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-03",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/claude/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/generation-metadata.tex",
+    "src/claude/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/proper-components.toml",
+    "src/claude/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/synthesis.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/claude/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent-synthesis",
+   "edition": "synthesis",
+   "entrypoint": "src/claude/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/synthesis.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:claude/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent-synthesis",
+   "kind": "proper-1962",
+   "provider": "claude",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "The Third Sunday of Advent: A Concise Study of the Proper in the 1962 Roman Missal"
   },
   "claude/liturgy/roman-rite/1962/propers/temporal/48-eighth-after-pentecost": {
    "canonical": "liturgy/roman-rite/1962/propers/temporal/48-eighth-after-pentecost",
