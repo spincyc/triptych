@@ -29,6 +29,10 @@ guide and three-page homily. The homily has 1,070 spoken words, an estimated
 10 minutes 42 seconds at 100 words per minute.
 [Print receipts](workflows/reviews/gpt-pc-s03-b-advent-2026-12-13/NATIVE-PRINT/summary.json)
 
+GitHub Pages deployed revision `7348380255`. All three links in the live
+Novus Ordo catalog opened the expected readers. Their HTML matched the
+verified local build byte for byte. [Pages deployment](https://github.com/spincyc/triptych/actions/runs/47051566973) and
+[Novus Ordo catalog](https://mystago.gy/library/novus-ordo-liturgy.html)
 
 ## Septuagint source and commentary indexes, 1 December 2026
 
