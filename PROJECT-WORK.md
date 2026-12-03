@@ -11,15 +11,41 @@ Last reconciled: 2026-12-03.
 
 <!-- promised-deliverable: claude-1962-03-advent-2026-12-13 -->
 
-**In progress: authorized; seeding.** On 2026-12-03 the maintainer asked for
-the Claude 1962 proper-study documents for the Third Sunday of Advent, with
-publication to `main` on completion. Sunday, 13 December 2026 is the Third
-Sunday of Advent, permanent identity `03`,
-`liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent`. The same date is St
-Lucy's feast; the dated context settles whether she is commemorated. The
-production plan records the one-provider authorization. This is an independent
-Claude production; the published GPT and Gemini leaves for the same identity
-are not inputs to it.
+**Accepted and archived; publication to `main` pending.** On 2026-12-03 the
+maintainer asked for the Claude 1962 proper-study documents for the Third
+Sunday of Advent, with publication to `main` on completion.
+
+Sunday, 13 December 2026 is the Third Sunday of Advent, permanent identity
+`03`, `liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent`.
+St Lucy's feast falls on the same date and is not commemorated (Rubricae
+generales 15, 95, 111 a). The production plan records the one-provider
+authorization. This is an independent Claude production; the published GPT and
+Gemini leaves for the same identity were closed to every stage.
+
+Run `8c9751d023c6a0bb` (`proper-study` v20) was seeded at the authorization commit
+`f5339c9335`. It reached ACCEPTED with 37 packets, 37 results and 25
+interventions, with no escalations. It went through five cycles, all content
+defects found by cold reviews:
+- research once: a misread quotation in Augustine, an interpretation its own witness contradicted, Anthony of Padua missing from a comparison, and Aquinas rows deferred without need;
+- the study twice: Fathers and appointed texts credited with the study's own inferences, John as the voice never explained, a difficulty left unanswered and English composed for two prayers, then one more credited claim;
+- the concise study once: a comparison that misled on which interpretation answers what;
+- the homily once: what the Lord's nearness is, and unclear pronouns.
+
+The web review passed on its first try.
+
+| Commit | What it holds |
+| --- | --- |
+| `d83fd90d8d` | source registrations and the chronology event for the Gospel |
+| `c317b7ac91` | the leaf; edition stamp `2026-12-03T17:51:36Z` |
+| `3ad4414aca` | the web receipt |
+| `2270706b1a` | installation: the Third Sunday row's Claude cell, three release records, products re-recorded, 120 binding paths refreshed |
+
+Advisories stand. SYN-002 (the study's scope appendix omits the Immaculate
+Conception exception), HOM-008, STU-023, STU-027 and WEB-001 are worth a first
+revision. The chronology event also adds a generated date row to the GPT and
+Gemini readers of this Sunday; their sources are unchanged. The run is archived
+in the leaf; the driver's account, with the defects left for other owners, is
+[CYCLES.md](workflows/reviews/claude-1962-03-production-2026-12-03/CYCLES.md).
 
 ## GPT U.S. Third Sunday of Advent, Year B, 13 December 2026
 
