@@ -7,25 +7,27 @@ type = 'biography-v1'
 
 [document.main]
 pdftitle = 'Saint Thomas Aquinas: The Common Doctor'
-pdfsubject = 'A source-first historical biography of Saint Thomas Aquinas'
+pdfsubject = 'A life of Saint Thomas Aquinas from the first witnesses'
 title = 'Saint Thomas Aquinas'
 subtitle = 'The Common Doctor'
-kind-line = 'A source-first historical biography'
+kind-line = 'A life from the first witnesses'
 body = [
-  'sections/00-question',
-  'sections/10-aquino',
-  'sections/20-paris-cologne',
-  'sections/30-master',
-  'sections/40-italy',
-  'sections/50-second-paris',
-  'sections/60-naples-end',
-  'sections/70-aftermath',
-  'sections/80-traditions',
-  'sections/90-reception',
-  'sections/100-conclusion',
+  'sections/00-what-naples-remembered',
+  'sections/10-the-house-of-aquino',
+  'sections/20-the-white-habit',
+  'sections/30-the-dumb-ox',
+  'sections/40-master-at-paris',
+  'sections/50-for-pope-and-brethren',
+  'sections/60-corpus-christi',
+  'sections/70-a-book-for-beginners',
+  'sections/80-paris-again',
+  'sections/90-how-he-lived',
+  'sections/100-naples',
+  'sections/110-the-road-to-lyon',
+  'sections/120-after-his-death',
 ]
 appendix = [
-  { source = 'sections/110-scope-chronology-evidence', roles = ['scope-appendix'] },
-  { source = 'sections/120-references', roles = ['references'] },
+  { source = 'sections/170-scope-chronology-evidence', roles = ['scope-appendix'] },
+  { source = 'sections/180-references', roles = ['references'] },
   '\clearpage',
 ]

@@ -1,29 +1,303 @@
-schema = 1
+# Source bindings for Saint Thomas Aquinas: The Common Doctor (Claude edition).
+#
+# One binding for each library record the biography quotes or relies on. The
+# verified state marks Scripture and English texts compared word for word, and
+# witnesses read on page images. Machine-recognized Latin that was read and
+# translated carries inspected.
+
+schema = 2
 record_type = "bindings"
 document = "biographies/saint-thomas-aquinas"
 
-# Claude edition. Bindings are catalog-level: the live-web checks behind the
-# publication are recorded with URLs and dates in research/source-audit.md.
-# No acquisition/inspection/verification state is claimed here against
-# registered artifact bytes, so no fingerprint pinning is required.
-
 [[bindings]]
-source_id = "passage.thomas-aquinas.summa-theologiae.leonine-v4-1888.i-q1-a1-corpus-opening"
-loci = ["I.1.1.corpus-opening"]
+source_id = "artifact.dominic-prummer.fontes-vitae-sancti-thomae-aquinatis.1912-1937-toulouse-saint-maximin.ia-djvu-text-f09a430f"
+loci = ["Calo no. 3", "Tocco 1-12", "Tocco 14", "Tocco 16-19", "Tocco 21-22", "Tocco 25-26", "Tocco 29-32", "Tocco 34", "Tocco 36", "Tocco 38", "Tocco 42-45", "Tocco 47-48", "Tocco 51-52", "Tocco 56-58", "Tocco 62-63", "Tocco 65-66", "Gui ch. 41, p. 206", "Gui p. 260", "Naples nos. 8, 42, 47, 49-52, 58, 60-62, 66, 76-87", "Fontes pp. 513-532", "Documenta pp. 544-545, 559-565, 576-577, 579-586, 595-617, 628, 634, 637, 643, 655-660, 666-671"]
 role = "direct-witness"
-states = ["cataloged"]
-context = "The publication quotes the Leonine opening sentence of Summa theologiae I q.1 a.1 in Latin. The wording follows this passage record's checked transcription, whose verification event (2026-07-23, against Leonine vol. 4 p. 6) belongs to the source library; this edition read the record and independently compared the wording with the Corpus Thomisticum web presentation on 2026-07-25 (identical). The binding itself is catalog-level: no new inspection of the controlling artifact bytes is claimed by this publication."
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:9f453afe9edc6494fd459b0eaf660ae0ab3117c0ac29af7cd50d252b187fdfb2"
+context = "The early Lives, the two inquiries, the canonization narratives and bull, the Documenta, and a passage of Dante. Read in machine recognition and translated. Page images were read for Naples no. 79."
 
 [[bindings]]
-source_id = "edition.thomas-aquinas.summa-theologiae.leonine-v4-1888"
-loci = ["I.1.1.corpus-opening"]
-role = "textual-control"
+source_id = "work.william-of-tocco.vita-sancti-thomae-aquinatis"
+role = "bibliographic"
 states = ["cataloged"]
-context = "The Leonine 1888 volume 4 identifies the Latin text quoted at I.1.1; the English rendering quoted beside it is the public-domain 1920 English Dominican translation read at New Advent (see research/source-audit.md), which is not a registered edition of this work in the source library."
+context = "The Life by William of Tocco, read in the Fontes volume."
 
 [[bindings]]
-source_id = "edition.catholic-church.catechism.english-vatican-web-2026-07-23"
-loci = ["460", "1381", "2763"]
-role = "reception"
+source_id = "work.peter-calo.vita-sancti-thomae-aquinatis"
+role = "bibliographic"
 states = ["cataloged"]
-context = "CCC 460 (quoting Thomas, Opusc. 57, 1-4), 1381 (quoting STh III,75,1 and Adoro te devote marked '(attr.)'), and 2763 (quoting STh II-II,83,9) document official Catholic reception of Thomas's teaching. The paragraphs were read at the live Vatican English archive pages (ENG0015 __P1J, __P41, __P9X) on 2026-07-25. The checks were made against the live site, not against this edition's registered artifact bytes, so only catalog-level use is claimed. Reception of these loci does not authenticate any biographical tradition audited in the publication."
+context = "The Life by Peter Calo, read in the Fontes volume."
+
+[[bindings]]
+source_id = "work.bernard-gui.legenda-sancti-thomae-de-aquino"
+role = "bibliographic"
+states = ["cataloged"]
+context = "The Life by Bernard Gui, read in the Fontes volume."
+
+[[bindings]]
+source_id = "work.holy-see.processus-canonizationis-sancti-thomae-aquinatis-neapoli"
+role = "bibliographic"
+states = ["cataloged"]
+context = "The inquiry at Naples, read in the Fontes volume."
+
+[[bindings]]
+source_id = "artifact.ptolemy-of-lucca.historia-ecclesiastica-nova.1727-milan-muratori.ia-djvu-text-24b82d54"
+loci = ["XXII.20-21", "XXII.24", "XXII.39", "XXIII.8-11"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-03"
+source_fingerprint = "sha256:700c76396b56e9f333ddf43dc811dfc8ac98e2e6978dbc09ab3d2ae56b87bb9e"
+context = "Testimony of a pupil and confessor of Thomas. Muratori cols. 1151-1154, 1161-1162 and 1169-1170 were read on page images."
+
+[[bindings]]
+source_id = "artifact.gerard-of-frachet.vitae-fratrum-ordinis-praedicatorum.1896-louvain-reichert.ia-djvu-text-ff74be6c"
+loci = ["IV.17.3", "IV.24.7", "IV.24.8"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:43f36b3d35b80651f264fbf5dc4ed10ffd04edcd97381391aa7b34b6eb855fa0"
+context = "Stories told of Thomas in his lifetime without his name."
+
+[[bindings]]
+source_id = "artifact.thomas-of-cantimpre.bonum-universale-de-apibus.1627-douai.ia-djvu-text-d275aa51"
+loci = ["I.20.10"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:97083234e76bfcd5860af416c9ecb892653297ce53f335c57eebe3877b0d6c15"
+context = "The family of Thomas and his captivity, written in his lifetime."
+
+[[bindings]]
+source_id = "artifact.heinrich-denifle.chartularium-universitatis-parisiensis.1889-paris-volume-1.ia-djvu-text-6b34c960"
+loci = ["no. 11", "no. 79", "no. 288", "no. 432"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:6c41da7c16ff50cc1f838e7740f2a6bccc36dadb06c55c9b42ec95d86de0d6ed"
+context = "The bans on Aristotle of 1210 and 1231, the papal condemnation of William of Saint-Amour, and the Paris condemnation of 1270."
+
+[[bindings]]
+source_id = "artifact.society-of-bollandists.acta-sanctorum.1865-paris-rome-palme-march-1.ia-djvu-text-49f9b02a"
+loci = ["7 March, pp. 723-732"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:6f6d286fdf521a37b87f099adaa606287a336d8123f9e474b294dd51e2301f64"
+context = "Raymond Hugh on the translation to Toulouse, with the letter of Urban V to the university."
+
+[[bindings]]
+source_id = "artifact.thomas-aquinas.summa-theologiae.2006-english-dominicans-gutenberg-prima.pg17611-body-9c99a67a"
+loci = ["I.1.8.reply-2", "I.2.3.corpus", "I.2.3.reply-1", "I.46.2.corpus", "I.75.4.corpus", "I.76.1.corpus", "I.76.4.corpus"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:c17b98dc58cabd0086fc556359882738be070d90f21f2dbaebe7f8676128b3e7"
+context = "English Dominican translation. The prologues of the first part and of questions 2 and 3 are also quoted; the locus form has no entry for prologues."
+
+[[bindings]]
+source_id = "artifact.thomas-aquinas.summa-theologiae.2006-english-dominicans-gutenberg-prima-secundae.pg17897-body-6d5b93fb"
+loci = ["I-II.2.8.corpus", "I-II.5.5.corpus"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:39b84965a4aebbff649efc5be968feb872603af6927030d15a340fb50545e9d5"
+context = "English Dominican translation, quoted. The titles of I-II.2.1-7 were read for the list of goods."
+
+[[bindings]]
+source_id = "artifact.thomas-aquinas.summa-theologiae.2006-english-dominicans-gutenberg-secunda-secundae.pg18755-body-13b14d17"
+loci = ["II-II.17.2.corpus", "II-II.23.1.objection-1", "II-II.23.1.corpus", "II-II.83.2.corpus"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:a85980f155106dc475c0a698619c509a12e9ec9f175ff42dd4f11734323234e9"
+context = "English Dominican translation, quoted."
+
+[[bindings]]
+source_id = "artifact.thomas-aquinas.summa-theologiae.english-dominicans-gutenberg-tertia-2006.pg19950-body-4597132e"
+loci = ["III.9.4.corpus", "III.12.2.corpus", "III.25.6.corpus", "III.25.6.reply-3", "III.27.2.reply-2", "III.46.3.corpus", "III.50.5.corpus", "III.75.1.corpus", "III.77.1.corpus", "III.77.2.corpus", "III.90.4.corpus"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:44bb2918bacdd01a424eae980d78ad285fcea31c85426a00800aafd120952178"
+context = "English Dominican translation, quoted. The text of Thomas ends with III.90.4."
+
+[[bindings]]
+source_id = "artifact.thomas-aquinas.de-ente-et-essentia.1933-latin-corpus-thomisticum-2026-09-29.oee-historical-latin-aa6b1de0"
+loci = ["3"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:abc4c485ce30b7b7ffa6d89b54f682f54383016890362e88c3e95aee6ce11ac6"
+context = "The phoenix, in the chapter on separate substances."
+
+[[bindings]]
+source_id = "artifact.thomas-aquinas.summa-contra-gentiles.latin-corpusthomisticum-web-2026-12-03.html-fed1a373"
+loci = ["I.2", "I.7"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:08397f96497424e0ea943be07f6cdf5459e330d23cb6c863eb8180e20d50e864"
+context = "Latin read and translated."
+
+[[bindings]]
+source_id = "artifact.thomas-aquinas.rigans-montes.latin-corpusthomisticum-web-2026-12-03.html-62048096"
+loci = ["whole"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:c43314a3994733e922b6bfbe5d4e4eba66fc3e65211f6cf8209f9b208a4c3275"
+context = "Inaugural lecture, read and translated."
+
+[[bindings]]
+source_id = "artifact.thomas-aquinas.epistola-ad-bernardum-abbatem-casinensem.latin-corpusthomisticum-web-2026-12-03.html-4d548757"
+loci = ["whole"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:4f3e34ec2365a962973062b52ba4cf20f65a357c2cb8e662b36efd9cf1726945"
+context = "Last letter, read and translated."
+
+[[bindings]]
+source_id = "artifact.thomas-aquinas.adoro-te-devote.latin-corpusthomisticum-web-2026-12-03.html-a51a865a"
+loci = ["heading"]
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:d6e40acdcb68b06a1e35fa6a0901df3498a31d64d4a6ec73a806f4ab7b507491"
+context = "Its heading gives the hymn as of probable authenticity."
+
+[[bindings]]
+source_id = "artifact.thomas-aquinas.opera-omnia-volume-15.1864-parma.ia-djvu-text-c42f4439"
+loci = ["pp. 233-238", "De perfectione vitae spiritualis, end", "Contra errores Graecorum, preface"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:c62107d034aef003a520e7e83fd876980cd7c0f8647073f7ac60ff4d004bd43f"
+context = "The office of Corpus Christi and two treatises; Latin read for sense in machine recognition."
+
+[[bindings]]
+source_id = "artifact.thomas-aquinas.opera-omnia-volume-16.1864-parma.ia-djvu-text-e50dac5b"
+loci = ["Compendium I.1", "De rationibus fidei 2", "In Symbolum, prologue", "In orationem dominicam, prologue", "De substantiis separatis, prologue", "De unitate intellectus, end", "De aeternitate mundi, pp. 319-320"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:8e6df365990a23a32bfa801822990c4f5b8a9cb0890ea6ebb8f5df40e071d39a"
+context = "Seven shorter works; Latin read for sense in machine recognition and translated."
+
+[[bindings]]
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-21-psalms-578f023d"
+loci = ["Ps.11.2", "Ps.36.30", "Ps.47.9", "Ps.70.9", "Ps.103.13", "Ps.131.14"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-03"
+source_fingerprint = "sha256:04b581584ed78f861cef34251b2da71ddc94429cd7228ea8cc6585a2aa4a5a41"
+context = "Douay-Rheims Bible, Challoner revision: verse text read and compared with the body."
+
+[[bindings]]
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-01-genesis-4f9a0975"
+loci = ["Gen.37.27"]
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:aba8e34331af3fc19e272bdef11140f842ca4e75fb2d097f1c8211b637d4fe94"
+context = "The verse behind a saying in the text, named in a note."
+
+[[bindings]]
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-20-job-3d1fe0a4"
+loci = ["Job.12.2"]
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:2ed5a3d23d0cca2bd42c9b8510c560a4abe5975fa6061714c691b9ee141f86b3"
+context = "The verse behind a saying in the text, named in a note."
+
+[[bindings]]
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-22-proverbs-e8c05f66"
+loci = ["Prov.27.17"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-03"
+source_fingerprint = "sha256:483bdfb997b52fe6fb5c5a8fe17893eca7b6ee57a54ae75da6c25b001a3b670c"
+context = "Douay-Rheims Bible, Challoner revision: verse text read and compared with the body."
+
+[[bindings]]
+source_id = "artifact.catholic-church.breviarium-romanum.1879-blackwood-bute-summer.ia-djvu-text-0e0087de"
+loci = ["p. 565", "p. 567", "p. 570"]
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-03"
+source_fingerprint = "sha256:3eefd36e05da10773cad59fa5a9161966d1148715e185cbf508ffe96618b260d"
+context = "English of the office of Corpus Christi. Page images were collated."
+
+[[bindings]]
+source_id = "artifact.holy-see.raccolta.english-st-john-1910.ia-djvu-text-5d6f8c59"
+loci = ["no. 51", "no. 106"]
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-03"
+source_fingerprint = "sha256:60894416661d32c66b83d9f7f21f8ebb762e4c2311a394c785e37912cfbb1194"
+context = "English of the prayer before study and of Adoro te. Page images of pp. 86-88 were collated."
+
+[[bindings]]
+source_id = "artifact.bullarium-romanum.volume-03.1858-turin-latin.reading-order-617cb85d7670"
+loci = ["pp. 705-708"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:d04496976bcbfe57af6a63c1733d61036a4ea262f14cbd885216d69b5e0c6ded"
+context = "Urban IV, Transiturus."
+
+[[bindings]]
+source_id = "artifact.bullarium-romanum.volume-07.1862-turin-latin.reading-order-a11d40af8cde"
+loci = ["pp. 564-565"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:06ec52d9c247a6fa82583d79c90726292f6106765994e76d421865e63410f483"
+context = "Saint Pius V, Mirabilis Deus."
+
+[[bindings]]
+source_id = "segment.papal.leo-xiii.hf-l-xiii-enc-04081879-aeterni-patris.1903-benziger-english.benziger-english-transcription"
+loci = ["whole letter"]
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:9e2ae76314303647d7a96831f38f78a22499b5cf5d9bc09589525a66f04939b5"
+context = "Leo XIII, Aeterni Patris, English of 1903."
+
+[[bindings]]
+source_id = "edition.pius-ix.ineffabilis-deus.english-papal-encyclicals-web-2026-07-25"
+loci = ["definition"]
+role = "translation-control"
+states = ["cataloged"]
+context = "The definition of the Immaculate Conception, read in the English at papalencyclicals.net on 2026-12-03."
+
+[[bindings]]
+source_id = "artifact.papal.leo-xiii.hf-l-xiii-brief-18800804-cum-hoc-sit.2026-10-26-vatican-la.latin-text-eb99a5537014"
+role = "official-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:142851621ff73198606927e8a5d3a85932b2da3ab6a62d449494ac8e4d481931"
+context = "Leo XIII, Cum hoc sit."
+
+[[bindings]]
+source_id = "artifact.catholic-church.codex-iuris-canonici-1983.latin-vatican-web-codex-2026-07-25.vatican-liber2-html"
+loci = ["canon-252"]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:78ca48a12ee5dec0f47e0327c436a34702a95233ee4e30ba6c78fa21d58d69df"
+context = "Canon 252, paragraph 3, on Saint Thomas as master. Fetched again on 2026-12-03; hash matched."
+
+[[bindings]]
+source_id = "artifact.catholic-church.missale-romanum.benziger-iuxta-typicam-1962.ia-djvu-ocr"
+loci = ["7 March, Saint Thomas Aquinas"]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:5c2d162e9079b438862a80692742bb1e85a16c60e9730040aeef4a0275a32144"
+context = "The date of the feast in the books of 1962. Fetched again on 2026-12-03; hash matched."
+
+[[bindings]]
+source_id = "artifact.second-vatican-council.optatam-totius.english-vatican-web-2026-07-24.vatican-html-76f40775"
+loci = ["16"]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:e7981ea4f63a050d26927c216ab470238b64d94afcbdb5b1f899d6186828e2ad"
+context = "The Council on the guidance of Saint Thomas."
+
+[[bindings]]
+source_id = "artifact.catholic-church.catechism.english-vatican-archive-2003.vatican-eng0015-p1j-html-bdc270ea"
+loci = ["460"]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-03"
+source_fingerprint = "sha256:8e43d8d5b90ca2f46d007415c0b155a18694a48b827b60d9839426848c3d30f6"
+context = "The Catechism quoting the sermon for Corpus Christi. Fetched again on 2026-12-03; hash matched."
+
+[[bindings]]
+source_id = "artifact.united-states-conference-of-catholic-bishops.liturgical-calendar-dioceses-united-states.2027.usccb-pdf-d7997b57"
+loci = ["p. 16"]
+role = "currentness-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-03"
+source_fingerprint = "sha256:5968dc15a47039738f00ffdf0b412a94d165d0de22650fbe8bbf4327f4490fdc"
+context = "Present date of the feast. The file was fetched again on 2026-12-03 and its hash matched."
