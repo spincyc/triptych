@@ -1838,7 +1838,7 @@ def gates(root: Path, record: dict, phase: str) -> list[dict]:
                 "proper-components": ["tools/check-proper-components", "--root", str(root), "--provider", provider, "--document", leaf, "--phase", "artifacts" if phase == "render" else "content"],
                 "proper-content": ["tools/check-content-preflight", "--provider", provider, "--document", leaf],
                 "curriculum": ["tools/check-curriculum-structure", "--curriculum-root", f"src/{provider}/curriculums/ecclesiastical-latin", "--sources-only"],
-                "dictionary-artwork": ["tools/check-roman-sanctuary-artwork"],
+                "dictionary-artwork": ["tools/check-roman-sanctuary-artwork", "--root", f"src/{provider}/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary"],
             }
             if gate == "curriculum" and phase == "render":
                 stem = f"build/{provider}/{leaf}"

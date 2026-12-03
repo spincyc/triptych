@@ -44,6 +44,9 @@ DEFAULT_OWNER = (
 DICTIONARY_PREFIX = (
     "src/gpt/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/"
 )
+DICTIONARY_PREFIX_RE = re.compile(
+    r"^src/(?:gpt|claude|gemini)/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/"
+)
 ID = {
     "art": re.compile(r"^art-[a-z0-9]+(?:-[a-z0-9]+)*$"),
     "obj": re.compile(r"^obj-[a-z0-9]+(?:-[a-z0-9]+)*$"),
@@ -128,7 +131,7 @@ def safe_relative(value: object, field: str, problems: Problems) -> Path | None:
 
 
 def canonical_asset_path(value: str) -> str:
-    return value[len(DICTIONARY_PREFIX):] if value.startswith(DICTIONARY_PREFIX) else value
+    return DICTIONARY_PREFIX_RE.sub("", value, count=1)
 
 
 def png_properties(path: Path) -> tuple[int, int, int, str]:

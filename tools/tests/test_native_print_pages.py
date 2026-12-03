@@ -167,6 +167,17 @@ class ArtworkSelectionTests(unittest.TestCase):
         with self.assertRaises(artwork.ArtworkError):
             artwork.dictionary_artwork(ROOT, "gpt", artwork.DICTIONARY + "/unknown")
 
+    def test_gemini_dictionary_editions_select_owned_raster_artwork_only(self):
+        owner = "src/gemini/" + artwork.DICTIONARY + "/"
+        for leaf in artwork.DICTIONARY_LEAVES:
+            with self.subTest(leaf=leaf):
+                selected, inputs = artwork.dictionary_artwork(ROOT, "gemini", artwork.DICTIONARY + "/" + leaf)
+                self.assertTrue(selected)
+                self.assertTrue(all(path.startswith(owner) and (ROOT / path).is_file() for path in selected))
+                self.assertIn(owner + leaf + "/main.tex", inputs)
+                self.assertIn(artwork.HELPER, inputs)
+                self.assertIn("tools/source-library", inputs)
+
     def test_server_guides_select_pencil_plates_through_active_diagrams_and_cards_none(self):
         pencil = re.compile(r"src/gpt/" + re.escape(artwork.SERVER) + r"/shared/artwork/pencil/[A-Za-z0-9._-]+\.png")
         for leaf in ("01-low-mass", "01-low-mass-trainer-manual", "02-missa-cantata", "03-solemn-mass"):

@@ -177,6 +177,7 @@ POSTCONCILIAR_GENERAL_SHARED = (
 )
 BIOGRAPHY_OWNER = "owner.biographies.shared"
 MARIOLOGY_OWNER = "owner.theology.mariology.shared"
+MAGNIFICAT_ICON_OWNER = "owner.theology.mariology.magnificat-icon"
 BIBLICAL_HISTORY_OWNER = "owner.history.biblical-translations"
 PARISH_HISTORY_OWNER = "owner.history.catholic-parish-histories"
 INSTITUTE_HISTORY_OWNER = "owner.history.traditional-priestly-institutes"
@@ -274,6 +275,12 @@ PROVIDER_NONPUBLICATION_OWNERS = (
         "id": MARIOLOGY_OWNER,
         "roots": ["theology/mariology/shared"],
         "kind": "shared-render-owner",
+    },
+    {
+        "id": MAGNIFICAT_ICON_OWNER,
+        "roots": ["theology/mariology/magnificat-icon"],
+        "kind": "standalone-art-dossier-owner",
+        "providers": {"gemini"},
     },
 )
 

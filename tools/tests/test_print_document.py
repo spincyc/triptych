@@ -388,7 +388,7 @@ class DictionaryGeneratedRootTests(unittest.TestCase):
             definitions = "\n".join(line for line in template.splitlines()
                                     if r"\RSDGeneratedRoot" in line or r"\RSDGeneratedFile" in line)
             definitions += "\n" + (template_root / "omissions/generated.tex").read_text()
-            definitions = definitions.replace("@{selection}", "ed-fixture")
+            definitions = definitions.replace("@{selection}", "ed-fixture").replace("@{provider}", "gpt")
             (source / "main.tex").write_text(
                 "\\documentclass{article}\n" + definitions + "\n\\begin{document}\n"
                 "\\input{\\RSDGeneratedFile}\n\\input{\\RSDOmissionFile}\n\\end{document}\n")

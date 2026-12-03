@@ -181,10 +181,12 @@ apparatus = ["sections/90-c"]
         (kind / "main.template.tex").write_text(TEMPLATE.replace(
             "\\begin{document}\n",
             "\\newcommand{\\Meta}{\\input{@{document}/generation-metadata}%}\n"
-            "\\input{shared/@{closing}-sheet}\n\\begin{document}\n"))
+            "\\input{shared/@{closing}-sheet}\n"
+            "\\input{build/@{provider}/@{document}/generated}\n\\begin{document}\n"))
         text = self.render()
         self.assertIn("\\newcommand{\\Meta}{\\input{fixture/leaf/generation-metadata}%}", text)
         self.assertIn("\\input{shared/plain-sheet}", text)
+        self.assertIn("\\input{build/claude/fixture/leaf/generated}", text)
 
     def test_a_type_may_not_declare_a_built_in_reference(self):
         kind = self.root / types.TYPES_DIR / "fixture-v1"
