@@ -560,9 +560,9 @@ class NativeInteractionTests(unittest.TestCase):
                           indeterminate["valuenow"], indeterminate["hintHidden"]),
                          ("preparing", "indeterminate", False, None, False), indeterminate)
         self.assertEqual(indeterminate["fillColor"], "rgb(29, 87, 57)", indeterminate)
-        self.assertTrue(indeterminate["statusFont"].startswith("system-ui"), indeterminate)
-        self.assertTrue(indeterminate["progressFont"].startswith("system-ui"), indeterminate)
-        self.assertTrue(indeterminate["hintFont"].startswith("system-ui"), indeterminate)
+        self.assertIn("Triptych Sans", indeterminate["statusFont"], indeterminate)
+        self.assertIn("Triptych Sans", indeterminate["progressFont"], indeterminate)
+        self.assertIn("Triptych Sans", indeterminate["hintFont"], indeterminate)
         self.assertEqual(indeterminate["statusMarginTop"], "0px", indeterminate)
         steps_seen = observed["steps"]
         self.assertEqual([step["status"] for step in steps_seen],
