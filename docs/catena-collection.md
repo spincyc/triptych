@@ -1,6 +1,6 @@
 # Catena collection by book
 
-Dated catalogue searches cover 10 of 73 books. Each link gives the sources searched, the prior queue, the identities reviewed and the limits of that search.
+Dated catalogue searches cover 14 of 73 books. Each link gives the sources searched, the prior queue, the identities reviewed and the limits of that search.
 
 The queue includes distinct works and unresolved bibliographic identities. Pending standing means that the author’s eligibility still requires review. The original and English columns count works with a complete edition whose native units and Scripture links have been checked. A work can count in several books. The fragment column counts distinct passages with Clementine verse links in each book.
 
@@ -20,10 +20,10 @@ Use `tools/tpt commentary-work-index queue --book Gen` with the token shown in t
 | Ruth (`Ruth`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-ruth-catalogues.json) | 67 | 22 | 45 | 0 | 0 | 0 | 11 |
 | 1 Samuel (`1Kings`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-1-samuel-catalogues.json) | 75 | 47 | 28 | 0 | 5 | 4 | 77 |
 | 2 Samuel (`2Kings`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-2-samuel-catalogues.json) | 75 | 35 | 39 | 1 | 1 | 0 | 43 |
-| 1 Kings (`3Kings`) | Pending | 63 | 38 | 25 | 0 | 3 | 2 | 17 |
-| 2 Kings (`4Kings`) | Pending | 68 | 31 | 37 | 0 | 3 | 1 | 25 |
-| 1 Chronicles (`1Par`) | Pending | 62 | 24 | 38 | 0 | 1 | 0 | 7 |
-| 2 Chronicles (`2Par`) | Pending | 68 | 18 | 50 | 0 | 1 | 0 | 7 |
+| 1 Kings (`3Kings`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-1-kings-catalogues.json) | 66 | 39 | 27 | 0 | 3 | 2 | 17 |
+| 2 Kings (`4Kings`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-2-kings-catalogues.json) | 79 | 31 | 48 | 0 | 3 | 1 | 25 |
+| 1 Chronicles (`1Par`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-1-chronicles-catalogues.json) | 66 | 27 | 39 | 0 | 1 | 0 | 7 |
+| 2 Chronicles (`2Par`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-2-chronicles-catalogues.json) | 74 | 22 | 52 | 0 | 1 | 0 | 7 |
 | Ezra (`1Esd`) | Pending | 51 | 12 | 39 | 0 | 1 | 0 | 1 |
 | Nehemiah (`2Esd`) | Pending | 61 | 15 | 46 | 0 | 1 | 1 | 2 |
 | Tobit (`Tob`) | Pending | 41 | 17 | 24 | 0 | 1 | 1 | 18 |
