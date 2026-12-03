@@ -11,6 +11,73 @@ schema: 1
 fragment_register: src/sources/commentary/fragment-loci.yaml
 harvest_register: src/sources/commentary/book-commentary-audit.yaml
 witnesses:
+  noe-original:
+    work_id: work.ambrose.de-noe
+    edition_id: edition.ambrose.de-noe.2014-leipzig-schenkl-csel-32-1
+    artifact_id: artifact.ambrose.de-noe.2014-leipzig-schenkl-csel-32-1.sections-1-128-20db9805
+    author: Ambrose of Milan
+    title: De Noe
+    edition: De Noe. Leipzig digital edition of Schenkl, CSEL 32.1
+    language: la
+    url: https://archive.org/download/corpusscriptoru00wissgoog/page/n421.jpg?scale=8
+    rights: The print is public domain in the US. The Leipzig electronic edition and the checked reading carry CC BY-SA
+      4.0.
+    tradition: Ambrose reads Noah’s name and righteousness together.
+  noe-english:
+    work_id: work.ambrose.de-noe
+    edition_id: edition.ambrose.de-noe.2026-sophia-scriptura-claude
+    artifact_id: artifact.ambrose.de-noe.2026-sophia-scriptura-claude.sections-1-128-0d5d8ba9
+    author: Ambrose of Milan
+    title: De Noe
+    edition: On Noah. Sophia Scriptura English translation from Schenkl’s Latin
+    language: en
+    url: https://sophiascriptura.com/fathers/ambrose-noe/1/
+    rights: The publisher dedicates the English to the public domain under CC0 1.0.
+    tradition: Sophia Scriptura English from Schenkl’s Latin by Claude (Anthropic AI model, claude-opus-5-5).
+  mysteriis-original:
+    work_id: work.ambrose.de-mysteriis
+    edition_id: edition.ambrose.de-mysteriis.latin-library
+    artifact_id: artifact.ambrose.de-mysteriis.latin-library.sections-1-59-ba77d467
+    author: Ambrose of Milan
+    title: De mysteriis
+    edition: De mysteriis liber unus. The Latin Library
+    language: la
+    url: https://www.thelatinlibrary.com/ambrose/mysteriis.html
+    rights: Ancient Latin text, public domain in the United States.
+    tradition: Ambrose explains baptism to the newly baptized.
+  mysteriis-english:
+    work_id: work.ambrose.de-mysteriis
+    edition_id: edition.ambrose.de-mysteriis.1896-npnf2-10-ccel
+    artifact_id: artifact.ambrose.de-mysteriis.1896-npnf2-10-ccel.sections-1-59-aef72a81
+    author: Ambrose of Milan
+    title: De mysteriis
+    edition: The Book Concerning the Mysteries. CCEL text of NPNF II/10
+    language: en
+    url: https://ccel.org/ccel/s/schaff/npnf210/cache/npnf210.txt
+    rights: The 1896 NPNF English is public domain in the United States.
+    tradition: H. de Romestin’s English with assistance from E. de Romestin and H. T. F. Duckworth.
+  chrysostom-original:
+    work_id: work.john-chrysostom.sermones-in-genesim-octo
+    edition_id: edition.john-chrysostom.sermones-in-genesim-octo.2026-migne-reading-room-pg54-greek
+    artifact_id: artifact.john-chrysostom.sermones-in-genesim-octo.2026-migne-reading-room-pg54-greek.sermons-1-8-ae098f2c
+    author: John Chrysostom
+    title: Eight sermons on Genesis
+    edition: Eight sermons on Genesis. Greek from Migne Reading Room
+    language: grc
+    url: https://www.mignereadingroom.org/PG/54/mt/migne_581/581-584bis.html
+    rights: The ancient Greek and the 1859 Greek text are public domain in the United States.
+    tradition: Antiochene Lenten sermons on creation.
+  chrysostom-english:
+    work_id: work.john-chrysostom.sermones-in-genesim-octo
+    edition_id: edition.john-chrysostom.sermones-in-genesim-octo.2026-migne-reading-room-pg54-english
+    artifact_id: artifact.john-chrysostom.sermones-in-genesim-octo.2026-migne-reading-room-pg54-english.sermons-1-8-4d5db47e
+    author: John Chrysostom
+    title: Eight sermons on Genesis
+    edition: Eight sermons on Genesis. English from Migne Reading Room
+    language: en
+    url: https://www.mignereadingroom.org/PG/54/mt/migne_581/581-584bis.html
+    rights: © 2026 Ramon Bongiovanni and contributors, CC BY 4.0.
+    tradition: Provisional English translation of the Greek produced by Migne Reading Room with Claude (Anthropic).
   augustine-locutiones-gen:
     work_id: work.augustine.locutiones-in-heptateuchum
     edition_id: edition.augustine.locutiones-in-heptateuchum.zycha-csel-28-1-leipzig-2014
@@ -336,6 +403,38 @@ witnesses:
 books:
   Gen:
     witnesses:
+    - id: noe-original
+      status: text-inspected
+      locator: Chapter 1, §1, Schenkl p. 413
+      url: https://archive.org/download/corpusscriptoru00wissgoog/page/n421.jpg?scale=8
+      evidence: Noah’s justice and the rest his name promises frame Ambrose’s account of his preservation.
+    - id: noe-english
+      status: text-inspected
+      locator: Chapter 1, §1
+      url: https://sophiascriptura.com/fathers/ambrose-noe/1/
+      evidence: Noah’s justice and the rest his name promises frame Ambrose’s account of his preservation.
+    - id: mysteriis-original
+      status: text-inspected
+      locator: Chapter III, §10, PL 16 col. 409
+      url: https://archive.org/download/patrologiaecur16mign/page/n208.jpg
+      evidence: The entry into the ark and the raven and dove signify the effects of baptism.
+    - id: mysteriis-english
+      status: text-inspected
+      locator: Chapter III, §10, NPNF p. 318
+      url: https://archive.org/download/selectlibraryofn10scha/page/n345.jpg
+      evidence: The entry into the ark and the raven and dove signify the effects of baptism.
+    - id: chrysostom-original
+      status: text-inspected
+      locator: PG 54, cols. 582–584, sermon I, §2
+      url: https://www.mignereadingroom.org/PG/54/mt/migne_581/581-584bis.html
+      evidence: Moses begins with visible heaven and earth. Chrysostom compares the teaching on creation in the Psalms, Acts,
+        Colossians and John.
+    - id: chrysostom-english
+      status: text-inspected
+      locator: Sermon I, §2, corresponding to Greek cols. 582–584
+      url: https://www.mignereadingroom.org/PG/54/mt/migne_581/581-584bis.html
+      evidence: Moses begins with visible heaven and earth. Chrysostom compares the teaching on creation in the Psalms, Acts,
+        Colossians and John.
     - id: augustine-locutiones-gen
       status: text-inspected
       locator: Book 1, §2, printed p. 507
@@ -385,6 +484,16 @@ books:
     held_example: passage.alcuin-of-york.interrogationes-et-responsiones-in-genesim.latin-migne-pl-100.88
   Ex:
     witnesses:
+    - id: mysteriis-original
+      status: text-inspected
+      locator: Chapter III, §12, PL 16 col. 409
+      url: https://archive.org/download/patrologiaecur16mign/page/n208.jpg
+      evidence: The crossing signifies the safe passage of innocence and the destruction of guilt.
+    - id: mysteriis-english
+      status: text-inspected
+      locator: Chapter III, §12, NPNF p. 318
+      url: https://archive.org/download/selectlibraryofn10scha/page/n345.jpg
+      evidence: The crossing signifies the safe passage of innocence and the destruction of guilt.
     - id: augustine-locutiones-ex
       status: text-inspected
       locator: Book 2, §2, printed p. 541

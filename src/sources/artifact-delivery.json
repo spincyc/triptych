@@ -3,6 +3,14 @@
   "snapshot": "2f23107c105e1f91f3cfebb64027ace149142416",
   "archives": [
     {
+      "id": "8fb35a983fe14986cc23a63ae709b2e8d751f6c63c1677e2b4f331e1d240b537",
+      "name": "chrysostom-genesis-0001-8fb35a983fe14986.tar",
+      "sha256": "8fb35a983fe14986cc23a63ae709b2e8d751f6c63c1677e2b4f331e1d240b537",
+      "bytes": 931840,
+      "urls": [],
+      "delivery": "offline-only"
+    },
+    {
       "id": "108bed93768a122cf17e66910e67a9d313f064220fa78acf43812b08d41834eb",
       "name": "triptych-binaries-0001-108bed93768a122c.tar",
       "sha256": "108bed93768a122cf17e66910e67a9d313f064220fa78acf43812b08d41834eb",
@@ -174,6 +182,26 @@
     }
   ],
   "artifacts": [
+    {
+      "path": "src/sources/works/john-chrysostom/in-genesim-nine-sermon-collection/editions/2006-aegean/artifacts/greek-pdf-5536d89a/in-genesim-sermones-1-9.pdf",
+      "sha256": "5536d89aa2e22c48c28be69b973ad94206a6ee47eb5e54a57ca06ebb1970de70",
+      "bytes": 605453,
+      "kind": "source-evidence",
+      "media_type": "application/pdf",
+      "origin_url": "https://www.matia.gr/pisth/pdf/pg_migne/John_Chrysostom_PG_47-64/In_Genesim_sermones.pdf",
+      "archive": "8fb35a983fe14986cc23a63ae709b2e8d751f6c63c1677e2b4f331e1d240b537",
+      "member": "src/sources/works/john-chrysostom/in-genesim-nine-sermon-collection/editions/2006-aegean/artifacts/greek-pdf-5536d89a/in-genesim-sermones-1-9.pdf"
+    },
+    {
+      "path": "src/sources/works/john-chrysostom/in-genesim-nine-sermon-collection/editions/2026-migne-reading-room/artifacts/full-html-delivery-8cea93d5/nine-sermons-pages.zip",
+      "sha256": "8cea93d50ffa82f9c21c99441257ae06c9eaaa31cc8374d33ffa1e90db38e7ec",
+      "bytes": 315686,
+      "kind": "source-evidence",
+      "media_type": "application/zip",
+      "origin_url": "https://www.mignereadingroom.org/PG/54/mt/migne_581/",
+      "archive": "8fb35a983fe14986cc23a63ae709b2e8d751f6c63c1677e2b4f331e1d240b537",
+      "member": "src/sources/works/john-chrysostom/in-genesim-nine-sermon-collection/editions/2026-migne-reading-room/artifacts/full-html-delivery-8cea93d5/nine-sermons-pages.zip"
+    },
     {
       "path": "pdf/papal-documents/1535-09-01--acta.ass.010.ass-010-act-007--la--ef6b01eaf7fc09ce.pdf",
       "sha256": "7884f6f8d6104bf306f20f5053a862aa7189730bb5c7f8240ff846073821b955",

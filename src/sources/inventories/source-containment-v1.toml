@@ -25422,7 +25422,7 @@ basis = "The complete supplied instruction is headed Taken from a work entitled,
 id = "work.nicene-and-post-nicene-fathers.series-2-volume-10"
 manifest_sha256 = "190e160ad0ebafc395a70b9dd2431e6ffd70ceff391ac84b11f38da504387b6a"
 status = "partial"
-basis = "The acquired complete CCEL volume identifies selected works and letters of Ambrose; the De excessu constituent is separately registered and bounded."
+basis = "The complete CCEL volume identifies selected works and letters of Ambrose. De excessu and De mysteriis are separately registered with their exact constituent bounds."
 unresolved = "The other selected works and letters have not been enumerated in this containment review. Acquisition of the entire offered volume does not assert inspection of all its works."
 
 [[containers.constituents]]
@@ -25432,6 +25432,14 @@ work_id = "work.ambrose.de-excessu-fratris-satyri"
 whole = true
 locator = "CCEL NPNF II/10 acquired 2026-10-13, physical lines 17092–20390"
 basis = "Segment segment.ambrose.de-excessu-fratris-satyri.ccel-web-2026-10-13.complete-work includes the introduction, both books and supplied notes."
+
+[[containers.constituents]]
+author = "Ambrose of Milan"
+title = "De mysteriis"
+work_id = "work.ambrose.de-mysteriis"
+whole = true
+locator = "CCEL NPNF II/10, physical lines 32685–33589, before Two Books Concerning Repentance at 33593."
+basis = "The exact complete-work segment segment.ambrose.de-mysteriis.1896-npnf2-10-ccel.complete-work includes the printed editorial introduction, nine chapters, §§1–59 and attached notes. The natural-unit text is checked in the separate CCEL expression."
 
 [[not_containers]]
 id = "artifact.anonymous-supplement-compiler.supplementum-tertiae-partis.english-dominicans-1922-questions-87-99.ia-ocr-21251eee"
@@ -66329,3 +66337,38 @@ work_id = "work.ambrose.de-patriarchis"
 whole = true
 locator = "Title on leaf n181, body pp. 125–160, scan leaves n183–n218."
 basis = "The first line is Primum omnium quantam discimus. Section 59 ends with ego plantaui, Apollo rigauit and the apparatus gives manuscript explicits. The next leaf is De fuga saeculi. https://archive.org/details/corpusscriptoru13wiengoog/page/n183/mode/1up and https://archive.org/details/corpusscriptoru13wiengoog/page/n218/mode/1up."
+
+[[containers]]
+id = "work.john-chrysostom.in-genesim-nine-sermon-collection"
+manifest_sha256 = "a57988fa3ffb9bebc99b975b25c222cd7e18d76d51e57d0c81801c49d710b536"
+status = "partial"
+basis = "The complete Greek PDF and bilingual web edition preserve the full editorial sequence of nine."
+unresolved = "The separately delivered later ninth sermon on correction, Abraham and Noah is retained completely in both digital payloads and awaits independent intellectual-work registration."
+
+[[containers.constituents]]
+author = "John Chrysostom"
+title = "Eight sermons on Genesis"
+work_id = "work.john-chrysostom.sermones-in-genesim-octo"
+whole = true
+locator = "PG 54, Greek cols. 581–620, beginning at PDF page 208 and ending on page 247 above the separate notice for sermon IX. Aegean PDF pp. 1–32."
+basis = "Pinakes maps CPG 4410.1–8 to Brottier’s eight texts in SC 433. Migne explains the separate ninth’s much later delivery; its heading is below the end of VIII on the same scan leaf. https://pinakes.irht.cnrs.fr/notices/oeuvre/7894/"
+
+[[containers]]
+id = "work.jacques-paul-migne.patrologia-graeca-volume-54"
+manifest_sha256 = "de5b3e03914e508ffe861e26156c3fd63a1bb073df502a6a27863842add47a7b"
+status = "partial"
+basis = "PG 54 entire printed volume. The 1859 title leaf is on PDF page 9."
+unresolved = "Other constituents in PG 54, including the separate series of sixty-seven homilies and the editorial ninth sermon, are not signed off by this row."
+
+[[containers.constituents]]
+author = "John Chrysostom"
+title = "Eight sermons on Genesis"
+work_id = "work.john-chrysostom.sermones-in-genesim-octo"
+whole = true
+locator = "PG 54, Greek cols. 581–620, beginning at PDF page 208 and ending on page 247 above the separate notice for sermon IX. Aegean PDF pp. 1–32."
+basis = "Pinakes maps CPG 4410.1–8 to Brottier’s eight texts in SC 433. Migne explains the separate ninth’s much later delivery; its heading is below the end of VIII on the same scan leaf. https://pinakes.irht.cnrs.fr/notices/oeuvre/7894/"
+
+[[not_containers]]
+id = "artifact.ambrose.de-noe.1896-schenkl-csel-32-1.facsimile-leaf-inventory-d02d8915"
+manifest_sha256 = "74d6013a62374d270aac18ffc92090954dd9a63fcfcc952d0185d8b323e99352"
+reason = "This 87-leaf index identifies two title pages and the 85 body pages of De Noe. It records a single work’s print witness and does not retain the other works in CSEL 32.1."

@@ -1,0 +1,20 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.ambrose.de-mysteriis.latin-library.sections-1-59-ba77d467"
+edition_id = "edition.ambrose.de-mysteriis.latin-library"
+artifact_type = "checked-transcription"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "Ambrose’s ancient Latin is public domain. The Latin Library says it took reasonable precautions to ensure that the Latin texts are in the public domain (https://www.thelatinlibrary.com/about.html). This particular item names neither its transcriber nor a print exemplar. The 1880 public-domain Garnier printing independently witnesses the numbered Latin sections. Distribution here is limited to the historical work’s running text."
+rights_jurisdiction = "United States"
+source_url = "https://www.thelatinlibrary.com/ambrose/mysteriis.html"
+provenance = "All nine chapters and all 59 numbered sections in their original order. Each UTF-8 line is one section. The distinct 1880 print leaf identifiers and the exact English source line bounds are given with the passages."
+retrieved = "2026-12-03"
+sha256 = "ba77d4673fc39bb87726e413e42ce4ac03d03ef59fd0069b14bc3d80aef50ec0"
+byte_size = 29910
+indexable = true
+encoding = "utf-8"
+derived_from = "artifact.ambrose.de-mysteriis.latin-library.latin-library-html-4b8e63c3"
+transformation = "Read the consecutive numbered paragraphs from the Latin Library HTML. Exclude chapter synopses and inline editorial reference labels. Retain the authorial parenthesis in §44. Join ordinary within-section whitespace and represent the section number by the physical line number."
+path = "src/sources/works/ambrose/de-mysteriis/editions/latin-library/artifacts/sections-1-59-ba77d467/de-mysteriis.txt"

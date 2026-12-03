@@ -9,7 +9,7 @@ numbering_note: 'Psalm loci are vulgate numbering, not Hebrew, though the book n
   Psalms 24 is Ad te levavi. Every other book stands as its missal printed it, which is the
   Vulgate''s division for roman-1962 and the Lectionary''s for postconciliar; where those
   differ by a chapter the citation is listed under refused_loci or misrouted_citations below.'
-discovery_sha256: sha256:463bf9fb760caff7ae58f697e40fe80f3669ef69d6ae72e04d3d3545d6435bef
+discovery_sha256: sha256:c562490cdf2decaa5c572fb367e0dfa34ef91845157a862cba075bc5a642e988
 max_results_per_passage: 20
 max_results_per_mass: 20
 mass_count: 1097
@@ -54915,7 +54915,7 @@ masses:
     score: 1.0
     passages:
     - Mark 1:12-1:15
-  - work_id: null
+  - work_id: work.ambrose.de-noe
     author: Ambrose of Milan
     title: De Noe et arca
     date: '397'
@@ -115452,7 +115452,7 @@ masses:
     - Mark 8:27-8:33
     - Psalms 101:16-101:18; 101:19-101:21; 101:29; 101:22-101:23
     - Psalms 33:2-33:3; 33:4-33:5; 33:6-33:7
-  - work_id: null
+  - work_id: work.ambrose.de-noe
     author: Ambrose of Milan
     title: De Noe et arca
     date: '397'
@@ -115720,7 +115720,7 @@ masses:
     - John 14:23
     - Mark 8:14-8:21
     - Psalms 28:1a; 28:2; 28:3ac-28:4; 28:3b; 28:9b-28:10
-  - work_id: null
+  - work_id: work.ambrose.de-noe
     author: Ambrose of Milan
     title: De Noe et arca
     date: '397'
@@ -115932,7 +115932,7 @@ masses:
     passages:
     - Psalms 115:12-115:13; 115:14-115:15; 115:18-115:19
     - Psalms 14:2-14:3ab; 14:3cd-14:4ab; 14:5
-  - work_id: null
+  - work_id: work.ambrose.de-noe
     author: Ambrose of Milan
     title: De Noe et arca
     date: '397'
@@ -282427,11 +282427,6 @@ corpus:
   role: church-father
 - work_id: null
   author: Ambrose of Milan
-  title: De Noe et arca
-  date: '397'
-  role: church-father
-- work_id: null
-  author: Ambrose of Milan
   title: De Tobia
   date: '397'
   role: church-father
@@ -283153,6 +283148,11 @@ corpus:
 - work_id: work.ambrose.de-ioseph
   author: Ambrose of Milan
   title: De Ioseph
+  date: '397'
+  role: church-father
+- work_id: work.ambrose.de-noe
+  author: Ambrose of Milan
+  title: De Noe et arca
   date: '397'
   role: church-father
 - work_id: work.ambrose.de-patriarchis
