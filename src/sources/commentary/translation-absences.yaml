@@ -109,25 +109,6 @@ absences:
     its English translations in the series are of the historical works.
   overturned_by: An English witness to these questions with independently verified public-domain status or an
     explicit licence permitting redistribution of Foley’s translation.
-- work_id: work.augustine.quaestiones-in-heptateuchum
-  language: en
-  finding: in-copyright
-  checked_on: '2026-12-03'
-  aliases_searched:
-  - Augustine, Questions on the Heptateuch
-  - Quaestionum in Heptateuchum libri septem
-  - Augustine, Questions on Genesis and Exodus
-  - Writings on the Old Testament I/14
-  reason: Joseph T. Lienhard and Sean Doyle translated all seven books for New City Press. The 2016 edition
-    carries the Augustinian Heritage Institute’s copyright. No permission to republish those English texts
-    or separate redistributable translation of these complete units was established.
-  evidence: The title, copyright and contents pages of Writings on the Old Testament I/14 (https://biblia.com/api/plugins/embeddedpreview?resourceName=LLS:AGSTNWRTGSOT01)
-    distinguish the two translators of the Questions from the credits for Expressions, identify the copyright
-    holder and list Books I–VII. O’Donnell’s earlier bibliography, II.16, lists no older English version
-    (https://faculty.georgetown.edu/jod/twayne/twaynebib.html). The Patristic Bible Commentary page on Genesis
-    has English text but records neither its translation source nor terms permitting reuse (https://historicalchristianfaith.github.io/Litteral-Patristic-Bible-Commentary/home/genesis/augustine-questions-on-genesis/).
-  overturned_by: A grant covering the 2016 translation or a separately verified redistributable English
-    witness to the same questions.
 - work_id: work.rabanus-maurus.expositio-in-librum-esther
   language: en
   finding: in-copyright
@@ -467,6 +448,33 @@ absences:
 # English is a real offer to a reader and not a duplicate: Healey's Jacobean
 # City of God and Dods's Victorian one are two different books.
 also_found:
+- work_id: work.augustine.quaestiones-in-heptateuchum
+  language: en
+  finding: acquired-partial-public-domain
+  checked_on: '2026-12-03'
+  acquisition: Sophia Scriptura publishes four complete questions (II.71, III.61, V.33 and V.34) translated from Zycha’s
+    Latin by Claude (claude-opus-5-5). The two reading pages credit the model and mark these English texts CC0. https://sophiascriptura.com/fathers/augustine-quaestiones-heptateuchum/2-71/#p-2-71
+    https://sophiascriptura.com/fathers/augustine-quaestiones-heptateuchum/3-61/#p-3-61
+- work_id: work.augustine.quaestiones-in-heptateuchum
+  language: en
+  finding: in-copyright
+  checked_on: '2026-12-03'
+  aliases_searched:
+  - Augustine, Questions on the Heptateuch
+  - Quaestionum in Heptateuchum libri septem
+  - Augustine, Questions on Genesis and Exodus
+  - Writings on the Old Testament I/14
+  reason: Joseph T. Lienhard and Sean Doyle translated all seven books for New City Press. The 2016 edition carries
+    the Augustinian Heritage Institute’s copyright. Sophia Scriptura supplies four redistributable questions. No complete
+    redistributable English edition was located.
+  evidence: The title, copyright and contents pages of Writings on the Old Testament I/14 (https://biblia.com/api/plugins/embeddedpreview?resourceName=LLS:AGSTNWRTGSOT01)
+    distinguish the two translators of the Questions from the credits for Expressions, identify the copyright holder
+    and list Books I–VII. O’Donnell’s earlier bibliography, II.16, lists no older English version (https://faculty.georgetown.edu/jod/twayne/twaynebib.html).
+    The Patristic Bible Commentary page on Genesis has English text but records neither its translation source nor terms
+    permitting reuse (https://historicalchristianfaith.github.io/Litteral-Patristic-Bible-Commentary/home/genesis/augustine-questions-on-genesis/).
+    Sophia Scriptura’s text export contains exactly II.71, III.61, V.33 and V.34 (https://sophiascriptura.com/data/idx/text/augustine-quaestiones-heptateuchum.json).
+  overturned_by: Permission to redistribute a complete English edition, or an independently verified redistributable
+    version covering additional questions.
 - work_id: work.ambrose.de-tobia
   language: en
   finding: separate-published-translation

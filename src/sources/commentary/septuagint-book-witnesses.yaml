@@ -11,6 +11,18 @@ schema: 1
 fragment_register: src/sources/commentary/fragment-loci.yaml
 harvest_register: src/sources/commentary/book-commentary-audit.yaml
 witnesses:
+  augustine-sophia-questions:
+    work_id: work.augustine.quaestiones-in-heptateuchum
+    edition_id: edition.augustine.quaestiones-in-heptateuchum.2026-sophia-scriptura-claude
+    artifact_id: artifact.augustine.quaestiones-in-heptateuchum.2026-sophia-scriptura-claude.four-english-questions-2ad11448
+    author: Augustine of Hippo
+    title: Questions on the Heptateuch (four questions)
+    edition: Sophia Scriptura (2026 site snapshot), English translated from Zycha, CSEL 28.2, by Claude (Anthropic AI
+      model, claude-opus-5-5).
+    language: en
+    url: https://sophiascriptura.com/fathers/augustine-quaestiones-heptateuchum/
+    rights: The publisher dedicates this English translation to the public domain under CC0 1.0.
+    tradition: The selected questions interpret the Decalogue, marriage and false accusations.
   tobia-original:
     work_id: work.ambrose.de-tobia
     edition_id: edition.ambrose.de-tobia.2014-leipzig-schenkl-csel-32-2
@@ -545,11 +557,12 @@ books:
       evidence: The connection of Judah and Levi in Matthew’s genealogy and the full Judah oracle introduces the conjunction of priestly and royal descent. Hebrews’ declaration of the Lord’s descent from Judah is expressly adduced and explained.
     - id: augustine-zycha-heptateuch
       edition_id: edition.augustine.quaestiones-in-heptateuchum.zycha-csel-28-2-leipzig-2014
-      artifact_id: artifact.augustine.quaestiones-in-heptateuchum.zycha-csel-28-2-leipzig-2014.book-1-questions-1-15-913d94f8
+      artifact_id: artifact.augustine.quaestiones-in-heptateuchum.zycha-csel-28-2-leipzig-2014.book-1-complete-questions-1ff0e22c
       status: text-inspected
-      locator: Book I, question 1, CSEL 28.2, p. 4
-      url: https://archive.org/details/corpusscriptoru31wissgoog/page/4/mode/1up
-      evidence: Cain’s city and the unnamed sons and daughters of Adam.
+      locator: Book I, preface and questions 1–173, CSEL 28.2, pp. 3–92.
+      url: https://archive.org/details/corpusscriptoru31wissgoog/page/n37/mode/1up
+      evidence: The complete book’s numbered questions and their individual Scripture assignments have been checked against
+        the Leipzig original and Zycha’s 1895 print. The preface introduces the inquiry.
     - id: challoner-old-testament-notes
       status: text-inspected
       locator: Gen 1:6, verse annotation
@@ -588,11 +601,18 @@ books:
         household means, comparing them to Jacob’s own house and the growth of Laban’s wealth.
     - id: augustine-zycha-heptateuch
       edition_id: edition.augustine.quaestiones-in-heptateuchum.zycha-csel-28-2-leipzig-2014
-      artifact_id: artifact.augustine.quaestiones-in-heptateuchum.zycha-csel-28-2-leipzig-2014.book-2-questions-1-17-0331b147
+      artifact_id: artifact.augustine.quaestiones-in-heptateuchum.zycha-csel-28-2-leipzig-2014.book-2-complete-questions-5c1be04f
       status: text-inspected
-      locator: Book II, question 1, CSEL 28.2, p. 92
-      url: https://archive.org/details/corpusscriptoru31wissgoog/page/92/mode/1up
-      evidence: Why God rewarded the midwives who saved the boys.
+      locator: Book II, questions 1–177, CSEL 28.2, pp. 92–233.
+      url: https://archive.org/details/corpusscriptoru31wissgoog/page/n126/mode/1up
+      evidence: The complete book’s numbered questions and their individual Scripture assignments have been checked against
+        the Leipzig original and Zycha’s 1895 print. Some assignments are specific to a Greek reading.
+    - id: augustine-sophia-questions
+      status: text-inspected
+      locator: Question 2.71, from Zycha, CSEL 28.2.
+      url: https://sophiascriptura.com/fathers/augustine-quaestiones-heptateuchum/2-71/#p-2-71
+      evidence: Complete English for 2.71 in the publisher’s four-question selection; each translation is paired with the
+        corresponding Latin question.
     - id: challoner-old-testament-notes
       status: text-inspected
       locator: Ex 3:14, verse annotation
@@ -621,11 +641,18 @@ books:
         ex uobis si obtulerit dona domino a pecoribus…” in the biblical passage.
     - id: augustine-zycha-heptateuch
       edition_id: edition.augustine.quaestiones-in-heptateuchum.zycha-csel-28-2-leipzig-2014
-      artifact_id: artifact.augustine.quaestiones-in-heptateuchum.zycha-csel-28-2-leipzig-2014.reviewed-leviticus-questions-fa4cea27
+      artifact_id: artifact.augustine.quaestiones-in-heptateuchum.zycha-csel-28-2-leipzig-2014.book-3-complete-questions-e51819ee
       status: text-inspected
-      locator: Book III, question 4, CSEL 28.2, p. 237
-      url: https://archive.org/details/corpusscriptoru31wissgoog/page/237/mode/1up
-      evidence: The two birds brought for the offering and the order of sacrifice.
+      locator: Book III, questions 1–94, CSEL 28.2, pp. 233–313.
+      url: https://archive.org/details/corpusscriptoru31wissgoog/page/n267/mode/1up
+      evidence: The complete book’s numbered questions and their individual Scripture assignments have been checked against
+        the Leipzig original and Zycha’s 1895 print. Some assignments are specific to a Greek reading.
+    - id: augustine-sophia-questions
+      status: text-inspected
+      locator: Question 3.61, from Zycha, CSEL 28.2.
+      url: https://sophiascriptura.com/fathers/augustine-quaestiones-heptateuchum/3-61/#p-3-61
+      evidence: Complete English for 3.61 in the publisher’s four-question selection; each translation is paired with the
+        corresponding Latin question.
     - id: challoner-old-testament-notes
       status: text-inspected
       locator: Lev 1:3, verse annotation
@@ -654,11 +681,12 @@ books:
         Symeon secundum propinquitates eorum. secundum populos eorum, secundum…” in the biblical passage.
     - id: augustine-zycha-heptateuch
       edition_id: edition.augustine.quaestiones-in-heptateuchum.zycha-csel-28-2-leipzig-2014
-      artifact_id: artifact.augustine.quaestiones-in-heptateuchum.zycha-csel-28-2-leipzig-2014.reviewed-numbers-questions-2cfe9f8b
+      artifact_id: artifact.augustine.quaestiones-in-heptateuchum.zycha-csel-28-2-leipzig-2014.book-4-complete-questions-f2ddbccb
       status: text-inspected
-      locator: Book IV, question 3, CSEL 28.2, p. 315
-      url: https://archive.org/details/corpusscriptoru31wissgoog/page/315/mode/1up
-      evidence: Who counts as an outsider when the Levites take down or raise the tent.
+      locator: Book IV, questions 1–65, CSEL 28.2, pp. 313–370.
+      url: https://archive.org/details/corpusscriptoru31wissgoog/page/n347/mode/1up
+      evidence: The complete book’s numbered questions and their individual Scripture assignments have been checked against
+        the Leipzig original and Zycha’s 1895 print. Some assignments are specific to a Greek reading.
     - id: challoner-old-testament-notes
       status: text-inspected
       locator: Num 21:9, verse annotation
@@ -715,6 +743,20 @@ books:
       locator: Book V, question 1, CSEL 28.2, p. 370
       url: https://archive.org/details/corpusscriptoru31wissgoog/page/370/mode/1up
       evidence: Moses’ encouragement to Israel and the Lord who fights for his people.
+    - id: augustine-zycha-heptateuch
+      edition_id: edition.augustine.quaestiones-in-heptateuchum.zycha-csel-28-2-leipzig-2014
+      artifact_id: artifact.augustine.quaestiones-in-heptateuchum.zycha-csel-28-2-leipzig-2014.book-5-complete-questions-01cff507
+      status: text-inspected
+      locator: Book V, questions 1–57, CSEL 28.2, pp. 370–419.
+      url: https://archive.org/details/corpusscriptoru31wissgoog/page/n404/mode/1up
+      evidence: The complete book’s numbered questions and their individual Scripture assignments have been checked against
+        the Leipzig original and Zycha’s 1895 print. Some assignments are specific to a Greek reading.
+    - id: augustine-sophia-questions
+      status: text-inspected
+      locator: Questions 5.33 and 5.34, from Zycha, CSEL 28.2.
+      url: https://sophiascriptura.com/fathers/augustine-quaestiones-heptateuchum/3-61/#p-5-33
+      evidence: Complete English for 5.33, 5.34 in the publisher’s four-question selection; each translation is paired with
+        the corresponding Latin question.
     - id: challoner-old-testament-notes
       status: text-inspected
       locator: Deut 15:4, verse annotation
@@ -748,11 +790,12 @@ books:
       evidence: Challoner relates the five thousand set in ambush to the thirty thousand in 8:3.
     - id: augustine-zycha-heptateuch
       edition_id: edition.augustine.quaestiones-in-heptateuchum.zycha-csel-28-2-leipzig-2014
-      artifact_id: artifact.augustine.quaestiones-in-heptateuchum.zycha-csel-28-2-leipzig-2014.book-6-questions-1-12-5228aae6
+      artifact_id: artifact.augustine.quaestiones-in-heptateuchum.zycha-csel-28-2-leipzig-2014.book-6-complete-questions-f7c65991
       status: text-inspected
-      locator: VI.1, p. 419, on Joshua 1:5
+      locator: Book VI, questions 1–30, CSEL 28.2, pp. 419–449.
       url: https://archive.org/details/corpusscriptoru31wissgoog/page/n453/mode/1up
-      evidence: Augustine compares the promise to Joshua with the exclusion of Moses from the land.
+      evidence: The complete book’s numbered questions and their individual Scripture assignments have been checked against
+        the Leipzig original and Zycha’s 1895 print. Some assignments are specific to a Greek reading.
     - id: glossa-irht
       status: text-inspected
       locator: Capitulum 1, interlinear gloss 08_interl3
@@ -781,11 +824,12 @@ books:
       evidence: Challoner distinguishes the mother’s abstinence from what is commanded of the child in 13:5.
     - id: augustine-zycha-heptateuch
       edition_id: edition.augustine.quaestiones-in-heptateuchum.zycha-csel-28-2-leipzig-2014
-      artifact_id: artifact.augustine.quaestiones-in-heptateuchum.zycha-csel-28-2-leipzig-2014.book-7-questions-1-16-2cfa16b1
+      artifact_id: artifact.augustine.quaestiones-in-heptateuchum.zycha-csel-28-2-leipzig-2014.book-7-complete-questions-d1a3129b
       status: text-inspected
-      locator: VII.2, pp. 449–450, on Judges 1:1–3
+      locator: Book VII, questions 1–56, CSEL 28.2, pp. 449–506.
       url: https://archive.org/details/corpusscriptoru31wissgoog/page/n483/mode/1up
-      evidence: Augustine identifies Judah and Simeon as tribes and explains Judah’s invitation to fight together.
+      evidence: The complete book’s numbered questions and their individual Scripture assignments have been checked against
+        the Leipzig original and Zycha’s 1895 print. Some assignments are specific to a Greek reading.
     - id: glossa-irht
       status: text-inspected
       locator: Capitulum 1, marginal gloss 09_marg172

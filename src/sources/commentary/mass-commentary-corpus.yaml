@@ -9,7 +9,7 @@ numbering_note: 'Psalm loci are vulgate numbering, not Hebrew, though the book n
   Psalms 24 is Ad te levavi. Every other book stands as its missal printed it, which is the
   Vulgate''s division for roman-1962 and the Lectionary''s for postconciliar; where those
   differ by a chapter the citation is listed under refused_loci or misrouted_citations below.'
-discovery_sha256: sha256:c562490cdf2decaa5c572fb367e0dfa34ef91845157a862cba075bc5a642e988
+discovery_sha256: sha256:942cb7e3a5e8698374819b119cf3bae0469256b18ff2f9421129e959a0e354e4
 max_results_per_passage: 20
 max_results_per_mass: 20
 mass_count: 1097
@@ -51797,7 +51797,7 @@ masses:
     - Matthew 2:2
   - work_id: null
     author: Theodoret of Cyrus
-    title: Quaestiones in Octateuchum
+    title: Quaestiones in libros Regnorum et Paralipomenon
     date: '458'
     role: church-father
     confidence: 1.0
@@ -108950,7 +108950,7 @@ masses:
     - Luke 19:45-19:48
   - work_id: null
     author: Theodoret of Cyrus
-    title: Quaestiones in Octateuchum
+    title: Quaestiones in libros Regnorum et Paralipomenon
     date: '458'
     role: church-father
     confidence: 1.0
@@ -112385,7 +112385,7 @@ masses:
     - Psalms 47:2-47:3a; 47:3b-47:4; 47:9; 47:10-47:11
   - work_id: null
     author: Theodoret of Cyrus
-    title: Quaestiones in Octateuchum
+    title: Quaestiones in libros Regnorum et Paralipomenon
     date: '458'
     role: church-father
     confidence: 1.0
@@ -113558,16 +113558,6 @@ masses:
     - Mark 6:53-6:56
     - Matthew 4:23
   - work_id: null
-    author: Theodoret of Cyrus
-    title: Quaestiones in Octateuchum
-    date: '466'
-    role: ecclesiastical-writer
-    confidence: 0.8333
-    score: 0.2909
-    passages:
-    - 1 Kings 8:1-8:7; 8:9-8:13
-    - Genesis 1:1-1:19
-  - work_id: null
     author: Bede the Venerable
     title: In principium Genesis
     date: '735'
@@ -113603,6 +113593,15 @@ masses:
     score: 0.25
     passages:
     - 1 Kings 8:1-8:7; 8:9-8:13
+  - work_id: null
+    author: Theophylact of Ohrid
+    title: Enarratio in Evangelium Marci
+    date: '1107'
+    role: saintly
+    confidence: 1.0
+    score: 0.25
+    passages:
+    - Mark 6:53-6:56
   passage_count: 5
 - calendar: postconciliar
   mass_key: ot-5-saturday
@@ -114236,15 +114235,16 @@ masses:
     - Psalms 83:3; 83:4; 83:5; 83:10; 83:11
     - Psalms 8:4-8:5; 8:6-8:7; 8:8-8:9
   - work_id: null
-    author: Theodoret of Cyrus
-    title: Quaestiones in Octateuchum
-    date: '458'
+    author: Jerome
+    title: Commentarioli in Psalmos
+    date: '420'
     role: church-father
-    confidence: 1.0
-    score: 0.2833
+    confidence: 0.3333
+    score: 0.2603
     passages:
-    - 1 Kings 8:22-8:23; 8:27-8:30
-    - Genesis 1:20-2:4a
+    - Psalms 118:36; 118:29b
+    - Psalms 83:3; 83:4; 83:5; 83:10; 83:11
+    - Psalms 8:4-8:5; 8:6-8:7; 8:8-8:9
   passage_count: 6
 - calendar: postconciliar
   mass_key: ot-5-wednesday
@@ -191586,17 +191586,6 @@ masses:
     - Matthew 21:13
     - Psalms 137:2
   - work_id: null
-    author: Theodoret of Cyrus
-    title: Quaestiones in Octateuchum
-    date: '466'
-    role: ecclesiastical-writer
-    confidence: 1.0
-    score: 0.7436
-    passages:
-    - 1 Chronicles 29:17
-    - 1 Chronicles 29:18
-    - Genesis 28:17
-  - work_id: null
     author: John Chrysostom
     title: Expositiones in Psalmos
     date: '407'
@@ -191606,6 +191595,16 @@ masses:
     passages:
     - Psalms 124:1-124:2
     - Psalms 137:2
+  - work_id: null
+    author: Theodoret of Cyrus
+    title: Quaestiones in libros Regnorum et Paralipomenon
+    date: '458'
+    role: church-father
+    confidence: 1.0
+    score: 0.6667
+    passages:
+    - 1 Chronicles 29:17
+    - 1 Chronicles 29:18
   - work_id: null
     author: Peter Lombard
     title: Commentarium in Psalmos
@@ -197657,17 +197656,6 @@ masses:
     - Matthew 21:13
     - Psalms 137:2
   - work_id: null
-    author: Theodoret of Cyrus
-    title: Quaestiones in Octateuchum
-    date: '466'
-    role: ecclesiastical-writer
-    confidence: 1.0
-    score: 0.7436
-    passages:
-    - 1 Chronicles 29:17
-    - 1 Chronicles 29:18
-    - Genesis 28:17
-  - work_id: null
     author: John Chrysostom
     title: Expositiones in Psalmos
     date: '407'
@@ -197677,6 +197665,16 @@ masses:
     passages:
     - Psalms 124:1-124:2
     - Psalms 137:2
+  - work_id: null
+    author: Theodoret of Cyrus
+    title: Quaestiones in libros Regnorum et Paralipomenon
+    date: '458'
+    role: church-father
+    confidence: 1.0
+    score: 0.6667
+    passages:
+    - 1 Chronicles 29:17
+    - 1 Chronicles 29:18
   - work_id: null
     author: Peter Lombard
     title: Commentarium in Psalmos
@@ -197896,17 +197894,6 @@ masses:
     - Matthew 21:13
     - Psalms 137:2
   - work_id: null
-    author: Theodoret of Cyrus
-    title: Quaestiones in Octateuchum
-    date: '466'
-    role: ecclesiastical-writer
-    confidence: 1.0
-    score: 0.7436
-    passages:
-    - 1 Chronicles 29:17
-    - 1 Chronicles 29:18
-    - Genesis 28:17
-  - work_id: null
     author: John Chrysostom
     title: Expositiones in Psalmos
     date: '407'
@@ -197916,6 +197903,16 @@ masses:
     passages:
     - Psalms 124:1-124:2
     - Psalms 137:2
+  - work_id: null
+    author: Theodoret of Cyrus
+    title: Quaestiones in libros Regnorum et Paralipomenon
+    date: '458'
+    role: church-father
+    confidence: 1.0
+    score: 0.6667
+    passages:
+    - 1 Chronicles 29:17
+    - 1 Chronicles 29:18
   - work_id: null
     author: Peter Lombard
     title: Commentarium in Psalmos
@@ -283048,6 +283045,11 @@ corpus:
 - work_id: null
   author: Theodoret of Cyrus
   title: Quaestiones in Octateuchum
+  date: '458'
+  role: church-father
+- work_id: null
+  author: Theodoret of Cyrus
+  title: Quaestiones in libros Regnorum et Paralipomenon
   date: '458'
   role: church-father
 - work_id: null
