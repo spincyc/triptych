@@ -17,7 +17,7 @@ documented search of each book. Record catalogue, query, date and search
 limits. The opening revision `f82c8f4ce3` had 2,838 distinct fragments in
 48 books. The book and chapter harvests supply leads for the current pass.
 
-Use the [collection procedure](src/sources/commentary/README.md#whole-bible-collection),
+Use the [73-book collection register](docs/catena-collection.md), [collection procedure](src/sources/commentary/README.md#whole-bible-collection),
 [edition and unit reviews](src/sources/inventories/catena-whole-work-reviews-v1.toml)
 and [book coverage table](docs/septuagint-index.md). Run
 `tools/tpt commentary-work-index queue --book Gen` for the Genesis queue.
@@ -56,6 +56,8 @@ The following searches recorded each previously queued work and distinguished ne
 | [Joshua](src/sources/commentary/acquisitions/2026-12-03-joshua-catalogues.json) | 63 | 6 | 3 |
 | [Judges](src/sources/commentary/acquisitions/2026-12-03-judges-catalogues.json) | 74 | 3 | 3 |
 | [Ruth](src/sources/commentary/acquisitions/2026-12-03-ruth-catalogues.json) | 60 | 7 | 2 |
+| [1 Samuel](src/sources/commentary/acquisitions/2026-12-03-1-samuel-catalogues.json) | 72 | 3 | 8 |
+| [2 Samuel](src/sources/commentary/acquisitions/2026-12-03-2-samuel-catalogues.json) | 69 | 6 | 3 |
 
 Verify accumulated changes in both readers before recording a reader release.
 

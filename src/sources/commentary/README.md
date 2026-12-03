@@ -62,6 +62,8 @@ record its bibliographic locator, Scripture scope, attribution and rights
 limits, and next action. The queue displays these findings under the books
 they address. The [Genesis catalogue review](acquisitions/2026-12-03-genesis-catalogues.json) and [Exodus catalogue review](acquisitions/2026-12-03-exodus-catalogues.json) record the initial searches.
 
+The [whole-Bible collection register](../../../docs/catena-collection.md) records dated catalogue searches, author eligibility, fully reviewed original and English editions, and indexed fragments for every canonical book. Regenerate it with `tools/tpt commentary-work-index queue --register docs/catena-collection.md`.
+
 Use the work queue to resume a book or open a single work. The book table
 counts unique admitted passages touching each book, so a cross-book passage
 can appear in more than one row. The work view reports the evidence for

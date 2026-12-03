@@ -86,6 +86,35 @@ class TestCatalogueLeads(unittest.TestCase):
                 list(queue.catalogue_leads(root))
 
 
+class TestCollectionRegister(unittest.TestCase):
+    def test_zero_new_leads_multiple_editions_and_incomplete_queue_roster(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            directory = root / queue.BASE / "acquisitions"
+            directory.mkdir(parents=True)
+            path = directory / "book-search.json"
+            audit = {"audited_on": "2026-12-03", "catalogues": [{"id": "edition"}],
+                     "catalogue_leads": [], "bound": "The complete printed catalogue.",
+                     "queue_review": {"command": "tools/tpt commentary-work-index queue --book Gen --json",
+                                      "totals": {"queue_entries": 2}, "rows": [{"key": "one"}, {"key": "two"}]}}
+            path.write_text(json.dumps(audit))
+            verified = {"state": "all-units-and-edges-verified", "role": "original-english"}
+            books = [{"token": t, "testament": "old", "name": name, "queue_entries": 2,
+                      "scope": {"eligible": 1, "unreviewed": 1}, "admitted_passages": 3}
+                     for t, name in (("Gen", "Genesis"), ("Ex", "Exodus"))]
+            payload = {"books": books, "works": [{"books": {"Gen": {}, "Ex": {}}, "expressions": [
+                verified, dict(verified, role="english-translation"), dict(verified, state="pending")]}]}
+            output = root / "docs" / "catena-collection.md"
+            rendered = queue.collection_register(root, payload, output)
+            self.assertIn("cover 1 of 2 books", rendered)
+            self.assertIn("[2026-12-03](../src/sources/commentary/acquisitions/book-search.json)", rendered)
+            self.assertIn("| Exodus (`Ex`) | Pending | 2 | 1 | 1 | 0 | 1 | 1 | 3 |", rendered)
+            audit["queue_review"]["rows"] = [{"key": "one"}, {"key": "one"}]
+            path.write_text(json.dumps(audit))
+            with self.assertRaisesRegex(ValueError, "complete queue roster"):
+                queue.collection_register(root, payload, output)
+
+
 class TestExpression(unittest.TestCase):
     def setUp(self):
         scratch = tempfile.TemporaryDirectory()

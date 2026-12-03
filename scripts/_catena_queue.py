@@ -10,9 +10,12 @@ from __future__ import annotations
 
 import hashlib
 import json
+import os
 import re
+import shlex
 import tomllib
 from collections import Counter, defaultdict
+from datetime import date
 from pathlib import Path
 from urllib.parse import quote
 
@@ -542,6 +545,62 @@ def report(root=_catena.ROOT, *, book=None, work=None):
                        "scope": dict(Counter(r["scope"] for r in selected)),
                        "actions": dict(Counter(r["next_action"] for r in selected))},
             "works": selected}
+
+
+def collection_register(root, payload, output):
+    """Book-level discovery evidence and current holdings from the complete queue."""
+    books = {b["token"]: b for b in payload["books"]}
+    searches = defaultdict(list)
+    for path in sorted((root / BASE / "acquisitions").glob("*.json")):
+        audit = json.loads(path.read_bytes())
+        if "queue_review" not in audit:
+            continue
+        review = audit["queue_review"]
+        command = shlex.split(review["command"])
+        position = command.index("--book") if command.count("--book") == 1 else -1
+        token = command[position + 1] if 0 <= position < len(command) - 1 else None
+        rows = review["rows"]
+        if (token not in books or not audit.get("catalogues") or not audit.get("bound")
+                or len(rows) != review["totals"]["queue_entries"]
+                or len({row["key"] for row in rows}) != len(rows)):
+            raise ValueError(f"{path.name}: book search lacks a canonical book, bounded sources or a complete queue roster")
+        day = date.fromisoformat(audit["audited_on"]).isoformat()
+        searches[token].append(f"[{day}]({os.path.relpath(path, output.parent)})")
+
+    verified = defaultdict(Counter)
+    for work in payload["works"]:
+        roles = {edition["role"] for edition in work["expressions"]
+                 if edition["state"] == "all-units-and-edges-verified"}
+        for token in work["books"]:
+            if roles & {"original", "original-english"}:
+                verified[token]["original"] += 1
+            if roles & {"english-translation", "original-english"}:
+                verified[token]["english"] += 1
+
+    lines = [
+        "# Catena collection by book", "",
+        f"Dated catalogue searches cover {len(searches)} of {len(books)} books. Each link gives the sources searched, "
+        "the prior queue, the identities reviewed and the limits of that search.", "",
+        "The queue includes distinct works and unresolved bibliographic identities. Pending standing means that the "
+        "author’s eligibility still requires review. The original and English columns count works with a complete "
+        "edition whose native units and Scripture links have been checked. A work can count in several books. "
+        "The fragment column counts distinct passages with Clementine verse links in each book.", "",
+        "Use `tools/tpt commentary-work-index queue --book Gen` with the token shown in the table to read the "
+        "work-level evidence, outstanding acquisition actions and recorded translation limits.", "",
+    ]
+    for testament, title in (("old", "Old Testament"), ("new", "New Testament")):
+        lines.extend([f"## {title}", "",
+                      "| Book | Catalogue search | Queued | Eligible | Pending standing | Excluded | Verified original | Verified English | Fragments |",
+                      "| --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |"])
+        for token, book in books.items():
+            if book["testament"] != testament:
+                continue
+            search = ", ".join(searches.get(token, ())) or "Pending"
+            lines.append(f"| {book['name']} (`{token}`) | {search} | {book['queue_entries']} | "
+                         f"{book['scope'].get('eligible', 0)} | {book['scope'].get('unreviewed', 0)} | "
+                         f"{book['scope'].get('excluded', 0)} | {verified[token]['original']} | {verified[token]['english']} | {book['admitted_passages']} |")
+        lines.append("")
+    return "\n".join(lines)
 
 
 def render(payload, *, focused):

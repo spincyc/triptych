@@ -2300,6 +2300,8 @@ def main(argv: list[str] | None = None) -> int:
         parents=[shared]), EXAMPLES["queue"])
     queue.add_argument("--book", help="canonical book token, such as Gen or John")
     queue.add_argument("--work", help="registered work id or unresolved lead key from this report")
+    queue.add_argument("--register", type=Path, metavar="PATH", help="write the whole-Bible collection register in Markdown")
+    queue.add_argument("--check", action="store_true", help="check the supplied register against the live queue")
     audit = with_examples(sub.add_parser("audit", help="Account for every held source manifest and passage without inventing Scripture links.", parents=[shared]), EXAMPLES["audit"])
     audit.add_argument("--root", type=Path, default=_catena.ROOT, help="repository root")
     audit.add_argument("--output", type=Path, help="write the complete reproducible JSON report")
@@ -2461,7 +2463,22 @@ def main(argv: list[str] | None = None) -> int:
 
     def dispatch(arguments: argparse.Namespace):
         if arguments.command == "queue":
-            return _catena_queue.report(book=arguments.book, work=arguments.work)
+            if arguments.check and not arguments.register:
+                raise ValueError("queue --check requires --register PATH")
+            if arguments.register and (arguments.book or arguments.work):
+                raise ValueError("the collection register covers the entire canon and takes no book or work selector")
+            report = _catena_queue.report(book=arguments.book, work=arguments.work)
+            if not arguments.register:
+                return report
+            path = arguments.register
+            body = _catena_queue.collection_register(_catena.ROOT, report, path.resolve())
+            if arguments.check:
+                if not path.is_file() or path.read_bytes() != body.encode("utf-8"):
+                    raise ValueError(f"{path}: Catena collection register is missing or stale")
+            else:
+                path.parent.mkdir(parents=True, exist_ok=True)
+                path.write_text(body, encoding="utf-8")
+            return {"status": "ok", "register": str(path), "books": len(report["books"])}
         if arguments.command == "audit":
             import json
             import _catena_audit
@@ -2497,7 +2514,10 @@ def main(argv: list[str] | None = None) -> int:
             return 70
         output = _select_output_format(arguments)
         if arguments.command == "queue" and output in (None, "text"):
-            _catena_queue.render(payload, focused=bool(arguments.book or arguments.work))
+            if arguments.register:
+                print(f"{payload['register']}: {payload['books']} canonical books")
+            else:
+                _catena_queue.render(payload, focused=bool(arguments.book or arguments.work))
         else:
             _render_payload(payload, output)
         return 0 if payload.get("status") == "ok" else 1
