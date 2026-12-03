@@ -634,14 +634,14 @@ scripture_extents = [{ token = "1Cor", first_chapter = 1, first_verse = 7, last_
 [[sources]]
 id = "bede-in-marcum-mark-13-32-37"
 binding_index = 48
-binding_sha256 = "58987178e77d5154465e6bcd47dccd2460aca9ef8f07803aa586f5b37b9a0850"
+binding_sha256 = "46a77b7f6812e05aa4b02d8a4e945170c026e70fbf85642f6317210bf033c9fd"
 source_id = "artifact.bede.in-marci-evangelium-expositio.2026-10-13-latin-wikisource-migne.latin-text-b8197766"
-source_fingerprint = "sha256:838ec2d9bdd3872f40f104399e97325542dc20fc47dd3b1b4d576e018c618fc2"
+source_fingerprint = "sha256:5faa0658dd17d4033de81f63ac4701d6ed12a0e188ab31e46d19f58eb115dbb7"
 locus = "In Marci evangelium expositio on Mark 13:32-37, tracked Latin physical lines 402-405 (lemmata 'De die autem illo' to 'Quod autem vobis dico')"
 relationship = "direct-exegesis"
 disposition = "deferred"
-reason = "Read in the tracked public-domain Latin; carries Reading 2 for Mark 13:34-37. The work's locus_pattern admits only Mark 10 loci, so no passage record can carry this locus until the source library's owner widens it (a shared defect recorded in the result). Much of the block is other authors' text that Bede takes over without naming them: his comments on 13:32 and 13:33-34 (lines 402-403, the reason the day is withheld and 'non dixit nescimus sed nescitis') are Jerome's on Matthew 24:36 and 24:42-43 nearly verbatim (Commentarii in Matthaeum IV, PL 26 cols. 181-182, row 'jerome-in-matthaeum-iv-matt-24-36-43'); the identification of the man abroad with Christ ascended, the sentence 'Carnis enim locus proprie terra est...' and the triad 'vigilat qui...' are Gregory's (Hom. in Evang. 9.1 and 13.3). A fragment must keep each quoted text under its author's name, so its natural boundary has to be drawn around Bede's own sentences (the servants' grace and the porter in line 404; the command to all, the doors of the heart and each one's account in line 405), which a whole-block excerpt would not respect."
-missing_criteria = ["work-locus-grammar", "passage-record", "quoted-text-attribution", "natural-excerpt-boundary"]
+reason = "Read in the tracked public-domain Latin; carries Reading 2 for Mark 13:34-37. The work's locus_pattern admits only Mark 10 loci, so no passage record can carry this locus until the source library's owner widens it (a shared defect recorded in the result). Much of the block is other authors' text that Bede takes over without naming them: his comments on 13:32 and 13:33-34 (lines 402-403, the reason the day is withheld and 'non dixit nescimus sed nescitis') are Jerome's on Matthew 24:36 and 24:42-43 nearly verbatim (Commentarii in Matthaeum IV, PL 26 cols. 181-182, row 'jerome-in-matthaeum-iv-matt-24-36-43'); the identification of the man abroad with Christ ascended, the sentence 'Carnis enim locus proprie terra est...' and the triad 'vigilat qui...' are Gregory's (Hom. in Evang. 9.1 and 13.3). A fragment must keep each quoted text under its author's name, so its natural boundary has to be drawn around Bede's own sentences (the servants' grace and the porter in line 404; the command to all, the doors of the heart and each one's account in line 405), which a whole-block excerpt would not respect. Metadata review 2026-12-01: the work's locus_pattern was widened to books I-IV over the whole of Mark and now admits this locus, so work-locus-grammar is no longer a missing criterion; the row stays deferred for the others."
+missing_criteria = ["passage-record", "quoted-text-attribution", "natural-excerpt-boundary"]
 scripture_extents = [{ token = "Mark", first_chapter = 13, first_verse = 32, last_chapter = 13, last_verse = 37 }]
 
 [[sources]]

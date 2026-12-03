@@ -571,9 +571,9 @@ source_fingerprint = "sha256:b5dc40c59058707a213d762d33c569465e57060784abc85bae3
 source_id = "artifact.bede.in-marci-evangelium-expositio.2026-10-13-latin-wikisource-migne.latin-text-b8197766"
 role = "reception"
 states = ["cataloged", "acquired", "inspected", "verified"]
-context = "St. Bede, In Marci Evangelium Expositio IV.13 (lines 402-405): direct exegesis of Mark 13:32-37 (pendulae exspectationis incerto, bodily Ascension vs. divine safeguard, authority = grace of Spirit, janitor = pastors, universal doorkeeping of heart)."
+context = "St. Bede, In Marci Evangelium Expositio IV.13 (lines 402-405): direct exegesis of Mark 13:32-37 (pendulae exspectationis incerto, bodily Ascension vs. divine safeguard, authority = grace of Spirit, janitor = pastors, universal doorkeeping of heart). Metadata review 2026-12-02: re-pinned at the maintainer's direction after the work record's locus_pattern widened to books I-IV over the whole of Mark; the bound record and its text are otherwise unchanged."
 verified_on = "2026-11-25"
-source_fingerprint = "sha256:838ec2d9bdd3872f40f104399e97325542dc20fc47dd3b1b4d576e018c618fc2"
+source_fingerprint = "sha256:5faa0658dd17d4033de81f63ac4701d6ed12a0e188ab31e46d19f58eb115dbb7"
 notes = "Directly read lines 402-405 (Lib. IV, cap. 13 on Mark 13:32-37). Retained with role='reception' because work.bede.in-marci-evangelium-expositio currently restricts locus_pattern to Book III / Mark 10 and modifying work.toml would alter pinned downstream fingerprints without coordinated consumer review; deferred honestly in research/source-dispositions.toml."
 
 [[bindings]]
