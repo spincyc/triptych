@@ -50,3 +50,11 @@ The publication content check and its owning validators reported one publication
 | Homily | `440c82a9cf416dc3ad24a23461610ef86a5a6d44077c10d4278e355f20e9dc2e` |
 
 Fresh comparisons reproduced the accepted result hashes and all recorded review inputs for research review 2, expansive study review 1, concise study review 1 and homily review 0. This validation covers the source editions and their evidence metadata.
+
+## Publication and web inspection, 3 December 2026
+
+GPT proper-study v20 run `064ec68e4dfdf252` passed research review at iteration 2, expansive and concise study review at iteration 1, and homily and canonical web review at iteration 0. At installation, each of the five recorded results matched its engine hash and each review’s inputs matched a fresh computation. The three source identities matched those reported above.
+
+The web reviewer compared the canonical TeX, Markdown and site-rendered article structure. The inspection covered the 18 appointed-text anchors, both interpretations and their four senses, three tables, 39 endnotes, 11 references and all 79 internal links. It included no browser viewport or print inspection. A fresh conversion matched the reviewed Markdown byte for byte (SHA-256 `bccbf46eef9f24d0f850aab7e37869e20ce6ad4df5c92efb662b8b24f94e7955`). The reviewer noted a repetition near the end of “The woman betrothed to Joseph” as an advisory. The two companion readers carry converter checks only.
+
+Three alpha release records admit the study, concise study and homily under the standing public-repository authorization. The Fourth Sunday of Advent entry in the Novus Ordo catalog links all three in its ChatGPT Year B cell.
