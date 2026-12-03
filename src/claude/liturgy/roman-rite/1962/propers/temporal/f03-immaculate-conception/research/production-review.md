@@ -1089,3 +1089,102 @@ The contribution line names these repairs. Checks after the repairs:
     chronology on page 2, themes on pages 3-4, commentary from page 5;
   - the study's PDF carries *ǽthera*, *muliéribus*, *Mariæ* and *civitas
     Dei*, and the *ǽ* renders with its accent.
+
+### Correction review 2 (independent), 2026-12-03
+
+A second fresh reviewer, who had seen neither the correction being made nor
+the first review being written, checked the four commits of the correction
+(the correction, its items 9 and 10, the first review's record and the
+remediation) at their witnesses.
+
+| ID | File:line | Grade | Defect | Repair direction |
+| --- | --- | --- | --- | --- |
+| COR2-001 | `research/production-review.md` 831-860; `research/source-dispositions.toml` 1012-1020 | revise | RES-017 asked that the disposition row, scope section 4.5 and reading C agree, because the row's `not-commentary` keeps out of the Catena queue a Father's reading of Cant 4:7 that the study uses. The correction supersedes the row only in the note in this record. The row, which the tools read, still says `not-commentary`, and nothing at the row, in scope section 5.1 or in a list of owner items points to the note. The effect RES-017 named is therefore unchanged, and a reader of the row cannot find that it is superseded. In `propers/verified.md` the same rule was applied with dated notes inside the record itself. | Add an insertion-only dated comment above the row that points to this note, as the notes in `propers/verified.md` do. If that file must stay byte-identical, record the rewrite of the row as an open item where owner items are kept, and say so in the note. |
+
+Verified at source:
+
+- The registered 1962 facsimile was used from a copy whose whole-file SHA-256
+  and byte length (82,815,941) matched the record. The page images embedded
+  in it, 1-bit at 500 ppi, were extracted unchanged for PDF pp. 518, 519, 506
+  and 375 (printed pp. 437, 438, 425 and 294) and read in enlarged crops.
+- All 14 Latin bodies of `sections/05-appointed-texts.tex` were collated
+  against those pages word by word and accent by accent. All 14 agree with
+  the page, and the Secret leaves out *(commemoratióne)*, as the apparatus
+  says. On the page:
+  - *fieret*, *filiis* and *filii* are bare under the *fi* ligature, and
+    *Fílio* and *Fílii* carry the accent;
+  - *ǽthera* has the accented *ǽ*, and *muliéribus* is printed so in the
+    Gradual, the Gospel and the Offertory;
+  - the Preface has *beátæ Mariæ* without an accent, and the Secret and the
+    Postcommunion have *Maríæ* with one;
+  - the Tract has *cívitas Dei*, the feria Collect has *purificátis tibi
+    méntibus*, and *Sacrificiis* and *proficiant* (no. 1789) are bare.
+
+  The 14 bodies of `propers/verified.md`, read with its dated notes, are the
+  same. The study's "Every Latin form is the 1962 page's" therefore holds for
+  the appointed texts.
+- Every Latin word in the three editions that is also a word of the
+  appointed texts was compared mechanically with section 05. Apart from the
+  three mentions noted below, no accent differs wherever an edition quotes
+  the appointed texts. The other forms that differ are the Latin of other
+  works (Ambrose, Jerome, Honorius, the Vulgate, the 1862 Masses and a
+  medieval *Summa*) or titles and rubric headings.
+- Seven tracked artifacts were hashed against their records and read at
+  their loci:
+  - Ambrose on Luke II.8-9;
+  - Cyril, *Catecheses* XIX.10;
+  - Jerome, *Letter* 54.3;
+  - Augustine, *De doctrina christiana* III.31.44 and Sermon 91.8, each in
+    its own volume;
+  - the Clementine Vulgate at Jdt 13:23 and Ps 86:3.
+- Records read: the two disposition rows and the file's legend, scope
+  sections 4.5, 4.8 and 5.1, reading A, the library's Jerome work records, the
+  Fourteenth and Fifteenth Sundays' *fi* rule, and the calendar finding aid's
+  entry for the feast.
+- Sealed records: across the four commits `propers/verified.md` has 42
+  lines inserted and none deleted, and `research/scope.md`,
+  `research/source-dispositions.toml` and `research/interpretations.md` are
+  unchanged. The range touches the nine
+  files the record names, all in this leaf. The remediation's deletions in
+  this record fall only in the correction's own account, and the first
+  review's subsection is unchanged.
+- Each of the eight advisories is resolved in every edition it concerned,
+  with RES-017 subject to COR2-001, and each of COR-001 to COR-006 is
+  resolved. The three editions agree with one another on every changed
+  point, and the homily is unchanged and consistent with them.
+- The changed reader-facing sentences read aloud as plain prose and carry
+  no pipeline language. The house-voice, structural-meta-labels,
+  references-used, restricted-not-reproduced and unquoted-not-quoted checks
+  pass, and so does the generation-metadata check.
+- The three readers were converted with `tools/web-edition` into a scratch
+  directory. Their conversion SHA-256 values are: study
+  `cbb5d415fefde11f39548759bda000cf5de5723624ee4e80e9c1582db12ce924`,
+  concise `94f1a5f4dcedb10a4fb6ef49ff9679b3213474eb9ca3c1205ef47c10a5217f62`,
+  homily `ea37deee488522b0017801c2837f2fd5312a38ae5e36e3807dedbc5c2fa2b69f`.
+  The concise and homily values are those of the first review. `tools/tpt
+  web-edition check` passed for the leaf's 3 outputs. Every changed passage
+  renders with its italics and curly quotation marks; *ǽ* is a single
+  precomposed letter; each ellipsis is followed by a no-break space.
+- Native print of the three editions was compiled again: the study has 29
+  pages, the concise study 12 and the homily 4. There is no overfull or
+  underfull box. The concise study's themes fill pages 3-4 and its commentary
+  opens page 5. The study's PDF prints *ǽthera* with its accent.
+
+Not reached: the PL 24 page image for Jerome on Isa 61:10 (his quotation is
+unchanged, and its binding was relied on), and the Lasance and Mame page
+images (the Lasance English in section 20 was checked against the study's
+own appointed texts only).
+
+Not graded: outside the appointed texts and outside the correction, three
+mentions in the apparatus give words without the page's accents:
+- *Et te in Conceptione immaculata* in the study's apparatus
+  (`sections/90-apparatus.tex` lines 17-18);
+- the same words in the concise apparatus
+  (`sections/concise/90-apparatus.tex` lines 18-19);
+- "the Missal's *possedit*" (`sections/90-apparatus.tex` line 80).
+
+The page prints *Conceptióne immaculáta* and *possédit*. The text-control
+statements concern the appointed texts, and accents are a transformation
+under the propers guidance.
+
+Disposition: `PASS` (0 blocking, 1 revise).
