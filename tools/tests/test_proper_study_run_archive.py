@@ -770,11 +770,21 @@ class WorkerScratchTests(Fixture):
         sibling = Path(str(self.workers) + "-other")
         sibling.mkdir()
         for value in (f"{self.workers}/../elsewhere/x.log", f"{sibling}/x.log",
+                      f"{self.workers}/a/../../elsewhere/x.log",
+                      f"{self.workers}/../{self.workers.name}/x.log",
                       f"{self.root.parent}/x.log", f"see {self.workers}/x.log and /etc/hosts"):
             with self.subTest(value=value):
                 self.build()
                 self.retained_result(validation={"log": value})
                 self.refusal(redact_worker_scratch=str(self.workers))
+
+    def test_traversal_that_stays_inside_the_directory_is_redacted(self) -> None:
+        path, original = self.retained_result(
+            notes=f"Read {self.workers}/research-0/../resolve-context-0/x.html once.")
+        dest = self.archived(redact_worker_scratch=str(self.workers))
+        self.assertEqual(json.loads((dest / path.name).read_text()), {
+            **original,
+            "notes": "Read <worker-scratch>/research-0/../resolve-context-0/x.html once."})
 
     def test_reproduction_is_deterministic_and_preserves_native_state(self) -> None:
         self.retained_result(validation={"worker_logs": f"{self.workers}/b"})
