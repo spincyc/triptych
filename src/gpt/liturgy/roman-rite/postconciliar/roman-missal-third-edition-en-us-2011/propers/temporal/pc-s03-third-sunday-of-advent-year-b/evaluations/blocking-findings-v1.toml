@@ -50,11 +50,11 @@ run_id = "31147b2117c42595"
 workflow = "proper-study"
 workflow_version = 20
 stage = "synthesis-review"
-iteration = 0
-disposition = "CHANGES_REQUIRED"
-standing = 4
+iteration = 1
+disposition = "PASS"
+standing = 0
 accepted_count = 0
-advisory_count = 3
+advisory_count = 2
 observation_count = 0
 
 [[stages]]
@@ -83,51 +83,15 @@ observation_count = 0
 
 [[stages]]
 stage = "synthesis-review"
-iteration = 0
-disposition = "CHANGES_REQUIRED"
+iteration = 1
+disposition = "PASS"
 run_id = "31147b2117c42595"
 workflow = "proper-study"
 workflow_version = 20
-standing = 4
+standing = 0
 accepted_count = 0
-advisory_count = 1
+advisory_count = 0
 observation_count = 0
-
-[[findings]]
-stage = "synthesis-review"
-id = "SYN-ISAIAH-001"
-severity = "blocking"
-location = "sections/synthesis-05-commentary.tex:20, opening sentence"
-problem = "The words “whom the announcement of release could have reached in Isaiah's day” make the Chaldean captives who follow sound like contemporaries of Isaiah. In Exposition on Isaiah 61, §85021, Thomas identifies Isaiah as a possible prophetic speaker and release from Babylonian captivity as the historical good foretold. He does not date that captivity to Isaiah's lifetime or ask who personally heard Isaiah. The expansive study preserves the distinction in sections/40-clothed-in-salvation.tex:9."
-required_result = "Present Thomas's two explanations of the speaker and the promised freedom. For example, “Thomas hears Isaiah foretelling freedom for Jewish captives. He also hears Christ promising release to those held in sin.” Keep the judgment on Chaldea with the historical interpretation."
-repair_target = "synthesis"
-
-[[findings]]
-stage = "synthesis-review"
-id = "SYN-IRENAEUS-002"
-severity = "blocking"
-location = "sections/synthesis-05-commentary.tex:30, “the words of the prophet they cite”"
-problem = "Against Heresies III.17.1 identifies the apostles' report of the Spirit descending and then adduces Isaiah 11:2 and 61:1 in Irenaeus's own argument. The cited passage does not report his opponents quoting Isaiah 61. Assigning the proof text to them creates a historical claim the study's source does not establish."
-required_result = "Give the citation to Irenaeus. For example, “Irenaeus turns to Isaiah's account of the anointing. The prophet says that the Spirit of the Lord came upon the speaker.” Preserve the separate question Cyril asks about the Son receiving the Spirit."
-repair_target = "synthesis"
-
-[[findings]]
-stage = "synthesis-review"
-id = "SYN-OPTIONS-003"
-severity = "blocking"
-location = "sections/synthesis-01-inventory.tex:4,8,10,13,15–16 and sections/synthesis-90-apparatus.tex:5–9"
-problem = "Several documented choices disappear between the opening map and the appendix. The map gives the Communion and Alleluia as single appointments and calls alternatives to the canticle merely “other sung texts.” The appendix names one of four common Communion choices in the Simple Gradual and only one Eucharistic Prayer that can use its own Preface. A reader cannot identify the other common Communion texts or the choice available with Eucharistic Prayer II. The accepted study identifies these in sections/90-apparatus.tex:18,34,48–52. The Simple Gradual's introductory rules 20–21 and p. 462 also identify the two forms before the Gospel and the common Communion options. Notitiae 5 (1969), p. 323, question 1, names both Prayer II and Prayer IV."
-required_result = "Mark the applicable alternatives in their inventory rows in ordinary language. Use the short appendix to distinguish the Roman Gradual and the two Advent sets of the Simple Gradual, its alleluiatic psalm or shorter Alleluia before the Gospel, and its common Communion choices of Psalm 33 (Hebrew 34), the living-bread antiphon with the shepherd psalm, Mary's canticle, and Ubi caritas. Explain that Prayer II may use its own Preface and Prayer IV requires its own. A short phrase per option will suffice. Preserve the four-page opening and the local uncertainty."
-repair_target = "synthesis"
-
-[[findings]]
-stage = "synthesis-review"
-id = "SYN-PROSE-004"
-severity = "blocking"
-location = "sections/synthesis-04-themes.tex:13 and sections/synthesis-05-commentary.tex:6,24,32"
-problem = "The commentary repeatedly interrupts a concrete explanation to tell readers in general terms what they have learned or how much care they should take. Examples are “the reader knows how much is to be learned,” “There is history behind that last mention of mercy just as there is history behind the wedding clothes,” and “It will take considerable care to hear the two testimonies accurately.” The close of the themes paragraph likewise repeats that the difference depends on the chant after already explaining both choices. The surrounding sentences supply the actual distinctions."
-required_result = "Cut the redundant comments and move directly from the evidence to the inference. At commentary line 6, the transition could read, “God sent John. Like the mountain at sunrise, John can show his hearers light he has received.” At line 24, “Mary remembers God's promise to Abraham and his descendants. Isaiah promises that the mourners of Zion will rebuild their ruined cities and that the nations will recognize their descendants.” At line 32 the two sentences beginning “At Nazareth” and “At the Jordan” already explain precisely how the testimonies differ."
-repair_target = "synthesis"
 
 [[advisories]]
 stage = "research-review"
@@ -144,11 +108,3 @@ severity = "advisory"
 location = "research/interpretations.md:23, compared with sections/40-clothed-in-salvation.tex:11 and research/production-review.md:15"
 problem = "The research note still describes the people as thanking God for clothes that protect them from misery. The revised study correctly explains Aquinas's comparison at Isaiah 61:10. The distinction is worth keeping when the companions use the note."
 required_result = "When revising the research note, say that the people thank God for benefits that shelter them from misery as garments shelter their wearer. The study already gives that explanation."
-
-[[advisories]]
-stage = "synthesis-review"
-id = "SYN-NAZARETH-005"
-severity = "advisory"
-location = "sections/synthesis-05-commentary.tex:28, final two sentences"
-problem = "The phrase “that knowledge becomes their reason for questioning how he can make such a claim at home” assigns the Nazareth congregation a motive more confidently than the cited narrative or the expansive study does. Luke 4:22 reports their wonder and their question about Joseph. Jesus then anticipates their demand for deeds like those at Capernaum. The explicit anger follows his examples of the widow and Naaman in verses 25–28."
-required_result = "Use the reported question about Joseph and, if needed, Jesus' answer about a prophet's reception at home. His neighbors' familiarity and the envoys' knowledge of John's baptism still make the comparison intelligible."
