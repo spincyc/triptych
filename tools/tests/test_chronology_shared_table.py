@@ -388,6 +388,12 @@ class SharedTableTests(unittest.TestCase):
         check = lambda p, text: preflight._orientation_tables(
             {p: preflight.active_tex(text)}, self.found, leaf, required=True)[0]
         self.assertEqual(check(path, table), [])
+        partial = self.projection._replace(has_partial_comparisons=True)
+        with mock.patch.object(chronology, "annotations", return_value=partial):
+            comparison_table = chronology.render_orientation_table(partial)
+            self.assertEqual(check(path, comparison_table), [])
+            self.assertTrue(check(path, comparison_table.replace(r"\end{chronologycomparisontable}",
+                                                                 r"\end{chronologysharedtable}")))
         lines = table.splitlines()
         first = next(i for i, line in enumerate(lines) if line.startswith(r"\chronologyorientationrow"))
         lines[first], lines[first + 1] = lines[first + 1], lines[first]

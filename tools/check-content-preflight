@@ -2820,8 +2820,10 @@ def _orientation_tables(printed, found, leaf, *, required):
                                         if shared else projection.orientation_rows)}
     problems, cleaned, seen = [], {}, 0
     tables_seen = 0
-    table_re = re.compile(r"\\begin\{chronology(?:orientation|shared)table\}(.*?)"
-                          r"\\end\{chronology(?:orientation|shared)table\}", re.S)
+    table_re = re.compile(
+        r"\\begin\{(?P<environment>chronology(?:orientation|shared|comparison)table)\}"
+        r"(?P<rows>.*?)\\end\{(?P=environment)\}", re.S,
+    )
     for path, text in printed.items():
         name = path.relative_to(leaf)
         try:
@@ -2839,7 +2841,7 @@ def _orientation_tables(printed, found, leaf, *, required):
         tables_seen += len(tables)
         for table in tables:
             contained = [(args, start, end) for args, start, end in calls
-                         if table.start(1) <= start < end <= table.end(1)]
+                         if table.start("rows") <= start < end <= table.end("rows")]
             keys = [args[0].strip() for args, _start, _end in contained]
             if sorted(keys) != sorted(expected):
                 missing = sorted(set(expected) - set(keys))
@@ -2847,17 +2849,17 @@ def _orientation_tables(printed, found, leaf, *, required):
                 duplicate = sorted(key for key in set(keys) if keys.count(key) > 1)
                 problems.append(f"{name}: orientation table must print each generated row once; "
                                 f"missing {missing}, unknown {extra}, duplicated {duplicate}")
-            bare = table.group(1)
+            bare = table.group("rows")
             for _args, start, end in reversed(contained):
-                bare = _blank(bare, start - table.start(1), end - table.start(1))
+                bare = _blank(bare, start - table.start("rows"), end - table.start("rows"))
             bare = re.sub(r"\\(?:midrule|addlinespace)\b(?:\[[^]]*\])?", "", bare)
             if bare.strip():
                 problems.append(f"{name}: orientation table contains authored cells or prose; "
                                 "use complete generated orientation rows")
         for (key, place), start, end in calls:
             seen += 1
-            if not any(table.start(1) <= start < end <= table.end(1) for table in tables):
-                problems.append(f"{name}: orientation row lies outside chronologyorientationtable")
+            if not any(table.start("rows") <= start < end <= table.end("rows") for table in tables):
+                problems.append(f"{name}: orientation row lies outside its generated chronology table")
             if key.strip() not in expected:
                 problems.append(f"{name}: unknown generated orientation row {key!r}")
             if MANUAL_CHRONOLOGY_DATE.search(place) or QUALIFIED_ERALESS_DATE.search(place):
