@@ -3,9 +3,9 @@ record_type = "publication-source-inventory"
 provider = "claude"
 audited_on = "2026-12-02"
 discovery_rule = "src/claude/**/main.tex"
-publication_count = 75
-source_surface_file_count = 3003
-snapshot = "sha256:881807ce7d2cdac5a26bb847226c111014eeb8ab3cc9246dc87d100467d8ecb2"
+publication_count = 72
+source_surface_file_count = 2882
+snapshot = "sha256:09f0f2d6122f30af4cc01dda573c91ff467ce896117c85b92197a48ef2562c25"
 
 [[owners]]
 id = "owner.articles.faith.four-last-things"
@@ -179,17 +179,6 @@ inventory_state = "sources-categorized"
 source_categories = ["classical", "magisterial", "patristic", "scholastic", "scripture", "secondary"]
 [[documents.record_owners]]
 id = "articles/faith/ontological-vertigo"
-relationship = "local"
-
-[[documents]]
-id = "articles/faith/that-great-and-terrible-commerce"
-main = "src/claude/articles/faith/that-great-and-terrible-commerce/main.tex"
-publication_kind = "canonical"
-source_mode = "local"
-inventory_state = "sources-categorized"
-source_categories = ["canon-law", "finding-aid", "liturgical", "magisterial", "patristic", "repository-internal", "scholastic", "scripture", "secondary"]
-[[documents.record_owners]]
-id = "articles/faith/that-great-and-terrible-commerce"
 relationship = "local"
 
 [[documents]]
@@ -636,17 +625,6 @@ id = "liturgy/roman-rite/1962/propers/temporal/f02-all-saints"
 relationship = "local"
 
 [[documents]]
-id = "liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"
-main = "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/main.tex"
-publication_kind = "canonical"
-source_mode = "local"
-inventory_state = "sources-categorized"
-source_categories = ["finding-aid", "historical-primary", "institutional-current", "liturgical", "magisterial", "patristic", "repository-internal", "scholastic", "scripture", "secondary"]
-[[documents.record_owners]]
-id = "liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"
-relationship = "local"
-
-[[documents]]
 id = "liturgy/roman-rite/1962/reference/assembling-the-mass"
 main = "src/claude/liturgy/roman-rite/1962/reference/assembling-the-mass/main.tex"
 publication_kind = "canonical"
@@ -877,17 +855,6 @@ inventory_state = "sources-categorized"
 source_categories = ["archival-material", "canon-law", "finding-aid", "historical-primary", "institutional-current", "liturgical", "magisterial", "prayer-devotional", "scripture", "secondary"]
 [[documents.record_owners]]
 id = "theology/mariology/guadalupe"
-relationship = "local"
-
-[[documents]]
-id = "theology/mariology/immaculate-conception"
-main = "src/claude/theology/mariology/immaculate-conception/main.tex"
-publication_kind = "canonical"
-source_mode = "local"
-inventory_state = "sources-categorized"
-source_categories = ["canon-law", "finding-aid", "historical-primary", "institutional-current", "liturgical", "magisterial", "patristic", "prayer-devotional", "repository-internal", "scholastic", "scripture", "secondary"]
-[[documents.record_owners]]
-id = "theology/mariology/immaculate-conception"
 relationship = "local"
 
 [[documents]]
@@ -1836,7 +1803,7 @@ owners = ["articles/faith/four-last-things-03-hell"]
 
 [[files]]
 path = "src/claude/articles/faith/four-last-things-03-hell/research/source-bindings.toml"
-sha256 = "de9cb8466b77e1d2d47ba1a2b4b2ff8039187194794b53b4bed3315ddb5018b5"
+sha256 = "48205c6d88bddaf05da711efcf785d5b571f37902de67afdee1d6356f43f966c"
 kind = "source-binding"
 owners = ["articles/faith/four-last-things-03-hell"]
 
@@ -2435,120 +2402,6 @@ kind = "rendered-content"
 owners = ["articles/faith/ontological-vertigo"]
 
 [[files]]
-path = "src/claude/articles/faith/that-great-and-terrible-commerce/main.tex"
-sha256 = "e7f571da1b5a9bd0616462fd8be31b80437301446bf81bb535c04aef4217d022"
-kind = "publication-main"
-owners = ["articles/faith/that-great-and-terrible-commerce"]
-
-[[files]]
-path = "src/claude/articles/faith/that-great-and-terrible-commerce/publication.toml"
-sha256 = "2f39d5532d9234efaf7fe908e9215c1532f55265b8bd14817f6df082db3a91ca"
-kind = "publication-contract"
-owners = ["articles/faith/that-great-and-terrible-commerce"]
-
-[[files]]
-path = "src/claude/articles/faith/that-great-and-terrible-commerce/research/cold-review.md"
-sha256 = "2ef188e4f8dbded0752a53acfef17097c5f96b71e89dc62a53eebcbd7b9c440a"
-kind = "research-record"
-owners = ["articles/faith/that-great-and-terrible-commerce"]
-
-[[files]]
-path = "src/claude/articles/faith/that-great-and-terrible-commerce/research/scope.md"
-sha256 = "51fcdffbb7afb161e73693f1e8435c9c568aabf9ea524904a8c7ed0d5f7affde"
-kind = "research-scope"
-owners = ["articles/faith/that-great-and-terrible-commerce"]
-
-[[files]]
-path = "src/claude/articles/faith/that-great-and-terrible-commerce/research/source-audit.md"
-sha256 = "50eb87c002c3e13e6fcc86bcbcac3deff766112d9ce4a98d94fa4014e0dd4ff5"
-kind = "legacy-source-audit"
-owners = ["articles/faith/that-great-and-terrible-commerce"]
-
-[[files]]
-path = "src/claude/articles/faith/that-great-and-terrible-commerce/research/source-bindings.toml"
-sha256 = "1d564778b0db142f94bbb19e29830149f6d88dedfb7a84fc81c3ef70a889a459"
-kind = "source-binding"
-owners = ["articles/faith/that-great-and-terrible-commerce"]
-
-[[files]]
-path = "src/claude/articles/faith/that-great-and-terrible-commerce/sections/00-the-dealing-here.tex"
-sha256 = "f5a7030df0b2732dffa351ebf77c91d840ec24ea7a78866ae9738fcf278b6f9a"
-kind = "rendered-content"
-owners = ["articles/faith/that-great-and-terrible-commerce"]
-
-[[files]]
-path = "src/claude/articles/faith/that-great-and-terrible-commerce/sections/10-he-became-what-we-are.tex"
-sha256 = "b688196925b0ef51b1881e390efacbaf51eff6b1327ca6549fdcd7c033451c91"
-kind = "rendered-content"
-owners = ["articles/faith/that-great-and-terrible-commerce"]
-
-[[files]]
-path = "src/claude/articles/faith/that-great-and-terrible-commerce/sections/20-the-merchant-from-the-skies.tex"
-sha256 = "25ad38c286fabe5fe347073149398ab5ec83f99db32c39904c2f7449d8945e8c"
-kind = "rendered-content"
-owners = ["articles/faith/that-great-and-terrible-commerce"]
-
-[[files]]
-path = "src/claude/articles/faith/that-great-and-terrible-commerce/sections/30-bought-with-a-great-price.tex"
-sha256 = "83e319e8c1293b89b42eb3bb4be469369306e3d94a5aba651a339ce46c92dbe8"
-kind = "rendered-content"
-owners = ["articles/faith/that-great-and-terrible-commerce"]
-
-[[files]]
-path = "src/claude/articles/faith/that-great-and-terrible-commerce/sections/40-to-whom-the-price.tex"
-sha256 = "7a4a3245b4e1585b331bf261e5f158757b0027d45407dd2b9db923bdbdc289e7"
-kind = "rendered-content"
-owners = ["articles/faith/that-great-and-terrible-commerce"]
-
-[[files]]
-path = "src/claude/articles/faith/that-great-and-terrible-commerce/sections/50-how-terrible-is-this-place.tex"
-sha256 = "2a2417db8c6c8c20a7a827927aae0fe4a16648abcf7e7310396c06adc0c04699"
-kind = "rendered-content"
-owners = ["articles/faith/that-great-and-terrible-commerce"]
-
-[[files]]
-path = "src/claude/articles/faith/that-great-and-terrible-commerce/sections/60-through-these-holy-dealings.tex"
-sha256 = "928cf0db4acc1186be132f3131eae214087134af7a76737b5ae777af5bbc8bd1"
-kind = "rendered-content"
-owners = ["articles/faith/that-great-and-terrible-commerce"]
-
-[[files]]
-path = "src/claude/articles/faith/that-great-and-terrible-commerce/sections/70-thirty-pieces-of-silver.tex"
-sha256 = "91f5f0a40d09a0358d3b8b98e847bceedc3b7486b7772217c0e86e312579b60a"
-kind = "rendered-content"
-owners = ["articles/faith/that-great-and-terrible-commerce"]
-
-[[files]]
-path = "src/claude/articles/faith/that-great-and-terrible-commerce/sections/80-lend-to-the-lord.tex"
-sha256 = "03e236f6a46d7c58a1d4f336f17e5566d4a5682886e38fdb1a0751c2bea44d8e"
-kind = "rendered-content"
-owners = ["articles/faith/that-great-and-terrible-commerce"]
-
-[[files]]
-path = "src/claude/articles/faith/that-great-and-terrible-commerce/sections/85-he-bestowed-his-godhead.tex"
-sha256 = "0adadffc9133ef13c83e22e21a642c9a2c902929c31ccb5e3411c353550b6e87"
-kind = "rendered-content"
-owners = ["articles/faith/that-great-and-terrible-commerce"]
-
-[[files]]
-path = "src/claude/articles/faith/that-great-and-terrible-commerce/sections/90-scope-method-qualifications.tex"
-sha256 = "08bd5e16c70e3c7cfa157eca50a0343dc0342efd38a5272a5610a28378c73dd7"
-kind = "rendered-content"
-owners = ["articles/faith/that-great-and-terrible-commerce"]
-
-[[files]]
-path = "src/claude/articles/faith/that-great-and-terrible-commerce/sections/99-references.tex"
-sha256 = "f8b3c89801f406152cf704df3ad5caffbcd68027a6b486f85d1268c4d0aad9ae"
-kind = "rendered-content"
-owners = ["articles/faith/that-great-and-terrible-commerce"]
-
-[[files]]
-path = "src/claude/articles/faith/that-great-and-terrible-commerce/web-edition.toml"
-sha256 = "0bc0193ff9130a60a76f5b38b1380aba0dfd613075df047f1495949969472459"
-kind = "rendered-content"
-owners = ["articles/faith/that-great-and-terrible-commerce"]
-
-[[files]]
 path = "src/claude/articles/faith/the-due-return/main.tex"
 sha256 = "755ce8c65cddee97d7f925f67f2bf9cbf2b9225fbe83723ea298290877a158fe"
 kind = "publication-main"
@@ -2946,7 +2799,7 @@ owners = ["articles/scripture/the-linen-cloths-at-the-empty-tomb"]
 
 [[files]]
 path = "src/claude/articles/scripture/the-linen-cloths-at-the-empty-tomb/research/source-bindings.toml"
-sha256 = "7e29fbc2e5938a00c7436ad0ef92f9671d113f43b1edef4b98f018b47cbd144a"
+sha256 = "0995a62cde65e252b66d215c6e4c893183eac14c96b6a1f1ee9405b2324de1a1"
 kind = "source-binding"
 owners = ["articles/scripture/the-linen-cloths-at-the-empty-tomb"]
 
@@ -8616,7 +8469,7 @@ owners = ["liturgy/roman-rite/1962/propers/temporal/58-eighteenth-after-pentecos
 
 [[files]]
 path = "src/claude/liturgy/roman-rite/1962/propers/temporal/58-eighteenth-after-pentecost/research/source-bindings.toml"
-sha256 = "a71ce6f5db1a860ce2c359a16a677d24b6b8ce22084697d25df2119a07cec445"
+sha256 = "cc840d3ca29b35091164cc8530dd3cd41de4aa120873db9ef7d4eea55ba1fec7"
 kind = "source-binding"
 owners = ["liturgy/roman-rite/1962/propers/temporal/58-eighteenth-after-pentecost"]
 
@@ -10470,7 +10323,7 @@ owners = ["liturgy/roman-rite/1962/propers/temporal/66-resumed-fifth-after-epiph
 
 [[files]]
 path = "src/claude/liturgy/roman-rite/1962/propers/temporal/66-resumed-fifth-after-epiphany/research/source-bindings.toml"
-sha256 = "55ed658f2a3d0a616c8f47447f06adf90c9bc619071ce274fe5267ce09059749"
+sha256 = "ba97ac6535eac1c24ab6f8d6ab4fc20aa9457806e30416a539f831f6c218a5d8"
 kind = "source-binding"
 owners = ["liturgy/roman-rite/1962/propers/temporal/66-resumed-fifth-after-epiphany"]
 
@@ -11010,7 +10863,7 @@ owners = ["liturgy/roman-rite/1962/propers/temporal/67-resumed-sixth-after-epiph
 
 [[files]]
 path = "src/claude/liturgy/roman-rite/1962/propers/temporal/67-resumed-sixth-after-epiphany/research/source-bindings.toml"
-sha256 = "4844f371105d6557ae90cdf66bcf3c3ba58c73e7caa9621e98aa874913567f9c"
+sha256 = "9e411d0e4aabf29a7382b6430da6b3e1d8a7a77171cb0d5090dcecc9848341c6"
 kind = "source-binding"
 owners = ["liturgy/roman-rite/1962/propers/temporal/67-resumed-sixth-after-epiphany"]
 
@@ -12795,510 +12648,6 @@ path = "src/claude/liturgy/roman-rite/1962/propers/temporal/f02-all-saints/web-e
 sha256 = "9f42ec71b5ec62ed238ecd2cb81f804d4b6d43ab6cfa7014f5fd60a2cff89046"
 kind = "rendered-content"
 owners = ["liturgy/roman-rite/1962/propers/temporal/f02-all-saints"]
-
-[[files]]
-path = "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/evaluations/blocking-findings-v1.toml"
-sha256 = "cb564dcfdae833579dd59fde7e1e5d89248ea4fd85b633afe777fa6fea53dbde"
-kind = "rendered-content"
-owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
-
-[[files]]
-path = "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/evaluations/proper-study-results/fd80daa91a9048d8/packets/artifact-gates-0000.txt"
-sha256 = "9590341a52fdd06a7e5fbce392c45e0872281ac7c213095d2f52d3eab0a46c70"
-kind = "rendered-content"
-owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
-
-[[files]]
-path = "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/evaluations/proper-study-results/fd80daa91a9048d8/packets/author-study-0000.txt"
-sha256 = "282a66657dc97e20f60d37b60a1b4f7e8e1ed38d47af660c7c719592d210198e"
-kind = "rendered-content"
-owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
-
-[[files]]
-path = "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/evaluations/proper-study-results/fd80daa91a9048d8/packets/author-study-0001.txt"
-sha256 = "b7d235f0150e7b1ec75d7a29495b0c6eb3686bf982e41258dbc3498589e78ef3"
-kind = "rendered-content"
-owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
-
-[[files]]
-path = "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/evaluations/proper-study-results/fd80daa91a9048d8/packets/author-study-0002.txt"
-sha256 = "5d010c5e6036794ba4e9bcd9ca1f932a225a0c973afa753be12f979d109449d8"
-kind = "rendered-content"
-owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
-
-[[files]]
-path = "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/evaluations/proper-study-results/fd80daa91a9048d8/packets/build-artifacts-0000.txt"
-sha256 = "523e977be5e88b80b3f6abe276a79ed1596040f9bc1c33aae081d3e3d9acd9c0"
-kind = "rendered-content"
-owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
-
-[[files]]
-path = "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/evaluations/proper-study-results/fd80daa91a9048d8/packets/derive-homily-0000.txt"
-sha256 = "9a5df4056b9571327f48041e13f3be5198b19fe1ecae2b2fa5fa0afceea24c1c"
-kind = "rendered-content"
-owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
-
-[[files]]
-path = "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/evaluations/proper-study-results/fd80daa91a9048d8/packets/derive-homily-0001.txt"
-sha256 = "45afc7f61fc533b27f3421e316d7fa3014852991292827a58fa346fa76a6e2ee"
-kind = "rendered-content"
-owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
-
-[[files]]
-path = "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/evaluations/proper-study-results/fd80daa91a9048d8/packets/derive-synthesis-0000.txt"
-sha256 = "7d90dd3d4c3bf629dc1f2d1cb3a86f41888d0c3c08072ec676689d929cc0b68f"
-kind = "rendered-content"
-owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
-
-[[files]]
-path = "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/evaluations/proper-study-results/fd80daa91a9048d8/packets/derive-synthesis-0001.txt"
-sha256 = "d9aa39556f6235546997c3f7aea47a8c95d6f27e9d45a6d19c1f44ec6d5a7e22"
-kind = "rendered-content"
-owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
-
-[[files]]
-path = "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/evaluations/proper-study-results/fd80daa91a9048d8/packets/generate-web-0000.txt"
-sha256 = "234f8526af9bb68986a0aa5ef9a4a3396ddbf88334999c6b289d6736d9b98e2d"
-kind = "rendered-content"
-owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
-
-[[files]]
-path = "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/evaluations/proper-study-results/fd80daa91a9048d8/packets/homily-preflight-0000.txt"
-sha256 = "fff9fd0ad9f02d08781ca7a1f6b1f3e126596e951e9cbae4b06944876536252c"
-kind = "rendered-content"
-owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
-
-[[files]]
-path = "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/evaluations/proper-study-results/fd80daa91a9048d8/packets/homily-preflight-0001.txt"
-sha256 = "b6cf0de05db930dab4480cfa55dabc9b59db1a9280b63cec2c00bb5dcf942e18"
-kind = "rendered-content"
-owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
-
-[[files]]
-path = "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/evaluations/proper-study-results/fd80daa91a9048d8/packets/homily-review-0000.txt"
-sha256 = "abed44ab153450324de75de39142de184129d47c06c9dee300a7745e035949e0"
-kind = "rendered-content"
-owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
-
-[[files]]
-path = "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/evaluations/proper-study-results/fd80daa91a9048d8/packets/homily-review-0001.txt"
-sha256 = "508f1fe9313f937449ca3f385e51eeed91f8e31692e4ac74da7949ce0b5c1670"
-kind = "rendered-content"
-owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
-
-[[files]]
-path = "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/evaluations/proper-study-results/fd80daa91a9048d8/packets/install-publication-0000.txt"
-sha256 = "a580f13a7fdfb90d8e16e1a8f55dfc2f869ac51d0a37760216bd41c2afc1d19f"
-kind = "rendered-content"
-owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
-
-[[files]]
-path = "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/evaluations/proper-study-results/fd80daa91a9048d8/packets/publication-gates-0000.txt"
-sha256 = "67055ca8e016c4a9e610fbe09da977f5657ecb8d9dcf2a99348e49a56c777849"
-kind = "rendered-content"
-owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
-
-[[files]]
-path = "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/evaluations/proper-study-results/fd80daa91a9048d8/packets/research-0000.txt"
-sha256 = "64688fa7e6962443975aa5ad849459fa57e6b56108868946ceb781e45cf0245d"
-kind = "rendered-content"
-owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
-
-[[files]]
-path = "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/evaluations/proper-study-results/fd80daa91a9048d8/packets/research-0001.txt"
-sha256 = "f067382c1b231b429b73497a58147eaab415b5226fb46c6c75065938857ec4df"
-kind = "rendered-content"
-owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
-
-[[files]]
-path = "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/evaluations/proper-study-results/fd80daa91a9048d8/packets/research-0002.txt"
-sha256 = "4e90e71c8e0d653729fd1d3e097b25e9fbbde06aad7c3b3714692d8e6a2d6ebb"
-kind = "rendered-content"
-owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
-
-[[files]]
-path = "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/evaluations/proper-study-results/fd80daa91a9048d8/packets/research-0003.txt"
-sha256 = "94634937ad0e86480797760c1bd7af8a108d574ad3013c1ae02dfebe0d753aa7"
-kind = "rendered-content"
-owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
-
-[[files]]
-path = "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/evaluations/proper-study-results/fd80daa91a9048d8/packets/research-preflight-0000.txt"
-sha256 = "5c545b4cb8879ca48648c46bcf535e9beb1800b3558f50a69c990bf200c2b255"
-kind = "rendered-content"
-owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
-
-[[files]]
-path = "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/evaluations/proper-study-results/fd80daa91a9048d8/packets/research-preflight-0001.txt"
-sha256 = "1bc868a24739aaf5ac50a981058b2fa4638885a0d922cfa8d8b1a296c4ec6099"
-kind = "rendered-content"
-owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
-
-[[files]]
-path = "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/evaluations/proper-study-results/fd80daa91a9048d8/packets/research-preflight-0002.txt"
-sha256 = "cbb8bec9678e96aba0f09f0cd3eadce959b76baf6f7346b838bf09284af9e89d"
-kind = "rendered-content"
-owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
-
-[[files]]
-path = "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/evaluations/proper-study-results/fd80daa91a9048d8/packets/research-preflight-0003.txt"
-sha256 = "788101496bc8c581067cb8fb8b5d75d9ae676ebf1aecb841af3629fee2fa1602"
-kind = "rendered-content"
-owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
-
-[[files]]
-path = "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/evaluations/proper-study-results/fd80daa91a9048d8/packets/research-preflight-0004.txt"
-sha256 = "dae55d22b823653a4cbe8389ff61fbb4e53637842343f78f687b5500271a470c"
-kind = "rendered-content"
-owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
-
-[[files]]
-path = "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/evaluations/proper-study-results/fd80daa91a9048d8/packets/research-review-0000.txt"
-sha256 = "9c05f9d28fe67bf10539382cede300a87a39b8491c7787b8a84a5054780c156e"
-kind = "rendered-content"
-owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
-
-[[files]]
-path = "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/evaluations/proper-study-results/fd80daa91a9048d8/packets/research-review-0001.txt"
-sha256 = "4e5f276d469a9b084ada3db54429fd8065e626467125eb7fc8cc795f9cd8b10c"
-kind = "rendered-content"
-owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
-
-[[files]]
-path = "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/evaluations/proper-study-results/fd80daa91a9048d8/packets/research-review-0002.txt"
-sha256 = "ce025e155bef80f90e94c479cc316996fe894db87fbaf7c4c86e942946e1b9e1"
-kind = "rendered-content"
-owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
-
-[[files]]
-path = "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/evaluations/proper-study-results/fd80daa91a9048d8/packets/research-review-0003.txt"
-sha256 = "8b10280d2be22ed6ae5ff4588f23efeea598f1124c1b7c7a2416a467134f3966"
-kind = "rendered-content"
-owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
-
-[[files]]
-path = "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/evaluations/proper-study-results/fd80daa91a9048d8/packets/resolve-context-0000.txt"
-sha256 = "cfb6782f3afe196b9e7621ee5e1ae75b6a5d277c0b075b3df3299a8d809c7e44"
-kind = "rendered-content"
-owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
-
-[[files]]
-path = "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/evaluations/proper-study-results/fd80daa91a9048d8/packets/scope-gate-0000.txt"
-sha256 = "abfedd2a9c57c5dfdf8e973268e9da638b44ce16b367c42281901c903d7d4000"
-kind = "rendered-content"
-owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
-
-[[files]]
-path = "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/evaluations/proper-study-results/fd80daa91a9048d8/packets/source-registration-0000.txt"
-sha256 = "9e256e8414012e29ae7592aa6739eb7d701b925cbfdedd243b1c723e6aff8abf"
-kind = "rendered-content"
-owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
-
-[[files]]
-path = "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/evaluations/proper-study-results/fd80daa91a9048d8/packets/source-registration-0001.txt"
-sha256 = "e83292e56d014fe6f7efefccba8b3f1edda941dbc25e9d293e6ad84a5624daf1"
-kind = "rendered-content"
-owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
-
-[[files]]
-path = "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/evaluations/proper-study-results/fd80daa91a9048d8/packets/source-registration-0002.txt"
-sha256 = "9e088f2535bfecb3edc71922206a6d189b4f826b9920038211b8e0cc421ae698"
-kind = "rendered-content"
-owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
-
-[[files]]
-path = "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/evaluations/proper-study-results/fd80daa91a9048d8/packets/source-registration-0003.txt"
-sha256 = "ed0d6652c8eaa2de0b209e130373382cdb1109cb75408484fa248c1f044f1dc9"
-kind = "rendered-content"
-owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
-
-[[files]]
-path = "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/evaluations/proper-study-results/fd80daa91a9048d8/packets/source-registration-0004.txt"
-sha256 = "4db8ee5e859084c49a71eccdd536b7d6e0769e5a2c302e8c9eb2d2afb5c00486"
-kind = "rendered-content"
-owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
-
-[[files]]
-path = "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/evaluations/proper-study-results/fd80daa91a9048d8/packets/study-preflight-0000.txt"
-sha256 = "072e32671e7029eed4f996a98a9f45af07c817eb8b02e5b210a6da001b5b36c1"
-kind = "rendered-content"
-owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
-
-[[files]]
-path = "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/evaluations/proper-study-results/fd80daa91a9048d8/packets/study-preflight-0001.txt"
-sha256 = "1440a4d9a58b2f208d7d8efb8c64a33cb85137592e3b10915050ceafd7cade67"
-kind = "rendered-content"
-owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
-
-[[files]]
-path = "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/evaluations/proper-study-results/fd80daa91a9048d8/packets/study-preflight-0002.txt"
-sha256 = "0e35d12bce6d75ab37aec8df97d13199854a7ff8893390c53633729c13a1374a"
-kind = "rendered-content"
-owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
-
-[[files]]
-path = "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/evaluations/proper-study-results/fd80daa91a9048d8/packets/study-review-0000.txt"
-sha256 = "59d4ce025657debe121057ed6734b4e68cb3780751562f695e7b237bb2c61096"
-kind = "rendered-content"
-owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
-
-[[files]]
-path = "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/evaluations/proper-study-results/fd80daa91a9048d8/packets/study-review-0001.txt"
-sha256 = "bcb7cd84ea3e4960c297269441f3ed16ff8e2f095cbab1b263f920f65d5d528e"
-kind = "rendered-content"
-owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
-
-[[files]]
-path = "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/evaluations/proper-study-results/fd80daa91a9048d8/packets/study-review-0002.txt"
-sha256 = "cb7f58c158a8a6492a35e606f900aa1b751e5d825c59fd2c88e8b3b103409c9b"
-kind = "rendered-content"
-owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
-
-[[files]]
-path = "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/evaluations/proper-study-results/fd80daa91a9048d8/packets/synthesis-preflight-0000.txt"
-sha256 = "b1ffd843e30aae84d0cd6f4bb6ecafa9d6b4bb7451fd522eaf27385e707af4e8"
-kind = "rendered-content"
-owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
-
-[[files]]
-path = "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/evaluations/proper-study-results/fd80daa91a9048d8/packets/synthesis-preflight-0001.txt"
-sha256 = "af91768e5688ca93088ce04b1bf634aa8281b0849b45ac7741420e7acb393ad0"
-kind = "rendered-content"
-owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
-
-[[files]]
-path = "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/evaluations/proper-study-results/fd80daa91a9048d8/packets/synthesis-review-0000.txt"
-sha256 = "0c9d88ddcba1005ea67127efa6ee0330f25803090c9dfd3b13b74b2fb0eebd5e"
-kind = "rendered-content"
-owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
-
-[[files]]
-path = "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/evaluations/proper-study-results/fd80daa91a9048d8/packets/synthesis-review-0001.txt"
-sha256 = "50a4292c2bd965c63feade8324d2020dcef292af591a7d2df1791c4fc2af4308"
-kind = "rendered-content"
-owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
-
-[[files]]
-path = "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/evaluations/proper-study-results/fd80daa91a9048d8/packets/web-review-0000.txt"
-sha256 = "c4760d7a73e6b09268fe83d4fc87aa4d7ddb1d67e4ed7fbd988b6d70d6d0a4d4"
-kind = "rendered-content"
-owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
-
-[[files]]
-path = "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/evaluations/proper-study-results/fd80daa91a9048d8/record.md"
-sha256 = "9ea5dc960ed9e153ba3fa232984c2b613b88ae567326f7b9c735e5da6ba24e33"
-kind = "rendered-content"
-owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
-
-[[files]]
-path = "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/generated/scriptural-date-location-page.tex"
-sha256 = "554ee20cf897ea53ff382971a3ad4a9d4c44c9e3f5fc6c222d76ab7d12d5f2f8"
-kind = "rendered-content"
-owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
-
-[[files]]
-path = "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/generated/scriptural-date-location.tex"
-sha256 = "dbacd51c0a9f1a679ffe9ccc493954053c882e9fbc407c5afd921f16f3f5bac1"
-kind = "rendered-content"
-owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
-
-[[files]]
-path = "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/homily.tex"
-sha256 = "a59e614ae91d1f9d2742635f98c7dd026240451ae60f4eb869ebf866c3c4dc26"
-kind = "rendered-content"
-owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
-
-[[files]]
-path = "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/main.tex"
-sha256 = "e99a1a2e19beadfe076d96e1ae3a89bb8e31c0e54e2ee1e38e6db693bf84014c"
-kind = "publication-main"
-owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
-
-[[files]]
-path = "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/proper-components.toml"
-sha256 = "59a77270dfd03e416f856872b9c66f541ebf808e0236a18fecda1cb8bb970f17"
-kind = "rendered-content"
-owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
-
-[[files]]
-path = "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/propers/retrieved.txt"
-sha256 = "b239787a0fcc304fa03b77969eebd93108e0df8dff03b4a699c7f3076a4a261b"
-kind = "local-evidence-payload"
-owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
-
-[[files]]
-path = "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/propers/verified.md"
-sha256 = "784d66fbb29a2e9a0ec5235e17ad73f29f48cf59e0d30460a0f37b8ea76a1aa0"
-kind = "proper-verification"
-owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
-
-[[files]]
-path = "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/publication.toml"
-sha256 = "a754adb7e1a8be4fdb3bec7237bfe15118303643d0b03f533fb3d166183c389b"
-kind = "publication-contract"
-owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
-
-[[files]]
-path = "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/research/chronology-annotations.tex"
-sha256 = "9fecfa88c11a69a4dacb8005ee7829b731bf56ea8b790de57d3d0e5e96677153"
-kind = "research-record"
-owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
-
-[[files]]
-path = "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/research/chronology-table.tex"
-sha256 = "86d9436d0599ce45229421d5ed4b439c41793f788247e01a76c4d18f0d76f056"
-kind = "research-record"
-owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
-
-[[files]]
-path = "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/research/chronology.toml"
-sha256 = "2d2ccb6ea32990760b4d7058530a23ae13c6450e2311d8e6dcc1d21b40cf9c18"
-kind = "research-record"
-owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
-
-[[files]]
-path = "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/research/context.md"
-sha256 = "d948ca608bb90f4cd38d58e123164f8608f0da22710e5482df433b97a4545c5e"
-kind = "research-record"
-owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
-
-[[files]]
-path = "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/research/interpretations.md"
-sha256 = "98c59968bc6245a5ce1b067237328a3ca1713d79e420282f6709f28848993e9a"
-kind = "research-record"
-owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
-
-[[files]]
-path = "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/research/production-review.md"
-sha256 = "829149241d0aaa53eff611aa5ded198f95e3a1218366fcc5eebd32961ac64bb2"
-kind = "research-record"
-owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
-
-[[files]]
-path = "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/research/review-dependencies.toml"
-sha256 = "708064baa34b9d1a5632c52654d1dff2d9afaee69ab9884bf1e5ac16c82c5af5"
-kind = "research-record"
-owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
-
-[[files]]
-path = "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/research/scope.md"
-sha256 = "a57239efe014882b2896313653b820cf3420deca8b9339352c6977c1c1d2fe14"
-kind = "research-scope"
-owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
-
-[[files]]
-path = "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/research/source-bindings.toml"
-sha256 = "a9b6512dbb0e5dc234ccc6c597f2fb0334d65882cbd8002124cff6099e41b7b7"
-kind = "source-binding"
-owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
-
-[[files]]
-path = "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/research/source-dispositions.toml"
-sha256 = "58fefee0607d2fdd0972b08e2278743ab04149f0b1140288bc4993a4b18e287c"
-kind = "research-record"
-owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
-
-[[files]]
-path = "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/sections/00-opening.tex"
-sha256 = "ea8c67872612f07f19c2e673617dbc1726b466300ac63573a0557292ea9ecaf2"
-kind = "rendered-content"
-owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
-
-[[files]]
-path = "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/sections/05-appointed-texts.tex"
-sha256 = "a09b59797aff4d87cbbcb1dbe81017994454be00b48d5cdf22221c1b33427200"
-kind = "rendered-content"
-owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
-
-[[files]]
-path = "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/sections/10-each-element.tex"
-sha256 = "d5429601536b7eaf4c10b0766e6c85a4443d972092e099f80664b730761e6f12"
-kind = "rendered-content"
-owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
-
-[[files]]
-path = "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/sections/20-preserved-by-the-foreseen-death.tex"
-sha256 = "3a65de6e28990024e3e01563b19bacc10c1e5feab5a19205d0b6518b977da85e"
-kind = "rendered-content"
-owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
-
-[[files]]
-path = "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/sections/30-wisdoms-dwelling-prepared.tex"
-sha256 = "07eb2549ee82538addb45b1ba65051a3755860b82a96dc35523bf05738a95655"
-kind = "rendered-content"
-owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
-
-[[files]]
-path = "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/sections/40-all-fair-bride-and-city.tex"
-sha256 = "081acd0cf1fad35197453a94d089656205934c672f369b97e5298f15d41524a6"
-kind = "rendered-content"
-owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
-
-[[files]]
-path = "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/sections/60-comparison.tex"
-sha256 = "658892fa26ab151c6cc493c2dfb57b88113a969fc420685215c61fb691d441ae"
-kind = "rendered-content"
-owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
-
-[[files]]
-path = "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/sections/90-apparatus.tex"
-sha256 = "75a65f99555aa9fb1b95c76a25798e0b1eed4c2580a5a49a444120bdb8908bd2"
-kind = "rendered-content"
-owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
-
-[[files]]
-path = "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/sections/concise/01-inventory.tex"
-sha256 = "e08d62259068f674030525a27d4cc30aa7fbadcaed461fec8b70728fdc8d028c"
-kind = "rendered-content"
-owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
-
-[[files]]
-path = "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/sections/concise/02-overview.tex"
-sha256 = "4637fdc0e2a3a92cdbb171a8c708c1081a98a0cea957520a656a789e394ee812"
-kind = "rendered-content"
-owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
-
-[[files]]
-path = "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/sections/concise/04-themes.tex"
-sha256 = "c34781ce44b50728067fde199433757f65721441a47312b9b91b43453cee2bf2"
-kind = "rendered-content"
-owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
-
-[[files]]
-path = "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/sections/concise/10-commentary.tex"
-sha256 = "bdc02e075676675050defd78e9ba250c6a82fc01eb63bc35d388f4d23c877139"
-kind = "rendered-content"
-owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
-
-[[files]]
-path = "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/sections/concise/90-apparatus.tex"
-sha256 = "4cd456dffab743979f05f6b21abcf522aa9fff47440b75cf5bf64e6e6ad54d16"
-kind = "rendered-content"
-owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
-
-[[files]]
-path = "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/sections/homily/10-homily.tex"
-sha256 = "ef706db6c8a1e0bfd6cef7939f9fdf248599f7a66202ff820a348bcd19ad5bcc"
-kind = "rendered-content"
-owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
-
-[[files]]
-path = "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/sections/homily/90-note.tex"
-sha256 = "a57cd0b20e38fd09d86e3f1686d60c0e4968269e6518a78581098e00f572730d"
-kind = "rendered-content"
-owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
-
-[[files]]
-path = "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/synthesis.tex"
-sha256 = "0c719f31b5c766de67c3ccb994c1287c5b6fe80ab3b084c5bb1fcf9f68a4f808"
-kind = "rendered-content"
-owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
-
-[[files]]
-path = "src/claude/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/web-edition.toml"
-sha256 = "28db936fe4d4b26bd404996275a105fd783a8acc41453e2b5cefa7930698440e"
-kind = "rendered-content"
-owners = ["liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception"]
 
 [[files]]
 path = "src/claude/liturgy/roman-rite/1962/reference/assembling-the-mass/format.tex"
@@ -18363,114 +17712,6 @@ path = "src/claude/theology/mariology/guadalupe/web-edition.toml"
 sha256 = "3a4f0a1887c6dfddfe70ecdeecf9e605c79d3de63c20c2de2f167a5f83491665"
 kind = "rendered-content"
 owners = ["theology/mariology/guadalupe"]
-
-[[files]]
-path = "src/claude/theology/mariology/immaculate-conception/format.tex"
-sha256 = "df2582bb769f3ff081d910e139bfc953ebd5d8ba10e1c1780b4410e050b91da9"
-kind = "rendered-content"
-owners = ["theology/mariology/immaculate-conception"]
-
-[[files]]
-path = "src/claude/theology/mariology/immaculate-conception/main.tex"
-sha256 = "d33f1ac95d6268244bbcd33a5b89ec5ea141556e0eb504958845441f0bbd5b47"
-kind = "publication-main"
-owners = ["theology/mariology/immaculate-conception"]
-
-[[files]]
-path = "src/claude/theology/mariology/immaculate-conception/publication.toml"
-sha256 = "b5c5054189c2233aa2ac73b918ba6113a288b29fc5de88a6725db9729f22737b"
-kind = "publication-contract"
-owners = ["theology/mariology/immaculate-conception"]
-
-[[files]]
-path = "src/claude/theology/mariology/immaculate-conception/research/cold-review.md"
-sha256 = "7374088fa37ef8e773c960deb26ae5b1053b72923bc588ea1c0b1c315f4a4725"
-kind = "research-record"
-owners = ["theology/mariology/immaculate-conception"]
-
-[[files]]
-path = "src/claude/theology/mariology/immaculate-conception/research/scope.md"
-sha256 = "22f3f8f7bb2f072d0cadfeea2695fe1b0c6d65dadc5fc8d60802de9ab95951a2"
-kind = "research-scope"
-owners = ["theology/mariology/immaculate-conception"]
-
-[[files]]
-path = "src/claude/theology/mariology/immaculate-conception/research/source-audit.md"
-sha256 = "59bb52ca23a96918856086b63aee54db43e49e8675b7b2d090b6530b30c78ca8"
-kind = "legacy-source-audit"
-owners = ["theology/mariology/immaculate-conception"]
-
-[[files]]
-path = "src/claude/theology/mariology/immaculate-conception/research/source-bindings.toml"
-sha256 = "970975e8a6395dda598c69735277ddec7afb85d921a4a10e15615b78d18f9abb"
-kind = "source-binding"
-owners = ["theology/mariology/immaculate-conception"]
-
-[[files]]
-path = "src/claude/theology/mariology/immaculate-conception/sections/00-what-the-feast-keeps.tex"
-sha256 = "a0e69f58b17fc720c14faa54a0233260db36513b585b6b82c48f187c23d92d33"
-kind = "rendered-content"
-owners = ["theology/mariology/immaculate-conception"]
-
-[[files]]
-path = "src/claude/theology/mariology/immaculate-conception/sections/10-scripture-and-figure.tex"
-sha256 = "965e9de03fbdc085be50a82d7b0d04a1c06bbfdb73b911c0c83872b42c86cf11"
-kind = "rendered-content"
-owners = ["theology/mariology/immaculate-conception"]
-
-[[files]]
-path = "src/claude/theology/mariology/immaculate-conception/sections/20-origins.tex"
-sha256 = "d5db68a8979cdff6c6687f22c97da81aa127d96446aac2b175c1fa8b50133996"
-kind = "rendered-content"
-owners = ["theology/mariology/immaculate-conception"]
-
-[[files]]
-path = "src/claude/theology/mariology/immaculate-conception/sections/30-controversy.tex"
-sha256 = "6d1879374ca7ab5ba80e4bc723e791488a482b40bec9c3ad1583ede656736994"
-kind = "rendered-content"
-owners = ["theology/mariology/immaculate-conception"]
-
-[[files]]
-path = "src/claude/theology/mariology/immaculate-conception/sections/40-from-sixtus-to-pius.tex"
-sha256 = "7b721949e89068bd0f16499dc07626e6f112872dc4e0709a7690108d4e2fbd08"
-kind = "rendered-content"
-owners = ["theology/mariology/immaculate-conception"]
-
-[[files]]
-path = "src/claude/theology/mariology/immaculate-conception/sections/50-liturgy.tex"
-sha256 = "c8a054ecfd81f124ae976227792c9087339302b710f7666357a8a5a4c5d0b48a"
-kind = "rendered-content"
-owners = ["theology/mariology/immaculate-conception"]
-
-[[files]]
-path = "src/claude/theology/mariology/immaculate-conception/sections/60-devotion.tex"
-sha256 = "60657f081f244d5fe2f28c304167f1ed5689a06c9e9971cf3a4c15845a4a566f"
-kind = "rendered-content"
-owners = ["theology/mariology/immaculate-conception"]
-
-[[files]]
-path = "src/claude/theology/mariology/immaculate-conception/sections/70-fruit.tex"
-sha256 = "f97b7693ecd1d23f9b12d3fd013a0a012d679b85d8b938be8ec264fe799e7797"
-kind = "rendered-content"
-owners = ["theology/mariology/immaculate-conception"]
-
-[[files]]
-path = "src/claude/theology/mariology/immaculate-conception/sections/90-scope-status-qualifications.tex"
-sha256 = "fce780dd1aac464dc8f861c0dc10f991fbaa8c1931caaab8395988dadbb385d9"
-kind = "rendered-content"
-owners = ["theology/mariology/immaculate-conception"]
-
-[[files]]
-path = "src/claude/theology/mariology/immaculate-conception/sections/99-references.tex"
-sha256 = "7de74a1772993319e08f54df3ba3897748dd4b53c3d21e4b19a3e2b6fe4fd494"
-kind = "rendered-content"
-owners = ["theology/mariology/immaculate-conception"]
-
-[[files]]
-path = "src/claude/theology/mariology/immaculate-conception/web-edition.toml"
-sha256 = "bc204cb552fb14b278a6f6eac13c25e02718f18f79b082da13c777e61d7545b3"
-kind = "rendered-content"
-owners = ["theology/mariology/immaculate-conception"]
 
 [[files]]
 path = "src/claude/theology/mariology/la-salette/format.tex"

@@ -236,6 +236,18 @@ class EnglishVersionTests(unittest.TestCase):
         self.source["english_versions"][0]["coverage"] = "whole"
         self.assertIn("must cover the full source locus", " ".join(self.errors()))
 
+    def test_separate_english_sections_reach_each_source_chapter_without_covering_the_whole(self):
+        self.source["extent"].update(last_chapter=3, last_verse=7)
+        self.target["extent"].update(last_chapter=2, last_verse=1)
+        self.target["additional_extents"] = [dict(token="Gen", first_chapter=3, first_verse=6,
+                                                  last_chapter=3, last_verse=8)]
+        self.assertEqual(self.errors(), [])
+        self.source["english_versions"][0]["coverage"] = "whole"
+        self.assertIn("full source locus", " ".join(self.errors()))
+        self.source["english_versions"][0]["coverage"] = "excerpt"
+        self.target["additional_extents"][0]["token"] = "Ps"
+        self.assertIn("every source chapter", " ".join(self.errors()))
+
     def test_incomplete_or_repeated_attestation(self):
         link, = self.source["english_versions"]
         for versions in [[], [link, link], [{**link, "basis": ""}], [{**link, "coverage": "unknown"}]]:
@@ -247,6 +259,16 @@ class EnglishVersionTests(unittest.TestCase):
 class ExtentTests(CatenaFixture):
     def test_a_well_formed_edge_validates(self) -> None:
         self.assertEqual(self.errors(), [])
+
+    def test_reviewed_ranges_cannot_overlap_or_use_noncanonical_endpoints(self):
+        good = dict(token="Gen", first_chapter=1, first_verse=9, last_chapter=1, last_verse=10)
+        for extra in ([], good, [good, good], [{**good, "first_verse": 4}],
+                      [{**good, "first_verse": True}], [{**good, "last_verse": 32}]):
+            with self.subTest(extra=extra):
+                self.write_edges(additional_extents=extra)
+                self.assertTrue(self.errors())
+                with self.assertRaises(_catena.CatenaError):
+                    _catena.fragments_for_book(self.root, "Gen")
 
     def test_an_extent_in_another_numbering_is_refused(self) -> None:
         self.write_edges(numbering="hebrew")
@@ -290,6 +312,21 @@ class ExtentTests(CatenaFixture):
 
 
 class IdentityTests(CatenaFixture):
+    def test_held_text_can_precede_harvest_discovery(self):
+        import yaml
+        self.write_edges(no_harvest_alias="The collection has no harvest entry.")
+        self.assertIn("either a work_alias", " ".join(self.errors()))
+        path = self.root / _catena.EDGES_RELATIVE
+        edges = yaml.safe_load(path.read_text())
+        del edges["fragments"][0]["work_alias"]
+        path.write_text(yaml.safe_dump(edges))
+        self.assertIn("contradicts a known harvest group", " ".join(self.errors()))
+        self.write(_catena.ALIASES_RELATIVE.as_posix(), "groups: []\n")
+        self.assertEqual(self.errors(), [])
+        edges["fragments"][0]["no_harvest_alias"] = " "
+        path.write_text(yaml.safe_dump(edges))
+        self.assertIn("specific no_harvest_alias reason", " ".join(self.errors()))
+
     def test_unreviewed_author_fails_admission_and_cannot_emit_text(self) -> None:
         path = self.root / "src/sources/works/augustine/de-civitate-dei/work.toml"
         path.write_text(path.read_text().replace("Augustine of Hippo", "Unreviewed writer"))
@@ -425,6 +462,14 @@ class IdentityTests(CatenaFixture):
         self.assertEqual(
             rows[0]["container"], "edition.npnf.volume-8.new-york-1895"
         )
+
+    def test_mignes_collected_volume_is_a_container_but_the_breviary_is_not(self):
+        import tomllib
+        works = ROOT / "src/sources/works"
+        pl = tomllib.loads((works / "jacques-paul-migne/patrologia-latina-volume-54/work.toml").read_text())
+        breviary = tomllib.loads((works / "catholic-church/breviarium-romanum/work.toml").read_text())
+        self.assertTrue(_catena.is_container_work(pl))
+        self.assertFalse(_catena.is_container_work(breviary))
 
     def test_a_constituent_declaration_must_name_a_real_container(self) -> None:
         """The declaration may not be used to wave through an ordinary mismatch."""
@@ -643,6 +688,19 @@ class VoiceTests(CatenaFixture):
         """The signal that would let a translation pass as the author's words."""
         self.edition("en")
         self.assertIn("names no translator", " ".join(self.errors()))
+
+    def test_translator_credit_can_be_narrowed_to_the_hand_that_translated_the_book(self):
+        self.edition("en", 'translators = ["Marcus Dods", "George Wilson"]')
+        self.write_edges(passage_translators=["Marcus Dods"])
+        self.assertEqual(self.errors(), [])
+        row, = _catena.fragments_for_book(self.root, "Gen")
+        self.assertEqual(row["translators"], ["Marcus Dods"])
+
+    def test_passage_cannot_invent_or_erase_an_edition_credit(self):
+        for invalid in ([], ["Uncredited"], "Marcus Dods", ["Marcus Dods", "Marcus Dods"], [{}]):
+            with self.subTest(invalid=invalid):
+                self.write_edges(passage_translators=invalid)
+                self.assertIn("passage_translators", " ".join(self.errors()))
 
     def test_an_original_that_names_translators_is_refused(self) -> None:
         """And the same disagreement from the other side."""
@@ -1464,6 +1522,45 @@ class StructureTests(CatenaFixture):
         next(self.root.glob("src/sources/works/**/passages/11.7.toml")).unlink()
         with self.assertRaisesRegex(_catena.CatenaError, "held passage text and edition"):
             self.emit()
+
+    def test_separated_ranges_share_one_body_and_do_not_claim_the_intervals(self):
+        import _catena_audit
+        psalm = {"token": "Ps", "first_chapter": 1, "first_verse": 1, "last_chapter": 1, "last_verse": 2}
+        self.write("src/sources/bibles/clementine-vulgate/chapters/Ps/1.json",
+                   json.dumps({"book": "Ps", "chapter": 1, "verses": {"1": "a", "2": "b"}}))
+        self.write_edges(additional_extents=[
+            dict(token="Gen", first_chapter=1, first_verse=9, last_chapter=1, last_verse=11),
+            dict(token="Gen", first_chapter=3, first_verse=8, last_chapter=3, last_verse=8), psalm])
+        self.assertEqual(self.errors(), [])
+        directory = self.emit()
+        genesis = json.loads((directory / "01-gen/1.json").read_text())
+        self.assertEqual(len(genesis["fragments"]), 1)
+        self.assertFalse((directory / "01-gen/2.json").exists())
+        self.assertTrue((directory / "01-gen/3.json").exists())
+        psalms = json.loads((directory / "02-ps/1.json").read_text())
+        self.assertEqual(psalms["fragments"][0]["extent"], psalm)
+        self.assertEqual(psalms["fragments"][0]["id"], genesis["fragments"][0]["id"])
+        self.assertEqual(len(list((directory / "text").glob("*.json"))), 1)
+        probe = """
+            const fs = require('fs'), M = require(process.argv[1]);
+            const file = JSON.parse(fs.readFileSync(0, 'utf8'));
+            const rows = M.chapterFragments(file);
+            const selected = ['1', '3', '7', '10'].map(v =>
+              M.passageSelection(file, 1, v, 'all', []).overlapping);
+            console.log(JSON.stringify([M.formatFragmentExtent(rows[0], 'Genesis'),
+              M.verseCommentaryMap(rows, 1, 31).verses, selected]));
+        """
+        result = subprocess.run(["node", "-e", probe, str(ROOT / _catena.MODEL_RELATIVE)],
+                                input=json.dumps(genesis), capture_output=True, text=True, check=True)
+        self.assertEqual(json.loads(result.stdout), [
+            "Genesis 1:3-5; Genesis 1:9-11; Genesis 3:8; Ps 1:1-2", [3, 4, 5, 9, 10, 11], [0, 1, 0, 1]])
+        psalm_book = json.loads((directory / "scripture/02-ps.json").read_text())
+        self.assertEqual(psalm_book["chapters"]["1"]["canonical_bounds"], {"first": 1, "last": 2})
+        report = _catena_audit.report(self.root)
+        books = {book["token"]: book for book in report["books"]}
+        self.assertEqual(books["Gen"]["fragments"], 1)
+        self.assertEqual([c["verses_with_fragments"] for c in books["Gen"]["chapters"]], [6, 0, 1])
+        self.assertEqual(books["Ps"]["chapters"][0]["verses_with_fragments"], 2)
 
     def test_the_chapter_spine_carries_no_prose(self) -> None:
         directory = self.emit()

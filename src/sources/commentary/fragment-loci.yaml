@@ -12,11 +12,13 @@
 # record, so no artifact manifest changes, no `source_fingerprint` moves, and
 # none of the pinned research bindings acquires a review obligation.
 #
-# Each row also carries the reconciliation `src/sources/commentary/README.md`
-# asks for and nothing has performed: `work_id` is the source-library identity
-# and `work_alias` is the harvest identity, and `catena check` fails unless they
-# name the same author. Every `work_id` in `passage-commentary-index.yaml` is
-# still null, so this is the first place the two identity spaces meet.
+# Each row identifies the source-library work with `work_id`. A `work_alias`
+# reconciles the work with its reviewed harvest group. When the group register
+# has no counterpart, the row documents that finding in `no_harvest_alias`.
+#
+# The Edinburgh 1871 City of God assigns Books IV, XVII and XVIII to Wilson,
+# V–VIII to Smith and the remainder to Dods (volume I, lines 62–64, and the
+# edition record). Its admitted passages use these book-specific credits.
 #
 # Rules, from `guidance/catena.md`:
 #   Rule 3  `extent` is in CANONICAL (Vulgate) numbering, always, and says so.
@@ -48,9 +50,9 @@
 # work record `work_id` names. `work_alias.author` is half of the key into
 # `work-aliases.yaml`, not a second copy, and the two must agree.
 #
-# WHERE THE EXTENTS COME FROM. Not from reading the Latin and judging it. Every
-# extent below is the printing's own statement of what its block expounds, read
-# by `scripts/_lemmata.py`, which consults no model and reaches no network:
+# The early Genesis rows derive their bounds from the printing's lemma markers.
+# `scripts/_lemmata.py` reads these markers locally. Later hand-reviewed rows
+# identify the witness, text and reasons for each additional extent in `basis`.
 # Angelomus and Remigius head each block `VERS. 11-13.`, Jerome heads each
 # quaestio `(Cap. II.—Vers. 8.)`, Alcuin's answers carry Migne's `(Gen. II, 7)`,
 # and Bede's paragraphs open with the Vulgate lemma itself. Where the printing's
@@ -78,7 +80,7 @@ author_aliases:
     Migne's Patrologia Latina 52 does ('SANCTI PETRI CHRYSOLOGI ARCHIEPISCOPI RAVENNATIS'), and the
     harvest names him without it. Both name the bishop of Ravenna whose sermons that volume prints.
 schema: triptych-commentary-fragment-loci/v1
-updated: '2026-12-01'
+updated: '2026-12-02'
 numbering: vulgate
 # ONE TEXT UNDER TWO NAMES (Rule 15). Where the library holds one text as two or
 # more passage records under disputed attributions, the catena hangs it once,
@@ -114,6 +116,432 @@ parallels:
     two printings are not collated as a whole. The notes of both passage records carry the
     evidence.'
 fragments:
+- passage_id: passage.augustine.de-civitate-dei.dods-1871.18.31-obadiah
+  work_id: work.augustine.de-civitate-dei
+  work_alias:
+    author: Augustine of Hippo
+    work: De civitate Dei
+  text_date: 413
+  text_date_basis: >-
+    The Dods 1871 introduction (volume I, normalized body, lines 239–243)
+    dates composition of the work from 413 to 426. The ordering key uses the
+    first year of this range, as for the other paragraphs from Book XVIII.
+    The pinned work record has no composed field.
+  passage_translators: [George Wilson]
+  numbering: vulgate
+  extent: {token: Abd, first_chapter: 1, first_verse: 17, last_chapter: 1, last_verse: 17}
+  additional_extents:
+  - {token: Abd, first_chapter: 1, first_verse: 21, last_chapter: 1, last_verse: 21}
+  basis: >-
+    Augustine expounds Obadiah’s deliverance and holiness on Sion and the kingdom
+    at the end of the prophecy. Notes 529–530 identify verses 17 and 21. The
+    paragraph neither interprets the intervening verses nor expounds Colossians
+    1:13, which it quotes in support.
+- passage_id: passage.rabanus-maurus.expositio-in-librum-esther.2026-10-12-migne-pl109-wikisource.assuerus-regnum
+  work_id: work.rabanus-maurus.expositio-in-librum-esther
+  work_alias:
+    author: Rabanus Maurus
+    work: Expositio in librum Esther
+  text_date: 830
+  text_date_basis: >-
+    The dedication to Empress Judith is dated to late 830 or early 831 by Mayke de Jong,
+    ‘Exegesis for an Empress’, Medieval Transformations (2001), pp. 79–80. The early
+    Geneva manuscript is dated around 830 (https://www.e-codices.ch/en/list/one/bge/lat0022).
+    The older c. 834 date survives in Columbia’s Epistolae (https://epistolae.ctl.columbia.edu/letter/988.html).
+    The first year of the approximate range supplies the sorting key. Three existing
+    research bindings pin the undated work’s artifact fingerprint.
+  numbering: vulgate
+  extent: {token: Esth, first_chapter: 1, first_verse: 1, last_chapter: 1, last_verse: 2}
+  basis: >-
+    The first lemma of caput I covers the 127 provinces and the enthroned king.
+    Rabanus compares the king’s proposed historical identities. The following
+    lemma begins the discussion of Susa separately. The preface excludes the
+    appended Greek additions from this Latin commentary.
+- passage_id: passage.theophylact-of-ohrid.enarratio-in-evangelium-ioannis.migne-pg-124-latin-column-1864.john-20-cloths-collated
+  work_id: work.theophylact-of-ohrid.enarratio-in-evangelium-ioannis
+  work_alias:
+    author: Theophylact of Ohrid
+    work: Enarratio in evangelium Ioannis
+  numbering: vulgate
+  extent:
+    token: John
+    first_chapter: 20
+    first_verse: 5
+    last_chapter: 20
+    last_verse: 7
+  composition_date_unestablished: The source identifies the work with the late eleventh or early twelfth
+    century but establishes no year of composition for this Gospel commentary.
+  basis: Theophylact explains how the separate linen cloths and headcloth weigh against theft. His reference
+    to the myrrh supports the argument about the disposition of those cloths. The Latin has been checked
+    against column 290 of the 1864 printing.
+- passage_id: passage.theophylact-of-ohrid.enarratio-in-evangelium-ioannis.migne-pg-124-latin-column-1864.john-20-belief-collated
+  work_id: work.theophylact-of-ohrid.enarratio-in-evangelium-ioannis
+  work_alias:
+    author: Theophylact of Ohrid
+    work: Enarratio in evangelium Ioannis
+  numbering: vulgate
+  extent:
+    token: John
+    first_chapter: 20
+    first_verse: 5
+    last_chapter: 20
+    last_verse: 9
+  composition_date_unestablished: The source identifies the work with the late eleventh or early twelfth
+    century but establishes no year of composition for this Gospel commentary.
+  basis: Theophylact follows the two disciples into the tomb and interprets the belief of the other disciple
+    as belief in Mary’s report of removal. His explanation ends with their lack of scriptural understanding
+    before turning to their return home. The Latin has been checked against column 291 of the 1864 printing.
+- passage_id: passage.jacques-paul-migne.patrologia-latina-volume-54.1881-paris-garnier.leo-sermo-19.1-cavete-ne-graventur
+  work_id: work.leo-the-great.sermones
+  no_harvest_alias: Leo’s reviewed harvest group is his sermons on the Lord’s Passion. This sermon concerns
+    the December fast.
+  numbering: vulgate
+  extent:
+    token: Luke
+    first_chapter: 21
+    first_verse: 34
+    last_chapter: 21
+    last_verse: 34
+  basis: PL 54, cols. 185–186, Sermo XIX (older XVIII), the eighth on the December fast, chapter I, opening
+    three sentences. Leo quotes Luke 21:34 and explains why the warning applies to a hearer preparing for
+    the hidden day. The Ballerini editors place XIX within the genuine Sermones.
+  composition_date_unestablished: Neither the numbered heading in PL 54 nor Feltoe’s NPNF heading gives a
+    preaching year for the eighth sermon on the December fast.
+  constituent_of: edition.jacques-paul-migne.patrologia-latina-volume-54.1881-paris-garnier
+  english_versions:
+  - passage_id: passage.nicene-and-post-nicene-fathers.series-2-volume-12.new-york-1895.leo-sermo-19.1
+    coverage: whole
+    basis: Feltoe translates all three admitted sentences from Cum de adventu to inveniat implicatum, in order.
+  - passage_id: passage.leo-the-great.sermones.1908-bute-winter.advent-1-lesson-4
+    coverage: excerpt
+    basis: Bute translates the first two sentences through non dubitatur esse vicinus and stops before Ad
+      cujus adventum.
+- passage_id: passage.nicene-and-post-nicene-fathers.series-2-volume-12.new-york-1895.leo-sermo-19.1
+  work_id: work.leo-the-great.sermones
+  no_harvest_alias: Leo’s reviewed harvest group is his sermons on the Lord’s Passion. This sermon concerns
+    the December fast.
+  numbering: vulgate
+  extent:
+    token: Luke
+    first_chapter: 21
+    first_verse: 34
+    last_chapter: 21
+    last_verse: 34
+  basis: Feltoe, NPNF Second Series XII, p. 127, Sermo XIX §I, opening three sentences. From the Lord’s warning
+    against surfeiting and worldly cares through Leo’s call to prepare for the day, they render the complete
+    admitted Latin excerpt.
+  composition_date_unestablished: Neither the numbered heading in PL 54 nor Feltoe’s NPNF heading gives a
+    preaching year for the eighth sermon on the December fast.
+  constituent_of: edition.nicene-and-post-nicene-fathers.series-2-volume-12.new-york-1895
+- passage_id: passage.leo-the-great.sermones.1908-bute-winter.advent-1-lesson-4
+  work_id: work.leo-the-great.sermones
+  no_harvest_alias: Leo’s reviewed harvest group is his sermons on the Lord’s Passion. This sermon concerns
+    the December fast.
+  numbering: vulgate
+  extent:
+    token: Luke
+    first_chapter: 21
+    first_verse: 34
+    last_chapter: 21
+    last_verse: 34
+  basis: Bute, Winter, p. 215, Advent Sunday, Fourth Lesson, lines 3–6. Leo applies Luke 21:34 to his hearers.
+    The lesson closes with the near but hidden day, before the third sentence held in PL 54 and Feltoe. The
+    rubric and attribution on lines 1–2 belong to the complete Breviary lesson.
+  composition_date_unestablished: Neither the numbered heading in PL 54 nor Feltoe’s NPNF heading gives a
+    preaching year for the eighth sermon on the December fast.
+- passage_id: passage.ambrose.expositio-evangelii-secundum-lucam.latin-migne-corpus-corporum-web-2026-07-25.x.179-complete
+  work_id: work.ambrose.expositio-evangelii-secundum-lucam
+  work_alias:
+    author: Ambrose of Milan
+    work: Expositio Evangelii secundum Lucam
+  numbering: vulgate
+  extent:
+    token: Luke
+    first_chapter: 24
+    first_verse: 37
+    last_chapter: 24
+    last_verse: 37
+  additional_extents:
+  - token: Luke
+    first_chapter: 24
+    first_verse: 45
+    last_chapter: 24
+    last_verse: 45
+  - token: John
+    first_chapter: 20
+    first_verse: 8
+    last_chapter: 20
+    last_verse: 8
+  composition_date_unestablished: The registered work and Latin witness identify Book X without establishing
+    its composition year.
+  basis: In X.179 Ambrose asks why Luke says the disciples were troubled, then quotes the opening of their
+    understanding. He explicitly reconciles Luke’s sequence with the other disciple believing at the empty
+    tomb, even with Migne’s parenthetical cross-reference removed. Luke 24:12 is outside this unit.
+- passage_id: passage.cyril-of-alexandria.commentary-on-john.english-pusey-randell-lfc-1874-1885.book-12-john-20-1-9-complete
+  work_id: work.cyril-of-alexandria.commentary-on-john
+  work_alias:
+    author: Cyril of Alexandria
+    work: Commentarius in Ioannem
+  numbering: vulgate
+  extent:
+    token: John
+    first_chapter: 20
+    first_verse: 1
+    last_chapter: 20
+    last_verse: 9
+  additional_extents:
+  - token: Matt
+    first_chapter: 28
+    first_verse: 1
+    last_chapter: 28
+    last_verse: 1
+  passage_translators:
+  - Thomas Randell
+  composition_date_unestablished: Neither the registered work nor the retained Book XII textual witness
+    dates composition of this commentary. The date of the English volume is 1885.
+  basis: The first paragraph explains Mary’s visit, the disciples’ testimony and their belief on seeing
+    the linen cloths. In the second, Cyril compares John’s time of day with Matthew 28:1. The title and
+    notes for the registered Oxford edition identify Thomas Randell as the translator of Book XII.
+- passage_id: passage.alcuin-of-york.interrogationes-et-responsiones-in-genesim.latin-migne-pl-100.19
+  work_id: work.alcuin-of-york.interrogationes-et-responsiones-in-genesim
+  work_alias:
+    author: Alcuin of York
+    work: Interrogationes et responsiones in Genesim
+  numbering: vulgate
+  extent:
+    token: Ecclus
+    first_chapter: 18
+    first_verse: 1
+    last_chapter: 18
+    last_verse: 1
+  basis: Alcuin explains the quoted words creavit omnia simul as creation in unformed matter. His reference
+    to the six days summarizes the creation narrative. The question supplies no narrower Genesis lemma for
+    the acts of distinction or the renewal of creatures from seed.
+- passage_id: passage.alcuin-of-york.interrogationes-et-responsiones-in-genesim.latin-migne-pl-100.88
+  work_id: work.alcuin-of-york.interrogationes-et-responsiones-in-genesim
+  work_alias:
+    author: Alcuin of York
+    work: Interrogationes et responsiones in Genesim
+  numbering: vulgate
+  extent:
+    token: Gen
+    first_chapter: 4
+    first_verse: 11
+    last_chapter: 4
+    last_verse: 11
+  additional_extents:
+  - token: Gen
+    first_chapter: 3
+    first_verse: 17
+    last_chapter: 3
+    last_verse: 17
+  basis: The question compares the curse pronounced on Cain himself with the curse on the ground for Adam.
+    The distinction between the two sentences is the subject of the answer.
+- passage_id: passage.alcuin-of-york.interrogationes-et-responsiones-in-genesim.latin-migne-pl-100.127
+  work_id: work.alcuin-of-york.interrogationes-et-responsiones-in-genesim
+  work_alias:
+    author: Alcuin of York
+    work: Interrogationes et responsiones in Genesim
+  numbering: vulgate
+  extent:
+    token: Gen
+    first_chapter: 7
+    first_verse: 12
+    last_chapter: 7
+    last_verse: 12
+  additional_extents:
+  - token: Gen
+    first_chapter: 8
+    first_verse: 6
+    last_chapter: 8
+    last_verse: 6
+  basis: The forty days of rain and the forty days before Noah opens the window are the two intervals explained.
+    The fasts of Moses, Elijah and Christ illustrate the answer.
+- passage_id: passage.alcuin-of-york.interrogationes-et-responsiones-in-genesim.latin-migne-pl-100.129
+  work_id: work.alcuin-of-york.interrogationes-et-responsiones-in-genesim
+  work_alias:
+    author: Alcuin of York
+    work: Interrogationes et responsiones in Genesim
+  numbering: vulgate
+  extent:
+    token: Gen
+    first_chapter: 1
+    first_verse: 31
+    last_chapter: 1
+    last_verse: 31
+  additional_extents:
+  - token: Gen
+    first_chapter: 7
+    first_verse: 2
+    last_chapter: 7
+    last_verse: 2
+  basis: Alcuin sets the goodness of all that God made beside the divine distinction between clean and unclean
+    animals taken into the ark. His answer distinguishes goodness in itself from a comparison between creatures.
+- passage_id: passage.alcuin-of-york.interrogationes-et-responsiones-in-genesim.latin-migne-pl-100.151
+  work_id: work.alcuin-of-york.interrogationes-et-responsiones-in-genesim
+  work_alias:
+    author: Alcuin of York
+    work: Interrogationes et responsiones in Genesim
+  numbering: vulgate
+  extent:
+    token: Gen
+    first_chapter: 2
+    first_verse: 2
+    last_chapter: 2
+    last_verse: 2
+  additional_extents:
+  - token: Gen
+    first_chapter: 11
+    first_verse: 7
+    last_chapter: 11
+    last_verse: 9
+  basis: The question reconciles God resting from creation with the division of languages at Babel. Psalm
+    2:9 supplies an example of the sound of a word in two languages.
+- passage_id: passage.alcuin-of-york.interrogationes-et-responsiones-in-genesim.latin-migne-pl-100.177
+  work_id: work.alcuin-of-york.interrogationes-et-responsiones-in-genesim
+  work_alias:
+    author: Alcuin of York
+    work: Interrogationes et responsiones in Genesim
+  numbering: vulgate
+  extent:
+    token: Gen
+    first_chapter: 16
+    first_verse: 11
+    last_chapter: 16
+    last_verse: 11
+  additional_extents:
+  - token: Gen
+    first_chapter: 17
+    first_verse: 19
+    last_chapter: 17
+    last_verse: 19
+  - token: 1Par
+    first_chapter: 22
+    first_verse: 9
+    last_chapter: 22
+    last_verse: 9
+  - token: 3Kings
+    first_chapter: 13
+    first_verse: 2
+    last_chapter: 13
+    last_verse: 2
+  basis: Asked who was named before birth, Alcuin lists Ishmael, Isaac, Solomon and Josiah. Each address is
+    the announcement, including the name Pacificus for Solomon in Clementine 1 Paralipomenon.
+- passage_id: passage.alcuin-of-york.interrogationes-et-responsiones-in-genesim.latin-migne-pl-100.182
+  work_id: work.alcuin-of-york.interrogationes-et-responsiones-in-genesim
+  work_alias:
+    author: Alcuin of York
+    work: Interrogationes et responsiones in Genesim
+  numbering: vulgate
+  extent:
+    token: Gen
+    first_chapter: 18
+    first_verse: 1
+    last_chapter: 18
+    last_verse: 9
+  additional_extents:
+  - token: Gen
+    first_chapter: 19
+    first_verse: 1
+    last_chapter: 19
+    last_verse: 3
+  basis: Alcuin compares Abraham feeding the three visitors with Lot feeding the two angels. In the Clementine
+    account the first meal reaches cumque comedissent at 18:9. The destruction of the other houses illustrates
+    his lesson about hospitality.
+- passage_id: passage.alcuin-of-york.interrogationes-et-responsiones-in-genesim.latin-migne-pl-100.191
+  work_id: work.alcuin-of-york.interrogationes-et-responsiones-in-genesim
+  work_alias:
+    author: Alcuin of York
+    work: Interrogationes et responsiones in Genesim
+  numbering: vulgate
+  extent:
+    token: Gen
+    first_chapter: 7
+    first_verse: 21
+    last_chapter: 7
+    last_verse: 23
+  additional_extents:
+  - token: Gen
+    first_chapter: 19
+    first_verse: 24
+    last_chapter: 19
+    last_verse: 25
+  basis: Alcuin compares the flood deaths in the days of Noah with the destruction of Sodom by fire. The explanation
+    he gives for the choice of water or fire is his own interpretation.
+- passage_id: passage.alcuin-of-york.interrogationes-et-responsiones-in-genesim.latin-migne-pl-100.263
+  work_id: work.alcuin-of-york.interrogationes-et-responsiones-in-genesim
+  work_alias:
+    author: Alcuin of York
+    work: Interrogationes et responsiones in Genesim
+  numbering: vulgate
+  extent:
+    token: Gen
+    first_chapter: 40
+    first_verse: 20
+    last_chapter: 40
+    last_verse: 20
+  additional_extents:
+  - token: Mark
+    first_chapter: 6
+    first_verse: 21
+    last_chapter: 6
+    last_verse: 21
+  basis: Pharaoh and Herod each celebrate a birthday with a royal feast. Genesis names the banquet for Pharaoh’s
+    servants and Mark names the supper for Herod’s officials. Alcuin identifies the event without naming a
+    Gospel witness.
+- passage_id: passage.alcuin-of-york.interrogationes-et-responsiones-in-genesim.latin-migne-pl-100.272
+  work_id: work.alcuin-of-york.interrogationes-et-responsiones-in-genesim
+  work_alias:
+    author: Alcuin of York
+    work: Interrogationes et responsiones in Genesim
+  numbering: vulgate
+  extent:
+    token: Gen
+    first_chapter: 46
+    first_verse: 27
+    last_chapter: 46
+    last_verse: 27
+  additional_extents:
+  - token: Acts
+    first_chapter: 7
+    first_verse: 14
+    last_chapter: 7
+    last_verse: 14
+  basis: The question contrasts the seventy of Jacob’s house in Genesis with the seventy-five in Stephen’s
+    speech, explicitly citing Acts 7:14. Alcuin explains the different counts by the authority of the Septuagint
+    among Luke’s readers.
+- passage_id: passage.augustine.de-civitate-dei.dods-1871.17.9
+  work_id: work.augustine.de-civitate-dei
+  work_alias:
+    author: Augustine of Hippo
+    work: De civitate Dei
+  passage_translators: [George Wilson]
+  numbering: vulgate
+  extent:
+    token: Ps
+    first_chapter: 88
+    first_verse: 4
+    last_chapter: 88
+    last_verse: 5
+  additional_extents:
+  - token: Ps
+    first_chapter: 88
+    first_verse: 20
+    last_chapter: 88
+    last_verse: 38
+  - token: 2Kings
+    first_chapter: 7
+    first_verse: 14
+    last_chapter: 7
+    last_verse: 15
+  text_date: 413
+  text_date_basis: The retained Dods 1871 volume I introduction, artifact artifact.augustine.de-civitate-dei.dods-1871.pg45304-body-lf
+    lines 239-243, dates composition of the work from 413 to 426. This ordering key uses the first year of
+    that stated range, as composed_year does for work records; it does not establish the exact year of Book
+    XVII. The work record has no composed field and its existing reviewed consumer bindings are preserved.
+  basis: Augustine interprets the oath concerning David’s seed, then the psalm’s promises and its correction
+    of the children, comparing the correction of the son in Nathan’s prophecy. The English witness numbers
+    this Psalm 89. The quotation from Acts about Saul serves his argument about the body of Christ.
 - passage_id: passage.severian-of-gabala.in-cosmogoniam-homiliae.2010-pearse-bareille-sermon-1.homilia-1
   work_id: work.severian-of-gabala.in-cosmogoniam-homiliae
   work_alias:
@@ -770,6 +1198,7 @@ fragments:
   work_alias:
     author: Augustine of Hippo
     work: De civitate Dei
+  passage_translators: [Marcus Dods]
   numbering: vulgate
   extent:
     token: Apoc
@@ -792,6 +1221,7 @@ fragments:
   work_alias:
     author: Augustine of Hippo
     work: De civitate Dei
+  passage_translators: [Marcus Dods]
   numbering: vulgate
   extent:
     token: Matt
@@ -3594,6 +4024,7 @@ fragments:
     first year of that stated range, as composed_year does for work records;
     it does not establish the exact year of Book XVII. The work record has no
     composed field and its existing reviewed consumer bindings are preserved.'
+  passage_translators: [George Wilson]
   numbering: vulgate
   extent:
     token: 2Kings
@@ -3898,6 +4329,7 @@ fragments:
     first year of that stated range, as composed_year does for work records;
     it does not establish the exact year of Book XI. The work record has no
     composed field and its existing reviewed consumer bindings are preserved.'
+  passage_translators: [Marcus Dods]
   numbering: vulgate
   extent:
     token: Gen
@@ -3922,6 +4354,7 @@ fragments:
     first year of that stated range, as composed_year does for work records;
     it does not establish the exact year of Book XI. The work record has no
     composed field and its existing reviewed consumer bindings are preserved.'
+  passage_translators: [Marcus Dods]
   numbering: vulgate
   extent:
     token: Gen
@@ -3945,6 +4378,7 @@ fragments:
     first year of that stated range, as composed_year does for work records;
     it does not establish the exact year of Book XI. The work record has no
     composed field and its existing reviewed consumer bindings are preserved.'
+  passage_translators: [Marcus Dods]
   numbering: vulgate
   extent:
     token: Gen
@@ -24349,6 +24783,7 @@ fragments:
     of that stated range, as the accepted existing City of God rows do; it does not establish the exact
     year of Book XVII or this chapter. The work record has no composed field, and no existing source fingerprint
     or reviewed binding is changed.
+  passage_translators: [George Wilson]
   numbering: vulgate
   extent:
     token: Ps
@@ -24373,6 +24808,7 @@ fragments:
     of that stated range, as the accepted existing City of God rows do; it does not establish the exact
     year of Book XVII or this chapter. The work record has no composed field, and no existing source fingerprint
     or reviewed binding is changed.
+  passage_translators: [George Wilson]
   numbering: vulgate
   extent:
     token: Ps
@@ -24396,6 +24832,7 @@ fragments:
     of that stated range, as the accepted existing City of God rows do; it does not establish the exact
     year of Book XVII or this chapter. The work record has no composed field, and no existing source fingerprint
     or reviewed binding is changed.
+  passage_translators: [George Wilson]
   numbering: vulgate
   extent:
     token: 2Kings
@@ -24790,6 +25227,7 @@ fragments:
     of that stated range, as the accepted existing City of God rows do; it does not establish the exact
     year of this book, chapter or paragraph. The work record has no composed field, and no existing source
     fingerprint or reviewed binding is changed.
+  passage_translators: [Marcus Dods]
   numbering: vulgate
   extent:
     token: Mal
@@ -24813,6 +25251,7 @@ fragments:
     of that stated range, as the accepted existing City of God rows do; it does not establish the exact
     year of this book, chapter or paragraph. The work record has no composed field, and no existing source
     fingerprint or reviewed binding is changed.
+  passage_translators: [Marcus Dods]
   numbering: vulgate
   extent:
     token: Mal
@@ -24837,6 +25276,7 @@ fragments:
     of that stated range, as the accepted existing City of God rows do; it does not establish the exact
     year of this book, chapter or paragraph. The work record has no composed field, and no existing source
     fingerprint or reviewed binding is changed.
+  passage_translators: [George Wilson]
   numbering: vulgate
   extent:
     token: 1Kings
@@ -24859,6 +25299,7 @@ fragments:
     of that stated range, as the accepted existing City of God rows do; it does not establish the exact
     year of this book, chapter or paragraph. The work record has no composed field, and no existing source
     fingerprint or reviewed binding is changed.
+  passage_translators: [Marcus Dods]
   numbering: vulgate
   extent:
     token: Mal
@@ -24882,6 +25323,7 @@ fragments:
     of that stated range, as the accepted existing City of God rows do; it does not establish the exact
     year of this book, chapter or paragraph. The work record has no composed field, and no existing source
     fingerprint or reviewed binding is changed.
+  passage_translators: [George Wilson]
   numbering: vulgate
   extent:
     token: Ps
@@ -24905,6 +25347,7 @@ fragments:
     of that stated range, as the accepted existing City of God rows do; it does not establish the exact
     year of this book, chapter or paragraph. The work record has no composed field, and no existing source
     fingerprint or reviewed binding is changed.
+  passage_translators: [George Wilson]
   numbering: vulgate
   extent:
     token: Dan
@@ -24928,6 +25371,7 @@ fragments:
     of that stated range, as the accepted existing City of God rows do; it does not establish the exact
     year of this book, chapter or paragraph. The work record has no composed field, and no existing source
     fingerprint or reviewed binding is changed.
+  passage_translators: [Marcus Dods]
   numbering: vulgate
   extent:
     token: Is
@@ -24951,6 +25395,7 @@ fragments:
     of that stated range, as the accepted existing City of God rows do; it does not establish the exact
     year of this book, chapter or paragraph. The work record has no composed field, and no existing source
     fingerprint or reviewed binding is changed.
+  passage_translators: [George Wilson]
   numbering: vulgate
   extent:
     token: Ps
@@ -24974,6 +25419,7 @@ fragments:
     of that stated range, as the accepted existing City of God rows do; it does not establish the exact
     year of this book, chapter or paragraph. The work record has no composed field, and no existing source
     fingerprint or reviewed binding is changed.
+  passage_translators: [George Wilson]
   numbering: vulgate
   extent:
     token: Agg
@@ -24997,6 +25443,7 @@ fragments:
     of that stated range, as the accepted existing City of God rows do; it does not establish the exact
     year of this book, chapter or paragraph. The work record has no composed field, and no existing source
     fingerprint or reviewed binding is changed.
+  passage_translators: [George Wilson]
   numbering: vulgate
   extent:
     token: 1Kings
@@ -25020,6 +25467,7 @@ fragments:
     of that stated range, as the accepted existing City of God rows do; it does not establish the exact
     year of this book, chapter or paragraph. The work record has no composed field, and no existing source
     fingerprint or reviewed binding is changed.
+  passage_translators: [George Wilson]
   numbering: vulgate
   extent:
     token: Joel
@@ -25043,6 +25491,7 @@ fragments:
     of that stated range, as the accepted existing City of God rows do; it does not establish the exact
     year of this book, chapter or paragraph. The work record has no composed field, and no existing source
     fingerprint or reviewed binding is changed.
+  passage_translators: [George Wilson]
   numbering: vulgate
   extent:
     token: Hab
@@ -25067,6 +25516,7 @@ fragments:
     of that stated range, as the accepted existing City of God rows do; it does not establish the exact
     year of this book, chapter or paragraph. The work record has no composed field, and no existing source
     fingerprint or reviewed binding is changed.
+  passage_translators: [George Wilson]
   numbering: vulgate
   extent:
     token: Hab
@@ -35485,6 +35935,7 @@ fragments:
   work_alias:
     author: Augustine of Hippo
     work: De civitate Dei
+  passage_translators: [Marcus Dods]
   numbering: vulgate
   extent:
     token: 2Pet
@@ -35995,6 +36446,547 @@ fragments:
   composition_date_unestablished: The work description places the collection around 590–592; the inscription
     names the Fourth Sunday of Advent and the basilica but gives no year for this particular sermon. No individual
     year is established in these exact witnesses.
+- passage_id: passage.alcuin-of-york.interrogationes-et-responsiones-in-genesim.latin-migne-pl-100.280
+  work_id: work.alcuin-of-york.interrogationes-et-responsiones-in-genesim
+  work_alias:
+    author: Alcuin of York
+    work: Interrogationes et responsiones in Genesim
+  numbering: vulgate
+  extent: {token: Gen, first_chapter: 48, first_verse: 22, last_chapter: 48, last_verse: 22}
+  basis: >-
+    At line 284 Alcuin asks which portion Jacob gave Joseph above his brothers, taking it from the
+    Amorites with his sword and bow. The question names verse 22 and quotes the wording of Clementine
+    Genesis 48:22. The whole answer concerns Shechem. Line 285 opens a separately headed question on
+    the patriarchal blessings. The retained electronic Latin was inspected.
+- passage_id: passage.augustine.de-civitate-dei.dods-1871.21.9
+  work_id: work.augustine.de-civitate-dei
+  work_alias:
+    author: Augustine of Hippo
+    work: De civitate Dei
+  numbering: vulgate
+  extent: {token: Mark, first_chapter: 9, first_verse: 42, last_chapter: 9, last_verse: 47}
+  passage_translators: [Marcus Dods]
+  text_date: 413
+  text_date_basis: >-
+    Volume I, lines 239–243, dates the work from 413 to 426. The ordering year is the beginning of
+    composition, without a separate date for Book XXI.
+  basis: >-
+    At volume II, lines 17323–17392, Augustine quotes and interprets Christ’s three sayings about
+    hand, foot and eye and the refrain about the worm and the fire. In the held Clementine Mark the
+    sayings run from 9:42 to 9:47, with the refrain at 43, 45 and 47. Augustine considers competing
+    readings of the refrain and leaves the reader free to choose how the worm is understood.
+    The title names Marcus Dods as translator; the front matter (II, lines 133–135) assigns seven
+    other books to Wilson and Smith. Book XXI is Dods’s.
+- passage_id: passage.augustine.de-civitate-dei.dods-1871.21.26
+  work_id: work.augustine.de-civitate-dei
+  work_alias:
+    author: Augustine of Hippo
+    work: De civitate Dei
+  numbering: vulgate
+  extent: {token: 1Cor, first_chapter: 3, first_verse: 11, last_chapter: 3, last_verse: 15}
+  passage_translators: [Marcus Dods]
+  text_date: 413
+  text_date_basis: >-
+    Volume I, lines 239–243, dates the work from 413 to 426. The ordering year is the beginning of
+    composition, without a separate date for Book XXI.
+  basis: >-
+    At volume II, lines 18321–18474, Augustine follows the argument of 1 Corinthians 3:11–15 from
+    Christ the foundation, through the materials built upon it and tried by fire, to reward or loss
+    with the builder saved. He distinguishes Paul’s fire from that of Matthew 25. Lines 18430–18440
+    retain both conditions and his qualified conclusion concerning the interval after death. The title
+    names Marcus Dods as translator; the front matter (II, lines 133–135) assigns seven other books
+    to Wilson and Smith. Book XXI is Dods’s.
+- passage_id: passage.augustine.sermo-185.1845-migne-pl38.185.1
+  work_id: work.augustine.sermo-185
+  no_harvest_alias: >-
+    Augustine’s catalogue has no group for Sermon 185, In Natali Domini II, also known as
+    De diversis 62. The held sermon is distinct from both Sermon 343 and the Expositions on the Psalms.
+  numbering: vulgate
+  extent: {token: Ps, first_chapter: 84, first_verse: 12, last_chapter: 84, last_verse: 12}
+  composition_date_unestablished: >-
+    The Maurist heading in PL 38, col. 997, identifies Christmas as the occasion.
+    The held witness gives no year for this sermon.
+  basis: >-
+    The Maurist editors print this sermon under Augustine. Their note (b), PL 38, col. 997, records
+    that the Navarre codex names Maximus, while the other manuscripts name Augustine; the editors
+    recognize Augustine’s style and thought. Section 1 quotes both clauses of Clementine Psalm 84:12.
+    Its four repetitions of “Veritas ... de terra orta est” explain the Incarnation through the Son
+    in his mother’s arms, at her breast and laid in a manger. The exhortation from Ephesians 5:14
+    is a supporting quotation. The text follows the verified Latin passage in cols. 997–998.
+- passage_id: passage.gregory-the-great.homiliae-in-evangelia.1908-bute-winter.advent-3-lesson-7
+  work_id: work.gregory-the-great.homiliae-in-evangelia
+  work_alias:
+    author: Gregory the Great
+    work: Homiliae in Evangelia
+  numbering: vulgate
+  extent:
+    token: John
+    first_chapter: 1
+    first_verse: 20
+    last_chapter: 1
+    last_verse: 20
+  composition_date_unestablished: >-
+    The homilies belong to the collection preached about 590–592. The Latin heading places Homily VII
+    at St Peter’s on the Fourth Sunday of Advent. Neither the heading nor Bute’s identification gives
+    the year of this sermon.
+  basis: >-
+    Bute, Winter (1908), p. 241, Advent III Mattins lesson VII. The four sentences on lines 6–9
+    of the checked transcription were verified against the page image on 2026-11-30. They translate
+    the opening of Homily VII §1 (gregory-whole.txt, line 80), from John’s humility in confessing
+    that he is not the Christ to his share in Christ’s greatness. The English stops before Gregory
+    turns to Elijah. The Gospel heading points to John 1:19, and John makes the confession at 1:20.
+    The office headings, Gospel incipit, responsory and subsequent lessons lie outside this fragment.
+- passage_id: passage.gregory-the-great.homiliae-in-evangelia.1908-bute-winter.advent-4-lesson-7
+  work_id: work.gregory-the-great.homiliae-in-evangelia
+  work_alias:
+    author: Gregory the Great
+    work: Homiliae in Evangelia
+  numbering: vulgate
+  extent:
+    token: Luke
+    first_chapter: 3
+    first_verse: 7
+    last_chapter: 3
+    last_verse: 7
+  composition_date_unestablished: The homily belongs to the collection preached about 590–592. Its heading
+    records the occasion, without establishing the year.
+  basis: Bute, Winter (1908), p. 259. The fourth Sunday’s seventh lesson translates the close of Homily XX
+    §7 on the brood of vipers and the coming wrath (electronic Latin, gregory-whole.txt, line 239). The lesson
+    ends before the exhortation to bear fruit, and its opening Gospel incipit is separate.
+- passage_id: passage.gregory-the-great.homiliae-in-evangelia.1908-bute-winter.ember-saturday-lesson-1
+  work_id: work.gregory-the-great.homiliae-in-evangelia
+  work_alias:
+    author: Gregory the Great
+    work: Homiliae in Evangelia
+  numbering: vulgate
+  extent:
+    token: Luke
+    first_chapter: 3
+    first_verse: 1
+    last_chapter: 3
+    last_verse: 1
+  composition_date_unestablished: The homily belongs to the collection preached about 590–592. Its heading
+    records the occasion, without establishing the year.
+  basis: Bute, Winter (1908), p. 254. The first Ember Saturday lesson translates an abridged opening of Homily
+    XX §1 (electronic Latin, gregory-whole.txt, line 233). Gregory explains why Luke names one Roman ruler
+    and four local rulers to date John’s ministry. The lesson ends before the homily turns to the high priests
+    of verse 2.
+- passage_id: passage.ambrose.expositio-evangelii-secundum-lucam.1908-bute-winter.ember-wednesday-lesson-1
+  work_id: work.ambrose.expositio-evangelii-secundum-lucam
+  work_alias:
+    author: Ambrose of Milan
+    work: Expositio Evangelii secundum Lucam
+  numbering: vulgate
+  extent:
+    token: Luke
+    first_chapter: 1
+    first_verse: 27
+    last_chapter: 1
+    last_verse: 27
+  composition_date_unestablished: The heading identifies book II of the exposition. No composition year is
+    established in the held work or in this lesson.
+  basis: Bute, Winter (1908), p. 249. The first Ember Wednesday lesson asks why Mary was already betrothed
+    when she conceived. It renders the opening of Ambrose II.1, Schenkl’s CSEL 32/4, pp. 40–41 (https://cts.perseids.org/read/latinLit/stoa0022/stoa051/opp-lat1/2.1-2.20).
+    The angel’s sending in verse 26 supplies the occasion; the betrothal is in verse 27.
+- passage_id: passage.jerome.commentarii-in-isaiam.1908-bute-winter.advent-2-lesson-5
+  work_id: work.jerome.commentarii-in-isaiam
+  work_alias:
+    author: Jerome
+    work: Commentariorum in Isaiam libri XVIII
+  numbering: vulgate
+  extent:
+    token: Is
+    first_chapter: 11
+    first_verse: 1
+    last_chapter: 11
+    last_verse: 1
+  composition_date_unestablished: The attribution names book IV. The edition and the held work identify no
+    year for the composition of this section.
+  basis: Bute, Winter (1908), p. 228. The second Sunday’s fifth lesson identifies the rod with Mary and its
+    flower with Christ. In book IV on Isaiah 11, the Latin makes the same identification and cites Isaiah 7:14
+    and Canticle 2:1 in support (https://monumenta.ch/latein/text.php?tabelle=Hieronymus&rumpfid=Hieronymus,%20Commentarii,%20in%20Isaiam,%2004,%20%20%2011).
+    Isaiah 11:1 supplies both figures; the following lesson takes up the Spirit resting on the flower.
+- passage_id: passage.irenaeus.adversus-haereses.roberts-rambaut-coxe-anf1-1887.4.13.1.checked
+  work_id: work.irenaeus.adversus-haereses
+  no_harvest_alias: The commentary-title harvest has no identified group for Against Heresies. The held ANF
+    constituent identifies the author and work.
+  numbering: vulgate
+  extent:
+    token: Matt
+    first_chapter: 5
+    first_verse: 27
+    last_chapter: 5
+    last_verse: 28
+  additional_extents:
+  - token: Matt
+    first_chapter: 5
+    first_verse: 20
+    last_chapter: 5
+    last_verse: 22
+  - token: Matt
+    first_chapter: 5
+    first_verse: 33
+    last_chapter: 5
+    last_verse: 34
+  - token: Matt
+    first_chapter: 5
+    first_verse: 37
+    last_chapter: 5
+    last_verse: 37
+  text_date: 182
+  text_date_basis: The ANF I introduction (retained OCR lines 37204–37206) dates the work to 182–188 during
+    the episcopate of Eleutherus. The ordering year is the beginning of the editors’ range. The individual section
+    is undated.
+  basis: The Ante-Nicene Fathers I (Buffalo, 1887), p. 477. Irenaeus compares the prohibitions on adultery,
+    murder and false swearing with their extension to desire, anger and truthful speech. He expressly asks what
+    it means for righteousness to exceed that of the scribes and Pharisees. Verses 35–36 do not appear in his
+    abbreviated oath citation. The edition credits Roberts and Rambaut. Its note on p. 310 identifies Rambaut’s
+    groundwork for part of book IV without assigning a final hand to this section.
+- passage_id: passage.irenaeus.adversus-haereses.roberts-rambaut-coxe-anf1-1887.4.13.3.checked
+  work_id: work.irenaeus.adversus-haereses
+  no_harvest_alias: The commentary-title harvest has no identified group for Against Heresies. The held ANF
+    constituent identifies the author and work.
+  numbering: vulgate
+  extent:
+    token: Luke
+    first_chapter: 6
+    first_verse: 29
+    last_chapter: 6
+    last_verse: 31
+  additional_extents:
+  - token: Matt
+    first_chapter: 5
+    first_verse: 41
+    last_chapter: 5
+    last_verse: 41
+  - token: Matt
+    first_chapter: 5
+    first_verse: 45
+    last_chapter: 5
+    last_verse: 45
+  text_date: 182
+  text_date_basis: The ANF I introduction (retained OCR lines 37204–37206) dates the work to 182–188 during
+    the episcopate of Eleutherus. The ordering year is the beginning of the editors’ range. The individual section
+    is undated.
+  basis: The Ante-Nicene Fathers I (Buffalo, 1887), pp. 477–478. He explains the gift of the cloak and the relinquishing
+    of one’s goods as voluntary generosity. He interprets the second mile as an act of freedom and the Father’s
+    sun and rain as the pattern for kindness to enemies. The edition credits Roberts and Rambaut. Its note on
+    p. 310 identifies Rambaut’s groundwork for part of book IV without assigning a final hand to this section.
+- passage_id: passage.irenaeus.adversus-haereses.roberts-rambaut-coxe-anf1-1887.4.13.4.checked
+  work_id: work.irenaeus.adversus-haereses
+  no_harvest_alias: The commentary-title harvest has no identified group for Against Heresies. The held ANF
+    constituent identifies the author and work.
+  numbering: vulgate
+  extent:
+    token: John
+    first_chapter: 15
+    first_verse: 15
+    last_chapter: 15
+    last_verse: 15
+  text_date: 182
+  text_date_basis: The ANF I introduction (retained OCR lines 37204–37206) dates the work to 182–188 during
+    the episcopate of Eleutherus. The ordering year is the beginning of the editors’ range. The individual section
+    is undated.
+  basis: The Ante-Nicene Fathers I (Buffalo, 1887), p. 478. He takes the saying about servants and friends clause
+    by clause, relating Christ’s words to bondage, knowledge and freedom. He illustrates friendship with Abraham.
+    The edition credits Roberts and Rambaut. Its note on p. 310 identifies Rambaut’s groundwork for part of
+    book IV without assigning a final hand to this section.
+- passage_id: passage.irenaeus.adversus-haereses.roberts-rambaut-coxe-anf1-1887.4.14.1.checked
+  work_id: work.irenaeus.adversus-haereses
+  no_harvest_alias: The commentary-title harvest has no identified group for Against Heresies. The held ANF
+    constituent identifies the author and work.
+  numbering: vulgate
+  extent:
+    token: John
+    first_chapter: 17
+    first_verse: 5
+    last_chapter: 17
+    last_verse: 5
+  additional_extents:
+  - token: John
+    first_chapter: 15
+    first_verse: 16
+    last_chapter: 15
+    last_verse: 16
+  - token: John
+    first_chapter: 17
+    first_verse: 24
+    last_chapter: 17
+    last_verse: 24
+  - token: Matt
+    first_chapter: 24
+    first_verse: 28
+    last_chapter: 24
+    last_verse: 28
+  text_date: 182
+  text_date_basis: The ANF I introduction (retained OCR lines 37204–37206) dates the work to 182–188 during
+    the episcopate of Eleutherus. The ordering year is the beginning of the editors’ range. The individual section
+    is undated.
+  basis: The Ante-Nicene Fathers I (Buffalo, 1887), pp. 478–479. He reads the Son’s prior glory in the prayer
+    before the world existed, explains who benefits when Christ chooses the disciples, and interprets the will
+    that they behold his glory as a gift to them. He interprets the gathering of the eagles as participation
+    in that glory. The edition credits Roberts and Rambaut. Its note on p. 310 identifies Rambaut’s groundwork
+    for part of book IV without assigning a final hand to this section.
+- passage_id: passage.irenaeus.adversus-haereses.roberts-rambaut-coxe-anf1-1887.4.14.2.checked
+  work_id: work.irenaeus.adversus-haereses
+  no_harvest_alias: The commentary-title harvest has no identified group for Against Heresies. The held ANF
+    constituent identifies the author and work.
+  numbering: vulgate
+  extent:
+    token: Apoc
+    first_chapter: 1
+    first_verse: 15
+    last_chapter: 1
+    last_verse: 15
+  text_date: 182
+  text_date_basis: The ANF I introduction (retained OCR lines 37204–37206) dates the work to 182–188 during
+    the episcopate of Eleutherus. The ordering year is the beginning of the editors’ range. The individual section
+    is undated.
+  basis: The Ante-Nicene Fathers I (Buffalo, 1887), p. 479. The words about the voice of many waters introduce
+    his identification of the waters with the Spirit and the diversity of divine gifts and instruction. The
+    robe and fatted calf illustrate that history. The edition credits Roberts and Rambaut. Its note on p. 310
+    identifies Rambaut’s groundwork for part of book IV without assigning a final hand to this section.
+- passage_id: passage.irenaeus.adversus-haereses.roberts-rambaut-coxe-anf1-1887.4.14.3.checked
+  work_id: work.irenaeus.adversus-haereses
+  no_harvest_alias: The commentary-title harvest has no identified group for Against Heresies. The held ANF
+    constituent identifies the author and work.
+  numbering: vulgate
+  extent:
+    token: Ex
+    first_chapter: 25
+    first_verse: 40
+    last_chapter: 25
+    last_verse: 40
+  additional_extents:
+  - token: 1Cor
+    first_chapter: 10
+    first_verse: 11
+    last_chapter: 10
+    last_verse: 11
+  text_date: 182
+  text_date_basis: The ANF I introduction (retained OCR lines 37204–37206) dates the work to 182–188 during
+    the episcopate of Eleutherus. The ordering year is the beginning of the editors’ range. The individual section
+    is undated.
+  basis: The Ante-Nicene Fathers I (Buffalo, 1887), p. 479. He explains the mountain pattern as instruction
+    through earthly figures in heavenly realities and reads Paul’s account of figures as instruction in reverence
+    and service. Paul’s rock identification exemplifies the method. The edition credits Roberts and Rambaut.
+    Its note on p. 310 identifies Rambaut’s groundwork for part of book IV without assigning a final hand to
+    this section.
+- passage_id: passage.irenaeus.adversus-haereses.roberts-rambaut-coxe-anf1-1887.4.17.1.checked
+  work_id: work.irenaeus.adversus-haereses
+  no_harvest_alias: The commentary-title harvest has no identified group for Against Heresies. The held ANF
+    constituent identifies the author and work.
+  numbering: vulgate
+  extent:
+    token: 1Kings
+    first_chapter: 15
+    first_verse: 22
+    last_chapter: 15
+    last_verse: 22
+  additional_extents:
+  - token: Ps
+    first_chapter: 39
+    first_verse: 7
+    last_chapter: 39
+    last_verse: 7
+  - token: Ps
+    first_chapter: 50
+    first_verse: 18
+    last_chapter: 50
+    last_verse: 19
+  - token: Ps
+    first_chapter: 49
+    first_verse: 9
+    last_chapter: 49
+    last_verse: 15
+  - token: Is
+    first_chapter: 1
+    first_verse: 11
+    last_chapter: 1
+    last_verse: 11
+  - token: Is
+    first_chapter: 1
+    first_verse: 13
+    last_chapter: 1
+    last_verse: 14
+  - token: Is
+    first_chapter: 1
+    first_verse: 16
+    last_chapter: 1
+    last_verse: 18
+  text_date: 182
+  text_date_basis: The ANF I introduction (retained OCR lines 37204–37206) dates the work to 182–188 during
+    the episcopate of Eleutherus. The ordering year is the beginning of the editors’ range. The individual section
+    is undated.
+  basis: The Ante-Nicene Fathers I (Buffalo, 1887), pp. 482–483. Samuel’s preference for obedience, David’s
+    obedience and contrition, the ownership of the animals and the command to offer praise all explain why sacrifice
+    meets a human need. Irenaeus contrasts Isaiah’s rejected offerings and festivals with cleansing, justice
+    and the appeal to reason. The three psalms use Clementine numbering. The edition credits Roberts and Rambaut.
+    Its note on p. 310 identifies Rambaut’s groundwork for part of book IV without assigning a final hand to
+    this section.
+- passage_id: passage.irenaeus.adversus-haereses.roberts-rambaut-coxe-anf1-1887.4.18.1.checked
+  work_id: work.irenaeus.adversus-haereses
+  no_harvest_alias: The commentary-title harvest has no identified group for Against Heresies. The held ANF
+    constituent identifies the author and work.
+  numbering: vulgate
+  extent:
+    token: Matt
+    first_chapter: 5
+    first_verse: 23
+    last_chapter: 5
+    last_verse: 24
+  additional_extents:
+  - token: Deut
+    first_chapter: 16
+    first_verse: 16
+    last_chapter: 16
+    last_verse: 16
+  text_date: 182
+  text_date_basis: The ANF I introduction (retained OCR lines 37204–37206) dates the work to 182–188 during
+    the episcopate of Eleutherus. The ordering year is the beginning of the editors’ range. The individual section
+    is undated.
+  basis: The Ante-Nicene Fathers I (Buffalo, 1887), p. 484. He explains reconciliation before offering as the
+    innocence required of the offerer and the injunction against appearing empty-handed as an expression of
+    gratitude. The edition credits Roberts and Rambaut. Its note on p. 310 identifies Rambaut’s groundwork for
+    part of book IV without assigning a final hand to this section.
+- passage_id: passage.irenaeus.adversus-haereses.roberts-rambaut-coxe-anf1-1887.4.18.3.checked
+  work_id: work.irenaeus.adversus-haereses
+  no_harvest_alias: The commentary-title harvest has no identified group for Against Heresies. The held ANF
+    constituent identifies the author and work.
+  numbering: vulgate
+  extent:
+    token: Gen
+    first_chapter: 4
+    first_verse: 3
+    last_chapter: 4
+    last_verse: 5
+  additional_extents:
+  - token: Gen
+    first_chapter: 4
+    first_verse: 7
+    last_chapter: 4
+    last_verse: 8
+  - token: Matt
+    first_chapter: 23
+    first_verse: 26
+    last_chapter: 23
+    last_verse: 28
+  - token: John
+    first_chapter: 19
+    first_verse: 11
+    last_chapter: 19
+    last_verse: 11
+  text_date: 182
+  text_date_basis: The ANF I introduction (retained OCR lines 37204–37206) dates the work to 182–188 during
+    the episcopate of Eleutherus. The ordering year is the beginning of the editors’ range. The individual section
+    is undated.
+  basis: The Ante-Nicene Fathers I (Buffalo, 1887), p. 485. Abel and Cain illustrate why the disposition of
+    the offerer matters. Irenaeus explicitly reads the Septuagint’s injunction to Cain to be at rest as relinquishing
+    intended violence. The Clementine text at Genesis 4:7 has different wording. He reads the outwardly clean
+    tombs and cup against hidden violence, then compares Cain’s power with that allowed to Pilate. The edition
+    credits Roberts and Rambaut. Its note on p. 310 identifies Rambaut’s groundwork for part of book IV without
+    assigning a final hand to this section.
+- passage_id: passage.irenaeus.adversus-haereses.roberts-rambaut-coxe-anf1-1887.4.18.6.checked
+  work_id: work.irenaeus.adversus-haereses
+  no_harvest_alias: The commentary-title harvest has no identified group for Against Heresies. The held ANF
+    constituent identifies the author and work.
+  numbering: vulgate
+  extent:
+    token: Prov
+    first_chapter: 19
+    first_verse: 17
+    last_chapter: 19
+    last_verse: 17
+  additional_extents:
+  - token: Matt
+    first_chapter: 25
+    first_verse: 34
+    last_chapter: 25
+    last_verse: 36
+  - token: Apoc
+    first_chapter: 11
+    first_verse: 19
+    last_chapter: 11
+    last_verse: 19
+  - token: Apoc
+    first_chapter: 21
+    first_verse: 3
+    last_chapter: 21
+    last_verse: 3
+  text_date: 182
+  text_date_basis: The ANF I introduction (retained OCR lines 37204–37206) dates the work to 182–188 during
+    the episcopate of Eleutherus. The ordering year is the beginning of the editors’ range. The individual section
+    is undated.
+  basis: The Ante-Nicene Fathers I (Buffalo, 1887), p. 486. He explains how lending to the Lord and serving
+    Christ in the hungry and sick benefit the giver. He places the temple and tabernacle in heaven through John’s
+    two visions. The edition credits Roberts and Rambaut. Its note on p. 310 identifies Rambaut’s groundwork
+    for part of book IV without assigning a final hand to this section.
+- passage_id: passage.irenaeus.adversus-haereses.roberts-rambaut-coxe-anf1-1887.5.27.2.checked
+  work_id: work.irenaeus.adversus-haereses
+  no_harvest_alias: The commentary-title harvest has no identified group for Against Heresies. The held ANF
+    constituent identifies the author and work.
+  numbering: vulgate
+  extent:
+    token: John
+    first_chapter: 3
+    first_verse: 18
+    last_chapter: 3
+    last_verse: 21
+  text_date: 182
+  text_date_basis: The ANF I introduction (retained OCR lines 37204–37206) dates the work to 182–188 during
+    the episcopate of Eleutherus. The ordering year is the beginning of the editors’ range. The individual section
+    is undated.
+  basis: The Ante-Nicene Fathers I (Buffalo, 1887), p. 556. The section continues beyond the old OCR window.
+    Two explicit glosses on belief and condemnation explain separation from God. The ensuing contrast of darkness
+    and light develops the Johannine light passage. The edition credits Roberts and Rambaut. Its note on p.
+    310 does not identify a hand for book V.
+- passage_id: passage.justin-martyr.first-apology.dods-reith-coxe-anf1-1887.61.checked
+  work_id: work.justin-martyr.first-apology
+  no_harvest_alias: The commentary-title harvest has no identified group for The First Apology of Justin. The
+    held ANF constituent identifies the author and work.
+  numbering: vulgate
+  extent:
+    token: John
+    first_chapter: 3
+    first_verse: 3
+    last_chapter: 3
+    last_verse: 5
+  additional_extents:
+  - token: Is
+    first_chapter: 1
+    first_verse: 16
+    last_chapter: 1
+    last_verse: 18
+  - token: Is
+    first_chapter: 1
+    first_verse: 20
+    last_chapter: 1
+    last_verse: 20
+  composition_date_unestablished: Chapter 1 addresses Antoninus Pius. The ANF I editorial discussion at retained
+    OCR lines 16846–16857 places the apology in the second century but does not establish its year.
+  basis: The Ante-Nicene Fathers I (Buffalo, 1887), p. 183. Justin distinguishes baptismal rebirth from returning
+    to a mother’s womb. The sequence of rebirth, the womb objection and water identifies John 3:3–5 despite
+    differences in the wording of the kingdom saying. He reads Isaiah’s washing and forgiveness as repentance,
+    quoting the refusal in verse 20 after omitting verse 19. The edition credits Dods and Reith together (p.
+    160).
+- passage_id: passage.justin-martyr.first-apology.dods-reith-coxe-anf1-1887.66.checked
+  work_id: work.justin-martyr.first-apology
+  no_harvest_alias: The commentary-title harvest has no identified group for The First Apology of Justin. The
+    held ANF constituent identifies the author and work.
+  numbering: vulgate
+  extent:
+    token: Luke
+    first_chapter: 22
+    first_verse: 19
+    last_chapter: 22
+    last_verse: 19
+  composition_date_unestablished: Chapter 1 addresses Antoninus Pius. The ANF I editorial discussion at retained
+    OCR lines 16846–16857 places the apology in the second century but does not establish its year.
+  basis: The Ante-Nicene Fathers I (Buffalo, 1887), p. 185. Justin explains why Christians receive the consecrated
+    food as the flesh and blood of the incarnate Jesus. He grounds this in the Gospel memoirs and joins the
+    bread and body with the command of remembrance. Among the Gospels this combination identifies Luke 22:19,
+    also the printed note 7. He does not name a Gospel for the shared cup words. The edition credits Dods and
+    Reith together (p. 160).
 - passage_id: passage.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.84-10
   english_versions:
   - passage_id: passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-84-coxe-7
@@ -36054,6 +37046,19 @@ fragments:
     dated digital transcription of Migne, PL 37 (line 85 of wikisource-part-9-latin-text), not collated with a page
     image.
 - passage_id: passage.gregory-the-great.homiliae-in-evangelia.wikisource-web-2026-09-17.20.1-15-luke-3
+  english_versions:
+  - passage_id: passage.gregory-the-great.homiliae-in-evangelia.1908-bute-winter.ember-saturday-lesson-1
+    coverage: excerpt
+    basis: >-
+      Bute, Winter (1908), p. 254, Ember Saturday Mattins lesson I, abridges the opening of Homily XX §1.
+      Gregory explains why Luke 3:1 dates John’s ministry by the Roman ruler and four local rulers
+      (gregory-whole.txt, line 233). The lesson ends before Gregory treats the high priests of Luke 3:2.
+  - passage_id: passage.gregory-the-great.homiliae-in-evangelia.1908-bute-winter.advent-4-lesson-7
+    coverage: excerpt
+    basis: >-
+      Bute, Winter (1908), p. 259, Advent IV Mattins lesson VII, translates the close of Homily XX §7.
+      The generation of vipers and the coming wrath are Gregory’s exposition of Luke 3:7
+      (gregory-whole.txt, line 239). The lesson ends before the exhortation to bear fruit in §8.
   work_id: work.gregory-the-great.homiliae-in-evangelia
   work_alias:
     author: Gregory the Great
@@ -36243,24 +37248,6 @@ fragments:
     84:1.
   composition_date_unestablished: The NPNF heading and introduction do not date this particular exposition.
     The 1888 printing is the date of the English edition.
-- passage_id: passage.gregory-the-great.homiliae-in-evangelia.1908-bute-winter.advent-3-lesson-7
-  work_id: work.gregory-the-great.homiliae-in-evangelia
-  work_alias:
-    author: Gregory the Great
-    work: Homiliae in Evangelia
-  numbering: vulgate
-  extent:
-    token: John
-    first_chapter: 1
-    first_verse: 20
-    last_chapter: 1
-    last_verse: 20
-  basis: Bute, Winter, p. 241, Advent III, Mattins lesson VII. The office lesson translates the opening of
-    Gregory VII §1, which expounds John’s confession in John 1:20. Its four sentences follow the Latin from
-    the commendation of John’s humility to his share in Christ’s greatness; the Latin then turns to Elijah.
-    The lesson heading and its Gospel incipit are excluded.
-  composition_date_unestablished: Gregory’s Latin heading places this sermon at St Peter’s on the Fourth Sunday
-    of Advent. Neither that heading nor Bute’s identification supplies the individual year of preaching.
 - passage_id: passage.augustine.de-civitate-dei.ccel-web-2026-09-17.10.6
   work_id: work.augustine.de-civitate-dei
   work_alias:

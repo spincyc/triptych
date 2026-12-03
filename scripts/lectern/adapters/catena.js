@@ -236,26 +236,30 @@ module.exports = function catena(realm) {
           ? { summary: M.absenceSummary(rows, M.sayLanguage(asked.language)), rows }
           : { unread: M.absencesUnread(index(state)), rows: [] };
       }
-      const describe = (row) => ({
-        id: row.id, author: row.author, work: row.work, date: row.date,
-        ...M.compositionDateMetadata(row),
-        language: row.language, voice: row.voice, text_words: row.text_words,
-        locator: row.locator, edition: row.edition, edition_published: row.edition_published,
-        translators: row.translators, rights: row.rights, attribution: row.attribution,
-        rights_basis: row.rights_basis, review: row.review, text_refused: row.text_refused,
-        text_note: row.text_note,
-        extent: M.formatExtent(row.extent, book.name),
-        span: M.fragmentChapterSpan(row, chapter),
-        spans: M.spansChapters(row.extent),
-        chip: M.languageChip(row),
-        reviewNote: row.review && row.review !== 'verified' ? row.review + ', not collated' : '', // catena.js:369
-      });
+      const describe = (row) => {
+        const chapterSpans = M.fragmentChapterSpans(row, chapter);
+        return {
+          id: row.id, author: row.author, work: row.work, date: row.date,
+          ...M.compositionDateMetadata(row),
+          language: row.language, voice: row.voice, text_words: row.text_words,
+          locator: row.locator, edition: row.edition, edition_published: row.edition_published,
+          translators: row.translators, rights: row.rights, attribution: row.attribution,
+          rights_basis: row.rights_basis, review: row.review, text_refused: row.text_refused,
+          text_note: row.text_note,
+          extent: M.formatFragmentExtent(row, book.name, canon.books),
+          span: chapterSpans[0] || null,
+          chapter_spans: chapterSpans,
+          spans: chapterSpans.some((span) => span.crossesBefore || span.crossesAfter),
+          chip: M.languageChip(row),
+          reviewNote: row.review && row.review !== 'verified' ? row.review + ', not collated' : '', // catena.js:369
+        };
+      };
       const ordered = M.commentaryGroups(shown).flatMap((group) => group.fragments);
       const indexOfRow = new Map(ordered.map((row, idx) => [row, idx]));
       const by_verse_order = M.commentaryByVerse(ordered, chapter).map((row) => indexOfRow.get(row));
       const fragments = ordered.map((row) => {
         const versions = M.englishVersions(row, all);
-        const labels = M.englishVersionLabels(versions, book.name);
+        const labels = M.englishVersionLabels(versions, book.name, canon.books);
         return {
           ...describe(row),
           englishVersions: versions.map(({ fragment, coverage, basis }, i) => ({

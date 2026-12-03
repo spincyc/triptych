@@ -81,7 +81,8 @@ class HeldCorpusAuditTests(unittest.TestCase):
 
     def test_all_passages_accounted_without_inferred_anchors(self):
         self.manifest("w", "work", 'title = "Work"\nresponsible = "Author"\n')
-        self.manifest("e", "edition", 'work_id = "w"\nlanguage = "en"\n')
+        self.manifest("container", "work", 'title = "Volume"\nwork_type = "collected-volume"\n')
+        self.manifest("e", "edition", 'work_id = "container"\nlanguage = "en"\n')
         self.manifest("a", "artifact", 'edition_id = "e"\nrights_status = "public-domain"\nstorage = "tracked"\n')
         for identifier in ("mapped", "unmapped", "parallel"):
             self.manifest(identifier, "passage", 'edition_id = "e"\nartifact_id = "a"\ntext = "Source words"\nstates = ["verified"]\n')
@@ -120,6 +121,10 @@ class HeldCorpusAuditTests(unittest.TestCase):
         self.assertEqual(first["totals"]["passages_by_index_state"],
                          {"indexed": 1, "parallel": 1, "unindexed": 1})
         self.assertEqual(first["totals"]["verses_with_fragments"], 15)
+        mapped = next(row for row in first["passages"] if row["passage_id"] == "mapped")
+        self.assertEqual(mapped["owning_work_id"], "container")
+        self.assertEqual(mapped["commentator_work_id"], "w")
+        self.assertTrue(mapped["owner_is_container"])
         chapters = first["books"][0]["chapters"]
         self.assertEqual([row["verses_with_fragments"] for row in chapters], [3, 10, 2])
         unmapped = next(row for row in first["passages"] if row["passage_id"] == "unmapped")

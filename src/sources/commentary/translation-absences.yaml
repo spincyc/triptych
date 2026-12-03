@@ -41,7 +41,7 @@
 #   not-surveyed          nobody has looked; this is data, not an estimate
 #   no-verified-translation  a bounded search found no eligible English counterpart
 schema: triptych-commentary-translation-absences/v1
-updated: 2026-11-30
+updated: 2026-12-01
 
 question: >-
   for each work the catena holds, is there a public-domain English translation
@@ -76,6 +76,57 @@ bound: >-
   Fathers, Giles's Bede and Dods's Augustine, read volume by volume.
 
 absences:
+- work_id: work.rabanus-maurus.expositio-in-librum-esther
+  language: en
+  finding: in-copyright
+  checked_on: '2026-12-01'
+  aliases_searched:
+  - Rabanus Maurus, Commentary on the Book of Esther
+  - Hrabanus Maurus, Expositio in librum Esther
+  - Rabanus on Esther 1, King Ahasuerus
+  reason: Peter Wyetzner translated this paragraph into English. The Herzl Institute reserves
+    all rights to its 2015 draft, and no redistributable English witness for this unit was found.
+  evidence: >-
+    Draft 1.1, title page and chapter I, p. 2, cover the first lemma through the discussion
+    of Darius Nothus (https://www.yoramhazony.org/wp-content/uploads/2015/12/Rabanus-Maurus-Esther-Commentary-English-v.-1.1-Dec-1-2015.pdf).
+    Jacob Cerone’s 2013 selections proceed from the preface to the following Susa lemma
+    (https://jacobcerone.com/2013/09/21/rabanus-maurus-on-esther-11-6/).
+    Columbia’s Epistolae translates the dedicatory letter (https://epistolae.ctl.columbia.edu/letter/988.html).
+  overturned_by: A grant covering the Wyetzner paragraph or a redistributable translation
+    of the same complete commentary unit.
+- work_id: work.theophylact-of-ohrid.enarratio-in-evangelium-ioannis
+  language: en
+  finding: no-verified-translation
+  checked_on: '2026-11-30'
+  aliases_searched:
+  - Theophylact, Explanation of the Holy Gospel According to John
+  - Enarratio in Evangelium Ioannis
+  reason: Christopher Stade translated the Greek commentary into English. No English witness with a basis
+    for redistributing these paragraphs was established.
+  evidence: Chrysostom Press published Stade’s John volume in 2007. The set lists Stade as translator
+    from the Greek (https://www.holycross.org/products/explanation-of-the-holy-gospel-4-volume-set-softcover).
+    The registered nineteenth-century witness prints Greek and Latin.
+  overturned_by: A grant covering these English passages or an identified public-domain English version.
+- work_id: work.augustine.sermo-185
+  language: en
+  finding: no-verified-translation
+  checked_on: '2026-11-30'
+  aliases_searched:
+  - Sermon 185, On Christmas Day
+  - Sermo CLXXXV, In Natali Domini II
+  - Augustine, De diversis 62
+  reason: >-
+    Thomas Comerford Lawler, Mary Sarah Muldowney and Edmund Hill translated this Christmas sermon.
+    No permission or public-domain witness for an English counterpart of section 1 was established.
+  evidence: >-
+    Lawler’s Sermons for Christmas and Epiphany numbers it 3 (185); the U.S. Copyright Office
+    records a renewal of that translation, RE0000069601
+    (https://publicrecords.copyright.gov/detailed-record/voyager_6967077).
+    Muldowney’s Nativity section covers sermons 184–196
+    (https://www.jstor.org/stable/j.ctt32b3nc.4). Hill’s volume 6 lists Sermon 185 and the
+    section on truth springing from the earth
+    (https://biblia.com/api/plugins/embeddedpreview?resourceName=LLS%3AAGSTNSRMNS06).
+  overturned_by: A redistribution grant or a verified public-domain rendering of section 1.
 - work_id: work.bede.super-epistolas-catholicas-expositio
   language: en
   finding: in-copyright
@@ -116,14 +167,24 @@ absences:
 
 - work_id: work.ambrose.hexameron
   language: en
-  finding: in-copyright
-  checked_on: 2026-08-01
+  finding: no-verified-translation
+  checked_on: '2026-11-30'
   reason: >-
-    The only English translation is John J. Savage's, in Hexameron, Paradise,
-    and Cain and Abel, Fathers of the Church volume 42 (New York, 1961),
-    reprinted by the Catholic University of America Press in 1977, 1985 and
-    2010 and still in print. A 1961 United States publication runs 95 years
-    from publication, so it is encumbered until about 2056.
+    John J. Savage translated the Hexameron for Fathers of the Church 42. The U.S. Copyright Office
+    records publication on 13 November 1961 and a 1980 registration for the English translation.
+    The work’s 1961 publication required timely renewal to secure a second U.S. term. No matching
+    renewal was found in the searches below; reuse of this specific printing remains unverified.
+  evidence: >-
+    The original registration TX0000415003 names Fathers of the Church, Inc. as claimant
+    (https://publicrecords.copyright.gov/detailed-record/voyager_13313939).
+    Copyright Office Circular 15A explains the renewal rule (https://www.copyright.gov/circs/circ15a.pdf).
+    The Office’s January 2026 raw renewal dataset, renewal_2026_01.zip, SHA-256
+    1b32a0640f995f41f1a72cc56b0d6d5de73aa39b2b63c4ffc9e64e8b320a1dde, yielded no renewal
+    referring to TX0000415003 or identifying this text under Hexameron, Hexaemeron, De paradiso,
+    Cain and Abel, or Fathers of the Church (https://www.copyright.gov/economic-research/usco-datasets/).
+    A separate CPRS keyword search for Hexameron retrieved nine records, including the original
+    registration and no RE-class record. Catholic University of America Press lists Savage’s later
+    2004 edition (https://www.cuapress.org/9780813213835/hexameron-paradise-cain-and-abel/).
   nineteenth_century: >-
     None. The Nicene and Post-Nicene Fathers second series volume 10 is Ambrose:
     Select Works and Letters, and its table of contents runs On the Duties of
@@ -145,9 +206,8 @@ absences:
   - Patrologia Latina 14
   - CSEL 32/1
   overturned_by: >-
-    A HathiTrust full-text hit, or a 1961 copyright-renewal search showing the
-    Fathers of the Church volume was never renewed — unlikely given continuous
-    in-print status, and not performed here.
+    An edition-specific rights determination addressing any renewal under another title or registration,
+    permission to reproduce the translation, or a rights-cleared historical English witness.
 
 - work_id: work.jerome.quaestiones-hebraicae-in-genesim
   language: en

@@ -791,6 +791,8 @@ class TruncationTests(unittest.TestCase):
         self.assertNotIn("truncated", run("--max-results", "0"))
 
 
+SERMO_50_ENGLISH = "passage.peter-chrysologus.sermones.1879-bute-summer.sermon-50"
+CATENA_MATTHEW_9 = "passage.thomas-aquinas.catena-aurea-in-matthaeum.1842-english-oxford-ccel.09-01-08"
 SERMO_50 = "passage.peter-chrysologus.sermones.1894-garnier-migne-pl-52.sermo-50"
 BASIL_1 = (
     "passage.nicene-and-post-nicene-fathers.series-2-volume-8.new-york-1895."
@@ -847,6 +849,13 @@ class HeldFragmentTests(unittest.TestCase):
         self.assertEqual(
             chrysologus["held_fragments"],
             [{
+                "passage_id": SERMO_50_ENGLISH,
+                "work_id": "work.peter-chrysologus.sermones",
+                "extent": "Matthew 9:1",
+                "numbering": "vulgate",
+                "matched": "verses",
+                "passage": "partial",
+            }, {
                 "passage_id": SERMO_50,
                 "work_id": "work.peter-chrysologus.sermones",
                 "extent": "Matthew 9:1-9:7",
@@ -878,7 +887,7 @@ class HeldFragmentTests(unittest.TestCase):
         chrysologus = lead(document["discoveries"][0], "Peter Chrysologus", "Sermones")
         self.assertEqual(
             [(row["passage_id"], row["extent"], row["matched"]) for row in chrysologus["held_fragments"]],
-            [(SERMO_50, "Matthew 9:1-9:7", "verses")],
+            [(SERMO_50_ENGLISH, "Matthew 9:1", "verses"), (SERMO_50, "Matthew 9:1-9:7", "verses")],
         )
 
     def test_basils_first_homily_is_reported_at_genesis_1_1(self) -> None:
@@ -952,7 +961,7 @@ class HeldFragmentTests(unittest.TestCase):
         self.assertNotIn("Peter Chrysologus", [work["author"] for work in entry["works"]])
         self.assertEqual(
             [(row["passage_id"], row["lead"]) for row in entry["fragments_without_lead"]],
-            [(SERMO_50, "below-cap")],
+            [(SERMO_50_ENGLISH, "below-cap"), (SERMO_50, "below-cap"), (CATENA_MATTHEW_9, "below-cap")],
         )
 
 
@@ -1008,7 +1017,9 @@ class FragmentNumberingTests(unittest.TestCase):
             "  work_id: work.someone.expositio\n"
             "  numbering: vulgate\n"
             "  extent: {token: Ps, first_chapter: 50, first_verse: 3,"
-            " last_chapter: 50, last_verse: 4}\n",
+            " last_chapter: 50, last_verse: 4}\n"
+            "  additional_extents: [{token: Ps, first_chapter: 50, first_verse: 8,"
+            " last_chapter: 50, last_verse: 9}]\n",
             encoding="utf-8",
         )
         import tomllib
@@ -1033,6 +1044,14 @@ class FragmentNumberingTests(unittest.TestCase):
     def found(self, citation: str, numbering: str) -> list[str]:
         record = work_index._parse_passage_value(self.citations, citation)[0]
         return [row["passage_id"] for row in self.fragments.overlapping(record, numbering)]
+
+    def test_disjoint_ranges_resolve_once_and_leave_the_gap_uncovered(self):
+        self.assertEqual(self.found("Psalm 50:8", "vulgate"), ["passage.miserere"])
+        self.assertEqual(self.found("Psalm 50:6", "vulgate"), [])
+        record = work_index._parse_passage_value(self.citations, "Psalm 50:3-9")[0]
+        row, = self.fragments.overlapping(record, "vulgate")
+        self.assertEqual(row["passage"], work_index._containment.PARTIALLY)
+        self.assertIn("50:8", row["extent"])
 
     def test_the_hebrew_miserere_meets_the_vulgate_extent(self) -> None:
         self.assertEqual(self.found("Psalm 51:3", "hebrew"), ["passage.miserere"])
