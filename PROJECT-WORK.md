@@ -98,7 +98,7 @@ check reported zero stale bindings.
 
 <!-- promised-deliverable: claude-commerce-and-immaculate-conception-2026-11-30 -->
 
-**Complete on `feature/triptych/docs`; not pushed.** On 2026-11-30 the
+**Complete: pushed to `main`, deployed and verified live.** On 2026-11-30 the
 maintainer asked Claude for a full treatment of *That Great and Terrible
 Commerce* and for a document on the coming feast of the Immaculate Conception
 (Tuesday, 8 December 2026), with subagents permitted, and chose both the 1962
@@ -190,10 +190,75 @@ At `57bcfbeb24` these gates pass:
 - `tools/tpt public-alpha verify --deployment-target github-pages`;
 - native print of all five editions (90 pages).
 
-Since then `origin/main` has gained ten commits: the Gemini postconciliar
-Second Sunday of Advent production and its refreshes. None touches these
-leaves. They are to be merged, and the derived records refreshed again,
-when publication is requested.
+Publication:
+- On 2026-12-02 the maintainer asked for the branch to be reconciled and
+  pushed to `main`. It was reconciled by merge, not rebased. A rebase would
+  rewrite the authorization commit `cc06de1d42`, which the F03 run's archive
+  records as its seed, and every commit hash named here and in CYCLES.md.
+- `main` moved four more times before the push landed, and each move was
+  merged:
+  - `69cb19e0a8`, 107 commits, among them the Gemini postconciliar Second
+    Sunday of Advent, Year B and the Gemini 1962 Third Sunday of Advent;
+  - `c7bffb443b`, 11 commits, the Catena and Septuagint reconciliation;
+  - `5824b6055c`, 15 commits, the Bede *In Marci* re-pins. The first push
+    was refused because `main` moved to these while it ran.
+  - `56c7c005ad`, the Bede record, which touched only the registers.
+- Each merge kept both sides of the registers, kept `fragment-loci.yaml` as
+  main's file plus the seven edges, and took main's derived records. It took
+  `src/index/` whole from `main`, because in the first merge a textual merge
+  corrupted the shard `paths/f5440eb6a067dd9e9534.jsonl` (main's precedent is
+  `5ab7f90952`).
+- After each of the first three merges, these were recomputed in order: the
+  Claude classification review and inventory (75 publications) with the
+  family ledger's catalog pin, browser products, release bindings, and the
+  corpus and reader indexes. The commits:
+  - first merge: `b7030a3d41`, `bb67ae1753`, `e9c3437495`, `ebd4d2c21f`;
+  - Catena: `6acd422320`, `b9f6fe7c0e`, `f395013f1b`, `6a72a31d51`;
+  - Bede: `7c49c7c99e`, `599413c8e6`, `7edbdba7bd`, `21fde4906d`.
+- The Catena merge brought the `check-septuagint` gate. It found
+  `docs/septuagint-index.md` stale because of the seven new
+  `fragment-loci.yaml` edges, so the index was regenerated in `6acd422320`.
+- The stale release bindings were traced before each refresh:
+  - after the first merge, the same 242 as at `57bcfbeb24`;
+  - from the Catena merge on, 244: 181 paths this branch changes and 63
+    unchanged records the new publications reach.
+
+  The two new records are the ANF volume 1 Buffalo 1887 artifacts
+  `irenaeus-scripture-sections-edf7d59e` and
+  `justin-martyr-scripture-sections-5021df37`. `main` added them, and the
+  Commerce article reaches them through its ANF 1 binding. The Bede refresh
+  recorded 246 changes (`7edbdba7bd`).
+- The register-only merge changed no input, so the incremental index refresh
+  kept the documents readers anchored at `7edbdba7bd`. `check-corpus-index`
+  reads a merge against both parents, so it failed. `tools/corpus-index
+  refresh --readers --full` re-anchored the readers at the merge
+  (`53f4ec5de1`), changing five index files.
+- On `53f4ec5de1` these checks passed:
+  - `tools/tpt corpus-index check --readers`;
+  - native print of the five editions (90 pages);
+  - `make check-deployment-sources`;
+  - `make public-site`;
+  - `make check-release-bindings` (0 stale);
+  - `public-alpha verify --deployment-target github-pages`;
+  - `tools/tpt check-promised-deliverables`.
+- `53f4ec5de1` reached `main` as a fast-forward from `1409be73ee` (50
+  commits). Pages run
+  [47036079086](https://github.com/spincyc/triptych/actions/runs/47036079086)
+  passed every job, including the build, the eight print-compile shards,
+  print-verify, the source checks and deploy. Hygiene run 47036079025 also
+  passed.
+- Live checks against the local build of `53f4ec5de1`:
+  - These are byte-identical:
+    - the web readers and print pages of all five editions;
+    - the faith, mariology and Traditional Latin Mass library pages;
+    - `browse/structure/documents/corpus.json` and `contributions.json`.
+  - `PUBLICATION-MANIFEST.json` is the same size and parses to identical
+    JSON. Its bytes differ only in key order, which comes from the build
+    environment, as recorded for the Bede push.
+  - `SHA256SUMS` differs in four lines. One is the manifest. The other three
+    are figures of `theology/mariology/ark-of-the-covenant`, which differ by 3,
+    3 and 98 bytes because the renderer rounds clip-path coordinates
+    differently (141 locally, 142 live). This push does not change that leaf.
 
 The lanes left these tooling notes for their owners:
 - `document-types --check` should default to the leaf;
@@ -202,9 +267,6 @@ The lanes left these tooling notes for their owners:
 - the guidance should say that an eligible web-edition record must not carry
   `basis`;
 - `native-print-compile prepare` should name a missing release record.
-
-Publication to `main` has not been requested; the work stays on the
-workspace branch until it is.
 
 ## GPT Third Sunday of Advent in the 1962 Missal, 13 December 2026
 
