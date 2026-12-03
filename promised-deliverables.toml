@@ -20,7 +20,7 @@ state = "in_progress"
 id = "septuagint-source-cross-index-2026-12-01"
 owner = "guidance/bibles-for-agents.md"
 promise = "Identify, source, index and cross-index the Septuagint with edition-native text and the Catena's book and commentary records."
-state = "candidate"
+state = "complete"
 
   [[deliverables.requirements]]
   id = "witnesses"
@@ -49,7 +49,7 @@ state = "candidate"
   [[deliverables.requirements]]
   id = "main-publication"
   criterion = "Reconcile the Catena and Septuagint changes with current main, push the verified tree to GitHub main, and verify the automatic Pages deployment and live Catena."
-  status = "open"
+  status = "pass"
   evidence = ["PROJECT-WORK.md", "docs/septuagint-index.md", "release/browser-products.json"]
 
 [[deliverables]]
