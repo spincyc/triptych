@@ -67140,3 +67140,251 @@ author = "Plenary Council of Baltimore (1852)"
 title = "Concilium Plenarium totius Americae Septentrionalis Foederatae, Baltimori habitum anno 1852"
 locator = "bound after the provincial councils from its own title page (PDF p. 313; Baltimore: John Murphy, 1853) and separately paginated: Breve apostolicum 3, Litterae indictionis 5, Acta 7, Decreta 43, Epistola Patrum ad Summum Pontificem 53, Decretum pro synodi confirmatione 56, a decree and two indults 57-59, and two letters of the Prefect of the Congregation de Propaganda Fide 61 and 63"
 basis = "The title page and the 'INDEX ET ORDO RERUM' (PDF p. 377), read on the page images."
+
+[[not_containers]]
+id = "artifact.thomas-aquinas.adoro-te-devote.latin-corpusthomisticum-web-2026-12-03.html-a51a865a"
+manifest_sha256 = "e274f7b69b905b92c6908973e8f2d2537e2e87f8bea57539c41aca32ffbd96e5"
+reason = "One web page that gives this hymn alone; 'whole-volume' in its provenance refers to scans that were not downloaded."
+
+[[not_containers]]
+id = "artifact.thomas-aquinas.epistola-ad-bernardum-abbatem-casinensem.latin-corpusthomisticum-web-2026-12-03.html-4d548757"
+manifest_sha256 = "04ef522e7b0a804e5722fe069f133a61ad2374dead34b0439a807e8411d543de"
+reason = "One web page that gives this letter alone; 'whole-volume' in its provenance refers to scans that were not downloaded."
+
+[[not_containers]]
+id = "artifact.thomas-aquinas.rigans-montes.latin-corpusthomisticum-web-2026-12-03.html-62048096"
+manifest_sha256 = "06009fa190ec8ca93f1074fa8b8995d75ffbf0538cd4c0cbdd27044d718dac3b"
+reason = "One web page that gives this lecture alone; 'whole-volume' in its provenance refers to scans that were not downloaded."
+
+[[not_containers]]
+id = "artifact.thomas-aquinas.summa-contra-gentiles.latin-corpusthomisticum-web-2026-12-03.html-fed1a373"
+manifest_sha256 = "c01503d3ea86f0ece4211513a4506282ebf02a05c4e4acb6304af252177e3cd3"
+reason = "One web page with book I, chapters 1-9 of this work and nothing else; 'whole-volume' in its provenance refers to scans that were not downloaded."
+
+[[not_containers]]
+id = "artifact.thomas-of-cantimpre.bonum-universale-de-apibus.1627-douai.ia-djvu-text-d275aa51"
+manifest_sha256 = "bc2c504212ad94d1c4e5ef9aae83cc035e9261c9c3bfd4b65d20fe0adbac6f82"
+reason = "The title page names this one work, with Colvener's notes."
+
+[[not_containers]]
+id = "artifact.heinrich-denifle.chartularium-universitatis-parisiensis.1889-paris-volume-1.ia-djvu-text-6b34c960"
+manifest_sha256 = "0965b381e94455787bc8b9e9737a3b5de0837b587ef8e46a71cc7d835ae4e04d"
+reason = "The first volume of one documentary collection; the numbered documents are its parts, and none has a record of its own."
+
+[[containers]]
+id = "artifact.gerard-of-frachet.vitae-fratrum-ordinis-praedicatorum.1896-louvain-reichert.ia-djvu-text-ff74be6c"
+manifest_sha256 = "759f68a131476c0bee31173a31f0ff0ffb6d08090891a099959928ec819da7b4"
+status = "resolved"
+basis = "The title page in the recognized text, read 2026-12-03: 'Vitae fratrum ... necnon Cronica ordinis ab anno MCCIII usque ad MCCLIV'."
+
+[[containers.constituents]]
+author = "Gerard of Frachet"
+title = "Vitae fratrum ordinis praedicatorum"
+work_id = "work.gerard-of-frachet.vitae-fratrum-ordinis-praedicatorum"
+whole = true
+basis = "The owning edition, whose artifact this is."
+
+[[containers.constituents]]
+author = "Gerard of Frachet"
+title = "Cronica ordinis"
+whole = true
+basis = "The title page names it. The editor's introduction discusses whether Gerard wrote it."
+
+[[containers]]
+id = "artifact.ptolemy-of-lucca.historia-ecclesiastica-nova.1727-milan-muratori.ia-djvu-text-24b82d54"
+manifest_sha256 = "b6a481ba0109d7f11b304802925961745dd4902fae577ce672b6e6400b7168b3"
+status = "partial"
+basis = "Edition title and notes: 'Rerum Italicarum scriptores, tomus XI'; 'Columns 741-1242 of the volume'."
+unresolved = "The other chronicles in tomus XI are not listed."
+
+[[containers.constituents]]
+author = "Ptolemy of Lucca"
+title = "Historia ecclesiastica nova"
+work_id = "work.ptolemy-of-lucca.historia-ecclesiastica-nova"
+locator = "columns 741-1242"
+basis = "Edition notes."
+
+[[containers.constituents]]
+author = "Anonymous"
+title = "Chronica Astensia"
+extent_unresolved = "Its heading was seen in the recognized text; its columns were not read."
+basis = "The heading 'Chronica Astensia' in the recognized text, seen 2026-12-03."
+
+[[containers]]
+id = "artifact.society-of-bollandists.acta-sanctorum.1865-paris-rome-palme-march-1.ia-djvu-text-49f9b02a"
+manifest_sha256 = "aaeefab9abe11a65d9f606c3f6c65fb39e4d6dd04225eeada07d6cd84323de6c"
+status = "partial"
+basis = "Edition notes: 'The dossier of Saint Thomas Aquinas is under 7 March. It includes the history of the translation to Toulouse by Raymond Hugh (pp. 723-731)'."
+unresolved = "The dossiers of the other saints in the volume are not listed."
+
+[[containers.constituents]]
+author = "Raymond Hugh"
+title = "Historia translationis sancti Thomae Aquinatis"
+locator = "pp. 723-731"
+basis = "Edition notes."
+
+[[containers]]
+id = "artifact.dominic-prummer.fontes-vitae-sancti-thomae-aquinatis.1912-1937-toulouse-saint-maximin.ia-djvu-text-f09a430f"
+manifest_sha256 = "9b33b55cca61002d40c71d6b8e319a9d61f715e584016670b6b0202b4a823369"
+status = "resolved"
+basis = "Edition notes, which give the six fascicles in page order."
+
+[[containers.constituents]]
+author = "Peter Calo"
+title = "Vita sancti Thomae Aquinatis"
+work_id = "work.peter-calo.vita-sancti-thomae-aquinatis"
+locator = "fascicle I"
+basis = "Edition notes."
+
+[[containers.constituents]]
+author = "William of Tocco"
+title = "Vita sancti Thomae Aquinatis"
+work_id = "work.william-of-tocco.vita-sancti-thomae-aquinatis"
+locator = "fascicle II"
+basis = "Edition notes."
+
+[[containers.constituents]]
+author = "Bernard Gui"
+title = "Legenda sancti Thomae de Aquino"
+work_id = "work.bernard-gui.legenda-sancti-thomae-de-aquino"
+locator = "fascicle III"
+basis = "Edition notes."
+
+[[containers.constituents]]
+author = "Holy See"
+title = "Processus canonizationis sancti Thomae Aquinatis, Neapoli"
+work_id = "work.holy-see.processus-canonizationis-sancti-thomae-aquinatis-neapoli"
+locator = "fascicle IV"
+basis = "Edition notes."
+
+[[containers.constituents]]
+author = "Holy See"
+title = "Processus canonizationis sancti Thomae Aquinatis, Fossae Novae"
+locator = "fascicle V, with the canonization narratives and bull"
+basis = "Edition notes."
+
+[[containers.constituents]]
+author = "Laurent, editor"
+title = "Documenta"
+locator = "fascicle VI"
+basis = "Edition notes."
+
+[[containers]]
+id = "work.ante-nicene-fathers.volume-8"
+manifest_sha256 = "de8cca07ffb20a0d85186a7319ff2efedb8528209d2d9154d85b5b8231337b03"
+status = "partial"
+basis = "Edition title, and the description: 'Remains of the Second and Third Centuries translated by B. P. Pratten, with the fragments of Melito of Sardis'."
+unresolved = "The Twelve Patriarchs, the Clementina, the Apocrypha, the Decretals and the Syriac documents are named by the edition title only and are not enumerated here."
+
+[[containers.constituents]]
+author = "Melito of Sardis"
+title = "Fragments"
+locator = "CCEL text, from physical line 68393"
+basis = "Artifact notes."
+
+[[containers]]
+id = "work.gotthold-ephraim-lessing.saemtliche-schriften-volume-13"
+manifest_sha256 = "e506917a29907ac7f9fea7a4eb5db6551e753e3c9ac4c43e60cd966681f9f2a5"
+status = "partial"
+basis = "Description, which names two writings with their pages."
+unresolved = "The other controversial writings of 1777-1778 in the volume are not listed."
+
+[[containers.constituents]]
+author = "Gotthold Ephraim Lessing"
+title = "Über den Beweis des Geistes und der Kraft"
+locator = "pp. 1-8"
+basis = "Description."
+
+[[containers.constituents]]
+author = "Gotthold Ephraim Lessing"
+title = "Das Testament Johannis"
+locator = "pp. 9-17"
+basis = "Description."
+
+[[containers]]
+id = "work.nicene-and-post-nicene-fathers.series-1-volume-3"
+manifest_sha256 = "763367e2d6e58b964b54255b8f6b475f870610baa60ee23629da12ef87fcb13a"
+status = "partial"
+basis = "Edition title: 'On the Holy Trinity; Doctrinal Treatises; Moral Treatises'."
+unresolved = "The doctrinal and moral treatises are named as groups only and are not enumerated here."
+
+[[containers.constituents]]
+author = "Augustine of Hippo"
+title = "De Trinitate"
+whole = true
+basis = "Edition title: 'On the Holy Trinity'."
+
+[[containers]]
+id = "work.nicene-and-post-nicene-fathers.series-1-volume-4"
+manifest_sha256 = "5395c6e8ea28c1f54671ebc13875148571507819c75367d012d7cc68b1c3b9de"
+status = "unresolved"
+basis = "Edition title: 'St. Augustin: The Writings Against the Manichaeans and Against the Donatists'."
+unresolved = "The writings are named as two groups only."
+
+[[containers]]
+id = "work.thomas-aquinas.opera-omnia-volume-15"
+manifest_sha256 = "8bf89c668d546ffd7e7fd76c1941cb755ac354b75f36b0ab2f172d0d3f190103"
+status = "partial"
+basis = "Description, which names three works."
+unresolved = "The other shorter works in the volume are not listed."
+
+[[containers.constituents]]
+author = "Thomas Aquinas"
+title = "Officium de festo Corporis Christi"
+locator = "p. 233"
+basis = "Description."
+
+[[containers.constituents]]
+author = "Thomas Aquinas"
+title = "De perfectione vitae spiritualis"
+extent_unresolved = "The description gives no pages."
+basis = "Description."
+
+[[containers.constituents]]
+author = "Thomas Aquinas"
+title = "Contra errores Graecorum"
+extent_unresolved = "The description gives no pages."
+basis = "Description."
+
+[[containers]]
+id = "work.thomas-aquinas.opera-omnia-volume-16"
+manifest_sha256 = "53397117556c74201f42c802527b98cf43b38cf2f528043febf5cb933332f87a"
+status = "partial"
+basis = "Description, which names six works."
+unresolved = "The other shorter works in the volume are not listed."
+
+[[containers.constituents]]
+author = "Thomas Aquinas"
+title = "Compendium theologiae"
+extent_unresolved = "The description gives no pages."
+basis = "Description."
+
+[[containers.constituents]]
+author = "Thomas Aquinas"
+title = "De rationibus fidei"
+extent_unresolved = "The description gives no pages."
+basis = "Description."
+
+[[containers.constituents]]
+author = "Thomas Aquinas"
+title = "In Symbolum Apostolorum"
+extent_unresolved = "The description gives no pages."
+basis = "Description."
+
+[[containers.constituents]]
+author = "Thomas Aquinas"
+title = "In orationem dominicam"
+extent_unresolved = "The description gives no pages."
+basis = "Description."
+
+[[containers.constituents]]
+author = "Thomas Aquinas"
+title = "De substantiis separatis"
+extent_unresolved = "The description gives no pages."
+basis = "Description."
+
+[[containers.constituents]]
+author = "Thomas Aquinas"
+title = "De unitate intellectus"
+extent_unresolved = "The description gives no pages."
+basis = "Description."

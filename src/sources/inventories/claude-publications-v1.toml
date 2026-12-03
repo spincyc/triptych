@@ -1,11 +1,11 @@
 inventory_schema = 1
 record_type = "publication-source-inventory"
 provider = "claude"
-audited_on = "2026-12-02"
+audited_on = "2026-12-03"
 discovery_rule = "src/claude/**/main.tex"
-publication_count = 75
-source_surface_file_count = 3003
-snapshot = "sha256:9eac4700bd3796e26431329ffa7e73b40a72010a70c9d82e4cfdfc4871f8dc94"
+publication_count = 77
+source_surface_file_count = 3062
+snapshot = "sha256:ebaf32ed3f43d4ca18691c22821a1cb2be6ce82b6a1609514aff787d6ef1a076"
 
 [[owners]]
 id = "owner.articles.faith.four-last-things"
@@ -65,7 +65,7 @@ main = "src/claude/articles/faith/against-the-instrumentalists/main.tex"
 publication_kind = "canonical"
 source_mode = "local"
 inventory_state = "sources-categorized"
-source_categories = ["institutional-current", "magisterial", "scholastic", "secondary"]
+source_categories = ["historical-primary", "magisterial", "patristic", "scholastic", "scripture"]
 [[documents.record_owners]]
 id = "articles/faith/against-the-instrumentalists"
 relationship = "local"
@@ -76,7 +76,7 @@ main = "src/claude/articles/faith/at-the-end-of-every-why/main.tex"
 publication_kind = "canonical"
 source_mode = "local"
 inventory_state = "sources-categorized"
-source_categories = ["magisterial", "patristic", "prayer-devotional", "scholastic", "scripture"]
+source_categories = ["classical", "historical-primary", "magisterial", "patristic", "prayer-devotional", "scholastic", "scripture", "secondary"]
 [[documents.record_owners]]
 id = "articles/faith/at-the-end-of-every-why"
 relationship = "local"
@@ -165,7 +165,7 @@ main = "src/claude/articles/faith/in-defense-of-the-particular/main.tex"
 publication_kind = "canonical"
 source_mode = "local"
 inventory_state = "sources-categorized"
-source_categories = ["liturgical", "magisterial", "scholastic", "scripture"]
+source_categories = ["historical-primary", "liturgical", "magisterial", "patristic", "scholastic", "scripture", "secondary"]
 [[documents.record_owners]]
 id = "articles/faith/in-defense-of-the-particular"
 relationship = "local"
@@ -176,7 +176,7 @@ main = "src/claude/articles/faith/ontological-vertigo/main.tex"
 publication_kind = "canonical"
 source_mode = "local"
 inventory_state = "sources-categorized"
-source_categories = ["classical", "magisterial", "patristic", "scholastic", "scripture", "secondary"]
+source_categories = ["historical-primary", "liturgical", "magisterial", "patristic", "scholastic", "scripture"]
 [[documents.record_owners]]
 id = "articles/faith/ontological-vertigo"
 relationship = "local"
@@ -198,7 +198,7 @@ main = "src/claude/articles/faith/the-due-return/main.tex"
 publication_kind = "canonical"
 source_mode = "local"
 inventory_state = "sources-categorized"
-source_categories = ["canon-law", "finding-aid", "magisterial", "patristic", "scholastic", "scripture"]
+source_categories = ["liturgical", "magisterial", "patristic", "scholastic", "scripture", "secondary"]
 [[documents.record_owners]]
 id = "articles/faith/the-due-return"
 relationship = "local"
@@ -212,6 +212,17 @@ inventory_state = "sources-categorized"
 source_categories = ["finding-aid", "historical-primary", "magisterial", "patristic", "prayer-devotional", "scholastic", "scripture", "secondary"]
 [[documents.record_owners]]
 id = "articles/faith/trustful-surrender-to-divine-providence"
+relationship = "local"
+
+[[documents]]
+id = "articles/faith/what-the-church-asks"
+main = "src/claude/articles/faith/what-the-church-asks/main.tex"
+publication_kind = "canonical"
+source_mode = "local"
+inventory_state = "sources-categorized"
+source_categories = ["liturgical", "patristic", "scholastic", "scripture"]
+[[documents.record_owners]]
+id = "articles/faith/what-the-church-asks"
 relationship = "local"
 
 [[documents]]
@@ -326,7 +337,7 @@ main = "src/claude/biographies/saint-thomas-aquinas/main.tex"
 publication_kind = "canonical"
 source_mode = "local"
 inventory_state = "sources-categorized"
-source_categories = ["archival-material", "classical", "finding-aid", "historical-primary", "institutional-current", "liturgical", "magisterial", "prayer-devotional", "scholastic", "scripture", "secondary"]
+source_categories = ["canon-law", "historical-primary", "institutional-current", "liturgical", "magisterial", "prayer-devotional", "scholastic", "scripture"]
 [[documents.record_owners]]
 id = "biographies/saint-thomas-aquinas"
 relationship = "local"
@@ -934,6 +945,17 @@ source_categories = ["canon-law", "historical-primary", "institutional-current",
 id = "theology/mariology/rosary"
 relationship = "local"
 
+[[documents]]
+id = "theology/virtues"
+main = "src/claude/theology/virtues/main.tex"
+publication_kind = "canonical"
+source_mode = "local"
+inventory_state = "sources-categorized"
+source_categories = ["canon-law", "classical", "institutional-current", "magisterial", "patristic", "scholastic", "scripture"]
+[[documents.record_owners]]
+id = "theology/virtues"
+relationship = "local"
+
 [[files]]
 path = "src/claude/articles/canon-law/clerical-celibacy-chastity-and-continence/format.tex"
 sha256 = "80931b688dc0ee34ea179dad0d1b1f7e82ed324451a4f1e146934ed4254d375e"
@@ -1218,31 +1240,37 @@ owners = ["articles/canon-law/natural-positive-divine-human-law"]
 
 [[files]]
 path = "src/claude/articles/faith/against-the-instrumentalists/main.tex"
-sha256 = "902f5b333fb846278b2da7a9c49ca24dccd41c86ee7a78de029807f1386da829"
+sha256 = "cb8f2eb161e8039b2f46f7b53585288bfc5e800d3f13caa422ee789e53b5ee4c"
 kind = "publication-main"
 owners = ["articles/faith/against-the-instrumentalists"]
 
 [[files]]
 path = "src/claude/articles/faith/against-the-instrumentalists/publication.toml"
-sha256 = "955f8bcddc29082ad8e3b79d90c2bc354dc904bed4412e5b4eff2164e9002893"
+sha256 = "d2f2ecb3a3f642e4eaaeac49d9b1443cea25609fea1ce9e1873bded55cda4254"
 kind = "publication-contract"
 owners = ["articles/faith/against-the-instrumentalists"]
 
 [[files]]
+path = "src/claude/articles/faith/against-the-instrumentalists/research/cold-review.md"
+sha256 = "10b178ece8a69da752e71713108b2a5ac8ba2066d07629c993efb0b2fad1a37f"
+kind = "research-record"
+owners = ["articles/faith/against-the-instrumentalists"]
+
+[[files]]
 path = "src/claude/articles/faith/against-the-instrumentalists/research/scope.md"
-sha256 = "2fe56be9cde95f0644789cb73c3760b4980e26293016051e19f20b9be2e3d5c7"
+sha256 = "79ada8ad949970110c223f5afcd5d3f33b8422491167b1c6de2dca69b3b96343"
 kind = "research-scope"
 owners = ["articles/faith/against-the-instrumentalists"]
 
 [[files]]
 path = "src/claude/articles/faith/against-the-instrumentalists/research/source-audit.md"
-sha256 = "4afa803177a15b105a8473b528ef0d5ef3654d0aea7f72d615f9fb256f5ad4bc"
+sha256 = "a19e81eb32bb4b98d85f7eeeb6d1722feb361508e50a4108b2f4df617ba8e948"
 kind = "legacy-source-audit"
 owners = ["articles/faith/against-the-instrumentalists"]
 
 [[files]]
 path = "src/claude/articles/faith/against-the-instrumentalists/research/source-bindings.toml"
-sha256 = "ef5fa8219d511c18f9f1ae191976bf159114b8d330fd3a8a3b7d2a8ccfca9838"
+sha256 = "a4757b0a50e502a1efc2864f9e7922a741381e9c7dec331a29c6f43a766ecdea"
 kind = "source-binding"
 owners = ["articles/faith/against-the-instrumentalists"]
 
@@ -1259,104 +1287,98 @@ kind = "research-record"
 owners = ["articles/faith/against-the-instrumentalists"]
 
 [[files]]
-path = "src/claude/articles/faith/against-the-instrumentalists/sections/00-the-case-for-the-instruments.tex"
-sha256 = "f508b815d6379e00ef25e3b4eb2cb4e4571b52a824e514768785bf833bc6c63e"
+path = "src/claude/articles/faith/against-the-instrumentalists/sections/00-an-elephant-on-a-hillside.tex"
+sha256 = "2e48f90d2adbaaaf3fce580d308c8b0977482e22be754aa9f812538a79d7e0b3"
 kind = "rendered-content"
 owners = ["articles/faith/against-the-instrumentalists"]
 
 [[files]]
-path = "src/claude/articles/faith/against-the-instrumentalists/sections/05-a-genealogy-of-the-criterion.tex"
-sha256 = "5148182081a98585fdfeb00035df3533766dfa1f871d1a2199ae51ac0b00d32b"
+path = "src/claude/articles/faith/against-the-instrumentalists/sections/10-the-clerk-in-the-exchange.tex"
+sha256 = "8f2d8d472511d06c261b40c4f9c3ea2510344fe6b00c9ce4c9fa0d0414834b49"
 kind = "rendered-content"
 owners = ["articles/faith/against-the-instrumentalists"]
 
 [[files]]
-path = "src/claude/articles/faith/against-the-instrumentalists/sections/10-the-criterion-meets-itself.tex"
-sha256 = "e20881162965f1c75e29a08845168e19ba8fbfb7e2fc1e4941c3cb5f3b469a93"
+path = "src/claude/articles/faith/against-the-instrumentalists/sections/20-thy-friends-will.tex"
+sha256 = "42a7dcbe3a38d62a85a259dbddb7d6efe0e87edc02da596586d3d61da122713f"
 kind = "rendered-content"
 owners = ["articles/faith/against-the-instrumentalists"]
 
 [[files]]
-path = "src/claude/articles/faith/against-the-instrumentalists/sections/20-what-the-laboratory-already-knows.tex"
-sha256 = "3ff7980579962d64b425d4c327e953f2a6aed28bb902b5bbf5c1b4065f84540e"
+path = "src/claude/articles/faith/against-the-instrumentalists/sections/30-a-footprint.tex"
+sha256 = "c25b73cbe549fcdcdde097de8716ed50387a462e55f985635103d91af6e726b1"
 kind = "rendered-content"
 owners = ["articles/faith/against-the-instrumentalists"]
 
 [[files]]
-path = "src/claude/articles/faith/against-the-instrumentalists/sections/30-from-effects-to-their-ground.tex"
-sha256 = "f39737eeb9d9877f94554a980de172ca4d998ebf20e860082652909015a8fa45"
+path = "src/claude/articles/faith/against-the-instrumentalists/sections/40-a-loaf-on-the-table.tex"
+sha256 = "c6821f7597bc8d67f1df8b4d537f72a4cc318423392bb8025c2781197155d2bc"
 kind = "rendered-content"
 owners = ["articles/faith/against-the-instrumentalists"]
 
 [[files]]
-path = "src/claude/articles/faith/against-the-instrumentalists/sections/40-what-the-church-stakes-on-reason.tex"
-sha256 = "31e8b902d1b724d9ce576c84aadbfa459a20fe445bd4b56f2376ff36909ec13d"
+path = "src/claude/articles/faith/against-the-instrumentalists/sections/50-by-the-things-that-are-made.tex"
+sha256 = "9da40f19ce3365de4fb6bf7fcf2a8ca7752f7b720641c140609cec022b486ff1"
 kind = "rendered-content"
 owners = ["articles/faith/against-the-instrumentalists"]
 
 [[files]]
-path = "src/claude/articles/faith/against-the-instrumentalists/sections/45-the-scientistic-residue.tex"
-sha256 = "16d3bae9b11563a0ca16be26ac529fd7504e561f0e41ac3a858011a95c71ddd7"
-kind = "rendered-content"
-owners = ["articles/faith/against-the-instrumentalists"]
-
-[[files]]
-path = "src/claude/articles/faith/against-the-instrumentalists/sections/50-the-sciences-given-back.tex"
-sha256 = "1b1663bd71d186807c3271cc80bbf11479f3c546c4eaa2a4e15ebba0ba78e2c6"
-kind = "rendered-content"
-owners = ["articles/faith/against-the-instrumentalists"]
-
-[[files]]
-path = "src/claude/articles/faith/against-the-instrumentalists/sections/85-positions-synopsis.tex"
-sha256 = "f10316ec646f5cac6293accb7e80e30fb840fc7f6f3b78c19b5c8912cef7eee4"
+path = "src/claude/articles/faith/against-the-instrumentalists/sections/60-the-man-who-owns-the-tree.tex"
+sha256 = "e70cb3675c9b019af80b80ad0fb50c9ed80b34209df73624c58c073a6e6a29bb"
 kind = "rendered-content"
 owners = ["articles/faith/against-the-instrumentalists"]
 
 [[files]]
 path = "src/claude/articles/faith/against-the-instrumentalists/sections/90-scope-method-qualifications.tex"
-sha256 = "f6e985e0b2fc817396e7ea718aca608cbd02e6726749dc2e1e1bcdaaf7ab0318"
+sha256 = "cb4b4329a0f428b7c1659ad3d6c51252b2b9fbb14936fb1edc3a0b0ff491a920"
 kind = "rendered-content"
 owners = ["articles/faith/against-the-instrumentalists"]
 
 [[files]]
 path = "src/claude/articles/faith/against-the-instrumentalists/sections/99-references.tex"
-sha256 = "65ee70e3c0da12f2df19f8d8b710f97f4d2f7aadfa8de2316151317ec317c1d8"
+sha256 = "c0476492550002ecf2e3e807a933a16c73ebf9bc8ea372bfd03c569fda2de809"
 kind = "rendered-content"
 owners = ["articles/faith/against-the-instrumentalists"]
 
 [[files]]
 path = "src/claude/articles/faith/against-the-instrumentalists/web-edition.toml"
-sha256 = "bdbf311ff19d21845cf1cc576b2670e99da3e442f728dd0cc545285383591d1a"
+sha256 = "e532d5d89dd44a52de81acd2a8e769936b928ecf1d6e8f83438f6a5c818e12db"
 kind = "rendered-content"
 owners = ["articles/faith/against-the-instrumentalists"]
 
 [[files]]
 path = "src/claude/articles/faith/at-the-end-of-every-why/main.tex"
-sha256 = "5946a9a82f262b47ee231c66cafe260f687c6f24626f57567eb26f5eccc87e47"
+sha256 = "f8b6f6e0e162e2d456956325124d37a3fb3b09526c0dcb3f90b32d51002288bf"
 kind = "publication-main"
 owners = ["articles/faith/at-the-end-of-every-why"]
 
 [[files]]
 path = "src/claude/articles/faith/at-the-end-of-every-why/publication.toml"
-sha256 = "d11360771b9484700bf7d19e3b75cbc460afa1b17b76d70d5242c1b220001236"
+sha256 = "67e90ff21c8b65075b508a43386188f4fba55de685ae268edb68b39041404ee9"
 kind = "publication-contract"
 owners = ["articles/faith/at-the-end-of-every-why"]
 
 [[files]]
+path = "src/claude/articles/faith/at-the-end-of-every-why/research/cold-review.md"
+sha256 = "e51707192572dd11b21cbc42cd59c7aab96d726a0e2a296e43b524d85fba6101"
+kind = "research-record"
+owners = ["articles/faith/at-the-end-of-every-why"]
+
+[[files]]
 path = "src/claude/articles/faith/at-the-end-of-every-why/research/scope.md"
-sha256 = "f0b7cc6b22f3691ba21f16906d850e580538fcc717befe253f78e4042004afab"
+sha256 = "5b0dfcb958c4fbb14f191314d55b0af6a95108851c6d8865e8e33b67f241b409"
 kind = "research-scope"
 owners = ["articles/faith/at-the-end-of-every-why"]
 
 [[files]]
 path = "src/claude/articles/faith/at-the-end-of-every-why/research/source-audit.md"
-sha256 = "8d98233eb22ba1110524f0dabdd20b757540a475b8fc2c338eab110b94172f74"
+sha256 = "cc082dd1edd54ba1ea18dad580a75b8fffa915d42862467179e501755c560305"
 kind = "legacy-source-audit"
 owners = ["articles/faith/at-the-end-of-every-why"]
 
 [[files]]
 path = "src/claude/articles/faith/at-the-end-of-every-why/research/source-bindings.toml"
-sha256 = "dccaf2fd218736898b26016f0fef82991b407f2888c91aef8aa275df183908ae"
+sha256 = "8b6a1d2f9bb19016709f7144197c5babb117ac054ae19f92d31874f1dc34d09d"
 kind = "source-binding"
 owners = ["articles/faith/at-the-end-of-every-why"]
 
@@ -1373,62 +1395,68 @@ kind = "research-record"
 owners = ["articles/faith/at-the-end-of-every-why"]
 
 [[files]]
-path = "src/claude/articles/faith/at-the-end-of-every-why/sections/00-the-question-that-survives-its-answers.tex"
-sha256 = "e4ec8ca3b456446455c7f229cef6f953d393d80be826a511f4d1068bbd6f48ea"
+path = "src/claude/articles/faith/at-the-end-of-every-why/sections/05-i-have-called-you-friends.tex"
+sha256 = "296f29fe26cb1074439d03d83fe1010a9fb17d8f56ebdf23ecdb6323c8fcdd1c"
 kind = "rendered-content"
 owners = ["articles/faith/at-the-end-of-every-why"]
 
 [[files]]
-path = "src/claude/articles/faith/at-the-end-of-every-why/sections/10-what-everyone-wants.tex"
-sha256 = "cafe8767ab3e4f052beed18e1d61e13d6da9c124024785a73099df4c8f9d7c07"
+path = "src/claude/articles/faith/at-the-end-of-every-why/sections/10-thou-shalt-have-no-part-with-me.tex"
+sha256 = "c3c7dc7a6ab36d37e2f63c8b6edfc5485dce02abb2dca7e83cd82928118edc0a"
 kind = "rendered-content"
 owners = ["articles/faith/at-the-end-of-every-why"]
 
 [[files]]
-path = "src/claude/articles/faith/at-the-end-of-every-why/sections/20-the-ceiling-of-the-ascent.tex"
-sha256 = "9f5bf179e4f3ae7aff18abc7ec448e3996eb46afbf4a9a378a68ef76c660349c"
+path = "src/claude/articles/faith/at-the-end-of-every-why/sections/20-we-will-come-to-him.tex"
+sha256 = "f5820a82276e0003fac01ed348ebc0e09524f8445b2ea6f8a0e964605c296785"
 kind = "rendered-content"
 owners = ["articles/faith/at-the-end-of-every-why"]
 
 [[files]]
-path = "src/claude/articles/faith/at-the-end-of-every-why/sections/30-the-end-that-is-offered.tex"
-sha256 = "8bcb017a1d2b921f5d41807e01b1350d2e59997d7a98e42060ff212c14a15f24"
+path = "src/claude/articles/faith/at-the-end-of-every-why/sections/30-a-little-while.tex"
+sha256 = "68406790a0d05f56f4fc440dd5184be160cd5b2ae177c1905371549b08a93dcb"
 kind = "rendered-content"
 owners = ["articles/faith/at-the-end-of-every-why"]
 
 [[files]]
-path = "src/claude/articles/faith/at-the-end-of-every-why/sections/40-the-friendship.tex"
-sha256 = "b14a6d081b46ae42c211aea613da408dd393e0aa406a7333bcbfb9d0c45af6e5"
+path = "src/claude/articles/faith/at-the-end-of-every-why/sections/40-why-cannot-i-follow-thee-now.tex"
+sha256 = "fae03fec7e4245fd2f976564ae019d326b0d8d291a3cffc23abe1a763aecc771"
 kind = "rendered-content"
 owners = ["articles/faith/at-the-end-of-every-why"]
 
 [[files]]
-path = "src/claude/articles/faith/at-the-end-of-every-why/sections/50-the-meantime.tex"
-sha256 = "d05666fd300a738c12c248dd503bd557f53c561a9229e3c5e4de88cac7230f4f"
+path = "src/claude/articles/faith/at-the-end-of-every-why/sections/50-with-desire-i-have-desired.tex"
+sha256 = "4c918156f3e62c525999ff22b5194b50741cd90888c7b4f0da2bf9d46b583d3f"
 kind = "rendered-content"
 owners = ["articles/faith/at-the-end-of-every-why"]
 
 [[files]]
-path = "src/claude/articles/faith/at-the-end-of-every-why/sections/60-the-end-without-end.tex"
-sha256 = "5755155264628f8cd3c1379822df275569db32fcdf634468c18ed0f540592fbe"
+path = "src/claude/articles/faith/at-the-end-of-every-why/sections/60-one-anothers-feet.tex"
+sha256 = "5dea2fc9c6e73f5a6d588a76198ddd8352925e8fc5dc925a3f62d9edfa675854"
+kind = "rendered-content"
+owners = ["articles/faith/at-the-end-of-every-why"]
+
+[[files]]
+path = "src/claude/articles/faith/at-the-end-of-every-why/sections/70-in-that-day.tex"
+sha256 = "cf0cec4ff685c515beec5141184eb140c19f65683a28b7b6e4d54fac35880643"
 kind = "rendered-content"
 owners = ["articles/faith/at-the-end-of-every-why"]
 
 [[files]]
 path = "src/claude/articles/faith/at-the-end-of-every-why/sections/90-scope-method-qualifications.tex"
-sha256 = "8d8eed5a73960944239cba9d10a7efa74839acc436a7b66181b28daf0c515293"
+sha256 = "384b0c260709facf2610018fb73b3fd91dd72b8c678b7a6bb93bb3b36d0ff238"
 kind = "rendered-content"
 owners = ["articles/faith/at-the-end-of-every-why"]
 
 [[files]]
 path = "src/claude/articles/faith/at-the-end-of-every-why/sections/99-references.tex"
-sha256 = "85585e0a56d2af770f46bf410b340ba01053a4db4f3baba409fd515063f6978d"
+sha256 = "e96eead6a942e07904f10248591c6237d19e59ad6e89afe635361dfd1f15f388"
 kind = "rendered-content"
 owners = ["articles/faith/at-the-end-of-every-why"]
 
 [[files]]
 path = "src/claude/articles/faith/at-the-end-of-every-why/web-edition.toml"
-sha256 = "ad2286438ebf3ff441261974f0dbc97243acf08aa4f615c4b711102a4e0b2fd9"
+sha256 = "af50075ba12f9edac1b33b4ac5f4fe9882e007f81f654994e910a24cfdb6ccef"
 kind = "rendered-content"
 owners = ["articles/faith/at-the-end-of-every-why"]
 
@@ -2208,31 +2236,37 @@ owners = ["articles/faith/in-defense-of-the-particular"]
 
 [[files]]
 path = "src/claude/articles/faith/in-defense-of-the-particular/main.tex"
-sha256 = "383e657cfe068b56fa8ebccb148c3e39288ad3519b46c2019456c71241977739"
+sha256 = "ca052036a94e6c7029a42e8822218656f8c18cc6adae1ae5d1185954887de350"
 kind = "publication-main"
 owners = ["articles/faith/in-defense-of-the-particular"]
 
 [[files]]
 path = "src/claude/articles/faith/in-defense-of-the-particular/publication.toml"
-sha256 = "87353361477ee08cc8bd4aed6dfe075e33fd392b5ad86f8dff4e908a5470ce91"
+sha256 = "532b98609668bb8dc4fd04306bcb10690389ff20f00ed62545069bba51350d7b"
 kind = "publication-contract"
 owners = ["articles/faith/in-defense-of-the-particular"]
 
 [[files]]
+path = "src/claude/articles/faith/in-defense-of-the-particular/research/cold-review.md"
+sha256 = "f05ab235324e1aa82947faa05edb10f6e9ad325d0481adecbee105e18745c95d"
+kind = "research-record"
+owners = ["articles/faith/in-defense-of-the-particular"]
+
+[[files]]
 path = "src/claude/articles/faith/in-defense-of-the-particular/research/scope.md"
-sha256 = "bfd3d73ecdb2e307298d4cf3b7c438e5ed3624781f67de67a689163fc501be65"
+sha256 = "b1cbe70c498e521560f6ef372dfc00240db90a85a33a05af3f8b004277fbc3a7"
 kind = "research-scope"
 owners = ["articles/faith/in-defense-of-the-particular"]
 
 [[files]]
 path = "src/claude/articles/faith/in-defense-of-the-particular/research/source-audit.md"
-sha256 = "cb4704ed532958280208302437352dfdfaf4a40f0239b4f2754d5c2e277abf8c"
+sha256 = "7eeb20464aa8b425ede400280086e9394d7ffd6ca3a1217770f8a5533ad5aad9"
 kind = "legacy-source-audit"
 owners = ["articles/faith/in-defense-of-the-particular"]
 
 [[files]]
 path = "src/claude/articles/faith/in-defense-of-the-particular/research/source-bindings.toml"
-sha256 = "e174fa1a1d035c0c94b89216b2117239d1525ff9c3acdc14410e1115b966d5b2"
+sha256 = "021750e4605ba413b767e4a073c7c45d0dba012b1537e302263026c05560fb7f"
 kind = "source-binding"
 owners = ["articles/faith/in-defense-of-the-particular"]
 
@@ -2243,194 +2277,176 @@ kind = "research-record"
 owners = ["articles/faith/in-defense-of-the-particular"]
 
 [[files]]
-path = "src/claude/articles/faith/in-defense-of-the-particular/sections/00-the-offense-at-nazareth.tex"
-sha256 = "7d8b79bae607bf70ac409a9bc6f90a26a5055678b78ec70f116b9cffb6b305cd"
+path = "src/claude/articles/faith/in-defense-of-the-particular/sections/00-the-rivers-of-damascus.tex"
+sha256 = "8b971a92cdfa81982e8572927056bf3e70b89950c27a36363d99ca45396d6577"
 kind = "rendered-content"
 owners = ["articles/faith/in-defense-of-the-particular"]
 
 [[files]]
-path = "src/claude/articles/faith/in-defense-of-the-particular/sections/10-the-objection-at-full-strength.tex"
-sha256 = "080e9d3e75cd8c3acd6c78ce923ae6d87ed4037e7755b07b37f1f444ba544e31"
+path = "src/claude/articles/faith/in-defense-of-the-particular/sections/10-five-sparrows.tex"
+sha256 = "7e03fd8514113f50aa19394642fc5b3496b17c2248dcb52925231a9d425b523f"
 kind = "rendered-content"
 owners = ["articles/faith/in-defense-of-the-particular"]
 
 [[files]]
-path = "src/claude/articles/faith/in-defense-of-the-particular/sections/20-what-actually-exists.tex"
-sha256 = "e2c2cb0aac74da4d29989c42c77e4952ce763f09acfef2fdb06017e61033f1b2"
+path = "src/claude/articles/faith/in-defense-of-the-particular/sections/20-the-fewest-of-any-people.tex"
+sha256 = "366c02d3c5b68bf687f1d9522efa99216e8dd8dd45b4d9dfcb8ed1656995eaf0"
 kind = "rendered-content"
 owners = ["articles/faith/in-defense-of-the-particular"]
 
 [[files]]
-path = "src/claude/articles/faith/in-defense-of-the-particular/sections/30-the-fewest-of-any-people.tex"
-sha256 = "fc897a693b6abfd83075118577a38ee4a334bf0e82d09fd9d2d700ce23141d29"
+path = "src/claude/articles/faith/in-defense-of-the-particular/sections/30-the-root-bears-thee.tex"
+sha256 = "fa1f43eab88ce65cd80bebb58c8eac09e4771dcda30f7447d838dc1246ad4906"
 kind = "rendered-content"
 owners = ["articles/faith/in-defense-of-the-particular"]
 
 [[files]]
-path = "src/claude/articles/faith/in-defense-of-the-particular/sections/40-the-word-in-a-part.tex"
-sha256 = "f9832bda9fdc8e94160bbbc73674f3ad6ee659b0b7f2c40df3e689203b8399c7"
+path = "src/claude/articles/faith/in-defense-of-the-particular/sections/40-one-house-in-the-city.tex"
+sha256 = "081a0f47d04e5d7e6e78fd850311af4a1fdbf9b4457b21ea2e18b6bff5f39d44"
 kind = "rendered-content"
 owners = ["articles/faith/in-defense-of-the-particular"]
 
 [[files]]
-path = "src/claude/articles/faith/in-defense-of-the-particular/sections/50-this-water-this-bread.tex"
-sha256 = "46c0cd0b4d3f649685a14cacb933675bda12868ab9f227e359b9d474eb2d88be"
+path = "src/claude/articles/faith/in-defense-of-the-particular/sections/50-why-so-late.tex"
+sha256 = "6533db7b606a17b4e99b2eb3ffcedb0206e99639c437a46e4944f08508945e9d"
 kind = "rendered-content"
 owners = ["articles/faith/in-defense-of-the-particular"]
 
 [[files]]
-path = "src/claude/articles/faith/in-defense-of-the-particular/sections/52-the-ugly-broad-ditch.tex"
-sha256 = "919f6a0bfdfeb118315deee0be306f45b5d69f6cf24dd3f73929896b25f00fa0"
+path = "src/claude/articles/faith/in-defense-of-the-particular/sections/60-how-many-men.tex"
+sha256 = "0bded788b3cd4c8ee5a75ff363f15af823c92747a8a65c9c8e46214b954b4308"
 kind = "rendered-content"
 owners = ["articles/faith/in-defense-of-the-particular"]
 
 [[files]]
-path = "src/claude/articles/faith/in-defense-of-the-particular/sections/55-the-objection-in-its-newest-form.tex"
-sha256 = "b5b6ea3ad0ce5543fcb0feef44ef68888f318988cdc37c29719ab9f30c6da4b7"
+path = "src/claude/articles/faith/in-defense-of-the-particular/sections/70-not-much-the-cleaner.tex"
+sha256 = "96c0c03de74c754360c56bb8ce7a9c5f2fd4a12244d6972876425ac28c3a6c30"
 kind = "rendered-content"
 owners = ["articles/faith/in-defense-of-the-particular"]
 
 [[files]]
-path = "src/claude/articles/faith/in-defense-of-the-particular/sections/57-the-size-of-the-sky.tex"
-sha256 = "89b8cbfe0d2192c8de91f64f15fbcd34c493e1b8d8c31697b34e4cd5dc23452e"
-kind = "rendered-content"
-owners = ["articles/faith/in-defense-of-the-particular"]
-
-[[files]]
-path = "src/claude/articles/faith/in-defense-of-the-particular/sections/60-a-name-which-no-man-knoweth.tex"
-sha256 = "569833e434f1ff306ed6a839137479815cd0a3796596f81ec5a08715b647dd50"
-kind = "rendered-content"
-owners = ["articles/faith/in-defense-of-the-particular"]
-
-[[files]]
-path = "src/claude/articles/faith/in-defense-of-the-particular/sections/85-objections-synopsis.tex"
-sha256 = "517177209b7d41545e05cd7aa38b9a1002e059e003ae727877e283235563a134"
+path = "src/claude/articles/faith/in-defense-of-the-particular/sections/80-by-a-sort-of-lot.tex"
+sha256 = "8a7928ed4fc194a2e8c4ce65c932f580f9d5eb9ce607445605e8b99970aa2caa"
 kind = "rendered-content"
 owners = ["articles/faith/in-defense-of-the-particular"]
 
 [[files]]
 path = "src/claude/articles/faith/in-defense-of-the-particular/sections/90-scope-method-qualifications.tex"
-sha256 = "d2050894e48a2c80d0cc5c8a28b02216ee29c66d591370bcf7e78f58bfd1ad54"
+sha256 = "3ea6ef2627c64c74700be7f8da58ebf636e8765bcbc8d94d4418255cc1672f9d"
 kind = "rendered-content"
 owners = ["articles/faith/in-defense-of-the-particular"]
 
 [[files]]
 path = "src/claude/articles/faith/in-defense-of-the-particular/sections/99-references.tex"
-sha256 = "9006375ea51a3bb216d7031e9e3589a2a00255676f25a359dc8c8ac421e4928d"
+sha256 = "683bde8b7cedd00ff739a9b2f9472c54cf4618c3c725fa708552ef4d2a13801f"
 kind = "rendered-content"
 owners = ["articles/faith/in-defense-of-the-particular"]
 
 [[files]]
 path = "src/claude/articles/faith/in-defense-of-the-particular/web-edition.toml"
-sha256 = "7847f6c97e3c107ca094b5998944ff702c0287cb99618fc8a26fc65f5a5bcd85"
+sha256 = "3c528517cfa77b9e0d2b2f18cd44e81a65bde12f7c3b912a532dd916e89994fe"
 kind = "rendered-content"
 owners = ["articles/faith/in-defense-of-the-particular"]
 
 [[files]]
 path = "src/claude/articles/faith/ontological-vertigo/main.tex"
-sha256 = "d5e965f2d5a027f6fcbb9449615c75cae710cf1b8adaa839f3a65c689fc86fae"
+sha256 = "342c887299141419f9c99de8b30da20efd86937604ec445fbdb2e4cd2e4cf2be"
 kind = "publication-main"
 owners = ["articles/faith/ontological-vertigo"]
 
 [[files]]
 path = "src/claude/articles/faith/ontological-vertigo/publication.toml"
-sha256 = "9821a93225f1845faf574efb60dc522f0958e5c6bcfe49632a7b1e54faa56cae"
+sha256 = "58e2cd6e7e81e870acda0c6e6778bb149720a7e245367f73491dcaacd61ac1a5"
 kind = "publication-contract"
 owners = ["articles/faith/ontological-vertigo"]
 
 [[files]]
+path = "src/claude/articles/faith/ontological-vertigo/research/cold-review.md"
+sha256 = "fcfb0ea5c6d28c2f3fe76182f34e39a5470e6c4554f22cf7714506e1ea37f542"
+kind = "research-record"
+owners = ["articles/faith/ontological-vertigo"]
+
+[[files]]
 path = "src/claude/articles/faith/ontological-vertigo/research/scope.md"
-sha256 = "985321ed6289b4945cc554ff097dcc42ee39fb44ccf9928432f41b8f807c4e21"
+sha256 = "901b1caeb2ae38b25ac32d8481cc58a7680add73bf9470f2761ed0e575980d6d"
 kind = "research-scope"
 owners = ["articles/faith/ontological-vertigo"]
 
 [[files]]
 path = "src/claude/articles/faith/ontological-vertigo/research/source-audit.md"
-sha256 = "2a6b5e361145adaa569f4463f63ca5d083434970152ded2a0a947d8356507409"
+sha256 = "785debb484e52e94f3a1fc2f4af68a6d28df964f6ae157c6db231a81ffdfd785"
 kind = "legacy-source-audit"
 owners = ["articles/faith/ontological-vertigo"]
 
 [[files]]
 path = "src/claude/articles/faith/ontological-vertigo/research/source-bindings.toml"
-sha256 = "b2e4629946ca2a6205b37c692b5a5bd307f0f74b6dd35dac2078b4e39c672f30"
+sha256 = "374173ed890317adb2c44148777d4fc53210f76fc00e4aee503353e55d623098"
 kind = "source-binding"
 owners = ["articles/faith/ontological-vertigo"]
 
 [[files]]
-path = "src/claude/articles/faith/ontological-vertigo/research/staleness-review-2026-07-29.md"
-sha256 = "670603c6789401a204e5c55fdd7ffcf7a1385697945ddc775230e93a3ceff31e"
-kind = "research-record"
-owners = ["articles/faith/ontological-vertigo"]
-
-[[files]]
-path = "src/claude/articles/faith/ontological-vertigo/sections/00-the-song-and-the-house.tex"
-sha256 = "88064af4f8b00b28ef4167a5f31c9d0f283bb2bb5cb49217e966f5e9aabe5018"
+path = "src/claude/articles/faith/ontological-vertigo/sections/00-upon-nothing.tex"
+sha256 = "baf3dad43e59af4f1fb772919a585a24959a609dd46e7939471f49b77664c6d5"
 kind = "rendered-content"
 owners = ["articles/faith/ontological-vertigo"]
 
 [[files]]
-path = "src/claude/articles/faith/ontological-vertigo/sections/10-what-the-greeks-reached.tex"
-sha256 = "3f2c404752069f5d5f882a273ac1c7621ece01277e366a6b64b0c0ab3b73e817"
+path = "src/claude/articles/faith/ontological-vertigo/sections/10-i-know-not-how.tex"
+sha256 = "d8bfb72abd5b89232fdfb883cd074ea7330c5e4e0bb8c56c1aec2c0f3cc2f736"
 kind = "rendered-content"
 owners = ["articles/faith/ontological-vertigo"]
 
 [[files]]
-path = "src/claude/articles/faith/ontological-vertigo/sections/20-what-a-thing-is-and-that-it-is.tex"
-sha256 = "a76a5b89d4468b3154e4d0138cceb684649b61a29e7bdab7c86c1785c96b4130"
+path = "src/claude/articles/faith/ontological-vertigo/sections/20-until-now.tex"
+sha256 = "d5990e9417146f178afe3f8edd26e370c7d0d500c6753cd72fd2467894930843"
 kind = "rendered-content"
 owners = ["articles/faith/ontological-vertigo"]
 
 [[files]]
-path = "src/claude/articles/faith/ontological-vertigo/sections/25-the-first-way-and-its-limits.tex"
-sha256 = "7236b539d22637f6c0cc1ec7a5c25c829dcf399b5d0709f89895b2d848a9dd6d"
+path = "src/claude/articles/faith/ontological-vertigo/sections/30-when-i-consider-him.tex"
+sha256 = "984ba5465141ff1b82dccc9e28a32f9853b7572686e11a11f53e095fbfeb6d0c"
 kind = "rendered-content"
 owners = ["articles/faith/ontological-vertigo"]
 
 [[files]]
-path = "src/claude/articles/faith/ontological-vertigo/sections/30-the-present-tense-of-creation.tex"
-sha256 = "04eb52169b10dd88446ebfa57fe4479ac366309c7559deaffd6f3cb3803a9927"
+path = "src/claude/articles/faith/ontological-vertigo/sections/40-thy-right-hand.tex"
+sha256 = "2bf6fd262795ed70c9f1fc73cedbbec1114b74652a4931f590df9c3147d783c6"
 kind = "rendered-content"
 owners = ["articles/faith/ontological-vertigo"]
 
 [[files]]
-path = "src/claude/articles/faith/ontological-vertigo/sections/40-this-is-true-of-me.tex"
-sha256 = "c2620491b1dd4e9d1500a455e00233a8818231128977c4b6ffce07e709d8c5f3"
+path = "src/claude/articles/faith/ontological-vertigo/sections/50-thy-hands-have-made-me.tex"
+sha256 = "c2d393f0c9a2eb2b6006b43c98f4dc9fc7854974efcc2ef3c3d31abbc9475b30"
 kind = "rendered-content"
 owners = ["articles/faith/ontological-vertigo"]
 
 [[files]]
-path = "src/claude/articles/faith/ontological-vertigo/sections/50-the-reading-that-recoils.tex"
-sha256 = "72cef2f7337858d9451d44bff1203ba3c72490f20d69238011ba439a4c0bf7c9"
+path = "src/claude/articles/faith/ontological-vertigo/sections/60-all-things-that-are.tex"
+sha256 = "27296da67681d0f69d5f5020763435a36f07dd97e48ce58e349db86a768cd9f6"
 kind = "rendered-content"
 owners = ["articles/faith/ontological-vertigo"]
 
 [[files]]
-path = "src/claude/articles/faith/ontological-vertigo/sections/60-the-shape-of-the-gift.tex"
-sha256 = "9c0e93a174b2f3032dbe6ecd05b020d8c4d9aefeb98fbd7c959113347b9c4dae"
-kind = "rendered-content"
-owners = ["articles/faith/ontological-vertigo"]
-
-[[files]]
-path = "src/claude/articles/faith/ontological-vertigo/sections/85-positions-synopsis.tex"
-sha256 = "7ca97cf015a7df9657a43e9c75541506af1fbba95001a3a31faefc9dcc9213be"
+path = "src/claude/articles/faith/ontological-vertigo/sections/70-the-unknown-god.tex"
+sha256 = "883d603c6933d84b15beaac09a7ee13bec558dd3f3f34fb5acdc1431e6b06771"
 kind = "rendered-content"
 owners = ["articles/faith/ontological-vertigo"]
 
 [[files]]
 path = "src/claude/articles/faith/ontological-vertigo/sections/90-scope-method-qualifications.tex"
-sha256 = "db342689a4792a6b6ab69fdc56de66fe6b7e82c7e60edb40e2a2e072c5190d7d"
+sha256 = "647e0f04c47946d3b8ecba8a85824a57e685637ad57a8c36084b6a37d7df3ac2"
 kind = "rendered-content"
 owners = ["articles/faith/ontological-vertigo"]
 
 [[files]]
 path = "src/claude/articles/faith/ontological-vertigo/sections/99-references.tex"
-sha256 = "754c73100289576b19f442799484e29d03ae2d170b860985f0f01f1b37da0d84"
+sha256 = "32171d0776770a9550428f2ad9543c69ff77deda6b0762ef428912024e5fca45"
 kind = "rendered-content"
 owners = ["articles/faith/ontological-vertigo"]
 
 [[files]]
 path = "src/claude/articles/faith/ontological-vertigo/web-edition.toml"
-sha256 = "e7fb77ebb04ea7fc9278a9572e43035638f5ec9179281085e8d70d04180ac24e"
+sha256 = "01b09d2fca974ff6312ef63a505afb3b0c13b6d4b2ffc6956282fd2e77835966"
 kind = "rendered-content"
 owners = ["articles/faith/ontological-vertigo"]
 
@@ -2550,31 +2566,37 @@ owners = ["articles/faith/that-great-and-terrible-commerce"]
 
 [[files]]
 path = "src/claude/articles/faith/the-due-return/main.tex"
-sha256 = "755ce8c65cddee97d7f925f67f2bf9cbf2b9225fbe83723ea298290877a158fe"
+sha256 = "abf36faebb259a02aa749af05c31b0b17e2f1a6d0faba00d903dc4ca8857d470"
 kind = "publication-main"
 owners = ["articles/faith/the-due-return"]
 
 [[files]]
 path = "src/claude/articles/faith/the-due-return/publication.toml"
-sha256 = "053d8d0b6e1b187d18f7fb40e0bcb73c7630191cc8ddad6a28b9dc96b6baf792"
+sha256 = "86d03e9b6579001084a4df7a63290d5e8e833c9093f0bf15c3ca260048598650"
 kind = "publication-contract"
 owners = ["articles/faith/the-due-return"]
 
 [[files]]
+path = "src/claude/articles/faith/the-due-return/research/cold-review.md"
+sha256 = "9f94c2c36ccc71d69ae2c9e5d143c1a214b3bc6b1b8c64a6e164c4e1966d6938"
+kind = "research-record"
+owners = ["articles/faith/the-due-return"]
+
+[[files]]
 path = "src/claude/articles/faith/the-due-return/research/scope.md"
-sha256 = "6d513b0d91e3e5a40000f87360c2279c98a302866046ac32b0249ffd608f2ac6"
+sha256 = "ed3fe8c90386a11eee83974d7b8efe1864835bd513a1f0897624908aca3c9366"
 kind = "research-scope"
 owners = ["articles/faith/the-due-return"]
 
 [[files]]
 path = "src/claude/articles/faith/the-due-return/research/source-audit.md"
-sha256 = "5951308fdb1be9d1ccf3183fd46b64a115e220d6fe5f5a34f1b9426ee709ca05"
+sha256 = "8e8f74b378d7104529140103a0809c9b4690b78d865b84ac8cf93f8ba14769c0"
 kind = "legacy-source-audit"
 owners = ["articles/faith/the-due-return"]
 
 [[files]]
 path = "src/claude/articles/faith/the-due-return/research/source-bindings.toml"
-sha256 = "9a57db531a53d2c558f2a85c6fb8e22d0f071ea55f8e217663cb7f3fb86763b9"
+sha256 = "dc33e4ebcabfc269586018eb5a58236322b3697cface4429eebf6560c5de7c32"
 kind = "source-binding"
 owners = ["articles/faith/the-due-return"]
 
@@ -2591,62 +2613,68 @@ kind = "research-record"
 owners = ["articles/faith/the-due-return"]
 
 [[files]]
-path = "src/claude/articles/faith/the-due-return/sections/00-the-question-the-psalmist-asked.tex"
-sha256 = "bd06cbf5ba87de026c2f2a6d7117340e49dfc6c30516e48103c5dd63ba204937"
+path = "src/claude/articles/faith/the-due-return/sections/00-at-the-priests-communion.tex"
+sha256 = "e02f95adabd31e2a9b934efdac43af6f2adc7d63a3308e0c623df26ed68c569d"
 kind = "rendered-content"
 owners = ["articles/faith/the-due-return"]
 
 [[files]]
-path = "src/claude/articles/faith/the-due-return/sections/10-a-debt-unlike-the-others.tex"
-sha256 = "ce83ec4dc4618a0fcc78e74ab6f0985222ac705c8497d244f11636278030f3fd"
+path = "src/claude/articles/faith/the-due-return/sections/10-what-shall-i-render.tex"
+sha256 = "11eda4505180705704ca818ba18def383e48593de4aee67b36b7b8c0ca4b97ab"
 kind = "rendered-content"
 owners = ["articles/faith/the-due-return"]
 
 [[files]]
-path = "src/claude/articles/faith/the-due-return/sections/20-the-virtue-annexed-to-justice.tex"
-sha256 = "c7f07e44ef4d5cc9bf7ac36da7f581dd4ce2ae297550c4b17021d31f463119f7"
+path = "src/claude/articles/faith/the-due-return/sections/20-i-will-take-the-chalice.tex"
+sha256 = "41640e8c776869126fe3888603fb4738b896d0499f0896ff0f75890d21fcb8b6"
 kind = "rendered-content"
 owners = ["articles/faith/the-due-return"]
 
 [[files]]
-path = "src/claude/articles/faith/the-due-return/sections/30-what-the-body-knows.tex"
-sha256 = "865624a995cbd9b2332d81a1a2d8bf3849014eb68c09b2bed2f0b0840bb89e8e"
+path = "src/claude/articles/faith/the-due-return/sections/30-the-son-of-thy-handmaid.tex"
+sha256 = "c1be120cc31febd6579aa22716fd75d715a3cdf571088b3b6beb225627961da2"
 kind = "rendered-content"
 owners = ["articles/faith/the-due-return"]
 
 [[files]]
-path = "src/claude/articles/faith/the-due-return/sections/40-sacrifice-visible-and-invisible.tex"
-sha256 = "98f2896a83f44b2c9db214ac7885d3021553570f99919a8041d8d656d37a1610"
+path = "src/claude/articles/faith/the-due-return/sections/40-and-i-will-call-upon-the-name.tex"
+sha256 = "68346f68449bdad19507e843b767f7107c0a893018ad747f25e13c3e4284e1e0"
 kind = "rendered-content"
 owners = ["articles/faith/the-due-return"]
 
 [[files]]
-path = "src/claude/articles/faith/the-due-return/sections/50-a-due-that-cannot-be-compelled.tex"
-sha256 = "161a6e250dc3b0d7a24ee5d0b68ad609ee2e63b9fec716d12040ca57438023be"
+path = "src/claude/articles/faith/the-due-return/sections/50-thou-hast-broken-my-bonds.tex"
+sha256 = "bdfcc4503e80af59162a56be1de60b2e648dc9868d8c4d32e4f935f21ccef708"
 kind = "rendered-content"
 owners = ["articles/faith/the-due-return"]
 
 [[files]]
-path = "src/claude/articles/faith/the-due-return/sections/60-the-open-account.tex"
-sha256 = "2167a021ca073ff857b43e3975bbb6cd8be4f2401aa7ec0b4902aad05a1b475e"
+path = "src/claude/articles/faith/the-due-return/sections/60-i-will-pay-my-vows.tex"
+sha256 = "cc9cf4eb2ecad78035ad3078087b53e357289564ba5848c8e77d245cf5cb1389"
+kind = "rendered-content"
+owners = ["articles/faith/the-due-return"]
+
+[[files]]
+path = "src/claude/articles/faith/the-due-return/sections/70-in-the-midst-of-thee-o-jerusalem.tex"
+sha256 = "777f451e6e1a4e437ae4619e6de07e12612b75e807217eecefcea3e320a73466"
 kind = "rendered-content"
 owners = ["articles/faith/the-due-return"]
 
 [[files]]
 path = "src/claude/articles/faith/the-due-return/sections/90-scope-method-qualifications.tex"
-sha256 = "656825ae9af8a673a7f5a930f3190728eccc15252c45cd9d51f3474d1dfc8a21"
+sha256 = "5059bdeab0191e420263c339a6daa4bb068fd07fda44ddb1f02f5c86f2519783"
 kind = "rendered-content"
 owners = ["articles/faith/the-due-return"]
 
 [[files]]
 path = "src/claude/articles/faith/the-due-return/sections/99-references.tex"
-sha256 = "bc133e4fdcc914b98a0817652c4a7cae13e92ddbaeffbb73ad908c7c8685efd6"
+sha256 = "611c569aec6680684be9727755aa682cacbefa953f392adc4f55eb42c9c66101"
 kind = "rendered-content"
 owners = ["articles/faith/the-due-return"]
 
 [[files]]
 path = "src/claude/articles/faith/the-due-return/web-edition.toml"
-sha256 = "2c9deb8ff11f6164e5aa112ac69785080639e6731318a4e7955818181ecf178f"
+sha256 = "0ef1480e226b4ca87b5f251644cb5c0ae3be7decfcfffb9af0197edba00f1533"
 kind = "rendered-content"
 owners = ["articles/faith/the-due-return"]
 
@@ -2763,6 +2791,126 @@ path = "src/claude/articles/faith/trustful-surrender-to-divine-providence/web-ed
 sha256 = "7ff553c25e873562d552611847f5222541f820b069899243a325190b00591890"
 kind = "rendered-content"
 owners = ["articles/faith/trustful-surrender-to-divine-providence"]
+
+[[files]]
+path = "src/claude/articles/faith/what-the-church-asks/main.tex"
+sha256 = "719ba304f989a907f218b13e34e8fc8c1b54d38698c61ba14c3394f3274df616"
+kind = "publication-main"
+owners = ["articles/faith/what-the-church-asks"]
+
+[[files]]
+path = "src/claude/articles/faith/what-the-church-asks/publication.toml"
+sha256 = "b0b9563e35e6ddc16e0556313e4ac640361d37a70f57cc4fbd6400fc3522eef4"
+kind = "publication-contract"
+owners = ["articles/faith/what-the-church-asks"]
+
+[[files]]
+path = "src/claude/articles/faith/what-the-church-asks/research/cold-review.md"
+sha256 = "102ff0a2080086aa58e84a0804b306a1df540c70a95dca263aa9bef7575dad53"
+kind = "research-record"
+owners = ["articles/faith/what-the-church-asks"]
+
+[[files]]
+path = "src/claude/articles/faith/what-the-church-asks/research/counts.txt"
+sha256 = "277f6a7c917511d1ac37e71024ae403b4181f62d9a01f1c6b9f7df4f6f545abd"
+kind = "research-record"
+owners = ["articles/faith/what-the-church-asks"]
+
+[[files]]
+path = "src/claude/articles/faith/what-the-church-asks/research/scope.md"
+sha256 = "e45e8a610b77786542f7886a831c01bd87b17dc8aa9e8716288216839a2293c7"
+kind = "research-scope"
+owners = ["articles/faith/what-the-church-asks"]
+
+[[files]]
+path = "src/claude/articles/faith/what-the-church-asks/research/source-audit.md"
+sha256 = "faa66468577f0f0863204a6cf9cf827a79edaa0def841ce26f20d41d70e9c430"
+kind = "legacy-source-audit"
+owners = ["articles/faith/what-the-church-asks"]
+
+[[files]]
+path = "src/claude/articles/faith/what-the-church-asks/research/source-bindings.toml"
+sha256 = "04d6f664194797a098d54e5d8e822454bad8d59136f83938383e75596728e6bb"
+kind = "source-binding"
+owners = ["articles/faith/what-the-church-asks"]
+
+[[files]]
+path = "src/claude/articles/faith/what-the-church-asks/sections/00-a-widows-question.tex"
+sha256 = "f7bb93433e30c1ac43adcc26f337b61d37ea31211d26d7069e78257f994a2e69"
+kind = "rendered-content"
+owners = ["articles/faith/what-the-church-asks"]
+
+[[files]]
+path = "src/claude/articles/faith/what-the-church-asks/sections/10-let-us-pray.tex"
+sha256 = "252f80113f438e66aa723c6d46a716607ade896d101d333c120027ae7cc7f542"
+kind = "rendered-content"
+owners = ["articles/faith/what-the-church-asks"]
+
+[[files]]
+path = "src/claude/articles/faith/what-the-church-asks/sections/20-the-same-things.tex"
+sha256 = "6de75250e8680cf4d736bc31e1993f13b99b2eb0142c7b880a19d7cb484eb76b"
+kind = "rendered-content"
+owners = ["articles/faith/what-the-church-asks"]
+
+[[files]]
+path = "src/claude/articles/faith/what-the-church-asks/sections/30-mind-and-body.tex"
+sha256 = "97beefb0b558e52828356b7e60a88391f4b5b9870b79d4506090f7440276d397"
+kind = "rendered-content"
+owners = ["articles/faith/what-the-church-asks"]
+
+[[files]]
+path = "src/claude/articles/faith/what-the-church-asks/sections/40-make-them-ask.tex"
+sha256 = "4eed60af64f073549a964c63b05fa4437b3b44dd3e4b2f907baa4c9e6c3962b6"
+kind = "rendered-content"
+owners = ["articles/faith/what-the-church-asks"]
+
+[[files]]
+path = "src/claude/articles/faith/what-the-church-asks/sections/50-at-the-altar.tex"
+sha256 = "d8d17447a39f07a36de47a146d471fb64873ebdffc3100578d5c41e7c3a1a935"
+kind = "rendered-content"
+owners = ["articles/faith/what-the-church-asks"]
+
+[[files]]
+path = "src/claude/articles/faith/what-the-church-asks/sections/60-stir-up.tex"
+sha256 = "9857f59cf2267c8c0d012a5ae3ece8b1093550dd1e7e6b76fc0c6a09f41a892d"
+kind = "rendered-content"
+owners = ["articles/faith/what-the-church-asks"]
+
+[[files]]
+path = "src/claude/articles/faith/what-the-church-asks/sections/70-with-the-saints.tex"
+sha256 = "1fba4898f22eaef42f5a0424e16f3923a861879df52b9d3d0ddcb346214abb2b"
+kind = "rendered-content"
+owners = ["articles/faith/what-the-church-asks"]
+
+[[files]]
+path = "src/claude/articles/faith/what-the-church-asks/sections/80-praying-a-collect.tex"
+sha256 = "19e7dadf540231715757e1091c4d00874cc0680444476bf0b98f641578d82129"
+kind = "rendered-content"
+owners = ["articles/faith/what-the-church-asks"]
+
+[[files]]
+path = "src/claude/articles/faith/what-the-church-asks/sections/88-the-prayers-in-tables.tex"
+sha256 = "d8fcb9f33f53c6dc6ac267b4d686aea30f4495e4eb0f92ff66edc1f339e34abb"
+kind = "rendered-content"
+owners = ["articles/faith/what-the-church-asks"]
+
+[[files]]
+path = "src/claude/articles/faith/what-the-church-asks/sections/90-scope-method-qualifications.tex"
+sha256 = "f9da42082839bc022d8d8ae7b8c8b9fa705575be8b8ab02b10efaae31b880b03"
+kind = "rendered-content"
+owners = ["articles/faith/what-the-church-asks"]
+
+[[files]]
+path = "src/claude/articles/faith/what-the-church-asks/sections/99-references.tex"
+sha256 = "35eb5d4e7246967098e7f17c05cd68dd2509af5b8b156029023b4f0849540274"
+kind = "rendered-content"
+owners = ["articles/faith/what-the-church-asks"]
+
+[[files]]
+path = "src/claude/articles/faith/what-the-church-asks/web-edition.toml"
+sha256 = "ff6d9fcec02e0a791b9493613f4ebe600e156dfdd71dae3762a0807e0016683e"
+kind = "rendered-content"
+owners = ["articles/faith/what-the-church-asks"]
 
 [[files]]
 path = "src/claude/articles/scripture/abraham-and-the-daylight-stars/format.tex"
@@ -3936,133 +4084,145 @@ owners = ["biographies/saint-robert-bellarmine"]
 
 [[files]]
 path = "src/claude/biographies/saint-thomas-aquinas/main.tex"
-sha256 = "739c26b7b39d12402fa019fa9d5ffcfa7ca738fe5a8558c36cc501b1bc3e913a"
+sha256 = "df3c4707c15eab55a69303e5a270f7a0cae66e409d6b6dc62cc9cc8aca3a5724"
 kind = "publication-main"
 owners = ["biographies/saint-thomas-aquinas"]
 
 [[files]]
 path = "src/claude/biographies/saint-thomas-aquinas/publication.toml"
-sha256 = "8713745683861c37c9958f80261d40b00e43c4618ed92cf205704551fd40b89f"
+sha256 = "eabe023e297e18d7881f13c392afcd40aeb4fc36566e9edd73b7407bddeeb2f1"
 kind = "publication-contract"
 owners = ["biographies/saint-thomas-aquinas"]
 
 [[files]]
 path = "src/claude/biographies/saint-thomas-aquinas/research/chronology.md"
-sha256 = "311d3311d0a51aa4fb2da27531c0d56a01811f48fb42cc00d11d4ab7f9e62e81"
+sha256 = "caafba095e8eb87cdee83087addd7134c60b2474b78c6a9a640d65d7b7ef2267"
+kind = "research-record"
+owners = ["biographies/saint-thomas-aquinas"]
+
+[[files]]
+path = "src/claude/biographies/saint-thomas-aquinas/research/cold-review.md"
+sha256 = "d6804c63f5fc9b3148c6242d99aa8e4680e487345199515b71177462a5416daf"
 kind = "research-record"
 owners = ["biographies/saint-thomas-aquinas"]
 
 [[files]]
 path = "src/claude/biographies/saint-thomas-aquinas/research/scope.md"
-sha256 = "9b061cf0241d2cb7fef56f5775a971a757b1c02e26cb97a4ebabf72f56dd3ea5"
+sha256 = "c37dbfeb3bf9ae524c568ddde7162f15006e95356cf6a1e38f78f9e9e7061cc8"
 kind = "research-scope"
 owners = ["biographies/saint-thomas-aquinas"]
 
 [[files]]
 path = "src/claude/biographies/saint-thomas-aquinas/research/source-audit.md"
-sha256 = "c1ed25b2f2a191f053be66541a08f99e7bf9e096542475afa030636498b7c390"
+sha256 = "baab7e8ea06e4f3b31252f521bb24838be695d50df1a93034b4681f868eabf45"
 kind = "legacy-source-audit"
 owners = ["biographies/saint-thomas-aquinas"]
 
 [[files]]
 path = "src/claude/biographies/saint-thomas-aquinas/research/source-bindings.toml"
-sha256 = "d7217ea031ac25afd1ef71ed1ae1315ca09fcf94bbc14a30d7b812baf48c589c"
+sha256 = "0c339e42fbbf90fcff525da6aeb635b8bcf02af335e0171b0238ce8979d4ad85"
 kind = "source-binding"
 owners = ["biographies/saint-thomas-aquinas"]
 
 [[files]]
-path = "src/claude/biographies/saint-thomas-aquinas/research/staleness-review-2026-07-29.md"
-sha256 = "d8b3a20c592b45f9a10464d67cad5124c6f55a4f4b5f136486effdc1e667e726"
-kind = "research-record"
-owners = ["biographies/saint-thomas-aquinas"]
-
-[[files]]
 path = "src/claude/biographies/saint-thomas-aquinas/research/tradition-audit.md"
-sha256 = "a3b4476a81a9d8905328f87e0a5a93e29985f8c7f17ebe4a9f1e357730444212"
+sha256 = "a8536be2371faaccd915332b2789be9578458d977a06a15292b838c345c0f575"
 kind = "research-record"
 owners = ["biographies/saint-thomas-aquinas"]
 
 [[files]]
-path = "src/claude/biographies/saint-thomas-aquinas/sections/00-question.tex"
-sha256 = "3fa65e377ef4eebe29f300419cc12d3a177e752db3dabd2e4a52b2e99e484703"
+path = "src/claude/biographies/saint-thomas-aquinas/sections/00-what-naples-remembered.tex"
+sha256 = "edcdf9ef1b5589d0a31e051cf4922c9817a310509930aa362bab75917d025743"
 kind = "rendered-content"
 owners = ["biographies/saint-thomas-aquinas"]
 
 [[files]]
-path = "src/claude/biographies/saint-thomas-aquinas/sections/10-aquino.tex"
-sha256 = "54f02e32c611a29cda538f8e74393148366af8ec2aff2353648cef2650660392"
+path = "src/claude/biographies/saint-thomas-aquinas/sections/10-the-house-of-aquino.tex"
+sha256 = "d4d36bfcc39f9a99f4336dd975f4cbd7c0928ee20dd306d5629ca25c7269e320"
 kind = "rendered-content"
 owners = ["biographies/saint-thomas-aquinas"]
 
 [[files]]
-path = "src/claude/biographies/saint-thomas-aquinas/sections/100-conclusion.tex"
-sha256 = "ec249d3e2572d48cf59c741d96d590a40a3b9eed374329e8bf158451b1244eb9"
+path = "src/claude/biographies/saint-thomas-aquinas/sections/100-naples.tex"
+sha256 = "496b6898a9c7e655315f800b8b34fa3c2eb691a55a55bd8d11a6207857c4edd0"
 kind = "rendered-content"
 owners = ["biographies/saint-thomas-aquinas"]
 
 [[files]]
-path = "src/claude/biographies/saint-thomas-aquinas/sections/110-scope-chronology-evidence.tex"
-sha256 = "b8bf72b2787643e1aad30c91533d8128031c59ea034cb691202a5e4b0fe1fb72"
+path = "src/claude/biographies/saint-thomas-aquinas/sections/110-the-road-to-lyon.tex"
+sha256 = "20f595cf8fb0678c6f52db59af086bf8f95c4cf8d8d436c6bd5db47650d79ac9"
 kind = "rendered-content"
 owners = ["biographies/saint-thomas-aquinas"]
 
 [[files]]
-path = "src/claude/biographies/saint-thomas-aquinas/sections/120-references.tex"
-sha256 = "813e5264cf8d4ef148c197c327271c7a437a813ac8bb5a14255d13a4a9d534ed"
+path = "src/claude/biographies/saint-thomas-aquinas/sections/120-after-his-death.tex"
+sha256 = "aa2f8e1f330ca0ccd3051db710901b6cc91f80e448e5db1578019024a146d33b"
 kind = "rendered-content"
 owners = ["biographies/saint-thomas-aquinas"]
 
 [[files]]
-path = "src/claude/biographies/saint-thomas-aquinas/sections/20-paris-cologne.tex"
-sha256 = "de99b996bb35055e817d6b1f6eb200a96e2069e5bc60587e3ca88a6141d70525"
+path = "src/claude/biographies/saint-thomas-aquinas/sections/170-scope-chronology-evidence.tex"
+sha256 = "aab4e58425f4e3c03e244868b095171860ce42602f99d20f178f165155dbc718"
 kind = "rendered-content"
 owners = ["biographies/saint-thomas-aquinas"]
 
 [[files]]
-path = "src/claude/biographies/saint-thomas-aquinas/sections/30-master.tex"
-sha256 = "907a9c1b9163852b1ab33387b148baddaca16b568b56fcb4423697e2b58b546b"
+path = "src/claude/biographies/saint-thomas-aquinas/sections/180-references.tex"
+sha256 = "27fe7260097ec49e714324ef8930ff040b455e43898ea8e6f770591627e7b5f4"
 kind = "rendered-content"
 owners = ["biographies/saint-thomas-aquinas"]
 
 [[files]]
-path = "src/claude/biographies/saint-thomas-aquinas/sections/40-italy.tex"
-sha256 = "618a5a3fe35e80c71d556171dbcf0c595f823a6296a8a8bab8ee7ec516dd2965"
+path = "src/claude/biographies/saint-thomas-aquinas/sections/20-the-white-habit.tex"
+sha256 = "ca79346a00e961bf17643ff722c33bf7dfb7634c48193b9f1a3059958fb9a418"
 kind = "rendered-content"
 owners = ["biographies/saint-thomas-aquinas"]
 
 [[files]]
-path = "src/claude/biographies/saint-thomas-aquinas/sections/50-second-paris.tex"
-sha256 = "7339e57facaaf6b4a52f1d6f8037da22430c155386e4cea6032d89f1c0739913"
+path = "src/claude/biographies/saint-thomas-aquinas/sections/30-the-dumb-ox.tex"
+sha256 = "2f6f79c5f9d96e10612434dafa2572c0582b09ccd190d9a0b8b7f839be0bef9c"
 kind = "rendered-content"
 owners = ["biographies/saint-thomas-aquinas"]
 
 [[files]]
-path = "src/claude/biographies/saint-thomas-aquinas/sections/60-naples-end.tex"
-sha256 = "c6c1f90cf41f2500f6d9f66374739d3ab9e8d45a8b7d6c86a331eab236c55426"
+path = "src/claude/biographies/saint-thomas-aquinas/sections/40-master-at-paris.tex"
+sha256 = "fbbdaeb359d6ecd3cfe7bfdca5aaf25be91c31b7b72168aaf2950f84a8a114ca"
 kind = "rendered-content"
 owners = ["biographies/saint-thomas-aquinas"]
 
 [[files]]
-path = "src/claude/biographies/saint-thomas-aquinas/sections/70-aftermath.tex"
-sha256 = "b8a60ceeedef7339ca981e35ededff51a3e01b115600c58ef7b4d3c623d71f3e"
+path = "src/claude/biographies/saint-thomas-aquinas/sections/50-for-pope-and-brethren.tex"
+sha256 = "a6cd26fe1c9fb66de0baf51ac48c087974b89ea84c21fd4236791172fd93b2eb"
 kind = "rendered-content"
 owners = ["biographies/saint-thomas-aquinas"]
 
 [[files]]
-path = "src/claude/biographies/saint-thomas-aquinas/sections/80-traditions.tex"
-sha256 = "5e8c0927e6512f4a413932a822f7f927b3a19f2ffeae7feaa35b9a75451da3e0"
+path = "src/claude/biographies/saint-thomas-aquinas/sections/60-corpus-christi.tex"
+sha256 = "f5f27156099e834816e99b491f347fff7a15349dc61ceac735aa209c86b7af02"
 kind = "rendered-content"
 owners = ["biographies/saint-thomas-aquinas"]
 
 [[files]]
-path = "src/claude/biographies/saint-thomas-aquinas/sections/90-reception.tex"
-sha256 = "d4050a5ad903c995e599814eacb1d4dfbe7eeb401d2c26e40e121a769371da8c"
+path = "src/claude/biographies/saint-thomas-aquinas/sections/70-a-book-for-beginners.tex"
+sha256 = "e97ddf13db649b1bd74292a4d2d03a94bac901989466c40ad3f5246730096b18"
+kind = "rendered-content"
+owners = ["biographies/saint-thomas-aquinas"]
+
+[[files]]
+path = "src/claude/biographies/saint-thomas-aquinas/sections/80-paris-again.tex"
+sha256 = "376529823740b5ed60f68d94154cfe5eee8e38d0950e0a6191f03c1983044978"
+kind = "rendered-content"
+owners = ["biographies/saint-thomas-aquinas"]
+
+[[files]]
+path = "src/claude/biographies/saint-thomas-aquinas/sections/90-how-he-lived.tex"
+sha256 = "7334329d7c03d0e8c49fa0e1fb68a3e86b5c50c0c7b7ea0659dc63fb63f2d9e5"
 kind = "rendered-content"
 owners = ["biographies/saint-thomas-aquinas"]
 
 [[files]]
 path = "src/claude/biographies/saint-thomas-aquinas/web-edition.toml"
-sha256 = "2e7693a9bd5258738bc8d280f233bf5788d390269281cf9b6774faf3f494fe2e"
+sha256 = "6979c1caf274026f4d85146a23cad728fe429e25b3a514169ff6f4a53fcb3a16"
 kind = "rendered-content"
 owners = ["biographies/saint-thomas-aquinas"]
 
@@ -17778,7 +17938,7 @@ owners = ["theology/angelology"]
 
 [[files]]
 path = "src/claude/theology/angelology/web-edition.toml"
-sha256 = "294207370c5c1d449ebcbd8200f7cabe3817c3820ff9a5733fb55fde5e659c19"
+sha256 = "de536491d666d7821b3107e771c7e53f8c6601869c959b6930518f2ac41687d9"
 kind = "rendered-content"
 owners = ["theology/angelology"]
 
@@ -18951,3 +19111,219 @@ path = "src/claude/theology/mariology/rosary/web-edition.toml"
 sha256 = "c56b2ee2b382a560dd74e779a6f870118604c455656b48e875ed1e704a552d6f"
 kind = "rendered-content"
 owners = ["theology/mariology/rosary"]
+
+[[files]]
+path = "src/claude/theology/virtues/appendices/90-scope-corpus-taxonomy.tex"
+sha256 = "3cf42a26f9902389a15ea85516aa80e4a34036eafa2c425e2aefc8bd083f7b1b"
+kind = "rendered-content"
+owners = ["theology/virtues"]
+
+[[files]]
+path = "src/claude/theology/virtues/appendices/91-census.tex"
+sha256 = "b2729acb6c5cf845077e97b7911a0617ec4c6560e4a4f326ea92addeda609537"
+kind = "rendered-content"
+owners = ["theology/virtues"]
+
+[[files]]
+path = "src/claude/theology/virtues/appendices/99-references.tex"
+sha256 = "e081b0c4f0f23fc85319caab250a01ddb1421847e049f7928bb071df9e387a46"
+kind = "rendered-content"
+owners = ["theology/virtues"]
+
+[[files]]
+path = "src/claude/theology/virtues/format.tex"
+sha256 = "6240779d6be29941b3b40b29cb1fb3245ae0ed13dc0208657d4577e32334a849"
+kind = "rendered-content"
+owners = ["theology/virtues"]
+
+[[files]]
+path = "src/claude/theology/virtues/main.tex"
+sha256 = "4246b596a63713aebf07b6d86aab4acaf7ff5d8378c86355cda235daad97727d"
+kind = "publication-main"
+owners = ["theology/virtues"]
+
+[[files]]
+path = "src/claude/theology/virtues/publication.toml"
+sha256 = "4704abe73059184b2967289a7a7f742c6050f83d018ab228abc0aa967d5b27c0"
+kind = "publication-contract"
+owners = ["theology/virtues"]
+
+[[files]]
+path = "src/claude/theology/virtues/research/cold-review-1.md"
+sha256 = "2d0baf4049e9e3a73a59fc65423600c44dec247d49b6fd416981506f349aa334"
+kind = "research-record"
+owners = ["theology/virtues"]
+
+[[files]]
+path = "src/claude/theology/virtues/research/cold-review-2.md"
+sha256 = "d8db0f3b469ba92fb9a22d2a01a2bd39f399feca045e1f78c4873d3c62080b52"
+kind = "research-record"
+owners = ["theology/virtues"]
+
+[[files]]
+path = "src/claude/theology/virtues/research/cold-review-3.md"
+sha256 = "6f38b82e1bf543fb775c04fe1864ac4df4385ed18426cf924b29c3dcc878d7e1"
+kind = "research-record"
+owners = ["theology/virtues"]
+
+[[files]]
+path = "src/claude/theology/virtues/research/cold-review-4.md"
+sha256 = "eb2d4a631264168fd711b4017948e080844353de51cfa76b4b23681f79a67c74"
+kind = "research-record"
+owners = ["theology/virtues"]
+
+[[files]]
+path = "src/claude/theology/virtues/research/cold-review-5.md"
+sha256 = "935e83985abcaaed95101d337d2e0a8b2e88b1c6b9cc30f8784d34678bf03a85"
+kind = "research-record"
+owners = ["theology/virtues"]
+
+[[files]]
+path = "src/claude/theology/virtues/research/scope.md"
+sha256 = "9e70b2b68bb942da49195baee788ef13606152e3f4871b8c75740308ce631202"
+kind = "research-scope"
+owners = ["theology/virtues"]
+
+[[files]]
+path = "src/claude/theology/virtues/research/source-audit.md"
+sha256 = "9d08cac0e508109b5ed87104453d29f566d6ff9e68a5ff7f129f34b13673c360"
+kind = "legacy-source-audit"
+owners = ["theology/virtues"]
+
+[[files]]
+path = "src/claude/theology/virtues/research/source-bindings.toml"
+sha256 = "de2255621039e2e130d5958465df3438e48c8694d3747e927c847eecbe8bc2f6"
+kind = "source-binding"
+owners = ["theology/virtues"]
+
+[[files]]
+path = "src/claude/theology/virtues/research/terminology-audit.md"
+sha256 = "f6517855076e187e9b283f2f042b28f1df55604ca86c6918553cb5b3b79e78ce"
+kind = "research-record"
+owners = ["theology/virtues"]
+
+[[files]]
+path = "src/claude/theology/virtues/research/virtue-inventory.md"
+sha256 = "9609741a33b32bf673d9cc22088bae3b5f563790bbacc70138da6b2ab5d0ee37"
+kind = "research-record"
+owners = ["theology/virtues"]
+
+[[files]]
+path = "src/claude/theology/virtues/sections/10-what-a-virtue-is.tex"
+sha256 = "fa5db565988b76ae23f95c7b6f7fe0c34053bc1a533b4f9fcd563f90c0f4b96f"
+kind = "rendered-content"
+owners = ["theology/virtues"]
+
+[[files]]
+path = "src/claude/theology/virtues/sections/12-learned-and-given.tex"
+sha256 = "676c2c297c63ab56e8c3a58875925892b921a2491faa2e24dca9259a0a463e77"
+kind = "rendered-content"
+owners = ["theology/virtues"]
+
+[[files]]
+path = "src/claude/theology/virtues/sections/20-faith.tex"
+sha256 = "0bfe2c2187dd705aa1fafbe4012d6b44dbe45a6d1cc883a86e5a849b68dd1d97"
+kind = "rendered-content"
+owners = ["theology/virtues"]
+
+[[files]]
+path = "src/claude/theology/virtues/sections/21-hope.tex"
+sha256 = "d060b8907b8f478191fd27b9c666a345abfb2b15ce032c4f4c38258a628c29c0"
+kind = "rendered-content"
+owners = ["theology/virtues"]
+
+[[files]]
+path = "src/claude/theology/virtues/sections/22-charity.tex"
+sha256 = "1eb7ac8f35a65f678ae686bf95aeddbe7fbbbdd8e82b609947e0b27fa444e0ed"
+kind = "rendered-content"
+owners = ["theology/virtues"]
+
+[[files]]
+path = "src/claude/theology/virtues/sections/30-the-four-cardinal-virtues.tex"
+sha256 = "915d6b38aa4bc031a385e5347b4f577a3b22e354ace2dce4300a8759c3420199"
+kind = "rendered-content"
+owners = ["theology/virtues"]
+
+[[files]]
+path = "src/claude/theology/virtues/sections/40-prudence.tex"
+sha256 = "4f9a1f9a769bbd3c5a728d00ef27b187c3f7c5304895ac580ce33ed421fdef5f"
+kind = "rendered-content"
+owners = ["theology/virtues"]
+
+[[files]]
+path = "src/claude/theology/virtues/sections/50-justice.tex"
+sha256 = "d5af0c373b57b4533e4318c70c1496c39df0a2d0729e5057345935fe6b33bdce"
+kind = "rendered-content"
+owners = ["theology/virtues"]
+
+[[files]]
+path = "src/claude/theology/virtues/sections/52-religion.tex"
+sha256 = "0513273c1c33fe700810c721fb7839c55a13075d0ea0bbde651e9c89667fe2f8"
+kind = "rendered-content"
+owners = ["theology/virtues"]
+
+[[files]]
+path = "src/claude/theology/virtues/sections/54-parents-rulers-and-benefactors.tex"
+sha256 = "b8dee125216a9de680166501201ed604a9ce13e9b3e6b78b52ce8abb2ea199d9"
+kind = "rendered-content"
+owners = ["theology/virtues"]
+
+[[files]]
+path = "src/claude/theology/virtues/sections/56-truth-affability-and-liberality.tex"
+sha256 = "dcbe98afee488f836f5bfcea4f653d3d8abb4d3aeec271790ee771e384cff0ca"
+kind = "rendered-content"
+owners = ["theology/virtues"]
+
+[[files]]
+path = "src/claude/theology/virtues/sections/60-fortitude.tex"
+sha256 = "eb3e37e03f78c1a5498ead335b18704ea10880e5660b702df352d2e6ba20884c"
+kind = "rendered-content"
+owners = ["theology/virtues"]
+
+[[files]]
+path = "src/claude/theology/virtues/sections/70-temperance.tex"
+sha256 = "bcec72170e8a9e8b925d7d3f7c31923445a4c87a7a8281c142d01730aedff30c"
+kind = "rendered-content"
+owners = ["theology/virtues"]
+
+[[files]]
+path = "src/claude/theology/virtues/sections/72-continence-clemency-and-meekness.tex"
+sha256 = "6e5ef6b2576592b35d88b8b7752deee707cd95303b0fe2538f6c4a2defdafb3d"
+kind = "rendered-content"
+owners = ["theology/virtues"]
+
+[[files]]
+path = "src/claude/theology/virtues/sections/74-modesty.tex"
+sha256 = "c6d35fb273908b0289235f088b12ccd06652bf694f5371bcdd6759fe6128e0ba"
+kind = "rendered-content"
+owners = ["theology/virtues"]
+
+[[files]]
+path = "src/claude/theology/virtues/sections/80-remaining-moral-virtues.tex"
+sha256 = "4b355aa750e8aaa16769c673146e070a516938eac9dab75f889cca97379ea747"
+kind = "rendered-content"
+owners = ["theology/virtues"]
+
+[[files]]
+path = "src/claude/theology/virtues/sections/84-remaining-intellectual-virtues.tex"
+sha256 = "d72eff68bc7358dd1db46c3c462b33a635ba7e2c4bcf09b8e60cb15f8ce12060"
+kind = "rendered-content"
+owners = ["theology/virtues"]
+
+[[files]]
+path = "src/claude/theology/virtues/sections/88-near-the-virtues.tex"
+sha256 = "911775f90b0a95c48a6f1f8808c98b57ca94e89a449ae6d00e2d834df1ac0f70"
+kind = "rendered-content"
+owners = ["theology/virtues"]
+
+[[files]]
+path = "src/claude/theology/virtues/sections/90-growing-in-virtue.tex"
+sha256 = "e1840e354f5bc64b85646ba8a4d56805bd2cbf6814ea31e1bf50f614eaa25c37"
+kind = "rendered-content"
+owners = ["theology/virtues"]
+
+[[files]]
+path = "src/claude/theology/virtues/web-edition.toml"
+sha256 = "42a0d05d06a6050dcee544b8b179580e0c22b2486cdf90ebb02aa2f59e3cd13e"
+kind = "rendered-content"
+owners = ["theology/virtues"]

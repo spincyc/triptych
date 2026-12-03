@@ -1,8 +1,8 @@
 classification_schema = 1
 record_type = "publication-source-classification-review"
-audited_on = "2026-12-02"
-publication_snapshot = "sha256:cbdc8442f2e5599c2f8fd7cb18d5f4b23497fdc71d78a209bd3b214d1b53c32a"
-classification_snapshot = "sha256:386ca3f0e50de30e0b9e5c6ded522e57e266e34e079698587e2634ddba59f169"
+audited_on = "2026-12-03"
+publication_snapshot = "sha256:3c13e5b4fec5e030fe80e51412e048f5a9065095d44d7872eef9605b8b271b6a"
+classification_snapshot = "sha256:ba05bb4eb680a9fa1d3d80681825897950cf8b6129abcd93f4a8a60770a6c7f3"
 
 [[classifications]]
 document = "articles/canon-law/clerical-celibacy-chastity-and-continence"
@@ -14,11 +14,11 @@ source_categories = ["canon-law", "classical", "finding-aid", "historical-primar
 
 [[classifications]]
 document = "articles/faith/against-the-instrumentalists"
-source_categories = ["institutional-current", "magisterial", "scholastic", "secondary"]
+source_categories = ["historical-primary", "magisterial", "patristic", "scholastic", "scripture"]
 
 [[classifications]]
 document = "articles/faith/at-the-end-of-every-why"
-source_categories = ["magisterial", "patristic", "prayer-devotional", "scholastic", "scripture"]
+source_categories = ["classical", "historical-primary", "magisterial", "patristic", "prayer-devotional", "scholastic", "scripture", "secondary"]
 
 [[classifications]]
 document = "articles/faith/council-missal-and-crisis"
@@ -46,11 +46,11 @@ source_categories = ["archival-material", "canon-law", "finding-aid", "historica
 
 [[classifications]]
 document = "articles/faith/in-defense-of-the-particular"
-source_categories = ["liturgical", "magisterial", "scholastic", "scripture"]
+source_categories = ["historical-primary", "liturgical", "magisterial", "patristic", "scholastic", "scripture", "secondary"]
 
 [[classifications]]
 document = "articles/faith/ontological-vertigo"
-source_categories = ["classical", "magisterial", "patristic", "scholastic", "scripture", "secondary"]
+source_categories = ["historical-primary", "liturgical", "magisterial", "patristic", "scholastic", "scripture"]
 
 [[classifications]]
 document = "articles/faith/that-great-and-terrible-commerce"
@@ -58,11 +58,15 @@ source_categories = ["canon-law", "finding-aid", "liturgical", "magisterial", "p
 
 [[classifications]]
 document = "articles/faith/the-due-return"
-source_categories = ["canon-law", "finding-aid", "magisterial", "patristic", "scholastic", "scripture"]
+source_categories = ["liturgical", "magisterial", "patristic", "scholastic", "scripture", "secondary"]
 
 [[classifications]]
 document = "articles/faith/trustful-surrender-to-divine-providence"
 source_categories = ["finding-aid", "historical-primary", "magisterial", "patristic", "prayer-devotional", "scholastic", "scripture", "secondary"]
+
+[[classifications]]
+document = "articles/faith/what-the-church-asks"
+source_categories = ["liturgical", "patristic", "scholastic", "scripture"]
 
 [[classifications]]
 document = "articles/scripture/abraham-and-the-daylight-stars"
@@ -98,7 +102,7 @@ source_categories = ["archival-material", "finding-aid", "historical-primary", "
 
 [[classifications]]
 document = "biographies/saint-thomas-aquinas"
-source_categories = ["archival-material", "classical", "finding-aid", "historical-primary", "institutional-current", "liturgical", "magisterial", "prayer-devotional", "scholastic", "scripture", "secondary"]
+source_categories = ["canon-law", "historical-primary", "institutional-current", "liturgical", "magisterial", "prayer-devotional", "scholastic", "scripture"]
 
 [[classifications]]
 document = "biographies/tertullian"
@@ -303,3 +307,7 @@ source_categories = ["historical-primary", "institutional-current", "liturgical"
 [[classifications]]
 document = "theology/mariology/rosary"
 source_categories = ["canon-law", "historical-primary", "institutional-current", "liturgical", "magisterial", "patristic", "prayer-devotional", "scripture", "secondary"]
+
+[[classifications]]
+document = "theology/virtues"
+source_categories = ["canon-law", "classical", "institutional-current", "magisterial", "patristic", "scholastic", "scripture"]
