@@ -339,3 +339,41 @@ conversion and its review are later stages.
 **For the study's owner (not repaired here).** `sections/90-apparatus.tex` still says that the Sundays of
 Advent are preferred to any occurring feast, without the exception for the Immaculate Conception, as
 derive-synthesis iteration 1 reported. It does not affect 13 December.
+
+## Install-publication, iteration 0 (3 December 2026)
+
+**Completed reviews.** The run's recorded results. The SHA-256 is that of the accepting result. Every
+recorded result file still has its recorded hash, and the five review seals, recomputed with the
+pipeline's own commands, equal the inputs the accepting reviews sealed.
+
+| Review | Iterations and dispositions | Accepting result SHA-256 |
+| --- | --- | --- |
+| Research review | 0 changes required (4 blocking, 8 advisories); 1 pass, 5 advisories | `c271a41df88b007fcd9c63014a3dfaa68c2e42bf1d8d6ccd7a57ceccee7e5b1c` |
+| Study review | 0 changes required (5 blocking, 8 advisories); 1 changes required (1 blocking, 8 advisories); 2 pass, 5 advisories | `938e8cf4d8ab81813dcdecf5a87d0be174cb81d729c089e7dcee46061faee6c1` |
+| Synthesis review | 0 changes required (1 blocking, 6 advisories); 1 pass, 4 advisories | `218ded5d08569498c202117e6ad55288524983b28f06a99028110ebfc6f77817` |
+| Homily review | 0 changes required (2 blocking, 3 advisories, 1 accepted, 1 observation); 1 pass, 5 advisories | `1ca742a9107fdadc8af4137ab839332e3b66f669c907f5cb3c08989983119081` |
+| Artifact gates | 0 pass | `97af5c9c6c70bfc4459030f6b4c4d3ef1c5d44f458a9759ff4ab5fcbb5607d3c` |
+| Web review | 0 pass, 3 advisories | `6f91f842ea0964de9d640734a7cca5599ac0ae6e7caf200276688981fbf316f4` |
+
+**Web edition.** A fresh conversion of the study is byte-identical to the reviewed one (SHA-256
+`b10de1bb2f3d5569bdf8b647befcf40a969ebd2283108c1e9593adedff99d41c`, as in
+`research/web-artifact.json`). `web-edition.toml` records web review 0 as the study reader's inspection.
+No review of the synthesis and homily conversions ran, so those readers are converter-verified only.
+
+**Release records and catalog.** `make add-publication` created the three release records, each `alpha`
+under `perpetual-public-repository-2026`. In `library/traditional-latin-mass.md`, row 03's Claude cell,
+until now `Planned`, links the three readers, and the page has one `claude:` marker for the leaf. The
+other providers' cells and markers are unchanged. No PDF was built or linked.
+
+**Checks run before the shared records were refreshed.** `tools/tpt web-edition check --leaf`: 3 readers
+convert with every fidelity audit. `scripts/_proper_study.py check`, publication phase, with the options of
+the publication gate: passed.
+
+**Shared records.** The Claude publication inventory, its classification review, the browser-product
+descriptor and the release bindings are refreshed after this entry is written, because some of them bind
+this file. The stage's result reports their outcomes. The source-family ledger is current and unchanged.
+
+**Standing findings.** WEB-001 (a second difference between the Missal's Gospel and the Vulgate, *ad
+Ioannem*, is not named) and WEB-003 (RG and RGMR are not expanded) stand for the study, and WEB-002 (no
+row for the Alleluia in the date table) for the shared calendar record. They and the advisories of the
+other reviews are in `evaluations/blocking-findings-v1.toml`.

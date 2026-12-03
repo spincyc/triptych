@@ -1,11 +1,11 @@
 inventory_schema = 1
 record_type = "publication-source-inventory"
 provider = "claude"
-audited_on = "2026-12-02"
+audited_on = "2026-12-03"
 discovery_rule = "src/claude/**/main.tex"
-publication_count = 75
-source_surface_file_count = 3003
-snapshot = "sha256:29def135678b8e924fcded8b4ecd472796bd4bf640b128bd692ab099cf324106"
+publication_count = 76
+source_surface_file_count = 3040
+snapshot = "sha256:0b866d3b965c767a501c23372137ead53579842ecc434e4829715990f4d602fe"
 
 [[owners]]
 id = "owner.articles.faith.four-last-things"
@@ -435,6 +435,17 @@ inventory_state = "sources-categorized"
 source_categories = ["finding-aid", "historical-primary", "institutional-current", "liturgical", "patristic", "repository-internal", "scholastic", "scripture", "secondary"]
 [[documents.record_owners]]
 id = "liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent"
+relationship = "local"
+
+[[documents]]
+id = "liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent"
+main = "src/claude/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/main.tex"
+publication_kind = "canonical"
+source_mode = "local"
+inventory_state = "sources-categorized"
+source_categories = ["finding-aid", "historical-primary", "institutional-current", "liturgical", "patristic", "repository-internal", "scholastic", "scripture", "secondary"]
+[[documents.record_owners]]
+id = "liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent"
 relationship = "local"
 
 [[documents]]
@@ -6099,6 +6110,228 @@ path = "src/claude/liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-
 sha256 = "e1899e6b96a7381350ca12133587c2dd04e2636964e156652b9c7c53b7e5767e"
 kind = "rendered-content"
 owners = ["liturgy/roman-rite/1962/propers/temporal/02-second-sunday-of-advent"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/evaluations/blocking-findings-v1.toml"
+sha256 = "f87dd6a06c08c85608e4966d2c1320192a9a0db69290e8b3d5e9adcba3451ccb"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/generated/scriptural-date-location-page.tex"
+sha256 = "c23eeb7d0c6ad31f1394a8edc64ca010a8ac0819278f0845c7b6ae529e61151c"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/generated/scriptural-date-location.tex"
+sha256 = "5568eb56004fd6ebff84d358fc1d8611dd63798571325dfa37eecb1947480c81"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/homily.tex"
+sha256 = "9cc25de886d4067d9e23595ea2251cf4475c85c46eeef5452c2c11c15f74759a"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/main.tex"
+sha256 = "3f0245f39a4b403343c46f0a6481768c3a6af8b1f28cdbc6572e7969fff329f1"
+kind = "publication-main"
+owners = ["liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/proper-components.toml"
+sha256 = "6a0f06356be485ee979aa98a305c04ee81bd549ac218620d06df4d49a3ede459"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/propers/retrieved.txt"
+sha256 = "4bfb3f14867e57a235cc917f0497f48a050459a08c7524e21857448116d53b36"
+kind = "local-evidence-payload"
+owners = ["liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/propers/verified.md"
+sha256 = "4dff820df6ddcd28cf9c4187c68a60e483556914d13e5c41c04d66164c2b6762"
+kind = "proper-verification"
+owners = ["liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/publication.toml"
+sha256 = "fbfc7041f8b81cc08f0ef9823bb7f384f50167feedcd3cb60706ad68ccc313f0"
+kind = "publication-contract"
+owners = ["liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/research/chronology-annotations.tex"
+sha256 = "ca724f20ca9eddd717922c99512c2777340b59c2aec6c23941d40902daa1da6e"
+kind = "research-record"
+owners = ["liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/research/chronology-table.tex"
+sha256 = "0f11854d79e4a9378292e293976f4e0cc9a9a51163035e2f32443742e941f0a7"
+kind = "research-record"
+owners = ["liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/research/chronology.toml"
+sha256 = "211ce1ef29bb5c0f5d19172a41a8653d8a104ce85cf023ee82bd2ff4d8e9dea0"
+kind = "research-record"
+owners = ["liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/research/context.md"
+sha256 = "9ea364c26eb0e7a72f51ee01a12e0ae5dac0f15e1f641cd0eadd0784cb0bc6cb"
+kind = "research-record"
+owners = ["liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/research/interpretations.md"
+sha256 = "407ce45c8dbb547bc0043a151672cfbc84e5dad4cf842531d2c63663f0ec9f9d"
+kind = "research-record"
+owners = ["liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/research/production-review.md"
+sha256 = "770019fcf6d74a1130f1403bc5344c2e089af34e8131f1ab40f5e2417f4d286b"
+kind = "research-record"
+owners = ["liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/research/review-dependencies.toml"
+sha256 = "106b464d3251a0d5687931c43b6255731d0613b959f6b9e17a5b2a8954bf075f"
+kind = "research-record"
+owners = ["liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/research/scope.md"
+sha256 = "1f22a0d94f97af253b5ead4fe905819a8bbecc812430037a2b44cd21bedb0aea"
+kind = "research-scope"
+owners = ["liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/research/source-bindings.toml"
+sha256 = "b332298b6bc559010124d217e853b7873000a907d9a6ac994bb3de0f475b25af"
+kind = "source-binding"
+owners = ["liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/research/source-dispositions.toml"
+sha256 = "2aa61f940e28a3cf8d0d2dfc5ef6d1b8b143356509600b0dcc5cbbfe5903455b"
+kind = "research-record"
+owners = ["liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/sections/00-opening.tex"
+sha256 = "ea6326deee9e0a8496e22be92e514a2d569a2c2eb86025427e7dd10cb286556b"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/sections/05-appointed-texts.tex"
+sha256 = "16eda02f415e069841e0f9201355fb22762d40d875272f4afa2f2b53f99168ec"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/sections/10-each-element.tex"
+sha256 = "ca24cd4a06e527433ae884c6f5957b17a2f774af433881ce02712183d0606b5c"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/sections/20-near-and-unknown.tex"
+sha256 = "99295544b5c2954fd2fa907a72909cc5e1d2ef16423df1e98dff2ce96872e7bf"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/sections/30-humility-makes-the-way.tex"
+sha256 = "19162cfe31b711551b6ab97579ce970e5023044308fc53538921f9277e8b48ff"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/sections/40-thanks-and-asking.tex"
+sha256 = "f7a969097f4f5ff0f6c2b0e8c7e6d210ef9d4ee9807790a329c4c47d3fe34c9b"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/sections/50-courage-before-the-judge.tex"
+sha256 = "3c8584660b06d3e39fd3e6eb40b63811d8049e87fdbd25f1a8cb159a9adeaf59"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/sections/60-comparison.tex"
+sha256 = "d8599e70df7fbc2d5178edc48438cac5913408c24d9ab072d61a930722f47a11"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/sections/90-apparatus.tex"
+sha256 = "80f34017088cfc5b1127115bc3b352a7e4b6ab536938d8881ca2e3342154cfe4"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/sections/concise/01-inventory.tex"
+sha256 = "48edf6f8f37c948af60a5d368ce8c6a20c34237d850f9058effaea8348e22a82"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/sections/concise/02-overview.tex"
+sha256 = "811f997ba43a2025f567e8b264da81aab6ba8007a620c45ce6211bb75774b1ea"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/sections/concise/04-themes.tex"
+sha256 = "1e96d9940eaf39b4fd73e22b7d4eea99578f4cb8252aaefd64279f5964cada1b"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/sections/concise/10-commentary.tex"
+sha256 = "781f8e982c563b2ee874d74440ae8d462d162e6cac6d3ca37039055e7e734f52"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/sections/concise/90-apparatus.tex"
+sha256 = "084a307584f60f392715d5bbd29daf62a4d5b7ad8c1aa349a4912b11cdd6264f"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/sections/homily/10-homily.tex"
+sha256 = "72bae02d318db2752afa8ab447b7d9058d5fa31e800390f3a8cc168bcefd70dc"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/sections/homily/90-note.tex"
+sha256 = "acd52b0581558126a3fb73077dbfd040720dedba225894c552a76c5d3a03aa87"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/synthesis.tex"
+sha256 = "f284a92924907d9f46c9e7c4390471e1cdb26d05600a73e0d008a017945059cb"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/web-edition.toml"
+sha256 = "a43e0df9283e3ce37b1daef5e8b3560d67bea512ce34cecbfe7597f7d9073a07"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent"]
 
 [[files]]
 path = "src/claude/liturgy/roman-rite/1962/propers/temporal/48-eighth-after-pentecost/format.tex"
