@@ -1,0 +1,2252 @@
+{
+  "schema": "triptych-commentary-acquisition/v1",
+  "audited_on": "2026-12-03",
+  "subject": "2 Samuel whole-work catalogue discovery (Clementine 2Kings)",
+  "selection": "Reviewed all 69 pre-audit queue keys, including 3 registered works with an association to this book and 43 admitted passages. Source descriptions distinguish inspected arguments from catalogue-only identifications.",
+  "catalogues": [
+    {
+      "id": "sc-2025",
+      "title": "Institut des Sources Chrétiennes and Éditions du Cerf, Liste des publications",
+      "url": "https://sourceschretiennes.org/sites/default/files/documents/sc_liste_numerique_13.pdf",
+      "checked_on": "2026-12-03",
+      "query": "Search the complete numerical list for Samuel, premier livre des Rois, Cava and David. Verify the resulting volume against its printed contents or an institutional work record.",
+      "edition": "March 2025 numerical catalogue",
+      "sha256": "8e4ac38d96da15c9810d4a7825c837652106ba0f2f2e18507603bb5c6445b0aa"
+    },
+    {
+      "id": "leipzig-csel",
+      "title": "Open Greek and Latin, Leipzig CSEL digital work catalogue",
+      "url": "https://github.com/OpenGreekAndLatin/csel-dev/tree/2813e3a52b4206df0324299e5110e5bd0d95cee4/data",
+      "checked_on": "2026-12-03",
+      "query": "Search the 264 work titles for David, apolog, Saul, Samuel and Regum. Distinguish stoa0022.stoa015 from the separately transmitted Apologia altera, stoa0022.stoa014.",
+      "edition": "csel-dev Git tree 2813e3a52b4206df0324299e5110e5bd0d95cee4",
+      "tree_sha": "2813e3a52b4206df0324299e5110e5bd0d95cee4",
+      "matched_titles": [
+        {
+          "urn": "urn:cts:latinLit:stoa0040.stoa029",
+          "title": "Contra Mendacium",
+          "catalogue": "https://github.com/OpenGreekAndLatin/csel-dev/tree/2813e3a52b4206df0324299e5110e5bd0d95cee4/data/stoa0040/stoa029/__cts__.xml"
+        },
+        {
+          "urn": "urn:cts:latinLit:stoa0040.stoa050",
+          "title": "De Mendacio",
+          "catalogue": "https://github.com/OpenGreekAndLatin/csel-dev/tree/2813e3a52b4206df0324299e5110e5bd0d95cee4/data/stoa0040/stoa050/__cts__.xml"
+        },
+        {
+          "urn": "urn:cts:latinLit:stoa0040.stoa070",
+          "title": "Locutiones in Heptateuchum",
+          "catalogue": "https://github.com/OpenGreekAndLatin/csel-dev/tree/2813e3a52b4206df0324299e5110e5bd0d95cee4/data/stoa0040/stoa070/__cts__.xml"
+        },
+        {
+          "urn": "urn:cts:latinLit:stoa0040.stoa074",
+          "title": "Quaestiones in Heptateuchum",
+          "catalogue": "https://github.com/OpenGreekAndLatin/csel-dev/tree/2813e3a52b4206df0324299e5110e5bd0d95cee4/data/stoa0040/stoa074/__cts__.xml"
+        },
+        {
+          "urn": "urn:cts:latinLit:stoa0104c.stoa001",
+          "title": "Heptateuchos",
+          "catalogue": "https://github.com/OpenGreekAndLatin/csel-dev/tree/2813e3a52b4206df0324299e5110e5bd0d95cee4/data/stoa0104c/stoa001/__cts__.xml"
+        }
+      ]
+    },
+    {
+      "id": "raban-stockholm",
+      "title": "National Library of Sweden, Manuscripta",
+      "edition": "Stockholm, A 137, Rabanus Maurus, Expositio in libros Regum",
+      "url": "https://www.manuscripta.se/ms/100999",
+      "query": "Inspect the contents and folios of each of the four books, the initial and final rubrics and references to PL 109.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "raban-vatican",
+      "title": "Bibliotheca Palatina digital, Heidelberg and Vatican Library",
+      "edition": "Vat. Pal. lat. 293, description and concordance to PL 109, cols. 9A–280A",
+      "url": "https://www.ub.uni-heidelberg.de/digi-pdf-katalogisate/sammlung51/werk/pdf/bav_pal_lat_293.pdf#page=3",
+      "query": "Compare the prefatory letter to Hilduin, the opening with the origin of the prophet and the final rubric of the four-book commentary.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "tostado-leon",
+      "title": "Universidad de León, Grupo de investigación LETRA",
+      "edition": "Alfonso Fernández de Madrigal, bibliographical register, nos. 19–22 of the early Venetian series",
+      "url": "https://letra.unileon.es/?autorz=alfonso-fernandez-de-madrigal-el-tostado",
+      "query": "Inspect the edition-specific titles, colophons, manuscript shelfmarks and Madrid volumes. The second tome of the first biblical book and the second biblical book are separately described.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "tostado-1527",
+      "title": "Pontifical Lateran University Library",
+      "edition": "Venice, Gregorio de Gregoriis, 1527, catalogue record 26141",
+      "url": "https://oseegenius.pul.it/pul/resource?dcnr=3&uri=26141&v=l",
+      "query": "Identify the separately printed Super secundum librum Regum and compare its date with the University of León transcription of the colophon.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "simpl",
+      "title": "Nuova Biblioteca Agostiniana, De diversis quaestionibus ad Simplicianum",
+      "edition": "Liber secundus, Latin, questions I–V",
+      "url": "https://www.augustinus.it/latino/questioni_simpliciano/questioni_simpliciano_2_libro.htm",
+      "query": "Read the five numbered questions in the second book. Three develop Saul and Samuel, one discusses David’s seated prayer, and the fifth discusses Elijah and the widow’s son.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "cura",
+      "title": "Augustine, On the Care to Be Had for the Dead",
+      "edition": "Historical English, NPNF first series III, sections 11 and 18",
+      "url": "https://www.newadvent.org/fathers/1316.htm",
+      "query": "Read David’s praise of those who buried Saul and Jonathan, and the separate question of the appearance at Endor compared with Ecclesiasticus.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "amb-csel",
+      "title": "Université Jean Monnet and Sources Chrétiennes, Biblindex/JERIHNA",
+      "edition": "CPL 135, Schenkl, CSEL 32.2, 1897, pp. 299–355; SC 239",
+      "url": "https://jerihna.sourceschretiennes.org/en/work-edition/410",
+      "query": "Check work identity and print limits of the main Apologia, independent of the separate Apologia altera.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "amb-xml",
+      "title": "University of Leipzig, Apologia prophetae David ad Theodosium Augustum",
+      "edition": "Open Greek and Latin, stoa0022.stoa015.opp-lat1, tree 2813e3a52b4206df0324299e5110e5bd0d95cee4",
+      "url": "https://raw.githubusercontent.com/OpenGreekAndLatin/csel-dev/2813e3a52b4206df0324299e5110e5bd0d95cee4/data/stoa0022/stoa015/stoa0022.stoa015.opp-lat1.xml",
+      "query": "Read the actual Latin, including the explicit citation of the second book in section 2 and the treatment of Nathan and Urias. Check the edition and digitization credits in the TEI header.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "ferrar",
+      "title": "Eusebius of Caesarea, The Proof of the Gospel",
+      "edition": "W. J. Ferrar, 1920, book VI, chapters 11 and 12",
+      "url": "https://www.tertullian.org/fathers/eusebius_de_08_book6.htm",
+      "query": "Check the successive headings for Second and Third Kings and the explicit citation by Nathan of the second book inside the chapter headed Third Kings.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "doctrina",
+      "title": "Augustine, On Christian Doctrine",
+      "edition": "NPNF first series II, book III, chapter 21",
+      "url": "https://www.newadvent.org/fathers/12023.htm",
+      "query": "Read David’s treatment of Absalom and the ensuing account of Nathan’s rebuke as examples in a discussion of interpretation.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "psalter",
+      "title": "Augustine, Expositions on the Book of Psalms",
+      "edition": "NPNF first series VIII, Psalm 51 in English heading, Latin Psalm 50",
+      "url": "https://www.newadvent.org/fathers/1801051.htm",
+      "query": "Read the opening §§3–5 and distinguish Nathan’s rebuke and David’s sin from the unnumbered biblical heading.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "theodosius",
+      "title": "Ambrose of Milan, letter to the emperor Theodosius",
+      "edition": "NPNF second series X, Letter LI, especially §§6–10",
+      "url": "https://www.newadvent.org/fathers/340951.htm",
+      "query": "Read Ambrose’s sequence of Davidic examples: Nathan’s parable, the census and the mourning for Abner. Compare his naming of the prophet and the famine length with the Clementine reader.",
+      "checked_on": "2026-12-03"
+    }
+  ],
+  "catalogue_leads": [
+    {
+      "token": "2Kings",
+      "author": "Rabanus Maurus",
+      "title": "Commentaria in libros IV Regum",
+      "aliases": [
+        "Expositio in libros Regum"
+      ],
+      "bibliographic_locator": "National Library of Sweden A 137, commentary book 2, fols. 40r–69v; parallel witness Vat. Pal. lat. 293; PL 109.",
+      "coverage_basis": "The codex’s four-book sequence distinguishes 2 Samuel (Liber Regum 2, local 2Kings) as its own constituent. The catalogue supplies its folio range and the physical boundary before the following book.",
+      "identity_limit": "Treat Rabanus’s four-book exposition as one work with discrete constituents. Bede’s two distinct works on Samuel and on questions in Regum and Angelomus’s closely titled exposition have their own identities.",
+      "rights_limit": "The historical source is public domain in the US. Check the chosen facsimile and transcription terms separately.",
+      "next_action": "Collate the manuscript’s opening, final lemma and chapter divisions against PL 109 and register the full four-book expression once.",
+      "source_ids": [
+        "raban-stockholm",
+        "raban-vatican"
+      ]
+    },
+    {
+      "token": "2Kings",
+      "author": "Augustine of Hippo",
+      "title": "De diversis quaestionibus ad Simplicianum",
+      "aliases": [
+        "Questions to Simplician"
+      ],
+      "bibliographic_locator": "Second book, question IV, on David’s posture in prayer.",
+      "coverage_basis": "Augustine quotes and interprets David sitting before the Lord (2 Samuel 7:18) and relates it to the inward intention and posture of prayer.",
+      "identity_limit": "Question IV turns to 2 Samuel; V turns to Elijah’s question concerning the widow’s son (modern 1 Kings 17, local 3Kings). This work is distinct from the eighty-three questions and the Heptateuch questions.",
+      "rights_limit": "The historical source is public domain in the US. Check the chosen facsimile and transcription terms separately.",
+      "next_action": "Obtain a complete two-book expression, verify each native question, and join the separated scriptural loci to the right natural unit.",
+      "source_ids": [
+        "simpl"
+      ]
+    },
+    {
+      "token": "2Kings",
+      "author": "Augustine",
+      "title": "De cura pro mortuis gerenda",
+      "aliases": [],
+      "bibliographic_locator": "Historical English §11 on David’s blessing of those who buried Saul.",
+      "coverage_basis": "David blesses those who buried Saul and Jonathan for their mercy. Compare 2 Samuel 2:4–6 with the burial itself in 1 Samuel 31:11–13.",
+      "identity_limit": "The underlying burial and David’s subsequent commendation fall in different canonical books; the unconnected appearance at Endor belongs only to 1 Samuel.",
+      "rights_limit": "The nineteenth-century NPNF printing is public domain in the US. Verify transcription, translator and boundaries against the printed volume.",
+      "next_action": "Check the original and translated sections and resolve the exact burial and commendation verses separately.",
+      "source_ids": [
+        "cura"
+      ],
+      "work_id": "work.augustine.de-cura-pro-mortuis-gerenda"
+    },
+    {
+      "token": "2Kings",
+      "author": "Alonso Tostado",
+      "title": "Commentaria in libros Regum",
+      "aliases": [
+        "Super secundum librum Regum"
+      ],
+      "bibliographic_locator": "Abulensis super secundum librum Regum, Venice, Gregorio de Gregoriis, 20 July 1527. PUL 26141; BNE R/22262 bound with III Regum.",
+      "coverage_basis": "The catalogue and colophon identify a commentary on the *second* of the four Vulgate books of Kings, hence 2 Samuel. Its companion III Regum begins a different biblical book.",
+      "identity_limit": "The broad work label is retained. The second tome printed for I Regum in 1528 treats later chapters of 1 Samuel, not 2 Samuel.",
+      "rights_limit": "The historical source is public domain in the US. Check the chosen facsimile and transcription terms separately.",
+      "next_action": "Locate the printed 1527 constituent and record its last biblical lemma before the new title and imprint of III Regum.",
+      "source_ids": [
+        "tostado-leon",
+        "tostado-1527"
+      ]
+    },
+    {
+      "token": "2Kings",
+      "author": "Ambrose of Milan",
+      "title": "Apologia prophetae David",
+      "aliases": [],
+      "bibliographic_locator": "CPL 135; CSEL 32.2, Schenkl (1897), pp. 299–355; SC 239. Leipzig stoa0022.stoa015.opp-lat1.",
+      "coverage_basis": "The original Latin §2 explicitly introduces the second Book of Kings and recounts David, Bathsheba and the fate of Uriah. In §5 Nathan’s rebuke is used to discuss the king’s confession.",
+      "identity_limit": "The independent Apologia altera (stoa0022.stoa014) has a separate transmission and attribution problem. Preserve both existing primary-title spellings without assigning the second work to Ambrose.",
+      "rights_limit": "The historical source is public domain in the US. Check the chosen facsimile and transcription terms separately. Check Leipzig’s CC BY-SA 4.0 conditions for its adaptation and rights in any modern translation.",
+      "next_action": "Inventory the complete original, collate all native sections against CSEL, and verify the historical English and modern expression status separately.",
+      "source_ids": [
+        "sc-2025",
+        "leipzig-csel",
+        "amb-csel",
+        "amb-xml"
+      ]
+    },
+    {
+      "token": "2Kings",
+      "author": "Augustine of Hippo",
+      "title": "Enarrationes in Psalmos",
+      "aliases": [],
+      "bibliographic_locator": "Historical English heading Psalm 51, opening sections 3–5; Latin/Vulgate Psalm 50.",
+      "coverage_basis": "Augustine develops Nathan’s rebuke, David’s admission of his sin and the parable of the poor man’s one ewe, drawing on 2 Samuel 11–12.",
+      "identity_limit": "Psalter numbers differ across expressions; the English Psalm 51 heading does not change David’s narrative from II Regum to modern 2 Kings.",
+      "rights_limit": "The nineteenth-century NPNF printing is public domain in the US. Verify transcription, translator and boundaries against the printed volume.",
+      "next_action": "Compare the Latin numbering and the complete explanatory units, keeping the narrative loci distinct from the psalm heading.",
+      "source_ids": [
+        "psalter"
+      ],
+      "work_id": "work.augustine.enarrationes-in-psalmos"
+    },
+    {
+      "token": "2Kings",
+      "author": "Augustine of Hippo",
+      "title": "De doctrina christiana",
+      "aliases": [],
+      "bibliographic_locator": "Book III, chapter 21, on David and the interpretation of his conduct.",
+      "coverage_basis": "Augustine considers David’s instructions to spare Absalom, his grief and the rebuke he received after taking Uriah’s wife. These are distinct episodes of 2 Samuel 11–12 and 18.",
+      "identity_limit": "A biblical comparison in a work on interpretation requires an individually reviewed extent. The intervals between David’s actions are not a continuous commentary.",
+      "rights_limit": "The nineteenth-century NPNF printing is public domain in the US. Verify transcription, translator and boundaries against the printed volume.",
+      "next_action": "Collate the complete natural division in Latin and English and identify the separate episodes actually treated.",
+      "source_ids": [
+        "doctrina"
+      ],
+      "work_id": "work.augustine.de-doctrina-christiana"
+    },
+    {
+      "token": "2Kings",
+      "author": "Ambrose of Milan",
+      "title": "Letter to Theodosius after the massacre at Thessalonica",
+      "aliases": [
+        "Epistula 51 ad Theodosium",
+        "Letter LI to Theodosius"
+      ],
+      "bibliographic_locator": "Historical English NPNF second series X, Letter LI, §§6–10.",
+      "coverage_basis": "Ambrose develops David’s repentance after Nathan’s rebuke, the census and plague, and the fast after Abner’s murder as distinct examples for Theodosius.",
+      "identity_limit": "In §8 the historical English says Nathan and three years of famine; the local Clementine 2 Samuel 24:11–13 names Gad and gives seven years. The discrepancy must be retained and explained at the witness level.",
+      "rights_limit": "The nineteenth-century NPNF printing is public domain in the US. Verify transcription, translator and boundaries against the printed volume.",
+      "next_action": "Verify the numbering and the text against the Latin letter and print, then distinguish 2 Samuel 3, 12 and 24 and the separate 1 Samuel quotation inside §10.",
+      "source_ids": [
+        "theodosius"
+      ]
+    },
+    {
+      "token": "2Kings",
+      "author": "Eusebius of Caesarea",
+      "title": "Demonstratio evangelica",
+      "aliases": [],
+      "bibliographic_locator": "W. J. Ferrar (1920), book VI, chapters 11 and 12.",
+      "coverage_basis": "Chapter 11 reads II Regum 22, David’s song. Chapter 12 explicitly cites Nathan’s promise (2 Samuel 7:12–14), the parallel in Chronicles and Davidic psalms.",
+      "identity_limit": "Chapter 12 itself is headed Third Book of Kings and opens with modern 1 Kings 8:26–27 (local 3Kings); the secondary II Regum passage is identified by its actual quotation.",
+      "rights_limit": "Ferrar’s 1920 English printing is public domain in the US. Check the historical Greek edition and digital sources separately.",
+      "next_action": "Verify the complete two chapters in Ferrar and Greek; review David’s song, Nathan’s promise and Solomon’s prayer as distinct biblical loci.",
+      "source_ids": [
+        "ferrar"
+      ],
+      "work_id": "work.eusebius.demonstratio-evangelica"
+    }
+  ],
+  "queue_review": {
+    "command": "tools/commentary-work-index queue --book 2Kings --json",
+    "scope": "Pre-audit working source during the December 3 integration, based on 3e37c8f140b38f78abedff935fd17846a589162d. Rerun for current data.",
+    "totals": {
+      "books": 1,
+      "queue_entries": 69,
+      "registered_works": 3,
+      "book_attributions": 62,
+      "whole_expressions": 1,
+      "verified_expressions": 1,
+      "scope": {
+        "eligible": 30,
+        "unreviewed": 38,
+        "excluded": 1
+      },
+      "actions": {
+        "inspect-registered-edition": 2,
+        "inspect-located-witness": 1,
+        "review-identity": 3,
+        "locate-complete-edition": 23,
+        "review-author-standing": 38,
+        "original-verified-english-gap": 1,
+        "excluded": 1
+      }
+    },
+    "discovery_class_counts": {
+      "admitted_passages": 3,
+      "book_attributions": 59,
+      "chapter_leads": 14,
+      "witnesses": 4,
+      "work_extent": 1
+    },
+    "rows": [
+      {
+        "key": "work.augustine.de-civitate-dei",
+        "author": "Augustine of Hippo",
+        "title": "De civitate Dei",
+        "scope": "eligible",
+        "next_action": "inspect-registered-edition",
+        "discovery_classes": [
+          "admitted_passages"
+        ],
+        "observed_names": [
+          [
+            "Augustine of Hippo",
+            "De civitate Dei"
+          ]
+        ],
+        "work_id": "work.augustine.de-civitate-dei"
+      },
+      {
+        "key": "work.richard-challoner.old-testament-annotations",
+        "author": "Richard Challoner",
+        "title": "Annotations to the Douay Old Testament",
+        "scope": "eligible",
+        "next_action": "inspect-registered-edition",
+        "discovery_classes": [
+          "admitted_passages",
+          "witnesses"
+        ],
+        "observed_names": [
+          [
+            "Richard Challoner",
+            "Annotations to the Douay Old Testament"
+          ]
+        ],
+        "work_id": "work.richard-challoner.old-testament-annotations"
+      },
+      {
+        "key": "lead:theodoret%20of%20cyrus/quaestiones%20in%20octateuchum",
+        "author": "Theodoret of Cyrus",
+        "title": "Quaestiones in Octateuchum",
+        "scope": "eligible",
+        "next_action": "inspect-located-witness",
+        "discovery_classes": [
+          "book_attributions",
+          "chapter_leads",
+          "witnesses"
+        ],
+        "observed_names": [
+          [
+            "Theodoret of Cyrus",
+            "Quaestiones in Deuteronomium"
+          ],
+          [
+            "Theodoret of Cyrus",
+            "Quaestiones in Exodum"
+          ],
+          [
+            "Theodoret of Cyrus",
+            "Quaestiones in Genesim"
+          ],
+          [
+            "Theodoret of Cyrus",
+            "Quaestiones in Iosue"
+          ],
+          [
+            "Theodoret of Cyrus",
+            "Quaestiones in Leviticum"
+          ],
+          [
+            "Theodoret of Cyrus",
+            "Quaestiones in Numeros"
+          ],
+          [
+            "Theodoret of Cyrus",
+            "Quaestiones in Octateuchum"
+          ],
+          [
+            "Theodoret of Cyrus",
+            "Quaestiones in libros Paralipomenon"
+          ],
+          [
+            "Theodoret of Cyrus",
+            "Quaestiones in libros Regnorum"
+          ],
+          [
+            "Theodoret of Cyrus",
+            "Quaestiones in libros Regnorum et Paralipomenon"
+          ],
+          [
+            "Theodoret of Cyrus",
+            "Questions on Exodus"
+          ],
+          [
+            "Theodoret of Cyrus",
+            "Questions on Genesis"
+          ],
+          [
+            "Theodoret of Cyrus",
+            "Questions on Leviticus"
+          ]
+        ]
+      },
+      {
+        "key": "lead:bede%20the%20venerable/in%20regum%20librum%20xxx%20quaestiones",
+        "author": "Bede the Venerable",
+        "title": "In Regum librum XXX quaestiones",
+        "scope": "eligible",
+        "next_action": "review-identity",
+        "discovery_classes": [
+          "book_attributions",
+          "chapter_leads"
+        ],
+        "observed_names": [
+          [
+            "Bede the Venerable",
+            "In Regum librum XXX quaestiones"
+          ]
+        ],
+        "candidate_works": [
+          "work.bede.in-regum-librum-xxx-quaestiones"
+        ]
+      },
+      {
+        "key": "lead:cornelius%20a%20lapide/commentaria%20in%20scripturam%20sacram",
+        "author": "Cornelius a Lapide",
+        "title": "Commentaria in Scripturam Sacram",
+        "scope": "eligible",
+        "next_action": "review-identity",
+        "discovery_classes": [
+          "book_attributions",
+          "chapter_leads"
+        ],
+        "observed_names": [
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Acta Apostolorum"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Acta Apostolorum, Epistolas Canonicas et Apocalypsin"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Acta Apostolorum, Epistolas canonicas et Apocalypsin"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Danielem prophetam"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Ecclesiasticum"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Epistolas Canonicas"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Esdram, Nehemiam, Tobiam, Iudith, Esther et Machabaeos"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Esdram, Nehemiam, Tobiam, Judith, Esther et Machabaeos"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Ieremiam prophetam"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Ieremiam, Threnos et Baruch"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Iosue, Iudicum, Ruth, IV libros Regum et II Paralipomenon"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Isaiam prophetam"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Jeremiam prophetam"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Numeros"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Omnes Divi Pauli Epistolas"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Pentateuchum Mosis"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Pentateuchum Mosis: In Exodum"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Pentateuchum Mosis: In Leviticum"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Pentateuchum Mosis: In Numeros"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Pentateuchum Mosis: in Genesim"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Proverbia Salomonis"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Sapientiam"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Scripturam Sacram"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in duodecim prophetas minores"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in epistolas canonicas"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in librum Iob"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in omnes divi Pauli epistolas"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in quatuor Evangelia"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in quatuor Evangelia: in Matthaeum"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentarius in Ecclesiasten"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentarius in Ecclesiasticum"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentarius in Evangelium secundum Matthaeum"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentarius in Librum Sapientiae"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentarius in epistolam ad Galatas"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentarius in quatuor Evangelia"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentary on Isaiah"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentary on the Gospel of John"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentary on the Pentateuch: Exodus"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentary on the Pentateuch: Genesis"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentary on the Pentateuch: Leviticus"
+          ]
+        ],
+        "candidate_works": [
+          "work.cornelius-a-lapide.commentaria-in-omnes-divi-pauli-epistolas",
+          "work.cornelius-a-lapide.commentaria-in-pentateuchum",
+          "work.cornelius-a-lapide.commentaria-in-quatuor-evangelia"
+        ]
+      },
+      {
+        "key": "lead:hugh%20of%20saint-cher/postillae%20in%20universa%20biblia",
+        "author": "Hugh of Saint-Cher",
+        "title": "Postillae in universa Biblia",
+        "scope": "eligible",
+        "next_action": "review-identity",
+        "discovery_classes": [
+          "chapter_leads"
+        ],
+        "observed_names": [
+          [
+            "Hugh of Saint-Cher",
+            "Postilla in Acta Apostolorum"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postilla in Apocalypsim"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postilla in Danielem"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postilla in Ecclesiasticum"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postilla in Epistolam ad Romanos"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postilla in Evangelium secundum Matthaeum"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postilla in Ezechielem"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postilla in Ieremiam"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postilla in Psalterium"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postilla in Sophoniam"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postilla in epistolam ad Galatas"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postilla in epistolam ad Philippenses"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postilla in librum Iob"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postilla in totam Bibliam"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postilla on Isaiah"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postilla on Jeremiah"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postilla on the Whole Bible"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postilla super Actus Apostolorum"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postillae in Psalterium"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postillae in Universa Biblia"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postillae in totam Bibliam"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postillae in universa Biblia"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postillae in universa Biblia iuxta quadruplicem sensum"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postillae in universa Biblia: In Danielem"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postillae in universa Biblia: In Exodum"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postillae in universa Biblia: In Leviticum"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postillae in universa Biblia: In Osee"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postillae in universa Biblia: In librum Numerorum"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postillae in universa Biblia: in Osee"
+          ]
+        ],
+        "candidate_works": [
+          "work.hugh-of-saint-cher.postilla-in-totam-bibliam"
+        ]
+      },
+      {
+        "key": "lead:ambrose%20of%20milan/apologia%20prophetae%20david",
+        "author": "Ambrose of Milan",
+        "title": "Apologia prophetae David",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "book_attributions",
+          "chapter_leads"
+        ],
+        "observed_names": [
+          [
+            "Ambrose of Milan",
+            "Apologia David"
+          ],
+          [
+            "Ambrose of Milan",
+            "Apologia prophetae David"
+          ]
+        ]
+      },
+      {
+        "key": "lead:angelomus%20of%20luxeuil/enarrationes%20in%20libros%20regum",
+        "author": "Angelomus of Luxeuil",
+        "title": "Enarrationes in libros Regum",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "book_attributions",
+          "chapter_leads"
+        ],
+        "observed_names": [
+          [
+            "Angelomus of Luxeuil",
+            "Enarrationes in libros Regum"
+          ]
+        ]
+      },
+      {
+        "key": "lead:cornelius%20a%20lapide/commentaria%20in%20iosue%2C%20iudices%2C%20ruth%2C%20iv%20libros%20regum%20et%20ii%20paralipomenon",
+        "author": "Cornelius a Lapide",
+        "title": "Commentaria in Iosue, Iudices, Ruth, IV libros Regum et II Paralipomenon",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Iosue, Iudices, Ruth, IV libros Regum et II Paralipomenon"
+          ]
+        ]
+      },
+      {
+        "key": "lead:denis%20the%20carthusian/enarratio%20in%20libros%20regum",
+        "author": "Denis the Carthusian",
+        "title": "Enarratio in libros Regum",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Denis the Carthusian",
+            "Enarratio in libros Regum"
+          ]
+        ]
+      },
+      {
+        "key": "lead:denis%20the%20carthusian/enarrationes%20in%20libros%20regum",
+        "author": "Denis the Carthusian",
+        "title": "Enarrationes in libros Regum",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Denis the Carthusian",
+            "Enarrationes in libros Regum"
+          ]
+        ]
+      },
+      {
+        "key": "lead:denis%20the%20carthusian/enarrationes%20in%20omnes%20libros%20sacrae%20scripturae",
+        "author": "Denis the Carthusian",
+        "title": "Enarrationes in omnes libros sacrae Scripturae",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "chapter_leads"
+        ],
+        "observed_names": [
+          [
+            "Denis the Carthusian",
+            "Enarrationes in omnes libros sacrae Scripturae"
+          ]
+        ]
+      },
+      {
+        "key": "lead:denis%20the%20carthusian/enarrationes%20in%20universam%20bibliam",
+        "author": "Denis the Carthusian",
+        "title": "Enarrationes in universam Bibliam",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "chapter_leads"
+        ],
+        "observed_names": [
+          [
+            "Denis the Carthusian",
+            "Commentary on Exodus"
+          ],
+          [
+            "Denis the Carthusian",
+            "Commentary on the Gospel of John"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Acta Apostolorum"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Actus Apostolorum"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Danielem prophetam"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Ecclesiasten"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Ecclesiasticum"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Epistolam II ad Corinthios"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Epistolam ad Ephesios"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Epistolam ad Romanos"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Evangelium secundum Ioannem"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Evangelium secundum Lucam"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Evangelium secundum Marcum"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Evangelium secundum Matthaeum"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Exodum"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Genesim"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Isaiam"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Isaiam prophetam"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Jeremiam prophetam"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Leviticum"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Librum Sapientiae"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in epistolam I ad Thessalonicenses"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in epistolam I ad Timotheum"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in epistolam ad Colossenses"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in epistolam ad Galatas"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in epistolam ad Hebraeos"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in epistolam ad Philemonem"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in epistolam ad Philippenses"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in epistolam ad Titum"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in epistolam ii ad Thessalonicenses"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in librum Esther"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in librum Iob"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in librum Numerorum"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in librum Sapientiae"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in librum Tobiae"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in librum primum Regum"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarrationes in Psalmos"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarrationes in duodecim prophetas minores"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarrationes in quatuor Evangelistas"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarrationes in universam Bibliam"
+          ]
+        ]
+      },
+      {
+        "key": "lead:ephrem%20the%20syrian/explanatio%20in%20libros%20regum",
+        "author": "Ephrem the Syrian",
+        "title": "Explanatio in libros Regum",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Ephrem the Syrian",
+            "Explanatio in libros Regum"
+          ]
+        ]
+      },
+      {
+        "key": "lead:ephrem%20the%20syrian/explanatio%20in%20primum%20et%20secundum%20librum%20regum",
+        "author": "Ephrem the Syrian",
+        "title": "Explanatio in primum et secundum librum Regum",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Ephrem the Syrian",
+            "Explanatio in primum et secundum librum Regum"
+          ]
+        ]
+      },
+      {
+        "key": "lead:hugh%20of%20saint-cher/postilla%20super%20libros%20regum",
+        "author": "Hugh of Saint-Cher",
+        "title": "Postilla super libros Regum",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Hugh of Saint-Cher",
+            "Postilla super libros Regum"
+          ]
+        ]
+      },
+      {
+        "key": "lead:hugh%20of%20saint-cher/postillae%20in%20libros%20regum",
+        "author": "Hugh of Saint-Cher",
+        "title": "Postillae in libros Regum",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Hugh of Saint-Cher",
+            "Postillae in libros Regum"
+          ]
+        ]
+      },
+      {
+        "key": "lead:hugh%20of%20saint-cher/postillae%20in%20universa%20biblia%3A%20in%20libros%20regum",
+        "author": "Hugh of Saint-Cher",
+        "title": "Postillae in universa Biblia: in libros Regum",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Hugh of Saint-Cher",
+            "Postillae in universa Biblia: In libros Regum"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postillae in universa Biblia: in libros Regum"
+          ]
+        ]
+      },
+      {
+        "key": "lead:isidore%20of%20seville/quaestiones%20in%20vetus%20testamentum",
+        "author": "Isidore of Seville",
+        "title": "Quaestiones in Vetus Testamentum",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "chapter_leads"
+        ],
+        "observed_names": [
+          [
+            "Isidore of Seville",
+            "In Numeros"
+          ],
+          [
+            "Isidore of Seville",
+            "Mysticorum expositiones sacramentorum seu Quaestiones in Vetus Testamentum"
+          ],
+          [
+            "Isidore of Seville",
+            "Mysticorum expositiones sacramentorum seu Quaestiones in Vetus Testamentum: In Exodum"
+          ],
+          [
+            "Isidore of Seville",
+            "Mysticorum expositiones sacramentorum seu Quaestiones in Vetus Testamentum: In Genesim"
+          ],
+          [
+            "Isidore of Seville",
+            "Mysticorum expositiones sacramentorum seu Quaestiones in Vetus Testamentum: In Leviticum"
+          ],
+          [
+            "Isidore of Seville",
+            "Mysticorum expositiones sacramentorum seu Quaestiones in Vetus Testamentum: In Numeros"
+          ],
+          [
+            "Isidore of Seville",
+            "Quaestiones in Vetus Testamentum"
+          ],
+          [
+            "Isidore of Seville",
+            "Questions on the Old Testament: On Exodus"
+          ],
+          [
+            "Isidore of Seville",
+            "Questions on the Old Testament: On Genesis"
+          ],
+          [
+            "Isidore of Seville",
+            "Questions on the Old Testament: On Leviticus"
+          ]
+        ]
+      },
+      {
+        "key": "lead:isidore%20of%20seville/quaestiones%20in%20vetus%20testamentum%3A%20in%20libros%20regum",
+        "author": "Isidore of Seville",
+        "title": "Quaestiones in Vetus Testamentum: In libros Regum",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Isidore of Seville",
+            "Quaestiones in Vetus Testamentum: In libros Regum"
+          ]
+        ]
+      },
+      {
+        "key": "lead:isidore%20of%20seville/quaestiones%20in%20vetus%20testamentum%3A%20in%20librum%20regum",
+        "author": "Isidore of Seville",
+        "title": "Quaestiones in Vetus Testamentum: In librum Regum",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Isidore of Seville",
+            "Quaestiones in Vetus Testamentum: In librum Regum"
+          ]
+        ]
+      },
+      {
+        "key": "lead:isidore%20of%20seville/quaestiones%20in%20vetus%20testamentum%3A%20in%20regum",
+        "author": "Isidore of Seville",
+        "title": "Quaestiones in Vetus Testamentum: In Regum",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Isidore of Seville",
+            "Quaestiones in Vetus Testamentum: In Regum"
+          ]
+        ]
+      },
+      {
+        "key": "lead:nicholas%20of%20lyra/postilla%20litteralis%20super%20libros%20regum",
+        "author": "Nicholas of Lyra",
+        "title": "Postilla litteralis super libros Regum",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis super libros Regum"
+          ]
+        ]
+      },
+      {
+        "key": "lead:nicholas%20of%20lyra/postilla%20litteralis%20super%20totam%20bibliam",
+        "author": "Nicholas of Lyra",
+        "title": "Postilla litteralis super totam Bibliam",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "book_attributions",
+          "chapter_leads"
+        ],
+        "observed_names": [
+          [
+            "Nicholas of Lyra",
+            "Literal Postill on Leviticus"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Literal Postill on the Whole Bible"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Literal Postill on the Whole Bible: Leviticus"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla Litteralis super Totam Bibliam"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis on Jeremiah"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis on Luke"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis super Evangelium Matthaei"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis super Genesim"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis super Isaiam"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis super Psalterium"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis super librum Sapientiae"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis super totam Bibliam"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis super totam Bibliam (in Michaeam)"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis super totam Bibliam: Genesis"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis super totam Bibliam: In Danielem"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis super totam Bibliam: In Exodum"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis super totam Bibliam: In Leviticum"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis super totam Bibliam: In Numeros"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis super totam Bibliam: In Osee"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis super totam Bibliam: In librum Numerorum"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis super totam Bibliam: in Osee"
+          ]
+        ]
+      },
+      {
+        "key": "lead:nicholas%20of%20lyra/postilla%20litteralis%20super%20totam%20bibliam%3A%20in%20ii%20librum%20regum",
+        "author": "Nicholas of Lyra",
+        "title": "Postilla litteralis super totam Bibliam: In II librum Regum",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis super totam Bibliam: In II librum Regum"
+          ]
+        ]
+      },
+      {
+        "key": "lead:rabanus%20maurus/commentaria%20in%20libros%20iv%20regum",
+        "author": "Rabanus Maurus",
+        "title": "Commentaria in libros IV Regum",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "book_attributions",
+          "chapter_leads"
+        ],
+        "observed_names": [
+          [
+            "Rabanus Maurus",
+            "Commentaria in libros IV Regum"
+          ]
+        ]
+      },
+      {
+        "key": "lead:rupert%20of%20deutz/de%20sancta%20trinitate%20et%20operibus%20eius%3A%20in%20libros%20regum",
+        "author": "Rupert of Deutz",
+        "title": "De sancta Trinitate et operibus eius: In libros Regum",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Rupert of Deutz",
+            "De sancta Trinitate et operibus eius: In libros Regum"
+          ]
+        ]
+      },
+      {
+        "key": "lead:walafrid%20strabo/glossa%20ordinaria",
+        "author": "Walafrid Strabo",
+        "title": "Glossa ordinaria",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "chapter_leads"
+        ],
+        "observed_names": [
+          [
+            "Walafrid Strabo",
+            "Glossa Ordinaria"
+          ],
+          [
+            "Walafrid Strabo",
+            "Glossa ordinaria"
+          ],
+          [
+            "Walafrid Strabo",
+            "Glossa ordinaria in Ieremiam"
+          ],
+          [
+            "Walafrid Strabo",
+            "Glossa ordinaria in Leviticum"
+          ],
+          [
+            "Walafrid Strabo",
+            "Glossa ordinaria in Zachariam"
+          ],
+          [
+            "Walafrid Strabo",
+            "Glossa ordinaria in duodecim prophetas minores"
+          ],
+          [
+            "Walafrid Strabo",
+            "Glossa ordinaria in libros Machabaeorum"
+          ],
+          [
+            "Walafrid Strabo",
+            "Glossa ordinaria in librum Sapientiae"
+          ],
+          [
+            "Walafrid Strabo",
+            "Glossa ordinaria on Exodus"
+          ],
+          [
+            "Walafrid Strabo",
+            "Glossa ordinaria on Isaiah"
+          ]
+        ]
+      },
+      {
+        "key": "lead:walafrid%20strabo/glossa%20ordinaria%20in%20libros%20regum",
+        "author": "Walafrid Strabo",
+        "title": "Glossa ordinaria in libros Regum",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Walafrid Strabo",
+            "Glossa ordinaria in libros Regum"
+          ]
+        ]
+      },
+      {
+        "key": "lead:adam%20clarke/the%20holy%20bible%20with%20a%20commentary%20and%20critical%20notes",
+        "author": "Adam Clarke",
+        "title": "The Holy Bible with a Commentary and Critical Notes",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Adam Clarke",
+            "The Holy Bible with a Commentary and Critical Notes"
+          ],
+          [
+            "Adam Clarke",
+            "The Holy Bible with a Commentary and Critical Notes: Jeremiah"
+          ]
+        ]
+      },
+      {
+        "key": "lead:adam%20clarke/the%20holy%20bible%20with%20a%20commentary%20and%20critical%20notes%3A%20the%20second%20book%20of%20samuel",
+        "author": "Adam Clarke",
+        "title": "The Holy Bible with a Commentary and Critical Notes: The Second Book of Samuel",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Adam Clarke",
+            "The Holy Bible with a Commentary and Critical Notes: The Second Book of Samuel"
+          ]
+        ]
+      },
+      {
+        "key": "lead:alonso%20tostado/commentaria%20in%20libros%20regum",
+        "author": "Alonso Tostado",
+        "title": "Commentaria in libros Regum",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Alonso Tostado",
+            "Commentaria in libros Regum"
+          ]
+        ]
+      },
+      {
+        "key": "lead:andrew%20of%20saint%20victor/expositio%20hystorica%20in%20libros%20regum",
+        "author": "Andrew of Saint Victor",
+        "title": "Expositio hystorica in libros Regum",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Andrew of Saint Victor",
+            "Expositio hystorica in libros Regum"
+          ]
+        ]
+      },
+      {
+        "key": "lead:andrew%20of%20saint-victor/expositio%20hystorica%20in%20librum%20regum",
+        "author": "Andrew of Saint-Victor",
+        "title": "Expositio hystorica in librum Regum",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Andrew of Saint-Victor",
+            "Expositio hystorica in librum Regum"
+          ]
+        ]
+      },
+      {
+        "key": "lead:andrew%20willet/an%20harmonie%20upon%20the%20second%20booke%20of%20samuel",
+        "author": "Andrew Willet",
+        "title": "An Harmonie upon the Second Booke of Samuel",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Andrew Willet",
+            "An Harmonie upon the Second Booke of Samuel"
+          ]
+        ]
+      },
+      {
+        "key": "lead:augustin%20calmet/commentaire%20litt%C3%A9ral%20sur%20tous%20les%20livres%20de%20l%27ancien%20et%20du%20nouveau%20testament",
+        "author": "Augustin Calmet",
+        "title": "Commentaire littéral sur tous les livres de l'Ancien et du Nouveau Testament",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Augustin Calmet",
+            "Commentaire Littéral sur Tous les Livres de l'Ancien et du Nouveau Testament"
+          ],
+          [
+            "Augustin Calmet",
+            "Commentaire litteral sur tous les livres de l'Ancien et du Nouveau Testament"
+          ],
+          [
+            "Augustin Calmet",
+            "Commentaire litteral sur tous les livres de l'Ancien et du Nouveau Testament: la Genese"
+          ],
+          [
+            "Augustin Calmet",
+            "Commentaire littéral sur Jérémie"
+          ],
+          [
+            "Augustin Calmet",
+            "Commentaire littéral sur la Genèse"
+          ],
+          [
+            "Augustin Calmet",
+            "Commentaire littéral sur le livre de Job"
+          ],
+          [
+            "Augustin Calmet",
+            "Commentaire littéral sur les Actes des Apôtres"
+          ],
+          [
+            "Augustin Calmet",
+            "Commentaire littéral sur tous les livres de l'Ancien et du Nouveau Testament"
+          ],
+          [
+            "Augustin Calmet",
+            "Commentaire littéral sur tous les livres de l'Ancien et du Nouveau Testament (Jérémie)"
+          ],
+          [
+            "Augustin Calmet",
+            "Commentaire littéral sur tous les livres de l'Ancien et du Nouveau Testament: Daniel"
+          ],
+          [
+            "Augustin Calmet",
+            "Commentaire littéral sur tous les livres de l'Ancien et du Nouveau Testament: L'Exode"
+          ],
+          [
+            "Augustin Calmet",
+            "Commentaire littéral sur tous les livres de l'Ancien et du Nouveau Testament: Le Lévitique"
+          ],
+          [
+            "Augustin Calmet",
+            "Commentaire littéral sur tous les livres de l'Ancien et du Nouveau Testament: Les Nombres"
+          ],
+          [
+            "Augustin Calmet",
+            "Commentaire littéral sur tous les livres de l'Ancien et du Nouveau Testament: Osée"
+          ],
+          [
+            "Augustin Calmet",
+            "Literal Commentary on All the Books of the Old and New Testament"
+          ],
+          [
+            "Augustin Calmet",
+            "Literal Commentary on All the Books of the Old and New Testament: Leviticus"
+          ],
+          [
+            "Augustin Calmet",
+            "Literal Commentary on Exodus"
+          ]
+        ]
+      },
+      {
+        "key": "lead:augustin%20calmet/commentaire%20litt%C3%A9ral%20sur%20tous%20les%20livres%20de%20l%27ancien%20et%20du%20nouveau%20testament%3A%20les%20livres%20des%20rois",
+        "author": "Augustin Calmet",
+        "title": "Commentaire littéral sur tous les livres de l'Ancien et du Nouveau Testament: les livres des Rois",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Augustin Calmet",
+            "Commentaire littéral sur tous les livres de l'Ancien et du Nouveau Testament: Les Livres des Rois"
+          ],
+          [
+            "Augustin Calmet",
+            "Commentaire littéral sur tous les livres de l'Ancien et du Nouveau Testament: Les livres des Rois"
+          ],
+          [
+            "Augustin Calmet",
+            "Commentaire littéral sur tous les livres de l'Ancien et du Nouveau Testament: les livres des Rois"
+          ]
+        ]
+      },
+      {
+        "key": "lead:carl%20friedrich%20keil/biblical%20commentary%20on%20the%20books%20of%20samuel",
+        "author": "Carl Friedrich Keil",
+        "title": "Biblical Commentary on the Books of Samuel",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Carl Friedrich Keil",
+            "Biblical Commentary on the Books of Samuel"
+          ]
+        ]
+      },
+      {
+        "key": "lead:charles%20simeon/horae%20homileticae%3A%202%20samuel",
+        "author": "Charles Simeon",
+        "title": "Horae Homileticae: 2 Samuel",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Charles Simeon",
+            "Horae Homileticae: 2 Samuel"
+          ]
+        ]
+      },
+      {
+        "key": "lead:gaspar%20s%C3%A1nchez/in%20libros%20regum%20et%20paralipomenon%20commentarii",
+        "author": "Gaspar Sánchez",
+        "title": "In libros Regum et Paralipomenon commentarii",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Gaspar Sánchez",
+            "In libros Regum et Paralipomenon commentarii"
+          ]
+        ]
+      },
+      {
+        "key": "lead:giovanni%20stefano%20menochio/brevis%20explicatio%20sensus%20litteralis%20totius%20sacrae%20scripturae",
+        "author": "Giovanni Stefano Menochio",
+        "title": "Brevis explicatio sensus litteralis totius Sacrae Scripturae",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Giovanni Stefano Menochio",
+            "Brevis Explicatio Sensus Litteralis Totius Sacrae Scripturae"
+          ],
+          [
+            "Giovanni Stefano Menochio",
+            "Brevis explicatio sensus literalis totius Sacrae Scripturae"
+          ],
+          [
+            "Giovanni Stefano Menochio",
+            "Brevis explicatio sensus litteralis totius Sacrae Scripturae"
+          ],
+          [
+            "Giovanni Stefano Menochio",
+            "Brevis explicatio sensus litteralis totius Scripturae"
+          ]
+        ]
+      },
+      {
+        "key": "lead:giovanni%20stefano%20menochio/brevis%20explicatio%20sensus%20litteralis%20totius%20scripturae%3A%20in%20libros%20regum",
+        "author": "Giovanni Stefano Menochio",
+        "title": "Brevis explicatio sensus litteralis totius Scripturae: In libros Regum",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Giovanni Stefano Menochio",
+            "Brevis explicatio sensus litteralis totius Scripturae: In libros Regum"
+          ]
+        ]
+      },
+      {
+        "key": "lead:hugh%20of%20saint%20victor/adnotationes%20elucidatoriae%20in%20libros%20regum",
+        "author": "Hugh of Saint Victor",
+        "title": "Adnotationes elucidatoriae in libros Regum",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Hugh of Saint Victor",
+            "Adnotationes elucidatoriae in libros Regum"
+          ]
+        ]
+      },
+      {
+        "key": "lead:jacobus%20tirinus/commentarius%20in%20sacram%20scripturam",
+        "author": "Jacobus Tirinus",
+        "title": "Commentarius in Sacram Scripturam",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Jacobus Tirinus",
+            "Commentarius in Acta Apostolorum"
+          ],
+          [
+            "Jacobus Tirinus",
+            "Commentarius in Sacram Scripturam"
+          ],
+          [
+            "Jacobus Tirinus",
+            "Commentarius in Vetus et Novum Testamentum"
+          ]
+        ]
+      },
+      {
+        "key": "lead:john%20calvin/sermons%20on%20the%20second%20book%20of%20samuel",
+        "author": "John Calvin",
+        "title": "Sermons on the Second Book of Samuel",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "John Calvin",
+            "Sermons on the Second Book of Samuel"
+          ]
+        ]
+      },
+      {
+        "key": "lead:john%20calvin/sermons%20sur%20le%20second%20livre%20de%20samuel",
+        "author": "John Calvin",
+        "title": "Sermons sur le Second Livre de Samuel",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "John Calvin",
+            "Sermons sur le Second Livre de Samuel"
+          ]
+        ]
+      },
+      {
+        "key": "lead:john%20gill/an%20exposition%20of%20the%20old%20testament",
+        "author": "John Gill",
+        "title": "An Exposition of the Old Testament",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "John Gill",
+            "An Exposition of the New Testament"
+          ],
+          [
+            "John Gill",
+            "An Exposition of the Old Testament"
+          ],
+          [
+            "John Gill",
+            "An Exposition of the Old Testament (Micah)"
+          ],
+          [
+            "John Gill",
+            "An Exposition of the Old Testament: Leviticus"
+          ],
+          [
+            "John Gill",
+            "An Exposition of the Old Testament: Numbers"
+          ],
+          [
+            "John Gill",
+            "An Exposition of the Old and New Testament"
+          ],
+          [
+            "John Gill",
+            "An Exposition of the Old and New Testaments"
+          ]
+        ]
+      },
+      {
+        "key": "lead:john%20gill/an%20exposition%20of%20the%20old%20testament%3A%20the%20second%20book%20of%20samuel",
+        "author": "John Gill",
+        "title": "An Exposition of the Old Testament: The Second Book of Samuel",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "John Gill",
+            "An Exposition of the Old Testament: The Second Book of Samuel"
+          ]
+        ]
+      },
+      {
+        "key": "lead:joseph%20hall/contemplations%20on%20the%20historical%20passages%20of%20the%20old%20and%20new%20testaments",
+        "author": "Joseph Hall",
+        "title": "Contemplations on the Historical Passages of the Old and New Testaments",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Joseph Hall",
+            "Contemplations on the Historical Passages of the Old and New Testaments"
+          ]
+        ]
+      },
+      {
+        "key": "lead:matthew%20henry/an%20exposition%20of%20the%20old%20and%20new%20testament",
+        "author": "Matthew Henry",
+        "title": "An Exposition of the Old and New Testament",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Matthew Henry",
+            "An Exposition of the Old and New Testament"
+          ],
+          [
+            "Matthew Henry",
+            "An Exposition of the Old and New Testament (Micah)"
+          ],
+          [
+            "Matthew Henry",
+            "An Exposition of the Old and New Testament: Numbers"
+          ],
+          [
+            "Matthew Henry",
+            "An Exposition of the Old and New Testaments"
+          ]
+        ]
+      },
+      {
+        "key": "lead:matthew%20henry/an%20exposition%20of%20the%20old%20and%20new%20testament%3A%20the%20second%20book%20of%20samuel",
+        "author": "Matthew Henry",
+        "title": "An Exposition of the Old and New Testament: The Second Book of Samuel",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Matthew Henry",
+            "An Exposition of the Old and New Testament: The Second Book of Samuel"
+          ]
+        ]
+      },
+      {
+        "key": "lead:matthew%20poole/annotations%20upon%20the%20holy%20bible",
+        "author": "Matthew Poole",
+        "title": "Annotations upon the Holy Bible",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Matthew Poole",
+            "Annotations upon the Holy Bible"
+          ],
+          [
+            "Matthew Poole",
+            "Synopsis Criticorum Aliorumque Sacrae Scripturae Interpretum"
+          ],
+          [
+            "Matthew Poole",
+            "Synopsis criticorum aliorumque Sacrae Scripturae interpretum"
+          ]
+        ]
+      },
+      {
+        "key": "lead:medieval%20latin%20glossators/glossa%20ordinaria%20cum%20biblia%20latina",
+        "author": "Medieval Latin glossators",
+        "title": "Glossa ordinaria cum Biblia latina",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "witnesses"
+        ],
+        "observed_names": [
+          [
+            "Medieval Latin glossators",
+            "Glossa ordinaria cum Biblia latina"
+          ]
+        ]
+      },
+      {
+        "key": "lead:nicolaus%20serarius/commentarii%20in%20libros%20iosue%2C%20iudicum%2C%20ruth%2C%20regum%20et%20paralipomenon",
+        "author": "Nicolaus Serarius",
+        "title": "Commentarii in libros Iosue, Iudicum, Ruth, Regum et Paralipomenon",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Nicolaus Serarius",
+            "Commentarii in libros Iosue, Iudicum, Ruth, Regum et Paralipomenon"
+          ]
+        ]
+      },
+      {
+        "key": "lead:otto%20thenius/die%20b%C3%BCcher%20samuels%20erkl%C3%A4rt",
+        "author": "Otto Thenius",
+        "title": "Die Bücher Samuels erklärt",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Otto Thenius",
+            "Die Bücher Samuels erklärt"
+          ]
+        ]
+      },
+      {
+        "key": "lead:peter%20comestor/historia%20scholastica%3A%20historia%20libri%20ii%20regum",
+        "author": "Peter Comestor",
+        "title": "Historia scholastica: Historia libri II Regum",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Peter Comestor",
+            "Historia scholastica: Historia libri II Regum"
+          ]
+        ]
+      },
+      {
+        "key": "lead:peter%20comestor/historia%20scholastica%3A%20liber%20ii%20regum",
+        "author": "Peter Comestor",
+        "title": "Historia scholastica: Liber II Regum",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Peter Comestor",
+            "Historia scholastica: Liber II Regum"
+          ]
+        ]
+      },
+      {
+        "key": "lead:peter%20martyr%20vermigli/in%20duos%20libros%20samuelis%20prophetae%20commentarii",
+        "author": "Peter Martyr Vermigli",
+        "title": "In duos libros Samuelis prophetae commentarii",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Peter Martyr Vermigli",
+            "In duos libros Samuelis prophetae commentarii"
+          ]
+        ]
+      },
+      {
+        "key": "lead:procopius%20of%20gaza/commentarii%20in%20libros%20regum",
+        "author": "Procopius of Gaza",
+        "title": "Commentarii in libros Regum",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "chapter_leads"
+        ],
+        "observed_names": [
+          [
+            "Procopius of Gaza",
+            "Commentarii in libros Regum"
+          ]
+        ]
+      },
+      {
+        "key": "lead:procopius%20of%20gaza/commentarii%20in%20libros%20regum%20et%20paralipomenon",
+        "author": "Procopius of Gaza",
+        "title": "Commentarii in libros Regum et Paralipomenon",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions",
+          "chapter_leads"
+        ],
+        "observed_names": [
+          [
+            "Procopius of Gaza",
+            "Commentarii in libros Regum et Paralipomenon"
+          ]
+        ]
+      },
+      {
+        "key": "lead:procopius%20of%20gaza/epitome%20in%20libros%20regum%20et%20paralipomenon",
+        "author": "Procopius of Gaza",
+        "title": "Epitome in libros Regum et Paralipomenon",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Procopius of Gaza",
+            "Epitome in libros Regum et Paralipomenon"
+          ]
+        ]
+      },
+      {
+        "key": "lead:procopius%20of%20gaza/scholia%20in%20libros%20regum%20et%20paralipomenon",
+        "author": "Procopius of Gaza",
+        "title": "Scholia in libros Regum et Paralipomenon",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Procopius of Gaza",
+            "Scholia in libros Regum et Paralipomenon"
+          ]
+        ]
+      },
+      {
+        "key": "lead:simon%20patrick/a%20commentary%20upon%20the%20historical%20books%20of%20the%20old%20testament",
+        "author": "Simon Patrick",
+        "title": "A Commentary upon the Historical Books of the Old Testament",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Simon Patrick",
+            "A Commentary upon the Historical Books of the Old Testament"
+          ]
+        ]
+      },
+      {
+        "key": "lead:thomas%20cajetan/commentarii%20in%20libros%20historicos%20veteris%20testamenti%3A%20in%20ii%20regum",
+        "author": "Thomas Cajetan",
+        "title": "Commentarii in libros historicos Veteris Testamenti: In II Regum",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Thomas Cajetan",
+            "Commentarii in libros historicos Veteris Testamenti: In II Regum"
+          ]
+        ]
+      },
+      {
+        "key": "lead:thomas%20de%20vio%20cajetan/commentarii%20in%20libros%20historicos%20veteris%20testamenti%3A%20in%20libros%20regum",
+        "author": "Thomas de Vio Cajetan",
+        "title": "Commentarii in libros historicos Veteris Testamenti: In libros Regum",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Thomas de Vio Cajetan",
+            "Commentarii in libros historicos Veteris Testamenti: In libros Regum"
+          ]
+        ]
+      },
+      {
+        "key": "lead:thomas%20scott/the%20holy%20bible%20with%20explanatory%20notes%20and%20practical%20observations%3A%202%20samuel",
+        "author": "Thomas Scott",
+        "title": "The Holy Bible with Explanatory Notes and Practical Observations: 2 Samuel",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Thomas Scott",
+            "The Holy Bible with Explanatory Notes and Practical Observations: 2 Samuel"
+          ]
+        ]
+      },
+      {
+        "key": "lead:willem%20hessels%20van%20est/in%20omnes%20divi%20pauli%20epistolas%20commentarii",
+        "author": "Willem Hessels van Est",
+        "title": "In omnes divi Pauli epistolas commentarii",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Willem Hessels van Est",
+            "Annotationes in praecipua ac difficiliora Sacrae Scripturae loca"
+          ],
+          [
+            "Willem Hessels van Est",
+            "In Omnes Divi Pauli Epistolas Commentarii"
+          ],
+          [
+            "Willem Hessels van Est",
+            "In omnes divi Pauli epistolas commentaria"
+          ],
+          [
+            "Willem Hessels van Est",
+            "In omnes divi Pauli epistolas commentarii"
+          ]
+        ]
+      },
+      {
+        "key": "work.bede.in-regum-librum-xxx-quaestiones",
+        "author": "Bede the Venerable",
+        "title": "In Regum librum XXX quaestiones",
+        "scope": "eligible",
+        "next_action": "original-verified-english-gap",
+        "discovery_classes": [
+          "admitted_passages",
+          "witnesses",
+          "work_extent"
+        ],
+        "observed_names": [
+          [
+            "Bede the Venerable",
+            "In Regum librum XXX quaestiones"
+          ]
+        ],
+        "work_id": "work.bede.in-regum-librum-xxx-quaestiones"
+      },
+      {
+        "key": "lead:martin%20luther/the%20last%20words%20of%20david",
+        "author": "Martin Luther",
+        "title": "The Last Words of David",
+        "scope": "excluded",
+        "next_action": "excluded",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Martin Luther",
+            "The Last Words of David"
+          ]
+        ]
+      }
+    ]
+  },
+  "reconciliations": [
+    "The Clementine 2Kings and the Greek Second Kingdoms both designate modern 2 Samuel. Modern 1–2 Kings instead use local tokens 3Kings and 4Kings. Individual verse numbers need separate comparison.",
+    "The completed Bede questions to Nothhelm and the separately held Challoner material retain their established identities. A new witness to another author or work cannot alter a completed expression’s receipt.",
+    "Stockholm A 137 contains four separately bounded Regum constituents. A modern title abbreviated to Kings cannot establish which Samuel book it treats. Tostado’s 1528 second tome still belongs to I Regum, whereas his II Regum was separately printed in 1527.",
+    "Both the Clementine and the Church Fathers can differ from modern English editions in the numbering of Psalms, Kings and Samuel. Eusebius explicitly quotes II Regum from inside a III Regum chapter; Ambrose’s account of the census has a textual difference from the local Clementine.",
+    "The authorship and ecclesial standing of each unresolved catalogue lead remain open. Source descriptions and named episode checks do not establish a complete held expression."
+  ],
+  "bound": "This is a bounded survey of traceable manuscripts, editions and identified interpretations. Complete acquisitions, unlisted authors and translations, copyrights and exact natural-unit coverage remain for later review."
+}
