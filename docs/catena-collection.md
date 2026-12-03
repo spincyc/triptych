@@ -1,6 +1,6 @@
 # Catena collection by book
 
-Dated catalogue searches cover 15 of 73 books. Each link gives the sources searched, the prior queue, the identities reviewed and the limits of that search.
+Dated catalogue searches cover 16 of 73 books. Each link gives the sources searched, the prior queue, the identities reviewed and the limits of that search.
 
 The queue includes distinct works and unresolved bibliographic identities. Pending standing means that the author’s eligibility still requires review. The original and English columns count works with a complete edition whose native units and Scripture links have been checked. A work can count in several books. The fragment column counts distinct passages with Clementine verse links in each book.
 
@@ -25,7 +25,7 @@ Use `tools/tpt commentary-work-index queue --book Gen` with the token shown in t
 | 1 Chronicles (`1Par`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-1-chronicles-catalogues.json) | 66 | 27 | 39 | 0 | 1 | 0 | 7 |
 | 2 Chronicles (`2Par`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-2-chronicles-catalogues.json) | 74 | 22 | 52 | 0 | 1 | 0 | 7 |
 | Ezra (`1Esd`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-ezra-catalogues.json) | 58 | 18 | 40 | 0 | 1 | 0 | 1 |
-| Nehemiah (`2Esd`) | Pending | 61 | 15 | 46 | 0 | 1 | 1 | 2 |
+| Nehemiah (`2Esd`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-nehemiah-catalogues.json) | 69 | 19 | 50 | 0 | 1 | 1 | 2 |
 | Tobit (`Tob`) | Pending | 41 | 17 | 24 | 0 | 1 | 1 | 18 |
 | Judith (`Jdt`) | Pending | 31 | 9 | 22 | 0 | 0 | 0 | 0 |
 | Esther (`Esth`) | Pending | 59 | 14 | 45 | 0 | 1 | 1 | 3 |
