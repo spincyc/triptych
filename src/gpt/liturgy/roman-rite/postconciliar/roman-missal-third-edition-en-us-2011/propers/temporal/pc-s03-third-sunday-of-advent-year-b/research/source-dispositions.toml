@@ -50,13 +50,13 @@ reason = "Consulted for the appointment, ritual provision, wording or publicatio
 [[sources]]
 id = "united-states-missal"
 binding_index = 4
-binding_sha256 = "5be5e64feca1583be70d45983f76b5fdb58dbfd0f96f6edecc5f11e10cf76fc4"
+binding_sha256 = "3fe983d72be9cc3423fc447273292c6137888c94d524b965f073bf1471b84913"
 source_id = "artifact.catholic-church.missale-romanum.2011-english-us-unidentified-digital-printing.third-party-pdf-1cf11339"
 source_fingerprint = "sha256:1fce17d66bc7279e1958104188ea6616e3d626645800f998f910611d4c70343e"
-locus = "2011 U.S. Missal, pp. 153, 534, 536, 674; GIRM 48 and 51 on p. 30, 61–62 on pp. 32–33, 74 on p. 35, 87 on p. 38, 365 on pp. 79–80"
+locus = "2011 U.S. Missal, pp. 153, 534, 536, 674; GIRM 48 and 51 on p. 30, 61–62 on pp. 32–33, 74 on p. 35, 87 on p. 38, 365 on pp. 79–80; GIRM 51 n. 55, printed p. 30, and Appendix II, nos. 1–5, printed pp. 1453–1456, especially no. 4 on p. 1455"
 relationship = "not-commentary"
 disposition = "not-commentary"
-reason = "Third-party transmission of the full 2011 U.S. edition. Paragraphs 48 and 87 give the seasonal antiphon with its psalm; 51 permits occasional Sunday sprinkling. The full Missal also supplies the Sunday text, seasonal Prefaces and Eucharistic Prayer branches."
+reason = "Third-party transmission of the full 2011 U.S. edition. Paragraphs 48 and 87 give the seasonal antiphon with its psalm; 51 permits occasional Sunday sprinkling. The full Missal also supplies the Sunday text, seasonal Prefaces and Eucharistic Prayer branches. Appendix II specifies the three outside-Easter chants and permits another appropriate chant."
 
 [[sources]]
 id = "lectionary-supplement"
@@ -534,10 +534,10 @@ scripture_extents = [{ token = "1Thess", first_chapter = 5, first_verse = 16, la
 [[sources]]
 id = "cyril-nazareth"
 binding_index = 26
-binding_sha256 = "867124d1c6464541896cd5fb4ef321e246da3c9ff1652c8d90db62fbade53116"
+binding_sha256 = "aa014f450c0e715622e27ca2c63a373a0889c42cdd71a78d7ca28110823ce258"
 source_id = "artifact.cyril-of-alexandria.commentary-on-luke.english-payne-smith-pearse-web-2026-09-05.cyril-on-luke-02-sermons-12-25-01eecdb0"
 source_fingerprint = "sha256:d35ef345afed6bdb64afe438a359fb7bcbe17cc9091bbe0f2d65a765bd149bf9"
-locus = "Commentary on Luke, R. Payne Smith, Sermons XII–XXV, comments on Luke 4:16–18, pp. 59–60"
+locus = "Payne Smith, catena fragments following Sermon XII, the paragraph under Luke 4:16, pp. 58–59"
 relationship = "direct-exegesis"
 disposition = "admitted"
 reason = "Complete checked texts and their natural Scripture extents are identified by the named passages and their canonical edges."
@@ -546,10 +546,10 @@ passage_ids = ["passage.cyril-of-alexandria.commentary-on-luke.english-payne-smi
 [[sources]]
 id = "cyril-nazareth-verse-eighteen"
 binding_index = 26
-binding_sha256 = "867124d1c6464541896cd5fb4ef321e246da3c9ff1652c8d90db62fbade53116"
+binding_sha256 = "aa014f450c0e715622e27ca2c63a373a0889c42cdd71a78d7ca28110823ce258"
 source_id = "artifact.cyril-of-alexandria.commentary-on-luke.english-payne-smith-pearse-web-2026-09-05.cyril-on-luke-02-sermons-12-25-01eecdb0"
 source_fingerprint = "sha256:d35ef345afed6bdb64afe438a359fb7bcbe17cc9091bbe0f2d65a765bd149bf9"
-locus = "Luke 4:18, English pp. 59–60 and continuations"
+locus = "Separate heading Luke 4:18, opening argument, pp. 59–60"
 relationship = "direct-exegesis"
 disposition = "deferred"
 reason = "The close of the comment on 4:18 needs collation of Payne Smith’s footnotes and fragment boundaries, particularly where the argument continues into the subsequent lemmata."
@@ -715,7 +715,7 @@ scripture_extents = [{ token = "Ps", first_chapter = 84, first_verse = 2, last_c
 [[sources]]
 id = "bellarmine-psalms-18"
 binding_index = 35
-binding_sha256 = "ac1d71b3757732b2ae701c28e97536e532df55f4bf4165c3407262871f716b1b"
+binding_sha256 = "d6b4e85d3e416784aecccf02ef11c6c2258e8267a903a709fb0381c4919b47f2"
 source_id = "artifact.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.historical-text-357551e1"
 source_fingerprint = "sha256:85b019a495120f1320c91743bdd127eef0ccb54126e0247bcb0298f9fb7c3344"
 locus = "Psalm 18, explanation 1–4; Psalm 18, explanation 5–6"
@@ -727,7 +727,7 @@ passage_ids = ["passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-
 [[sources]]
 id = "bellarmine-psalms-24"
 binding_index = 35
-binding_sha256 = "ac1d71b3757732b2ae701c28e97536e532df55f4bf4165c3407262871f716b1b"
+binding_sha256 = "d6b4e85d3e416784aecccf02ef11c6c2258e8267a903a709fb0381c4919b47f2"
 source_id = "artifact.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.historical-text-357551e1"
 source_fingerprint = "sha256:85b019a495120f1320c91743bdd127eef0ccb54126e0247bcb0298f9fb7c3344"
 locus = "Psalm 24, explanations 1–3; Psalm 24, explanations 4–5; Psalm 24, explanations 8–10"
@@ -739,7 +739,7 @@ passage_ids = ["passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-
 [[sources]]
 id = "bellarmine-psalms-79"
 binding_index = 35
-binding_sha256 = "ac1d71b3757732b2ae701c28e97536e532df55f4bf4165c3407262871f716b1b"
+binding_sha256 = "d6b4e85d3e416784aecccf02ef11c6c2258e8267a903a709fb0381c4919b47f2"
 source_id = "artifact.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.historical-text-357551e1"
 source_fingerprint = "sha256:85b019a495120f1320c91743bdd127eef0ccb54126e0247bcb0298f9fb7c3344"
 locus = "Psalm 79, explanations 1–3; Psalm 79, explanation 8–9; Psalm 79, explanation 10–11; Psalm 79, explanations 14–18"
@@ -751,7 +751,7 @@ passage_ids = ["passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-
 [[sources]]
 id = "bellarmine-psalms-84"
 binding_index = 35
-binding_sha256 = "ac1d71b3757732b2ae701c28e97536e532df55f4bf4165c3407262871f716b1b"
+binding_sha256 = "d6b4e85d3e416784aecccf02ef11c6c2258e8267a903a709fb0381c4919b47f2"
 source_id = "artifact.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.historical-text-357551e1"
 source_fingerprint = "sha256:85b019a495120f1320c91743bdd127eef0ccb54126e0247bcb0298f9fb7c3344"
 locus = "Psalm 84, explanation 1; Psalm 84, explanation 2; Psalm 84, explanations 7; Psalm 84, explanations 8–9; Psalm 84, explanations 10–11; Psalm 84, explanation 12; Psalm 84, explanation 13"
@@ -763,7 +763,7 @@ passage_ids = ["passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-
 [[sources]]
 id = "bellarmine-psalms-121"
 binding_index = 35
-binding_sha256 = "ac1d71b3757732b2ae701c28e97536e532df55f4bf4165c3407262871f716b1b"
+binding_sha256 = "d6b4e85d3e416784aecccf02ef11c6c2258e8267a903a709fb0381c4919b47f2"
 source_id = "artifact.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.historical-text-357551e1"
 source_fingerprint = "sha256:85b019a495120f1320c91743bdd127eef0ccb54126e0247bcb0298f9fb7c3344"
 locus = "Psalm 121, explanation 1; Psalm 121, explanation 2"
@@ -830,10 +830,10 @@ reason = "The biblical text itself supplies the surrounding chapters and study E
 [[sources]]
 id = "challoner-psalms"
 binding_index = 41
-binding_sha256 = "bef44ded5ec9ae2fd370b7a59d0f270b6cc0e1e439872fb2cd1e4ededcce443a"
+binding_sha256 = "7490528f45b4d9c3adac6e8170a9c00c80bdf231db7f6ee2278eca87650657d6"
 source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-21-psalms-578f023d"
 source_fingerprint = "sha256:04b581584ed78f861cef34251b2da71ddc94429cd7228ea8cc6585a2aa4a5a41"
-locus = "Psalms 18, 22, 24, 33, 79, 84, 121 and 142 (Vulgate numbering)"
+locus = "Psalms 18, 22, 24, 33, 50, 79, 84, 121 and 142 (Vulgate numbering)"
 relationship = "not-commentary"
 disposition = "not-commentary"
 reason = "The biblical text itself supplies the surrounding chapters and study English. Challoner Douay–Rheims, Project Gutenberg 1581, book-level verse witness. Public-domain study English."
@@ -1084,7 +1084,7 @@ passage_ids = ["passage.john-chrysostom.homilies-on-philippians.ccel-web-2026-09
 [[sources]]
 id = "augustine-psalms-historical-79"
 binding_index = 83
-binding_sha256 = "0fcd514682b1a8e96706c9a66a0f21ea8fffbf1b0ec683bc9cc747a1215f2c1f"
+binding_sha256 = "71012351ee0d31593425dce2704ddca1a348588a9243c8b23e0813c2855bf909"
 source_id = "artifact.augustine.enarrationes-in-psalmos.english-npnf8-ccel-web-2026-09-05.ccel-npnf108-text-d6841950"
 source_fingerprint = "sha256:0a8fd6a45c963c52d5c8d09497820cfb88e5bf59d3a86a8a573856782e822f37"
 locus = "NPNF I.8, English Psalm 80, sections 1, 2, 3"
@@ -1096,7 +1096,7 @@ passage_ids = ["passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm
 [[sources]]
 id = "augustine-psalms-historical-84"
 binding_index = 83
-binding_sha256 = "0fcd514682b1a8e96706c9a66a0f21ea8fffbf1b0ec683bc9cc747a1215f2c1f"
+binding_sha256 = "71012351ee0d31593425dce2704ddca1a348588a9243c8b23e0813c2855bf909"
 source_id = "artifact.augustine.enarrationes-in-psalmos.english-npnf8-ccel-web-2026-09-05.ccel-npnf108-text-d6841950"
 source_fingerprint = "sha256:0a8fd6a45c963c52d5c8d09497820cfb88e5bf59d3a86a8a573856782e822f37"
 locus = "NPNF I.8, English Psalm 85, sections 1, 2, 3, 8, 9, 10, 11, 12, 13"
@@ -1108,7 +1108,7 @@ passage_ids = ["passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm
 [[sources]]
 id = "augustine-psalms-historical-121"
 binding_index = 83
-binding_sha256 = "0fcd514682b1a8e96706c9a66a0f21ea8fffbf1b0ec683bc9cc747a1215f2c1f"
+binding_sha256 = "71012351ee0d31593425dce2704ddca1a348588a9243c8b23e0813c2855bf909"
 source_id = "artifact.augustine.enarrationes-in-psalmos.english-npnf8-ccel-web-2026-09-05.ccel-npnf108-text-d6841950"
 source_fingerprint = "sha256:0a8fd6a45c963c52d5c8d09497820cfb88e5bf59d3a86a8a573856782e822f37"
 locus = "NPNF I.8, English Psalm 122, sections 1, 2, 3, 4"
@@ -1232,7 +1232,7 @@ missing_criteria = ["historical-edition-collation", "reproduction-rights"]
 [[sources]]
 id = "augustine-chant-refuge"
 binding_index = 83
-binding_sha256 = "0fcd514682b1a8e96706c9a66a0f21ea8fffbf1b0ec683bc9cc747a1215f2c1f"
+binding_sha256 = "71012351ee0d31593425dce2704ddca1a348588a9243c8b23e0813c2855bf909"
 source_id = "artifact.augustine.enarrationes-in-psalmos.english-npnf8-ccel-web-2026-09-05.ccel-npnf108-text-d6841950"
 locus = "Psalm CXLIII §11"
 relationship = "direct-exegesis"
@@ -1244,7 +1244,7 @@ passage_ids = ["passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm
 [[sources]]
 id = "bellarmine-chant-refuge"
 binding_index = 35
-binding_sha256 = "ac1d71b3757732b2ae701c28e97536e532df55f4bf4165c3407262871f716b1b"
+binding_sha256 = "d6b4e85d3e416784aecccf02ef11c6c2258e8267a903a709fb0381c4919b47f2"
 source_id = "artifact.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.historical-text-357551e1"
 locus = "Psalm 142, combined explanation 9–11"
 relationship = "direct-exegesis"
@@ -1308,7 +1308,7 @@ scripture_extents = [{ token = "Luke", first_chapter = 1, first_verse = 42, last
 [[sources]]
 id = "augustine-common-shepherd"
 binding_index = 83
-binding_sha256 = "0fcd514682b1a8e96706c9a66a0f21ea8fffbf1b0ec683bc9cc747a1215f2c1f"
+binding_sha256 = "71012351ee0d31593425dce2704ddca1a348588a9243c8b23e0813c2855bf909"
 source_id = "artifact.augustine.enarrationes-in-psalmos.english-npnf8-ccel-web-2026-09-05.ccel-npnf108-text-d6841950"
 source_fingerprint = "sha256:0a8fd6a45c963c52d5c8d09497820cfb88e5bf59d3a86a8a573856782e822f37"
 locus = "NPNF I.8, Psalm XXIII, §§1–6, Vulgate Ps 22"
@@ -1320,7 +1320,7 @@ passage_ids = ["passage.augustine.enarrationes-in-psalmos.1888-english-npnf-anon
 [[sources]]
 id = "augustine-common-taste"
 binding_index = 83
-binding_sha256 = "0fcd514682b1a8e96706c9a66a0f21ea8fffbf1b0ec683bc9cc747a1215f2c1f"
+binding_sha256 = "71012351ee0d31593425dce2704ddca1a348588a9243c8b23e0813c2855bf909"
 source_id = "artifact.augustine.enarrationes-in-psalmos.english-npnf8-ccel-web-2026-09-05.ccel-npnf108-text-d6841950"
 source_fingerprint = "sha256:0a8fd6a45c963c52d5c8d09497820cfb88e5bf59d3a86a8a573856782e822f37"
 locus = "NPNF I.8, Psalm XXXIV, §11, on the opening half of Hebrew-numbered v. 8"
@@ -1332,7 +1332,7 @@ passage_ids = ["passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm
 [[sources]]
 id = "bellarmine-common-shepherd"
 binding_index = 35
-binding_sha256 = "ac1d71b3757732b2ae701c28e97536e532df55f4bf4165c3407262871f716b1b"
+binding_sha256 = "d6b4e85d3e416784aecccf02ef11c6c2258e8267a903a709fb0381c4919b47f2"
 source_id = "artifact.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.historical-text-357551e1"
 source_fingerprint = "sha256:85b019a495120f1320c91743bdd127eef0ccb54126e0247bcb0298f9fb7c3344"
 locus = "O’Sullivan, Psalm 22, explanations 1 and 5"
@@ -1344,7 +1344,7 @@ passage_ids = ["passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-
 [[sources]]
 id = "bellarmine-common-taste"
 binding_index = 35
-binding_sha256 = "ac1d71b3757732b2ae701c28e97536e532df55f4bf4165c3407262871f716b1b"
+binding_sha256 = "d6b4e85d3e416784aecccf02ef11c6c2258e8267a903a709fb0381c4919b47f2"
 source_id = "artifact.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.historical-text-357551e1"
 source_fingerprint = "sha256:85b019a495120f1320c91743bdd127eef0ccb54126e0247bcb0298f9fb7c3344"
 locus = "O’Sullivan, Psalm 33, explanation 8, the invitation to taste"
@@ -1416,3 +1416,141 @@ reason = "The complete numbered Latin section is present. Redistribution rights 
 missing_criteria = ["reproduction-rights"]
 scripture_extents = [{ token = "John", first_chapter = 6, first_verse = 51, last_chapter = 6, last_verse = 52 }]
 binding_sha256 = "5c55bf9810e202b89289d3449d768ac5d976f8b0c4b9bfe87d4bade289e95109"
+[[sources]]
+id = "augustine-sprinkling-hyssop"
+binding_index = 83
+binding_sha256 = "71012351ee0d31593425dce2704ddca1a348588a9243c8b23e0813c2855bf909"
+source_id = "artifact.augustine.enarrationes-in-psalmos.english-npnf8-ccel-web-2026-09-05.ccel-npnf108-text-d6841950"
+source_fingerprint = "sha256:0a8fd6a45c963c52d5c8d09497820cfb88e5bf59d3a86a8a573856782e822f37"
+locus = "Psalm LI §12 on the hyssop verse (Vulgate Psalm 50:9), lines 20140–20161"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "The digital paragraph contains internal references and bracketed note calls. Its boundaries and Oxford translation of this psalm require checking against the 1888 page before a new English fragment is admitted."
+missing_criteria = ["historical-edition-collation"]
+scripture_extents = [{ token = "Ps", first_chapter = 50, first_verse = 9, last_chapter = 50, last_verse = 9 }]
+
+[[sources]]
+id = "bellarmine-sprinkling-hyssop"
+binding_index = 35
+binding_sha256 = "d6b4e85d3e416784aecccf02ef11c6c2258e8267a903a709fb0381c4919b47f2"
+source_id = "artifact.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.historical-text-357551e1"
+source_fingerprint = "sha256:85b019a495120f1320c91743bdd127eef0ccb54126e0247bcb0298f9fb7c3344"
+locus = "Psalm 50, explanation 7 in O’Sullivan, on Vulgate 50:9, line 1877"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "The electronic text numbers the explanation 7. Its boundary and lemma need comparison with the 1866 Duffy printing before admitting an excerpt on Vulgate verse 9."
+missing_criteria = ["historical-edition-collation"]
+scripture_extents = [{ token = "Ps", first_chapter = 50, first_verse = 9, last_chapter = 50, last_verse = 9 }]
+
+[[sources]]
+id = "challoner-ezekiel"
+binding_index = 99
+binding_sha256 = "fc1982229821ba04288362b8065b64215b7dcf95750c52498e68f689178adf61"
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-31-ezechiel-ebd50fae"
+source_fingerprint = "sha256:bf636e7dc7d87b38d2c2a63c40d54e608eab2141e569a934008f295e2059fed2"
+locus = "Ezekiel 36:1–38"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The whole chapter distinguishes the restoration of Israel and gift of a new spirit from the words selected for the second antiphon."
+
+[[sources]]
+id = "challoner-first-peter"
+binding_index = 100
+binding_sha256 = "ba49a45f30d4c60732bf4e7602cda212eff285a9b1a5db5ec525b7d284046ee2"
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-67-1-peter-a30ff490"
+source_fingerprint = "sha256:2b6e35c6f13f72ccdbfa3235d5351e9369fbae3410b31aa3a338149fa6a8bc6a"
+locus = "1 Peter 1:1–25"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The whole chapter places the hymn’s blessing between the opening address and the hearers’ present trials."
+
+[[sources]]
+id = "cyprian-and-bishops-numidia"
+binding_index = 101
+binding_sha256 = "7ff6058fe0b3a1d49942ac11ff8f5a7ca70dba9ae2b95b388a1dbf0e04282744"
+source_id = "artifact.ante-nicene-fathers.volume-5.ccel-web-2026-10-13.ccel-text-a02b61c3"
+source_fingerprint = "sha256:2734f36495223970e22cee6bcc810142a01d0e91785405ceebecc202c3a92e46"
+locus = "ANF V, Epistle LXIX §1, the letter of Cyprian and fellow bishops to Januarius and other Numidian bishops, lines 37754–37790"
+relationship = "doctrinal-illumination"
+disposition = "deferred"
+reason = "The printed epistolary numbering and attribution to the bishops jointly need collation against an original Latin controller before extraction."
+missing_criteria = ["historical-edition-collation"]
+scripture_extents = [{ token = "Ezech", first_chapter = 36, first_verse = 25, last_chapter = 36, last_verse = 26 }]
+
+[[sources]]
+id = "cyprian-magnus-sick"
+binding_index = 101
+binding_sha256 = "7ff6058fe0b3a1d49942ac11ff8f5a7ca70dba9ae2b95b388a1dbf0e04282744"
+source_id = "artifact.ante-nicene-fathers.volume-5.ccel-web-2026-10-13.ccel-text-a02b61c3"
+source_fingerprint = "sha256:2734f36495223970e22cee6bcc810142a01d0e91785405ceebecc202c3a92e46"
+locus = "ANF V, Epistle LXXV §12, reply to Magnus, lines 40217–40254"
+relationship = "doctrinal-illumination"
+disposition = "deferred"
+reason = "The translation numbers the reply LXXV and its note 2967 gives LXIX in the Oxford edition. The paragraph and numbering have not been collated with a Latin witness."
+missing_criteria = ["historical-edition-collation"]
+scripture_extents = [{ token = "Ezech", first_chapter = 36, first_verse = 25, last_chapter = 36, last_verse = 26 }]
+
+[[sources]]
+id = "augustine-infants-peter"
+binding_index = 102
+binding_sha256 = "dfc091168f1a1256abd3a4ca18741a6350d245e9f55aa7daa7e2cad98aa1eafe"
+source_id = "artifact.nicene-and-post-nicene-fathers.series-1-volume-5.ccel-web-2026-09-17.ccel-text-bf3dd167"
+source_fingerprint = "sha256:2faecd3dc73e33988e6c7ac3abd9fc216c3cce4161daa677940ab8a88e44baef"
+locus = "On the Merits and Forgiveness of Sins I, ch. 41, lines 7273–7297"
+relationship = "doctrinal-illumination"
+disposition = "deferred"
+reason = "The section also cites 1 Peter 1:7–9, 2:9 and 3:18, 20–21. Collation is needed to establish an independently intelligible extract and its verse edges before admission."
+missing_criteria = ["historical-edition-collation"]
+scripture_extents = [{ token = "1Pet", first_chapter = 1, first_verse = 3, last_chapter = 1, last_verse = 5 }, { token = "1Pet", first_chapter = 1, first_verse = 7, last_chapter = 1, last_verse = 9 }, { token = "1Pet", first_chapter = 2, first_verse = 9, last_chapter = 2, last_verse = 9 }, { token = "1Pet", first_chapter = 3, first_verse = 18, last_chapter = 3, last_verse = 18 }, { token = "1Pet", first_chapter = 3, first_verse = 20, last_chapter = 3, last_verse = 21 }]
+
+[[sources]]
+id = "augustine-grace-ezekiel"
+binding_index = 102
+binding_sha256 = "dfc091168f1a1256abd3a4ca18741a6350d245e9f55aa7daa7e2cad98aa1eafe"
+source_id = "artifact.nicene-and-post-nicene-fathers.series-1-volume-5.ccel-web-2026-09-17.ccel-text-bf3dd167"
+source_fingerprint = "sha256:2faecd3dc73e33988e6c7ac3abd9fc216c3cce4161daa677940ab8a88e44baef"
+locus = "On Grace and Free Will, ch. 30, lines 45200–45243"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "The extent of the numbered chapter and the translation’s subdivisions have not been collated with the Latin or a page witness."
+missing_criteria = ["historical-edition-collation"]
+scripture_extents = [{ token = "Ezech", first_chapter = 36, first_verse = 22, last_chapter = 36, last_verse = 27 }]
+
+[[sources]]
+id = "thomas-sprinkling-baptism"
+binding_index = 103
+binding_sha256 = "71ef217063c027f72bf91f2ffbf21ac352f2a2a16a69722458e06bf4625566b6"
+source_id = "artifact.thomas-aquinas.summa-theologiae.english-dominicans-gutenberg-tertia-2006.pg19950-body-4597132e"
+source_fingerprint = "sha256:44bb2918bacdd01a424eae980d78ad285fcea31c85426a00800aafd120952178"
+locus = "III, q. 66, a. 7, corpus and ad 1, and q. 69, a. 1, sed contra and corpus"
+relationship = "doctrinal-illumination"
+disposition = "deferred"
+reason = "Collate each article with a historical Latin text and identify separate unit boundaries. The sed contra in q. 69 cites Ezekiel while the corpus argues from Romans 6."
+missing_criteria = ["historical-edition-collation"]
+scripture_extents = [{ token = "Ezech", first_chapter = 36, first_verse = 25, last_chapter = 36, last_verse = 25 }, { token = "Rom", first_chapter = 6, first_verse = 3, last_chapter = 6, last_verse = 3 }, { token = "Rom", first_chapter = 6, first_verse = 11, last_chapter = 6, last_verse = 11 }]
+
+[[sources]]
+id = "bede-first-peter-hope"
+binding_index = 104
+binding_sha256 = "8d27f85996df8574a674e35d236e0567a238848609e696dbd48973977e052d2e"
+source_id = "artifact.bede.super-epistolas-catholicas-expositio.latin-migne-pl93.bede-epistles-47c3037a"
+source_fingerprint = "sha256:5d2affcc16d0e26894eba6052db8efaaf3afc5817918dde4e5a1279bd7ef7a28"
+locus = "In primam epistolam Petri, cap. I, PL 93 cols. 42–43, scan pp. 17–18, lemmata at 1 Peter 1:3–5"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "The PL image was read at the lemmata on vv. 3–5. The scan has no text layer. A checked Latin transcription of the distinct lemmata and comments is required for a text fragment."
+missing_criteria = ["checked-transcription"]
+scripture_extents = [{ token = "1Pet", first_chapter = 1, first_verse = 3, last_chapter = 1, last_verse = 5 }]
+
+[[sources]]
+id = "cassian-sprinkling-parallels"
+binding_index = 105
+binding_sha256 = "d290223dad4aacf9d890bcf8dc3afcab205a388cee1cfb26945a5af3de5d057f"
+source_id = "artifact.john-cassian.conlationes.gibson-english-ccel-2026-11-20.primary-text-c2fddbfe"
+source_fingerprint = "sha256:8d9fcdd76a562d5fbb2bec0c60b09f38040d48dae064ff0985a7205ba60ea20a"
+locus = "Conferences III.18 and XIII.9 in Edgar C. S. Gibson’s English"
+relationship = "analogue"
+disposition = "deferred"
+reason = "The biblical references in the historical English include a defective chapter reference at XIII.9, note 695. Latin collation is needed to delimit these comparisons and identify the direct citation edges."
+missing_criteria = ["historical-edition-collation"]
+scripture_extents = [{ token = "Ezech", first_chapter = 11, first_verse = 19, last_chapter = 11, last_verse = 20 }, { token = "Ps", first_chapter = 50, first_verse = 9, last_chapter = 50, last_verse = 9 }, { token = "Ps", first_chapter = 50, first_verse = 12, last_chapter = 50, last_verse = 12 }]

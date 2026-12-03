@@ -49,10 +49,10 @@ provider = "gpt"
 run_id = "31147b2117c42595"
 workflow = "proper-study"
 workflow_version = 20
-stage = "homily-review"
-iteration = 0
-disposition = "PASS"
-standing = 0
+stage = "research-review"
+iteration = 3
+disposition = "CHANGES_REQUIRED"
+standing = 1
 accepted_count = 0
 advisory_count = 5
 observation_count = 0
@@ -71,12 +71,12 @@ observation_count = 0
 
 [[stages]]
 stage = "research-review"
-iteration = 2
-disposition = "PASS"
+iteration = 3
+disposition = "CHANGES_REQUIRED"
 run_id = "31147b2117c42595"
 workflow = "proper-study"
 workflow_version = 20
-standing = 0
+standing = 1
 accepted_count = 0
 advisory_count = 1
 observation_count = 0
@@ -105,6 +105,15 @@ accepted_count = 0
 advisory_count = 0
 observation_count = 0
 
+[[findings]]
+stage = "research-review"
+id = "RES-SPRINKLING-CHANTS"
+severity = "blocking"
+location = "research/context.md:34, research/scope.md:9–69, research/source-bindings.toml:32 and research/source-dispositions.toml:56; U.S. Roman Missal, GIRM 51 n. 55 and Appendix II, nos. 1–5, printed pp. 1453–1456, especially p. 1455."
+problem = "The context recognizes the Sunday sprinkling rite but stops at GIRM 51. Its footnote 55 directs the reader to the same Missal’s Appendix II. For a celebration outside Easter Time, no. 4 gives two antiphons, Psalm 51 (50):9 and Ezekiel 36:25–26, and a hymn identified as cf. 1 Peter 1:3–5. It also allows another suitable chant. The reception matrix and the recorded searches omit all three specified biblical texts. The Missal binding identifies GIRM 51 but records no inspection of the appendix. The postconciliar profile requires the matrix to cover book-identified antiphons and adaptations in every authorized branch."
+required_result = "Inspect Appendix II in the bound U.S. edition. Record where the substitution occurs, the outside-Easter choices, each chant’s actual biblical extent or adaptation, and the open choice of another suitable chant. Complete and document a bounded Scripture and reception check on the three named texts, and reconcile the underlying witnesses and dispositions. Keep their use conditional and retain the Sunday’s appointed readings and twelve proper elements."
+repair_target = "research"
+
 [[advisories]]
 stage = "homily-review"
 id = "HOM-001"
@@ -131,11 +140,11 @@ required_result = "Carry the Collect's object of joy into the opening sentence. 
 
 [[advisories]]
 stage = "research-review"
-id = "RES-AUGUSTINE-LIGHT"
+id = "RES-CYRIL-PAGE-LOCATOR"
 severity = "advisory"
-location = "research/interpretations.md:9, The witness whom God sends, paragraph on Augustine’s mountain"
-problem = "The outline places the observer in the shade. In Tractate II.5 the mountain receives the first rays. In II.7 the observer has weak eyes and can see a sunlit object before being able to look at the sun. The observer’s impaired vision explains why John’s witness helps."
-required_result = "When developing the image, say that someone whose eyes cannot yet look at the sun can recognize sunrise by the light on the mountain. The Latin and English witnesses already in the research support this wording."
+location = "research/scope.md:21 and 142, research/source-bindings.toml:207, research/source-dispositions.toml:540."
+problem = "The page locator for Cyril groups the passages on Luke 4:16 and 4:18 under pp. 59–60. In Payne Smith, the 4:16 heading and opening of the admitted paragraph appear on p. 58 and the paragraph ends on p. 59. The separate 4:18 heading follows on p. 59. The exact excerpt’s record already gives the correct pages."
+required_result = "Cite pp. 58–59 for the complete paragraph attached to Luke 4:16. Identify the material consulted on 4:18 by its own heading and inspected pages, preserving its separate deferred disposition."
 
 [[advisories]]
 stage = "study-review"
