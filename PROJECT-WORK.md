@@ -11,7 +11,7 @@ Last reconciled: 2026-12-02.
 
 <!-- promised-deliverable: septuagint-source-cross-index-2026-12-01 -->
 
-**Complete locally on `feature/catena`.** The [book index](docs/septuagint-index.md)
+**Pushed to main and verified live.** The [Pages deployment](https://github.com/spincyc/triptych/actions/runs/46998877645) published revision `bf4f5fff6b`. The [book index](docs/septuagint-index.md)
 covers 57 Swete Greek texts and
 53 Brenton English books. All 30,094 Greek rows and 42 Enoch page notes can
 be reproduced from the 57 retained First1KGreek TEI files. The earlier
@@ -44,14 +44,17 @@ revision `8a32387e26`. The [book index](docs/septuagint-index.md) now counts
 2,270 distinct fragments across 32 biblical books. Gregory’s Advent III
 lesson VII was present on both branches. Its published source records and
 research bindings retain their original bytes. The Scripture record adds
-the separately checked evidence for the translation. Publication to main
-and the automatic Pages deployment are tracked with this deliverable.
+the separately checked evidence for the translation. The integrated source and reader checks passed across
+90,109 files and 61,791 source records. The two browser builds agreed across
+31,739 files in 13 products. The live Catena index and its Esther, Obadiah
+and John chapter files matched the release hashes. The book index in the
+public repository matched the committed Markdown.
 
 ## Catena sourcing, cross-references and reader navigation, 30 November 2026
 
 <!-- promised-deliverable: catena-held-loci-and-navigation-2026-11-30 -->
 
-**Complete locally on `feature/catena`.** The review accounted for all eleven passages held for multiple
+**Published with the Septuagint index on 2 December.** The review accounted for all eleven passages held for multiple
 biblical loci and repaired four clipped source boundaries. The chain grew from
 2,210 to 2,250 fragments, covering 3,307 verses in 164 chapters across 30 books.
 The 40 additions include complete sections of
