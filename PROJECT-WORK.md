@@ -121,6 +121,140 @@ release-verified bytes. The independent corpus-index check passed across
 structure files and 5,548 paragraph files were current. The release-binding
 check reported zero stale bindings.
 
+## Claude Commerce and Immaculate Conception follow-ups, 2026-12-03
+
+<!-- promised-deliverable: claude-commerce-ic-followups-2026-12-03 -->
+
+**Complete: pushed to `main`, deployed and verified live.** On 2026-12-03 the
+maintainer asked Claude to do every item left open when the Commerce and
+Immaculate Conception publications (next section) were pushed:
+- the F03 revisions CYCLES.md puts first;
+- the monograph's unregistered witnesses;
+- the lanes' tooling notes;
+- removing the lane worktrees.
+
+Each item was done in its own lane by fresh workers. Every reader-facing
+change had a separate independent review.
+
+F03 correction (merged in `574041f750`):
+- **Scope.** The eight advisories CYCLES.md lists first, in every edition
+  where each occurs: HOM-008, SYN-008, STU-019, STU-016, WEB-001 with
+  STU-008, STU-018, SYN-006 and RES-017. Two further quotation slips were
+  added: the Advent Collect's omitted *tibi* is now marked, and the Vulgate's
+  *filia* is unaccented.
+- **Rule.** The appointed texts follow the 1962 page, so *fieret*, *filiis*
+  and *filii* are printed bare, as the fi ligature prints them. The rule is
+  stated in dated notes in the sealed `propers/verified.md`. Sealed records
+  are superseded by dated notes and are never rewritten in place.
+- **First review.** The first independent review required changes:
+  - COR-001, blocking: the record had misread the page's *ǽthera* as bare;
+  - COR-002: three older Latin forms were not the page's;
+  - COR-003 to COR-006: four revise findings.
+
+  All were repaired (`dedea3739a`).
+- **Second review.** A second independent review passed. Its one revise
+  finding, COR2-001, was remediated (`c077b9122e`).
+- **Reader inspection.** A fresh inspection of the study reader passed. Its
+  advisory, the Vulgate's *quasi sponsum decoratum corona* printed with the
+  Missal's accents, was fixed (`b46c4a47f1`) and confirmed. It is recorded in
+  `web-edition.toml` (`35e2240125`, conversion `e6ef32b0...`).
+- **Result.** Page counts are unchanged: study 29, concise study 12, homily 4.
+  The leaf's `research/production-review.md`, section "Post-publication
+  correction, 2026-12-03", holds the whole record.
+- **After the main merge.** The study reader differs from the inspected bytes
+  in two places, neither from this correction. Two generated Scriptural Date
+  rows for Is 61:10 now come from main's shared chronology, from a passage
+  claim the GPT Advent III production added. The revision stamp is now the
+  merge's, 2026-12-03T13:31:11Z.
+
+The monograph's witnesses (merged in `001b50597d`):
+- **Registered (`1503e740b0`).** Five volumes, each a remote public-domain
+  facsimile hashed whole, with a containment entry:
+  - Patrologia Graeca 96 (Paris: Garnier, 1891);
+  - Patrologia Graeca 97 and 100 (Paris, 1865);
+  - Rhalles-Potles, *Syntagma*, vol. 1 (Athens, 1852);
+  - Mazzocchi's *Kalendarium* commentary, vol. 3 (Naples, 1755). Its entry
+    is `partial`.
+
+  PL 159, *Liturgica Historica* and the 1851 Baltimore *Concilia* also have
+  containment entries now.
+- **Bound (`c15926e937`).** The monograph has five bindings to the new
+  records, and its audit has dated notes.
+- **Not obtained.** Thurston and Slater's 1904 Eadmer is still missing. The
+  Internet Archive, Google Books, HathiTrust, Gallica, MDZ and Dayton
+  eCommons were tried. None offered a copy without a challenge or login, and
+  none was circumvented.
+- **Correction (`d8da011883`).** Registration exposed three reader-facing
+  defects in the monograph, now corrected:
+  - Combefis's *siquidem* is "since": he takes the canon as Andrew's;
+  - the Patrologia Graeca dates are those of the printings read;
+  - Mazzocchi's vol. 3 is 1755.
+
+  An independent review passed. Its one revise finding, PCR-001, concerned
+  the records only and was remediated (`7ba418e188`). The print edition is
+  still 24 pages.
+
+Tooling notes (merged in `1c752fa9df`), six commits, each with a test that
+fails on the old code:
+- `document-types` accepts a leaf by path, or uses the current leaf;
+- `document-schema` accepts `--leaf`;
+- `source-library` names the `locus_pattern` when a binding or passage locus
+  fails it;
+- `guidance/web-editions.md` says that an eligible web-edition record
+  carries no `basis` or `rationale`;
+- `native-print-compile prepare` names a missing release record or
+  web-edition record.
+
+Integration and publication:
+- **Main merge (`2b1a182f55`).** `origin/main` had gained 55 commits. They
+  merged without conflict, and the derived records and `src/index/` were
+  exactly main's.
+- **Refreshes:**
+  - the inventory and family ledger (`9f1772f2bd`);
+  - browser products, 13 products and 31,872 files (`cffe1a2e72`);
+  - release bindings, 37 changes (`96d63a3ff1`). The 35 stale bindings were
+    traced first, and all are paths this branch changes: 20 recorded paths
+    and the 15 new witness records.
+  - a full rebuild of the indexes (`6afba8681a`).
+- **Checks on `6afba8681a`.** All passed:
+  - the corpus-index check;
+  - native print of the five editions (90 pages);
+  - `make check-deployment-sources`;
+  - `make public-site`;
+  - `make check-release-bindings` (0 stale);
+  - `public-alpha verify --deployment-target github-pages`;
+  - `tools/tpt check-promised-deliverables`.
+- **Push.** `6afba8681a` reached `main` as a fast-forward from `87116a1309`
+  (27 commits). Pages run
+  [47128837254](https://github.com/spincyc/triptych/actions/runs/47128837254)
+  passed every job, and hygiene run 47128837278 passed.
+- **Live checks against the local build:**
+  - Byte-identical (23 files):
+    - the web readers and print pages of all five editions;
+    - the five witnesses' source pages and three source-catalogue pages;
+    - the faith, mariology and Traditional Latin Mass library pages;
+    - `corpus.json` and `contributions.json`.
+  - `PUBLICATION-MANIFEST.json` parses to identical JSON; only its key
+    order differs.
+  - `SHA256SUMS` differs only for the manifest and for the same three
+    ark-of-the-covenant figures as at the previous push.
+- **Lanes.** The Commerce and monograph lanes, and this round's three lanes,
+  were removed after merging.
+
+Left for owners:
+- **F03:**
+  - rewriting the Jerome *Ep.* 54.3 disposition row so the tools read its
+    superseding note;
+  - three apparatus mentions without the page's accents (*Conceptione
+    immaculata* twice, *possedit*), which the review did not grade;
+  - the chronology generator printing "’David, King,’" with its quotation
+    mark at the start.
+- **Monograph:**
+  - Mazzocchi's containment entry, still `partial`;
+  - a Mazzocchi author-standing row;
+  - Thurston and Slater.
+- **Shared library:** the owner table in CYCLES.md is unchanged.
+
 ## Claude *That Great and Terrible Commerce* and Feast of the Immaculate Conception, 2026-11-30
 
 <!-- promised-deliverable: claude-commerce-and-immaculate-conception-2026-11-30 -->
