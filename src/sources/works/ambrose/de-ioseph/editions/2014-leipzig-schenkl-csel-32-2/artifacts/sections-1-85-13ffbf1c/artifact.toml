@@ -1,6 +1,6 @@
 schema = 1
 record_type = "artifact"
-id = "artifact.ambrose.de-ioseph.2014-leipzig-schenkl-csel-32-2.sections-1-85-e2941dae"
+id = "artifact.ambrose.de-ioseph.2014-leipzig-schenkl-csel-32-2.sections-1-85-13ffbf1c"
 edition_id = "edition.ambrose.de-ioseph.2014-leipzig-schenkl-csel-32-2"
 artifact_type = "checked-transcription"
 media_type = "text/plain; charset=utf-8"
@@ -12,10 +12,10 @@ rights_basis = "Jouve supplied the OCR, correction and encoding of Ambrose’s L
 source_url = "https://raw.githubusercontent.com/OpenGreekAndLatin/csel-dev/2813e3a52b4206df0324299e5110e5bd0d95cee4/data/stoa0022/stoa035/stoa0022.stoa035.opp-lat1.xml"
 provenance = "The 85 numbered sections correspond to the entire Latin treatise in Schenkl, CSEL 32.2 (1897), pp. 73–122. The title is on scan leaf n129, the text starts on n131 and ends on n180. The shared printed volume is artifact.ambrose.opera-csel-32-2.1897-schenkl.harvard-google-pdf-924ff27b (SHA-256 924ff27b1e7135fdf08e78306202ef3b366b6d97e1666a25e02853981b20c799). https://archive.org/details/corpusscriptoru13wiengoog/page/n131/mode/1up"
 retrieved = "2026-12-03"
-sha256 = "e2941daea1cb8ab47126f180ce93c25089a992468bd61a4c66ddd6e70acdd342"
-byte_size = 66421
-path = "src/sources/works/ambrose/de-ioseph/editions/2014-leipzig-schenkl-csel-32-2/artifacts/sections-1-85-e2941dae/de-ioseph-sections-1-85.txt"
+sha256 = "13ffbf1cad543281a0c84cacba439b4716b2b4c9463d25b188e7d8e8ad56ee60"
+byte_size = 66419
+path = "src/sources/works/ambrose/de-ioseph/editions/2014-leipzig-schenkl-csel-32-2/artifacts/sections-1-85-13ffbf1c/de-ioseph-sections-1-85.txt"
 encoding = "utf-8"
 indexable = true
-transformation = "Keep the continuous running text, omit critical and biblical notes, running headers and marginal numbers, collapse whitespace and give each numbered section one UTF-8 line. Compare against the printed pages, separate fused words, correct OCR and restore printed section boundaries. Corrections include oratio in §10, the Greek in §17, uerborum omitted from §23, and Iesum in §79. The sections beginning on the margin lines for §§12, 16, 27, 32, 45, 51, 52 and 81 begin at the complete clause on that line. The separate §44 marker is unclear on p. 103; use the Leipzig TEI boundary at qui igitur famem sustinet (line 6)."
+transformation = "Keep the continuous running text, omit critical and biblical notes, running headers and marginal numbers, collapse whitespace and give each numbered section one UTF-8 line. Compare against the printed pages, separate fused words, correct OCR and restore printed section boundaries. Corrections include oratio in §10, the Greek in §17, uerborum omitted from §23, and Iesum in §79. The sections beginning on the margin lines for §§12, 16, 27, 32, 45, 51, 52 and 81 begin at the complete clause on that line. The separate §44 marker is unclear on p. 103; use the Leipzig TEI boundary at qui igitur famem sustinet (line 6). Remove the marginal E following sed in §9, p. 78 line 1. The printed leaf (https://archive.org/details/corpusscriptoru13wiengoog/page/n136/mode/1up) places E at the outer right, aligned vertically with the marginal F and outside Ambrose’s running text. The unaltered Leipzig TEI has it inline."
 derived_from = "artifact.ambrose.de-ioseph.2014-leipzig-schenkl-csel-32-2.tei-e8afae91"

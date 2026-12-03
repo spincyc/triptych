@@ -11,6 +11,50 @@ schema: 1
 fragment_register: src/sources/commentary/fragment-loci.yaml
 harvest_register: src/sources/commentary/book-commentary-audit.yaml
 witnesses:
+  ambrose-ioseph-sophia-english:
+    work_id: work.ambrose.de-ioseph
+    edition_id: edition.ambrose.de-ioseph.2026-sophia-scriptura-claude
+    artifact_id: artifact.ambrose.de-ioseph.2026-sophia-scriptura-claude.sections-1-85-39c4f97b
+    author: Ambrose of Milan
+    title: De Ioseph
+    edition: Sophia Scriptura English translation, Claude (Anthropic AI model, claude-opus-5-5).
+    language: en
+    url: https://sophiascriptura.com/fathers/ambrose-ioseph/
+    rights: The publisher releases this English expression under CC0 1.0.
+    tradition: English aligned to Schenkl’s printed Latin section boundaries.
+  ambrose-patriarchis-sophia-english:
+    work_id: work.ambrose.de-patriarchis
+    edition_id: edition.ambrose.de-patriarchis.2026-sophia-scriptura-claude
+    artifact_id: artifact.ambrose.de-patriarchis.2026-sophia-scriptura-claude.sections-1-59-710f1e30
+    author: Ambrose of Milan
+    title: De patriarchis
+    edition: Sophia Scriptura English translation, Claude (Anthropic AI model, claude-opus-5-5).
+    language: en
+    url: https://sophiascriptura.com/fathers/ambrose-patriarchis/
+    rights: The publisher releases this English expression under CC0 1.0.
+    tradition: English aligned to Schenkl’s printed Latin section boundaries.
+  severian-creation-sophia-english:
+    work_id: work.severian-of-gabala.in-cosmogoniam-homiliae
+    edition_id: edition.severian-of-gabala.in-cosmogoniam-homiliae.2026-sophia-scriptura-claude
+    artifact_id: artifact.severian-of-gabala.in-cosmogoniam-homiliae.2026-sophia-scriptura-claude.complete-six-homilies-ca027211
+    author: Severian of Gabala
+    title: Six Homilies on the Creation
+    edition: Sophia Scriptura English translation, Claude (Anthropic AI model, claude-opus-5-5).
+    language: en
+    url: https://sophiascriptura.com/fathers/severian-creation/
+    rights: The publisher releases this English expression under CC0 1.0.
+    tradition: The full English release follows the publisher’s PG 56 OCR and has textual gaps against the PTA Greek.
+  severian-creation-pta-grc:
+    work_id: work.severian-of-gabala.in-cosmogoniam-homiliae
+    edition_id: edition.severian-of-gabala.in-cosmogoniam-homiliae.pta-grc1-2018
+    artifact_id: artifact.severian-of-gabala.in-cosmogoniam-homiliae.pta-grc1-2018.complete-six-homilies-5fbbc7de
+    author: Severian of Gabala
+    title: Six Homilies on the Creation
+    edition: Patristic Text Archive, PTA Greek transcription of PG 56.
+    language: grc
+    url: https://github.com/PatristicTextArchive/pta_data/tree/ef861ab391ea35c5d85b41dd8d7ba2bf65530b21/data/pta0001
+    rights: The six PTA transcriptions and the joined reading text carry CC BY-SA 4.0.
+    tradition: Greek exposition from the six homilies attributed to Severian in the Patristic Text Archive.
   noe-original:
     work_id: work.ambrose.de-noe
     edition_id: edition.ambrose.de-noe.2014-leipzig-schenkl-csel-32-1
@@ -165,7 +209,7 @@ witnesses:
   ambrose-ioseph-schenkl:
     work_id: work.ambrose.de-ioseph
     edition_id: edition.ambrose.de-ioseph.2014-leipzig-schenkl-csel-32-2
-    artifact_id: artifact.ambrose.de-ioseph.2014-leipzig-schenkl-csel-32-2.sections-1-85-e2941dae
+    artifact_id: artifact.ambrose.de-ioseph.2014-leipzig-schenkl-csel-32-2.sections-1-85-13ffbf1c
     author: Ambrose of Milan
     title: De Ioseph
     edition: Karl Schenkl, CSEL 32.2 (1897), pp. 73–122. University of Leipzig digital edition, 2014.
@@ -403,6 +447,26 @@ witnesses:
 books:
   Gen:
     witnesses:
+    - id: ambrose-ioseph-sophia-english
+      status: text-inspected
+      locator: Section 2
+      url: https://sophiascriptura.com/fathers/ambrose-ioseph/1/#p-2
+      evidence: Joseph’s chastity and Jacob’s preference introduce the resentment of his brothers.
+    - id: ambrose-patriarchis-sophia-english
+      status: text-inspected
+      locator: Section 16
+      url: https://sophiascriptura.com/fathers/ambrose-patriarchis/1/#p-16
+      evidence: Judah and Levi and the descent of Christ introduce the oracle of Judah.
+    - id: severian-creation-sophia-english
+      status: text-inspected
+      locator: Homily I, publisher group 1.2
+      url: https://sophiascriptura.com/fathers/severian-creation/1-1/#p-1-2
+      evidence: Severian interprets the beginning of creation and compares the opening of John.
+    - id: severian-creation-pta-grc
+      status: text-inspected
+      locator: Homily I, §§2–3
+      url: https://github.com/PatristicTextArchive/pta_data/tree/ef861ab391ea35c5d85b41dd8d7ba2bf65530b21/data/pta0001
+      evidence: Severian compares the beginning of Genesis with the opening of John.
     - id: noe-original
       status: text-inspected
       locator: Chapter 1, §1, Schenkl p. 413
@@ -593,6 +657,12 @@ books:
     held_example: passage.augustine.quaestiones-in-heptateuchum.zycha-csel-28-2-leipzig-2014.4.3
   Deut:
     witnesses:
+    - id: ambrose-patriarchis-sophia-english
+      status: text-inspected
+      locator: Section 59
+      url: https://sophiascriptura.com/fathers/ambrose-patriarchis/36/#p-59
+      evidence: Ambrose reads Benjamin’s rest between the shoulders as good works, comparing Issachar’s shoulder and Paul’s
+        planting.
     - id: augustine-locutiones-deut
       status: text-inspected
       locator: Book 5, §1, printed p. 601

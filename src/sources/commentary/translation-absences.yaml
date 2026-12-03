@@ -90,40 +90,6 @@ absences:
   evidence: The printed title, copyright and contents identify Lienhard alone as translator of Expressions.
     The joint translation credit with Sean Doyle belongs to the separate Questions. The preview and its translation
     remain external. https://biblia.com/api/plugins/embeddedpreview?historybuttons=false&layout=minimal&navigationbox=false&resourceName=LLS%3AAGSTNWRTGSOT01&sharebutton=false
-- work_id: work.ambrose.de-ioseph
-  language: en
-  finding: in-copyright
-  checked_on: '2026-12-03'
-  aliases_searched:
-  - Ambrose, De Ioseph
-  - De Joseph
-  - De Ioseph patriarcha
-  - Joseph
-  reason: Michael P. McHugh translated this work in Seven Exegetical Works (Fathers of the Church 65, Catholic University
-    of America Press, 1972). No redistributable English edition was verified.
-  evidence: The press identifies the translator (https://www.cuapress.org/9780813211657/seven-exegetical-works/)
-    and the publisher’s chapter record identifies Joseph on pp. 187–238 (https://www.jstor.org/stable/j.ctt32b0gm.9).
-    The NPNF Ambrose volume does not list Joseph (https://www.ccel.org/ccel/schaff/npnf210.html).
-  overturned_by: A verifiable earlier English translation of this complete work or an explicit grant permitting
-    republication of McHugh’s translation.
-- work_id: work.ambrose.de-patriarchis
-  language: en
-  finding: in-copyright
-  checked_on: '2026-12-03'
-  aliases_searched:
-  - Ambrose, De patriarchis
-  - On the Patriarchs
-  - The Patriarchs
-  - De benedictionibus patriarcharum
-  reason: Michael P. McHugh translated the complete treatise as The Patriarchs in Seven Exegetical Works (Fathers
-    of the Church 65, Catholic University of America Press, 1972). No redistributable English edition of this treatise
-    was verified.
-  evidence: The press identifies the translator and volume (https://www.cuapress.org/9780813211657/seven-exegetical-works/).
-    The chapter itself is listed on pp. 241–276 (https://www.jstor.org/stable/j.ctt32b0gm.10). In his introduction
-    McHugh reports finding no earlier published translation. The contents of the NPNF Ambrose volume do not include
-    this treatise (https://www.ccel.org/ccel/schaff/npnf210.html).
-  overturned_by: A verifiable earlier English translation of this complete work or an explicit grant permitting
-    republication of McHugh’s translation.
 - work_id: work.bede.in-regum-librum-xxx-quaestiones
   language: en
   finding: in-copyright
@@ -501,6 +467,26 @@ absences:
 # English is a real offer to a reader and not a duplicate: Healey's Jacobean
 # City of God and Dods's Victorian one are two different books.
 also_found:
+- work_id: work.ambrose.de-ioseph
+  language: en
+  finding: separate-in-copyright-translation
+  checked_on: '2026-12-03'
+  note: Sophia Scriptura publishes a complete English version by Claude (Anthropic AI model, claude-opus-5-5), dedicated
+    to the public domain under CC0. Triptych holds this version in edition.ambrose.de-ioseph.2026-sophia-scriptura-claude.
+    The publisher says it checked the translation against FOTC 65 privately after translating from the Latin. Michael
+    P. McHugh’s separate translation, Joseph, appears on pp. 187–238 of Seven Exegetical Works (Fathers of the Church
+    65, Catholic University of America Press, 1972). https://www.cuapress.org/9780813211657/seven-exegetical-works/ https://www.jstor.org/stable/j.ctt32b0gm.9
+    https://sophiascriptura.com/fathers/ambrose-ioseph/1/ https://sophiascriptura.com/about/
+- work_id: work.ambrose.de-patriarchis
+  language: en
+  finding: separate-in-copyright-translation
+  checked_on: '2026-12-03'
+  note: Sophia Scriptura publishes a complete English version by Claude (Anthropic AI model, claude-opus-5-5), dedicated
+    to the public domain under CC0. Triptych holds this version in edition.ambrose.de-patriarchis.2026-sophia-scriptura-claude.
+    The publisher says it checked the translation against FOTC 65 privately after translating from the Latin. Michael
+    P. McHugh’s separate translation, The Patriarchs, appears on pp. 241–276 of Seven Exegetical Works (Fathers of the
+    Church 65, Catholic University of America Press, 1972). https://www.cuapress.org/9780813211657/seven-exegetical-works/
+    https://www.jstor.org/stable/j.ctt32b0gm.10 https://sophiascriptura.com/fathers/ambrose-patriarchis/1/ https://sophiascriptura.com/about/
 - work_id: work.ambrose.de-noe
   language: en
   finding: separate-in-copyright-translation
@@ -691,27 +677,19 @@ also_found:
 
 - work_id: work.severian-of-gabala.in-cosmogoniam-homiliae
   language: en
-  finding: acquired-partial-public-domain
-  checked_on: 2026-11-08
-  reason: >-
-    The scholarly translation is Robert C. Hill's, in Commentaries on Genesis
-    1-3: Severian of Gabala and Bede the Venerable, Ancient Christian Texts
-    (IVP Academic, 2010), which is in copyright.
-  previous_partial_lead: >-
-    Roger Pearse published an English of the FIRST homily only at tertullian.org
-    in 2010, dedicated to the public domain in terms that permit free copying.
-    Two things about it decide against landing it without saying so: it is one
-    homily of six, and it is a translation of J. Bareille's 1865 FRENCH rather
-    than of the Greek. A translation of a translation is a third claim again,
-    and this project would have to render it as one — which is possible and has
-    not been done, rather than impossible.
-  nineteenth_century: >-
-    None. The homilies survive under Chrysostom's name as De mundi creatione
-    among the spuria of Patrologia Graeca 56, which is why Bareille printed them
-    inside the Oeuvres completes de S. Jean Chrysostome; that alias was searched.
-    The nineteenth-century English Chrysostom collections — the Oxford Library
-    of the Fathers and NPNF first series volumes 9 to 14 — translate the genuine
-    works only and carry no spuria.
+  finding: acquired-complete-english-release-with-textual-gaps
+  checked_on: '2026-12-03'
+  reason: 'The scholarly translation is Robert C. Hill''s, in Commentaries on Genesis 1-3: Severian of Gabala and Bede
+    the Venerable, Ancient Christian Texts (IVP Academic, 2010), which is in copyright.'
+  previous_partial_lead: 'Roger Pearse published an English of the FIRST homily only at tertullian.org in 2010, dedicated
+    to the public domain in terms that permit free copying. Two things about it decide against landing it without saying
+    so: it is one homily of six, and it is a translation of J. Bareille''s 1865 FRENCH rather than of the Greek. A translation
+    of a translation is a third claim again, and this project would have to render it as one — which is possible and
+    has not been done, rather than impossible.'
+  nineteenth_century: None. The homilies survive under Chrysostom's name as De mundi creatione among the spuria of Patrologia
+    Graeca 56, which is why Bareille printed them inside the Oeuvres completes de S. Jean Chrysostome; that alias was
+    searched. The nineteenth-century English Chrysostom collections — the Oxford Library of the Fathers and NPNF first
+    series volumes 9 to 14 — translate the genuine works only and carry no spuria.
   aliases_searched:
   - In cosmogoniam homiliae sex
   - De mundi creatione
@@ -721,13 +699,12 @@ also_found:
   - John Chrysostom spuria
   - Patrologia Graeca 56
   - Oeuvres completes de S. Jean Chrysostome
-  acquisition: >-
-    The complete offered page and its text derivative were acquired on 2026-11-08
-    as edition.severian-of-gabala.in-cosmogoniam-homiliae.2010-pearse-bareille-sermon-1.
-    The whole first homily is inspected and registered at Genesis 1:1-5.
-    Pearse is the English translator; Bareille supplied the French intermediary.
-    This supplies one of six homilies, not a complete English of the collection.
-    The prior partial lead above is retained as the historical research finding.
+  acquisition: Sophia Scriptura publishes all six Creation Homilies in English by Claude (Anthropic AI model, claude-opus-5-5)
+    from its own PG 56 scan OCR. Its CC0 release, edition.severian-of-gabala.in-cosmogoniam-homiliae.2026-sophia-scriptura-claude,
+    includes all 42 publisher groups. The release is held in full; lacunae affect all six homilies in comparison with
+    the Patristic Text Archive Greek. Roger Pearse’s earlier public-domain translation through Bareille’s French remains
+    a distinct whole version of the first homily only. Robert C. Hill’s complete translation published by IVP Academic
+    (2010) is a separate, in-copyright work. https://sophiascriptura.com/fathers/severian-creation/ and https://sophiascriptura.com/about/
 
 - work_id: work.augustine.de-civitate-dei
   language: en
