@@ -93,6 +93,35 @@ class PostconciliarChronologyTests(unittest.TestCase):
     def dossier(self):
         return chronology.dossier(DOCUMENT, root=self.root, provider="gpt")
 
+    def test_comparison_for_one_book_of_a_mixed_appointment(self):
+        key, _, citations = next(row for row in self.rows if row[0] == "acclamation")
+        citations[:] = [("Isaiah 61:10b", "vulgate", "response"), ("Luke 4:18", "vulgate", "identified-basis")]
+        self.write(self.input, self.input_text())
+        selection = (f'schema = 1\nrecord_type = "proper-chronology-profile-comparisons"\ndocument = "{DOCUMENT}"\n'
+                     '[[comparisons]]\nkey = "lukes-composition"\nelement = "acclamation"\n'
+                     'profile = "catholic-critical-v1"\nrelation = "composition"\nsubject = "critical.gospel-of-luke"\n')
+        path = self.leaf / chronology.COMPARISONS_INPUT
+        self.write(path, selection)
+        with self.assertRaisesRegex(chronology.ChronologyWiringError, "at every locus"):
+            self.dossier()
+        self.write(path, selection + 'book = "John"\n')
+        with self.assertRaisesRegex(chronology.ChronologyWiringError, "appointed"):
+            self.dossier()
+        self.write(path, selection + 'book = "Luke"\n')
+        found = self.dossier()
+        comparison, = found.profile_comparisons
+        self.assertEqual({reach.locus for claim in comparison.claims for reach in claim.reaches}, {"Luke.4.18"})
+        self.assertFalse(comparison.covers_element(found.element(key)))
+        projection = chronology.annotations(found, presentation=chronology.ORIENTATION_V3)
+        rows = [row for row in projection.orientation_rows if row.group.requested_profile]
+        self.assertEqual([passage.loci for row in rows for passage in row.passages], [("Luke.4.18",)])
+        refrain = next(passage for row in projection.orientation_rows for passage in row.passages
+                       if passage.element_key == key and passage.loci == ("Is.61.10",))
+        self.assertEqual(refrain.refs, ("Isaiah 61:10b",))
+        self.assertIn(r"\begin{chronologycomparisontable}", chronology.render_orientation_table(projection))
+        element = next(element for element in projection.elements if element.key == key)
+        self.assertFalse(any(group.requested_profile for group in element.groups))
+
     def run_cli(self, command, *args):
         return subprocess.run([sys.executable, str(ROOT / "tools/proper-chronology"),
                                command, "--document", DOCUMENT, "--provider", "gpt",

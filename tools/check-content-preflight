@@ -2980,6 +2980,8 @@ def check_chronology_claims_supported(leaf: Path, root: Path,
     # date of that whole element.
     comparisons: dict[str, list] = {}
     for comparison in getattr(found, "profile_comparisons", ()):
+        if not comparison.covers_element(found.element(comparison.element_key)):
+            continue
         comparisons.setdefault(comparison.element_key, []).extend(
             comparison.claims
         )
@@ -2991,12 +2993,16 @@ def check_chronology_claims_supported(leaf: Path, root: Path,
         }
         for element in found.elements
     }
-    everywhere = set().union(*supported.values()) if supported else set()
+    # Outside an element-wide cell, prose can cite a comparison for its own
+    # subject, including a composition date for just one book of a canticle.
+    document_claims = [claim for element in found.elements for claim in element.publication_claims]
+    document_claims.extend(claim for comparison in getattr(found, "profile_comparisons", ())
+                           for claim in comparison.claims)
+    everywhere = {(claim.subject, claim.relation, _normalized_label(claim.label))
+                  for claim in document_claims}
     supported_date_signatures = {
         signature
-        for element in found.elements
-        for claim in (*element.publication_claims,
-                      *comparisons.get(element.key, ()))
+        for claim in document_claims
         # ``claim.date`` stores sortable endpoints and can look exact even
         # when the source labels the claim approximate. Publication prose is
         # authorized only by the source label or deterministic display, both

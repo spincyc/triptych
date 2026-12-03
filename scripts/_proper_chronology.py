@@ -252,7 +252,7 @@ class Element(NamedTuple):
 
 
 class ProfileComparison(NamedTuple):
-    """One governed, element-wide query of another evidence profile."""
+    """One comparison for an appointed element or its verses from one book."""
 
     key: str
     element_key: str
@@ -265,6 +265,10 @@ class ProfileComparison(NamedTuple):
     # The profile's `display.reader_name`: what a reader is shown in place of
     # the id, which stays in the record and the sealed macro arguments.
     requested_profile_name: str = ""
+    book: str | None = None
+
+    def covers_element(self, element: Element) -> bool:
+        return self.book is None or all(locus.partition(".")[0] == self.book for locus in element.loci)
 
 
 class AnchorCandidate(NamedTuple):
@@ -407,6 +411,7 @@ class AnnotationProjection(NamedTuple):
     comparison_dependencies: tuple[tuple[str, str], ...] = ()
     presentation: str = ""
     orientation_rows: tuple[OrientationRow, ...] = ()
+    has_partial_comparisons: bool = False
 
 
 # --- From a leaf id to its mass --------------------------------------------
@@ -924,8 +929,8 @@ def _profile_comparisons(
     """Load and resolve an optional, explicit evidence-profile comparison.
 
     The input selects one exact corpus subject and relation under one evidence
-    profile for one appointed element.  The query is repeated for every locus
-    and intersected just like the default publication answer.  Nothing from
+    profile for one appointed element or book within it. The query is repeated
+    for every selected locus and intersected like the default publication answer. Nothing from
     this path is inserted into ``Element.publication_claims``: keeping the two
     collections separate is what prevents a comparison from becoming an ad hoc
     fallback or a silent cross-profile union.
@@ -941,11 +946,13 @@ def _profile_comparisons(
         raise ChronologyWiringError(str(exc)) from exc
     comparisons: list[ProfileComparison] = []
     for row in rows:
-        key, element_key, profile, relation, subject = row
+        key, element_key, profile, relation, subject, book = row
         where = f"{COMPARISONS_INPUT} comparison {key!r}"
         element = by_key[element_key]
         answers: list[tuple[str, str, str, list[Claim]]] = []
         for locus in element.loci:
+            if book is not None and locus.partition(".")[0] != book:
+                continue
             status, reason, claims = _claims_at(locus, profile, corpus_root)
             selected = [
                 claim for claim in claims
@@ -954,9 +961,10 @@ def _profile_comparisons(
             answers.append((locus, status, reason, selected))
         claims, status, reason = _common_claims(answers)
         if not claims:
+            scope = f"{element_key!r} in {book!r}" if book else repr(element_key)
             raise ChronologyWiringError(
                 f"{where}: {profile!r} returns no {relation!r} assertion for "
-                f"{subject!r} at every locus of {element_key!r}"
+                f"{subject!r} at every locus of {scope}"
             )
         if any(claim.profile != profile for claim in claims):
             raise ChronologyWiringError(
@@ -984,6 +992,7 @@ def _profile_comparisons(
             reason=reason,
             claims=claims,
             requested_profile_name=reader_name,
+            book=book,
         ))
 
     return tuple(comparisons), dependencies
@@ -1400,11 +1409,11 @@ def annotations(found: Dossier, *, presentation: str | None = None) -> Annotatio
                     )
                 )
 
-        # A comparison remains its own generated group.  It is never appended
+        # An element-wide comparison remains its own generated group. It is never appended
         # to ``publication_claims`` or grouped with the default answer even
         # when subject and relation happen to be the same.
         for comparison in found.profile_comparisons:
-            if comparison.element_key != element.key:
+            if comparison.element_key != element.key or not comparison.covers_element(element):
                 continue
             held = tuple(
                 _annotation_claim(claim, name_subject=True)
@@ -1523,6 +1532,10 @@ def annotations(found: Dossier, *, presentation: str | None = None) -> Annotatio
         comparison_dependencies=found.comparison_dependencies,
         presentation=selected,
         orientation_rows=orientation_rows(found, selected) if selected else (),
+        has_partial_comparisons=any(
+            not item.covers_element(found.element(item.element_key))
+            for item in found.profile_comparisons
+        ),
     )
 
 
@@ -1599,6 +1612,28 @@ def _gospel_pericope(key: str, presentation: str) -> bool:
     return False
 
 
+def _orientation_contexts_by_locus(found: Dossier) -> tuple[dict, dict]:
+    """Apply a narrow caption only when it describes the whole appointed book or psalm slice."""
+    contexts = {}
+    passage_keys = {}
+    for element in found.elements:
+        passages = {}
+        for locus in element.loci:
+            point = _chronology.parse_locus(locus)
+            passage = point.token, point.chapter if point.token == "Ps" else None
+            passage_keys[element.key, locus] = passage
+            passages.setdefault(passage, []).append((locus, point))
+        for members in passages.values():
+            for item in found.orientation_contexts:
+                covered = [locus for locus, point in members
+                           if _chronology._scope_covers(item.scope, point.token, point.chapter, point.verse)]
+                if item.whole_passage and len(covered) != len(members):
+                    continue
+                for locus in covered:
+                    contexts.setdefault((element.key, locus), item)
+    return contexts, passage_keys
+
+
 def orientation_rows(found: Dossier, presentation: str | None = None) -> tuple[OrientationRow, ...]:
     """Group equal answers, retaining each subject's exact locus reach.
 
@@ -1614,6 +1649,7 @@ def orientation_rows(found: Dossier, presentation: str | None = None) -> tuple[O
     if selected not in ORIENTATION_PRESENTATIONS:
         raise ChronologyWiringError(f"unknown chronology presentation: {selected!r}")
     held: dict[str, tuple[AnnotationGroup, dict[str, set[str]]]] = {}
+    contexts, passage_keys = _orientation_contexts_by_locus(found) if selected == ORIENTATION_V3 else ({}, {})
 
     def passage_signature(element: Element, locus: str) -> tuple:
         """Keep a passage's complete answer together, not one matching date.
@@ -1625,21 +1661,17 @@ def orientation_rows(found: Dossier, presentation: str | None = None) -> tuple[O
         claims = tuple(claim._replace(reaches=()) for claim in element.claims
                        if any(reach.locus == locus for reach in claim.reaches))
         comparisons = tuple(
-            comparison._replace(key="", element_key="", claims=matching)
+            # The selector controls which loci carry the answer. Only the
+            # answer itself enters the established row identity.
+            comparison._replace(key="", element_key="", claims=matching)[:-1]
             for comparison in found.profile_comparisons if comparison.element_key == element.key
             if (matching := tuple(claim._replace(reaches=()) for claim in comparison.claims
                                   if any(reach.locus == locus for reach in claim.reaches))))
         anchors = tuple(context._replace(element_key="", parent=context.parent._replace(reaches=()))
                         for context in found.anchor_contexts if context.element_key == element.key
                         and any(reach.locus == locus for reach in context.parent.reaches))
-        point = _chronology.parse_locus(locus)
-        context = next((item for item in found.orientation_contexts
-                        if _chronology._scope_covers(item.scope, point.token, point.chapter, point.verse)), None)
-        # Separate books, and separate Psalms within one composite appointment,
-        # even when their dates happen to coincide. Discontinuous verses of
-        # the same Psalm or other book may still form one appointed passage.
-        passage = point.token, point.chapter if point.token == "Ps" else None
-        return element.key, passage, claims, comparisons, anchors, context
+        context = contexts.get((element.key, locus))
+        return element.key, passage_keys[element.key, locus], claims, comparisons, anchors, context.evidence() if context else None
 
     # Equal answers separated by another answer must not jump over it. Walk
     # each component's appointed loci in order, retaining deliberate gaps in
@@ -1668,13 +1700,10 @@ def orientation_rows(found: Dossier, presentation: str | None = None) -> tuple[O
         if selected == ORIENTATION_V3:
             semantic += (partitions[element.key, loci[0]],)
         if selected == ORIENTATION_V3 and group.relation == "narrated-event" and not group.claims:
-            points = [_chronology.parse_locus(locus) for locus in loci]
-            context = next((item for item in found.orientation_contexts
-                            if all(_chronology._scope_covers(item.scope, point.token, point.chapter, point.verse)
-                                   for point in points)), None)
+            context = contexts.get((element.key, loci[0]))
             # Different known episodes must never consolidate merely because
             # neither has a date. Distinct appointed forms retain their owner.
-            semantic += (context,)
+            semantic += (context.evidence() if context else None,)
         key = "row-" + hashlib.sha256(json.dumps(semantic).encode()).hexdigest()[:16]
         if key not in held:
             held[key] = (group, {})
@@ -1753,11 +1782,16 @@ def orientation_rows(found: Dossier, presentation: str | None = None) -> tuple[O
             loci = tuple(sorted(by_element[element.key], key=_locus_order))
             whole = set(loci) == set(element.loci)
             refs = element.refs if whole else _passage_refs(loci)
-            passages.append(OrientationPassage(element.key, element.name, refs, loci))
             if selected != ORIENTATION_V1:
+                citations = _element_citations(element) if whole else _envelope_citations(loci)
+                if selected == ORIENTATION_V3 and not whole:
+                    printed = _printed_partial_verses(element, loci)
+                    if printed:
+                        citations = printed
+                        refs = tuple(citation.ref for citation in printed)
                 display = _passage_display_v3 if selected == ORIENTATION_V3 else _passage_display_v2
-                displays.append(display(
-                    element.name, _element_citations(element) if whole else _envelope_citations(loci)))
+                displays.append(display(element.name, citations))
+            passages.append(OrientationPassage(element.key, element.name, refs, loci))
         coverage = tuple((p.element_key, p.refs, p.loci) for p in passages)
         row_key = "row-" + hashlib.sha256(json.dumps((key, coverage)).encode()).hexdigest()[:16]
         setting = (found.orientation_settings.get(group.claims[0].subject)
@@ -1792,10 +1826,9 @@ def orientation_rows(found: Dossier, presentation: str | None = None) -> tuple[O
             occasion = row.group.relation in {"historical-setting", "narrated-event"}
             textual = row.group.relation in {"composition", "final-formation", "traditional-attribution"}
             if (occasion and not row.group.claims) or (start and textual and row.passages not in undated_occasions):
-                points = [_chronology.parse_locus(locus) for passage in row.passages for locus in passage.loci]
-                context = next((item for item in found.orientation_contexts
-                                if all(_chronology._scope_covers(item.scope, p.token, p.chapter, p.verse)
-                                       for p in points)), None)
+                # V3 partitions retain one element and one context per passage.
+                passage = row.passages[0]
+                context = contexts.get((passage.element_key, passage.loci[0]))
                 if context:
                     row = row._replace(context_label=context.label, context_sources=tuple(
                         dict.fromkeys(context.sources + row.context_sources)))
@@ -1881,6 +1914,17 @@ def _element_citations(element: Element) -> tuple[Citation, ...]:
             f"{element.key}: orientation-v2 needs each printed ref's structured "
             "citation and declared numbering")
     return element.citations
+
+
+def _printed_partial_verses(element: Element, loci: tuple[str, ...]) -> tuple[Citation, ...]:
+    """Recover printed verse parts when a row covers one book's complete appointment."""
+    book = loci[0].partition(".")[0]
+    book_loci = {locus for locus in element.loci if locus.partition(".")[0] == book}
+    if book_loci != set(loci):
+        return ()
+    printed = tuple(citation for citation in element.citations if _tokens().get(citation.book) == book)
+    has_verse_part = any(edge[2] for citation in printed for span in citation.ranges for edge in span)
+    return printed if has_verse_part else ()
 
 
 def _envelope_citations(loci: tuple[str, ...]) -> tuple[Citation, ...]:
@@ -2638,14 +2682,16 @@ def render_orientation_table(found: AnnotationProjection) -> str:
     """
     if found.presentation != ORIENTATION_V3:
         raise ChronologyWiringError("a shared chronology table requires orientation-v3")
+    table = "chronologycomparisontable" if found.has_partial_comparisons else "chronologysharedtable"
     return "\n".join([
         "% Generated. Do not edit.",
         "% Complete orientation-v3 table; wording, dates and order belong to the corpus.",
-        r"\begin{chronologysharedtable}",
+        *([r"\input{common/chronology-comparison-table}"] if found.has_partial_comparisons else []),
+        rf"\begin{{{table}}}",
         *(line for index, row in enumerate(compact_orientation_rows(found))
           for line in (([r"\midrule"] if index and row.passage_start else [])
                        + [r"\chronologyorientationrow{" + row.key + "}{}"])),
-        r"\end{chronologysharedtable}",
+        rf"\end{{{table}}}",
         *([r"{\footnotesize Psalm numbering: Vg. = Vulgate; Heb. = Hebrew.\par}"]
           if any(locus.startswith("Ps.") for row in found.orientation_rows
                  for passage in row.passages for locus in passage.loci) else []),
@@ -2814,6 +2860,8 @@ def render(found: Dossier) -> str:
     for comparison in found.profile_comparisons:
         lines.append("")
         lines.append("[[profile_comparisons]]")
+        if comparison.book is not None:
+            lines.append(_field("book", comparison.book))
         for name in (
             "key", "element_key", "requested_profile", "relation", "subject",
             "status", "reason",

@@ -246,6 +246,21 @@ class SharedTableTests(unittest.TestCase):
         self.assertEqual(len(events), 2)
         self.assertEqual(sum(not r.context_label for r in events), 1)
 
+    def test_short_caption_is_selected_by_the_whole_appointment(self):
+        gospel = self.found.element("gospel")
+        first, second = gospel.loci[:2]
+        point = corpus.parse_locus(first)
+        short_scope = corpus.Span("vulgate", point.token, point.chapter, point.verse, point.verse)
+        broad_scope = short_scope._replace(last=corpus.parse_locus(second).verse)
+        short = corpus.OrientationContext((short_scope,), "Short appointment", ("short-source",), "Short scope", True)
+        broad = corpus.OrientationContext((broad_scope,), "Long appointment", ("long-source",), "Long scope")
+        for loci, expected in [((first,), short), ((first, second), broad)]:
+            with self.subTest(loci=loci):
+                found = self.found._replace(elements=(gospel._replace(loci=loci),), orientation_contexts=(short, broad))
+                rows = chronology.orientation_rows(found, chronology.ORIENTATION_V3)
+                captions = [(row.context_label, row.context_sources) for row in rows if row.context_label]
+                self.assertEqual(captions, [(expected.label, expected.sources)])
+
     def test_scoped_contexts_cover_undated_psalms_and_dated_writings(self):
         found = chronology.dossier(BASE + "02-second-sunday-of-advent", provider="gpt")
         rows = chronology.orientation_rows(found, chronology.ORIENTATION_V3)
