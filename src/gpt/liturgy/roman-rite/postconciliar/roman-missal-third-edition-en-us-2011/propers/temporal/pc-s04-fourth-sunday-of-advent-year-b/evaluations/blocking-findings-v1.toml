@@ -49,12 +49,12 @@ provider = "gpt"
 run_id = "064ec68e4dfdf252"
 workflow = "proper-study"
 workflow_version = 20
-stage = "homily-review"
+stage = "web-review"
 iteration = 0
 disposition = "PASS"
 standing = 0
 accepted_count = 0
-advisory_count = 4
+advisory_count = 5
 observation_count = 0
 
 [[stages]]
@@ -105,6 +105,18 @@ accepted_count = 0
 advisory_count = 0
 observation_count = 0
 
+[[stages]]
+stage = "web-review"
+iteration = 0
+disposition = "PASS"
+run_id = "064ec68e4dfdf252"
+workflow = "proper-study"
+workflow_version = 20
+standing = 0
+accepted_count = 0
+advisory_count = 1
+observation_count = 0
+
 [[advisories]]
 stage = "homily-review"
 id = "HOM-001"
@@ -136,3 +148,11 @@ severity = "advisory"
 location = "sections/90-apparatus.tex:18"
 problem = "The phrase “the response … permits” gives the 1969 journal answer more apparent authority than the issue claims for it. The introduction on the same page describes the answers as guidance. Question 1 does support the table’s distinction between a seasonal and a strictly proper Preface."
 required_result = "Retain the rubric and the choice of Eucharistic Prayers in the table. In the explanatory paragraph, identify the source’s role, for example “In guidance on this rubric, Notitiae distinguishes a seasonal Preface from one proper to a feast and explains when Eucharistic Prayers II and IV may retain their own Prefaces.”"
+
+[[advisories]]
+stage = "web-review"
+id = "WEB-001"
+severity = "advisory"
+location = "sections/40-marys-answer.tex line 21, rendered Markdown line 292, final two sentences of ‘The woman betrothed to Joseph’."
+problem = "The preceding paragraph has already explained that the Lectionary verse gives Mary’s answer. This paragraph explains the Roman Gradual’s alternative acclamation and Offertory, then repeats the Lectionary and Offertory descriptions in its last two sentences."
+required_result = "Keep the Roman Gradual’s acclamation and the two speakers at the Offertory. Condense the final three sentences to the change of voice, for example, ‘Those who heard Mary’s reply in the Lectionary acclamation can now greet her in Elizabeth’s words as they bring the gifts.’"
