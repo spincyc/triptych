@@ -1,0 +1,111 @@
+schema_version = 1
+id = "obj-antependium"
+workflow_state = "publication-ready"
+presentation_mode = "illustrated"
+preferred_english_name = "Antependium"
+latin_headword = "Pallium altaris seu antependium"
+alternate_english_names = ["Altar frontal", "Frontal and superfrontal"]
+alternate_latin_names = ["Frontale", "Pallium"]
+sort_name = "05 Antependium"
+categories = ["altar-and-appointments", "linens-and-textiles"]
+periods = ["roman-1962-horizon"]
+statuses = ["universal-roman"]
+ceremonies = ["low-mass", "missa-cantata", "solemn-mass", "pontifical-mass", "requiem-mass"]
+confusable_with = ["obj-altar-cloths"]
+related_objects = ["obj-high-altar", "obj-altar-cloths"]
+pronunciation_key = "ahn-teh-PEN-dee-oom"
+
+[presence]
+locations = ["Hanging across the front vertical face of the altar"]
+contexts = ["Dresses the altar front in the liturgical color of the day"]
+composition_ids = ["plt-04-altar-appointments"]
+local_variability = "possible"
+
+[handling]
+ordinary_handlers = ["sacristan"]
+server_relation = "recognizes-only"
+prepares = ["sacristan"]
+stores = ["sacristan"]
+warnings = ["Never confuse the colored textile antependium with the three white linen altar cloths spread across the mensa."]
+
+[audience_relevance]
+altar_server = "useful"
+sacristan = "required"
+mc_trainer = "useful"
+general_reader = "required"
+pontifical = "useful"
+
+[[claims]]
+id = "clm-antependium-01-identity"
+kind = "identity"
+text = "The decorative cloth or paneled frontal covering the front face of the altar below the mensa (bottom center)."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-rg-ante", "src-braun-ante"]
+as_of = 1962-06-23
+
+[[claims]]
+id = "clm-antependium-02-appearance"
+kind = "appearance"
+text = "A rectangular textile hanging divided by vertical orphreys and topped by a fringed superfrontal border, matching the liturgical color of the Mass or feast."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-braun-ante"]
+as_of = 1962-06-23
+
+[[claims]]
+id = "clm-antependium-03-liturgical-use"
+kind = "liturgical-use"
+text = "Clothes the front of the altar in the season's liturgical color; replaced by violet or omitted altogether when a richly carved stone or metal altar front stands exposed."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-rg-ante", "src-ce-ante"]
+as_of = 1962-06-23
+
+[[claims]]
+id = "clm-antependium-04-ceremonial-presence"
+kind = "ceremonial-presence"
+text = "Provided for by the 1962 Missal and Caeremoniale Episcoporum, with practical local dispensation where the altar front itself is precious sculpted stonework."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-rg-ante", "src-ce-ante"]
+as_of = 1962-06-23
+
+[[sources]]
+id = "src-rg-ante"
+binding = "edition.catholic-church.rubricae-breviarii-et-missalis-romani.latin-missale-romanum-vatican-typica-1962"
+locus = "Rubricae generales 526; Chapter XVIII, nn. 117-132 (De coloribus)"
+role = "governing-liturgical-book"
+verification_state = "claim-verified"
+checked_on = 2026-12-03
+
+[[sources]]
+id = "src-ce-ante"
+binding = "edition.catholic-church.caeremoniale-episcoporum.marietti-third-after-typical-1948"
+locus = "Caeremoniale Episcoporum I, c. 12, n. 11"
+role = "ceremonial-book"
+verification_state = "claim-verified"
+checked_on = 2026-12-03
+
+[[sources]]
+id = "src-braun-ante"
+binding = "edition.joseph-braun.handbuch-der-paramentik.herder-1912"
+locus = "Part II (Antependium)"
+role = "specialist-secondary"
+verification_state = "claim-verified"
+checked_on = 2026-12-03
+
+[[artwork]]
+id = "art-04-altar-appointments"
+view = "comparison"
+asset = "shared/artwork/graphite/rsd-art-04-altar-appointments.png"
+review_state = "approved"
+depicts = ["obj-altar-crucifix", "obj-altar-candlesticks", "obj-altar-cards", "obj-altar-cloths", "obj-antependium", "obj-missal-stand"]
+scale_mode = "not-to-common-scale"
+render_owner = "obj-altar-crucifix"
+
+[[audience_note]]
+audience = "sacristan"
+text = "Match the antependium to the day's Mass color, using violet rather than black at a Requiem before an altar holding the Blessed Sacrament."
+claim_ids = ["clm-antependium-03-liturgical-use"]
+
+[[audience_note]]
+audience = "general-reader"
+text = "Like the priest's chasuble, the colored altar frontal changes with the liturgical calendar—white, red, green, violet, rose, or black."
+claim_ids = ["clm-antependium-03-liturgical-use"]

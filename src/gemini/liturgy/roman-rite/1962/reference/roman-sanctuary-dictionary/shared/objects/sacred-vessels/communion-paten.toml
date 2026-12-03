@@ -1,0 +1,107 @@
+schema_version = 1
+id = "obj-communion-paten"
+workflow_state = "publication-ready"
+presentation_mode = "illustrated"
+preferred_english_name = "Communion Paten"
+latin_headword = "Patena communionis"
+alternate_english_names = ["Communion plate", "Server's paten"]
+alternate_latin_names = ["Patina", "Patina pro communione fidelium"]
+sort_name = "05 Communion Paten"
+categories = ["sacred-vessels", "service-objects"]
+periods = ["roman-1962-horizon"]
+statuses = ["universal-roman"]
+ceremonies = ["low-mass", "missa-cantata", "solemn-mass", "pontifical-mass", "ceremony-surrounding-mass"]
+confusable_with = ["obj-paten"]
+related_objects = ["obj-paten", "obj-communion-rail", "obj-purificator"]
+
+[presence]
+locations = ["Credence table until Communion; carried along the communion rail by the server"]
+contexts = ["Held beneath each communicant's chin to catch any stray sacred particle"]
+composition_ids = ["plt-05-sacred-vessels"]
+local_variability = "possible"
+
+[handling]
+ordinary_handlers = ["acolyte", "priest", "deacon"]
+server_relation = "handles"
+prepares = ["sacristan", "acolyte"]
+presents = ["acolyte"]
+warnings = ["Keep the plate strictly horizontal from the first communicant until the priest purifies it over the chalice; never tilt or wipe it yourself."]
+
+[audience_relevance]
+altar_server = "required"
+sacristan = "required"
+mc_trainer = "required"
+general_reader = "required"
+pontifical = "useful"
+
+[[claims]]
+id = "clm-communion-paten-01-identity"
+kind = "identity"
+text = "The flat, un-consecrated gilded metal plate (Latin patina) fitted with a straight handle, held beneath each communicant's chin during the distribution of Holy Communion (bottom right)."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-rs-cp", "src-fort-cp"]
+as_of = 1962-06-23
+
+[[claims]]
+id = "clm-communion-paten-02-appearance"
+kind = "appearance"
+text = "Distinct from the round handleless Mass paten by its broad flat or shallowly rimmed surface and rigid side handle, with no engraved grooves that might trap particles."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-fort-cp"]
+as_of = 1962-06-23
+
+[[claims]]
+id = "clm-communion-paten-03-liturgical-use"
+kind = "liturgical-use"
+text = "Mandated universally in 1929 by the Instruction Dominus Salvator Noster (AAS 21 [1929]: 631-642) alongside the communion cloth; after Communion the priest examines and purifies the plate into the chalice or ciborium."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-rs-cp", "src-fort-cp"]
+as_of = 1962-06-23
+
+[[claims]]
+id = "clm-communion-paten-04-ceremonial-presence"
+kind = "ceremonial-presence"
+text = "Required whenever Holy Communion is distributed to the faithful inside or outside Mass."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-rs-cp", "src-fort-cp"]
+as_of = 1962-06-23
+
+[[sources]]
+id = "src-rs-cp"
+binding = "passage.catholic-church.missale-romanum.vatican-typica-1962.ritus-servandus-communion-plate"
+locus = "Ritus servandus X.7"
+role = "governing-liturgical-book"
+verification_state = "claim-verified"
+checked_on = 2026-12-03
+
+[[sources]]
+id = "src-fort-cp"
+binding = "edition.adrian-fortescue.ceremonies-of-the-roman-rite-described.twelfth-revised-1962"
+locus = "Part I, ch. I (The Communion Plate; citing S.C. de Disciplina Sacramentorum, Dominus Salvator Noster, AAS 21 [1929]: 631-642)"
+role = "ceremonial-book"
+verification_state = "claim-verified"
+checked_on = 2026-12-03
+
+[[artwork]]
+id = "art-05-sacred-vessels"
+view = "comparison"
+asset = "shared/artwork/graphite/rsd-art-05-sacred-vessels.png"
+review_state = "approved"
+depicts = ["obj-chalice", "obj-paten", "obj-ciborium-and-pyx", "obj-monstrance-and-lunette", "obj-communion-paten"]
+scale_mode = "not-to-common-scale"
+render_owner = "obj-chalice"
+
+[[audience_note]]
+audience = "altar-server"
+text = "Hold the handle steadily with the plate completely flat under every communicant's chin, then place it on the corporal for the priest to purify."
+claim_ids = ["clm-communion-paten-03-liturgical-use"]
+
+[[audience_note]]
+audience = "sacristan"
+text = "Keep the Communion plate polished and set on the credence before Mass; never allow a tarnished or rough plate to remain in use."
+claim_ids = ["clm-communion-paten-02-appearance"]
+
+[[audience_note]]
+audience = "general-reader"
+text = "Watch the server move steadily from chin to chin along the rail, then hand the plate to the priest to purify carefully over the chalice."
+claim_ids = ["clm-communion-paten-03-liturgical-use"]

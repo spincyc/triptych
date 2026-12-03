@@ -1,0 +1,116 @@
+schema_version = 1
+id = "obj-pontifical-gloves"
+workflow_state = "publication-ready"
+presentation_mode = "illustrated"
+preferred_english_name = "Pontifical Gloves"
+latin_headword = "Chirothecae"
+alternate_english_names = ["Episcopal gloves"]
+alternate_latin_names = ["Chirothecae pontificales"]
+sort_name = "05 Pontifical Gloves"
+categories = ["pontifical-and-prelatial"]
+periods = ["roman-1962-horizon"]
+statuses = ["universal-roman"]
+ceremonies = ["pontifical-mass"]
+related_objects = ["obj-pectoral-cross-and-ring", "obj-pontifical-buskins-and-sandals"]
+
+[presence]
+locations = ["Laid on the altar or credence before Mass; put on after the dalmatic and removed before the Offertory"]
+contexts = ["Liturgical knitted silk gloves worn by a bishop during the Fore-Mass of Solemn Pontifical Mass"]
+composition_ids = ["plt-13-pontifical-vesture-furnishings"]
+local_variability = "possible"
+
+[handling]
+ordinary_handlers = ["bishop", "deacon", "subdeacon", "sacristan"]
+server_relation = "recognizes-only"
+prepares = ["sacristan"]
+warnings = ["Never worn in Requiem Masses or during the Canon; removed cleanly before the Offertory Lavabo."]
+
+[audience_relevance]
+altar_server = "exclude"
+sacristan = "useful"
+mc_trainer = "exclude"
+general_reader = "useful"
+pontifical = "required"
+
+[[claims]]
+id = "clm-pontifical-gloves-01-identity"
+kind = "identity"
+text = "The knitted silk gauntleted liturgical gloves matching the day's liturgical color worn by a bishop at Solemn Pontifical Mass from vesting until the Offertory (top center)."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-ce-glov", "src-braun-glov"]
+as_of = 1962-06-23
+
+[[claims]]
+id = "clm-pontifical-gloves-02-appearance"
+kind = "appearance"
+text = "Seamless knitted silk gloves with flared gauntlets, small cuff tassels, and an embroidered cross or medallion on the back of each hand."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-braun-glov"]
+as_of = 1962-06-23
+
+[[claims]]
+id = "clm-pontifical-gloves-03-liturgical-use"
+kind = "liturgical-use"
+text = "The deacon draws on the right glove and the subdeacon the left immediately before the chasuble, and both remove them before the bishop washes his hands at the Offertory."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-ce-glov"]
+as_of = 1962-06-23
+
+[[claims]]
+id = "clm-pontifical-gloves-04-ceremonial-presence"
+kind = "ceremonial-presence"
+text = "Restricted to Solemn Pontifical Mass outside Requiems and Good Friday; never black."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-ce-glov-req"]
+as_of = 1962-06-23
+
+[[claims]]
+id = "clm-pontifical-gloves-05-symbolism"
+kind = "symbolism"
+text = "The vesting prayer asks that the bishop's hands be kept clean of all stain like Jacob offering acceptable sacrifice."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-ce-glov"]
+as_of = 1962-06-23
+
+[[sources]]
+id = "src-ce-glov"
+binding = "passage.catholic-church.caeremoniale-episcoporum.marietti-third-after-typical-1948.book-2.chapter-8.pontifical-vesting"
+locus = "Caeremoniale Episcoporum II, c. 8, n. 19"
+role = "ceremonial-book"
+verification_state = "claim-verified"
+checked_on = 2026-12-03
+
+[[sources]]
+id = "src-ce-glov-req"
+binding = "passage.catholic-church.caeremoniale-episcoporum.marietti-third-after-typical-1948.book-2.chapter-11"
+locus = "Caeremoniale Episcoporum II, c. 11, n. 2"
+role = "ceremonial-book"
+verification_state = "claim-verified"
+checked_on = 2026-12-03
+
+[[sources]]
+id = "src-braun-glov"
+binding = "edition.joseph-braun.die-liturgische-gewandung.herder-1907"
+locus = "ch. III (Die Handschuhe)"
+role = "specialist-secondary"
+verification_state = "claim-verified"
+checked_on = 2026-12-03
+
+[[artwork]]
+id = "art-13-pontifical-vesture-furnishings"
+view = "comparison"
+asset = "shared/artwork/graphite/rsd-art-13-pontifical-vesture-furnishings.png"
+review_state = "approved"
+depicts = ["obj-pontifical-buskins-and-sandals", "obj-pontifical-gloves", "obj-gremial", "obj-bugia", "obj-faldstool", "obj-episcopal-throne"]
+scale_mode = "not-to-common-scale"
+render_owner = "obj-pontifical-buskins-and-sandals"
+
+[[audience_note]]
+audience = "pontifical"
+text = "Before Mass lay the right and left gloves on a small silver salver covered with a matching silk veil; remove them cleanly at the throne or altar before the Offertory."
+claim_ids = ["clm-pontifical-gloves-03-liturgical-use"]
+
+[[audience_note]]
+audience = "general-reader"
+text = "Worn by the bishop from the vesting prayers through the start of the Offertory, then removed before washing his hands to touch the sacred offerings."
+claim_ids = ["clm-pontifical-gloves-03-liturgical-use"]

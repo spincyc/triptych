@@ -16,9 +16,11 @@ These lives distinguish contemporary evidence from later tradition.
 | Biography | ChatGPT | Claude | Gemini | Focus |
 | --- | --- | --- | --- | --- |
 | **Saint Ambrose of Milan** | — | — | [PDF](../pdf/gemini/biographies/saint-ambrose-of-milan.pdf) · [Read](../web/gemini/biographies/saint-ambrose-of-milan.html) | Magistracy, Nicene defense, exegesis, hymnody, Altar of Victory, basilica crisis, Augustine, Callinicum, Thessalonica, and reception. |
+| **Saint John Chrysostom** | — | — | [PDF](../pdf/gemini/biographies/saint-john-chrysostom.pdf) · [Read](../web/gemini/biographies/saint-john-chrysostom.html) | Antioch rhetoric and monasticism, priesthood, Statues homilies, Constantinople reform, Synod of the Oak, exile, and reception. |
 | **Saint Jerome** | [PDF](../pdf/gpt/biographies/saint-jerome.pdf) · [Read](../web/gpt/biographies/saint-jerome.html) | [PDF](../pdf/claude/biographies/saint-jerome.pdf) · [Read](../web/claude/biographies/saint-jerome.html) | — | Ascetic life, scholarship, translations, controversies, Bethlehem, cult, and iconography. |
 | **Saint Augustine of Hippo** | [PDF](../pdf/gpt/biographies/saint-augustine-of-hippo.pdf) · [Read](../web/gpt/biographies/saint-augustine-of-hippo.html) | [PDF](../pdf/claude/biographies/saint-augustine-of-hippo.pdf) · [Read](../web/claude/biographies/saint-augustine-of-hippo.html) | — | Self-witness, episcopate, controversies, intellectual development, cult, and contested legacy. |
 | **Pope Saint Gregory the Great** | — | — | [PDF](../pdf/gemini/biographies/saint-gregory-the-great.pdf) · [Read](../web/gemini/biographies/saint-gregory-the-great.html) | Monastic conversion, Constantinople, 590 plague, *Regula Pastoralis*, governance, English mission, *Moralia*, homilies, liturgical legacy, and reception. |
+| **Saint John of Damascus** | — | — | [PDF](../pdf/gemini/biographies/saint-john-of-damascus.pdf) · [Read](../web/gemini/biographies/saint-john-of-damascus.html) | Umayyad Damascus, Mar Saba, Iconoclast treatises, *Fount of Knowledge*, hymnography, Nicaea II, scholastic reception, and tradition audit. |
 
 ## Doctors of the Church
 

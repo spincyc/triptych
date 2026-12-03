@@ -1,0 +1,116 @@
+schema_version = 1
+id = "obj-crosier"
+workflow_state = "publication-ready"
+presentation_mode = "illustrated"
+preferred_english_name = "Crosier"
+latin_headword = "Baculus pastoralis"
+alternate_english_names = ["Pastoral staff", "Bishop's staff"]
+alternate_latin_names = ["Pedum", "Virga pastoralis"]
+sort_name = "02 Crosier"
+categories = ["pontifical-and-prelatial"]
+periods = ["roman-1962-horizon"]
+statuses = ["universal-roman"]
+ceremonies = ["pontifical-mass", "procession", "ceremony-surrounding-mass"]
+related_objects = ["obj-mitre", "obj-episcopal-throne", "obj-faldstool"]
+
+[presence]
+locations = ["Carried in the bishop's left hand in procession, during the Gospel, and at the final blessing; held by the crosier-bearer with a vimpa when not in use"]
+contexts = ["Sign of ordinary pastoral jurisdiction within the bishop's own diocese"]
+composition_ids = ["plt-12-pontifical-insignia"]
+local_variability = "possible"
+
+[handling]
+ordinary_handlers = ["bishop", "acolyte", "master-of-ceremonies"]
+server_relation = "carries"
+presents = ["acolyte"]
+warnings = ["Never grip the shaft with bare hands; the crosier-bearer holds it enveloped in the vimpa, and presents it with the open crook facing outward away from the bishop."]
+
+[audience_relevance]
+altar_server = "exclude"
+sacristan = "useful"
+mc_trainer = "useful"
+general_reader = "required"
+pontifical = "required"
+
+[[claims]]
+id = "clm-crosier-01-identity"
+kind = "identity"
+text = "The tall curved metal pastoral staff borne by a bishop as the emblem of pastoral authority and governance (lower left, with volute detail)."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-ce-cros"]
+as_of = 1962-06-23
+
+[[claims]]
+id = "clm-crosier-02-appearance"
+kind = "appearance"
+text = "A slender jointed metal staff topped by a knopped collar and an inward-spiraling shepherd's crook (volute)."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-ce-cros"]
+as_of = 1962-06-23
+
+[[claims]]
+id = "clm-crosier-03-liturgical-use"
+kind = "liturgical-use"
+text = "Held in the bishop's left hand with the curved crook facing outward during processions, the singing of the Gospel, preaching, and the pontifical blessing; omitted in Requiem Masses and on Good Friday."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-ce-cros", "src-ce-cros-req"]
+as_of = 1962-06-23
+
+[[claims]]
+id = "clm-crosier-04-ceremonial-presence"
+kind = "ceremonial-presence"
+text = "Used by the diocesan Ordinary in his own territory (and by a visiting bishop only with the Ordinary's permission); held between uses by a surpliced minister using a vimpa or cotta fold."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-ce-cros", "src-fort-cros"]
+as_of = 1962-06-23
+
+[[claims]]
+id = "clm-crosier-05-symbolism"
+kind = "symbolism"
+text = "The shepherd's crook embodies the bishop's threefold charge to gather the flock, support the weak, and correct the straying."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-ce-cros"]
+as_of = 1962-06-23
+
+[[sources]]
+id = "src-ce-cros"
+binding = "passage.catholic-church.caeremoniale-episcoporum.marietti-third-after-typical-1948.book-1.chapter-17"
+locus = "Caeremoniale Episcoporum I, c. 17, nn. 5-8"
+role = "ceremonial-book"
+verification_state = "claim-verified"
+checked_on = 2026-12-03
+
+[[sources]]
+id = "src-fort-cros"
+binding = "edition.adrian-fortescue.ceremonies-of-the-roman-rite-described.twelfth-revised-1962"
+locus = "Part III (Pontifical High Mass: The Crosier-Bearer and Vimpa)"
+role = "ceremonial-book"
+verification_state = "claim-verified"
+checked_on = 2026-12-03
+
+[[sources]]
+id = "src-ce-cros-req"
+binding = "passage.catholic-church.caeremoniale-episcoporum.marietti-third-after-typical-1948.book-2.chapter-11"
+locus = "Caeremoniale Episcoporum II, c. 11, n. 2"
+role = "ceremonial-book"
+verification_state = "claim-verified"
+checked_on = 2026-12-03
+
+[[artwork]]
+id = "art-12-pontifical-insignia"
+view = "comparison"
+asset = "shared/artwork/graphite/rsd-art-12-pontifical-insignia.png"
+review_state = "approved"
+depicts = ["obj-mitre", "obj-crosier", "obj-pectoral-cross-and-ring"]
+scale_mode = "not-to-common-scale"
+render_owner = "obj-mitre"
+
+[[audience_note]]
+audience = "pontifical"
+text = "Check that the threaded shaft joints are tightly secured before procession, and keep the crosier out of the sanctuary entirely for a Pontifical Requiem."
+claim_ids = ["clm-crosier-03-liturgical-use"]
+
+[[audience_note]]
+audience = "general-reader"
+text = "The bishop holds his shepherd's staff with the open crook turned outward toward the flock during processions, the Gospel, and the final pontifical blessing."
+claim_ids = ["clm-crosier-03-liturgical-use"]

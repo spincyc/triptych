@@ -1,0 +1,126 @@
+schema_version = 1
+id = "obj-tabernacle-conopaeum"
+workflow_state = "publication-ready"
+presentation_mode = "illustrated"
+preferred_english_name = "Tabernacle and Conopaeum"
+latin_headword = "Tabernaculum et conopaeum"
+alternate_english_names = ["Eucharistic tabernacle", "Tabernacle veil"]
+alternate_latin_names = ["Tabernaculum Sanctissimi", "Velum tabernaculi"]
+sort_name = "03 Tabernacle and Conopaeum"
+categories = ["church-and-sanctuary"]
+periods = ["roman-1962-horizon"]
+statuses = ["universal-roman"]
+ceremonies = ["low-mass", "missa-cantata", "solemn-mass", "pontifical-mass", "holy-thursday", "good-friday", "exposition-and-reposition"]
+related_objects = ["obj-high-altar", "obj-sanctuary-lamp", "obj-ciborium-and-pyx"]
+pronunciation_key = "tah-behr-NAH-koo-loom eht koh-noh-PEH-oom"
+
+[presence]
+locations = ["Immovably fixed in the center of the reservation altar"]
+contexts = ["Reservation of the Most Blessed Sacrament", "Must be covered by the conopaeum whenever the Blessed Sacrament is reserved"]
+composition_ids = ["plt-02-sanctuary-architecture"]
+local_variability = "possible"
+
+[handling]
+ordinary_handlers = ["priest", "bishop", "deacon"]
+server_relation = "must-not-handle"
+warnings = ["Never open the tabernacle or handle its key without explicit priestly delegation; genuflect on one knee whenever passing before it while the Blessed Sacrament is reserved."]
+
+[audience_relevance]
+altar_server = "required"
+sacristan = "required"
+mc_trainer = "required"
+general_reader = "required"
+pontifical = "required"
+
+[[claims]]
+id = "clm-tabernacle-conopaeum-01-identity"
+kind = "identity"
+text = "The immovable, securely locked Eucharistic safe fixed at the center of the altar and completely draped in its tent-like outer veil, the conopaeum (bottom left)."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-cic-tab", "src-rit-tab"]
+as_of = 1962-06-23
+
+[[claims]]
+id = "clm-tabernacle-conopaeum-02-appearance"
+kind = "appearance"
+text = "A solid wood, stone, or metal enclosure lined inside with white silk and a corporal, wholly enveloped externally by a pleated canopy veil matching the liturgical color or white."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-rit-tab"]
+as_of = 1962-06-23
+
+[[claims]]
+id = "clm-tabernacle-conopaeum-03-liturgical-use"
+kind = "liturgical-use"
+text = "Reserves the consecrated Hosts for Viaticum, Communion, and adoration; left open and unveiled after the Holy Thursday transfer until the Easter Vigil."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-cic-tab", "src-rs-tab"]
+as_of = 1962-06-23
+
+[[claims]]
+id = "clm-tabernacle-conopaeum-04-ceremonial-presence"
+kind = "ceremonial-presence"
+text = "Required by universal law at the reservation altar; the conopaeum itself serves as the primary visible sign of the Real Presence."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-rit-tab"]
+as_of = 1962-06-23
+
+[[claims]]
+id = "clm-tabernacle-conopaeum-05-symbolism"
+kind = "symbolism"
+text = "The enveloping tent-veil recalls the Mosaic Tabernacle of Meeting in which God dwelt among His people."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-rit-tab"]
+as_of = 1962-06-23
+
+[[sources]]
+id = "src-cic-tab"
+binding = "edition.catholic-church.codex-iuris-canonici-1917.vatican-polyglot-1918"
+locus = "cc. 1268-1269"
+role = "governing-liturgical-book"
+verification_state = "claim-verified"
+checked_on = 2026-12-03
+
+[[sources]]
+id = "src-rit-tab"
+binding = "edition.catholic-church.rituale-romanum.latin-typical-1952"
+locus = "Tit. V, cap. 1, nn. 4-6"
+role = "governing-liturgical-book"
+verification_state = "claim-verified"
+checked_on = 2026-12-03
+
+[[sources]]
+id = "src-rs-tab"
+binding = "passage.catholic-church.missale-romanum.vatican-typica-1962.ritus-servandus-altar-tabernacle-and-images"
+locus = "Ritus servandus II.2, IV.5"
+role = "governing-liturgical-book"
+verification_state = "claim-verified"
+checked_on = 2026-12-03
+
+[[artwork]]
+id = "art-02-sanctuary-architecture"
+view = "comparison"
+asset = "shared/artwork/graphite/rsd-art-02-sanctuary-architecture.png"
+review_state = "approved"
+depicts = ["obj-high-altar", "obj-gradines-and-reredos", "obj-tabernacle-conopaeum", "obj-sanctuary-lamp"]
+scale_mode = "not-to-common-scale"
+render_owner = "obj-high-altar"
+
+[[audience_note]]
+audience = "altar-server"
+text = "Always genuflect cleanly to the floor before the tabernacle; never touch its veil or door."
+claim_ids = ["clm-tabernacle-conopaeum-03-liturgical-use"]
+
+[[audience_note]]
+audience = "sacristan"
+text = "Change the conopaeum to match the day's liturgical color (using violet instead of black at Requiems); never reserve the Blessed Sacrament under an uncovered tabernacle."
+claim_ids = ["clm-tabernacle-conopaeum-02-appearance", "clm-tabernacle-conopaeum-03-liturgical-use"]
+
+[[audience_note]]
+audience = "mc-trainer"
+text = "Every bow or genuflection in the sanctuary changes according to whether the Blessed Sacrament is reserved in this tabernacle."
+claim_ids = ["clm-tabernacle-conopaeum-04-ceremonial-presence"]
+
+[[audience_note]]
+audience = "general-reader"
+text = "Look for the tent-like cloth veil rather than the bare metal door: in the 1962 Roman Rite the conopaeum signals that the Blessed Sacrament is reserved within."
+claim_ids = ["clm-tabernacle-conopaeum-04-ceremonial-presence"]

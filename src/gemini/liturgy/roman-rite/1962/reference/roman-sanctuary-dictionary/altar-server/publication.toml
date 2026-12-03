@@ -1,0 +1,26 @@
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[[structure]]
+role = "edition-manifest"
+data = "src/gemini/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/research/edition-manifest.md"
+
+[[structure]]
+role = "artwork-audit"
+data = "src/gemini/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/research/artwork-manifest.md"
+
+[[structure]]
+role = "object-inventory"
+data = "src/gemini/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/research/object-inventory.md"
+
+[document]
+type = "sanctuary-dictionary-v1"
+
+[document.main]
+title = '''The Altar Server's Pictorial Dictionary'''
+subtitle = 'Recognition, Proximity, Handling Rules, and Sanctuary Safety'
+edition-line = 'Altar-server edition (1962 Roman Rite)'
+opening-title = 'Know the rule before you reach'
+opening-text = 'This edition includes every object a server meets around the altar in Low Mass, Missa Cantata, Solemn Mass, Holy Week, Requiem, Asperges, and Benediction—including consecrated vessels and sacred linens that servers must recognize without touching. Bold handling cues mark what a server carries, presents, handles, prepares, moves only as directed, or must not handle.'
+selection = 'ed-altar-server'

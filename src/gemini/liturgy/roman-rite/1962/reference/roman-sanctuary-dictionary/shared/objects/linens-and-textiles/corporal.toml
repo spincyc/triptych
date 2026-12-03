@@ -1,0 +1,124 @@
+schema_version = 1
+id = "obj-corporal"
+workflow_state = "publication-ready"
+presentation_mode = "illustrated"
+preferred_english_name = "Corporal"
+latin_headword = "Corporale"
+alternate_english_names = ["Altar corporal"]
+alternate_latin_names = ["Palla corporalis"]
+sort_name = "01 Corporal"
+categories = ["linens-and-textiles"]
+periods = ["roman-1962-horizon"]
+statuses = ["universal-roman"]
+ceremonies = ["low-mass", "missa-cantata", "solemn-mass", "pontifical-mass", "requiem-mass", "benediction", "exposition-and-reposition"]
+confusable_with = ["obj-purificator", "obj-lavabo-towel", "obj-chalice-pall"]
+related_objects = ["obj-burse", "obj-chalice", "obj-paten", "obj-purificator"]
+pronunciation_key = "kor-poh-RAH-leh"
+
+[presence]
+locations = ["Carried inside the burse; spread flat at the center of the altar mensa"]
+contexts = ["Sacred linen cloth upon which the chalice, paten, Host, ciborium, and monstrance rest"]
+composition_ids = ["plt-06-altar-linens"]
+local_variability = "possible"
+
+[handling]
+ordinary_handlers = ["priest", "bishop", "deacon", "subdeacon"]
+server_relation = "must-not-handle"
+prepares = ["sacristan"]
+stores = ["sacristan"]
+warnings = ["Sacred linen: after use at Mass it must receive its first washing by a cleric in major orders (or authorized sacristan) with the wash water poured into the sacrarium."]
+
+[audience_relevance]
+altar_server = "required"
+sacristan = "required"
+mc_trainer = "required"
+general_reader = "required"
+pontifical = "required"
+
+[[claims]]
+id = "clm-corporal-01-identity"
+kind = "identity"
+text = "The blessed square white linen cloth unfolded at the center of the altar to receive the Sacred Host, chalice, paten, and ciborium (top left)."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-rs-corp", "src-cic-corp"]
+as_of = 1962-06-23
+
+[[claims]]
+id = "clm-corporal-02-appearance"
+kind = "appearance"
+text = "A stiffly ironed square of pure white linen (about twenty inches square) creased into nine equal squares (3x3) with a small cross stitched near the front center edge, folded inward so particles stay enclosed."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-rs-corp"]
+as_of = 1962-06-23
+
+[[claims]]
+id = "clm-corporal-03-liturgical-use"
+kind = "liturgical-use"
+text = "Carried inside the burse rather than stacked under the chalice veil; unfolded at the beginning of Mass and refolded inward after the ablutions."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-rs-corp"]
+as_of = 1962-06-23
+
+[[claims]]
+id = "clm-corporal-04-ceremonial-presence"
+kind = "ceremonial-presence"
+text = "Mandatory for every Mass, inside the tabernacle, and beneath the monstrance at Exposition and Benediction."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-rs-corp"]
+as_of = 1962-06-23
+
+[[claims]]
+id = "clm-corporal-05-symbolism"
+kind = "symbolism"
+text = "St. Thomas Aquinas explains that the linen corporal signifies the clean winding sheet in which Joseph of Arimathea wrapped the Body of Christ."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-aquinas-corp"]
+as_of = 1962-06-23
+
+[[sources]]
+id = "src-rs-corp"
+binding = "edition.catholic-church.missale-romanum.vatican-typica-1962"
+locus = "Ritus servandus I.1; II.2"
+role = "governing-liturgical-book"
+verification_state = "claim-verified"
+checked_on = 2026-12-03
+
+[[sources]]
+id = "src-cic-corp"
+binding = "edition.catholic-church.codex-iuris-canonici-1917.vatican-polyglot-1918"
+locus = "c. 1306"
+role = "governing-liturgical-book"
+verification_state = "claim-verified"
+checked_on = 2026-12-03
+
+[[sources]]
+id = "src-aquinas-corp"
+binding = "edition.thomas-aquinas.summa-theologiae.english-dominicans-gutenberg-tertia-2006"
+locus = "Summa Theologiae III, q. 83, a. 3"
+role = "historical-primary"
+verification_state = "claim-verified"
+checked_on = 2026-12-03
+
+[[artwork]]
+id = "art-06-altar-linens"
+view = "comparison"
+asset = "shared/artwork/graphite/rsd-art-06-altar-linens.png"
+review_state = "approved"
+depicts = ["obj-corporal", "obj-purificator", "obj-chalice-pall", "obj-burse", "obj-chalice-veil", "obj-lavabo-towel"]
+scale_mode = "not-to-common-scale"
+render_owner = "obj-corporal"
+
+[[audience_note]]
+audience = "altar-server"
+text = "Never place cruets, books, or altar cards onto the unfolded corporal."
+claim_ids = ["clm-corporal-03-liturgical-use"]
+
+[[audience_note]]
+audience = "sacristan"
+text = "Fold front-over-center, back-over-center, right-over-center, then left-over-center so the stitched cross remains inside; observe the sacrarium first-rinse rule before laundering."
+claim_ids = ["clm-corporal-02-appearance"]
+
+[[audience_note]]
+audience = "general-reader"
+text = "Every consecrated Host and the chalice itself rest strictly within the square creases of this blessed linen cloth."
+claim_ids = ["clm-corporal-03-liturgical-use"]

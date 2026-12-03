@@ -1,0 +1,31 @@
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[document]
+type = 'biography-v1'
+
+[document.main]
+pdftitle = 'Saint John of Damascus: Monk of Palestine, Defender of Icons, and Doctor of the Church'
+pdfsubject = 'A source-first historical biography of Saint John of Damascus'
+title = 'Saint John of Damascus'
+subtitle = 'Monk of Palestine, Defender of Icons, and Doctor of the Church'
+kind-line = 'A source-first historical biography'
+body = [
+  'sections/00-question',
+  'sections/10-damascus-and-mansur',
+  'sections/20-palestine-and-monasticism',
+  'sections/30-iconoclast-crisis',
+  'sections/40-fount-of-knowledge',
+  'sections/50-trinity-creation-man',
+  'sections/60-christ-mary-sacraments',
+  'sections/70-hymnographer-and-preacher',
+  'sections/80-death-hiereia-nicaea',
+  'sections/90-scholastic-and-ecclesial-reception',
+  'sections/100-tradition-audit',
+  'sections/110-conclusion',
+]
+appendix = [
+  { source = 'sections/120-scope-chronology-evidence', roles = ['scope-appendix'] },
+  { source = 'sections/130-references', roles = ['references'] },
+]

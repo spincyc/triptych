@@ -1,0 +1,102 @@
+schema_version = 1
+id = "obj-bugia"
+workflow_state = "publication-ready"
+presentation_mode = "illustrated"
+preferred_english_name = "Bugia"
+latin_headword = "Bugia seu palmatoria"
+alternate_english_names = ["Hand candlestick", "Prelatial candle"]
+alternate_latin_names = ["Palmatoria", "Bugia"]
+sort_name = "07 Bugia"
+categories = ["pontifical-and-prelatial"]
+periods = ["roman-1962-horizon"]
+statuses = ["universal-roman"]
+ceremonies = ["low-mass", "pontifical-mass", "requiem-mass", "ceremony-surrounding-mass"]
+confusable_with = ["obj-altar-candlesticks"]
+related_objects = ["obj-canon-missae-pontifical", "obj-altar-candlesticks"]
+pronunciation_key = "boo-JEE-ah"
+
+[presence]
+locations = ["Held beside the Pontifical Canon or Missal whenever a bishop reads"]
+contexts = ["Sign of prelatial dignity illuminating the liturgical book at both Low and Pontifical Mass"]
+composition_ids = ["plt-13-pontifical-vesture-furnishings"]
+local_variability = "possible"
+
+[handling]
+ordinary_handlers = ["acolyte", "cleric", "master-of-ceremonies"]
+server_relation = "carries"
+prepares = ["sacristan"]
+warnings = ["Hold the saucer strictly level beside the open page so hot wax never drips onto the Pontifical Canon or episcopal vestments."]
+
+[audience_relevance]
+altar_server = "exclude"
+sacristan = "useful"
+mc_trainer = "useful"
+general_reader = "useful"
+pontifical = "required"
+
+[[claims]]
+id = "clm-bugia-01-identity"
+kind = "identity"
+text = "The low flat metal saucer candlestick with a long horizontal handle held beside the liturgical book whenever a bishop or privileged prelate reads at Mass or Vespers (bottom left)."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-ce-bug", "src-fort-bug"]
+as_of = 1962-06-23
+
+[[claims]]
+id = "clm-bugia-02-appearance"
+kind = "appearance"
+text = "A shallow silver or gilt saucer with a central socket holding a short wax taper and a straight side handle; silver-gilt is customary for bishops and silver for lower prelates."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-fort-bug"]
+as_of = 1962-06-23
+
+[[claims]]
+id = "clm-bugia-03-liturgical-use"
+kind = "liturgical-use"
+text = "Carried by a surpliced server or chaplain to the right of the open book at the throne, faldstool, or altar—even in broad daylight—as a mark of episcopal honor."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-ce-bug", "src-fort-bug"]
+as_of = 1962-06-23
+
+[[claims]]
+id = "clm-bugia-04-ceremonial-presence"
+kind = "ceremonial-presence"
+text = "Required at both Low Mass and Solemn Pontifical Mass celebrated by a bishop under the Caeremoniale Episcoporum."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-ce-bug"]
+as_of = 1962-06-23
+
+[[sources]]
+id = "src-ce-bug"
+binding = "passage.catholic-church.caeremoniale-episcoporum.marietti-third-after-typical-1948.book-1.chapter-20"
+locus = "Caeremoniale Episcoporum I, c. 20"
+role = "ceremonial-book"
+verification_state = "claim-verified"
+checked_on = 2026-12-03
+
+[[sources]]
+id = "src-fort-bug"
+binding = "edition.adrian-fortescue.ceremonies-of-the-roman-rite-described.twelfth-revised-1962"
+locus = "Part III (The Hand-Candlestick or Bugia)"
+role = "ceremonial-book"
+verification_state = "claim-verified"
+checked_on = 2026-12-03
+
+[[artwork]]
+id = "art-13-pontifical-vesture-furnishings"
+view = "comparison"
+asset = "shared/artwork/graphite/rsd-art-13-pontifical-vesture-furnishings.png"
+review_state = "approved"
+depicts = ["obj-pontifical-buskins-and-sandals", "obj-pontifical-gloves", "obj-gremial", "obj-bugia", "obj-faldstool", "obj-episcopal-throne"]
+scale_mode = "not-to-common-scale"
+render_owner = "obj-pontifical-buskins-and-sandals"
+
+[[audience_note]]
+audience = "pontifical"
+text = "Move the bugia smoothly with the book-bearer from throne to altar, keeping the saucer horizontal and clear of turning pages."
+claim_ids = ["clm-bugia-03-liturgical-use"]
+
+[[audience_note]]
+audience = "general-reader"
+text = "Look for a server holding this small low-handled candlestick beside the book whenever a bishop reads or chants at the altar or throne."
+claim_ids = ["clm-bugia-03-liturgical-use"]

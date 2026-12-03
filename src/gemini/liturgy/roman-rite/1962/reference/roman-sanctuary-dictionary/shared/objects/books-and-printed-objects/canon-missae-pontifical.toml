@@ -1,0 +1,106 @@
+schema_version = 1
+id = "obj-canon-missae-pontifical"
+workflow_state = "publication-ready"
+presentation_mode = "illustrated"
+preferred_english_name = "Pontifical Canon of the Mass"
+latin_headword = "Canon Missae ad usum episcoporum"
+alternate_english_names = ["Pontifical Canon book", "Episcopal Canon"]
+alternate_latin_names = ["Canon Missae Pontificalis"]
+sort_name = "04 Pontifical Canon of the Mass"
+categories = ["books-and-printed-objects", "pontifical-and-prelatial"]
+periods = ["roman-1962-horizon"]
+statuses = ["universal-roman"]
+ceremonies = ["pontifical-mass"]
+confusable_with = ["obj-altar-missal"]
+related_objects = ["obj-altar-missal", "obj-altar-cards", "obj-bugia"]
+
+[presence]
+locations = ["Open on the altar before the bishop in place of the central altar card"]
+contexts = ["Exclusive episcopal and prelatial Canon book for Pontifical Mass"]
+composition_ids = ["plt-07-liturgical-books"]
+local_variability = "possible"
+
+[handling]
+ordinary_handlers = ["bishop", "priest", "master-of-ceremonies", "acolyte"]
+server_relation = "moves-only-by-direction"
+prepares = ["sacristan", "master-of-ceremonies"]
+warnings = ["Never substitute ordinary altar cards for the Pontifical Canon at a Solemn Pontifical Mass without the master of ceremonies' direction."]
+
+[audience_relevance]
+altar_server = "exclude"
+sacristan = "useful"
+mc_trainer = "useful"
+general_reader = "useful"
+pontifical = "required"
+
+[[claims]]
+id = "clm-canon-missae-pontifical-01-identity"
+kind = "identity"
+text = "The thin, large-print folio volume containing the Ordinary, Prefaces, Roman Canon, and episcopal blessings used by a bishop in place of the altar cards (bottom right)."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-ce-canon", "src-fort-canon"]
+as_of = 1962-06-23
+
+[[claims]]
+id = "clm-canon-missae-pontifical-02-appearance"
+kind = "appearance"
+text = "A broad, richly bound flat-opening folio fitted with ornamental corner clasps, decorative borders, and a full-page Crucifixion engraving facing the Te igitur."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-fort-canon"]
+as_of = 1962-06-23
+
+[[claims]]
+id = "clm-canon-missae-pontifical-03-liturgical-use"
+kind = "liturgical-use"
+text = "Placed open at the center of the altar for Pontifical Mass and held by the book-bearer beside the bugia when the bishop reads at the throne or faldstool."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-ce-canon", "src-fort-canon"]
+as_of = 1962-06-23
+
+[[claims]]
+id = "clm-canon-missae-pontifical-04-ceremonial-presence"
+kind = "ceremonial-presence"
+text = "Distinctive book of episcopal and privileged prelatial celebration under the Caeremoniale Episcoporum."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-ce-canon"]
+as_of = 1962-06-23
+
+[[sources]]
+id = "src-ce-canon"
+binding = "edition.catholic-church.caeremoniale-episcoporum.marietti-third-after-typical-1948"
+locus = "Caeremoniale Episcoporum I, c. 12, n. 16; c. 20"
+role = "ceremonial-book"
+verification_state = "claim-verified"
+checked_on = 2026-12-03
+
+[[sources]]
+id = "src-fort-canon"
+binding = "edition.adrian-fortescue.ceremonies-of-the-roman-rite-described.twelfth-revised-1962"
+locus = "Part III (Pontifical High Mass: The Canon)"
+role = "ceremonial-book"
+verification_state = "claim-verified"
+checked_on = 2026-12-03
+
+[[artwork]]
+id = "art-07-liturgical-books"
+view = "comparison"
+asset = "shared/artwork/graphite/rsd-art-07-liturgical-books.png"
+review_state = "approved"
+depicts = ["obj-altar-missal", "obj-graduale-romanum", "obj-rituale-romanum", "obj-canon-missae-pontifical"]
+scale_mode = "not-to-common-scale"
+render_owner = "obj-altar-missal"
+
+[[audience_note]]
+audience = "pontifical"
+text = "Rest the open Canon flat on the altar without central altar cards; when carried to the throne, the book-bearer supports it against his forehead or chest while the bugia stands at the bishop's right."
+claim_ids = ["clm-canon-missae-pontifical-03-liturgical-use"]
+
+[[audience_note]]
+audience = "sacristan"
+text = "Check clasps and silk markers before Pontifical Mass and place the volume on the episcopal credence until needed."
+claim_ids = ["clm-canon-missae-pontifical-04-ceremonial-presence"]
+
+[[audience_note]]
+audience = "general-reader"
+text = "At a Solemn Pontifical Mass this bound volume stands open on the altar in place of the ordinary central altar card, illuminated by the hand-held bugia."
+claim_ids = ["clm-canon-missae-pontifical-03-liturgical-use"]

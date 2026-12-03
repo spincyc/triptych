@@ -1,0 +1,103 @@
+schema_version = 1
+id = "obj-gremial"
+workflow_state = "publication-ready"
+presentation_mode = "illustrated"
+preferred_english_name = "Gremial"
+latin_headword = "Gremiale"
+alternate_english_names = ["Episcopal lap-cloth"]
+alternate_latin_names = ["Gremiale sericum", "Gremiale lineum"]
+sort_name = "06 Gremial"
+categories = ["pontifical-and-prelatial"]
+periods = ["roman-1962-horizon"]
+statuses = ["universal-roman"]
+ceremonies = ["pontifical-mass", "ceremony-surrounding-mass"]
+confusable_with = ["obj-chalice-veil", "obj-humeral-veil"]
+related_objects = ["obj-episcopal-throne", "obj-faldstool", "obj-chasuble"]
+pronunciation_key = "greh-mee-AH-leh"
+
+[presence]
+locations = ["Credence table until needed; spread across the bishop's knees whenever he sits in chasuble"]
+contexts = ["Protects the episcopal vestments during seated chants, ordinations, and anointings"]
+composition_ids = ["plt-13-pontifical-vesture-furnishings"]
+local_variability = "possible"
+
+[handling]
+ordinary_handlers = ["bishop", "deacon", "subdeacon", "acolyte", "sacristan"]
+server_relation = "presents"
+prepares = ["sacristan"]
+presents = ["acolyte"]
+warnings = ["Spread the silk gremial smoothly across the bishop's knees whenever he sits at Mass; keep a separate linen gremial for anointings and the imposition of ashes."]
+
+[audience_relevance]
+altar_server = "exclude"
+sacristan = "useful"
+mc_trainer = "exclude"
+general_reader = "useful"
+pontifical = "required"
+
+[[claims]]
+id = "clm-gremial-01-identity"
+kind = "identity"
+text = "The oblong rectangular silk or linen lap-cloth laid across a seated bishop's knees during Solemn Pontifical Mass and episcopal rites (top right)."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-braun-grem", "src-ce-grem"]
+as_of = 1962-06-23
+
+[[claims]]
+id = "clm-gremial-02-appearance"
+kind = "appearance"
+text = "A lined oblong rectangle of silk matching the vestments, edged with gold braid and fringed at the ends; a plain white linen gremial is used whenever holy oils, ashes, or palms are handled."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-braun-grem"]
+as_of = 1962-06-23
+
+[[claims]]
+id = "clm-gremial-03-liturgical-use"
+kind = "liturgical-use"
+text = "Placed over the bishop's lap by the deacon and subdeacon whenever he sits in chasuble at the throne or faldstool during the Kyrie, Gloria, Epistle, Credo, or ordinations."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-ce-grem", "src-braun-grem"]
+as_of = 1962-06-23
+
+[[claims]]
+id = "clm-gremial-04-ceremonial-presence"
+kind = "ceremonial-presence"
+text = "Distinctive pontifical textile reserved to bishops and privileged prelates; never used by a priest."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-braun-grem"]
+as_of = 1962-06-23
+
+[[sources]]
+id = "src-braun-grem"
+binding = "passage.joseph-braun.handbuch-der-paramentik.herder-1912.pages-265-266-gremiale"
+locus = "Handbuch der Paramentik, pp. 265-266"
+role = "specialist-secondary"
+verification_state = "claim-verified"
+checked_on = 2026-12-03
+
+[[sources]]
+id = "src-ce-grem"
+binding = "passage.catholic-church.caeremoniale-episcoporum.marietti-third-after-typical-1948.book-2.chapter-8.pontifical-vesting"
+locus = "Caeremoniale Episcoporum II, c. 8"
+role = "ceremonial-book"
+verification_state = "claim-verified"
+checked_on = 2026-12-03
+
+[[artwork]]
+id = "art-13-pontifical-vesture-furnishings"
+view = "comparison"
+asset = "shared/artwork/graphite/rsd-art-13-pontifical-vesture-furnishings.png"
+review_state = "approved"
+depicts = ["obj-pontifical-buskins-and-sandals", "obj-pontifical-gloves", "obj-gremial", "obj-bugia", "obj-faldstool", "obj-episcopal-throne"]
+scale_mode = "not-to-common-scale"
+render_owner = "obj-pontifical-buskins-and-sandals"
+
+[[audience_note]]
+audience = "pontifical"
+text = "Keep the silk gremial folded cleanly near the throne so the deacon can spread it promptly each time the bishop sits, and fold it away before he rises."
+claim_ids = ["clm-gremial-03-liturgical-use"]
+
+[[audience_note]]
+audience = "general-reader"
+text = "Whenever the bishop sits at the throne during the Gloria, Epistle, or Credo, ministers lay this silk lap-cloth across his knees to shield his vestments."
+claim_ids = ["clm-gremial-03-liturgical-use"]

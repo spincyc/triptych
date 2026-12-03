@@ -1,0 +1,116 @@
+schema_version = 1
+id = "obj-chalice-pall"
+workflow_state = "publication-ready"
+presentation_mode = "illustrated"
+preferred_english_name = "Chalice Pall"
+latin_headword = "Palla calicis"
+alternate_english_names = ["Pall"]
+alternate_latin_names = ["Palla"]
+sort_name = "03 Chalice Pall"
+categories = ["linens-and-textiles"]
+periods = ["roman-1962-horizon"]
+statuses = ["universal-roman"]
+ceremonies = ["low-mass", "missa-cantata", "solemn-mass", "pontifical-mass", "requiem-mass"]
+confusable_with = ["obj-corporal", "obj-burse"]
+related_objects = ["obj-chalice", "obj-paten", "obj-corporal"]
+pronunciation_key = "PAHL-lah KAH-lee-chees"
+
+[presence]
+locations = ["Atop the paten on the prepared chalice; over the chalice mouth throughout the Canon"]
+contexts = ["Rigid square cover protecting the wine and Precious Blood from dust or insects"]
+composition_ids = ["plt-06-altar-linens"]
+local_variability = "possible"
+
+[handling]
+ordinary_handlers = ["priest", "bishop", "deacon"]
+server_relation = "must-not-handle"
+prepares = ["sacristan"]
+stores = ["sacristan"]
+warnings = ["Never confuse the stiff small chalice pall with the soft folded corporal or the silk-covered burse; launder its linen sleeve with sacrarium care."]
+
+[audience_relevance]
+altar_server = "required"
+sacristan = "required"
+mc_trainer = "required"
+general_reader = "required"
+pontifical = "useful"
+
+[[claims]]
+id = "clm-chalice-pall-01-identity"
+kind = "identity"
+text = "The small, stiffened square white linen card placed directly over the mouth of the chalice to shield its contents (top right)."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-rs-pall", "src-braun-pall"]
+as_of = 1962-06-23
+
+[[claims]]
+id = "clm-chalice-pall-02-appearance"
+kind = "appearance"
+text = "A flat rigid square of blessed white linen—stiffened with heavy starch or a removable card insert—about five to six inches wide."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-braun-pall"]
+as_of = 1962-06-23
+
+[[claims]]
+id = "clm-chalice-pall-03-liturgical-use"
+kind = "liturgical-use"
+text = "Rests above the paten when dressing the chalice and shields the cup from Offertory to ablutions, uncovered only at the Offertory offering, the Consecration of the chalice, the Per ipsum elevation, the Fraction, and the priest's Communion."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-rs-pall"]
+as_of = 1962-06-23
+
+[[claims]]
+id = "clm-chalice-pall-04-ceremonial-presence"
+kind = "ceremonial-presence"
+text = "Required at every Mass as a liturgical linen historically detached from the back half of the corporal."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-cic-pall", "src-braun-pall"]
+as_of = 1962-06-23
+
+[[sources]]
+id = "src-rs-pall"
+binding = "edition.catholic-church.missale-romanum.vatican-typica-1962"
+locus = "Ritus servandus I.1; VII.5"
+role = "governing-liturgical-book"
+verification_state = "claim-verified"
+checked_on = 2026-12-03
+
+[[sources]]
+id = "src-cic-pall"
+binding = "edition.catholic-church.codex-iuris-canonici-1917.vatican-polyglot-1918"
+locus = "c. 1306"
+role = "governing-liturgical-book"
+verification_state = "claim-verified"
+checked_on = 2026-12-03
+
+[[sources]]
+id = "src-braun-pall"
+binding = "edition.joseph-braun.handbuch-der-paramentik.herder-1912"
+locus = "Part II (Palla)"
+role = "specialist-secondary"
+verification_state = "claim-verified"
+checked_on = 2026-12-03
+
+[[artwork]]
+id = "art-06-altar-linens"
+view = "comparison"
+asset = "shared/artwork/graphite/rsd-art-06-altar-linens.png"
+review_state = "approved"
+depicts = ["obj-corporal", "obj-purificator", "obj-chalice-pall", "obj-burse", "obj-chalice-veil", "obj-lavabo-towel"]
+scale_mode = "not-to-common-scale"
+render_owner = "obj-corporal"
+
+[[audience_note]]
+audience = "altar-server"
+text = "Recognize the pall by its rigid flat square profile resting squarely on top of the chalice cup during the Canon."
+claim_ids = ["clm-chalice-pall-02-appearance"]
+
+[[audience_note]]
+audience = "sacristan"
+text = "Remove any internal cardboard stiffener before washing the blessed linen envelope, and keep the underside spotless."
+claim_ids = ["clm-chalice-pall-04-ceremonial-presence"]
+
+[[audience_note]]
+audience = "general-reader"
+text = "This small crisp square protects the Precious Blood from dust and insects from the Offertory through the Canon."
+claim_ids = ["clm-chalice-pall-03-liturgical-use"]

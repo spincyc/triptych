@@ -1,0 +1,119 @@
+schema_version = 1
+id = "obj-altar-candlesticks"
+workflow_state = "publication-ready"
+presentation_mode = "illustrated"
+preferred_english_name = "Altar Candlesticks"
+latin_headword = "Candelabra altaris"
+alternate_english_names = ["Six altar candlesticks", "High-altar lights"]
+alternate_latin_names = ["Candelabra cum cereis"]
+sort_name = "02 Altar Candlesticks"
+categories = ["altar-and-appointments"]
+periods = ["roman-1962-horizon"]
+statuses = ["universal-roman"]
+ceremonies = ["low-mass", "missa-cantata", "solemn-mass", "pontifical-mass", "requiem-mass"]
+confusable_with = ["obj-acolyte-candlesticks-and-torch"]
+related_objects = ["obj-altar-crucifix", "obj-acolyte-candlesticks-and-torch", "obj-bugia"]
+
+[presence]
+locations = ["In matched pairs on either side of the altar crucifix"]
+contexts = ["Two candles for ordinary Low Mass; four or six for Sung and Solemn Mass; seventh added when the diocesan bishop celebrates solemnly"]
+composition_ids = ["plt-04-altar-appointments"]
+local_variability = "possible"
+
+[handling]
+ordinary_handlers = ["sacristan", "acolyte"]
+server_relation = "prepares"
+prepares = ["sacristan", "acolyte"]
+warnings = ["Light from the crucifix outward (Epistle side first, then Gospel side) and extinguish in reverse order; keep open flame clear of linen and conopaeum."]
+
+[audience_relevance]
+altar_server = "required"
+sacristan = "required"
+mc_trainer = "required"
+general_reader = "required"
+pontifical = "required"
+
+[[claims]]
+id = "clm-altar-candlesticks-01-identity"
+kind = "identity"
+text = "Matched standing candlesticks flanking the altar crucifix in symmetrical pairs to hold beeswax altar candles (top center)."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-rg-cand", "src-ce-cand"]
+as_of = 1962-06-23
+
+[[claims]]
+id = "clm-altar-candlesticks-02-appearance"
+kind = "appearance"
+text = "Tall metal or wood bases with knopped stems, drip pans, and prickets or sockets carrying bleached white beeswax candles (unbleached yellow wax for Requiems and Good Friday)."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-fort-cand"]
+as_of = 1962-06-23
+
+[[claims]]
+id = "clm-altar-candlesticks-03-liturgical-use"
+kind = "liturgical-use"
+text = "The number lit corresponds to the class of Mass: two for Low Mass, four or six for Missa Cantata, six for Solemn Mass, and a seventh central candle behind the cross when the diocesan Ordinary celebrates Pontifical Mass."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-rg-cand", "src-ce-cand", "src-fort-cand"]
+as_of = 1962-06-23
+
+[[claims]]
+id = "clm-altar-candlesticks-04-ceremonial-presence"
+kind = "ceremonial-presence"
+text = "Required at every celebration of Mass; candlesticks remain on the altar or gradines except when stripped after Holy Thursday Mass."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-rg-cand"]
+as_of = 1962-06-23
+
+[[sources]]
+id = "src-rg-cand"
+binding = "passage.catholic-church.missale-romanum.vatican-typica-1962.rubricae-generales-altar-preparation"
+locus = "Rubricae generales 527"
+role = "governing-liturgical-book"
+verification_state = "claim-verified"
+checked_on = 2026-12-03
+
+[[sources]]
+id = "src-ce-cand"
+binding = "edition.catholic-church.caeremoniale-episcoporum.marietti-third-after-typical-1948"
+locus = "Caeremoniale Episcoporum I, c. 12, n. 11"
+role = "ceremonial-book"
+verification_state = "claim-verified"
+checked_on = 2026-12-03
+
+[[sources]]
+id = "src-fort-cand"
+binding = "edition.adrian-fortescue.ceremonies-of-the-roman-rite-described.twelfth-revised-1962"
+locus = "Part I, ch. I (Candlesticks and Candles)"
+role = "ceremonial-book"
+verification_state = "claim-verified"
+checked_on = 2026-12-03
+
+[[artwork]]
+id = "art-04-altar-appointments"
+view = "comparison"
+asset = "shared/artwork/graphite/rsd-art-04-altar-appointments.png"
+review_state = "approved"
+depicts = ["obj-altar-crucifix", "obj-altar-candlesticks", "obj-altar-cards", "obj-altar-cloths", "obj-antependium", "obj-missal-stand"]
+scale_mode = "not-to-common-scale"
+render_owner = "obj-altar-crucifix"
+
+[[audience_note]]
+audience = "altar-server"
+text = "Light the Epistle-side candles from the cross outward, then the Gospel side outward; extinguish in exact reverse order."
+claim_ids = ["clm-altar-candlesticks-03-liturgical-use"]
+
+[[audience_note]]
+audience = "sacristan"
+text = "Replace white beeswax candles with unbleached wax for Requiems and Good Friday, and set the seventh candlestick only for the diocesan bishop's Solemn Pontifical Mass."
+claim_ids = ["clm-altar-candlesticks-02-appearance", "clm-altar-candlesticks-03-liturgical-use"]
+
+[[audience_note]]
+audience = "pontifical"
+text = "The seventh candlestick stands immediately behind the altar crucifix solely when the Ordinary celebrates Solemn Pontifical Mass within his own diocese."
+claim_ids = ["clm-altar-candlesticks-03-liturgical-use"]
+
+[[audience_note]]
+audience = "general-reader"
+text = "Count the lighted candles to read the solemnity of the Mass: two for ordinary Low Mass, four or six for Sung and Solemn Mass, and a seventh when the diocesan bishop sings Pontifical Mass."
+claim_ids = ["clm-altar-candlesticks-03-liturgical-use"]

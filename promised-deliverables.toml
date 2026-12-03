@@ -1,6 +1,55 @@
 schema_version = 1
 
 [[deliverables]]
+id = "gemini-wave-4-showcase-and-cleopas-2026-12-03"
+owner = "PROJECT-WORK.md"
+promise = "Independently author, blind-reader cold-review, remediate, sign off, verify under pinned wasmtex native print, and integrate on feature/triptych/docs all six Gemini Wave 4 showcase lanes (14 publications) plus the original Gemini Scripture study Cleopas, Emmaus, and the Two Josephs (15 new publications total, taking Gemini from 41 to 56 publications), refreshing catalogs, release records, Gemini source inventories, browser products, release bindings, and corpus indexes with all local deployment gates passing."
+state = "complete"
+
+  [[deliverables.requirements]]
+  id = "gemini-w4-cold-reviewed-publications"
+  criterion = "All 15 new Gemini Wave 4 publications across 10 lanes (The Virtues, Postconciliar Christmas Time, Our Lady of Guadalupe, Two Missals One Sacrifice, 6 editions of the 1962 Roman Sanctuary Pictorial Dictionary, Catholic Exorcism CE-01, Bread from Heaven, Cleopas Emmaus and the Two Josephs, Saint John Chrysostom, and Saint John of Damascus) pass independent blind-reader cold review, remediation sign-off, schema, preflight, and web-edition checks with tracked research/cold-review.md records."
+  status = "pass"
+  check = "path_exists"
+  evidence = [
+    "src/gemini/theology/virtues/research/cold-review.md",
+    "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/christmas/research/cold-review.md",
+    "src/gemini/theology/mariology/guadalupe/research/cold-review.md",
+    "src/gemini/liturgy/roman-rite/comparative/two-missals-one-sacrifice/research/cold-review.md",
+    "src/gemini/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/research/cold-review.md",
+    "src/gemini/history/catholic-exorcism/01-history-and-current-practice/research/cold-review.md",
+    "src/gemini/articles/scripture/john-6-bread-from-heaven/research/cold-review.md",
+    "src/gemini/articles/scripture/cleopas-emmaus-and-the-two-josephs/research/cold-review.md",
+    "src/gemini/biographies/saint-john-chrysostom/research/cold-review.md",
+    "src/gemini/biographies/saint-john-of-damascus/research/cold-review.md",
+  ]
+
+  [[deliverables.requirements]]
+  id = "gemini-w4-catalogs-and-release-records"
+  criterion = "All 15 new Gemini publications are registered in release/publications/gemini/, linked across all seven library shelves and guidance/biography-production-plan.md, and recorded in Gemini source inventories (56 publications)."
+  status = "pass"
+  check = "path_exists"
+  evidence = [
+    "library/faith.md",
+    "library/novus-ordo-liturgy.md",
+    "library/mariology.md",
+    "library/traditional-latin-mass.md",
+    "library/catholic-exorcism.md",
+    "library/scripture.md",
+    "library/biographies.md",
+    "guidance/biography-production-plan.md",
+    "src/sources/inventories/gemini-publications-v1.toml",
+    "src/sources/inventories/gemini-classification-review-v1.toml",
+    "release/publications/gemini/articles/scripture/cleopas-emmaus-and-the-two-josephs.json",
+  ]
+
+  [[deliverables.requirements]]
+  id = "gemini-w4-native-print-and-deploy-gates"
+  criterion = "All 15 new editions compile cleanly under pinned wasmtex native-print-compile (349 pages, 0 failures), and local deployment gates (check-corpus-index, check-release-bindings, check-deployment-sources, public-site, public-alpha verify --deployment-target github-pages, check-promised-deliverables) pass on feature/triptych/docs."
+  status = "pass"
+  evidence = ["PROJECT-WORK.md", "release/public-alpha.json"]
+
+[[deliverables]]
 id = "gpt-pc-s03-b-2026-12-13"
 owner = "PROJECT-WORK.md"
 promise = "Produce the GPT U.S. Third Sunday of Advent Year B study, concise guide and homily for 13 December 2026 through proper-study and publish the accepted work to main."

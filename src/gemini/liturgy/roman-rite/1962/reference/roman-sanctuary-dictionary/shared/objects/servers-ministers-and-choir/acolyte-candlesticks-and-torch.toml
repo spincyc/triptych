@@ -1,0 +1,114 @@
+schema_version = 1
+id = "obj-acolyte-candlesticks-and-torch"
+workflow_state = "publication-ready"
+presentation_mode = "illustrated"
+preferred_english_name = "Acolyte Candlesticks and Elevation Torch"
+latin_headword = "Candelabra acolythorum et intorticia"
+alternate_english_names = ["Acolyte candles", "Sanctus torches"]
+alternate_latin_names = ["Candelabra portatilia", "Intorticia"]
+sort_name = "04 Acolyte Candlesticks and Elevation Torch"
+categories = ["servers-ministers-and-choir"]
+periods = ["roman-1962-horizon"]
+statuses = ["universal-roman"]
+ceremonies = ["missa-cantata", "solemn-mass", "pontifical-mass", "requiem-mass", "procession", "benediction"]
+confusable_with = ["obj-altar-candlesticks"]
+related_objects = ["obj-altar-candlesticks", "obj-processional-cross"]
+
+[presence]
+locations = ["Carried in procession and at the Gospel (acolyte candlesticks); brought out from Sanctus through Communion (elevation torches)"]
+contexts = ["Portable lights honoring the processional cross, Gospel proclamation, and Real Presence at the Elevation"]
+composition_ids = ["plt-14-servers-and-processions"]
+local_variability = "possible"
+
+[handling]
+ordinary_handlers = ["acolyte", "torchbearer"]
+server_relation = "carries"
+prepares = ["sacristan", "acolyte", "torchbearer"]
+warnings = ["Carry portable lights completely upright to prevent hot molten wax dripping onto hands, vestments, or sanctuary carpets; never lean a lit torch forward while kneeling."]
+
+[audience_relevance]
+altar_server = "required"
+sacristan = "required"
+mc_trainer = "required"
+general_reader = "required"
+pontifical = "required"
+
+[[claims]]
+id = "clm-acolyte-candlesticks-and-torch-01-identity"
+kind = "identity"
+text = "The matched pair of portable candlesticks carried by acolytes in procession and at the Gospel, contrasted beside the taller shafted elevation torches carried to honor the Consecration and Real Presence (center)."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-rs-ac", "src-fort-ac"]
+as_of = 1962-06-23
+
+[[claims]]
+id = "clm-acolyte-candlesticks-and-torch-02-appearance"
+kind = "appearance"
+text = "Acolyte candlesticks are medium-height sturdy metal candlesticks resting on the credence during Mass; elevation torches are taller slender poles topped by broad wax-catching collars holding thick white tapers (unbleached for Requiems)."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-fort-ac"]
+as_of = 1962-06-23
+
+[[claims]]
+id = "clm-acolyte-candlesticks-and-torch-03-liturgical-use"
+kind = "liturgical-use"
+text = "Acolyte candlesticks flank the processional cross and stand on either side of the Gospel book during the sung Gospel; two to six torchbearers enter at the Sanctus, kneel through the Elevation, and retire after the Elevation at an ordinary Solemn Mass without distribution of Communion to the faithful—remaining through Communion when Communion is distributed, at Requiems, and on penitential fast-day ferials."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-rs-ac", "src-rs-torch", "src-fort-ac"]
+as_of = 1962-06-23
+
+[[claims]]
+id = "clm-acolyte-candlesticks-and-torch-04-ceremonial-presence"
+kind = "ceremonial-presence"
+text = "Standard in Missa Cantata, Solemn Mass, and Pontifical Mass; a single elevation candle (sanctus candle) may be lit at Low Mass on the Epistle side."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-rs-ac"]
+as_of = 1962-06-23
+
+[[sources]]
+id = "src-rs-ac"
+binding = "passage.catholic-church.missale-romanum.vatican-typica-1962.ritus-servandus-acolyte-candlesticks"
+locus = "Ritus servandus II.5, VI.5"
+role = "governing-liturgical-book"
+verification_state = "claim-verified"
+checked_on = 2026-12-03
+
+[[sources]]
+id = "src-rs-torch"
+binding = "passage.catholic-church.missale-romanum.vatican-typica-1962.ritus-servandus-canon"
+locus = "Ritus servandus VIII.6"
+role = "governing-liturgical-book"
+verification_state = "claim-verified"
+checked_on = 2026-12-03
+
+[[sources]]
+id = "src-fort-ac"
+binding = "edition.adrian-fortescue.ceremonies-of-the-roman-rite-described.twelfth-revised-1962"
+locus = "Part I, ch. II (Acolytes' Candlesticks and Torches)"
+role = "ceremonial-book"
+verification_state = "claim-verified"
+checked_on = 2026-12-03
+
+[[artwork]]
+id = "art-14-servers-and-processions"
+view = "comparison"
+asset = "shared/artwork/graphite/rsd-art-14-servers-and-processions.png"
+review_state = "approved"
+depicts = ["obj-processional-cross", "obj-acolyte-candlesticks-and-torch", "obj-processional-canopy-and-ombrellino"]
+scale_mode = "not-to-common-scale"
+render_owner = "obj-processional-cross"
+
+[[audience_note]]
+audience = "altar-server"
+text = "Hold acolyte candlesticks at uniform waist height with your outer hand at the base and inner hand at the knop; torchbearers kneel evenly spaced across the sanctuary floor with shafts strictly vertical."
+claim_ids = ["clm-acolyte-candlesticks-and-torch-03-liturgical-use"]
+
+[[audience_note]]
+audience = "sacristan"
+text = "Keep sturdy wax drip shields fitted on every torch and trim wicks cleanly before Mass so flames burn steady without smoking."
+claim_ids = ["clm-acolyte-candlesticks-and-torch-02-appearance"]
+
+[[audience_note]]
+audience = "general-reader"
+text = "Watch the two acolyte lights flank the sung Gospel, and the taller elevation torches enter at the Sanctus to honor Christ's coming upon the altar."
+claim_ids = ["clm-acolyte-candlesticks-and-torch-03-liturgical-use"]

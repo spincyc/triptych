@@ -1,11 +1,11 @@
 inventory_schema = 1
 record_type = "publication-source-inventory"
 provider = "gemini"
-audited_on = "2026-12-02"
+audited_on = "2026-12-03"
 discovery_rule = "src/gemini/**/main.tex"
-publication_count = 41
-source_surface_file_count = 1368
-snapshot = "sha256:d1bcdb3656de7ae5751a5929ed2beb990dcd298abf783ac299784fade4ed9c41"
+publication_count = 56
+source_surface_file_count = 1670
+snapshot = "sha256:d09871fad959647281c2f48a5b789c5a536c957cb34b6c0b488527c6360743d9"
 
 [[owners]]
 id = "owner.articles.faith.four-last-things"
@@ -28,6 +28,11 @@ kind = "shared-render-owner"
 roots = ["src/gemini/history/biblical-translations"]
 
 [[owners]]
+id = "owner.liturgy.roman-rite.1962.roman-sanctuary-dictionary"
+kind = "shared-render-owner"
+roots = ["src/gemini/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary"]
+
+[[owners]]
 id = "owner.liturgy.roman-rite.postconciliar.2008-latin-2011-us-english.roman-sanctuary-dictionary"
 kind = "shared-render-owner"
 roots = ["src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/roman-sanctuary-dictionary"]
@@ -36,6 +41,11 @@ roots = ["src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2011-us-english
 id = "owner.liturgy.roman-rite.postconciliar.roman-missal-third-edition-en-us-2011-propers"
 kind = "edition-proper-owner"
 roots = ["src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/registry", "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/shared", "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/shared"]
+
+[[owners]]
+id = "owner.theology.mariology.magnificat-icon"
+kind = "standalone-art-dossier-owner"
+roots = ["src/gemini/theology/mariology/magnificat-icon"]
 
 [[owners]]
 id = "owner.typesetting.common"
@@ -198,6 +208,28 @@ id = "articles/scripture/abraham-and-the-daylight-stars"
 relationship = "local"
 
 [[documents]]
+id = "articles/scripture/cleopas-emmaus-and-the-two-josephs"
+main = "src/gemini/articles/scripture/cleopas-emmaus-and-the-two-josephs/main.tex"
+publication_kind = "canonical"
+source_mode = "local"
+inventory_state = "sources-categorized"
+source_categories = ["historical-primary", "liturgical", "magisterial", "patristic", "scholastic", "scripture"]
+[[documents.record_owners]]
+id = "articles/scripture/cleopas-emmaus-and-the-two-josephs"
+relationship = "local"
+
+[[documents]]
+id = "articles/scripture/john-6-bread-from-heaven"
+main = "src/gemini/articles/scripture/john-6-bread-from-heaven/main.tex"
+publication_kind = "canonical"
+source_mode = "local"
+inventory_state = "sources-categorized"
+source_categories = ["historical-primary", "liturgical", "magisterial", "patristic", "scholastic", "scripture"]
+[[documents.record_owners]]
+id = "articles/scripture/john-6-bread-from-heaven"
+relationship = "local"
+
+[[documents]]
 id = "articles/scripture/the-linen-cloths-at-the-empty-tomb"
 main = "src/gemini/articles/scripture/the-linen-cloths-at-the-empty-tomb/main.tex"
 publication_kind = "canonical"
@@ -231,6 +263,34 @@ inventory_state = "sources-categorized"
 source_categories = ["historical-primary", "liturgical", "patristic", "secondary"]
 [[documents.record_owners]]
 id = "biographies/saint-gregory-the-great"
+relationship = "local"
+[[documents.record_owners]]
+id = "owner.biographies.shared"
+relationship = "render-import"
+
+[[documents]]
+id = "biographies/saint-john-chrysostom"
+main = "src/gemini/biographies/saint-john-chrysostom/main.tex"
+publication_kind = "canonical"
+source_mode = "local"
+inventory_state = "sources-categorized"
+source_categories = ["historical-primary", "liturgical", "magisterial", "patristic", "secondary"]
+[[documents.record_owners]]
+id = "biographies/saint-john-chrysostom"
+relationship = "local"
+[[documents.record_owners]]
+id = "owner.biographies.shared"
+relationship = "render-import"
+
+[[documents]]
+id = "biographies/saint-john-of-damascus"
+main = "src/gemini/biographies/saint-john-of-damascus/main.tex"
+publication_kind = "canonical"
+source_mode = "local"
+inventory_state = "sources-categorized"
+source_categories = ["historical-primary", "liturgical", "magisterial", "patristic", "scholastic", "scripture", "secondary"]
+[[documents.record_owners]]
+id = "biographies/saint-john-of-damascus"
 relationship = "local"
 [[documents.record_owners]]
 id = "owner.biographies.shared"
@@ -296,6 +356,17 @@ id = "owner.history.biblical-translations"
 relationship = "render-import"
 
 [[documents]]
+id = "history/catholic-exorcism/01-history-and-current-practice"
+main = "src/gemini/history/catholic-exorcism/01-history-and-current-practice/main.tex"
+publication_kind = "canonical"
+source_mode = "local"
+inventory_state = "sources-categorized"
+source_categories = ["canon-law", "historical-primary", "institutional-current", "liturgical", "magisterial", "patristic", "scholastic", "scripture", "secondary"]
+[[documents.record_owners]]
+id = "history/catholic-exorcism/01-history-and-current-practice"
+relationship = "local"
+
+[[documents]]
 id = "liturgy/roman-rite/1962/propers/temporal/01-first-sunday-of-advent"
 main = "src/gemini/liturgy/roman-rite/1962/propers/temporal/01-first-sunday-of-advent/main.tex"
 publication_kind = "canonical"
@@ -351,6 +422,90 @@ id = "liturgy/roman-rite/1962/reference/assembling-the-mass"
 relationship = "local"
 
 [[documents]]
+id = "liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/altar-server"
+main = "src/gemini/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/altar-server/main.tex"
+publication_kind = "canonical"
+source_mode = "local"
+inventory_state = "sources-categorized"
+source_categories = ["canon-law", "historical-primary", "liturgical", "magisterial", "secondary"]
+[[documents.record_owners]]
+id = "liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/altar-server"
+relationship = "local"
+[[documents.record_owners]]
+id = "owner.liturgy.roman-rite.1962.roman-sanctuary-dictionary"
+relationship = "source-owner"
+
+[[documents]]
+id = "liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/comprehensive"
+main = "src/gemini/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/comprehensive/main.tex"
+publication_kind = "canonical"
+source_mode = "local"
+inventory_state = "sources-categorized"
+source_categories = ["canon-law", "historical-primary", "liturgical", "magisterial", "secondary"]
+[[documents.record_owners]]
+id = "liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/comprehensive"
+relationship = "local"
+[[documents.record_owners]]
+id = "owner.liturgy.roman-rite.1962.roman-sanctuary-dictionary"
+relationship = "source-owner"
+
+[[documents]]
+id = "liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/general-reader"
+main = "src/gemini/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/general-reader/main.tex"
+publication_kind = "canonical"
+source_mode = "local"
+inventory_state = "sources-categorized"
+source_categories = ["canon-law", "historical-primary", "liturgical", "magisterial", "secondary"]
+[[documents.record_owners]]
+id = "liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/general-reader"
+relationship = "local"
+[[documents.record_owners]]
+id = "owner.liturgy.roman-rite.1962.roman-sanctuary-dictionary"
+relationship = "source-owner"
+
+[[documents]]
+id = "liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/mc-trainer"
+main = "src/gemini/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/mc-trainer/main.tex"
+publication_kind = "canonical"
+source_mode = "local"
+inventory_state = "sources-categorized"
+source_categories = ["canon-law", "historical-primary", "liturgical", "magisterial", "secondary"]
+[[documents.record_owners]]
+id = "liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/mc-trainer"
+relationship = "local"
+[[documents.record_owners]]
+id = "owner.liturgy.roman-rite.1962.roman-sanctuary-dictionary"
+relationship = "source-owner"
+
+[[documents]]
+id = "liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/pontifical-ceremonies"
+main = "src/gemini/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/pontifical-ceremonies/main.tex"
+publication_kind = "canonical"
+source_mode = "local"
+inventory_state = "sources-categorized"
+source_categories = ["canon-law", "historical-primary", "liturgical", "magisterial", "secondary"]
+[[documents.record_owners]]
+id = "liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/pontifical-ceremonies"
+relationship = "local"
+[[documents.record_owners]]
+id = "owner.liturgy.roman-rite.1962.roman-sanctuary-dictionary"
+relationship = "source-owner"
+
+[[documents]]
+id = "liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/sacristan"
+main = "src/gemini/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/sacristan/main.tex"
+publication_kind = "canonical"
+source_mode = "local"
+inventory_state = "sources-categorized"
+source_categories = ["canon-law", "historical-primary", "liturgical", "magisterial", "secondary"]
+[[documents.record_owners]]
+id = "liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/sacristan"
+relationship = "local"
+[[documents.record_owners]]
+id = "owner.liturgy.roman-rite.1962.roman-sanctuary-dictionary"
+relationship = "source-owner"
+
+[[documents]]
 id = "liturgy/roman-rite/1962/seasons/advent"
 main = "src/gemini/liturgy/roman-rite/1962/seasons/advent/main.tex"
 publication_kind = "canonical"
@@ -370,6 +525,17 @@ inventory_state = "sources-categorized"
 source_categories = ["canon-law", "finding-aid", "historical-primary", "institutional-current", "liturgical", "magisterial", "patristic", "prayer-devotional", "repository-internal", "scholastic", "scripture", "secondary"]
 [[documents.record_owners]]
 id = "liturgy/roman-rite/1962/seasons/christmas"
+relationship = "local"
+
+[[documents]]
+id = "liturgy/roman-rite/comparative/two-missals-one-sacrifice"
+main = "src/gemini/liturgy/roman-rite/comparative/two-missals-one-sacrifice/main.tex"
+publication_kind = "canonical"
+source_mode = "local"
+inventory_state = "sources-categorized"
+source_categories = ["canon-law", "historical-primary", "institutional-current", "liturgical", "magisterial", "patristic", "scholastic", "scripture", "secondary"]
+[[documents.record_owners]]
+id = "liturgy/roman-rite/comparative/two-missals-one-sacrifice"
 relationship = "local"
 
 [[documents]]
@@ -468,6 +634,17 @@ id = "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/sea
 relationship = "local"
 
 [[documents]]
+id = "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/christmas"
+main = "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/christmas/main.tex"
+publication_kind = "canonical"
+source_mode = "local"
+inventory_state = "sources-categorized"
+source_categories = ["canon-law", "historical-primary", "institutional-current", "liturgical", "magisterial", "patristic", "prayer-devotional", "scholastic", "scripture", "secondary"]
+[[documents.record_owners]]
+id = "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/christmas"
+relationship = "local"
+
+[[documents]]
 id = "theology/angelology"
 main = "src/gemini/theology/angelology/main.tex"
 publication_kind = "canonical"
@@ -498,6 +675,17 @@ inventory_state = "sources-categorized"
 source_categories = ["finding-aid", "historical-primary", "institutional-current", "magisterial", "patristic", "prayer-devotional", "scholastic", "scripture", "secondary"]
 [[documents.record_owners]]
 id = "theology/mariology/ark-of-the-covenant"
+relationship = "local"
+
+[[documents]]
+id = "theology/mariology/guadalupe"
+main = "src/gemini/theology/mariology/guadalupe/main.tex"
+publication_kind = "canonical"
+source_mode = "local"
+inventory_state = "sources-categorized"
+source_categories = ["canon-law", "historical-primary", "institutional-current", "liturgical", "magisterial", "prayer-devotional", "scripture", "secondary"]
+[[documents.record_owners]]
+id = "theology/mariology/guadalupe"
 relationship = "local"
 
 [[documents]]
@@ -543,6 +731,17 @@ source_categories = ["canon-law", "institutional-current", "magisterial", "patri
 [[documents.record_owners]]
 id = "theology/sacraments"
 relationship = "derived-source-owner"
+
+[[documents]]
+id = "theology/virtues"
+main = "src/gemini/theology/virtues/main.tex"
+publication_kind = "canonical"
+source_mode = "local"
+inventory_state = "sources-categorized"
+source_categories = ["classical", "magisterial", "patristic", "scholastic", "scripture"]
+[[documents.record_owners]]
+id = "theology/virtues"
+relationship = "local"
 
 [[files]]
 path = "src/gemini/articles/canon-law/natural-positive-divine-human-law/main.tex"
@@ -1991,6 +2190,222 @@ kind = "rendered-content"
 owners = ["articles/scripture/abraham-and-the-daylight-stars"]
 
 [[files]]
+path = "src/gemini/articles/scripture/cleopas-emmaus-and-the-two-josephs/format.tex"
+sha256 = "8212deb631086c3cf64a283365abb41970c8e447f039e15c50b7ab8ff9186d9a"
+kind = "rendered-content"
+owners = ["articles/scripture/cleopas-emmaus-and-the-two-josephs"]
+
+[[files]]
+path = "src/gemini/articles/scripture/cleopas-emmaus-and-the-two-josephs/main.tex"
+sha256 = "097da85c5ac75b4542d0a584e843e0a399d1d5558a77c00286e58a57fc99ef81"
+kind = "publication-main"
+owners = ["articles/scripture/cleopas-emmaus-and-the-two-josephs"]
+
+[[files]]
+path = "src/gemini/articles/scripture/cleopas-emmaus-and-the-two-josephs/publication.toml"
+sha256 = "b0610fae2bd6d697881b1dfbee4e17e22eb20f71e4a072d647bb0035ec48a467"
+kind = "publication-contract"
+owners = ["articles/scripture/cleopas-emmaus-and-the-two-josephs"]
+
+[[files]]
+path = "src/gemini/articles/scripture/cleopas-emmaus-and-the-two-josephs/research/artwork-audit.md"
+sha256 = "43f5d0f655fe654b619f2d31a7c4c685cbff5080ccfe4935131efaa27439e363"
+kind = "research-record"
+owners = ["articles/scripture/cleopas-emmaus-and-the-two-josephs"]
+
+[[files]]
+path = "src/gemini/articles/scripture/cleopas-emmaus-and-the-two-josephs/research/cold-review.md"
+sha256 = "f2c0c6b45cbb6094f7b7dc1184a8f43ce8dc5567b6ee59441cb90a91c470ea2f"
+kind = "research-record"
+owners = ["articles/scripture/cleopas-emmaus-and-the-two-josephs"]
+
+[[files]]
+path = "src/gemini/articles/scripture/cleopas-emmaus-and-the-two-josephs/research/scope.md"
+sha256 = "33bc1ae2004fa00bde83812f98df93c2c55933c935c7f5f918af5f49b2303bbe"
+kind = "research-scope"
+owners = ["articles/scripture/cleopas-emmaus-and-the-two-josephs"]
+
+[[files]]
+path = "src/gemini/articles/scripture/cleopas-emmaus-and-the-two-josephs/research/source-audit.md"
+sha256 = "4bd6b4b78426ff01dd55a7ff07fe2770fbf49738b9cb067f5510d7737be2829a"
+kind = "legacy-source-audit"
+owners = ["articles/scripture/cleopas-emmaus-and-the-two-josephs"]
+
+[[files]]
+path = "src/gemini/articles/scripture/cleopas-emmaus-and-the-two-josephs/research/source-bindings.toml"
+sha256 = "7dd1e82f4c52e0c297e7b3c334b20c3329f4e5a52369b3e005d67bc709481de6"
+kind = "source-binding"
+owners = ["articles/scripture/cleopas-emmaus-and-the-two-josephs"]
+
+[[files]]
+path = "src/gemini/articles/scripture/cleopas-emmaus-and-the-two-josephs/sections/01-strangers-on-the-emmaus-road.tex"
+sha256 = "67549a34cd927be4b5ae1e873421ddea183d6415fb896d62560ad88c097bc449"
+kind = "rendered-content"
+owners = ["articles/scripture/cleopas-emmaus-and-the-two-josephs"]
+
+[[files]]
+path = "src/gemini/articles/scripture/cleopas-emmaus-and-the-two-josephs/sections/02-moses-the-prophets-and-the-breaking-of-bread.tex"
+sha256 = "6b41376d83831b71ab35988edb967a56e119ea7c418bd94e587e15fd0009d292"
+kind = "rendered-content"
+owners = ["articles/scripture/cleopas-emmaus-and-the-two-josephs"]
+
+[[files]]
+path = "src/gemini/articles/scripture/cleopas-emmaus-and-the-two-josephs/sections/03-clopas-hegesippus-and-saint-josephs-brother.tex"
+sha256 = "5f4006298f937fe0f9b6b520a26e0c46c1015fe4c9620c4cd2b8a32e7ddb9637"
+kind = "rendered-content"
+owners = ["articles/scripture/cleopas-emmaus-and-the-two-josephs"]
+
+[[files]]
+path = "src/gemini/articles/scripture/cleopas-emmaus-and-the-two-josephs/sections/04-joseph-of-egypt-type-of-christ.tex"
+sha256 = "f59b3379402cfa81d4ff3d3cdf4466f462fa242a7899f13d4e25326e526064b4"
+kind = "rendered-content"
+owners = ["articles/scripture/cleopas-emmaus-and-the-two-josephs"]
+
+[[files]]
+path = "src/gemini/articles/scripture/cleopas-emmaus-and-the-two-josephs/sections/05-two-josephs-guardians-of-the-bread.tex"
+sha256 = "5927ab2d566488bea94ace14094451dda285f06f9f8b06bb225831d15daa6538"
+kind = "rendered-content"
+owners = ["articles/scripture/cleopas-emmaus-and-the-two-josephs"]
+
+[[files]]
+path = "src/gemini/articles/scripture/cleopas-emmaus-and-the-two-josephs/sections/06-the-hidden-recognition-genesis-and-emmaus.tex"
+sha256 = "b37711212f5a8c0359a35b66c71d08629a36a32d7810aa490809de0ff71a9a43"
+kind = "rendered-content"
+owners = ["articles/scripture/cleopas-emmaus-and-the-two-josephs"]
+
+[[files]]
+path = "src/gemini/articles/scripture/cleopas-emmaus-and-the-two-josephs/sections/07-holding-history-and-wonder-together.tex"
+sha256 = "8a9b8f65f0f85cd42ed23df1acca89fe6d3cc309caaba54d36871d8935c0b124"
+kind = "rendered-content"
+owners = ["articles/scripture/cleopas-emmaus-and-the-two-josephs"]
+
+[[files]]
+path = "src/gemini/articles/scripture/cleopas-emmaus-and-the-two-josephs/sections/80-lexicon-and-witness-register.tex"
+sha256 = "d6f5dbca4020d09ae277ab0615c93637b7d098c4a12a7c6c0e5841cc94f61d38"
+kind = "rendered-content"
+owners = ["articles/scripture/cleopas-emmaus-and-the-two-josephs"]
+
+[[files]]
+path = "src/gemini/articles/scripture/cleopas-emmaus-and-the-two-josephs/sections/90-scope.tex"
+sha256 = "b82740d93c0fa8d61295dae3f1da0ee77a7dc7b15bfd62015e4c9e856ceb75d2"
+kind = "rendered-content"
+owners = ["articles/scripture/cleopas-emmaus-and-the-two-josephs"]
+
+[[files]]
+path = "src/gemini/articles/scripture/cleopas-emmaus-and-the-two-josephs/sections/95-references.tex"
+sha256 = "aa9036a89b8d22183770c5a9c20c9c8d5ba3122a89c85105b3a5c0480903c1af"
+kind = "rendered-content"
+owners = ["articles/scripture/cleopas-emmaus-and-the-two-josephs"]
+
+[[files]]
+path = "src/gemini/articles/scripture/cleopas-emmaus-and-the-two-josephs/web-edition.toml"
+sha256 = "f58dd7875d3edc5b6b069453661310a7291102d680639b6eea473a1ce953a06c"
+kind = "rendered-content"
+owners = ["articles/scripture/cleopas-emmaus-and-the-two-josephs"]
+
+[[files]]
+path = "src/gemini/articles/scripture/john-6-bread-from-heaven/main.tex"
+sha256 = "593f3b3b55c6b415b4b455f3bb51302346d2628f822f473de8e4031b658e1fbd"
+kind = "publication-main"
+owners = ["articles/scripture/john-6-bread-from-heaven"]
+
+[[files]]
+path = "src/gemini/articles/scripture/john-6-bread-from-heaven/publication.toml"
+sha256 = "dcf5719a5828e4a9bbeedf33eab7d8a2d44eb3bb6778cfa512961b694de584f5"
+kind = "publication-contract"
+owners = ["articles/scripture/john-6-bread-from-heaven"]
+
+[[files]]
+path = "src/gemini/articles/scripture/john-6-bread-from-heaven/research/cold-review.md"
+sha256 = "45002c710c8d255afe4a7c0ab5189813fef634fea750a08b93fc08657027d2f0"
+kind = "research-record"
+owners = ["articles/scripture/john-6-bread-from-heaven"]
+
+[[files]]
+path = "src/gemini/articles/scripture/john-6-bread-from-heaven/research/scope.md"
+sha256 = "59373c9c23dbdb295c509095fbd0b4dc12c2b101279a9979d26f73d267be9dd0"
+kind = "research-scope"
+owners = ["articles/scripture/john-6-bread-from-heaven"]
+
+[[files]]
+path = "src/gemini/articles/scripture/john-6-bread-from-heaven/research/source-audit.md"
+sha256 = "fd722c1ed1e1a0517d439f05a4bfd1dfb666f9e9591a15aa9767a09e0262eed6"
+kind = "legacy-source-audit"
+owners = ["articles/scripture/john-6-bread-from-heaven"]
+
+[[files]]
+path = "src/gemini/articles/scripture/john-6-bread-from-heaven/research/source-bindings.toml"
+sha256 = "9e9b10136470c19e03bef0c6d87755ded216dac246fbea5841c22aa3ad4b413a"
+kind = "source-binding"
+owners = ["articles/scripture/john-6-bread-from-heaven"]
+
+[[files]]
+path = "src/gemini/articles/scripture/john-6-bread-from-heaven/sections/01-from-capharnaum-to-bethlehem.tex"
+sha256 = "ebf7692d69c2b77a33f7213079dee550c3153ff01af6233c6046969eff1e5cbb"
+kind = "rendered-content"
+owners = ["articles/scripture/john-6-bread-from-heaven"]
+
+[[files]]
+path = "src/gemini/articles/scripture/john-6-bread-from-heaven/sections/02-manna-wisdom-and-flesh.tex"
+sha256 = "0cd93577ec0e8ff6c25f6fc118defb554954eadadfd2ce034f11cf805967afb4"
+kind = "rendered-content"
+owners = ["articles/scripture/john-6-bread-from-heaven"]
+
+[[files]]
+path = "src/gemini/articles/scripture/john-6-bread-from-heaven/sections/03-bethlehem-manger-and-swaddling.tex"
+sha256 = "ce9f0b4d62b3a889d2ed01966e0a8abf66fc664d1cb118d1d72f0421c3e5e306"
+kind = "rendered-content"
+owners = ["articles/scripture/john-6-bread-from-heaven"]
+
+[[files]]
+path = "src/gemini/articles/scripture/john-6-bread-from-heaven/sections/04-early-patristic-witness.tex"
+sha256 = "94ef3428c59e85a9ddc1e37ffb694dfbecf7ed00b2e978f45110dd2f9d1e652e"
+kind = "rendered-content"
+owners = ["articles/scripture/john-6-bread-from-heaven"]
+
+[[files]]
+path = "src/gemini/articles/scripture/john-6-bread-from-heaven/sections/05-how-bethlehem-met-john-6.tex"
+sha256 = "42a476f2950a6e968fe8243b11a0a7075a16cbbdf2b00c7610d4274283c02a3a"
+kind = "rendered-content"
+owners = ["articles/scripture/john-6-bread-from-heaven"]
+
+[[files]]
+path = "src/gemini/articles/scripture/john-6-bread-from-heaven/sections/06-faith-figure-and-real-flesh.tex"
+sha256 = "e52ef33f1b53cfbdfa274994e3f58be346a25d487c3c380038e843a2a09c9911"
+kind = "rendered-content"
+owners = ["articles/scripture/john-6-bread-from-heaven"]
+
+[[files]]
+path = "src/gemini/articles/scripture/john-6-bread-from-heaven/sections/07-liturgical-harvest.tex"
+sha256 = "8290345e4b0307aefbb62c691c44b25b76a7a4405d17fb26c69ddb6ab5737aa6"
+kind = "rendered-content"
+owners = ["articles/scripture/john-6-bread-from-heaven"]
+
+[[files]]
+path = "src/gemini/articles/scripture/john-6-bread-from-heaven/sections/80-lexicon-and-witness-register.tex"
+sha256 = "0834c16b3a15d65a2864aec19d2d3bd515436dcf919e693a21561f60be11ad5d"
+kind = "rendered-content"
+owners = ["articles/scripture/john-6-bread-from-heaven"]
+
+[[files]]
+path = "src/gemini/articles/scripture/john-6-bread-from-heaven/sections/90-scope.tex"
+sha256 = "9590a9bc39f681ea2c6c7edb5c712d3d250f775b2aecbcb45a30bf4fa6bbfbca"
+kind = "rendered-content"
+owners = ["articles/scripture/john-6-bread-from-heaven"]
+
+[[files]]
+path = "src/gemini/articles/scripture/john-6-bread-from-heaven/sections/95-references.tex"
+sha256 = "82ceda078b0f83bdbb9666e3d7868dd617b161b4d4d6f92dae1e38a1555d2d1c"
+kind = "rendered-content"
+owners = ["articles/scripture/john-6-bread-from-heaven"]
+
+[[files]]
+path = "src/gemini/articles/scripture/john-6-bread-from-heaven/web-edition.toml"
+sha256 = "6e62b4a59023d70061f7b29f463fcaa2db8d44050bc5798dd27036e7266ae7c1"
+kind = "rendered-content"
+owners = ["articles/scripture/john-6-bread-from-heaven"]
+
+[[files]]
 path = "src/gemini/articles/scripture/the-linen-cloths-at-the-empty-tomb/main.tex"
 sha256 = "63206c55ebd182d373fd1f9661b3366ba543f1c338e3091d0650837619bd1bc2"
 kind = "publication-main"
@@ -2361,6 +2776,276 @@ path = "src/gemini/biographies/saint-gregory-the-great/web-edition.toml"
 sha256 = "6c7eaa7f3f39f4ad309f5d6f078f0788915acb4b78a111dd7905a16b9d5b71f1"
 kind = "rendered-content"
 owners = ["biographies/saint-gregory-the-great"]
+
+[[files]]
+path = "src/gemini/biographies/saint-john-chrysostom/main.tex"
+sha256 = "b381ce800c3aee7109d9dc0672eab2292f21f2c1cdc872634e8405e04f015c3b"
+kind = "publication-main"
+owners = ["biographies/saint-john-chrysostom"]
+
+[[files]]
+path = "src/gemini/biographies/saint-john-chrysostom/publication.toml"
+sha256 = "b41687d377cb325abf507cc433d0c21ee9ffdb4eea4b25e69f8fe241631d9891"
+kind = "publication-contract"
+owners = ["biographies/saint-john-chrysostom"]
+
+[[files]]
+path = "src/gemini/biographies/saint-john-chrysostom/research/chronology.md"
+sha256 = "ef11614fadd70a0bd8ca607a363657a69c96ad3de2b39dd01020f6ec89c12195"
+kind = "research-record"
+owners = ["biographies/saint-john-chrysostom"]
+
+[[files]]
+path = "src/gemini/biographies/saint-john-chrysostom/research/cold-review.md"
+sha256 = "af88034b552c87f1866fe4cdaf267c0f86e930226360bfb9577d0a91e6ee965f"
+kind = "research-record"
+owners = ["biographies/saint-john-chrysostom"]
+
+[[files]]
+path = "src/gemini/biographies/saint-john-chrysostom/research/scope.md"
+sha256 = "9d179c4851a5a1b85c3201d66b133bb6f017ba808912c80ca6aebfe9333d829b"
+kind = "research-scope"
+owners = ["biographies/saint-john-chrysostom"]
+
+[[files]]
+path = "src/gemini/biographies/saint-john-chrysostom/research/source-audit.md"
+sha256 = "be6489e9b7963f52b6595814bf8da9810e6b11c56077d92f7c09ff3cd9e911f5"
+kind = "legacy-source-audit"
+owners = ["biographies/saint-john-chrysostom"]
+
+[[files]]
+path = "src/gemini/biographies/saint-john-chrysostom/research/source-bindings.toml"
+sha256 = "2133711180a53147cb2ba906ed7581375ac490ee847a7a75fcac91ec1fbf9d97"
+kind = "source-binding"
+owners = ["biographies/saint-john-chrysostom"]
+
+[[files]]
+path = "src/gemini/biographies/saint-john-chrysostom/research/tradition-audit.md"
+sha256 = "015d2bdee73ab57223cb13ed9d834e12899b703a2533b41cad61200c0a263460"
+kind = "research-record"
+owners = ["biographies/saint-john-chrysostom"]
+
+[[files]]
+path = "src/gemini/biographies/saint-john-chrysostom/sections/00-question.tex"
+sha256 = "8c407ef698b506764e2af9bf7236dffc9aa818a65e4396588ae025249384391a"
+kind = "rendered-content"
+owners = ["biographies/saint-john-chrysostom"]
+
+[[files]]
+path = "src/gemini/biographies/saint-john-chrysostom/sections/10-antioch-youth-and-ascent.tex"
+sha256 = "88d1b69e1e52a0583fa11a1f52e73cc9b260742ef01c534bd1447a4dc4881389"
+kind = "rendered-content"
+owners = ["biographies/saint-john-chrysostom"]
+
+[[files]]
+path = "src/gemini/biographies/saint-john-chrysostom/sections/100-conclusion.tex"
+sha256 = "ca33ce1ef76ff118aaa29337f3e527c78be19ab92ba559ef6bebf280a075b24e"
+kind = "rendered-content"
+owners = ["biographies/saint-john-chrysostom"]
+
+[[files]]
+path = "src/gemini/biographies/saint-john-chrysostom/sections/110-scope-chronology-evidence.tex"
+sha256 = "e517b2e57340112d6ccfd58ba56cdaaa8fda95bbad372bdf270d9b7561074535"
+kind = "rendered-content"
+owners = ["biographies/saint-john-chrysostom"]
+
+[[files]]
+path = "src/gemini/biographies/saint-john-chrysostom/sections/120-references.tex"
+sha256 = "9343c7e842acdea8f74931346e1ffcf07ea3edcf81eeb4ef23d4e595d0fb4d31"
+kind = "rendered-content"
+owners = ["biographies/saint-john-chrysostom"]
+
+[[files]]
+path = "src/gemini/biographies/saint-john-chrysostom/sections/20-priesthood-and-statues.tex"
+sha256 = "95ee9cecdbad2e26b48d523e454f5d75c82dcb1cacb2c6443942e343ec9ea3d7"
+kind = "rendered-content"
+owners = ["biographies/saint-john-chrysostom"]
+
+[[files]]
+path = "src/gemini/biographies/saint-john-chrysostom/sections/30-twelve-years-in-antioch.tex"
+sha256 = "218f794d18aa5749066988aa7de099c55de8b20ffebae2d5120bdab85cac968f"
+kind = "rendered-content"
+owners = ["biographies/saint-john-chrysostom"]
+
+[[files]]
+path = "src/gemini/biographies/saint-john-chrysostom/sections/40-adversus-judaeos-context.tex"
+sha256 = "dd08457bfb8ec3a57b0da9a874e9913d80c0e63dfd1c8c384376dc9427d5e17a"
+kind = "rendered-content"
+owners = ["biographies/saint-john-chrysostom"]
+
+[[files]]
+path = "src/gemini/biographies/saint-john-chrysostom/sections/50-constantinople-reform-and-eutropius.tex"
+sha256 = "fefbcfa79dc8e51f3667d67329ee38be712fba60d31642443b723cdbe02a6572"
+kind = "rendered-content"
+owners = ["biographies/saint-john-chrysostom"]
+
+[[files]]
+path = "src/gemini/biographies/saint-john-chrysostom/sections/60-theophilus-oak-and-exiles.tex"
+sha256 = "7dc759e1654f3baa7cef6f42634f6d6818be0f7d35494b523e3931ce45a28566"
+kind = "rendered-content"
+owners = ["biographies/saint-john-chrysostom"]
+
+[[files]]
+path = "src/gemini/biographies/saint-john-chrysostom/sections/70-cucusus-innocent-and-comana.tex"
+sha256 = "42e6d2d1973d7726aea7bdfd02181bef60e4ac036d9d30aeb7c395553ff4e8bb"
+kind = "rendered-content"
+owners = ["biographies/saint-john-chrysostom"]
+
+[[files]]
+path = "src/gemini/biographies/saint-john-chrysostom/sections/80-translation-cult-and-reception.tex"
+sha256 = "030049ec360b1e3f7f7fa7b2d3ab0a8f6e8cdb1897d589c18e7af4f9af6a943c"
+kind = "rendered-content"
+owners = ["biographies/saint-john-chrysostom"]
+
+[[files]]
+path = "src/gemini/biographies/saint-john-chrysostom/sections/90-tradition-audit.tex"
+sha256 = "4496917435c47ffd449b06757fe7bfa4814755207e140ba126cd4c955ee9555b"
+kind = "rendered-content"
+owners = ["biographies/saint-john-chrysostom"]
+
+[[files]]
+path = "src/gemini/biographies/saint-john-chrysostom/web-edition.toml"
+sha256 = "2c156f3ee41c552a2c309d5feff5bdfc21c7e983449e56ab1a02772d2b34a3e0"
+kind = "rendered-content"
+owners = ["biographies/saint-john-chrysostom"]
+
+[[files]]
+path = "src/gemini/biographies/saint-john-of-damascus/main.tex"
+sha256 = "e978230dc05fca0292ab2150b072403683c159f48bbc16a2ca9fa0668205dfc9"
+kind = "publication-main"
+owners = ["biographies/saint-john-of-damascus"]
+
+[[files]]
+path = "src/gemini/biographies/saint-john-of-damascus/publication.toml"
+sha256 = "cb752366d03f9141bf8919ee8ccff0624ecf2605a28bb00c2c9d7be027fb88a6"
+kind = "publication-contract"
+owners = ["biographies/saint-john-of-damascus"]
+
+[[files]]
+path = "src/gemini/biographies/saint-john-of-damascus/research/chronology.md"
+sha256 = "7619a6085ed547539e4fe66a5e82e8e44f91a8fe092fdf1aed8411d2530a33b1"
+kind = "research-record"
+owners = ["biographies/saint-john-of-damascus"]
+
+[[files]]
+path = "src/gemini/biographies/saint-john-of-damascus/research/cold-review.md"
+sha256 = "924607bc95e4bca57e9d37725f0dbdcd00d165fb242c2954d03575484eb39467"
+kind = "research-record"
+owners = ["biographies/saint-john-of-damascus"]
+
+[[files]]
+path = "src/gemini/biographies/saint-john-of-damascus/research/scope.md"
+sha256 = "5bac2e0418a4ded85e655aa0db9fbb47fc625fff9b6352e3fecd463759368a2e"
+kind = "research-scope"
+owners = ["biographies/saint-john-of-damascus"]
+
+[[files]]
+path = "src/gemini/biographies/saint-john-of-damascus/research/source-audit.md"
+sha256 = "670bebbea2b401cf4236f6abb85965d8890db79187fe3b7b5664f4099cd26cf5"
+kind = "legacy-source-audit"
+owners = ["biographies/saint-john-of-damascus"]
+
+[[files]]
+path = "src/gemini/biographies/saint-john-of-damascus/research/source-bindings.toml"
+sha256 = "08cb3a515700efe4e85c06dd72f872fc4ca7384af0ab74b89506635ce4895d0b"
+kind = "source-binding"
+owners = ["biographies/saint-john-of-damascus"]
+
+[[files]]
+path = "src/gemini/biographies/saint-john-of-damascus/research/tradition-audit.md"
+sha256 = "01e1d7adaaa63f5c96b18b4bbda4ccfdae4f767214c60ebd8ac3cb46d7d8cd95"
+kind = "research-record"
+owners = ["biographies/saint-john-of-damascus"]
+
+[[files]]
+path = "src/gemini/biographies/saint-john-of-damascus/sections/00-question.tex"
+sha256 = "24a515f35e971fe68fad2e2fd7e547bc4af170b0b598adfd10f02e031d5432ed"
+kind = "rendered-content"
+owners = ["biographies/saint-john-of-damascus"]
+
+[[files]]
+path = "src/gemini/biographies/saint-john-of-damascus/sections/10-damascus-and-mansur.tex"
+sha256 = "c5be99678c6c5703c26011a9f657e823f6e14b146c612f6b41244a2f7568dd82"
+kind = "rendered-content"
+owners = ["biographies/saint-john-of-damascus"]
+
+[[files]]
+path = "src/gemini/biographies/saint-john-of-damascus/sections/100-tradition-audit.tex"
+sha256 = "6a33496d9a4d97be0a1f96e05b72ea97db7e7d7b8699068e33994efa83e8654a"
+kind = "rendered-content"
+owners = ["biographies/saint-john-of-damascus"]
+
+[[files]]
+path = "src/gemini/biographies/saint-john-of-damascus/sections/110-conclusion.tex"
+sha256 = "da46764a444337d91a7b651f02c4a74a98f760ecae06e230b0644172eb6589b2"
+kind = "rendered-content"
+owners = ["biographies/saint-john-of-damascus"]
+
+[[files]]
+path = "src/gemini/biographies/saint-john-of-damascus/sections/120-scope-chronology-evidence.tex"
+sha256 = "00e96d1478d4615789fcc2a447a39c336d71029e63c4a50898a9213f6a94d10e"
+kind = "rendered-content"
+owners = ["biographies/saint-john-of-damascus"]
+
+[[files]]
+path = "src/gemini/biographies/saint-john-of-damascus/sections/130-references.tex"
+sha256 = "a7dbe342ddbf91a78135bd4d510503f20c3bff48ef32779435cd7937cb0ff343"
+kind = "rendered-content"
+owners = ["biographies/saint-john-of-damascus"]
+
+[[files]]
+path = "src/gemini/biographies/saint-john-of-damascus/sections/20-palestine-and-monasticism.tex"
+sha256 = "b67fe22f2ddbf7d809d3d47393154187dcbbbeed1c4c0aa7f9b8f9f92ccacd72"
+kind = "rendered-content"
+owners = ["biographies/saint-john-of-damascus"]
+
+[[files]]
+path = "src/gemini/biographies/saint-john-of-damascus/sections/30-iconoclast-crisis.tex"
+sha256 = "caff9a19ad2a9498660552d6b98fe95f8c39c33d210affb3696b0f54b2bc74cb"
+kind = "rendered-content"
+owners = ["biographies/saint-john-of-damascus"]
+
+[[files]]
+path = "src/gemini/biographies/saint-john-of-damascus/sections/40-fount-of-knowledge.tex"
+sha256 = "1e9500c655e67934971ffdc7cece718b8408e1d62529ae0c87e5a77920a12618"
+kind = "rendered-content"
+owners = ["biographies/saint-john-of-damascus"]
+
+[[files]]
+path = "src/gemini/biographies/saint-john-of-damascus/sections/50-trinity-creation-man.tex"
+sha256 = "5997a4ee52fa1155399c242d8e175a47f63d9038219d53cb1d2cd1b1081943b7"
+kind = "rendered-content"
+owners = ["biographies/saint-john-of-damascus"]
+
+[[files]]
+path = "src/gemini/biographies/saint-john-of-damascus/sections/60-christ-mary-sacraments.tex"
+sha256 = "32b25df1770360774fb11d341ae8797b02edbabb1e84ba73d3db25c3add979b4"
+kind = "rendered-content"
+owners = ["biographies/saint-john-of-damascus"]
+
+[[files]]
+path = "src/gemini/biographies/saint-john-of-damascus/sections/70-hymnographer-and-preacher.tex"
+sha256 = "14e7d8c5d6a7fde8388438ab1377d00b701c236bf2a74283d552a0acd8467be8"
+kind = "rendered-content"
+owners = ["biographies/saint-john-of-damascus"]
+
+[[files]]
+path = "src/gemini/biographies/saint-john-of-damascus/sections/80-death-hiereia-nicaea.tex"
+sha256 = "bf84a3bf73750fc36ad4b2e8ddbbd970187d6b2091cf87972cfb817da2044275"
+kind = "rendered-content"
+owners = ["biographies/saint-john-of-damascus"]
+
+[[files]]
+path = "src/gemini/biographies/saint-john-of-damascus/sections/90-scholastic-and-ecclesial-reception.tex"
+sha256 = "8572d6761d60635ce6f0a1e111a034f666382698ea02869dce0e4f058fccc0ee"
+kind = "rendered-content"
+owners = ["biographies/saint-john-of-damascus"]
+
+[[files]]
+path = "src/gemini/biographies/saint-john-of-damascus/web-edition.toml"
+sha256 = "0be3662e10e889984bbaa54ef17fe5b9f0456423c162e85a29576eb3526fbe96"
+kind = "rendered-content"
+owners = ["biographies/saint-john-of-damascus"]
 
 [[files]]
 path = "src/gemini/biographies/shared/biography-format.tex"
@@ -2907,6 +3592,120 @@ path = "src/gemini/history/biblical-translations/account-format.tex"
 sha256 = "3d45fd7e0a86070f83bf5c3fbf5aa2c6e222780db35363fc445d5b6f74cf9b8f"
 kind = "rendered-content"
 owners = ["owner.history.biblical-translations"]
+
+[[files]]
+path = "src/gemini/history/catholic-exorcism/01-history-and-current-practice/main.tex"
+sha256 = "b261f9247a9146408e8f126cfc5d6a8e0660da8785ab25b1471b795ad11f2873"
+kind = "publication-main"
+owners = ["history/catholic-exorcism/01-history-and-current-practice"]
+
+[[files]]
+path = "src/gemini/history/catholic-exorcism/01-history-and-current-practice/publication.toml"
+sha256 = "5f2362fd9fa787bfe666bc84410a9634d4d95189e36b71cb6422c94ab76d157d"
+kind = "publication-contract"
+owners = ["history/catholic-exorcism/01-history-and-current-practice"]
+
+[[files]]
+path = "src/gemini/history/catholic-exorcism/01-history-and-current-practice/research/cold-review.md"
+sha256 = "747f4ca28e0f7aa92281d71fd3941497bc42de3bf9bb2081cc3ff5ed23cb97a8"
+kind = "research-record"
+owners = ["history/catholic-exorcism/01-history-and-current-practice"]
+
+[[files]]
+path = "src/gemini/history/catholic-exorcism/01-history-and-current-practice/research/evidence-map.md"
+sha256 = "412d7a320de329c7ee70717b5db610f927dded0d8c9ed01a7e3f5d3b97bb3b10"
+kind = "research-record"
+owners = ["history/catholic-exorcism/01-history-and-current-practice"]
+
+[[files]]
+path = "src/gemini/history/catholic-exorcism/01-history-and-current-practice/research/scope.md"
+sha256 = "5c08fe52137f03a24137028bc1ed009d9538a32ac4e6a75f650bf7d2ea698ce4"
+kind = "research-scope"
+owners = ["history/catholic-exorcism/01-history-and-current-practice"]
+
+[[files]]
+path = "src/gemini/history/catholic-exorcism/01-history-and-current-practice/research/source-audit.md"
+sha256 = "61791969dfbe4f72eb5b2947c6f25240f572aa9f676d1b2e60abe4c0160fcc3b"
+kind = "legacy-source-audit"
+owners = ["history/catholic-exorcism/01-history-and-current-practice"]
+
+[[files]]
+path = "src/gemini/history/catholic-exorcism/01-history-and-current-practice/research/source-bindings.toml"
+sha256 = "03c5071827dcb438dcb35f52c3586e2c6434a14c0c11d3161359d1b9badd509f"
+kind = "source-binding"
+owners = ["history/catholic-exorcism/01-history-and-current-practice"]
+
+[[files]]
+path = "src/gemini/history/catholic-exorcism/01-history-and-current-practice/sections/00-question.tex"
+sha256 = "d186be6ac96563611b784e99d9c1ecea8d756dd550a3722960b840db279a8fdb"
+kind = "rendered-content"
+owners = ["history/catholic-exorcism/01-history-and-current-practice"]
+
+[[files]]
+path = "src/gemini/history/catholic-exorcism/01-history-and-current-practice/sections/10-ancient-world-and-scripture.tex"
+sha256 = "3c9f7c63dc91ff7c16d51100f8a98bb606348d41128586323da1b4c0f5d02f3e"
+kind = "rendered-content"
+owners = ["history/catholic-exorcism/01-history-and-current-practice"]
+
+[[files]]
+path = "src/gemini/history/catholic-exorcism/01-history-and-current-practice/sections/100-references.tex"
+sha256 = "6b8009259ca40d36468c0974f51d085ceb4d2e8dcb82ac558904df51d61d2614"
+kind = "rendered-content"
+owners = ["history/catholic-exorcism/01-history-and-current-practice"]
+
+[[files]]
+path = "src/gemini/history/catholic-exorcism/01-history-and-current-practice/sections/20-patristic-church-and-initiation.tex"
+sha256 = "17d4e39e4419f9e12ff85a2d3b0e8adb01ad76bd486b18ae2a78c39b845c77b1"
+kind = "rendered-content"
+owners = ["history/catholic-exorcism/01-history-and-current-practice"]
+
+[[files]]
+path = "src/gemini/history/catholic-exorcism/01-history-and-current-practice/sections/30-monastic-discernment-and-theology.tex"
+sha256 = "f783515a5152a4553409f100627361b2e8f4a92a8fb277d2b132ee41eed75caa"
+kind = "rendered-content"
+owners = ["history/catholic-exorcism/01-history-and-current-practice"]
+
+[[files]]
+path = "src/gemini/history/catholic-exorcism/01-history-and-current-practice/sections/40-medieval-west-and-eastern-traditions.tex"
+sha256 = "bd285bada4aa1f53aaefff63b6b2e6dca494bba2dc381f3d1e90cbc862bcc6e6"
+kind = "rendered-content"
+owners = ["history/catholic-exorcism/01-history-and-current-practice"]
+
+[[files]]
+path = "src/gemini/history/catholic-exorcism/01-history-and-current-practice/sections/50-1614-rituale-and-loudun.tex"
+sha256 = "10473f694a79911a2c23d3184d051d8e2f9d7b8a3ab7ec0f73be1cb9b5b22ddc"
+kind = "rendered-content"
+owners = ["history/catholic-exorcism/01-history-and-current-practice"]
+
+[[files]]
+path = "src/gemini/history/catholic-exorcism/01-history-and-current-practice/sections/60-modern-codification-and-reform.tex"
+sha256 = "b35c9e0f5dace2f0d441052f6c5659350eebb753a02557b658b0e3c7b1591077"
+kind = "rendered-content"
+owners = ["history/catholic-exorcism/01-history-and-current-practice"]
+
+[[files]]
+path = "src/gemini/history/catholic-exorcism/01-history-and-current-practice/sections/70-discernment-medicine-and-safeguarding.tex"
+sha256 = "9141b2b93de99e6f067cbcbd992bccfae963f2e94562405e428c6a26ad7ce228"
+kind = "rendered-content"
+owners = ["history/catholic-exorcism/01-history-and-current-practice"]
+
+[[files]]
+path = "src/gemini/history/catholic-exorcism/01-history-and-current-practice/sections/80-scope-method.tex"
+sha256 = "2739d9e8eb18c0ca34a7868a5c76b498b0b2907f66e15d3aadaadbc9b44aa67a"
+kind = "rendered-content"
+owners = ["history/catholic-exorcism/01-history-and-current-practice"]
+
+[[files]]
+path = "src/gemini/history/catholic-exorcism/01-history-and-current-practice/sections/90-timeline.tex"
+sha256 = "6d27513565d8fd819762372c722c6baa73e5c769f842af73d395cfa34b9b73ac"
+kind = "rendered-content"
+owners = ["history/catholic-exorcism/01-history-and-current-practice"]
+
+[[files]]
+path = "src/gemini/history/catholic-exorcism/01-history-and-current-practice/web-edition.toml"
+sha256 = "a213322285d6dbd9bdab4f77cd77604b71ab652d59811a15f14dfe3d202c0eb0"
+kind = "rendered-content"
+owners = ["history/catholic-exorcism/01-history-and-current-practice"]
 
 [[files]]
 path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/01-first-sunday-of-advent/evaluations/blocking-findings-v1.toml"
@@ -5477,6 +6276,684 @@ kind = "rendered-content"
 owners = ["liturgy/roman-rite/1962/reference/assembling-the-mass"]
 
 [[files]]
+path = "src/gemini/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/altar-server/main.tex"
+sha256 = "72208cc37cc749a1c3e51cdc5e5ae56c827e612a554caf1357bedd4a9f1dc5fd"
+kind = "publication-main"
+owners = ["liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/altar-server"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/altar-server/publication.toml"
+sha256 = "4625efc58178475094a20f14f91ced53491bba7e416d7536232331f1f2cd12b5"
+kind = "publication-contract"
+owners = ["liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/altar-server"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/altar-server/research/guide-map.md"
+sha256 = "9a8d15fc688f13debd65992f25006a8b2c8e26db8e70f2672f7a552a4c7ae7c3"
+kind = "research-record"
+owners = ["liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/altar-server"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/altar-server/research/source-bindings.toml"
+sha256 = "75fa3e95871c6cd95746930e31d0026c78abe38aa7f39dedbddfe331fb96e9f7"
+kind = "source-binding"
+owners = ["liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/altar-server"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/altar-server/web-edition.toml"
+sha256 = "a3d45ea1c85c61288406070e44b0b7ec16ba0fda4b729c164912c0f8acd6762e"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/altar-server"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/comprehensive/main.tex"
+sha256 = "105f14d581ba9d055251fa722e70d5b1fd0cd5de0af04dceadc07c220ffda3c0"
+kind = "publication-main"
+owners = ["liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/comprehensive"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/comprehensive/publication.toml"
+sha256 = "db7289078c7b77a456e829c7605724b4d4ba911e0543ca41cd9b181d79f800d0"
+kind = "publication-contract"
+owners = ["liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/comprehensive"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/comprehensive/research/guide-map.md"
+sha256 = "5d0a0ac70dc5fec58e916bd5d24d753498bad0ce4285776f7420072417be1a8f"
+kind = "research-record"
+owners = ["liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/comprehensive"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/comprehensive/research/source-bindings.toml"
+sha256 = "4fcb3066a4ef3bb8950491566728350825a6115d1720757750080c377ba0bd09"
+kind = "source-binding"
+owners = ["liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/comprehensive"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/comprehensive/web-edition.toml"
+sha256 = "2ed23d72bee72edfb201ac34886f6f97e0b7d945748cd208e51649a08a206a3a"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/comprehensive"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/general-reader/main.tex"
+sha256 = "b9b9a32a813dd38436bbb2cd720dce223398125b5933fc9f5b463afb9247cb73"
+kind = "publication-main"
+owners = ["liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/general-reader"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/general-reader/publication.toml"
+sha256 = "035fe5d540de01c0e5d22c509bdc7f9e29407a9dd2695c8249df08c77b49d9e5"
+kind = "publication-contract"
+owners = ["liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/general-reader"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/general-reader/research/guide-map.md"
+sha256 = "151dd2b04610c9a827f41513e63d0f489a5ec8bc394b8e48ac7a8cec45f0d374"
+kind = "research-record"
+owners = ["liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/general-reader"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/general-reader/research/source-bindings.toml"
+sha256 = "ed6883d420048655d451d6f5d5702a26eb260059075835b7c6c501fa5d1a1485"
+kind = "source-binding"
+owners = ["liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/general-reader"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/general-reader/web-edition.toml"
+sha256 = "64a189e8d377114e49ff70d7e9c2968d95044052c2e04cedb3072b27abf7436e"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/general-reader"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/mc-trainer/main.tex"
+sha256 = "a5d3971feaa2ee8e449f80140d29a14ee316f3f98ae68421727de7c8b58f7616"
+kind = "publication-main"
+owners = ["liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/mc-trainer"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/mc-trainer/publication.toml"
+sha256 = "9cfd1dcf3128228fe746e00fcaffe04d583ec08a7497d6089fcef5d192b21231"
+kind = "publication-contract"
+owners = ["liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/mc-trainer"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/mc-trainer/research/guide-map.md"
+sha256 = "ed5bdcbcce3c609c53f3817cc047ba8266d8c77c417c965aabae4cdc47a86aeb"
+kind = "research-record"
+owners = ["liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/mc-trainer"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/mc-trainer/research/source-bindings.toml"
+sha256 = "6ef60d8ab5010cf5a35333a29fb88446850edf8807aa1ba892d414d46aaf48d3"
+kind = "source-binding"
+owners = ["liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/mc-trainer"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/mc-trainer/web-edition.toml"
+sha256 = "82f94fcb3908a516e3b4eb1f8c6dbbbf6eae4277197e07cc1843f4530dd46d7f"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/mc-trainer"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/pontifical-ceremonies/main.tex"
+sha256 = "1c7ed92e6e5e0bff0d341447b45be5028cdf99d497a65477d1b23126d0e08fc9"
+kind = "publication-main"
+owners = ["liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/pontifical-ceremonies"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/pontifical-ceremonies/publication.toml"
+sha256 = "e1629395344b63df572d4f20355f2a624e978f509495a575712ed9e889e37142"
+kind = "publication-contract"
+owners = ["liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/pontifical-ceremonies"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/pontifical-ceremonies/research/guide-map.md"
+sha256 = "d8edf7ecb082d3cd8eab43e364f446614672c3dfdbd412dec64c2defcff70d38"
+kind = "research-record"
+owners = ["liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/pontifical-ceremonies"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/pontifical-ceremonies/research/source-bindings.toml"
+sha256 = "fc66a78be2c4697d17b9026d7e2175cf6789390e59343768c1afe23ea9b133bd"
+kind = "source-binding"
+owners = ["liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/pontifical-ceremonies"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/pontifical-ceremonies/web-edition.toml"
+sha256 = "b664ac2576d146fac648b4d68cb99409626808175623a0694009808e78988b7f"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/pontifical-ceremonies"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/research/artwork-manifest.md"
+sha256 = "5ba618b144ba2391a164924ed886e1f37358b48929f8a33b8d4af7e1bade8a61"
+kind = "research-record"
+owners = ["owner.liturgy.roman-rite.1962.roman-sanctuary-dictionary"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/research/artwork-manifest.toml"
+sha256 = "39d14b65c3ca75ebc385d3d34d77bf1aff57be9bb602dd525de42c8343c7955c"
+kind = "research-record"
+owners = ["owner.liturgy.roman-rite.1962.roman-sanctuary-dictionary"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/research/cold-review.md"
+sha256 = "1e247318ac125679c3d8d43cd3f5ec0b260aab471e29261222d7e65ace42e4b9"
+kind = "research-record"
+owners = ["owner.liturgy.roman-rite.1962.roman-sanctuary-dictionary"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/research/completeness-matrix.md"
+sha256 = "fca1adcda7fa9ffcc24181e1032832ccb9f2ae8d611cc5d688f563b2f97afebd"
+kind = "research-record"
+owners = ["owner.liturgy.roman-rite.1962.roman-sanctuary-dictionary"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/research/edition-manifest.md"
+sha256 = "3b7bea350c73bcf5b001cc6bc3d20f5254486fe1658e33ad351864f704281244"
+kind = "research-record"
+owners = ["owner.liturgy.roman-rite.1962.roman-sanctuary-dictionary"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/research/object-inventory.md"
+sha256 = "15d9202958c1a6747f3cbb18a7dcbcbf914d09fe5dff32717bf17ee9729d5712"
+kind = "research-record"
+owners = ["owner.liturgy.roman-rite.1962.roman-sanctuary-dictionary"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/research/plate-manifest.md"
+sha256 = "3f489658451eab39fff88998884ac0db8cf64eb66b63b3c72567190808e2119b"
+kind = "research-record"
+owners = ["owner.liturgy.roman-rite.1962.roman-sanctuary-dictionary"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/research/presentation-research.md"
+sha256 = "d7f6b32690173aa84d923e28bfd4f289548302f1cbc856eeed2cffe58ebeabb0"
+kind = "research-record"
+owners = ["owner.liturgy.roman-rite.1962.roman-sanctuary-dictionary"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/research/production-manifest.md"
+sha256 = "7a55ec6b9d1f115c538680ccb2f9e163ada1ec7c7c87ca4bfdc9165ca70a9a5a"
+kind = "research-record"
+owners = ["owner.liturgy.roman-rite.1962.roman-sanctuary-dictionary"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/research/rights-audit.md"
+sha256 = "ba5e310233f2fde81a41358efeaf0235e3a58ef58e2e5aee54c06df903a6d279"
+kind = "research-record"
+owners = ["owner.liturgy.roman-rite.1962.roman-sanctuary-dictionary"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/research/scope.md"
+sha256 = "e7851d5149d2979f7972def7525696bd2959e0787ae32985184a66287e952daf"
+kind = "research-scope"
+owners = ["owner.liturgy.roman-rite.1962.roman-sanctuary-dictionary"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/research/source-audit.md"
+sha256 = "3c34576a747c50703837f095a7b2afc4498bd452d4e8204fa3697cd7a5db0b3e"
+kind = "legacy-source-audit"
+owners = ["owner.liturgy.roman-rite.1962.roman-sanctuary-dictionary"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/research/variant-register.md"
+sha256 = "39521bfa205f6643bfcaa1b1ba763dcaeab328738d9331b078c58f8fdd0c02ce"
+kind = "research-record"
+owners = ["owner.liturgy.roman-rite.1962.roman-sanctuary-dictionary"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/sacristan/main.tex"
+sha256 = "e87e3ce2559e1dc86246a925cf052073e19b9f34567cd64bdcfe821c6512e4a9"
+kind = "publication-main"
+owners = ["liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/sacristan"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/sacristan/publication.toml"
+sha256 = "92394564ded394727b2a96a411998a61d36b13937eeb9f72a504326c8df66d28"
+kind = "publication-contract"
+owners = ["liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/sacristan"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/sacristan/research/guide-map.md"
+sha256 = "cd9526f4efb62996965acd8e4faf41052eb12d897f040da80025a5b55386d016"
+kind = "research-record"
+owners = ["liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/sacristan"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/sacristan/research/source-bindings.toml"
+sha256 = "47bf7096b7dcde80ae261cc45047db586ea2fab88061b5999ab7b1bfe401308f"
+kind = "source-binding"
+owners = ["liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/sacristan"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/sacristan/web-edition.toml"
+sha256 = "75a18d942ab5e502918c30647c7257272cdd9961ec54347308dde90822eae3b5"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/sacristan"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/shared/dictionary-format.tex"
+sha256 = "c75ae76511c18ef1299442b341367d22c2fbc40a0df85ddfd2042e72e484bd17"
+kind = "shared-source-or-render"
+owners = ["owner.liturgy.roman-rite.1962.roman-sanctuary-dictionary"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/shared/generated-record-renderer.tex"
+sha256 = "88ce75936dcef5245ebbc328a5b218e7cea6a110dd8a18bba0ede6ba2ae0ef02"
+kind = "shared-source-or-render"
+owners = ["owner.liturgy.roman-rite.1962.roman-sanctuary-dictionary"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/shared/objects/altar-and-appointments/altar-candlesticks.toml"
+sha256 = "2cc77e783ad7f7b8ebac46a4fed6de481aa12b0d06acc825218fee2caf7b3d82"
+kind = "shared-source-or-render"
+owners = ["owner.liturgy.roman-rite.1962.roman-sanctuary-dictionary"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/shared/objects/altar-and-appointments/altar-cards.toml"
+sha256 = "b34ad71236d94ef8a1a2df9a6658a6f5a7e97063cde6cd7cbd561287c168098c"
+kind = "shared-source-or-render"
+owners = ["owner.liturgy.roman-rite.1962.roman-sanctuary-dictionary"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/shared/objects/altar-and-appointments/altar-cloths.toml"
+sha256 = "4e2f975f2976f38528667cc0a706e60812320225f4461f151e10c3459889fc91"
+kind = "shared-source-or-render"
+owners = ["owner.liturgy.roman-rite.1962.roman-sanctuary-dictionary"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/shared/objects/altar-and-appointments/altar-crucifix.toml"
+sha256 = "5250e4b67abcb72cd1b35e1c3b9470597d7f67347b1f3d2e354ad2d662687fd9"
+kind = "shared-source-or-render"
+owners = ["owner.liturgy.roman-rite.1962.roman-sanctuary-dictionary"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/shared/objects/altar-and-appointments/antependium.toml"
+sha256 = "53df119aad8491f3ee6af20bcd1a571ec3470d12447157ed812e6741f1285451"
+kind = "shared-source-or-render"
+owners = ["owner.liturgy.roman-rite.1962.roman-sanctuary-dictionary"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/shared/objects/altar-and-appointments/missal-stand.toml"
+sha256 = "1641d75f8f92bd982d46601cf09e2dc17abea4d43cd38fc27d9f2f6c28a0109b"
+kind = "shared-source-or-render"
+owners = ["owner.liturgy.roman-rite.1962.roman-sanctuary-dictionary"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/shared/objects/books-and-printed-objects/altar-missal.toml"
+sha256 = "c07d79db795292e5ffdf51a81581e4dcb5357e12042a51b188b926af8cfc5d9f"
+kind = "shared-source-or-render"
+owners = ["owner.liturgy.roman-rite.1962.roman-sanctuary-dictionary"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/shared/objects/books-and-printed-objects/canon-missae-pontifical.toml"
+sha256 = "adf2c27b17d2abaadf99e7a9c40c82d9c6ad74569a0d46e81a42140638cbee1f"
+kind = "shared-source-or-render"
+owners = ["owner.liturgy.roman-rite.1962.roman-sanctuary-dictionary"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/shared/objects/books-and-printed-objects/graduale-romanum.toml"
+sha256 = "dedfc7fe164adb6ada68772de54456bcfc12ad729ddf77266ac0ab1977432bc2"
+kind = "shared-source-or-render"
+owners = ["owner.liturgy.roman-rite.1962.roman-sanctuary-dictionary"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/shared/objects/books-and-printed-objects/rituale-romanum.toml"
+sha256 = "a852ba7d37aa878e6ef755bcb3b93681c8244b3157930f8cb0b2f6cc475ad072"
+kind = "shared-source-or-render"
+owners = ["owner.liturgy.roman-rite.1962.roman-sanctuary-dictionary"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/shared/objects/church-and-sanctuary/communion-rail.toml"
+sha256 = "6ddead38970987b68a717f63f4b9557f16e47c6cd79ab9d0d76cf1caf539e7ec"
+kind = "shared-source-or-render"
+owners = ["owner.liturgy.roman-rite.1962.roman-sanctuary-dictionary"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/shared/objects/church-and-sanctuary/credence-table.toml"
+sha256 = "c19144ad8f00fa5b8c21e46463a55b3413b5e6ab4086a9a098eda2cd02c1a1cb"
+kind = "shared-source-or-render"
+owners = ["owner.liturgy.roman-rite.1962.roman-sanctuary-dictionary"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/shared/objects/church-and-sanctuary/gradines-and-reredos.toml"
+sha256 = "d0b5051b81afc8c3303f250aed3e851e1adde8ea07f6f52e8828b296089a4efc"
+kind = "shared-source-or-render"
+owners = ["owner.liturgy.roman-rite.1962.roman-sanctuary-dictionary"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/shared/objects/church-and-sanctuary/high-altar.toml"
+sha256 = "9b865ee9caed40d10a67bebabffbbc10f164bbd680004d304aa8e85100557f34"
+kind = "shared-source-or-render"
+owners = ["owner.liturgy.roman-rite.1962.roman-sanctuary-dictionary"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/shared/objects/church-and-sanctuary/sanctuary-lamp.toml"
+sha256 = "f1f3e13de9b5945b6a9b6eae9b5500e1b037502020691915d2bbb7e541f6418d"
+kind = "shared-source-or-render"
+owners = ["owner.liturgy.roman-rite.1962.roman-sanctuary-dictionary"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/shared/objects/church-and-sanctuary/sedilia.toml"
+sha256 = "309fde4937e6e7997f260f56c72be0a70fb298392cdd7a7da97010ee85fdb649"
+kind = "shared-source-or-render"
+owners = ["owner.liturgy.roman-rite.1962.roman-sanctuary-dictionary"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/shared/objects/church-and-sanctuary/tabernacle-conopaeum.toml"
+sha256 = "141ba85e81a329e135d08e438f5f1bc2770757f843582d8a34bfec89181e4748"
+kind = "shared-source-or-render"
+owners = ["owner.liturgy.roman-rite.1962.roman-sanctuary-dictionary"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/shared/objects/deacon-and-subdeacon/dalmatic.toml"
+sha256 = "f627a00af11932db8a1d75c8332f60960dff68c6ab7e1276b0d7f1416aaf839e"
+kind = "shared-source-or-render"
+owners = ["owner.liturgy.roman-rite.1962.roman-sanctuary-dictionary"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/shared/objects/deacon-and-subdeacon/tunicle.toml"
+sha256 = "1354339544133528be91bb419316e76908c19302f541d0461595e62dd6b82bdd"
+kind = "shared-source-or-render"
+owners = ["owner.liturgy.roman-rite.1962.roman-sanctuary-dictionary"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/shared/objects/historical/fistula.toml"
+sha256 = "18f8ac0a26e866080aaf1e70aa8ed80f7d6ffc7c046a0c310641e311c60fbe17"
+kind = "shared-source-or-render"
+owners = ["owner.liturgy.roman-rite.1962.roman-sanctuary-dictionary"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/shared/objects/historical/flabellum.toml"
+sha256 = "d89bd336f39bf3dfdf8b9c2ca71dc58960499ab071db855b046d38ab43b3fb23"
+kind = "shared-source-or-render"
+owners = ["owner.liturgy.roman-rite.1962.roman-sanctuary-dictionary"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/shared/objects/historical/folded-chasuble.toml"
+sha256 = "0d5ac7a38ff24318cbf6eb41a44fa3369f9894ff4af3b3cb543f5e9336192658"
+kind = "shared-source-or-render"
+owners = ["owner.liturgy.roman-rite.1962.roman-sanctuary-dictionary"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/shared/objects/historical/triple-reed.toml"
+sha256 = "4251ba1f4147753bb895c0399ac6b71dd68b404eff766f86716f2ff9f53ac002"
+kind = "shared-source-or-render"
+owners = ["owner.liturgy.roman-rite.1962.roman-sanctuary-dictionary"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/shared/objects/holy-week/paschal-candle.toml"
+sha256 = "dfca008b444c64f6eb18d037b75298f4a95cc031972e37a26dc01f03676b871f"
+kind = "shared-source-or-render"
+owners = ["owner.liturgy.roman-rite.1962.roman-sanctuary-dictionary"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/shared/objects/incense/incense-boat-and-spoon.toml"
+sha256 = "b9f1834016dd6fc7bdc54dce4f8cfdc3f61ccfa4e74643316674299a3f400119"
+kind = "shared-source-or-render"
+owners = ["owner.liturgy.roman-rite.1962.roman-sanctuary-dictionary"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/shared/objects/incense/thurible.toml"
+sha256 = "f05df923cc56cc741ca7226143ffd126683277f95769dcebcee726e65b16f7d7"
+kind = "shared-source-or-render"
+owners = ["owner.liturgy.roman-rite.1962.roman-sanctuary-dictionary"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/shared/objects/linens-and-textiles/burse.toml"
+sha256 = "c541c71f3821fdeacf7f8508a3c5cd9bf8793d25d5082658f61ced832c033a60"
+kind = "shared-source-or-render"
+owners = ["owner.liturgy.roman-rite.1962.roman-sanctuary-dictionary"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/shared/objects/linens-and-textiles/chalice-pall.toml"
+sha256 = "0537dea0ba33df608bb94d49c9cf5fbb5cae1807521018f2d4d9c655df85d231"
+kind = "shared-source-or-render"
+owners = ["owner.liturgy.roman-rite.1962.roman-sanctuary-dictionary"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/shared/objects/linens-and-textiles/chalice-veil.toml"
+sha256 = "7d0c4e242e0019b33cb339a58dd8d56c51fd02b3d4ad84324a5b1988f4ac4099"
+kind = "shared-source-or-render"
+owners = ["owner.liturgy.roman-rite.1962.roman-sanctuary-dictionary"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/shared/objects/linens-and-textiles/corporal.toml"
+sha256 = "acdb6619d355767394cabc7bd3f653293561e72c24b8aae2f9aeeaa1de416d2f"
+kind = "shared-source-or-render"
+owners = ["owner.liturgy.roman-rite.1962.roman-sanctuary-dictionary"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/shared/objects/linens-and-textiles/humeral-veil.toml"
+sha256 = "577105c3eae43c66ccc46f59e21beccf7be03f90dc571274911277002e09a71c"
+kind = "shared-source-or-render"
+owners = ["owner.liturgy.roman-rite.1962.roman-sanctuary-dictionary"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/shared/objects/linens-and-textiles/lavabo-towel.toml"
+sha256 = "c5bd3b3a35724394fb4bbd638c5457baa31392524194ef32afcd878ca0bec54a"
+kind = "shared-source-or-render"
+owners = ["owner.liturgy.roman-rite.1962.roman-sanctuary-dictionary"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/shared/objects/linens-and-textiles/purificator.toml"
+sha256 = "1ebb768af6145beddf2d52ca6c91ff3a1d1d32fe092ad5e83675de41bec23c80"
+kind = "shared-source-or-render"
+owners = ["owner.liturgy.roman-rite.1962.roman-sanctuary-dictionary"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/shared/objects/pontifical-and-prelatial/bugia.toml"
+sha256 = "cd7c7755198537bbd7c421a4ab7aae756e1f4eecc81892fcdd7b2d26428b2008"
+kind = "shared-source-or-render"
+owners = ["owner.liturgy.roman-rite.1962.roman-sanctuary-dictionary"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/shared/objects/pontifical-and-prelatial/crosier.toml"
+sha256 = "a6dc4e0e0091dd46fcbe2b17b521775de93fb8f59baf92bdbcb584fed2317768"
+kind = "shared-source-or-render"
+owners = ["owner.liturgy.roman-rite.1962.roman-sanctuary-dictionary"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/shared/objects/pontifical-and-prelatial/episcopal-throne.toml"
+sha256 = "1b64b89022e6218cfcd550b6350d5b1db5b6ab49ddccf426fc0621e99a63fa0d"
+kind = "shared-source-or-render"
+owners = ["owner.liturgy.roman-rite.1962.roman-sanctuary-dictionary"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/shared/objects/pontifical-and-prelatial/faldstool.toml"
+sha256 = "365d57b460e99dfe4e7a9eb0609935f88ce3237a4a8bd85cf2d8cb0e891737a3"
+kind = "shared-source-or-render"
+owners = ["owner.liturgy.roman-rite.1962.roman-sanctuary-dictionary"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/shared/objects/pontifical-and-prelatial/gremial.toml"
+sha256 = "f8099c31668b1a9f02132715608f0b373cb9a2727db9a9ef89fae0caabe0473e"
+kind = "shared-source-or-render"
+owners = ["owner.liturgy.roman-rite.1962.roman-sanctuary-dictionary"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/shared/objects/pontifical-and-prelatial/mitre.toml"
+sha256 = "b8b3207e02e0ddd5248423bba8bf5e0b072a5b831b548bcd3a50271e0fc1b061"
+kind = "shared-source-or-render"
+owners = ["owner.liturgy.roman-rite.1962.roman-sanctuary-dictionary"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/shared/objects/pontifical-and-prelatial/pectoral-cross-and-ring.toml"
+sha256 = "b28e9cc73e6f9c7364233d022a3c671c31bc6f0edcdd22b5bc86b38e627d0853"
+kind = "shared-source-or-render"
+owners = ["owner.liturgy.roman-rite.1962.roman-sanctuary-dictionary"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/shared/objects/pontifical-and-prelatial/pontifical-buskins-and-sandals.toml"
+sha256 = "c28611b7c75372fae0857ff5aba18486d66dd7e493c1e2c8ebf10b03fc5912fc"
+kind = "shared-source-or-render"
+owners = ["owner.liturgy.roman-rite.1962.roman-sanctuary-dictionary"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/shared/objects/pontifical-and-prelatial/pontifical-gloves.toml"
+sha256 = "d37a10760145aba338b07c8ed7db5bca868eba73194474466528e6d37c88f120"
+kind = "shared-source-or-render"
+owners = ["owner.liturgy.roman-rite.1962.roman-sanctuary-dictionary"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/shared/objects/priestly-vestments/alb.toml"
+sha256 = "a93958e44711662b689cae79e44a807af10f58c51afaeb41f6916109097eff91"
+kind = "shared-source-or-render"
+owners = ["owner.liturgy.roman-rite.1962.roman-sanctuary-dictionary"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/shared/objects/priestly-vestments/amice.toml"
+sha256 = "7a1f18e4f270357335ae119e42ae0082f9cbc9053d7065a72a27f9c1612aabf5"
+kind = "shared-source-or-render"
+owners = ["owner.liturgy.roman-rite.1962.roman-sanctuary-dictionary"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/shared/objects/priestly-vestments/biretta-and-zucchetto.toml"
+sha256 = "8ff428b9b4572b1abed8f1effdb386f90a4f5bddb9f466dac7d3f8409773f06b"
+kind = "shared-source-or-render"
+owners = ["owner.liturgy.roman-rite.1962.roman-sanctuary-dictionary"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/shared/objects/priestly-vestments/chasuble.toml"
+sha256 = "de5d38a6e0dfbca4cfc79ce9e04f660d880145350d2834d66c339ea735b16bf2"
+kind = "shared-source-or-render"
+owners = ["owner.liturgy.roman-rite.1962.roman-sanctuary-dictionary"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/shared/objects/priestly-vestments/cincture.toml"
+sha256 = "c6bdba5a377f0df3470e64b838a12c830b300827fbdf17acdf35e692175e1d19"
+kind = "shared-source-or-render"
+owners = ["owner.liturgy.roman-rite.1962.roman-sanctuary-dictionary"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/shared/objects/priestly-vestments/cope.toml"
+sha256 = "17eac3b43a3393d71692b92669d1fd2d2f06795ca86f9c3e4c28e4f1d22e1e67"
+kind = "shared-source-or-render"
+owners = ["owner.liturgy.roman-rite.1962.roman-sanctuary-dictionary"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/shared/objects/priestly-vestments/maniple.toml"
+sha256 = "05bad075140989688ab95dba538826798082b1ff47e006348df059c5ea4db7b9"
+kind = "shared-source-or-render"
+owners = ["owner.liturgy.roman-rite.1962.roman-sanctuary-dictionary"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/shared/objects/priestly-vestments/stole.toml"
+sha256 = "9ea374c70fc821cab8fe65384608e29a41cad7d11ea49cbf342a4eda39a6147a"
+kind = "shared-source-or-render"
+owners = ["owner.liturgy.roman-rite.1962.roman-sanctuary-dictionary"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/shared/objects/related-ceremonies/processional-canopy-and-ombrellino.toml"
+sha256 = "7a075d3d9b4b5046010a12072e28222c83b5752c5dc730f6eddacf16fa4c9e2f"
+kind = "shared-source-or-render"
+owners = ["owner.liturgy.roman-rite.1962.roman-sanctuary-dictionary"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/shared/objects/requiem/catafalque-pall.toml"
+sha256 = "f01cb928bcc55ebf2eb85e474fcc654ba17310db22b167503f05bab266b27fa5"
+kind = "shared-source-or-render"
+owners = ["owner.liturgy.roman-rite.1962.roman-sanctuary-dictionary"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/shared/objects/sacred-vessels/chalice.toml"
+sha256 = "a9d051184dc249e9ab379930cdc05ce6a0cb53166060d21d72ce5c66d2f54690"
+kind = "shared-source-or-render"
+owners = ["owner.liturgy.roman-rite.1962.roman-sanctuary-dictionary"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/shared/objects/sacred-vessels/ciborium-and-pyx.toml"
+sha256 = "218e1bf3d7c487b01578c167d81cc87c1455a779b4a8f3a058e23ec1bac1cc18"
+kind = "shared-source-or-render"
+owners = ["owner.liturgy.roman-rite.1962.roman-sanctuary-dictionary"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/shared/objects/sacred-vessels/communion-paten.toml"
+sha256 = "eb5c44aadd699e0b4fea79432cd3aac3d64a0ad3dece86e5580d2371342de288"
+kind = "shared-source-or-render"
+owners = ["owner.liturgy.roman-rite.1962.roman-sanctuary-dictionary"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/shared/objects/sacred-vessels/monstrance-and-lunette.toml"
+sha256 = "21bca84369ba0fda6a5860b6d07d754e41840181f7cce61ed42b329d64f4ab26"
+kind = "shared-source-or-render"
+owners = ["owner.liturgy.roman-rite.1962.roman-sanctuary-dictionary"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/shared/objects/sacred-vessels/paten.toml"
+sha256 = "8aaf52ea09c47a9c5d8bfc5f72ae4e1bdfc487c6ce9cf51f3b5b4c948774f0fd"
+kind = "shared-source-or-render"
+owners = ["owner.liturgy.roman-rite.1962.roman-sanctuary-dictionary"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/shared/objects/servers-ministers-and-choir/acolyte-candlesticks-and-torch.toml"
+sha256 = "b988da0d55dd0c80b57b6b7f3c58164a5a06f2342d7471390a0870bcae244448"
+kind = "shared-source-or-render"
+owners = ["owner.liturgy.roman-rite.1962.roman-sanctuary-dictionary"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/shared/objects/servers-ministers-and-choir/cassock.toml"
+sha256 = "cccf2fb8d84124409528acfc0738202b34a62557cdcd792a586a56c67ccbec7d"
+kind = "shared-source-or-render"
+owners = ["owner.liturgy.roman-rite.1962.roman-sanctuary-dictionary"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/shared/objects/servers-ministers-and-choir/processional-cross.toml"
+sha256 = "c0b308df27c4f7cd1b517b2fed99892590c615e3245b7cb62c1181beaa9d8c4d"
+kind = "shared-source-or-render"
+owners = ["owner.liturgy.roman-rite.1962.roman-sanctuary-dictionary"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/shared/objects/servers-ministers-and-choir/surplice.toml"
+sha256 = "d3fd02774c43976b902953376440705bc22482fedca58f6ff5f9d814c76a9859"
+kind = "shared-source-or-render"
+owners = ["owner.liturgy.roman-rite.1962.roman-sanctuary-dictionary"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/shared/objects/service-objects/altar-bells-and-crotalus.toml"
+sha256 = "ecaf4b81d63189c5869334a1650bea82f129f95abf429c6b3940eb50844dc891"
+kind = "shared-source-or-render"
+owners = ["owner.liturgy.roman-rite.1962.roman-sanctuary-dictionary"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/shared/objects/service-objects/aspersorium-aspergillum.toml"
+sha256 = "842df17434caa62c7c9a1cadd2583c9d5588713d3a16c346dd20b258ebc01bd3"
+kind = "shared-source-or-render"
+owners = ["owner.liturgy.roman-rite.1962.roman-sanctuary-dictionary"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/shared/objects/service-objects/cruets-and-lavabo-dish.toml"
+sha256 = "48ee4fabd35e2d902ed5d19fa763dae27a7f49744d53d24be74f288028faa3c7"
+kind = "shared-source-or-render"
+owners = ["owner.liturgy.roman-rite.1962.roman-sanctuary-dictionary"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/shared/publication-shell.tex"
+sha256 = "9a7cf92c61df0d09e1b91d915996eb00d04d1f7327e3f7f27109279bb7dd8245"
+kind = "shared-source-or-render"
+owners = ["owner.liturgy.roman-rite.1962.roman-sanctuary-dictionary"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/shared/schema/edition-selections.toml"
+sha256 = "32538216cfccf07def8938394f47a75f6b5d9388e14582a58bedcdeccf411a5c"
+kind = "shared-source-or-render"
+owners = ["owner.liturgy.roman-rite.1962.roman-sanctuary-dictionary"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/shared/schema/inventory-schema.toml"
+sha256 = "93a6e7725ab449f881813eafb37b280399d0ddebf1459c6af4e84b48635c05db"
+kind = "shared-source-or-render"
+owners = ["owner.liturgy.roman-rite.1962.roman-sanctuary-dictionary"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/shared/schema/object-record-api.tex"
+sha256 = "fb386523faa55b5370ee76a4e569cc455beccf8003dde6d87c499c1201146f7b"
+kind = "shared-source-or-render"
+owners = ["owner.liturgy.roman-rite.1962.roman-sanctuary-dictionary"]
+
+[[files]]
 path = "src/gemini/liturgy/roman-rite/1962/seasons/advent/format.tex"
 sha256 = "99311724c4fecfdad2cfe423cd1219e701706c05aa916a6c4f5c7f108320542f"
 kind = "rendered-content"
@@ -5544,13 +7021,13 @@ owners = ["liturgy/roman-rite/1962/seasons/advent"]
 
 [[files]]
 path = "src/gemini/liturgy/roman-rite/1962/seasons/advent/sections/04-prayer-home-and-mercy.tex"
-sha256 = "d3efe035dad54143b602393736e751243165c1cc9d2aca49c2ef9b3eb1d704a5"
+sha256 = "d3a5a325f89b7b7a3cc9c4c75d56295db22cc6755daf38dd676f531352974321"
 kind = "rendered-content"
 owners = ["liturgy/roman-rite/1962/seasons/advent"]
 
 [[files]]
 path = "src/gemini/liturgy/roman-rite/1962/seasons/advent/sections/05-penance-confession-and-law.tex"
-sha256 = "e4dee7cd41343fc86e4ae2ed9d954a4eaa580571b295cce518d10224acd1d295"
+sha256 = "b5ffd32716ad551932d944b57e29fe3bafe77f6554a5a318e55540a729ef3bdb"
 kind = "rendered-content"
 owners = ["liturgy/roman-rite/1962/seasons/advent"]
 
@@ -5610,7 +7087,7 @@ owners = ["liturgy/roman-rite/1962/seasons/advent"]
 
 [[files]]
 path = "src/gemini/liturgy/roman-rite/1962/seasons/advent/sections/95-about-this-book.tex"
-sha256 = "14fd30fb8f47d177f10a7e33dd3c7bc3319b11fe594a9bf7d2b8d8af9262906c"
+sha256 = "193403e88ee82c1a1d6fda997114e34190c12e3ad44f4720035cebc5a2078ac8"
 kind = "rendered-content"
 owners = ["liturgy/roman-rite/1962/seasons/advent"]
 
@@ -5694,7 +7171,7 @@ owners = ["liturgy/roman-rite/1962/seasons/christmas"]
 
 [[files]]
 path = "src/gemini/liturgy/roman-rite/1962/seasons/christmas/sections/04-prayer-home-and-feasting.tex"
-sha256 = "bb6c2494946cdb504b1d73502b06d49f794a63e59bc5e8a881ecdfa96d5d88bb"
+sha256 = "fb0cd1ec6d8e423d3c1a82276fcd557b50cedfa311e6f7eb840430e70c7afe30"
 kind = "rendered-content"
 owners = ["liturgy/roman-rite/1962/seasons/christmas"]
 
@@ -5760,7 +7237,7 @@ owners = ["liturgy/roman-rite/1962/seasons/christmas"]
 
 [[files]]
 path = "src/gemini/liturgy/roman-rite/1962/seasons/christmas/sections/95-about-this-book.tex"
-sha256 = "8dc951e1a50e55cf4848c5bf0b7c75ba2bd77a796a49740d98db17e8a869ba1b"
+sha256 = "1b38494c5cd56bf0b212a10a728943326c7dd0ea278e79596164a54a7e192889"
 kind = "rendered-content"
 owners = ["liturgy/roman-rite/1962/seasons/christmas"]
 
@@ -5775,6 +7252,114 @@ path = "src/gemini/liturgy/roman-rite/1962/seasons/christmas/web-edition.toml"
 sha256 = "7caa54ef52b2922dda311b1fdd33c658aeb5042190262906ee5c126604fd8aca"
 kind = "rendered-content"
 owners = ["liturgy/roman-rite/1962/seasons/christmas"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/comparative/two-missals-one-sacrifice/format.tex"
+sha256 = "3621dd3970b9a4409d68a6f85757e65873bc2f62de6d27d7dc0ab0b088cf5cd1"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/comparative/two-missals-one-sacrifice"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/comparative/two-missals-one-sacrifice/main.tex"
+sha256 = "01ffb4dcccfd4ec3fb4cc6776058dfdf93ef0611dfec4503596b6aa555393db9"
+kind = "publication-main"
+owners = ["liturgy/roman-rite/comparative/two-missals-one-sacrifice"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/comparative/two-missals-one-sacrifice/publication.toml"
+sha256 = "69f6129800023c8270662a08fd517f3030d9b3a9381f2d1c06bc5b0b8911442e"
+kind = "publication-contract"
+owners = ["liturgy/roman-rite/comparative/two-missals-one-sacrifice"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/comparative/two-missals-one-sacrifice/research/cold-review.md"
+sha256 = "6ed68a538b512d1f4a455375b3897635e49f182f0d15bf00387bb7e6583b3d65"
+kind = "research-record"
+owners = ["liturgy/roman-rite/comparative/two-missals-one-sacrifice"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/comparative/two-missals-one-sacrifice/research/edition-manifest.md"
+sha256 = "6628becf7fc1afe96ed3cbb16fd8c6ac4b8b4ad06fa6c7b027afe6b552d5f038"
+kind = "research-record"
+owners = ["liturgy/roman-rite/comparative/two-missals-one-sacrifice"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/comparative/two-missals-one-sacrifice/research/scope.md"
+sha256 = "bca1a6763ec778f9df45532a52f7e6cf26eb8c5d1856046c14883bad6f0b9d66"
+kind = "research-scope"
+owners = ["liturgy/roman-rite/comparative/two-missals-one-sacrifice"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/comparative/two-missals-one-sacrifice/research/sequence-inventory.md"
+sha256 = "0dcd45cdfb7643d27dc3bd9f0d9a9cd5c93892cd5e39b0d211302efd6bc643c4"
+kind = "research-record"
+owners = ["liturgy/roman-rite/comparative/two-missals-one-sacrifice"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/comparative/two-missals-one-sacrifice/research/source-audit.md"
+sha256 = "a28dd66a833bc51fbf76aec963309ccf983272e5594183af70b25fd61176d148"
+kind = "legacy-source-audit"
+owners = ["liturgy/roman-rite/comparative/two-missals-one-sacrifice"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/comparative/two-missals-one-sacrifice/research/source-bindings.toml"
+sha256 = "3fa5082597e19e2a434f1769368218b6677f706f86a7cc9e464bb40cfc781114"
+kind = "source-binding"
+owners = ["liturgy/roman-rite/comparative/two-missals-one-sacrifice"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/comparative/two-missals-one-sacrifice/sections/01-one-sacrifice.tex"
+sha256 = "7a9ffb248c8781c17ce1309215c74622b83ef67af4f289224de2bb7fbbc6b1e9"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/comparative/two-missals-one-sacrifice"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/comparative/two-missals-one-sacrifice/sections/02-historical-arc.tex"
+sha256 = "8a0fac89b63eb9f8cf784b1a4c77dec90f6f690a05fdcdc25095c5a23c40c60a"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/comparative/two-missals-one-sacrifice"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/comparative/two-missals-one-sacrifice/sections/03-synoptic-order-of-mass.tex"
+sha256 = "98bd05a2dc5b171a4c79e8443a6f110f5fa2704449b4e22116b4f07e13a90911"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/comparative/two-missals-one-sacrifice"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/comparative/two-missals-one-sacrifice/sections/04-lectionary-calendar-posture-language.tex"
+sha256 = "6eb1c2ccb0a02b8de9744706399b87321817d758c4aad25b5c1018815bf6c2c4"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/comparative/two-missals-one-sacrifice"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/comparative/two-missals-one-sacrifice/sections/05-validity-and-canonical-discipline.tex"
+sha256 = "2b0d1bb59aa453da3d76bf26d5aa86bb25eca45b22dba2b6c21d53951a5e1991"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/comparative/two-missals-one-sacrifice"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/comparative/two-missals-one-sacrifice/sections/06-synthesis.tex"
+sha256 = "bcab1191c0aaa551d0f7a261f34a1e3f43bd2839698386c9cf32d7c5a1bd9d73"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/comparative/two-missals-one-sacrifice"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/comparative/two-missals-one-sacrifice/sections/90-scope-and-qualifications.tex"
+sha256 = "111b015b504911c760e2c4e48132979d8540fd8a837ed8acbf32b5dc12f7948e"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/comparative/two-missals-one-sacrifice"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/comparative/two-missals-one-sacrifice/sections/99-references.tex"
+sha256 = "01b9a7fd7d8c3e1cc44f4e00494bd07e4784db349f4743596e18b7421b1e7c75"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/comparative/two-missals-one-sacrifice"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/comparative/two-missals-one-sacrifice/web-edition.toml"
+sha256 = "12df243e7757ac11cb61922ad2594662d6cc41948c47a1ed3b362e8350101b9a"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/comparative/two-missals-one-sacrifice"]
 
 [[files]]
 path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/roman-sanctuary-dictionary/altar-server/format.tex"
@@ -5808,7 +7393,7 @@ owners = ["liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference
 
 [[files]]
 path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/roman-sanctuary-dictionary/altar-server/sections/00-server-key-and-sanctuary.tex"
-sha256 = "1e5439d34b7c749e29728c24515dce1d80adecc57d57505234ba5dea573f0103"
+sha256 = "f8d9a9aead0fb86c1e329c18f77660608d620a7b25b21ab4565f6f5a744afcd0"
 kind = "rendered-content"
 owners = ["liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/roman-sanctuary-dictionary/altar-server"]
 
@@ -5880,7 +7465,7 @@ owners = ["liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference
 
 [[files]]
 path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/roman-sanctuary-dictionary/comprehensive/sections/00-key-and-sanctuary.tex"
-sha256 = "b7403fd984521c74d1dc68b9a4372070a20f4af05d1882e64bf587bcdfb82d75"
+sha256 = "34d64f4c1d2ad469bc5f3970199ce84382530fb4e7066e469938704a848d0124"
 kind = "rendered-content"
 owners = ["liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/roman-sanctuary-dictionary/comprehensive"]
 
@@ -5988,7 +7573,7 @@ owners = ["liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference
 
 [[files]]
 path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/roman-sanctuary-dictionary/general-reader/sections/00-sanctuary-and-furnishings.tex"
-sha256 = "4cfe4f59eb05fd83e8b8dff5969b5a64aaa34f4c08796d26f7a88df64d17963f"
+sha256 = "30b8ea73b134819ec55744fb066f926784253a23864afd8ac4bedba3469acc09"
 kind = "rendered-content"
 owners = ["liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/roman-sanctuary-dictionary/general-reader"]
 
@@ -6114,7 +7699,7 @@ owners = ["liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference
 
 [[files]]
 path = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/roman-sanctuary-dictionary/sacristan/sections/00-sacristan-key-and-sanctuary.tex"
-sha256 = "ade18dbf8f5b4b0ce0b76993c947f58fd93d1865f2f462fd1a74926cc8b23b3e"
+sha256 = "2300fe2a5245ad50b4271e0c2cccee51d867f1d6c4fcfcd94a66c27725e95b06"
 kind = "rendered-content"
 owners = ["liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/roman-sanctuary-dictionary/sacristan"]
 
@@ -7823,6 +9408,150 @@ kind = "rendered-content"
 owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/advent"]
 
 [[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/christmas/format.tex"
+sha256 = "eb48aa5435dc42ad31c13603b46594c62b90bd0d6bdcf7c32d9927ac28411358"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/christmas"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/christmas/main.tex"
+sha256 = "8946e48b306abcf80761a6ca952be8b7e16bb71fe3e93e039f1a92325fd601d6"
+kind = "publication-main"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/christmas"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/christmas/publication.toml"
+sha256 = "929945cbd98406cac92a27bfd4104de0ca7d2cac0bb5b3331be5e4750fdc3b46"
+kind = "publication-contract"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/christmas"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/christmas/research/calendar-verification.md"
+sha256 = "759c2ba8003c772534883b0edf4fcc57a99eb71003b6b445f018916dc3586917"
+kind = "research-record"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/christmas"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/christmas/research/cold-review.md"
+sha256 = "10df554474550f1108743785fcb6eca87514c19747eb4c561fd9069174b40b65"
+kind = "research-record"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/christmas"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/christmas/research/scope.md"
+sha256 = "c0c5f5fb84082d6942b13ef6cb4e5e83cdfb5abb8922eb82e16405a5b4a073be"
+kind = "research-scope"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/christmas"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/christmas/research/source-audit.md"
+sha256 = "43504ca1252420764a98942e406eedd386108ddee704469bf1835d50242924c1"
+kind = "legacy-source-audit"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/christmas"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/christmas/research/source-bindings.toml"
+sha256 = "22f56a85ae6a7db4e31df269fd4055a85799f840fd72b01cd0968a942dd9b549"
+kind = "source-binding"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/christmas"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/christmas/sections/01-entering-christmas-time.tex"
+sha256 = "699fe841ecfe1c36c0056b4599853fc752435a432c01c313a875853af7df572b"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/christmas"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/christmas/sections/02-mystery-of-incarnation-and-manifestation.tex"
+sha256 = "94af1fa0a7250f1df5341b6916face6fb3057341fd671a2e47b33b0e69616f77"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/christmas"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/christmas/sections/03-history-from-rome-to-third-edition.tex"
+sha256 = "303cd10072578fcafa756328332f2ace8d4ac60f1e7a99acbcae1fba94039001"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/christmas"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/christmas/sections/04-mass-hours-home-and-law.tex"
+sha256 = "10b82d39a9e6027e07433cb341633761be2bc40745de4e765d685014034b8d01"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/christmas"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/christmas/sections/05-four-masses-of-the-nativity.tex"
+sha256 = "617293603ed1b919aaedc92a59c06b7cc6488e9144f9f49e2d16e62a4ca30890"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/christmas"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/christmas/sections/06-octave-and-companions-of-christ.tex"
+sha256 = "5c91a8792027832263632f17008e24aa21bef0f8739dd43ea58528738494b022"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/christmas"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/christmas/sections/07-holy-family.tex"
+sha256 = "4c4bee4f0e89babaaa9779d615d8c7f666f97b53b92700268676c2450b7a3cbf"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/christmas"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/christmas/sections/08-mary-mother-of-god.tex"
+sha256 = "39b87ad6de99a41661e43f1e9a2c2fb83c3b85f746e17a0104b5071941e7fd58"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/christmas"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/christmas/sections/09-days-before-epiphany-and-second-sunday.tex"
+sha256 = "d974d02546ba43b88f0c4112e0c4db56d8c15bee00e3499f701a1ee3a073f095"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/christmas"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/christmas/sections/10-epiphany-of-the-lord.tex"
+sha256 = "121888c8740df45ee1f278561735c5318e9197b619fa98c0a602f084b1eb7f1e"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/christmas"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/christmas/sections/11-after-epiphany-and-baptism-of-the-lord.tex"
+sha256 = "77a72bd0fd6588a3639d5a792587b5b97c4c87067d67bd2346b6c73c79386001"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/christmas"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/christmas/sections/90-daily-course.tex"
+sha256 = "d257e559501ff5d161a72ee87f358e5556980287dee60fe672156a1ecf8867fc"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/christmas"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/christmas/sections/92-received-prayers.tex"
+sha256 = "335fe4715669b15382ce6e88e7fea8325a7ee98db36244cde2df39af1e4e47c0"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/christmas"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/christmas/sections/95-about-this-book.tex"
+sha256 = "b344032aa9736d4e249a079a5284c581483c16cda1961b4ae88e8e2921037182"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/christmas"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/christmas/sections/99-references.tex"
+sha256 = "8b3be3ff8989139851e6845ed15f550f89fc35648c34648dd74c48ca4cfe4d5b"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/christmas"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/christmas/web-edition.toml"
+sha256 = "40ba0509fc9517bdbac047765bc6ebaf44b5da52333105fcb636497b88e93203"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/christmas"]
+
+[[files]]
 path = "src/gemini/theology/angelology/appendices/01-orders-and-orderings.tex"
 sha256 = "bdb59e10af066da2c2012c0435f3b178ae12f86811d72cee573d7dcb4f36d4d7"
 kind = "rendered-content"
@@ -8309,6 +10038,120 @@ kind = "rendered-content"
 owners = ["theology/mariology/ark-of-the-covenant"]
 
 [[files]]
+path = "src/gemini/theology/mariology/guadalupe/format.tex"
+sha256 = "4b88a0e8b1729948f581710d72db03288dd5fb8d642bd6adbdc2a2c40d25fc1a"
+kind = "rendered-content"
+owners = ["theology/mariology/guadalupe"]
+
+[[files]]
+path = "src/gemini/theology/mariology/guadalupe/main.tex"
+sha256 = "61f9dc1a36b4ea9717957bf213cd5253e811ec5a113591dabd82593b97bd0eac"
+kind = "publication-main"
+owners = ["theology/mariology/guadalupe"]
+
+[[files]]
+path = "src/gemini/theology/mariology/guadalupe/publication.toml"
+sha256 = "18a9c84be9fd17594b76fecbe15c110b57d2a4a99dcf930b5129a455b606cafc"
+kind = "publication-contract"
+owners = ["theology/mariology/guadalupe"]
+
+[[files]]
+path = "src/gemini/theology/mariology/guadalupe/research/artwork-audit.md"
+sha256 = "4603fd594225616c8caa91e2f8a04de0b8535c2eac61b6e8e9baa93fee9a3d1d"
+kind = "research-record"
+owners = ["theology/mariology/guadalupe"]
+
+[[files]]
+path = "src/gemini/theology/mariology/guadalupe/research/cold-review.md"
+sha256 = "5f5b145bcf86457ba737df0b4b18349a7c7d415003b96617e2cc7ae97fd88310"
+kind = "research-record"
+owners = ["theology/mariology/guadalupe"]
+
+[[files]]
+path = "src/gemini/theology/mariology/guadalupe/research/corpus-status.md"
+sha256 = "fabc028f68a3861e1407fba1cf09df1ed5256cd1b427a95592580a411c0d3d02"
+kind = "research-record"
+owners = ["theology/mariology/guadalupe"]
+
+[[files]]
+path = "src/gemini/theology/mariology/guadalupe/research/scope.md"
+sha256 = "b9f7241531d195e19352724736cafce192448df14b2c1221cb6fd7d6973e59eb"
+kind = "research-scope"
+owners = ["theology/mariology/guadalupe"]
+
+[[files]]
+path = "src/gemini/theology/mariology/guadalupe/research/source-audit.md"
+sha256 = "7fa45eef75b143613f93dd86ba0dd0ca3384d44ca84fe9aa14c52912ad9251bc"
+kind = "legacy-source-audit"
+owners = ["theology/mariology/guadalupe"]
+
+[[files]]
+path = "src/gemini/theology/mariology/guadalupe/research/source-bindings.toml"
+sha256 = "73e7f0ea5d38e26414615dd161c18d4b6fc3a4006c77fb058ccd32661feb3169"
+kind = "source-binding"
+owners = ["theology/mariology/guadalupe"]
+
+[[files]]
+path = "src/gemini/theology/mariology/guadalupe/sections/01-tepeyac-1531-and-the-evangelization-of-new-spain.tex"
+sha256 = "49b4282f16a40ed1c9fdde84a0427245ce8944d3125879697eae68b9a0174bb1"
+kind = "rendered-content"
+owners = ["theology/mariology/guadalupe"]
+
+[[files]]
+path = "src/gemini/theology/mariology/guadalupe/sections/02-documentary-strata-and-historical-criticism.tex"
+sha256 = "27b67429e4168ba4d073e30813c66f3956135cd5ca6d9fc90507173d2d4740c6"
+kind = "rendered-content"
+owners = ["theology/mariology/guadalupe"]
+
+[[files]]
+path = "src/gemini/theology/mariology/guadalupe/sections/03-inculturated-theology-of-the-nican-mopohua.tex"
+sha256 = "eb262f304b426c7123b618679612578ba7413ad3f4bd46a53312c0f12ea9de70"
+kind = "rendered-content"
+owners = ["theology/mariology/guadalupe"]
+
+[[files]]
+path = "src/gemini/theology/mariology/guadalupe/sections/04-the-sacred-image-iconography-and-claim-audit.tex"
+sha256 = "1005c85824bb9f6ae93112e1e0c6688e55460adce91decaa1cf5a4bb73b1eddc"
+kind = "rendered-content"
+owners = ["theology/mariology/guadalupe"]
+
+[[files]]
+path = "src/gemini/theology/mariology/guadalupe/sections/05-ecclesial-reception-papal-acts-and-canonical-status.tex"
+sha256 = "c78f5e6a75a8847524d65020bef4ab331bf76e98692e50a175d7b6a994ef60d7"
+kind = "rendered-content"
+owners = ["theology/mariology/guadalupe"]
+
+[[files]]
+path = "src/gemini/theology/mariology/guadalupe/sections/06-liturgy-and-devotion-of-12-december.tex"
+sha256 = "fed88314c9b82a22f47434db1d65a76fe418c63d5d88307c53b8dd29f84a7411"
+kind = "rendered-content"
+owners = ["theology/mariology/guadalupe"]
+
+[[files]]
+path = "src/gemini/theology/mariology/guadalupe/sections/07-status-and-evidence-synopsis.tex"
+sha256 = "2ba15e4dcfc43c9f18eb45ede60aad5b4051618df8354f7b0cfe565208d07643"
+kind = "rendered-content"
+owners = ["theology/mariology/guadalupe"]
+
+[[files]]
+path = "src/gemini/theology/mariology/guadalupe/sections/90-scope-and-qualifications.tex"
+sha256 = "9fe4bf8d43f15774f655ec354921ecf4c141bf8abdd68c23de21a0bacef797ee"
+kind = "rendered-content"
+owners = ["theology/mariology/guadalupe"]
+
+[[files]]
+path = "src/gemini/theology/mariology/guadalupe/sections/99-references.tex"
+sha256 = "ec6f1d97bff3c456b58c54148cc6d11097a9577c4e68fc610b9457e31b2037e1"
+kind = "rendered-content"
+owners = ["theology/mariology/guadalupe"]
+
+[[files]]
+path = "src/gemini/theology/mariology/guadalupe/web-edition.toml"
+sha256 = "b8929a5600b1c70c2ea9b50693b1b870b53dfb6d6fa525dc467f8b92f084a24e"
+kind = "rendered-content"
+owners = ["theology/mariology/guadalupe"]
+
+[[files]]
 path = "src/gemini/theology/mariology/immaculate-conception/format.tex"
 sha256 = "f1afd4d250150098c1bd598b035817ff0082c9fdc7796cc6d94caa808c840d35"
 kind = "rendered-content"
@@ -8421,6 +10264,30 @@ path = "src/gemini/theology/mariology/immaculate-conception/web-edition.toml"
 sha256 = "c86c4f0392b947315bb0a4f42a86a57714b6a16bf4cd1617fdde450c82bba4af"
 kind = "rendered-content"
 owners = ["theology/mariology/immaculate-conception"]
+
+[[files]]
+path = "src/gemini/theology/mariology/magnificat-icon/README.md"
+sha256 = "125bd03f337ee4a7ee62a515661fcc61220fbabf7af508df420396afd1b7b878"
+kind = "rendered-content"
+owners = ["owner.theology.mariology.magnificat-icon"]
+
+[[files]]
+path = "src/gemini/theology/mariology/magnificat-icon/research/iconographic-program-and-audit.md"
+sha256 = "94efd247345e4ec18eabe3b110262cbbf67ea6be83d29c9ffccc15b0b65695c8"
+kind = "research-record"
+owners = ["owner.theology.mariology.magnificat-icon"]
+
+[[files]]
+path = "src/gemini/theology/mariology/magnificat-icon/research/magnificat-theology.md"
+sha256 = "2bbc5fc3b3fa71721aeccccc5291f31e982dc31396893396fbb4511525628355"
+kind = "research-record"
+owners = ["owner.theology.mariology.magnificat-icon"]
+
+[[files]]
+path = "src/gemini/theology/mariology/magnificat-icon/research/scope.md"
+sha256 = "5a9708692a51c7f8fe7212c9a6607d1db27ff08183527c219650571835cd1cd5"
+kind = "research-scope"
+owners = ["owner.theology.mariology.magnificat-icon"]
 
 [[files]]
 path = "src/gemini/theology/mariology/rosary/format.tex"
@@ -8751,3 +10618,147 @@ path = "src/gemini/theology/sacraments/web-edition.toml"
 sha256 = "df5b76ec75f2fc804dd336fa0a6cbb0af7e337fe9779b7110f8406da7524f5b2"
 kind = "rendered-content"
 owners = ["theology/sacraments"]
+
+[[files]]
+path = "src/gemini/theology/virtues/appendices/90-scope.tex"
+sha256 = "1f299a9abdbdfd45dbb3aaca05c6f41f53b336089a05ed3305a22a66b8e01f45"
+kind = "rendered-content"
+owners = ["theology/virtues"]
+
+[[files]]
+path = "src/gemini/theology/virtues/appendices/95-synoptic-table.tex"
+sha256 = "e805f6b3cb6dbaa7ffbb8dc965e7d58f03c4f629a11b30659e8e3bdff3709bb8"
+kind = "rendered-content"
+owners = ["theology/virtues"]
+
+[[files]]
+path = "src/gemini/theology/virtues/appendices/99-references.tex"
+sha256 = "abb0d4f5e5e302fff810d71f35301677517c592380e3e1589f65d8775cd9f6a0"
+kind = "rendered-content"
+owners = ["theology/virtues"]
+
+[[files]]
+path = "src/gemini/theology/virtues/format.tex"
+sha256 = "ed9cbeb436362757d62a684a4e385834d7e932c269090719f369819540367e29"
+kind = "rendered-content"
+owners = ["theology/virtues"]
+
+[[files]]
+path = "src/gemini/theology/virtues/main.tex"
+sha256 = "b125d965a662033ea462bbc67fa1d5fc3f8e171ad69178c312fcc3d8675de18a"
+kind = "publication-main"
+owners = ["theology/virtues"]
+
+[[files]]
+path = "src/gemini/theology/virtues/publication.toml"
+sha256 = "480a6a79bf6c8b0108732680cc44090f5918e8f00405716ef00718b96c88242d"
+kind = "publication-contract"
+owners = ["theology/virtues"]
+
+[[files]]
+path = "src/gemini/theology/virtues/research/cold-review.md"
+sha256 = "6e54c3346fcc239004e73728c0f70d950c5abff37f4899ddb041d832bab842f4"
+kind = "research-record"
+owners = ["theology/virtues"]
+
+[[files]]
+path = "src/gemini/theology/virtues/research/scope.md"
+sha256 = "dce1e40c10313c049986cf43c1a1bf95d0d5bb194ab023bcfe82b1d8f8e75481"
+kind = "research-scope"
+owners = ["theology/virtues"]
+
+[[files]]
+path = "src/gemini/theology/virtues/research/source-audit.md"
+sha256 = "19a77b765717a01ecb218385a1992b97d191e6af9de8d64be8cb1ddba2b9542d"
+kind = "legacy-source-audit"
+owners = ["theology/virtues"]
+
+[[files]]
+path = "src/gemini/theology/virtues/research/source-bindings.toml"
+sha256 = "1afbbd8920bf564b292706c30482f2f419cece8b80b9849302651875e08b654a"
+kind = "source-binding"
+owners = ["theology/virtues"]
+
+[[files]]
+path = "src/gemini/theology/virtues/research/terminology-audit.md"
+sha256 = "0dad76c30ed15aa6ced1ab13c5543dcde365944d09f28aee3f30c850a16890aa"
+kind = "research-record"
+owners = ["theology/virtues"]
+
+[[files]]
+path = "src/gemini/theology/virtues/research/virtue-inventory.md"
+sha256 = "d9dc1c5328b855b0e55bcf4ddcc5a6f61c28ab908efe541441ae655db9630c53"
+kind = "research-record"
+owners = ["theology/virtues"]
+
+[[files]]
+path = "src/gemini/theology/virtues/sections/01-foundations.tex"
+sha256 = "e0e9dcbd5a3d0edba0f7ee7ce4e5fa2cbe1a2fdd686a6a9652826c030aab5d6b"
+kind = "rendered-content"
+owners = ["theology/virtues"]
+
+[[files]]
+path = "src/gemini/theology/virtues/sections/02-theological-virtues.tex"
+sha256 = "130eed1ebae8155d723d90e0e7582100d712cb676fd6a56a70e108b0adf45fd6"
+kind = "rendered-content"
+owners = ["theology/virtues"]
+
+[[files]]
+path = "src/gemini/theology/virtues/sections/03-four-cardinal-virtues.tex"
+sha256 = "5fe0339ae4c287f7bd56353aa777d21313b83632e6d37e0553a435fe99841923"
+kind = "rendered-content"
+owners = ["theology/virtues"]
+
+[[files]]
+path = "src/gemini/theology/virtues/sections/04-prudence.tex"
+sha256 = "fa657ea450548c3be5fa3e7a66987113c7c29715135fc6e46e063e7679649936"
+kind = "rendered-content"
+owners = ["theology/virtues"]
+
+[[files]]
+path = "src/gemini/theology/virtues/sections/05-justice.tex"
+sha256 = "86770ae221d10ccbb188245dfa09ad9bd8c48971f7d09214e6a7f44741ac86a9"
+kind = "rendered-content"
+owners = ["theology/virtues"]
+
+[[files]]
+path = "src/gemini/theology/virtues/sections/06-fortitude.tex"
+sha256 = "66634161a212a06ad4584ce03fc09570661f2d0f7f57f0c536b74813fef87298"
+kind = "rendered-content"
+owners = ["theology/virtues"]
+
+[[files]]
+path = "src/gemini/theology/virtues/sections/07-temperance.tex"
+sha256 = "96480f78b93ea1ef708c073457e71abb1797bcde6beb5ad570f5939fc3129c3a"
+kind = "rendered-content"
+owners = ["theology/virtues"]
+
+[[files]]
+path = "src/gemini/theology/virtues/sections/08-residual-moral-virtues.tex"
+sha256 = "0d6d362bb44090e029bf224c772a5aa4b8dcf13b47543896b0a7179d79c85e06"
+kind = "rendered-content"
+owners = ["theology/virtues"]
+
+[[files]]
+path = "src/gemini/theology/virtues/sections/09-intellectual-virtues.tex"
+sha256 = "5318b17bb90300ccd4f6059f525fa1631dad0147826a51ea2c7c2fcf541d23df"
+kind = "rendered-content"
+owners = ["theology/virtues"]
+
+[[files]]
+path = "src/gemini/theology/virtues/sections/10-qualified-states-and-boundaries.tex"
+sha256 = "48218de4bb7c0212a7018987c1d7f0348d6579c8959b8e19a469434543de5921"
+kind = "rendered-content"
+owners = ["theology/virtues"]
+
+[[files]]
+path = "src/gemini/theology/virtues/sections/11-formation-and-synthesis.tex"
+sha256 = "8d3d9b7673ce15cbb67e78cab7e4bdb215e0ecbdbedbead9bd6e5dd82c892dc1"
+kind = "rendered-content"
+owners = ["theology/virtues"]
+
+[[files]]
+path = "src/gemini/theology/virtues/web-edition.toml"
+sha256 = "e55d1f2aefc4f38e9b3e6ba1de8692de487c98f73c1631aa3d9f9bbd127d16ad"
+kind = "rendered-content"
+owners = ["theology/virtues"]

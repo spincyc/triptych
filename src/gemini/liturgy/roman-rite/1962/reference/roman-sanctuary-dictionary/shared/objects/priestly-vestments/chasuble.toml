@@ -1,0 +1,149 @@
+schema_version = 1
+id = "obj-chasuble"
+workflow_state = "publication-ready"
+presentation_mode = "illustrated"
+preferred_english_name = "Chasuble"
+latin_headword = "Casula seu planeta"
+alternate_english_names = ["Mass vestment", "Fiddleback chasuble", "Conical chasuble"]
+alternate_latin_names = ["Planeta", "Casula"]
+sort_name = "06 Chasuble"
+categories = ["priestly-vestments"]
+periods = ["roman-1962-horizon"]
+statuses = ["universal-roman"]
+ceremonies = ["low-mass", "missa-cantata", "solemn-mass", "pontifical-mass", "requiem-mass", "nuptial-mass"]
+confusable_with = ["obj-cope", "obj-dalmatic", "obj-folded-chasuble"]
+related_objects = ["obj-cope", "obj-dalmatic", "obj-folded-chasuble"]
+pronunciation_key = "KAH-zoo-lah"
+
+[presence]
+locations = ["Outermost Mass vestment worn exclusively by the celebrating priest or bishop"]
+contexts = ["Proper sacrificial vestment of Mass in white, red, green, violet, rose, or black"]
+composition_ids = ["plt-10-outer-vestments"]
+local_variability = "possible"
+
+[handling]
+ordinary_handlers = ["priest", "bishop", "acolyte", "deacon", "sacristan"]
+server_relation = "handles"
+prepares = ["sacristan"]
+warnings = ["When lifting the rear hem of the chasuble at the Elevations, grasp only the lower border gently without tugging the celebrant backward."]
+
+[audience_relevance]
+altar_server = "required"
+sacristan = "required"
+mc_trainer = "required"
+general_reader = "required"
+pontifical = "required"
+
+[[claims]]
+id = "clm-chasuble-01-identity"
+kind = "identity"
+text = "The sleeveless outermost liturgical garment worn exclusively by the celebrating priest or bishop for the Sacrifice of the Mass (top left and top right)."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-rs-chas", "src-rg-chas"]
+as_of = 1962-06-23
+
+[[claims]]
+id = "clm-chasuble-02-appearance"
+kind = "appearance"
+text = "Encountered in the 1962 Roman Rite in two principal lawful shapes: the stiffened cut-back Roman (fiddleback) form with front tau and rear pillar orphrey, and the fuller draped classical or Gothic form with Y-shaped orphreys."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-braun-chas"]
+as_of = 1962-06-23
+
+[[claims]]
+id = "clm-chasuble-03-liturgical-use"
+kind = "liturgical-use"
+text = "Put on last over the stole while praying Domine, qui dixisti: Iugum meum suave est; the server or deacon lifts its rear hem gently during the Elevations of the Host and Chalice."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-rs-chas"]
+as_of = 1962-06-23
+
+[[claims]]
+id = "clm-chasuble-04-ceremonial-presence"
+kind = "ceremonial-presence"
+text = "Universally required for Mass in the liturgical color of the day; never worn outside Mass."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-rg-chas"]
+as_of = 1962-06-23
+
+[[claims]]
+id = "clm-chasuble-05-symbolism"
+kind = "symbolism"
+text = "Signifies charity covering all other virtues and the sweet yoke of Christ borne by His priest."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-rs-chas", "src-gihr-chas"]
+as_of = 1962-06-23
+
+[[variants]]
+id = "var-chasuble-roman"
+preferred_name = "Roman (Fiddleback) Chasuble"
+latin_name = "Planeta Romana"
+distinguishing_features = "Cut narrower across the chest and arms with stiffened buckram interlining, a front tau orphrey, and a vertical rear pillar orphrey (top left)."
+status = "universal-roman"
+source_ids = ["src-braun-chas"]
+artwork_ids = ["art-10-outer-vestments"]
+
+[[variants]]
+id = "var-chasuble-conical"
+preferred_name = "Classical (Ample / Gothic) Chasuble"
+latin_name = "Casula ampla"
+distinguishing_features = "Unstiffened wide draped cloth falling in soft folds over the forearms with Y-shaped or pillar orphreys (top right)."
+status = "universal-roman"
+source_ids = ["src-braun-chas"]
+artwork_ids = ["art-10-outer-vestments"]
+
+[[sources]]
+id = "src-rs-chas"
+binding = "edition.catholic-church.missale-romanum.vatican-typica-1962"
+locus = "Ritus servandus I.3; VIII.6"
+role = "governing-liturgical-book"
+verification_state = "claim-verified"
+checked_on = 2026-12-03
+
+[[sources]]
+id = "src-rg-chas"
+binding = "edition.catholic-church.rubricae-breviarii-et-missalis-romani.latin-missale-romanum-vatican-typica-1962"
+locus = "Rubricae generales 117-137"
+role = "governing-liturgical-book"
+verification_state = "claim-verified"
+checked_on = 2026-12-03
+
+[[sources]]
+id = "src-braun-chas"
+binding = "edition.joseph-braun.die-liturgische-gewandung.herder-1907"
+locus = "ch. II (Die Kasel)"
+role = "specialist-secondary"
+verification_state = "claim-verified"
+checked_on = 2026-12-03
+
+[[sources]]
+id = "src-gihr-chas"
+binding = "edition.nikolaus-gihr.the-holy-sacrifice-of-the-mass.b-herder-english-1902-sixth-german"
+locus = "ch. III, §43 (The Chasuble)"
+role = "specialist-secondary"
+verification_state = "claim-verified"
+checked_on = 2026-12-03
+
+[[artwork]]
+id = "art-10-outer-vestments"
+view = "comparison"
+asset = "shared/artwork/graphite/rsd-art-10-outer-vestments.png"
+review_state = "approved"
+depicts = ["obj-chasuble", "obj-cope", "obj-biretta-and-zucchetto"]
+scale_mode = "not-to-common-scale"
+render_owner = "obj-chasuble"
+
+[[audience_note]]
+audience = "altar-server"
+text = "Lift the bottom edge of the chasuble lightly with your left hand at the Elevations while ringing the bell cleanly with your right."
+claim_ids = ["clm-chasuble-03-liturgical-use"]
+
+[[audience_note]]
+audience = "sacristan"
+text = "Lay chasubles flat in wide drawers rather than on narrow wire hangers so shoulder seams and brocade orphreys stay uncreased."
+claim_ids = ["clm-chasuble-02-appearance"]
+
+[[audience_note]]
+audience = "general-reader"
+text = "Only the celebrating priest or bishop wears this sleeveless outermost vestment, marking him as the one offering the Sacrifice of the Mass."
+claim_ids = ["clm-chasuble-04-ceremonial-presence"]

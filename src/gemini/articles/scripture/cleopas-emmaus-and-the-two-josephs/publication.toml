@@ -1,0 +1,36 @@
+[document]
+type = 'article-v1'
+pdftitle = 'Cleopas, Emmaus, and the Two Josephs'
+pdfsubject = 'Catholic scriptural study of Luke 24:13-35, Clopas the brother of Saint Joseph in Hegesippus and Eusebius, the typology of the Old Testament Joseph in Genesis 37-50, and the hidden recognition at the breaking of bread'
+kicker = 'Scripture'
+subkicker = 'A Single-Passage Study'
+title = 'Cleopas, Emmaus, and the Two Josephs'
+subtitle = "Luke 24:13--35, St.~Joseph's Brother, and the Recognition of Genesis 42--45"
+note = 'Scope, textual limits, and source qualifications appear in the terminal appendix.'
+emergencystretch = '2.5em'
+
+[document.main]
+notes = 'endnotes'
+body = [
+  'sections/01-strangers-on-the-emmaus-road',
+  'sections/02-moses-the-prophets-and-the-breaking-of-bread',
+  'sections/03-clopas-hegesippus-and-saint-josephs-brother',
+  'sections/04-joseph-of-egypt-type-of-christ',
+  'sections/05-two-josephs-guardians-of-the-bread',
+  'sections/06-the-hidden-recognition-genesis-and-emmaus',
+  'sections/07-holding-history-and-wonder-together',
+  '\clearpage',
+]
+appendices = [
+  { source = 'sections/80-lexicon-and-witness-register', roles = ['lexicon-register'] },
+  { source = 'sections/90-scope', roles = ['scope-appendix'] },
+  { source = 'sections/95-references', roles = ['references'] },
+]
+
+[[structure]]
+role = 'source-bindings'
+source = 'research/source-bindings.toml'
+
+[[structure]]
+role = 'artwork-audit'
+source = 'research/artwork-audit.md'

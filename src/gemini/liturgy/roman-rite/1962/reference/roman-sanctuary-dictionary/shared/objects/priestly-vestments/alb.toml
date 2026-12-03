@@ -1,0 +1,124 @@
+schema_version = 1
+id = "obj-alb"
+workflow_state = "publication-ready"
+presentation_mode = "illustrated"
+preferred_english_name = "Alb"
+latin_headword = "Alba"
+alternate_english_names = ["Linen alb"]
+alternate_latin_names = ["Tunica talaris linea"]
+sort_name = "02 Alb"
+categories = ["priestly-vestments"]
+periods = ["roman-1962-horizon"]
+statuses = ["universal-roman"]
+ceremonies = ["low-mass", "missa-cantata", "solemn-mass", "pontifical-mass", "requiem-mass", "nuptial-mass"]
+confusable_with = ["obj-surplice"]
+related_objects = ["obj-amice", "obj-cincture", "obj-surplice"]
+pronunciation_key = "AHL-bah"
+
+[presence]
+locations = ["Sacristy vesting bench; worn full-length over the cassock and amice"]
+contexts = ["Long white linen Mass tunic of bishop, priest, deacon, and subdeacon"]
+composition_ids = ["plt-09-under-vestments"]
+local_variability = "possible"
+
+[handling]
+ordinary_handlers = ["priest", "bishop", "deacon", "subdeacon", "sacristan"]
+server_relation = "recognizes-only"
+prepares = ["sacristan"]
+stores = ["sacristan"]
+warnings = ["Never confuse the full-length tapered-sleeve alb with the shorter wide-sleeved choir surplice worn by servers."]
+
+[audience_relevance]
+altar_server = "required"
+sacristan = "required"
+mc_trainer = "required"
+general_reader = "required"
+pontifical = "required"
+
+[[claims]]
+id = "clm-alb-01-identity"
+kind = "identity"
+text = "The full-length white linen tunic with fitted long sleeves worn by every sacred minister over the amice and bound at the waist by the cincture (top center)."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-rs-alb", "src-braun-alb"]
+as_of = 1962-06-23
+
+[[claims]]
+id = "clm-alb-02-appearance"
+kind = "appearance"
+text = "Reaches to the ankles with tapered sleeves, frequently finished with linen lace borders at the cuffs and hem; distinguished from the surplice by its full length, fitted sleeves, and use with a cincture."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-braun-alb"]
+as_of = 1962-06-23
+
+[[claims]]
+id = "clm-alb-03-liturgical-use"
+kind = "liturgical-use"
+text = "Put on second after the amice while praying Dealba me, Domine, and adjusted evenly above the floor by drawing the cloth slightly over the cincture."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-rs-alb"]
+as_of = 1962-06-23
+
+[[claims]]
+id = "clm-alb-04-ceremonial-presence"
+kind = "ceremonial-presence"
+text = "Required for every priest, bishop, deacon, and subdeacon celebrating or assisting at Mass."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-rs-alb"]
+as_of = 1962-06-23
+
+[[claims]]
+id = "clm-alb-05-symbolism"
+kind = "symbolism"
+text = "Signifies purity of heart and the white robe washed in the Blood of the Lamb."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-rs-alb", "src-gihr-alb"]
+as_of = 1962-06-23
+
+[[sources]]
+id = "src-rs-alb"
+binding = "edition.catholic-church.missale-romanum.vatican-typica-1962"
+locus = "Ritus servandus I.2-3"
+role = "governing-liturgical-book"
+verification_state = "claim-verified"
+checked_on = 2026-12-03
+
+[[sources]]
+id = "src-braun-alb"
+binding = "edition.joseph-braun.die-liturgische-gewandung.herder-1907"
+locus = "ch. I (Die Albe)"
+role = "specialist-secondary"
+verification_state = "claim-verified"
+checked_on = 2026-12-03
+
+[[sources]]
+id = "src-gihr-alb"
+binding = "edition.nikolaus-gihr.the-holy-sacrifice-of-the-mass.b-herder-english-1902-sixth-german"
+locus = "ch. III, §43 (The Alb)"
+role = "specialist-secondary"
+verification_state = "claim-verified"
+checked_on = 2026-12-03
+
+[[artwork]]
+id = "art-09-under-vestments"
+view = "comparison"
+asset = "shared/artwork/graphite/rsd-art-09-under-vestments.png"
+review_state = "approved"
+depicts = ["obj-amice", "obj-alb", "obj-cincture", "obj-maniple", "obj-stole"]
+scale_mode = "not-to-common-scale"
+render_owner = "obj-amice"
+
+[[audience_note]]
+audience = "altar-server"
+text = "Assist in checking that the celebrant's alb hangs evenly all around without dragging on the altar steps."
+claim_ids = ["clm-alb-03-liturgical-use"]
+
+[[audience_note]]
+audience = "sacristan"
+text = "Keep blessed albs hung full-length in varied sizes and verify hem lace stays intact before vesting."
+claim_ids = ["clm-alb-02-appearance"]
+
+[[audience_note]]
+audience = "general-reader"
+text = "Every minister in major orders at Mass—priest, deacon, and subdeacon—wears this full-length white linen garment beneath the colored outer vestments."
+claim_ids = ["clm-alb-03-liturgical-use"]

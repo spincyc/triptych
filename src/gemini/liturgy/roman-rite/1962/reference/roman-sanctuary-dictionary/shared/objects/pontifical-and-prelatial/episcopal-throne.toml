@@ -1,0 +1,101 @@
+schema_version = 1
+id = "obj-episcopal-throne"
+workflow_state = "publication-ready"
+presentation_mode = "illustrated"
+preferred_english_name = "Episcopal Throne and Baldachin"
+latin_headword = "Thronus et baldachinum"
+alternate_english_names = ["Cathedra", "Bishop's throne"]
+alternate_latin_names = ["Cathedra episcopalis", "Thronus"]
+sort_name = "09 Episcopal Throne and Baldachin"
+categories = ["pontifical-and-prelatial"]
+periods = ["roman-1962-horizon"]
+statuses = ["universal-roman"]
+ceremonies = ["pontifical-mass", "requiem-mass", "ceremony-surrounding-mass"]
+confusable_with = ["obj-faldstool", "obj-sedilia"]
+related_objects = ["obj-faldstool", "obj-sedilia", "obj-crosier", "obj-mitre"]
+
+[presence]
+locations = ["Gospel (left) side of the sanctuary in the cathedral or diocesan church"]
+contexts = ["Elevated canopied chair reserved to the diocesan Ordinary within his diocese"]
+composition_ids = ["plt-13-pontifical-vesture-furnishings"]
+local_variability = "possible"
+
+[handling]
+ordinary_handlers = ["bishop", "sacristan"]
+server_relation = "recognizes-only"
+prepares = ["sacristan"]
+warnings = ["Never allow any cleric other than the diocesan Ordinary (or a visiting prelate expressly permitted by law or the Ordinary) to occupy the throne."]
+
+[audience_relevance]
+altar_server = "exclude"
+sacristan = "useful"
+mc_trainer = "useful"
+general_reader = "required"
+pontifical = "required"
+
+[[claims]]
+id = "clm-episcopal-throne-01-identity"
+kind = "identity"
+text = "The elevated episcopal chair raised on three steps beneath a fringed cloth canopy (baldachin) and back hanging on the Gospel side of the sanctuary (bottom right)."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-ce-thr", "src-fort-thr"]
+as_of = 1962-06-23
+
+[[claims]]
+id = "clm-episcopal-throne-02-appearance"
+kind = "appearance"
+text = "A high-backed armchair set upon a three-stepped platform carpeted and draped beneath a rectangular tester canopy with hanging rear cloth, flanked by lower stools for the assistant deacons."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-ce-thr"]
+as_of = 1962-06-23
+
+[[claims]]
+id = "clm-episcopal-throne-03-liturgical-use"
+kind = "liturgical-use"
+text = "Occupied by the diocesan bishop when celebrating Pontifical Mass at the throne or presiding in choir dress over solemn liturgy within his own diocese."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-ce-thr", "src-fort-thr"]
+as_of = 1962-06-23
+
+[[claims]]
+id = "clm-episcopal-throne-04-ceremonial-presence"
+kind = "ceremonial-presence"
+text = "Sign of ordinary territorial jurisdiction under the Caeremoniale Episcoporum; draped in violet or black for Penitential and Requiem observances."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-ce-thr"]
+as_of = 1962-06-23
+
+[[sources]]
+id = "src-ce-thr"
+binding = "passage.catholic-church.caeremoniale-episcoporum.marietti-third-after-typical-1948.book-1.chapter-13"
+locus = "Caeremoniale Episcoporum I, c. 13, nn. 1-4"
+role = "ceremonial-book"
+verification_state = "claim-verified"
+checked_on = 2026-12-03
+
+[[sources]]
+id = "src-fort-thr"
+binding = "edition.adrian-fortescue.ceremonies-of-the-roman-rite-described.twelfth-revised-1962"
+locus = "Part III (The Episcopal Throne)"
+role = "ceremonial-book"
+verification_state = "claim-verified"
+checked_on = 2026-12-03
+
+[[artwork]]
+id = "art-13-pontifical-vesture-furnishings"
+view = "comparison"
+asset = "shared/artwork/graphite/rsd-art-13-pontifical-vesture-furnishings.png"
+review_state = "approved"
+depicts = ["obj-pontifical-buskins-and-sandals", "obj-pontifical-gloves", "obj-gremial", "obj-bugia", "obj-faldstool", "obj-episcopal-throne"]
+scale_mode = "not-to-common-scale"
+render_owner = "obj-pontifical-buskins-and-sandals"
+
+[[audience_note]]
+audience = "pontifical"
+text = "Place two lower stools beside the dais for the deacons of honor and clear space before the three steps for the book-bearer and bugia-bearer."
+claim_ids = ["clm-episcopal-throne-02-appearance"]
+
+[[audience_note]]
+audience = "general-reader"
+text = "Raised on three steps under a canopy on the Gospel side, the throne signifies the ordinary pastoral authority of the diocesan bishop in his cathedral."
+claim_ids = ["clm-episcopal-throne-04-ceremonial-presence"]

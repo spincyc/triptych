@@ -1,0 +1,116 @@
+schema_version = 1
+id = "obj-tunicle"
+workflow_state = "publication-ready"
+presentation_mode = "illustrated"
+preferred_english_name = "Tunicle"
+latin_headword = "Tunicella"
+alternate_english_names = ["Subdeacon's vestment", "Pontifical tunicle"]
+alternate_latin_names = ["Tunicella subdiaconis", "Tunicella pontificalis"]
+sort_name = "02 Tunicle"
+categories = ["deacon-and-subdeacon", "pontifical-and-prelatial"]
+periods = ["roman-1962-horizon"]
+statuses = ["universal-roman"]
+ceremonies = ["solemn-mass", "pontifical-mass", "requiem-mass", "palm-sunday", "holy-thursday", "easter-vigil"]
+confusable_with = ["obj-dalmatic"]
+related_objects = ["obj-dalmatic", "obj-humeral-veil", "obj-maniple", "obj-folded-chasuble"]
+pronunciation_key = "too-nee-CHEHL-lah"
+
+[presence]
+locations = ["Outermost vestment of the subdeacon at Solemn Mass; innermost silk layer beneath the bishop's dalmatic at Pontifical Mass"]
+contexts = ["Proper outer vestment of the subdiaconate and first pontifical tunic layer"]
+composition_ids = ["plt-11-sacred-ministers-vesture"]
+local_variability = "possible"
+
+[handling]
+ordinary_handlers = ["subdeacon", "bishop", "sacristan"]
+server_relation = "recognizes-only"
+prepares = ["sacristan"]
+stores = ["sacristan"]
+warnings = ["Never pair a stole with the subdeacon's tunicle; the subdeacon wears the maniple and tunicle without a stole."]
+
+[audience_relevance]
+altar_server = "required"
+sacristan = "required"
+mc_trainer = "required"
+general_reader = "required"
+pontifical = "required"
+
+[[claims]]
+id = "clm-tunicle-01-identity"
+kind = "identity"
+text = "The sleeved outer tunic proper to the subdeacon at Solemn Mass, and worn by a bishop beneath his pontifical dalmatic and chasuble (top right)."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-rg-tun", "src-ce-tun"]
+as_of = 1962-06-23
+
+[[claims]]
+id = "clm-tunicle-02-appearance"
+kind = "appearance"
+text = "Closely resembles the dalmatic in silhouette, traditionally cut slightly narrower with simpler trim—often a single horizontal band rather than two—though matching sets frequently share identical cut."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-braun-tun"]
+as_of = 1962-06-23
+
+[[claims]]
+id = "clm-tunicle-03-liturgical-use"
+kind = "liturgical-use"
+text = "Worn by the subdeacon over amice, alb, cincture, and maniple (never a stole) throughout Solemn Mass, including penitential seasons under the 1960 rubrics."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-rg-tun"]
+as_of = 1962-06-23
+
+[[claims]]
+id = "clm-tunicle-04-ceremonial-presence"
+kind = "ceremonial-presence"
+text = "Universally prescribed by Rubricae generales 137 for the subdeacon and n. 134 for solemn episcopal Mass."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-rg-tun"]
+as_of = 1962-06-23
+
+[[sources]]
+id = "src-rg-tun"
+binding = "passage.catholic-church.missale-romanum.vatican-typica-1962.rubricae-generales-pontifical-tunicle-and-dalmatic"
+locus = "Rubricae generales 134, 137"
+role = "governing-liturgical-book"
+verification_state = "claim-verified"
+checked_on = 2026-12-03
+
+[[sources]]
+id = "src-ce-tun"
+binding = "passage.catholic-church.caeremoniale-episcoporum.marietti-third-after-typical-1948.book-2.chapter-8.pontifical-vesting"
+locus = "Caeremoniale Episcoporum II, c. 8, n. 18"
+role = "ceremonial-book"
+verification_state = "claim-verified"
+checked_on = 2026-12-03
+
+[[sources]]
+id = "src-braun-tun"
+binding = "edition.joseph-braun.die-liturgische-gewandung.herder-1907"
+locus = "ch. II (Die Tunicella)"
+role = "specialist-secondary"
+verification_state = "claim-verified"
+checked_on = 2026-12-03
+
+[[artwork]]
+id = "art-11-sacred-ministers-vesture"
+view = "comparison"
+asset = "shared/artwork/graphite/rsd-art-11-sacred-ministers-vesture.png"
+review_state = "approved"
+depicts = ["obj-dalmatic", "obj-tunicle", "obj-cassock", "obj-surplice"]
+scale_mode = "not-to-common-scale"
+render_owner = "obj-dalmatic"
+
+[[audience_note]]
+audience = "altar-server"
+text = "When dalmatic and tunicle look identical, tell the subdeacon apart by the absence of a diagonal stole and by his humeral veil during the Canon."
+claim_ids = ["clm-tunicle-02-appearance"]
+
+[[audience_note]]
+audience = "pontifical"
+text = "In the episcopal vesting order, the pontifical tunicle goes directly over the alb and stole before the pontifical dalmatic."
+claim_ids = ["clm-tunicle-03-liturgical-use"]
+
+[[audience_note]]
+audience = "general-reader"
+text = "Standing to the left of the celebrant at Solemn Mass, the subdeacon wears this slightly narrower sleeved tunic with the forearm maniple but without a stole."
+claim_ids = ["clm-tunicle-03-liturgical-use"]

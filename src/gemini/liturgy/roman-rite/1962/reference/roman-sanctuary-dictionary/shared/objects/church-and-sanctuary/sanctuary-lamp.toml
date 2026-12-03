@@ -1,0 +1,121 @@
+schema_version = 1
+id = "obj-sanctuary-lamp"
+workflow_state = "publication-ready"
+presentation_mode = "illustrated"
+preferred_english_name = "Sanctuary Lamp"
+latin_headword = "Lampas sanctuarii"
+alternate_english_names = ["Tabernacle lamp", "Presence lamp"]
+alternate_latin_names = ["Lampas coram Sanctissimo"]
+sort_name = "04 Sanctuary Lamp"
+categories = ["church-and-sanctuary"]
+periods = ["roman-1962-horizon"]
+statuses = ["universal-roman"]
+ceremonies = ["low-mass", "missa-cantata", "solemn-mass", "pontifical-mass", "ceremony-surrounding-mass"]
+related_objects = ["obj-tabernacle-conopaeum", "obj-high-altar"]
+
+[presence]
+locations = ["Suspended or mounted near the reservation altar"]
+contexts = ["Burns day and night before the tabernacle"]
+composition_ids = ["plt-02-sanctuary-architecture"]
+local_variability = "possible"
+
+[handling]
+ordinary_handlers = ["sacristan", "priest"]
+server_relation = "recognizes-only"
+prepares = ["sacristan"]
+warnings = ["Never extinguish the lamp while the Blessed Sacrament remains reserved; extinguish it only after the tabernacle is emptied on Holy Thursday."]
+
+[audience_relevance]
+altar_server = "required"
+sacristan = "required"
+mc_trainer = "useful"
+general_reader = "required"
+pontifical = "useful"
+
+[[claims]]
+id = "clm-sanctuary-lamp-01-identity"
+kind = "identity"
+text = "The suspended oil or beeswax lamp burning continuously day and night before the tabernacle (bottom right)."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-cic-lamp", "src-rit-lamp"]
+as_of = 1962-06-23
+
+[[claims]]
+id = "clm-sanctuary-lamp-02-appearance"
+kind = "appearance"
+text = "A metal holder suspended by chains or bracket containing a glass vessel fed with olive oil or beeswax, or another permitted vegetable oil where olive oil is unavailable."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-cic-lamp"]
+as_of = 1962-06-23
+
+[[claims]]
+id = "clm-sanctuary-lamp-03-liturgical-use"
+kind = "liturgical-use"
+text = "Marks the continuous sacramental presence of Christ in the reserved Eucharist."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-cic-lamp"]
+as_of = 1962-06-23
+
+[[claims]]
+id = "clm-sanctuary-lamp-04-ceremonial-presence"
+kind = "ceremonial-presence"
+text = "At least one lamp is required by universal canon law whenever the Blessed Sacrament is reserved."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-cic-lamp"]
+as_of = 1962-06-23
+
+[[claims]]
+id = "clm-sanctuary-lamp-05-symbolism"
+kind = "symbolism"
+text = "The steady flame signifies Christ the Light of the World and the vigilant charity of the Church keeping watch before Him."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-gihr-lamp"]
+as_of = 1962-06-23
+
+[[sources]]
+id = "src-cic-lamp"
+binding = "edition.catholic-church.codex-iuris-canonici-1917.vatican-polyglot-1918"
+locus = "c. 1271"
+role = "governing-liturgical-book"
+verification_state = "claim-verified"
+checked_on = 2026-12-03
+
+[[sources]]
+id = "src-rit-lamp"
+binding = "edition.catholic-church.rituale-romanum.latin-typical-1952"
+locus = "Tit. V, cap. 1, n. 6"
+role = "governing-liturgical-book"
+verification_state = "claim-verified"
+checked_on = 2026-12-03
+
+[[sources]]
+id = "src-gihr-lamp"
+binding = "edition.nikolaus-gihr.the-holy-sacrifice-of-the-mass.b-herder-english-1902-sixth-german"
+locus = "ch. III, §35 (Sanctuary Lamp)"
+role = "specialist-secondary"
+verification_state = "claim-verified"
+checked_on = 2026-12-03
+
+[[artwork]]
+id = "art-02-sanctuary-architecture"
+view = "comparison"
+asset = "shared/artwork/graphite/rsd-art-02-sanctuary-architecture.png"
+review_state = "approved"
+depicts = ["obj-high-altar", "obj-gradines-and-reredos", "obj-tabernacle-conopaeum", "obj-sanctuary-lamp"]
+scale_mode = "not-to-common-scale"
+render_owner = "obj-high-altar"
+
+[[audience_note]]
+audience = "altar-server"
+text = "Check whether the sanctuary lamp is lit before entering the sanctuary to confirm whether genuflection is required."
+claim_ids = ["clm-sanctuary-lamp-03-liturgical-use"]
+
+[[audience_note]]
+audience = "sacristan"
+text = "Replenish oil or wax well before exhaustion so the flame never dies while the Eucharist is reserved."
+claim_ids = ["clm-sanctuary-lamp-04-ceremonial-presence"]
+
+[[audience_note]]
+audience = "general-reader"
+text = "Whenever you enter a Catholic church, the steady light burning before the altar tells you at a glance that Our Lord is present in the tabernacle."
+claim_ids = ["clm-sanctuary-lamp-04-ceremonial-presence"]

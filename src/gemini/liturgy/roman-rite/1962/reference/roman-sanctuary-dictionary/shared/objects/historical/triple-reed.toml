@@ -1,0 +1,109 @@
+schema_version = 1
+id = "obj-triple-reed"
+workflow_state = "publication-ready"
+presentation_mode = "illustrated"
+preferred_english_name = "Triple Reed Candlestick"
+latin_headword = "Arundo cum tribus candelis"
+alternate_english_names = ["Triangulum", "Triple candle reed"]
+alternate_latin_names = ["Triangulum", "Canna cum tribus candelis"]
+sort_name = "03 Triple Reed Candlestick"
+categories = ["historical"]
+periods = ["medieval", "twentieth-century-pre-1962"]
+statuses = ["historical-discontinued-before-1962"]
+ceremonies = ["historical-only"]
+related_objects = ["obj-paschal-candle"]
+
+[presence]
+locations = ["Holy Saturday entrance procession prior to the 1955 Holy Week restoration"]
+contexts = ["Pre-1955 bearer of the three Lumen Christi tapers before the Paschal candle was lit"]
+composition_ids = ["plt-16-historical-pre-1962"]
+local_variability = "possible"
+
+[handling]
+ordinary_handlers = ["deacon", "acolyte"]
+server_relation = "not-normally-present"
+
+[audience_relevance]
+altar_server = "exclude"
+sacristan = "exclude"
+mc_trainer = "exclude"
+general_reader = "required"
+pontifical = "exclude"
+
+[[claims]]
+id = "clm-triple-reed-01-identity"
+kind = "identity"
+text = "The slender staff topped by three joined wax tapers carried in the pre-1955 Holy Saturday procession for the three Lumen Christi acclamations (bottom left)."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-mr1920-reed"]
+as_of = 1962-06-23
+
+[[claims]]
+id = "clm-triple-reed-02-appearance"
+kind = "appearance"
+text = "A reed-like staff crowned by a three-branched metal holder bearing three slender white candles joined at the base."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-mr1920-reed"]
+as_of = 1962-06-23
+
+[[claims]]
+id = "clm-triple-reed-03-liturgical-use"
+kind = "liturgical-use"
+text = "An acolyte bearing a taper kindled from the new fire lit one branch of the deacon's triple reed at each of the three Lumen Christi halts; the deacon then lit the Paschal candle from the triple reed during the Exsultet."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-mr1920-reed"]
+as_of = 1962-06-23
+
+[[claims]]
+id = "clm-triple-reed-04-ceremonial-presence"
+kind = "ceremonial-presence"
+text = "Discontinued from universal Roman observance in 1955-1956; absent from the 1962 Missale Romanum."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-ohs-reed", "src-fort-reed"]
+as_of = 1962-06-23
+
+[[claims]]
+id = "clm-triple-reed-05-chronology"
+kind = "chronology"
+text = "Used in the Roman Rite from the Middle Ages through the 1920 typical Missal and suppressed by Pius XII's 1955 decree Maxima Redemptionis nostrae mysteria, which directed the Paschal candle itself to be carried in procession."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-mr1920-reed", "src-ohs-reed"]
+as_of = 1962-06-23
+
+[[sources]]
+id = "src-mr1920-reed"
+binding = "edition.catholic-church.missale-romanum.vatican-typica-1920"
+locus = "Sabbato Sancto (De benedictione novi ignis)"
+role = "historical-primary"
+verification_state = "claim-verified"
+checked_on = 2026-12-03
+
+[[sources]]
+id = "src-ohs-reed"
+binding = "edition.catholic-church.ordo-hebdomadae-sanctae-instauratus.1956-vatican-typica"
+locus = "Ordo Hebdomadae Sanctae instauratus (Vigilia Paschalis)"
+role = "governing-liturgical-book"
+verification_state = "claim-verified"
+checked_on = 2026-12-03
+
+[[sources]]
+id = "src-fort-reed"
+binding = "edition.adrian-fortescue.ceremonies-of-the-roman-rite-described.twelfth-revised-1962"
+locus = "Part V (The Easter Vigil: Supersession of the Triple Candle)"
+role = "ceremonial-book"
+verification_state = "claim-verified"
+checked_on = 2026-12-03
+
+[[artwork]]
+id = "art-16-historical-pre-1962"
+view = "comparison"
+asset = "shared/artwork/graphite/rsd-art-16-historical-pre-1962.png"
+review_state = "approved"
+depicts = ["obj-fistula", "obj-flabellum", "obj-triple-reed", "obj-folded-chasuble"]
+scale_mode = "not-to-common-scale"
+render_owner = "obj-fistula"
+
+[[audience_note]]
+audience = "general-reader"
+text = "A clear chronological marker between pre-1955 Holy Saturday and the 1962 Missal's Easter Vigil, where the blessed Paschal candle alone leads the Lumen Christi."
+claim_ids = ["clm-triple-reed-05-chronology"]

@@ -1,0 +1,113 @@
+schema_version = 1
+id = "obj-paschal-candle"
+workflow_state = "publication-ready"
+presentation_mode = "illustrated"
+preferred_english_name = "Paschal Candle"
+latin_headword = "Cereus paschalis"
+alternate_english_names = ["Easter candle"]
+alternate_latin_names = ["Cereus paschalis"]
+sort_name = "01 Paschal Candle"
+categories = ["holy-week"]
+periods = ["roman-1962-horizon"]
+statuses = ["universal-roman"]
+ceremonies = ["easter-vigil", "low-mass", "missa-cantata", "solemn-mass", "pontifical-mass"]
+related_objects = ["obj-triple-reed", "obj-altar-candlesticks"]
+
+[presence]
+locations = ["Carried in the Easter Vigil Lumen Christi procession; stands in its tall candelabrum on the Gospel side of the sanctuary throughout Eastertide"]
+contexts = ["Blessed at the Easter Vigil and lit at Mass and Vespers until the Ascension Gospel"]
+composition_ids = ["plt-15-requiem-and-holy-week"]
+local_variability = "possible"
+
+[handling]
+ordinary_handlers = ["deacon", "priest", "bishop", "acolyte", "sacristan"]
+server_relation = "moves-only-by-direction"
+prepares = ["sacristan"]
+warnings = ["Heavy monumental candle: carry strictly upright with two hands during the Vigil procession and confirm its tall floor stand sits completely level before lighting."]
+
+[audience_relevance]
+altar_server = "required"
+sacristan = "required"
+mc_trainer = "required"
+general_reader = "required"
+pontifical = "required"
+
+[[claims]]
+id = "clm-paschal-candle-01-identity"
+kind = "identity"
+text = "The monumental beeswax pillar candle blessed from the new fire at the Easter Vigil, incised with a cross, Alpha and Omega, the current year, and five wax-and-incense grains (right)."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-mr-pasch", "src-ohs-pasch"]
+as_of = 1962-06-23
+
+[[claims]]
+id = "clm-paschal-candle-02-appearance"
+kind = "appearance"
+text = "A tall thick white beeswax pillar standing in an elevated floor candelabrum on the Gospel side of the sanctuary, marked with five projecting incense studs recalling the Five Wounds."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-mr-pasch"]
+as_of = 1962-06-23
+
+[[claims]]
+id = "clm-paschal-candle-03-liturgical-use"
+kind = "liturgical-use"
+text = "Carried alone by the deacon for the threefold Lumen Christi procession under the restored 1955-1962 Easter Vigil (replacing the older triple reed), plunged into the baptismal water, and lit at Mass and Vespers until extinguished immediately after the Gospel of Ascension Thursday."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-mr-pasch", "src-ohs-pasch"]
+as_of = 1962-06-23
+
+[[claims]]
+id = "clm-paschal-candle-04-ceremonial-presence"
+kind = "ceremonial-presence"
+text = "Universally prescribed at the Easter Vigil, throughout Eastertide until Ascension, and at solemn baptisms."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-mr-pasch"]
+as_of = 1962-06-23
+
+[[claims]]
+id = "clm-paschal-candle-05-symbolism"
+kind = "symbolism"
+text = "In the Exsultet and blessing formulas, the Paschal pillar represents the Risen Christ, the Pillar of Fire lighting the Church through the night of sin and death."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-mr-pasch"]
+as_of = 1962-06-23
+
+[[sources]]
+id = "src-mr-pasch"
+binding = "passage.catholic-church.missale-romanum.vatican-typica-1962.gap-campaign-20261114-paschal-candle-formulas"
+locus = "Missale Romanum 1962, Vigilia Paschalis, nn. 972-974"
+role = "governing-liturgical-book"
+verification_state = "claim-verified"
+checked_on = 2026-12-03
+
+[[sources]]
+id = "src-ohs-pasch"
+binding = "edition.catholic-church.ordo-hebdomadae-sanctae-instauratus.1956-vatican-typica"
+locus = "Ordo Hebdomadae Sanctae instauratus, Vigilia Paschalis"
+role = "governing-liturgical-book"
+verification_state = "claim-verified"
+checked_on = 2026-12-03
+
+[[artwork]]
+id = "art-15-requiem-and-holy-week"
+view = "comparison"
+asset = "shared/artwork/graphite/rsd-art-15-requiem-and-holy-week.png"
+review_state = "approved"
+depicts = ["obj-chalice", "obj-catafalque-pall", "obj-paschal-candle"]
+scale_mode = "not-to-common-scale"
+render_owner = "obj-catafalque-pall"
+
+[[audience_note]]
+audience = "sacristan"
+text = "Pre-bore five clean holes for the incense grains, supply a metal stylus and taper for the Easter Vigil blessing, and extinguish the candle permanently after the Ascension Day Gospel."
+claim_ids = ["clm-paschal-candle-03-liturgical-use"]
+
+[[audience_note]]
+audience = "mc-trainer"
+text = "Under the 1962 Vigil rubrics the deacon carries the Paschal candle itself—not a triple reed—for all three Lumen Christi acclamations."
+claim_ids = ["clm-paschal-candle-03-liturgical-use"]
+
+[[audience_note]]
+audience = "general-reader"
+text = "Kindled from the new fire at the Easter Vigil and burning beside the Gospel side throughout Eastertide, its extinction after the Ascension Gospel marks the close of Christ's visible earthly stay."
+claim_ids = ["clm-paschal-candle-03-liturgical-use"]

@@ -7,6 +7,68 @@ handoff, and before reporting completion. “Published,” “built,” “commi
 
 Last reconciled: 2026-12-03.
 
+## Gemini Wave 4 Showcase Slate and Saint Cleopas Study, 3 December 2026
+
+<!-- promised-deliverable: gemini-wave-4-showcase-and-cleopas-2026-12-03 -->
+
+**Committed and locally verified on `feature/triptych/docs` (not yet pushed).**
+Gemini expanded from 41 to 56 publications with 15 new independently authored,
+blind-reader cold-reviewed, remediated, and sign-off certified (`PASS`) leaves
+across 10 parallel authoring lanes:
+
+- **The Virtues** (`src/gemini/theology/virtues/`, 49 pp., 51 virtues + 8 qualified
+  states, TikZ taxonomy diagram, 50 bindings, 16/16 references; linked in
+  [Faith](library/faith.md));
+- **The Word Made Flesh: Postconciliar Christmas Time Seasonal Handbook (U.S.)**
+  (`src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/christmas/`,
+  first-to-market across providers, 43 pp., 101-season calendar verification,
+  110 bindings, 35/35 references; linked in
+  [Postconciliar Roman Rite](library/novus-ordo-liturgy.md));
+- **Our Lady of Guadalupe** (`src/gemini/theology/mariology/guadalupe/`, 23 pp.,
+  2 monochrome graphite plates, 49 bindings, 32/32 references; linked in
+  [Mary](library/mariology.md));
+- **Two Missals, One Sacrifice**
+  (`src/gemini/liturgy/roman-rite/comparative/two-missals-one-sacrifice/`, 26 pp.,
+  TikZ structural diagram, 134 bindings, 40/40 references; linked in
+  [Faith](library/faith.md));
+- **1962 Roman Sanctuary Pictorial Dictionary (6 derived editions)**
+  (`src/gemini/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/{comprehensive,altar-server,sacristan,mc-trainer,general-reader,pontifical-ceremonies}/`,
+  64 canonical TOML objects, 16 audited monochrome graphite plates, 90 pp.
+  across 6 PDFs; generalized `sanctuary-dictionary-v1`,
+  `tools/render-sanctuary-dictionary`, `tools/check-roman-sanctuary-artwork`,
+  `scripts/_native_print_artwork.py`, `scripts/document_schema_checks/liturgy.py`,
+  and `Makefile` for multi-provider 1962 dictionary support without altering GPT
+  outputs; linked in [1962 Roman Rite](library/traditional-latin-mass.md));
+- **Catholic Exorcism: History, Discipline, and Pastoral Practice (CE-01)**
+  (`src/gemini/history/catholic-exorcism/01-history-and-current-practice/`,
+  25 pp., 117 bindings, 53/53 references; linked in
+  [Catholic Exorcism](library/catholic-exorcism.md));
+- **Bread from Heaven (John 6 and the Manger)**
+  (`src/gemini/articles/scripture/john-6-bread-from-heaven/`, 25 pp., 89 bindings,
+  35/35 references; linked in [Scripture](library/scripture.md));
+- **Cleopas, Emmaus, and the Two Josephs**
+  (`src/gemini/articles/scripture/cleopas-emmaus-and-the-two-josephs/`,
+  original Gemini-exclusive study linking Luke 24:13–35, Hegesippus/Eusebius on
+  Clopas as Saint Joseph's brother, and Genesis 37–50 Joseph typology, 23 pp.,
+  2 mirrored monochrome graphite plates, 53 bindings, 34/34 references; linked in
+  [Scripture](library/scripture.md));
+- **Saint John Chrysostom** and **Saint John of Damascus**
+  (`src/gemini/biographies/saint-john-chrysostom/`, 23 pp., 26 bindings;
+  `src/gemini/biographies/saint-john-of-damascus/`, 22 pp., 31 bindings; both
+  first-to-market across providers; linked in
+  [Biographies](library/biographies.md) and promoted in
+  `guidance/biography-production-plan.md`).
+
+All 15 editions (349 pages total) prepared and compiled cleanly under the pinned
+`wasmtex-2026-47ff73bab1a2e548` native-print runtime (`0` failures), all 15
+leaves carry `research/cold-review.md` records with zero raw session UUIDs or
+machine paths, `tools/source-inventory` adds a Gemini-only nonpublication owner
+for the pre-existing `magnificat-icon` dossier so all three provider inventories
+check clean (56 Gemini publications), and local deploy gates
+(`check-corpus-index`, `check-release-bindings`, `check-deployment-sources`,
+`public-site`, `public-alpha verify --deployment-target github-pages`, and
+`check-promised-deliverables`) passed on `feature/triptych/docs`.
+
 ## GPT U.S. Third Sunday of Advent, Year B, 13 December 2026
 
 <!-- promised-deliverable: gpt-pc-s03-b-2026-12-13 -->

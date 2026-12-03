@@ -1,0 +1,118 @@
+schema_version = 1
+id = "obj-cincture"
+workflow_state = "publication-ready"
+presentation_mode = "illustrated"
+preferred_english_name = "Cincture"
+latin_headword = "Cingulum"
+alternate_english_names = ["Girdle", "Alb cord"]
+alternate_latin_names = ["Zona"]
+sort_name = "03 Cincture"
+categories = ["priestly-vestments"]
+periods = ["roman-1962-horizon"]
+statuses = ["universal-roman"]
+ceremonies = ["low-mass", "missa-cantata", "solemn-mass", "pontifical-mass", "requiem-mass"]
+related_objects = ["obj-alb", "obj-stole", "obj-amice"]
+pronunciation_key = "CHEEN-goo-loom"
+
+[presence]
+locations = ["Sacristy vesting bench; tied around the waist over the alb"]
+contexts = ["Girds the alb and secures the crossed stole of the priest or bishop"]
+composition_ids = ["plt-09-under-vestments"]
+local_variability = "possible"
+
+[handling]
+ordinary_handlers = ["priest", "bishop", "deacon", "subdeacon", "sacristan"]
+server_relation = "recognizes-only"
+prepares = ["sacristan"]
+stores = ["sacristan"]
+warnings = ["Never tie the cincture ends so loosely that the stole shifts during genuflections."]
+
+[audience_relevance]
+altar_server = "useful"
+sacristan = "required"
+mc_trainer = "useful"
+general_reader = "required"
+pontifical = "required"
+
+[[claims]]
+id = "clm-cincture-01-identity"
+kind = "identity"
+text = "The braided linen or silk cord with tasseled ends tied around the waist to confine the alb and hold the stole in place (top right)."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-rs-cin", "src-braun-cin"]
+as_of = 1962-06-23
+
+[[claims]]
+id = "clm-cincture-02-appearance"
+kind = "appearance"
+text = "A sturdy woven white linen cord (or colored silk cord matching the vestments) about twelve feet long, terminating in two knotted tassels."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-braun-cin"]
+as_of = 1962-06-23
+
+[[claims]]
+id = "clm-cincture-03-liturgical-use"
+kind = "liturgical-use"
+text = "Fastened around the alb waist while praying Praecinge me, Domine, cingulo puritatis; secures the crossed priestly stole and keeps the alb clear of the floor."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-rs-cin"]
+as_of = 1962-06-23
+
+[[claims]]
+id = "clm-cincture-04-ceremonial-presence"
+kind = "ceremonial-presence"
+text = "Required whenever the alb is worn for Mass."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-rs-cin"]
+as_of = 1962-06-23
+
+[[claims]]
+id = "clm-cincture-05-symbolism"
+kind = "symbolism"
+text = "The vesting prayer identifies the cincture with the girdle of chastity and restraint of the senses."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-rs-cin", "src-gihr-cin"]
+as_of = 1962-06-23
+
+[[sources]]
+id = "src-rs-cin"
+binding = "edition.catholic-church.missale-romanum.vatican-typica-1962"
+locus = "Ritus servandus I.2-3"
+role = "governing-liturgical-book"
+verification_state = "claim-verified"
+checked_on = 2026-12-03
+
+[[sources]]
+id = "src-braun-cin"
+binding = "edition.joseph-braun.die-liturgische-gewandung.herder-1907"
+locus = "ch. I (Das Zingulum)"
+role = "specialist-secondary"
+verification_state = "claim-verified"
+checked_on = 2026-12-03
+
+[[sources]]
+id = "src-gihr-cin"
+binding = "edition.nikolaus-gihr.the-holy-sacrifice-of-the-mass.b-herder-english-1902-sixth-german"
+locus = "ch. III, §43 (The Cincture)"
+role = "specialist-secondary"
+verification_state = "claim-verified"
+checked_on = 2026-12-03
+
+[[artwork]]
+id = "art-09-under-vestments"
+view = "comparison"
+asset = "shared/artwork/graphite/rsd-art-09-under-vestments.png"
+review_state = "approved"
+depicts = ["obj-amice", "obj-alb", "obj-cincture", "obj-maniple", "obj-stole"]
+scale_mode = "not-to-common-scale"
+render_owner = "obj-amice"
+
+[[audience_note]]
+audience = "sacristan"
+text = "Fold the cincture neatly on top of the alb in the sacristy, white linen being valid for every liturgical color."
+claim_ids = ["clm-cincture-02-appearance"]
+
+[[audience_note]]
+audience = "general-reader"
+text = "The long cord binds the alb at the waist and secures the crossed ends of the priest's stole in place."
+claim_ids = ["clm-cincture-03-liturgical-use"]

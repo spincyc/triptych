@@ -53,12 +53,12 @@ Season boundaries follow the [General Rubrics, nos. 71–77](https://archive.org
 
 | Edition | ChatGPT | Claude | Gemini | Focus |
 | --- | --- | --- | --- | --- |
-| **Comprehensive dictionary** | [PDF](../pdf/gpt/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/comprehensive.pdf) | — | — | Shared inventory and historical boundary. |
-| **Altar server** | [PDF](../pdf/gpt/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/altar-server.pdf) | — | — | Recognition, proximity, and handling. |
-| **Sacristan** | [PDF](../pdf/gpt/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/sacristan.pdf) | — | — | Preparation, placement, and storage. |
-| **MC and trainer** | [PDF](../pdf/gpt/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/mc-trainer.pdf) | — | — | Roles, handoffs, and ceremonial relationships. |
-| **General reader** | [PDF](../pdf/gpt/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/general-reader.pdf) | — | — | Identity, symbolism, status, and period. |
-| **Pontifical ceremonies** | [PDF](../pdf/gpt/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/pontifical-ceremonies.pdf) | — | — | Vesture, insignia, furnishings, and ministers. |
+| **Comprehensive dictionary** | [PDF](../pdf/gpt/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/comprehensive.pdf) | — | [PDF](../pdf/gemini/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/comprehensive.pdf) | Shared inventory and historical boundary. |
+| **Altar server** | [PDF](../pdf/gpt/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/altar-server.pdf) | — | [PDF](../pdf/gemini/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/altar-server.pdf) | Recognition, proximity, and handling. |
+| **Sacristan** | [PDF](../pdf/gpt/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/sacristan.pdf) | — | [PDF](../pdf/gemini/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/sacristan.pdf) | Preparation, placement, and storage. |
+| **MC and trainer** | [PDF](../pdf/gpt/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/mc-trainer.pdf) | — | [PDF](../pdf/gemini/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/mc-trainer.pdf) | Roles, handoffs, and ceremonial relationships. |
+| **General reader** | [PDF](../pdf/gpt/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/general-reader.pdf) | — | [PDF](../pdf/gemini/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/general-reader.pdf) | Identity, symbolism, status, and period. |
+| **Pontifical ceremonies** | [PDF](../pdf/gpt/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/pontifical-ceremonies.pdf) | — | [PDF](../pdf/gemini/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/pontifical-ceremonies.pdf) | Vesture, insignia, furnishings, and ministers. |
 
 ## Sunday Propers Calendar
 

@@ -32,8 +32,10 @@ than used as authorities are outside this ledger.
 | Origen | Father / theologian | published | `work.origen.*`; `biographies/origen` |
 | Saint Jerome | Father / Doctor | published | `work.jerome.*`; `biographies/saint-jerome` |
 | Saint Ambrose of Milan | Father / Doctor | published | `work.ambrose.*`; `biographies/saint-ambrose-of-milan` |
+| Saint John Chrysostom | Father / Doctor | published | `work.john-chrysostom.*`; `biographies/saint-john-chrysostom` |
 | Saint Augustine of Hippo | Father / Doctor | published | `work.augustine.*`; `biographies/saint-augustine-of-hippo` |
 | Pope Saint Gregory the Great | Father / Doctor / pope | published | `work.gregory-the-great.*`; `biographies/saint-gregory-the-great` |
+| Saint John of Damascus | Father / Doctor | published | `work.john-of-damascus.*`; `biographies/saint-john-of-damascus` |
 | Saint Thomas Aquinas | Doctor | published | `work.thomas-aquinas.*`; `biographies/saint-thomas-aquinas` |
 | Saint Robert Bellarmine | Doctor | published | `work.robert-bellarmine.*`; `biographies/saint-robert-bellarmine` |
 
@@ -71,8 +73,6 @@ than used as authorities are outside this ledger.
 | Jean-Baptiste Saint-Jure | priest / spiritual theologian | pending | `work.jean-baptiste-saint-jure.*` |
 | Jean-Pierre de Caussade | priest / spiritual theologian | pending | `work.jean-pierre-de-caussade.*` |
 | John Calvin | Reformation theologian | pending | `work.john-calvin.*` |
-| Saint John Chrysostom | Father / Doctor | pending | `work.john-chrysostom.*` |
-| Saint John of Damascus | Father / Doctor | pending | `work.john-of-damascus.*` |
 | Pope Saint John Paul II | pope / theologian | pending | `work.john-paul-ii.*` |
 | Pope John XXII | pope | pending | `work.john-xxii.*` |
 | Pope Saint John XXIII | pope | pending | `work.john-xxiii.*` |

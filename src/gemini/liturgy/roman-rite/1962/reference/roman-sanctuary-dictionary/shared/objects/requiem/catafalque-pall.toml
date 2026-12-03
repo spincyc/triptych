@@ -1,0 +1,113 @@
+schema_version = 1
+id = "obj-catafalque-pall"
+workflow_state = "publication-ready"
+presentation_mode = "illustrated"
+preferred_english_name = "Catafalque and Black Pall"
+latin_headword = "Tumba et pallium nigrum"
+alternate_english_names = ["Funeral bier", "Funeral pall"]
+alternate_latin_names = ["Castrum doloris", "Pallium"]
+sort_name = "01 Catafalque and Black Pall"
+categories = ["requiem"]
+periods = ["roman-1962-horizon"]
+statuses = ["universal-roman"]
+ceremonies = ["requiem-mass"]
+related_objects = ["obj-aspersorium-aspergillum", "obj-thurible", "obj-rituale-romanum"]
+
+[presence]
+locations = ["Center aisle outside the communion rail when the body is absent"]
+contexts = ["Represents the deceased's coffin for the Absolution after a Requiem Mass"]
+composition_ids = ["plt-15-requiem-and-holy-week"]
+local_variability = "possible"
+
+[handling]
+ordinary_handlers = ["sacristan", "priest", "deacon", "subdeacon", "acolyte"]
+server_relation = "recognizes-only"
+prepares = ["sacristan"]
+warnings = ["Place four or six tall unbleached yellow wax candlesticks squarely around the catafalque with ample aisle clearance for the priest's sprinkling and incensation circuit."]
+
+[audience_relevance]
+altar_server = "required"
+sacristan = "required"
+mc_trainer = "required"
+general_reader = "required"
+pontifical = "useful"
+
+[[claims]]
+id = "clm-catafalque-pall-01-identity"
+kind = "identity"
+text = "The wooden bier frame draped completely in a black funeral pall marked with a pale cross, standing outside the sanctuary rail to represent the deceased when the body is absent (left)."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-mr-req", "src-fort-req"]
+as_of = 1962-06-23
+
+[[claims]]
+id = "clm-catafalque-pall-02-appearance"
+kind = "appearance"
+text = "A coffin-shaped wooden platform covered to the floor by a heavy black cloth with a white or gold cross stretching end to end, surrounded by four or six tall floor candlesticks bearing unbleached wax tapers."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-fort-req"]
+as_of = 1962-06-23
+
+[[claims]]
+id = "clm-catafalque-pall-03-liturgical-use"
+kind = "liturgical-use"
+text = "Serves as the focal station for the Libera me and Absolution prayers after a Requiem Mass when no coffin is present; circled twice by the celebrant with holy water and incense."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-mr-req", "src-rit-req"]
+as_of = 1962-06-23
+
+[[claims]]
+id = "clm-catafalque-pall-04-ceremonial-presence"
+kind = "ceremonial-presence"
+text = "Standard Requiem furnishing whenever the Absolution is performed in the absence of the body; never used when the actual coffin stands in church."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-rit-req", "src-fort-req"]
+as_of = 1962-06-23
+
+[[sources]]
+id = "src-mr-req"
+binding = "edition.catholic-church.missale-romanum.vatican-typica-1962"
+locus = "Absolutio super tumulum (Missae Defunctorum)"
+role = "governing-liturgical-book"
+verification_state = "claim-verified"
+checked_on = 2026-12-03
+
+[[sources]]
+id = "src-rit-req"
+binding = "edition.catholic-church.rituale-romanum.latin-typical-1952"
+locus = "Tit. VII, cap. 4 (Absolutio absente corpore)"
+role = "governing-liturgical-book"
+verification_state = "claim-verified"
+checked_on = 2026-12-03
+
+[[sources]]
+id = "src-fort-req"
+binding = "edition.adrian-fortescue.ceremonies-of-the-roman-rite-described.twelfth-revised-1962"
+locus = "Part V (Requiem Masses: The Catafalque)"
+role = "ceremonial-book"
+verification_state = "claim-verified"
+checked_on = 2026-12-03
+
+[[artwork]]
+id = "art-15-requiem-and-holy-week"
+view = "comparison"
+asset = "shared/artwork/graphite/rsd-art-15-requiem-and-holy-week.png"
+review_state = "approved"
+depicts = ["obj-chalice", "obj-catafalque-pall", "obj-paschal-candle"]
+scale_mode = "not-to-common-scale"
+render_owner = "obj-catafalque-pall"
+
+[[audience_note]]
+audience = "altar-server"
+text = "Stand clearly at the assigned end of the catafalque holding the processional cross, holy water, or thurible while leaving an open walkway around the candlesticks."
+claim_ids = ["clm-catafalque-pall-03-liturgical-use"]
+
+[[audience_note]]
+audience = "sacristan"
+text = "Set unbleached wax candles around the catafalque and light them before the Requiem Mass begins; never place flowers on the black pall."
+claim_ids = ["clm-catafalque-pall-02-appearance"]
+
+[[audience_note]]
+audience = "general-reader"
+text = "When a Requiem is offered without the deceased's body present, this black-draped frame outside the rail stands in for the coffin during the closing Absolution."
+claim_ids = ["clm-catafalque-pall-03-liturgical-use"]

@@ -1,0 +1,129 @@
+schema_version = 1
+id = "obj-dalmatic"
+workflow_state = "publication-ready"
+presentation_mode = "illustrated"
+preferred_english_name = "Dalmatic"
+latin_headword = "Dalmatica"
+alternate_english_names = ["Deacon's vestment", "Pontifical dalmatic"]
+alternate_latin_names = ["Dalmatica diaconis", "Dalmatica pontificalis"]
+sort_name = "01 Dalmatic"
+categories = ["deacon-and-subdeacon", "pontifical-and-prelatial"]
+periods = ["roman-1962-horizon"]
+statuses = ["universal-roman"]
+ceremonies = ["solemn-mass", "pontifical-mass", "requiem-mass", "palm-sunday", "holy-thursday", "easter-vigil"]
+confusable_with = ["obj-tunicle", "obj-chasuble"]
+related_objects = ["obj-tunicle", "obj-stole", "obj-chasuble", "obj-folded-chasuble"]
+pronunciation_key = "dahl-MAH-tee-kah"
+
+[presence]
+locations = ["Outermost vestment of the deacon at Solemn Mass; also worn in lighter silk by a bishop beneath the chasuble at Pontifical Mass"]
+contexts = ["Proper vestment of the diaconate and secondary episcopal layer signifying fullness of Holy Orders"]
+composition_ids = ["plt-11-sacred-ministers-vesture"]
+local_variability = "possible"
+
+[handling]
+ordinary_handlers = ["deacon", "bishop", "sacristan"]
+server_relation = "recognizes-only"
+prepares = ["sacristan"]
+stores = ["sacristan"]
+warnings = ["Distinguish the sleeved dalmatic from the sleeveless chasuble, and verify the deacon's diagonal stole lies beneath it."]
+
+[audience_relevance]
+altar_server = "required"
+sacristan = "required"
+mc_trainer = "required"
+general_reader = "required"
+pontifical = "required"
+
+[[claims]]
+id = "clm-dalmatic-01-identity"
+kind = "identity"
+text = "The sleeved outer tunic proper to the deacon at Solemn Mass, and also worn in lighter form by a bishop beneath the chasuble at Solemn Pontifical Mass (top left)."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-rg-dal", "src-ce-dal"]
+as_of = 1962-06-23
+
+[[claims]]
+id = "clm-dalmatic-02-appearance"
+kind = "appearance"
+text = "A knee-length slit-sided tunic with short wide open sleeves, two vertical decorative stripes (clavi), two horizontal bands, and tasseled cords at the shoulders."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-braun-dal"]
+as_of = 1962-06-23
+
+[[claims]]
+id = "clm-dalmatic-03-liturgical-use"
+kind = "liturgical-use"
+text = "Worn by the deacon over amice, alb, cincture, maniple, and diagonal stole at every Solemn Mass (including penitential days after the 1960 abolition of folded chasubles); layered over the pontifical tunicle beneath the bishop's chasuble."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-rg-dal", "src-ce-dal"]
+as_of = 1962-06-23
+
+[[claims]]
+id = "clm-dalmatic-04-ceremonial-presence"
+kind = "ceremonial-presence"
+text = "Universally prescribed by Rubricae generales 137 for the deacon and n. 134 for solemn episcopal Mass (omissible by a bishop for reasonable cause)."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-rg-dal"]
+as_of = 1962-06-23
+
+[[claims]]
+id = "clm-dalmatic-05-symbolism"
+kind = "symbolism"
+text = "The bishop's wearing of both tunicle and dalmatic beneath the chasuble expresses that the episcopate contains the fullness of the minor and major sacred orders."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-braun-dal"]
+as_of = 1962-06-23
+
+[[sources]]
+id = "src-rg-dal"
+binding = "passage.catholic-church.missale-romanum.vatican-typica-1962.rubricae-generales-pontifical-tunicle-and-dalmatic"
+locus = "Rubricae generales 134, 137"
+role = "governing-liturgical-book"
+verification_state = "claim-verified"
+checked_on = 2026-12-03
+
+[[sources]]
+id = "src-ce-dal"
+binding = "passage.catholic-church.caeremoniale-episcoporum.marietti-third-after-typical-1948.book-2.chapter-8.pontifical-vesting"
+locus = "Caeremoniale Episcoporum II, c. 8, n. 18"
+role = "ceremonial-book"
+verification_state = "claim-verified"
+checked_on = 2026-12-03
+
+[[sources]]
+id = "src-braun-dal"
+binding = "edition.joseph-braun.die-liturgische-gewandung.herder-1907"
+locus = "ch. II (Die Dalmatik)"
+role = "specialist-secondary"
+verification_state = "claim-verified"
+checked_on = 2026-12-03
+
+[[artwork]]
+id = "art-11-sacred-ministers-vesture"
+view = "comparison"
+asset = "shared/artwork/graphite/rsd-art-11-sacred-ministers-vesture.png"
+review_state = "approved"
+depicts = ["obj-dalmatic", "obj-tunicle", "obj-cassock", "obj-surplice"]
+scale_mode = "not-to-common-scale"
+render_owner = "obj-dalmatic"
+
+[[audience_note]]
+audience = "altar-server"
+text = "Identify the deacon at Solemn Mass by his dalmatic paired with the diagonal stole crossing his left shoulder."
+claim_ids = ["clm-dalmatic-03-liturgical-use"]
+
+[[audience_note]]
+audience = "sacristan"
+text = "For Pontifical Mass prepare a lightweight silk pontifical dalmatic in addition to the deacon's fuller dalmatic."
+claim_ids = ["clm-dalmatic-04-ceremonial-presence"]
+
+[[audience_note]]
+audience = "pontifical"
+text = "At Solemn Pontifical Mass the deacon and subdeacon vest the bishop first in the pontifical tunicle, then in the pontifical dalmatic, tightening its shoulder cords before the chasuble."
+claim_ids = ["clm-dalmatic-03-liturgical-use"]
+
+[[audience_note]]
+audience = "general-reader"
+text = "At Solemn Mass, recognize the deacon by this sleeved outer tunic matching the celebrant's chasuble, with his diagonal stole visible at the neck."
+claim_ids = ["clm-dalmatic-03-liturgical-use"]

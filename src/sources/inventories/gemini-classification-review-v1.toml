@@ -1,8 +1,8 @@
 classification_schema = 1
 record_type = "publication-source-classification-review"
-audited_on = "2026-12-01"
-publication_snapshot = "sha256:31cb3b9954d3b9f2a34328f1a9f9bc552184275337bbae4f6e8a6e403dbb2910"
-classification_snapshot = "sha256:4080c85850fa894fd9cb9d6a6128421cc5480ea01c23d96c915e3149dc610832"
+audited_on = "2026-12-03"
+publication_snapshot = "sha256:5a7b7c96c2ebb7f611e1f7c8a7c5b9a8a236aecba14a5542c53efdef3bba8d92"
+classification_snapshot = "sha256:eec54a7b12d539583293aa0d8c95ee93c52ec0933ebbf67810b1e4d912df1e43"
 
 [[classifications]]
 document = "articles/canon-law/natural-positive-divine-human-law"
@@ -57,6 +57,14 @@ document = "articles/scripture/abraham-and-the-daylight-stars"
 source_categories = ["classical", "historical-primary", "patristic", "scholastic", "scripture"]
 
 [[classifications]]
+document = "articles/scripture/cleopas-emmaus-and-the-two-josephs"
+source_categories = ["historical-primary", "liturgical", "magisterial", "patristic", "scholastic", "scripture"]
+
+[[classifications]]
+document = "articles/scripture/john-6-bread-from-heaven"
+source_categories = ["historical-primary", "liturgical", "magisterial", "patristic", "scholastic", "scripture"]
+
+[[classifications]]
 document = "articles/scripture/the-linen-cloths-at-the-empty-tomb"
 source_categories = ["classical", "historical-primary", "magisterial", "patristic", "prayer-devotional", "scholastic", "scripture", "secondary"]
 
@@ -67,6 +75,14 @@ source_categories = ["historical-primary", "liturgical", "patristic"]
 [[classifications]]
 document = "biographies/saint-gregory-the-great"
 source_categories = ["historical-primary", "liturgical", "patristic", "secondary"]
+
+[[classifications]]
+document = "biographies/saint-john-chrysostom"
+source_categories = ["historical-primary", "liturgical", "magisterial", "patristic", "secondary"]
+
+[[classifications]]
+document = "biographies/saint-john-of-damascus"
+source_categories = ["historical-primary", "liturgical", "magisterial", "patristic", "scholastic", "scripture", "secondary"]
 
 [[classifications]]
 document = "devotions/novenas/00-ascension-to-pentecost"
@@ -83,6 +99,10 @@ source_categories = ["classical", "historical-primary", "magisterial", "patristi
 [[classifications]]
 document = "history/biblical-translations/02-vulgate"
 source_categories = ["historical-primary", "liturgical", "magisterial", "patristic", "scripture", "secondary"]
+
+[[classifications]]
+document = "history/catholic-exorcism/01-history-and-current-practice"
+source_categories = ["canon-law", "historical-primary", "institutional-current", "liturgical", "magisterial", "patristic", "scholastic", "scripture", "secondary"]
 
 [[classifications]]
 document = "liturgy/roman-rite/1962/propers/temporal/01-first-sunday-of-advent"
@@ -105,12 +125,40 @@ document = "liturgy/roman-rite/1962/reference/assembling-the-mass"
 source_categories = ["canon-law", "historical-primary", "institutional-current", "liturgical", "magisterial", "secondary"]
 
 [[classifications]]
+document = "liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/altar-server"
+source_categories = ["canon-law", "historical-primary", "liturgical", "magisterial", "secondary"]
+
+[[classifications]]
+document = "liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/comprehensive"
+source_categories = ["canon-law", "historical-primary", "liturgical", "magisterial", "secondary"]
+
+[[classifications]]
+document = "liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/general-reader"
+source_categories = ["canon-law", "historical-primary", "liturgical", "magisterial", "secondary"]
+
+[[classifications]]
+document = "liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/mc-trainer"
+source_categories = ["canon-law", "historical-primary", "liturgical", "magisterial", "secondary"]
+
+[[classifications]]
+document = "liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/pontifical-ceremonies"
+source_categories = ["canon-law", "historical-primary", "liturgical", "magisterial", "secondary"]
+
+[[classifications]]
+document = "liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/sacristan"
+source_categories = ["canon-law", "historical-primary", "liturgical", "magisterial", "secondary"]
+
+[[classifications]]
 document = "liturgy/roman-rite/1962/seasons/advent"
 source_categories = ["canon-law", "historical-primary", "institutional-current", "liturgical", "magisterial", "patristic", "prayer-devotional", "repository-internal", "scholastic", "scripture", "secondary"]
 
 [[classifications]]
 document = "liturgy/roman-rite/1962/seasons/christmas"
 source_categories = ["canon-law", "finding-aid", "historical-primary", "institutional-current", "liturgical", "magisterial", "patristic", "prayer-devotional", "repository-internal", "scholastic", "scripture", "secondary"]
+
+[[classifications]]
+document = "liturgy/roman-rite/comparative/two-missals-one-sacrifice"
+source_categories = ["canon-law", "historical-primary", "institutional-current", "liturgical", "magisterial", "patristic", "scholastic", "scripture", "secondary"]
 
 [[classifications]]
 document = "liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/roman-sanctuary-dictionary/altar-server"
@@ -141,6 +189,10 @@ document = "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-20
 source_categories = ["canon-law", "historical-primary", "institutional-current", "liturgical", "magisterial", "patristic", "prayer-devotional", "scholastic", "secondary"]
 
 [[classifications]]
+document = "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/christmas"
+source_categories = ["canon-law", "historical-primary", "institutional-current", "liturgical", "magisterial", "patristic", "prayer-devotional", "scholastic", "scripture", "secondary"]
+
+[[classifications]]
 document = "theology/angelology"
 source_categories = ["classical", "historical-primary", "liturgical", "magisterial", "patristic", "prayer-devotional", "scholastic", "scripture", "secondary"]
 
@@ -151,6 +203,10 @@ source_categories = ["canon-law", "historical-primary", "institutional-current",
 [[classifications]]
 document = "theology/mariology/ark-of-the-covenant"
 source_categories = ["finding-aid", "historical-primary", "institutional-current", "magisterial", "patristic", "prayer-devotional", "scholastic", "scripture", "secondary"]
+
+[[classifications]]
+document = "theology/mariology/guadalupe"
+source_categories = ["canon-law", "historical-primary", "institutional-current", "liturgical", "magisterial", "prayer-devotional", "scripture", "secondary"]
 
 [[classifications]]
 document = "theology/mariology/immaculate-conception"
@@ -167,3 +223,7 @@ source_categories = ["canon-law", "historical-primary", "institutional-current",
 [[classifications]]
 document = "theology/sacraments-at-a-glance"
 source_categories = ["canon-law", "institutional-current", "magisterial", "patristic", "scholastic", "scripture"]
+
+[[classifications]]
+document = "theology/virtues"
+source_categories = ["classical", "magisterial", "patristic", "scholastic", "scripture"]

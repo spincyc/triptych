@@ -1,0 +1,39 @@
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[document]
+type = 'theology-reference-v1'
+
+[document.main]
+pdftitle = 'The Virtues: An Aristotelian, Augustinian, and Thomistic Reference Work'
+pdfsubject = 'Catholic theological and philosophical reference on the theological, cardinal, residual moral, and intellectual virtues following Aristotle, St. Augustine, and St. Thomas Aquinas'
+title = 'The Virtues'
+subtitle = 'An Aristotelian, Augustinian, and Thomistic Reference Work'
+kind-line = "Following Aristotle's \\emph{Nicomachean Ethics}, St.~Augustine,\\\\and St.~Thomas Aquinas's \\emph{Summa theologiae}"
+overline = 'Triptych'
+tocdepth = '2'
+emergencystretch = '3em'
+headings = 'standard'
+penalties = 'strict'
+titlepage = 'overline'
+closing = 'footnotesize'
+body = [
+  'sections/01-foundations',
+  'sections/02-theological-virtues',
+  'sections/03-four-cardinal-virtues',
+  'sections/04-prudence',
+  'sections/05-justice',
+  'sections/06-fortitude',
+  'sections/07-temperance',
+  'sections/08-residual-moral-virtues',
+  'sections/09-intellectual-virtues',
+  'sections/10-qualified-states-and-boundaries',
+  'sections/11-formation-and-synthesis',
+  '\clearpage',
+]
+appendix = [
+  { source = 'appendices/90-scope', roles = ['scope-appendix'] },
+  { source = 'appendices/95-synoptic-table', roles = ['exposition'] },
+  { source = 'appendices/99-references', roles = ['references'] },
+]

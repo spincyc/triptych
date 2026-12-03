@@ -1,0 +1,101 @@
+schema_version = 1
+id = "obj-graduale-romanum"
+workflow_state = "publication-ready"
+presentation_mode = "illustrated"
+preferred_english_name = "Roman Gradual"
+latin_headword = "Graduale Romanum"
+alternate_english_names = ["Gradual", "Choir chant book"]
+alternate_latin_names = ["Graduale sacrosanctae Romanae Ecclesiae"]
+sort_name = "02 Roman Gradual"
+categories = ["books-and-printed-objects"]
+periods = ["roman-1962-horizon"]
+statuses = ["universal-roman"]
+ceremonies = ["missa-cantata", "solemn-mass", "pontifical-mass", "requiem-mass", "palm-sunday", "holy-thursday", "good-friday", "easter-vigil"]
+confusable_with = ["obj-altar-missal"]
+related_objects = ["obj-altar-missal", "obj-rituale-romanum"]
+
+[presence]
+locations = ["Choir stalls or schola lectern rather than the altar mensa"]
+contexts = ["Official Gregorian chant book for the sung Proper and Ordinary of Mass"]
+composition_ids = ["plt-07-liturgical-books"]
+local_variability = "possible"
+
+[handling]
+ordinary_handlers = ["choir-member", "cleric", "master-of-ceremonies"]
+server_relation = "recognizes-only"
+stores = ["sacristan", "choir-member"]
+warnings = ["Never place a choir Gradual on the altar in place of the Altar Missal."]
+
+[audience_relevance]
+altar_server = "useful"
+sacristan = "useful"
+mc_trainer = "required"
+general_reader = "required"
+pontifical = "useful"
+
+[[claims]]
+id = "clm-graduale-romanum-01-identity"
+kind = "identity"
+text = "The official choir book containing the Gregorian melodies in square notation for the Proper and Ordinary chants of the Roman Mass (top right)."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-grad-1908"]
+as_of = 1962-06-23
+
+[[claims]]
+id = "clm-graduale-romanum-02-appearance"
+kind = "appearance"
+text = "A medium octavo or choir-folio volume showing four-line musical staves with square neumes and chant texts, distinctly slimmer than the Altar Missal."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-grad-1908"]
+as_of = 1962-06-23
+
+[[claims]]
+id = "clm-graduale-romanum-03-liturgical-use"
+kind = "liturgical-use"
+text = "Used by the schola cantorum and choir at Missa Cantata, Solemn Mass, and Pontifical Mass to sing the Introit, Gradual, Alleluia or Tract, Offertory, Communion, and Kyriale."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-grad-1908", "src-fort-gradbook"]
+as_of = 1962-06-23
+
+[[claims]]
+id = "clm-graduale-romanum-04-ceremonial-presence"
+kind = "ceremonial-presence"
+text = "Governing Vatican Edition chant book of the 1962 Roman Rite (often bound with Vespers in the Liber Usualis)."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-grad-1908"]
+as_of = 1962-06-23
+
+[[sources]]
+id = "src-grad-1908"
+binding = "edition.catholic-church.graduale-romanum.typis-vaticanis-1908"
+locus = "Typis Vaticanis (1908), prefatory decree of 12 March 1908"
+role = "governing-liturgical-book"
+verification_state = "claim-verified"
+checked_on = 2026-12-03
+
+[[sources]]
+id = "src-fort-gradbook"
+binding = "edition.adrian-fortescue.ceremonies-of-the-roman-rite-described.twelfth-revised-1962"
+locus = "Part I, ch. I (Liturgical Books)"
+role = "ceremonial-book"
+verification_state = "claim-verified"
+checked_on = 2026-12-03
+
+[[artwork]]
+id = "art-07-liturgical-books"
+view = "comparison"
+asset = "shared/artwork/graphite/rsd-art-07-liturgical-books.png"
+review_state = "approved"
+depicts = ["obj-altar-missal", "obj-graduale-romanum", "obj-rituale-romanum", "obj-canon-missae-pontifical"]
+scale_mode = "not-to-common-scale"
+render_owner = "obj-altar-missal"
+
+[[audience_note]]
+audience = "mc-trainer"
+text = "Coordinate with the choirmaster before Sung Mass so altar incensations and processions align cleanly with the Gradual chants."
+claim_ids = ["clm-graduale-romanum-03-liturgical-use"]
+
+[[audience_note]]
+audience = "general-reader"
+text = "While the priest prays quietly at the altar during Sung Mass, the choir sings the ancient Gregorian chants of the day from this book."
+claim_ids = ["clm-graduale-romanum-03-liturgical-use"]

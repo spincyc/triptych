@@ -1,0 +1,22 @@
+# Plate Manifest — 1962 Roman Sanctuary Pictorial Dictionary (Gemini)
+
+This manifest binds each stable plate identifier (`plt-*`) to its bespoke graphite artwork asset (`art-*`), depicted canonical object records, layout position key, and scale notice.
+
+| Plate ID | Artwork ID | View | Scale Notice | Depicted Objects & Visual Position Key |
+| --- | --- | --- | --- | --- |
+| `plt-01-sanctuary-composition` | `art-01-sanctuary-composition` | `composition` | Not to common scale (architectural perspective) | Full 1962 sanctuary elevation: high altar, predella, gradines, reredos, 6 candles, crucifix, conopaeum-veiled tabernacle, 3 altar cards, antependium, sanctuary lamp (upper left), sedilia & credence (right), communion rail with houseling cloth (foreground). |
+| `plt-02-sanctuary-architecture` | `art-02-sanctuary-architecture` | `comparison` | Not to common scale | Top left: `obj-high-altar`; Top right: `obj-gradines-and-reredos`; Bottom left: `obj-tabernacle-conopaeum`; Bottom right: `obj-sanctuary-lamp`. |
+| `plt-03-sanctuary-furnishings` | `art-03-sanctuary-furnishings` | `comparison` | Not to common scale | Top left: `obj-credence-table`; Top right: `obj-sedilia`; Bottom center: `obj-communion-rail`. |
+| `plt-04-altar-appointments` | `art-04-altar-appointments` | `comparison` | Not to common scale | Top row L–R: `obj-altar-crucifix`, `obj-altar-candlesticks`, `obj-altar-cards`; Bottom row L–R: `obj-altar-cloths`, `obj-antependium`, `obj-missal-stand`. |
+| `plt-05-sacred-vessels` | `art-05-sacred-vessels` | `comparison` | Not to common scale | Top row L–R: `obj-chalice`, `obj-paten`, `obj-ciborium-and-pyx`; Bottom row L–R: `obj-monstrance-and-lunette`, `obj-communion-paten`. |
+| `plt-06-altar-linens` | `art-06-altar-linens` | `comparison` | Not to common scale | Top row L–R: `obj-corporal`, `obj-purificator`, `obj-chalice-pall`; Bottom row L–R: `obj-burse`, `obj-chalice-veil`, `obj-lavabo-towel`. |
+| `plt-07-liturgical-books` | `art-07-liturgical-books` | `comparison` | Not to common scale | Top left: `obj-altar-missal`; Top right: `obj-graduale-romanum`; Bottom left: `obj-rituale-romanum`; Bottom right: `obj-canon-missae-pontifical`. |
+| `plt-08-service-and-incense` | `art-08-service-and-incense` | `comparison` | Not to common scale | Top row L–R: `obj-cruets-and-lavabo-dish`, `obj-altar-bells-and-crotalus`, `obj-aspersorium-aspergillum`; Bottom row L–R: `obj-thurible`, `obj-incense-boat-and-spoon`, `obj-humeral-veil`. |
+| `plt-09-under-vestments` | `art-09-under-vestments` | `comparison` | Not to common scale | Top row L–R: `obj-amice`, `obj-alb`, `obj-cincture`; Bottom row L–R: `obj-maniple`, `obj-stole`. |
+| `plt-10-outer-vestments` | `art-10-outer-vestments` | `comparison` | Not to common scale | Top left: `obj-chasuble` (`var-chasuble-roman` front & back); Top right: `obj-chasuble` (`var-chasuble-conical`); Bottom left: `obj-cope` (back & front); Bottom right: `obj-biretta-and-zucchetto`. |
+| `plt-11-sacred-ministers-vesture` | `art-11-sacred-ministers-vesture` | `comparison` | Not to common scale | Top left: `obj-dalmatic`; Top right: `obj-tunicle`; Bottom left: `obj-cassock`; Bottom right: `obj-surplice`. |
+| `plt-12-pontifical-insignia` | `art-12-pontifical-insignia` | `comparison` | Not to common scale | Upper row L–R: `obj-mitre` (`var-mitre-simplex`, `var-mitre-auriphrygiata`, `var-mitre-pretiosa`); Lower row L–R: `obj-crosier` (full + volute detail), `obj-pectoral-cross-and-ring`. |
+| `plt-13-pontifical-vesture-furnishings` | `art-13-pontifical-vesture-furnishings` | `comparison` | Not to common scale | Top row L–R: `obj-pontifical-buskins-and-sandals`, `obj-pontifical-gloves`, `obj-gremial`; Bottom row L–R: `obj-bugia`, `obj-faldstool`, `obj-episcopal-throne`. |
+| `plt-14-servers-and-processions` | `art-14-servers-and-processions` | `comparison` | Not to common scale | Left: `obj-processional-cross`; Center: `obj-acolyte-candlesticks-and-torch`; Right: `obj-processional-canopy-and-ombrellino`. |
+| `plt-15-requiem-and-holy-week` | `art-15-requiem-and-holy-week` | `comparison` | Not to common scale | Left: `obj-catafalque-pall` (full-length black pall with four candlesticks); Right: `obj-paschal-candle` (five-grain cross on floor stand). |
+| `plt-16-historical-pre-1962` | `art-16-historical-pre-1962` | `comparison` | Not to common scale | Chronological 2x2: Top left `obj-fistula`; Top right `obj-flabellum`; Bottom left `obj-triple-reed`; Bottom right `obj-folded-chasuble`. |

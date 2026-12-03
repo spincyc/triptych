@@ -1,0 +1,211 @@
+% Monochrome US Letter portrait visual-atlas style shared by Gemini's 1962
+% Roman Sanctuary Pictorial Dictionary and its five use-derived editions.
+% All headwords, labels, scale notices, and source-note links are typeset here;
+% graphite artwork contains zero embedded lettering or borders.
+
+\usepackage{graphicx}
+\usepackage{multicol}
+\usepackage{titlesec}
+\usepackage{etoolbox}
+\usepackage{needspace}
+
+\geometry{
+  letterpaper,
+  portrait,
+  inner=0.58in,
+  outer=0.52in,
+  top=0.46in,
+  bottom=0.52in
+}
+\setlength{\columnsep}{0.20in}
+\setlength{\parskip}{0.24em}
+\setlength{\parindent}{0pt}
+\setlength{\tabcolsep}{0pt}
+
+\definecolor{rsdink}{gray}{0.12}
+\definecolor{rsdmuted}{gray}{0.34}
+\definecolor{rsdrule}{gray}{0.45}
+
+\titleformat{\section}{\fontsize{15}{17}\selectfont\bfseries\color{rsdink}}{}{0pt}{}
+\titleformat{\subsection}{\fontsize{11.5}{13.5}\selectfont\bfseries\color{rsdink}}{}{0pt}{}
+\titlespacing*{\section}{0pt}{0.55em}{0.25em}
+\titlespacing*{\subsection}{0pt}{0.45em}{0.20em}
+
+\newif\ifDictionaryReviewEdition
+\DictionaryReviewEditionfalse
+\newif\ifRSDPronFirst
+
+\newcommand{\RSDPronItem}[2]{%
+  \ifcsdef{RSDAdmitted@#1}{%
+    \ifRSDPronFirst\RSDPronFirstfalse\else, \fi #2%
+  }{}%
+}
+
+\newcommand{\DictionaryTitle}[3]{%
+  \hypersetup{pageanchor=false}%
+  \begin{titlepage}
+    \centering
+    \vspace*{0.36in}
+    {\fontsize{8.5}{10}\selectfont\bfseries\color{rsdmuted}%
+      TRIPTYCH ILLUSTRATED LITURGICAL REFERENCE\par}
+    \vspace{0.16in}
+    {\fontsize{25}{29}\selectfont\bfseries\color{rsdink} #1\par}
+    \vspace{0.14in}
+    {\fontsize{12.5}{15}\selectfont\color{rsdmuted} #2\par}
+    \vspace{0.26in}
+    \noindent\hfill{\color{rsdrule}\rule{0.24\linewidth}{0.5pt}}\enspace
+      \(\diamond\)\enspace{\color{rsdrule}\rule{0.24\linewidth}{0.5pt}}\hfill\null\par
+    \vspace{0.20in}
+    {\fontsize{11.5}{14}\selectfont\bfseries #3\par}
+    \vspace{0.10in}
+    {\fontsize{9.5}{12}\selectfont\itshape\color{rsdmuted}%
+      Monochrome visual guide to recognition, liturgical use, and handling for the 1962 Roman Rite\par}
+    \vspace{0.28in}
+    \noindent
+    \includegraphics[width=3.95in,height=2.96in,keepaspectratio]
+      {liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/shared/artwork/graphite/rsd-art-01-sanctuary-composition.png}\par
+    \vspace{0.18in}
+    {\fontsize{7.5}{9}\selectfont\bfseries\color{rsdmuted}%
+      RECOGNIZE\quad\(\diamond\)\quad DISTINGUISH\quad\(\diamond\)\quad PREPARE\par}
+    \vspace{0.34in}
+    \ifx\RSDOpeningText\empty\else
+      \begin{minipage}{0.86\linewidth}
+        {\color{rsdrule}\hrule height 0.4pt}\vspace{6pt}
+        \raggedright
+        {\fontsize{8.5}{10}\selectfont\bfseries\RSDOpeningTitle\par}
+        \vspace{2pt}
+        {\fontsize{8.2}{10.4}\selectfont\RSDOpeningText\par}
+        \vspace{6pt}{\color{rsdrule}\hrule height 0.4pt}
+      \end{minipage}\par
+    \fi
+    \vfill
+    {\fontsize{7.8}{9.5}\selectfont\color{rsdmuted}%
+      A Triptych study and preparation reference, not an official liturgical book or local ceremonial direction.\par}
+  \end{titlepage}
+  \hypersetup{pageanchor=true}%
+}
+
+\newcommand{\DictionaryNoteKey}[1]{}
+\newcommand{\DictionaryEntryAnchor}[1]{}
+
+\newcommand{\DictionaryPlateHeader}[3]{%
+  \Needspace{4\baselineskip}%
+  \noindent
+  \begin{minipage}{\linewidth}
+    {\fontsize{7.8}{9}\selectfont\bfseries\color{rsdmuted}\MakeUppercase{#1}\hfill #3\par}
+    \vspace{1.5pt}{\color{rsdrule}\hrule height 0.65pt}
+    \vspace{3pt}
+    {\fontsize{15.5}{17.5}\selectfont\bfseries\color{rsdink} #2\par}
+  \end{minipage}\par
+  \vspace{7pt}}
+
+\newcommand{\DictionaryGraphic}[3][]{%
+  \includegraphics[width=\linewidth,height=#2,keepaspectratio,#1]{#3}}
+
+\newcommand{\DictionaryScaleNotice}{%
+  {\fontsize{6.8}{8}\selectfont\bfseries\color{rsdmuted}FIGURES NOT TO COMMON SCALE}}
+\newcommand{\DictionarySameScaleNotice}{%
+  {\fontsize{6.8}{8}\selectfont\bfseries\color{rsdmuted}SHOWN AT COMMON SCALE}}
+
+\newcommand{\DictionaryTerminalMatter}{%
+  \appendix
+  \DictionaryPlateHeader{Reader's appendix}{Reading the plates and scope of this edition}{1962 Roman Rite}
+  \noindent\begin{minipage}[t]{0.475\linewidth}
+    \fontsize{8.3}{10.2}\selectfont
+    \textbf{Name, drawing, and rubric together.}\par
+    Each entry supplies the customary English name, the Latin headword of the
+    1962 Roman books, a concise identification of form and liturgical use, and
+    a superscript number keyed to the source notes below. Where two or more
+    drawings share a plate page, bracketed plate letters (\textbf{[A]},
+    \textbf{[B]}) connect each entry to its illustration. Any immediate
+    handling limit or physical caution stands directly beside the object it
+    concerns.
+  \end{minipage}\hfill
+  \begin{minipage}[t]{0.475\linewidth}
+    \fontsize{8.3}{10.2}\selectfont
+    \textbf{Representative drawings, governed by the rubrics.}\par
+    Monochrome drawings teach recognition of shape, construction, and liturgical
+    relationship; they do not establish one universal pattern, ornament,
+    material, color, or set of dimensions where the Roman books leave local
+    variation open. Status and use remain governed by the class of Mass,
+    sacred minister, or privilege named in the entry.
+  \end{minipage}\par
+
+  \vspace{0.12in}
+  \noindent{\color{rsdrule}\hrule height 0.45pt}\vspace{0.08in}
+  {\fontsize{8.1}{9.9}\selectfont
+  \textbf{Pronunciation guide for commonly spoken Latin headwords in this edition.}\enspace
+  Traditional Roman (Italianate) pronunciation:
+  \RSDPronFirsttrue
+  \RSDPronItem{obj-alb}{\textit{alba} (AHL-bah)}%
+  \RSDPronItem{obj-amice}{\textit{amictus} (ah-MEEK-toos)}%
+  \RSDPronItem{obj-antependium}{\textit{antependium} (ahn-teh-PEN-dee-oom)}%
+  \RSDPronItem{obj-aspersorium-aspergillum}{\textit{aspergillum} (ahs-pehr-JEEL-loom)}%
+  \RSDPronItem{obj-biretta-and-zucchetto}{\textit{biretum} (bee-REH-toom)}%
+  \RSDPronItem{obj-burse}{\textit{bursa} (BOOR-sah)}%
+  \RSDPronItem{obj-chalice}{\textit{calix} (KAH-leeks)}%
+  \RSDPronItem{obj-chasuble}{\textit{casula} (KAH-zoo-lah)}%
+  \RSDPronItem{obj-ciborium-and-pyx}{\textit{ciborium} (chee-BOH-ree-oom)}%
+  \RSDPronItem{obj-cincture}{\textit{cingulum} (CHEEN-goo-loom)}%
+  \RSDPronItem{obj-tabernacle-conopaeum}{\textit{conopaeum} (koh-noh-PEH-oom)}%
+  \RSDPronItem{obj-corporal}{\textit{corporale} (kor-poh-RAH-leh)}%
+  \RSDPronItem{obj-altar-bells-and-crotalus}{\textit{crotalus} (KROH-tah-loos)}%
+  \RSDPronItem{obj-dalmatic}{\textit{dalmatica} (dahl-MAH-tee-kah)}%
+  \RSDPronItem{obj-faldstool}{\textit{faldistorium} (fahl-dee-STOH-ree-oom)}%
+  \RSDPronItem{obj-gremial}{\textit{gremiale} (greh-mee-AH-leh)}%
+  \RSDPronItem{obj-maniple}{\textit{manipulus} (mah-NEE-poo-loos)}%
+  \RSDPronItem{obj-mitre}{\textit{mitra} (MEE-trah)}%
+  \RSDPronItem{obj-monstrance-and-lunette}{\textit{ostensorium} (oh-stehn-SOH-ree-oom)}%
+  \RSDPronItem{obj-paten}{\textit{patena} (pah-TEH-nah)}%
+  \RSDPronItem{obj-cope}{\textit{pluviale} (ploo-vee-AH-leh)}%
+  \RSDPronItem{obj-purificator}{\textit{purificatorium} (poo-ree-fee-kah-TOH-ree-oom)}%
+  \RSDPronItem{obj-stole}{\textit{stola} (STOH-lah)}%
+  \RSDPronItem{obj-surplice}{\textit{superpelliceum} (soo-pehr-pehl-LEE-cheh-oom)}%
+  \RSDPronItem{obj-thurible}{\textit{thuribulum} (too-REE-boo-loom)}%
+  \RSDPronItem{obj-tunicle}{\textit{tunicella} (too-nee-CHEHL-lah)}.\par}
+
+  \vspace{0.10in}
+  \noindent{\color{rsdrule}\hrule height 0.45pt}\vspace{0.08in}
+  {\fontsize{8.2}{10.1}\selectfont
+  \textbf{Scope and reliance.}\enspace
+  This edition covers the material appointments, vessels, linens, books,
+  vestments, insignia, and ceremonial equipment of the universal 1962 Roman
+  Rite (\textit{Missale Romanum}, typical edition of 1962;
+  \textit{Codex Rubricarum} of 1960; \textit{Rituale Romanum} of 1952;
+  \textit{Caeremoniale Episcoporum} in its Leonine typical recension; and the
+  1917 \textit{Codex Iuris Canonici}), together with pre-1962 historical forms
+  where selected for this edition. Postconciliar additions and revisions fall
+  outside this volume. It is a Triptych study and preparation reference, not an
+  official liturgical book or local ceremonial direction; the governing Roman
+  books and competent local authority control actual celebration and sacristy
+  practice.\par}
+  \vspace{0.10in}
+}
+
+\providecommand{\RSDPrintSourceNotes}{}
+\newcommand{\RSDSourceNotesStart}{%
+  \section*{Source notes}
+  {\fontsize{8}{9.6}\selectfont\color{rsdmuted}%
+  Numbered notes identify the primary liturgical books, decrees, and ceremonial
+  authorities supporting each entry. Bracketed numbers refer to the bibliography
+  that follows.\par}
+  \begin{multicols}{2}
+  \fontsize{7.4}{8.7}\selectfont\raggedright
+  \clubpenalty=10000 \widowpenalty=10000
+  \setlength{\parskip}{2.1pt}}
+\newcommand{\RSDSourceNote}[3]{%
+  \par
+  \hypertarget{rsd-note-#1}{\textbf{#1. #2.}}\enspace #3\par}
+\newcommand{\RSDSourceNotesEnd}{\end{multicols}}
+\newcommand{\RSDReferenceLink}[1]{\hyperlink{rsd-ref-#1}{[#1]}}
+\newcommand{\RSDReferencesStart}{%
+  \Needspace{6\baselineskip}%
+  \section*{References}
+  \begin{multicols}{2}
+  \fontsize{7.4}{8.7}\selectfont\raggedright
+  \clubpenalty=10000 \widowpenalty=10000
+  \setlength{\parskip}{2.1pt}}
+\newcommand{\RSDReference}[3]{%
+  \par
+  \hypertarget{rsd-ref-#1}{\textbf{[#1]}}\enspace\textit{#2}. #3\par}
+\newcommand{\RSDReferencesEnd}{\end{multicols}}

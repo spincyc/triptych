@@ -1,0 +1,111 @@
+schema_version = 1
+id = "obj-altar-missal"
+workflow_state = "publication-ready"
+presentation_mode = "illustrated"
+preferred_english_name = "Roman Missal (1962)"
+latin_headword = "Missale Romanum"
+alternate_english_names = ["Altar Missal", "Missal"]
+alternate_latin_names = ["Missale Romanum editio typica 1962"]
+sort_name = "01 Roman Missal (1962)"
+categories = ["books-and-printed-objects"]
+periods = ["roman-1962-horizon"]
+statuses = ["universal-roman"]
+ceremonies = ["low-mass", "missa-cantata", "solemn-mass", "pontifical-mass", "requiem-mass", "nuptial-mass", "ritual-mass", "palm-sunday", "holy-thursday", "good-friday", "easter-vigil"]
+confusable_with = ["obj-graduale-romanum", "obj-canon-missae-pontifical"]
+related_objects = ["obj-missal-stand", "obj-altar-cards", "obj-canon-missae-pontifical"]
+
+[presence]
+locations = ["On the missal stand at the Epistle corner, transferred to the Gospel corner for the Gospel and Canon"]
+contexts = ["Governing altar book containing the Ordinary, Canon, Propers, Prefaces, and Rubrics of Mass"]
+composition_ids = ["plt-07-liturgical-books"]
+local_variability = "possible"
+
+[handling]
+ordinary_handlers = ["priest", "bishop", "deacon", "subdeacon", "acolyte", "master-of-ceremonies", "sacristan"]
+server_relation = "carries"
+prepares = ["sacristan", "priest", "master-of-ceremonies"]
+warnings = ["Never pull a silk ribbon sharply against fragile gilt edges; turn pages by the outer thumb tabs or lower corners."]
+
+[audience_relevance]
+altar_server = "required"
+sacristan = "required"
+mc_trainer = "required"
+general_reader = "required"
+pontifical = "required"
+
+[[claims]]
+id = "clm-altar-missal-01-identity"
+kind = "identity"
+text = "The governing folio liturgical book of the 1962 Roman Rite containing all prayers, chants, Scripture readings, Prefaces, the Roman Canon, and rubrics for Mass (top left)."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-mr-1962"]
+as_of = 1962-06-23
+
+[[claims]]
+id = "clm-altar-missal-02-appearance"
+kind = "appearance"
+text = "A large leather-bound folio printed in black text and red rubrics, fitted with protruding leather thumb tabs along the Canon and multiple silk marker ribbons."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-mr-1962"]
+as_of = 1962-06-23
+
+[[claims]]
+id = "clm-altar-missal-03-liturgical-use"
+kind = "liturgical-use"
+text = "Set open on the missal stand at the Epistle corner before Mass, moved across to the Gospel corner before the Gospel, and returned to the Epistle side after Communion."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-rg-missal"]
+as_of = 1962-06-23
+
+[[claims]]
+id = "clm-altar-missal-04-ceremonial-presence"
+kind = "ceremonial-presence"
+text = "Required at every Mass; the June 1962 typical edition incorporates the 1960 Codex Rubricarum and the restored Holy Week rites."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-mr-1962"]
+as_of = 1962-06-23
+
+[[sources]]
+id = "src-mr-1962"
+binding = "edition.catholic-church.missale-romanum.vatican-typica-1962"
+locus = "Editio typica Vaticana (1962), front decree and Ordo Missae"
+role = "governing-liturgical-book"
+verification_state = "claim-verified"
+checked_on = 2026-12-03
+
+[[sources]]
+id = "src-rg-missal"
+binding = "passage.catholic-church.missale-romanum.vatican-typica-1962.rubricae-generales-altar-preparation"
+locus = "Rubricae generales 527"
+role = "governing-liturgical-book"
+verification_state = "claim-verified"
+checked_on = 2026-12-03
+
+[[artwork]]
+id = "art-07-liturgical-books"
+view = "comparison"
+asset = "shared/artwork/graphite/rsd-art-07-liturgical-books.png"
+review_state = "approved"
+depicts = ["obj-altar-missal", "obj-graduale-romanum", "obj-rituale-romanum", "obj-canon-missae-pontifical"]
+scale_mode = "not-to-common-scale"
+render_owner = "obj-altar-missal"
+
+[[audience_note]]
+audience = "altar-server"
+text = "Carry the Missal together with its stand using both hands; keep the open spine facing toward the center of the altar."
+claim_ids = ["clm-altar-missal-03-liturgical-use"]
+
+[[audience_note]]
+audience = "sacristan"
+text = "Mark the Introit, Collects, Preface, Proper Communicantes if any, and commemorations with the ribbons before Mass."
+claim_ids = ["clm-altar-missal-02-appearance"]
+
+[[audience_note]]
+audience = "mc-trainer"
+text = "Double-check all ribbon placements against the annual Ordo before Solemn Mass, especially for commemorations and proper Prefaces."
+claim_ids = ["clm-altar-missal-04-ceremonial-presence"]
+
+[[audience_note]]
+audience = "general-reader"
+text = "Everything prayed and read by the celebrant at the altar—Prayers, Epistle, Gospel, Preface, and Canon—is contained in this single folio volume."
+claim_ids = ["clm-altar-missal-03-liturgical-use"]

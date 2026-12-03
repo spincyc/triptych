@@ -1,0 +1,120 @@
+schema_version = 1
+id = "obj-paten"
+workflow_state = "publication-ready"
+presentation_mode = "illustrated"
+preferred_english_name = "Paten"
+latin_headword = "Patena"
+alternate_english_names = ["Mass paten", "Altar paten"]
+alternate_latin_names = ["Patena consecrata"]
+sort_name = "02 Paten"
+categories = ["sacred-vessels"]
+periods = ["roman-1962-horizon"]
+statuses = ["universal-roman"]
+ceremonies = ["low-mass", "missa-cantata", "solemn-mass", "pontifical-mass", "requiem-mass"]
+confusable_with = ["obj-communion-paten"]
+related_objects = ["obj-chalice", "obj-communion-paten", "obj-corporal", "obj-humeral-veil"]
+pronunciation_key = "pah-TEH-nah"
+
+[presence]
+locations = ["Atop the purificator on the chalice before Mass; on the corporal during Mass"]
+contexts = ["Consecrated dish bearing the priest's large Host"]
+composition_ids = ["plt-05-sacred-vessels"]
+local_variability = "possible"
+
+[handling]
+ordinary_handlers = ["priest", "bishop", "deacon", "subdeacon"]
+server_relation = "must-not-handle"
+stores = ["sacristan"]
+warnings = ["Consecrated vessel: do not confuse the shallow handleless Mass paten with the flat handled server's Communion paten; lay servers must not touch the bare Mass paten."]
+
+[audience_relevance]
+altar_server = "required"
+sacristan = "required"
+mc_trainer = "required"
+general_reader = "required"
+pontifical = "required"
+
+[[claims]]
+id = "clm-paten-01-identity"
+kind = "identity"
+text = "The consecrated shallow circular dish that holds the priest's large Host during the Offertory, Fraction, and Communion (top center)."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-rs-pat", "src-cic-pat"]
+as_of = 1962-06-23
+
+[[claims]]
+id = "clm-paten-02-appearance"
+kind = "appearance"
+text = "A smooth gilded metal disc with a thin edge for gathering sacred particles from the corporal, no handle, and a slightly concave center matching the chalice rim."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-rs-pat", "src-gihr-pat"]
+as_of = 1962-06-23
+
+[[claims]]
+id = "clm-paten-03-liturgical-use"
+kind = "liturgical-use"
+text = "Rests on the purificator atop the chalice before Mass; at Low Mass slips partly beneath the corporal from Offertory to Pater noster, while at Solemn Mass the subdeacon holds it veiled in the humeral veil."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-rs-pat"]
+as_of = 1962-06-23
+
+[[claims]]
+id = "clm-paten-04-ceremonial-presence"
+kind = "ceremonial-presence"
+text = "Consecrated together with the chalice by a bishop and required at every Mass."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-cic-pat"]
+as_of = 1962-06-23
+
+[[sources]]
+id = "src-rs-pat"
+binding = "passage.catholic-church.missale-romanum.vatican-typica-1962.ritus-servandus-chalice-and-paten-preparation"
+locus = "Ritus servandus I.1"
+role = "governing-liturgical-book"
+verification_state = "claim-verified"
+checked_on = 2026-12-03
+
+[[sources]]
+id = "src-cic-pat"
+binding = "edition.catholic-church.codex-iuris-canonici-1917.vatican-polyglot-1918"
+locus = "cc. 1305-1306"
+role = "governing-liturgical-book"
+verification_state = "claim-verified"
+checked_on = 2026-12-03
+
+[[sources]]
+id = "src-gihr-pat"
+binding = "edition.nikolaus-gihr.the-holy-sacrifice-of-the-mass.b-herder-english-1902-sixth-german"
+locus = "ch. III, §39 (Chalice and Paten)"
+role = "specialist-secondary"
+verification_state = "claim-verified"
+checked_on = 2026-12-03
+
+[[artwork]]
+id = "art-05-sacred-vessels"
+view = "comparison"
+asset = "shared/artwork/graphite/rsd-art-05-sacred-vessels.png"
+review_state = "approved"
+depicts = ["obj-chalice", "obj-paten", "obj-ciborium-and-pyx", "obj-monstrance-and-lunette", "obj-communion-paten"]
+scale_mode = "not-to-common-scale"
+render_owner = "obj-chalice"
+
+[[audience_note]]
+audience = "altar-server"
+text = "Never handle the consecrated Mass paten; the server's plate for Communion is the separate flat handled Communion paten."
+claim_ids = ["clm-paten-02-appearance"]
+
+[[audience_note]]
+audience = "sacristan"
+text = "Keep each paten matched to its chalice and examine its thin rim for nicks that could catch the corporal linen."
+claim_ids = ["clm-paten-02-appearance"]
+
+[[audience_note]]
+audience = "mc-trainer"
+text = "At Solemn Mass the deacon hands the paten to the subdeacon wrapped in the right end of the humeral veil immediately after the Offertory offering."
+claim_ids = ["clm-paten-03-liturgical-use"]
+
+[[audience_note]]
+audience = "general-reader"
+text = "At Solemn Mass look for the subdeacon holding the paten wrapped inside the long humeral veil from the Offertory until the Pater noster."
+claim_ids = ["clm-paten-03-liturgical-use"]

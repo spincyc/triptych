@@ -1,0 +1,141 @@
+schema_version = 1
+id = "obj-high-altar"
+workflow_state = "publication-ready"
+presentation_mode = "illustrated"
+preferred_english_name = "High Altar and Predella"
+latin_headword = "Altare maius et predella"
+alternate_english_names = ["Main altar", "Fixed altar", "Altar footpace"]
+alternate_latin_names = ["Altare fixum", "Mensa", "Suppedaneum"]
+sort_name = "01 High Altar and Predella"
+categories = ["church-and-sanctuary"]
+periods = ["roman-1962-horizon"]
+statuses = ["universal-roman"]
+ceremonies = ["low-mass", "missa-cantata", "solemn-mass", "pontifical-mass", "requiem-mass", "nuptial-mass", "holy-thursday", "good-friday", "easter-vigil"]
+related_objects = ["obj-gradines-and-reredos", "obj-tabernacle-conopaeum", "obj-altar-cloths", "obj-altar-crucifix"]
+pronunciation_key = "ahl-TAH-reh MAH-yoos"
+
+[presence]
+locations = ["Center of the sanctuary, elevated on steps"]
+contexts = ["Principal sacrificial table for Mass", "Consecrated stone mensa or recessed portable altar stone"]
+composition_ids = ["plt-02-sanctuary-architecture", "plt-01-sanctuary-composition"]
+local_variability = "possible"
+
+[handling]
+ordinary_handlers = ["priest", "bishop", "deacon", "subdeacon", "sacristan"]
+server_relation = "recognizes-only"
+prepares = ["sacristan"]
+warnings = ["Never place unauthorized objects on the consecrated mensa or lean against the altar."]
+
+[audience_relevance]
+altar_server = "required"
+sacristan = "required"
+mc_trainer = "required"
+general_reader = "required"
+pontifical = "required"
+
+[[claims]]
+id = "clm-high-altar-01-identity"
+kind = "identity"
+text = "The principal consecrated sacrificial table of the church, resting on its raised top platform (predella) and steps (top left)."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-cic-altar", "src-rg-altar"]
+as_of = 1962-06-23
+
+[[claims]]
+id = "clm-high-altar-02-appearance"
+kind = "appearance"
+text = "A fixed altar requires a single natural stone slab firmly joined to its base; a portable altar sets a small consecrated stone containing martyrs' relics flush inside the mensa."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-cic-altar"]
+as_of = 1962-06-23
+
+[[claims]]
+id = "clm-high-altar-03-liturgical-use"
+kind = "liturgical-use"
+text = "The celebrant stands on the predella to offer the Sacrifice of the Mass, kissing the consecrated mensa at prescribed moments."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-rg-altar"]
+as_of = 1962-06-23
+
+[[claims]]
+id = "clm-high-altar-04-ceremonial-presence"
+kind = "ceremonial-presence"
+text = "Present at every Mass celebrated in the sanctuary; normally reached by an odd number of steps."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-rg-altar"]
+as_of = 1962-06-23
+
+[[claims]]
+id = "clm-high-altar-05-symbolism"
+kind = "symbolism"
+text = "St. Thomas Aquinas explains that the consecrated altar signifies Christ Himself, the cornerstone on whom the sacrifice is offered."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-aquinas-altar"]
+as_of = 1962-06-23
+
+[[sources]]
+id = "src-cic-altar"
+binding = "edition.catholic-church.codex-iuris-canonici-1917.vatican-polyglot-1918"
+locus = "cc. 1197-1199"
+role = "governing-liturgical-book"
+verification_state = "claim-verified"
+checked_on = 2026-12-03
+
+[[sources]]
+id = "src-rg-altar"
+binding = "passage.catholic-church.missale-romanum.vatican-typica-1962.rubricae-generales-altar-preparation"
+locus = "Rubricae generales 526-527"
+role = "governing-liturgical-book"
+verification_state = "claim-verified"
+checked_on = 2026-12-03
+
+[[sources]]
+id = "src-aquinas-altar"
+binding = "edition.thomas-aquinas.summa-theologiae.english-dominicans-gutenberg-tertia-2006"
+locus = "Summa Theologiae III, q. 83, a. 3"
+role = "historical-primary"
+verification_state = "claim-verified"
+checked_on = 2026-12-03
+
+[[artwork]]
+id = "art-02-sanctuary-architecture"
+view = "comparison"
+asset = "shared/artwork/graphite/rsd-art-02-sanctuary-architecture.png"
+review_state = "approved"
+depicts = ["obj-high-altar", "obj-gradines-and-reredos", "obj-tabernacle-conopaeum", "obj-sanctuary-lamp"]
+scale_mode = "not-to-common-scale"
+render_owner = "obj-high-altar"
+
+[[artwork]]
+id = "art-01-sanctuary-composition"
+view = "composition"
+asset = "shared/artwork/graphite/rsd-art-01-sanctuary-composition.png"
+review_state = "approved"
+depicts = ["obj-high-altar", "obj-gradines-and-reredos", "obj-tabernacle-conopaeum", "obj-sanctuary-lamp", "obj-credence-table", "obj-sedilia", "obj-communion-rail"]
+scale_mode = "not-to-common-scale"
+render_owner = "obj-high-altar"
+
+[[audience_note]]
+audience = "altar-server"
+text = "Kneel on the lowest step rather than the predella unless moving the Missal or attending the celebrant directly."
+claim_ids = ["clm-high-altar-01-identity", "clm-high-altar-03-liturgical-use"]
+
+[[audience_note]]
+audience = "sacristan"
+text = "Verify the consecrated altar stone lies flush and centered beneath the cloths before dressing the altar."
+claim_ids = ["clm-high-altar-02-appearance"]
+
+[[audience_note]]
+audience = "mc-trainer"
+text = "The Epistle (right) and Gospel (left) corners of the predella anchor every Mass station and transfer."
+claim_ids = ["clm-high-altar-03-liturgical-use"]
+
+[[audience_note]]
+audience = "pontifical"
+text = "For Solemn Pontifical Mass, ensure broad predella clearance for the assistant priest, deacon, and subdeacon."
+claim_ids = ["clm-high-altar-04-ceremonial-presence"]
+
+[[audience_note]]
+audience = "general-reader"
+text = "Watch how every approach, genuflection, and incensation in the sanctuary turns toward this consecrated stone table as the center of the church."
+claim_ids = ["clm-high-altar-01-identity"]

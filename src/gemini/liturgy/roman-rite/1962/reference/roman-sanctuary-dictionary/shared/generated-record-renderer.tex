@@ -1,0 +1,653 @@
+% Gemini visual-atlas record renderer for the 1962 Roman Sanctuary Pictorial
+% Dictionary family. Collects each plate's canonical records, deduplicates
+% shared multi-object graphite plates so every page renders artwork crisp
+% (300..450 dpi) and unrepeated, typesets identity + liturgical-use + status +
+% chronology (for historical forms), supplies full altar-server handling cues,
+% and prints concise plate companion captions whenever a composite drawing
+% includes objects entered elsewhere or omitted in a derived edition.
+\input{liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/shared/schema/object-record-api}
+
+\makeatletter
+\newcount\RSDRenderedRecordCount
+\RSDRenderedRecordCount=0
+\newcount\RSDPlateImgCount
+\newcount\RSDPlateRecCount
+\newcount\RSDLoopIdx
+\newcount\RSDImgLoopIdx
+\newcount\RSDCompCount
+\newif\ifRSDArtworkAvailable
+\newif\ifRSDImgMatched
+\newif\ifRSDRecCompact
+\newif\ifRSDRecTight
+\newif\ifRSDAltarServerEdition
+\RSDAltarServerEditionfalse
+
+\def\RSDPlateKicker{}
+\def\RSDPlateSection{}
+\def\RSDPlateNumber{}
+\def\RSDPlateOnPageList{}
+
+\newcommand{\RSDPlateReset}{%
+  % Clear previous plate's on-page membership flags (expand CSV list first!)
+  \ifdefempty{\RSDPlateOnPageList}{}{%
+    \expandafter\forcsvlist\expandafter\RSDClearOnPageFlag\expandafter{\RSDPlateOnPageList}%
+  }%
+  \gdef\RSDPlateOnPageList{}%
+  \global\RSDPlateImgCount=0
+  \global\RSDPlateRecCount=0
+}
+\newcommand{\RSDClearOnPageFlag}[1]{\global\csundef{RSDOnPage@#1}}
+
+\newcommand{\RSDPlateBegin}[3]{%
+  \RSDPlateReset
+  \gdef\RSDPlateKicker{#1}%
+  \gdef\RSDPlateSection{#2}%
+  \gdef\RSDPlateNumber{#3}%
+}
+
+\renewcommand{\RSDObjectRecord}[3]{%
+  \RSDClearObjectRecord
+  \def\RSDObjectID{#1}%
+  \def\RSDPreferredEnglishName{#2}%
+  \def\RSDLatinHeadword{#3}%
+  \def\RSDIdentityText{}%
+  \def\RSDLitUseText{}%
+  \def\RSDPresenceText{}%
+  \def\RSDChronologyText{}%
+  \def\RSDSymbolismText{}%
+  \def\RSDArtworkPath{}%
+  \def\RSDAudienceText{}%
+  \def\RSDNoteNumber{}%
+  \def\RSDHandlingText{}%
+  \def\RSDServerRel{}%
+  \def\RSDWarningsText{}%
+  \def\RSDVariantsSummary{}%
+  \def\RSDThisBadge{}%
+  \RSDArtworkAvailablefalse
+}
+
+\renewcommand{\RSDObjectHandling}[2]{%
+  \def\RSDServerRel{#2}%
+  \ifRSDAltarServerEdition
+    \ifstrequal{#2}{must-not-handle}{\def\RSDHandlingText{Recognize; do not handle.}}{}%
+    \ifstrequal{#2}{recognizes-only}{\def\RSDHandlingText{Recognize only.}}{}%
+    \ifstrequal{#2}{moves-only-by-direction}{\def\RSDHandlingText{Move only as directed.}}{}%
+    \ifstrequal{#2}{carries}{\def\RSDHandlingText{Server carries.}}{}%
+    \ifstrequal{#2}{presents}{\def\RSDHandlingText{Server presents.}}{}%
+    \ifstrequal{#2}{handles}{\def\RSDHandlingText{Server handles.}}{}%
+    \ifstrequal{#2}{prepares}{\def\RSDHandlingText{Server prepares.}}{}%
+  \fi
+}
+
+% BLK-001 fix: store identity, liturgical-use, ceremonial-presence, chronology,
+% and symbolism in separate macros so none clobber another.
+\renewcommand{\RSDClaim}[6]{%
+  \ifstrequal{#2}{identity}{\def\RSDIdentityText{#3}}{}%
+  \ifstrequal{#2}{liturgical-use}{\def\RSDLitUseText{#3}}{}%
+  \ifstrequal{#2}{ceremonial-presence}{\def\RSDPresenceText{#3}}{}%
+  \ifstrequal{#2}{chronology}{\def\RSDChronologyText{#3}}{}%
+  \ifstrequal{#2}{symbolism}{\def\RSDSymbolismText{#3}}{}%
+}
+
+\renewcommand{\RSDVariant}[7]{%
+  \ifx\RSDVariantsSummary\empty
+    \def\RSDVariantsSummary{#2}%
+  \else
+    \appto\RSDVariantsSummary{; #2}%
+  \fi
+}
+
+\renewcommand{\RSDArtwork}[8]{%
+  \ifRSDArtworkAvailable\else
+    \ifdefstring{\RSDObjectID}{#8}{%
+      \def\RSDArtworkPath{#3}%
+      \RSDArtworkAvailabletrue
+    }{}%
+  \fi
+}
+
+\providecommand{\RSDSelectedAudienceNote}[1]{\def\RSDAudienceText{#1}}
+% Preserve separately captured liturgical-use and ceremonial-presence claims;
+% only populate fallbacks if a record omitted explicit \RSDClaim calls.
+\newcommand{\RSDDisplayCaption}[2]{%
+  \ifdefempty{\RSDIdentityText}{\def\RSDIdentityText{#1}}{}%
+  \ifdefempty{\RSDLitUseText}{\ifdefempty{\RSDPresenceText}{\def\RSDPresenceText{#2}}{}}{}%
+}
+\newcommand{\RSDObjectNoteNumber}[1]{\def\RSDNoteNumber{#1}}
+\newcommand{\RSDHandlingWarnings}[1]{\def\RSDWarningsText{#1}}
+\newcommand{\RSDHandlingCaption}[1]{\ifstrempty{#1}{}{\def\RSDHandlingText{#1}}}
+\newcommand{\RSDSharedLayerKey}{}
+
+\newcommand{\RSDBadgeLetter}[1]{%
+  \ifcase#1 \or A\or B\or C\or D\or E\or F\or G\or H\else *\fi
+}
+
+\newcommand{\RSDRegisterPlateImage}[1]{%
+  \RSDImgMatchedfalse
+  \def\RSDThisBadge{}%
+  \RSDImgLoopIdx=1
+  \loop\ifnum\RSDImgLoopIdx>\RSDPlateImgCount\else
+    \ifRSDImgMatched\else
+      \ifcsstring{RSDPlateImg@\the\RSDImgLoopIdx}{#1}{%
+        \RSDImgMatchedtrue
+        \edef\RSDThisBadge{\RSDBadgeLetter{\the\RSDImgLoopIdx}}%
+      }{}%
+    \fi
+    \advance\RSDImgLoopIdx by 1
+  \repeat
+  \ifRSDImgMatched\else
+    \global\advance\RSDPlateImgCount by 1
+    \global\csxdef{RSDPlateImg@\the\RSDPlateImgCount}{#1}%
+    \edef\RSDThisBadge{\RSDBadgeLetter{\the\RSDPlateImgCount}}%
+  \fi
+}
+
+\renewcommand{\RSDEndObjectRecord}{%
+  \global\advance\RSDRenderedRecordCount by 1
+  % Record edition-wide and page-level admission for pronunciation & companion keys
+  \global\csdef{RSDAdmitted@\RSDObjectID}{1}%
+  \global\csdef{RSDOnPage@\RSDObjectID}{1}%
+  \ifx\RSDPlateOnPageList\empty
+    \xdef\RSDPlateOnPageList{\RSDObjectID}%
+  \else
+    \xdef\RSDPlateOnPageList{\RSDPlateOnPageList,\RSDObjectID}%
+  \fi
+  \ifRSDArtworkAvailable
+    \expandafter\RSDRegisterPlateImage\expandafter{\RSDArtworkPath}%
+  \fi
+  \global\advance\RSDPlateRecCount by 1
+  \global\cslet{RSDRecID@\the\RSDPlateRecCount}{\RSDObjectID}%
+  \global\cslet{RSDRecEng@\the\RSDPlateRecCount}{\RSDPreferredEnglishName}%
+  \global\cslet{RSDRecLat@\the\RSDPlateRecCount}{\RSDLatinHeadword}%
+  \global\cslet{RSDRecNote@\the\RSDPlateRecCount}{\RSDNoteNumber}%
+  \global\cslet{RSDRecHand@\the\RSDPlateRecCount}{\RSDHandlingText}%
+  \global\cslet{RSDRecIdent@\the\RSDPlateRecCount}{\RSDIdentityText}%
+  \global\cslet{RSDRecUse@\the\RSDPlateRecCount}{\RSDLitUseText}%
+  \global\cslet{RSDRecPres@\the\RSDPlateRecCount}{\RSDPresenceText}%
+  \global\cslet{RSDRecChron@\the\RSDPlateRecCount}{\RSDChronologyText}%
+  \global\cslet{RSDRecWarn@\the\RSDPlateRecCount}{\RSDWarningsText}%
+  \global\cslet{RSDRecAud@\the\RSDPlateRecCount}{\RSDAudienceText}%
+  \global\cslet{RSDRecSym@\the\RSDPlateRecCount}{\RSDSymbolismText}%
+  \global\cslet{RSDRecVar@\the\RSDPlateRecCount}{\RSDVariantsSummary}%
+  \global\cslet{RSDRecBadge@\the\RSDPlateRecCount}{\RSDThisBadge}%
+}
+
+% --- Plate companion-figure ledger (ensures zero unexplained drawn objects) ---
+\def\RSDCompanionAcc{}
+\newcommand{\RSDCheckCompanion}[2]{%
+  \ifcsdef{RSDOnPage@#1}{}{%
+    \ifx\RSDCompanionAcc\empty
+      \def\RSDCompanionAcc{#2}%
+    \else
+      \appto\RSDCompanionAcc{; #2}%
+    \fi
+  }%
+}
+\newcommand{\RSDCollectCompanionsForAsset}[1]{%
+  \ifstrequal{#1}{shared/artwork/graphite/rsd-art-02-sanctuary-architecture.png}{%
+    \RSDCheckCompanion{obj-high-altar}{High Altar and Predella (top left)}%
+    \RSDCheckCompanion{obj-gradines-and-reredos}{Gradines and Reredos (top right)}%
+    \RSDCheckCompanion{obj-tabernacle-conopaeum}{Tabernacle and Conopaeum (bottom left)}%
+    \RSDCheckCompanion{obj-sanctuary-lamp}{Sanctuary Lamp (bottom right)}%
+  }{}%
+  \ifstrequal{#1}{shared/artwork/graphite/rsd-art-03-sanctuary-furnishings.png}{%
+    \RSDCheckCompanion{obj-credence-table}{Credence Table (top left)}%
+    \RSDCheckCompanion{obj-sedilia}{Sedilia (top right)}%
+    \RSDCheckCompanion{obj-communion-rail}{Communion Rail (bottom center)}%
+  }{}%
+  \ifstrequal{#1}{shared/artwork/graphite/rsd-art-04-altar-appointments.png}{%
+    \RSDCheckCompanion{obj-altar-crucifix}{Altar Crucifix (top left)}%
+    \RSDCheckCompanion{obj-altar-candlesticks}{Altar Candlesticks (top center)}%
+    \RSDCheckCompanion{obj-altar-cards}{Altar Cards (top right)}%
+    \RSDCheckCompanion{obj-altar-cloths}{Three Altar Cloths (bottom left)}%
+    \RSDCheckCompanion{obj-antependium}{Antependium (bottom center)}%
+    \RSDCheckCompanion{obj-missal-stand}{Missal Stand and Cushion (bottom right)}%
+  }{}%
+  \ifstrequal{#1}{shared/artwork/graphite/rsd-art-05-sacred-vessels.png}{%
+    \RSDCheckCompanion{obj-chalice}{Chalice (top left)}%
+    \RSDCheckCompanion{obj-paten}{Paten (top center)}%
+    \RSDCheckCompanion{obj-ciborium-and-pyx}{Ciborium and Sick-Call Pyx (top right)}%
+    \RSDCheckCompanion{obj-monstrance-and-lunette}{Monstrance and Lunette (bottom left)}%
+    \RSDCheckCompanion{obj-communion-paten}{Communion Paten (bottom right)}%
+  }{}%
+  \ifstrequal{#1}{shared/artwork/graphite/rsd-art-06-altar-linens.png}{%
+    \RSDCheckCompanion{obj-corporal}{Corporal (top left)}%
+    \RSDCheckCompanion{obj-purificator}{Purificator (top center)}%
+    \RSDCheckCompanion{obj-chalice-pall}{Chalice Pall (top right)}%
+    \RSDCheckCompanion{obj-burse}{Burse (bottom left)}%
+    \RSDCheckCompanion{obj-chalice-veil}{Chalice Veil (bottom center)}%
+    \RSDCheckCompanion{obj-lavabo-towel}{Lavabo Finger Towel (bottom right)}%
+  }{}%
+  \ifstrequal{#1}{shared/artwork/graphite/rsd-art-07-liturgical-books.png}{%
+    \RSDCheckCompanion{obj-altar-missal}{Roman Missal (top left)}%
+    \RSDCheckCompanion{obj-graduale-romanum}{Roman Gradual (top right)}%
+    \RSDCheckCompanion{obj-rituale-romanum}{Roman Ritual (bottom left)}%
+    \RSDCheckCompanion{obj-canon-missae-pontifical}{Pontifical Canon of the Mass (bottom right)}%
+  }{}%
+  \ifstrequal{#1}{shared/artwork/graphite/rsd-art-08-service-and-incense.png}{%
+    \RSDCheckCompanion{obj-cruets-and-lavabo-dish}{Cruets and Lavabo Dish (top left)}%
+    \RSDCheckCompanion{obj-altar-bells-and-crotalus}{Altar Bells and Clapper (top center)}%
+    \RSDCheckCompanion{obj-aspersorium-aspergillum}{Aspersorium and Aspergillum (top right)}%
+    \RSDCheckCompanion{obj-thurible}{Thurible (bottom left)}%
+    \RSDCheckCompanion{obj-incense-boat-and-spoon}{Incense Boat and Spoon (bottom center)}%
+    \RSDCheckCompanion{obj-humeral-veil}{Humeral Veil (bottom right)}%
+  }{}%
+  \ifstrequal{#1}{shared/artwork/graphite/rsd-art-09-under-vestments.png}{%
+    \RSDCheckCompanion{obj-amice}{Amice (top left)}%
+    \RSDCheckCompanion{obj-alb}{Alb (top center)}%
+    \RSDCheckCompanion{obj-cincture}{Cincture (top right)}%
+    \RSDCheckCompanion{obj-maniple}{Maniple (bottom left)}%
+    \RSDCheckCompanion{obj-stole}{Stole (bottom right)}%
+  }{}%
+  \ifstrequal{#1}{shared/artwork/graphite/rsd-art-10-outer-vestments.png}{%
+    \RSDCheckCompanion{obj-chasuble}{Chasuble (top row)}%
+    \RSDCheckCompanion{obj-cope}{Cope (bottom left)}%
+    \RSDCheckCompanion{obj-biretta-and-zucchetto}{Biretta and Zucchetto (bottom right)}%
+  }{}%
+  \ifstrequal{#1}{shared/artwork/graphite/rsd-art-11-sacred-ministers-vesture.png}{%
+    \RSDCheckCompanion{obj-dalmatic}{Dalmatic (top left)}%
+    \RSDCheckCompanion{obj-tunicle}{Tunicle (top right)}%
+    \RSDCheckCompanion{obj-cassock}{Cassock (bottom left)}%
+    \RSDCheckCompanion{obj-surplice}{Surplice (bottom right)}%
+  }{}%
+  \ifstrequal{#1}{shared/artwork/graphite/rsd-art-12-pontifical-insignia.png}{%
+    \RSDCheckCompanion{obj-mitre}{Three Grades of Mitre (top row)}%
+    \RSDCheckCompanion{obj-crosier}{Crosier (bottom left)}%
+    \RSDCheckCompanion{obj-pectoral-cross-and-ring}{Pectoral Cross and Episcopal Ring (bottom right)}%
+  }{}%
+  \ifstrequal{#1}{shared/artwork/graphite/rsd-art-13-pontifical-vesture-furnishings.png}{%
+    \RSDCheckCompanion{obj-pontifical-buskins-and-sandals}{Buskins and Sandals (top left)}%
+    \RSDCheckCompanion{obj-pontifical-gloves}{Pontifical Gloves (top center)}%
+    \RSDCheckCompanion{obj-gremial}{Gremial (top right)}%
+    \RSDCheckCompanion{obj-bugia}{Bugia (bottom left)}%
+    \RSDCheckCompanion{obj-faldstool}{Faldstool (bottom center)}%
+    \RSDCheckCompanion{obj-episcopal-throne}{Episcopal Throne and Baldachin (bottom right)}%
+  }{}%
+  \ifstrequal{#1}{shared/artwork/graphite/rsd-art-14-servers-and-processions.png}{%
+    \RSDCheckCompanion{obj-processional-cross}{Processional Cross (left)}%
+    \RSDCheckCompanion{obj-acolyte-candlesticks-and-torch}{Acolyte Candlesticks and Elevation Torch (center)}%
+    \RSDCheckCompanion{obj-processional-canopy-and-ombrellino}{Processional Canopy and Ombrellino (right)}%
+  }{}%
+  \ifstrequal{#1}{shared/artwork/graphite/rsd-art-15-requiem-and-holy-week.png}{%
+    \RSDCheckCompanion{obj-catafalque-pall}{Catafalque and Black Pall (left)}%
+    \RSDCheckCompanion{obj-paschal-candle}{Paschal Candle (right)}%
+  }{}%
+  \ifstrequal{#1}{shared/artwork/graphite/rsd-art-16-historical-pre-1962.png}{%
+    \RSDCheckCompanion{obj-fistula}{Eucharistic Reed (top left)}%
+    \RSDCheckCompanion{obj-flabellum}{Liturgical Fan (top right)}%
+    \RSDCheckCompanion{obj-triple-reed}{Triple Reed Candlestick (bottom left)}%
+    \RSDCheckCompanion{obj-folded-chasuble}{Folded Chasuble and Broad Stole (bottom right)}%
+  }{}%
+}
+
+\newcommand{\RSDPrintPlateCompanions}{%
+  \def\RSDCompanionAcc{}%
+  \RSDImgLoopIdx=1
+  \loop\ifnum\RSDImgLoopIdx>\RSDPlateImgCount\else
+    \edef\RSDTmpAsset{\csuse{RSDPlateImg@\the\RSDImgLoopIdx}}%
+    \expandafter\RSDCollectCompanionsForAsset\expandafter{\RSDTmpAsset}%
+    \advance\RSDImgLoopIdx by 1
+  \repeat
+  \ifdefempty{\RSDCompanionAcc}{}{%
+    {\fontsize{6.2}{7.1}\selectfont\itshape\color{rsdmuted}%
+      \textbf{Also depicted above (entered elsewhere or in specialist editions):}\enspace
+      \RSDCompanionAcc.\par}%
+  }%
+}
+
+% Render one stored object entry #1 cleanly with identity, liturgical-use,
+% status/presence, chronology (where applicable), forms, care, reader note,
+% and symbolism.
+\newcommand{\RSDTypesetEntry}[1]{%
+  \begingroup
+  \raggedright\emergencystretch=1.6em\hyphenpenalty=100\exhyphenpenalty=100
+  \ifRSDRecTight
+    \ifnum\RSDPlateImgCount>2
+      \def\RSDTitleSz{\fontsize{7.2}{8.0}\selectfont}%
+      \def\RSDLatinSz{\fontsize{6.0}{6.8}\selectfont}%
+      \def\RSDBodySz{\fontsize{5.9}{6.7}\selectfont}%
+      \def\RSDMetaSz{\fontsize{5.7}{6.5}\selectfont}%
+      \def\RSDMetaSkip{0.5pt}%
+    \else
+      \def\RSDTitleSz{\fontsize{7.7}{8.6}\selectfont}%
+      \def\RSDLatinSz{\fontsize{6.5}{7.3}\selectfont}%
+      \def\RSDBodySz{\fontsize{6.4}{7.4}\selectfont}%
+      \def\RSDMetaSz{\fontsize{6.1}{7.0}\selectfont}%
+      \def\RSDMetaSkip{0.8pt}%
+    \fi
+  \else\ifRSDRecCompact
+    \def\RSDTitleSz{\fontsize{8.1}{9.1}\selectfont}%
+    \def\RSDLatinSz{\fontsize{6.8}{7.7}\selectfont}%
+    \def\RSDBodySz{\fontsize{6.8}{7.9}\selectfont}%
+    \def\RSDMetaSz{\fontsize{6.4}{7.4}\selectfont}%
+    \def\RSDMetaSkip{1.0pt}%
+  \else
+    \def\RSDTitleSz{\fontsize{8.8}{10.0}\selectfont}%
+    \def\RSDLatinSz{\fontsize{7.4}{8.5}\selectfont}%
+    \def\RSDBodySz{\fontsize{7.5}{8.9}\selectfont}%
+    \def\RSDMetaSz{\fontsize{7.0}{8.3}\selectfont}%
+    \def\RSDMetaSkip{1.3pt}%
+  \fi\fi
+  \DictionaryEntryAnchor{\csuse{RSDRecID@#1}}%
+  {\RSDTitleSz\bfseries\color{rsdink}%
+    \ifnum\RSDPlateImgCount>1
+      \ifcsempty{RSDRecBadge@#1}{}{[\csuse{RSDRecBadge@#1}]\enspace}%
+    \fi
+    \csuse{RSDRecEng@#1}%
+    \ifcsempty{RSDRecNote@#1}{}{%
+      \textsuperscript{\hyperlink{rsd-note-\csuse{RSDRecNote@#1}}{\csuse{RSDRecNote@#1}}}}%
+    \par}%
+  {\RSDLatinSz\itshape\color{rsdmuted}\csuse{RSDRecLat@#1}\par}%
+  \vspace{1.0pt}{\color{rsdrule}\hrule height 0.35pt}\vspace{1.6pt}%
+  {\RSDBodySz
+    \ifcsempty{RSDRecHand@#1}{}{\textbf{\csuse{RSDRecHand@#1}}\enspace}%
+    \csuse{RSDRecIdent@#1}%
+    \ifcsempty{RSDRecUse@#1}{}{\space\csuse{RSDRecUse@#1}}%
+    \ifcsempty{RSDRecPres@#1}{}{\space\csuse{RSDRecPres@#1}}%
+    \par}%
+  \ifcsempty{RSDRecChron@#1}{}{%
+    \vspace{\RSDMetaSkip}{\RSDMetaSz\textbf{History.}\enspace\csuse{RSDRecChron@#1}\par}}%
+  \ifcsempty{RSDRecVar@#1}{}{%
+    \vspace{\RSDMetaSkip}{\RSDMetaSz\textbf{Forms.}\enspace\csuse{RSDRecVar@#1}.\par}}%
+  \ifcsempty{RSDRecWarn@#1}{}{%
+    \vspace{\RSDMetaSkip}{\RSDMetaSz\textbf{Care and limits.}\enspace\csuse{RSDRecWarn@#1}\par}}%
+  \ifcsempty{RSDRecAud@#1}{}{%
+    \vspace{\RSDMetaSkip}{\RSDMetaSz\textbf{Reader note.}\enspace\csuse{RSDRecAud@#1}\par}}%
+  \ifcsempty{RSDRecSym@#1}{}{%
+    \vspace{\RSDMetaSkip}{\RSDMetaSz\itshape\color{rsdmuted}\csuse{RSDRecSym@#1}\par}}%
+  \endgroup
+}
+
+\newcommand{\RSDIncludePlateImg}[3]{%
+  \includegraphics[width=#1,height=#2,keepaspectratio]{%
+    liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/#3}%
+}
+
+\newcommand{\RSDPlateFinish}{%
+  \clearpage
+  {\fontsize{7.8}{9}\selectfont\bfseries\color{rsdmuted}%
+    \MakeUppercase{\RSDPlateKicker}%
+    \hfill \RSDPlateSection\enspace\textperiodcentered\enspace PLATE~\RSDPlateNumber\par}
+  \vspace{2pt}{\color{rsdrule}\hrule height 0.65pt}\vspace{5pt}
+  % Choose compact/tight sizing smoothly based on entry & plate counts so every
+  % plate sits cleanly on one US Letter page with zero spill or overflow.
+  \ifnum\RSDPlateRecCount>4 \RSDRecCompacttrue \else \RSDRecCompactfalse \fi
+  \RSDRecTightfalse
+  \ifnum\RSDPlateImgCount>2 \RSDRecTighttrue \enlargethispage{0.14in}\fi
+  \ifnum\RSDPlateImgCount=2 \ifnum\RSDPlateRecCount>5 \RSDRecTighttrue \fi\fi
+  %
+  % --- VISUAL BAND + ENTRY GRID BY DISTINCT PLATE COUNT ---
+  \ifnum\RSDPlateImgCount=1
+    \ifnum\RSDPlateRecCount=1
+      \noindent
+      \begin{minipage}[t]{0.54\textwidth}
+        \vspace{0pt}\centering
+        \RSDIncludePlateImg{3.88in}{2.94in}{\csuse{RSDPlateImg@1}}
+      \end{minipage}\hfill
+      \begin{minipage}[t]{0.43\textwidth}
+        \vspace{0pt}%
+        \RSDTypesetEntry{1}%
+      \end{minipage}\par
+    \else
+      \noindent
+      \begin{minipage}[t]{0.52\textwidth}
+        \vspace{0pt}\centering
+        \RSDIncludePlateImg{3.76in}{2.82in}{\csuse{RSDPlateImg@1}}
+      \end{minipage}\hfill
+      \begin{minipage}[t]{0.45\textwidth}
+        \vspace{0pt}%
+        \RSDTypesetEntry{1}%
+      \end{minipage}\par
+      \vspace{5pt}{\color{rsdrule}\hrule height 0.30pt}\vspace{5pt}%
+      \RSDTypesetGridFromTwo
+    \fi
+  \else\ifnum\RSDPlateImgCount=2
+    % 2 distinct bespoke plates side by side across top (~366 dpi each, <=450 dpi)
+    \noindent
+    \begin{minipage}[t]{0.485\textwidth}
+      \centering
+      \RSDIncludePlateImg{3.28in}{2.45in}{\csuse{RSDPlateImg@1}}\par
+      \vspace{1.5pt}{\fontsize{6.8}{7.8}\selectfont\bfseries\color{rsdmuted}PLATE A\par}
+    \end{minipage}\hfill
+    \begin{minipage}[t]{0.485\textwidth}
+      \centering
+      \RSDIncludePlateImg{3.28in}{2.45in}{\csuse{RSDPlateImg@2}}\par
+      \vspace{1.5pt}{\fontsize{6.8}{7.8}\selectfont\bfseries\color{rsdmuted}PLATE B\par}
+    \end{minipage}\par
+    \vspace{4pt}{\color{rsdrule}\hrule height 0.30pt}\vspace{4pt}%
+    \RSDTypesetGridFromOne
+  \else\ifnum\RSDPlateImgCount=3
+    % 3 distinct bespoke plates in a 2+1 upper gallery (~448 dpi each, <=450 dpi)
+    \noindent
+    \begin{minipage}[t]{0.485\textwidth}
+      \centering
+      \RSDIncludePlateImg{2.68in}{2.00in}{\csuse{RSDPlateImg@1}}\par
+      \vspace{1pt}{\fontsize{6.4}{7.4}\selectfont\bfseries\color{rsdmuted}PLATE A\par}
+    \end{minipage}\hfill
+    \begin{minipage}[t]{0.485\textwidth}
+      \centering
+      \RSDIncludePlateImg{2.68in}{2.00in}{\csuse{RSDPlateImg@2}}\par
+      \vspace{1pt}{\fontsize{6.4}{7.4}\selectfont\bfseries\color{rsdmuted}PLATE B\par}
+    \end{minipage}\par
+    \vspace{1.5pt}\noindent
+    \begin{minipage}[t]{\textwidth}
+      \centering
+      \RSDIncludePlateImg{2.68in}{2.00in}{\csuse{RSDPlateImg@3}}\par
+      \vspace{1pt}{\fontsize{6.4}{7.4}\selectfont\bfseries\color{rsdmuted}PLATE C\par}
+    \end{minipage}\par
+    \vspace{1.5pt}{\color{rsdrule}\hrule height 0.30pt}\vspace{2pt}%
+    \RSDTypesetGridFromOne
+  \else\ifnum\RSDPlateImgCount>3
+    % 4+ distinct bespoke plates rendered in clean 2-up rows (~448 dpi each, safe loop fallback)
+    \RSDImgLoopIdx=1
+    \loop\ifnum\RSDImgLoopIdx>\RSDPlateImgCount\else
+      \noindent
+      \begin{minipage}[t]{0.485\textwidth}
+        \centering
+        \RSDIncludePlateImg{2.68in}{2.00in}{\csuse{RSDPlateImg@\the\RSDImgLoopIdx}}\par
+        \vspace{1pt}{\fontsize{6.4}{7.4}\selectfont\bfseries\color{rsdmuted}PLATE \RSDBadgeLetter{\the\RSDImgLoopIdx}\par}
+      \end{minipage}%
+      \advance\RSDImgLoopIdx by 1
+      \ifnum\RSDImgLoopIdx>\RSDPlateImgCount
+        \par
+      \else
+        \hfill
+        \begin{minipage}[t]{0.485\textwidth}
+          \centering
+          \RSDIncludePlateImg{2.68in}{2.00in}{\csuse{RSDPlateImg@\the\RSDImgLoopIdx}}\par
+          \vspace{1pt}{\fontsize{6.4}{7.4}\selectfont\bfseries\color{rsdmuted}PLATE \RSDBadgeLetter{\the\RSDImgLoopIdx}\par}
+        \end{minipage}\par
+        \advance\RSDImgLoopIdx by 1
+      \fi
+      \vspace{1.5pt}%
+    \repeat
+    \vspace{1pt}{\color{rsdrule}\hrule height 0.30pt}\vspace{3pt}%
+    \RSDTypesetGridFromOne
+  \else
+    \RSDTypesetGridFromOne
+  \fi\fi\fi\fi
+  \par\vfill
+  \RSDPrintPlateCompanions
+  \vspace{2pt}\noindent{\color{rsdrule}\hrule height 0.35pt}\vspace{2.5pt}%
+  \DictionaryScaleNotice\par
+}
+
+% Lay out entries 2..N below a single upper-left plate + Entry 1.
+\newcommand{\RSDTypesetGridFromTwo}{%
+  \ifnum\RSDPlateRecCount=2
+    \noindent\begin{minipage}[t]{\textwidth}\RSDTypesetEntry{2}\end{minipage}\par
+  \else\ifnum\RSDPlateRecCount=3
+    \noindent
+    \begin{minipage}[t]{0.485\textwidth}\RSDTypesetEntry{2}\end{minipage}\hfill
+    \begin{minipage}[t]{0.485\textwidth}\RSDTypesetEntry{3}\end{minipage}\par
+  \else\ifnum\RSDPlateRecCount=4
+    \noindent
+    \begin{minipage}[t]{0.314\textwidth}\RSDTypesetEntry{2}\end{minipage}\hfill
+    \begin{minipage}[t]{0.314\textwidth}\RSDTypesetEntry{3}\end{minipage}\hfill
+    \begin{minipage}[t]{0.314\textwidth}\RSDTypesetEntry{4}\end{minipage}\par
+  \else\ifnum\RSDPlateRecCount=5
+    \noindent
+    \begin{minipage}[t]{0.485\textwidth}\RSDTypesetEntry{2}\end{minipage}\hfill
+    \begin{minipage}[t]{0.485\textwidth}\RSDTypesetEntry{3}\end{minipage}\par
+    \vspace{5pt}\noindent
+    \begin{minipage}[t]{0.485\textwidth}\RSDTypesetEntry{4}\end{minipage}\hfill
+    \begin{minipage}[t]{0.485\textwidth}\RSDTypesetEntry{5}\end{minipage}\par
+  \else\ifnum\RSDPlateRecCount=6
+    \noindent
+    \begin{minipage}[t]{0.314\textwidth}\RSDTypesetEntry{2}\end{minipage}\hfill
+    \begin{minipage}[t]{0.314\textwidth}\RSDTypesetEntry{3}\end{minipage}\hfill
+    \begin{minipage}[t]{0.314\textwidth}\RSDTypesetEntry{4}\end{minipage}\par
+    \vspace{5pt}\noindent
+    \begin{minipage}[t]{0.485\textwidth}\RSDTypesetEntry{5}\end{minipage}\hfill
+    \begin{minipage}[t]{0.485\textwidth}\RSDTypesetEntry{6}\end{minipage}\par
+  \else
+    % Safe loop for 7 or more entries (3-up rows so nothing can ever truncate)
+    \RSDTypesetRowsFrom{2}%
+  \fi\fi\fi\fi\fi
+}
+
+% Lay out entries 1..N cleanly below multi-plate top bands.
+\newcommand{\RSDTypesetGridFromOne}{%
+  \ifnum\RSDPlateRecCount=1
+    \noindent\begin{minipage}[t]{\textwidth}\RSDTypesetEntry{1}\end{minipage}\par
+  \else\ifnum\RSDPlateRecCount=2
+    \noindent
+    \begin{minipage}[t]{0.485\textwidth}\RSDTypesetEntry{1}\end{minipage}\hfill
+    \begin{minipage}[t]{0.485\textwidth}\RSDTypesetEntry{2}\end{minipage}\par
+  \else\ifnum\RSDPlateRecCount=3
+    \noindent
+    \begin{minipage}[t]{0.314\textwidth}\RSDTypesetEntry{1}\end{minipage}\hfill
+    \begin{minipage}[t]{0.314\textwidth}\RSDTypesetEntry{2}\end{minipage}\hfill
+    \begin{minipage}[t]{0.314\textwidth}\RSDTypesetEntry{3}\end{minipage}\par
+  \else\ifnum\RSDPlateRecCount=4
+    \noindent
+    \begin{minipage}[t]{0.485\textwidth}\RSDTypesetEntry{1}\end{minipage}\hfill
+    \begin{minipage}[t]{0.485\textwidth}\RSDTypesetEntry{2}\end{minipage}\par
+    \vspace{5pt}\noindent
+    \begin{minipage}[t]{0.485\textwidth}\RSDTypesetEntry{3}\end{minipage}\hfill
+    \begin{minipage}[t]{0.485\textwidth}\RSDTypesetEntry{4}\end{minipage}\par
+  \else\ifnum\RSDPlateRecCount=5
+    \noindent
+    \begin{minipage}[t]{0.314\textwidth}\RSDTypesetEntry{1}\end{minipage}\hfill
+    \begin{minipage}[t]{0.314\textwidth}\RSDTypesetEntry{2}\end{minipage}\hfill
+    \begin{minipage}[t]{0.314\textwidth}\RSDTypesetEntry{3}\end{minipage}\par
+    \vspace{4.5pt}\noindent
+    \begin{minipage}[t]{0.485\textwidth}\RSDTypesetEntry{4}\end{minipage}\hfill
+    \begin{minipage}[t]{0.485\textwidth}\RSDTypesetEntry{5}\end{minipage}\par
+  \else\ifnum\RSDPlateRecCount=6
+    \noindent
+    \begin{minipage}[t]{0.314\textwidth}\RSDTypesetEntry{1}\end{minipage}\hfill
+    \begin{minipage}[t]{0.314\textwidth}\RSDTypesetEntry{2}\end{minipage}\hfill
+    \begin{minipage}[t]{0.314\textwidth}\RSDTypesetEntry{3}\end{minipage}\par
+    \ifnum\RSDPlateImgCount>2 \vspace{2.5pt}\else\vspace{4.5pt}\fi\noindent
+    \begin{minipage}[t]{0.314\textwidth}\RSDTypesetEntry{4}\end{minipage}\hfill
+    \begin{minipage}[t]{0.314\textwidth}\RSDTypesetEntry{5}\end{minipage}\hfill
+    \begin{minipage}[t]{0.314\textwidth}\RSDTypesetEntry{6}\end{minipage}\par
+  \else
+    % Safe loop fallback for 7+ entries so no record can ever be silently dropped
+    \RSDTypesetRowsFrom{1}%
+  \fi\fi\fi\fi\fi\fi
+}
+
+% Generic 3-column row loop starting at entry #1 up to \RSDPlateRecCount.
+\newcommand{\RSDTypesetRowsFrom}[1]{%
+  \RSDLoopIdx=#1
+  \loop\ifnum\RSDLoopIdx>\RSDPlateRecCount\else
+    \noindent
+    \begin{minipage}[t]{0.314\textwidth}\RSDTypesetEntry{\the\RSDLoopIdx}\end{minipage}%
+    \advance\RSDLoopIdx by 1
+    \ifnum\RSDLoopIdx>\RSDPlateRecCount\else
+      \hfill
+      \begin{minipage}[t]{0.314\textwidth}\RSDTypesetEntry{\the\RSDLoopIdx}\end{minipage}%
+      \advance\RSDLoopIdx by 1
+    \fi
+    \ifnum\RSDLoopIdx>\RSDPlateRecCount\else
+      \hfill
+      \begin{minipage}[t]{0.314\textwidth}\RSDTypesetEntry{\the\RSDLoopIdx}\end{minipage}%
+      \advance\RSDLoopIdx by 1
+    \fi
+    \par
+    \ifnum\RSDLoopIdx>\RSDPlateRecCount\else\vspace{4.5pt}\fi
+  \repeat
+}
+
+% --- Generator-contract plate start/break/end hooks ---
+\newcommand{\RSDDensePlateStart}[2]{\RSDPlateBegin{Comparison plate}{#1}{#2}}
+\newcommand{\RSDDensePlateCellBreak}{}
+\newcommand{\RSDDensePlateRowBreak}{}
+\newcommand{\RSDDensePlateEnd}{\RSDPlateFinish}
+
+\newcommand{\RSDHeterodoxFivePlateStart}[2]{\RSDPlateBegin{Visual field}{#1}{#2}}
+\newcommand{\RSDHeterodoxFivePlateCellBreak}{}
+\newcommand{\RSDHeterodoxFivePlateRowBreak}{}
+\newcommand{\RSDHeterodoxFivePlateEnd}{\RSDPlateFinish}
+
+\newcommand{\RSDDenseSevenPlateStart}[2]{\RSDPlateBegin{Working set}{#1}{#2}}
+\newcommand{\RSDDenseSevenPlateCellBreak}{}
+\newcommand{\RSDDenseSevenPlateRowBreak}{}
+\newcommand{\RSDDenseSevenPlateEnd}{\RSDPlateFinish}
+
+\newcommand{\RSDBalancedFourPlateStart}[2]{\RSDPlateBegin{Comparison plate}{#1}{#2}}
+\newcommand{\RSDBalancedFourPlateCellBreak}{}
+\newcommand{\RSDBalancedFourPlateRowBreak}{}
+\newcommand{\RSDBalancedFourFilledPlateRowBreak}{}
+\newcommand{\RSDBalancedFourPlateEnd}{\RSDPlateFinish}
+\newcommand{\RSDBalancedFourFilledPlateEnd}{\RSDPlateFinish}
+
+\newcommand{\RSDBalancedThreePlateStart}[2]{\RSDPlateBegin{Comparison plate}{#1}{#2}}
+\newcommand{\RSDBalancedThreePlateCellBreak}{}
+\newcommand{\RSDBalancedThreePlateLastStart}{}
+\newcommand{\RSDBalancedThreePlateEnd}{\RSDPlateFinish}
+
+\newcommand{\RSDBalancedTwoTallPlateStart}[2]{\RSDPlateBegin{Relationship study}{#1}{#2}}
+\newcommand{\RSDBalancedTwoTallPlateCellBreak}{}
+\newcommand{\RSDBalancedTwoTallPlateEnd}{\RSDPlateFinish}
+
+\newcommand{\RSDBalancedThreeTallPlateStart}[2]{\RSDPlateBegin{Relationship study}{#1}{#2}}
+\newcommand{\RSDBalancedThreeTallPlateCellBreak}{}
+\newcommand{\RSDBalancedThreeTallPlateEnd}{\RSDPlateFinish}
+
+\newcommand{\RSDRelationshipThreePlateStart}[2]{\RSDPlateBegin{Relationship study}{#1}{#2}}
+\newcommand{\RSDRelationshipThreePlateCellBreak}{}
+\newcommand{\RSDRelationshipThreePlateRightBreak}{}
+\newcommand{\RSDRelationshipThreePlateEnd}{\RSDPlateFinish}
+
+\newcommand{\RSDStoryPlateStart}[2]{\RSDPlateBegin{Visual field guide}{#1}{#2}}
+\newcommand{\RSDStoryHeroNext}{}
+\newcommand{\RSDStoryCompanionsStart}{}
+\newcommand{\RSDStoryCompanionBreak}{}
+\newcommand{\RSDStoryCompanionsEnd}{}
+\newcommand{\RSDStoryPlateEnd}{\RSDPlateFinish}
+
+\newcommand{\RSDStoryTallPlateStart}[2]{\RSDPlateBegin{Visual field guide}{#1}{#2}}
+\newcommand{\RSDStoryTallHeroNext}{}
+\newcommand{\RSDStoryTallCompanionsStart}{}
+\newcommand{\RSDStoryTallCompanionBreak}{}
+\newcommand{\RSDStoryTallCompanionsEnd}{}
+\newcommand{\RSDStoryTallPlateEnd}{\RSDPlateFinish}
+
+\newcommand{\RSDTallCardNext}{}
+\newcommand{\RSDPairedCardNext}{}
+\newcommand{\RSDSpacedCardNext}{}
+\newcommand{\RSDFieldCardNext}{}
+\newcommand{\RSDQuadCardNext}{}
+\newcommand{\RSDRelationshipCardNext}{}
+\newcommand{\RSDSevenCardNext}{}
+\newcommand{\RSDDiagnosticCardNext}{}
+\newcommand{\RSDWideCardNext}{}
+
+\newcommand{\RSDRenderGeneratedEdition}[1]{%
+  \InputIfFileExists{#1}{}{%
+    \PackageError{roman-sanctuary-dictionary}
+      {Generated edition data not found: #1}
+      {Run tools/tpt render-sanctuary-dictionary before compiling this leaf.}}}
+
+\newcommand{\RSDHeldCoverageNotice}{%
+  \textbf{No admitted entries.}\enspace
+  No canonical object record currently satisfies the selection for this edition.}
+
+\newcommand{\RSDAlphaOmission}[3]{%
+  \item \texttt{#1} --- \textbf{#2}: #3.}
+\newcommand{\RSDAlphaNoOmissions}{%
+  \item No omission was generated for this edition selection.}
+\makeatother

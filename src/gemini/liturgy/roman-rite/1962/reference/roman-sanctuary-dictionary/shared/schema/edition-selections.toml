@@ -1,0 +1,211 @@
+schema_version = 1
+inventory_schema = "inventory-schema.toml"
+selection_semantics = "include when all include rules pass; then apply exclusions; explicit object exclusions win"
+canonical_corpus = "Gemini canonical 1962 Roman sanctuary inventory; audience editions project selected records without altering underlying facts"
+
+[[editions]]
+id = "ed-comprehensive"
+label = "The Pictorial Dictionary of the 1962 Roman Sanctuary"
+kind = "comprehensive"
+audience = "adult-general"
+include_workflow_states = ["publication-ready"]
+include_statuses = [
+  "universal-roman",
+  "authorized-regional",
+  "religious-order",
+  "institutional",
+  "practical-local-furnishing",
+  "historical-discontinued-before-1962",
+]
+include_periods = [
+  "early-roman-and-late-antique",
+  "medieval",
+  "tridentine-and-early-modern",
+  "nineteenth-century",
+  "twentieth-century-pre-1962",
+  "roman-1962-horizon",
+]
+historical_order = [
+  "early-roman-and-late-antique",
+  "medieval",
+  "tridentine-and-early-modern",
+  "nineteenth-century",
+  "twentieth-century-pre-1962",
+]
+historical_secondary_order = "category"
+include_relevance = []
+exclude_statuses = ["unresolved"]
+explicit_exclusions = []
+section_order = [
+  "church-and-sanctuary",
+  "altar-and-appointments",
+  "sacred-vessels",
+  "linens-and-textiles",
+  "books-and-printed-objects",
+  "service-objects",
+  "incense",
+  "priestly-vestments",
+  "deacon-and-subdeacon",
+  "pontifical-and-prelatial",
+  "servers-ministers-and-choir",
+  "requiem",
+  "nuptial-and-ritual",
+  "holy-week",
+  "related-ceremonies",
+  "historical",
+  "terminal-apparatus",
+]
+ordering_semantics = "1962-horizon objects follow section_order; related ceremonies stand in their dedicated division; pre-1962 historical forms close the visual body chronologically"
+
+[[editions]]
+id = "ed-altar-server"
+label = "The Altar Server's Pictorial Dictionary (1962 Roman Rite)"
+kind = "derived-use"
+audience = "altar-server"
+include_workflow_states = ["publication-ready"]
+include_relevance = ["required", "useful"]
+relevance_field = "audience_relevance.altar_server"
+presence_rule = "include every object present around a server in Low Mass, Missa Cantata, Solemn Mass, Holy Week, Requiem, and adjacent rites, including items servers must recognize without touching"
+exclude_statuses = ["unresolved", "historical-discontinued-before-1962"]
+explicit_exclusions = []
+section_order = [
+  "recognition-and-handling-key",
+  "sanctuary-orientation",
+  "objects-around-the-server",
+  "vestments-ministers-and-insignia",
+  "servers-ministers-and-choir",
+  "special-masses-and-related-ceremonies",
+  "terminal-apparatus",
+]
+section_rules = [
+  "sanctuary-orientation: high altar, steps, tabernacle, credence, sedilia, communion rail, and altar appointments",
+  "objects-around-the-server: vessels, linens, books, service objects, and incense ordered by station with explicit handling boundaries",
+  "vestments-ministers-and-insignia: priestly, diaconal, and subdiaconal vesture so servers recognize every minister's role",
+  "servers-ministers-and-choir: server vesture, processional cross, acolyte candlesticks, and torches",
+  "special-masses-and-related-ceremonies: Requiem, Holy Week, Asperges, and Benediction equipment",
+]
+ordering_semantics = "section_order follows the server's path from sanctuary orientation to point-of-use handling"
+
+[[editions]]
+id = "ed-sacristan"
+label = "The Sacristan's Pictorial Dictionary (1962 Roman Rite)"
+kind = "derived-use"
+audience = "sacristan"
+include_workflow_states = ["publication-ready"]
+include_relevance = ["required", "useful"]
+relevance_field = "audience_relevance.sacristan"
+exclude_statuses = ["unresolved", "historical-discontinued-before-1962"]
+explicit_exclusions = []
+section_order = [
+  "status-and-handling-key",
+  "sanctuary-and-altar-preparation",
+  "vessels-linens-and-books",
+  "vestments-and-insignia",
+  "servers-ministers-and-choir",
+  "special-ceremony-equipment",
+  "terminal-apparatus",
+]
+section_rules = [
+  "sanctuary-and-altar-preparation: altar dressing, cloths, antependium, candles, cards, credence, lamp, and service setup",
+  "vessels-linens-and-books: consecrated vessels, prepared-chalice linens, laundering care, books, and incense preparation",
+  "vestments-and-insignia: vesting order, liturgical color readiness, and care of priestly and sacred-minister garments",
+  "servers-ministers-and-choir: choir dress and processional gear prepared in the sacristy",
+  "special-ceremony-equipment: Requiem catafalque, Paschal candle, Holy Week clapper, canopy, and Benediction appointments",
+]
+ordering_semantics = "section_order groups items by sacristy preparation, dressing, care, and storage"
+
+[[editions]]
+id = "ed-mc-trainer"
+label = "The Master of Ceremonies and Trainer's Pictorial Dictionary (1962 Roman Rite)"
+kind = "derived-use"
+audience = "mc-trainer"
+include_workflow_states = ["publication-ready"]
+include_relevance = ["required", "useful"]
+relevance_field = "audience_relevance.mc_trainer"
+exclude_statuses = ["unresolved", "historical-discontinued-before-1962"]
+explicit_exclusions = []
+section_order = [
+  "relational-symbol-key",
+  "people-roles-and-stations",
+  "objects-and-handoffs",
+  "servers-ministers-and-choir",
+  "branches-and-special-ceremonies",
+  "terminal-apparatus",
+]
+section_rules = [
+  "people-roles-and-stations: sanctuary layout, altar appointments, priestly vesture, and sacred-minister vestments defining stations and roles",
+  "objects-and-handoffs: sacred vessels, altar linens, books, service objects, and incense coordinated across Low, Sung, and Solemn Mass",
+  "servers-ministers-and-choir: cassock, surplice, processional cross, acolyte candlesticks, and elevation torches",
+  "branches-and-special-ceremonies: Requiem, Holy Week, Asperges, Exposition, and processional canopies",
+]
+ordering_semantics = "section_order follows ceremonial coordination, minister handoffs, and branch verification"
+
+[[editions]]
+id = "ed-general-reader"
+label = "The Faithful's Pictorial Guide to the 1962 Roman Sanctuary"
+kind = "derived-use"
+audience = "general-reader"
+include_workflow_states = ["publication-ready"]
+include_relevance = ["required"]
+relevance_field = "audience_relevance.general_reader"
+exclude_statuses = ["unresolved"]
+explicit_exclusions = []
+section_order = [
+  "visual-and-status-key",
+  "sanctuary",
+  "objects-and-linens",
+  "vestments-and-insignia",
+  "servers-ministers-and-choir",
+  "historical-perspective",
+  "terminal-apparatus",
+]
+section_rules = [
+  "sanctuary: principal altar, tabernacle, lamp, rail, and visible altar appointments",
+  "objects-and-linens: vessels, altar linens, liturgical books, incense, and seasonal appointments seen from the nave",
+  "vestments-and-insignia: priestly, diaconal, subdiaconal, and major episcopal vesture with sourced symbolism",
+  "servers-ministers-and-choir: choir dress and processional lights",
+  "historical-perspective: chronologically ordered pre-1962 Roman forms illuminating the development of the rite",
+]
+ordering_semantics = "section_order moves from what is visible in the sanctuary to sacred vessels, vesture, and historical development"
+
+[[editions]]
+id = "ed-pontifical"
+label = "Pontifical Ceremonies Pictorial Reference (1962 Roman Rite)"
+kind = "derived-use"
+audience = "pontifical"
+include_workflow_states = ["publication-ready"]
+include_relevance = ["required", "useful"]
+relevance_field = "audience_relevance.pontifical"
+include_categories = ["pontifical-and-prelatial"]
+include_categories_semantics = "union with pontifical relevance so episcopal insignia stand beside the sanctuary furnishings, books, and ministerial vesture used at Solemn Pontifical Mass"
+exclude_statuses = ["unresolved", "historical-discontinued-before-1962"]
+explicit_exclusions = []
+section_order = [
+  "status-and-relationship-key",
+  "pontifical-vesture",
+  "insignia",
+  "furnishings-and-books",
+  "servers-ministers-and-choir",
+  "ministers-and-object-transfers",
+  "terminal-apparatus",
+]
+section_rules = [
+  "pontifical-vesture: buskins, sandals, gloves, gremial, layered dalmatic and tunicle, chasuble, and foundational sacred vesture",
+  "insignia: the three grades of mitre, crosier, pectoral cross, episcopal ring, zucchetto, and bugia",
+  "furnishings-and-books: episcopal throne with baldachin, faldstool, high altar, gradines, candlesticks, and the Pontifical Canon Missae",
+  "servers-ministers-and-choir: surplice, cassock, processional cross, and attendant lights",
+  "ministers-and-object-transfers: vessels, linens, incense, humeral veil, and canopy transfers around the bishop",
+]
+ordering_semantics = "section_order follows the Caeremoniale Episcoporum from episcopal vesting and insignia to throne, faldstool, and ceremonial ministers"
+
+[rendering]
+page_format = "US Letter portrait"
+color_mode = "monochrome"
+primary_mode = "image-dominant visual plates"
+ordinary_images_per_page_min = 4
+ordinary_images_per_page_target_max = 10
+pronunciation_location = "terminal appendix for commonly spoken Latin terms"
+citations_location = "numbered source notes keyed to entries"
+symbolism = "brief and source-bound"
+generated_lettering_in_artwork = false
+typeset_labels = true

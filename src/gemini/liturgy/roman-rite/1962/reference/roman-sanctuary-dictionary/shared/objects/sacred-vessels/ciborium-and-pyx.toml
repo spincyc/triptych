@@ -1,0 +1,115 @@
+schema_version = 1
+id = "obj-ciborium-and-pyx"
+workflow_state = "publication-ready"
+presentation_mode = "illustrated"
+preferred_english_name = "Ciborium and Sick-Call Pyx"
+latin_headword = "Pyxis seu ciborium et pyxis infirmorum"
+alternate_english_names = ["Ciborium", "Pyx", "Viaticum pyx"]
+alternate_latin_names = ["Ciborium", "Pyxis"]
+sort_name = "03 Ciborium and Sick-Call Pyx"
+categories = ["sacred-vessels"]
+periods = ["roman-1962-horizon"]
+statuses = ["universal-roman"]
+ceremonies = ["low-mass", "missa-cantata", "solemn-mass", "pontifical-mass", "ceremony-surrounding-mass"]
+confusable_with = ["obj-chalice"]
+related_objects = ["obj-tabernacle-conopaeum", "obj-chalice", "obj-monstrance-and-lunette"]
+pronunciation_key = "chee-BOH-ree-oom eht PEEKS-ees"
+
+[presence]
+locations = ["Reserved inside the tabernacle; placed on the corporal for consecration or Communion"]
+contexts = ["Reservation and distribution of small Hosts; carrying Viaticum to the sick"]
+composition_ids = ["plt-05-sacred-vessels"]
+local_variability = "possible"
+
+[handling]
+ordinary_handlers = ["priest", "bishop", "deacon"]
+server_relation = "must-not-handle"
+stores = ["sacristan"]
+warnings = ["Never handle a blessed ciborium or pyx containing Hosts; whenever a ciborium holds the Blessed Sacrament, it must wear its white silk veil."]
+
+[audience_relevance]
+altar_server = "required"
+sacristan = "required"
+mc_trainer = "required"
+general_reader = "required"
+pontifical = "required"
+
+[[claims]]
+id = "clm-ciborium-and-pyx-01-identity"
+kind = "identity"
+text = "The two covered Eucharistic vessels designated pyxis in the 1952 Rituale Romanum: the footed lidded ciborium for reserving and distributing Hosts at Mass, and the small hinged pocket pyx for carrying Holy Communion to the sick (top right)."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-rit-cib", "src-fort-cib"]
+as_of = 1962-06-23
+
+[[claims]]
+id = "clm-ciborium-and-pyx-02-appearance"
+kind = "appearance"
+text = "The ciborium has a footed, gold-lined bowl closed by a tight conical cover crowned with a cross; the sick-call pyx is a flat circular hinged metal locket, gilded within."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-rit-cib", "src-fort-cib"]
+as_of = 1962-06-23
+
+[[claims]]
+id = "clm-ciborium-and-pyx-03-liturgical-use"
+kind = "liturgical-use"
+text = "Unconsecrated hosts in an empty ciborium are set on the corporal before the Offertory to be consecrated; when containing the Blessed Sacrament in the tabernacle, the ciborium is vested in a white silk veil."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-cic-cib", "src-rit-cib"]
+as_of = 1962-06-23
+
+[[claims]]
+id = "clm-ciborium-and-pyx-04-ceremonial-presence"
+kind = "ceremonial-presence"
+text = "Blessed rather than consecrated with chrism; universally required wherever the Blessed Sacrament is reserved and Communion brought to the sick."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-rit-cib"]
+as_of = 1962-06-23
+
+[[sources]]
+id = "src-rit-cib"
+binding = "edition.catholic-church.rituale-romanum.latin-typical-1952"
+locus = "Tit. V, cap. 1, nn. 4-7; cap. 4 (De Communione infirmorum)"
+role = "governing-liturgical-book"
+verification_state = "claim-verified"
+checked_on = 2026-12-03
+
+[[sources]]
+id = "src-cic-cib"
+binding = "edition.catholic-church.codex-iuris-canonici-1917.vatican-polyglot-1918"
+locus = "cc. 1270, 1306"
+role = "governing-liturgical-book"
+verification_state = "claim-verified"
+checked_on = 2026-12-03
+
+[[sources]]
+id = "src-fort-cib"
+binding = "edition.adrian-fortescue.ceremonies-of-the-roman-rite-described.twelfth-revised-1962"
+locus = "Part I, ch. I (The Ciborium and Pyx)"
+role = "ceremonial-book"
+verification_state = "claim-verified"
+checked_on = 2026-12-03
+
+[[artwork]]
+id = "art-05-sacred-vessels"
+view = "comparison"
+asset = "shared/artwork/graphite/rsd-art-05-sacred-vessels.png"
+review_state = "approved"
+depicts = ["obj-chalice", "obj-paten", "obj-ciborium-and-pyx", "obj-monstrance-and-lunette", "obj-communion-paten"]
+scale_mode = "not-to-common-scale"
+render_owner = "obj-chalice"
+
+[[audience_note]]
+audience = "altar-server"
+text = "Distinguish the ciborium from the chalice by its broad rounded bowl and cross-topped lid; never touch it once blessed."
+claim_ids = ["clm-ciborium-and-pyx-02-appearance"]
+
+[[audience_note]]
+audience = "sacristan"
+text = "Fill an empty ciborium cleanly before Mass, inspect its white silk veil, and keep a burse-case with small corporal ready for the priest's sick-call pyx."
+claim_ids = ["clm-ciborium-and-pyx-03-liturgical-use"]
+
+[[audience_note]]
+audience = "general-reader"
+text = "When the priest unlocks the tabernacle for Holy Communion, notice the white silk veil lifted off the ciborium before the lid is opened."
+claim_ids = ["clm-ciborium-and-pyx-03-liturgical-use"]
