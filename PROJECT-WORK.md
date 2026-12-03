@@ -206,8 +206,7 @@ source does not use those words.
 
 <!-- promised-deliverable: claude-bede-in-marci-locus-pattern-2026-11-30 -->
 
-**In progress: all sixteen consumers are repinned and reviewed, and the change
-is being published to `main`.** The record `work.bede.in-marci-evangelium-expositio` admitted only Mark 10 loci, so
+**Complete: pushed to `main`, deployed and verified live.** The record `work.bede.in-marci-evangelium-expositio` admitted only Mark 10 loci, so
 no passage on Mark 1:1-8 could be registered. Its `locus_pattern` now admits
 books I-IV, Mark 1-16, verses 1-72 and same-chapter ranges, and still matches
 every existing passage and binding locus. It rejects chapter or verse 0,
@@ -293,6 +292,40 @@ authority:
 - Four bindings' text still describes the Mark 10 restriction: the notes of
   Gemini pc-s01 `bindings[74]` and pc-s02 `bindings[49]`, and the context of
   GPT `66` `bindings[15]` and `67` `bindings[16]`.
+
+Publication:
+- `main` moved twice while this branch was open. Both merges were
+  reconciled: `e4798c31bb` brought in the Gemini 1962 Third Sunday of Advent
+  and Gaudete Sunday, and `0a62f2e8aa` brought in the Catena and Septuagint
+  witness review.
+- In the second merge the derived records conflicted. Each took `main`'s
+  value and was recomputed over the merged tree. Against `main`, only the 27
+  research files repinned here moved in the three inventories (11 Claude, 5
+  Gemini, 11 GPT). The family ledger moved only the snapshots named above.
+- These were then recomputed:
+  - the corpus and reader indexes (`ac690c4e21`);
+  - browser products, 13 products and 31,739 files (`7db34a7c89`);
+  - release bindings, 31 changes for the 29 stale paths, all in the branch's
+    diff (`c57b3f7fa7`);
+  - the index once more (`afe6780e0c`), the fixed point.
+- On `afe6780e0c` these local checks passed:
+  - `tools/check-promised-deliverables`;
+  - `make check-deployment-sources`;
+  - `make public-site`;
+  - `public-alpha verify --deployment-target github-pages`;
+  - `make check-release-bindings`, with 0 stale.
+- `afe6780e0c` reached `main` as a fast-forward from `7c2485a348`. Pages run
+  [47020640886](https://github.com/spincyc/triptych/actions/runs/47020640886)
+  passed every job.
+- Live checks against the local build:
+  - The Catena Mark 10 structure and Bede passage files are byte-identical,
+    as are the Claude Second Sunday of Advent readers and print pages and the
+    Novus Ordo catalog.
+  - `PUBLICATION-MANIFEST.json` is the same size and parses to identical
+    JSON. Its bytes differ only in the key order inside one object, which
+    comes from the build environment.
+- `research/` is outside the edition revision closure, so no edition's "Last
+  revised" stamp or reader changed.
 
 ## Claude postconciliar Second Sunday of Advent, Year B, 2026-12-06
 
