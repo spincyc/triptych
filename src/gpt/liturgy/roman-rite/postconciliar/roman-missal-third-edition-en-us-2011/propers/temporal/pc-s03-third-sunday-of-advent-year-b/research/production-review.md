@@ -45,3 +45,13 @@ At artifact validation 0, the content schema and its owning validators reported 
 | `homily.tex` | `e062a80598a7bc2e374521c820834b7b2c232d162b2214480a2aaff1f3f22cb0` |
 
 All four accepted review results matched their recorded file hashes. The current inputs matched the expansive and concise reviews at iteration 1 and the homily review at iteration 0. Research review 2 predates the corrections to the two English Jerome bindings and the corresponding disposition hashes. These two files account for the entire difference from its reviewed inputs. The corrected evidence needs fresh research review.
+
+At artifact validation 1, the source contract passed and the content schema and its validators reported zero errors across all three editions. The generated entrypoints and both chronology projections were current, and the generation metadata check validated the single shared record. The content SHA-256 was `f03017d59995901428a4f79e03ddc8dbe6860049b8183b8e21e6ea51eb34f8f5` and the evidence metadata SHA-256 was `deb3f6857ad3502afaa24bd9c6febd2fd79346b50e96d8e2ec5f0a666eea2078`.
+
+| Entrypoint | Output identity (SHA-256) |
+| --- | --- |
+| `main.tex` | `75c62d3e188aa650caec988bf3265cbe899e229765fe8e31cad6e54d27f6982c` |
+| `synthesis.tex` | `eee39995b9edd4b3008dc37e95a2586423419ac5dba161bb9b966f122962336b` |
+| `homily.tex` | `41a6902e15a116bad5ea7dcc30ed30a0e6619fe534e5d77f778518d496422a0d` |
+
+The accepted result hashes and their complete recorded inputs matched fresh comparisons for research review 5, expansive study review 2, concise study review 2 and homily review 1. The renewed research review covers the corrected Jerome records.
