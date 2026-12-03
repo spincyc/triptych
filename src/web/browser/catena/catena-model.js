@@ -935,11 +935,36 @@
     return versions;
   }
 
-  function englishVersionLabels(versions, bookName, canon) {
+  /** Follow an explicit edition pairing in either direction within this chapter. */
+  function pairedVersions(fragment, chapterFragments) {
+    const owner = rowOwners.get(fragment);
+    if (!owner) return [];
+    if (fragment.language !== 'en') return englishVersions(fragment, chapterFragments);
+    if (!fragment.work_id || !fragment.text_path || fragment.text_refused) return [];
+    const rows = list(chapterFragments).filter((row) => rowOwners.get(row) === owner);
+    const counts = new Map();
+    for (const row of rows) counts.set(row.id, (counts.get(row.id) || 0) + 1);
+    if (counts.get(fragment.id) !== 1 || !rows.includes(fragment)) return [];
+    const sources = [];
+    for (const row of rows) {
+      if (counts.get(row.id) !== 1 || row.work_id !== fragment.work_id || !row.language ||
+          row.language === 'en' || !row.text_path || row.text_refused) continue;
+      const link = row.english_versions.find((item) => item.passage_id === fragment.id);
+      if (link) sources.push({ fragment: row, coverage: link.coverage, basis: link.basis });
+    }
+    return sources;
+  }
+
+  function versionLabels(versions, bookName, canon) {
     const rows = records(versions);
     const names = rows.map((version) => {
       const target = bag(version.fragment);
-      return [version.coverage === 'whole' ? 'Whole passage in English' : 'English excerpt',
+      let label = version.coverage === 'whole' ? 'Whole passage in English' : 'English excerpt';
+      if (target.language && target.language !== 'en') {
+        const source = sayLanguage(target.language) + ' source';
+        label = source + (version.coverage === 'whole' ? ' for the whole translation' : ' for this English excerpt');
+      }
+      return [label,
         formatFragmentExtent(target, bookName, canon), rows.length > 1 ? sound(target.locator) : '']
         .filter(Boolean).join(' · ');
     });
@@ -3623,7 +3648,9 @@
   return {
     commentaryHoldings: commentaryHoldings,
     englishVersions: englishVersions,
-    englishVersionLabels: englishVersionLabels,
+    pairedVersions: pairedVersions,
+    versionLabels: versionLabels,
+    englishVersionLabels: versionLabels,
     parseVerses: parseVerses,
     touchesPassage: touchesPassage,
     passageSelection: passageSelection,

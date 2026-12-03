@@ -5868,6 +5868,23 @@ class CommentaryDiscoveryTest(unittest.TestCase):
             const rows = M.chapterFragments(file);
             assert.deepEqual(M.englishVersions(rows[0],rows),
                 [{fragment:rows[1],coverage:'excerpt',basis:'Reviewed evidence'}]);
+            assert.deepEqual(M.pairedVersions(rows[1], rows),
+                [{fragment:rows[0],coverage:'excerpt',basis:'Reviewed evidence'}]);
+            assert.deepEqual(M.pairedVersions(rows[1], M.chapterFragments({...file})), []);
+            assert.deepEqual(M.pairedVersions(rows[4], rows), []);
+            assert.deepEqual(M.pairedVersions(rows[2], rows), []);
+            const reverseFile = {...file,fragments:[source, record('target','en'),
+                {...source,id:'another',language:'grc'},
+                {...source,id:'twice'}, {...source,id:'twice'}]};
+            const reverse = M.chapterFragments(reverseFile);
+            assert.deepEqual(M.pairedVersions(reverse[1], reverse).map(v => v.fragment.id),
+                ['source','another']);
+            const unopenable = M.chapterFragments({...file,text_prefix:'../untrusted/'});
+            assert.deepEqual(M.pairedVersions(unopenable[1], unopenable), []);
+            const noSourceText = M.chapterFragments({fragments:[
+                source, {...record('target','en'),text_path:'structure/catena/text/target.json'}],
+                sources:{},leads:[],blocked:[],refusals:{}});
+            assert.deepEqual(M.pairedVersions(noSourceText[1], noSourceText), []);
             assert.deepEqual(M.englishVersions(rows[0], M.chapterFragments({...file})), []);
             assert.deepEqual(M.englishVersions({}, rows), []);
         """)
@@ -5952,6 +5969,15 @@ class CommentaryDiscoveryTest(unittest.TestCase):
                 source:document.querySelector('.paired-english .fragment-source').textContent,
                 credit:document.querySelector('.paired-english .fragment-acknowledgement').textContent,
                 language:document.querySelector('.paired-english .fragment-text').lang})""","pair"),
+            {"do":"navigate","url":route + "#book=Gen&chapter=1&bible=douay-rheims&voice=translation:en"},
+            wait("document.querySelector('#reading[aria-busy=false] .paired-english button')"),
+            act("document.querySelector('.author-body').open=true;document.querySelector('.fragment-body').open=true"),
+            act("document.querySelector('.paired-english button').focus()"), key,
+            wait("document.querySelector('.paired-english .fragment-text')?.textContent==='Original fixture words'"),
+            act("""({voice:document.querySelector('#language-select').value,
+                label:document.querySelector('.paired-english .version-title').textContent,
+                source:document.querySelector('.paired-english .fragment-whole').hash,
+                language:document.querySelector('.paired-english .fragment-text').lang})""","reverse"),
         ]})
         self.assertEqual(facts["eligible"], [["1", "1 — 4 excerpts · 3 in English"]])
         self.assertEqual(facts["opened"], "#book=Gen&chapter=1&bible=douay-rheims")
@@ -5969,6 +5995,10 @@ class CommentaryDiscoveryTest(unittest.TestCase):
         self.assertIn("Fixture translator", pair["source"])
         self.assertIn("Fixture English rights", pair["source"])
         self.assertIn("Credit the English edition", pair["credit"])
+        self.assertEqual(facts["reverse"]["voice"], "translation:en")
+        self.assertIn("Latin source for this English excerpt", facts["reverse"]["label"])
+        self.assertEqual(facts["reverse"]["language"], "la")
+        self.assertEqual(facts["reverse"]["source"], "#passage=fixture.original")
 
 
 class PayloadTest(ReplayTest):
