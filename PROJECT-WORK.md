@@ -17,6 +17,11 @@ Sunday. The production plan opens the GPT study, concise guide and parish
 homily for independent review and publication.
 [U.S. readings for the day](https://bible.usccb.org/bible/readings/122026.cfm)
 
+Run `064ec68e4dfdf252` passed the scope gate. The context record identifies
+the five Lectionary units, the directions for Advent Preface II, and
+the seasonal alternatives. Research is in progress.
+[Context and inventory](src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/research/context.md)
+
 ## GPT U.S. Third Sunday of Advent, Year B, 13 December 2026
 
 <!-- promised-deliverable: gpt-pc-s03-b-2026-12-13 -->
