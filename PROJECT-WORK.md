@@ -50,6 +50,13 @@ mourning Jerusalem’s fall and David speaking as Ethan. Its four dates apply
 to the fall. Registration verified 89 source deliveries, and the research
 preflight passed again. [Interpretation sources](src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/research/interpretations.md)
 
+Independent review accepted the research and the 7,401-word full study. The
+first study review led to corrections on the Annunciation in Nazareth, the
+chants, the proposed setting of Psalm 89, and who prays or sings the options.
+The revised study covers 18 appointed elements. Its print proof has 24 pages
+and its web conversion retained all 18 text links. Work has begun on the
+concise guide. [Full study](src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/main.tex)
+
 ## GPT U.S. Third Sunday of Advent, Year B, 13 December 2026
 
 <!-- promised-deliverable: gpt-pc-s03-b-2026-12-13 -->
