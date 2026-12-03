@@ -55,3 +55,11 @@ At artifact validation 1, the source contract passed and the content schema and 
 | `homily.tex` | `41a6902e15a116bad5ea7dcc30ed30a0e6619fe534e5d77f778518d496422a0d` |
 
 The accepted result hashes and their complete recorded inputs matched fresh comparisons for research review 5, expansive study review 2, concise study review 2 and homily review 1. The renewed research review covers the corrected Jerome records.
+
+## Source and web publication
+
+The installation check for proper-study run `31147b2117c42595` reproduced the inputs and verified the recorded result hashes for five independent reviews. Research passed at iteration 5, the full and concise studies at iteration 2, the homily at iteration 1 and the canonical web study at iteration 0. The three output identities and the content and evidence identities matched the second source validation above.
+
+The fresh canonical conversion reproduced the reviewed Markdown byte for byte, SHA-256 `892e9d6ea9afd40536be6096fc654132a1c63c62eb5105628bc2fbcac5ed5615`. The web reviewer compared the eight authored components, 45 notes, 22 chronology rows and 22 date-evidence entries with their sources, and inspected the Chromium reader at widths of 390 and 1280 pixels. All 91 internal links resolved. Fifteen external targets opened directly, and the reviewer verified the Gutenberg title through its catalogue entry. The review recorded two advisories. The functioning chronology appendix link shows a numeral where its heading has a title, and the liturgical resolution attributes the catalogue codes PC-S03 and PC-S03-B to the Proper of Time.
+
+The Year B ChatGPT entry in the postconciliar catalogue links the full study, concise study and homily in that order. Each has an alpha release record under the standing public-repository authorization. The web inspection applies to the full study.
