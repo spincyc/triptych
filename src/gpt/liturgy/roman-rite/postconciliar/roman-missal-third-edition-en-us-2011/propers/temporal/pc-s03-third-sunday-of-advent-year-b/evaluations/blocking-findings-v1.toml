@@ -50,48 +50,29 @@ run_id = "31147b2117c42595"
 workflow = "proper-study"
 workflow_version = 20
 stage = "research-review"
-iteration = 1
-disposition = "CHANGES_REQUIRED"
-standing = 3
+iteration = 2
+disposition = "PASS"
+standing = 0
 accepted_count = 0
-advisory_count = 0
+advisory_count = 1
 observation_count = 0
 
 [[stages]]
 stage = "research-review"
-iteration = 1
-disposition = "CHANGES_REQUIRED"
+iteration = 2
+disposition = "PASS"
 run_id = "31147b2117c42595"
 workflow = "proper-study"
 workflow_version = 20
-standing = 3
+standing = 0
 accepted_count = 0
-advisory_count = 0
+advisory_count = 1
 observation_count = 0
 
-[[findings]]
+[[advisories]]
 stage = "research-review"
-id = "RES-006"
-severity = "blocking"
-location = "research/interpretations.md:23 and 31, research/scope.md:18, research/source-bindings.toml:198–202"
-problem = "In the account of who speaks at Isaiah 61:10 the comparison assigns the Church and the two wedding figures to Jerome, then gives Thomas only the people’s thanksgiving and calls these differences of identification. At Gaudens gaudebo in Super Isaiam 61 [85021], Thomas expressly allows the people or the Church as speaker. He also reads the bridegroom as the perfect in the Church acting in Christ’s place and the bride as the imperfect. This is material agreement on the very question that organizes the interpretation. Thomas’s additional historical reading at the opening of the chapter is a genuine distinction."
-required_result = "Give Thomas’s historical and ecclesial explanations at verse 10 and compare his two wedding figures with Jerome’s mature and beginning Christians. Preserve Jerome’s argument from the Hebrew and Septuagint and Thomas’s historical reading of the captives and their liberation. Carry the corrected attribution into the allegorical distillation and its supporting research records."
-repair_target = "research"
-
-[[findings]]
-stage = "research-review"
-id = "RES-007"
-severity = "blocking"
-location = "research/scope.md:37–50 and research/context.md:31–33, Graduale simplex, Praenotanda 19–21"
-problem = "The new chant account attributes permission for an antiphon alone to no. 19. The cited rubric calls for the Entrance, Offertory and Communion antiphon with one or more psalm verses. U.S. GIRM 48 and 87 likewise describe the Simple Gradual option with its psalm. No. 20 gives a separate minimum of five verses for a psalm between readings where more are supplied. The account also stops its Communion inventory at the two seasonal settings. No. 21 expressly permits Psalm 33 with Alleluia or Gustate and directs the reader to p. 462. That page lists Psalm 22 with Ego sum panis vivus, Mary’s canticle with Sanctum nomen Domini, and Ubi caritas. These are specifically identified options in the witness the research has adopted."
-required_result = "Correct the verse rule for each liturgical position and distinguish the short Alleluia with its own verses from an alleluiatic psalm. Record the common Communion options in nos. 21 and pp. 454–462 as permitted, with no local selection claimed. Follow the book’s cross-references for the biblical texts and add the missing uses, exact extents, bounded reception and source dispositions to the research matrix. Identify the composed chant according to its own source and character."
-repair_target = "research"
-
-[[findings]]
-stage = "research-review"
-id = "RES-008"
-severity = "blocking"
-location = "research/source-bindings.toml:45–51, research/source-dispositions.toml:73, research/scope.md:88"
-problem = "The binding declares §§48, 51, 61, 62, 74 and 87 inspected in the specific 17,448-byte USCCB chapter-II extract girm-ii-15edcf23. Its hash-matching bytes begin at web line 118, within §55, and end in §79. They contain §§61, 62 and 74. The reference in §74 to §48 does not supply §48, and this delivery contains neither §51 nor §87. The separate full Missal may support those provisions, but the bibliography and exact-source record credit the cropped extract with evidence it cannot contain."
-required_result = "Bind the numbered extract only to paragraphs actually present. For the other provisions, identify and inspect either the relevant pages in the already registered full U.S. Missal or an exact official delivery that contains their text. Reconcile the scope receipt, bindings and disposition pins to the actual witnesses and verify the source handoff."
-repair_target = "research"
+id = "RES-AUGUSTINE-LIGHT"
+severity = "advisory"
+location = "research/interpretations.md:9, The witness whom God sends, paragraph on Augustine’s mountain"
+problem = "The outline places the observer in the shade. In Tractate II.5 the mountain receives the first rays. In II.7 the observer has weak eyes and can see a sunlit object before being able to look at the sun. The observer’s impaired vision explains why John’s witness helps."
+required_result = "When developing the image, say that someone whose eyes cannot yet look at the sun can recognize sunrise by the light on the mountain. The Latin and English witnesses already in the research support this wording."
