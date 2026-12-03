@@ -19,8 +19,14 @@ homily for independent review and publication.
 
 Run `064ec68e4dfdf252` passed the scope gate. The context record identifies
 the five Lectionary units, the directions for Advent Preface II, and
-the seasonal alternatives. Research is in progress.
+the seasonal alternatives.
 [Context and inventory](src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/research/context.md)
+
+The initial research examined David’s promised house and the obedience of
+faith. It handed 78 source deliveries to registration, including 59 with
+validated existing bindings. The one-page chronology locates Nathan’s
+oracle in Jerusalem and Gabriel’s visit in Nazareth in the sixth month of
+Elizabeth’s pregnancy. [Research record](src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/research/scope.md)
 
 ## GPT U.S. Third Sunday of Advent, Year B, 13 December 2026
 
