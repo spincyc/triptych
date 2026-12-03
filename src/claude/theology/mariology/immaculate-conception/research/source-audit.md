@@ -164,7 +164,12 @@ registered passage; none claims `verified`.
   `source-bindings.toml`. Their title pages correct two catalogue dates the study repeats:
   PG 96 is the Garnier printing of 1891 (the references give Paris, 1857), and Mazzocchi
   vol. 3 is dated MDCCLV, 1755 (the study gives 1744). PG 97 and 100 are Paris, 1865. The
-  study's text is unchanged pending the author.
+  study's text is unchanged pending the author. Resolved 2026-12-03 by a post-publication
+  correction, after the four title pages were read again on images rendered from bytes whose
+  SHA-256 matched the registered artifacts: the References now give PG 96 as Paris: Garnier,
+  1891, PG 97 and 100 as Paris, 1865, and Mazzocchi vol. 3 as Naples, 1755, and the note on
+  the Naples calendar gives 1755. No footnote dates a PG volume. The record is in
+  `cold-review.md`, "Post-publication correction, 2026-12-03".
 - PL 159, *Liturgica Historica* and the 1851 Baltimore *Concilia* are registered under
   their constituents. Each also prints other works and needs a containment entry. Entered on
   2026-12-03, each read on its own Elenchus, contents or index. The Baltimore scan also binds
@@ -174,7 +179,18 @@ registered passage; none claims `verified`.
   Canonem edidit Andreas ille Hierosolymita*. The study's "accepts the attribution only
   conditionally" appears to take *siquidem* as "if indeed" rather than "since"; notes 18 and
   19, read through their end on PDF p. 645, show no other conditional wording. Left for the
-  author.
+  author. Resolved 2026-12-03 by a post-publication correction. Notes 18 and 19 were read
+  again whole on images of PDF pp. 644-645 (cols. 1305-1308) rendered from bytes whose
+  SHA-256 matched. Note 18 calls the canons, triodia and troparia gathered from Greek church
+  books Andrew's (*quos ejus ... eruimus*). Note 19 gives the canon as the reason the feast is
+  far older among the Greeks than among the Latins: *siquidem* is "since". Note 19 has one
+  conditional, *si quidem legitima auctoritate et sufficienti cautione factum fuisset
+  arbitratus*, but it concerns Bernard's objection to the feast at Lyons, not the canon's
+  author, so the sentence above about no other conditional wording is corrected to that
+  extent. The uncertain date the note admits (*Non licuit hactenus scire epocham illius
+  Georgii*) is George of Nicomedia's, not Andrew's. The study's note now says that Combefis
+  takes the canon as Andrew's and cites it to show that the feast is far older among the
+  Greeks than among the Latins.
 - Holweck's "First Council of Baltimore (1846)" is the Sixth Provincial Council. The study
   follows the 1851 printing; the council number is read from its OCR heading.
 - Holweck's statement that Sixtus IV in 1476 "adopted the feast for the entire Latin

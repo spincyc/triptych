@@ -447,3 +447,27 @@ Departures from the source: one (CR4-002). Internal inconsistencies: none. Not r
 
 - CR4-001 repaired: the "two steps" sentence that repeated the paragraph above is cut. The remaining sentence on Scripture, the bishops and the Apostolic See now closes that paragraph (sections/40-from-sixtus-to-pius.tex:194-198).
 - CR4-002 repaired: DS 1400 was checked and says *instituta propterea ... Missas et alia divina officia*. The clause now says only that Sixtus IV indulgenced those who would say or attend the Masses and other divine Offices instituted for the Conception. The unsupported "approved a proper Office" is removed, and the note to DS 1400 and Murphy p. 64 now matches (sections/50-liturgy.tex:3-7).
+
+## Post-publication correction, 2026-12-03
+
+Base commit c15926e937, whose sections are as published. Registering
+Patrologia Graeca 96, 97 and 100 and the third volume of Mazzocchi as source
+records exposed three defects in the reader-facing text. Each was read again by
+the correcting author on page images rendered from bytes fetched whole that day
+from each artifact's `source_url`; every SHA-256 matched the registered value
+(PG 96 e4e31322, PG 97 48a5173a, PG 100 14f56cde, Mazzocchi 363d97ac). Paths
+are relative to the leaf, and line numbers are those after the correction.
+
+| ID | File:line | Before | After | Witness and locus |
+| --- | --- | --- | --- | --- |
+| PC-001 | sections/20-origins.tex:28-30 | "the seventeenth-century editor Combefis, in a note printed there, accepts the attribution only conditionally." | "the seventeenth-century editor Combefis, in a note printed there, takes the canon as Andrew's and cites it to show that the feast is far older among the Greeks than among the Latins." | PG 97, cols. 1305-1308 (PDF pp. 644-645), Combefis's notes 18 and 19, read whole. Note 18 calls the canons, triodia and troparia gathered from Greek church books Andrew's (*quos ejus ... eruimus*). Note 19: *Est hoc festum longe Graecis antiquius quam Latinis, siquidem eo jam olim celebri, praesentem Canonem edidit Andreas ille Hierosolymita Cretensis archiepiscopus longe Anselmo antiquior*, "This feast is far older among the Greeks than among the Latins, since, when it was already long kept, Andrew of Jerusalem, archbishop of Crete, who lived long before Anselm, composed the present canon." *Siquidem* is "since". The note's one conditional (*si quidem legitima auctoritate ... fuisset arbitratus*) concerns Bernard's objection to the feast at Lyons, and its uncertain date is George of Nicomedia's; nothing in either note qualifies Andrew's authorship. |
+| PC-002 | sections/99-references.tex:104-108 | "\work{Patrologia Graeca} 96 (Paris, 1857), cols.~1499--1500 (...); 97, cols.~1305--1306 (...); 100, cols.~1335--1354 (...)" | "\work{Patrologia Graeca} 96 (Paris: Garnier, 1891), cols.~1499--1500 (...); 97 (Paris, 1865), cols.~1305--1306 (...); 100 (Paris, 1865), cols.~1335--1354 (...)" | Title pages: PG 96, PDF p. 5, *Parisiis apud Garnier fratres, editores et J.-P. Migne successores ... 1891*; PG 97 and PG 100, PDF pp. 8 and 10 each, *Excudebatur et venit apud J.-P. Migne editorem ... 1865*. The last digit of 1865 is coarse in both binarized scans; read at 400 dpi on all four pages, its flat top differs from the round 6 beside it, and it is read as 5, as the edition records read it. 1857 is the Internet Archive catalogue's date for the PG 96 scan. The PL 159 entry's form, "Paris: Garnier, 1903", is followed. No footnote dates a PG volume. |
+| PC-003 | sections/20-origins.tex:59; sections/99-references.tex:113 | "vol.~3 (Naples, 1744), p.~990" | "vol.~3 (Naples, 1755), p.~990" | Title page, PDF p. 5: *Commentarii in marmoreum Neapol. kalendarium volumen tertium ... Neapoli an. MDCCLV*. Printed p. 990 (PDF p. 366), running head *Additamenta*, with the entry *CCEPTIO S. ANNE MARIE VIR.*, is in this volume. 1744 is the Internet Archive catalogue's date for it. |
+
+Not changed:
+
+- The body sentence the PC-001 note supports, that the canon is "attributed to Andrew of Crete" and dated by Holweck, stands; the printed heading names Andrew, and the note now reports that its editor takes it as his.
+- The Mazzocchi entry keeps the general title of the commentary; the third volume's own title page reads *Commentarii in marmoreum Neapol. kalendarium*, and the earlier volumes were not examined.
+- Rhalles-Potles (Athens, 1852), PL 45 (Paris, 1845) and PL 159 (Paris: Garnier, 1903) were not re-dated; their dates were not in question.
+- The appendix's account of the Eastern sources (sections/90-scope-status-qualifications.tex:50-56) names no printing date and Combefis not at all, and was not changed. No translation was added, so the translation record stands.
+- The research records keep what was written before: `source-audit.md` and three contexts in `source-bindings.toml` (PG 96, PG 97, Mazzocchi) carry dated resolution sentences after the original text.
