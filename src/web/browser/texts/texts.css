@@ -45,9 +45,10 @@
 
 .work-section {
   color: var(--section-ink);
-  font-variant: small-caps;
+  font-size: 0.72rem;
+  text-transform: uppercase;
   letter-spacing: 0.06em;
-  font-weight: 700;
+  font-weight: 600;
 }
 
 .work-leaf {
@@ -82,14 +83,14 @@
 
 .edition-mark {
   flex: 0 0 auto;
-  padding: 0.05rem 0.4rem;
-  border-radius: var(--radius, 0.2rem);
+  padding: 0.08rem 0.42rem;
+  border-radius: var(--radius, 0.25rem);
   background: var(--section-pale);
   color: var(--section-ink);
-  font-size: 0.72rem;
-  font-variant: small-caps;
+  font-size: 0.7rem;
+  text-transform: uppercase;
   letter-spacing: 0.06em;
-  font-weight: 700;
+  font-weight: 600;
 }
 
 .edition-title {
@@ -246,8 +247,9 @@
 
 .record-heading {
   margin: 1rem 0 0.35rem;
-  font-size: 0.78rem;
-  font-variant: small-caps;
+  font-size: 0.74rem;
+  font-weight: 600;
+  text-transform: uppercase;
   letter-spacing: 0.08em;
   color: var(--section-ink);
 }
@@ -263,9 +265,11 @@
   display: inline-block;
   min-width: 9.5rem;
   padding-right: 0.6rem;
-  font-variant: small-caps;
+  font-size: 0.74rem;
+  font-weight: 600;
+  text-transform: uppercase;
   letter-spacing: 0.05em;
-  opacity: 0.75;
+  opacity: 0.78;
 }
 
 .record-aside {

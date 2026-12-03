@@ -2384,6 +2384,10 @@ class WorkflowEngine:
                     "id": "STALE-" + stage["id"].upper(), "severity": "blocking",
                     "location": stage["id"],
                     "problem": "Review inputs changed after this cold review packet was dispatched.",
+                    "out_of_scope_reason": (
+                        "The packet covered the earlier inputs. The engine detected this mismatch "
+                        "when it checked the submitted verdict against the current inputs."
+                    ),
                     "required_result": "Stabilize the owning deliverable and obtain a new independent review.",
                     "repair_target": stage["review_input_repair_target"],
                 })

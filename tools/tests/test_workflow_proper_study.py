@@ -434,6 +434,7 @@ class ReviewSealExecutionTests(unittest.TestCase):
 
     def test_changed_during_dispatch_rejects_pass_and_replay_stays_stable(self):
         self.drive_to("study-review")
+        dispatched = self.engine.load_state(self.run_id)
         before = self.engine.replay(self.run_id)
         (self.root / "study.txt").write_text("changed while reviewer works")
         self.assertEqual(before, self.engine.replay(self.run_id))
@@ -443,6 +444,13 @@ class ReviewSealExecutionTests(unittest.TestCase):
         body = json.loads((self.root / state["result_hashes"][-1]["path"]).read_text())
         self.assertEqual(body["disposition"], "CHANGES_REQUIRED")
         self.assertEqual(body["review_inputs"], {"input": "original"})
+        # On re-review the seal may drift outside the revised content.
+        # The engine's own finding must survive the same scope check as an authored one.
+        stage = self.stages["study-review"]
+        self.engine._check_review_scope(dispatched, stage, body, ["study.txt"])
+        del body["findings"][-1]["out_of_scope_reason"]
+        with self.assertRaisesRegex(WorkflowError, "without saying why now"):
+            self.engine._check_review_scope(dispatched, stage, body, ["study.txt"])
 
     def test_worker_cannot_choose_its_own_seal(self):
         self.drive_to("research-review")

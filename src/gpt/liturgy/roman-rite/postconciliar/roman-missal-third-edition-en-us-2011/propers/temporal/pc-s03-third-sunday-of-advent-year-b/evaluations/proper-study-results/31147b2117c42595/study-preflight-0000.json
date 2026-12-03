@@ -1,0 +1,14 @@
+{
+  "disposition": "FAIL",
+  "findings": [
+    {
+      "check": "restricted-not-reproduced",
+      "id": "GATE-RESTRICTED-NOT-REPRODUCED",
+      "problem": "command exited 1: check-content-preflight error: restricted-not-reproduced (research edition): artifact.jerome.commentarii-in-isaiam.2026-12-02-historical-christian-faith-english.whole-site-page-570642f7 is bound as translation-control, so the guide's published English is its words, but its artifact is registered restricted: those bytes may not be reproduced here at all",
+      "required_result": "This edition must pass the owning restricted-not-reproduced check.",
+      "severity": "blocking"
+    }
+  ],
+  "iteration": 0,
+  "stage": "study-preflight"
+}

@@ -5,7 +5,34 @@ This is Triptych's provider-neutral operational memory. Read it together with
 handoff, and before reporting completion. “Published,” “built,” “committed,”
 “pushed,” “review copy,” and “complete” are different states.
 
-Last reconciled: 2026-12-02.
+Last reconciled: 2026-12-03.
+
+## GPT U.S. Third Sunday of Advent, Year B, 13 December 2026
+
+<!-- promised-deliverable: gpt-pc-s03-b-2026-12-13 -->
+
+The U.S. calendar appoints Lectionary no. 8 for the Third Sunday of Advent,
+Year B, on 13 December 2026. The study follows John the Baptist’s witness
+at the Jordan and Isaiah’s image of being clothed in salvation through
+the prayers, readings and chants of the Mass. Its research registered
+111 source deliveries and admitted 64 distinct commentary passages.
+[Research scope](src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b/research/scope.md)
+
+Run `31147b2117c42595` reached **ACCEPTED** after independent reviews of the
+research, full study, concise guide, homily and full web reader. The archive
+reproduced byte for byte with 60 packets, 60 results and
+2 recorded interventions. [Production record](workflows/reviews/gpt-pc-s03-b-advent-2026-12-13/CYCLES.md)
+and [archive verification](workflows/reviews/gpt-pc-s03-b-advent-2026-12-13/ARCHIVE-VERIFICATION.json)
+
+Native print compilation verified the 25-page full study, 11-page concise
+guide and three-page homily. The homily has 1,070 spoken words, an estimated
+10 minutes 42 seconds at 100 words per minute.
+[Print receipts](workflows/reviews/gpt-pc-s03-b-advent-2026-12-13/NATIVE-PRINT/summary.json)
+
+GitHub Pages deployed revision `7348380255`. All three links in the live
+Novus Ordo catalog opened the expected readers. Their HTML matched the
+verified local build byte for byte. [Pages deployment](https://github.com/spincyc/triptych/actions/runs/47051566973) and
+[Novus Ordo catalog](https://mystago.gy/library/novus-ordo-liturgy.html)
 
 ## Septuagint source and commentary indexes, 1 December 2026
 

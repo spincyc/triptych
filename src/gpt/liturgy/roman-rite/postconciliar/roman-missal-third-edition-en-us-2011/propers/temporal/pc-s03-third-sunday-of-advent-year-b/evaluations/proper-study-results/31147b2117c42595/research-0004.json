@@ -1,0 +1,15 @@
+{
+  "artifact_path": "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b/research/scope.md",
+  "disposition": "PASS",
+  "finding_dispositions": [
+    {
+      "id": "RES-SPRINKLING-CHANTS",
+      "note": "The rite follows the greeting in place of the Penitential Act. The research matrix bounds Psalm 51 (50):9, Ezekiel 36:25\u201326 and cf. 1 Peter 1:3\u20135 and records the open chant alternative. Local use remains unknown. The five Lectionary units and twelve proper elements stand.",
+      "outcome": "repaired"
+    }
+  ],
+  "iteration": 4,
+  "notes": "Updated research/context.md, scope.md, interpretations.md, source-bindings.toml and source-dispositions.toml. The 105 registered bindings and 127 dispositions pass the source-mode research preflight. The chronology record and annotations are current. .scratch/pc-advent3/research-4/handoff.json identifies 12 existing deliveries inspected for this repair and one new exact delivery for registration. Register Jerome, Commentary on Ezekiel XI on 36:16ff., especially 36:25\u201326, under its existing work; the revised text and HTTP receipts are .scratch/pc-advent3/research-4/jerome-fixed.wiki, jerome-fixed.headers and jerome-revision.json. Pinned Latin Wikisource revision 227380, Corpus Corporum after Migne 1845, 122181 bytes, SHA-256 9a3e3e300c22208155c73d4527970edb97f76c73fbe6216d8066ae5697620cb6. Supplied historical Latin and contributor licensing separately. Reconcile this new witness and its passage eligibility during source-registration. Exact historical scan page images for Bede are .scratch/pc-advent3/research-4/bede-17.jpg and bede-18.jpg from the complete registered scan in the handoff. The Bede PDF is supplied by artifact delivery and its hash-checked bytes are in the existing artifact cache. Scratch Appendix II extract and GIRM footnote are appendix.txt and girm.txt in the same research-4 directory. discover-all.json repeats the prior queries and adds all three sprinkling texts, 30 uncapped queries in total. discover.json isolates the three additions; formulary.json records 40 loci compared with no listed or structural match. Earlier receipt inventory remains at .scratch/pc-advent3/research-3/handoff.json. The ritual source is the third-party complete U.S. Missal; direct publisher collation and local choice remain unverified.",
+  "stage": "research",
+  "summary": "Verified the three outside-Easter sprinkling chants in Appendix II and compared the actual sung clauses with their biblical contexts and patristic and later reception. Corrected the separate page references for Cyril on Luke 4:16 and 4:18."
+}

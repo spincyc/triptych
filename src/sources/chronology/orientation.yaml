@@ -5,6 +5,9 @@ numbering: vulgate
 # Presentation names for these existing temporal subjects. The source title,
 # all original claim labels and source citations remain in the audit record.
 subject_labels:
+  israel.prophets.isaias-traditional-era: Isaiah’s ministry
+  critical.philippians-imprisonment: Philippians, disputed prison site
+  critical.gospel-of-john.final-editing: John
   composition.gospel-of-matthew: Putative Semitic Matthew
   composition.gospel-of-mark: Mark
   composition.gospel-of-john: John
@@ -32,10 +35,40 @@ subject_labels:
   critical.second-epistle-of-peter: Second Peter (later author)
   israel.exile.second-isaias-oracles: The prophet of the exile
 contexts:
+  - scope: {book: Is, chapter: 61, first: 10, last: 10}
+    whole_passage: true
+    label: In the response the speaker rejoices in God
+    sources: [bible:douay-rheims:Is.61.10]
+    basis: The refrain takes the speaker's first-person joy in God from the opening of verse 10, before the account of being clothed.
+  - scope: {book: Is, chapter: 61, first: 1, last: 11}
+    label: Good news of Zion’s release
+    sources: [bible:douay-rheims:Is.61.1, bible:douay-rheims:Is.61.2, bible:douay-rheims:Is.61.3, bible:douay-rheims:Is.61.10, bible:douay-rheims:Is.61.11]
+    basis: The mission to the afflicted, mourning in Zion, clothing and new growth frame the appointed lines.
+  - scope: {book: Luke, chapter: 1, first: 46, last: 55}
+    label: Mary praises God during her visit to Elizabeth in the hill country of Judah
+    sources: [bible:douay-rheims:Luke.1.39, bible:douay-rheims:Luke.1.40, bible:douay-rheims:Luke.1.41, bible:douay-rheims:Luke.1.46, bible:douay-rheims:Luke.1.48, bible:douay-rheims:Luke.1.53, bible:douay-rheims:Luke.1.54, bible:douay-rheims:Luke.1.55, bible:douay-rheims:Luke.1.56]
+    basis: Luke names the region, the host and the speaker, and gives the length of the visit without naming the town.
+  - scope: {book: Luke, chapter: 4, first: 16, last: 21}
+    label: In the Nazareth synagogue Jesus reads Isaiah and announces fulfillment
+    sources: [bible:douay-rheims:Luke.4.16, bible:douay-rheims:Luke.4.17, bible:douay-rheims:Luke.4.18, bible:douay-rheims:Luke.4.20, bible:douay-rheims:Luke.4.21]
+    basis: Luke names the synagogue and identifies Isaiah. The book is returned to the attendant before Jesus speaks of fulfillment.
+  - scope: {book: John, chapter: 1, first: 6, last: 8}
+    label: John is sent to bear witness to the light
+    sources: [bible:douay-rheims:John.1.6, bible:douay-rheims:John.1.7, bible:douay-rheims:John.1.8]
+    basis: The prologue gives his office, without specifying where or when he first discharged it.
+  - scope: {book: 1Thess, chapter: 5, first: 16, last: 24}
+    label: Paul calls for discernment and holiness
+    sources: [bible:douay-rheims:1Thess.5.16, bible:douay-rheims:1Thess.5.19, bible:douay-rheims:1Thess.5.20, bible:douay-rheims:1Thess.5.21, bible:douay-rheims:1Thess.5.23, bible:douay-rheims:1Thess.5.24]
+    basis: The exhortation to rejoice and discern ends in prayer for the whole person and confidence in the one who calls.
   - scope: {book: John, chapter: 1, first: 19, last: 28}
     label: At Bethany beyond the Jordan, John answers the envoys from Jerusalem
     sources: [bible:douay-rheims:John.1.19, bible:douay-rheims:John.1.23, bible:douay-rheims:John.1.26, bible:douay-rheims:John.1.28]
     basis: The evangelist distinguishes the place where John baptizes from the city that sent the priests and Levites. The meeting beginning the next day belongs to another scene.
+  - scope: {book: Phil, chapter: 4, first: 4, last: 5}
+    whole_passage: true
+    label: Paul calls the Philippians to rejoice because the Lord is near
+    sources: [bible:douay-rheims:Phil.1.1, bible:douay-rheims:Phil.4.4, bible:douay-rheims:Phil.4.5]
+    basis: The Entrance joins the repeated invitation to joy in verse 4 to the Lord's nearness in verse 5. The instruction to bring requests to God follows in verse 6.
   - scope: {book: Phil, chapter: 4, first: 4, last: 7}
     label: Paul bids the Philippians rejoice and bring their requests to God
     sources: [bible:douay-rheims:Phil.1.1, bible:douay-rheims:Phil.4.2, bible:douay-rheims:Phil.4.4, bible:douay-rheims:Phil.4.5, bible:douay-rheims:Phil.4.6, bible:douay-rheims:Phil.4.7]
@@ -296,6 +329,11 @@ contexts:
 
 # Places qualify the named date relation; they never supply a date.
 settings:
+  life-of-christ.visitation:
+    relation: narrated-event
+    label: hill country of Judah
+    sources: [bible:douay-rheims:Luke.1.39, bible:douay-rheims:Luke.1.40]
+    basis: Luke identifies the region and Zechariah’s house without naming the town.
   life-of-christ.closing-charge-to-watch:
     relation: narrated-event
     label: on Mount Olivet opposite the Temple

@@ -38,7 +38,7 @@
     <p class="reader-context">Day · Read</p>
     <h1 id="celebration-title" class="celebration-title">Loading the Mass…</h1>
     <p id="celebration-date" class="entry-title"></p>
-    <details class="reader-coverage" open>
+    <details class="reader-coverage">
       <summary>Edition, texts and sources</summary>
       <label class="reader-inline-sources"><input type="checkbox"> Show source notes beside the prayers</label>
     <p id="celebration-meta" class="entry-meta"></p>
@@ -90,11 +90,12 @@
         <button type="button" id="next-date">Next</button>
       </div>
       <form id="date-form" class="surface-fields">
-        <div class="surface-field">
+        <div class="surface-field is-wide">
           <label for="reader-date">Date</label>
           <input id="reader-date" name="date" type="date" required>
         </div>
-        <div class="surface-field">
+        <p class="surface-group-label is-wide">Edition &amp; texts</p>
+        <div class="surface-field is-wide">
           <label for="reader-missal">Missal</label>
           <select id="reader-missal" name="missal"></select>
         </div>
@@ -113,6 +114,10 @@
         <div class="surface-field">
           <label for="reader-orations">Orations</label>
           <select id="reader-orations" name="orations"></select>
+        </div>
+        <div class="surface-field is-wide" id="reader-witness-field" hidden>
+          <label for="reader-witness">Translation witness</label>
+          <select id="reader-witness" name="translation-witness"></select>
         </div>
         <div class="surface-field" id="reader-ordinary-lang-field" hidden>
           <label for="reader-ordinary-lang">Ordinary language</label>

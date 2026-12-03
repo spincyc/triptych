@@ -1416,8 +1416,10 @@ exists its declaration governs; study preflight requires the schema-2 opt-in.
 `research/chronology-table.tex` as well as the sealed annotations. Import that
 complete file once in each research and concise chronology component; declare
 both generated files among the component's references. On a document type the
-generated page below is that component and makes both imports itself. Its `chronologysharedtable`
-has **Passage**, **Context**, and **Date** columns. All cells, rows and their order
+generated page below is that component and makes both imports itself. The table
+has **Passage**, **Context**, and **Date** columns. When a comparison applies
+to just one book of a mixed appointment, the shared print layout widens the
+Context column for its additional profile labels at the same type size. All cells, rows and their order
 are generated. Identical appointments and evidence selections produce identical
 tables across providers; differing appointments or profiles are not harmonized.
 Preflight refuses altered, reordered, omitted, additional or provider-authored
@@ -1497,7 +1499,12 @@ each Psalm's own numbering and its counterpart explicitly (`Vg.` / `Heb.`),
 with a legend. The corpus's `orientation.yaml` owns short subject labels,
 sourced descriptions of particular passages, and geographic settings keyed
 to one temporal subject and relation. A description must cover every verse
-in the row. It appears with the undated occasion or narrated event. Where
+in the row. A narrower `whole_passage: true` description can sit within an
+ordinary description. It applies when its scope covers all the verses the
+element takes from that book, or from that single psalm in the Psalter.
+Thus Isaiah's refrain of rejoicing can carry its own caption, while the
+longer reading from Isaiah retains the description of its full appointment.
+A description appears with the undated occasion or narrated event. Where
 the group has only a textual date, its opening row can carry the description.
 For example, Romans 15 identifies the people in Rome whom Paul asks to
 welcome one another. The date on that row belongs to the letter.
@@ -1541,8 +1548,10 @@ Equal answers may share a row across appointed elements, including Gospel
 long/short forms. Different answers within one element receive separate rows;
 the Daniel and Psalm portions of an Introit cannot inherit each other's date
 or the legacy element-wide “no single date” message. Full appointed references
-are preserved for a complete element; a split row prints its exact canonical
-whole-verse chronology query envelope. Partial-verse appointment limits remain
+are preserved for a complete element. In an appointment with a book-scoped comparison, a split row that contains all the
+appointed verses from one book retains their printed citation when it names
+a partial verse. Other split rows give the canonical whole-verse chronology
+query envelope. Partial-verse appointment limits remain
 in the appointment record and must not be presented as a claim that the whole
 verse is appointed.
 
@@ -1633,9 +1642,14 @@ orientation table; existing dossiers retain their original interface.
   `record_type = "proper-chronology-profile-comparisons"`, the exact `document`,
   and one or more `[[comparisons]]` rows. Each row has a distinct canonical
   `key`, one appointed scriptural `element`, one evidence `profile`, and the
-  exact `relation` and `subject` to select. Cascade profiles, the default
+  exact `relation` and `subject` to select. An optional `book` limits the
+  comparison to every appointed locus from one canonical book in the element.
+  For example, the Advent III Year B response joins Luke's canticle to an
+  Isaiah refrain. A comparison scoped to `book = "Luke"` appears with Luke's
+  verses in the generated passage table and evidence notes. A date for those
+  verses cannot supply a date for the entire response. Cascade profiles, the default
   profile, missing subjects, non-scriptural elements, duplicate selections,
-  and claims that do not apply at every locus of the element refuse. This file
+  and claims that do not apply at every selected locus refuse. This file
   never changes the default `profile` or `publication_claims`.
 - The input has `schema = 1`, `record_type = "proper-chronology-inputs"`,
   `document`, `calendar = "postconciliar"`, exact `formula`, repository-relative

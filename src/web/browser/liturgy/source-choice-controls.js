@@ -630,9 +630,38 @@
     const ordinaryLangSelect = root.document.getElementById('reader-ordinary-lang');
     const ordinaryOptionField = root.document.getElementById('reader-ordinary-option-field');
     const ordinaryOptionSelect = root.document.getElementById('reader-ordinary-option');
+    const witnessField = root.document.getElementById('reader-witness-field');
+    const witnessSelect = root.document.getElementById('reader-witness');
     const dateSurface = root.document.getElementById('date-surface');
     const dateStatus = dateSurface.querySelector('.surface-note');
     const dateStepButtons = Array.from(dateSurface.querySelectorAll('.date-steps button'));
+
+    if (witnessField && witnessSelect) {
+      function syncWitnessFieldVisibility() {
+        const state = runtime.normalized && runtime.normalized.state;
+        const resolved = runtime.result && runtime.result.resolved;
+        const currentFormulary = state && state.selectedReadableFormulary
+          ? state.selectedReadableFormulary.id
+          : (resolved && resolved.formulary) || '';
+        const currentForm = (resolved && resolved.form) || '';
+        const matches = Boolean(state) &&
+          dateInput.value === state.civilDate &&
+          missalSelect.value === state.edition.id &&
+          orationsSelect.value !== T.SOURCE_LANGUAGE &&
+          orationsSelect.value === state.languages.orations &&
+          (formularyField.hidden || formularySelect.value === currentFormulary) &&
+          (!massFormField || massFormField.hidden || massFormSelect.value === currentForm);
+        if (!matches) {
+          witnessField.hidden = true;
+          witnessSelect.value = '';
+        } else if (witnessSelect.options.length > 1) {
+          witnessField.hidden = false;
+        }
+      }
+      [dateInput, missalSelect, orationsSelect, formularySelect, massFormSelect].forEach(function (control) {
+        if (control) control.addEventListener('change', syncWitnessFieldVisibility);
+      });
+    }
 
     // Keep Date, missal, Apply, and Today live after an invalid day.
     function setDateSurfaceEnabled(enabled) {
@@ -641,6 +670,7 @@
         control.disabled = !enabled;
       });
       if (massFormSelect) massFormSelect.disabled = !enabled;
+      if (witnessSelect) witnessSelect.disabled = !enabled;
       // These escape controls also stay live before manifests finish loading.
       dateInput.disabled = false;
       missalSelect.disabled = false;
@@ -668,6 +698,10 @@
       if (massFormField) {
         massFormField.hidden = true;
         massFormSelect.replaceChildren();
+      }
+      if (witnessField && witnessSelect) {
+        witnessField.hidden = true;
+        witnessSelect.replaceChildren();
       }
       ordinaryLangField.hidden = true;
       ordinaryOptionField.hidden = true;
@@ -728,6 +762,42 @@
         } else {
           massFormField.hidden = true;
           massFormSelect.replaceChildren();
+        }
+      }
+      if (witnessField && witnessSelect) {
+        witnessSelect.replaceChildren();
+        witnessField.hidden = true;
+        let choices = [];
+        if (runtime.mode !== 'compare' && runtime.result && runtime.result.resolved &&
+            state.languages.orations !== T.SOURCE_LANGUAGE &&
+            typeof input.resolvableWitnessState === 'function') {
+          let probe = runtime.result;
+          if (state.languages.translationWitness && runtime.derived && input.Adapters) {
+            const langs = Object.assign({}, state.languages);
+            delete langs.translationWitness;
+            const branch = runtime.branch || (runtime.derived.options || [])[0];
+            if (branch) {
+              const req = input.Adapters.dayBranchRequest(Object.assign({}, state, { languages: langs }),
+                branch, runtime.derived.options || [branch]);
+              probe = input.Adapters.adaptDayReading({ request: req, derived: runtime.derived,
+                rubrics: runtime.rubrics, structure: runtime.structure, ordinary: null });
+            }
+          }
+          choices = input.resolvableWitnessState(probe, runtime.structure, state).choices || [];
+        }
+        if (choices.length > 1) {
+          witnessSelect.appendChild(new Option('Choose a translation witness…', ''));
+          choices.forEach(function (row) {
+            const option = new Option(row.label, row.id);
+            option.title = row.id;
+            witnessSelect.appendChild(option);
+          });
+          const active = state.languages && state.languages.translationWitness;
+          const matched = active && choices.find(function (row) {
+            return row.id === active || (row.aliases || []).indexOf(active) >= 0;
+          });
+          witnessSelect.value = matched ? matched.id : '';
+          witnessField.hidden = false;
         }
       }
       if (state.options.ordinary && runtime.ordinary) {
@@ -1255,12 +1325,84 @@
     };
   }
 
+  function parseWitnessOptionLabel(label) {
+    const text = String(label || '');
+    const dash = text.lastIndexOf(' — ');
+    const title = dash >= 0 ? text.slice(0, dash).trim() : text;
+    const rest = dash >= 0 ? text.slice(dash + 3).trim() : '';
+    const match = /^(\d+\s+of\s+\d+\s+uses)(?:;\s*(.*))?$/i.exec(rest);
+    if (match) return { title: title, count: match[1], detail: (match[2] || '').trim() };
+    return { title: title, count: '', detail: rest };
+  }
+
+  function renderTranslationWitnessChoice(input) {
+    const { T, event, state, prefix, result, locationEvent, placement, navigate } = input;
+    const doc = root.document;
+    if (state.languages.translationWitness || state.languages.orations === T.SOURCE_LANGUAGE) return null;
+    if (!placement || placement.event !== event) return null;
+    const witnessState = placement.witnesses;
+    if (!witnessState.choices.length) {
+      const explanation = T.el('p', 'composed-note translation-witness-limitation',
+        'No public translation witness is available for this selection.');
+      explanation.dataset.translationWitnessLimitation = event.id;
+      return explanation;
+    }
+    const fieldset = T.el('fieldset', 'ordinary-choice translation-witness-choice');
+    fieldset.dataset.translationWitnessChoice = 'mass/' + result.request.edition.id + '/' +
+      result.resolved.formulary;
+    fieldset.appendChild(T.el('legend', null,
+      'Choose a translation witness for this Mass'));
+    fieldset.appendChild(T.el('p', 'ordinary-choice-note',
+      'Applies to every Proper in this Mass. Each witness supplies its available texts; missing portions remain marked.'));
+    const options = T.el('div', 'ordinary-choice-options witness-choice-list');
+    witnessState.choices.forEach(function (option) {
+      const parts = parseWitnessOptionLabel(option.label);
+      const label = T.el('label', 'ordinary-choice-option witness-option');
+      const radio = doc.createElement('input');
+      radio.type = 'radio';
+      radio.name = 'reader-' + (prefix || '').replace(/[^a-z0-9]+/gi, '-') +
+        event.id.replace(/[^a-z0-9]+/gi, '-') + '-translation-witness';
+      radio.value = option.id;
+      radio.dataset.translationWitness = option.id;
+      radio.addEventListener('change', function () {
+        if (!radio.checked) return;
+        const target = locationEvent || event;
+        const location = { kind: 'event', id: (prefix || '') + event.id };
+        if (target !== event) location.id = (prefix || '') + target.id;
+        navigate({ 'translation-witness': option.id }, [], {
+          location: location,
+          focus: { kind: 'translation-witness-result', event: location.id }
+        });
+      });
+      const body = T.el('span', 'witness-option-body');
+      body.appendChild(T.el('span', 'witness-option-title', parts.title));
+      if (parts.count || parts.detail) {
+        const meta = T.el('span', 'witness-option-meta');
+        if (parts.count) {
+          body.appendChild(doc.createTextNode(' '));
+          meta.appendChild(T.el('span', 'witness-option-count', parts.count));
+        }
+        if (parts.detail) {
+          if (parts.count) meta.appendChild(doc.createTextNode(' '));
+          else body.appendChild(doc.createTextNode(' '));
+          meta.appendChild(T.el('span', 'witness-option-detail', parts.detail));
+        }
+        body.appendChild(meta);
+      }
+      label.append(radio, body);
+      options.appendChild(label);
+    });
+    fieldset.appendChild(options);
+    return fieldset;
+  }
+
   return Object.freeze({ adaptProperChoiceRequest: adaptProperChoiceRequest, renderProperChoice: renderProperChoice,
     attachSourcePathChoices: attachSourcePathChoices, attachMemorialPrayers: attachMemorialPrayers,
     januaryPrayerChooser: januaryPrayerChooser, votiveChantChooser: votiveChantChooser,
     partialReadingDescription, withheldPositions, attachPartialReading, precedingServiceHash,
     formularyGapSection: formularyGapSection, formularyGapDocument: formularyGapDocument, dayReadingSelector: dayReadingSelector, dayFormLabel: dayFormLabel, dayFormTitle: dayFormTitle, readableLabel: readableLabel,
     properChoiceRemovals: properChoiceRemovals, createDayDateControls: createDayDateControls,
+    renderTranslationWitnessChoice: renderTranslationWitnessChoice,
     weekdayOrationControl: weekdayOrationControl, dedicationLocationControl: dedicationLocationControl,
     createDayIdentityBar: createDayIdentityBar, createPropersOrdinaryControls: createPropersOrdinaryControls,
     formularyOptionLabel: formularyOptionLabel, projectSemanticResult: projectSemanticResult });

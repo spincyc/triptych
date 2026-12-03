@@ -6,9 +6,10 @@
 }
 .reader-instrument .reader-share-print h3 {
   margin: 0 0 0.55rem;
-  color: var(--instrument-ink);
-  font: 650 0.7rem/1.3 var(--instrument-sans);
-  letter-spacing: 0.05em;
+  color: var(--instrument-faint);
+  font: 600 0.72rem/1.3 var(--instrument-sans);
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
 }
 .reader-instrument .reader-share-print-controls {
   display: grid;
@@ -16,18 +17,22 @@
   gap: 0.5rem;
 }
 .reader-instrument .reader-share-print-controls button {
-  min-height: 44px;
-  padding: 0.55rem 0.7rem;
+  min-height: 2.35rem;
+  padding: 0.45rem 0.7rem;
   border: 1px solid var(--instrument-control-line);
-  border-radius: 0.35rem;
+  border-radius: 0.25rem;
   background: var(--instrument-paper);
   color: var(--instrument-ink);
-  font: 650 0.82rem/1.2 var(--instrument-sans);
+  font: 600 0.82rem/1.2 var(--instrument-sans);
   cursor: pointer;
 }
 .reader-instrument .reader-share-print-controls button:hover {
   border-color: var(--instrument-accent);
   background: var(--instrument-accent-soft);
+  color: var(--instrument-accent);
+}
+@media (pointer: coarse) {
+  .reader-instrument .reader-share-print-controls button { min-height: 44px; }
 }
 .reader-instrument .reader-share-print-status {
   margin: 0.5rem 0 0;
@@ -170,32 +175,40 @@
 .reader-instrument .text-side .unit-claim {
   margin-top: 0.35rem;
 }
-/* Mode Display options section (1-click access inside Mode) */
+/* Mode Display options section (compact 1-click access inside Mode) */
 .reader-instrument .mode-display-options {
   border-top: 1px solid var(--instrument-line);
   display: grid;
-  gap: 0.15rem;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.2rem 1rem;
+  padding-block: 0.8rem 0.9rem;
+}
+.reader-instrument .mode-display-options h3,
+.reader-instrument .mode-quick-actions,
+.reader-instrument .mode-quick-status {
+  grid-column: 1 / -1;
 }
 .reader-instrument .mode-display-options h3 {
-  margin: 0 0 0.35rem;
+  margin: 0 0 0.3rem;
   color: var(--instrument-faint);
-  font: 650 0.66rem/1.3 var(--instrument-sans);
+  font: 600 0.7rem/1.3 var(--instrument-sans);
   letter-spacing: 0.08em;
   text-transform: uppercase;
 }
 .reader-instrument .mode-display-toggle {
   display: flex;
   align-items: center;
-  gap: 0.6rem;
-  min-height: 44px;
+  gap: 0.5rem;
+  min-height: 2.15rem;
   color: var(--instrument-ink);
-  font: 500 0.86rem/1.35 var(--instrument-sans);
+  font: 500 0.84rem/1.35 var(--instrument-sans);
   cursor: pointer;
 }
 .reader-instrument .mode-display-toggle input {
   flex: none;
-  width: 1.05rem;
-  height: 1.05rem;
+  width: 1rem;
+  height: 1rem;
+  margin: 0;
   accent-color: var(--instrument-accent);
 }
 .reader-instrument .mode-quick-actions {
@@ -203,12 +216,14 @@
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 0.5rem;
   margin-top: 0.55rem;
+  padding-top: 0.65rem;
+  border-top: 1px solid color-mix(in srgb, var(--instrument-line) 70%, transparent);
 }
 .reader-instrument .mode-quick-actions button {
-  min-height: 44px;
-  padding: 0.5rem 0.7rem;
+  min-height: 2.25rem;
+  padding: 0.4rem 0.7rem;
   border: 1px solid var(--instrument-control-line);
-  border-radius: 0.35rem;
+  border-radius: 0.25rem;
   background: var(--instrument-paper);
   color: var(--instrument-ink);
   font: 600 0.82rem/1.2 var(--instrument-sans);
@@ -222,24 +237,24 @@
 .reader-instrument .mode-quick-status {
   margin: 0.35rem 0 0;
   color: var(--instrument-soft);
-  font: 0.75rem/1.4 var(--instrument-sans);
+  font: 0.76rem/1.4 var(--instrument-sans);
 }
 .reader-instrument .mode-quick-status:empty { display: none; }
+@media (max-width: 30rem) {
+  .reader-instrument .mode-display-options { grid-template-columns: minmax(0, 1fr); }
+}
+@media (pointer: coarse) {
+  .reader-instrument .mode-display-toggle,
+  .reader-instrument .mode-quick-actions button { min-height: 44px; }
+}
 @media (min-width: 72rem) {
   .reader-instrument .reader-document:has(.text-pair) {
     width: auto;
     max-width: 68rem;
-    margin-inline: max(10.5rem, calc((100% - 68rem) / 2)) max(1.5rem, calc((100% - 68rem) / 2));
+    margin-inline: max(6.75rem, calc((100% - 68rem) / 2)) max(1.5rem, calc((100% - 68rem) / 2));
   }
-  .reader-instrument:has(.text-pair) .reader-actions,
-  .reader-instrument:has(.text-pair) .reader-locus {
+  .reader-instrument:has(.text-pair) .reader-actions {
     left: max(0.75rem, var(--reader-safe-left));
-  }
-  .reader-instrument:has(.text-pair) .reader-locus {
-    width: 8.75rem;
-    max-width: 8.75rem;
-    overflow-wrap: normal;
-    word-break: normal;
   }
   .reader-instrument .reader-document:has(.scripture-pair) .proper:not(:has(.text-pair)),
   .reader-instrument .reader-document:has(.scripture-pair) .proper > .composed,

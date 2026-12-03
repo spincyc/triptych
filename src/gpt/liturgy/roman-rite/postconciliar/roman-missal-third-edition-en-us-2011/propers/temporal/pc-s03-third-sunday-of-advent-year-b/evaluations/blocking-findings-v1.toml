@@ -1,0 +1,182 @@
+# Blocking findings standing against this publication, the
+# verdicts its evaluation lanes reached, and the observations
+# they recorded outside their own criteria. Written by tpt after
+# each evaluation of this leaf.
+#
+# One record, several stages. Every entry names the stage that
+# raised it, [[stages]] says what each stage last said, and an
+# evaluation replaces its own stage's entries and leaves every
+# other stage's alone -- so what the content evaluation found
+# still stands here after the synthesis evaluation has spoken. A
+# stage that looked and found nothing leaves an empty list
+# rather than no entry: "evaluated, nothing stands" and
+# "nobody has looked" are different facts, per stage.
+#
+# The keys directly below these comments describe the write that
+# last touched this file, and count every stage's entries
+# together. They are its summary line. What a given stage found
+# is in that stage's [[stages]] entry and in the entries naming
+# it -- reading the top-level stage as the record's one stage is
+# the mistake this schema exists to stop.
+#
+# It exists because a run's own results live under build/, which
+# is ignored, which `make clean` and `wt tidy` delete without
+# asking, and which nothing preserves between productions.
+#
+# Nothing reads this back into a run. Carrying findings from one
+# production into the next wants doing where the run's identity
+# can cover it -- a committed record, or this file's hash in the
+# run id and the acceptance audit -- and until then this is a
+# record for people.
+#
+# Escalations -- defects in artifacts no stage of the run may
+# write: guidance, the source library, the tools, the workflow --
+# are written here too, from the run's whole ledger, so that the
+# decision they ask of a maintainer outlives the run directory.
+#
+# Accepted findings are true defects a lane judged not worth a
+# repair round, with the reason it judged so. Advisories are
+# defects that did not merit blocking. Both are here because a
+# verdict that dies with the run is met again by the next cold
+# read as though nobody had ever weighed it, and weighed again --
+# which is how a document in good shape spends a whole iteration
+# budget. A later evaluation reads these before it raises.
+
+standing_findings_schema = 4
+record_type = "standing-blocking-findings"
+document = "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b"
+provider = "gpt"
+run_id = "31147b2117c42595"
+workflow = "proper-study"
+workflow_version = 20
+stage = "web-review"
+iteration = 0
+disposition = "PASS"
+standing = 0
+accepted_count = 0
+advisory_count = 8
+observation_count = 0
+
+[[stages]]
+stage = "homily-review"
+iteration = 1
+disposition = "PASS"
+run_id = "31147b2117c42595"
+workflow = "proper-study"
+workflow_version = 20
+standing = 0
+accepted_count = 0
+advisory_count = 1
+observation_count = 0
+
+[[stages]]
+stage = "research-review"
+iteration = 5
+disposition = "PASS"
+run_id = "31147b2117c42595"
+workflow = "proper-study"
+workflow_version = 20
+standing = 0
+accepted_count = 0
+advisory_count = 0
+observation_count = 0
+
+[[stages]]
+stage = "study-review"
+iteration = 2
+disposition = "PASS"
+run_id = "31147b2117c42595"
+workflow = "proper-study"
+workflow_version = 20
+standing = 0
+accepted_count = 0
+advisory_count = 3
+observation_count = 0
+
+[[stages]]
+stage = "synthesis-review"
+iteration = 2
+disposition = "PASS"
+run_id = "31147b2117c42595"
+workflow = "proper-study"
+workflow_version = 20
+standing = 0
+accepted_count = 0
+advisory_count = 2
+observation_count = 0
+
+[[stages]]
+stage = "web-review"
+iteration = 0
+disposition = "PASS"
+run_id = "31147b2117c42595"
+workflow = "proper-study"
+workflow_version = 20
+standing = 0
+accepted_count = 0
+advisory_count = 2
+observation_count = 0
+
+[[advisories]]
+stage = "homily-review"
+id = "HOM-SANDAL-001"
+severity = "advisory"
+location = "sections/homily-10-spoken.tex:3, last sentence"
+problem = "The words 'John says' attribute bending down as well as undoing the sandal strap to this Sunday's Gospel. John 1:27 mentions undoing the strap. Mark 1:7, heard the preceding Sunday, supplies the detail of stooping. The argument about the Baptist's humility stands either way."
+required_result = "Omit 'bend down and' from the account of what John says in this Gospel."
+
+[[advisories]]
+stage = "study-review"
+id = "STU-ISAIAH-SPEAKER"
+severity = "advisory"
+location = "sections/00-opening.tex:7, opening sentence"
+problem = "The opening puts Isaiah in the audience hearing an anointed messenger. Isaiah 61:1 gives the speaker’s commission in the first person and leaves his identity open. The study later explains that Aquinas allows Isaiah himself to speak."
+required_result = "Keep the question open in the introduction. For example, “In Isaiah, an anointed messenger announces release to captives.”"
+
+[[advisories]]
+stage = "study-review"
+id = "STU-LECTIONARY-SHARING"
+severity = "advisory"
+location = "sections/90-apparatus.tex:3, sentence on the five Lectionary units"
+problem = "Saying the five units are “particular to Year B” suggests that each is exclusive to this cycle. In fact, as sections/10-treatment.tex:29 correctly notes, the Ordo at no. 8 takes its Alleluia from no. 7. The U.S. entry for no. 9 also gives Isaiah 61:1 as cited in Luke 4:18."
+required_result = "Identify the group as the combination appointed in no. 8. For example, “Lectionary no. 8 gives the readings, canticle and Alleluia for Year B.”"
+
+[[advisories]]
+stage = "study-review"
+id = "STU-PSALM85-LAND"
+severity = "advisory"
+location = "sections/90-apparatus.tex:24, description of the sung Psalm 85 (Vulgate 84)"
+problem = "“The thirsty land” is presented alongside the meeting of justice and peace as something heard in this sung psalm. Verses 9–14 describe glory dwelling in the land, truth springing from it and the earth yielding fruit. They give no description of thirst."
+required_result = "Use an image from the sung strophes, such as truth springing from the earth in verse 12, or omit “the thirsty land” and keep the remaining two images."
+
+[[advisories]]
+stage = "synthesis-review"
+id = "SYN-MARIAN-GREETING"
+severity = "advisory"
+location = "sections/synthesis-05-commentary.tex:10"
+problem = "The description of the Offertory passes from Gabriel's greeting to the blessing among women and then to Elizabeth's blessing of the child. A reader opening the modern U.S. biblical text finds the blessing among women at Luke 1:42 on Elizabeth's lips. Ambrose's text also gives that blessing to Gabriel at 1:28. The paragraph leaves the reason for the difference implicit."
+required_result = "In this paragraph or its existing footnote, say that Ambrose reads the blessing among women in both greetings, while the NABRE gives it to Elizabeth at Luke 1:42. Keep the existing distinction between the chant's ending and Elizabeth's further words."
+
+[[advisories]]
+stage = "synthesis-review"
+id = "SYN-JEROME-BIBLIOGRAPHY"
+severity = "advisory"
+location = "sections/synthesis-90-apparatus.tex:25"
+problem = "The reference for Jerome's Commentary on Isaiah specifies book XVII alone. The themes section also cites book X on Isaiah 35:3–10 in its account of the Communion antiphon. Its footnote gives the correct locus, but a reader starting in References sees only the book containing Isaiah 61."
+required_result = "List books X and XVII in the Isaiah entry, retaining the chapter-specific footnotes in the text."
+
+[[advisories]]
+stage = "web-review"
+id = "WEB-CHRONOLOGY-LINK-LABEL"
+severity = "advisory"
+location = "Canonical Markdown line 146, “Paul writes to people he knows”, from sections/10-treatment.tex line 5."
+problem = "The link labelled “8” in “Appendix 8” works, but the destination heading and the web contents both call it “Scriptural Date and Location” and display no number."
+required_result = "Give the link the destination’s visible title so readers can recognize it on arrival and in the contents."
+
+[[advisories]]
+stage = "web-review"
+id = "WEB-FORMULA-IDENTIFIER-ATTRIBUTION"
+severity = "advisory"
+location = "Canonical Markdown line 431, “Appendix: Liturgical Resolution”, from sections/90-apparatus.tex line 3."
+problem = "“The Proper of Time identifies the Sunday as PC-S03, formula PC-S03-B” makes Triptych’s catalogue identifiers sound like locators printed in the liturgical book. The stable and edition registries assign the codes. The usable book locators are Missal p. 153 and Lectionary no. 8."
+required_result = "Credit the two identifiers to the catalogue. For example, “The catalogue lists the Third Sunday of Advent as PC-S03 and its Year B formulary as PC-S03-B.”"

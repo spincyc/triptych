@@ -228,6 +228,7 @@ def loci(arguments: argparse.Namespace) -> dict[str, object]:
             {
                 "key": comparison.key,
                 "element": comparison.element_key,
+                **({"book": comparison.book} if comparison.book is not None else {}),
                 "requested_profile": comparison.requested_profile,
                 "relation": comparison.relation,
                 "subject": comparison.subject,

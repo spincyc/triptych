@@ -8,6 +8,18 @@ numbering: vulgate
 updated: '2026-11-02'
 bindings:
   - relation: narrated-event
+    event: life-of-christ.visitation
+    scope: {book: Luke, chapter: 1, first: 39, last: 56}
+    sources: [bible:douay-rheims:Luke.1.26, bible:douay-rheims:Luke.1.36, bible:douay-rheims:Luke.1.39, bible:douay-rheims:Luke.1.41, bible:douay-rheims:Luke.1.46, bible:douay-rheims:Luke.1.56, bible:douay-rheims:Luke.1.57]
+    note: Luke places the visit after the news that Elizabeth was in her sixth month. Mary stays about three months. No absolute date for the encounter or composition date for the hymn follows from these intervals.
+
+  - relation: narrated-event
+    event: life-of-christ.jesus-reads-at-nazareth
+    scope: {book: Luke, chapter: 4, first: 16, last: 30}
+    sources: [bible:douay-rheims:Luke.4.1, bible:douay-rheims:Luke.4.2, bible:douay-rheims:Luke.4.13, bible:douay-rheims:Luke.4.14, bible:douay-rheims:Luke.4.16, bible:douay-rheims:Luke.4.18, bible:douay-rheims:Luke.4.21, bible:douay-rheims:Luke.4.29, bible:douay-rheims:Luke.4.30]
+    note: The sequence runs from Jesus returning from the Jordan through temptation, his return to Galilee and his speaking at Nazareth. Luke dates this Sabbath only by its place in the narrative.
+
+  - relation: narrated-event
     event: life-of-christ.john-begins-preaching
     scope: [{book: Luke, chapter: 3, first: 1, last: 6}, {book: Mark, chapter: 1, first: 1, last: 8}]
     sources: [bible:douay-rheims:Luke.3.1, bible:douay-rheims:Luke.3.2, bible:douay-rheims:Luke.3.3, bible:douay-rheims:Mark.1.3, bible:douay-rheims:Mark.1.4, bible:douay-rheims:Mark.1.5]

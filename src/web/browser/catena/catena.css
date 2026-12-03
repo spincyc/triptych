@@ -455,8 +455,10 @@
 }
 
 .fragment-language {
-  font-variant: small-caps;
-  letter-spacing: 0.03em;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
 }
 
 .fragment-length {
@@ -549,7 +551,7 @@
 .speaker-name {
   font-family: var(--sans);
   font-size: 0.9em;
-  font-weight: 650;
+  font-weight: 600;
   color: var(--section-ink);
 }
 
@@ -618,8 +620,10 @@
 }
 
 .fragment-source .state {
-  font-variant: small-caps;
-  letter-spacing: 0.03em;
+  font-size: 0.72rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
   color: var(--section-ink);
 }
 
