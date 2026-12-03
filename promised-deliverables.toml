@@ -27,8 +27,19 @@ state = "in_progress"
   [[deliverables.requirements]]
   id = "claude-showcase-angels-web"
   criterion = "theology/angelology has a multi-page web edition within the site's per-page ceiling, linked from library/faith.md, with tests for the multi-page behavior."
-  status = "open"
+  status = "waived"
   evidence = ["PROJECT-WORK.md"]
+  waiver_reason = "The requirement rested on a stale record. The treatise already has a live single-page reader, which the maintainer decided not to split; the requirement below replaces this one."
+  waiver_authority = "Maintainer decision of 2026-11-04 on conditional publications, recorded in commit 75cc9053cf and guidance/web-editions.md."
+
+  [[deliverables.requirements]]
+  id = "claude-showcase-angels-reader-link"
+  criterion = "library/faith.md links the published web reader of the Claude angelology treatise."
+  status = "pass"
+  evidence = ["library/faith.md"]
+  check = "contains"
+  path = "library/faith.md"
+  needle = "[Read](../web/claude/theology/angelology.html)"
 
   [[deliverables.requirements]]
   id = "claude-showcase-aquinas-life"
@@ -3951,7 +3962,7 @@ state = "complete"
 id = "claude-angelology-2026-09-29"
 owner = "PROJECT-WORK.md"
 promise = "Produce the Claude reference `theology/angelology`: a document on the angels following the systematic teaching of Aquinas (ST I qq. 50-64 and 106-114), with a chapter-by-chapter exposition of the Celestial Hierarchy, an expanded patristic, magisterial, liturgical, and school corpus, and ample appendices of tables and hierarchies; carried through the full pipeline to a reviewed PDF, web edition, catalog row, and release record, with incremental commits pushed to feature/droid/theology/angelology. On 2026-09-30 the maintainer added a declarative voice at each degree of determination, an expansive patristic account as an authentic Catholic treatise, and research into continuity between the Fathers and pre-Christian writings."
-state = "in_progress"
+state = "complete"
 
   [[deliverables.requirements]]
   id = "angelology-profile"
@@ -4016,7 +4027,7 @@ state = "in_progress"
   [[deliverables.requirements]]
   id = "angelology-web-catalog-release"
   criterion = "The reviewed web edition is declared in src/claude/theology/angelology/web-edition.toml (built from canonical TeX at site build since 2026-11-04), library/faith.md carries the catalog row, and release/publications/claude/theology/angelology.json exists."
-  status = "blocked"
+  status = "pass"
   evidence = ["src/claude/theology/angelology/web-edition.toml", "src/claude/theology/angelology/research/production-review.md"]
 
   [[deliverables.requirements]]

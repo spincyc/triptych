@@ -19,9 +19,13 @@ work, carried out in parallel. **In progress; nothing here is published.**
 | *The Creature Before God*, Parts I–III | rewrite | `articles/faith/ontological-vertigo`, `the-due-return`, `at-the-end-of-every-why` |
 | Its two companion essays | rewrite | `articles/faith/against-the-instrumentalists`, `in-defense-of-the-particular` |
 | The prayers of the 1962 Missal | new | `articles/faith/what-the-church-asks` |
-| *The Angels* | multi-page web edition | `theology/angelology` |
+| *The Angels* | catalog link to the existing web reader | `theology/angelology` |
 | Saint Thomas Aquinas | rewrite | `biographies/saint-thomas-aquinas` |
 | The Virtues | new | `theology/virtues` |
+
+The request first named a multi-page web edition of *The Angels*. That rested on
+a stale record: the single-page reader was already live, by the maintainer's
+decision of 4 November, and only its catalog link was missing.
 
 The work is on `feature/triptych/docs`. The request did not include pushing,
 merging to `main` or deployment. A comparison of the prayers of the two Missals
@@ -11217,7 +11221,7 @@ of the best patristic sources as an authentic Catholic treatise. The
 profile's "Voice and determination" section and the leaf's scope record
 that directive.
 
-**Published as a PDF; the web edition is blocked.** The Claude
+**Published, with a web reader since 4 November 2026.** The Claude
 edition, *The Angels: Nature, Knowledge, Will, Fall, Order, and Ministry*,
 is a 369-page treatise in 25 sections and 15 appendices: Scripture and the
 faith of the Church; the writings before Christ (Septuagint, Enoch,
@@ -11239,7 +11243,11 @@ web edition cannot be installed: its single page is about 2.1 MB, over the
 site's 1 MB per-page ceiling, so `web-edition.toml` declares it
 `conditional` on a multi-page reader, and the requirement
 `angelology-web-catalog-release` stays blocked until that reader exists or
-the maintainer waives it. The web converter now letters references to
+the maintainer waives it. That was the state on 30 September. On 4 November
+the maintainer decided that conditional publications get readers, and the site
+now serves this one as a single page of about 2.2 MB, under a 4 MB allowance for
+declared long readers. The Faith catalog did not link it until 3 December.
+The web converter now letters references to
 appendices, which also corrected one line in each of two other tracked
 editions. On 2026-09-30 the maintainer directed the work pushed to `main`:
 `main` fast-forwarded to `42916b898`, GitHub Pages run `36766212665`
