@@ -50,11 +50,11 @@ run_id = "31147b2117c42595"
 workflow = "proper-study"
 workflow_version = 20
 stage = "research-review"
-iteration = 4
-disposition = "CHANGES_REQUIRED"
-standing = 1
+iteration = 5
+disposition = "PASS"
+standing = 0
 accepted_count = 0
-advisory_count = 5
+advisory_count = 4
 observation_count = 0
 
 [[stages]]
@@ -71,14 +71,14 @@ observation_count = 0
 
 [[stages]]
 stage = "research-review"
-iteration = 4
-disposition = "CHANGES_REQUIRED"
+iteration = 5
+disposition = "PASS"
 run_id = "31147b2117c42595"
 workflow = "proper-study"
 workflow_version = 20
-standing = 1
+standing = 0
 accepted_count = 0
-advisory_count = 1
+advisory_count = 0
 observation_count = 0
 
 [[stages]]
@@ -105,15 +105,6 @@ accepted_count = 0
 advisory_count = 0
 observation_count = 0
 
-[[findings]]
-stage = "research-review"
-id = "STALE-RESEARCH-REVIEW"
-severity = "blocking"
-location = "research-review"
-problem = "Review inputs changed after this cold review packet was dispatched."
-required_result = "Stabilize the owning deliverable and obtain a new independent review."
-repair_target = "research"
-
 [[advisories]]
 stage = "homily-review"
 id = "HOM-001"
@@ -137,14 +128,6 @@ severity = "advisory"
 location = "sections/homily-10-spoken.tex:17, opening sentence"
 problem = "The opening paraphrase shifts the Collect's petition toward joy in celebrating a particular birthday. The Third Sunday Collect names the Nativity as the feast we await and asks for joy in the salvation God gives, to be celebrated always. The rest of the paragraph gives that saving work its proper weight."
 required_result = "Carry the Collect's object of joy into the opening sentence. For example, 'As we wait for Christmas, we asked God today for the joy of knowing what his Son has done to save us.'"
-
-[[advisories]]
-stage = "research-review"
-id = "RES-WITNESS-LANGUAGES"
-severity = "advisory"
-location = "research/scope.md:11, read with lines 41–47 and the dispositions for Cyprian’s letters and Augustine on grace"
-problem = "The opening says Latin commentary was read in Latin. The sprinkling entries identify several Latin authors read in historical English, and their individual records explicitly leave Latin collation open. The individual witness records give a reliable account, but the opening generalization could lead a reader to credit additional original-language checks."
-required_result = "Say that the source entries identify the language and edition actually inspected. For the sprinkling, the research used Jerome and Bede in Latin and the named English editions for Cyprian, Augustine, Bellarmine, Cassian and Aquinas."
 
 [[advisories]]
 stage = "study-review"
