@@ -514,3 +514,13 @@ because the correction did not touch them, and no print edition was built.
 
 Disposition: PASS. The reader-facing correction says what the witnesses say.
 PCR-001 is a repair to the research records only.
+
+### Remediation of the correction review, 2026-12-03
+
+- **PCR-001.** The PC-001 row above, `research/source-audit.md` and the PG 97
+  binding context in `research/source-bindings.toml` spoke of note 19's one
+  conditional, the one about Bernard. Note 19 has a second, *nisi tandem esset redimenda fides, obstricta Maximo*, in the sentence on George of Nicomedia's three orations (*Afferrent multam lucem ...*, col. 1306).
+  A dated sentence naming it was added after the Combefis passage in the audit
+  and at the end of the binding context, and this entry stands for the PC-001
+  row. Nothing was removed. Neither conditional qualifies Andrew's authorship,
+  so the study's text stands.

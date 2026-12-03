@@ -190,7 +190,9 @@ registered passage; none claims `verified`.
   extent. The uncertain date the note admits (*Non licuit hactenus scire epocham illius
   Georgii*) is George of Nicomedia's, not Andrew's. The study's note now says that Combefis
   takes the canon as Andrew's and cites it to show that the feast is far older among the
-  Greeks than among the Latins.
+  Greeks than among the Latins. Added 2026-12-03 after the correction review (PCR-001):
+  note 19 has a second conditional, *nisi tandem esset redimenda fides, obstricta Maximo*, in the sentence on George of Nicomedia's three orations (*Afferrent multam lucem ...*, col. 1306),
+  read by the reviewer on the page image. It too leaves Andrew's authorship unqualified.
 - Holweck's "First Council of Baltimore (1846)" is the Sixth Provincial Council. The study
   follows the 1851 printing; the council number is read from its OCR heading.
 - Holweck's statement that Sixtus IV in 1476 "adopted the feast for the entire Latin
