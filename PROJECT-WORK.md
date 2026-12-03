@@ -7,6 +7,20 @@ handoff, and before reporting completion. “Published,” “built,” “commi
 
 Last reconciled: 2026-12-03.
 
+## Claude 1962 Third Sunday of Advent, 2026-12-13
+
+<!-- promised-deliverable: claude-1962-03-advent-2026-12-13 -->
+
+**In progress: authorized; seeding.** On 2026-12-03 the maintainer asked for
+the Claude 1962 proper-study documents for the Third Sunday of Advent, with
+publication to `main` on completion. Sunday, 13 December 2026 is the Third
+Sunday of Advent, permanent identity `03`,
+`liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent`. The same date is St
+Lucy's feast; the dated context settles whether she is commemorated. The
+production plan records the one-provider authorization. This is an independent
+Claude production; the published GPT and Gemini leaves for the same identity
+are not inputs to it.
+
 ## GPT U.S. Third Sunday of Advent, Year B, 13 December 2026
 
 <!-- promised-deliverable: gpt-pc-s03-b-2026-12-13 -->
