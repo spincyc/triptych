@@ -17,11 +17,16 @@ document = "theology/mariology/immaculate-conception"
 # II, prayer at the Piazza di Spagna, 8 December 1998. Registered on
 # 2026-11-30 during the verification remediation: the Calendarium Romanum,
 # editio typica (1969), for the first state of the General Norms.
-# Read on page images but not registered, because each is a container
-# volume that needs a source-containment inventory entry first: Patrologia
-# Graeca 96 (1857), 97 and 100; Rhalles-Potles, Syntagma vol. 1 (1852);
-# Mazzocchi, Kalendarium commentarius vol. 3 (1744). Hashes and loci are in
-# research/source-audit.md.
+# Read on page images but, until 2026-12-03, not registered, because each is
+# a container volume that needs a source-containment inventory entry first:
+# Patrologia Graeca 96 (1857), 97 and 100; Rhalles-Potles, Syntagma vol. 1
+# (1852); Mazzocchi, Kalendarium commentarius vol. 3 (1744). Hashes and loci
+# are in research/source-audit.md. Registered on 2026-12-03, each with a
+# source-containment entry, and bound below: those five volumes. Their title
+# pages date PG 96 to the Garnier printing of 1891 and Mazzocchi vol. 3 to
+# 1755; 1857 and 1744 are the Internet Archive catalogue's dates. PG 97 and
+# 100 are Paris, 1865. Containment entries were added the same day for
+# PL 159, Liturgica Historica and the 1851 Baltimore Concilia.
 
 [[bindings]]
 source_id = "artifact.papal-collections.pius-ix-official-documents-1855.1855-murphy-bilingual.facsimile-pdf-b543bb681a7b"
@@ -446,6 +451,46 @@ role = "direct-witness"
 states = ["cataloged", "acquired", "inspected"]
 context = "The 9 December entry Hē syllēpsis tēs hagias Annēs mētros tēs Theotokou, read on 2026-11-30 on the image of PDF p. 98 rendered from these bytes."
 source_fingerprint = "sha256:7624dddb36610617467fd911064f6027f6b90e5d8218a5628269bfb165beb546"
+
+[[bindings]]
+source_id = "artifact.jacques-paul-migne.patrologia-graeca-volume-97.1865-paris.ia-pdf-48a5173a"
+loci = ["cols. 1305-1306"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+context = "Andrew of Crete's canon for 9 December, the first of his Canones praecipui et triodia (Combef.), headed Dekembriou th'. He syllepsis tes hagias kai theoprometoros Annes. Ho kanon, poiema tou kyrou Andreou / Die nona Decembris. Conceptio sanctae ac Dei aviae Annae. Canon editus a D. Andrea, with Combefis's notes 18 and 19 below (cols. 1305-1306, PDF p. 644). Read on page images rendered from these bytes by a research lane on 2026-11-30 and again on 2026-12-03, when the bytes were fetched whole and their SHA-256 matched; the title pages give Paris, 1865. Note 19, read on the same image, says the feast is far older among the Greeks than among the Latins, siquidem eo jam olim celebri, praesentem Canonem edidit Andreas ille Hierosolymita Cretensis archiepiscopus longe Anselmo antiquior; the study's statement that Combefis accepts the attribution only conditionally appears to rest on taking siquidem as 'if indeed' and not 'since', and no other conditional wording was seen in notes 18 and 19 (read on 2026-12-03 through their end on PDF p. 645)."
+source_fingerprint = "sha256:1c0baddbe8982aacba47772259c644cfd3b3c0defef3e8e1fe9bcfd9dd55f53f"
+
+[[bindings]]
+source_id = "artifact.jacques-paul-migne.patrologia-graeca-volume-96.1891-paris-garnier.ia-pdf-e4e31322"
+loci = ["col. 1500A", "col. 1499A", "cols. 1499-1500"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+context = "John of Euboea's sermon on the Conception, headed Ioannou monachou kai presbyterou Euboias logos eis ten syllepsin tes hagias Theotokou at col. 1459C (PDF p. 734), and its section XXIII on PDF p. 754: Ten men proten, ei kai me para tois pasin gnorizetai ... te ennate tou Dekembriou menos (col. 1500A), in the Latin Ac primam quidem, licet ea non ab omnibus agnoscatur ... die nono mensis Decembris celebramus (col. 1499A); the sermon ends on that page. Read on page images rendered from these bytes by a research lane on 2026-11-30 and again on 2026-12-03, when the bytes were fetched whole and their SHA-256 matched. The title page of these bytes is the Garnier reissue dated 1891; 1857, the date the study's references give, is the Internet Archive catalogue's and not this printing's."
+source_fingerprint = "sha256:152d5c9a3ef50397a9b949294c4a328a9c3169de8c57b8e4d87a6f32847129bc"
+
+[[bindings]]
+source_id = "artifact.jacques-paul-migne.patrologia-graeca-volume-100.1865-paris.ia-pdf-14f56cde"
+loci = ["col. 1335", "cols. 1353-1354A", "note 5"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+context = "George of Nicomedia's Oratio I, In oraculum conceptionis S. Deiparae, which begins at col. 1335 (PDF p. 677) and closes at cols. 1353A-1354A (PDF p. 686) on the feast ouch hos hysteron proseuremenen / non uti novissime adinventam; the editor's note 5 below, Uti novissime inventam. Ipsa haec excusatio, haud ita pridem institutum indicat istud festum, reads the words as an excuse; Oratio II, Laudatio in Conceptionem sanctae Annae, begins on the same page. Read on page images rendered from these bytes by a research lane on 2026-11-30 and again on 2026-12-03, when the bytes were fetched whole and their SHA-256 matched; the title pages give Paris, 1865."
+source_fingerprint = "sha256:6f1adbbc5f4174c51347c7d9bfb2345ef6af0c18d51dd559df7601bafd14e96b"
+
+[[bindings]]
+source_id = "artifact.rhalles-potles-syntagma.volume-1.1852-athens.ia-pdf-8cddb228"
+loci = ["pp. 136-137"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+context = "Balsamon's scholion on the Nomocanon, title VII, chapter 1 (running heads PHOTIOU and NOMOKANON TITL. Z'. KEPH. A'), giving the novel of the emperor Manuel Komnenos of March, fourteenth indiction, year 6674, whose list of days of rest includes he th' tou Dekembriou hos tes syllepseos en aute teloumenes tes hyperagias metros tou Theou hemon (p. 137). Printed pp. 136-137 are PDF pp. 167-168. Read on page images rendered from these bytes by a research lane on 2026-11-30 and again on 2026-12-03, when the bytes were fetched whole and their SHA-256 matched. The conversion of the year to 1166 is the study's."
+source_fingerprint = "sha256:7c0b290ee255bef108cfc8b75ab905af684b147c0d8a0860556ac6ed88a02b7e"
+
+[[bindings]]
+source_id = "artifact.alessio-simmaco-mazzocchi.in-vetus-marmoreum-kalendarium-commentarius-volume-3.1755-naples.ia-pdf-363d97ac"
+loci = ["p. 990"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+context = "Mazzocchi's Additamenta, p. 990 (PDF p. 366): in nostro etiam marmore (in quo die IX. Decemb. sic legitur: CCEPTIO S. ANNE MARIE VIR. h. e. Conceptio per quam S. Anna Mariam Virg. concepit). The engraved table of the calendar's July-December at the end of the volume (PDF p. 475) prints the ninth-day entry in its December panel. Read on page images rendered from these bytes by a research lane on 2026-11-30 and again on 2026-12-03, when the bytes were fetched whole and their SHA-256 matched. This volume's title page is dated MDCCLV (1755); 1744, the date the study gives, is the Internet Archive catalogue's and not this volume's."
+source_fingerprint = "sha256:eedc3ca61ddfabfe5ed42d766f1424ed415d60e17a05489ab94b4bc56026fc95"
 
 [[bindings]]
 source_id = "artifact.augustine.opus-imperfectum-contra-iulianum.1845-migne-pl45.ia-pdf-7a288d2b"

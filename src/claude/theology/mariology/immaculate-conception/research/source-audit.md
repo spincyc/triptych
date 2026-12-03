@@ -58,11 +58,11 @@ registered passage; none claims `verified`.
 | Bishop, *Liturgica Historica* (1918), essay X | new, IA PDF ff5191e9 | pp. 239, 256-258 | text layer; research-lane images |
 | Stokes, *Félire Óengusso* (1905) | new, IA PDF bd9cb150 | p. 122; p. 129 note 3 | image |
 | *Concilia Provincialia Baltimori* (1851) | new, IA PDF 3841a536 | pp. 244, 255-256 | image |
-| PG 96 (1857), John of Euboea | not registered; IA patrologiaecursu96mign_0, e4e31322 | col. 1500A / 1499A | image (research lane) |
-| PG 97, Andrew of Crete, canon | not registered; IA patrologia-graeca_202105 97.pdf, 48a5173a | cols. 1305-1306 | image (research lane) |
-| PG 100, George of Nicomedia | not registered; IA PatrologiaGraeca100, 14f56cde | cols. 1353-1354A, note 5 | image, re-read by the author |
-| Rhalles-Potles, *Syntagma* vol. 1 (1852) | not registered; IA PDF 8cddb228 | pp. 136-137 | image (research lane) |
-| Mazzocchi, *Kalendarium* vol. 3 (1744) | not registered; IA alexiisymmachima03mazz, 363d97ac | p. 990 | image (research lane) |
+| PG 96, John of Euboea (title page: Paris, Garnier, 1891; the IA catalogue's 1857 is not this printing's) | registered 2026-12-03, IA patrologiaecursu96mign_0 PDF e4e31322 | col. 1500A / 1499A | image (research lane; re-read 2026-12-03) |
+| PG 97 (Paris, 1865), Andrew of Crete, canon | registered 2026-12-03, IA patrologia-graeca_202105 97.pdf 48a5173a | cols. 1305-1306 | image (research lane; re-read 2026-12-03) |
+| PG 100 (Paris, 1865), George of Nicomedia | registered 2026-12-03, IA PatrologiaGraeca100 PDF 14f56cde | col. 1335; cols. 1353-1354A, note 5 | image, re-read by the author and on 2026-12-03 |
+| Rhalles-Potles, *Syntagma* vol. 1 (1852) | registered 2026-12-03, IA PDF 8cddb228 | pp. 136-137 | image (research lane; re-read 2026-12-03) |
+| Mazzocchi, *Kalendarium* vol. 3 (title page: Naples, 1755; the IA catalogue's 1744 is not this volume's) | registered 2026-12-03, IA alexiisymmachima03mazz PDF 363d97ac | p. 990 | image (research lane; re-read 2026-12-03) |
 | Holweck, CE 7 (1910) | tracked article text of newadvent 07674d | feast and controversy sections | text; attributed in notes |
 | Glass, CE 10 (1911), "Miraculous Medal" | new, newadvent 10115a 03467d0a | whole | text |
 | Guéranger, *Advent* (1870) | IA PDF b1dac6bc | pp. 400-404, 415, 422, 424 (PDF 416-420, 431, 438, 440) | image; Shepherd's English of the orations |
@@ -147,12 +147,34 @@ registered passage; none claims `verified`.
 
 - Thurston-Slater's 1904 Eadmer edition was not obtained: archive.org holds no copy, and
   the University of Dayton copy answered with an interstitial challenge that was not
-  circumvented.
+  circumvented. Retried on 2026-12-03, again without a copy: an Internet Archive advanced
+  search under several title and author queries found none; Google Books lists eight 1904
+  catalogue records (among them OCLC 18785673, 46302980 and 252791200), all without a view,
+  and its web search answered with a CAPTCHA; the HathiTrust bibliographic API returned no
+  record for those OCLC numbers, and its catalogue and full-text search answered with
+  challenges; Gallica's SRU interface and the MDZ search answered with challenges; and the
+  University of Dayton eCommons record (ul_rare_books/18), which loads and calls the scan
+  public domain, again served its PDF link through a Cloudflare interstitial. No archived
+  copy was looked for. No challenge, login or paywall was circumvented, and the Eadmer
+  quotations (PL 159 cols. 301C-302C, 305C-306C) remain uncompared with the critical edition.
 - PG 96, 97 and 100, Rhalles-Potles and Mazzocchi are not registered as source records.
   They are container volumes, and their registration needs entries in the source-containment
-  inventory.
+  inventory. Done on 2026-12-03: all five are registered as remote facsimile artifacts with
+  exact hashes, each has a source-containment entry, and each is bound in
+  `source-bindings.toml`. Their title pages correct two catalogue dates the study repeats:
+  PG 96 is the Garnier printing of 1891 (the references give Paris, 1857), and Mazzocchi
+  vol. 3 is dated MDCCLV, 1755 (the study gives 1744). PG 97 and 100 are Paris, 1865. The
+  study's text is unchanged pending the author.
 - PL 159, *Liturgica Historica* and the 1851 Baltimore *Concilia* are registered under
-  their constituents. Each also prints other works and needs a containment entry.
+  their constituents. Each also prints other works and needs a containment entry. Entered on
+  2026-12-03, each read on its own Elenchus, contents or index. The Baltimore scan also binds
+  the Plenary Council of 1852 (Baltimore, 1853), separately paginated, after the provincial
+  councils.
+- Open, 2026-12-03: PG 97 note 19 (Combefis) reads *siquidem eo jam olim celebri, praesentem
+  Canonem edidit Andreas ille Hierosolymita*. The study's "accepts the attribution only
+  conditionally" appears to take *siquidem* as "if indeed" rather than "since"; notes 18 and
+  19, read through their end on PDF p. 645, show no other conditional wording. Left for the
+  author.
 - Holweck's "First Council of Baltimore (1846)" is the Sixth Provincial Council. The study
   follows the 1851 printing; the council number is read from its OCR heading.
 - Holweck's statement that Sixtus IV in 1476 "adopted the feast for the entire Latin
