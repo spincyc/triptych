@@ -1,0 +1,34 @@
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[[structure]]
+role = "review-dependencies"
+source = "research/review-dependencies.toml"
+
+[[structure]]
+role = "chronology-inputs"
+source = "research/chronology-inputs.toml"
+
+[document]
+type = "proper-study-v1"
+title = 'Fourth Sunday of Advent'
+source-line = 'Roman Missal, Third Edition --- United States, Year B'
+running-head = 'Fourth Sunday of Advent, Year B'
+
+[document.main]
+pdftitle = 'Fourth Sunday of Advent, Year B: David’s house and Mary’s answer'
+pdfsubject = 'Study of the United States Mass for 20 December 2026'
+subtitle = 'David’s house and Mary’s answer'
+occasion-line = '20 December 2026'
+front = 'none'
+body = [
+  { component = 'opening' },
+  { component = 'study-map' },
+  { component = 'texts' },
+  { component = 'treatment' },
+  { component = 'davids-house' },
+  { component = 'marys-answer' },
+  { component = 'comparison' },
+]
+apparatus = [{ component = 'apparatus' }]
