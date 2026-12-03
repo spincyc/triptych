@@ -49,24 +49,24 @@ provider = "gpt"
 run_id = "31147b2117c42595"
 workflow = "proper-study"
 workflow_version = 20
-stage = "synthesis-review"
-iteration = 2
+stage = "homily-review"
+iteration = 1
 disposition = "PASS"
 standing = 0
 accepted_count = 0
-advisory_count = 8
+advisory_count = 6
 observation_count = 0
 
 [[stages]]
 stage = "homily-review"
-iteration = 0
+iteration = 1
 disposition = "PASS"
 run_id = "31147b2117c42595"
 workflow = "proper-study"
 workflow_version = 20
 standing = 0
 accepted_count = 0
-advisory_count = 3
+advisory_count = 1
 observation_count = 0
 
 [[stages]]
@@ -107,27 +107,11 @@ observation_count = 0
 
 [[advisories]]
 stage = "homily-review"
-id = "HOM-001"
+id = "HOM-SANDAL-001"
 severity = "advisory"
 location = "sections/homily-10-spoken.tex:3, last sentence"
-problem = "Bending down is an explicit detail in Mark 1:7, heard the previous Sunday. The account of what John says in this Sunday's reading includes the sandal strap but omits that gesture (John 1:27)."
-required_result = "Drop the words 'bend down and' from the report of John's answer."
-
-[[advisories]]
-stage = "homily-review"
-id = "HOM-002"
-severity = "advisory"
-location = "sections/homily-10-spoken.tex:3 and 7"
-problem = "The progression from 'already been living among them' to 'already lived alongside Jesus' can suggest that the Jerusalem visitors had previously lived near him. John 1:26 establishes Christ's unrecognized presence among them at the time of John's testimony. The possibility that they might have passed him in line 5 is appropriately qualified."
-required_result = "Keep the statement of presence in the present tense. For example, 'The man John has been preparing them for is already among them.' Line 7 could end, 'John can help them recognize the man who is already there.'"
-
-[[advisories]]
-stage = "homily-review"
-id = "HOM-003"
-severity = "advisory"
-location = "sections/homily-10-spoken.tex:17, opening sentence"
-problem = "The opening paraphrase shifts the Collect's petition toward joy in celebrating a particular birthday. The Third Sunday Collect names the Nativity as the feast we await and asks for joy in the salvation God gives, to be celebrated always. The rest of the paragraph gives that saving work its proper weight."
-required_result = "Carry the Collect's object of joy into the opening sentence. For example, 'As we wait for Christmas, we asked God today for the joy of knowing what his Son has done to save us.'"
+problem = "The words 'John says' attribute bending down as well as undoing the sandal strap to this Sunday's Gospel. John 1:27 mentions undoing the strap. Mark 1:7, heard the preceding Sunday, supplies the detail of stooping. The argument about the Baptist's humility stands either way."
+required_result = "Omit 'bend down and' from the account of what John says in this Gospel."
 
 [[advisories]]
 stage = "study-review"
