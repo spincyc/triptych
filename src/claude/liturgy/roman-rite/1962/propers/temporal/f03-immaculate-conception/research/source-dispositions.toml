@@ -1008,6 +1008,12 @@ reason = "Jerome sets out to show that the Song of Songs contains the mysteries 
 missing_criteria = ["constituent-segment", "passage-record", "harvest-alias-group"]
 scripture_extents = [{ token = "Cant", first_chapter = 1, first_verse = 10, last_chapter = 5, last_verse = 1 }]
 
+# Superseded 2026-12-03 (post-publication correction, RES-017): this row's
+# not-commentary relationship and disposition are superseded by the dated note
+# "RES-017: Jerome, Letter 54.3" in research/production-review.md. That note
+# gives the letter direct-exegesis / deferred, with extent Cant 4:7. The row is
+# left as written. Rewriting it so the tools read the new disposition is an
+# open item for this leaf's research owner.
 [[sources]]
 id = "jerome-epistula-54-3"
 binding_index = 61
