@@ -31,6 +31,39 @@ state = "in_progress"
   ]
 
 [[deliverables]]
+id = "claude-1962-03-advent-2026-12-13"
+owner = "PROJECT-WORK.md"
+promise = "Complete the Claude 1962 Third Sunday of Advent (03) proper-study workflow for Sunday 13 December 2026: produce the expansive study, concise study and homily with independent cold reviews and their web readers, publish to main and verify the deployment."
+state = "in_progress"
+
+  [[deliverables.requirements]]
+  id = "claude-03-authorized"
+  criterion = "The production plan records the maintainer's one-provider authorization for the exact Claude 03 identity."
+  status = "pass"
+  evidence = ["guidance/liturgy/propers-production-plan.md"]
+  check = "contains"
+  path = "guidance/liturgy/propers-production-plan.md"
+  needle = "- Authorized 2026-12-03: provider `claude`, identity `liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent`."
+
+  [[deliverables.requirements]]
+  id = "claude-03-native-acceptance"
+  criterion = "A real proper-study version-20 run for provider claude, identity liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent, date 2026-12-13, audience adult parish assembly, reaches ACCEPTED with every required fresh cold review, and its results are archived in the leaf with a cycles record."
+  status = "pass"
+  evidence = ["PROJECT-WORK.md", "workflows/reviews/claude-1962-03-production-2026-12-03/CYCLES.md", "src/claude/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/evaluations/proper-study-results/8c9751d023c6a0bb/record.md"]
+
+  [[deliverables.requirements]]
+  id = "claude-03-reviewed-publications"
+  criterion = "The expansive study, concise study and homily sources pass their gates and reviews; the web reader conversion is reviewed and current; the catalog, inventories and release records are current and the publication gates pass."
+  status = "pass"
+  evidence = ["PROJECT-WORK.md"]
+
+  [[deliverables.requirements]]
+  id = "claude-03-main-and-pages"
+  criterion = "The validated work reaches origin/main after the deploy gates pass locally, the Pages run (build, print-compile and deploy) succeeds, and the live reader routes match the local site build."
+  status = "open"
+  evidence = ["PROJECT-WORK.md"]
+
+[[deliverables]]
 id = "gpt-pc-s03-b-2026-12-13"
 owner = "PROJECT-WORK.md"
 promise = "Produce the GPT U.S. Third Sunday of Advent Year B study, concise guide and homily for 13 December 2026 through proper-study and publish the accepted work to main."

@@ -1,0 +1,20 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.augustine.enarrationes-in-psalmos.2026-12-03-latin-migne-wikisource.wikisource-part-8-latin-text"
+edition_id = "edition.augustine.enarrationes-in-psalmos.2026-12-03-latin-migne-wikisource"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "This file carries the printed Latin alone. Migne's Patrologia Latina 36-37 (Paris, 1841/1845) is in the United States public domain by publication date and the ancient Latin inside it is public domain everywhere; every template, header, navigation banner, link, category and heading contributed at la.wikisource.org has been removed by the stated transformation, so nothing licensed CC BY-SA 4.0 survives in these bytes. A faithful transcription of a public-domain text originates no separate copyright, originality being required by Feist Publications, Inc. v. Rural Telephone Service Co., 499 U.S. 340, 345 (1991)."
+rights_jurisdiction = "United States"
+provenance = "Derived by script on 2026-12-03 from the exact parent named in derived_from, whose SHA-256 and size were checked first. The same script, run on the registered part 9, reproduces the registered part-9 derivative byte for byte. No source text passed through a language model."
+retrieved = "2026-12-03"
+sha256 = "58e0eaecbd68255f7be2d2ad8a86e840f99e6cf3dd1f70a4c99ca592bada0c1e"
+byte_size = 369849
+path = "src/sources/works/augustine/enarrationes-in-psalmos/editions/2026-12-03-latin-migne-wikisource/artifacts/wikisource-part-8-latin-text/enarrationes-part-8.txt"
+derived_from = "artifact.augustine.enarrationes-in-psalmos.2026-12-03-latin-migne-wikisource.wikisource-part-8-701cf352"
+transformation = "Deterministic, offline, and no source text passed through a language model. Over the exact parent bytes, in order: drop HTML comments and every <ref>...</ref> footnote whole; drop every balanced {{...}} template whole, which in this corpus is the `titulus2` identity banner, the `Liber` previous/next navigation, the `Textquality` proofreading banner and the `finis` end mark; render [[target|label]] as its label and [[target]] as its target and an external [url label] as its label; drop every remaining HTML tag and the wiki bold and italic apostrophe runs; drop a =-delimited heading whose stripped content is a bare number, which is the wiki's own part numbering, and keep every other heading as its own line because those carry the printing's book and chapter titles; decode HTML entities; normalise to NFC; collapse runs of horizontal whitespace; emit one LF-terminated UTF-8 line per source paragraph and drop paragraphs that render empty. This is a normalisation and not a facsimile: the printing's line breaks and typography are not recoverable from it, and an inline bare numeral such as a Migne column marker, where the source carries one, is NOT removed, because no stated rule removes one without also removing numerals that belong to the text."
+encoding = "utf-8"
+indexable = true
+notes = "Migne's Latin of part 8, 15 LF-terminated lines, not collated with the printed columns. The whole exposition of Psalm 79 stands on line 15, as it does in the parent."
