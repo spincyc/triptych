@@ -1,6 +1,6 @@
 # Septuagint book index and Catena coverage
 
-The Greek edition contains 57 texts and the English edition contains 53 books. The cross-index identifies all 46 Catholic Old Testament books and records checked verse correspondences for 414 distinct Clementine verses. Greek texts include recensions and appendix works.
+The Greek edition contains 57 texts and the English edition contains 53 books. The cross-index identifies all 46 Catholic Old Testament books and records checked verse correspondences for 448 distinct Clementine verses. Greek texts include recensions and appendix works.
 
 The Catena holds **4,964 distinct fragments** across **62 of 73 biblical books**. A fragment counts once in each book its reviewed Scripture extents reach. Zero means that the Catena has yet to admit a fragment for that book. The witness links lead to inspected texts or edition records. Each witness’s locator, scope and rights appear in the [commentary register](../src/sources/commentary/septuagint-book-witnesses.yaml).
 
