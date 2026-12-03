@@ -51,6 +51,12 @@ class PublicAlphaFontTest(unittest.TestCase):
         )
         for source in self.tool.WEB_BROWSER_FONT_ASSETS.values():
             self.write(source.as_posix(), (REPOSITORY / source).read_bytes())
+        self.site_css = self.write(
+            "release/public-alpha/assets/site.css",
+            (REPOSITORY / "release/public-alpha/assets/site.css").read_bytes(),
+        )
+        for source in self.tool.SITE_FONT_ASSETS.values():
+            self.write(source.as_posix(), (REPOSITORY / source).read_bytes())
         self.write(
             "src/web/data/bibles.json",
             b'{"bibles":[{"id":"fixture","numbering":"fixture"}]}\n',
@@ -165,6 +171,33 @@ class PublicAlphaFontTest(unittest.TestCase):
             with self.subTest(relative=relative):
                 errors = self.tool._artifact_topology_errors({relative: known.stat()})
                 self.assertEqual(errors, ["artifact contains an unexpected file type: " + relative])
+
+    def test_site_editorial_fonts_validate_and_join_topology_exception(self) -> None:
+        assets = self.tool.site_font_files()
+        self.assertEqual(set(assets), set(self.tool.SITE_FONT_ASSETS))
+        self.assertIn("assets/fonts/libertinus-serif-regular-latin.woff2", assets)
+        self.assertIn("assets/fonts/triptych-sans-vf-latin.woff2", assets)
+        self.assertIn("assets/fonts/triptych-marks.woff2", assets)
+        self.assertIn("assets/fonts/OFL-Libertinus.txt", assets)
+        self.assertIn("assets/fonts/OFL-Inter.txt", assets)
+        self.assertIn("assets/fonts/OFL-Junicode.txt", assets)
+        sample = next(p for rel, p in assets.items() if rel.endswith(".woff2"))
+        self.assertEqual(
+            self.tool._artifact_topology_errors({
+                "assets/fonts/libertinus-serif-regular-latin.woff2": sample.stat(),
+                "assets/fonts/triptych-sans-vf-latin.woff2": sample.stat(),
+                "assets/fonts/triptych-marks.woff2": sample.stat(),
+            }),
+            [],
+        )
+        self.assertEqual(
+            self.tool._artifact_topology_errors({"assets/fonts/unapproved.woff2": sample.stat()}),
+            ["artifact contains an unexpected file type: assets/fonts/unapproved.woff2"],
+        )
+        # An old site.css without self-hosted editorial fonts does not activate them.
+        self.site_css.write_text("/* legacy system font stack */\n")
+        shutil.rmtree(self.site_css.parent / "fonts")
+        self.assertEqual(self.tool.site_font_files(), {})
 
 
 if __name__ == "__main__":

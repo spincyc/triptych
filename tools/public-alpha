@@ -321,6 +321,39 @@ WEB_BROWSER_FONT_ASSETS = {
     "shared/fonts/OFL-Junicode.txt":
         PurePosixPath("src/web/browser/shared/fonts/OFL-Junicode.txt"),
 }
+# Explicit, rights-reviewed site-wide editorial webfonts and verbatim OFL
+# licences referenced by `release/public-alpha/assets/site.css`.
+SITE_FONT_FAMILIES = ("Libertinus Serif", "Triptych Sans", "Triptych Marks")
+SITE_FONT_ASSETS = {
+    "assets/fonts/libertinus-serif-regular-latin.woff2":
+        PurePosixPath("release/public-alpha/assets/fonts/libertinus-serif-regular-latin.woff2"),
+    "assets/fonts/libertinus-serif-regular-ext.woff2":
+        PurePosixPath("release/public-alpha/assets/fonts/libertinus-serif-regular-ext.woff2"),
+    "assets/fonts/libertinus-serif-italic-latin.woff2":
+        PurePosixPath("release/public-alpha/assets/fonts/libertinus-serif-italic-latin.woff2"),
+    "assets/fonts/libertinus-serif-italic-ext.woff2":
+        PurePosixPath("release/public-alpha/assets/fonts/libertinus-serif-italic-ext.woff2"),
+    "assets/fonts/libertinus-serif-semibold-latin.woff2":
+        PurePosixPath("release/public-alpha/assets/fonts/libertinus-serif-semibold-latin.woff2"),
+    "assets/fonts/libertinus-serif-semibold-ext.woff2":
+        PurePosixPath("release/public-alpha/assets/fonts/libertinus-serif-semibold-ext.woff2"),
+    "assets/fonts/libertinus-serif-bold-latin.woff2":
+        PurePosixPath("release/public-alpha/assets/fonts/libertinus-serif-bold-latin.woff2"),
+    "assets/fonts/libertinus-serif-bold-ext.woff2":
+        PurePosixPath("release/public-alpha/assets/fonts/libertinus-serif-bold-ext.woff2"),
+    "assets/fonts/triptych-sans-vf-latin.woff2":
+        PurePosixPath("release/public-alpha/assets/fonts/triptych-sans-vf-latin.woff2"),
+    "assets/fonts/triptych-sans-vf-ext.woff2":
+        PurePosixPath("release/public-alpha/assets/fonts/triptych-sans-vf-ext.woff2"),
+    "assets/fonts/triptych-marks.woff2":
+        PurePosixPath("release/public-alpha/assets/fonts/triptych-marks.woff2"),
+    "assets/fonts/OFL-Libertinus.txt":
+        PurePosixPath("release/public-alpha/assets/fonts/OFL-Libertinus.txt"),
+    "assets/fonts/OFL-Inter.txt":
+        PurePosixPath("release/public-alpha/assets/fonts/OFL-Inter.txt"),
+    "assets/fonts/OFL-Junicode.txt":
+        PurePosixPath("release/public-alpha/assets/fonts/OFL-Junicode.txt"),
+}
 # Fragments stay beside the edition that owns them, where index-bible checks
 # them for staleness and orphans; copying them into src/web/data as well would
 # put the same verse text in the tree twice.
@@ -3969,19 +4002,34 @@ def browser_font_files() -> dict[str, Path]:
     core = ROOT / WEB_BROWSER_ROOT_RELATIVE / "shared/browser-core.css"
     if not core.is_file() or WEB_BROWSER_FONT_FAMILY not in core.read_text(encoding="utf-8"):
         return {}
+    return _validated_font_assets(WEB_BROWSER_FONT_ASSETS, "browser")
+
+
+def site_font_files() -> dict[str, Path]:
+    """Bind the explicit site-wide webfonts and licences when site.css uses them."""
+    css = ROOT / "release/public-alpha/assets/site.css"
+    if not css.is_file():
+        return {}
+    content = css.read_text(encoding="utf-8")
+    if not any(family in content for family in SITE_FONT_FAMILIES):
+        return {}
+    return _validated_font_assets(SITE_FONT_ASSETS, "site")
+
+
+def _validated_font_assets(mapping: dict[str, PurePosixPath], kind: str) -> dict[str, Path]:
     files: dict[str, Path] = {}
-    for artifact, relative in WEB_BROWSER_FONT_ASSETS.items():
+    for artifact, relative in mapping.items():
         source = ROOT
         for component in relative.parts:
             source /= component
             if source.is_symlink():
-                raise ReleaseError(f"browser font input is a symlink: {relative.as_posix()}")
+                raise ReleaseError(f"{kind} font input is a symlink: {relative.as_posix()}")
         if not source.is_file():
-            raise ReleaseError(f"browser font input is missing: {relative.as_posix()}")
+            raise ReleaseError(f"{kind} font input is missing: {relative.as_posix()}")
         if source.suffix == ".woff2" and source.read_bytes()[:4] != b"wOF2":
-            raise ReleaseError(f"browser font input is not WOFF2: {relative.as_posix()}")
+            raise ReleaseError(f"{kind} font input is not WOFF2: {relative.as_posix()}")
         if not source.stat().st_size:
-            raise ReleaseError(f"browser font input is empty: {relative.as_posix()}")
+            raise ReleaseError(f"{kind} font input is empty: {relative.as_posix()}")
         files[artifact] = source
     return files
 
@@ -4195,6 +4243,7 @@ def site_source_paths(manifest: dict | None = None) -> set[str]:
     reader_markdown = set(included_document_pages(set(included))) if web_edition_products() is None else set()
     return (
         set(SITE_SOURCE_PATHS)
+        | {path.relative_to(ROOT).as_posix() for path in site_font_files().values()}
         | reader_markdown
         | pictorial_gallery_source_paths()
         | postconciliar_pictorial_gallery_source_paths()
@@ -5224,6 +5273,7 @@ def expected_artifact_files(
     for provider, leaf in included:
         expected.add(publication_print_path(provider, leaf))
     expected.update(web_data_files())
+    expected.update(site_font_files())
     expected.update(web_browser_pages())
     expected.update(
         artifact_license_source_paths()
@@ -8171,6 +8221,7 @@ def _artifact_topology_errors(
                 path.name not in {".nojekyll", "SHA256SUMS", "robots.txt", "_headers"}
                 and path.suffix not in TEXT_SUFFIXES | {".pdf", ".png"}
                 and relative not in WEB_BROWSER_FONT_ASSETS
+                and relative not in SITE_FONT_ASSETS
                 and not declared_native_tex_asset(relative)
                 and not declared_web_figure(relative)
             ):
@@ -8418,6 +8469,7 @@ def _verify_snapshot_contents(
                 path.name not in {".nojekyll", "SHA256SUMS", "robots.txt", "_headers"}
                 and path.suffix not in TEXT_SUFFIXES | {".png"}
                 and relative not in WEB_BROWSER_FONT_ASSETS
+                and relative not in SITE_FONT_ASSETS
                 and not declared_native_tex_asset(relative)
                 and not declared_web_figure(relative)
             ):
@@ -8536,6 +8588,10 @@ def _verify_snapshot_contents(
         *[
             (TEMPLATE_ROOT / asset_relative, output / asset_relative)
             for asset_relative in ("assets/site.css", SOCIAL_CARD_RELATIVE, SITE_ICON_RELATIVE)
+        ],
+        *[
+            (source_path, output / artifact_relative)
+            for artifact_relative, source_path in site_font_files().items()
         ],
         *[
             (ROOT / source_relative, output / source_relative)
@@ -9134,6 +9190,8 @@ def _build_site_contents(
 
     for asset_relative in ("assets/site.css", SOCIAL_CARD_RELATIVE, SITE_ICON_RELATIVE):
         writer.copy(TEMPLATE_ROOT / asset_relative, asset_relative)
+    for artifact_relative, source_path in site_font_files().items():
+        writer.copy(source_path, artifact_relative)
 
     for source_relative in artifact_license_source_paths():
         license_path = ROOT / source_relative

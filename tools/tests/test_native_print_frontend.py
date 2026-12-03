@@ -358,8 +358,9 @@ class NativeInteractionTests(unittest.TestCase):
             act("keys", "keys"), act("progressTexts", "progressTexts"),
         ]})
         # Since 2026-11-17 a page action is set in the interface face whatever
-        # face the page reads in (corpus-browser-vision.md, "Page actions").
-        self.assertTrue(observed["style"]["font"].startswith("system-ui"), observed)
+        # face the page reads in (corpus-browser-vision.md, "Page actions");
+        # since 2026-12-02 the site ships self-hosted Triptych Sans first.
+        self.assertIn("Triptych Sans", observed["style"]["font"], observed)
         self.assertEqual(observed["style"]["border"], "solid")
         self.assertEqual(observed["style"]["statusHeight"], 0)
         self.assertEqual(observed["keys"], [{"prevented": False, "shift": False}, {"prevented": False, "shift": True},
