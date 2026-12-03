@@ -1,6 +1,24 @@
 schema_version = 1
 
 [[deliverables]]
+id = "historical-books-catena-2026-12-03"
+owner = "guidance/catena.md"
+promise = "Source, ingest and cross-reference applicable commentary for Joshua, Judges, Ruth, 1 Samuel and 2 Samuel."
+state = "in_progress"
+
+  [[deliverables.requirements]]
+  id = "historical-books-texts"
+  criterion = "Each of the five books gains commentary with complete, edition-identified units, explicit reuse terms and checked canonical verse links."
+  status = "pass"
+  evidence = ["src/sources/commentary/fragment-loci.yaml", "src/sources/commentary/septuagint-book-witnesses.yaml", "THIRD_PARTY.md"]
+
+  [[deliverables.requirements]]
+  id = "historical-books-readers"
+  criterion = "The source validator, Catena accounting, regenerated book counts and reader projections agree on the new holdings."
+  status = "open"
+  evidence = ["docs/septuagint-index.md", "release/browser-products.json", "src/index/readers.json", "PROJECT-WORK.md"]
+
+[[deliverables]]
 id = "pentateuch-catena-2026-12-03"
 owner = "guidance/catena.md"
 promise = "Source, ingest and cross-reference applicable commentary for Genesis, Exodus, Leviticus, Numbers and Deuteronomy."

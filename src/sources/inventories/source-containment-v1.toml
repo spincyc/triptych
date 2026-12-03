@@ -66164,6 +66164,13 @@ work_id = "work.augustine.quaestiones-euangeliorum"
 locator = "Matthew 13:25–33 and 24:20–32, selected quotations only"
 basis = "The named Questions I.10–12 and I.37–39 were compared with the held Latin. Discontiguous extracts retain individual passage records."
 
+[[containers.constituents]]
+author = "Ambrose of Milan"
+title = "Expositio Evangelii secundum Lucam"
+work_id = "work.ambrose.expositio-evangelii-secundum-lucam"
+locator = "Matthew 1:3–6, the Ambrose rubric on Ruth, lines 89–91 in the Oxford English chapter text"
+basis = "The compiler’s excerpt translates Ambrose III.30 from the question about a Moabite marriage through Ruth as a figure of the entry of the Gentiles. The original and the English excerpt each have a passage record."
+
 [[containers]]
 id = "work.thomas-aquinas.catena-aurea-in-marcum"
 manifest_sha256 = "a0f9269884bf883d5bc39caaf5a47457fb252828f566d8b0849e1e5804418716"
@@ -66224,14 +66231,14 @@ unresolved = "Restricted conference periodical issue; its individual newsletter 
 id = "work.english-college-of-douay.douay-rheims-bible"
 manifest_sha256 = "33a0a06dd333ec0a2105e8904a7383b02cfeddcd7c3149f102704a6b95fa0dbc"
 status = "partial"
-basis = "The Gutenberg 1581 edition of this work (artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.gutenberg-text-7d10da78) distinguishes the Douay-Rheims Scripture from the accompanying annotations. The annotations in the five books of Moses are separately registered under Richard Challoner."
-unresolved = "This entry identifies the Pentateuch annotations. Annotations elsewhere and the original-spelling appendix material are outside this review."
+basis = "The Gutenberg 1581 edition of this work (artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.gutenberg-text-7d10da78) distinguishes the Douay-Rheims Scripture from the accompanying annotations. The annotations from Genesis through the Second Book of Kings (2 Samuel) are separately registered under Richard Challoner."
+unresolved = "This entry identifies the annotations in the first ten books. Later books and the original-spelling appendix material are outside this review."
 
 [[containers.constituents]]
 author = "Richard Challoner"
 title = "Annotations to the Douay Old Testament"
 work_id = "work.richard-challoner.old-testament-annotations"
-locator = "The separate verse-note paragraphs between the Genesis and Josue book headings in eBook 1581; the five book segments list their physical lines."
+locator = "The verse notes from Genesis through the end of the Second Book of Kings, before the Third Book of Kings in eBook 1581. The ten book segments identify the physical lines."
 basis = "The numbered verses in the original delivery and the separately numbered notes of the American edition identify these as commentary. The holder’s edition record identifies the mixed-printing electronic witness."
 
 [[containers]]
@@ -66254,3 +66261,18 @@ title = "Adnotationes in Iob"
 whole = true
 locator = "Printed pp. 509–628 (scan leaves n543–n662)."
 basis = "The second work opens under Adnotationum in Iob liber unus on p. 509 (https://archive.org/details/corpusscriptoru31wissgoog/page/n543/mode/1up). Its closing Amen and the witnesses' explicit occur on p. 628 (https://archive.org/details/corpusscriptoru31wissgoog/page/n662/mode/1up). This is a facsimile locator for the work; no Job passage text has been registered from it."
+
+[[containers]]
+id = "work.john-allen-giles.complete-works-of-venerable-bede-volume-8"
+manifest_sha256 = "86b6bdceb1522c9707b549f7f79977bc2f12bd3c030cc972fb2a6e170ac4d1ad"
+status = "partial"
+basis = "The 1844 title and English preface identify the collection and its contents. The constituent named here was traced through its heading and final Amen."
+unresolved = "The remaining works in this volume have not been surveyed for this record."
+
+[[containers.constituents]]
+author = "Bede the Venerable"
+title = "In Regum librum XXX quaestiones"
+work_id = "work.bede.in-regum-librum-xxx-quaestiones"
+whole = true
+locator = "Giles, vol. VIII, pp. 232–261 (PDF pp. 246–275; IA leaves n245–274)."
+basis = "The whole-work segment begins with the title and Bede’s letter to Nothhelm, continues through the numbered replies, and ends at Amen on p. 261. The separately transcribed questions are individually registered."

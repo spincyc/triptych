@@ -12,8 +12,8 @@ when an artifact manifest records an affirmative distribution basis. Those
 bytes keep their own status and are not offered under Triptych's CC BY 4.0
 license merely because they are committed beside project-created metadata.
 
-The Pentateuch Catena includes selections from Augustine’s *Quaestiones in
-Heptateuchum*, edited by Joseph Zycha in CSEL 28.2 (1895). For Books I–IV,
+The Catena includes selections from Augustine’s *Quaestiones in
+Heptateuchum*, edited by Joseph Zycha in CSEL 28.2 (1895). For Books I–IV and VI–VII,
 Triptych retains the Leipzig TEI and extracts the numbered questions, removing
 markup and correcting readings against the printing. Jouve supplied the OCR,
 correction and encoding for the University of Leipzig. The TEI and its
@@ -27,6 +27,20 @@ Richard Challoner’s English annotations come from the registered Douay-Rheims
 Bible. The historical annotations are public domain in the United States.
 The retained file carries the Gutenberg header and license. Passage records
 identify the physical lines of each note. [Project Gutenberg edition](https://www.gutenberg.org/ebooks/1581)
+
+The six Latin passages on Ruth in Ambrose’s *Expositio evangelii secundum
+Lucam* III.30–35 are transcribed from Karl Schenkl’s CSEL 32/4 (1902),
+pp. 120–124. The English excerpt of III.30 comes from Mark Pattison’s Oxford
+translation of Aquinas’s *Catena Aurea* on Matthew 1:3–6. Both historical
+editions are public domain in the United States.
+[Latin facsimile](https://archive.org/details/expositioevange00schegoog/page/n172/mode/1up)
+· [Oxford English text](https://ccel.org/ccel/aquinas/catena1/catena1.ii.i.html)
+
+Bede’s questions on Samuel are taken from the original Latin in J. A. Giles’s
+*The Complete Works of Venerable Bede*, vol. VIII (London, 1844). Triptych corrected the Harvard
+copy’s OCR against pp. 233–241 and 259–261, expanded ligatures and joined
+words divided across lines. This edition is public domain in the United States.
+[Volume and facsimile](https://archive.org/details/CompleteWorksOfVenerableBedeV08)
 
 The retained Greek TEI files reproduce Henry Barclay Swete’s *The Old
 Testament in Greek according to the Septuagint* (Cambridge, volume I, 1901,

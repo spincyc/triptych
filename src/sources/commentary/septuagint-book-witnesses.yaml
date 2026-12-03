@@ -11,6 +11,29 @@ schema: 1
 fragment_register: src/sources/commentary/fragment-loci.yaml
 harvest_register: src/sources/commentary/book-commentary-audit.yaml
 witnesses:
+  bede-kings-giles-1844:
+    work_id: work.bede.in-regum-librum-xxx-quaestiones
+    edition_id: edition.bede.in-regum-librum-xxx-quaestiones.1844-giles-volume-8
+    artifact_id: artifact.john-allen-giles.complete-works-of-venerable-bede-volume-8.1844-london.samuel-questions-1-10-and-30-121d682a
+    author: Bede the Venerable
+    title: In Regum librum XXX quaestiones
+    edition: J. A. Giles, ed., The Complete Works of Venerable Bede, vol. VIII (London, 1844), pp. 232–261.
+    language: la
+    url: https://archive.org/details/CompleteWorksOfVenerableBedeV08/page/n246/mode/1up
+    rights: The original Latin and its 1844 printing are public domain in the United States. The text was checked
+      against the printed pages.
+    tradition: Answers to Nothhelm on the four Vulgate books of Kings, which include both books of Samuel.
+  ambrose-ruth-in-luke:
+    work_id: work.ambrose.expositio-evangelii-secundum-lucam
+    edition_id: edition.ambrose.expositio-evangelii-secundum-lucam.csel-32-4-schenkl-1902
+    artifact_id: artifact.ambrose.expositio-evangelii-secundum-lucam.csel-32-4-schenkl-1902.ruth-iii-30-35-792b4b70
+    author: Ambrose of Milan
+    title: Expositio evangelii secundum Lucam
+    edition: Karl Schenkl, ed., CSEL 32/4 (1902), III.30–35, pp. 120–124.
+    language: la
+    url: https://archive.org/details/expositioevange00schegoog/page/n175/mode/1up
+    rights: Transcribed from the public-domain printing.
+    tradition: Latin interpretation of Ruth in an exposition of the Gospel genealogies.
   augustine-zycha-heptateuch:
     work_id: work.augustine.quaestiones-in-heptateuchum
     author: Augustine of Hippo
@@ -331,6 +354,18 @@ books:
     held_example: passage.irenaeus.adversus-haereses.roberts-rambaut-coxe-anf1-1887.4.18.1.checked
   Jos:
     witnesses:
+    - id: challoner-old-testament-notes
+      status: text-inspected
+      locator: Josue 8:12, verse annotation
+      url: https://drbo.org/chapter/06008.htm
+      evidence: Challoner relates the five thousand set in ambush to the thirty thousand in 8:3.
+    - id: augustine-zycha-heptateuch
+      edition_id: edition.augustine.quaestiones-in-heptateuchum.zycha-csel-28-2-leipzig-2014
+      artifact_id: artifact.augustine.quaestiones-in-heptateuchum.zycha-csel-28-2-leipzig-2014.book-6-questions-1-12-5228aae6
+      status: text-inspected
+      locator: VI.1, p. 419, on Joshua 1:5
+      url: https://archive.org/details/corpusscriptoru31wissgoog/page/n453/mode/1up
+      evidence: Augustine compares the promise to Joshua with the exclusion of Moses from the land.
     - id: glossa-irht
       status: text-inspected
       locator: Capitulum 1, interlinear gloss 08_interl3
@@ -343,8 +378,21 @@ books:
       url: https://toc.library.ethz.ch/objects/pdf/z01_978-0-8132-1498-6_01.pdf#page=4
       evidence: The volume’s contents separately identify the questions on Joshua and give their opening
         page.
+    held_example: passage.augustine.quaestiones-in-heptateuchum.zycha-csel-28-2-leipzig-2014.6.1
   Judg:
     witnesses:
+    - id: challoner-old-testament-notes
+      status: text-inspected
+      locator: Judges 13:13, verse annotation
+      url: https://drbo.org/chapter/07013.htm
+      evidence: Challoner distinguishes the mother’s abstinence from what is commanded of the child in 13:5.
+    - id: augustine-zycha-heptateuch
+      edition_id: edition.augustine.quaestiones-in-heptateuchum.zycha-csel-28-2-leipzig-2014
+      artifact_id: artifact.augustine.quaestiones-in-heptateuchum.zycha-csel-28-2-leipzig-2014.book-7-questions-1-16-2cfa16b1
+      status: text-inspected
+      locator: VII.2, pp. 449–450, on Judges 1:1–3
+      url: https://archive.org/details/corpusscriptoru31wissgoog/page/n483/mode/1up
+      evidence: Augustine identifies Judah and Simeon as tribes and explains Judah’s invitation to fight together.
     - id: glossa-irht
       status: text-inspected
       locator: Capitulum 1, marginal gloss 09_marg172
@@ -356,8 +404,19 @@ books:
       url: https://toc.library.ethz.ch/objects/pdf/z01_978-0-8132-1498-6_01.pdf#page=4
       evidence: The volume’s contents separately identify the questions on Judges and give their opening
         page.
+    held_example: passage.augustine.quaestiones-in-heptateuchum.zycha-csel-28-2-leipzig-2014.7.2
   Ruth:
     witnesses:
+    - id: challoner-old-testament-notes
+      status: text-inspected
+      locator: Ruth 3:10, verse annotation
+      url: https://drbo.org/chapter/08003.htm
+      evidence: Challoner connects Ruth’s later kindness with preserving her deceased husband’s name.
+    - id: ambrose-ruth-in-luke
+      status: text-inspected
+      locator: III.33, pp. 123–124, on Ruth 4:11–13 and 1:16
+      url: https://archive.org/details/expositioevange00schegoog/page/n175/mode/1up
+      evidence: Ambrose reads the elders’ blessing and Ruth’s pledge alongside her place in Matthew’s genealogy.
     - id: glossa-irht
       status: text-inspected
       locator: Capitulum 1, marginal gloss 10_marg325
@@ -370,8 +429,19 @@ books:
       url: https://toc.library.ethz.ch/objects/pdf/z01_978-0-8132-1498-6_01.pdf#page=4
       evidence: The volume’s contents separately identify the questions on Ruth and give their opening
         page.
+    held_example: passage.ambrose.expositio-evangelii-secundum-lucam.csel-32-4-schenkl-1902.3.33
   1Kings:
     witnesses:
+    - id: bede-kings-giles-1844
+      status: text-inspected
+      locator: Question 1, pp. 233–235, on 1 Samuel 2:35–36
+      url: https://archive.org/details/CompleteWorksOfVenerableBedeV08/page/n246/mode/1up
+      evidence: Bede explains the promise of a faithful priest and the petition for a coin and bread.
+    - id: challoner-old-testament-notes
+      status: text-inspected
+      locator: 1 Kings (1 Samuel) 4:1, verse annotation
+      url: https://drbo.org/chapter/09004.htm
+      evidence: Challoner explains the name Eben-ezer through Samuel’s naming of the stone in 7:12.
     - id: glossa-irht
       status: text-inspected
       locator: Capitulum 1, marginal gloss 12_marg449
@@ -386,6 +456,16 @@ books:
     held_example: passage.augustine.de-civitate-dei.dods-1871.17.5
   2Kings:
     witnesses:
+    - id: bede-kings-giles-1844
+      status: text-inspected
+      locator: Question 7, p. 239, on 2 Samuel 1:18
+      url: https://archive.org/details/CompleteWorksOfVenerableBedeV08/page/n252/mode/1up
+      evidence: Bede asks why David ordered Judah to learn the bow and discusses the Book of the Just.
+    - id: challoner-old-testament-notes
+      status: text-inspected
+      locator: 2 Kings (2 Samuel) 1:10, verse annotation
+      url: https://drbo.org/chapter/10001.htm
+      evidence: Challoner compares the Amalecite’s account with the account of Saul’s death in 1 Samuel 31:4–5.
     - id: glossa-irht
       status: text-inspected
       locator: Capitulum 1, marginal gloss 13_marg733

@@ -7,6 +7,35 @@ handoff, and before reporting completion. “Published,” “built,” “commi
 
 Last reconciled: 2026-12-03.
 
+## Joshua through 2 Samuel, 3 December 2026
+
+<!-- promised-deliverable: historical-books-catena-2026-12-03 -->
+
+All 104 chapters from Joshua through 2 Samuel were inspected for Challoner’s
+annotations. The Gutenberg witness has 153 note paragraphs, containing 165
+distinct notes. The separate American numbering and a printed edition establish
+the divisions, including the Judges 19:16 annotation embedded under 19:10.
+Augustine’s *Quaestiones in Heptateuchum* VI.1–12 and VII.1–16 supply 28
+Latin questions on Joshua and Judges. Ambrose’s *Expositio evangelii secundum
+Lucam* III.30–35 interprets all four chapters of Ruth. The English excerpt of
+III.30 in the Oxford *Catena Aurea* has a separate record identifying its translator.
+
+Bede’s *Thirty Questions on the Book of Kings* supplies eleven complete Latin
+replies from Giles’s 1844 volume VIII, pp. 233–241 and 259–261. Questions
+1–6 address 1 Samuel and 7–10 address 2 Samuel. Question 30 also addresses
+the Philistine ban on smiths in 1 Samuel 13:19 while expounding the deportation
+of craftsmen in 2 Kings 24:14. The 1999 English translation by W. Trent Foley
+is recorded in the translation register.
+
+The 211 new passages take the Catena to 2,838 fragments across 48 books.
+Joshua has 48 fragments, Judges 64, Ruth 11, 1 Samuel 67 and 2 Samuel 43.
+The new passages have 283 passage-to-chapter links. Each passage is counted
+once in each chapter it interprets.
+[Book counts and witnesses](docs/septuagint-index.md) ·
+[Verse cross-references](src/sources/commentary/fragment-loci.yaml)
+
+Reader product, release binding and corpus-index verification are in progress.
+
 ## Pentateuch commentary, 3 December 2026
 
 <!-- promised-deliverable: pentateuch-catena-2026-12-03 -->

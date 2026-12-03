@@ -1,0 +1,20 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.john-allen-giles.complete-works-of-venerable-bede-volume-8.1844-london.samuel-questions-1-10-and-30-121d682a"
+edition_id = "edition.john-allen-giles.complete-works-of-venerable-bede-volume-8.1844-london"
+artifact_type = "checked-transcription"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "This file reproduces only the historical Latin of Bede, edited by John Allen Giles and printed in 1844. The Latin and its printing are in the public domain in the United States. Character repairs reproduce what appears on the scanned pages. No modern translation or editorial matter is included."
+rights_jurisdiction = "United States"
+source_url = "https://archive.org/download/CompleteWorksOfVenerableBedeV08/CompleteWorksOfVenerableBedeV08.pdf"
+provenance = "Latin text extracted from the registered Internet Archive DjVuTXT of the Harvard copy and corrected against its page images (artifact.john-allen-giles.complete-works-of-venerable-bede-volume-8.1844-london.harvard-google-pdf-3dd38685). Printed pp. 233–241 contain questions 1–10; pp. 259–261 contain question 30 and its final address to the reader. Source OCR physical lines 12710–13113 and 14026–14132, with the intervening page furniture removed."
+retrieved = "2026-12-03"
+sha256 = "121d682a4c334bb05e6e32a5720297f664c65329f573c0e0a1be5ba46e09ed06"
+byte_size = 20961
+path = "src/sources/works/john-allen-giles/complete-works-of-venerable-bede-volume-8/editions/1844-london/artifacts/samuel-questions-1-10-and-30-121d682a/questions.txt"
+derived_from = "artifact.john-allen-giles.complete-works-of-venerable-bede-volume-8.1844-london.ia-djvu-ocr-a63c3c12"
+transformation = "Select the complete numbered replies. Omit question numbers and parenthetical Scripture addresses, retain their Latin lemmata, suppress the typographic closing bracket separating lemma from answer, expand printed ligatures to ae or oe, and retain Giles’s &c. Join broken words and wrapped lines, normalize spaces before punctuation, remove running heads and digitizer stamps. Correct character recognition against the printed pages; retain the distinctive fit in question 1, sede in question 5, literarum in question 7, and conclusorem followed later by inclusorem in question 30. Each unit has one UTF-8 line ending in LF. The closing paragraph addressed to the reader follows the exposition of question 30 as in the volume."
+encoding = "utf-8"
+indexable = true
