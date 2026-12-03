@@ -49,12 +49,12 @@ provider = "gpt"
 run_id = "064ec68e4dfdf252"
 workflow = "proper-study"
 workflow_version = 20
-stage = "research-review"
-iteration = 2
-disposition = "PASS"
-standing = 0
+stage = "study-review"
+iteration = 0
+disposition = "CHANGES_REQUIRED"
+standing = 4
 accepted_count = 0
-advisory_count = 0
+advisory_count = 1
 observation_count = 0
 
 [[stages]]
@@ -68,3 +68,59 @@ standing = 0
 accepted_count = 0
 advisory_count = 0
 observation_count = 0
+
+[[stages]]
+stage = "study-review"
+iteration = 0
+disposition = "CHANGES_REQUIRED"
+run_id = "064ec68e4dfdf252"
+workflow = "proper-study"
+workflow_version = 20
+standing = 4
+accepted_count = 0
+advisory_count = 1
+observation_count = 0
+
+[[findings]]
+stage = "study-review"
+id = "STU-001"
+severity = "blocking"
+location = "sections/30-davids-house.tex:27"
+problem = "The heading “A son to be born in Nazareth” puts the Nativity in the town where Gabriel spoke to Mary. Luke 1:26 locates the announcement in Nazareth. Luke 2:4–7 locates the birth in Bethlehem, the city of David. The distinction matters especially in a section about David’s throne."
+required_result = "Name the event that happened there, for example “Gabriel announces David’s heir in Nazareth.” The existing paragraph can then develop the promise made there."
+repair_target = "study"
+
+[[findings]]
+stage = "study-review"
+id = "STU-002"
+severity = "blocking"
+location = "sections/30-davids-house.tex:11–33 and sections/40-marys-answer.tex:9, 37–41, compared with sections/10-treatment.tex:5–9 and sections/20-texts.tex:133–149"
+problem = "The interpretation of David’s house never uses the Entrance from Isaiah 45:8 or Psalm 18 (19) as sung at the Entrance and Communion. Their general exposition earlier in the study leaves the reader to supply their relation to the royal promise. In the second interpretation Ahaz’s refusal illustrates how a person treats a sign, but the discussion at Communion moves to optional chants and the pledge without saying why the appointed words about Emmanuel bear on Mary’s question."
+required_result = "Integrate these texts at the actual points of argument. For example, distinguish what Cyrus could do for the displaced people from what Nathan promises David’s heir. At Psalm 89, Augustine himself compares the faithful heavens to apostles whose testimony reaches every people and invokes the opening of the Gradual’s Psalm 18 (Exposition of Psalm LXXXIX §3). The longer Communion selection reaches the bridegroom coming from his chamber, which Augustine relates to Christ taking flesh (Exposition of Psalm XIX §6). In the interpretation of Mary’s answer, Ambrose II.15 explicitly connects Isaiah’s promise of a virgin bearing a son with the means Gabriel discloses. Identify this as Ambrose’s reading and show why hearing Isaiah 7:14 at Communion returns the congregation to Mary’s question. Keep the chants’ optional status clear."
+repair_target = "study"
+
+[[findings]]
+stage = "study-review"
+id = "STU-003"
+severity = "blocking"
+location = "sections/30-davids-house.tex:17–19, especially the last sentence of line 19"
+problem = "The poem can put a fallen crown before the singer, but the assertion that it “was written by someone willing to tell God exactly what has happened” makes the writer speak after the defeat as a matter of fact. The research on the heading (scope.md, line 56) and the generated orientation expressly leave the occasion open, including a captive looking back and David speaking as Ethan. Bellarmine himself describes David near the end of his life. The shift from the psalm’s speaker to its historical writer silently settles that uncertainty."
+required_result = "Describe what the singer says about the crown and what worshippers may say in grief. If speaking about the writer or the original historical occasion, preserve the qualification in the source record. Keep Solomon’s personal fall distinct from the later overthrow of the Davidic monarchy."
+repair_target = "study"
+
+[[findings]]
+stage = "study-review"
+id = "STU-004"
+severity = "blocking"
+location = "sections/01-map.tex:13; sections/10-treatment.tex:43; sections/30-davids-house.tex:37; sections/40-marys-answer.tex:21; sections/90-apparatus.tex:6–16, 44"
+problem = "Repeated shorthand for liturgical choices makes a reader decode phrases such as “on the seasonal course,” “on the solemn-blessing course,” and “in the Lectionary course.” The branch table refers repeatedly to “GIRM” before the reader has met the book by name, then introduces “ICEL” without identification. In the scope paragraph “The readings developed here” uses the same word that the rest of the study uses for the Scriptures proclaimed at Mass."
+required_result = "Say directly what the priest or singers choose. For example, “When the priest gives the solemn blessing for Advent, the people look forward to meeting Christ as judge” and “When the cantor sings the Lectionary verse before the Gospel, the people hear Mary’s reply.” Introduce the General Instruction of the Roman Missal (GIRM) before the table, identify the International Commission on English in the Liturgy when its Antiphonary is first named, and call the two accounts in the scope paragraph interpretations. Retain the required branch IDs and the qualifications about the choice of Preface."
+repair_target = "study"
+
+[[advisories]]
+stage = "study-review"
+id = "STU-005"
+severity = "advisory"
+location = "sections/30-davids-house.tex:9"
+problem = "The passage explains why an unfaithful son creates a difficulty for a Christian reading, then reports Augustine’s solution about Christ’s members without the textual reason he gives for it. City of God XVII.9 compares the singular son who commits a fault in Samuel with the children who forsake God’s law in Psalm 89."
+required_result = "Give the change from the singular son to his children in one sentence where Augustine’s inference is made, preserving the separate historical sense for David’s successors."
