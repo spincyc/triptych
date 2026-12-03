@@ -1,0 +1,293 @@
+{
+  "disposition": "PASS",
+  "findings": [
+    {
+      "id": "SYN-MARIAN-GREETING",
+      "location": "sections/synthesis-05-commentary.tex:10",
+      "problem": "The description of the Offertory passes from Gabriel's greeting to the blessing among women and then to Elizabeth's blessing of the child. A reader opening the modern U.S. biblical text finds the blessing among women at Luke 1:42 on Elizabeth's lips. Ambrose's text also gives that blessing to Gabriel at 1:28. The paragraph leaves the reason for the difference implicit.",
+      "required_result": "In this paragraph or its existing footnote, say that Ambrose reads the blessing among women in both greetings, while the NABRE gives it to Elizabeth at Luke 1:42. Keep the existing distinction between the chant's ending and Elizabeth's further words.",
+      "severity": "advisory"
+    },
+    {
+      "id": "SYN-JEROME-BIBLIOGRAPHY",
+      "location": "sections/synthesis-90-apparatus.tex:25",
+      "problem": "The reference for Jerome's Commentary on Isaiah specifies book XVII alone. The themes section also cites book X on Isaiah 35:3\u201310 in its account of the Communion antiphon. Its footnote gives the correct locus, but a reader starting in References sees only the book containing Isaiah 61.",
+      "required_result": "List books X and XVII in the Isaiah entry, retaining the chapter-specific footnotes in the text.",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 2,
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "postconciliar",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "offerings",
+            "preface",
+            "communion",
+            "after-communion",
+            "advent-blessing"
+          ],
+          "key": "concise-inventory",
+          "kind": "front-matter",
+          "path": "sections/synthesis-01-inventory.tex",
+          "references": []
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "offerings",
+            "preface",
+            "communion",
+            "after-communion",
+            "advent-blessing"
+          ],
+          "key": "concise-overview",
+          "kind": "front-matter",
+          "path": "sections/synthesis-02-overview.tex",
+          "references": []
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "offerings",
+            "preface",
+            "communion",
+            "after-communion",
+            "advent-blessing"
+          ],
+          "key": "concise-chronology",
+          "kind": "front-matter",
+          "path": "generated/scriptural-date-location-page.tex",
+          "references": [
+            "research/chronology-annotations.tex",
+            "research/chronology-table.tex"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "offerings",
+            "preface",
+            "communion",
+            "after-communion",
+            "advent-blessing"
+          ],
+          "key": "concise-themes",
+          "kind": "front-matter",
+          "path": "sections/synthesis-04-themes.tex",
+          "references": []
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "offerings",
+            "preface",
+            "communion",
+            "after-communion",
+            "advent-blessing"
+          ],
+          "key": "concise-commentary",
+          "kind": "integrated-commentary",
+          "path": "sections/synthesis-05-commentary.tex",
+          "references": [
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [],
+          "key": "concise-apparatus",
+          "kind": "terminal-apparatus",
+          "path": "sections/synthesis-90-apparatus.tex",
+          "references": []
+        }
+      ],
+      "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b",
+      "element_keys": [
+        "entrance",
+        "collect",
+        "first-reading",
+        "psalm",
+        "second-reading",
+        "acclamation",
+        "gospel",
+        "offerings",
+        "preface",
+        "communion",
+        "after-communion",
+        "advent-blessing"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "Augustine of Hippo",
+            "John Chrysostom",
+            "Thomas Aquinas",
+            "Ambrose of Milan"
+          ],
+          "carrying_authors": [
+            "Augustine of Hippo",
+            "John Chrysostom"
+          ],
+          "component_keys": [
+            "witness-to-the-light"
+          ],
+          "element_keys": [
+            "entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "offerings",
+            "preface",
+            "communion",
+            "after-communion",
+            "advent-blessing"
+          ],
+          "key": "witness-to-the-light",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ],
+          "title": "Why the light has a witness"
+        },
+        {
+          "authors": [
+            "Jerome",
+            "Thomas Aquinas",
+            "Ambrose of Milan",
+            "Bede",
+            "John Chrysostom"
+          ],
+          "carrying_authors": [
+            "Jerome",
+            "Thomas Aquinas"
+          ],
+          "component_keys": [
+            "clothed-in-salvation"
+          ],
+          "element_keys": [
+            "entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "offerings",
+            "preface",
+            "communion",
+            "after-communion",
+            "advent-blessing"
+          ],
+          "key": "clothed-in-salvation",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ],
+          "title": "The people dressed for a wedding"
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-chronology",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b",
+    "files": {
+      "src/common/chronology-comparison-table.tex": "ae9672c312eb8243a94716a0c149cb816760b5c5fe536f3370e35ca7f0bb4e76",
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/preamble.tex": "93c252c481a4938db4b70b9f09a0edeaa667a0db8bf94e643caa07e7f2b34619",
+      "src/common/propers-format.tex": "7fd57a91416b5e024011f781e2f124fa2fe07132fbec315abb6f5c0c323ceeec",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b/generated/scriptural-date-location-page.tex": "7ad76288cc772fa35ca04c1227ef03e2a36b80ec5e30a700ecf8a63ccd3febcb",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b/research/chronology-annotations.tex": "2e8455fe76f403e54e4ba48145f747e4dadba0ba70936595e70b25ef1c362999",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b/research/chronology-table.tex": "3ea28b8839882c70ab339d61603cc057452297a99044bdc7437912d8f32dd138",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b/research/interpretations.md": "614b1fca6238d41153584e3143c499895d69ace522f984d41f6d9e38774b5b8e",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b/sections/synthesis-01-inventory.tex": "b193f3ff54c2c59eec03f2a7cd1a849fa09bdaa692e7d65b8eba66c1add2da10",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b/sections/synthesis-02-overview.tex": "983fb13c8f258be8a3912ed0a4ec93d4e89a7f11e71683485b9e7bc880245527",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b/sections/synthesis-04-themes.tex": "6b07dddce3b191a944b9246a038dfffa0b59de31c31233c97f4fe50cb67d9cd9",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b/sections/synthesis-05-commentary.tex": "d97244289e4c95f959160e7eec94b937b48ea17d78e61574743dfa719fadb351",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b/sections/synthesis-90-apparatus.tex": "d264b0887c22e99e0fa53ea4967ba2393c46dcc5701f553316dd3b9d4e554c1c",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b/synthesis.tex": "19efaa00e8db07daf1f4c604f795fcd52005cc25be24b9cba82ca48516ba7ddf"
+    },
+    "generation_provenance": {
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "20",
+            "81d5ea24d5b46f918fcf703ca2c7f13dd9b7154fa34b674219fac23785449f64",
+            "31147b2117c42595",
+            "2814a0bc01126b31684e72ff8b32fce048da606a",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "provider": "gpt",
+    "review": "synthesis",
+    "schema": 1
+  },
+  "stage": "synthesis-review",
+  "summary": "Read on its own, the concise Third Sunday of Advent, Year B study explains at John 1:7 why Christ accepts testimony from the man his hearers will listen to, and at Isaiah 61:10 why the recipients of a gift can speak for themselves and rejoice in another person's good. The comparison agrees with the expansive study and with Augustine, Tractate II.5\u20138, Chrysostom, Homily on John VI.1\u20132, Jerome on Isaiah 61:10, and Thomas on Isaiah 61. Checked the new material against Missal Appendix II.4, Jerome on Ezekiel 36, Bede on 1 Peter 1:3\u20135, the Simple Gradual at pp. 62\u201363, Ambrose on Luke 1:28\u201329 and 1:42\u201343, and Cyril's separate comments on Luke 4:16 and 4:18. The local 11-page proof has the complete inventory and four overview rows on page 1, chronology alone on page 2, themes on pages 3\u20134 and developed comparison from page 5. On the displayed chronology, John 1:19\u201328 leads directly to the envoys' interview at Bethany beyond the Jordan and an unresolved event date. The following lines separately give the traditional Ephesus attribution and composition and final formation around A.D. 90\u2013100. The source review passes with two advisories. The PDF check covers the opening and extent only."
+}

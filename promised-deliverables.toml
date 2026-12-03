@@ -9,7 +9,12 @@ state = "in_progress"
   [[deliverables.requirements]]
   id = "gpt-pc-s03-b-workflow"
   criterion = "The dated PC-S03-B run reaches ACCEPTED after independent reviews of the research, study, concise guide, homily and web edition. The accepted archive verifies."
-  status = "open"
+  status = "pass"
+  evidence = [
+    "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b/evaluations/proper-study-results/31147b2117c42595/record.md",
+    "workflows/reviews/gpt-pc-s03-b-advent-2026-12-13/ARCHIVE-VERIFICATION.json",
+    "workflows/reviews/gpt-pc-s03-b-advent-2026-12-13/CYCLES.md",
+  ]
 
   [[deliverables.requirements]]
   id = "gpt-pc-s03-b-publication"

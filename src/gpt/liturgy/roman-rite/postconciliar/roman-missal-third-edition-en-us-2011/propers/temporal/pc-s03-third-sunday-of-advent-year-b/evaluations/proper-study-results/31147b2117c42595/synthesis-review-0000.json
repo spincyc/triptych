@@ -1,0 +1,318 @@
+{
+  "disposition": "CHANGES_REQUIRED",
+  "findings": [
+    {
+      "id": "SYN-ISAIAH-001",
+      "location": "sections/synthesis-05-commentary.tex:20, opening sentence",
+      "problem": "The words \u201cwhom the announcement of release could have reached in Isaiah's day\u201d make the Chaldean captives who follow sound like contemporaries of Isaiah. In Exposition on Isaiah 61, \u00a785021, Thomas identifies Isaiah as a possible prophetic speaker and release from Babylonian captivity as the historical good foretold. He does not date that captivity to Isaiah's lifetime or ask who personally heard Isaiah. The expansive study preserves the distinction in sections/40-clothed-in-salvation.tex:9.",
+      "repair_target": "synthesis",
+      "required_result": "Present Thomas's two explanations of the speaker and the promised freedom. For example, \u201cThomas hears Isaiah foretelling freedom for Jewish captives. He also hears Christ promising release to those held in sin.\u201d Keep the judgment on Chaldea with the historical interpretation.",
+      "severity": "blocking"
+    },
+    {
+      "id": "SYN-IRENAEUS-002",
+      "location": "sections/synthesis-05-commentary.tex:30, \u201cthe words of the prophet they cite\u201d",
+      "problem": "Against Heresies III.17.1 identifies the apostles' report of the Spirit descending and then adduces Isaiah 11:2 and 61:1 in Irenaeus's own argument. The cited passage does not report his opponents quoting Isaiah 61. Assigning the proof text to them creates a historical claim the study's source does not establish.",
+      "repair_target": "synthesis",
+      "required_result": "Give the citation to Irenaeus. For example, \u201cIrenaeus turns to Isaiah's account of the anointing. The prophet says that the Spirit of the Lord came upon the speaker.\u201d Preserve the separate question Cyril asks about the Son receiving the Spirit.",
+      "severity": "blocking"
+    },
+    {
+      "id": "SYN-OPTIONS-003",
+      "location": "sections/synthesis-01-inventory.tex:4,8,10,13,15\u201316 and sections/synthesis-90-apparatus.tex:5\u20139",
+      "problem": "Several documented choices disappear between the opening map and the appendix. The map gives the Communion and Alleluia as single appointments and calls alternatives to the canticle merely \u201cother sung texts.\u201d The appendix names one of four common Communion choices in the Simple Gradual and only one Eucharistic Prayer that can use its own Preface. A reader cannot identify the other common Communion texts or the choice available with Eucharistic Prayer II. The accepted study identifies these in sections/90-apparatus.tex:18,34,48\u201352. The Simple Gradual's introductory rules 20\u201321 and p. 462 also identify the two forms before the Gospel and the common Communion options. Notitiae 5 (1969), p. 323, question 1, names both Prayer II and Prayer IV.",
+      "repair_target": "synthesis",
+      "required_result": "Mark the applicable alternatives in their inventory rows in ordinary language. Use the short appendix to distinguish the Roman Gradual and the two Advent sets of the Simple Gradual, its alleluiatic psalm or shorter Alleluia before the Gospel, and its common Communion choices of Psalm 33 (Hebrew 34), the living-bread antiphon with the shepherd psalm, Mary's canticle, and Ubi caritas. Explain that Prayer II may use its own Preface and Prayer IV requires its own. A short phrase per option will suffice. Preserve the four-page opening and the local uncertainty.",
+      "severity": "blocking"
+    },
+    {
+      "id": "SYN-PROSE-004",
+      "location": "sections/synthesis-04-themes.tex:13 and sections/synthesis-05-commentary.tex:6,24,32",
+      "problem": "The commentary repeatedly interrupts a concrete explanation to tell readers in general terms what they have learned or how much care they should take. Examples are \u201cthe reader knows how much is to be learned,\u201d \u201cThere is history behind that last mention of mercy just as there is history behind the wedding clothes,\u201d and \u201cIt will take considerable care to hear the two testimonies accurately.\u201d The close of the themes paragraph likewise repeats that the difference depends on the chant after already explaining both choices. The surrounding sentences supply the actual distinctions.",
+      "repair_target": "synthesis",
+      "required_result": "Cut the redundant comments and move directly from the evidence to the inference. At commentary line 6, the transition could read, \u201cGod sent John. Like the mountain at sunrise, John can show his hearers light he has received.\u201d At line 24, \u201cMary remembers God's promise to Abraham and his descendants. Isaiah promises that the mourners of Zion will rebuild their ruined cities and that the nations will recognize their descendants.\u201d At line 32 the two sentences beginning \u201cAt Nazareth\u201d and \u201cAt the Jordan\u201d already explain precisely how the testimonies differ.",
+      "severity": "blocking"
+    },
+    {
+      "id": "SYN-NAZARETH-005",
+      "location": "sections/synthesis-05-commentary.tex:28, final two sentences",
+      "problem": "The phrase \u201cthat knowledge becomes their reason for questioning how he can make such a claim at home\u201d assigns the Nazareth congregation a motive more confidently than the cited narrative or the expansive study does. Luke 4:22 reports their wonder and their question about Joseph. Jesus then anticipates their demand for deeds like those at Capernaum. The explicit anger follows his examples of the widow and Naaman in verses 25\u201328.",
+      "required_result": "Use the reported question about Joseph and, if needed, Jesus' answer about a prophet's reception at home. His neighbors' familiarity and the envoys' knowledge of John's baptism still make the comparison intelligible.",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 0,
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "postconciliar",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "offerings",
+            "preface",
+            "communion",
+            "after-communion",
+            "advent-blessing"
+          ],
+          "key": "concise-inventory",
+          "kind": "front-matter",
+          "path": "sections/synthesis-01-inventory.tex",
+          "references": []
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "offerings",
+            "preface",
+            "communion",
+            "after-communion",
+            "advent-blessing"
+          ],
+          "key": "concise-overview",
+          "kind": "front-matter",
+          "path": "sections/synthesis-02-overview.tex",
+          "references": []
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "offerings",
+            "preface",
+            "communion",
+            "after-communion",
+            "advent-blessing"
+          ],
+          "key": "concise-chronology",
+          "kind": "front-matter",
+          "path": "generated/scriptural-date-location-page.tex",
+          "references": [
+            "research/chronology-annotations.tex",
+            "research/chronology-table.tex"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "offerings",
+            "preface",
+            "communion",
+            "after-communion",
+            "advent-blessing"
+          ],
+          "key": "concise-themes",
+          "kind": "front-matter",
+          "path": "sections/synthesis-04-themes.tex",
+          "references": []
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "offerings",
+            "preface",
+            "communion",
+            "after-communion",
+            "advent-blessing"
+          ],
+          "key": "concise-commentary",
+          "kind": "integrated-commentary",
+          "path": "sections/synthesis-05-commentary.tex",
+          "references": [
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [],
+          "key": "concise-apparatus",
+          "kind": "terminal-apparatus",
+          "path": "sections/synthesis-90-apparatus.tex",
+          "references": []
+        }
+      ],
+      "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b",
+      "element_keys": [
+        "entrance",
+        "collect",
+        "first-reading",
+        "psalm",
+        "second-reading",
+        "acclamation",
+        "gospel",
+        "offerings",
+        "preface",
+        "communion",
+        "after-communion",
+        "advent-blessing"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "Augustine of Hippo",
+            "John Chrysostom",
+            "Thomas Aquinas",
+            "Ambrose of Milan"
+          ],
+          "carrying_authors": [
+            "Augustine of Hippo",
+            "John Chrysostom"
+          ],
+          "component_keys": [
+            "witness-to-the-light"
+          ],
+          "element_keys": [
+            "entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "offerings",
+            "preface",
+            "communion",
+            "after-communion",
+            "advent-blessing"
+          ],
+          "key": "witness-to-the-light",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ],
+          "title": "Why the light has a witness"
+        },
+        {
+          "authors": [
+            "Jerome",
+            "Thomas Aquinas",
+            "Ambrose of Milan",
+            "Bede",
+            "John Chrysostom"
+          ],
+          "carrying_authors": [
+            "Jerome",
+            "Thomas Aquinas"
+          ],
+          "component_keys": [
+            "clothed-in-salvation"
+          ],
+          "element_keys": [
+            "entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "offerings",
+            "preface",
+            "communion",
+            "after-communion",
+            "advent-blessing"
+          ],
+          "key": "clothed-in-salvation",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ],
+          "title": "The people dressed for a wedding"
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-chronology",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b",
+    "files": {
+      "src/common/chronology-comparison-table.tex": "ae9672c312eb8243a94716a0c149cb816760b5c5fe536f3370e35ca7f0bb4e76",
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/preamble.tex": "93c252c481a4938db4b70b9f09a0edeaa667a0db8bf94e643caa07e7f2b34619",
+      "src/common/propers-format.tex": "7fd57a91416b5e024011f781e2f124fa2fe07132fbec315abb6f5c0c323ceeec",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b/generated/scriptural-date-location-page.tex": "7ad76288cc772fa35ca04c1227ef03e2a36b80ec5e30a700ecf8a63ccd3febcb",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b/research/chronology-annotations.tex": "2e8455fe76f403e54e4ba48145f747e4dadba0ba70936595e70b25ef1c362999",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b/research/chronology-table.tex": "3ea28b8839882c70ab339d61603cc057452297a99044bdc7437912d8f32dd138",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b/research/interpretations.md": "1c5ce6512a8ee6adaad0c0b3cf00ff7d9d21b94160df9ea44b17ccc16104575d",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b/sections/synthesis-01-inventory.tex": "09da4a08b2919f19ec91f7525b16893933778c6dfd8fdcd95dcf3df3af785a15",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b/sections/synthesis-02-overview.tex": "983fb13c8f258be8a3912ed0a4ec93d4e89a7f11e71683485b9e7bc880245527",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b/sections/synthesis-04-themes.tex": "75a016497857f1da35283e3719f266f1b72959dc1b7e2774e41f843d3f36f45d",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b/sections/synthesis-05-commentary.tex": "149df57b6564eca286e58dee68c0987c508f03ce1ee88104e8e389dff1fda969",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b/sections/synthesis-90-apparatus.tex": "3a4563efb2252b117f0425961a8c37b45f00edf6d05a9ed74652d4346c304e36",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b/synthesis.tex": "19efaa00e8db07daf1f4c604f795fcd52005cc25be24b9cba82ca48516ba7ddf"
+    },
+    "generation_provenance": {
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "20",
+            "81d5ea24d5b46f918fcf703ca2c7f13dd9b7154fa34b674219fac23785449f64",
+            "31147b2117c42595",
+            "2814a0bc01126b31684e72ff8b32fce048da606a",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "provider": "gpt",
+    "review": "synthesis",
+    "schema": 1
+  },
+  "stage": "synthesis-review",
+  "summary": "In the Third Sunday of Advent, Year B concise study, John can testify because the Word gives him light and his hearers need a human witness, while Zion and Mary can give thanks together because the gift received by one reveals God's generosity to others. Comparison with the expansive study and the cited witnesses identified four required synthesis repairs, while the ten-page working proof placed John's interview at Bethany beyond the Jordan, with its date unresolved and the Gospel's composition dated separately."
+}
