@@ -2,13 +2,13 @@ migration_ledger_schema = 1
 record_type = "reviewed-source-family-migration-ledger"
 audited_on = "2026-12-02"
 inventory_path = "src/sources/inventories/publications-v1.toml"
-inventory_snapshot = "sha256:89dc1f49efd0952ffb16544200304491d57f020f50dcdee1207a35b842b19edb"
+inventory_snapshot = "sha256:893c6b50288e55dbd5db60f9e06c6cb82eba70271d33b7aa2b47cf22428e0989"
 classification_review_path = "src/sources/inventories/classification-review-v1.toml"
-classification_snapshot = "sha256:6dae99e0c80710a6f685926128c3531d4b3e72e3ac552ab72a97c68d3a300f8c"
-canonical_catalog_snapshot = "sha256:bbf91f9a8650e236deb2c504bb72f52a6e6b0a3791cbcc55f631f16aaf77bfba"
+classification_snapshot = "sha256:bb4c52288e15821972c3a4cd2357163441a5766e7bed44d3b26129e8ad8dc5db"
+canonical_catalog_snapshot = "sha256:6cd4380ea1af9a23d169cc15c7a39d7b00a91108601b25074a27fd4834030d9e"
 coverage_granularity = "owner-record-family"
 atomic_citation_coverage = false
-snapshot = "sha256:a9b365b895855e0eda64552d006f89064eb6e51e877a85609bf02817b86fd17e"
+snapshot = "sha256:1e03f0027f103576bee3ced9efd40954a75f74017ce0d23b107446c46da80035"
 families = []
 
 [[review_units]]
@@ -657,6 +657,11 @@ surface_snapshot = "sha256:e7262989f10a03d009955f91f96704eecf20782bdf2c6cf815b9e
 review_state = "pending"
 
 [[review_units]]
+owner_id = "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b"
+surface_snapshot = "sha256:1949f241d4f870c5f6dd2932c2e71ab035799204c31a0db3ab85933612076cc9"
+review_state = "pending"
+
+[[review_units]]
 owner_id = "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s26-most-holy-trinity-year-a"
 surface_snapshot = "sha256:9f260deba19fcd70216812c5fe37d630b4618faa92c2c051ccfd885700379db0"
 review_state = "pending"
@@ -798,7 +803,7 @@ review_state = "pending"
 
 [[review_units]]
 owner_id = "owner.liturgy.roman-rite.postconciliar.roman-missal-third-edition-en-us-2011-propers"
-surface_snapshot = "sha256:8ed32f56acb5d9372b1d4ee5b7e4083abc2449682e526bdc43873fe4fd9b4951"
+surface_snapshot = "sha256:dc43409a4d8d773c221b77fe7238bd090645379106d1d4517fc5a83914e44c3f"
 review_state = "pending"
 
 [[review_units]]

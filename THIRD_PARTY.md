@@ -110,6 +110,30 @@ with the University of Zurich Corpus Corporum encoding note that identifies the
 encoder rather than the text. Those derivatives are transcriptions of a web
 witness of the printing and not collations against the printed column.
 
+Origen’s *Commentary on John* is retained in the University of Leipzig’s
+First1KGreek transcription of Erwin Preuschen’s 1903 Greek edition. Digital
+Divide Data corrected and encoded the text under project principals Gregory
+Crane and Monica Berti. The TEI header credits Matt Munson, Annette Geßner,
+Thibault Clérice, Bruce Robertson, Greta Franzini, and Simona Stoyanova in
+their project roles, names the European Social Fund Saxony as funder, and
+records Jack Duff’s 2016 revision. The full XML preserves that header. The
+separate excerpt of VI.204 removes empty editorial milestones and normalizes
+whitespace. The digital edition and its excerpt carry the same attribution
+and ShareAlike terms. [First1KGreek source file](https://github.com/OpenGreekAndLatin/First1KGreek/blob/ed91552c52530c8f5a3ddf2dd767e899372a804c/data/tlg2042/tlg005/tlg2042.tlg005.1st1K-grc1.xml)
+and [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+
+The Latin Wikisource contributors identify Corpus Corporum and Migne’s
+1845 printing as the sources for books X and XVII of Jerome’s *Commentaria
+in Isaiam*. Triptych retains the complete raw wikitext of each book.
+Three excerpts preserve the Latin lemmata, printed variants and commentary
+on Isaiah 35:3–10, 61:1–3 and 61:10–11. They omit the embedded column
+numbers. The ancient Latin and the historical printing are public domain
+in the United States. The contributor editions and their excerpts carry
+the Wikisource attribution and ShareAlike terms.
+[Book X, revision 229795](https://la.wikisource.org/w/index.php?title=Commentaria_in_Isaiam_%28Hieronymus%29/10&oldid=229795),
+[book XVII, revision 229802](https://la.wikisource.org/w/index.php?title=Commentaria_in_Isaiam_%28Hieronymus%29/17&oldid=229802)
+and [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+
 The retained University of Leipzig/OpenGreekAndLatin CSEL 40.1--40.2 TEI files
 are governed by their recorded [Creative Commons Attribution-ShareAlike 4.0
 International License](https://creativecommons.org/licenses/by-sa/4.0/), not
