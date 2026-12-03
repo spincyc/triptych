@@ -1,0 +1,34 @@
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[[structure]]
+role = "review-dependencies"
+source = "research/review-dependencies.toml"
+
+[[structure]]
+role = "chronology-inputs"
+source = "research/chronology-inputs.toml"
+
+[document]
+type = "proper-study-v1"
+title = 'Third Sunday of Advent'
+source-line = 'Roman Missal, Third Edition --- United States, Year B'
+running-head = 'Third Sunday of Advent, Year B'
+
+[document.main]
+pdftitle = 'Third Sunday of Advent, Year B: The witness at the Jordan and the joy of Zion'
+pdfsubject = 'Study of the United States Mass for 13 December 2026'
+subtitle = 'The witness at the Jordan and the joy of Zion'
+occasion-line = '13 December 2026'
+front = 'none'
+body = [
+  { component = 'opening' },
+  { component = 'study-map' },
+  { component = 'texts' },
+  { component = 'treatment' },
+  { component = 'witness-to-the-light' },
+  { component = 'clothed-in-salvation' },
+  { component = 'comparison' },
+]
+apparatus = [{ component = 'apparatus' }]
