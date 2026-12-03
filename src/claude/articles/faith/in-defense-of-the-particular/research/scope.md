@@ -1,82 +1,56 @@
-# In Defense of the Particular — Research Scope and Qualification Record
+# Scope — In Defense of the Particular
 
-## Governing question and document identity
+Rewritten 2026-12-03, and revised the same day after the cold review in
+`cold-review.md`. The earlier edition (about 43,000 words on eight source entries) is
+replaced whole; none of its prose is kept.
 
-This record supports `src/claude/articles/faith/in-defense-of-the-particular/main.tex`.
+## Governing question
 
-- **Provider and collection:** Anthropic Claude; faith and theology articles.
-- **Genre and profile:** discursive philosophical- and dogmatic-theological article; `guidance/articles.md` governs.
-- **Series relation:** a standalone article. It shares its leaf ID and subject with the GPT edition at `src/gpt/articles/faith/in-defense-of-the-particular/` but is an independent work: its research, structure, argument, and prose were produced without reading that edition's section prose.
-- **Language, rite, jurisdiction, and currentness:** English; no liturgical rite, civil jurisdiction, canonical jurisdiction, mutable law, or territorial discipline governs the argument. Identified online witnesses were checked on 2026-07-24 (first edition) and 2026-07-25 (deepened edition).
-- **Intended reader:** an intellectually serious Christian, or a reader considering the Christian claim, who can follow a metaphysical distinction but is not presumed to know scholastic terminology.
-- **Governing question:** does the concrete particularity of the biblical economy — one chosen people, one incarnate life, instituted material sacraments, personal address — degrade the universality proper to God, as the objection tradition running from Celsus through Spinoza, Lessing, and Kant to contemporary religious pluralism contends?
-- **Thesis:** the objection rests on the false premise that generality is the divine mode. Only particulars exist concretely; abstraction is the finite knower's economy, not the infinite knower's grandeur; God knows and sustains every singular directly and is in no genus; biblical election is expressly gratuitous and ordered to all nations; the Incarnation could not have been general without being nothing, and its one assumed body grounds the Son's union "in some fashion" with every human being; the sacraments prolong the same concrete style; and the economy's end is particularity perfected (the white stone of Apocalypse 2:17), because love — unlike law — is of particulars.
-- **Argumentative limit:** the article establishes coherence and retrospective fittingness, not occurrence. It does not prove the Incarnation or Resurrection from metaphysics, adjudicate among claimed revelations, resolve the Quirinius census question, or supply the act of faith.
-- **Defense structure (2026-07-26 four-front expansion):** the study is organised as a defense on four independent fronts, each stated in its best proponents, answered as far as the evidence carries, and closed with a labelled project-synthesis block (judgment; reasons; strongest surviving counterargument; the finding that would overturn it). (1) *Metaphysical* — Plato (Phaedo 74–75; Republic V) and Aristotle's aporia (Metaph. B, Z 13, Z 15, M 10) stated as the strongest case against the particular, then answered from Aristotle's own potency/act distinction at M 10; Thomist, Scotist, and Ockhamist accounts of individuation shown to converge on the one premise used. (2) *Historical* — Lessing read whole at the Lachmann–Muncker edition (pp. 3, 4, 5, 7), Strauss's "not wont to lavish all its fulness on one exemplar" (Eliot tr., §151), and Troeltsch's criticism/analogy/correlation (GS II 730–736; Absolutheit 29, 38, 49); answered with Kierkegaard read at the SKS Danish (Smuler motto, Mellemspil, chs. IV–V; Efterskrift II.i.2 and II.ii.2), with the express refusal of Kierkegaard's price. (3) *Pluralist* — the argument from the accident of birth stated at full strength as the article's own reconstruction; magisterial answer extended to Redemptoris missio 5–6, 28, 55–56 and the 2001 Dupuis notification. (4) *Cosmic* — Paine (Age of Reason I.xiii, xvi) at full strength; the astronomical premise shown to be ancient (Boethius II pr. 7 from Ptolemy); Chalmers's Discourses I and IV as the tradition's best answer; the evidential form of the objection marked as an unanswered residue belonging to natural theology rather than to this argument.
-- **Recorded residues (2026-07-26):** two, both marked at their own fronts and repeated in the terminal synthesis. On the historical front, that the assent asked exceeds what historical evidence alone licenses — a difficulty not about particularity, since a general revelation known by report would stand in the same position, and one the tradition answers by grace rather than by argument. On the pluralist front, that the distribution of religious conviction by birthplace is explained as well by cultural transmission as by election. Neither is a concession that the objection from particularity succeeds.
-- **Intended literary movement:** the offense at Nazareth (Matt 13:55–57; Mark 6:3–5; John 1:46) opens the pressure; the objection is stated at full strength as a genealogy in four historical voices plus its contemporary form (Celsus's frogs and his providence-of-the-whole, superintendents, one-corner, and immutability arguments; Spinoza's dissolution of election; Lessing's ditch with its structure laid out; Kant's vehicle-and-husk program); the metaphysical section inverts the abstraction premise and adds individuation, the dignity of the person, and the act-of-being intimacy argument; election, Incarnation, and sacraments each answer objectors in turn (Spinoza in the election section, Celsus's "nobler instrument" and one-corner through Athanasius and Origen, Lessing and Kant through the Paschal-presence and gift-versus-obligation arguments); the new penultimate section answers the pluralist hypothesis and quotes Dominus Iesus as the magisterial answer; the close names the deepest premise (perfection as generality) and ends at Rev 2:17. The conversational analogies (form letter, letter-to-everyone, doctor at the ditch, sunrise versus rations) are project synthesis and carry no evidential weight.
+How does the God who causes everything act through one people, one Incarnation,
+particular sacraments, providence and the neighbour at hand?
 
-## Terms fixed for this study
+## Reader
 
-- **Particular** means concrete, singular, determinate, historically located: this person, people, body, act, sign. It is predicated of creatures, divine actions, and Christ's assumed humanity, never of God as a class member.
-- **Abstract universal** means a common nature as object of thought; **universal cause** means God as giver of being to every creature. The article's central distinction is that the second does not entail generality as God's mode of relating to creatures.
-- **Scandal of particularity** is a received modern theological label for the objection, used as such and not as a scriptural or magisterial category.
-- **Flight into abstraction** is the article's editorial name for the preference for a non-landing God; not a canonical classification of any thinker.
-- **Election** means gratuitous divine choice conferring vocation and mission; not antecedent merit, not exclusive divine concern.
+A Catholic who has met the objection, or felt it. The essay is written to be read
+aloud, from within the Catholic tradition. Each claim carries its authority in one
+clause; the appendix weighs the source classes.
 
-## Included scope
+## Order of claims
 
-1. the Nazareth pericope (Matt 13; Mark 6) and Nathanael's question as the native form of the objection;
-2. the objection worked as a genealogy: Celsus at depth (Contra Celsum IV.3–7, 14, 23, 99; V.25–26, 41–42; VI.78–79, with Origen's replies), Spinoza (TTP ch. 3 read whole), Lessing (1777; German quoted from the Lachmann–Muncker critical edition, vol. 13, with the 1777 first printing not inspected), and a Kant subsection (Religion, books III–IV, Semple 1838);
-3. the Thomistic account of universals, abstraction, divine knowledge of singulars, particular providence, God outside every genus and innermostly present (ST I.8.1), individuation by designated matter (De ente; ST I.50.4 as consistency test), the Scotist haecceitas at reported level, and the person as the summit of created perfection (ST I.29.1, 3), with participation and analogy borrowed from the companion studies by cross-reference;
-4. election's self-announced gratuity and outward ordering worked through the patriarchal narrowing (Gen 12; 17; 25:23; 28:13–14), Deut 7:6–8 in context, Deut 10:14–19, and the prophets (Amos 9:7–8; Isa 49:1–7);
-5. the Incarnation's datedness (John 1:14; Gal 4:4–5; Luke 2:1–2; 3:1–2), the genealogies as theology (Matt 1; Luke 3:23–38), Athanasius's reply to the "nobler instrument" objection, Origen's answer to the one-corner objection, Irenaeus on real flesh, Aquinas on the assumption's individual term and on fittingness, and Gaudium et spes 22;
-6. the sacramental economy as continued particularity (Leo, Sermo 74.2; CCC 1084–1085 and 1145–1152; ST III qq. 60–61 at depth; III.75.1 and III.76.3 as the Eucharistic limit case; Eph 4:4–6 and baptism as the Church's particularity);
-7. the contemporary pluralist form of the objection (Hick at a named reported ceiling) and the magisterial answer (Dominus Iesus 2000, quoted exactly);
-8. the risen Christ's particularity (John 21) and Rev 2:17 as the economy's terminal image;
-9. terminal apparatus: an objections synopsis table (objector, century, form, where answered), the scope appendix, and references.
+1. Naaman makes the two complaints the rest of the essay answers: a messenger
+   instead of the prophet, and this river instead of any river. The Roman Mass
+   has read him beside Luke 4 since at least the early ninth century.
+2. Providence reaches each individual because God's causing does (I, q. 22, a. 2);
+   Jerome on the gnats is the genuine contrary voice.
+3. Israel's election is gratuitous and for all nations (Deut 7 and 10; Amos; I-II,
+   q. 98, a. 4).
+4. Romans 9–11: the remnant, the offence that brought salvation to the Gentiles, the
+   mystery, and mercy on all. Origen gives Celsus the same answer (VI.80). *Nostra
+   aetate* 4 and *Catechism* 674 carry the Church's teaching, and Acts 4:12 the one
+   Saviour.
+5. One Incarnation for all: Athanasius's city, and the grain of wheat in John 12.
+6. Those who died before Christ: the descent into hell (*Catechism* 633–635), then
+   *Lumen gentium* 14 and 16 on those who have not known the Gospel.
+7. Rousseau and Lessing at their strongest, with Lessing's accidental truths of
+   history; the authority of God who reveals (*Dei Filius* 3), Augustine on Scripture
+   (*Confessions* VI.5), the Church as a present sign, and the Samaritans of John 4.
+   Saul, whom God taught without a man, and Cornelius, whom Peter taught.
+8. Sacraments by institution; Christ's baptism gives power to all waters (III, q. 78,
+   a. 5); Naaman in the Jordan and Saul in Damascus.
+9. The neighbour by a sort of lot, with II-II, q. 26, a. 6; Lessing's letters of gold
+   and Augustine's reply; Martin at Amiens.
 
-## Excluded scope
+## Exclusions
 
-A complete natural theology; proof of the Resurrection; treatises on revelation, Christology, Israel and the Church, theology of religions as a discipline, sacramental validity or the exposition and defense of Eucharistic doctrine (the deepening quotes ST III.75–76 for fittingness and structure only); the history of the Quirinius census problem and the Lucan synchronisms; harmonization of the genealogies; the herem commands of Deut 7:1–5 (noted and excluded); the dogmatic questions opened by Rom 9's use of Gen 25:23; adjudication of the Thomist–Scotist individuation dispute; collation of Kant's German, Hick's texts, or Scotus's texts (all engaged at stated ceilings); comparative religion; adjudication of individual salvation. The article does not defend nominalism or nationalism, does not treat Israel as a discarded instrument, does not convert universal salvific scope into universalism, and does not present fittingness as demonstration.
+- The argument of the trilogy *The Creature Before God* (conservation, religion and
+  debt, last end) is not repeated.
+- The problem of evil, predestination *de auxiliis*, proofs of the Resurrection, the
+  observance of the Law of Moses after Christ, Troeltsch, Strauss, Kierkegaard,
+  religious pluralism and the size of the universe are left out.
+- No prayer is composed or translated.
 
-## Authority classes and boundaries
+## Rights
 
-- **Sacred Scripture:** governs the pattern claims; quoted briefly from the identified public-domain Douay–Rheims (Challoner) witness.
-- **Ecumenical council:** Gaudium et spes 22 governs the universality-through-particularity claim, with its qualifier ("in some fashion") preserved.
-- **Catechetical synthesis:** CCC 1084–1085 governs the sacramental-economy claims.
-- **Patristic witness:** Origen/Celsus, Irenaeus, Athanasius, Leo; reception witnesses, not mechanical authority counts. Athanasius's cosmic-Word argument is noted as ad hominem to interlocutors granting the premise.
-- **Thomistic theology:** ST I q. 3 aa. 5, 8; q. 14 a. 11; q. 22 a. 2; q. 86 a. 1; III q. 1 a. 1; q. 4 aa. 4–5; q. 60 aa. 4–5. School positions adopted and argued, not dogmas.
-- **Objection sources:** Celsus (as reported), Spinoza (Elwes translation), Lessing (German wording from Lachmann–Muncker vol. 13; project working renderings labeled), Kant (Semple 1838). Their governing premises are identified, not conceded.
-- **Project synthesis:** the argumentative ordering, the inversion of the abstraction premise, the doctor/form-letter/breakfast observations, and the reading of Rev 2:17.
-
-## Material qualifications
-
-See the rendered `Scope, Method, and Qualifications` appendix, which carries the full list; the consequential ones are: fittingness is retrospective only; the moderate-realist framework is a school position; no suffering-to-guilt inferences; election coherence does not identify the true revelation; Israel's election is irrevocable and the Israel–Church relation is not adjudicated; GS 22's modality is preserved; sacramental making-present is not repetition; the Lessing verification limit is disclosed; Celsus survives only as quoted; the closing section is theological reading, not authorial-intention exegesis.
-
-## Rights and quotation boundary
-
-Quotations are brief and argument-driven: short Douay–Rheims clauses; short phrases from public-domain ANF/NPNF translations (Crombie; Roberts–Rambaut; Robertson; Feltoe) and the English Dominican Summa; one Latin clause from Corpus Thomisticum; short official-English phrases from vatican.va (GS 22, CCC 1084–1085); short Elwes phrases from Project Gutenberg; two short German sentences of Lessing from the public-domain Lachmann–Muncker edition, with labeled project working renderings. Scripture, official texts, source wording, and third-party translations retain their own status and are not offered under the project's CC BY 4.0 license. No bulk text, scan, OCR corpus, image, or third-party typesetting is reproduced.
-
-## Review and publication state
-
-- Completed for the first edition (2026-07-24): profile routing; claim-driven source selection; exact-locus checks recorded in `research/source-audit.md`; internal consistency review of metaphysical, Christological, Israel-related, sacramental, and rights boundaries; verification that the main argument is complete without the endnotes; multipass build with clean fatal-error, undefined-reference, and layout scans; raster review of every rendered page.
-- Completed for the deepened edition, first pass (2026-07-25): the same audit applied to every addition — the genealogy section (Celsus at depth, Spinoza whole-chapter, the Lessing ceiling re-tested, the new Kant subsection at the Semple witness), the individuation and person material with its reported-ceiling Scotus subsection, the expanded scriptural economy with the herem and Rom 9 boundaries recorded, the expanded sacramental section with the Eucharistic-doctrine boundary stated, the new pluralism section with Hick at a named reported ceiling and Dominus Iesus quoted exactly at the official witness, and the objections synopsis table; new bindings with checked locus grammar (ST Prima Pars additions; CCC 1145–1152; Dominus Iesus via newly registered work and edition records; ANF vol. IV as context); source-library validation clean; two-pass direct pdflatex build with clean log (no errors, no overfull or underfull boxes, no undefined references); raster review of every rendered page of the deepened edition.
-- Completed for the deepened edition, second verification pass (2026-07-25, this revision; the first pass's records were treated as unverified claims until re-checked): every direct quotation in the rendered article re-extracted and matched string by string against freshly retrieved witnesses, with paragraph and chapter attributions independently confirmed for Dominus Iesus, the Catechism, Contra Celsum, and the Summa; three corrections made and recorded in `research/source-audit.md` without removing the prior trail — the Summa I.14.11 quotation (a spurious "must"), Schumann's title in the Lessing note, and the Lessing text itself, whose secondary-witness ceiling was lifted by locating the Lachmann–Muncker critical edition, vol. 13, so that the German Wikipedia witness is no longer relied on anywhere; one editorial imprecision fixed (a miscount of adjectives quoted from Dominus Iesus 15); registered source records confirmed on disk with every bound locus checked against its work record's locus grammar; `scripts/check-generation-metadata` and `python3 scripts/source-library validate` clean; two-pass direct pdflatex build with a clean log (no errors, no warnings, no overfull or underfull boxes, no undefined references); 32 rendered pages, every one raster-reviewed. Not installed to `doc/`; no commit made.
-- Completed for the four-front expansion (2026-07-26): every new source downloaded whole and read locally rather than through a summarising fetch; quotations extracted verbatim from the downloaded bytes; rights status determined and recorded for each witness (public domain by age for Plato/Jowett, Aristotle/Ross, Lessing, Strauss/Eliot, Troeltsch, Paine, Boethius/James, Chalmers; CC0 for the Søren Kierkegaards Skrifter electronic text; lending-restricted and therefore treated as in copyright and unused for Swenson 1936, Swenson–Lowrie 1941, and Hick's *God and the Universe of Faiths*). Every scriptural quotation in the article re-verified against the registered Douay–Rheims verse text held under `src/sources/works/english-college-of-douay/douay-rheims-bible/` (Challoner revision, Project Gutenberg ebook 1581, tracked verse-per-line derivative); all matched except Genesis 12:3, where the registered edition preserves the older Challoner "all the kindreds of the earth" against the American edition's "all the kindred of the earth" — the article was corrected to the registered reading and the divergence reported at its locus. Negative results recorded: the Oxford printing of Ross's Aristotle could not be collated (the 1928 second-edition scan's OCR is unusable for the passages quoted); the public-domain Vivès printing of Scotus, *Opera omnia* tom. XII, was located and confirmed to contain Ordinatio II dd. 3–14 with d. 3 q. 1 opening "Utrum materialis substantia ex se sit singularis", but its OCR is too corrupt for verbatim Latin, so Scotus remains at a reported ceiling; no text of Ockham was collated; Hick's own works could not be read; Strauss's German was not collated; Troeltsch page attributions rest on running heads, several optically damaged. Two-pass build with a clean log (no errors, no overfull or underfull boxes, no undefined references); 56 rendered pages, every one raster-reviewed; web-edition conversion clean. Not installed to `doc/`; no commit made.
-- Outstanding: independent philosophical, biblical, patristic, dogmatic, Christological, sacramental, Jewish–Christian, theology-of-religions, literary, pastoral, and ecclesiastical review. No imprimatur, nihil obstat, or other ecclesiastical approval is claimed.
-- Production state: not installed to `doc/`; build outputs remain under ignored `build/`.
-
-## Research-staleness verdict — 2026-07-26
-
-Both candidates and the changed Catechism, Scripture, Irenaeus, Aquinas, and
-paired inputs were compared. They strengthen provenance but require no material
-correction. The retitled identity *In Defense of the Particular* remains exact.
-This edition is ready for rebaselining.
-
-## Research-staleness verdict — 2026-07-27
-
-The three treatments were compared against new Eucharistic loci in the
-Catechism and Aquinas and additional Irenaeus passages. They reinforce bounded
-themes without altering the incarnation, election, sacramental, or pluralism
-arguments. No consequential claim changes; no material change.
+Quotations are from public-domain texts or are brief quotations of the Holy See's
+English. Restricted pages are identified by digest and not kept. The article's own
+translations are listed in its appendix.

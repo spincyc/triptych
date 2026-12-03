@@ -1,58 +1,404 @@
-schema = 1
+# Source bindings for In Defense of the Particular (Claude article), rewritten
+# 2026-12-03 and revised the same day after a cold review. Page images, verse text
+# and official pages whose bytes were fetched or compared on that day carry the
+# verified state; transcriptions read at the loci named carry inspected.
+
+schema = 2
 record_type = "bindings"
 document = "articles/faith/in-defense-of-the-particular"
 
 [[bindings]]
-source_id = "edition.catholic-church.catechism.english-vatican-web-2026-07-23"
-loci = ["1084-1085"]
-role = "textual-control"
-states = ["cataloged"]
-context = "The official English Catechism controls the sacramental-economy claims: perceptible signs accessible to human nature, and the Paschal mystery's unique refusal to remain in the past. The publication-local audit checked the exact paragraphs at the vatican.va IntraText English witness on 2026-07-24 but retained no exact artifact fingerprint, so this binding claims catalog identity only."
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-01-genesis-4f9a0975"
+loci = ["Gen.12.3"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-03"
+source_fingerprint = "sha256:aba8e34331af3fc19e272bdef11140f842ca4e75fb2d097f1c8211b637d4fe94"
+context = "Douay-Rheims Bible, Challoner revision: verse text quoted in the body."
 
 [[bindings]]
-source_id = "edition.second-vatican-council.gaudium-et-spes.english-vatican-web-2026-07-23"
-loci = ["22"]
-role = "textual-control"
-states = ["cataloged"]
-context = "Gaudium et spes 22 controls the claim that by his Incarnation the Son united himself in some fashion with every man, with the conciliar qualifier preserved. The publication-local audit checked the paragraph at the official vatican.va English page on 2026-07-24 without pinning an artifact fingerprint."
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-05-deuteronomy-c99711de"
+loci = ["Deut.7.7-8", "Deut.10.14-19"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-03"
+source_fingerprint = "sha256:0d26c51a579102bfca198ef65eb9bdf23f21f93834ddb3582b391fb0eacb8c98"
+context = "Douay-Rheims Bible, Challoner revision: verse text quoted in the body."
 
 [[bindings]]
-source_id = "edition.thomas-aquinas.summa-theologiae.leonine-v4-1888"
-loci = ["I.3.5.corpus", "I.3.8.corpus", "I.8.1.corpus", "I.14.11.corpus", "I.22.2.corpus", "I.29.1.corpus", "I.29.3.corpus"]
-role = "context"
-states = ["cataloged"]
-context = "The registered Leonine edition (vol. 4, ST I qq. 1-49) identifies the work behind the Prima Pars loci used for God outside every genus, God innermostly present as giver of being, knowledge of singulars, particular providence, and the person as subsistent individual (the 2026-07-25 deepening added I.8.1 and I.29.1, I.29.3). The publication-local checks were made against the public English Dominican translation and, for loci outside this volume's coverage (ST I q.50 a.4; III q.1 a.1; III qq.60-61, 75-76), the same translation with the Corpus Thomisticum Latin where noted in the audit; no facsimile inspection of the registered artifact is claimed. A second verification pass on 2026-07-25 re-checked every quoted clause at the English Dominican witness; one correction resulted, at I.14.11, and is recorded in the publication's source audit."
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-12-4-kings-3c335bd7"
+loci = ["4Kgs.5.1-17"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-03"
+source_fingerprint = "sha256:efb3355e6cddf94556d79ac1aad95f1609c59a6612c8a845975ac33a67b2a050"
+context = "Douay-Rheims Bible, Challoner revision: verse text quoted in the body."
 
 [[bindings]]
-source_id = "edition.irenaeus.adversus-haereses.roberts-rambaut-coxe-anf1-1887"
-loci = ["3.22.1-2"]
-role = "textual-control"
-states = ["cataloged"]
-context = "The registered ANF edition identifies the translation quoted for Irenaeus on real flesh from Mary and the became-what-we-are exchange formula. The exchange formula stands in the preface to Book V, a locus the registered work record's locus grammar cannot express; it is identified in the publication's source audit instead of a bound locus. The publication-local audit checked the New Advent transcription of this translation on 2026-07-24; no verification against the registered facsimile or OCR artifacts is claimed."
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-22-proverbs-e8c05f66"
+loci = ["Prov.16.33"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-03"
+source_fingerprint = "sha256:483bdfb997b52fe6fb5c5a8fe17893eca7b6ee57a54ae75da6c25b001a3b670c"
+context = "Douay-Rheims Bible, Challoner revision: verse text quoted in the body."
 
 [[bindings]]
-source_id = "edition.catholic-church.catechism.english-vatican-web-2026-07-25"
-loci = ["1145-1152"]
-role = "textual-control"
-states = ["cataloged"]
-context = "The 2026-07-25 deepening added the signs-of-the-covenant material: CCC 1145-1152 controls the three-strata account (signs of the human world, signs of the covenant, signs taken up by Christ, sacramental signs). The paragraphs were read at the vatican.va IntraText English witness on 2026-07-25; no artifact fingerprint was retained, so this binding claims catalog identity only. Re-verified in a second pass on 2026-07-25 against the same witness; all quoted wording matched."
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-27-isaias-7c9a1228"
+loci = ["Isa.49.6"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-03"
+source_fingerprint = "sha256:41639d5457be3a0a6446fe59d3c59c7561aacfef7bc43089f650a7353452bbf8"
+context = "Douay-Rheims Bible, Challoner revision: verse text quoted in the body."
 
 [[bindings]]
-source_id = "edition.holy-see.cdf-declaration-dominus-iesus-2000.english-vatican-web-2026-07-25"
-loci = ["2", "4", "6", "9-10", "13-15", "20-22"]
-role = "textual-control"
-states = ["cataloged"]
-context = "Dominus Iesus supplies the magisterial answer to the contemporary pluralist form of the objection, quoted exactly from the official vatican.va English page on 2026-07-25 (relativistic theories de iure, no. 4; completeness of the revelation of Christ, no. 6; the many-figures thesis stated and rejected, nn. 9-10; unicity and the refusal of vaguer terms, nn. 13-15; the Church, grace beyond her visible bounds, and the Lumen gentium 14 warning, nn. 20-22). Work and edition records were registered at catalog level for this deepening; no artifact fingerprint is claimed, and the AAS Latin governs. Re-verified in a second pass on 2026-07-25: every quoted clause was matched verbatim and located against the document's own paragraph markers, confirming each cited number."
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-35-amos-0f5aeaea"
+loci = ["Amos.3.2", "Amos.9.7", "Amos.9.10"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-03"
+source_fingerprint = "sha256:a3fb1da0ac072403500e8ed6793be6e051814e1ebbc1ab514496ba93d25fffaa"
+context = "Douay-Rheims Bible, Challoner revision: verse text quoted in the body."
 
 [[bindings]]
-source_id = "edition.ante-nicene-fathers.volume-4.buffalo-1885"
-role = "context"
-states = ["cataloged"]
-context = "The registered ANF volume IV edition identifies the translation (Crombie) quoted for Origen's Contra Celsum throughout the objection genealogy: IV.3-7, IV.14, IV.23, IV.99, V.25-26, V.41-42, VI.78-79. The registered work record is the anthology volume and carries no locus grammar for the ancient work printed within it, so the loci are identified in the publication's source audit rather than bound here. The publication-local audit checked the New Advent transcription of this translation on 2026-07-24 (IV.23) and 2026-07-25 (all remaining chapters); no verification against the registered edition's own artifacts is claimed. Re-verified in a second pass on 2026-07-25: every quoted clause was matched verbatim and located against the transcription's own chapter headings, confirming each cited chapter."
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-47-matthew-dd0ba183"
+loci = ["Matt.10.29", "Matt.15.22-28", "Matt.28.19"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-03"
+source_fingerprint = "sha256:ed47ecb092ecb6256fb84450e8ad39d0debf2efe6c65442199a76a7fb1a8b98b"
+context = "Douay-Rheims Bible, Challoner revision: verse text quoted in the body."
 
 [[bindings]]
-source_id = "edition.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581"
-loci = ["Gen.12.1-3", "Gen.17.4-7", "Gen.25.23", "Gen.28.13-14", "Deut.7.6-8", "Deut.10.14-19", "Is.49.1-7", "Amos.9.7-8", "Matt.1.1-16", "Matt.13.55-57", "Mark.6.3-5", "Luke.2.1-2", "Luke.3.1-2", "Luke.3.23-38", "John.1.14", "John.1.45-46", "John.21.9-15", "Gal.4.4-5", "Eph.4.4-6", "1Cor.1.22-25", "Apoc.2.17"]
-role = "textual-control"
-states = ["cataloged"]
-context = "The registered Douay-Rheims (Challoner) verse text controls every scriptural quotation in the article. On 2026-07-26 each cited verse was read directly from the edition's tracked verse-per-line artifacts on disk and matched against the rendered article. All matched except Gen.12.3, where this edition preserves the older Challoner reading 'all the kindreds of the earth' against the 1899/1914 American reading 'all the kindred of the earth' that the article had carried from drbo.org; the article was corrected to this edition's reading and the divergence is reported at its locus from the edition's registered american-edition-divergences table. Chapter and verse numbers are the Vulgate ones. This binding claims catalog identity at the edition level; the exact tracked verse-text artifacts read on that date, and the divergence correction, are recorded in the publication's source audit rather than pinned here."
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-49-luke-d8269c33"
+loci = ["Luke.1.32", "Luke.4.23-30", "Luke.10.29-37", "Luke.12.6"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-03"
+source_fingerprint = "sha256:b6acab91674d3bbe04726da30c835175a133104d3db53fcf3f8e45b1d5b4ba6e"
+context = "Douay-Rheims Bible, Challoner revision: verse text quoted in the body."
+
+[[bindings]]
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-50-john-27b8f3ed"
+loci = ["John.4.39-42", "John.12.12-25"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-03"
+source_fingerprint = "sha256:4498ea55e49e3577649969ed0bcf456423b8aec2f9edda55586c37190dfe77a4"
+context = "Douay-Rheims Bible, Challoner revision: verse text quoted in the body."
+
+[[bindings]]
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-51-acts-73f7a420"
+loci = ["Acts.4.12", "Acts.9.3-18", "Acts.10.1-48"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-03"
+source_fingerprint = "sha256:dd87be0f13bd98112feedd55e3532a9a4dcbbfe28dee45371197dbc842acd2da"
+context = "Douay-Rheims Bible, Challoner revision: verse text quoted in the body."
+
+[[bindings]]
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-52-romans-4d45c497"
+loci = ["Rom.9.2-16", "Rom.11.1-36"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-03"
+source_fingerprint = "sha256:1b6036a02c7bcc743d143f4f4e17bb6927cb1f4d8dfff9115aeb3250cf287c64"
+context = "Douay-Rheims Bible, Challoner revision: verse text quoted in the body."
+
+[[bindings]]
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-53-1-corinthians-ffc4f260"
+loci = ["1Cor.9.9"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-03"
+source_fingerprint = "sha256:86aa4aafa5cb1a66218d81b3f7735715d33eac0a1b62c9c471499728c0838a11"
+context = "Douay-Rheims Bible, Challoner revision: verse text quoted in the body."
+
+[[bindings]]
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-69-1-john-109bfb9f"
+loci = ["1John.4.9-20"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-03"
+source_fingerprint = "sha256:49cb9b0f5c004489d8ca8d01109560c49c03b9b6ef95aa7d441c06fb1d9bc9b1"
+context = "Douay-Rheims Bible, Challoner revision: verse text quoted in the body."
+
+[[bindings]]
+source_id = "artifact.catholic-church.missale-romanum.pustet-ratisbon-1862.missale-romanum-1862-text-f34bc7cf"
+loci = ["Feria II post Dominicam III Quadragesimae"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:efd4426beabe5385be4e5df4542255c488fe460dee069ab999231255702d5b0f"
+context = "The Mass that reads 4 Kings 5:1-15 and Luke 4:23-30 together."
+
+[[bindings]]
+source_id = "artifact.andre-wilmart.le-comes-de-murbach.1913-revue-benedictine-volume-30.ia-djvu-ocr-e3bbfad4"
+loci = ["item XLII", "page 29"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:5d250df571f670201375047ab174e19c28617fb45a3e6bfc01fdf0f2a576a808"
+context = "The Murbach list gives Naaman and Luke 4 for the same Monday, at Saint Mark; Wilmart dates the hand to the first years of the ninth century at the latest."
+
+[[bindings]]
+source_id = "artifact.ante-nicene-fathers.volume-3.ccel-web-2026-11-30.ccel-text-9299f3fa"
+loci = ["Tertullian, De baptismo 2"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:ca9be9b54efffc0238783b8cbfc37eba55d2ef759d86347290a3fd068e8b49d3"
+context = "On the simplicity of Baptism."
+
+[[bindings]]
+source_id = "artifact.ante-nicene-fathers.volume-4.ccel-web-2026-11-30.ccel-text-b9f385a0"
+loci = ["Origen, Contra Celsum IV.23; IV.99; VI.78-80"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:27e87be0c2cf31e80c6561e56973db5d150b90e01037b6ed592210686cafed37"
+context = "Celsus in his own words as Origen quotes them, and Origen's replies."
+
+[[bindings]]
+source_id = "artifact.nicene-and-post-nicene-fathers.series-1-volume-1.ccel-web-2026-10-13.ccel-text-21000696"
+loci = ["Augustine, Confessiones VI.5.7-8", "Augustine, Epistula 102.8-15"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:8107c8312db683f3a6bfab04fe1f0992df14d62972def172358894ca9f8ac889"
+context = "Belief about one's parents, and whose Scriptures they are; the question said to be Porphyry's and the reply to it."
+
+[[bindings]]
+source_id = "artifact.nicene-and-post-nicene-fathers.series-1-volume-2.ccel-web-2026-09-17.ccel-text-5c973fed"
+loci = ["Augustine, De civitate Dei X.29; X.32", "Augustine, De doctrina christiana, prologue 5-6; I.28.29"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:d48d0173d4a33ee386cf96d9ed5275e8d78c8871b318188acd35db8860611a11"
+context = "The letters of gold; Porphyry's universal way; Paul sent to Ananias and Cornelius to Peter; the sort of lot."
+
+[[bindings]]
+source_id = "artifact.nicene-and-post-nicene-fathers.series-1-volume-7.ccel-web-2026-09-17.ccel-text-266502c9"
+loci = ["Augustine, In Iohannis evangelium 15.33; 51.8-9"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:10294711891b3ca7163bf578e02d0a027dbd110257bdaf2fb0b89b65ffe858de"
+context = "The Samaritans, first by report and then by his presence; the two walls; the grain of wheat."
+
+[[bindings]]
+source_id = "artifact.nicene-and-post-nicene-fathers.series-2-volume-3.ccel-web-2026-11-30.ccel-text-2216b67e"
+loci = ["Rufinus, Expositio symboli 18"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:85c620b26bb3d2a695d3b01e2eb6c8b7722b1ed3a15b4004ea334ff73feeaae6"
+context = "Why the Creed names Pontius Pilate."
+
+[[bindings]]
+source_id = "artifact.nicene-and-post-nicene-fathers.series-2-volume-4.new-york-1892.ia-djvu-text-ae54c8ba"
+loci = ["Athanasius, De incarnatione 9.3-4, page 41"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:5354531f039ee8d7dbd731740d8cca901f9a882e3c0e0590973d2786d408f7a7"
+context = "The king who lodges in one house."
+
+[[bindings]]
+source_id = "artifact.nicene-and-post-nicene-fathers.series-2-volume-10.ccel-web-2026-10-13.ccel-text-14fa05cc"
+loci = ["Ambrose, De mysteriis 3.16-4.19"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:71c2da20461a210a60d7d1b536390ec6048ba02c13e0ded9ae509ae12ae1f926"
+context = "Naaman explained to the newly baptized."
+
+[[bindings]]
+source_id = "artifact.nicene-and-post-nicene-fathers.series-2-volume-11.ccel-web-2026-11-30.ccel-text-8b1206d4"
+loci = ["Sulpicius Severus, Vita Martini 3"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:e62e9360a68961c23fa8b4aefb637930818d3ae24d6a65595ef80154932b8e76"
+context = "Martin at Amiens."
+
+[[bindings]]
+source_id = "artifact.thomas-aquinas.summa-theologiae.2006-english-dominicans-gutenberg-prima.pg17611-body-9c99a67a"
+loci = ["I.14.11.corpus", "I.22.2.corpus", "I.22.2.reply-1", "I.22.3.corpus", "I.23.7.corpus", "I.103.5.reply-2"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:c17b98dc58cabd0086fc556359882738be070d90f21f2dbaebe7f8676128b3e7"
+context = "Providence over singular things and through creatures."
+
+[[bindings]]
+source_id = "artifact.thomas-aquinas.summa-theologiae.2006-english-dominicans-gutenberg-prima-secundae.pg17897-body-6d5b93fb"
+loci = ["I-II.98.4.corpus", "I-II.98.4.reply-1", "I-II.98.4.reply-2"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:39b84965a4aebbff649efc5be968feb872603af6927030d15a340fb50545e9d5"
+context = "The Law given to one people by gratuitous election."
+
+[[bindings]]
+source_id = "artifact.thomas-aquinas.summa-theologiae.2006-english-dominicans-gutenberg-secunda-secundae.pg18755-body-13b14d17"
+loci = ["II-II.2.9.reply-3", "II-II.26.6.corpus", "II-II.26.6.reply-1", "II-II.31.3.corpus", "II-II.31.3.reply-1"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:a85980f155106dc475c0a698619c509a12e9ec9f175ff42dd4f11734323234e9"
+context = "Why the believer believes; whether all neighbours are to be loved equally; whom to help first."
+
+[[bindings]]
+source_id = "artifact.thomas-aquinas.summa-theologiae.english-dominicans-gutenberg-tertia-2006.pg19950-body-4597132e"
+loci = ["III.4.5.reply-2", "III.60.5.corpus", "III.62.1.reply-1", "III.62.4.sed-contra", "III.68.2.corpus", "III.78.5.corpus"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:44bb2918bacdd01a424eae980d78ad285fcea31c85426a00800aafd120952178"
+context = "The one Incarnation, the sacraments by institution, and the waters sanctified by Christ's flesh."
+
+[[bindings]]
+source_id = "artifact.thomas-aquinas.super-romanos.2026-12-03-corpus-thomisticum.chapters-5-11-1e03c508"
+loci = ["11.l4"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-03"
+source_fingerprint = "sha256:b1f6cdbe42669cf9c67fce994f23f8adf7043ae13032845cac96b53266e4beda"
+context = "Thomas on Romans 11:25-29: all Israel, and the deliverer from Sion."
+
+[[bindings]]
+source_id = "artifact.jerome.commentarii-in-abacuc.vallarsi-migne-pl25-1884.ia-column-1285-1286-82a00c42"
+loci = ["1.14"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-03"
+source_fingerprint = "sha256:aa6bf1f8752ea563e6b431b7aef3f8f4a1cdf6ef78073386d8e13187248e9859"
+context = "Jerome on the gnats, read on the page image and translated in the article."
+
+[[bindings]]
+source_id = "artifact.jerome.commentariorum-in-epistolam-ad-galatas.vallarsi-migne-pl26-1884.ia-column-461-462-eb165635"
+loci = ["liber-3.6.10"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-03"
+source_fingerprint = "sha256:b6675862482d8a41f1476f77bb2ebadf082433907fc4b08149c94d79467212cb"
+context = "The story of Saint John at Ephesus, told to explain Galatians 6:10."
+
+[[bindings]]
+source_id = "artifact.jean-jacques-rousseau.emile.houssiaux-1852.commons-page-589-6afad407"
+loci = ["4.page-589"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-03"
+source_fingerprint = "sha256:4c89a32e082647bb03ca86ae11488ca8c66e01806f6569544382532d7b6ab3f9"
+context = "The men between God and the Savoyard priest."
+
+[[bindings]]
+source_id = "artifact.jean-jacques-rousseau.lettre-a-christophe-de-beaumont.geneva-1781.commons-page-90-9a919fbc"
+loci = ["page-90"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-03"
+source_fingerprint = "sha256:a8e631c6b797bf687ef543641bba20bd73a405efccad8b4e8728007b1adb302c"
+context = "Moses and Jean-Jacques Rousseau."
+
+[[bindings]]
+source_id = "artifact.gotthold-ephraim-lessing.saemtliche-schriften-volume-13.lachmann-muncker-1897.ia-djvu-text-bff31b18"
+loci = ["page-3", "page-4", "page-5", "page-6", "page-7", "page-8", "page-11", "page-12", "page-13", "page-14", "page-15", "page-16", "page-17"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:2e2aa7c16eb759806122a39693dd03e888aebfcbeb9faea18a0448da4da9a8f8"
+context = "The ditch, with the accidental truths of history, and the Testament of John."
+
+[[bindings]]
+source_id = "artifact.papal-collections.dogmatic-canons-decrees-1912.1912-devin-adair-english.raw-ocr-738a5b1c6dd8"
+loci = ["Dei Filius, chapters 1 and 3"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:ff44d10d7ceb4262f1b11985bb98d0f51f8e0356b9914516e1628f13b8324c26"
+context = "Providence over all things; the Church as a perpetual motive of credibility."
+
+[[bindings]]
+source_id = "artifact.second-vatican-council.lumen-gentium.2026-09-29-official-english-web.complete-html-7e0dccd5"
+loci = ["14", "16"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-03"
+source_fingerprint = "sha256:70327141f0e61e49c59eb5c69836cb1ac7d1530d4d88b0ad5b317fe3e786d49f"
+context = "The Church necessary for salvation; Israel; those who have not known the Gospel."
+
+[[bindings]]
+source_id = "artifact.second-vatican-council.nostra-aetate.english-vatican-web-2026-07-24.vatican-html-c730506f"
+loci = ["4"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-03"
+source_fingerprint = "sha256:eead7755727e23944695b21d3ad7417b9e00977c5f16c0ec246b898d64efe61b"
+context = "On the Jewish people."
+
+[[bindings]]
+source_id = "artifact.catholic-church.catechism.english-vatican-archive-2003.vatican-eng0015-p1v-html-c8bfacff"
+loci = ["674"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-03"
+source_fingerprint = "sha256:e677c62a06a13b80ebdaa777c51ef200c5486eb1e8e835c3e9f7af0f4bd4f2f1"
+context = "The coming of Christ and the recognition by all Israel."
+
+[[bindings]]
+source_id = "artifact.catholic-church.catechism.english-vatican-archive-2003.vatican-eng0015-p3m-html-05baf474"
+loci = ["1257"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-03"
+source_fingerprint = "sha256:0dc380e932a1209ffb687cf003e1de8260dc69af6c85de3befef64533bbbaec3"
+context = "God is not bound by his sacraments."
+
+[[bindings]]
+source_id = "artifact.nicene-and-post-nicene-fathers.series-1-volume-5.ccel-web-2026-09-17.ccel-text-bf3dd167"
+loci = ["Augustine, De praedestinatione sanctorum 9.17-10.19"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:2faecd3dc73e33988e6c7ac3abd9fc216c3cce4161daa677940ab8a88e44baef"
+context = "Augustine returns to Letter 102."
+
+[[bindings]]
+source_id = "artifact.augustine.retractationes.garnier-migne-pl32-1877.ia-column-643-644-5a07e0c6"
+loci = ["II.31"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-03"
+source_fingerprint = "sha256:ad00af57436a1a157a891b076ad4f7e1f1c5e1eedbf9c37ad5b6c6a28178faec"
+context = "Augustine does not think that the Porphyry named in the questions of Letter 102 is the famous one; read on the page image."
+
+[[bindings]]
+source_id = "artifact.sulpicius-severus.vita-sancti-martini.halm-csel1-1866.ia-page-113-9ab823e4"
+loci = ["3.5"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-03"
+source_fingerprint = "sha256:d4e1e5f5b9abfd1a3c245d4c3a39e78fc56c9628eea592221dad98191950a320"
+context = "The cloak at Amiens, and Martin's age, which runs over to the next page."
+
+[[bindings]]
+source_id = "artifact.sulpicius-severus.vita-sancti-martini.halm-csel1-1866.ia-page-114-359a693d"
+loci = ["3.5"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-03"
+source_fingerprint = "sha256:bc3ad26a45d401d1357d79bcb0507537ed38253c61a64f89fb4f1eaa64c4e923"
+context = "Martin was eighteen at his baptism; the published English has twenty."
+
+[[bindings]]
+source_id = "artifact.catholic-church.catechism.english-vatican-archive-2003.vatican-eng0015-p1r-html-927eb5c2"
+loci = ["633-635", "637"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-03"
+source_fingerprint = "sha256:2da12dae7c0de27d2cd57edb094b3f328c2cbb59bf8e82cc68561760e2158681"
+context = "The descent into hell, with the homily for Holy Saturday."
+
+[[bindings]]
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-67-1-peter-a30ff490"
+loci = ["1Pet.4.6"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-03"
+source_fingerprint = "sha256:2b6e35c6f13f72ccdbfa3235d5351e9369fbae3410b31aa3a338149fa6a8bc6a"
+context = "Douay-Rheims Bible, Challoner revision: verse text quoted in the body."
+
+[[bindings]]
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-55-galatians-e95d4a59"
+loci = ["Gal.1.11-12"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-03"
+source_fingerprint = "sha256:d1becf65404d8b685106f60ada2ee449c6fc70f69fdb1e90b6eb4712794c0a17"
+context = "Douay-Rheims Bible, Challoner revision: verse text quoted in the body."
