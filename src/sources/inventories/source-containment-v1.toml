@@ -830,7 +830,7 @@ id = "work.nicene-and-post-nicene-fathers.series-1-volume-1"
 manifest_sha256 = "6bda4d2d00c13091823a8f3f08c2a23b90c0f52b2bd1fb93c744f3228ec30010"
 status = "partial"
 basis = "Description: 'containing Augustine's Confessions and a selection of his letters in English'. edition.augustine.epistula-55.english-npnf1-1-new-advent-web-2026-09-05 cites this volume."
-unresolved = "The selected letters are not enumerated beyond Epistula 55. A complete CCEL electronic witness acquired 2026-10-13 is now retained, with the Confessions separately bounded; no specific facsimile printing identity is asserted."
+unresolved = "The selected letters are not enumerated beyond Epistulae 55 and 130. A complete CCEL electronic witness acquired 2026-10-13 is now retained, with the Confessions separately bounded; no specific facsimile printing identity is asserted."
 
 [[containers.constituents]]
 author = "Augustine of Hippo"
@@ -847,6 +847,14 @@ work_id = "work.augustine.epistula-55"
 whole = true
 locator = "among the selected letters, in Cunningham's translation"
 basis = "edition.augustine.epistula-55.english-npnf1-1-new-advent-web-2026-09-05: 'Nicene and Post-Nicene Fathers, First Series, volume 1'."
+
+[[containers.constituents]]
+author = "Augustine of Hippo"
+title = "Epistula 130 ad Probam"
+work_id = "work.augustine.epistula-130"
+whole = true
+locator = "CCEL NPNF I/1 acquired 2026-10-13, physical lines 43125–44102"
+basis = "Segment segment.augustine.epistula-130.ccel-web-2026-10-13.letter."
 
 [[containers]]
 id = "work.nicene-and-post-nicene-fathers.series-1-volume-2"
@@ -873,7 +881,7 @@ id = "work.nicene-and-post-nicene-fathers.series-1-volume-5"
 manifest_sha256 = "3c0f11618ee05eb85451fe02c0f011a2cdb698a4628c14d900e88e8b0ea70a11"
 status = "partial"
 basis = "Edition title: 'NPNF1-05: St. Augustine: Anti-Pelagian Writings'. Segment for De praedestinatione sanctorum; edition.augustine.de-gratia-et-libero-arbitrio.english-npnf1-5-new-advent-web-2026-09-05 cites this volume."
-unresolved = "The anti-Pelagian writings are not enumerated beyond the three named here."
+unresolved = "The anti-Pelagian writings are not enumerated beyond the four named here."
 
 [[containers.constituents]]
 author = "Augustine of Hippo"
@@ -894,6 +902,13 @@ title = "De gratia et libero arbitrio"
 work_id = "work.augustine.de-gratia-et-libero-arbitrio"
 locator = "in this volume, as its own English edition records"
 basis = "edition.augustine.de-gratia-et-libero-arbitrio.english-npnf1-5-new-advent-web-2026-09-05."
+
+[[containers.constituents]]
+author = "Augustine of Hippo"
+title = "De anima et eius origine"
+work_id = "work.augustine.de-anima-et-eius-origine"
+locator = "book IV at physical lines 35927–37687 of the CCEL text acquired 2026-09-17; the other books were not bounded"
+basis = "Segment segment.augustine.de-anima-et-eius-origine.ccel-web-2026-09-17.book-4."
 
 [[containers]]
 id = "work.nicene-and-post-nicene-fathers.series-1-volume-6"
@@ -1173,7 +1188,7 @@ id = "work.nicene-and-post-nicene-fathers.series-2-volume-5"
 manifest_sha256 = "d7f013a1c553bde8d26f95c6d03a7abbad567bb4e1d077ccd55ff94ce9043c0c"
 status = "partial"
 basis = "Description: 'the dogmatic and ascetic treatises of Gregory of Nyssa in English, including On the Soul and the Resurrection, On the Making of Man, the Great Catechism, and Against Eunomius'. A catena fragment declares constituent_of its edition."
-unresolved = "'Including' names four treatises; the volume's others are not named."
+unresolved = "'Including' names four treatises, and the sermon In diem luminum is bounded separately; the volume's other works are not named."
 
 [[containers.constituents]]
 author = "Gregory of Nyssa"
@@ -1200,6 +1215,14 @@ author = "Gregory of Nyssa"
 title = "Against Eunomius"
 whole = true
 basis = "Description: 'Against Eunomius'."
+
+[[containers.constituents]]
+author = "Gregory of Nyssa"
+title = "In diem luminum"
+work_id = "work.gregory-of-nyssa.in-diem-luminum"
+whole = true
+locator = "CCEL NPNF II/5 acquired 2026-11-30, physical lines 46225–46852"
+basis = "Segment segment.gregory-of-nyssa.in-diem-luminum.ccel-web-2026-11-30.sermon."
 
 [[containers]]
 id = "work.nicene-and-post-nicene-fathers.series-2-volume-6"
@@ -24375,6 +24398,14 @@ scripture = ["Philippians"]
 locator = "PG 82, cols. 585-586, on Philippians 4:4-7"
 basis = "edition.theodoret-of-cyrus.interpretatio-epistolae-ad-philippenses.1864-migne-pg82-paris."
 
+[[containers.constituents]]
+author = "Theodoret of Cyrus"
+title = "Interpretatio Epistolae I ad Thessalonicenses"
+work_id = "work.theodoret-of-cyrus.interpretatio-epistolae-i-ad-thessalonicenses"
+scripture = ["1 Thessalonians"]
+locator = "PG 82, cols. 653-656, on 1 Thessalonians 5:16-24"
+basis = "edition.theodoret-of-cyrus.interpretatio-epistolae-i-ad-thessalonicenses.1864-migne-pg82-paris."
+
 [[containers]]
 id = "artifact.theodoret-of-cyrus.interpretatio-epistolae-ad-galatas.1864-migne-pg82-paris.wikimedia-pdf-7d6dd76e"
 manifest_sha256 = "57e868633bfeaa2fee3e074702be909370dd8dd6867b90ac9324919c19ab1f11"
@@ -24403,6 +24434,14 @@ work_id = "work.theodoret-of-cyrus.interpretatio-epistolae-ad-philippenses"
 scripture = ["Philippians"]
 locator = "PG 82, cols. 585-586, on Philippians 4:4-7"
 basis = "edition.theodoret-of-cyrus.interpretatio-epistolae-ad-philippenses.1864-migne-pg82-paris."
+
+[[containers.constituents]]
+author = "Theodoret of Cyrus"
+title = "Interpretatio Epistolae I ad Thessalonicenses"
+work_id = "work.theodoret-of-cyrus.interpretatio-epistolae-i-ad-thessalonicenses"
+scripture = ["1 Thessalonians"]
+locator = "PG 82, cols. 653-656, on 1 Thessalonians 5:16-24"
+basis = "edition.theodoret-of-cyrus.interpretatio-epistolae-i-ad-thessalonicenses.1864-migne-pg82-paris."
 
 [[containers]]
 id = "artifact.theodoret-of-cyrus.interpretatio-in-psalmos.migne-pg80-paris-1860.wikimedia-pdf-72ee8714"
@@ -25154,6 +25193,7 @@ basis = "Work description ('the sermons In festo S. Michaelis begin at about col
 [[containers.constituents]]
 author = "Bernard of Clairvaux"
 title = "Sermones de Adventu Domini"
+work_id = "work.bernard-of-clairvaux.sermones-in-adventu-domini"
 locator = "from col. 35: sermo I col. 35 (PDF p. 24), III.4 col. 45, IV col. 47, V cols. 50-51 (PDF pp. 31-32), read on the images"
 basis = "Work description ('the optical text's running heads place the sermons De adventu Domini at their head (col. 35)'); passages bernard-in-adventu-* in edition.jacques-paul-migne.patrologia-latina-volume-183.1854-paris, read on the images on 2026-11-18."
 
@@ -25457,6 +25497,14 @@ work_id = "work.ambrose.de-excessu-fratris-satyri"
 whole = true
 locator = "CCEL NPNF II/10 acquired 2026-10-13, physical lines 17092–20390"
 basis = "Segment segment.ambrose.de-excessu-fratris-satyri.ccel-web-2026-10-13.complete-work includes the introduction, both books and supplied notes."
+
+[[containers.constituents]]
+author = "Ambrose of Milan"
+title = "Letter 63"
+work_id = "work.ambrose.letter-63"
+whole = true
+locator = "CCEL NPNF II/10 acquired 2026-10-13, physical lines 44747–46029"
+basis = "Segment segment.ambrose.letter-63.ccel-web-2026-10-13.letter."
 
 [[not_containers]]
 id = "artifact.anonymous-supplement-compiler.supplementum-tertiae-partis.english-dominicans-1922-questions-87-99.ia-ocr-21251eee"
@@ -65878,6 +65926,7 @@ unresolved = "The six Christmas Eve sermons, five Christmas Day sermons, Holy In
 [[containers.constituents]]
 author = "Bernard of Clairvaux"
 title = "Sermones de Adventu Domini"
+work_id = "work.bernard-of-clairvaux.sermones-in-adventu-domini"
 whole = true
 locator = "Sermons for Advent I-VII, printed pp. 1-51 (artifact PDF page = printed page + 22)"
 basis = "Work description (contents); passages bernard-in-adventu-1.1-opening, -3.4-three-comings, -4.1-two-advents, -5.1, -5.2, -5.3 read on PDF pages 23-64."

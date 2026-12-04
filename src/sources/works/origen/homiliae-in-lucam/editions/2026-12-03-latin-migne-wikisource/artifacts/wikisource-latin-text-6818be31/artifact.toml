@@ -1,0 +1,20 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.origen.homiliae-in-lucam.2026-12-03-latin-migne-wikisource.wikisource-latin-text-6818be31"
+edition_id = "edition.origen.homiliae-in-lucam.2026-12-03-latin-migne-wikisource"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "The file carries the printed Latin alone. Jerome's Latin is ancient, and Migne's printing is in the United States public domain by publication date. The template, links, formatting and encoder's note contributed at la.wikisource.org are removed."
+rights_jurisdiction = "United States"
+provenance = "Derived by script on 2026-12-03 from the exact parent, whose SHA-256 and size were checked first. No source text passed through a language model."
+retrieved = "2026-12-03"
+sha256 = "6818be317d1960a97fa159caf5b6e5a64f131390de79a11ca39cd718ff30e2bd"
+byte_size = 220721
+path = "src/sources/works/origen/homiliae-in-lucam/editions/2026-12-03-latin-migne-wikisource/artifacts/wikisource-latin-text-6818be31/homiliae-in-lucam.txt"
+derived_from = "artifact.origen.homiliae-in-lucam.2026-12-03-latin-migne-wikisource.wikisource-complete-f40ed4e9"
+transformation = "Drop the titulus2 template, the two identity lines and the Corpus Corporum encoding note; drop wiki bold marks and leading colons; drop the embedded Migne column numbers (245 to 366, the only three-digit numerals in the text); normalise to NFC; collapse whitespace; write one LF-terminated UTF-8 line per source line and drop empty lines. Words, printed variants and Scripture references are kept."
+indexable = true
+encoding = "utf-8"
+notes = "Not a facsimile. Homily VIII stands under its own heading and Homily XXXII under its own."

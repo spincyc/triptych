@@ -2,7 +2,7 @@
 
 The Greek edition contains 57 texts and the English edition contains 53 books. The cross-index identifies all 46 Catholic Old Testament books and records checked verse correspondences for 414 distinct Clementine verses. Greek texts include recensions and appendix works.
 
-The Catena holds **2,359 distinct fragments** across **34 of 73 biblical books**. A fragment counts once in each book its reviewed Scripture extents reach. Zero means that the Catena has yet to admit a fragment for that book. The witness links lead to inspected texts or edition records. Each witness’s locator, scope and rights appear in the [commentary register](../src/sources/commentary/septuagint-book-witnesses.yaml).
+The Catena holds **2,410 distinct fragments** across **34 of 73 biblical books**. A fragment counts once in each book its reviewed Scripture extents reach. Zero means that the Catena has yet to admit a fragment for that book. The witness links lead to inspected texts or edition records. Each witness’s locator, scope and rights appear in the [commentary register](../src/sources/commentary/septuagint-book-witnesses.yaml).
 
 [Old Testament](#old-testament) · [Swete Greek texts](#swete-greek-texts) · [New Testament](#new-testament) · [Lookup examples](bibles.md#find-a-septuagint-book-or-passage)
 
@@ -30,18 +30,18 @@ The Catena holds **2,359 distinct fragments** across **34 of 73 biblical books**
 | <a id="book-Jdt"></a>Judith (`Jdt`) | 0 | [Judith](#swete-18) | [Medieval Latin glossators](https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?id=liber&numLivre=23&chapitre=23_1#23_marg439), [Rabanus Maurus (catalogue attribution)](https://manuscripta.se/ms/101126) |
 | <a id="book-Esth"></a>Esther (`Esth`) | 1 | [Esther](#swete-17) | [Medieval Latin glossators](https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?id=liber&numLivre=24&chapitre=24_1#24_marg506), [Rabanus Maurus](https://la.wikisource.org/wiki/Expositio_in_librum_Esther_(Rabanus_Maurus)), [Origen of Alexandria](https://www.newadvent.org/fathers/0414.htm) |
 | <a id="book-Job"></a>Job (`Job`) | 0 | [Job](#swete-29) | [Medieval Latin glossators](https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?id=liber&numLivre=25&chapitre=25_1#25_interl1862), [Origen of Alexandria](https://www.newadvent.org/fathers/0414.htm) |
-| <a id="book-Ps"></a>Psalms (`Ps`) | 180 | [Psalms](#swete-24) | [Medieval Latin glossators](https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?id=liber&numLivre=26&chapitre=26_2#26_interl82) |
+| <a id="book-Ps"></a>Psalms (`Ps`) | 188 | [Psalms](#swete-24) | [Medieval Latin glossators](https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?id=liber&numLivre=26&chapitre=26_2#26_interl82) |
 | <a id="book-Prov"></a>Proverbs (`Prov`) | 2 | [Proverbs](#swete-26) | [Medieval Latin glossators](https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?id=liber&numLivre=28&chapitre=28_1#28_marg9) |
 | <a id="book-Eccles"></a>Ecclesiastes (`Eccles`) | 0 | [Ecclesiastes](#swete-27) | [Medieval Latin glossators](https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?id=liber&numLivre=29&chapitre=29_2#29_interl1777) |
-| <a id="book-Cant"></a>Song of Songs (`Cant`) | 1 | [Song of Songs](#swete-28) | [Medieval Latin glossators](https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?id=liber&numLivre=30&chapitre=30_1#30_interl2524) |
+| <a id="book-Cant"></a>Song of Songs (`Cant`) | 3 | [Song of Songs](#swete-28) | [Medieval Latin glossators](https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?id=liber&numLivre=30&chapitre=30_1#30_interl2524) |
 | <a id="book-Wis"></a>Wisdom (`Wis`) | 0 | [Wisdom of Solomon](#swete-30) | [Medieval Latin glossators](https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?id=liber&numLivre=31&chapitre=31_1#31_marg1309) |
 | <a id="book-Ecclus"></a>Sirach (`Ecclus`) | 1 | [Sirach](#swete-31) | [Medieval Latin glossators](https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?id=liber&numLivre=32&chapitre=32_1#32_marg1501) |
-| <a id="book-Is"></a>Isaiah (`Is`) | 19 | [Isaiah](#swete-45), [Odes (constituent)](#swete-25) | [Medieval Latin glossators](https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?id=liber&numLivre=33&chapitre=33_1#33_marg8) |
+| <a id="book-Is"></a>Isaiah (`Is`) | 22 | [Isaiah](#swete-45), [Odes (constituent)](#swete-25) | [Medieval Latin glossators](https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?id=liber&numLivre=33&chapitre=33_1#33_marg8) |
 | <a id="book-Jer"></a>Jeremiah (`Jer`) | 0 | [Jeremiah](#swete-46) | [Medieval Latin glossators](https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?id=liber&numLivre=34&chapitre=34_1#34_marg1630) |
 | <a id="book-Lam"></a>Lamentations (`Lam`) | 0 | [Lamentations](#swete-48) | [Medieval Latin glossators](https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?id=liber&numLivre=35&chapitre=35_1#35_interl11171) |
 | <a id="book-Bar"></a>Baruch (`Bar`) | 0 | [Baruch](#swete-47), [Letter of Jeremiah](#swete-49) | [Irenaeus of Lyons](https://www.newadvent.org/fathers/0103535.htm), [Tertullian](https://www.newadvent.org/fathers/0318.htm) |
 | <a id="book-Ezech"></a>Ezekiel (`Ezech`) | 3 | [Ezekiel](#swete-50) | [Medieval Latin glossators](https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?id=liber&numLivre=37&chapitre=37_1#37_interl12138) |
-| <a id="book-Dan"></a>Daniel (`Dan`) | 1 | [Susanna (Old Greek)](#swete-51), [Susanna (Theodotion)](#swete-52), [Daniel (Old Greek)](#swete-53), [Daniel (Theodotion)](#swete-54), [Bel and the Dragon (Old Greek)](#swete-55), [Bel and the Dragon (Theodotion)](#swete-56), [Odes (constituent)](#swete-25) | [Medieval Latin glossators](https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?id=liber&numLivre=38&chapitre=38_1#38_interl16175), [Origen of Alexandria](https://www.newadvent.org/fathers/0414.htm) |
+| <a id="book-Dan"></a>Daniel (`Dan`) | 2 | [Susanna (Old Greek)](#swete-51), [Susanna (Theodotion)](#swete-52), [Daniel (Old Greek)](#swete-53), [Daniel (Theodotion)](#swete-54), [Bel and the Dragon (Old Greek)](#swete-55), [Bel and the Dragon (Theodotion)](#swete-56), [Odes (constituent)](#swete-25) | [Medieval Latin glossators](https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?id=liber&numLivre=38&chapitre=38_1#38_interl16175), [Origen of Alexandria](https://www.newadvent.org/fathers/0414.htm) |
 | <a id="book-Os"></a>Hosea (`Os`) | 0 | [Hosea](#swete-33) | [Medieval Latin glossators](https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?id=liber&numLivre=40&chapitre=40_1#40_interl3547), [Cyril of Alexandria](https://github.com/OpenGreekAndLatin/First1KGreek/blob/ed91552c52530c8f5a3ddf2dd767e899372a804c/data/tlg4090/tlg001/tlg4090.tlg001.1st1K-grc1.xml#L107) |
 | <a id="book-Joel"></a>Joel (`Joel`) | 1 | [Joel](#swete-36) | [Medieval Latin glossators](https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?id=liber&numLivre=41&chapitre=41_1#41_marg2535), [Cyril of Alexandria](https://github.com/OpenGreekAndLatin/First1KGreek/blob/ed91552c52530c8f5a3ddf2dd767e899372a804c/data/tlg4090/tlg001/tlg4090.tlg001.1st1K-grc1.xml#L10602) |
 | <a id="book-Amos"></a>Amos (`Amos`) | 0 | [Amos](#swete-34) | [Medieval Latin glossators](https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?id=liber&numLivre=42&chapitre=42_1#42_marg2664), [Cyril of Alexandria](https://github.com/OpenGreekAndLatin/First1KGreek/blob/ed91552c52530c8f5a3ddf2dd767e899372a804c/data/tlg4090/tlg001/tlg4090.tlg001.1st1K-grc1.xml#L13621) |
@@ -145,18 +145,18 @@ The locators identify the passage a witness cites or discusses.
 | Book | Held Catena fragments |
 | --- | ---: |
 | Matthew (`Matt`) | 325 |
-| Mark (`Mark`) | 111 |
-| Luke (`Luke`) | 109 |
-| John (`John`) | 39 |
-| Acts (`Acts`) | 1 |
+| Mark (`Mark`) | 112 |
+| Luke (`Luke`) | 131 |
+| John (`John`) | 50 |
+| Acts (`Acts`) | 2 |
 | Romans (`Rom`) | 19 |
 | 1 Corinthians (`1Cor`) | 15 |
 | 2 Corinthians (`2Cor`) | 0 |
 | Galatians (`Gal`) | 7 |
 | Ephesians (`Eph`) | 0 |
-| Philippians (`Phil`) | 11 |
+| Philippians (`Phil`) | 12 |
 | Colossians (`Col`) | 7 |
-| 1 Thessalonians (`1Thess`) | 4 |
+| 1 Thessalonians (`1Thess`) | 13 |
 | 2 Thessalonians (`2Thess`) | 0 |
 | 1 Timothy (`1Tim`) | 0 |
 | 2 Timothy (`2Tim`) | 0 |
