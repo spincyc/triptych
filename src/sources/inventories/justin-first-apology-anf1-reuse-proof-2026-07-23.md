@@ -19,11 +19,10 @@ conflate:
 - *The Ante-Nicene Fathers*, volume 1 is the anthology container and owns the
   exact digitized artifacts; and
 - Justin Martyr's conventionally named *First Apology* is the constituent
-  work, with the Dods--Reith English as its own translated edition linked to
+  work, with the Marcus Dods English as its own translated edition linked to
   bounded segments of those container artifacts.
 
-The scanned introductory note on printed p. 160 calls Dods and Reith the
-translators. Coxe's American introductory and bracketed editorial matter
+The scanned introductory note on printed p. 160 credits the two translators of Justin’s collected works. The [Edinburgh editors’ Note to volume II](https://archive.org/details/AnteNiceneChristianLibraryV02/page/n9/mode/1up) specifies that Marcus Dods translated both Apologies and George Reith translated the Dialogue and Sole Government. Coxe's American introductory and bracketed editorial matter
 remains distinct from Justin's text. The edition itself records the historical
 question about the literary relation and ordering of the two extant apologies;
 the canonical identity does not claim to resolve that question.
@@ -119,7 +118,7 @@ Consumer comparison found and corrected four material overstatements:
   and Trinitarian washing to Justin, Paschal immersion to Cyril, and Christ as
   principal minister to Augustine rather than blending the witnesses.
 
-Rendered reference lists distinguish the Dods--Reith Buffalo 1887 artifact
+Rendered reference lists distinguish the Marcus Dods Buffalo 1887 artifact
 from New Advent's later Kevin Knight--revised presentation.
 
 ## Reverse use, impact, and mutation proof
