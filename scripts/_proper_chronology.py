@@ -1848,7 +1848,12 @@ def _orientation_anchor_value(candidate: AnchorCandidate) -> str:
     return f"{value} ({qualification})" if qualification else value
 
 
-def orientation_subject(row: OrientationRow, presentation: str = "") -> str:
+def passage_block_table(found: AnnotationProjection) -> bool:
+    """Give long orientation tables a spanning cell for each appointed passage."""
+    return found.presentation == ORIENTATION_V3 and len(found.orientation_rows) > 24
+
+
+def orientation_subject(row: OrientationRow, presentation: str = "", *, brief: bool = False) -> str:
     group = row.group
     if group.anchor_context:
         return (f"Historical background: {group.claims[0].title}; "
@@ -1857,10 +1862,16 @@ def orientation_subject(row: OrientationRow, presentation: str = "") -> str:
     heading = _group_heading(group)
     if presentation == ORIENTATION_V3 and group.relation == "narrated-event":
         heading = "Narrated event"
-    if not group.claims:
-        return f"{heading}: {row.context_label}" if row.context_label else heading
     if presentation == ORIENTATION_V3 and group.requested_profile == "catholic-critical-v1":
         heading = f"{_relation_label(group.relation)}, Catholic critical comparison"
+    if brief:
+        heading = {"Narrated event": "Event", "Historical setting": "Setting",
+                   "Traditional attribution": "Attribution", "Composition": "Writing",
+                   "Composition, Catholic critical comparison": "Catholic critical dating"}.get(heading, heading)
+    if brief and orientation_date(row, compact=True).startswith("Disputed: "):
+        heading += " (disputed)"
+    if not group.claims:
+        return f"{heading}: {row.context_label}" if row.context_label else heading
     subject = f"{heading}: {row.subject_label or group.claims[0].title}"
     if row.setting_label:
         subject += f"; {row.setting_label}"
@@ -1872,7 +1883,7 @@ def compact_orientation_rows(found: AnnotationProjection) -> tuple[OrientationRo
     return found.orientation_rows
 
 
-def orientation_date(row: OrientationRow, *, compact: bool = False) -> str:
+def orientation_date(row: OrientationRow, *, compact: bool = False, dispute_in_subject: bool = False) -> str:
     group = row.group
     if not group.claims:
         if group.status == QUALIFICATION_PENDING:
@@ -1880,7 +1891,7 @@ def orientation_date(row: OrientationRow, *, compact: bool = False) -> str:
         return "Occasion date unresolved" if group.relation == "historical-setting" else "Date unresolved"
     if compact and row.calendar_estimate:
         return orientation_calendar_date(row)
-    prefix = "Disputed: " if _group_status(group.claims) == "disputed" else ""
+    prefix = "Disputed: " if _group_status(group.claims) == "disputed" and not dispute_in_subject else ""
     display = _orientation_candidate_display if compact else _candidate_display
     value = display(group, lambda claim: claim.display_label)
     return ("" if value.startswith(("Proposals span ", "Numerical proposal: ")) else prefix) + value
@@ -2111,7 +2122,7 @@ def annotation_payload(found: AnnotationProjection) -> dict[str, object]:
                  "subject": row.group.claims[0].subject if row.group.claims else "",
                  "requested_profile": row.group.requested_profile,
                  "passage_display": orientation_passage(row),
-                 "subject_display": orientation_subject(row, found.presentation),
+                 "subject_display": orientation_subject(row, found.presentation, brief=passage_block_table(found)),
                  **({"context_sources": list(row.context_sources)} if row.context_sources else {}),
                  **({"calendar_estimate": {
                      "subject": row.calendar_estimate.subject,
@@ -2126,7 +2137,7 @@ def annotation_payload(found: AnnotationProjection) -> dict[str, object]:
                      "inputs": list(row.calendar_estimate.inputs),
                  }} if row.calendar_estimate else {}),
                  **({"displayed": row.key in visible} if found.presentation == ORIENTATION_V3 else {}),
-                 "date_display": orientation_date(row, compact=found.presentation == ORIENTATION_V3)}
+                 "date_display": orientation_date(row, compact=found.presentation == ORIENTATION_V3, dispute_in_subject=passage_block_table(found))}
                 for row in found.orientation_rows]}
            if found.presentation else {}),
         "elements": [
@@ -2279,7 +2290,7 @@ def render_annotations_text(found: AnnotationProjection) -> str:
     """A compact human-readable view of the annotation projection."""
     if found.presentation:
         return "\n".join(
-            f"{row.key}\n  {orientation_passage(row)}\n  {orientation_subject(row, found.presentation)}\n  {orientation_date(row, compact=found.presentation == ORIENTATION_V3)}"
+            f"{row.key}\n  {orientation_passage(row)}\n  {orientation_subject(row, found.presentation, brief=passage_block_table(found))}\n  {orientation_date(row, compact=found.presentation == ORIENTATION_V3, dispute_in_subject=passage_block_table(found))}"
             for row in compact_orientation_rows(found)) + "\n"
     if not found.elements:
         return (found.reason or "No scriptural element resolved for this formulary") + "\n"
@@ -2664,15 +2675,25 @@ def render_annotations_tex(found: AnnotationProjection) -> str:
                   and not (shared and _orientation_candidate_display(
                       group, lambda claim: claim.display_label).startswith(
                           ("Proposals span ", "Numerical proposal: ")))):
-                values = "Disputed: " + values
+                if not passage_block_table(found):
+                    values = "Disputed: " + values
+            passage = tex_escape(orientation_passage(row)) if not shared or row.passage_start else ""
+            blocks = passage_block_table(found)
+            if blocks and row.passage_start:
+                passage = r"\chronologystartpassage{" + passage + "}"
+            if blocks:
+                end = r"\\\chronologyendpassage{}%" if row.passage_end else r"\\*%"
+            elif shared:
+                end = r"\\[.3em]%" if row.passage_end else r"\\*[.1em]%"
+            else:
+                end = r"\\[.25em]%"
+            context = tex_escape(orientation_subject(row, found.presentation, brief=blocks))
+            cells = (r"\chronologypassagecells{" + context + "}{" + values + "}"
+                     if blocks else context + (" & " if shared else ". #1 & ") + values)
             lines.extend([
                 "\\expandafter\\def\\csname "
                 f"triptychchronologyorientation@{row.key}" + r"\endcsname#1{%",
-                (tex_escape(orientation_passage(row)) if not shared or row.passage_start else "") + " & "
-                + tex_escape(orientation_subject(row, found.presentation))
-                + (" & " if found.presentation == ORIENTATION_V3 else ". #1 & ")
-                + values + ((r"\\[.3em]%" if row.passage_end else r"\\*[.1em]%")
-                            if shared else r"\\[.25em]%"),
+                passage + " & " + cells + end,
                 "}",
             ])
     return "\n".join(lines) + "\n"
@@ -2687,11 +2708,16 @@ def render_orientation_table(found: AnnotationProjection) -> str:
     """
     if found.presentation != ORIENTATION_V3:
         raise ChronologyWiringError("a shared chronology table requires orientation-v3")
-    table = "chronologycomparisontable" if found.has_partial_comparisons else "chronologysharedtable"
+    table = "chronologysharedtable"
+    layout = ""
+    if passage_block_table(found):
+        table, layout = "chronologypassagetable", "chronology-passage-table"
+    elif found.has_partial_comparisons:
+        table, layout = "chronologycomparisontable", "chronology-comparison-table"
     return "\n".join([
         "% Generated. Do not edit.",
         "% Complete orientation-v3 table; wording, dates and order belong to the corpus.",
-        *([r"\input{common/chronology-comparison-table}"] if found.has_partial_comparisons else []),
+        *([r"\input{common/" + layout + "}"] if layout else []),
         rf"\begin{{{table}}}",
         *(line for index, row in enumerate(compact_orientation_rows(found))
           for line in (([r"\midrule"] if index and row.passage_start else [])

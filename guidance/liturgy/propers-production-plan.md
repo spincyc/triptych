@@ -374,6 +374,12 @@ publication of the reviewed study, concise guide and homily to main.
 
 - Authorized 2026-12-02: provider `gpt`, identity `liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b`.
 
+The maintainer’s 3 December 2026 request opens the GPT U.S. postconciliar
+Fourth Sunday of Advent, Year B, for Sunday, 20 December 2026, and authorizes
+publication of the reviewed study, concise guide and homily to main.
+
+- Authorized 2026-12-03: provider `gpt`, identity `liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b`.
+
 The maintainer's 3 December 2026 request opens the Claude 1962 Third Sunday
 of Advent, identity `03`, for Sunday, 13 December 2026, under the current
 three-document contract. It is an independent Claude production, not a

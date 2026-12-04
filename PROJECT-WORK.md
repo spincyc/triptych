@@ -133,6 +133,25 @@ each passed 53 verse and language checks, including the gaps between
 distinct verse ranges. The indexed reader covers 91,081 files and
 62,338 source records. The holdings are committed locally on `feature/catena`.
 
+## GPT U.S. Fourth Sunday of Advent, Year B, 20 December 2026
+
+<!-- promised-deliverable: gpt-pc-s04-b-2026-12-20 -->
+
+The U.S. calendar appoints Lectionary no. 11 for the Fourth Sunday of Advent,
+Year B, on 20 December 2026. The full study and its companions follow the
+promise to David through Psalm 89 and the Annunciation, alongside the
+obedience of faith in Romans. [Research scope](src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/research/scope.md)
+
+Run `064ec68e4dfdf252` reached **ACCEPTED** after independent reviews of
+the research, full study, concise guide, homily and web reader. Two exports
+reproduced the archive byte for byte with 37 packets, 37
+results and 0 recorded interventions. [Production record](workflows/reviews/gpt-pc-s04-b-advent-2026-12-20/CYCLES.md)
+and [archive verification](workflows/reviews/gpt-pc-s04-b-advent-2026-12-20/ARCHIVE-VERIFICATION.json)
+
+Native print compilation verified the 24-page full study,
+10-page concise guide and 3-page parish homily.
+[Print receipts](workflows/reviews/gpt-pc-s04-b-advent-2026-12-20/NATIVE-PRINT/summary.json)
+
 ## Claude 1962 Third Sunday of Advent, 2026-12-13
 
 <!-- promised-deliverable: claude-1962-03-advent-2026-12-13 -->

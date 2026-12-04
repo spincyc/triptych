@@ -11,10 +11,11 @@
 **Specific addition:** PC-S01-B on 2026-11-29, resolved 2026-11-23 against the 2027 U.S. calendar (physical pp. 7, 13 / printed pp. 5, 11) and the dated USCCB readings, no. 2.
 **Specific addition:** PC-S02-B on 2026-12-06, resolved 2026-11-30 against the official U.S. 2027 calendar, printed pp. 5 and 11, and the 1981 Ordo no. 5.
 **Specific addition:** PC-S03-B on 2026-12-13, resolved 2026-12-02 against the official 2027 calendar, printed pp. 5 and 12, and the dated U.S. readings, no. 8.
+**Specific addition:** PC-S04-B on 2026-12-20, resolved 2026-12-03 against the U.S. 2027 calendar, printed pp. 5 and 13, and the dated U.S. readings, no. 11.
 **Sunday cycle through November 22:** Year A; the official calendar's list of Sundays runs from 2025-11-30 through 2026-11-22. The liturgical interval continues through Saturday 2026-11-28; Year B begins on Advent Sunday 2026-11-29. This distinction was checked on 2026-10-25 against artifact page 7 / printed page 5 of the official 2026 U.S. calendar; it does not re-review the earlier individual occurrence rows.
 **Adjacent ferial cycle:** Cycle II for the earlier Sundays in liturgical year 2026. The new liturgical year opens November 29 with Sunday B and weekday cycle I.
 
-This record indexes the first ten 2026 national-calendar occurrences represented by existing leaves, plus PC-S51-A on 20 September, PC-S53-A on 4 October, PC-S54-A on 11 October, PC-S55-A on 18 October, PC-R07-ABC on 1 November, PC-S58-A on 8 November, PC-S01-B on 29 November, PC-S02-B on 6 December and PC-S03-B on 13 December. It does not resolve an unknown diocesan, religious, parish, titular, dedication, patronal, or other church-proper solemnity, and it is not an annual Ordo.
+This record indexes the first ten 2026 national-calendar occurrences represented by existing leaves, plus PC-S51-A on 20 September, PC-S53-A on 4 October, PC-S54-A on 11 October, PC-S55-A on 18 October, PC-R07-ABC on 1 November, PC-S58-A on 8 November, PC-S01-B on 29 November, PC-S02-B on 6 December, PC-S03-B on 13 December and PC-S04-B on 20 December. It does not resolve an unknown diocesan, religious, parish, titular, dedication, patronal, or other church-proper solemnity, and it is not an annual Ordo.
 
 | Formula key | Full publication slug | Civil date | Lectionary | National-calendar result | Controlling manifest |
 | --- | --- | --- | ---: | --- | --- |
@@ -37,5 +38,6 @@ This record indexes the first ten 2026 national-calendar occurrences represented
 | `PC-S01-B` | `pc-s01-first-sunday-of-advent-year-b` | 2026-11-29 | 2 | First Sunday of Advent, violet, opens Year B. No local chant, blessing or Eucharistic Prayer selection is recorded. | [Manifest](../temporal/pc-s01-first-sunday-of-advent-year-b/instance/manifest.md) |
 | `PC-S02-B` | `pc-s02-second-sunday-of-advent-year-b` | 2026-12-06 | 5 | Second Sunday of Advent, violet, Year B. The optional memorial of Saint Nicholas yields. | [Manifest](../temporal/pc-s02-second-sunday-of-advent-year-b/instance/manifest.md) |
 | `PC-S03-B` | `pc-s03-third-sunday-of-advent-year-b` | 2026-12-13 | 8 | Third Sunday of Advent, violet or rose, Year B. The memorial of Saint Lucy yields. | [Manifest](../temporal/pc-s03-third-sunday-of-advent-year-b/instance/manifest.md) |
+| `PC-S04-B` | `pc-s04-fourth-sunday-of-advent-year-b` | 2026-12-20 | 11 | Fourth Sunday of Advent, violet, Year B. The Sunday retains its own Mass during the days before Christmas. | [Manifest](../temporal/pc-s04-fourth-sunday-of-advent-year-b/instance/manifest.md) |
 
 The two earlier solemnities do not erase Ordinary Time Weeks IX and X. None of the dated Sunday targets imports its readings, Gloria, Creed, Preface, or formulary automatically into the following weekday; every ferial use requires its own manifest and independently resolved Lectionary path.
