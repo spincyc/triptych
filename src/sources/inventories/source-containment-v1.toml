@@ -537,7 +537,7 @@ id = "work.jacques-paul-migne.patrologia-latina-volume-93"
 manifest_sha256 = "2130410cdbf730e4c9a2994dab3aa86efd0a944fe006cbbf542f20b9bd46a488"
 status = "partial"
 basis = "Work description, read off the volume's Elenchus (PDF p. 8, read on the image 2026-11-30): among Bede's genuine exegetical works, the exposition of the seven catholic epistles from col. 9 and the Explanatio Apocalypsis from col. 129; under Dubia et spuria, De sex dierum creatione, the Quaestiones on the Pentateuch, Joshua, Judges, Ruth and Kings, Variae quaestiones, De Psalmorum libro exegesis and shorter pieces, cols. 207-1129. Segment segment.bede.in-epistolas-septem-catholicas.1862-migne-pl-93.pl93-columns-9-130 points into the volume's scan."
-unresolved = "The works the Elenchus prints as Dubia et spuria (cols. 207-1129) are not matched to library records or to the commentary index here; the volume itself disputes their authorship. The Explanatio Apocalypsis constituent's extent was not collated beyond its opening on col. 129."
+unresolved = "The works in the following Dubia et spuria division, cols.207–1129, remain individually unverified."
 
 [[containers.constituents]]
 author = "Bede the Venerable"
@@ -559,15 +559,19 @@ basis = "Same work and evidence as the preceding row; repeated because the index
 author = "Bede the Venerable"
 title = "Expositio Apocalypseos"
 work_id = "work.bede.explanatio-apocalypsis"
-locator = "PL 93 from col. 129 (PDF p. 69)"
-basis = "Elenchus: Explanatio Apocalypsis, col. 129; the page image of PDF p. 69 shows its heading and the Epistola ad Eusebium below the close of Jude. The library record work.bede.explanatio-apocalypsis carries the same title and describes the same three-book commentary; the Elenchus's Ordo rerum divides it into three books. The index names the work 'Expositio Apocalypseos'."
+locator = "PL 93, cols.129–206, PDF pp.69–107; the epistle to Eusebius opens below Jude and Apocalypse 22:21 closes on col.206."
+basis = "The same three-book work appears under both historical Bede name forms. The distinct following PDF p.108 opens the Dubia et spuria. The PL endpoint is Cum omnibus vobis. Amen; Giles and Marshall carry an additional petition. https://archive.org/details/patrologiaecur93mign/page/n106/mode/1up"
+whole = true
+
 
 [[containers.constituents]]
 author = "Bede"
 title = "Expositio Apocalypseos"
 work_id = "work.bede.explanatio-apocalypsis"
-locator = "as above: the index lists the same work under both of Bede's spellings"
-basis = "Same work and evidence as the preceding row; repeated because the index carries it under 'Bede' as well as 'Bede the Venerable'."
+locator = "PL 93, cols.129–206, PDF pp.69–107; the epistle to Eusebius opens below Jude and Apocalypse 22:21 closes on col.206."
+basis = "The same three-book work appears under both historical Bede name forms. The distinct following PDF p.108 opens the Dubia et spuria. The PL endpoint is Cum omnibus vobis. Amen; Giles and Marshall carry an additional petition. https://archive.org/details/patrologiaecur93mign/page/n106/mode/1up"
+whole = true
+
 
 [[containers]]
 id = "work.jacques-paul-migne.patrologia-latina-volume-105"
@@ -1347,9 +1351,11 @@ basis = "edition.jerome.letter-108.english-npnf2-6-1893."
 
 [[containers.constituents]]
 author = "Jerome"
-title = "Preface to the Hebrew Questions on Genesis"
-locator = "among the prefaces; the Questions themselves are not in the volume"
-basis = "guidance/catena.md §8, the translation-absence finding for the Hebrew Questions."
+title = "Hebrew Questions on Genesis"
+work_id = "work.jerome.quaestiones-hebraicae-in-genesim"
+whole = false
+locator = "Preface to the Book of Hebrew Questions, CCEL lines 52378–52464; its heading begins at 52373 and the footnotes follow at 52467."
+basis = "The volume contains only Jerome’s prefatory defence of the versional method, ending with the image of spectres in the dark. The actual questions on Genesis belong to a different component of the Latin print and are absent from this historical English."
 
 [[containers]]
 id = "work.nicene-and-post-nicene-fathers.series-2-volume-7"
@@ -25355,7 +25361,7 @@ basis = "All four homilies, their 51 numbered sections and the authorial framing
 
 [[containers]]
 id = "work.jacques-paul-migne.patrologia-latina-volume-107"
-manifest_sha256 = "876a62dfffc9e2a51a25c277ab733b3e97feef182425e55abd3fdc004e5e6fbf"
+manifest_sha256 = "ab5736955bf053457d3c9f36a12173bb8834f484c4222922e38b7b4b98e75a77"
 status = "partial"
 basis = "Work description, which transcribes the volume's own Elenchus (artifact PDF page 8, read on the image): De laudibus sanctae crucis (133), De clericorum institutione (293), Liber de oblatione puerorum (419), Commentariorum in Genesim libri quatuor (439), Liber de computo (669), Commentariorum in Matthaeum libri octo (727)."
 unresolved = "Only the two exegetical works are joined to index titles; De laudibus sanctae crucis, De clericorum institutione, the Liber de oblatione puerorum and the Liber de computo are named by the Elenchus and entered below by locator only."
@@ -25371,8 +25377,9 @@ basis = "Work description ('Commentariorum in Matthaeum libri octo (727)'); arti
 author = "Rabanus Maurus"
 title = "Commentaria in Genesim"
 whole = true
-locator = "from col. 439"
-basis = "Work description ('Commentariorum in Genesim libri quatuor (439)')."
+locator = "PL 107, cols. 439–670; Paris 1851, PDF pp. 221–336; Paris 1864, PDF pp. 224–339."
+basis = "The original title, the two named correspondents, the four separate liber rubrics and the explicit before De computo identify the same constituent in the two independent impressions. https://archive.org/download/patrologiaecur107mign/patrologiaecur107mign.pdf#page=224 https://www.documentacatholicaomnia.eu/20vs/104_migne_pl/1815-1875%2C_Migne%2C_Patrologia_Latina_107_%28AD_1851%29_Universite_Catholique_Lille%2C_MLT.pdf#page=221"
+work_id = "work.rabanus-maurus.commentaria-in-genesim"
 
 [[containers.constituents]]
 author = "Rabanus Maurus"
@@ -25709,14 +25716,17 @@ id = "work.ante-nicene-fathers.volume-7"
 manifest_sha256 = "468f41c23e50c3f6e0aadb7f7837ede92bb44ee9de74f51d8e8ca2d74288cfc9"
 status = "partial"
 basis = "On 2026-10-20, the registered CCEL ANF VII delivery's Victorinus constituent was independently read at chapter 1 comments on 1 and 4–7, chapter 5, chapter 19 comment on 11, and the supplied elucidations. The work manifest's named anthology contents were also read."
-unresolved = "Other named constituents (including Lactantius, Venantius, Asterius, Dionysius, Apostolic Teaching and Constitutions, homily and liturgies) have not been individually bounded in this audit. Uninspected portions of the received Victorinus commentary are not assigned a verified extent. The anthology's elucidations raise interpolation and attribution issues; this row does not settle recension history."
+unresolved = "Other named constituents (including Lactantius, Venantius, Asterius, Apostolic Teaching and Constitutions, homily and liturgies) still require individual verification."
 
 [[containers.constituents]]
 author = "Victorinus of Pettau"
 title = "Commentarius in Apocalypsin"
 scripture = ["Revelation 1:1", "Revelation 1:4-1:7", "Revelation 5:1-5:9", "Revelation 19:11"]
-locator = "CCEL ANF VII, artifact ccel-text-b69327af: From the First Chapter, comments on 1 and 4–7; From the Fifth Chapter; From the Nineteenth Chapter, comment on 11; accompanying Elucidations"
-basis = "Actual received English commentary inspected, not inferred from the anthology title. Chapter 5's argument supplies context for Revelation 5:12, but its printed comments do not separately expound verse 12; chapter 19's inspected comment is on 11, not 16. The listed author/title are the commentary index's traditional identity, retained with the anthology's attribution caution."
+locator = "Wallis, Commentary on the Apocalypse of the Blessed John: CCEL ANF VII, full title at line 32802, nineteen independent chapter groups through the twenty-first and twenty-second chapters. The last commentary sentence ends on line 34386; editorial footnotes follow before the separate American elucidations."
+basis = "The complete received English, including its spiritualized ending, was compared against the CSEL 49 dual-recension print. Some interpolations postdate Jerome. This historic English is independent from the rediscovered original. https://www.newadvent.org/fathers/0712.htm"
+work_id = "work.victorinus-of-pettau.commentarii-in-apocalypsin"
+whole = true
+
 
 [[containers]]
 id = "work.armenian-church.armenian-eucharistic-books-bound-volume"
@@ -66559,7 +66569,7 @@ author = "Richard Challoner"
 title = "Annotations to the Rheims New Testament"
 work_id = "work.richard-challoner.new-testament-annotations"
 locator = "The Matthew verse notes in Gutenberg eBook 1581, between the Matthew and Mark title headings. Its Matthew segment identifies each physical paragraph. The Mark annotations have their own book segment. The John annotations have their own book segment. The Acts segment identifies every note paragraph across 28 chapters. The Romans segment spans every annotation across sixteen chapters. The First Corinthians segment spans all sixteen chapters. The Galatians segment spans all six chapters. The Hebrews segment identifies the 27 physical paragraphs containing its verse annotations."
-basis = "All seventy-five specific notes have independent verse-number and lemma controls in the American Douay-Rheims edition. The Bible text and the notes have separate authorship. The 10 Mark notes have been checked against the numbered American edition across all 16 chapters. The Luke segment preserves all 29 printed annotations in 28 source paragraphs across the 24 chapters, including the cross-reference at 8:10. The 32 John notes have been checked against the numbered American edition across all 21 chapters. All 20 Acts notes have been checked against the independent verse-numbered American edition. All 51 Romans notes have been checked against the independent verse-numbered text. All 36 annotations, including the two at 11:27, have been checked against their separate numbered controls. The Second Corinthians constituent contains twelve physically bounded Challoner annotations, all checked against independent numbered controls for its thirteen chapters. All nine annotations, including the two distinct lemmata in one printed note paragraph at 3:19, have been checked against their separate numbered controls. Eight Ephesians annotations in the six-chapter constituent are independently verse-numbered and text-checked. Philippians contains four continuous notes in four chapters, with the clauses of 4:8 kept in their original coherent exposition. The Colossians constituent contains six physically bounded Challoner annotations, checked against independent numbered controls for all four chapters. The First Thessalonians annotations comprise the two independently numbered notes at 2:16 and 5:14, verified across all five chapters. The five Second Thessalonian paragraphs contain six complete independently verified glosses (one paragraph has two numbered lemmata). First Timothy contains eight physical annotations, checked against all six chapters. The independent annotations on 2:5 and 2:6 remain separate. The Second Timothy constituent contains four complete Challoner notes, checked against all four numbered chapters. Titus contains one physical note at 3:11, checked against all three chapters. All 28 Hebrews glosses were compared with independently numbered notes, including the two glosses at 1:3. Six James annotations verified in the five numbered chapter controls occur in chapters 1, 2 and 5. Four First Peter annotations in chapters 3 and 4 were compared with the five numbered chapter controls. Four Second Peter annotations in chapters 1 and 2 were checked against all three numbered chapter pages. First John contributes 25 independently numbered annotations in all five chapters, matched to the 22 physical Project Gutenberg paragraphs. Second John contains two independent opening annotations and one on the forbidden greeting at 1:10. Third John contains three independent annotations at 1:4, 7 and 9, with the last note additionally interpreting 1:10. Jude has ten distinct notes, including two on the body of Moses and its rebuke at 1:9."
+basis = "All seventy-five specific notes have independent verse-number and lemma controls in the American Douay-Rheims edition. The Bible text and the notes have separate authorship. The 10 Mark notes have been checked against the numbered American edition across all 16 chapters. The Luke segment preserves all 29 printed annotations in 28 source paragraphs across the 24 chapters, including the cross-reference at 8:10. The 32 John notes have been checked against the numbered American edition across all 21 chapters. All 20 Acts notes have been checked against the independent verse-numbered American edition. All 51 Romans notes have been checked against the independent verse-numbered text. All 36 annotations, including the two at 11:27, have been checked against their separate numbered controls. The Second Corinthians constituent contains twelve physically bounded Challoner annotations, all checked against independent numbered controls for its thirteen chapters. All nine annotations, including the two distinct lemmata in one printed note paragraph at 3:19, have been checked against their separate numbered controls. Eight Ephesians annotations in the six-chapter constituent are independently verse-numbered and text-checked. Philippians contains four continuous notes in four chapters, with the clauses of 4:8 kept in their original coherent exposition. The Colossians constituent contains six physically bounded Challoner annotations, checked against independent numbered controls for all four chapters. The First Thessalonians annotations comprise the two independently numbered notes at 2:16 and 5:14, verified across all five chapters. The five Second Thessalonian paragraphs contain six complete independently verified glosses (one paragraph has two numbered lemmata). First Timothy contains eight physical annotations, checked against all six chapters. The independent annotations on 2:5 and 2:6 remain separate. The Second Timothy constituent contains four complete Challoner notes, checked against all four numbered chapters. Titus contains one physical note at 3:11, checked against all three chapters. All 28 Hebrews glosses were compared with independently numbered notes, including the two glosses at 1:3. Six James annotations verified in the five numbered chapter controls occur in chapters 1, 2 and 5. Four First Peter annotations in chapters 3 and 4 were compared with the five numbered chapter controls. Four Second Peter annotations in chapters 1 and 2 were checked against all three numbered chapter pages. First John contributes 25 independently numbered annotations in all five chapters, matched to the 22 physical Project Gutenberg paragraphs. Second John contains two independent opening annotations and one on the forbidden greeting at 1:10. Third John contains three independent annotations at 1:4, 7 and 9, with the last note additionally interpreting 1:10. Jude has ten distinct notes, including two on the body of Moses and its rebuke at 1:9. All 22 Apocalypse chapters were checked. Thirty-one Gutenberg paragraphs contain 33 individually verified Challoner notes; two independent lemmata share 9:1 and two share 17:5."
 
 [[containers]]
 id = "artifact.augustine.quaestiones-in-heptateuchum.zycha-csel-28-2-1895.harvard-google-pdf-d03c5ca0"
@@ -66694,7 +66704,7 @@ id = "work.jacques-paul-migne.patrologia-graeca-volume-54"
 manifest_sha256 = "de5b3e03914e508ffe861e26156c3fd63a1bb073df502a6a27863842add47a7b"
 status = "partial"
 basis = "PG 54 entire printed volume. The 1859 title leaf is on PDF page 9."
-unresolved = "Other constituents in PG 54, including the separate series of sixty-seven homilies and the editorial ninth sermon, are not signed off by this row."
+unresolved = "Other constituents in PG 54, including other sermons and editorial matter, are not signed off by this row."
 
 [[containers.constituents]]
 author = "John Chrysostom"
@@ -66724,6 +66734,14 @@ reason = "This 87-leaf index identifies two title pages and the 85 body pages of
 # volume's list prints is given as the list prints it unless the entry says
 # the list's figures are not relied on.
 # ---------------------------------------------------------------------------
+
+[[containers.constituents]]
+author = "John Chrysostom"
+title = "Homilies on Genesis"
+work_id = "work.john-chrysostom.homiliae-in-genesim"
+whole = false
+locator = "PG 54, homilies XLII–LXVII, printed cols. 385–580, 1862 one-based PDF pp.11–206."
+basis = "The 1862 series title is on PDF 6. PDF 10 introduces the continuation and PDF 11 opens homily XLII. The ending of LXVII and the later notice for the Eight occupy the same printed spread at cols.579–580, PDF 205–206. https://archive.org/download/patrologiae_cursus_completus_gr_vol_054/patrologiae_cursus_completus_gr_vol_054.pdf"
 
 [[containers]]
 id = "work.jacques-paul-migne.patrologia-graeca-volume-96"
@@ -68514,6 +68532,22 @@ whole = true
 locator = "Cramer VIII, Catholic Epistles, Oxford 1840, printed pp.153–170 (PDF165–182)."
 basis = "The separate Greek rubric and the final explanation on judging the poor bound the hypothesis and four κεφάλαια. https://archive.org/details/catenaegraecorum08cramuoft/page/n164/mode/1up"
 
+[[containers.constituents]]
+author = "Arethas of Caesarea"
+title = "Commentarius in Apocalypsin"
+work_id = "work.arethas-of-caesarea.commentarius-in-apocalypsin"
+whole = true
+locator = "Cramer VIII, Oxford 1840, printed pp.177–496, PDF pp.189–508."
+basis = "Cramer VIII, separate Greek commentary. Physical constituent starts at printed p.177 and closes at p.496. The first four pages are an independent table, and the running title precedes chapter one on p.181. The two introductory extracts on pp.173–176 are named Oecumenius and Andrew in print and do not enter the Arethas TEI. The TEI has no division 26. Within division 25 it transcribes ΚΕΘ. ΚΗ. at the fifth trumpet (Apoc 9:1); the scanned p.311 actually prints ΚΕΦ. ΚΗ. (28). The ensuing digital division is 27. The fifth-trumpet material is present; this documentary witness preserves the irregular label. The compiler preserves other authorities. https://archive.org/details/catenaegraecorum08cramuoft/page/n188/mode/1up"
+
+[[containers.constituents]]
+author = "Pseudo-Oecumenius"
+title = "Commentarius in Apocalypsin e codice Coisliniano"
+work_id = "work.pseudo-oecumenius.commentarius-in-apocalypsin-e-codice-coisliniano"
+whole = true
+locator = "Cramer VIII, Oxford 1840, printed pp.497–582, PDF pp.509–594."
+basis = "Cramer VIII, separate Greek commentary. Physical constituent starts at printed p.497 and closes at p.582. The heading names Coislin 224 f.334r. The work transmits twenty-two chapters, separate from the preceding Arethas and the authentic earlier twelve-book Oecumenius. https://archive.org/details/catenaegraecorum08cramuoft/page/n508/mode/1up"
+
 [[containers]]
 id = "work.otto-staehlin.clemens-alexandrinus-volume-three"
 manifest_sha256 = "d837c305dd5246b6a4f8f8c2dbaecbb18d5da9e13230627ce6af9063762550f6"
@@ -68686,3 +68720,18 @@ title = "Commentaria in epistolas canonicas: In epistolam I S. Ioannis"
 work_id = "work.cornelius-a-lapide.commentaria-in-epistolam-primam-sancti-ioannis"
 locator = "Vivès XX, UANL part 44, PDF p.1 left, printed p.628 only. Part 43 already contains the same spread."
 basis = "The printed page concludes First John before Second John starts at p.629. This final page and the First John argument and five chapters on pp.496–628 are physically documented by the separate print-part segments."
+
+[[containers]]
+id = "work.jacques-paul-migne.patrologia-graeca-volume-53"
+manifest_sha256 = "1ff4e848af0e2d13dec398f3625e2a913b8793ed2882aebb44da4f2b0cfd45f4"
+status = "partial"
+basis = "PG 53 contains the first part of the long series; the next volume continues the same work."
+unresolved = "Editorial and ancillary matter has not been inventoried as independent commentary."
+
+[[containers.constituents]]
+author = "John Chrysostom"
+title = "Homilies on Genesis"
+work_id = "work.john-chrysostom.homiliae-in-genesim"
+whole = false
+locator = "PG 53, homilies I–XLI, printed cols. 21–386, 1862 one-based PDF pp.23–387."
+basis = "The 1862 series title is on PDF 10. The Greek title and beginning are on PDF 23; the closing text and explicit of the first part appear on PDF 387. https://archive.org/download/patrologiae_cursus_completus_gr_vol_053/patrologiae_cursus_completus_gr_vol_053.pdf"

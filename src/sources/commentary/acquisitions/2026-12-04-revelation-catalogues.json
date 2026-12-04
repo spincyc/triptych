@@ -1,0 +1,2311 @@
+{
+  "schema": "triptych-commentary-acquisition/v1",
+  "subject": "The Apocalypse of John and its commentaries",
+  "audited_on": "2026-12-04",
+  "bound": "Book 73. Review all sixty-seven production queue identities, including all nine registered direct-exposition works, and search individual source, edition and translation identities in CSEL/Leipzig, Cramer, IRHT, BSB, BiblIndex, CUA Press, IVP, Cardiff, Morgan, Brepols, Trinity Cambridge, Utrecht/Heidelberg, the historical ANF volume, Sophia Scriptura, Lapide.org and the registered Bible witnesses.",
+  "selection": "Complete baseline including the 42 book-wide discovery attributions. The catalogue records selected concrete source and edition findings independently of the canonical passage roster. Forty existing source passages were indexed on this book at the baseline.",
+  "catalogues": [
+    {
+      "id": "j1",
+      "title": "Haussleiter, CSEL 49, historical facsimile",
+      "edition": "Haussleiter, CSEL 49, historical facsimile",
+      "url": "https://archive.org/download/corpusscriptorum0049unse/corpusscriptorum0049unse.pdf",
+      "query": "Check two independent presentations on facing pages, original on even-numbered printed pages and Jerome’s revision opposite, together with the independent preface and the new ending.",
+      "checked_on": "2026-12-04"
+    },
+    {
+      "id": "j2",
+      "title": "University of Leipzig, CSEL 49",
+      "edition": "University of Leipzig, CSEL 49",
+      "url": "https://raw.githubusercontent.com/OpenGreekAndLatin/csel-dev/2813e3a52b4206df0324299e5110e5bd0d95cee4/data/stoa0292e/stoa001/stoa0292e.stoa001.opp-lat1.xml",
+      "query": "The text contains sixteen numbered original chapters (65 sections), a prefatory letter by Jerome and seventeen readings whose chapter identifiers end in a.",
+      "checked_on": "2026-12-04"
+    },
+    {
+      "id": "j3",
+      "title": "Sophia Scriptura, first of three reading pages",
+      "edition": "Sophia Scriptura, first of three reading pages",
+      "url": "https://sophiascriptura.com/fathers/victorinus-apocalypsin/1-1/",
+      "query": "The publisher credits Claude claude-opus-5-5 for its CC0 English, made from Victorinus’s original. Check all 65 text groups and note the explicitly identified damaged passages.",
+      "checked_on": "2026-12-04"
+    },
+    {
+      "id": "j4",
+      "title": "Robert Ernest Wallis, ANF VII",
+      "edition": "Robert Ernest Wallis, ANF VII",
+      "url": "https://www.newadvent.org/fathers/0712.htm",
+      "query": "The historical English with its numbered lemmata represents the older published, revised recension. Separate the editorial annotations and elucidations.",
+      "checked_on": "2026-12-04"
+    },
+    {
+      "id": "j5",
+      "title": "Z. C. Esterson, Cardiff manuscript translation",
+      "edition": "Z. C. Esterson, Cardiff manuscript translation",
+      "url": "https://orca.cardiff.ac.uk/id/eprint/97767/1/2017estersonzcphd.pdf",
+      "query": "The research thesis treats the two forms, providing a further modern English study and translation under its repository conditions.",
+      "checked_on": "2026-12-04"
+    },
+    {
+      "id": "j6",
+      "title": "Lapide.org, Paris 1891, XXI",
+      "edition": "Lapide.org, Paris 1891, XXI",
+      "url": "https://lapide.org/81_Apocalypsis_Preliminares.html",
+      "query": "Distinguish title pages and the two prefatory dissertations from Lapide’s own canons. The book index includes all twenty-two chapters and the final chronology and doxology.",
+      "checked_on": "2026-12-04"
+    },
+    {
+      "id": "j7",
+      "title": "Lapide.org first-party source and translation notice",
+      "edition": "Lapide.org first-party source and translation notice",
+      "url": "https://raw.githubusercontent.com/farant/lapide/acc0fb6bf5cf9710b00255d3c22c38eb54ae3b45/README.md",
+      "query": "English is an independent Claude Opus 4.6 translation based on OCR of UANL scans. The later Latin markup is aligned to English. Check actual source files in both languages.",
+      "checked_on": "2026-12-04"
+    },
+    {
+      "id": "j8",
+      "title": "Authentic authorial prefatory matter",
+      "edition": "Authentic authorial prefatory matter",
+      "url": "https://lapide.org/81_Apocalypsis_Prooemiales_Canones.html",
+      "query": "Isolate Lapide’s opening from the two later historical dissertations. Inspect an independent conclusion in the Chronotaxis and Doxologia.",
+      "checked_on": "2026-12-04"
+    },
+    {
+      "id": "j9",
+      "title": "Cramer VIII, Oxford, 1844",
+      "edition": "Cramer VIII, Oxford, 1844",
+      "url": "https://archive.org/download/catenaegraecorum08cramuoft/catenaegraecorum08cramuoft.pdf",
+      "query": "The historical constituent contains prefatory excerpts from Oecumenius and Andrew, a numbered κεφάλαια list and a separate main body ending on p.496.",
+      "checked_on": "2026-12-04"
+    },
+    {
+      "id": "j10",
+      "title": "First1KGreek tlgX02",
+      "edition": "First1KGreek tlgX02",
+      "url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/8930f8b4471c24209b066c17d17e215a53951198/data/tlg4102/tlgX02/tlg4102.tlgX02.1st1K-grc1.xml",
+      "query": "Work-specific complete source preserving the text, its divisions, rubrics and apparatus.",
+      "checked_on": "2026-12-04"
+    },
+    {
+      "id": "j11",
+      "title": "Pinakes, IRHT, work 1386",
+      "edition": "Pinakes, IRHT, work 1386",
+      "url": "https://pinakes.irht.cnrs.fr/notices/oeuvre/1386/",
+      "query": "The catalogue assigns Cramer VIII pp.181–496 to Arethas. His chapter titles also circulated separately.",
+      "checked_on": "2026-12-04"
+    },
+    {
+      "id": "j12",
+      "title": "First1KGreek, independently transmitted Coislin text",
+      "edition": "First1KGreek, independently transmitted Coislin text",
+      "url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/8930f8b4471c24209b066c17d17e215a53951198/data/tlg4102/tlgX03/tlg4102.tlgX03.1st1K-grc1.xml",
+      "query": "The complete source is tlg4102.tlgX03.1st1K-grc1, distinct from the preceding tlgX02.",
+      "checked_on": "2026-12-04"
+    },
+    {
+      "id": "j13",
+      "title": "Cramer VIII primary plate",
+      "edition": "Cramer VIII primary plate",
+      "url": "https://archive.org/download/catenaegraecorum08cramuoft/catenaegraecorum08cramuoft.pdf",
+      "query": "Greek exposition begins on p.497 and ends on 582. The neighbouring commentary closes at p.496.",
+      "checked_on": "2026-12-04"
+    },
+    {
+      "id": "j14",
+      "title": "Catholic University of America Press, John Suggit",
+      "edition": "Catholic University of America Press, John Suggit",
+      "url": "https://www.cuapress.org/9780813226330/commentary-on-the-apocalypse/",
+      "query": "The publisher identifies Suggit’s complete modern human English of the Greek commentary.",
+      "checked_on": "2026-12-04"
+    },
+    {
+      "id": "j15",
+      "title": "InterVarsity Press, Greek Commentaries",
+      "edition": "InterVarsity Press, Greek Commentaries",
+      "url": "https://www.ivpr.es/greek-commentaries-on-revelation",
+      "query": "Weinrich separately translated Oecumenius and Andrew in the same collected volume.",
+      "checked_on": "2026-12-04"
+    },
+    {
+      "id": "j16",
+      "title": "CUA Press, Eugenia Scarvelis Constantinou",
+      "edition": "CUA Press, Eugenia Scarvelis Constantinou",
+      "url": "https://www.cuapress.org/9780813228112/commentary-on-the-apocalypse/",
+      "query": "Check the full human translation of the twenty-four λόγοι of three κεφάλαια each, separate from the Greek commentary in Cramer.",
+      "checked_on": "2026-12-04"
+    },
+    {
+      "id": "j17",
+      "title": "IVP, Greek Commentaries",
+      "edition": "IVP, Greek Commentaries",
+      "url": "https://www.ivpr.es/greek-commentaries-on-revelation",
+      "query": "William C. Weinrich separately translated Andrew’s original in the same collection as Oecumenius.",
+      "checked_on": "2026-12-04"
+    },
+    {
+      "id": "j18",
+      "title": "Edward Marshall, 1878 public-domain edition",
+      "edition": "Edward Marshall, 1878 public-domain edition",
+      "url": "https://archive.org/details/explanationapoc00bedegoog",
+      "query": "The English is complete in its three books, including the final request for the reader’s intercession. Six chapter VII sections are already admitted.",
+      "checked_on": "2026-12-04"
+    },
+    {
+      "id": "j19",
+      "title": "Marshall and Bede’s introductory letter",
+      "edition": "Marshall and Bede’s introductory letter",
+      "url": "https://sourcebooks.web.fordham.edu/source/bede-apoc.asp",
+      "query": "The Fordham copy reproduces the introductory material, including the Tyconian rules. The print contains the full commentary.",
+      "checked_on": "2026-12-04"
+    },
+    {
+      "id": "j20",
+      "title": "Vatican, Pal. lat. 297",
+      "edition": "Vatican, Pal. lat. 297",
+      "url": "https://digi.ub.uni-heidelberg.de/de/bpd/beschreibungen/bav_pal_lat_297.html",
+      "query": "The manuscript supplies a separately identified original Latin commentary, beginning with its own preface.",
+      "checked_on": "2026-12-04"
+    },
+    {
+      "id": "j21",
+      "title": "IVP, Western Apocalypse commentaries",
+      "edition": "IVP, Western Apocalypse commentaries",
+      "url": "https://www.ivpress.com/Media/Default/Downloads/alert-archives/alert-w12.pdf",
+      "query": "William Weinrich translated Bede amongst the four distinct Latin authors.",
+      "checked_on": "2026-12-04"
+    },
+    {
+      "id": "j22",
+      "title": "Biblioteca Capitolare di Verona, Florence 1721",
+      "edition": "Biblioteca Capitolare di Verona, Florence 1721",
+      "url": "https://www.capitolareverona.it/catalogo/pmb/opac_css/index.php?id=3306&lvl=author_see",
+      "query": "Maffei’s edition explicitly names the Apocalypse after the epistles and Acts. It transmits a book-specific constituent of the registered work.",
+      "checked_on": "2026-12-04"
+    },
+    {
+      "id": "j23",
+      "title": "DRBO, independently numbered historical notes",
+      "edition": "DRBO, independently numbered historical notes",
+      "url": "https://drbo.org/chapter/73001.htm",
+      "query": "Check all 22 chapters against the actual public-domain PG1581 source. Thirty-one physical paragraphs yield thirty-three notes, including two distinct pairs in 9:1 and 17:5.",
+      "checked_on": "2026-12-04"
+    },
+    {
+      "id": "j24",
+      "title": "PG1581",
+      "edition": "PG1581",
+      "url": "https://www.gutenberg.org/ebooks/1581",
+      "query": "Use held physical lines for the actual English wording in all 33 annotations.",
+      "checked_on": "2026-12-04"
+    },
+    {
+      "id": "j25",
+      "title": "Beatus of Liébana commentary witness",
+      "edition": "Beatus of Liébana commentary witness",
+      "url": "https://www.themorgan.org/manuscript/110807",
+      "query": "Morgan M.644 identifies the Beatus text and then the separate work of Jerome on Daniel.",
+      "checked_on": "2026-12-04"
+    },
+    {
+      "id": "j26",
+      "title": "Primasius of Hadrumetum commentary witness",
+      "edition": "Primasius of Hadrumetum commentary witness",
+      "url": "https://www.brepols.net/products/IS-9782503009216-1",
+      "query": "Brepols identifies its five-book critical text and the Oxford manuscript used by the edition.",
+      "checked_on": "2026-12-04"
+    },
+    {
+      "id": "j27",
+      "title": "Haimo of Auxerre commentary witness",
+      "edition": "Haimo of Auxerre commentary witness",
+      "url": "https://fama.irht.cnrs.fr/en/oeuvre/254631",
+      "query": "IRHT lists the titles and numerous witnesses under Haimo of Auxerre.",
+      "checked_on": "2026-12-04"
+    },
+    {
+      "id": "j28",
+      "title": "Ambrosius Autpertus commentary witness",
+      "edition": "Ambrosius Autpertus commentary witness",
+      "url": "https://fama.irht.cnrs.fr/oeuvre/254706",
+      "query": "IRHT identifies the early medieval exposition and its manuscript tradition.",
+      "checked_on": "2026-12-04"
+    },
+    {
+      "id": "j29",
+      "title": "Berengaudus Ferrariensis commentary witness",
+      "edition": "Berengaudus Ferrariensis commentary witness",
+      "url": "https://fama.irht.cnrs.fr/oeuvre/254707",
+      "query": "IRHT records the seven-visions work and its historical attributions to Bede, Ambrose and Berengar of Tours.",
+      "checked_on": "2026-12-04"
+    },
+    {
+      "id": "j30",
+      "title": "Richard of Saint Victor commentary witness",
+      "edition": "Richard of Saint Victor commentary witness",
+      "url": "https://bibale.irht.cnrs.fr/38605",
+      "query": "IRHT records the incipit and an alternate title.",
+      "checked_on": "2026-12-04"
+    },
+    {
+      "id": "j31",
+      "title": "Rupert of Deutz commentary witness",
+      "edition": "Rupert of Deutz commentary witness",
+      "url": "https://cervantesvirtual.com/portales/constitucion_1812/obra/ruperti-abbatis-monasterii-tuitiensis-commentariorum-in-apocalypsim-iohannis-libri-xii/",
+      "query": "The Universidad de Granada original is expressly in twelve books.",
+      "checked_on": "2026-12-04"
+    },
+    {
+      "id": "j32",
+      "title": "Joachim of Fiore commentary witness",
+      "edition": "Joachim of Fiore commentary witness",
+      "url": "https://www.digitale-sammlungen.de/de/view/bsb10165454",
+      "query": "BSB catalogues its 668-image Venice 1527 edition.",
+      "checked_on": "2026-12-04"
+    },
+    {
+      "id": "j33",
+      "title": "Peter John Olivi commentary witness",
+      "edition": "Peter John Olivi commentary witness",
+      "url": "https://www.franciscanpublications.com/products/peter-john-of-olivi-lectura-super-apocalypsim",
+      "query": "The critical edition contains a Latin text with an English introduction. The publisher explicitly records the fourteenth-century condemnation.",
+      "checked_on": "2026-12-04"
+    },
+    {
+      "id": "j34",
+      "title": "Jacques-Bénigne Bossuet commentary witness",
+      "edition": "Jacques-Bénigne Bossuet commentary witness",
+      "url": "https://parismuseescollections.paris.fr/en/node/219995",
+      "query": "The museum dates the original French commentary to 1689.",
+      "checked_on": "2026-12-04"
+    },
+    {
+      "id": "j35",
+      "title": "Hugh of Saint-Cher commentary witness",
+      "edition": "Hugh of Saint-Cher commentary witness",
+      "url": "https://mss-cat.trin.cam.ac.uk/Manuscript/B.3.20",
+      "query": "Cambridge Trinity B.3.20 has Hugh’s commentary on Revelation, with an identifiable division of the book.",
+      "checked_on": "2026-12-04"
+    },
+    {
+      "id": "j36",
+      "title": "Apringius of Beja commentary witness",
+      "edition": "Apringius of Beja commentary witness",
+      "url": "https://www.ivpress.com/Media/Default/Downloads/alert-archives/alert-w12.pdf",
+      "query": "The publisher identifies an independently translated Western commentary in Weinrich’s volume.",
+      "checked_on": "2026-12-04"
+    },
+    {
+      "id": "j37",
+      "title": "Caesarius of Arles commentary witness",
+      "edition": "Caesarius of Arles commentary witness",
+      "url": "https://www.ivpress.com/Media/Default/Downloads/alert-archives/alert-w12.pdf",
+      "query": "The complete extant homiletic expression translated by Weinrich is distinct from the three other Church authors in this volume.",
+      "checked_on": "2026-12-04"
+    }
+  ],
+  "catalogue_leads": [
+    {
+      "author": "Victorinus of Pettau",
+      "title": "Commentarius in Apocalypsin",
+      "token": "Apoc",
+      "source_ids": [
+        "j1",
+        "j2",
+        "j3",
+        "j4",
+        "j5"
+      ],
+      "bibliographic_locator": "Complete surviving original, separate revised text, complete independently credited English presentations.",
+      "coverage_basis": "Check two independent presentations on facing pages, original on even-numbered printed pages and Jerome’s revision opposite, together with the independent preface and the new ending. The text contains sixteen numbered original chapters (65 sections), a prefatory letter by Jerome and seventeen readings whose chapter identifiers end in a. The publisher credits Claude claude-opus-5-5 for its CC0 English, made from Victorinus’s original. Check all 65 text groups and note the explicitly identified damaged passages. The historical English with its numbered lemmata represents the older published, revised recension. Separate the editorial annotations and elucidations. The research thesis treats the two forms, providing a further modern English study and translation under its repository conditions.",
+      "identity_limit": "Jerome and later interpolators changed the transmitted wording including the millennium. The ANF does not supply an English counterpart to every original section.",
+      "rights_limit": "Evaluate individual print, transcription and translation grants independently. A catalogue confirms the identity or scope indicated.",
+      "next_action": "Preserve verified boundaries and check remaining separately identified expressions against their own rights and attribution.",
+      "work_id": "work.victorinus-of-pettau.commentarii-in-apocalypsin"
+    },
+    {
+      "author": "Cornelius a Lapide",
+      "title": "Commentaria in Apocalypsin S. Ioannis Apostoli",
+      "token": "Apoc",
+      "source_ids": [
+        "j6",
+        "j7",
+        "j8"
+      ],
+      "bibliographic_locator": "Twenty-two chapters and separately signed paratexts, Paris volume XXI.",
+      "coverage_basis": "Distinguish title pages and the two prefatory dissertations from Lapide’s own canons. The book index includes all twenty-two chapters and the final chronology and doxology. English is an independent Claude Opus 4.6 translation based on OCR of UANL scans. The later Latin markup is aligned to English. Check actual source files in both languages. Isolate Lapide’s opening from the two later historical dissertations. Inspect an independent conclusion in the Chronotaxis and Doxologia.",
+      "identity_limit": "The volume’s editor and later dissertation authors are not interchangeable with the Antwerp commentator.",
+      "rights_limit": "Evaluate individual print, transcription and translation grants independently. A catalogue confirms the identity or scope indicated.",
+      "next_action": "Preserve verified boundaries and check remaining separately identified expressions against their own rights and attribution.",
+      "work_id": "work.cornelius-a-lapide.commentaria-in-apocalypsin"
+    },
+    {
+      "author": "Arethas of Caesarea",
+      "title": "Commentarius in Apocalypsin",
+      "token": "Apoc",
+      "source_ids": [
+        "j9",
+        "j10",
+        "j11"
+      ],
+      "bibliographic_locator": "Cramer VIII, associated prefatory matter and pp.181–496.",
+      "coverage_basis": "The historical constituent contains prefatory excerpts from Oecumenius and Andrew, a numbered κεφάλαια list and a separate main body ending on p.496. Work-specific complete source preserving the text, its divisions, rubrics and apparatus. The catalogue assigns Cramer VIII pp.181–496 to Arethas. His chapter titles also circulated separately.",
+      "identity_limit": "Do not assign each quoted authority to Arethas, to the compiler of the separate X03 text or to Andrew.",
+      "rights_limit": "Evaluate individual print, transcription and translation grants independently. A catalogue confirms the identity or scope indicated.",
+      "next_action": "Preserve verified boundaries and check remaining separately identified expressions against their own rights and attribution.",
+      "work_id": "work.arethas-of-caesarea.commentarius-in-apocalypsin"
+    },
+    {
+      "author": "Pseudo-Oecumenius",
+      "title": "Commentarius in Apocalypsin e codice Coisliniano",
+      "token": "Apoc",
+      "source_ids": [
+        "j12",
+        "j13"
+      ],
+      "bibliographic_locator": "Cramer pp.497–582.",
+      "coverage_basis": "The complete source is tlg4102.tlgX03.1st1K-grc1, distinct from the preceding tlgX02. Greek exposition begins on p.497 and ends on 582. The neighbouring commentary closes at p.496.",
+      "identity_limit": "The title historically associated with Oecumenius does not establish authorship of this later digest or a complete English translation.",
+      "rights_limit": "Evaluate individual print, transcription and translation grants independently. A catalogue confirms the identity or scope indicated.",
+      "next_action": "Preserve verified boundaries and check remaining separately identified expressions against their own rights and attribution.",
+      "work_id": "work.pseudo-oecumenius.commentarius-in-apocalypsin-e-codice-coisliniano"
+    },
+    {
+      "author": "Oecumenius",
+      "title": "Commentarius in Apocalypsin",
+      "token": "Apoc",
+      "source_ids": [
+        "j14",
+        "j15"
+      ],
+      "bibliographic_locator": "Authentic Oecumenius, twelve books; two English translations.",
+      "coverage_basis": "The publisher identifies Suggit’s complete modern human English of the Greek commentary. Weinrich separately translated Oecumenius and Andrew in the same collected volume.",
+      "identity_limit": "The Coislin digest in Cramer has an independent transmission. Modern English publication establishes availability, not public reader rights.",
+      "rights_limit": "Evaluate individual print, transcription and translation grants independently. A catalogue confirms the identity or scope indicated.",
+      "next_action": "Preserve verified boundaries and check remaining separately identified expressions against their own rights and attribution."
+    },
+    {
+      "author": "Andrew of Caesarea",
+      "title": "Commentarius in Apocalypsin",
+      "token": "Apoc",
+      "source_ids": [
+        "j16",
+        "j17"
+      ],
+      "bibliographic_locator": "Seventy-two κεφάλαια, and two independently translated modern expressions.",
+      "coverage_basis": "Check the full human translation of the twenty-four λόγοι of three κεφάλαια each, separate from the Greek commentary in Cramer. William C. Weinrich separately translated Andrew’s original in the same collection as Oecumenius.",
+      "identity_limit": "The presence of a quotation in Arethas cannot certify a full Andrew chapter.",
+      "rights_limit": "Evaluate individual print, transcription and translation grants independently. A catalogue confirms the identity or scope indicated.",
+      "next_action": "Preserve verified boundaries and check remaining separately identified expressions against their own rights and attribution.",
+      "work_id": "work.andrew-of-caesarea.commentarius-in-apocalypsin"
+    },
+    {
+      "author": "Bede the Venerable",
+      "title": "Explanatio Apocalypsis",
+      "token": "Apoc",
+      "source_ids": [
+        "j18",
+        "j19",
+        "j20",
+        "j21"
+      ],
+      "bibliographic_locator": "Complete historical English, separately witnessed Latin and modern English; the registered Marshall passage IDs stay distinct.",
+      "coverage_basis": "The English is complete in its three books, including the final request for the reader’s intercession. Six chapter VII sections are already admitted. The Fordham copy reproduces the introductory material, including the Tyconian rules. The print contains the full commentary. The manuscript supplies a separately identified original Latin commentary, beginning with its own preface. William Weinrich translated Bede amongst the four distinct Latin authors.",
+      "identity_limit": "Other commentaries circulated under Bede’s name, including Berengaudus’s seven visions.",
+      "rights_limit": "Evaluate individual print, transcription and translation grants independently. A catalogue confirms the identity or scope indicated.",
+      "next_action": "Preserve verified boundaries and check remaining separately identified expressions against their own rights and attribution.",
+      "work_id": "work.bede.explanatio-apocalypsis"
+    },
+    {
+      "author": "Cassiodorus",
+      "title": "Complexiones in epistulas et acta apostolorum et apocalypsin",
+      "token": "Apoc",
+      "source_ids": [
+        "j22"
+      ],
+      "bibliographic_locator": "Final scriptural constituent of the Manni volume.",
+      "coverage_basis": "Maffei’s edition explicitly names the Apocalypse after the epistles and Acts. It transmits a book-specific constituent of the registered work.",
+      "identity_limit": "The epistle row counts do not establish the Apocalypse section boundaries.",
+      "rights_limit": "Evaluate individual print, transcription and translation grants independently. A catalogue confirms the identity or scope indicated.",
+      "next_action": "Preserve verified boundaries and check remaining separately identified expressions against their own rights and attribution.",
+      "work_id": "work.cassiodorus.complexiones-in-epistulas-et-acta-apostolorum-et-apocalypsin"
+    },
+    {
+      "author": "Richard Challoner",
+      "title": "New Testament annotations",
+      "token": "Apoc",
+      "source_ids": [
+        "j23",
+        "j24"
+      ],
+      "bibliographic_locator": "Revelation, twenty-two chapters.",
+      "coverage_basis": "Check all 22 chapters against the actual public-domain PG1581 source. Thirty-one physical paragraphs yield thirty-three notes, including two distinct pairs in 9:1 and 17:5. Use held physical lines for the actual English wording in all 33 annotations.",
+      "identity_limit": "The 22:10 retrospective mentions rival interpreters; its reference to Bossuet is distinct from that writer’s own commentary.",
+      "rights_limit": "Evaluate individual print, transcription and translation grants independently. A catalogue confirms the identity or scope indicated.",
+      "next_action": "Preserve verified boundaries and check remaining separately identified expressions against their own rights and attribution.",
+      "work_id": "work.richard-challoner.new-testament-annotations"
+    },
+    {
+      "author": "Beatus of Liébana",
+      "title": "Commentarius in Apocalypsin",
+      "token": "Apoc",
+      "source_ids": [
+        "j25"
+      ],
+      "bibliographic_locator": "Morgan M.644 identifies the Beatus text and then the separate work of Jerome on Daniel.",
+      "coverage_basis": "Morgan M.644 identifies the Beatus text and then the separate work of Jerome on Daniel.",
+      "identity_limit": "The illustrated collection is not all Beatus; retain the codex’s individual works.",
+      "rights_limit": "Evaluate individual print, transcription and translation grants independently. A catalogue confirms the identity or scope indicated.",
+      "next_action": "Preserve verified boundaries and check remaining separately identified expressions against their own rights and attribution."
+    },
+    {
+      "author": "Primasius of Hadrumetum",
+      "title": "Commentarius in Apocalypsin",
+      "token": "Apoc",
+      "source_ids": [
+        "j26"
+      ],
+      "bibliographic_locator": "Brepols identifies its five-book critical text and the Oxford manuscript used by the edition.",
+      "coverage_basis": "Brepols identifies its five-book critical text and the Oxford manuscript used by the edition.",
+      "identity_limit": "Citations from Tyconius and Augustine are not additional independent complete expressions.",
+      "rights_limit": "Evaluate individual print, transcription and translation grants independently. A catalogue confirms the identity or scope indicated.",
+      "next_action": "Preserve verified boundaries and check remaining separately identified expressions against their own rights and attribution."
+    },
+    {
+      "author": "Haimo of Auxerre",
+      "title": "Expositio in Apocalypsim beati Iohannis",
+      "token": "Apoc",
+      "source_ids": [
+        "j27"
+      ],
+      "bibliographic_locator": "IRHT lists the titles and numerous witnesses under Haimo of Auxerre.",
+      "coverage_basis": "IRHT lists the titles and numerous witnesses under Haimo of Auxerre.",
+      "identity_limit": "Historical Halberstadt, Haymo, Haimo and variants in the prior queue do not establish multiple authors.",
+      "rights_limit": "Evaluate individual print, transcription and translation grants independently. A catalogue confirms the identity or scope indicated.",
+      "next_action": "Preserve verified boundaries and check remaining separately identified expressions against their own rights and attribution."
+    },
+    {
+      "author": "Ambrosius Autpertus",
+      "title": "Expositio in Apocalypsin",
+      "token": "Apoc",
+      "source_ids": [
+        "j28"
+      ],
+      "bibliographic_locator": "IRHT identifies the early medieval exposition and its manuscript tradition.",
+      "coverage_basis": "IRHT identifies the early medieval exposition and its manuscript tradition.",
+      "identity_limit": "Resolve the Ambrose Autpert and Ambrosius Autpertus harvest forms. This author is distinct from Ambrose of Milan.",
+      "rights_limit": "Evaluate individual print, transcription and translation grants independently. A catalogue confirms the identity or scope indicated.",
+      "next_action": "Preserve verified boundaries and check remaining separately identified expressions against their own rights and attribution."
+    },
+    {
+      "author": "Berengaudus Ferrariensis",
+      "title": "Expositio super septem visiones libri Apocalypsis",
+      "token": "Apoc",
+      "source_ids": [
+        "j29"
+      ],
+      "bibliographic_locator": "IRHT records the seven-visions work and its historical attributions to Bede, Ambrose and Berengar of Tours.",
+      "coverage_basis": "IRHT records the seven-visions work and its historical attributions to Bede, Ambrose and Berengar of Tours.",
+      "identity_limit": "Do not import those attribution forms into Bede’s authentic three books or Ambrose.",
+      "rights_limit": "Evaluate individual print, transcription and translation grants independently. A catalogue confirms the identity or scope indicated.",
+      "next_action": "Preserve verified boundaries and check remaining separately identified expressions against their own rights and attribution."
+    },
+    {
+      "author": "Richard of Saint Victor",
+      "title": "In Apocalypsim Ioannis libri septem",
+      "token": "Apoc",
+      "source_ids": [
+        "j30"
+      ],
+      "bibliographic_locator": "IRHT records the incipit and an alternate title.",
+      "coverage_basis": "IRHT records the incipit and an alternate title.",
+      "identity_limit": "The four Saint/St. and historical spelling variants represent a single search target.",
+      "rights_limit": "Evaluate individual print, transcription and translation grants independently. A catalogue confirms the identity or scope indicated.",
+      "next_action": "Preserve verified boundaries and check remaining separately identified expressions against their own rights and attribution."
+    },
+    {
+      "author": "Rupert of Deutz",
+      "title": "Commentariorum in Apocalypsim Iohannis libri XII",
+      "token": "Apoc",
+      "source_ids": [
+        "j31"
+      ],
+      "bibliographic_locator": "The Universidad de Granada original is expressly in twelve books.",
+      "coverage_basis": "The Universidad de Granada original is expressly in twelve books.",
+      "identity_limit": "Three spelling variants and the short harvest title refer to this series.",
+      "rights_limit": "Evaluate individual print, transcription and translation grants independently. A catalogue confirms the identity or scope indicated.",
+      "next_action": "Preserve verified boundaries and check remaining separately identified expressions against their own rights and attribution."
+    },
+    {
+      "author": "Joachim of Fiore",
+      "title": "Expositio in Apocalypsim",
+      "token": "Apoc",
+      "source_ids": [
+        "j32"
+      ],
+      "bibliographic_locator": "BSB catalogues its 668-image Venice 1527 edition.",
+      "coverage_basis": "BSB catalogues its 668-image Venice 1527 edition.",
+      "identity_limit": "Distinguish its long introductory book from the continuous main text.",
+      "rights_limit": "Evaluate individual print, transcription and translation grants independently. A catalogue confirms the identity or scope indicated.",
+      "next_action": "Preserve verified boundaries and check remaining separately identified expressions against their own rights and attribution."
+    },
+    {
+      "author": "Peter John Olivi",
+      "title": "Lectura super Apocalypsim",
+      "token": "Apoc",
+      "source_ids": [
+        "j33"
+      ],
+      "bibliographic_locator": "The critical edition contains a Latin text with an English introduction. The publisher explicitly records the fourteenth-century condemnation.",
+      "coverage_basis": "The critical edition contains a Latin text with an English introduction. The publisher explicitly records the fourteenth-century condemnation.",
+      "identity_limit": "The English introduction is not an English translation of the commentary. Preserve the historical reception review.",
+      "rights_limit": "Evaluate individual print, transcription and translation grants independently. A catalogue confirms the identity or scope indicated.",
+      "next_action": "Preserve verified boundaries and check remaining separately identified expressions against their own rights and attribution."
+    },
+    {
+      "author": "Jacques-Bénigne Bossuet",
+      "title": "L’Apocalypse avec une explication",
+      "token": "Apoc",
+      "source_ids": [
+        "j34"
+      ],
+      "bibliographic_locator": "The museum dates the original French commentary to 1689.",
+      "coverage_basis": "The museum dates the original French commentary to 1689.",
+      "identity_limit": "His original book is distinct from a later dissertation about his system in the Vivès collection and Challoner’s mention of him.",
+      "rights_limit": "Evaluate individual print, transcription and translation grants independently. A catalogue confirms the identity or scope indicated.",
+      "next_action": "Preserve verified boundaries and check remaining separately identified expressions against their own rights and attribution."
+    },
+    {
+      "author": "Hugh of Saint-Cher",
+      "title": "Postillae in universa Biblia",
+      "token": "Apoc",
+      "source_ids": [
+        "j35"
+      ],
+      "bibliographic_locator": "Cambridge Trinity B.3.20 has Hugh’s commentary on Revelation, with an identifiable division of the book.",
+      "coverage_basis": "Cambridge Trinity B.3.20 has Hugh’s commentary on Revelation, with an identifiable division of the book.",
+      "identity_limit": "The whole-Bible title, authorial postil and anonymous ordinary Gloss need independent witness boundaries.",
+      "rights_limit": "Evaluate individual print, transcription and translation grants independently. A catalogue confirms the identity or scope indicated.",
+      "next_action": "Preserve verified boundaries and check remaining separately identified expressions against their own rights and attribution."
+    },
+    {
+      "author": "Apringius of Beja",
+      "title": "Tractatus in Apocalypsin",
+      "token": "Apoc",
+      "source_ids": [
+        "j36"
+      ],
+      "bibliographic_locator": "The publisher identifies an independently translated Western commentary in Weinrich’s volume.",
+      "coverage_basis": "The publisher identifies an independently translated Western commentary in Weinrich’s volume.",
+      "identity_limit": "The fragmentary transmission of Apringius must be distinguished from Victorinus copied into the missing middle.",
+      "rights_limit": "Evaluate individual print, transcription and translation grants independently. A catalogue confirms the identity or scope indicated.",
+      "next_action": "Preserve verified boundaries and check remaining separately identified expressions against their own rights and attribution."
+    },
+    {
+      "author": "Caesarius of Arles",
+      "title": "Expositio in Apocalypsim",
+      "token": "Apoc",
+      "source_ids": [
+        "j37"
+      ],
+      "bibliographic_locator": "The complete extant homiletic expression translated by Weinrich is distinct from the three other Church authors in this volume.",
+      "coverage_basis": "The complete extant homiletic expression translated by Weinrich is distinct from the three other Church authors in this volume.",
+      "identity_limit": "Some manuscripts and historic prints attribute the homilies to Augustine. The modern translation has separate rights.",
+      "rights_limit": "Evaluate individual print, transcription and translation grants independently. A catalogue confirms the identity or scope indicated.",
+      "next_action": "Preserve verified boundaries and check remaining separately identified expressions against their own rights and attribution."
+    }
+  ],
+  "queue_review": {
+    "command": "tools/commentary-work-index queue --book Apoc --json",
+    "scope": "Baseline 14f85c9437a59d5124b8f9bcf382caafdf28efb4. Twenty-six eligible and forty-one as-yet unreviewed identities. Repeated historical name and work variants remain individually traceable.",
+    "totals": {
+      "actions": {
+        "all-requested-expressions-verified": 3,
+        "inspect-registered-edition": 3,
+        "locate-complete-edition": 14,
+        "locate-english-expression": 1,
+        "original-verified-english-gap": 1,
+        "resolve-recorded-gap": 1,
+        "review-author-standing": 41,
+        "review-identity": 3
+      },
+      "book_attributions": 42,
+      "books": 1,
+      "queue_entries": 67,
+      "registered_works": 9,
+      "scope": {
+        "eligible": 26,
+        "unreviewed": 41
+      },
+      "verified_expressions": 18,
+      "whole_expressions": 19
+    },
+    "discovery_class_counts": {
+      "admitted_passages": 9,
+      "book_attributions": 42,
+      "chapter_leads": 26
+    },
+    "rows": [
+      {
+        "key": "work.augustine.de-civitate-dei",
+        "title": "De civitate Dei",
+        "author": "Augustine of Hippo",
+        "scope": "eligible",
+        "next_action": "inspect-registered-edition",
+        "observed_names": [
+          [
+            "Augustine",
+            "De civitate Dei"
+          ],
+          [
+            "Augustine of Hippo",
+            "De civitate Dei"
+          ]
+        ],
+        "discovery_classes": [
+          "admitted_passages"
+        ],
+        "work_id": "work.augustine.de-civitate-dei"
+      },
+      {
+        "key": "work.bede.explanatio-apocalypsis",
+        "title": "Explanatio Apocalypsis",
+        "author": "Bede the Venerable",
+        "scope": "eligible",
+        "next_action": "inspect-registered-edition",
+        "observed_names": [
+          [
+            "Bede the Venerable",
+            "Explanatio Apocalypsis"
+          ],
+          [
+            "Bede the Venerable",
+            "Expositio Apocalypseos"
+          ]
+        ],
+        "discovery_classes": [
+          "admitted_passages",
+          "book_attributions",
+          "chapter_leads"
+        ],
+        "work_id": "work.bede.explanatio-apocalypsis"
+      },
+      {
+        "key": "work.irenaeus.adversus-haereses",
+        "title": "Adversus haereses",
+        "author": "Irenaeus of Lyons",
+        "scope": "eligible",
+        "next_action": "inspect-registered-edition",
+        "observed_names": [
+          [
+            "Irenaeus of Lyons",
+            "Adversus haereses"
+          ],
+          [
+            "Irenaeus of Lyons",
+            "Against Heresies"
+          ]
+        ],
+        "discovery_classes": [
+          "admitted_passages"
+        ],
+        "work_id": "work.irenaeus.adversus-haereses"
+      },
+      {
+        "key": "lead:bede/expositio%20apocalypseos",
+        "title": "Expositio Apocalypseos",
+        "author": "Bede",
+        "scope": "eligible",
+        "next_action": "review-identity",
+        "observed_names": [
+          [
+            "Bede",
+            "Expositio Apocalypseos"
+          ]
+        ],
+        "discovery_classes": [
+          "chapter_leads"
+        ]
+      },
+      {
+        "key": "lead:cornelius%20a%20lapide/commentaria%20in%20scripturam%20sacram",
+        "title": "Commentaria in Scripturam Sacram",
+        "author": "Cornelius a Lapide",
+        "scope": "eligible",
+        "next_action": "review-identity",
+        "observed_names": [
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Acta Apostolorum"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Acta Apostolorum, Epistolas Canonicas et Apocalypsin"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Acta Apostolorum, Epistolas canonicas et Apocalypsin"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Danielem prophetam"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Ecclesiasticum"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Epistolas Canonicas"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Esdram, Nehemiam, Tobiam, Iudith, Esther et Machabaeos"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Esdram, Nehemiam, Tobiam, Judith, Esther et Machabaeos"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Ieremiam prophetam"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Ieremiam, Threnos et Baruch"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Iosue, Iudicum, Ruth, IV libros Regum et II Paralipomenon"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Isaiam prophetam"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Jeremiam prophetam"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Numeros"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Omnes Divi Pauli Epistolas"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Pentateuchum Mosis"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Pentateuchum Mosis: In Exodum"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Pentateuchum Mosis: In Leviticum"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Pentateuchum Mosis: In Numeros"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Pentateuchum Mosis: in Genesim"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Proverbia Salomonis"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Sapientiam"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Scripturam Sacram"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in duodecim prophetas minores"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in epistolas canonicas"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in librum Iob"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in omnes divi Pauli epistolas"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in quatuor Evangelia"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in quatuor Evangelia: in Matthaeum"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentarius in Ecclesiasten"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentarius in Ecclesiasticum"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentarius in Evangelium secundum Matthaeum"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentarius in Librum Sapientiae"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentarius in epistolam ad Galatas"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentarius in quatuor Evangelia"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentary on Isaiah"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentary on the Gospel of John"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentary on the Pentateuch: Exodus"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentary on the Pentateuch: Genesis"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentary on the Pentateuch: Leviticus"
+          ]
+        ],
+        "discovery_classes": [
+          "chapter_leads"
+        ]
+      },
+      {
+        "key": "lead:hugh%20of%20saint-cher/postillae%20in%20universa%20biblia",
+        "title": "Postillae in universa Biblia",
+        "author": "Hugh of Saint-Cher",
+        "scope": "eligible",
+        "next_action": "review-identity",
+        "observed_names": [
+          [
+            "Hugh of Saint-Cher",
+            "Postilla in Acta Apostolorum"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postilla in Apocalypsim"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postilla in Danielem"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postilla in Ecclesiasticum"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postilla in Epistolam ad Romanos"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postilla in Evangelium secundum Matthaeum"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postilla in Ezechielem"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postilla in Ieremiam"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postilla in Psalterium"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postilla in Sophoniam"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postilla in epistolam ad Galatas"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postilla in epistolam ad Philippenses"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postilla in librum Iob"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postilla in totam Bibliam"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postilla on Isaiah"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postilla on Jeremiah"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postilla on the Whole Bible"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postilla super Actus Apostolorum"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postillae in Psalterium"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postillae in Universa Biblia"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postillae in totam Bibliam"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postillae in universa Biblia"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postillae in universa Biblia iuxta quadruplicem sensum"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postillae in universa Biblia: In Danielem"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postillae in universa Biblia: In Exodum"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postillae in universa Biblia: In Leviticum"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postillae in universa Biblia: In Osee"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postillae in universa Biblia: In librum Numerorum"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postillae in universa Biblia: in Osee"
+          ]
+        ],
+        "discovery_classes": [
+          "book_attributions",
+          "chapter_leads"
+        ]
+      },
+      {
+        "key": "lead:albert%20the%20great/enarrationes%20in%20apocalypsim",
+        "title": "Enarrationes in Apocalypsim",
+        "author": "Albert the Great",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "observed_names": [
+          [
+            "Albert the Great",
+            "Enarrationes in Apocalypsim"
+          ]
+        ],
+        "discovery_classes": [
+          "chapter_leads"
+        ]
+      },
+      {
+        "key": "lead:cassiodorus/complexiones%20in%20apocalypsin",
+        "title": "Complexiones in Apocalypsin",
+        "author": "Cassiodorus",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "observed_names": [
+          [
+            "Cassiodorus",
+            "Complexiones in Apocalypsin"
+          ]
+        ],
+        "discovery_classes": [
+          "book_attributions"
+        ]
+      },
+      {
+        "key": "lead:cornelius%20a%20lapide/commentaria%20in%20apocalypsin%20s.%20ioannis%20apostoli",
+        "title": "Commentaria in Apocalypsin S. Ioannis Apostoli",
+        "author": "Cornelius a Lapide",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "observed_names": [
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Apocalypsin S. Ioannis Apostoli"
+          ]
+        ],
+        "discovery_classes": [
+          "book_attributions"
+        ]
+      },
+      {
+        "key": "lead:cornelius%20a%20lapide/commentarius%20in%20apocalypsin%20s.%20ioannis",
+        "title": "Commentarius in Apocalypsin S. Ioannis",
+        "author": "Cornelius a Lapide",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "observed_names": [
+          [
+            "Cornelius a Lapide",
+            "Commentarius in Apocalypsin S. Ioannis"
+          ]
+        ],
+        "discovery_classes": [
+          "book_attributions"
+        ]
+      },
+      {
+        "key": "lead:denis%20the%20carthusian/enarratio%20in%20apocalypsim%20beati%20ioannis",
+        "title": "Enarratio in Apocalypsim beati Ioannis",
+        "author": "Denis the Carthusian",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "observed_names": [
+          [
+            "Denis the Carthusian",
+            "Enarratio in Apocalypsim beati Ioannis"
+          ]
+        ],
+        "discovery_classes": [
+          "book_attributions"
+        ]
+      },
+      {
+        "key": "lead:denis%20the%20carthusian/enarrationes%20in%20omnes%20libros%20sacrae%20scripturae",
+        "title": "Enarrationes in omnes libros sacrae Scripturae",
+        "author": "Denis the Carthusian",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "observed_names": [
+          [
+            "Denis the Carthusian",
+            "Enarrationes in omnes libros sacrae Scripturae"
+          ]
+        ],
+        "discovery_classes": [
+          "chapter_leads"
+        ]
+      },
+      {
+        "key": "lead:denis%20the%20carthusian/enarrationes%20in%20universam%20bibliam",
+        "title": "Enarrationes in universam Bibliam",
+        "author": "Denis the Carthusian",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "observed_names": [
+          [
+            "Denis the Carthusian",
+            "Commentary on Exodus"
+          ],
+          [
+            "Denis the Carthusian",
+            "Commentary on the Gospel of John"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Acta Apostolorum"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Actus Apostolorum"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Danielem prophetam"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Ecclesiasten"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Ecclesiasticum"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Epistolam II ad Corinthios"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Epistolam ad Ephesios"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Epistolam ad Romanos"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Evangelium secundum Ioannem"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Evangelium secundum Lucam"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Evangelium secundum Marcum"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Evangelium secundum Matthaeum"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Exodum"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Genesim"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Isaiam"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Isaiam prophetam"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Jeremiam prophetam"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Leviticum"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Librum Sapientiae"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in epistolam I ad Thessalonicenses"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in epistolam I ad Timotheum"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in epistolam ad Colossenses"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in epistolam ad Galatas"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in epistolam ad Hebraeos"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in epistolam ad Philemonem"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in epistolam ad Philippenses"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in epistolam ad Titum"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in epistolam ii ad Thessalonicenses"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in librum Esther"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in librum Iob"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in librum Numerorum"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in librum Sapientiae"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in librum Tobiae"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in librum primum Regum"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarrationes in Psalmos"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarrationes in duodecim prophetas minores"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarrationes in quatuor Evangelistas"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarrationes in universam Bibliam"
+          ]
+        ],
+        "discovery_classes": [
+          "chapter_leads"
+        ]
+      },
+      {
+        "key": "lead:nicholas%20of%20lyra/postilla%20litteralis%20super%20apocalypsim",
+        "title": "Postilla litteralis super Apocalypsim",
+        "author": "Nicholas of Lyra",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "observed_names": [
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis super Apocalypsim"
+          ]
+        ],
+        "discovery_classes": [
+          "book_attributions"
+        ]
+      },
+      {
+        "key": "lead:nicholas%20of%20lyra/postilla%20litteralis%20super%20totam%20bibliam",
+        "title": "Postilla litteralis super totam Bibliam",
+        "author": "Nicholas of Lyra",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "observed_names": [
+          [
+            "Nicholas of Lyra",
+            "Literal Postill on Leviticus"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Literal Postill on the Whole Bible"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Literal Postill on the Whole Bible: Leviticus"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla Litteralis super Totam Bibliam"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis on Jeremiah"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis on Luke"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis super Evangelium Matthaei"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis super Genesim"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis super Isaiam"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis super Psalterium"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis super librum Sapientiae"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis super totam Bibliam"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis super totam Bibliam (in Michaeam)"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis super totam Bibliam: Genesis"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis super totam Bibliam: In Danielem"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis super totam Bibliam: In Exodum"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis super totam Bibliam: In Leviticum"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis super totam Bibliam: In Numeros"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis super totam Bibliam: In Osee"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis super totam Bibliam: In librum Numerorum"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis super totam Bibliam: in Osee"
+          ]
+        ],
+        "discovery_classes": [
+          "chapter_leads"
+        ]
+      },
+      {
+        "key": "lead:rupert%20of%20deutz/commentaria%20in%20apocalypsim",
+        "title": "Commentaria in Apocalypsim",
+        "author": "Rupert of Deutz",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "observed_names": [
+          [
+            "Rupert of Deutz",
+            "Commentaria in Apocalypsim"
+          ]
+        ],
+        "discovery_classes": [
+          "chapter_leads"
+        ]
+      },
+      {
+        "key": "lead:rupert%20of%20deutz/commentaria%20in%20apocalypsim%20ioannis%20apostoli",
+        "title": "Commentaria in Apocalypsim Ioannis apostoli",
+        "author": "Rupert of Deutz",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "observed_names": [
+          [
+            "Rupert of Deutz",
+            "Commentaria in Apocalypsim Ioannis apostoli"
+          ]
+        ],
+        "discovery_classes": [
+          "book_attributions"
+        ]
+      },
+      {
+        "key": "lead:rupert%20of%20deutz/commentaria%20in%20apocalypsim%20iohannis",
+        "title": "Commentaria in Apocalypsim Iohannis",
+        "author": "Rupert of Deutz",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "observed_names": [
+          [
+            "Rupert of Deutz",
+            "Commentaria in Apocalypsim Iohannis"
+          ]
+        ],
+        "discovery_classes": [
+          "chapter_leads"
+        ]
+      },
+      {
+        "key": "lead:rupert%20of%20deutz/commentaria%20in%20apocalypsim%20iohannis%20libri%20xii",
+        "title": "Commentaria in Apocalypsim Iohannis libri XII",
+        "author": "Rupert of Deutz",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "observed_names": [
+          [
+            "Rupert of Deutz",
+            "Commentaria in Apocalypsim Iohannis libri XII"
+          ]
+        ],
+        "discovery_classes": [
+          "book_attributions"
+        ]
+      },
+      {
+        "key": "lead:walafrid%20strabo/glossa%20ordinaria",
+        "title": "Glossa ordinaria",
+        "author": "Walafrid Strabo",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "observed_names": [
+          [
+            "Walafrid Strabo",
+            "Glossa Ordinaria"
+          ],
+          [
+            "Walafrid Strabo",
+            "Glossa ordinaria"
+          ],
+          [
+            "Walafrid Strabo",
+            "Glossa ordinaria in Ieremiam"
+          ],
+          [
+            "Walafrid Strabo",
+            "Glossa ordinaria in Leviticum"
+          ],
+          [
+            "Walafrid Strabo",
+            "Glossa ordinaria in Zachariam"
+          ],
+          [
+            "Walafrid Strabo",
+            "Glossa ordinaria in duodecim prophetas minores"
+          ],
+          [
+            "Walafrid Strabo",
+            "Glossa ordinaria in libros Machabaeorum"
+          ],
+          [
+            "Walafrid Strabo",
+            "Glossa ordinaria in librum Sapientiae"
+          ],
+          [
+            "Walafrid Strabo",
+            "Glossa ordinaria on Exodus"
+          ],
+          [
+            "Walafrid Strabo",
+            "Glossa ordinaria on Isaiah"
+          ]
+        ],
+        "discovery_classes": [
+          "chapter_leads"
+        ]
+      },
+      {
+        "key": "work.ambrose.hexameron",
+        "title": "Hexameron",
+        "author": "Ambrose of Milan",
+        "scope": "eligible",
+        "next_action": "resolve-recorded-gap",
+        "observed_names": [
+          [
+            "Ambrose of Milan",
+            "Exameron"
+          ],
+          [
+            "Ambrose of Milan",
+            "Hexameron"
+          ]
+        ],
+        "discovery_classes": [
+          "admitted_passages"
+        ],
+        "work_id": "work.ambrose.hexameron"
+      },
+      {
+        "key": "work.alcuin-of-york.interrogationes-et-responsiones-in-genesim",
+        "title": "Interrogationes et responsiones in Genesim",
+        "author": "Alcuin of York",
+        "scope": "eligible",
+        "next_action": "locate-english-expression",
+        "observed_names": [
+          [
+            "Alcuin of York",
+            "Interrogationes et responsiones in Genesim"
+          ],
+          [
+            "Alcuin of York",
+            "Questions and Answers on Genesis"
+          ]
+        ],
+        "discovery_classes": [
+          "admitted_passages"
+        ],
+        "work_id": "work.alcuin-of-york.interrogationes-et-responsiones-in-genesim"
+      },
+      {
+        "key": "lead:alexander%20minorita/expositio%20in%20apocalypsim",
+        "title": "Expositio in Apocalypsim",
+        "author": "Alexander Minorita",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "observed_names": [
+          [
+            "Alexander Minorita",
+            "Expositio in Apocalypsim"
+          ]
+        ],
+        "discovery_classes": [
+          "book_attributions"
+        ]
+      },
+      {
+        "key": "lead:ambrose%20autpert/expositio%20in%20apocalypsin",
+        "title": "Expositio in Apocalypsin",
+        "author": "Ambrose Autpert",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "observed_names": [
+          [
+            "Ambrose Autpert",
+            "Expositio in Apocalypsin"
+          ]
+        ],
+        "discovery_classes": [
+          "book_attributions",
+          "chapter_leads"
+        ]
+      },
+      {
+        "key": "lead:ambrosius%20autpertus/expositio%20in%20apocalypsin",
+        "title": "Expositio in Apocalypsin",
+        "author": "Ambrosius Autpertus",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "observed_names": [
+          [
+            "Ambrosius Autpertus",
+            "Expositio in Apocalypsin"
+          ]
+        ],
+        "discovery_classes": [
+          "book_attributions"
+        ]
+      },
+      {
+        "key": "lead:andrew%20of%20caesarea/commentarii%20in%20apocalypsin",
+        "title": "Commentarii in Apocalypsin",
+        "author": "Andrew of Caesarea",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "observed_names": [
+          [
+            "Andrew of Caesarea",
+            "Commentarii in Apocalypsin"
+          ]
+        ],
+        "discovery_classes": [
+          "book_attributions"
+        ]
+      },
+      {
+        "key": "lead:andrew%20of%20caesarea/commentarius%20in%20apocalypsin",
+        "title": "Commentarius in Apocalypsin",
+        "author": "Andrew of Caesarea",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "observed_names": [
+          [
+            "Andrew of Caesarea",
+            "Commentarius in Apocalypsin"
+          ]
+        ],
+        "discovery_classes": [
+          "book_attributions",
+          "chapter_leads"
+        ]
+      },
+      {
+        "key": "lead:apringius%20of%20beja/tractatus%20in%20apocalypsin",
+        "title": "Tractatus in Apocalypsin",
+        "author": "Apringius of Beja",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "observed_names": [
+          [
+            "Apringius of Beja",
+            "Tractatus in Apocalypsin"
+          ]
+        ],
+        "discovery_classes": [
+          "book_attributions"
+        ]
+      },
+      {
+        "key": "lead:arethas%20of%20caesarea/commentarius%20in%20apocalypsin",
+        "title": "Commentarius in Apocalypsin",
+        "author": "Arethas of Caesarea",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "observed_names": [
+          [
+            "Arethas of Caesarea",
+            "Commentarius in Apocalypsin"
+          ]
+        ],
+        "discovery_classes": [
+          "book_attributions"
+        ]
+      },
+      {
+        "key": "lead:bartholomew%20holzhauser/interpretatio%20in%20apocalypsin",
+        "title": "Interpretatio in Apocalypsin",
+        "author": "Bartholomew Holzhauser",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "observed_names": [
+          [
+            "Bartholomew Holzhauser",
+            "Interpretatio in Apocalypsin"
+          ]
+        ],
+        "discovery_classes": [
+          "book_attributions"
+        ]
+      },
+      {
+        "key": "lead:beatus%20of%20liebana/commentarius%20in%20apocalypsin",
+        "title": "Commentarius in Apocalypsin",
+        "author": "Beatus of Liebana",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "observed_names": [
+          [
+            "Beatus of Liebana",
+            "Commentarius in Apocalypsin"
+          ]
+        ],
+        "discovery_classes": [
+          "chapter_leads"
+        ]
+      },
+      {
+        "key": "lead:beatus%20of%20li%C3%A9bana/commentarius%20in%20apocalypsin",
+        "title": "Commentarius in Apocalypsin",
+        "author": "Beatus of Liébana",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "observed_names": [
+          [
+            "Beatus of Liébana",
+            "Commentarius in Apocalypsin"
+          ]
+        ],
+        "discovery_classes": [
+          "book_attributions"
+        ]
+      },
+      {
+        "key": "lead:blasius%20viegas/commentarii%20exegetici%20in%20apocalypsim%20ioannis%20apostoli",
+        "title": "Commentarii exegetici in Apocalypsim Ioannis Apostoli",
+        "author": "Blasius Viegas",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "observed_names": [
+          [
+            "Blasius Viegas",
+            "Commentarii exegetici in Apocalypsim Ioannis Apostoli"
+          ]
+        ],
+        "discovery_classes": [
+          "book_attributions"
+        ]
+      },
+      {
+        "key": "lead:bruno%20of%20segni/expositio%20in%20apocalypsim",
+        "title": "Expositio in Apocalypsim",
+        "author": "Bruno of Segni",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "observed_names": [
+          [
+            "Bruno of Segni",
+            "Expositio in Apocalypsim"
+          ]
+        ],
+        "discovery_classes": [
+          "book_attributions",
+          "chapter_leads"
+        ]
+      },
+      {
+        "key": "lead:caesarius%20of%20arles/expositio%20in%20apocalypsim",
+        "title": "Expositio in Apocalypsim",
+        "author": "Caesarius of Arles",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "observed_names": [
+          [
+            "Caesarius of Arles",
+            "Expositio in Apocalypsim"
+          ]
+        ],
+        "discovery_classes": [
+          "book_attributions",
+          "chapter_leads"
+        ]
+      },
+      {
+        "key": "lead:charles%20walmesley/the%20general%20history%20of%20the%20christian%20church%2C%20chiefly%20deduced%20from%20the%20apocalypse%20of%20st%20john",
+        "title": "The General History of the Christian Church, chiefly deduced from the Apocalypse of St John",
+        "author": "Charles Walmesley",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "observed_names": [
+          [
+            "Charles Walmesley",
+            "The General History of the Christian Church, chiefly deduced from the Apocalypse of St John"
+          ]
+        ],
+        "discovery_classes": [
+          "book_attributions"
+        ]
+      },
+      {
+        "key": "lead:ernst%20wilhelm%20hengstenberg/die%20offenbarung%20des%20heiligen%20johannes",
+        "title": "Die Offenbarung des heiligen Johannes",
+        "author": "Ernst Wilhelm Hengstenberg",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "observed_names": [
+          [
+            "Ernst Wilhelm Hengstenberg",
+            "Die Offenbarung des heiligen Johannes"
+          ]
+        ],
+        "discovery_classes": [
+          "book_attributions"
+        ]
+      },
+      {
+        "key": "lead:francisco%20ribera/in%20sacram%20beati%20ioannis%20apostoli%20et%20evangelistae%20apocalypsin%20commentarii",
+        "title": "In sacram beati Ioannis Apostoli et Evangelistae Apocalypsin commentarii",
+        "author": "Francisco Ribera",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "observed_names": [
+          [
+            "Francisco Ribera",
+            "In sacram beati Ioannis Apostoli et Evangelistae Apocalypsin commentarii"
+          ]
+        ],
+        "discovery_classes": [
+          "book_attributions"
+        ]
+      },
+      {
+        "key": "lead:haimo%20of%20auxerre/expositio%20in%20apocalypsin",
+        "title": "Expositio in Apocalypsin",
+        "author": "Haimo of Auxerre",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "observed_names": [
+          [
+            "Haimo of Auxerre",
+            "Expositio in Apocalypsin"
+          ]
+        ],
+        "discovery_classes": [
+          "chapter_leads"
+        ]
+      },
+      {
+        "key": "lead:haimo%20of%20halberstadt/expositio%20in%20apocalypsin",
+        "title": "Expositio in Apocalypsin",
+        "author": "Haimo of Halberstadt",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "observed_names": [
+          [
+            "Haimo of Halberstadt",
+            "Expositio in Apocalypsin"
+          ]
+        ],
+        "discovery_classes": [
+          "chapter_leads"
+        ]
+      },
+      {
+        "key": "lead:haymo%20of%20auxerre/expositio%20in%20apocalypsin%20b.%20ioannis",
+        "title": "Expositio in Apocalypsin B. Ioannis",
+        "author": "Haymo of Auxerre",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "observed_names": [
+          [
+            "Haymo of Auxerre",
+            "Expositio in Apocalypsin B. Ioannis"
+          ]
+        ],
+        "discovery_classes": [
+          "book_attributions"
+        ]
+      },
+      {
+        "key": "lead:haymo%20of%20auxerre/expositio%20in%20apocalypsin%20b.%20joannis",
+        "title": "Expositio in Apocalypsin B. Joannis",
+        "author": "Haymo of Auxerre",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "observed_names": [
+          [
+            "Haymo of Auxerre",
+            "Expositio in Apocalypsin B. Joannis"
+          ]
+        ],
+        "discovery_classes": [
+          "book_attributions"
+        ]
+      },
+      {
+        "key": "lead:haymo%20of%20halberstadt/expositio%20in%20apocalypsin",
+        "title": "Expositio in Apocalypsin",
+        "author": "Haymo of Halberstadt",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "observed_names": [
+          [
+            "Haymo of Halberstadt",
+            "Expositio in Apocalypsin"
+          ]
+        ],
+        "discovery_classes": [
+          "chapter_leads"
+        ]
+      },
+      {
+        "key": "lead:haymo%20of%20halberstadt/expositio%20in%20apocalypsin%20b.%20ioannis",
+        "title": "Expositio in Apocalypsin B. Ioannis",
+        "author": "Haymo of Halberstadt",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "observed_names": [
+          [
+            "Haymo of Halberstadt",
+            "Expositio in Apocalypsin B. Ioannis"
+          ]
+        ],
+        "discovery_classes": [
+          "chapter_leads"
+        ]
+      },
+      {
+        "key": "lead:heinrich%20bullinger/in%20apocalypsim%20iesu%20christi%20conciones%20centum",
+        "title": "In Apocalypsim Iesu Christi conciones centum",
+        "author": "Heinrich Bullinger",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "observed_names": [
+          [
+            "Heinrich Bullinger",
+            "In Apocalypsim Iesu Christi conciones centum"
+          ]
+        ],
+        "discovery_classes": [
+          "book_attributions"
+        ]
+      },
+      {
+        "key": "lead:hugh%20of%20saint%20cher/postilla%20in%20apocalypsim",
+        "title": "Postilla in Apocalypsim",
+        "author": "Hugh of Saint Cher",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "observed_names": [
+          [
+            "Hugh of Saint Cher",
+            "Postilla in Apocalypsim"
+          ]
+        ],
+        "discovery_classes": [
+          "book_attributions"
+        ]
+      },
+      {
+        "key": "lead:jacques-b%C3%A9nigne%20bossuet/l%27apocalypse%20avec%20une%20explication",
+        "title": "L'Apocalypse avec une explication",
+        "author": "Jacques-Bénigne Bossuet",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "observed_names": [
+          [
+            "Jacques-Bénigne Bossuet",
+            "L'Apocalypse avec une explication"
+          ]
+        ],
+        "discovery_classes": [
+          "book_attributions"
+        ]
+      },
+      {
+        "key": "lead:joachim%20of%20fiore/expositio%20in%20apocalypsim",
+        "title": "Expositio in Apocalypsim",
+        "author": "Joachim of Fiore",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "observed_names": [
+          [
+            "Joachim of Fiore",
+            "Expositio in Apocalypsim"
+          ]
+        ],
+        "discovery_classes": [
+          "book_attributions",
+          "chapter_leads"
+        ]
+      },
+      {
+        "key": "lead:johann%20albrecht%20bengel/erkl%C3%A4rte%20offenbarung%20johannis",
+        "title": "Erklärte Offenbarung Johannis",
+        "author": "Johann Albrecht Bengel",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "observed_names": [
+          [
+            "Johann Albrecht Bengel",
+            "Erklärte Offenbarung Johannis"
+          ]
+        ],
+        "discovery_classes": [
+          "book_attributions"
+        ]
+      },
+      {
+        "key": "lead:jo%C3%A3o%20da%20sylveira/commentarii%20in%20apocalypsim%20b.%20ioannis%20apostoli",
+        "title": "Commentarii in Apocalypsim B. Ioannis Apostoli",
+        "author": "João da Sylveira",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "observed_names": [
+          [
+            "João da Sylveira",
+            "Commentarii in Apocalypsim B. Ioannis Apostoli"
+          ]
+        ],
+        "discovery_classes": [
+          "book_attributions"
+        ]
+      },
+      {
+        "key": "lead:luis%20de%20alc%C3%A1zar/vestigatio%20arcani%20sensus%20in%20apocalypsi",
+        "title": "Vestigatio arcani sensus in Apocalypsi",
+        "author": "Luis de Alcázar",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "observed_names": [
+          [
+            "Luis de Alcázar",
+            "Vestigatio arcani sensus in Apocalypsi"
+          ]
+        ],
+        "discovery_classes": [
+          "book_attributions"
+        ]
+      },
+      {
+        "key": "lead:luis%20del%20alc%C3%A1zar/vestigatio%20arcani%20sensus%20in%20apocalypsi",
+        "title": "Vestigatio arcani sensus in Apocalypsi",
+        "author": "Luis del Alcázar",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "observed_names": [
+          [
+            "Luis del Alcázar",
+            "Vestigatio arcani sensus in Apocalypsi"
+          ]
+        ],
+        "discovery_classes": [
+          "book_attributions"
+        ]
+      },
+      {
+        "key": "lead:martin%20of%20le%C3%B3n/expositio%20libri%20apocalypsis",
+        "title": "Expositio libri Apocalypsis",
+        "author": "Martin of León",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "observed_names": [
+          [
+            "Martin of León",
+            "Expositio libri Apocalypsis"
+          ]
+        ],
+        "discovery_classes": [
+          "book_attributions"
+        ]
+      },
+      {
+        "key": "lead:oecumenius/commentarius%20in%20apocalypsin",
+        "title": "Commentarius in Apocalypsin",
+        "author": "Oecumenius",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "observed_names": [
+          [
+            "Oecumenius",
+            "Commentarius in Apocalypsin"
+          ]
+        ],
+        "discovery_classes": [
+          "book_attributions"
+        ]
+      },
+      {
+        "key": "lead:peter%20john%20olivi/lectura%20super%20apocalypsim",
+        "title": "Lectura super Apocalypsim",
+        "author": "Peter John Olivi",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "observed_names": [
+          [
+            "Peter John Olivi",
+            "Lectura super Apocalypsim"
+          ]
+        ],
+        "discovery_classes": [
+          "book_attributions"
+        ]
+      },
+      {
+        "key": "lead:primasius%20of%20hadrumetum/commentarius%20in%20apocalypsin",
+        "title": "Commentarius in Apocalypsin",
+        "author": "Primasius of Hadrumetum",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "observed_names": [
+          [
+            "Primasius of Hadrumetum",
+            "Commentarius in Apocalypsin"
+          ]
+        ],
+        "discovery_classes": [
+          "book_attributions",
+          "chapter_leads"
+        ]
+      },
+      {
+        "key": "lead:richard%20of%20saint%20victor/in%20apocalypsim%20ioannis",
+        "title": "In Apocalypsim Ioannis",
+        "author": "Richard of Saint Victor",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "observed_names": [
+          [
+            "Richard of Saint Victor",
+            "In Apocalypsim Ioannis"
+          ]
+        ],
+        "discovery_classes": [
+          "chapter_leads"
+        ]
+      },
+      {
+        "key": "lead:richard%20of%20saint%20victor/in%20apocalypsim%20ioannis%20libri%20septem",
+        "title": "In Apocalypsim Ioannis libri septem",
+        "author": "Richard of Saint Victor",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "observed_names": [
+          [
+            "Richard of Saint Victor",
+            "In Apocalypsim Ioannis libri septem"
+          ]
+        ],
+        "discovery_classes": [
+          "book_attributions"
+        ]
+      },
+      {
+        "key": "lead:richard%20of%20saint-victor/in%20apocalypsim%20ioannis%20libri%20septem",
+        "title": "In Apocalypsim Ioannis libri septem",
+        "author": "Richard of Saint-Victor",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "observed_names": [
+          [
+            "Richard of Saint-Victor",
+            "In Apocalypsim Ioannis libri septem"
+          ]
+        ],
+        "discovery_classes": [
+          "chapter_leads"
+        ]
+      },
+      {
+        "key": "lead:richard%20of%20st.%20victor/in%20apocalypsim%20ioannis",
+        "title": "In Apocalypsim Ioannis",
+        "author": "Richard of St. Victor",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "observed_names": [
+          [
+            "Richard of St. Victor",
+            "In Apocalypsim Ioannis"
+          ]
+        ],
+        "discovery_classes": [
+          "chapter_leads"
+        ]
+      },
+      {
+        "key": "lead:tyconius/expositio%20apocalypseos",
+        "title": "Expositio Apocalypseos",
+        "author": "Tyconius",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "observed_names": [
+          [
+            "Tyconius",
+            "Expositio Apocalypseos"
+          ]
+        ],
+        "discovery_classes": [
+          "book_attributions"
+        ]
+      },
+      {
+        "key": "lead:victorinus%20of%20pettau/commentarius%20in%20apocalypsim%20ioannis",
+        "title": "Commentarius in Apocalypsim Ioannis",
+        "author": "Victorinus of Pettau",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "observed_names": [
+          [
+            "Victorinus of Pettau",
+            "Commentarius in Apocalypsim Ioannis"
+          ]
+        ],
+        "discovery_classes": [
+          "book_attributions"
+        ]
+      },
+      {
+        "key": "lead:victorinus%20of%20pettau/commentarius%20in%20apocalypsin",
+        "title": "Commentarius in Apocalypsin",
+        "author": "Victorinus of Pettau",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "observed_names": [
+          [
+            "Victorinus of Pettau",
+            "Commentarius in Apocalypsin"
+          ]
+        ],
+        "discovery_classes": [
+          "book_attributions",
+          "chapter_leads"
+        ]
+      },
+      {
+        "key": "work.augustine.quaestiones-in-heptateuchum",
+        "title": "Quaestiones in Heptateuchum",
+        "author": "Augustine of Hippo",
+        "scope": "eligible",
+        "next_action": "original-verified-english-gap",
+        "observed_names": [
+          [
+            "Augustine of Hippo",
+            "Quaestiones in Heptateuchum"
+          ],
+          [
+            "Augustine of Hippo",
+            "Questions on the Heptateuch (four questions)"
+          ]
+        ],
+        "discovery_classes": [
+          "admitted_passages"
+        ],
+        "work_id": "work.augustine.quaestiones-in-heptateuchum"
+      },
+      {
+        "key": "work.ambrose.de-abraham",
+        "title": "De Abraham",
+        "author": "Ambrose of Milan",
+        "scope": "eligible",
+        "next_action": "all-requested-expressions-verified",
+        "observed_names": [
+          [
+            "Ambrose of Milan",
+            "De Abraham"
+          ]
+        ],
+        "discovery_classes": [
+          "admitted_passages"
+        ],
+        "work_id": "work.ambrose.de-abraham"
+      },
+      {
+        "key": "work.ambrose.de-paradiso",
+        "title": "De paradiso",
+        "author": "Ambrose of Milan",
+        "scope": "eligible",
+        "next_action": "all-requested-expressions-verified",
+        "observed_names": [
+          [
+            "Ambrose of Milan",
+            "De paradiso"
+          ]
+        ],
+        "discovery_classes": [
+          "admitted_passages"
+        ],
+        "work_id": "work.ambrose.de-paradiso"
+      },
+      {
+        "key": "work.ambrose.de-patriarchis",
+        "title": "De patriarchis",
+        "author": "Ambrose of Milan",
+        "scope": "eligible",
+        "next_action": "all-requested-expressions-verified",
+        "observed_names": [
+          [
+            "Ambrose of Milan",
+            "De patriarchis"
+          ]
+        ],
+        "discovery_classes": [
+          "admitted_passages"
+        ],
+        "work_id": "work.ambrose.de-patriarchis"
+      }
+    ]
+  },
+  "reconciliations": [
+    "CSEL 49 distinguishes the Ottobonian Victorinus from Jerome’s revised text and subsequent interpolations. Pre-1916 Wallis English follows the revised transmission. Sophia supplies an English of the original.",
+    "Cramer VIII prints Arethas and a distinct Coislin commentary catalogued as Pseudo-Oecumenius. Andrew’s seventy-two chapters and the authentic twelve-book Oecumenius require their own original editions.",
+    "Berengaudus, Bede, Ambrosius Autpertus and Ambrose of Milan are separate persons and works; Haimo/Haymo labels do not warrant duplicate editions.",
+    "The historical citations for Hengstenberg, Bullinger and Bengel remain documentary leads; borrowed authors, confessional history, uncertain ascriptions and the reception of Olivi do not independently establish a canonical reading.",
+    "Twenty-two sets of independently numbered Challoner notes and all 65 original Victorinus units were checked separately from twenty-two chapters and closing supplements of the later Lapide publication."
+  ]
+}

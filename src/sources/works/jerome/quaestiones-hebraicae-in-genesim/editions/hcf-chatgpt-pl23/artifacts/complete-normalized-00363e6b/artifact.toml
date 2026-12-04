@@ -1,0 +1,20 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.jerome.quaestiones-hebraicae-in-genesim.hcf-chatgpt-pl23.complete-normalized-00363e6b"
+edition_id = "edition.jerome.quaestiones-hebraicae-in-genesim.hcf-chatgpt-pl23"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "Historical Christian Faith expressly dedicates the writings in its database to the public domain and identifies its Migne translations as made by ChatGPT. This document independently identifies its translator. https://raw.githubusercontent.com/HistoricalChristianFaith/Writings-Database/96f9ec1a696883eb6f8d9e03bfe9ba56b461dc3a/README.md"
+rights_jurisdiction = "United States"
+provenance = "Complete English expression, including all original h2 sections and their paragraphs from Preface to 49:27. Heading misprints are retained."
+retrieved = "2026-12-04"
+sha256 = "00363e6b13926e2fc72bbe52a544ad104af32d76347a65d116bb5e3900cbb662"
+byte_size = 141807
+path = "src/sources/works/jerome/quaestiones-hebraicae-in-genesim/editions/hcf-chatgpt-pl23/artifacts/complete-normalized-00363e6b/source.txt"
+indexable = true
+source_url = "https://raw.githubusercontent.com/HistoricalChristianFaith/Writings-Database/96f9ec1a696883eb6f8d9e03bfe9ba56b461dc3a/Jerome/Hebrew%20Questions%20on%20Genesis.html"
+derived_from = "artifact.jerome.quaestiones-hebraicae-in-genesim.hcf-chatgpt-pl23.complete-hcf-html-07ad6315"
+transformation = "Exclude the title and source-credit line. Emit every h2 and its complete English paragraphs in document order. Treat double br as paragraph separators and normalize HTML whitespace; preserve the publisher’s wording and numerals."
+encoding = "utf-8"

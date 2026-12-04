@@ -427,15 +427,14 @@ reason = "Primary liturgical, rubrical, historical-translation, or canonical Bib
 [[sources]]
 id = "jerome-quaest-hebr-gen-3-15"
 binding_index = 39
-binding_sha256 = "f7be67ecc0abd26b2e36a72d1859a551215e0eb1782d3f8bd7d29159807d69db"
+binding_sha256 = "73e5b22fe183a636d9d8410a9948edc0f1fd8ca5d1943515892e2476d0c6a89b"
 source_id = "passage.jerome.quaestiones-hebraicae-in-genesim.latin-vallarsi-migne-pl-23.14"
-source_fingerprint = "sha256:ff623aeee5ae23e3d0cee4ba6602bf683854188cf3fcc4792a84370236a82d8f"
+source_fingerprint = "sha256:367c3b9c538668b1593f6b9710c4028dad41fc9d929c5dc29d802a56e77ceea1"
 locus = "14 (Quaestiones Hebraicae in Genesim on Gen 3:15; PL 23)"
 relationship = "analogue"
-disposition = "deferred"
-scripture_extents = [{ token = "Gen", first_chapter = 3, first_verse = 15, last_chapter = 3, last_verse = 15 }]
-missing_criteria = ["migne-printed-column-verification"]
-reason = "Genesis Catena passage held at inspected state in src/sources/ (transcribed from Latin Wikisource), awaiting collation against Migne PL 23 printed column before verified admission."
+disposition = "admitted"
+passage_ids = ["passage.jerome.quaestiones-hebraicae-in-genesim.latin-vallarsi-migne-pl-23.14"]
+reason = "The 1845 Migne print was independently collated. The registered passage on Gen 3:15 interprets the defeat of the serpent and explicitly applies Rom 16:20. Its admitted role in this proper remains analogue."
 
 [[sources]]
 id = "bede-in-princ-gen-3-15"

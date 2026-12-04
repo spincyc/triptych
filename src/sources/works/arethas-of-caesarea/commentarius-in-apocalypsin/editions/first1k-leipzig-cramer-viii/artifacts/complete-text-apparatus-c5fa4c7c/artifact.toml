@@ -1,0 +1,21 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.arethas-of-caesarea.commentarius-in-apocalypsin.first1k-leipzig-cramer-viii.complete-text-apparatus-c5fa4c7c"
+edition_id = "edition.arethas-of-caesarea.commentarius-in-apocalypsin.first1k-leipzig-cramer-viii"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+rights_basis = "Creative Commons Attribution-ShareAlike 4.0 International. University of Leipzig, Digital Divide Data and Open Greek and Latin, after the edition of J. A. Cramer. https://creativecommons.org/licenses/by-sa/4.0/"
+rights_jurisdiction = "United States"
+provenance = "Cramer VIII, separate Greek commentary. Physical constituent starts at printed p.177 and closes at p.496. The first four pages are an independent table, and the running title precedes chapter one on p.181. The two introductory extracts on pp.173–176 are named Oecumenius and Andrew in print and do not enter the Arethas TEI. The TEI has no division 26. Within division 25 it transcribes ΚΕΘ. ΚΗ. at the fifth trumpet (Apoc 9:1); the scanned p.311 actually prints ΚΕΦ. ΚΗ. (28). The ensuing digital division is 27. The fifth-trumpet material is present; this documentary witness preserves the irregular label. The compiler preserves other authorities."
+retrieved = "2026-12-04"
+sha256 = "c5fa4c7c9b53c80746387f5887616f5da21edc642ce051e16cef2226056ce67a"
+byte_size = 1167728
+path = "src/sources/works/arethas-of-caesarea/commentarius-in-apocalypsin/editions/first1k-leipzig-cramer-viii/artifacts/complete-text-apparatus-c5fa4c7c/source.txt"
+indexable = true
+source_url = "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/8930f8b4471c24209b066c17d17e215a53951198/data/tlg4102/tlgX02/tlg4102.tlgX02.1st1K-grc1.xml"
+derived_from = "artifact.arethas-of-caesarea.commentarius-in-apocalypsin.first1k-leipzig-cramer-viii.complete-first1k-tei-9845ec4f"
+transformation = "Normalize whitespace of every native source division and preserve the bodies, superscriptions, variant notes and apparatus, one division per line."
+license = "CC-BY-SA-4.0"
+encoding = "utf-8"

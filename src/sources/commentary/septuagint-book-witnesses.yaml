@@ -11,6 +11,20 @@ schema: 1
 fragment_register: src/sources/commentary/fragment-loci.yaml
 harvest_register: src/sources/commentary/book-commentary-audit.yaml
 witnesses:
+  rabanus-genesis-migne-1864:
+    author: Rabanus Maurus
+    title: Commentaria in Genesim
+    edition: Migne PL 107, Paris 1864
+    work_id: work.rabanus-maurus.commentaria-in-genesim
+    edition_id: edition.rabanus-maurus.commentaria-in-genesim.1864-paris-migne-pl107
+    artifact_id: artifact.rabanus-maurus.commentaria-in-genesim.1864-paris-migne-pl107.print-checked-excerpts-87755029
+    language: la
+    url: https://archive.org/download/patrologiaecur107mign/patrologiaecur107mign.pdf#page=224
+    rights: Rabanus’s original Latin was published in Migne by 1851. The nineteenth-century text is public domain in the
+      United States. The project separately read and optically compared the historical printed pages.
+    tradition: The original compares explicit readings called Septuagint with Latin lemmata, distinguishing different Greek
+      and Jewish traditions. Five examples were inspected against Swete’s text; 5:25’s reported age of 167 differs from
+      Swete’s 187.
   bede-in-principium-genesis-latin:
     author: Bede
     title: In principium Genesis
@@ -1137,6 +1151,12 @@ witnesses:
 books:
   Gen:
     witnesses:
+    - id: rabanus-genesis-migne-1864
+      status: text-inspected
+      locator: I.9 on Genesis 2:2; II.4 on Lamech; III.8–9 and IV.9.
+      url: https://archive.org/download/patrologiaecur107mign/patrologiaecur107mign.pdf#page=236
+      evidence: The named Greek readings on the sixth day and Jacob’s 75 descendants can be checked in Swete Genesis 2:2
+        and 46:27.
     - id: bede-in-principium-genesis-latin
       status: text-inspected
       locator: Bede I.7, Genesis 1:8.

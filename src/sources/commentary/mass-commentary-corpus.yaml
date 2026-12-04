@@ -1,15 +1,15 @@
 schema: triptych-missal-commentary-corpus/v1
 status: ok
 lead_scope_counts:
-  eligible: 7171
+  eligible: 7176
   excluded: 18
-  unreviewed: 1872
+  unreviewed: 1866
 numbering: vulgate
 numbering_note: 'Psalm loci are vulgate numbering, not Hebrew, though the book names are modern:
   Psalms 24 is Ad te levavi. Every other book stands as its missal printed it, which is the
   Vulgate''s division for roman-1962 and the Lectionary''s for postconciliar; where those
   differ by a chapter the citation is listed under refused_loci or misrouted_citations below.'
-discovery_sha256: sha256:11a9df77bec34277ff43120288215fef811ea9b46aa1c2390e164545bcb8842a
+discovery_sha256: sha256:a0ebef6cafaadd95e599dd514ed34aa9985a144b503c1765c9f42d70ba71fd76
 max_results_per_passage: 20
 max_results_per_mass: 20
 mass_count: 1097
@@ -27098,7 +27098,7 @@ masses:
     date: '1471'
     role: saintly
     confidence: 0.3333
-    score: 0.9576
+    score: 0.9076
     passages:
     - Isaiah 30:19-30:21; 30:23-30:26
     - Matthew 9:35-10:1; 10:6-10:8
@@ -27111,7 +27111,7 @@ masses:
     date: '1263'
     role: saintly
     confidence: 0.6667
-    score: 0.7361
+    score: 0.7028
     passages:
     - Isaiah 30:19-30:21; 30:23-30:26
     - Matthew 9:35-10:1; 10:6-10:8
@@ -27133,7 +27133,7 @@ masses:
     date: '1471'
     role: saintly
     confidence: 0.6667
-    score: 0.4316
+    score: 0.4137
     passages:
     - Isaiah 30:19-30:21; 30:23-30:26
     - Matthew 9:35-10:1; 10:6-10:8
@@ -27214,6 +27214,15 @@ masses:
     score: 0.25
     passages:
     - Matthew 9:35-10:1; 10:6-10:8
+  - work_id: work.victorinus-of-pettau.commentarii-in-apocalypsin
+    author: Victorinus of Pettau
+    title: Commentarius in Apocalypsin
+    date: '304'
+    role: saint
+    confidence: 1.0
+    score: 0.25
+    passages:
+    - Revelation 22:12
   - work_id: null
     author: Albert the Great
     title: Commentarii in Psalmos
@@ -27224,15 +27233,6 @@ masses:
     passages:
     - Psalms 146:1-146:2; 146:3-146:4; 146:5-146:6
     - Psalms 79:4; 79:2
-  - work_id: work.jerome.commentarii-in-isaiam
-    author: Jerome
-    title: Commentariorum in Isaiam libri XVIII
-    date: '420'
-    role: church-father
-    confidence: 1.0
-    score: 0.2
-    passages:
-    - Isaiah 30:19-30:21; 30:23-30:26
   passage_count: 5
 - calendar: postconciliar
   mass_key: advent-1-thursday
@@ -28693,7 +28693,7 @@ masses:
     date: '1471'
     role: saintly
     confidence: 0.3333
-    score: 0.85
+    score: 0.8
     passages:
     - Luke 3:4; 3:6
     - Matthew 17:10-17:13
@@ -28706,7 +28706,7 @@ masses:
     date: '1263'
     role: saintly
     confidence: 0.6667
-    score: 0.7056
+    score: 0.6722
     passages:
     - Luke 3:4; 3:6
     - Matthew 17:10-17:13
@@ -28738,7 +28738,7 @@ masses:
     date: '1471'
     role: saintly
     confidence: 0.6667
-    score: 0.4643
+    score: 0.4464
     passages:
     - Luke 3:4; 3:6
     - Psalms 79:2ac; 79:3b; 79:15-79:16; 79:18-79:19
@@ -28801,6 +28801,15 @@ masses:
     score: 0.25
     passages:
     - Matthew 17:10-17:13
+  - work_id: work.victorinus-of-pettau.commentarii-in-apocalypsin
+    author: Victorinus of Pettau
+    title: Commentarius in Apocalypsin
+    date: '304'
+    role: saint
+    confidence: 1.0
+    score: 0.25
+    passages:
+    - Revelation 22:12
   - work_id: null
     author: Jerome
     title: Commentarioli in Psalmos
@@ -28811,16 +28820,6 @@ masses:
     passages:
     - Psalms 79:2ac; 79:3b; 79:15-79:16; 79:18-79:19
     - Psalms 79:4; 79:2
-  - work_id: null
-    author: Thomas Aquinas
-    title: Catena aurea in quatuor Evangelia
-    date: '1274'
-    role: doctor
-    confidence: 1.0
-    score: 0.1944
-    passages:
-    - Luke 3:4; 3:6
-    - Matthew 17:10-17:13
   passage_count: 5
 - calendar: postconciliar
   mass_key: advent-2-thursday
@@ -32464,7 +32463,7 @@ masses:
     date: '1471'
     role: saintly
     confidence: 0.6667
-    score: 0.7647
+    score: 0.7536
     passages:
     - Isaiah 9:5
     - Luke 1:57-1:66
@@ -32478,23 +32477,10 @@ masses:
     date: '1263'
     role: saintly
     confidence: 0.6667
-    score: 0.6854
+    score: 0.6615
     passages:
     - Isaiah 9:5
     - Luke 1:57-1:66
-    - Malachi 3:1-3:4; 3:23-3:24
-    - Psalms 24:4-24:5ab; 24:8-24:9; 24:10; 24:14
-    - Psalms 71:17
-    - Revelation 3:20
-  - work_id: null
-    author: Denis the Carthusian
-    title: Enarrationes in omnes libros sacrae Scripturae
-    date: '1471'
-    role: saintly
-    confidence: 0.3333
-    score: 0.5457
-    passages:
-    - Isaiah 9:5
     - Malachi 3:1-3:4; 3:23-3:24
     - Psalms 24:4-24:5ab; 24:8-24:9; 24:10; 24:14
     - Psalms 71:17
@@ -32509,6 +32495,19 @@ masses:
     passages:
     - Psalms 24:4-24:5ab; 24:8-24:9; 24:10; 24:14
     - Psalms 71:17
+  - work_id: null
+    author: Denis the Carthusian
+    title: Enarrationes in omnes libros sacrae Scripturae
+    date: '1471'
+    role: saintly
+    confidence: 0.3333
+    score: 0.5123
+    passages:
+    - Isaiah 9:5
+    - Malachi 3:1-3:4; 3:23-3:24
+    - Psalms 24:4-24:5ab; 24:8-24:9; 24:10; 24:14
+    - Psalms 71:17
+    - Revelation 3:20
   - work_id: work.ambrose.expositio-evangelii-secundum-lucam
     author: Ambrose of Milan
     title: Expositio Evangelii secundum Lucam
@@ -32592,15 +32591,6 @@ masses:
     score: 0.3333
     passages:
     - Revelation 3:20
-  - work_id: work.bede.explanatio-apocalypsis
-    author: Bede the Venerable
-    title: Expositio Apocalypseos
-    date: '735'
-    role: doctor
-    confidence: 0.6667
-    score: 0.25
-    passages:
-    - Revelation 3:20
   - work_id: null
     author: Bonaventure
     title: Commentarius in Evangelium S. Lucae
@@ -32610,6 +32600,15 @@ masses:
     score: 0.25
     passages:
     - Luke 1:57-1:66
+  - work_id: work.jerome.commentarii-in-isaiam
+    author: Jerome
+    title: Commentariorum in Isaiam libri XVIII
+    date: '420'
+    role: church-father
+    confidence: 1.0
+    score: 0.25
+    passages:
+    - Isaiah 9:5
   passage_count: 6
 - calendar: postconciliar
   mass_key: advent-december-24
@@ -32874,7 +32873,7 @@ masses:
     date: '1471'
     role: saintly
     confidence: 0.6667
-    score: 1.0861
+    score: 1.0361
     passages:
     - 1 John 3:1-3:3
     - Matthew 11:28
@@ -32936,7 +32935,7 @@ masses:
     date: '1263'
     role: saintly
     confidence: 0.6667
-    score: 0.8944
+    score: 0.8611
     passages:
     - 1 John 3:1-3:3
     - Matthew 11:28
@@ -32955,18 +32954,6 @@ masses:
     - Matthew 11:28
     - Matthew 5:1-5:12a
     - Matthew 5:8-5:10
-  - work_id: null
-    author: Denis the Carthusian
-    title: Enarrationes in omnes libros sacrae Scripturae
-    date: '1471'
-    role: saintly
-    confidence: 0.3333
-    score: 0.5004
-    passages:
-    - 1 John 3:1-3:3
-    - Matthew 11:28
-    - Psalms 23:1-23:2; 23:3-23:4ab; 23:5-23:6
-    - Revelation 7:2-7:4; 7:9-7:14
   - work_id: null
     author: Cassiodorus
     title: Expositio Psalmorum
@@ -32987,6 +32974,18 @@ masses:
     - Matthew 11:28
     - Matthew 5:1-5:12a
     - Matthew 5:8-5:10
+  - work_id: null
+    author: Denis the Carthusian
+    title: Enarrationes in omnes libros sacrae Scripturae
+    date: '1471'
+    role: saintly
+    confidence: 0.3333
+    score: 0.4826
+    passages:
+    - 1 John 3:1-3:3
+    - Matthew 11:28
+    - Psalms 23:1-23:2; 23:3-23:4ab; 23:5-23:6
+    - Revelation 7:2-7:4; 7:9-7:14
   - work_id: null
     author: Paschasius Radbertus
     title: Expositio in Matheo libri XII
@@ -34951,7 +34950,7 @@ masses:
     passages:
     - Acts 1:12-1:14
     - Acts 1:14
-  - work_id: null
+  - work_id: work.john-chrysostom.homiliae-in-genesim
     author: John Chrysostom
     title: Homilies on Genesis
     date: '407'
@@ -35281,7 +35280,7 @@ masses:
     date: '1471'
     role: saintly
     confidence: 0.6667
-    score: 0.9631
+    score: 0.8965
     passages:
     - Isaiah 61:1
     - Isaiah 61:1-61:3a; 61:6a; 61:8b-61:9
@@ -35296,7 +35295,7 @@ masses:
     date: '1263'
     role: saintly
     confidence: 0.6667
-    score: 0.8389
+    score: 0.7913
     passages:
     - Isaiah 61:1
     - Isaiah 61:1-61:3a; 61:6a; 61:8b-61:9
@@ -35331,7 +35330,7 @@ masses:
     date: '1471'
     role: saintly
     confidence: 0.3333
-    score: 0.6421
+    score: 0.6199
     passages:
     - Isaiah 61:1
     - Isaiah 61:1-61:3a; 61:6a; 61:8b-61:9
@@ -35349,16 +35348,6 @@ masses:
     score: 0.5
     passages:
     - Luke 4:16-4:21
-  - work_id: work.bede.explanatio-apocalypsis
-    author: Bede the Venerable
-    title: Expositio Apocalypseos
-    date: '735'
-    role: doctor
-    confidence: 0.6667
-    score: 0.5
-    passages:
-    - Revelation 1:5-1:8
-    - Revelation 1:6
   - work_id: null
     author: Eusebius of Caesarea
     title: Commentarius in Isaiam
@@ -35379,6 +35368,26 @@ masses:
     passages:
     - Psalms 88:2
     - Psalms 88:21-88:22; 88:25; 88:27
+  - work_id: work.victorinus-of-pettau.commentarii-in-apocalypsin
+    author: Victorinus of Pettau
+    title: Commentarius in Apocalypsin
+    date: '304'
+    role: church-father
+    confidence: 1.0
+    score: 0.5
+    passages:
+    - Revelation 1:5-1:8
+    - Revelation 1:6
+  - work_id: work.bede.explanatio-apocalypsis
+    author: Bede the Venerable
+    title: Expositio Apocalypseos
+    date: '735'
+    role: doctor
+    confidence: 0.6667
+    score: 0.4
+    passages:
+    - Revelation 1:5-1:8
+    - Revelation 1:6
   - work_id: work.jerome.commentarii-in-isaiam
     author: Jerome
     title: Commentariorum in Isaiam libri XVIII
@@ -35415,16 +35424,6 @@ masses:
     role: church-father
     confidence: 1.0
     score: 0.3333
-    passages:
-    - Psalms 88:2
-    - Psalms 88:21-88:22; 88:25; 88:27
-  - work_id: null
-    author: Albert the Great
-    title: Commentarii in Psalmos
-    date: '1280'
-    role: doctor
-    confidence: 0.6667
-    score: 0.2857
     passages:
     - Psalms 88:2
     - Psalms 88:21-88:22; 88:25; 88:27
@@ -35498,7 +35497,7 @@ masses:
     date: '1471'
     role: saintly
     confidence: 1.0
-    score: 2.5277
+    score: 2.5055
     passages:
     - 1 Corinthians 15:20-15:26; 15:28
     - 2 Samuel 5:1-5:3
@@ -35522,7 +35521,7 @@ masses:
     date: '1263'
     role: saintly
     confidence: 1.0
-    score: 2.344
+    score: 2.2964
     passages:
     - 1 Corinthians 15:20-15:26; 15:28
     - 2 Samuel 5:1-5:3
@@ -35558,7 +35557,7 @@ masses:
     date: '735'
     role: doctor
     confidence: 1.0
-    score: 1.5
+    score: 1.4
     passages:
     - Revelation 1:5-1:8
     - Revelation 1:6
@@ -35569,7 +35568,7 @@ masses:
     date: '1471'
     role: saintly
     confidence: 0.6667
-    score: 1.4423
+    score: 1.3757
     passages:
     - 1 Corinthians 15:20-15:26; 15:28
     - 2 Samuel 5:1-5:3
@@ -35634,7 +35633,7 @@ masses:
     date: '1129'
     role: saintly
     confidence: 0.6667
-    score: 0.8333
+    score: 0.8095
     passages:
     - Revelation 1:5-1:8
     - Revelation 1:6
@@ -35651,6 +35650,17 @@ masses:
     - Psalms 22:1-22:2a; 22:2b-22:3; 22:5-22:6
     - Psalms 28:10-28:11
     - Psalms 92:1ab; 92:1c-92:2; 92:5
+  - work_id: work.victorinus-of-pettau.commentarii-in-apocalypsin
+    author: Victorinus of Pettau
+    title: Commentarius in Apocalypsin
+    date: '304'
+    role: church-father
+    confidence: 1.0
+    score: 0.6667
+    passages:
+    - Revelation 1:5-1:8
+    - Revelation 1:6
+    - Revelation 5:12
   - work_id: work.robert-bellarmine.commentary-on-the-book-of-psalms
     author: Robert Bellarmine
     title: Explanatio in Psalmos
@@ -35669,7 +35679,7 @@ masses:
     date: '849'
     role: saintly
     confidence: 0.3333
-    score: 0.6074
+    score: 0.5895
     passages:
     - Luke 23:35-23:43
     - Mark 11:9; 11:10
@@ -35699,15 +35709,6 @@ masses:
     score: 0.5
     passages:
     - John 18:33b-18:37
-  - work_id: work.ambrose.expositio-evangelii-secundum-lucam
-    author: Ambrose of Milan
-    title: Expositio Evangelii secundum Lucam
-    date: '397'
-    role: church-father
-    confidence: 1.0
-    score: 0.5
-    passages:
-    - Luke 23:35-23:43
   passage_count: 16
 - calendar: postconciliar
   mass_key: christmas-december-29
@@ -39805,7 +39806,7 @@ masses:
     date: '849'
     role: saintly
     confidence: 0.3333
-    score: 0.2762
+    score: 0.2583
     passages:
     - Luke 11:27-11:28
     - Luke 11:28
@@ -39840,12 +39841,12 @@ masses:
     passages:
     - Luke 11:27-11:28
     - Luke 11:28
-  - work_id: null
-    author: Rupert of Deutz
-    title: Commentaria in Apocalypsim
-    date: '1129'
-    role: saintly
-    confidence: 0.6667
+  - work_id: work.victorinus-of-pettau.commentarii-in-apocalypsin
+    author: Victorinus of Pettau
+    title: Commentarius in Apocalypsin
+    date: '304'
+    role: church-father
+    confidence: 1.0
     score: 0.1667
     passages:
     - Revelation 21:1-21:5a
@@ -39869,6 +39870,15 @@ masses:
     passages:
     - Luke 11:27-11:28
     - Luke 11:28
+  - work_id: null
+    author: Rupert of Deutz
+    title: Commentaria in Apocalypsim
+    date: '1129'
+    role: saintly
+    confidence: 0.6667
+    score: 0.1429
+    passages:
+    - Revelation 21:1-21:5a
   passage_count: 3
 - calendar: postconciliar
   mass_key: dedication-basilicas-saints-peter-paul-apostles
@@ -40374,7 +40384,7 @@ masses:
     date: '1471'
     role: saintly
     confidence: 0.6667
-    score: 2.0795
+    score: 2.0684
     passages:
     - 1 John 5:1-5:6
     - 1 Peter 1:3-1:9
@@ -40395,7 +40405,7 @@ masses:
     date: '1263'
     role: saintly
     confidence: 0.6667
-    score: 1.9262
+    score: 1.9024
     passages:
     - 1 John 5:1-5:6
     - 1 Peter 1:3-1:9
@@ -40438,7 +40448,7 @@ masses:
     date: '1471'
     role: saintly
     confidence: 0.3333
-    score: 1.1821
+    score: 1.1488
     passages:
     - 1 John 5:1-5:6
     - 1 Peter 2:2
@@ -40679,7 +40689,7 @@ masses:
     date: '849'
     role: saintly
     confidence: 0.3333
-    score: 0.4073
+    score: 0.3894
     passages:
     - Acts 5:34-5:42
     - John 6:1-6:15
@@ -42116,7 +42126,7 @@ masses:
     date: '849'
     role: saintly
     confidence: 0.3333
-    score: 0.8717
+    score: 0.8538
     passages:
     - 1 Peter 1:17-1:21
     - Acts 2:14; 2:22-2:33
@@ -42271,7 +42281,7 @@ masses:
     date: '849'
     role: saintly
     confidence: 0.3333
-    score: 0.2823
+    score: 0.2644
     passages:
     - John 6:52-6:59
     - Psalms 116:1; 116:2
@@ -42305,15 +42315,6 @@ masses:
     - Psalms 116:1; 116:2
   - work_id: null
     author: Rupert of Deutz
-    title: Commentaria in Apocalypsim
-    date: '1129'
-    role: saintly
-    confidence: 0.6667
-    score: 0.1667
-    passages:
-    - Revelation 5:12
-  - work_id: null
-    author: Rupert of Deutz
     title: Commentaria in Evangelium sancti Iohannis
     date: '1129'
     role: saintly
@@ -42321,15 +42322,24 @@ masses:
     score: 0.1667
     passages:
     - John 6:52-6:59
-  - work_id: null
-    author: Theodoret of Cyrus
-    title: Interpretatio in Psalmos
-    date: '457'
+  - work_id: work.victorinus-of-pettau.commentarii-in-apocalypsin
+    author: Victorinus of Pettau
+    title: Commentarius in Apocalypsin
+    date: '304'
     role: church-father
     confidence: 1.0
+    score: 0.1667
+    passages:
+    - Revelation 5:12
+  - work_id: null
+    author: Rupert of Deutz
+    title: Commentaria in Apocalypsim
+    date: '1129'
+    role: saintly
+    confidence: 0.6667
     score: 0.1429
     passages:
-    - Psalms 116:1; 116:2
+    - Revelation 5:12
   passage_count: 4
 - calendar: postconciliar
   mass_key: easter-3-monday
@@ -43456,7 +43466,7 @@ masses:
     date: '1471'
     role: saintly
     confidence: 0.3333
-    score: 2.8706
+    score: 2.8206
     passages:
     - 1 John 3:1-3:2
     - 1 Peter 2:20b-2:25
@@ -43478,7 +43488,7 @@ masses:
     date: '1263'
     role: saintly
     confidence: 0.6667
-    score: 2.4838
+    score: 2.4504
     passages:
     - 1 John 3:1-3:2
     - 1 Peter 2:20b-2:25
@@ -43586,7 +43596,7 @@ masses:
     date: '1471'
     role: saintly
     confidence: 0.6667
-    score: 0.9885
+    score: 0.9706
     passages:
     - 1 John 3:1-3:2
     - 1 Peter 2:20b-2:25
@@ -43825,16 +43835,6 @@ masses:
     passages:
     - Romans 4:25
   - work_id: null
-    author: Walafrid Strabo
-    title: Glossa ordinaria
-    date: '849'
-    role: saintly
-    confidence: 0.3333
-    score: 0.2017
-    passages:
-    - John 14:1-14:6
-    - Revelation 5:9-5:10
-  - work_id: null
     author: Peter Lombard
     title: Collectanea in omnes divi Pauli epistolas
     date: '1160'
@@ -43852,6 +43852,16 @@ masses:
     score: 0.2
     passages:
     - Psalms 2:6-2:7; 2:8-2:9; 2:10-2:11
+  - work_id: null
+    author: Walafrid Strabo
+    title: Glossa ordinaria
+    date: '849'
+    role: saintly
+    confidence: 0.3333
+    score: 0.1838
+    passages:
+    - John 14:1-14:6
+    - Revelation 5:9-5:10
   - work_id: work.robert-bellarmine.commentary-on-the-book-of-psalms
     author: Robert Bellarmine
     title: Explanatio in Psalmos
@@ -45374,16 +45384,6 @@ masses:
     passages:
     - Psalms 56:8-56:9; 56:10-56:12
   - work_id: null
-    author: Walafrid Strabo
-    title: Glossa ordinaria
-    date: '849'
-    role: saintly
-    confidence: 0.3333
-    score: 0.2679
-    passages:
-    - Acts 15:22-15:31
-    - Revelation 5:12
-  - work_id: null
     author: Bonaventure
     title: Commentarius in Evangelium S. Ioannis
     date: '1274'
@@ -45392,6 +45392,16 @@ masses:
     score: 0.25
     passages:
     - John 15:12-15:17
+  - work_id: null
+    author: Walafrid Strabo
+    title: Glossa ordinaria
+    date: '849'
+    role: saintly
+    confidence: 0.3333
+    score: 0.25
+    passages:
+    - Acts 15:22-15:31
+    - Revelation 5:12
   - work_id: null
     author: Hilary of Poitiers
     title: Tractatus super Psalmos
@@ -45419,12 +45429,12 @@ masses:
     score: 0.1667
     passages:
     - John 15:12-15:17
-  - work_id: null
-    author: Rupert of Deutz
-    title: Commentaria in Apocalypsim
-    date: '1129'
-    role: saintly
-    confidence: 0.6667
+  - work_id: work.victorinus-of-pettau.commentarii-in-apocalypsin
+    author: Victorinus of Pettau
+    title: Commentarius in Apocalypsin
+    date: '304'
+    role: church-father
+    confidence: 1.0
     score: 0.1667
     passages:
     - Revelation 5:12
@@ -46573,7 +46583,7 @@ masses:
     date: '1471'
     role: saintly
     confidence: 0.3333
-    score: 3.9229
+    score: 3.8729
     passages:
     - 1 John 4:11-4:16
     - 1 John 4:7-4:10
@@ -46602,7 +46612,7 @@ masses:
     date: '1263'
     role: saintly
     confidence: 0.6667
-    score: 3.2753
+    score: 3.2419
     passages:
     - 1 John 4:11-4:16
     - 1 John 4:7-4:10
@@ -46744,7 +46754,7 @@ masses:
     date: '849'
     role: saintly
     confidence: 0.3333
-    score: 1.4362
+    score: 1.4184
     passages:
     - 1 John 4:11-4:16
     - 1 John 4:7-4:10
@@ -46784,7 +46794,7 @@ masses:
     date: '1471'
     role: saintly
     confidence: 0.6667
-    score: 1.2635
+    score: 1.2456
     passages:
     - 1 Peter 3:15-3:18
     - Isaiah 48:20
@@ -46964,7 +46974,7 @@ masses:
     date: '849'
     role: saintly
     confidence: 0.3333
-    score: 0.281
+    score: 0.2631
     passages:
     - John 16:20-16:23a
     - Psalms 46:2-46:3; 46:4-46:5; 46:6-46:7
@@ -47025,15 +47035,6 @@ masses:
     passages:
     - Psalms 46:2-46:3; 46:4-46:5; 46:6-46:7
   - work_id: null
-    author: Rupert of Deutz
-    title: Commentaria in Apocalypsim
-    date: '1129'
-    role: saintly
-    confidence: 0.6667
-    score: 0.1667
-    passages:
-    - Revelation 5:9-5:10
-  - work_id: null
     author: Theodoret of Cyrus
     title: Interpretatio in xiv epistulas sancti Pauli
     date: '458'
@@ -47042,6 +47043,15 @@ masses:
     score: 0.1667
     passages:
     - Romans 4:25
+  - work_id: work.victorinus-of-pettau.commentarii-in-apocalypsin
+    author: Victorinus of Pettau
+    title: Commentarius in Apocalypsin
+    date: '304'
+    role: church-father
+    confidence: 1.0
+    score: 0.1667
+    passages:
+    - Revelation 5:9-5:10
   passage_count: 4
 - calendar: postconciliar
   mass_key: easter-6-monday
@@ -48162,7 +48172,7 @@ masses:
     date: '1471'
     role: saintly
     confidence: 0.6667
-    score: 2.3929
+    score: 2.3429
     passages:
     - 1 John 4:11-4:16
     - 1 Peter 4:13-4:16
@@ -48185,7 +48195,7 @@ masses:
     date: '1263'
     role: saintly
     confidence: 0.6667
-    score: 2.1303
+    score: 2.097
     passages:
     - 1 John 4:11-4:16
     - 1 Peter 4:13-4:16
@@ -48248,26 +48258,6 @@ masses:
     - Acts 1:12-1:14
     - Acts 1:15-1:17; 1:20a; 1:20c-1:26
     - Acts 7:55-7:60
-  - work_id: null
-    author: Denis the Carthusian
-    title: Enarrationes in omnes libros sacrae Scripturae
-    date: '1471'
-    role: saintly
-    confidence: 0.3333
-    score: 1.258
-    passages:
-    - Acts 1:12-1:14
-    - Acts 1:15-1:17; 1:20a; 1:20c-1:26
-    - Acts 7:55-7:60
-    - John 14:18
-    - John 17:1-17:11a
-    - John 17:11b-17:19
-    - John 17:20-17:26
-    - John 17:22
-    - Psalms 26:1; 26:4; 26:7-26:8a
-    - Psalms 26:7-26:9
-    - Psalms 96:1; 96:2b; 96:6; 96:7c; 96:9
-    - Revelation 22:12-22:14; 22:16-22:17; 22:20
   - work_id: work.john-chrysostom.homilies-on-john
     author: John Chrysostom
     title: Homiliae in Ioannem
@@ -48281,6 +48271,26 @@ masses:
     - John 17:11b-17:19
     - John 17:20-17:26
     - John 17:22
+  - work_id: null
+    author: Denis the Carthusian
+    title: Enarrationes in omnes libros sacrae Scripturae
+    date: '1471'
+    role: saintly
+    confidence: 0.3333
+    score: 1.2402
+    passages:
+    - Acts 1:12-1:14
+    - Acts 1:15-1:17; 1:20a; 1:20c-1:26
+    - Acts 7:55-7:60
+    - John 14:18
+    - John 17:1-17:11a
+    - John 17:11b-17:19
+    - John 17:20-17:26
+    - John 17:22
+    - Psalms 26:1; 26:4; 26:7-26:8a
+    - Psalms 26:7-26:9
+    - Psalms 96:1; 96:2b; 96:6; 96:7c; 96:9
+    - Revelation 22:12-22:14; 22:16-22:17; 22:20
   - work_id: null
     author: Augustine of Hippo
     title: In epistolam Iohannis ad Parthos tractatus decem
@@ -48445,7 +48455,7 @@ masses:
     date: '1471'
     role: saintly
     confidence: 0.3333
-    score: 0.8444
+    score: 0.8333
     passages:
     - John 16:13
     - John 21:15-21:19
@@ -48457,7 +48467,7 @@ masses:
     date: '1263'
     role: saintly
     confidence: 0.6667
-    score: 0.75
+    score: 0.7262
     passages:
     - John 16:13
     - John 21:15-21:19
@@ -48501,12 +48511,12 @@ masses:
     passages:
     - John 16:13
     - John 21:15-21:19
-  - work_id: work.bede.explanatio-apocalypsis
-    author: Bede the Venerable
-    title: Expositio Apocalypseos
-    date: '735'
-    role: doctor
-    confidence: 0.6667
+  - work_id: work.victorinus-of-pettau.commentarii-in-apocalypsin
+    author: Victorinus of Pettau
+    title: Commentarius in Apocalypsin
+    date: '304'
+    role: church-father
+    confidence: 1.0
     score: 0.25
     passages:
     - Revelation 1:5-1:6
@@ -48531,11 +48541,11 @@ masses:
     - John 16:13
     - John 21:15-21:19
     - Psalms 102:1-102:2; 102:11-102:12; 102:19-102:20ab
-  - work_id: null
-    author: Denis the Carthusian
-    title: Enarrationes in omnes libros sacrae Scripturae
-    date: '1471'
-    role: saintly
+  - work_id: work.bede.explanatio-apocalypsis
+    author: Bede the Venerable
+    title: Expositio Apocalypseos
+    date: '735'
+    role: doctor
     confidence: 0.6667
     score: 0.2
     passages:
@@ -48561,6 +48571,15 @@ masses:
     - John 16:13
     - John 21:15-21:19
   - work_id: null
+    author: Denis the Carthusian
+    title: Enarrationes in omnes libros sacrae Scripturae
+    date: '1471'
+    role: saintly
+    confidence: 0.6667
+    score: 0.1667
+    passages:
+    - Revelation 1:5-1:6
+  - work_id: null
     author: Peter Lombard
     title: Commentarium in Psalmos
     date: '1160'
@@ -48576,16 +48595,6 @@ masses:
     role: doctor
     confidence: 1.0
     score: 0.1667
-    passages:
-    - John 16:13
-    - John 21:15-21:19
-  - work_id: null
-    author: Alcuin of York
-    title: Commentaria in S. Ioannis Evangelium
-    date: '804'
-    role: saintly
-    confidence: 0.6667
-    score: 0.1538
     passages:
     - John 16:13
     - John 21:15-21:19
@@ -49288,20 +49297,7 @@ masses:
     date: '1263'
     role: saintly
     confidence: 0.6667
-    score: 0.5394
-    passages:
-    - John 14:16
-    - John 14:26
-    - John 17:1-17:11a
-    - Psalms 67:10-67:11; 67:20-67:21
-    - Revelation 1:17-1:18
-  - work_id: null
-    author: Denis the Carthusian
-    title: Enarrationes in omnes libros sacrae Scripturae
-    date: '1471'
-    role: saintly
-    confidence: 0.6667
-    score: 0.5111
+    score: 0.5156
     passages:
     - John 14:16
     - John 14:26
@@ -49330,11 +49326,24 @@ masses:
     - John 17:1-17:11a
   - work_id: null
     author: Denis the Carthusian
+    title: Enarrationes in omnes libros sacrae Scripturae
+    date: '1471'
+    role: saintly
+    confidence: 0.6667
+    score: 0.4778
+    passages:
+    - John 14:16
+    - John 14:26
+    - John 17:1-17:11a
+    - Psalms 67:10-67:11; 67:20-67:21
+    - Revelation 1:17-1:18
+  - work_id: null
+    author: Denis the Carthusian
     title: Enarrationes in universam Bibliam
     date: '1471'
     role: saintly
     confidence: 0.3333
-    score: 0.488
+    score: 0.4769
     passages:
     - John 14:16
     - John 14:26
@@ -49392,15 +49401,6 @@ masses:
     score: 0.3333
     passages:
     - Revelation 1:17-1:18
-  - work_id: work.bede.explanatio-apocalypsis
-    author: Bede the Venerable
-    title: Expositio Apocalypseos
-    date: '735'
-    role: doctor
-    confidence: 0.6667
-    score: 0.25
-    passages:
-    - Revelation 1:17-1:18
   - work_id: null
     author: Theophylact of Ohrid
     title: Enarratio in evangelium Ioannis
@@ -49412,6 +49412,15 @@ masses:
     - John 14:16
     - John 14:26
     - John 17:1-17:11a
+  - work_id: work.victorinus-of-pettau.commentarii-in-apocalypsin
+    author: Victorinus of Pettau
+    title: Commentarius in Apocalypsin
+    date: '304'
+    role: church-father
+    confidence: 1.0
+    score: 0.25
+    passages:
+    - Revelation 1:17-1:18
   - work_id: null
     author: Thomas Aquinas
     title: Catena aurea in quatuor Evangelia
@@ -50385,7 +50394,7 @@ masses:
     date: '1471'
     role: saintly
     confidence: 0.3333
-    score: 2.6445
+    score: 2.6334
     passages:
     - 1 Corinthians 5:6b-5:8
     - 1 Corinthians 5:7-5:8
@@ -50407,7 +50416,7 @@ masses:
     date: '1263'
     role: saintly
     confidence: 0.6667
-    score: 2.2437
+    score: 2.2199
     passages:
     - 1 Corinthians 5:6b-5:8
     - 1 Corinthians 5:7-5:8
@@ -50450,7 +50459,7 @@ masses:
     date: '1471'
     role: saintly
     confidence: 0.6667
-    score: 1.0712
+    score: 1.0378
     passages:
     - Colossians 3:1-3:4
     - John 20:1-20:9
@@ -51958,18 +51967,6 @@ masses:
     - Isaiah 60:1-60:6
     - Psalms 71:1-71:2; 71:7-71:8; 71:10-71:11; 71:12-71:13
   - work_id: null
-    author: Walafrid Strabo
-    title: Glossa ordinaria
-    date: '849'
-    role: saintly
-    confidence: 0.3333
-    score: 0.3512
-    passages:
-    - Matthew 2:1-2:12
-    - Matthew 2:2
-    - Psalms 71:1-71:2; 71:7-71:8; 71:10-71:11; 71:12-71:13
-    - Revelation 21:23
-  - work_id: null
     author: Eusebius of Caesarea
     title: Commentarius in Isaiam
     date: '339'
@@ -52006,6 +52003,18 @@ masses:
     score: 0.3333
     passages:
     - Baruch 5:5
+  - work_id: null
+    author: Walafrid Strabo
+    title: Glossa ordinaria
+    date: '849'
+    role: saintly
+    confidence: 0.3333
+    score: 0.3333
+    passages:
+    - Matthew 2:1-2:12
+    - Matthew 2:2
+    - Psalms 71:1-71:2; 71:7-71:8; 71:10-71:11; 71:12-71:13
+    - Revelation 21:23
   - work_id: null
     author: John Chrysostom
     title: Homiliae in Matthaeum
@@ -54446,7 +54455,7 @@ masses:
     score: 0.25
     passages:
     - Ephesians 1:3-1:6; 1:11-1:12
-  - work_id: null
+  - work_id: work.john-chrysostom.homiliae-in-genesim
     author: John Chrysostom
     title: Homilies on Genesis
     date: '407'
@@ -64332,7 +64341,7 @@ masses:
     date: '1471'
     role: saintly
     confidence: 0.6667
-    score: 2.5365
+    score: 2.5254
     passages:
     - 2 Corinthians 13:11-13:13
     - Daniel 3:52; 3:53; 3:54; 3:55; 3:56
@@ -64354,7 +64363,7 @@ masses:
     date: '1263'
     role: saintly
     confidence: 0.6667
-    score: 2.2123
+    score: 2.1885
     passages:
     - 2 Corinthians 13:11-13:13
     - Daniel 3:52; 3:53; 3:54; 3:55; 3:56
@@ -64411,23 +64420,6 @@ masses:
     - Romans 5:1-5:5
     - Romans 8:14-8:17
   - work_id: null
-    author: Denis the Carthusian
-    title: Enarrationes in omnes libros sacrae Scripturae
-    date: '1471'
-    role: saintly
-    confidence: 0.3333
-    score: 1.0072
-    passages:
-    - 2 Corinthians 13:11-13:13
-    - Exodus 34:4b-34:6; 34:8-34:9
-    - Galatians 4:6
-    - John 3:16-3:18
-    - Matthew 28:16-28:20
-    - Psalms 32:4-32:5; 32:6; 32:9; 32:18-32:19; 32:20; 32:22
-    - Psalms 8:4-8:5; 8:6-8:7; 8:8-8:9
-    - Revelation 1:8
-    - Romans 8:14-8:17
-  - work_id: null
     author: Albert the Great
     title: Super Matthaeum
     date: '1280'
@@ -64454,6 +64446,23 @@ masses:
     score: 1.0
     passages:
     - Proverbs 8:22-8:31
+  - work_id: null
+    author: Denis the Carthusian
+    title: Enarrationes in omnes libros sacrae Scripturae
+    date: '1471'
+    role: saintly
+    confidence: 0.3333
+    score: 0.9738
+    passages:
+    - 2 Corinthians 13:11-13:13
+    - Exodus 34:4b-34:6; 34:8-34:9
+    - Galatians 4:6
+    - John 3:16-3:18
+    - Matthew 28:16-28:20
+    - Psalms 32:4-32:5; 32:6; 32:9; 32:18-32:19; 32:20; 32:22
+    - Psalms 8:4-8:5; 8:6-8:7; 8:8-8:9
+    - Revelation 1:8
+    - Romans 8:14-8:17
   - work_id: work.augustine.in-iohannis-evangelium-tractatus
     author: Augustine of Hippo
     title: In Iohannis evangelium tractatus CXXIV
@@ -78279,7 +78288,7 @@ masses:
     date: '1471'
     role: saintly
     confidence: 0.6667
-    score: 2.6881
+    score: 2.677
     passages:
     - Colossians 1:24-1:28
     - Ephesians 2:13-2:18
@@ -78306,7 +78315,7 @@ masses:
     date: '1263'
     role: saintly
     confidence: 0.6667
-    score: 2.4031
+    score: 2.3793
     passages:
     - Colossians 1:24-1:28
     - Ephesians 2:13-2:18
@@ -78367,7 +78376,7 @@ masses:
     date: '1471'
     role: saintly
     confidence: 0.3333
-    score: 1.4019
+    score: 1.3686
     passages:
     - Colossians 1:24-1:28
     - Ephesians 2:13-2:18
@@ -106982,7 +106991,7 @@ masses:
     date: '1471'
     role: saintly
     confidence: 0.6667
-    score: 3.5311
+    score: 3.52
     passages:
     - 1 Kings 17:10-17:16
     - 1 Thessalonians 4:13-4:14
@@ -107011,7 +107020,7 @@ masses:
     date: '1263'
     role: saintly
     confidence: 0.6667
-    score: 3.1258
+    score: 3.102
     passages:
     - 1 Kings 17:10-17:16
     - 1 Thessalonians 4:13-4:14
@@ -107075,7 +107084,7 @@ masses:
     date: '1471'
     role: saintly
     confidence: 0.3333
-    score: 2.0429
+    score: 2.0095
     passages:
     - 1 Kings 17:10-17:16
     - 1 Thessalonians 4:13-4:14
@@ -109091,7 +109100,7 @@ masses:
     date: '1471'
     role: saintly
     confidence: 0.3333
-    score: 0.8722
+    score: 0.8611
     passages:
     - John 8:12
     - Luke 18:35-18:43
@@ -109104,7 +109113,7 @@ masses:
     date: '1263'
     role: saintly
     confidence: 0.6667
-    score: 0.7338
+    score: 0.71
     passages:
     - John 8:12
     - Luke 18:35-18:43
@@ -109177,16 +109186,6 @@ masses:
     passages:
     - Revelation 1:1-1:4; 2:1-2:5a
   - work_id: null
-    author: Denis the Carthusian
-    title: Enarrationes in omnes libros sacrae Scripturae
-    date: '1471'
-    role: saintly
-    confidence: 0.6667
-    score: 0.2769
-    passages:
-    - Luke 18:35-18:43
-    - Revelation 1:1-1:4; 2:1-2:5a
-  - work_id: null
     author: Walafrid Strabo
     title: Glossa ordinaria
     date: '849'
@@ -109198,15 +109197,6 @@ masses:
     - Luke 18:35-18:43
     - Psalms 118:53; 118:61; 118:134; 118:150; 118:155; 118:158
     - Psalms 1:1-1:2; 1:3; 1:4; 1:6
-  - work_id: work.bede.explanatio-apocalypsis
-    author: Bede the Venerable
-    title: Expositio Apocalypseos
-    date: '735'
-    role: doctor
-    confidence: 0.6667
-    score: 0.25
-    passages:
-    - Revelation 1:1-1:4; 2:1-2:5a
   - work_id: null
     author: Bonaventure
     title: Commentarius in Evangelium S. Lucae
@@ -109216,6 +109206,24 @@ masses:
     score: 0.25
     passages:
     - Luke 18:35-18:43
+  - work_id: null
+    author: Cyril of Alexandria
+    title: Commentarius in Ioannem
+    date: '444'
+    role: doctor
+    confidence: 1.0
+    score: 0.25
+    passages:
+    - John 8:12
+  - work_id: work.victorinus-of-pettau.commentarii-in-apocalypsin
+    author: Victorinus of Pettau
+    title: Commentarius in Apocalypsin
+    date: '304'
+    role: church-father
+    confidence: 1.0
+    score: 0.25
+    passages:
+    - Revelation 1:1-1:4; 2:1-2:5a
   passage_count: 5
 - calendar: postconciliar
   mass_key: ot-33-saturday
@@ -109596,16 +109604,6 @@ masses:
     - Psalms 49:1-49:2; 49:5-49:6; 49:14-49:15
     - Psalms 94:8ab
   - work_id: null
-    author: Walafrid Strabo
-    title: Glossa ordinaria
-    date: '849'
-    role: saintly
-    confidence: 0.3333
-    score: 0.2143
-    passages:
-    - Psalms 49:1-49:2; 49:5-49:6; 49:14-49:15
-    - Revelation 5:1-5:10
-  - work_id: null
     author: Cyril of Alexandria
     title: Commentarius in Lucam
     date: '444'
@@ -109614,6 +109612,16 @@ masses:
     score: 0.2
     passages:
     - Luke 19:41-19:44
+  - work_id: null
+    author: Walafrid Strabo
+    title: Glossa ordinaria
+    date: '849'
+    role: saintly
+    confidence: 0.3333
+    score: 0.1964
+    passages:
+    - Psalms 49:1-49:2; 49:5-49:6; 49:14-49:15
+    - Revelation 5:1-5:10
   - work_id: null
     author: Jerome
     title: Commentarioli in Psalmos
@@ -109697,7 +109705,7 @@ masses:
     date: '1471'
     role: saintly
     confidence: 0.3333
-    score: 0.6736
+    score: 0.6625
     passages:
     - 1 John 4:10b
     - Luke 19:1-19:10
@@ -109709,7 +109717,7 @@ masses:
     date: '1263'
     role: saintly
     confidence: 0.6667
-    score: 0.6103
+    score: 0.5864
     passages:
     - 1 John 4:10b
     - Luke 19:1-19:10
@@ -109775,9 +109783,18 @@ masses:
     date: '1471'
     role: saintly
     confidence: 0.6667
-    score: 0.2833
+    score: 0.25
     passages:
     - Luke 19:1-19:10
+    - Revelation 3:1-3:6; 3:14-3:22
+  - work_id: work.victorinus-of-pettau.commentarii-in-apocalypsin
+    author: Victorinus of Pettau
+    title: Commentarius in Apocalypsin
+    date: '304'
+    role: church-father
+    confidence: 1.0
+    score: 0.25
+    passages:
     - Revelation 3:1-3:6; 3:14-3:22
   - work_id: work.bede.explanatio-apocalypsis
     author: Bede the Venerable
@@ -109785,7 +109802,7 @@ masses:
     date: '735'
     role: doctor
     confidence: 0.6667
-    score: 0.25
+    score: 0.2
     passages:
     - Revelation 3:1-3:6; 3:14-3:22
   - work_id: null
@@ -109825,15 +109842,6 @@ masses:
     score: 0.1667
     passages:
     - Luke 19:1-19:10
-  - work_id: null
-    author: Albert the Great
-    title: Enarrationes in Apocalypsim
-    date: '1280'
-    role: doctor
-    confidence: 0.3333
-    score: 0.1429
-    passages:
-    - Revelation 3:1-3:6; 3:14-3:22
   passage_count: 4
 - calendar: postconciliar
   mass_key: ot-33-wednesday
@@ -110204,17 +110212,6 @@ masses:
     - Daniel 3:75; 3:76; 3:77; 3:78; 3:79; 3:80; 3:81
     - Daniel 7:2-7:14
   - work_id: null
-    author: Walafrid Strabo
-    title: Glossa ordinaria
-    date: '849'
-    role: saintly
-    confidence: 0.3333
-    score: 0.3373
-    passages:
-    - Daniel 3:75; 3:76; 3:77; 3:78; 3:79; 3:80; 3:81
-    - Psalms 83:3; 83:4; 83:5-83:6a; 83:8a
-    - Revelation 20:1-20:4; 20:11-21:2
-  - work_id: null
     author: Theophylact of Ohrid
     title: Enarratio in Evangelium Lucae
     date: '1107'
@@ -110224,6 +110221,17 @@ masses:
     passages:
     - Luke 21:28
     - Luke 21:29-21:33
+  - work_id: null
+    author: Walafrid Strabo
+    title: Glossa ordinaria
+    date: '849'
+    role: saintly
+    confidence: 0.3333
+    score: 0.3194
+    passages:
+    - Daniel 3:75; 3:76; 3:77; 3:78; 3:79; 3:80; 3:81
+    - Psalms 83:3; 83:4; 83:5-83:6a; 83:8a
+    - Revelation 20:1-20:4; 20:11-21:2
   - work_id: null
     author: Thomas Aquinas
     title: Catena aurea in quatuor Evangelia
@@ -110532,7 +110540,7 @@ masses:
     date: '1471'
     role: saintly
     confidence: 0.6667
-    score: 1.1
+    score: 1.05
     passages:
     - Daniel 3:82; 3:83; 3:84; 3:85; 3:86; 3:87
     - Daniel 7:15-7:27
@@ -110574,7 +110582,7 @@ masses:
     date: '1263'
     role: saintly
     confidence: 0.6667
-    score: 0.9049
+    score: 0.8716
     passages:
     - Daniel 3:82; 3:83; 3:84; 3:85; 3:86; 3:87
     - Daniel 7:15-7:27
@@ -110592,19 +110600,6 @@ masses:
     passages:
     - Daniel 3:82; 3:83; 3:84; 3:85; 3:86; 3:87
     - Daniel 7:15-7:27
-  - work_id: null
-    author: Denis the Carthusian
-    title: Enarrationes in omnes libros sacrae Scripturae
-    date: '1471'
-    role: saintly
-    confidence: 0.3333
-    score: 0.5179
-    passages:
-    - Daniel 7:15-7:27
-    - Luke 21:34-21:36
-    - Luke 21:36
-    - Psalms 94:1-94:2; 94:3-94:5; 94:6-94:7
-    - Revelation 22:1-22:7
   - work_id: null
     author: Cassiodorus
     title: Expositio Psalmorum
@@ -110624,6 +110619,19 @@ masses:
     passages:
     - Luke 21:34-21:36
     - Luke 21:36
+  - work_id: null
+    author: Denis the Carthusian
+    title: Enarrationes in omnes libros sacrae Scripturae
+    date: '1471'
+    role: saintly
+    confidence: 0.3333
+    score: 0.5
+    passages:
+    - Daniel 7:15-7:27
+    - Luke 21:34-21:36
+    - Luke 21:36
+    - Psalms 94:1-94:2; 94:3-94:5; 94:6-94:7
+    - Revelation 22:1-22:7
   - work_id: work.gregory-the-great.homiliae-in-evangelia
     author: Gregory the Great
     title: Homiliae in Evangelia
@@ -110683,16 +110691,15 @@ masses:
     score: 0.25
     passages:
     - Psalms 94:1-94:2; 94:3-94:5; 94:6-94:7
-  - work_id: work.bede.in-lucae-evangelium-expositio
-    author: Bede the Venerable
-    title: In Lucae evangelium expositio
-    date: '735'
-    role: doctor
-    confidence: 0.6667
-    score: 0.2222
+  - work_id: work.victorinus-of-pettau.commentarii-in-apocalypsin
+    author: Victorinus of Pettau
+    title: Commentarius in Apocalypsin
+    date: '304'
+    role: saint
+    confidence: 1.0
+    score: 0.25
     passages:
-    - Luke 21:34-21:36
-    - Luke 21:36
+    - Revelation 22:1-22:7
   passage_count: 6
 - calendar: postconciliar
   mass_key: ot-34-thursday
@@ -113360,7 +113367,7 @@ masses:
     - Mark 7:31-7:37
     - Psalms 31:1-31:2; 31:5; 31:6; 31:7
     - Psalms 80:10-80:11ab; 80:12-80:13; 80:14-80:15
-  - work_id: null
+  - work_id: work.john-chrysostom.homiliae-in-genesim
     author: John Chrysostom
     title: Homilies on Genesis
     date: '407'
@@ -113768,7 +113775,7 @@ masses:
     score: 0.25
     passages:
     - Matthew 4:4b
-  - work_id: null
+  - work_id: work.john-chrysostom.homiliae-in-genesim
     author: John Chrysostom
     title: Homilies on Genesis
     date: '407'
@@ -119755,7 +119762,7 @@ masses:
     date: '1471'
     role: saintly
     confidence: 0.6667
-    score: 0.5472
+    score: 0.5139
     passages:
     - Mark 12:1-12:12
     - Psalms 111:1-111:2; 111:3-111:4; 111:5-111:6
@@ -119767,7 +119774,7 @@ masses:
     date: '1263'
     role: saintly
     confidence: 0.6667
-    score: 0.5206
+    score: 0.4968
     passages:
     - Mark 12:1-12:12
     - Psalms 111:1-111:2; 111:3-111:4; 111:5-111:6
@@ -119789,7 +119796,7 @@ masses:
     date: '1471'
     role: saintly
     confidence: 0.3333
-    score: 0.438
+    score: 0.4269
     passages:
     - Mark 12:1-12:12
     - Psalms 111:1-111:2; 111:3-111:4; 111:5-111:6
@@ -119843,15 +119850,6 @@ masses:
     passages:
     - Psalms 111:1-111:2; 111:3-111:4; 111:5-111:6
     - Psalms 90:1-90:2; 90:14-90:15ab; 90:15c-90:16
-  - work_id: work.bede.explanatio-apocalypsis
-    author: Bede the Venerable
-    title: Expositio Apocalypseos
-    date: '735'
-    role: doctor
-    confidence: 0.6667
-    score: 0.25
-    passages:
-    - Revelation 1:5ab
   - work_id: null
     author: Thomas Aquinas
     title: Catena aurea in quatuor Evangelia
@@ -119861,6 +119859,15 @@ masses:
     score: 0.25
     passages:
     - Mark 12:1-12:12
+  - work_id: work.victorinus-of-pettau.commentarii-in-apocalypsin
+    author: Victorinus of Pettau
+    title: Commentarius in Apocalypsin
+    date: '304'
+    role: church-father
+    confidence: 1.0
+    score: 0.25
+    passages:
+    - Revelation 1:5ab
   - work_id: null
     author: Albert the Great
     title: Super Marcum
@@ -119870,6 +119877,15 @@ masses:
     score: 0.2
     passages:
     - Mark 12:1-12:12
+  - work_id: work.bede.explanatio-apocalypsis
+    author: Bede the Venerable
+    title: Expositio Apocalypseos
+    date: '735'
+    role: doctor
+    confidence: 0.6667
+    score: 0.2
+    passages:
+    - Revelation 1:5ab
   - work_id: null
     author: Jerome
     title: Commentarioli in Psalmos
@@ -119887,16 +119903,6 @@ masses:
     role: doctor
     confidence: 0.3333
     score: 0.1742
-    passages:
-    - Psalms 111:1-111:2; 111:3-111:4; 111:5-111:6
-    - Psalms 90:1-90:2; 90:14-90:15ab; 90:15c-90:16
-  - work_id: null
-    author: Jerome
-    title: Tractatus in Psalmos
-    date: '420'
-    role: doctor
-    confidence: 0.3333
-    score: 0.1484
     passages:
     - Psalms 111:1-111:2; 111:3-111:4; 111:5-111:6
     - Psalms 90:1-90:2; 90:14-90:15ab; 90:15c-90:16
@@ -127464,7 +127470,7 @@ masses:
     date: '849'
     role: saintly
     confidence: 0.3333
-    score: 0.4867
+    score: 0.4688
     passages:
     - John 1:45-1:51
     - John 1:49b
@@ -134911,7 +134917,7 @@ masses:
     date: '849'
     role: saintly
     confidence: 0.3333
-    score: 0.4162
+    score: 0.3984
     passages:
     - 1 Peter 4:14
     - Luke 9:23-9:26
@@ -134982,15 +134988,6 @@ masses:
     passages:
     - Psalms 125:1-125:2ab; 125:2cd-125:3; 125:4-125:5; 125:6
   - work_id: null
-    author: Rupert of Deutz
-    title: Commentaria in Apocalypsim
-    date: '1129'
-    role: saintly
-    confidence: 0.6667
-    score: 0.1667
-    passages:
-    - Revelation 21:5-21:7
-  - work_id: null
     author: Theophylact of Ohrid
     title: Expositio in epistolas catholicas
     date: '1107'
@@ -134999,6 +134996,15 @@ masses:
     score: 0.1667
     passages:
     - 1 Peter 4:14
+  - work_id: work.victorinus-of-pettau.commentarii-in-apocalypsin
+    author: Victorinus of Pettau
+    title: Commentarius in Apocalypsin
+    date: '304'
+    role: church-father
+    confidence: 1.0
+    score: 0.1667
+    passages:
+    - Revelation 21:5-21:7
   passage_count: 4
 - calendar: postconciliar
   mass_key: saint-gertrude-virgin
@@ -140294,7 +140300,7 @@ masses:
     date: '1471'
     role: saintly
     confidence: 0.3333
-    score: 0.6498
+    score: 0.6387
     passages:
     - John 15:15b
     - Luke 22:24-22:30
@@ -140306,7 +140312,7 @@ masses:
     date: '1263'
     role: saintly
     confidence: 0.6667
-    score: 0.6083
+    score: 0.5845
     passages:
     - John 15:15b
     - Luke 22:24-22:30
@@ -140367,25 +140373,6 @@ masses:
     passages:
     - Revelation 3:14b; 3:20-3:22
   - work_id: null
-    author: Denis the Carthusian
-    title: Enarrationes in omnes libros sacrae Scripturae
-    date: '1471'
-    role: saintly
-    confidence: 0.6667
-    score: 0.2769
-    passages:
-    - John 15:15b
-    - Revelation 3:14b; 3:20-3:22
-  - work_id: work.bede.explanatio-apocalypsis
-    author: Bede the Venerable
-    title: Expositio Apocalypseos
-    date: '735'
-    role: doctor
-    confidence: 0.6667
-    score: 0.25
-    passages:
-    - Revelation 3:14b; 3:20-3:22
-  - work_id: null
     author: Bonaventure
     title: Commentarius in Evangelium S. Ioannis
     date: '1274'
@@ -140403,6 +140390,34 @@ masses:
     score: 0.25
     passages:
     - Luke 22:24-22:30
+  - work_id: work.victorinus-of-pettau.commentarii-in-apocalypsin
+    author: Victorinus of Pettau
+    title: Commentarius in Apocalypsin
+    date: '304'
+    role: church-father
+    confidence: 1.0
+    score: 0.25
+    passages:
+    - Revelation 3:14b; 3:20-3:22
+  - work_id: null
+    author: Denis the Carthusian
+    title: Enarrationes in omnes libros sacrae Scripturae
+    date: '1471'
+    role: saintly
+    confidence: 0.6667
+    score: 0.2436
+    passages:
+    - John 15:15b
+    - Revelation 3:14b; 3:20-3:22
+  - work_id: work.bede.explanatio-apocalypsis
+    author: Bede the Venerable
+    title: Expositio Apocalypseos
+    date: '735'
+    role: doctor
+    confidence: 0.6667
+    score: 0.2
+    passages:
+    - Revelation 3:14b; 3:20-3:22
   - work_id: null
     author: Thomas Aquinas
     title: Catena aurea in quatuor Evangelia
@@ -140422,15 +140437,6 @@ masses:
     score: 0.1667
     passages:
     - John 15:15b
-  - work_id: null
-    author: Cyril of Alexandria
-    title: Commentarius in Lucam
-    date: '444'
-    role: doctor
-    confidence: 1.0
-    score: 0.1667
-    passages:
-    - Luke 22:24-22:30
   passage_count: 4
 - calendar: postconciliar
   mass_key: saint-john-kanty-priest
@@ -156802,7 +156808,7 @@ masses:
     date: '1471'
     role: saintly
     confidence: 0.6667
-    score: 0.8333
+    score: 0.7833
     passages:
     - Matthew 10:17-10:22
     - Matthew 5:10
@@ -156824,7 +156830,7 @@ masses:
     date: '1263'
     role: saintly
     confidence: 0.6667
-    score: 0.5667
+    score: 0.5333
     passages:
     - Matthew 10:17-10:22
     - Matthew 5:10
@@ -156868,6 +156874,15 @@ masses:
     passages:
     - Matthew 10:17-10:22
     - Matthew 5:10
+  - work_id: work.victorinus-of-pettau.commentarii-in-apocalypsin
+    author: Victorinus of Pettau
+    title: Commentarius in Apocalypsin
+    date: '304'
+    role: saint
+    confidence: 1.0
+    score: 0.25
+    passages:
+    - Revelation 7:9-7:17
   - work_id: null
     author: Paschasius Radbertus
     title: Expositio in Matheo libri XII
@@ -156899,15 +156914,6 @@ masses:
     - Matthew 10:17-10:22
     - Matthew 5:10
   - work_id: null
-    author: Rupert of Deutz
-    title: Commentaria in Apocalypsim
-    date: '1129'
-    role: saintly
-    confidence: 0.6667
-    score: 0.1667
-    passages:
-    - Revelation 7:9-7:17
-  - work_id: null
     author: Thomas Aquinas
     title: Super Evangelium S. Matthaei lectura
     date: '1274'
@@ -156928,11 +156934,11 @@ masses:
     - Matthew 10:17-10:22
     - Matthew 5:10
   - work_id: null
-    author: Denis the Carthusian
-    title: Enarrationes in omnes libros sacrae Scripturae
-    date: '1471'
+    author: Rupert of Deutz
+    title: Commentaria in Apocalypsim
+    date: '1129'
     role: saintly
-    confidence: 0.3333
+    confidence: 0.6667
     score: 0.1429
     passages:
     - Revelation 7:9-7:17
@@ -156957,9 +156963,9 @@ masses:
     - Matthew 10:17-10:22
     - Matthew 5:10
   - work_id: null
-    author: Rupert of Deutz
-    title: Commentaria in Apocalypsim Iohannis
-    date: '1129'
+    author: Denis the Carthusian
+    title: Enarrationes in omnes libros sacrae Scripturae
+    date: '1471'
     role: saintly
     confidence: 0.3333
     score: 0.125
@@ -162721,17 +162727,6 @@ masses:
     - Psalms 44:2
     - Psalms 64:10
   - work_id: null
-    author: Walafrid Strabo
-    title: Glossa ordinaria
-    date: '849'
-    role: saintly
-    confidence: 0.3333
-    score: 0.2679
-    passages:
-    - Luke 1:26-1:31
-    - Luke 1:28
-    - Revelation 21:2
-  - work_id: null
     author: John Chrysostom
     title: Expositiones in Psalmos
     date: '407'
@@ -162740,6 +162735,17 @@ masses:
     score: 0.25
     passages:
     - Psalms 44:2
+  - work_id: null
+    author: Walafrid Strabo
+    title: Glossa ordinaria
+    date: '849'
+    role: saintly
+    confidence: 0.3333
+    score: 0.25
+    passages:
+    - Luke 1:26-1:31
+    - Luke 1:28
+    - Revelation 21:2
   - work_id: null
     author: Albert the Great
     title: Commentarii in Psalmos
@@ -163497,7 +163503,7 @@ masses:
     score: 0.25
     passages:
     - Psalms 44:11-44:12; 44:14
-  - work_id: null
+  - work_id: work.john-chrysostom.homiliae-in-genesim
     author: John Chrysostom
     title: Homilies on Genesis
     date: '407'
@@ -164464,7 +164470,7 @@ masses:
     date: '1471'
     role: saintly
     confidence: 1.0
-    score: 1.3808
+    score: 1.3696
     passages:
     - Colossians 1:12-1:20
     - Daniel 7:14
@@ -164481,7 +164487,7 @@ masses:
     date: '1263'
     role: saintly
     confidence: 1.0
-    score: 1.2969
+    score: 1.2731
     passages:
     - Colossians 1:12-1:20
     - Daniel 7:14
@@ -164498,7 +164504,7 @@ masses:
     date: '735'
     role: doctor
     confidence: 1.0
-    score: 1.25
+    score: 1.2
     passages:
     - Revelation 1:6
     - Revelation 5:12
@@ -164521,21 +164527,6 @@ masses:
     passages:
     - John 18:33-18:37
   - work_id: null
-    author: Denis the Carthusian
-    title: Enarrationes in omnes libros sacrae Scripturae
-    date: '1471'
-    role: saintly
-    confidence: 0.6667
-    score: 0.8448
-    passages:
-    - Colossians 1:12-1:20
-    - Daniel 7:14
-    - John 18:33-18:37
-    - Psalms 2:8
-    - Psalms 71:1
-    - Psalms 71:8; 71:11
-    - Revelation 1:6
-  - work_id: null
     author: Peter Lombard
     title: Commentarium in Psalmos
     date: '1160'
@@ -164547,6 +164538,21 @@ masses:
     - Psalms 2:8
     - Psalms 71:1
     - Psalms 71:8; 71:11
+  - work_id: null
+    author: Denis the Carthusian
+    title: Enarrationes in omnes libros sacrae Scripturae
+    date: '1471'
+    role: saintly
+    confidence: 0.6667
+    score: 0.8114
+    passages:
+    - Colossians 1:12-1:20
+    - Daniel 7:14
+    - John 18:33-18:37
+    - Psalms 2:8
+    - Psalms 71:1
+    - Psalms 71:8; 71:11
+    - Revelation 1:6
   - work_id: work.robert-bellarmine.commentary-on-the-book-of-psalms
     author: Robert Bellarmine
     title: Explanatio in Psalmos
@@ -164604,7 +164610,7 @@ masses:
     date: '1129'
     role: saintly
     confidence: 0.6667
-    score: 0.5
+    score: 0.4762
     passages:
     - Revelation 1:6
     - Revelation 5:12
@@ -164620,30 +164626,28 @@ masses:
     - Psalms 2:8
     - Psalms 71:1
     - Psalms 71:8; 71:11
+  - work_id: work.victorinus-of-pettau.commentarii-in-apocalypsin
+    author: Victorinus of Pettau
+    title: Commentarius in Apocalypsin
+    date: '304'
+    role: church-father
+    confidence: 1.0
+    score: 0.4167
+    passages:
+    - Revelation 1:6
+    - Revelation 5:12
   - work_id: null
     author: Walafrid Strabo
     title: Glossa ordinaria
     date: '849'
     role: saintly
     confidence: 0.3333
-    score: 0.381
+    score: 0.3631
     passages:
     - Psalms 28:10-28:11
     - Psalms 71:1
     - Psalms 71:8; 71:11
     - Revelation 5:12
-  - work_id: null
-    author: Jerome
-    title: Commentarioli in Psalmos
-    date: '420'
-    role: church-father
-    confidence: 0.3333
-    score: 0.3485
-    passages:
-    - Psalms 28:10-28:11
-    - Psalms 2:8
-    - Psalms 71:1
-    - Psalms 71:8; 71:11
   passage_count: 9
 - calendar: roman-1962
   mass_key: comm-beatae-mariae-virginis-a-mercede
@@ -185818,13 +185822,22 @@ masses:
     score: 0.3333
     passages:
     - Revelation 7:13-7:17
+  - work_id: work.victorinus-of-pettau.commentarii-in-apocalypsin
+    author: Victorinus of Pettau
+    title: Commentarius in Apocalypsin
+    date: '304'
+    role: saint
+    confidence: 1.0
+    score: 0.25
+    passages:
+    - Revelation 7:13-7:17
   - work_id: null
     author: Denis the Carthusian
     title: Enarrationes in universam Bibliam
     date: '1471'
     role: saintly
     confidence: 0.6667
-    score: 0.25
+    score: 0.2
     passages:
     - Revelation 7:13-7:17
   - work_id: null
@@ -185833,7 +185846,7 @@ masses:
     date: '1263'
     role: saintly
     confidence: 0.6667
-    score: 0.2
+    score: 0.1667
     passages:
     - Revelation 7:13-7:17
   - work_id: null
@@ -185842,7 +185855,7 @@ masses:
     date: '1129'
     role: saintly
     confidence: 0.6667
-    score: 0.1667
+    score: 0.1429
     passages:
     - Revelation 7:13-7:17
   - work_id: null
@@ -185851,7 +185864,7 @@ masses:
     date: '1471'
     role: saintly
     confidence: 0.3333
-    score: 0.1429
+    score: 0.125
     passages:
     - Revelation 7:13-7:17
   - work_id: null
@@ -185860,7 +185873,7 @@ masses:
     date: '1129'
     role: saintly
     confidence: 0.3333
-    score: 0.125
+    score: 0.1111
     passages:
     - Revelation 7:13-7:17
   passage_count: 1
@@ -191656,19 +191669,6 @@ masses:
     passages:
     - Matthew 21:13
   - work_id: null
-    author: Walafrid Strabo
-    title: Glossa ordinaria
-    date: '849'
-    role: saintly
-    confidence: 0.3333
-    score: 0.4887
-    passages:
-    - Matthew 21:13
-    - Psalms 124:1-124:2
-    - Psalms 137:2
-    - Psalms 83:2-83:3
-    - Revelation 21:2-21:5
-  - work_id: null
     author: Theodoret of Cyrus
     title: Interpretatio in Psalmos
     date: '460'
@@ -191679,6 +191679,19 @@ masses:
     - Psalms 124:1-124:2
     - Psalms 137:2
     - Psalms 83:2-83:3
+  - work_id: null
+    author: Walafrid Strabo
+    title: Glossa ordinaria
+    date: '849'
+    role: saintly
+    confidence: 0.3333
+    score: 0.4708
+    passages:
+    - Matthew 21:13
+    - Psalms 124:1-124:2
+    - Psalms 137:2
+    - Psalms 83:2-83:3
+    - Revelation 21:2-21:5
   passage_count: 9
 - calendar: roman-1962
   mass_key: commune-doctorum-non-pontificis
@@ -197725,19 +197738,6 @@ masses:
     passages:
     - Matthew 21:13
   - work_id: null
-    author: Walafrid Strabo
-    title: Glossa ordinaria
-    date: '849'
-    role: saintly
-    confidence: 0.3333
-    score: 0.4887
-    passages:
-    - Matthew 21:13
-    - Psalms 124:1-124:2
-    - Psalms 137:2
-    - Psalms 83:2-83:3
-    - Revelation 21:2-21:5
-  - work_id: null
     author: Theodoret of Cyrus
     title: Interpretatio in Psalmos
     date: '460'
@@ -197748,6 +197748,19 @@ masses:
     - Psalms 124:1-124:2
     - Psalms 137:2
     - Psalms 83:2-83:3
+  - work_id: null
+    author: Walafrid Strabo
+    title: Glossa ordinaria
+    date: '849'
+    role: saintly
+    confidence: 0.3333
+    score: 0.4708
+    passages:
+    - Matthew 21:13
+    - Psalms 124:1-124:2
+    - Psalms 137:2
+    - Psalms 83:2-83:3
+    - Revelation 21:2-21:5
   passage_count: 9
 - calendar: roman-1962
   mass_key: dedicatione-basilicarum-ss-petri-pauli-apostolorum
@@ -197963,19 +197976,6 @@ masses:
     passages:
     - Matthew 21:13
   - work_id: null
-    author: Walafrid Strabo
-    title: Glossa ordinaria
-    date: '849'
-    role: saintly
-    confidence: 0.3333
-    score: 0.4887
-    passages:
-    - Matthew 21:13
-    - Psalms 124:1-124:2
-    - Psalms 137:2
-    - Psalms 83:2-83:3
-    - Revelation 21:2-21:5
-  - work_id: null
     author: Theodoret of Cyrus
     title: Interpretatio in Psalmos
     date: '460'
@@ -197986,6 +197986,19 @@ masses:
     - Psalms 124:1-124:2
     - Psalms 137:2
     - Psalms 83:2-83:3
+  - work_id: null
+    author: Walafrid Strabo
+    title: Glossa ordinaria
+    date: '849'
+    role: saintly
+    confidence: 0.3333
+    score: 0.4708
+    passages:
+    - Matthew 21:13
+    - Psalms 124:1-124:2
+    - Psalms 137:2
+    - Psalms 83:2-83:3
+    - Revelation 21:2-21:5
   passage_count: 9
 - calendar: roman-1962
   mass_key: dedicatione-s-mariae-ad-nives
@@ -198247,7 +198260,7 @@ masses:
     date: '1471'
     role: saintly
     confidence: 1.0
-    score: 1.702
+    score: 1.6909
     passages:
     - Daniel 3:58
     - Matthew 18:1-18:10
@@ -198286,7 +198299,7 @@ masses:
     date: '1263'
     role: saintly
     confidence: 1.0
-    score: 1.3333
+    score: 1.3095
     passages:
     - Daniel 3:58
     - Matthew 18:1-18:10
@@ -198400,25 +198413,6 @@ masses:
     - Psalms 102:1
     - Psalms 102:20
     - Psalms 102:20; 102:1
-  - work_id: null
-    author: Denis the Carthusian
-    title: Enarrationes in omnes libros sacrae Scripturae
-    date: '1471'
-    role: saintly
-    confidence: 0.6667
-    score: 0.2667
-    passages:
-    - Matthew 18:1-18:10
-    - Revelation 1:1-1:5
-  - work_id: work.bede.explanatio-apocalypsis
-    author: Bede the Venerable
-    title: Expositio Apocalypseos
-    date: '735'
-    role: doctor
-    confidence: 0.6667
-    score: 0.25
-    passages:
-    - Revelation 1:1-1:5
   - work_id: work.jerome.commentaria-in-danielem
     author: Jerome
     title: Commentarii in Danielem
@@ -198437,6 +198431,25 @@ masses:
     score: 0.25
     passages:
     - Matthew 18:1-18:10
+  - work_id: work.victorinus-of-pettau.commentarii-in-apocalypsin
+    author: Victorinus of Pettau
+    title: Commentarius in Apocalypsin
+    date: '304'
+    role: church-father
+    confidence: 1.0
+    score: 0.25
+    passages:
+    - Revelation 1:1-1:5
+  - work_id: null
+    author: Denis the Carthusian
+    title: Enarrationes in omnes libros sacrae Scripturae
+    date: '1471'
+    role: saintly
+    confidence: 0.6667
+    score: 0.2333
+    passages:
+    - Matthew 18:1-18:10
+    - Revelation 1:1-1:5
   passage_count: 6
 - calendar: roman-1962
   mass_key: easter-2
@@ -217363,7 +217376,7 @@ masses:
     date: '1471'
     role: saintly
     confidence: 0.3333
-    score: 1.1714
+    score: 1.1214
     passages:
     - Matthew 11:28
     - Matthew 5:1-5:12
@@ -217401,20 +217414,6 @@ masses:
     passages:
     - Revelation 7:2-7:12
   - work_id: null
-    author: Hugh of Saint-Cher
-    title: Postillae in universa Biblia
-    date: '1263'
-    role: saintly
-    confidence: 0.6667
-    score: 0.9076
-    passages:
-    - Matthew 11:28
-    - Matthew 5:1-5:12
-    - Matthew 5:8-5:10
-    - Psalms 32:1
-    - Psalms 33:10-33:11
-    - Revelation 7:2-7:12
-  - work_id: null
     author: Hilary of Poitiers
     title: Commentarius in Matthaeum
     date: '367'
@@ -217425,6 +217424,20 @@ masses:
     - Matthew 11:28
     - Matthew 5:1-5:12
     - Matthew 5:8-5:10
+  - work_id: null
+    author: Hugh of Saint-Cher
+    title: Postillae in universa Biblia
+    date: '1263'
+    role: saintly
+    confidence: 0.6667
+    score: 0.8742
+    passages:
+    - Matthew 11:28
+    - Matthew 5:1-5:12
+    - Matthew 5:8-5:10
+    - Psalms 32:1
+    - Psalms 33:10-33:11
+    - Revelation 7:2-7:12
   - work_id: null
     author: Cassiodorus
     title: Expositio Psalmorum
@@ -217495,7 +217508,7 @@ masses:
     date: '1471'
     role: saintly
     confidence: 0.6667
-    score: 0.3095
+    score: 0.2917
     passages:
     - Matthew 11:28
     - Psalms 32:1
@@ -227767,19 +227780,6 @@ masses:
     - Hebrews 9:11-9:15
     - Hebrews 9:28
   - work_id: null
-    author: Walafrid Strabo
-    title: Glossa ordinaria
-    date: '849'
-    role: saintly
-    confidence: 0.3333
-    score: 0.4348
-    passages:
-    - 1 Corinthians 10:16
-    - Hebrews 9:11-9:15
-    - Hebrews 9:28
-    - John 19:30-19:35
-    - Revelation 5:9-5:10
-  - work_id: null
     author: Theodoret of Cyrus
     title: Interpretatio in xiv epistulas sancti Pauli
     date: '460'
@@ -227790,6 +227790,19 @@ masses:
     - 1 Corinthians 10:16
     - Hebrews 9:11-9:15
     - Hebrews 9:28
+  - work_id: null
+    author: Walafrid Strabo
+    title: Glossa ordinaria
+    date: '849'
+    role: saintly
+    confidence: 0.3333
+    score: 0.4169
+    passages:
+    - 1 Corinthians 10:16
+    - Hebrews 9:11-9:15
+    - Hebrews 9:28
+    - John 19:30-19:35
+    - Revelation 5:9-5:10
   - work_id: null
     author: Denis the Carthusian
     title: Enarrationes in omnes libros sacrae Scripturae
@@ -237200,7 +237213,7 @@ masses:
     date: '1471'
     role: saintly
     confidence: 0.6667
-    score: 1.3964
+    score: 1.3853
     passages:
     - 1 Peter 4:13-4:14
     - Isaiah 66:10; 66:14
@@ -237215,7 +237228,7 @@ masses:
     date: '1263'
     role: saintly
     confidence: 0.6667
-    score: 1.1278
+    score: 1.104
     passages:
     - 1 Peter 4:13-4:14
     - Isaiah 66:10; 66:14
@@ -237320,7 +237333,7 @@ masses:
     date: '1471'
     role: saintly
     confidence: 0.3333
-    score: 0.388
+    score: 0.3547
     passages:
     - Psalms 15:7; 15:8
     - Psalms 43:2
@@ -245043,7 +245056,7 @@ masses:
     date: '1471'
     role: saintly
     confidence: 0.3333
-    score: 1.6056
+    score: 1.5944
     passages:
     - 1 John 2:14-2:17
     - Mark 10:13-10:21
@@ -245059,7 +245072,7 @@ masses:
     date: '1263'
     role: saintly
     confidence: 0.6667
-    score: 1.4194
+    score: 1.3956
     passages:
     - 1 John 2:14-2:17
     - Mark 10:13-10:21
@@ -245114,19 +245127,6 @@ masses:
     - Psalms 83:6-83:7; 83:11; 83:13
     - Psalms 8:6-8:7
   - work_id: null
-    author: Denis the Carthusian
-    title: Enarrationes in omnes libros sacrae Scripturae
-    date: '1471'
-    role: saintly
-    confidence: 0.6667
-    score: 0.6762
-    passages:
-    - 1 John 2:14-2:17
-    - Mark 10:13-10:21
-    - Psalms 72:1
-    - Psalms 8:6-8:7
-    - Revelation 3:20
-  - work_id: null
     author: Theodoret of Cyrus
     title: Interpretatio in Psalmos
     date: '458'
@@ -245139,6 +245139,19 @@ masses:
     - Psalms 72:1
     - Psalms 83:6-83:7; 83:11; 83:13
     - Psalms 8:6-8:7
+  - work_id: null
+    author: Denis the Carthusian
+    title: Enarrationes in omnes libros sacrae Scripturae
+    date: '1471'
+    role: saintly
+    confidence: 0.6667
+    score: 0.6429
+    passages:
+    - 1 John 2:14-2:17
+    - Mark 10:13-10:21
+    - Psalms 72:1
+    - Psalms 8:6-8:7
+    - Revelation 3:20
   - work_id: null
     author: Albert the Great
     title: Commentarii in Psalmos
@@ -245217,15 +245230,15 @@ masses:
     - Psalms 30:20
     - Psalms 83:6-83:7; 83:11; 83:13
     - Psalms 8:6-8:7
-  - work_id: work.bede.explanatio-apocalypsis
-    author: Bede the Venerable
-    title: Expositio Apocalypseos
-    date: '735'
-    role: doctor
-    confidence: 0.6667
+  - work_id: null
+    author: Theophylact of Ohrid
+    title: Enarratio in Evangelium Marci
+    date: '1107'
+    role: saintly
+    confidence: 1.0
     score: 0.25
     passages:
-    - Revelation 3:20
+    - Mark 10:13-10:21
   passage_count: 8
 - calendar: roman-1962
   mass_key: s-gabrielis-archangeli
@@ -282328,11 +282341,6 @@ corpus:
   role: doctor
 - work_id: null
   author: Albert the Great
-  title: Enarrationes in Apocalypsim
-  date: '1280'
-  role: doctor
-- work_id: null
-  author: Albert the Great
   title: Postilla super Ezechielem
   date: '1280'
   role: doctor
@@ -282741,11 +282749,6 @@ corpus:
   title: Homiliae in epistulam ii ad Thessalonicenses
   date: '407'
   role: church-father
-- work_id: null
-  author: John Chrysostom
-  title: Homilies on Genesis
-  date: '407'
-  role: doctor
 - work_id: null
   author: John Chrysostom
   title: Interpretatio in Danielem prophetam
@@ -283166,6 +283169,11 @@ corpus:
   title: Commentarius in epistulam ad Titum
   date: '420'
   role: doctor
+- work_id: work.john-chrysostom.homiliae-in-genesim
+  author: John Chrysostom
+  title: Homilies on Genesis
+  date: '407'
+  role: doctor
 - work_id: work.john-chrysostom.homilies-on-acts
   author: John Chrysostom
   title: Homiliae in Acta Apostolorum
@@ -283251,3 +283259,8 @@ corpus:
   title: Super Evangelium S. Ioannis lectura
   date: '1274'
   role: doctor
+- work_id: work.victorinus-of-pettau.commentarii-in-apocalypsin
+  author: Victorinus of Pettau
+  title: Commentarius in Apocalypsin
+  date: '304'
+  role: church-father

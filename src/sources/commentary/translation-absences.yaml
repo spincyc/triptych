@@ -288,48 +288,6 @@ absences:
     Public access to the preview does not establish permission to reproduce John 20.
   overturned_by: A verified English counterpart with an applicable public licence or permission for these passages.
 
-- work_id: work.jerome.quaestiones-hebraicae-in-genesim
-  language: en
-  finding: partial-public-domain
-  checked_on: 2026-08-01
-  reason: >-
-    The only English translation of the commentary is C. T. R. Hayward's, Saint
-    Jerome's Hebrew Questions on Genesis, Oxford Early Christian Studies
-    (Clarendon Press, 1995), which is in copyright. A further search under “Jerome's Hebrew
-    Questions on Genesis” found a public digital rendering expressly labelled as translated
-    using ChatGPT (Historical Christian Faith, https://historicalchristian.faith/). It was not
-    admitted as a historical English witness.
-  partial: >-
-    Jerome's own PREFACE to the book is public domain: it stands among the
-    Prefaces in the Nicene and Post-Nicene Fathers second series volume 6
-    (Fremantle and others, 1893). That is a few paragraphs of introduction and
-    not one of the quaestiones, so it would answer no chapter of Genesis and is
-    recorded rather than landed.
-  nineteenth_century: >-
-    None of the commentary. NPNF second series volume 6 is Jerome: Letters and
-    Select Works, and its contents are the letters, the three Lives, the
-    treatises against Helvidius, Jovinianus, Vigilantius, John of Jerusalem and
-    the Pelagians, the Luciferian dialogue and the Prefaces. The Hebrew
-    Questions themselves are not in it. An Internet Archive search on
-    quaestiones hebraicae returns Lagarde's 1868 Latin edition and Kamesar's
-    1993 study, neither of them English.
-  aliases_searched:
-  - Liber quaestionum hebraicarum in Genesim
-  - Quaestiones hebraicae in Genesim
-  - Hebrew Questions on Genesis
-  - Hieronymus
-  - Eusebius Hieronymus
-  - Patrologia Latina 23
-  overturned_by: A HathiTrust full-text hit on a distinctive quaestio.
-
-
-
-
-
-
-
-
-
 - work_id: work.remigius-of-auxerre.commentarius-in-genesim
   language: en
   finding: no-verified-translation
@@ -483,6 +441,33 @@ absences:
 # City of God and Dods's Victorian one are two different books.
 
 also_found:
+- work_id: work.jerome.quaestiones-hebraicae-in-genesim
+  language: en
+  finding: separate-published-translation
+  checked_on: '2026-12-04'
+  note: C. T. R. Hayward, Saint Jerome’s Hebrew Questions on Genesis, Clarendon Press 1995, gives the modern scholarly
+    translation, introduction and commentary. Updated Works publishes a separately described fresh English translation
+    of Migne, from its preface through chapter 49, without a verified reuse grant in this search. Historical Christian
+    Faith’s explicitly public-domain complete ChatGPT English is now held. The NPNF historical English contains the preface
+    only, CCEL lines 52378–52464. The Migne Reading Room PL023 volume index and chunks c009–c010 carry the 1883 Garnier
+    Latin OCR, with no published English for these columns. Sophia Scriptura’s work notice indexes a single Isaiah allusion
+    and does not deliver the Questions. https://www.mignereadingroom.org/data/PL/023/index.json https://sophiascriptura.com/fathers/extrabiblical/jerome-quaestiones-hebraicae-genesim/
+    The NPNF preface credits G. Lewis and W. G. Martley for the draft and W. H. Fremantle for revising every part. https://books.google.com/books?id=TgCUWA-6-L4C
+    https://updatedworks.com/jerome/quaestiones-hebraicae-in-genesim/ https://github.com/HistoricalChristianFaith/Writings-Database/blob/96f9ec1a696883eb6f8d9e03bfe9ba56b461dc3a/Jerome/Hebrew%20Questions%20on%20Genesis.html
+- work_id: work.rabanus-maurus.commentaria-in-genesim
+  language: en
+  finding: separate-published-translation
+  checked_on: '2026-12-04'
+  note: Wroot Press prints five English cards covering portions of I.1–2, credited to Claude with approval by Wilson
+    Pruitt and licensed CC BY 4.0. https://bereshit.wrootpress.com/persons/rabanus/ John Gee’s previously unpublished
+    English selections from II.12 occupy pp.232–233 of Traditions about the Early Life of Abraham (FARMS, 2001). The
+    explicitly identified verses include Genesis 11:27–28 and 11:32; the final displayed lemma is 12:4, whereas the editorial
+    heading names 12:1. The archive credit is limited. https://storage.googleapis.com/scripturecentral-prod-strapi-uploads/itions_about_the_early_life_of_abraham_183_287_cf0d585504/itions_about_the_early_life_of_abraham_183_287_cf0d585504.pdf#page=51
+    https://press.uchicago.edu/ucp/books/book/distributed/T/bo3648094.html H. H. Glunz separately gives one English sentence
+    from the prefatory letter, History of the Vulgate in England, p.99. https://gospelstudies.org.uk/medievalchurch/pdf/e-books/glunz_h-h/history-of-the-vulgate-in-england_glunz.pdf#page=117
+    Neither historical translation is retained here. The complete Rabanus author catalogue in HCF Writings-Database gives
+    six other works; Sophia’s catalogue and Migne.app did not supply a complete English version of Genesis. https://api.github.com/repos/HistoricalChristianFaith/Writings-Database/git/trees/f7b927935a97f1110addddc7d8fcdd866924621f
+    https://sophiascriptura.com/data/ https://migne.app/scripture/commentaries/
 - work_id: work.bede.super-epistolas-catholicas-expositio
   language: en
   finding: separate-published-translation

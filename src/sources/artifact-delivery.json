@@ -211,6 +211,22 @@
       "bytes": 3758080,
       "urls": [],
       "delivery": "offline-only"
+    },
+    {
+      "id": "b69ee2a9fd452be84bdbac7255c2487e8284a1d223bab5979a67c235370827b0",
+      "name": "triptych-binaries-0024-b69ee2a9fd452be8.tar",
+      "sha256": "b69ee2a9fd452be84bdbac7255c2487e8284a1d223bab5979a67c235370827b0",
+      "bytes": 12072960,
+      "urls": [],
+      "delivery": "offline-only"
+    },
+    {
+      "id": "619626b5e7180bca06090052b0bf16c4cdf0ff9f4c883837731d30287bc45750",
+      "name": "genesis-rb8316-0001-619626b5e7180bca.tar",
+      "sha256": "619626b5e7180bca06090052b0bf16c4cdf0ff9f4c883837731d30287bc45750",
+      "bytes": 39516160,
+      "urls": [],
+      "delivery": "offline-only"
     }
   ],
   "artifacts": [
@@ -51168,6 +51184,25 @@
       "origin_url": "https://greekdownloads3.wordpress.com/wp-content/uploads/2014/08/in-epistulam-i-ad-corinthios.pdf",
       "archive": "577516904ea751d0eb624d93eea0c57ef2bc8ea7b4c936b7a4f1c0c5e9787cfc",
       "member": "src/sources/works/john-chrysostom/homilies-on-first-corinthians/editions/2006-aegean-digital-patrology/artifacts/complete-greek-pdf-78bbb240/in-epistulam-i-ad-corinthios.pdf"
+    },
+    {
+      "path": "src/sources/works/rabanus-maurus/commentaria-in-genesim/editions/migne-google-extracted-print/artifacts/dco-work-pdf-5002d409/commentariorum-in-genesim.pdf",
+      "sha256": "5002d409a044946bb44250472420c02d6177cd0624499edceffe585d459691b2",
+      "bytes": 12064700,
+      "kind": "source-evidence",
+      "media_type": "application/pdf",
+      "origin_url": "https://www.documentacatholicaomnia.eu/02m/0788-0856,_Rabanus_Maurus,_Commentariorum_In_Genesim_Libri_Quatour,_MLT.pdf",
+      "archive": "b69ee2a9fd452be84bdbac7255c2487e8284a1d223bab5979a67c235370827b0",
+      "member": "src/sources/works/rabanus-maurus/commentaria-in-genesim/editions/migne-google-extracted-print/artifacts/dco-work-pdf-5002d409/commentariorum-in-genesim.pdf"
+    },
+    {
+      "path": "src/sources/works/anonymous/abbreviatio-commentarii-in-genesim-rb8316/editions/wolfenbuettel-cod-guelf-25-weiss/artifacts/complete-facsimile-71654a3b/hab-cod-guelf-25-weiss-genesis.pdf",
+      "sha256": "71654a3b238caa21408bf58034d6415715089390048af780e97f87b5658d1649",
+      "bytes": 39507629,
+      "kind": "source-evidence",
+      "media_type": "application/pdf",
+      "archive": "619626b5e7180bca06090052b0bf16c4cdf0ff9f4c883837731d30287bc45750",
+      "member": "src/sources/works/anonymous/abbreviatio-commentarii-in-genesim-rb8316/editions/wolfenbuettel-cod-guelf-25-weiss/artifacts/complete-facsimile-71654a3b/hab-cod-guelf-25-weiss-genesis.pdf"
     }
   ]
 }
