@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v20
+WORKFLOW_DIGEST: 81d5ea24d5b46f918fcf703ca2c7f13dd9b7154fa34b674219fac23785449f64
+RUN_ID: 47b456bf260fd153
+COMMIT: 7a0b8e4b853981e3ce87dfdff0df7392d145696c
+STAGE: research-preflight
+ITERATION: 2
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"2026-12-13","proper":"liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b","provider":"gemini","research_handoff":"none"}
+DOCUMENT_ROOT: src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"RES-009","location":"research/scope.md lines 81, 134, 173, 249, and 254; research/source-bindings.toml bindings 36 and 51; research/source-dispositions.toml lines 597 and 1001 (chrysostom-hom-in-phil-14 and leo-sermons-12-16-19-ember-week)","problem":"Three minor locator/paraphrase inaccuracies remain in research records whose substantive points otherwise verify on disk: (1) St. John Chrysostom, Homilies on Philippians, Homily XIV is bounded to 'CCEL lines 22275-22594' across scope.md lines 81 and 249, source-bindings.toml binding 36, and source-dispositions.toml line 597, whereas in NPNF 1-13 (ccel-npnf113-text-54274dd9/source.txt) and in admitted passage.john-chrysostom.homilies-on-philippians.ccel-web-2026-09-17.14 (physical_line_ranges = [[22279, 22526]]), Homily XIV's heading and prose run lines 22275-22526 (with Broadus notes at lines 22528-22561) and Homily XV (Phil 4:10-14) begins at line 22564, so 22594 overruns 30 lines into Homily XV; (2) St. Leo the Great, Sermon XIX (ccel-text-7bb1db6e/source.txt lines 13361-13463) is labeled '\u00a7\u00a7II-III' in scope.md lines 134 and 254, binding 51, and source-dispositions.toml line 1001, whereas line 13365 opens 'I. Self-restraint leads to higher enjoyments' (making lines 13361-13463 \u00a7\u00a7I-III); and (3) scope.md line 173 paraphrases the first of St. Thomas Aquinas's five senses of 'Dominus prope est' (Super Phil. IV, lect. 1, Dessain Vol. 2 lines 42213-42224) as 'spiritual presence' rather than 'presence of majesty' ('praesentia majestatis', Acts 17:27).","required_result":"Tighten Chrysostom Homily XIV's CCEL span to lines 22275-22526 (prose 22279-22526; notes 22528-22561) in scope.md lines 81 and 249, source-bindings.toml binding 36, and source-dispositions.toml line 597; update Leo the Great Sermon XIX from '\u00a7\u00a7II-III' to '\u00a7\u00a7I-III' in scope.md lines 134 and 254, binding 51, and source-dispositions.toml line 1001; and correct 'spiritual presence' in scope.md line 173 to 'presence of majesty' ('praesentia majestatis', Acts 17:27).","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

@@ -1,0 +1,258 @@
+{
+  "disposition": "PASS",
+  "findings": [
+    {
+      "accepted_because": "The immediately preceding sentence (\"We live in that open Jubilee year of mercy between Christ's two comings\"), the phrase \"his final coming,\" and the following sentence (\"Had John claimed that name, hearers would have confused this age of pardon with the day of reckoning\") leave no listener misled about the future timing of the second coming, and repairing two words does not warrant touching settled prose or disturbing the exact 1,500-word two-column page balance.",
+      "id": "HOM-014",
+      "location": "sections/homily/10-homily.tex L9 (P5)",
+      "problem": "The sentence \"John heralded Christ's first coming in mercy, Elijah his final coming in fire\" gaps the simple-past verb \"heralded\" across the second clause, grammatically placing Elijah's heralding of Christ's final coming in the past tense. Both cited Fathers (St. Augustine, Tractate IV on John, \u00a7\u00a75\u20136: \"what John was to the first advent, that will Elias be to the second advent\"; St. Gregory the Great, Homily 7 on the Gospels, \u00a71: \"sicut Elias secundum Domini adventum praeveniet... praecursor venturus est judicis\") and both upstream studies (sections/60-lane-vigilant-joy.tex L14; sections/synthesis/40-commentary.tex L38) keep Elijah's mission strictly in the future tense.",
+      "required_result": "Supply the future verb explicitly for Elijah if P5 is later edited (for example, \"John heralded Christ's first coming in mercy, and Elijah will herald his final coming in fire\").",
+      "severity": "accepted"
+    },
+    {
+      "id": "HOM-015",
+      "location": "sections/homily/10-homily.tex L13 (P7)",
+      "problem": "The opening sentence of P7 (\"Today the Church sets John beside Mary to show how a creature points to God without blocking the view\") uses a single purposive clause (\"sets ... to show\") that slightly blurs liturgical juxtaposition with compositional intent, whereas research/interpretations.md L70 and sections/homily/90-note.tex L13 classify pairing Mary's Magnificat with John's Gospel witness as an editorial synthesis across the Year B compilation (the Magnificat being formally responsorial to Isa. 61:10). This is an isolated instance (one sentence of 97) and does not recur elsewhere in the homily.",
+      "required_result": "If P7 is later revised, state the connection directly in the preacher's voice without attributing compositional purpose to the Church's pairing (for example, \"Standing beside Mary in today's Mass, John shows how a creature points to God without blocking the view\").",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 2,
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "postconciliar",
+      "components": [
+        {
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "gospel-acclamation",
+            "gospel",
+            "prayer-over-the-offerings",
+            "preface-of-advent-i",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing-advent"
+          ],
+          "key": "homily-spoken",
+          "kind": "homily",
+          "path": "sections/homily/10-homily.tex"
+        },
+        {
+          "key": "homily-note",
+          "kind": "terminal-apparatus",
+          "path": "sections/homily/90-note.tex"
+        }
+      ],
+      "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b",
+      "element_keys": [
+        "entrance-antiphon",
+        "collect",
+        "first-reading",
+        "responsorial-psalm",
+        "second-reading",
+        "gospel-acclamation",
+        "gospel",
+        "prayer-over-the-offerings",
+        "preface-of-advent-i",
+        "communion-antiphon",
+        "prayer-after-communion",
+        "solemn-blessing-advent"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "Athanasius of Alexandria",
+            "Cyril of Alexandria",
+            "Irenaeus of Lyons",
+            "Cyril of Jerusalem",
+            "Basil of Caesarea",
+            "Ambrose of Milan",
+            "Bede",
+            "Gregory the Great",
+            "Thomas Aquinas",
+            "Bonaventure",
+            "Jerome",
+            "John Chrysostom",
+            "Alfredo Ildefonso Schuster"
+          ],
+          "carrying_authors": [
+            "Athanasius of Alexandria",
+            "Cyril of Alexandria",
+            "Irenaeus of Lyons",
+            "Cyril of Jerusalem"
+          ],
+          "component_keys": [
+            "lane-anointed-word"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "gospel-acclamation",
+            "gospel",
+            "prayer-over-the-offerings",
+            "preface-of-advent-i",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing-advent"
+          ],
+          "key": "anointed-word-indwelling-spirit",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "authors": [
+            "Augustine of Hippo",
+            "Gregory the Great",
+            "Ambrose of Milan",
+            "Bonaventure",
+            "Jerome",
+            "Bede",
+            "Cyril of Alexandria",
+            "Thomas Aquinas",
+            "John Chrysostom",
+            "William Durandus"
+          ],
+          "carrying_authors": [
+            "Augustine of Hippo",
+            "Gregory the Great",
+            "Ambrose of Milan",
+            "Bonaventure"
+          ],
+          "component_keys": [
+            "lane-humble-witness"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "gospel-acclamation",
+            "gospel",
+            "prayer-over-the-offerings",
+            "preface-of-advent-i",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing-advent"
+          ],
+          "key": "humble-handmaid-transparent-witness",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "authors": [
+            "John Chrysostom",
+            "Jerome",
+            "Thomas Aquinas",
+            "Augustine of Hippo",
+            "Gregory the Great",
+            "Bonaventure",
+            "Bede",
+            "Cyril of Alexandria",
+            "William Durandus",
+            "Prosper Gu\u00e9ranger",
+            "Alfredo Ildefonso Schuster"
+          ],
+          "carrying_authors": [
+            "John Chrysostom",
+            "Jerome",
+            "Thomas Aquinas"
+          ],
+          "component_keys": [
+            "lane-vigilant-joy"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "gospel-acclamation",
+            "gospel",
+            "prayer-over-the-offerings",
+            "preface-of-advent-i",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing-advent"
+          ],
+          "key": "vigilant-joy-two-advents",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-chronology",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b",
+    "files": {
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/preamble.tex": "93c252c481a4938db4b70b9f09a0edeaa667a0db8bf94e643caa07e7f2b34619",
+      "src/common/propers-format.tex": "7fd57a91416b5e024011f781e2f124fa2fe07132fbec315abb6f5c0c323ceeec",
+      "src/common/propers-homily.tex": "bd8098dbbd899d7942bad73ffbe7f7dba30d63d59df363a81745a8f68125499b",
+      "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b/homily.tex": "3e8896446b86278c9510d4fa0fb19a375c51d72762683a2f837a2351582bc194",
+      "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b/sections/homily/10-homily.tex": "e9073ca7676d83f30980ee472f56b5c533eb037b04709a895a0d3dfb59b4a8ea",
+      "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b/sections/homily/90-note.tex": "4931323bc9dbf20161c1bbef46353dfe979ac7c807e7f49911e655277b0fb76a"
+    },
+    "generation_provenance": {
+      "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "20",
+            "81d5ea24d5b46f918fcf703ca2c7f13dd9b7154fa34b674219fac23785449f64",
+            "47b456bf260fd153",
+            "7a0b8e4b853981e3ce87dfdff0df7392d145696c",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "provider": "gemini",
+    "review": "homily",
+    "schema": 1
+  },
+  "stage": "homily-review",
+  "summary": "Independent cold review of the Third Sunday of Advent, Year B homily (src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b: homily.tex, sections/homily/10-homily.tex, sections/homily/90-note.tex, and research/production-review.md \u00a76) finds all five iteration-1 blocking findings (HOM-005\u2013HOM-009) and all four advisories (HOM-010\u2013HOM-013) faithfully repaired, with zero blocking defects remaining. Direct verification against the Challoner Douay\u2013Rheims TSVs (all 19 quoted phrases verbatim), Clementine Vulgate (Luke 1:47; 1 Thess. 5:16\u201324), Verona Sacramentary (Devotionis nostrae), and cited primary patristic, Doctoral, and liturgical witnesses (Athanasius, Basil, Cyril of Alexandria, Irenaeus, Cyril of Jerusalem, Bede, Ambrose, Augustine, Gregory the Great, Jerome, Chrysostom, Aquinas, Gu\u00e9ranger, and Bl. Schuster) confirms source fidelity, honest preservation of the two patristic/Doctoral differences touching preached passages (Isa. 61:2b and John 1:27) alongside the convergent Gregory/Augustine witness on John 1:21, strict rights restraint (no ICEL, CCD/NABRE, Revised Grail, or withheld typical-edition Latin reproduced or closely paraphrased; Dicite: Pusillanimes bounded without Isa. 35:4's uncollated middle clause), and zero censured Origen material. The 1,500-word spoken body (16 paragraphs, 97 sentences, max 31 words; estimated 11.1\u201312.0 minutes at 125\u2013135 wpm, properly qualified as a pace estimate rather than a timed human delivery) passes the text-substitution test, maintains an authentic adult-parish Catholic preaching voice free of banned homiletic devices or pipeline leakage, closes with a concrete second-person application distinct from the preceding Advent I\u2013II homilies, and ends as preaching without composing a liturgical prayer. All homily preflight checks and a disposable scratch 3-pass pdflatex compile (6 pages, 0 errors/warnings/overfull boxes) pass cleanly; open printed-book collation boundaries for the 2002/2008 Missal, U.S. Lectionary Nos. 8 and 174, OLM n. 8, USCCB Liturgical Calendar 2027, and unextracted GIRM norms remain honestly disclosed in 90-note.tex. Verdict: PASS with one accepted tense-compression slip (HOM-014) and one isolated advisory phrasing note (HOM-015)."
+}

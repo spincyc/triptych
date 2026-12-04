@@ -374,6 +374,16 @@ publication of the reviewed study, concise guide and homily to main.
 
 - Authorized 2026-12-02: provider `gpt`, identity `liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b`.
 
+The maintainer's 2 December 2026 request opens the Gemini U.S. postconciliar
+Third Sunday of Advent, Year B, target (`PC-S03-B`) for Sunday, 13 December
+2026, under the three-document contract, and authorizes independent cold review
+and publication of the validated result to main. It is an independent Gemini
+production under its own postconciliar edition tree and borrows nothing from
+the 1962 calendar family or from any other provider; it opens only this
+provider and identity.
+
+- Authorized 2026-12-02: provider `gemini`, identity `liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b`.
+
 The maintainer’s 3 December 2026 request opens the GPT U.S. postconciliar
 Fourth Sunday of Advent, Year B, for Sunday, 20 December 2026, and authorizes
 publication of the reviewed study, concise guide and homily to main.

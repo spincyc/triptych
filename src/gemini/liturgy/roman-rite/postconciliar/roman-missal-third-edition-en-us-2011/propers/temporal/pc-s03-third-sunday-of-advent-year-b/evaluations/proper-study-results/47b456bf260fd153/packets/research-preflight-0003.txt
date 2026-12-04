@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v20
+WORKFLOW_DIGEST: 81d5ea24d5b46f918fcf703ca2c7f13dd9b7154fa34b674219fac23785449f64
+RUN_ID: 47b456bf260fd153
+COMMIT: 7a0b8e4b853981e3ce87dfdff0df7392d145696c
+STAGE: research-preflight
+ITERATION: 3
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"2026-12-13","proper":"liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b","provider":"gemini","research_handoff":"none"}
+DOCUMENT_ROOT: src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"RES-012","location":"research/scope.md lines 120 and 123; research/source-bindings.toml lines 408-415 and 424-431 (bindings #47 and #49); research/source-dispositions.toml lines 878-899 and 954-974 (aquinas-super-ioannem-1-lect-13 and catena-aurea-john-ocr-1-19-28)","problem":"Two minor attribution-locus imprecisions remain in the Aquinas Johannine apparatus: (1) source-bindings.toml binding #49 and source-dispositions.toml row catena-aurea-john-ocr-1-19-28 list Bede among the authors mediated in Catena Aurea in Ioannem on Jn 1:19-28 (OCR lines 2910-3592), whereas checking ocr-109bb1e4/source.txt confirms Bede appears in Jn 1:6-8 (lines 1515-1659) and does not appear in lines 2910-3592 (which mediate Chrysostom, Alcuin, Augustine, Gregory, Theophylact, and Origen); and (2) scope.md line 123, binding #47, and row aquinas-super-ioannem-1-lect-13 describe the Jn 1:28 Moses-and-Joshua Jordan inheritance-border typology (lines 56788-56803) and trans Iordanem (Mt 9:13, lines 56803-56808) as 'St. Thomas Aquinas's own exposition' \u2014 while Aquinas delivers both unattributed in his lecturing voice in Super Ioannem (after naming 'secundum Origenem' only for descensus eorum at lines 56779-56787), in Catena Aurea in Ioannem (lines 3575-3592) Aquinas compiled both from Origen (Comm. in Ioann. VI.25, 29).","required_result":"Move Bede from the Jn 1:19-28 mediated-author list (binding #49 and catena-aurea-john-ocr-1-19-28) to the Jn 1:6-8 locus (catena-aurea-john-ocr-1-6-8 and the Jn 1:6-8 clause of binding #49), and add a brief provenance note in scope.md line 123 (and binding #47 / aquinas-super-ioannem-1-lect-13) noting that while Aquinas states the Jn 1:28 Moses/Joshua and Mt 9:13 notes unattributed in Super Ioannem, their parallel in Catena Aurea in Ioannem lines 3575-3592 derives from Origen.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

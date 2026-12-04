@@ -1,0 +1,97 @@
+schema = 1
+record_type = "proper-chronology-inputs"
+document = "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b"
+calendar = "postconciliar"
+formula = "PC-S03-B"
+shared_owner = "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/shared/formularies/pc-s03-third-sunday-of-advent/propers/verified.md"
+
+[[elements]]
+key = "entrance-antiphon"
+name = "Entrance Antiphon"
+owner = "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/shared/formularies/pc-s03-third-sunday-of-advent/propers/verified.md"
+citations = [
+  { ref = "Philippians 4:4-5", citation = "Philippians 4:4-5", system = "vulgate", kind = "adaptation" },
+]
+
+[[elements]]
+key = "collect"
+name = "Collect"
+owner = "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/shared/formularies/pc-s03-third-sunday-of-advent/propers/verified.md"
+citations = []
+non_scriptural_reason = "Composed Roman Missal Collect (incipit Deus, qui conspicis; modern Latin and ICEL English withheld and uninspected offline); no appointed biblical pericope."
+
+[[elements]]
+key = "first-reading"
+name = "First Reading"
+owner = "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b/propers/verified.md"
+citations = [
+  { ref = "Isaiah 61:1-2a, 10-11", citation = "Isaiah 61:1-2a, 10-11", system = "vulgate", kind = "appointed" },
+]
+
+[[elements]]
+key = "responsorial-psalm"
+name = "Responsorial Psalm"
+owner = "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b/propers/verified.md"
+citations = [
+  { ref = "Luke 1:46-48, 49-50, 53-54", citation = "Luke 1:46-48, 49-50, 53-54", system = "vulgate", kind = "appointed" },
+]
+
+[[elements]]
+key = "second-reading"
+name = "Second Reading"
+owner = "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b/propers/verified.md"
+citations = [
+  { ref = "1 Thessalonians 5:16-24", citation = "1 Thessalonians 5:16-24", system = "vulgate", kind = "appointed" },
+]
+
+[[elements]]
+key = "gospel-acclamation"
+name = "Gospel Acclamation"
+owner = "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b/propers/verified.md"
+citations = [
+  { ref = "Isaiah 61:1", citation = "Isaiah 61:1", system = "vulgate", kind = "appointed" },
+]
+
+[[elements]]
+key = "gospel"
+name = "Gospel"
+owner = "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b/propers/verified.md"
+citations = [
+  { ref = "John 1:6-8, 19-28", citation = "John 1:6-8, 19-28", system = "vulgate", kind = "appointed" },
+]
+
+[[elements]]
+key = "prayer-over-the-offerings"
+name = "Prayer over the Offerings"
+owner = "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/shared/formularies/pc-s03-third-sunday-of-advent/propers/verified.md"
+citations = []
+non_scriptural_reason = "Composed Roman Missal Prayer over the Offerings (incipit Devotionis nostrae; collated public-domain Latin body from Sacramentarium Veronense, Feltoe 1896, p. 112); no appointed biblical pericope."
+
+[[elements]]
+key = "preface-of-advent-i"
+name = "Preface I of Advent"
+owner = "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/shared/formularies/pc-s03-third-sunday-of-advent/propers/verified.md"
+citations = []
+non_scriptural_reason = "Composed seasonal Preface of Advent (postconciliar:preface:advent-1 in missal-expected-targets-v1.toml; exact title, date-boundary rubric, and body unextracted offline); no appointed biblical pericope."
+
+[[elements]]
+key = "communion-antiphon"
+name = "Communion Antiphon"
+owner = "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/shared/formularies/pc-s03-third-sunday-of-advent/propers/verified.md"
+citations = [
+  { ref = "Isaiah 35:4", citation = "Isaiah 35:4", system = "vulgate", kind = "adaptation" },
+]
+
+[[elements]]
+key = "prayer-after-communion"
+name = "Prayer after Communion"
+owner = "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/shared/formularies/pc-s03-third-sunday-of-advent/propers/verified.md"
+citations = []
+non_scriptural_reason = "Composed Roman Missal Prayer after Communion (incipit Tuam, Domine, clementiam; modern Latin and ICEL English withheld; historical antecedent in Gelasianum Vetus and Gregorian Hadrianum); no appointed biblical pericope."
+
+[[elements]]
+key = "solemn-blessing-advent"
+name = "Optional Solemn Blessing for Advent"
+owner = "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/shared/formularies/pc-s03-third-sunday-of-advent/propers/verified.md"
+citations = []
+non_scriptural_reason = "Composed optional liturgical blessing formula for Advent (GIRM 90; 2008 Variationes p. 616); no appointed biblical pericope."

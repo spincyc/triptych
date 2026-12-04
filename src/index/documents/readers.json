@@ -1,5 +1,5 @@
 {
- "generation_commit": "38cf3316b56f8178fcd1642539eca2709e58d996",
+ "generation_commit": "9bedbfc60a559e4cf9fbc7a5b15d6dbce051b95f",
  "readers": {
   "claude/articles/canon-law/clerical-celibacy-chastity-and-continence": {
    "canonical": "articles/canon-law/clerical-celibacy-chastity-and-continence",
@@ -107,7 +107,7 @@
     "document": "articles/faith/against-the-instrumentalists",
     "eligibility": "eligible",
     "record_type": "web-edition",
-    "reviewed": "2026-12-03",
+    "reviewed": "2026-07-25",
     "schema": 1
    },
    "dependencies": [
@@ -153,7 +153,7 @@
     "document": "articles/faith/at-the-end-of-every-why",
     "eligibility": "eligible",
     "record_type": "web-edition",
-    "reviewed": "2026-12-03",
+    "reviewed": "2026-07-25",
     "schema": 1
    },
    "dependencies": [
@@ -479,7 +479,7 @@
     "document": "articles/faith/in-defense-of-the-particular",
     "eligibility": "eligible",
     "record_type": "web-edition",
-    "reviewed": "2026-12-03",
+    "reviewed": "2026-07-25",
     "schema": 1
    },
    "dependencies": [
@@ -525,7 +525,7 @@
     "document": "articles/faith/ontological-vertigo",
     "eligibility": "eligible",
     "record_type": "web-edition",
-    "reviewed": "2026-12-03",
+    "reviewed": "2026-07-25",
     "schema": 1
    },
    "dependencies": [
@@ -617,7 +617,7 @@
     "document": "articles/faith/the-due-return",
     "eligibility": "eligible",
     "record_type": "web-edition",
-    "reviewed": "2026-12-03",
+    "reviewed": "2026-07-25",
     "schema": 1
    },
    "dependencies": [
@@ -694,52 +694,6 @@
    "release_status": "alpha",
    "source_format": "latex",
    "title": "Trustful Surrender to Divine Providence"
-  },
-  "claude/articles/faith/what-the-church-asks": {
-   "canonical": "articles/faith/what-the-church-asks",
-   "command": [
-    "tools/tpt",
-    "print-document",
-    "build",
-    "--document",
-    "publication:claude/articles/faith/what-the-church-asks"
-   ],
-   "declaration": {
-    "blocking_constructs": [],
-    "document": "articles/faith/what-the-church-asks",
-    "eligibility": "eligible",
-    "record_type": "web-edition",
-    "reviewed": "2026-12-03",
-    "schema": 1
-   },
-   "dependencies": [
-    "Makefile",
-    "src/claude/articles/faith/what-the-church-asks/generation-metadata.tex",
-    "src/claude/articles/faith/what-the-church-asks/main.tex"
-   ],
-   "dependency_model": "selected Make target; recorder-checked during compilation",
-   "dependency_roots": [
-    "src/claude/articles/faith/what-the-church-asks",
-    "src/common"
-   ],
-   "document": "articles/faith/what-the-church-asks",
-   "edition": "main",
-   "entrypoint": "src/claude/articles/faith/what-the-church-asks/main.tex",
-   "family": "publication",
-   "formats": [
-    "pdf"
-   ],
-   "id": "publication:claude/articles/faith/what-the-church-asks",
-   "kind": "article-faith",
-   "provider": "claude",
-   "qualifications": [
-    "Canonical authored layout, figures and source notices are preserved.",
-    "Generated output is not a new visual-review or publication approval."
-   ],
-   "recipe": "make doc",
-   "release_status": "alpha",
-   "source_format": "latex",
-   "title": "What the Church Asks"
   },
   "claude/articles/scripture/abraham-and-the-daylight-stars": {
    "canonical": "articles/scripture/abraham-and-the-daylight-stars",
@@ -1123,7 +1077,7 @@
     "document": "biographies/saint-thomas-aquinas",
     "eligibility": "eligible",
     "record_type": "web-edition",
-    "reviewed": "2026-12-03",
+    "reviewed": "2026-07-25",
     "schema": 1
    },
    "dependencies": [
@@ -5564,7 +5518,7 @@
     "inspected": "2026-11-04",
     "inspected_by": "Claude (Opus 5.5), web-editions lane",
     "inspection": "Rendered reader inspected in headless Chromium at 1280 and 390 px from a full local site build, and compared with the native PDF built from the same sources: the 2.2 MB single page loads and lays out at both widths; its title and subtitle match the PDF's title page.",
-    "rationale": "The treatise runs to about 290,000 words; its reviewed single-page rendering is about 2.1 MB, over the site's 1 MB per-page ceiling (PREVIEW_DOCUMENT_LIMIT in tools/public-alpha), so it is published as one long page under the site's allowance for declared long readers. The conversion, reviewed against the PDF on 2026-09-30, stays reproducible from the sources with tools/web-edition.",
+    "rationale": "The treatise runs to about 290,000 words; its reviewed single-page rendering is about 2.1 MB, over the site's 1 MB per-page ceiling (PREVIEW_DOCUMENT_LIMIT in tools/public-alpha), so the reader waits on a multi-page web edition. The conversion, reviewed against the PDF on 2026-09-30, stays reproducible from the sources with tools/web-edition.",
     "record_type": "web-edition",
     "reviewed": "2026-09-30",
     "schema": 1
@@ -6018,57 +5972,6 @@
    "release_status": "alpha",
    "source_format": "latex",
    "title": "The Holy Rosary: Form, Mysteries, History, and Teaching"
-  },
-  "claude/theology/virtues": {
-   "canonical": "theology/virtues",
-   "command": [
-    "tools/tpt",
-    "print-document",
-    "build",
-    "--document",
-    "publication:claude/theology/virtues"
-   ],
-   "declaration": {
-    "basis": "wide-matrix",
-    "blocking_constructs": [
-     "landscape"
-    ],
-    "contents": true,
-    "document": "theology/virtues",
-    "eligibility": "conditional",
-    "rationale": "The census of the virtues is a three-column table set on landscape pages, as the profile requires. The reader gives it a readable width and lets it scroll sideways.",
-    "record_type": "web-edition",
-    "reviewed": "2026-12-03",
-    "schema": 1
-   },
-   "dependencies": [
-    "Makefile",
-    "src/claude/theology/virtues/generation-metadata.tex",
-    "src/claude/theology/virtues/main.tex"
-   ],
-   "dependency_model": "selected Make target; recorder-checked during compilation",
-   "dependency_roots": [
-    "src/claude/theology/virtues",
-    "src/common"
-   ],
-   "document": "theology/virtues",
-   "edition": "main",
-   "entrypoint": "src/claude/theology/virtues/main.tex",
-   "family": "publication",
-   "formats": [
-    "pdf"
-   ],
-   "id": "publication:claude/theology/virtues",
-   "kind": "virtues",
-   "provider": "claude",
-   "qualifications": [
-    "Canonical authored layout, figures and source notices are preserved.",
-    "Generated output is not a new visual-review or publication approval."
-   ],
-   "recipe": "make doc",
-   "release_status": "alpha",
-   "source_format": "latex",
-   "title": "The Virtues"
   },
   "gemini/articles/canon-law/natural-positive-divine-human-law": {
    "canonical": "articles/canon-law/natural-positive-divine-human-law",
@@ -8520,6 +8423,156 @@
    "release_status": "alpha",
    "source_format": "latex",
    "title": "Second Sunday of Advent, Year B: Concise Study"
+  },
+  "gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b": {
+   "canonical": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b",
+    "eligibility": "eligible",
+    "inspected": "2026-12-03",
+    "inspected_by": "gemini (gemini-4-neon, proper-study v20 run 47b456bf260fd153, cold web-review iteration 0)",
+    "inspection": "Independent cold web-review (iteration 0, PASS, 0 blocking findings, 1 advisory finding WEB-001, 3 non-blocking observations) verified the canonical expansive study conversion (573 lines, 140,242 bytes, 21,089 authored words preserved word-for-word; sha256:4383ee00905c3932f4bc70572e5f443d7c0ebe640cc53649c5cd573ead81f1b9, committed source closure 46520d1d3a, derived revision 2026-12-03T17:13:16Z) against canonical TeX sources (main.tex, sections/10-95, generated/scriptural-date-location.tex), retrieved Challoner Douay-Rheims Scripture, Verona Sacramentary Feltoe 1896 and Cummiskey 1861 records, and primary patristic/Doctoral witnesses in src/sources/, rendered HTML via locked Python-Markdown 3.10.3 (scripts/_markdown_render.py and scripts/_web_reader_markup.py), and inspected headless Chromium renderings with release/public-alpha/assets/site.css and src/web/browser/shared/publication-reader.css at 1280px desktop and 520px/720px narrow viewports (standalone CSS preview without live site navigation chrome). Synthesis and homily companion readers remain converter-verified only.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-03",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b/generation-metadata.tex",
+    "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b/main.tex",
+    "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b/proper-components.toml"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b",
+   "edition": "main",
+   "entrypoint": "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b",
+   "kind": "proper-postconciliar",
+   "provider": "gemini",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Third Sunday of Advent, Year B: Expansive Study"
+  },
+  "gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b-homily": {
+   "canonical": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b-homily"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b",
+    "eligibility": "eligible",
+    "inspected": "2026-12-03",
+    "inspected_by": "gemini (gemini-4-neon, proper-study v20 run 47b456bf260fd153, cold web-review iteration 0)",
+    "inspection": "Independent cold web-review (iteration 0, PASS, 0 blocking findings, 1 advisory finding WEB-001, 3 non-blocking observations) verified the canonical expansive study conversion (573 lines, 140,242 bytes, 21,089 authored words preserved word-for-word; sha256:4383ee00905c3932f4bc70572e5f443d7c0ebe640cc53649c5cd573ead81f1b9, committed source closure 46520d1d3a, derived revision 2026-12-03T17:13:16Z) against canonical TeX sources (main.tex, sections/10-95, generated/scriptural-date-location.tex), retrieved Challoner Douay-Rheims Scripture, Verona Sacramentary Feltoe 1896 and Cummiskey 1861 records, and primary patristic/Doctoral witnesses in src/sources/, rendered HTML via locked Python-Markdown 3.10.3 (scripts/_markdown_render.py and scripts/_web_reader_markup.py), and inspected headless Chromium renderings with release/public-alpha/assets/site.css and src/web/browser/shared/publication-reader.css at 1280px desktop and 520px/720px narrow viewports (standalone CSS preview without live site navigation chrome). Synthesis and homily companion readers remain converter-verified only.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-03",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b/generation-metadata.tex",
+    "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b/homily.tex",
+    "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b/proper-components.toml"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b-homily",
+   "edition": "homily",
+   "entrypoint": "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b/homily.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b-homily",
+   "kind": "proper-postconciliar",
+   "provider": "gemini",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Third Sunday of Advent, Year B: Homily"
+  },
+  "gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b-synthesis": {
+   "canonical": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b-synthesis"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b",
+    "eligibility": "eligible",
+    "inspected": "2026-12-03",
+    "inspected_by": "gemini (gemini-4-neon, proper-study v20 run 47b456bf260fd153, cold web-review iteration 0)",
+    "inspection": "Independent cold web-review (iteration 0, PASS, 0 blocking findings, 1 advisory finding WEB-001, 3 non-blocking observations) verified the canonical expansive study conversion (573 lines, 140,242 bytes, 21,089 authored words preserved word-for-word; sha256:4383ee00905c3932f4bc70572e5f443d7c0ebe640cc53649c5cd573ead81f1b9, committed source closure 46520d1d3a, derived revision 2026-12-03T17:13:16Z) against canonical TeX sources (main.tex, sections/10-95, generated/scriptural-date-location.tex), retrieved Challoner Douay-Rheims Scripture, Verona Sacramentary Feltoe 1896 and Cummiskey 1861 records, and primary patristic/Doctoral witnesses in src/sources/, rendered HTML via locked Python-Markdown 3.10.3 (scripts/_markdown_render.py and scripts/_web_reader_markup.py), and inspected headless Chromium renderings with release/public-alpha/assets/site.css and src/web/browser/shared/publication-reader.css at 1280px desktop and 520px/720px narrow viewports (standalone CSS preview without live site navigation chrome). Synthesis and homily companion readers remain converter-verified only.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-03",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b/generation-metadata.tex",
+    "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b/proper-components.toml",
+    "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b/synthesis.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b-synthesis",
+   "edition": "synthesis",
+   "entrypoint": "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b/synthesis.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b-synthesis",
+   "kind": "proper-postconciliar",
+   "provider": "gemini",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Third Sunday of Advent, Year B: Concise Study"
   },
   "gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/advent": {
    "canonical": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/advent",

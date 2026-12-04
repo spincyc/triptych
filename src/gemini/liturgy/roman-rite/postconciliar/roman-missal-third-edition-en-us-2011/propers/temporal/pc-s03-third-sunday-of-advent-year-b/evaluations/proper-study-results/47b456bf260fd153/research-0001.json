@@ -1,0 +1,22 @@
+{
+  "artifact_path": "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b/research/scope.md",
+  "disposition": "PASS",
+  "finding_dispositions": [
+    {
+      "id": "RES-001",
+      "outcome": "repaired"
+    },
+    {
+      "id": "RES-002",
+      "outcome": "repaired"
+    },
+    {
+      "id": "RES-003",
+      "outcome": "repaired"
+    }
+  ],
+  "iteration": 1,
+  "notes": "Updated tracked files: (1) research/scope.md (lines 87-88, 93, 100, 114, 120, 123, 199, 241-242, 248, 252); (2) research/interpretations.md (lines 25-26); (3) research/source-bindings.toml (bindings 23, 24, 33, 38, 47, 49); (4) research/source-dispositions.toml (entries athanasius-orat-c-arianos-1-46-50, cyril-alexandria-in-lucam-mai-catena-luke-4-16-21, bede-in-lucam-lib-1-luke-1-45-56, bede-in-lucam-lib-2-luke-4-16-21, augustine-tract-in-io-2-ccel, augustine-tract-in-io-4-ccel, aquinas-super-ioannem-1-lect-4-5, aquinas-super-ioannem-1-lect-12, aquinas-super-ioannem-1-lect-13, catena-aurea-john-ocr-1-6-8, catena-aurea-john-ocr-1-19-28 — loci, reasons, and binding_sha256 digests reconciled to match edited bindings 23, 24, 33, 38, 47, and 49); (5) propers/verified.md, shared/formularies/pc-s03-third-sunday-of-advent/propers/verified.md, and propers/registry/occurrences-2026.md (RES-006 pre-research phrasing updated to completed offline research / standing offline boundaries); (6) regenerated research/chronology.toml and research/chronology-annotations.tex (chronology-table.tex current). Also tightened research/scope.md line 199 so downstream prose does not annotate the generated chronology table; src/sources/chronology/orientation.yaml and scripts/_chronology.py were left untouched. No new external downloads were required (all repairs audited directly in tracked src/sources/ artifacts; prior run scratch receipts remain at <worker-scratch>/47b456bf260fd153/research-0000/). Verified: tools/tpt source-library validate (exit 0), scripts/_proper_study.source_dispositions(..., metadata_only=True) (310 evidence paths, exit 0), tools/tpt proper-chronology record --check (exit 0), tools/tpt proper-chronology annotations --presentation orientation-v3 --check (exit 0), zero stale defect strings, zero machine paths in tracked files. Standing offline boundaries remain honestly recorded as cataloged leads.",
+  "stage": "research",
+  "summary": "Repaired all three blocking research-review findings (RES-001, RES-002, RES-003) and cleared both standing advisories (RES-004, RES-006) by directly inspecting every cited primary source on disk, correcting Athanasius/Cyril, Augustine Tractate IV §§8-10, Aquinas Super Ioannem Lectio XIII, Catena Aurea in Ioannem Jn 1:19-28, and Bede PL 92 loci and attributions across research/scope.md, research/interpretations.md, research/source-bindings.toml, and research/source-dispositions.toml, updating pre-research collation prose in propers/verified.md, the shared Missal owner verified.md, and occurrences-2026.md, and regenerating research/chronology.toml and research/chronology-annotations.tex."
+}

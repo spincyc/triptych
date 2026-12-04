@@ -1,0 +1,317 @@
+{
+  "disposition": "CHANGES_REQUIRED",
+  "findings": [
+    {
+      "id": "HOM-005",
+      "location": "sections/homily/10-homily.tex L25 (P13)",
+      "problem": "P13 states of 1 Thess. 5:23: \"By 'spirit,' he is not splitting a person into three parts. He means the Holy Spirit, the gift of grace uniting soul and body together.\" In Catholic anthropology, the soul is naturally united to the body as its form; the Holy Spirit or gift of grace does not unite soul and body together. Nor do the cited Fathers claim this: St. Irenaeus (Against Heresies V.6.1, ANF 1) teaches that the Spirit of the Father indwells and commingles with soul and moulded flesh to render the human person spiritual and perfect (explicitly contrasting an unspiritual person who still has soul and flesh without the Spirit), and St. John Chrysostom (Homilies on First Thessalonians, Homily XI, NPNF 1-13) explains \"spirit\" as the gift of grace whose purity keeps soul and body free from evil. Even sections/homily/90-note.tex L9 accurately summarizes Irenaeus as \"indwelling soul and moulded flesh together,\" contradicting the spoken wording.",
+      "repair_target": "homily",
+      "required_result": "Revise sections/homily/10-homily.tex L25 so it states accurately and plainly that \"spirit\" in 1 Thess. 5:23 names the Holy Spirit\u2014the gift of grace indwelling and sanctifying soul and body together (rather than \"uniting soul and body together\")\u2014matching Irenaeus V.6.1, Chrysostom Homily XI, and Catholic doctrine.",
+      "severity": "blocking"
+    },
+    {
+      "id": "HOM-006",
+      "location": "sections/homily/10-homily.tex L5 (P3); sections/homily/90-note.tex L9; research/production-review.md \u00a76",
+      "problem": "P3 attributes the dead-animal-skin sandal and strap-as-knot allegory of John 1:27 to plural \"The Fathers\": \"The Fathers saw in that sandal, cut from dead animal skin, an image of the mortal flesh God assumed. In its strap they saw the knot binding Godhead and humanity in one Person, a mystery even the Baptist cannot untie.\" Among the Church Fathers checked in this leaf, only St. Gregory the Great (Homilies on the Gospels, Homily 7, \u00a73, PL 76 cols. 1101-1102) gives that reading; St. Thomas Aquinas (Commentary on John, ch. 1, lect. 13, Venice 1745 p. 441: \"Uno modo secundum Gregorium\") and St. Bonaventure (ch. 1, \u00a756, omitting the dead-animal-skin detail) are medieval Doctors following Gregory, while St. John Chrysostom (Catena Aurea, p. 63) reads the verse strictly literally and St. Augustine (Tractate IV, \u00a79) reads it against Donatist ministerial pride (as 90-note.tex L13 itself notes). Crediting Gregory's distinctive allegory to \"The Fathers\" manufactures patristic consensus. Additionally, 90-note.tex L9 (and production-review.md L162) says the homily names St. Augustine and St. John Chrysostom aloud \"once each,\" whereas each name is spoken twice (P7: \"Saint Augustine ... Augustine\"; P11: \"Saint John Chrysostom ... Chrysostom\").",
+      "repair_target": "homily",
+      "required_result": "In sections/homily/10-homily.tex L5, attribute the dead-animal-skin sandal and strap-knot image accurately to St. Gregory the Great (e.g., \"Saint Gregory the Great saw in that sandal, cut from dead animal skin, an image of the mortal flesh God assumed. In its strap he saw the knot binding Godhead and humanity in one Person...\") rather than plural \"The Fathers,\" and update sections/homily/90-note.tex L9 and research/production-review.md \u00a76 so they state accurately which Fathers are named aloud and in how many passages.",
+      "severity": "blocking"
+    },
+    {
+      "id": "HOM-007",
+      "location": "sections/homily/10-homily.tex L9-L11 (P5-P6)",
+      "problem": "P5 (142 words) packs three distinct exegetical steps into one paragraph: (1) the Lectionary stopping at Isa. 61:2a before \"the day of vengeance,\" (2) the jump to the bridal voice of Isa. 61:10 as the Church's answer to Christ, and (3) John's denial of Elijah in John 1:21 and Christ's two comings. Inserting the Isa. 61:10 bridal-garments sentences directly between \"the acceptable year of the Lord\" and \"We live in that Jubilee year of mercy between Christ's two comings\" severs \"that Jubilee year\" from its antecedent and uses a demonstrative for \"Jubilee\" without ever explaining that Isaiah's \"acceptable year\" is the Jubilee year of release. Immediately afterward, P6 opens \"Because the Savior entered our flesh, the Church gives us Mary's Magnificat instead of a psalm...\" right after P5 ended on Elijah and the day of reckoning, creating an abrupt oral non-sequitur.",
+      "repair_target": "homily",
+      "required_result": "Re-sequence and divide the material across P5-P6 so each paragraph carries one clear step for a single hearing: explain briefly that Isaiah's \"acceptable year\" is the Jubilee year of release directly where v. 2a is treated, connect that present age of mercy cleanly to John's denial of Elijah without interrupting the thread with Isa. 61:10, and place the Isa. 61:10 bridal-rejoicing step where it bridges naturally into Mary's Magnificat (or supply an explicit oral transition into P6).",
+      "severity": "blocking"
+    },
+    {
+      "id": "HOM-008",
+      "location": "sections/homily/10-homily.tex L15 (P8); sections/homily/90-note.tex L11",
+      "problem": "P8 says: \"Pressed to name himself, he says simply that he is a voice crying in the wilderness. A voice carries a word to the ear and fades once the word enters the heart.\" Because today's spliced Gospel (John 1:6-8, 19-28) omits John 1:1-5 and 1:9-18 and the homily never once calls Christ \"the Word,\" a parishioner hearing the speech once hears only an acoustic observation about human speech while missing the exegetical point of St. Gregory the Great (Homily 7, \u00a72) and St. Augustine (Sermon 293, \u00a73)\u2014that Christ himself is the eternal Word of the Father and John is the passing voice carrying him into the hearer's heart. Meanwhile, 90-note.tex L11 credits the homily with Gregory's teaching \"on the voice preceding the eternal Word,\" which does not appear in the spoken text.",
+      "repair_target": "homily",
+      "required_result": "In sections/homily/10-homily.tex L15, state plainly that Christ is the eternal Word of the Father and John is the passing voice who carries the Word to the hearer's heart and then fades, aligning the spoken reasoning with Gregory (Homily 7, \u00a72), Augustine (Sermon 293, \u00a73), and sections/homily/90-note.tex L11.",
+      "severity": "blocking"
+    },
+    {
+      "id": "HOM-009",
+      "location": "sections/homily/90-note.tex L13; research/production-review.md L162",
+      "problem": "sections/homily/90-note.tex L13 lists John 1:21 as one of \"Three genuine patristic and Doctoral differences documented in the companion studies ... preserved without blending,\" contrasting them as: \"On John 1:21, Gregory (Homily 7, \u00a71) reconciles John's denial with Matt. 11:14 by distinguishing office in spirit (Luke 1:17) from bodily person, while Augustine (Tractate IV, \u00a7\u00a75-6) assigns John and Elijah to Christ's two advents.\" Direct inspection of both primary texts shows that both Fathers use both points together: St. Gregory explicitly grounds Luke 1:17 in the two advents (\"quia sicut Elias secundum Domini adventum praeveniet, ita Joannes praevenit primum. Sicut ille praecursor venturus est judicis, ita iste praecursor est factus Redemptoris,\" PL 76 col. 1100) immediately before \"in spiritu Elias erat, in persona Elias non erat,\" and St. Augustine explicitly cites Luke 1:17 (\"in the spirit and power of Elias\") and contrasts figurative similitude with proper bodily person (\"Now John in his own proper person is John, in similitude Elias,\" NPNF 1-7 Tractate IV, \u00a76). Presenting their convergent resolution as a genuine patristic difference misstates both cited loci.",
+      "repair_target": "homily",
+      "required_result": "Revise sections/homily/90-note.tex L13 (and research/production-review.md L162) to record truthfully the two genuine patristic/Doctoral differences touching passages used in the homily (Isa. 61:2b across Cyril/Bede, Jerome, and Aquinas; and John 1:27 across Gregory/Aquinas and Augustine), and describe Gregory (Homily 7, \u00a71) and Augustine (Tractate IV, \u00a7\u00a75-6) on John 1:21 accurately as converging on both Luke 1:17 (spirit/similitude vs. bodily person) and Christ's two advents with complementary pastoral emphases.",
+      "severity": "blocking"
+    },
+    {
+      "id": "HOM-010",
+      "location": "sections/homily/10-homily.tex L27 (P14)",
+      "problem": "P14 states: \"In Latin, that prayer uses the same word for salvation, salutare, that Mary sang for 'God my Saviour.'\" Literally, the phrasing implies Mary sang the Latin word salutare, whereas the shared word belongs to the Church's Latin Bible / Latin Magnificat (Vulgate Luke 1:47, in Deo salutari meo) alongside Devotionis nostrae.",
+      "required_result": "Reword to make clear that the shared word salutare belongs to the Church's Latin liturgy and Latin Magnificat (for example, \"In the Church's Latin, that prayer uses the same word for salvation, salutare, that the Latin Magnificat uses for 'God my Saviour'\").",
+      "severity": "advisory"
+    },
+    {
+      "id": "HOM-011",
+      "location": "sections/homily/10-homily.tex L13 (P7)",
+      "problem": "P7 states: \"The Gospel opens plainly: 'He was not the light, but was to give testimony of the light.'\" Today's Gospel (John 1:6-8, 19-28) opens with v. 6 (\"There was a man sent from God, whose name was John\"); the quoted sentence is v. 8, the third verse of the opening.",
+      "required_result": "Replace \"The Gospel opens plainly:\" with accurate phrasing such as \"At the start of today's Gospel we hear plainly:\" or \"In its opening lines, the Gospel tells us plainly:\".",
+      "severity": "advisory"
+    },
+    {
+      "id": "HOM-012",
+      "location": "sections/homily/10-homily.tex L19-L25 (P10-P13)",
+      "problem": "Four consecutive paragraphs on 1 Thess. 5:17-24 open with a repetitive verse-by-verse running-commentary cadence (\"Paul adds...\", \"Paul then warns:...\", \"Beside that warning, Paul adds another:...\", \"Paul closes by praying...\"), with P10 (48 words) and P12 (52 words) reading briefly like sequential commentary glosses rather than varied oral transitions.",
+      "required_result": "Vary the oral transitions across P10-P13 (and consider folding P10 smoothly with P9 or connecting P12 directly to guarding the Spirit's lamp) so the Pauline exhortation flows as unified preaching rather than a verse-by-verse sequence of \"Paul adds / warns / closes\" openings.",
+      "severity": "advisory"
+    },
+    {
+      "id": "HOM-013",
+      "location": "sections/homily/10-homily.tex L27 (P14)",
+      "problem": "The sentence \"At Communion, the Church does not scold weary hearts\" is an isolated negation of a claim nobody holds (the opening pastoral difficulty in P1 was whether hearers must force cheer, not that the Church scolds them at Communion).",
+      "required_result": "State the positive liturgical fact directly without the straw-man negation (for example, \"At Communion, the Church meets weary hearts with tenderness. She bids the fainthearted...\"), and keep the spoken word count and pace estimate in 90-note.tex L5 and research/production-review.md \u00a76 synchronized with any edits.",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 1,
+  "observations": [
+    {
+      "location": "sections/30-detailed-commentary.tex L48; sections/synthesis/40-commentary.tex L38, L74",
+      "note": "In the already-accepted upstream studies, sections/30-detailed-commentary.tex L48 (\"St. Augustine (Tractate IV, \u00a7\u00a75-6) adds a distinct salvation-historical explanation rooted in Christ's two comings\") and sections/synthesis/40-commentary.tex L38, L74 likewise treat St. Gregory the Great (Homily 7, \u00a71) and St. Augustine (Tractate IV, \u00a7\u00a75-6) as distinct positions on John 1:21, whereas direct check of Migne PL 76 col. 1100 and NPNF 1-7 shows both Fathers combining Luke 1:17 (spirit/similitude vs. bodily person) with Christ's two advents (John before the first, Elijah before the second); fixing the overstated divergence in sections/homily/90-note.tex L13 requires no upstream teardown, and this upstream phrasing is recorded here for maintainer awareness."
+    }
+  ],
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "postconciliar",
+      "components": [
+        {
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "gospel-acclamation",
+            "gospel",
+            "prayer-over-the-offerings",
+            "preface-of-advent-i",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing-advent"
+          ],
+          "key": "homily-spoken",
+          "kind": "homily",
+          "path": "sections/homily/10-homily.tex"
+        },
+        {
+          "key": "homily-note",
+          "kind": "terminal-apparatus",
+          "path": "sections/homily/90-note.tex"
+        }
+      ],
+      "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b",
+      "element_keys": [
+        "entrance-antiphon",
+        "collect",
+        "first-reading",
+        "responsorial-psalm",
+        "second-reading",
+        "gospel-acclamation",
+        "gospel",
+        "prayer-over-the-offerings",
+        "preface-of-advent-i",
+        "communion-antiphon",
+        "prayer-after-communion",
+        "solemn-blessing-advent"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "Athanasius of Alexandria",
+            "Cyril of Alexandria",
+            "Irenaeus of Lyons",
+            "Cyril of Jerusalem",
+            "Basil of Caesarea",
+            "Ambrose of Milan",
+            "Bede",
+            "Gregory the Great",
+            "Thomas Aquinas",
+            "Bonaventure",
+            "Jerome",
+            "John Chrysostom",
+            "Alfredo Ildefonso Schuster"
+          ],
+          "carrying_authors": [
+            "Athanasius of Alexandria",
+            "Cyril of Alexandria",
+            "Irenaeus of Lyons",
+            "Cyril of Jerusalem"
+          ],
+          "component_keys": [
+            "lane-anointed-word"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "gospel-acclamation",
+            "gospel",
+            "prayer-over-the-offerings",
+            "preface-of-advent-i",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing-advent"
+          ],
+          "key": "anointed-word-indwelling-spirit",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "authors": [
+            "Augustine of Hippo",
+            "Gregory the Great",
+            "Ambrose of Milan",
+            "Bonaventure",
+            "Jerome",
+            "Bede",
+            "Cyril of Alexandria",
+            "Thomas Aquinas",
+            "John Chrysostom",
+            "William Durandus"
+          ],
+          "carrying_authors": [
+            "Augustine of Hippo",
+            "Gregory the Great",
+            "Ambrose of Milan",
+            "Bonaventure"
+          ],
+          "component_keys": [
+            "lane-humble-witness"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "gospel-acclamation",
+            "gospel",
+            "prayer-over-the-offerings",
+            "preface-of-advent-i",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing-advent"
+          ],
+          "key": "humble-handmaid-transparent-witness",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "authors": [
+            "John Chrysostom",
+            "Jerome",
+            "Thomas Aquinas",
+            "Augustine of Hippo",
+            "Gregory the Great",
+            "Bonaventure",
+            "Bede",
+            "Cyril of Alexandria",
+            "William Durandus",
+            "Prosper Gu\u00e9ranger",
+            "Alfredo Ildefonso Schuster"
+          ],
+          "carrying_authors": [
+            "John Chrysostom",
+            "Jerome",
+            "Thomas Aquinas"
+          ],
+          "component_keys": [
+            "lane-vigilant-joy"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "gospel-acclamation",
+            "gospel",
+            "prayer-over-the-offerings",
+            "preface-of-advent-i",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing-advent"
+          ],
+          "key": "vigilant-joy-two-advents",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-chronology",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b",
+    "files": {
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/preamble.tex": "93c252c481a4938db4b70b9f09a0edeaa667a0db8bf94e643caa07e7f2b34619",
+      "src/common/propers-format.tex": "7fd57a91416b5e024011f781e2f124fa2fe07132fbec315abb6f5c0c323ceeec",
+      "src/common/propers-homily.tex": "bd8098dbbd899d7942bad73ffbe7f7dba30d63d59df363a81745a8f68125499b",
+      "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b/homily.tex": "3e8896446b86278c9510d4fa0fb19a375c51d72762683a2f837a2351582bc194",
+      "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b/sections/homily/10-homily.tex": "a2736fd794b80d7cca0014dc0b1b912f3bca5d6f11d54e2facbe9bfd2483b225",
+      "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b/sections/homily/90-note.tex": "28ca7c45ff2222375d9fa74d89011d7b1803429621bea5e579c7c4fdb0fa22a9"
+    },
+    "generation_provenance": {
+      "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "20",
+            "81d5ea24d5b46f918fcf703ca2c7f13dd9b7154fa34b674219fac23785449f64",
+            "47b456bf260fd153",
+            "7a0b8e4b853981e3ce87dfdff0df7392d145696c",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "provider": "gemini",
+    "review": "homily",
+    "schema": 1
+  },
+  "stage": "homily-review",
+  "summary": "Independent cold review of the Third Sunday of Advent, Year B homily (homily.tex, sections/homily/10-homily.tex, sections/homily/90-note.tex) and research/production-review.md \u00a76 against the canonical study, concise study, and primary sources (Douay-Rheims TSVs; Migne PL 24, 38, 76, 92; NPNF 1-7, 1-13, 2-4, 2-7, 2-8; ANF 1; Payne Smith Cyril of Alexandria; Ambrose Lib. II; Aquinas Parma 14, Dessain 2, Venice 3, Catena Aurea; Bonaventure Quaracchi 6; Verona Sacramentary TSV; Gu\u00e9ranger Vol. 1; Schuster Vol. 1; plus a disposable 3-pass scratch pdflatex check confirming 6 clean pages with 0 errors/warnings and 1,497 spoken words across 16 paragraphs / 94 sentences, ~11.1-12.0 min at 125-135 wpm). The homily passes the text-substitution test, rights and censure bounds, and non-prayer close, and cleared iteration-0 findings HOM-001 through HOM-004, while direct printed-book collation of the 2002/2008/2011 Missal and U.S. Lectionary Nos. 8 and 174 remains an honestly disclosed limit. Verdict: CHANGES_REQUIRED for five homily-owned blocking defects in theological precision (P13), unsupported plural patristic attribution (P3 and note L9), broken oral sequence and antecedent across P5-P6, a missing Christ-as-Word link in P8, and an overstated patristic divergence on John 1:21 in 90-note.tex L13, plus four non-blocking advisories."
+}
