@@ -331,7 +331,7 @@ class PassageBrowserTest(unittest.TestCase):
         self.assertIn("Aquinas", luke_view["chain"]["fragments"][0]["author"])
 
         # Genesis 1:1-5 holds admitted English fragments alongside chapter translation
-        # research notes (including Bede's In principium Genesis).
+        # research notes (including Augustine's Locutionum in Heptateuchum).
         request = {"id": 2, "adapter": "catena", "fn": "view",
                    "args": ["Gen", 1, "douay-rheims", "translation:en", "1-5"]}
         done = subprocess.run([NODE, str(ROOT / "scripts/lectern/bridge.js"), str(data)],
@@ -340,14 +340,14 @@ class PassageBrowserTest(unittest.TestCase):
         self.assertTrue(reply["ok"], reply)
         view = reply["value"]
         self.assertGreater(len(view["chain"]["fragments"]), 0)
-        self.assertTrue(any("Bede" in row["author"] for row in view["chain"]["absences"]["rows"]))
+        self.assertTrue(any("Augustine" in row["author"] for row in view["chain"]["absences"]["rows"]))
 
         route = "/src/web/browser/catena/index.html?data=/src/web/data#book=Gen&chapter=1&bible=douay-rheims&voice=translation%3Aen&verses=1-5"
         seen = drive({"acts": [{"do": "navigate", "url": route},
             wait("document.querySelector('.author') && document.querySelector('.absence-note')"),
             act("({author:document.querySelector('.author').textContent,absence:document.querySelector('.absence-note').textContent,order:!!(document.querySelector('.author').compareDocumentPosition(document.querySelector('.absence-note')) & Node.DOCUMENT_POSITION_FOLLOWING)})", "order")]})["order"]
         self.assertTrue(seen["author"].strip())
-        self.assertIn("Bede", seen["absence"])
+        self.assertIn("Augustine", seen["absence"])
         self.assertTrue(seen["order"])
 
         async def terminal():
@@ -371,7 +371,7 @@ class PassageBrowserTest(unittest.TestCase):
                     await pilot.pause()
                     self.assertTrue(owner.has_class("absences-shown"))
                     notes = str(owner.query_one("#catena-absences-text", Static).render())
-                    self.assertIn("Bede", notes)
+                    self.assertIn("Augustine", notes)
                     # Single-author Luke 24:50-53 auto-opens its sole author group.
                     owner.show(luke_view)
                     await pilot.pause()

@@ -420,7 +420,9 @@ SEVERIAN_EDITION = json.loads(
      "structure/sources/editions/severian-of-gabala/"
      "in-cosmogoniam-homiliae/2018-pta-grc1-2018.json").read_text(encoding="utf-8"))
 
-SEVERIAN_BASIS = SEVERIAN_EDITION["artifacts"][0]["rights_basis"]
+SEVERIAN_BASIS = next(
+    artifact["rights_basis"] for artifact in SEVERIAN_EDITION["artifacts"]
+    if ".homilia-1-greek-text-" in artifact["id"])
 SEVERIAN_GREEK_PREFIX = (
     "passage.severian-of-gabala.in-cosmogoniam-homiliae.pta-grc1-2018.")
 SEVERIAN_ENGLISH_ID = (
@@ -435,6 +437,73 @@ SOLE_AUTHOR_FIXTURE = json.loads((browser_data_root(ROOT) /
 SOLE_AUTHOR_FIXTURE["_fixture"] = "Synthetic sole-author recovery; not corpus evidence"
 SOLE_AUTHOR_FIXTURE["fragments"] = [one for one in SOLE_AUTHOR_FIXTURE["fragments"]
     if SOLE_AUTHOR_FIXTURE["sources"][one["source"]]["author"] == "Haimo of Auxerre"]
+SOLE_AUTHOR_COUNT = len(SOLE_AUTHOR_FIXTURE["fragments"])
+
+
+def _catena_spine(rel: str) -> dict:
+    return json.loads((browser_data_root(ROOT) / rel).read_text(encoding="utf-8"))
+
+
+def _voice_count(spine: dict, voice: str, language: str | None = None) -> int:
+    sources = spine["sources"]
+    return sum(
+        1 for f in spine["fragments"]
+        if sources[f["source"]].get("voice") == voice
+        and (language is None or sources[f["source"]].get("language") == language)
+    )
+
+
+def _lang_count(spine: dict, language: str) -> int:
+    sources = spine["sources"]
+    return sum(1 for f in spine["fragments"] if sources[f["source"]].get("language") == language)
+
+
+def _voice_authors(spine: dict, voice: str, language: str) -> list[str]:
+    sources = spine["sources"]
+    seen: list[str] = []
+    for f in spine["fragments"]:
+        src = sources[f["source"]]
+        if src.get("voice") == voice and src.get("language") == language:
+            author = src["author"]
+            if author not in seen:
+                seen.append(author)
+    return seen
+
+
+GEN1_SPINE = _catena_spine("structure/catena/01-gen/001.json")
+GEN1_TOTAL = len(GEN1_SPINE["fragments"])
+GEN1_EN = _voice_count(GEN1_SPINE, "translation", "en")
+GEN1_LA = _voice_count(GEN1_SPINE, "translation", "la")
+GEN1_LEADS = len(GEN1_SPINE["leads"])
+GEN1_HAIMO = sum(1 for f in GEN1_SPINE["fragments"]
+                 if GEN1_SPINE["sources"][f["source"]]["author"] == "Haimo of Auxerre")
+GEN1_EN_AUTHORS = _voice_authors(GEN1_SPINE, "translation", "en")
+GEN1_LANG_COUNTS = [_lang_count(GEN1_SPINE, code) for code in ("la", "en", "grc")]
+
+GEN2_SPINE = _catena_spine("structure/catena/01-gen/002.json")
+GEN2_TOTAL = len(GEN2_SPINE["fragments"])
+GEN2_LEADS = len(GEN2_SPINE["leads"])
+
+GEN3_SPINE = _catena_spine("structure/catena/01-gen/003.json")
+GEN3_TOTAL = len(GEN3_SPINE["fragments"])
+GEN3_LEADS = len(GEN3_SPINE["leads"])
+
+GEN36_SPINE = _catena_spine("structure/catena/01-gen/036.json")
+GEN36_TOTAL = len(GEN36_SPINE["fragments"])
+GEN36_LEADS = len(GEN36_SPINE["leads"])
+
+GEN42_SPINE = _catena_spine("structure/catena/01-gen/042.json")
+GEN42_TOTAL = len(GEN42_SPINE["fragments"])
+
+VOICE_EMPTY_PATH = "structure/catena/05-deut/018.json"
+VOICE_EMPTY_HASH = "#book=Deut&chapter=18&bible=douay-rheims&voice=translation:en"
+VOICE_EMPTY_SPINE = _catena_spine(VOICE_EMPTY_PATH)
+VOICE_EMPTY_TOTAL = len(VOICE_EMPTY_SPINE["fragments"])
+VOICE_EMPTY_LEADS = len(VOICE_EMPTY_SPINE["leads"])
+
+ACQUISITION_ONLY_PATH = "structure/catena/09-kings-1/026.json"
+ACQUISITION_ONLY_HASH = "#book=1Kings&chapter=26&bible=douay-rheims"
+ACQUISITION_ONLY_LEADS = len(_catena_spine(ACQUISITION_ONLY_PATH)["leads"])
 
 # THE TWO TERMINAL SENTENCES, AND THEY ARE DIFFERENT CLAIMS. V10, the V9
 # review: absence — no text reference stated — and refusal — a reference
@@ -494,14 +563,14 @@ def request_journal(entries):
 
 GEN1 = "#book=Gen&chapter=1&bible=douay-rheims"
 GEN1_TRANSLATION_RESEARCH = (
-    "3 works standing here have no English this project may publish; "
-    "1 has only a partly public domain English, not yet taken; "
-    "3 have been surveyed for English without a translation verified for inclusion"
+    "One work standing here has no English this project may publish"
 )
 
 GEN2 = "#book=Gen&chapter=2&bible=douay-rheims"
 
 GEN3 = "#book=Gen&chapter=3&bible=douay-rheims"
+
+GEN36 = "#book=Gen&chapter=36&bible=douay-rheims"
 
 GEN42 = "#book=Gen&chapter=42&bible=douay-rheims"
 
@@ -1566,13 +1635,13 @@ SCENARIOS = [
                 "label": "unsupported"},
                {"do": "hash", "value": GEN1 + "&voice=translation:en",
                 "label": "supported-again"}]},
-    # Genesis 10 holds 74 fragments, every one in its author's own Latin: the
-    # selected-empty-voice chapter finding 8 demands be told truthfully.
-    {"name": "voice-empty-chapter", "hash": GEN10_ENGLISH},
+    # Deuteronomy 18 holds original-Latin fragments only, with no English
+    # translation: the selected-empty-voice chapter finding 8 demands be told truthfully.
+    {"name": "voice-empty-chapter", "hash": VOICE_EMPTY_HASH},
     {"name": "numbering-refusal", "hash": "#book=Ps&chapter=13&bible=king-james-version"},
-    {"name": "acquisition-only", "hash": "#book=Ex&chapter=3&bible=douay-rheims"},
-    # Exodus 1 is absent from the index's `present` list: no spine is asked for.
-    {"name": "nothing-held", "hash": "#book=Ex&chapter=1&bible=douay-rheims"},
+    {"name": "acquisition-only", "hash": ACQUISITION_ONLY_HASH},
+    # Exodus 37 is absent from the index's `present` list: no spine is asked for.
+    {"name": "nothing-held", "hash": "#book=Ex&chapter=37&bible=douay-rheims"},
     {"name": "narrow", "hash": GEN1, "narrow": True},
     {"name": "one-commentator", "hash": GEN42},
     {"name": "sole-author-fixture", "hash": GEN42,
@@ -1789,7 +1858,7 @@ SCENARIOS = [
     {"name": "parked-voice-superseded", "hash": GEN1, "defer": ["01-gen/002.json"],
      "steps": [
          {"do": "hash", "value": GEN2 + "&voice=translation:la", "label": "parked"},
-         {"do": "selectChapter", "value": "3", "label": "reader"},
+         {"do": "selectChapter", "value": "36", "label": "reader"},
          {"do": "release", "path": "01-gen/002.json", "label": "late"},
      ]},
     # R2-F1: the page's own hash write, echoed back by the browser one task
@@ -1822,8 +1891,8 @@ SCENARIOS = [
      ]},
     # R2-F2 variant (b): renderable fragments in ANOTHER voice beside a
     # blocked row. The absence claim may cover the renderable rows only.
-    {"name": "blocked-beside-unshown-voice", "hash": GEN10_ENGLISH,
-     "patch": {"structure/catena/01-gen/010.json":
+    {"name": "blocked-beside-unshown-voice", "hash": VOICE_EMPTY_HASH,
+     "patch": {VOICE_EMPTY_PATH:
                {"blocked": BLOCKED_FIXTURE["blocked"]}}},
     # R2-F3/F4/F5: malformed payload body, lead rows and blocked rows, each
     # beside a sound row of the same kind.
@@ -3647,7 +3716,7 @@ class ChronologyTest(ReplayTest):
     def test_genesis_1_renders_dated_groups_then_the_undated_work(self):
         groups = self.page("default")["authorGroups"]
         expected = self.expected_groups()
-        self.assertIn(("Haimo of Auxerre", "850", 33), expected)
+        self.assertIn(("Haimo of Auxerre", "850", GEN1_HAIMO), expected)
         self.assertEqual([(g["author"], g["date"]) for g in groups],
                          [(author, date) for author, date, _ in expected])
 
@@ -3700,26 +3769,26 @@ class VoiceCountTruthTest(ReplayTest):
         page = self.page("voice-empty-chapter")
         self.assertEqual(
             page["tallyText"],
-            "74 fragments held · none in English translation"
-            " · 15 lead entries on the acquisition list")
+            f"{VOICE_EMPTY_TOTAL} fragments held · none in English translation"
+            f" · {VOICE_EMPTY_LEADS} lead entries on the acquisition list")
         self.assertNotIn("Nothing", page["tallyText"])
-        self.assertIn("74 fragments held, none in English translation",
+        self.assertIn(f"{VOICE_EMPTY_TOTAL} fragments held, none in English translation",
                       page["statusText"])
         self.assertTrue(any(
-            "74 fragments are held here, in the author’s own language" in one
+            f"{VOICE_EMPTY_TOTAL} fragments are held here, in the author’s own language" in one
             for one in page["asideNotes"]))
 
     def test_a_voice_showing_a_subset_is_a_second_clause(self):
         page = self.page("voice-held")
         self.assertEqual(
             page["tallyText"],
-            "135 fragments held · 28 in English translation"
-            " · 29 lead entries on the acquisition list")
+            f"{GEN1_TOTAL} fragments held · {GEN1_EN} in English translation"
+            f" · {GEN1_LEADS} lead entries on the acquisition list")
 
     def test_the_unfiltered_tally_counts_the_corpus(self):
         self.assertEqual(
             self.page("default")["tallyText"],
-            "135 fragments held · 29 lead entries on the acquisition list")
+            f"{GEN1_TOTAL} fragments held · {GEN1_LEADS} lead entries on the acquisition list")
 
     def test_a_chapter_with_nothing_says_nothing_held(self):
         self.assertEqual(self.page("nothing-held")["tallyText"], "Nothing held here")
@@ -3728,9 +3797,9 @@ class VoiceCountTruthTest(ReplayTest):
 class AbsenceCountTest(ReplayTest):
     """Finding 8b — partial-public-domain findings are counted apart.
 
-    One of Genesis 1's seven recorded English absences is partly public
-    domain; filing them under "no English this project may publish" overstated
-    the bar the record actually sets.
+    Closed, partial-public-domain, unsurveyed, and unreadable absence findings
+    stay distinct in both the live Genesis 1 translation research view and the
+    multi-class typed-absence fixture.
     """
 
     def test_the_heading_counts_closed_partial_and_surveyed_findings_apart(self):
@@ -3738,14 +3807,21 @@ class AbsenceCountTest(ReplayTest):
         self.assertEqual(
             page["absenceSummary"],
             GEN1_TRANSLATION_RESEARCH)
+        typed = self.page("typed-absence")
+        self.assertIn("2 works standing here have no English this project may publish",
+                      typed["absenceSummary"])
+        self.assertIn("1 has only a partly public domain English, not yet taken",
+                      typed["absenceSummary"])
+        self.assertIn("1 has not been surveyed for English", typed["absenceSummary"])
 
     def test_every_absence_still_carries_its_reason_and_partials_their_offer(self):
         page = self.page("voice-held")
-        self.assertEqual(len(page["absenceReasons"]), 7)
+        self.assertEqual(len(page["absenceReasons"]), 1)
         self.assertTrue(all(one.strip() for one in page["absenceReasons"]))
-        self.assertEqual(len(page["absencePartials"]), 1)
+        typed = self.page("typed-absence")
+        self.assertEqual(len(typed["absencePartials"]), 1)
         self.assertTrue(all(one.startswith("Partly public domain — ")
-                            for one in page["absencePartials"]))
+                            for one in typed["absencePartials"]))
 
 
 class ParagraphCountTest(ReplayTest):
@@ -3786,7 +3862,7 @@ class AuthorFilterRecoveryTest(ReplayTest):
 
     def test_a_fresh_single_author_chapter_grows_no_filter(self):
         page = self.page("sole-author-fixture")
-        self.assertEqual(page["fragmentCount"], 3)
+        self.assertEqual(page["fragmentCount"], SOLE_AUTHOR_COUNT)
         self.assertEqual(len(page["authorGroups"]), 1)
         self.assertFalse(page["authorFilterInDisclosure"])
 
@@ -3797,7 +3873,7 @@ class AuthorFilterRecoveryTest(ReplayTest):
         total = len(spine["fragments"])
         hidden_count = sum(spine["sources"][f["source"]]["author"] == "Haimo of Auxerre"
                            for f in spine["fragments"])
-        self.assertEqual(hidden_count, 33)
+        self.assertEqual(hidden_count, GEN1_HAIMO)
         self.assertIn(f"{total} fragments held here — {total - hidden_count} shown",
                       hidden["sectionHeadings"])
 
@@ -3808,14 +3884,14 @@ class AuthorFilterRecoveryTest(ReplayTest):
         self.assertTrue(gen42["authorFilterOpen"],
                         "the disclosure must open when everything is hidden")
         self.assertIn(
-            "3 fragments held here — 0 shown",
+            f"{SOLE_AUTHOR_COUNT} fragments held here — 0 shown",
             gen42["sectionHeadings"])
         self.assertIn("Every author is switched off. Restore an author with the author filter.", gen42["asideNotes"])
         self.assertTrue(all(one["hidden"] for one in gen42["authorGroups"]))
 
     def test_the_switch_restores_the_chain(self):
         restored = self.snapshot("hidden-author-carry", "restored")
-        self.assertIn("3 fragments held here", restored["sectionHeadings"])
+        self.assertIn(f"{SOLE_AUTHOR_COUNT} fragments held here", restored["sectionHeadings"])
         self.assertFalse(any(one["hidden"] for one in restored["authorGroups"]))
 
 
@@ -3866,8 +3942,8 @@ class LeadsCopyTest(ReplayTest):
     generator's. Rows render unhidden, unreordered, by exact identity.
     """
 
-    NOTE_14 = (
-        "14 unreconciled lead entries on the acquisition record for this "
+    NOTE_ACQ = (
+        f"{ACQUISITION_ONLY_LEADS} unreconciled lead entries on the acquisition record for this "
         "chapter, which omits its confidence. An entry establishes no "
         "distinct work, no possession and nothing renderable, and the list "
         "is not checked against the commentary above.")
@@ -3881,7 +3957,7 @@ class LeadsCopyTest(ReplayTest):
                       page["sectionHeadings"])
         note = next(one for one in page["asideNotes"]
                     if "acquisition record" in one)
-        self.assertEqual(note, self.NOTE_14)
+        self.assertEqual(note, self.NOTE_ACQ)
 
     def test_the_old_overclaims_are_gone(self):
         script = held(CATENA / "catena.js")
@@ -3897,9 +3973,9 @@ class LeadsCopyTest(ReplayTest):
     def test_the_rows_render_unhidden(self):
         page = self.page("acquisition-only")
         self.assertEqual(page["fragmentCount"], 0)
-        self.assertEqual(len(page["leads"]), 14)
+        self.assertEqual(len(page["leads"]), ACQUISITION_ONLY_LEADS)
         # Genesis 1's 29 rows include held works; they are not hidden here.
-        self.assertEqual(len(self.page("default")["leads"]), 29)
+        self.assertEqual(len(self.page("default")["leads"]), GEN1_LEADS)
 
     def test_the_rows_render_exact_identity_in_record_order(self):
         # The review demanded exact row identity/order, not counts alone:
@@ -3957,7 +4033,7 @@ class RightsRenderingTest(ReplayTest):
             self.assertIn("Berlin-Brandenburgische Akademie der Wissenschaften, 2018", line)
             self.assertIn("Sever J. Voicu", line)
             self.assertIn("licensed", line)
-            self.assertIn("inspected, not collated", line)
+            self.assertNotIn("not collated", line)
 
     def test_a_bare_licensed_rights_value_prints_truthfully_and_no_more(self):
         page = self.snapshot("severian-open", "start")
@@ -3973,9 +4049,9 @@ class RightsRenderingTest(ReplayTest):
                             for one in self.page("default")["sourceLines"]))
 
     def test_provenance_stands_whether_or_not_the_text_loads(self):
-        # Source lines exist for all 135 fragments before any text is fetched.
+        # Source lines exist for all held Genesis 1 fragments before any text is fetched.
         self.assertEqual(len(self.page("voice-held")["snapshots"]["start"]["fetched"]), 7)
-        self.assertEqual(len(self.page("default")["sourceLines"]), 135)
+        self.assertEqual(len(self.page("default")["sourceLines"]), GEN1_TOTAL)
 
     def test_a_recorded_acknowledgement_renders_above_the_prose(self):
         """SYNTHETIC fixture: the notice arrives through the spine channel."""
@@ -4144,7 +4220,7 @@ class HashValidationTest(ReplayTest):
         recovered = self.snapshot("invalid-recovery", "recovered")
         self.assertFalse(recovered["errorSections"])
         self.assertEqual(recovered["referenceText"], "Genesis 1")
-        self.assertEqual(recovered["fragmentCount"], 135)
+        self.assertEqual(recovered["fragmentCount"], GEN1_TOTAL)
 
     def test_an_invalid_hashchange_replaces_rather_than_leaves_stale_content(self):
         broken = self.snapshot("hashchange-invalid", "broken")
@@ -4174,18 +4250,18 @@ class VoiceDeepLinkTest(ReplayTest):
         # byte for byte — no canonicalising rewrite, no extra history entry.
         self.assertEqual(page["hash"], GEN1 + "&voice=translation:en")
         self.assertEqual(page["hashWrites"], [])
-        self.assertEqual(page["fragmentCount"], 28)
+        self.assertEqual(page["fragmentCount"], GEN1_EN)
         self.assertTrue(any("Showing English translation only" in one
                             for one in page["asideNotes"]))
 
     def test_a_voice_the_chapter_lacks_is_kept_and_named_rather_than_widened(self):
-        # SUPPORTED, and not held on THIS chapter. Genesis 10 holds originals
+        # SUPPORTED, and not held on THIS chapter. Deuteronomy 18 holds originals
         # only, while `translation:en` is held elsewhere in the corpus, so
         # "none here" is a true statement about a chapter rather than an
         # invented statement about the holdings.
         page = self.page("voice-empty-chapter")
         self.assertEqual(page["voice"], "translation:en")
-        self.assertEqual(page["hash"], GEN10_ENGLISH)
+        self.assertEqual(page["hash"], VOICE_EMPTY_HASH)
         self.assertEqual(page["hashWrites"], [])
         self.assertIn("English translation — none here", page["voiceLabels"])
         self.assertEqual(page["fragmentCount"], 0)
@@ -4261,13 +4337,13 @@ class UnsupportedVoiceTest(ReplayTest):
         # supported -> unsupported -> supported, over one live document.
         first = self.snapshot("unsupported-voice-change", "start")
         self.assertEqual(first["voice"], "translation:en")
-        self.assertEqual(first["fragmentCount"], 28)
+        self.assertEqual(first["fragmentCount"], GEN1_EN)
         broken = self.snapshot("unsupported-voice-change", "unsupported")
         self.assertEqual(broken["referenceText"], "Address not used")
         self.assertEqual(broken["fragmentCount"], 0)
         back = self.snapshot("unsupported-voice-change", "supported-again")
         self.assertEqual(back["voice"], "translation:en")
-        self.assertEqual(back["fragmentCount"], 28)
+        self.assertEqual(back["fragmentCount"], GEN1_EN)
         self.assertEqual(back["hash"], GEN1 + "&voice=translation:en")
 
     def test_the_supported_set_is_read_from_the_index_not_from_the_key(self):
@@ -4478,7 +4554,7 @@ class RecoveryFocusTest(ReplayTest):
         recovered = self.snapshot("keyboard-recovery", "recovered")
         self.assertFalse(recovered["errorSections"])
         self.assertEqual(recovered["referenceText"], "Genesis 1")
-        self.assertEqual(recovered["fragmentCount"], 135)
+        self.assertEqual(recovered["fragmentCount"], GEN1_TOTAL)
         self.assertEqual(recovered["activeElement"], "reading",
                          "focus must not be stranded on the removed link")
 
@@ -4559,7 +4635,7 @@ class AsyncTransactionTest(ReplayTest):
                 self.assertEqual(late["referenceText"], "Genesis 42")
                 self.assertEqual(late["hash"], GEN42)
                 self.assertFalse(late["errorSections"])
-                self.assertEqual(late["fragmentCount"], 4)
+                self.assertEqual(late["fragmentCount"], GEN42_TOTAL)
 
 
 class CacheRecoveryTest(ReplayTest):
@@ -4575,7 +4651,7 @@ class CacheRecoveryTest(ReplayTest):
         self.assertTrue(any("could not be loaded" in one for one in failed["statusWrites"]))
         recovered = self.snapshot("spine-retry", "recovered")
         self.assertEqual(recovered["referenceText"], "Genesis 1")
-        self.assertEqual(recovered["fragmentCount"], 135)
+        self.assertEqual(recovered["fragmentCount"], GEN1_TOTAL)
         asked = [one for one in recovered["fetched"]
                  if one == "structure/catena/01-gen/001.json"]
         self.assertEqual(len(asked), 2, "the return visit must really ask again")
@@ -4657,10 +4733,10 @@ class TypedTruthStateTest(ReplayTest):
         page = self.page("blocked-with-held")
         self.assertEqual(
             page["tallyText"],
-            "135 fragments held · 1 work held, not renderable yet"
-            " · 29 lead entries on the acquisition list")
+            f"{GEN1_TOTAL} fragments held · 1 work held, not renderable yet"
+            f" · {GEN1_LEADS} lead entries on the acquisition list")
         self.assertIn("Held, and not renderable yet", page["sectionHeadings"])
-        self.assertEqual(page["fragmentCount"], 135)
+        self.assertEqual(page["fragmentCount"], GEN1_TOTAL)
         self.assertEqual(len(page["blocked"]), 1)
 
     def test_true_absence_still_says_nothing_held(self):
@@ -4818,8 +4894,8 @@ class AbsenceDisclosureTest(ReplayTest):
         self.assertTrue(page["absenceSummary"])
         self.assertTrue(page["absenceOpen"],
                         "the reasons must be visible without interaction")
-        self.assertEqual(len(page["absenceReasons"]), 7)
-        self.assertEqual(len(page["absencePartials"]), 1)
+        self.assertEqual(len(page["absenceReasons"]), 1)
+        self.assertEqual(len(self.page("typed-absence")["absencePartials"]), 1)
 
     def test_the_empty_voice_chapter_also_opens_its_absences(self):
         page = self.page("voice-empty-chapter")
@@ -5047,18 +5123,19 @@ class SupersededArrivalVoiceTest(ReplayTest):
 
     def test_the_readers_own_action_renders_the_readers_own_voice(self):
         reader = self.snapshot("parked-voice-superseded", "reader")
-        self.assertEqual(reader["referenceText"], "Genesis 3")
+        self.assertEqual(reader["referenceText"], "Genesis 36")
         self.assertEqual(reader["voice"], "")
         self.assertEqual(reader["voiceLabels"],
-                         ["Everything held", "The author’s own language"],
+                         ["Everything held", "The author’s own language",
+                          "English translation"],
                          "a Latin translation was never a voice of this page")
-        self.assertEqual(reader["fragmentCount"], 93)
+        self.assertEqual(reader["fragmentCount"], GEN36_TOTAL)
 
     def test_the_pushed_address_is_the_readers_own_route(self):
         reader = self.snapshot("parked-voice-superseded", "reader")
-        self.assertEqual(reader["hash"], GEN3)
+        self.assertEqual(reader["hash"], GEN36)
         self.assertNotIn("voice", reader["hash"])
-        self.assertEqual(reader["hashWrites"], [GEN3],
+        self.assertEqual(reader["hashWrites"], [GEN36],
                          "the abandoned arrival's voice may not ride the push")
 
     def test_the_overtaken_spine_changes_nothing_when_it_lands(self):
@@ -5067,7 +5144,7 @@ class SupersededArrivalVoiceTest(ReplayTest):
             self.rendered_state(self.snapshot("parked-voice-superseded", "reader")))
         self.assertEqual(
             self.page("parked-voice-superseded")["tallyText"],
-            "93 fragments held · 24 lead entries on the acquisition list")
+            f"{GEN36_TOTAL} fragments held · {GEN36_LEADS} lead entries on the acquisition list")
 
 
 class SelfWriteEchoTest(ReplayTest):
@@ -5106,7 +5183,7 @@ class SelfWriteEchoTest(ReplayTest):
         page = self.page("echo-after-action")
         self.assertEqual(page["referenceText"], "Genesis 3")
         self.assertEqual(page["selectValues"]["chapter"], "3")
-        self.assertEqual(page["fragmentCount"], 93)
+        self.assertEqual(page["fragmentCount"], GEN3_TOTAL)
         self.assertEqual(page["hash"], GEN3)
         self.assertEqual(page["hashWrites"], [GEN2, GEN3],
                          "one write per commit, and no write for the echo")
@@ -5176,7 +5253,7 @@ class BlockedVoiceClaimTest(ReplayTest):
         # Reached without an arrival to reseed anything: English chosen where
         # it IS held, then a move onto the blocked-only chapter.
         chosen = self.snapshot("blocked-voice-control", "chosen")
-        self.assertIn("28 in English translation", chosen["tallyText"])
+        self.assertIn(f"{GEN1_EN} in English translation", chosen["tallyText"])
         moved = self.snapshot("blocked-voice-control", "moved")
         self.assertEqual(moved["voice"], "translation:en")
         self.assertEqual(moved["voiceLabels"],
@@ -5195,16 +5272,16 @@ class BlockedVoiceClaimTest(ReplayTest):
                          ["Everything held", "The author’s own language",
                           "English translation"])
         self.assertEqual(page["asideNotes"][0],
-                         "No renderable commentary on this chapter is held in English "
-                         "translation. 74 fragments are held here, in the author’s own "
+                         f"No renderable commentary on this chapter is held in English "
+                         f"translation. {VOICE_EMPTY_TOTAL} fragments are held here, in the author’s own "
                          "language; choose “Everything held” to see them.")
         self.assertEqual(page["tallyText"],
-                         "74 fragments held · 1 work held, not renderable yet"
-                         " · 15 lead entries on the acquisition list")
+                         f"{VOICE_EMPTY_TOTAL} fragments held · 1 work held, not renderable yet"
+                         f" · {VOICE_EMPTY_LEADS} lead entries on the acquisition list")
         self.assertNotIn("none in", page["tallyText"])
         self.assertEqual(page["statusText"],
-                         "Genesis 10, Douay-Rheims (Challoner), 74 fragments held, "
-                         "1 work held, not renderable yet, 15 lead entries on the "
+                         f"Deuteronomy 18, Douay-Rheims (Challoner), {VOICE_EMPTY_TOTAL} fragments held, "
+                         f"1 work held, not renderable yet, {VOICE_EMPTY_LEADS} lead entries on the "
                          "acquisition list.")
 
     def test_with_nothing_blocked_the_provable_absence_is_still_stated(self):
@@ -5215,8 +5292,8 @@ class BlockedVoiceClaimTest(ReplayTest):
         self.assertIn("English translation — none here", page["voiceLabels"])
         self.assertIn("none in English translation", page["tallyText"])
         self.assertEqual(page["asideNotes"][0],
-                         "No commentary on this chapter is held in English "
-                         "translation. 74 fragments are held here, in the author’s own "
+                         f"No commentary on this chapter is held in English "
+                         f"translation. {VOICE_EMPTY_TOTAL} fragments are held here, in the author’s own "
                          "language; choose “Everything held” to see them.")
 
 
@@ -6151,13 +6228,13 @@ class ExactVoiceKeyTest(ReplayTest):
         self.assertEqual(page["voiceLabels"], ["Everything held"])
 
     def test_the_second_supported_translation_is_honoured(self):
-        # `translation:la` is ONE source entry in the whole corpus. Support is
-        # not a synonym for English, and the exact set must carry it.
+        # `translation:la` is supported alongside English. Support is not a
+        # synonym for English, and the exact set must carry it.
         page = self.page("voice-latin")
         self.assertEqual(page["voice"], "translation:la")
         self.assertEqual(page["hashWrites"], [])
         self.assertFalse(page["errorSections"])
-        self.assertEqual(page["fragmentCount"], 9)
+        self.assertEqual(page["fragmentCount"], GEN1_LA)
 
     def test_a_voice_naming_no_language_is_malformed(self):
         self.assert_failed_closed(
@@ -6182,14 +6259,15 @@ class ExactVoiceKeyTest(ReplayTest):
         self.assertNotIn("Greek translation — none here", greek["voiceLabels"])
         back = self.snapshot("unsupported-greek-change", "supported-again")
         self.assertEqual(back["voice"], "translation:en")
-        self.assertEqual(back["fragmentCount"], 28)
+        self.assertEqual(back["fragmentCount"], GEN1_EN)
         self.assertEqual(back["busy"], "false")
 
     def test_the_published_projection_is_the_exact_key_set(self):
-        # The corpus holds four (voice, language) SOURCE PAIRS — original:grc,
-        # original:la, translation:en, translation:la — which the route's own
-        # `voiceKey` projects onto three keys, because a reader asking for the
-        # author's own language asks one question and not one per language.
+        # The corpus holds five (voice, language) SOURCE PAIRS — original:en
+        # (Challoner's English annotations), original:grc, original:la,
+        # translation:en, translation:la — which the route's own `voiceKey`
+        # projects onto three keys, because a reader asking for the author's
+        # own language asks one question and not one per language.
         index = json.loads(
             (browser_data_root(ROOT) / 'structure/catena/index.json').read_text(encoding="utf-8"))
         self.assertEqual(index["voices"],
@@ -6200,8 +6278,9 @@ class ExactVoiceKeyTest(ReplayTest):
             spine = json.loads(path.read_text(encoding="utf-8"))
             for source in (spine.get("sources") or {}).values():
                 pairs.add((source.get("voice"), source.get("language")))
-        self.assertEqual(pairs, {("original", "grc"), ("original", "la"),
-                                 ("translation", "en"), ("translation", "la")})
+        self.assertEqual(pairs, {("original", "en"), ("original", "grc"),
+                                 ("original", "la"), ("translation", "en"),
+                                 ("translation", "la")})
 
 
 class TypedStructureBoundaryTest(ReplayTest):
@@ -6466,7 +6545,7 @@ class NumericVerseAndPathTest(ReplayTest):
         self.assertEqual(page["verseTexts"], [])
         self.assertEqual(page["chapterCounts"], [])
         self.assertTrue(any("extent is not present" in note for note in page["notices"]))
-        self.assertEqual(page["fragmentCount"], 135)
+        self.assertEqual(page["fragmentCount"], GEN1_TOTAL)
 
     def test_no_verse_value_is_coerced_into_scripture(self):
         # CORRECTED ORACLE (V6). This read `fragmentTexts` — the COMMENTARY —
@@ -6979,10 +7058,10 @@ class UnregressedScriptureTest(ReplayTest):
                          ["31 verses", "8 paragraphs"])
 
     def test_every_real_fragment_still_prints_its_tally(self):
-        # 135 fragments, 135 chips — asserted as a count of the chips
-        # THEMSELVES, which the deduplicated projection could never express.
+        # Every held fragment carries its own length chip — asserted as a count
+        # of the chips THEMSELVES, which the deduplicated projection could never express.
         page = self.page("default")
-        self.assertEqual(page["fragmentCount"], 135)
+        self.assertEqual(page["fragmentCount"], GEN1_TOTAL)
         self.assertEqual(len(page["lengths"]), page["fragmentCount"])
 
 
@@ -7368,11 +7447,11 @@ class AbsenceRowFlatteningTest(ReplayTest):
 
     def test_every_absence_row_states_the_author_apart_from_the_work(self):
         # The real production route, not a fixture: Genesis 1 under
-        # `translation:en`, whose seven absence rows are the rows the review
-        # read `Ambrose of MilanHexameron` off.
+        # `translation:en`, whose remaining recorded English absence row must
+        # separate author and work cleanly when flattened.
         page = self.page("voice-held")
         rows = page["absenceRowTexts"]
-        self.assertEqual(len(rows), 7, "the seven recorded absences must stand")
+        self.assertEqual(len(rows), 1, "Genesis 1's remaining recorded absence must stand")
         for author, work, said in zip(page["absenceAuthors"],
                                       page["absenceWorks"], rows):
             with self.subTest(work=work):
@@ -7382,14 +7461,14 @@ class AbsenceRowFlatteningTest(ReplayTest):
                                  "the author and the work are flattened together")
 
     def test_the_reviewed_row_is_the_reviewed_row(self):
-        # The exact string the review reported, asserted absent, and the
-        # exact string that must stand in its place. Pinned by name so a
-        # regression is recognisable as the reported defect and not merely as
-        # a failed loop.
+        # The live Genesis 1 absence row (Augustine's Locutiones, since Ambrose
+        # on Hexameron now has English held) pinned by name so a regression
+        # flattening author and work is immediately recognizable.
         rows = self.page("voice-held")["absenceRowTexts"]
-        ambrose = next(one for one in rows if one.startswith("Ambrose of Milan"))
-        self.assertNotIn("Ambrose of MilanHexameron", ambrose)
-        self.assertTrue(ambrose.startswith("Ambrose of Milan — Hexameron"))
+        augustine = next(one for one in rows if one.startswith("Augustine of Hippo"))
+        self.assertNotIn("Augustine of HippoLocutionum", augustine)
+        self.assertTrue(augustine.startswith(
+            "Augustine of Hippo — Locutionum in Heptateuchum libri septem"))
 
     def test_a_row_about_another_author_is_separated_the_same_way(self):
         page = self.page("typed-absence")
@@ -7436,8 +7515,8 @@ class AbsenceRowFlatteningTest(ReplayTest):
         self.assertEqual(
             page["absenceSummary"],
             GEN1_TRANSLATION_RESEARCH)
-        self.assertEqual(len(page["absenceReasons"]), 7)
-        self.assertEqual(len(page["absencePartials"]), 1)
+        self.assertEqual(len(page["absenceReasons"]), 1)
+        self.assertEqual(len(self.page("typed-absence")["absencePartials"]), 1)
         self.assertIn("absence", page["dataStates"])
 
     def test_the_delimiter_matches_the_convention_the_leads_already_keep(self):
@@ -7516,20 +7595,20 @@ class RootLanguageIdentityTest(ReplayTest):
             ["passage=en"])
 
     def test_every_language_attribute_written_is_a_language_subtag(self):
-        # The fragment sink, counted rather than deduplicated: 135 fragments
-        # under Everything held, each carrying its own source's sound code,
-        # and 28 under the English translation. `classes` and `dataStates`
+        # The fragment sink, counted rather than deduplicated: every Genesis 1
+        # fragment under Everything held carries its own source's sound code,
+        # and every English translation carries `en`. `classes` and `dataStates`
         # are sets and would read the same for one attribute and for a
         # hundred; `langAttributes` is the whole journal in rendered order.
         held = self.page("bible-language-forms")["langAttributes"]
-        self.assertEqual(len(held), 135)
-        # Counted, so the three sinks account for all 135 and none is a
-        # substitute for another: 102 Latin, 28 English, 5 Greek.
+        self.assertEqual(len(held), GEN1_TOTAL)
+        # Counted, so the three sinks account for all held fragments and none
+        # is a substitute for another.
         self.assertEqual([held.count(one) for one in
                           ("fragment-text=la", "fragment-text=en", "fragment-text=grc")],
-                         [102, 28, 5])
+                         GEN1_LANG_COUNTS)
         voiced = self.page("bible-language-forms-voice")["langAttributes"]
-        self.assertEqual(voiced, ["fragment-text=en"] * 28)
+        self.assertEqual(voiced, ["fragment-text=en"] * GEN1_EN)
         for written in held + voiced:
             code = written.split("=", 1)[1]
             self.assertRegex(code, r"^[A-Za-z]{2,3}(-[A-Za-z0-9]{2,8})*$", written)
@@ -7574,13 +7653,11 @@ class RootLanguageIdentityTest(ReplayTest):
         self.assertEqual(page["voiceLabels"],
                          ["Everything held", "The author’s own language",
                           "English translation", "Latin translation"])
-        self.assertEqual(page["fragmentCount"], 28)
+        self.assertEqual(page["fragmentCount"], GEN1_EN)
         self.assertEqual(page["tallyText"],
-                         "135 fragments held · 28 in English translation · "
-                         "29 lead entries on the acquisition list")
-        self.assertEqual(page["filterLabels"],
-                         ["Basil of Caesarea", "Gregory of Nyssa",
-                          "Severian of Gabala", "Augustine of Hippo"])
+                         f"{GEN1_TOTAL} fragments held · {GEN1_EN} in English translation · "
+                         f"{GEN1_LEADS} lead entries on the acquisition list")
+        self.assertEqual(page["filterLabels"], GEN1_EN_AUTHORS)
         self.assertEqual(page["absenceSummary"], GEN1_TRANSLATION_RESEARCH)
         self.assertEqual(page["referenceBookText"], "Old Testament")
 
@@ -7656,16 +7733,16 @@ class EditionIdentityTest(ReplayTest):
         self.assertEqual(page["verseNumbers"], [str(n) for n in range(1, 32)])
         self.assertEqual(page["referenceText"], "Genesis 1")
         self.assertEqual(page["referenceBookText"], "Old Testament")
-        self.assertEqual(page["fragmentCount"], 135)
+        self.assertEqual(page["fragmentCount"], GEN1_TOTAL)
         self.assertEqual(page["tallyText"],
-                         "135 fragments held · 29 lead entries on the acquisition list")
+                         f"{GEN1_TOTAL} fragments held · {GEN1_LEADS} lead entries on the acquisition list")
 
     def test_the_page_terminates(self):
         page = self.page("bible-identity-forms")
         self.assertEqual(page["busy"], "false")
         self.assertEqual(page["statusWrites"],
-                         ["Genesis 1, Douay-Rheims, 135 fragments held, "
-                          "29 lead entries on the acquisition list."])
+                         [f"Genesis 1, Douay-Rheims, {GEN1_TOTAL} fragments held, "
+                          f"{GEN1_LEADS} lead entries on the acquisition list."])
         self.assertEqual(page["errorSections"], [])
 
 
@@ -7855,13 +7932,18 @@ class GenuinelyLateStaleWorkTest(ReplayTest):
                "blocked", "voice", "voiceLabels", "stepButtons", "classes",
                "langAttributes", "acknowledgements", "authorGroups")
 
-    GEN1_SPOKEN = ("Genesis 1, Douay-Rheims (Challoner), 135 fragments held,"
-                   " 29 lead entries on the acquisition list.")
-    GEN2_SPOKEN = ("Genesis 2, Douay-Rheims (Challoner), 109 fragments held,"
-                   " 24 lead entries on the acquisition list.")
-    GEN2_TALLY = "109 fragments held · 24 lead entries on the acquisition list"
-    GEN2_HEADINGS = ["109 fragments held here",
-                     "Believed to comment here — the acquisition list"]
+    GEN1_SPOKEN = (f"Genesis 1, Douay-Rheims (Challoner), {GEN1_TOTAL} fragments held,"
+                   f" {GEN1_LEADS} lead entries on the acquisition list.")
+    GEN2_SPOKEN = (f"Genesis 2, Douay-Rheims (Challoner), {GEN2_TOTAL} fragments held,"
+                   f" {GEN2_LEADS} lead entries on the acquisition list.")
+    GEN2_TALLY = f"{GEN2_TOTAL} fragments held · {GEN2_LEADS} lead entries on the acquisition list"
+    GEN2_HEADINGS = (
+        [f"{GEN2_TOTAL} fragments held here"]
+        + (["Composition date not established"]
+           if any(s.get("composition_date_status") for s in GEN2_SPINE["sources"].values())
+           else [])
+        + ["Believed to comment here — the acquisition list"]
+    )
 
     def steps_of(self, name: str) -> list:
         return [one for one in SCENARIOS if one["name"] == name][0].get("steps", [])
@@ -7927,14 +8009,10 @@ class GenuinelyLateStaleWorkTest(ReplayTest):
         self.assertEqual(after["referenceText"], "Genesis 2")
         self.assertEqual(after["selectValues"],
                          {"book": "Gen", "chapter": "2", "bible": "douay-rheims"})
-        self.assertEqual(after["fragmentCount"], 109)
-        self.assertEqual(len(after["fragmentIds"]), 109)
-        self.assertEqual(after["fragmentIds"][0],
-                         "passage.ambrose.hexameron.latin-migne-pl-14.6")
-        self.assertEqual(
-            after["fragmentIds"][-1],
-            "passage.remigius-of-auxerre.commentarius-in-genesim"
-            ".latin-migne-pl-131.2-15")
+        self.assertEqual(after["fragmentCount"], GEN2_TOTAL)
+        self.assertEqual(len(after["fragmentIds"]), GEN2_TOTAL)
+        self.assertEqual(after["fragmentIds"][0], GEN2_SPINE["fragments"][0]["id"])
+        self.assertEqual(after["fragmentIds"][-1], GEN2_SPINE["fragments"][-1]["id"])
         self.assertEqual(after["errorSections"], [])
         self.assertEqual(after["sectionHeadings"], self.GEN2_HEADINGS)
         # Genesis 1's text landed into a detached fragment: no Genesis 2
@@ -7958,7 +8036,7 @@ class GenuinelyLateStaleWorkTest(ReplayTest):
         self.assertEqual(after["referenceText"], "Genesis 2")
         self.assertEqual(after["selectValues"],
                          {"book": "Gen", "chapter": "2", "bible": "douay-rheims"})
-        self.assertEqual(after["fragmentCount"], 109)
+        self.assertEqual(after["fragmentCount"], GEN2_TOTAL)
         self.assertEqual(after["errorSections"], [])
         self.assertEqual(after["sectionHeadings"], self.GEN2_HEADINGS)
         for said in after["fragmentTexts"]:
@@ -7986,7 +8064,7 @@ class GenuinelyLateStaleWorkTest(ReplayTest):
         self.assertEqual(after["busy"], "false")
         self.assertEqual(after["activeElement"], "chapter-select")
         self.assertEqual(after["referenceText"], "Genesis 2")
-        self.assertEqual(after["fragmentCount"], 109)
+        self.assertEqual(after["fragmentCount"], GEN2_TOTAL)
         self.assertEqual(after["errorSections"], [])
         self.assertEqual(after["sectionHeadings"], self.GEN2_HEADINGS)
         # The refusal record belonged to the malformed Genesis 1 fixture; it
@@ -10120,7 +10198,7 @@ class V7UnreadableRootDomainClaimTest(ReplayTest):
         # commentary: the catena is rendered, counted and announced in full.
         page = self.page("v7-verses-list")
         self.assertEqual(page["tallyText"],
-                         "135 fragments held · 29 lead entries"
+                         f"{GEN1_TOTAL} fragments held · {GEN1_LEADS} lead entries"
                          " on the acquisition list")
         self.assertEqual(page["errorSections"], [])
         self.assertEqual(page["hashWrites"], [])
@@ -10204,8 +10282,9 @@ class E1HardeningBacklogTest(unittest.TestCase):
 
     PROBE = r"""
     'use strict';
+    const fs = require('node:fs');
     const M = require(process.argv[1]);
-    const canonical = JSON.parse(process.argv[2]);
+    const canonical = JSON.parse(fs.readFileSync(process.argv[2], 'utf8'));
     const fresh = () => JSON.parse(JSON.stringify(canonical));
     const project = (file) => {
       try {
@@ -10326,9 +10405,9 @@ class E1HardeningBacklogTest(unittest.TestCase):
     @classmethod
     def told(cls) -> dict:
         if not hasattr(cls, "_told"):
-            spine = held(browser_data_root(ROOT) / 'structure/catena/01-gen/001.json')
+            spine_path = browser_data_root(ROOT) / 'structure/catena/01-gen/001.json'
             cls._told = json.loads(subprocess.run(
-                [NODE, "-e", cls.PROBE, str(CATENA / "catena-model.js"), spine],
+                [NODE, "-e", cls.PROBE, str(CATENA / "catena-model.js"), str(spine_path)],
                 capture_output=True, text=True, check=True).stdout)
         return cls._told
 
