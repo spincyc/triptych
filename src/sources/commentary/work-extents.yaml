@@ -77,17 +77,13 @@ extents:
   first_chapter: 1
   first_verse: 1
   last_chapter: 50
-  last_verse: 25
-  within: continuous
-  basis: 'A continuous commentary on the whole book, and Migne prints it with the
-    verse ranges the compiler himself set at the head of every block, so the extent
-    is the printing''s own statement rather than a judgement about it. PL 115 coll.
-    107-244 prints the commentary entire, and a commentary on the whole of Genesis
-    ends where Genesis ends. Continuous rather than selective: consecutive blocks
-    head consecutive verses, and where the CAPUT markers go stale the lemma still
-    runs on, which is why `scripts/_lemmata.py` reads the lemma and not the marker.
-    The last block held closes at 50:23; the extent is the book''s end because that
-    is what a commentary on the whole of it reaches.'
+  last_verse: 24
+  within: selective
+  basis: The Genesis text opens with 1:1 and ends by interpreting Joseph’s instructions to carry away his bones in Clementine
+    50:23–24. The final reader address follows. The author explicitly passes over some interpretations to keep the book
+    short, and includes discrete questions under broad headings, particularly the six individual questions between Joseph’s
+    imprisonment and the migration to Egypt. https://sedesapostolica.info/wp-content/uploads/2026/01/1815-1875_Migne_Patrologia_Latina_115_AD_1852_Universite_Catholique_Lille_MLT.pdf#page=116
+    https://archive.org/download/patrologiaecur115mign/patrologiaecur115mign.pdf#page=126
 - work_id: work.augustine.de-genesi-ad-litteram
   token: Gen
   first_chapter: 1

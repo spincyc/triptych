@@ -18,6 +18,17 @@ scope: 'Bounded record-level review of every pre-change unmapped passage with ex
   the second Advent-primer intake adds two Augustine Christmas sermons and two Gregory Homily I sections that
   take no fragment edge, and the Homily XX heading with its apparatus footnotes.'
 reviews:
+- passage_id: passage.angelomus-of-luxeuil.commentarius-in-genesim.latin-migne-pl-115.praefatio
+  passage_sha256: b1e2133945a684a675303d593d438340511e7c70951012a52da714fe10b19daa
+  disposition: no-scripture-commentary
+  basis: The dedicatory letter addresses Leotricus. It explains the commission, sources, teacher Mellinus and method,
+    and ends with Vale and its explicit. The biblical allusions support this prefatory account. PL 115, cols. 108–110;
+    Paris 1852 PDF pp. 55–56, Paris 1881 PDF pp. 58–59. https://archive.org/download/patrologiaecur115mign/patrologiaecur115mign.pdf#page=58
+- passage_id: passage.angelomus-of-luxeuil.commentarius-in-genesim.latin-migne-pl-115.clausula
+  passage_sha256: 31bb1306b8690848165da85534e0d6c02ab79958d87567ae47d6978283f8274c
+  disposition: no-scripture-commentary
+  basis: After the interpretation of Joseph’s bones, the author requests the reader’s prayer and gives the rationale
+    for his prose style. PL 115, cols. 244–244; Paris 1852 PDF pp. 123–123, Paris 1881 PDF pp. 126–126. https://archive.org/download/patrologiaecur115mign/patrologiaecur115mign.pdf#page=126
 - passage_id: passage.richard-challoner.new-testament-annotations.gutenberg-1581.mark-7-7
   passage_sha256: 48e92054272a0fe0eb1b12f7bbd46f8ef8839de6f1bb8012145b284f3cf60ec5
   disposition: no-scripture-commentary
@@ -5686,11 +5697,11 @@ reviews:
     following question and answer establishes the comparison of Luke 24:37 and 45 with John 20:8. The research
     selection keeps its narrower scope.
 - passage_id: passage.angelomus-of-luxeuil.commentarius-in-genesim.latin-migne-pl-115.prooemium
-  passage_sha256: aa5c5c97748b6cb9517aa2186a56fee1a70dcc8cb0644ed9c368d4c78af4cde2
-  disposition: redundant-container
-  basis: This inspected whole-work or broad source passage is a parent of already indexed smaller natural
-    units. It is not an additional independent fragment. Retain the smaller verified extent mappings and
-    review any genuinely unrepresented source unit without duplicating the whole work beside them.
+  passage_sha256: b7b6c7db8684cbf9d6ff9bbaf8a6600046d5174fa7e69f79962e1d39b75ea358
+  disposition: no-scripture-commentary
+  basis: The prefatory poem addresses the reader, describing the work and praying for its reception. The explicit marks
+    the boundary before the separate Leotricus letter. PL 115, cols. 107–108; Paris 1852 PDF pp. 55–55, Paris 1881 PDF
+    pp. 58–58. https://archive.org/download/patrologiaecur115mign/patrologiaecur115mign.pdf#page=58
 - passage_id: passage.augustine.de-civitate-dei.dods-1871.10.5-6
   passage_sha256: 596fa5fdc9172e6dd7a20b96907ebda2d2b7459303cb1dfbb42947560370a73c
   disposition: no-scripture-commentary

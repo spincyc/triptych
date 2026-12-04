@@ -4,13 +4,9 @@ id = "work.angelomus-of-luxeuil.commentarius-in-genesim"
 title = "Commentarius in Genesim"
 responsible = "Angelomus of Luxeuil"
 work_type = "biblical-commentary"
-composed = "c. 845-855"
-composed_basis = "Angelomus was a monk of Luxeuil in the middle of the ninth century and wrote for the Emperor Lothar I, who reigned from 840 to 855 and whom the verse prooemium addresses. The Genesis commentary is placed with his commentaries on Kings and on the Song of Songs in that decade. The wiki header gives the eleventh century, which is a century and a half out and is not followed. The date is the writing, not Migne's 1852 printing."
-alternate_titles = [
-  "Commentarius in Genesin",
-  "Commentarii in Genesin",
-  "Enarrationes in Genesim",
-]
+composed = "c. 830–855"
+composed_basis = "The dedicatory letter to the priest Leotricus names no year. Cantelli and Gorman proposed shortly before 833; Hoogeveen questions whether the unnamed abbot can be identified with certainty and discusses a later date. The poem addresses the reader. See P. G. Hoogeveen, Populus prior (Utrecht, 2016), pp. 243–245. https://dspace.library.uu.nl/bitstream/handle/1874/330926/hoogeveen.pdf https://sedesapostolica.info/wp-content/uploads/2026/01/1815-1875_Migne_Patrologia_Latina_115_AD_1852_Universite_Catholique_Lille_MLT.pdf#page=55"
+alternate_titles = ["Commentarius in Genesin", "Commentarii in Genesin", "Enarrationes in Genesim"]
 languages = ["lat"]
-locus_pattern = '(?:prooemium|[1-9][0-9]?\.[1-9][0-9]{0,2})'
-description = "A continuous commentary on the whole of Genesis, chapter by chapter and verse by verse, compiled in the Carolingian manner out of Jerome, Augustine, Gregory, Isidore and Bede, with the historical sense given first and the mystical after it. Migne prints it with the verse ranges the compiler himself set at the head of every block."
+locus_pattern = "(?:prooemium|praefatio|introductio|clausula|[1-9][0-9]?\\.[1-9][0-9]{0,2}(?:\\.[1-9][0-9]?)?)"
+description = "Genesis commentary beginning with the creation and ending with Joseph’s instructions about his bones. The author describes historical, spiritual and moral approaches in the letter to Leotricus. Some stretches of the biblical narrative are passed over. Printed VERS. headings and the personal or biblical names in the actual interpretation locate the text."

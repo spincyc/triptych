@@ -11,6 +11,31 @@ schema: 1
 fragment_register: src/sources/commentary/fragment-loci.yaml
 harvest_register: src/sources/commentary/book-commentary-audit.yaml
 witnesses:
+  angelomus-genesis-latin:
+    author: Angelomus of Luxeuil
+    title: Commentarius in Genesim
+    edition: Paris, PL 115 (1852)
+    work_id: work.angelomus-of-luxeuil.commentarius-in-genesim
+    edition_id: edition.angelomus-of-luxeuil.commentarius-in-genesim.latin-migne-pl-115
+    artifact_id: artifact.angelomus-of-luxeuil.commentarius-in-genesim.latin-migne-pl-115.print-checked-latin-851b6154
+    language: la
+    url: https://archive.org/download/patrologiaecur115mign/patrologiaecur115mign.pdf#page=78
+    rights: Medieval Latin and historical Paris typesettings from 1852 and 1881 are public domain in the United States
+      by publication date. The Toronto facsimile independently supplies the same historical words. https://archive.org/download/patrologiaecur115mign/patrologiaecur115mign.pdf#page=58
+    tradition: Angelomus compares the Latin lemma and named Greek versions, including readings of Cain’s offering, the
+      land of Job and the iron rod.
+  angelomus-genesis-english:
+    author: Angelomus of Luxeuil
+    title: Commentarius in Genesim
+    edition: Wroot Press Bereshit (2026), Claude; approved by Wilson Pruitt
+    work_id: work.angelomus-of-luxeuil.commentarius-in-genesim
+    edition_id: edition.angelomus-of-luxeuil.commentarius-in-genesim.2026-wroot-press-bereshit
+    artifact_id: artifact.angelomus-of-luxeuil.commentarius-in-genesim.2026-wroot-press-bereshit.published-english-88b109de
+    language: en
+    url: https://bereshit.wrootpress.com/witnesses/angelom-gen-1-2-tohu/
+    rights: Wroot Press licenses each of its eight Angelomus English cards CC BY 4.0. The byline credits Claude’s draft
+      and approval by Wilson Pruitt. https://bereshit.wrootpress.com/colophon/ https://creativecommons.org/licenses/by/4.0/
+    tradition: The published Genesis 1:2 card retains the other translation’s two adjectives for the earth.
   ambrose-paradiso-schenkl:
     author: Ambrose of Milan
     title: De paradiso
@@ -971,6 +996,18 @@ witnesses:
 books:
   Gen:
     witnesses:
+    - id: angelomus-genesis-latin
+      status: text-inspected
+      locator: Printed unit 4.4
+      url: https://archive.org/download/patrologiaecur115mign/patrologiaecur115mign.pdf#page=78
+      evidence: Angelomus reads the Greek question about offering rightly and dividing wrongly in contrast to the Latin and
+        Hebrew.
+    - id: angelomus-genesis-english
+      status: text-inspected
+      locator: Printed unit 1.2
+      url: https://bereshit.wrootpress.com/witnesses/angelom-gen-1-2-tohu/
+      evidence: The anonymous alternate reading is glossed word by word as invisible and unformed, corresponding to the two
+        adjectives here.
     - id: ambrose-paradiso-schenkl
       status: text-inspected
       locator: Section 26, Genesis 2:16–17
@@ -1771,6 +1808,11 @@ books:
     held_example: passage.rabanus-maurus.expositio-in-librum-esther.2026-10-12-migne-pl109-wikisource.assuerus-regnum
   Job:
     witnesses:
+    - id: angelomus-genesis-latin
+      status: text-inspected
+      locator: Printed unit 10.12
+      url: https://archive.org/download/patrologiaecur115mign/patrologiaecur115mign.pdf#page=87
+      evidence: The commentator identifies the land of Hus with the Greek form of the district in Job.
     - id: interpellatione-original
       status: text-inspected
       locator: Book and section 2.2, Schenkl p. 233
@@ -1799,6 +1841,12 @@ books:
         absent in Greek Job.
   Ps:
     witnesses:
+    - id: angelomus-genesis-latin
+      status: text-inspected
+      locator: Printed unit 11.4
+      url: https://archive.org/download/patrologiaecur115mign/patrologiaecur115mign.pdf#page=88
+      evidence: The commentator explains the Greek adjective for iron in the quoted phrase and compares the otherwise similar
+        Latin word for stars.
     - id: interpellatione-original
       status: text-inspected
       locator: Book and section 3.7, Schenkl p. 252

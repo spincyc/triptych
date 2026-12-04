@@ -2,18 +2,12 @@ schema = 1
 record_type = "passage"
 id = "passage.angelomus-of-luxeuil.commentarius-in-genesim.latin-migne-pl-115.8-2"
 edition_id = "edition.angelomus-of-luxeuil.commentarius-in-genesim.latin-migne-pl-115"
-artifact_id = "artifact.angelomus-of-luxeuil.commentarius-in-genesim.latin-migne-pl-115.angelomus-latin-text-ffe03dd2"
-artifact_sha256 = "ffe03dd2ee80ca6eec129c888199ffaa2cd38ea7d828f34b11ffdcbe47f410d3"
+artifact_id = "artifact.angelomus-of-luxeuil.commentarius-in-genesim.latin-migne-pl-115.print-checked-latin-851b6154"
+artifact_sha256 = "851b6154860a54b671088fe638937450ba915a53eed5a260631d0b7ac7f17781"
 locus = "8.2"
-states = ["cataloged", "acquired", "inspected"]
-context = "One block of Angelomus's commentary as Migne prints it, headed 'VERS. 3-5.' and running to the next such heading, in 1 paragraph."
-physical_line_ranges = [[130, 130]]
-text = """
-VERS. 3-5.-- Et reversae sunt aquae de terra euntes | et redeuntes. Dum dicitur: Reversae sunt aquae de terra euntes et redeuntes, videtur, juxta litteram, quia omnes fluviorum ac rivorum decursus per occultas terrae venas ad matricem abyssi redeunt, juxta illud Salomonis: Ad locum unde exeunt flumina, revertuntur, ut iterum fluant (Eccle. I, 7).\
-"""
-transcription_segments = [
-  { line = 130, text = """
-VERS. 3-5.-- Et reversae sunt aquae de terra euntes | et redeuntes. Dum dicitur: Reversae sunt aquae de terra euntes et redeuntes, videtur, juxta litteram, quia omnes fluviorum ac rivorum decursus per occultas terrae venas ad matricem abyssi redeunt, juxta illud Salomonis: Ad locum unde exeunt flumina, revertuntur, ut iterum fluant (Eccle. I, 7).\
-""" },
-]
-notes = "Acquired 2026-08-01 for the Genesis catena from the hashed Latin Wikisource export named above, fetched with curl and transcribed by a tracked script with no model anywhere in the path. Held in Latin only. Inspected against the transcription, not collated against Migne's printed column."
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-03"
+context = "PL 115, cols. 159–160; Paris 1852 PDF pp. 81–81, Paris 1881 PDF pp. 84–84. https://archive.org/download/patrologiaecur115mign/patrologiaecur115mign.pdf#page=84"
+physical_line_ranges = [[103, 103]]
+text = "VERS. 3-5.-- Et reversae sunt aquae de terra euntes et redeuntes. Dum dicitur: Reversae sunt aquae de terra euntes et redeuntes, videtur, juxta litteram, quia omnes fluviorum ac rivorum decursus per occultas terrae venas ad matricem abyssi redeunt, juxta illud Salomonis: Ad locum unde exeunt flumina, revertuntur, ut iterum fluant (Eccle. I, 7)."
+transcription_segments = [{"line" = 103, "text" = "VERS. 3-5.-- Et reversae sunt aquae de terra euntes et redeuntes. Dum dicitur: Reversae sunt aquae de terra euntes et redeuntes, videtur, juxta litteram, quia omnes fluviorum ac rivorum decursus per occultas terrae venas ad matricem abyssi redeunt, juxta illud Salomonis: Ad locum unde exeunt flumina, revertuntur, ut iterum fluant (Eccle. I, 7)."}]
