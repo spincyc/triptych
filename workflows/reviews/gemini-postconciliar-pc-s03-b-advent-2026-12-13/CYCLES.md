@@ -119,35 +119,33 @@ the workflow packet's declared `high` or `xhigh` requirement);
    JSON pointers in `redaction-receipt.json` (schema 6), deterministically
    reproduced via `--output` (`diff -ru` zero differences), and verified free of
    private machine-path or username strings.
-2. **Reconciliation with `origin/main` (`c43a56d0ef`, `976ebf3fad`, `64122a8c29`, `ad9c8a2879`, and `d1f571fef9`):** Merged
-   `origin/main` into `feature/triptych/propers` at `c43a56d0ef`
-   (`c6e1e6e321`, including GPT's postconciliar Third Sunday of Advent Year B,
-   Claude's 1962 Third Sunday of Advent, `3270cc8813` catalog reorganization,
-   `e7780cf6ca` Gemini Magnificat icon dossier, and `63ba4fa2b8` scoped
-   chronology updates addressing `RES-005`), at `976ebf3fad`
-   (`dbfebd5d7e`, including GPT's postconciliar Fourth Sunday of Advent Year B,
-   `872e09a2b0` classifying `owner.theology.mariology.magnificat-icon` as
-   `artwork-source-owner` in `tools/source-inventory`, chronology/web-edition
-   table updates, and the live Advent deployment records), at `64122a8c29`
-   (`c7daf6213b`, PR #2 Catena Omnia expansion and editorial typography/Missal
-   reader overhaul), at `ad9c8a2879` (`6bef24c626`, PR #3 Catena through Mark),
-   and at `d1f571fef9` (`9e30132917`, Gemini Wave 4 showcase slate and PR #3
-   fixes, including `"expires_at": null` in `release/public-alpha.json` and
-   `storage = "remote"` on Sabbatismus *De Paradiso* EPUB). Preserved all
-   provider authorizations in `guidance/liturgy/propers-production-plan.md`, all
-   provider links and canonical markers in `library/novus-ordo-liturgy.md`, and
-   all Catena edges (including Gemini `pc-s03-b`'s three Chrysostom First
-   Thessalonians edges) in `src/sources/commentary/fragment-loci.yaml`.
-   Regenerated `research/chronology.toml`, `research/chronology-annotations.tex`,
+2. **Reconciliation with `origin/main` (`c43a56d0ef` through `1ad98bfe44`):**
+   Merged `origin/main` into `feature/triptych/propers` across `c43a56d0ef`
+   (`c6e1e6e321`, GPT Advent III Year B, Claude 1962 Advent III, `63ba4fa2b8`
+   chronology updates addressing `RES-005`), `976ebf3fad` (`dbfebd5d7e`, GPT
+   Advent IV Year B and `872e09a2b0` Magnificat icon `artwork-source-owner`),
+   `64122a8c29` (`c7daf6213b`, PR #2 Catena Omnia and Missal reader overhaul),
+   `ad9c8a2879` (`6bef24c626`, PR #3 Catena through Mark), `d1f571fef9`
+   (`9e30132917`, Gemini Wave 4 showcase slate and PR #3 fixes), and
+   `1ad98bfe44` (`bf5df03b9d`, Claude postconciliar Third Sunday of Advent
+   Year B, uniting ChatGPT, Claude, and Gemini on the Third Sunday of Advent
+   row in `library/novus-ordo-liturgy.md` and converging on `origin/main`'s
+   identically keyed Chrysostom First Thessalonians passages and
+   `fragment-loci.yaml` edges). Preserved all provider authorizations in
+   `guidance/liturgy/propers-production-plan.md`, all provider links and
+   canonical markers in `library/novus-ordo-liturgy.md`, and all Catena edges
+   in `src/sources/commentary/fragment-loci.yaml`. Regenerated
+   `research/chronology.toml`, `research/chronology-annotations.tex`,
    `research/chronology-table.tex`, and `generated/scriptural-date-location.tex`
    against `main`'s updated chronology corpus (15 generated orientation rows,
    resolving `RES-005` on `Phil. 4:4–5` while leaving all reviewed authored prose
    untouched). Refreshed and validated all three provider source inventories
-   (`gemini-publications-v1.toml`: 57 publications; `claude-publications-v1.toml`:
-   76 publications; `publications-v1.toml`: 167 publications) and
-   `source-family-migration-v1.toml`, then ran the full fixed-point
-   corpus-index, browser-products, release-bindings, native-print-compile, and
-   Pages deployment gates locally before pushing to `origin/main`.
+   (`gemini-publications-v1.toml`: 57 publications, 1,780 files, 9 owners;
+   `claude-publications-v1.toml`: 77 publications; `publications-v1.toml`: 167
+   publications) and `source-family-migration-v1.toml`, then ran the full
+   fixed-point corpus-index, browser-products, release-bindings,
+   native-print-compile, and Pages deployment gates locally before pushing to
+   `origin/main`.
 3. **Native print compilation (`tools/native-print-compile`):** All three admitted
    editions compiled cleanly over the reconciled tree under pinned
    `wasmtex-2026-47ff73bab1a2e548` (`pdftex`, 2 passes each, `failed: []`,
