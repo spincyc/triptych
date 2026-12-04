@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v20
+WORKFLOW_DIGEST: 81d5ea24d5b46f918fcf703ca2c7f13dd9b7154fa34b674219fac23785449f64
+RUN_ID: 064ec68e4dfdf252
+COMMIT: 842bae03aed1c5d7283fd5fe6bd90c359425d209
+STAGE: research-preflight
+ITERATION: 3
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"2026-12-20","proper":"liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b","provider":"gpt","research_handoff":"none"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"RES-ANGELUS","location":"research/scope.md:25, Gospel reception","problem":"The row calls Francis\u2019s 20 December 2020 address a homily. The checked Vatican text is his address at the Sunday Angelus in Saint Peter\u2019s Square. The venue matters when this document is cited as evidence of reception of the same Sunday\u2019s Gospel.","required_result":"Identify it as the Angelus address or reflection on that Sunday\u2019s Gospel. Keep Francis\u2019s interpretation of the cost and desire expressed in Mary\u2019s assent.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

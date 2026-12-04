@@ -1,0 +1,461 @@
+{
+  "disposition": "CHANGES_REQUIRED",
+  "findings": [
+    {
+      "id": "STU-001",
+      "location": "sections/30-davids-house.tex:27",
+      "problem": "The heading \u201cA son to be born in Nazareth\u201d puts the Nativity in the town where Gabriel spoke to Mary. Luke 1:26 locates the announcement in Nazareth. Luke 2:4\u20137 locates the birth in Bethlehem, the city of David. The distinction matters especially in a section about David\u2019s throne.",
+      "repair_target": "study",
+      "required_result": "Name the event that happened there, for example \u201cGabriel announces David\u2019s heir in Nazareth.\u201d The existing paragraph can then develop the promise made there.",
+      "severity": "blocking"
+    },
+    {
+      "id": "STU-002",
+      "location": "sections/30-davids-house.tex:11\u201333 and sections/40-marys-answer.tex:9, 37\u201341, compared with sections/10-treatment.tex:5\u20139 and sections/20-texts.tex:133\u2013149",
+      "problem": "The interpretation of David\u2019s house never uses the Entrance from Isaiah 45:8 or Psalm 18 (19) as sung at the Entrance and Communion. Their general exposition earlier in the study leaves the reader to supply their relation to the royal promise. In the second interpretation Ahaz\u2019s refusal illustrates how a person treats a sign, but the discussion at Communion moves to optional chants and the pledge without saying why the appointed words about Emmanuel bear on Mary\u2019s question.",
+      "repair_target": "study",
+      "required_result": "Integrate these texts at the actual points of argument. For example, distinguish what Cyrus could do for the displaced people from what Nathan promises David\u2019s heir. At Psalm 89, Augustine himself compares the faithful heavens to apostles whose testimony reaches every people and invokes the opening of the Gradual\u2019s Psalm 18 (Exposition of Psalm LXXXIX \u00a73). The longer Communion selection reaches the bridegroom coming from his chamber, which Augustine relates to Christ taking flesh (Exposition of Psalm XIX \u00a76). In the interpretation of Mary\u2019s answer, Ambrose II.15 explicitly connects Isaiah\u2019s promise of a virgin bearing a son with the means Gabriel discloses. Identify this as Ambrose\u2019s reading and show why hearing Isaiah 7:14 at Communion returns the congregation to Mary\u2019s question. Keep the chants\u2019 optional status clear.",
+      "severity": "blocking"
+    },
+    {
+      "id": "STU-003",
+      "location": "sections/30-davids-house.tex:17\u201319, especially the last sentence of line 19",
+      "problem": "The poem can put a fallen crown before the singer, but the assertion that it \u201cwas written by someone willing to tell God exactly what has happened\u201d makes the writer speak after the defeat as a matter of fact. The research on the heading (scope.md, line 56) and the generated orientation expressly leave the occasion open, including a captive looking back and David speaking as Ethan. Bellarmine himself describes David near the end of his life. The shift from the psalm\u2019s speaker to its historical writer silently settles that uncertainty.",
+      "repair_target": "study",
+      "required_result": "Describe what the singer says about the crown and what worshippers may say in grief. If speaking about the writer or the original historical occasion, preserve the qualification in the source record. Keep Solomon\u2019s personal fall distinct from the later overthrow of the Davidic monarchy.",
+      "severity": "blocking"
+    },
+    {
+      "id": "STU-004",
+      "location": "sections/01-map.tex:13; sections/10-treatment.tex:43; sections/30-davids-house.tex:37; sections/40-marys-answer.tex:21; sections/90-apparatus.tex:6\u201316, 44",
+      "problem": "Repeated shorthand for liturgical choices makes a reader decode phrases such as \u201con the seasonal course,\u201d \u201con the solemn-blessing course,\u201d and \u201cin the Lectionary course.\u201d The branch table refers repeatedly to \u201cGIRM\u201d before the reader has met the book by name, then introduces \u201cICEL\u201d without identification. In the scope paragraph \u201cThe readings developed here\u201d uses the same word that the rest of the study uses for the Scriptures proclaimed at Mass.",
+      "repair_target": "study",
+      "required_result": "Say directly what the priest or singers choose. For example, \u201cWhen the priest gives the solemn blessing for Advent, the people look forward to meeting Christ as judge\u201d and \u201cWhen the cantor sings the Lectionary verse before the Gospel, the people hear Mary\u2019s reply.\u201d Introduce the General Instruction of the Roman Missal (GIRM) before the table, identify the International Commission on English in the Liturgy when its Antiphonary is first named, and call the two accounts in the scope paragraph interpretations. Retain the required branch IDs and the qualifications about the choice of Preface.",
+      "severity": "blocking"
+    },
+    {
+      "id": "STU-005",
+      "location": "sections/30-davids-house.tex:9",
+      "problem": "The passage explains why an unfaithful son creates a difficulty for a Christian reading, then reports Augustine\u2019s solution about Christ\u2019s members without the textual reason he gives for it. City of God XVII.9 compares the singular son who commits a fault in Samuel with the children who forsake God\u2019s law in Psalm 89.",
+      "required_result": "Give the change from the singular son to his children in one sentence where Augustine\u2019s inference is made, preserving the separate historical sense for David\u2019s successors.",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 0,
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "postconciliar",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance",
+            "gradual-entrance-psalm",
+            "collect",
+            "first-reading",
+            "psalm",
+            "gradual-responsory",
+            "second-reading",
+            "acclamation",
+            "gradual-alleluia",
+            "gospel",
+            "gradual-offertory-gabriel",
+            "gradual-offertory-elizabeth",
+            "offerings",
+            "preface",
+            "communion",
+            "gradual-communion-psalm",
+            "after-communion",
+            "advent-blessing"
+          ],
+          "key": "opening",
+          "kind": "front-matter",
+          "path": "sections/00-opening.tex",
+          "references": []
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance",
+            "gradual-entrance-psalm",
+            "collect",
+            "first-reading",
+            "psalm",
+            "gradual-responsory",
+            "second-reading",
+            "acclamation",
+            "gradual-alleluia",
+            "gospel",
+            "gradual-offertory-gabriel",
+            "gradual-offertory-elizabeth",
+            "offerings",
+            "preface",
+            "communion",
+            "gradual-communion-psalm",
+            "after-communion",
+            "advent-blessing"
+          ],
+          "key": "study-map",
+          "kind": "front-matter",
+          "path": "sections/01-map.tex",
+          "references": []
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance",
+            "gradual-entrance-psalm",
+            "collect",
+            "first-reading",
+            "psalm",
+            "gradual-responsory",
+            "second-reading",
+            "acclamation",
+            "gradual-alleluia",
+            "gospel",
+            "gradual-offertory-gabriel",
+            "gradual-offertory-elizabeth",
+            "offerings",
+            "preface",
+            "communion",
+            "gradual-communion-psalm",
+            "after-communion",
+            "advent-blessing"
+          ],
+          "key": "texts",
+          "kind": "appointed-text",
+          "path": "sections/20-texts.tex",
+          "references": [
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance",
+            "gradual-entrance-psalm",
+            "collect",
+            "first-reading",
+            "psalm",
+            "gradual-responsory",
+            "second-reading",
+            "acclamation",
+            "gradual-alleluia",
+            "gospel",
+            "gradual-offertory-gabriel",
+            "gradual-offertory-elizabeth",
+            "offerings",
+            "preface",
+            "communion",
+            "gradual-communion-psalm",
+            "after-communion",
+            "advent-blessing"
+          ],
+          "key": "treatment",
+          "kind": "proper-treatment",
+          "path": "sections/10-treatment.tex",
+          "references": [
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance",
+            "gradual-entrance-psalm",
+            "collect",
+            "first-reading",
+            "psalm",
+            "gradual-responsory",
+            "second-reading",
+            "acclamation",
+            "gradual-alleluia",
+            "gospel",
+            "gradual-offertory-gabriel",
+            "gradual-offertory-elizabeth",
+            "offerings",
+            "preface",
+            "communion",
+            "gradual-communion-psalm",
+            "after-communion",
+            "advent-blessing"
+          ],
+          "key": "davids-house",
+          "kind": "interpretive-lane",
+          "path": "sections/30-davids-house.tex",
+          "references": [
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance",
+            "gradual-entrance-psalm",
+            "collect",
+            "first-reading",
+            "psalm",
+            "gradual-responsory",
+            "second-reading",
+            "acclamation",
+            "gradual-alleluia",
+            "gospel",
+            "gradual-offertory-gabriel",
+            "gradual-offertory-elizabeth",
+            "offerings",
+            "preface",
+            "communion",
+            "gradual-communion-psalm",
+            "after-communion",
+            "advent-blessing"
+          ],
+          "key": "marys-answer",
+          "kind": "interpretive-lane",
+          "path": "sections/40-marys-answer.tex",
+          "references": [
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance",
+            "gradual-entrance-psalm",
+            "collect",
+            "first-reading",
+            "psalm",
+            "gradual-responsory",
+            "second-reading",
+            "acclamation",
+            "gradual-alleluia",
+            "gospel",
+            "gradual-offertory-gabriel",
+            "gradual-offertory-elizabeth",
+            "offerings",
+            "preface",
+            "communion",
+            "gradual-communion-psalm",
+            "after-communion",
+            "advent-blessing"
+          ],
+          "key": "comparison",
+          "kind": "front-matter",
+          "path": "sections/50-comparison.tex",
+          "references": []
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance",
+            "gradual-entrance-psalm",
+            "collect",
+            "first-reading",
+            "psalm",
+            "gradual-responsory",
+            "second-reading",
+            "acclamation",
+            "gradual-alleluia",
+            "gospel",
+            "gradual-offertory-gabriel",
+            "gradual-offertory-elizabeth",
+            "offerings",
+            "preface",
+            "communion",
+            "gradual-communion-psalm",
+            "after-communion",
+            "advent-blessing"
+          ],
+          "key": "chronology",
+          "kind": "terminal-apparatus",
+          "path": "generated/scriptural-date-location.tex",
+          "references": [
+            "research/chronology-annotations.tex",
+            "research/chronology-table.tex"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [],
+          "key": "apparatus",
+          "kind": "terminal-apparatus",
+          "path": "sections/90-apparatus.tex",
+          "references": [
+            "research/scope.md"
+          ]
+        }
+      ],
+      "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b",
+      "element_keys": [
+        "entrance",
+        "gradual-entrance-psalm",
+        "collect",
+        "first-reading",
+        "psalm",
+        "gradual-responsory",
+        "second-reading",
+        "acclamation",
+        "gradual-alleluia",
+        "gospel",
+        "gradual-offertory-gabriel",
+        "gradual-offertory-elizabeth",
+        "offerings",
+        "preface",
+        "communion",
+        "gradual-communion-psalm",
+        "after-communion",
+        "advent-blessing"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "Augustine of Hippo",
+            "Robert Bellarmine",
+            "Thomas Aquinas",
+            "Jerome"
+          ],
+          "carrying_authors": [
+            "Augustine of Hippo",
+            "Robert Bellarmine"
+          ],
+          "component_keys": [
+            "davids-house"
+          ],
+          "element_keys": [
+            "entrance",
+            "gradual-entrance-psalm",
+            "collect",
+            "first-reading",
+            "psalm",
+            "gradual-responsory",
+            "second-reading",
+            "acclamation",
+            "gradual-alleluia",
+            "gospel",
+            "gradual-offertory-gabriel",
+            "gradual-offertory-elizabeth",
+            "offerings",
+            "preface",
+            "communion",
+            "gradual-communion-psalm",
+            "after-communion",
+            "advent-blessing"
+          ],
+          "key": "davids-house",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ],
+          "title": "The house that outlived its kings"
+        },
+        {
+          "authors": [
+            "Ambrose of Milan",
+            "Irenaeus of Lyons",
+            "Bernard of Clairvaux",
+            "Thomas Aquinas",
+            "John Chrysostom"
+          ],
+          "carrying_authors": [
+            "Ambrose of Milan",
+            "Irenaeus of Lyons"
+          ],
+          "component_keys": [
+            "marys-answer"
+          ],
+          "element_keys": [
+            "entrance",
+            "gradual-entrance-psalm",
+            "collect",
+            "first-reading",
+            "psalm",
+            "gradual-responsory",
+            "second-reading",
+            "acclamation",
+            "gradual-alleluia",
+            "gospel",
+            "gradual-offertory-gabriel",
+            "gradual-offertory-elizabeth",
+            "offerings",
+            "preface",
+            "communion",
+            "gradual-communion-psalm",
+            "after-communion",
+            "advent-blessing"
+          ],
+          "key": "marys-answer",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ],
+          "title": "The answer Gabriel waited to hear"
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-chronology",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b",
+    "files": {
+      "src/common/chronology-passage-table.tex": "926b94869cf246853ba77d723265cf9d466e5785169a941306776e4517f6ab3f",
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/preamble.tex": "93c252c481a4938db4b70b9f09a0edeaa667a0db8bf94e643caa07e7f2b34619",
+      "src/common/propers-format.tex": "7fd57a91416b5e024011f781e2f124fa2fe07132fbec315abb6f5c0c323ceeec",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/generated/scriptural-date-location.tex": "e81dc7b8b335ec6917ee629717ee9b63756b5ec54c7ec86f545bb0b88e8895a1",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/main.tex": "435611076f7a6cc435923283b4008f90dc4d98eae5a30a37df7e443444ffd9ce",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/research/chronology-annotations.tex": "94d6cb0f1537787c476c52883b8bed7ea2229f435477998f775b6d1cff7ec2ff",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/research/chronology-table.tex": "c38b60d487b2360f239429b54c519642abdabee44add742387cdd1f5e1c8d53a",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/research/interpretations.md": "cad0e5782c102c836c44bb99915238f3d998db71ba41105b41a8a25b3c44c198",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/research/scope.md": "cee0bf0a99a3eb5b4240f711e79ed87a100961564d913cd9b13402515453ddeb",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/research/source-bindings.toml": "0328631f10db3f6ebb9821a64117ff89dd67f9e9b778f358271d362e77263b6c",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/sections/00-opening.tex": "77ae4b56091389f9c77247a45953bd6bd05c7a92dd9df2121b72cf5f7d7c28d3",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/sections/01-map.tex": "9b8e23692996ad5a1c40e2a5becddbcdce2fee2f1f8c3bbabe661b8418adfaf8",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/sections/10-treatment.tex": "ca855ae681974064fdee95d651844274be6d30a3ed16e14e0cf0f82338faaa74",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/sections/20-texts.tex": "2035e79c5f8e7b2359c78ec5000e93520a82ecd218d85533c521e687cc4fc6d5",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/sections/30-davids-house.tex": "8d64f48b63594205ff1e93786382723997d7b075df53966eb24ad73d87be19a1",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/sections/40-marys-answer.tex": "497f742a8455d1202cfdcc1bef975d0b12af3d917b6a0f6981d61c39c508b64d",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/sections/50-comparison.tex": "e0bcbbc1379903f879c3b126dcd6df7dc0f46a858b29d40c1bdc116eb52a85ac",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/sections/90-apparatus.tex": "74dcd40852845b2ead49aa7b04258e9b58367f3f8ef19bf0461929e2a802cf4d"
+    },
+    "generation_provenance": {
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "20",
+            "81d5ea24d5b46f918fcf703ca2c7f13dd9b7154fa34b674219fac23785449f64",
+            "064ec68e4dfdf252",
+            "842bae03aed1c5d7283fd5fe6bd90c359425d209",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "provider": "gpt",
+    "review": "study",
+    "schema": 1
+  },
+  "stage": "study-review",
+  "summary": "In a source review without a print export, I checked the canonical Fourth Sunday of Advent, Year B study against its rights-limited appointment, the dated U.S. readings, the Missal and Gradual records, 48 Challoner verses or excerpts, and the cited commentators. Augustine, City of God XVII.8, and Ambrose, Exposition of Luke II.14\u201316, support the study\u2019s distinct arguments about Solomon\u2019s accession and Mary\u2019s question, but the birthplace heading, missing connections to the chants, and treatment of the psalmist and ritual choices need revision before acceptance."
+}

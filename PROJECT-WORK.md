@@ -7,11 +7,40 @@ handoff, and before reporting completion. “Published,” “built,” “commi
 
 Last reconciled: 2026-12-03.
 
+## GPT U.S. Fourth Sunday of Advent, Year B, 20 December 2026
+
+<!-- promised-deliverable: gpt-pc-s04-b-2026-12-20 -->
+
+The U.S. calendar appoints Lectionary no. 11 for the Fourth Sunday of Advent,
+Year B, on 20 December 2026. The full study and its companions follow the
+promise to David through Psalm 89 and the Annunciation, alongside the
+obedience of faith in Romans. [Research scope](src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/research/scope.md)
+
+Run `064ec68e4dfdf252` reached **ACCEPTED** after independent reviews of
+the research, full study, concise guide, homily and web reader. Two exports
+reproduced the archive byte for byte with 37 packets, 37
+results and 0 recorded interventions. [Production record](workflows/reviews/gpt-pc-s04-b-advent-2026-12-20/CYCLES.md)
+and [archive verification](workflows/reviews/gpt-pc-s04-b-advent-2026-12-20/ARCHIVE-VERIFICATION.json)
+
+Native print compilation verified the 24-page full study,
+10-page concise guide and 3-page parish homily.
+[Print receipts](workflows/reviews/gpt-pc-s04-b-advent-2026-12-20/NATIVE-PRINT/summary.json)
+
+After integration with the 1962 Advent III publication, the Fourth Sunday
+study and concise guide reproduced the reviewed text with updated revision
+timestamps. The homily reproduced byte for byte.
+
+GitHub Pages deployed revision `63b84a294b` after the Actions API recovered
+the named source-check results for that same commit. All three links in the live
+Novus Ordo catalog opened the expected readers. Their HTML matched the
+verified local build byte for byte. [Pages deployment](https://github.com/spincyc/triptych/actions/runs/47239867983) and
+[Novus Ordo catalog](https://mystago.gy/library/novus-ordo-liturgy.html)
+
 ## Claude 1962 Third Sunday of Advent, 2026-12-13
 
 <!-- promised-deliverable: claude-1962-03-advent-2026-12-13 -->
 
-**Accepted and archived; publication to `main` pending.** On 2026-12-03 the
+**Complete and verified live.** On 2026-12-03 the
 maintainer asked for the Claude 1962 proper-study documents for the Third
 Sunday of Advent, with publication to `main` on completion.
 
@@ -46,6 +75,19 @@ revision. The chronology event also adds a generated date row to the GPT and
 Gemini readers of this Sunday; their sources are unchanged. The run is archived
 in the leaf; the driver's account, with the defects left for other owners, is
 [CYCLES.md](workflows/reviews/claude-1962-03-production-2026-12-03/CYCLES.md).
+
+`main` took the work as a fast-forward to `c43a56d0ef` after every deployment
+gate passed locally, and the Pages run deployed that commit
+([47225960548](https://github.com/spincyc/triptych/actions/runs/47225960548)).
+The live study, concise study and homily readers, their three print pages, the
+Traditional Latin Mass catalog and the GPT and Gemini readers of this Sunday
+match the local build byte for byte, and the publication manifest is equal as
+JSON. Native print compiled the study at 23 pages, the concise study at 11 and
+the homily at 3.
+
+Merging `main` left two things to their owners: the GPT and Gemini publication
+inventories are stale on `main`, so the source-family ledger could not be
+refreshed. Neither is a deployment gate.
 
 ## GPT U.S. Third Sunday of Advent, Year B, 13 December 2026
 
