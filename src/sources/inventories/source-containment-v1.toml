@@ -808,12 +808,12 @@ whole = true
 basis = "Edition notes."
 
 [[containers.constituents]]
-author = "Bonaventure"
+author = "John of Varzy"
 title = "Commentarius in librum Sapientiae"
 work_id = "work.bonaventure.commentarius-in-librum-sapientiae"
 whole = true
-locator = "Wisdom 16:20-21 at printed pp. 214-215"
-basis = "Edition notes; segment segment.bonaventure.commentarius-in-librum-sapientiae.1893-quaracchi.xvi.20-21-checked-text."
+locator = "Quaracchi VI, pp. 105–236, with the focused checked transcription for Wisdom 16:20–21 at pp. 214–215. The printed scholion follows the authorial explicit."
+basis = "Quaracchi, Prolegomena II §4, and Horowski, Collectanea Franciscana 86 (2016), p. 467, §4. The registered whole carrier contains the printed version attributed to John of Varzy. The ten-pecia work of Bonaventure remains unidentified."
 
 [[containers.constituents]]
 author = "Bonaventure"
@@ -1186,7 +1186,8 @@ author = "Gregory of Nyssa"
 title = "De hominis opificio"
 work_id = "work.gregory-of-nyssa.de-hominis-opificio"
 whole = true
-basis = "Description: 'On the Making of Man'; its catena fragment declares constituent_of this volume's edition."
+locator = "Printed pp. 387–427 (Cornell PDF pp. 409–449). The dedication to Peter opens the work, and chapter XXX ends before On the Soul and the Resurrection."
+basis = "The Cornell 1893 contents assign the work to Henry Austin Wilson. The checked print and the complete constituent transcription preserve the dedication, a contents list and thirty chapters."
 
 [[containers.constituents]]
 author = "Gregory of Nyssa"
@@ -25447,7 +25448,7 @@ basis = "The complete supplied instruction is headed Taken from a work entitled,
 id = "work.nicene-and-post-nicene-fathers.series-2-volume-10"
 manifest_sha256 = "190e160ad0ebafc395a70b9dd2431e6ffd70ceff391ac84b11f38da504387b6a"
 status = "partial"
-basis = "The acquired complete CCEL volume identifies selected works and letters of Ambrose; the De excessu constituent is separately registered and bounded."
+basis = "The complete CCEL volume identifies selected works and letters of Ambrose. De excessu and De mysteriis are separately registered with their exact constituent bounds."
 unresolved = "The other selected works and letters have not been enumerated in this containment review. Acquisition of the entire offered volume does not assert inspection of all its works."
 
 [[containers.constituents]]
@@ -25457,6 +25458,14 @@ work_id = "work.ambrose.de-excessu-fratris-satyri"
 whole = true
 locator = "CCEL NPNF II/10 acquired 2026-10-13, physical lines 17092–20390"
 basis = "Segment segment.ambrose.de-excessu-fratris-satyri.ccel-web-2026-10-13.complete-work includes the introduction, both books and supplied notes."
+
+[[containers.constituents]]
+author = "Ambrose of Milan"
+title = "De mysteriis"
+work_id = "work.ambrose.de-mysteriis"
+whole = true
+locator = "CCEL NPNF II/10, physical lines 32685–33589, before Two Books Concerning Repentance at 33593."
+basis = "The exact complete-work segment segment.ambrose.de-mysteriis.1896-npnf2-10-ccel.complete-work includes the printed editorial introduction, nine chapters, §§1–59 and attached notes. The natural-unit text is checked in the separate CCEL expression."
 
 [[not_containers]]
 id = "artifact.anonymous-supplement-compiler.supplementum-tertiae-partis.english-dominicans-1922-questions-87-99.ia-ocr-21251eee"
@@ -66269,6 +66278,13 @@ work_id = "work.augustine.quaestiones-euangeliorum"
 locator = "Matthew 13:25–33 and 24:20–32, selected quotations only"
 basis = "The named Questions I.10–12 and I.37–39 were compared with the held Latin. Discontiguous extracts retain individual passage records."
 
+[[containers.constituents]]
+author = "Ambrose of Milan"
+title = "Expositio Evangelii secundum Lucam"
+work_id = "work.ambrose.expositio-evangelii-secundum-lucam"
+locator = "Matthew 1:3–6, the Ambrose rubric on Ruth, lines 89–91 in the Oxford English chapter text"
+basis = "The compiler’s excerpt translates Ambrose III.30 from the question about a Moabite marriage through Ruth as a figure of the entry of the Gentiles. The original and the English excerpt each have a passage record."
+
 [[containers]]
 id = "work.thomas-aquinas.catena-aurea-in-marcum"
 manifest_sha256 = "a0f9269884bf883d5bc39caaf5a47457fb252828f566d8b0849e1e5804418716"
@@ -66325,6 +66341,167 @@ status = "unresolved"
 basis = "Work description: 'The official issue prints the confirmed proper texts for Saints John XXIII and John Paul II.' Restricted 8-page PDF artifact notes inspection of the Roman Missal heading and Collect."
 unresolved = "Restricted conference periodical issue; its individual newsletter items and appended confirmed liturgical texts are not separately enumerated as constituent works."
 
+[[containers]]
+id = "work.english-college-of-douay.douay-rheims-bible"
+manifest_sha256 = "33a0a06dd333ec0a2105e8904a7383b02cfeddcd7c3149f102704a6b95fa0dbc"
+status = "partial"
+basis = "The Gutenberg 1581 edition of this work (artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.gutenberg-text-7d10da78) distinguishes the Douay-Rheims Scripture from the accompanying annotations. The annotations from Genesis through the Second Book of Kings (2 Samuel), and those on Amos and Jonah, are separately registered under Richard Challoner."
+unresolved = "This entry identifies the annotations in the first ten books and the books of Amos and Jonah. Other books and the original-spelling appendix material are outside this review."
+
+[[containers.constituents]]
+author = "Richard Challoner"
+title = "Annotations to the Douay Old Testament"
+work_id = "work.richard-challoner.old-testament-annotations"
+locator = "The verse notes in Genesis through the end of the Second Book of Kings, plus Amos and Jonah, in eBook 1581. The book-specific segments identify the physical lines."
+basis = "The numbered verses in the original delivery and the separately numbered notes of the American edition identify these as commentary. The holder’s edition record identifies the mixed-printing electronic witness."
+
+[[containers]]
+id = "artifact.augustine.quaestiones-in-heptateuchum.zycha-csel-28-2-1895.harvard-google-pdf-d03c5ca0"
+manifest_sha256 = "1640b2926fd0e42b329a4ffc2c4c2f6a72ded7bc34d1431d450f284b259cd5e8"
+status = "resolved"
+basis = "The 1895 work title page (https://archive.org/details/corpusscriptoru31wissgoog/page/n11/mode/1up) lists two works by Augustine, Quaestionum in Heptateuchum libri VII and Adnotationum in Iob liber unus. This registered remote facsimile contains both."
+
+[[containers.constituents]]
+author = "Augustine of Hippo"
+title = "Quaestiones in Heptateuchum"
+work_id = "work.augustine.quaestiones-in-heptateuchum"
+whole = true
+locator = "Printed pp. 3–506 (scan leaves n37–n540)."
+basis = "The main text opens under Quaestionum in Heptateuchum libri VII, Liber primus, Quaest. de Genesi (n37). Book VII ends with the final question on Judges, LVI, and its closing Amen on printed p. 506 (n540)."
+
+[[containers.constituents]]
+author = "Augustine of Hippo"
+title = "Adnotationes in Iob"
+whole = true
+locator = "Printed pp. 509–628 (scan leaves n543–n662)."
+basis = "The second work opens under Adnotationum in Iob liber unus on p. 509 (https://archive.org/details/corpusscriptoru31wissgoog/page/n543/mode/1up). Its closing Amen and the witnesses' explicit occur on p. 628 (https://archive.org/details/corpusscriptoru31wissgoog/page/n662/mode/1up). This is a facsimile locator for the work; no Job passage text has been registered from it."
+
+[[containers]]
+id = "work.john-allen-giles.complete-works-of-venerable-bede-volume-8"
+manifest_sha256 = "86b6bdceb1522c9707b549f7f79977bc2f12bd3c030cc972fb2a6e170ac4d1ad"
+status = "partial"
+basis = "The 1844 title and English preface identify the collection and its contents. The constituent named here was traced through its heading and final Amen."
+unresolved = "The remaining works in this volume have not been surveyed for this record."
+
+[[containers.constituents]]
+author = "Bede the Venerable"
+title = "In Regum librum XXX quaestiones"
+work_id = "work.bede.in-regum-librum-xxx-quaestiones"
+whole = true
+locator = "Giles, vol. VIII, pp. 232–261 (PDF pp. 246–275; IA leaves n245–274)."
+basis = "The whole-work segment begins with the title and Bede’s letter to Nothhelm, continues through the numbered replies, and ends at Amen on p. 261. The separately transcribed questions are individually registered."
+
+[[containers]]
+id = "artifact.augustine.de-genesi-ad-litteram-imperfectus-liber.zycha-csel-28-1-1894.harvard-google-pdf-981b8d40"
+manifest_sha256 = "c0c12ccc42b93e6cd8f77d4092b2f692bc8665e8bcba96a4d057bb973342ce7c"
+status = "resolved"
+basis = "The volume title lists Augustine’s twelve-book commentary with its capitula, the unfinished book, and the seven books on the idioms of the Heptateuch. The Harvard scan preserves all three works."
+
+[[containers.constituents]]
+author = "Augustine of Hippo"
+title = "De Genesi ad litteram"
+work_id = "work.augustine.de-genesi-ad-litteram"
+whole = true
+locator = "First constituent and its capitula, through printed p. 456 (scan n482)."
+basis = "The volume title lists the twelve books and their capitula. The printed explicit on p. 456 names the twelfth book at the close of its capitula."
+
+[[containers.constituents]]
+author = "Augustine of Hippo"
+title = "De Genesi ad litteram imperfectus liber"
+work_id = "work.augustine.de-genesi-ad-litteram-imperfectus-liber"
+whole = true
+locator = "Printed pp. 457–503, scan n483–n529. Prose begins on p. 459."
+basis = "The separate title, first sentence and closing words about James 3:9 with the witnesses’ explicit are visible in the Harvard copy."
+
+[[containers.constituents]]
+author = "Augustine of Hippo"
+title = "Locutionum in Heptateuchum libri septem"
+work_id = "work.augustine.locutiones-in-heptateuchum"
+whole = true
+locator = "Printed pp. 505–629 (scan leaves n531–n655)."
+basis = "The third title at n531 names the seven books. The last printing page, p. 629, ends with the sixty-fourth entry on Judges and records the explicit of the seventh book. This is an independently named work in the book-level discovery register."
+
+[[containers]]
+id = "work.ambrose.opera-csel-32-2"
+manifest_sha256 = "681c9c13f311fcb45fb60db05e02db0c5d3f568463ef7037718e7e383a7f1c73"
+status = "partial"
+basis = "Named constituents below have independently checked titles, beginnings and endings in artifact.ambrose.opera-csel-32-2.1897-schenkl.harvard-google-pdf-924ff27b. Each locator states the correct mapping for its part of the scan."
+unresolved = "The remaining works named in the volume await individual checks of their titles and boundaries. The historical title does not adjudicate disputed authorship."
+
+[[containers.constituents]]
+author = "Ambrose of Milan"
+title = "De Ioseph"
+work_id = "work.ambrose.de-ioseph"
+whole = true
+locator = "Title on leaf n129, body pp. 73–122, scan leaves n131–n180."
+basis = "The first line is Sanctorum uita ceteris norma uiuendi est. Section 85 ends with patrem uestrum and the apparatus gives manuscript explicits. The next leaf is De patriarchis. https://archive.org/details/corpusscriptoru13wiengoog/page/n131/mode/1up and https://archive.org/details/corpusscriptoru13wiengoog/page/n180/mode/1up."
+
+[[containers.constituents]]
+author = "Ambrose of Milan"
+title = "De patriarchis"
+work_id = "work.ambrose.de-patriarchis"
+whole = true
+locator = "Title on leaf n181, body pp. 125–160, scan leaves n183–n218."
+basis = "The first line is Primum omnium quantam discimus. Section 59 ends with ego plantaui, Apollo rigauit and the apparatus gives manuscript explicits. The next leaf is De fuga saeculi. https://archive.org/details/corpusscriptoru13wiengoog/page/n183/mode/1up and https://archive.org/details/corpusscriptoru13wiengoog/page/n218/mode/1up."
+
+[[containers.constituents]]
+author = "Ambrose of Milan"
+title = "De Tobia"
+work_id = "work.ambrose.de-tobia"
+whole = true
+locator = "Title p. 517 (leaf n587). Main text pp. 519–573 (n589–n643)."
+basis = "Schenkl identifies the separate title. Section 1 begins Lecto prophetico libro; §93 ends et usura perpetua. The colophon appears in the critical apparatus. https://archive.org/details/corpusscriptoru13wiengoog/page/n587/mode/1up https://archive.org/details/corpusscriptoru13wiengoog/page/n643/mode/1up"
+
+[[containers.constituents]]
+author = "Ambrose of Milan"
+title = "De interpellatione Iob et David"
+work_id = "work.ambrose.de-interpellatione-iob-et-david"
+whole = true
+locator = "Title p. 209 (leaf n267); sigla p. 210; books I–IV pp. 211–296 (n269–n354)."
+basis = "Schenkl prints four book titles and consecutive natural sections within each book. Text begins Multas nobis perturbationes and ends in omnia saecula saeculorum. amen. https://archive.org/details/corpusscriptoru13wiengoog/page/n267/mode/1up https://archive.org/details/corpusscriptoru13wiengoog/page/n354/mode/1up"
+
+[[containers.constituents]]
+author = "Ambrose of Milan"
+title = "De Nabuthae"
+work_id = "work.ambrose.de-nabuthae"
+whole = true
+locator = "Title p. 467 (n535). Sections 1–73 on pp. 469–516 (n537–n586). Pages 496–497 appear twice in this copy. Errata on n645."
+basis = "Schenkl prints the treatise between De Helia and De Tobia. The title leaf, final section and errata were checked in this copy. https://archive.org/details/corpusscriptoru13wiengoog/page/n535/mode/1up https://archive.org/details/corpusscriptoru13wiengoog/page/n586/mode/1up https://archive.org/details/corpusscriptoru13wiengoog/page/n645/mode/1up"
+
+[[containers]]
+id = "work.john-chrysostom.in-genesim-nine-sermon-collection"
+manifest_sha256 = "a57988fa3ffb9bebc99b975b25c222cd7e18d76d51e57d0c81801c49d710b536"
+status = "partial"
+basis = "The complete Greek PDF and bilingual web edition preserve the full editorial sequence of nine."
+unresolved = "The separately delivered later ninth sermon on correction, Abraham and Noah is retained completely in both digital payloads and awaits independent intellectual-work registration."
+
+[[containers.constituents]]
+author = "John Chrysostom"
+title = "Eight sermons on Genesis"
+work_id = "work.john-chrysostom.sermones-in-genesim-octo"
+whole = true
+locator = "PG 54, Greek cols. 581–620, beginning at PDF page 208 and ending on page 247 above the separate notice for sermon IX. Aegean PDF pp. 1–32."
+basis = "Pinakes maps CPG 4410.1–8 to Brottier’s eight texts in SC 433. Migne explains the separate ninth’s much later delivery; its heading is below the end of VIII on the same scan leaf. https://pinakes.irht.cnrs.fr/notices/oeuvre/7894/"
+
+[[containers]]
+id = "work.jacques-paul-migne.patrologia-graeca-volume-54"
+manifest_sha256 = "de5b3e03914e508ffe861e26156c3fd63a1bb073df502a6a27863842add47a7b"
+status = "partial"
+basis = "PG 54 entire printed volume. The 1859 title leaf is on PDF page 9."
+unresolved = "Other constituents in PG 54, including the separate series of sixty-seven homilies and the editorial ninth sermon, are not signed off by this row."
+
+[[containers.constituents]]
+author = "John Chrysostom"
+title = "Eight sermons on Genesis"
+work_id = "work.john-chrysostom.sermones-in-genesim-octo"
+whole = true
+locator = "PG 54, Greek cols. 581–620, beginning at PDF page 208 and ending on page 247 above the separate notice for sermon IX. Aegean PDF pp. 1–32."
+basis = "Pinakes maps CPG 4410.1–8 to Brottier’s eight texts in SC 433. Migne explains the separate ninth’s much later delivery; its heading is below the end of VIII on the same scan leaf. https://pinakes.irht.cnrs.fr/notices/oeuvre/7894/"
+
+[[not_containers]]
+id = "artifact.ambrose.de-noe.1896-schenkl-csel-32-1.facsimile-leaf-inventory-d02d8915"
+manifest_sha256 = "74d6013a62374d270aac18ffc92090954dd9a63fcfcc952d0185d8b323e99352"
+reason = "This 87-leaf index identifies two title pages and the 85 body pages of De Noe. It records a single work’s print witness and does not retain the other works in CSEL 32.1."
 # ---------------------------------------------------------------------------
 # Containers entered 2026-12-03 with the Immaculate Conception monograph's
 # witnesses
@@ -67245,3 +67422,255 @@ author = "Plenary Council of Baltimore (1852)"
 title = "Concilium Plenarium totius Americae Septentrionalis Foederatae, Baltimori habitum anno 1852"
 locator = "bound after the provincial councils from its own title page (PDF p. 313; Baltimore: John Murphy, 1853) and separately paginated: Breve apostolicum 3, Litterae indictionis 5, Acta 7, Decreta 43, Epistola Patrum ad Summum Pontificem 53, Decretum pro synodi confirmatione 56, a decree and two indults 57-59, and two letters of the Prefect of the Congregation de Propaganda Fide 61 and 63"
 basis = "The title page and the 'INDEX ET ORDO RERUM' (PDF p. 377), read on the page images."
+
+[[containers]]
+id = "work.jacques-paul-migne.patrologia-graeca-volume-44"
+manifest_sha256 = "b2e7379c0544dce0369d7dcb36cd9672a458ae3886e17ade754432a316c11e15"
+status = "partial"
+basis = "Two impressions of Migne’s Greek volume, 1858 and 1863, each with printed title and body controls."
+unresolved = "Other constituents of PG 44 remain for separate review."
+
+[[containers.constituents]]
+author = "Gregory of Nyssa"
+title = "De hominis opificio"
+work_id = "work.gregory-of-nyssa.de-hominis-opificio"
+whole = true
+locator = "Greek cols. 125–256. The heading and epigram attributed to Nicetas are on 124–125; the later Faciamus hominem begins at 257."
+basis = "Both impressions and the dedication, all thirty Greek chapters, and the final doxology were checked."
+
+[[containers]]
+id = "work.jacques-paul-migne.patrologia-latina-volume-14"
+manifest_sha256 = "fac6b3b70564b18bc8dc5b04c3f0448990d43600334c8c95e0389d621239a47b"
+status = "partial"
+basis = "The order and boundaries reported for each constituent were checked in the named print copies. The 1845 and 1882 volumes have separate pagination."
+unresolved = "The other works in this collected volume await individual identification and boundary checks."
+
+[[containers.constituents]]
+author = "Ambrose of Milan"
+title = "De Nabuthae"
+work_id = "work.ambrose.de-nabuthae"
+whole = true
+locator = "Paris, 1845, cols. 731–756 (PDF pp. 366–378). Paris, 1882, cols. 765–792 (PDF pp. 383–396)."
+basis = "Each printing opens with the heading for De Nabuthe Jezraelita and ends with accipere mereamur. Both print the Remigius doxology in a note. Each registered segment identifies its own complete-volume facsimile."
+
+[[containers.constituents]]
+author = "Ambrose of Milan"
+title = "De Abraham"
+work_id = "work.ambrose.de-abraham"
+whole = true
+locator = "1845 Paris only; 419B–500A, PDF pp. 210–250 (archive leaves n209–249)."
+basis = "artifact.jacques-paul-migne.patrologia-latina-volume-14.1845-paris.ia-pdf-b7dddf04 (SHA-256 b7dddf04dda771f1b2e56b1863341d5648dacd1785d15812fdd646ed7902260c). Both books and all 187 numbered sections are present. The following printed introduction is separately titled for De Isaac. https://archive.org/details/bim_early-english-books-1641-1700_patrologiae-cursus-completus-_1845_14/page/n209/mode/1up https://archive.org/details/bim_early-english-books-1641-1700_patrologiae-cursus-completus-_1845_14/page/n249/mode/1up"
+
+[[containers.constituents]]
+author = "Ambrose of Milan"
+title = "De paradiso"
+work_id = "work.ambrose.de-paradiso"
+whole = true
+locator = "Paris, 1845, cols. 275–314 (PDF pp. 138–157). Paris, 1882, cols. 291–332 (PDF pp. 146–166)."
+basis = "The opening and final sections were checked in both physical printings. The editorial notice for De Cain et Abel follows the closing paragraph on the last page of each range."
+
+[[containers]]
+id = "work.gaudentius-of-brescia.tractatus"
+manifest_sha256 = "f7cb041e8951b415cd0624d7c5e716e6fc9b2f2a5c08bc3423d5e33c0d47c24c"
+status = "resolved"
+basis = "The two Latin impressions of PL 20 and the collated Latin passage records identify the preface to Benivolus and Sermones I–XXI. Sermo XIX ends at col. 993A and XXI at 1002B. The separately headed poem following XXI falls outside this collection."
+
+[[containers.constituents]]
+author = "Gaudentius of Brescia"
+title = "Praefatio ad Benivolum"
+whole = true
+locator = "PL 20, cols. 827–844, facsimile PDF pp. 1–9."
+basis = "Printed bounds and the complete Latin text are registered at passage.gaudentius-of-brescia.tractatus.2015-leipzig-migne-pl-20.praefatio. https://archive.org/details/bim_early-english-books-1641-1700_patrologiae-cursus-completus-_1845_20/page/n415/mode/1up"
+
+[[containers.constituents]]
+author = "Gaudentius of Brescia"
+title = "Sermo I"
+whole = true
+locator = "PL 20, cols. 843–852, facsimile PDF pp. 9–13."
+basis = "Printed bounds and the complete Latin text are registered at passage.gaudentius-of-brescia.tractatus.2015-leipzig-migne-pl-20.1. https://archive.org/details/bim_early-english-books-1641-1700_patrologiae-cursus-completus-_1845_20/page/n423/mode/1up"
+
+[[containers.constituents]]
+author = "Gaudentius of Brescia"
+title = "Sermo II"
+whole = true
+locator = "PL 20, cols. 852–861, facsimile PDF pp. 13–18."
+basis = "Printed bounds and the complete Latin text are registered at passage.gaudentius-of-brescia.tractatus.2015-leipzig-migne-pl-20.2. https://archive.org/details/bim_early-english-books-1641-1700_patrologiae-cursus-completus-_1845_20/page/n427/mode/1up"
+
+[[containers.constituents]]
+author = "Gaudentius of Brescia"
+title = "Sermo III"
+whole = true
+locator = "PL 20, cols. 861–867, facsimile PDF pp. 18–21."
+basis = "Printed bounds and the complete Latin text are registered at passage.gaudentius-of-brescia.tractatus.2015-leipzig-migne-pl-20.3. https://archive.org/details/bim_early-english-books-1641-1700_patrologiae-cursus-completus-_1845_20/page/n432/mode/1up"
+
+[[containers.constituents]]
+author = "Gaudentius of Brescia"
+title = "Sermo IV"
+whole = true
+locator = "PL 20, cols. 867–871, facsimile PDF pp. 21–23."
+basis = "Printed bounds and the complete Latin text are registered at passage.gaudentius-of-brescia.tractatus.2015-leipzig-migne-pl-20.4. https://archive.org/details/bim_early-english-books-1641-1700_patrologiae-cursus-completus-_1845_20/page/n435/mode/1up"
+
+[[containers.constituents]]
+author = "Gaudentius of Brescia"
+title = "Sermo V"
+whole = true
+locator = "PL 20, cols. 871–877, facsimile PDF pp. 23–26."
+basis = "Printed bounds and the complete Latin text are registered at passage.gaudentius-of-brescia.tractatus.2015-leipzig-migne-pl-20.5. https://archive.org/details/bim_early-english-books-1641-1700_patrologiae-cursus-completus-_1845_20/page/n437/mode/1up"
+
+[[containers.constituents]]
+author = "Gaudentius of Brescia"
+title = "Sermo VI"
+whole = true
+locator = "PL 20, cols. 877–881, facsimile PDF pp. 26–28."
+basis = "Printed bounds and the complete Latin text are registered at passage.gaudentius-of-brescia.tractatus.2015-leipzig-migne-pl-20.6. https://archive.org/details/bim_early-english-books-1641-1700_patrologiae-cursus-completus-_1845_20/page/n440/mode/1up"
+
+[[containers.constituents]]
+author = "Gaudentius of Brescia"
+title = "Sermo VII"
+whole = true
+locator = "PL 20, cols. 881–886, facsimile PDF pp. 28–30."
+basis = "Printed bounds and the complete Latin text are registered at passage.gaudentius-of-brescia.tractatus.2015-leipzig-migne-pl-20.7. https://archive.org/details/bim_early-english-books-1641-1700_patrologiae-cursus-completus-_1845_20/page/n442/mode/1up"
+
+[[containers.constituents]]
+author = "Gaudentius of Brescia"
+title = "Sermo VIII"
+whole = true
+locator = "PL 20, cols. 886–898, facsimile PDF pp. 30–36."
+basis = "Printed bounds and the complete Latin text are registered at passage.gaudentius-of-brescia.tractatus.2015-leipzig-migne-pl-20.8. https://archive.org/details/bim_early-english-books-1641-1700_patrologiae-cursus-completus-_1845_20/page/n444/mode/1up"
+
+[[containers.constituents]]
+author = "Gaudentius of Brescia"
+title = "Sermo IX"
+whole = true
+locator = "PL 20, cols. 898–912, facsimile PDF pp. 36–43."
+basis = "Printed bounds and the complete Latin text are registered at passage.gaudentius-of-brescia.tractatus.2015-leipzig-migne-pl-20.9. https://archive.org/details/bim_early-english-books-1641-1700_patrologiae-cursus-completus-_1845_20/page/n450/mode/1up"
+
+[[containers.constituents]]
+author = "Gaudentius of Brescia"
+title = "Sermo X"
+whole = true
+locator = "PL 20, cols. 912–920, facsimile PDF pp. 43–47."
+basis = "Printed bounds and the complete Latin text are registered at passage.gaudentius-of-brescia.tractatus.2015-leipzig-migne-pl-20.10. https://archive.org/details/bim_early-english-books-1641-1700_patrologiae-cursus-completus-_1845_20/page/n457/mode/1up"
+
+[[containers.constituents]]
+author = "Gaudentius of Brescia"
+title = "Sermo XI"
+whole = true
+locator = "PL 20, cols. 920–927, facsimile PDF pp. 47–51."
+basis = "Printed bounds and the complete Latin text are registered at passage.gaudentius-of-brescia.tractatus.2015-leipzig-migne-pl-20.11. https://archive.org/details/bim_early-english-books-1641-1700_patrologiae-cursus-completus-_1845_20/page/n461/mode/1up"
+
+[[containers.constituents]]
+author = "Gaudentius of Brescia"
+title = "Sermo XII"
+whole = true
+locator = "PL 20, cols. 928–932, facsimile PDF pp. 51–53."
+basis = "Printed bounds and the complete Latin text are registered at passage.gaudentius-of-brescia.tractatus.2015-leipzig-migne-pl-20.12. https://archive.org/details/bim_early-english-books-1641-1700_patrologiae-cursus-completus-_1845_20/page/n465/mode/1up"
+
+[[containers.constituents]]
+author = "Gaudentius of Brescia"
+title = "Sermo XIII"
+whole = true
+locator = "PL 20, cols. 933–943, facsimile PDF pp. 54–59."
+basis = "Printed bounds and the complete Latin text are registered at passage.gaudentius-of-brescia.tractatus.2015-leipzig-migne-pl-20.13. https://archive.org/details/bim_early-english-books-1641-1700_patrologiae-cursus-completus-_1845_20/page/n468/mode/1up"
+
+[[containers.constituents]]
+author = "Gaudentius of Brescia"
+title = "Sermo XIV"
+whole = true
+locator = "PL 20, cols. 943–948, facsimile PDF pp. 59–61."
+basis = "Printed bounds and the complete Latin text are registered at passage.gaudentius-of-brescia.tractatus.2015-leipzig-migne-pl-20.14. https://archive.org/details/bim_early-english-books-1641-1700_patrologiae-cursus-completus-_1845_20/page/n473/mode/1up"
+
+[[containers.constituents]]
+author = "Gaudentius of Brescia"
+title = "Sermo XV"
+whole = true
+locator = "PL 20, cols. 948–955, facsimile PDF pp. 61–65."
+basis = "Printed bounds and the complete Latin text are registered at passage.gaudentius-of-brescia.tractatus.2015-leipzig-migne-pl-20.15. https://archive.org/details/bim_early-english-books-1641-1700_patrologiae-cursus-completus-_1845_20/page/n475/mode/1up"
+
+[[containers.constituents]]
+author = "Gaudentius of Brescia"
+title = "Sermo XVI"
+whole = true
+locator = "PL 20, cols. 955–959, facsimile PDF pp. 65–67."
+basis = "Printed bounds and the complete Latin text are registered at passage.gaudentius-of-brescia.tractatus.2015-leipzig-migne-pl-20.16. https://archive.org/details/bim_early-english-books-1641-1700_patrologiae-cursus-completus-_1845_20/page/n479/mode/1up"
+
+[[containers.constituents]]
+author = "Gaudentius of Brescia"
+title = "Sermo XVII"
+whole = true
+locator = "PL 20, cols. 959–971, facsimile PDF pp. 67–73."
+basis = "Printed bounds and the complete Latin text are registered at passage.gaudentius-of-brescia.tractatus.2015-leipzig-migne-pl-20.17. https://archive.org/details/bim_early-english-books-1641-1700_patrologiae-cursus-completus-_1845_20/page/n481/mode/1up"
+
+[[containers.constituents]]
+author = "Gaudentius of Brescia"
+title = "Sermo XVIII"
+whole = true
+locator = "PL 20, cols. 971–981, facsimile PDF pp. 73–78."
+basis = "Printed bounds and the complete Latin text are registered at passage.gaudentius-of-brescia.tractatus.2015-leipzig-migne-pl-20.18. https://archive.org/details/bim_early-english-books-1641-1700_patrologiae-cursus-completus-_1845_20/page/n487/mode/1up"
+
+[[containers.constituents]]
+author = "Gaudentius of Brescia"
+title = "Sermo XIX"
+whole = true
+locator = "PL 20, cols. 981–993, facsimile PDF pp. 78–84."
+basis = "Printed bounds and the complete Latin text are registered at passage.gaudentius-of-brescia.tractatus.2015-leipzig-migne-pl-20.19. https://archive.org/details/bim_early-english-books-1641-1700_patrologiae-cursus-completus-_1845_20/page/n492/mode/1up"
+
+[[containers.constituents]]
+author = "Gaudentius of Brescia"
+title = "Sermo XX"
+whole = true
+locator = "PL 20, cols. 993–997, facsimile PDF pp. 84–86."
+basis = "Printed bounds and the complete Latin text are registered at passage.gaudentius-of-brescia.tractatus.2015-leipzig-migne-pl-20.20. https://archive.org/details/bim_early-english-books-1641-1700_patrologiae-cursus-completus-_1845_20/page/n498/mode/1up"
+
+[[containers.constituents]]
+author = "Gaudentius of Brescia"
+title = "Sermo XXI"
+whole = true
+locator = "PL 20, cols. 997–1002, facsimile PDF pp. 86–88."
+basis = "Printed bounds and the complete Latin text are registered at passage.gaudentius-of-brescia.tractatus.2015-leipzig-migne-pl-20.21. https://archive.org/details/bim_early-english-books-1641-1700_patrologiae-cursus-completus-_1845_20/page/n500/mode/1up"
+
+[[containers]]
+id = "work.ambrose.opera-csel-32-1"
+manifest_sha256 = "d6596a4233927ed400a1af5912694985b4c3270f03640b207abdf4ea5eedf05c"
+status = "partial"
+basis = "The first fascicle and the bound volume have separate title pages and pagination. Each work listed here has checked physical boundaries."
+unresolved = "The table of contents includes other treatises. The later treatises beginning with De Abraham appear only in the bound volume."
+
+[[containers.constituents]]
+author = "Ambrose of Milan"
+title = "De paradiso"
+work_id = "work.ambrose.de-paradiso"
+whole = true
+locator = "Printed pp. 263–336. The first fascicle (1896) occupies PDF pp. 272–345 in both registered copies. The 1897 binding occupies PDF pp. 354–427."
+basis = "The work title and sigla precede the biblical lemma and sections 1–77. De Cain et Abel begins on the next leaf. https://archive.org/download/csel-32-1/AMBROSIUS%20CSEL%2032%2C%201%20%281897%29.pdf#page=354 https://archive.org/download/corpusscriptoru00wissgoog/corpusscriptoru00wissgoog.pdf#page=272"
+
+[[containers.constituents]]
+author = "Ambrose of Milan"
+title = "De Cain et Abel"
+work_id = "work.ambrose.de-cain-et-abel"
+whole = true
+locator = "Printed pp. 337–409. First fascicle (1896), PDF pp. 346–418; bound 1897 volume, PDF pp. 428–500."
+basis = "Work title, sigla, I.1–47 and II.1–38 in each issue. The 1897 text starts on PDF p. 430, and II starts on p. 468. artifact.ambrose.opera-csel-32-1.1897-schenkl.ia-pdf-b00db374 artifact.ambrose.opera-csel-32-1.1896-schenkl-fascicle-1.ia-pdf-34f12c93 https://archive.org/download/csel-32-1/AMBROSIUS%20CSEL%2032%2C%201%20%281897%29.pdf#page=430 https://archive.org/download/corpusscriptoru00wissgoog/corpusscriptoru00wissgoog.pdf#page=348"
+
+[[containers]]
+id = "work.john-j-savage.fathers-of-the-church-42"
+manifest_sha256 = "d2f89c34792cdb0868a1c3e83a078ae09c861fdddfd8cff44f4a3785547d5477"
+status = "partial"
+basis = "The original volume collects Savage’s translations of Hexameron, Paradise, and Cain and Abel. Each registered row identifies the boundaries of a translation."
+unresolved = "Constituent coverage is being checked against the three titles on the printed title page."
+
+[[containers.constituents]]
+author = "Ambrose of Milan"
+title = "Paradise"
+work_id = "work.ambrose.de-paradiso"
+whole = true
+locator = "Original New York edition, pp. 287–356 (PDF pp. 303–372)."
+basis = "The English text and translator’s footnotes follow the fifteen chapters to the end of section 77. https://archive.org/download/fathersofthechur027571mbp/fathersofthechur027571mbp.pdf#page=303"
+
+[[containers.constituents]]
+author = "Ambrose of Milan"
+title = "De Cain et Abel"
+work_id = "work.ambrose.de-cain-et-abel"
+whole = true
+locator = "Savage’s original 1961 edition, pp. 359–437; PDF pp. 375–453."
+basis = "Complete 85-section English, Book I printed pp. 359–400 and Book II pp. 401–437. artifact.john-j-savage.fathers-of-the-church-42.1961-new-york.ia-pdf-b9adc061 https://archive.org/download/fathersofthechur027571mbp/fathersofthechur027571mbp.pdf#page=375"

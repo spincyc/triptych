@@ -1,0 +1,2336 @@
+{
+  "schema": "triptych-commentary-acquisition/v1",
+  "audited_on": "2026-12-03",
+  "subject": "Numbers whole-work catalogue discovery",
+  "selection": "Inspected all 67 pre-audit Numbers queue identities, the complete numerical Sources Chrétiennes catalogue, the pinned CSEL work-title enumeration and selected documentary sources. Includes independent verification of already-listed leads.",
+  "catalogues": [
+    {
+      "id": "sc-series",
+      "title": "Institut des Sources Chrétiennes / Éditions du Cerf, Liste des publications",
+      "edition": "March 2025 complete numerical catalogue",
+      "url": "https://sourceschretiennes.org/sites/default/files/documents/sc_liste_numerique_13.pdf",
+      "checked_on": "2026-12-03",
+      "query": "Extract all pages and inspect title matches and continuations for nombres|in numer|heptateu|octateu|balaam|bileam|balaac|barnab|fuga saeculi|moysis; compare individual titles, editors and series relationships."
+    },
+    {
+      "id": "csel-catalogue",
+      "title": "Open Greek and Latin, Leipzig CSEL digital work catalogue",
+      "edition": "Pinned Git tree 2813e3a52b4206df0324299e5110e5bd0d95cee4",
+      "url": "https://github.com/OpenGreekAndLatin/csel-dev/tree/2813e3a52b4206df0324299e5110e5bd0d95cee4/data",
+      "checked_on": "2026-12-03",
+      "query": "Inspect 264 work titles across 67 author groups against nombres|in numer|heptateu|octateu|balaam|bileam|balaac|barnab|fuga saeculi|moysis and read the identified work-specific primary sources.",
+      "matched_titles": [
+        {
+          "urn": "urn:cts:latinLit:stoa0022.stoa029",
+          "title": "De Fuga Saeculi",
+          "catalogue": "https://github.com/OpenGreekAndLatin/csel-dev/tree/2813e3a52b4206df0324299e5110e5bd0d95cee4/data/stoa0022/stoa029/__cts__.xml"
+        },
+        {
+          "urn": "urn:cts:latinLit:stoa0040.stoa070",
+          "title": "Locutiones in Heptateuchum",
+          "catalogue": "https://github.com/OpenGreekAndLatin/csel-dev/tree/2813e3a52b4206df0324299e5110e5bd0d95cee4/data/stoa0040/stoa070/__cts__.xml"
+        },
+        {
+          "urn": "urn:cts:latinLit:stoa0040.stoa074",
+          "title": "Quaestiones in Heptateuchum",
+          "catalogue": "https://github.com/OpenGreekAndLatin/csel-dev/tree/2813e3a52b4206df0324299e5110e5bd0d95cee4/data/stoa0040/stoa074/__cts__.xml"
+        },
+        {
+          "urn": "urn:cts:latinLit:stoa0104c.stoa001",
+          "title": "Heptateuchos",
+          "catalogue": "https://github.com/OpenGreekAndLatin/csel-dev/tree/2813e3a52b4206df0324299e5110e5bd0d95cee4/data/stoa0104c/stoa001/__cts__.xml"
+        }
+      ]
+    },
+    {
+      "id": "heptateuchos",
+      "title": "Open Greek and Latin, Cyprianus Gallus, Heptateuchos",
+      "edition": "Rudolf Peiper, CSEL 23 (1891); Leipzig TEI stoa0104c.stoa001.opp-lat1",
+      "url": "https://raw.githubusercontent.com/OpenGreekAndLatin/csel-dev/2813e3a52b4206df0324299e5110e5bd0d95cee4/data/stoa0104c/stoa001/stoa0104c.stoa001.opp-lat1.xml",
+      "checked_on": "2026-12-03",
+      "query": "Inspect the Numbers heading, first and last numbered lines, and neighboring book boundaries.",
+      "sha256": "669eccf78a3ece38bad11e261aedd8630ef72b1af65331d3bea7ba4d3324b2a3"
+    },
+    {
+      "id": "barn",
+      "title": "Epistle of Barnabas, Ante-Nicene Fathers 1, Roberts and Donaldson",
+      "edition": "Historical English translation, New Advent revised delivery",
+      "url": "https://www.newadvent.org/fathers/0124.htm",
+      "checked_on": "2026-12-03",
+      "query": "Read complete chapters VII and VIII, distinguish the two goats and red heifer, and check the byline.",
+      "sha256": "3fd5695e7a9ea68dc7c9022ace4a4194d591a33a35f6367e2cb79448cba7e7d9"
+    },
+    {
+      "id": "bl",
+      "title": "British Library, Archives and Manuscripts Catalogue, Add MS 43725",
+      "edition": "Codex Sinaiticus, main British Library portion",
+      "url": "https://searcharchives.bl.uk/catalog/032-002169711",
+      "checked_on": "2026-12-03",
+      "query": "Check that the institution inventories the Epistle of Barnabas as a separate work alongside the other codex constituents.",
+      "sha256": "dc9b42d62631ea27f49bcd226793d1334750e1101d53fbbe1e2594f46d58e834"
+    },
+    {
+      "id": "bnfnum",
+      "title": "Bibliothèque nationale de France, FRBNF37742410",
+      "edition": "Origène, Homélies sur les Nombres, III, SC 461, Paris, 2001",
+      "url": "https://catalogue.bnf.fr/ark:/12148/cb377424108",
+      "checked_on": "2026-12-03",
+      "query": "Compare the last homily number and the attribution of the Latin version to Rufinus, edition text to W. A. Baehrens, and modern edition to Louis Doutreleau.",
+      "sha256": "83bae6035566c115238d2c3ca43271b60870fde7519fccd7442ee4bbab6e3d60"
+    },
+    {
+      "id": "scnum",
+      "title": "Éditions du Cerf, SC 461",
+      "edition": "Homélies sur les Nombres, III, homilies XX–XXVIII",
+      "url": "https://www.editionsducerf.fr/librairie/sc-461-homelies-sur-les-nombres-iii/",
+      "checked_on": "2026-12-03",
+      "query": "Check the actual publisher entry against the truncated final range in the March 2025 general catalogue.",
+      "sha256": "83a774c3938a28da64e5d7499d7a7adaf0b5d6a7d569d51c53fe04e40fcb8adb"
+    },
+    {
+      "id": "cselamb",
+      "title": "Leipzig digital CSEL, Ambrosius, De fuga saeculi",
+      "edition": "Schenkl, CSEL 32.2; Latin digital text stoa0022.stoa029.opp-lat1",
+      "url": "https://raw.githubusercontent.com/OpenGreekAndLatin/csel-dev/2813e3a52b4206df0324299e5110e5bd0d95cee4/data/stoa0022/stoa029/stoa0022.stoa029.opp-lat1.xml",
+      "checked_on": "2026-12-03",
+      "query": "Read section 5 on six refuge cities and the four questions about the Levites, number, distribution and high priest’s death, then follow the answers in subsequent sections.",
+      "sha256": "8668fc1ff6fdaf5d13d351d08a7304a624b633555381cdaeb4b3add8625e48c6"
+    },
+    {
+      "id": "clement",
+      "title": "Clement of Rome, first letter to the Corinthians",
+      "edition": "John Keith, ANF 9, Buffalo, 1896, chapter XLIII",
+      "url": "https://www.newadvent.org/fathers/1010.htm",
+      "checked_on": "2026-12-03",
+      "query": "Read the account of the sealed and blossoming rods and its explicitly stated rationale in the dispute about priestly service.",
+      "sha256": "3369de31345faddb272d08e90d8d47b8a5bc8f9005bca2f2c7bda2f9332700d6"
+    },
+    {
+      "id": "cypr",
+      "title": "Cyprian of Carthage, The Unity of the Catholic Church",
+      "edition": "Robert Ernest Wallis, ANF 5, treatise I, §18",
+      "url": "https://www.newadvent.org/fathers/050701.htm",
+      "checked_on": "2026-12-03",
+      "query": "Read the account of Korah, Dathan, Abiram and the 250 men. Check the explanation Cyprian draws concerning ecclesial division.",
+      "sha256": "bf877a3df1d3f8bf930080a3b74f824bab366221d1da29ead296348252666492"
+    }
+  ],
+  "catalogue_leads": [
+    {
+      "author": "Origen",
+      "title": "Homiliae in Numeros",
+      "aliases": [
+        "Homilies on Numbers",
+        "In Numeros homiliae XXVIII"
+      ],
+      "bibliographic_locator": "SC 415 I–X, 442 XI–XIX, 461 XX–XXVIII. Earlier SC 29. BnF FRBNF37742410 and the individual 461 publisher page identify the final range.",
+      "coverage_basis": "The general series catalogue misprints the last Roman numeral as XXIII. The specific title record and publisher both give XXVIII, establishing 28 homilies on Numbers.",
+      "identity_limit": "The existing Origen author forms and homily titles require identity review. Four series numbers represent editions/volumes, and Rufinus supplied the Latin version.",
+      "rights_limit": "The French critical edition and translation have no established reuse grant here. Check the historical printing independently.",
+      "next_action": "Check Baehrens’s early printed Latin expression independently, recover all 28 native homilies and review separately from the Greek fragments and modern translations.",
+      "source_ids": [
+        "sc-series",
+        "scnum",
+        "bnfnum"
+      ],
+      "token": "Num"
+    },
+    {
+      "author": "Ambrose of Milan",
+      "title": "De fuga saeculi",
+      "aliases": [
+        "Flight from the World",
+        "On Fleeing the World"
+      ],
+      "bibliographic_locator": "Schenkl, CSEL 32.2, De fuga saeculi, especially §5; Leipzig TEI stoa0022.stoa029.opp-lat1.",
+      "coverage_basis": "Section 5 quotes the rule for refuge cities and explicitly asks why six Levitical cities, why three on each side of the Jordan and why residence lasts until the high priest dies; compare Numbers 35.",
+      "identity_limit": "An independent Ambrose treatise, distinct from De Ioseph and De patriarchis in the same physical printing. A physical host holding does not by itself provide a verified expression of the constituent.",
+      "rights_limit": "The 1897 Latin printing is public domain in the US. The TEI carries separate digital terms which need expression-specific verification.",
+      "next_action": "Use the known CSEL host and separately numbered section roster to collate the entire Latin text, then locate a complete and usable English witness.",
+      "source_ids": [
+        "csel-catalogue",
+        "cselamb"
+      ],
+      "token": "Num"
+    },
+    {
+      "author": "Clement of Rome",
+      "title": "Epistula ad Corinthios",
+      "aliases": [
+        "1 Clement",
+        "First Epistle of Clement to the Corinthians"
+      ],
+      "bibliographic_locator": "John Keith, ANF 9 (1896), chapter XLIII.",
+      "coverage_basis": "Clement explains the selection of Aaron through his budding rod as a measure against strife over the priesthood, compare Numbers 17.",
+      "identity_limit": "Retain the registered work identity and its traditional attribution. The later so-called Second Clement is separately transmitted; the letter’s own elaboration of seals and witnesses does not establish a verse for every detail.",
+      "rights_limit": "The cited historic US English printing is public domain. The website separately credits modern editorial revision. Check the credited printed expression before redistribution.",
+      "next_action": "Identify the complete Greek and English expressions; collate chapter XLIII’s complete argument and map only the biblical treatment.",
+      "source_ids": [
+        "clement"
+      ],
+      "work_id": "work.clement-of-rome.first-epistle-to-the-corinthians",
+      "token": "Num"
+    },
+    {
+      "author": "Cyprian of Carthage",
+      "title": "De catholicae ecclesiae unitate",
+      "aliases": [
+        "De ecclesiae catholicae unitate",
+        "The Unity of the Catholic Church"
+      ],
+      "bibliographic_locator": "Robert Ernest Wallis, ANF 5, Treatise I, §18.",
+      "coverage_basis": "Cyprian explains the punishment of Korah, Dathan and Abiram and the fire consuming the 250 associated men in Numbers 16 as an argument about ecclesial concord.",
+      "identity_limit": "The individual Latin treatise and English treatise number describe different naming layers. Compare competing recensions at work level and distinguish Cyprian of Carthage from Cyprianus Gallus.",
+      "rights_limit": "The cited historic US English printing is public domain. The website separately credits modern editorial revision. Check the credited printed expression before redistribution.",
+      "next_action": "Inspect a complete historical Latin witness and its recension, compare the full translation, then map the specific episodes in Numbers alongside the surrounding argument.",
+      "source_ids": [
+        "cypr"
+      ],
+      "token": "Num"
+    },
+    {
+      "author": "Cyprianus Gallus",
+      "title": "Heptateuchos",
+      "aliases": [
+        "Heptateuchus",
+        "Cypriani Galli poetae Heptateuchos"
+      ],
+      "bibliographic_locator": "Peiper, CSEL 23, stoa0104c.stoa001.opp-lat1, textpart n=num, native lines 1–777.",
+      "coverage_basis": "The Latin poem includes a separate Numbers constituent with these verified line numbers. Inspect the poem to identify actual interpretation.",
+      "identity_limit": "This is the same seven-book poem previously catalogued under Genesis and Exodus. Keep Cyprianus Gallus distinct from Cyprian of Carthage and the Augustinian Heptateuch works.",
+      "rights_limit": "Historical Latin print; inspect the rights of the specific digital expression before distribution.",
+      "next_action": "Compare the complete poem with the printed witness and check standing, literary genre and exegetical units before recording verse extents.",
+      "source_ids": [
+        "heptateuchos",
+        "csel-catalogue"
+      ],
+      "token": "Num"
+    },
+    {
+      "author": "Anonymous (transmitted under the name of Barnabas)",
+      "title": "Epistula Barnabae",
+      "aliases": [
+        "Epistle of Barnabas"
+      ],
+      "bibliographic_locator": "Epistula Barnabae, chapter VIII, Roberts and Donaldson, ANF 1. Codex Sinaiticus also contains the Greek letter (BL Add MS 43725).",
+      "coverage_basis": "Chapter VIII interprets the slaughter, burning, ashes, hyssop and sprinkling of the red heifer; compare Numbers 19. Distinguish the letter’s extra-biblical details.",
+      "identity_limit": "The existing work is anonymous and transmitted under the name of Barnabas. The manuscript and English edition establish separate expression evidence; they do not establish apostolic authorship.",
+      "rights_limit": "The cited historic US English printing is public domain. The website separately credits modern editorial revision. Check the credited printed expression before redistribution.",
+      "next_action": "Review the registered expression and native chapter VIII, establish the scope of the anonymous author, and collate the complete Greek and English separately.",
+      "source_ids": [
+        "bl",
+        "barn"
+      ],
+      "work_id": "work.anonymous.epistle-of-barnabas",
+      "token": "Num"
+    }
+  ],
+  "queue_review": {
+    "command": "tools/commentary-work-index queue --book Num --json",
+    "scope": "Snapshot taken during preparation of the 3,047-fragment checkpoint, before these new leads. Rerun for current decisions.",
+    "totals": {
+      "actions": {
+        "enumerate-native-units": 1,
+        "inspect-located-witness": 3,
+        "inspect-registered-edition": 1,
+        "locate-complete-edition": 20,
+        "original-verified-english-gap": 1,
+        "review-author-standing": 36,
+        "review-identity": 5
+      },
+      "book_attributions": 60,
+      "books": 1,
+      "queue_entries": 67,
+      "registered_works": 3,
+      "scope": {
+        "eligible": 31,
+        "unreviewed": 36
+      },
+      "verified_expressions": 1,
+      "whole_expressions": 2
+    },
+    "discovery_class_counts": {
+      "admitted_passages": 3,
+      "book_attributions": 53,
+      "chapter_leads": 28,
+      "witnesses": 4
+    },
+    "rows": [
+      {
+        "key": "work.augustine.quaestiones-in-heptateuchum",
+        "author": "Augustine of Hippo",
+        "title": "Quaestiones in Heptateuchum",
+        "scope": "eligible",
+        "next_action": "enumerate-native-units",
+        "discovery_classes": [
+          "admitted_passages",
+          "witnesses"
+        ],
+        "observed_names": [
+          [
+            "Augustine of Hippo",
+            "Quaestiones in Heptateuchum"
+          ]
+        ],
+        "work_id": "work.augustine.quaestiones-in-heptateuchum"
+      },
+      {
+        "key": "work.richard-challoner.old-testament-annotations",
+        "author": "Richard Challoner",
+        "title": "Annotations to the Douay Old Testament",
+        "scope": "eligible",
+        "next_action": "inspect-registered-edition",
+        "discovery_classes": [
+          "admitted_passages",
+          "witnesses"
+        ],
+        "observed_names": [
+          [
+            "Richard Challoner",
+            "Annotations to the Douay Old Testament"
+          ]
+        ],
+        "work_id": "work.richard-challoner.old-testament-annotations"
+      },
+      {
+        "key": "lead:augustine%20of%20hippo/locutionum%20in%20heptateuchum%20libri%20septem",
+        "author": "Augustine of Hippo",
+        "title": "Locutionum in Heptateuchum libri septem",
+        "scope": "eligible",
+        "next_action": "inspect-located-witness",
+        "discovery_classes": [
+          "book_attributions",
+          "chapter_leads"
+        ],
+        "observed_names": [
+          [
+            "Augustine of Hippo",
+            "Locutionum in Heptateuchum libri septem"
+          ],
+          [
+            "Augustine of Hippo",
+            "Locutionum in Heptateuchum libri septem, liber IV: Locutiones de Numeris"
+          ]
+        ]
+      },
+      {
+        "key": "lead:theodoret%20of%20cyrus/quaestiones%20in%20octateuchum",
+        "author": "Theodoret of Cyrus",
+        "title": "Quaestiones in Octateuchum",
+        "scope": "eligible",
+        "next_action": "inspect-located-witness",
+        "discovery_classes": [
+          "book_attributions",
+          "chapter_leads"
+        ],
+        "observed_names": [
+          [
+            "Theodoret of Cyrus",
+            "Quaestiones in Deuteronomium"
+          ],
+          [
+            "Theodoret of Cyrus",
+            "Quaestiones in Exodum"
+          ],
+          [
+            "Theodoret of Cyrus",
+            "Quaestiones in Genesim"
+          ],
+          [
+            "Theodoret of Cyrus",
+            "Quaestiones in Iosue"
+          ],
+          [
+            "Theodoret of Cyrus",
+            "Quaestiones in Leviticum"
+          ],
+          [
+            "Theodoret of Cyrus",
+            "Quaestiones in Numeros"
+          ],
+          [
+            "Theodoret of Cyrus",
+            "Quaestiones in Octateuchum"
+          ],
+          [
+            "Theodoret of Cyrus",
+            "Quaestiones in libros Paralipomenon"
+          ],
+          [
+            "Theodoret of Cyrus",
+            "Quaestiones in libros Regnorum"
+          ],
+          [
+            "Theodoret of Cyrus",
+            "Quaestiones in libros Regnorum et Paralipomenon"
+          ],
+          [
+            "Theodoret of Cyrus",
+            "Questions on Exodus"
+          ],
+          [
+            "Theodoret of Cyrus",
+            "Questions on Genesis"
+          ],
+          [
+            "Theodoret of Cyrus",
+            "Questions on Leviticus"
+          ]
+        ]
+      },
+      {
+        "key": "lead:theodoret%20of%20cyrus/the%20questions%20on%20the%20octateuch",
+        "author": "Theodoret of Cyrus",
+        "title": "The Questions on the Octateuch",
+        "scope": "eligible",
+        "next_action": "inspect-located-witness",
+        "discovery_classes": [
+          "witnesses"
+        ],
+        "observed_names": [
+          [
+            "Theodoret of Cyrus",
+            "The Questions on the Octateuch"
+          ]
+        ]
+      },
+      {
+        "key": "lead:augustine%20of%20hippo/quaestiones%20in%20heptateuchum",
+        "author": "Augustine of Hippo",
+        "title": "Quaestiones in Heptateuchum",
+        "scope": "eligible",
+        "next_action": "review-identity",
+        "discovery_classes": [
+          "book_attributions",
+          "chapter_leads"
+        ],
+        "observed_names": [
+          [
+            "Augustine of Hippo",
+            "Locutiones in Heptateuchum"
+          ],
+          [
+            "Augustine of Hippo",
+            "Quaestiones in Heptateuchum"
+          ],
+          [
+            "Augustine of Hippo",
+            "Quaestiones in Heptateuchum, liber IV: Quaestiones in Numeros"
+          ],
+          [
+            "Augustine of Hippo",
+            "Quaestiones in Numeros"
+          ],
+          [
+            "Augustine of Hippo",
+            "Questions on Exodus"
+          ],
+          [
+            "Augustine of Hippo",
+            "Questions on Leviticus"
+          ]
+        ],
+        "candidate_works": [
+          "work.augustine.quaestiones-in-heptateuchum"
+        ]
+      },
+      {
+        "key": "lead:cornelius%20a%20lapide/commentaria%20in%20scripturam%20sacram",
+        "author": "Cornelius a Lapide",
+        "title": "Commentaria in Scripturam Sacram",
+        "scope": "eligible",
+        "next_action": "review-identity",
+        "discovery_classes": [
+          "book_attributions",
+          "chapter_leads"
+        ],
+        "observed_names": [
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Acta Apostolorum"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Acta Apostolorum, Epistolas Canonicas et Apocalypsin"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Acta Apostolorum, Epistolas canonicas et Apocalypsin"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Danielem prophetam"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Ecclesiasticum"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Epistolas Canonicas"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Esdram, Nehemiam, Tobiam, Iudith, Esther et Machabaeos"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Esdram, Nehemiam, Tobiam, Judith, Esther et Machabaeos"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Ieremiam prophetam"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Ieremiam, Threnos et Baruch"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Iosue, Iudicum, Ruth, IV libros Regum et II Paralipomenon"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Isaiam prophetam"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Jeremiam prophetam"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Numeros"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Omnes Divi Pauli Epistolas"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Pentateuchum Mosis"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Pentateuchum Mosis: In Exodum"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Pentateuchum Mosis: In Leviticum"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Pentateuchum Mosis: In Numeros"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Pentateuchum Mosis: in Genesim"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Proverbia Salomonis"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Sapientiam"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Scripturam Sacram"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in duodecim prophetas minores"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in epistolas canonicas"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in librum Iob"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in omnes divi Pauli epistolas"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in quatuor Evangelia"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in quatuor Evangelia: in Matthaeum"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentarius in Ecclesiasten"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentarius in Ecclesiasticum"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentarius in Evangelium secundum Matthaeum"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentarius in Librum Sapientiae"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentarius in epistolam ad Galatas"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentarius in quatuor Evangelia"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentary on Isaiah"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentary on the Gospel of John"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentary on the Pentateuch: Exodus"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentary on the Pentateuch: Genesis"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentary on the Pentateuch: Leviticus"
+          ]
+        ],
+        "candidate_works": [
+          "work.cornelius-a-lapide.commentaria-in-omnes-divi-pauli-epistolas",
+          "work.cornelius-a-lapide.commentaria-in-pentateuchum",
+          "work.cornelius-a-lapide.commentaria-in-quatuor-evangelia"
+        ]
+      },
+      {
+        "key": "lead:gregory%20of%20nyssa/de%20vita%20moysis",
+        "author": "Gregory of Nyssa",
+        "title": "De vita Moysis",
+        "scope": "eligible",
+        "next_action": "review-identity",
+        "discovery_classes": [
+          "book_attributions",
+          "chapter_leads"
+        ],
+        "observed_names": [
+          [
+            "Gregory of Nyssa",
+            "De vita Moysis"
+          ],
+          [
+            "Gregory of Nyssa",
+            "The Life of Moses"
+          ]
+        ],
+        "candidate_works": [
+          "work.gregory-of-nyssa.de-vita-moysis"
+        ]
+      },
+      {
+        "key": "lead:hugh%20of%20saint-cher/postillae%20in%20universa%20biblia",
+        "author": "Hugh of Saint-Cher",
+        "title": "Postillae in universa Biblia",
+        "scope": "eligible",
+        "next_action": "review-identity",
+        "discovery_classes": [
+          "book_attributions",
+          "chapter_leads"
+        ],
+        "observed_names": [
+          [
+            "Hugh of Saint-Cher",
+            "Postilla in Acta Apostolorum"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postilla in Apocalypsim"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postilla in Danielem"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postilla in Ecclesiasticum"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postilla in Epistolam ad Romanos"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postilla in Evangelium secundum Matthaeum"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postilla in Ezechielem"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postilla in Ieremiam"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postilla in Psalterium"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postilla in Sophoniam"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postilla in epistolam ad Galatas"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postilla in epistolam ad Philippenses"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postilla in librum Iob"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postilla in totam Bibliam"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postilla on Isaiah"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postilla on Jeremiah"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postilla on the Whole Bible"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postilla super Actus Apostolorum"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postillae in Psalterium"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postillae in Universa Biblia"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postillae in totam Bibliam"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postillae in universa Biblia"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postillae in universa Biblia iuxta quadruplicem sensum"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postillae in universa Biblia: In Danielem"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postillae in universa Biblia: In Exodum"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postillae in universa Biblia: In Leviticum"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postillae in universa Biblia: In Osee"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postillae in universa Biblia: In librum Numerorum"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postillae in universa Biblia: in Osee"
+          ]
+        ],
+        "candidate_works": [
+          "work.hugh-of-saint-cher.postilla-in-totam-bibliam"
+        ]
+      },
+      {
+        "key": "lead:origen/homiliae%20in%20numeros",
+        "author": "Origen",
+        "title": "Homiliae in Numeros",
+        "scope": "eligible",
+        "next_action": "review-identity",
+        "discovery_classes": [
+          "book_attributions",
+          "chapter_leads"
+        ],
+        "observed_names": [
+          [
+            "Origen",
+            "Homiliae in Numeros"
+          ]
+        ],
+        "candidate_works": [
+          "work.origen.homiliae-in-numeros"
+        ]
+      },
+      {
+        "key": "lead:augustine%20of%20hippo/quaestiones%20in%20numeros%20%28quaestionum%20in%20heptateuchum%20liber%20iv%29",
+        "author": "Augustine of Hippo",
+        "title": "Quaestiones in Numeros (Quaestionum in Heptateuchum liber IV)",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Augustine of Hippo",
+            "Quaestiones in Numeros (Quaestionum in Heptateuchum liber IV)"
+          ]
+        ]
+      },
+      {
+        "key": "lead:cyril%20of%20alexandria/de%20adoratione%20et%20cultu%20in%20spiritu%20et%20veritate",
+        "author": "Cyril of Alexandria",
+        "title": "De adoratione et cultu in spiritu et veritate",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Cyril of Alexandria",
+            "De adoratione et cultu in spiritu et veritate"
+          ],
+          [
+            "Cyril of Alexandria",
+            "On Worship and Adoration in Spirit and in Truth"
+          ]
+        ]
+      },
+      {
+        "key": "lead:cyril%20of%20alexandria/glaphyra%20in%20pentateuchum",
+        "author": "Cyril of Alexandria",
+        "title": "Glaphyra in Pentateuchum",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "book_attributions",
+          "chapter_leads"
+        ],
+        "observed_names": [
+          [
+            "Cyril of Alexandria",
+            "Glaphyra in Deuteronomium"
+          ],
+          [
+            "Cyril of Alexandria",
+            "Glaphyra in Exodum"
+          ],
+          [
+            "Cyril of Alexandria",
+            "Glaphyra in Genesim"
+          ],
+          [
+            "Cyril of Alexandria",
+            "Glaphyra in Leviticum"
+          ],
+          [
+            "Cyril of Alexandria",
+            "Glaphyra in Numeros"
+          ],
+          [
+            "Cyril of Alexandria",
+            "Glaphyra in Pentateuchum"
+          ],
+          [
+            "Cyril of Alexandria",
+            "Glaphyra on Exodus"
+          ],
+          [
+            "Cyril of Alexandria",
+            "Glaphyra on Genesis"
+          ],
+          [
+            "Cyril of Alexandria",
+            "Glaphyra on Leviticus"
+          ],
+          [
+            "Cyril of Alexandria",
+            "Glaphyrorum in Numeros liber"
+          ]
+        ]
+      },
+      {
+        "key": "lead:denis%20the%20carthusian/enarratio%20in%20librum%20numeri",
+        "author": "Denis the Carthusian",
+        "title": "Enarratio in librum Numeri",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Denis the Carthusian",
+            "Enarratio in librum Numeri"
+          ]
+        ]
+      },
+      {
+        "key": "lead:denis%20the%20carthusian/enarrationes%20in%20omnes%20libros%20sacrae%20scripturae",
+        "author": "Denis the Carthusian",
+        "title": "Enarrationes in omnes libros sacrae Scripturae",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "chapter_leads"
+        ],
+        "observed_names": [
+          [
+            "Denis the Carthusian",
+            "Enarrationes in omnes libros sacrae Scripturae"
+          ]
+        ]
+      },
+      {
+        "key": "lead:denis%20the%20carthusian/enarrationes%20in%20universam%20bibliam",
+        "author": "Denis the Carthusian",
+        "title": "Enarrationes in universam Bibliam",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "book_attributions",
+          "chapter_leads"
+        ],
+        "observed_names": [
+          [
+            "Denis the Carthusian",
+            "Commentary on Exodus"
+          ],
+          [
+            "Denis the Carthusian",
+            "Commentary on the Gospel of John"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Acta Apostolorum"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Actus Apostolorum"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Danielem prophetam"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Ecclesiasten"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Ecclesiasticum"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Epistolam II ad Corinthios"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Epistolam ad Ephesios"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Epistolam ad Romanos"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Evangelium secundum Ioannem"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Evangelium secundum Lucam"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Evangelium secundum Marcum"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Evangelium secundum Matthaeum"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Exodum"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Genesim"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Isaiam"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Isaiam prophetam"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Jeremiam prophetam"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Leviticum"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Librum Sapientiae"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in epistolam I ad Thessalonicenses"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in epistolam I ad Timotheum"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in epistolam ad Colossenses"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in epistolam ad Galatas"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in epistolam ad Hebraeos"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in epistolam ad Philemonem"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in epistolam ad Philippenses"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in epistolam ad Titum"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in epistolam ii ad Thessalonicenses"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in librum Esther"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in librum Iob"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in librum Numerorum"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in librum Sapientiae"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in librum Tobiae"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in librum primum Regum"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarrationes in Psalmos"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarrationes in duodecim prophetas minores"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarrationes in quatuor Evangelistas"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarrationes in universam Bibliam"
+          ]
+        ]
+      },
+      {
+        "key": "lead:hugh%20of%20saint-cher/postilla%20in%20librum%20numeri",
+        "author": "Hugh of Saint-Cher",
+        "title": "Postilla in librum Numeri",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Hugh of Saint-Cher",
+            "Postilla in librum Numeri"
+          ]
+        ]
+      },
+      {
+        "key": "lead:isidore%20of%20seville/quaestiones%20in%20vetus%20testamentum",
+        "author": "Isidore of Seville",
+        "title": "Quaestiones in Vetus Testamentum",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "book_attributions",
+          "chapter_leads"
+        ],
+        "observed_names": [
+          [
+            "Isidore of Seville",
+            "In Numeros"
+          ],
+          [
+            "Isidore of Seville",
+            "Mysticorum expositiones sacramentorum seu Quaestiones in Vetus Testamentum"
+          ],
+          [
+            "Isidore of Seville",
+            "Mysticorum expositiones sacramentorum seu Quaestiones in Vetus Testamentum: In Exodum"
+          ],
+          [
+            "Isidore of Seville",
+            "Mysticorum expositiones sacramentorum seu Quaestiones in Vetus Testamentum: In Genesim"
+          ],
+          [
+            "Isidore of Seville",
+            "Mysticorum expositiones sacramentorum seu Quaestiones in Vetus Testamentum: In Leviticum"
+          ],
+          [
+            "Isidore of Seville",
+            "Mysticorum expositiones sacramentorum seu Quaestiones in Vetus Testamentum: In Numeros"
+          ],
+          [
+            "Isidore of Seville",
+            "Quaestiones in Vetus Testamentum"
+          ],
+          [
+            "Isidore of Seville",
+            "Questions on the Old Testament: On Exodus"
+          ],
+          [
+            "Isidore of Seville",
+            "Questions on the Old Testament: On Genesis"
+          ],
+          [
+            "Isidore of Seville",
+            "Questions on the Old Testament: On Leviticus"
+          ]
+        ]
+      },
+      {
+        "key": "lead:isidore%20of%20seville/quaestiones%20in%20vetus%20testamentum%3A%20in%20numeros",
+        "author": "Isidore of Seville",
+        "title": "Quaestiones in Vetus Testamentum: In Numeros",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Isidore of Seville",
+            "Quaestiones in Vetus Testamentum: In Numeros"
+          ]
+        ]
+      },
+      {
+        "key": "lead:jerome/epistula%2078%3A%20de%20mansionibus%20filiorum%20israel%20in%20deserto",
+        "author": "Jerome",
+        "title": "Epistula 78: De mansionibus filiorum Israel in deserto",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Jerome",
+            "Epistula 78: De mansionibus filiorum Israel in deserto"
+          ]
+        ]
+      },
+      {
+        "key": "lead:nicholas%20of%20lyra/postilla%20litteralis%20super%20librum%20numerorum",
+        "author": "Nicholas of Lyra",
+        "title": "Postilla litteralis super librum Numerorum",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis super librum Numerorum"
+          ]
+        ]
+      },
+      {
+        "key": "lead:nicholas%20of%20lyra/postilla%20litteralis%20super%20totam%20bibliam",
+        "author": "Nicholas of Lyra",
+        "title": "Postilla litteralis super totam Bibliam",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "book_attributions",
+          "chapter_leads"
+        ],
+        "observed_names": [
+          [
+            "Nicholas of Lyra",
+            "Literal Postill on Leviticus"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Literal Postill on the Whole Bible"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Literal Postill on the Whole Bible: Leviticus"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla Litteralis super Totam Bibliam"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis on Jeremiah"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis on Luke"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis super Evangelium Matthaei"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis super Genesim"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis super Isaiam"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis super Psalterium"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis super librum Sapientiae"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis super totam Bibliam"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis super totam Bibliam (in Michaeam)"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis super totam Bibliam: Genesis"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis super totam Bibliam: In Danielem"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis super totam Bibliam: In Exodum"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis super totam Bibliam: In Leviticum"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis super totam Bibliam: In Numeros"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis super totam Bibliam: In Osee"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis super totam Bibliam: In librum Numerorum"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis super totam Bibliam: in Osee"
+          ]
+        ]
+      },
+      {
+        "key": "lead:origen%20of%20alexandria/homiliae%20in%20numeros",
+        "author": "Origen of Alexandria",
+        "title": "Homiliae in Numeros",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Origen of Alexandria",
+            "Homiliae in Numeros"
+          ]
+        ]
+      },
+      {
+        "key": "lead:rabanus%20maurus/enarrationes%20in%20librum%20numerorum",
+        "author": "Rabanus Maurus",
+        "title": "Enarrationes in librum Numerorum",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "book_attributions",
+          "chapter_leads"
+        ],
+        "observed_names": [
+          [
+            "Rabanus Maurus",
+            "Enarrationes in librum Numerorum"
+          ]
+        ]
+      },
+      {
+        "key": "lead:rupert%20of%20deutz/de%20sancta%20trinitate%20et%20operibus%20eius",
+        "author": "Rupert of Deutz",
+        "title": "De sancta Trinitate et operibus eius",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "book_attributions",
+          "chapter_leads"
+        ],
+        "observed_names": [
+          [
+            "Rupert of Deutz",
+            "Commentaria in duodecim prophetas minores"
+          ],
+          [
+            "Rupert of Deutz",
+            "Commentary on Genesis"
+          ],
+          [
+            "Rupert of Deutz",
+            "De operibus Spiritus Sancti"
+          ],
+          [
+            "Rupert of Deutz",
+            "De sancta Trinitate et operibus eius"
+          ],
+          [
+            "Rupert of Deutz",
+            "De sancta Trinitate et operibus eius: In Genesim"
+          ],
+          [
+            "Rupert of Deutz",
+            "De sancta Trinitate et operibus eius: In Leviticum"
+          ],
+          [
+            "Rupert of Deutz",
+            "In Numeros"
+          ],
+          [
+            "Rupert of Deutz",
+            "In duodecim prophetas minores commentaria"
+          ],
+          [
+            "Rupert of Deutz",
+            "In duodecim prophetas minores commentarii"
+          ],
+          [
+            "Rupert of Deutz",
+            "On Exodus"
+          ],
+          [
+            "Rupert of Deutz",
+            "On the Holy Trinity and Its Works: On Genesis"
+          ]
+        ]
+      },
+      {
+        "key": "lead:rupert%20of%20deutz/de%20sancta%20trinitate%20et%20operibus%20eius%3A%20in%20numeros",
+        "author": "Rupert of Deutz",
+        "title": "De sancta Trinitate et operibus eius: In Numeros",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Rupert of Deutz",
+            "De sancta Trinitate et operibus eius: In Numeros"
+          ]
+        ]
+      },
+      {
+        "key": "lead:rupert%20of%20deutz/de%20trinitate%20et%20operibus%20eius%3A%20in%20librum%20numerorum",
+        "author": "Rupert of Deutz",
+        "title": "De Trinitate et operibus eius: In librum Numerorum",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Rupert of Deutz",
+            "De Trinitate et operibus eius: In librum Numerorum"
+          ]
+        ]
+      },
+      {
+        "key": "lead:walafrid%20strabo/glossa%20ordinaria",
+        "author": "Walafrid Strabo",
+        "title": "Glossa ordinaria",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "chapter_leads"
+        ],
+        "observed_names": [
+          [
+            "Walafrid Strabo",
+            "Glossa Ordinaria"
+          ],
+          [
+            "Walafrid Strabo",
+            "Glossa ordinaria"
+          ],
+          [
+            "Walafrid Strabo",
+            "Glossa ordinaria in Ieremiam"
+          ],
+          [
+            "Walafrid Strabo",
+            "Glossa ordinaria in Leviticum"
+          ],
+          [
+            "Walafrid Strabo",
+            "Glossa ordinaria in Zachariam"
+          ],
+          [
+            "Walafrid Strabo",
+            "Glossa ordinaria in duodecim prophetas minores"
+          ],
+          [
+            "Walafrid Strabo",
+            "Glossa ordinaria in libros Machabaeorum"
+          ],
+          [
+            "Walafrid Strabo",
+            "Glossa ordinaria in librum Sapientiae"
+          ],
+          [
+            "Walafrid Strabo",
+            "Glossa ordinaria on Exodus"
+          ],
+          [
+            "Walafrid Strabo",
+            "Glossa ordinaria on Isaiah"
+          ]
+        ]
+      },
+      {
+        "key": "lead:walafrid%20strabo/glossa%20ordinaria%20in%20librum%20numeri",
+        "author": "Walafrid Strabo",
+        "title": "Glossa ordinaria in librum Numeri",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Walafrid Strabo",
+            "Glossa ordinaria in librum Numeri"
+          ]
+        ]
+      },
+      {
+        "key": "lead:walafrid%20strabo/glossa%20ordinaria%3A%20liber%20numeri",
+        "author": "Walafrid Strabo",
+        "title": "Glossa ordinaria: Liber Numeri",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Walafrid Strabo",
+            "Glossa ordinaria: Liber Numeri"
+          ]
+        ]
+      },
+      {
+        "key": "lead:adam%20clarke/the%20holy%20bible%20with%20a%20commentary%20and%20critical%20notes%3A%20numbers",
+        "author": "Adam Clarke",
+        "title": "The Holy Bible with a Commentary and Critical Notes: Numbers",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Adam Clarke",
+            "The Holy Bible with a Commentary and Critical Notes: Numbers"
+          ]
+        ]
+      },
+      {
+        "key": "lead:alonso%20tostado/commentaria%20in%20librum%20numerorum",
+        "author": "Alonso Tostado",
+        "title": "Commentaria in librum Numerorum",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Alonso Tostado",
+            "Commentaria in librum Numerorum"
+          ]
+        ]
+      },
+      {
+        "key": "lead:alonso%20tostado/tostatus%2C%20commentaria%20in%20pentateuchum",
+        "author": "Alonso Tostado",
+        "title": "Tostatus, Commentaria in Pentateuchum",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "chapter_leads"
+        ],
+        "observed_names": [
+          [
+            "Alonso Tostado",
+            "Commentaria in Exodum"
+          ],
+          [
+            "Alonso Tostado",
+            "Commentaria in Genesim"
+          ],
+          [
+            "Alonso Tostado",
+            "Commentaria in Leviticum"
+          ],
+          [
+            "Alonso Tostado",
+            "Commentary on Exodus"
+          ],
+          [
+            "Alonso Tostado",
+            "Commentary on Leviticus"
+          ],
+          [
+            "Alonso Tostado",
+            "Tostatus, Commentaria in Pentateuchum"
+          ]
+        ]
+      },
+      {
+        "key": "lead:andrew%20of%20saint-victor/expositio%20super%20heptateuchum%3A%20in%20numeros",
+        "author": "Andrew of Saint-Victor",
+        "title": "Expositio super Heptateuchum: In Numeros",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Andrew of Saint-Victor",
+            "Expositio super Heptateuchum: In Numeros"
+          ]
+        ]
+      },
+      {
+        "key": "lead:augustin%20calmet/commentaire%20litt%C3%A9ral%20sur%20le%20livre%20des%20nombres",
+        "author": "Augustin Calmet",
+        "title": "Commentaire littéral sur le livre des Nombres",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Augustin Calmet",
+            "Commentaire littéral sur le livre des Nombres"
+          ]
+        ]
+      },
+      {
+        "key": "lead:augustin%20calmet/commentaire%20litt%C3%A9ral%20sur%20tous%20les%20livres%20de%20l%27ancien%20et%20du%20nouveau%20testament",
+        "author": "Augustin Calmet",
+        "title": "Commentaire littéral sur tous les livres de l'Ancien et du Nouveau Testament",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions",
+          "chapter_leads"
+        ],
+        "observed_names": [
+          [
+            "Augustin Calmet",
+            "Commentaire Littéral sur Tous les Livres de l'Ancien et du Nouveau Testament"
+          ],
+          [
+            "Augustin Calmet",
+            "Commentaire litteral sur tous les livres de l'Ancien et du Nouveau Testament"
+          ],
+          [
+            "Augustin Calmet",
+            "Commentaire litteral sur tous les livres de l'Ancien et du Nouveau Testament: la Genese"
+          ],
+          [
+            "Augustin Calmet",
+            "Commentaire littéral sur Jérémie"
+          ],
+          [
+            "Augustin Calmet",
+            "Commentaire littéral sur la Genèse"
+          ],
+          [
+            "Augustin Calmet",
+            "Commentaire littéral sur le livre de Job"
+          ],
+          [
+            "Augustin Calmet",
+            "Commentaire littéral sur les Actes des Apôtres"
+          ],
+          [
+            "Augustin Calmet",
+            "Commentaire littéral sur tous les livres de l'Ancien et du Nouveau Testament"
+          ],
+          [
+            "Augustin Calmet",
+            "Commentaire littéral sur tous les livres de l'Ancien et du Nouveau Testament (Jérémie)"
+          ],
+          [
+            "Augustin Calmet",
+            "Commentaire littéral sur tous les livres de l'Ancien et du Nouveau Testament: Daniel"
+          ],
+          [
+            "Augustin Calmet",
+            "Commentaire littéral sur tous les livres de l'Ancien et du Nouveau Testament: L'Exode"
+          ],
+          [
+            "Augustin Calmet",
+            "Commentaire littéral sur tous les livres de l'Ancien et du Nouveau Testament: Le Lévitique"
+          ],
+          [
+            "Augustin Calmet",
+            "Commentaire littéral sur tous les livres de l'Ancien et du Nouveau Testament: Les Nombres"
+          ],
+          [
+            "Augustin Calmet",
+            "Commentaire littéral sur tous les livres de l'Ancien et du Nouveau Testament: Osée"
+          ],
+          [
+            "Augustin Calmet",
+            "Literal Commentary on All the Books of the Old and New Testament"
+          ],
+          [
+            "Augustin Calmet",
+            "Literal Commentary on All the Books of the Old and New Testament: Leviticus"
+          ],
+          [
+            "Augustin Calmet",
+            "Literal Commentary on Exodus"
+          ]
+        ]
+      },
+      {
+        "key": "lead:bruno%20of%20segni/expositio%20in%20pentateuchum",
+        "author": "Bruno of Segni",
+        "title": "Expositio in Pentateuchum",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions",
+          "chapter_leads"
+        ],
+        "observed_names": [
+          [
+            "Bruno of Segni",
+            "Expositio in Exodum"
+          ],
+          [
+            "Bruno of Segni",
+            "Expositio in Genesim"
+          ],
+          [
+            "Bruno of Segni",
+            "Expositio in Leviticum"
+          ],
+          [
+            "Bruno of Segni",
+            "Expositio in Numeros"
+          ],
+          [
+            "Bruno of Segni",
+            "Expositio in Pentateuchum"
+          ],
+          [
+            "Bruno of Segni",
+            "Expositio in Pentateuchum: In Numeros"
+          ],
+          [
+            "Bruno of Segni",
+            "Exposition on Genesis"
+          ],
+          [
+            "Bruno of Segni",
+            "Exposition on Leviticus"
+          ]
+        ]
+      },
+      {
+        "key": "lead:carl%20friedrich%20keil/biblischer%20commentar%20%C3%BCber%20die%20b%C3%BCcher%20mose%27s%3A%20leviticus%2C%20numeri%20und%20deuteronomium",
+        "author": "Carl Friedrich Keil",
+        "title": "Biblischer Commentar über die Bücher Mose's: Leviticus, Numeri und Deuteronomium",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Carl Friedrich Keil",
+            "Biblischer Commentar über die Bücher Mose's: Leviticus, Numeri und Deuteronomium"
+          ]
+        ]
+      },
+      {
+        "key": "lead:carl%20friedrich%20keil/biblischer%20commentar%20%C3%BCber%20die%20b%C3%BCcher%20mose%27s%3A%20numeri",
+        "author": "Carl Friedrich Keil",
+        "title": "Biblischer Commentar über die Bücher Mose's: Numeri",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "chapter_leads"
+        ],
+        "observed_names": [
+          [
+            "Carl Friedrich Keil",
+            "Biblischer Commentar über die Bücher Mose's: Numeri"
+          ]
+        ]
+      },
+      {
+        "key": "lead:giovanni%20stefano%20menochio/brevis%20explicatio%20sensus%20litteralis%20totius%20sacrae%20scripturae",
+        "author": "Giovanni Stefano Menochio",
+        "title": "Brevis explicatio sensus litteralis totius Sacrae Scripturae",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "chapter_leads"
+        ],
+        "observed_names": [
+          [
+            "Giovanni Stefano Menochio",
+            "Brevis Explicatio Sensus Litteralis Totius Sacrae Scripturae"
+          ],
+          [
+            "Giovanni Stefano Menochio",
+            "Brevis explicatio sensus literalis totius Sacrae Scripturae"
+          ],
+          [
+            "Giovanni Stefano Menochio",
+            "Brevis explicatio sensus litteralis totius Sacrae Scripturae"
+          ],
+          [
+            "Giovanni Stefano Menochio",
+            "Brevis explicatio sensus litteralis totius Scripturae"
+          ]
+        ]
+      },
+      {
+        "key": "lead:giovanni%20stefano%20menochio/brevis%20explicatio%20sensus%20litteralis%20totius%20sacrae%20scripturae%3A%20in%20numeros",
+        "author": "Giovanni Stefano Menochio",
+        "title": "Brevis explicatio sensus litteralis totius Sacrae Scripturae: In Numeros",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Giovanni Stefano Menochio",
+            "Brevis explicatio sensus litteralis totius Sacrae Scripturae: In Numeros"
+          ]
+        ]
+      },
+      {
+        "key": "lead:giovanni%20stefano%20menochio/brevis%20explicatio%20sensus%20litteralis%20totius%20scripturae%3A%20in%20librum%20numerorum",
+        "author": "Giovanni Stefano Menochio",
+        "title": "Brevis explicatio sensus litteralis totius Scripturae: In librum Numerorum",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Giovanni Stefano Menochio",
+            "Brevis explicatio sensus litteralis totius Scripturae: In librum Numerorum"
+          ]
+        ]
+      },
+      {
+        "key": "lead:hugh%20of%20saint%20victor/adnotationes%20elucidatoriae%20in%20librum%20numerorum",
+        "author": "Hugh of Saint Victor",
+        "title": "Adnotationes elucidatoriae in librum Numerorum",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Hugh of Saint Victor",
+            "Adnotationes elucidatoriae in librum Numerorum"
+          ]
+        ]
+      },
+      {
+        "key": "lead:hugh%20of%20saint%20victor/adnotationes%20elucidatoriae%20in%20pentateuchon%3A%20in%20numeros",
+        "author": "Hugh of Saint Victor",
+        "title": "Adnotationes elucidatoriae in Pentateuchon: In Numeros",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Hugh of Saint Victor",
+            "Adnotationes elucidatoriae in Pentateuchon: In Numeros"
+          ]
+        ]
+      },
+      {
+        "key": "lead:hugh%20of%20saint%20victor/elucidatory%20notes%20on%20the%20pentateuch",
+        "author": "Hugh of Saint Victor",
+        "title": "Elucidatory Notes on the Pentateuch",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "chapter_leads"
+        ],
+        "observed_names": [
+          [
+            "Hugh of Saint Victor",
+            "Adnotationes elucidatoriae in Pentateuchon"
+          ],
+          [
+            "Hugh of Saint Victor",
+            "Elucidatory Notes on the Pentateuch"
+          ]
+        ]
+      },
+      {
+        "key": "lead:hugh%20of%20saint-victor/adnotationes%20elucidatoriae%20in%20pentateuchon%3A%20in%20numeros",
+        "author": "Hugh of Saint-Victor",
+        "title": "Adnotationes elucidatoriae in Pentateuchon: In Numeros",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Hugh of Saint-Victor",
+            "Adnotationes elucidatoriae in Pentateuchon: In Numeros"
+          ]
+        ]
+      },
+      {
+        "key": "lead:jacobus%20tirinus/commentarius%20in%20sacram%20scripturam",
+        "author": "Jacobus Tirinus",
+        "title": "Commentarius in Sacram Scripturam",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "chapter_leads"
+        ],
+        "observed_names": [
+          [
+            "Jacobus Tirinus",
+            "Commentarius in Acta Apostolorum"
+          ],
+          [
+            "Jacobus Tirinus",
+            "Commentarius in Sacram Scripturam"
+          ],
+          [
+            "Jacobus Tirinus",
+            "Commentarius in Vetus et Novum Testamentum"
+          ]
+        ]
+      },
+      {
+        "key": "lead:jacobus%20tirinus/commentarius%20in%20sacram%20scripturam%3A%20in%20librum%20numerorum",
+        "author": "Jacobus Tirinus",
+        "title": "Commentarius in Sacram Scripturam: In librum Numerorum",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Jacobus Tirinus",
+            "Commentarius in Sacram Scripturam: In librum Numerorum"
+          ]
+        ]
+      },
+      {
+        "key": "lead:jacques%20bonfr%C3%A8re/pentateuchus%20mosis%20commentario%20illustratus",
+        "author": "Jacques Bonfrère",
+        "title": "Pentateuchus Mosis commentario illustratus",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Jacques Bonfrère",
+            "Pentateuchus Mosis commentario illustratus"
+          ]
+        ]
+      },
+      {
+        "key": "lead:jacques%20bonfr%C3%A8re/pentateuchus%20mosis%20commentario%20illustratus%3A%20in%20numeros",
+        "author": "Jacques Bonfrère",
+        "title": "Pentateuchus Mosis commentario illustratus: In Numeros",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Jacques Bonfrère",
+            "Pentateuchus Mosis commentario illustratus: In Numeros"
+          ]
+        ]
+      },
+      {
+        "key": "lead:jacques%20bonfr%C3%A8re/pentateuchus%20moysis%20commentario%20illustratus%3A%20in%20numeros",
+        "author": "Jacques Bonfrère",
+        "title": "Pentateuchus Moysis commentario illustratus: In Numeros",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Jacques Bonfrère",
+            "Pentateuchus Moysis commentario illustratus: In Numeros"
+          ]
+        ]
+      },
+      {
+        "key": "lead:john%20calvin/commentary%20on%20the%20last%20four%20books%20of%20moses%20arranged%20in%20the%20form%20of%20a%20harmony",
+        "author": "John Calvin",
+        "title": "Commentary on the Last Four Books of Moses Arranged in the Form of a Harmony",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions",
+          "chapter_leads"
+        ],
+        "observed_names": [
+          [
+            "John Calvin",
+            "Commentaries on the Four Last Books of Moses Arranged in the Form of a Harmony"
+          ],
+          [
+            "John Calvin",
+            "Commentary on the Last Four Books of Moses Arranged in the Form of a Harmony"
+          ]
+        ]
+      },
+      {
+        "key": "lead:john%20gill/an%20exposition%20of%20the%20old%20testament",
+        "author": "John Gill",
+        "title": "An Exposition of the Old Testament",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions",
+          "chapter_leads"
+        ],
+        "observed_names": [
+          [
+            "John Gill",
+            "An Exposition of the New Testament"
+          ],
+          [
+            "John Gill",
+            "An Exposition of the Old Testament"
+          ],
+          [
+            "John Gill",
+            "An Exposition of the Old Testament (Micah)"
+          ],
+          [
+            "John Gill",
+            "An Exposition of the Old Testament: Leviticus"
+          ],
+          [
+            "John Gill",
+            "An Exposition of the Old Testament: Numbers"
+          ],
+          [
+            "John Gill",
+            "An Exposition of the Old and New Testament"
+          ],
+          [
+            "John Gill",
+            "An Exposition of the Old and New Testaments"
+          ]
+        ]
+      },
+      {
+        "key": "lead:matthew%20henry/an%20exposition%20of%20the%20old%20and%20new%20testament",
+        "author": "Matthew Henry",
+        "title": "An Exposition of the Old and New Testament",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions",
+          "chapter_leads"
+        ],
+        "observed_names": [
+          [
+            "Matthew Henry",
+            "An Exposition of the Old and New Testament"
+          ],
+          [
+            "Matthew Henry",
+            "An Exposition of the Old and New Testament (Micah)"
+          ],
+          [
+            "Matthew Henry",
+            "An Exposition of the Old and New Testament: Numbers"
+          ],
+          [
+            "Matthew Henry",
+            "An Exposition of the Old and New Testaments"
+          ]
+        ]
+      },
+      {
+        "key": "lead:medieval%20latin%20glossators/glossa%20ordinaria%20cum%20biblia%20latina",
+        "author": "Medieval Latin glossators",
+        "title": "Glossa ordinaria cum Biblia latina",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "witnesses"
+        ],
+        "observed_names": [
+          [
+            "Medieval Latin glossators",
+            "Glossa ordinaria cum Biblia latina"
+          ]
+        ]
+      },
+      {
+        "key": "lead:nikephoros%20theotokis/seira%20eis%20ten%20oktateuchon%3A%20in%20numeros",
+        "author": "Nikephoros Theotokis",
+        "title": "Seira eis ten Oktateuchon: In Numeros",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Nikephoros Theotokis",
+            "Seira eis ten Oktateuchon: In Numeros"
+          ]
+        ]
+      },
+      {
+        "key": "lead:paterius/liber%20testimoniorum%20veteris%20testamenti%3A%20in%20librum%20numerorum",
+        "author": "Paterius",
+        "title": "Liber testimoniorum veteris testamenti: In librum Numerorum",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Paterius",
+            "Liber testimoniorum veteris testamenti: In librum Numerorum"
+          ]
+        ]
+      },
+      {
+        "key": "lead:peter%20comestor/historia%20libri%20numeri",
+        "author": "Peter Comestor",
+        "title": "Historia libri Numeri",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Peter Comestor",
+            "Historia libri Numeri"
+          ]
+        ]
+      },
+      {
+        "key": "lead:peter%20comestor/historia%20scholastica%3A%20liber%20numeri",
+        "author": "Peter Comestor",
+        "title": "Historia scholastica: Liber Numeri",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Peter Comestor",
+            "Historia scholastica: Liber Numeri"
+          ]
+        ]
+      },
+      {
+        "key": "lead:procopius%20of%20gaza/commentarii%20in%20numeros",
+        "author": "Procopius of Gaza",
+        "title": "Commentarii in Numeros",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Procopius of Gaza",
+            "Commentarii in Numeros"
+          ]
+        ]
+      },
+      {
+        "key": "lead:procopius%20of%20gaza/commentarii%20in%20octateuchum",
+        "author": "Procopius of Gaza",
+        "title": "Commentarii in Octateuchum",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "chapter_leads"
+        ],
+        "observed_names": [
+          [
+            "Procopius of Gaza",
+            "Commentarii in Exodum"
+          ],
+          [
+            "Procopius of Gaza",
+            "Commentarii in Genesim"
+          ],
+          [
+            "Procopius of Gaza",
+            "Commentarii in Octateuchum"
+          ],
+          [
+            "Procopius of Gaza",
+            "Commentary on Genesis"
+          ],
+          [
+            "Procopius of Gaza",
+            "Commentary on the Octateuch"
+          ]
+        ]
+      },
+      {
+        "key": "lead:procopius%20of%20gaza/commentarii%20in%20octateuchum%3A%20in%20numeros",
+        "author": "Procopius of Gaza",
+        "title": "Commentarii in Octateuchum: In Numeros",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Procopius of Gaza",
+            "Commentarii in Octateuchum: In Numeros"
+          ],
+          [
+            "Procopius of Gaza",
+            "Commentarii in Octateuchum: in Numeros"
+          ]
+        ]
+      },
+      {
+        "key": "lead:thomas%20cajetan/commentarii%20in%20pentateuchum%3A%20in%20librum%20numerorum",
+        "author": "Thomas Cajetan",
+        "title": "Commentarii in Pentateuchum: In librum Numerorum",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Thomas Cajetan",
+            "Commentarii in Pentateuchum: In librum Numerorum"
+          ]
+        ]
+      },
+      {
+        "key": "lead:thomas%20cajetan/commentary%20on%20the%20pentateuch",
+        "author": "Thomas Cajetan",
+        "title": "Commentary on the Pentateuch",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "chapter_leads"
+        ],
+        "observed_names": [
+          [
+            "Thomas Cajetan",
+            "Commentarii in Pentateuchum: In Exodum"
+          ],
+          [
+            "Thomas Cajetan",
+            "Commentarii in Pentateuchum: in Genesim"
+          ],
+          [
+            "Thomas Cajetan",
+            "Commentary on Genesis"
+          ],
+          [
+            "Thomas Cajetan",
+            "Commentary on the Pentateuch"
+          ]
+        ]
+      },
+      {
+        "key": "lead:thomas%20de%20vio%20cajetan/commentarii%20illustres%20in%20quinque%20mosaicos%20libros",
+        "author": "Thomas de Vio Cajetan",
+        "title": "Commentarii illustres in quinque Mosaicos libros",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions",
+          "chapter_leads"
+        ],
+        "observed_names": [
+          [
+            "Thomas de Vio Cajetan",
+            "Commentarii illustres in quinque Mosaicos libros"
+          ],
+          [
+            "Thomas de Vio Cajetan",
+            "Commentarii in Pentateuchum: In Leviticum"
+          ],
+          [
+            "Thomas de Vio Cajetan",
+            "Commentarii in Pentateuchum: In librum Numerorum"
+          ],
+          [
+            "Thomas de Vio Cajetan",
+            "Commentary on Genesis"
+          ],
+          [
+            "Thomas de Vio Cajetan",
+            "Literal Commentary on the Pentateuch: Leviticus"
+          ]
+        ]
+      },
+      {
+        "key": "lead:thomas%20de%20vio%20cajetan/commentarii%20in%20librum%20numeri",
+        "author": "Thomas de Vio Cajetan",
+        "title": "Commentarii in librum Numeri",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Thomas de Vio Cajetan",
+            "Commentarii in librum Numeri"
+          ]
+        ]
+      },
+      {
+        "key": "work.bede.in-regum-librum-xxx-quaestiones",
+        "author": "Bede the Venerable",
+        "title": "In Regum librum XXX quaestiones",
+        "scope": "eligible",
+        "next_action": "original-verified-english-gap",
+        "discovery_classes": [
+          "admitted_passages"
+        ],
+        "observed_names": [
+          [
+            "Bede the Venerable",
+            "In Regum librum XXX quaestiones"
+          ]
+        ],
+        "work_id": "work.bede.in-regum-librum-xxx-quaestiones"
+      }
+    ]
+  },
+  "reconciliations": [
+    "SC 29 is superseded by three edition volumes. The publisher and BnF give XX–XXVIII for SC 461; the general March 2025 list prints XX–XXIII. SC 261 is the Targum translation, outside the named Catholic-author criterion.",
+    "The held Ambrose CSEL host contains independent intellectual works. The Numbers legislation in De fuga saeculi has its own native inquiry, distinct from general references to flight or the Levites.",
+    "The anonymous Barnabas letter, Rome’s letter to Corinth, and the work of Cyprian of Carthage have independent authorship/standing and distinct native units. Cyprianus Gallus’s poem is a fourth, separate identity."
+  ],
+  "bound": "Book-specific documentary discovery, with no admission or exhaustiveness claim. Medieval manuscripts, eastern traditions, early modern commentary and unattributed excerpts remain open. Identifying a printed constituent or part of a work does not establish verse-level coverage, reusable translation rights, author standing or complete editorial review."
+}

@@ -354,6 +354,40 @@ class CatenaExcerptReadingTests(unittest.IsolatedAsyncioTestCase):
                         await pilot.pause()
                         source.assert_called_once_with("sources", passage=second["id"])
 
+    async def test_english_reader_opens_its_linked_original_and_source(self):
+        from lectern.app import TriptychApp
+        from lectern.surfaces.catena import Catena
+
+        english = dict(self.fragment(), id="passage.fixture.english", language="en")
+        original = dict(self.fragment(), id="passage.fixture.latin", language="la", translators=[])
+        english["sourceVersions"] = [{
+            "fragment": original, "basis": "The English renders the opening.",
+            "coverage": "excerpt", "label": "Latin source for this English excerpt",
+        }]
+        latin = dict(self.body(), snippets=[], said="Verba Latina.", blocks=[
+            {"kind": "plain", "text": "Verba Latina.", "speaker": None, "transition": None, "notes": []}
+        ])
+        with patch.object(Catena, "start", lambda owner: None):
+            app = TriptychApp(start="catena")
+            async with app.run_test(size=(120, 36)) as pilot:
+                owner = await self.ready(app, pilot)
+                self.set_current(owner, english)
+                owner.current.update(book={"token": "Phil", "name": "Philippians", "chapters": 4},
+                                     chapter=1, voice="translation:en", verses="21")
+                owner.open_reading(0, english, self.body())
+                with patch("lectern.bridge.call", return_value=latin) as fetch:
+                    await pilot.press("e")
+                    await self.ready(app, pilot)
+                    fetch.assert_called_once_with("catena", "body", "Phil", 1, "translation:en", original["id"], "21")
+                    self.assertIn("Latin source for this English excerpt", owner._reader_text)
+                    self.assertIn("Verba Latina.", owner._reader_text)
+                    with patch.object(app, "action_surface") as source:
+                        await pilot.press("s")
+                        source.assert_called_once_with("sources", passage=original["id"])
+                    await pilot.press("e")
+                    await self.ready(app, pilot)
+                    self.assertNotIn("Verba Latina.", owner._reader_text)
+
     async def test_structured_catena_aurea_blocks_and_drawers_and_tab_order(self):
         from lectern.app import TriptychApp
         from lectern.surface import shown

@@ -137,6 +137,23 @@ class SelectedReadingTests(unittest.TestCase):
         route = 'structure/sources/editions/test/reading/1900-first.json'
         detail = json.loads(resolve(route, ROOT, index))
         self.assertEqual(detail['edition']['id'], 'edition.test')
+        self.assertNotIn('versions', detail)
+        manifest = 'src/index/sources/versions/index.json'
+        original_paths = index.paths
+        index.paths = lambda prefix='', suffix=None: ((manifest,) if prefix == manifest
+                                                       else original_paths(prefix, suffix))
+        shards = {manifest: b'["edition.test"]'}
+        index.read = shards.__getitem__
+        with self.assertRaises(KeyError):
+            resolve(route, ROOT, index)
+        shard = 'src/index/sources/versions/edition.test.json'
+        shards[shard] = b'{invalid'
+        with self.assertRaises(json.JSONDecodeError):
+            resolve(route, ROOT, index)
+        versions = {'editions': {}, 'passages': {}}
+        shards[shard] = json.dumps(versions).encode()
+        self.assertEqual(json.loads(resolve(route, ROOT, index))['versions'], versions)
+
         self.assertFalse(detail['artifacts'][0]['edition_owned'])
         self.assertEqual(json.loads(resolve('structure/sources/text/passage.test.json', ROOT, index))['text'],
                          'Actual reading.')

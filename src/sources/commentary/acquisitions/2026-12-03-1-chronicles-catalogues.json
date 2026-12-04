@@ -1,0 +1,2446 @@
+{
+  "schema": "triptych-commentary-acquisition/v1",
+  "audited_on": "2026-12-03",
+  "subject": "1 Chronicles collection discovery (Clementine 1Par; First Paralipomenon)",
+  "selection": "Trace the actual first-book constituents, their authors, and editions in Greek, Latin, French and English. Reconcile existing direct and secondary verse coverage against the held register.",
+  "catalogues": [
+    {
+      "id": "pinakes",
+      "title": "IRHT Pinakes, Theodoret on First Paralipomenon",
+      "edition": "CPG 6201.05 individual work part",
+      "url": "https://pinakes.irht.cnrs.fr/notices/oeuvre/11903/",
+      "checked_on": "2026-12-03",
+      "query": "Check Greek manuscript witnesses for the first book independently of Kingdoms and Second Paralipomenon; München gr. 209, ff. 149v–152v."
+    },
+    {
+      "id": "sophia",
+      "title": "Sophia Scriptura, Questions on Kings and Chronicles",
+      "edition": "Greek and CC0 English by Anthropic claude-opus-5-5",
+      "url": "https://sophiascriptura.com/fathers/theodoret-quaestiones-regnorum/",
+      "checked_on": "2026-12-03",
+      "query": "Read the explicit distinction between the two biblical books and the numbered and unnumbered passages. Check the distribution of the four web labels against their actual bodies."
+    },
+    {
+      "id": "pg-5",
+      "title": "Theodoret, First Chronicles exposition and question I",
+      "edition": "PG 80 cols. 801 and 809 opening markers in Sophia",
+      "url": "https://sophiascriptura.com/fathers/theodoret-quaestiones-regnorum/5-1/",
+      "checked_on": "2026-12-03",
+      "query": "Check 5.1 genealogy and division of firstborn privilege, 5.2 David’s ephod and conclusion, and 5.3 new biblical book. Modern delivery labels do not replace native questions."
+    },
+    {
+      "id": "greek-latin",
+      "title": "Migne, Theodoret, tomus primus",
+      "edition": "PG 80, Paris, 1864",
+      "url": "https://books.google.com/books?id=f9wXN9bSv2oC",
+      "checked_on": "2026-12-03",
+      "query": "Identify the historic Greek and Latin edition that can independently control the two first-book texts."
+    },
+    {
+      "id": "bibindex",
+      "title": "BiblIndex, Greek Questions on Chronicles",
+      "edition": "Fernández Marcos and Busto Saiz, 1984, Textos y Estudios Cardenal Cisneros 32",
+      "url": "https://www.biblindex.org/en/work-editions/quaestiones-in-libros-paralipomenon/textos-y-estudios-cardenal-cisneros-32",
+      "checked_on": "2026-12-03",
+      "query": "Separate the critical edition for Paralipomenon from database records for Kingdoms and Octateuch."
+    },
+    {
+      "id": "psj-yale",
+      "title": "Yale, Beinecke MS 322",
+      "edition": "Manuscript description, items 8 and 9",
+      "url": "https://pre1600ms.beinecke.library.yale.edu/docs/pre1600.ms322.htm",
+      "checked_on": "2026-12-03",
+      "query": "Separate ff. 33v–39v on Kings from 39v–45v on Chronicles; read the latter incipit about division of the earth and its explicit on Cyrus. The historic Jerome attribution is corrected in the catalogue."
+    },
+    {
+      "id": "psj-irht",
+      "title": "IRHT Bibale, Pseudo-Jérôme, Questions on Kings and Chronicles",
+      "edition": "Work authority, c. 810–820",
+      "url": "https://bibale.irht.cnrs.fr/38473",
+      "checked_on": "2026-12-03",
+      "query": "Check the medieval work identity and the scope of the modern Saltman treatment of Samuel before assigning English or critical text to Chronicles."
+    },
+    {
+      "id": "raban-ms",
+      "title": "Bayerische Staatsbibliothek, Clm 6262",
+      "edition": "Digitized medieval Latin manuscript",
+      "url": "https://www.digitale-sammlungen.de/en/details/bsb00013022",
+      "checked_on": "2026-12-03",
+      "query": "Locate the Rabanus manuscript of the Chronicles commentary independently of the Regum work."
+    },
+    {
+      "id": "raban-pal",
+      "title": "Pal. lat. 197, Rabanus on Chronicles",
+      "edition": "Heidelberg manuscript inventory, ff. 111ra–236va",
+      "url": "https://www.ub.uni-heidelberg.de/digi-pdf-katalogisate/sammlung52/werk/pdf/bav_pal_lat_197.pdf#page=5",
+      "checked_on": "2026-12-03",
+      "query": "Inspect the dedication, four authorial books, and their relation to the two biblical books."
+    },
+    {
+      "id": "raban-text",
+      "title": "Rabanus Maurus, Commentaria in Paralipomena",
+      "edition": "Historic Latin of PL 109 with column markers, transcription",
+      "url": "https://la.wikisource.org/wiki/Commentaria_in_Paralipomena_(Rabanus_Maurus)",
+      "checked_on": "2026-12-03",
+      "query": "Read the distinction from his earlier Kings commentary in the dedicatory preface and the discussion of the count by Joab."
+    },
+    {
+      "id": "raban-incipit",
+      "title": "Rabanus, genealogy from Adam",
+      "edition": "PL 109 reading, electronic Latin rendering",
+      "url": "https://www.documentacatholicaomnia.eu/02m/0788-0856%2C_Rabanus_Maurus%2C_Commentaria_In_Libros_II_Paralipomenon%2C_MLT.pdf#page=2",
+      "checked_on": "2026-12-03",
+      "query": "Read the commentary distinguishing Noah as the tenth and his sons, across 1Par 1:1–4; later digital spellings require print collation."
+    },
+    {
+      "id": "glossa",
+      "title": "IRHT Gloss-e, First Paralipomenon",
+      "edition": "Medieval gloss, chapter one, text and apparatus",
+      "url": "https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?chapitre=16_1&id=liber&numLivre=16",
+      "checked_on": "2026-12-03",
+      "query": "Read the gloss on the count from Adam to Noah. Distinguish direct gloss, biblical text and source identification."
+    },
+    {
+      "id": "glossa-raban",
+      "title": "IRHT Gloss-e, First Paralipomenon chapter three",
+      "edition": "Historical gloss and attribution to Rabanus, PL 109.296C–D",
+      "url": "https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?chapitre=16_3&id=liber&numLivre=16",
+      "checked_on": "2026-12-03",
+      "query": "Compare the gloss’s Rabanus attribution and source at 3:1. A source tag by itself cannot attribute the complete compilation."
+    },
+    {
+      "id": "hugh",
+      "title": "Durham Cathedral Library MS A.I.12",
+      "edition": "Catalogue, sections n and o, RB 5922",
+      "url": "https://reed.dur.ac.uk/xtf/view?docId=ark/32150_s2c821gj78f.xml",
+      "checked_on": "2026-12-03",
+      "query": "The first-book postil is ff. 207r–216v, with a grammatical explanation of 1:1 at the incipit; the second work starts 216v."
+    },
+    {
+      "id": "lyra",
+      "title": "Vatican Pal. lat. 109, Nicholas of Lyra",
+      "edition": "Heidelberg, literal postil, RB 5841",
+      "url": "https://digi.ub.uni-heidelberg.de/de/bpd/beschreibungen/bav_pal_lat_109.html",
+      "checked_on": "2026-12-03",
+      "query": "The literal First Chronicles component is ff. 73vb–102ra, followed by second book ff. 102ra–125ra and then the distinct prayer of Manasses."
+    },
+    {
+      "id": "lyra-moral",
+      "title": "Vatican Pal. lat. 116, Nicholas of Lyra",
+      "edition": "Heidelberg, moral postil, RB 5941",
+      "url": "https://digi.ub.uni-heidelberg.de/de/bpd/beschreibungen/bav_pal_lat_116.html",
+      "checked_on": "2026-12-03",
+      "query": "Check First Chronicles ff. 78va–81vb, its separate rubric, and the explicit statement about finding little to remark upon before chapter 10."
+    },
+    {
+      "id": "sanchez",
+      "title": "Gaspar Sánchez on the books of Chronicles",
+      "edition": "Historic Latin, e-rara/Swiss library digitization, cols. 1669–1670",
+      "url": "https://www.e-rara.ch/download/pdf/30010801.pdf#page=6",
+      "checked_on": "2026-12-03",
+      "query": "Chapter III, v. 19: compare Shealtiel and Pedaiah as fathers of Zerubbabel. Distinguish original exposition from the bare backward Kings references under vv. 1 and 4."
+    },
+    {
+      "id": "sanchez-granada",
+      "title": "Granada copies of Sánchez, Kings and Chronicles",
+      "edition": "Lyon 1623 Latin print in Biblioteca Virtual Miguel de Cervantes",
+      "url": "https://www.cervantesvirtual.com/portales/caplletra/obra/gaspariis-sanctii-centumputeolani-in-quatuor-libros-regum-duos-paralipomenon-commentarii-1042851/",
+      "checked_on": "2026-12-03",
+      "query": "Identify the separate Chronicles title and index and the catalogued misnumbering of columns. Collate independent printed copies before quoting."
+    },
+    {
+      "id": "lapide",
+      "title": "Cornelius a Lapide, Latin chapter 3, notes on vv. 17 and 19",
+      "edition": "Historical collected tome IV, p. 99 in this digital delivery",
+      "url": "https://canadienfrancais.org/wp-content/uploads/editions/pdf/CorneliusALapide-CommentariaInScripturamSacram-T04-InLibrosRegum-Paralipomenon-Esdrae-Tobiae-Judith-Esther-Macabaeorum-canadienfrancais.org.pdf#page=102",
+      "checked_on": "2026-12-03",
+      "query": "Read the exegetical distinction between Messianic and other Zerubbabel and contrast his account of the competing adoption view with Sánchez and Radbertus."
+    },
+    {
+      "id": "denis",
+      "title": "Université de Poitiers, Dionysius Carthusianus",
+      "edition": "1552 Cologne, Quentel heirs, Poitiers XVIg-1457, no. 654",
+      "url": "https://bu.univ-poitiers.fr/wp-content/uploads/sites/135/2020/11/fonds-ancien-livres-xvie-d.pdf#page=17",
+      "checked_on": "2026-12-03",
+      "query": "Verify that the printed contents specify each of the two Chronicles books, alongside four books of Kings and several separate constituents."
+    },
+    {
+      "id": "tostado",
+      "title": "Universidad de León LETRA, Alonso Tostado bibliography",
+      "edition": "Manuscript BUS 2509 and 1507 edition",
+      "url": "https://letra.unileon.es/?autorz=alfonso-fernandez-de-madrigal-el-tostado",
+      "checked_on": "2026-12-03",
+      "query": "Distinguish the autograph first Chronicles commentary at Salamanca from BUS 2510, on the first eighteen chapters of the second book."
+    },
+    {
+      "id": "calmet",
+      "title": "Bibliothèque diocésaine de Rennes, Calmet",
+      "edition": "Pierre Emery, Paris, 1712",
+      "url": "https://rennes.bibliossimo.info/pmb/opac_css/index.php?id=291744&lvl=notice_display",
+      "checked_on": "2026-12-03",
+      "query": "Verify true French volume title naming Fourth Kings and both Chronicles with two separate paginations."
+    },
+    {
+      "id": "calmet-1721",
+      "title": "Ghent CaGeWeB, Calmet editions",
+      "edition": "Later separate Chronicles constituent, 1721",
+      "url": "https://www.cageweb.be/catalog/cgw01%3A000052032",
+      "checked_on": "2026-12-03",
+      "query": "Distinguish volume 7 of the later holding from the combined 1712 volume and from the separately translated Bible dictionary."
+    },
+    {
+      "id": "radbertus",
+      "title": "Radbertus, Expositio in Matthaeum I",
+      "edition": "Historic PL Latin transcription, cols. 75C–76A",
+      "url": "https://la.wikisource.org/wiki/Expositio_in_Matthaeum_(Paschasius_Radbertus)/1",
+      "checked_on": "2026-12-03",
+      "query": "Read the entire argument contrasting Matthew 1:12 and 1Par 3:17–19. Distinguish his different proposed kinship solutions and the textual objections."
+    },
+    {
+      "id": "radbertus-brepols",
+      "title": "Brepols, Expositio in Matheo I–IV",
+      "edition": "Beda Paulus ed., CC CM 56, 1984",
+      "url": "https://www.brepols.net/products/IS-9782503035611-1",
+      "checked_on": "2026-12-03",
+      "query": "Confirm that this modern Latin critical edition is a constituent volume of the complete Matthew commentary. The publisher does not identify it as an English translation."
+    },
+    {
+      "id": "origen",
+      "title": "Origen, De principiis",
+      "edition": "Book III.2.1, Frederick Crombie, Ante-Nicene Fathers 4",
+      "url": "https://www.newadvent.org/fathers/04123.htm",
+      "checked_on": "2026-12-03",
+      "query": "Read use of the David census in a list about hostile spiritual powers. The longer interpretation in the paragraph concerns Ahab. Differentiate allusion/support from direct Chronicles exegesis."
+    },
+    {
+      "id": "jerome-gr",
+      "title": "Fourth Century Christianity, Jerome’s Greek-based Chronicles",
+      "edition": "Domnio and Rogatianus preface and NPNF 2.6 description",
+      "url": "https://www.fourthcentury.com/jerome-chronicles-387/",
+      "checked_on": "2026-12-03",
+      "query": "Check addressees and the scope of the NPNF English. The catalogue describes a summary."
+    },
+    {
+      "id": "jerome-heb",
+      "title": "Kevin P. Edgecomb, prologue to Chronicles from Hebrew",
+      "edition": "Berkeley, 2006; explicit translator public-domain release",
+      "url": "https://www.tertullian.org/fathers/jerome_preface_chronicles.htm",
+      "checked_on": "2026-12-03",
+      "query": "Check substance of the later prologue, named translation and explicit permission. Separate translation criticism from verse exposition and from the earlier Domnio/Rogatianus preface."
+    },
+    {
+      "id": "eucherius",
+      "title": "Eucherius of Lyon, Instructiones",
+      "edition": "Latin historical text, section In Paralipomenon",
+      "url": "https://la.wikisource.org/wiki/Instructiones_(Eucherius)",
+      "checked_on": "2026-12-03",
+      "query": "Check the supposedly relevant section: Huldah in the second quarter concerns 2Par 34:22 and 4Kings 22:14. The book-name explanation is also broader than First Chronicles."
+    },
+    {
+      "id": "theotokes",
+      "title": "Theotokes, Greek catena volume II",
+      "edition": "ÖNB, Leipzig 1773",
+      "url": "https://viewer.onb.ac.at/ABO_%2BZ165814301",
+      "checked_on": "2026-12-03",
+      "query": "Check the actual coverage advertised in the volume subtitle: Joshua, Judges, Ruth and four Kingdoms. Chronicles requires independent evidence."
+    },
+    {
+      "id": "andrew",
+      "title": "Brepols, Andrew of Saint Victor, Opera II",
+      "edition": "CC CM 53A, 1996, Latin first edition",
+      "url": "https://www.brepols.net/products/IS-9782503035338-1",
+      "checked_on": "2026-12-03",
+      "query": "The additional epitome is of the last part of Chronicles. The title of the independent Kings commentary alone does not secure 1Par coverage."
+    },
+    {
+      "id": "giles",
+      "title": "Bede, Thirty Questions",
+      "edition": "J. A. Giles, Complete Works, vol. VIII, 1844",
+      "url": "https://archive.org/details/CompleteWorksOfVenerableBedeV08",
+      "checked_on": "2026-12-03",
+      "query": "Verify the edition underlying existing questions IX and XVIII; neither is a separate First Chronicles commentary."
+    },
+    {
+      "id": "foley",
+      "title": "Bede, A Biblical Miscellany",
+      "edition": "Liverpool University Press 1999, W. Trent Foley, Thirty Questions",
+      "url": "https://www.jstor.org/stable/jj.38238737",
+      "checked_on": "2026-12-03",
+      "query": "Distinguish registered Giles Latin and modern published English, and retain their separate rights."
+    },
+    {
+      "id": "challoner",
+      "title": "The Bible, Douay-Rheims, Complete",
+      "edition": "Project Gutenberg 1581, same local SHA-256 as committed held work container",
+      "url": "https://www.gutenberg.org/ebooks/1581",
+      "checked_on": "2026-12-03",
+      "query": "Count and bound post-verse paragraphs across the 29 native chapters, distinguish separate historical prologue, compare 2:7 concatenated lemmata."
+    },
+    {
+      "id": "challoner-2",
+      "title": "Douay-Rheims, First Paralipomenon 2",
+      "edition": "DRBO, numbered 1899 American edition, first book",
+      "url": "https://drbo.org/chapter/13002.htm",
+      "checked_on": "2026-12-03",
+      "query": "Compare the verse and attached annotations for Achar and the anathema, and disambiguate explanation from the transmitted Biblical text."
+    },
+    {
+      "id": "alcuin",
+      "title": "Alcuin, Interrogationes et responsiones in Genesim",
+      "edition": "Migne PL 100, historical Latin, question 177",
+      "url": "https://la.wikisource.org/wiki/Interrogationes_et_responsiones_in_Genesin",
+      "checked_on": "2026-12-03",
+      "query": "Check registered q. 177 and the naming before birth of Solomon in 1Par 22:9. Do not construct a Chronicles commentary from this comparison."
+    },
+    {
+      "id": "lapide-claude",
+      "title": "Cornelius a Lapide, English commentary at lapide.org",
+      "edition": "Online AI English, Claude as named by publisher; distinct from Mossman and Sophia",
+      "checked_on": "2026-12-03",
+      "url": "https://lapide.org/13_i_paralipomenon_03.html",
+      "query": "An independent audit of the publisher’s English table of contents at https://lapide.org/ identified an argumentum and 29 biblical chapters. Check the actual English chapter against the verse-specific Latin. The publisher identifies Claude and explicitly dedicates the English to the public domain. Chapter-unit and original-text collation is still required."
+    }
+  ],
+  "catalogue_leads": [
+    {
+      "token": "1Par",
+      "author": "Theodoret of Cyrus",
+      "title": "Quaestiones in libros Regnorum et Paralipomenon",
+      "bibliographic_locator": "CPG 6201.05, BSB gr.209 ff.149v–152v, PG 80 cols. 801 and 809, Sophia 5.1–5.2.",
+      "coverage_basis": "The exposition explains Nathan and Solomon as brothers (3:5) and the birthright of Joseph versus the leadership of Judah (5:1–2). The native question discusses David’s non-priestly ephod (15:27) and continues through the regnal records (29:29).",
+      "identity_limit": "The first portion is unnumbered in the source and the second opens native question I. Sophia 5.3 belongs to Second Chronicles; there is no fifth book of Kingdoms here. The Octateuch work is separate.",
+      "rights_limit": "Historical Greek/Latin and the 1984 critical Greek have different rights. The site names Anthropic claude-opus-5-5 and CC0 for its English; preserve exact attribution and independent original-text provenance.",
+      "next_action": "Collate the two units to historical print and establish treatment of the extent of the continuing commentary.",
+      "source_ids": [
+        "pinakes",
+        "sophia",
+        "pg-5",
+        "greek-latin",
+        "bibindex"
+      ]
+    },
+    {
+      "token": "1Par",
+      "author": "Pseudo-Jerome",
+      "title": "Quaestiones Hebraicae in libros Regum et Paralipomenon",
+      "bibliographic_locator": "Yale Beinecke 322, item 9 ff. 39v–45v. IRHT Bibale 38473.",
+      "coverage_basis": "The Chronicles incipit interprets the earth’s division in 1Par 1:19 as the time of the tower; its explicit concerns Cyrus at the close of Second Chronicles.",
+      "identity_limit": "The manuscript rubric attributes the work to Jerome; Yale and IRHT classify it as medieval Pseudo-Jerome. The previous part on Kings and the modern Saltman edition on Samuel have separately defined contents.",
+      "rights_limit": "Historic Latin focus; review medieval authorship and standing independently before acceptance. No verified same-work modern English for First Chronicles was found.",
+      "next_action": "Compare the first- and second-book divisions against a print and the actual manuscript, preserving the manuscript attribution as evidence.",
+      "source_ids": [
+        "psj-yale",
+        "psj-irht"
+      ]
+    },
+    {
+      "token": "1Par",
+      "author": "Rabanus Maurus",
+      "title": "Commentaria in libros II Paralipomenon",
+      "bibliographic_locator": "Migne PL 109; BSB Clm 6262; BAV Pal. lat. 197 ff. 111ra–236va.",
+      "coverage_basis": "In 1Par 1:1–4 Rabanus interprets the tenth place of Noah and his three sons. The exposition on the sons of David at 3:1 can independently be recognized in the medieval gloss.",
+      "identity_limit": "Two biblical books are explained across four authorial books. The dedication distinguishes the earlier commentary on Kings. Source credits to Hebrew learning or Josephus do not transfer authorship.",
+      "rights_limit": "Historic Latin, modern transcriptions, and medieval image deliveries require separate review. No full, identified English expression is established here.",
+      "next_action": "Collate the manuscript and print sections, record the four-book authorial order, then verify the independently transmittable English situation.",
+      "source_ids": [
+        "raban-ms",
+        "raban-pal",
+        "raban-text",
+        "raban-incipit",
+        "glossa-raban"
+      ]
+    },
+    {
+      "token": "1Par",
+      "author": "Medieval Latin glossators",
+      "title": "Glossa ordinaria cum Biblia latina",
+      "bibliographic_locator": "IRHT Gloss-e, 1Par 1:1–4 and 3:1.",
+      "coverage_basis": "An early genealogy gloss interprets Noah’s place as tenth. At 3:1 the identification of the source as Rabanus is documented against the Latin commentary.",
+      "identity_limit": "The compilation, the underlying biblical verses and the excerpts credited to an individual such as Rabanus must remain distinct. Legacy Walafrid sole authorship is unverified.",
+      "rights_limit": "Inspect editorial rights and choose an independently reusable manuscript or historic print before admitting text.",
+      "next_action": "Identify individual glosses and their anchors, separating source credit, compiler, and biblical lemma.",
+      "source_ids": [
+        "glossa",
+        "glossa-raban"
+      ]
+    },
+    {
+      "token": "1Par",
+      "author": "Hugh of Saint-Cher",
+      "title": "Postilla in librum I Paralipomenon",
+      "bibliographic_locator": "Durham A.I.12, ff. 207r–216v, section n, RB 5922.",
+      "coverage_basis": "The manuscript begins the exegesis at 1:1 by supplying the relation between Adam and Seth. First and Second Chronicles have distinct rubrics at 207r and 216v.",
+      "identity_limit": "Distinguish the first-book postil from its volume and from Nicholas of Lyra and the anonymous medieval Bible gloss.",
+      "rights_limit": "Historical Latin; the historical work and each digital expression need distinct rights decisions. No same-work English identified.",
+      "next_action": "Use the separate incipit and explicit to locate a reading witness; check individual verse lemmata.",
+      "source_ids": [
+        "hugh"
+      ]
+    },
+    {
+      "token": "1Par",
+      "author": "Nicholas of Lyra",
+      "title": "Postilla litteralis super librum I Paralipomenon",
+      "bibliographic_locator": "BAV Pal. lat. 109 ff. 73vb–102ra, RB 5841.",
+      "coverage_basis": "The author and First Chronicles rubric open on 73vb, and the next book at 102ra. The postil introduces the naming of what was left over with John 6:12 at 74ra.",
+      "identity_limit": "RB 5841 is for the literal postil on this book. The moral postil has separately catalogued incipit, language, structure and manuscript.",
+      "rights_limit": "Pre-modern Latin and modern manuscript-image terms are separate. No authorized English of the full constituent identified here.",
+      "next_action": "Collate the Strasbourg 1492 printing or a controlled manuscript. Distinguish preface and verse comments.",
+      "source_ids": [
+        "lyra"
+      ]
+    },
+    {
+      "token": "1Par",
+      "author": "Nicholas of Lyra",
+      "title": "Postilla moralis super totam Bibliam",
+      "bibliographic_locator": "BAV Pal. lat. 116 ff. 78va–81vb, RB 5941.",
+      "coverage_basis": "The rubric begins the first book, quotes 1:1 and explains the author has little to add before chapter 10. The second book starts at 81vb.",
+      "identity_limit": "An independent moral commentary. The analogous literal postil is RB 5841, independently catalogued in Pal. lat. 109. The distribution of biblical chapters is selective.",
+      "rights_limit": "Pre-modern Latin and modern manuscript images are distinct; verify a reproducible textual source and any English before admission.",
+      "next_action": "Find a stable original and check where interpretative units actually occur.",
+      "source_ids": [
+        "lyra-moral",
+        "lyra"
+      ]
+    },
+    {
+      "token": "1Par",
+      "author": "Cornelius a Lapide",
+      "title": "Commentaria in Iosue, Iudices, Ruth, IV libros Regum et II Paralipomenon",
+      "bibliographic_locator": "Historical Latin tome IV, First Chronicles ch. 3, nn. 17,19, p. 99.",
+      "coverage_basis": "The author tests the identity or distinction of the two Zerubbabels by comparing 1Par 3:17–19 with Matthew 1:12.",
+      "identity_limit": "The observed English is an independent AI rendition of this Chronicles commentary; earlier Gospel translations that also treat the genealogies are distinct expressions of the Gospel commentary.",
+      "rights_limit": "Historic Latin; rights for the specific digital Latin witness must be verified. The separate lapide.org English series attributes translation to Claude and explicitly declares its English public domain. The model version and complete source-unit agreement require separate verification.",
+      "next_action": "Collate the historic Latin constituent and the new English chapter delivery, retain its project-level AI credit, and determine actual coverage at every original unit before pairing.",
+      "source_ids": [
+        "lapide",
+        "lapide-claude"
+      ]
+    },
+    {
+      "token": "1Par",
+      "author": "Gaspar Sánchez",
+      "title": "Commentarii in quatuor libros Regum et duos Paralipomenon",
+      "bibliographic_locator": "Chronicles supplement, ch. 3, coll. 1669–70. Granada also records the Lyon 1623 edition.",
+      "coverage_basis": "Under v. 19 he tests distinct namesakes, natural and adoptive descent against 1Par 3:17–19 and Matthew 1:12. Under vv. 1 and 4 he directs the reader back to his Kings commentary instead.",
+      "identity_limit": "The distinct Chronicles title also calls for comparison with the cross-reference index. A reference back to Kings does not constitute a new unit of exegesis here.",
+      "rights_limit": "Historical Latin print is accessible; corroborate edition imprint and scope with the selected scan. Same-work English remains unestablished.",
+      "next_action": "Verify the paragraphs that actually expound Chronicles and distinguish pointers to earlier volumes.",
+      "source_ids": [
+        "sanchez",
+        "sanchez-granada"
+      ]
+    },
+    {
+      "token": "1Par",
+      "author": "Denis the Carthusian",
+      "title": "Enarratio in librum I Paralipomenon",
+      "bibliographic_locator": "Cologne, Quentel heirs, 1552, Poitiers XVIg-1457 item 654.",
+      "coverage_basis": "The historical title distinguishes both books of Chronicles, the four historical books of Kings, and three other biblical books.",
+      "identity_limit": "The bibliographic item is a compound volume. The band of leaves belonging to the first Chronicles exposition still needs inspection.",
+      "rights_limit": "Historical Latin; separately review the particular delivery and search for an English translation of this constituent.",
+      "next_action": "Locate independent First Chronicles start/end and authored divisions.",
+      "source_ids": [
+        "denis"
+      ]
+    },
+    {
+      "token": "1Par",
+      "author": "Alonso Tostado",
+      "title": "Commentaria in libros Paralipomenon",
+      "bibliographic_locator": "Tostado, Super librum primum Paralipomenon, autograph BUS 2509 and Venice 1507.",
+      "coverage_basis": "The First Chronicles commentary has its own identified autograph, distinguished from BUS 2510 treating the first 18 chapters of 2 Chronicles.",
+      "identity_limit": "A single umbrella harvest suggested both books. The same-work qualification has to be established separately for each of the two identified authorial commentaries.",
+      "rights_limit": "Historical Latin; no same-work First Chronicles English source identified here.",
+      "next_action": "Obtain opening/closing and collate accessible Venice print against the autograph.",
+      "source_ids": [
+        "tostado"
+      ]
+    },
+    {
+      "token": "1Par",
+      "author": "Augustin Calmet",
+      "title": "Commentaire littéral sur tous les livres de l'Ancien et du Nouveau Testament: les Paralipomènes",
+      "bibliographic_locator": "Paris, Pierre Emery, 1712; later 1721 witness in Ghent.",
+      "coverage_basis": "The original French combined Fourth Kings and both Chronicles in 1712. The later Ghent holding lists a distinct 1721 volume for the two Chronicles books.",
+      "identity_limit": "This French commentary is different from Calmet’s subsequently translated Bible dictionary and from the Biblical text that accompanies it.",
+      "rights_limit": "Historical French; exact copy and any identified English commentary translation require independent review.",
+      "next_action": "Collate the First Chronicles constituent of the historic French, and check English title and contents before pairing.",
+      "source_ids": [
+        "calmet",
+        "calmet-1721"
+      ]
+    },
+    {
+      "token": "1Par",
+      "author": "Paschasius Radbertus",
+      "title": "Expositio in Matheo",
+      "bibliographic_locator": "Book I, PL 120, 75C–76A, Matthew 1:12. Modern control Beda Paulus ed., CC CM 56 (1984).",
+      "coverage_basis": "Radbertus explicitly compares Pedaiah and Shealtiel and the two genealogies in 1Par 3:17–19 and Mt 1:12. He tests adoption, alternative names for one person, and the possibility of different people with the same name.",
+      "identity_limit": "This is a cross-book exposition in a Matthew commentary of twelve books; the modern I–IV volume alone is not its completion. Do not confuse the Latin editor Beda Paulus with Bede.",
+      "rights_limit": "The historical print and Wikisource transcription have different rights; the modern Brepols edition is Latin and separately controlled. No reviewed English expression established.",
+      "next_action": "Locate the historical print, collate the part with its own authored boundaries, and assess the complete expression separately.",
+      "source_ids": [
+        "radbertus",
+        "radbertus-brepols"
+      ]
+    },
+    {
+      "token": "1Par",
+      "author": "Jerome",
+      "title": "Praefatio in Paralipomenon iuxta Hebraeos",
+      "bibliographic_locator": "Chronicles prologue to Chromatius, translated by Kevin P. Edgecomb (2006).",
+      "coverage_basis": "Genuine authorial account of the choice among versions for Chronicles: a book-level textual witness. A verse-specific first-book exposition is not established here.",
+      "identity_limit": "Different from the earlier Greek-based preface addressed to Domnio and Rogatianus, from Pseudo-Jerome’s Hebrews questions on Chronicles, and from Jerome’s universal Chronicle.",
+      "rights_limit": "The translator expressly released the 2006 English into the public domain. Verify historical Latin and work-level unit policy prior to reader admission.",
+      "next_action": "Catalog the prolegomenon at its true scope and inspect both expression boundaries without manufacturing a verse address.",
+      "source_ids": [
+        "jerome-heb",
+        "jerome-gr"
+      ]
+    },
+    {
+      "token": "1Par",
+      "author": "Bede the Venerable",
+      "title": "In Regum librum XXX quaestiones",
+      "bibliographic_locator": "Registered Giles vol. VIII questions 9 and 18; 1999 Liverpool English by W. Trent Foley.",
+      "coverage_basis": "Two verified questions already index First Chronicles: q. 9 compares the mighty warrior of 11:11 and q. 18 the building plan of 28:11–12.",
+      "identity_limit": "This complete thirty-question work crosses book boundaries, including books outside its title; keep both established IDs.",
+      "rights_limit": "The 1844 Latin and 1999 modern English are legally distinct; retain the existing disposition of the named English translation.",
+      "next_action": "Retain both existing admitted extents and the whole-original receipt without generating duplicate fragments.",
+      "source_ids": [
+        "giles",
+        "foley"
+      ],
+      "work_id": "work.bede.in-regum-librum-xxx-quaestiones"
+    },
+    {
+      "token": "1Par",
+      "author": "Richard Challoner",
+      "title": "Annotations to the Douay Old Testament",
+      "bibliographic_locator": "Gutenberg 1581, lines 41150–44386 (first book), numbered DRBO 1Par 2:7.",
+      "coverage_basis": "The held first-book text itself contains 24 post-verse annotation paragraphs across 29 chapters. The note after 2:7 contains two separately identified lemmata on Achar and the devoted spoil, numbered independently in the American witness. A note at 4:9 explains the sorrowful name of Jabez.",
+      "identity_limit": "Four already registered notes in Samuel reach First Chronicles by their additional extents; they are separate from the 24 in-book paragraph candidates. Do not count paragraphs as verified authored units.",
+      "rights_limit": "Use the registered historical English delivery and its declared rights. The independent numbered witness is a control.",
+      "next_action": "Collate all 24 candidate paragraphs for possible split lemmata, preserving exact physical bounds before registering additional English passages.",
+      "source_ids": [
+        "challoner",
+        "challoner-2"
+      ],
+      "work_id": "work.richard-challoner.old-testament-annotations"
+    },
+    {
+      "token": "1Par",
+      "author": "Alcuin of York",
+      "title": "Interrogationes et responsiones in Genesim",
+      "bibliographic_locator": "Question 177, Migne PL 100, registered Latin.",
+      "coverage_basis": "1Par 22:9 supplies Solomon’s predicted name in Alcuin’s comparison of persons named before birth.",
+      "identity_limit": "The authorial question belongs to the Genesis work and reaches First Chronicles through a secondary extent.",
+      "rights_limit": "Use the rights of the held transcription; do not infer a whole English witness from the Latin.",
+      "next_action": "Preserve the existing question and distinguish any independent translation acquisition.",
+      "source_ids": [
+        "alcuin"
+      ],
+      "work_id": "work.alcuin-of-york.interrogationes-et-responsiones-in-genesim"
+    }
+  ],
+  "queue_review": {
+    "command": "tools/commentary-work-index queue --book 1Par --json",
+    "totals": {
+      "actions": {
+        "inspect-located-witness": 1,
+        "inspect-registered-edition": 2,
+        "locate-complete-edition": 18,
+        "original-verified-english-gap": 1,
+        "review-author-standing": 38,
+        "review-identity": 2
+      },
+      "book_attributions": 58,
+      "books": 1,
+      "queue_entries": 62,
+      "registered_works": 3,
+      "scope": {
+        "eligible": 24,
+        "unreviewed": 38
+      },
+      "verified_expressions": 1,
+      "whole_expressions": 1
+    },
+    "rows": [
+      {
+        "key": "work.alcuin-of-york.interrogationes-et-responsiones-in-genesim",
+        "author": "Alcuin of York",
+        "title": "Interrogationes et responsiones in Genesim",
+        "scope": "eligible",
+        "work_id": "work.alcuin-of-york.interrogationes-et-responsiones-in-genesim",
+        "next_action": "inspect-registered-edition",
+        "sources": [
+          "admitted_passages"
+        ],
+        "names": [
+          [
+            "Alcuin of York",
+            "Interrogationes et responsiones in Genesim"
+          ],
+          [
+            "Alcuin of York",
+            "Questions and Answers on Genesis"
+          ]
+        ]
+      },
+      {
+        "key": "work.richard-challoner.old-testament-annotations",
+        "author": "Richard Challoner",
+        "title": "Annotations to the Douay Old Testament",
+        "scope": "eligible",
+        "work_id": "work.richard-challoner.old-testament-annotations",
+        "next_action": "inspect-registered-edition",
+        "sources": [
+          "admitted_passages"
+        ],
+        "names": [
+          [
+            "Richard Challoner",
+            "Annotations to the Douay Old Testament"
+          ]
+        ]
+      },
+      {
+        "key": "lead:theodoret%20of%20cyrus/quaestiones%20in%20octateuchum",
+        "author": "Theodoret of Cyrus",
+        "title": "Quaestiones in Octateuchum",
+        "scope": "eligible",
+        "work_id": null,
+        "next_action": "inspect-located-witness",
+        "sources": [
+          "book_attributions",
+          "chapter_leads",
+          "witnesses"
+        ],
+        "names": [
+          [
+            "Theodoret of Cyrus",
+            "Quaestiones in Deuteronomium"
+          ],
+          [
+            "Theodoret of Cyrus",
+            "Quaestiones in Exodum"
+          ],
+          [
+            "Theodoret of Cyrus",
+            "Quaestiones in Genesim"
+          ],
+          [
+            "Theodoret of Cyrus",
+            "Quaestiones in Iosue"
+          ],
+          [
+            "Theodoret of Cyrus",
+            "Quaestiones in Leviticum"
+          ],
+          [
+            "Theodoret of Cyrus",
+            "Quaestiones in Numeros"
+          ],
+          [
+            "Theodoret of Cyrus",
+            "Quaestiones in Octateuchum"
+          ],
+          [
+            "Theodoret of Cyrus",
+            "Quaestiones in libros Paralipomenon"
+          ],
+          [
+            "Theodoret of Cyrus",
+            "Quaestiones in libros Regnorum"
+          ],
+          [
+            "Theodoret of Cyrus",
+            "Quaestiones in libros Regnorum et Paralipomenon"
+          ],
+          [
+            "Theodoret of Cyrus",
+            "Questions on Exodus"
+          ],
+          [
+            "Theodoret of Cyrus",
+            "Questions on Genesis"
+          ],
+          [
+            "Theodoret of Cyrus",
+            "Questions on Leviticus"
+          ]
+        ]
+      },
+      {
+        "key": "lead:cornelius%20a%20lapide/commentaria%20in%20scripturam%20sacram",
+        "author": "Cornelius a Lapide",
+        "title": "Commentaria in Scripturam Sacram",
+        "scope": "eligible",
+        "work_id": null,
+        "next_action": "review-identity",
+        "sources": [
+          "book_attributions",
+          "chapter_leads"
+        ],
+        "names": [
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Acta Apostolorum"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Acta Apostolorum, Epistolas Canonicas et Apocalypsin"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Acta Apostolorum, Epistolas canonicas et Apocalypsin"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Danielem prophetam"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Ecclesiasticum"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Epistolas Canonicas"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Esdram, Nehemiam, Tobiam, Iudith, Esther et Machabaeos"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Esdram, Nehemiam, Tobiam, Judith, Esther et Machabaeos"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Ieremiam prophetam"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Ieremiam, Threnos et Baruch"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Iosue, Iudicum, Ruth, IV libros Regum et II Paralipomenon"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Isaiam prophetam"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Jeremiam prophetam"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Numeros"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Omnes Divi Pauli Epistolas"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Pentateuchum Mosis"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Pentateuchum Mosis: In Exodum"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Pentateuchum Mosis: In Leviticum"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Pentateuchum Mosis: In Numeros"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Pentateuchum Mosis: in Genesim"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Proverbia Salomonis"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Sapientiam"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Scripturam Sacram"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in duodecim prophetas minores"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in epistolas canonicas"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in librum Iob"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in omnes divi Pauli epistolas"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in quatuor Evangelia"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in quatuor Evangelia: in Matthaeum"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentarius in Ecclesiasten"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentarius in Ecclesiasticum"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentarius in Evangelium secundum Matthaeum"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentarius in Librum Sapientiae"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentarius in epistolam ad Galatas"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentarius in quatuor Evangelia"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentary on Isaiah"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentary on the Gospel of John"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentary on the Pentateuch: Exodus"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentary on the Pentateuch: Genesis"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentary on the Pentateuch: Leviticus"
+          ]
+        ]
+      },
+      {
+        "key": "lead:hugh%20of%20saint-cher/postillae%20in%20universa%20biblia",
+        "author": "Hugh of Saint-Cher",
+        "title": "Postillae in universa Biblia",
+        "scope": "eligible",
+        "work_id": null,
+        "next_action": "review-identity",
+        "sources": [
+          "chapter_leads"
+        ],
+        "names": [
+          [
+            "Hugh of Saint-Cher",
+            "Postilla in Acta Apostolorum"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postilla in Apocalypsim"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postilla in Danielem"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postilla in Ecclesiasticum"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postilla in Epistolam ad Romanos"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postilla in Evangelium secundum Matthaeum"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postilla in Ezechielem"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postilla in Ieremiam"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postilla in Psalterium"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postilla in Sophoniam"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postilla in epistolam ad Galatas"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postilla in epistolam ad Philippenses"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postilla in librum Iob"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postilla in totam Bibliam"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postilla on Isaiah"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postilla on Jeremiah"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postilla on the Whole Bible"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postilla super Actus Apostolorum"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postillae in Psalterium"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postillae in Universa Biblia"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postillae in totam Bibliam"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postillae in universa Biblia"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postillae in universa Biblia iuxta quadruplicem sensum"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postillae in universa Biblia: In Danielem"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postillae in universa Biblia: In Exodum"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postillae in universa Biblia: In Leviticum"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postillae in universa Biblia: In Osee"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postillae in universa Biblia: In librum Numerorum"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postillae in universa Biblia: in Osee"
+          ]
+        ]
+      },
+      {
+        "key": "lead:cornelius%20a%20lapide/commentaria%20in%20iosue%2C%20iudices%2C%20ruth%2C%20iv%20libros%20regum%20et%20ii%20paralipomenon",
+        "author": "Cornelius a Lapide",
+        "title": "Commentaria in Iosue, Iudices, Ruth, IV libros Regum et II Paralipomenon",
+        "scope": "eligible",
+        "work_id": null,
+        "next_action": "locate-complete-edition",
+        "sources": [
+          "book_attributions"
+        ],
+        "names": [
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Iosue, Iudices, Ruth, IV libros Regum et II Paralipomenon"
+          ]
+        ]
+      },
+      {
+        "key": "lead:denis%20the%20carthusian/enarratio%20in%20libros%20paralipomenon",
+        "author": "Denis the Carthusian",
+        "title": "Enarratio in libros Paralipomenon",
+        "scope": "eligible",
+        "work_id": null,
+        "next_action": "locate-complete-edition",
+        "sources": [
+          "book_attributions"
+        ],
+        "names": [
+          [
+            "Denis the Carthusian",
+            "Enarratio in libros Paralipomenon"
+          ]
+        ]
+      },
+      {
+        "key": "lead:denis%20the%20carthusian/enarratio%20in%20librum%20i%20paralipomenon",
+        "author": "Denis the Carthusian",
+        "title": "Enarratio in librum I Paralipomenon",
+        "scope": "eligible",
+        "work_id": null,
+        "next_action": "locate-complete-edition",
+        "sources": [
+          "book_attributions"
+        ],
+        "names": [
+          [
+            "Denis the Carthusian",
+            "Enarratio in librum I Paralipomenon"
+          ]
+        ]
+      },
+      {
+        "key": "lead:denis%20the%20carthusian/enarrationes%20in%20omnes%20libros%20sacrae%20scripturae",
+        "author": "Denis the Carthusian",
+        "title": "Enarrationes in omnes libros sacrae Scripturae",
+        "scope": "eligible",
+        "work_id": null,
+        "next_action": "locate-complete-edition",
+        "sources": [
+          "chapter_leads"
+        ],
+        "names": [
+          [
+            "Denis the Carthusian",
+            "Enarrationes in omnes libros sacrae Scripturae"
+          ]
+        ]
+      },
+      {
+        "key": "lead:denis%20the%20carthusian/enarrationes%20in%20universam%20bibliam",
+        "author": "Denis the Carthusian",
+        "title": "Enarrationes in universam Bibliam",
+        "scope": "eligible",
+        "work_id": null,
+        "next_action": "locate-complete-edition",
+        "sources": [
+          "chapter_leads"
+        ],
+        "names": [
+          [
+            "Denis the Carthusian",
+            "Commentary on Exodus"
+          ],
+          [
+            "Denis the Carthusian",
+            "Commentary on the Gospel of John"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Acta Apostolorum"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Actus Apostolorum"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Danielem prophetam"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Ecclesiasten"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Ecclesiasticum"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Epistolam II ad Corinthios"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Epistolam ad Ephesios"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Epistolam ad Romanos"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Evangelium secundum Ioannem"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Evangelium secundum Lucam"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Evangelium secundum Marcum"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Evangelium secundum Matthaeum"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Exodum"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Genesim"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Isaiam"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Isaiam prophetam"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Jeremiam prophetam"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Leviticum"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Librum Sapientiae"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in epistolam I ad Thessalonicenses"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in epistolam I ad Timotheum"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in epistolam ad Colossenses"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in epistolam ad Galatas"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in epistolam ad Hebraeos"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in epistolam ad Philemonem"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in epistolam ad Philippenses"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in epistolam ad Titum"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in epistolam ii ad Thessalonicenses"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in librum Esther"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in librum Iob"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in librum Numerorum"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in librum Sapientiae"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in librum Tobiae"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in librum primum Regum"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarrationes in Psalmos"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarrationes in duodecim prophetas minores"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarrationes in quatuor Evangelistas"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarrationes in universam Bibliam"
+          ]
+        ]
+      },
+      {
+        "key": "lead:hugh%20of%20saint-cher/postilla%20in%20libros%20paralipomenon",
+        "author": "Hugh of Saint-Cher",
+        "title": "Postilla in libros Paralipomenon",
+        "scope": "eligible",
+        "work_id": null,
+        "next_action": "locate-complete-edition",
+        "sources": [
+          "book_attributions"
+        ],
+        "names": [
+          [
+            "Hugh of Saint-Cher",
+            "Postilla in libros Paralipomenon"
+          ]
+        ]
+      },
+      {
+        "key": "lead:hugh%20of%20saint-cher/postilla%20in%20librum%20i%20paralipomenon",
+        "author": "Hugh of Saint-Cher",
+        "title": "Postilla in librum I Paralipomenon",
+        "scope": "eligible",
+        "work_id": null,
+        "next_action": "locate-complete-edition",
+        "sources": [
+          "book_attributions"
+        ],
+        "names": [
+          [
+            "Hugh of Saint-Cher",
+            "Postilla in librum I Paralipomenon"
+          ]
+        ]
+      },
+      {
+        "key": "lead:hugh%20of%20saint-cher/postillae%20in%20universa%20biblia%3A%20in%20i%20paralipomenon",
+        "author": "Hugh of Saint-Cher",
+        "title": "Postillae in universa Biblia: in I Paralipomenon",
+        "scope": "eligible",
+        "work_id": null,
+        "next_action": "locate-complete-edition",
+        "sources": [
+          "book_attributions"
+        ],
+        "names": [
+          [
+            "Hugh of Saint-Cher",
+            "Postillae in universa Biblia: in I Paralipomenon"
+          ]
+        ]
+      },
+      {
+        "key": "lead:jerome/quaestiones%20hebraicae%20in%20libros%20paralipomenon",
+        "author": "Jerome",
+        "title": "Quaestiones Hebraicae in libros Paralipomenon",
+        "scope": "eligible",
+        "work_id": null,
+        "next_action": "locate-complete-edition",
+        "sources": [
+          "book_attributions"
+        ],
+        "names": [
+          [
+            "Jerome",
+            "Quaestiones Hebraicae in libros Paralipomenon"
+          ],
+          [
+            "Jerome",
+            "Quaestiones hebraicae in libros Paralipomenon"
+          ]
+        ]
+      },
+      {
+        "key": "lead:jerome/quaestiones%20hebraicae%20in%20libros%20regum%20et%20paralipomenon",
+        "author": "Jerome",
+        "title": "Quaestiones Hebraicae in libros Regum et Paralipomenon",
+        "scope": "eligible",
+        "work_id": null,
+        "next_action": "locate-complete-edition",
+        "sources": [
+          "book_attributions"
+        ],
+        "names": [
+          [
+            "Jerome",
+            "Quaestiones Hebraicae in libros Regum et Paralipomenon"
+          ]
+        ]
+      },
+      {
+        "key": "lead:nicholas%20of%20lyra/postilla%20litteralis%20in%20libros%20paralipomenon",
+        "author": "Nicholas of Lyra",
+        "title": "Postilla litteralis in libros Paralipomenon",
+        "scope": "eligible",
+        "work_id": null,
+        "next_action": "locate-complete-edition",
+        "sources": [
+          "book_attributions"
+        ],
+        "names": [
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis in libros Paralipomenon"
+          ]
+        ]
+      },
+      {
+        "key": "lead:nicholas%20of%20lyra/postilla%20litteralis%20super%20librum%20i%20paralipomenon",
+        "author": "Nicholas of Lyra",
+        "title": "Postilla litteralis super librum I Paralipomenon",
+        "scope": "eligible",
+        "work_id": null,
+        "next_action": "locate-complete-edition",
+        "sources": [
+          "book_attributions"
+        ],
+        "names": [
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis super librum I Paralipomenon"
+          ]
+        ]
+      },
+      {
+        "key": "lead:nicholas%20of%20lyra/postilla%20litteralis%20super%20totam%20bibliam",
+        "author": "Nicholas of Lyra",
+        "title": "Postilla litteralis super totam Bibliam",
+        "scope": "eligible",
+        "work_id": null,
+        "next_action": "locate-complete-edition",
+        "sources": [
+          "chapter_leads"
+        ],
+        "names": [
+          [
+            "Nicholas of Lyra",
+            "Literal Postill on Leviticus"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Literal Postill on the Whole Bible"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Literal Postill on the Whole Bible: Leviticus"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla Litteralis super Totam Bibliam"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis on Jeremiah"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis on Luke"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis super Evangelium Matthaei"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis super Genesim"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis super Isaiam"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis super Psalterium"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis super librum Sapientiae"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis super totam Bibliam"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis super totam Bibliam (in Michaeam)"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis super totam Bibliam: Genesis"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis super totam Bibliam: In Danielem"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis super totam Bibliam: In Exodum"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis super totam Bibliam: In Leviticum"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis super totam Bibliam: In Numeros"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis super totam Bibliam: In Osee"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis super totam Bibliam: In librum Numerorum"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis super totam Bibliam: in Osee"
+          ]
+        ]
+      },
+      {
+        "key": "lead:nicholas%20of%20lyra/postilla%20litteralis%20super%20totam%20bibliam%3A%20in%20i%20paralipomenon",
+        "author": "Nicholas of Lyra",
+        "title": "Postilla litteralis super totam Bibliam: in I Paralipomenon",
+        "scope": "eligible",
+        "work_id": null,
+        "next_action": "locate-complete-edition",
+        "sources": [
+          "book_attributions"
+        ],
+        "names": [
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis super totam Bibliam: in I Paralipomenon"
+          ]
+        ]
+      },
+      {
+        "key": "lead:rabanus%20maurus/commentaria%20in%20libros%20ii%20paralipomenon",
+        "author": "Rabanus Maurus",
+        "title": "Commentaria in libros II Paralipomenon",
+        "scope": "eligible",
+        "work_id": null,
+        "next_action": "locate-complete-edition",
+        "sources": [
+          "book_attributions",
+          "chapter_leads"
+        ],
+        "names": [
+          [
+            "Rabanus Maurus",
+            "Commentaria in libros II Paralipomenon"
+          ]
+        ]
+      },
+      {
+        "key": "lead:rabanus%20maurus/commentaria%20in%20paralipomenon",
+        "author": "Rabanus Maurus",
+        "title": "Commentaria in Paralipomenon",
+        "scope": "eligible",
+        "work_id": null,
+        "next_action": "locate-complete-edition",
+        "sources": [
+          "book_attributions",
+          "chapter_leads"
+        ],
+        "names": [
+          [
+            "Rabanus Maurus",
+            "Commentaria in Paralipomenon"
+          ],
+          [
+            "Rabanus Maurus",
+            "Commentaria in libros Paralipomenon"
+          ]
+        ]
+      },
+      {
+        "key": "lead:walafrid%20strabo/glossa%20ordinaria%20in%20libros%20paralipomenon",
+        "author": "Walafrid Strabo",
+        "title": "Glossa ordinaria in libros Paralipomenon",
+        "scope": "eligible",
+        "work_id": null,
+        "next_action": "locate-complete-edition",
+        "sources": [
+          "book_attributions"
+        ],
+        "names": [
+          [
+            "Walafrid Strabo",
+            "Glossa ordinaria in libros Paralipomenon"
+          ]
+        ]
+      },
+      {
+        "key": "lead:walafrid%20strabo/glossa%20ordinaria%20in%20librum%20i%20paralipomenon",
+        "author": "Walafrid Strabo",
+        "title": "Glossa ordinaria in librum I Paralipomenon",
+        "scope": "eligible",
+        "work_id": null,
+        "next_action": "locate-complete-edition",
+        "sources": [
+          "book_attributions"
+        ],
+        "names": [
+          [
+            "Walafrid Strabo",
+            "Glossa ordinaria in librum I Paralipomenon"
+          ]
+        ]
+      },
+      {
+        "key": "lead:adam%20clarke/the%20holy%20bible%20with%20a%20commentary%20and%20critical%20notes",
+        "author": "Adam Clarke",
+        "title": "The Holy Bible with a Commentary and Critical Notes",
+        "scope": "unreviewed",
+        "work_id": null,
+        "next_action": "review-author-standing",
+        "sources": [
+          "book_attributions"
+        ],
+        "names": [
+          [
+            "Adam Clarke",
+            "The Holy Bible with a Commentary and Critical Notes"
+          ],
+          [
+            "Adam Clarke",
+            "The Holy Bible with a Commentary and Critical Notes: Jeremiah"
+          ]
+        ]
+      },
+      {
+        "key": "lead:adam%20clarke/the%20holy%20bible%20with%20a%20commentary%20and%20critical%20notes%3A%201%20chronicles",
+        "author": "Adam Clarke",
+        "title": "The Holy Bible with a Commentary and Critical Notes: 1 Chronicles",
+        "scope": "unreviewed",
+        "work_id": null,
+        "next_action": "review-author-standing",
+        "sources": [
+          "book_attributions"
+        ],
+        "names": [
+          [
+            "Adam Clarke",
+            "The Holy Bible with a Commentary and Critical Notes: 1 Chronicles"
+          ]
+        ]
+      },
+      {
+        "key": "lead:adam%20clarke/the%20holy%20bible%2C%20with%20a%20commentary%20and%20critical%20notes",
+        "author": "Adam Clarke",
+        "title": "The Holy Bible, with a Commentary and Critical Notes",
+        "scope": "unreviewed",
+        "work_id": null,
+        "next_action": "review-author-standing",
+        "sources": [
+          "book_attributions"
+        ],
+        "names": [
+          [
+            "Adam Clarke",
+            "The Holy Bible, with a Commentary and Critical Notes"
+          ]
+        ]
+      },
+      {
+        "key": "lead:alonso%20tostado/commentaria%20in%20i%20et%20ii%20paralipomenon",
+        "author": "Alonso Tostado",
+        "title": "Commentaria in I et II Paralipomenon",
+        "scope": "unreviewed",
+        "work_id": null,
+        "next_action": "review-author-standing",
+        "sources": [
+          "book_attributions"
+        ],
+        "names": [
+          [
+            "Alonso Tostado",
+            "Commentaria in I et II Paralipomenon"
+          ]
+        ]
+      },
+      {
+        "key": "lead:alonso%20tostado/commentaria%20in%20libros%20paralipomenon",
+        "author": "Alonso Tostado",
+        "title": "Commentaria in libros Paralipomenon",
+        "scope": "unreviewed",
+        "work_id": null,
+        "next_action": "review-author-standing",
+        "sources": [
+          "book_attributions"
+        ],
+        "names": [
+          [
+            "Alonso Tostado",
+            "Commentaria in libros Paralipomenon"
+          ]
+        ]
+      },
+      {
+        "key": "lead:augustin%20calmet/commentaire%20litt%C3%A9ral%20sur%20tous%20les%20livres%20de%20l%27ancien%20et%20du%20nouveau%20testament",
+        "author": "Augustin Calmet",
+        "title": "Commentaire littéral sur tous les livres de l'Ancien et du Nouveau Testament",
+        "scope": "unreviewed",
+        "work_id": null,
+        "next_action": "review-author-standing",
+        "sources": [
+          "book_attributions"
+        ],
+        "names": [
+          [
+            "Augustin Calmet",
+            "Commentaire Littéral sur Tous les Livres de l'Ancien et du Nouveau Testament"
+          ],
+          [
+            "Augustin Calmet",
+            "Commentaire litteral sur tous les livres de l'Ancien et du Nouveau Testament"
+          ],
+          [
+            "Augustin Calmet",
+            "Commentaire litteral sur tous les livres de l'Ancien et du Nouveau Testament: la Genese"
+          ],
+          [
+            "Augustin Calmet",
+            "Commentaire littéral sur Jérémie"
+          ],
+          [
+            "Augustin Calmet",
+            "Commentaire littéral sur la Genèse"
+          ],
+          [
+            "Augustin Calmet",
+            "Commentaire littéral sur le livre de Job"
+          ],
+          [
+            "Augustin Calmet",
+            "Commentaire littéral sur les Actes des Apôtres"
+          ],
+          [
+            "Augustin Calmet",
+            "Commentaire littéral sur tous les livres de l'Ancien et du Nouveau Testament"
+          ],
+          [
+            "Augustin Calmet",
+            "Commentaire littéral sur tous les livres de l'Ancien et du Nouveau Testament (Jérémie)"
+          ],
+          [
+            "Augustin Calmet",
+            "Commentaire littéral sur tous les livres de l'Ancien et du Nouveau Testament: Daniel"
+          ],
+          [
+            "Augustin Calmet",
+            "Commentaire littéral sur tous les livres de l'Ancien et du Nouveau Testament: L'Exode"
+          ],
+          [
+            "Augustin Calmet",
+            "Commentaire littéral sur tous les livres de l'Ancien et du Nouveau Testament: Le Lévitique"
+          ],
+          [
+            "Augustin Calmet",
+            "Commentaire littéral sur tous les livres de l'Ancien et du Nouveau Testament: Les Nombres"
+          ],
+          [
+            "Augustin Calmet",
+            "Commentaire littéral sur tous les livres de l'Ancien et du Nouveau Testament: Osée"
+          ],
+          [
+            "Augustin Calmet",
+            "Literal Commentary on All the Books of the Old and New Testament"
+          ],
+          [
+            "Augustin Calmet",
+            "Literal Commentary on All the Books of the Old and New Testament: Leviticus"
+          ],
+          [
+            "Augustin Calmet",
+            "Literal Commentary on Exodus"
+          ]
+        ]
+      },
+      {
+        "key": "lead:augustin%20calmet/commentaire%20litt%C3%A9ral%20sur%20tous%20les%20livres%20de%20l%27ancien%20et%20du%20nouveau%20testament%3A%20les%20paralipom%C3%A8nes",
+        "author": "Augustin Calmet",
+        "title": "Commentaire littéral sur tous les livres de l'Ancien et du Nouveau Testament: les Paralipomènes",
+        "scope": "unreviewed",
+        "work_id": null,
+        "next_action": "review-author-standing",
+        "sources": [
+          "book_attributions"
+        ],
+        "names": [
+          [
+            "Augustin Calmet",
+            "Commentaire littéral sur tous les livres de l'Ancien et du Nouveau Testament: les Paralipomènes"
+          ]
+        ]
+      },
+      {
+        "key": "lead:carl%20friedrich%20keil/biblischer%20commentar%20uber%20die%20nachexilischen%20geschichtsbucher%3A%20chronik%2C%20esra%2C%20nehemia%20und%20esther",
+        "author": "Carl Friedrich Keil",
+        "title": "Biblischer Commentar uber die nachexilischen Geschichtsbucher: Chronik, Esra, Nehemia und Esther",
+        "scope": "unreviewed",
+        "work_id": null,
+        "next_action": "review-author-standing",
+        "sources": [
+          "book_attributions"
+        ],
+        "names": [
+          [
+            "Carl Friedrich Keil",
+            "Biblischer Commentar uber die nachexilischen Geschichtsbucher: Chronik, Esra, Nehemia und Esther"
+          ]
+        ]
+      },
+      {
+        "key": "lead:carl%20friedrich%20keil/biblischer%20commentar%20%C3%BCber%20die%20nachexilischen%20geschichtsb%C3%BCcher%3A%20chronik",
+        "author": "Carl Friedrich Keil",
+        "title": "Biblischer Commentar über die nachexilischen Geschichtsbücher: Chronik",
+        "scope": "unreviewed",
+        "work_id": null,
+        "next_action": "review-author-standing",
+        "sources": [
+          "book_attributions"
+        ],
+        "names": [
+          [
+            "Carl Friedrich Keil",
+            "Biblischer Commentar über die nachexilischen Geschichtsbücher: Chronik"
+          ]
+        ]
+      },
+      {
+        "key": "lead:carl%20friedrich%20keil/biblischer%20commentar%20%C3%BCber%20die%20nachexilischen%20geschichtsb%C3%BCcher%3A%20chronik%2C%20esra%2C%20nehemia%20und%20esther",
+        "author": "Carl Friedrich Keil",
+        "title": "Biblischer Commentar über die nachexilischen Geschichtsbücher: Chronik, Esra, Nehemia und Esther",
+        "scope": "unreviewed",
+        "work_id": null,
+        "next_action": "review-author-standing",
+        "sources": [
+          "book_attributions"
+        ],
+        "names": [
+          [
+            "Carl Friedrich Keil",
+            "Biblischer Commentar über die nachexilischen Geschichtsbücher: Chronik, Esra, Nehemia und Esther"
+          ]
+        ]
+      },
+      {
+        "key": "lead:charles%20simeon/horae%20homileticae",
+        "author": "Charles Simeon",
+        "title": "Horae Homileticae",
+        "scope": "unreviewed",
+        "work_id": null,
+        "next_action": "review-author-standing",
+        "sources": [
+          "book_attributions"
+        ],
+        "names": [
+          [
+            "Charles Simeon",
+            "Horae Homileticae"
+          ]
+        ]
+      },
+      {
+        "key": "lead:christopher%20wordsworth/the%20holy%20bible%2C%20with%20notes%20and%20introductions",
+        "author": "Christopher Wordsworth",
+        "title": "The Holy Bible, with Notes and Introductions",
+        "scope": "unreviewed",
+        "work_id": null,
+        "next_action": "review-author-standing",
+        "sources": [
+          "book_attributions"
+        ],
+        "names": [
+          [
+            "Christopher Wordsworth",
+            "The Holy Bible, with Notes and Introductions"
+          ]
+        ]
+      },
+      {
+        "key": "lead:ernst%20bertheau/die%20bucher%20der%20chronik%20erklart",
+        "author": "Ernst Bertheau",
+        "title": "Die Bucher der Chronik erklart",
+        "scope": "unreviewed",
+        "work_id": null,
+        "next_action": "review-author-standing",
+        "sources": [
+          "book_attributions"
+        ],
+        "names": [
+          [
+            "Ernst Bertheau",
+            "Die Bucher der Chronik erklart"
+          ]
+        ]
+      },
+      {
+        "key": "lead:ernst%20bertheau/die%20b%C3%BCcher%20der%20chronik%20erkl%C3%A4rt",
+        "author": "Ernst Bertheau",
+        "title": "Die Bücher der Chronik erklärt",
+        "scope": "unreviewed",
+        "work_id": null,
+        "next_action": "review-author-standing",
+        "sources": [
+          "book_attributions"
+        ],
+        "names": [
+          [
+            "Ernst Bertheau",
+            "Die Bücher der Chronik erklärt"
+          ]
+        ]
+      },
+      {
+        "key": "lead:gaspar%20s%C3%A1nchez/commentarii%20in%20quatuor%20libros%20regum%20et%20duos%20paralipomenon",
+        "author": "Gaspar Sánchez",
+        "title": "Commentarii in quatuor libros Regum et duos Paralipomenon",
+        "scope": "unreviewed",
+        "work_id": null,
+        "next_action": "review-author-standing",
+        "sources": [
+          "book_attributions"
+        ],
+        "names": [
+          [
+            "Gaspar Sánchez",
+            "Commentarii in quatuor libros Regum et duos Paralipomenon"
+          ]
+        ]
+      },
+      {
+        "key": "lead:giovanni%20stefano%20menochio/brevis%20explicatio%20sensus%20litteralis%20totius%20sacrae%20scripturae",
+        "author": "Giovanni Stefano Menochio",
+        "title": "Brevis explicatio sensus litteralis totius Sacrae Scripturae",
+        "scope": "unreviewed",
+        "work_id": null,
+        "next_action": "review-author-standing",
+        "sources": [
+          "book_attributions"
+        ],
+        "names": [
+          [
+            "Giovanni Stefano Menochio",
+            "Brevis Explicatio Sensus Litteralis Totius Sacrae Scripturae"
+          ],
+          [
+            "Giovanni Stefano Menochio",
+            "Brevis explicatio sensus literalis totius Sacrae Scripturae"
+          ],
+          [
+            "Giovanni Stefano Menochio",
+            "Brevis explicatio sensus litteralis totius Sacrae Scripturae"
+          ],
+          [
+            "Giovanni Stefano Menochio",
+            "Brevis explicatio sensus litteralis totius Scripturae"
+          ]
+        ]
+      },
+      {
+        "key": "lead:giovanni%20stefano%20menochio/brevis%20expositio%20sensus%20litteralis%20totius%20sacrae%20scripturae%3A%20in%20paralipomena",
+        "author": "Giovanni Stefano Menochio",
+        "title": "Brevis expositio sensus litteralis totius Sacrae Scripturae: in Paralipomena",
+        "scope": "unreviewed",
+        "work_id": null,
+        "next_action": "review-author-standing",
+        "sources": [
+          "book_attributions"
+        ],
+        "names": [
+          [
+            "Giovanni Stefano Menochio",
+            "Brevis expositio sensus litteralis totius Sacrae Scripturae: in Paralipomena"
+          ]
+        ]
+      },
+      {
+        "key": "lead:hugo%20grotius/annotationes%20in%20vetus%20testamentum",
+        "author": "Hugo Grotius",
+        "title": "Annotationes in Vetus Testamentum",
+        "scope": "unreviewed",
+        "work_id": null,
+        "next_action": "review-author-standing",
+        "sources": [
+          "book_attributions"
+        ],
+        "names": [
+          [
+            "Hugo Grotius",
+            "Annotationes in Vetus Testamentum"
+          ]
+        ]
+      },
+      {
+        "key": "lead:jacobus%20tirinus/commentarius%20in%20sacram%20scripturam",
+        "author": "Jacobus Tirinus",
+        "title": "Commentarius in Sacram Scripturam",
+        "scope": "unreviewed",
+        "work_id": null,
+        "next_action": "review-author-standing",
+        "sources": [
+          "book_attributions"
+        ],
+        "names": [
+          [
+            "Jacobus Tirinus",
+            "Commentarius in Acta Apostolorum"
+          ],
+          [
+            "Jacobus Tirinus",
+            "Commentarius in Sacram Scripturam"
+          ],
+          [
+            "Jacobus Tirinus",
+            "Commentarius in Vetus et Novum Testamentum"
+          ]
+        ]
+      },
+      {
+        "key": "lead:jacobus%20tirinus/commentarius%20in%20sacram%20scripturam%3A%20in%20libros%20paralipomenon",
+        "author": "Jacobus Tirinus",
+        "title": "Commentarius in Sacram Scripturam: in libros Paralipomenon",
+        "scope": "unreviewed",
+        "work_id": null,
+        "next_action": "review-author-standing",
+        "sources": [
+          "book_attributions"
+        ],
+        "names": [
+          [
+            "Jacobus Tirinus",
+            "Commentarius in Sacram Scripturam: in libros Paralipomenon"
+          ]
+        ]
+      },
+      {
+        "key": "lead:john%20gill/an%20exposition%20of%20the%20old%20testament",
+        "author": "John Gill",
+        "title": "An Exposition of the Old Testament",
+        "scope": "unreviewed",
+        "work_id": null,
+        "next_action": "review-author-standing",
+        "sources": [
+          "book_attributions"
+        ],
+        "names": [
+          [
+            "John Gill",
+            "An Exposition of the New Testament"
+          ],
+          [
+            "John Gill",
+            "An Exposition of the Old Testament"
+          ],
+          [
+            "John Gill",
+            "An Exposition of the Old Testament (Micah)"
+          ],
+          [
+            "John Gill",
+            "An Exposition of the Old Testament: Leviticus"
+          ],
+          [
+            "John Gill",
+            "An Exposition of the Old Testament: Numbers"
+          ],
+          [
+            "John Gill",
+            "An Exposition of the Old and New Testament"
+          ],
+          [
+            "John Gill",
+            "An Exposition of the Old and New Testaments"
+          ]
+        ]
+      },
+      {
+        "key": "lead:john%20gill/an%20exposition%20of%20the%20old%20testament%3A%201%20chronicles",
+        "author": "John Gill",
+        "title": "An Exposition of the Old Testament: 1 Chronicles",
+        "scope": "unreviewed",
+        "work_id": null,
+        "next_action": "review-author-standing",
+        "sources": [
+          "book_attributions"
+        ],
+        "names": [
+          [
+            "John Gill",
+            "An Exposition of the Old Testament: 1 Chronicles"
+          ]
+        ]
+      },
+      {
+        "key": "lead:joseph%20benson/commentary%20on%20the%20old%20and%20new%20testaments",
+        "author": "Joseph Benson",
+        "title": "Commentary on the Old and New Testaments",
+        "scope": "unreviewed",
+        "work_id": null,
+        "next_action": "review-author-standing",
+        "sources": [
+          "book_attributions"
+        ],
+        "names": [
+          [
+            "Joseph Benson",
+            "Commentary on the Old and New Testaments"
+          ]
+        ]
+      },
+      {
+        "key": "lead:matthew%20henry/an%20exposition%20of%20the%20old%20and%20new%20testament",
+        "author": "Matthew Henry",
+        "title": "An Exposition of the Old and New Testament",
+        "scope": "unreviewed",
+        "work_id": null,
+        "next_action": "review-author-standing",
+        "sources": [
+          "book_attributions"
+        ],
+        "names": [
+          [
+            "Matthew Henry",
+            "An Exposition of the Old and New Testament"
+          ],
+          [
+            "Matthew Henry",
+            "An Exposition of the Old and New Testament (Micah)"
+          ],
+          [
+            "Matthew Henry",
+            "An Exposition of the Old and New Testament: Numbers"
+          ],
+          [
+            "Matthew Henry",
+            "An Exposition of the Old and New Testaments"
+          ]
+        ]
+      },
+      {
+        "key": "lead:matthew%20henry/an%20exposition%20of%20the%20old%20and%20new%20testament%3A%201%20chronicles",
+        "author": "Matthew Henry",
+        "title": "An Exposition of the Old and New Testament: 1 Chronicles",
+        "scope": "unreviewed",
+        "work_id": null,
+        "next_action": "review-author-standing",
+        "sources": [
+          "book_attributions"
+        ],
+        "names": [
+          [
+            "Matthew Henry",
+            "An Exposition of the Old and New Testament: 1 Chronicles"
+          ]
+        ]
+      },
+      {
+        "key": "lead:matthew%20poole/annotations%20upon%20the%20holy%20bible",
+        "author": "Matthew Poole",
+        "title": "Annotations upon the Holy Bible",
+        "scope": "unreviewed",
+        "work_id": null,
+        "next_action": "review-author-standing",
+        "sources": [
+          "book_attributions"
+        ],
+        "names": [
+          [
+            "Matthew Poole",
+            "Annotations upon the Holy Bible"
+          ],
+          [
+            "Matthew Poole",
+            "Synopsis Criticorum Aliorumque Sacrae Scripturae Interpretum"
+          ],
+          [
+            "Matthew Poole",
+            "Synopsis criticorum aliorumque Sacrae Scripturae interpretum"
+          ]
+        ]
+      },
+      {
+        "key": "lead:matthew%20poole/synopsis%20criticorum%20aliorumque%20sacrae%20scripturae%20interpretum%3A%20in%20paralipomena",
+        "author": "Matthew Poole",
+        "title": "Synopsis criticorum aliorumque Sacrae Scripturae interpretum: in Paralipomena",
+        "scope": "unreviewed",
+        "work_id": null,
+        "next_action": "review-author-standing",
+        "sources": [
+          "book_attributions"
+        ],
+        "names": [
+          [
+            "Matthew Poole",
+            "Synopsis criticorum aliorumque Sacrae Scripturae interpretum: in Paralipomena"
+          ]
+        ]
+      },
+      {
+        "key": "lead:medieval%20latin%20glossators/glossa%20ordinaria%20cum%20biblia%20latina",
+        "author": "Medieval Latin glossators",
+        "title": "Glossa ordinaria cum Biblia latina",
+        "scope": "unreviewed",
+        "work_id": null,
+        "next_action": "review-author-standing",
+        "sources": [
+          "witnesses"
+        ],
+        "names": [
+          [
+            "Medieval Latin glossators",
+            "Glossa ordinaria cum Biblia latina"
+          ]
+        ]
+      },
+      {
+        "key": "lead:nicolaus%20serarius/commentarii%20in%20libros%20iosue%2C%20iudicum%2C%20ruth%2C%20regum%20et%20paralipomenon",
+        "author": "Nicolaus Serarius",
+        "title": "Commentarii in libros Iosue, Iudicum, Ruth, Regum et Paralipomenon",
+        "scope": "unreviewed",
+        "work_id": null,
+        "next_action": "review-author-standing",
+        "sources": [
+          "book_attributions"
+        ],
+        "names": [
+          [
+            "Nicolaus Serarius",
+            "Commentarii in libros Iosue, Iudicum, Ruth, Regum et Paralipomenon"
+          ]
+        ]
+      },
+      {
+        "key": "lead:procopius%20of%20gaza/commentarii%20%28catena%29%20in%20libros%20regum%20et%20paralipomenon",
+        "author": "Procopius of Gaza",
+        "title": "Commentarii (catena) in libros Regum et Paralipomenon",
+        "scope": "unreviewed",
+        "work_id": null,
+        "next_action": "review-author-standing",
+        "sources": [
+          "book_attributions"
+        ],
+        "names": [
+          [
+            "Procopius of Gaza",
+            "Commentarii (catena) in libros Regum et Paralipomenon"
+          ]
+        ]
+      },
+      {
+        "key": "lead:procopius%20of%20gaza/commentarii%20in%20libros%20regum%20et%20paralipomenon",
+        "author": "Procopius of Gaza",
+        "title": "Commentarii in libros Regum et Paralipomenon",
+        "scope": "unreviewed",
+        "work_id": null,
+        "next_action": "review-author-standing",
+        "sources": [
+          "book_attributions",
+          "chapter_leads"
+        ],
+        "names": [
+          [
+            "Procopius of Gaza",
+            "Commentarii in libros Regum et Paralipomenon"
+          ]
+        ]
+      },
+      {
+        "key": "lead:procopius%20of%20gaza/epitome%20in%20libros%20regum%20et%20paralipomenon",
+        "author": "Procopius of Gaza",
+        "title": "Epitome in libros Regum et Paralipomenon",
+        "scope": "unreviewed",
+        "work_id": null,
+        "next_action": "review-author-standing",
+        "sources": [
+          "book_attributions"
+        ],
+        "names": [
+          [
+            "Procopius of Gaza",
+            "Epitome in libros Regum et Paralipomenon"
+          ]
+        ]
+      },
+      {
+        "key": "lead:robert%20jamieson/a%20commentary%2C%20critical%20and%20explanatory%2C%20on%20the%20old%20and%20new%20testaments%3A%201%20chronicles",
+        "author": "Robert Jamieson",
+        "title": "A Commentary, Critical and Explanatory, on the Old and New Testaments: 1 Chronicles",
+        "scope": "unreviewed",
+        "work_id": null,
+        "next_action": "review-author-standing",
+        "sources": [
+          "book_attributions"
+        ],
+        "names": [
+          [
+            "Robert Jamieson",
+            "A Commentary, Critical and Explanatory, on the Old and New Testaments: 1 Chronicles"
+          ]
+        ]
+      },
+      {
+        "key": "lead:robert%20jamieson/a%20commentary%2C%20critical%20and%20explanatory%2C%20on%20the%20whole%20bible",
+        "author": "Robert Jamieson",
+        "title": "A Commentary, Critical and Explanatory, on the Whole Bible",
+        "scope": "unreviewed",
+        "work_id": null,
+        "next_action": "review-author-standing",
+        "sources": [
+          "book_attributions"
+        ],
+        "names": [
+          [
+            "Robert Jamieson",
+            "A Commentary, Critical and Explanatory, on the Whole Bible"
+          ]
+        ]
+      },
+      {
+        "key": "lead:thomas%20scott/the%20holy%20bible%20with%20explanatory%20notes%20and%20practical%20observations",
+        "author": "Thomas Scott",
+        "title": "The Holy Bible with Explanatory Notes and Practical Observations",
+        "scope": "unreviewed",
+        "work_id": null,
+        "next_action": "review-author-standing",
+        "sources": [
+          "book_attributions"
+        ],
+        "names": [
+          [
+            "Thomas Scott",
+            "The Holy Bible with Explanatory Notes and Practical Observations"
+          ]
+        ]
+      },
+      {
+        "key": "lead:thomas%20scott/the%20holy%20bible%2C%20with%20explanatory%20notes%20and%20practical%20observations",
+        "author": "Thomas Scott",
+        "title": "The Holy Bible, with Explanatory Notes and Practical Observations",
+        "scope": "unreviewed",
+        "work_id": null,
+        "next_action": "review-author-standing",
+        "sources": [
+          "book_attributions"
+        ],
+        "names": [
+          [
+            "Thomas Scott",
+            "The Holy Bible, with Explanatory Notes and Practical Observations"
+          ]
+        ]
+      },
+      {
+        "key": "lead:willem%20hessels%20van%20est/annotationes%20in%20praecipua%20ac%20difficiliora%20sacrae%20scripturae%20loca%3A%20in%20paralipomena",
+        "author": "Willem Hessels van Est",
+        "title": "Annotationes in praecipua ac difficiliora Sacrae Scripturae loca: in Paralipomena",
+        "scope": "unreviewed",
+        "work_id": null,
+        "next_action": "review-author-standing",
+        "sources": [
+          "book_attributions"
+        ],
+        "names": [
+          [
+            "Willem Hessels van Est",
+            "Annotationes in praecipua ac difficiliora Sacrae Scripturae loca: in Paralipomena"
+          ]
+        ]
+      },
+      {
+        "key": "lead:willem%20hessels%20van%20est/in%20omnes%20divi%20pauli%20epistolas%20commentarii",
+        "author": "Willem Hessels van Est",
+        "title": "In omnes divi Pauli epistolas commentarii",
+        "scope": "unreviewed",
+        "work_id": null,
+        "next_action": "review-author-standing",
+        "sources": [
+          "book_attributions"
+        ],
+        "names": [
+          [
+            "Willem Hessels van Est",
+            "Annotationes in praecipua ac difficiliora Sacrae Scripturae loca"
+          ],
+          [
+            "Willem Hessels van Est",
+            "In Omnes Divi Pauli Epistolas Commentarii"
+          ],
+          [
+            "Willem Hessels van Est",
+            "In omnes divi Pauli epistolas commentaria"
+          ],
+          [
+            "Willem Hessels van Est",
+            "In omnes divi Pauli epistolas commentarii"
+          ]
+        ]
+      },
+      {
+        "key": "work.bede.in-regum-librum-xxx-quaestiones",
+        "author": "Bede the Venerable",
+        "title": "In Regum librum XXX quaestiones",
+        "scope": "eligible",
+        "work_id": "work.bede.in-regum-librum-xxx-quaestiones",
+        "next_action": "original-verified-english-gap",
+        "sources": [
+          "admitted_passages"
+        ],
+        "names": [
+          [
+            "Bede the Venerable",
+            "In Regum librum XXX quaestiones"
+          ]
+        ]
+      }
+    ],
+    "registered_passages": [
+      {
+        "passage_id": "passage.alcuin-of-york.interrogationes-et-responsiones-in-genesim.latin-migne-pl-100.177",
+        "extents": [
+          {
+            "token": "1Par",
+            "first_chapter": 22,
+            "first_verse": 9,
+            "last_chapter": 22,
+            "last_verse": 9
+          }
+        ],
+        "basis": "Asked who was named before birth, Alcuin lists Ishmael, Isaac, Solomon and Josiah. Each address is the announcement, including the name Pacificus for Solomon in Clementine 1 Paralipomenon."
+      },
+      {
+        "passage_id": "passage.bede.in-regum-librum-xxx-quaestiones.1844-giles-volume-8.9",
+        "extents": [
+          {
+            "token": "1Par",
+            "first_chapter": 11,
+            "first_verse": 11,
+            "last_chapter": 11,
+            "last_verse": 11
+          }
+        ],
+        "basis": "Complete question 9, Giles VIII (1844), pp. 240–241. The woodworm comparison joins courtesy at home to strength in battle. Bede explicitly identifies the hero by reconciling the unnamed description in the Latin Samuel wording he reads with Jesbaam son of Hachamoni in 1 Paralipomenon."
+      },
+      {
+        "passage_id": "passage.richard-challoner.old-testament-annotations.gutenberg-1581.1kings-1-1",
+        "extents": [
+          {
+            "token": "1Par",
+            "first_chapter": 6,
+            "first_verse": 34,
+            "last_chapter": 6,
+            "last_verse": 34
+          }
+        ],
+        "basis": "The numbered American edition and the Gutenberg annotation address the same lemma in 1 Kings 1:1. https://drbo.org/chapter/09001.htm It appeals to the Levitical genealogy of Elcana to explain why Ephraimite refers to residence."
+      },
+      {
+        "passage_id": "passage.richard-challoner.old-testament-annotations.gutenberg-1581.1kings-10-5-b",
+        "extents": [
+          {
+            "token": "1Par",
+            "first_chapter": 25,
+            "first_verse": 1,
+            "last_chapter": 25,
+            "last_verse": 1
+          }
+        ],
+        "basis": "The numbered American edition and the Gutenberg annotation address the same lemma in 1 Kings 10:5. https://drbo.org/chapter/09010.htm It reads the musical ministry called prophesying in Paralipomenon as praise. It interprets the company of prophets under Samuel as a school of the same kind."
+      },
+      {
+        "passage_id": "passage.richard-challoner.old-testament-annotations.gutenberg-1581.2kings-23-8-a",
+        "extents": [
+          {
+            "token": "1Par",
+            "first_chapter": 11,
+            "first_verse": 11,
+            "last_chapter": 11,
+            "last_verse": 11
+          }
+        ],
+        "basis": "The numbered American edition and the Gutenberg annotation address the same lemma in 2 Kings 23:8. https://drbo.org/chapter/10023.htm It uses the parallel list’s son of Hachamoni to identify the warrior."
+      },
+      {
+        "passage_id": "passage.richard-challoner.old-testament-annotations.gutenberg-1581.2kings-24-1",
+        "extents": [
+          {
+            "token": "1Par",
+            "first_chapter": 21,
+            "first_verse": 1,
+            "last_chapter": 21,
+            "last_verse": 1
+          }
+        ],
+        "basis": "The numbered American edition and the Gutenberg annotation address the same lemma in 2 Kings 24:1. https://drbo.org/chapter/10024.htm It interprets the stirring up of David through the explicit attribution to Satan in the parallel account."
+      },
+      {
+        "passage_id": "passage.bede.in-regum-librum-xxx-quaestiones.1844-giles-volume-8.18",
+        "extents": [
+          {
+            "token": "1Par",
+            "first_chapter": 28,
+            "first_verse": 11,
+            "last_chapter": 28,
+            "last_verse": 12
+          }
+        ],
+        "basis": "Complete question 18, Giles VIII (1844), pp. 249–252. Bede explains how the incoming and outgoing sabbath courses guarded Joas, reads the gate into the palace against the later procession and uses Chronicles to identify the Levites, course changes and shield-bearers. He distinguishes the interior court of Kings from the surrounding courts, explains the first measure, locates the washing vessels and the priests’ court, and identifies the courts in David’s plan and in the psalm. The Clementine puts the opening “tertia pars” in 4 Kings 11:6 and in 2 Chronicles 23:5."
+      }
+    ]
+  },
+  "reconciliations": [
+    "Theodoret’s PG 80 Greek First Chronicles contains an unnumbered book exposition and a single indigenous numbered question with subsequent exposition. Sophia’s 5.1 and 5.2 divide those two pieces; 5.3 and 5.4 concern the second biblical book. The modern display grouping is not authorial numbering.",
+    "Eucherius’s In Paralipomenon is not automatically a First Chronicles witness. His question about the prophetess in the second district concerns 2Par 34:22 / 4Kings 22:14; his book-name explanation applies to Chronicles generally.",
+    "Origen, De principiis III.2.1 in the registered Crombie/ANF 4 English, cites the David census (1Par 21:1) among witnesses to hostile powers. In this paragraph he argues in detail about the spirit who enticed Ahab. The Chronicles citation alone is insufficient to add a new direct-exposition edge.",
+    "Theotokes’s 1773 Greek catena volume II names Joshua, Judges, Ruth, and the four books of Kingdoms. It does not establish either Chronicles compilation or blanket attribution of its components to Procopius. The direct, witnessed Greek questions identified here belong to Theodoret.",
+    "The additional text in the Andrew of Saint Victor volume abridges the last part of Chronicles; the publication description supplies no first-book commentary by Andrew. Do not propagate the book coverage of his separately published Kings work.",
+    "NPNF’s notice in the Greek-based preface entry is a summary. It must not be labelled as an English translation of the whole Domnio/Rogatianus preface. The later Hebrew-based preface has a separate, explicitly released Edgecomb translation.",
+    "The medieval Pseudo-Jerome questions are distinct from both authorial prefaces by Jerome and from later material citing or recasting these questions. An anonymous or medieval author’s standing must be resolved in its own right.",
+    "The catalogued authentic title of Tostado’s second Chronicles work names the first eighteen chapters. Its scope cannot be used to backfill a complete second-book witness or the extent of the independently catalogued first-book autograph.",
+    "The 62-row census preserves all existing names, including Latin variant spellings, grouped French or Protestant commentary titles, and doubtful blanket attributions. This book-specific audit introduces no new translation pairing or verse edge."
+  ],
+  "bound": "Documentary source and edition leads; 1 Chronicles only. A numbered biblical text, topical remark, reused title or historical edition alone does not prove an admitted whole-work expression."
+}

@@ -103,7 +103,7 @@ queue, with exact source fingerprints, local binding digests, native loci,
 canonical candidate extents and concrete missing criteria. It separates
 unverified constituent excerpts and translation credits in NPNF containers,
 Gregory’s unresolved print basis, Bellarmine’s uncollated transcription,
-Bonaventure’s volume/constituent and embedded-voice boundary, restricted modern
+John of Varzy’s volume/constituent and embedded-voice boundary, restricted modern
 Aquinas deliveries, and uncollated medieval liturgical analogues. Possession
 of an anthology or a facsimile does not verify a reusable excerpt.
 
@@ -121,7 +121,7 @@ altar-book exemplar. The Internet Archive Missal remains unauthenticated in
 its publisher transmission and does not lift the offerings public-text hold.
 
 The bounded supplementary search sought Gregory’s English translation,
-Bonaventure’s Wisdom commentary in English, Chrysostom’s Greek Matthew homilies,
+John of Varzy’s Wisdom commentary in English, Chrysostom’s Greek Matthew homilies,
 and Bellarmine’s Latin Psalms commentary. Search results supplied leads only;
 no source page or additional original/translation payload was acquired from
 that search, and no search snippet was treated as checked commentary.

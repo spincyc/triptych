@@ -1,0 +1,4260 @@
+{
+  "schema": "triptych-commentary-acquisition/v1",
+  "audited_on": "2026-12-03",
+  "subject": "Sirach (Ecclesiasticus), canonical book 26, history of the Greek, Hebrew and Latin witnesses and original exegetical work/translation discovery",
+  "selection": "Every incoming queue key and admitted ID. Independent ancient, medieval, early modern and modern Catholic exegesis, Greek scholia, controls on numbering, three modern English delivery models and Latin commentary editions.",
+  "catalogues": [
+    {
+      "id": "nets",
+      "title": "Benjamin G. Wright, Sirach",
+      "edition": "NETS (2007), introduction, prologue and 51 chapters",
+      "url": "https://ccat.sas.upenn.edu/nets/edition/30-sirach-nets.pdf",
+      "checked_on": "2026-12-03",
+      "query": "The editor explains all extant Greek manuscripts transpose 30:25–33:13a and 33:13b–36:16a. Ziegler’s restored order and parentheses mark displaced numbering. Greek II adds material beyond Greek I."
+    },
+    {
+      "id": "usccb",
+      "title": "The Wisdom of Ben Sira",
+      "edition": "USCCB introduction to the NABRE text",
+      "url": "https://bible.usccb.org/bible/sirach/0",
+      "checked_on": "2026-12-03",
+      "query": "Jerusalem sage and grandson-translator in Egypt, antiquity and extent of the Hebrew, the Patriarchs and Simon, and return to prayer at the end."
+    },
+    {
+      "id": "hebrew",
+      "title": "The Book of Ben Sira",
+      "edition": "Academy of the Hebrew Language and Ben Sira Manuscript Project",
+      "url": "https://www.bensira.org/introduction.html",
+      "checked_on": "2026-12-03",
+      "query": "Six medieval Cairo Genizah manuscripts and separate fragmentary early Hebrew copies at Masada and Qumran. Retain each manuscript’s actual text and gaps."
+    },
+    {
+      "id": "masada",
+      "title": "Masada scroll of Ben Sira",
+      "edition": "Project transcription of Yadin’s Masada witness",
+      "url": "https://bensira.org/transcriptions/Masada/Full_Masada_Scroll.pdf",
+      "checked_on": "2026-12-03",
+      "query": "Approximately 39:27–44:17 with gaps, a fragmentary ancient witness to the Hebrew and sequence. Distinguish later MS B of the Genizah."
+    },
+    {
+      "id": "qumran",
+      "title": "Great Psalms Scroll, 11Q5",
+      "edition": "Israel Antiquities Authority, Cave 11 Psalms manuscript",
+      "url": "https://www.deadseascrolls.org.il/explore-the-archive/manuscript/11Q5-1?locale=en_US",
+      "checked_on": "2026-12-03",
+      "query": "The wisdom poem from Sirach 51 has an independent Hebrew tradition in a Psalm scroll. The presence of the poem does not convert Sirach into a Psalm or imply all of Sirach 51 survives there."
+    },
+    {
+      "id": "poem",
+      "title": "Begin with the Ending",
+      "edition": "Author’s English-edition preface on Sirach 51:13–30",
+      "url": "https://www.degruyterbrill.com/document/doi/10.1515/9783112266380-203/html",
+      "checked_on": "2026-12-03",
+      "query": "The Greek, the Qumran Psalms recension and the Syriac with its related Genizah form give distinct forms of the closing wisdom poem. A single reconstructed Hebrew cannot stand for all three."
+    },
+    {
+      "id": "hart",
+      "title": "J. H. A. Hart, Ecclesiasticus: The Greek Text of Codex 248",
+      "edition": "Cambridge original edition and modern reissue, text, prolegomena, textual commentary",
+      "url": "https://www.cambridge.org/core/books/ecclesiasticus-the-greek-text-of-codex-248/BD12EA947D77405F61599B6E786D592C",
+      "checked_on": "2026-12-03",
+      "query": "Authorial English textual commentary on Vatican Greek 346, Rahlfs 248; separate from its Greek biblical text and from Swete. Qualify witness-specific readings."
+    },
+    {
+      "id": "cts",
+      "title": "CTS catalogue, Ecclesiasticus",
+      "edition": "Old Testament tlg0527.tlg034; multiple digital editions",
+      "url": "https://atlas.perseus.tufts.edu/library/urn%3Acts%3AgreekLit%3Atlg0527.tlg034/",
+      "checked_on": "2026-12-03",
+      "query": "The identifier ending grc1 selects Hart’s Codex 248; the held Swete is grc2. These are catalogue edition identifiers, not a selector for the ancient Greek I/II recensions."
+    },
+    {
+      "id": "vat",
+      "title": "Vatican, Vat. gr. 346",
+      "edition": "IRHT Pinakes, Greek manuscript, f.146 and ff.146–190",
+      "url": "https://pinakes.irht.cnrs.fr/notices/cote/66977/",
+      "checked_on": "2026-12-03",
+      "query": "A quasi-Athanasian Synopsis excerpt (PG 28, 376–384) on f.146 precedes a discrete Sirach with scholia, ff.146–190. Examine scholia per hand and attribution."
+    },
+    {
+      "id": "vatfac",
+      "title": "Vatican, Vat. gr. 346 digital facsimile",
+      "edition": "Biblioteca Apostolica Vaticana, manuscript images",
+      "url": "https://digi.vatlib.it/view/MSS_Vat.gr.346",
+      "checked_on": "2026-12-03",
+      "query": "Select actual f.146 onward, distinguish the synopsis, biblical column, additions and scholia; modern library images have their own rights."
+    },
+    {
+      "id": "syn",
+      "title": "Synopsis Scripturae sacrae",
+      "edition": "IRHT CPG 2249, excerpt in Siracidem",
+      "url": "https://pinakes.irht.cnrs.fr/notices/oeuvre/12744/",
+      "checked_on": "2026-12-03",
+      "query": "The manuscript catalogue attributes the Synopsis to Athanasius by tradition only. The report describes a whole-Bible work and the local Sirach excerpt independently."
+    },
+    {
+      "id": "turn",
+      "title": "Turnabos, Municipal Library 25",
+      "edition": "IRHT Pinakes, 363–449, 459–502, 503–564",
+      "url": "https://pinakes.irht.cnrs.fr/notices/cote/64374/",
+      "checked_on": "2026-12-03",
+      "query": "The catenae of Olympiodorus and Evagrius are on Ecclesiastes, followed by a separate Song catena. The final Greek Sirach witness is defective, with no commentator assigned in that constituent."
+    },
+    {
+      "id": "jer",
+      "title": "Jerome, Preface to the Books of Solomon",
+      "edition": "Latin preface, modern English by Kevin P. Edgecomb (2006), addressed to Chromatius and Heliodorus",
+      "url": "https://www.tertullian.org/fathers/jerome_preface_solomon.htm",
+      "checked_on": "2026-12-03",
+      "query": "The separate Proverbs, Ecclesiastes and Canticles translation preface mentions Ben Sira and his Hebrew title/tradition. This does not give Jerome the ancient Latin translation of Sirach."
+    },
+    {
+      "id": "rb-lat",
+      "title": "Rabanus Maurus, Commentariorum in Ecclesiasticum libri decem",
+      "edition": "Patrologia Latina 109, Latin text with native books, chapters and column marks",
+      "url": "https://la.wikisource.org/wiki/Commentaria_in_Ecclesiasticum_(Rabanus_Maurus)",
+      "checked_on": "2026-12-03",
+      "query": "Ten native books encompass the biblical text. 988C–989A interprets the blameless rich man and alms, then the next capitulum turns to eating in moderation; 991B–C treats the generous giver of bread. Native book VII, cap. VI on the rich man and cap. VII on food."
+    },
+    {
+      "id": "rbscan",
+      "title": "Rabanus original printed volume",
+      "edition": "PL 109, column 763 onward, the source scan named by the English publisher",
+      "url": "https://archive.org/details/patrologiaecursu0109mign",
+      "checked_on": "2026-12-03",
+      "query": "Identify the native book/chapter in this scan before reusing any machine chapter or verse rule."
+    },
+    {
+      "id": "rb-eng",
+      "title": "Rabanus, On Ecclesiasticus",
+      "edition": "Eterniseed 2026, credited multi-model machine translation and checking",
+      "url": "https://eterniseed.com/sources/rabanus_sirach",
+      "checked_on": "2026-12-03",
+      "query": "The publisher supplies fifty chapter pages and links an Attribution 4.0 licence. Read the originals to identify which scriptural passage each English segment actually treats."
+    },
+    {
+      "id": "rb-6",
+      "title": "Rabanus, publisher’s Sirach 6",
+      "edition": "Displayed English section specifically labeled 6:13–16",
+      "url": "https://eterniseed.com/sources/rabanus_sirach/sir/6#v13-16",
+      "checked_on": "2026-12-03",
+      "query": "This composite lemma/gloss expounds the blameless rich man of canonical 31:8–11, matches the Latin at PL 109, 988C–989A and occurs separately from the actual friendship comment. Other headings also repeat."
+    },
+    {
+      "id": "rb31",
+      "title": "Unlisted Rabanus route",
+      "edition": "Checked book index and all 51 possible chapter routes",
+      "url": "https://eterniseed.com/sources/rabanus_sirach/sir/31",
+      "checked_on": "2026-12-03",
+      "query": "The chapter 31 route returns HTTP 404 while 30 and 32 return 200. Material for 31 survives under chapter 6. The missing URL alone proves neither omission nor completeness."
+    },
+    {
+      "id": "pl",
+      "title": "Patrologia scripture-commentary index",
+      "edition": "Modern PL catalogue, Rabanus, Sirach",
+      "url": "https://migne.app/scripture/commentaries/",
+      "checked_on": "2026-12-03",
+      "query": "An index of Latin editions and expressions is a routing aid. The linked Eterniseed expression has independent provenance."
+    },
+    {
+      "id": "soph",
+      "title": "Sirach in the early church",
+      "edition": "Sophia Scriptura source-reference index, 1,457 labeled passage references",
+      "url": "https://sophiascriptura.com/fathers/extrabiblical/sirach/",
+      "checked_on": "2026-12-03",
+      "query": "Includes editorial echoes, allusions and quotations, often low confidence, in many works. Review the underlying argument individually. No standalone ancient formal commentary is asserted here."
+    },
+    {
+      "id": "hugh",
+      "title": "Hugh of Saint-Cher, Postilla on Sirach",
+      "edition": "Gloss-e, book 32, first chapter, with discrete voice layers",
+      "url": "https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?chapitre=32_1&id=hug&numLivre=32",
+      "checked_on": "2026-12-03",
+      "query": "Explicitly labels Hugo de Sancto Caro and gives commentary on Omnis sapientia. Distinguish ordinary gloss, editorial collation, Bible, and other postils."
+    },
+    {
+      "id": "hughpro",
+      "title": "Hugh, book prologue",
+      "edition": "Gloss-e prologue 3686",
+      "url": "https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?chapitre=32_Prol.3686&id=hug&numLivre=32",
+      "checked_on": "2026-12-03",
+      "query": "His treatment of canon and order belongs to the prologue. It does not itself establish a passage link to 1:1."
+    },
+    {
+      "id": "glo",
+      "title": "Biblia communis and marginal/interlinear gloss",
+      "edition": "Gloss-e Ecclesiasticus, chapter I",
+      "url": "https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?chapitre=32_1&id=biblia&numLivre=32",
+      "checked_on": "2026-12-03",
+      "query": "Read attribution and apparatus at the level of each annotation. Multiple Walafrid aliases do not identify a single author of the collective marginal and interlinear corpus."
+    },
+    {
+      "id": "lyra",
+      "title": "Liège printed postils of Nicholas of Lyra",
+      "edition": "Université de Liège, Postilla super totam Bibliam, wisdom books",
+      "url": "https://donum.uliege.be/handle/2268.1/4473",
+      "checked_on": "2026-12-03",
+      "query": "Volume lists Ecclesiastes and Ecclesiasticus independently. The three prior Sirach literal-postil search forms are candidate aliases, not three independent works."
+    },
+    {
+      "id": "moral",
+      "title": "Vatican Pal. lat. 116",
+      "edition": "Medieval Latin moral postil, bibliographic description",
+      "url": "https://digi.ub.uni-heidelberg.de/de/bpd/beschreibungen/bav_pal_lat_116.html",
+      "checked_on": "2026-12-03",
+      "query": "This witness skips the wisdom obligations here. Do not transfer a Sirach literal postil onto Nicholas’s separate moral postil."
+    },
+    {
+      "id": "denis",
+      "title": "Dionysius Carthusianus, Opera omnia VIII",
+      "edition": "Historical collected Latin, In Ecclesiasticum et in Isaiam",
+      "url": "https://books.google.com/books?id=FMc0_poFuagC",
+      "checked_on": "2026-12-03",
+      "query": "The Sirach constituent precedes distinct Isaiah. Both prior historical collection names route to the independently bounded exposition."
+    },
+    {
+      "id": "holcot",
+      "title": "Robert Holcot on Ecclesiasticus, firsthand comparison",
+      "edition": "Basel Universitätsbibliothek B.V.11 and Venice 1509",
+      "url": "https://slotemaker.wordpress.com/2015/06/08/robert-holcots-commentary-on-ecclesiasticus-basel-universitatsbibliothek-b-v-11/",
+      "checked_on": "2026-12-03",
+      "query": "Basel B.V.11 (1ra–98rb, codex through 102v) contains the complete surviving work; other Basel witnesses have only portions. Check native lectiones. The Venice comparison counts 88 lectiones."
+    },
+    {
+      "id": "holcotend",
+      "title": "Beryl Smalley, Robert Holcot O.P.",
+      "edition": "Original manuscript study identifying final Bible lemma",
+      "url": "https://heyjoe.fbk.eu/index.php/afp/article/download/11971/11972#page=14",
+      "checked_on": "2026-12-03",
+      "query": "Most examined witnesses end at Ecclesiasticus 7:8; Berlin Theol. fol. 210 ends at 7:7 and some other witnesses have only the prologue. Seventeen lectiones expound chapter 1. Do not extend to the other 44 chapters."
+    },
+    {
+      "id": "holcated",
+      "title": "Oxford DMLBS historical source record",
+      "edition": "In librum Ecclesiastici I–VII, Venice 1509",
+      "url": "https://www.dmlbs.ox.ac.uk/web/dmlbs%20bibliography.html",
+      "checked_on": "2026-12-03",
+      "query": "Separate from the author’s Lectiones on the Wisdom of Solomon. Completion of the transmitted work does not imply complete scriptural coverage."
+    },
+    {
+      "id": "lap-lat",
+      "title": "Cornelius a Lapide, Ecclesiasticus Jesu Filii Sirach",
+      "edition": "IRHT Bibale work or edition record, 1633",
+      "url": "https://bibale.irht.cnrs.fr/64299",
+      "checked_on": "2026-12-03",
+      "query": "Book-specific historic Latin title, distinct from the collective Commentaria."
+    },
+    {
+      "id": "lap",
+      "title": "Cornelius a Lapide, English catalogue and terms",
+      "edition": "CC0, publisher credits Claude",
+      "url": "https://lapide.org/",
+      "checked_on": "2026-12-03",
+      "query": "Sirach links five front-matter entries and all 51 numbered chapters. The preface, eulogy, prolegomena, canons and grandson’s prologue require separate identification."
+    },
+    {
+      "id": "lap-end",
+      "title": "Cornelius a Lapide, final chapter",
+      "edition": "English chapter LI, publisher original translation",
+      "url": "https://lapide.org/26_ecclesiasticus_51.html",
+      "checked_on": "2026-12-03",
+      "query": "The surviving web delivery has a real final chapter with thanksgiving and wisdom. Identify gloss, Bible and argument individually against historical print."
+    },
+    {
+      "id": "jansen",
+      "title": "Cornelius Jansenius Gandavensis",
+      "edition": "1569 Leuven, Petrus Zangrius Tiletanus, title-page repository",
+      "url": "https://digitalcommons.georgiasouthern.edu/jesuit-gallery106/7/",
+      "checked_on": "2026-12-03",
+      "query": "Original separate Commentarii in Ecclesiasticum collates Greek readings; distinguish appended matter, 16th-century bishop of Ghent and later namesake bishop of Ypres."
+    },
+    {
+      "id": "calmet",
+      "title": "Augustin Calmet, L’Ecclésiastique",
+      "edition": "Paris 1730, Commentaire littéral, dedicated volume",
+      "url": "https://books.google.fr/books?id=KcBbAAAAQAAJ",
+      "checked_on": "2026-12-03",
+      "query": "Historical original French with Latin lemmas and discussions of Greek readings. Distinguish from Calmet’s separate multi-book volume of Proverbs through Wisdom."
+    },
+    {
+      "id": "boss",
+      "title": "Bossuet, historical editor’s description",
+      "edition": "Œuvres, books of Solomon and their different textual bases",
+      "url": "https://www.bibliotheque-monastique.ch/bibliotheque/bibliotheque/bossuet/volume001/002.htm",
+      "checked_on": "2026-12-03",
+      "query": "The collection includes named Ecclesiasticus alongside Sapientia and the three books translated by Jerome; keep three historical title variants together for collation."
+    },
+    {
+      "id": "fill",
+      "title": "Louis-Claude Fillion, L’Ecclésiastique",
+      "edition": "Latin biblical text, Fillion’s French and his original notes",
+      "url": "https://scriptura.fsspx.org/fr/fillion/sir",
+      "checked_on": "2026-12-03",
+      "query": "Intro §§1–6 and prologue identify ancient textual traditions and specific Catholic commentators including Jansenius, a Lapide, Bossuet, Sá, Calmet and Lesêtre; branches independently verifiable."
+    },
+    {
+      "id": "sa",
+      "title": "Emmanuel Sá, In Ecclesiasticum commentarium",
+      "edition": "Migne, Scripturae sacrae cursus completus, general table",
+      "url": "https://www.documentacatholicaomnia.eu/20vs/101_migne_scripturae/1815-1875%2C_Migne%2C_Scripturae_Sacrae_Cursus_Completus_Vol_28%2C_LT.pdf#page=38",
+      "checked_on": "2026-12-03",
+      "query": "Book-specific Sá entry in collective print. Identify printed extraction and its bounds before treating as distinct work from his Notationes."
+    },
+    {
+      "id": "les",
+      "title": "Henri Lesêtre, L’Ecclésiastique",
+      "edition": "Paris, P. Lethielleux, 1880, diocesan library description",
+      "url": "https://bibliothequediocesaine21.fr/index.php?dcote=&id=118&lcote=0&location=1&lvl=section_see&main=0&nbr_lignes=4456&nc=0&page=263&plettreaut=&ssub=0",
+      "checked_on": "2026-12-03",
+      "query": "The priest is independently credited for French translation and commentary, with a critical introduction and Vulgate alongside. English expression remains unestablished."
+    },
+    {
+      "id": "pina",
+      "title": "Juan de Piña, Commentariorum in Ecclesiasticum",
+      "edition": "La Flèche historical catalogue of interpretes sacri, read with specific Lyon/UNAM holdings below",
+      "url": "https://projetlafleche.uqam.ca/items/browse?advanced%5B0%5D%5Belement_id%5D=74&advanced%5B0%5D%5Bterms%5D=Interpretes+sacri&advanced%5B0%5D%5Btype%5D=is+exactly&page=3&sort_field=Dublin+Core%2CTitle",
+      "checked_on": "2026-12-03",
+      "query": "Identify the Madrid Jesuit Juan de Piña. Do not substitute Juan de Pineda’s commentary on Job. Collate each volume rather than declaring a whole work from one volume."
+    },
+    {
+      "id": "leon",
+      "title": "Salvator de León, In Ecclesiasticum Iesu filii Sirach",
+      "edition": "Braidense CAGE006704, Antwerp, Petrus Bellerus, 1640",
+      "url": "https://opac.braidense.it/bid/CAGE006704",
+      "checked_on": "2026-12-03",
+      "query": "A separately authored Expositio et illustratio. The title distinguishes this from the work of Piña and the commentary of a Lapide."
+    },
+    {
+      "id": "hay",
+      "title": "George Leo Haydock, Ecclesiasticus 51",
+      "edition": "Historical English Catholic composite annotations, chapter LI",
+      "url": "https://haydockcommentary.com/ecclesiasticus-51",
+      "checked_on": "2026-12-03",
+      "query": "An independently transmitted English compilation, not equivalent to all of Calmet, Menochio, Tirinus or Challoner. Inspect initials and textual source per note."
+    },
+    {
+      "id": "fritz",
+      "title": "Otto Fridolin Fritzsche, Die Weisheit Jesus-Sirach’s",
+      "edition": "Leipzig, Hirzel, 1859, commentary and German translation",
+      "url": "https://books.google.com/books?id=Ya9mZAWeZSYC",
+      "checked_on": "2026-12-03",
+      "query": "Fifth Lieferung of the Handbuch. Critical use and coverage distinct from Catholic author eligibility."
+    },
+    {
+      "id": "biss",
+      "title": "Edwin Cone Bissell, The Apocrypha of the Old Testament",
+      "edition": "1880 English commentary, T. & T. Clark",
+      "url": "https://books.google.com/books?id=1tE3AQAAMAAJ",
+      "checked_on": "2026-12-03",
+      "query": "Separate Ecclesiasticus constituent in collective English volume. Preserve prior unreviewed standing."
+    },
+    {
+      "id": "eder",
+      "title": "A. Cowley and A. Neubauer, The Original Hebrew of a Portion of Ecclesiasticus",
+      "edition": "1897, Oxford edition, textual commentary, English translation and bibliography",
+      "url": "https://oceanlibrary.com/original-hebrew-of-a-portion-of-ecclesiasticus/",
+      "checked_on": "2026-12-03",
+      "query": "Native scope 39:15–49:11 as in the title. Original bibliographical apparatus identifies Edersheim in Wace, Apocrypha II, London 1888; distinguish both from the later Cambridge Schechter–Taylor edition."
+    },
+    {
+      "id": "brets",
+      "title": "H. B. Swete, Introduction to the OT in Greek",
+      "edition": "Primary bibliography to Sirach",
+      "url": "https://www.ccel.org/ccel/s/swete/greekot/cache/greekot.pdf#page=182",
+      "checked_on": "2026-12-03",
+      "query": "Identifies Bretschneider’s Liber Jesu Siracidae, Regensburg 1806, and other Greek editions and historic Hebrew publications. Text/edition credits are not author-standing votes."
+    },
+    {
+      "id": "arn",
+      "title": "Richard Arnald, Ecclesiasticus",
+      "edition": "Houston Christian University, Master Bible Collection, 1753 collected print",
+      "url": "https://hc.edu/wp-content/uploads/sites/27/2019/06/2-100113-Master-Bible-Collection.pdf#page=359",
+      "checked_on": "2026-12-03",
+      "query": "The title of the collected print separately lists Wisdom and Ecclesiasticus. His 1748 Ecclesiasticus is distinct from the 1744 Wisdom instalment. Preserve historical standing."
+    },
+    {
+      "id": "cyp",
+      "title": "Cyprian, De opere et eleemosynis",
+      "edition": "Treatise VIII, §2, ANF English",
+      "url": "https://www.newadvent.org/fathers/050708.htm",
+      "checked_on": "2026-12-03",
+      "query": "The author interprets quenching fire with water as almsgiving and cleansing. The English label is 3:30, corresponding to Clementine 3:33."
+    },
+    {
+      "id": "clem",
+      "title": "Clement of Alexandria, Paedagogus II",
+      "edition": "Greek work, ANF English by William Wilson, II.1–2",
+      "url": "https://www.newadvent.org/fathers/02092.htm",
+      "checked_on": "2026-12-03",
+      "query": "The drinking chapter expounds measured wine, joy of heart and excess. The embedded modern citation 31:27 should be controlled against the actual phrase in Greek 31:28 and Latin 31:36."
+    },
+    {
+      "id": "grace",
+      "title": "Augustine, De gratia et libero arbitrio",
+      "edition": "NPNF English, native chapter II; continuous quotation and argument",
+      "url": "https://www.newadvent.org/fathers/1510.htm",
+      "checked_on": "2026-12-03",
+      "query": "The reading of Ecclesiasticus 15:11 onward develops moral choice, not divine responsibility for sin. Account for both biblical and authorial segmentation."
+    },
+    {
+      "id": "gen",
+      "title": "Augustine, De Genesi ad litteram IV",
+      "edition": "Latin, IV.33.52 and context",
+      "url": "https://www.augustinus.it/latino/genesi_lettera/genesi_lettera_04_libro.htm",
+      "checked_on": "2026-12-03",
+      "query": "He explicitly interprets the Latin omnia simul of 18:1 with Genesis’ six days. This twelve-book work is separate from the early unfinished book already registered on Sirach."
+    },
+    {
+      "id": "ael",
+      "title": "Aelred of Rievaulx, De spirituali amicitia III",
+      "edition": "Historic Latin; dialogue on offences that end a friendship",
+      "url": "https://www.documentacatholicaomnia.eu/02m/1110-1167%2C_Aelredus_Rievallensis_Abbas%2C_De_Spirituali_Amicitia_Liber%2C_MLT.pdf#page=16",
+      "checked_on": "2026-12-03",
+      "query": "Five Latin vices are interpreted individually at III.24–26 on Clementine 22:27, whereas local Greek 22:22 lacks the separate pride item. Do not silently supply it from a modern English Bible."
+    },
+    {
+      "id": "aelen",
+      "title": "Aelred, Spiritual Friendship",
+      "edition": "Cistercian Fathers 5, Lawrence C. Braceland, Marsha L. Dutton ed.",
+      "url": "https://sarumuse.org/wp-content/uploads/2012/10/aelred-friendship.pdf#page=4",
+      "checked_on": "2026-12-03",
+      "query": "A published modern English translation. Separate from Mary Eugenia Laker’s earlier translation and the historical Latin."
+    },
+    {
+      "id": "aelold",
+      "title": "Aelred, Spiritual Friendship, Mary Eugenia Laker",
+      "edition": "Publisher catalogue of earlier English",
+      "url": "https://gorgiaspress450.forefrontinfotech.com/spiritual-friendship",
+      "checked_on": "2026-12-03",
+      "query": "Named translator and Douglass Roby’s introduction; a distinct English expression, not a source of open licensed wording."
+    },
+    {
+      "id": "jp",
+      "title": "John Paul II, Canticle of Sirach",
+      "edition": "General audience, 23 January 2002, morning prayer",
+      "url": "https://www.vatican.va/content/john-paul-ii/en/audiences/2002/documents/hf_jp-ii_aud_20020123.html",
+      "checked_on": "2026-12-03",
+      "query": "Explains selected 36:1–5, 10–13 as marked in the liturgy and also discusses a verse outside it. Compare separate Brenton 33 and 36 material, never replace chapter numbers wholesale."
+    },
+    {
+      "id": "vs",
+      "title": "John Paul II, Veritatis splendor",
+      "edition": "Encyclical, §§35 and 38–39",
+      "url": "https://www.vatican.va/content/john-paul-ii/en/encyclicals/documents/hf_jp-ii_enc_06081993_veritatis-splendor.html",
+      "checked_on": "2026-12-03",
+      "query": "Actual treatment of God leaving human beings in the hand of their own counsel, Latin and official English; this is original scriptural exposition inside a larger work."
+    },
+    {
+      "id": "fran",
+      "title": "Francis, Fourth World Day of the Poor",
+      "edition": "June 2020 message for 15 November 2020, official English",
+      "url": "https://www.vatican.va/content/francesco/en/messages/poveri/documents/papa-francesco_20200613_messaggio-iv-giornatamondiale-poveri-2020.html",
+      "checked_on": "2026-12-03",
+      "query": "The stated theme is Sir 7:32, the outstretched hand to the poor, located at Clementine 7:36. The treatment also draws on chapter 2."
+    },
+    {
+      "id": "leo",
+      "title": "Leo XIV, Our Lady of Guadalupe",
+      "edition": "Roman pontiff’s homily 12 December 2025, official text",
+      "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2025/12/12/251212e.html",
+      "checked_on": "2026-12-03",
+      "query": "The homily applies Sirach 24:25 and v.24 explicitly to the grace of the way and mother of fair love respectively. Latin 24:24–25 supplies the pair; the held Greek and Brenton have no 24:18 entry between the vine and the invitation."
+    },
+    {
+      "id": "ccss",
+      "title": "André Villeneuve, Sirach",
+      "edition": "Catholic Commentary on Sacred Scripture, Baker Academic, 2025, ISBN 9781540965899",
+      "url": "https://www.catholiccommentaryonsacredscripture.com/sirach/",
+      "checked_on": "2026-12-03",
+      "query": "A named original English book commentary independent of historical compilations and digital citation indexes."
+    },
+    {
+      "id": "skehan",
+      "title": "Patrick W. Skehan and Alexander A. Di Lella, The Wisdom of Ben Sira",
+      "edition": "Anchor Bible 39, 1987, current Yale edition",
+      "url": "https://yalebooks.yale.edu/book/9780300139945/the-wisdom-of-ben-sira/",
+      "checked_on": "2026-12-03",
+      "query": "Original English critical commentary and biblical translation on Sirach; independently collates Hebrew, Greek and ancient versions and follows restored order."
+    },
+    {
+      "id": "corley",
+      "title": "Jeremy Corley, Sirach",
+      "edition": "New Collegeville Bible Commentary OT 21, publisher",
+      "url": "https://litpress.org/Products/E4791/New-Collegeville-Bible-Commentary-Sirach",
+      "checked_on": "2026-12-03",
+      "query": "Named Catholic priest; eBook contains commentary only. Its modern original English is distinct from both the ancient versions and the NAB biblical text."
+    },
+    {
+      "id": "pina-first",
+      "title": "Piña, historical Madrid Jesuit, volumes I and II",
+      "edition": "Jesuit library holdings 2099A and B",
+      "url": "https://www.fondazioneintorcetta.info/pdf/biblioteca-virtuale/documenti/Montilla.pdf#page=1041",
+      "checked_on": "2026-12-03",
+      "query": "First volume covers chapters 1–10, second 11–20. Count volumes from primary printing instead of assuming that a three-volume shelfmark covers the commentary."
+    },
+    {
+      "id": "pina-five",
+      "title": "Juan de Piña, Tomus quintus",
+      "edition": "UNAM, early printed Lyon volume V",
+      "url": "https://bibpatrimoniales.iib.unam.mx/Record/000015174/Details",
+      "checked_on": "2026-12-03",
+      "query": "Affirms a fifth volume beyond partial sets. Check actual ending before asserting the complete set or English translation."
+    },
+    {
+      "id": "amb-duty",
+      "title": "Ambrose, De officiis III",
+      "edition": "NPNF English of the Latin work; duties and friendship",
+      "url": "https://www.newadvent.org/fathers/34013.htm",
+      "checked_on": "2026-12-03",
+      "query": "Interprets the obligation to remain with a friend in adversity. The embedded biblical reference 22:26 needs checking by phrase against the Latin; this is separate from both De Tobia and De Nabuthae."
+    },
+    {
+      "id": "isid",
+      "title": "Isidore of Pelusium, letters I.106 and I.114",
+      "edition": "Greek–English viewing edition with authorial epistle numbers and source record",
+      "url": "https://sophiascriptura.com/fathers/isidore-pelusium-epistulae/1-85/#p-1-114",
+      "checked_on": "2026-12-03",
+      "query": "The site groups some letters within one digital record. The I.106 unit opens on John’s Father’s house, with Sirach’s advice to speak to listeners as prefatory support; I.114 opens on Christ’s three nights. Confirm individual native texts and subjects rather than treating metadata as exegesis."
+    },
+    {
+      "id": "pgn",
+      "title": "Douay-Rheims Bible, Challoner revision",
+      "edition": "Held Gutenberg 1581 English full text",
+      "url": "https://www.gutenberg.org/ebooks/1581",
+      "checked_on": "2026-12-03",
+      "query": "The 51 chapters have 36 physical dotted-note paragraphs; independent chapter notes separate two different lemmata at 26:28. Introductory matter and Bible text are different editorial layers."
+    },
+    {
+      "id": "lat",
+      "title": "Clementine Ecclesiasticus",
+      "edition": "Clementine Vulgate, Ecclesiasticus",
+      "url": "https://vulsearch.sourceforge.net/html/Sir.html",
+      "checked_on": "2026-12-03",
+      "query": "Use the 51 locally held chapter records to check verse-level wording; the inherited Latin can add or subdivide material relative to short Greek."
+    },
+    {
+      "id": "dr4",
+      "title": "Douay-Rheims, Ecclesiasticus 4",
+      "edition": "Independently numbered Challoner note lemmata",
+      "url": "https://drbo.org/chapter/26004.htm",
+      "checked_on": "2026-12-03",
+      "query": "Chapter 4 numbered controls: 18 In temptation."
+    },
+    {
+      "id": "dr7",
+      "title": "Douay-Rheims, Ecclesiasticus 7",
+      "edition": "Independently numbered Challoner note lemmata",
+      "url": "https://drbo.org/chapter/26007.htm",
+      "checked_on": "2026-12-03",
+      "query": "Chapter 7 numbered controls: 15 Repeat not, 33 Thy arms, 37 And restrain not grace from the dead."
+    },
+    {
+      "id": "dr10",
+      "title": "Douay-Rheims, Ecclesiasticus 10",
+      "edition": "Independently numbered Challoner note lemmata",
+      "url": "https://drbo.org/chapter/26010.htm",
+      "checked_on": "2026-12-03",
+      "query": "Chapter 10 numbered controls: 1 Judge his people, 5 The scribe."
+    },
+    {
+      "id": "dr14",
+      "title": "Douay-Rheims, Ecclesiasticus 14",
+      "edition": "Independently numbered Challoner note lemmata",
+      "url": "https://drbo.org/chapter/26014.htm",
+      "checked_on": "2026-12-03",
+      "query": "Chapter 14 numbered controls: 12 Covenant of hell."
+    },
+    {
+      "id": "dr16",
+      "title": "Douay-Rheims, Ecclesiasticus 16",
+      "edition": "Independently numbered Challoner note lemmata",
+      "url": "https://drbo.org/chapter/26016.htm",
+      "checked_on": "2026-12-03",
+      "query": "Chapter 16 numbered controls: 11 Six hundred thousand footmen, 31 shewn forth."
+    },
+    {
+      "id": "dr17",
+      "title": "Douay-Rheims, Ecclesiasticus 17",
+      "edition": "Independently numbered Challoner note lemmata",
+      "url": "https://drbo.org/chapter/26017.htm",
+      "checked_on": "2026-12-03",
+      "query": "Chapter 17 numbered controls: 11 Their eye saw, 22 Offend less, 25 Go to the side."
+    },
+    {
+      "id": "dr18",
+      "title": "Douay-Rheims, Ecclesiasticus 18",
+      "edition": "Independently numbered Challoner note lemmata",
+      "url": "https://drbo.org/chapter/26018.htm",
+      "checked_on": "2026-12-03",
+      "query": "Chapter 18 numbered controls: 6 Then shall he begin."
+    },
+    {
+      "id": "dr21",
+      "title": "Douay-Rheims, Ecclesiasticus 21",
+      "edition": "Independently numbered Challoner note lemmata",
+      "url": "https://drbo.org/chapter/26021.htm",
+      "checked_on": "2026-12-03",
+      "query": "Chapter 21 numbered controls: 30 While the ungodly."
+    },
+    {
+      "id": "dr22",
+      "title": "Douay-Rheims, Ecclesiasticus 22",
+      "edition": "Independently numbered Challoner note lemmata",
+      "url": "https://drbo.org/chapter/26022.htm",
+      "checked_on": "2026-12-03",
+      "query": "Chapter 22 numbered controls: 10 For the fool."
+    },
+    {
+      "id": "dr23",
+      "title": "Douay-Rheims, Ecclesiasticus 23",
+      "edition": "Independently numbered Challoner note lemmata",
+      "url": "https://drbo.org/chapter/26023.htm",
+      "checked_on": "2026-12-03",
+      "query": "Chapter 23 numbered controls: 1 By them, 2 That they spare me not in their ignorances."
+    },
+    {
+      "id": "dr24",
+      "title": "Douay-Rheims, Ecclesiasticus 24",
+      "edition": "Independently numbered Challoner note lemmata",
+      "url": "https://drbo.org/chapter/26024.htm",
+      "checked_on": "2026-12-03",
+      "query": "Chapter 24 numbered controls: 34 A most mighty king, 38 Who first hath perfect knowledge of her."
+    },
+    {
+      "id": "dr26",
+      "title": "Douay-Rheims, Ecclesiasticus 26",
+      "edition": "Independently numbered Challoner note lemmata",
+      "url": "https://drbo.org/chapter/26026.htm",
+      "checked_on": "2026-12-03",
+      "query": "Chapter 26 numbered controls: 28 From negligence, 28 A huckster."
+    },
+    {
+      "id": "dr27",
+      "title": "Douay-Rheims, Ecclesiasticus 27",
+      "edition": "Independently numbered Challoner note lemmata",
+      "url": "https://drbo.org/chapter/26027.htm",
+      "checked_on": "2026-12-03",
+      "query": "Chapter 27 numbered controls: 23 And of a curse there is reconciliation."
+    },
+    {
+      "id": "dr28",
+      "title": "Douay-Rheims, Ecclesiasticus 28",
+      "edition": "Independently numbered Challoner note lemmata",
+      "url": "https://drbo.org/chapter/26028.htm",
+      "checked_on": "2026-12-03",
+      "query": "Chapter 28 numbered controls: 7 In his commandments."
+    },
+    {
+      "id": "dr29",
+      "title": "Douay-Rheims, Ecclesiasticus 29",
+      "edition": "Independently numbered Challoner note lemmata",
+      "url": "https://drbo.org/chapter/26029.htm",
+      "checked_on": "2026-12-03",
+      "query": "Chapter 29 numbered controls: 1 And he that is stronger in hand."
+    },
+    {
+      "id": "dr32",
+      "title": "Douay-Rheims, Ecclesiasticus 32",
+      "edition": "Independently numbered Challoner note lemmata",
+      "url": "https://drbo.org/chapter/26032.htm",
+      "checked_on": "2026-12-03",
+      "query": "Chapter 32 numbered controls: 27 In faith."
+    },
+    {
+      "id": "dr33",
+      "title": "Douay-Rheims, Ecclesiasticus 33",
+      "edition": "Independently numbered Challoner note lemmata",
+      "url": "https://drbo.org/chapter/26033.htm",
+      "checked_on": "2026-12-03",
+      "query": "Chapter 33 numbered controls: 21 Change thee, 23 The pre-eminence."
+    },
+    {
+      "id": "dr36",
+      "title": "Douay-Rheims, Ecclesiasticus 36",
+      "edition": "Independently numbered Challoner note lemmata",
+      "url": "https://drbo.org/chapter/26036.htm",
+      "checked_on": "2026-12-03",
+      "query": "Chapter 36 numbered controls: 23 A woman will receive every man."
+    },
+    {
+      "id": "dr38",
+      "title": "Douay-Rheims, Ecclesiasticus 38",
+      "edition": "Independently numbered Challoner note lemmata",
+      "url": "https://drbo.org/chapter/26038.htm",
+      "checked_on": "2026-12-03",
+      "query": "Chapter 38 numbered controls: 25 A scribe."
+    },
+    {
+      "id": "dr39",
+      "title": "Douay-Rheims, Ecclesiasticus 39",
+      "edition": "Independently numbered Challoner note lemmata",
+      "url": "https://drbo.org/chapter/26039.htm",
+      "checked_on": "2026-12-03",
+      "query": "Chapter 39 numbered controls: 17 Ye divine offspring."
+    },
+    {
+      "id": "dr41",
+      "title": "Douay-Rheims, Ecclesiasticus 41",
+      "edition": "Independently numbered Challoner note lemmata",
+      "url": "https://drbo.org/chapter/26041.htm",
+      "checked_on": "2026-12-03",
+      "query": "Chapter 41 numbered controls: 19 Have a shame."
+    },
+    {
+      "id": "dr42",
+      "title": "Douay-Rheims, Ecclesiasticus 42",
+      "edition": "Independently numbered Challoner note lemmata",
+      "url": "https://drbo.org/chapter/26042.htm",
+      "checked_on": "2026-12-03",
+      "query": "Chapter 42 numbered controls: 14 Better is the iniquity."
+    },
+    {
+      "id": "dr46",
+      "title": "Douay-Rheims, Ecclesiasticus 46",
+      "edition": "Independently numbered Challoner note lemmata",
+      "url": "https://drbo.org/chapter/26046.htm",
+      "checked_on": "2026-12-03",
+      "query": "Chapter 46 numbered controls: 1 Jesus the son of Nave, 7 And in the descent."
+    },
+    {
+      "id": "dr49",
+      "title": "Douay-Rheims, Ecclesiasticus 49",
+      "edition": "Independently numbered Challoner note lemmata",
+      "url": "https://drbo.org/chapter/26049.htm",
+      "checked_on": "2026-12-03",
+      "query": "Chapter 49 numbered controls: 18 They prophesied."
+    },
+    {
+      "id": "dr50",
+      "title": "Douay-Rheims, Ecclesiasticus 50",
+      "edition": "Independently numbered Challoner note lemmata",
+      "url": "https://drbo.org/chapter/26050.htm",
+      "checked_on": "2026-12-03",
+      "query": "Chapter 50 numbered controls: 11 Clothed with the perfection of power, 27 Abhorreth."
+    },
+    {
+      "id": "isid-pride",
+      "title": "Isidore of Pelusium, Epistula I.493 to Cyrenius",
+      "edition": "Historical Greek and publisher’s English paragraph",
+      "url": "https://sophiascriptura.com/fathers/isidore-pelusium-epistulae/1-457/#p-1-493",
+      "checked_on": "2026-12-03",
+      "query": "Native Greek asks why earth and ashes should be proud, warning a temporary office-holder against pride. Direct subject, Clementine 10:9 second clause and Swete 10:9 ordinal 243."
+    },
+    {
+      "id": "isid-gift",
+      "title": "Isidore of Pelusium, Epistula II.214 to Apollonius",
+      "edition": "Authored Greek letter on almsgiving, with publisher’s English",
+      "url": "https://sophiascriptura.com/fathers/isidore-pelusium-epistulae/2-180/#p-2-214",
+      "checked_on": "2026-12-03",
+      "query": "Argues that a gentle answer is possible even without a gift, and explicitly explains the better word and the gracious person at 18:17. Distinguish the shared source from I.493 and digital omnibus records."
+    },
+    {
+      "id": "twoq",
+      "title": "Qumran 2Q18 = 2QSir",
+      "edition": "Dead Sea Scrolls Electronic Library transcription from DJD III",
+      "url": "https://bensira.org/transcriptions/Qumran/2Q18.pdf",
+      "checked_on": "2026-12-03",
+      "query": "Fragment 1 tentatively contains 6:14–15; fragment 2 covers 6:20–31 with internal lacunae. It does not contain a continuous 6:14–31 or the final poem preserved separately in Cave 11."
+    },
+    {
+      "id": "muraoka",
+      "title": "Takamitsu Muraoka, Wisdom of Ben Sira",
+      "edition": "Peeters, original English philological commentary and full English translation of Septuagint Sirach",
+      "url": "https://www.peeters-leuven.be/detail.php?id=8710",
+      "checked_on": "2026-12-03",
+      "query": "Independently delimited critical work, translation, and bibliography. The publisher provides full view access; verify reuse separately."
+    },
+    {
+      "id": "altpro",
+      "title": "The second Greek prologue of manuscript 248",
+      "edition": "Muraoka, prologue pp. 12–14, Greek text and English",
+      "url": "https://www.peeters-leuven.be/download_OA.php?id=9789042949157&name=Wisdom+of+Ben+Sira#page=28",
+      "checked_on": "2026-12-03",
+      "query": "Third-person narrative of authorship and family transmission, peculiar to the Greek biblical witness 248 according to the editor. It differs from the grandson’s first-person Egyptian prologue. Its printed English is independently attributed to Muraoka; f.146’s Synopsis attribution remains qualified separately."
+    },
+    {
+      "id": "city",
+      "title": "Augustine, De civitate Dei XXI",
+      "edition": "Book XXI, chapters 14–15; original Latin, NPNF English",
+      "url": "https://www.newadvent.org/fathers/120121.htm",
+      "checked_on": "2026-12-03",
+      "query": "Each chapter directly interprets the heavy yoke on Adam’s children from birth to burial (Ecclus 40:1), first on affliction even after baptism and then on admonition and future grace."
+    },
+    {
+      "id": "tm439",
+      "title": "Nicholaus de Lyra, Postilla litteralis, TM 439",
+      "url": "https://www.textmanuscripts.com/medieval/nicholaus-lyra-postillus-60715",
+      "edition": "Les Enluminures, signed and dated manuscript, volume II ff.9v–35r, Stegmüller 5871",
+      "checked_on": "2026-12-03",
+      "query": "The opening discusses its Hebrew original; the explicit names Nicholas of Lyra and dates the copy to 1453. Wisdom ends on f.9v; Psalms starts on f.35v. Isaiah begins later at f.123r."
+    }
+  ],
+  "catalogue_leads": [
+    {
+      "token": "Ecclus",
+      "author": "Rabanus Maurus",
+      "title": "Commentaria in Ecclesiasticum",
+      "bibliographic_locator": "PL 109, 763–1126, ten native books. VII.6, 988C–989A on the rich man, followed by VII.7 on eating in moderation and the giver of bread (991B–C).",
+      "coverage_basis": "Latin and an actual 2026 AI English expression are independently identifiable. All fifty available chapter pages and the missing 31 page were checked; on the 6:13–16 route, the lemma and explanatory prose belong to Latin 31:8–11.",
+      "identity_limit": "Page headings, verse numbers and even blockquote markup can conflate adjacent biblical and authored prose. A missing page cannot establish absence of an English rendering of a given lemma. Check digitization against actual ten-book print.",
+      "source_ids": [
+        "rb-lat",
+        "rbscan",
+        "rb-eng",
+        "rb-6",
+        "rb31",
+        "pl"
+      ],
+      "rights_limit": "The historical Latin print is public domain. Eterniseed’s named 2026 multi-model English rendering is CC BY 4.0; retain attribution, link and changes. Complete native ten-book translation remains unestablished.",
+      "next_action": "Inspect the cited native constituent, mark its true opening and close, and verify the addressed clause against the actual Latin and Greek before proposing any canonical edge."
+    },
+    {
+      "token": "Ecclus",
+      "author": "Cornelius a Lapide",
+      "title": "Commentaria in Scripturam Sacram",
+      "bibliographic_locator": "Ecclesiasticus Jesu Filii Sirach (1633). English catalogue, five preliminary pages followed by chapters I–LI.",
+      "coverage_basis": "Named Latin print and historical author; real modern English translation with public last chapter.",
+      "identity_limit": "Author’s prolegomena, grandson’s translated prologue, scripture, cross-citations and running explanations must remain distinct.",
+      "source_ids": [
+        "lap-lat",
+        "lap",
+        "lap-end"
+      ],
+      "rights_limit": "Historic Latin, modern English published with explicit credit to Claude, CC0 1.0. Verify critical wording before treating individual units as paired.",
+      "next_action": "Inspect the cited native constituent, mark its true opening and close, and verify the addressed clause against the actual Latin and Greek before proposing any canonical edge."
+    },
+    {
+      "token": "Ecclus",
+      "author": "Hugh of Saint-Cher",
+      "title": "Postillae in universa Biblia",
+      "bibliographic_locator": "Hugo de Sancto Caro, book 32, prologue 3686 and chapter 1.",
+      "coverage_basis": "The biblical incipit and its separate postil identify the Sirach constituent.",
+      "identity_limit": "Two prior Sirach search forms; attribute this layer to Hugh independently of Lyra and the ordinary gloss.",
+      "source_ids": [
+        "hugh",
+        "hughpro",
+        "glo"
+      ],
+      "rights_limit": "Establish a specific reusable original, all editorial layers and any independently credited English expression before depositing text.",
+      "next_action": "Inspect the cited native constituent, mark its true opening and close, and verify the addressed clause against the actual Latin and Greek before proposing any canonical edge."
+    },
+    {
+      "token": "Ecclus",
+      "author": "Medieval Latin glossators",
+      "title": "Glossa ordinaria cum Biblia Latina",
+      "bibliographic_locator": "Collective marginal and interlinear glosses, Gloss-e Ecclesiasticus seu Sirach.",
+      "coverage_basis": "A printed/medieval multi-voice source for direct exegesis of individual lemmata.",
+      "identity_limit": "The traditional Walafrid attribution in four historical queue forms does not establish personal attribution to every anonymous gloss.",
+      "source_ids": [
+        "glo",
+        "hugh"
+      ],
+      "rights_limit": "Establish a specific reusable original, all editorial layers and any independently credited English expression before depositing text.",
+      "next_action": "Inspect the cited native constituent, mark its true opening and close, and verify the addressed clause against the actual Latin and Greek before proposing any canonical edge."
+    },
+    {
+      "token": "Ecclus",
+      "author": "Nicholas of Lyra",
+      "title": "Postilla litteralis super totam Bibliam",
+      "bibliographic_locator": "Postil’s Sirach constituent in the Liège volume of sapiential books. TM 439, vol. II ff.9v–35r, RB 5871; colophon dated 1453.",
+      "coverage_basis": "A material Latin witness explicitly includes both Ecclesiastes and Ecclesiasticus. In this signed copy the incipit mentions the original Hebrew and the explicit attributes the work to Nicholas. Wisdom ends on the opening folio; Psalms is the immediately following constituent.",
+      "identity_limit": "The whole Bible and Sirach-specific titles are search forms of this literal postil. The moral-postil witness Pal. lat. 116 skips the relevant books.",
+      "source_ids": [
+        "lyra",
+        "moral",
+        "tm439"
+      ],
+      "rights_limit": "Establish a specific reusable original, all editorial layers and any independently credited English expression before depositing text.",
+      "next_action": "Inspect the cited native constituent, mark its true opening and close, and verify the addressed clause against the actual Latin and Greek before proposing any canonical edge."
+    },
+    {
+      "token": "Ecclus",
+      "author": "Denis the Carthusian",
+      "title": "Enarrationes in universam Bibliam",
+      "bibliographic_locator": "Opera omnia VIII, In Ecclesiasticum et in Isaiam.",
+      "coverage_basis": "The title lists both separate biblical constituents.",
+      "identity_limit": "The other general collection title in the queue is a discovery analogue; Isaiah and Sirach do not share bounds.",
+      "source_ids": [
+        "denis"
+      ],
+      "rights_limit": "Establish a specific reusable original, all editorial layers and any independently credited English expression before depositing text.",
+      "next_action": "Inspect the cited native constituent, mark its true opening and close, and verify the addressed clause against the actual Latin and Greek before proposing any canonical edge."
+    },
+    {
+      "token": "Ecclus",
+      "author": "Cornelius Jansenius of Ghent",
+      "title": "Annotationes in Ecclesiasticum",
+      "bibliographic_locator": "Leuven, 1569. Primary print title Commentarii in Ecclesiasticum.",
+      "coverage_basis": "Dedicated commentary uses Greek comparisons, identifiable independently from Proverbs and later copies.",
+      "identity_limit": "Retain both old title forms as discovery labels. Distinguish Ghent from Ypres and the appended/combined works.",
+      "source_ids": [
+        "jansen",
+        "fill"
+      ],
+      "rights_limit": "Establish a specific reusable original, all editorial layers and any independently credited English expression before depositing text.",
+      "next_action": "Inspect the cited native constituent, mark its true opening and close, and verify the addressed clause against the actual Latin and Greek before proposing any canonical edge."
+    },
+    {
+      "token": "Ecclus",
+      "author": "Augustin Calmet",
+      "title": "Commentaire littéral sur l'Ecclésiastique",
+      "bibliographic_locator": "French dedicated volume, Paris 1730.",
+      "coverage_basis": "Printed Latin clauses and French interpretation give an original French commentary.",
+      "identity_limit": "Two prior catalogue titles refer to this component. Haydock can quote Calmet in English; a whole English Calmet has not been shown.",
+      "source_ids": [
+        "calmet",
+        "fill"
+      ],
+      "rights_limit": "Establish a specific reusable original, all editorial layers and any independently credited English expression before depositing text.",
+      "next_action": "Inspect the cited native constituent, mark its true opening and close, and verify the addressed clause against the actual Latin and Greek before proposing any canonical edge."
+    },
+    {
+      "token": "Ecclus",
+      "author": "Jacques-Bénigne Bossuet",
+      "title": "Libri Salomonis: Ecclesiasticus, cum notis",
+      "bibliographic_locator": "Sirach within Bossuet’s annotated sapiential books.",
+      "coverage_basis": "Historical title coverage is confirmed independently of his French Song of Songs.",
+      "identity_limit": "Keep the prior three title forms together for collation. Separate earlier Fathers quoted, scriptures and Bossuet’s own notes.",
+      "source_ids": [
+        "boss",
+        "fill"
+      ],
+      "rights_limit": "Establish a specific reusable original, all editorial layers and any independently credited English expression before depositing text.",
+      "next_action": "Inspect the cited native constituent, mark its true opening and close, and verify the addressed clause against the actual Latin and Greek before proposing any canonical edge."
+    },
+    {
+      "token": "Ecclus",
+      "author": "Robert Holcot",
+      "title": "In librum Ecclesiastici Jesu seu Sirach expositio",
+      "bibliographic_locator": "Basel B.V.11, 1ra–98rb; Venice 1509, 88 lectiones.",
+      "coverage_basis": "The complete transmitted exposition stops at 7:8, with some copies shorter or containing only the prologue. The first biblical chapter receives 17 lectiones.",
+      "identity_limit": "Different work from Holcot on Wisdom. One Berlin witness ends at 7:7. Whole surviving work and whole biblical book have unequal extents.",
+      "source_ids": [
+        "holcot",
+        "holcotend",
+        "holcated"
+      ],
+      "rights_limit": "Establish a specific reusable original, all editorial layers and any independently credited English expression before depositing text.",
+      "next_action": "Inspect the cited native constituent, mark its true opening and close, and verify the addressed clause against the actual Latin and Greek before proposing any canonical edge."
+    },
+    {
+      "token": "Ecclus",
+      "author": "Manuel de Sá",
+      "title": "In Ecclesiasticum commentarium",
+      "bibliographic_locator": "Scripturae sacrae cursus completus, table of authors, book-specific printed component.",
+      "coverage_basis": "Both the series table and Fillion identify Sá by name.",
+      "identity_limit": "Inspect underlying Notationes as well as Migne; a printed extraction may not be an independent work.",
+      "source_ids": [
+        "sa",
+        "fill"
+      ],
+      "rights_limit": "Establish a specific reusable original, all editorial layers and any independently credited English expression before depositing text.",
+      "next_action": "Inspect the cited native constituent, mark its true opening and close, and verify the addressed clause against the actual Latin and Greek before proposing any canonical edge."
+    },
+    {
+      "token": "Ecclus",
+      "author": "Juan de Piña",
+      "title": "Commentariorum in Ecclesiasticum",
+      "bibliographic_locator": "Lyon, Latin series from 1630; I:1–10, II:11–20; separate V held at UNAM.",
+      "coverage_basis": "An identified named Jesuit, multiple print volumes and a first-book title page; three-volume sets cannot on that fact alone be complete.",
+      "identity_limit": "Distinguish Juan de Piña of Madrid from Juan de Pineda. Establish volume III, IV and V boundaries before claiming coverage.",
+      "source_ids": [
+        "pina",
+        "pina-first",
+        "pina-five"
+      ],
+      "rights_limit": "Establish a specific reusable original, all editorial layers and any independently credited English expression before depositing text.",
+      "next_action": "Inspect the cited native constituent, mark its true opening and close, and verify the addressed clause against the actual Latin and Greek before proposing any canonical edge."
+    },
+    {
+      "token": "Ecclus",
+      "author": "Salvator de León",
+      "title": "In Ecclesiasticum Iesu filii Sirach expositio et illustratio",
+      "bibliographic_locator": "Antwerp, Petrus Bellerus, 1640, CAGE006704.",
+      "coverage_basis": "Independently catalogued Latin commentary specific to Jesus son of Sirach.",
+      "identity_limit": "No complete English or print-to-verse alignment was established.",
+      "source_ids": [
+        "leon"
+      ],
+      "rights_limit": "Establish a specific reusable original, all editorial layers and any independently credited English expression before depositing text.",
+      "next_action": "Inspect the cited native constituent, mark its true opening and close, and verify the addressed clause against the actual Latin and Greek before proposing any canonical edge."
+    },
+    {
+      "token": "Ecclus",
+      "author": "Henri Lesêtre",
+      "title": "L’Ecclésiastique",
+      "bibliographic_locator": "Paris, P. Lethielleux, 1880, introduction critique, traduction française et commentaires.",
+      "coverage_basis": "Named original French commentator and translator; chapter commentary is independently attributable.",
+      "identity_limit": "Distinguish his biblical translation, displayed Latin, footnotes and later Bible dictionaries.",
+      "source_ids": [
+        "les",
+        "fill"
+      ],
+      "rights_limit": "Establish a specific reusable original, all editorial layers and any independently credited English expression before depositing text.",
+      "next_action": "Inspect the cited native constituent, mark its true opening and close, and verify the addressed clause against the actual Latin and Greek before proposing any canonical edge."
+    },
+    {
+      "token": "Ecclus",
+      "author": "Louis-Claude Fillion",
+      "title": "La Sainte Bible commentée: L’Ecclésiastique",
+      "bibliographic_locator": "Historic Fillion, Latin and French; introduction, translation prologue and exposition.",
+      "coverage_basis": "A commentary in French which discusses old versions and names competing readings as well as spiritual interpretation.",
+      "identity_limit": "Different book from his Ecclesiastes. A modern host’s biblical text and other notes need separate rights review.",
+      "source_ids": [
+        "fill"
+      ],
+      "rights_limit": "Establish a specific reusable original, all editorial layers and any independently credited English expression before depositing text.",
+      "next_action": "Inspect the cited native constituent, mark its true opening and close, and verify the addressed clause against the actual Latin and Greek before proposing any canonical edge."
+    },
+    {
+      "token": "Ecclus",
+      "author": "George Leo Haydock",
+      "title": "The Holy Bible, with a Catholic Commentary",
+      "bibliographic_locator": "Ecclesiasticus chapter LI in the Haydock compilation.",
+      "coverage_basis": "Distinct English notes and source sigla.",
+      "identity_limit": "Do not promote Menochio, Tirinus, Challoner or Calmet as author of an unsigned note, or infer full translations of their works.",
+      "source_ids": [
+        "hay",
+        "lat"
+      ],
+      "rights_limit": "Establish a specific reusable original, all editorial layers and any independently credited English expression before depositing text.",
+      "next_action": "Inspect the cited native constituent, mark its true opening and close, and verify the addressed clause against the actual Latin and Greek before proposing any canonical edge."
+    },
+    {
+      "token": "Ecclus",
+      "author": "Greek scholiasts",
+      "title": "Scholia in Siracidem",
+      "bibliographic_locator": "Vat. gr. 346, ff.146–190, Greek Sirach cum scholiis.",
+      "coverage_basis": "Material Greek marginal exegesis independent of the biblical column.",
+      "identity_limit": "Separate the f.146 synopsis excerpt and the scholia; a single manuscript’s margins do not establish one author or an entire commentary.",
+      "source_ids": [
+        "vat",
+        "vatfac",
+        "hart"
+      ],
+      "rights_limit": "Establish a specific reusable original, all editorial layers and any independently credited English expression before depositing text.",
+      "next_action": "Inspect the cited native constituent, mark its true opening and close, and verify the addressed clause against the actual Latin and Greek before proposing any canonical edge."
+    },
+    {
+      "token": "Ecclus",
+      "author": "Pseudo-Athanasius",
+      "title": "Synopsis Scripturae sacrae",
+      "bibliographic_locator": "CPG 2249; f.146 in Vat. gr. 346, excerpt in Siracidem, PG 28, 376–384.",
+      "coverage_basis": "The catalogue supplies witness, folio, edition and traditional attribution.",
+      "identity_limit": "Distinct from an authentic Athanasian work and from the anonymous scholia surrounding the biblical text. A synopsis must show genuine exegesis before verse admission.",
+      "source_ids": [
+        "syn",
+        "vat"
+      ],
+      "rights_limit": "Establish a specific reusable original, all editorial layers and any independently credited English expression before depositing text.",
+      "next_action": "Inspect the cited native constituent, mark its true opening and close, and verify the addressed clause against the actual Latin and Greek before proposing any canonical edge."
+    },
+    {
+      "token": "Ecclus",
+      "author": "Jerome of Stridon",
+      "title": "Prologus in libris Salomonis",
+      "bibliographic_locator": "Preface addressed to Chromatius and Heliodorus; discussion after account of three translated books.",
+      "coverage_basis": "Describes seeing Ben Sira in Hebrew and the divergent treatment accorded the books.",
+      "identity_limit": "A textual and canonical paratext lead. No claim to be the translator of Sirach’s Vetus Latina or a commentary on all 51 chapters.",
+      "source_ids": [
+        "jer",
+        "hebrew"
+      ],
+      "rights_limit": "Original Latin and modern Kevin P. Edgecomb English (2006) have separate rights.",
+      "next_action": "Inspect the cited native constituent, mark its true opening and close, and verify the addressed clause against the actual Latin and Greek before proposing any canonical edge."
+    },
+    {
+      "token": "Ecclus",
+      "author": "Cyprian of Carthage",
+      "title": "De opere et eleemosynis",
+      "bibliographic_locator": "Treatise VIII §2, fire, water and almsgiving.",
+      "coverage_basis": "The author directly explains the Sirach maxim by analogy with cleansing, local Latin 3:33, Greek/Brenton 3:30.",
+      "identity_limit": "Separate Cyprian’s exposition, the cited lemma and its baptismal/application parallels.",
+      "source_ids": [
+        "cyp",
+        "lat"
+      ],
+      "rights_limit": "Establish a specific reusable original, all editorial layers and any independently credited English expression before depositing text.",
+      "next_action": "Inspect the cited native constituent, mark its true opening and close, and verify the addressed clause against the actual Latin and Greek before proposing any canonical edge."
+    },
+    {
+      "token": "Ecclus",
+      "author": "Clement of Alexandria",
+      "title": "Paedagogus",
+      "bibliographic_locator": "Book II.1–2, notably wine and moderation in II.2.",
+      "coverage_basis": "His own reasoning quotes the joy of wine when used moderately. Greek 31:28 and local Latin 31:36 contain the exact joy-of-heart phrase; Brenton uses 34:28.",
+      "identity_limit": "The NPNF/ANF web verse annotation for the context is insufficient to choose a single numeric match. Distinguish his separate works and disputed fragments.",
+      "source_ids": [
+        "clem",
+        "soph"
+      ],
+      "rights_limit": "Greek original; historic William Wilson English in ANF; verify each separately from Sophia’s independently published digital translation.",
+      "next_action": "Inspect the cited native constituent, mark its true opening and close, and verify the addressed clause against the actual Latin and Greek before proposing any canonical edge."
+    },
+    {
+      "token": "Ecclus",
+      "author": "Isidore of Pelusium",
+      "title": "Epistulae",
+      "bibliographic_locator": "I.493 to Cyrenius; II.214 to Apollonius; inspect both original Greek and translated bodies.",
+      "coverage_basis": "I.493 interprets the pride of earth and ashes (local 10:9); II.214 explains a gracious word that can accompany or stand in for a material gift (18:17). Both body paragraphs and biblical anchors are identifiable. The publisher groups some other letters, so authenticate each actual unit.",
+      "identity_limit": "The 1,457 indexed entries include 15 quotation rows for Isidore, some repeated targets; his corpus of letters is not a standalone continuous commentary on Sirach.",
+      "source_ids": [
+        "isid-pride",
+        "isid-gift",
+        "isid",
+        "soph"
+      ],
+      "rights_limit": "Establish a specific reusable original, all editorial layers and any independently credited English expression before depositing text.",
+      "next_action": "Inspect the cited native constituent, mark its true opening and close, and verify the addressed clause against the actual Latin and Greek before proposing any canonical edge."
+    },
+    {
+      "token": "Ecclus",
+      "author": "Ambrose of Milan",
+      "title": "De officiis",
+      "bibliographic_locator": "Book III.22, counsel to open one’s heart to a friend and loyal endurance in adversity.",
+      "coverage_basis": "It quotes and applies the faithful friend as the medicine of life and grace of immortality at Latin 6:16, and a later Sirach example concerning loyalty. Distinguish from his other Sirach readings.",
+      "identity_limit": "Keep distinct from De Tobia and De Nabuthae. Check numeral, chapter boundary, and actual lemma.",
+      "source_ids": [
+        "amb-duty",
+        "ael"
+      ],
+      "rights_limit": "Establish a specific reusable original, all editorial layers and any independently credited English expression before depositing text.",
+      "next_action": "Inspect the cited native constituent, mark its true opening and close, and verify the addressed clause against the actual Latin and Greek before proposing any canonical edge."
+    },
+    {
+      "token": "Ecclus",
+      "author": "Augustine of Hippo",
+      "title": "De gratia et libero arbitrio",
+      "bibliographic_locator": "Early section, free choice and the quotation beginning at 15:11.",
+      "coverage_basis": "A substantive work on how the biblical injunction excludes attributing human wrongdoing to God.",
+      "identity_limit": "Keep this separate from later Augustinian treatises on grace and the similar modern treatment in Veritatis splendor.",
+      "source_ids": [
+        "grace",
+        "vs"
+      ],
+      "rights_limit": "Establish a specific reusable original, all editorial layers and any independently credited English expression before depositing text.",
+      "next_action": "Inspect the cited native constituent, mark its true opening and close, and verify the addressed clause against the actual Latin and Greek before proposing any canonical edge.",
+      "work_id": "work.augustine.de-gratia-et-libero-arbitrio"
+    },
+    {
+      "token": "Ecclus",
+      "author": "Augustine of Hippo",
+      "title": "De Genesi ad litteram",
+      "bibliographic_locator": "Twelve-book work, IV.33.52, creation and Ecclesiasticus 18:1.",
+      "coverage_basis": "He explicitly interprets omnia simul in correlating the days and creation. Distinguish Greek κοινῇ from an automatically imposed historical reading.",
+      "identity_limit": "Not the early De Genesi ad litteram imperfectus liber already represented here.",
+      "source_ids": [
+        "gen",
+        "lat",
+        "nets"
+      ],
+      "rights_limit": "Establish a specific reusable original, all editorial layers and any independently credited English expression before depositing text.",
+      "next_action": "Inspect the cited native constituent, mark its true opening and close, and verify the addressed clause against the actual Latin and Greek before proposing any canonical edge.",
+      "work_id": "work.augustine.de-genesi-ad-litteram"
+    },
+    {
+      "token": "Ecclus",
+      "author": "Aelred of Rievaulx",
+      "title": "De spirituali amicitia",
+      "bibliographic_locator": "Dialogue III.24–26, specific actions dissolving friendship; compare biblical 22:27.",
+      "coverage_basis": "The Latin tradition lists five by separating pride. The ancient Greek and Brenton at 22:22 do not make an independent fifth term. Two separate human English editions exist.",
+      "identity_limit": "The underlying translated Bible can influence the formulation; distinguish Aelred’s fivefold exposition from a reader’s Bible.",
+      "source_ids": [
+        "ael",
+        "aelen",
+        "aelold"
+      ],
+      "rights_limit": "Historic Latin. Distinct modern, copyrighted English translations by Mary Eugenia Laker and Lawrence C. Braceland; no open permission shown.",
+      "next_action": "Inspect the cited native constituent, mark its true opening and close, and verify the addressed clause against the actual Latin and Greek before proposing any canonical edge."
+    },
+    {
+      "token": "Ecclus",
+      "author": "John Paul II",
+      "title": "General audience of 23 January 2002",
+      "bibliographic_locator": "Catechesis for the morning prayer canticle of Sirach, 23 January 2002.",
+      "coverage_basis": "The audience gives a real liturgical extraction at 36:1–5, 10–13. The dispersed translator chapter numbers must be tied to individual phrases.",
+      "identity_limit": "The audience’s citation and printed canticle do not cover a continuous 36:1–13; retain its explicit additional interpreted verse separately.",
+      "source_ids": [
+        "jp",
+        "nets"
+      ],
+      "rights_limit": "Vatican modern official text/English, bibliographic access only pending a reuse grant.",
+      "next_action": "Inspect the cited native constituent, mark its true opening and close, and verify the addressed clause against the actual Latin and Greek before proposing any canonical edge."
+    },
+    {
+      "token": "Ecclus",
+      "author": "John Paul II",
+      "title": "Veritatis splendor",
+      "bibliographic_locator": "1993 encyclical, §§35, 38–39.",
+      "coverage_basis": "It interprets Sirach 15:14 and freedom of choice.",
+      "identity_limit": "Different author and work from Augustine; language of issuance and of translation require independent metadata.",
+      "source_ids": [
+        "vs",
+        "grace"
+      ],
+      "rights_limit": "Modern official Vatican publications; no open text grant identified.",
+      "next_action": "Inspect the cited native constituent, mark its true opening and close, and verify the addressed clause against the actual Latin and Greek before proposing any canonical edge."
+    },
+    {
+      "token": "Ecclus",
+      "author": "Francis",
+      "title": "Message for the Fourth World Day of the Poor",
+      "bibliographic_locator": "Message issued 13 June 2020 for 15 November; text and individual numbered units.",
+      "coverage_basis": "The message explains the hand extended to the poor at publisher Sir 7:32 = Clementine 7:36, within the setting of Sirach’s counsel in ch.2.",
+      "identity_limit": "The title’s selected maxim, the other lemmata and the Pope’s own exegesis have different extents.",
+      "source_ids": [
+        "fran"
+      ],
+      "rights_limit": "Official modern Vatican text and translations; documentary metadata only.",
+      "next_action": "Inspect the cited native constituent, mark its true opening and close, and verify the addressed clause against the actual Latin and Greek before proposing any canonical edge."
+    },
+    {
+      "token": "Ecclus",
+      "author": "Leo XIV",
+      "title": "Homily for the Feast of Our Lady of Guadalupe, 12 December 2025",
+      "bibliographic_locator": "Marian homily on the mother of fair love.",
+      "coverage_basis": "The homily explicitly cites 24:25 and verse 24 and develops Christological and Marian implications. Its mother-of-fair-love wording occurs at local Latin 24:24. The local Greek and Brenton each have 24:17 immediately followed by 24:19.",
+      "identity_limit": "This longer reading cannot become an invented running Greek row or a blanket identification across textual witnesses.",
+      "source_ids": [
+        "leo",
+        "nets"
+      ],
+      "rights_limit": "Official modern Vatican homily and translation, no open licence established.",
+      "next_action": "Inspect the cited native constituent, mark its true opening and close, and verify the addressed clause against the actual Latin and Greek before proposing any canonical edge."
+    },
+    {
+      "token": "Ecclus",
+      "author": "André Villeneuve",
+      "title": "Sirach",
+      "bibliographic_locator": "Baker Academic, CCSS, 27 May 2025, ISBN 9781540965899.",
+      "coverage_basis": "Named modern Catholic author of a book-specific original English commentary.",
+      "identity_limit": "A third-party reproduction does not identify an ancient author or grant a reusable text.",
+      "source_ids": [
+        "ccss"
+      ],
+      "rights_limit": "Contemporary publisher copyright; metadata only.",
+      "next_action": "Inspect the cited native constituent, mark its true opening and close, and verify the addressed clause against the actual Latin and Greek before proposing any canonical edge."
+    },
+    {
+      "token": "Ecclus",
+      "author": "Patrick W. Skehan and Alexander A. Di Lella",
+      "title": "The Wisdom of Ben Sira",
+      "bibliographic_locator": "Anchor Bible 39, original 1987, current Yale edition.",
+      "coverage_basis": "Independent source-critical commentary and original scholarly English translation, restoring the order of the transposed sections.",
+      "identity_limit": "Separate individual roles, biblical translation, commentary and text used for comparison.",
+      "source_ids": [
+        "skehan",
+        "nets"
+      ],
+      "rights_limit": "Modern publisher copyright; metadata only.",
+      "next_action": "Inspect the cited native constituent, mark its true opening and close, and verify the addressed clause against the actual Latin and Greek before proposing any canonical edge."
+    },
+    {
+      "token": "Ecclus",
+      "author": "Jeremy Corley",
+      "title": "Sirach",
+      "bibliographic_locator": "New Collegeville Bible Commentary, Old Testament 21.",
+      "coverage_basis": "A separately authored modern Catholic book commentary; the ebook contains the commentary alone.",
+      "identity_limit": "A product page establishes original-English bibliographic identity but gives no text reuse permission.",
+      "source_ids": [
+        "corley"
+      ],
+      "rights_limit": "Modern Liturgical Press edition; metadata only.",
+      "next_action": "Inspect the cited native constituent, mark its true opening and close, and verify the addressed clause against the actual Latin and Greek before proposing any canonical edge."
+    },
+    {
+      "token": "Ecclus",
+      "author": "J. H. A. Hart",
+      "title": "Ecclesiasticus: The Greek Text of Codex 248",
+      "bibliographic_locator": "Cambridge, original print with prolegomena and textual commentary.",
+      "coverage_basis": "Separately authored English textual notes on a particular Greek manuscript, the Coptic/Hebrew and other testimony as applicable.",
+      "identity_limit": "Scholarly external witness; standing and eligibility need review separately. The Greek scripture transcript itself does not give every verse a commentary.",
+      "source_ids": [
+        "hart",
+        "cts",
+        "vat"
+      ],
+      "rights_limit": "Establish a specific reusable original, all editorial layers and any independently credited English expression before depositing text.",
+      "next_action": "Inspect the cited native constituent, mark its true opening and close, and verify the addressed clause against the actual Latin and Greek before proposing any canonical edge."
+    },
+    {
+      "token": "Ecclus",
+      "author": "Alcuin of York",
+      "title": "Interrogationes et responsiones in Genesim",
+      "bibliographic_locator": "Already registered source passages listed with their exact IDs and canonical extents in the queue review.",
+      "coverage_basis": "Registered question 19. Only the interpreted 18:1 is admitted here.",
+      "identity_limit": "Existing review is preserved. Documentary verification and work-level leads give no additional canonical verses.",
+      "source_ids": [
+        "gen",
+        "lat"
+      ],
+      "rights_limit": "Establish a specific reusable original, all editorial layers and any independently credited English expression before depositing text.",
+      "next_action": "Inspect the cited native constituent, mark its true opening and close, and verify the addressed clause against the actual Latin and Greek before proposing any canonical edge.",
+      "work_id": "work.alcuin-of-york.interrogationes-et-responsiones-in-genesim"
+    },
+    {
+      "token": "Ecclus",
+      "author": "Richard Challoner",
+      "title": "Annotations to the Douay Old Testament",
+      "bibliographic_locator": "Already registered source passages listed with their exact IDs and canonical extents in the queue review.",
+      "coverage_basis": "Registered English annotation on 1 Kings (Vulgate) 28:14 is a secondary Sirach reference; the book’s thirty-six native physical annotation paragraphs are additional discovery only.",
+      "identity_limit": "Existing review is preserved. Documentary verification and work-level leads give no additional canonical verses.",
+      "source_ids": [
+        "pgn",
+        "lat"
+      ],
+      "rights_limit": "Establish a specific reusable original, all editorial layers and any independently credited English expression before depositing text.",
+      "next_action": "Inspect the cited native constituent, mark its true opening and close, and verify the addressed clause against the actual Latin and Greek before proposing any canonical edge.",
+      "work_id": "work.richard-challoner.old-testament-annotations"
+    },
+    {
+      "token": "Ecclus",
+      "author": "Alfred Edersheim",
+      "title": "Ecclesiasticus (in Wace, The Apocrypha)",
+      "bibliographic_locator": "Two English title variants for same Sirach constituent in the Anglican Wace Apocrypha II, London 1888. Retain documentary standing only.",
+      "coverage_basis": "An existing historical catalogue lead reviewed against bibliographic/edition evidence.",
+      "identity_limit": "Two English title variants for same Sirach constituent in the Anglican Wace Apocrypha II, London 1888. Retain documentary standing only.",
+      "source_ids": [
+        "eder"
+      ],
+      "rights_limit": "Establish a specific reusable original, all editorial layers and any independently credited English expression before depositing text.",
+      "next_action": "Inspect the cited native constituent, mark its true opening and close, and verify the addressed clause against the actual Latin and Greek before proposing any canonical edge."
+    },
+    {
+      "token": "Ecclus",
+      "author": "Edwin Cone Bissell",
+      "title": "The Apocrypha of the Old Testament: Ecclesiasticus",
+      "bibliographic_locator": "1880 original English work in larger collected volume. Existing historical status remains unreviewed.",
+      "coverage_basis": "An existing historical catalogue lead reviewed against bibliographic/edition evidence.",
+      "identity_limit": "1880 original English work in larger collected volume. Existing historical status remains unreviewed.",
+      "source_ids": [
+        "biss"
+      ],
+      "rights_limit": "Establish a specific reusable original, all editorial layers and any independently credited English expression before depositing text.",
+      "next_action": "Inspect the cited native constituent, mark its true opening and close, and verify the addressed clause against the actual Latin and Greek before proposing any canonical edge."
+    },
+    {
+      "token": "Ecclus",
+      "author": "Giovanni Stefano Menochio",
+      "title": "Brevis explicatio sensus litteralis totius Sacrae Scripturae: In Ecclesiasticum",
+      "bibliographic_locator": "Two spelling variants of his collective Brevis explicatio; his own Latin remains to be delimited from later composite Haydock and others. No complete English established.",
+      "coverage_basis": "An existing historical catalogue lead reviewed against bibliographic/edition evidence.",
+      "identity_limit": "Two spelling variants of his collective Brevis explicatio; his own Latin remains to be delimited from later composite Haydock and others. No complete English established.",
+      "source_ids": [
+        "hay",
+        "fill"
+      ],
+      "rights_limit": "Establish a specific reusable original, all editorial layers and any independently credited English expression before depositing text.",
+      "next_action": "Inspect the cited native constituent, mark its true opening and close, and verify the addressed clause against the actual Latin and Greek before proposing any canonical edge."
+    },
+    {
+      "token": "Ecclus",
+      "author": "Jacobus Tirinus",
+      "title": "Commentarius in Sacram Scripturam: Ecclesiasticus",
+      "bibliographic_locator": "Two old catalogue title forms; distinguish his Latin from attributed excerpts in composite English or combined Latin Bibles.",
+      "coverage_basis": "An existing historical catalogue lead reviewed against bibliographic/edition evidence.",
+      "identity_limit": "Two old catalogue title forms; distinguish his Latin from attributed excerpts in composite English or combined Latin Bibles.",
+      "source_ids": [
+        "hay"
+      ],
+      "rights_limit": "Establish a specific reusable original, all editorial layers and any independently credited English expression before depositing text.",
+      "next_action": "Inspect the cited native constituent, mark its true opening and close, and verify the addressed clause against the actual Latin and Greek before proposing any canonical edge."
+    },
+    {
+      "token": "Ecclus",
+      "author": "Karl Gottlieb Bretschneider",
+      "title": "Liber Iesu Siracidae Graece, perpetua annotatione illustratus",
+      "bibliographic_locator": "Regensburg, 1806; printed Greek and Latin annotations. Historical witness with author standing unreviewed.",
+      "coverage_basis": "An existing historical catalogue lead reviewed against bibliographic/edition evidence.",
+      "identity_limit": "Regensburg, 1806; printed Greek and Latin annotations. Historical witness with author standing unreviewed.",
+      "source_ids": [
+        "brets"
+      ],
+      "rights_limit": "Establish a specific reusable original, all editorial layers and any independently credited English expression before depositing text.",
+      "next_action": "Inspect the cited native constituent, mark its true opening and close, and verify the addressed clause against the actual Latin and Greek before proposing any canonical edge."
+    },
+    {
+      "token": "Ecclus",
+      "author": "Otto Fridolin Fritzsche",
+      "title": "Die Weisheit Jesus-Sirach's erklärt und übersetzt",
+      "bibliographic_locator": "Leipzig 1859, German translation and commentary: bibliography and textual controls without approving its author.",
+      "coverage_basis": "An existing historical catalogue lead reviewed against bibliographic/edition evidence.",
+      "identity_limit": "Leipzig 1859, German translation and commentary: bibliography and textual controls without approving its author.",
+      "source_ids": [
+        "fritz"
+      ],
+      "rights_limit": "Establish a specific reusable original, all editorial layers and any independently credited English expression before depositing text.",
+      "next_action": "Inspect the cited native constituent, mark its true opening and close, and verify the addressed clause against the actual Latin and Greek before proposing any canonical edge."
+    },
+    {
+      "token": "Ecclus",
+      "author": "Richard Arnald",
+      "title": "A Critical Commentary upon the Book of Ecclesiasticus",
+      "bibliographic_locator": "Book-specific original English 1748; Wisdom installment 1744 and the collected Apocrypha volume are distinct levels.",
+      "coverage_basis": "An existing historical catalogue lead reviewed against bibliographic/edition evidence.",
+      "identity_limit": "Book-specific original English 1748; Wisdom installment 1744 and the collected Apocrypha volume are distinct levels.",
+      "source_ids": [
+        "arn"
+      ],
+      "rights_limit": "Establish a specific reusable original, all editorial layers and any independently credited English expression before depositing text.",
+      "next_action": "Inspect the cited native constituent, mark its true opening and close, and verify the addressed clause against the actual Latin and Greek before proposing any canonical edge."
+    },
+    {
+      "token": "Ecclus",
+      "author": "Augustine of Hippo",
+      "title": "Quaestiones in Heptateuchum",
+      "bibliographic_locator": "Already registered source passages listed with their exact IDs and canonical extents in the queue review.",
+      "coverage_basis": "Retain the separately identified Genesis/Heptateuch work, source IDs and each actual Sirach extent. The twelve-book De Genesi ad litteram is another work.",
+      "identity_limit": "Existing review is preserved. Documentary verification and work-level leads give no additional canonical verses.",
+      "source_ids": [
+        "gen",
+        "lat"
+      ],
+      "rights_limit": "Establish a specific reusable original, all editorial layers and any independently credited English expression before depositing text.",
+      "next_action": "Inspect the cited native constituent, mark its true opening and close, and verify the addressed clause against the actual Latin and Greek before proposing any canonical edge.",
+      "work_id": "work.augustine.quaestiones-in-heptateuchum"
+    },
+    {
+      "token": "Ecclus",
+      "author": "Ambrose of Milan",
+      "title": "De Tobia",
+      "bibliographic_locator": "Already registered source passages listed with their exact IDs and canonical extents in the queue review.",
+      "coverage_basis": "De Tobia’s eighteen source IDs are nine original/translated pairs. Do not double the number of independent Ambrosian exegetical units.",
+      "identity_limit": "Existing review is preserved. Documentary verification and work-level leads give no additional canonical verses.",
+      "source_ids": [
+        "lat"
+      ],
+      "rights_limit": "Establish a specific reusable original, all editorial layers and any independently credited English expression before depositing text.",
+      "next_action": "Inspect the cited native constituent, mark its true opening and close, and verify the addressed clause against the actual Latin and Greek before proposing any canonical edge.",
+      "work_id": "work.ambrose.de-tobia"
+    },
+    {
+      "token": "Ecclus",
+      "author": "Augustine of Hippo",
+      "title": "De Genesi ad litteram imperfectus liber",
+      "bibliographic_locator": "Already registered source passages listed with their exact IDs and canonical extents in the queue review.",
+      "coverage_basis": "Retain the separately identified Genesis/Heptateuch work, source IDs and each actual Sirach extent. The twelve-book De Genesi ad litteram is another work.",
+      "identity_limit": "Existing review is preserved. Documentary verification and work-level leads give no additional canonical verses.",
+      "source_ids": [
+        "gen",
+        "lat"
+      ],
+      "rights_limit": "Establish a specific reusable original, all editorial layers and any independently credited English expression before depositing text.",
+      "next_action": "Inspect the cited native constituent, mark its true opening and close, and verify the addressed clause against the actual Latin and Greek before proposing any canonical edge.",
+      "work_id": "work.augustine.de-genesi-ad-litteram-imperfectus-liber"
+    },
+    {
+      "token": "Ecclus",
+      "author": "Takamitsu Muraoka",
+      "title": "Wisdom of Ben Sira",
+      "bibliographic_locator": "Peeters, original English philological commentary with full Greek-based English translation, separate treatment of both prologues.",
+      "coverage_basis": "The second, third-person prologue of 248 and its identifiable modern English differ from the grandson’s Egyptian preface in local Swete and Brenton.",
+      "identity_limit": "External scholarly witness subject to standing review. The Bible, textual notes and original philological exposition are separate.",
+      "source_ids": [
+        "muraoka",
+        "altpro",
+        "hart"
+      ],
+      "rights_limit": "Public publisher access; no redistribution licence asserted.",
+      "next_action": "Inspect the cited native constituent, mark its true opening and close, and verify the addressed clause against the actual Latin and Greek before proposing any canonical edge."
+    },
+    {
+      "token": "Ecclus",
+      "author": "Augustine of Hippo",
+      "title": "De civitate Dei",
+      "bibliographic_locator": "Book XXI, native chapters 14 and 15.",
+      "coverage_basis": "Both chapters interpret the heavy yoke of Sirach 40:1, first on suffering throughout mortal life, then on its function as admonition.",
+      "identity_limit": "Two discrete exegetical units inside one work; do not treat his historical survey of canon as an identical reading.",
+      "source_ids": [
+        "city",
+        "lat"
+      ],
+      "rights_limit": "Establish a specific reusable original, all editorial layers and any independently credited English expression before depositing text.",
+      "next_action": "Inspect the cited native constituent, mark its true opening and close, and verify the addressed clause against the actual Latin and Greek before proposing any canonical edge.",
+      "work_id": "work.augustine.de-civitate-dei"
+    }
+  ],
+  "queue_review": {
+    "command": "tools/commentary-work-index queue --book Ecclus --json",
+    "totals": {
+      "admitted_passages": 25,
+      "name": "Sirach",
+      "next": "work.alcuin-of-york.interrogationes-et-responsiones-in-genesim",
+      "queue_entries": 36,
+      "registered_works": 5,
+      "scope": {
+        "eligible": 17,
+        "unreviewed": 19
+      },
+      "testament": "old",
+      "token": "Ecclus"
+    },
+    "rows": [
+      {
+        "key": "work.alcuin-of-york.interrogationes-et-responsiones-in-genesim",
+        "author": "Alcuin of York",
+        "title": "Interrogationes et responsiones in Genesim",
+        "work_id": "work.alcuin-of-york.interrogationes-et-responsiones-in-genesim",
+        "scope": "eligible",
+        "source_ids": [
+          "gen",
+          "lat"
+        ],
+        "historic_evidence": [
+          "admitted_passages"
+        ],
+        "disposition": "Registered question 19. Only the interpreted 18:1 is admitted here."
+      },
+      {
+        "key": "work.richard-challoner.old-testament-annotations",
+        "author": "Richard Challoner",
+        "title": "Annotations to the Douay Old Testament",
+        "work_id": "work.richard-challoner.old-testament-annotations",
+        "scope": "eligible",
+        "source_ids": [
+          "pgn",
+          "lat"
+        ],
+        "historic_evidence": [
+          "admitted_passages"
+        ],
+        "disposition": "Registered English annotation on 1 Kings (Vulgate) 28:14 is a secondary Sirach reference; the book’s thirty-six native physical annotation paragraphs are additional discovery only."
+      },
+      {
+        "key": "lead:cornelius%20a%20lapide/commentaria%20in%20scripturam%20sacram",
+        "author": "Cornelius a Lapide",
+        "title": "Commentaria in Scripturam Sacram",
+        "work_id": null,
+        "scope": "eligible",
+        "source_ids": [
+          "lap-lat",
+          "lap"
+        ],
+        "historic_evidence": [
+          "book_attributions",
+          "chapter_leads"
+        ],
+        "disposition": "Book-specific 1633 Latin and publisher Claude English in 51 chapters plus preliminary material."
+      },
+      {
+        "key": "lead:hugh%20of%20saint-cher/postillae%20in%20universa%20biblia",
+        "author": "Hugh of Saint-Cher",
+        "title": "Postillae in universa Biblia",
+        "work_id": null,
+        "scope": "eligible",
+        "source_ids": [
+          "hugh",
+          "hughpro"
+        ],
+        "historic_evidence": [
+          "book_attributions",
+          "chapter_leads"
+        ],
+        "disposition": "Whole-Bible and constituent titles are routes into the same postil; the ordinary gloss and its apparatus are distinct."
+      },
+      {
+        "key": "lead:denis%20the%20carthusian/enarrationes%20in%20omnes%20libros%20sacrae%20scripturae",
+        "author": "Denis the Carthusian",
+        "title": "Enarrationes in omnes libros sacrae Scripturae",
+        "work_id": null,
+        "scope": "eligible",
+        "source_ids": [
+          "denis"
+        ],
+        "historic_evidence": [
+          "chapter_leads"
+        ],
+        "disposition": "Two historical collection titles route to the Sirach constituent of Opera omnia VIII before Isaiah."
+      },
+      {
+        "key": "lead:denis%20the%20carthusian/enarrationes%20in%20universam%20bibliam",
+        "author": "Denis the Carthusian",
+        "title": "Enarrationes in universam Bibliam",
+        "work_id": null,
+        "scope": "eligible",
+        "source_ids": [
+          "denis"
+        ],
+        "historic_evidence": [
+          "book_attributions",
+          "chapter_leads"
+        ],
+        "disposition": "Two historical collection titles route to the Sirach constituent of Opera omnia VIII before Isaiah."
+      },
+      {
+        "key": "lead:hugh%20of%20saint-cher/postillae%20in%20universa%20biblia%3A%20in%20ecclesiasticum",
+        "author": "Hugh of Saint-Cher",
+        "title": "Postillae in universa Biblia: In Ecclesiasticum",
+        "work_id": null,
+        "scope": "eligible",
+        "source_ids": [
+          "hugh",
+          "hughpro"
+        ],
+        "historic_evidence": [
+          "book_attributions"
+        ],
+        "disposition": "Whole-Bible and constituent titles are routes into the same postil; the ordinary gloss and its apparatus are distinct."
+      },
+      {
+        "key": "lead:nicholas%20of%20lyra/postilla%20litteralis%20super%20ecclesiasticum",
+        "author": "Nicholas of Lyra",
+        "title": "Postilla litteralis super Ecclesiasticum",
+        "work_id": null,
+        "scope": "eligible",
+        "source_ids": [
+          "lyra",
+          "moral",
+          "tm439"
+        ],
+        "historic_evidence": [
+          "book_attributions"
+        ],
+        "disposition": "Keep the three literal-postil title forms; the separately transmitted moral postil cannot be established here from Pal. lat. 116. Complete native manuscript constituent TM 439, vol. II ff.9v–35r, RB 5871, dated 1453."
+      },
+      {
+        "key": "lead:nicholas%20of%20lyra/postilla%20litteralis%20super%20totam%20bibliam",
+        "author": "Nicholas of Lyra",
+        "title": "Postilla litteralis super totam Bibliam",
+        "work_id": null,
+        "scope": "eligible",
+        "source_ids": [
+          "lyra",
+          "moral",
+          "tm439"
+        ],
+        "historic_evidence": [
+          "chapter_leads"
+        ],
+        "disposition": "Keep the three literal-postil title forms; the separately transmitted moral postil cannot be established here from Pal. lat. 116. Complete native manuscript constituent TM 439, vol. II ff.9v–35r, RB 5871, dated 1453."
+      },
+      {
+        "key": "lead:nicholas%20of%20lyra/postilla%20litteralis%20super%20totam%20bibliam%3A%20in%20ecclesiasticum",
+        "author": "Nicholas of Lyra",
+        "title": "Postilla litteralis super totam Bibliam: In Ecclesiasticum",
+        "work_id": null,
+        "scope": "eligible",
+        "source_ids": [
+          "lyra",
+          "moral",
+          "tm439"
+        ],
+        "historic_evidence": [
+          "book_attributions"
+        ],
+        "disposition": "Keep the three literal-postil title forms; the separately transmitted moral postil cannot be established here from Pal. lat. 116. Complete native manuscript constituent TM 439, vol. II ff.9v–35r, RB 5871, dated 1453."
+      },
+      {
+        "key": "lead:rabanus%20maurus/commentaria%20in%20ecclesiasticum",
+        "author": "Rabanus Maurus",
+        "title": "Commentaria in Ecclesiasticum",
+        "work_id": null,
+        "scope": "eligible",
+        "source_ids": [
+          "rb-lat",
+          "rbscan",
+          "rb-eng",
+          "rb-6"
+        ],
+        "historic_evidence": [
+          "book_attributions",
+          "chapter_leads"
+        ],
+        "disposition": "Ten native Latin books. Sample English chapter/verse labels demonstrably cross biblical chapters and cannot establish completed coverage."
+      },
+      {
+        "key": "lead:walafrid%20strabo/glossa%20ordinaria",
+        "author": "Walafrid Strabo",
+        "title": "Glossa ordinaria",
+        "work_id": null,
+        "scope": "eligible",
+        "source_ids": [
+          "glo",
+          "hugh"
+        ],
+        "historic_evidence": [
+          "chapter_leads"
+        ],
+        "disposition": "Historical traditional author assignment; individual anonymous glosses are not automatically his."
+      },
+      {
+        "key": "lead:walafrid%20strabo/glossa%20ordinaria%20in%20ecclesiasticum",
+        "author": "Walafrid Strabo",
+        "title": "Glossa ordinaria in Ecclesiasticum",
+        "work_id": null,
+        "scope": "eligible",
+        "source_ids": [
+          "glo",
+          "hugh"
+        ],
+        "historic_evidence": [
+          "book_attributions"
+        ],
+        "disposition": "Historical traditional author assignment; individual anonymous glosses are not automatically his."
+      },
+      {
+        "key": "lead:walafrid%20strabo/glossa%20ordinaria%3A%20liber%20ecclesiasticus",
+        "author": "Walafrid Strabo",
+        "title": "Glossa ordinaria: Liber Ecclesiasticus",
+        "work_id": null,
+        "scope": "eligible",
+        "source_ids": [
+          "glo",
+          "hugh"
+        ],
+        "historic_evidence": [
+          "book_attributions"
+        ],
+        "disposition": "Historical traditional author assignment; individual anonymous glosses are not automatically his."
+      },
+      {
+        "key": "lead:alfred%20edersheim/ecclesiasticus%20%28in%20wace%2C%20the%20apocrypha%29",
+        "author": "Alfred Edersheim",
+        "title": "Ecclesiasticus (in Wace, The Apocrypha)",
+        "work_id": null,
+        "scope": "unreviewed",
+        "source_ids": [
+          "eder"
+        ],
+        "historic_evidence": [
+          "book_attributions"
+        ],
+        "disposition": "Two English title variants for same Sirach constituent in the Anglican Wace Apocrypha II, London 1888. Retain documentary standing only."
+      },
+      {
+        "key": "lead:alfred%20edersheim/ecclesiasticus%20%28the%20apocrypha%2C%20speaker%27s%20commentary%29",
+        "author": "Alfred Edersheim",
+        "title": "Ecclesiasticus (The Apocrypha, Speaker's Commentary)",
+        "work_id": null,
+        "scope": "unreviewed",
+        "source_ids": [
+          "eder"
+        ],
+        "historic_evidence": [
+          "book_attributions"
+        ],
+        "disposition": "Two English title variants for same Sirach constituent in the Anglican Wace Apocrypha II, London 1888. Retain documentary standing only."
+      },
+      {
+        "key": "lead:augustin%20calmet/commentaire%20litt%C3%A9ral%20sur%20l%27eccl%C3%A9siastique",
+        "author": "Augustin Calmet",
+        "title": "Commentaire littéral sur l'Ecclésiastique",
+        "work_id": null,
+        "scope": "unreviewed",
+        "source_ids": [
+          "calmet",
+          "fill"
+        ],
+        "historic_evidence": [
+          "book_attributions"
+        ],
+        "disposition": "Dedicated 1730 French volume. Separate Haydock’s excerpts and prior variant titles from the original."
+      },
+      {
+        "key": "lead:augustin%20calmet/commentaire%20litt%C3%A9ral%20sur%20tous%20les%20livres%20de%20l%27ancien%20et%20du%20nouveau%20testament%3A%20l%27eccl%C3%A9siastique",
+        "author": "Augustin Calmet",
+        "title": "Commentaire littéral sur tous les livres de l'Ancien et du Nouveau Testament: L'Ecclésiastique",
+        "work_id": null,
+        "scope": "unreviewed",
+        "source_ids": [
+          "calmet",
+          "fill"
+        ],
+        "historic_evidence": [
+          "book_attributions"
+        ],
+        "disposition": "Dedicated 1730 French volume. Separate Haydock’s excerpts and prior variant titles from the original."
+      },
+      {
+        "key": "lead:cornelius%20jansenius%20of%20ghent/annotationes%20in%20ecclesiasticum",
+        "author": "Cornelius Jansenius of Ghent",
+        "title": "Annotationes in Ecclesiasticum",
+        "work_id": null,
+        "scope": "unreviewed",
+        "source_ids": [
+          "jansen",
+          "fill"
+        ],
+        "historic_evidence": [
+          "book_attributions"
+        ],
+        "disposition": "Dedicated original Leuven 1569. Keep its Sirach constituent apart from Proverbs and later combined editions or Ypres."
+      },
+      {
+        "key": "lead:cornelius%20jansenius%20of%20ghent/annotationes%20in%20proverbia%20salomonis%20et%20ecclesiasticum",
+        "author": "Cornelius Jansenius of Ghent",
+        "title": "Annotationes in Proverbia Salomonis et Ecclesiasticum",
+        "work_id": null,
+        "scope": "unreviewed",
+        "source_ids": [
+          "jansen",
+          "fill"
+        ],
+        "historic_evidence": [
+          "book_attributions"
+        ],
+        "disposition": "Dedicated original Leuven 1569. Keep its Sirach constituent apart from Proverbs and later combined editions or Ypres."
+      },
+      {
+        "key": "lead:edwin%20cone%20bissell/the%20apocrypha%20of%20the%20old%20testament%3A%20ecclesiasticus",
+        "author": "Edwin Cone Bissell",
+        "title": "The Apocrypha of the Old Testament: Ecclesiasticus",
+        "work_id": null,
+        "scope": "unreviewed",
+        "source_ids": [
+          "biss"
+        ],
+        "historic_evidence": [
+          "book_attributions"
+        ],
+        "disposition": "1880 original English work in larger collected volume. Existing historical status remains unreviewed."
+      },
+      {
+        "key": "lead:giovanni%20stefano%20menochio/brevis%20explicatio%20sensus%20litteralis%20totius%20sacrae%20scripturae%3A%20in%20ecclesiasticum",
+        "author": "Giovanni Stefano Menochio",
+        "title": "Brevis explicatio sensus litteralis totius Sacrae Scripturae: In Ecclesiasticum",
+        "work_id": null,
+        "scope": "unreviewed",
+        "source_ids": [
+          "hay",
+          "fill"
+        ],
+        "historic_evidence": [
+          "book_attributions"
+        ],
+        "disposition": "Two spelling variants of his collective Brevis explicatio; his own Latin remains to be delimited from later composite Haydock and others. No complete English established."
+      },
+      {
+        "key": "lead:giovanni%20stefano%20menochio/brevis%20expositio%20sensus%20litteralis%20totius%20scripturae%3A%20ecclesiasticus",
+        "author": "Giovanni Stefano Menochio",
+        "title": "Brevis expositio sensus litteralis totius Scripturae: Ecclesiasticus",
+        "work_id": null,
+        "scope": "unreviewed",
+        "source_ids": [
+          "hay",
+          "fill"
+        ],
+        "historic_evidence": [
+          "book_attributions"
+        ],
+        "disposition": "Two spelling variants of his collective Brevis explicatio; his own Latin remains to be delimited from later composite Haydock and others. No complete English established."
+      },
+      {
+        "key": "lead:jacobus%20tirinus/commentarius%20in%20sacram%20scripturam%3A%20ecclesiasticus",
+        "author": "Jacobus Tirinus",
+        "title": "Commentarius in Sacram Scripturam: Ecclesiasticus",
+        "work_id": null,
+        "scope": "unreviewed",
+        "source_ids": [
+          "hay"
+        ],
+        "historic_evidence": [
+          "book_attributions"
+        ],
+        "disposition": "Two old catalogue title forms; distinguish his Latin from attributed excerpts in composite English or combined Latin Bibles."
+      },
+      {
+        "key": "lead:jacobus%20tirinus/commentarius%20in%20sacram%20scripturam%3A%20in%20ecclesiasticum",
+        "author": "Jacobus Tirinus",
+        "title": "Commentarius in Sacram Scripturam: In Ecclesiasticum",
+        "work_id": null,
+        "scope": "unreviewed",
+        "source_ids": [
+          "hay"
+        ],
+        "historic_evidence": [
+          "book_attributions"
+        ],
+        "disposition": "Two old catalogue title forms; distinguish his Latin from attributed excerpts in composite English or combined Latin Bibles."
+      },
+      {
+        "key": "lead:jacques-b%C3%A9nigne%20bossuet/in%20ecclesiasticum%20%28libri%20salomonis%20cum%20notis%29",
+        "author": "Jacques-Bénigne Bossuet",
+        "title": "In Ecclesiasticum (Libri Salomonis cum notis)",
+        "work_id": null,
+        "scope": "unreviewed",
+        "source_ids": [
+          "boss",
+          "fill"
+        ],
+        "historic_evidence": [
+          "book_attributions"
+        ],
+        "disposition": "Three title forms for the Sirach portion of Bossuet’s annotated sapiential books. Separate his treatment from the biblical text."
+      },
+      {
+        "key": "lead:jacques-b%C3%A9nigne%20bossuet/in%20librum%20ecclesiastici%20%28libri%20salomonis%20cum%20notis%29",
+        "author": "Jacques-Bénigne Bossuet",
+        "title": "In Librum Ecclesiastici (Libri Salomonis cum notis)",
+        "work_id": null,
+        "scope": "unreviewed",
+        "source_ids": [
+          "boss",
+          "fill"
+        ],
+        "historic_evidence": [
+          "book_attributions"
+        ],
+        "disposition": "Three title forms for the Sirach portion of Bossuet’s annotated sapiential books. Separate his treatment from the biblical text."
+      },
+      {
+        "key": "lead:jacques-b%C3%A9nigne%20bossuet/libri%20salomonis%3A%20ecclesiasticus%2C%20cum%20notis",
+        "author": "Jacques-Bénigne Bossuet",
+        "title": "Libri Salomonis: Ecclesiasticus, cum notis",
+        "work_id": null,
+        "scope": "unreviewed",
+        "source_ids": [
+          "boss",
+          "fill"
+        ],
+        "historic_evidence": [
+          "book_attributions"
+        ],
+        "disposition": "Three title forms for the Sirach portion of Bossuet’s annotated sapiential books. Separate his treatment from the biblical text."
+      },
+      {
+        "key": "lead:karl%20gottlieb%20bretschneider/liber%20iesu%20siracidae%20graece%2C%20perpetua%20annotatione%20illustratus",
+        "author": "Karl Gottlieb Bretschneider",
+        "title": "Liber Iesu Siracidae Graece, perpetua annotatione illustratus",
+        "work_id": null,
+        "scope": "unreviewed",
+        "source_ids": [
+          "brets"
+        ],
+        "historic_evidence": [
+          "book_attributions"
+        ],
+        "disposition": "Regensburg, 1806; printed Greek and Latin annotations. Historical witness with author standing unreviewed."
+      },
+      {
+        "key": "lead:medieval%20latin%20glossators/glossa%20ordinaria%20cum%20biblia%20latina",
+        "author": "Medieval Latin glossators",
+        "title": "Glossa ordinaria cum Biblia latina",
+        "work_id": null,
+        "scope": "unreviewed",
+        "source_ids": [
+          "glo",
+          "hugh"
+        ],
+        "historic_evidence": [
+          "witnesses"
+        ],
+        "disposition": "Collective source; identify voice, biblical lemma, marginal and interlinear positions per witness."
+      },
+      {
+        "key": "lead:otto%20fridolin%20fritzsche/die%20weisheit%20jesus-sirach%27s%20erkl%C3%A4rt%20und%20%C3%BCbersetzt",
+        "author": "Otto Fridolin Fritzsche",
+        "title": "Die Weisheit Jesus-Sirach's erklärt und übersetzt",
+        "work_id": null,
+        "scope": "unreviewed",
+        "source_ids": [
+          "fritz"
+        ],
+        "historic_evidence": [
+          "book_attributions"
+        ],
+        "disposition": "Leipzig 1859, German translation and commentary: bibliography and textual controls without approving its author."
+      },
+      {
+        "key": "lead:richard%20arnald/a%20critical%20commentary%20upon%20the%20book%20of%20ecclesiasticus",
+        "author": "Richard Arnald",
+        "title": "A Critical Commentary upon the Book of Ecclesiasticus",
+        "work_id": null,
+        "scope": "unreviewed",
+        "source_ids": [
+          "arn"
+        ],
+        "historic_evidence": [
+          "book_attributions"
+        ],
+        "disposition": "Book-specific original English 1748; Wisdom installment 1744 and the collected Apocrypha volume are distinct levels."
+      },
+      {
+        "key": "lead:walafrid%20strabo%20%28attributed%29/glossa%20ordinaria%20in%20ecclesiasticum",
+        "author": "Walafrid Strabo (attributed)",
+        "title": "Glossa ordinaria in Ecclesiasticum",
+        "work_id": null,
+        "scope": "unreviewed",
+        "source_ids": [
+          "glo",
+          "hugh"
+        ],
+        "historic_evidence": [
+          "book_attributions"
+        ],
+        "disposition": "Retain as attributed, independently of the named postils and aggregated ordinary gloss."
+      },
+      {
+        "key": "work.augustine.quaestiones-in-heptateuchum",
+        "author": "Augustine of Hippo",
+        "title": "Quaestiones in Heptateuchum",
+        "work_id": "work.augustine.quaestiones-in-heptateuchum",
+        "scope": "eligible",
+        "source_ids": [
+          "gen",
+          "lat"
+        ],
+        "historic_evidence": [
+          "admitted_passages"
+        ],
+        "disposition": "Retain the separately identified Genesis/Heptateuch work, source IDs and each actual Sirach extent. The twelve-book De Genesi ad litteram is another work."
+      },
+      {
+        "key": "work.ambrose.de-tobia",
+        "author": "Ambrose of Milan",
+        "title": "De Tobia",
+        "work_id": "work.ambrose.de-tobia",
+        "scope": "eligible",
+        "source_ids": [
+          "lat"
+        ],
+        "historic_evidence": [
+          "admitted_passages"
+        ],
+        "disposition": "De Tobia’s eighteen source IDs are nine original/translated pairs. Do not double the number of independent Ambrosian exegetical units."
+      },
+      {
+        "key": "work.augustine.de-genesi-ad-litteram-imperfectus-liber",
+        "author": "Augustine of Hippo",
+        "title": "De Genesi ad litteram imperfectus liber",
+        "work_id": "work.augustine.de-genesi-ad-litteram-imperfectus-liber",
+        "scope": "eligible",
+        "source_ids": [
+          "gen",
+          "lat"
+        ],
+        "historic_evidence": [
+          "admitted_passages"
+        ],
+        "disposition": "Retain the separately identified Genesis/Heptateuch work, source IDs and each actual Sirach extent. The twelve-book De Genesi ad litteram is another work."
+      }
+    ],
+    "registered_passages": [
+      {
+        "passage_id": "passage.alcuin-of-york.interrogationes-et-responsiones-in-genesim.latin-migne-pl-100.19",
+        "work_id": "work.alcuin-of-york.interrogationes-et-responsiones-in-genesim",
+        "canonical_extents": [
+          [
+            18,
+            1,
+            18,
+            1
+          ]
+        ]
+      },
+      {
+        "passage_id": "passage.ambrose.de-tobia.2014-leipzig-schenkl-csel-32-2.40",
+        "work_id": "work.ambrose.de-tobia",
+        "canonical_extents": [
+          [
+            20,
+            16,
+            20,
+            16
+          ]
+        ]
+      },
+      {
+        "passage_id": "passage.ambrose.de-tobia.2014-leipzig-schenkl-csel-32-2.5",
+        "work_id": "work.ambrose.de-tobia",
+        "canonical_extents": [
+          [
+            22,
+            10,
+            22,
+            10
+          ]
+        ]
+      },
+      {
+        "passage_id": "passage.ambrose.de-tobia.2014-leipzig-schenkl-csel-32-2.7",
+        "work_id": "work.ambrose.de-tobia",
+        "canonical_extents": [
+          [
+            29,
+            2,
+            29,
+            2
+          ]
+        ]
+      },
+      {
+        "passage_id": "passage.ambrose.de-tobia.2014-leipzig-schenkl-csel-32-2.78",
+        "work_id": "work.ambrose.de-tobia",
+        "canonical_extents": [
+          [
+            29,
+            2,
+            29,
+            3
+          ]
+        ]
+      },
+      {
+        "passage_id": "passage.ambrose.de-tobia.2014-leipzig-schenkl-csel-32-2.8",
+        "work_id": "work.ambrose.de-tobia",
+        "canonical_extents": [
+          [
+            29,
+            1,
+            29,
+            1
+          ]
+        ]
+      },
+      {
+        "passage_id": "passage.ambrose.de-tobia.2014-leipzig-schenkl-csel-32-2.89",
+        "work_id": "work.ambrose.de-tobia",
+        "canonical_extents": [
+          [
+            29,
+            20,
+            29,
+            20
+          ]
+        ]
+      },
+      {
+        "passage_id": "passage.ambrose.de-tobia.2014-leipzig-schenkl-csel-32-2.9",
+        "work_id": "work.ambrose.de-tobia",
+        "canonical_extents": [
+          [
+            29,
+            10,
+            29,
+            13
+          ]
+        ]
+      },
+      {
+        "passage_id": "passage.ambrose.de-tobia.2014-leipzig-schenkl-csel-32-2.90",
+        "work_id": "work.ambrose.de-tobia",
+        "canonical_extents": [
+          [
+            8,
+            16,
+            8,
+            16
+          ],
+          [
+            29,
+            27,
+            29,
+            27
+          ]
+        ]
+      },
+      {
+        "passage_id": "passage.ambrose.de-tobia.2014-leipzig-schenkl-csel-32-2.92",
+        "work_id": "work.ambrose.de-tobia",
+        "canonical_extents": [
+          [
+            34,
+            26,
+            34,
+            27
+          ],
+          [
+            36,
+            18,
+            36,
+            18
+          ]
+        ]
+      },
+      {
+        "passage_id": "passage.ambrose.de-tobia.2026-sophia-scriptura-claude.40",
+        "work_id": "work.ambrose.de-tobia",
+        "canonical_extents": [
+          [
+            20,
+            16,
+            20,
+            16
+          ]
+        ]
+      },
+      {
+        "passage_id": "passage.ambrose.de-tobia.2026-sophia-scriptura-claude.5",
+        "work_id": "work.ambrose.de-tobia",
+        "canonical_extents": [
+          [
+            22,
+            10,
+            22,
+            10
+          ]
+        ]
+      },
+      {
+        "passage_id": "passage.ambrose.de-tobia.2026-sophia-scriptura-claude.7",
+        "work_id": "work.ambrose.de-tobia",
+        "canonical_extents": [
+          [
+            29,
+            2,
+            29,
+            2
+          ]
+        ]
+      },
+      {
+        "passage_id": "passage.ambrose.de-tobia.2026-sophia-scriptura-claude.78",
+        "work_id": "work.ambrose.de-tobia",
+        "canonical_extents": [
+          [
+            29,
+            2,
+            29,
+            3
+          ]
+        ]
+      },
+      {
+        "passage_id": "passage.ambrose.de-tobia.2026-sophia-scriptura-claude.8",
+        "work_id": "work.ambrose.de-tobia",
+        "canonical_extents": [
+          [
+            29,
+            1,
+            29,
+            1
+          ]
+        ]
+      },
+      {
+        "passage_id": "passage.ambrose.de-tobia.2026-sophia-scriptura-claude.89",
+        "work_id": "work.ambrose.de-tobia",
+        "canonical_extents": [
+          [
+            29,
+            20,
+            29,
+            20
+          ]
+        ]
+      },
+      {
+        "passage_id": "passage.ambrose.de-tobia.2026-sophia-scriptura-claude.9",
+        "work_id": "work.ambrose.de-tobia",
+        "canonical_extents": [
+          [
+            29,
+            10,
+            29,
+            13
+          ]
+        ]
+      },
+      {
+        "passage_id": "passage.ambrose.de-tobia.2026-sophia-scriptura-claude.90",
+        "work_id": "work.ambrose.de-tobia",
+        "canonical_extents": [
+          [
+            8,
+            16,
+            8,
+            16
+          ],
+          [
+            29,
+            27,
+            29,
+            27
+          ]
+        ]
+      },
+      {
+        "passage_id": "passage.ambrose.de-tobia.2026-sophia-scriptura-claude.92",
+        "work_id": "work.ambrose.de-tobia",
+        "canonical_extents": [
+          [
+            34,
+            26,
+            34,
+            27
+          ],
+          [
+            36,
+            18,
+            36,
+            18
+          ]
+        ]
+      },
+      {
+        "passage_id": "passage.augustine.de-genesi-ad-litteram-imperfectus-liber.2020-image-revision-4.sections-7-28",
+        "work_id": "work.augustine.de-genesi-ad-litteram-imperfectus-liber",
+        "canonical_extents": [
+          [
+            18,
+            1,
+            18,
+            1
+          ]
+        ]
+      },
+      {
+        "passage_id": "passage.augustine.de-genesi-ad-litteram-imperfectus-liber.zycha-csel-28-1-leipzig-2014.chapter-03",
+        "work_id": "work.augustine.de-genesi-ad-litteram-imperfectus-liber",
+        "canonical_extents": [
+          [
+            10,
+            9,
+            10,
+            9
+          ]
+        ]
+      },
+      {
+        "passage_id": "passage.augustine.de-genesi-ad-litteram-imperfectus-liber.zycha-csel-28-1-leipzig-2014.chapter-07",
+        "work_id": "work.augustine.de-genesi-ad-litteram-imperfectus-liber",
+        "canonical_extents": [
+          [
+            18,
+            1,
+            18,
+            1
+          ]
+        ]
+      },
+      {
+        "passage_id": "passage.augustine.de-genesi-ad-litteram-imperfectus-liber.zycha-csel-28-1-leipzig-2014.chapter-09",
+        "work_id": "work.augustine.de-genesi-ad-litteram-imperfectus-liber",
+        "canonical_extents": [
+          [
+            18,
+            1,
+            18,
+            1
+          ]
+        ]
+      },
+      {
+        "passage_id": "passage.augustine.quaestiones-in-heptateuchum.zycha-csel-28-2-leipzig-2014.1.172",
+        "work_id": "work.augustine.quaestiones-in-heptateuchum",
+        "canonical_extents": [
+          [
+            22,
+            13,
+            22,
+            13
+          ]
+        ]
+      },
+      {
+        "passage_id": "passage.richard-challoner.old-testament-annotations.gutenberg-1581.1kings-28-14",
+        "work_id": "work.richard-challoner.old-testament-annotations",
+        "canonical_extents": [
+          [
+            46,
+            23,
+            46,
+            23
+          ]
+        ]
+      }
+    ]
+  },
+  "verse_controls": {
+    "canonical": "Clementine Vulgate Ecclus, 51 chapters",
+    "swete_member": "tlg0527.tlg034.1st1K-grc2",
+    "swete_sha256": "53f53aaae567c0f6b66c7e5700500c59d936329614190899b7b7f5ca2871316b",
+    "brenton_member": "31-sirach.tsv",
+    "brenton_sha256": "45a35096563e7598158e1dcf10555c466d883ec95cedbf1dd5b0b3995d10b0f6",
+    "counts": {
+      "swete_rows": 1372,
+      "brenton_rows": 1368
+    },
+    "samples": [
+      {
+        "subject": "Work heading and Greek translation prologue",
+        "canonical": [],
+        "swete": [
+          {
+            "data_row": 1,
+            "chapter": "",
+            "verse": "",
+            "text_sha256": "a3e7ca7e0b93e4a94a94309b31a79cfa44e1759b530a708634ecef7c1c884a53"
+          },
+          {
+            "data_row": 2,
+            "chapter": "",
+            "verse": "",
+            "text_sha256": "e25e213cf0d19aaaa62b9adb385bd89c9d57600a33ca1cd67b95db3d810f0256"
+          },
+          {
+            "data_row": 3,
+            "chapter": "",
+            "verse": "",
+            "text_sha256": "8408e6dea0a7947d0a8e332b01728379da62eaf80c735ac716d7782c05841a6e"
+          }
+        ],
+        "brenton": [
+          {
+            "data_row": 1,
+            "chapter": "1",
+            "verse": "1",
+            "text_sha256": "402abf461e9095ed6cbeafd855fe046bc759e801ff3194b2e9b5bd2b93ea9777"
+          },
+          {
+            "data_row": 2,
+            "chapter": "1",
+            "verse": "1",
+            "text_sha256": "a68e0b0e65c57805d7eca6a0791ad6a9405a170a362e3e7d8df46f4edf945cec"
+          },
+          {
+            "data_row": 3,
+            "chapter": "1",
+            "verse": "1",
+            "text_sha256": "15a5318a480dceca98739cdef79cf1587f1ee9142687c133e8685dff77c923b3"
+          },
+          {
+            "data_row": 4,
+            "chapter": "1",
+            "verse": "1",
+            "text_sha256": "92e28e0002f8e263d5690900d3321e0794fbab9f46e27fcf3c784c0727f2ea10"
+          },
+          {
+            "data_row": 5,
+            "chapter": "1",
+            "verse": "1",
+            "text_sha256": "5a3cebc303208df7c6528130a746748085f595e0ecdad9704e97a0b32ab9df64"
+          },
+          {
+            "data_row": 6,
+            "chapter": "1",
+            "verse": "1",
+            "text_sha256": "8ab1a1aee33bada2d6aff67f387dc0ed7c4c3948a3febef3990ba45b6c2ea86d"
+          },
+          {
+            "data_row": 7,
+            "chapter": "1",
+            "verse": "1",
+            "text_sha256": "a5656c93cb99271e478545da4b20371c7dba06e08206e5549791da0046023257"
+          },
+          {
+            "data_row": 8,
+            "chapter": "1",
+            "verse": "1",
+            "text_sha256": "39278e252d4fb30f55c5a7c03bb842281be554c80f1931561c958ee8060ffd94"
+          }
+        ],
+        "basis": "The grandson mentions his arrival in Egypt in King Euergetes’ 38th year and the difficulty of reproducing Hebrew. Brenton gives eight prologue rows all bearing 1:1; the Latin chapter JSON begins with the biblical text."
+      },
+      {
+        "subject": "First actual scriptural verse",
+        "canonical": [
+          {
+            "chapter": 1,
+            "verse": 1,
+            "text_sha256": "8fbd8cf2f941b208118ade8a6675e55f907cf505d83c71df211946cc9f764b7b"
+          }
+        ],
+        "swete": [
+          {
+            "data_row": 4,
+            "chapter": "1",
+            "verse": "1",
+            "text_sha256": "b48f1debfb2e0499fd5df6bee7f6c3227881d85ba98212c4bcc8292f0c1f7187"
+          }
+        ],
+        "brenton": [
+          {
+            "data_row": 9,
+            "chapter": "1",
+            "verse": "1",
+            "text_sha256": "7d2c4879aadae6bb98382ce40d1acf2bbc0e528f91ec7cac9bbdd82f3d9e68a9"
+          }
+        ],
+        "basis": "The text on the divine source of wisdom is the ninth Brenton row tagged 1:1."
+      },
+      {
+        "subject": "Alms quench sins",
+        "canonical": [
+          {
+            "chapter": 3,
+            "verse": 33,
+            "text_sha256": "546aadd69e9e309fc526c30ea381e116e3e044db25f78da86818c16190d1be00"
+          }
+        ],
+        "swete": [
+          {
+            "data_row": 75,
+            "chapter": "3",
+            "verse": "30",
+            "text_sha256": "6ebd8686509537ce3bc948cddec4b1a1dc696bd362ffb8aaee06c61fbc96e8e9"
+          }
+        ],
+        "brenton": [
+          {
+            "data_row": 81,
+            "chapter": "3",
+            "verse": "30",
+            "text_sha256": "c05201a2ab17e2b5ec2854740ccdc55610076090de6865956bc579d41a62c495"
+          }
+        ],
+        "basis": "Cyprian expounds the common image. The verse is Greek and English 3:30."
+      },
+      {
+        "subject": "Test prospective friends",
+        "canonical": [
+          {
+            "chapter": 6,
+            "verse": 5,
+            "text_sha256": "a2a82b555d69c8da276233eaaed64989f6634808c4b5714f957ddaf9486585cc"
+          },
+          {
+            "chapter": 6,
+            "verse": 6,
+            "text_sha256": "722c4f4fee8d2bd04ad0b9ba02178de115018e57a427f271e6ccb883ea28a64c"
+          },
+          {
+            "chapter": 6,
+            "verse": 7,
+            "text_sha256": "d107d23ccd552d68923bfe431f4f9ddcb99a9ce20921533a550fe565a36c8add"
+          },
+          {
+            "chapter": 6,
+            "verse": 8,
+            "text_sha256": "11e8af1dc98e898be9e71aef5a7e47a0b5dc71b6e91593516ec0bdb0438f33c0"
+          },
+          {
+            "chapter": 6,
+            "verse": 9,
+            "text_sha256": "4afd056cb67f9fbbc2c17d8c12865b72493b7cb25943677a4eab9f5c22540658"
+          },
+          {
+            "chapter": 6,
+            "verse": 10,
+            "text_sha256": "42c9dd32d70dcaef05d88caa6f73d7ea93274334d38ece7ad0f191f1cd605275"
+          }
+        ],
+        "swete": [
+          {
+            "data_row": 127,
+            "chapter": "6",
+            "verse": "5",
+            "text_sha256": "c5a244b53df1e2b0ba04ecdb82ff6cd780cd8bdf023850178c222d80c84ae818"
+          },
+          {
+            "data_row": 128,
+            "chapter": "6",
+            "verse": "6",
+            "text_sha256": "400d40227df9520cd479528820f2798530dd74e0d2dc7a175fdc1d0d2674359d"
+          },
+          {
+            "data_row": 129,
+            "chapter": "6",
+            "verse": "7",
+            "text_sha256": "30ec0d748c3ea57244aa9709d5719a984bfc511620723e94f3ec0ffe8bf9148c"
+          },
+          {
+            "data_row": 130,
+            "chapter": "6",
+            "verse": "8",
+            "text_sha256": "194ac53d921344ae36c1b878659fb31ebcce6fcd0c0e9bf7c89ec562379c30d7"
+          },
+          {
+            "data_row": 131,
+            "chapter": "6",
+            "verse": "9",
+            "text_sha256": "164bbaf8144fa9a67f8f6f79f2c43aee276cf63d8f128397c4846ac6e0d14615"
+          },
+          {
+            "data_row": 132,
+            "chapter": "6",
+            "verse": "10",
+            "text_sha256": "cddcc07ea833912ca43dce09e4f7f6367cbe275ef668d9853b442a431ed635c3"
+          }
+        ],
+        "brenton": [
+          {
+            "data_row": 133,
+            "chapter": "6",
+            "verse": "5",
+            "text_sha256": "a82bc512f7fb4b465b4c504c973d2d6813a5ddd1d63cfe750eb6ae9b2338557f"
+          },
+          {
+            "data_row": 134,
+            "chapter": "6",
+            "verse": "6",
+            "text_sha256": "0d1236a5bb8a7db3114171bcc580fbd436b50abbdc599d87a36394504dc533ee"
+          },
+          {
+            "data_row": 135,
+            "chapter": "6",
+            "verse": "7",
+            "text_sha256": "2d099ce756229f71fc5ca362b04ed8541053d76bc1b0c847632c69b7936eb97f"
+          },
+          {
+            "data_row": 136,
+            "chapter": "6",
+            "verse": "8",
+            "text_sha256": "755d893d569d28083434ada8554702b882f6fe8e922cb7e404feaf958d8bc77c"
+          },
+          {
+            "data_row": 137,
+            "chapter": "6",
+            "verse": "9",
+            "text_sha256": "b171988a927f4ddd60700ed7171a9c9be94f70ca056837cb7cec06911c687798"
+          },
+          {
+            "data_row": 138,
+            "chapter": "6",
+            "verse": "10",
+            "text_sha256": "e444fd7bc32f9f6f10f629861eb3473648b32df48a83d0dc31f19e9593b41765"
+          }
+        ],
+        "basis": "Already certified exact range on the opening queue snapshot, local 6:5–10."
+      },
+      {
+        "subject": "Faithful friend, shelter/medicine of life",
+        "canonical": [
+          {
+            "chapter": 6,
+            "verse": 14,
+            "text_sha256": "c134ae04b9d21577efc2765f50c9a4fcc787d2c89b0c3ca21912a11b60d14e07"
+          },
+          {
+            "chapter": 6,
+            "verse": 15,
+            "text_sha256": "981e002054498560db7bb3b8c9724c54cf34811ab2ee451705f6315036d4ec5a"
+          },
+          {
+            "chapter": 6,
+            "verse": 16,
+            "text_sha256": "63f0c0d1a5cfef26f06b006eac65d74e10205d0350ebbdec63b453070ffc1f9a"
+          }
+        ],
+        "swete": [
+          {
+            "data_row": 136,
+            "chapter": "6",
+            "verse": "14",
+            "text_sha256": "dcb846ae2aedee3f423842754d0414eb0814789d585768c17697719fb7cfc0f2"
+          },
+          {
+            "data_row": 137,
+            "chapter": "6",
+            "verse": "15",
+            "text_sha256": "e2ab749fa9678f84818b110edae4b81f38de0ef5d41e73143674c0ac259a049e"
+          },
+          {
+            "data_row": 138,
+            "chapter": "6",
+            "verse": "16",
+            "text_sha256": "876586c85be483fdb99aa6c7d21e33eb330f68aa6d9952ffe586e9464ead2964"
+          }
+        ],
+        "brenton": [
+          {
+            "data_row": 142,
+            "chapter": "6",
+            "verse": "14",
+            "text_sha256": "fdd083a200e52aa9228ce443aad174dbf14f2295c957648e4ffcc667ba54123d"
+          },
+          {
+            "data_row": 143,
+            "chapter": "6",
+            "verse": "15",
+            "text_sha256": "7eda5b708ad63955eb38f30f0617b813afd83838a63ab5c0c585860911b3400d"
+          },
+          {
+            "data_row": 144,
+            "chapter": "6",
+            "verse": "16",
+            "text_sha256": "aa64831b784481cb8148cc042f94a802496b655ae31c051f851c83c4759d7451"
+          }
+        ],
+        "basis": "Latin 6:16 explicitly adds immortality to the friend as medicine of life. A quote that uses the additional term needs a Latin textual anchor."
+      },
+      {
+        "subject": "Outstretched hand for the poor",
+        "canonical": [
+          {
+            "chapter": 7,
+            "verse": 36,
+            "text_sha256": "db5add5b2e4ab9816a4b9ea7a6f8e346def6318676c801f652b0e11a3d450152"
+          }
+        ],
+        "swete": [
+          {
+            "data_row": 193,
+            "chapter": "7",
+            "verse": "32",
+            "text_sha256": "ae64ee6b470163642ae4b1be763a80ccbe2fc87cd158d7fd8381ac4291ac9f0c"
+          }
+        ],
+        "brenton": [
+          {
+            "data_row": 197,
+            "chapter": "7",
+            "verse": "32",
+            "text_sha256": "03e649c093bb4e95b1f71af6abe4ba4b16ea115866f11bc0bdd031db3d770677"
+          }
+        ],
+        "basis": "Francis 2020 uses the modern 7:32 number, matching Greek and Brenton, local Latin 7:36."
+      },
+      {
+        "subject": "Hand of one’s own counsel",
+        "canonical": [
+          {
+            "chapter": 15,
+            "verse": 14,
+            "text_sha256": "1ec33eff7911791724983359427345dcf10f1b5f4403090e3255be3ced2ed3f6"
+          }
+        ],
+        "swete": [
+          {
+            "data_row": 380,
+            "chapter": "15",
+            "verse": "14",
+            "text_sha256": "efdd06c748fba64e13be8a9ae5cdb1e40c1b88073d7e43399c5968d8b9cdcd4a"
+          }
+        ],
+        "brenton": [
+          {
+            "data_row": 384,
+            "chapter": "15",
+            "verse": "14",
+            "text_sha256": "e9875f8f9b42b68cc45a2d311b398579a54ca8f8fc35fa344ea2ac197ba6c047"
+          }
+        ],
+        "basis": "Augustine and John Paul II expound this clause. A longer surrounding passage has different subdivisions after it."
+      },
+      {
+        "subject": "Creation together",
+        "canonical": [
+          {
+            "chapter": 18,
+            "verse": 1,
+            "text_sha256": "3e0b07a06cb45bcbb5ee8e9ef13f5ec68de4f817e7894de05860d8f68e75491e"
+          }
+        ],
+        "swete": [
+          {
+            "data_row": 443,
+            "chapter": "18",
+            "verse": "1",
+            "text_sha256": "9d34cb756ca81373ee60b13fe6e98c786e4ea122cbb86823b154e547fd063d65"
+          }
+        ],
+        "brenton": [
+          {
+            "data_row": 446,
+            "chapter": "18",
+            "verse": "1",
+            "text_sha256": "78e373523e8ffb2e76a42421455d99eb6d3bfad03a3e817333ba1ccfc75455ac"
+          }
+        ],
+        "basis": "Greek uses κοινῇ, Latin simul. Augustine’s reading is an identifiable reception of this wording; do not reduce one language’s full sense to the other."
+      },
+      {
+        "subject": "Friendship and vices",
+        "canonical": [
+          {
+            "chapter": 22,
+            "verse": 27,
+            "text_sha256": "e5c580efc556127f861277e31f5c4a889ee01b975ede9b39ad0093a0a833bb87"
+          }
+        ],
+        "swete": [
+          {
+            "data_row": 579,
+            "chapter": "22",
+            "verse": "22",
+            "text_sha256": "6cd28549c9b26979e6449924480a3b9730e62931dd1373abb7e50bfef2a4b266"
+          }
+        ],
+        "brenton": [
+          {
+            "data_row": 583,
+            "chapter": "22",
+            "verse": "22",
+            "text_sha256": "7efb217d9b63216386912db833cc037bca441f3e0fb55be327bf222dc9c8b79f"
+          }
+        ],
+        "basis": "Aelred’s Latin and the Clementine enumerate five offences including distinct superbia; short Greek and Brenton have four."
+      },
+      {
+        "subject": "Mother of fair love",
+        "canonical": [
+          {
+            "chapter": 24,
+            "verse": 24,
+            "text_sha256": "0f6843bbfdb6ea1ad17267ebe6bef13e21eb0f34617aab2c74920f2305322ede"
+          },
+          {
+            "chapter": 24,
+            "verse": 25,
+            "text_sha256": "00033254faee25cda06e5acb5c34ff4dabd0fd1119c3e4997fdc2450dae7cc10"
+          }
+        ],
+        "swete": [
+          {
+            "data_row": 628,
+            "chapter": "24",
+            "verse": "17",
+            "text_sha256": "74e9c4ba850389bf6463c5822354d61962022eeb6a5c96634becfd3bdaa6bb17"
+          },
+          {
+            "data_row": 629,
+            "chapter": "24",
+            "verse": "19",
+            "text_sha256": "3621ad26e64a3c2695bd5924e8b25265405c84ed7d27bf343cf18346dd30cc44"
+          }
+        ],
+        "brenton": [
+          {
+            "data_row": 632,
+            "chapter": "24",
+            "verse": "17",
+            "text_sha256": "e31a6778e7906597a938e28198711ce7f960f039f4459a4f9823f11359a52f71"
+          },
+          {
+            "data_row": 633,
+            "chapter": "24",
+            "verse": "19",
+            "text_sha256": "c05778438864c75e40d90b37e67b892cb1a673212f89100160af3f8cc7aa43c2"
+          }
+        ],
+        "basis": "The adjacent Greek and English records carry labels 17 then 19; their content is vine then invitation. They bracket where modern expanded 24:18 is placed and are not positive counterparts to Latin 24:24–25."
+      },
+      {
+        "subject": "Light heart seeks good food",
+        "canonical": [
+          {
+            "chapter": 30,
+            "verse": 27,
+            "text_sha256": "792949c45fac90c8884fbba259cca4d524eb4d645816ae9a37b83217ed9db097"
+          }
+        ],
+        "swete": [
+          {
+            "data_row": 795,
+            "chapter": "30",
+            "verse": "13b",
+            "text_sha256": "51caead3355d65bfb0f95772d89ced50c89cc9278957037ee42948019cd94998"
+          }
+        ],
+        "brenton": [
+          {
+            "data_row": 876,
+            "chapter": "33",
+            "verse": "12",
+            "text_sha256": "16ac7773f1ff611bbe051ca73f4227642dbdf9fc5f48dae58be6cc2e57d1270b"
+          }
+        ],
+        "basis": "Swete 30:13b is a displaced half label, Brenton 33:12. Local 30:27 names a cheerful heart and its food."
+      },
+      {
+        "subject": "Riches and sleepless care",
+        "canonical": [
+          {
+            "chapter": 31,
+            "verse": 1,
+            "text_sha256": "db61a63964c682f546dc50c3a225ff1cbfa4cb3acebbb54ae129c833af87d5fd"
+          }
+        ],
+        "swete": [
+          {
+            "data_row": 796,
+            "chapter": "31",
+            "verse": "1",
+            "text_sha256": "cb571a864690153c9a656988b6132740b735c5462d2096ca7df4db3f2e0eee2e"
+          }
+        ],
+        "brenton": [
+          {
+            "data_row": 877,
+            "chapter": "34",
+            "verse": "1",
+            "text_sha256": "7e8c5a49514e1d6b97d8b0ae0a78fa895b4cb63a7a6daa54ffa0ce2afc465c30"
+          }
+        ],
+        "basis": "Greek 31:1, Brenton 34:1, Latin 31:1."
+      },
+      {
+        "subject": "Unblemished rich man",
+        "canonical": [
+          {
+            "chapter": 31,
+            "verse": 8,
+            "text_sha256": "7c41f0bdd27811b20fc4625ad3adbf1e3f38e50ab5e4322c8d5a4111528efd34"
+          },
+          {
+            "chapter": 31,
+            "verse": 9,
+            "text_sha256": "f91cb1f5d647c47b2cc430c8e501e4c9f6606993f4eab1537d446ee57c548183"
+          },
+          {
+            "chapter": 31,
+            "verse": 10,
+            "text_sha256": "bc3b653f2caebba06a7f615ec751416b923b35c371680a28aa0aa659736eaa92"
+          },
+          {
+            "chapter": 31,
+            "verse": 11,
+            "text_sha256": "c81c6fc9faa6b8e9f1aabfaa9ce62e8fc0a89f948d33f872c2f9992539031a6d"
+          }
+        ],
+        "swete": [
+          {
+            "data_row": 803,
+            "chapter": "31",
+            "verse": "8",
+            "text_sha256": "e04b0cbcc177f75eb15a16adebd97157b4b11f7826fe51d9cb2f8e34f8358b66"
+          },
+          {
+            "data_row": 804,
+            "chapter": "31",
+            "verse": "9",
+            "text_sha256": "2debe6eb8f5e3e9feb717b61bf5caad61a1df7196db018c2b1d509c5ea7200d6"
+          },
+          {
+            "data_row": 805,
+            "chapter": "31",
+            "verse": "10",
+            "text_sha256": "9fca6dc517ac1c041e491d0ec2bdd0203d009b9e9a108fd795e7b246a00e5782"
+          },
+          {
+            "data_row": 806,
+            "chapter": "31",
+            "verse": "11",
+            "text_sha256": "1c67812124b141f4cf5978182ce1cb9a9ed2420a24d3e8c7faf94b7c85cab696"
+          }
+        ],
+        "brenton": [
+          {
+            "data_row": 884,
+            "chapter": "34",
+            "verse": "8",
+            "text_sha256": "5af818cf4ac51645c44b21e9f931f2b552552ae329dedc524ad8f8e7e53baf08"
+          },
+          {
+            "data_row": 885,
+            "chapter": "34",
+            "verse": "9",
+            "text_sha256": "fa399cda234c437a3d2f6a4b3e082433a339491fdf8bad2c0a182833dc062310"
+          },
+          {
+            "data_row": 886,
+            "chapter": "34",
+            "verse": "10",
+            "text_sha256": "65499ac53e0b317bb2ef665a6cbad80f5a50cae09bd60a41b67c3b571cda293a"
+          },
+          {
+            "data_row": 887,
+            "chapter": "34",
+            "verse": "11",
+            "text_sha256": "99309c1bb981b002e33b665b1f6a0dc341eb103db0a0f2e843f358a22a5b6b1c"
+          }
+        ],
+        "basis": "Rabanus PL 109, 988C–989A. Eterniseed falsely labels this same content 6:13–16. Brenton’s aligned verses are 34:8–11."
+      },
+      {
+        "subject": "Bread-giver blessed on many lips",
+        "canonical": [
+          {
+            "chapter": 31,
+            "verse": 28,
+            "text_sha256": "d1aa205602f59efe54101f7cc93656aab7c8c9c65ecbfec0841da75c000dea00"
+          }
+        ],
+        "swete": [
+          {
+            "data_row": 818,
+            "chapter": "31",
+            "verse": "23",
+            "text_sha256": "83f230b96024e7e3fa64b85bc8d31bd74e3f6ca2fad2b07b9323e10de57cf816"
+          }
+        ],
+        "brenton": [
+          {
+            "data_row": 899,
+            "chapter": "34",
+            "verse": "23",
+            "text_sha256": "01f726212b58cd81df6cb1f2cf18926600d009d318142a29e9ed29decc64b460"
+          }
+        ],
+        "basis": "Parent’s independent Ambrose De Nabuthae §59 control: Swete II p.708 in the facsimile reads XXXIV.23 (XXXI.28); internal digital reference 31:23, ordinal 818; Brenton 34:23. No prospective edge is emitted by this audit."
+      },
+      {
+        "subject": "Wine gladdens when taken moderately",
+        "canonical": [
+          {
+            "chapter": 31,
+            "verse": 36,
+            "text_sha256": "12df4a7fafdf742240f108f9bba647d51cc9011c6f341756d235e39b7693dfdd"
+          }
+        ],
+        "swete": [
+          {
+            "data_row": 823,
+            "chapter": "31",
+            "verse": "28",
+            "text_sha256": "95f9214aaf770ac7a61f8e960e31aebb9f2c302ad06ebb4dd5b8eb855d5aff01"
+          }
+        ],
+        "brenton": [
+          {
+            "data_row": 904,
+            "chapter": "34",
+            "verse": "28",
+            "text_sha256": "4a40c2b4dfb9d4a0576a3ccd230f2982ebdc7dec5f61388dc26409f453edd189"
+          }
+        ],
+        "basis": "Compare Clement Paedagogus II.2, including the adjacent sentence. Latin, native Swete and adjacent app numbering have different splits."
+      },
+      {
+        "subject": "Head of the feast",
+        "canonical": [
+          {
+            "chapter": 32,
+            "verse": 1,
+            "text_sha256": "cb107f20d58f674fb81f22317950ac22d45a7622a920a16a3ab3abe0e0ac435c"
+          }
+        ],
+        "swete": [
+          {
+            "data_row": 827,
+            "chapter": "32",
+            "verse": "1",
+            "text_sha256": "6920d0ef73e2ba31f5f5dd2026ab4f938285590d27cfa3b4f8eb960f26bcda09"
+          }
+        ],
+        "brenton": [
+          {
+            "data_row": 908,
+            "chapter": "35",
+            "verse": "1",
+            "text_sha256": "d41d7db0c220fdffaa0db2492cafef2337439c87f76bff0e357b416f3e69d70b"
+          }
+        ],
+        "basis": "Greek 32:1, Brenton 35:1."
+      },
+      {
+        "subject": "Fear of the Lord",
+        "canonical": [
+          {
+            "chapter": 33,
+            "verse": 1,
+            "text_sha256": "cbe92a742ab978c2d0da75512a173dd48ac0d5f65a05ed9a9429428b96fe8c87"
+          }
+        ],
+        "swete": [
+          {
+            "data_row": 851,
+            "chapter": "33",
+            "verse": "1",
+            "text_sha256": "7147db92b0a79b91015a2dca967a4bb927d10537d88b5d18e973c1e83be6fb12"
+          }
+        ],
+        "brenton": [
+          {
+            "data_row": 932,
+            "chapter": "36",
+            "verse": "1",
+            "text_sha256": "4057a7fa74dbb2aa3fed630129f67ebabe3562dc1f00cee8c4bdf0b222c054ed"
+          }
+        ],
+        "basis": "Greek 33:1, Brenton 36:1; last chapter labels cannot be transferred wholesale."
+      },
+      {
+        "subject": "Vanity of dreams",
+        "canonical": [
+          {
+            "chapter": 34,
+            "verse": 1,
+            "text_sha256": "bc85b5cfc1cc877b7ea3429f352aa52148fa9c4a7a4466da57f9e256e7a8912b"
+          }
+        ],
+        "swete": [
+          {
+            "data_row": 883,
+            "chapter": "34",
+            "verse": "1",
+            "text_sha256": "8dd72fb8b6abb47a4456d3eed4659696af91c83c2c6adb71a750efcf154db9cd"
+          }
+        ],
+        "brenton": [
+          {
+            "data_row": 819,
+            "chapter": "31",
+            "verse": "1",
+            "text_sha256": "fca207b8734d71589bdd9970249708cea218abac1d044b9e62d82b852e6981dd"
+          }
+        ],
+        "basis": "Greek 34:1, Brenton 31:1; not the biblical opening on anxieties over riches."
+      },
+      {
+        "subject": "Keeping the law and offering sacrifices",
+        "canonical": [
+          {
+            "chapter": 35,
+            "verse": 1,
+            "text_sha256": "ce33e41942504ecf367b0686ecb765a9927d55cce3a609aefac8b52ec5acfbe6"
+          }
+        ],
+        "swete": [
+          {
+            "data_row": 914,
+            "chapter": "35",
+            "verse": "1",
+            "text_sha256": "06162e18fc2f0882bac000e65ad88bdfea348e544e5d8c6080e4fcc2f332c72d"
+          }
+        ],
+        "brenton": [
+          {
+            "data_row": 845,
+            "chapter": "32",
+            "verse": "1",
+            "text_sha256": "7683387ed8b2ccd9f10181b1206dd0f22d66a095733aa01f1a72be2c7ad30000"
+          }
+        ],
+        "basis": "Greek 35:1, Brenton 32:1."
+      },
+      {
+        "subject": "Opening mercy of the liturgical canticle",
+        "canonical": [
+          {
+            "chapter": 36,
+            "verse": 1,
+            "text_sha256": "e38cded839d7e162c4e47f1fd9c4518dba6221051cf48f52e7ee5960aa9aab35"
+          },
+          {
+            "chapter": 36,
+            "verse": 2,
+            "text_sha256": "0ddc5e83f5b20a23cd728092a393ea03db961c192abea4965a01da725684ab6c"
+          },
+          {
+            "chapter": 36,
+            "verse": 3,
+            "text_sha256": "7d06bb934542c17b89c7b6c45fb26fa8e29b79f822eaba2dc508e29911555083"
+          },
+          {
+            "chapter": 36,
+            "verse": 4,
+            "text_sha256": "72af695795f1cf1d6b288059fe31243055bed8c030b324a683541f772ce8154c"
+          },
+          {
+            "chapter": 36,
+            "verse": 5,
+            "text_sha256": "3b64de8b1222730eeeacad76ac73496623f33fc22f1f9f5ec818cba89e28afae"
+          }
+        ],
+        "swete": [
+          {
+            "data_row": 940,
+            "chapter": "36",
+            "verse": "1",
+            "text_sha256": "505b2e8b9a6214495d9919f212ae210de09d4b0e91cf284fde48879c52fb628d"
+          },
+          {
+            "data_row": 941,
+            "chapter": "36",
+            "verse": "2",
+            "text_sha256": "203a48bbec85973b34ece9a59623e8d253e1b7762fe8f9f20c04b72a199b6f98"
+          },
+          {
+            "data_row": 942,
+            "chapter": "36",
+            "verse": "3",
+            "text_sha256": "ea122bbf4b22dcc0eed47ce005a1049fba32255277039ced44aae48a9d4d73ed"
+          },
+          {
+            "data_row": 943,
+            "chapter": "36",
+            "verse": "4",
+            "text_sha256": "e147c85a0296db22a006777f5ef49394434d0ea9a9b7d5b2b36ca204b250e9bd"
+          },
+          {
+            "data_row": 944,
+            "chapter": "36",
+            "verse": "5",
+            "text_sha256": "2c1c79671e78a5253c6f64953fad6488bf5096cf63549dc47997966ab38b2262"
+          }
+        ],
+        "brenton": [
+          {
+            "data_row": 865,
+            "chapter": "33",
+            "verse": "1",
+            "text_sha256": "484fde2c455e1b15fa816ad69e3054c83e81c8ea3da16d66ab0e96070982290a"
+          },
+          {
+            "data_row": 866,
+            "chapter": "33",
+            "verse": "2",
+            "text_sha256": "ced97bd7448a9ace745321f1ef1ee21482b3021a5e2f2f2ccadafe8851768fde"
+          },
+          {
+            "data_row": 867,
+            "chapter": "33",
+            "verse": "3",
+            "text_sha256": "9b111d9fca8546737ae5b0432095fb8bfcbb85905483d18ba147b440b8412401"
+          },
+          {
+            "data_row": 868,
+            "chapter": "33",
+            "verse": "4",
+            "text_sha256": "8629315091fb0a4e2ae65212f69828004146f943b894469dfeaf85181f59d1fa"
+          },
+          {
+            "data_row": 869,
+            "chapter": "33",
+            "verse": "5",
+            "text_sha256": "d7e59118a9513612920271482eeee4709a66be9ba84921e8bcf3e9be54e25c10"
+          }
+        ],
+        "basis": "Five actual initial clauses on divine mercy; Brenton 33:1–5. The rest of the papal canticle needs verse-specific checks."
+      },
+      {
+        "subject": "Time and the gathering of Jacob",
+        "canonical": [
+          {
+            "chapter": 36,
+            "verse": 10,
+            "text_sha256": "545e549469d0b6549f64413c7231d0449c298f46e77526e4dc86bdf581720527"
+          },
+          {
+            "chapter": 36,
+            "verse": 11,
+            "text_sha256": "84a20d7f65d7539dcb1832457e51b6f406268ca98b8675b39247b002e3ce554f"
+          },
+          {
+            "chapter": 36,
+            "verse": 12,
+            "text_sha256": "09465e31997bdce39c30cdb2b3a2f4ceb142a3b0727d3b80b48f7d07942ce984"
+          },
+          {
+            "chapter": 36,
+            "verse": 13,
+            "text_sha256": "c23f1fb56c275ada8bcc40bedce5007d9d6179d543f0626d525edd21cfcb1714"
+          }
+        ],
+        "swete": [
+          {
+            "data_row": 949,
+            "chapter": "36",
+            "verse": "10",
+            "text_sha256": "f9d11af33dc6bc72b718d9697d2282651b9f52809d251fee9f2ad1e67110d228"
+          },
+          {
+            "data_row": 950,
+            "chapter": "36",
+            "verse": "11",
+            "text_sha256": "d5396799fde7354b0a21150eb59b4bd3fe4979f18b816c92837252891d0482b0"
+          },
+          {
+            "data_row": 951,
+            "chapter": "36",
+            "verse": "12",
+            "text_sha256": "6886adef76e290f181f4a0a93ddb5eabd83161a38defaa10734e0ab6f9897aef"
+          },
+          {
+            "data_row": 952,
+            "chapter": "36",
+            "verse": "13a",
+            "text_sha256": "35c2a710a78f84a17a51a919df8bc39039ecdee077d1ef6ec95a0d399c7ccaa6"
+          },
+          {
+            "data_row": 953,
+            "chapter": "36",
+            "verse": "16b",
+            "text_sha256": "6811c8726aede6ea02dbdfccc2e59170a1544b40ad7b19f006836ff50624278a"
+          }
+        ],
+        "brenton": [
+          {
+            "data_row": 872,
+            "chapter": "33",
+            "verse": "8",
+            "text_sha256": "e7beec5bbaf3f0686705250ca3c04be1489f8282c40d0559f456eb18be503d95"
+          },
+          {
+            "data_row": 873,
+            "chapter": "33",
+            "verse": "9",
+            "text_sha256": "b30e962640696e19dfc26a2355cea79725be1cf9dcd48f47f81cc3984ae2ddfc"
+          },
+          {
+            "data_row": 874,
+            "chapter": "33",
+            "verse": "10",
+            "text_sha256": "937c51d313348b83c3f4ad9f03527540312ef4579f63f2621b099a79e7bff655"
+          },
+          {
+            "data_row": 875,
+            "chapter": "33",
+            "verse": "11",
+            "text_sha256": "02d0472111431fa71c857176fbfa4bf05ba344b2629f4c6e4862dd039b65e8fd"
+          }
+        ],
+        "basis": "Brenton 33:8–11. Greek 36:10–12 and 13a/16b; the latter straddle the two halves of gathering/restoring the tribes. The subsequent Brenton 33:12 returns to the cheerful heart and is not a further prayer clause."
+      },
+      {
+        "subject": "Wisdom sought in youth",
+        "canonical": [
+          {
+            "chapter": 51,
+            "verse": 18,
+            "text_sha256": "7439c29a19570cca03b9a4a6b773718cdcc304af8b11ba6aefc7330515833944"
+          }
+        ],
+        "swete": [
+          {
+            "data_row": 1355,
+            "chapter": "51",
+            "verse": "13",
+            "text_sha256": "e7bc3bd68da18d931cdd1b394b71588e61b526e683a693ff49d8c803d8cd8e52"
+          }
+        ],
+        "brenton": [
+          {
+            "data_row": 1351,
+            "chapter": "51",
+            "verse": "13",
+            "text_sha256": "112c56ad6b60973b6b281784183cf5af3737e483d311b7fbf6c0e85d86616c26"
+          }
+        ],
+        "basis": "Opening of the wisdom poem at Greek and Brenton 51:13. Compare distinct early Hebrew poem in the 11Q5 Psalms scroll."
+      },
+      {
+        "subject": "Final admonition before the time",
+        "canonical": [
+          {
+            "chapter": 51,
+            "verse": 38,
+            "text_sha256": "79574ecf4f6ebf433ee65f70a7549aa4fd124ac35f93c716eef751c19722d95a"
+          }
+        ],
+        "swete": [
+          {
+            "data_row": 1372,
+            "chapter": "51",
+            "verse": "30",
+            "text_sha256": "7ab768cf564ee54ce85a676eed0ece670c7703de8609388be784c0b422ef1ae1"
+          }
+        ],
+        "brenton": [
+          {
+            "data_row": 1368,
+            "chapter": "51",
+            "verse": "30",
+            "text_sha256": "69485dbb9477b0389da1c3fd87a46b4f05f595a9de747e4cf836f48875f9f23c"
+          }
+        ],
+        "basis": "Distinct endpoints 51:38 Latin and 51:30 Greek/Brenton. This identifies the closing ethical maxim; manuscript subscriptions remain separately bounded."
+      },
+      {
+        "subject": "Pride of earth and ashes",
+        "canonical": [
+          {
+            "chapter": 10,
+            "verse": 9,
+            "text_sha256": "43761046134c24f9174e93b924fae5727a6a02f7837f344aee4a50a83372913f"
+          }
+        ],
+        "swete": [
+          {
+            "data_row": 243,
+            "chapter": "10",
+            "verse": "9",
+            "text_sha256": "366130778eabed1bb60d1836cf3523ff5af30924513437b50ead4e71b5f7b803"
+          }
+        ],
+        "brenton": [
+          {
+            "data_row": 247,
+            "chapter": "10",
+            "verse": "9",
+            "text_sha256": "e07c0ebfd528c70c44bd6dd44ce6e8e0c43b2e3e6f4e86a59a438248124d8c5e"
+          }
+        ],
+        "basis": "I.493 to Cyrenius. Compare the actual relevant clause: Greek 10:9 opens on earth and ashes; the Vulgate’s has the question after its separate maxim against avarice."
+      },
+      {
+        "subject": "A word better than a gift",
+        "canonical": [
+          {
+            "chapter": 18,
+            "verse": 17,
+            "text_sha256": "c49b66eec2d2be8fafbbb9e0e6f51fae926d8b0ff69c15e78b29e812b665c204"
+          }
+        ],
+        "swete": [
+          {
+            "data_row": 458,
+            "chapter": "18",
+            "verse": "17",
+            "text_sha256": "2b7b87391222770a245b47226ca8b58a36623ce6eac2e484dac56360ee40a2e5"
+          }
+        ],
+        "brenton": [
+          {
+            "data_row": 461,
+            "chapter": "18",
+            "verse": "17",
+            "text_sha256": "e109ccb6408c99bdeb0189f28e59a860f0e14418962fb8eb07072a6e23d53d01"
+          }
+        ],
+        "basis": "II.214 to Apollonius individually applies the better word and the good giver to recipients of charity."
+      },
+      {
+        "subject": "Heavy yoke on Adam’s children",
+        "canonical": [
+          {
+            "chapter": 40,
+            "verse": 1,
+            "text_sha256": "3aa68a3b824a098e7f83c3b3aa9fa248a657d30bac22f7a71f64acf65b8a1d07"
+          }
+        ],
+        "swete": [
+          {
+            "data_row": 1069,
+            "chapter": "40",
+            "verse": "1",
+            "text_sha256": "df4ca0c61ea323ee27dce66e555385828fb1e756d1ec546789feba153a036239"
+          }
+        ],
+        "brenton": [
+          {
+            "data_row": 1063,
+            "chapter": "40",
+            "verse": "1",
+            "text_sha256": "e59793b7f53e115006ccf4827b08fcdade19eaae49e83a2e671d5c8226e7293c"
+          }
+        ],
+        "basis": "Augustine City of God XXI.14–15 explains this specific clause, matched in all three held witnesses."
+      }
+    ],
+    "order": "All surviving Greek MSS transpose 30:25–33:13a and 33:13b–36:16a; the NETS edition follows Ziegler in restoring the order. The local Swete TSV is organized by restored chapter context but retains displaced verse labels including 30:13b, 33:16a, and 36:13a/16b; the English Brenton table follows the dislocated chapter order. The TSV file designation grc2 is the Swete edition, independent of the designation Greek II for the long recension. The Clementine reflects an Old Latin tradition. Prologue is an ancient independent paratext, prefaces and manuscript supplements vary.",
+    "boundary": "Documentary comparisons of particular clauses. A short/long gap or a Brenton/Swete bracket is not a corresponding running verse; do not extrapolate numeric offsets."
+  },
+  "challoner_control": {
+    "source_sha256": "7d10da78d8ec97db53b4e2bd8719cc01e16106b44937a673ba34aa534a04c007",
+    "physical_span": [
+      73225,
+      78529
+    ],
+    "numbered_chapters_checked": 51,
+    "physical_note_paragraphs": 36,
+    "numbered_lemmata": 37,
+    "chapters_with_notes": [
+      4,
+      7,
+      10,
+      14,
+      16,
+      17,
+      18,
+      21,
+      22,
+      23,
+      24,
+      26,
+      27,
+      28,
+      29,
+      32,
+      33,
+      36,
+      38,
+      39,
+      41,
+      42,
+      46,
+      49,
+      50
+    ],
+    "rows": [
+      {
+        "chapter": 4,
+        "verse": 18,
+        "first_line": 73633,
+        "last_line": 73636,
+        "sha256": "3cbbe6ca75a037e82331045c9d96538df9c2d81c2c83a1f80f1fcdf162de84ad",
+        "lemmas": [
+          "In temptation"
+        ],
+        "source_id": "dr4"
+      },
+      {
+        "chapter": 7,
+        "verse": 15,
+        "first_line": 73916,
+        "last_line": 73917,
+        "sha256": "6e52e314d4b42350f991ccaf01dd30ddfa2a0e7126a49ff013dfec9aa827e8d8",
+        "lemmas": [
+          "Repeat not"
+        ],
+        "source_id": "dr7"
+      },
+      {
+        "chapter": 7,
+        "verse": 33,
+        "first_line": 73969,
+        "last_line": 73971,
+        "sha256": "0f3ef66ad1fef92eb8eb13ae9c03d4960348106823d17c853d746eef1d914979",
+        "lemmas": [
+          "Thy arms"
+        ],
+        "source_id": "dr7"
+      },
+      {
+        "chapter": 7,
+        "verse": 37,
+        "first_line": 73986,
+        "last_line": 73990,
+        "sha256": "b3fe6605fcdb5de66b2d4427efe595002865e51ccdf841ed89ece36aff81d299",
+        "lemmas": [
+          "And restrain not grace from the dead"
+        ],
+        "source_id": "dr7"
+      },
+      {
+        "chapter": 10,
+        "verse": 1,
+        "first_line": 74159,
+        "last_line": 74159,
+        "sha256": "ac443d78aa26f45537b603789c94feb6c927642be5a508e9dc75601a98590744",
+        "lemmas": [
+          "Judge his people"
+        ],
+        "source_id": "dr10"
+      },
+      {
+        "chapter": 10,
+        "verse": 5,
+        "first_line": 74174,
+        "last_line": 74174,
+        "sha256": "dddc74deee2f15efc044358693a597f977559b2d4c27c8734598efe6ca22f2f9",
+        "lemmas": [
+          "The scribe"
+        ],
+        "source_id": "dr10"
+      },
+      {
+        "chapter": 14,
+        "verse": 12,
+        "first_line": 74593,
+        "last_line": 74594,
+        "sha256": "b0b43124fb45ebe1b580fb308ece1621b5dac8f376a934c8af1f32f85e42d6e0",
+        "lemmas": [
+          "Covenant of hell"
+        ],
+        "source_id": "dr14"
+      },
+      {
+        "chapter": 16,
+        "verse": 11,
+        "first_line": 74755,
+        "last_line": 74756,
+        "sha256": "07568fbe99d641b85e180b6258265ab6c488836d46a7a662f8d2da68dbcfa8ab",
+        "lemmas": [
+          "Six hundred thousand footmen"
+        ],
+        "source_id": "dr16"
+      },
+      {
+        "chapter": 16,
+        "verse": 31,
+        "first_line": 74822,
+        "last_line": 74822,
+        "sha256": "d476f38b470a67dd6e1d26eec1c0b9649df1e02ca59565dc32f9e6e02a86375b",
+        "lemmas": [
+          "shewn forth"
+        ],
+        "source_id": "dr16"
+      },
+      {
+        "chapter": 17,
+        "verse": 11,
+        "first_line": 74863,
+        "last_line": 74863,
+        "sha256": "73a53be2f85b715948d7b33002a0ef2561fe8ea63b9bdca09af1a0524840da1e",
+        "lemmas": [
+          "Their eye saw"
+        ],
+        "source_id": "dr17"
+      },
+      {
+        "chapter": 17,
+        "verse": 22,
+        "first_line": 74896,
+        "last_line": 74897,
+        "sha256": "53b3ded73bfbd84936fb30a4043b5727aa21cc9f11c13513bf142733744b91b3",
+        "lemmas": [
+          "Offend less"
+        ],
+        "source_id": "dr17"
+      },
+      {
+        "chapter": 17,
+        "verse": 25,
+        "first_line": 74908,
+        "last_line": 74909,
+        "sha256": "fc328d5caac8cefc399dbb284d89a9f103656547dc29e0855ec21479d2c1993e",
+        "lemmas": [
+          "Go to the side"
+        ],
+        "source_id": "dr17"
+      },
+      {
+        "chapter": 18,
+        "verse": 6,
+        "first_line": 74952,
+        "last_line": 74955,
+        "sha256": "a405551479c4de773f3bfa72a34edc70dcfa3a34a3b86803abcabbf15e984e05",
+        "lemmas": [
+          "Then shall he begin"
+        ],
+        "source_id": "dr18"
+      },
+      {
+        "chapter": 21,
+        "verse": 30,
+        "first_line": 75334,
+        "last_line": 75336,
+        "sha256": "e247c8b62ad118378659d76f492131045258c6aacecd7d9223bb668fdb85465b",
+        "lemmas": [
+          "While the ungodly"
+        ],
+        "source_id": "dr21"
+      },
+      {
+        "chapter": 22,
+        "verse": 10,
+        "first_line": 75377,
+        "last_line": 75379,
+        "sha256": "c0a9199f7c5c45ac78bb81ae10a8ed18c3d61ed129f39af4ba506308d57f5264",
+        "lemmas": [
+          "For the fool"
+        ],
+        "source_id": "dr22"
+      },
+      {
+        "chapter": 23,
+        "verse": 1,
+        "first_line": 75461,
+        "last_line": 75462,
+        "sha256": "1afe4732818e6b1e95e164c9e2c83aa9c8543fcd5440c856faf4af1e9730e5cd",
+        "lemmas": [
+          "By them"
+        ],
+        "source_id": "dr23"
+      },
+      {
+        "chapter": 23,
+        "verse": 2,
+        "first_line": 75468,
+        "last_line": 75471,
+        "sha256": "cbb2e584aaa80facd2b9c0991aae7851f5af371607bacc681e54b356f7581a07",
+        "lemmas": [
+          "That they spare me not in their ignorances"
+        ],
+        "source_id": "dr23"
+      },
+      {
+        "chapter": 24,
+        "verse": 34,
+        "first_line": 75699,
+        "last_line": 75700,
+        "sha256": "4d82f72a0d941be189ecf728bc8bf8d1ff31154451dc21c8091b6ddf8452871b",
+        "lemmas": [
+          "A most mighty king"
+        ],
+        "source_id": "dr24"
+      },
+      {
+        "chapter": 24,
+        "verse": 38,
+        "first_line": 75714,
+        "last_line": 75715,
+        "sha256": "4a15c6c81275feced320ed7f17c8e542b03f88b13389233b070100e95ff95dad",
+        "lemmas": [
+          "Who first hath perfect knowledge of her"
+        ],
+        "source_id": "dr24"
+      },
+      {
+        "chapter": 26,
+        "verse": 28,
+        "first_line": 75936,
+        "last_line": 75942,
+        "sha256": "80721c93f7314212b17e132c90da290b7c7d03fd14b734b4d3189f56fb682164",
+        "lemmas": [
+          "From negligence",
+          "A huckster"
+        ],
+        "source_id": "dr26"
+      },
+      {
+        "chapter": 27,
+        "verse": 23,
+        "first_line": 76018,
+        "last_line": 76019,
+        "sha256": "eaf9575ab1a15ea1062a56e50bb2c0f5cd3dad8872eb6feec9ce54157cb643a4",
+        "lemmas": [
+          "And of a curse there is reconciliation"
+        ],
+        "source_id": "dr27"
+      },
+      {
+        "chapter": 28,
+        "verse": 7,
+        "first_line": 76076,
+        "last_line": 76077,
+        "sha256": "9a27e3b1fe01fa182f5a1939172cccfd586e1a3dea5e32ebde385bc104df6bcb",
+        "lemmas": [
+          "In his commandments"
+        ],
+        "source_id": "dr28"
+      },
+      {
+        "chapter": 29,
+        "verse": 1,
+        "first_line": 76161,
+        "last_line": 76162,
+        "sha256": "a6fcbee7dd44af5d008ff2b55a6cdf5361df434f282a527b71b961d8c6263f22",
+        "lemmas": [
+          "And he that is stronger in hand"
+        ],
+        "source_id": "dr29"
+      },
+      {
+        "chapter": 32,
+        "verse": 27,
+        "first_line": 76557,
+        "last_line": 76558,
+        "sha256": "354fe9f5875c6ede341d5644ab55af014dd5cb779eef34145db7a9871e57f121",
+        "lemmas": [
+          "In faith"
+        ],
+        "source_id": "dr32"
+      },
+      {
+        "chapter": 33,
+        "verse": 21,
+        "first_line": 76638,
+        "last_line": 76638,
+        "sha256": "3ef1e8e9bc149d45782be77f05053468a119db22b0c36cee2f0568300730fc01",
+        "lemmas": [
+          "Change thee"
+        ],
+        "source_id": "dr33"
+      },
+      {
+        "chapter": 33,
+        "verse": 23,
+        "first_line": 76645,
+        "last_line": 76646,
+        "sha256": "74da505bd5baf859079ae705f8194c65dba87f358eba4985ae872d8e8dde835d",
+        "lemmas": [
+          "The pre-eminence"
+        ],
+        "source_id": "dr33"
+      },
+      {
+        "chapter": 36,
+        "verse": 23,
+        "first_line": 76934,
+        "last_line": 76936,
+        "sha256": "3afe390ea72c0f1b7166e93fb1c8b88f44ab1112513e558e53537e657a0f6df3",
+        "lemmas": [
+          "A woman will receive every man"
+        ],
+        "source_id": "dr36"
+      },
+      {
+        "chapter": 38,
+        "verse": 25,
+        "first_line": 77147,
+        "last_line": 77147,
+        "sha256": "61564e0315d68b6a14769952c9518d610220b376d6fb2209a2f5e69043332164",
+        "lemmas": [
+          "A scribe"
+        ],
+        "source_id": "dr38"
+      },
+      {
+        "chapter": 39,
+        "verse": 17,
+        "first_line": 77254,
+        "last_line": 77255,
+        "sha256": "f27df6c8ac208699a3dae6f92cc30a24ddbe658cb7087a39256554e8dbd0b033",
+        "lemmas": [
+          "Ye divine offspring"
+        ],
+        "source_id": "dr39"
+      },
+      {
+        "chapter": 41,
+        "verse": 19,
+        "first_line": 77498,
+        "last_line": 77501,
+        "sha256": "b69c3be0c89c3dd6e5e5f792330a17f4b24850379a47576027941dc1f5442a6b",
+        "lemmas": [
+          "Have a shame"
+        ],
+        "source_id": "dr41"
+      },
+      {
+        "chapter": 42,
+        "verse": 14,
+        "first_line": 77585,
+        "last_line": 77588,
+        "sha256": "a058e5886d55c3164f27bb9de9e5de299e950bda4776105f8cd666cd28f10d81",
+        "lemmas": [
+          "Better is the iniquity"
+        ],
+        "source_id": "dr42"
+      },
+      {
+        "chapter": 46,
+        "verse": 1,
+        "first_line": 77950,
+        "last_line": 77951,
+        "sha256": "d257806f64ab1b459973034136261b76627e8d0ce666063ea894a2467d4f157e",
+        "lemmas": [
+          "Jesus the son of Nave"
+        ],
+        "source_id": "dr46"
+      },
+      {
+        "chapter": 46,
+        "verse": 7,
+        "first_line": 77972,
+        "last_line": 77972,
+        "sha256": "9ad401b12ee47e93b941ad78c602ccec2867ed0f2373525193f0c164da13c8a9",
+        "lemmas": [
+          "And in the descent"
+        ],
+        "source_id": "dr46"
+      },
+      {
+        "chapter": 49,
+        "verse": 18,
+        "first_line": 78291,
+        "last_line": 78292,
+        "sha256": "459b53c37e1ad9975d19179fee3134bde98b10460edaef2db1f3aa6a27e84fe5",
+        "lemmas": [
+          "They prophesied"
+        ],
+        "source_id": "dr49"
+      },
+      {
+        "chapter": 50,
+        "verse": 11,
+        "first_line": 78336,
+        "last_line": 78337,
+        "sha256": "435bbcca2f0c72eb1511eba24905fdd6926cb8929b6d332e630289bd1cb1c0c7",
+        "lemmas": [
+          "Clothed with the perfection of power"
+        ],
+        "source_id": "dr50"
+      },
+      {
+        "chapter": 50,
+        "verse": 27,
+        "first_line": 78393,
+        "last_line": 78396,
+        "sha256": "ceab1c59184f73abb3a805ca2ac9dbab2259c83c09ceba9021eab64c403a18a9",
+        "lemmas": [
+          "Abhorreth"
+        ],
+        "source_id": "dr50"
+      }
+    ],
+    "qualification": "Two separate English lemmata at 26:28 occupy one Gutenberg paragraph; distinguish the first notice on commercial negligence and the second on a retailer of wine. All chapter summaries and translator’s prologue are separate."
+  },
+  "rabanus_expression_control": {
+    "publisher": "Eterniseed",
+    "rights": "CC BY 4.0",
+    "index_sha256": "6aebc5bd33493a3a8ca76b84049be47ef6736e4f2ca51f1d9481fa7494fe5357",
+    "listed_chapters": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51
+    ],
+    "missing_route": 31,
+    "pages": [
+      {
+        "chapter": 1,
+        "http": 200,
+        "heading_count": 24,
+        "body_sha256": "5b6c2cf727615db4209d188d7110d022f8bbced64289ae4ac685a159aa1a49c3"
+      },
+      {
+        "chapter": 2,
+        "http": 200,
+        "heading_count": 15,
+        "body_sha256": "101d251e68719e19979461a1045fdd03e1aed74b4fa0c2c60062e05beb646961"
+      },
+      {
+        "chapter": 3,
+        "http": 200,
+        "heading_count": 24,
+        "body_sha256": "eedb625fc6bb9a7a1ead73eb69ead296e5d6a7028b93cb3dcd908f61bb807e16"
+      },
+      {
+        "chapter": 4,
+        "http": 200,
+        "heading_count": 24,
+        "body_sha256": "4970e066c8e279245ee95303c17fe9ccb3667b9e6c66d929eee03dce6acac7ea"
+      },
+      {
+        "chapter": 5,
+        "http": 200,
+        "heading_count": 5,
+        "body_sha256": "02ed0dd0270a09ed566983e84fbbb94fd6194ae5471cb6686865568dbfcd6702"
+      },
+      {
+        "chapter": 6,
+        "http": 200,
+        "heading_count": 40,
+        "body_sha256": "686cd77b9a2c00e2ca7487de2091c74b27665f35fb0b05a6264bec40c018cad0"
+      },
+      {
+        "chapter": 7,
+        "http": 200,
+        "heading_count": 22,
+        "body_sha256": "f272bfcfc1b34892e0b46aa5f953b45691005e83a2bfe100c77e837ff2e3b6fa"
+      },
+      {
+        "chapter": 8,
+        "http": 200,
+        "heading_count": 19,
+        "body_sha256": "d22c4e1f8665b7a26f20b28a63a6a7479891914ad635af7e2eb8f5718a4eef57"
+      },
+      {
+        "chapter": 9,
+        "http": 200,
+        "heading_count": 21,
+        "body_sha256": "5db4f0e24d09a8f0911a6013bbec1640fc2a17d56ee50ad46ef22fa5910f8fc0"
+      },
+      {
+        "chapter": 10,
+        "http": 200,
+        "heading_count": 23,
+        "body_sha256": "02d4a6cc21b2d0c22b20fc93f03ec20c19a9084e56686afb1ef28b63c849e793"
+      },
+      {
+        "chapter": 11,
+        "http": 200,
+        "heading_count": 22,
+        "body_sha256": "eeb8dd5089ad1070738ed432a914e5e23abde3cd1b34a3565d499ed0e84ef391"
+      },
+      {
+        "chapter": 12,
+        "http": 200,
+        "heading_count": 11,
+        "body_sha256": "a1ed5c682040009b595384aca0d124fa3f987c79bf8b2f2cd89d5d0afdbb4588"
+      },
+      {
+        "chapter": 13,
+        "http": 200,
+        "heading_count": 12,
+        "body_sha256": "1de4eb20b5b96a0042b2707472f445e9c12a3a8c72139cecb7ae4d39eb7f93e6"
+      },
+      {
+        "chapter": 14,
+        "http": 200,
+        "heading_count": 19,
+        "body_sha256": "db546e3f7a440380b754863136a47b9d9b75ca9d0c513d2477e3f5a21c002f09"
+      },
+      {
+        "chapter": 15,
+        "http": 200,
+        "heading_count": 25,
+        "body_sha256": "4042dbca92f3d35681d07fa601c5671429fffbafb7129b1034145244a5872575"
+      },
+      {
+        "chapter": 16,
+        "http": 200,
+        "heading_count": 24,
+        "body_sha256": "099c023ba9c507ace87de9ca00d1d0d77c8dde6dad43f906d12776676e3302a6"
+      },
+      {
+        "chapter": 17,
+        "http": 200,
+        "heading_count": 23,
+        "body_sha256": "c4da426135a89eb06131467c45dd4e98c4f116c413caae47e4c24b04ee17b053"
+      },
+      {
+        "chapter": 18,
+        "http": 200,
+        "heading_count": 23,
+        "body_sha256": "c91b7c654ab7a077fcc314f85dabcdd0791a69921a228db8f3cdbad915843b17"
+      },
+      {
+        "chapter": 19,
+        "http": 200,
+        "heading_count": 12,
+        "body_sha256": "a0959cb2ef9e13b0ec8ee9846ebfa6c4298614da6df4433f2f4afb144cbb71df"
+      },
+      {
+        "chapter": 20,
+        "http": 200,
+        "heading_count": 34,
+        "body_sha256": "4f3ff0e8488270491ac73b8467e55c48adf47be33490d8d8f734fafffa864d5c"
+      },
+      {
+        "chapter": 21,
+        "http": 200,
+        "heading_count": 18,
+        "body_sha256": "f4dc391ad234ce132e62aa8b09406a6493c05fea10783bd04d8c3e166a345e8f"
+      },
+      {
+        "chapter": 22,
+        "http": 200,
+        "heading_count": 24,
+        "body_sha256": "7a1d4c99d994dd4148488ba8a1e709ba95a8c0454887bd96e780b55a3872ae14"
+      },
+      {
+        "chapter": 23,
+        "http": 200,
+        "heading_count": 18,
+        "body_sha256": "e2b294369540c94cfa399ac11ee4d7512704a227f3bf9a1d09c75a5ebcc101a3"
+      },
+      {
+        "chapter": 24,
+        "http": 200,
+        "heading_count": 40,
+        "body_sha256": "8e508efe1c5c5e41aa665a1ce832fd6547d27d8a4a92ffa6e98bfb0caf69e2ae"
+      },
+      {
+        "chapter": 25,
+        "http": 200,
+        "heading_count": 15,
+        "body_sha256": "e267c17904bba723523024545abb884aba84b78e31341c49adb5f1747d41e8d6"
+      },
+      {
+        "chapter": 26,
+        "http": 200,
+        "heading_count": 24,
+        "body_sha256": "367ab79388702237a6c15e4007bcbf546696ef030243a9c4f8241c412f016812"
+      },
+      {
+        "chapter": 27,
+        "http": 200,
+        "heading_count": 22,
+        "body_sha256": "216e1b86e888efe4e45c6a49a57e2b57b4703a3170e4b29b3887b9b687c734b9"
+      },
+      {
+        "chapter": 28,
+        "http": 200,
+        "heading_count": 17,
+        "body_sha256": "be2b352bd078db42e76255f649f2df430636d9aa7de693223a86bf7be0214160"
+      },
+      {
+        "chapter": 29,
+        "http": 200,
+        "heading_count": 27,
+        "body_sha256": "4a1df240ba11e98521520ed3f1a42b49ebaaa1593f0102f33d22a5f6cfc47a38"
+      },
+      {
+        "chapter": 30,
+        "http": 200,
+        "heading_count": 17,
+        "body_sha256": "95384c4004c018835a303549567bfd69f70080209aebea1d2aba94a6b1ce348b"
+      },
+      {
+        "chapter": 31,
+        "http": 404,
+        "heading_count": null,
+        "body_sha256": null
+      },
+      {
+        "chapter": 32,
+        "http": 200,
+        "heading_count": 12,
+        "body_sha256": "1a193a3cfa3d49021e57a70257a00dc8e28059d74f1335d446452f39f52ff47a"
+      },
+      {
+        "chapter": 33,
+        "http": 200,
+        "heading_count": 7,
+        "body_sha256": "f6b76bd9e05ec243ee8aa07b1d140ef5d45bb58df5fcf8cac9402d69bc696d69"
+      },
+      {
+        "chapter": 34,
+        "http": 200,
+        "heading_count": 18,
+        "body_sha256": "e9e81ae386812673c5a16c9cea4456af5645c23e916689bb5302e167991de4ff"
+      },
+      {
+        "chapter": 35,
+        "http": 200,
+        "heading_count": 4,
+        "body_sha256": "dbe37765b1d94abe29203d6f292655c296631b72ea1659a9b54433f86e3b6187"
+      },
+      {
+        "chapter": 36,
+        "http": 200,
+        "heading_count": 9,
+        "body_sha256": "53d15e672d3804a9f43100212e578e75f303417b75588c762b112730be92fae8"
+      },
+      {
+        "chapter": 37,
+        "http": 200,
+        "heading_count": 19,
+        "body_sha256": "43827e1a95a00fe3e0dee5812e363f311f90cf85df79e8d9a5a1c08dfd2781de"
+      },
+      {
+        "chapter": 38,
+        "http": 200,
+        "heading_count": 19,
+        "body_sha256": "5c146a6c53854542bda99256d7ae1e16d694dfb77e4edd62dd8a80a910142e70"
+      },
+      {
+        "chapter": 39,
+        "http": 200,
+        "heading_count": 23,
+        "body_sha256": "2683a38a6060072a51fc1dd97bb4be0d8eb6f4d5494e3759f0d07332b232d80d"
+      },
+      {
+        "chapter": 40,
+        "http": 200,
+        "heading_count": 19,
+        "body_sha256": "35d0b846671a278875bba72a2a20c7f39a6b17c7e7caece0612ac67684770278"
+      },
+      {
+        "chapter": 41,
+        "http": 200,
+        "heading_count": 21,
+        "body_sha256": "65385e0b7590376f612f9e8a592f5cec0e60a70bbb7c928ca9e3a2394e995c81"
+      },
+      {
+        "chapter": 42,
+        "http": 200,
+        "heading_count": 13,
+        "body_sha256": "5db62e4b26c588a936d4911a4caf011955a808f2d486acbfdfb7133ab94c9a0d"
+      },
+      {
+        "chapter": 43,
+        "http": 200,
+        "heading_count": 23,
+        "body_sha256": "556594c9a629e9c32939e1f600aac81baed16fe4cd060ba44a844b04a44857c3"
+      },
+      {
+        "chapter": 44,
+        "http": 200,
+        "heading_count": 9,
+        "body_sha256": "2332dcf230b4594b75eb08972ab8a7297724c340b42ac24adea2cddef3ac2a92"
+      },
+      {
+        "chapter": 45,
+        "http": 200,
+        "heading_count": 3,
+        "body_sha256": "14d3af2392f7db38ced1e41754de95811351443ad74605da5e2bf337f7ed3b22"
+      },
+      {
+        "chapter": 46,
+        "http": 200,
+        "heading_count": 4,
+        "body_sha256": "a71720e9d22f20254a5597dbad070b06df6e9bbb2af77f4222cae01fafde16f6"
+      },
+      {
+        "chapter": 47,
+        "http": 200,
+        "heading_count": 5,
+        "body_sha256": "bd2ae370e66fc8f263804b5e87f63ff115d3c8ea19131acd6e7233ff657fb25c"
+      },
+      {
+        "chapter": 48,
+        "http": 200,
+        "heading_count": 5,
+        "body_sha256": "95019cc5695e28d042a68d5c88507f8c7322e9326bf0566ff8873c367741d36a"
+      },
+      {
+        "chapter": 49,
+        "http": 200,
+        "heading_count": 10,
+        "body_sha256": "513d67d94e1c00b2fb4bdc97f15ab7d4d44e9c15784a5a7301f1a3e0d9240c6e"
+      },
+      {
+        "chapter": 50,
+        "http": 200,
+        "heading_count": 19,
+        "body_sha256": "e3637ca09ba86d17b6d9f1ba9a4cff916a5e643601e9fb10de1d0b7b0e75ccae"
+      },
+      {
+        "chapter": 51,
+        "http": 200,
+        "heading_count": 23,
+        "body_sha256": "445342ac8f02bb3373f3c19de55c8a440b579f0a07e84bb60610aae3465b095f"
+      }
+    ],
+    "known_mislabel": {
+      "publisher": "6:13–16",
+      "anchor": "v13-16",
+      "actual": "Ecclus 31:8–11",
+      "latin": "PL 109, book VII cap. VI, 988C–989A",
+      "swete_ordinals": [
+        803,
+        806
+      ],
+      "brenton": "34:8–11",
+      "limit": "The website puts both lemma and authored paragraph inside the blockquote. Compare the printed native book/capitulum for division; neither chapter 31’s 404 nor the number of online headings establishes scope of the translated work."
+    }
+  },
+  "reconciliations": [
+    "Greek: hold CPG 2249 under traditional attribution (Vat. gr. 346 f.146). The Sirach biblical text with scholia that follows and Hart’s own English textual commentary on codex 248 belong to separate works. Turnabos 25 gives a defective Greek Sirach text, not an Olympiodoran Sirach catena.",
+    "The historical title Ecclesiastes refers to Qoheleth: Gregory of Nyssa, Evagrius, Olympiodorus, and Bonaventure on that book do not supply verse coverage for Ecclesiasticus. Separate the Book of Wisdom, the Wisdom of Sirach and later Alphabet of Ben Sira.",
+    "Hebrew original and Cairo Genizah manuscripts, Masada, Qumran and the later Syriac, Greek I/II and Old Latin are distinct witnesses. Never map a missing Greek short verse from its long Latin citation alone. The two-thirds or so of Hebrew extant do not form a continuous preserved autograph.",
+    "Holcot’s 88 lectures on Sirach end at 7:8 in the fullest surviving witnesses. PL’s ten-book Rabanus and Eterniseed’s 50 present URLs are not coextensive divisions; validate source wording, heading and translated expression. A Lapide has CC0 Claude English; Rabanus has CC BY 4.0 digital English. Historic Aelred has two separately named human English translations.",
+    "Attested Catholic modern commentaries and papal homilies are documentary candidates under copyright. External historical editors, edition sigla and the 1,457 publisher-indexed ancient citation/allusion records grant neither author standing nor direct-exposition status.",
+    "Qumran 2Q18 preserves a tentative 6:14–15 and a second fragment of 6:20–31 with gaps. Codex 248 also has a third-person alternative Greek prologue and a specifically published scholarly English by Muraoka. Neither that second prologue nor the separate f.146 Synopsis excerpt belongs silently to the ordinary Egyptian translator prologue."
+  ],
+  "bound": "Discovery only. The opening queue has 36 identities, 25 previously admitted source passages on five works. Any later independent acquisition of Ambrose De Nabuthae remains a separate canonical operation."
+}

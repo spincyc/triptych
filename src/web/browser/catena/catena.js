@@ -488,12 +488,12 @@
     }
     if (versions.length) {
       const head = details.firstChild;
-      head.appendChild(T.el('span', 'version-available', 'English available'));
+      head.appendChild(T.el('span', 'version-available', fragment.language === 'en' ? 'Source language available' : 'English available'));
       const versionsBox = T.el('div', 'paired-english');
       const beforeNode = Array.from(details.children).find((c) =>
         c.classList.contains('fragment-acknowledgement') || c.classList.contains('fragment-text'));
       details.insertBefore(versionsBox, beforeNode || null);
-      const labels = M.englishVersionLabels(versions, bookName, canon.books);
+      const labels = M.versionLabels(versions, bookName, canon.books);
       for (const [n, version] of versions.entries()) {
         const option = T.el('div');
         const button = T.el('button', 'link-button version-title', labels[n]);
@@ -1024,7 +1024,7 @@
             dividers.push(currentDivider);
           }
           const item = renderFragment(fragment, book.token, book.name, chapter, selectedVerses,
-            M.englishVersions(fragment, chapterRows), linkCtx, null);
+            M.pairedVersions(fragment, chapterRows), linkCtx, null);
           wireFragmentState(item.firstChild, fragmentIds.get(fragment));
           chain.appendChild(item);
           if (currentDivider) currentDivider.items.push(item);
@@ -1067,7 +1067,7 @@
           const inner = T.el('ul', 'author-fragments');
           for (const fragment of group.fragments) {
             const row = renderFragment(fragment, book.token, book.name, chapter, selectedVerses,
-              M.englishVersions(fragment, chapterRows), linkCtx, item);
+              M.pairedVersions(fragment, chapterRows), linkCtx, item);
             wireFragmentState(row.firstChild, fragmentIds.get(fragment));
             inner.appendChild(row);
             if (groups.length === 1) toggleTargets.push({ item, node: row.firstChild });

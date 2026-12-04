@@ -1,0 +1,20 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.john-allen-giles.complete-works-of-venerable-bede-volume-8.1844-london.thirty-questions-complete-latin-04435ed3"
+edition_id = "edition.john-allen-giles.complete-works-of-venerable-bede-volume-8.1844-london"
+artifact_type = "checked-transcription"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "Bede’s Latin and John Allen Giles’s 1844 printing are in the public domain in the United States. The transcription reproduces the historical printed wording without a modern translation."
+rights_jurisdiction = "United States"
+source_url = "https://archive.org/download/CompleteWorksOfVenerableBedeV08/CompleteWorksOfVenerableBedeV08.pdf"
+provenance = "Complete authorial text in the Harvard facsimile of Giles VIII (1844), printed pp. 232–261, PDF pages 246–275. The letter to Nothhelm and questions 11–29 were transcribed or corrected against the page images using the PDF text layer and the registered Internet Archive DjVuTXT as reading aids. The other eleven questions are verbatim from artifact.john-allen-giles.complete-works-of-venerable-bede-volume-8.1844-london.samuel-questions-1-10-and-30-121d682a, previously collated against the same printing. The separate short answers Bede says he sent on other sheets are outside this work."
+retrieved = "2026-12-03"
+sha256 = "04435ed3f0ef62cd8dd81744a24e05104a833ed22b0fb1d00db808ed3202874b"
+byte_size = 60268
+path = "src/sources/works/john-allen-giles/complete-works-of-venerable-bede-volume-8/editions/1844-london/artifacts/thirty-questions-complete-latin-04435ed3/questions.txt"
+derived_from = "artifact.john-allen-giles.complete-works-of-venerable-bede-volume-8.1844-london.harvard-google-pdf-3dd38685"
+transformation = "One UTF-8 line per source unit. The salutation and full letter occupy line 1. Lines 2–31 give the thirty native questions in order, retaining the lemma, complete reply and closing Amen. Expand ae/oe ligatures and small-cap numerals; join wrapped lines, repair recognition against print, and normalize spaces before punctuation. Omit running furniture, the volume heading, the editorial bracketed note on book names, question numerals, detached parenthetical addresses and the lemma’s closing bracket. Retain both internal parenthetical references in question 11 as actually printed. The full facsimile preserves the headings and layout. The letter corresponds to DjVuTXT lines 12664–12683, 12695–12708, questions 11–29 to lines 13115–14024 excluding furniture."
+encoding = "utf-8"
+indexable = true

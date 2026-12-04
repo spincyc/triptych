@@ -1418,9 +1418,16 @@ def validate(root: Path = ROOT) -> list[str]:
         errors.append(f"{where}: fragments must be a nonempty list")
         return sorted(errors)
 
+    # Chapter attributions can identify a work before it has a book-harvest group.
+    book_group_titles = {
+        (author, str(title).casefold())
+        for (author, name), group in groups.items()
+        for title in [name, *group.get("titles", [])]
+    }
     matched_works = {
         entry["work_id"] for entry in (aliases.get("review") or {}).get("canonical_work_ids", [])
         if isinstance(entry, dict) and isinstance(entry.get("work_id"), str)
+        and (str(entry.get("author")), str(entry.get("work")).casefold()) in book_group_titles
     }
     matched_works.update(
         row["work_id"] for row in fragments

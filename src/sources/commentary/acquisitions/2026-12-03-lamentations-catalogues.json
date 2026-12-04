@@ -1,0 +1,2389 @@
+{
+  "schema": "triptych-commentary-acquisition/v1",
+  "audited_on": "2026-12-03",
+  "subject": "Lamentations (Threni): dated original and English witnesses, catenae, postils, recensions and attribution controls",
+  "selection": "All 41 earlier keys retained in queue_review. The two source admissions are the two expressions of Ambrose, De mysteriis 58; new entries are bibliographical, including explicitly marked incomplete expressions and unresolved author claims.",
+  "catalogues": [
+    {
+      "id": "og",
+      "title": "Open Greek and Latin, University of Leipzig",
+      "edition": "Klostermann, GCS 6 / Origenes Werke III (1901), prophet catena; 2014 Greek TEI",
+      "url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/c35ae64f6e9085a1f922e3338dd34d8ae7f20122/data/tlg2042/tlg011/tlg2042.tlg011.opp-grc1.xml",
+      "query": "118 separately numbered fragments. The first is about the superscription, 117 concerns 4:21 and 118 concerns 4:22. The TEI contains critical notes alongside the excerpts.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "og2",
+      "title": "Open Greek and Latin, University of Leipzig",
+      "edition": "Klostermann p. 279, distinct Octateuch catena witness",
+      "url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/c35ae64f6e9085a1f922e3338dd34d8ae7f20122/data/tlg2042/tlg012/tlg2042.tlg012.opp-grc1.xml",
+      "query": "One separately identified Greek fragment explicitly attributed to the work on the Lamentations, preserved in a chain on a different biblical book. Questions about acting justly or unjustly do not logically continue the last Lamentations lemma.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "ogprint",
+      "title": "University of Toronto, historical facsimile",
+      "edition": "Erich Klostermann, Leipzig 1901, pp. 235–279",
+      "url": "https://archive.org/details/origeneswerke03orig/page/234/mode/2up",
+      "query": "The two TEI files refer separately to p. 234 opening spread and p. 279. The Jeremiah homilies and comments on Kings in the same volume are separate writings.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "ogen",
+      "title": "SermonIndex, bilingual reading and article-specific license",
+      "edition": "Fragments on Lamentations, 119 English entries",
+      "url": "https://www.sermonindex.net/fathers/origen-fragments-on-lamentations/",
+      "query": "The English site numbers the 118 pieces and the sole Octateuch-catena text consecutively. Its source note describes AI translation directly from the Greek and no line-by-line human check. Article license is CC BY-SA 4.0; the general footer has a different noncommercial notice.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "ogcre",
+      "title": "SermonIndex, volume-specific credits",
+      "edition": "The Early Church Fathers Writings, volume 12, credits for Fragments on Lamentations",
+      "url": "https://www.sermonindex.net/books/early-church-fathers-writings-volume-12/22/",
+      "query": "The author, original-language editor, Greek digitization and new English attribution differ. The publisher explicitly identifies damaged source text and reuse terms for this title.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "ogen2",
+      "title": "Catholic Library, synchronized English",
+      "edition": "Opening fragment on the Hebrew alphabet and four laments",
+      "url": "https://catholiclibrary.org/library/view?chunk.id=00000003&docId=Fathers-Synchronized-EN%2FOrigenes__Fragmenta_in_Lamentationes.en.html",
+      "query": "The English opening is readable. Its wording differs from SermonIndex; translator, license, and complete range require independent identification.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "the",
+      "title": "Sophia Scriptura",
+      "edition": "PG 81, 779D–806C, digital 201–204",
+      "url": "https://sophiascriptura.com/fathers/theodoret-interpretatio-ieremiam/",
+      "query": "One digital carrier has 328 Jeremiah entries including the prologue, 38 on Baruch, and 40 on Lamentations. The use of high digital chapter numbers distinguishes different books.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "the-last",
+      "title": "Sophia Scriptura, paired Greek and English text",
+      "edition": "Final entry 204.21 on Lam 4:21–22",
+      "url": "https://sophiascriptura.com/fathers/theodoret-interpretatio-ieremiam/202-1/#p-204-21",
+      "query": "The ending treats the cup of Edom and the end of Zion’s exile. The commentator closes with a request for prayer. There is no commentary on Lam 5 here. Separate 204.20 expounds the captured anointed one in the preceding verse.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "hill",
+      "title": "Holy Cross Orthodox Press, publisher",
+      "edition": "Robert Charles Hill, Commentaries on the Prophets I, ISBN 9781885652744",
+      "url": "https://holycrossbookstore.com/products/commentaries-on-the-prophets-vol-1",
+      "query": "Jeremiah begins p. 21, Baruch p. 169 and Lamentations p. 181. Notes begin p. 197. The catalogue dates publication to 2006. A protected historical translation exists independently of Sophia’s machine English.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "oly",
+      "title": "Sources Chrétiennes / CNRS BiblIndex",
+      "edition": "CPG 7456, PG 93 cols. 725–761",
+      "url": "https://www.biblindex.org/en/work-edition/8166",
+      "query": "Olympiodorus’ Greek extracts come from the catena published at Lyon by Ghisleri in 1623. BiblIndex distinguishes this work from the Jeremiah and Baruch fragments.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "ghis",
+      "title": "Bavarian State Library, digitized 1623 printing",
+      "edition": "Michael Ghisleri, In Jeremiam prophetam commentarii, Lyon, Durand",
+      "url": "https://books.google.com/books?id=kSJEAAAAcAAJ",
+      "query": "The title advertises multiple separately attributed ingredients (including Baruch, Greek extracts and Origen’s homilies). It does not assign every passage to the clerical editor.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "con",
+      "title": "Catholic University exegete’s edition bibliography",
+      "edition": "Christopher Conroy, section on Ghisleri’s Greek catena and on Rupert’s book XXIX",
+      "url": "https://www.cjconroy.net/bib/jer-hisin-ch.htm",
+      "query": "Ghisleri’s own commentary differs from his compilation from printed authors and his Greek manuscript chain. The separate report on Rupert explicitly distinguishes XXIX.1–11 on Jeremiah from 12–89 on Lamentations.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "eph",
+      "title": "Syriac scholarly bibliography",
+      "edition": "Scholia on the Old Testament Extracted from the Catenae Severi",
+      "url": "https://www.syri.ac/ephrem",
+      "query": "The Syriac Lamentations scholia figure among excerpts transmitted in the Severus catena. A parallel Latin is available in the older printed editions.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "ephp",
+      "title": "Hendrik Conscience Heritage Library, digitized primary edition",
+      "edition": "T. J. Lamy, Sancti Ephraem Syri hymni et sermones II (Mechlin, 1886), cols. 215–228",
+      "url": "https://books.google.com/books?id=h3a33Suw8mgC&pg=PA215",
+      "query": "The constituent begins at 215 and the next begins at 229. Lamy gives Syriac text with a Latin translation; the collection’s title does not make this an independent hymn.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "ephms",
+      "title": "British Library Syriac manuscript catalogue",
+      "edition": "Add. 12,144, Severus of Edessa’s compilation",
+      "url": "https://bl.syriac.uk/ms/19",
+      "query": "The manuscript dates to 1081; item 6 combines Jeremiah and Lamentations from f.47a to before the next item at f.55b. The catalogue identifies Ephrem as chief authority for these books within the compilation of 861. The manuscript contains other sources and distinguishes the compiler from the authorities.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "raban",
+      "title": "Historical Latin text",
+      "edition": "PL 111, Commentaria in Jeremiam, XVII/XVIII boundary and conclusion",
+      "url": "https://la.wikisource.org/wiki/Commentaria_in_Jeremiam_(Rabanus_Maurus)",
+      "query": "Book XVII ends at the release of Joachim. At 1181C, XVIII explicitly introduces Lamentations and explains why some authorities count it separately. In this work XVIII–XX belong to Lamentations.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "rabms",
+      "title": "Klosterneuburg, Augustiner-Chorherrenstift",
+      "edition": "MS 214, ff.97va–127rb, RB 7055",
+      "url": "https://phaidra.ustp.at/o:4668",
+      "query": "A three-book text registered under both Pseudo-Jerome and Rabanus XVIII–XX follows Jerome’s authentic incomplete commentary at ff.1ra–97rb. The opening comes after the full print’s preliminary pages. The digital collection reserves image rights.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "rabcrit",
+      "title": "SISMEL, publisher’s 2017 edition notice",
+      "edition": "Roberto Gamberini, Expositio Hieremiae prophetae. Libri XVIII–XX. Lamentationes",
+      "url": "https://www.sismel.info/link_materiali/Newsletter_2017_2_lr.pdf#page=6",
+      "query": "The modern editor separates the complete Rabanus from reworkings including the wide-circulating abridged text under Jerome. A shared rubric cannot identify the actual recension.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "pas",
+      "title": "Brepols, primary critical edition",
+      "edition": "CCCM 85, Beda Paulus, ed. (1988)",
+      "url": "https://www.brepols.net/products/IS-9782503038513-1",
+      "query": "The Latin edition comprises five books by Paschasius Radbertus.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "pas-pl",
+      "title": "Historical Latin text",
+      "edition": "PL 120, 1059C–1256B, letter to Odilmannus Severus and five books",
+      "url": "https://la.wikisource.org/wiki/In_Lamentationes_Jeremiae_(Paschasius_Radbertus)",
+      "query": "The first prologue compares Lamentations and the Song of Songs and explains the deserted bride; this is a continuous work distinct from Rabanus, Gilbert’s gloss and William’s adaptation.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "gl",
+      "title": "Stockholm University, edition by Alexander Andrée",
+      "edition": "Glossa ordinaria in Lamentationes Ieremie prophete. Prothemata et Liber I (2005)",
+      "url": "https://www.diva-portal.org/smash/get/diva2:195103/FULLTEXT01.pdf",
+      "query": "Critical text of the prothemata and Book I, English translation, second-recension comparison, study of all five books and actual manuscript evidence for other exegetes at printed pp. 55–56. English and Latin edition here cover only the edited portion.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "gl-ms",
+      "title": "Sorbonne, primary manuscript description",
+      "edition": "MS 156 ff.115r–163r",
+      "url": "https://nubis.bis-sorbonne.fr/web/expo/s/la-bible-et-l-experience-exegetique-au-moyen-age-et-a-l-epoque-moderne/page/ms-156.html",
+      "query": "Lists Gilbert’s Lamentations prologues, f.116r first gloss explicitly naming Paschasius and a different set of prologues near the end. Their order varies between witnesses.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "gl-rusch",
+      "title": "IRHT Gloss-e, Rusch edition and transmission",
+      "edition": "Historical printed Gloss, Lamentations textual sources and recensions",
+      "url": "https://gloss-e.irht.cnrs.fr/php/page.php?id=167",
+      "query": "The Rusch layout and order differ from manuscripts. The editor distinguishes the redacted Ordinary Gloss from Gilbert’s commentary on which it draws.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "gui",
+      "title": "Bibliothèque nationale de France, primary decorated page",
+      "edition": "Latin 2502, f.68r, Nogent-sous-Coucy, 1120–1124",
+      "url": "https://mandragore.bnf.fr/ark:/12148/cgfbt157767f",
+      "query": "The rubric explicitly moves from the previous book to a prologue on Lamentations in Guibert’s Tropologiae. This is independent of his moral expositions on Hosea and Amos in the same production.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "guist",
+      "title": "M.-C. Garand, manuscript study",
+      "edition": "Le scriptorium de Guibert de Nogent, Scriptorium 31 (1977)",
+      "url": "https://www.persee.fr/doc/scrip_0036-9772_1977_num_31_1_2812",
+      "query": "The study identifies BnF lat. 2502 as an exemplar dictated and corrected under Guibert’s supervision. The Lamentations constituent is printed in PL 156, 449D–488C.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "hugv",
+      "title": "King’s College London, partial critical edition",
+      "edition": "Super Lamentationes, traditionally Hugh of St Victor; PL 175, 255–322B",
+      "url": "https://kclpure.kcl.ac.uk/ws/portalfiles/portal/2930241/298805.pdf",
+      "query": "The manuscript-based edition treats 1:1–3 and all of chapter 2. It documents unstable printed headings and explains the extent of the edition relative to the full surviving commentary.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "hughdis",
+      "title": "Moore, original attribution study",
+      "edition": "Journal of Religious History 22 (1998), 255ff.",
+      "url": "https://doi.org/10.1111/1467-9809.00063",
+      "query": "The author contests whole-work authorship on stylistic and textual grounds, including the possibility of an expansion to Hugh’s work. The partial critical editor and Moore give different judgments.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "hugven",
+      "title": "Wroot Press, actual Latin/English digital text",
+      "edition": "Migne PL 175, 255D–322B (Corpus Corporum transcript)",
+      "url": "https://migne.app/pl/175/adnotatiunculae-in-threnos/",
+      "query": "Both sides are readable. English and structured data bear Wilson Pruitt’s 2026 CC BY-NC 4.0 notice. This publisher is distinct from Migne Reading Room.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "wil",
+      "title": "British Library manuscript catalogue",
+      "edition": "Cotton Tiberius A XII, ff.1r–44r",
+      "url": "https://searcharchives.bl.uk/catalog/041-001102186",
+      "query": "William of Malmesbury’s commentary ends before letter forms and a papal letter. These neighboring items have different authors and functions.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "wilen",
+      "title": "Brepols, original and English editions",
+      "edition": "William of Malmesbury, CCCM 244 (2011); Michael Winterbottom, On Lamentations",
+      "url": "https://www.brepols.net/products/IS-9782503548494-1",
+      "query": "The publisher identifies the work as William’s independently rewritten abbreviation of Paschasius. First complete Latin print in 2011 and named English translation carry distinct rights.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "lang",
+      "title": "Durham Cathedral Library",
+      "edition": "MS A.I.7, section F(m), f.170r",
+      "url": "https://reed.dur.ac.uk/xtf/view?docId=ark/32150_s1tm70mv28n.xml",
+      "query": "This brief item follows the separately catalogued interpretation of the Hebrew alphabet (ff.163v–170r) and shares a leaf with the beginning of Ezekiel. Langton’s Jeremiah occupies ff.155r–163v.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "nick",
+      "title": "TM 439, manuscript catalogue",
+      "edition": "Vol. II, ff.181r–183v, RB 5875",
+      "url": "https://www.textmanuscripts.com/medieval/nicholaus-lyra-postillus-60715",
+      "query": "The explicit names Nicholas and the literal postil on Threni. The description gives independent incipit and explicit between Jeremiah and Baruch.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "nickm",
+      "title": "Vatican Library/Heidelberg, primary catalogue",
+      "edition": "Pal. lat. 116 ff.179vb–183rb, RB 5952",
+      "url": "https://digi.ub.uni-heidelberg.de/de/bpd/beschreibungen/bav_pal_lat_116.html",
+      "query": "The manuscript explicitly partitions the moral postil between Jeremiah (166vb–179vb), Lamentations (179vb–183rb) and Ezekiel (183rb–192rb).",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "hugc",
+      "title": "IRHT Gloss-e, Hugh of St Cher",
+      "edition": "Venice 1703; digital book 35, Lamentationes",
+      "url": "https://gloss-e.irht.cnrs.fr/php/editions.php?id=hug&numLivre=35",
+      "query": "Book-specific Postilla includes five chapter divisions. Hugh of Saint-Cher and the Victorine work that ends after Lamentations 2 are different.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "alb",
+      "title": "Bibliothèque nationale de France, work authority",
+      "edition": "Super Threnos, Latin, Ruth Meyer 2019 with Super Baruch",
+      "url": "https://catalogue.bnf.fr/ark:/12148/cb17910194b",
+      "query": "The authority explicitly reconciles In Threnos/Hieremiae, In lamentationes and Postille in Threnos under Albert’s work. Super Baruch has separate standing.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "aq",
+      "title": "Corpus Thomisticum, electronic Latin and source notice",
+      "edition": "In Threnos Jeremiae expositio",
+      "url": "https://www.corpusthomisticum.org/cth.html",
+      "query": "Latin proem and five chapters; the corpus work index places the work under doubtful authenticity.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "aqidx",
+      "title": "Corpus Thomisticum, editorial catalogue",
+      "edition": "Opera dubia authenticitate, Commentaria cursoria, In Threnos",
+      "url": "https://www.corpusthomisticum.org/iopera.html?level=1",
+      "query": "This explicit categorization is distinct from the positive attribution in the modern Aquinas Institute edition.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "aqen",
+      "title": "Aquinas Institute, actual edition front matter",
+      "edition": "Commentary on Jeremiah and Lamentations, vol. 31; English edition © 2023",
+      "url": "https://biblia.com/api/plugins/embeddedpreview?resourceName=LLS:CMMJRMHPRMN31",
+      "query": "English of Lamentations prepared by Mark Foudy, revised by the Institute. Rev. Benjamin Martin translated Jeremiah. The 2021 print bibliographic entry and later copyright page are distinguished.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "aqen2",
+      "title": "English with recovered Latin, source credit",
+      "edition": "F. F. Reilly translation, five chapters",
+      "url": "https://www.jonhaines.com/thomas/SSLamentations.htm",
+      "query": "The English proem is explicitly missing; the separately displayed Latin includes it. The host flags textual defects. This English is different from Foudy’s.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "pec",
+      "title": "Quaracchi appendix, Latin/English digital text",
+      "edition": "VII (1895), printed pp.607–651; prolegomena XIII, half-title 605",
+      "url": "https://bonaventure.wrootpress.com/threnos",
+      "query": "Four chapters in this exposition. Quaracchi labels the work at least doubtful and explicitly favors John Pecham on external evidence. Wroot’s digital English has a CC BY-NC 4.0 notice.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "pec-ms",
+      "title": "Cornelia Linde, primary manuscript and textual study",
+      "edition": "John Pecham on the Form of Lamentations (2013)",
+      "url": "https://www.academia.edu/3598483/John_Pecham_on_the_Form_of_Lamentations",
+      "query": "Peltier X (1867) pp.138–206; BnF lat.14260 ff.205r–233r and Prague A CVIII. The Prague codex attributes it to Pecham. Shared prefatory language with William of Luxi is not identity.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "pec-d",
+      "title": "Oxford, Dictionary of Medieval Latin from British Sources",
+      "edition": "Bibliographic siglum Peckham Exp. Thren.",
+      "url": "https://www.dmlbs.ox.ac.uk/web/dmlbs%20bibliography.html",
+      "query": "The dictionary explicitly cites the Quaracchi VII pages under John Peckham. The Wisdom commentary printed in VI is an entirely different attribution problem.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "alton",
+      "title": "Timothy Bellamah, edited Latin commentary",
+      "edition": "William of Alton’s commentary on the book of Lamentations",
+      "url": "https://www.academia.edu/47666443/William_of_Altons_commentary_on_the_book_of_lamentations",
+      "query": "Edition with manuscript discussion distinguishes Alton and Middleton; comparative discussion includes exposition of 5:1. Similar Dominican author names do not establish multiple surviving works.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "lux",
+      "title": "Brepols, table of actual edited works",
+      "edition": "William of Luxi, Prologus super Threnos, ed. A. T. Sulavik",
+      "url": "https://www.brepols.net/products/IS-9782503051918-1",
+      "query": "The volume edits full postils on Baruch and Jonah and several separately titled prologues, including Lamentations. The editor’s full Lamentations body is not promised by the volume.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "oliv",
+      "title": "Bibliothèque nationale de France",
+      "edition": "Marco Bartoli, Rome (1991), Nuovi studi storici 12",
+      "url": "https://catalogue.bnf.fr/ark:/12148/cb35544781g",
+      "query": "The text of Olivi’s exegesis is Latin. The editor and Italian cover title do not indicate an English text.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "rol",
+      "title": "Michael Van Dussen, edition and translation",
+      "edition": "Liverpool University Press, 2020 / paperback 2023",
+      "url": "https://www.liverpooluniversitypress.co.uk/doi/book/10.3828/9781789621549",
+      "query": "This English edition accompanies the critical Latin. The editor collated the Oxford, Dublin and Prague witnesses with the historic Cologne print.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "rol-ed",
+      "title": "Editor’s own University bibliography",
+      "edition": "Richard Rolle: On Lamentations. A Critical Edition with Translation and Commentary",
+      "url": "https://www.mcgill.ca/english/staff/michael-van-dussen",
+      "query": "Michael Van Dussen identifies the original publication and paperback issue. Rolle’s Latin mysticism here differs from his English Psalter.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "lap",
+      "title": "Universidad Pontificia de Salamanca, print catalogue",
+      "edition": "Cornelius a Lapide, Antwerp, J. Meursius [1654], pp.563–924 across the constituent titles",
+      "url": "https://catalogo.upsa.es/cgi-bin/koha/opac-detail.pl?biblionumber=1006774",
+      "query": "The title distinguishes Jeremiah, Lamentations and Baruch. The given pagination describes the physical item, not Lamentations alone.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "lap-en",
+      "title": "Lapide.org, English chapter",
+      "edition": "Chapter III, including Lam 3:1–66",
+      "url": "https://lapide.org/29_threni_03.html",
+      "query": "The opening distinguishes the Jewish people as a speaker and the grief of Jeremiah himself, using 3:1 and 3:14. The text here is modern English.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "lap-rights",
+      "title": "Lapide.org, publisher’s translation and rights statement",
+      "edition": "Modern Claude translation of Cornelius a Lapide",
+      "url": "https://lapide.org/",
+      "query": "The publisher declares public-domain English and names Claude. It does not identify this as the historical Mossman English.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "den",
+      "title": "Denis the Carthusian, English-edition project",
+      "edition": "An Exposition of Lamentations; catalogue of the Opera omnia",
+      "url": "https://denisthecarthusian.org/",
+      "query": "The project lists Jeremiah, Lamentations and Baruch separately and explicitly labels the Lamentations English a future translation.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "cal",
+      "title": "Austrian National Library, historical printed volume",
+      "edition": "Calmet, Jérémie et Baruch, Paris: Pierre Emery, 1714",
+      "url": "https://books.google.com/books?id=Er1dAAAAcAAJ",
+      "query": "The host groups the French commentary under Jeremiah and Baruch. The title alone cannot fix Lamentations’ exact page boundaries.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "cal-rest",
+      "title": "e-rara, historical printed reference to Calmet’s explicit preface",
+      "edition": "Préface sur les Lamentations de Jérémie, cited from Calmet",
+      "url": "https://www.e-rara.ch/nep_r/content/pagetext/787051",
+      "query": "The older printed discussion explicitly cites Calmet’s preface on when Jeremiah composed the laments, supplying constituent-level confirmation.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "cast",
+      "title": "UNAM, preserved printed volume",
+      "edition": "Cristóbal de Castro, Commentariorum in Ieremiae prophetias, lamentationes, et Baruch libri sex; Mainz 1616",
+      "url": "https://bibpatrimoniales.iib.unam.mx/Record/000004752",
+      "query": "The 527-page Latin volume names Lamentations in addition to Jeremiah and Baruch and links two 1609 holdings.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "del",
+      "title": "Biblioteca Virtual Miguel de Cervantes, full imprint collation",
+      "edition": "Martín del Río, Commentarius litteralis in Threnos (Lyon, 1608)",
+      "url": "https://cervantesvirtual.com/portales/editores_editoriales_iberoamericanos/obra-visor/anales-de-literatura-espanola--2/html/025e4a3a-82b2-11df-acc7-002185ce6064_22.html",
+      "query": "Horace Cardon’s print contains prefatory permissions, text pp.1–250 and separately unnumbered indices.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "pinto",
+      "title": "Bizkaia heritage library, digitized holding",
+      "edition": "Heitor Pinto, Coimbra: António de Mariz, 1579",
+      "url": "https://liburutegibiltegi.bizkaia.eus/handle/20.500.11938/69448",
+      "query": "Daniel, Lamentations and Nahum have separate title pages. The physical copy’s misfoliation needs collation before transcription.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "agel",
+      "title": "Historical Roman printing, digitized",
+      "edition": "Antonio Agelli, Rome, Francesco Zanetti, 1589",
+      "url": "https://books.google.com/books?id=hgCLjq4F3eAC",
+      "query": "The title distinguishes a collection from Greek authors and Agelli’s own exposition on the same book. A source assessor should enumerate and attribute each separately.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "tail",
+      "title": "Radboud, Franciscan authors’ edition catalogue",
+      "edition": "Noël Taillepied, Paris: Jean Parant, 1582; BnF A.11510",
+      "url": "https://franciscanauthors.rich.ru.nl/franautn.htm",
+      "query": "The work covers the first two laments with an allegorical reading of the Church. The neighboring Paris 1583 volume and the remaining biblical chapters do not belong to this notice.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "borj",
+      "title": "Universidad de Huelva, digitized book record",
+      "edition": "San Francisco de Borja, Sobre los trenos o lamentaciones de Jeremías, ed. Luis Gómez Canseco",
+      "url": "https://books.google.com/books?id=Rm81DAAAQBAJ",
+      "query": "The Spanish prose work was composed ca. 1556–1557 for teaching and preaching. The historical author differs from the 17th-century Prince of Esquilache who composed verse paraphrases.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "borj-ms",
+      "title": "Luis Gómez Canseco, critical text and manuscript discussion",
+      "edition": "Declaración de los Trenos, Huelva 2014",
+      "url": "https://www.academia.edu/44933077/",
+      "query": "An older manuscript attribution to Benito Arias Montano concerns the copy and the mixed codex, not a safe independent author identification. The editor compares the manuscripts and explains the attribution to Borja.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "veig",
+      "title": "UNAM, historical collection",
+      "edition": "Tomás da Veiga OFM, Consideraçoes literais, morais e allegoricas",
+      "url": "https://bibpatrimoniales.iib.unam.mx/Record/000014926",
+      "query": "Portuguese literary, moral and allegorical meditations on the Threnos. The work needs passage-level inspection to distinguish exegesis from general devotional advice.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "san",
+      "title": "Bibliographical Society, British cathedral holdings",
+      "edition": "S195, Gaspar Sánchez, Lyon: Horace Cardon, 1618",
+      "url": "https://djsdocs.bibsoc.org.uk/cathlibs/vol2/bibs.pdf#page=12",
+      "query": "The item specifically calls its Lamentations constituent a poetic paraphrase, distinct from the commentary on Jeremiah and explanation of Psalm 136. Treat this as a comparator until substantive separate commentary is located.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "accs",
+      "title": "InterVarsity Press",
+      "edition": "Jeremiah, Lamentations, ACCS OT XII, ed. Dean O. Wenthe (2009)",
+      "url": "https://ivpress.com/jeremiah-lamentations",
+      "query": "A modern English anthology of attributed excerpts. Each item requires its own original author, selection, translator and license; the whole volume cannot count as a complete ancient commentary.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "ogvia",
+      "title": "Via Patrum, third English reader",
+      "edition": "Klostermann Greek, 118 digital reading units",
+      "url": "https://viapatrum.org/works/origen-lamentations-fragments/",
+      "query": "The publisher labels its AI-assisted English an unchecked early edition. The 118 reading sections should be reconciled to the Greek and kept separate from the other English witnesses.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "olytlg",
+      "title": "Thesaurus Linguae Graecae digital text, Documenta Catholica Omnia",
+      "edition": "PG 93, Lamentations, digital §§1–811",
+      "url": "https://www.documentacatholicaomnia.eu/02g/0900-1000,_Olympiodus_Alexandrinus_Diaconus,_Commentarii_in_Lamentationes,_MGR.pdf",
+      "query": "The Greek has five chapter headings at §§1, 215, 394, 580 and 738. §§802–811 take up Lam 5:19–21, ending on renewal in 5:21. TLG expressly granted this host permission to post the digital text; that permission establishes no general republication right.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "pec-print",
+      "title": "Quaracchi, digitized original pages",
+      "edition": "Tome VII (1895), prolegomena XIII–XIV, and p.605 half-title",
+      "url": "https://archive.org/details/operaomnia07bona/page/n18/mode/2up",
+      "query": "The actual editors favor Pecham on external evidence, including the Prague manuscript; the Paris witness leaves the name blank. The appendix half-title at leaf n628 groups two works of doubtful attribution.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "pec-end",
+      "title": "Quaracchi, last printed page",
+      "edition": "VII (1895), p.651, last native section 22",
+      "url": "https://archive.org/details/operaomnia07bona/page/n674/mode/1up",
+      "query": "Commentary on Lam 4:22 and the Latin explicit follow 4:18–21 on this page. The commentary has no fifth chapter; its final words agree with both manuscripts described on prefatory page XIV.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "fig",
+      "title": "Universidad de Guanajuato, Fondo Conventos, printed copy",
+      "edition": "Pedro de Figueiró, Lyon 1598 (colophon 1596), 583 pages and 24 leaves",
+      "url": "https://www.adabi.org.mx/vufind/Record/1144618",
+      "query": "This Latin volume names the commentaries on Lamentations and Malachi. Distinct title and colophon dates and ownership marks are recorded for this copy; the book as a whole has the given collation.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "que",
+      "title": "Biblioteca Virtual de Andalucía, actual historical print",
+      "edition": "Francisco de Quevedo, Lágrimas de Jeremías castellanas, opening on image 489",
+      "url": "https://www.bibliotecadigitaldeandalucia.es/catalogo/es/catalogo_imagenes/grupo.do?path=1001500&posicion=489&presentacion=pagina",
+      "query": "The heading of Quevedo’s work identifies a Spanish account of Hebrew wording with paraphrases and comments. This is independent of Borgia’s prose and Esquilache’s verse.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "que-study",
+      "title": "CSIC, primary comparative analysis",
+      "edition": "Quevedo hebraísta? Lágrimas de Hieremías castellanas",
+      "url": "https://sefarad.revistas.csic.es/index.php/sefarad/article/view/560",
+      "query": "The investigators distinguish the literal Spanish rendering of the first lament, the use of the Ferrara Bible and Quevedo’s independent commentary. Only chapter 1 is established here.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "psj",
+      "title": "Migne, digitized print catalogue",
+      "edition": "Auctor incertus, PL 25, 787A–792D",
+      "url": "https://migne.app/scripture/commentaries/",
+      "query": "The short text on Lamentations printed after Latin Origen materials is catalogued under an uncertain name. King’s edition and other textual studies identify its first-lament scope.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "lux-troyes",
+      "title": "Troyes, médiathèque Jacques-Chirac; Catalogue collectif de France",
+      "edition": "Ms 635 (old Clairvaux E 35), fourteenth century, 161 folios in whole",
+      "url": "https://ccfr.bnf.fr/portailccfr/jsp/index_view_direct_anonymous.jsp?record=eadcgm%3AEADC%3AD02A12179",
+      "query": "The digitized manuscript catalogue places Jeremiah, Lamentations and Baruch together under Guillelmus de Lexovio and indexes Guillaume de Luxi. A title for the whole codex does not delimit the Lamentations portion.",
+      "checked_on": "2026-12-03"
+    }
+  ],
+  "catalogue_leads": [
+    {
+      "token": "Lam",
+      "author": "Pedro de Figueiró",
+      "title": "Commentarii in Lamentationes Hieremiae prophetae",
+      "source_ids": [
+        "fig"
+      ],
+      "bibliographic_locator": "Lyon 1598 with 1596 colophon, in the same volume as his Malachi commentary.",
+      "coverage_basis": "The surviving Guanajuato copy explicitly names the book and author.",
+      "identity_limit": "The complete physical volume includes two constituents. The Lamentations range and internal chapter numbers require inspection.",
+      "next_action": "Inspect the first and last Lamentations leaves and printed lemmata. Check earlier printings and independently credited English translations.",
+      "rights_limit": "Bibliographic discovery. Check manuscript images, digital transcription, critical apparatus and each translation independently before reuse."
+    },
+    {
+      "token": "Lam",
+      "author": "Francisco de Quevedo",
+      "title": "Lágrimas de Jeremías castellanas",
+      "source_ids": [
+        "que",
+        "que-study"
+      ],
+      "bibliographic_locator": "Spanish paraphrase and commentary, Lam 1; historical printed works, image 489.",
+      "coverage_basis": "Quevedo comments on his Hebrew readings and other versions in addition to translating.",
+      "identity_limit": "The source does not attest a complete five-chapter commentary or any English version. Keep the literal biblical translation apart from his exegesis.",
+      "next_action": "Inspect individual verses, record the author’s complete commentarial units, and locate manuscript and independently eligible English controls before intake.",
+      "rights_limit": "Bibliographic discovery. Check manuscript images, digital transcription, critical apparatus and each translation independently before reuse."
+    },
+    {
+      "token": "Lam",
+      "author": "Origen",
+      "title": "Fragmenta in Lamentationes",
+      "source_ids": [
+        "og",
+        "og2",
+        "ogprint",
+        "ogen",
+        "ogcre",
+        "ogen2",
+        "ogvia"
+      ],
+      "bibliographic_locator": "Klostermann (1901), pp. 235–279; TLG 2042.011 and 2042.012.",
+      "coverage_basis": "The 118 prophet-chain entries and 1 Octateuch-chain piece have distinct TEI expressions and a single modern-English reader. The 118th gives the lemma Lam 4:22.",
+      "identity_limit": "No continuous original or commentary on every verse survives in this witness. Fragment 119 in the modern reader is an editorial renumbering of the separate Octateuch item.",
+      "next_action": "Obtain both pinned TEI expressions and the historical print. Distinguish the author, catena excerptor and later translators; reconcile AI English to the printed words and verify all natural ranges.",
+      "rights_limit": "The Leipzig Greek is CC BY-SA 4.0. SermonIndex declares CC BY-SA 4.0 specifically for its AI-assisted translation, despite a general noncommercial site footer. Retain the specific notice and independently review any conflicting term. Catholic Library’s displayed English requires its own rights and translator check."
+    },
+    {
+      "token": "Lam",
+      "author": "Theodoret of Cyrus",
+      "title": "Commentarius in Ieremiam, Baruch et Lamentationes",
+      "source_ids": [
+        "the",
+        "the-last",
+        "hill"
+      ],
+      "bibliographic_locator": "PG 81, 779D–806C; Sophia 201.1–204.21, human English in Hill, pp.181–196.",
+      "coverage_basis": "40 paired Sophia entries directly address Lam 1–4. The last section comments on two verses. The Holy Cross volume separately identifies Lamentations.",
+      "identity_limit": "The digital chapter numbers are not biblical chapters. Lam 5, the book of Baruch, and the Letter of Jeremiah cannot be inferred as Lamentations coverage.",
+      "next_action": "Acquire the historical Greek and separately licensed digital English; verify the forty bodies and their ranges against print. Establish the exact boundary independently in the licensed Hill expression.",
+      "rights_limit": "Sophia’s English is its CC0 AI expression; the protected Hill translation was not used by Sophia."
+    },
+    {
+      "token": "Lam",
+      "author": "Olympiodorus of Alexandria",
+      "title": "Fragmenta in Ieremiam et Threnos",
+      "source_ids": [
+        "oly",
+        "olytlg",
+        "ghis"
+      ],
+      "bibliographic_locator": "CPG 7456, Migne PG 93, 725–761, ex Ghisleri’s 1623 catena.",
+      "coverage_basis": "The Lamentations excerpts are a separately catalogued work constituent.",
+      "identity_limit": "A pooled legacy title can also contain Jeremiah, Baruch and the Letter of Jeremiah. The source treats chapters 1–5 but lacks a closing lemma for 5:22. TLG’s specific authorization to another site does not cover reuse here.",
+      "next_action": "Collate the 1623 Greek and PG attributive rubrics against manuscripts. Investigate English with explicit attribution per fragment; no whole version established.",
+      "rights_limit": "Bibliographic discovery. Check manuscript images, digital transcription, critical apparatus and each translation independently before reuse."
+    },
+    {
+      "token": "Lam",
+      "author": "Michele Ghisleri",
+      "title": "Greek and Latin catena on Lamentations (In Jeremiam prophetam commentarii)",
+      "source_ids": [
+        "ghis",
+        "con",
+        "oly"
+      ],
+      "bibliographic_locator": "Lyon 1623, collected Hebrew-prophet material including the Lam/Bar chain.",
+      "coverage_basis": "The historical carrier includes a manuscript-based Greek chain and a gathering from printed authors.",
+      "identity_limit": "Separate Ghisleri’s contributions from independently transmitted named scholia. The host’s eight homilies of Origen are not the Lamentations fragments.",
+      "next_action": "Locate the volume and folios of each chain and identify the compiler, editor, original authority and lemma for each entry.",
+      "rights_limit": "Bibliographic discovery. Check manuscript images, digital transcription, critical apparatus and each translation independently before reuse."
+    },
+    {
+      "token": "Lam",
+      "author": "Ephrem the Syrian",
+      "title": "Scholia on Lamentations transmitted in the Catena Severi",
+      "source_ids": [
+        "eph",
+        "ephp",
+        "ephms"
+      ],
+      "bibliographic_locator": "Lamy II (1886), cols.215–228, Add. 12,144 and related Severus witnesses.",
+      "coverage_basis": "The older Syriac and Latin edition names a Lamentations constituent where the collection describes Ephrem as a principal authority.",
+      "identity_limit": "The source is a mixed ninth-century compilation; neither an autograph nor attribution of every sentence to Ephrem follows. This is not a hymn cycle or an English translation.",
+      "next_action": "Read the full Syriac rubrics, compare the Roman edition and both manuscript witnesses; test attribution at the level of each excerpt. Identify English independently.",
+      "rights_limit": "Bibliographic discovery. Check manuscript images, digital transcription, critical apparatus and each translation independently before reuse."
+    },
+    {
+      "token": "Lam",
+      "author": "Rabanus Maurus",
+      "title": "Expositio super Jeremiam prophetam libri viginti",
+      "source_ids": [
+        "raban",
+        "rabms",
+        "rabcrit"
+      ],
+      "bibliographic_locator": "PL 111, 1181C–1272C, original books XVIII, XIX and XX; Gamberini’s 2017 critical edition.",
+      "coverage_basis": "Rabanus himself announces the transition to Lamentations in XVIII and discusses how the Latin tradition counted the book.",
+      "identity_limit": "The older book-XX-only lead omits the preceding two books. The earlier Jerome, short anonymous PL 25 piece and widely copied three-book epitome must be distinguished by the actual text.",
+      "next_action": "Acquire the complete Rabanus host or establish boundaries for its Lamentations constituent. Compare full witnesses against Gamberini’s recension evidence before indexing or seeking English.",
+      "rights_limit": "Bibliographic discovery. Check manuscript images, digital transcription, critical apparatus and each translation independently before reuse."
+    },
+    {
+      "token": "Lam",
+      "author": "Anonymous Latin epitomator of Rabanus",
+      "title": "Expositio in Lamentationibus Hieremiae prophetae (Pseudo-Jerome)",
+      "source_ids": [
+        "rabcrit",
+        "rabms"
+      ],
+      "bibliographic_locator": "Gamberini’s separately identified abridgment in the manuscript tradition of Rabanus.",
+      "coverage_basis": "The edition distinguishes reworkings under Jerome from Rabanus’ own exposition. Klosterneuburg’s catalogue registers a three-book excerpt under both names.",
+      "identity_limit": "A catalogue double heading alone is insufficient to identify any one copy as the abridgment or to distinguish all three-book recensions.",
+      "next_action": "Use the editor’s witness list and textual variants to identify copies of this recension; preserve anonymous attribution and comparison with the full text.",
+      "rights_limit": "Bibliographic discovery. Check manuscript images, digital transcription, critical apparatus and each translation independently before reuse."
+    },
+    {
+      "token": "Lam",
+      "author": "Anonymous Latin commentator (Pseudo-Jerome)",
+      "title": "In Lamentationes Jeremiae (PL 25)",
+      "source_ids": [
+        "psj",
+        "hugv"
+      ],
+      "bibliographic_locator": "PL 25, 787A–792D, brief exposition on chapter 1.",
+      "coverage_basis": "The transmitted print carries a discrete and short treatment under doubtful attribution.",
+      "identity_limit": "Do not combine it with Rabanus’ three-book tradition under Jerome or with Jerome’s genuine unfinished six-book commentary on the prophecy.",
+      "next_action": "Inspect all printed lemmata in the PD facsimile and identify manuscript evidence and English independently.",
+      "rights_limit": "Bibliographic discovery. Check manuscript images, digital transcription, critical apparatus and each translation independently before reuse."
+    },
+    {
+      "token": "Lam",
+      "author": "Paschasius Radbertus",
+      "title": "Expositio in Lamentationes Hieremiae libri quinque",
+      "source_ids": [
+        "pas",
+        "pas-pl"
+      ],
+      "bibliographic_locator": "Paulus, CCCM 85; PL 120, 1059C–1256B.",
+      "coverage_basis": "Five source books with distinct prologues and a letter. A special address to Odilmannus and the bride image secure the print identity.",
+      "identity_limit": "The redacted Gloss and William’s later paraphrase are independently authored textual works.",
+      "next_action": "Acquire the historical Latin; enumerate its five internal structures and distinguish introductory from Scripture-bearing prose. Check complete human English separately.",
+      "rights_limit": "Bibliographic discovery. Check manuscript images, digital transcription, critical apparatus and each translation independently before reuse."
+    },
+    {
+      "token": "Lam",
+      "author": "Gilbert the Universal",
+      "title": "Glossa ordinaria in Lamentationes Ieremie prophete",
+      "source_ids": [
+        "gl",
+        "gl-ms",
+        "gl-rusch"
+      ],
+      "bibliographic_locator": "Andrée 2005, Prothemata et Liber I; Sorbonne 156, ff.115r–163r.",
+      "coverage_basis": "Gilbert’s larger work, two textual recensions and a partial modern English translation have independent evidence.",
+      "identity_limit": "Printed Rusch gloss layouts omit or rearrange source contents. The publisher’s English covers only the material edited, not all five books.",
+      "next_action": "Compare the manuscript first recension with the redacted gloss. Track the English prothemata and book I separately; search for further English.",
+      "rights_limit": "Bibliographic discovery. Check manuscript images, digital transcription, critical apparatus and each translation independently before reuse."
+    },
+    {
+      "token": "Lam",
+      "author": "Guibert of Nogent",
+      "title": "Tropologiae in prophetis (Lamentations)",
+      "source_ids": [
+        "gui",
+        "guist",
+        "gl"
+      ],
+      "bibliographic_locator": "BnF Latin 2502, prologue f.68r; PL 156, 449D–488C.",
+      "coverage_basis": "The decorated manuscript and print distinguish the Lamentations section of his wider prophetic work.",
+      "identity_limit": "This constituent does not include the entire text on Hosea and Amos.",
+      "next_action": "Locate the full historical print, verify opening and closing folios in the supervising scriptorium’s copy, and investigate English.",
+      "rights_limit": "Bibliographic discovery. Check manuscript images, digital transcription, critical apparatus and each translation independently before reuse."
+    },
+    {
+      "token": "Lam",
+      "author": "Rupert of Deutz",
+      "title": "De sancta Trinitate et operibus eius (XXIX.12–89, on Lamentations)",
+      "source_ids": [
+        "con",
+        "gl"
+      ],
+      "bibliographic_locator": "Haacke, CCCM 23, book XXIX.12–89; PL 167, 1375–1420.",
+      "coverage_basis": "The title of book XXIX names Jeremiah but most of the book expounds Lamentations.",
+      "identity_limit": "XXIX.1–11 concern the book of Jeremiah itself. The preface and numbered divisions cannot be converted to biblical verses without reading the lemmata.",
+      "next_action": "Obtain the complete public-domain volume and verify 12–89 against the printed critical divisions; identify any English expression.",
+      "rights_limit": "Bibliographic discovery. Check manuscript images, digital transcription, critical apparatus and each translation independently before reuse."
+    },
+    {
+      "token": "Lam",
+      "author": "Hugh of Saint Victor",
+      "title": "Super Lamentationes (traditionally attributed)",
+      "source_ids": [
+        "hugv",
+        "hughdis",
+        "hugven"
+      ],
+      "bibliographic_locator": "PL 175, 255D–322B, on Lam 1:1–3 and chapter 2.",
+      "coverage_basis": "Both historical print and modern editorial work establish a commentary with restricted coverage; Wroot offers Latin and English.",
+      "identity_limit": "Moore contested the unitary Hugh attribution. The copy tradition or a probable base text does not identify the authors of every layer.",
+      "next_action": "Collate the historical text against manuscripts and the partial critical edition. Evaluate provenance and editorial additions before author admission.",
+      "rights_limit": "The printed Latin and Wroot’s digital English require different rights decisions. The site labels its English/structured text CC BY-NC 4.0; record access as reading evidence."
+    },
+    {
+      "token": "Lam",
+      "author": "William of Malmesbury",
+      "title": "Liber super explanationem Lamentationum Ieremiae prophetae",
+      "source_ids": [
+        "wil",
+        "wilen",
+        "gl"
+      ],
+      "bibliographic_locator": "Cotton Tiberius A XII, ff.1r–44r; CCCM 244 (2011); Winterbottom English.",
+      "coverage_basis": "The editor identifies William as an independent adapter and rewriter of Paschasius.",
+      "identity_limit": "Modern English and first full modern Latin print have their own rights. Historical uncertainty about the title does not invalidate the later critical edition.",
+      "next_action": "Compare the manuscript to the edited complete work and check whether any eligible English is independent of Winterbottom.",
+      "rights_limit": "Bibliographic discovery. Check manuscript images, digital transcription, critical apparatus and each translation independently before reuse."
+    },
+    {
+      "token": "Lam",
+      "author": "William of Flay",
+      "title": "Expositio in Lamentationes Ieremiae",
+      "source_ids": [
+        "gl"
+      ],
+      "bibliographic_locator": "Paris, BnF lat.575, ff.1–123, identified by the critical editor of Gilbert.",
+      "coverage_basis": "Andrée specifies a twelfth-century copy under Guillaume de Flay.",
+      "identity_limit": "The similar given name does not identify the separate William of Malmesbury, William of Alton, or William of Luxi.",
+      "next_action": "Locate a direct catalogue and images, corroborate the attribution and actual bounds, then investigate reusable original and English.",
+      "rights_limit": "Bibliographic discovery. Check manuscript images, digital transcription, critical apparatus and each translation independently before reuse."
+    },
+    {
+      "token": "Lam",
+      "author": "Hervaeus of Bourg-Dieu",
+      "title": "Commentary on Lamentations",
+      "source_ids": [
+        "gl",
+        "hugv"
+      ],
+      "bibliographic_locator": "Paris, BnF lat.11562, beginning f.86, RB 3261.",
+      "coverage_basis": "Andrée reports ff.86–114 in a seventeenth-century copy. The King’s editor cites a conflicting terminal f.144 from Stegmüller without seeing the manuscript.",
+      "identity_limit": "The end folio is unresolved and must not be taken as a verified bound.",
+      "next_action": "Request or locate the catalogue or images and inspect the explicit; confirm the prospective English independently.",
+      "rights_limit": "Bibliographic discovery. Check manuscript images, digital transcription, critical apparatus and each translation independently before reuse."
+    },
+    {
+      "token": "Lam",
+      "author": "Peter the Chanter",
+      "title": "Abbreviation of the Gloss on Lamentations (attributed)",
+      "source_ids": [
+        "gl",
+        "gl-rusch"
+      ],
+      "bibliographic_locator": "London, BL Royal 2 C VIII, ff.174–185; association with RB 6487.",
+      "coverage_basis": "Andrée describes this as an abridgment combining interlinear and marginal material and cites the closing attribution to Gilbert as organizer.",
+      "identity_limit": "Do not assign Gilbert’s complete gloss to the abbreviator or treat all copies as signed Peter.",
+      "next_action": "Read the codex and compare the abridgment against the longer Gilbert tradition. Review author standing and English separately.",
+      "rights_limit": "Bibliographic discovery. Check manuscript images, digital transcription, critical apparatus and each translation independently before reuse."
+    },
+    {
+      "token": "Lam",
+      "author": "Stephen Langton",
+      "title": "In Lamentationes",
+      "source_ids": [
+        "lang"
+      ],
+      "bibliographic_locator": "Durham, Cathedral Library A.I.7 f.170r, section F(m).",
+      "coverage_basis": "A separate brief catalogued work by Langton shares this folio with the beginning of Ezekiel.",
+      "identity_limit": "The preceding exposition of the alphabet must not be silently absorbed into Langton’s Lamentations.",
+      "next_action": "Inspect the digitized folio; seek a fuller independent manuscript and English. Record completeness only after comparison.",
+      "rights_limit": "Bibliographic discovery. Check manuscript images, digital transcription, critical apparatus and each translation independently before reuse."
+    },
+    {
+      "token": "Lam",
+      "author": "Nicholas of Lyra",
+      "title": "Postilla litteralis super Threnos",
+      "source_ids": [
+        "nick"
+      ],
+      "bibliographic_locator": "TM 439 II, ff.181r–183v, RB 5875.",
+      "coverage_basis": "The separate manuscript incipit and explicit delimit the literal postil.",
+      "identity_limit": "Three generic or variant historical harvest strings are not three independent texts, and the moral postil remains separate.",
+      "next_action": "Acquire independently licensed original-language witnesses, collate the five chapters and research English.",
+      "rights_limit": "Bibliographic discovery. Check manuscript images, digital transcription, critical apparatus and each translation independently before reuse."
+    },
+    {
+      "token": "Lam",
+      "author": "Nicholas of Lyra",
+      "title": "Postilla moralis super Threnos",
+      "source_ids": [
+        "nickm"
+      ],
+      "bibliographic_locator": "BAV, Pal. lat.116 ff.179vb–183rb; RB 5952.",
+      "coverage_basis": "The prophetic moral compilation separately enumerates Lamentations between Jeremiah and Ezekiel.",
+      "identity_limit": "The literal commentary in TM 439 has a different RB number, approach and manuscript.",
+      "next_action": "Read the exact folios, compare to the printed Moralia and research a separately identified English translation.",
+      "rights_limit": "Bibliographic discovery. Check manuscript images, digital transcription, critical apparatus and each translation independently before reuse."
+    },
+    {
+      "token": "Lam",
+      "author": "Hugh of Saint-Cher",
+      "title": "Postilla super Threnos",
+      "source_ids": [
+        "hugc"
+      ],
+      "bibliographic_locator": "IRHT Hugonis postilla ed. Venice 1703, book 35; chapters 1–5.",
+      "coverage_basis": "A separately accessible Lamentations section of the comprehensive postils.",
+      "identity_limit": "Variants in the prior queue include book titles and the parent Postillae in universa Biblia. Do not inherit all chapter content or author credits from a glossed Bible.",
+      "next_action": "Collate chapter and commentary text with an early printing, separating biblical lemma, gloss and editor; seek English.",
+      "rights_limit": "Bibliographic discovery. Check manuscript images, digital transcription, critical apparatus and each translation independently before reuse."
+    },
+    {
+      "token": "Lam",
+      "author": "Albert the Great",
+      "title": "Postilla super Threnos",
+      "source_ids": [
+        "alb"
+      ],
+      "bibliographic_locator": "Ruth Meyer’s 2019 Latin Super Threnos, published with Super Baruch.",
+      "coverage_basis": "A dedicated work-level BnF authority corroborates the variants and separates the two constituents.",
+      "identity_limit": "The 2019 edition is not a PD transcription; historical print, translation and modern commentary remain separate.",
+      "next_action": "Locate an earlier reusable Latin edition and compare its range to the critical edition; search for independently credited English.",
+      "rights_limit": "Bibliographic discovery. Check manuscript images, digital transcription, critical apparatus and each translation independently before reuse."
+    },
+    {
+      "token": "Lam",
+      "author": "Thomas Aquinas",
+      "title": "In Threnos Ieremiae expositio",
+      "source_ids": [
+        "aq",
+        "aqidx",
+        "aqen",
+        "aqen2"
+      ],
+      "bibliographic_locator": "Corpus Thomisticum Latin; Reilly English without proem; Foudy English, Aquinas Institute 31.",
+      "coverage_basis": "The separate translators of the Jeremiah and Lamentations works are explicitly credited.",
+      "identity_limit": "The Corpus puts this cursory Lamentations commentary among works of disputed authenticity. Aquinas Institute publishes under Thomas. A title match does not resolve the disagreement.",
+      "next_action": "Inspect source-critical and manuscript arguments; collate the original and mark each English translation’s individual coverage and rights before considering admission.",
+      "rights_limit": "Bibliographic discovery. Check manuscript images, digital transcription, critical apparatus and each translation independently before reuse."
+    },
+    {
+      "token": "Lam",
+      "author": "John Pecham",
+      "title": "Expositio Threnorum Ieremiae prophetae",
+      "source_ids": [
+        "pec",
+        "pec-print",
+        "pec-end",
+        "pec-ms",
+        "pec-d"
+      ],
+      "bibliographic_locator": "Quaracchi, Opera omnia VII (1895), appendix pp.607–651; Peltier X (1867), pp.138–206.",
+      "coverage_basis": "The printer’s judgment, manuscript rubric and DMLBS independently favor the Archbishop of Canterbury. Wroot provides a bilingual reading of the four capitula.",
+      "identity_limit": "Historical printing inside Bonaventure’s Opera is not evidence that Bonaventure wrote this work; the authentic/separate Wisdom question concerns a different text and volume.",
+      "next_action": "Inspect the Quaracchi preface and whole Latin, collate the two manuscripts, and establish an eligible original and separately cleared English.",
+      "rights_limit": "The historical print is public domain. Wroot’s 2026 English/structured text is CC BY-NC 4.0, usable as a reading control subject to its terms."
+    },
+    {
+      "token": "Lam",
+      "author": "William of Alton",
+      "title": "Postil on Lamentations",
+      "source_ids": [
+        "alton"
+      ],
+      "bibliographic_locator": "Timothy Bellamah, critical text of William of Alton’s Lamentations.",
+      "coverage_basis": "The scholarly Latin edition discusses both the attributed name and the fifth lament.",
+      "identity_limit": "William of Middleton’s name in older records cannot independently establish a second commentary, and the Wisdom work filed under Bonaventure requires separate identification.",
+      "next_action": "Compare the edition and manuscript evidence before crediting specific loci and investigating English.",
+      "rights_limit": "Bibliographic discovery. Check manuscript images, digital transcription, critical apparatus and each translation independently before reuse."
+    },
+    {
+      "token": "Lam",
+      "author": "William of Luxi",
+      "title": "Prologus super Threnos",
+      "source_ids": [
+        "lux",
+        "pec-ms",
+        "lux-troyes"
+      ],
+      "bibliographic_locator": "A. T. Sulavik, ed.; a separately titled constituent in CCCM 219. The broader manuscript exposition is catalogued in Troyes 635.",
+      "coverage_basis": "The printed Lamentations prologue and relationship to a passage in Pecham’s introduction are independently documented.",
+      "identity_limit": "The surrounding complete postils concern Baruch and Jonah. Verify the remainder of the Lamentations work in manuscript.",
+      "next_action": "Inspect the Lamentations section of Troyes 635, including the prologue and the transition to Baruch, compare the incipit to the edited prologue and the wording shared with Pecham, and investigate English.",
+      "rights_limit": "Bibliographic discovery. Check manuscript images, digital transcription, critical apparatus and each translation independently before reuse."
+    },
+    {
+      "token": "Lam",
+      "author": "Peter John Olivi",
+      "title": "Postilla super Lamentationes Ieremie prophete",
+      "source_ids": [
+        "oliv"
+      ],
+      "bibliographic_locator": "Marco Bartoli, Rome 1991, Nuovi studi storici 12.",
+      "coverage_basis": "A primary bibliographical record identifies the Latin Lamentations text.",
+      "identity_limit": "An Italian title of the critical edition does not establish an Italian or English translation of the commentary. Evaluate author/work standing independently.",
+      "next_action": "Identify a manuscript underlying Bartoli, separate prologue and readings, and look for any English witnesses.",
+      "rights_limit": "Bibliographic discovery. Check manuscript images, digital transcription, critical apparatus and each translation independently before reuse."
+    },
+    {
+      "token": "Lam",
+      "author": "Richard Rolle",
+      "title": "Super Threnos Jeremiae",
+      "source_ids": [
+        "rol",
+        "rol-ed"
+      ],
+      "bibliographic_locator": "Michael Van Dussen, ed./trans., Liverpool 2020, five chapters.",
+      "coverage_basis": "The Latin edition collates distinct manuscript and historical print controls and includes a named modern English translation.",
+      "identity_limit": "A different book of Rolle’s in English does not establish an earlier English version of Super Threnos.",
+      "next_action": "Inspect early Latin print alongside the critical edition; record Van Dussen as modern human translator and check for any earlier translation.",
+      "rights_limit": "Bibliographic discovery. Check manuscript images, digital transcription, critical apparatus and each translation independently before reuse."
+    },
+    {
+      "token": "Lam",
+      "author": "Cornelius a Lapide",
+      "title": "Commentarius in Threnos Ieremiae",
+      "source_ids": [
+        "lap",
+        "lap-en",
+        "lap-rights"
+      ],
+      "bibliographic_locator": "Antwerp 1654 historical volume, with modern English at Lapide.org.",
+      "coverage_basis": "The third English chapter treats individual expressions through Lam 3. The original volume makes the prophetic constituents explicit.",
+      "identity_limit": "The broader series title and English New Testament translation do not identify a specific Old Testament language witness.",
+      "next_action": "Locate the Latin source endpoints, and verify all five English pages, the prolegomena and their AI attribution against the original.",
+      "rights_limit": "Bibliographic discovery. Check manuscript images, digital transcription, critical apparatus and each translation independently before reuse."
+    },
+    {
+      "token": "Lam",
+      "author": "Denis the Carthusian",
+      "title": "Enarratio in Threnos Ieremiae",
+      "source_ids": [
+        "den"
+      ],
+      "bibliographic_locator": "Opera omnia, scriptural expositions; Lamentations separately listed by the active translation project.",
+      "coverage_basis": "The publisher distinguishes this title from both Jeremiah and Baruch.",
+      "identity_limit": "Its English is expressly future, so a website title is not a held or published English text.",
+      "next_action": "Find the Carthusian Latin volume and its own Lamentations page range; check historical English independently.",
+      "rights_limit": "Bibliographic discovery. Check manuscript images, digital transcription, critical apparatus and each translation independently before reuse."
+    },
+    {
+      "token": "Lam",
+      "author": "Augustin Calmet",
+      "title": "Commentaire littéral sur les Lamentations de Jérémie",
+      "source_ids": [
+        "cal",
+        "cal-rest"
+      ],
+      "bibliographic_locator": "Jeremiah/Baruch printed carrier, Paris 1714; specific French preface attested.",
+      "coverage_basis": "The surviving print and reference to its preface identify Calmet’s own discussion of Lamentations.",
+      "identity_limit": "The French title of the multi-book volume does not prove its internal Lamentations bounds. The bilingual Bible is not an English commentary.",
+      "next_action": "Inspect the complete book across the end of Jeremiah and beginning of Baruch; identify French notes and translation separately and seek English.",
+      "rights_limit": "Bibliographic discovery. Check manuscript images, digital transcription, critical apparatus and each translation independently before reuse."
+    },
+    {
+      "token": "Lam",
+      "author": "Cristóbal de Castro",
+      "title": "Commentariorum in Ieremiae prophetias, Lamentationes et Baruch libri sex",
+      "source_ids": [
+        "cast"
+      ],
+      "bibliographic_locator": "Mainz, 1616, with two 1609 holdings linked from the UNAM entry.",
+      "coverage_basis": "Lamentations is explicitly named in the six-book work.",
+      "identity_limit": "Six is the number of the author’s books, not the number of biblical Lamentations or proof of continuous exposition of every verse.",
+      "next_action": "Acquire an early print and align the internal books with the biblical divisions; identify English separately.",
+      "rights_limit": "Bibliographic discovery. Check manuscript images, digital transcription, critical apparatus and each translation independently before reuse."
+    },
+    {
+      "token": "Lam",
+      "author": "Martín del Río",
+      "title": "Commentarius litteralis in Threnos",
+      "source_ids": [
+        "del"
+      ],
+      "bibliographic_locator": "Lyon, Horace Cardon, 1608, text pp.1–250, separate indices.",
+      "coverage_basis": "The title and print collation identify a distinct literal commentary.",
+      "identity_limit": "Del Río’s other treatises and the publisher’s dedication do not belong to his exposition.",
+      "next_action": "Check the first complete printing and its pagination and verify the extent of each lemma; search for English.",
+      "rights_limit": "Bibliographic discovery. Check manuscript images, digital transcription, critical apparatus and each translation independently before reuse."
+    },
+    {
+      "token": "Lam",
+      "author": "Hector Pinto",
+      "title": "In prophetae Ieremiae Lamentationes commentarii",
+      "source_ids": [
+        "pinto"
+      ],
+      "bibliographic_locator": "Coimbra, António de Mariz, 1579, separate constituent in the Daniel/Nahum volume.",
+      "coverage_basis": "The historical copy preserves a dedicated Lamentations title page.",
+      "identity_limit": "Heitor and Hector represent the same historical author, but his Daniel, Nahum, Isaiah and Lamentations commentaries are independently delimited.",
+      "next_action": "Collate the constituent’s opening and closing leaves and historic foliation mistakes; research Latin print reuse and English availability.",
+      "rights_limit": "Bibliographic discovery. Check manuscript images, digital transcription, critical apparatus and each translation independently before reuse."
+    },
+    {
+      "token": "Lam",
+      "author": "Antonio Agelli",
+      "title": "In Lamentationes Ieremiae explicatio",
+      "source_ids": [
+        "agel",
+        "oly"
+      ],
+      "bibliographic_locator": "Rome, Zanetti 1589, separately named from the preceding collecting of Greek authorities.",
+      "coverage_basis": "The editor’s own explanation and a collection of Greek extracts can be distinguished from the title.",
+      "identity_limit": "A Greek Father quoted in a Latin collection is not Agelli. Modern redistributions need independent attribution and source checks.",
+      "next_action": "Read the entire source, identify the Greek-chain/translated excerpts separately from Agelli’s prose, and verify the extent of his independent explanations.",
+      "rights_limit": "Bibliographic discovery. Check manuscript images, digital transcription, critical apparatus and each translation independently before reuse."
+    },
+    {
+      "token": "Lam",
+      "author": "Noël Taillepied",
+      "title": "Commentarii in Threnos seu Lamentationes Hieremiae prophetae",
+      "source_ids": [
+        "tail"
+      ],
+      "bibliographic_locator": "Paris, Jean Parant, 1582, BnF A.11510.",
+      "coverage_basis": "The library catalogue identifies an allegorical treatment confined to the first two laments.",
+      "identity_limit": "Do not extend his historical reading to chapters 3–5 or conflate it with the adjacent 1583 work.",
+      "next_action": "Acquire the historical Latin and inspect the two constituent books, front matter and author attribution. Search for English.",
+      "rights_limit": "Bibliographic discovery. Check manuscript images, digital transcription, critical apparatus and each translation independently before reuse."
+    },
+    {
+      "token": "Lam",
+      "author": "Francisco de Borja",
+      "title": "Declaración de los Trenos o Lamentaciones de Jeremías",
+      "source_ids": [
+        "borj",
+        "borj-ms"
+      ],
+      "bibliographic_locator": "Spanish exposition, ca.1556–1557; Luis Gómez Canseco, ed. (Huelva, 2014).",
+      "coverage_basis": "A manuscript-based edition identifies Borgia’s Spanish prose exposition and discusses the competing Montano association.",
+      "identity_limit": "The later Prince of Esquilache wrote separate Spanish verse. A devotional English Works title alone cannot establish this particular translation.",
+      "next_action": "Collate the manuscript and critical edition, identify the Scripture-dependent parts and check English and author credit independently.",
+      "rights_limit": "Bibliographic discovery. Check manuscript images, digital transcription, critical apparatus and each translation independently before reuse."
+    },
+    {
+      "token": "Lam",
+      "author": "Tomás da Veiga",
+      "title": "Consideraçoes literais, morais e allegoricas sobre os Threnos",
+      "source_ids": [
+        "veig"
+      ],
+      "bibliographic_locator": "Historical Portuguese edition held by UNAM, by the Franciscan Tomás da Veiga.",
+      "coverage_basis": "The specific catalogue binds the title to the biblical Lamentations and classifies it as meditations.",
+      "identity_limit": "The descriptive title and a religious standing do not alone prove the exegetical extent of individual meditations.",
+      "next_action": "Inspect a complete copy for actual lemmata and distinguish devotional units. Seek an independent English version.",
+      "rights_limit": "Bibliographic discovery. Check manuscript images, digital transcription, critical apparatus and each translation independently before reuse."
+    },
+    {
+      "token": "Lam",
+      "author": "Gaspar Sánchez",
+      "title": "Paraphrasis poetica ad Threnos",
+      "source_ids": [
+        "san"
+      ],
+      "bibliographic_locator": "Lyon, 1618, appended to the commentary on Jeremiah with its account of Psalm 136.",
+      "coverage_basis": "The title reports a poetic paraphrase of Lamentations, of value for locating source boundaries.",
+      "identity_limit": "No separate verse commentary was established for Lamentations in this witness. Keep its genre explicit.",
+      "next_action": "Inspect the full printing to test for separately attributable exegetical prose before considering admission.",
+      "rights_limit": "Bibliographic discovery. Check manuscript images, digital transcription, critical apparatus and each translation independently before reuse."
+    },
+    {
+      "token": "Lam",
+      "author": "Dean O. Wenthe (editor)",
+      "title": "Jeremiah, Lamentations (Ancient Christian Commentary on Scripture)",
+      "source_ids": [
+        "accs"
+      ],
+      "bibliographic_locator": "InterVarsity, 2009, ACCS OT XII.",
+      "coverage_basis": "The protected anthology presents historical excerpts in English and can lead to actual patristic source passages.",
+      "identity_limit": "The editor is not the author of every extract. An anthology cannot establish a complete ancient work or an eligible reuse license.",
+      "next_action": "Identify exact underlying writers and original loci and search reusable expressions individually.",
+      "rights_limit": "Bibliographic discovery. Check manuscript images, digital transcription, critical apparatus and each translation independently before reuse."
+    }
+  ],
+  "queue_review": {
+    "command": "tools/commentary-work-index queue --book Lam --json",
+    "scope": "Whole canonical interval at fabcac134b97808d89ce0517c034cf3e62823985.",
+    "totals": {
+      "actions": {
+        "all-requested-expressions-verified": 1,
+        "locate-complete-edition": 23,
+        "review-author-standing": 15,
+        "review-identity": 2
+      },
+      "book_attributions": 33,
+      "books": 1,
+      "queue_entries": 41,
+      "registered_works": 1,
+      "scope": {
+        "eligible": 26,
+        "unreviewed": 15
+      },
+      "verified_expressions": 2,
+      "whole_expressions": 2
+    },
+    "discovery_class_counts": {
+      "admitted_passages": 1,
+      "book_attributions": 33,
+      "chapter_leads": 10,
+      "witnesses": 1
+    },
+    "rows": [
+      {
+        "key": "lead:cornelius%20a%20lapide/commentaria%20in%20scripturam%20sacram",
+        "author": "Cornelius a Lapide",
+        "title": "Commentaria in Scripturam Sacram",
+        "scope": "eligible",
+        "next_action": "review-identity",
+        "discovery_classes": [
+          "book_attributions",
+          "chapter_leads"
+        ],
+        "observed_names": [
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Acta Apostolorum"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Acta Apostolorum, Epistolas Canonicas et Apocalypsin"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Acta Apostolorum, Epistolas canonicas et Apocalypsin"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Danielem prophetam"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Ecclesiasticum"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Epistolas Canonicas"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Esdram, Nehemiam, Tobiam, Iudith, Esther et Machabaeos"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Esdram, Nehemiam, Tobiam, Judith, Esther et Machabaeos"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Ieremiam prophetam"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Ieremiam, Threnos et Baruch"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Iosue, Iudicum, Ruth, IV libros Regum et II Paralipomenon"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Isaiam prophetam"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Jeremiam prophetam"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Numeros"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Omnes Divi Pauli Epistolas"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Pentateuchum Mosis"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Pentateuchum Mosis: In Exodum"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Pentateuchum Mosis: In Leviticum"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Pentateuchum Mosis: In Numeros"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Pentateuchum Mosis: in Genesim"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Proverbia Salomonis"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Sapientiam"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Scripturam Sacram"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in duodecim prophetas minores"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in epistolas canonicas"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in librum Iob"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in omnes divi Pauli epistolas"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in quatuor Evangelia"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in quatuor Evangelia: in Matthaeum"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentarius in Ecclesiasten"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentarius in Ecclesiasticum"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentarius in Evangelium secundum Matthaeum"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentarius in Librum Sapientiae"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentarius in epistolam ad Galatas"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentarius in quatuor Evangelia"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentary on Isaiah"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentary on the Gospel of John"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentary on the Pentateuch: Exodus"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentary on the Pentateuch: Genesis"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentary on the Pentateuch: Leviticus"
+          ]
+        ]
+      },
+      {
+        "key": "lead:hugh%20of%20saint-cher/postillae%20in%20universa%20biblia",
+        "author": "Hugh of Saint-Cher",
+        "title": "Postillae in universa Biblia",
+        "scope": "eligible",
+        "next_action": "review-identity",
+        "discovery_classes": [
+          "chapter_leads"
+        ],
+        "observed_names": [
+          [
+            "Hugh of Saint-Cher",
+            "Postilla in Acta Apostolorum"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postilla in Apocalypsim"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postilla in Danielem"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postilla in Ecclesiasticum"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postilla in Epistolam ad Romanos"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postilla in Evangelium secundum Matthaeum"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postilla in Ezechielem"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postilla in Ieremiam"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postilla in Psalterium"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postilla in Sophoniam"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postilla in epistolam ad Galatas"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postilla in epistolam ad Philippenses"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postilla in librum Iob"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postilla in totam Bibliam"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postilla on Isaiah"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postilla on Jeremiah"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postilla on the Whole Bible"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postilla super Actus Apostolorum"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postillae in Psalterium"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postillae in Universa Biblia"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postillae in totam Bibliam"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postillae in universa Biblia"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postillae in universa Biblia iuxta quadruplicem sensum"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postillae in universa Biblia: In Danielem"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postillae in universa Biblia: In Exodum"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postillae in universa Biblia: In Leviticum"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postillae in universa Biblia: In Osee"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postillae in universa Biblia: In librum Numerorum"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postillae in universa Biblia: in Osee"
+          ]
+        ]
+      },
+      {
+        "key": "lead:albert%20the%20great/commentarii%20in%20threnos%20ieremiae",
+        "author": "Albert the Great",
+        "title": "Commentarii in Threnos Ieremiae",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Albert the Great",
+            "Commentarii in Threnos Ieremiae"
+          ]
+        ]
+      },
+      {
+        "key": "lead:albert%20the%20great/postilla%20super%20threnos",
+        "author": "Albert the Great",
+        "title": "Postilla super Threnos",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "chapter_leads"
+        ],
+        "observed_names": [
+          [
+            "Albert the Great",
+            "Postilla super Threnos"
+          ]
+        ]
+      },
+      {
+        "key": "lead:cornelius%20a%20lapide/commentarius%20in%20threnos%20ieremiae",
+        "author": "Cornelius a Lapide",
+        "title": "Commentarius in Threnos Ieremiae",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Cornelius a Lapide",
+            "Commentarius in Threnos Ieremiae"
+          ]
+        ]
+      },
+      {
+        "key": "lead:denis%20the%20carthusian/enarratio%20in%20threnos%20ieremiae",
+        "author": "Denis the Carthusian",
+        "title": "Enarratio in Threnos Ieremiae",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Denis the Carthusian",
+            "Enarratio in Threnos Ieremiae"
+          ]
+        ]
+      },
+      {
+        "key": "lead:denis%20the%20carthusian/enarrationes%20in%20omnes%20libros%20sacrae%20scripturae",
+        "author": "Denis the Carthusian",
+        "title": "Enarrationes in omnes libros sacrae Scripturae",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "chapter_leads"
+        ],
+        "observed_names": [
+          [
+            "Denis the Carthusian",
+            "Enarrationes in omnes libros sacrae Scripturae"
+          ]
+        ]
+      },
+      {
+        "key": "lead:denis%20the%20carthusian/enarrationes%20in%20universam%20bibliam",
+        "author": "Denis the Carthusian",
+        "title": "Enarrationes in universam Bibliam",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "chapter_leads"
+        ],
+        "observed_names": [
+          [
+            "Denis the Carthusian",
+            "Commentary on Exodus"
+          ],
+          [
+            "Denis the Carthusian",
+            "Commentary on the Gospel of John"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Acta Apostolorum"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Actus Apostolorum"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Danielem prophetam"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Ecclesiasten"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Ecclesiasticum"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Epistolam II ad Corinthios"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Epistolam ad Ephesios"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Epistolam ad Romanos"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Evangelium secundum Ioannem"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Evangelium secundum Lucam"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Evangelium secundum Marcum"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Evangelium secundum Matthaeum"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Exodum"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Genesim"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Isaiam"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Isaiam prophetam"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Jeremiam prophetam"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Leviticum"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Librum Sapientiae"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in epistolam I ad Thessalonicenses"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in epistolam I ad Timotheum"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in epistolam ad Colossenses"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in epistolam ad Galatas"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in epistolam ad Hebraeos"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in epistolam ad Philemonem"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in epistolam ad Philippenses"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in epistolam ad Titum"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in epistolam ii ad Thessalonicenses"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in librum Esther"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in librum Iob"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in librum Numerorum"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in librum Sapientiae"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in librum Tobiae"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in librum primum Regum"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarrationes in Psalmos"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarrationes in duodecim prophetas minores"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarrationes in quatuor Evangelistas"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarrationes in universam Bibliam"
+          ]
+        ]
+      },
+      {
+        "key": "lead:hugh%20of%20saint-cher/postilla%20in%20lamentationes",
+        "author": "Hugh of Saint-Cher",
+        "title": "Postilla in Lamentationes",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Hugh of Saint-Cher",
+            "Postilla in Lamentationes"
+          ]
+        ]
+      },
+      {
+        "key": "lead:hugh%20of%20saint-cher/postilla%20in%20threnos%20ieremiae",
+        "author": "Hugh of Saint-Cher",
+        "title": "Postilla in Threnos Ieremiae",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Hugh of Saint-Cher",
+            "Postilla in Threnos Ieremiae"
+          ]
+        ]
+      },
+      {
+        "key": "lead:hugh%20of%20saint-cher/postilla%20super%20threnos",
+        "author": "Hugh of Saint-Cher",
+        "title": "Postilla super Threnos",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Hugh of Saint-Cher",
+            "Postilla super Threnos"
+          ]
+        ]
+      },
+      {
+        "key": "lead:nicholas%20of%20lyra/postilla%20litteralis%20super%20threnos",
+        "author": "Nicholas of Lyra",
+        "title": "Postilla litteralis super Threnos",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis super Threnos"
+          ]
+        ]
+      },
+      {
+        "key": "lead:nicholas%20of%20lyra/postilla%20litteralis%20super%20threnos%20ieremiae",
+        "author": "Nicholas of Lyra",
+        "title": "Postilla litteralis super Threnos Ieremiae",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis super Threnos Ieremiae"
+          ]
+        ]
+      },
+      {
+        "key": "lead:nicholas%20of%20lyra/postilla%20litteralis%20super%20totam%20bibliam",
+        "author": "Nicholas of Lyra",
+        "title": "Postilla litteralis super totam Bibliam",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "chapter_leads"
+        ],
+        "observed_names": [
+          [
+            "Nicholas of Lyra",
+            "Literal Postill on Leviticus"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Literal Postill on the Whole Bible"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Literal Postill on the Whole Bible: Leviticus"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla Litteralis super Totam Bibliam"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis on Jeremiah"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis on Luke"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis super Evangelium Matthaei"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis super Genesim"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis super Isaiam"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis super Psalterium"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis super librum Sapientiae"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis super totam Bibliam"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis super totam Bibliam (in Michaeam)"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis super totam Bibliam: Genesis"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis super totam Bibliam: In Danielem"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis super totam Bibliam: In Exodum"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis super totam Bibliam: In Leviticum"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis super totam Bibliam: In Numeros"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis super totam Bibliam: In Osee"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis super totam Bibliam: In librum Numerorum"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis super totam Bibliam: in Osee"
+          ]
+        ]
+      },
+      {
+        "key": "lead:origen/fragmenta%20in%20lamentationes",
+        "author": "Origen",
+        "title": "Fragmenta in Lamentationes",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Origen",
+            "Fragmenta in Lamentationes"
+          ]
+        ]
+      },
+      {
+        "key": "lead:origen/scholia%20in%20lamentationes%20%28fragments%29",
+        "author": "Origen",
+        "title": "Scholia in Lamentationes (fragments)",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Origen",
+            "Scholia in Lamentationes (fragments)"
+          ]
+        ]
+      },
+      {
+        "key": "lead:origen%20of%20alexandria/fragments%20on%20lamentations",
+        "author": "Origen of Alexandria",
+        "title": "Fragments on Lamentations",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Origen of Alexandria",
+            "Fragments on Lamentations"
+          ]
+        ]
+      },
+      {
+        "key": "lead:paschasius%20radbertus/expositio%20in%20lamentationes%20hieremiae",
+        "author": "Paschasius Radbertus",
+        "title": "Expositio in Lamentationes Hieremiae",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "book_attributions",
+          "chapter_leads"
+        ],
+        "observed_names": [
+          [
+            "Paschasius Radbertus",
+            "Expositio in Lamentationes Hieremiae"
+          ]
+        ]
+      },
+      {
+        "key": "lead:paschasius%20radbertus/expositio%20in%20lamentationes%20hieremiae%20libri%20quinque",
+        "author": "Paschasius Radbertus",
+        "title": "Expositio in Lamentationes Hieremiae libri quinque",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Paschasius Radbertus",
+            "Expositio in Lamentationes Hieremiae libri quinque"
+          ]
+        ]
+      },
+      {
+        "key": "lead:rabanus%20maurus/expositio%20super%20jeremiam%20prophetam%20%28bk.%20xx%2C%20on%20lamentations%29",
+        "author": "Rabanus Maurus",
+        "title": "Expositio super Jeremiam prophetam (bk. XX, on Lamentations)",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Rabanus Maurus",
+            "Expositio super Jeremiam prophetam (bk. XX, on Lamentations)"
+          ]
+        ]
+      },
+      {
+        "key": "lead:rabanus%20maurus/expositio%20super%20jeremiam%20prophetam%20libri%20viginti",
+        "author": "Rabanus Maurus",
+        "title": "Expositio super Jeremiam prophetam libri viginti",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Rabanus Maurus",
+            "Expositio super Jeremiam prophetam libri viginti"
+          ]
+        ]
+      },
+      {
+        "key": "lead:theodoret%20of%20cyrus/commentarius%20in%20ieremiam%2C%20baruch%20et%20lamentationes",
+        "author": "Theodoret of Cyrus",
+        "title": "Commentarius in Ieremiam, Baruch et Lamentationes",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "book_attributions",
+          "chapter_leads"
+        ],
+        "observed_names": [
+          [
+            "Theodoret of Cyrus",
+            "Commentarius in Ieremiam, Baruch et Lamentationes"
+          ],
+          [
+            "Theodoret of Cyrus",
+            "Commentary on Jeremiah"
+          ],
+          [
+            "Theodoret of Cyrus",
+            "Commentary on Jeremiah, Baruch and Lamentations"
+          ]
+        ]
+      },
+      {
+        "key": "lead:theodoret%20of%20cyrus/in%20lamentationes%20ieremiae",
+        "author": "Theodoret of Cyrus",
+        "title": "In Lamentationes Ieremiae",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "chapter_leads"
+        ],
+        "observed_names": [
+          [
+            "Theodoret of Cyrus",
+            "In Lamentationes Ieremiae"
+          ]
+        ]
+      },
+      {
+        "key": "lead:thomas%20aquinas/expositio%20super%20threnos%20ieremiae",
+        "author": "Thomas Aquinas",
+        "title": "Expositio super Threnos Ieremiae",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Thomas Aquinas",
+            "Expositio super Threnos Ieremiae"
+          ]
+        ]
+      },
+      {
+        "key": "lead:thomas%20aquinas/in%20threnos%20ieremiae%20expositio",
+        "author": "Thomas Aquinas",
+        "title": "In Threnos Ieremiae expositio",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "book_attributions",
+          "chapter_leads"
+        ],
+        "observed_names": [
+          [
+            "Thomas Aquinas",
+            "In Threnos Ieremiae expositio"
+          ]
+        ]
+      },
+      {
+        "key": "lead:adam%20clarke/the%20holy%20bible%20with%20a%20commentary%20and%20critical%20notes%20%28lamentations%29",
+        "author": "Adam Clarke",
+        "title": "The Holy Bible with a Commentary and Critical Notes (Lamentations)",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Adam Clarke",
+            "The Holy Bible with a Commentary and Critical Notes (Lamentations)"
+          ]
+        ]
+      },
+      {
+        "key": "lead:augustin%20calmet/commentaire%20litt%C3%A9ral%20sur%20les%20lamentations%20de%20j%C3%A9r%C3%A9mie",
+        "author": "Augustin Calmet",
+        "title": "Commentaire littéral sur les Lamentations de Jérémie",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Augustin Calmet",
+            "Commentaire littéral sur les Lamentations de Jérémie"
+          ]
+        ]
+      },
+      {
+        "key": "lead:carl%20friedrich%20keil/biblischer%20commentar%20%C3%BCber%20den%20propheten%20jeremia%20und%20die%20klagelieder",
+        "author": "Carl Friedrich Keil",
+        "title": "Biblischer Commentar über den Propheten Jeremia und die Klagelieder",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Carl Friedrich Keil",
+            "Biblischer Commentar über den Propheten Jeremia und die Klagelieder"
+          ]
+        ]
+      },
+      {
+        "key": "lead:carl%20wilhelm%20eduard%20n%C3%A4gelsbach/der%20prophet%20jeremia%20und%20die%20klagelieder%20%28lange%27s%20bibelwerk%29",
+        "author": "Carl Wilhelm Eduard Nägelsbach",
+        "title": "Der Prophet Jeremia und die Klagelieder (Lange's Bibelwerk)",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Carl Wilhelm Eduard Nägelsbach",
+            "Der Prophet Jeremia und die Klagelieder (Lange's Bibelwerk)"
+          ]
+        ]
+      },
+      {
+        "key": "lead:gilbert%20the%20universal/glossa%20ordinaria%20in%20lamentationes%20ieremiae%20prophetae",
+        "author": "Gilbert the Universal",
+        "title": "Glossa ordinaria in Lamentationes Ieremiae prophetae",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Gilbert the Universal",
+            "Glossa ordinaria in Lamentationes Ieremiae prophetae"
+          ]
+        ]
+      },
+      {
+        "key": "lead:gilbert%20the%20universal/glossa%20ordinaria%20in%20lamentationes%20ieremie%20prophete",
+        "author": "Gilbert the Universal",
+        "title": "Glossa ordinaria in Lamentationes Ieremie prophete",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Gilbert the Universal",
+            "Glossa ordinaria in Lamentationes Ieremie prophete"
+          ]
+        ]
+      },
+      {
+        "key": "lead:heinrich%20ewald/die%20klagelieder%20%28in%20die%20dichter%20des%20alten%20bundes%29",
+        "author": "Heinrich Ewald",
+        "title": "Die Klagelieder (in Die Dichter des Alten Bundes)",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Heinrich Ewald",
+            "Die Klagelieder (in Die Dichter des Alten Bundes)"
+          ]
+        ]
+      },
+      {
+        "key": "lead:john%20calvin/praelectiones%20in%20ieremiam%20et%20lamentationes",
+        "author": "John Calvin",
+        "title": "Praelectiones in Ieremiam et Lamentationes",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "John Calvin",
+            "Praelectiones in Ieremiam et Lamentationes"
+          ]
+        ]
+      },
+      {
+        "key": "lead:john%20gill/an%20exposition%20of%20the%20old%20testament%20%28lamentations%29",
+        "author": "John Gill",
+        "title": "An Exposition of the Old Testament (Lamentations)",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "John Gill",
+            "An Exposition of the Old Testament (Lamentations)"
+          ]
+        ]
+      },
+      {
+        "key": "lead:matthew%20henry/an%20exposition%20of%20the%20old%20and%20new%20testament%20%28lamentations%29",
+        "author": "Matthew Henry",
+        "title": "An Exposition of the Old and New Testament (Lamentations)",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Matthew Henry",
+            "An Exposition of the Old and New Testament (Lamentations)"
+          ]
+        ]
+      },
+      {
+        "key": "lead:medieval%20latin%20glossators/glossa%20ordinaria%20cum%20biblia%20latina",
+        "author": "Medieval Latin glossators",
+        "title": "Glossa ordinaria cum Biblia latina",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "witnesses"
+        ],
+        "observed_names": [
+          [
+            "Medieval Latin glossators",
+            "Glossa ordinaria cum Biblia latina"
+          ]
+        ]
+      },
+      {
+        "key": "lead:olympiodorus%20of%20alexandria/commentary%20on%20jeremiah%2C%20baruch%20and%20lamentations",
+        "author": "Olympiodorus of Alexandria",
+        "title": "Commentary on Jeremiah, Baruch and Lamentations",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Olympiodorus of Alexandria",
+            "Commentary on Jeremiah, Baruch and Lamentations"
+          ]
+        ]
+      },
+      {
+        "key": "lead:olympiodorus%20of%20alexandria/fragmenta%20in%20ieremiam%20et%20threnos",
+        "author": "Olympiodorus of Alexandria",
+        "title": "Fragmenta in Ieremiam et Threnos",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Olympiodorus of Alexandria",
+            "Fragmenta in Ieremiam et Threnos"
+          ]
+        ]
+      },
+      {
+        "key": "lead:olympiodorus%20of%20alexandria/fragments%20on%20jeremiah%2C%20baruch%2C%20lamentations%20and%20the%20epistle%20of%20jeremiah",
+        "author": "Olympiodorus of Alexandria",
+        "title": "Fragments on Jeremiah, Baruch, Lamentations and the Epistle of Jeremiah",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Olympiodorus of Alexandria",
+            "Fragments on Jeremiah, Baruch, Lamentations and the Epistle of Jeremiah"
+          ]
+        ]
+      },
+      {
+        "key": "lead:otto%20thenius/die%20klagelieder%20%28kurzgefasstes%20exegetisches%20handbuch%29",
+        "author": "Otto Thenius",
+        "title": "Die Klagelieder (Kurzgefasstes exegetisches Handbuch)",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Otto Thenius",
+            "Die Klagelieder (Kurzgefasstes exegetisches Handbuch)"
+          ]
+        ]
+      },
+      {
+        "key": "work.ambrose.de-mysteriis",
+        "author": "Ambrose of Milan",
+        "title": "De mysteriis",
+        "scope": "eligible",
+        "next_action": "all-requested-expressions-verified",
+        "discovery_classes": [
+          "admitted_passages"
+        ],
+        "observed_names": [
+          [
+            "Ambrose of Milan",
+            "De mysteriis"
+          ]
+        ],
+        "work_id": "work.ambrose.de-mysteriis"
+      }
+    ]
+  },
+  "reconciliations": [
+    "Clementine Lam has five chapters: 22, 22, 66, 22, 22 verses. Its Latin prologue is embedded in 1:1 before Aleph. Swete’s separate Lamentations member is tlg0527.tlg051.1st1K-grc1; the Epistle of Jeremiah and Baruch are separate Greek identities. A text headed Jeremiah, a liturgical Tenebrae reading or an acrostic letter does not prove a new verse edge, identical recension, or identical numbering.",
+    "Klostermann’s 118 prophet-catena items and single Octateuch-catena item survive separately, despite the modern English range 1–119. One complete set of surviving Greek excerpts is not the complete lost commentary. Likewise the 40 Theodoret source units end with Lam 4:21–22 and a concluding prayer. His authentic final paragraph is not an omitted fifth chapter. Keep the separate Hill human translation in the source catalogue.",
+    "Rabanus’ books XVIII–XX explain Lamentations (the old XX lead is too short). The unabridged work, the three-book epitome under Jerome, the short anonymous first-lament text in PL 25, and authentic patristic Jeremiah books have different boundaries. Gilbert’s work, printed redactions of the Ordinary Gloss and Peter the Chanter’s abbreviated witness remain distinct. Full texts under a similar heading need actual manuscript comparison.",
+    "Pecham’s probable four-chapter Expositio, printed among Bonaventure’s doubtful writings in tome VII, has its own manuscript attribution. Older claims about the thirteenth-century Dominicans likewise require individual assessment. The English of Reilly omits the proem; Foudy’s Lamentations and Martin’s Jeremiah are distinct. The contested Victorine authorship and the brief Langton folio survive as separate leads.",
+    "The longstanding Calvin/Clarke and other non-Catholic, broad or unreviewed attributions, plus general whole-Bible leads, retain their individual queue states. A catalogue row for a modern translation or an anthology does not authorize harvesting it. Other early print leads for Sá and Capilla require identification of individual commentary versus poetic translation and confirmation of the original copy before acquisition."
+  ],
+  "bound": "No manuscript, original or English body, authority record, Catholic-standing resolution or new verse edge is acquired by this audit. Historic and digital rights must be established independently for any text."
+}

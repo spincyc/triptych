@@ -74,10 +74,10 @@ RECOGNISED_HASH_KEYS = {
   "scripture/plan.js": ["period", "reading", "tier"],
   "scripture/track.js": ["bible", "period", "reading", "tier"],
   "sources/sources.js": [
-    "author", "category", "edition", "find", "language", "passage", "period",
+    "author", "category", "edition", "find", "language", "native", "passage", "period",
     "readable", "rights", "sort",
   ],
-  "texts/texts.js": ["author", "edition", "find", "reading", "section", "sort"],
+  "texts/texts.js": ["author", "edition", "find", "kind", "reading", "section", "sort"],
 }
 
 # Every `T.writeHash([...])` an instrument makes, in the order its keys are
@@ -90,7 +90,7 @@ WRITTEN_HASH_KEYS = {
   "law/law.js": [["canon", "par", "line", "act"]],
   "liturgy/liturgy.js": [["missal", "type", "mass", "bible", "orations"]],
   "sources/sources.js": [
-    ["edition", "passage"],
+    ["edition", "passage", "native"],
     ["author", "category", "language", "period", "rights", "readable", "find", "sort"],
   ],
   "texts/texts.js": [],
@@ -104,8 +104,8 @@ COMPUTED_HASH_WRITERS = {
   "scripture/track.js": ["hashPairs()"],
   # texts.js moved its literal into `const pairs` when the mainline
   # fragment-hygiene fix made the write conditional (an unnarrowed corpus
-  # clears the fragment instead of writing nothing); the six keys are pinned
-  # by test_the_texts_page_still_builds_its_six_pair_writer.
+  # clears the fragment instead of writing nothing); the keys are pinned
+  # by test_the_texts_page_preserves_its_filter_keys.
   "texts/texts.js": ["pairs"],
 }
 
@@ -665,7 +665,7 @@ class WrittenHashKeysTest(unittest.TestCase):
         self.assertEqual(answer["literal"], calls)
         self.assertEqual(answer["computed"], COMPUTED_HASH_WRITERS.get(relative, []))
 
-  def test_the_texts_page_still_builds_its_six_pair_writer(self):
+  def test_the_texts_page_preserves_its_filter_keys(self):
     """The pinned keys survived the literal's move into `const pairs`.
 
     WEAK: derived from the source text, like RecognisedHashKeysTest, because
@@ -677,7 +677,7 @@ class WrittenHashKeysTest(unittest.TestCase):
     self.assertIsNotNone(literal, "texts.js no longer builds its `pairs` list")
     self.assertEqual(
       re.findall(r"\['([a-z]+)',", literal.group(1)),
-      ["author", "edition", "section", "reading", "sort", "find"],
+      ["author", "edition", "section", "kind", "reading", "sort", "find"],
     )
 
 
@@ -1145,7 +1145,7 @@ class CrossInstrumentLinkTest(unittest.TestCase):
     self.assertEqual(arriving, {"edition": edition, "passage": passage})
     self.assertLessEqual(set(arriving), set(hash_keys_read_by("sources/sources.js")))
     reader_side = probe(probe="writtenKeys", file="sources/sources.js")["literal"][0]
-    self.assertEqual(set(arriving), set(reader_side))
+    self.assertEqual(set(reader_side), {*arriving, "native"})
     reopened = probe(
       probe="replay", file="sources/sources.js", extract=["writeHash"], call="writeHash",
       hash=url[len("../sources/"):],
@@ -1268,6 +1268,20 @@ class CrossInstrumentLinkTest(unittest.TestCase):
       probe(probe="workspaceLink", kind="source", id="artifact.example.scan", label="Open")["href"]
     )
 
+  def test_a_native_address_round_trips_without_adding_the_selected_passage(self):
+    edition = "edition.swete.old-testament-in-greek.first1kgreek-tei-ed91552c"
+    native = "tlg0527.tlg034.1st1K-grc2/172"
+    reopened = probe(
+      probe="replay", file="sources/sources.js", extract=["writeHash"], call="writeHash",
+      bindings={
+        "open": {"edition": {"id": edition}, "at": 0, "nativeKey": native,
+                 "payload": {"passages": [{"id": "passage.fixture"}]}},
+        "state": {},
+      },
+    )
+    arriving = probe(probe="core", hash=reopened["hash"])["read"]
+    self.assertEqual(arriving, {"edition": edition, "native": native})
+
   def test_historical_witness_links_resolve_to_edition_and_passage_in_the_source_library(self):
     sources_read = set(hash_keys_read_by("sources/sources.js"))
     sources_written = set(probe(probe="writtenKeys", file="sources/sources.js")["literal"][0])
@@ -1291,7 +1305,7 @@ class CrossInstrumentLinkTest(unittest.TestCase):
         arriving = probe(probe="core", hash="#" + expected_hash)["read"]
         self.assertEqual(arriving, {"edition": witness["edition_id"], "passage": witness["passage_id"]})
         self.assertLessEqual(set(arriving), sources_read)
-        self.assertEqual(set(arriving), sources_written)
+        self.assertEqual(sources_written, {*arriving, "native"})
 
   def test_every_cross_entrance_deep_link_has_its_two_sided_contract_above(self):
     """Another link needs its own two-sided test; this catches its arrival.

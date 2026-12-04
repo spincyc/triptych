@@ -1,0 +1,2277 @@
+{
+  "schema": "triptych-commentary-acquisition/v1",
+  "audited_on": "2026-12-03",
+  "subject": "Nehemiah acquisition discovery (Clementine 2Esd; Esdras B 11–23)",
+  "selection": "Separate physical medieval book boundaries, original exegetical works, genuine translated expressions, the distinct Greek forms and the currently admitted bilingual Nehemiah exposition.",
+  "catalogues": [
+    {
+      "id": "esdra-a",
+      "title": "NETS, First Esdras editorial introduction",
+      "edition": "A New English Translation of the Septuagint, Esdras A",
+      "url": "https://ccat.sas.upenn.edu/nets/edition/15-1esdras-nets.pdf",
+      "query": "Read the source correspondence for 9:37–55 and the ordering of the noncanonical first Greek Esdras. Compare the last Greek sentence against the held Swete original before assigning verse links.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "esdra-b",
+      "title": "NETS, Second Esdras",
+      "edition": "A New English Translation of the Septuagint, Greek Esdras B",
+      "url": "https://ccat.sas.upenn.edu/nets/edition/16-2esdras-nets.pdf",
+      "query": "Distinguish the jointly numbered Greek work (modern Ezra and Nehemiah) from Greek First Esdras and the English apocalyptic 2 Esdras.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "bede-hab",
+      "title": "Herzog August Bibliothek, Wolfenbüttel 1030 Helmst.",
+      "edition": "Medieval manuscript, prologue, capitula, three books, ff. 2r–129v",
+      "url": "https://diglib.hab.de/?catalog=Lesser&db=mss&id=1030-helmst&lang=en&list=ms",
+      "query": "Check physical boundaries: I 4r–48v, II 48v–90v, III 90v–129v. Book III explicitly starts the words of Nehemiah.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "bede-hurst",
+      "title": "Brepols, Bede, Opera exegetica",
+      "edition": "CC SL 119A, ed. D. Hurst, 1969",
+      "url": "https://www.brepols.net/products/IS-9782503011936-1",
+      "query": "Confirm CPL 1349 and the catalogued capitula, separately from Bede’s Temple and Tabernacle commentaries.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "bede-english",
+      "title": "Liverpool, On Ezra and Nehemiah",
+      "edition": "Translated Texts for Historians 47, Scott DeGregorio, 2006",
+      "url": "https://www.jstor.org/stable/jj.38238766.9",
+      "query": "Verify the named, independent modern English translation and three-book scope.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "hcf-bede",
+      "title": "Historical Christian Faith, Bede, Commentary on Ezra and Nehemiah",
+      "edition": "Repository commit 80008de0048b0ba643a81e88b44598e961b244d1, English from Migne PL 91",
+      "url": "https://raw.githubusercontent.com/HistoricalChristianFaith/Writings-Database/80008de0048b0ba643a81e88b44598e961b244d1/Bede/Commentary%20on%20Ezra%20and%20Nehemiah.html",
+      "query": "Inspect the actual English, preface, 36 chapter headings numbered 1–30 and 32–37, stated Latin source and Nehemiah conclusion. Whole-original section alignment and model identity beyond publisher attribution remain to be verified.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "bede-xxxi",
+      "title": "Bede, Allegorica expositio in Esdram et Nehemiam",
+      "edition": "PL 91, chapter XXXI preceding chapter XXXII",
+      "url": "https://la.wikisource.org/wiki/Allegorica_expositio_in_Esdram_et_Nehemiam",
+      "query": "Check the named leaders and the high-priestly succession at the internal chapter boundary against the English.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "hcf-byline",
+      "title": "Historical Christian Faith, translation process and declaration",
+      "edition": "Publisher README at the same pinned repository commit",
+      "url": "https://raw.githubusercontent.com/HistoricalChristianFaith/Writings-Database/80008de0048b0ba643a81e88b44598e961b244d1/README.md",
+      "query": "The publisher declares the writings public domain and describes its new Migne translations as made using ChatGPT. The file credits its Latin basis. A commit author is not a translator credit.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "raban-a138",
+      "title": "Stockholm, National Library A 138",
+      "edition": "Historical manuscript description for ff. 43r–79r",
+      "url": "https://manuscripta.se/ms/101126",
+      "query": "Check the compound attribution for Ezra/Nehemiah situated among other works. Compare the Cyrus incipit in Bede before resolving an individual author.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "hugh",
+      "title": "Durham A.I.12, Hugh of Saint-Cher",
+      "edition": "Section q, fols. 226v–229r",
+      "url": "https://reed.dur.ac.uk/xtf/view?docId=ark/32150_s2c821gj78f.xml",
+      "query": "The First Esdras postil is ff. 223v–226r. The separate Second Esdras begins with the words and interpretation of Nehemiah’s name at 226v.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "hugh-gloss",
+      "title": "IRHT Gloss-e, Nehemiah under Hugo",
+      "edition": "Digital postil, book 19, chapter 4",
+      "url": "https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?chapitre=19_4&id=hug&numLivre=19",
+      "query": "Distinguish the particular postil chosen in the edition from biblical text, anonymous interlinear gloss and Lyra.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "lyra",
+      "title": "Durham A.I.3, Nicholas of Lyra",
+      "edition": "Section m, fols. 284v–291v",
+      "url": "https://reed.dur.ac.uk/xtf/view?docId=ark/32150_s28p58pc942.xml",
+      "query": "Compare the commentary on Nehemiah with the preceding First Esdras and the different III Esdras component in this very volume, which itself begins Et fecit Iosias.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "lyra-gloss",
+      "title": "IRHT Gloss-e, Nehemiah under Lyra",
+      "edition": "Postilla litteralis, book 19, chapter 4",
+      "url": "https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?chapitre=19_4&id=lyr&numLivre=19",
+      "query": "Read how mockery, attack, ambush and approach receive different responses. The explanation of burned stones has a particular relationship to 4:2.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "glossa",
+      "title": "IRHT Gloss-e, Second Esdras or Nehemiah",
+      "edition": "Medieval Bible and gloss, chapter four",
+      "url": "https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?chapitre=19_4&id=liber&numLivre=19",
+      "query": "Compare anonymous compilation, medieval authority tags, biblical lemmata and the glosses as individual substances. Preserve the witness rather than assigning every lemma to Walafrid.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sanchez",
+      "title": "Universidad de Granada, Latin commentary collection of Gaspar Sánchez",
+      "edition": "In libros Ruth, Esdrae, Nehemiae, Tobiae, Iudith, Esther, Machabaeorum commentarij",
+      "url": "https://digibug.ugr.es/handle/10481/82672",
+      "query": "Check that the historical title distinguishes Nehemiah from Ezra, Kings and Chronicles and identify a physical reading copy.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "denis",
+      "title": "Université de Poitiers, Latin historical commentaries",
+      "edition": "Cologne Quentel, 1551; Poitiers XVIg-1459 pièce 1, no. 655",
+      "url": "https://bu.univ-poitiers.fr/wp-content/uploads/sites/135/2020/11/fonds-ancien-livres-xvie-d.pdf#page=17",
+      "query": "The historical print title names Esdrae and Nehemiae in a collection with other books and a separate treatise. Contrast item 654 on Kings and Chronicles.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "calmet",
+      "title": "CCFr, Calmet on Esdras, Tobit, Judith and Esther",
+      "edition": "Paris, Pierre Emery, 1712",
+      "url": "https://ccfr.bnf.fr/portailccfr/jsp/index_view_direct.jsp?record=bmr%3AUNIMARC%3A11542714",
+      "query": "Identify the paired books of Esdras and provide the French edition of the commentary, distinguished from the Bible dictionary.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "calmet-print",
+      "title": "Calmet, French book scan",
+      "edition": "Commentaire littéral, Les deux livres d’Esdras, 1712",
+      "url": "https://books.google.com/books?id=KSpRAAAAcAAJ",
+      "query": "Check Néhémie in the original printed collection and separate this French work from later dictionary or extracts.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "comestor",
+      "title": "Paderborn, digitized Historia scholastica of Peter Comestor",
+      "edition": "Historical print, Esdras series chapters VI–X",
+      "url": "https://digital.ub.uni-paderborn.de/eab/content/structure/1336703",
+      "query": "Read folio-by-folio structure. Nehemiah, rebuilding, the recovered fire, Tabernacles and dedication are successive readings; the fire also concerns 2 Maccabees.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "lapide-print",
+      "title": "Cornelius a Lapide, Nehemiah constituent",
+      "edition": "1679 Meursius, Commentarius in Esdram, Nehemiam, Tobiam, Judith, Esther et Machabeos",
+      "url": "https://books.google.com/books?id=cgREAAAAcAAJ",
+      "query": "Verify that Ezra and Nehemiah both appear separately in this edition of the original commentary.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "lapide-latin",
+      "title": "Historical Latin, Nehemiah’s commission",
+      "edition": "Scanned commentary on Esdras and Nehemias",
+      "url": "https://www.fondazioneintorcetta.info/pdf/biblioteca-virtuale/documento1076/Tobiam.pdf#page=28",
+      "query": "Verify discussion of the letters to governors and timber for the city wall and gates at Nehemiah 2:7–8 in the Latin constituent.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "lapide-claude",
+      "title": "Cornelius a Lapide, direct English on Nehemiah",
+      "edition": "lapide.org, Claude AI English",
+      "url": "https://lapide.org/16_ii_esdrae_05.html",
+      "query": "Verify the actual chapter-five English on the people’s complaint and Nehemiah’s objection to usury, among the publisher’s 13 chapter deliveries and introduction.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "lapide-terms",
+      "title": "Cornelius a Lapide, multilingual index and publisher note",
+      "edition": "Named Claude AI project and public-domain English",
+      "url": "https://lapide.org/",
+      "query": "Inspect the publisher’s 13-book chapter list plus argumentum, declared method and English public-domain statement. The Latin witness, third-party source translations and English rendering have independent provenance.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sulpicius",
+      "title": "Sulpicius Severus, Chronica II.11",
+      "edition": "NPNF II.11, Alexander Roberts translation",
+      "url": "https://www.newadvent.org/fathers/35052.htm",
+      "query": "Identify the chapter narrative on Nehemiah’s grief, royal permission, guarded rebuilding and the author’s chronology. Retain differences from canonical Nehemiah.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "jerome",
+      "title": "Jerome to Paulinus, Letter 53 §8",
+      "edition": "Historical English by W. H. Fremantle and NPNF collaborators",
+      "url": "https://www.newadvent.org/fathers/3001053.htm",
+      "query": "Separate the significance of Ezra and Nehemiah’s names, the single volume, and the rising walls in Jerome’s own letter from the portion quoted in Bede’s preface.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "francis-letter",
+      "title": "Holy See, Aperuit illis",
+      "edition": "Letter of Pope Francis, 30 September 2019, §4, official English",
+      "url": "https://www.vatican.va/content/francesco/en/motu_proprio/documents/papa-francesco-motu-proprio-20190930_aperuit-illis.html",
+      "query": "Read the actual exposition of listening at the Water Gate and the gathering of the people around the proclamation of scripture, Neh 8:1,3,8–10.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "francis-homily",
+      "title": "Holy See, To be filled with joy",
+      "edition": "Homily of Pope Francis, 16 April 2020, official English",
+      "url": "https://www.vatican.va/content/francesco/en/cotidie/2020/documents/papa-francesco-cotidie_20200416_lagioia-dellospirito.html",
+      "query": "Check the independent Mass homily on joy, quoting the rediscovery of the law and the instruction to stop weeping in Nehemiah 8.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "ambrose",
+      "title": "Ambrose, On Tobit",
+      "edition": "Sophia Scriptura English, paired with CSEL 32.2 Latin in the register",
+      "url": "https://sophiascriptura.com/fathers/ambrose-tobia/",
+      "query": "Check existing unit 70 in both expressions and the two canonical verses already admitted: 5:11–12. Distinguish from a commentary covering all of Nehemiah.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "challoner",
+      "title": "Gutenberg 1581, English Douay notes",
+      "edition": "Richard Challoner, held Gutenberg delivery",
+      "url": "https://www.gutenberg.org/ebooks/1581",
+      "query": "Count the five verse-note paragraphs and the separately positioned first-person record transition between 7:69 and 7:70. Do not assume the latter is an author-attributed footnote.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "numbered",
+      "title": "American Douay-Rheims, Nehemiah chapter 7",
+      "edition": "Numbered control, cited for the distinction between verse 70 and the editorial transition",
+      "url": "https://drbo.org/chapter/16007.htm",
+      "query": "Identify Athersatha after 7:70; the parenthetical narrative observation at physical PG lines 49688–49689 is absent in this control.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "lyra-literal-pal",
+      "title": "Vatican, Pal. lat. 105, Nicholas of Lyra",
+      "edition": "Heidelberg manuscript description, ff. 11rb–24vb",
+      "url": "https://www.ub.uni-heidelberg.de/digi-pdf-katalogisate/sammlung52/werk/pdf/bav_pal_lat_105.pdf#page=2",
+      "query": "Check the independent physical boundary of the literal postil on Nehemiah.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "lyra-moral",
+      "title": "Vatican, Pal. lat. 116, Nicholas of Lyra",
+      "edition": "Heidelberg manuscript description, RB 5944, ff. 87vb–91ra",
+      "url": "https://digi.ub.uni-heidelberg.de/de/bpd/beschreibungen/bav_pal_lat_116.html",
+      "query": "Nehemiah has its own moral postil with explicit extent. Distinguish from Lyra’s corresponding literal work.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "jerome-pref",
+      "title": "Jerome, Preface to Ezra",
+      "edition": "Mark DelCogliano, English translation, 2004",
+      "url": "https://www.tertullian.org/fathers/jerome_preface_ezra.htm",
+      "query": "Check Jerome’s own discussion of Ezra and Nehemiah as a single book and of the separate third and fourth books. The translator’s notice specifies the English expression’s terms.",
+      "checked_on": "2026-12-03"
+    }
+  ],
+  "catalogue_leads": [
+    {
+      "token": "2Esd",
+      "author": "Bede the Venerable",
+      "title": "In Ezram et Neemiam",
+      "bibliographic_locator": "CPL 1349; PL 91.807B–924C; Wolfenbüttel 1030 Helmst. III ff. 90v–129v; CC SL 119A.",
+      "coverage_basis": "The third native book explicitly begins at Nehemiah 1:1, and interprets both the rebuilding and the builders carrying arms (4:17–18). In the digital historic edition’s continuous chapters the third book begins at XV. The work contains a separate preface and capitula.",
+      "identity_limit": "Books I and II concern Ezra, and III Nehemiah. Stockholm’s collective Rabanus catalogue title is insufficient to reassign the same source to Rabanus.",
+      "rights_limit": "The Latin medieval and historic print, modern critical Latin, commercial DeGregorio English, and distinct Historical Christian Faith English must have separate rights records. HCF identifies its Migne translation workflow as ChatGPT and declares the English public domain; no individual or exact model was verified on this file.",
+      "next_action": "Collate all three authorial books including the prologue with the printed PL or other historic source. The English embeds the opening and close of native XXXI inside its chapter 30. Check all original units for missing matter before pairing any English to DeGregorio or a Latin source.",
+      "source_ids": [
+        "bede-hab",
+        "bede-hurst",
+        "bede-english",
+        "hcf-bede",
+        "bede-xxxi",
+        "hcf-byline",
+        "raban-a138"
+      ]
+    },
+    {
+      "token": "2Esd",
+      "author": "Nicholas of Lyra",
+      "title": "Postilla litteralis super totam Bibliam: in II Esdrae (Nehemiam)",
+      "bibliographic_locator": "Durham A.I.3 ff. 284v–291v, Pal. lat. 105 ff. 11rb–24vb.",
+      "coverage_basis": "The postil distinguishes responses to opponents at 4:1–2 and contextualizes the burnt building stones. Its title and Nehemiah incipit independently identify the right book.",
+      "identity_limit": "The Durham manuscript places a distinct III Esdras component between First Esdras and Nehemiah. Do not translate that shelf order into consecutive canonical books. The moral postil is a separate work.",
+      "rights_limit": "Historical Latin source; check the chosen manuscript, print or digital edition terms and search independently for English.",
+      "next_action": "Collate the correct native rubric and exposition against the Latin Bible.",
+      "source_ids": [
+        "lyra",
+        "lyra-literal-pal",
+        "lyra-gloss"
+      ]
+    },
+    {
+      "token": "2Esd",
+      "author": "Nicholas of Lyra",
+      "title": "Postilla moralis super totam Bibliam",
+      "bibliographic_locator": "Pal. lat. 116, ff. 87vb–91ra; RB 5944.",
+      "coverage_basis": "A separately catalogued Nehemiah component follows the moral postil on Ezra, with the first and second biblical commentaries divided at 87vb.",
+      "identity_limit": "Distinct from the literal exposition in Pal. lat. 105 and Durham A.I.3; keep separate work identity despite the same author and books.",
+      "rights_limit": "Historical Latin witness; modern manuscript imaging and English would require their own checks.",
+      "next_action": "Check moral units and their actual biblical texts using the separate Nehemiah start and end.",
+      "source_ids": [
+        "lyra-moral",
+        "lyra-literal-pal"
+      ]
+    },
+    {
+      "token": "2Esd",
+      "author": "Hugh of Saint-Cher",
+      "title": "Postillae in universa Biblia: in librum Nehemiae",
+      "bibliographic_locator": "Durham A.I.12, In II Esdram, ff. 226v–229r.",
+      "coverage_basis": "The opening explains the author’s name as consolation at 1:1; the manuscript follows First Esdras, which ends on 226r.",
+      "identity_limit": "Distinguish title and voice of Hugh, the anonymous Glossa, and Lyra’s two different courses of commentary.",
+      "rights_limit": "Medieval Latin; choose a rights-cleared historic transcription or print. No full English witness established here.",
+      "next_action": "Inspect the separate authored postil and compare the fourth chapter in the modern apparatus.",
+      "source_ids": [
+        "hugh",
+        "hugh-gloss"
+      ]
+    },
+    {
+      "token": "2Esd",
+      "author": "Medieval Latin glossators",
+      "title": "Glossa ordinaria cum Biblia latina",
+      "bibliographic_locator": "IRHT Gloss-e, Liber Esdrae secundus vel Neemiae, chap. 4.",
+      "coverage_basis": "The editorial surface distinguishes the glosses on the Jerusalem walls from the biblical text and the named postils transmitted alongside it.",
+      "identity_limit": "Treat each assigned voice independently; the compilation-wide traditional Walafrid attribution does not authenticate authorship of each gloss.",
+      "rights_limit": "Check the modern apparatus and historic base for independent rights.",
+      "next_action": "Acquire bounded historic glosses after checking attribution, lemma and manuscript.",
+      "source_ids": [
+        "glossa",
+        "hugh-gloss",
+        "lyra-gloss"
+      ]
+    },
+    {
+      "token": "2Esd",
+      "author": "Gaspar Sánchez",
+      "title": "In libros Ruth, Esdrae, Nehemiae, Tobiae, Iudith, Esther, Machabaeorum commentarii",
+      "bibliographic_locator": "Universidad de Granada historic Latin edition; individually titled books include Nehemiah.",
+      "coverage_basis": "The historic title distinguishes Ezra and Nehemiah and identifies this material as an exegetical work by the Spanish Jesuit.",
+      "identity_limit": "The separate Kings/Chronicles commentary is a different publication; collect only the native Nehemiah constituent here.",
+      "rights_limit": "Historic Latin; no reusable English of this particular commentary demonstrated.",
+      "next_action": "Find the printed title header and closing boundary, then collate its chapter scheme.",
+      "source_ids": [
+        "sanchez"
+      ]
+    },
+    {
+      "token": "2Esd",
+      "author": "Denis the Carthusian",
+      "title": "Enarratio in librum Nehemiae (II Esdrae)",
+      "bibliographic_locator": "Cologne 1551, Poitiers XVIg-1459 pièce 1, catalogue no. 655.",
+      "coverage_basis": "The printed volume distinguishes its expositions of Ezra and Nehemiah from one another and from the appended treatise.",
+      "identity_limit": "Hold as a known constituent within a multiwork print until its own Latin opening and close are checked.",
+      "rights_limit": "Historical Latin source. No English for this constituent established.",
+      "next_action": "Locate the rubric and explicit in the historical volume and inspect its authorial rather than biblical units.",
+      "source_ids": [
+        "denis"
+      ]
+    },
+    {
+      "token": "2Esd",
+      "author": "Augustin Calmet",
+      "title": "Commentaire littéral sur tous les livres de l'Ancien et du Nouveau Testament: Esdras et Néhémie",
+      "bibliographic_locator": "Les deux Livres d’Esdras, Tobie, Judith, et Esther, Pierre Emery, Paris 1712.",
+      "coverage_basis": "The book is the further historical Ezra narrative of Nehemiah within the two biblical books called Esdras by the French volume. The original uses both names.",
+      "identity_limit": "Do not substitute an English edition of Calmet’s Bible dictionary for this original French exegesis.",
+      "rights_limit": "Historical French. Full English coverage of this actual work remains unestablished.",
+      "next_action": "Collate the second book’s pages under this imprint, separating commentary from printed Scripture.",
+      "source_ids": [
+        "calmet",
+        "calmet-print"
+      ]
+    },
+    {
+      "token": "2Esd",
+      "author": "Peter Comestor",
+      "title": "Historia scholastica: Historia libri Esdrae",
+      "bibliographic_locator": "Paderborn digital print, historical Ezra narrative, chapters VI–X.",
+      "coverage_basis": "Under VI and VII appear Nehemiah and Jerusalem’s rebuilding. The following titles include the recovered fire, Tabernacles, and dedication/death.",
+      "identity_limit": "Historical narrative combines source books. The recovered fire relates specifically to 2 Maccabees 1:18–36; Nehemiah’s name alone cannot route every chapter to canonical Nehemiah.",
+      "rights_limit": "Historic Latin; exact wording, rights of the selected delivery, and full English translation require verification.",
+      "next_action": "Check each embedded source text separately. Distinguish interpretive additions from biblical retelling.",
+      "source_ids": [
+        "comestor"
+      ]
+    },
+    {
+      "token": "2Esd",
+      "author": "Cornelius a Lapide",
+      "title": "Commentaria in Scripturam Sacram",
+      "bibliographic_locator": "Meursius 1679, Commentarius in Esdram, Nehemiam, Tobiam, Judith, Esther et Machabeos.",
+      "coverage_basis": "The Latin expounds the letters and timber in 2:7–8. The lapide.org English constituent has an introduction and 13 chapter deliveries, including the rebuke to creditors in chapter 5.",
+      "identity_limit": "This book is distinct from the Gospel commentary previously available in historical English. Do not substitute the author’s Tobit work or a same-title English dictionary.",
+      "rights_limit": "Historic Latin. The modern lapide.org publisher credits Claude AI and declares the English public domain. The precise model and complete unit-by-unit correspondence remain unverified.",
+      "next_action": "Collate all 13 English chapters and the argumentum against the independently located historic Latin.",
+      "source_ids": [
+        "lapide-print",
+        "lapide-latin",
+        "lapide-claude",
+        "lapide-terms"
+      ]
+    },
+    {
+      "token": "2Esd",
+      "author": "Sulpicius Severus",
+      "title": "Chronica",
+      "bibliographic_locator": "Book II chapter 11; historical NPNF II.11 English by Alexander Roberts.",
+      "coverage_basis": "The first-person prayer and commission in 1:1–4 and 2:1–8, the wall and its defense are retold and interpreted in the wider chronological reconstruction.",
+      "identity_limit": "Sulpicius’s own chronology and list of the returning tribes are distinct from the biblical wording. One native historical chapter is not a commentary on every verse in Nehemiah.",
+      "rights_limit": "Historic original and translated witnesses. Inspect the holdings of the existing registered work and the exact expression before reusing its wording.",
+      "next_action": "Collate the native chapter and identify which biblical narratives it materially interprets, separating harmonization and chronology.",
+      "source_ids": [
+        "sulpicius"
+      ],
+      "work_id": "work.sulpicius-severus.chronica"
+    },
+    {
+      "token": "2Esd",
+      "author": "Jerome",
+      "title": "Epistula 53 ad Paulinum",
+      "bibliographic_locator": "Letter 53, §8, survey of the biblical books; historical NPNF II.6 English.",
+      "coverage_basis": "Jerome interprets the names Ezra and Nehemiah, their united book, and the deeper meaning of the restoration including the arrangement of individual families for the walls and towers.",
+      "identity_limit": "Bede quotes this letter in his prologue. The letter is separate from Jerome’s own Vulgate preface and from Bede’s commentary. This is primarily a book-level observation.",
+      "rights_limit": "Historical Latin and nineteenth-century English. Modern electronic boundary and transcription rights require verification.",
+      "next_action": "Collate the original letter and determine whether this book-level passage has a defensible bounded relationship to the family building lists.",
+      "source_ids": [
+        "jerome",
+        "bede-hab"
+      ]
+    },
+    {
+      "token": "2Esd",
+      "author": "Jerome",
+      "title": "Praefatio in Ezram",
+      "bibliographic_locator": "Preface on the Hebrew translation of Ezra and Nehemiah, addressed to Domnio and Rogatianus. Mark DelCogliano, English, 2004.",
+      "coverage_basis": "Jerome explicitly discusses why the two named books are printed as one and rejects an equation of the result with third and fourth Esdras.",
+      "identity_limit": "This is book-level textual criticism, distinct from Letter 53, the apocalypses and Greek Esdras A. Neither the single volume nor the title supplies a specific Nehemiah verse edge.",
+      "rights_limit": "Public-domain English as stated by its translator; independently check the original Latin and avoid substituting a shorter English summary.",
+      "next_action": "Preserve the book-level identity and prologue bounds separately from the biblical text and the verse registry.",
+      "source_ids": [
+        "jerome-pref",
+        "esdra-a",
+        "esdra-b"
+      ]
+    },
+    {
+      "token": "2Esd",
+      "author": "Pope Francis",
+      "title": "Aperuit illis",
+      "bibliographic_locator": "Apostolic letter, 30 September 2019 §4.",
+      "coverage_basis": "The reunion at the Water Gate, the people’s attentive listening, and the Levites’ interpretation and the movement from tears to joy in 8:1,3,8–10 underpin the argument for public proclamation of Scripture.",
+      "identity_limit": "This native numbered paragraph is independent of the Pope’s homily from the following April. The official translation has no identified individual translator in the text consulted.",
+      "rights_limit": "Modern official English and original require explicit reuse rights before inclusion. Public access is sufficient for this bibliography.",
+      "next_action": "Retain the official dated work, review its standing and permission, and collate any allowed original and translation to §4.",
+      "source_ids": [
+        "francis-letter"
+      ]
+    },
+    {
+      "token": "2Esd",
+      "author": "Pope Francis",
+      "title": "To be filled with joy",
+      "bibliographic_locator": "Morning homily at Santa Marta, 16 April 2020, official Vatican English.",
+      "coverage_basis": "In interpreting spiritual joy, Francis turns to Nehemiah’s gathered audience, its weeping, and the strength identified with joy in 8:8–10.",
+      "identity_limit": "A separately dated homily with a different argumentative scope from the letter Aperuit illis. The page is a modern official English rendering.",
+      "rights_limit": "Modern Vatican rights. No open republication or individual English translator attribution established.",
+      "next_action": "Retain the homily as a documentary lead and review the identifiable original expression and permitted use.",
+      "source_ids": [
+        "francis-homily"
+      ]
+    },
+    {
+      "token": "2Esd",
+      "author": "Ambrose of Milan",
+      "title": "De Tobia",
+      "bibliographic_locator": "Authorial unit 70, both registered CSEL-based Latin and Sophia English.",
+      "coverage_basis": "In 5:11–12 he interprets return of property and the creditors’ undertaking not to demand more as a precedent against usury; both expressions are already admitted at that same locus.",
+      "identity_limit": "The two registered passage IDs represent two expressions of one source unit, not two distinct interpretations.",
+      "rights_limit": "Retain the separate applicable original and English rights and established correspondence.",
+      "next_action": "Preserve existing canonical edges, IDs and bilingual receipt.",
+      "source_ids": [
+        "ambrose"
+      ],
+      "work_id": "work.ambrose.de-tobia"
+    },
+    {
+      "token": "2Esd",
+      "author": "Richard Challoner",
+      "title": "Annotations to the Douay Old Testament",
+      "bibliographic_locator": "Gutenberg 1581, native Nehemiah lines 48967–50511, 13 chapters, and the numbered American control.",
+      "coverage_basis": "Five post-verse annotation paragraphs occur in chapters 7, 9, 12 and 13. At 7:70 the first identifies Athersatha. A different two-line editorial transition after 7:69 concerns the written record and is absent from the numbered control.",
+      "identity_limit": "Keep the transition qualified and distinct from Challoner’s individually numbered footnotes. The historical book introduction and chapter summaries are separate again.",
+      "rights_limit": "Use existing historical English delivery and edition rights; do not assign unattested authorship to a typographical parenthesis.",
+      "next_action": "Collate every numbered lemma and preserve the five source bounds, treating the separate historical transition on its own evidence.",
+      "source_ids": [
+        "challoner",
+        "numbered"
+      ],
+      "work_id": "work.richard-challoner.old-testament-annotations"
+    }
+  ],
+  "queue_review": {
+    "command": "tools/commentary-work-index queue --book 2Esd --json",
+    "totals": {
+      "actions": {
+        "all-requested-expressions-verified": 1,
+        "locate-complete-edition": 12,
+        "review-author-standing": 46,
+        "review-identity": 2
+      },
+      "book_attributions": 56,
+      "books": 1,
+      "queue_entries": 61,
+      "registered_works": 1,
+      "scope": {
+        "eligible": 15,
+        "unreviewed": 46
+      },
+      "verified_expressions": 2,
+      "whole_expressions": 2
+    },
+    "rows": [
+      {
+        "key": "lead:cornelius%20a%20lapide/commentaria%20in%20scripturam%20sacram",
+        "author": "Cornelius a Lapide",
+        "title": "Commentaria in Scripturam Sacram",
+        "scope": "eligible",
+        "work_id": null,
+        "next_action": "review-identity",
+        "sources": [
+          "book_attributions",
+          "chapter_leads"
+        ],
+        "names": [
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Acta Apostolorum"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Acta Apostolorum, Epistolas Canonicas et Apocalypsin"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Acta Apostolorum, Epistolas canonicas et Apocalypsin"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Danielem prophetam"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Ecclesiasticum"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Epistolas Canonicas"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Esdram, Nehemiam, Tobiam, Iudith, Esther et Machabaeos"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Esdram, Nehemiam, Tobiam, Judith, Esther et Machabaeos"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Ieremiam prophetam"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Ieremiam, Threnos et Baruch"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Iosue, Iudicum, Ruth, IV libros Regum et II Paralipomenon"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Isaiam prophetam"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Jeremiam prophetam"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Numeros"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Omnes Divi Pauli Epistolas"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Pentateuchum Mosis"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Pentateuchum Mosis: In Exodum"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Pentateuchum Mosis: In Leviticum"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Pentateuchum Mosis: In Numeros"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Pentateuchum Mosis: in Genesim"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Proverbia Salomonis"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Sapientiam"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Scripturam Sacram"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in duodecim prophetas minores"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in epistolas canonicas"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in librum Iob"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in omnes divi Pauli epistolas"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in quatuor Evangelia"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in quatuor Evangelia: in Matthaeum"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentarius in Ecclesiasten"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentarius in Ecclesiasticum"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentarius in Evangelium secundum Matthaeum"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentarius in Librum Sapientiae"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentarius in epistolam ad Galatas"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentarius in quatuor Evangelia"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentary on Isaiah"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentary on the Gospel of John"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentary on the Pentateuch: Exodus"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentary on the Pentateuch: Genesis"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentary on the Pentateuch: Leviticus"
+          ]
+        ]
+      },
+      {
+        "key": "lead:hugh%20of%20saint-cher/postillae%20in%20universa%20biblia",
+        "author": "Hugh of Saint-Cher",
+        "title": "Postillae in universa Biblia",
+        "scope": "eligible",
+        "work_id": null,
+        "next_action": "review-identity",
+        "sources": [
+          "book_attributions",
+          "chapter_leads"
+        ],
+        "names": [
+          [
+            "Hugh of Saint-Cher",
+            "Postilla in Acta Apostolorum"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postilla in Apocalypsim"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postilla in Danielem"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postilla in Ecclesiasticum"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postilla in Epistolam ad Romanos"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postilla in Evangelium secundum Matthaeum"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postilla in Ezechielem"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postilla in Ieremiam"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postilla in Psalterium"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postilla in Sophoniam"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postilla in epistolam ad Galatas"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postilla in epistolam ad Philippenses"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postilla in librum Iob"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postilla in totam Bibliam"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postilla on Isaiah"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postilla on Jeremiah"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postilla on the Whole Bible"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postilla super Actus Apostolorum"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postillae in Psalterium"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postillae in Universa Biblia"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postillae in totam Bibliam"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postillae in universa Biblia"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postillae in universa Biblia iuxta quadruplicem sensum"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postillae in universa Biblia: In Danielem"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postillae in universa Biblia: In Exodum"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postillae in universa Biblia: In Leviticum"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postillae in universa Biblia: In Osee"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postillae in universa Biblia: In librum Numerorum"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postillae in universa Biblia: in Osee"
+          ]
+        ]
+      },
+      {
+        "key": "lead:bede/in%20ezram%20et%20neemiam",
+        "author": "Bede",
+        "title": "In Ezram et Neemiam",
+        "scope": "eligible",
+        "work_id": null,
+        "next_action": "locate-complete-edition",
+        "sources": [
+          "book_attributions"
+        ],
+        "names": [
+          [
+            "Bede",
+            "In Ezram et Neemiam"
+          ]
+        ]
+      },
+      {
+        "key": "lead:bede%20the%20venerable/in%20ezram%20et%20neemiam",
+        "author": "Bede the Venerable",
+        "title": "In Ezram et Neemiam",
+        "scope": "eligible",
+        "work_id": null,
+        "next_action": "locate-complete-edition",
+        "sources": [
+          "book_attributions",
+          "chapter_leads"
+        ],
+        "names": [
+          [
+            "Bede the Venerable",
+            "In Ezram et Neemiam"
+          ]
+        ]
+      },
+      {
+        "key": "lead:denis%20the%20carthusian/enarratio%20in%20libros%20esdrae%20et%20nehemiae",
+        "author": "Denis the Carthusian",
+        "title": "Enarratio in libros Esdrae et Nehemiae",
+        "scope": "eligible",
+        "work_id": null,
+        "next_action": "locate-complete-edition",
+        "sources": [
+          "book_attributions"
+        ],
+        "names": [
+          [
+            "Denis the Carthusian",
+            "Enarratio in libros Esdrae et Nehemiae"
+          ]
+        ]
+      },
+      {
+        "key": "lead:denis%20the%20carthusian/enarratio%20in%20librum%20nehemiae%20%28ii%20esdrae%29",
+        "author": "Denis the Carthusian",
+        "title": "Enarratio in librum Nehemiae (II Esdrae)",
+        "scope": "eligible",
+        "work_id": null,
+        "next_action": "locate-complete-edition",
+        "sources": [
+          "book_attributions"
+        ],
+        "names": [
+          [
+            "Denis the Carthusian",
+            "Enarratio in librum Nehemiae (II Esdrae)"
+          ]
+        ]
+      },
+      {
+        "key": "lead:denis%20the%20carthusian/enarrationes%20in%20libros%20esdrae%20et%20nehemiae",
+        "author": "Denis the Carthusian",
+        "title": "Enarrationes in libros Esdrae et Nehemiae",
+        "scope": "eligible",
+        "work_id": null,
+        "next_action": "locate-complete-edition",
+        "sources": [
+          "book_attributions"
+        ],
+        "names": [
+          [
+            "Denis the Carthusian",
+            "Enarrationes in libros Esdrae et Nehemiae"
+          ]
+        ]
+      },
+      {
+        "key": "lead:denis%20the%20carthusian/enarrationes%20in%20omnes%20libros%20sacrae%20scripturae",
+        "author": "Denis the Carthusian",
+        "title": "Enarrationes in omnes libros sacrae Scripturae",
+        "scope": "eligible",
+        "work_id": null,
+        "next_action": "locate-complete-edition",
+        "sources": [
+          "chapter_leads"
+        ],
+        "names": [
+          [
+            "Denis the Carthusian",
+            "Enarrationes in omnes libros sacrae Scripturae"
+          ]
+        ]
+      },
+      {
+        "key": "lead:denis%20the%20carthusian/enarrationes%20in%20universam%20bibliam",
+        "author": "Denis the Carthusian",
+        "title": "Enarrationes in universam Bibliam",
+        "scope": "eligible",
+        "work_id": null,
+        "next_action": "locate-complete-edition",
+        "sources": [
+          "chapter_leads"
+        ],
+        "names": [
+          [
+            "Denis the Carthusian",
+            "Commentary on Exodus"
+          ],
+          [
+            "Denis the Carthusian",
+            "Commentary on the Gospel of John"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Acta Apostolorum"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Actus Apostolorum"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Danielem prophetam"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Ecclesiasten"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Ecclesiasticum"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Epistolam II ad Corinthios"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Epistolam ad Ephesios"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Epistolam ad Romanos"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Evangelium secundum Ioannem"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Evangelium secundum Lucam"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Evangelium secundum Marcum"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Evangelium secundum Matthaeum"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Exodum"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Genesim"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Isaiam"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Isaiam prophetam"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Jeremiam prophetam"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Leviticum"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Librum Sapientiae"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in epistolam I ad Thessalonicenses"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in epistolam I ad Timotheum"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in epistolam ad Colossenses"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in epistolam ad Galatas"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in epistolam ad Hebraeos"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in epistolam ad Philemonem"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in epistolam ad Philippenses"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in epistolam ad Titum"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in epistolam ii ad Thessalonicenses"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in librum Esther"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in librum Iob"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in librum Numerorum"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in librum Sapientiae"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in librum Tobiae"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in librum primum Regum"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarrationes in Psalmos"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarrationes in duodecim prophetas minores"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarrationes in quatuor Evangelistas"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarrationes in universam Bibliam"
+          ]
+        ]
+      },
+      {
+        "key": "lead:hugh%20of%20saint-cher/postillae%20in%20universa%20biblia%3A%20in%20esdram%20et%20nehemiam",
+        "author": "Hugh of Saint-Cher",
+        "title": "Postillae in universa Biblia: in Esdram et Nehemiam",
+        "scope": "eligible",
+        "work_id": null,
+        "next_action": "locate-complete-edition",
+        "sources": [
+          "book_attributions"
+        ],
+        "names": [
+          [
+            "Hugh of Saint-Cher",
+            "Postillae in universa Biblia: in Esdram et Nehemiam"
+          ]
+        ]
+      },
+      {
+        "key": "lead:hugh%20of%20saint-cher/postillae%20in%20universa%20biblia%3A%20in%20librum%20nehemiae",
+        "author": "Hugh of Saint-Cher",
+        "title": "Postillae in universa Biblia: in librum Nehemiae",
+        "scope": "eligible",
+        "work_id": null,
+        "next_action": "locate-complete-edition",
+        "sources": [
+          "book_attributions"
+        ],
+        "names": [
+          [
+            "Hugh of Saint-Cher",
+            "Postillae in universa Biblia: in librum Nehemiae"
+          ]
+        ]
+      },
+      {
+        "key": "lead:nicholas%20of%20lyra/postilla%20litteralis%20super%20totam%20bibliam",
+        "author": "Nicholas of Lyra",
+        "title": "Postilla litteralis super totam Bibliam",
+        "scope": "eligible",
+        "work_id": null,
+        "next_action": "locate-complete-edition",
+        "sources": [
+          "book_attributions",
+          "chapter_leads"
+        ],
+        "names": [
+          [
+            "Nicholas of Lyra",
+            "Literal Postill on Leviticus"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Literal Postill on the Whole Bible"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Literal Postill on the Whole Bible: Leviticus"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla Litteralis super Totam Bibliam"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis on Jeremiah"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis on Luke"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis super Evangelium Matthaei"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis super Genesim"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis super Isaiam"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis super Psalterium"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis super librum Sapientiae"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis super totam Bibliam"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis super totam Bibliam (in Michaeam)"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis super totam Bibliam: Genesis"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis super totam Bibliam: In Danielem"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis super totam Bibliam: In Exodum"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis super totam Bibliam: In Leviticum"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis super totam Bibliam: In Numeros"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis super totam Bibliam: In Osee"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis super totam Bibliam: In librum Numerorum"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis super totam Bibliam: in Osee"
+          ]
+        ]
+      },
+      {
+        "key": "lead:nicholas%20of%20lyra/postilla%20litteralis%20super%20totam%20bibliam%3A%20in%20ii%20esdrae%20%28nehemiam%29",
+        "author": "Nicholas of Lyra",
+        "title": "Postilla litteralis super totam Bibliam: in II Esdrae (Nehemiam)",
+        "scope": "eligible",
+        "work_id": null,
+        "next_action": "locate-complete-edition",
+        "sources": [
+          "book_attributions"
+        ],
+        "names": [
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis super totam Bibliam: in II Esdrae (Nehemiam)"
+          ]
+        ]
+      },
+      {
+        "key": "lead:walafrid%20strabo/glossa%20ordinaria%20%28in%20libros%20esdrae%20et%20nehemiae%29",
+        "author": "Walafrid Strabo",
+        "title": "Glossa ordinaria (in libros Esdrae et Nehemiae)",
+        "scope": "eligible",
+        "work_id": null,
+        "next_action": "locate-complete-edition",
+        "sources": [
+          "book_attributions"
+        ],
+        "names": [
+          [
+            "Walafrid Strabo",
+            "Glossa ordinaria (in libros Esdrae et Nehemiae)"
+          ]
+        ]
+      },
+      {
+        "key": "lead:adam%20clarke/the%20holy%20bible%20with%20a%20commentary%20and%20critical%20notes",
+        "author": "Adam Clarke",
+        "title": "The Holy Bible with a Commentary and Critical Notes",
+        "scope": "unreviewed",
+        "work_id": null,
+        "next_action": "review-author-standing",
+        "sources": [
+          "book_attributions"
+        ],
+        "names": [
+          [
+            "Adam Clarke",
+            "The Holy Bible with a Commentary and Critical Notes"
+          ],
+          [
+            "Adam Clarke",
+            "The Holy Bible with a Commentary and Critical Notes: Jeremiah"
+          ]
+        ]
+      },
+      {
+        "key": "lead:adam%20clarke/the%20holy%20bible%20with%20a%20commentary%20and%20critical%20notes%3A%20nehemiah",
+        "author": "Adam Clarke",
+        "title": "The Holy Bible with a Commentary and Critical Notes: Nehemiah",
+        "scope": "unreviewed",
+        "work_id": null,
+        "next_action": "review-author-standing",
+        "sources": [
+          "book_attributions"
+        ],
+        "names": [
+          [
+            "Adam Clarke",
+            "The Holy Bible with a Commentary and Critical Notes: Nehemiah"
+          ]
+        ]
+      },
+      {
+        "key": "lead:augustin%20calmet/commentaire%20litt%C3%A9ral%20sur%20tous%20les%20livres%20de%20l%27ancien%20et%20du%20nouveau%20testament",
+        "author": "Augustin Calmet",
+        "title": "Commentaire littéral sur tous les livres de l'Ancien et du Nouveau Testament",
+        "scope": "unreviewed",
+        "work_id": null,
+        "next_action": "review-author-standing",
+        "sources": [
+          "book_attributions"
+        ],
+        "names": [
+          [
+            "Augustin Calmet",
+            "Commentaire Littéral sur Tous les Livres de l'Ancien et du Nouveau Testament"
+          ],
+          [
+            "Augustin Calmet",
+            "Commentaire litteral sur tous les livres de l'Ancien et du Nouveau Testament"
+          ],
+          [
+            "Augustin Calmet",
+            "Commentaire litteral sur tous les livres de l'Ancien et du Nouveau Testament: la Genese"
+          ],
+          [
+            "Augustin Calmet",
+            "Commentaire littéral sur Jérémie"
+          ],
+          [
+            "Augustin Calmet",
+            "Commentaire littéral sur la Genèse"
+          ],
+          [
+            "Augustin Calmet",
+            "Commentaire littéral sur le livre de Job"
+          ],
+          [
+            "Augustin Calmet",
+            "Commentaire littéral sur les Actes des Apôtres"
+          ],
+          [
+            "Augustin Calmet",
+            "Commentaire littéral sur tous les livres de l'Ancien et du Nouveau Testament"
+          ],
+          [
+            "Augustin Calmet",
+            "Commentaire littéral sur tous les livres de l'Ancien et du Nouveau Testament (Jérémie)"
+          ],
+          [
+            "Augustin Calmet",
+            "Commentaire littéral sur tous les livres de l'Ancien et du Nouveau Testament: Daniel"
+          ],
+          [
+            "Augustin Calmet",
+            "Commentaire littéral sur tous les livres de l'Ancien et du Nouveau Testament: L'Exode"
+          ],
+          [
+            "Augustin Calmet",
+            "Commentaire littéral sur tous les livres de l'Ancien et du Nouveau Testament: Le Lévitique"
+          ],
+          [
+            "Augustin Calmet",
+            "Commentaire littéral sur tous les livres de l'Ancien et du Nouveau Testament: Les Nombres"
+          ],
+          [
+            "Augustin Calmet",
+            "Commentaire littéral sur tous les livres de l'Ancien et du Nouveau Testament: Osée"
+          ],
+          [
+            "Augustin Calmet",
+            "Literal Commentary on All the Books of the Old and New Testament"
+          ],
+          [
+            "Augustin Calmet",
+            "Literal Commentary on All the Books of the Old and New Testament: Leviticus"
+          ],
+          [
+            "Augustin Calmet",
+            "Literal Commentary on Exodus"
+          ]
+        ]
+      },
+      {
+        "key": "lead:augustin%20calmet/commentaire%20litt%C3%A9ral%20sur%20tous%20les%20livres%20de%20l%27ancien%20et%20du%20nouveau%20testament%3A%20esdras%20et%20n%C3%A9h%C3%A9mie",
+        "author": "Augustin Calmet",
+        "title": "Commentaire littéral sur tous les livres de l'Ancien et du Nouveau Testament: Esdras et Néhémie",
+        "scope": "unreviewed",
+        "work_id": null,
+        "next_action": "review-author-standing",
+        "sources": [
+          "book_attributions"
+        ],
+        "names": [
+          [
+            "Augustin Calmet",
+            "Commentaire littéral sur tous les livres de l'Ancien et du Nouveau Testament: Esdras et Néhémie"
+          ]
+        ]
+      },
+      {
+        "key": "lead:carl%20friedrich%20keil/biblical%20commentary%20on%20the%20books%20of%20ezra%2C%20nehemiah%2C%20and%20esther",
+        "author": "Carl Friedrich Keil",
+        "title": "Biblical Commentary on the Books of Ezra, Nehemiah, and Esther",
+        "scope": "unreviewed",
+        "work_id": null,
+        "next_action": "review-author-standing",
+        "sources": [
+          "book_attributions"
+        ],
+        "names": [
+          [
+            "Carl Friedrich Keil",
+            "Biblical Commentary on the Books of Ezra, Nehemiah, and Esther"
+          ]
+        ]
+      },
+      {
+        "key": "lead:carl%20friedrich%20keil/biblischer%20commentar%20%C3%BCber%20die%20nachexilischen%20geschichtsb%C3%BCcher%3A%20chronik%2C%20esra%2C%20nehemia%20und%20esther",
+        "author": "Carl Friedrich Keil",
+        "title": "Biblischer Commentar über die nachexilischen Geschichtsbücher: Chronik, Esra, Nehemia und Esther",
+        "scope": "unreviewed",
+        "work_id": null,
+        "next_action": "review-author-standing",
+        "sources": [
+          "book_attributions"
+        ],
+        "names": [
+          [
+            "Carl Friedrich Keil",
+            "Biblischer Commentar über die nachexilischen Geschichtsbücher: Chronik, Esra, Nehemia und Esther"
+          ]
+        ]
+      },
+      {
+        "key": "lead:charles%20simeon/horae%20homileticae",
+        "author": "Charles Simeon",
+        "title": "Horae Homileticae",
+        "scope": "unreviewed",
+        "work_id": null,
+        "next_action": "review-author-standing",
+        "sources": [
+          "book_attributions"
+        ],
+        "names": [
+          [
+            "Charles Simeon",
+            "Horae Homileticae"
+          ]
+        ]
+      },
+      {
+        "key": "lead:charles%20simeon/horae%20homileticae%3A%20discourses%20on%20nehemiah",
+        "author": "Charles Simeon",
+        "title": "Horae Homileticae: Discourses on Nehemiah",
+        "scope": "unreviewed",
+        "work_id": null,
+        "next_action": "review-author-standing",
+        "sources": [
+          "book_attributions"
+        ],
+        "names": [
+          [
+            "Charles Simeon",
+            "Horae Homileticae: Discourses on Nehemiah"
+          ]
+        ]
+      },
+      {
+        "key": "lead:christopher%20wordsworth/the%20holy%20bible%20with%20notes%20and%20introductions",
+        "author": "Christopher Wordsworth",
+        "title": "The Holy Bible with Notes and Introductions",
+        "scope": "unreviewed",
+        "work_id": null,
+        "next_action": "review-author-standing",
+        "sources": [
+          "book_attributions"
+        ],
+        "names": [
+          [
+            "Christopher Wordsworth",
+            "The Holy Bible with Notes and Introductions"
+          ]
+        ]
+      },
+      {
+        "key": "lead:christopher%20wordsworth/the%20holy%20bible%20with%20notes%20and%20introductions%3A%20ezra%20and%20nehemiah",
+        "author": "Christopher Wordsworth",
+        "title": "The Holy Bible with Notes and Introductions: Ezra and Nehemiah",
+        "scope": "unreviewed",
+        "work_id": null,
+        "next_action": "review-author-standing",
+        "sources": [
+          "book_attributions"
+        ],
+        "names": [
+          [
+            "Christopher Wordsworth",
+            "The Holy Bible with Notes and Introductions: Ezra and Nehemiah"
+          ]
+        ]
+      },
+      {
+        "key": "lead:ernst%20bertheau/die%20b%C3%BCcher%20esra%2C%20nechemia%20und%20ester",
+        "author": "Ernst Bertheau",
+        "title": "Die Bücher Esra, Nechemia und Ester",
+        "scope": "unreviewed",
+        "work_id": null,
+        "next_action": "review-author-standing",
+        "sources": [
+          "book_attributions"
+        ],
+        "names": [
+          [
+            "Ernst Bertheau",
+            "Die Bücher Esra, Nechemia und Ester"
+          ]
+        ]
+      },
+      {
+        "key": "lead:ernst%20bertheau/die%20b%C3%BCcher%20esra%2C%20nechemja%20und%20ester",
+        "author": "Ernst Bertheau",
+        "title": "Die Bücher Esra, Nechemja und Ester",
+        "scope": "unreviewed",
+        "work_id": null,
+        "next_action": "review-author-standing",
+        "sources": [
+          "book_attributions"
+        ],
+        "names": [
+          [
+            "Ernst Bertheau",
+            "Die Bücher Esra, Nechemja und Ester"
+          ]
+        ]
+      },
+      {
+        "key": "lead:gaspar%20s%C3%A1nchez/commentarii%20in%20ruth%2C%20esdram%2C%20nehemiam%2C%20tobiam%2C%20judith%2C%20esther%20et%20machabaeos",
+        "author": "Gaspar Sánchez",
+        "title": "Commentarii in Ruth, Esdram, Nehemiam, Tobiam, Judith, Esther et Machabaeos",
+        "scope": "unreviewed",
+        "work_id": null,
+        "next_action": "review-author-standing",
+        "sources": [
+          "book_attributions"
+        ],
+        "names": [
+          [
+            "Gaspar Sánchez",
+            "Commentarii in Ruth, Esdram, Nehemiam, Tobiam, Judith, Esther et Machabaeos"
+          ]
+        ]
+      },
+      {
+        "key": "lead:george%20leo%20haydock/haydock%27s%20catholic%20family%20bible%20commentary%3A%20notes%20on%202%20esdras%20%28nehemiah%29",
+        "author": "George Leo Haydock",
+        "title": "Haydock's Catholic Family Bible Commentary: notes on 2 Esdras (Nehemiah)",
+        "scope": "unreviewed",
+        "work_id": null,
+        "next_action": "review-author-standing",
+        "sources": [
+          "book_attributions"
+        ],
+        "names": [
+          [
+            "George Leo Haydock",
+            "Haydock's Catholic Family Bible Commentary: notes on 2 Esdras (Nehemiah)"
+          ]
+        ]
+      },
+      {
+        "key": "lead:giovanni%20stefano%20menochio/brevis%20explicatio%20sensus%20litteralis%20totius%20sacrae%20scripturae",
+        "author": "Giovanni Stefano Menochio",
+        "title": "Brevis explicatio sensus litteralis totius Sacrae Scripturae",
+        "scope": "unreviewed",
+        "work_id": null,
+        "next_action": "review-author-standing",
+        "sources": [
+          "book_attributions"
+        ],
+        "names": [
+          [
+            "Giovanni Stefano Menochio",
+            "Brevis Explicatio Sensus Litteralis Totius Sacrae Scripturae"
+          ],
+          [
+            "Giovanni Stefano Menochio",
+            "Brevis explicatio sensus literalis totius Sacrae Scripturae"
+          ],
+          [
+            "Giovanni Stefano Menochio",
+            "Brevis explicatio sensus litteralis totius Sacrae Scripturae"
+          ],
+          [
+            "Giovanni Stefano Menochio",
+            "Brevis explicatio sensus litteralis totius Scripturae"
+          ]
+        ]
+      },
+      {
+        "key": "lead:giovanni%20stefano%20menochio/brevis%20expositio%20sensus%20litteralis%20totius%20sacrae%20scripturae%3A%20in%20nehemiam",
+        "author": "Giovanni Stefano Menochio",
+        "title": "Brevis expositio sensus litteralis totius Sacrae Scripturae: in Nehemiam",
+        "scope": "unreviewed",
+        "work_id": null,
+        "next_action": "review-author-standing",
+        "sources": [
+          "book_attributions"
+        ],
+        "names": [
+          [
+            "Giovanni Stefano Menochio",
+            "Brevis expositio sensus litteralis totius Sacrae Scripturae: in Nehemiam"
+          ]
+        ]
+      },
+      {
+        "key": "lead:hugo%20grotius/annotationes%20in%20vetus%20testamentum%3A%20ad%20librum%20nehemiae",
+        "author": "Hugo Grotius",
+        "title": "Annotationes in Vetus Testamentum: ad librum Nehemiae",
+        "scope": "unreviewed",
+        "work_id": null,
+        "next_action": "review-author-standing",
+        "sources": [
+          "book_attributions"
+        ],
+        "names": [
+          [
+            "Hugo Grotius",
+            "Annotationes in Vetus Testamentum: ad librum Nehemiae"
+          ]
+        ]
+      },
+      {
+        "key": "lead:jacobus%20tirinus/commentarius%20in%20sacram%20scripturam",
+        "author": "Jacobus Tirinus",
+        "title": "Commentarius in Sacram Scripturam",
+        "scope": "unreviewed",
+        "work_id": null,
+        "next_action": "review-author-standing",
+        "sources": [
+          "book_attributions"
+        ],
+        "names": [
+          [
+            "Jacobus Tirinus",
+            "Commentarius in Acta Apostolorum"
+          ],
+          [
+            "Jacobus Tirinus",
+            "Commentarius in Sacram Scripturam"
+          ],
+          [
+            "Jacobus Tirinus",
+            "Commentarius in Vetus et Novum Testamentum"
+          ]
+        ]
+      },
+      {
+        "key": "lead:jacobus%20tirinus/commentarius%20in%20sacram%20scripturam%3A%20in%20librum%20ii%20esdrae%20seu%20nehemiae",
+        "author": "Jacobus Tirinus",
+        "title": "Commentarius in Sacram Scripturam: in librum II Esdrae seu Nehemiae",
+        "scope": "unreviewed",
+        "work_id": null,
+        "next_action": "review-author-standing",
+        "sources": [
+          "book_attributions"
+        ],
+        "names": [
+          [
+            "Jacobus Tirinus",
+            "Commentarius in Sacram Scripturam: in librum II Esdrae seu Nehemiae"
+          ]
+        ]
+      },
+      {
+        "key": "lead:johannes%20piscator/commentarii%20in%20omnes%20libros%20veteris%20testamenti",
+        "author": "Johannes Piscator",
+        "title": "Commentarii in omnes libros Veteris Testamenti",
+        "scope": "unreviewed",
+        "work_id": null,
+        "next_action": "review-author-standing",
+        "sources": [
+          "book_attributions"
+        ],
+        "names": [
+          [
+            "Johannes Piscator",
+            "Commentarii in omnes libros Veteris Testamenti"
+          ]
+        ]
+      },
+      {
+        "key": "lead:john%20gill/an%20exposition%20of%20the%20old%20testament",
+        "author": "John Gill",
+        "title": "An Exposition of the Old Testament",
+        "scope": "unreviewed",
+        "work_id": null,
+        "next_action": "review-author-standing",
+        "sources": [
+          "book_attributions"
+        ],
+        "names": [
+          [
+            "John Gill",
+            "An Exposition of the New Testament"
+          ],
+          [
+            "John Gill",
+            "An Exposition of the Old Testament"
+          ],
+          [
+            "John Gill",
+            "An Exposition of the Old Testament (Micah)"
+          ],
+          [
+            "John Gill",
+            "An Exposition of the Old Testament: Leviticus"
+          ],
+          [
+            "John Gill",
+            "An Exposition of the Old Testament: Numbers"
+          ],
+          [
+            "John Gill",
+            "An Exposition of the Old and New Testament"
+          ],
+          [
+            "John Gill",
+            "An Exposition of the Old and New Testaments"
+          ]
+        ]
+      },
+      {
+        "key": "lead:john%20gill/an%20exposition%20of%20the%20old%20testament%3A%20nehemiah",
+        "author": "John Gill",
+        "title": "An Exposition of the Old Testament: Nehemiah",
+        "scope": "unreviewed",
+        "work_id": null,
+        "next_action": "review-author-standing",
+        "sources": [
+          "book_attributions"
+        ],
+        "names": [
+          [
+            "John Gill",
+            "An Exposition of the Old Testament: Nehemiah"
+          ]
+        ]
+      },
+      {
+        "key": "lead:john%20trapp/a%20commentary%20or%20exposition%20upon%20the%20books%20of%20ezra%2C%20nehemiah%2C%20esther%2C%20job%20and%20psalms",
+        "author": "John Trapp",
+        "title": "A Commentary or Exposition upon the Books of Ezra, Nehemiah, Esther, Job and Psalms",
+        "scope": "unreviewed",
+        "work_id": null,
+        "next_action": "review-author-standing",
+        "sources": [
+          "book_attributions"
+        ],
+        "names": [
+          [
+            "John Trapp",
+            "A Commentary or Exposition upon the Books of Ezra, Nehemiah, Esther, Job and Psalms"
+          ]
+        ]
+      },
+      {
+        "key": "lead:john%20wesley/explanatory%20notes%20upon%20the%20old%20testament",
+        "author": "John Wesley",
+        "title": "Explanatory Notes upon the Old Testament",
+        "scope": "unreviewed",
+        "work_id": null,
+        "next_action": "review-author-standing",
+        "sources": [
+          "book_attributions"
+        ],
+        "names": [
+          [
+            "John Wesley",
+            "Explanatory Notes upon the Old Testament"
+          ]
+        ]
+      },
+      {
+        "key": "lead:joseph%20benson/commentary%20on%20the%20old%20and%20new%20testaments",
+        "author": "Joseph Benson",
+        "title": "Commentary on the Old and New Testaments",
+        "scope": "unreviewed",
+        "work_id": null,
+        "next_action": "review-author-standing",
+        "sources": [
+          "book_attributions"
+        ],
+        "names": [
+          [
+            "Joseph Benson",
+            "Commentary on the Old and New Testaments"
+          ]
+        ]
+      },
+      {
+        "key": "lead:manoel%20de%20s%C3%A1/notationes%20in%20totam%20scripturam%20sacram%3A%20in%20librum%20nehemiae",
+        "author": "Manoel de Sá",
+        "title": "Notationes in totam Scripturam Sacram: in librum Nehemiae",
+        "scope": "unreviewed",
+        "work_id": null,
+        "next_action": "review-author-standing",
+        "sources": [
+          "book_attributions"
+        ],
+        "names": [
+          [
+            "Manoel de Sá",
+            "Notationes in totam Scripturam Sacram: in librum Nehemiae"
+          ]
+        ]
+      },
+      {
+        "key": "lead:matthew%20henry/an%20exposition%20of%20the%20old%20and%20new%20testament",
+        "author": "Matthew Henry",
+        "title": "An Exposition of the Old and New Testament",
+        "scope": "unreviewed",
+        "work_id": null,
+        "next_action": "review-author-standing",
+        "sources": [
+          "book_attributions"
+        ],
+        "names": [
+          [
+            "Matthew Henry",
+            "An Exposition of the Old and New Testament"
+          ],
+          [
+            "Matthew Henry",
+            "An Exposition of the Old and New Testament (Micah)"
+          ],
+          [
+            "Matthew Henry",
+            "An Exposition of the Old and New Testament: Numbers"
+          ],
+          [
+            "Matthew Henry",
+            "An Exposition of the Old and New Testaments"
+          ]
+        ]
+      },
+      {
+        "key": "lead:matthew%20henry/an%20exposition%20of%20the%20old%20and%20new%20testament%3A%20nehemiah",
+        "author": "Matthew Henry",
+        "title": "An Exposition of the Old and New Testament: Nehemiah",
+        "scope": "unreviewed",
+        "work_id": null,
+        "next_action": "review-author-standing",
+        "sources": [
+          "book_attributions"
+        ],
+        "names": [
+          [
+            "Matthew Henry",
+            "An Exposition of the Old and New Testament: Nehemiah"
+          ]
+        ]
+      },
+      {
+        "key": "lead:matthew%20poole/annotations%20upon%20the%20holy%20bible",
+        "author": "Matthew Poole",
+        "title": "Annotations upon the Holy Bible",
+        "scope": "unreviewed",
+        "work_id": null,
+        "next_action": "review-author-standing",
+        "sources": [
+          "book_attributions"
+        ],
+        "names": [
+          [
+            "Matthew Poole",
+            "Annotations upon the Holy Bible"
+          ],
+          [
+            "Matthew Poole",
+            "Synopsis Criticorum Aliorumque Sacrae Scripturae Interpretum"
+          ],
+          [
+            "Matthew Poole",
+            "Synopsis criticorum aliorumque Sacrae Scripturae interpretum"
+          ]
+        ]
+      },
+      {
+        "key": "lead:matthew%20poole/annotations%20upon%20the%20holy%20bible%3A%20nehemiah",
+        "author": "Matthew Poole",
+        "title": "Annotations upon the Holy Bible: Nehemiah",
+        "scope": "unreviewed",
+        "work_id": null,
+        "next_action": "review-author-standing",
+        "sources": [
+          "book_attributions"
+        ],
+        "names": [
+          [
+            "Matthew Poole",
+            "Annotations upon the Holy Bible: Nehemiah"
+          ]
+        ]
+      },
+      {
+        "key": "lead:medieval%20latin%20glossators/glossa%20ordinaria%20cum%20biblia%20latina",
+        "author": "Medieval Latin glossators",
+        "title": "Glossa ordinaria cum Biblia latina",
+        "scope": "unreviewed",
+        "work_id": null,
+        "next_action": "review-author-standing",
+        "sources": [
+          "witnesses"
+        ],
+        "names": [
+          [
+            "Medieval Latin glossators",
+            "Glossa ordinaria cum Biblia latina"
+          ]
+        ]
+      },
+      {
+        "key": "lead:peter%20comestor/historia%20scholastica%3A%20historia%20libri%20esdrae",
+        "author": "Peter Comestor",
+        "title": "Historia scholastica: Historia libri Esdrae",
+        "scope": "unreviewed",
+        "work_id": null,
+        "next_action": "review-author-standing",
+        "sources": [
+          "book_attributions"
+        ],
+        "names": [
+          [
+            "Peter Comestor",
+            "Historia scholastica: Historia libri Esdrae"
+          ]
+        ]
+      },
+      {
+        "key": "lead:peter%20comestor/historia%20scholastica%3A%20historia%20libri%20esdrae%20et%20nehemiae",
+        "author": "Peter Comestor",
+        "title": "Historia Scholastica: Historia libri Esdrae et Nehemiae",
+        "scope": "unreviewed",
+        "work_id": null,
+        "next_action": "review-author-standing",
+        "sources": [
+          "book_attributions"
+        ],
+        "names": [
+          [
+            "Peter Comestor",
+            "Historia Scholastica: Historia libri Esdrae et Nehemiae"
+          ]
+        ]
+      },
+      {
+        "key": "lead:rabanus%20maurus%20%28catalogue%20attribution%29/commentaries%20on%20maccabees%2C%20ezra%20and%20nehemiah%2C%20and%20judith",
+        "author": "Rabanus Maurus (catalogue attribution)",
+        "title": "Commentaries on Maccabees, Ezra and Nehemiah, and Judith",
+        "scope": "unreviewed",
+        "work_id": null,
+        "next_action": "review-author-standing",
+        "sources": [
+          "witnesses"
+        ],
+        "names": [
+          [
+            "Rabanus Maurus (catalogue attribution)",
+            "Commentaries on Maccabees, Ezra and Nehemiah, and Judith"
+          ]
+        ]
+      },
+      {
+        "key": "lead:robert%20hawker/the%20poor%20man%27s%20commentary%20on%20the%20bible",
+        "author": "Robert Hawker",
+        "title": "The Poor Man's Commentary on the Bible",
+        "scope": "unreviewed",
+        "work_id": null,
+        "next_action": "review-author-standing",
+        "sources": [
+          "book_attributions"
+        ],
+        "names": [
+          [
+            "Robert Hawker",
+            "The Poor Man's Commentary on the Bible"
+          ]
+        ]
+      },
+      {
+        "key": "lead:robert%20jamieson/a%20commentary%2C%20critical%20and%20explanatory%2C%20on%20the%20whole%20bible",
+        "author": "Robert Jamieson",
+        "title": "A Commentary, Critical and Explanatory, on the Whole Bible",
+        "scope": "unreviewed",
+        "work_id": null,
+        "next_action": "review-author-standing",
+        "sources": [
+          "book_attributions"
+        ],
+        "names": [
+          [
+            "Robert Jamieson",
+            "A Commentary, Critical and Explanatory, on the Whole Bible"
+          ]
+        ]
+      },
+      {
+        "key": "lead:robert%20jamieson/a%20commentary%2C%20critical%20and%20explanatory%2C%20on%20the%20whole%20bible%3A%20nehemiah",
+        "author": "Robert Jamieson",
+        "title": "A Commentary, Critical and Explanatory, on the Whole Bible: Nehemiah",
+        "scope": "unreviewed",
+        "work_id": null,
+        "next_action": "review-author-standing",
+        "sources": [
+          "book_attributions"
+        ],
+        "names": [
+          [
+            "Robert Jamieson",
+            "A Commentary, Critical and Explanatory, on the Whole Bible: Nehemiah"
+          ]
+        ]
+      },
+      {
+        "key": "lead:thomas%20cajetan/commentarii%20in%20libros%20historiales%20veteris%20testamenti%3A%20in%20esdram%20et%20nehemiam",
+        "author": "Thomas Cajetan",
+        "title": "Commentarii in libros historiales Veteris Testamenti: in Esdram et Nehemiam",
+        "scope": "unreviewed",
+        "work_id": null,
+        "next_action": "review-author-standing",
+        "sources": [
+          "book_attributions"
+        ],
+        "names": [
+          [
+            "Thomas Cajetan",
+            "Commentarii in libros historiales Veteris Testamenti: in Esdram et Nehemiam"
+          ]
+        ]
+      },
+      {
+        "key": "lead:thomas%20cajetan/in%20omnes%20authenticos%20veteris%20testamenti%20historiales%20libros%20commentarii",
+        "author": "Thomas Cajetan",
+        "title": "In omnes authenticos Veteris Testamenti historiales libros commentarii",
+        "scope": "unreviewed",
+        "work_id": null,
+        "next_action": "review-author-standing",
+        "sources": [
+          "book_attributions"
+        ],
+        "names": [
+          [
+            "Thomas Cajetan",
+            "In omnes authenticos Veteris Testamenti historiales libros commentarii"
+          ]
+        ]
+      },
+      {
+        "key": "lead:thomas%20de%20vio%20cajetan/commentarii%20in%20libros%20historiales%20veteris%20testamenti%3A%20in%20esdram%20et%20nehemiam",
+        "author": "Thomas de Vio Cajetan",
+        "title": "Commentarii in libros historiales Veteris Testamenti: in Esdram et Nehemiam",
+        "scope": "unreviewed",
+        "work_id": null,
+        "next_action": "review-author-standing",
+        "sources": [
+          "book_attributions"
+        ],
+        "names": [
+          [
+            "Thomas de Vio Cajetan",
+            "Commentarii in libros historiales Veteris Testamenti: in Esdram et Nehemiam"
+          ]
+        ]
+      },
+      {
+        "key": "lead:thomas%20scott/the%20holy%20bible%20with%20explanatory%20notes%20and%20practical%20observations",
+        "author": "Thomas Scott",
+        "title": "The Holy Bible with Explanatory Notes and Practical Observations",
+        "scope": "unreviewed",
+        "work_id": null,
+        "next_action": "review-author-standing",
+        "sources": [
+          "book_attributions"
+        ],
+        "names": [
+          [
+            "Thomas Scott",
+            "The Holy Bible with Explanatory Notes and Practical Observations"
+          ]
+        ]
+      },
+      {
+        "key": "lead:thomas%20scott/the%20holy%20bible%20with%20explanatory%20notes%20and%20practical%20observations%3A%20nehemiah",
+        "author": "Thomas Scott",
+        "title": "The Holy Bible with Explanatory Notes and Practical Observations: Nehemiah",
+        "scope": "unreviewed",
+        "work_id": null,
+        "next_action": "review-author-standing",
+        "sources": [
+          "book_attributions"
+        ],
+        "names": [
+          [
+            "Thomas Scott",
+            "The Holy Bible with Explanatory Notes and Practical Observations: Nehemiah"
+          ]
+        ]
+      },
+      {
+        "key": "lead:walafrid%20strabo%20%28traditional%20attribution%29/glossa%20ordinaria%20in%20librum%20nehemiae",
+        "author": "Walafrid Strabo (traditional attribution)",
+        "title": "Glossa Ordinaria in librum Nehemiae",
+        "scope": "unreviewed",
+        "work_id": null,
+        "next_action": "review-author-standing",
+        "sources": [
+          "book_attributions"
+        ],
+        "names": [
+          [
+            "Walafrid Strabo (traditional attribution)",
+            "Glossa Ordinaria in librum Nehemiae"
+          ]
+        ]
+      },
+      {
+        "key": "lead:walafrid%20strabo%20%28traditional%20attribution%29/glossa%20ordinaria%20in%20librum%20nehemiae%20%28ii%20esdrae%29",
+        "author": "Walafrid Strabo (traditional attribution)",
+        "title": "Glossa Ordinaria in librum Nehemiae (II Esdrae)",
+        "scope": "unreviewed",
+        "work_id": null,
+        "next_action": "review-author-standing",
+        "sources": [
+          "book_attributions"
+        ],
+        "names": [
+          [
+            "Walafrid Strabo (traditional attribution)",
+            "Glossa Ordinaria in librum Nehemiae (II Esdrae)"
+          ]
+        ]
+      },
+      {
+        "key": "lead:willem%20hessels%20van%20est/annotationes%20in%20praecipua%20ac%20difficiliora%20sacrae%20scripturae%20loca%3A%20in%20esdram%20et%20nehemiam",
+        "author": "Willem Hessels van Est",
+        "title": "Annotationes in praecipua ac difficiliora Sacrae Scripturae loca: in Esdram et Nehemiam",
+        "scope": "unreviewed",
+        "work_id": null,
+        "next_action": "review-author-standing",
+        "sources": [
+          "book_attributions"
+        ],
+        "names": [
+          [
+            "Willem Hessels van Est",
+            "Annotationes in praecipua ac difficiliora Sacrae Scripturae loca: in Esdram et Nehemiam"
+          ]
+        ]
+      },
+      {
+        "key": "lead:willem%20hessels%20van%20est/in%20omnes%20divi%20pauli%20epistolas%20commentarii",
+        "author": "Willem Hessels van Est",
+        "title": "In omnes divi Pauli epistolas commentarii",
+        "scope": "unreviewed",
+        "work_id": null,
+        "next_action": "review-author-standing",
+        "sources": [
+          "book_attributions"
+        ],
+        "names": [
+          [
+            "Willem Hessels van Est",
+            "Annotationes in praecipua ac difficiliora Sacrae Scripturae loca"
+          ],
+          [
+            "Willem Hessels van Est",
+            "In Omnes Divi Pauli Epistolas Commentarii"
+          ],
+          [
+            "Willem Hessels van Est",
+            "In omnes divi Pauli epistolas commentaria"
+          ],
+          [
+            "Willem Hessels van Est",
+            "In omnes divi Pauli epistolas commentarii"
+          ]
+        ]
+      },
+      {
+        "key": "work.ambrose.de-tobia",
+        "author": "Ambrose of Milan",
+        "title": "De Tobia",
+        "scope": "eligible",
+        "work_id": "work.ambrose.de-tobia",
+        "next_action": "all-requested-expressions-verified",
+        "sources": [
+          "admitted_passages"
+        ],
+        "names": [
+          [
+            "Ambrose of Milan",
+            "De Tobia"
+          ]
+        ]
+      }
+    ],
+    "registered_passages": [
+      {
+        "passage_id": "passage.ambrose.de-tobia.2014-leipzig-schenkl-csel-32-2.70",
+        "work_id": "work.ambrose.de-tobia",
+        "no_harvest_alias": "The book-level harvest has no Ambrose work-alias group for De Tobia. The distinct chapter-level harvest names Ambrose’s De Tobia, and the Deuteronomy catalogue and Schenkl independently identify the work.",
+        "numbering": "vulgate",
+        "extent": {
+          "token": "2Esd",
+          "first_chapter": 5,
+          "first_verse": 11,
+          "last_chapter": 5,
+          "last_verse": 12
+        },
+        "basis": "The return of property and the creditors’ promise to demand nothing become a precedent binding lenders. Schenkl, CSEL 32.2, chapter 20, §70, pp. 560–561. https://archive.org/details/corpusscriptoru13wiengoog/page/n630/mode/1up",
+        "english_versions": [
+          {
+            "passage_id": "passage.ambrose.de-tobia.2026-sophia-scriptura-claude.70",
+            "coverage": "whole",
+            "basis": "Sophia translates printed §70. https://sophiascriptura.com/fathers/ambrose-tobia/70/#p-70"
+          }
+        ]
+      },
+      {
+        "passage_id": "passage.ambrose.de-tobia.2026-sophia-scriptura-claude.70",
+        "work_id": "work.ambrose.de-tobia",
+        "no_harvest_alias": "The book-level harvest has no Ambrose work-alias group for De Tobia. The distinct chapter-level harvest names Ambrose’s De Tobia, and the Deuteronomy catalogue and Schenkl independently identify the work.",
+        "numbering": "vulgate",
+        "extent": {
+          "token": "2Esd",
+          "first_chapter": 5,
+          "first_verse": 11,
+          "last_chapter": 5,
+          "last_verse": 12
+        },
+        "basis": "The return of property and the creditors’ promise to demand nothing become a precedent binding lenders. Sophia Scriptura, On Tobit, printed §70. https://sophiascriptura.com/fathers/ambrose-tobia/70/#p-70"
+      }
+    ]
+  },
+  "reconciliations": [
+    "Held Swete tlg0527.tlg018.1st1K-grc1 is Esdras B: native 11–23 correspond by chapter to canonical 2Esd 1–13. The precisely reviewed 11:1–3 matches canonical 1:1–3; no blanket same-verse guarantee follows. Brenton’s 1Esd includes the full 23-chapter work, whereas his 2Esd separately repeats Nehemiah and has no Ezra 1–10 scope.",
+    "Swete tlg0527.tlg017.1st1K-grc1 is a different book, Esdras A, printed as Third Esdras in the Clementine appendix. Near its end, 9:37–55 has an independently reordered parallel about the gathering and public law reading in Nehemiah 7:73–8:12. Its Greek final clause opens a further gathering and trails off; do not project the appendix wholesale to canonical Nehemiah or create unverified verse pairs.",
+    "Modern English apocalyptic 2 Esdras, later Vulgate Fourth Esdras, the Greek Esdras A and B and canonical Latin Second Esdras are distinct titles and textual objects. Leiden or NETS-based alignments cannot overwrite the held Swete numbering.",
+    "The same project can transmit two different Biblical works, and the same manuscript contains distinguishable literal and moral postils in the wider tradition. Greek or Latin book numbering cannot be inferred from source filenames or the title of a bound volume.",
+    "Rabanus Stockholm A138 ff. 43r–79r remains a catalogue attribution pending independent collation. Its Cyrus opening is also found in Bede’s work. The compound Maccabees, Ezra and Nehemiah, Judith title is insufficient to identify independent Rabanus commentary.",
+    "A work on Nehemiah’s rebuilding cannot inherit all the associations of Greek First Esdras or of the apocalypses sharing its title. Non-Catholic, anonymous and catalogue-only attributions in the 61-row pre-existing census retain their prior status.",
+    "Bible text, editorial transition and verse annotation can share a single Gutenberg document. Only the five discrete annotations in this book are identified as source candidates here."
+  ],
+  "bound": "Documentary discovery only. All old registered passages and work receipts survive. No new text, canonical edge, native Greek edge, translation link or proof of whole-expression completeness."
+}

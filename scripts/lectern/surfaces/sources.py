@@ -70,6 +70,7 @@ class Sources(Surface):
         ("o", "next order: author, title, earliest edition, readable passage count"),
         ("x", "clear every choice"),
         ("g", "go to an edition or passage id, as a link would"),
+        ("t", "open a reviewed original or English version of the selected passage"),
         ("b", "back to the corpus: close the edition"),
         ("f", "focus: the edition alone, full width; again to restore"),
     )
@@ -78,6 +79,7 @@ class Sources(Surface):
         Binding("r", "pick('rights')", "choose a rights status"),
         Binding("v", "readable", "only what can be read here"),
         Binding("g", "goto", "go to an edition or passage id"),
+        Binding("t", "versions", "passage versions"),
         Binding("left", "step(-1)", "previous passage", show=False),
         Binding("right", "step(1)", "next passage", show=False),
         Binding("a", "pick('author')", "choose an author", show=False),
@@ -655,6 +657,11 @@ class Sources(Surface):
                     else:
                         ink.line(line)
                 ink.line()
+        if passage.get("versions"):
+            ink.line("Passage versions [t]", "bold")
+            for link in passage["versions"]:
+                ink.line(link["label"])
+            ink.line()
         self.provenance(ink, passage)
         if passage["notes"]:
             ink.line()
@@ -747,6 +754,21 @@ class Sources(Surface):
                 return f"{head} · {self.passage['count']}"
             return head
         return self.found.get("tally", "")
+
+    def action_versions(self) -> None:
+        links = (self.passage or {}).get("versions") or []
+        if not links:
+            return
+
+        def choose(passage_id) -> None:
+            if passage_id:
+                self.follow(passage=passage_id)
+
+        if len(links) == 1:
+            choose(links[0]["passageId"])
+        else:
+            offers = [(link["passageId"], link["label"]) for link in links]
+            self.app.push_screen(Pick("Passage versions", offers, "Open a reviewed passage."), choose)
 
     def action_goto(self) -> None:
         def answered(value: str | None) -> None:
