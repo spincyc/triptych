@@ -66440,8 +66440,8 @@ author = "Augustine of Hippo"
 title = "De Genesi ad litteram"
 work_id = "work.augustine.de-genesi-ad-litteram"
 whole = true
-locator = "First constituent and its capitula, through printed p. 456 (scan n482)."
-basis = "The volume title lists the twelve books and their capitula. The printed explicit on p. 456 names the twelfth book at the close of its capitula."
+locator = "CSEL 28.1, printed pp. 3–435, Harvard one-based PDF pp. 30–462. Separately headed Capitula on printed pp. 436–456 follow the authorial commentary."
+basis = "The BnF/IRHT Chartres catalogue identifies CPL 266 and Zycha pp. 3–435. The Harvard scan shows the close of XII.37 on p. 435 and the separate Capitula heading on p. 436. https://archive.org/download/corpusscriptoru10wiengoog/corpusscriptoru10wiengoog.pdf#page=463 https://ccfr.bnf.fr/portailccfr/ark%3A/16871/004D17010936"
 
 [[containers.constituents]]
 author = "Augustine of Hippo"
@@ -67834,3 +67834,18 @@ work_id = "work.john-chrysostom.homiliae-in-matthaeum"
 locator = "Codex Zacynthius undertext, scholia 105-2."
 extent_unresolved = "The excerpts number complete manuscript scholia, each representing only a portion of the source work."
 basis = "The per-scholium scholarly source notices in both TEI files identify Chrysostom’s tenth Homily on Matthew."
+
+[[containers]]
+id = "work.jacques-paul-migne.patrologia-latina-volume-34"
+manifest_sha256 = "0ed7ec41509c5f17017ab3d28fc7981abc3101e44e8012885a22309da83a614c"
+status = "partial"
+basis = "Work title and series title, plus the distinct adjacent contents around the twelve-book work, were checked in the bound copy. https://archive.org/download/patrologiaecurs226unkngoog/patrologiaecurs226unkngoog.pdf#page=128"
+unresolved = "Other PL 34 constituents remain outside this registration."
+
+[[containers.constituents]]
+author = "Augustine of Hippo"
+title = "De Genesi ad litteram"
+work_id = "work.augustine.de-genesi-ad-litteram"
+whole = true
+locator = "Paris collected edition, series 1845, Augustine Opera III 1841, PL 34 cols. 245–486; one-based PDF pp. 128–248."
+basis = "The volume identifies this work as De Genesi ad litteram libri duodecim. The separate work title and opening follow the Admonitio. The twelfth book’s authorial closing precedes the notice of Locutiones. https://archive.org/download/patrologiaecurs226unkngoog/patrologiaecurs226unkngoog.pdf#page=248"

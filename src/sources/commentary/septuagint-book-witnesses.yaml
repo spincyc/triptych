@@ -11,6 +11,46 @@ schema: 1
 fragment_register: src/sources/commentary/fragment-loci.yaml
 harvest_register: src/sources/commentary/book-commentary-audit.yaml
 witnesses:
+  augustine-literal-genesis-latin:
+    author: Augustine of Hippo
+    title: De Genesi ad litteram
+    edition: Zycha 1894; University of Leipzig TEI, 2014
+    work_id: work.augustine.de-genesi-ad-litteram
+    edition_id: edition.augustine.de-genesi-ad-litteram.zycha-csel-28-1-leipzig-2014
+    artifact_id: artifact.augustine.de-genesi-ad-litteram.zycha-csel-28-1-leipzig-2014.print-checked-chapters-3a3c339a
+    language: la
+    url: https://raw.githubusercontent.com/OpenGreekAndLatin/csel-dev/2813e3a52b4206df0324299e5110e5bd0d95cee4/data/stoa0040/stoa042a/stoa0040.stoa042a.opp-lat1.xml
+    rights: University of Leipzig, with OCR, correction and encoding by Jouve, 2014. Based on Joseph Zycha’s 1894 CSEL
+      28.1. The TEI license is CC BY-SA 4.0. https://raw.githubusercontent.com/OpenGreekAndLatin/csel-dev/2813e3a52b4206df0324299e5110e5bd0d95cee4/data/stoa0040/stoa042a/stoa0040.stoa042a.opp-lat1.xml
+      https://creativecommons.org/licenses/by-sa/4.0/
+    tradition: Augustine expressly compares Greek and Latin readings or explains a distinctive Greek clause preserved in
+      the Old Latin.
+  augustine-literal-genesis-english:
+    author: Augustine of Hippo
+    title: De Genesi ad litteram
+    edition: Sophia Scriptura, Claude, 2026
+    work_id: work.augustine.de-genesi-ad-litteram
+    edition_id: edition.augustine.de-genesi-ad-litteram.2026-sophia-scriptura-claude
+    artifact_id: artifact.augustine.de-genesi-ad-litteram.2026-sophia-scriptura-claude.published-english-37d106bb
+    language: en
+    url: https://sophiascriptura.com/fathers/augustine-genesi-litteram/
+    rights: Sophia Scriptura dedicates its Claude English text to the public domain under CC0 1.0. https://sophiascriptura.com/fathers/augustine-genesi-litteram/
+      https://creativecommons.org/publicdomain/zero/1.0/
+    tradition: Augustine expressly compares Greek and Latin readings or explains a distinctive Greek clause preserved in
+      the Old Latin.
+  augustine-literal-genesis-wroot:
+    author: Augustine of Hippo
+    title: De Genesi ad litteram
+    edition: Wroot Press, Claude; approval status on each card
+    work_id: work.augustine.de-genesi-ad-litteram
+    edition_id: edition.augustine.de-genesi-ad-litteram.2026-wroot-press-bereshit
+    artifact_id: artifact.augustine.de-genesi-ad-litteram.2026-wroot-press-bereshit.chapter-excerpts-4b85c8da
+    language: en
+    url: https://bereshit.wrootpress.com/persons/augustine/
+    rights: Wroot Press licenses these Claude English cards under CC BY 4.0. Each printed approval status is retained.
+      https://bereshit.wrootpress.com/colophon/ https://creativecommons.org/licenses/by/4.0/
+    tradition: Augustine expressly compares Greek and Latin readings or explains a distinctive Greek clause preserved in
+      the Old Latin.
   angelomus-genesis-latin:
     author: Angelomus of Luxeuil
     title: Commentarius in Genesim
@@ -996,6 +1036,24 @@ witnesses:
 books:
   Gen:
     witnesses:
+    - id: augustine-literal-genesis-latin
+      status: text-inspected
+      locator: Book and chapter 1.18
+      url: https://archive.org/download/corpusscriptoru10wiengoog/corpusscriptoru10wiengoog.pdf#page=53
+      evidence: Augustine contrasts the Greek and Latin expression for the Spirit borne over the water with a Syriac Christian’s
+        explanation of brooding or warming. Swete has ἐπεφέρετο.
+    - id: augustine-literal-genesis-english
+      status: text-inspected
+      locator: Book and chapter 1.18
+      url: https://sophiascriptura.com/fathers/augustine-genesi-litteram/1-14/#p-1-18
+      evidence: Augustine contrasts the Greek and Latin expression for the Spirit borne over the water with a Syriac Christian’s
+        explanation of brooding or warming. Swete has ἐπεφέρετο.
+    - id: augustine-literal-genesis-wroot
+      status: text-inspected
+      locator: Book and chapter 1.18
+      url: https://bereshit.wrootpress.com/witnesses/aug-gnl-1-18-36/
+      evidence: Augustine contrasts the Greek and Latin expression for the Spirit borne over the water with a Syriac Christian’s
+        explanation of brooding or warming. Swete has ἐπεφέρετο.
     - id: angelomus-genesis-latin
       status: text-inspected
       locator: Printed unit 4.4
@@ -1808,6 +1866,20 @@ books:
     held_example: passage.rabanus-maurus.expositio-in-librum-esther.2026-10-12-migne-pl109-wikisource.assuerus-regnum
   Job:
     witnesses:
+    - id: augustine-literal-genesis-latin
+      status: text-inspected
+      locator: Book and chapter 11.20
+      url: https://archive.org/download/corpusscriptoru10wiengoog/corpusscriptoru10wiengoog.pdf#page=379
+      evidence: The beginning of the Lord’s fashioning, made to be mocked by his angels, is explicitly expounded in comparison
+        with the dragon of the psalm. The angels’ mocking appears in the Greek verse and differs from the Clementine sword
+        clause.
+    - id: augustine-literal-genesis-english
+      status: text-inspected
+      locator: Book and chapter 11.20
+      url: https://sophiascriptura.com/fathers/augustine-genesi-litteram/11-15/#p-11-20
+      evidence: The beginning of the Lord’s fashioning, made to be mocked by his angels, is explicitly expounded in comparison
+        with the dragon of the psalm. The angels’ mocking appears in the Greek verse and differs from the Clementine sword
+        clause.
     - id: angelomus-genesis-latin
       status: text-inspected
       locator: Printed unit 10.12
@@ -1841,6 +1913,18 @@ books:
         absent in Greek Job.
   Ps:
     witnesses:
+    - id: augustine-literal-genesis-latin
+      status: text-inspected
+      locator: Book and chapter 2.15
+      url: https://archive.org/download/corpusscriptoru10wiengoog/corpusscriptoru10wiengoog.pdf#page=83
+      evidence: The sun’s rule over the day supplies Augustine’s comparison with the Greek wording in Genesis. The psalm
+        has ἐξουσίαν.
+    - id: augustine-literal-genesis-english
+      status: text-inspected
+      locator: Book and chapter 2.15
+      url: https://sophiascriptura.com/fathers/augustine-genesi-litteram/2-15/#p-2-15
+      evidence: The sun’s rule over the day supplies Augustine’s comparison with the Greek wording in Genesis. The psalm
+        has ἐξουσίαν.
     - id: angelomus-genesis-latin
       status: text-inspected
       locator: Printed unit 11.4
