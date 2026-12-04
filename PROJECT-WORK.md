@@ -30,7 +30,7 @@ Native print compilation verified the 24-page full study,
 
 <!-- promised-deliverable: claude-1962-03-advent-2026-12-13 -->
 
-**Accepted and archived; publication to `main` pending.** On 2026-12-03 the
+**Complete and verified live.** On 2026-12-03 the
 maintainer asked for the Claude 1962 proper-study documents for the Third
 Sunday of Advent, with publication to `main` on completion.
 
@@ -65,6 +65,19 @@ revision. The chronology event also adds a generated date row to the GPT and
 Gemini readers of this Sunday; their sources are unchanged. The run is archived
 in the leaf; the driver's account, with the defects left for other owners, is
 [CYCLES.md](workflows/reviews/claude-1962-03-production-2026-12-03/CYCLES.md).
+
+`main` took the work as a fast-forward to `c43a56d0ef` after every deployment
+gate passed locally, and the Pages run deployed that commit
+([47225960548](https://github.com/spincyc/triptych/actions/runs/47225960548)).
+The live study, concise study and homily readers, their three print pages, the
+Traditional Latin Mass catalog and the GPT and Gemini readers of this Sunday
+match the local build byte for byte, and the publication manifest is equal as
+JSON. Native print compiled the study at 23 pages, the concise study at 11 and
+the homily at 3.
+
+Merging `main` left two things to their owners: the GPT and Gemini publication
+inventories are stale on `main`, so the source-family ledger could not be
+refreshed. Neither is a deployment gate.
 
 ## GPT U.S. Third Sunday of Advent, Year B, 13 December 2026
 
