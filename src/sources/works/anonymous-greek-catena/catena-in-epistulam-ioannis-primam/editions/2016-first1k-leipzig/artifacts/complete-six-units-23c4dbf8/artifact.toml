@@ -1,0 +1,21 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.anonymous-greek-catena.catena-in-epistulam-ioannis-primam.2016-first1k-leipzig.complete-six-units-23c4dbf8"
+edition_id = "edition.anonymous-greek-catena.catena-in-epistulam-ioannis-primam.2016-first1k-leipzig"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+rights_basis = "University of Leipzig and Digital Divide Data. Creative Commons Attribution-ShareAlike 4.0 International, as recorded in the complete TEI header. https://creativecommons.org/licenses/by-sa/4.0/"
+rights_jurisdiction = "United States"
+provenance = "All six Greek divisions, including editorial readings and attributed scholia."
+retrieved = "2026-12-04"
+sha256 = "23c4dbf8a2611f885d312479a91f76aadfe09428a5daa4127b3c5cd973b7e0da"
+byte_size = 143187
+path = "src/sources/works/anonymous-greek-catena/catena-in-epistulam-ioannis-primam/editions/2016-first1k-leipzig/artifacts/complete-six-units-23c4dbf8/source.txt"
+indexable = true
+source_url = "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/8930f8b4471c24209b066c17d17e215a53951198/data/tlg4102/tlg043/tlg4102.tlg043.1st1K-grc1.xml"
+derived_from = "artifact.anonymous-greek-catena.catena-in-epistulam-ioannis-primam.2016-first1k-leipzig.complete-first1k-tei-8e8b7358"
+transformation = "Retain every textual node in the six body divisions, in order, with one whitespace-normalized line per division; the original tagged document is retained separately."
+license = "CC-BY-SA-4.0"
+encoding = "utf-8"

@@ -176,25 +176,6 @@ absences:
     The 1969 Magi translation of First Thessalonians and Philippians is a different book.'
   overturned_by: Permission covering the complete English commentary or an independently verified public-domain English
     expression.
-- work_id: work.cassiodorus.complexiones-in-epistulas-et-acta-apostolorum-et-apocalypsin
-  language: en
-  finding: no-verified-translation
-  checked_on: '2026-12-03'
-  aliases_searched:
-  - Complexiones in Epistolas et Acta Apostolorum et Apocalypsin
-  - Complexiones epistularum et actuum apostolorum
-  - Cassiodorus Brief Explanations on the Epistles to the Thessalonians
-  - Cassiodorus Brief Explanations of the Apocalypse
-  reason: No English edition of the complete work or of its two Thessalonian constituents with verified redistribution
-    rights was identified in this search. Published English excerpts from the independent Apocalypse constituent have
-    been reported.
-  evidence: 'Maffei’s 1721 Florence edition gives the Latin for both letters: https://archive.org/details/bub_gb_AJjGiC3C3lwC/page/n127/mode/1up.
-    Brepols identifies the modern critical edition as Latin, separately publishing the Apocalypse: https://www.brepols.net/products/IS-9782503568294-1.
-    Gumerlock’s own bibliography identifies translated excerpts on Revelation 5–8, outside these letters: https://kerux.com/doc/2703A3.html.
-    The Sophia Scriptura source catalogue returned no Cassiodorus item in the named work search. English books on Cassiodorus’s
-    Psalms, Institutions and other authors’ Pauline commentaries describe distinct works.'
-  overturned_by: A lawfully redistributable translation with a named translator and the precise scope of the translated
-    constituent, or a complete English expression of this work.
 - work_id: work.augustine.locutiones-in-heptateuchum
   language: en
   finding: in-copyright
@@ -279,16 +260,6 @@ absences:
     section on truth springing from the earth
     (https://biblia.com/api/plugins/embeddedpreview?resourceName=LLS%3AAGSTNSRMNS06).
   overturned_by: A redistribution grant or a verified public-domain rendering of section 1.
-- work_id: work.bede.super-epistolas-catholicas-expositio
-  language: en
-  finding: in-copyright
-  checked_on: '2026-11-30'
-  aliases_searched:
-  - Bede Commentary on the Seven Catholic Epistles
-  - Super epistolas catholicas expositio
-  reason: David Hurst’s 1985 translation is based on his CCSL edition and is under copyright. No corresponding English paragraph cleared for redistribution was established.
-  evidence: The translator’s preface and publication details in the Cistercian Publications preview at https://biblia.com/api/plugins/embeddedpreview?resourceName=LLS%3ACMMSVNCTHLPSTLS identify the translation. The source library and commentary alias catalogue contained no reusable English text of this paragraph.
-  overturned_by: A rights-cleared English edition verified to include the comment on Second Peter 3:14.
 - work_id: work.cassiodorus.expositio-psalmorum
   language: en
   finding: in-copyright
@@ -510,7 +481,26 @@ absences:
 # rediscovered, and because a second translation of a work already held in
 # English is a real offer to a reader and not a duplicate: Healey's Jacobean
 # City of God and Dods's Victorian one are two different books.
+
 also_found:
+- work_id: work.bede.super-epistolas-catholicas-expositio
+  language: en
+  finding: separate-published-translation
+  checked_on: '2026-12-04'
+  note: David Hurst’s 1985 Cistercian Publications translation from his CCSL edition remains in copyright. The earlier
+    absence for Second Peter 3:14 was superseded by a verified public-domain Historical Christian Faith ChatGPT version
+    of PL 93, independently paired to that paragraph, five additional Peter paragraphs, and the selected original James
+    samples. https://biblia.com/api/plugins/embeddedpreview?resourceName=LLS%3ACMMSVNCTHLPSTLS https://raw.githubusercontent.com/HistoricalChristianFaith/Writings-Database/96f9ec1a696883eb6f8d9e03bfe9ba56b461dc3a/Bede/Commentary%20on%20the%20Catholic%20Epistles.html
+    Toner, in the same 1909 article, also translated portions of two Bede paragraphs on anointing and forgiveness (PL
+    93:39). His partial historical human rendering is registered separately from both HCF and Hurst. https://archive.org/download/catholicencyclop05herbuoft/page/n801_w1650.jpg
+- work_id: work.cassiodorus.complexiones-in-epistulas-et-acta-apostolorum-et-apocalypsin
+  language: en
+  finding: separate-published-translation
+  checked_on: '2026-12-04'
+  note: Patrick J. Toner’s 1909 article translates one clause group of James XI (5:14–15), reading oratione fidei from
+    PL 70:1380. The remainder of James and the complete work have no verified reusable English in this search. The separately
+    bounded negative finding for both Thessalonian constituents and independently translated Apocalypse extracts still
+    stands. https://archive.org/download/catholicencyclop05herbuoft/page/n799_w1650.jpg https://www.newadvent.org/cathen/05716a.htm
 - work_id: work.bede.in-principium-genesis
   language: en
   finding: separate-published-translation

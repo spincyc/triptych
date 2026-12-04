@@ -1,0 +1,21 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.anonymous-greek-catena.catena-in-epistulam-jacobi.2016-first1k-leipzig.complete-twelve-units-97408ce9"
+edition_id = "edition.anonymous-greek-catena.catena-in-epistulam-jacobi.2016-first1k-leipzig"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+rights_basis = "The University of Leipzig TEI carries Creative Commons Attribution-ShareAlike 4.0 International, credited to the University of Leipzig, with correction and encoding by Digital Divide Data. All contributors and the historical source are retained in its header. https://creativecommons.org/licenses/by-sa/4.0/"
+rights_jurisdiction = "United States"
+provenance = "The complete file-specific James divisions, including rubric, scholia, TEI apparatus and variant spelling."
+retrieved = "2026-12-04"
+sha256 = "97408ce937c821cf7aa1b405cd5e8ac313fb75635f1c0ef476cb90975507e7d4"
+byte_size = 139277
+path = "src/sources/works/anonymous-greek-catena/catena-in-epistulam-jacobi/editions/2016-first1k-leipzig/artifacts/complete-twelve-units-97408ce9/source.txt"
+indexable = true
+source_url = "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/8930f8b4471c24209b066c17d17e215a53951198/data/tlg4102/tlg040/tlg4102.tlg040.1st1K-grc1.xml"
+derived_from = "artifact.anonymous-greek-catena.catena-in-epistulam-jacobi.2016-first1k-leipzig.complete-first1k-tei-ff00a7b4"
+transformation = "Read each direct edition-level div in XML order. Preserve all contained text including apparatus, collapse whitespace and place each source-native division on one line."
+license = "CC-BY-SA-4.0"
+encoding = "utf-8"

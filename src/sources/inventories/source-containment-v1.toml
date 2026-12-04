@@ -356,9 +356,10 @@ basis = "Container description: 'In Joannis Evangelium tractatus CXXIV (col. 137
 [[containers.constituents]]
 author = "Augustine of Hippo"
 title = "In epistolam Iohannis ad Parthos tractatus decem"
+work_id = "work.augustine.in-epistulam-iohannis-ad-parthos-tractatus-decem"
 whole = true
-locator = "cols. 1977-2062"
-basis = "Container description: 'In Epistolam Joannis ad Parthos tractatus X (col. 1977)', the next work at col. 2063."
+locator = "PL 35, cols.1977–2062; physical PDF pp.338–380."
+basis = "The complete prologue and ten surviving sermons end with the lacuna after X.10, before the Pauline exposition."
 
 [[containers.constituents]]
 author = "Augustine of Hippo"
@@ -904,6 +905,14 @@ whole = true
 locator = "among the selected letters, in Cunningham's translation"
 basis = "edition.augustine.epistula-55.english-npnf1-1-new-advent-web-2026-09-05: 'Nicene and Post-Nicene Fathers, First Series, volume 1'."
 
+[[containers.constituents]]
+author = "Augustine of Hippo"
+title = "Epistula 167 ad Hieronymum de sententia Iacobi apostoli"
+work_id = "work.augustine.epistula-167"
+whole = true
+locator = "Cunningham, Letter CLXVII, CCEL physical lines 50038–50564."
+basis = "The 1886 edition credits the later letters to J. G. Cunningham. The letter has 21 numbered sections in five editorial chapters. Its source notes and subsequent Letter CLXIX follow the conclusion."
+
 [[containers]]
 id = "work.nicene-and-post-nicene-fathers.series-1-volume-2"
 manifest_sha256 = "eda5556815324002fe8cd984cebaa1418d2ff0539c339b5257e02a963f6a4cac"
@@ -1010,8 +1019,10 @@ basis = "Description; segment for Tractate XLVII; the work's own NPNF1-7 edition
 [[containers.constituents]]
 author = "Augustine of Hippo"
 title = "In epistolam Iohannis ad Parthos tractatus decem"
+work_id = "work.augustine.in-epistulam-iohannis-ad-parthos-tractatus-decem"
 whole = true
-basis = "Description: 'the Homilies on the First Epistle of John', a title the index's alias group for this work lists."
+locator = "CCEL physical lines 37492–43619, with intervening lessons and notes."
+basis = "The constituent title credits Henry Browne, revised by Joseph H. Myers. The material following the manuscript break is a separately marked editorial supplement."
 
 [[containers.constituents]]
 author = "Augustine of Hippo"
@@ -1196,8 +1207,10 @@ basis = "Description."
 [[containers.constituents]]
 author = "John Chrysostom"
 title = "Homiliae in epistulam ad Hebraeos"
+work_id = "work.john-chrysostom.homilies-on-hebrews"
 whole = true
-basis = "Description: 'together with the homilies on Hebrews', a title the index's alias group for this work lists."
+locator = "Argument and Homilies I–XXXIV, Gardiner’s English revision; 35 bounded discourse spans in the CCEL text between physical lines 34719 and 50303."
+basis = "The printed contents, the separate argument, every homily heading and the last discourse were compared with the public-domain English text and the Oxford printing."
 
 [[containers]]
 id = "work.nicene-and-post-nicene-fathers.series-2-volume-1"
@@ -65943,6 +65956,30 @@ scripture = ["John 12-21", "1 John 1-5", "2 John 1", "3 John 1"]
 locator = "Volume 6; full offered 529-page scan and 25312-line OCR."
 basis = "The title identifies the named Gospel/epistle coverage. This is the relevant constituent of the broader harvested Scripture commentary; no whole=true claim about all Scripture. Volume 6’s Johannine epistles remain distinct from its Gospel content. Cobb volumes 7–8 are expressly abridged translations."
 
+[[containers.constituents]]
+author = "Cornelius a Lapide"
+title = "Commentaria in epistolas canonicas: In epistolam I S. Ioannis"
+work_id = "work.cornelius-a-lapide.commentaria-in-epistolam-primam-sancti-ioannis"
+whole = true
+locator = "John Grant, volume VI (1908), printed pp.321–493; registered PDF pp.330–502."
+basis = "Complete First John preface and five chapters. The separate preface to Second and Third John begins on PDF p.503. The signed contributor notice distinguishes James Bliss (I–III) and Thomas W. Mossman (IV–V)."
+
+[[containers.constituents]]
+author = "Cornelius a Lapide"
+title = "Commentarius in secundam Sancti Ioannis epistolam"
+work_id = "work.cornelius-a-lapide.commentarius-in-secundam-sancti-ioannis-epistolam"
+whole = true
+locator = "Grant VI, common preface pp.494–496 and Second John body pp.497–506; PDF503–515."
+basis = "The signed Notice names Thomas W. Mossman for the second and third letters. The succeeding Third John begins on PDF p.516. https://archive.org/download/TheGreatCommentaryOfCorneliusALapideV6/TheGreatCommentaryOfCorneliusALapideV6.pdf"
+
+[[containers.constituents]]
+author = "Cornelius a Lapide"
+title = "Commentarius in tertiam Sancti Ioannis epistolam"
+work_id = "work.cornelius-a-lapide.commentarius-in-tertiam-sancti-ioannis-epistolam"
+whole = true
+locator = "Grant VI (1908), print pp.507–516, physical PDF pp.516–525."
+basis = "The joint preface appears separately with Second John. The third letter’s English synopsis, biblical text, thirteen exposition groups and final ornament reach THE END. The signed notice names Thomas W. Mossman. https://archive.org/download/TheGreatCommentaryOfCorneliusALapideV6/TheGreatCommentaryOfCorneliusALapideV6.pdf"
+
 [[containers]]
 id = "artifact.cornelius-a-lapide.commentaria-in-omnes-divi-pauli-epistolas.1908-grant-cobb.volume-7-ocr-c9d11cbf"
 manifest_sha256 = "898479ce14894ad63d75cc74cac50194dad25626eaf0febab09e7a8bb1c9ba0c"
@@ -66521,8 +66558,8 @@ basis = "The numbered verses in the original delivery and the separately numbere
 author = "Richard Challoner"
 title = "Annotations to the Rheims New Testament"
 work_id = "work.richard-challoner.new-testament-annotations"
-locator = "The Matthew verse notes in Gutenberg eBook 1581, between the Matthew and Mark title headings. Its Matthew segment identifies each physical paragraph. The Mark annotations have their own book segment. The John annotations have their own book segment. The Acts segment identifies every note paragraph across 28 chapters. The Romans segment spans every annotation across sixteen chapters. The First Corinthians segment spans all sixteen chapters. The Galatians segment spans all six chapters."
-basis = "All seventy-five specific notes have independent verse-number and lemma controls in the American Douay-Rheims edition. The Bible text and the notes have separate authorship. The 10 Mark notes have been checked against the numbered American edition across all 16 chapters. The Luke segment preserves all 29 printed annotations in 28 source paragraphs across the 24 chapters, including the cross-reference at 8:10. The 32 John notes have been checked against the numbered American edition across all 21 chapters. All 20 Acts notes have been checked against the independent verse-numbered American edition. All 51 Romans notes have been checked against the independent verse-numbered text. All 36 annotations, including the two at 11:27, have been checked against their separate numbered controls. The Second Corinthians constituent contains twelve physically bounded Challoner annotations, all checked against independent numbered controls for its thirteen chapters. All nine annotations, including the two distinct lemmata in one printed note paragraph at 3:19, have been checked against their separate numbered controls. Eight Ephesians annotations in the six-chapter constituent are independently verse-numbered and text-checked. Philippians contains four continuous notes in four chapters, with the clauses of 4:8 kept in their original coherent exposition. The Colossians constituent contains six physically bounded Challoner annotations, checked against independent numbered controls for all four chapters. The First Thessalonians annotations comprise the two independently numbered notes at 2:16 and 5:14, verified across all five chapters. The five Second Thessalonian paragraphs contain six complete independently verified glosses (one paragraph has two numbered lemmata). First Timothy contains eight physical annotations, checked against all six chapters. The independent annotations on 2:5 and 2:6 remain separate. The Second Timothy constituent contains four complete Challoner notes, checked against all four numbered chapters. Titus contains one physical note at 3:11, checked against all three chapters."
+locator = "The Matthew verse notes in Gutenberg eBook 1581, between the Matthew and Mark title headings. Its Matthew segment identifies each physical paragraph. The Mark annotations have their own book segment. The John annotations have their own book segment. The Acts segment identifies every note paragraph across 28 chapters. The Romans segment spans every annotation across sixteen chapters. The First Corinthians segment spans all sixteen chapters. The Galatians segment spans all six chapters. The Hebrews segment identifies the 27 physical paragraphs containing its verse annotations."
+basis = "All seventy-five specific notes have independent verse-number and lemma controls in the American Douay-Rheims edition. The Bible text and the notes have separate authorship. The 10 Mark notes have been checked against the numbered American edition across all 16 chapters. The Luke segment preserves all 29 printed annotations in 28 source paragraphs across the 24 chapters, including the cross-reference at 8:10. The 32 John notes have been checked against the numbered American edition across all 21 chapters. All 20 Acts notes have been checked against the independent verse-numbered American edition. All 51 Romans notes have been checked against the independent verse-numbered text. All 36 annotations, including the two at 11:27, have been checked against their separate numbered controls. The Second Corinthians constituent contains twelve physically bounded Challoner annotations, all checked against independent numbered controls for its thirteen chapters. All nine annotations, including the two distinct lemmata in one printed note paragraph at 3:19, have been checked against their separate numbered controls. Eight Ephesians annotations in the six-chapter constituent are independently verse-numbered and text-checked. Philippians contains four continuous notes in four chapters, with the clauses of 4:8 kept in their original coherent exposition. The Colossians constituent contains six physically bounded Challoner annotations, checked against independent numbered controls for all four chapters. The First Thessalonians annotations comprise the two independently numbered notes at 2:16 and 5:14, verified across all five chapters. The five Second Thessalonian paragraphs contain six complete independently verified glosses (one paragraph has two numbered lemmata). First Timothy contains eight physical annotations, checked against all six chapters. The independent annotations on 2:5 and 2:6 remain separate. The Second Timothy constituent contains four complete Challoner notes, checked against all four numbered chapters. Titus contains one physical note at 3:11, checked against all three chapters. All 28 Hebrews glosses were compared with independently numbered notes, including the two glosses at 1:3. Six James annotations verified in the five numbered chapter controls occur in chapters 1, 2 and 5. Four First Peter annotations in chapters 3 and 4 were compared with the five numbered chapter controls. Four Second Peter annotations in chapters 1 and 2 were checked against all three numbered chapter pages. First John contributes 25 independently numbered annotations in all five chapters, matched to the 22 physical Project Gutenberg paragraphs. Second John contains two independent opening annotations and one on the forbidden greeting at 1:10. Third John contains three independent annotations at 1:4, 7 and 9, with the last note additionally interpreting 1:10. Jude has ten distinct notes, including two on the body of Moses and its rebuke at 1:9."
 
 [[containers]]
 id = "artifact.augustine.quaestiones-in-heptateuchum.zycha-csel-28-2-1895.harvard-google-pdf-d03c5ca0"
@@ -68306,3 +68343,346 @@ work_id = "work.theodoret-of-cyrus.interpretatio-epistolae-ad-philemonem"
 whole = true
 locator = "Migne PG 82:871–878, IA n466–469, PDF 467–470."
 basis = "The original Greek begins with the independent hypothesis and ends in the full doxology following Philemon 1:25. A Roman subscription and the ensuing Historia ecclesiastica are outside the authorial exposition."
+
+[[containers]]
+id = "work.jacques-paul-migne.patrologia-graeca-volume-63"
+manifest_sha256 = "c954a3a4c330c874d5b06178499116f8479fe96edf8784ea360da9c07f075ebb"
+status = "partial"
+basis = "The original Greek commentary and the start of the distinct Latin translation were checked in the 1862 printed volume."
+unresolved = "Additional volume constituents and the full extent of the Latin translation remain under review."
+
+[[containers.constituents]]
+author = "John Chrysostom"
+title = "Homiliae in epistulam ad Hebraeos"
+work_id = "work.john-chrysostom.homilies-on-hebrews"
+locator = "PG 63, columns 9–236: separate argument and homilies I–XXXIV. Mutianus’s Latin translation begins in column 237."
+basis = "The Greek heading, changes of discourse and final transition were checked against the print and independently typeset Greek."
+whole = true
+
+[[containers]]
+id = "artifact.jacques-paul-migne.patrologia-graeca-volume-63.1862-paris.harvard-pdf-7c97d530"
+manifest_sha256 = "6fbc1d11da51599a7886c92fad03c0c8a120e716947589b7f0313dda9763cfb0"
+status = "partial"
+basis = "The original Greek commentary and the start of the distinct Latin translation were checked in the 1862 printed volume."
+unresolved = "Additional volume constituents and the full extent of the Latin translation remain under review."
+
+[[containers.constituents]]
+author = "John Chrysostom"
+title = "Homiliae in epistulam ad Hebraeos"
+work_id = "work.john-chrysostom.homilies-on-hebrews"
+locator = "PG 63, columns 9–236: separate argument and homilies I–XXXIV. Mutianus’s Latin translation begins in column 237."
+basis = "The Greek heading, changes of discourse and final transition were checked against the print and independently typeset Greek."
+whole = true
+
+[[containers]]
+id = "work.john-anthony-cramer.catenae-graecorum-patrum-in-novum-testamentum-volume-seven"
+manifest_sha256 = "7df42eee899585f806498faeac01fde0fba5aad2e3b40bbfaea0c0532a3226ff"
+status = "partial"
+basis = "Physical title, two distinct Hebrews compilations and the separate editorial index were checked in the complete Oxford printing."
+unresolved = "The Pauline compilations before Hebrews in Cramer VII await their own constituent-level attribution and collation."
+
+[[containers.constituents]]
+author = "Anonymous Greek compiler"
+title = "Catena in epistulam ad Hebraeos (Typus Parisinus, CPG C162)"
+work_id = "work.anonymous-greek-catena.catena-in-epistulam-ad-hebraeos-typus-parisinus"
+locator = "Print pp. 112–278 (scan pp. 124–290), including hypothesis and table."
+basis = "Compared with the Leipzig TEI and Houghton. Cramer omits Coislin 204 ff. 310v–311r; Staab prints the short Theodore gloss at Hebrews 13:22."
+
+[[containers.constituents]]
+author = "Nicetas of Heraclea"
+title = "Catena in epistulam ad Hebraeos (CPG C163)"
+work_id = "work.nicetas-of-heraclea.catena-in-epistulam-ad-hebraeos"
+locator = "Print pp. 279–598 (scan pp. 291–610). Cramer’s excerpt ends with an exposition of Hebrews 8:11."
+basis = "The Paris gr. 238 tradition gives the opening part of the compilation; Houghton identifies Milan E 2 inf. as the complete manuscript."
+
+[[containers]]
+id = "artifact.john-anthony-cramer.catenae-graecorum-patrum-in-novum-testamentum-volume-seven.1844-oxford.ia-pdf-8dd0a635"
+manifest_sha256 = "2365a48cde1986371d5e7ece144f2baf0089ab6074993baef4369ff17e701509"
+status = "partial"
+basis = "Physical title, two distinct Hebrews compilations and the separate editorial index were checked in the complete Oxford printing."
+unresolved = "The Pauline compilations before Hebrews in Cramer VII await their own constituent-level attribution and collation."
+
+[[containers.constituents]]
+author = "Anonymous Greek compiler"
+title = "Catena in epistulam ad Hebraeos (Typus Parisinus, CPG C162)"
+work_id = "work.anonymous-greek-catena.catena-in-epistulam-ad-hebraeos-typus-parisinus"
+locator = "Print pp. 112–278 (scan pp. 124–290), including hypothesis and table."
+basis = "Compared with the Leipzig TEI and Houghton. Cramer omits Coislin 204 ff. 310v–311r; Staab prints the short Theodore gloss at Hebrews 13:22."
+
+[[containers.constituents]]
+author = "Nicetas of Heraclea"
+title = "Catena in epistulam ad Hebraeos (CPG C163)"
+work_id = "work.nicetas-of-heraclea.catena-in-epistulam-ad-hebraeos"
+locator = "Print pp. 279–598 (scan pp. 291–610). Cramer’s excerpt ends with an exposition of Hebrews 8:11."
+basis = "The Paris gr. 238 tradition gives the opening part of the compilation; Houghton identifies Milan E 2 inf. as the complete manuscript."
+
+[[containers]]
+id = "artifact.john-anthony-cramer.catenae-graecorum-patrum-in-novum-testamentum-volume-seven.2016-leipzig-hebrews.complete-hebrews-tei-c4797b1f"
+manifest_sha256 = "c44ef764f812a21d1e6c9da25563672e76b6ac51b3a686fcdc05b11ce39acd7c"
+status = "resolved"
+basis = "The complete digital Hebrews member contains both extant printed constituents and an editorial index of authorities."
+
+[[containers.constituents]]
+author = "Anonymous Greek compiler"
+title = "Catena in epistulam ad Hebraeos (Typus Parisinus, CPG C162)"
+work_id = "work.anonymous-greek-catena.catena-in-epistulam-ad-hebraeos-typus-parisinus"
+locator = "Print pp. 112–278 (scan pp. 124–290), including hypothesis and table."
+basis = "Compared with the Leipzig TEI and Houghton. Cramer omits Coislin 204 ff. 310v–311r; Staab prints the short Theodore gloss at Hebrews 13:22."
+
+[[containers.constituents]]
+author = "Nicetas of Heraclea"
+title = "Catena in epistulam ad Hebraeos (CPG C163)"
+work_id = "work.nicetas-of-heraclea.catena-in-epistulam-ad-hebraeos"
+locator = "Print pp. 279–598 (scan pp. 291–610). Cramer’s excerpt ends with an exposition of Hebrews 8:11."
+basis = "The Paris gr. 238 tradition gives the opening part of the compilation; Houghton identifies Milan E 2 inf. as the complete manuscript."
+
+[[containers]]
+id = "work.augustine.epistulae"
+manifest_sha256 = "2f6e3a9a83b9e8d6b18276f383574eefea9cad22d4d9a5e36d59d8f8566d7fc9"
+status = "partial"
+basis = "The Harvard facsimile begins the separately titled Letter 167 on p.586. Its textual and editorial witnesses identify its ending on p.609. https://archive.org/details/corpusscriptoru26wissgoog/page/n618/mode/1up"
+unresolved = "Additional constituents require their own boundaries and identities before registration."
+
+[[containers.constituents]]
+author = "Augustine of Hippo"
+title = "Epistula 167 ad Hieronymum de sententia Iacobi apostoli"
+work_id = "work.augustine.epistula-167"
+whole = true
+locator = "CSEL 44 (1904), pp. 586–609, physical PDF pp.619–642."
+basis = "The Harvard facsimile begins the separately titled Letter 167 on p.586. Its textual and editorial witnesses identify its ending on p.609. https://archive.org/details/corpusscriptoru26wissgoog/page/n618/mode/1up"
+
+[[containers]]
+id = "work.john-anthony-cramer.catenae-graecorum-patrum-in-novum-testamentum-volume-eight"
+manifest_sha256 = "38f883d2b43e59260715e56f15500f1fea973670ece475c5afd3dceb91981d59"
+status = "partial"
+basis = "The hypothesis and eleven numbered sections precede First Peter. Full Greek control at https://archive.org/details/catenaegraecorum08cramuoft/page/n12/mode/1up"
+unresolved = "Additional constituents require their own boundaries and identities before registration."
+
+[[containers.constituents]]
+author = "Anonymous Greek catena"
+title = "Catena in epistulam Jacobi"
+work_id = "work.anonymous-greek-catena.catena-in-epistulam-jacobi"
+whole = true
+locator = "Separate 1840 Oxford Catholic Epistles section, printed pp.1–40, physical PDF pp.13–52 in Cramer VIII (1844)."
+basis = "The hypothesis and eleven numbered sections precede First Peter. Full Greek control at https://archive.org/details/catenaegraecorum08cramuoft/page/n12/mode/1up"
+
+[[containers.constituents]]
+author = "Anonymous Greek catena"
+title = "Catena in epistulam Petri primam"
+work_id = "work.anonymous-greek-catena.catena-in-epistulam-petri-primam"
+whole = true
+locator = "Separate 1840 Oxford Catholic Epistles, pp.41–83, physical PDF53–95 of Cramer VIII (1844)."
+basis = "The hypothesis, eleven Greek sections and closing blessing lie between James and Second Peter. https://archive.org/details/catenaegraecorum08cramuoft/page/n52/mode/1up"
+
+[[containers.constituents]]
+author = "Anonymous Greek catena"
+title = "Catena in epistulam Petri secundam"
+work_id = "work.anonymous-greek-catena.catena-in-epistulam-petri-secundam"
+whole = true
+locator = "Separate 1840 Oxford Catholic Epistles, pp.84–104, physical PDF pp.96–116 of the complete Cramer VIII (1844)."
+basis = "The hypothesis, four thematic Greek sections and colophon are bounded by the end of First Peter and the start of First John. https://archive.org/details/catenaegraecorum08cramuoft/page/n95/mode/1up"
+
+[[containers.constituents]]
+author = "Anonymous Greek catena"
+title = "Catena in epistulam Ioannis primam"
+work_id = "work.anonymous-greek-catena.catena-in-epistulam-ioannis-primam"
+whole = true
+locator = "Cramer VIII, printed pp.105–145, PDF pp.117–157."
+basis = "The separately headed hypothesis and five thematic divisions of First John precede the next epistle in Cramer’s 1840 Greek text. https://archive.org/details/catenaegraecorum08cramuoft/page/n116/mode/1up"
+
+[[containers.constituents]]
+author = "Anonymous Greek catena"
+title = "Catena in epistulam Ioannis secundam"
+work_id = "work.anonymous-greek-catena.catena-in-epistulam-ioannis-secundam"
+whole = true
+locator = "Cramer VIII, Catholic Epistles, Oxford 1840, printed pp.146–148 (PDF158–160)."
+basis = "The separate Greek rubric and final explicit bound the hypothesis and two κεφάλαια. https://archive.org/details/catenaegraecorum08cramuoft/page/n157/mode/1up"
+
+[[containers.constituents]]
+author = "Anonymous Greek catena"
+title = "Catena in epistulam Ioannis tertiam"
+work_id = "work.anonymous-greek-catena.catena-in-epistulam-ioannis-tertiam"
+whole = true
+locator = "Cramer VIII, Catholic Epistles, Oxford 1840, printed pp.149–152 (PDF161–164)."
+basis = "The separate Greek rubric and final explicit bound the hypothesis and three κεφάλαια. https://archive.org/details/catenaegraecorum08cramuoft/page/n160/mode/1up"
+
+[[containers.constituents]]
+author = "Anonymous Greek catena"
+title = "Catena in epistulam Iudae"
+work_id = "work.anonymous-greek-catena.catena-in-epistulam-iudae"
+whole = true
+locator = "Cramer VIII, Catholic Epistles, Oxford 1840, printed pp.153–170 (PDF165–182)."
+basis = "The separate Greek rubric and the final explanation on judging the poor bound the hypothesis and four κεφάλαια. https://archive.org/details/catenaegraecorum08cramuoft/page/n164/mode/1up"
+
+[[containers]]
+id = "work.otto-staehlin.clemens-alexandrinus-volume-three"
+manifest_sha256 = "d837c305dd5246b6a4f8f8c2dbaecbb18d5da9e13230627ce6af9063762550f6"
+status = "partial"
+basis = "Complete surviving Latin restricted to four canonical letters."
+unresolved = "Additional constituents require their own boundaries and identities before registration."
+
+[[containers.constituents]]
+author = "Clement of Alexandria"
+title = "Adumbrationes in epistolas canonicas"
+work_id = "work.clement-of-alexandria.adumbrationes"
+whole = true
+locator = "printed pp. 203–215, PDF pp. 297–309"
+basis = "Complete surviving Latin restricted to four canonical letters."
+
+[[containers]]
+id = "work.ante-nicene-christian-library.volume-twenty-four"
+manifest_sha256 = "a59cb0ac0ed5a72b03fb3ae9a81f5cea6700b12d4e8b7f6beb7408e2511fba05"
+status = "partial"
+basis = "Wilson’s complete surviving four-letter English constituent. Four separate rubrics precede Nicetas on p.154."
+unresolved = "Additional constituents require their own boundaries and identities before registration."
+
+[[containers.constituents]]
+author = "Clement of Alexandria"
+title = "Adumbrationes in epistolas canonicas"
+work_id = "work.clement-of-alexandria.adumbrationes"
+whole = true
+locator = "printed pp. 139–154, PDF pp. 152–167"
+basis = "Wilson’s complete surviving four-letter English constituent. Four separate rubrics precede Nicetas on p.154."
+
+[[containers]]
+id = "work.cornelius-a-lapide.commentaria-in-omnes-divi-pauli-epistolas"
+manifest_sha256 = "cb1bbdaba453ccbec6b83a2997bdbe8063c7f95a46b03ed2953ce5a2d2061464"
+status = "partial"
+basis = "The Vivès printing supplies the complete separately headed commentary on Hebrews."
+unresolved = "Other Pauline commentaries and the boundaries of earlier editions require their own verification."
+
+[[containers.constituents]]
+author = "Cornelius a Lapide"
+title = "Commentaria in Scripturam Sacram"
+work_id = "work.cornelius-a-lapide.commentarius-in-epistolam-ad-hebraeos"
+locator = "Commentarius in Epistolam ad Hebraeos. Paris, 1891, tome XIX, pp. 347–525; UANL parts 26–40."
+basis = "The printed argument starts on p. 347, and the last authorial dedication ends on p. 525."
+whole = true
+
+[[containers]]
+id = "artifact.cornelius-a-lapide.commentaria-in-omnes-divi-pauli-epistolas.1891-vives-paris-volume-19.uanl-part-26-a5109445"
+manifest_sha256 = "5933e7786452ec049bc79056ad02965a49c7d685aa9e73b441b5f4d1406997b4"
+status = "partial"
+basis = "This file contains both Philemon and the opening of Hebrews."
+unresolved = "Philemon extent in this PDF remains to be separately bounded."
+
+[[containers.constituents]]
+author = "Cornelius a Lapide"
+title = "Commentaria in Scripturam Sacram"
+work_id = "work.cornelius-a-lapide.commentarius-in-epistolam-ad-hebraeos"
+locator = "Commentarius in Epistolam ad Hebraeos. PDF p. 3 right half through p. 4."
+basis = "The printed argument starts on p. 347, and the last authorial dedication ends on p. 525."
+
+[[containers]]
+id = "artifact.cornelius-a-lapide.commentaria-in-omnes-divi-pauli-epistolas.1891-vives-paris-volume-19.uanl-part-40-60f8801d"
+manifest_sha256 = "55b8b8dfe2bea07e118c2b1cc02252a5381a9221d756caa0039568ca3275b3e3"
+status = "partial"
+basis = "The end of Hebrews on printed p. 525 precedes a separate note on 2 Timothy 3:8 and the volume index."
+unresolved = "The distinct appendix by François Lenormant and the later index have not been separately registered."
+
+[[containers.constituents]]
+author = "Cornelius a Lapide"
+title = "Commentaria in Scripturam Sacram"
+work_id = "work.cornelius-a-lapide.commentarius-in-epistolam-ad-hebraeos"
+locator = "Commentarius in Epistolam ad Hebraeos. PDF pp. 1–6; the following spread is the appendix."
+basis = "The printed argument starts on p. 347, and the last authorial dedication ends on p. 525."
+
+[[containers]]
+id = "work.cornelius-a-lapide.commentaria-in-epistolas-canonicas"
+manifest_sha256 = "e5b2382570fc2e9fbf18549570981689dbd6d154801439401c8cea8b208d766f"
+status = "partial"
+basis = "The authorial proem and five chapters conclude immediately before Second John; the same physical PDF also holds Third John, Jude and the indices. https://www.e-rara.ch/download/pdf/31587995.pdf"
+unresolved = "Additional constituents require their own boundaries and identities before registration."
+
+[[containers.constituents]]
+author = "Cornelius a Lapide"
+title = "Commentaria in epistolas canonicas: In epistolam I S. Ioannis"
+work_id = "work.cornelius-a-lapide.commentaria-in-epistolam-primam-sancti-ioannis"
+whole = true
+locator = "Antwerp, 1627. Zürich partial-volume delivery PDF pp.2–118."
+basis = "The authorial proem and five chapters conclude immediately before Second John; the same physical PDF also holds Third John, Jude and the indices. https://www.e-rara.ch/download/pdf/31587995.pdf"
+
+[[containers.constituents]]
+author = "Cornelius a Lapide"
+title = "Commentarius in secundam Sancti Ioannis epistolam"
+work_id = "work.cornelius-a-lapide.commentarius-in-secundam-sancti-ioannis-epistolam"
+whole = true
+locator = "Zürich 1627, PDF pp.119–126; printed pp.551–558."
+basis = "Separate title, joint proem, synopsis and final paragraph; Third John begins PDF p.127. https://www.e-rara.ch/download/pdf/31587995.pdf"
+
+[[containers.constituents]]
+author = "Cornelius a Lapide"
+title = "Commentarius in tertiam Sancti Ioannis epistolam"
+work_id = "work.cornelius-a-lapide.commentarius-in-tertiam-sancti-ioannis-epistolam"
+whole = true
+locator = "Zürich 1627, printed pp.559–566, physical PDF pp.127–134."
+basis = "The separate title and synopsis open at printed 559; the salutation closes on 566, before the next independent Jude title. https://www.e-rara.ch/download/pdf/31587995.pdf"
+
+[[containers.constituents]]
+author = "Cornelius a Lapide"
+title = "Commentarius in epistolam Sancti Iudae apostoli"
+work_id = "work.cornelius-a-lapide.commentarius-in-epistolam-sancti-iudae-apostoli"
+whole = true
+locator = "Antwerp 1627, Jude printed pp.567–604, Zürich composite PDF pp.135–172."
+basis = "The separate title, proem, final prayer, device and following Index locorum sacrae scripturae distinguish the whole Jude commentary. https://www.e-rara.ch/download/pdf/31587995.pdf"
+
+[[containers]]
+id = "artifact.cornelius-a-lapide.commentaria-in-epistolas-canonicas.1627-antwerp-nutius.johannine-epistles-jude-indices-f5b7fa8c"
+manifest_sha256 = "ceba94a6bb73096648208a81f3b478a9934224a1757702b6e983e994769d9518"
+status = "partial"
+basis = "Separate title, joint proem, synopsis and final paragraph; Third John begins PDF p.127. https://www.e-rara.ch/download/pdf/31587995.pdf"
+unresolved = "Additional constituents require their own boundaries and identities before registration."
+
+[[containers.constituents]]
+author = "Cornelius a Lapide"
+title = "Commentarius in secundam Sancti Ioannis epistolam"
+work_id = "work.cornelius-a-lapide.commentarius-in-secundam-sancti-ioannis-epistolam"
+whole = true
+locator = "Zürich 1627, PDF pp.119–126; printed pp.551–558."
+basis = "Separate title, joint proem, synopsis and final paragraph; Third John begins PDF p.127. https://www.e-rara.ch/download/pdf/31587995.pdf"
+
+[[containers.constituents]]
+author = "Cornelius a Lapide"
+title = "Commentarius in tertiam Sancti Ioannis epistolam"
+work_id = "work.cornelius-a-lapide.commentarius-in-tertiam-sancti-ioannis-epistolam"
+whole = true
+locator = "Zürich 1627, printed pp.559–566, physical PDF pp.127–134."
+basis = "The separate title and synopsis open at printed 559; the salutation closes on 566, before the next independent Jude title. https://www.e-rara.ch/download/pdf/31587995.pdf"
+
+[[containers.constituents]]
+author = "Cornelius a Lapide"
+title = "Commentarius in epistolam Sancti Iudae apostoli"
+work_id = "work.cornelius-a-lapide.commentarius-in-epistolam-sancti-iudae-apostoli"
+whole = true
+locator = "Antwerp 1627, Jude printed pp.567–604, Zürich composite PDF pp.135–172."
+basis = "The separate title, proem, final prayer, device and following Index locorum sacrae scripturae distinguish the whole Jude commentary. https://www.e-rara.ch/download/pdf/31587995.pdf"
+
+[[containers]]
+id = "artifact.cornelius-a-lapide.commentaria-in-epistolas-canonicas.1891-paris-vives-volume-20.second-third-john-44e0e5e3"
+manifest_sha256 = "09b88ca4b0fcbe1232345533738d81862c9a87e1ea2d752483d51b2bd685fa71"
+status = "partial"
+basis = "The library delivers ten photographed spreads. This constituent starts after First John and ends before the independently headed Third John on the opposite page. http://cdigital.dgb.uanl.mx/la/1080014741_C/1080014760_T20/1080014760_44.pdf"
+unresolved = "Additional constituents require their own boundaries and identities before registration."
+
+[[containers.constituents]]
+author = "Cornelius a Lapide"
+title = "Commentarius in secundam Sancti Ioannis epistolam"
+work_id = "work.cornelius-a-lapide.commentarius-in-secundam-sancti-ioannis-epistolam"
+whole = true
+locator = "Vivès XX (1891), pp.629–638, PDF1 right through PDF6 left."
+basis = "The library delivers ten photographed spreads. This constituent starts after First John and ends before the independently headed Third John on the opposite page. http://cdigital.dgb.uanl.mx/la/1080014741_C/1080014760_T20/1080014760_44.pdf"
+
+[[containers.constituents]]
+author = "Cornelius a Lapide"
+title = "Commentarius in tertiam Sancti Ioannis epistolam"
+work_id = "work.cornelius-a-lapide.commentarius-in-tertiam-sancti-ioannis-epistolam"
+whole = true
+locator = "Vivès XX (1891), print pp.639–647. The commentary begins at the right of PDF p.6 and ends on the right of PDF p.10."
+basis = "The separate Third John title follows the Second John close on the left at p.638; the greeting by name and words on avoiding offense are its terminus. http://cdigital.dgb.uanl.mx/la/1080014741_C/1080014760_T20/1080014760_44.pdf"
+
+[[containers.constituents]]
+author = "Cornelius a Lapide"
+title = "Commentaria in epistolas canonicas: In epistolam I S. Ioannis"
+work_id = "work.cornelius-a-lapide.commentaria-in-epistolam-primam-sancti-ioannis"
+locator = "Vivès XX, UANL part 44, PDF p.1 left, printed p.628 only. Part 43 already contains the same spread."
+basis = "The printed page concludes First John before Second John starts at p.629. This final page and the First John argument and five chapters on pp.496–628 are physically documented by the separate print-part segments."

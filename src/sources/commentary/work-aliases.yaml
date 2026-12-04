@@ -22,6 +22,16 @@ derived_on: '2026-12-03'
 evidence_sha256: 506ced533d1151fd6c61e71b41dd2438db776cb9c03539790c4738a6adea59c3
 review:
   canonical_work_ids:
+  - author: Clement of Alexandria
+    work: Adumbrationes in epistolas canonicas
+    work_id: work.clement-of-alexandria.adumbrationes
+    reason: Stählin’s four-letter Latin text and Wilson’s explicitly named historical translation establish the stable
+      work. Eusebius distinguishes the broader continuous Hypotyposeis. https://www.newadvent.org/fathers/250106.htm
+  - author: John Chrysostom
+    work: Homiliae in epistulam ad Hebraeos
+    work_id: work.john-chrysostom.homilies-on-hebrews
+    reason: CPG 4440; the separately titled Greek argument and thirty-four homilies on Hebrews
+      in PG 63, columns 9–236, correspond to the complete NPNF I.14 English text.
   - author: Theodoret of Cyrus
     work: Interpretatio epistulae ad Philemonem
     work_id: work.theodoret-of-cyrus.interpretatio-epistolae-ad-philemonem
@@ -439,6 +449,12 @@ review:
       from the text printed under Bonaventure at Quaracchi. The edition-specific Wisdom catalogue
       records Horowski’s attribution of the printed text to John of Varzy.
   not_aliases:
+  - author: Clement of Alexandria
+    titles:
+    - Adumbrationes in epistolas canonicas
+    - Hypotyposeis
+    reason: Hypotyposeis names the wider Greek work in eight books. The Adumbrationes are a surviving edited Latin selection
+      on four Catholic Epistles, as established by Stählin GCS 17 pp.203–215 and Eusebius, Historia ecclesiastica VI.14.
   - author: Thomas Aquinas
     titles:
     - Expositio et lectura super epistolas Pauli Apostoli
@@ -2682,7 +2698,6 @@ groups:
   - adumbrationes in epistolas canonicas
   - adumbrationes in epistolas catholicas
   - comments on the catholic epistles
-  - hypotyposeis
   - outlines on the catholic epistles
 - author: Cornelius a Lapide
   work: Commentaria in Scripturam Sacram

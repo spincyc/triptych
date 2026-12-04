@@ -1,15 +1,15 @@
 schema: triptych-missal-commentary-corpus/v1
 status: ok
 lead_scope_counts:
-  eligible: 7163
+  eligible: 7171
   excluded: 18
-  unreviewed: 1880
+  unreviewed: 1872
 numbering: vulgate
 numbering_note: 'Psalm loci are vulgate numbering, not Hebrew, though the book names are modern:
   Psalms 24 is Ad te levavi. Every other book stands as its missal printed it, which is the
   Vulgate''s division for roman-1962 and the Lectionary''s for postconciliar; where those
   differ by a chapter the citation is listed under refused_loci or misrouted_citations below.'
-discovery_sha256: sha256:2619341b578904fa693c8fe487b59724e815da214f60e39a991e3bd3115aa7eb
+discovery_sha256: sha256:11a9df77bec34277ff43120288215fef811ea9b46aa1c2390e164545bcb8842a
 max_results_per_passage: 20
 max_results_per_mass: 20
 mass_count: 1097
@@ -31665,7 +31665,7 @@ masses:
     - Luke 1:5-1:25
     - Luke 1:78-1:79
     - Psalms 70:3-70:4a; 70:5-70:6ab; 70:16-70:17
-  - work_id: null
+  - work_id: work.john-chrysostom.homilies-on-hebrews
     author: John Chrysostom
     title: Homiliae in epistulam ad Hebraeos
     date: '407'
@@ -33192,7 +33192,7 @@ masses:
     passages:
     - Isaiah 7:10-7:14; 8:10
     - Isaiah 7:14
-  - work_id: null
+  - work_id: work.john-chrysostom.homilies-on-hebrews
     author: John Chrysostom
     title: Homiliae in epistulam ad Hebraeos
     date: '407'
@@ -33761,7 +33761,7 @@ masses:
     score: 0.5
     passages:
     - Acts 1:1-1:11
-  - work_id: null
+  - work_id: work.john-chrysostom.homilies-on-hebrews
     author: John Chrysostom
     title: Homiliae in epistulam ad Hebraeos
     date: '407'
@@ -34624,7 +34624,7 @@ masses:
     date: '1471'
     role: saintly
     confidence: 0.3333
-    score: 1.2871
+    score: 1.2693
     passages:
     - 1 John 5:1-5:9
     - Isaiah 12:2-12:3; 12:4bcd; 12:5-12:6
@@ -35140,7 +35140,7 @@ masses:
     date: '1471'
     role: saintly
     confidence: 0.3333
-    score: 0.4167
+    score: 0.3929
     passages:
     - 1 Peter 5:1-5:4
     - Matthew 16:13-16:19
@@ -36072,7 +36072,7 @@ masses:
     date: '1471'
     role: saintly
     confidence: 0.6667
-    score: 0.4054
+    score: 0.3875
     passages:
     - 1 John 2:12-2:17
     - John 1:16
@@ -36288,7 +36288,7 @@ masses:
     date: '1471'
     role: saintly
     confidence: 0.3333
-    score: 0.3512
+    score: 0.3333
     passages:
     - 1 John 2:18-2:21
     - Isaiah 9:5
@@ -36319,7 +36319,7 @@ masses:
     date: '849'
     role: saintly
     confidence: 0.3333
-    score: 0.326
+    score: 0.3121
     passages:
     - 1 John 4:9
     - John 1:1-1:18
@@ -36335,6 +36335,16 @@ masses:
     passages:
     - John 1:1-1:18
     - John 1:14a; 1:12a
+  - work_id: work.clement-of-alexandria.adumbrationes
+    author: Clement of Alexandria
+    title: Adumbrationes in epistolas canonicas
+    date: '215'
+    role: church-father
+    confidence: 0.3333
+    score: 0.2679
+    passages:
+    - 1 John 2:18-2:21
+    - 1 John 4:9
   - work_id: work.jerome.commentarii-in-isaiam
     author: Jerome
     title: Commentariorum in Isaiam libri XVIII
@@ -36351,16 +36361,6 @@ masses:
     role: doctor
     confidence: 1.0
     score: 0.25
-    passages:
-    - John 1:1-1:18
-    - John 1:14a; 1:12a
-  - work_id: null
-    author: Albert the Great
-    title: Super Iohannem
-    date: '1280'
-    role: doctor
-    confidence: 0.6667
-    score: 0.2222
     passages:
     - John 1:1-1:18
     - John 1:14a; 1:12a
@@ -36486,18 +36486,6 @@ masses:
     - Luke 4:18
     - Psalms 71:2; 71:14; 71:15bc; 71:17
   - work_id: null
-    author: Denis the Carthusian
-    title: Enarrationes in omnes libros sacrae Scripturae
-    date: '1471'
-    role: saintly
-    confidence: 0.3333
-    score: 0.4068
-    passages:
-    - 1 John 4:19-5:4
-    - Luke 4:14-4:22a
-    - Luke 4:18
-    - Psalms 71:2; 71:14; 71:15bc; 71:17
-  - work_id: null
     author: Cyril of Alexandria
     title: Commentarius in Lucam
     date: '444'
@@ -36507,6 +36495,18 @@ masses:
     passages:
     - Luke 4:14-4:22a
     - Luke 4:18
+  - work_id: null
+    author: Denis the Carthusian
+    title: Enarrationes in omnes libros sacrae Scripturae
+    date: '1471'
+    role: saintly
+    confidence: 0.3333
+    score: 0.3929
+    passages:
+    - 1 John 4:19-5:4
+    - Luke 4:14-4:22a
+    - Luke 4:18
+    - Psalms 71:2; 71:14; 71:15bc; 71:17
   - work_id: null
     author: Origen
     title: Homiliae in Lucam
@@ -36571,7 +36571,7 @@ masses:
     date: '849'
     role: saintly
     confidence: 0.3333
-    score: 0.1944
+    score: 0.1833
     passages:
     - 1 John 4:19-5:4
     - Psalms 71:2; 71:14; 71:15bc; 71:17
@@ -36726,7 +36726,7 @@ masses:
     date: '1471'
     role: saintly
     confidence: 0.3333
-    score: 0.3171
+    score: 0.2992
     passages:
     - 1 John 5:5-5:13
     - Matthew 4:23
@@ -36898,7 +36898,7 @@ masses:
     date: '1471'
     role: saintly
     confidence: 0.3333
-    score: 0.3107
+    score: 0.2928
     passages:
     - 1 John 5:14-5:21
     - John 3:22-3:30
@@ -36949,6 +36949,15 @@ masses:
     score: 0.1667
     passages:
     - John 3:22-3:30
+  - work_id: work.clement-of-alexandria.adumbrationes
+    author: Clement of Alexandria
+    title: Adumbrationes in epistolas canonicas
+    date: '215'
+    role: church-father
+    confidence: 0.3333
+    score: 0.1429
+    passages:
+    - 1 John 5:14-5:21
   - work_id: work.john-chrysostom.homilies-on-john
     author: John Chrysostom
     title: Homiliae in Ioannem
@@ -36965,15 +36974,6 @@ masses:
     role: saint
     confidence: 1.0
     score: 0.1429
-    passages:
-    - Matthew 4:16
-  - work_id: null
-    author: Rabanus Maurus
-    title: Commentariorum in Matthaeum libri VIII
-    date: '856'
-    role: saintly
-    confidence: 1.0
-    score: 0.125
     passages:
     - Matthew 4:16
   passage_count: 3
@@ -37064,7 +37064,7 @@ masses:
     score: 0.5
     passages:
     - Psalms 97:1; 97:2-97:3ab; 97:3cd-97:4
-  - work_id: null
+  - work_id: work.john-chrysostom.homilies-on-hebrews
     author: John Chrysostom
     title: Homiliae in epistulam ad Hebraeos
     date: '407'
@@ -37091,7 +37091,7 @@ masses:
     date: '1471'
     role: saintly
     confidence: 0.3333
-    score: 0.4304
+    score: 0.4125
     passages:
     - 1 John 2:22-2:28
     - Hebrews 1:1-1:2
@@ -37455,7 +37455,7 @@ masses:
     score: 0.5
     passages:
     - Psalms 97:1; 97:7-97:8; 97:9
-  - work_id: null
+  - work_id: work.john-chrysostom.homilies-on-hebrews
     author: John Chrysostom
     title: Homiliae in epistulam ad Hebraeos
     date: '407'
@@ -37931,19 +37931,6 @@ masses:
     - Mark 1:7-1:11
     - Mark 9:6
   - work_id: null
-    author: Denis the Carthusian
-    title: Enarrationes in omnes libros sacrae Scripturae
-    date: '1471'
-    role: saintly
-    confidence: 0.3333
-    score: 0.5119
-    passages:
-    - 1 John 5:5-5:13
-    - Luke 3:23-3:38
-    - Luke 3:23; 3:31-3:34; 3:36; 3:38
-    - Mark 9:6
-    - Psalms 147:12-147:13; 147:14-147:15; 147:19-147:20
-  - work_id: null
     author: Bede the Venerable
     title: In epistolas septem catholicas
     date: '735'
@@ -37970,6 +37957,19 @@ masses:
     confidence: 1.0
     score: 0.5
     passages:
+    - Psalms 147:12-147:13; 147:14-147:15; 147:19-147:20
+  - work_id: null
+    author: Denis the Carthusian
+    title: Enarrationes in omnes libros sacrae Scripturae
+    date: '1471'
+    role: saintly
+    confidence: 0.3333
+    score: 0.494
+    passages:
+    - 1 John 5:5-5:13
+    - Luke 3:23-3:38
+    - Luke 3:23; 3:31-3:34; 3:36; 3:38
+    - Mark 9:6
     - Psalms 147:12-147:13; 147:14-147:15; 147:19-147:20
   - work_id: null
     author: Theophylact of Ohrid
@@ -38343,7 +38343,7 @@ masses:
     date: '1471'
     role: saintly
     confidence: 0.3333
-    score: 0.2963
+    score: 0.2784
     passages:
     - 1 John 5:14-5:21
     - John 2:1-2:11
@@ -38394,6 +38394,15 @@ masses:
     score: 0.1667
     passages:
     - John 2:1-2:11
+  - work_id: work.clement-of-alexandria.adumbrationes
+    author: Clement of Alexandria
+    title: Adumbrationes in epistolas canonicas
+    date: '215'
+    role: church-father
+    confidence: 0.3333
+    score: 0.1429
+    passages:
+    - 1 John 5:14-5:21
   - work_id: null
     author: Rupert of Deutz
     title: Commentaria in Evangelium sancti Iohannis
@@ -38403,15 +38412,6 @@ masses:
     score: 0.1429
     passages:
     - John 2:1-2:11
-  - work_id: null
-    author: Theophylact of Ohrid
-    title: Commentarius in epistulas catholicas
-    date: '1107'
-    role: saintly
-    confidence: 0.3333
-    score: 0.125
-    passages:
-    - 1 John 5:14-5:21
   - work_id: null
     author: Theophylact of Ohrid
     title: Enarratio in Evangelium Lucae
@@ -38588,16 +38588,6 @@ masses:
     passages:
     - Mark 6:34-6:44
   - work_id: null
-    author: Walafrid Strabo
-    title: Glossa ordinaria
-    date: '849'
-    role: saintly
-    confidence: 0.3333
-    score: 0.2083
-    passages:
-    - 1 John 4:7-4:10
-    - Psalms 71:2; 71:3-71:4ab; 71:7-71:8
-  - work_id: null
     author: Cyril of Alexandria
     title: Commentarius in Lucam
     date: '444'
@@ -38614,6 +38604,16 @@ masses:
     confidence: 1.0
     score: 0.2
     passages:
+    - Psalms 71:2; 71:3-71:4ab; 71:7-71:8
+  - work_id: null
+    author: Walafrid Strabo
+    title: Glossa ordinaria
+    date: '849'
+    role: saintly
+    confidence: 0.3333
+    score: 0.1944
+    passages:
+    - 1 John 4:7-4:10
     - Psalms 71:2; 71:3-71:4ab; 71:7-71:8
   - work_id: work.bede.in-marci-evangelium-expositio
     author: Bede the Venerable
@@ -38730,7 +38730,7 @@ masses:
     date: '849'
     role: saintly
     confidence: 0.3333
-    score: 0.2798
+    score: 0.2659
     passages:
     - 1 John 4:11-4:18
     - 1 Timothy 3:16
@@ -40438,7 +40438,7 @@ masses:
     date: '1471'
     role: saintly
     confidence: 0.3333
-    score: 1.2238
+    score: 1.1821
     passages:
     - 1 John 5:1-5:6
     - 1 Peter 2:2
@@ -41086,7 +41086,7 @@ masses:
     date: '1471'
     role: saintly
     confidence: 0.3333
-    score: 0.525
+    score: 0.5012
     passages:
     - 1 Peter 2:9
     - Acts 6:1-6:7
@@ -41179,15 +41179,15 @@ masses:
     score: 0.2
     passages:
     - Psalms 32:1-32:2; 32:4-32:5; 32:18-32:19
-  - work_id: work.robert-bellarmine.commentary-on-the-book-of-psalms
-    author: Robert Bellarmine
-    title: Explanatio in Psalmos
-    date: '1621'
-    role: doctor
-    confidence: 1.0
+  - work_id: work.clement-of-alexandria.adumbrationes
+    author: Clement of Alexandria
+    title: Adumbrationes in epistolas canonicas
+    date: '215'
+    role: church-father
+    confidence: 0.3333
     score: 0.1667
     passages:
-    - Psalms 32:1-32:2; 32:4-32:5; 32:18-32:19
+    - 1 Peter 2:9
   passage_count: 5
 - calendar: postconciliar
   mass_key: easter-2-thursday
@@ -42051,7 +42051,7 @@ masses:
     date: '1471'
     role: saintly
     confidence: 0.3333
-    score: 1.1153
+    score: 1.0975
     passages:
     - 1 John 2:1-2:5a
     - Acts 3:13-3:15; 3:17-3:19
@@ -42116,7 +42116,7 @@ masses:
     date: '849'
     role: saintly
     confidence: 0.3333
-    score: 0.8896
+    score: 0.8717
     passages:
     - 1 Peter 1:17-1:21
     - Acts 2:14; 2:22-2:33
@@ -43551,21 +43551,6 @@ masses:
     - Acts 2:14a; 2:36-2:41
     - Acts 4:8-4:12
   - work_id: null
-    author: Denis the Carthusian
-    title: Enarrationes in omnes libros sacrae Scripturae
-    date: '1471'
-    role: saintly
-    confidence: 0.6667
-    score: 1.0123
-    passages:
-    - 1 John 3:1-3:2
-    - 1 Peter 2:20b-2:25
-    - Acts 13:14; 13:43-13:52
-    - Acts 4:8-4:12
-    - Psalms 117:1; 117:8-117:9; 117:21-117:23; 117:26; 117:28cd; 117:29
-    - Psalms 32:5-32:6
-    - Revelation 7:9; 7:14b-7:17
-  - work_id: null
     author: Augustine of Hippo
     title: In epistolam Iohannis ad Parthos tractatus decem
     date: '430'
@@ -43595,6 +43580,21 @@ masses:
     - John 10:11-10:18
     - John 10:14
     - John 10:27-10:30
+  - work_id: null
+    author: Denis the Carthusian
+    title: Enarrationes in omnes libros sacrae Scripturae
+    date: '1471'
+    role: saintly
+    confidence: 0.6667
+    score: 0.9885
+    passages:
+    - 1 John 3:1-3:2
+    - 1 Peter 2:20b-2:25
+    - Acts 13:14; 13:43-13:52
+    - Acts 4:8-4:12
+    - Psalms 117:1; 117:8-117:9; 117:21-117:23; 117:26; 117:28cd; 117:29
+    - Psalms 32:5-32:6
+    - Revelation 7:9; 7:14b-7:17
   - work_id: null
     author: Peter Lombard
     title: Commentarium in Psalmos
@@ -44200,7 +44200,7 @@ masses:
     date: '1471'
     role: saintly
     confidence: 0.3333
-    score: 0.55
+    score: 0.5262
     passages:
     - 1 Peter 2:9
     - Acts 13:44-13:52
@@ -44293,15 +44293,15 @@ masses:
     score: 0.2
     passages:
     - Psalms 97:1; 97:2-97:3ab; 97:3cd-97:4
-  - work_id: null
-    author: Theodoret of Cyrus
-    title: Interpretatio in Psalmos
-    date: '458'
+  - work_id: work.clement-of-alexandria.adumbrationes
+    author: Clement of Alexandria
+    title: Adumbrationes in epistolas canonicas
+    date: '215'
     role: church-father
-    confidence: 1.0
+    confidence: 0.3333
     score: 0.1667
     passages:
-    - Psalms 97:1; 97:2-97:3ab; 97:3cd-97:4
+    - 1 Peter 2:9
   passage_count: 5
 - calendar: postconciliar
   mass_key: easter-4-thursday
@@ -45134,7 +45134,7 @@ masses:
     date: '1471'
     role: saintly
     confidence: 0.6667
-    score: 1.5669
+    score: 1.5431
     passages:
     - 1 John 3:18-3:24
     - 1 Peter 2:4-2:9
@@ -46573,7 +46573,7 @@ masses:
     date: '1471'
     role: saintly
     confidence: 0.3333
-    score: 3.9367
+    score: 3.9229
     passages:
     - 1 John 4:11-4:16
     - 1 John 4:7-4:10
@@ -46744,7 +46744,7 @@ masses:
     date: '849'
     role: saintly
     confidence: 0.3333
-    score: 1.4819
+    score: 1.4362
     passages:
     - 1 John 4:11-4:16
     - 1 John 4:7-4:10
@@ -47404,17 +47404,6 @@ masses:
     score: 0.3333
     passages:
     - Psalms 46:2-46:3; 46:8-46:9; 46:10
-  - work_id: null
-    author: Denis the Carthusian
-    title: Enarrationes in omnes libros sacrae Scripturae
-    date: '1471'
-    role: saintly
-    confidence: 0.3333
-    score: 0.3167
-    passages:
-    - 1 Peter 2:9
-    - John 17:24
-    - Psalms 46:2-46:3; 46:8-46:9; 46:10
   - work_id: work.thomas-aquinas.super-evangelium-ioannis-lectura
     author: Thomas Aquinas
     title: Super Evangelium S. Ioannis lectura
@@ -47426,6 +47415,17 @@ masses:
     - John 16:23b-16:28
     - John 16:28
     - John 17:24
+  - work_id: null
+    author: Denis the Carthusian
+    title: Enarrationes in omnes libros sacrae Scripturae
+    date: '1471'
+    role: saintly
+    confidence: 0.3333
+    score: 0.2929
+    passages:
+    - 1 Peter 2:9
+    - John 17:24
+    - Psalms 46:2-46:3; 46:8-46:9; 46:10
   - work_id: null
     author: Theophylact of Ohrid
     title: Enarratio in evangelium Ioannis
@@ -48317,7 +48317,7 @@ masses:
     date: '849'
     role: saintly
     confidence: 0.3333
-    score: 0.8908
+    score: 0.859
     passages:
     - 1 John 4:11-4:16
     - 1 Peter 4:13-4:16
@@ -49119,7 +49119,7 @@ masses:
     passages:
     - John 16:7
     - John 17:20-17:26
-  - work_id: null
+  - work_id: work.john-chrysostom.homilies-on-hebrews
     author: John Chrysostom
     title: Homiliae in epistulam ad Hebraeos
     date: '407'
@@ -50726,7 +50726,7 @@ masses:
     date: '1471'
     role: saintly
     confidence: 0.3333
-    score: 0.577
+    score: 0.5532
     passages:
     - 1 Peter 2:9
     - Acts 3:11-3:26
@@ -53169,7 +53169,7 @@ masses:
     passages:
     - Colossians 3:12-3:21
     - Colossians 3:15a; 3:16a
-  - work_id: null
+  - work_id: work.john-chrysostom.homilies-on-hebrews
     author: John Chrysostom
     title: Homiliae in epistulam ad Hebraeos
     date: '407'
@@ -53517,11 +53517,11 @@ masses:
     score: 0.1667
     passages:
     - Matthew 2:13-2:18
-  - work_id: null
-    author: Denis the Carthusian
-    title: Enarrationes in omnes libros sacrae Scripturae
-    date: '1471'
-    role: saintly
+  - work_id: work.clement-of-alexandria.adumbrationes
+    author: Clement of Alexandria
+    title: Adumbrationes in epistolas canonicas
+    date: '215'
+    role: church-father
     confidence: 0.3333
     score: 0.1429
     passages:
@@ -53536,9 +53536,9 @@ masses:
     passages:
     - Matthew 2:13-2:18
   - work_id: null
-    author: Theophylact of Ohrid
-    title: Commentarius in epistulas catholicas
-    date: '1107'
+    author: Denis the Carthusian
+    title: Enarrationes in omnes libros sacrae Scripturae
+    date: '1471'
     role: saintly
     confidence: 0.3333
     score: 0.125
@@ -53553,6 +53553,15 @@ masses:
     score: 0.1111
     passages:
     - Matthew 2:13-2:18
+  - work_id: null
+    author: Theophylact of Ohrid
+    title: Commentarius in epistulas catholicas
+    date: '1107'
+    role: saintly
+    confidence: 0.3333
+    score: 0.1111
+    passages:
+    - 1 John 1:5-2:2
   - work_id: null
     author: Rabanus Maurus
     title: Commentariorum in Matthaeum libri VIII
@@ -53605,15 +53614,6 @@ masses:
     role: doctor
     confidence: 0.3333
     score: 0.0667
-    passages:
-    - Matthew 2:13-2:18
-  - work_id: null
-    author: Walafrid Strabo
-    title: Glossa ordinaria
-    date: '849'
-    role: saintly
-    confidence: 0.3333
-    score: 0.0625
     passages:
     - Matthew 2:13-2:18
   passage_count: 2
@@ -54779,7 +54779,7 @@ masses:
     date: '1471'
     role: saintly
     confidence: 0.3333
-    score: 2.3702
+    score: 2.3563
     passages:
     - 1 Peter 3:18-3:22
     - Deuteronomy 26:4-26:10
@@ -56793,7 +56793,7 @@ masses:
     date: '849'
     role: saintly
     confidence: 0.3333
-    score: 0.32
+    score: 0.3061
     passages:
     - 1 John 4:10
     - Genesis 37:3-37:4; 37:12-37:13a; 37:17b-37:28
@@ -60766,7 +60766,7 @@ masses:
     date: '849'
     role: saintly
     confidence: 0.3333
-    score: 0.4925
+    score: 0.4747
     passages:
     - 1 Peter 1:18-1:19
     - John 9:1-9:41
@@ -62118,18 +62118,6 @@ masses:
     - Psalms 17:2-17:3a; 17:3bc-17:4; 17:5-17:6; 17:7
     - Psalms 30:10; 30:16; 30:18
   - work_id: null
-    author: Denis the Carthusian
-    title: Enarrationes in omnes libros sacrae Scripturae
-    date: '1471'
-    role: saintly
-    confidence: 0.3333
-    score: 0.3867
-    passages:
-    - 1 Peter 2:24
-    - John 11:1-11:45
-    - John 6:63c; 6:68c
-    - Psalms 17:2-17:3a; 17:3bc-17:4; 17:5-17:6; 17:7
-  - work_id: null
     author: Thomas Aquinas
     title: Postilla super Psalmos
     date: '1274'
@@ -62140,6 +62128,18 @@ masses:
     - Psalms 16:1; 16:6-16:7; 16:8b; 16:15
     - Psalms 17:2-17:3a; 17:3bc-17:4; 17:5-17:6; 17:7
     - Psalms 30:10; 30:16; 30:18
+  - work_id: null
+    author: Denis the Carthusian
+    title: Enarrationes in omnes libros sacrae Scripturae
+    date: '1471'
+    role: saintly
+    confidence: 0.3333
+    score: 0.3629
+    passages:
+    - 1 Peter 2:24
+    - John 11:1-11:45
+    - John 6:63c; 6:68c
+    - Psalms 17:2-17:3a; 17:3bc-17:4; 17:5-17:6; 17:7
   - work_id: work.thomas-aquinas.super-evangelium-ioannis-lectura
     author: Thomas Aquinas
     title: Super Evangelium S. Ioannis lectura
@@ -63521,7 +63521,7 @@ masses:
     passages:
     - Isaiah 9:1
     - Isaiah 9:5
-  - work_id: null
+  - work_id: work.john-chrysostom.homilies-on-hebrews
     author: John Chrysostom
     title: Homiliae in epistulam ad Hebraeos
     date: '407'
@@ -64758,7 +64758,7 @@ masses:
     date: '849'
     role: saintly
     confidence: 0.3333
-    score: 0.8644
+    score: 0.8366
     passages:
     - 1 John 4:10b
     - 1 John 4:7-4:16
@@ -65466,7 +65466,7 @@ masses:
     passages:
     - Isaiah 52:7-52:10
     - Isaiah 9:5
-  - work_id: null
+  - work_id: work.john-chrysostom.homilies-on-hebrews
     author: John Chrysostom
     title: Homiliae in epistulam ad Hebraeos
     date: '407'
@@ -66399,7 +66399,7 @@ masses:
     date: '849'
     role: saintly
     confidence: 0.3333
-    score: 0.535
+    score: 0.5172
     passages:
     - 1 Peter 1:8-1:12
     - John 1:7
@@ -66883,7 +66883,7 @@ masses:
     passages:
     - Isaiah 52:7-52:10
     - Isaiah 9:5
-  - work_id: null
+  - work_id: work.john-chrysostom.homilies-on-hebrews
     author: John Chrysostom
     title: Homiliae in epistulam ad Hebraeos
     date: '407'
@@ -67593,7 +67593,7 @@ masses:
     passages:
     - Psalms 77:3; 77:4bc; 77:6c-77:7; 77:8
     - Psalms 88:16-88:17; 88:18-88:19
-  - work_id: null
+  - work_id: work.john-chrysostom.homilies-on-hebrews
     author: John Chrysostom
     title: Homiliae in epistulam ad Hebraeos
     date: '407'
@@ -67718,7 +67718,7 @@ masses:
     - Mark 1:15
     - Psalms 115:12-115:13; 115:14-115:17; 115:18-115:19
     - Psalms 96:1; 96:2b; 96:6; 96:7c; 96:9
-  - work_id: null
+  - work_id: work.john-chrysostom.homilies-on-hebrews
     author: John Chrysostom
     title: Homiliae in epistulam ad Hebraeos
     date: '407'
@@ -68025,7 +68025,7 @@ masses:
     - Hebrews 4:12-4:16
     - Mark 2:13-2:17
     - Psalms 20:2-20:3; 20:4-20:5; 20:6-20:7
-  - work_id: null
+  - work_id: work.john-chrysostom.homilies-on-hebrews
     author: John Chrysostom
     title: Homiliae in epistulam ad Hebraeos
     date: '407'
@@ -68353,7 +68353,7 @@ masses:
     score: 0.5
     passages:
     - Psalms 8:2a; 8:5; 8:6-8:7; 8:8-8:9
-  - work_id: null
+  - work_id: work.john-chrysostom.homilies-on-hebrews
     author: John Chrysostom
     title: Homiliae in epistulam ad Hebraeos
     date: '407'
@@ -68597,7 +68597,7 @@ masses:
     score: 0.5
     passages:
     - Mark 1:29-1:39
-  - work_id: null
+  - work_id: work.john-chrysostom.homilies-on-hebrews
     author: John Chrysostom
     title: Homiliae in epistulam ad Hebraeos
     date: '407'
@@ -68977,7 +68977,7 @@ masses:
     date: '849'
     role: saintly
     confidence: 0.3333
-    score: 0.6208
+    score: 0.607
     passages:
     - 1 John 4:16
     - 2 Corinthians 4:13-5:1
@@ -70451,7 +70451,7 @@ masses:
     date: '849'
     role: saintly
     confidence: 0.3333
-    score: 1.1997
+    score: 1.1858
     passages:
     - 1 John 4:10b
     - 2 Corinthians 5:6-5:10
@@ -72575,7 +72575,7 @@ masses:
     score: 0.25
     passages:
     - Matthew 7:1-7:5
-  - work_id: null
+  - work_id: work.john-chrysostom.homilies-on-hebrews
     author: John Chrysostom
     title: Homiliae in epistulam ad Hebraeos
     date: '407'
@@ -73597,7 +73597,7 @@ masses:
     date: '1471'
     role: saintly
     confidence: 0.3333
-    score: 1.558
+    score: 1.5342
     passages:
     - 1 Peter 2:9
     - 1 Samuel 3:9
@@ -75952,7 +75952,7 @@ masses:
     date: '849'
     role: saintly
     confidence: 0.3333
-    score: 0.2823
+    score: 0.2644
     passages:
     - 1 Peter 4:14
     - Matthew 10:24-10:33
@@ -80214,7 +80214,7 @@ masses:
     date: '849'
     role: ecclesiastical-writer
     confidence: 0.6667
-    score: 0.3736
+    score: 0.3558
     passages:
     - 1 Peter 1:25
     - Leviticus 23:1; 23:4-23:11; 23:15-23:16; 23:27; 23:34b-23:37
@@ -84802,7 +84802,7 @@ masses:
     date: '849'
     role: saintly
     confidence: 0.3333
-    score: 0.981
+    score: 0.9671
     passages:
     - 1 John 4:16
     - Isaiah 49:3; 49:5-49:6
@@ -85178,7 +85178,7 @@ masses:
     - Mark 2:18-2:22
     - Psalms 109:1; 109:2; 109:3; 109:4
     - Psalms 49:8-49:9; 49:16bc-49:17; 49:21; 49:23
-  - work_id: null
+  - work_id: work.john-chrysostom.homilies-on-hebrews
     author: John Chrysostom
     title: Homiliae in epistulam ad Hebraeos
     date: '407'
@@ -85465,7 +85465,7 @@ masses:
     passages:
     - Psalms 46:2-46:3; 46:6-46:7; 46:8-46:9
     - Psalms 79:2-79:3; 79:5-79:7
-  - work_id: null
+  - work_id: work.john-chrysostom.homilies-on-hebrews
     author: John Chrysostom
     title: Homiliae in epistulam ad Hebraeos
     date: '407'
@@ -85617,7 +85617,7 @@ masses:
     - Mark 3:7-3:12
     - Psalms 39:7-39:8a; 39:8b-39:9; 39:10; 39:17
     - Psalms 55:2-55:3; 55:9-55:10ab; 55:10c-55:11; 55:12-55:13
-  - work_id: null
+  - work_id: work.john-chrysostom.homilies-on-hebrews
     author: John Chrysostom
     title: Homiliae in epistulam ad Hebraeos
     date: '407'
@@ -86043,7 +86043,7 @@ masses:
     - Matthew 4:23
     - Psalms 109:1; 109:2; 109:3; 109:4
     - Psalms 143:1; 143:2; 143:9-143:10
-  - work_id: null
+  - work_id: work.john-chrysostom.homilies-on-hebrews
     author: John Chrysostom
     title: Homiliae in epistulam ad Hebraeos
     date: '407'
@@ -87669,7 +87669,7 @@ masses:
     score: 0.25
     passages:
     - Matthew 20:1-20:16a
-  - work_id: null
+  - work_id: work.john-chrysostom.homilies-on-hebrews
     author: John Chrysostom
     title: Homiliae in epistulam ad Hebraeos
     date: '407'
@@ -89259,17 +89259,6 @@ masses:
     - Psalms 127:1-127:2; 127:4-127:5
     - Psalms 138:7-138:8; 138:9-138:10; 138:11-138:12ab
   - work_id: null
-    author: Denis the Carthusian
-    title: Enarrationes in omnes libros sacrae Scripturae
-    date: '1471'
-    role: saintly
-    confidence: 0.6667
-    score: 0.3429
-    passages:
-    - 1 John 2:5
-    - Psalms 127:1-127:2; 127:4-127:5
-    - Psalms 138:7-138:8; 138:9-138:10; 138:11-138:12ab
-  - work_id: null
     author: Peter Lombard
     title: Commentarium in Psalmos
     date: '1160'
@@ -89289,6 +89278,17 @@ masses:
     passages:
     - 1 Thessalonians 2:9-2:13
     - 2 Thessalonians 3:6-3:10; 3:16-3:18
+  - work_id: null
+    author: Denis the Carthusian
+    title: Enarrationes in omnes libros sacrae Scripturae
+    date: '1471'
+    role: saintly
+    confidence: 0.6667
+    score: 0.325
+    passages:
+    - 1 John 2:5
+    - Psalms 127:1-127:2; 127:4-127:5
+    - Psalms 138:7-138:8; 138:9-138:10; 138:11-138:12ab
   - work_id: work.robert-bellarmine.commentary-on-the-book-of-psalms
     author: Robert Bellarmine
     title: Explanatio in Psalmos
@@ -92102,7 +92102,7 @@ masses:
     date: '849'
     role: saintly
     confidence: 0.3333
-    score: 0.2734
+    score: 0.2595
     passages:
     - 1 John 4:12
     - Luke 6:27-6:38
@@ -97526,21 +97526,6 @@ masses:
     - Mark 10:2-10:16
     - Matthew 21:33-21:43
   - work_id: null
-    author: Walafrid Strabo
-    title: Glossa ordinaria
-    date: '849'
-    role: saintly
-    confidence: 0.3333
-    score: 0.6216
-    passages:
-    - 1 Corinthians 10:17
-    - 1 John 4:12
-    - 1 Peter 1:25
-    - Habakkuk 1:2-1:3; 2:2-2:4
-    - Isaiah 5:1-5:7
-    - Luke 17:5-17:10
-    - Matthew 21:33-21:43
-  - work_id: null
     author: Thomas Aquinas
     title: Super Epistolas S. Pauli lectura
     date: '1274'
@@ -97552,6 +97537,21 @@ masses:
     - 2 Timothy 1:6-1:8; 1:13-1:14
     - Hebrews 2:9-2:11
     - Philippians 4:6-4:9
+  - work_id: null
+    author: Walafrid Strabo
+    title: Glossa ordinaria
+    date: '849'
+    role: saintly
+    confidence: 0.3333
+    score: 0.5898
+    passages:
+    - 1 Corinthians 10:17
+    - 1 John 4:12
+    - 1 Peter 1:25
+    - Habakkuk 1:2-1:3; 2:2-2:4
+    - Isaiah 5:1-5:7
+    - Luke 17:5-17:10
+    - Matthew 21:33-21:43
   passage_count: 18
 - calendar: postconciliar
   mass_key: ot-27-friday
@@ -102556,7 +102556,7 @@ masses:
     passages:
     - Psalms 36:3-36:4; 36:5-36:6; 36:23-36:34; 36:39-36:40
     - Psalms 50:3-50:4; 50:5-50:6a; 50:6bc-50:7; 50:10-50:11
-  - work_id: null
+  - work_id: work.john-chrysostom.homilies-on-hebrews
     author: John Chrysostom
     title: Homiliae in epistulam ad Hebraeos
     date: '407'
@@ -102796,7 +102796,7 @@ masses:
     passages:
     - Psalms 88:20; 88:21-88:22; 88:25-88:26
     - Psalms 97:1; 97:2-97:3ab; 97:3cd-97:4; 97:5-97:6
-  - work_id: null
+  - work_id: work.john-chrysostom.homilies-on-hebrews
     author: John Chrysostom
     title: Homiliae in epistulam ad Hebraeos
     date: '407'
@@ -102968,7 +102968,7 @@ masses:
     score: 0.5
     passages:
     - Psalms 50:12-50:13; 50:14-50:15; 50:16-50:17
-  - work_id: null
+  - work_id: work.john-chrysostom.homilies-on-hebrews
     author: John Chrysostom
     title: Homiliae in epistulam ad Hebraeos
     date: '407'
@@ -103192,7 +103192,7 @@ masses:
     score: 0.25
     passages:
     - 2 Samuel 7:18-7:19; 7:24-7:29
-  - work_id: null
+  - work_id: work.john-chrysostom.homilies-on-hebrews
     author: John Chrysostom
     title: Homiliae in epistulam ad Hebraeos
     date: '407'
@@ -103425,7 +103425,7 @@ masses:
     passages:
     - Mark 3:31-3:35
     - Matthew 11:25
-  - work_id: null
+  - work_id: work.john-chrysostom.homilies-on-hebrews
     author: John Chrysostom
     title: Homiliae in epistulam ad Hebraeos
     date: '407'
@@ -103609,7 +103609,7 @@ masses:
     score: 0.25
     passages:
     - 2 Samuel 7:4-7:17
-  - work_id: null
+  - work_id: work.john-chrysostom.homilies-on-hebrews
     author: John Chrysostom
     title: Homiliae in epistulam ad Hebraeos
     date: '407'
@@ -105691,7 +105691,7 @@ masses:
     date: '1471'
     role: saintly
     confidence: 0.3333
-    score: 0.658
+    score: 0.6402
     passages:
     - 1 John 2:5
     - Luke 16:1-16:8
@@ -106837,7 +106837,7 @@ masses:
     date: '849'
     role: saintly
     confidence: 0.3333
-    score: 0.3634
+    score: 0.3455
     passages:
     - 1 Peter 4:14
     - Luke 14:25-14:33
@@ -109812,7 +109812,7 @@ masses:
     date: '849'
     role: saintly
     confidence: 0.3333
-    score: 0.1917
+    score: 0.1778
     passages:
     - 1 John 4:10b
     - Psalms 14:2-14:3ab; 14:3cd-14:4ab; 14:5
@@ -111803,7 +111803,7 @@ masses:
     score: 0.25
     passages:
     - Luke 8:15
-  - work_id: null
+  - work_id: work.john-chrysostom.homilies-on-hebrews
     author: John Chrysostom
     title: Homiliae in epistulam ad Hebraeos
     date: '407'
@@ -111921,7 +111921,7 @@ masses:
     score: 0.5
     passages:
     - Psalms 30:20; 30:21; 30:22; 30:23; 30:24
-  - work_id: null
+  - work_id: work.john-chrysostom.homilies-on-hebrews
     author: John Chrysostom
     title: Homiliae in epistulam ad Hebraeos
     date: '407'
@@ -112221,7 +112221,7 @@ masses:
     score: 0.25
     passages:
     - John 10:27
-  - work_id: null
+  - work_id: work.john-chrysostom.homilies-on-hebrews
     author: John Chrysostom
     title: Homiliae in epistulam ad Hebraeos
     date: '407'
@@ -112348,7 +112348,7 @@ masses:
     score: 0.5
     passages:
     - Psalms 47:2-47:3a; 47:3b-47:4; 47:9; 47:10-47:11
-  - work_id: null
+  - work_id: work.john-chrysostom.homilies-on-hebrews
     author: John Chrysostom
     title: Homiliae in epistulam ad Hebraeos
     date: '407'
@@ -112545,7 +112545,7 @@ masses:
     - Matthew 8:17
     - Psalms 21:26b-21:27; 21:28; 21:30; 21:31-21:32
     - Psalms 85:1-85:2; 85:3-85:4; 85:5-85:6
-  - work_id: null
+  - work_id: work.john-chrysostom.homilies-on-hebrews
     author: John Chrysostom
     title: Homiliae in epistulam ad Hebraeos
     date: '407'
@@ -112767,7 +112767,7 @@ masses:
     score: 0.5
     passages:
     - John 10:27
-  - work_id: null
+  - work_id: work.john-chrysostom.homilies-on-hebrews
     author: John Chrysostom
     title: Homiliae in epistulam ad Hebraeos
     date: '407'
@@ -115304,7 +115304,7 @@ masses:
     passages:
     - Psalms 11:2-11:3; 11:4-11:5; 11:7-11:8
     - Psalms 144:2-144:3; 144:4-144:5; 144:10-144:11
-  - work_id: null
+  - work_id: work.john-chrysostom.homilies-on-hebrews
     author: John Chrysostom
     title: Homiliae in epistulam ad Hebraeos
     date: '407'
@@ -116204,7 +116204,7 @@ masses:
     date: '1471'
     role: saintly
     confidence: 0.6667
-    score: 1.051
+    score: 1.0331
     passages:
     - 1 Corinthians 15:45-15:49
     - 1 Corinthians 3:16-3:23
@@ -118030,7 +118030,7 @@ masses:
     date: '849'
     role: saintly
     confidence: 0.3333
-    score: 0.3171
+    score: 0.2992
     passages:
     - 1 Peter 4:7-4:13
     - Mark 11:11-11:26
@@ -118081,6 +118081,15 @@ masses:
     score: 0.1667
     passages:
     - 1 Peter 4:7-4:13
+  - work_id: work.clement-of-alexandria.adumbrationes
+    author: Clement of Alexandria
+    title: Adumbrationes in epistolas canonicas
+    date: '215'
+    role: church-father
+    confidence: 0.3333
+    score: 0.1429
+    passages:
+    - 1 Peter 4:7-4:13
   - work_id: work.john-chrysostom.homilies-on-john
     author: John Chrysostom
     title: Homiliae in Ioannem
@@ -118090,15 +118099,6 @@ masses:
     score: 0.1429
     passages:
     - John 15:16
-  - work_id: work.robert-bellarmine.commentary-on-the-book-of-psalms
-    author: Robert Bellarmine
-    title: Explanatio in Psalmos
-    date: '1621'
-    role: doctor
-    confidence: 1.0
-    score: 0.1429
-    passages:
-    - Psalms 95:10; 95:11-95:12; 95:13
   passage_count: 4
 - calendar: postconciliar
   mass_key: ot-8-monday
@@ -118261,7 +118261,7 @@ masses:
     date: '849'
     role: saintly
     confidence: 0.3333
-    score: 0.2912
+    score: 0.2734
     passages:
     - 1 Peter 1:3-1:9
     - Psalms 110:1-110:2; 110:5-110:6; 110:9; 110:10c
@@ -118649,7 +118649,7 @@ masses:
     date: '1471'
     role: saintly
     confidence: 0.3333
-    score: 0.4095
+    score: 0.3857
     passages:
     - 1 Peter 2:2-2:5; 2:9-2:12
     - Mark 10:46-10:52
@@ -118912,17 +118912,6 @@ masses:
     - Psalms 49:5-49:6; 49:7-49:8; 49:14; 49:23
     - Psalms 97:1; 97:2-97:3ab; 97:3c-97:4
   - work_id: null
-    author: Walafrid Strabo
-    title: Glossa ordinaria
-    date: '849'
-    role: saintly
-    confidence: 0.3333
-    score: 0.2768
-    passages:
-    - 1 Peter 1:10-1:16
-    - Matthew 11:25
-    - Psalms 49:5-49:6; 49:7-49:8; 49:14; 49:23
-  - work_id: null
     author: Thomas Aquinas
     title: Catena aurea in quatuor Evangelia
     date: '1274'
@@ -118932,6 +118921,17 @@ masses:
     passages:
     - Mark 10:28-10:31
     - Matthew 11:25
+  - work_id: null
+    author: Walafrid Strabo
+    title: Glossa ordinaria
+    date: '849'
+    role: saintly
+    confidence: 0.3333
+    score: 0.2589
+    passages:
+    - 1 Peter 1:10-1:16
+    - Matthew 11:25
+    - Psalms 49:5-49:6; 49:7-49:8; 49:14; 49:23
   - work_id: null
     author: John Chrysostom
     title: Homiliae in Matthaeum
@@ -119079,7 +119079,7 @@ masses:
     date: '849'
     role: saintly
     confidence: 0.3333
-    score: 0.4531
+    score: 0.4353
     passages:
     - 1 Peter 1:18-1:25
     - Psalms 147:12-147:13; 147:14-147:15; 147:19-147:20
@@ -121564,7 +121564,7 @@ masses:
     score: 0.5
     passages:
     - Psalms 30:2-30:3a; 30:3bc-30:4; 30:5-30:6; 30:15-30:16; 30:20
-  - work_id: null
+  - work_id: work.john-chrysostom.homilies-on-hebrews
     author: John Chrysostom
     title: Homiliae in epistulam ad Hebraeos
     date: '407'
@@ -121579,7 +121579,7 @@ masses:
     date: '849'
     role: saintly
     confidence: 0.3333
-    score: 0.4114
+    score: 0.3936
     passages:
     - 1 Peter 4:13
     - John 19:25-19:27
@@ -123316,7 +123316,7 @@ masses:
     score: 0.5
     passages:
     - Malachi 3:1-3:4
-  - work_id: null
+  - work_id: work.john-chrysostom.homilies-on-hebrews
     author: John Chrysostom
     title: Homiliae in epistulam ad Hebraeos
     date: '407'
@@ -123742,7 +123742,7 @@ masses:
     date: '849'
     role: saintly
     confidence: 0.3333
-    score: 0.2967
+    score: 0.2788
     passages:
     - 1 Peter 4:14
     - Luke 9:23-9:26
@@ -124391,7 +124391,7 @@ masses:
     date: '1471'
     role: saintly
     confidence: 0.3333
-    score: 0.4218
+    score: 0.4039
     passages:
     - 1 John 5:1-5:5
     - Matthew 22:34-22:40
@@ -125274,7 +125274,7 @@ masses:
     date: '849'
     role: saintly
     confidence: 0.3333
-    score: 0.2054
+    score: 0.1875
     passages:
     - 1 Peter 4:7b-4:11
     - Matthew 11:25
@@ -126551,18 +126551,6 @@ masses:
     - Psalms 36:3-36:4; 36:5-36:6; 36:30-36:31
     - Sirach 15:5
   - work_id: null
-    author: Denis the Carthusian
-    title: Enarrationes in omnes libros sacrae Scripturae
-    date: '1471'
-    role: saintly
-    confidence: 0.3333
-    score: 0.5095
-    passages:
-    - 1 Corinthians 3:11
-    - 1 John 5:1-5:5
-    - Psalms 36:3-36:4; 36:5-36:6; 36:30-36:31
-    - Sirach 15:5
-  - work_id: null
     author: Augustine of Hippo
     title: De sermone Domini in monte
     date: '430'
@@ -126598,6 +126586,18 @@ masses:
     score: 0.5
     passages:
     - 1 Corinthians 3:11
+  - work_id: null
+    author: Denis the Carthusian
+    title: Enarrationes in omnes libros sacrae Scripturae
+    date: '1471'
+    role: saintly
+    confidence: 0.3333
+    score: 0.4917
+    passages:
+    - 1 Corinthians 3:11
+    - 1 John 5:1-5:5
+    - Psalms 36:3-36:4; 36:5-36:6; 36:30-36:31
+    - Sirach 15:5
   - work_id: null
     author: Hilary of Poitiers
     title: Commentarius in Matthaeum
@@ -126823,7 +126823,7 @@ masses:
     date: '849'
     role: saintly
     confidence: 0.3333
-    score: 0.3681
+    score: 0.3542
     passages:
     - 1 John 4:7-4:16
     - Matthew 23:10; 23:8
@@ -129763,7 +129763,7 @@ masses:
     date: '1471'
     role: saintly
     confidence: 0.3333
-    score: 0.2436
+    score: 0.2198
     passages:
     - 1 Peter 5:1-5:4
     - John 15:15b
@@ -129777,6 +129777,15 @@ masses:
     passages:
     - John 15:15b
     - Luke 22:24-22:30
+  - work_id: work.clement-of-alexandria.adumbrationes
+    author: Clement of Alexandria
+    title: Adumbrationes in epistolas canonicas
+    date: '215'
+    role: church-father
+    confidence: 0.3333
+    score: 0.1667
+    passages:
+    - 1 Peter 5:1-5:4
   - work_id: null
     author: Cyril of Alexandria
     title: Commentarius in Ioannem
@@ -129786,15 +129795,6 @@ masses:
     score: 0.1667
     passages:
     - John 15:15b
-  - work_id: null
-    author: Cyril of Alexandria
-    title: Commentarius in Lucam
-    date: '444'
-    role: doctor
-    confidence: 1.0
-    score: 0.1667
-    passages:
-    - Luke 22:24-22:30
   passage_count: 4
 - calendar: postconciliar
   mass_key: saint-camillus-lellis-priest
@@ -130360,7 +130360,7 @@ masses:
     date: '1471'
     role: saintly
     confidence: 0.3333
-    score: 0.2762
+    score: 0.2583
     passages:
     - 1 John 1:5-2:2
     - Matthew 11:25
@@ -131140,7 +131140,7 @@ masses:
     date: '1471'
     role: saintly
     confidence: 0.3333
-    score: 0.375
+    score: 0.3512
     passages:
     - 1 Peter 5:1-5:4
     - Matthew 16:13-16:19
@@ -131200,6 +131200,15 @@ masses:
     score: 0.2
     passages:
     - Psalms 88:2-88:3; 88:4-88:5; 88:21-88:22; 88:25; 88:27
+  - work_id: work.clement-of-alexandria.adumbrationes
+    author: Clement of Alexandria
+    title: Adumbrationes in epistolas canonicas
+    date: '215'
+    role: church-father
+    confidence: 0.3333
+    score: 0.1667
+    passages:
+    - 1 Peter 5:1-5:4
   - work_id: null
     author: Theodoret of Cyrus
     title: Interpretatio in Psalmos
@@ -131218,15 +131227,6 @@ masses:
     score: 0.1429
     passages:
     - Psalms 88:2-88:3; 88:4-88:5; 88:21-88:22; 88:25; 88:27
-  - work_id: null
-    author: Origen
-    title: Commentarium in Matthaeum
-    date: '254'
-    role: church-father
-    confidence: 1.0
-    score: 0.1429
-    passages:
-    - Matthew 16:13-16:19
   passage_count: 4
 - calendar: postconciliar
   mass_key: saint-columban-abbot
@@ -131746,18 +131746,6 @@ masses:
     - Psalms 18:8; 18:9; 18:10; 18:11
   - work_id: null
     author: Denis the Carthusian
-    title: Enarrationes in omnes libros sacrae Scripturae
-    date: '1471'
-    role: saintly
-    confidence: 0.3333
-    score: 0.4078
-    passages:
-    - 1 John 5:1-5:5
-    - John 15:1-15:8
-    - John 15:9b; 15:5b
-    - Psalms 18:8; 18:9; 18:10; 18:11
-  - work_id: null
-    author: Denis the Carthusian
     title: Enarrationes in universam Bibliam
     date: '1471'
     role: saintly
@@ -131775,6 +131763,18 @@ masses:
     role: saintly
     confidence: 0.6667
     score: 0.4
+    passages:
+    - 1 John 5:1-5:5
+    - John 15:1-15:8
+    - John 15:9b; 15:5b
+    - Psalms 18:8; 18:9; 18:10; 18:11
+  - work_id: null
+    author: Denis the Carthusian
+    title: Enarrationes in omnes libros sacrae Scripturae
+    date: '1471'
+    role: saintly
+    confidence: 0.3333
+    score: 0.39
     passages:
     - 1 John 5:1-5:5
     - John 15:1-15:8
@@ -133033,7 +133033,7 @@ masses:
     date: '1471'
     role: saintly
     confidence: 0.3333
-    score: 0.2679
+    score: 0.25
     passages:
     - 1 John 5:1-5:5
     - Psalms 88:2-88:3; 88:4-88:5; 88:21-88:22; 88:25; 88:27
@@ -133276,11 +133276,11 @@ masses:
     passages:
     - John 10:14
     - John 21:15-21:17
-  - work_id: null
-    author: Denis the Carthusian
-    title: Enarrationes in omnes libros sacrae Scripturae
-    date: '1471'
-    role: saintly
+  - work_id: work.clement-of-alexandria.adumbrationes
+    author: Clement of Alexandria
+    title: Adumbrationes in epistolas canonicas
+    date: '215'
+    role: church-father
     confidence: 0.3333
     score: 0.1667
     passages:
@@ -134911,7 +134911,7 @@ masses:
     date: '849'
     role: saintly
     confidence: 0.3333
-    score: 0.4341
+    score: 0.4162
     passages:
     - 1 Peter 4:14
     - Luke 9:23-9:26
@@ -137649,7 +137649,7 @@ masses:
     score: 0.25
     passages:
     - Psalms 125:1-125:2ab; 125:2cd-125:3; 125:4-125:5; 125:6
-  - work_id: null
+  - work_id: work.john-chrysostom.homilies-on-hebrews
     author: John Chrysostom
     title: Homiliae in epistulam ad Hebraeos
     date: '407'
@@ -144520,7 +144520,7 @@ masses:
     date: '1471'
     role: saintly
     confidence: 0.6667
-    score: 0.7754
+    score: 0.7516
     passages:
     - 1 Corinthians 1:23a-1:24b
     - 1 Peter 5:5b-5:14
@@ -147282,7 +147282,7 @@ masses:
     date: '849'
     role: saintly
     confidence: 0.3333
-    score: 0.3838
+    score: 0.3659
     passages:
     - 1 Peter 4:7b-4:11
     - Luke 5:1-5:11
@@ -147353,15 +147353,15 @@ masses:
     score: 0.1667
     passages:
     - 1 Peter 4:7b-4:11
-  - work_id: work.robert-bellarmine.commentary-on-the-book-of-psalms
-    author: Robert Bellarmine
-    title: Explanatio in Psalmos
-    date: '1621'
-    role: doctor
-    confidence: 1.0
+  - work_id: work.clement-of-alexandria.adumbrationes
+    author: Clement of Alexandria
+    title: Adumbrationes in epistolas canonicas
+    date: '215'
+    role: church-father
+    confidence: 0.3333
     score: 0.1429
     passages:
-    - Psalms 95:1-95:2a; 95:2b-95:3; 95:7-95:8; 95:10
+    - 1 Peter 4:7b-4:11
   passage_count: 4
 - calendar: postconciliar
   mass_key: saint-paul-cross-priest
@@ -150522,7 +150522,7 @@ masses:
     date: '1471'
     role: saintly
     confidence: 0.3333
-    score: 0.8333
+    score: 0.8194
     passages:
     - 1 Peter 3:14-3:17
     - James 1:12
@@ -150613,7 +150613,7 @@ masses:
     date: '1107'
     role: saintly
     confidence: 0.3333
-    score: 0.2222
+    score: 0.2111
     passages:
     - 1 Peter 3:14-3:17
     - James 1:12
@@ -150654,6 +150654,15 @@ masses:
     passages:
     - Matthew 10:28-10:33
     - Psalms 33:2-33:3; 33:4-33:5; 33:6-33:7; 33:8-33:9
+  - work_id: work.clement-of-alexandria.adumbrationes
+    author: Clement of Alexandria
+    title: Adumbrationes in epistolas canonicas
+    date: '215'
+    role: church-father
+    confidence: 0.3333
+    score: 0.125
+    passages:
+    - 1 Peter 3:14-3:17
   - work_id: work.robert-bellarmine.commentary-on-the-book-of-psalms
     author: Robert Bellarmine
     title: Explanatio in Psalmos
@@ -150663,15 +150672,6 @@ masses:
     score: 0.125
     passages:
     - Psalms 33:2-33:3; 33:4-33:5; 33:6-33:7; 33:8-33:9
-  - work_id: null
-    author: Paschasius Radbertus
-    title: Expositio in Matheo libri XII
-    date: '865'
-    role: saint
-    confidence: 1.0
-    score: 0.1111
-    passages:
-    - Matthew 10:28-10:33
   passage_count: 4
 - calendar: postconciliar
   mass_key: saint-stanislaus-bishop-martyr
@@ -153733,7 +153733,7 @@ masses:
     date: '1471'
     role: saintly
     confidence: 0.3333
-    score: 0.8194
+    score: 0.8056
     passages:
     - 1 Peter 3:14-3:17
     - Matthew 10:34-10:39
@@ -156024,7 +156024,7 @@ masses:
     date: '849'
     role: saintly
     confidence: 0.3333
-    score: 0.3323
+    score: 0.3145
     passages:
     - 1 Peter 4:12-4:19
     - Matthew 10:34-10:39
@@ -156487,7 +156487,7 @@ masses:
     date: '849'
     role: saintly
     confidence: 0.3333
-    score: 0.3178
+    score: 0.3039
     passages:
     - 1 John 4:7-4:16
     - John 11:19-11:27
@@ -158173,6 +158173,15 @@ masses:
     score: 0.1667
     passages:
     - 1 Peter 4:12-4:19
+  - work_id: work.clement-of-alexandria.adumbrationes
+    author: Clement of Alexandria
+    title: Adumbrationes in epistolas canonicas
+    date: '215'
+    role: church-father
+    confidence: 0.3333
+    score: 0.1429
+    passages:
+    - 1 Peter 4:12-4:19
   - work_id: work.john-chrysostom.homilies-on-john
     author: John Chrysostom
     title: Homiliae in Ioannem
@@ -158188,7 +158197,7 @@ masses:
     date: '849'
     role: saintly
     confidence: 0.3333
-    score: 0.1429
+    score: 0.125
     passages:
     - 1 Peter 4:12-4:19
   - work_id: null
@@ -164152,7 +164161,7 @@ masses:
     date: '849'
     role: saintly
     confidence: 0.3333
-    score: 0.2198
+    score: 0.2019
     passages:
     - 1 Peter 1:1-1:7
     - Psalms 106:32; 106:31
@@ -166334,7 +166343,7 @@ masses:
     date: '1471'
     role: saintly
     confidence: 0.3333
-    score: 1.0826
+    score: 1.035
     passages:
     - 1 Peter 5:1-5:4
     - 1 Peter 5:10-5:11
@@ -169214,7 +169223,7 @@ masses:
     date: '1471'
     role: saintly
     confidence: 0.3333
-    score: 1.0826
+    score: 1.035
     passages:
     - 1 Peter 5:1-5:4
     - 1 Peter 5:10-5:11
@@ -170018,7 +170027,7 @@ masses:
     date: '1471'
     role: saintly
     confidence: 0.3333
-    score: 1.0826
+    score: 1.035
     passages:
     - 1 Peter 5:1-5:4
     - 1 Peter 5:10-5:11
@@ -170266,7 +170275,7 @@ masses:
     date: '1471'
     role: saintly
     confidence: 0.3333
-    score: 1.0826
+    score: 1.035
     passages:
     - 1 Peter 5:1-5:4
     - 1 Peter 5:10-5:11
@@ -172265,7 +172274,7 @@ masses:
     date: '1471'
     role: saintly
     confidence: 0.3333
-    score: 1.0826
+    score: 1.035
     passages:
     - 1 Peter 5:1-5:4
     - 1 Peter 5:10-5:11
@@ -172513,7 +172522,7 @@ masses:
     date: '1471'
     role: saintly
     confidence: 0.3333
-    score: 1.0826
+    score: 1.035
     passages:
     - 1 Peter 5:1-5:4
     - 1 Peter 5:10-5:11
@@ -172983,7 +172992,7 @@ masses:
     date: '1471'
     role: saintly
     confidence: 0.3333
-    score: 1.0826
+    score: 1.035
     passages:
     - 1 Peter 5:1-5:4
     - 1 Peter 5:10-5:11
@@ -173231,7 +173240,7 @@ masses:
     date: '1471'
     role: saintly
     confidence: 0.3333
-    score: 1.0826
+    score: 1.035
     passages:
     - 1 Peter 5:1-5:4
     - 1 Peter 5:10-5:11
@@ -174043,7 +174052,7 @@ masses:
     date: '1471'
     role: saintly
     confidence: 0.3333
-    score: 1.0826
+    score: 1.035
     passages:
     - 1 Peter 5:1-5:4
     - 1 Peter 5:10-5:11
@@ -175617,7 +175626,7 @@ masses:
     date: '1471'
     role: saintly
     confidence: 0.3333
-    score: 1.0826
+    score: 1.035
     passages:
     - 1 Peter 5:1-5:4
     - 1 Peter 5:10-5:11
@@ -175865,7 +175874,7 @@ masses:
     date: '1471'
     role: saintly
     confidence: 0.3333
-    score: 1.0826
+    score: 1.035
     passages:
     - 1 Peter 5:1-5:4
     - 1 Peter 5:10-5:11
@@ -178224,7 +178233,7 @@ masses:
     date: '1471'
     role: saintly
     confidence: 0.3333
-    score: 1.0826
+    score: 1.035
     passages:
     - 1 Peter 5:1-5:4
     - 1 Peter 5:10-5:11
@@ -178472,7 +178481,7 @@ masses:
     date: '1471'
     role: saintly
     confidence: 0.3333
-    score: 1.0826
+    score: 1.035
     passages:
     - 1 Peter 5:1-5:4
     - 1 Peter 5:10-5:11
@@ -178985,7 +178994,7 @@ masses:
     date: '1471'
     role: saintly
     confidence: 0.3333
-    score: 1.0826
+    score: 1.035
     passages:
     - 1 Peter 5:1-5:4
     - 1 Peter 5:10-5:11
@@ -179233,7 +179242,7 @@ masses:
     date: '1471'
     role: saintly
     confidence: 0.3333
-    score: 1.0826
+    score: 1.035
     passages:
     - 1 Peter 5:1-5:4
     - 1 Peter 5:10-5:11
@@ -179975,7 +179984,7 @@ masses:
     score: 0.5
     passages:
     - Psalms 20:4-20:5
-  - work_id: null
+  - work_id: work.john-chrysostom.homilies-on-hebrews
     author: John Chrysostom
     title: Homiliae in epistulam ad Hebraeos
     date: '407'
@@ -180219,7 +180228,7 @@ masses:
     date: '1471'
     role: saintly
     confidence: 0.3333
-    score: 1.0826
+    score: 1.035
     passages:
     - 1 Peter 5:1-5:4
     - 1 Peter 5:10-5:11
@@ -180729,7 +180738,7 @@ masses:
     date: '1471'
     role: saintly
     confidence: 0.3333
-    score: 1.0826
+    score: 1.035
     passages:
     - 1 Peter 5:1-5:4
     - 1 Peter 5:10-5:11
@@ -181498,20 +181507,6 @@ masses:
     - John 15:5-15:11
     - John 16:20-16:22
   - work_id: null
-    author: Walafrid Strabo
-    title: Glossa ordinaria
-    date: '849'
-    role: saintly
-    confidence: 0.3333
-    score: 0.5062
-    passages:
-    - 1 Peter 1:3-1:7
-    - John 16:20-16:22
-    - Psalms 115:15
-    - Psalms 144:1
-    - Psalms 144:10-144:11
-    - Psalms 31:11
-  - work_id: null
     author: Basil the Great
     title: Homiliae in Psalmos
     date: '379'
@@ -181533,6 +181528,20 @@ masses:
     - Psalms 144:10-144:11
     - Psalms 31:11
     - Psalms 32:1
+  - work_id: null
+    author: Walafrid Strabo
+    title: Glossa ordinaria
+    date: '849'
+    role: saintly
+    confidence: 0.3333
+    score: 0.4884
+    passages:
+    - 1 Peter 1:3-1:7
+    - John 16:20-16:22
+    - Psalms 115:15
+    - Psalms 144:1
+    - Psalms 144:10-144:11
+    - Psalms 31:11
   - work_id: null
     author: Denis the Carthusian
     title: Enarrationes in omnes libros sacrae Scripturae
@@ -181757,7 +181766,7 @@ masses:
     - Psalms 78:10; 78:2
     - Psalms 78:11; 78:12; 78:10
     - Psalms 78:2; 78:11
-  - work_id: null
+  - work_id: work.john-chrysostom.homilies-on-hebrews
     author: John Chrysostom
     title: Homiliae in epistulam ad Hebraeos
     date: '407'
@@ -182889,7 +182898,7 @@ masses:
     score: 0.5
     passages:
     - Matthew 12:50
-  - work_id: null
+  - work_id: work.john-chrysostom.homilies-on-hebrews
     author: John Chrysostom
     title: Homiliae in epistulam ad Hebraeos
     date: '407'
@@ -184320,7 +184329,7 @@ masses:
     date: '849'
     role: saintly
     confidence: 0.1667
-    score: 0.4736
+    score: 0.4558
     passages:
     - 1 Peter 4:13-4:19
     - Luke 6:17-6:23
@@ -184986,7 +184995,7 @@ masses:
     passages:
     - Luke 12:1-12:8
     - Luke 12:4
-  - work_id: null
+  - work_id: work.john-chrysostom.homilies-on-hebrews
     author: John Chrysostom
     title: Homiliae in epistulam ad Hebraeos
     date: '407'
@@ -186764,7 +186773,7 @@ masses:
     score: 0.25
     passages:
     - Matthew 16:24-16:27
-  - work_id: null
+  - work_id: work.john-chrysostom.homilies-on-hebrews
     author: John Chrysostom
     title: Homiliae in epistulam ad Hebraeos
     date: '407'
@@ -187162,7 +187171,7 @@ masses:
     score: 0.5
     passages:
     - Matthew 5:1-5:12
-  - work_id: null
+  - work_id: work.john-chrysostom.homilies-on-hebrews
     author: John Chrysostom
     title: Homiliae in epistulam ad Hebraeos
     date: '407'
@@ -187608,7 +187617,7 @@ masses:
     score: 0.5
     passages:
     - Psalms 33:18-33:19
-  - work_id: null
+  - work_id: work.john-chrysostom.homilies-on-hebrews
     author: John Chrysostom
     title: Homiliae in epistulam ad Hebraeos
     date: '407'
@@ -188613,7 +188622,7 @@ masses:
     score: 0.25
     passages:
     - Matthew 16:24-16:27
-  - work_id: null
+  - work_id: work.john-chrysostom.homilies-on-hebrews
     author: John Chrysostom
     title: Homiliae in epistulam ad Hebraeos
     date: '407'
@@ -191360,7 +191369,7 @@ masses:
     - Matthew 24:46-24:47
     - Psalms 111:1-111:3
     - Psalms 88:25
-  - work_id: null
+  - work_id: work.john-chrysostom.homilies-on-hebrews
     author: John Chrysostom
     title: Homiliae in epistulam ad Hebraeos
     date: '407'
@@ -192789,20 +192798,6 @@ masses:
     - John 15:5-15:11
     - John 16:20-16:22
   - work_id: null
-    author: Walafrid Strabo
-    title: Glossa ordinaria
-    date: '849'
-    role: saintly
-    confidence: 0.3333
-    score: 0.5062
-    passages:
-    - 1 Peter 1:3-1:7
-    - John 16:20-16:22
-    - Psalms 115:15
-    - Psalms 144:1
-    - Psalms 144:10-144:11
-    - Psalms 31:11
-  - work_id: null
     author: Basil the Great
     title: Homiliae in Psalmos
     date: '379'
@@ -192824,6 +192819,20 @@ masses:
     - Psalms 144:10-144:11
     - Psalms 31:11
     - Psalms 32:1
+  - work_id: null
+    author: Walafrid Strabo
+    title: Glossa ordinaria
+    date: '849'
+    role: saintly
+    confidence: 0.3333
+    score: 0.4884
+    passages:
+    - 1 Peter 1:3-1:7
+    - John 16:20-16:22
+    - Psalms 115:15
+    - Psalms 144:1
+    - Psalms 144:10-144:11
+    - Psalms 31:11
   - work_id: null
     author: Denis the Carthusian
     title: Enarrationes in omnes libros sacrae Scripturae
@@ -194252,7 +194261,7 @@ masses:
     date: '1471'
     role: saintly
     confidence: 0.3333
-    score: 1.0826
+    score: 1.035
     passages:
     - 1 Peter 5:1-5:4
     - 1 Peter 5:10-5:11
@@ -198590,7 +198599,7 @@ masses:
     date: '1471'
     role: saintly
     confidence: 0.6667
-    score: 0.5485
+    score: 0.5247
     passages:
     - 1 Peter 2:21-2:25
     - Luke 24:35
@@ -198872,7 +198881,7 @@ masses:
     date: '1471'
     role: saintly
     confidence: 0.3333
-    score: 0.4485
+    score: 0.4247
     passages:
     - 1 Peter 2:11-2:19
     - Luke 24:46
@@ -199453,7 +199462,7 @@ masses:
     date: '1471'
     role: saintly
     confidence: 1.0
-    score: 1.5853
+    score: 1.5714
     passages:
     - 1 Peter 3:18-3:22
     - Exodus 12:14
@@ -200017,7 +200026,7 @@ masses:
     date: '1471'
     role: saintly
     confidence: 0.6667
-    score: 0.7937
+    score: 0.7698
     passages:
     - 1 Peter 2:1-2:10
     - Galatians 3:27
@@ -200507,7 +200516,7 @@ masses:
     date: '1471'
     role: saintly
     confidence: 0.6667
-    score: 0.4742
+    score: 0.4504
     passages:
     - 1 Peter 2:9
     - John 20:11-20:18
@@ -213433,7 +213442,7 @@ masses:
     date: '1471'
     role: saintly
     confidence: 0.3333
-    score: 0.8056
+    score: 0.764
     passages:
     - 1 John 5:4-5:10
     - 1 Peter 2:2
@@ -213999,18 +214008,6 @@ masses:
     - Psalms 5:2
     - Psalms 5:3-5:4
     - Psalms 9:2-9:3
-  - work_id: null
-    author: Walafrid Strabo
-    title: Glossa ordinaria
-    date: '849'
-    role: saintly
-    confidence: 0.3333
-    score: 0.3359
-    passages:
-    - 1 John 4:8-4:21
-    - Luke 6:36-6:42
-    - Psalms 40:5; 40:2
-    - Psalms 9:2-9:3
   - work_id: work.bede.in-lucae-evangelium-expositio
     author: Bede the Venerable
     title: In Lucae evangelium expositio
@@ -214020,6 +214017,15 @@ masses:
     score: 0.3333
     passages:
     - Luke 6:36-6:42
+  - work_id: null
+    author: Hilary of Poitiers
+    title: Tractatus super Psalmos
+    date: '367'
+    role: church-father
+    confidence: 1.0
+    score: 0.3333
+    passages:
+    - Psalms 9:2-9:3
   passage_count: 8
 - calendar: roman-1962
   mass_key: mass-of-the-lords-supper
@@ -216752,7 +216758,7 @@ masses:
     score: 0.5
     passages:
     - Isaiah 9:6
-  - work_id: null
+  - work_id: work.john-chrysostom.homilies-on-hebrews
     author: John Chrysostom
     title: Homiliae in epistulam ad Hebraeos
     date: '407'
@@ -217244,7 +217250,7 @@ masses:
     score: 0.5
     passages:
     - Titus 2:11-2:15
-  - work_id: null
+  - work_id: work.john-chrysostom.homilies-on-hebrews
     author: John Chrysostom
     title: Homiliae in epistulam ad Hebraeos
     date: '407'
@@ -224011,7 +224017,7 @@ masses:
     date: '1471'
     role: saintly
     confidence: 0.3333
-    score: 0.7293
+    score: 0.7055
     passages:
     - 1 Peter 5:6-5:11
     - Luke 15:1-15:10
@@ -224416,7 +224422,7 @@ masses:
     date: '1471'
     role: saintly
     confidence: 0.6667
-    score: 1.6186
+    score: 1.6047
     passages:
     - 1 Peter 3:8-3:15
     - Matthew 5:20-5:24
@@ -227739,7 +227745,7 @@ masses:
     score: 0.5
     passages:
     - Psalms 88:2
-  - work_id: null
+  - work_id: work.john-chrysostom.homilies-on-hebrews
     author: John Chrysostom
     title: Homiliae in epistulam ad Hebraeos
     date: '407'
@@ -227790,7 +227796,7 @@ masses:
     date: '1471'
     role: saintly
     confidence: 0.6667
-    score: 0.4107
+    score: 0.375
     passages:
     - 1 John 5:6; 5:7-5:8
     - 1 John 5:9
@@ -227828,17 +227834,16 @@ masses:
     - 1 Corinthians 10:16
     - Hebrews 9:11-9:15
     - Hebrews 9:28
-  - work_id: null
-    author: Theophylact of Ohrid
-    title: Expositio in epistolas sancti Pauli
-    date: '1107'
-    role: saintly
+  - work_id: work.clement-of-alexandria.adumbrationes
+    author: Clement of Alexandria
+    title: Adumbrationes in epistolas canonicas
+    date: '215'
+    role: church-father
     confidence: 0.3333
-    score: 0.2727
+    score: 0.2857
     passages:
-    - 1 Corinthians 10:16
-    - Hebrews 9:11-9:15
-    - Hebrews 9:28
+    - 1 John 5:6; 5:7-5:8
+    - 1 John 5:9
   passage_count: 8
 - calendar: roman-1962
   mass_key: purificatione-beatae-mariae-virginis
@@ -232951,7 +232956,7 @@ masses:
     - Matthew 24:46-24:47
     - Psalms 111:1-111:3
     - Psalms 88:25
-  - work_id: null
+  - work_id: work.john-chrysostom.homilies-on-hebrews
     author: John Chrysostom
     title: Homiliae in epistulam ad Hebraeos
     date: '407'
@@ -233878,7 +233883,7 @@ masses:
     date: '1471'
     role: saintly
     confidence: 0.3333
-    score: 0.4936
+    score: 0.4698
     passages:
     - 1 Peter 5:1-5:11
     - Matthew 25:20; 25:21
@@ -237282,7 +237287,7 @@ masses:
     date: '849'
     role: saintly
     confidence: 0.3333
-    score: 0.4469
+    score: 0.429
     passages:
     - 1 Peter 4:13-4:14
     - Isaiah 66:10; 66:14
@@ -238265,7 +238270,7 @@ masses:
     date: '1471'
     role: saintly
     confidence: 0.3333
-    score: 1.0826
+    score: 1.035
     passages:
     - 1 Peter 5:1-5:4
     - 1 Peter 5:10-5:11
@@ -240843,7 +240848,7 @@ masses:
     date: '1471'
     role: saintly
     confidence: 0.3333
-    score: 1.0826
+    score: 1.035
     passages:
     - 1 Peter 5:1-5:4
     - 1 Peter 5:10-5:11
@@ -245114,7 +245119,7 @@ masses:
     date: '1471'
     role: saintly
     confidence: 0.6667
-    score: 0.694
+    score: 0.6762
     passages:
     - 1 John 2:14-2:17
     - Mark 10:13-10:21
@@ -246123,7 +246128,7 @@ masses:
     date: '1471'
     role: saintly
     confidence: 0.3333
-    score: 1.0826
+    score: 1.035
     passages:
     - 1 Peter 5:1-5:4
     - 1 Peter 5:10-5:11
@@ -246805,7 +246810,7 @@ masses:
     date: '1471'
     role: saintly
     confidence: 0.3333
-    score: 1.0826
+    score: 1.035
     passages:
     - 1 Peter 5:1-5:4
     - 1 Peter 5:10-5:11
@@ -253718,7 +253723,7 @@ masses:
     score: 0.5
     passages:
     - Psalms 32:1
-  - work_id: null
+  - work_id: work.john-chrysostom.homilies-on-hebrews
     author: John Chrysostom
     title: Homiliae in epistulam ad Hebraeos
     date: '407'
@@ -256633,7 +256638,7 @@ masses:
     date: '1471'
     role: saintly
     confidence: 0.3333
-    score: 1.0826
+    score: 1.035
     passages:
     - 1 Peter 5:1-5:4
     - 1 Peter 5:10-5:11
@@ -256881,7 +256886,7 @@ masses:
     date: '1471'
     role: saintly
     confidence: 0.3333
-    score: 1.0826
+    score: 1.035
     passages:
     - 1 Peter 5:1-5:4
     - 1 Peter 5:10-5:11
@@ -257874,7 +257879,7 @@ masses:
     date: '1471'
     role: saintly
     confidence: 0.3333
-    score: 1.0826
+    score: 1.035
     passages:
     - 1 Peter 5:1-5:4
     - 1 Peter 5:10-5:11
@@ -259898,7 +259903,7 @@ masses:
     date: '1471'
     role: saintly
     confidence: 0.3333
-    score: 1.0826
+    score: 1.035
     passages:
     - 1 Peter 5:1-5:4
     - 1 Peter 5:10-5:11
@@ -260969,7 +260974,7 @@ masses:
     score: 0.25
     passages:
     - Psalms 91:13
-  - work_id: null
+  - work_id: work.john-chrysostom.homilies-on-hebrews
     author: John Chrysostom
     title: Homiliae in epistulam ad Hebraeos
     date: '407'
@@ -262199,7 +262204,7 @@ masses:
     date: '849'
     role: saintly
     confidence: 0.3333
-    score: 0.3524
+    score: 0.3345
     passages:
     - 1 Peter 4:13
     - 2 Corinthians 5:15
@@ -263056,7 +263061,7 @@ masses:
     date: '1471'
     role: saintly
     confidence: 0.3333
-    score: 1.0826
+    score: 1.035
     passages:
     - 1 Peter 5:1-5:4
     - 1 Peter 5:10-5:11
@@ -264984,7 +264989,7 @@ masses:
     date: '1471'
     role: saintly
     confidence: 0.3333
-    score: 1.0826
+    score: 1.035
     passages:
     - 1 Peter 5:1-5:4
     - 1 Peter 5:10-5:11
@@ -274833,7 +274838,7 @@ masses:
     date: '1471'
     role: saintly
     confidence: 0.3333
-    score: 1.0826
+    score: 1.035
     passages:
     - 1 Peter 5:1-5:4
     - 1 Peter 5:10-5:11
@@ -275552,7 +275557,7 @@ masses:
     score: 0.5
     passages:
     - Luke 10:1-10:9
-  - work_id: null
+  - work_id: work.john-chrysostom.homilies-on-hebrews
     author: John Chrysostom
     title: Homiliae in epistulam ad Hebraeos
     date: '407'
@@ -277784,7 +277789,7 @@ masses:
     passages:
     - Psalms 125:5-125:6
     - Psalms 132:1-132:2
-  - work_id: null
+  - work_id: work.john-chrysostom.homilies-on-hebrews
     author: John Chrysostom
     title: Homiliae in epistulam ad Hebraeos
     date: '407'
@@ -278638,7 +278643,7 @@ masses:
     date: '1471'
     role: saintly
     confidence: 0.3333
-    score: 1.0826
+    score: 1.035
     passages:
     - 1 Peter 5:1-5:4
     - 1 Peter 5:10-5:11
@@ -279221,22 +279226,6 @@ masses:
     - Psalms 46:6
     - Psalms 46:9
   - work_id: null
-    author: Walafrid Strabo
-    title: Glossa ordinaria
-    date: '849'
-    role: saintly
-    confidence: 0.3333
-    score: 0.6276
-    passages:
-    - 1 Peter 4:7-4:11
-    - John 14:18
-    - John 16:1-16:4
-    - John 17:12-17:13; 17:15
-    - Psalms 26:1
-    - Psalms 26:7-26:9
-    - Psalms 46:6
-    - Psalms 46:9
-  - work_id: null
     author: Theodoret of Cyrus
     title: Interpretatio in Psalmos
     date: '457'
@@ -279244,6 +279233,22 @@ masses:
     confidence: 1.0
     score: 0.619
     passages:
+    - Psalms 26:1
+    - Psalms 26:7-26:9
+    - Psalms 46:6
+    - Psalms 46:9
+  - work_id: null
+    author: Walafrid Strabo
+    title: Glossa ordinaria
+    date: '849'
+    role: saintly
+    confidence: 0.3333
+    score: 0.6097
+    passages:
+    - 1 Peter 4:7-4:11
+    - John 14:18
+    - John 16:1-16:4
+    - John 17:12-17:13; 17:15
     - Psalms 26:1
     - Psalms 26:7-26:9
     - Psalms 46:6
@@ -282733,11 +282738,6 @@ corpus:
   role: church-father
 - work_id: null
   author: John Chrysostom
-  title: Homiliae in epistulam ad Hebraeos
-  date: '407'
-  role: doctor
-- work_id: null
-  author: John Chrysostom
   title: Homiliae in epistulam ii ad Thessalonicenses
   date: '407'
   role: church-father
@@ -283121,6 +283121,11 @@ corpus:
   title: In Marci evangelium expositio
   date: '735'
   role: doctor
+- work_id: work.clement-of-alexandria.adumbrationes
+  author: Clement of Alexandria
+  title: Adumbrationes in epistolas canonicas
+  date: '215'
+  role: church-father
 - work_id: work.gregory-the-great.homiliae-in-evangelia
   author: Gregory the Great
   title: Homiliae in Evangelia
@@ -283186,6 +283191,11 @@ corpus:
   title: Homiliae in epistulam i ad Timotheum
   date: '407'
   role: church-father
+- work_id: work.john-chrysostom.homilies-on-hebrews
+  author: John Chrysostom
+  title: Homiliae in epistulam ad Hebraeos
+  date: '407'
+  role: doctor
 - work_id: work.john-chrysostom.homilies-on-john
   author: John Chrysostom
   title: Homiliae in Ioannem

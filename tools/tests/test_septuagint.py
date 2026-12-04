@@ -84,10 +84,19 @@ class SeptuagintTests(unittest.TestCase):
         result = self.cat.coverage()
         self.assertEqual(len(result["fragment_coverage"]), 73)
         self.assertEqual(sum(r["testament"] == "old" for r in result["fragment_coverage"]), 46)
-        self.assertTrue(any(r["held_fragments"] == 0 for r in result["fragment_coverage"]))
+        self.assertEqual(sum(r["testament"] == "new" for r in result["fragment_coverage"]), 27)
+        self.assertEqual(
+            result["books_with_fragments"],
+            sum(bool(r["held_fragments"]) for r in result["fragment_coverage"]),
+        )
         self.assertGreaterEqual(
             sum(r["held_fragments"] for r in result["fragment_coverage"]), result["distinct_fragments"]
         )
+        with patch.dict(self.cat.fragments, clear=True):
+            empty = self.cat.coverage()
+            self.assertEqual(len(empty["fragment_coverage"]), 73)
+            self.assertEqual(empty["books_with_fragments"], 0)
+            self.assertTrue(all(r["held_fragments"] == 0 for r in empty["fragment_coverage"]))
 
 
 class SeptuagintNativeFragmentTests(unittest.TestCase):

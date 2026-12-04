@@ -1,0 +1,21 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.augustine.epistula-167.2014-leipzig-goldbacher.letter-167-latin-492a040d"
+edition_id = "edition.augustine.epistula-167.2014-leipzig-goldbacher"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+rights_basis = "University of Leipzig, OCR corrected and encoded by Jouve. Creative Commons Attribution-ShareAlike 4.0 International. https://creativecommons.org/licenses/by-sa/4.0/"
+rights_jurisdiction = "United States"
+provenance = "Text of all 21 Latin sections, independently compared with the 1904 print bounds and the separate Augustinus.it Latin edition (Epistula 167)."
+retrieved = "2026-12-04"
+sha256 = "492a040d4474b0f88b9b8be49f36ce92228b4c96b4b811628174ddc38ce4b3bc"
+byte_size = 24731
+path = "src/sources/works/augustine/epistula-167/editions/2014-leipzig-goldbacher/artifacts/letter-167-latin-492a040d/source.txt"
+indexable = true
+source_url = "https://raw.githubusercontent.com/OpenGreekAndLatin/csel-dev/2813e3a52b4206df0324299e5110e5bd0d95cee4/data/stoa0040/stoa011/stoa0040.stoa011.opp-lat2.xml"
+derived_from = "artifact.augustine.epistula-167.2014-leipzig-goldbacher.letter-167-tei-cbd62711"
+transformation = "Remove critical apparatus note elements, retaining their tails; omit heading and empty milestones, collapse whitespace and emit one source section per line. Remove spurious backslashes before quotation marks and correct the twelve directly image-checked TEI readings in sections 3 (pp.589, 591), 4 (592), 11 (598–599, including both Greek words), 14 (602), 16 (604) and 21 (608). Original XML remains registered."
+license = "CC-BY-SA-4.0"
+encoding = "utf-8"
