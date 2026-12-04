@@ -355,6 +355,74 @@ class PublicationHistoryTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "changed since metadata"):
             self.check()
 
+    def generation_and_documentation_branches(self):
+        self.git("branch", "documentation")
+        self.source.write_text("Source at metadata generation.\n")
+        generation = self.commit("source already incorporated in the generation")
+        self.git("checkout", "--quiet", "documentation")
+        (self.root / "README.md").write_text("Documentation update.\n")
+        self.commit("documentation from before metadata generation")
+        return generation
+
+    def test_merge_preserves_generation_from_first_parent(self):
+        generation = self.generation_and_documentation_branches()
+        self.git("checkout", "--quiet", "feature/tui-perf")
+        self.git("merge", "--quiet", "--no-ff", "documentation", "-m", "reconcile documentation")
+        self.check(generation)
+
+    def test_merge_preserves_generation_from_second_parent(self):
+        generation = self.generation_and_documentation_branches()
+        self.git("merge", "--quiet", "--no-ff", "feature/tui-perf", "-m", "merge generated sources")
+        self.check(generation)
+
+    def test_reverted_edit_on_branch_forked_before_generation_invalidates(self):
+        generation = self.generation_and_documentation_branches()
+        other = self.source.with_name("other.tex")
+        other.write_text("Independent source change.\n")
+        self.commit("side source edit")
+        other.unlink()
+        self.commit("restore side sources")
+        self.git("merge", "--quiet", "--no-ff", "feature/tui-perf", "-m", "incorporate feature")
+        self.assertEqual(self.git("diff", generation, "HEAD", "--", "src"), "")
+        with self.assertRaisesRegex(ValueError, "changed since metadata"):
+            self.check(generation)
+
+    def test_new_source_introduced_only_by_merge_invalidates(self):
+        generation = self.generation_and_documentation_branches()
+        self.git("merge", "--quiet", "--no-ff", "--no-commit", "feature/tui-perf")
+        self.source.write_text("New wording introduced during reconciliation.\n")
+        self.commit("merge with newly edited source")
+        with self.assertRaisesRegex(ValueError, "changed since metadata"):
+            self.check(generation)
+
+    def test_merge_dropping_generation_then_restoring_it_invalidates(self):
+        generation = self.generation_and_documentation_branches()
+        self.git("merge", "--quiet", "--no-ff", "-s", "ours", "feature/tui-perf",
+                 "-m", "merge but discard generated source")
+        self.git("checkout", "--quiet", "feature/tui-perf")
+        (self.root / "README.other").write_text("Parallel documentation.\n")
+        self.commit("new documentation on generated branch")
+        self.git("merge", "--quiet", "--no-ff", "-s", "ours", "documentation",
+                 "-m", "restore original generated source")
+        self.assertEqual(self.git("diff", generation, "HEAD", "--", "src"), "")
+        with self.assertRaisesRegex(ValueError, "changed since metadata"):
+            self.check(generation)
+
+    def test_merge_only_source_edit_on_independent_side_invalidates(self):
+        generation = self.generation_and_documentation_branches()
+        self.git("checkout", "--quiet", "-b", "other-docs", self.base)
+        (self.root / "another.md").write_text("Another document.\n")
+        self.commit("second side documentation")
+        self.git("merge", "--quiet", "--no-ff", "--no-commit", "documentation")
+        self.source.with_name("side.tex").write_text("Merge-only side change.\n")
+        self.commit("merge the other documentation with a new source")
+        self.git("checkout", "--quiet", "feature/tui-perf")
+        self.git("merge", "--quiet", "--no-ff", "-s", "ours", "other-docs",
+                 "-m", "retain the generation's source")
+        self.assertEqual(self.git("diff", generation, "HEAD", "--", "src"), "")
+        with self.assertRaisesRegex(ValueError, "changed since metadata"):
+            self.check(generation)
+
     def test_missing_or_nonancestor_generation_commit_is_refused(self):
         with self.assertRaisesRegex(ValueError, "missing or not an ancestor"):
             self.check("0" * 40)
