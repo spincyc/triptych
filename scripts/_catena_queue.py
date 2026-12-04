@@ -108,7 +108,31 @@ def review_digest(units, by_unit, edges, artifact_sha256):
     return hashlib.sha256(raw).hexdigest()
 
 
-def expression_progress(root, row, library, edges, non_exegetical, native_reviews=None):
+def reviewed_constituents(root, work_id, library, containers, scope):
+    """Resolve named scholarly constituents against their responsible source authors."""
+    matches = [entry for entry in containers if entry.get("id") == work_id]
+    if len(matches) != 1 or matches[0].get("status") not in {"resolved", "partial"}:
+        raise ValueError(f"{work_id}: no reviewed containment record for anthology receipt")
+    container = matches[0]
+    manifest = root / library["works"][work_id]["path"]
+    if hashlib.sha256(manifest.read_bytes()).hexdigest() != container["manifest_sha256"]:
+        raise ValueError(f"{work_id}: stale anthology containment record")
+    parts = {}
+    for part in container["constituents"]:
+        identifier = part.get("work_id")
+        if not identifier:
+            continue
+        source = library["works"].get(identifier, {})
+        if (identifier in parts or identifier == work_id or source.get("responsible") != part["author"]
+                or part["title"] not in {source.get("title"), *source.get("alternate_titles", [])}):
+            raise ValueError(f"{work_id}: ambiguous or foreign scholarly constituent {identifier}")
+        if scope.allowed_work(identifier):
+            parts[identifier] = part
+    return parts
+
+
+def expression_progress(root, row, library, edges, non_exegetical, native_reviews=None, *,
+                        containers=(), scope=None, attribution_holds=None):
     native_reviews = {} if native_reviews is None else native_reviews
     wid, eid, aid = (row[key] for key in ("work_id", "edition_id", "artifact_id"))
     edition = library["editions"].get(eid, {})
@@ -148,6 +172,14 @@ def expression_progress(root, row, library, edges, non_exegetical, native_review
             or not (set(reviewed) | set(gaps) | set(bindings)) <= set(units)
             or set(reviewed) & set(gaps) or any(not message.strip() for message in gaps.values())):
         raise ValueError(f"{eid}: invalid unit roster, binding, review or gap")
+    anthology = row.get("review_constituents", False)
+    if not isinstance(anthology, bool):
+        raise ValueError(f"{eid}: review_constituents must be boolean")
+    if anthology and scope is None:
+        scope = _catena_scope.Scope(root, works=library["works"])
+    parts = reviewed_constituents(root, wid, library, containers, scope) if anthology else {}
+    held_authors = attribution_holds or {}
+    accepted_holds = set()
     passages, evidence, registered_text = {}, {}, set()
     by_locus = defaultdict(list)
     path = (root / edition["path"]).parent
@@ -165,7 +197,7 @@ def expression_progress(root, row, library, edges, non_exegetical, native_review
         passage_sha = hashlib.sha256(raw).hexdigest()
         if pid in native_reviews:
             finding = native_reviews[pid]
-            if pid in non_exegetical:
+            if pid in non_exegetical or (anthology and pid in held_authors):
                 raise ValueError(f"{pid}: conflicting dispositions for an edition-native Scripture passage")
             if (finding["passage_sha256"] != passage_sha or finding["work_id"] != wid
                     or finding["edition_id"] != eid or finding["locus"] != record["locus"]
@@ -173,8 +205,22 @@ def expression_progress(root, row, library, edges, non_exegetical, native_review
                     or (pid in edges and edges[pid]["work_id"] != wid)):
                 raise ValueError(f"{pid}: stale or foreign edition-native Scripture review")
             evidence[pid] = {"canonical": edges[pid], "native": finding} if pid in edges else finding
-        elif pid in edges and edges[pid]["work_id"] == wid and "verified" in record["states"]:
+        elif not anthology and pid in edges and edges[pid]["work_id"] == wid and "verified" in record["states"]:
             evidence[pid] = edges[pid]
+        elif anthology and pid in edges and "verified" in record["states"]:
+            edge = edges[pid]
+            part = parts.get(edge["work_id"])
+            if edge.get("constituent_of") != eid or part is None or pid in held_authors:
+                raise ValueError(f"{pid}: unverified anthology edition, constituent or source author")
+            evidence[pid] = {"canonical": edge, "containment": part}
+        elif anthology and pid in held_authors:
+            finding = held_authors[pid]
+            if (pid in edges or pid in non_exegetical or "verified" not in record["states"]
+                    or finding["passage_sha256"] != passage_sha or not finding["basis"].strip()
+                    or finding["disposition"] != "unresolved-author-or-work"):
+                raise ValueError(f"{pid}: stale or conflicting anthology attribution hold")
+            accepted_holds.add(pid)
+            evidence[pid] = finding
         elif pid not in edges and pid in non_exegetical:
             finding = non_exegetical[pid]
             if finding["passage_sha256"] != passage_sha or not finding["basis"].strip():
@@ -210,8 +256,12 @@ def expression_progress(root, row, library, edges, non_exegetical, native_review
         "native_admitted": {u: [native_reviews[pid] for pid, _ in ids if pid in native_reviews]
                             for u, ids in by_unit.items() if any(p in native_reviews for p, _ in ids)},
         "non_exegetical": {u: [pid for pid, _ in ids if pid in non_exegetical] for u, ids in by_unit.items() if any(p in non_exegetical for p, _ in ids)},
+        **({"attribution_held": {u: [pid for pid, _ in ids if pid in accepted_holds]
+                                  for u, ids in by_unit.items() if any(pid in accepted_holds for pid, _ in ids)}}
+           if anthology else {}),
         "reviewed": reviewed, "gaps": gaps, "pending": pending,
-        "state": ("all-units-and-edges-verified" if units and len(reviewed) == len(units)
+        "state": ("all-source-units-reviewed-with-attribution-holds" if accepted_holds and units and len(reviewed) == len(units)
+                  else "all-units-and-edges-verified" if units and len(reviewed) == len(units)
                   else "whole-source-acquired"),
     }
 
@@ -271,6 +321,8 @@ def action(row):
     expressions = row["expressions"]
     if any(x["pending"] for x in expressions):
         return "review-native-unit"
+    if any(x.get("attribution_held") for x in expressions):
+        return "review-constituent-attributions"
     if any(not x["units"] for x in expressions):
         return "enumerate-native-units"
     if any(x["gaps"] for x in expressions):
@@ -482,7 +534,9 @@ def report(root=_catena.ROOT, *, book=None, work=None):
     for row in [*translation_data["absences"], *translation_data.get("also_found", [])]:
         entry(row["work_id"]).setdefault("translation_findings", []).append(
             {key: str(row[key]) for key in ("language", "finding", "checked_on", "reason", "note", "acquisition") if key in row})
-    non_exegetical = {r["passage_id"]: r for r in _catena._load_yaml(root / _catena_audit.REVIEW_PATH)["reviews"]
+    reviews = _catena._load_yaml(root / _catena_audit.REVIEW_PATH)["reviews"]
+    attribution_holds = {r["passage_id"]: r for r in reviews if r["disposition"] == "unresolved-author-or-work"}
+    non_exegetical = {r["passage_id"]: r for r in reviews
                       if r["disposition"] in ("no-scripture-commentary", "incidental-citation")}
     native_reviews = _septuagint.Catalogue(root).native_reviews_by_passage()
     receipt = read_toml(root / REGISTER)
@@ -495,7 +549,8 @@ def report(root=_catena.ROOT, *, book=None, work=None):
             raise ValueError(f"{eid}: expression recorded twice")
         seen_editions.add(eid)
         entry(expression["work_id"])["expressions"].append(expression_progress(
-            root, expression, library, edges, non_exegetical, native_reviews))
+            root, expression, library, edges, non_exegetical, native_reviews, containers=holdings.containers,
+            scope=scope, attribution_holds=attribution_holds))
 
     for artifact in library["artifacts"].values():
         if artifact["artifact_type"] == "latin-english-paragraph-concordance":
@@ -646,6 +701,8 @@ def render(payload, *, focused):
                 print(f"  {exp['role']} ({exp['language']}, {exp['storage']}): {exp['state']}, {exp['source']}")
                 if exp["units"]:
                     print(f"  {len(exp['reviewed'])}/{len(exp['units'])} units signed off; next: {', '.join(exp['pending'][:5]) or 'none'}")
+                if exp.get("attribution_held"):
+                    print(f"  {len(exp['attribution_held'])} native units held for constituent attribution")
                 for unit, findings in exp["native_admitted"].items():
                     for finding in findings:
                         for address in finding["addresses"]:

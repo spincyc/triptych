@@ -150,6 +150,42 @@ class TestExpression(unittest.TestCase):
         by_unit = {"1": [(self.passage, self.sha[self.passage])], "preface": [(self.preface, self.sha[self.preface])]}
         self.row["review_sha256"] = queue.review_digest(units, by_unit, {**self.edge, **self.non}, self.row["sha256"])
 
+    def test_anthology_credits_the_constituent_and_separates_unresolved_authorship(self):
+        container = self.root / "work.toml"
+        container.write_text('id="work.a"')
+        self.library["works"] = {"work.a": {"path": "work.toml"},
+                                 "work.b": {"responsible": "B", "title": "Homilies"}}
+        part = {"work_id": "work.b", "author": "B", "title": "Homilies", "locator": "Scholium 1"}
+        record = {"id": "work.a", "status": "partial", "manifest_sha256": hashlib.sha256(container.read_bytes()).hexdigest(),
+                  "constituents": [part]}
+        self.edge[self.passage].update(work_id="work.b", constituent_of="edition.a")
+        hold = dict(self.non[self.preface], disposition="unresolved-author-or-work")
+        scope = unittest.mock.Mock()
+        scope.allowed_work.side_effect = lambda work_id: work_id == "work.b"
+        self.row.update(review_constituents=True, reviewed=["preface", "1"])
+        evidence = {self.preface: hold, self.passage: {"canonical": self.edge[self.passage], "containment": part}}
+        by_unit = {"1": [(self.passage, self.sha[self.passage])], "preface": [(self.preface, self.sha[self.preface])]}
+        self.row["review_sha256"] = queue.review_digest(self.row["reviewed"], by_unit, evidence, self.row["sha256"])
+
+        def evaluate():
+            return queue.expression_progress(self.root, self.row, self.library, self.edge, {},
+                                             containers=[record], scope=scope, attribution_holds={self.preface: hold})
+        result = evaluate()
+        self.assertEqual(result["state"], "all-source-units-reviewed-with-attribution-holds")
+        self.assertEqual(result["non_exegetical"], {})
+        self.assertEqual(result["attribution_held"], {"preface": [self.preface]})
+        self.assertEqual(result["admitted"], {"1": [self.passage]})
+        for target, key, value in ((self.edge[self.passage], "constituent_of", "edition.other"),
+                                   (record, "constituents", []), (record, "manifest_sha256", "0" * 64),
+                                   (part, "author", "Unrelated"), (hold, "passage_sha256", "0" * 64)):
+            with self.subTest(field=key), patch.dict(target, {key: value}), self.assertRaises(ValueError):
+                evaluate()
+        with patch.dict(self.row, {"review_constituents": False}), self.assertRaises(ValueError):
+            evaluate()
+        scope.allowed_work.side_effect = lambda _: False
+        with self.assertRaises(ValueError):
+            evaluate()
+
     def test_whole_source_and_published_fragments_do_not_close_unit_review(self):
         result = self.evaluate()
         self.assertEqual(result["pending"], ["preface", "1"])
