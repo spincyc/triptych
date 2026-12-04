@@ -1,0 +1,21 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.anonymous-greek-catena.catena-in-epistulam-petri-primam.2016-first1k-leipzig.complete-twelve-units-2fe964e6"
+edition_id = "edition.anonymous-greek-catena.catena-in-epistulam-petri-primam.2016-first1k-leipzig"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+rights_basis = "University of Leipzig and Digital Divide Data; Creative Commons Attribution-ShareAlike 4.0 International. The full XML title and respStmt list the remaining edition team. https://creativecommons.org/licenses/by-sa/4.0/"
+rights_jurisdiction = "United States"
+provenance = "All twelve file-specific divisions, including apparatus, rubrics and the explicit after the closing prayer on 1 Peter 5:14."
+retrieved = "2026-12-04"
+sha256 = "2fe964e68335ad7c5a6d8a8892322cbcf9953f126a0b9bed55a5a7277c6b9ae2"
+byte_size = 149380
+path = "src/sources/works/anonymous-greek-catena/catena-in-epistulam-petri-primam/editions/2016-first1k-leipzig/artifacts/complete-twelve-units-2fe964e6/source.txt"
+indexable = true
+source_url = "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/8930f8b4471c24209b066c17d17e215a53951198/data/tlg4102/tlg041/tlg4102.tlg041.1st1K-grc1.xml"
+derived_from = "artifact.anonymous-greek-catena.catena-in-epistulam-petri-primam.2016-first1k-leipzig.complete-first1k-tei-0bd1d2d4"
+transformation = "Read each direct edition-level division in source order, retaining its entire text and apparatus. Normalize whitespace, one line per division."
+license = "CC-BY-SA-4.0"
+encoding = "utf-8"

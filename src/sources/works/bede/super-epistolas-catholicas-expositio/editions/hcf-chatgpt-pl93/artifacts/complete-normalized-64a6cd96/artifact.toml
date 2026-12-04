@@ -1,0 +1,20 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.bede.super-epistolas-catholicas-expositio.hcf-chatgpt-pl93.complete-normalized-64a6cd96"
+edition_id = "edition.bede.super-epistolas-catholicas-expositio.hcf-chatgpt-pl93"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "Historical Christian Faith expressly places its collection in the public domain and identifies its own Migne translations as made by ChatGPT. The exact file and its revision history identify this PL 93 English as machine translated; the 2026 formatting commit declares that the translated text was unchanged. https://github.com/HistoricalChristianFaith/Writings-Database/blob/96f9ec1a696883eb6f8d9e03bfe9ba56b461dc3a/README.md https://github.com/HistoricalChristianFaith/Writings-Database/commit/80008de0048b0ba643a81e88b44598e961b244d1"
+rights_jurisdiction = "United States"
+provenance = "The complete prologue and all seven epistles in the pinned Historical Christian Faith translation. Source-label discrepancies remain visible beside their own commentary."
+retrieved = "2026-12-04"
+sha256 = "64a6cd967e18fd452787bd18c614e5057f68868bb985ee4d245515846e178e48"
+byte_size = 391959
+path = "src/sources/works/bede/super-epistolas-catholicas-expositio/editions/hcf-chatgpt-pl93/artifacts/complete-normalized-64a6cd96/source.txt"
+indexable = true
+source_url = "https://raw.githubusercontent.com/HistoricalChristianFaith/Writings-Database/96f9ec1a696883eb6f8d9e03bfe9ba56b461dc3a/Bede/Commentary%20on%20the%20Catholic%20Epistles.html"
+derived_from = "artifact.bede.super-epistolas-catholicas-expositio.hcf-chatgpt-pl93.complete-hcf-html-8e6f682b"
+transformation = "In source order, emit each textual heading or unnumbered paragraph as one line. Emit each bold verse label and its complete translated paragraph as separate consecutive lines. Remove presentation markup and normalize whitespace, preserving words and the source’s imperfect labels."
+encoding = "utf-8"

@@ -1,0 +1,68 @@
+{
+  "schema": "triptych-commentary-acquisition/v1",
+  "audited_on": "2026-12-04",
+  "bound": "Supplement to the registered Hebrews search.",
+  "subject": "A Lapide on Hebrews, with the Greek biblical witnesses he interprets.",
+  "catalogues": [
+    {
+      "id": "s23",
+      "title": "Publisher repository, Hebrews argument",
+      "edition": "Publisher repository, Hebrews argument",
+      "url": "https://raw.githubusercontent.com/farant/lapide/acc0fb6bf5cf9710b00255d3c22c38eb54ae3b45/72_hebraeos_argumentum.html",
+      "query": "Immutable edition files and live publisher copies agree for the argument and all thirteen chapters in both languages.",
+      "checked_on": "2026-12-04"
+    },
+    {
+      "id": "s24",
+      "title": "Publisher’s statement of text, translation and rights",
+      "edition": "Publisher’s statement of text, translation and rights",
+      "url": "https://github.com/farant/lapide/blob/acc0fb6bf5cf9710b00255d3c22c38eb54ae3b45/README.md",
+      "query": "CC0; the publisher identifies the modern English translation and OCR method.",
+      "checked_on": "2026-12-04"
+    },
+    {
+      "id": "uanl",
+      "title": "Colección Digital UANL, Tomus XIX",
+      "url": "http://cdigital.dgb.uanl.mx/la/1080014741_C/1080014759_T19/1080014759_T19.html",
+      "edition": "Paris, Louis Vivès, 1891. Commentaria in Scripturam Sacram, tomus decimus nonus, In Epistolas Divi Pauli. Augustinus Crampon, editor.",
+      "query": "Check title, printed endpoints, and every file contributing pages 347–525. The first page shares its spread with Philemon. Distinguish the later Lenormant note and the separate index.",
+      "checked_on": "2026-12-04"
+    },
+    {
+      "id": "toronto1",
+      "title": "University of Toronto, Swete volume I",
+      "url": "https://archive.org/download/oldtestamentingr01swetuoft/oldtestamentingr01swetuoft.pdf",
+      "edition": "Cambridge, 1901",
+      "query": "Compare Deut 32:43 and Gen 47:31 with the cited Greek readings. The First1KGreek text of Deut 32:43 omits words including a complete line.",
+      "checked_on": "2026-12-04"
+    },
+    {
+      "id": "toronto2",
+      "title": "University of Toronto, Swete volume II",
+      "url": "https://archive.org/download/oldtestamentingr02swetuoft/oldtestamentingr02swetuoft.pdf",
+      "edition": "Cambridge, 1896",
+      "query": "Check the Greek text under Psalm VIII, XCVI and CIII against the actual printed folios and the TEI row ordinals.",
+      "checked_on": "2026-12-04"
+    }
+  ],
+  "catalogue_leads": [
+    {
+      "author": "Cornelius a Lapide",
+      "title": "Commentarius in Epistolam ad Hebraeos",
+      "token": "Heb",
+      "work_id": "work.cornelius-a-lapide.commentarius-in-epistolam-ad-hebraeos",
+      "source_ids": [
+        "s23",
+        "s24",
+        "uanl",
+        "toronto1",
+        "toronto2"
+      ],
+      "bibliographic_locator": "Paris Vivès 1891, tome XIX, pp. 347–525. Two complete digital editions in 14 files per language: the argument and all thirteen chapters.",
+      "coverage_basis": "Separate printed title, argument, complete commentary and dedication; both versions contain 308 headed units and 1,459 prose paragraphs. Each has 294 interpretative units; the 13 bare Scripture displays and concluding dedication are registered separately.",
+      "identity_limit": "A constituent of Commentaria in omnes divi Pauli epistolas. The modern English is attributed by its publisher to Claude Opus 4.6. The digital Latin uses OCR from the historical print; its formal edition and print witnesses have separate source identities.",
+      "rights_limit": "Historical public-domain print and the CC0 publisher releases. Credits and original public files travel with the digital expressions.",
+      "next_action": "Locate and inspect the Hebrews constituent in earlier printings of the Pauline collection and seek an independently identified historical English translation."
+    }
+  ]
+}

@@ -59,6 +59,45 @@ schema: triptych-commentary-work-extents/v1
 updated: '2026-11-25'
 numbering: vulgate
 extents:
+- work_id: work.rabanus-maurus.commentaria-in-exodum
+  token: Ex
+  first_chapter: 1
+  first_verse: 1
+  last_chapter: 40
+  last_verse: 36
+  within: selective
+  basis: The first numbered chapter quotes the sons of Israel who entered Egypt. The final one expounds the tabernacle,
+    cloud by day and flame by night. The whole commentary selects its lemmata. https://archive.org/download/patrologiaecur108mign/patrologiaecur108mign.pdf#page=127
+- work_id: work.gregory-of-nyssa.apologia-in-hexaemeron
+  token: Gen
+  first_chapter: 1
+  first_verse: 1
+  last_chapter: 7
+  last_verse: 20
+  within: selective
+  basis: The opening examines the first days of creation. The later discussion of the opened windows and the covering
+    of mountains interprets Genesis 7:11,19–20. Intervening chapters have no implied continuous coverage. https://sophiascriptura.com/fathers/gregory-nyssa-hexaemeron-apologia/read/
+- work_id: work.theodoret-of-cyrus.quaestiones-in-octateuchum
+  token: Gen
+  first_chapter: 1
+  first_verse: 1
+  last_chapter: 50
+  last_verse: 25
+  within: selective
+  basis: In PG 80 the first Genesis question opens with 1:1. Near the end question 108 expounds how both Jacob and Joseph
+    provided instructions about their remains, including Joseph’s bones in Clementine Gen 50:24–25. Question 110 then
+    returns to the blessings of Genesis 49. This describes a selective sequence of questions. https://sophiascriptura.com/fathers/theodoret-quaestiones-octateuchum/read/
+- work_id: work.rabanus-maurus.commentaria-in-genesim
+  token: Gen
+  first_chapter: 1
+  first_verse: 1
+  last_chapter: 50
+  last_verse: 25
+  within: selective
+  basis: The first book opens at Genesis 1:1. The last reaches Joseph’s death and his preserved body at Clementine 50:25.
+    The commentary abbreviates and passes over individual lemmata; chapter ranges describe the expression, whereas the
+    fragment register gives the individually supported verse coverage. https://archive.org/download/patrologiaecur107mign/patrologiaecur107mign.pdf#page=226
+    https://archive.org/download/patrologiaecur107mign/patrologiaecur107mign.pdf#page=339
 - work_id: work.ambrose.hexameron
   token: Gen
   first_chapter: 1
@@ -77,17 +116,13 @@ extents:
   first_chapter: 1
   first_verse: 1
   last_chapter: 50
-  last_verse: 25
-  within: continuous
-  basis: 'A continuous commentary on the whole book, and Migne prints it with the
-    verse ranges the compiler himself set at the head of every block, so the extent
-    is the printing''s own statement rather than a judgement about it. PL 115 coll.
-    107-244 prints the commentary entire, and a commentary on the whole of Genesis
-    ends where Genesis ends. Continuous rather than selective: consecutive blocks
-    head consecutive verses, and where the CAPUT markers go stale the lemma still
-    runs on, which is why `scripts/_lemmata.py` reads the lemma and not the marker.
-    The last block held closes at 50:23; the extent is the book''s end because that
-    is what a commentary on the whole of it reaches.'
+  last_verse: 24
+  within: selective
+  basis: The Genesis text opens with 1:1 and ends by interpreting Joseph’s instructions to carry away his bones in Clementine
+    50:23–24. The final reader address follows. The author explicitly passes over some interpretations to keep the book
+    short, and includes discrete questions under broad headings, particularly the six individual questions between Joseph’s
+    imprisonment and the migration to Egypt. https://sedesapostolica.info/wp-content/uploads/2026/01/1815-1875_Migne_Patrologia_Latina_115_AD_1852_Universite_Catholique_Lille_MLT.pdf#page=116
+    https://archive.org/download/patrologiaecur115mign/patrologiaecur115mign.pdf#page=126
 - work_id: work.augustine.de-genesi-ad-litteram
   token: Gen
   first_chapter: 1
@@ -108,14 +143,12 @@ extents:
   first_chapter: 1
   first_verse: 1
   last_chapter: 1
-  last_verse: 26
+  last_verse: 27
   within: continuous
-  basis: 'Nine Lenten homilies on the six days, preached at Caesarea in 378. The
-    ninth breaks off before the creation of man, so the series expounds Genesis 1:1
-    to 1:26 and has no extent past that verse. The endpoint has independent
-    testimony rather than resting on the printing alone: Gregory of Nyssa wrote De
-    hominis opificio for their brother Peter expressly as the supplement this work
-    left undone, and says so, which fixes where it stops from outside it.'
+  basis: Nine homilies on the days of creation, preached in Lent; the precise year remains disputed. IX.6 quotes both
+    the plural proposal in Genesis 1:26 and the singular account of execution in 1:27, asking why the text has not said
+    “they made”. The promise of a fuller discourse is later on the same page. PG 29:204–208. https://archive.org/download/bim_early-english-books-1641-1700_1857_29/bim_early-english-books-1641-1700_1857_29.pdf#page=502
+    https://archive.org/download/cu31924103070102/cu31924103070102.pdf#page=195
 - work_id: work.bede.in-principium-genesis
   token: Gen
   first_chapter: 1
@@ -178,11 +211,9 @@ extents:
   last_chapter: 50
   last_verse: 25
   within: continuous
-  basis: 'A schoolmaster''s continuous gloss, one to a phrase, over the whole book.
-    It opens on Jerome''s prologue rather than on Genesis 1, because the prologue
-    is what a reader of the Vulgate meets first, and it runs to the last verse of
-    Genesis 50. PL 131 coll. 51-134 prints it entire, and the held fragments reach
-    50:25, so the extent and the holding agree at both ends.'
+  basis: Haimo’s commentary (RB 3075/7194) expounds Genesis from creation to Joseph’s burial. Migne and Garnier print
+    the whole work under Remigius’s name, PL 131 cols. 51C–134C. The stored glosses are indexed against the Clementine,
+    which ends Genesis at 50:25.
 - work_id: work.severian-of-gabala.in-cosmogoniam-homiliae
   token: Gen
   first_chapter: 1

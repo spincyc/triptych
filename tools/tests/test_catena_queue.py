@@ -150,6 +150,76 @@ class TestExpression(unittest.TestCase):
         by_unit = {"1": [(self.passage, self.sha[self.passage])], "preface": [(self.preface, self.sha[self.preface])]}
         self.row["review_sha256"] = queue.review_digest(units, by_unit, {**self.edge, **self.non}, self.row["sha256"])
 
+    def test_multi_volume_receipt_checks_bytes_unit_partition_and_passage_ownership(self):
+        other = self.root / "second.txt"
+        other.write_text("The second volume.")
+        second_sha = hashlib.sha256(other.read_bytes()).hexdigest()
+        (self.root / "second.toml").write_text(
+            f'edition_id="edition.a"\nstorage="tracked"\nsha256="{second_sha}"\npath="second.txt"\n')
+        self.library["artifacts"]["artifact.b"] = {"path": "second.toml"}
+        for unit, aid, pid in [("1", "artifact.a", self.passage), ("preface", "artifact.b", self.preface)]:
+            name = self.root / "passages" / (unit + ".toml")
+            name.write_text(name.read_text() + f'artifact_id="{aid}"\n')
+            self.sha[pid] = hashlib.sha256(name.read_bytes()).hexdigest()
+        self.non[self.preface]["passage_sha256"] = self.sha[self.preface]
+        self.row["units"] = self.row["reviewed"] = ["1", "preface"]
+        self.row["volumes"] = [
+            {"artifact_id": "artifact.a", "sha256": self.row["sha256"], "units": ["1"]},
+            {"artifact_id": "artifact.b", "sha256": second_sha, "units": ["preface"]}]
+        by_unit = {"1": [(self.passage, self.sha[self.passage])], "preface": [(self.preface, self.sha[self.preface])]}
+        self.row["review_sha256"] = queue.review_digest(
+            self.row["reviewed"], by_unit, {**self.edge, **self.non}, self.row["volumes"])
+        def read():
+            return queue.expression_progress(self.root, self.row, self.library, self.edge, self.non)
+        self.assertEqual(read()["volumes"], self.row["volumes"])
+        self.row["volumes"][1]["units"] = ["1"]
+        with self.assertRaisesRegex(ValueError, "overlapping"):
+            read()
+        self.row["volumes"][1]["units"] = ["preface"]
+        self.row["bindings"] = {"1": [self.preface]}
+        with self.assertRaisesRegex(ValueError, "outside its declared source volume"):
+            read()
+        self.row.pop("bindings")
+        other.write_text("Changed second volume.")
+        with self.assertRaisesRegex(ValueError, "volume bytes differ"):
+            read()
+
+    def test_anthology_credits_the_constituent_and_separates_unresolved_authorship(self):
+        container = self.root / "work.toml"
+        container.write_text('id="work.a"')
+        self.library["works"] = {"work.a": {"path": "work.toml"},
+                                 "work.b": {"responsible": "B", "title": "Homilies"}}
+        part = {"work_id": "work.b", "author": "B", "title": "Homilies", "locator": "Scholium 1"}
+        record = {"id": "work.a", "status": "partial", "manifest_sha256": hashlib.sha256(container.read_bytes()).hexdigest(),
+                  "constituents": [part]}
+        self.edge[self.passage].update(work_id="work.b", constituent_of="edition.a")
+        hold = dict(self.non[self.preface], disposition="unresolved-author-or-work")
+        scope = unittest.mock.Mock()
+        scope.allowed_work.side_effect = lambda work_id: work_id == "work.b"
+        self.row.update(review_constituents=True, reviewed=["preface", "1"])
+        evidence = {self.preface: hold, self.passage: {"canonical": self.edge[self.passage], "containment": part}}
+        by_unit = {"1": [(self.passage, self.sha[self.passage])], "preface": [(self.preface, self.sha[self.preface])]}
+        self.row["review_sha256"] = queue.review_digest(self.row["reviewed"], by_unit, evidence, self.row["sha256"])
+
+        def evaluate():
+            return queue.expression_progress(self.root, self.row, self.library, self.edge, {},
+                                             containers=[record], scope=scope, attribution_holds={self.preface: hold})
+        result = evaluate()
+        self.assertEqual(result["state"], "all-source-units-reviewed-with-attribution-holds")
+        self.assertEqual(result["non_exegetical"], {})
+        self.assertEqual(result["attribution_held"], {"preface": [self.preface]})
+        self.assertEqual(result["admitted"], {"1": [self.passage]})
+        for target, key, value in ((self.edge[self.passage], "constituent_of", "edition.other"),
+                                   (record, "constituents", []), (record, "manifest_sha256", "0" * 64),
+                                   (part, "author", "Unrelated"), (hold, "passage_sha256", "0" * 64)):
+            with self.subTest(field=key), patch.dict(target, {key: value}), self.assertRaises(ValueError):
+                evaluate()
+        with patch.dict(self.row, {"review_constituents": False}), self.assertRaises(ValueError):
+            evaluate()
+        scope.allowed_work.side_effect = lambda _: False
+        with self.assertRaises(ValueError):
+            evaluate()
+
     def test_whole_source_and_published_fragments_do_not_close_unit_review(self):
         result = self.evaluate()
         self.assertEqual(result["pending"], ["preface", "1"])
@@ -210,6 +280,30 @@ class TestExpression(unittest.TestCase):
         self.assertEqual(self.evaluate()["gaps"], self.row["gaps"])
         self.sign()
         with self.assertRaisesRegex(ValueError, "invalid unit roster"):
+            self.evaluate()
+
+    def test_external_whole_source_distinguishes_verified_bytes_from_cold_delivery(self):
+        payload = self.body.read_bytes()
+        self.body.unlink()
+        entry = {"path": "full.txt", "sha256": self.row["sha256"], "bytes": len(payload),
+                 "kind": "source-evidence", "media_type": "application/pdf"}
+        with (self.root / "artifact.toml").open("a") as manifest:
+            manifest.write(f'byte_size={len(payload)}\nmedia_type="application/pdf"\n')
+        with patch.object(queue._artifact_store, "known_external", return_value=entry):
+            cached = queue._artifact_store.cache_path(self.root, entry)
+            self.assertEqual(self.evaluate()["delivery_state"], "declared-unhydrated")
+            self.assertFalse(cached.exists())
+            cached.parent.mkdir(parents=True)
+            cached.write_bytes(payload)
+            self.assertEqual(self.evaluate()["delivery_state"], "local-bytes-verified")
+            cached.write_bytes(b"corrupt")
+            with self.assertRaises(ValueError):
+                self.evaluate()
+            cached.unlink()
+            entry["bytes"] += 1
+            with self.assertRaisesRegex(ValueError, "delivery differs"):
+                self.evaluate()
+        with self.assertRaises(FileNotFoundError):
             self.evaluate()
 
     def test_stale_or_foreign_bytes_and_binding_fail_closed(self):

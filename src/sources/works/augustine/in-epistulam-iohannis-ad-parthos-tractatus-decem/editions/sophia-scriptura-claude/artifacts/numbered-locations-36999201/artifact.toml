@@ -1,0 +1,21 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.augustine.in-epistulam-iohannis-ad-parthos-tractatus-decem.sophia-scriptura-claude.numbered-locations-36999201"
+edition_id = "edition.augustine.in-epistulam-iohannis-ad-parthos-tractatus-decem.sophia-scriptura-claude"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+rights_basis = "Sophia Scriptura dedicates the English translations to the public domain under CC0 1.0. https://sophiascriptura.com/data/"
+rights_jurisdiction = "United States"
+provenance = "The exact physical line key for each of 126 subordinate divisions in tractate order. Original references are CCEL source-line intervals or the Sophia source publication’s own citation. The separately registered complete text owns the numbered lines."
+retrieved = "2026-12-04"
+sha256 = "36999201798deedec2e587eeb8dc824a28ede758f67819e36ae8d095bfc04626"
+byte_size = 28618
+path = "src/sources/works/augustine/in-epistulam-iohannis-ad-parthos-tractatus-decem/editions/sophia-scriptura-claude/artifacts/numbered-locations-36999201/locations.txt"
+indexable = true
+source_url = "https://sophiascriptura.com/data/idx/text/augustine-tractatus-epistulam-ioannis.json"
+derived_from = "artifact.augustine.in-epistulam-iohannis-ad-parthos-tractatus-decem.sophia-scriptura-claude.complete-126-sections-7fac357a"
+transformation = "Emit an ordered tab-separated row for each numbered source paragraph including the prologue."
+license = "CC0-1.0"
+encoding = "utf-8"

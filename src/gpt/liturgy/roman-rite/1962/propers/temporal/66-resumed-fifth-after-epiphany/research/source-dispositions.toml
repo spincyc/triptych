@@ -234,15 +234,14 @@ missing_criteria = ["print-collation", "checked-excerpt", "verse-boundary-reconc
 [[sources]]
 id = "bede-mark-11-prayer"
 binding_index = 15
-binding_sha256 = "9c2f1b222dee76113c075cc7d9806ec8eedcfe7746aa3e3da424501076ebd4b0"
+binding_sha256 = "7da75c4d59add81639e7e112096a309c1732fcf8fdb9882eeec256f40512c525"
 source_id = "artifact.bede.in-marci-evangelium-expositio.2026-10-13-latin-wikisource-migne.latin-text-b8197766"
-source_fingerprint = "sha256:5faa0658dd17d4033de81f63ac4701d6ed12a0e188ab31e46d19f58eb115dbb7"
+source_fingerprint = "sha256:9e285d13912af5525a8cb174038628032d14538d9d7b2c3d2cfafc67661ad02a"
 locus = "In Marci evangelium expositio, Mark11:20–26 context; raw paragraphs338–339 expound11:22–26, context330–340"
 relationship = "direct-exegesis"
-disposition = "deferred"
-reason = "The actual Latin lemmata were reread. Paragraph338 begins Habete fidem Dei and339 gives forgiveness; their reach is Mark11:22–26. Existing work grammar permits Mark10 only and is not silently extended because its accepted consumers are frozen. No new PL92 image collation or reusable checked excerpt was performed."
-scripture_extents = [{ token = "Mark", first_chapter = 11, first_verse = 22, last_chapter = 11, last_verse = 26 }]
-missing_criteria = ["native-locus-grammar", "print-collation", "checked-excerpt"]
+disposition = "admitted"
+reason = "Lines 338–339 explain faith, the mountain and forgiveness in prayer. The checked reading begins with the withered tree at line 337. Mark 11:24 belongs within that reading; it has no separate lemma here. The passage records locate the complete readings in the same bound Latin artifact. Their Scripture limits and separately credited English versions are recorded in the canonical Catena."
+passage_ids = ["passage.bede.in-marci-evangelium-expositio.2026-10-13-latin-wikisource-migne.mark-11-20-26"]
 
 [[sources]]
 id = "jerome-jeremias-29-images"

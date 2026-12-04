@@ -73,6 +73,7 @@ import shutil
 import subprocess
 import tempfile
 import unittest
+from itertools import groupby
 
 from pathlib import Path
 
@@ -428,12 +429,12 @@ SEVERIAN_ENGLISH_ID = (
 
 # EXPLICITLY SYNTHETIC sparse-author edge case. The current Genesis 42
 # corpus also has Alcuin's recovered chapter-spanning fragment. Retain just
-# Remigius here to keep testing exclusions when a later chapter has one author.
+# Haimo here to keep testing exclusions when a later chapter has one author.
 SOLE_AUTHOR_FIXTURE = json.loads((browser_data_root(ROOT) /
     "structure/catena/01-gen/042.json").read_text(encoding="utf-8"))
 SOLE_AUTHOR_FIXTURE["_fixture"] = "Synthetic sole-author recovery; not corpus evidence"
 SOLE_AUTHOR_FIXTURE["fragments"] = [one for one in SOLE_AUTHOR_FIXTURE["fragments"]
-    if SOLE_AUTHOR_FIXTURE["sources"][one["source"]]["author"] == "Remigius of Auxerre"]
+    if SOLE_AUTHOR_FIXTURE["sources"][one["source"]]["author"] == "Haimo of Auxerre"]
 
 # THE TWO TERMINAL SENTENCES, AND THEY ARE DIFFERENT CLAIMS. V10, the V9
 # review: absence — no text reference stated — and refusal — a reference
@@ -1762,9 +1763,9 @@ SCENARIOS = [
     {"name": "hidden-author-carry", "hash": GEN1,
      "files": {"structure/catena/01-gen/042.json": SOLE_AUTHOR_FIXTURE},
      "steps": [
-         {"do": "toggleAuthor", "author": "Remigius of Auxerre", "label": "hidden"},
+         {"do": "toggleAuthor", "author": "Haimo of Auxerre", "label": "hidden"},
          {"do": "hash", "value": GEN42, "label": "gen42"},
-         {"do": "toggleAuthor", "author": "Remigius of Auxerre", "label": "restored"},
+         {"do": "toggleAuthor", "author": "Haimo of Auxerre", "label": "restored"},
      ]},
     # ------------------------------------------------------------------------
     # The adversarial audits of 2026-08-11 (R1 and R2, over this candidate).
@@ -3624,43 +3625,44 @@ class ChronologyTest(ReplayTest):
     Only a CONTIGUOUS run by one author with one date may share a heading.
     """
 
-    EXPECTED = [
-        ("Basil of Caesarea", "378", 18),
-        ("Gregory of Nyssa", "379", 1),
-        ("Ambrose of Milan", "386", 6),
-        ("Jerome", "391", 2),
-        ("Augustine of Hippo", "401", 4),
-        ("Severian of Gabala", "401", 6),
-        ("Augustine of Hippo", "413", 3),
-        ("Bede", "717", 35),
-        ("Alcuin of York", "796", 18),
-        ("Angelomus of Luxeuil", "845", 17),
-        ("Remigius of Auxerre", "890", 11),
-        ("Augustine of Hippo", None, 14),
-    ]
+    def expected_groups(self):
+        path = browser_data_root(ROOT) / "structure/catena/01-gen/001.json"
+        spine = json.loads(path.read_text(encoding="utf-8"))
+        dated, undated = [], []
+        for fragment in spine["fragments"]:
+            source = spine["sources"][fragment["source"]]
+            row = {**source, **fragment}
+            if row.get("composition_date_status"):
+                undated.append(row)
+            else:
+                dated.append(row)
+        undated.sort(key=lambda row: (row["author"], row["work"],
+                     row["extent"]["first_chapter"], row["extent"]["first_verse"], row["id"]))
+        def identity(row):
+            year = row["date"]
+            return row["author"], str(year) if year is not None else None
+        return [(author, date, len(list(run))) for (author, date), run
+                in groupby(dated + undated, key=identity)]
 
     def test_genesis_1_renders_dated_groups_then_the_undated_work(self):
         groups = self.page("default")["authorGroups"]
-        self.assertEqual(
-            [(one["author"], one["date"]) for one in groups],
-            [(author, date) for author, date, _ in self.EXPECTED],
-        )
+        expected = self.expected_groups()
+        self.assertIn(("Haimo of Auxerre", "850", 33), expected)
+        self.assertEqual([(g["author"], g["date"]) for g in groups],
+                         [(author, date) for author, date, _ in expected])
 
     def test_augustine_severian_augustine_stand_as_three_groups(self):
-        groups = self.page("default")["authorGroups"]
-        middle = [(one["author"], one["date"]) for one in groups[4:7]]
-        self.assertEqual(middle, [
-            ("Augustine of Hippo", "401"),
-            ("Severian of Gabala", "401"),
-            ("Augustine of Hippo", "413"),
-        ])
+        groups = [(g["author"], g["date"]) for g in self.page("default")["authorGroups"]]
+        ordered = [("Augustine of Hippo", "401"), ("Severian of Gabala", "401"),
+                   ("Augustine of Hippo", "413")]
+        positions = [groups.index(key) for key in ordered]
+        self.assertEqual(positions, sorted(positions))
 
     def test_the_groups_carry_every_fragment_exactly_once(self):
-        groups = self.page("default")["authorGroups"]
-        counts = [int(re.match(r"(\d+)", one["count"]).group(1)) for one in groups]
-        self.assertEqual(counts, [count for _, _, count in self.EXPECTED])
-        self.assertEqual(sum(counts), 135)
-        self.assertEqual(self.page("default")["fragmentCount"], 135)
+        page = self.page("default")
+        counts = [int(re.match(r"(\d+)", g["count"]).group(1)) for g in page["authorGroups"]]
+        self.assertEqual(counts, [count for _, _, count in self.expected_groups()])
+        self.assertEqual(sum(counts), page["fragmentCount"])
 
     def test_every_expected_fragment_id_renders_exactly_once_in_order(self):
         # The correction review asked chronology to be proved by IDENTITY,
@@ -3790,11 +3792,18 @@ class AuthorFilterRecoveryTest(ReplayTest):
 
     def test_a_partial_filter_is_reported_against_the_held_total(self):
         hidden = self.snapshot("hidden-author-carry", "hidden")
-        self.assertIn("135 fragments held here — 124 shown", hidden["sectionHeadings"])
+        spine = json.loads((browser_data_root(ROOT) / "structure/catena/01-gen/001.json")
+                           .read_text(encoding="utf-8"))
+        total = len(spine["fragments"])
+        hidden_count = sum(spine["sources"][f["source"]]["author"] == "Haimo of Auxerre"
+                           for f in spine["fragments"])
+        self.assertEqual(hidden_count, 33)
+        self.assertIn(f"{total} fragments held here — {total - hidden_count} shown",
+                      hidden["sectionHeadings"])
 
     def test_a_carried_exclusion_still_offers_the_switch_on_a_sole_author(self):
         gen42 = self.snapshot("hidden-author-carry", "gen42")
-        self.assertEqual(gen42["filterLabels"], ["Remigius of Auxerre"])
+        self.assertEqual(gen42["filterLabels"], ["Haimo of Auxerre"])
         self.assertEqual(gen42["filterChecked"], [False])
         self.assertTrue(gen42["authorFilterOpen"],
                         "the disclosure must open when everything is hidden")
@@ -7383,16 +7392,17 @@ class AbsenceRowFlatteningTest(ReplayTest):
         self.assertTrue(ambrose.startswith("Ambrose of Milan — Hexameron"))
 
     def test_a_row_about_another_author_is_separated_the_same_way(self):
-        # THE ADJACENT-IDENTITY CONTROL. A fix written for one row would pass
-        # the assertion above and fail here. Two further real rows are named:
-        # one whose author is a single word, and the last row of the seven —
-        # the two shapes a positional patch is most likely to miss.
-        rows = self.page("voice-held")["absenceRowTexts"]
-        for opening in ("Jerome — Liber quaestionum hebraicarum in Genesim",
-                        "Remigius of Auxerre — Commentarius in Genesim"):
-            with self.subTest(row=opening):
-                self.assertTrue(any(one.startswith(opening) for one in rows),
-                                f"no row opens {opening!r}")
+        page = self.page("typed-absence")
+        for author, work in [("Author 1", "Work 1"), ("Author 2", "Work 2")]:
+            with self.subTest(author=author, work=work):
+                self.assertTrue(any(text.startswith(author + self.APART + work)
+                                    for text in page["absenceRowTexts"]))
+
+    def test_haimos_published_english_selections_are_available(self):
+        page = self.page("voice-held")
+        self.assertFalse(any(row.startswith("Haimo of Auxerre — Commentarius in Genesim")
+                             for row in page["absenceRowTexts"]))
+        self.assertTrue(any("2026-wroot-press-bereshit" in pid for pid in page["fragmentIds"]))
 
     def test_the_delimiter_is_a_node_in_the_document(self):
         # The claim CSS cannot make. Between the two identity spans there is

@@ -106,7 +106,9 @@ Catholic or non-Catholic merely to complete that accounting. A malformed
 standing registry fails the check; each query/build reads a fresh snapshot.
 
 Eligibility follows the **intellectual commentary author**. Its source-library
-work's responsible name and any registered author namespace must agree.
+work's responsible name must agree with the standing registry. A reviewed
+work-specific attribution takes precedence over the historical namespace.
+This preserves citations to editions printed under a former attribution.
 An anthology's editor is not its constituent commentator, and a translator's
 confession does not change the author of the translated work. Augustine or
 Basil in a Schaff edition therefore remains Augustine or Basil. An

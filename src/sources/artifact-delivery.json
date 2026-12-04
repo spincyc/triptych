@@ -195,6 +195,46 @@
       "bytes": 2682880,
       "urls": [],
       "delivery": "offline-only"
+    },
+    {
+      "id": "9a044d8810b4f1eab9407e64a460b5ec1f811bf55d7d5087117689952ac32a39",
+      "name": "triptych-binaries-0024-9a044d8810b4f1ea.tar",
+      "sha256": "9a044d8810b4f1eab9407e64a460b5ec1f811bf55d7d5087117689952ac32a39",
+      "bytes": 112640,
+      "urls": [],
+      "delivery": "offline-only"
+    },
+    {
+      "id": "577516904ea751d0eb624d93eea0c57ef2bc8ea7b4c936b7a4f1c0c5e9787cfc",
+      "name": "triptych-binaries-0025-577516904ea751d0.tar",
+      "sha256": "577516904ea751d0eb624d93eea0c57ef2bc8ea7b4c936b7a4f1c0c5e9787cfc",
+      "bytes": 3758080,
+      "urls": [],
+      "delivery": "offline-only"
+    },
+    {
+      "id": "b69ee2a9fd452be84bdbac7255c2487e8284a1d223bab5979a67c235370827b0",
+      "name": "triptych-binaries-0024-b69ee2a9fd452be8.tar",
+      "sha256": "b69ee2a9fd452be84bdbac7255c2487e8284a1d223bab5979a67c235370827b0",
+      "bytes": 12072960,
+      "urls": [],
+      "delivery": "offline-only"
+    },
+    {
+      "id": "619626b5e7180bca06090052b0bf16c4cdf0ff9f4c883837731d30287bc45750",
+      "name": "genesis-rb8316-0001-619626b5e7180bca.tar",
+      "sha256": "619626b5e7180bca06090052b0bf16c4cdf0ff9f4c883837731d30287bc45750",
+      "bytes": 39516160,
+      "urls": [],
+      "delivery": "offline-only"
+    },
+    {
+      "id": "185acbaa24b9cc69d687cfe5c5c6b50b1f260671910f5df725a054b805ab6039",
+      "name": "rabanus-prael-1532-0001-185acbaa24b9cc69.tar",
+      "sha256": "185acbaa24b9cc69d687cfe5c5c6b50b1f260671910f5df725a054b805ab6039",
+      "bytes": 51107840,
+      "urls": [],
+      "delivery": "offline-only"
     }
   ],
   "artifacts": [
@@ -51132,6 +51172,54 @@
       "origin_url": "https://greekdownloads3.wordpress.com/wp-content/uploads/2014/08/in-epistulam-ad-romanos.pdf",
       "archive": "80ebb3906d1f21f1a7387a6eb2b2dd333001a8432d819910b7b8abaf27eaf84f",
       "member": "src/sources/works/john-chrysostom/homilies-on-romans/editions/2006-aegean-digital-patrology/artifacts/complete-greek-pdf-427fcd09/in-epistulam-ad-romanos.pdf"
+    },
+    {
+      "path": "src/sources/works/ambrose/de-paradiso/editions/2026-sabbatismus-english/artifacts/bilingual-epub-515a13ec/de-paradiso-bilingual.epub",
+      "sha256": "515a13ecf20cbd82973d188aef53c8306d86faf19a7aec0d87f190b07b5bfd56",
+      "bytes": 103039,
+      "kind": "source-evidence",
+      "media_type": "application/epub+zip",
+      "origin_url": "https://www.sabbatismus.com/content/books/de-paradiso-ambrosio/de-paradiso-ambrosio-bi-en.epub",
+      "archive": "9a044d8810b4f1eab9407e64a460b5ec1f811bf55d7d5087117689952ac32a39",
+      "member": "src/sources/works/ambrose/de-paradiso/editions/2026-sabbatismus-english/artifacts/bilingual-epub-515a13ec/de-paradiso-bilingual.epub"
+    },
+    {
+      "path": "src/sources/works/john-chrysostom/homilies-on-first-corinthians/editions/2006-aegean-digital-patrology/artifacts/complete-greek-pdf-78bbb240/in-epistulam-i-ad-corinthios.pdf",
+      "sha256": "78bbb240b646fa160e1329751d0e78a81d6ddf9417d8cafd50ce6a7556da2344",
+      "bytes": 3745735,
+      "kind": "source-evidence",
+      "media_type": "application/pdf",
+      "origin_url": "https://greekdownloads3.wordpress.com/wp-content/uploads/2014/08/in-epistulam-i-ad-corinthios.pdf",
+      "archive": "577516904ea751d0eb624d93eea0c57ef2bc8ea7b4c936b7a4f1c0c5e9787cfc",
+      "member": "src/sources/works/john-chrysostom/homilies-on-first-corinthians/editions/2006-aegean-digital-patrology/artifacts/complete-greek-pdf-78bbb240/in-epistulam-i-ad-corinthios.pdf"
+    },
+    {
+      "path": "src/sources/works/rabanus-maurus/commentaria-in-genesim/editions/migne-google-extracted-print/artifacts/dco-work-pdf-5002d409/commentariorum-in-genesim.pdf",
+      "sha256": "5002d409a044946bb44250472420c02d6177cd0624499edceffe585d459691b2",
+      "bytes": 12064700,
+      "kind": "source-evidence",
+      "media_type": "application/pdf",
+      "origin_url": "https://www.documentacatholicaomnia.eu/02m/0788-0856,_Rabanus_Maurus,_Commentariorum_In_Genesim_Libri_Quatour,_MLT.pdf",
+      "archive": "b69ee2a9fd452be84bdbac7255c2487e8284a1d223bab5979a67c235370827b0",
+      "member": "src/sources/works/rabanus-maurus/commentaria-in-genesim/editions/migne-google-extracted-print/artifacts/dco-work-pdf-5002d409/commentariorum-in-genesim.pdf"
+    },
+    {
+      "path": "src/sources/works/anonymous/abbreviatio-commentarii-in-genesim-rb8316/editions/wolfenbuettel-cod-guelf-25-weiss/artifacts/complete-facsimile-71654a3b/hab-cod-guelf-25-weiss-genesis.pdf",
+      "sha256": "71654a3b238caa21408bf58034d6415715089390048af780e97f87b5658d1649",
+      "bytes": 39507629,
+      "kind": "source-evidence",
+      "media_type": "application/pdf",
+      "archive": "619626b5e7180bca06090052b0bf16c4cdf0ff9f4c883837731d30287bc45750",
+      "member": "src/sources/works/anonymous/abbreviatio-commentarii-in-genesim-rb8316/editions/wolfenbuettel-cod-guelf-25-weiss/artifacts/complete-facsimile-71654a3b/hab-cod-guelf-25-weiss-genesis.pdf"
+    },
+    {
+      "path": "src/sources/works/johannes-prael/rabani-mauri-commentaria-in-genesim-et-exodum/editions/1532-cologne-prael/artifacts/complete-reading-facsimile-40e7174d/complete-reading-facsimile.pdf",
+      "sha256": "40e7174d225843b9a0d134960ee5409e2e75cf81d33e3889bf12e8e8999ccdcd",
+      "bytes": 51100193,
+      "kind": "source-evidence",
+      "media_type": "application/pdf",
+      "archive": "185acbaa24b9cc69d687cfe5c5c6b50b1f260671910f5df725a054b805ab6039",
+      "member": "src/sources/works/johannes-prael/rabani-mauri-commentaria-in-genesim-et-exodum/editions/1532-cologne-prael/artifacts/complete-reading-facsimile-40e7174d/complete-reading-facsimile.pdf"
     }
   ]
 }

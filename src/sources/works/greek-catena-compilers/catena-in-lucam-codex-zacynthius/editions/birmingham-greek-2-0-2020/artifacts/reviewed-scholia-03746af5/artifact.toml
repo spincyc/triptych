@@ -1,0 +1,20 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.greek-catena-compilers.catena-in-lucam-codex-zacynthius.birmingham-greek-2-0-2020.reviewed-scholia-03746af5"
+edition_id = "edition.greek-catena-compilers.catena-in-lucam-codex-zacynthius.birmingham-greek-2-0-2020"
+artifact_type = "checked-transcription"
+media_type = "text/plain"
+storage = "tracked"
+rights_status = "licensed"
+license = "CC-BY-4.0"
+rights_basis = "Greek transcription by the Codex Zacynthius Project, Rachel Kevern, Panagiotis Manafis, Amy C. Myshrall and H. A. G. Houghton. University of Birmingham (2020), CC BY 4.0, https://creativecommons.org/licenses/by/4.0/. Modified for continuous reading from the cited TEI v2; scholion identifiers and source token boundaries are recorded in the passage manifests."
+source_url = "https://edata.bham.ac.uk/496/2/Zacynthius-catena_2-0.xml"
+provenance = "Single complete scholium per line, in source order; native identifiers 006-1, 079-2, 105-2, 111-1, 192-1, 198-1, 265-1. Exact parent and transformations recorded."
+retrieved = "2026-12-03"
+sha256 = "03746af5effa256065e316583704d93fe940758b2a421e9a500c88391f06dfe9"
+byte_size = 2188
+path = "src/sources/works/greek-catena-compilers/catena-in-lucam-codex-zacynthius/editions/birmingham-greek-2-0-2020/artifacts/reviewed-scholia-03746af5/scholia.txt"
+encoding = "utf-8"
+indexable = true
+derived_from = "artifact.greek-catena-compilers.catena-in-lucam-codex-zacynthius.birmingham-greek-2-0-2020.tei-dffdb953"
+transformation = "Preserve words and sentence punctuation of each reviewed ab[@type=comment]. Remove source/editor labels, numbers, ornamental dividers, marginal notes and lineation. Join words broken by TEI line breaks, retain contractions and represented overlines, bracket source-supplied Greek letters."

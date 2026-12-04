@@ -1,0 +1,106 @@
+{
+  "schema": "triptych-commentary-acquisition/v1",
+  "audited_on": "2026-12-04",
+  "subject": "Rabanus Maurus, Commentaria in Genesim",
+  "selection": "Review of the Rabanus and Hrabanus Genesis identities in the earlier dated baseline, and the edition-specific surviving texts.",
+  "catalogues": [
+    {
+      "id": "rb",
+      "title": "Stegmüller, Repertorium Biblicum 7021",
+      "url": "https://www.repbib.uni-trier.de/cgi-bin/rebiIndex.tcl?ac=ma_9912",
+      "checked_on": "2026-12-04",
+      "query": "Rabanus (Hrabanus), Gen. lib. I–IV, incipits and explicits; manuscript and printed versions.",
+      "edition": "RB V, p.9, line 39"
+    },
+    {
+      "id": "bsb",
+      "title": "Bayerische Staatsbibliothek, Clm 6260",
+      "url": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00047199/manifest",
+      "checked_on": "2026-12-04",
+      "query": "Compare four indexed opening rubrics and the visible closing text on canvas 320.",
+      "edition": "Freising c.860, 158 parchment folios; 327 IIIF canvases."
+    },
+    {
+      "id": "migne",
+      "title": "Migne, Rabanus Maurus, Patrologia Latina CVII",
+      "url": "https://archive.org/download/patrologiaecur107mign/patrologiaecur107mign.pdf",
+      "checked_on": "2026-12-04",
+      "query": "Bound the named epistolary exchange and all numbered chapters from the printed title to the first lines of De computo.",
+      "edition": "Paris, 1864; independently checked against Paris 1851 and the undated DCO extracted facsimile."
+    },
+    {
+      "id": "wroot",
+      "title": "Wroot Press, Rabanus witness roster",
+      "url": "https://bereshit.wrootpress.com/persons/rabanus/",
+      "checked_on": "2026-12-04",
+      "query": "Inspect every Rabanus card and per-card byline, compared to the original print.",
+      "edition": "Bereshit / In Principio, five English cards on 1:1–5."
+    },
+    {
+      "id": "gee",
+      "title": "Scripture Central, Christian Traditions about the Early Life of Abraham",
+      "url": "https://storage.googleapis.com/scripturecentral-prod-strapi-uploads/itions_about_the_early_life_of_abraham_183_287_cf0d585504/itions_about_the_early_life_of_abraham_183_287_cf0d585504.pdf#page=51",
+      "checked_on": "2026-12-04",
+      "query": "Read the Rabanus heading, translator byline, marked omissions, final lemma and notes.",
+      "edition": "FARMS 2001, pp.232–233."
+    },
+    {
+      "id": "1532",
+      "title": "Bibliographical Society, Geste catalogue",
+      "url": "https://bibsoc.org.uk/wp-content/uploads/2016/11/GesteCatalogue.pdf#page=256",
+      "checked_on": "2026-12-04",
+      "query": "Inspect item R1, shelfmark C.5.1; the immediately following R2 is the separate volume on Numbers and Deuteronomy. VD16 B 2988, USTC 689758, BV012973903. Google Books identifies a corresponding 765-page 1532 item: https://books.google.com/books?id=BvvptDwK6o0C",
+      "edition": "Cologne, Iohannes Prael, March 1532. Genesis and Exodus are separate works in the same book."
+    },
+    {
+      "id": "glunz",
+      "title": "H. H. Glunz, History of the Vulgate in England",
+      "url": "https://gospelstudies.org.uk/medievalchurch/pdf/e-books/glunz_h-h/history-of-the-vulgate-in-england_glunz.pdf#page=117",
+      "checked_on": "2026-12-04",
+      "query": "Compare the English quotation and MGH Epp V, 394 reference on printed p.99 against Rabanus’s reply to Freculph.",
+      "edition": "Cambridge, 1933, p.99; one sentence."
+    }
+  ],
+  "catalogue_leads": [
+    {
+      "author": "Rabanus Maurus",
+      "title": "Commentaria in Genesim",
+      "token": "Gen",
+      "source_ids": [
+        "rb",
+        "bsb",
+        "migne",
+        "wroot",
+        "gee",
+        "1532",
+        "glunz"
+      ],
+      "bibliographic_locator": "RB 7021; Migne PL 107 cols.439–670; Clm 6260, Freising, c.860.",
+      "coverage_basis": "Four books with 20, 24, 28 and 18 chapters; Rabanus’s prefatory reply is a separate unit. The externally authored request precedes it.",
+      "identity_limit": "The spelling Hrabanus is the same person and work. The commentary historical PL 131 prints as Remigius is separate (the modern edition identifies Haimo); genuine Remigius also remains separate. Troyes 1557, ff.2–81, transmits a verse preface and a shorter explicit catalogued in RB 7021; neither is silently supplied to Migne.",
+      "rights_limit": "The 1864 physical printing and the medieval text are US public domain; the Gallica copy specifies separate French reuse terms. Wroot permits attribution reuse of its five modern source excerpts. The modern Gee and Glunz excerpts are bibliographic holdings only.",
+      "next_action": "Use the complete printed original and unit-specific decisions. Consult the native manuscript for variants and independently collate the Troyes prologue and the 1532 print for future edition-specific additions."
+    }
+  ],
+  "reconciliations": [
+    {
+      "prior_file": "2026-12-03-genesis-catalogues.json",
+      "prior_key": "lead:rabanus%20maurus/commentaria%20in%20genesim",
+      "author": "Rabanus Maurus",
+      "title": "Commentaria in Genesim",
+      "work_id": "work.rabanus-maurus.commentaria-in-genesim",
+      "reviewed_on": "2026-12-04",
+      "reason": "RB 7021 and the registered print and manuscript establish a single author and four-book work."
+    },
+    {
+      "prior_file": "2026-12-03-genesis-catalogues.json",
+      "prior_key": "lead:hrabanus%20maurus/commentary%20on%20genesis%20in%20four%20books",
+      "author": "Hrabanus Maurus",
+      "title": "Commentary on Genesis in Four Books",
+      "work_id": "work.rabanus-maurus.commentaria-in-genesim",
+      "reviewed_on": "2026-12-04",
+      "reason": "RB 7021 and the registered print and manuscript establish a single author and four-book work."
+    }
+  ],
+  "bound": "Bounded publisher and catalogue searches established five redistributable English excerpts and two historical English excerpt publications. The complete Latin facsimile is present; a fully proofread electronic transcript or complete English remains an acquisition opportunity."
+}

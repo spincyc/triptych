@@ -690,21 +690,14 @@ reason = "Expounds Christ's two Advents in XV.1-2 strictly from Mal 3:1b-2 ('the
 [[sources]]
 id = "bede-in-marcum-1-1-8"
 binding_index = 49
-binding_sha256 = "fc4f8b36e349794db9388ef2394765a7267c30f52e43b855e891e215f4dc8be9"
+binding_sha256 = "87a06fb93b8d99e6dbbbbfa232498938b0bd7075f716101c2e4a9e3761f99f99"
 source_id = "artifact.bede.in-marci-evangelium-expositio.2026-10-13-latin-wikisource-migne.latin-text-b8197766"
-source_fingerprint = "sha256:5faa0658dd17d4033de81f63ac4701d6ed12a0e188ab31e46d19f58eb115dbb7"
+source_fingerprint = "sha256:9e285d13912af5525a8cb174038628032d14538d9d7b2c3d2cfafc67661ad02a"
 locus = "In Marci Evangelium Expositio Book I on Mk 1:1-8 (lines 4-9)"
 relationship = "direct-exegesis"
-disposition = "deferred"
-scripture_extents = [
-  { token = "Mark", first_chapter = 1, first_verse = 1, last_chapter = 1, last_verse = 8 },
-]
-missing_criteria = [
-  "coordinated-work-locus-pattern-extension-beyond-mark-10",
-  "migne-pl-92-or-ccsl-120-facsimile-collation",
-  "verified-passage-registration",
-]
-reason = "Directly expounds Mk 1:1-8 (resolving Mk 1:2-3 Isaiah/Malachi attribution via in utraque sententia concordia, eodem tamen sensu, and uno spiritu locutos [singula esse omnium, et omnia singulorum], distinguishing John's baptism from Christ's Spirit-baptism, and expounding dress and shoe-latchet), but work.bede.in-marci-evangelium-expositio restricts locus_pattern to Mk 10 (altering work.toml would cascade pinned fingerprints) and the Wikisource/Migne text lacks PL 92/CCSL 120 facsimile collation."
+disposition = "admitted"
+reason = "Mark 1:1–3 and 1:4–8 have separate checked readings. Bede treats the prophetic ascription, baptism, John’s clothing and his relation to Christ, with earlier patristic material preserved in his compilation. The passage records locate the complete readings in the same bound Latin artifact. Their Scripture limits and separately credited English versions are recorded in the canonical Catena."
+passage_ids = ["passage.bede.in-marci-evangelium-expositio.2026-10-13-latin-wikisource-migne.mark-1-1-3", "passage.bede.in-marci-evangelium-expositio.2026-10-13-latin-wikisource-migne.mark-1-4-8"]
 
 [[sources]]
 id = "cyril-of-alexandria-comm-luke-sermons-10-11"

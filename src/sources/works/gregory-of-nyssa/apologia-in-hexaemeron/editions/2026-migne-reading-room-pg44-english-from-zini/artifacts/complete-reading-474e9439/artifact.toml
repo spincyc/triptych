@@ -1,0 +1,21 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.gregory-of-nyssa.apologia-in-hexaemeron.2026-migne-reading-room-pg44-english-from-zini.complete-reading-474e9439"
+edition_id = "edition.gregory-of-nyssa.apologia-in-hexaemeron.2026-migne-reading-room-pg44-english-from-zini"
+artifact_type = "checked-transcription"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+rights_basis = "English translation © 2026 Ramon Bongiovanni and contributors, CC BY 4.0. Migne Reading Room uses Claude (Anthropic) for its provisional English. https://www.mignereadingroom.org/about.html https://creativecommons.org/licenses/by/4.0/"
+rights_jurisdiction = "United States"
+provenance = "The provisional English faces Zini’s Latin column; it begins in col. 61 and ends in col. 123. The English facing the original Greek is a separately registered expression."
+retrieved = "2026-12-04"
+sha256 = "474e9439b5af64efa41cd930a31284dda8448ebee9502930cc9174d3d1390e55"
+byte_size = 91900
+path = "src/sources/works/gregory-of-nyssa/apologia-in-hexaemeron/editions/2026-migne-reading-room-pg44-english-from-zini/artifacts/complete-reading-474e9439/apologia.txt"
+indexable = true
+source_url = "https://www.mignereadingroom.org/PG/44/mt/migne_62/"
+derived_from = "artifact.gregory-of-nyssa.apologia-in-hexaemeron.2026-migne-reading-room-pg44-english-from-zini.source-blocks-239b60ca"
+transformation = "Select the relevant running text from the identified source; remove running furniture and separate editorial notes. Preserve published wording; normalize displayed whitespace and retain the identified edition’s boundaries."
+license = "CC-BY-4.0"
+encoding = "utf-8"

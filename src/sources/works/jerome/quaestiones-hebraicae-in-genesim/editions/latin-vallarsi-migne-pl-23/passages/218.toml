@@ -1,24 +1,16 @@
-schema = 1
+schema = 2
 record_type = "passage"
 id = "passage.jerome.quaestiones-hebraicae-in-genesim.latin-vallarsi-migne-pl-23.218"
 edition_id = "edition.jerome.quaestiones-hebraicae-in-genesim.latin-vallarsi-migne-pl-23"
-artifact_id = "artifact.jerome.quaestiones-hebraicae-in-genesim.latin-vallarsi-migne-pl-23.quaestiones-latin-text-9924ed7b"
+segment_id = "segment.jerome.quaestiones-hebraicae-in-genesim.latin-vallarsi-migne-pl-23.complete-work"
 artifact_sha256 = "9924ed7bec963237dde1f33fad5d6f46295fb1005602e59a95078d3297464f7e"
 locus = "218"
-states = ["cataloged", "acquired", "inspected"]
-context = "One quaestio of Jerome's Hebrew Questions as Migne prints it, headed 'VERS. 27.' and running to the next such heading, in 2 paragraphs, with the Hebrew and Greek words it compares."
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Genesis lemma and its source commentary.  PL 23 (1845), optical correspondence on scan leaf n508. https://archive.org/details/bim_early-english-books-1641-1700_patrologiae-cursus-completus-_1845_23/page/n508/mode/1up"
+verified_on = "2026-12-04"
+text = "(Vers. 27.) Benjamin lupus rapax, mane comedet adhuc, et ad vesperam dabit escam. Quam de Paulo apostolo manifestissima prophetia sit, omnibus patet, quod in adolescentia persecutus Ecclesiam, in senectute praedicator Evangelii fuerit, tamen in Hebraeo sic legitur: Benjamin lupus rapax, sive capiens, in matutino comedet praedam, et ad vesperam dividet spolia. Quod ita Hebraei edisserunt: Altare, in quo immolabantur hostiae, et victimarum sanguis ad basem illius fundebatur, in parte tribus Benjamin fuit. Hoc, inquiunt, ergo significat, quod sacerdotes mane immolant hostias, et ad vesperam dividunt ea, quae sibi a populo ex Lege collata sunt, lupum sanguinarium, lupum voracem super altaris interpretatione ponentes, et spoliorum divisionem super sacerdotibus, qui servientes altari, vivunt de altari."
 physical_line_ranges = [[222, 223]]
-text = """
-(Vers. 27.) Benjamin lupus rapax, mane comedet adhuc, et ad vesperam dabit escam.
-
-Quam de Paulo apostolo manifestissima prophetia sit, omnibus patet, quod in adolescentia persecutus Ecclesiam, in senectute praedicator Evangelii fuerit, tamen in Hebraeo sic legitur: Benjamin lupus rapax, sive capiens, in matutino comedet praedam, et ad vesperam dividet spolia. Quod ita Hebraei edisserunt: Altare, in quo immolabantur hostiae, et victimarum sanguis ad basem illius fundebatur, in parte tribus Benjamin fuit. Hoc, inquiunt, ergo significat, quod sacerdotes mane immolant hostias, et ad vesperam dividunt ea, quae sibi a populo ex Lege collata sunt, lupum sanguinarium, lupum voracem super altaris interpretatione ponentes, et spoliorum divisionem super sacerdotibus, qui servientes altari, vivunt de altari.\
-"""
 transcription_segments = [
-  { line = 222, text = """
-(Vers. 27.) Benjamin lupus rapax, mane comedet adhuc, et ad vesperam dabit escam.\
-""" },
-  { line = 223, text = """
-Quam de Paulo apostolo manifestissima prophetia sit, omnibus patet, quod in adolescentia persecutus Ecclesiam, in senectute praedicator Evangelii fuerit, tamen in Hebraeo sic legitur: Benjamin lupus rapax, sive capiens, in matutino comedet praedam, et ad vesperam dividet spolia. Quod ita Hebraei edisserunt: Altare, in quo immolabantur hostiae, et victimarum sanguis ad basem illius fundebatur, in parte tribus Benjamin fuit. Hoc, inquiunt, ergo significat, quod sacerdotes mane immolant hostias, et ad vesperam dividunt ea, quae sibi a populo ex Lege collata sunt, lupum sanguinarium, lupum voracem super altaris interpretatione ponentes, et spoliorum divisionem super sacerdotibus, qui servientes altari, vivunt de altari.\
-""" },
+  { line = 222, text = "(Vers. 27.) Benjamin lupus rapax, mane comedet adhuc, et ad vesperam dabit escam." },
+  { line = 223, text = "Quam de Paulo apostolo manifestissima prophetia sit, omnibus patet, quod in adolescentia persecutus Ecclesiam, in senectute praedicator Evangelii fuerit, tamen in Hebraeo sic legitur: Benjamin lupus rapax, sive capiens, in matutino comedet praedam, et ad vesperam dividet spolia. Quod ita Hebraei edisserunt: Altare, in quo immolabantur hostiae, et victimarum sanguis ad basem illius fundebatur, in parte tribus Benjamin fuit. Hoc, inquiunt, ergo significat, quod sacerdotes mane immolant hostias, et ad vesperam dividunt ea, quae sibi a populo ex Lege collata sunt, lupum sanguinarium, lupum voracem super altaris interpretatione ponentes, et spoliorum divisionem super sacerdotibus, qui servientes altari, vivunt de altari." },
 ]
-notes = "Acquired 2026-08-01 for the Genesis catena from the hashed Latin Wikisource export named above, fetched with curl and transcribed by a tracked script with no model anywhere in the path. Held in Latin only. Inspected against the transcription, not collated against Migne's printed column."

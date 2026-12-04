@@ -1,0 +1,20 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.john-chrysostom.homiliae-in-genesim.migne-reading-room-pg53-54-latin.homilies-1-67-94ff2ce4"
+edition_id = "edition.john-chrysostom.homiliae-in-genesim.migne-reading-room-pg53-54-latin"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "The Migne Greek and Latin text printed in 1862 is public domain. The Migne Reading Room explicitly identifies its Greek and Latin texts as public domain. https://mignereadingroom.org/about."
+rights_jurisdiction = "United States"
+provenance = "Complete delivery of the 67 individually numbered homilies, from the opening on fasting to the final doxology after Joseph’s death. The facing Latin is a historical translation whose translator has not been established from the print. Its English rendering is distinct from that made from the Greek columns. PG 53 PDF p.12 credits the Maurist recension to Bernard de Montfaucon and advertises a new translation where needed (nova interpretatione ubi opus erat); Migne revised the reprint. The imprint does not name an individual translator of these particular homilies. This credit identifies the historical Latin, independently of Oecolampadius’s explicitly credited 1523 version."
+retrieved = "2026-12-04"
+sha256 = "94ff2ce4c0127e46b11e8d523c85fc76880a654e393ba8fc973af341f2dd3318"
+byte_size = 1642054
+path = "src/sources/works/john-chrysostom/homiliae-in-genesim/editions/migne-reading-room-pg53-54-latin/artifacts/homilies-1-67-94ff2ce4/source.txt"
+indexable = true
+source_url = "https://mignereadingroom.org/PG/53/mt/"
+derived_from = "artifact.john-chrysostom.homiliae-in-genesim.migne-reading-room-pg53-54-latin.source-column-blocks-2a85993a"
+transformation = "Join the source blocks under their native headings, one homily per line. Normalize whitespace and column-end word divisions. Preserve the publisher’s wording and known defects."
+encoding = "utf-8"

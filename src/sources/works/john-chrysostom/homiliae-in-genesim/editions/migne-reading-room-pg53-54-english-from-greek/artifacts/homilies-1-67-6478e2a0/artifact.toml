@@ -1,0 +1,21 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.john-chrysostom.homiliae-in-genesim.migne-reading-room-pg53-54-english-from-greek.homilies-1-67-6478e2a0"
+edition_id = "edition.john-chrysostom.homiliae-in-genesim.migne-reading-room-pg53-54-english-from-greek"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+rights_basis = "Migne Reading Room, Ramon Bongiovanni and contributors, 2026. The provisional translations were produced with Claude (Anthropic) and are offered under Creative Commons Attribution 4.0, https://creativecommons.org/licenses/by/4.0/. Authoritative publisher notice https://mignereadingroom.org/about."
+rights_jurisdiction = "United States"
+provenance = "Complete delivery of the 67 individually numbered homilies, from the opening on fasting to the final doxology after Joseph’s death. The 67 ancient homilies and their numbered divisions are independent of the eight sermons printed after them. The publisher skipped the Greek column PG 53:198 and its English. Homily XXIII remains excerpted relative to the historical print."
+retrieved = "2026-12-04"
+sha256 = "6478e2a08414d9e15e9858c29af1e83202bdc4bdb9f0d74ae633c4649bf32f6a"
+byte_size = 1948708
+path = "src/sources/works/john-chrysostom/homiliae-in-genesim/editions/migne-reading-room-pg53-54-english-from-greek/artifacts/homilies-1-67-6478e2a0/source.txt"
+indexable = true
+source_url = "https://mignereadingroom.org/PG/53/mt/"
+derived_from = "artifact.john-chrysostom.homiliae-in-genesim.migne-reading-room-pg53-54-english-from-greek.source-column-blocks-cb5d3a30"
+transformation = "Join the source blocks under their native headings, one homily per line. Normalize whitespace and column-end word divisions. Preserve the publisher’s wording and known defects."
+encoding = "utf-8"
+license = "CC-BY-4.0"

@@ -1,0 +1,20 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.gregory-of-nyssa.apologia-in-hexaemeron.mccambly-lectio-divina.complete-reading-8ce16dc4"
+edition_id = "edition.gregory-of-nyssa.apologia-in-hexaemeron.mccambly-lectio-divina"
+artifact_type = "checked-transcription"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "Richard McCambly OCSO states that material on his site is not subject to copyright and says contact would be appreciated. The site lists Hexaemeron among his translations. https://www.lectio-divina.org/index.php"
+rights_jurisdiction = "United States"
+provenance = "Complete 22-page translation published under Hexaemeron on the author’s Lectio Divina site. McCambly cites PG 44 (1858) cols. 61–124. Physical page numbers and three editorial footnotes are outside the normalized running translation. Bracketed citations belong to this translation."
+retrieved = "2026-12-04"
+sha256 = "8ce16dc413a9e09de62a64815929cc3856345c4b2c975f64d624821db3230459"
+byte_size = 79729
+path = "src/sources/works/gregory-of-nyssa/apologia-in-hexaemeron/editions/mccambly-lectio-divina/artifacts/complete-reading-8ce16dc4/apologia.txt"
+indexable = true
+source_url = "https://www.lectio-divina.org/images/nyssa/Hexaemeron.pdf"
+derived_from = "artifact.gregory-of-nyssa.apologia-in-hexaemeron.mccambly-lectio-divina.complete-delivery-24172c55"
+transformation = "Select the relevant running text from the identified source; remove running furniture and separate editorial notes. Preserve published wording; normalize displayed whitespace and retain the identified edition’s boundaries."
+encoding = "utf-8"

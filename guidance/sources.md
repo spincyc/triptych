@@ -847,7 +847,11 @@ Who an author is, as the Church has judged him, is recorded once, in
 closed set (Father, Doctor, saint, Blessed, Venerable, Servant of God,
 ecclesiastical writer, historian, outside Catholic communion), the act or
 convention it rests on, and the sources that basis was read from. A censure
-records the body, the year and the point. Locus rows, harvest tags and study
+records the body, the year and the point. When a historical attribution survives
+in a published work identifier, the reviewed author can claim that exact work
+with a `work_attributions` entry. Its `work_id`, `basis`, and scholarly
+`source` document the correction. The work record must name that author.
+Other titles under the historical namespace keep their own attribution. Locus rows, harvest tags and study
 records point to the registry and never restate it; the commentary harvest's
 `role` stays a model's lead data. `commentary-work-index standing` validates the
 registry and `make check-sources` runs it. The check refuses a basis that cites

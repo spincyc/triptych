@@ -362,15 +362,14 @@ passage_ids = ["passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-
 [[sources]]
 id = "bede-mark-one"
 binding_index = 25
-binding_sha256 = "8d8f1b35b112b18635aac109f866349bd3c69bd84882a0ec215c5bae47c6ec11"
+binding_sha256 = "30b708ac100b0b902e329eabb929c81b5ced7a5fda08ae08ef41decf10e51afa"
 source_id = "artifact.bede.in-marci-evangelium-expositio.2026-10-13-latin-wikisource-migne.latin-text-b8197766"
 locus = "In Marci evangelium expositio I, comments on Mark 1:1–8, physical lines 4–9"
 relationship = "direct-exegesis"
-disposition = "deferred"
-reason = "This continuous Latin transcription retains Bede’s gathered commentary. The current work’s machine-checked locus grammar covers Mark 10 only; the historic PL 92 scan used for Mark 10 did not establish these opening paragraphs."
-source_fingerprint = "sha256:5faa0658dd17d4033de81f63ac4701d6ed12a0e188ab31e46d19f58eb115dbb7"
-scripture_extents = [{ token = "Mark", first_chapter = 1, first_verse = 1, last_chapter = 1, last_verse = 8 }]
-missing_criteria = ["native-locus-grammar", "print-passage-collation"]
+disposition = "admitted"
+reason = "Mark 1:1–3 and 1:4–8 have separate checked readings. Bede treats the prophetic ascription, baptism, John’s clothing and his relation to Christ, with earlier patristic material preserved in his compilation. The passage records locate the complete readings in the same bound Latin artifact. Their Scripture limits and separately credited English versions are recorded in the canonical Catena."
+source_fingerprint = "sha256:9e285d13912af5525a8cb174038628032d14538d9d7b2c3d2cfafc67661ad02a"
+passage_ids = ["passage.bede.in-marci-evangelium-expositio.2026-10-13-latin-wikisource-migne.mark-1-1-3", "passage.bede.in-marci-evangelium-expositio.2026-10-13-latin-wikisource-migne.mark-1-4-8"]
 
 [[sources]]
 id = "augustine-city-xx-eighteen-dods"

@@ -5,15 +5,10 @@ edition_id = "edition.bede.in-principium-genesis.latin-migne-pl-91"
 artifact_id = "artifact.bede.in-principium-genesis.latin-migne-pl-91.bede-genesis-latin-text-dac5a6e2"
 artifact_sha256 = "dac5a6e2b5845552a4e47eb0a633f32ba3ef4dfae06d967b1991c05561cfe667"
 locus = "3.2"
-states = ["cataloged", "acquired", "inspected"]
-context = "One lemma of Bede's commentary with the exposition Migne prints under it, in 1 paragraph."
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Bede, 3.2. PL 91 (Paris 1850), one-based facsimile pp. 60–60; the independent 1862 impression has the passage on pp. 62–62. https://archive.org/download/bim_early-english-books-1641-1700_1850_91/bim_early-english-books-1641-1700_1850_91.pdf#page=60"
 physical_line_ranges = [[222, 222]]
-text = """
-Porro filii Gomer Aschenez et Riphath et Thogorma. Aschenez Sarmatae quos Graeci Riginos vocant. Rifath Paflagones, Thogorma Phryges.\
-"""
-transcription_segments = [
-  { line = 222, text = """
-Porro filii Gomer Aschenez et Riphath et Thogorma. Aschenez Sarmatae quos Graeci Riginos vocant. Rifath Paflagones, Thogorma Phryges.\
-""" },
-]
-notes = "Acquired 2026-08-01 for the Genesis catena from the hashed Latin Wikisource export named above, fetched with curl and transcribed by a tracked script with no model anywhere in the path. Held in Latin only. Inspected against the transcription, not collated against Migne's printed column."
+text = "Porro filii Gomer Aschenez et Riphath et Thogorma. Aschenez Sarmatae quos Graeci Riginos vocant. Rifath Paflagones, Thogorma Phryges."
+transcription_segments = [{"line" = 222, "text" = "Porro filii Gomer Aschenez et Riphath et Thogorma. Aschenez Sarmatae quos Graeci Riginos vocant. Rifath Paflagones, Thogorma Phryges."}]
+notes = "Text of the identified Latin digital witness, checked for passage identity and boundaries against the 1850 and 1862 printed impressions. The keyed spelling and punctuation are retained, including occasional transcription errors. https://archive.org/download/patrologiaecur91mign/patrologiaecur91mign.pdf#page=62"
+verified_on = "2026-12-03"

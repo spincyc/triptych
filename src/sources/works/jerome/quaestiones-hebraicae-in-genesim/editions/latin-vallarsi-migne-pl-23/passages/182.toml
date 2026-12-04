@@ -1,19 +1,15 @@
-schema = 1
+schema = 2
 record_type = "passage"
 id = "passage.jerome.quaestiones-hebraicae-in-genesim.latin-vallarsi-migne-pl-23.182"
 edition_id = "edition.jerome.quaestiones-hebraicae-in-genesim.latin-vallarsi-migne-pl-23"
-artifact_id = "artifact.jerome.quaestiones-hebraicae-in-genesim.latin-vallarsi-migne-pl-23.quaestiones-latin-text-9924ed7b"
+segment_id = "segment.jerome.quaestiones-hebraicae-in-genesim.latin-vallarsi-migne-pl-23.complete-work"
 artifact_sha256 = "9924ed7bec963237dde1f33fad5d6f46295fb1005602e59a95078d3297464f7e"
 locus = "182"
-states = ["cataloged", "acquired", "inspected"]
-context = "One quaestio of Jerome's Hebrew Questions as Migne prints it, headed 'VERS. 29.' and running to the next such heading, in 1 paragraph, with the Hebrew and Greek words it compares."
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Genesis lemma and its source commentary.  PL 23 (1845), optical correspondence on scan leaf n501. https://archive.org/details/bim_early-english-books-1641-1700_patrologiae-cursus-completus-_1845_23/page/n501/mode/1up"
+verified_on = "2026-12-04"
+text = "(Vers. 29.) Et ecce egressus est frater ejus, et dixit, ut quid divisa est propter te maceria? Et vocavit nomen ejus Phares. Pro maceria, divisionem Aquila et Symmachus transtulerunt, quod Hebraice dicitur, PHARES (פרץ). Ab eo igitur, quod diviserit membranulam secundarum [Al. secundinarum], divisionis nomen accepit. Unde et Pharisaei, qui se quasi justos a populo separaverant, divisi appellabantur."
 physical_line_ranges = [[186, 186]]
-text = """
-(Vers. 29.) Et ecce egressus est frater ejus, et dixit, ut quid divisa est propter te maceria? Et vocavit nomen ejus Phares. Pro maceria, divisionem Aquila et Symmachus transtulerunt, quod Hebraice dicitur, PHARES (פרץ). Ab eo igitur, quod diviserit membranulam secundarum [Al. secundinarum], divisionis nomen accepit. Unde et Pharisaei, qui se quasi justos a populo separaverant, divisi appellabantur.\
-"""
 transcription_segments = [
-  { line = 186, text = """
-(Vers. 29.) Et ecce egressus est frater ejus, et dixit, ut quid divisa est propter te maceria? Et vocavit nomen ejus Phares. Pro maceria, divisionem Aquila et Symmachus transtulerunt, quod Hebraice dicitur, PHARES (פרץ). Ab eo igitur, quod diviserit membranulam secundarum [Al. secundinarum], divisionis nomen accepit. Unde et Pharisaei, qui se quasi justos a populo separaverant, divisi appellabantur.\
-""" },
+  { line = 186, text = "(Vers. 29.) Et ecce egressus est frater ejus, et dixit, ut quid divisa est propter te maceria? Et vocavit nomen ejus Phares. Pro maceria, divisionem Aquila et Symmachus transtulerunt, quod Hebraice dicitur, PHARES (פרץ). Ab eo igitur, quod diviserit membranulam secundarum [Al. secundinarum], divisionis nomen accepit. Unde et Pharisaei, qui se quasi justos a populo separaverant, divisi appellabantur." },
 ]
-notes = "Acquired 2026-08-01 for the Genesis catena from the hashed Latin Wikisource export named above, fetched with curl and transcribed by a tracked script with no model anywhere in the path. Held in Latin only. Inspected against the transcription, not collated against Migne's printed column."

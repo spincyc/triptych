@@ -5,8 +5,9 @@ edition_id = "edition.remigius-of-auxerre.commentarius-in-genesim.latin-migne-pl
 artifact_id = "artifact.remigius-of-auxerre.commentarius-in-genesim.latin-migne-pl-131.remigius-latin-text-8c3d9117"
 artifact_sha256 = "8c3d91171ce4994fa2253817968f476367ceaf99a2f9f7afbdb9f1fcfd20b1c6"
 locus = "17.8"
-states = ["cataloged", "acquired", "inspected"]
-context = "One gloss of Remigius's commentary as Migne prints it, headed 'VERS. 21.' and running to the next such heading, in 2 paragraphs."
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-04"
+context = "One gloss of Haimo’s commentary as Migne prints it, headed 'VERS. 21.' and running to the next such heading, in 2 paragraphs."
 physical_line_ranges = [[220, 221]]
 text = """
 Vers. 21. Pactum meum statuam cum Isaac. Quia misericordia et gratia ejus in populo est Christiano.
@@ -21,4 +22,4 @@ Vers. 21. Pactum meum statuam cum Isaac. Quia misericordia et gratia ejus in pop
 Vers 23. Circumcidit Ismaelem et cunctos mares. Quaeri potest, si mares circumcisione salvabantur, feminae quomodo salvabantur, quae non circumcidebantur? Utique fide et hostiarum oblatione, quomodo et per ante dictum praeceptum circumcisionis sancti homines mundabantur, juxta quod Paulus | dicit: fide purificans corda (Act. X, 9).\
 """ },
 ]
-notes = "Acquired 2026-08-01 for the Genesis catena from the hashed Latin Wikisource export named above, fetched with curl and transcribed by a tracked script with no model anywhere in the path. Held in Latin only. Inspected against the transcription, not collated against Migne's printed column."
+notes = "Exact keyed text and line range checked against the retained Wikisource transcription. Print location checked in PL 131, Garnier 1884, PDF p. 51 (https://archive.org/download/patrologiaecursu0131mign/patrologiaecursu0131mign.pdf#page=51). The collation report records separate physical and optical evidence for this unit. Historical names and spellings in the source text are preserved."

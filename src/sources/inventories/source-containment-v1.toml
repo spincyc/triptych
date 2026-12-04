@@ -356,9 +356,10 @@ basis = "Container description: 'In Joannis Evangelium tractatus CXXIV (col. 137
 [[containers.constituents]]
 author = "Augustine of Hippo"
 title = "In epistolam Iohannis ad Parthos tractatus decem"
+work_id = "work.augustine.in-epistulam-iohannis-ad-parthos-tractatus-decem"
 whole = true
-locator = "cols. 1977-2062"
-basis = "Container description: 'In Epistolam Joannis ad Parthos tractatus X (col. 1977)', the next work at col. 2063."
+locator = "PL 35, cols.1977–2062; physical PDF pp.338–380."
+basis = "The complete prologue and ten surviving sermons end with the lacuna after X.10, before the Pauline exposition."
 
 [[containers.constituents]]
 author = "Augustine of Hippo"
@@ -417,6 +418,14 @@ work_id = "work.jerome.commentariorum-in-epistolam-ad-galatas"
 whole = true
 locator = "cols. 307-438D"
 basis = "edition.jerome.commentariorum-in-epistolam-ad-galatas.vallarsi-migne-pl26-1845, 'Vallarsi text reprinted in Patrologia Latina 26'; its DCO artifact notes: 'Complete work ... covering PL 26, cols. 307-438D'."
+
+[[containers.constituents]]
+author = "Jerome"
+title = "Commentariorum in Epistolam ad Ephesios libri tres"
+work_id = "work.jerome.commentariorum-in-epistolam-ad-ephesios"
+whole = true
+locator = "Paris 1845, PL 26, cols. 439A–554D, PDF pp. 227–284."
+basis = "New work title and Prologus at https://archive.org/details/patrologiaecurs240unkngoog/page/n226/mode/1up. The final in incorruptione ends on n283, and n284 begins Titus. The existing complete Harvard Google Books PDF, artifact.jacques-paul-migne.patrologia-latina-volume-26.paris-1845.internet-archive-google-pdf-0d889bd6, controls the verified Ephesians segment."
 
 [[containers]]
 id = "work.jacques-paul-migne.patrologia-latina-volume-24"
@@ -506,22 +515,29 @@ basis = "Container description ('containing the commentaries on Luke'); its OCR 
 author = "Bede the Venerable"
 title = "Expositio Actuum Apostolorum"
 whole = true
-locator = "the Liber retractationis stands at cols. 1025-1026 (leaf n521)"
-basis = "Container description ('the commentaries ... on Acts'); leaf ia-leaf-n521-0039807e carries PL 92 cols. 1025-1026 'under the running head of Bede's Liber retractationis in Actus apostolorum'. The index's alias group for this title includes 'retractatio in actus apostolorum', so both are listed under this one name."
+locator = "PL 92, cols. 937–996"
+basis = "Heiligenkreuz, Cod. 237, ff. 1r–56v (https://www.scriptoria.at/msdesc/AT3500/AT3500-237.pdf), identifies this independent work and gives the corresponding PL print range. The complete PL 92 host includes its columns."
+
+[[containers.constituents]]
+author = "Bede the Venerable"
+title = "Retractatio in Actus Apostolorum"
+whole = true
+locator = "PL 92, cols. 995–1032, including Harvard leaf n521 at cols. 1025–1026"
+basis = "Heiligenkreuz, Cod. 237, ff. 63r–98v, gives the separate Retractatio and its PL range. The stored PL 92 leaf ia-leaf-n521-0039807e bears the running title Liber retractationis; this image witnesses the later work specifically."
 
 [[containers.constituents]]
 author = "Bede"
 title = "Expositio Actuum Apostolorum"
 whole = true
-locator = "as above: the index lists the same work under both of Bede's spellings"
-basis = "Same work and evidence as the preceding row; repeated because the index carries it under 'Bede' as well as 'Bede the Venerable' and discover joins on the exact spelling."
+locator = "PL 92, cols. 937–996"
+basis = "Heiligenkreuz, Cod. 237, ff. 1r–56v (https://www.scriptoria.at/msdesc/AT3500/AT3500-237.pdf), identifies this independent work and gives the corresponding PL print range. The complete PL 92 host includes its columns."
 
 [[containers]]
 id = "work.jacques-paul-migne.patrologia-latina-volume-93"
 manifest_sha256 = "2130410cdbf730e4c9a2994dab3aa86efd0a944fe006cbbf542f20b9bd46a488"
 status = "partial"
 basis = "Work description, read off the volume's Elenchus (PDF p. 8, read on the image 2026-11-30): among Bede's genuine exegetical works, the exposition of the seven catholic epistles from col. 9 and the Explanatio Apocalypsis from col. 129; under Dubia et spuria, De sex dierum creatione, the Quaestiones on the Pentateuch, Joshua, Judges, Ruth and Kings, Variae quaestiones, De Psalmorum libro exegesis and shorter pieces, cols. 207-1129. Segment segment.bede.in-epistolas-septem-catholicas.1862-migne-pl-93.pl93-columns-9-130 points into the volume's scan."
-unresolved = "The works the Elenchus prints as Dubia et spuria (cols. 207-1129) are not matched to library records or to the commentary index here; the volume itself disputes their authorship. The Explanatio Apocalypsis constituent's extent was not collated beyond its opening on col. 129."
+unresolved = "The works in the following Dubia et spuria division, cols.207–1129, remain individually unverified."
 
 [[containers.constituents]]
 author = "Bede the Venerable"
@@ -543,15 +559,19 @@ basis = "Same work and evidence as the preceding row; repeated because the index
 author = "Bede the Venerable"
 title = "Expositio Apocalypseos"
 work_id = "work.bede.explanatio-apocalypsis"
-locator = "PL 93 from col. 129 (PDF p. 69)"
-basis = "Elenchus: Explanatio Apocalypsis, col. 129; the page image of PDF p. 69 shows its heading and the Epistola ad Eusebium below the close of Jude. The library record work.bede.explanatio-apocalypsis carries the same title and describes the same three-book commentary; the Elenchus's Ordo rerum divides it into three books. The index names the work 'Expositio Apocalypseos'."
+locator = "PL 93, cols.129–206, PDF pp.69–107; the epistle to Eusebius opens below Jude and Apocalypse 22:21 closes on col.206."
+basis = "The same three-book work appears under both historical Bede name forms. The distinct following PDF p.108 opens the Dubia et spuria. The PL endpoint is Cum omnibus vobis. Amen; Giles and Marshall carry an additional petition. https://archive.org/details/patrologiaecur93mign/page/n106/mode/1up"
+whole = true
+
 
 [[containers.constituents]]
 author = "Bede"
 title = "Expositio Apocalypseos"
 work_id = "work.bede.explanatio-apocalypsis"
-locator = "as above: the index lists the same work under both of Bede's spellings"
-basis = "Same work and evidence as the preceding row; repeated because the index carries it under 'Bede' as well as 'Bede the Venerable'."
+locator = "PL 93, cols.129–206, PDF pp.69–107; the epistle to Eusebius opens below Jude and Apocalypse 22:21 closes on col.206."
+basis = "The same three-book work appears under both historical Bede name forms. The distinct following PDF p.108 opens the Dubia et spuria. The PL endpoint is Cum omnibus vobis. Amen; Giles and Marshall carry an additional petition. https://archive.org/details/patrologiaecur93mign/page/n106/mode/1up"
+whole = true
+
 
 [[containers]]
 id = "work.jacques-paul-migne.patrologia-latina-volume-105"
@@ -708,6 +728,15 @@ basis = "Segment segment.basil-of-caesarea.homilia-in-psalmum-33.1860-migne-pg29
 # Containers: collected works of Aquinas and Bonaventure
 # ---------------------------------------------------------------------------
 
+[[containers.constituents]]
+author = "Basil of Caesarea"
+title = "Homiliae in Hexaemeron"
+work_id = "work.basil-of-caesarea.homiliae-in-hexaemeron"
+whole = true
+locator = "edition.jacques-paul-migne.patrologia-graeca-volume-29.1857-paris, one-based PDF pp. 400–502."
+basis = "The volume identifies this work as Nine homilies on the Hexaemeron. Edition-specific constituent checked in the identified historical facsimile artifact.jacques-paul-migne.patrologia-graeca-volume-29.1857-paris.ia-pdf-d51d585b; exact bytes and opening/closure are registered in this work’s segment. https://archive.org/download/bim_early-english-books-1641-1700_1857_29/bim_early-english-books-1641-1700_1857_29.pdf#page=502"
+
+
 [[containers]]
 id = "work.thomas-aquinas.opera-editio-altera-veneta-tomus-3"
 manifest_sha256 = "231cbb47f1878df5d99fc44de0eb67f9ae6f08cbc5c9bcbad5ce3b26c35b59a1"
@@ -769,7 +798,7 @@ id = "work.thomas-aquinas.in-omnes-pauli-epistolas-commentaria"
 manifest_sha256 = "06bb6a660ea3e7d48fdfbf5c8bf685c8818454bc089eed657ae701e2449420cb"
 status = "partial"
 basis = "Description: 'Collected Latin commentaries on the Pauline epistles, published in multiple volumes; an acquired volume is not the complete collection.' Edition notes: 'Volume II begins with 2 Corinthians and contains Ephesians.'"
-unresolved = "Only volume II is held, and its contents beyond 2 Corinthians, Ephesians and Philippians are not enumerated in the record."
+unresolved = "The remaining Pauline constituents in the separately held second volumes of the 1857 and 1929 editions require their own verification."
 
 [[containers.constituents]]
 author = "Thomas Aquinas"
@@ -793,6 +822,38 @@ work_id = "work.thomas-aquinas.super-philippenses"
 scripture = ["Philippians"]
 locator = "printed pp. 397-399 hold the exposition of 4:4-7; OCR physical lines 38407-42832"
 basis = "The retained volume OCR (book-ocr-2b7b11dc) prints the title, the prologue and chapters 1-4, ending at the Colossians title. Segment segment.thomas-aquinas.super-philippenses.dessain-volume-2-1857.philippians-4-4-7-checked-text bounds the part that was read."
+
+[[containers.constituents]]
+author = "Thomas Aquinas"
+title = "Super Epistolam B. Pauli ad Colossenses lectura"
+work_id = "work.thomas-aquinas.super-colossenses"
+whole = true
+locator = "Marietti Turin 1929, volume II, printed pp. 113–145, PDF pp. 121–153. Prologue and 15 lectiones; the separate Thessalonians commentary begins on p. 146."
+basis = "The full seventh Turin 1929 edition was hashed from the institutional facsimile and its Colossians constituent checked against its actual opening, closing, and all 68 editorial paragraph groups. This edition preserves the explanation at 3:12–15a missing from the separately held 1857 Dessain impression. artifact.thomas-aquinas.in-omnes-pauli-epistolas-commentaria.1929-marietti-volume-2.ia-facsimile-cf159807."
+
+[[containers.constituents]]
+author = "Thomas Aquinas"
+title = "Super Epistolam ad Thessalonicenses I lectura"
+work_id = "work.thomas-aquinas.super-primum-ad-thessalonicenses"
+whole = true
+locator = "Dessain III (1858), pp. 5–33, PDF 12–40; Marietti II (1929), pp. 146–167, PDF 154–175."
+basis = "Independent title, prologue, five chapters and ending in two editions of the Pauline commentaries. Each print has its own constituent segment: segment.thomas-aquinas.super-primum-ad-thessalonicenses.1858-dessain.constituent and segment.thomas-aquinas.super-primum-ad-thessalonicenses.1929-marietti.complete-constituent."
+
+[[containers.constituents]]
+author = "Thomas Aquinas"
+title = "Super Epistolam ad Thessalonicenses II lectura"
+work_id = "work.thomas-aquinas.super-secundum-ad-thessalonicenses"
+whole = true
+locator = "Liège 1858, Dessain volume III only, pp. 34–53."
+basis = "The California copy X1M7AQAAMAAJ preserves all twenty actual pages. The same print in the Oxford carrier artifact.thomas-aquinas.in-omnes-pauli-epistolas-commentaria.1858-dessain-volume-3.oxford-ia-facsimile-34341a23 starts on PDF p. 41 and ends on p. 58, but that copy lacks pp. 48–49. https://books.google.com/books?id=X1M7AQAAMAAJ&pg=PA34"
+
+[[containers.constituents]]
+author = "Thomas Aquinas"
+title = "Super Epistolam ad Timotheum II lectura"
+work_id = "work.thomas-aquinas.super-secundam-ad-timotheum"
+whole = true
+locator = "Marietti 1929, II, printed 230–258 (PDF 238–266); Dessain 1858, III, printed 116–154 (Oxford PDF 119–157, some cropped columns)."
+basis = "Marietti’s separate prologue and fourteen lectiones close before Titus on PDF p.267. The complete Oxford Dessain publication file was independently hashed and shows cropped words on its right columns, including the prologue and closing leaf. artifact.thomas-aquinas.in-omnes-pauli-epistolas-commentaria.1929-marietti-volume-2.ia-facsimile-cf159807."
 
 [[containers]]
 id = "work.bonaventure.opera-omnia-quaracchi"
@@ -830,7 +891,7 @@ id = "work.nicene-and-post-nicene-fathers.series-1-volume-1"
 manifest_sha256 = "6bda4d2d00c13091823a8f3f08c2a23b90c0f52b2bd1fb93c744f3228ec30010"
 status = "partial"
 basis = "Description: 'containing Augustine's Confessions and a selection of his letters in English'. edition.augustine.epistula-55.english-npnf1-1-new-advent-web-2026-09-05 cites this volume."
-unresolved = "The selected letters are not enumerated beyond Epistulae 55 and 130. A complete CCEL electronic witness acquired 2026-10-13 is now retained, with the Confessions separately bounded; no specific facsimile printing identity is asserted."
+unresolved = "The selected letters are not enumerated beyond Epistulae 55, 130, and 167. A complete CCEL electronic witness acquired 2026-10-13 is now retained, with the Confessions separately bounded; no specific facsimile printing identity is asserted."
 
 [[containers.constituents]]
 author = "Augustine of Hippo"
@@ -855,6 +916,14 @@ work_id = "work.augustine.epistula-130"
 whole = true
 locator = "CCEL NPNF I/1 acquired 2026-10-13, physical lines 43125–44102"
 basis = "Segment segment.augustine.epistula-130.ccel-web-2026-10-13.letter."
+
+[[containers.constituents]]
+author = "Augustine of Hippo"
+title = "Epistula 167 ad Hieronymum de sententia Iacobi apostoli"
+work_id = "work.augustine.epistula-167"
+whole = true
+locator = "Cunningham, Letter CLXVII, CCEL physical lines 50038–50564."
+basis = "The 1886 edition credits the later letters to J. G. Cunningham. The letter has 21 numbered sections in five editorial chapters. Its source notes and subsequent Letter CLXIX follow the conclusion."
 
 [[containers]]
 id = "work.nicene-and-post-nicene-fathers.series-1-volume-2"
@@ -962,8 +1031,10 @@ basis = "Description; segment for Tractate XLVII; the work's own NPNF1-7 edition
 [[containers.constituents]]
 author = "Augustine of Hippo"
 title = "In epistolam Iohannis ad Parthos tractatus decem"
+work_id = "work.augustine.in-epistulam-iohannis-ad-parthos-tractatus-decem"
 whole = true
-basis = "Description: 'the Homilies on the First Epistle of John', a title the index's alias group for this work lists."
+locator = "CCEL physical lines 37492–43619, with intervening lessons and notes."
+basis = "The constituent title credits Henry Browne, revised by Joseph H. Myers. The material following the manuscript break is a separately marked editorial supplement."
 
 [[containers.constituents]]
 author = "Augustine of Hippo"
@@ -1009,7 +1080,7 @@ author = "John Chrysostom"
 title = "Homiliae in Acta Apostolorum"
 work_id = "work.john-chrysostom.homilies-on-acts"
 whole = true
-basis = "Edition title; segment for Homily XXXV."
+basis = "NPNF I.11 gives the whole series of 55 homilies, from Homily I at CCEL line 531 through the editorial note ending at line 30994; Romans begins at line 30997. The constituent title names J. Walker, J. Sheppard and H. Browne, with George B. Stevens as reviser."
 
 [[containers.constituents]]
 author = "John Chrysostom"
@@ -1029,62 +1100,107 @@ author = "John Chrysostom"
 title = "Homiliae in epistulam i ad Corinthios"
 work_id = "work.john-chrysostom.homilies-on-first-corinthians"
 whole = true
-locator = "Homily XXIV at printed pp. 138-143"
-basis = "Edition title; facsimile notes."
+locator = "Homily XXIV at printed pp. 138-143 The complete constituent runs from the Argument to the close of Homily XLIV, CCEL text lines 260–24237."
+basis = "Edition title; facsimile notes. The edition credits Hubert Kestell Cornish and John Medley as its translators for the first epistle, with NPNF revision by Talbot W. Chambers."
 
 [[containers.constituents]]
 author = "John Chrysostom"
 title = "Homiliae in Epistulam II ad Corinthios"
+work_id = "work.john-chrysostom.homilies-on-second-corinthians"
 whole = true
-basis = "Edition title: 'Homilies on the Epistles of Paul to the Corinthians'; the index's alias group for this work lists 'homilies on the second epistle to the corinthians'."
+basis = "Edition title: 'Homilies on the Epistles of Paul to the Corinthians'; the index's alias group for this work lists 'homilies on the second epistle to the corinthians'. The NPNF I.12 historical English contains the complete second series. Homilies I–XXX were checked between the separate second-letter title and volume index. The Oxford prefatory notice names J. Ashworth, and the NPNF title credits Talbot W. Chambers with revision."
 
 [[containers]]
 id = "work.nicene-and-post-nicene-fathers.series-1-volume-13"
 manifest_sha256 = "3b9fcf5867eac27bc6875c69dcb8d5599aa1881228cb2bc28fdacfb5e5417f88"
 status = "partial"
 basis = "Edition title: 'NPNF1-13: Saint Chrysostom, Pauline commentaries'; artifact notes: 'collected Pauline commentaries'. Segments for Ephesians and Philippians; editions of Galatians and Colossians cite this volume; the Ephesians segment's context names 'the following Philippians/Colossians/Thessalonians section'."
-unresolved = "The record does not name the commentaries on Timothy, Titus or Philemon; they are not listed."
+unresolved = "Other constituents in the Pastoral epistles and Philemon require their own work and edition boundaries."
+
+[[containers.constituents]]
+author = "John Chrysostom"
+title = "Commentarius in epistulam ad Galatas"
+work_id = "work.john-chrysostom.in-epistulam-ad-galatas-commentarius"
+whole = true
+basis = "edition.john-chrysostom.commentary-on-galatians.english-npnf1-13-new-advent-web-2026-09-05 cites this volume. The complete constituent begins with chapter I at CCEL line 357; chapter VI closes at 4865 before Ephesians. Newman’s preface identifies an anonymous Oxford translator, with later revision by Gross Alexander."
 
 [[containers.constituents]]
 author = "John Chrysostom"
 title = "Commentarius in epistulam ad Galatas"
 work_id = "work.john-chrysostom.commentary-on-galatians"
-whole = true
-basis = "edition.john-chrysostom.commentary-on-galatians.english-npnf1-13-new-advent-web-2026-09-05 cites this volume."
+whole = false
+locator = "Chapter III, CCEL lines 2519–3213, including the chapter heading and notes. Chapter IV begins at line 3216."
+basis = "The existing chapter-3 segment belongs to this historical catalogue record. Its source and text coincide with chapter III of the complete commentary entered immediately above under its canonical work ID."
 
 [[containers.constituents]]
 author = "John Chrysostom"
 title = "Homiliae in Epistulam ad Ephesios"
 work_id = "work.john-chrysostom.homilies-on-ephesians"
 whole = true
-basis = "Segment segment.john-chrysostom.homilies-on-ephesians.english-npnf13-ccel-web-2026-09-05.complete-commentary: 'Chrysostom's Ephesians argument and Homilies I-XXIV'."
+basis = "Segment segment.john-chrysostom.homilies-on-ephesians.english-npnf13-ccel-web-2026-09-05.complete-commentary: 'Chrysostom's Ephesians argument and Homilies I-XXIV'. The complete English Argument and Homilies I–XXIV finish at physical line 16475. J. H. Newman explicitly credits the Oxford Ephesians translation to William John Copeland. Gross Alexander revised the American NPNF volume."
 
 [[containers.constituents]]
 author = "John Chrysostom"
 title = "Homiliae in epistulam ad Philippenses"
 work_id = "work.john-chrysostom.homilies-on-philippians"
-locator = "Homilies III-IV and XIV bounded by segments"
-basis = "Segments segment.john-chrysostom.homilies-on-philippians.ccel-web-2026-09-17.homilies-3-4 and segment.john-chrysostom.homilies-on-philippians.ccel-web-2026-09-17.homily-14; the Ephesians segment's context."
+whole = true
+locator = "Complete introductory discourse and Homilies I–XV, CCEL physical lines 16592–23052."
+basis = "The full English constituent is bounded by segment.john-chrysostom.homilies-on-philippians.ccel-web-2026-09-17.complete-homilies; the earlier segments for III–IV and XIV remain authenticated. The Oxford prefatory credit and the NPNF revision notice identify Cotton and Broadus."
 
 [[containers.constituents]]
 author = "John Chrysostom"
 title = "Homiliae in epistulam ad Colossenses"
 work_id = "work.john-chrysostom.homilies-on-colossians"
 locator = "in the section following Ephesians"
-basis = "edition.john-chrysostom.homilies-on-colossians.english-npnf1-13-new-advent-web-2026-07-29 cites this volume; the Ephesians segment's context."
+basis = "edition.john-chrysostom.homilies-on-colossians.english-npnf1-13-new-advent-web-2026-07-29 cites this volume; the Ephesians segment's context. The complete Colossians Homilies I–XII were checked under this separate title in NPNF I.13. The Oxford preface names J. Ashworth as translator and the American edition credits John A. Broadus for revision."
 
 [[containers.constituents]]
 author = "John Chrysostom"
 title = "Homiliae in epistulam i ad Thessalonicenses"
 work_id = "work.john-chrysostom.homilies-on-first-thessalonians"
-locator = "First-Thessalonians title at CCEL volume XIII lines 29086-29096; checked units in Homilies I-II at 29098-29901"
-basis = "The exact held complete CCEL volume XIII separately titles First Thessalonians. Its Oxford preface at 16557-16563 credits James Tweed; the complete Homily I-II segments and bounded inspected passage records establish the constituent, independently of the harvest lead."
+whole = true
+locator = "First Thessalonians, CCEL NPNF I.13, first-letter title at lines 29086–29096; Homilies I–XI at 29098–33638."
+basis = "The exact held complete CCEL volume XIII separately titles First Thessalonians. Its Oxford preface at 16557-16563 credits James Tweed; the complete Homily I-II segments and bounded inspected passage records establish the constituent, independently of the harvest lead. The complete eleven-homily first-letter series ends at line 33638. Tweed’s Oxford translation was revised by John A. Broadus in this NPNF expression."
 
 [[containers.constituents]]
 author = "John Chrysostom"
 title = "Homiliae in epistulam ii ad Thessalonicenses"
-locator = "in the section following Ephesians"
-basis = "As above; the context names 'Thessalonians' without number, and both epistles' homilies are listed so neither lead is reported absent on a guess."
+work_id = "work.john-chrysostom.homilies-on-second-thessalonians"
+whole = true
+locator = "NPNF I.13, CCEL physical lines 33714–35503."
+basis = "The five homilies (the first is the Argument) occupy the complete original English constituent. Its translator, James Tweed, is credited by the Oxford preface; the NPNF reviser is John A. Broadus. The next work is First Timothy."
+
+[[containers.constituents]]
+author = "John Chrysostom"
+title = "Homiliae in epistulam i ad Timotheum"
+work_id = "work.john-chrysostom.homilies-on-first-timothy"
+whole = true
+locator = "Argument and eighteen homilies, complete CCEL lines 35608–41565."
+basis = "The 1843 Oxford preface and volume XIII credits identify James Tweed as translator and Philip Schaff as editor of this NPNF expression. segment.john-chrysostom.homilies-on-first-timothy.npnf1-13-ccel.complete-homilies bounds the complete separate constituent."
+
+[[containers.constituents]]
+author = "John Chrysostom"
+title = "Homiliae in epistulam ii ad Timotheum"
+work_id = "work.john-chrysostom.homilies-on-second-timothy"
+whole = true
+locator = "NPNF I.13, Homilies I–X; historical CCEL source lines 41604–45478."
+basis = "The NPNF expression has Tweed’s English edited by Philip Schaff, separately from the unrevised Oxford physical edition; the source segment contains precisely this Second Timothy series."
+
+[[containers.constituents]]
+author = "John Chrysostom"
+title = "Homiliae in epistulam ad Titum"
+work_id = "work.john-chrysostom.homilies-on-titus"
+whole = true
+locator = "Six numbered homilies, CCEL NPNF I.13, physical lines 45529–47756."
+basis = "Tweed’s Oxford English as revised under Schaff. segment.john-chrysostom.homilies-on-titus.npnf1-13-ccel.complete-homilies records each of the six complete boundaries."
+
+[[containers.constituents]]
+author = "John Chrysostom"
+title = "Homiliae in epistulam ad Philemonem"
+work_id = "work.john-chrysostom.homilies-on-philemon"
+whole = true
+locator = "NPNF I.13, CCEL physical lines 47810–48949."
+basis = "Four native bodies, including the separate argument. Schaff’s signed editorial paragraph and the notes are omitted from every passage."
 
 [[containers]]
 id = "work.nicene-and-post-nicene-fathers.series-1-volume-14"
@@ -1103,8 +1219,10 @@ basis = "Description."
 [[containers.constituents]]
 author = "John Chrysostom"
 title = "Homiliae in epistulam ad Hebraeos"
+work_id = "work.john-chrysostom.homilies-on-hebrews"
 whole = true
-basis = "Description: 'together with the homilies on Hebrews', a title the index's alias group for this work lists."
+locator = "Argument and Homilies I–XXXIV, Gardiner’s English revision; 35 bounded discourse spans in the CCEL text between physical lines 34719 and 50303."
+basis = "The printed contents, the separate argument, every homily heading and the last discourse were compared with the public-domain English text and the Oxford printing."
 
 [[containers]]
 id = "work.nicene-and-post-nicene-fathers.series-2-volume-1"
@@ -1249,9 +1367,11 @@ basis = "edition.jerome.letter-108.english-npnf2-6-1893."
 
 [[containers.constituents]]
 author = "Jerome"
-title = "Preface to the Hebrew Questions on Genesis"
-locator = "among the prefaces; the Questions themselves are not in the volume"
-basis = "guidance/catena.md §8, the translation-absence finding for the Hebrew Questions."
+title = "Hebrew Questions on Genesis"
+work_id = "work.jerome.quaestiones-hebraicae-in-genesim"
+whole = false
+locator = "Preface to the Book of Hebrew Questions, CCEL lines 52378–52464; its heading begins at 52373 and the footnotes follow at 52467."
+basis = "The volume contains only Jerome’s prefatory defence of the versional method, ending with the image of spectres in the dark. The actual questions on Genesis belong to a different component of the Latin print and are absent from this historical English."
 
 [[containers]]
 id = "work.nicene-and-post-nicene-fathers.series-2-volume-7"
@@ -1292,7 +1412,9 @@ author = "Basil the Great"
 title = "Homiliae in Hexaemeron"
 work_id = "work.basil-of-caesarea.homiliae-in-hexaemeron"
 whole = true
-basis = "Description; the Hexaemeron fragments in src/sources/commentary/fragment-loci.yaml."
+basis = "Description; the Hexaemeron fragments in src/sources/commentary/fragment-loci.yaml. Edition-specific constituent checked in the identified historical facsimile artifact.nicene-and-post-nicene-fathers.series-2-volume-8.new-york-1895.ia-pdf-b4a0b7b1; exact bytes and opening/closure are registered in this work’s segment. https://archive.org/download/cu31924103070102/cu31924103070102.pdf#page=195"
+locator = " Also checked edition.nicene-and-post-nicene-fathers.series-2-volume-8.new-york-1895, one-based PDF pp. 140–195."
+
 
 [[containers.constituents]]
 author = "Basil of Caesarea"
@@ -24417,11 +24539,28 @@ basis = "edition.theodoret-of-cyrus.interpretatio-epistolae-ad-philippenses.1864
 
 [[containers.constituents]]
 author = "Theodoret of Cyrus"
+title = "Interpretatio in Epistulam ad Romanos"
+work_id = "work.theodoret-of-cyrus.interpretatio-epistolae-ad-romanos"
+scripture = ["Romans"]
+whole = true
+locator = "PG 82, the separately headed Romans commentary before First Corinthians. The Harvard OCR constituent is lines 2345–16350."
+basis = "The opening Argument and the concluding explanation and doxology are preserved in the complete Greek and parallel Latin volume, alongside other Pauline letters."
+
+[[containers.constituents]]
+author = "Theodoret of Cyrus"
 title = "Interpretatio Epistolae I ad Thessalonicenses"
 work_id = "work.theodoret-of-cyrus.interpretatio-epistolae-i-ad-thessalonicenses"
 scripture = ["1 Thessalonians"]
 locator = "PG 82, cols. 653-656, on 1 Thessalonians 5:16-24"
 basis = "edition.theodoret-of-cyrus.interpretatio-epistolae-i-ad-thessalonicenses.1864-migne-pg82-paris."
+
+[[containers.constituents]]
+author = "Theodoret of Cyrus"
+title = "Interpretation of the Second Epistle to the Thessalonians"
+work_id = "work.theodoret-of-cyrus.interpretatio-epistolae-secundae-ad-thessalonicenses"
+whole = true
+locator = "Paris 1864, PG 82:657–674, OCR lines 51073–52305."
+basis = "The nine independent historical leaves n357–365 run from the hypothesis to the final prayer above Hebrews. The complete optical volume contains the corresponding consecutively bounded constituent. https://archive.org/details/patrologiae_cursus_completus_gr_vol_082/page/n357/mode/1up"
 
 [[containers]]
 id = "artifact.theodoret-of-cyrus.interpretatio-epistolae-ad-galatas.1864-migne-pg82-paris.wikimedia-pdf-7d6dd76e"
@@ -24454,6 +24593,15 @@ basis = "edition.theodoret-of-cyrus.interpretatio-epistolae-ad-philippenses.1864
 
 [[containers.constituents]]
 author = "Theodoret of Cyrus"
+title = "Interpretatio in Epistulam ad Romanos"
+work_id = "work.theodoret-of-cyrus.interpretatio-epistolae-ad-romanos"
+scripture = ["Romans"]
+whole = true
+locator = "PG 82, the separately headed Romans commentary before First Corinthians. The Harvard OCR constituent is lines 2345–16350."
+basis = "The opening Argument and the concluding explanation and doxology are preserved in the complete Greek and parallel Latin volume, alongside other Pauline letters."
+
+[[containers.constituents]]
+author = "Theodoret of Cyrus"
 title = "Interpretatio Epistolae I ad Thessalonicenses"
 work_id = "work.theodoret-of-cyrus.interpretatio-epistolae-i-ad-thessalonicenses"
 scripture = ["1 Thessalonians"]
@@ -24465,7 +24613,7 @@ id = "artifact.theodoret-of-cyrus.interpretatio-in-psalmos.migne-pg80-paris-1860
 manifest_sha256 = "c13677770bb7b5fce52719212483fff22768b8fdd3b2d698f0ed5d50a0f86bf3"
 status = "partial"
 basis = "Edition title: 'Theodoreti Cyrensis Episcopi Opera Omnia, tomus I (Patrologia Graeca 80)'; the exact whole facsimile, 1068 pages."
-unresolved = "The record names only the Interpretatio in Psalmos among the works of this tome of Theodoret's Opera omnia."
+unresolved = "The Octateuch and Psalms are identified. The succeeding Kingdoms and Chronicles and other contents require their own constituent identities and extents."
 
 [[containers.constituents]]
 author = "Theodoret of Cyrus"
@@ -24473,6 +24621,14 @@ title = "Interpretatio in Psalmos"
 work_id = "work.theodoret-of-cyrus.interpretatio-in-psalmos"
 whole = true
 basis = "The edition's title and passages (Psalms 16 through 103 at cols. 968-1707)."
+
+[[containers.constituents]]
+author = "Theodoret of Cyrus"
+title = "Quaestiones in Octateuchum"
+work_id = "work.theodoret-of-cyrus.quaestiones-in-octateuchum"
+whole = true
+locator = "PG 80 cols. 75–528, PDF pp. 44–274. Genesis ends on PDF p. 121 and Ruth ends on PDF p. 274, on the shared opening pages of Exodus and Kingdoms respectively."
+basis = "PDF title page 9, address to Hypatius, eight separately numbered series ending with Ruth 2, and the succeeding heading on Kingdoms."
 
 [[containers]]
 id = "artifact.john-chrysostom.expositio-in-psalmos.migne-pg-55-paris.ia-djvu-ocr-d9b83186"
@@ -25239,12 +25395,13 @@ basis = "Work description ('Operum tomus IV, Sermones in Cantica (col. 785)', fr
 author = "Bernard of Clairvaux"
 title = "Homiliae super Missus est"
 work_id = "work.bernard-of-clairvaux.homiliae-super-missus-est"
-locator = "homily IV section 8 at cols. 83-84, artifact PDF page 48; the series' full extent not established"
-basis = "Passages bernard-missus-est-4.8-exspectat-angelus and -surge-curre-aperi in edition.jacques-paul-migne.patrologia-latina-volume-183.1854-paris, read on the image."
+whole = true
+locator = "Complete work, PL 183 cols. 55–88, one-based PDF pp. 34–50. The preface and first lemma start at col. 55 and Excusatio ends at col. 88."
+basis = "All four homilies, their 51 numbered sections and the authorial framing were inspected in the registered 1854 Paris facsimile. https://archive.org/details/patrologiaecursu0183mign/page/n33/mode/1up https://archive.org/details/patrologiaecursu0183mign/page/n49/mode/1up"
 
 [[containers]]
 id = "work.jacques-paul-migne.patrologia-latina-volume-107"
-manifest_sha256 = "876a62dfffc9e2a51a25c277ab733b3e97feef182425e55abd3fdc004e5e6fbf"
+manifest_sha256 = "ab5736955bf053457d3c9f36a12173bb8834f484c4222922e38b7b4b98e75a77"
 status = "partial"
 basis = "Work description, which transcribes the volume's own Elenchus (artifact PDF page 8, read on the image): De laudibus sanctae crucis (133), De clericorum institutione (293), Liber de oblatione puerorum (419), Commentariorum in Genesim libri quatuor (439), Liber de computo (669), Commentariorum in Matthaeum libri octo (727)."
 unresolved = "Only the two exegetical works are joined to index titles; De laudibus sanctae crucis, De clericorum institutione, the Liber de oblatione puerorum and the Liber de computo are named by the Elenchus and entered below by locator only."
@@ -25260,8 +25417,9 @@ basis = "Work description ('Commentariorum in Matthaeum libri octo (727)'); arti
 author = "Rabanus Maurus"
 title = "Commentaria in Genesim"
 whole = true
-locator = "from col. 439"
-basis = "Work description ('Commentariorum in Genesim libri quatuor (439)')."
+locator = "PL 107, cols. 439–670; Paris 1851, PDF pp. 221–336; Paris 1864, PDF pp. 224–339."
+basis = "The original title, the two named correspondents, the four separate liber rubrics and the explicit before De computo identify the same constituent in the two independent impressions. https://archive.org/download/patrologiaecur107mign/patrologiaecur107mign.pdf#page=224 https://www.documentacatholicaomnia.eu/20vs/104_migne_pl/1815-1875%2C_Migne%2C_Patrologia_Latina_107_%28AD_1851%29_Universite_Catholique_Lille%2C_MLT.pdf#page=221"
+work_id = "work.rabanus-maurus.commentaria-in-genesim"
 
 [[containers.constituents]]
 author = "Rabanus Maurus"
@@ -25606,14 +25764,17 @@ id = "work.ante-nicene-fathers.volume-7"
 manifest_sha256 = "468f41c23e50c3f6e0aadb7f7837ede92bb44ee9de74f51d8e8ca2d74288cfc9"
 status = "partial"
 basis = "On 2026-10-20, the registered CCEL ANF VII delivery's Victorinus constituent was independently read at chapter 1 comments on 1 and 4–7, chapter 5, chapter 19 comment on 11, and the supplied elucidations. The work manifest's named anthology contents were also read."
-unresolved = "Other named constituents (including Lactantius, Venantius, Asterius, Dionysius, Apostolic Teaching and Constitutions, homily and liturgies) have not been individually bounded in this audit. Uninspected portions of the received Victorinus commentary are not assigned a verified extent. The anthology's elucidations raise interpolation and attribution issues; this row does not settle recension history."
+unresolved = "Other named constituents (including Lactantius, Venantius, Asterius, Apostolic Teaching and Constitutions, homily and liturgies) still require individual verification."
 
 [[containers.constituents]]
 author = "Victorinus of Pettau"
 title = "Commentarius in Apocalypsin"
 scripture = ["Revelation 1:1", "Revelation 1:4-1:7", "Revelation 5:1-5:9", "Revelation 19:11"]
-locator = "CCEL ANF VII, artifact ccel-text-b69327af: From the First Chapter, comments on 1 and 4–7; From the Fifth Chapter; From the Nineteenth Chapter, comment on 11; accompanying Elucidations"
-basis = "Actual received English commentary inspected, not inferred from the anthology title. Chapter 5's argument supplies context for Revelation 5:12, but its printed comments do not separately expound verse 12; chapter 19's inspected comment is on 11, not 16. The listed author/title are the commentary index's traditional identity, retained with the anthology's attribution caution."
+locator = "Wallis, Commentary on the Apocalypse of the Blessed John: CCEL ANF VII, full title at line 32802, nineteen independent chapter groups through the twenty-first and twenty-second chapters. The last commentary sentence ends on line 34386; editorial footnotes follow before the separate American elucidations."
+basis = "The complete received English, including its spiritualized ending, was compared against the CSEL 49 dual-recension print. Some interpolations postdate Jerome. This historic English is independent from the rediscovered original. https://www.newadvent.org/fathers/0712.htm"
+work_id = "work.victorinus-of-pettau.commentarii-in-apocalypsin"
+whole = true
+
 
 [[containers]]
 id = "work.armenian-church.armenian-eucharistic-books-bound-volume"
@@ -65853,6 +66014,30 @@ scripture = ["John 12-21", "1 John 1-5", "2 John 1", "3 John 1"]
 locator = "Volume 6; full offered 529-page scan and 25312-line OCR."
 basis = "The title identifies the named Gospel/epistle coverage. This is the relevant constituent of the broader harvested Scripture commentary; no whole=true claim about all Scripture. Volume 6’s Johannine epistles remain distinct from its Gospel content. Cobb volumes 7–8 are expressly abridged translations."
 
+[[containers.constituents]]
+author = "Cornelius a Lapide"
+title = "Commentaria in epistolas canonicas: In epistolam I S. Ioannis"
+work_id = "work.cornelius-a-lapide.commentaria-in-epistolam-primam-sancti-ioannis"
+whole = true
+locator = "John Grant, volume VI (1908), printed pp.321–493; registered PDF pp.330–502."
+basis = "Complete First John preface and five chapters. The separate preface to Second and Third John begins on PDF p.503. The signed contributor notice distinguishes James Bliss (I–III) and Thomas W. Mossman (IV–V)."
+
+[[containers.constituents]]
+author = "Cornelius a Lapide"
+title = "Commentarius in secundam Sancti Ioannis epistolam"
+work_id = "work.cornelius-a-lapide.commentarius-in-secundam-sancti-ioannis-epistolam"
+whole = true
+locator = "Grant VI, common preface pp.494–496 and Second John body pp.497–506; PDF503–515."
+basis = "The signed Notice names Thomas W. Mossman for the second and third letters. The succeeding Third John begins on PDF p.516. https://archive.org/download/TheGreatCommentaryOfCorneliusALapideV6/TheGreatCommentaryOfCorneliusALapideV6.pdf"
+
+[[containers.constituents]]
+author = "Cornelius a Lapide"
+title = "Commentarius in tertiam Sancti Ioannis epistolam"
+work_id = "work.cornelius-a-lapide.commentarius-in-tertiam-sancti-ioannis-epistolam"
+whole = true
+locator = "Grant VI (1908), print pp.507–516, physical PDF pp.516–525."
+basis = "The joint preface appears separately with Second John. The third letter’s English synopsis, biblical text, thirteen exposition groups and final ornament reach THE END. The signed notice names Thomas W. Mossman. https://archive.org/download/TheGreatCommentaryOfCorneliusALapideV6/TheGreatCommentaryOfCorneliusALapideV6.pdf"
+
 [[containers]]
 id = "artifact.cornelius-a-lapide.commentaria-in-omnes-divi-pauli-epistolas.1908-grant-cobb.volume-7-ocr-c9d11cbf"
 manifest_sha256 = "898479ce14894ad63d75cc74cac50194dad25626eaf0febab09e7a8bb1c9ba0c"
@@ -65969,8 +66154,8 @@ author = "Bernard of Clairvaux"
 title = "Homiliae super Missus est"
 work_id = "work.bernard-of-clairvaux.homiliae-super-missus-est"
 whole = true
-locator = "On the Glories of the Virgin Mother, Author's Preface and four sermons, from printed p. 53; homily IV section 8 at printed pp. 124-126"
-basis = "Work description (contents); passages bernard-missus-est-4.8-angel-awaits and -arise-run-open read on PDF pages 146-148."
+locator = "Complete work, printed pp. 53–132 (PDF pp. 75–154), from the Author’s Preface through his closing Apology. Four separately headed Gospel lemmata introduce the sermons."
+basis = "The entire historical translation, published as A priest of Mount Melleray, is aligned to the 51 original sections. The National Library of Ireland identifies Ailbe J. Luddy. https://catalogue.nli.ie/Record/vtls000482220 https://archive.org/details/stbernardssermon0001prie_y4z3/page/n74/mode/1up"
 
 [[containers.constituents]]
 author = "Bernard of Clairvaux"
@@ -66418,8 +66603,8 @@ unresolved = "Restricted conference periodical issue; its individual newsletter 
 id = "work.english-college-of-douay.douay-rheims-bible"
 manifest_sha256 = "33a0a06dd333ec0a2105e8904a7383b02cfeddcd7c3149f102704a6b95fa0dbc"
 status = "partial"
-basis = "The Gutenberg 1581 edition of this work (artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.gutenberg-text-7d10da78) distinguishes the Douay-Rheims Scripture from the accompanying annotations. The annotations from Genesis through the Second Book of Kings (2 Samuel), and those on Amos, Jonah, Nahum, Zephaniah, Zechariah and First Maccabees, are separately registered under Richard Challoner. The Matthew notes have their own New Testament annotation work and book-specific segment. The Mark notes are also checked."
-unresolved = "This entry identifies the annotations in the first ten books and the books of Amos, Jonah, Nahum, Zephaniah, Zechariah and First Maccabees. Other books and the original-spelling appendix material are outside this review. The Matthew notes of the New Testament have been checked throughout. The Mark notes of the New Testament have been checked throughout."
+basis = "The Gutenberg 1581 edition of this work (artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.gutenberg-text-7d10da78) distinguishes the Douay-Rheims Scripture from the accompanying annotations. The annotations from Genesis through the Second Book of Kings (2 Samuel), and those on Amos, Jonah, Nahum, Zephaniah, Zechariah and First Maccabees, are separately registered under Richard Challoner. The Matthew notes have their own New Testament annotation work and book-specific segment. The Mark notes are also checked. The John notes are also checked. The Acts annotations have been checked. The Romans annotations have been checked. The First Corinthians annotations have been checked. The Galatians annotations have been checked."
+unresolved = "This entry identifies the annotations in the first ten books and the books of Amos, Jonah, Nahum, Zephaniah, Zechariah and First Maccabees. Other books and the original-spelling appendix material are outside this review. The Matthew notes of the New Testament have been checked throughout. The Mark notes of the New Testament have been checked throughout. The John notes of the New Testament have been checked throughout."
 
 [[containers.constituents]]
 author = "Richard Challoner"
@@ -66432,8 +66617,8 @@ basis = "The numbered verses in the original delivery and the separately numbere
 author = "Richard Challoner"
 title = "Annotations to the Rheims New Testament"
 work_id = "work.richard-challoner.new-testament-annotations"
-locator = "The Matthew verse notes in Gutenberg eBook 1581, between the Matthew and Mark title headings. Its Matthew segment identifies each physical paragraph. The Mark annotations have their own book segment."
-basis = "All seventy-five specific notes have independent verse-number and lemma controls in the American Douay-Rheims edition. The Bible text and the notes have separate authorship. The 10 Mark notes have been checked against the numbered American edition across all 16 chapters."
+locator = "The Matthew verse notes in Gutenberg eBook 1581, between the Matthew and Mark title headings. Its Matthew segment identifies each physical paragraph. The Mark annotations have their own book segment. The John annotations have their own book segment. The Acts segment identifies every note paragraph across 28 chapters. The Romans segment spans every annotation across sixteen chapters. The First Corinthians segment spans all sixteen chapters. The Galatians segment spans all six chapters. The Hebrews segment identifies the 27 physical paragraphs containing its verse annotations."
+basis = "All seventy-five specific notes have independent verse-number and lemma controls in the American Douay-Rheims edition. The Bible text and the notes have separate authorship. The 10 Mark notes have been checked against the numbered American edition across all 16 chapters. The Luke segment preserves all 29 printed annotations in 28 source paragraphs across the 24 chapters, including the cross-reference at 8:10. The 32 John notes have been checked against the numbered American edition across all 21 chapters. All 20 Acts notes have been checked against the independent verse-numbered American edition. All 51 Romans notes have been checked against the independent verse-numbered text. All 36 annotations, including the two at 11:27, have been checked against their separate numbered controls. The Second Corinthians constituent contains twelve physically bounded Challoner annotations, all checked against independent numbered controls for its thirteen chapters. All nine annotations, including the two distinct lemmata in one printed note paragraph at 3:19, have been checked against their separate numbered controls. Eight Ephesians annotations in the six-chapter constituent are independently verse-numbered and text-checked. Philippians contains four continuous notes in four chapters, with the clauses of 4:8 kept in their original coherent exposition. The Colossians constituent contains six physically bounded Challoner annotations, checked against independent numbered controls for all four chapters. The First Thessalonians annotations comprise the two independently numbered notes at 2:16 and 5:14, verified across all five chapters. The five Second Thessalonian paragraphs contain six complete independently verified glosses (one paragraph has two numbered lemmata). First Timothy contains eight physical annotations, checked against all six chapters. The independent annotations on 2:5 and 2:6 remain separate. The Second Timothy constituent contains four complete Challoner notes, checked against all four numbered chapters. Titus contains one physical note at 3:11, checked against all three chapters. All 28 Hebrews glosses were compared with independently numbered notes, including the two glosses at 1:3. Six James annotations verified in the five numbered chapter controls occur in chapters 1, 2 and 5. Four First Peter annotations in chapters 3 and 4 were compared with the five numbered chapter controls. Four Second Peter annotations in chapters 1 and 2 were checked against all three numbered chapter pages. First John contributes 25 independently numbered annotations in all five chapters, matched to the 22 physical Project Gutenberg paragraphs. Second John contains two independent opening annotations and one on the forbidden greeting at 1:10. Third John contains three independent annotations at 1:4, 7 and 9, with the last note additionally interpreting 1:10. Jude has ten distinct notes, including two on the body of Moses and its rebuke at 1:9. All 22 Apocalypse chapters were checked. Thirty-one Gutenberg paragraphs contain 33 individually verified Challoner notes; two independent lemmata share 9:1 and two share 17:5."
 
 [[containers]]
 id = "artifact.augustine.quaestiones-in-heptateuchum.zycha-csel-28-2-1895.harvard-google-pdf-d03c5ca0"
@@ -66482,8 +66667,8 @@ author = "Augustine of Hippo"
 title = "De Genesi ad litteram"
 work_id = "work.augustine.de-genesi-ad-litteram"
 whole = true
-locator = "First constituent and its capitula, through printed p. 456 (scan n482)."
-basis = "The volume title lists the twelve books and their capitula. The printed explicit on p. 456 names the twelfth book at the close of its capitula."
+locator = "CSEL 28.1, printed pp. 3–435, Harvard one-based PDF pp. 30–462. Separately headed Capitula on printed pp. 436–456 follow the authorial commentary."
+basis = "The BnF/IRHT Chartres catalogue identifies CPL 266 and Zycha pp. 3–435. The Harvard scan shows the close of XII.37 on p. 435 and the separate Capitula heading on p. 436. https://archive.org/download/corpusscriptoru10wiengoog/corpusscriptoru10wiengoog.pdf#page=463 https://ccfr.bnf.fr/portailccfr/ark%3A/16871/004D17010936"
 
 [[containers.constituents]]
 author = "Augustine of Hippo"
@@ -66568,7 +66753,7 @@ id = "work.jacques-paul-migne.patrologia-graeca-volume-54"
 manifest_sha256 = "de5b3e03914e508ffe861e26156c3fd63a1bb073df502a6a27863842add47a7b"
 status = "partial"
 basis = "PG 54 entire printed volume. The 1859 title leaf is on PDF page 9."
-unresolved = "Other constituents in PG 54, including the separate series of sixty-seven homilies and the editorial ninth sermon, are not signed off by this row."
+unresolved = "Other constituents in PG 54, including other sermons and editorial matter, are not signed off by this row."
 
 [[containers.constituents]]
 author = "John Chrysostom"
@@ -66598,6 +66783,14 @@ reason = "This 87-leaf index identifies two title pages and the 85 body pages of
 # volume's list prints is given as the list prints it unless the entry says
 # the list's figures are not relied on.
 # ---------------------------------------------------------------------------
+
+[[containers.constituents]]
+author = "John Chrysostom"
+title = "Homilies on Genesis"
+work_id = "work.john-chrysostom.homiliae-in-genesim"
+whole = false
+locator = "PG 54, homilies XLII–LXVII, printed cols. 385–580, 1862 one-based PDF pp.11–206."
+basis = "The 1862 series title is on PDF 6. PDF 10 introduces the continuation and PDF 11 opens homily XLII. The ending of LXVII and the later notice for the Eight occupy the same printed spread at cols.579–580, PDF 205–206. https://archive.org/download/patrologiae_cursus_completus_gr_vol_054/patrologiae_cursus_completus_gr_vol_054.pdf"
 
 [[containers]]
 id = "work.jacques-paul-migne.patrologia-graeca-volume-96"
@@ -67766,6 +67959,14 @@ whole = true
 locator = "Greek cols. 125–256. The heading and epigram attributed to Nicetas are on 124–125; the later Faciamus hominem begins at 257."
 basis = "Both impressions and the dedication, all thirty Greek chapters, and the final doxology were checked."
 
+[[containers.constituents]]
+author = "Gregory of Nyssa"
+title = "Apologia in Hexaemeron"
+work_id = "work.gregory-of-nyssa.apologia-in-hexaemeron"
+whole = true
+locator = "PG 44, cols. 61–124, the address to Peter through the doxology; 1863 Toronto physical PDF pp. 37–68. The printed title and the Zini Latin occupy the same leaves."
+basis = "The beginning follows editorial matter on the first plate. Gregory’s Greek and Zini’s Latin conclude above the next work’s heading and the Nicetas epigram on the final plate. Both the 1858 and 1863 impressions were examined."
+
 [[containers]]
 id = "work.jacques-paul-migne.patrologia-latina-volume-14"
 manifest_sha256 = "fac6b3b70564b18bc8dc5b04c3f0448990d43600334c8c95e0389d621239a47b"
@@ -68055,3 +68256,880 @@ work_id = "work.alcuin-of-york.interrogationes-et-responsiones-in-genesim"
 whole = true
 locator = "PL 100 cols. 515–566A, 1851 PDF pp. 260–285 and 1863 PDF pp. 262–287"
 basis = "The volume identifies this work as Interrogationes et responsiones in Genesin. Both editions print Q280, the heading De benedictionibus, the repeated 231, the full final response, editor’s appendix and next independent Dicta. https://archive.org/download/bim_early-english-books-1641-1700_1851_100/bim_early-english-books-1641-1700_1851_100.pdf#page=281 https://archive.org/download/patrologiaecur100mign/patrologiaecur100mign.pdf#page=287"
+
+[[containers]]
+id = "work.jacques-paul-migne.patrologia-latina-volume-115"
+manifest_sha256 = "f75617bc90f83aa85fdce3706e104db2561b6b60e5d7b2d775b2f8a6f261691b"
+status = "partial"
+basis = "The independently dated Paris volumes both print this constituent and its distinct successor at cols. 107–244. https://sedesapostolica.info/wp-content/uploads/2026/01/1815-1875_Migne_Patrologia_Latina_115_AD_1852_Universite_Catholique_Lille_MLT.pdf#page=55 https://archive.org/download/patrologiaecur115mign/patrologiaecur115mign.pdf#page=126"
+unresolved = "Other constituents of PL 115 remain to be registered."
+
+[[containers.constituents]]
+author = "Angelomus of Luxeuil"
+title = "Commentarius in Genesim"
+work_id = "work.angelomus-of-luxeuil.commentarius-in-genesim"
+whole = true
+locator = "PL 115, cols. 107–244A; 1852, PDF pp. 55–123; 1881, PDF pp. 58–126."
+basis = "The volume identifies this work as Commentarius in Genesin. The verse poem precedes the letter; the authorial closing address ends before the title Enarrationes in libros Regum. https://archive.org/download/patrologiaecur115mign/patrologiaecur115mign.pdf#page=126"
+
+[[containers]]
+id = "work.john-healey.citie-of-god-with-the-comments-of-vives"
+manifest_sha256 = "9142edc828c2ed104be3c32d306aa834a00cb31407ffd450195f0317026169d2"
+status = "partial"
+basis = "The 1610 title and the complete EEBO-TCP source identify two translated works. All 22 book divisions and the 587 Vives divisions have separate source segments."
+unresolved = "The correspondence of Vives’s 1610 English notes with every lemma of his 1522 Latin first printing has not been fully collated. The XML marks words and letters that the transcribers could not read."
+
+[[containers.constituents]]
+author = "Augustine of Hippo"
+title = "De civitate Dei"
+work_id = "work.augustine.de-civitate-dei"
+whole = true
+locator = "Books I–XXII in the TCP XML, one segment per book."
+basis = "All twenty-two book divisions of Healey’s 1610 Augustine are represented in the keyboarded witness, including the explicitly marked gaps."
+
+[[containers.constituents]]
+author = "Juan Luis Vives"
+title = "Commentarii in Augustini De civitate Dei"
+work_id = "work.juan-luis-vives.commentarii-in-de-civitate-dei"
+whole = false
+locator = "Books I–XXII in the TCP XML, one segment per book."
+basis = "The 587 separately encoded groups in the 1610 English translation have been bounded across all twenty-two books. The extent relative to the original Latin remains under review."
+
+[[containers]]
+id = "work.greek-catena-compilers.catena-in-lucam-codex-zacynthius"
+manifest_sha256 = "d52ed37c5267f0c585b948c93d17de7c4367a2eb1bd3acd10f70d8989e2d9f5f"
+status = "partial"
+basis = "Both scholarly TEI deposits preserve 343 unique surviving scholia. The complete source audit checks their individual native boundaries and verse subjects and preserves disputed and unidentified attributions. Accepted authors are credited only for their own source work."
+unresolved = "Certain constituents are anonymous, disputed, textually mixed or lack eligible author standing. All 343 units remain in the public scholarly source, including the passages held from the active Catena."
+
+[[containers.constituents]]
+author = "Origen"
+title = "Homiliae in Lucam"
+work_id = "work.origen.homiliae-in-lucam"
+locator = "Cambridge UL Add.10062, Birmingham TEI v2, native scholia 003-1, 004-1a, 005-2a, 006-1, 007-1a, 012-1, 013-1, 024-1, 025-1, 027-1, 032-1, 041-1, 041-2, 042-1, 046-2, 062-1, 064-1, 074-1, 078-1a, 104-1, 104-2, 106-1, 110-1, 111-1, 115-1, 116-1, 117-1, 128-1, 297-1a, 302-2; 297-1b final sentence (Homily 34)."
+extent_unresolved = "Individually identified portions of the patristic work in a fragmentary anthology; the complete surviving editorial scholia are not a complete copy of this constituent."
+basis = "The TEI source notices, preserved Greek and English excerpts and the discussion of attributions in Manafis, Codex Zacynthius ch. 6, establish these specific selections."
+
+[[containers.constituents]]
+author = "Origen"
+title = "Fragmenta in Lucam"
+work_id = "work.origen.fragmenta-in-lucam"
+locator = "Cambridge UL Add.10062, Birmingham TEI v2, native scholia 004-1b, 005-1a, 005-2b, 007-1b, 030-1, 040-1, 043-2, 044-1, 044-2, 045-1, 045-2, 046-1a, 046-1b, 047-1, 048-1, 049-1, 061-2, 073-1, 078-1b, 183-1, 221-2, 244-1, 259-2, 283-1, 284-1, 294-2, 295-2, 297-1b except its final sentence, 307-1, 311-3."
+extent_unresolved = "Individually identified portions of the patristic work in a fragmentary anthology; the complete surviving editorial scholia are not a complete copy of this constituent."
+basis = "The TEI source notices, preserved Greek and English excerpts and the discussion of attributions in Manafis, Codex Zacynthius ch. 6, establish these specific selections."
+
+[[containers.constituents]]
+author = "Cyril of Alexandria"
+title = "Commentary on the Gospel of Saint Luke"
+work_id = "work.cyril-of-alexandria.commentary-on-luke"
+locator = "Cambridge UL Add.10062, Birmingham TEI v2, native scholia 005-1b, 055-1, 056-1, 057-1, 058-1, 059-1, 060-1, 075-1, 075-2, 076-1, 077-1, 078-2, 079-1, 079-2, 080-1, 081-4, 083-2, 086-2, 086-3, 087-2, 105-3, 106-2, 112-1, 113-1, 114-1, 115-2, 122-1, 123-1, 125-1, 126-1, 128-2, 129-1, 130-1, 138-1, 138-2, 142-1, 149-1, 151-1, 152-1, 153-1, 154-1, 155-1, 156-1, 157-1, 158-1a, 158-1b, 171-2, 172-1, 173-1, 174-1, 175-2, 176-1, 177-1, 178-1, 179-1, 180-1, 181-1, 182-1, 183-3a, 183-3b, 184-2, 184-3, 185-2, 186-1, 186-2, 188-2, 190-1b, 191-1, 192-1, 193-1, 193-2, 194-1, 198-1, 199-3, 201-1, 202-2, 203-1, 216-1, 217-1, 218-1, 219-1, 220-1, 226-2, 230-1, 231-1, 231-2, 232-1, 233-1, 234-1, 241-2a, 242-2, 249-1, 249-2, 250-1, 251-1, 252-1, 253-1, 254-1, 255-1, 255-2, 256-1, 257-1, 258-1, 260-2, 262-1, 265-1, 265-2, 266-2, 267-1, 268-1, 268-2, 270-1, 270-2, 271-1, 271-2, 271-3, 272-1, 272-2, 274-1, 275-1, 276-1, 276-2, 277-1, 278-1, 279-2, 288-2, 289-1, 289-2, 290-2, 293-1, 293-2, 294-1, 294-3, 296-1, 296-2, 297-2, 298-1, 302-1, 303-1, 305-1, 310-1, 311-1, 311-2, 312-1, 328-1, 328-2, 329-1."
+extent_unresolved = "Individually identified portions of the patristic work in a fragmentary anthology; the complete surviving editorial scholia are not a complete copy of this constituent."
+basis = "The TEI source notices, preserved Greek and English excerpts and the discussion of attributions in Manafis, Codex Zacynthius ch. 6, establish these specific selections."
+
+[[containers.constituents]]
+author = "Isidore of Pelusium"
+title = "Epistulae"
+work_id = "work.isidore-of-pelusium.epistulae"
+locator = "Cambridge UL Add.10062, Birmingham TEI v2, native scholia 024-3, 045-3, 075-3, 298-2."
+extent_unresolved = "Individually identified portions of the patristic work in a fragmentary anthology; the complete surviving editorial scholia are not a complete copy of this constituent."
+basis = "The TEI source notices, preserved Greek and English excerpts and the discussion of attributions in Manafis, Codex Zacynthius ch. 6, establish these specific selections."
+
+[[containers.constituents]]
+author = "Eusebius of Caesarea"
+title = "Fragmenta in Lucam"
+work_id = "work.eusebius-of-caesarea.fragmenta-in-lucam"
+locator = "Cambridge UL Add.10062, Birmingham TEI v2, native scholia 033-2, 038-1, 039-1."
+extent_unresolved = "Individually identified portions of the patristic work in a fragmentary anthology; the complete surviving editorial scholia are not a complete copy of this constituent."
+basis = "The TEI source notices, preserved Greek and English excerpts and the discussion of attributions in Manafis, Codex Zacynthius ch. 6, establish these specific selections."
+
+[[containers.constituents]]
+author = "Titus of Bostra"
+title = "Commentarius in Lucam"
+work_id = "work.titus-of-bostra.commentarius-in-lucam"
+locator = "Cambridge UL Add.10062, Birmingham TEI v2, native scholia 051-1, 074-2, 074-3, 083-1, 127-1, 140-1, 141-1, 143-1, 150-1, 175-1, 183-2, 190-1a, 195-1, 196-1, 197-1, 197-2, 199-1, 202-1, 208-1, 209-1, 210-1, 216-2, 225-1, 226-1, 234-2, 235-1, 235-2, 242-1, 245-1, 260-1, 266-1, 270-3, 273-1, 279-1, 280-1, 281-1, 281-2, 282-1, 285-1, 286-1, 287-1, 288-1, 290-1, 295-1, 306-1, 327-1."
+extent_unresolved = "Individually identified portions of the patristic work in a fragmentary anthology; the complete surviving editorial scholia are not a complete copy of this constituent."
+basis = "The TEI source notices, preserved Greek and English excerpts and the discussion of attributions in Manafis, Codex Zacynthius ch. 6, establish these specific selections."
+
+[[containers.constituents]]
+author = "Basil of Caesarea"
+title = "Epistula 260 ad Optimum"
+work_id = "work.basil-of-caesarea.epistula-ad-optimum-260"
+locator = "Cambridge UL Add.10062, Birmingham TEI v2, native scholia 086-1, 087-1, 088-1."
+extent_unresolved = "Individually identified portions of the patristic work in a fragmentary anthology; the complete surviving editorial scholia are not a complete copy of this constituent."
+basis = "The TEI source notices, preserved Greek and English excerpts and the discussion of attributions in Manafis, Codex Zacynthius ch. 6, establish these specific selections."
+
+[[containers.constituents]]
+author = "John Chrysostom"
+title = "Homiliae in Matthaeum"
+work_id = "work.john-chrysostom.homiliae-in-matthaeum"
+locator = "Cambridge UL Add.10062, Birmingham TEI v2, native scholia 105-1, 105-2, 221-1, 259-1."
+extent_unresolved = "Individually identified portions of the patristic work in a fragmentary anthology; the complete surviving editorial scholia are not a complete copy of this constituent."
+basis = "The TEI source notices, preserved Greek and English excerpts and the discussion of attributions in Manafis, Codex Zacynthius ch. 6, establish these specific selections."
+
+[[containers]]
+id = "work.jacques-paul-migne.patrologia-latina-volume-34"
+manifest_sha256 = "0ed7ec41509c5f17017ab3d28fc7981abc3101e44e8012885a22309da83a614c"
+status = "partial"
+basis = "Work title and series title, plus the distinct adjacent contents around the twelve-book work, were checked in the bound copy. https://archive.org/download/patrologiaecurs226unkngoog/patrologiaecurs226unkngoog.pdf#page=128"
+unresolved = "Other PL 34 constituents remain outside this registration."
+
+[[containers.constituents]]
+author = "Augustine of Hippo"
+title = "De Genesi ad litteram"
+work_id = "work.augustine.de-genesi-ad-litteram"
+whole = true
+locator = "Paris collected edition, series 1845, Augustine Opera III 1841, PL 34 cols. 245–486; one-based PDF pp. 128–248."
+basis = "The volume identifies this work as De Genesi ad litteram libri duodecim. The separate work title and opening follow the Admonitio. The twelfth book’s authorial closing precedes the notice of Locutiones. https://archive.org/download/patrologiaecurs226unkngoog/patrologiaecurs226unkngoog.pdf#page=248"
+
+[[containers]]
+id = "work.jacques-paul-migne.patrologia-latina-volume-53"
+manifest_sha256 = "d3bef61ecbbc2e1725ff8abb447e8f7d8b70ea612d263a0004ea1b2888228c5c"
+status = "partial"
+basis = "Historical authentic bound volume and the complete constituent checked in the specified edition. https://archive.org/download/bim_early-english-books-1641-1700_1847_53/bim_early-english-books-1641-1700_1847_53.pdf"
+unresolved = "Other constituents have not been audited here."
+
+[[containers.constituents]]
+author = "Basil of Caesarea"
+title = "Nine homilies on the Hexaemeron in Eustathius’s Latin version"
+work_id = "work.basil-of-caesarea.homiliae-in-hexaemeron"
+whole = true
+locator = "edition.jacques-paul-migne.patrologia-latina-volume-53.1847-paris, one-based PDF pp. 436–485."
+basis = "Edition-specific constituent checked in the identified historical facsimile artifact.jacques-paul-migne.patrologia-latina-volume-53.1847-paris.ia-pdf-ce18be83; exact bytes and opening/closure are registered in this work’s segment. https://archive.org/download/bim_early-english-books-1641-1700_1847_53/bim_early-english-books-1641-1700_1847_53.pdf#page=485"
+
+[[containers]]
+id = "work.jacques-paul-migne.patrologia-latina-volume-91"
+manifest_sha256 = "f52971501b41dcc9241f8ac654e884b45ecae7a55fc0e52c718bfd6c9e4d31d9"
+status = "partial"
+basis = "Two separately hash-verified digital facsimiles of the 1850 and 1862 editions of PL 91."
+unresolved = "Other works in the volume have not been exhaustively reviewed here."
+
+[[containers.constituents]]
+author = "Bede"
+title = "Hexaemeron, sive libri quatuor in principium Genesis"
+work_id = "work.bede.in-principium-genesis"
+whole = true
+locator = "PL 91, cols. 9–190. Paris 1850, one-based PDF pp. 7–97. Paris 1862, one-based PDF pp. 9–99."
+basis = "artifact.jacques-paul-migne.patrologia-latina-volume-91.1850-paris.ia-pdf-ca912e45 PL 91, Paris 1850, printed columns 9–190; one-based PDF pp. 7–97. Bede’s four books with the prefatory letter to Acca, ending above In Pentateuchum commentarii. https://archive.org/download/bim_early-english-books-1641-1700_1850_91/bim_early-english-books-1641-1700_1850_91.pdf#page=7 artifact.jacques-paul-migne.patrologia-latina-volume-91.1862-paris.ia-pdf-ed4485d6 PL 91, Paris 1862, printed columns 9–190; one-based PDF pp. 9–99. Bede’s four books with the prefatory letter to Acca, ending above In Pentateuchum commentarii. https://archive.org/download/patrologiaecur91mign/patrologiaecur91mign.pdf#page=9"
+
+[[containers]]
+id = "work.jacques-paul-migne.patrologia-graeca-volume-62"
+manifest_sha256 = "f3965145d07e96b4d68bc1414df33e997c17ccd09c8b249d64bd40049f11ad29"
+status = "partial"
+basis = "Physical title on archive n4, public-domain 1860 Paris volume with 793 PDF pages. Each admitted constituent is edition-bound and separately verified."
+unresolved = "Additional Pauline and attributed writings in this volume require their own constituent and authorship review."
+
+[[containers.constituents]]
+author = "John Chrysostom"
+title = "Homiliae XXIV in epistulam ad Ephesios"
+work_id = "work.john-chrysostom.homilies-on-ephesians"
+whole = true
+locator = "Greek cols. 9–176, PDF pp. 10–177 (archive n9–176), Paris 1860 only."
+basis = "The initial Greek work-title and hypothesis on n9 and the closing Greek col. 176 on n176 precede the separate Philippians prefatory material on n177. artifact.jacques-paul-migne.patrologia-graeca-volume-62.1860-paris.ia-pdf-775b1628. https://archive.org/details/bim_early-english-books-1641-1700_patrologiae-cursus-completus-_1860_62/page/n176/mode/1up"
+
+[[containers.constituents]]
+author = "John Chrysostom"
+title = "Homiliae in epistulam ad Philippenses"
+work_id = "work.john-chrysostom.homilies-on-philippians"
+whole = true
+locator = "Hypothesis and Homiliae XV, Greek cols. 177–298, Paris 1860. Opening hypothesis, followed by homilies I–XV."
+basis = "The last Ephesian col. 176 precedes the separate Philippians opening. The physical Greek col. 183 was directly read on n184. The final fifteenth homily closes in col. 298 on n299, before the different Colossians title and lemma on n302. artifact.jacques-paul-migne.patrologia-graeca-volume-62.1860-paris.ia-pdf-775b1628. https://archive.org/details/bim_early-english-books-1641-1700_patrologiae-cursus-completus-_1860_62/page/n299/mode/1up"
+
+[[containers.constituents]]
+author = "John Chrysostom"
+title = "Homiliae in epistulam ad Colossenses"
+work_id = "work.john-chrysostom.homilies-on-colossians"
+whole = true
+locator = "Greek cols. 299–392, beginning on archive n302 (PDF p. 303), ending at the top of n394 (PDF p. 395) before the separate Thessalonians title."
+basis = "The 1860 Paris full facsimile shows Homily I after the work heading on n302 and the XII heading divided across Greek cols. 379–380 on n382. The Colossians doxology closes in printed col. 392 on n394, before the Thessalonians notice and Greek title. The Migne Reading Room gives the whole last Greek paragraph the block label PG62-391. artifact.jacques-paul-migne.patrologia-graeca-volume-62.1860-paris.ia-pdf-775b1628."
+
+[[containers.constituents]]
+author = "John Chrysostom"
+title = "Homiliae in epistulam i ad Thessalonicenses"
+work_id = "work.john-chrysostom.homilies-on-first-thessalonians"
+whole = true
+locator = "First Thessalonians, PG 62, Greek cols. 391–468; Paris 1860, physical PDF pp. 395–471 (archive n394–470)."
+basis = "The title and opening Greek follow the preceding Colossians closure on n394. The XI doxology occupies the right column 468 on n470, above the distinct beginning of Second Thessalonians. The complete 1860 parent is artifact.jacques-paul-migne.patrologia-graeca-volume-62.1860-paris.ia-pdf-775b1628."
+
+[[containers.constituents]]
+author = "John Chrysostom"
+title = "Homiliae in epistulam ii ad Thessalonicenses"
+work_id = "work.john-chrysostom.homilies-on-second-thessalonians"
+whole = true
+locator = "Paris 1860, PG 62, cols. 467–500, physical PDF pp. 471–503."
+basis = "The argument opens beneath the closing of First Thessalonians XI on archive n470. Homily V ends on n502; n503 opens First Timothy. https://archive.org/details/bim_early-english-books-1641-1700_patrologiae-cursus-completus-_1860_62/page/n470/mode/1up"
+
+[[containers.constituents]]
+author = "John Chrysostom"
+title = "Homiliae in epistulam i ad Timotheum"
+work_id = "work.john-chrysostom.homilies-on-first-timothy"
+whole = true
+locator = "Argument and eighteen homilies, original Greek PG 62:501–600."
+basis = "Greek historical print, 1860, hypothetic opening and Homilies I–XVIII read through the conclusion at archive n602. The final text precedes the separate Second Timothy title on the same physical leaf. artifact.jacques-paul-migne.patrologia-graeca-volume-62.1860-paris.ia-pdf-775b1628."
+
+[[containers.constituents]]
+author = "John Chrysostom"
+title = "Homiliae in epistulam ii ad Timotheum"
+work_id = "work.john-chrysostom.homilies-on-second-timothy"
+whole = true
+locator = "Greek cols. 599–662, original Greek leaves n602 to n663, PDF pp.603–664."
+basis = "The ten homilies start below the closing words of First Timothy XVIII. Second Timothy X closes on n663. artifact.jacques-paul-migne.patrologia-graeca-volume-62.1860-paris.ia-pdf-775b1628."
+
+[[containers.constituents]]
+author = "John Chrysostom"
+title = "Homiliae in epistulam ad Titum"
+work_id = "work.john-chrysostom.homilies-on-titus"
+whole = true
+locator = "Six Greek homilies in the separate Titus constituent, 1860 PG 62:663–700."
+basis = "The six headings, source incipits, terminal doxology and the separate succeeding Philemon constituent were checked against the complete print and Aegean Greek."
+
+[[containers.constituents]]
+author = "John Chrysostom"
+title = "Homiliae in epistulam ad Philemonem"
+work_id = "work.john-chrysostom.homilies-on-philemon"
+whole = true
+locator = "1860 PG 62:701–720, IA n703–722, physical PDF 704–723."
+basis = "The work begins below the introductory notice and ends with its final Greek doxology above SPURIA. Aegean, the online historical Greek, and the original 1860 leaves establish the continuous bounds."
+
+[[containers]]
+id = "work.john-chrysostom.oxford-library-of-the-fathers-volume-five"
+manifest_sha256 = "83e1b9d64910b3aae391609838a07e49be898665bbbd948de72fac3fac88c9db"
+status = "resolved"
+basis = "The series title, work title, prefatory translator notice and complete contents identify both constituent works and their full limits in the University of Toronto copy. Editorial indices and publishing matter are distinguished. See https://archive.org/download/commentaryonepis00john/commentaryonepis00john.pdf."
+
+[[containers.constituents]]
+author = "John Chrysostom"
+title = "Commentarius in epistulam ad Galatas"
+work_id = "work.john-chrysostom.in-epistulam-ad-galatas-commentarius"
+whole = true
+locator = "Commentary on the Epistle to the Galatians, pp. 1–98, PDF pp. 21–118."
+basis = "The title, complete table of contents, prefatory translator notice (PDF p. 12), independent opening and closure identify this constituent. segment.john-chrysostom.in-epistulam-ad-galatas-commentarius.1840-oxford-parker.complete-constituent; artifact.john-chrysostom.oxford-library-of-the-fathers-volume-five.1840-oxford-parker.ia-pdf-7389d61c."
+
+[[containers.constituents]]
+author = "John Chrysostom"
+title = "Homiliae in Epistulam ad Ephesios"
+work_id = "work.john-chrysostom.homilies-on-ephesians"
+whole = true
+locator = "Homilies on the Epistle to the Ephesians, pp. 99–381, PDF pp. 119–401."
+basis = "The title, complete table of contents, prefatory translator notice (PDF p. 12), independent opening and closure identify this constituent. segment.john-chrysostom.homilies-on-ephesians.1840-oxford-parker.complete-constituent; artifact.john-chrysostom.oxford-library-of-the-fathers-volume-five.1840-oxford-parker.ia-pdf-7389d61c."
+
+[[containers]]
+id = "work.john-chrysostom.oxford-library-of-the-fathers-volume-fourteen"
+manifest_sha256 = "c1736a3ab8bb9ceed58ab5ac0b84f2c0fa70881881429df25861b41ddbe474b7"
+status = "partial"
+basis = "1843 title, preface, contents and renderable volume identify the four discrete Pauline works and their three named translators. Constituents with independently checked bounds are listed."
+unresolved = "Remaining constituents and the terminal indices have distinct boundaries. Only individually reviewed works are enumerated."
+
+[[containers.constituents]]
+author = "John Chrysostom"
+title = "Homiliae in epistulam ad Philippenses"
+work_id = "work.john-chrysostom.homilies-on-philippians"
+whole = true
+locator = "Homilies on the Epistle to the Philippians, Oxford 1843, pp. 1–179; physical PDF pp. 31–209."
+basis = "The table of contents, independent first and last bodies and prefatory Cotton credit, plus the distinct Colossians opening after the intervening blank page. segment.john-chrysostom.homilies-on-philippians.1843-oxford-parker.complete-constituent; artifact.john-chrysostom.oxford-library-of-the-fathers-volume-fourteen.1843-oxford-parker.ia-pdf-1c500550."
+
+[[containers.constituents]]
+author = "John Chrysostom"
+title = "Homiliae in epistulam ad Colossenses"
+work_id = "work.john-chrysostom.homilies-on-colossians"
+whole = true
+locator = "Oxford Parker 1843, printed pp. 181–334, PDF pp. 211–364, Homilies I–XII."
+basis = "Colossians I begins at the separate work title on printed p. 181. XII starts p. 318, concluding p. 334 before First Thessalonians. Ashworth translated this series. The historical Oxford preface assigns the other constituents separately, and the NPNF Broadus revision has its own edition. artifact.john-chrysostom.oxford-library-of-the-fathers-volume-fourteen.1843-oxford-parker.ia-pdf-1c500550."
+
+[[containers.constituents]]
+author = "John Chrysostom"
+title = "Homiliae in epistulam i ad Thessalonicenses"
+work_id = "work.john-chrysostom.homilies-on-first-thessalonians"
+whole = true
+locator = "Homilies on the First Epistle of S. Paul the Apostle to the Thessalonians, Oxford 1843, pp. 335–462; physical PDF pp. 365–492."
+basis = "The translator-identifying preface, all eleven independent openings, the Amen after XI and separate title for Second Thessalonians establish the 1843 extent. segment.john-chrysostom.homilies-on-first-thessalonians.1843-oxford-parker.complete-constituent; artifact.john-chrysostom.oxford-library-of-the-fathers-volume-fourteen.1843-oxford-parker.ia-pdf-1c500550."
+
+[[containers.constituents]]
+author = "John Chrysostom"
+title = "Homiliae in epistulam ii ad Thessalonicenses"
+work_id = "work.john-chrysostom.homilies-on-second-thessalonians"
+whole = true
+locator = "Oxford 1843, printed pp. 463–514, physical PDF pp. 493–544."
+basis = "Five complete original Oxford units; starts at PDF pp. 493, 499, 511, 521 and 532. The index follows, PDF p. 545. https://archive.org/details/homiliesofsjohnc14john/page/n492/mode/1up"
+
+[[containers]]
+id = "work.john-anthony-cramer.catenae-graecorum-patrum-in-novum-testamentum-volume-six"
+manifest_sha256 = "f6a46ab3a862389ff85d9436a24868d636ca3bbf40b1f941234321d142ccf8fd"
+status = "partial"
+basis = "The University of Toronto facsimile supplies the volume title and boundaries. Cramer VI contains separate Pauline compendia."
+unresolved = "Other letters in the Oxford volume and their distinct manuscript bases require separate identification and collation."
+
+[[containers.constituents]]
+author = "Anonymous Greek catena"
+title = "Catena in epistulam I ad Thessalonicenses (typus Parisinus)"
+work_id = "work.anonymous-greek-catena.catena-in-epistulam-i-ad-thessalonicenses"
+whole = true
+locator = "Oxford 1842, pp. 341–375, physical PDF pp. 351–385."
+basis = "Distinct titles separate Colossians, First Thessalonians and Second Thessalonians. The 1842 marginal/footnote references and the editorially supplied hypothesis retain their provenance. segment.anonymous-greek-catena.catena-in-epistulam-i-ad-thessalonicenses.1842-oxford.complete-constituent; artifact.john-anthony-cramer.catenae-graecorum-patrum-in-novum-testamentum-volume-six.1842-oxford.ia-pdf-4201b0ff."
+
+[[containers.constituents]]
+author = "Anonymous Greek catena"
+title = "Catena in epistulam II ad Thessalonicenses (typus Parisinus)"
+work_id = "work.anonymous-greek-catena.catena-in-epistulam-ii-ad-thessalonicenses"
+whole = true
+locator = "Oxford 1842, pp. 376–398, physical PDF pp. 386–408."
+basis = "Cramer VI prints the hypothesis, chapters list, prefatory exposition and six chapters. The closing prayer and explicit on n407 precede the general supplement opening with Galatians on n408. https://archive.org/details/catenaegraecorum06cramuoft/page/n385/mode/1up"
+
+[[containers]]
+id = "work.john-chrysostom.oxford-library-of-the-fathers-volume-seven"
+manifest_sha256 = "bf830883bf3675111945d02b6b74991ecba2ba2828b4cda7f4101ea6e7919aaf"
+status = "partial"
+basis = "1843 title, preface, contents and renderable volume identify the four discrete Pauline works and their named translator. Constituents with independently checked bounds are listed."
+unresolved = "Remaining constituents and the terminal indices have distinct boundaries. Only individually reviewed works are enumerated."
+
+[[containers.constituents]]
+author = "John Chrysostom"
+title = "Homiliae in epistulam i ad Timotheum"
+work_id = "work.john-chrysostom.homilies-on-first-timothy"
+whole = true
+locator = "Homilies on the Epistle to First Timothy, Oxford 1843, pp. 1–163; physical PDF pp. 25–187."
+basis = "The table of contents, independent first and last bodies and prefatory Tweed credit, plus the distinct Second Timothy opening after the intervening blank page. segment.john-chrysostom.homilies-on-first-timothy.1843-oxford-parker.complete-constituent; artifact.john-chrysostom.oxford-library-of-the-fathers-volume-seven.1843-oxford-parker.ia-pdf-7f887750."
+
+[[containers.constituents]]
+author = "John Chrysostom"
+title = "Homiliae in epistulam ii ad Timotheum"
+work_id = "work.john-chrysostom.homilies-on-second-timothy"
+whole = true
+locator = "Oxford 1843 printed pp.165–270, PDF pp.189–294."
+basis = "Ten complete homilies translated by James Tweed. Titus begins PDF 295. artifact.john-chrysostom.oxford-library-of-the-fathers-volume-seven.1843-oxford-parker.ia-pdf-7f887750."
+
+[[containers.constituents]]
+author = "John Chrysostom"
+title = "Homiliae in epistulam ad Titum"
+work_id = "work.john-chrysostom.homilies-on-titus"
+whole = true
+locator = "Oxford Library of the Fathers VII, Titus, printed pp. 271–331; physical PDF 295–355."
+basis = "Six homilies follow Second Timothy and end before the blank preceding the opening of Philemon. The physical preface credits James Tweed. segment.john-chrysostom.homilies-on-titus.1843-oxford-parker.complete-constituent."
+
+[[containers.constituents]]
+author = "John Chrysostom"
+title = "Homiliae in epistulam ad Philemonem"
+work_id = "work.john-chrysostom.homilies-on-philemon"
+whole = true
+locator = "1843 Oxford VII, printed 333–363, physical PDF 357–387."
+basis = "A separate argument and three numbered homilies ending before the volume indexes."
+
+[[containers]]
+id = "work.jacques-paul-migne.patrologia-graeca-volume-124"
+manifest_sha256 = "9c05b45ae9ad09d85cf08886506422baf16009e6ea38190e3345aa6f542cff10"
+status = "partial"
+basis = "The series title, date, volume index, primary Greek headings and ends of the two Thessalonian works were checked on the historical pages and against an independent full optical layer. https://archive.org/download/bim_early-english-books-1641-1700_patrologiae-cursus-completus-_1864_124/bim_early-english-books-1641-1700_patrologiae-cursus-completus-_1864_124.pdf"
+unresolved = "The John continuation and earlier Pauline works in the same binding require separate volume-specific extent attribution."
+
+[[containers.constituents]]
+author = "Theophylact of Ohrid"
+title = "Expositio in epistulam primam ad Thessalonicenses"
+work_id = "work.theophylact-of-ohrid.expositio-in-epistolam-primam-ad-thessalonicenses"
+whole = true
+locator = "Migne 1864, PG 124, cols. 1279–1326, one-based PDF pp. 640–663; the complete historical Greek constituent."
+basis = "Expositio in epistulam primam ad Thessalonicenses. Migne 1864, PG 124, cols. 1279–1326, one-based PDF pp. 640–663; the complete historical Greek constituent. Independently verified physical leaves and separate whole-volume digital OCR. https://archive.org/details/bim_early-english-books-1641-1700_patrologiae-cursus-completus-_1864_124/page/n639/mode/1up"
+
+[[containers.constituents]]
+author = "Theophylact of Ohrid"
+title = "In omnes D. Pauli apostoli epistolas enarrationes"
+work_id = "work.theophylact-of-ohrid.expositio-in-epistolam-secundam-ad-thessalonicenses"
+whole = true
+locator = "Migne 1864, PG 124, cols. 1327–1358, one-based PDF pp. 664–679; the complete historical Greek constituent."
+basis = "Expositio in epistulam ii ad Thessalonicenses. Migne 1864, PG 124, cols. 1327–1358, one-based PDF pp. 664–679; the complete historical Greek constituent. Independently verified physical leaves and separate whole-volume digital OCR. https://archive.org/details/bim_early-english-books-1641-1700_patrologiae-cursus-completus-_1864_124/page/n663/mode/1up"
+
+[[containers]]
+id = "artifact.theodoret-of-cyrus.interpretatio-epistolae-ad-galatas.1864-migne-pg82-paris.ia-full-facsimile-62dacbe2"
+manifest_sha256 = "0d080401e4f0eec70cfced5555f44853a989671844747c2a19809cd74b6de735"
+status = "partial"
+basis = "The complete 853-page Internet Archive PDF of the 1864 Paris PG 82 volume, held under its pre-existing Galatians edition. Individual constituent pages and texts are independently established."
+unresolved = "Other independently titled commentaries and works in the printed volume remain to be enumerated."
+
+[[containers.constituents]]
+author = "Theodoret of Cyrus"
+title = "Interpretation of the Second Epistle to Timothy"
+work_id = "work.theodoret-of-cyrus.interpretatio-epistolae-ii-ad-timotheum"
+whole = true
+locator = "PG 82:831–858; physical PDF pp.447–460."
+basis = "The separate title and hypothesis of Second Timothy begin on archive n446. Its closing doxology and subscription precede the title of Titus on archive n459."
+
+[[containers.constituents]]
+author = "Theodoret of Cyrus"
+title = "Interpretatio epistulae ad Titum"
+work_id = "work.theodoret-of-cyrus.interpretatio-epistolae-ad-titum"
+whole = true
+locator = "PG 82:857B–870; physical PDF pp.460–466."
+basis = "The separate Greek title below Second Timothy on archive n459 and the closing doxology and subscription on n465 identify the entire Titus constituent. The following page starts Philemon."
+
+[[containers.constituents]]
+author = "Theodoret of Cyrus"
+title = "Interpretatio epistulae ad Philemonem"
+work_id = "work.theodoret-of-cyrus.interpretatio-epistolae-ad-philemonem"
+whole = true
+locator = "Migne PG 82:871–878, IA n466–469, PDF 467–470."
+basis = "The original Greek begins with the independent hypothesis and ends in the full doxology following Philemon 1:25. A Roman subscription and the ensuing Historia ecclesiastica are outside the authorial exposition."
+
+[[containers]]
+id = "work.jacques-paul-migne.patrologia-graeca-volume-63"
+manifest_sha256 = "c954a3a4c330c874d5b06178499116f8479fe96edf8784ea360da9c07f075ebb"
+status = "partial"
+basis = "The original Greek commentary and the start of the distinct Latin translation were checked in the 1862 printed volume."
+unresolved = "Additional volume constituents and the full extent of the Latin translation remain under review."
+
+[[containers.constituents]]
+author = "John Chrysostom"
+title = "Homiliae in epistulam ad Hebraeos"
+work_id = "work.john-chrysostom.homilies-on-hebrews"
+locator = "PG 63, columns 9–236: separate argument and homilies I–XXXIV. Mutianus’s Latin translation begins in column 237."
+basis = "The Greek heading, changes of discourse and final transition were checked against the print and independently typeset Greek."
+whole = true
+
+[[containers]]
+id = "artifact.jacques-paul-migne.patrologia-graeca-volume-63.1862-paris.harvard-pdf-7c97d530"
+manifest_sha256 = "6fbc1d11da51599a7886c92fad03c0c8a120e716947589b7f0313dda9763cfb0"
+status = "partial"
+basis = "The original Greek commentary and the start of the distinct Latin translation were checked in the 1862 printed volume."
+unresolved = "Additional volume constituents and the full extent of the Latin translation remain under review."
+
+[[containers.constituents]]
+author = "John Chrysostom"
+title = "Homiliae in epistulam ad Hebraeos"
+work_id = "work.john-chrysostom.homilies-on-hebrews"
+locator = "PG 63, columns 9–236: separate argument and homilies I–XXXIV. Mutianus’s Latin translation begins in column 237."
+basis = "The Greek heading, changes of discourse and final transition were checked against the print and independently typeset Greek."
+whole = true
+
+[[containers]]
+id = "work.john-anthony-cramer.catenae-graecorum-patrum-in-novum-testamentum-volume-seven"
+manifest_sha256 = "7df42eee899585f806498faeac01fde0fba5aad2e3b40bbfaea0c0532a3226ff"
+status = "partial"
+basis = "Physical title, two distinct Hebrews compilations and the separate editorial index were checked in the complete Oxford printing."
+unresolved = "The Pauline compilations before Hebrews in Cramer VII await their own constituent-level attribution and collation."
+
+[[containers.constituents]]
+author = "Anonymous Greek compiler"
+title = "Catena in epistulam ad Hebraeos (Typus Parisinus, CPG C162)"
+work_id = "work.anonymous-greek-catena.catena-in-epistulam-ad-hebraeos-typus-parisinus"
+locator = "Print pp. 112–278 (scan pp. 124–290), including hypothesis and table."
+basis = "Compared with the Leipzig TEI and Houghton. Cramer omits Coislin 204 ff. 310v–311r; Staab prints the short Theodore gloss at Hebrews 13:22."
+
+[[containers.constituents]]
+author = "Nicetas of Heraclea"
+title = "Catena in epistulam ad Hebraeos (CPG C163)"
+work_id = "work.nicetas-of-heraclea.catena-in-epistulam-ad-hebraeos"
+locator = "Print pp. 279–598 (scan pp. 291–610). Cramer’s excerpt ends with an exposition of Hebrews 8:11."
+basis = "The Paris gr. 238 tradition gives the opening part of the compilation; Houghton identifies Milan E 2 inf. as the complete manuscript."
+
+[[containers]]
+id = "artifact.john-anthony-cramer.catenae-graecorum-patrum-in-novum-testamentum-volume-seven.1844-oxford.ia-pdf-8dd0a635"
+manifest_sha256 = "2365a48cde1986371d5e7ece144f2baf0089ab6074993baef4369ff17e701509"
+status = "partial"
+basis = "Physical title, two distinct Hebrews compilations and the separate editorial index were checked in the complete Oxford printing."
+unresolved = "The Pauline compilations before Hebrews in Cramer VII await their own constituent-level attribution and collation."
+
+[[containers.constituents]]
+author = "Anonymous Greek compiler"
+title = "Catena in epistulam ad Hebraeos (Typus Parisinus, CPG C162)"
+work_id = "work.anonymous-greek-catena.catena-in-epistulam-ad-hebraeos-typus-parisinus"
+locator = "Print pp. 112–278 (scan pp. 124–290), including hypothesis and table."
+basis = "Compared with the Leipzig TEI and Houghton. Cramer omits Coislin 204 ff. 310v–311r; Staab prints the short Theodore gloss at Hebrews 13:22."
+
+[[containers.constituents]]
+author = "Nicetas of Heraclea"
+title = "Catena in epistulam ad Hebraeos (CPG C163)"
+work_id = "work.nicetas-of-heraclea.catena-in-epistulam-ad-hebraeos"
+locator = "Print pp. 279–598 (scan pp. 291–610). Cramer’s excerpt ends with an exposition of Hebrews 8:11."
+basis = "The Paris gr. 238 tradition gives the opening part of the compilation; Houghton identifies Milan E 2 inf. as the complete manuscript."
+
+[[containers]]
+id = "artifact.john-anthony-cramer.catenae-graecorum-patrum-in-novum-testamentum-volume-seven.2016-leipzig-hebrews.complete-hebrews-tei-c4797b1f"
+manifest_sha256 = "c44ef764f812a21d1e6c9da25563672e76b6ac51b3a686fcdc05b11ce39acd7c"
+status = "resolved"
+basis = "The complete digital Hebrews member contains both extant printed constituents and an editorial index of authorities."
+
+[[containers.constituents]]
+author = "Anonymous Greek compiler"
+title = "Catena in epistulam ad Hebraeos (Typus Parisinus, CPG C162)"
+work_id = "work.anonymous-greek-catena.catena-in-epistulam-ad-hebraeos-typus-parisinus"
+locator = "Print pp. 112–278 (scan pp. 124–290), including hypothesis and table."
+basis = "Compared with the Leipzig TEI and Houghton. Cramer omits Coislin 204 ff. 310v–311r; Staab prints the short Theodore gloss at Hebrews 13:22."
+
+[[containers.constituents]]
+author = "Nicetas of Heraclea"
+title = "Catena in epistulam ad Hebraeos (CPG C163)"
+work_id = "work.nicetas-of-heraclea.catena-in-epistulam-ad-hebraeos"
+locator = "Print pp. 279–598 (scan pp. 291–610). Cramer’s excerpt ends with an exposition of Hebrews 8:11."
+basis = "The Paris gr. 238 tradition gives the opening part of the compilation; Houghton identifies Milan E 2 inf. as the complete manuscript."
+
+[[containers]]
+id = "work.augustine.epistulae"
+manifest_sha256 = "2f6e3a9a83b9e8d6b18276f383574eefea9cad22d4d9a5e36d59d8f8566d7fc9"
+status = "partial"
+basis = "The Harvard facsimile begins the separately titled Letter 167 on p.586. Its textual and editorial witnesses identify its ending on p.609. https://archive.org/details/corpusscriptoru26wissgoog/page/n618/mode/1up"
+unresolved = "Additional constituents require their own boundaries and identities before registration."
+
+[[containers.constituents]]
+author = "Augustine of Hippo"
+title = "Epistula 167 ad Hieronymum de sententia Iacobi apostoli"
+work_id = "work.augustine.epistula-167"
+whole = true
+locator = "CSEL 44 (1904), pp. 586–609, physical PDF pp.619–642."
+basis = "The Harvard facsimile begins the separately titled Letter 167 on p.586. Its textual and editorial witnesses identify its ending on p.609. https://archive.org/details/corpusscriptoru26wissgoog/page/n618/mode/1up"
+
+[[containers]]
+id = "work.john-anthony-cramer.catenae-graecorum-patrum-in-novum-testamentum-volume-eight"
+manifest_sha256 = "38f883d2b43e59260715e56f15500f1fea973670ece475c5afd3dceb91981d59"
+status = "partial"
+basis = "The hypothesis and eleven numbered sections precede First Peter. Full Greek control at https://archive.org/details/catenaegraecorum08cramuoft/page/n12/mode/1up"
+unresolved = "Additional constituents require their own boundaries and identities before registration."
+
+[[containers.constituents]]
+author = "Anonymous Greek catena"
+title = "Catena in epistulam Jacobi"
+work_id = "work.anonymous-greek-catena.catena-in-epistulam-jacobi"
+whole = true
+locator = "Separate 1840 Oxford Catholic Epistles section, printed pp.1–40, physical PDF pp.13–52 in Cramer VIII (1844)."
+basis = "The hypothesis and eleven numbered sections precede First Peter. Full Greek control at https://archive.org/details/catenaegraecorum08cramuoft/page/n12/mode/1up"
+
+[[containers.constituents]]
+author = "Anonymous Greek catena"
+title = "Catena in epistulam Petri primam"
+work_id = "work.anonymous-greek-catena.catena-in-epistulam-petri-primam"
+whole = true
+locator = "Separate 1840 Oxford Catholic Epistles, pp.41–83, physical PDF53–95 of Cramer VIII (1844)."
+basis = "The hypothesis, eleven Greek sections and closing blessing lie between James and Second Peter. https://archive.org/details/catenaegraecorum08cramuoft/page/n52/mode/1up"
+
+[[containers.constituents]]
+author = "Anonymous Greek catena"
+title = "Catena in epistulam Petri secundam"
+work_id = "work.anonymous-greek-catena.catena-in-epistulam-petri-secundam"
+whole = true
+locator = "Separate 1840 Oxford Catholic Epistles, pp.84–104, physical PDF pp.96–116 of the complete Cramer VIII (1844)."
+basis = "The hypothesis, four thematic Greek sections and colophon are bounded by the end of First Peter and the start of First John. https://archive.org/details/catenaegraecorum08cramuoft/page/n95/mode/1up"
+
+[[containers.constituents]]
+author = "Anonymous Greek catena"
+title = "Catena in epistulam Ioannis primam"
+work_id = "work.anonymous-greek-catena.catena-in-epistulam-ioannis-primam"
+whole = true
+locator = "Cramer VIII, printed pp.105–145, PDF pp.117–157."
+basis = "The separately headed hypothesis and five thematic divisions of First John precede the next epistle in Cramer’s 1840 Greek text. https://archive.org/details/catenaegraecorum08cramuoft/page/n116/mode/1up"
+
+[[containers.constituents]]
+author = "Anonymous Greek catena"
+title = "Catena in epistulam Ioannis secundam"
+work_id = "work.anonymous-greek-catena.catena-in-epistulam-ioannis-secundam"
+whole = true
+locator = "Cramer VIII, Catholic Epistles, Oxford 1840, printed pp.146–148 (PDF158–160)."
+basis = "The separate Greek rubric and final explicit bound the hypothesis and two κεφάλαια. https://archive.org/details/catenaegraecorum08cramuoft/page/n157/mode/1up"
+
+[[containers.constituents]]
+author = "Anonymous Greek catena"
+title = "Catena in epistulam Ioannis tertiam"
+work_id = "work.anonymous-greek-catena.catena-in-epistulam-ioannis-tertiam"
+whole = true
+locator = "Cramer VIII, Catholic Epistles, Oxford 1840, printed pp.149–152 (PDF161–164)."
+basis = "The separate Greek rubric and final explicit bound the hypothesis and three κεφάλαια. https://archive.org/details/catenaegraecorum08cramuoft/page/n160/mode/1up"
+
+[[containers.constituents]]
+author = "Anonymous Greek catena"
+title = "Catena in epistulam Iudae"
+work_id = "work.anonymous-greek-catena.catena-in-epistulam-iudae"
+whole = true
+locator = "Cramer VIII, Catholic Epistles, Oxford 1840, printed pp.153–170 (PDF165–182)."
+basis = "The separate Greek rubric and the final explanation on judging the poor bound the hypothesis and four κεφάλαια. https://archive.org/details/catenaegraecorum08cramuoft/page/n164/mode/1up"
+
+[[containers.constituents]]
+author = "Arethas of Caesarea"
+title = "Commentarius in Apocalypsin"
+work_id = "work.arethas-of-caesarea.commentarius-in-apocalypsin"
+whole = true
+locator = "Cramer VIII, Oxford 1840, printed pp.177–496, PDF pp.189–508."
+basis = "Cramer VIII, separate Greek commentary. Physical constituent starts at printed p.177 and closes at p.496. The first four pages are an independent table, and the running title precedes chapter one on p.181. The two introductory extracts on pp.173–176 are named Oecumenius and Andrew in print and do not enter the Arethas TEI. The TEI has no division 26. Within division 25 it transcribes ΚΕΘ. ΚΗ. at the fifth trumpet (Apoc 9:1); the scanned p.311 actually prints ΚΕΦ. ΚΗ. (28). The ensuing digital division is 27. The fifth-trumpet material is present; this documentary witness preserves the irregular label. The compiler preserves other authorities. https://archive.org/details/catenaegraecorum08cramuoft/page/n188/mode/1up"
+
+[[containers.constituents]]
+author = "Pseudo-Oecumenius"
+title = "Commentarius in Apocalypsin e codice Coisliniano"
+work_id = "work.pseudo-oecumenius.commentarius-in-apocalypsin-e-codice-coisliniano"
+whole = true
+locator = "Cramer VIII, Oxford 1840, printed pp.497–582, PDF pp.509–594."
+basis = "Cramer VIII, separate Greek commentary. Physical constituent starts at printed p.497 and closes at p.582. The heading names Coislin 224 f.334r. The work transmits twenty-two chapters, separate from the preceding Arethas and the authentic earlier twelve-book Oecumenius. https://archive.org/details/catenaegraecorum08cramuoft/page/n508/mode/1up"
+
+[[containers]]
+id = "work.otto-staehlin.clemens-alexandrinus-volume-three"
+manifest_sha256 = "d837c305dd5246b6a4f8f8c2dbaecbb18d5da9e13230627ce6af9063762550f6"
+status = "partial"
+basis = "Complete surviving Latin restricted to four canonical letters."
+unresolved = "Additional constituents require their own boundaries and identities before registration."
+
+[[containers.constituents]]
+author = "Clement of Alexandria"
+title = "Adumbrationes in epistolas canonicas"
+work_id = "work.clement-of-alexandria.adumbrationes"
+whole = true
+locator = "printed pp. 203–215, PDF pp. 297–309"
+basis = "Complete surviving Latin restricted to four canonical letters."
+
+[[containers]]
+id = "work.ante-nicene-christian-library.volume-twenty-four"
+manifest_sha256 = "a59cb0ac0ed5a72b03fb3ae9a81f5cea6700b12d4e8b7f6beb7408e2511fba05"
+status = "partial"
+basis = "Wilson’s complete surviving four-letter English constituent. Four separate rubrics precede Nicetas on p.154."
+unresolved = "Additional constituents require their own boundaries and identities before registration."
+
+[[containers.constituents]]
+author = "Clement of Alexandria"
+title = "Adumbrationes in epistolas canonicas"
+work_id = "work.clement-of-alexandria.adumbrationes"
+whole = true
+locator = "printed pp. 139–154, PDF pp. 152–167"
+basis = "Wilson’s complete surviving four-letter English constituent. Four separate rubrics precede Nicetas on p.154."
+
+[[containers]]
+id = "work.cornelius-a-lapide.commentaria-in-omnes-divi-pauli-epistolas"
+manifest_sha256 = "cb1bbdaba453ccbec6b83a2997bdbe8063c7f95a46b03ed2953ce5a2d2061464"
+status = "partial"
+basis = "The Vivès printing supplies the complete separately headed commentary on Hebrews."
+unresolved = "Other Pauline commentaries and the boundaries of earlier editions require their own verification."
+
+[[containers.constituents]]
+author = "Cornelius a Lapide"
+title = "Commentaria in Scripturam Sacram"
+work_id = "work.cornelius-a-lapide.commentarius-in-epistolam-ad-hebraeos"
+locator = "Commentarius in Epistolam ad Hebraeos. Paris, 1891, tome XIX, pp. 347–525; UANL parts 26–40."
+basis = "The printed argument starts on p. 347, and the last authorial dedication ends on p. 525."
+whole = true
+
+[[containers]]
+id = "artifact.cornelius-a-lapide.commentaria-in-omnes-divi-pauli-epistolas.1891-vives-paris-volume-19.uanl-part-26-a5109445"
+manifest_sha256 = "5933e7786452ec049bc79056ad02965a49c7d685aa9e73b441b5f4d1406997b4"
+status = "partial"
+basis = "This file contains both Philemon and the opening of Hebrews."
+unresolved = "Philemon extent in this PDF remains to be separately bounded."
+
+[[containers.constituents]]
+author = "Cornelius a Lapide"
+title = "Commentaria in Scripturam Sacram"
+work_id = "work.cornelius-a-lapide.commentarius-in-epistolam-ad-hebraeos"
+locator = "Commentarius in Epistolam ad Hebraeos. PDF p. 3 right half through p. 4."
+basis = "The printed argument starts on p. 347, and the last authorial dedication ends on p. 525."
+
+[[containers]]
+id = "artifact.cornelius-a-lapide.commentaria-in-omnes-divi-pauli-epistolas.1891-vives-paris-volume-19.uanl-part-40-60f8801d"
+manifest_sha256 = "55b8b8dfe2bea07e118c2b1cc02252a5381a9221d756caa0039568ca3275b3e3"
+status = "partial"
+basis = "The end of Hebrews on printed p. 525 precedes a separate note on 2 Timothy 3:8 and the volume index."
+unresolved = "The distinct appendix by François Lenormant and the later index have not been separately registered."
+
+[[containers.constituents]]
+author = "Cornelius a Lapide"
+title = "Commentaria in Scripturam Sacram"
+work_id = "work.cornelius-a-lapide.commentarius-in-epistolam-ad-hebraeos"
+locator = "Commentarius in Epistolam ad Hebraeos. PDF pp. 1–6; the following spread is the appendix."
+basis = "The printed argument starts on p. 347, and the last authorial dedication ends on p. 525."
+
+[[containers]]
+id = "work.cornelius-a-lapide.commentaria-in-epistolas-canonicas"
+manifest_sha256 = "e5b2382570fc2e9fbf18549570981689dbd6d154801439401c8cea8b208d766f"
+status = "partial"
+basis = "The authorial proem and five chapters conclude immediately before Second John; the same physical PDF also holds Third John, Jude and the indices. https://www.e-rara.ch/download/pdf/31587995.pdf"
+unresolved = "Additional constituents require their own boundaries and identities before registration."
+
+[[containers.constituents]]
+author = "Cornelius a Lapide"
+title = "Commentaria in epistolas canonicas: In epistolam I S. Ioannis"
+work_id = "work.cornelius-a-lapide.commentaria-in-epistolam-primam-sancti-ioannis"
+whole = true
+locator = "Antwerp, 1627. Zürich partial-volume delivery PDF pp.2–118."
+basis = "The authorial proem and five chapters conclude immediately before Second John; the same physical PDF also holds Third John, Jude and the indices. https://www.e-rara.ch/download/pdf/31587995.pdf"
+
+[[containers.constituents]]
+author = "Cornelius a Lapide"
+title = "Commentarius in secundam Sancti Ioannis epistolam"
+work_id = "work.cornelius-a-lapide.commentarius-in-secundam-sancti-ioannis-epistolam"
+whole = true
+locator = "Zürich 1627, PDF pp.119–126; printed pp.551–558."
+basis = "Separate title, joint proem, synopsis and final paragraph; Third John begins PDF p.127. https://www.e-rara.ch/download/pdf/31587995.pdf"
+
+[[containers.constituents]]
+author = "Cornelius a Lapide"
+title = "Commentarius in tertiam Sancti Ioannis epistolam"
+work_id = "work.cornelius-a-lapide.commentarius-in-tertiam-sancti-ioannis-epistolam"
+whole = true
+locator = "Zürich 1627, printed pp.559–566, physical PDF pp.127–134."
+basis = "The separate title and synopsis open at printed 559; the salutation closes on 566, before the next independent Jude title. https://www.e-rara.ch/download/pdf/31587995.pdf"
+
+[[containers.constituents]]
+author = "Cornelius a Lapide"
+title = "Commentarius in epistolam Sancti Iudae apostoli"
+work_id = "work.cornelius-a-lapide.commentarius-in-epistolam-sancti-iudae-apostoli"
+whole = true
+locator = "Antwerp 1627, Jude printed pp.567–604, Zürich composite PDF pp.135–172."
+basis = "The separate title, proem, final prayer, device and following Index locorum sacrae scripturae distinguish the whole Jude commentary. https://www.e-rara.ch/download/pdf/31587995.pdf"
+
+[[containers]]
+id = "artifact.cornelius-a-lapide.commentaria-in-epistolas-canonicas.1627-antwerp-nutius.johannine-epistles-jude-indices-f5b7fa8c"
+manifest_sha256 = "ceba94a6bb73096648208a81f3b478a9934224a1757702b6e983e994769d9518"
+status = "partial"
+basis = "Separate title, joint proem, synopsis and final paragraph; Third John begins PDF p.127. https://www.e-rara.ch/download/pdf/31587995.pdf"
+unresolved = "Additional constituents require their own boundaries and identities before registration."
+
+[[containers.constituents]]
+author = "Cornelius a Lapide"
+title = "Commentarius in secundam Sancti Ioannis epistolam"
+work_id = "work.cornelius-a-lapide.commentarius-in-secundam-sancti-ioannis-epistolam"
+whole = true
+locator = "Zürich 1627, PDF pp.119–126; printed pp.551–558."
+basis = "Separate title, joint proem, synopsis and final paragraph; Third John begins PDF p.127. https://www.e-rara.ch/download/pdf/31587995.pdf"
+
+[[containers.constituents]]
+author = "Cornelius a Lapide"
+title = "Commentarius in tertiam Sancti Ioannis epistolam"
+work_id = "work.cornelius-a-lapide.commentarius-in-tertiam-sancti-ioannis-epistolam"
+whole = true
+locator = "Zürich 1627, printed pp.559–566, physical PDF pp.127–134."
+basis = "The separate title and synopsis open at printed 559; the salutation closes on 566, before the next independent Jude title. https://www.e-rara.ch/download/pdf/31587995.pdf"
+
+[[containers.constituents]]
+author = "Cornelius a Lapide"
+title = "Commentarius in epistolam Sancti Iudae apostoli"
+work_id = "work.cornelius-a-lapide.commentarius-in-epistolam-sancti-iudae-apostoli"
+whole = true
+locator = "Antwerp 1627, Jude printed pp.567–604, Zürich composite PDF pp.135–172."
+basis = "The separate title, proem, final prayer, device and following Index locorum sacrae scripturae distinguish the whole Jude commentary. https://www.e-rara.ch/download/pdf/31587995.pdf"
+
+[[containers]]
+id = "artifact.cornelius-a-lapide.commentaria-in-epistolas-canonicas.1891-paris-vives-volume-20.second-third-john-44e0e5e3"
+manifest_sha256 = "09b88ca4b0fcbe1232345533738d81862c9a87e1ea2d752483d51b2bd685fa71"
+status = "partial"
+basis = "The library delivers ten photographed spreads. This constituent starts after First John and ends before the independently headed Third John on the opposite page. http://cdigital.dgb.uanl.mx/la/1080014741_C/1080014760_T20/1080014760_44.pdf"
+unresolved = "Additional constituents require their own boundaries and identities before registration."
+
+[[containers.constituents]]
+author = "Cornelius a Lapide"
+title = "Commentarius in secundam Sancti Ioannis epistolam"
+work_id = "work.cornelius-a-lapide.commentarius-in-secundam-sancti-ioannis-epistolam"
+whole = true
+locator = "Vivès XX (1891), pp.629–638, PDF1 right through PDF6 left."
+basis = "The library delivers ten photographed spreads. This constituent starts after First John and ends before the independently headed Third John on the opposite page. http://cdigital.dgb.uanl.mx/la/1080014741_C/1080014760_T20/1080014760_44.pdf"
+
+[[containers.constituents]]
+author = "Cornelius a Lapide"
+title = "Commentarius in tertiam Sancti Ioannis epistolam"
+work_id = "work.cornelius-a-lapide.commentarius-in-tertiam-sancti-ioannis-epistolam"
+whole = true
+locator = "Vivès XX (1891), print pp.639–647. The commentary begins at the right of PDF p.6 and ends on the right of PDF p.10."
+basis = "The separate Third John title follows the Second John close on the left at p.638; the greeting by name and words on avoiding offense are its terminus. http://cdigital.dgb.uanl.mx/la/1080014741_C/1080014760_T20/1080014760_44.pdf"
+
+[[containers.constituents]]
+author = "Cornelius a Lapide"
+title = "Commentaria in epistolas canonicas: In epistolam I S. Ioannis"
+work_id = "work.cornelius-a-lapide.commentaria-in-epistolam-primam-sancti-ioannis"
+locator = "Vivès XX, UANL part 44, PDF p.1 left, printed p.628 only. Part 43 already contains the same spread."
+basis = "The printed page concludes First John before Second John starts at p.629. This final page and the First John argument and five chapters on pp.496–628 are physically documented by the separate print-part segments."
+
+[[containers]]
+id = "work.jacques-paul-migne.patrologia-graeca-volume-53"
+manifest_sha256 = "1ff4e848af0e2d13dec398f3625e2a913b8793ed2882aebb44da4f2b0cfd45f4"
+status = "partial"
+basis = "PG 53 contains the first part of the long series; the next volume continues the same work."
+unresolved = "Editorial and ancillary matter has not been inventoried as independent commentary."
+
+[[containers.constituents]]
+author = "John Chrysostom"
+title = "Homilies on Genesis"
+work_id = "work.john-chrysostom.homiliae-in-genesim"
+whole = false
+locator = "PG 53, homilies I–XLI, printed cols. 21–386, 1862 one-based PDF pp.23–387."
+basis = "The 1862 series title is on PDF 10. The Greek title and beginning are on PDF 23; the closing text and explicit of the first part appear on PDF 387. https://archive.org/download/patrologiae_cursus_completus_gr_vol_053/patrologiae_cursus_completus_gr_vol_053.pdf"
+
+[[containers]]
+id = "work.jacques-paul-migne.patrologia-latina-volume-131"
+manifest_sha256 = "08be64932ff61b78b60b375c54dd0451074b66c6753b6b5d9272b0cb7f61d4ee"
+status = "partial"
+basis = "Both complete printed volumes and their title pages were read. The Genesis commentary has a physical segment in each edition."
+unresolved = "The remaining works in these volumes require separate constituent review."
+
+[[containers.constituents]]
+author = "Haimo of Auxerre"
+title = "Commentarius in Genesim"
+work_id = "work.remigius-of-auxerre.commentarius-in-genesim"
+whole = true
+locator = "PL 131, cols. 51C–134C. Paris, Migne 1853, PDF pp. 26–67. Paris, Garnier frères 1884, pp. 32–73."
+basis = "The Desiderius prologue and the closing prayer distinguish this commentary from Remigius’s RB 7195. Both scans end it before the independent Psalms work. https://www.brepols.net/products/IS-9782503043616-1"
+
+[[containers]]
+id = "work.johannes-prael.rabani-mauri-commentaria-in-genesim-et-exodum"
+manifest_sha256 = "82b9eafcefec38c8e3b0a34ccb010ecdadd40f37faf90bd39fcb785144c3d1ed"
+status = "resolved"
+basis = "Title and the two four-book texts in Prael’s 1532 Cologne volume; artifact.johannes-prael.rabani-mauri-commentaria-in-genesim-et-exodum.1532-cologne-prael.bsb-delivery-4d7d4dcd. https://www.digitale-sammlungen.de/en/details/bsb00036900"
+
+[[containers.constituents]]
+author = "Rabanus Maurus"
+title = "Commentaria in Genesim"
+whole = true
+locator = "Munich canvas 11–393, original PDF pp. 12–394."
+basis = "Author’s reply, table and text, ending on printed 373. https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00036900/manifest"
+work_id = "work.rabanus-maurus.commentaria-in-genesim"
+
+[[containers.constituents]]
+author = "Rabanus Maurus"
+title = "Commentaria in Exodum"
+whole = true
+locator = "Munich canvas 394–785, original PDF pp. 395–786."
+basis = "Separate prologue and table, opening book I printed 382, fourth-book explicit printed 765. https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00036900/manifest"
+work_id = "work.rabanus-maurus.commentaria-in-exodum"
+
+[[containers]]
+id = "work.rudolf-peiper.alcimi-ecdicii-aviti-opera"
+manifest_sha256 = "5a3f343a79894a57a503e7c9261765e7aa7290c57761359f8658e943d77ea0ce"
+status = "resolved"
+basis = "Examined the unique registered carrier artifact.rudolf-peiper.alcimi-ecdicii-aviti-opera.1883-berlin.munich-iiif-fdef6f30. The sixth poem has its own dedicatory letter below V.721 on p.274. https://www.dmgh.de/mgh_auct_ant_6_2/index.htm#page/274"
+
+[[containers.constituents]]
+author = "Avitus of Vienne"
+title = "De spiritalis historiae gestis"
+work_id = "work.avitus-of-vienne.de-spiritalis-historiae-gestis"
+whole = true
+locator = "MGH AA 6.2, Peiper’s pp.201–274, Munich canvases 279–352. Title register pp.197–199."
+basis = "The sixth poem has its own dedicatory letter below V.721 on p.274. https://www.dmgh.de/mgh_auct_ant_6_2/index.htm#page/274"
+
+[[containers]]
+id = "work.francois-guizot.history-of-civilization-volume-two"
+manifest_sha256 = "8b77d014176440b4fa7c3c19a2d5a92c08268ebb85972f0a150061b8b9e57f22"
+status = "resolved"
+basis = "Examined the unique registered carrier artifact.francois-guizot.history-of-civilization-volume-two.1856-london-hazlitt.ia-scan-8d68211e. Six separately attributed excerpts from books I–III, surrounded by Guizot’s criticism and Milton quotations. https://archive.org/download/in.ernet.dli.2015.42539/2015.42539.The-History-Of-Civilization--Vol2.pdf#page=167"
+
+[[containers.constituents]]
+author = "Avitus of Vienne"
+title = "De spiritalis historiae gestis"
+work_id = "work.avitus-of-vienne.de-spiritalis-historiae-gestis"
+whole = false
+locator = "Lecture XVIII, pp.148–156 = physical PDF pp.167–175."
+basis = "Six separately attributed excerpts from books I–III, surrounded by Guizot’s criticism and Milton quotations. https://archive.org/download/in.ernet.dli.2015.42539/2015.42539.The-History-Of-Civilization--Vol2.pdf#page=167"
+
+[[containers]]
+id = "work.jacques-paul-migne.patrologia-latina-volume-108"
+manifest_sha256 = "623316b3fb65165fe2451257182df423d54010a49718189735c64df067d8cc1f"
+status = "resolved"
+basis = "artifact.jacques-paul-migne.patrologia-latina-volume-108.1864-paris.toronto-ia-pdf-fd52e82d. Whole four-book Exodus, 1864 Toronto PDF pp.9–127, cols.9–246. The 1851 Lille physical order is separately recorded. https://archive.org/download/patrologiaecur108mign/patrologiaecur108mign.pdf#page=9"
+
+[[containers.constituents]]
+author = "Rabanus Maurus"
+title = "Commentaria in Exodum"
+work_id = "work.rabanus-maurus.commentaria-in-exodum"
+whole = true
+locator = "1864 PDF 9–127 and 1851 PDF 6–124, with first four work leaves out of order in the latter."
+basis = "Whole four-book Exodus, 1864 Toronto PDF pp.9–127, cols.9–246. The 1851 Lille physical order is separately recorded. https://archive.org/download/patrologiaecur108mign/patrologiaecur108mign.pdf#page=9"
+
+[[containers]]
+id = "work.henry-osborn-taylor.mediaeval-mind-volume-two"
+manifest_sha256 = "fb3d1083f7d8c2b99f26a5915db67c45c8cb0db42a86f3d9a33fcd790e5dc74e"
+status = "resolved"
+basis = "artifact.henry-osborn-taylor.mediaeval-mind-volume-two.1911-london.ia-pdf-3801dda0. Taylor’s historical discussion quotes the dedication on printed p.47, PDF p.59, note 2. https://archive.org/download/mediaevalmindhis02tayliala/mediaevalmindhis02tayliala.pdf#page=59"
+
+[[containers.constituents]]
+author = "Rabanus Maurus"
+title = "Commentaria in Exodum"
+work_id = "work.rabanus-maurus.commentaria-in-exodum"
+whole = false
+locator = "Vol. II, chapter XXVII, p.47, PDF p.59."
+basis = "Taylor’s historical discussion quotes the dedication on printed p.47, PDF p.59, note 2. https://archive.org/download/mediaevalmindhis02tayliala/mediaevalmindhis02tayliala.pdf#page=59"

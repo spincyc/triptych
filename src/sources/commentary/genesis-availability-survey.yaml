@@ -32,6 +32,75 @@ totals:
   genesis_chapters_with_at_least_one_fragment: 50
   genesis_chapters: 50
 landed:
+- work: Gregory of Nyssa, Apologia in Hexaemeron
+  fragments: 16
+  extent: Genesis 1:1 through 7:20, selectively
+  language: en
+  edition: Migne Reading Room, English from the Greek column
+  note: Count of separately bounded passages directly interpreting Genesis in this expression. The Greek wording in 1:2
+    and 1:9 is also available in its independently verified native register.
+- work: Gregory of Nyssa, Apologia in Hexaemeron
+  fragments: 16
+  extent: Genesis 1:1 through 7:20, selectively
+  language: grc
+  edition: Migne Reading Room, PG 44 Greek column
+  note: Count of separately bounded passages directly interpreting Genesis in this expression. The Greek wording in 1:2
+    and 1:9 is also available in its independently verified native register.
+- work: Gregory of Nyssa, Apologia in Hexaemeron
+  fragments: 16
+  extent: Genesis 1:1 through 7:20, selectively
+  language: en
+  edition: Migne Reading Room, English from Zini’s facing Latin
+  note: Count of separately bounded passages directly interpreting Genesis in this expression. The Greek wording in 1:2
+    and 1:9 is also available in its independently verified native register.
+- work: Gregory of Nyssa, Apologia in Hexaemeron
+  fragments: 18
+  extent: Genesis 1:1 through 7:20, selectively
+  language: grc
+  edition: Sophia Scriptura, published Greek transcription
+  note: Count of separately bounded passages directly interpreting Genesis in this expression. The Greek wording in 1:2
+    and 1:9 is also available in its independently verified native register.
+- work: Gregory of Nyssa, Apologia in Hexaemeron
+  fragments: 18
+  extent: Genesis 1:1 through 7:20, selectively
+  language: en
+  edition: Sophia Scriptura, English from the Greek
+  note: Count of separately bounded passages directly interpreting Genesis in this expression. The Greek wording in 1:2
+    and 1:9 is also available in its independently verified native register.
+- work: Gregory of Nyssa, Apologia in Hexaemeron
+  fragments: 16
+  extent: Genesis 1:1 through 7:20, selectively
+  language: en
+  edition: Richard McCambly OCSO, Hexaemeron
+  note: Count of separately bounded passages directly interpreting Genesis in this expression. The Greek wording in 1:2
+    and 1:9 is also available in its independently verified native register.
+- work: Theodoret of Cyrus, Quaestiones in Octateuchum
+  fragments: 106
+  extent: Genesis 1:1 through 50:25, selectively
+  language: grc
+  edition: Sophia Scriptura Greek transcription, PG 80
+  note: 106 numbered Genesis questions have direct Vulgate extents. Genesis 102 is indexed only under the original Greek
+    name in the Swete Bible. Two numbered questions and two unnumbered insertions have verified competing author attributions.
+- work: Theodoret of Cyrus, Quaestiones in Octateuchum
+  fragments: 106
+  extent: Genesis 1:1 through 50:25, selectively
+  language: en
+  edition: Sophia Scriptura, Claude (Opus) English
+  note: 106 numbered Genesis questions have direct Vulgate extents. Genesis 102 is indexed only under the original Greek
+    name in the Swete Bible. Two numbered questions and two unnumbered insertions have verified competing author attributions.
+- work: Rabanus Maurus, Commentaria in Genesim
+  fragments: 92
+  extent: Genesis 1:1 to 50:25, selectively
+  language: la
+  edition: Migne, PL 107, Paris 1864, original Latin
+  note: Complete physical source and all 90 numbered chapter bounds; the author’s prefatory letter has its own non-verse
+    disposition. Checked extracts accompany the complete scan and the approximate optical aid. https://archive.org/download/patrologiaecur107mign/patrologiaecur107mign.pdf#page=224
+- work: Rabanus Maurus, Commentaria in Genesim
+  fragments: 5
+  extent: Genesis 1:1–5, excerpts from I.1 and I.2
+  language: en
+  edition: Wroot Press, Bereshit / In Principio; Claude, approved by Wilson Pruitt
+  note: The individual issued cards are attributed and licensed under CC BY 4.0. https://bereshit.wrootpress.com/persons/rabanus/
 - work: Basil of Caesarea, Homiliae in Hexaemeron
   fragments: 9
   extent: Genesis 1:1 to 1:26
@@ -96,11 +165,10 @@ landed:
   extent: Genesis 1 to 21
   language: la
   edition: Patrologia Latina 91, Paris 1850
-  note: 'Landed by THIS lane. Migne''s printing marks neither chapter nor verse anywhere: every paragraph opens
-    with the Vulgate lemma it expounds, so the fragments are the lemmata, placed by fitting the whole commentary
-    as one non-decreasing walk through Genesis. Reading each paragraph on its own and keeping a running maximum
-    - the obvious method, and the one tried first - produced a first book claiming Genesis 1, 2 and 5 and never
-    3 or 4, with every verse number in it right.'
+  note: 'The original Latin has a prefatory letter and 314 stable commentary groups across four books, with printed bounds
+    verified against Paris 1850 and 1862. Direct comparison with the actual lemmata corrects the earlier monotone assignments:
+    some groups return to earlier verses or expound more than one. June 2024 HCF English follows all the groups, and
+    Wroot adds nine licensed excerpts. https://github.com/HistoricalChristianFaith/Writings-Database/blob/d02d8dd426aaa9cee31fb4db113c0900a4986575/Bede/Commentary%20on%20Genesis.html'
 - work: Jerome, Liber quaestionum hebraicarum in Genesim
   fragments: 218
   extent: Genesis 1 to 49
@@ -1006,6 +1074,10 @@ works:
     rights: unresolved
     text_bytes: 6033634
 - id: gregory-nyssa-hexaemeron
+  verified_holding: work.gregory-of-nyssa.apologia-in-hexaemeron
+  source_review: The historic search includes an unrelated Bonaventure printing and a later dissertation. PG 44, the Cambridge
+    manuscript, and Forbes establish the genuine work, independently of the separately registered De hominis opificio.
+    The complete Sophia, Migne Reading Room, and McCambly source editions now have individual receipts and passage outcomes.
   work: Gregory of Nyssa, Apologia in Hexaemeron
   index_names: 1
   aliases_searched: 27
@@ -1447,6 +1519,9 @@ works:
   wikisource_hits: 19
   best_candidates: []
 - id: rabanus-genesis
+  verified_holding: work.rabanus-maurus.commentaria-in-genesim
+  source_review: The historical search results below belong to Sylvius, Tostado or Chrysostom. They do not provide Rabanus’s
+    work. PL 107 and Clm 6260 are independently registered; see the dated acquisition and landed rows.
   work: Rabanus Maurus, Commentaria in Genesim
   index_names: 2
   aliases_searched: 27
@@ -1571,6 +1646,10 @@ works:
     rights: unresolved
     text_bytes: 3962181
 - id: theodoret-quaestiones
+  verified_holding: work.theodoret-of-cyrus.quaestiones-in-octateuchum
+  source_review: The 1978 Greek fragments in the historical results are Philo. The two Hill results concern a separate
+    modern scholarly edition. The 1860 PG 80 facsimile and Sophia Scriptura’s Greek and AI English have acquired source
+    records. The independent Aegean PDF and original print retain the Joshua introduction missing from Sophia.
   work: Theodoret of Cyrus, Quaestiones in Octateuchum
   index_names: 1
   aliases_searched: 27

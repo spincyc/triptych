@@ -26,7 +26,7 @@ REVIEW_SCHEMA = "triptych-catena-held-passage-review/v1"
 DISPOSITIONS = {
     "direct-commentary", "no-scripture-commentary", "incidental-citation",
     "needs-admission", "deferred-multiple-loci",
-    "redundant-container", "needs-boundary-review",
+    "redundant-container", "needs-boundary-review", "unresolved-author-or-work",
 }
 KINDS = ("work", "edition", "artifact", "segment", "passage")
 
@@ -204,6 +204,8 @@ def report(root: Path = _catena.ROOT) -> dict[str, Any]:
         if (edge or native_review) and not decision["eligible"]:
             state = "excluded" if decision["status"] == "excluded" else "scope-unreviewed"
         review = reviews.get(identifier)
+        if review and review.get("disposition") == "unresolved-author-or-work" and (edge or native_review):
+            errors.append(f"{identifier}: active exposition conflicts with an unresolved author/work disposition")
         if (review and review.get("disposition") == "direct-commentary"
                 and decision["eligible"] and not edge and state != "parallel"):
             errors.append(f"{identifier}: reviewed direct commentary has no canonical fragment edge; restore the edge or record its specific unresolved admission gates")

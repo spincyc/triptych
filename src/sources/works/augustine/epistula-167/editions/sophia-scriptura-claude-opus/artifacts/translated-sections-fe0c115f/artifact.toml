@@ -1,0 +1,21 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.augustine.epistula-167.sophia-scriptura-claude-opus.translated-sections-fe0c115f"
+edition_id = "edition.augustine.epistula-167.sophia-scriptura-claude-opus"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+rights_basis = "Sophia Scriptura credits Claude (Opus), an Anthropic AI model, and dedicates its own translations to the public domain under CC0 1.0. The separately sourced Latin in the upstream combined data retains its own licence. https://sophiascriptura.com/data/"
+rights_jurisdiction = "United States"
+provenance = "Complete 21 English sections in their numerical order; publisher work page and first section https://sophiascriptura.com/p/augustine-epistulae/167-1"
+retrieved = "2026-12-04"
+sha256 = "fe0c115f5c198dcaf3d76d2e45f9ea3c869a72b4fdd5cc7875f23572a406225f"
+byte_size = 27618
+path = "src/sources/works/augustine/epistula-167/editions/sophia-scriptura-claude-opus/artifacts/translated-sections-fe0c115f/source.txt"
+indexable = true
+source_url = "https://sophiascriptura.com/data/idx/text/augustine-epistulae.json"
+derived_from = "artifact.augustine.epistula-167.sophia-scriptura-claude-opus.source-data-9b2ce11c"
+transformation = "Emit each original English string from the retained work-specific JSON as a separate line, collapsing whitespace."
+license = "CC0-1.0"
+encoding = "utf-8"

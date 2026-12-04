@@ -5,15 +5,10 @@ edition_id = "edition.bede.in-principium-genesis.latin-migne-pl-91"
 artifact_id = "artifact.bede.in-principium-genesis.latin-migne-pl-91.bede-genesis-latin-text-dac5a6e2"
 artifact_sha256 = "dac5a6e2b5845552a4e47eb0a633f32ba3ef4dfae06d967b1991c05561cfe667"
 locus = "2.32"
-states = ["cataloged", "acquired", "inspected"]
-context = "One lemma of Bede's commentary with the exposition Migne prints under it, in 1 paragraph."
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Bede, 2.32. PL 91 (Paris 1850), one-based facsimile pp. 43–43; the independent 1862 impression has the passage on pp. 45–45. https://archive.org/download/bim_early-english-books-1641-1700_1850_91/bim_early-english-books-1641-1700_1850_91.pdf#page=43"
 physical_line_ranges = [[153, 153]]
-text = """
-Noe vero, inquit, cum quingentorum esset annorum, genuit Sem, Cham et Japheth. Natus est ergo Noe in decima generatione, quia illorum vitam et figuravit et egit, qui in observatione decalogi perfecti sunt. Genuit tres filios, ut in fide sanctae Trinitatis se Domino servisse ac virtutum spiritalium frugem protulisse etiam carnalis sobolis fructu designaret; quamvis etiam juxta historiam tres creasse filios decebat eum, in quo pereunti mundo semen erat nascituri denuo saeculi relinquendum, ut per trium videlicet progeniem filiorum totidem orbis terrarum partes implerentur. Sem etenim filii maxime Asiam, Cham liberi Africam, Japheth posteri Europam possedere.\
-"""
-transcription_segments = [
-  { line = 153, text = """
-Noe vero, inquit, cum quingentorum esset annorum, genuit Sem, Cham et Japheth. Natus est ergo Noe in decima generatione, quia illorum vitam et figuravit et egit, qui in observatione decalogi perfecti sunt. Genuit tres filios, ut in fide sanctae Trinitatis se Domino servisse ac virtutum spiritalium frugem protulisse etiam carnalis sobolis fructu designaret; quamvis etiam juxta historiam tres creasse filios decebat eum, in quo pereunti mundo semen erat nascituri denuo saeculi relinquendum, ut per trium videlicet progeniem filiorum totidem orbis terrarum partes implerentur. Sem etenim filii maxime Asiam, Cham liberi Africam, Japheth posteri Europam possedere.\
-""" },
-]
-notes = "Acquired 2026-08-01 for the Genesis catena from the hashed Latin Wikisource export named above, fetched with curl and transcribed by a tracked script with no model anywhere in the path. Held in Latin only. Inspected against the transcription, not collated against Migne's printed column."
+text = "Noe vero, inquit, cum quingentorum esset annorum, genuit Sem, Cham et Japheth. Natus est ergo Noe in decima generatione, quia illorum vitam et figuravit et egit, qui in observatione decalogi perfecti sunt. Genuit tres filios, ut in fide sanctae Trinitatis se Domino servisse ac virtutum spiritalium frugem protulisse etiam carnalis sobolis fructu designaret; quamvis etiam juxta historiam tres creasse filios decebat eum, in quo pereunti mundo semen erat nascituri denuo saeculi relinquendum, ut per trium videlicet progeniem filiorum totidem orbis terrarum partes implerentur. Sem etenim filii maxime Asiam, Cham liberi Africam, Japheth posteri Europam possedere."
+transcription_segments = [{"line" = 153, "text" = "Noe vero, inquit, cum quingentorum esset annorum, genuit Sem, Cham et Japheth. Natus est ergo Noe in decima generatione, quia illorum vitam et figuravit et egit, qui in observatione decalogi perfecti sunt. Genuit tres filios, ut in fide sanctae Trinitatis se Domino servisse ac virtutum spiritalium frugem protulisse etiam carnalis sobolis fructu designaret; quamvis etiam juxta historiam tres creasse filios decebat eum, in quo pereunti mundo semen erat nascituri denuo saeculi relinquendum, ut per trium videlicet progeniem filiorum totidem orbis terrarum partes implerentur. Sem etenim filii maxime Asiam, Cham liberi Africam, Japheth posteri Europam possedere."}]
+notes = "Text of the identified Latin digital witness, checked for passage identity and boundaries against the 1850 and 1862 printed impressions. The keyed spelling and punctuation are retained, including occasional transcription errors. https://archive.org/download/patrologiaecur91mign/patrologiaecur91mign.pdf#page=45"
+verified_on = "2026-12-03"

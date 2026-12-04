@@ -1,0 +1,99 @@
+{
+  "schema": "triptych-commentary-acquisition/v1",
+  "audited_on": "2026-12-04",
+  "subject": "Two authentic manuscript readings of Remigius on Genesis",
+  "selection": "Separate work-, codex- and text-unit completeness. Establish independent medieval attribution and review original passages directly from the photographs.",
+  "catalogues": [
+    {
+      "id": "authentic-remigius-vatican",
+      "title": "Biblioteca Apostolica Vaticana, Vat.lat.646",
+      "url": "https://digi.vatlib.it/iiif/MSS_Vat.lat.646/manifest.json",
+      "query": "Identify the complete RB 7195 constituent independently. Examine institutional folio numbering, the displaced gathering, the explicit naming Remigius, and the distinct interpretation of Joseph’s coffin. Fetch and decode every selected image.",
+      "edition": "Digital Vatican Library, Vat.lat.646, ff.1r–82v",
+      "checked_on": "2026-12-04"
+    },
+    {
+      "id": "authentic-remigius-caen",
+      "title": "Avranches 109, complete original facsimile",
+      "url": "https://emmsm.unicaen.fr/manifests/Avranches_BM_109.json",
+      "query": "Trace both boundaries, the source-specific prologue, book synopsis, decorated breaks, and lemmata on the seventh day, Jacob and Joseph; hash and identify every photographic side.",
+      "edition": "Bibliothèque virtuelle du Mont Saint-Michel, Avranches MS 109, ff.1r–35r",
+      "checked_on": "2026-12-04"
+    },
+    {
+      "id": "authentic-remigius-transmission",
+      "title": "Burton Van Name Edwards, The Transmission of Carolingian Bible Commentaries",
+      "url": "https://www.academia.edu/124955757/The_Transmission_of_Carolingian_Bible_Commentaries_in_Manuscripts_and_Printed_Editions",
+      "query": "Compare sections 23.1 and 42.1. Reconcile the incipit, explicit, 11 extant manuscript entries and the historical Salzburg catalogue notice.",
+      "edition": "§42.1, RB 7195",
+      "checked_on": "2026-12-04"
+    },
+    {
+      "id": "authentic-remigius-rimini",
+      "title": "Biblioteca civica Gambalunga, cataloghi dei manoscritti",
+      "url": "https://bibliotecagambalunga.it/cataloghi/manoscritti",
+      "query": "Check the Rimini catalogue for the youngest family α copy named by Edwards. Identify the distinction between the online historic descriptive files and an actual digitized manuscript.",
+      "edition": "Rimini, SC-385, ff.1r–24v, XVIII",
+      "checked_on": "2026-12-04"
+    },
+    {
+      "id": "authentic-remigius-critical",
+      "title": "Brepols, Remigius, Expositio super Genesim",
+      "url": "https://www.brepols.net/products/IS-9782503043616-1",
+      "query": "Confirm the first printing of the genuine Carolingian commentary and the false traditional attribution of PL 131.",
+      "edition": "CCCM 136, Burton Van Name Edwards, 1999",
+      "checked_on": "2026-12-04"
+    },
+    {
+      "id": "authentic-remigius-english",
+      "title": "Eerdmans, Joy A. Schroeder, The Book of Genesis",
+      "url": "https://www.eerdmans.com/9780802868459/the-book-of-genesis/",
+      "query": "Check the translated chapter scope and separate modern English rights from both manuscript readers.",
+      "edition": "The Bible in Medieval Tradition, 2015",
+      "checked_on": "2026-12-04"
+    }
+  ],
+  "catalogue_leads": [
+    {
+      "token": "Gen",
+      "author": "Remigius of Auxerre",
+      "title": "Expositio super Genesim",
+      "work_id": "work.remigius-of-auxerre.expositio-super-genesim",
+      "aliases": [
+        "RB 7195",
+        "Expositio super Genesim ad litteram"
+      ],
+      "bibliographic_locator": "α Vatican Vat.lat.646 ff.1r–82v, physical image 9 opening and 174 colophon; β Avranches MS 109 ff.1r–35r, images 5 and 74.",
+      "coverage_basis": "Two separately ordered and hash-verified complete photographic witnesses. Fifteen independently transcribed glosses across the two readings have reviewed indices.",
+      "identity_limit": "The opening Avranches rubric names Alcuin. The Vatican family-α explicit on fol. 82v names Remigius, independently supporting Edwards’s identification of this work as RB 7195.",
+      "rights_limit": "Caen serves its manuscript images under CC BY-NC 3.0. The Vatican reserves image rights. The medieval Latin is public domain. Edwards’s critical edition and Schroeder’s English selections have separate, protected publication rights.",
+      "next_action": "Complete the line-by-line and lemma-by-lemma collation throughout both manuscripts, then review each newly transcribed unit against the Clementine. Large initials and raw optical line divisions are discovery aids.",
+      "source_ids": [
+        "authentic-remigius-vatican",
+        "authentic-remigius-caen",
+        "authentic-remigius-transmission",
+        "authentic-remigius-rimini",
+        "authentic-remigius-critical",
+        "authentic-remigius-english"
+      ]
+    }
+  ],
+  "reconciliations": [
+    {
+      "control": "Family α",
+      "work_id": "work.remigius-of-auxerre.expositio-super-genesim",
+      "reading": "Vat.lat.646 has the explicit naming Remigius, and the principal manuscript order restores ff.2–7 after f.1v and before f.8r, although these six folios were photographed at physical images 161–172 after f.81v. Other α witnesses in Edwards: Rimini SC-385 ff.1r–24v, Troyes 387 ff.1r–27v, Berlin theol.lat.qu.299 and Toulouse 160 ff.1v–50r. Those four are documentary leads here."
+    },
+    {
+      "control": "Family β and γ",
+      "work_id": "work.remigius-of-auxerre.expositio-super-genesim",
+      "reading": "Avranches 109 is a complete β copy. Separate β witnesses are Paris Mazarine 234 ff.50r–110v, Grenoble 275 ff.77ra–125vb, and Paris BnF lat.9420 ff.73ra–98va. Edwards places Barcelona, Archivo Capitular 64, ff.1va–27vb, and Rome, Vallicelliana C.36, ff.1ra–14rb, under γ. Salzburg St Peter 144 is a historical catalogue witness."
+    },
+    {
+      "control": "Visible sections",
+      "work_id": "work.remigius-of-auxerre.expositio-super-genesim",
+      "reading": "Large rubricated initials were inspected at Avranches 1r (prologue, synopsis, exposition), 8r (recapitulation at Genesis 2:4) and 29v (Jacob’s messengers, Genesis 32:3). Numerous smaller coloured initials and uncoloured new lemmata follow. The full optical survey yields 2,525 tentative reading lines across 69 sides; neither line count nor number of pigment components is a count of native glosses."
+    }
+  ],
+  "bound": "All 233 distinct manuscript sides are located, delivered and hash-verified. The remaining uncollated lemmata and verse dispositions are open. Modern critical Latin and the published English selections have catalogue standing only."
+}

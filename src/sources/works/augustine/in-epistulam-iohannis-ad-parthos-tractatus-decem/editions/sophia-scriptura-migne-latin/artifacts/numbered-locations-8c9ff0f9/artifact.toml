@@ -1,0 +1,21 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.augustine.in-epistulam-iohannis-ad-parthos-tractatus-decem.sophia-scriptura-migne-latin.numbered-locations-8c9ff0f9"
+edition_id = "edition.augustine.in-epistulam-iohannis-ad-parthos-tractatus-decem.sophia-scriptura-migne-latin"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+rights_basis = "Sophia credits the electronic Migne Latin to Open Greek and Latin, University of Leipzig (patrologia_latina-dev), with Creative Commons Attribution-ShareAlike 4.0 International. Its historical type is public domain. https://sophiascriptura.com/fathers/augustine-tractatus-epistulam-ioannis/"
+rights_jurisdiction = "United States"
+provenance = "The exact physical line key for each of 126 subordinate divisions in tractate order. Original references are CCEL source-line intervals or the Sophia source publication’s own citation. The separately registered complete text owns the numbered lines."
+retrieved = "2026-12-04"
+sha256 = "8c9ff0f985b61ba2d2f54439abd454e6b664c7634b6f0893042454ed981d5c28"
+byte_size = 28618
+path = "src/sources/works/augustine/in-epistulam-iohannis-ad-parthos-tractatus-decem/editions/sophia-scriptura-migne-latin/artifacts/numbered-locations-8c9ff0f9/locations.txt"
+indexable = true
+source_url = "https://sophiascriptura.com/data/idx/text/augustine-tractatus-epistulam-ioannis.json"
+derived_from = "artifact.augustine.in-epistulam-iohannis-ad-parthos-tractatus-decem.sophia-scriptura-migne-latin.complete-126-sections-949b2e83"
+transformation = "Emit an ordered tab-separated row for each numbered source paragraph including the prologue."
+license = "CC-BY-SA-4.0"
+encoding = "utf-8"

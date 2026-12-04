@@ -1,0 +1,20 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.cornelius-a-lapide.commentaria-in-epistolam-sancti-iacobi.1627-antwerp-nutius.five-printed-synopses-98b612bf"
+edition_id = "edition.cornelius-a-lapide.commentaria-in-epistolam-sancti-iacobi.1627-antwerp-nutius"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "1627 typography, mechanically reproduced by Zentralbibliothek Zürich; e-rara identifies the digital copy as Public Domain Mark. https://www.e-rara.ch/zuz/content/titleinfo/31295907"
+rights_jurisdiction = "United States"
+provenance = "Direct transcription of all five Synopsis capitis units from the full 1627 print. Each is distinct from the following biblical lemma and verse-by-verse exegesis."
+retrieved = "2026-12-04"
+sha256 = "98b612bf2185b78faa41e568dd5d982db823044f99c95582abac3cfcacae1d6a"
+byte_size = 3182
+path = "src/sources/works/cornelius-a-lapide/commentaria-in-epistolam-sancti-iacobi/editions/1627-antwerp-nutius/artifacts/five-printed-synopses-98b612bf/source.txt"
+indexable = true
+source_url = "https://www.e-rara.ch/download/pdf/31587956.pdf"
+derived_from = "artifact.cornelius-a-lapide.commentaria-in-epistolam-sancti-iacobi.1627-antwerp-nutius.james-facsimile-3e97b44b"
+transformation = "Retain each whole synopsis from heading to the next Bible lemma, excluding heading, catchwords and line/page breaks. Expand long s, normalize u/v, and preserve the historical lexicon and ampersands."
+encoding = "utf-8"

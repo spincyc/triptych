@@ -1,0 +1,21 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.theodoret-of-cyrus.quaestiones-in-octateuchum.sophia-scriptura-pg80-greek.complete-normalized-211e98b5"
+edition_id = "edition.theodoret-of-cyrus.quaestiones-in-octateuchum.sophia-scriptura-pg80-greek"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+rights_basis = "Sophia Scriptura dedicates its Greek presentation and its Claude English to CC0 1.0. The underlying Greek and historical Migne printing are in the United States public domain. https://sophiascriptura.com/fathers/theodoret-quaestiones-octateuchum/"
+rights_jurisdiction = "United States"
+provenance = "Complete eight-book published expression from the dedication through the second question on Ruth as delivered. The publisher’s Greek and English omit the separate Joshua introduction, independently held in the 1860 print. One row per authorial/translated paragraph. No modern headings, notes, transliterations or inferred wording are included."
+retrieved = "2026-12-04"
+sha256 = "211e98b5d8f4e09cfc73d01ba2b904b556911661c55f8e80e8260d8d74eed579"
+byte_size = 837360
+path = "src/sources/works/theodoret-of-cyrus/quaestiones-in-octateuchum/editions/sophia-scriptura-pg80-greek/artifacts/complete-normalized-211e98b5/source.txt"
+indexable = true
+source_url = "https://sophiascriptura.com/fathers/theodoret-quaestiones-octateuchum/read/"
+derived_from = "artifact.theodoret-of-cyrus.quaestiones-in-octateuchum.sophia-scriptura-pg80-greek.complete-bilingual-html-f172679c"
+transformation = "Select div.row, then only its Greek div.text.original.src-grc paragraph children; preserve order and normalize whitespace within each paragraph. Keep the unnumbered insertion separately identifiable. Within 1.92 split the single digital paragraph at its independent final question on Ana to preserve the 1860 printed change of source attribution without modifying the words. Stop the final Ruth passage at the salvation of the world, where PDF p.274 heads the next separate work. The exact raw HTML also embeds the opening address of Kingdoms and Chronicles in row 8.2."
+license = "CC0-1.0"
+encoding = "utf-8"

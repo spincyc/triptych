@@ -1,0 +1,21 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.cornelius-a-lapide.commentaria-in-epistolam-primam-sancti-ioannis.2026-farant-claude-opus-4-6.complete-normalized-e47e02ce"
+edition_id = "edition.cornelius-a-lapide.commentaria-in-epistolam-primam-sancti-ioannis.2026-farant-claude-opus-4-6"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+rights_basis = "Farant places all translations and HTML under CC0 1.0. https://github.com/farant/lapide/blob/acc0fb6bf5cf9710b00255d3c22c38eb54ae3b45/README.md"
+rights_jurisdiction = "United States"
+provenance = "Preserve all source content paragraphs including the five quoted Bible chapters and the closing meditation."
+retrieved = "2026-12-04"
+sha256 = "e47e02cef930988175c8338bf2c31bf16151acecda3385214dbc37078d23078b"
+byte_size = 825993
+path = "src/sources/works/cornelius-a-lapide/commentaria-in-epistolam-primam-sancti-ioannis/editions/2026-farant-claude-opus-4-6/artifacts/complete-normalized-e47e02ce/source.txt"
+indexable = true
+source_url = "https://github.com/farant/lapide/tree/acc0fb6bf5cf9710b00255d3c22c38eb54ae3b45"
+derived_from = "artifact.cornelius-a-lapide.commentaria-in-epistolam-primam-sancti-ioannis.2026-farant-claude-opus-4-6.source-data-fc26af78"
+transformation = "Extract the argument beginning Preface and the chapter body starting with each synopsis. Omit only navigation, scripts and horizontal separators, retain headings and all textual paragraphs, decode markup and normalize whitespace."
+license = "CC0-1.0"
+encoding = "utf-8"

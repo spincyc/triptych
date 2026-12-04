@@ -11,6 +11,309 @@ schema: 1
 fragment_register: src/sources/commentary/fragment-loci.yaml
 harvest_register: src/sources/commentary/book-commentary-audit.yaml
 witnesses:
+  rabanus-exodus-prael:
+    author: Rabanus Maurus
+    title: Commentaria in Exodum, four books
+    edition: Johannes Prael, Cologne, 1532
+    language: la
+    url: https://www.digitale-sammlungen.de/en/view/bsb00036900?page=424
+    rights: Public domain in the United States. The historical print was issued before 1931. The project transcribed or
+      optically read these historical pages and retains source-specific credit.
+    tradition: Complete early printing in the shared Munich Genesis–Exodus volume.
+    work_id: work.rabanus-maurus.commentaria-in-exodum
+    edition_id: edition.rabanus-maurus.commentaria-in-exodum.1532-cologne-prael
+    artifact_id: artifact.rabanus-maurus.commentaria-in-exodum.1532-cologne-prael.checked-selections-23f3dd7c
+  rabanus-exodus-migne:
+    author: Rabanus Maurus
+    title: Commentariorum in Exodum libri quatuor
+    edition: J.-P. Migne, PL 108, Paris, 1864
+    language: la
+    url: https://archive.org/download/patrologiaecur108mign/patrologiaecur108mign.pdf#page=35
+    rights: Public domain in the United States. The historical print was issued before 1931. The project transcribed or
+      optically read these historical pages and retains source-specific credit.
+    tradition: The commentary distinguishes Greek, Hebrew and Latin readings and preserves some readings that differ from
+      the running text of Swete.
+    work_id: work.rabanus-maurus.commentaria-in-exodum
+    edition_id: edition.rabanus-maurus.commentaria-in-exodum.1864-paris-migne-pl108
+    artifact_id: artifact.rabanus-maurus.commentaria-in-exodum.1864-paris-migne-pl108.checked-selections-dcbc109b
+  rabanus-exodus-taylor:
+    author: Rabanus Maurus
+    title: Commentaria in Exodum, English preface selection
+    edition: Henry Osborn Taylor, The Mediaeval Mind II, London, 1911
+    language: en
+    url: https://archive.org/download/mediaevalmindhis02tayliala/mediaevalmindhis02tayliala.pdf#page=59
+    rights: Public domain in the United States. The historical print was issued before 1931. The project transcribed or
+      optically read these historical pages and retains source-specific credit.
+    tradition: Taylor renders part of Rabanus’s biblical interpretation in the preface to Freculph.
+    work_id: work.rabanus-maurus.commentaria-in-exodum
+    edition_id: edition.rabanus-maurus.commentaria-in-exodum.1911-taylor-preface
+    artifact_id: artifact.rabanus-maurus.commentaria-in-exodum.1911-taylor-preface.translated-opening-41da721e
+  rabanus-exodus-duemmler:
+    author: Rabanus Maurus
+    title: Hrabanus, Epistola 9, the Exodus preface
+    edition: Ernst Dümmler, Hrabanus Maurus, Epistola 9, in MGH Epistolae V, Epistolae Karolini aevi III, pp.394–396. The
+      BSB catalogue dates the bound volume to 1899. Its no.9 headnote assigns 822–829 and lists five manuscript witnesses.
+      https://www.dmgh.de/mgh_epp_5/index.htm#page/395/mode/1up
+    language: la
+    url: https://www.dmgh.de/mgh_epp_5/index.htm#page/395/mode/1up
+    rights: Public domain in the United States. The historical print was issued before 1931. The project transcribed or
+      optically read these historical pages and retains source-specific credit.
+    tradition: Independent Latin witness to part of the commentary.
+    work_id: work.rabanus-maurus.commentaria-in-exodum
+    edition_id: edition.rabanus-maurus.commentaria-in-exodum.1899-dummler-mgh-letter-9
+    artifact_id: artifact.rabanus-maurus.commentaria-in-exodum.1899-dummler-mgh-letter-9.letter-nine-a9045691
+  rabanus-exodus-karlsruhe:
+    author: Rabanus Maurus
+    title: Commentarius in Exodum, Karlsruhe manuscript
+    edition: Reichenau, tenth century, Badische Landesbibliothek Karlsruhe, Cod. Aug. perg. 49. Digitized by BLB in 2015.
+      The separately titled Exodus section runs from numbered p.103 to p.238. Dümmler identifies p.103 as the A manuscript
+      of letter 9. https://digital.blb-karlsruhe.de/i3f/v20/3204636/canvas/3206303
+    language: la
+    url: https://digital.blb-karlsruhe.de/i3f/v20/3204636/canvas/3206304
+    rights: Medieval manuscript. Its custodian marks the digitization as public domain. Project transcriptions were checked
+      on the specified leaves.
+    tradition: Independent Latin witness to part of the commentary.
+    work_id: work.rabanus-maurus.commentaria-in-exodum
+    edition_id: edition.rabanus-maurus.commentaria-in-exodum.karlsruhe-aug-perg-49
+    artifact_id: artifact.rabanus-maurus.commentaria-in-exodum.karlsruhe-aug-perg-49.checked-readings-cab020bd
+  haimo-auxerre-genesis-garnier-1884:
+    author: Haimo of Auxerre
+    title: Commentarius in Genesim
+    edition: Garnier frères, PL 131, Paris 1884. Printed under Remigius.
+    work_id: work.remigius-of-auxerre.commentarius-in-genesim
+    edition_id: edition.remigius-of-auxerre.commentarius-in-genesim.1884-garnier-pl131
+    artifact_id: artifact.remigius-of-auxerre.commentarius-in-genesim.1884-garnier-pl131.latin-columns-107-108-0701fda1
+    language: la
+    url: https://archive.org/download/patrologiaecursu0131mign/page/n59.jpg?scale=1
+    rights: The medieval Latin and the 1884 printing are public domain in the United States. The project provides its own
+      transcription.
+    tradition: Haimo explains Gad by a Greek word for fortune. The lexical comparison is documented from the Paris printing
+      and Swete’s Greek running text. A second gloss on Genesis 33:10 contrasts the Greek noun with and without the article.
+      Swete I, p. 63 reads πρόσωπον θεοῦ. The opening chapters also compare Eden, Cain and Abel, Noah, the ark and the
+      descendants of Noah with the Greek tradition, and identify the land of Job. Glosses in Genesis 13–28 compare twelve
+      passages in Greek Genesis and one each in Exodus, Deuteronomy and Habakkuk. The concordance records the readings
+      of the running text and variant apparatus separately. The ending compares Jacob, Joseph and their families with the
+      Greek text at ten edition-native Genesis addresses. The source concordance records four other versional comparisons
+      separately.
+  gregory-apologia-migne-greek:
+    author: Gregory of Nyssa
+    title: Apologia in Hexaemeron
+    edition: Migne Reading Room, PG 44 Greek
+    work_id: work.gregory-of-nyssa.apologia-in-hexaemeron
+    edition_id: edition.gregory-of-nyssa.apologia-in-hexaemeron.2026-migne-reading-room-pg44-greek
+    artifact_id: artifact.gregory-of-nyssa.apologia-in-hexaemeron.2026-migne-reading-room-pg44-greek.complete-reading-e5ab61d4
+    language: grc
+    url: https://www.mignereadingroom.org/PG/44/mt/migne_62/
+    rights: Historical Greek of PG 44, 1858, public domain in the United States.
+    tradition: The main Greek wording in Genesis 1:2 and the added plural fulfilment in 1:9 are directly interpreted, as
+      are the names of the priestly vestment in Exodus 28:26. Aquila, Symmachus and Theodotion are treated as distinct
+      translators.
+  theodoret-octateuch-sophia-greek:
+    author: Theodoret of Cyrus
+    title: Quaestiones in Octateuchum
+    edition: Sophia Scriptura, published Greek based on PG 80
+    work_id: work.theodoret-of-cyrus.quaestiones-in-octateuchum
+    edition_id: edition.theodoret-of-cyrus.quaestiones-in-octateuchum.sophia-scriptura-pg80-greek
+    artifact_id: artifact.theodoret-of-cyrus.quaestiones-in-octateuchum.sophia-scriptura-pg80-greek.complete-normalized-211e98b5
+    language: grc
+    url: https://sophiascriptura.com/fathers/theodoret-quaestiones-octateuchum/read/
+    rights: Sophia Scriptura provides the published transcription under CC0 1.0. The 1860 primary print is public domain
+      in the United States.
+    tradition: The commentator explicitly distinguishes Greek and other versions. The actual Swete row or printed apparatus
+      is pinned individually when a reading is absent from the Clementine.
+  haimo-auxerre-genesis-pl131:
+    author: Haimo of Auxerre
+    title: Commentarius in Genesim
+    edition: Migne PL 131, Paris 1853, printed under Remigius
+    work_id: work.remigius-of-auxerre.commentarius-in-genesim
+    edition_id: edition.remigius-of-auxerre.commentarius-in-genesim.latin-migne-pl-131
+    artifact_id: artifact.remigius-of-auxerre.commentarius-in-genesim.latin-migne-pl-131.remigius-latin-text-8c3d9117
+    language: la
+    url: https://archive.org/details/patrologiaecursu0131mign/page/n31/mode/1up
+    rights: The medieval Latin and nineteenth-century print are public domain in the United States. The library retains
+      the provenance of its Latin transcription.
+    tradition: Haimo compares Latin, Hebrew and several Greek readings. The signed comparison identifies each Swete running-text
+      address independently, including cases where his reported Greek differs from Swete.
+  rabanus-genesis-migne-1864:
+    author: Rabanus Maurus
+    title: Commentaria in Genesim
+    edition: Migne PL 107, Paris 1864
+    work_id: work.rabanus-maurus.commentaria-in-genesim
+    edition_id: edition.rabanus-maurus.commentaria-in-genesim.1864-paris-migne-pl107
+    artifact_id: artifact.rabanus-maurus.commentaria-in-genesim.1864-paris-migne-pl107.print-checked-excerpts-87755029
+    language: la
+    url: https://archive.org/download/patrologiaecur107mign/patrologiaecur107mign.pdf#page=224
+    rights: Rabanus’s original Latin was published in Migne by 1851. The nineteenth-century text is public domain in the
+      United States. The project separately read and optically compared the historical printed pages.
+    tradition: The original compares explicit readings called Septuagint with Latin lemmata, distinguishing different Greek
+      and Jewish traditions. Five examples were inspected against Swete’s text; 5:25’s reported age of 167 differs from
+      Swete’s 187.
+  bede-in-principium-genesis-latin:
+    author: Bede
+    title: In principium Genesis
+    edition: Migne, PL 91, Paris 1850; checked with the 1862 reprint
+    work_id: work.bede.in-principium-genesis
+    edition_id: edition.bede.in-principium-genesis.latin-migne-pl-91
+    artifact_id: artifact.bede.in-principium-genesis.latin-migne-pl-91.bede-genesis-latin-text-dac5a6e2
+    language: la
+    url: https://archive.org/download/bim_early-english-books-1641-1700_1850_91/bim_early-english-books-1641-1700_1850_91.pdf
+    rights: Historical public-domain Latin print.
+    tradition: Bede’s Latin commentary compares Hebrew, older Latin and the Seventy. The Greek links identify particular
+      readings checked in Swete.
+  bede-in-principium-genesis-hcf:
+    author: Bede
+    title: In principium Genesis
+    edition: Historical Christian Faith, ChatGPT English (June 2024)
+    work_id: work.bede.in-principium-genesis
+    edition_id: edition.bede.in-principium-genesis.2024-historical-christian-faith-chatgpt
+    artifact_id: artifact.bede.in-principium-genesis.2024-historical-christian-faith-chatgpt.lemma-text-ea70b18c
+    language: en
+    url: https://github.com/HistoricalChristianFaith/Writings-Database/blob/d02d8dd426aaa9cee31fb4db113c0900a4986575/Bede/Commentary%20on%20Genesis.html
+    rights: Historical Christian Faith declares all works in its Writings-Database public domain. This is its own 2024
+      ChatGPT translation of Bede, identified by the first published byline. https://github.com/HistoricalChristianFaith/Writings-Database/blob/6b755a2d17e0a935177b4291bc69d7e9a895e334/README.md
+    tradition: Bede’s Latin commentary compares Hebrew, older Latin and the Seventy. The Greek links identify particular
+      readings checked in Swete.
+  basil-hexaemeron-greek:
+    author: Basil of Caesarea
+    title: Homiliae in Hexaemeron
+    edition: PG 29, Migne’s Greek, 1857
+    work_id: work.basil-of-caesarea.homiliae-in-hexaemeron
+    edition_id: edition.basil-of-caesarea.homiliae-in-hexaemeron.migne-pg-29-1857
+    artifact_id: artifact.basil-of-caesarea.homiliae-in-hexaemeron.migne-pg-29-1857.numbered-text-f50f7b21
+    language: grc
+    url: https://archive.org/details/bim_early-english-books-1641-1700_1857_29
+    rights: Greek text and apparatus of the historical 1857 Paris Patrologia Graeca 29, cols. 3–208. The printed text is
+      public domain in the United States. https://archive.org/details/bim_early-english-books-1641-1700_1857_29
+    tradition: Nine homilies expounding Genesis with particular attention to the Greek text. Latin-derived and Greek-derived
+      translations retain their identified direct source.
+  basil-hexaemeron-latin:
+    author: Basil of Caesarea
+    title: Homiliae in Hexaemeron
+    edition: Eustathius’s fifth-century Latin; PL 53 (1847)
+    work_id: work.basil-of-caesarea.homiliae-in-hexaemeron
+    edition_id: edition.basil-of-caesarea.homiliae-in-hexaemeron.eustathius-migne-pl-53
+    artifact_id: artifact.basil-of-caesarea.homiliae-in-hexaemeron.eustathius-migne-pl-53.numbered-text-6aafc167
+    language: la
+    url: https://archive.org/details/bim_early-english-books-1641-1700_1847_53
+    rights: Ancient Latin translation of Eustathius, printed Paris 1847; public domain in the United States by publication
+      date. https://archive.org/details/bim_early-english-books-1641-1700_1847_53
+    tradition: Nine homilies expounding Genesis with particular attention to the Greek text. Latin-derived and Greek-derived
+      translations retain their identified direct source.
+  basil-hexaemeron-jackson:
+    author: Basil of Caesarea
+    title: Homiliae in Hexaemeron
+    edition: Blomfield Jackson, NPNF 2.8 (1895)
+    work_id: work.basil-of-caesarea.homiliae-in-hexaemeron
+    edition_id: edition.basil-of-caesarea.homiliae-in-hexaemeron.1895-blomfield-jackson
+    artifact_id: artifact.basil-of-caesarea.homiliae-in-hexaemeron.1895-blomfield-jackson.numbered-text-5e7e293d
+    language: en
+    url: https://archive.org/details/cu31924103070102
+    rights: Public domain in the United States by publication date, New York 1895, Blomfield Jackson. https://archive.org/details/cu31924103070102
+    tradition: Nine homilies expounding Genesis with particular attention to the Greek text. Latin-derived and Greek-derived
+      translations retain their identified direct source.
+  basil-hexaemeron-sophia-greek:
+    author: Basil of Caesarea
+    title: Homiliae in Hexaemeron
+    edition: Sophia Scriptura, English from Greek (2026)
+    work_id: work.basil-of-caesarea.homiliae-in-hexaemeron
+    edition_id: edition.basil-of-caesarea.homiliae-in-hexaemeron.2026-sophia-scriptura-from-greek
+    artifact_id: artifact.basil-of-caesarea.homiliae-in-hexaemeron.2026-sophia-scriptura-from-greek.numbered-text-c75440bb
+    language: en
+    url: https://sophiascriptura.com/fathers/basil-hexaemeron/
+    rights: Sophia Scriptura expressly dedicates this published English to the public domain under CC0 1.0. https://creativecommons.org/publicdomain/zero/1.0/
+      https://sophiascriptura.com/fathers/basil-hexaemeron/
+    tradition: Nine homilies expounding Genesis with particular attention to the Greek text. Latin-derived and Greek-derived
+      translations retain their identified direct source.
+  basil-hexaemeron-sophia-latin:
+    author: Basil of Caesarea
+    title: Homiliae in Hexaemeron
+    edition: Sophia Scriptura, English from Eustathius (2026)
+    work_id: work.basil-of-caesarea.homiliae-in-hexaemeron
+    edition_id: edition.basil-of-caesarea.homiliae-in-hexaemeron.2026-sophia-scriptura-from-eustathius
+    artifact_id: artifact.basil-of-caesarea.homiliae-in-hexaemeron.2026-sophia-scriptura-from-eustathius.numbered-text-e9bb827b
+    language: en
+    url: https://sophiascriptura.com/fathers/eustathius-hexaemeron-metaphrasis/
+    rights: Sophia Scriptura expressly dedicates this published English to the public domain under CC0 1.0. https://creativecommons.org/publicdomain/zero/1.0/
+      https://sophiascriptura.com/fathers/eustathius-hexaemeron-metaphrasis/
+    tradition: Nine homilies expounding Genesis with particular attention to the Greek text. Latin-derived and Greek-derived
+      translations retain their identified direct source.
+  basil-hexaemeron-wroot:
+    author: Basil of Caesarea
+    title: Homiliae in Hexaemeron
+    edition: Wroot Press selections from Eustathius (2026)
+    work_id: work.basil-of-caesarea.homiliae-in-hexaemeron
+    edition_id: edition.basil-of-caesarea.homiliae-in-hexaemeron.2026-wroot-press-bereshit
+    artifact_id: artifact.basil-of-caesarea.homiliae-in-hexaemeron.2026-wroot-press-bereshit.numbered-text-bde95b26
+    language: en
+    url: https://bereshit.wrootpress.com/persons/basil/
+    rights: Wroot Press, Bereshit / In Principio, CC BY 4.0. https://bereshit.wrootpress.com/colophon/ https://creativecommons.org/licenses/by/4.0/
+    tradition: Nine homilies expounding Genesis with particular attention to the Greek text. Latin-derived and Greek-derived
+      translations retain their identified direct source.
+  augustine-literal-genesis-latin:
+    author: Augustine of Hippo
+    title: De Genesi ad litteram
+    edition: Zycha 1894; University of Leipzig TEI, 2014
+    work_id: work.augustine.de-genesi-ad-litteram
+    edition_id: edition.augustine.de-genesi-ad-litteram.zycha-csel-28-1-leipzig-2014
+    artifact_id: artifact.augustine.de-genesi-ad-litteram.zycha-csel-28-1-leipzig-2014.print-checked-chapters-3a3c339a
+    language: la
+    url: https://raw.githubusercontent.com/OpenGreekAndLatin/csel-dev/2813e3a52b4206df0324299e5110e5bd0d95cee4/data/stoa0040/stoa042a/stoa0040.stoa042a.opp-lat1.xml
+    rights: University of Leipzig, with OCR, correction and encoding by Jouve, 2014. Based on Joseph Zycha’s 1894 CSEL
+      28.1. The TEI license is CC BY-SA 4.0. https://raw.githubusercontent.com/OpenGreekAndLatin/csel-dev/2813e3a52b4206df0324299e5110e5bd0d95cee4/data/stoa0040/stoa042a/stoa0040.stoa042a.opp-lat1.xml
+      https://creativecommons.org/licenses/by-sa/4.0/
+    tradition: Augustine expressly compares Greek and Latin readings or explains a distinctive Greek clause preserved in
+      the Old Latin.
+  augustine-literal-genesis-english:
+    author: Augustine of Hippo
+    title: De Genesi ad litteram
+    edition: Sophia Scriptura, Claude, 2026
+    work_id: work.augustine.de-genesi-ad-litteram
+    edition_id: edition.augustine.de-genesi-ad-litteram.2026-sophia-scriptura-claude
+    artifact_id: artifact.augustine.de-genesi-ad-litteram.2026-sophia-scriptura-claude.published-english-37d106bb
+    language: en
+    url: https://sophiascriptura.com/fathers/augustine-genesi-litteram/
+    rights: Sophia Scriptura dedicates its Claude English text to the public domain under CC0 1.0. https://sophiascriptura.com/fathers/augustine-genesi-litteram/
+      https://creativecommons.org/publicdomain/zero/1.0/
+    tradition: Augustine expressly compares Greek and Latin readings or explains a distinctive Greek clause preserved in
+      the Old Latin.
+  augustine-literal-genesis-wroot:
+    author: Augustine of Hippo
+    title: De Genesi ad litteram
+    edition: Wroot Press, Claude; approval status on each card
+    work_id: work.augustine.de-genesi-ad-litteram
+    edition_id: edition.augustine.de-genesi-ad-litteram.2026-wroot-press-bereshit
+    artifact_id: artifact.augustine.de-genesi-ad-litteram.2026-wroot-press-bereshit.chapter-excerpts-4b85c8da
+    language: en
+    url: https://bereshit.wrootpress.com/persons/augustine/
+    rights: Wroot Press licenses these Claude English cards under CC BY 4.0. Each printed approval status is retained.
+      https://bereshit.wrootpress.com/colophon/ https://creativecommons.org/licenses/by/4.0/
+    tradition: Augustine expressly compares Greek and Latin readings or explains a distinctive Greek clause preserved in
+      the Old Latin.
+  angelomus-genesis-latin:
+    author: Angelomus of Luxeuil
+    title: Commentarius in Genesim
+    edition: Paris, PL 115 (1852)
+    work_id: work.angelomus-of-luxeuil.commentarius-in-genesim
+    edition_id: edition.angelomus-of-luxeuil.commentarius-in-genesim.latin-migne-pl-115
+    artifact_id: artifact.angelomus-of-luxeuil.commentarius-in-genesim.latin-migne-pl-115.print-checked-latin-851b6154
+    language: la
+    url: https://archive.org/download/patrologiaecur115mign/patrologiaecur115mign.pdf#page=78
+    rights: Medieval Latin and historical Paris typesettings from 1852 and 1881 are public domain in the United States
+      by publication date. The Toronto facsimile independently supplies the same historical words. https://archive.org/download/patrologiaecur115mign/patrologiaecur115mign.pdf#page=58
+    tradition: Angelomus compares the Latin lemma and named Greek versions, including readings of Cain’s offering, the
+      land of Job and the iron rod.
+  angelomus-genesis-english:
+    author: Angelomus of Luxeuil
+    title: Commentarius in Genesim
+    edition: Wroot Press Bereshit (2026), Claude; approved by Wilson Pruitt
+    work_id: work.angelomus-of-luxeuil.commentarius-in-genesim
+    edition_id: edition.angelomus-of-luxeuil.commentarius-in-genesim.2026-wroot-press-bereshit
+    artifact_id: artifact.angelomus-of-luxeuil.commentarius-in-genesim.2026-wroot-press-bereshit.published-english-88b109de
+    language: en
+    url: https://bereshit.wrootpress.com/witnesses/angelom-gen-1-2-tohu/
+    rights: Wroot Press licenses each of its eight Angelomus English cards CC BY 4.0. The byline credits Claude’s draft
+      and approval by Wilson Pruitt. https://bereshit.wrootpress.com/colophon/ https://creativecommons.org/licenses/by/4.0/
+    tradition: The published Genesis 1:2 card retains the other translation’s two adjectives for the earth.
   ambrose-paradiso-schenkl:
     author: Ambrose of Milan
     title: De paradiso
@@ -971,6 +1274,129 @@ witnesses:
 books:
   Gen:
     witnesses:
+    - id: haimo-auxerre-genesis-garnier-1884
+      status: text-inspected
+      locator: PL 131, cols. 107D–108A, Genesis 30:11. Swete I, p. 54. PL 131, col. 110, Genesis 33:10. Swete I, p. 63. The
+        opening glosses on Genesis 2–10 occupy cols. 60–81. Glosses on Genesis 13–28, PL 131, cols. 83–106. PL 131, cols.
+        110–134. Swete I, Genesis 36:24, 37:28, 37:35, 40:16–17, 43:11, 46:27, 46:34, 47:31 and 50:10 (pp. 69, 72–73, 78,
+        85, 93–94, 96, 102).
+      url: https://archive.org/download/theoldtestamenti00unknuoft/page/n85.jpg?scale=2
+      evidence: Haimo gives the Greek term tychis for felicitas or fortuna. Swete reads Ἐν τύχῃ immediately before the naming
+        of Gad. The word for God has no article in the Greek phrase at Genesis 33:10, as Haimo observes in his separate gloss
+        on Jacob and Esau. The edition-specific source concordance distinguishes fourteen matched native addresses from four
+        comparisons that the running Greek cannot substantiate. Twelve further Genesis passages have an identified Greek
+        correspondence. Seven further Genesis comparisons differ in their wording and remain recorded in the concordance.
+        The individually checked Greek readings include the gold price for Joseph, his buyer’s office, the baker’s loaves,
+        the seventy-five persons and the staff. The printed running text and its physical locations are preserved in the
+        ending concordance.
+    - id: gregory-apologia-migne-greek
+      status: text-inspected
+      locator: PG 44, opening objections and the interpretation of invisible and unwrought earth, cols. 61–80
+      url: https://www.mignereadingroom.org/PG/44/mt/migne_62/
+      evidence: Swete Genesis 1:2, ordinal 3, and 1:9, ordinal 10 (printed p.1). Gregory interprets the unwrought earth and
+        the plural gatherings named in the Greek fulfilment clause.
+    - id: theodoret-octateuch-sophia-greek
+      status: text-inspected
+      locator: Book and question 1.102
+      url: https://sophiascriptura.com/fathers/theodoret-quaestiones-octateuchum/read/
+      evidence: Joseph’s name in the Egyptian form survives explicitly in Swete Gen 41:45. The form is absent from the Clementine.
+    - id: haimo-auxerre-genesis-pl131
+      status: text-inspected
+      locator: PL 131, cols. 51C–134C, including the glosses on Cain, the ark, the sale of Joseph and Jacob’s household.
+      url: https://archive.org/details/patrologiaecursu0131mign/page/n31/mode/1up
+      evidence: The print comparison records the actual prices in Genesis 37:28, the numeral in 46:27, the staff in 47:31,
+        and other individually located readings.
+    - id: rabanus-genesis-migne-1864
+      status: text-inspected
+      locator: I.9 on Genesis 2:2; II.4 on Lamech; III.8–9 and IV.9.
+      url: https://archive.org/download/patrologiaecur107mign/patrologiaecur107mign.pdf#page=236
+      evidence: The named Greek readings on the sixth day and Jacob’s 75 descendants can be checked in Swete Genesis 2:2
+        and 46:27.
+    - id: bede-in-principium-genesis-latin
+      status: text-inspected
+      locator: Bede I.7, Genesis 1:8.
+      url: https://archive.org/download/bim_early-english-books-1641-1700_1850_91/bim_early-english-books-1641-1700_1850_91.pdf
+      evidence: Bede explicitly discusses the addition “and God saw that it was good” on the second day, which he says is
+        absent from the Hebrew. Swete places the clause after naming the firmament; the Clementine Genesis 1:8 omits it.
+        Bede, 1.7. PL 91 (Paris 1850), one-based facsimile pp. 11–12; the independent 1862 impression has the passage on
+        pp. 13–14. https://archive.org/download/bim_early-english-books-1641-1700_1850_91/bim_early-english-books-1641-1700_1850_91.pdf#page=11
+    - id: bede-in-principium-genesis-hcf
+      status: text-inspected
+      locator: Bede I.7, Genesis 1:8.
+      url: https://github.com/HistoricalChristianFaith/Writings-Database/blob/d02d8dd426aaa9cee31fb4db113c0900a4986575/Bede/Commentary%20on%20Genesis.html
+      evidence: Bede explicitly discusses the addition “and God saw that it was good” on the second day, which he says is
+        absent from the Hebrew. Swete places the clause after naming the firmament; the Clementine Genesis 1:8 omits it.
+        Historical Christian Faith, June 15, 2024, explicitly credited to ChatGPT. Complete corresponding prose in the named
+        June edition. 16–16 of its text paragraphs including the work title and prefatory heading. https://github.com/HistoricalChristianFaith/Writings-Database/blob/d02d8dd426aaa9cee31fb4db113c0900a4986575/Bede/Commentary%20on%20Genesis.html
+    - id: basil-hexaemeron-greek
+      status: text-inspected
+      locator: Homily and section 2.1
+      url: https://archive.org/details/bim_early-english-books-1641-1700_1857_29
+      evidence: Explanation of invisible and unformed, the two adjectives in Swete. PG 29, PG 29:28b–29c, 1857 copy, one-based
+        facsimile pp. 412–413. https://archive.org/download/bim_early-english-books-1641-1700_1857_29/bim_early-english-books-1641-1700_1857_29.pdf#page=412
+    - id: basil-hexaemeron-latin
+      status: text-inspected
+      locator: Homily and section 2.1
+      url: https://archive.org/details/bim_early-english-books-1641-1700_1847_53
+      evidence: Explanation of invisible and unformed, the two adjectives in Swete. PL 53, 1847 copy. Printed running text,
+        one-based facsimile pp. 442–442. https://archive.org/download/bim_early-english-books-1641-1700_1847_53/bim_early-english-books-1641-1700_1847_53.pdf#page=442
+    - id: basil-hexaemeron-jackson
+      status: text-inspected
+      locator: Homily and section 2.1
+      url: https://archive.org/details/cu31924103070102
+      evidence: Explanation of invisible and unformed, the two adjectives in Swete. Blomfield Jackson, NPNF II.8 (1895),
+        pp. 58–59; Cornell PDF pp. 146–147. https://archive.org/download/cu31924103070102/cu31924103070102.pdf#page=146
+    - id: basil-hexaemeron-sophia-greek
+      status: text-inspected
+      locator: Homily and section 2.1
+      url: https://sophiascriptura.com/fathers/basil-hexaemeron/
+      evidence: 'Explanation of invisible and unformed, the two adjectives in Swete. Translation: Translated by Claude from
+        the Greek of Migne''s Patrologia Graeca 29 (scan OCR, corrections logged; lines lost in the scan marked …), then
+        compared section by section with the public-domain English of NPNF² 8 (Jackson, 1895); differences checked against
+        the Greek. Publisher locator PG 29:28b–29c. https://sophiascriptura.com/fathers/basil-hexaemeron/2-1/#p-2-1'
+    - id: basil-hexaemeron-sophia-latin
+      status: text-inspected
+      locator: Homily and section 2.1
+      url: https://sophiascriptura.com/fathers/eustathius-hexaemeron-metaphrasis/
+      evidence: 'Explanation of invisible and unformed, the two adjectives in Swete. Translation: Translated by Claude from
+        the Latin of the staged edition (digital text; corrections logged). No public-domain English translation exists and
+        no FOTC volume covers this work, so each batch was re-read against the Latin. Publisher locator PL 53:880a. https://sophiascriptura.com/fathers/eustathius-hexaemeron-metaphrasis/2-1/#p-2-1'
+    - id: basil-hexaemeron-wroot
+      status: text-inspected
+      locator: Homily and section 2.2
+      url: https://bereshit.wrootpress.com/persons/basil/
+      evidence: Rejection of interpreting the invisible and unformed earth as uncreated matter. Fresh draft (Claude), approved
+        by Wilson Pruitt · cc-by. PL 53, col. 880C. https://bereshit.wrootpress.com/witnesses/basil-hex-2-2-materia/
+    - id: augustine-literal-genesis-latin
+      status: text-inspected
+      locator: Book and chapter 1.18
+      url: https://archive.org/download/corpusscriptoru10wiengoog/corpusscriptoru10wiengoog.pdf#page=53
+      evidence: Augustine contrasts the Greek and Latin expression for the Spirit borne over the water with a Syriac Christian’s
+        explanation of brooding or warming. Swete has ἐπεφέρετο.
+    - id: augustine-literal-genesis-english
+      status: text-inspected
+      locator: Book and chapter 1.18
+      url: https://sophiascriptura.com/fathers/augustine-genesi-litteram/1-14/#p-1-18
+      evidence: Augustine contrasts the Greek and Latin expression for the Spirit borne over the water with a Syriac Christian’s
+        explanation of brooding or warming. Swete has ἐπεφέρετο.
+    - id: augustine-literal-genesis-wroot
+      status: text-inspected
+      locator: Book and chapter 1.18
+      url: https://bereshit.wrootpress.com/witnesses/aug-gnl-1-18-36/
+      evidence: Augustine contrasts the Greek and Latin expression for the Spirit borne over the water with a Syriac Christian’s
+        explanation of brooding or warming. Swete has ἐπεφέρετο.
+    - id: angelomus-genesis-latin
+      status: text-inspected
+      locator: Printed unit 4.4
+      url: https://archive.org/download/patrologiaecur115mign/patrologiaecur115mign.pdf#page=78
+      evidence: Angelomus reads the Greek question about offering rightly and dividing wrongly in contrast to the Latin and
+        Hebrew.
+    - id: angelomus-genesis-english
+      status: text-inspected
+      locator: Printed unit 1.2
+      url: https://bereshit.wrootpress.com/witnesses/angelom-gen-1-2-tohu/
+      evidence: The anonymous alternate reading is glossed word by word as invisible and unformed, corresponding to the two
+        adjectives here.
     - id: ambrose-paradiso-schenkl
       status: text-inspected
       locator: Section 26, Genesis 2:16–17
@@ -1238,6 +1664,60 @@ books:
     held_example: passage.alcuin-of-york.interrogationes-et-responsiones-in-genesim.latin-migne-pl-100.88
   Ex:
     witnesses:
+    - id: haimo-auxerre-genesis-garnier-1884
+      status: text-inspected
+      locator: Garnier 1884, gloss 15.9, PL 131, col. 86. Swete, Ex 13:18, p. 130.
+      url: https://archive.org/download/theoldtestamenti00unknuoft/page/n161.jpg?scale=2
+      evidence: Haimo compares the fourth generation returning in Genesis 15:16 with the fifth generation of the Israelites
+        leaving Egypt. Swete prints πέμπτῃ δὲ γενεᾷ in the running text of Exodus 13:18 on page 130, across the second line
+        of verse 18. The Clementine reads armati. The commentary ascribes the saying to Moses.
+    - id: rabanus-exodus-prael
+      status: text-inspected
+      locator: I.7 and I.8, Munich canvases 424–430, printed pp.404–410.
+      url: https://www.digitale-sammlungen.de/en/view/bsb00036900?page=424
+      evidence: Both chapters have the same printed heading. The body first explains Moses’ speech and then the return to
+        Egypt.
+    - id: rabanus-exodus-migne
+      status: text-inspected
+      locator: II.1 on Exodus 13:18, PL 108 cols.55–62.
+      url: https://archive.org/download/patrologiaecur108mign/patrologiaecur108mign.pdf#page=35
+      evidence: Rabanus distinguishes the fifth generation in the Septuagint from the armed ascent associated with Aquila
+        and Hebrew; Swete’s running Greek gives the fifth generation.
+    - id: rabanus-exodus-taylor
+      status: text-inspected
+      locator: Printed p.47, historical volume II, PDF p.59.
+      url: https://archive.org/download/mediaevalmindhis02tayliala/mediaevalmindhis02tayliala.pdf#page=59
+      evidence: The selection interprets the crossing as baptism and the manna and water as spiritual food and drink.
+    - id: rabanus-exodus-duemmler
+      status: text-inspected
+      locator: MGH Epp. V, pp.394–396, no.9, with the final blessing on p.396.
+      url: https://www.dmgh.de/mgh_epp_5/index.htm#page/395/mode/1up
+      evidence: The letter explains the Passover, the crossing of the sea, manna and the water from the rock using Pauline
+        and Johannine testimony.
+    - id: rabanus-exodus-karlsruhe
+      status: text-inspected
+      locator: Cod. Aug. perg. 49, pp.103–238, with the exposition beginning on p.104.
+      url: https://digital.blb-karlsruhe.de/i3f/v20/3204636/canvas/3206304
+      evidence: The text interprets the household that entered Egypt; its final extant leaf breaks off while interpreting
+        the prohibition of a covenant with the inhabitants of the land.
+    - id: gregory-apologia-migne-greek
+      status: text-inspected
+      locator: PG 44 cols. 121–124, conclusion of the address to Peter
+      url: https://www.mignereadingroom.org/PG/44/mt/migne_62/
+      evidence: The name of the priestly vestment, Oracle, Manifestation and Truth, supplied in Swete Exodus 28:26 (ordinal
+        776, printed p.160) is applied to Gregory’s written offering. Clementine Exodus 28:30 uses Doctrinam et Veritatem.
+    - id: haimo-auxerre-genesis-pl131
+      status: text-inspected
+      locator: Haimo on Genesis 15:16, unit 15.9. Swete I, p. 130, Exodus 13:18.
+      url: https://archive.org/download/theoldtestamenti00unknuoft/page/n161.jpg?scale=2
+      evidence: Haimo compares the fourth generation returning in Genesis 15:16 with the fifth generation of the Israelites
+        leaving Egypt. Swete prints πέμπτῃ δὲ γενεᾷ in the running text of Exodus 13:18 on page 130, across the second line
+        of verse 18. The Clementine reads armati. The commentary ascribes the saying to Moses.
+    - id: theodoret-octateuch-sophia-greek
+      status: text-inspected
+      locator: Book and question 2.48
+      url: https://sophiascriptura.com/fathers/theodoret-quaestiones-octateuchum/read/
+      evidence: The Greek distinction between a formed and an unformed fetus is printed in Swete Ex 21:22–23.
     - id: alcuin-questions-genesis-latin
       status: text-inspected
       locator: Question 169
@@ -1304,6 +1784,11 @@ books:
     held_example: passage.irenaeus.adversus-haereses.roberts-rambaut-coxe-anf1-1887.4.14.3.checked
   Lev:
     witnesses:
+    - id: theodoret-octateuch-sophia-greek
+      status: text-inspected
+      locator: Book and question 3.28–29
+      url: https://sophiascriptura.com/fathers/theodoret-quaestiones-octateuchum/read/
+      evidence: In Lev 19:27 and 31 the technical terms for a hairstyle and ventriloquists are both directly interpreted.
     - id: augustine-locutiones-lev
       status: text-inspected
       locator: Book 3, §1, printed p. 570
@@ -1344,6 +1829,11 @@ books:
     held_example: passage.augustine.quaestiones-in-heptateuchum.zycha-csel-28-2-leipzig-2014.3.4
   Num:
     witnesses:
+    - id: theodoret-octateuch-sophia-greek
+      status: text-inspected
+      locator: Book and question 4.43
+      url: https://sophiascriptura.com/fathers/theodoret-quaestiones-octateuchum/read/
+      evidence: The single horn is construed in Balaam’s oracle, Swete Num 23:22.
     - id: augustine-locutiones-num
       status: text-inspected
       locator: Book 4, §2, printed p. 582
@@ -1378,6 +1868,20 @@ books:
     held_example: passage.augustine.quaestiones-in-heptateuchum.zycha-csel-28-2-leipzig-2014.4.3
   Deut:
     witnesses:
+    - id: haimo-auxerre-genesis-garnier-1884
+      status: text-inspected
+      locator: Garnier 1884, gloss 23.2, PL 131, col. 96. Swete, Deut 6:13, p. 355.
+      url: https://archive.org/download/theoldtestamenti00unknuoft/page/n386.jpg?scale=2
+      evidence: Haimo distinguishes the adoration and service owed to God. Swete’s Deuteronomy 6:13 prints φοβηθήσῃ and αὐτῷ
+        λατρεύσεις. Its apparatus records προσκυνήσεις for φοβηθήσῃ, the addition of μόνῳ after αὐτῷ and a form of λατρεύω
+        in witness A. Haimo’s quotation also corresponds to the Gospel forms of the command. No particular Greek witness
+        is identified by him.
+    - id: theodoret-octateuch-sophia-greek
+      status: text-inspected
+      locator: Book and question 5.13, 5.28, 5.42
+      url: https://sophiascriptura.com/fathers/theodoret-quaestiones-octateuchum/read/
+      evidence: Swete’s apparatus at Deut 14:1 attests the Phoebus term. Its running print retains the initiation clause
+        in 23:17 and the angels in 32:43.
     - id: tobia-original
       status: text-inspected
       locator: Section 48, Schenkl p. 546
@@ -1448,6 +1952,11 @@ books:
     held_example: passage.irenaeus.adversus-haereses.roberts-rambaut-coxe-anf1-1887.4.18.1.checked
   Jos:
     witnesses:
+    - id: theodoret-octateuch-sophia-greek
+      status: text-inspected
+      locator: Book and question 6.20
+      url: https://sophiascriptura.com/fathers/theodoret-quaestiones-octateuchum/read/
+      evidence: Swete’s suffix 24:33b supplies Eglon and eighteen years of subjection.
     - id: augustine-locutiones-jos
       status: text-inspected
       locator: Book 6, §1, printed p. 613
@@ -1482,6 +1991,11 @@ books:
     held_example: passage.augustine.quaestiones-in-heptateuchum.zycha-csel-28-2-leipzig-2014.6.1
   Judg:
     witnesses:
+    - id: theodoret-octateuch-sophia-greek
+      status: text-inspected
+      locator: Book and question 7.6, 7.23
+      url: https://sophiascriptura.com/fathers/theodoret-quaestiones-octateuchum/read/
+      evidence: Swete’s Rechab clause in 1:19 and the foxes in 1:35 are named and interpreted in the source.
     - id: augustine-locutiones-judg
       status: text-inspected
       locator: Book 7, §1, printed p. 620
@@ -1771,6 +2285,36 @@ books:
     held_example: passage.rabanus-maurus.expositio-in-librum-esther.2026-10-12-migne-pl109-wikisource.assuerus-regnum
   Job:
     witnesses:
+    - id: haimo-auxerre-genesis-garnier-1884
+      status: text-inspected
+      locator: PL 131, Garnier 1884, gloss 10.17, printed col. 81. Swete II, p. 519, Job 1:1.
+      url: https://archive.org/download/oldtestamentingr02swetuoft/page/n536.jpg?scale=2
+      evidence: Haimo explains Hus in the genealogy through the land of Job and refers to the Greek designation Ausititem.
+        Swete prints Αὐσίτιδι at Job 1:1.
+    - id: haimo-auxerre-genesis-pl131
+      status: text-inspected
+      locator: PL 131, Genesis gloss 10.17 on the sons of Aram, and Swete II, p.519.
+      url: https://archive.org/download/oldtestamentingr02swetuoft/page/n536.jpg?scale=2
+      evidence: Haimo connects Hus with the country in Greek Job 1:1. The printed Greek explicitly names Ausitis.
+    - id: augustine-literal-genesis-latin
+      status: text-inspected
+      locator: Book and chapter 11.20
+      url: https://archive.org/download/corpusscriptoru10wiengoog/corpusscriptoru10wiengoog.pdf#page=379
+      evidence: The beginning of the Lord’s fashioning, made to be mocked by his angels, is explicitly expounded in comparison
+        with the dragon of the psalm. The angels’ mocking appears in the Greek verse and differs from the Clementine sword
+        clause.
+    - id: augustine-literal-genesis-english
+      status: text-inspected
+      locator: Book and chapter 11.20
+      url: https://sophiascriptura.com/fathers/augustine-genesi-litteram/11-15/#p-11-20
+      evidence: The beginning of the Lord’s fashioning, made to be mocked by his angels, is explicitly expounded in comparison
+        with the dragon of the psalm. The angels’ mocking appears in the Greek verse and differs from the Clementine sword
+        clause.
+    - id: angelomus-genesis-latin
+      status: text-inspected
+      locator: Printed unit 10.12
+      url: https://archive.org/download/patrologiaecur115mign/patrologiaecur115mign.pdf#page=87
+      evidence: The commentator identifies the land of Hus with the Greek form of the district in Job.
     - id: interpellatione-original
       status: text-inspected
       locator: Book and section 2.2, Schenkl p. 233
@@ -1799,6 +2343,24 @@ books:
         absent in Greek Job.
   Ps:
     witnesses:
+    - id: augustine-literal-genesis-latin
+      status: text-inspected
+      locator: Book and chapter 2.15
+      url: https://archive.org/download/corpusscriptoru10wiengoog/corpusscriptoru10wiengoog.pdf#page=83
+      evidence: The sun’s rule over the day supplies Augustine’s comparison with the Greek wording in Genesis. The psalm
+        has ἐξουσίαν.
+    - id: augustine-literal-genesis-english
+      status: text-inspected
+      locator: Book and chapter 2.15
+      url: https://sophiascriptura.com/fathers/augustine-genesi-litteram/2-15/#p-2-15
+      evidence: The sun’s rule over the day supplies Augustine’s comparison with the Greek wording in Genesis. The psalm
+        has ἐξουσίαν.
+    - id: angelomus-genesis-latin
+      status: text-inspected
+      locator: Printed unit 11.4
+      url: https://archive.org/download/patrologiaecur115mign/patrologiaecur115mign.pdf#page=88
+      evidence: The commentator explains the Greek adjective for iron in the quoted phrase and compares the otherwise similar
+        Latin word for stars.
     - id: interpellatione-original
       status: text-inspected
       locator: Book and section 3.7, Schenkl p. 252
@@ -2081,6 +2643,20 @@ books:
         exposition and running scriptural lemmata.
   Hab:
     witnesses:
+    - id: haimo-auxerre-genesis-garnier-1884
+      status: text-inspected
+      locator: Garnier 1884, gloss 27.5, PL 131, col. 105. Swete, Hab 3:14, p. 62.
+      url: https://archive.org/download/theoldtestamenti03swetuoft/page/n85.jpg?scale=2
+      evidence: 'Haimo describes an unnamed prophet’s poor man eating in secret as he interprets Esau’s return. Swete III,
+        printed p. 62, Habakkuk 3:14, has the poor man as subject of eating in its third line. The Clementine has the poor
+        person as object. The opening clause differs: Haimo has mouths, while Swete has bridles.'
+    - id: haimo-auxerre-genesis-pl131
+      status: text-inspected
+      locator: Haimo on Esau, unit 27.5. Swete III, p. 62, Habakkuk 3:14.
+      url: https://archive.org/download/theoldtestamenti03swetuoft/page/n85.jpg?scale=2
+      evidence: 'Haimo describes an unnamed prophet’s poor man eating in secret as he interprets Esau’s return. Swete III,
+        printed p. 62, Habakkuk 3:14, has the poor man as subject of eating in its third line. The Clementine has the poor
+        person as object. The opening clause differs: Haimo has mouths, while Swete has bridles.'
     - id: glossa-irht
       status: text-inspected
       locator: Capitulum 1, marginal gloss 47_marg3213

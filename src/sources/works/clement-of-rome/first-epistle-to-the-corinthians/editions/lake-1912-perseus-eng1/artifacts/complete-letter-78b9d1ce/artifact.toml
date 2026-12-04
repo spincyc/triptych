@@ -1,0 +1,21 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.clement-of-rome.first-epistle-to-the-corinthians.lake-1912-perseus-eng1.complete-letter-78b9d1ce"
+edition_id = "edition.clement-of-rome.first-epistle-to-the-corinthians.lake-1912-perseus-eng1"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+license = "CC-BY-SA-4.0"
+rights_jurisdiction = "International"
+rights_basis = "The 1912 text is in the US public domain. The digitized XML and its normalized adaptation are made available under Creative Commons Attribution-ShareAlike 4.0, as specified in the source XML header; see https://creativecommons.org/licenses/by-sa/4.0/."
+provenance = "The salutation and chapters 1–65 in the 1912 Lake en witness. The full TEI preserves historical pagination, notes and marginal apparatus and identifies the original print, contributor history and reuse terms."
+retrieved = "2026-12-03"
+sha256 = "78b9d1ce1db14faf2d9502db3ef24eb4d13895b4cb385380ac48334065b44e68"
+byte_size = 70091
+path = "src/sources/works/clement-of-rome/first-epistle-to-the-corinthians/editions/lake-1912-perseus-eng1/artifacts/complete-letter-78b9d1ce/source.txt"
+encoding = "utf-8"
+derived_from = "artifact.clement-of-rome.first-epistle-to-the-corinthians.lake-1912-perseus-eng1.tei-2875d0a7"
+transformation = "Retain body text for each native section in order, omit editorial notes, apparatus and page markers, and normalize whitespace. Print chapter headings in a consistent form and write each native numbered section on a separate line. The underlying digital wording, including occasional OCR slips, is preserved."
+source_url = "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/6d5136fa5a7b50578a054e2217be0cab6badc935/data/tlg1271/tlg001/tlg1271.tlg001.perseus-eng1.xml"
+indexable = true

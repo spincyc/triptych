@@ -1,0 +1,20 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.bede.super-epistolas-catholicas-expositio.latin-migne-pl93.second-peter-selected-latin-b7dbf0a5"
+edition_id = "edition.bede.super-epistolas-catholicas-expositio.latin-migne-pl93"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "Page images of the nineteenth-century Migne printing, public domain in the United States by expiration. Mechanical scanning adds no new literary text. The exact file preserves the page markings and attribution; the project claims no rights in these images."
+rights_jurisdiction = "United States"
+provenance = "Eighteen complete Latin PL 93 lemma paragraphs transcribed directly from the verified historical plate. Oxford Giles and volume OCR provide separate optical controls. Copyright-sensitive modern electronic editions are excluded as transcription sources."
+retrieved = "2026-12-04"
+sha256 = "b7dbf0a5bc3ca8d06a0ad8f80fda10ac16b286ea9cc48b3cd01aa80719ae4bcd"
+byte_size = 3852
+path = "src/sources/works/bede/super-epistolas-catholicas-expositio/editions/latin-migne-pl93/artifacts/second-peter-selected-latin-b7dbf0a5/source.txt"
+indexable = true
+source_url = "https://www.documentacatholicaomnia.eu/02m/0627-0735,_Beda_Venerabilis,_Super_Epistolas_Catholicas_Expositio,_MLT.pdf"
+derived_from = "artifact.bede.super-epistolas-catholicas-expositio.latin-migne-pl93.bede-epistles-47c3037a"
+transformation = "Join typeset lines and split words, normalize citation capitals, retain printed Latin. One printed paragraph per line."
+encoding = "utf-8"
