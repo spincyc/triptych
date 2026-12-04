@@ -1,0 +1,24 @@
+{
+  "artifact_path": "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b/synthesis.tex",
+  "disposition": "PASS",
+  "finding_dispositions": [
+    {
+      "id": "SYN-01",
+      "note": "No interpretation is numbered in the commentary. Augustine's two points stand in separate paragraphs, each with the interpretation that uses it, and transitions state content.",
+      "outcome": "repaired"
+    },
+    {
+      "id": "SYN-02",
+      "note": "The contrast about the last things is replaced by what the three interpretations share and why the Lord's nearness is a joy in each, from sections/50-comparison.tex.",
+      "outcome": "repaired"
+    },
+    {
+      "id": "SYN-03",
+      "note": "The response is named as the middle of verse 10 and translated, and Mary's line (Lk 1:47) is given in Latin and English.",
+      "outcome": "repaired"
+    }
+  ],
+  "iteration": 1,
+  "stage": "derive-synthesis",
+  "summary": "Repaired SYN-01 to SYN-03 in the concise study and cleared the advisories SYN-04 to SYN-07. The interpretations are named or described instead of numbered, the closing contrast is replaced by the accepted study's comparison, and the canticle response is identified and translated. All synthesis-preflight checks pass. Files changed under the leaf: sections/concise/04-themes.tex, sections/concise/10-commentary.tex, sections/concise/90-apparatus.tex, generation-metadata.tex, research/production-review.md."
+}

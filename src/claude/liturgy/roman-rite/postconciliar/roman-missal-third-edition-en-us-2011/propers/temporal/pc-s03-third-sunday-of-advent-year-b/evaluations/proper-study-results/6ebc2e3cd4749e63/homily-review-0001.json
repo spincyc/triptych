@@ -1,0 +1,298 @@
+{
+  "disposition": "PASS",
+  "findings": [
+    {
+      "id": "HOM-07",
+      "location": "sections/homily/10-homily.tex, lines 49, 51-52, 61 and 82-83",
+      "problem": "Four references are clear on the page and can be missed on one hearing. (a) Line 49, 'that song': the song just quoted is Mary's, and the one meant is Isaiah's. (b) Lines 51-52, 'when the bridegroom called them in': so far the listener has met a bridegroom only in the comparison of lines 24-25 ('as happy in his clothes as a bridegroom or a bride'). No wedding has been mentioned, and the speech does not say that the bridegroom is Christ until lines 88-89, after John's whole account of his joy. (c) Line 61, 'It takes it from us altogether', has two pronouns for two things. (d) Lines 82-83, 'Whatever he had was given to him from heaven', comes directly after 'the bridegroom had come', and can be heard of the bridegroom.",
+      "required_result": "Each reference is named. For example: (a) 'Saint Cyril of Jerusalem once put Isaiah's song beside the preaching of John the Baptist.' (b) 'so that they would be found clean when Christ, the bridegroom, called them in to the wedding.' (c) 'Grave sin does more than soil the robe. We lose the robe altogether.' (d) 'Whatever John had was given to him from heaven, and he knew it.' The note's word count follows any change.",
+      "severity": "advisory"
+    },
+    {
+      "id": "HOM-08",
+      "location": "sections/homily/10-homily.tex, lines 103-107 (the ending)",
+      "problem": "The speech says that Christ will be hard to recognize, and its next sentence offers courage to someone 'afraid to meet him', and the speech has not said why anyone would be afraid. The hesitation it has spoken of is about the robe. Since the meeting is the one 'in this Mass, under the appearances of bread and wine', a person who has lost the robe by grave sin could also hear the sentence as encouragement to come to Communion first, although lines 61-62 send him to confession.",
+      "required_result": "The fear comes from what the speech has been about, and the encouragement agrees with lines 61-62. For example: 'If you are afraid to meet him because of what you have done with the robe, take courage. Our God is coming to save us, and he gives the robe back to those who confess their sins.' The last sentence can stand.",
+      "severity": "advisory"
+    },
+    {
+      "id": "HOM-09",
+      "location": "sections/homily/90-note.tex, lines 28-29",
+      "problem": "The note gives a place for everything the speech reports except the sentences on grave sin and confession. It says that they 'state the Church's teaching' and does not say where a reader can find it.",
+      "required_result": "The note names one place for the teaching, checked before it is cited; the Catechism of the Catholic Church on the sacrament of Penance (no. 1446, cited here from memory) is a likely one. The References list the work.",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 1,
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "postconciliar",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "homily-body",
+          "kind": "homily",
+          "path": "sections/homily/10-homily.tex",
+          "references": [
+            "format.tex",
+            "propers/verified.md",
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "depends_on": [
+            "homily-body"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "homily-note",
+          "kind": "terminal-apparatus",
+          "path": "sections/homily/90-note.tex",
+          "references": [
+            "format.tex",
+            "propers/verified.md",
+            "research/interpretations.md",
+            "research/scope.md"
+          ]
+        }
+      ],
+      "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b",
+      "element_keys": [
+        "entrance-antiphon",
+        "collect",
+        "first-reading",
+        "responsorial-psalm",
+        "second-reading",
+        "acclamation",
+        "gospel",
+        "prayer-over-offerings",
+        "preface",
+        "communion-antiphon",
+        "prayer-after-communion",
+        "solemn-blessing"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "Jerome",
+            "Cyril of Jerusalem",
+            "Gregory of Nyssa",
+            "Augustine of Hippo",
+            "Cyril of Alexandria",
+            "Gregory the Great",
+            "Irenaeus of Lyons",
+            "Ambrose of Milan",
+            "John Chrysostom",
+            "Thomas Aquinas"
+          ],
+          "carrying_authors": [
+            "Jerome",
+            "Cyril of Jerusalem",
+            "Gregory of Nyssa",
+            "Augustine of Hippo",
+            "Cyril of Alexandria",
+            "Gregory the Great",
+            "Irenaeus of Lyons",
+            "Ambrose of Milan"
+          ],
+          "component_keys": [
+            "one-voice"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "one-voice",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "authors": [
+            "Augustine of Hippo",
+            "Gregory the Great",
+            "John Chrysostom",
+            "Cyril of Alexandria",
+            "Ambrose of Milan",
+            "Bernard of Clairvaux",
+            "Bede"
+          ],
+          "carrying_authors": [
+            "Augustine of Hippo",
+            "Gregory the Great",
+            "John Chrysostom",
+            "Cyril of Alexandria",
+            "Ambrose of Milan",
+            "Bernard of Clairvaux"
+          ],
+          "component_keys": [
+            "unknown-in-your-midst"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "unknown-in-your-midst",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "authors": [
+            "Augustine of Hippo",
+            "Gregory the Great",
+            "Jerome",
+            "Bede",
+            "Cyril of Alexandria",
+            "John Chrysostom",
+            "Ambrose of Milan",
+            "Thomas Aquinas"
+          ],
+          "carrying_authors": [
+            "Augustine of Hippo",
+            "Gregory the Great",
+            "Jerome",
+            "Bede",
+            "Cyril of Alexandria",
+            "John Chrysostom",
+            "Ambrose of Milan"
+          ],
+          "component_keys": [
+            "before-the-judge"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "before-the-judge",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-date-location",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b",
+    "files": {
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b/format.tex": "3d832f887e6a19513ea0233bfec6fee30b4d0ace5513dcc26e945e3e02839531",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b/homily.tex": "5b7eb51c504304de5d0bf9d990d5f6ab562800d708407b4004a44a0fc195d798",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b/propers/verified.md": "974fcdbb39d1c1100534122e11552075cf5ba5abc76f8ca2597c83758eb6a056",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b/research/interpretations.md": "ce29f3d1c9a09aa5182898663c34d0e98f8210f74315f34d8e4c45d2cc21acbb",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b/research/scope.md": "0e116d973c6138dd40ee61656ff91e17bb8c7d1d899875752defcf90a6e2e184",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b/sections/homily/10-homily.tex": "5ae0197a33f16c3c9b5c6788b361374070d16f9f2933b25912f2b86ddb61d338",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b/sections/homily/90-note.tex": "22b925d91dbb59f16191d61459d9b8e1e9c8e57568e1f6f718e7e0cbadcd4b1f",
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/preamble.tex": "93c252c481a4938db4b70b9f09a0edeaa667a0db8bf94e643caa07e7f2b34619",
+      "src/common/propers-format.tex": "7fd57a91416b5e024011f781e2f124fa2fe07132fbec315abb6f5c0c323ceeec",
+      "src/common/propers-homily.tex": "bd8098dbbd899d7942bad73ffbe7f7dba30d63d59df363a81745a8f68125499b"
+    },
+    "generation_provenance": {
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "20",
+            "81d5ea24d5b46f918fcf703ca2c7f13dd9b7154fa34b674219fac23785449f64",
+            "6ebc2e3cd4749e63",
+            "5c718c1d43676be2fbd6a5d98492b5bf1e546dec",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "provider": "claude",
+    "review": "homily",
+    "schema": 1
+  },
+  "stage": "homily-review",
+  "summary": "Reviewed the homily 'The Robe We Were Given' (sections/homily/10-homily.tex and 90-note.tex) as one hearing of a speech and then against its evidence. It makes one argument from this Mass: the singer of Isaiah 61:10 is glad of a robe she was given, so the assembly can sing her line honestly, and John, who claims nothing for himself, is glad in the same way because nobody receives anything unless it is given from heaven (John 3:27). The argument would not survive other readings. Checked at their loci: Jerome on Isaiah 61:1-3 and 61:10-11, Cyril of Jerusalem Catechesis 3.1-2, the opening of Chrysostom's Homily 14 on Philippians, John 1 and 3 and Isaiah 61 in the Douay-Rheims, and the first two interpretations of the accepted study. Every attribution is faithful, and every Scripture quotation matches the tracked text. The spoken text has 1,349 words, as the note says: 10.4 to 11.2 minutes at 130 to 120 words a minute. The three blocking findings recorded at the last homily review are repaired. The invitation was compared with the homilies of the two previous Sundays and the endings of four earlier ones in this series, and repeats none of them. Limits: no delivery was timed, no print or web rendering was inspected, and the mechanical gates were not run again. No blocking defect remains; three advisories are recorded."
+}
