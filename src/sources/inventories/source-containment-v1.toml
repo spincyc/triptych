@@ -66391,7 +66391,7 @@ author = "Richard Challoner"
 title = "Annotations to the Rheims New Testament"
 work_id = "work.richard-challoner.new-testament-annotations"
 locator = "The Matthew verse notes in Gutenberg eBook 1581, between the Matthew and Mark title headings. Its Matthew segment identifies each physical paragraph. The Mark annotations have their own book segment."
-basis = "All seventy-five specific notes have independent verse-number and lemma controls in the American Douay-Rheims edition. The Bible text and the notes have separate authorship. The 10 Mark notes have been checked against the numbered American edition across all 16 chapters."
+basis = "All seventy-five specific notes have independent verse-number and lemma controls in the American Douay-Rheims edition. The Bible text and the notes have separate authorship. The 10 Mark notes have been checked against the numbered American edition across all 16 chapters. The Luke segment preserves all 29 printed annotations in 28 source paragraphs across the 24 chapters, including the cross-reference at 8:10."
 
 [[containers]]
 id = "artifact.augustine.quaestiones-in-heptateuchum.zycha-csel-28-2-1895.harvard-google-pdf-d03c5ca0"
@@ -67803,3 +67803,34 @@ work_id = "work.juan-luis-vives.commentarii-in-de-civitate-dei"
 whole = false
 locator = "Books I–XXII in the TCP XML, one segment per book."
 basis = "The 587 separately encoded groups in the 1610 English translation have been bounded across all twenty-two books. The extent relative to the original Latin remains under review."
+
+[[containers]]
+id = "work.greek-catena-compilers.catena-in-lucam-codex-zacynthius"
+manifest_sha256 = "d52ed37c5267f0c585b948c93d17de7c4367a2eb1bd3acd10f70d8989e2d9f5f"
+status = "partial"
+basis = "The two primary Birmingham TEI files independently identify 343 numbered scholia and distinguish source/editorial notes from copied attribution labels. Seven original/English extracts and the three works from which they were taken were verified in their native contexts."
+unresolved = "The remaining quotations include several named, anonymous, uncertain and damaged sources. Do not extrapolate any of the three reviewed attributions to the entire chain."
+
+[[containers.constituents]]
+author = "Origen"
+title = "Homiliae in Lucam"
+work_id = "work.origen.homiliae-in-lucam"
+locator = "Codex Zacynthius undertext, scholia 006-1 and 111-1."
+extent_unresolved = "The excerpts number complete manuscript scholia, each representing only a portion of the source work."
+basis = "The per-scholium scholarly source notices in both TEI files identify Origen’s first and twenty-third Homilies on Luke."
+
+[[containers.constituents]]
+author = "Cyril of Alexandria"
+title = "Commentary on the Gospel of Saint Luke"
+work_id = "work.cyril-of-alexandria.commentary-on-luke"
+locator = "Codex Zacynthius undertext, scholia 079-2, 192-1, 198-1 and 265-1."
+extent_unresolved = "The excerpts number complete manuscript scholia, each representing only a portion of the source work."
+basis = "The per-scholium scholarly source notices in both TEI files identify Cyril’s Luke Homilies 2, 37, 38 and 52."
+
+[[containers.constituents]]
+author = "John Chrysostom"
+title = "Homiliae in Matthaeum"
+work_id = "work.john-chrysostom.homiliae-in-matthaeum"
+locator = "Codex Zacynthius undertext, scholia 105-2."
+extent_unresolved = "The excerpts number complete manuscript scholia, each representing only a portion of the source work."
+basis = "The per-scholium scholarly source notices in both TEI files identify Chrysostom’s tenth Homily on Matthew."
