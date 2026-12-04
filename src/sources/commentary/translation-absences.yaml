@@ -198,50 +198,6 @@ absences:
     Public access to the preview does not establish permission to reproduce John 20.
   overturned_by: A verified English counterpart with an applicable public licence or permission for these passages.
 
-- work_id: work.ambrose.hexameron
-  language: en
-  finding: no-verified-translation
-  checked_on: '2026-11-30'
-  reason: >-
-    John J. Savage translated the Hexameron for Fathers of the Church 42. The U.S. Copyright Office
-    records publication on 13 November 1961 and a 1980 registration for the English translation.
-    The work’s 1961 publication required timely renewal to secure a second U.S. term. No matching
-    renewal was found in the searches below; reuse of this specific printing remains unverified.
-  evidence: >-
-    The original registration TX0000415003 names Fathers of the Church, Inc. as claimant
-    (https://publicrecords.copyright.gov/detailed-record/voyager_13313939).
-    Copyright Office Circular 15A explains the renewal rule (https://www.copyright.gov/circs/circ15a.pdf).
-    The Office’s January 2026 raw renewal dataset, renewal_2026_01.zip, SHA-256
-    1b32a0640f995f41f1a72cc56b0d6d5de73aa39b2b63c4ffc9e64e8b320a1dde, yielded no renewal
-    referring to TX0000415003 or identifying this text under Hexameron, Hexaemeron, De paradiso,
-    Cain and Abel, or Fathers of the Church (https://www.copyright.gov/economic-research/usco-datasets/).
-    A separate CPRS keyword search for Hexameron retrieved nine records, including the original
-    registration and no RE-class record. Catholic University of America Press lists Savage’s later
-    2004 edition (https://www.cuapress.org/9780813213835/hexameron-paradise-cain-and-abel/).
-  nineteenth_century: >-
-    None. The Nicene and Post-Nicene Fathers second series volume 10 is Ambrose:
-    Select Works and Letters, and its table of contents runs On the Duties of
-    the Clergy, On the Holy Spirit, On the Decease of Satyrus, the Exposition of
-    the Christian Faith and the letters. It carries no Genesis material at all.
-    The near miss worth naming so it is not mistaken for a hit later: H. W.
-    Norman's The Anglo-Saxon Version of the Hexameron of St. Basil (London,
-    1848) prints AElfric's Old English Hexameron with a facing modern English,
-    and AElfric drew on Ambrose as well as Basil — but it is AElfric's own
-    composition and not a translation of either father.
-  aliases_searched:
-  - Hexameron
-  - Hexaemeron
-  - Exameron
-  - Hexameron seu de principiis rerum
-  - Six Days of Creation
-  - Ambrosius Mediolanensis
-  - Ambrose of Milan
-  - Patrologia Latina 14
-  - CSEL 32/1
-  overturned_by: >-
-    An edition-specific rights determination addressing any renewal under another title or registration,
-    permission to reproduce the translation, or a rights-cleared historical English witness.
-
 - work_id: work.jerome.quaestiones-hebraicae-in-genesim
   language: en
   finding: partial-public-domain
@@ -332,35 +288,7 @@ absences:
   - The Complete Works of Venerable Bede
   overturned_by: A HathiTrust full-text hit inside the Giles volumes.
 
-- work_id: work.alcuin-of-york.interrogationes-et-responsiones-in-genesim
-  language: en
-  finding: in-copyright
-  checked_on: 2026-08-01
-  reason: >-
-    The only English rendering located is John Litteral's Questions and Answers
-    on Genesis by Augustine, Ambrosiaster, and Alcuin (CreateSpace, 2018), a
-    self-published devotional volume by a living author and firmly in copyright.
-    How much of the Interrogationes it renders could not be established from its
-    catalogue record. No academic translation exists.
-  nineteenth_century: >-
-    None. The Victorian and Edwardian Alcuin literature is biography and letters
-    throughout — Lorenz and Slee's Life of Alcuin (1837), West's Alcuin and the
-    Rise of the Christian Schools (1892), Gaskoin (1904), Browne (1908), Page's
-    Letters of Alcuin (1909) — and the modern translation list (Godman 1985,
-    Isbell 1971, Allott 1974, Sturgeon 1953, Howell 1965) contains no Genesis
-    work either.
-  aliases_searched:
-  - Interrogationes et responsiones in Genesim
-  - Interrogationes et responsiones in Genesin
-  - Quaestiones in Genesim
-  - Questions and Answers on Genesis
-  - Alcuinus
-  - Albinus Flaccus
-  - Alcuin of York
-  - Patrologia Latina 100
-  overturned_by: >-
-    An unpublished dissertation translation, which is the most plausible route
-    for this work and which catalogue-level metadata cannot see.
+
 
 - work_id: work.angelomus-of-luxeuil.commentarius-in-genesim
   language: en
@@ -544,6 +472,56 @@ absences:
 # English is a real offer to a reader and not a duplicate: Healey's Jacobean
 # City of God and Dods's Victorian one are two different books.
 also_found:
+- work_id: work.ambrose.de-paradiso
+  language: en
+  finding: separate-published-translation
+  checked_on: '2026-12-03'
+  note: Updated Works presents a separately translated Migne text in fifteen chapters. The work and publisher’s about
+    page identify free access, with no public redistribution licence located. https://updatedworks.com/ambrose-of-milan/de-paradiso/
+    https://updatedworks.com/about/ Catholic University of America Press also publishes a later issue of Savage, whose
+    1961 New York printing has its own record and renewal search. https://www.cuapress.org/9780813213835/hexameron-paradise-cain-and-abel/
+- work_id: work.alcuin-of-york.interrogationes-et-responsiones-in-genesim
+  language: en
+  finding: separate-published-translation
+  checked_on: '2026-12-03'
+  note: Wroot Press publishes eleven particular questions in CC BY English, with two distinct renderings of Q33. The
+    remaining 271 original units, including the preface, have no verified distributable English in this search. Sarah
+    Van Der Pas is credited for the modern extract headed Q1–172, whose online selection has gaps; its host supplies
+    no general reuse license. John Gee independently translates Q152 in Traditions About the Early Life of Abraham (2001),
+    p. 217. Scripture Central says its own archive is by permission of the editors; it supplies no downstream license.
+    Ælfric’s Old English Interrogationes Sigewulfi is a selective reworking with additional material; the St Andrews
+    Fontes concordance records the relationships. Sophia’s full public catalogue and Migne.app’s publication sitemap
+    supplied no complete English version. https://bereshit.wrootpress.com/colophon/ https://historicalchristianfaith.github.io/Litteral-Patristic-Bible-Commentary/home/genesis/alcuin-of-york-questions-and-answers-on-genesis/
+    https://archive.bookofmormoncentral.org/sites/default/files/archive-files/pdf/tvedtnes/2023-03-03/03_section_3_christian_traditions_about_the_early_life_of_abraham_183-287.pdf#page=36
+    https://arts.st-andrews.ac.uk/fontes/text?id=627173f0661199490934c33e https://scripturecentral.org/archive/books/book-chapter/christian-traditions-about-the-early-life-of-abraham
+    https://sophiascriptura.com/data/ https://migne.app/sitemap.xml
+- work_id: work.rufinus-of-aquileia.de-benedictionibus-patriarcharum
+  language: en
+  finding: separate-published-translation
+  checked_on: '2026-12-03'
+  note: The 1878 PL print and SC 140 include Book II’s general introduction. The otherwise extensive Sophia CC0 English
+    has no corresponding passage and has a few qualified local omissions. https://sophiascriptura.com/fathers/rufinus-benedictiones-patriarcharum/
+    William Henry Fremantle translated four prefatory letters in NPNF II.3. His first Rufinus letter ends before IV;
+    the main expositions are expressly excluded. https://ccel.org/ccel/s/schaff/npnf203/cache/npnf203.txt Updated Works
+    offers a distinct English version. No specific republication grant was established for it. https://updatedworks.com/rufinus-of-aquileia/de-benedictionibus-patriarcharum/
+    The 1968 Sources Chrétiennes issue identifies its other translation as French by H. Rochais, revised by P. Antin.
+    https://sourceschretiennes.org/collection/SC-140
+- work_id: work.ambrose.hexameron
+  language: en
+  finding: separate-published-translation
+  checked_on: '2026-12-03'
+  note: The earlier absence was overturned by the complete 1961 US Savage printing, whose timely renewal was searched
+    in the official records and Stanford’s register, including the later registration TX0000415003. The bound physical
+    source and rights proof are separately registered. https://archive.org/download/fathersofthechur027571mbp/fathersofthechur027571mbp.pdf
+    https://publicrecords.copyright.gov/detailed-record/voyager_13313939 Historical Christian Faith’s 2026 revision of
+    Savage is distinct from its archived ChatGPT translation from Migne. https://raw.githubusercontent.com/HistoricalChristianFaith/Writings-Database/e68562d3a06bbf8d73fbfe80b65d174291c9758b/Ambrose%20of%20Milan/The%20Six%20Days%20of%20Creation.html
+    https://raw.githubusercontent.com/HistoricalChristianFaith/Writings-Database/4981c707c301134f9fe6a0d0e8431dea640fd731/Ambrose%20of%20Milan/The%20Six%20Days%20of%20Creation.html
+    Sophia publishes 334 credited CC0 English groups; some mark lacunae against corrected Schenkl. https://sophiascriptura.com/fathers/ambrose-hexameron/
+    Sabbatismus lists this particular Ambrose title as in preparation, without a published English reading or downloadable
+    volume. https://www.sabbatismus.com/en/san-ambrosio-de-milan/hexaemeron/ Updated Works publishes another version;
+    a reuse grant was not located. https://updatedworks.com/ambrose-of-milan/hexaemeron/ The 2004 Catholic University
+    of America Press issue is distinct from 1961. https://www.cuapress.org/9780813213835/hexameron-paradise-cain-and-abel/
+    H. W. Norman’s facing English of Ælfric’s Old English work and NPNF’s Basil belong to different authors.
 - work_id: work.ambrose.de-cain-et-abel
   language: en
   finding: separate-published-translation
@@ -694,11 +672,13 @@ also_found:
 
 - work_id: work.bede.in-marci-evangelium-expositio
   language: en
-  finding: acquired-partial-public-domain
-  checked_on: '2026-11-24'
-  acquisition: The 1842 Oxford Catena on Mark, translated by John Dalgairns, preserves two attributed stretches
-    of Bede’s exposition of Mark 10:42–45. It interleaves Theophylact and leaves parts of Bede untranslated.
-    Those parts are outside the English selections.
+  finding: acquired-complete-licensed-translation
+  checked_on: '2026-12-03'
+  acquisition: SermonIndex’s complete AI-assisted English of the letter and four books is available under CC BY-SA
+    4.0. The work-specific credit identifies the modern English and Migne PL 92. John Dalgairns’s 1842 Oxford
+    Catena on Mark separately supplies two excerpts on Mark 10:42–45 through Aquinas, interspersed with Theophylact.
+    Both historical excerpts and the new whole match are retained.
+  source: https://www.sermonindex.net/books/early-church-fathers-writings-volume-95/27
 
 - work_id: work.peter-chrysologus.sermones
   language: en

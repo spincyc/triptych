@@ -182,7 +182,7 @@ claiming a new USCCB revision.
   supplies a qualified ancient theory of names. Oehler and Koetschau are old
   editions, not substitutes for CCSL 1, later Sources Chrétiennes work, or
   fresh manuscript collation. Justin Martyr,
-  *Second Apology* 6, Dods--Reith, *Ante-Nicene Fathers* 1 (Buffalo, 1887),
+  *Second Apology* 6, Marcus Dods, *Ante-Nicene Fathers* 1 (Buffalo, 1887),
   printed p. 190, is controlled by the exact bounded OCR passage collated on
   2026-07-27 against the exact 628-page facsimile
   (`b50e358eebf85f06794c4dba16777eb6d27a35688a6c7a828b46c9d2190be8cc`).

@@ -11,6 +11,249 @@ schema: 1
 fragment_register: src/sources/commentary/fragment-loci.yaml
 harvest_register: src/sources/commentary/book-commentary-audit.yaml
 witnesses:
+  ambrose-paradiso-schenkl:
+    author: Ambrose of Milan
+    title: De paradiso
+    edition: University of Leipzig, 2014. CSEL 32.1, pp. 263–336, edited by Karl Schenkl. The first fascicle appeared in
+      1896; the bound volume appeared in 1897. https://raw.githubusercontent.com/OpenGreekAndLatin/csel-dev/2813e3a52b4206df0324299e5110e5bd0d95cee4/data/stoa0022/stoa042/stoa0022.stoa042.opp-lat1.xml
+    work_id: work.ambrose.de-paradiso
+    edition_id: edition.ambrose.de-paradiso.2014-leipzig-schenkl
+    artifact_id: artifact.ambrose.de-paradiso.2014-leipzig-schenkl.lemma-and-sections-6a1aac1e
+    language: la
+    url: https://raw.githubusercontent.com/OpenGreekAndLatin/csel-dev/2813e3a52b4206df0324299e5110e5bd0d95cee4/data/stoa0022/stoa042/stoa0022.stoa042.opp-lat1.xml
+    rights: Jouve prepared the transcription and encoding for the University of Leipzig, 2014. The edition grants CC BY-SA
+      4.0. The print-collated reading retains that licence. https://raw.githubusercontent.com/OpenGreekAndLatin/csel-dev/2813e3a52b4206df0324299e5110e5bd0d95cee4/data/stoa0022/stoa042/stoa0022.stoa042.opp-lat1.xml
+      https://creativecommons.org/licenses/by-sa/4.0/
+    tradition: Ambrose interprets the wording of Greek Genesis and Isaiah. Print-collated Latin of Schenkl’s edition. The
+      unmodified TEI and the two print issues are separately registered.
+  ambrose-paradiso-savage-1961:
+    author: Ambrose of Milan
+    title: De paradiso
+    edition: Fathers of the Church, Inc., New York, 1961. The Fathers of the Church, a new translation, volume 42. https://archive.org/download/fathersofthechur027571mbp/fathersofthechur027571mbp.pdf
+    work_id: work.ambrose.de-paradiso
+    edition_id: edition.ambrose.de-paradiso.1961-savage
+    artifact_id: artifact.ambrose.de-paradiso.1961-savage.running-text-71ec353c
+    language: en
+    url: https://archive.org/download/fathersofthechur027571mbp/fathersofthechur027571mbp.pdf
+    rights: This 1961 New York printing is in the public domain in the United States for lack of renewal. The volume’s
+      rights-search-d6a91236 artifact records the independent Stanford and US Copyright Office searches and their controls.
+      https://publicrecords.copyright.gov/detailed-record/voyager_13313939 https://exhibits.stanford.edu/copyrightrenewals
+    tradition: Ambrose interprets the wording of Greek Genesis and Isaiah. Retain the 77 numbered sections of the 1961
+      translation, the ornamental opening and the print readings checked on the page images. Normalize quotation typography,
+      including the electronic comparator’s marked quotations, whitespace, and running section labels. The registered volume
+      preserves the original typography and the translator’s footnotes.
+  ambrose-paradiso-hcf-chatgpt:
+    author: Ambrose of Milan
+    title: De paradiso
+    edition: Historical Christian Faith, publication of 26 February 2024. The publisher credits ChatGPT and gives no model
+      version. Its later HTML layout retains the wording of the translation in all 92 units, before its replacement with
+      the Savage translation. https://raw.githubusercontent.com/HistoricalChristianFaith/Writings-Database/4981c707c301134f9fe6a0d0e8431dea640fd731/Ambrose%20of%20Milan/On%20Paradise.html
+    work_id: work.ambrose.de-paradiso
+    edition_id: edition.ambrose.de-paradiso.2024-historical-christian-faith-chatgpt
+    artifact_id: artifact.ambrose.de-paradiso.2024-historical-christian-faith-chatgpt.chapter-paragraphs-4a51ecad
+    language: en
+    url: https://raw.githubusercontent.com/HistoricalChristianFaith/Writings-Database/4981c707c301134f9fe6a0d0e8431dea640fd731/Ambrose%20of%20Milan/On%20Paradise.html
+    rights: The publisher states that the works in its repository are in the public domain. Its source is the public-domain
+      Latin of Ambrose in Patrologia Latina 14. https://raw.githubusercontent.com/HistoricalChristianFaith/Writings-Database/7ba211908a8452ec0288c62f9391edd2b41793e8/README.md
+    tradition: Ambrose interprets the wording of Greek Genesis and Isaiah. Full readable chapter arguments and numbered
+      paragraphs in publisher order.
+  ambrose-paradiso-hcf-latin:
+    author: Ambrose of Milan
+    title: De paradiso
+    edition: Historical Christian Faith, publication of 26 February 2024. The publisher credits Catholic Library and the
+      Migne editors for the Latin transcription. https://raw.githubusercontent.com/HistoricalChristianFaith/Writings-Database/4981c707c301134f9fe6a0d0e8431dea640fd731/Ambrose%20of%20Milan/Latin/On%20Paradise%20LATIN.html
+    work_id: work.ambrose.de-paradiso
+    edition_id: edition.ambrose.de-paradiso.2024-historical-christian-faith-migne-latin
+    artifact_id: artifact.ambrose.de-paradiso.2024-historical-christian-faith-migne-latin.chapter-paragraphs-af299890
+    language: la
+    url: https://raw.githubusercontent.com/HistoricalChristianFaith/Writings-Database/4981c707c301134f9fe6a0d0e8431dea640fd731/Ambrose%20of%20Milan/Latin/On%20Paradise%20LATIN.html
+    rights: The publisher states that the works in its repository are in the public domain. Its source is the public-domain
+      Latin of Ambrose in Patrologia Latina 14. https://raw.githubusercontent.com/HistoricalChristianFaith/Writings-Database/7ba211908a8452ec0288c62f9391edd2b41793e8/README.md
+    tradition: Ambrose interprets the wording of Greek Genesis and Isaiah. Full readable chapter arguments and numbered
+      paragraphs in publisher order.
+  ambrose-paradiso-hcf-savage:
+    author: Ambrose of Milan
+    title: De paradiso
+    edition: Historical Christian Faith, November 2026 electronic revision of John J. Savage’s 1961 translation, with the
+      publisher’s correction of misprints. https://raw.githubusercontent.com/HistoricalChristianFaith/Writings-Database/7ba211908a8452ec0288c62f9391edd2b41793e8/Ambrose%20of%20Milan/On%20Paradise.html
+    work_id: work.ambrose.de-paradiso
+    edition_id: edition.ambrose.de-paradiso.2026-historical-christian-faith-savage
+    artifact_id: artifact.ambrose.de-paradiso.2026-historical-christian-faith-savage.running-text-659e4e03
+    language: en
+    url: https://raw.githubusercontent.com/HistoricalChristianFaith/Writings-Database/7ba211908a8452ec0288c62f9391edd2b41793e8/Ambrose%20of%20Milan/On%20Paradise.html
+    rights: Savage’s 1961 printing lacks US renewal as documented in its registered parent volume. Historical Christian
+      Faith identifies the source and releases its repository texts in the public domain. The named November revision corrects
+      misprints. https://raw.githubusercontent.com/HistoricalChristianFaith/Writings-Database/7ba211908a8452ec0288c62f9391edd2b41793e8/Ambrose%20of%20Milan/On%20Paradise.html
+      https://github.com/HistoricalChristianFaith/Writings-Database
+    tradition: Ambrose interprets the wording of Greek Genesis and Isaiah. Keep the full revised reading of each of the
+      77 sections, with the publisher’s editorial wording. Represent marked quotations with quotation marks in plain text.
+      Retain the separate source artifact with original typography and notes.
+  ambrose-paradiso-sabbatismus-en:
+    author: Ambrose of Milan
+    title: De paradiso
+    edition: Sabbatismus, Inversiones San Juan Diego. Published bilingual edition of Ambrose’s De paradiso. The EPUB package
+      records 9 September 2026 as its modification date. https://www.sabbatismus.com/en/san-ambrosio-de-milan/de-paradiso/
+    work_id: work.ambrose.de-paradiso
+    edition_id: edition.ambrose.de-paradiso.2026-sabbatismus-english
+    artifact_id: artifact.ambrose.de-paradiso.2026-sabbatismus-english.parallel-paragraphs-81ad1239
+    language: en
+    url: https://www.sabbatismus.com/content/books/de-paradiso-ambrosio/de-paradiso-ambrosio-bi-en.epub
+    rights: Inversiones San Juan Diego (Sabbatismus) identifies Ambrose’s Latin as public domain and licenses the translation
+      and alignment under CC BY-SA 4.0. The title leaf and the EPUB package both identify the publisher. https://www.sabbatismus.com/en/san-ambrosio-de-milan/de-paradiso/
+      https://creativecommons.org/licenses/by-sa/4.0/
+    tradition: Ambrose interprets the wording of Greek Genesis and Isaiah. Bilingual publisher EPUB, 16 contents entries.
+      Each line follows one publisher paragraph. Four paragraphs of editorial notice and fifteen chapter arguments are
+      preserved with their own locators.
+  ambrose-paradiso-sabbatismus-la:
+    author: Ambrose of Milan
+    title: De paradiso
+    edition: Sabbatismus, Inversiones San Juan Diego. Published bilingual edition of Ambrose’s De paradiso. The EPUB package
+      records 9 September 2026 as its modification date. https://www.sabbatismus.com/en/san-ambrosio-de-milan/de-paradiso/
+    work_id: work.ambrose.de-paradiso
+    edition_id: edition.ambrose.de-paradiso.2026-sabbatismus-latin
+    artifact_id: artifact.ambrose.de-paradiso.2026-sabbatismus-latin.parallel-paragraphs-ab48361b
+    language: la
+    url: https://www.sabbatismus.com/content/books/de-paradiso-ambrosio/de-paradiso-ambrosio-bi-en.epub
+    rights: Inversiones San Juan Diego (Sabbatismus) identifies Ambrose’s Latin as public domain and licenses the translation
+      and alignment under CC BY-SA 4.0. The title leaf and the EPUB package both identify the publisher. https://www.sabbatismus.com/en/san-ambrosio-de-milan/de-paradiso/
+      https://creativecommons.org/licenses/by-sa/4.0/
+    tradition: Ambrose interprets the wording of Greek Genesis and Isaiah. Bilingual publisher EPUB, 16 contents entries.
+      Each line follows one publisher paragraph. Four paragraphs of editorial notice and fifteen chapter arguments are
+      preserved with their own locators.
+  ambrose-paradiso-sophia:
+    author: Ambrose of Milan
+    title: De paradiso
+    edition: Sophia Scriptura, 2026. The English translation accompanies the publisher’s electronic Latin formed from Schenkl’s
+      CSEL 32.1. https://sophiascriptura.com/fathers/ambrose-paradiso/
+    work_id: work.ambrose.de-paradiso
+    edition_id: edition.ambrose.de-paradiso.2026-sophia-scriptura-claude
+    artifact_id: artifact.ambrose.de-paradiso.2026-sophia-scriptura-claude.sections-1-77-7f0cd059
+    language: en
+    url: https://sophiascriptura.com/data/idx/text/ambrose-paradiso.json
+    rights: Sophia Scriptura dedicates its translations, notes and data to the public domain under CC0 1.0. This reading
+      contains the publisher’s English. https://sophiascriptura.com/fathers/ambrose-paradiso/ https://creativecommons.org/publicdomain/zero/1.0/
+    tradition: Ambrose interprets the wording of Greek Genesis and Isaiah. Complete English series, checked against each
+      section in the publisher’s JSON and its four published bilingual reading pages.
+  alcuin-questions-genesis-latin:
+    author: Alcuin of York
+    title: Interrogationes et responsiones in Genesim
+    edition: Migne PL 100, Paris 1851
+    work_id: work.alcuin-of-york.interrogationes-et-responsiones-in-genesim
+    edition_id: edition.alcuin-of-york.interrogationes-et-responsiones-in-genesim.latin-migne-pl-100
+    artifact_id: artifact.alcuin-of-york.interrogationes-et-responsiones-in-genesim.latin-migne-pl-100.print-checked-latin-fa18aaa5
+    language: la
+    url: https://archive.org/download/bim_early-english-books-1641-1700_1851_100/bim_early-english-books-1641-1700_1851_100.pdf#page=262
+    rights: Original medieval Latin and Migne’s 1851 and 1863 Paris typesettings are public domain in the United States
+      by publication date. https://archive.org/download/bim_early-english-books-1641-1700_1851_100/bim_early-english-books-1641-1700_1851_100.pdf#page=5
+      https://archive.org/download/patrologiaecur100mign/patrologiaecur100mign.pdf#page=7
+    tradition: Question 30 translates the two qualifiers in Greek Genesis 1:2.
+  alcuin-questions-genesis-english:
+    author: Alcuin of York
+    title: Interrogationes et responsiones in Genesim
+    edition: Wroot Press, Bereshit / In Principio (2026), Claude; passage-specific review byline
+    work_id: work.alcuin-of-york.interrogationes-et-responsiones-in-genesim
+    edition_id: edition.alcuin-of-york.interrogationes-et-responsiones-in-genesim.2026-wroot-press-bereshit
+    artifact_id: artifact.alcuin-of-york.interrogationes-et-responsiones-in-genesim.2026-wroot-press-bereshit.published-english-85b2d54a
+    language: en
+    url: https://bereshit.wrootpress.com/witnesses/alcuin-int-30/
+    rights: CC BY 4.0. Wroot Press expressly licenses its own fresh English for this edition, distinguishing it from the
+      publisher’s general terms. Each Alcuin page prints cc-by. https://bereshit.wrootpress.com/colophon/ https://creativecommons.org/licenses/by/4.0/
+    tradition: Question 30 translates the two qualifiers in Greek Genesis 1:2.
+  rufinus-benedictionibus-latin:
+    author: Rufinus of Aquileia
+    title: De benedictionibus patriarcharum
+    edition: De benedictionibus patriarcharum. Leipzig Latin, collated to the 1878 Paris printing
+    work_id: work.rufinus-of-aquileia.de-benedictionibus-patriarcharum
+    edition_id: edition.rufinus-of-aquileia.de-benedictionibus-patriarcharum.2015-leipzig-migne-pl-21
+    artifact_id: artifact.rufinus-of-aquileia.de-benedictionibus-patriarcharum.2015-leipzig-migne-pl-21.numbered-text-88f803c5
+    language: la
+    url: https://raw.githubusercontent.com/OpenGreekAndLatin/patrologia_latina-dev/8c651f859f821f0868755596f1a513946ca25350/corrected/PL21/%5BCC%5DPL21_1_TYR.xml
+    rights: The University of Leipzig issued the Digital Divide Data encoding under CC BY-SA 4.0. Corrections use the separately
+      attributed CC BY-SA Latin of Sophia Scriptura and independent examination of the public-domain 1878 printing. https://raw.githubusercontent.com/OpenGreekAndLatin/patrologia_latina-dev/8c651f859f821f0868755596f1a513946ca25350/corrected/PL21/%5BCC%5DPL21_1_TYR.xml
+      https://sophiascriptura.com/fathers/rufinus-benedictiones-patriarcharum/ https://creativecommons.org/licenses/by-sa/4.0/
+    tradition: Rufinus explicitly considers Greek ἕλικι in his Latin treatment of Genesis 49:11.
+  rufinus-benedictionibus-sophia:
+    author: Rufinus of Aquileia
+    title: De benedictionibus patriarcharum
+    edition: On the Benedictions of the Patriarchs
+    work_id: work.rufinus-of-aquileia.de-benedictionibus-patriarcharum
+    edition_id: edition.rufinus-of-aquileia.de-benedictionibus-patriarcharum.2026-sophia-scriptura-claude
+    artifact_id: artifact.rufinus-of-aquileia.de-benedictionibus-patriarcharum.2026-sophia-scriptura-claude.numbered-text-8084061a
+    language: en
+    url: https://sophiascriptura.com/fathers/rufinus-benedictiones-patriarcharum/
+    rights: All three bilingual pages credit Claude (claude-opus-5-5), an Anthropic model, and dedicate the English to
+      the public domain under CC0. The Latin has its separate license. https://sophiascriptura.com/fathers/rufinus-benedictiones-patriarcharum/
+      https://sophiascriptura.com/about/
+    tradition: English of the Latin treatment of Genesis 49:11, distinguishing the tendril from haircloth.
+  rufinus-benedictionibus-fremantle:
+    author: Rufinus of Aquileia
+    title: De benedictionibus patriarcharum
+    edition: Prefaces to the Commentary on the Benedictions of the Twelve Patriarchs
+    work_id: work.rufinus-of-aquileia.de-benedictionibus-patriarcharum
+    edition_id: edition.rufinus-of-aquileia.de-benedictionibus-patriarcharum.1892-fremantle-npnf-ccel
+    artifact_id: artifact.rufinus-of-aquileia.de-benedictionibus-patriarcharum.1892-fremantle-npnf-ccel.numbered-text-16463fa8
+    language: en
+    url: https://ccel.org/ccel/s/schaff/npnf203/cache/npnf203.txt
+    rights: The 1892 American print and original translation are public domain by age. The separately registered, unabridged
+      CCEL offering expressly states Public Domain. https://ccel.org/ccel/s/schaff/npnf203/cache/npnf203.txt
+    tradition: English of the Latin treatment of Genesis 49:11, distinguishing the tendril from haircloth.
+  ambrose-hexameron-leipzig:
+    author: Ambrose of Milan
+    title: Hexameron
+    edition: Leipzig TEI after Schenkl, print-collated
+    work_id: work.ambrose.hexameron
+    edition_id: edition.ambrose.hexameron.2014-leipzig-schenkl-csel-32-1
+    artifact_id: artifact.ambrose.hexameron.2014-leipzig-schenkl-csel-32-1.numbered-text-ffcb510b
+    language: la
+    url: https://raw.githubusercontent.com/OpenGreekAndLatin/csel-dev/2813e3a52b4206df0324299e5110e5bd0d95cee4/data/stoa0022/stoa054/stoa0022.stoa054.opp-lat1.xml
+    rights: CC BY-SA 4.0, University of Leipzig / Jouve; adapted using the Schenkl witnesses and Sophia’s credited Latin.
+      https://raw.githubusercontent.com/OpenGreekAndLatin/csel-dev/2813e3a52b4206df0324299e5110e5bd0d95cee4/data/stoa0022/stoa054/stoa0022.stoa054.opp-lat1.xml
+    tradition: Latin of Ambrose’s Latin exegesis using Greek biblical readings.
+  ambrose-hexameron-savage-1961:
+    author: Ambrose of Milan
+    title: Hexameron
+    edition: John J. Savage, The Six Days of Creation (New York, 1961)
+    work_id: work.ambrose.hexameron
+    edition_id: edition.ambrose.hexameron.1961-savage
+    artifact_id: artifact.ambrose.hexameron.1961-savage.numbered-text-8b59ac46
+    language: en
+    url: https://archive.org/download/fathersofthechur027571mbp/fathersofthechur027571mbp.pdf
+    rights: Public domain in the United States for nonrenewal, original 1961 issue. https://archive.org/download/fathersofthechur027571mbp/fathersofthechur027571mbp.pdf
+    tradition: English translation by John J. Savage of Ambrose’s Latin exegesis using Greek biblical readings.
+  ambrose-hexameron-hcf-savage:
+    author: Ambrose of Milan
+    title: Hexameron
+    edition: Historical Christian Faith, revised Savage
+    work_id: work.ambrose.hexameron
+    edition_id: edition.ambrose.hexameron.2026-historical-christian-faith-savage
+    artifact_id: artifact.ambrose.hexameron.2026-historical-christian-faith-savage.numbered-text-d13a1fa3
+    language: en
+    url: https://raw.githubusercontent.com/HistoricalChristianFaith/Writings-Database/e68562d3a06bbf8d73fbfe80b65d174291c9758b/Ambrose%20of%20Milan/The%20Six%20Days%20of%20Creation.html
+    rights: Public domain in the United States, with a publisher public-domain statement for the electronic version. https://raw.githubusercontent.com/HistoricalChristianFaith/Writings-Database/e68562d3a06bbf8d73fbfe80b65d174291c9758b/Ambrose%20of%20Milan/The%20Six%20Days%20of%20Creation.html
+    tradition: Edited English of John J. Savage of Ambrose’s Latin exegesis using Greek biblical readings.
+  ambrose-hexameron-sophia:
+    author: Ambrose of Milan
+    title: Hexameron
+    edition: Sophia Scriptura, Claude (claude-opus-5-5)
+    work_id: work.ambrose.hexameron
+    edition_id: edition.ambrose.hexameron.2026-sophia-scriptura-claude
+    artifact_id: artifact.ambrose.hexameron.2026-sophia-scriptura-claude.numbered-text-cd1f4af7
+    language: en
+    url: https://sophiascriptura.com/fathers/ambrose-hexameron/
+    rights: English dedicated under CC0 by the publisher. https://sophiascriptura.com/fathers/ambrose-hexameron/
+    tradition: Published machine-assisted English, with section-specific lacunae of Ambrose’s Latin exegesis using Greek
+      biblical readings.
+  ambrose-hexameron-hcf-chatgpt:
+    author: Ambrose of Milan
+    title: Hexameron
+    edition: Historical Christian Faith, original 2024 machine translation
+    work_id: work.ambrose.hexameron
+    edition_id: edition.ambrose.hexameron.2024-historical-christian-faith-chatgpt
+    artifact_id: artifact.ambrose.hexameron.2024-historical-christian-faith-chatgpt.numbered-text-b4737953
+    language: en
+    url: https://raw.githubusercontent.com/HistoricalChristianFaith/Writings-Database/4981c707c301134f9fe6a0d0e8431dea640fd731/Ambrose%20of%20Milan/The%20Six%20Days%20of%20Creation.html
+    rights: Original English snapshot explicitly placed in the public domain by the publisher. https://raw.githubusercontent.com/HistoricalChristianFaith/Writings-Database/4981c707c301134f9fe6a0d0e8431dea640fd731/Ambrose%20of%20Milan/The%20Six%20Days%20of%20Creation.html
+    tradition: ChatGPT translation of the Migne-based Latin of Ambrose’s Latin exegesis using Greek biblical readings.
   ambrose-cain-abel-leipzig:
     author: Ambrose of Milan
     title: De Cain et Abel
@@ -728,6 +971,96 @@ witnesses:
 books:
   Gen:
     witnesses:
+    - id: ambrose-paradiso-schenkl
+      status: text-inspected
+      locator: Section 26, Genesis 2:16–17
+      url: https://archive.org/download/csel-32-1/AMBROSIUS%20CSEL%2032%2C%201%20%281897%29.pdf#page=373
+      evidence: The change from singular permission to plural prohibition is explicitly compared.
+    - id: ambrose-paradiso-savage-1961
+      status: text-inspected
+      locator: Section 26, Genesis 2:16–17
+      url: https://archive.org/download/fathersofthechur027571mbp/fathersofthechur027571mbp.pdf#page=320
+      evidence: The change from singular permission to plural prohibition is explicitly compared.
+    - id: ambrose-paradiso-hcf-chatgpt
+      status: text-inspected
+      locator: Section 26, Genesis 2:16–17
+      url: https://raw.githubusercontent.com/HistoricalChristianFaith/Writings-Database/4981c707c301134f9fe6a0d0e8431dea640fd731/Ambrose%20of%20Milan/On%20Paradise.html#tocuniq7
+      evidence: The change from singular permission to plural prohibition is explicitly compared.
+    - id: ambrose-paradiso-hcf-latin
+      status: text-inspected
+      locator: Section 26, Genesis 2:16–17
+      url: https://raw.githubusercontent.com/HistoricalChristianFaith/Writings-Database/4981c707c301134f9fe6a0d0e8431dea640fd731/Ambrose%20of%20Milan/Latin/On%20Paradise%20LATIN.html#tocuniq7
+      evidence: The change from singular permission to plural prohibition is explicitly compared.
+    - id: ambrose-paradiso-hcf-savage
+      status: text-inspected
+      locator: Section 26, Genesis 2:16–17
+      url: https://raw.githubusercontent.com/HistoricalChristianFaith/Writings-Database/7ba211908a8452ec0288c62f9391edd2b41793e8/Ambrose%20of%20Milan/On%20Paradise.html
+      evidence: The change from singular permission to plural prohibition is explicitly compared.
+    - id: ambrose-paradiso-sabbatismus-en
+      status: text-inspected
+      locator: Section 26, Genesis 2:16–17
+      url: https://www.sabbatismus.com/en/san-ambrosio-de-milan/de-paradiso/
+      evidence: The change from singular permission to plural prohibition is explicitly compared.
+    - id: ambrose-paradiso-sabbatismus-la
+      status: text-inspected
+      locator: Section 26, Genesis 2:16–17
+      url: https://www.sabbatismus.com/en/san-ambrosio-de-milan/de-paradiso/
+      evidence: The change from singular permission to plural prohibition is explicitly compared.
+    - id: ambrose-paradiso-sophia
+      status: text-inspected
+      locator: Section 26, Genesis 2:16–17
+      url: https://sophiascriptura.com/p/ambrose-paradiso/26
+      evidence: The change from singular permission to plural prohibition is explicitly compared.
+    - id: alcuin-questions-genesis-latin
+      status: text-inspected
+      locator: Question 30
+      url: https://archive.org/download/bim_early-english-books-1641-1700_1851_100/bim_early-english-books-1641-1700_1851_100.pdf#page=262
+      evidence: Alcuin explains the two adjectives in the Septuagint describing the earth, invisible and unformed.
+    - id: alcuin-questions-genesis-english
+      status: text-inspected
+      locator: Question 30
+      url: https://bereshit.wrootpress.com/witnesses/alcuin-int-30/
+      evidence: Alcuin explains the two adjectives in the Septuagint describing the earth, invisible and unformed.
+    - id: rufinus-benedictionibus-latin
+      status: text-inspected
+      locator: Rufinus to Paulinus, first reply, §II, 1878 PL 21 col. 299
+      url: https://raw.githubusercontent.com/OpenGreekAndLatin/patrologia_latina-dev/8c651f859f821f0868755596f1a513946ca25350/corrected/PL21/%5BCC%5DPL21_1_TYR.xml
+      evidence: Rufinus explains the mistaken rendering haircloth by the Greek term for the tendril that supports a vine.
+    - id: rufinus-benedictionibus-sophia
+      status: text-inspected
+      locator: Rufinus to Paulinus, first reply, §II, 1878 PL 21 col. 299
+      url: https://sophiascriptura.com/fathers/rufinus-benedictiones-patriarcharum/
+      evidence: Rufinus explains the mistaken rendering haircloth by the Greek term for the tendril that supports a vine.
+    - id: rufinus-benedictionibus-fremantle
+      status: text-inspected
+      locator: Rufinus to Paulinus, first reply, §II, 1878 PL 21 col. 299
+      url: https://ccel.org/ccel/s/schaff/npnf203/cache/npnf203.txt
+      evidence: Rufinus explains the mistaken rendering haircloth by the Greek term for the tendril that supports a vine.
+    - id: ambrose-hexameron-leipzig
+      status: text-inspected
+      locator: II.21
+      url: https://raw.githubusercontent.com/OpenGreekAndLatin/csel-dev/2813e3a52b4206df0324299e5110e5bd0d95cee4/data/stoa0022/stoa054/stoa0022.stoa054.opp-lat1.xml
+      evidence: Ambrose explains the divine approval attached to the second day in Swete’s Greek Genesis 1:8.
+    - id: ambrose-hexameron-savage-1961
+      status: text-inspected
+      locator: II.21
+      url: https://archive.org/download/fathersofthechur027571mbp/fathersofthechur027571mbp.pdf
+      evidence: Ambrose explains the divine approval attached to the second day in Swete’s Greek Genesis 1:8.
+    - id: ambrose-hexameron-hcf-savage
+      status: text-inspected
+      locator: II.21
+      url: https://raw.githubusercontent.com/HistoricalChristianFaith/Writings-Database/e68562d3a06bbf8d73fbfe80b65d174291c9758b/Ambrose%20of%20Milan/The%20Six%20Days%20of%20Creation.html
+      evidence: Ambrose explains the divine approval attached to the second day in Swete’s Greek Genesis 1:8.
+    - id: ambrose-hexameron-sophia
+      status: text-inspected
+      locator: II.21
+      url: https://sophiascriptura.com/fathers/ambrose-hexameron/
+      evidence: Ambrose explains the divine approval attached to the second day in Swete’s Greek Genesis 1:8.
+    - id: ambrose-hexameron-hcf-chatgpt
+      status: text-inspected
+      locator: II.21
+      url: https://raw.githubusercontent.com/HistoricalChristianFaith/Writings-Database/4981c707c301134f9fe6a0d0e8431dea640fd731/Ambrose%20of%20Milan/The%20Six%20Days%20of%20Creation.html
+      evidence: Ambrose explains the divine approval attached to the second day in Swete’s Greek Genesis 1:8.
     - id: ambrose-cain-abel-leipzig
       status: text-inspected
       locator: II.18 on Genesis 4:5–7
@@ -905,6 +1238,12 @@ books:
     held_example: passage.alcuin-of-york.interrogationes-et-responsiones-in-genesim.latin-migne-pl-100.88
   Ex:
     witnesses:
+    - id: alcuin-questions-genesis-latin
+      status: text-inspected
+      locator: Question 169
+      url: https://archive.org/download/bim_early-english-books-1641-1700_1851_100/bim_early-english-books-1641-1700_1851_100.pdf#page=271
+      evidence: Alcuin reconciles the explicit Greek fifth generation departing from Egypt with the fourth generation returning
+        to Canaan in Genesis 15:16.
     - id: gaudentius-tractatus-latin
       status: text-inspected
       locator: Tractate IV on Exodus 12:5, PL 20 col. 867
@@ -1480,6 +1819,31 @@ books:
     held_example: passage.augustine.de-civitate-dei.dods-1871.17.9
   Prov:
     witnesses:
+    - id: ambrose-hexameron-leipzig
+      status: text-inspected
+      locator: V.70
+      url: https://raw.githubusercontent.com/OpenGreekAndLatin/csel-dev/2813e3a52b4206df0324299e5110e5bd0d95cee4/data/stoa0022/stoa054/stoa0022.stoa054.opp-lat1.xml
+      evidence: The ant is followed in the Greek by an instruction from the bee. Ambrose quotes and expounds Proverbs 6:8a–c.
+    - id: ambrose-hexameron-savage-1961
+      status: text-inspected
+      locator: V.70
+      url: https://archive.org/download/fathersofthechur027571mbp/fathersofthechur027571mbp.pdf
+      evidence: The ant is followed in the Greek by an instruction from the bee. Ambrose quotes and expounds Proverbs 6:8a–c.
+    - id: ambrose-hexameron-hcf-savage
+      status: text-inspected
+      locator: V.70
+      url: https://raw.githubusercontent.com/HistoricalChristianFaith/Writings-Database/e68562d3a06bbf8d73fbfe80b65d174291c9758b/Ambrose%20of%20Milan/The%20Six%20Days%20of%20Creation.html
+      evidence: The ant is followed in the Greek by an instruction from the bee. Ambrose quotes and expounds Proverbs 6:8a–c.
+    - id: ambrose-hexameron-sophia
+      status: text-inspected
+      locator: V.70
+      url: https://sophiascriptura.com/fathers/ambrose-hexameron/
+      evidence: The ant is followed in the Greek by an instruction from the bee. Ambrose quotes and expounds Proverbs 6:8a–c.
+    - id: ambrose-hexameron-hcf-chatgpt
+      status: text-inspected
+      locator: V.70
+      url: https://raw.githubusercontent.com/HistoricalChristianFaith/Writings-Database/4981c707c301134f9fe6a0d0e8431dea640fd731/Ambrose%20of%20Milan/The%20Six%20Days%20of%20Creation.html
+      evidence: The ant is followed in the Greek by an instruction from the bee. Ambrose quotes and expounds Proverbs 6:8a–c.
     - id: glossa-irht
       status: text-inspected
       locator: Capitulum 1, marginal gloss 28_marg9
@@ -1519,6 +1883,46 @@ books:
     held_example: passage.alcuin-of-york.interrogationes-et-responsiones-in-genesim.latin-migne-pl-100.19
   Is:
     witnesses:
+    - id: ambrose-paradiso-schenkl
+      status: text-inspected
+      locator: Section 31, Isaiah 7:16
+      url: https://archive.org/download/csel-32-1/AMBROSIUS%20CSEL%2032%2C%201%20%281897%29.pdf#page=378
+      evidence: The child’s refusal of evil before knowing good or evil is compared with the following saying about Damascus.
+    - id: ambrose-paradiso-savage-1961
+      status: text-inspected
+      locator: Section 31, Isaiah 7:16
+      url: https://archive.org/download/fathersofthechur027571mbp/fathersofthechur027571mbp.pdf#page=325
+      evidence: The child’s refusal of evil before knowing good or evil is compared with the following saying about Damascus.
+    - id: ambrose-paradiso-hcf-chatgpt
+      status: text-inspected
+      locator: Section 31, Isaiah 7:16
+      url: https://raw.githubusercontent.com/HistoricalChristianFaith/Writings-Database/4981c707c301134f9fe6a0d0e8431dea640fd731/Ambrose%20of%20Milan/On%20Paradise.html#tocuniq8
+      evidence: The child’s refusal of evil before knowing good or evil is compared with the following saying about Damascus.
+    - id: ambrose-paradiso-hcf-latin
+      status: text-inspected
+      locator: Section 31, Isaiah 7:16
+      url: https://raw.githubusercontent.com/HistoricalChristianFaith/Writings-Database/4981c707c301134f9fe6a0d0e8431dea640fd731/Ambrose%20of%20Milan/Latin/On%20Paradise%20LATIN.html#tocuniq8
+      evidence: The child’s refusal of evil before knowing good or evil is compared with the following saying about Damascus.
+    - id: ambrose-paradiso-hcf-savage
+      status: text-inspected
+      locator: Section 31, Isaiah 7:16
+      url: https://raw.githubusercontent.com/HistoricalChristianFaith/Writings-Database/7ba211908a8452ec0288c62f9391edd2b41793e8/Ambrose%20of%20Milan/On%20Paradise.html
+      evidence: The child’s refusal of evil before knowing good or evil is compared with the following saying about Damascus.
+    - id: ambrose-paradiso-sabbatismus-en
+      status: text-inspected
+      locator: Section 31, Isaiah 7:16
+      url: https://www.sabbatismus.com/en/san-ambrosio-de-milan/de-paradiso/
+      evidence: The child’s refusal of evil before knowing good or evil is compared with the following saying about Damascus.
+    - id: ambrose-paradiso-sabbatismus-la
+      status: text-inspected
+      locator: Section 31, Isaiah 7:16
+      url: https://www.sabbatismus.com/en/san-ambrosio-de-milan/de-paradiso/
+      evidence: The child’s refusal of evil before knowing good or evil is compared with the following saying about Damascus.
+    - id: ambrose-paradiso-sophia
+      status: text-inspected
+      locator: Section 31, Isaiah 7:16
+      url: https://sophiascriptura.com/p/ambrose-paradiso/31
+      evidence: The child’s refusal of evil before knowing good or evil is compared with the following saying about Damascus.
     - id: glossa-irht
       status: text-inspected
       locator: Capitulum 1, marginal gloss 33_marg8

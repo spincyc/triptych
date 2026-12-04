@@ -2,18 +2,12 @@ schema = 1
 record_type = "passage"
 id = "passage.alcuin-of-york.interrogationes-et-responsiones-in-genesim.latin-migne-pl-100.75"
 edition_id = "edition.alcuin-of-york.interrogationes-et-responsiones-in-genesim.latin-migne-pl-100"
-artifact_id = "artifact.alcuin-of-york.interrogationes-et-responsiones-in-genesim.latin-migne-pl-100.interrogationes-latin-text-bcd7bc6b"
-artifact_sha256 = "bcd7bc6bb006a21c2daf78c9345cb890e7e26c89d633ae887b378c5bcb0dd5e1"
+artifact_id = "artifact.alcuin-of-york.interrogationes-et-responsiones-in-genesim.latin-migne-pl-100.print-checked-latin-fa18aaa5"
+artifact_sha256 = "fa18aaa570cc8acf9afb5553e658c9325f440032c6a3e57984c38a2f5e47bff0"
 locus = "75"
-states = ["cataloged", "acquired", "inspected"]
-context = "Interrogatio 75 of Alcuin's questions on Genesis with its response, as Migne numbers and prints it, in 1 paragraph."
-physical_line_ranges = [[79, 79]]
-text = """
-Inter. 75. Quare non est interrogatus serpens cur hoc fecerit?-- Resp. Quia forte id non sua natura vel voluntate fecerat, sed diabolus de illo et per illum fuerat operatus. Ideo dicitur ei: Super pectus tuum gradieris et terram comedes (Gen. III, 14), siquidem in pectore calliditas nequitiarum ejus indicatur; qui et terram devorat, dum luxuria et libidine peccantium pascitur et delectatur [ Al., dilatatur]. Nam [et] sicut diabolus per serpentem loquebatur, ita et in serpente maledicitur.\
-"""
-transcription_segments = [
-  { line = 79, text = """
-Inter. 75. Quare non est interrogatus serpens cur hoc fecerit?-- Resp. Quia forte id non sua natura vel voluntate fecerat, sed diabolus de illo et per illum fuerat operatus. Ideo dicitur ei: Super pectus tuum gradieris et terram comedes (Gen. III, 14), siquidem in pectore calliditas nequitiarum ejus indicatur; qui et terram devorat, dum luxuria et libidine peccantium pascitur et delectatur [ Al., dilatatur]. Nam [et] sicut diabolus per serpentem loquebatur, ita et in serpente maledicitur.\
-""" },
-]
-notes = "Acquired 2026-08-01 for the Genesis catena from the hashed Latin Wikisource export named above, fetched with curl and transcribed by a tracked script with no model anywhere in the path. Held in Latin only. Inspected against the transcription, not collated against Migne's printed column."
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-03"
+context = "Complete question 75 with its response. Paris 1851 PL 100, cols. 524–524, PDF pp. 264–264. https://archive.org/download/bim_early-english-books-1641-1700_1851_100/bim_early-english-books-1641-1700_1851_100.pdf#page=264"
+physical_line_ranges = [[76, 76]]
+text = "Inter. 75. Quare non est interrogatus serpens cur hoc fecerit?-- Resp. Quia forte id non sua natura vel voluntate fecerat, sed diabolus de illo et per illum fuerat operatus. Ideo dicitur ei: Super pectus tuum gradieris et terram comedes (Gen. III, 14), siquidem in pectore calliditas nequitiarum ejus indicatur; qui et terram devorat, dum luxuria et libidine peccantium pascitur et delectatur [ Al., dilatatur]. Nam [et] sicut diabolus per serpentem loquebatur, ita et in serpente maledicitur."
+transcription_segments = [{"line" = 76, "text" = "Inter. 75. Quare non est interrogatus serpens cur hoc fecerit?-- Resp. Quia forte id non sua natura vel voluntate fecerat, sed diabolus de illo et per illum fuerat operatus. Ideo dicitur ei: Super pectus tuum gradieris et terram comedes (Gen. III, 14), siquidem in pectore calliditas nequitiarum ejus indicatur; qui et terram devorat, dum luxuria et libidine peccantium pascitur et delectatur [ Al., dilatatur]. Nam [et] sicut diabolus per serpentem loquebatur, ita et in serpente maledicitur."}]

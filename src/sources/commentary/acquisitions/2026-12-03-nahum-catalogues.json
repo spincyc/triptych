@@ -1,0 +1,3495 @@
+{
+  "schema": "triptych-commentary-acquisition/v1",
+  "subject": "Nahum, canonical book 39: destruction of Nineveh, historic textual traditions and commentary on the Twelve",
+  "audited_on": "2026-12-03",
+  "selection": "Full inherited discovery list plus named Greek, Syriac, Latin, Hebrew and contemporary readings in bounded manuscripts or published editions, with authorial and translation scope.",
+  "bound": "62 prior queue identities and zero existing Nahum admissions. Reviewed all 47 local numbered verses, all 48 numbered Swete rows (plus the unnumbered book title) and 47 Brenton rows. Examined every historical English annotation in the held composite, the three American control chapters, each Sophia Nahum group for Jerome, Theodoret and the traditional Hesychian collection (including the misplaced headings in the Micah-labelled group), the four Lapide argument/chapter pages, and the entire pinned Pusey volume II internal book. Medieval manuscripts, the Syriac scholia and original 4Q169 distinguish authorial versus collected coverage; no claim to all historical mentions.",
+  "catalogues": [
+    {
+      "id": "hist",
+      "title": "Historical reception of the Twelve",
+      "url": "https://www.cjconroy.net/bib/twelve-hisin-ch.htm",
+      "edition": "Historical reception of the Twelve",
+      "query": "Critical control for original and English editions by prophet, includes a distinct section on two printed series of Syriac scholia and distinct ancient Twelve groups.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "post",
+      "title": "Modern commentaries on Nahum",
+      "url": "https://www.cjconroy.net/bib/nah-comm.htm",
+      "edition": "Modern commentaries on Nahum",
+      "query": "Named multiple- and single-author works from the nineteenth and twentieth centuries; verifies separate volume, responsibility and language of each book section.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "xpro",
+      "title": "Historical European commentary collections",
+      "url": "https://www.cjconroy.net/bib/twelve-comm.htm",
+      "edition": "Historical European commentary collections",
+      "query": "Multi-prophet collections from German, English and Latin traditions. Edition title alone does not demonstrate direct prose on any particular verse.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "nets",
+      "title": "NETS, Septuagint Twelve",
+      "url": "https://ccat.sas.upenn.edu/nets/edition/32-twelve-nets.pdf",
+      "edition": "NETS, Septuagint Twelve",
+      "query": "Modern Greek-based translation of the Twelve. Editions variously bisect the end of chapter one; distinguish live Swete and Brenton primary row labels from a generalized LXX or MT label.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "nab",
+      "title": "NABRE, Nahum book-specific chapter notes",
+      "url": "https://bible.usccb.org/bible/nahum/3",
+      "edition": "NABRE, Nahum book-specific chapter notes",
+      "query": "Distinguishes the city called Thebes, Hebrew No-amon, in the historical context of its fall. The word Alexandria in the Clementine and a separate Greek Ammon reading require edition-specific interpretation.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "jer",
+      "title": "Jerome, In Naum prophetam, Latin with CC0 English",
+      "url": "https://sophiascriptura.com/fathers/jerome-commentarii-naum/",
+      "edition": "Jerome, In Naum prophetam, Latin with CC0 English",
+      "query": "One native book, starts in a dedicated preface and proceeds through Nahum 3:19 within the final group labelled 3.18. Sophia pairs original with Claude English; Migne marginal numeration is not identical to modern chapter numbering.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "jercrit",
+      "title": "Jerome, critical edition",
+      "url": "https://dapytains.biblindex.org/en/work-editions/commentarius-in-naum/corpus-christianorum-series-latina-76a",
+      "edition": "Jerome, critical edition",
+      "query": "CCSL76A, 1970, distinct from PL25 and the University of Leipzig digital collection used by Sophia.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "jereng",
+      "title": "IVP, Jerome’s human English",
+      "url": "https://www.ivpress.com/commentaries-on-the-twelve-prophets-vol-1",
+      "edition": "IVP, Jerome’s human English",
+      "query": "Nahum opens the earlier group in Jerome’s chronology, in the first modern English volume, edited/translated by Thomas P. Scheck with named collaborators. Verify individual credit on the source; Sophia’s no-translation-available note describes its comparison, not actual bibliographic absence.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "jer3",
+      "title": "Jerome’s Hebrews and Greek at 3:8",
+      "url": "https://sophiascriptura.com/fathers/jerome-commentarii-naum/3-1/",
+      "edition": "Jerome’s Hebrews and Greek at 3:8",
+      "query": "Credits a Hebrew teacher in identifying No-Amon with Alexandria; distinguishes another reading about Ammon. The text and modern annotation have separate responsibility.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "cyr",
+      "title": "Pusey, Cyril’s original Greek",
+      "url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/b38228610648b5a9b7aea7757deabb3c748b108a/data/tlg4090/tlg001/tlg4090.tlg001.1st1K-grc1.xml",
+      "edition": "Pusey, Cyril’s original Greek",
+      "query": "Actual full TEI at a pinned commit. The single internal Nahum book, 112 numbered units, opens Pusey volume II with page 1; the ending page 740 marker before it belongs to the preceding physical volume I. Last contained page marker is 67.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "cyrhill",
+      "title": "CUA, Cyril, Fathers of the Church 116",
+      "url": "https://muse.jhu.edu/book/21355",
+      "edition": "CUA, Cyril, Fathers of the Church 116",
+      "query": "Hill's full English in volume II, preface pp.281–282; ch.1 pp.283–305, ch.2 pp.306–315, ch.3 pp.316–328. Habakkuk opens at p.331; not Theodore’s or Theodoret’s English.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "mop",
+      "title": "CUA, Theodore of Mopsuestia",
+      "url": "https://muse.jhu.edu/book/20993",
+      "edition": "CUA, Theodore of Mopsuestia",
+      "query": "FOTC108, Robert C. Hill translated the Greek commentary, separately from the other two named Greek interpreters. Check the historical-section boundary before transfer.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "td",
+      "title": "Theodoret’s Greek and model-credited new English",
+      "url": "https://sophiascriptura.com/fathers/theodoret-interpretatio-prophetas-minores/7-0-1/",
+      "edition": "Theodoret’s Greek and model-credited new English",
+      "query": "Seventh in his Greek commentary, 23 groups over two actual routes. Distinct from the printed Holy Cross translation.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "tdhill",
+      "title": "Holy Cross, Theodoret, English",
+      "url": "https://holycrossbookstore.com/products/commentaries-on-the-prophets-vol-3",
+      "edition": "Holy Cross, Theodoret, English",
+      "query": "Robert C. Hill, commentary on the Twelve in the separately published Holy Cross set, volume III. Standing and coverage must be judged in the original work.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "hes",
+      "title": "Greek chapter headings and separate Life in PG93",
+      "url": "https://sophiascriptura.com/fathers/hesychius-jerusalem-capita-prophetarum/1/#p-6",
+      "edition": "Greek chapter headings and separate Life in PG93",
+      "query": "The last section of web group 6 labelled for Micah contains the complete five numbered Nahum headings after thirteen Micah headings; web group 7 instead contains the separate biographical Life of Nahum. Check native text rather than title numbering.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "hescrit",
+      "title": "Lorieux's editorial reassessment",
+      "url": "https://doi.org/10.2143/REG.138.1.3294246",
+      "edition": "Lorieux's editorial reassessment",
+      "query": "The critical Joel headings study challenges historical attribution of the Capitula collection. A separate short commentary on Nahum by Hesychius is not authenticated by these five headings or the Vita.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "theo",
+      "title": "Theophylact’s Chapter 2 and the Greek ascent",
+      "url": "https://royalarchives.org/theophylact_of_ohrid/biblical_commentaries/nahum/chapter_2/",
+      "edition": "Theophylact’s Chapter 2 and the Greek ascent",
+      "query": "The native 2:1 heading is the ending; 2:2 explains breathing, compared with Ezekiel and the risen Lord. The translated text directly establishes the clauses; modern generalized verse labels in its editorial notes should not replace Swete’s row IDs.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "theo3",
+      "title": "Theophylact’s final chapter",
+      "url": "https://royalarchives.org/theophylact_of_ohrid/biblical_commentaries/nahum/chapter_3/",
+      "edition": "Theophylact’s final chapter",
+      "query": "Full third chapter in the collection of five prophets including Hosea, Habakkuk, Jonah, Nahum and Micah. Greek and Latin historical print require their own access checks.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "therights",
+      "title": "Royal Archives policy for own translations",
+      "url": "https://royalarchives.org/about/",
+      "edition": "Royal Archives policy for own translations",
+      "query": "The original modern English translations carry all rights reserved. Routine access supports a bibliographic lead, and the historical edition is an independent source.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "aux",
+      "title": "Brepols, Heiric and Haimo of Auxerre",
+      "url": "https://www.brepols.net/products/IS-9782503596594-1",
+      "edition": "Brepols, Heiric and Haimo of Auxerre",
+      "query": "Critical division is Haimo for the first four Latin prophets (Hosea–Obadiah) and Heiric for Jonah–Malachi. This places Nahum with Heiric, against both Halberstadt and Auxerre Haimo catalogues.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "and",
+      "title": "Andrew of Saint Victor, CCCM53G",
+      "url": "https://www.brepols.net/products/IS-9782503526188-1",
+      "edition": "Andrew of Saint Victor, CCCM53G",
+      "query": "Latin Expositio on the Twelve. An independently published commentary under a Victorine ascription or Julian of Toledo is not evidence that Andrew authored it.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "vict",
+      "title": "Anonymous In Naum printed as Julian of Toledo",
+      "url": "https://memo.imareal.sbg.ac.at/?edmc=5936#page=12",
+      "edition": "Anonymous In Naum printed as Julian of Toledo",
+      "query": "Original manuscript study, describing eight known Nahum witnesses (seven medieval) and PL96:705–758. Wilmart, Van den Eynde and Baron differ over authorship. Distinguish PL175 In Joelem and the separate In Abdiam.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "vicpl",
+      "title": "Greek and Latin patristic Nahum catalogue, PL print scope",
+      "url": "https://migne.app/scripture/commentaries/",
+      "edition": "Greek and Latin patristic Nahum catalogue, PL print scope",
+      "query": "PL96:705D–758A presented under Julianus Toletanus. The site's Latin-only coverage metadata is not a new attestation of medieval authorship.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "ly",
+      "title": "Karlsruhe Lyra, literal postil",
+      "url": "https://digital.blb-karlsruhe.de/blbhs/content/structure/4094792",
+      "edition": "Karlsruhe Lyra, literal postil",
+      "query": "Nahum starts f.58r; Habakkuk starts f.62r. Distinct from the moral postil.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "lym",
+      "title": "Vatican Pal. lat.116, Lyra’s moral exposition",
+      "url": "https://digi.ub.uni-heidelberg.de/de/bpd/beschreibungen/bav_pal_lat_116.html",
+      "edition": "Vatican Pal. lat.116, Lyra’s moral exposition",
+      "query": "Nahum ff.206rb–207rb RB5961, between Micah at 204rb–206rb and Habakkuk at 207rb–209ra. Manuscript attests both native part and authorial-work type.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "hugh",
+      "title": "Sorbonne MS16, Hugh’s postils",
+      "url": "https://iris.unicas.it/retrieve/5e11c82c-1128-4d5c-8fa3-233d9386fa78/BIS_MS_16.pdf#page=4",
+      "edition": "Sorbonne MS16, Hugh’s postils",
+      "query": "Check the prophetic postil series and scholion labels separately from Andrew and pseudo-Victorines.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "gil",
+      "title": "Saint-Omer 220, Gilbert’s prophetic gloss",
+      "url": "https://portail.biblissima.fr/fr/ark:/43093/mdatab63dc98397238e18c52d6d88b95dd111fab19ecd",
+      "edition": "Saint-Omer 220, Gilbert’s prophetic gloss",
+      "query": "Manuscript witness to Gilbertus Universalis and the Twelve; separate early gloss from the composite Ordinary Gloss.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "albert",
+      "title": "Albertus Magnus Institut, catalogue of editions",
+      "url": "https://institutionen.erzbistum-koeln.de/export/sites/institutionen/albertus-magnus-institut/.content/.galleries/downloads/AMOO_Conspectus_Synopse.pdf",
+      "edition": "Albertus Magnus Institut, catalogue of editions",
+      "query": "The relevant Latin series is the exegesis of the Twelve. The historical print and projected critical edition have independent coverage.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "lap",
+      "title": "Cornelius a Lapide, English Nahum",
+      "url": "https://lapide.org/40_nahum_01.html",
+      "edition": "Cornelius a Lapide, English Nahum",
+      "query": "Argumentum and all three published chapters checked; Claude English is separate from Latin Antwerp print and bears publisher’s CC0 declaration.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "lamy",
+      "title": "Thomas J. Lamy, Syriac scholia and Latin",
+      "url": "https://archive.org/details/sanctiephraemsy02lamygoog",
+      "edition": "Thomas J. Lamy, Syriac scholia and Latin",
+      "query": "Malines 1886, vol.II cols.247–260 Nahum, after Jonah 229–246 and before Habakkuk 261–282. The 1740 edition with seven other Minor Prophets does not contain these scholia.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "bas",
+      "title": "Basilius of Neopatras, Greek manuscript authority",
+      "url": "https://pinakes.irht.cnrs.fr/notices/oeuvre/8399/",
+      "edition": "Basilius of Neopatras, Greek manuscript authority",
+      "query": "Pinakes 8399, In Prophetas, including the early manuscript Patmos 31; the bishop's identity differs from Basil of Caesarea.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "basms",
+      "title": "P. Ubierna on Patmos 31 and its constituent books",
+      "url": "https://srsb.ro/wp-content/uploads/2025/08/EBPB-n.s.-6-2024.pdf#page=125",
+      "edition": "P. Ubierna on Patmos 31 and its constituent books",
+      "query": "This manuscript’s first two Minor Prophets are missing, Micah is acephalous, and Nahum is one of the surviving later prophets. Do not promote the work without a bounded attribution and segment.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "pesher",
+      "title": "Israel Antiquities Authority, Pesher Nahum 4Q169",
+      "url": "https://www.deadseascrolls.org.il/explore-the-archive/image/B-283793",
+      "edition": "Israel Antiquities Authority, Pesher Nahum 4Q169",
+      "query": "Actual identified photograph in the 4QpNah archive. Fragmentary Hebrew exposition concerning Nineveh/lion oracles and contemporary events; distinguish from biblical copies of the Twelve at Naḥal Ḥever or Qumran.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "pescrit",
+      "title": "Hartog, 4Q169 in its ancient media context",
+      "url": "https://pure.pthu.nl/files/57884787/Hartog_4Q169_in_Its_Ancient_Media_Context.pdf",
+      "edition": "Hartog, 4Q169 in its ancient media context",
+      "query": "Physical arrangement and writing of interpreted scriptural lemmata versus the interpreted events. A reconstruction and a diplomatic surviving fragment are not identical.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "rec",
+      "title": "Coggins and Han, Nahum reception and history",
+      "url": "https://catalogimages.wiley.com/images/db/pdf/9781119673880.excerpt.pdf",
+      "edition": "Coggins and Han, Nahum reception and history",
+      "query": "Original publisher's sample, including the textual alternatives at 1:9 and 1:15; identifies Origen, Apostolic Canons, Canterbury school, Ephrem’s Diatessaron and recurring festal usages with actual citations.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "gaf",
+      "title": "Wilda Gafney, Nahum, Habakkuk, Zephaniah",
+      "url": "https://pastoralcenter.sfo3.digitaloceanspaces.com/products/lp/lp8162/preview.pdf",
+      "edition": "Wilda Gafney, Nahum, Habakkuk, Zephaniah",
+      "query": "Liturgical Press Wisdom Commentary 38. The modern original English studies literary, gendered and historical reception; its modern copyright and the author's own standing must be reviewed.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "rashi",
+      "title": "Rashi on Nahum, Hebrew commentary",
+      "url": "https://www.sefaria.org/Rashi_on_Nahum",
+      "edition": "Rashi on Nahum, Hebrew commentary",
+      "query": "Distinct from the Hebrew base text, Targum Jonathan and the ancient pesher. Review version-specific English translator and reuse terms for any modern edition.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "aug",
+      "title": "Augustine, De civitate Dei XVIII.31",
+      "url": "https://www.newadvent.org/fathers/120118.htm",
+      "edition": "Augustine, De civitate Dei XVIII.31",
+      "query": "Whole Nahum paragraph, distinct from the preceding Obadiah and following Habakkuk sections. Holds the Greek/Old Latin breathing clause and Johannine interpretation; carried by George Wilson’s historical English, and Hoffmann’s Latin.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "guten",
+      "title": "Douay-Rheims Challoner composite, Gutenberg 1581",
+      "url": "https://www.gutenberg.org/ebooks/1581",
+      "edition": "Douay-Rheims Challoner composite, Gutenberg 1581",
+      "query": "Ten paragraphs containing eleven independently numbered lemmata against historical American Catholic witness; two explanations at 2:3 are separate. Attribution is to Challoner, not to the biblical translator corporately.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "ath",
+      "title": "Athanasius VI, festal preaching",
+      "url": "https://www.newadvent.org/fathers/2806006.htm",
+      "edition": "Athanasius VI, festal preaching",
+      "query": "Links Deut 16:1 with the Lord calling the present community to feast in Nah 1:15. See also independently Letter III; the Syriac preservation, historical translation and modern web revision each have separate scope.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "can",
+      "title": "Apostolic Constitutions VIII, Apostolic Canons",
+      "url": "https://www.newadvent.org/fathers/07158.htm",
+      "edition": "Apostolic Constitutions VIII, Apostolic Canons",
+      "query": "Canon 25, forbidding doubled punishments of falling clergy, quotes the Greek form of Nahum 1:9. Its church-order authorship and reception need an independent standing decision.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "bas188",
+      "title": "Basil of Caesarea, first canonical letter",
+      "url": "https://www.newadvent.org/fathers/3202188.htm",
+      "edition": "Basil of Caesarea, first canonical letter",
+      "query": "Basil, Letter 188 to Amphilochius, repeats the rule against punishing the same thing twice in explaining the old disciplinary custom. Distinguish from Basil of Neopatras.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "cas",
+      "title": "John Cassian, Conference XXI",
+      "url": "https://www.newadvent.org/fathers/350821.htm",
+      "edition": "John Cassian, Conference XXI",
+      "query": "Applies Judah's feasts and vows in Nahum 1:15 to the discipline of monastic fasting; the quoted verse and subsequent argument must be read together.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "jer53",
+      "title": "Jerome, letter to Paulinus 53",
+      "url": "https://www.newadvent.org/fathers/3001053.htm",
+      "edition": "Jerome, letter to Paulinus 53",
+      "query": "§8 relates the bloody city to the prophet’s announcement of the messenger of peace. Short book-specific synopsis distinct from In Naum.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "ori",
+      "title": "Origen, homilies on Leviticus, English bibliography",
+      "url": "https://books.google.com/books/about/Homilies_on_Leviticus_1_16.html?id=Eo9Da7xaBuUC",
+      "edition": "Origen, homilies on Leviticus, English bibliography",
+      "query": "Gary W. Barkley, English from the surviving Latin tradition, FOTC83. For XI.5 on Nahum 1:9 consult the actual exposition; the retained Greek and Latin-speaking traditions have distinct wordings.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "dr1",
+      "title": "American Catholic Bible, Nahum 1",
+      "url": "https://drbo.org/chapter/39001.htm",
+      "edition": "American Catholic Bible, Nahum 1",
+      "query": "Independently numbered lemmata: [[8, 'Of the place thereof'], [11, 'Shall come forth one'], [12, 'Though they were perfect'], [14, 'Will give a commandment'], [15, 'Belial']]",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "dr2",
+      "title": "American Catholic Bible, Nahum 2",
+      "url": "https://drbo.org/chapter/39002.htm",
+      "edition": "American Catholic Bible, Nahum 2",
+      "query": "Independently numbered lemmata: [[2, 'Hath rendered the pride of Jacob'], [3, 'Of his mighty men'], [3, 'Stupefied'], [5, 'Stumble in their march']]",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "dr3",
+      "title": "American Catholic Bible, Nahum 3",
+      "url": "https://drbo.org/chapter/39003.htm",
+      "edition": "American Catholic Bible, Nahum 3",
+      "query": "Independently numbered lemmata: [[8, 'Populous Alexandria'], [17, 'Locusts of locusts']]",
+      "checked_on": "2026-12-03"
+    }
+  ],
+  "catalogue_leads": [
+    {
+      "author": "Cyril of Alexandria",
+      "title": "In XII Prophetas",
+      "token": "Nah",
+      "source_ids": [
+        "cyr",
+        "cyrhill"
+      ],
+      "bibliographic_locator": "Three title variants. Actual 112 Greek divisions in Pusey volume II and the entire constituent in Hill’s English, FOTC116 pp.281–328.",
+      "coverage_basis": "Three title variants. Actual 112 Greek divisions in Pusey volume II and the entire constituent in Hill’s English, FOTC116 pp.281–328.",
+      "identity_limit": "Identify the contributor and original native unit independently, as series, commentary, manuscript headings and copies can diverge.",
+      "rights_limit": "Separate print-publication and online human, AI, critical-editor and translator rights. A bibliographic discovery alone does not authorize republication.",
+      "next_action": "Collate the exact original expository unit and its biblical wording before admitting it. Distinguish primary and corroborating recensions."
+    },
+    {
+      "author": "Cornelius a Lapide",
+      "title": "Commentaria in Scripturam Sacram",
+      "token": "Nah",
+      "source_ids": [
+        "lap",
+        "hist"
+      ],
+      "bibliographic_locator": "General and constituent forms of the Jesuit collection; all three English Nahum chapters and argument inspected, with the Latin and the new translation independently credited.",
+      "coverage_basis": "General and constituent forms of the Jesuit collection; all three English Nahum chapters and argument inspected, with the Latin and the new translation independently credited.",
+      "identity_limit": "Identify the contributor and original native unit independently, as series, commentary, manuscript headings and copies can diverge.",
+      "rights_limit": "Separate print-publication and online human, AI, critical-editor and translator rights. A bibliographic discovery alone does not authorize republication.",
+      "next_action": "Collate the exact original expository unit and its biblical wording before admitting it. Distinguish primary and corroborating recensions."
+    },
+    {
+      "author": "Hugh of Saint-Cher",
+      "title": "Postillae in universa Biblia",
+      "token": "Nah",
+      "source_ids": [
+        "hugh"
+      ],
+      "bibliographic_locator": "The prophet-specific title and Postillae scope are contained in the larger work. Distinguish both Victorine commentaries and the gloss.",
+      "coverage_basis": "The prophet-specific title and Postillae scope are contained in the larger work. Distinguish both Victorine commentaries and the gloss.",
+      "identity_limit": "Identify the contributor and original native unit independently, as series, commentary, manuscript headings and copies can diverge.",
+      "rights_limit": "Separate print-publication and online human, AI, critical-editor and translator rights. A bibliographic discovery alone does not authorize republication.",
+      "next_action": "Collate the exact original expository unit and its biblical wording before admitting it. Distinguish primary and corroborating recensions."
+    },
+    {
+      "author": "Albert the Great",
+      "title": "Commentarii in duodecim prophetas minores",
+      "token": "Nah",
+      "source_ids": [
+        "albert",
+        "hist"
+      ],
+      "bibliographic_locator": "Three catalogue variants refer to the same generic collection and the Nahum component. Do not infer publication of a projected critical volume.",
+      "coverage_basis": "Three catalogue variants refer to the same generic collection and the Nahum component. Do not infer publication of a projected critical volume.",
+      "identity_limit": "Identify the contributor and original native unit independently, as series, commentary, manuscript headings and copies can diverge.",
+      "rights_limit": "Separate print-publication and online human, AI, critical-editor and translator rights. A bibliographic discovery alone does not authorize republication.",
+      "next_action": "Collate the exact original expository unit and its biblical wording before admitting it. Distinguish primary and corroborating recensions."
+    },
+    {
+      "author": "Denis the Carthusian",
+      "title": "Enarratio in duodecim prophetas minores",
+      "token": "Nah",
+      "source_ids": [
+        "hist",
+        "post"
+      ],
+      "bibliographic_locator": "Alternate spelling Naum/Nahum for the Latin Enarratio in a collection on the Twelve. No separate full English established by any of these titles.",
+      "coverage_basis": "Alternate spelling Naum/Nahum for the Latin Enarratio in a collection on the Twelve. No separate full English established by any of these titles.",
+      "identity_limit": "Identify the contributor and original native unit independently, as series, commentary, manuscript headings and copies can diverge.",
+      "rights_limit": "Separate print-publication and online human, AI, critical-editor and translator rights. A bibliographic discovery alone does not authorize republication.",
+      "next_action": "Collate the exact original expository unit and its biblical wording before admitting it. Distinguish primary and corroborating recensions."
+    },
+    {
+      "author": "Jerome",
+      "title": "Commentariorum in Naum prophetam liber unus",
+      "token": "Nah",
+      "source_ids": [
+        "jer",
+        "jereng",
+        "jercrit",
+        "jer3"
+      ],
+      "bibliographic_locator": "Two title forms for the actual one-book exposition. Latin in PL25 and CCSL76A, separate IVP human and CC0 Sophia English. Double lemmata require individual collation.",
+      "coverage_basis": "Two title forms for the actual one-book exposition. Latin in PL25 and CCSL76A, separate IVP human and CC0 Sophia English. Double lemmata require individual collation.",
+      "identity_limit": "Identify the contributor and original native unit independently, as series, commentary, manuscript headings and copies can diverge.",
+      "rights_limit": "Separate print-publication and online human, AI, critical-editor and translator rights. A bibliographic discovery alone does not authorize republication.",
+      "next_action": "Collate the exact original expository unit and its biblical wording before admitting it. Distinguish primary and corroborating recensions."
+    },
+    {
+      "author": "Nicholas of Lyra",
+      "title": "Postilla litteralis super Nahum",
+      "token": "Nah",
+      "source_ids": [
+        "ly",
+        "lym"
+      ],
+      "bibliographic_locator": "Three inherited postilla literal titles. The manuscript component begins at Karlsruhe 58r; a distinct moral postil is bounded at Vat. Pal.lat.116 ff.206rb–207rb.",
+      "coverage_basis": "Three inherited postilla literal titles. The manuscript component begins at Karlsruhe 58r; a distinct moral postil is bounded at Vat. Pal.lat.116 ff.206rb–207rb.",
+      "identity_limit": "Identify the contributor and original native unit independently, as series, commentary, manuscript headings and copies can diverge.",
+      "rights_limit": "Separate print-publication and online human, AI, critical-editor and translator rights. A bibliographic discovery alone does not authorize republication.",
+      "next_action": "Collate the exact original expository unit and its biblical wording before admitting it. Distinguish primary and corroborating recensions."
+    },
+    {
+      "author": "Rupert of Deutz",
+      "title": "In XII prophetas minores commentaria",
+      "token": "Nah",
+      "source_ids": [
+        "hist"
+      ],
+      "bibliographic_locator": "The In XII prophetas minores commentary has a Nahum constituent; De sancta Trinitate et operibus eius is a separate work which needs a specific Nahum text before admission.",
+      "coverage_basis": "The In XII prophetas minores commentary has a Nahum constituent; De sancta Trinitate et operibus eius is a separate work which needs a specific Nahum text before admission.",
+      "identity_limit": "Identify the contributor and original native unit independently, as series, commentary, manuscript headings and copies can diverge.",
+      "rights_limit": "Separate print-publication and online human, AI, critical-editor and translator rights. A bibliographic discovery alone does not authorize republication.",
+      "next_action": "Collate the exact original expository unit and its biblical wording before admitting it. Distinguish primary and corroborating recensions."
+    },
+    {
+      "author": "Theodoret of Cyrus",
+      "title": "Interpretatio in duodecim prophetas minores (Nahum)",
+      "token": "Nah",
+      "source_ids": [
+        "td",
+        "tdhill"
+      ],
+      "bibliographic_locator": "Two historical labels, Greek seventh prophet and 23 Sophia groups. The independent Holy Cross full English is also by Hill.",
+      "coverage_basis": "Two historical labels, Greek seventh prophet and 23 Sophia groups. The independent Holy Cross full English is also by Hill.",
+      "identity_limit": "Identify the contributor and original native unit independently, as series, commentary, manuscript headings and copies can diverge.",
+      "rights_limit": "Separate print-publication and online human, AI, critical-editor and translator rights. A bibliographic discovery alone does not authorize republication.",
+      "next_action": "Collate the exact original expository unit and its biblical wording before admitting it. Distinguish primary and corroborating recensions."
+    },
+    {
+      "author": "Theophylact of Ohrid",
+      "title": "Expositio in Habacuc, Jonam, Nahum et Michaeam",
+      "token": "Nah",
+      "source_ids": [
+        "theo",
+        "theo3",
+        "therights"
+      ],
+      "bibliographic_locator": "The Greek commentary covers five prophetic books including Nahum. An inherited short list drops Hosea; it is not proof of a four-book recension. Royal Archives supplies a different, copyrighted modern English translation.",
+      "coverage_basis": "The Greek commentary covers five prophetic books including Nahum. An inherited short list drops Hosea; it is not proof of a four-book recension. Royal Archives supplies a different, copyrighted modern English translation.",
+      "identity_limit": "Identify the contributor and original native unit independently, as series, commentary, manuscript headings and copies can diverge.",
+      "rights_limit": "Separate print-publication and online human, AI, critical-editor and translator rights. A bibliographic discovery alone does not authorize republication.",
+      "next_action": "Collate the exact original expository unit and its biblical wording before admitting it. Distinguish primary and corroborating recensions."
+    },
+    {
+      "author": "Andrew of Saint Victor",
+      "title": "Expositio super duodecim prophetas",
+      "token": "Nah",
+      "source_ids": [
+        "and",
+        "vict"
+      ],
+      "bibliographic_locator": "The critical XII collection and targeted Nahum point to one author. The anonymous Victorine In Naum printed under Julian is separately catalogued.",
+      "coverage_basis": "The critical XII collection and targeted Nahum point to one author. The anonymous Victorine In Naum printed under Julian is separately catalogued.",
+      "identity_limit": "Identify the contributor and original native unit independently, as series, commentary, manuscript headings and copies can diverge.",
+      "rights_limit": "Separate print-publication and online human, AI, critical-editor and translator rights. A bibliographic discovery alone does not authorize republication.",
+      "next_action": "Collate the exact original expository unit and its biblical wording before admitting it. Distinguish primary and corroborating recensions."
+    },
+    {
+      "author": "Augustin Calmet",
+      "title": "Commentaire littéral sur tous les livres de l'Ancien et du Nouveau Testament",
+      "token": "Nah",
+      "source_ids": [
+        "hist",
+        "post"
+      ],
+      "bibliographic_locator": "Three French title variants of the literal commentary including Nahum. Excerpts tagged Calmet in Haydock do not constitute his full English.",
+      "coverage_basis": "Three French title variants of the literal commentary including Nahum. Excerpts tagged Calmet in Haydock do not constitute his full English.",
+      "identity_limit": "Identify the contributor and original native unit independently, as series, commentary, manuscript headings and copies can diverge.",
+      "rights_limit": "Separate print-publication and online human, AI, critical-editor and translator rights. A bibliographic discovery alone does not authorize republication.",
+      "next_action": "Collate the exact original expository unit and its biblical wording before admitting it. Distinguish primary and corroborating recensions."
+    },
+    {
+      "author": "Benito Arias Montano",
+      "title": "Commentaria in duodecim prophetas",
+      "token": "Nah",
+      "source_ids": [
+        "hist",
+        "post",
+        "xpro"
+      ],
+      "bibliographic_locator": "Latin Plantin Antwerp 1571, printed Commentaria on twelve. Separate the later revised edition and Nahum constituent; no full English located.",
+      "coverage_basis": "Latin Plantin Antwerp 1571, printed Commentaria on twelve. Separate the later revised edition and Nahum constituent; no full English located.",
+      "identity_limit": "Identify the contributor and original native unit independently, as series, commentary, manuscript headings and copies can diverge.",
+      "rights_limit": "Separate print-publication and online human, AI, critical-editor and translator rights. A bibliographic discovery alone does not authorize republication.",
+      "next_action": "Collate the exact original expository unit and its biblical wording before admitting it. Distinguish primary and corroborating recensions."
+    },
+    {
+      "author": "Carl Friedrich Keil",
+      "title": "Biblischer Commentar über die zwölf kleinen Propheten",
+      "token": "Nah",
+      "source_ids": [
+        "hist",
+        "post",
+        "xpro"
+      ],
+      "bibliographic_locator": "Diacritic and plain title variants of the German series. Historical English of the Minor Prophets is a translation not an original English or separate work by Delitzsch.",
+      "coverage_basis": "Diacritic and plain title variants of the German series. Historical English of the Minor Prophets is a translation not an original English or separate work by Delitzsch.",
+      "identity_limit": "Identify the contributor and original native unit independently, as series, commentary, manuscript headings and copies can diverge.",
+      "rights_limit": "Separate print-publication and online human, AI, critical-editor and translator rights. A bibliographic discovery alone does not authorize republication.",
+      "next_action": "Collate the exact original expository unit and its biblical wording before admitting it. Distinguish primary and corroborating recensions."
+    },
+    {
+      "author": "Ebenezer Henderson",
+      "title": "The Book of the Twelve Minor Prophets, Translated from the Original Hebrew, with a Commentary",
+      "token": "Nah",
+      "source_ids": [
+        "hist",
+        "post",
+        "xpro"
+      ],
+      "bibliographic_locator": "Original English translation and annotations on the Twelve. Distinct from Wright’s or Pusey’s English, and from a translation of another commentator.",
+      "coverage_basis": "Original English translation and annotations on the Twelve. Distinct from Wright’s or Pusey’s English, and from a translation of another commentator.",
+      "identity_limit": "Identify the contributor and original native unit independently, as series, commentary, manuscript headings and copies can diverge.",
+      "rights_limit": "Separate print-publication and online human, AI, critical-editor and translator rights. A bibliographic discovery alone does not authorize republication.",
+      "next_action": "Collate the exact original expository unit and its biblical wording before admitting it. Distinguish primary and corroborating recensions."
+    },
+    {
+      "author": "Edward Bouverie Pusey",
+      "title": "The Minor Prophets, with a Commentary Explanatory and Practical",
+      "token": "Nah",
+      "source_ids": [
+        "hist",
+        "post",
+        "xpro"
+      ],
+      "bibliographic_locator": "Original English ecclesiastical commentary; not Philip Edward Pusey whose edition supplies Cyril’s Greek. Named author must be preserved before standing assessment.",
+      "coverage_basis": "Original English ecclesiastical commentary; not Philip Edward Pusey whose edition supplies Cyril’s Greek. Named author must be preserved before standing assessment.",
+      "identity_limit": "Identify the contributor and original native unit independently, as series, commentary, manuscript headings and copies can diverge.",
+      "rights_limit": "Separate print-publication and online human, AI, critical-editor and translator rights. A bibliographic discovery alone does not authorize republication.",
+      "next_action": "Collate the exact original expository unit and its biblical wording before admitting it. Distinguish primary and corroborating recensions."
+    },
+    {
+      "author": "Ernst Friedrich Karl Rosenmüller",
+      "title": "Scholia in Vetus Testamentum: Prophetae minores",
+      "token": "Nah",
+      "source_ids": [
+        "hist",
+        "post",
+        "xpro"
+      ],
+      "bibliographic_locator": "Historical Latin Scholia, treat the named Prophetae minores installment and a revised impression separately. No independent full English inferred.",
+      "coverage_basis": "Historical Latin Scholia, treat the named Prophetae minores installment and a revised impression separately. No independent full English inferred.",
+      "identity_limit": "Identify the contributor and original native unit independently, as series, commentary, manuscript headings and copies can diverge.",
+      "rights_limit": "Separate print-publication and online human, AI, critical-editor and translator rights. A bibliographic discovery alone does not authorize republication.",
+      "next_action": "Collate the exact original expository unit and its biblical wording before admitting it. Distinguish primary and corroborating recensions."
+    },
+    {
+      "author": "Ferdinand Hitzig",
+      "title": "Die zwölf kleinen Propheten erklärt",
+      "token": "Nah",
+      "source_ids": [
+        "hist",
+        "post",
+        "xpro"
+      ],
+      "bibliographic_locator": "Two spellings of Zwölf / zwölf identify a single German commentary series. Historical editions and revisions have different editorial responsibility.",
+      "coverage_basis": "Two spellings of Zwölf / zwölf identify a single German commentary series. Historical editions and revisions have different editorial responsibility.",
+      "identity_limit": "Identify the contributor and original native unit independently, as series, commentary, manuscript headings and copies can diverge.",
+      "rights_limit": "Separate print-publication and online human, AI, critical-editor and translator rights. A bibliographic discovery alone does not authorize republication.",
+      "next_action": "Collate the exact original expository unit and its biblical wording before admitting it. Distinguish primary and corroborating recensions."
+    },
+    {
+      "author": "Francisco Ribera",
+      "title": "In Librum Duodecim Prophetarum Commentarii",
+      "token": "Nah",
+      "source_ids": [
+        "hist"
+      ],
+      "bibliographic_locator": "Historical Salamanca 1587 Latin work on the Twelve; don't transfer later exegetes' material to his commentary.",
+      "coverage_basis": "Historical Salamanca 1587 Latin work on the Twelve; don't transfer later exegetes' material to his commentary.",
+      "identity_limit": "Identify the contributor and original native unit independently, as series, commentary, manuscript headings and copies can diverge.",
+      "rights_limit": "Separate print-publication and online human, AI, critical-editor and translator rights. A bibliographic discovery alone does not authorize republication.",
+      "next_action": "Collate the exact original expository unit and its biblical wording before admitting it. Distinguish primary and corroborating recensions."
+    },
+    {
+      "author": "Gaspar Sánchez",
+      "title": "In duodecim prophetas minores commentarii",
+      "token": "Nah",
+      "source_ids": [
+        "hist"
+      ],
+      "bibliographic_locator": "Sánchez/Sanctius on the Twelve, Latin Lyon 1621. Distinguish from the same author's other prophetic books.",
+      "coverage_basis": "Sánchez/Sanctius on the Twelve, Latin Lyon 1621. Distinguish from the same author's other prophetic books.",
+      "identity_limit": "Identify the contributor and original native unit independently, as series, commentary, manuscript headings and copies can diverge.",
+      "rights_limit": "Separate print-publication and online human, AI, critical-editor and translator rights. A bibliographic discovery alone does not authorize republication.",
+      "next_action": "Collate the exact original expository unit and its biblical wording before admitting it. Distinguish primary and corroborating recensions."
+    },
+    {
+      "author": "Giovanni Stefano Menochio",
+      "title": "Brevis explicatio sensus litteralis totius Sacrae Scripturae",
+      "token": "Nah",
+      "source_ids": [
+        "hist",
+        "post"
+      ],
+      "bibliographic_locator": "Historical Latin literal notes, paired general and book-specific titles. Keep later compilers and the Catholic Scripture base distinct from Menochius's own wording.",
+      "coverage_basis": "Historical Latin literal notes, paired general and book-specific titles. Keep later compilers and the Catholic Scripture base distinct from Menochius's own wording.",
+      "identity_limit": "Identify the contributor and original native unit independently, as series, commentary, manuscript headings and copies can diverge.",
+      "rights_limit": "Separate print-publication and online human, AI, critical-editor and translator rights. A bibliographic discovery alone does not authorize republication.",
+      "next_action": "Collate the exact original expository unit and its biblical wording before admitting it. Distinguish primary and corroborating recensions."
+    },
+    {
+      "author": "Hugo Grotius",
+      "title": "Annotationes in Vetus Testamentum",
+      "token": "Nah",
+      "source_ids": [
+        "hist",
+        "post",
+        "xpro"
+      ],
+      "bibliographic_locator": "Latin Annotationes, two prepositional variants; do not treat an annotated polyglot or named contributor to English notes as a complete English translation.",
+      "coverage_basis": "Latin Annotationes, two prepositional variants; do not treat an annotated polyglot or named contributor to English notes as a complete English translation.",
+      "identity_limit": "Identify the contributor and original native unit independently, as series, commentary, manuscript headings and copies can diverge.",
+      "rights_limit": "Separate print-publication and online human, AI, critical-editor and translator rights. A bibliographic discovery alone does not authorize republication.",
+      "next_action": "Collate the exact original expository unit and its biblical wording before admitting it. Distinguish primary and corroborating recensions."
+    },
+    {
+      "author": "Jacobus Tirinus",
+      "title": "Commentarius in Sacram Scripturam",
+      "token": "Nah",
+      "source_ids": [
+        "hist",
+        "post",
+        "xpro"
+      ],
+      "bibliographic_locator": "Historical Tirinus Catholic Latin commentary on the Bible; verify the Nahum chapter in the historical edition and distinguish the role of later compilers.",
+      "coverage_basis": "Historical Tirinus Catholic Latin commentary on the Bible; verify the Nahum chapter in the historical edition and distinguish the role of later compilers.",
+      "identity_limit": "Identify the contributor and original native unit independently, as series, commentary, manuscript headings and copies can diverge.",
+      "rights_limit": "Separate print-publication and online human, AI, critical-editor and translator rights. A bibliographic discovery alone does not authorize republication.",
+      "next_action": "Collate the exact original expository unit and its biblical wording before admitting it. Distinguish primary and corroborating recensions."
+    },
+    {
+      "author": "John Calvin",
+      "title": "Praelectiones in duodecim prophetas minores",
+      "token": "Nah",
+      "source_ids": [
+        "hist",
+        "post",
+        "xpro"
+      ],
+      "bibliographic_locator": "Praelectiones, Latin, translated by John Owen. The combined title does not erase boundaries of original lectures.",
+      "coverage_basis": "Praelectiones, Latin, translated by John Owen. The combined title does not erase boundaries of original lectures.",
+      "identity_limit": "Identify the contributor and original native unit independently, as series, commentary, manuscript headings and copies can diverge.",
+      "rights_limit": "Separate print-publication and online human, AI, critical-editor and translator rights. A bibliographic discovery alone does not authorize republication.",
+      "next_action": "Collate the exact original expository unit and its biblical wording before admitting it. Distinguish primary and corroborating recensions."
+    },
+    {
+      "author": "John Gill",
+      "title": "An Exposition of the Old Testament",
+      "token": "Nah",
+      "source_ids": [
+        "hist",
+        "post",
+        "xpro"
+      ],
+      "bibliographic_locator": "An Exposition of the Old Testament, originally English. Historical comparative context; no new eligibility assigned by the work title.",
+      "coverage_basis": "An Exposition of the Old Testament, originally English. Historical comparative context; no new eligibility assigned by the work title.",
+      "identity_limit": "Identify the contributor and original native unit independently, as series, commentary, manuscript headings and copies can diverge.",
+      "rights_limit": "Separate print-publication and online human, AI, critical-editor and translator rights. A bibliographic discovery alone does not authorize republication.",
+      "next_action": "Collate the exact original expository unit and its biblical wording before admitting it. Distinguish primary and corroborating recensions."
+    },
+    {
+      "author": "John Wesley",
+      "title": "Explanatory Notes upon the Old Testament",
+      "token": "Nah",
+      "source_ids": [
+        "hist",
+        "post",
+        "xpro"
+      ],
+      "bibliographic_locator": "Originally English Methodist Notes upon the Old Testament; the Old and New Testament works have different production histories.",
+      "coverage_basis": "Originally English Methodist Notes upon the Old Testament; the Old and New Testament works have different production histories.",
+      "identity_limit": "Identify the contributor and original native unit independently, as series, commentary, manuscript headings and copies can diverge.",
+      "rights_limit": "Separate print-publication and online human, AI, critical-editor and translator rights. A bibliographic discovery alone does not authorize republication.",
+      "next_action": "Collate the exact original expository unit and its biblical wording before admitting it. Distinguish primary and corroborating recensions."
+    },
+    {
+      "author": "Matthew Henry",
+      "title": "An Exposition of the Old and New Testament",
+      "token": "Nah",
+      "source_ids": [
+        "hist",
+        "post",
+        "xpro"
+      ],
+      "bibliographic_locator": "English exposition of whole Bible, including the historical author’s prophetic notes; distinguish from other contributors who completed the New Testament. Author remains unreviewed.",
+      "coverage_basis": "English exposition of whole Bible, including the historical author’s prophetic notes; distinguish from other contributors who completed the New Testament. Author remains unreviewed.",
+      "identity_limit": "Identify the contributor and original native unit independently, as series, commentary, manuscript headings and copies can diverge.",
+      "rights_limit": "Separate print-publication and online human, AI, critical-editor and translator rights. A bibliographic discovery alone does not authorize republication.",
+      "next_action": "Collate the exact original expository unit and its biblical wording before admitting it. Distinguish primary and corroborating recensions."
+    },
+    {
+      "author": "Matthew Poole",
+      "title": "Annotations upon the Holy Bible",
+      "token": "Nah",
+      "source_ids": [
+        "post",
+        "xpro"
+      ],
+      "bibliographic_locator": "Poole's English project was continued by others after Isaiah 58. The titular attribution is not a safe personal attribution for Nahum. His Latin Synopsis is distinct.",
+      "coverage_basis": "Poole's English project was continued by others after Isaiah 58. The titular attribution is not a safe personal attribution for Nahum. His Latin Synopsis is distinct.",
+      "identity_limit": "Identify the contributor and original native unit independently, as series, commentary, manuscript headings and copies can diverge.",
+      "rights_limit": "Separate print-publication and online human, AI, critical-editor and translator rights. A bibliographic discovery alone does not authorize republication.",
+      "next_action": "Collate the exact original expository unit and its biblical wording before admitting it. Distinguish primary and corroborating recensions."
+    },
+    {
+      "author": "Medieval Latin glossators",
+      "title": "Glossa ordinaria cum Biblia latina",
+      "token": "Nah",
+      "source_ids": [
+        "gil",
+        "hist"
+      ],
+      "bibliographic_locator": "Collective Latin Glossa; identify the individual gloss, siglum and witness, rather than converting it to a personal commentary by Walafrid.",
+      "coverage_basis": "Collective Latin Glossa; identify the individual gloss, siglum and witness, rather than converting it to a personal commentary by Walafrid.",
+      "identity_limit": "Identify the contributor and original native unit independently, as series, commentary, manuscript headings and copies can diverge.",
+      "rights_limit": "Separate print-publication and online human, AI, critical-editor and translator rights. A bibliographic discovery alone does not authorize republication.",
+      "next_action": "Collate the exact original expository unit and its biblical wording before admitting it. Distinguish primary and corroborating recensions."
+    },
+    {
+      "author": "Theodore of Mopsuestia",
+      "title": "Commentarius in duodecim prophetas minores (Nahum)",
+      "token": "Nah",
+      "source_ids": [
+        "mop",
+        "hist"
+      ],
+      "bibliographic_locator": "Two labels for the Greek Twelve commentary, Hill translation FOTC108. Check distinct standing. Do not give the other Antiochene’s Holy Cross translation to him.",
+      "coverage_basis": "Two labels for the Greek Twelve commentary, Hill translation FOTC108. Check distinct standing. Do not give the other Antiochene’s Holy Cross translation to him.",
+      "identity_limit": "Identify the contributor and original native unit independently, as series, commentary, manuscript headings and copies can diverge.",
+      "rights_limit": "Separate print-publication and online human, AI, critical-editor and translator rights. A bibliographic discovery alone does not authorize republication.",
+      "next_action": "Collate the exact original expository unit and its biblical wording before admitting it. Distinguish primary and corroborating recensions."
+    },
+    {
+      "author": "William Lowth",
+      "title": "A Commentary upon the Larger and Lesser Prophets",
+      "token": "Nah",
+      "source_ids": [
+        "post",
+        "xpro"
+      ],
+      "bibliographic_locator": "English historical commentary on larger and lesser prophets, by William Lowth; distinguish his son Robert’s works and Newcome’s English translation of the Twelve.",
+      "coverage_basis": "English historical commentary on larger and lesser prophets, by William Lowth; distinguish his son Robert’s works and Newcome’s English translation of the Twelve.",
+      "identity_limit": "Identify the contributor and original native unit independently, as series, commentary, manuscript headings and copies can diverge.",
+      "rights_limit": "Separate print-publication and online human, AI, critical-editor and translator rights. A bibliographic discovery alone does not authorize republication.",
+      "next_action": "Collate the exact original expository unit and its biblical wording before admitting it. Distinguish primary and corroborating recensions."
+    },
+    {
+      "author": "Heiric of Auxerre",
+      "title": "Commentarii in prophetas minores e schola Autissiodorensi, pars altera",
+      "token": "Nah",
+      "source_ids": [
+        "aux"
+      ],
+      "bibliographic_locator": "Nahum among the latter eight Latin Minor Prophets, now assigned to Heiric in CCCM135G. Early imprimaturs under Haymo of Halberstadt do not give this to that bishop. No specific complete English verified.",
+      "coverage_basis": "Nahum among the latter eight Latin Minor Prophets, now assigned to Heiric in CCCM135G. Early imprimaturs under Haymo of Halberstadt do not give this to that bishop. No specific complete English verified.",
+      "identity_limit": "Identify the contributor and original native unit independently, as series, commentary, manuscript headings and copies can diverge.",
+      "rights_limit": "Separate print-publication and online human, AI, critical-editor and translator rights. A bibliographic discovery alone does not authorize republication.",
+      "next_action": "Collate the exact original expository unit and its biblical wording before admitting it. Distinguish primary and corroborating recensions."
+    },
+    {
+      "author": "Anonymous (disputed Victorine attribution)",
+      "title": "In Naum",
+      "token": "Nah",
+      "source_ids": [
+        "vict",
+        "vicpl"
+      ],
+      "bibliographic_locator": "PL96:705D–758A printed as Julian of Toledo. Eight catalogue witnesses reported, with continued debate about Victorine authorship. Distinguish the separately transmitted In Joelem and In Abdiam and Julian of Eclanum’s actual treatise on Hosea, Joel and Amos.",
+      "coverage_basis": "PL96:705D–758A printed as Julian of Toledo. Eight catalogue witnesses reported, with continued debate about Victorine authorship. Distinguish the separately transmitted In Joelem and In Abdiam and Julian of Eclanum’s actual treatise on Hosea, Joel and Amos.",
+      "identity_limit": "Identify the contributor and original native unit independently, as series, commentary, manuscript headings and copies can diverge.",
+      "rights_limit": "Separate print-publication and online human, AI, critical-editor and translator rights. A bibliographic discovery alone does not authorize republication.",
+      "next_action": "Collate the exact original expository unit and its biblical wording before admitting it. Distinguish primary and corroborating recensions."
+    },
+    {
+      "author": "Hesychius of Jerusalem (attributed)",
+      "title": "Capita in duodecim prophetas",
+      "token": "Nah",
+      "source_ids": [
+        "hes",
+        "hescrit"
+      ],
+      "bibliographic_locator": "Web group 6 changes from the thirteen Micah headings to five for Nahum; its authorial ascription is disputed. The next group contains a separate biographical Life.",
+      "coverage_basis": "Web group 6 changes from the thirteen Micah headings to five for Nahum; its authorial ascription is disputed. The next group contains a separate biographical Life.",
+      "identity_limit": "Identify the contributor and original native unit independently, as series, commentary, manuscript headings and copies can diverge.",
+      "rights_limit": "Separate print-publication and online human, AI, critical-editor and translator rights. A bibliographic discovery alone does not authorize republication.",
+      "next_action": "Collate the exact original expository unit and its biblical wording before admitting it. Distinguish primary and corroborating recensions."
+    },
+    {
+      "author": "Anonymous (Lives of the Prophets tradition)",
+      "title": "Vita Nahum prophetae",
+      "token": "Nah",
+      "source_ids": [
+        "hes"
+      ],
+      "bibliographic_locator": "Web group 7 narrates the seer’s origin and death and describes the fall of Nineveh. Its biographical text cannot be copied as the five numbered Nahum headings or as independent scripture text.",
+      "coverage_basis": "Web group 7 narrates the seer’s origin and death and describes the fall of Nineveh. Its biographical text cannot be copied as the five numbered Nahum headings or as independent scripture text.",
+      "identity_limit": "Identify the contributor and original native unit independently, as series, commentary, manuscript headings and copies can diverge.",
+      "rights_limit": "Separate print-publication and online human, AI, critical-editor and translator rights. A bibliographic discovery alone does not authorize republication.",
+      "next_action": "Collate the exact original expository unit and its biblical wording before admitting it. Distinguish primary and corroborating recensions."
+    },
+    {
+      "author": "Severus of Edessa",
+      "title": "Catena patrum in Scripturam",
+      "token": "Nah",
+      "source_ids": [
+        "lamy",
+        "hist"
+      ],
+      "bibliographic_locator": "Syriac scholia attributed to Ephrem in Lamy’s Syriac/Latin print II, cols.247–260. Distinguish individual contributor, chain compiler and Latin translator.",
+      "coverage_basis": "Syriac scholia attributed to Ephrem in Lamy’s Syriac/Latin print II, cols.247–260. Distinguish individual contributor, chain compiler and Latin translator.",
+      "identity_limit": "Identify the contributor and original native unit independently, as series, commentary, manuscript headings and copies can diverge.",
+      "rights_limit": "Separate print-publication and online human, AI, critical-editor and translator rights. A bibliographic discovery alone does not authorize republication.",
+      "next_action": "Collate the exact original expository unit and its biblical wording before admitting it. Distinguish primary and corroborating recensions."
+    },
+    {
+      "author": "Basil of Neopatras",
+      "title": "In Prophetas",
+      "token": "Nah",
+      "source_ids": [
+        "bas",
+        "basms"
+      ],
+      "bibliographic_locator": "Tenth-century Greek prophecy commentary, including the Nahum constituent in Patmos 31. A hostile anti-Jewish apocalyptic setting and multiple manuscript witnesses should be preserved in author and scope review.",
+      "coverage_basis": "Tenth-century Greek prophecy commentary, including the Nahum constituent in Patmos 31. A hostile anti-Jewish apocalyptic setting and multiple manuscript witnesses should be preserved in author and scope review.",
+      "identity_limit": "Identify the contributor and original native unit independently, as series, commentary, manuscript headings and copies can diverge.",
+      "rights_limit": "Separate print-publication and online human, AI, critical-editor and translator rights. A bibliographic discovery alone does not authorize republication.",
+      "next_action": "Collate the exact original expository unit and its biblical wording before admitting it. Distinguish primary and corroborating recensions."
+    },
+    {
+      "author": "Gilbertus Universalis",
+      "title": "Glosa super Danielem et XII prophetas",
+      "token": "Nah",
+      "source_ids": [
+        "gil"
+      ],
+      "bibliographic_locator": "Named contributor in the early manuscript; do not personally assign the final Ordinary Gloss’s wording to him.",
+      "coverage_basis": "Named contributor in the early manuscript; do not personally assign the final Ordinary Gloss’s wording to him.",
+      "identity_limit": "Identify the contributor and original native unit independently, as series, commentary, manuscript headings and copies can diverge.",
+      "rights_limit": "Separate print-publication and online human, AI, critical-editor and translator rights. A bibliographic discovery alone does not authorize republication.",
+      "next_action": "Collate the exact original expository unit and its biblical wording before admitting it. Distinguish primary and corroborating recensions."
+    },
+    {
+      "author": "Nicholas of Lyra",
+      "title": "Postilla moralis super totam Bibliam",
+      "token": "Nah",
+      "source_ids": [
+        "lym"
+      ],
+      "bibliographic_locator": "Vat. Pal. lat.116 ff.206rb–207rb, RB5961. A second, independently bounded authorial work beside his literal postil.",
+      "coverage_basis": "Vat. Pal. lat.116 ff.206rb–207rb, RB5961. A second, independently bounded authorial work beside his literal postil.",
+      "identity_limit": "Identify the contributor and original native unit independently, as series, commentary, manuscript headings and copies can diverge.",
+      "rights_limit": "Separate print-publication and online human, AI, critical-editor and translator rights. A bibliographic discovery alone does not authorize republication.",
+      "next_action": "Collate the exact original expository unit and its biblical wording before admitting it. Distinguish primary and corroborating recensions."
+    },
+    {
+      "author": "Qumran community (anonymous)",
+      "title": "Pesher Nahum",
+      "token": "Nah",
+      "source_ids": [
+        "pesher",
+        "pescrit"
+      ],
+      "bibliographic_locator": "Actual 4Q169 (4QpNah) Hebrew commentary fragments on the lion’s den and city; includes contemporary interpretations linked to Demetrius and the seekers of smooth things. Keep original fragments, restored words and modern translation distinct. This is not the biblical Twelve scroll.",
+      "coverage_basis": "Actual 4Q169 (4QpNah) Hebrew commentary fragments on the lion’s den and city; includes contemporary interpretations linked to Demetrius and the seekers of smooth things. Keep original fragments, restored words and modern translation distinct. This is not the biblical Twelve scroll.",
+      "identity_limit": "Identify the contributor and original native unit independently, as series, commentary, manuscript headings and copies can diverge.",
+      "rights_limit": "Separate print-publication and online human, AI, critical-editor and translator rights. A bibliographic discovery alone does not authorize republication.",
+      "next_action": "Collate the exact original expository unit and its biblical wording before admitting it. Distinguish primary and corroborating recensions."
+    },
+    {
+      "author": "Augustine of Hippo",
+      "title": "De civitate Dei",
+      "token": "Nah",
+      "source_ids": [
+        "aug",
+        "theo"
+      ],
+      "bibliographic_locator": "XVIII.31 whole Nahum paragraph, between Obadiah and Habakkuk. Direct exegesis of idol burial, Judah's feasts, the one who breathes and the risen Christ's bestowal of the Spirit (John 20:22). The breathing is missing from local Nah 2:1; do not broaden a canonical edge to cover it.",
+      "coverage_basis": "XVIII.31 whole Nahum paragraph, between Obadiah and Habakkuk. Direct exegesis of idol burial, Judah's feasts, the one who breathes and the risen Christ's bestowal of the Spirit (John 20:22). The breathing is missing from local Nah 2:1; do not broaden a canonical edge to cover it.",
+      "identity_limit": "Identify the contributor and original native unit independently, as series, commentary, manuscript headings and copies can diverge.",
+      "rights_limit": "Separate print-publication and online human, AI, critical-editor and translator rights. A bibliographic discovery alone does not authorize republication.",
+      "next_action": "Collate the exact original expository unit and its biblical wording before admitting it. Distinguish primary and corroborating recensions.",
+      "work_id": "work.augustine.de-civitate-dei"
+    },
+    {
+      "author": "Richard Challoner",
+      "title": "Annotations to the Douay Old Testament",
+      "token": "Nah",
+      "source_ids": [
+        "guten"
+      ],
+      "bibliographic_locator": "All eleven original English Nahum observations have physical and numeric controls; the separate source overlay remains outside the pre-admission census.",
+      "coverage_basis": "All eleven original English Nahum observations have physical and numeric controls; the separate source overlay remains outside the pre-admission census.",
+      "identity_limit": "Identify the contributor and original native unit independently, as series, commentary, manuscript headings and copies can diverge.",
+      "rights_limit": "Separate print-publication and online human, AI, critical-editor and translator rights. A bibliographic discovery alone does not authorize republication.",
+      "next_action": "Collate the exact original expository unit and its biblical wording before admitting it. Distinguish primary and corroborating recensions.",
+      "work_id": "work.richard-challoner.old-testament-annotations"
+    },
+    {
+      "author": "Jerome",
+      "title": "Epistula 53 ad Paulinum",
+      "token": "Nah",
+      "source_ids": [
+        "jer53"
+      ],
+      "bibliographic_locator": "Numbered paragraph 8 summarizes the bloody city and the messenger who proclaims peace. Establish extent before admitting this synopsis separately from the Latin commentary.",
+      "coverage_basis": "Numbered paragraph 8 summarizes the bloody city and the messenger who proclaims peace. Establish extent before admitting this synopsis separately from the Latin commentary.",
+      "identity_limit": "Identify the contributor and original native unit independently, as series, commentary, manuscript headings and copies can diverge.",
+      "rights_limit": "Separate print-publication and online human, AI, critical-editor and translator rights. A bibliographic discovery alone does not authorize republication.",
+      "next_action": "Collate the exact original expository unit and its biblical wording before admitting it. Distinguish primary and corroborating recensions."
+    },
+    {
+      "author": "Origen",
+      "title": "Homiliae in Leviticum",
+      "token": "Nah",
+      "source_ids": [
+        "ori",
+        "rec"
+      ],
+      "bibliographic_locator": "XI.5 uses the Greek rule at Nah 1:9 in construing punishment. Rufinus’s Latin transmission and Barkley's modern English must be distinguished.",
+      "coverage_basis": "XI.5 uses the Greek rule at Nah 1:9 in construing punishment. Rufinus’s Latin transmission and Barkley's modern English must be distinguished.",
+      "identity_limit": "Identify the contributor and original native unit independently, as series, commentary, manuscript headings and copies can diverge.",
+      "rights_limit": "Separate print-publication and online human, AI, critical-editor and translator rights. A bibliographic discovery alone does not authorize republication.",
+      "next_action": "Collate the exact original expository unit and its biblical wording before admitting it. Distinguish primary and corroborating recensions."
+    },
+    {
+      "author": "Athanasius of Alexandria",
+      "title": "Festal Letters",
+      "token": "Nah",
+      "source_ids": [
+        "ath",
+        "rec"
+      ],
+      "bibliographic_locator": "Festal Letter VI applies Judah’s feasts and vows with Deut 16:1; independently, III employs the same proclamation. These occasional uses are not one continuous Nahum commentary.",
+      "coverage_basis": "Festal Letter VI applies Judah’s feasts and vows with Deut 16:1; independently, III employs the same proclamation. These occasional uses are not one continuous Nahum commentary.",
+      "identity_limit": "Identify the contributor and original native unit independently, as series, commentary, manuscript headings and copies can diverge.",
+      "rights_limit": "Separate print-publication and online human, AI, critical-editor and translator rights. A bibliographic discovery alone does not authorize republication.",
+      "next_action": "Collate the exact original expository unit and its biblical wording before admitting it. Distinguish primary and corroborating recensions."
+    },
+    {
+      "author": "Basil of Caesarea",
+      "title": "Epistula 188 ad Amphilochium",
+      "token": "Nah",
+      "source_ids": [
+        "bas188",
+        "rec"
+      ],
+      "bibliographic_locator": "A specific disciplinary account uses the rule against punishing twice as the precedent of the ancients. Compare the Greek version of Nahum 1:9 and Canon 25 without merging the two works.",
+      "coverage_basis": "A specific disciplinary account uses the rule against punishing twice as the precedent of the ancients. Compare the Greek version of Nahum 1:9 and Canon 25 without merging the two works.",
+      "identity_limit": "Identify the contributor and original native unit independently, as series, commentary, manuscript headings and copies can diverge.",
+      "rights_limit": "Separate print-publication and online human, AI, critical-editor and translator rights. A bibliographic discovery alone does not authorize republication.",
+      "next_action": "Collate the exact original expository unit and its biblical wording before admitting it. Distinguish primary and corroborating recensions."
+    },
+    {
+      "author": "Anonymous (Apostolic Constitutions)",
+      "title": "Apostolic Canons",
+      "token": "Nah",
+      "source_ids": [
+        "can",
+        "rec"
+      ],
+      "bibliographic_locator": "Canon 25 in the appendix to VIII uses Nah 1:9 for the distinction between two punishments of clergy. Do not assign penmanship to one of the Twelve Apostles.",
+      "coverage_basis": "Canon 25 in the appendix to VIII uses Nah 1:9 for the distinction between two punishments of clergy. Do not assign penmanship to one of the Twelve Apostles.",
+      "identity_limit": "Identify the contributor and original native unit independently, as series, commentary, manuscript headings and copies can diverge.",
+      "rights_limit": "Separate print-publication and online human, AI, critical-editor and translator rights. A bibliographic discovery alone does not authorize republication.",
+      "next_action": "Collate the exact original expository unit and its biblical wording before admitting it. Distinguish primary and corroborating recensions."
+    },
+    {
+      "author": "John Cassian",
+      "title": "Conferences",
+      "token": "Nah",
+      "source_ids": [
+        "cas"
+      ],
+      "bibliographic_locator": "Conference XXI applies Judah’s feasts and vows to the observance of the fast and the nature of festive relaxation. Distinct from the Institutes.",
+      "coverage_basis": "Conference XXI applies Judah’s feasts and vows to the observance of the fast and the nature of festive relaxation. Distinct from the Institutes.",
+      "identity_limit": "Identify the contributor and original native unit independently, as series, commentary, manuscript headings and copies can diverge.",
+      "rights_limit": "Separate print-publication and online human, AI, critical-editor and translator rights. A bibliographic discovery alone does not authorize republication.",
+      "next_action": "Collate the exact original expository unit and its biblical wording before admitting it. Distinguish primary and corroborating recensions."
+    },
+    {
+      "author": "Ephrem the Syrian",
+      "title": "Commentary on the Diatessaron",
+      "token": "Nah",
+      "source_ids": [
+        "rec",
+        "lamy"
+      ],
+      "bibliographic_locator": "XII.6 interprets the preacher of peace and the gentile addressees. This is a commentary on Tatian’s harmony, not the scholia printed under Ephrem through Severus.",
+      "coverage_basis": "XII.6 interprets the preacher of peace and the gentile addressees. This is a commentary on Tatian’s harmony, not the scholia printed under Ephrem through Severus.",
+      "identity_limit": "Identify the contributor and original native unit independently, as series, commentary, manuscript headings and copies can diverge.",
+      "rights_limit": "Separate print-publication and online human, AI, critical-editor and translator rights. A bibliographic discovery alone does not authorize republication.",
+      "next_action": "Collate the exact original expository unit and its biblical wording before admitting it. Distinguish primary and corroborating recensions."
+    },
+    {
+      "author": "Rashi",
+      "title": "Commentary on Nahum",
+      "token": "Nah",
+      "source_ids": [
+        "rashi",
+        "nab"
+      ],
+      "bibliographic_locator": "Medieval Hebrew original; issue of No-Amon’s identity at 3:8. Distinguish author text versus the base Tanakh, Targum and the translator/editor notes.",
+      "coverage_basis": "Medieval Hebrew original; issue of No-Amon’s identity at 3:8. Distinguish author text versus the base Tanakh, Targum and the translator/editor notes.",
+      "identity_limit": "Identify the contributor and original native unit independently, as series, commentary, manuscript headings and copies can diverge.",
+      "rights_limit": "Separate print-publication and online human, AI, critical-editor and translator rights. A bibliographic discovery alone does not authorize republication.",
+      "next_action": "Collate the exact original expository unit and its biblical wording before admitting it. Distinguish primary and corroborating recensions."
+    },
+    {
+      "author": "Wilda C. Gafney",
+      "title": "Nahum, Habakkuk, Zephaniah",
+      "token": "Nah",
+      "source_ids": [
+        "gaf"
+      ],
+      "bibliographic_locator": "Wisdom Commentary 38, 2017; a named contemporary author distinct from the ancient witnesses and preceding or following volumes of the same series.",
+      "coverage_basis": "Wisdom Commentary 38, 2017; a named contemporary author distinct from the ancient witnesses and preceding or following volumes of the same series.",
+      "identity_limit": "Identify the contributor and original native unit independently, as series, commentary, manuscript headings and copies can diverge.",
+      "rights_limit": "Separate print-publication and online human, AI, critical-editor and translator rights. A bibliographic discovery alone does not authorize republication.",
+      "next_action": "Collate the exact original expository unit and its biblical wording before admitting it. Distinguish primary and corroborating recensions."
+    },
+    {
+      "author": "Richard Coggins and Jin H. Han",
+      "title": "Six Minor Prophets Through the Centuries",
+      "token": "Nah",
+      "source_ids": [
+        "rec"
+      ],
+      "bibliographic_locator": "Historical reception of the prophet with documented premodern readings of 1:9 and 1:15. Original modern authors; keep each cited ancient source separate from their own analysis.",
+      "coverage_basis": "Historical reception of the prophet with documented premodern readings of 1:9 and 1:15. Original modern authors; keep each cited ancient source separate from their own analysis.",
+      "identity_limit": "Identify the contributor and original native unit independently, as series, commentary, manuscript headings and copies can diverge.",
+      "rights_limit": "Separate print-publication and online human, AI, critical-editor and translator rights. A bibliographic discovery alone does not authorize republication.",
+      "next_action": "Collate the exact original expository unit and its biblical wording before admitting it. Distinguish primary and corroborating recensions."
+    },
+    {
+      "author": "Gaetano Savoca",
+      "title": "Abdia, Naum, Abacuc, Sofonia",
+      "token": "Nah",
+      "source_ids": [
+        "post"
+      ],
+      "bibliographic_locator": "Italian historical-critical translation and notes in a specifically delimited four-prophet volume; no English version demonstrated.",
+      "coverage_basis": "Italian historical-critical translation and notes in a specifically delimited four-prophet volume; no English version demonstrated.",
+      "identity_limit": "Identify the contributor and original native unit independently, as series, commentary, manuscript headings and copies can diverge.",
+      "rights_limit": "Separate print-publication and online human, AI, critical-editor and translator rights. A bibliographic discovery alone does not authorize republication.",
+      "next_action": "Collate the exact original expository unit and its biblical wording before admitting it. Distinguish primary and corroborating recensions."
+    }
+  ],
+  "queue_review": {
+    "command": "tools/commentary-work-index queue --book Nah --json",
+    "totals": {
+      "admitted_passages": 0,
+      "name": "Nahum",
+      "next": "lead:cyril%20of%20alexandria/in%20xii%20prophetas",
+      "queue_entries": 62,
+      "registered_works": 0,
+      "scope": {
+        "eligible": 28,
+        "excluded": 1,
+        "unreviewed": 33
+      },
+      "testament": "old",
+      "token": "Nah"
+    },
+    "rows": [
+      {
+        "key": "lead:cyril%20of%20alexandria/in%20xii%20prophetas",
+        "author": "Cyril of Alexandria",
+        "title": "In XII Prophetas",
+        "work_id": null,
+        "scope": "eligible",
+        "historic_evidence": [
+          "witnesses"
+        ],
+        "source_ids": [
+          "cyr",
+          "cyrhill"
+        ],
+        "disposition": "Three title variants. Actual 112 Greek divisions in Pusey volume II and the entire constituent in Hill’s English, FOTC116 pp.281–328."
+      },
+      {
+        "key": "lead:cornelius%20a%20lapide/commentaria%20in%20scripturam%20sacram",
+        "author": "Cornelius a Lapide",
+        "title": "Commentaria in Scripturam Sacram",
+        "work_id": null,
+        "scope": "eligible",
+        "historic_evidence": [
+          "book_attributions"
+        ],
+        "source_ids": [
+          "lap",
+          "hist"
+        ],
+        "disposition": "General and constituent forms of the Jesuit collection; all three English Nahum chapters and argument inspected, with the Latin and the new translation independently credited."
+      },
+      {
+        "key": "lead:hugh%20of%20saint-cher/postillae%20in%20universa%20biblia",
+        "author": "Hugh of Saint-Cher",
+        "title": "Postillae in universa Biblia",
+        "work_id": null,
+        "scope": "eligible",
+        "historic_evidence": [
+          "book_attributions"
+        ],
+        "source_ids": [
+          "hugh"
+        ],
+        "disposition": "The prophet-specific title and Postillae scope are contained in the larger work. Distinguish both Victorine commentaries and the gloss."
+      },
+      {
+        "key": "lead:albert%20the%20great/commentarii%20in%20duodecim%20prophetas%20minores",
+        "author": "Albert the Great",
+        "title": "Commentarii in duodecim prophetas minores",
+        "work_id": null,
+        "scope": "eligible",
+        "historic_evidence": [
+          "book_attributions"
+        ],
+        "source_ids": [
+          "albert",
+          "hist"
+        ],
+        "disposition": "Three catalogue variants refer to the same generic collection and the Nahum component. Do not infer publication of a projected critical volume."
+      },
+      {
+        "key": "lead:albert%20the%20great/commentarii%20in%20prophetas%20minores%3A%20in%20nahum",
+        "author": "Albert the Great",
+        "title": "Commentarii in prophetas minores: in Nahum",
+        "work_id": null,
+        "scope": "eligible",
+        "historic_evidence": [
+          "book_attributions"
+        ],
+        "source_ids": [
+          "albert",
+          "hist"
+        ],
+        "disposition": "Three catalogue variants refer to the same generic collection and the Nahum component. Do not infer publication of a projected critical volume."
+      },
+      {
+        "key": "lead:albert%20the%20great/enarrationes%20in%20duodecim%20prophetas%20minores%20%28in%20naum%29",
+        "author": "Albert the Great",
+        "title": "Enarrationes in duodecim prophetas minores (In Naum)",
+        "work_id": null,
+        "scope": "eligible",
+        "historic_evidence": [
+          "book_attributions"
+        ],
+        "source_ids": [
+          "albert",
+          "hist"
+        ],
+        "disposition": "Three catalogue variants refer to the same generic collection and the Nahum component. Do not infer publication of a projected critical volume."
+      },
+      {
+        "key": "lead:cornelius%20a%20lapide/commentaria%20in%20duodecim%20prophetas%20minores%20%28in%20naum%29",
+        "author": "Cornelius a Lapide",
+        "title": "Commentaria in duodecim prophetas minores (In Naum)",
+        "work_id": null,
+        "scope": "eligible",
+        "historic_evidence": [
+          "book_attributions"
+        ],
+        "source_ids": [
+          "lap",
+          "hist"
+        ],
+        "disposition": "General and constituent forms of the Jesuit collection; all three English Nahum chapters and argument inspected, with the Latin and the new translation independently credited."
+      },
+      {
+        "key": "lead:cornelius%20a%20lapide/commentaria%20in%20duodecim%20prophetas%20minores%3A%20in%20nahum",
+        "author": "Cornelius a Lapide",
+        "title": "Commentaria in duodecim prophetas minores: in Nahum",
+        "work_id": null,
+        "scope": "eligible",
+        "historic_evidence": [
+          "book_attributions"
+        ],
+        "source_ids": [
+          "lap",
+          "hist"
+        ],
+        "disposition": "General and constituent forms of the Jesuit collection; all three English Nahum chapters and argument inspected, with the Latin and the new translation independently credited."
+      },
+      {
+        "key": "lead:cyril%20of%20alexandria/commentarius%20in%20duodecim%20prophetas%20minores%20%28nahum%29",
+        "author": "Cyril of Alexandria",
+        "title": "Commentarius in duodecim prophetas minores (Nahum)",
+        "work_id": null,
+        "scope": "eligible",
+        "historic_evidence": [
+          "book_attributions"
+        ],
+        "source_ids": [
+          "cyr",
+          "cyrhill"
+        ],
+        "disposition": "Three title variants. Actual 112 Greek divisions in Pusey volume II and the entire constituent in Hill’s English, FOTC116 pp.281–328."
+      },
+      {
+        "key": "lead:cyril%20of%20alexandria/commentarius%20in%20xii%20prophetas%20minores",
+        "author": "Cyril of Alexandria",
+        "title": "Commentarius in xii prophetas minores",
+        "work_id": null,
+        "scope": "eligible",
+        "historic_evidence": [
+          "book_attributions"
+        ],
+        "source_ids": [
+          "cyr",
+          "cyrhill"
+        ],
+        "disposition": "Three title variants. Actual 112 Greek divisions in Pusey volume II and the entire constituent in Hill’s English, FOTC116 pp.281–328."
+      },
+      {
+        "key": "lead:denis%20the%20carthusian/enarratio%20in%20duodecim%20prophetas%20minores",
+        "author": "Denis the Carthusian",
+        "title": "Enarratio in duodecim prophetas minores",
+        "work_id": null,
+        "scope": "eligible",
+        "historic_evidence": [
+          "book_attributions"
+        ],
+        "source_ids": [
+          "hist",
+          "post"
+        ],
+        "disposition": "Alternate spelling Naum/Nahum for the Latin Enarratio in a collection on the Twelve. No separate full English established by any of these titles."
+      },
+      {
+        "key": "lead:denis%20the%20carthusian/enarratio%20in%20nahum%20prophetam",
+        "author": "Denis the Carthusian",
+        "title": "Enarratio in Nahum prophetam",
+        "work_id": null,
+        "scope": "eligible",
+        "historic_evidence": [
+          "book_attributions"
+        ],
+        "source_ids": [
+          "hist",
+          "post"
+        ],
+        "disposition": "Alternate spelling Naum/Nahum for the Latin Enarratio in a collection on the Twelve. No separate full English established by any of these titles."
+      },
+      {
+        "key": "lead:denis%20the%20carthusian/enarratio%20in%20naum%20prophetam",
+        "author": "Denis the Carthusian",
+        "title": "Enarratio in Naum prophetam",
+        "work_id": null,
+        "scope": "eligible",
+        "historic_evidence": [
+          "book_attributions"
+        ],
+        "source_ids": [
+          "hist",
+          "post"
+        ],
+        "disposition": "Alternate spelling Naum/Nahum for the Latin Enarratio in a collection on the Twelve. No separate full English established by any of these titles."
+      },
+      {
+        "key": "lead:hugh%20of%20saint-cher/postillae%20in%20universa%20biblia%20%28in%20naum%29",
+        "author": "Hugh of Saint-Cher",
+        "title": "Postillae in universa Biblia (In Naum)",
+        "work_id": null,
+        "scope": "eligible",
+        "historic_evidence": [
+          "book_attributions"
+        ],
+        "source_ids": [
+          "hugh"
+        ],
+        "disposition": "The prophet-specific title and Postillae scope are contained in the larger work. Distinguish both Victorine commentaries and the gloss."
+      },
+      {
+        "key": "lead:hugh%20of%20saint-cher/postillae%20in%20universa%20biblia%3A%20in%20nahum",
+        "author": "Hugh of Saint-Cher",
+        "title": "Postillae in universa Biblia: in Nahum",
+        "work_id": null,
+        "scope": "eligible",
+        "historic_evidence": [
+          "book_attributions"
+        ],
+        "source_ids": [
+          "hugh"
+        ],
+        "disposition": "The prophet-specific title and Postillae scope are contained in the larger work. Distinguish both Victorine commentaries and the gloss."
+      },
+      {
+        "key": "lead:jerome/commentarii%20in%20naum%20prophetam",
+        "author": "Jerome",
+        "title": "Commentarii in Naum prophetam",
+        "work_id": null,
+        "scope": "eligible",
+        "historic_evidence": [
+          "book_attributions"
+        ],
+        "source_ids": [
+          "jer",
+          "jereng",
+          "jercrit",
+          "jer3"
+        ],
+        "disposition": "Two title forms for the actual one-book exposition. Latin in PL25 and CCSL76A, separate IVP human and CC0 Sophia English. Double lemmata require individual collation."
+      },
+      {
+        "key": "lead:jerome/commentariorum%20in%20naum%20prophetam%20liber%20unus",
+        "author": "Jerome",
+        "title": "Commentariorum in Naum prophetam liber unus",
+        "work_id": null,
+        "scope": "eligible",
+        "historic_evidence": [
+          "book_attributions"
+        ],
+        "source_ids": [
+          "jer",
+          "jereng",
+          "jercrit",
+          "jer3"
+        ],
+        "disposition": "Two title forms for the actual one-book exposition. Latin in PL25 and CCSL76A, separate IVP human and CC0 Sophia English. Double lemmata require individual collation."
+      },
+      {
+        "key": "lead:nicholas%20of%20lyra/postilla%20litteralis%20super%20nahum",
+        "author": "Nicholas of Lyra",
+        "title": "Postilla litteralis super Nahum",
+        "work_id": null,
+        "scope": "eligible",
+        "historic_evidence": [
+          "book_attributions"
+        ],
+        "source_ids": [
+          "ly",
+          "lym"
+        ],
+        "disposition": "Three inherited postilla literal titles. The manuscript component begins at Karlsruhe 58r; a distinct moral postil is bounded at Vat. Pal.lat.116 ff.206rb–207rb."
+      },
+      {
+        "key": "lead:nicholas%20of%20lyra/postilla%20litteralis%20super%20totam%20bibliam",
+        "author": "Nicholas of Lyra",
+        "title": "Postilla litteralis super totam Bibliam",
+        "work_id": null,
+        "scope": "eligible",
+        "historic_evidence": [
+          "book_attributions"
+        ],
+        "source_ids": [
+          "ly",
+          "lym"
+        ],
+        "disposition": "Three inherited postilla literal titles. The manuscript component begins at Karlsruhe 58r; a distinct moral postil is bounded at Vat. Pal.lat.116 ff.206rb–207rb."
+      },
+      {
+        "key": "lead:nicholas%20of%20lyra/postilla%20litteralis%20super%20totam%20bibliam%20%28in%20naum%29",
+        "author": "Nicholas of Lyra",
+        "title": "Postilla litteralis super totam Bibliam (In Naum)",
+        "work_id": null,
+        "scope": "eligible",
+        "historic_evidence": [
+          "book_attributions"
+        ],
+        "source_ids": [
+          "ly",
+          "lym"
+        ],
+        "disposition": "Three inherited postilla literal titles. The manuscript component begins at Karlsruhe 58r; a distinct moral postil is bounded at Vat. Pal.lat.116 ff.206rb–207rb."
+      },
+      {
+        "key": "lead:rupert%20of%20deutz/commentaria%20in%20duodecim%20prophetas%20minores%20%28in%20naum%29",
+        "author": "Rupert of Deutz",
+        "title": "Commentaria in duodecim prophetas minores (In Naum)",
+        "work_id": null,
+        "scope": "eligible",
+        "historic_evidence": [
+          "book_attributions"
+        ],
+        "source_ids": [
+          "hist"
+        ],
+        "disposition": "The In XII prophetas minores commentary has a Nahum constituent; De sancta Trinitate et operibus eius is a separate work which needs a specific Nahum text before admission."
+      },
+      {
+        "key": "lead:rupert%20of%20deutz/de%20sancta%20trinitate%20et%20operibus%20eius",
+        "author": "Rupert of Deutz",
+        "title": "De sancta Trinitate et operibus eius",
+        "work_id": null,
+        "scope": "eligible",
+        "historic_evidence": [
+          "book_attributions"
+        ],
+        "source_ids": [
+          "hist"
+        ],
+        "disposition": "The In XII prophetas minores commentary has a Nahum constituent; De sancta Trinitate et operibus eius is a separate work which needs a specific Nahum text before admission."
+      },
+      {
+        "key": "lead:theodoret%20of%20cyrus/interpretatio%20in%20duodecim%20prophetas%20minores%20%28nahum%29",
+        "author": "Theodoret of Cyrus",
+        "title": "Interpretatio in duodecim prophetas minores (Nahum)",
+        "work_id": null,
+        "scope": "eligible",
+        "historic_evidence": [
+          "book_attributions"
+        ],
+        "source_ids": [
+          "td",
+          "tdhill"
+        ],
+        "disposition": "Two historical labels, Greek seventh prophet and 23 Sophia groups. The independent Holy Cross full English is also by Hill."
+      },
+      {
+        "key": "lead:theodoret%20of%20cyrus/interpretatio%20in%20xii%20prophetas%20minores",
+        "author": "Theodoret of Cyrus",
+        "title": "Interpretatio in xii prophetas minores",
+        "work_id": null,
+        "scope": "eligible",
+        "historic_evidence": [
+          "book_attributions"
+        ],
+        "source_ids": [
+          "td",
+          "tdhill"
+        ],
+        "disposition": "Two historical labels, Greek seventh prophet and 23 Sophia groups. The independent Holy Cross full English is also by Hill."
+      },
+      {
+        "key": "lead:theophylact%20of%20ohrid/expositio%20in%20habacuc%2C%20jonam%2C%20nahum%20et%20michaeam",
+        "author": "Theophylact of Ohrid",
+        "title": "Expositio in Habacuc, Jonam, Nahum et Michaeam",
+        "work_id": null,
+        "scope": "eligible",
+        "historic_evidence": [
+          "book_attributions"
+        ],
+        "source_ids": [
+          "theo",
+          "theo3",
+          "therights"
+        ],
+        "disposition": "The Greek commentary covers five prophetic books including Nahum. An inherited short list drops Hosea; it is not proof of a four-book recension. Royal Archives supplies a different, copyrighted modern English translation."
+      },
+      {
+        "key": "lead:theophylact%20of%20ohrid/expositio%20in%20naum%20prophetam",
+        "author": "Theophylact of Ohrid",
+        "title": "Expositio in Naum prophetam",
+        "work_id": null,
+        "scope": "eligible",
+        "historic_evidence": [
+          "book_attributions"
+        ],
+        "source_ids": [
+          "theo",
+          "theo3",
+          "therights"
+        ],
+        "disposition": "The Greek commentary covers five prophetic books including Nahum. An inherited short list drops Hosea; it is not proof of a four-book recension. Royal Archives supplies a different, copyrighted modern English translation."
+      },
+      {
+        "key": "lead:walafrid%20strabo/glossa%20ordinaria%20in%20duodecim%20prophetas%20minores%20%28nahum%29",
+        "author": "Walafrid Strabo",
+        "title": "Glossa ordinaria in duodecim prophetas minores (Nahum)",
+        "work_id": null,
+        "scope": "eligible",
+        "historic_evidence": [
+          "book_attributions"
+        ],
+        "source_ids": [
+          "gil",
+          "hist"
+        ],
+        "disposition": "Traditional universal compiler attribution cannot identify the glossator of a particular Nahum lemma. Distinguish Gilbert’s contribution and the later edited Ordinary Gloss."
+      },
+      {
+        "key": "lead:walafrid%20strabo/glossa%20ordinaria%20in%20nahum",
+        "author": "Walafrid Strabo",
+        "title": "Glossa ordinaria in Nahum",
+        "work_id": null,
+        "scope": "eligible",
+        "historic_evidence": [
+          "book_attributions"
+        ],
+        "source_ids": [
+          "gil",
+          "hist"
+        ],
+        "disposition": "Traditional universal compiler attribution cannot identify the glossator of a particular Nahum lemma. Distinguish Gilbert’s contribution and the later edited Ordinary Gloss."
+      },
+      {
+        "key": "lead:andrew%20of%20saint%20victor/expositio%20super%20duodecim%20prophetas",
+        "author": "Andrew of Saint Victor",
+        "title": "Expositio super duodecim prophetas",
+        "work_id": null,
+        "scope": "unreviewed",
+        "historic_evidence": [
+          "book_attributions"
+        ],
+        "source_ids": [
+          "and",
+          "vict"
+        ],
+        "disposition": "The critical XII collection and targeted Nahum point to one author. The anonymous Victorine In Naum printed under Julian is separately catalogued."
+      },
+      {
+        "key": "lead:andrew%20of%20saint%20victor/expositio%20super%20duodecim%20prophetas%20%28nahum%29",
+        "author": "Andrew of Saint Victor",
+        "title": "Expositio super duodecim prophetas (Nahum)",
+        "work_id": null,
+        "scope": "unreviewed",
+        "historic_evidence": [
+          "book_attributions"
+        ],
+        "source_ids": [
+          "and",
+          "vict"
+        ],
+        "disposition": "The critical XII collection and targeted Nahum point to one author. The anonymous Victorine In Naum printed under Julian is separately catalogued."
+      },
+      {
+        "key": "lead:augustin%20calmet/commentaire%20litt%C3%A9ral%20sur%20tous%20les%20livres%20de%20l%27ancien%20et%20du%20nouveau%20testament",
+        "author": "Augustin Calmet",
+        "title": "Commentaire littéral sur tous les livres de l'Ancien et du Nouveau Testament",
+        "work_id": null,
+        "scope": "unreviewed",
+        "historic_evidence": [
+          "book_attributions"
+        ],
+        "source_ids": [
+          "hist",
+          "post"
+        ],
+        "disposition": "Three French title variants of the literal commentary including Nahum. Excerpts tagged Calmet in Haydock do not constitute his full English."
+      },
+      {
+        "key": "lead:augustin%20calmet/commentaire%20litt%C3%A9ral%20sur%20tous%20les%20livres%20de%20l%27ancien%20et%20du%20nouveau%20testament%20%28nahum%29",
+        "author": "Augustin Calmet",
+        "title": "Commentaire littéral sur tous les livres de l'Ancien et du Nouveau Testament (Nahum)",
+        "work_id": null,
+        "scope": "unreviewed",
+        "historic_evidence": [
+          "book_attributions"
+        ],
+        "source_ids": [
+          "hist",
+          "post"
+        ],
+        "disposition": "Three French title variants of the literal commentary including Nahum. Excerpts tagged Calmet in Haydock do not constitute his full English."
+      },
+      {
+        "key": "lead:augustin%20calmet/commentaire%20litt%C3%A9ral%20sur%20tous%20les%20livres%20de%20l%27ancien%20et%20du%20nouveau%20testament%3A%20nahum",
+        "author": "Augustin Calmet",
+        "title": "Commentaire littéral sur tous les livres de l'Ancien et du Nouveau Testament: Nahum",
+        "work_id": null,
+        "scope": "unreviewed",
+        "historic_evidence": [
+          "book_attributions"
+        ],
+        "source_ids": [
+          "hist",
+          "post"
+        ],
+        "disposition": "Three French title variants of the literal commentary including Nahum. Excerpts tagged Calmet in Haydock do not constitute his full English."
+      },
+      {
+        "key": "lead:benito%20arias%20montano/commentaria%20in%20duodecim%20prophetas",
+        "author": "Benito Arias Montano",
+        "title": "Commentaria in duodecim prophetas",
+        "work_id": null,
+        "scope": "unreviewed",
+        "historic_evidence": [
+          "book_attributions"
+        ],
+        "source_ids": [
+          "hist",
+          "post",
+          "xpro"
+        ],
+        "disposition": "Latin Plantin Antwerp 1571, printed Commentaria on twelve. Separate the later revised edition and Nahum constituent; no full English located."
+      },
+      {
+        "key": "lead:benito%20arias%20montano/commentaria%20in%20duodecim%20prophetas%20%28nahum%29",
+        "author": "Benito Arias Montano",
+        "title": "Commentaria in duodecim prophetas (Nahum)",
+        "work_id": null,
+        "scope": "unreviewed",
+        "historic_evidence": [
+          "book_attributions"
+        ],
+        "source_ids": [
+          "hist",
+          "post",
+          "xpro"
+        ],
+        "disposition": "Latin Plantin Antwerp 1571, printed Commentaria on twelve. Separate the later revised edition and Nahum constituent; no full English located."
+      },
+      {
+        "key": "lead:carl%20friedrich%20keil/biblischer%20commentar%20%C3%BCber%20die%20zw%C3%B6lf%20kleinen%20propheten",
+        "author": "Carl Friedrich Keil",
+        "title": "Biblischer Commentar über die zwölf kleinen Propheten",
+        "work_id": null,
+        "scope": "unreviewed",
+        "historic_evidence": [
+          "book_attributions"
+        ],
+        "source_ids": [
+          "hist",
+          "post",
+          "xpro"
+        ],
+        "disposition": "Diacritic and plain title variants of the German series. Historical English of the Minor Prophets is a translation not an original English or separate work by Delitzsch."
+      },
+      {
+        "key": "lead:ebenezer%20henderson/the%20book%20of%20the%20twelve%20minor%20prophets%2C%20translated%20from%20the%20original%20hebrew%2C%20with%20a%20commentary",
+        "author": "Ebenezer Henderson",
+        "title": "The Book of the Twelve Minor Prophets, Translated from the Original Hebrew, with a Commentary",
+        "work_id": null,
+        "scope": "unreviewed",
+        "historic_evidence": [
+          "book_attributions"
+        ],
+        "source_ids": [
+          "hist",
+          "post",
+          "xpro"
+        ],
+        "disposition": "Original English translation and annotations on the Twelve. Distinct from Wright’s or Pusey’s English, and from a translation of another commentator."
+      },
+      {
+        "key": "lead:edward%20bouverie%20pusey/the%20minor%20prophets%2C%20with%20a%20commentary%20explanatory%20and%20practical",
+        "author": "Edward Bouverie Pusey",
+        "title": "The Minor Prophets, with a Commentary Explanatory and Practical",
+        "work_id": null,
+        "scope": "unreviewed",
+        "historic_evidence": [
+          "book_attributions"
+        ],
+        "source_ids": [
+          "hist",
+          "post",
+          "xpro"
+        ],
+        "disposition": "Original English ecclesiastical commentary; not Philip Edward Pusey whose edition supplies Cyril’s Greek. Named author must be preserved before standing assessment."
+      },
+      {
+        "key": "lead:ernst%20friedrich%20karl%20rosenm%C3%BCller/scholia%20in%20vetus%20testamentum%3A%20prophetae%20minores",
+        "author": "Ernst Friedrich Karl Rosenmüller",
+        "title": "Scholia in Vetus Testamentum: Prophetae minores",
+        "work_id": null,
+        "scope": "unreviewed",
+        "historic_evidence": [
+          "book_attributions"
+        ],
+        "source_ids": [
+          "hist",
+          "post",
+          "xpro"
+        ],
+        "disposition": "Historical Latin Scholia, treat the named Prophetae minores installment and a revised impression separately. No independent full English inferred."
+      },
+      {
+        "key": "lead:ferdinand%20hitzig/die%20zw%C3%B6lf%20kleinen%20propheten%20erkl%C3%A4rt",
+        "author": "Ferdinand Hitzig",
+        "title": "Die zwölf kleinen Propheten erklärt",
+        "work_id": null,
+        "scope": "unreviewed",
+        "historic_evidence": [
+          "book_attributions"
+        ],
+        "source_ids": [
+          "hist",
+          "post",
+          "xpro"
+        ],
+        "disposition": "Two spellings of Zwölf / zwölf identify a single German commentary series. Historical editions and revisions have different editorial responsibility."
+      },
+      {
+        "key": "lead:francisco%20ribera/in%20librum%20duodecim%20prophetarum%20commentarii",
+        "author": "Francisco Ribera",
+        "title": "In Librum Duodecim Prophetarum Commentarii",
+        "work_id": null,
+        "scope": "unreviewed",
+        "historic_evidence": [
+          "book_attributions"
+        ],
+        "source_ids": [
+          "hist"
+        ],
+        "disposition": "Historical Salamanca 1587 Latin work on the Twelve; don't transfer later exegetes' material to his commentary."
+      },
+      {
+        "key": "lead:francisco%20ribera/in%20librum%20duodecim%20prophetarum%20commentarii%20%28in%20naum%29",
+        "author": "Francisco Ribera",
+        "title": "In librum duodecim prophetarum commentarii (In Naum)",
+        "work_id": null,
+        "scope": "unreviewed",
+        "historic_evidence": [
+          "book_attributions"
+        ],
+        "source_ids": [
+          "hist"
+        ],
+        "disposition": "Historical Salamanca 1587 Latin work on the Twelve; don't transfer later exegetes' material to his commentary."
+      },
+      {
+        "key": "lead:gaspar%20s%C3%A1nchez/in%20duodecim%20prophetas%20minores%20commentarii",
+        "author": "Gaspar Sánchez",
+        "title": "In duodecim prophetas minores commentarii",
+        "work_id": null,
+        "scope": "unreviewed",
+        "historic_evidence": [
+          "book_attributions"
+        ],
+        "source_ids": [
+          "hist"
+        ],
+        "disposition": "Sánchez/Sanctius on the Twelve, Latin Lyon 1621. Distinguish from the same author's other prophetic books."
+      },
+      {
+        "key": "lead:giovanni%20stefano%20menochio/brevis%20explicatio%20sensus%20litteralis%20totius%20sacrae%20scripturae",
+        "author": "Giovanni Stefano Menochio",
+        "title": "Brevis explicatio sensus litteralis totius Sacrae Scripturae",
+        "work_id": null,
+        "scope": "unreviewed",
+        "historic_evidence": [
+          "book_attributions"
+        ],
+        "source_ids": [
+          "hist",
+          "post"
+        ],
+        "disposition": "Historical Latin literal notes, paired general and book-specific titles. Keep later compilers and the Catholic Scripture base distinct from Menochius's own wording."
+      },
+      {
+        "key": "lead:giovanni%20stefano%20menochio/brevis%20explicatio%20sensus%20litteralis%20totius%20scripturae%3A%20in%20nahum",
+        "author": "Giovanni Stefano Menochio",
+        "title": "Brevis explicatio sensus litteralis totius Scripturae: in Nahum",
+        "work_id": null,
+        "scope": "unreviewed",
+        "historic_evidence": [
+          "book_attributions"
+        ],
+        "source_ids": [
+          "hist",
+          "post"
+        ],
+        "disposition": "Historical Latin literal notes, paired general and book-specific titles. Keep later compilers and the Catholic Scripture base distinct from Menochius's own wording."
+      },
+      {
+        "key": "lead:haimo%20of%20auxerre/enarratio%20in%20duodecim%20prophetas%20minores",
+        "author": "Haimo of Auxerre",
+        "title": "Enarratio in duodecim prophetas minores",
+        "work_id": null,
+        "scope": "unreviewed",
+        "historic_evidence": [
+          "book_attributions"
+        ],
+        "source_ids": [
+          "aux"
+        ],
+        "disposition": "Superseded attribution for this particular prophet: Heiric wrote the later eight, beginning Jonah. Do not extend Haimo’s genuine first four here."
+      },
+      {
+        "key": "lead:haymo%20of%20auxerre/enarratio%20in%20duodecim%20prophetas%20minores",
+        "author": "Haymo of Auxerre",
+        "title": "Enarratio in duodecim prophetas minores",
+        "work_id": null,
+        "scope": "unreviewed",
+        "historic_evidence": [
+          "book_attributions"
+        ],
+        "source_ids": [
+          "aux"
+        ],
+        "disposition": "Another spelling in inherited records, not an independent author or authentic Haimo Nahum in addition to Heiric."
+      },
+      {
+        "key": "lead:haymo%20of%20halberstadt/enarratio%20in%20duodecim%20prophetas%20minores%20%28nahum%29",
+        "author": "Haymo of Halberstadt",
+        "title": "Enarratio in duodecim prophetas minores (Nahum)",
+        "work_id": null,
+        "scope": "unreviewed",
+        "historic_evidence": [
+          "book_attributions"
+        ],
+        "source_ids": [
+          "aux"
+        ],
+        "disposition": "Older printed attribution is to a different historical person, not evidence of a second author or of common authorship across all Twelve."
+      },
+      {
+        "key": "lead:hesychius%20of%20jerusalem/commentarius%20brevis%20in%20duodecim%20prophetas%20minores%20%28nahum%29",
+        "author": "Hesychius of Jerusalem",
+        "title": "Commentarius brevis in duodecim prophetas minores (Nahum)",
+        "work_id": null,
+        "scope": "unreviewed",
+        "historic_evidence": [
+          "book_attributions"
+        ],
+        "source_ids": [
+          "hes",
+          "hescrit"
+        ],
+        "disposition": "The short inherited commentary title does not prove equivalence to the PG93 five Nahum headings or the separately printed Life. Preserve the unresolved identity and secular authorial history."
+      },
+      {
+        "key": "lead:hugo%20grotius/annotationes%20in%20vetus%20testamentum",
+        "author": "Hugo Grotius",
+        "title": "Annotationes in Vetus Testamentum",
+        "work_id": null,
+        "scope": "unreviewed",
+        "historic_evidence": [
+          "book_attributions"
+        ],
+        "source_ids": [
+          "hist",
+          "post",
+          "xpro"
+        ],
+        "disposition": "Latin Annotationes, two prepositional variants; do not treat an annotated polyglot or named contributor to English notes as a complete English translation."
+      },
+      {
+        "key": "lead:jacobus%20tirinus/commentarius%20in%20sacram%20scripturam",
+        "author": "Jacobus Tirinus",
+        "title": "Commentarius in Sacram Scripturam",
+        "work_id": null,
+        "scope": "unreviewed",
+        "historic_evidence": [
+          "book_attributions"
+        ],
+        "source_ids": [
+          "hist",
+          "post",
+          "xpro"
+        ],
+        "disposition": "Historical Tirinus Catholic Latin commentary on the Bible; verify the Nahum chapter in the historical edition and distinguish the role of later compilers."
+      },
+      {
+        "key": "lead:jacobus%20tirinus/commentarius%20in%20sacram%20scripturam%3A%20in%20nahum",
+        "author": "Jacobus Tirinus",
+        "title": "Commentarius in Sacram Scripturam: in Nahum",
+        "work_id": null,
+        "scope": "unreviewed",
+        "historic_evidence": [
+          "book_attributions"
+        ],
+        "source_ids": [
+          "hist",
+          "post",
+          "xpro"
+        ],
+        "disposition": "Historical Tirinus Catholic Latin commentary on the Bible; verify the Nahum chapter in the historical edition and distinguish the role of later compilers."
+      },
+      {
+        "key": "lead:john%20calvin/praelectiones%20in%20duodecim%20prophetas%20minores",
+        "author": "John Calvin",
+        "title": "Praelectiones in duodecim prophetas minores",
+        "work_id": null,
+        "scope": "unreviewed",
+        "historic_evidence": [
+          "book_attributions"
+        ],
+        "source_ids": [
+          "hist",
+          "post",
+          "xpro"
+        ],
+        "disposition": "Praelectiones, Latin, translated by John Owen. The combined title does not erase boundaries of original lectures."
+      },
+      {
+        "key": "lead:john%20gill/an%20exposition%20of%20the%20old%20testament",
+        "author": "John Gill",
+        "title": "An Exposition of the Old Testament",
+        "work_id": null,
+        "scope": "unreviewed",
+        "historic_evidence": [
+          "book_attributions"
+        ],
+        "source_ids": [
+          "hist",
+          "post",
+          "xpro"
+        ],
+        "disposition": "An Exposition of the Old Testament, originally English. Historical comparative context; no new eligibility assigned by the work title."
+      },
+      {
+        "key": "lead:john%20wesley/explanatory%20notes%20upon%20the%20old%20testament",
+        "author": "John Wesley",
+        "title": "Explanatory Notes upon the Old Testament",
+        "work_id": null,
+        "scope": "unreviewed",
+        "historic_evidence": [
+          "book_attributions"
+        ],
+        "source_ids": [
+          "hist",
+          "post",
+          "xpro"
+        ],
+        "disposition": "Originally English Methodist Notes upon the Old Testament; the Old and New Testament works have different production histories."
+      },
+      {
+        "key": "lead:matthew%20henry/an%20exposition%20of%20the%20old%20and%20new%20testament",
+        "author": "Matthew Henry",
+        "title": "An Exposition of the Old and New Testament",
+        "work_id": null,
+        "scope": "unreviewed",
+        "historic_evidence": [
+          "book_attributions"
+        ],
+        "source_ids": [
+          "hist",
+          "post",
+          "xpro"
+        ],
+        "disposition": "English exposition of whole Bible, including the historical author’s prophetic notes; distinguish from other contributors who completed the New Testament. Author remains unreviewed."
+      },
+      {
+        "key": "lead:matthew%20poole/annotations%20upon%20the%20holy%20bible",
+        "author": "Matthew Poole",
+        "title": "Annotations upon the Holy Bible",
+        "work_id": null,
+        "scope": "unreviewed",
+        "historic_evidence": [
+          "book_attributions"
+        ],
+        "source_ids": [
+          "post",
+          "xpro"
+        ],
+        "disposition": "Poole's English project was continued by others after Isaiah 58. The titular attribution is not a safe personal attribution for Nahum. His Latin Synopsis is distinct."
+      },
+      {
+        "key": "lead:medieval%20latin%20glossators/glossa%20ordinaria%20cum%20biblia%20latina",
+        "author": "Medieval Latin glossators",
+        "title": "Glossa ordinaria cum Biblia latina",
+        "work_id": null,
+        "scope": "unreviewed",
+        "historic_evidence": [
+          "witnesses"
+        ],
+        "source_ids": [
+          "gil",
+          "hist"
+        ],
+        "disposition": "Collective Latin Glossa; identify the individual gloss, siglum and witness, rather than converting it to a personal commentary by Walafrid."
+      },
+      {
+        "key": "lead:theodore%20of%20mopsuestia/commentarius%20in%20duodecim%20prophetas%20minores%20%28nahum%29",
+        "author": "Theodore of Mopsuestia",
+        "title": "Commentarius in duodecim prophetas minores (Nahum)",
+        "work_id": null,
+        "scope": "unreviewed",
+        "historic_evidence": [
+          "book_attributions"
+        ],
+        "source_ids": [
+          "mop",
+          "hist"
+        ],
+        "disposition": "Two labels for the Greek Twelve commentary, Hill translation FOTC108. Check distinct standing. Do not give the other Antiochene’s Holy Cross translation to him."
+      },
+      {
+        "key": "lead:theodore%20of%20mopsuestia/commentary%20on%20the%20twelve%20prophets",
+        "author": "Theodore of Mopsuestia",
+        "title": "Commentary on the Twelve Prophets",
+        "work_id": null,
+        "scope": "unreviewed",
+        "historic_evidence": [
+          "book_attributions"
+        ],
+        "source_ids": [
+          "mop",
+          "hist"
+        ],
+        "disposition": "Two labels for the Greek Twelve commentary, Hill translation FOTC108. Check distinct standing. Do not give the other Antiochene’s Holy Cross translation to him."
+      },
+      {
+        "key": "lead:william%20lowth/a%20commentary%20upon%20the%20larger%20and%20lesser%20prophets",
+        "author": "William Lowth",
+        "title": "A Commentary upon the Larger and Lesser Prophets",
+        "work_id": null,
+        "scope": "unreviewed",
+        "historic_evidence": [
+          "book_attributions"
+        ],
+        "source_ids": [
+          "post",
+          "xpro"
+        ],
+        "disposition": "English historical commentary on larger and lesser prophets, by William Lowth; distinguish his son Robert’s works and Newcome’s English translation of the Twelve."
+      },
+      {
+        "key": "lead:martin%20luther/enarratio%20in%20nahum%20prophetam",
+        "author": "Martin Luther",
+        "title": "Enarratio in Nahum prophetam",
+        "work_id": null,
+        "scope": "excluded",
+        "historic_evidence": [
+          "book_attributions"
+        ],
+        "source_ids": [
+          "post",
+          "hist"
+        ],
+        "disposition": "The inherited title concerns the excluded Protestant work, which remains bibliographic evidence only."
+      }
+    ],
+    "registered_passages": []
+  },
+  "publisher_delivery": {
+    "jerome": {
+      "url": "https://sophiascriptura.com/fathers/jerome-commentarii-naum/",
+      "sha256": "eb170ab86090ac42d2b330f3d1f8a4f97ea915ca26405dbc8a428c8977fcabe5",
+      "edition_pages": [
+        {
+          "url": "https://sophiascriptura.com/fathers/jerome-commentarii-naum/0/",
+          "sha256": "856b0f9d2eb4bf3ad2566c3f89fa313a2ddeabefd7ee8c23aebadbffaf427863",
+          "units": [
+            "0",
+            "1-1",
+            "1-2",
+            "1-3",
+            "1-4",
+            "1-5",
+            "1-6",
+            "1-7",
+            "1-8",
+            "1-9",
+            "1-10",
+            "1-11",
+            "1-12"
+          ],
+          "title": "Jerome, Commentary on Nahum preface–1.12 · Sophia Scriptura",
+          "body_characters": 76396
+        },
+        {
+          "url": "https://sophiascriptura.com/fathers/jerome-commentarii-naum/1-14/",
+          "sha256": "3ebdfb99c8502987f5ea342dbc77936efd8ac3e13111ccd3fe8f186ca8c45e26",
+          "units": [
+            "1-14",
+            "1-15"
+          ],
+          "title": "Jerome, Commentary on Nahum 1.14–1.15 · Sophia Scriptura",
+          "body_characters": 16682
+        },
+        {
+          "url": "https://sophiascriptura.com/fathers/jerome-commentarii-naum/2-1/",
+          "sha256": "e50ed48634680a92774cd950e51a91463e138a0e60261b76ea244bd9cc3d0823",
+          "units": [
+            "2-1",
+            "2-3",
+            "2-8",
+            "2-10",
+            "2-11",
+            "2-15"
+          ],
+          "title": "Jerome, Commentary on Nahum 2.1–2.15 · Sophia Scriptura",
+          "body_characters": 69825
+        },
+        {
+          "url": "https://sophiascriptura.com/fathers/jerome-commentarii-naum/3-1/",
+          "sha256": "97b128b572fc830b6362ff5291d1d5a65322b20d9c14cd228c5fb59d598a5415",
+          "units": [
+            "3-1",
+            "3-5",
+            "3-7",
+            "3-8"
+          ],
+          "title": "Jerome, Commentary on Nahum 3.1–3.8 · Sophia Scriptura",
+          "body_characters": 64916
+        },
+        {
+          "url": "https://sophiascriptura.com/fathers/jerome-commentarii-naum/3-13/",
+          "sha256": "7a733c30c58245fbf3960609b4aea76fa66143d8414f2610e4f0d1c4cd09b6b1",
+          "units": [
+            "3-13",
+            "3-18"
+          ],
+          "title": "Jerome, Commentary on Nahum 3.13–3.18 · Sophia Scriptura",
+          "body_characters": 56544
+        }
+      ],
+      "all_indexed_units": 27,
+      "selected_units": 27
+    },
+    "theodoret": {
+      "url": "https://sophiascriptura.com/fathers/theodoret-interpretatio-prophetas-minores/",
+      "sha256": "ed8e6283a57ba64140e7fec1c74fb5b1a39c07353048ecb5bef5714f22959059",
+      "edition_pages": [
+        {
+          "url": "https://sophiascriptura.com/fathers/theodoret-interpretatio-prophetas-minores/6-6-1/",
+          "sha256": "6e404580c0fac44faae9ecae69d32b9226aa7f9c3ae5b7b3e51bdb16afeebaa1",
+          "units": [
+            "7-0-1",
+            "7-1-1",
+            "7-1-2",
+            "7-1-3",
+            "7-1-4",
+            "7-1-5",
+            "7-1-6",
+            "7-1-8",
+            "7-1-9",
+            "7-1-11",
+            "7-1-12",
+            "7-1-13",
+            "7-1-14"
+          ],
+          "title": "Theodoret of Cyrus, Commentary on the Twelve Minor Prophets 6.6.1–7.1.14 · Sophia Scriptura",
+          "body_characters": 114048
+        },
+        {
+          "url": "https://sophiascriptura.com/fathers/theodoret-interpretatio-prophetas-minores/7-2-2/",
+          "sha256": "26ad03c54e7be5ee5f8713dda169252cf8e19f4c1a222ecc5a5470c50688bd3c",
+          "units": [
+            "7-2-2",
+            "7-2-6",
+            "7-2-8",
+            "7-2-9",
+            "7-2-10",
+            "7-2-11",
+            "7-2-12",
+            "7-2-14",
+            "7-3-14",
+            "7-3-19"
+          ],
+          "title": "Theodoret of Cyrus, Commentary on the Twelve Minor Prophets 7.2.2–8.0.1 · Sophia Scriptura",
+          "body_characters": 71350
+        }
+      ],
+      "all_indexed_units": 386,
+      "selected_units": 23
+    },
+    "hesychius": {
+      "url": "https://sophiascriptura.com/fathers/hesychius-jerusalem-capita-prophetarum/",
+      "sha256": "8f61c5bcd11b7204569aea9336f39a4b7f732a8e30aa27c2c23c7d646eddd911",
+      "edition_pages": [
+        {
+          "url": "https://sophiascriptura.com/fathers/hesychius-jerusalem-capita-prophetarum/1/",
+          "sha256": "f5d7704a14e4974b6c6049b562a0f2652ae6b180f26c2e6be47d344f093c94ab",
+          "units": [
+            "6",
+            "7"
+          ],
+          "title": "Hesychius of Jerusalem, Chapter summaries and lives of the Twelve Prophets 1–10 · Sophia Scriptura",
+          "body_characters": 99222
+        }
+      ],
+      "all_indexed_units": 12,
+      "selected_units": 2
+    },
+    "lapide": {
+      "url": "https://lapide.org/",
+      "sha256": "cea3e66bffd8377c86d047e8fda133afe63abb1d528045e592c523e3027703bb",
+      "edition_pages": [
+        {
+          "url": "https://lapide.org/40_Nahum_Argumentum.html",
+          "sha256": "d382620c690b57a8133beb931cbedf6633a33c9e1e78f7ace97b5e3700e186ba",
+          "units": [],
+          "title": "Cornelius a Lapide — Commentary on Nahum — Argumentum",
+          "body_characters": 8493
+        },
+        {
+          "url": "https://lapide.org/40_nahum_01.html",
+          "sha256": "6198b8e1887f9fcbea3254e9c1b1e4f302a745a0f09dce711f4eb350edfa2632",
+          "units": [],
+          "title": "Cornelius a Lapide — Commentary on Nahum, Chapter I",
+          "body_characters": 90926
+        },
+        {
+          "url": "https://lapide.org/40_nahum_02.html",
+          "sha256": "1a84dda813a5b971f1b9c80b785bc2dcd0f385d80c01f5e9be2747a40f1bcc86",
+          "units": [],
+          "title": "Cornelius a Lapide — Commentary on Nahum, Chapter II",
+          "body_characters": 90006
+        },
+        {
+          "url": "https://lapide.org/40_nahum_03.html",
+          "sha256": "7be9a5c362134200c23059f3285ac2d40eb4650a2ce8fe275a005f8155a5004f",
+          "units": [],
+          "title": "Cornelius a Lapide — Commentary on Nahum, Chapter III",
+          "body_characters": 66695
+        }
+      ],
+      "all_indexed_units": 0,
+      "selected_units": 0
+    }
+  },
+  "cyril_control": {
+    "source_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/b38228610648b5a9b7aea7757deabb3c748b108a/data/tlg4090/tlg001/tlg4090.tlg001.1st1K-grc1.xml",
+    "sha256": "2465c823453684816937e6a445e6fd239f8d9d11f780346d7876090f4b8f2182",
+    "native_divisions": [
+      [
+        "book",
+        "1"
+      ]
+    ],
+    "native_units": 112,
+    "prior_volume_last_marker": [
+      "740"
+    ],
+    "page_samples": [
+      "1",
+      "2",
+      "3",
+      "65",
+      "66",
+      "67"
+    ],
+    "license": [
+      [
+        "https://creativecommons.org/licenses/by-sa/4.0/",
+        "Available under a Creative Commons Attribution-ShareAlike 4.0 International\n            License"
+      ]
+    ]
+  },
+  "verse_controls": {
+    "holdings": {
+      "swete": {
+        "path": "src/sources/works/swete/old-testament-in-greek/editions/first1kgreek-tei-ed91552c/artifacts/verse-text-tlg0527.tlg042.1st1k-grc1-c55d14cd/tlg0527.tlg042.1st1K-grc1.tsv",
+        "artifact_id": "artifact.swete.old-testament-in-greek.first1kgreek-tei-ed91552c.verse-text-tlg0527.tlg042.1st1k-grc1-c55d14cd",
+        "sha256": "c55d14cd39eaee80ff648e72d8333a81068d48033d522ce40295060e03f83dfa",
+        "rights": "licensed"
+      },
+      "brenton": {
+        "path": "src/sources/works/lancelot-brenton/septuagint-english-translation/editions/ebible-eng-brenton/artifacts/verse-text-38-nahum-2cbc80af/38-nahum.tsv",
+        "artifact_id": "artifact.lancelot-brenton.septuagint-english-translation.ebible-eng-brenton.verse-text-38-nahum-2cbc80af",
+        "sha256": "2cbc80af9ac85d20fa5623deebe03e70a7216c75f0eaf37a7478fc8f0222d3bc",
+        "rights": "public-domain"
+      }
+    },
+    "address_candidates": [
+      {
+        "chapter": 1,
+        "verse": 1,
+        "canonical_text_sha256": "2199c2cd7e23b27e0beb3559e7537959b3b5bc713ae97c84c44e99abed3c411c",
+        "swete": [
+          {
+            "chapter": "1",
+            "verse": "1",
+            "data_row": 2,
+            "text_sha256": "c994e2a2489efc142f9d518a5b94c90d3e5d243bbe185a40433b568c4301f34f"
+          }
+        ],
+        "brenton": [
+          {
+            "chapter": "1",
+            "verse": "1",
+            "data_row": 1,
+            "text_sha256": "fa22dfca00bf5ae7ae674278feb4daebad9cb8955a483b752d3726eea73af1f4"
+          }
+        ]
+      },
+      {
+        "chapter": 1,
+        "verse": 2,
+        "canonical_text_sha256": "66efbb724332f35bdcbb303c83b2ad834fbbe63ca398e474e83ae011dc3a77bb",
+        "swete": [
+          {
+            "chapter": "1",
+            "verse": "2",
+            "data_row": 3,
+            "text_sha256": "360390bfb4d54547f2e33134ee92e97eabe94a867dae756f1e4334c5c40bbbc2"
+          }
+        ],
+        "brenton": [
+          {
+            "chapter": "1",
+            "verse": "2",
+            "data_row": 2,
+            "text_sha256": "236fa6100860e01df55cab36a487e5407b0a1883418a90c0569355afc8b9a3a9"
+          }
+        ]
+      },
+      {
+        "chapter": 1,
+        "verse": 3,
+        "canonical_text_sha256": "eccab53c056cb250db1f7de9e34049a16a85957d472ed65a432ede4c1ddb2ca5",
+        "swete": [
+          {
+            "chapter": "1",
+            "verse": "3",
+            "data_row": 4,
+            "text_sha256": "86546fb1a43c42f7cf2cf3cf79062cc103502a2e22cff247eb61bff281b416d8"
+          }
+        ],
+        "brenton": [
+          {
+            "chapter": "1",
+            "verse": "3",
+            "data_row": 3,
+            "text_sha256": "ddb69387ee967e66596f1ec3c698e254d582e0ccc0cbb9633c4528cd130a374e"
+          }
+        ]
+      },
+      {
+        "chapter": 1,
+        "verse": 4,
+        "canonical_text_sha256": "4e0c18d2e9abd388c087baf4626a8dbdd3481b398117a669e4ec9781f17d9dab",
+        "swete": [
+          {
+            "chapter": "1",
+            "verse": "4",
+            "data_row": 5,
+            "text_sha256": "15e1d20014c372f2932ccf91c7ab2280d3d79674af5860160a8ea23fd8c32d60"
+          }
+        ],
+        "brenton": [
+          {
+            "chapter": "1",
+            "verse": "4",
+            "data_row": 4,
+            "text_sha256": "12c6b112474a2ffd9bcdea75efe446cdda053dbef93389ef18fc780f34ca211e"
+          }
+        ]
+      },
+      {
+        "chapter": 1,
+        "verse": 5,
+        "canonical_text_sha256": "90c1f015de6c64d5e5894137cc2c1f5979c771e9ee2e639b102805d9bd5c98b8",
+        "swete": [
+          {
+            "chapter": "1",
+            "verse": "5",
+            "data_row": 6,
+            "text_sha256": "50a4bc466093ef5ec7d4e2a1c08459785b4103f9e5e1ecd53f173843204cab52"
+          }
+        ],
+        "brenton": [
+          {
+            "chapter": "1",
+            "verse": "5",
+            "data_row": 5,
+            "text_sha256": "0372a255e5a12de0eebbbdddfdf7ba554d8917c3b4a85397049d5dbcee720532"
+          }
+        ]
+      },
+      {
+        "chapter": 1,
+        "verse": 6,
+        "canonical_text_sha256": "b0cfd3c01462783b3bab3fe7cbaab207a68b1c2c24f09e8ce6a8d864287912aa",
+        "swete": [
+          {
+            "chapter": "1",
+            "verse": "6",
+            "data_row": 7,
+            "text_sha256": "e2b69157b05bd19eda5f634340588d7330999cc8bd5a1afb73b0b3cd136b22c1"
+          }
+        ],
+        "brenton": [
+          {
+            "chapter": "1",
+            "verse": "6",
+            "data_row": 6,
+            "text_sha256": "9fc56c6ef19ed86da07e9a565d53458032fbf724b277c730ceb751dd7097dd8a"
+          }
+        ]
+      },
+      {
+        "chapter": 1,
+        "verse": 7,
+        "canonical_text_sha256": "e71cbd6806e64a9a6052e2450464b1087cffc6a9b3f2b7eeee02dbe6857cd4d3",
+        "swete": [
+          {
+            "chapter": "1",
+            "verse": "7",
+            "data_row": 8,
+            "text_sha256": "b198eb00c4b70414d0a04cb1c6ff3c9deee18e66ceecb6c7be37d05430392814"
+          }
+        ],
+        "brenton": [
+          {
+            "chapter": "1",
+            "verse": "7",
+            "data_row": 7,
+            "text_sha256": "d3c96e40654e6f5f1b8263d8c292b56327673a9ca50db2c25cfe4e8093c31478"
+          }
+        ]
+      },
+      {
+        "chapter": 1,
+        "verse": 8,
+        "canonical_text_sha256": "3526114ba8523c7789c25e18c04319089723f16550cae378a4257aca99cd3e95",
+        "swete": [
+          {
+            "chapter": "1",
+            "verse": "8",
+            "data_row": 9,
+            "text_sha256": "1fa4b779c258c0108356bbfbe6a9d694768c98f4da41685c2169793190b6a1f9"
+          }
+        ],
+        "brenton": [
+          {
+            "chapter": "1",
+            "verse": "8",
+            "data_row": 8,
+            "text_sha256": "a2c375f7270c28e668ec71afe5aad7ad9316efc132a27d8de667bdaef0d1fa5b"
+          }
+        ]
+      },
+      {
+        "chapter": 1,
+        "verse": 9,
+        "canonical_text_sha256": "826d730d554c9a80ccffec56327a4dd1aadb9071eb224a2daee285fbc132f2d7",
+        "swete": [
+          {
+            "chapter": "1",
+            "verse": "9",
+            "data_row": 10,
+            "text_sha256": "17fae6dcdb609273c25a400f2555fe130a7fa47a3c0629d7a62fde5a3d2a83bd"
+          }
+        ],
+        "brenton": [
+          {
+            "chapter": "1",
+            "verse": "9",
+            "data_row": 9,
+            "text_sha256": "0eb55350d6d1aefcd1f0aa22acd067502cf51dff7782ca5c0952ce225fbaaa6b"
+          }
+        ]
+      },
+      {
+        "chapter": 1,
+        "verse": 10,
+        "canonical_text_sha256": "3f4e4e3dca6bc2b86ebde1fe2187a179bd1fab36d41b242ebdbca956799f1aec",
+        "swete": [
+          {
+            "chapter": "1",
+            "verse": "10",
+            "data_row": 11,
+            "text_sha256": "cba7852fb7f4998f5f514717c19f73b2079d8ea122493943010e26ffbb2eeed7"
+          }
+        ],
+        "brenton": [
+          {
+            "chapter": "1",
+            "verse": "10",
+            "data_row": 10,
+            "text_sha256": "40b0781b8436fb710d8ec01616cc8c18740ccdc88a8a4cba6a625f65c4844f3a"
+          }
+        ]
+      },
+      {
+        "chapter": 1,
+        "verse": 11,
+        "canonical_text_sha256": "4e289bc55c2a2146bf299c25d826fc4b2ae1c82f928693c96189359e8848d671",
+        "swete": [
+          {
+            "chapter": "1",
+            "verse": "11",
+            "data_row": 12,
+            "text_sha256": "936e8e76773f80c49125a3dc5e26bc995419fc76e8fc7cafc44d3b1c5aca28b8"
+          }
+        ],
+        "brenton": [
+          {
+            "chapter": "1",
+            "verse": "11",
+            "data_row": 11,
+            "text_sha256": "fd8334467a899fb78f1d4052010a25a1a452106ae3c1491b926a0cbe249b337f"
+          }
+        ]
+      },
+      {
+        "chapter": 1,
+        "verse": 12,
+        "canonical_text_sha256": "1f63ccd174ebd5fd25049c70780dec5ab4bbd1935ce99533bdc5d48f24428e37",
+        "swete": [
+          {
+            "chapter": "1",
+            "verse": "12",
+            "data_row": 13,
+            "text_sha256": "08e960c5d98b31535d87bbc4c074dfc150bd388a6603e36e75c48c7ae342b339"
+          }
+        ],
+        "brenton": [
+          {
+            "chapter": "1",
+            "verse": "12",
+            "data_row": 12,
+            "text_sha256": "3e24875943723a485352706c28148ca7ce622bee0e629cb675f29e2d36cbc323"
+          }
+        ]
+      },
+      {
+        "chapter": 1,
+        "verse": 13,
+        "canonical_text_sha256": "638378be4a97f5a2de4d41cc26385da6bb9952c0f2327c82d723f015050af821",
+        "swete": [
+          {
+            "chapter": "1",
+            "verse": "13",
+            "data_row": 14,
+            "text_sha256": "5e444901691f1a72503f76308fc14ed23cead1cddc4918847a9de466f8e6a7a4"
+          }
+        ],
+        "brenton": [
+          {
+            "chapter": "1",
+            "verse": "13",
+            "data_row": 13,
+            "text_sha256": "0ca05a96460265c3f9e3f19c294769db0ef4ba775cf24c9ce82847599b4d588b"
+          }
+        ]
+      },
+      {
+        "chapter": 1,
+        "verse": 14,
+        "canonical_text_sha256": "e420e77341f17e89b4482ccb246544c81712eab151dd36229d47d51ee47e0daa",
+        "swete": [
+          {
+            "chapter": "1",
+            "verse": "14",
+            "data_row": 15,
+            "text_sha256": "81b38dc01b8610ccc5fa08ed41b362ceff6afaec9959507c08a79af7549c9001"
+          }
+        ],
+        "brenton": [
+          {
+            "chapter": "1",
+            "verse": "14",
+            "data_row": 14,
+            "text_sha256": "eb6e87311e65ec5d94802372947765884dd45a5a05d8b2dd95bc507f2aa22edf"
+          }
+        ]
+      },
+      {
+        "chapter": 1,
+        "verse": 15,
+        "canonical_text_sha256": "f4b297096dacbfd23a733005d798b977054877543be8637e4853f0d825c690d7",
+        "swete": [
+          {
+            "chapter": "1",
+            "verse": "15",
+            "data_row": 16,
+            "text_sha256": "c9519859f17b468c369cabb0df36fc1b288610cf2e7881dd31d43f14a6e36f76"
+          },
+          {
+            "chapter": "2",
+            "verse": "1",
+            "data_row": 17,
+            "text_sha256": "5b0c3cdfdd031b832482df2c4cfe32d20d65de916d222141fb35e8e3b8c562c3"
+          }
+        ],
+        "brenton": [
+          {
+            "chapter": "2",
+            "verse": "1",
+            "data_row": 15,
+            "text_sha256": "911eecae2c17f9194dd876375fa5a3b8696ae1defca4d9f2d3e5780eba9c3063"
+          },
+          {
+            "chapter": "2",
+            "verse": "2",
+            "data_row": 16,
+            "text_sha256": "bb516790de6f151bf109138b2354b1130bc20ac65e404fa6b796767a07a2b291"
+          }
+        ]
+      },
+      {
+        "chapter": 2,
+        "verse": 1,
+        "canonical_text_sha256": "b8fceb0fc867fb12574d04dcb232297f08393b9c7619e194e0761b4c8fa0a676",
+        "swete": [
+          {
+            "chapter": "2",
+            "verse": "2",
+            "data_row": 18,
+            "text_sha256": "53447cc837f01764144e4becd02fcf761bec6bc74b3f3a5fad81d3e25a1a1d5d"
+          }
+        ],
+        "brenton": [
+          {
+            "chapter": "2",
+            "verse": "2",
+            "data_row": 16,
+            "text_sha256": "bb516790de6f151bf109138b2354b1130bc20ac65e404fa6b796767a07a2b291"
+          }
+        ]
+      },
+      {
+        "chapter": 2,
+        "verse": 2,
+        "canonical_text_sha256": "dec6f3ee6c414724eec86ddab39dc9924e96d91cf1924e7f0bdf799fe332cdea",
+        "swete": [
+          {
+            "chapter": "2",
+            "verse": "3",
+            "data_row": 19,
+            "text_sha256": "fd07a858d45e0be293f25f49c0548c297579bcb07d0385944e2912f3403e32a1"
+          }
+        ],
+        "brenton": [
+          {
+            "chapter": "2",
+            "verse": "3",
+            "data_row": 17,
+            "text_sha256": "7db962b9ce6c8305487a097e96bc08746fa34a87f90fbf37238991a3c7c9ce1b"
+          }
+        ]
+      },
+      {
+        "chapter": 2,
+        "verse": 3,
+        "canonical_text_sha256": "c0e0c6c19103da468e44f450417f0d8aaaa44e7843623251d72721a621af1e41",
+        "swete": [
+          {
+            "chapter": "2",
+            "verse": "4",
+            "data_row": 20,
+            "text_sha256": "72e4a4cee83329a23bbefc7cdb1e25329dff0dac897ea00ef329965add920267"
+          }
+        ],
+        "brenton": [
+          {
+            "chapter": "2",
+            "verse": "4",
+            "data_row": 18,
+            "text_sha256": "9bf8db9fc7e9a6ec6b334c2dc6946cb699568d1213532a1328eff3c1a48eceea"
+          }
+        ]
+      },
+      {
+        "chapter": 2,
+        "verse": 4,
+        "canonical_text_sha256": "fb233dbb3eac231e8f9cff65ad710a5a0a99f8a06b0c488fd818c679a818ea31",
+        "swete": [
+          {
+            "chapter": "2",
+            "verse": "5",
+            "data_row": 21,
+            "text_sha256": "0401dab83309b5d42ebfafce4cb79e77d7eb7c05338be519c6a7f9c2ba80b8dd"
+          }
+        ],
+        "brenton": [
+          {
+            "chapter": "2",
+            "verse": "5",
+            "data_row": 19,
+            "text_sha256": "81e6269e50d6c52b24d336ad3910264e045cc9d46422514fb1c851711321369c"
+          }
+        ]
+      },
+      {
+        "chapter": 2,
+        "verse": 5,
+        "canonical_text_sha256": "b518931ec8b17d884d076ac1207ef13fecdacb7d0ab191639aa15577081063b2",
+        "swete": [
+          {
+            "chapter": "2",
+            "verse": "6",
+            "data_row": 22,
+            "text_sha256": "207e90544271e2584dd99f24f63f41677bc32426f517261cf67f8eaf6b5b4cea"
+          }
+        ],
+        "brenton": [
+          {
+            "chapter": "2",
+            "verse": "6",
+            "data_row": 20,
+            "text_sha256": "49159b199dae268b7db6ee7025fa912415aef88eb4a5f479a141bfd1bb16ba74"
+          }
+        ]
+      },
+      {
+        "chapter": 2,
+        "verse": 6,
+        "canonical_text_sha256": "db1f7f9165645b817dc49e5c1dcf6c6fefbd1e6a7dbd5cba5346a88f3dd1b8c8",
+        "swete": [
+          {
+            "chapter": "2",
+            "verse": "7",
+            "data_row": 23,
+            "text_sha256": "3cd408be6c2c880c57e544564c98196791e85afdc133d3bc20ddd40465f91f5a"
+          }
+        ],
+        "brenton": [
+          {
+            "chapter": "2",
+            "verse": "7",
+            "data_row": 21,
+            "text_sha256": "7a18018ece0df8d5d4a56049c6d3568f759367bca7e6f22511ea187e28d77b52"
+          }
+        ]
+      },
+      {
+        "chapter": 2,
+        "verse": 7,
+        "canonical_text_sha256": "28e92c43d83e106ceb17baea21b6d5eeeb3fe2ba8dc31bf20149879fa82eee1a",
+        "swete": [
+          {
+            "chapter": "2",
+            "verse": "8",
+            "data_row": 24,
+            "text_sha256": "994a4d1e1dd1180a93860e072ead809ca437fc2c0848b67224a58fab700f4951"
+          }
+        ],
+        "brenton": [
+          {
+            "chapter": "2",
+            "verse": "8",
+            "data_row": 22,
+            "text_sha256": "a5c8118dd010ef25cf6ec83fc7817bcfd50fd2fa7397ca5174b11714e6511efb"
+          }
+        ]
+      },
+      {
+        "chapter": 2,
+        "verse": 8,
+        "canonical_text_sha256": "d30c7f16a91fc466728718300b307afaaf4a3f0868f58e2dd76cbaad06a3d860",
+        "swete": [
+          {
+            "chapter": "2",
+            "verse": "9",
+            "data_row": 25,
+            "text_sha256": "74c9900328b19ca78f5eeeb2421096d09ddd7db8fa9c64798cd07d94c7b1870b"
+          }
+        ],
+        "brenton": [
+          {
+            "chapter": "2",
+            "verse": "9",
+            "data_row": 23,
+            "text_sha256": "d9c9610d03b76b4465e5af49601daa1ae6c676da4b8d4f6d3874213cddc66503"
+          }
+        ]
+      },
+      {
+        "chapter": 2,
+        "verse": 9,
+        "canonical_text_sha256": "841772a1cfac8b3b3fdb2740f023ac1c16d174aa104816c14c8a6d706664d7ca",
+        "swete": [
+          {
+            "chapter": "2",
+            "verse": "10",
+            "data_row": 26,
+            "text_sha256": "b6418f2a4d7a49f27b7ffdae7d8c4d82b41a4f49f027750090e6f2dc0ac741cf"
+          }
+        ],
+        "brenton": [
+          {
+            "chapter": "2",
+            "verse": "10",
+            "data_row": 24,
+            "text_sha256": "b149507fd7d8c840705913b019de5e69282ef774d8dfa08e794588fac7e054e5"
+          }
+        ]
+      },
+      {
+        "chapter": 2,
+        "verse": 10,
+        "canonical_text_sha256": "4240586cf2c135404032fc81e74e1b819427d5cab441b946ea517f22216d37b4",
+        "swete": [
+          {
+            "chapter": "2",
+            "verse": "11",
+            "data_row": 27,
+            "text_sha256": "a89c1028ab385b5fd0f7b9214a8ee59f790394cc858e320b4b1442b4d75c513e"
+          }
+        ],
+        "brenton": [
+          {
+            "chapter": "2",
+            "verse": "11",
+            "data_row": 25,
+            "text_sha256": "32503de11d210ea64dd1d3929ea6971a26a8b8add624797736a4e642dadea010"
+          }
+        ]
+      },
+      {
+        "chapter": 2,
+        "verse": 11,
+        "canonical_text_sha256": "158ef13cb89b3fe7d61ea78758bd2ba8cfa7c70d270c7ff0d707a3d7627f3367",
+        "swete": [
+          {
+            "chapter": "2",
+            "verse": "12",
+            "data_row": 28,
+            "text_sha256": "2cf66ecb56d5526b56e5e6d45f960fca549442748b752c0466eda63b014b1ab5"
+          }
+        ],
+        "brenton": [
+          {
+            "chapter": "2",
+            "verse": "12",
+            "data_row": 26,
+            "text_sha256": "efecaa7c56e83ff20a5122f31f6f5c002e3feb79915b2d5147247b148b4de5fb"
+          }
+        ]
+      },
+      {
+        "chapter": 2,
+        "verse": 12,
+        "canonical_text_sha256": "3dcd00bfd88975aa830bcbf42b0a317189e153be218e5613096a413b180a3f7f",
+        "swete": [
+          {
+            "chapter": "2",
+            "verse": "13",
+            "data_row": 29,
+            "text_sha256": "156fe7944c759344c62bfa76d468fdd72b614a109bfe7e9461e87cff6c10202d"
+          }
+        ],
+        "brenton": [
+          {
+            "chapter": "2",
+            "verse": "13",
+            "data_row": 27,
+            "text_sha256": "19555e98547db0f09e68a7bbb69018acc5e10a84fb9888352e8555a161bc761c"
+          }
+        ]
+      },
+      {
+        "chapter": 2,
+        "verse": 13,
+        "canonical_text_sha256": "d031a35f4e5b589ab4431f3a38555c00dd9352528ec0f7474b804bd0a56ff229",
+        "swete": [
+          {
+            "chapter": "2",
+            "verse": "14",
+            "data_row": 30,
+            "text_sha256": "14a9b225d86661593dd51b0e7fe3f9e9a3d826e95a62bd8bebce232a988eb939"
+          }
+        ],
+        "brenton": [
+          {
+            "chapter": "2",
+            "verse": "14",
+            "data_row": 28,
+            "text_sha256": "7a26953cc63523ce78e5f32c6a5cf4a072f8bf956ec8761aa58de63b34a4ed18"
+          }
+        ]
+      },
+      {
+        "chapter": 3,
+        "verse": 1,
+        "canonical_text_sha256": "4316082860b3727c2560110bb5ba2c9648eda14f7ab1b2d9131225bd71a4473c",
+        "swete": [
+          {
+            "chapter": "3",
+            "verse": "1",
+            "data_row": 31,
+            "text_sha256": "c48efb53688648df592685e8f30dccb0ebd823629d7e15c44c44642c85a526cd"
+          }
+        ],
+        "brenton": [
+          {
+            "chapter": "3",
+            "verse": "1",
+            "data_row": 29,
+            "text_sha256": "0bf5554e02ff5673ef6e8c2c8c43aaae9509f81386635e825faf3dbc9cfbd40a"
+          }
+        ]
+      },
+      {
+        "chapter": 3,
+        "verse": 2,
+        "canonical_text_sha256": "2eb185ce255bc0d99b5a225e7e3e9ddcd23d2f6bf1df3b684ccc9352ec98d118",
+        "swete": [
+          {
+            "chapter": "3",
+            "verse": "2",
+            "data_row": 32,
+            "text_sha256": "68df89a9159cf8f4213a5d55e909cbc5ed037d9bb36dd088a28bb5eb110d421c"
+          }
+        ],
+        "brenton": [
+          {
+            "chapter": "3",
+            "verse": "2",
+            "data_row": 30,
+            "text_sha256": "10414c27e2e1588864be63166b617f86af611027d98a1c679264bfc30ffbf9c1"
+          }
+        ]
+      },
+      {
+        "chapter": 3,
+        "verse": 3,
+        "canonical_text_sha256": "4d1779b57bd9794d4728580b3e469fa0d5293bb66ca9938701c60d5267577167",
+        "swete": [
+          {
+            "chapter": "3",
+            "verse": "3",
+            "data_row": 33,
+            "text_sha256": "7cccea2441e209298b18e70c00d102a87ebb58b66b38e52788c537f4b2da9040"
+          }
+        ],
+        "brenton": [
+          {
+            "chapter": "3",
+            "verse": "3",
+            "data_row": 31,
+            "text_sha256": "ed7efbc4b0ee04e0e217dc98e953d61bc29469e525a73a02c225e6535786851f"
+          }
+        ]
+      },
+      {
+        "chapter": 3,
+        "verse": 4,
+        "canonical_text_sha256": "78fc4a1dd83389a8ab2c903feffa4f8befe9ec8e808c6ad2ab51711eb713011e",
+        "swete": [
+          {
+            "chapter": "3",
+            "verse": "4",
+            "data_row": 34,
+            "text_sha256": "4a49656f2ddf5654e1b7a11de94cfa2b54b972c858407e252fc2840838632520"
+          }
+        ],
+        "brenton": [
+          {
+            "chapter": "3",
+            "verse": "4",
+            "data_row": 32,
+            "text_sha256": "3069624a6e6ce761d2b0ab5270c188f144fd3420ebd4a3f957f035dec6e2c06e"
+          }
+        ]
+      },
+      {
+        "chapter": 3,
+        "verse": 5,
+        "canonical_text_sha256": "c78ac1963a4e2a73bdbcf7ffdbc456feb42ce2e67dae623aa9f3ecb484941d2d",
+        "swete": [
+          {
+            "chapter": "3",
+            "verse": "5",
+            "data_row": 35,
+            "text_sha256": "4d8711cc64f3c8dd16f4d6ee71c8a5d863be87d774c08165555ae0de1dd4d1a0"
+          }
+        ],
+        "brenton": [
+          {
+            "chapter": "3",
+            "verse": "5",
+            "data_row": 33,
+            "text_sha256": "b417cb48c9f65f8401c2000b54395cba18f2115f592995104a8e6192a67da297"
+          }
+        ]
+      },
+      {
+        "chapter": 3,
+        "verse": 6,
+        "canonical_text_sha256": "543af4157ebb289ef0e7b3ba8ed6f916ed21707ef490aebc3d95ddd15a502054",
+        "swete": [
+          {
+            "chapter": "3",
+            "verse": "6",
+            "data_row": 36,
+            "text_sha256": "3ba210f803cb897fb13bbfd86346af064b5f4530664f1c8812cc56c50fb3d8e1"
+          }
+        ],
+        "brenton": [
+          {
+            "chapter": "3",
+            "verse": "6",
+            "data_row": 34,
+            "text_sha256": "896e13aa14a1daa2eed075046bb72686aa8cb7df56ab104b546deb8606ae6707"
+          }
+        ]
+      },
+      {
+        "chapter": 3,
+        "verse": 7,
+        "canonical_text_sha256": "80d37b7c00832e98a98aa292ee3fdaaa176094cc058c9eedcc387d1a3f7f9c34",
+        "swete": [
+          {
+            "chapter": "3",
+            "verse": "7",
+            "data_row": 37,
+            "text_sha256": "f6e3aa2063d4e8a5b69698df4be2ff185108cf84485a5231dae69164b40574cf"
+          }
+        ],
+        "brenton": [
+          {
+            "chapter": "3",
+            "verse": "7",
+            "data_row": 35,
+            "text_sha256": "54f887f83162b14929ac6c28d1c70d5212089c485422ec11acbdac3bf0b376c4"
+          }
+        ]
+      },
+      {
+        "chapter": 3,
+        "verse": 8,
+        "canonical_text_sha256": "84098be62050faa2cf39ea3efc925a37f46719bd1475003ef461ddf09f680287",
+        "swete": [
+          {
+            "chapter": "3",
+            "verse": "8",
+            "data_row": 38,
+            "text_sha256": "bd6a638b14cfdfd6f31faa10df8e2b4b91a24388892a510804f5ab60df3b4cc5"
+          }
+        ],
+        "brenton": [
+          {
+            "chapter": "3",
+            "verse": "8",
+            "data_row": 36,
+            "text_sha256": "5b0c5c9d265e54cd965006a1ef902936a4ac48c3bcec388c442519717bb7f7ab"
+          }
+        ]
+      },
+      {
+        "chapter": 3,
+        "verse": 9,
+        "canonical_text_sha256": "60b75ff7dd78a52f998994c4fd0c555addf6e4e3860ac6ac1e636a4abd0187c9",
+        "swete": [
+          {
+            "chapter": "3",
+            "verse": "9",
+            "data_row": 39,
+            "text_sha256": "a6461f0d4d255378262010a7da27373d3be596af6d7f4993475b024e2a7a485b"
+          }
+        ],
+        "brenton": [
+          {
+            "chapter": "3",
+            "verse": "9",
+            "data_row": 37,
+            "text_sha256": "239d35e18c31de44b44711fc3de6b599513999d8610f43f6762d2c3cf60984dc"
+          }
+        ]
+      },
+      {
+        "chapter": 3,
+        "verse": 10,
+        "canonical_text_sha256": "2924711cc49c3a024a1c9ab78d080897285a1f92e4145b32f2b437d8f8a980da",
+        "swete": [
+          {
+            "chapter": "3",
+            "verse": "10",
+            "data_row": 40,
+            "text_sha256": "502a55c9098d9778dd44ea4ab9a374002c085e290c81f8d1b29117d2415fa23e"
+          }
+        ],
+        "brenton": [
+          {
+            "chapter": "3",
+            "verse": "10",
+            "data_row": 38,
+            "text_sha256": "21c60085425eea38c51f2183a0c1bf8b20537db7fc206e403fad66d63288ff41"
+          }
+        ]
+      },
+      {
+        "chapter": 3,
+        "verse": 11,
+        "canonical_text_sha256": "343fedcbcd3b206b3cdd8a8c069b092a968e390ea2b553a0dbe6b7bee694c7b5",
+        "swete": [
+          {
+            "chapter": "3",
+            "verse": "11",
+            "data_row": 41,
+            "text_sha256": "2e8a90d8abf0af9671ea7effd3b7b78065757fc5bc8ca31d12211ed5959b442b"
+          }
+        ],
+        "brenton": [
+          {
+            "chapter": "3",
+            "verse": "11",
+            "data_row": 39,
+            "text_sha256": "e81b41bf0ed0bf584b8e02df4b6f075ec5c8388011d8719c641145a488d9804f"
+          }
+        ]
+      },
+      {
+        "chapter": 3,
+        "verse": 12,
+        "canonical_text_sha256": "fa575157f3c09f2287002a178c5db041ba128afcdf0dd323ce698ca6c0a66f8d",
+        "swete": [
+          {
+            "chapter": "3",
+            "verse": "12",
+            "data_row": 42,
+            "text_sha256": "55c0fd12e09486a5ad0d191ae23a877f1dc7130427401ec46fb3270be19b24f6"
+          }
+        ],
+        "brenton": [
+          {
+            "chapter": "3",
+            "verse": "12",
+            "data_row": 40,
+            "text_sha256": "23e45b19f3c9ae18f27c2e2c53a387a1dd97ee39425ccb4871c2e78d24ad55bf"
+          }
+        ]
+      },
+      {
+        "chapter": 3,
+        "verse": 13,
+        "canonical_text_sha256": "6e8966f44ba7fe1c2e64c8875930cb1965ae8e8ed3706774f5bd7e9df033bbaf",
+        "swete": [
+          {
+            "chapter": "3",
+            "verse": "13",
+            "data_row": 43,
+            "text_sha256": "2ede6ba25081d340c79550fdbcafe823f122dcd385673ce4af337bfbad7d1d97"
+          }
+        ],
+        "brenton": [
+          {
+            "chapter": "3",
+            "verse": "13",
+            "data_row": 41,
+            "text_sha256": "721b11140289009d2d4f706b757b526775641ac8f1c1eeb5a425796ab6b7af89"
+          }
+        ]
+      },
+      {
+        "chapter": 3,
+        "verse": 14,
+        "canonical_text_sha256": "d3b558bda16e595ecde00d80c20002a2e0d697f3010369e26a933b5140520a54",
+        "swete": [
+          {
+            "chapter": "3",
+            "verse": "14",
+            "data_row": 44,
+            "text_sha256": "fbe5add49512f1477c07fc0281eacb07963fb2c309c2d192b50fcfa0914cc884"
+          }
+        ],
+        "brenton": [
+          {
+            "chapter": "3",
+            "verse": "14",
+            "data_row": 42,
+            "text_sha256": "49d7bccac2acfe6ac302f7aaa2156774238ee2bcd5d99296d983f8c8e291a12a"
+          }
+        ]
+      },
+      {
+        "chapter": 3,
+        "verse": 15,
+        "canonical_text_sha256": "19f46c353e60ba219a580e329596cf3ac2f7f727dd80c75eac253410cb7b1d2b",
+        "swete": [
+          {
+            "chapter": "3",
+            "verse": "15",
+            "data_row": 45,
+            "text_sha256": "daf8ad9911f0a489c3f56f6caf2ee4e79e0de6ec07c98389e5e064891b9cdb2a"
+          }
+        ],
+        "brenton": [
+          {
+            "chapter": "3",
+            "verse": "15",
+            "data_row": 43,
+            "text_sha256": "4bc71197d7c37553c3b9ab515dce97977d5b7f9bb4a046e4b40111f7c46e3348"
+          }
+        ]
+      },
+      {
+        "chapter": 3,
+        "verse": 16,
+        "canonical_text_sha256": "a6653a8a60678ed41933ec1293f6e6ebf9e0d2e8516a5fccdce8dba3382a879a",
+        "swete": [
+          {
+            "chapter": "3",
+            "verse": "16",
+            "data_row": 46,
+            "text_sha256": "8fe07564fcdcf2480537d4aaf3fe57b70116cbf04ef73532f1a58f3478c444b7"
+          }
+        ],
+        "brenton": [
+          {
+            "chapter": "3",
+            "verse": "16",
+            "data_row": 44,
+            "text_sha256": "67a8bf9456cd1eecc5eccb58ba9939c3aa8363561df35a9305b78d86effb7930"
+          }
+        ]
+      },
+      {
+        "chapter": 3,
+        "verse": 17,
+        "canonical_text_sha256": "176293c6a406db036acae074dffd0d507c9e04c5bf309a4daac631a8f9e6c1c6",
+        "swete": [
+          {
+            "chapter": "3",
+            "verse": "17",
+            "data_row": 47,
+            "text_sha256": "65e26da240852e167be2b0b8e533046c3fde09c5ea4d3ca6bed245e92946a8c0"
+          }
+        ],
+        "brenton": [
+          {
+            "chapter": "3",
+            "verse": "17",
+            "data_row": 45,
+            "text_sha256": "1203561b3c4a2f770e69e44a1dd6243c32df2c86c111ed0f56ab3542b7d7f115"
+          }
+        ]
+      },
+      {
+        "chapter": 3,
+        "verse": 18,
+        "canonical_text_sha256": "4f6861e54a64b841bc3da883f59e645b62ead0fc7308f9b8e33e04adb27eb91e",
+        "swete": [
+          {
+            "chapter": "3",
+            "verse": "18",
+            "data_row": 48,
+            "text_sha256": "b241eaa06bcdc368dd4c9cc6818a5b9e61f2bffb697303c9d68ee5580c52d0ea"
+          }
+        ],
+        "brenton": [
+          {
+            "chapter": "3",
+            "verse": "18",
+            "data_row": 46,
+            "text_sha256": "db9e584d2393423c8ce12eef7be64da694738a6658b8759ffa5d9b139ede5d71"
+          }
+        ]
+      },
+      {
+        "chapter": 3,
+        "verse": 19,
+        "canonical_text_sha256": "200e59467681c68291e2500b887716552bb9ed36b814d6558947874abbf69d7e",
+        "swete": [
+          {
+            "chapter": "3",
+            "verse": "19",
+            "data_row": 49,
+            "text_sha256": "c4e2f4cf5034a6342ce0a457909fb93a94b13811bee0f61dadcadd7f887be1aa"
+          }
+        ],
+        "brenton": [
+          {
+            "chapter": "3",
+            "verse": "19",
+            "data_row": 47,
+            "text_sha256": "0398da0749b52959ef4956040b79eaf52233ae1ec7035d4a6148e3dd8ab9c4ce"
+          }
+        ]
+      }
+    ],
+    "qualification": [
+      "Each tuple locates clauses for source inspection, not an assertion of exact whole-verse equivalence. The previous certified local/Greek/Brenton range is Nahum 1:1–2 only. Verify the opening Greek transcription against print if lexical spelling rather than scene identity matters.",
+      "1:9 contrasts no double tribulation in Clementine with no second vengeance for the same thing in Greek and Brenton. Jerome, Origen and the canonical-law tradition use the Greek wording.",
+      "1:12 perfect/strong and many forces in the Latin versus the Lord ruling many waters in Greek/Brenton. 1:14 graven and molten idols; the Swete/Brenton material on swift movement is positioned differently from the foot imagery in Augustine’s Old Latin.",
+      "1:15a messenger on mountains and feasts = Swete 1:15 but Brenton 2:1. At the local 1:15 ending the three held forms diverge (Belial, completion and removal). Swete 2:1 consists only of the completion/removal clause. Brenton 2:2 gives that plus the rising figure. Do not assume a constant numerical offset across the chapter boundary.",
+      "Vulgate 2:1 is broadly the scene of Swete and Brenton 2:2. The Vulgate reads a scatterer; the Greek says someone breathing into the face. Augustine joins that precise clause to John 20:22, not to a nonexistent canonical breathing clause. 2:2 (Jacob/Israel) through 2:13 (burning chariots) generally correspond to the next numbered Greek/Brenton verse, but vocabulary and clause division differ.",
+      "3:8 compares populous Alexandria in the Clementine with a different Greek/Brenton imperative to prepare a portion for Ammon. Modern historical discussion generally identifies No-Amon as Thebes. Jerome distinguishes a tradition of his Hebrew teacher. 3:17 has young locusts in the annotations; the Greek and Brenton describe a mixed multitude."
+    ]
+  },
+  "challoner_control": {
+    "source_sha256": "7d10da78d8ec97db53b4e2bd8719cc01e16106b44937a673ba34aa534a04c007",
+    "chapters_checked": 3,
+    "paragraphs": [
+      {
+        "first_line": 102070,
+        "last_line": 102070,
+        "book": "Nah",
+        "chapter": 1,
+        "printed_chapter": "1",
+        "incipit": "Of the place thereof.... Viz., of Ninive.",
+        "sha256": "e036babb46f3b8b7b7ae69ff631504266e768782a66c8f2b046c03765aaae143",
+        "verse": 8,
+        "lemmas": [
+          "Of the place thereof"
+        ]
+      },
+      {
+        "first_line": 102081,
+        "last_line": 102083,
+        "book": "Nah",
+        "chapter": 1,
+        "printed_chapter": "1",
+        "incipit": "Shall come forth one, etc.... Some underst",
+        "sha256": "58cb9dcd4183194bcddf327618c4e2426d37d76a9fbccb1dbb0e0601f01cb816",
+        "verse": 11,
+        "lemmas": [
+          "Shall come forth one"
+        ]
+      },
+      {
+        "first_line": 102089,
+        "last_line": 102091,
+        "book": "Nah",
+        "chapter": 1,
+        "printed_chapter": "1",
+        "incipit": "Though they were perfect, etc.... That is,",
+        "sha256": "6e9f5337efd52ca0122aace8a2c8a48e3e0de539f6fb63e11fea17400923b304",
+        "verse": 12,
+        "lemmas": [
+          "Though they were perfect"
+        ]
+      },
+      {
+        "first_line": 102101,
+        "last_line": 102102,
+        "book": "Nah",
+        "chapter": 1,
+        "printed_chapter": "1",
+        "incipit": "Will give a commandment.... That is, a dec",
+        "sha256": "1b6a56ed6f411186e600c82ce64ad4d811c406a6ddc9cb093dcf7c743dcfc2a6",
+        "verse": 14,
+        "lemmas": [
+          "Will give a commandment"
+        ]
+      },
+      {
+        "first_line": 102109,
+        "last_line": 102109,
+        "book": "Nah",
+        "chapter": 1,
+        "printed_chapter": "1",
+        "incipit": "Belial.... The wicked one, viz., the Assyr",
+        "sha256": "064248524901b4b8a3edb85d10c8e5ec6b73c38c717ad17097b99f34103b79a3",
+        "verse": 15,
+        "lemmas": [
+          "Belial"
+        ]
+      },
+      {
+        "first_line": 102124,
+        "last_line": 102127,
+        "book": "Nah",
+        "chapter": 2,
+        "printed_chapter": "2",
+        "incipit": "Hath rendered the pride of Jacob, etc.... ",
+        "sha256": "cae67aba6746fc706342164dc1c48aaa6967897b258a681f15efcfb8c2168630",
+        "verse": 2,
+        "lemmas": [
+          "Hath rendered the pride of Jacob"
+        ]
+      },
+      {
+        "first_line": 102133,
+        "last_line": 102135,
+        "book": "Nah",
+        "chapter": 2,
+        "printed_chapter": "2",
+        "incipit": "Of his mighty men, etc.... He speaks of th",
+        "sha256": "f44f9089e888a6a3ac11936694e080ecfbaf119350f1f1a464ce2679dd0880c6",
+        "verse": 3,
+        "lemmas": [
+          "Of his mighty men",
+          "Stupefied"
+        ]
+      },
+      {
+        "first_line": 102145,
+        "last_line": 102145,
+        "book": "Nah",
+        "chapter": 2,
+        "printed_chapter": "2",
+        "incipit": "Stumble in their march.... By running hast",
+        "sha256": "4aedecfe699586da5e78f9f9187d6c82739c8767f5e753a3e4f50eb1c4dd1def",
+        "verse": 5,
+        "lemmas": [
+          "Stumble in their march"
+        ]
+      },
+      {
+        "first_line": 102211,
+        "last_line": 102213,
+        "book": "Nah",
+        "chapter": 3,
+        "printed_chapter": "3",
+        "incipit": "Populous Alexandria.... No-Ammon. A populo",
+        "sha256": "bea23ce2f311c80c48c9e5f486e9e49085378e82dfd0e3f4ea375564fb0fc05e",
+        "verse": 8,
+        "lemmas": [
+          "Populous Alexandria"
+        ]
+      },
+      {
+        "first_line": 102247,
+        "last_line": 102247,
+        "book": "Nah",
+        "chapter": 3,
+        "printed_chapter": "3",
+        "incipit": "Locusts of locusts.... The young locusts.",
+        "sha256": "89e781c989ae3b34f02fc370a8e5311cecd4c75180784b07a1d5f0089ed431d3",
+        "verse": 17,
+        "lemmas": [
+          "Locusts of locusts"
+        ]
+      }
+    ],
+    "numbered_lemmata": 11,
+    "physical_span": [
+      102026,
+      102259
+    ]
+  },
+  "local_artifact_controls": [
+    {
+      "path": "src/sources/works/augustine/de-civitate-dei/editions/hoffmann-csel40-1899-1900/artifacts/csel40-2-tei/CSEL40_2.xml",
+      "artifact_id": "artifact.augustine.de-civitate-dei.hoffmann-csel40-1899-1900.csel40-2-tei",
+      "sha256": "0246eaf2cf9c7dc946469582c46da83e959c61477c5631eb3b02f0428725069a",
+      "rights": "licensed",
+      "checked_phrase": "sculptilia et conflatilia"
+    },
+    {
+      "path": "src/sources/works/augustine/de-civitate-dei/editions/dods-1871/artifacts/pg45305-body-lf/city-of-god-volume-2.txt",
+      "artifact_id": "artifact.augustine.de-civitate-dei.dods-1871.pg45305-body-lf",
+      "sha256": "9cb737d9d8e33d67335d4f5585cf3318f40d2b120ca7212beae8aa26cb9a473a",
+      "rights": "public-domain",
+      "checked_phrase": "As for the prophet Nahum"
+    },
+    {
+      "path": "src/sources/works/english-college-of-douay/douay-rheims-bible/editions/challoner-gutenberg-1581/artifacts/gutenberg-text-7d10da78/pg1581.txt",
+      "artifact_id": "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.gutenberg-text-7d10da78",
+      "sha256": "7d10da78d8ec97db53b4e2bd8719cc01e16106b44937a673ba34aa534a04c007",
+      "rights": "public-domain",
+      "checked_phrase": "Locusts of locusts"
+    }
+  ]
+}
