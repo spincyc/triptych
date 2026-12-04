@@ -66376,8 +66376,8 @@ unresolved = "Restricted conference periodical issue; its individual newsletter 
 id = "work.english-college-of-douay.douay-rheims-bible"
 manifest_sha256 = "33a0a06dd333ec0a2105e8904a7383b02cfeddcd7c3149f102704a6b95fa0dbc"
 status = "partial"
-basis = "The Gutenberg 1581 edition of this work (artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.gutenberg-text-7d10da78) distinguishes the Douay-Rheims Scripture from the accompanying annotations. The annotations from Genesis through the Second Book of Kings (2 Samuel), and those on Amos, Jonah, Nahum, Zephaniah, Zechariah and First Maccabees, are separately registered under Richard Challoner."
-unresolved = "This entry identifies the annotations in the first ten books and the books of Amos, Jonah, Nahum, Zephaniah, Zechariah and First Maccabees. Other books and the original-spelling appendix material are outside this review."
+basis = "The Gutenberg 1581 edition of this work (artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.gutenberg-text-7d10da78) distinguishes the Douay-Rheims Scripture from the accompanying annotations. The annotations from Genesis through the Second Book of Kings (2 Samuel), and those on Amos, Jonah, Nahum, Zephaniah, Zechariah and First Maccabees, are separately registered under Richard Challoner. The Matthew notes have their own New Testament annotation work and book-specific segment."
+unresolved = "This entry identifies the annotations in the first ten books and the books of Amos, Jonah, Nahum, Zephaniah, Zechariah and First Maccabees. Other books and the original-spelling appendix material are outside this review. The Matthew notes of the New Testament have been checked throughout."
 
 [[containers.constituents]]
 author = "Richard Challoner"
@@ -66385,6 +66385,13 @@ title = "Annotations to the Douay Old Testament"
 work_id = "work.richard-challoner.old-testament-annotations"
 locator = "The verse notes in Genesis through the end of the Second Book of Kings, plus Amos, Jonah, Nahum, Zephaniah, Zechariah and First Maccabees, in eBook 1581. The book-specific segments identify the physical lines."
 basis = "The numbered verses in the original delivery and the separately numbered notes of the American edition identify these as commentary. The holder’s edition record identifies the mixed-printing electronic witness."
+
+[[containers.constituents]]
+author = "Richard Challoner"
+title = "Annotations to the Rheims New Testament"
+work_id = "work.richard-challoner.new-testament-annotations"
+locator = "The Matthew verse notes in Gutenberg eBook 1581, between the Matthew and Mark title headings. Its Matthew segment identifies each physical paragraph."
+basis = "All seventy-five specific notes have independent verse-number and lemma controls in the American Douay-Rheims edition. The Bible text and the notes have separate authorship."
 
 [[containers]]
 id = "artifact.augustine.quaestiones-in-heptateuchum.zycha-csel-28-2-1895.harvard-google-pdf-d03c5ca0"
