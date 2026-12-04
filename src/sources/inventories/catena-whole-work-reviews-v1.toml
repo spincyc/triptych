@@ -1235,3 +1235,72 @@ unit_basis = "Luddy pp. 53–132: 51 prose units aligned to the original, prefac
 units = ["preface", "1.lemma", "1.1", "1.2", "1.3", "1.4", "1.5", "1.6", "1.7", "1.8", "1.9", "2.lemma", "2.1", "2.2", "2.3", "2.4", "2.5", "2.6", "2.7", "2.8", "2.9", "2.10", "2.11", "2.12", "2.13", "2.14", "2.15", "2.16", "2.17", "3.lemma", "3.1", "3.2", "3.3", "3.4", "3.5", "3.6", "3.7", "3.8", "3.9", "3.10", "3.11", "3.12", "3.13", "3.14", "4.lemma", "4.1", "4.2", "4.3", "4.4", "4.5", "4.6", "4.7", "4.8", "4.9", "4.10", "4.11", "excusatio"]
 reviewed = ["preface", "1.lemma", "1.1", "1.2", "1.3", "1.4", "1.5", "1.6", "1.7", "1.8", "1.9", "2.lemma", "2.1", "2.2", "2.3", "2.4", "2.5", "2.6", "2.7", "2.8", "2.9", "2.10", "2.11", "2.12", "2.13", "2.14", "2.15", "2.16", "2.17", "3.lemma", "3.1", "3.2", "3.3", "3.4", "3.5", "3.6", "3.7", "3.8", "3.9", "3.10", "3.11", "3.12", "3.13", "3.14", "4.lemma", "4.1", "4.2", "4.3", "4.4", "4.5", "4.6", "4.7", "4.8", "4.9", "4.10", "4.11", "excusatio"]
 review_sha256 = "e035207a63edcd17c87bd03e6e64875933eeecc179848405a7f021607fd98de7"
+
+[[expressions]]
+work_id = "work.john-chrysostom.homilies-on-first-corinthians"
+edition_id = "edition.john-chrysostom.homilies-on-first-corinthians.2006-aegean-digital-patrology"
+artifact_id = "artifact.john-chrysostom.homilies-on-first-corinthians.2006-aegean-digital-patrology.complete-greek-pdf-78bbb240"
+sha256 = "78bbb240b646fa160e1329751d0e78a81d6ddf9417d8cafd50ce6a7556da2344"
+role = "original"
+basis = "Acquired the complete 292-page Aegean Greek PDF, containing the hypothesis and 44 homilies. Its grant permits free use with attribution and is retained as given. For public Greek, separate readings taken from the public-domain text in the Migne Reading Room have a distinct edition. The two works on the Corinthian epistles are independent; this PDF contains only the first."
+unit_basis = "Separately headed Argument and Homilies I–XLIV, decimal unit labels for the homilies."
+units = ["argument", "1", "2", "3", "4", "5", "6", "7", "8", "9", "10", "11", "12", "13", "14", "15", "16", "17", "18", "19", "20", "21", "22", "23", "24", "25", "26", "27", "28", "29", "30", "31", "32", "33", "34", "35", "36", "37", "38", "39", "40", "41", "42", "43", "44"]
+reviewed = []
+
+[[expressions]]
+work_id = "work.john-chrysostom.homilies-on-first-corinthians"
+edition_id = "edition.john-chrysostom.homilies-on-first-corinthians.ccel-web-2026-09-28"
+artifact_id = "artifact.nicene-and-post-nicene-fathers.series-1-volume-12.ccel-web-2026-09-28.ccel-text-10a3454d"
+sha256 = "10a3454d6c08d52088837132f06ca07c5a1ec9d7264d909fa92c48aa3b2ddddc"
+role = "english-translation"
+segment_id = "segment.john-chrysostom.homilies-on-first-corinthians.ccel-web-2026-09-28.complete-first-corinthians"
+basis = "The NPNF’s complete First Corinthians Argument plus forty-four homilies end before Second Corinthians. Six complete units are independently bound and distinguished from earlier shorter extracts. Cornish and Medley translated; Chambers revised."
+unit_basis = "Separately headed Argument and Homilies I–XLIV, decimal unit labels for the homilies."
+units = ["argument", "1", "2", "3", "4", "5", "6", "7", "8", "9", "10", "11", "12", "13", "14", "15", "16", "17", "18", "19", "20", "21", "22", "23", "24", "25", "26", "27", "28", "29", "30", "31", "32", "33", "34", "35", "36", "37", "38", "39", "40", "41", "42", "43", "44"]
+reviewed = ["argument", "1", "19", "24", "34", "44"]
+review_sha256 = "ec739e580cd61327ca25bf94f71d8fc440a2cb18fe5171a1cb7a089db8ab1b68"
+[expressions.bindings]
+"argument" = ["passage.john-chrysostom.homilies-on-first-corinthians.ccel-web-2026-09-28.argument"]
+"1" = ["passage.john-chrysostom.homilies-on-first-corinthians.ccel-web-2026-09-28.homily-01"]
+"19" = ["passage.john-chrysostom.homilies-on-first-corinthians.ccel-web-2026-09-28.homily-19"]
+"24" = ["passage.john-chrysostom.homilies-on-first-corinthians.ccel-web-2026-09-28.homily-24"]
+"34" = ["passage.john-chrysostom.homilies-on-first-corinthians.ccel-web-2026-09-28.homily-34"]
+"44" = ["passage.john-chrysostom.homilies-on-first-corinthians.ccel-web-2026-09-28.homily-44"]
+
+[[expressions]]
+work_id = "work.clement-of-rome.first-epistle-to-the-corinthians"
+edition_id = "edition.clement-of-rome.first-epistle-to-the-corinthians.lake-1912-perseus-eng1"
+artifact_id = "artifact.clement-of-rome.first-epistle-to-the-corinthians.lake-1912-perseus-eng1.complete-letter-78b9d1ce"
+sha256 = "78b9d1ce1db14faf2d9502db3ef24eb4d13895b4cb385380ac48334065b44e68"
+role = "english-translation"
+segment_id = "segment.clement-of-rome.first-epistle-to-the-corinthians.lake-1912-perseus-eng1.complete-letter"
+basis = "The 1912 Lake en digital witness has its opening salutation and every chapter through 65. Its named Greek and English witnesses are independently held. The five listed chapters were compared section by section and reviewed against the specified canonical text."
+unit_basis = "The salutation and chapters 1–65 of Lake’s edition, comprising 400 sections."
+units = ["salutation", "1", "2", "3", "4", "5", "6", "7", "8", "9", "10", "11", "12", "13", "14", "15", "16", "17", "18", "19", "20", "21", "22", "23", "24", "25", "26", "27", "28", "29", "30", "31", "32", "33", "34", "35", "36", "37", "38", "39", "40", "41", "42", "43", "44", "45", "46", "47", "48", "49", "50", "51", "52", "53", "54", "55", "56", "57", "58", "59", "60", "61", "62", "63", "64", "65"]
+reviewed = ["24", "37", "46", "47", "49"]
+review_sha256 = "87e276f453328534dc1269a80d160c91058799e332bf8c744636dc829cc55504"
+[expressions.bindings]
+"24" = ["passage.clement-of-rome.first-epistle-to-the-corinthians.lake-1912-perseus-eng1.chapter-24"]
+"37" = ["passage.clement-of-rome.first-epistle-to-the-corinthians.lake-1912-perseus-eng1.chapter-37"]
+"46" = ["passage.clement-of-rome.first-epistle-to-the-corinthians.lake-1912-perseus-eng1.chapter-46"]
+"47" = ["passage.clement-of-rome.first-epistle-to-the-corinthians.lake-1912-perseus-eng1.chapter-47"]
+"49" = ["passage.clement-of-rome.first-epistle-to-the-corinthians.lake-1912-perseus-eng1.chapter-49"]
+
+[[expressions]]
+work_id = "work.clement-of-rome.first-epistle-to-the-corinthians"
+edition_id = "edition.clement-of-rome.first-epistle-to-the-corinthians.lake-1912-1st1k-grc1"
+artifact_id = "artifact.clement-of-rome.first-epistle-to-the-corinthians.lake-1912-1st1k-grc1.complete-letter-f624e13d"
+sha256 = "f624e13d27351ac8bcba5fe95f66ffcc8b7d7195016799d1b71efd0306233dfa"
+role = "original"
+segment_id = "segment.clement-of-rome.first-epistle-to-the-corinthians.lake-1912-1st1k-grc1.complete-letter"
+basis = "The 1912 Lake grc digital witness has its opening salutation and every chapter through 65. Its named Greek and English witnesses are independently held. The five listed chapters were compared section by section and reviewed against the specified canonical text."
+unit_basis = "The salutation and chapters 1–65 of Lake’s edition, comprising 400 sections."
+units = ["salutation", "1", "2", "3", "4", "5", "6", "7", "8", "9", "10", "11", "12", "13", "14", "15", "16", "17", "18", "19", "20", "21", "22", "23", "24", "25", "26", "27", "28", "29", "30", "31", "32", "33", "34", "35", "36", "37", "38", "39", "40", "41", "42", "43", "44", "45", "46", "47", "48", "49", "50", "51", "52", "53", "54", "55", "56", "57", "58", "59", "60", "61", "62", "63", "64", "65"]
+reviewed = ["24", "37", "46", "47", "49"]
+review_sha256 = "c9c51c44b0fe35cb97dbee226876e1fcb99b2c84360651ddf8ffcd3d000f5dc5"
+[expressions.bindings]
+"24" = ["passage.clement-of-rome.first-epistle-to-the-corinthians.lake-1912-1st1k-grc1.chapter-24"]
+"37" = ["passage.clement-of-rome.first-epistle-to-the-corinthians.lake-1912-1st1k-grc1.chapter-37"]
+"46" = ["passage.clement-of-rome.first-epistle-to-the-corinthians.lake-1912-1st1k-grc1.chapter-46"]
+"47" = ["passage.clement-of-rome.first-epistle-to-the-corinthians.lake-1912-1st1k-grc1.chapter-47"]
+"49" = ["passage.clement-of-rome.first-epistle-to-the-corinthians.lake-1912-1st1k-grc1.chapter-49"]
