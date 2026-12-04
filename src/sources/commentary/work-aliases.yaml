@@ -23,6 +23,11 @@ evidence_sha256: 506ced533d1151fd6c61e71b41dd2438db776cb9c03539790c4738a6adea59c
 review:
   canonical_work_ids:
   - author: John Chrysostom
+    work: Commentarius in epistulam ad Galatas
+    work_id: work.john-chrysostom.in-epistulam-ad-galatas-commentarius
+    reason: CPG 4430, PG 61:611 bis–682, the six consecutive chapters in NPNF I.13 and the explicit proper 54–56 migration
+      identify the whole Galatians commentary and its canonical Latin-title record.
+  - author: John Chrysostom
     work: Homiliae in Epistulam II ad Corinthios
     work_id: work.john-chrysostom.homilies-on-second-corinthians
     reason: CPG 4429 and the native titles of the Greek PG 61 edition and its 30 numbered homilies identify this commentary
@@ -467,6 +472,13 @@ review:
       (https://www.scriptoria.at/msdesc/AT3500/AT3500-237.pdf). The Latin printing separates
       PL 92 cols. 937–996 from cols. 995–1032.
   also_aliases:
+  - author: John Chrysostom
+    titles:
+    - Commentarius in epistulam ad Galatas
+    - Homiliae in Epistulam ad Galatas
+    reason: Both harvest entries headed Homiliae explicitly name Galatians 2 or 5. Their named author and lemmata match
+      the six-chapter CPG 4430, which Newman’s historical preface describes as a continuous commentary. The edition and
+      manuscript headings do not establish a distinct homily series.
   - author: Isidore of Seville
     titles:
     - Quaestiones in Vetus Testamentum
@@ -5281,6 +5293,19 @@ groups:
   - in isaiam prophetam interpretatio
   - interpretatio in isaiam prophetam
 - author: John Chrysostom
+  work: Commentarius in epistulam ad Galatas
+  uses: 18
+  attested_by: 3
+  titles:
+  - commentarius in epistulam ad galatas
+  - commentary on galatians
+  - commentary on the epistle to the galatians
+  - homiliae in epistulam ad galatas
+  - homilies on galatians
+  - homilies on the epistle ad galatas
+  - in epistulam ad galatas commentarius
+  - interpretatio epistulae ad galatas
+- author: John Chrysostom
   work: Homiliae in Epistulam ad Ephesios
   uses: 18
   attested_by: 3
@@ -5295,17 +5320,6 @@ groups:
   - in epistolam ad ephesios homiliae
   - in epistulam ad ephesios homiliae
   - in epistulam ad ephesios homiliae xxiv
-- author: John Chrysostom
-  work: Commentarius in epistulam ad Galatas
-  uses: 16
-  attested_by: 2
-  titles:
-  - commentarius in epistulam ad galatas
-  - commentary on galatians
-  - commentary on the epistle to the galatians
-  - homilies on galatians
-  - in epistulam ad galatas commentarius
-  - interpretatio epistulae ad galatas
 - author: John Chrysostom
   work: Homiliae in epistulam i ad Thessalonicenses
   uses: 15
@@ -5472,13 +5486,6 @@ groups:
   - homilies on isaiah 6
   - in illud vidi dominum homiliae vi
   - in illud, vidi dominum (homiliae in oziam)
-- author: John Chrysostom
-  work: Homiliae in Epistulam ad Galatas
-  uses: 2
-  attested_by: 1
-  titles:
-  - homiliae in epistulam ad galatas
-  - homilies on the epistle ad galatas
 - author: John Chrysostom
   work: Interpretatio in Danielem prophetam
   uses: 2

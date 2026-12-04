@@ -270,29 +270,25 @@ absences:
 
 - work_id: work.augustine.epistolae-ad-galatas-expositio
   language: en
-  finding: not-surveyed
-  checked_on: '2026-11-08'
-  reason: >-
-    An English translation is identified: Eric Plumer, Augustine's Commentary on
-    Galatians: Introduction, Text, Translation, and Notes (Oxford University
-    Press, 2003; ISBN 9780199244393). The publisher's catalogue confirms the
-    English translation at https://academic.oup.com/book/3945 . No English
-    payload was acquired. The chapter6 publisher page (pp.124–236,
-    DOI10.1093/0199244391.003.0006) says this session has no access. The
-    publisher's legal notice permits personal noncommercial copies but expressly
-    forbids display or distribution on another website or electronic network:
-    https://academic.oup.com/pages/legal-notice . No edition-specific open
-    redistribution grant was found. This is a blocker for the inspected route,
-    not a claim that no English translation or other permission can exist.
+  finding: in-copyright
+  checked_on: '2026-12-03'
+  reason: Eric Plumer’s complete facing English is published by Oxford University Press, 2003, ISBN 9780199244393
+    (https://academic.oup.com/book/3945). The publisher’s access/legal terms do not grant public redistribution.
+    Updated Works also serves a distinct modern English with an editorial Preface and six reading chapters
+    (https://updatedworks.com/augustine-of-hippo/epistolae-ad-galatas-expositio/). The host marks the
+    translation free to read, but its PL 35 volume bears an all-rights-reserved notice (https://updatedworks.com/patrologia-latina/volume-35/).
+    No translator is named on its work page. Neither witness has a verified open-redistribution grant.
   aliases_searched:
   - Augustine Galatians Plumer 2003 commentary
-  evidence: >-
-    Publisher's edition identity, chapter access and legal notice checked on
-    2026-11-08. The exact modern translation exists; the inspected publisher
-    route does not authorize corpus or website redistribution. A complete
-    survey of other English expressions remains outstanding.
-  overturned_by: An acquired, edition-identified English expression with an
-    affirmative redistribution basis.
+  - Epistolae ad Galatas expositionis liber unus Updated Works PL 35
+  - Augustine Galatians historical English before Plumer
+  evidence: The Oxford publisher identifies its volume as the first English translation. The separate
+    Updated Works page starts with Augustine’s justification for the letter and ends with the subscription
+    at Galatians 6:18; its headings are the publisher’s reader aids. The rights assessment is specific
+    to these identified English witnesses.
+  overturned_by: An affirmative redistribution grant for an identified English expression, or a separately
+    verified openly licensed or public-domain English text.
+
 - work_id: work.augustine.sermo-21
   language: en
   finding: in-copyright
