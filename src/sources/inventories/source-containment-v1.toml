@@ -24582,7 +24582,7 @@ id = "artifact.theodoret-of-cyrus.interpretatio-in-psalmos.migne-pg80-paris-1860
 manifest_sha256 = "c13677770bb7b5fce52719212483fff22768b8fdd3b2d698f0ed5d50a0f86bf3"
 status = "partial"
 basis = "Edition title: 'Theodoreti Cyrensis Episcopi Opera Omnia, tomus I (Patrologia Graeca 80)'; the exact whole facsimile, 1068 pages."
-unresolved = "The record names only the Interpretatio in Psalmos among the works of this tome of Theodoret's Opera omnia."
+unresolved = "The Octateuch and Psalms are identified. The succeeding Kingdoms and Chronicles and other contents require their own constituent identities and extents."
 
 [[containers.constituents]]
 author = "Theodoret of Cyrus"
@@ -24590,6 +24590,14 @@ title = "Interpretatio in Psalmos"
 work_id = "work.theodoret-of-cyrus.interpretatio-in-psalmos"
 whole = true
 basis = "The edition's title and passages (Psalms 16 through 103 at cols. 968-1707)."
+
+[[containers.constituents]]
+author = "Theodoret of Cyrus"
+title = "Quaestiones in Octateuchum"
+work_id = "work.theodoret-of-cyrus.quaestiones-in-octateuchum"
+whole = true
+locator = "PG 80 cols. 75–528, PDF pp. 44–274. Genesis ends on PDF p. 121 and Ruth ends on PDF p. 274, on the shared opening pages of Exodus and Kingdoms respectively."
+basis = "PDF title page 9, address to Hypatius, eight separately numbered series ending with Ruth 2, and the succeeding heading on Kingdoms."
 
 [[containers]]
 id = "artifact.john-chrysostom.expositio-in-psalmos.migne-pg-55-paris.ia-djvu-ocr-d9b83186"
@@ -67662,6 +67670,14 @@ whole = true
 locator = "Greek cols. 125–256. The heading and epigram attributed to Nicetas are on 124–125; the later Faciamus hominem begins at 257."
 basis = "Both impressions and the dedication, all thirty Greek chapters, and the final doxology were checked."
 
+[[containers.constituents]]
+author = "Gregory of Nyssa"
+title = "Apologia in Hexaemeron"
+work_id = "work.gregory-of-nyssa.apologia-in-hexaemeron"
+whole = true
+locator = "PG 44, cols. 61–124, the address to Peter through the doxology; 1863 Toronto physical PDF pp. 37–68. The printed title and the Zini Latin occupy the same leaves."
+basis = "The beginning follows editorial matter on the first plate. Gregory’s Greek and Zini’s Latin conclude above the next work’s heading and the Nicetas epigram on the final plate. Both the 1858 and 1863 impressions were examined."
+
 [[containers]]
 id = "work.jacques-paul-migne.patrologia-latina-volume-14"
 manifest_sha256 = "fac6b3b70564b18bc8dc5b04c3f0448990d43600334c8c95e0389d621239a47b"
@@ -68750,3 +68766,52 @@ work_id = "work.remigius-of-auxerre.commentarius-in-genesim"
 whole = true
 locator = "PL 131, cols. 51C–134C. Paris, Migne 1853, PDF pp. 26–67. Paris, Garnier frères 1884, pp. 32–73."
 basis = "The Desiderius prologue and the closing prayer distinguish this commentary from Remigius’s RB 7195. Both scans end it before the independent Psalms work. https://www.brepols.net/products/IS-9782503043616-1"
+
+[[containers]]
+id = "work.johannes-prael.rabani-mauri-commentaria-in-genesim-et-exodum"
+manifest_sha256 = "82b9eafcefec38c8e3b0a34ccb010ecdadd40f37faf90bd39fcb785144c3d1ed"
+status = "resolved"
+basis = "Title and the two four-book texts in Prael’s 1532 Cologne volume; artifact.johannes-prael.rabani-mauri-commentaria-in-genesim-et-exodum.1532-cologne-prael.bsb-delivery-4d7d4dcd. https://www.digitale-sammlungen.de/en/details/bsb00036900"
+
+[[containers.constituents]]
+author = "Rabanus Maurus"
+title = "Commentaria in Genesim"
+whole = true
+locator = "Munich canvas 11–393, original PDF pp. 12–394."
+basis = "Author’s reply, table and text, ending on printed 373. https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00036900/manifest"
+work_id = "work.rabanus-maurus.commentaria-in-genesim"
+
+[[containers.constituents]]
+author = "Rabanus Maurus"
+title = "Commentaria in Exodum"
+whole = true
+locator = "Munich canvas 394–785, original PDF pp. 395–786."
+basis = "Separate prologue and table, opening book I printed 382, fourth-book explicit printed 765. https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00036900/manifest"
+
+[[containers]]
+id = "work.rudolf-peiper.alcimi-ecdicii-aviti-opera"
+manifest_sha256 = "5a3f343a79894a57a503e7c9261765e7aa7290c57761359f8658e943d77ea0ce"
+status = "resolved"
+basis = "Examined the unique registered carrier artifact.rudolf-peiper.alcimi-ecdicii-aviti-opera.1883-berlin.munich-iiif-fdef6f30. The sixth poem has its own dedicatory letter below V.721 on p.274. https://www.dmgh.de/mgh_auct_ant_6_2/index.htm#page/274"
+
+[[containers.constituents]]
+author = "Avitus of Vienne"
+title = "De spiritalis historiae gestis"
+work_id = "work.avitus-of-vienne.de-spiritalis-historiae-gestis"
+whole = true
+locator = "MGH AA 6.2, Peiper’s pp.201–274, Munich canvases 279–352. Title register pp.197–199."
+basis = "The sixth poem has its own dedicatory letter below V.721 on p.274. https://www.dmgh.de/mgh_auct_ant_6_2/index.htm#page/274"
+
+[[containers]]
+id = "work.francois-guizot.history-of-civilization-volume-two"
+manifest_sha256 = "8b77d014176440b4fa7c3c19a2d5a92c08268ebb85972f0a150061b8b9e57f22"
+status = "resolved"
+basis = "Examined the unique registered carrier artifact.francois-guizot.history-of-civilization-volume-two.1856-london-hazlitt.ia-scan-8d68211e. Six separately attributed excerpts from books I–III, surrounded by Guizot’s criticism and Milton quotations. https://archive.org/download/in.ernet.dli.2015.42539/2015.42539.The-History-Of-Civilization--Vol2.pdf#page=167"
+
+[[containers.constituents]]
+author = "Avitus of Vienne"
+title = "De spiritalis historiae gestis"
+work_id = "work.avitus-of-vienne.de-spiritalis-historiae-gestis"
+whole = false
+locator = "Lecture XVIII, pp.148–156 = physical PDF pp.167–175."
+basis = "Six separately attributed excerpts from books I–III, surrounded by Guizot’s criticism and Milton quotations. https://archive.org/download/in.ernet.dli.2015.42539/2015.42539.The-History-Of-Civilization--Vol2.pdf#page=167"

@@ -1,0 +1,84 @@
+{
+  "schema": "triptych-commentary-acquisition/v1",
+  "audited_on": "2026-12-04",
+  "subject": "Rabanus Maurus, Commentaria in Genesim, Cologne 1532",
+  "selection": "Independent physical verification of the known first-print lead for RB 7021.",
+  "catalogues": [
+    {
+      "id": "bsb",
+      "title": "Bayerische Staatsbibliothek, P.lat. 1625",
+      "url": "https://www.digitale-sammlungen.de/en/details/bsb00036900",
+      "checked_on": "2026-12-04",
+      "query": "Read the title, dedications, four Genesis books and the following Exodus; matched all original images to the 790-canvas native manifest.",
+      "edition": "Cologne, Prael, March 1532. VD16 B 2988, BVB BV012973903."
+    },
+    {
+      "id": "iiif",
+      "title": "Bayerische Staatsbibliothek IIIF Presentation 2",
+      "url": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00036900/manifest",
+      "checked_on": "2026-12-04",
+      "query": "Fetch the attached public-domain image manifest and per-canvas hOCR; verify dimensions and ordering in the distinct institutional PDF.",
+      "edition": "Munich, P.lat. 1625. 790 scanned sides, 791-page offered PDF."
+    },
+    {
+      "id": "lyon",
+      "title": "Bibliothèque municipale de Lyon, Bibliothèque jésuite des Fontaines, via Google Books",
+      "url": "https://books.google.com/books?id=BvvptDwK6o0C",
+      "checked_on": "2026-12-04",
+      "query": "Inspect the independent digitization and physical copy ownership marks and sample all four book boundaries. Register the 793 listed viewer positions and 20 actual image digests.",
+      "edition": "The same 1532 Cologne printing. The printed p.373 explicit is at Lyon viewer position 397."
+    },
+    {
+      "id": "munich-google",
+      "title": "Bayerische Staatsbibliothek via Google Books",
+      "url": "https://books.google.com/books?id=Vtq9ED271JEC",
+      "checked_on": "2026-12-04",
+      "query": "Compare 20 returned images with the native Bavarian leaves; the Munich shelf and digitizer mark identify a second delivery of the same Munich copy.",
+      "edition": "Viewer with 790 positions."
+    },
+    {
+      "id": "later",
+      "title": "Migne, Rabanus Maurus, PL 107",
+      "url": "https://archive.org/download/patrologiaecur107mign/patrologiaecur107mign.pdf#page=247",
+      "checked_on": "2026-12-04",
+      "query": "Compare the opening, final explicit and the heading CAPUT XV in column 486.",
+      "edition": "Paris, 1864. Cologne prints Caput V at I.15, on its p.72."
+    },
+    {
+      "id": "abridgment",
+      "title": "Herzog August Bibliothek, Cod. Guelf. 25 Weiss.",
+      "url": "https://diglib.hab.de/mss/25-weiss/start.htm",
+      "checked_on": "2026-12-04",
+      "query": "Compare the four-book abridgment’s opening and closing, including the shorter Plato opening and the coffin gloss.",
+      "edition": "RB 8316, distinct from full RB 7021."
+    }
+  ],
+  "catalogue_leads": [
+    {
+      "author": "Rabanus Maurus",
+      "title": "Commentaria in Genesim",
+      "token": "Gen",
+      "source_ids": [
+        "bsb",
+        "iiif",
+        "lyon",
+        "munich-google",
+        "later",
+        "abridgment"
+      ],
+      "bibliographic_locator": "Cologne, Johannes Prael, March 1532, VD16 B 2988. Munich P.lat. 1625, native canvases 11–393, and Lyon Jesuit copy. Four books (20, 24, 28 and 18 chapters).",
+      "coverage_basis": "The 1532 original is fully held in facsimile; all 90 numbered Genesis headings are individually located. Six reader selections address seven distinct Clementine verse positions. In the physical carrier the complete, separate four-book Exodus follows at Munich canvases 394–785.",
+      "identity_limit": "Munich IIIF and Google are two deliveries of the same physical copy. Lyon is independent. The four-book Latin remains RB 7021. RB 8316 omits part of the opening before Plato, abbreviates Genesis 21:1–4, and ends with ad servandum and no Amen. Prael also prints his own prefatory letter and a biography from Trithemius.",
+      "rights_limit": "The Munich library marks its original facsimile public domain. Lyon digital images are remote controls. The Latin is public domain. Existing five Wroot English cards on the creation account do not translate any of these six selected excerpts; the existing historical baseline and independent English version records are preserved.",
+      "next_action": "Match additional early print readings against the searchable but uncorrected optical text and full images when an independently reviewed passage or critical reading is needed."
+    }
+  ],
+  "physical_work": "work.johannes-prael.rabani-mauri-commentaria-in-genesim-et-exodum",
+  "genesis_edition": "edition.rabanus-maurus.commentaria-in-genesim.1532-cologne-prael",
+  "registered_witness": "artifact.johannes-prael.rabani-mauri-commentaria-in-genesim-et-exodum.1532-cologne-prael.bsb-delivery-4d7d4dcd",
+  "differences": [
+    "I.15 is printed Caput V on early p.72. The 1532 contents identifies XV, as does Migne at PL 107, col.486. Both copies of the Cologne printing show the same internal mismatch.",
+    "At IV.16, p.368, the body repeats the heading just used for IV.15, De benedictionibus XII patriarcharum. The volume’s own table on canvas 18 says De obitu Iacob et de planctu Aegyptiorum in exequiis eius; the body begins Finitisque mandatis and proceeds to the burial. The conflicting body heading is retained in the optical aid and source images.",
+    "Prael places attribution sigla BEDA and AMB in the margin of I.1. The Cologne Latin opens with the fuller Plurima super rerum natura; its final coffin gloss reads ad conservandum and reaches the Amen."
+  ]
+}

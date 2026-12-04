@@ -11,6 +11,32 @@ schema: 1
 fragment_register: src/sources/commentary/fragment-loci.yaml
 harvest_register: src/sources/commentary/book-commentary-audit.yaml
 witnesses:
+  gregory-apologia-migne-greek:
+    author: Gregory of Nyssa
+    title: Apologia in Hexaemeron
+    edition: Migne Reading Room, PG 44 Greek
+    work_id: work.gregory-of-nyssa.apologia-in-hexaemeron
+    edition_id: edition.gregory-of-nyssa.apologia-in-hexaemeron.2026-migne-reading-room-pg44-greek
+    artifact_id: artifact.gregory-of-nyssa.apologia-in-hexaemeron.2026-migne-reading-room-pg44-greek.complete-reading-e5ab61d4
+    language: grc
+    url: https://www.mignereadingroom.org/PG/44/mt/migne_62/
+    rights: Historical Greek of PG 44, 1858, public domain in the United States.
+    tradition: The main Greek wording in Genesis 1:2 and the added plural fulfilment in 1:9 are directly interpreted, as
+      are the names of the priestly vestment in Exodus 28:26. Aquila, Symmachus and Theodotion are treated as distinct
+      translators.
+  theodoret-octateuch-sophia-greek:
+    author: Theodoret of Cyrus
+    title: Quaestiones in Octateuchum
+    edition: Sophia Scriptura, published Greek based on PG 80
+    work_id: work.theodoret-of-cyrus.quaestiones-in-octateuchum
+    edition_id: edition.theodoret-of-cyrus.quaestiones-in-octateuchum.sophia-scriptura-pg80-greek
+    artifact_id: artifact.theodoret-of-cyrus.quaestiones-in-octateuchum.sophia-scriptura-pg80-greek.complete-normalized-211e98b5
+    language: grc
+    url: https://sophiascriptura.com/fathers/theodoret-quaestiones-octateuchum/read/
+    rights: Sophia Scriptura provides the published transcription under CC0 1.0. The 1860 primary print is public domain
+      in the United States.
+    tradition: The commentator explicitly distinguishes Greek and other versions. The actual Swete row or printed apparatus
+      is pinned individually when a reading is absent from the Clementine.
   haimo-auxerre-genesis-pl131:
     author: Haimo of Auxerre
     title: Commentarius in Genesim
@@ -1164,6 +1190,17 @@ witnesses:
 books:
   Gen:
     witnesses:
+    - id: gregory-apologia-migne-greek
+      status: text-inspected
+      locator: PG 44, opening objections and the interpretation of invisible and unwrought earth, cols. 61–80
+      url: https://www.mignereadingroom.org/PG/44/mt/migne_62/
+      evidence: Swete Genesis 1:2, ordinal 3, and 1:9, ordinal 10 (printed p.1). Gregory interprets the unwrought earth and
+        the plural gatherings named in the Greek fulfilment clause.
+    - id: theodoret-octateuch-sophia-greek
+      status: text-inspected
+      locator: Book and question 1.102
+      url: https://sophiascriptura.com/fathers/theodoret-quaestiones-octateuchum/read/
+      evidence: Joseph’s name in the Egyptian form survives explicitly in Swete Gen 41:45. The form is absent from the Clementine.
     - id: haimo-auxerre-genesis-pl131
       status: text-inspected
       locator: PL 131, cols. 51C–134C, including the glosses on Cain, the ark, the sale of Joseph and Jacob’s household.
@@ -1528,6 +1565,24 @@ books:
     held_example: passage.alcuin-of-york.interrogationes-et-responsiones-in-genesim.latin-migne-pl-100.88
   Ex:
     witnesses:
+    - id: gregory-apologia-migne-greek
+      status: text-inspected
+      locator: PG 44 cols. 121–124, conclusion of the address to Peter
+      url: https://www.mignereadingroom.org/PG/44/mt/migne_62/
+      evidence: The name of the priestly vestment, Oracle, Manifestation and Truth, supplied in Swete Exodus 28:26 (ordinal
+        776, printed p.160) is applied to Gregory’s written offering. Clementine Exodus 28:30 uses Doctrinam et Veritatem.
+    - id: haimo-auxerre-genesis-pl131
+      status: text-inspected
+      locator: Haimo on Genesis 15:16, unit 15.9. Swete I, p. 130, Exodus 13:18.
+      url: https://archive.org/download/theoldtestamenti00unknuoft/page/n161.jpg?scale=2
+      evidence: Haimo compares the fourth generation returning in Genesis 15:16 with the fifth generation of the Israelites
+        leaving Egypt. Swete prints πέμπτῃ δὲ γενεᾷ in the running text of Exodus 13:18 on page 130, across the second line
+        of verse 18. The Clementine reads armati. The commentary ascribes the saying to Moses.
+    - id: theodoret-octateuch-sophia-greek
+      status: text-inspected
+      locator: Book and question 2.48
+      url: https://sophiascriptura.com/fathers/theodoret-quaestiones-octateuchum/read/
+      evidence: The Greek distinction between a formed and an unformed fetus is printed in Swete Ex 21:22–23.
     - id: alcuin-questions-genesis-latin
       status: text-inspected
       locator: Question 169
@@ -1594,6 +1649,11 @@ books:
     held_example: passage.irenaeus.adversus-haereses.roberts-rambaut-coxe-anf1-1887.4.14.3.checked
   Lev:
     witnesses:
+    - id: theodoret-octateuch-sophia-greek
+      status: text-inspected
+      locator: Book and question 3.28–29
+      url: https://sophiascriptura.com/fathers/theodoret-quaestiones-octateuchum/read/
+      evidence: In Lev 19:27 and 31 the technical terms for a hairstyle and ventriloquists are both directly interpreted.
     - id: augustine-locutiones-lev
       status: text-inspected
       locator: Book 3, §1, printed p. 570
@@ -1634,6 +1694,11 @@ books:
     held_example: passage.augustine.quaestiones-in-heptateuchum.zycha-csel-28-2-leipzig-2014.3.4
   Num:
     witnesses:
+    - id: theodoret-octateuch-sophia-greek
+      status: text-inspected
+      locator: Book and question 4.43
+      url: https://sophiascriptura.com/fathers/theodoret-quaestiones-octateuchum/read/
+      evidence: The single horn is construed in Balaam’s oracle, Swete Num 23:22.
     - id: augustine-locutiones-num
       status: text-inspected
       locator: Book 4, §2, printed p. 582
@@ -1668,6 +1733,12 @@ books:
     held_example: passage.augustine.quaestiones-in-heptateuchum.zycha-csel-28-2-leipzig-2014.4.3
   Deut:
     witnesses:
+    - id: theodoret-octateuch-sophia-greek
+      status: text-inspected
+      locator: Book and question 5.13, 5.28, 5.42
+      url: https://sophiascriptura.com/fathers/theodoret-quaestiones-octateuchum/read/
+      evidence: Swete’s apparatus at Deut 14:1 attests the Phoebus term. Its running print retains the initiation clause
+        in 23:17 and the angels in 32:43.
     - id: tobia-original
       status: text-inspected
       locator: Section 48, Schenkl p. 546
@@ -1738,6 +1809,11 @@ books:
     held_example: passage.irenaeus.adversus-haereses.roberts-rambaut-coxe-anf1-1887.4.18.1.checked
   Jos:
     witnesses:
+    - id: theodoret-octateuch-sophia-greek
+      status: text-inspected
+      locator: Book and question 6.20
+      url: https://sophiascriptura.com/fathers/theodoret-quaestiones-octateuchum/read/
+      evidence: Swete’s suffix 24:33b supplies Eglon and eighteen years of subjection.
     - id: augustine-locutiones-jos
       status: text-inspected
       locator: Book 6, §1, printed p. 613
@@ -1772,6 +1848,11 @@ books:
     held_example: passage.augustine.quaestiones-in-heptateuchum.zycha-csel-28-2-leipzig-2014.6.1
   Judg:
     witnesses:
+    - id: theodoret-octateuch-sophia-greek
+      status: text-inspected
+      locator: Book and question 7.6, 7.23
+      url: https://sophiascriptura.com/fathers/theodoret-quaestiones-octateuchum/read/
+      evidence: Swete’s Rechab clause in 1:19 and the foxes in 1:35 are named and interpreted in the source.
     - id: augustine-locutiones-judg
       status: text-inspected
       locator: Book 7, §1, printed p. 620
@@ -2413,6 +2494,13 @@ books:
         exposition and running scriptural lemmata.
   Hab:
     witnesses:
+    - id: haimo-auxerre-genesis-pl131
+      status: text-inspected
+      locator: Haimo on Esau, unit 27.5. Swete III, p. 62, Habakkuk 3:14.
+      url: https://archive.org/download/theoldtestamenti03swetuoft/page/n85.jpg?scale=2
+      evidence: 'Haimo describes an unnamed prophet’s poor man eating in secret as he interprets Esau’s return. Swete III,
+        printed p. 62, Habakkuk 3:14, has the poor man as subject of eating in its third line. The Clementine has the poor
+        person as object. The opening clause differs: Haimo has mouths, while Swete has bridles.'
     - id: glossa-irht
       status: text-inspected
       locator: Capitulum 1, marginal gloss 47_marg3213

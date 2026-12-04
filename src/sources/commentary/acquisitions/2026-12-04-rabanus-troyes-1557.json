@@ -1,0 +1,57 @@
+{
+  "schema": "triptych-commentary-acquisition/v1",
+  "audited_on": "2026-12-04",
+  "subject": "Troyes 1557. Guard verses and the two manuscript boundaries of Rabanus’s Genesis commentary",
+  "catalogues": [
+    {
+      "id": "troyes",
+      "title": "IRHT-CNRS, Arca and holding library",
+      "url": "https://api.irht.cnrs.fr/ark:/63955/f1b98aid1y3k/manifest.json",
+      "checked_on": "2026-12-04",
+      "query": "Identify the front guard and Genesis body on the same opening, then verify the end of Genesis immediately before Exodus.",
+      "edition": "Manuscript 1557, 114 canvases. The IRHT manifest gives the twelfth century and 111 folios."
+    },
+    {
+      "id": "harmand",
+      "title": "Auguste Harmand, Catalogue général des manuscrits, II, Troyes",
+      "url": "https://archive.org/details/catalogue02fran/page/n696/mode/1up",
+      "checked_on": "2026-12-04",
+      "query": "Check no.1557, p.660. Harmand identifies the sixteen opening guard verses and quotes the first two. His description counts 112 folios and dates the manuscript to the twelfth century.",
+      "edition": "Paris, Imprimerie impériale, 1855."
+    },
+    {
+      "id": "rb",
+      "title": "Repertorium Biblicum 7021",
+      "url": "https://www.repbib.uni-trier.de/cgi-bin/rebiIndex.tcl?ac=ma_9912",
+      "checked_on": "2026-12-04",
+      "query": "Compare the reported sixteen lines, the eleventh-century dating and the shorter explicit with the photographs.",
+      "edition": "Stegmüller, RB 7021."
+    },
+    {
+      "id": "edwards",
+      "title": "Burton Van Name Edwards, Transmission of Carolingian Bible Commentaries",
+      "url": "https://www.academia.edu/124955757/The_Transmission_of_Carolingian_Bible_Commentaries_in_Manuscripts_and_Printed_Editions",
+      "checked_on": "2026-12-04",
+      "query": "Check work 29.2, witness 28, Troyes 1557: unsigned, no letters, no capitula.",
+      "edition": "Manuscript census. Edwards dates Troyes to the eleventh century."
+    }
+  ],
+  "catalogue_leads": [
+    {
+      "author": "Rabanus Maurus",
+      "title": "Commentaria in Genesim",
+      "token": "Gen",
+      "source_ids": [
+        "troyes",
+        "harmand",
+        "rb",
+        "edwards"
+      ],
+      "bibliographic_locator": "Troyes, Médiathèque Jacques-Chirac, 1557. Person of the early owner Bouhier, shelf F.5; guard f.1v and Genesis body ff.2r–81v. Canvas 4 and canvas 84.",
+      "coverage_basis": "114 remote canvas references. Independently read the sixteen-line unsigned paratext, the creation opening, the shorter final paragraph on Joseph’s burial, and the neighboring Exodus heading.",
+      "identity_limit": "The poem is paratext in this witness. The unsigned manuscript, later descriptive title and common binding do not identify its poet with the named ninth-century author of the earlier prose. Two abbreviated readings on the one present verso remain uncertain, on verse lines 6 and 12.",
+      "rights_limit": "The holder marks the modern images CC BY-NC 3.0. The public-domain medieval text is independently transcribed; the digitization remains remote.",
+      "next_action": "A specialist reading of the marked abbreviated words on f.1v and a full prose collation can be recorded separately."
+    }
+  ]
+}

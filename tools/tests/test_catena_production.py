@@ -3647,7 +3647,7 @@ class ChronologyTest(ReplayTest):
     def test_genesis_1_renders_dated_groups_then_the_undated_work(self):
         groups = self.page("default")["authorGroups"]
         expected = self.expected_groups()
-        self.assertIn(("Haimo of Auxerre", "850", 26), expected)
+        self.assertIn(("Haimo of Auxerre", "850", 33), expected)
         self.assertEqual([(g["author"], g["date"]) for g in groups],
                          [(author, date) for author, date, _ in expected])
 
@@ -3797,7 +3797,7 @@ class AuthorFilterRecoveryTest(ReplayTest):
         total = len(spine["fragments"])
         hidden_count = sum(spine["sources"][f["source"]]["author"] == "Haimo of Auxerre"
                            for f in spine["fragments"])
-        self.assertEqual(hidden_count, 26)
+        self.assertEqual(hidden_count, 33)
         self.assertIn(f"{total} fragments held here — {total - hidden_count} shown",
                       hidden["sectionHeadings"])
 

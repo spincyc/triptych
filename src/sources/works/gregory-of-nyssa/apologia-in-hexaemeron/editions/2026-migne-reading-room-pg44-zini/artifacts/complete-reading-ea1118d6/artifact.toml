@@ -1,0 +1,20 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.gregory-of-nyssa.apologia-in-hexaemeron.2026-migne-reading-room-pg44-zini.complete-reading-ea1118d6"
+edition_id = "edition.gregory-of-nyssa.apologia-in-hexaemeron.2026-migne-reading-room-pg44-zini"
+artifact_type = "checked-transcription"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "A fourth-century Greek composition and an 1858 historical edition, both public domain in the United States. Migne Reading Room designates the historical Greek and Latin as public domain. https://www.mignereadingroom.org/about.html"
+rights_jurisdiction = "United States"
+provenance = "Pietro Francesco Zini is named under the heading in PG 44 col. 61. This is the complete historical Latin translation through the doxology in col. 123."
+retrieved = "2026-12-04"
+sha256 = "ea1118d696eb8567399fafda4e5eb845b61bd20836b6a662481fe45977a38af0"
+byte_size = 83355
+path = "src/sources/works/gregory-of-nyssa/apologia-in-hexaemeron/editions/2026-migne-reading-room-pg44-zini/artifacts/complete-reading-ea1118d6/apologia.txt"
+indexable = true
+source_url = "https://www.mignereadingroom.org/PG/44/mt/migne_62/"
+derived_from = "artifact.gregory-of-nyssa.apologia-in-hexaemeron.2026-migne-reading-room-pg44-zini.source-blocks-d9df657d"
+transformation = "Select the relevant running text from the identified source; remove running furniture and separate editorial notes. Preserve published wording; normalize displayed whitespace and retain the identified edition’s boundaries."
+encoding = "utf-8"
