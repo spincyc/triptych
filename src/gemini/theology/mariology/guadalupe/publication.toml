@@ -1,0 +1,44 @@
+[[structure]]
+role = "scope"
+source = "research/scope.md"
+
+[[structure]]
+role = "source-audit"
+source = "research/source-audit.md"
+
+[[structure]]
+role = "corpus-status"
+source = "research/corpus-status.md"
+
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[[structure]]
+role = "artwork-audit"
+source = "research/artwork-audit.md"
+
+[document]
+type = 'theology-reference-v1'
+
+[document.main]
+pdftitle = 'Our Lady of Guadalupe: History, Documentary Strata, Inculturated Theology, Sacred Image, and Ecclesial Judgment'
+pdfsubject = '''Tepeyac in 1531 and New Spain, St. Juan Diego Cuauhtlatoatzin and Bishop Juan de Zumárraga, sixteenth- and seventeenth-century documentary strata, Nahuatl inculturated theology in the Nican mopohua, biblical iconography and physical history of the tilma, papal and liturgical reception from Benedict XIV to the 2024 Dicastery for the Doctrine of the Faith norms, and the liturgy of 12 December'''
+title = 'Our Lady of Guadalupe'
+subtitle = 'History, Documentary Strata, Inculturated Theology, Sacred Image, and Ecclesial Judgment'
+kind-line = 'A Mariological, Historical, and Canonical Study\\From Tepeyac (1531) to the Feast of 12 December'
+note = 'Scope, evidentiary limits, and canonical status qualifications appear in the terminal appendix.'
+emergencystretch = '2.5em'
+body = [
+  'sections/01-tepeyac-1531-and-the-evangelization-of-new-spain',
+  'sections/02-documentary-strata-and-historical-criticism',
+  'sections/03-inculturated-theology-of-the-nican-mopohua',
+  'sections/04-the-sacred-image-iconography-and-claim-audit',
+  'sections/05-ecclesial-reception-papal-acts-and-canonical-status',
+  'sections/06-liturgy-and-devotion-of-12-december',
+  { source = 'sections/07-status-and-evidence-synopsis', roles = ['synopsis'] },
+]
+appendix = [
+  { source = 'sections/90-scope-and-qualifications', roles = ['scope-appendix'] },
+  { source = 'sections/99-references', roles = ['references'] },
+]

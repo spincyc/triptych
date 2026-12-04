@@ -1,0 +1,106 @@
+schema_version = 1
+id = "obj-rituale-romanum"
+workflow_state = "publication-ready"
+presentation_mode = "illustrated"
+preferred_english_name = "Roman Ritual"
+latin_headword = "Rituale Romanum"
+alternate_english_names = ["Ritual", "Priest's Ritual"]
+alternate_latin_names = ["Rituale Romanum editio typica 1952"]
+sort_name = "03 Roman Ritual"
+categories = ["books-and-printed-objects", "nuptial-and-ritual", "related-ceremonies"]
+periods = ["roman-1962-horizon"]
+statuses = ["universal-roman"]
+ceremonies = ["nuptial-mass", "ritual-mass", "requiem-mass", "asperges", "benediction", "procession", "ceremony-surrounding-mass"]
+related_objects = ["obj-altar-missal", "obj-aspersorium-aspergillum", "obj-ciborium-and-pyx"]
+
+[presence]
+locations = ["Sacristy, credence table, or carried in hand by priest or server"]
+contexts = ["Administering sacraments outside Mass, marriage rite, funerals, blessings, and processions"]
+composition_ids = ["plt-07-liturgical-books"]
+local_variability = "possible"
+
+[handling]
+ordinary_handlers = ["priest", "acolyte", "sacristan", "master-of-ceremonies"]
+server_relation = "presents"
+prepares = ["sacristan"]
+presents = ["acolyte"]
+warnings = ["Hold the book steadily open at chest height when serving a blessing or funeral absolution so the priest can read without bending."]
+
+[audience_relevance]
+altar_server = "required"
+sacristan = "required"
+mc_trainer = "required"
+general_reader = "useful"
+pontifical = "useful"
+
+[[claims]]
+id = "clm-rituale-romanum-01-identity"
+kind = "identity"
+text = "The portable liturgical book containing the rites of Baptism, Penance, Communion outside Mass, Extreme Unction, Marriage, Funerals, Processions, and Blessings (bottom left)."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-rit-1952"]
+as_of = 1962-06-23
+
+[[claims]]
+id = "clm-rituale-romanum-02-appearance"
+kind = "appearance"
+text = "A compact, thick pocket-sized leather handbook with raised spine bands and silk bookmark ribbons, built to be held easily in one hand."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-fort-rit"]
+as_of = 1962-06-23
+
+[[claims]]
+id = "clm-rituale-romanum-03-liturgical-use"
+kind = "liturgical-use"
+text = "Used by the priest before Nuptial Mass for the consent and ring blessing, at the catafalque for Requiem absolution, and for blessings of water, candles, and sacramentals."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-rit-1952", "src-fort-rit"]
+as_of = 1962-06-23
+
+[[claims]]
+id = "clm-rituale-romanum-04-ceremonial-presence"
+kind = "ceremonial-presence"
+text = "Governing pastoral ritual book of the 1962 Roman Rite (1952 typical edition)."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-rit-1952"]
+as_of = 1962-06-23
+
+[[sources]]
+id = "src-rit-1952"
+binding = "edition.catholic-church.rituale-romanum.latin-typical-1952"
+locus = "Editio typica Vaticana (1952), Titles I-XII"
+role = "governing-liturgical-book"
+verification_state = "claim-verified"
+checked_on = 2026-12-03
+
+[[sources]]
+id = "src-fort-rit"
+binding = "edition.adrian-fortescue.ceremonies-of-the-roman-rite-described.twelfth-revised-1962"
+locus = "Part I, ch. I (The Roman Ritual)"
+role = "ceremonial-book"
+verification_state = "claim-verified"
+checked_on = 2026-12-03
+
+[[artwork]]
+id = "art-07-liturgical-books"
+view = "comparison"
+asset = "shared/artwork/graphite/rsd-art-07-liturgical-books.png"
+review_state = "approved"
+depicts = ["obj-altar-missal", "obj-graduale-romanum", "obj-rituale-romanum", "obj-canon-missae-pontifical"]
+scale_mode = "not-to-common-scale"
+render_owner = "obj-altar-missal"
+
+[[audience_note]]
+audience = "altar-server"
+text = "Hold the open Ritual cleanly with both hands and keep a finger clear of the text when presenting it at funerals or blessings."
+claim_ids = ["clm-rituale-romanum-03-liturgical-use"]
+
+[[audience_note]]
+audience = "sacristan"
+text = "Mark the proper title before Nuptial Masses, funerals, or Sunday blessings so the priest opens straight to the text."
+claim_ids = ["clm-rituale-romanum-04-ceremonial-presence"]
+
+[[audience_note]]
+audience = "general-reader"
+text = "This compact pastor's manual governs the sacraments and blessings of parish life outside Mass, from Baptism and Matrimony to the burial of the dead."
+claim_ids = ["clm-rituale-romanum-03-liturgical-use"]

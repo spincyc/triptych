@@ -1,0 +1,129 @@
+schema_version = 1
+id = "obj-stole"
+workflow_state = "publication-ready"
+presentation_mode = "illustrated"
+preferred_english_name = "Stole"
+latin_headword = "Stola"
+alternate_english_names = ["Priestly stole", "Deacon's stole"]
+alternate_latin_names = ["Orarium"]
+sort_name = "05 Stole"
+categories = ["priestly-vestments", "deacon-and-subdeacon"]
+periods = ["roman-1962-horizon"]
+statuses = ["universal-roman"]
+ceremonies = ["low-mass", "missa-cantata", "solemn-mass", "pontifical-mass", "requiem-mass", "nuptial-mass", "ritual-mass", "asperges", "benediction"]
+confusable_with = ["obj-maniple"]
+related_objects = ["obj-maniple", "obj-cincture", "obj-chasuble", "obj-dalmatic"]
+pronunciation_key = "STOH-lah"
+
+[presence]
+locations = ["Worn around the neck (priest and bishop) or diagonally from the left shoulder (deacon)"]
+contexts = ["Principal liturgical insignia of the priesthood and diaconate"]
+composition_ids = ["plt-09-under-vestments"]
+local_variability = "possible"
+
+[handling]
+ordinary_handlers = ["priest", "bishop", "deacon", "sacristan"]
+server_relation = "recognizes-only"
+prepares = ["sacristan"]
+stores = ["sacristan"]
+warnings = ["Never lay out a stole for the subdeacon; only bishops, priests, and deacons wear the stole."]
+
+[audience_relevance]
+altar_server = "required"
+sacristan = "required"
+mc_trainer = "required"
+general_reader = "required"
+pontifical = "required"
+
+[[claims]]
+id = "clm-stole-01-identity"
+kind = "identity"
+text = "The long narrow liturgical band worn by bishops, priests, and deacons as the distinctive sign of sacramental order and jurisdiction (bottom right)."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-rs-stole", "src-braun-stole"]
+as_of = 1962-06-23
+
+[[claims]]
+id = "clm-stole-02-appearance"
+kind = "appearance"
+text = "A silk band roughly eight to nine feet long matching the liturgical color, bearing a small central cross at the neck and gently flared fringed ends."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-braun-stole"]
+as_of = 1962-06-23
+
+[[claims]]
+id = "clm-stole-03-liturgical-use"
+kind = "liturgical-use"
+text = "A priest crosses the stole over his breast under the cincture at Mass and wears it straight beneath a cope or over a surplice; a bishop wears it hanging straight down over his pectoral cross; a deacon wears it diagonally from the left shoulder fastened under the right arm."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-rs-stole", "src-ce-stole"]
+as_of = 1962-06-23
+
+[[claims]]
+id = "clm-stole-04-ceremonial-presence"
+kind = "ceremonial-presence"
+text = "Required for Mass, preaching, Benediction, and sacramental administration; never worn by a subdeacon."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-rs-stole"]
+as_of = 1962-06-23
+
+[[claims]]
+id = "clm-stole-05-symbolism"
+kind = "symbolism"
+text = "The vesting prayer calls the stole the robe of immortality lost by our first parents and restored by Christ."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-rs-stole"]
+as_of = 1962-06-23
+
+[[sources]]
+id = "src-rs-stole"
+binding = "edition.catholic-church.missale-romanum.vatican-typica-1962"
+locus = "Ritus servandus I.3"
+role = "governing-liturgical-book"
+verification_state = "claim-verified"
+checked_on = 2026-12-03
+
+[[sources]]
+id = "src-ce-stole"
+binding = "passage.catholic-church.caeremoniale-episcoporum.marietti-third-after-typical-1948.book-2.chapter-8.pontifical-vesting"
+locus = "Caeremoniale Episcoporum II, c. 8"
+role = "ceremonial-book"
+verification_state = "claim-verified"
+checked_on = 2026-12-03
+
+[[sources]]
+id = "src-braun-stole"
+binding = "edition.joseph-braun.die-liturgische-gewandung.herder-1907"
+locus = "ch. III (Die Stola)"
+role = "specialist-secondary"
+verification_state = "claim-verified"
+checked_on = 2026-12-03
+
+[[artwork]]
+id = "art-09-under-vestments"
+view = "comparison"
+asset = "shared/artwork/graphite/rsd-art-09-under-vestments.png"
+review_state = "approved"
+depicts = ["obj-amice", "obj-alb", "obj-cincture", "obj-maniple", "obj-stole"]
+scale_mode = "not-to-common-scale"
+render_owner = "obj-amice"
+
+[[audience_note]]
+audience = "altar-server"
+text = "Distinguish a deacon immediately from a subdeacon by the deacon's diagonal stole visible beneath the dalmatic."
+claim_ids = ["clm-stole-03-liturgical-use"]
+
+[[audience_note]]
+audience = "sacristan"
+text = "Keep both a broad Mass stole with each chasuble set and clean preaching or sick-call stoles ready in the sacristy."
+claim_ids = ["clm-stole-04-ceremonial-presence"]
+
+[[audience_note]]
+audience = "pontifical"
+text = "Because the bishop already wears the pectoral cross on his chest, his stole hangs straight down on both sides rather than crossing."
+claim_ids = ["clm-stole-03-liturgical-use"]
+
+[[audience_note]]
+audience = "general-reader"
+text = "Notice how the stole distinguishes sacred orders at a glance: crossed on the priest's chest, straight down on a bishop, diagonal from left shoulder to right hip on a deacon, and absent on a subdeacon."
+claim_ids = ["clm-stole-03-liturgical-use"]

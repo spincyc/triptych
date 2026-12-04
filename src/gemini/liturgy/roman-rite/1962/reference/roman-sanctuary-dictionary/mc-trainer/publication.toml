@@ -1,0 +1,26 @@
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[[structure]]
+role = "edition-manifest"
+data = "src/gemini/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/research/edition-manifest.md"
+
+[[structure]]
+role = "artwork-audit"
+data = "src/gemini/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/research/artwork-manifest.md"
+
+[[structure]]
+role = "object-inventory"
+data = "src/gemini/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/research/object-inventory.md"
+
+[document]
+type = "sanctuary-dictionary-v1"
+
+[document.main]
+title = '''The Master of Ceremonies and Trainer's Pictorial Dictionary'''
+subtitle = 'Stations, Minister Roles, Object Handoffs, and Ceremonial Branches'
+edition-line = 'Master-of-ceremonies and trainer edition (1962 Roman Rite)'
+opening-title = 'Coordinating ministers and handoffs across every Mass form'
+opening-text = 'Designed for masters of ceremonies and server trainers directing Low Mass, Missa Cantata, Solemn Mass, Requiem, Holy Week, and Benediction, this reference maps sanctuary stations, minister vesture checks, giver-and-receiver transfers, and seasonal branch changes.'
+selection = 'ed-mc-trainer'

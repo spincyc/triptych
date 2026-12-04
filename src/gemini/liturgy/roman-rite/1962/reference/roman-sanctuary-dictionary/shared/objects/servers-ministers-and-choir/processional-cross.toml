@@ -1,0 +1,106 @@
+schema_version = 1
+id = "obj-processional-cross"
+workflow_state = "publication-ready"
+presentation_mode = "illustrated"
+preferred_english_name = "Processional Cross"
+latin_headword = "Crux processionalis"
+alternate_english_names = ["Processional crucifix"]
+alternate_latin_names = ["Crux hastata"]
+sort_name = "03 Processional Cross"
+categories = ["servers-ministers-and-choir", "related-ceremonies"]
+periods = ["roman-1962-horizon"]
+statuses = ["universal-roman"]
+ceremonies = ["missa-cantata", "solemn-mass", "pontifical-mass", "requiem-mass", "palm-sunday", "holy-thursday", "good-friday", "easter-vigil", "procession"]
+confusable_with = ["obj-altar-crucifix"]
+related_objects = ["obj-altar-crucifix", "obj-acolyte-candlesticks-and-torch"]
+
+[presence]
+locations = ["Carried at the head of solemn processions and parked in its floor stand near the credence during Mass"]
+contexts = ["Shafted crucifix leading solemn entrance, funeral, Palm Sunday, and liturgical processions"]
+composition_ids = ["plt-14-servers-and-processions"]
+local_variability = "possible"
+
+[handling]
+ordinary_handlers = ["crossbearer", "subdeacon", "acolyte"]
+server_relation = "carries"
+prepares = ["sacristan", "crossbearer"]
+warnings = ["Never genuflect while carrying the processional cross; keep the shaft strictly vertical and watch overhead door frames and chandeliers."]
+
+[audience_relevance]
+altar_server = "required"
+sacristan = "required"
+mc_trainer = "required"
+general_reader = "required"
+pontifical = "required"
+
+[[claims]]
+id = "clm-processional-cross-01-identity"
+kind = "identity"
+text = "The shafted crucifix carried upright at the head of liturgical processions between two acolytes bearing lighted candles (left)."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-ce-pcross", "src-fort-pcross"]
+as_of = 1962-06-23
+
+[[claims]]
+id = "clm-processional-cross-02-appearance"
+kind = "appearance"
+text = "A standing metal crucifix bearing the corpus mounted atop a long rigid pole that fits into a weighted floor socket when stationary."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-fort-pcross"]
+as_of = 1962-06-23
+
+[[claims]]
+id = "clm-processional-cross-03-liturgical-use"
+kind = "liturgical-use"
+text = "Carried with the corpus facing forward (except when borne immediately before a metropolitan archbishop, where the corpus faces him); the crossbearer does not genuflect while holding it."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-ce-pcross", "src-fort-pcross"]
+as_of = 1962-06-23
+
+[[claims]]
+id = "clm-processional-cross-04-ceremonial-presence"
+kind = "ceremonial-presence"
+text = "Standard in Solemn Mass, Pontifical Mass, Requiem funerals, and formal liturgical processions; veiled in violet during Passiontide."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-fort-pcross"]
+as_of = 1962-06-23
+
+[[sources]]
+id = "src-ce-pcross"
+binding = "edition.catholic-church.caeremoniale-episcoporum.marietti-third-after-typical-1948"
+locus = "Caeremoniale Episcoporum I, c. 11; II, c. 8"
+role = "ceremonial-book"
+verification_state = "claim-verified"
+checked_on = 2026-12-03
+
+[[sources]]
+id = "src-fort-pcross"
+binding = "edition.adrian-fortescue.ceremonies-of-the-roman-rite-described.twelfth-revised-1962"
+locus = "Part I, ch. II (The Processional Cross)"
+role = "ceremonial-book"
+verification_state = "claim-verified"
+checked_on = 2026-12-03
+
+[[artwork]]
+id = "art-14-servers-and-processions"
+view = "comparison"
+asset = "shared/artwork/graphite/rsd-art-14-servers-and-processions.png"
+review_state = "approved"
+depicts = ["obj-processional-cross", "obj-acolyte-candlesticks-and-torch", "obj-processional-canopy-and-ombrellino"]
+scale_mode = "not-to-common-scale"
+render_owner = "obj-processional-cross"
+
+[[audience_note]]
+audience = "altar-server"
+text = "Carry the shaft straight upright with right hand above left, keep the corpus facing forward, and pass directly to the floor stand without genuflecting."
+claim_ids = ["clm-processional-cross-03-liturgical-use"]
+
+[[audience_note]]
+audience = "mc-trainer"
+text = "Position the two candle-bearing acolytes evenly on either side of the crossbearer entering the sanctuary and leading the funeral procession."
+claim_ids = ["clm-processional-cross-03-liturgical-use"]
+
+[[audience_note]]
+audience = "general-reader"
+text = "Borne at the head of every solemn entrance with the figure of Christ facing forward, leading clergy and faithful toward the sanctuary."
+claim_ids = ["clm-processional-cross-03-liturgical-use"]

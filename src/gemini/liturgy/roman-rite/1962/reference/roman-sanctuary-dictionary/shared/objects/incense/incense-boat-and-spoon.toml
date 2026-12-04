@@ -1,0 +1,106 @@
+schema_version = 1
+id = "obj-incense-boat-and-spoon"
+workflow_state = "publication-ready"
+presentation_mode = "illustrated"
+preferred_english_name = "Incense Boat and Spoon"
+latin_headword = "Navicula et cochlear"
+alternate_english_names = ["Incense boat", "Navicula"]
+alternate_latin_names = ["Acerra", "Navicula"]
+sort_name = "02 Incense Boat and Spoon"
+categories = ["incense"]
+periods = ["roman-1962-horizon"]
+statuses = ["universal-roman"]
+ceremonies = ["missa-cantata", "solemn-mass", "pontifical-mass", "requiem-mass", "benediction", "procession"]
+related_objects = ["obj-thurible"]
+
+[presence]
+locations = ["Carried beside the thurible by the boat-bearer or in the thurifer's left hand"]
+contexts = ["Holds unburned resin grains and measures them onto the charcoal when blessed"]
+composition_ids = ["plt-08-service-and-incense"]
+local_variability = "possible"
+
+[handling]
+ordinary_handlers = ["boat-bearer", "thurifer", "deacon", "priest", "bishop"]
+server_relation = "presents"
+prepares = ["sacristan", "thurifer"]
+presents = ["boat-bearer", "thurifer"]
+warnings = ["Open the hinged lid fully before presenting the spoon so grains do not spill onto the altar steps or vestments."]
+
+[audience_relevance]
+altar_server = "required"
+sacristan = "required"
+mc_trainer = "required"
+general_reader = "required"
+pontifical = "required"
+
+[[claims]]
+id = "clm-incense-boat-and-spoon-01-identity"
+kind = "identity"
+text = "The footed, boat-shaped metal receptacle holding unburned incense grains together with the small slender spoon used to lay incense upon the coals (bottom center)."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-rs-boat", "src-fort-boat"]
+as_of = 1962-06-23
+
+[[claims]]
+id = "clm-incense-boat-and-spoon-02-appearance"
+kind = "appearance"
+text = "A metal navicula on a low foot with a half-hinged cover and a narrow long-handled spoon resting inside; treated as a single functional pair."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-fort-boat"]
+as_of = 1962-06-23
+
+[[claims]]
+id = "clm-incense-boat-and-spoon-03-liturgical-use"
+kind = "liturgical-use"
+text = "Presented to the deacon (at Solemn Mass) or directly to the celebrant (at Missa Cantata or Benediction) so three spoonfuls of incense may be imposed and blessed."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-rs-boat"]
+as_of = 1962-06-23
+
+[[claims]]
+id = "clm-incense-boat-and-spoon-04-ceremonial-presence"
+kind = "ceremonial-presence"
+text = "Always accompanies the thurible whenever incense is imposed."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-rs-boat"]
+as_of = 1962-06-23
+
+[[sources]]
+id = "src-rs-boat"
+binding = "passage.catholic-church.missale-romanum.vatican-typica-1962.ritus-servandus-incense-boat-and-spoon"
+locus = "Ritus servandus IV.4, VII.10"
+role = "governing-liturgical-book"
+verification_state = "claim-verified"
+checked_on = 2026-12-03
+
+[[sources]]
+id = "src-fort-boat"
+binding = "edition.adrian-fortescue.ceremonies-of-the-roman-rite-described.twelfth-revised-1962"
+locus = "Part I, ch. II (The Incense Boat)"
+role = "ceremonial-book"
+verification_state = "claim-verified"
+checked_on = 2026-12-03
+
+[[artwork]]
+id = "art-08-service-and-incense"
+view = "comparison"
+asset = "shared/artwork/graphite/rsd-art-08-service-and-incense.png"
+review_state = "approved"
+depicts = ["obj-humeral-veil", "obj-cruets-and-lavabo-dish", "obj-altar-bells-and-crotalus", "obj-aspersorium-aspergillum", "obj-thurible", "obj-incense-boat-and-spoon"]
+scale_mode = "not-to-common-scale"
+render_owner = "obj-humeral-veil"
+
+[[audience_note]]
+audience = "altar-server"
+text = "Hold the open boat level with your left hand and present the spoon handle-first with your right, kissing the spoon and the deacon's or priest's hand except at Requiems."
+claim_ids = ["clm-incense-boat-and-spoon-03-liturgical-use"]
+
+[[audience_note]]
+audience = "sacristan"
+text = "Keep clean dry resin incense in the boat and avoid dusty powder that smothers glowing coals."
+claim_ids = ["clm-incense-boat-and-spoon-02-appearance"]
+
+[[audience_note]]
+audience = "general-reader"
+text = "Watch the priest spoon grains from the boat onto glowing coals and trace a blessing before each incensation at Sung or Solemn Mass."
+claim_ids = ["clm-incense-boat-and-spoon-03-liturgical-use"]

@@ -1,0 +1,36 @@
+% Shared publication shell for Gemini's 1962 Roman Sanctuary Pictorial Dictionary
+% family (comprehensive and five use-derived audience editions).
+\input{common/preamble}
+\input{liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/shared/dictionary-format}
+\input{liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/shared/generated-record-renderer}
+\usepackage{fancyhdr}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot[L]{\fontsize{7.2}{8.5}\selectfont\color{rsdmuted}\RSDTitle}
+\fancyfoot[R]{\fontsize{7.5}{8.5}\selectfont\thepage}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+\setlength{\headheight}{11pt}
+\hypersetup{pdfsubject={Illustrated dictionary of the 1962 Roman sanctuary}}
+
+\providecommand{\RSDOpeningMatter}{}
+\newcommand{\RSDLoadPublicationMetadata}{%
+  \begingroup
+  \renewcommand{\AIModelContribution}[3]{}%
+  \renewcommand{\AIInheritedGenerationMetadata}[1]{}%
+  \RSDGenerationMetadata
+  \endgroup}
+
+\newcommand{\RSDPublicationBody}{%
+  \begin{document}
+  \RSDLoadPublicationMetadata
+  \ifdefstring{\DictionaryLeafRoot}{liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/altar-server}{\RSDAltarServerEditiontrue}{\RSDAltarServerEditionfalse}%
+  \DictionaryTitle{\RSDTitle}{\RSDSubtitle}{\RSDEditionLine}
+  \RSDOpeningMatter
+  \RSDRenderGeneratedEdition{\RSDGeneratedFile}
+  \clearpage
+  \DictionaryTerminalMatter
+  \RSDPrintSourceNotes
+  \vspace{0.06in}
+  \TriptychRightsNotice
+  \end{document}}

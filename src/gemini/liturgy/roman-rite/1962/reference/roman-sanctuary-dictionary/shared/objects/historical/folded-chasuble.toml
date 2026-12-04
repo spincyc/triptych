@@ -1,0 +1,118 @@
+schema_version = 1
+id = "obj-folded-chasuble"
+workflow_state = "publication-ready"
+presentation_mode = "illustrated"
+preferred_english_name = "Folded Chasuble and Broad Stole"
+latin_headword = "Planeta plicata et stola latior"
+alternate_english_names = ["Folded chasuble", "Broad stole"]
+alternate_latin_names = ["Planeta plicata", "Stola latior"]
+sort_name = "04 Folded Chasuble and Broad Stole"
+categories = ["historical"]
+periods = ["medieval", "twentieth-century-pre-1962"]
+statuses = ["historical-discontinued-before-1962"]
+ceremonies = ["historical-only"]
+confusable_with = ["obj-chasuble", "obj-stole"]
+related_objects = ["obj-chasuble", "obj-dalmatic", "obj-tunicle", "obj-stole"]
+
+[presence]
+locations = ["Formerly worn by deacon and subdeacon during penitential Solemn Masses"]
+contexts = ["Pre-1961 penitential substitute for dalmatic and tunicle in Advent, Lent, and Ember Days"]
+composition_ids = ["plt-16-historical-pre-1962"]
+local_variability = "possible"
+
+[handling]
+ordinary_handlers = ["deacon", "subdeacon"]
+server_relation = "not-normally-present"
+
+[audience_relevance]
+altar_server = "exclude"
+sacristan = "exclude"
+mc_trainer = "exclude"
+general_reader = "required"
+pontifical = "exclude"
+
+[[claims]]
+id = "clm-folded-chasuble-01-identity"
+kind = "identity"
+text = "The penitential chasuble rolled up across the front (planeta plicata) and the folded cloth band worn diagonally over the left shoulder (stola latior) formerly worn by deacon and subdeacon instead of dalmatic and tunicle (bottom right)."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-mr1920-fold", "src-braun-fold"]
+as_of = 1962-06-23
+
+[[claims]]
+id = "clm-folded-chasuble-02-appearance"
+kind = "appearance"
+text = "A wide violet chasuble pinned up at its lower front hem to free the hands, exchanged by the deacon before the Gospel for a broad folded violet strip draped over his left shoulder."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-braun-fold"]
+as_of = 1962-06-23
+
+[[claims]]
+id = "clm-folded-chasuble-03-liturgical-use"
+kind = "liturgical-use"
+text = "Worn in solemn Masses of Advent, Lent, Ember Days, and certain vigils whenever festive dalmatics and tunicles were laid aside in penance."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-mr1920-fold"]
+as_of = 1962-06-23
+
+[[claims]]
+id = "clm-folded-chasuble-04-ceremonial-presence"
+kind = "ceremonial-presence"
+text = "Formally abolished in the 1960 Codex Rubricarum (n. 137, effective 1 January 1961) and therefore discontinued before the 1962 Missale Romanum."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-cr1960-fold", "src-rg1962-fold"]
+as_of = 1962-06-23
+
+[[claims]]
+id = "clm-folded-chasuble-05-chronology"
+kind = "chronology"
+text = "Descended from the early medieval Roman practice in which all sacred ministers wore the paenula; abolished worldwide on 1 January 1961 so deacons and subdeacons wear violet dalmatic and tunicle on penitential days in the 1962 Missal."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-cr1960-fold", "src-braun-fold"]
+as_of = 1962-06-23
+
+[[sources]]
+id = "src-cr1960-fold"
+binding = "edition.catholic-church.rubricae-breviarii-et-missalis-romani.latin-aas-52-1960"
+locus = "Codex Rubricarum (1960), n. 137"
+role = "governing-liturgical-book"
+verification_state = "claim-verified"
+checked_on = 2026-12-03
+
+[[sources]]
+id = "src-rg1962-fold"
+binding = "passage.catholic-church.missale-romanum.vatican-typica-1962.rubricae-generales-pontifical-tunicle-and-dalmatic"
+locus = "Rubricae generales 137"
+role = "governing-liturgical-book"
+verification_state = "claim-verified"
+checked_on = 2026-12-03
+
+[[sources]]
+id = "src-mr1920-fold"
+binding = "edition.catholic-church.missale-romanum.vatican-typica-1920"
+locus = "Rubricae generales XIX, n. 6"
+role = "historical-primary"
+verification_state = "claim-verified"
+checked_on = 2026-12-03
+
+[[sources]]
+id = "src-braun-fold"
+binding = "edition.joseph-braun.die-liturgische-gewandung.herder-1907"
+locus = "ch. II (Die gefaltete Kasel)"
+role = "specialist-secondary"
+verification_state = "claim-verified"
+checked_on = 2026-12-03
+
+[[artwork]]
+id = "art-16-historical-pre-1962"
+view = "comparison"
+asset = "shared/artwork/graphite/rsd-art-16-historical-pre-1962.png"
+review_state = "approved"
+depicts = ["obj-fistula", "obj-flabellum", "obj-triple-reed", "obj-folded-chasuble"]
+scale_mode = "not-to-common-scale"
+render_owner = "obj-fistula"
+
+[[audience_note]]
+audience = "general-reader"
+text = "Explains why older pre-1960 manuals describe folded chasubles in Lent while the 1962 Missal appoints ordinary violet dalmatics and tunicles instead."
+claim_ids = ["clm-folded-chasuble-05-chronology"]

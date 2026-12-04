@@ -1,0 +1,115 @@
+schema_version = 1
+id = "obj-surplice"
+workflow_state = "publication-ready"
+presentation_mode = "illustrated"
+preferred_english_name = "Surplice"
+latin_headword = "Superpelliceum"
+alternate_english_names = ["Cotta"]
+alternate_latin_names = ["Cotta"]
+sort_name = "02 Surplice"
+categories = ["servers-ministers-and-choir"]
+periods = ["roman-1962-horizon"]
+statuses = ["universal-roman"]
+ceremonies = ["low-mass", "missa-cantata", "solemn-mass", "pontifical-mass", "requiem-mass", "asperges", "benediction", "procession"]
+confusable_with = ["obj-alb"]
+related_objects = ["obj-cassock", "obj-alb"]
+pronunciation_key = "soo-pehr-pehl-LEE-cheh-oom"
+
+[presence]
+locations = ["Worn over the cassock by altar servers, master of ceremonies, choir clergy, and priests administering sacraments outside Mass"]
+contexts = ["White linen choir vestment worn without a cincture"]
+composition_ids = ["plt-11-sacred-ministers-vesture"]
+local_variability = "possible"
+
+[handling]
+ordinary_handlers = ["acolyte", "thurifer", "boat-bearer", "torchbearer", "crossbearer", "master-of-ceremonies", "priest", "cleric", "choir-member"]
+server_relation = "handles"
+prepares = ["sacristan", "acolyte"]
+warnings = ["Keep wide surplice sleeves well clear of lit candles and swinging thurible chains."]
+
+[audience_relevance]
+altar_server = "required"
+sacristan = "required"
+mc_trainer = "required"
+general_reader = "required"
+pontifical = "required"
+
+[[claims]]
+id = "clm-surplice-01-identity"
+kind = "identity"
+text = "The loose, white linen choir vestment with wide open sleeves worn over the cassock without a cincture by servers, choir clergy, and priests outside Mass (bottom right)."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-braun-surp", "src-fort-surp"]
+as_of = 1962-06-23
+
+[[claims]]
+id = "clm-surplice-02-appearance"
+kind = "appearance"
+text = "A hip- to knee-length white linen garment with a square or round yoke, fine vertical pleats, and flared open sleeves; shorter Roman cottas often carry modest hem lace."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-braun-surp"]
+as_of = 1962-06-23
+
+[[claims]]
+id = "clm-surplice-03-liturgical-use"
+kind = "liturgical-use"
+text = "Worn by all servers and the master of ceremonies at every Mass, and by priests beneath a stole or cope for Benediction, Asperges, baptisms, and funerals."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-ce-surp", "src-fort-surp"]
+as_of = 1962-06-23
+
+[[claims]]
+id = "clm-surplice-04-ceremonial-presence"
+kind = "ceremonial-presence"
+text = "Universal choir and ministerial vestment of the 1962 Roman Rite; never worn over an alb or replaced by an alb for lay servers."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-fort-surp"]
+as_of = 1962-06-23
+
+[[sources]]
+id = "src-ce-surp"
+binding = "edition.catholic-church.caeremoniale-episcoporum.marietti-third-after-typical-1948"
+locus = "Caeremoniale Episcoporum I, c. 11"
+role = "ceremonial-book"
+verification_state = "claim-verified"
+checked_on = 2026-12-03
+
+[[sources]]
+id = "src-braun-surp"
+binding = "edition.joseph-braun.die-liturgische-gewandung.herder-1907"
+locus = "ch. I (Das Superpelliceum)"
+role = "specialist-secondary"
+verification_state = "claim-verified"
+checked_on = 2026-12-03
+
+[[sources]]
+id = "src-fort-surp"
+binding = "edition.adrian-fortescue.ceremonies-of-the-roman-rite-described.twelfth-revised-1962"
+locus = "Part I, ch. III (The Surplice)"
+role = "ceremonial-book"
+verification_state = "claim-verified"
+checked_on = 2026-12-03
+
+[[artwork]]
+id = "art-11-sacred-ministers-vesture"
+view = "comparison"
+asset = "shared/artwork/graphite/rsd-art-11-sacred-ministers-vesture.png"
+review_state = "approved"
+depicts = ["obj-dalmatic", "obj-tunicle", "obj-cassock", "obj-surplice"]
+scale_mode = "not-to-common-scale"
+render_owner = "obj-dalmatic"
+
+[[audience_note]]
+audience = "altar-server"
+text = "Check that the surplice is clean and ironed, and keep its wide sleeves tucked back when lighting candles or carrying torches."
+claim_ids = ["clm-surplice-02-appearance"]
+
+[[audience_note]]
+audience = "sacristan"
+text = "Launder and press surplices regularly; keep separate clean cottas for visiting clergy and the master of ceremonies."
+claim_ids = ["clm-surplice-04-ceremonial-presence"]
+
+[[audience_note]]
+audience = "general-reader"
+text = "Unlike the full-length belted alb worn for offering Mass, this shorter, wide-sleeved white linen vestment is worn freely over the cassock by servers and choir clergy."
+claim_ids = ["clm-surplice-03-liturgical-use"]

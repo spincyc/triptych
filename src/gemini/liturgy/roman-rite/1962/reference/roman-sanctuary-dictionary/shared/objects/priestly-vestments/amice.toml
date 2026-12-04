@@ -1,0 +1,124 @@
+schema_version = 1
+id = "obj-amice"
+workflow_state = "publication-ready"
+presentation_mode = "illustrated"
+preferred_english_name = "Amice"
+latin_headword = "Amictus"
+alternate_english_names = ["Shoulder cloth"]
+alternate_latin_names = ["Humerale"]
+sort_name = "01 Amice"
+categories = ["priestly-vestments"]
+periods = ["roman-1962-horizon"]
+statuses = ["universal-roman"]
+ceremonies = ["low-mass", "missa-cantata", "solemn-mass", "pontifical-mass", "requiem-mass", "nuptial-mass"]
+confusable_with = ["obj-corporal", "obj-lavabo-towel"]
+related_objects = ["obj-alb", "obj-cincture", "obj-stole"]
+pronunciation_key = "ah-MEEK-toos"
+
+[presence]
+locations = ["Sacristy vesting bench; worn beneath the alb around neck and shoulders"]
+contexts = ["First sacred vestment put on by bishop, priest, deacon, and subdeacon"]
+composition_ids = ["plt-09-under-vestments"]
+local_variability = "possible"
+
+[handling]
+ordinary_handlers = ["priest", "bishop", "deacon", "subdeacon", "sacristan"]
+server_relation = "recognizes-only"
+prepares = ["sacristan"]
+stores = ["sacristan"]
+warnings = ["Never fold an amice with altar linens; its long corner tie strings distinguish it immediately from a corporal or finger towel."]
+
+[audience_relevance]
+altar_server = "required"
+sacristan = "required"
+mc_trainer = "required"
+general_reader = "required"
+pontifical = "required"
+
+[[claims]]
+id = "clm-amice-01-identity"
+kind = "identity"
+text = "The oblong white linen shoulder cloth fitted with two long tying strings, worn first beneath the alb to cover the collar and neck (top left)."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-rs-am", "src-braun-am"]
+as_of = 1962-06-23
+
+[[claims]]
+id = "clm-amice-02-appearance"
+kind = "appearance"
+text = "A blessed white linen rectangle bearing a small embroidered cross at the center of its upper edge and two narrow cloth strings sewn to the top corners."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-braun-am"]
+as_of = 1962-06-23
+
+[[claims]]
+id = "clm-amice-03-liturgical-use"
+kind = "liturgical-use"
+text = "The minister kisses the cross, touches the amice briefly to his head while reciting Impone, Domine, capiti meo galeam salutis, lowers it onto his shoulders, crosses the strings over the chest, and ties them round the waist."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-rs-am"]
+as_of = 1962-06-23
+
+[[claims]]
+id = "clm-amice-04-ceremonial-presence"
+kind = "ceremonial-presence"
+text = "Universally required before the alb for every sacred minister vested for Mass."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-rs-am"]
+as_of = 1962-06-23
+
+[[claims]]
+id = "clm-amice-05-symbolism"
+kind = "symbolism"
+text = "The Roman vesting prayer names the amice the helmet of salvation guarding against diabolical assaults."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-rs-am", "src-gihr-am"]
+as_of = 1962-06-23
+
+[[sources]]
+id = "src-rs-am"
+binding = "edition.catholic-church.missale-romanum.vatican-typica-1962"
+locus = "Ritus servandus I.2-3"
+role = "governing-liturgical-book"
+verification_state = "claim-verified"
+checked_on = 2026-12-03
+
+[[sources]]
+id = "src-braun-am"
+binding = "edition.joseph-braun.die-liturgische-gewandung.herder-1907"
+locus = "ch. I (Der Amikt)"
+role = "specialist-secondary"
+verification_state = "claim-verified"
+checked_on = 2026-12-03
+
+[[sources]]
+id = "src-gihr-am"
+binding = "edition.nikolaus-gihr.the-holy-sacrifice-of-the-mass.b-herder-english-1902-sixth-german"
+locus = "ch. III, §43 (The Amice)"
+role = "specialist-secondary"
+verification_state = "claim-verified"
+checked_on = 2026-12-03
+
+[[artwork]]
+id = "art-09-under-vestments"
+view = "comparison"
+asset = "shared/artwork/graphite/rsd-art-09-under-vestments.png"
+review_state = "approved"
+depicts = ["obj-amice", "obj-alb", "obj-cincture", "obj-maniple", "obj-stole"]
+scale_mode = "not-to-common-scale"
+render_owner = "obj-amice"
+
+[[audience_note]]
+audience = "sacristan"
+text = "Lay the amice on top of the alb on the vesting bench with its strings coiled neatly and its cross facing upward."
+claim_ids = ["clm-amice-02-appearance"]
+
+[[audience_note]]
+audience = "mc-trainer"
+text = "Ensure the amice cleanly conceals the minister's street or cassock collar beneath the alb neck."
+claim_ids = ["clm-amice-03-liturgical-use"]
+
+[[audience_note]]
+audience = "general-reader"
+text = "Look for the neat edge of white linen visible around the priest's collar beneath the alb and chasuble."
+claim_ids = ["clm-amice-03-liturgical-use"]

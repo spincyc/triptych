@@ -1,0 +1,39 @@
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[document]
+type = "liturgy-reference-v1"
+
+[document.main]
+pdftitle = "The Word Made Flesh: A Handbook for Christmas Time in the Postconciliar Roman Rite"
+pdfsubject = "A seasonal handbook for Christmas Time in the Postconciliar Roman Rite (United States), from Evening Prayer I of the Nativity of the Lord through the Feast of the Baptism of the Lord: the theology of the Incarnation and manifestation; historical development from fourth-century Rome and Egypt through Vatican II and the third typical edition; Mass, the Liturgy of the Hours, the domestic church, and current canon law; the four Masses of Christmas, the Octave and Companions of Christ, the Holy Family across Cycles A, B, and C, Mary the Holy Mother of God, the days of early January and the universal Second Sunday after the Nativity, the Epiphany in its universal and United States observances, the weekdays after Epiphany, the Baptism of the Lord, and the handoff into Ordinary Time; with an evergreen daily course, verified public-domain prayers and hymns, scope appendix, and references."
+pdfkeywords = "Christmas Time, Nativity of the Lord, Holy Family, Mary Mother of God, Epiphany, Baptism of the Lord, Postconciliar Roman Rite, Roman Missal, Lectionary for Mass, Liturgy of the Hours, Church Fathers"
+title-style = "series-detail"
+series-line = "A Triptych Seasonal Handbook"
+title = "The Word Made Flesh"
+subtitle = "A Handbook for Christmas Time in the Postconciliar Roman Rite"
+title-detail = '''\textit{Missale Romanum} (Third Typical Edition) and \textit{The Roman Missal} (U.S., 2011)\\[0.35em]
+with the United States \textit{Lectionary for Mass} and \textit{Liturgy of the Hours}'''
+title-notice = '''For your parish's Mass times, local calendar notices, and diocesan
+particulars, consult your diocese and parish bulletin; controlling books,
+copyright boundaries, and current Church law are listed at the close.'''
+body = [
+  "sections/01-entering-christmas-time",
+  "sections/02-mystery-of-incarnation-and-manifestation",
+  "sections/03-history-from-rome-to-third-edition",
+  "sections/04-mass-hours-home-and-law",
+  "sections/05-four-masses-of-the-nativity",
+  "sections/06-octave-and-companions-of-christ",
+  "sections/07-holy-family",
+  "sections/08-mary-mother-of-god",
+  "sections/09-days-before-epiphany-and-second-sunday",
+  "sections/10-epiphany-of-the-lord",
+  "sections/11-after-epiphany-and-baptism-of-the-lord",
+]
+apparatus = [
+  "sections/90-daily-course",
+  "sections/92-received-prayers",
+  { source = "sections/95-about-this-book", roles = ["scope-appendix"] },
+  { source = "sections/99-references", roles = ["references"] },
+]

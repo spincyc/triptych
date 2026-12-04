@@ -1,0 +1,118 @@
+schema_version = 1
+id = "obj-credence-table"
+workflow_state = "publication-ready"
+presentation_mode = "illustrated"
+preferred_english_name = "Credence Table"
+latin_headword = "Abacus seu credentia"
+alternate_english_names = ["Credence", "Side table"]
+alternate_latin_names = ["Mensula", "Credentia"]
+sort_name = "05 Credence Table"
+categories = ["church-and-sanctuary"]
+periods = ["roman-1962-horizon"]
+statuses = ["universal-roman"]
+ceremonies = ["low-mass", "missa-cantata", "solemn-mass", "pontifical-mass", "requiem-mass"]
+related_objects = ["obj-cruets-and-lavabo-dish", "obj-lavabo-towel", "obj-communion-paten", "obj-chalice"]
+
+[presence]
+locations = ["Epistle (right) side of the sanctuary near the wall"]
+contexts = ["Staging table for cruets, lavabo, bells, and Solemn Mass chalice"]
+composition_ids = ["plt-03-sanctuary-furnishings"]
+local_variability = "possible"
+
+[handling]
+ordinary_handlers = ["sacristan", "acolyte", "subdeacon", "master-of-ceremonies"]
+server_relation = "handles"
+prepares = ["sacristan", "acolyte"]
+warnings = ["Keep the credence cloth clean and uncluttered so hot or fragile vessels cannot be knocked over during Offertory transfers."]
+
+[audience_relevance]
+altar_server = "required"
+sacristan = "required"
+mc_trainer = "required"
+general_reader = "required"
+pontifical = "required"
+
+[[claims]]
+id = "clm-credence-table-01-identity"
+kind = "identity"
+text = "The linen-covered side table set on the Epistle side of the sanctuary to hold objects needed during Mass (top left)."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-rg-cred", "src-fort-cred"]
+as_of = 1962-06-23
+
+[[claims]]
+id = "clm-credence-table-02-appearance"
+kind = "appearance"
+text = "A rectangular wooden table dressed in a white linen cloth—reaching the floor at Solemn and Pontifical Masses, covering the top and hanging partway at Low Mass."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-ce-cred", "src-fort-cred"]
+as_of = 1962-06-23
+
+[[claims]]
+id = "clm-credence-table-03-liturgical-use"
+kind = "liturgical-use"
+text = "Holds the wine and water cruets, lavabo dish and finger towel, Communion paten, altar bell, and at Solemn Mass the prepared chalice and humeral veil."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-rg-cred", "src-fort-cred"]
+as_of = 1962-06-23
+
+[[claims]]
+id = "clm-credence-table-04-ceremonial-presence"
+kind = "ceremonial-presence"
+text = "Required at the Epistle side of the altar whenever Mass is celebrated; enlarged for Pontifical Mass."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-rg-cred", "src-ce-cred"]
+as_of = 1962-06-23
+
+[[sources]]
+id = "src-rg-cred"
+binding = "passage.catholic-church.missale-romanum.vatican-typica-1962.rubricae-generales-offertory-lavabo-articles"
+locus = "Rubricae generales 528"
+role = "governing-liturgical-book"
+verification_state = "claim-verified"
+checked_on = 2026-12-03
+
+[[sources]]
+id = "src-ce-cred"
+binding = "edition.catholic-church.caeremoniale-episcoporum.marietti-third-after-typical-1948"
+locus = "Caeremoniale Episcoporum I, c. 12"
+role = "ceremonial-book"
+verification_state = "claim-verified"
+checked_on = 2026-12-03
+
+[[sources]]
+id = "src-fort-cred"
+binding = "edition.adrian-fortescue.ceremonies-of-the-roman-rite-described.twelfth-revised-1962"
+locus = "Part I, ch. II (The Credence)"
+role = "ceremonial-book"
+verification_state = "claim-verified"
+checked_on = 2026-12-03
+
+[[artwork]]
+id = "art-03-sanctuary-furnishings"
+view = "comparison"
+asset = "shared/artwork/graphite/rsd-art-03-sanctuary-furnishings.png"
+review_state = "approved"
+depicts = ["obj-credence-table", "obj-sedilia", "obj-communion-rail"]
+scale_mode = "not-to-common-scale"
+render_owner = "obj-credence-table"
+
+[[audience_note]]
+audience = "altar-server"
+text = "Return the cruets, basin, and towel cleanly to the credence after both the Offertory and the ablutions."
+claim_ids = ["clm-credence-table-03-liturgical-use"]
+
+[[audience_note]]
+audience = "sacristan"
+text = "Inspect the credence five minutes before Mass: wine and water cruets filled, dish and clean towel set, humeral veil laid ready for Solemn Mass."
+claim_ids = ["clm-credence-table-04-ceremonial-presence"]
+
+[[audience_note]]
+audience = "mc-trainer"
+text = "Position acolytes clearly beside the credence so cruet and lavabo handoffs stay smooth and silent."
+claim_ids = ["clm-credence-table-03-liturgical-use"]
+
+[[audience_note]]
+audience = "general-reader"
+text = "At Solemn Mass the veiled chalice waits here under the humeral veil until the Offertory procession carries it up to the altar."
+claim_ids = ["clm-credence-table-03-liturgical-use"]
