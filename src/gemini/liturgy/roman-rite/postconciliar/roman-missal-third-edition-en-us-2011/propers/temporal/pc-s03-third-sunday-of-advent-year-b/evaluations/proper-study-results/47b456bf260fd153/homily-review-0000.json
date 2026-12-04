@@ -1,0 +1,291 @@
+{
+  "disposition": "CHANGES_REQUIRED",
+  "findings": [
+    {
+      "id": "HOM-001",
+      "location": "sections/homily/10-homily.tex L23 (P12); upstream origin in sections/10-opening.tex L6, sections/60-lane-vigilant-joy.tex L32, and sections/synthesis/40-commentary.tex L66",
+      "problem": "The spoken homily tells the parish assembly that at Communion the Church 'bids the fainthearted, \"Take courage, and fear not,\" for the Lord brings just recompense and \"God himself will come and will save you.\"' This attributes a recompense clause drawn from the full biblical verse Isa. 35:4 ('behold your God will bring the revenge of recompense') directly to the Communion Antiphon (Dicite: Pusillanimes), inheriting an upstream error already stated in the expansive study (sections/10-opening.tex L6: 'close its Communion chant with a promise of recompense addressed to the fearful'; sections/60-lane-vigilant-joy.tex L32: 'At Communion, the antiphon addresses the pusillanimes (\"fainthearted\"; Isa. 35:4) and names the coming vindication plainly: \"Say to the fainthearted: Take courage, and fear not: behold your God will bring the revenge of recompense: God himself will come and will save you.\"') and the concise study (sections/synthesis/40-commentary.tex L66: 'At Communion, Dicite: Pusillanimes (Isa. 35:4) promises the fainthearted \"the revenge of recompense\"'). As the shared Missal owner and leaf records explicitly disclose (shared/formularies/pc-s03-third-sunday-of-advent/propers/verified.md \u00a7\u00a72, 4; sections/20-appointed-texts.tex L104; sections/homily/90-note.tex L21), the modern 2002/2008/2011 Missal wording of Dicite: Pusillanimes has not been directly collated offline; moreover, every locally bound Roman witness to the shared Communion Antiphon \u2014 Dom Prosper Gu\u00e9ranger (The Liturgical Year, Vol. 1, p. 214: 'Dicite: Pusillanimes, confortamini et nolite timere: ecce Deus noster veniet, et salvabit nos') and Blessed Alfredo Ildefonso Schuster (The Sacramentary, Vol. 1, pp. 328-329) \u2014 omits the 'revenge of recompense' (ultionem adducet retributionis) clause altogether. All controlling evidence is already bound on disk, so no fresh research sweep is required, but claiming across the study, concise study, and spoken homily that the Communion Antiphon itself declares recompense misstates the liturgical text and breaches the open-collation boundary.",
+      "repair_target": "study",
+      "required_result": "In sections/10-opening.tex L6 and sections/60-lane-vigilant-joy.tex L32 (and subsequently in sections/synthesis/40-commentary.tex L66 and sections/homily/10-homily.tex L23), stop attributing 'the revenge of recompense' / 'just recompense' to the Communion Antiphon Dicite: Pusillanimes itself. Keep the uncollated Communion Antiphon bounded to its verified address to the fainthearted ('Take courage, and fear not' and 'God himself will come and will save you', noting in the study/synthesis that bound Roman witnesses of Dicite: Pusillanimes in Gu\u00e9ranger p. 214 and Schuster pp. 328-329 omit the middle clause of Isa. 35:4), and treat the 'revenge of recompense' / judgment clause strictly as part of the wider underlying biblical verse Isa. 35:4 where Jerome and Aquinas expound it. In sections/homily/10-homily.tex L23, remove 'for the Lord brings just recompense and ' so the sentence preaches cleanly: 'She bids the fainthearted, \"Take courage, and fear not,\" for \"God himself will come and will save you.\"'",
+      "severity": "blocking"
+    },
+    {
+      "id": "HOM-002",
+      "location": "sections/homily/10-homily.tex L9 (P5) and sections/homily/90-note.tex L15",
+      "problem": "Paragraph 5 contains two concrete exegetical misstatements at the homily's decisive First Reading turn on Isa. 61:1-2a, 10-11. First, 'In today's first reading, Isaiah stops mid-sentence' attributes the Lectionary's deliberate verse cut to the prophet Isaiah, and two sentences later the paragraph contradicts itself by calling the omitted clause 'Isaiah's next words, \"and the day of vengeance of our God.\"' Isaiah 61:2 does not stop mid-sentence; today's first reading (the Church's Lectionary, echoing Jesus in the Nazareth synagogue in Luke 4:19) stops mid-sentence, as the companion study accurately states (sections/30-detailed-commentary.tex L22; sections/60-lane-vigilant-joy.tex L10). Second, 'the reading jumps to the Church rejoicing in garments of salvation Christ placed upon her' states St. Jerome's and St. Thomas Aquinas's allegorical identification of the speaker in Isa. 61:10 as though it were the literal wording of Isaiah's text, skipping what Isa. 61:10 actually says (a speaker rejoicing like a bridegroom and bride in 'the garments of salvation'). In addition, sections/homily/90-note.tex L15 loosely attaches 'stopping mid-sentence' to 'the Son' inside the Isa. 61:1-2a parenthetical rather than to the Lectionary's reading.",
+      "repair_target": "homily",
+      "required_result": "Rewrite sections/homily/10-homily.tex L9 so that today's first reading (not Isaiah) is the actor that stops mid-sentence before 'and the day of vengeance of our God,' and so the listener hears what Isa. 61:10 literally presents before its ecclesial identification with the Church clothed by Christ. Plain rewrite: 'Today's first reading stops mid-sentence in Isaiah. His anointed herald brings good news to the meek, heals the contrite of heart, frees captives, and proclaims \"the acceptable year of the Lord.\" Leaving aside Isaiah's next words, \"and the day of vengeance of our God,\" the reading jumps ahead to a joyful voice clothed in \"the garments of salvation\" \u2014 the Church answering Christ in the grace he has placed upon her.' Clarify sections/homily/90-note.tex L15 so it states that the Lectionary stops Isa. 61:1-2a mid-sentence at 'the acceptable year of the Lord' before 'the day of vengeance.'",
+      "severity": "blocking"
+    },
+    {
+      "id": "HOM-003",
+      "location": "sections/homily/90-note.tex L11, L19, L27, and L37",
+      "problem": "The terminal source-and-delivery note and References contain two verified exact-locus errors. First, L19 states that the spoken homily's quotation 'Blessed are they that mourn' follows the Challoner Douay-Rheims translation, and L27 (References) cites 'Matt. 5:4' under both The Holy Bible, Douay-Rheims Version (Challoner revision) and Biblia Sacra juxta Vulgatam Clementinam ('for the same passages'), while L11 likewise cites bare 'Matt. 5:4.' Checked directly in the tracked Douay-Rheims and Sixto-Clementine Vulgate 47-matthew.tsv files, Matt. 5:4 is 'Blessed are the meek: for they shall possess the land' (Beati mites), whereas 'Blessed are they that mourn' (Beati qui lugent) is Matt. 5:5 (numbered Matt. 5:4 in Greek/modern editions and NPNF 1-13). Citing bare Matt. 5:4 for Douay-Rheims and the Clementine Vulgate sends a reader to the wrong beatitude. Second, sections/homily/10-homily.tex L9 states that 'Elijah belongs to his final coming in fire,' but 90-note.tex L11 cites only St. Augustine, Tractate IV, \u00a7\u00a75-6 (and L37 cites \u00a7\u00a75-7, 9). Checked directly in NPNF 1-7 (ccel-text-266502c9), Tractate IV \u00a7\u00a75-6 discuss the two heralds and two advents with no mention of fire; the fire preceding the manifest Judge ('A fire shall go before Him, and round about Him a strong tempest') appears in Tractate IV, \u00a72 (as both companion studies accurately cite in sections/60-lane-vigilant-joy.tex L14 and sections/synthesis/40-commentary.tex L38).",
+      "repair_target": "homily",
+      "required_result": "In sections/homily/90-note.tex L11 and L27, record the exact verse numbering for both traditions \u2014 e.g., 'Matt. 5:5 (Greek/modern 5:4)' in L27 under Douay-Rheims and the Sixto-Clementine Vulgate, and 'Matt. 5:4 (Vg./Douay-Rheims 5:5)' in L11 beside Chrysostom \u2014 so no reader is sent to the wrong beatitude. In sections/homily/90-note.tex L11 and L37, restore \u00a72 to St. Augustine's Tractate IV citations ('Tractate IV, \u00a7\u00a72, 5-6' in L11; 'Tractate IV, \u00a7\u00a72, 5-7, 9' in L37) to cover the 'coming in fire' claim in 10-homily.tex L9.",
+      "severity": "blocking"
+    },
+    {
+      "id": "HOM-004",
+      "location": "sections/homily/10-homily.tex L5 (P3), L15 (P8), L17 (P9), L21 (P11), and L25 (P13)",
+      "problem": "A recurring pattern of compressed patristic stacking, cryptic or unframed imagery, broken paragraph unity, and dangling modifiers weakens single-hearing oral clarity across the spoken body (guidance/liturgy/propers-three-documents.md: 'Write for one hearing: a sentence carries one idea a listener can hold, and a paragraph one step'; guidance/editorial.md: 'Say what the texts say, plainly' and 'Write to the reader with gravity and wonder'). Specifically: (1) P8 (L15) packs four distinct patristic metaphors into one 114-word paragraph \u2014 the Levirate sandal/Bridegroom custom, voice fading before Word, courtroom herald reversing 'Go away' to 'Come,' and Gregory's dust-in-the-wind epigram \u2014 leaving the Levirate line cryptic on one hearing ('the custom where loosing a kinsman's sandal claimed the bride' omits the essential step from Gregory Homily 7 \u00a73 that a kinsman declined the marriage and the bridegroom loosed his sandal, and revisits the sandal strap five paragraphs after P3's unrelated Incarnation reading without a bridge) and ending abruptly on a disconnected maxim closer ('Without humility to guard virtue, gathering good deeds is carrying dust into the wind.') with no transition from the courtroom herald; (2) P3 (L5) asserts Gregory's allegorical reading of John 1:27 as self-evident ('Sandals are cut from dead animal skin, a plain sign of the mortal flesh the eternal God assumed') rather than introducing it as a traditional patristic sign, which jars on first hearing and compounds the later shift in P8; (3) P11 (L21) announces 'Two habits snuff it out' (neglecting mercy to the poor; returning an insult across two open doors) and then abruptly bolts a third, unrelated precept from 1 Thess. 5:20-22 onto the end ('Nor should false voices breed cynicism; test every claim...') without ever mentioning the Second Reading's call not to despise prophecies; and (4) two dangling modifiers blur read-aloud syntax at key points \u2014 P9 (L17) 'Like Job blessing God in ruin, gratitude keeps bitterness from turning injury into sin' (where 'Like Job' modifies 'gratitude', at the tail of a 128-word paragraph already compressing Phil. 4:4-5, Matt. 5:5/Luke 6:25, and 1 Thess. 5:17-18) and P13 (L25) 'Let people meet measured forbearance in you, stepping out of the center so Christ can be recognized' (where 'stepping' grammatically attaches to 'people' or 'forbearance' instead of the second-person listener).",
+      "repair_target": "homily",
+      "required_result": "Revise P3, P8, P9, P11, and P13 for single-hearing oral clarity, one clear step per paragraph, and clean read-aloud grammar while keeping the spoken homily within its 10-12-minute pace range (and updating the exact word/paragraph count and pace estimate in 90-note.tex L5 and research/production-review.md). Concrete plain rewrites illustrating the required standard: (a) P3 (L5): 'The Fathers saw in that sandal, cut from dead animal skin, an image of the mortal flesh the eternal God assumed, and in its strap the knot binding Godhead and humanity in one Person \u2014 a mystery even the Baptist cannot untie.'; (b) P8 (L15): separate or pare the four-image pileup so the voice-and-herald movement stands cleanly as one step without a tacked-on closing maxim (and if keeping the Levirate Bridegroom image, supply the missing refusal clause and bridge from P3, or fold Gregory's humility point cleanly into the transition) \u2014 e.g., 'Pressed to name himself, John answers simply that he is a voice crying in the wilderness. A voice carries a word to the ear and fades once the word enters the heart. Even as a herald, John reverses courtroom custom: an earthly herald tells crowds to stand back from the judge, but John calls sinners to draw near to the lowly Judge while mercy stands open, so they need not fear him as exalted Judge.'; (c) P9 (L17): fix the dangling modifier (e.g., 'When you bless God amid loss as Job did, gratitude keeps bitterness from turning injury into sin.') and let Phil. 4:4-5 and 1 Thess. 5:17-18 breathe without crowding; (d) P11 (L21): keep the 'Two habits snuff it out' paragraph focused on almsgiving and shutting the door of the mouth, and give 1 Thess. 5:20-22 its own brief, clear anchor naming Paul's warning not to despise prophecies; (e) P13 (L25): fix the dangling participle to an explicit second-person imperative \u2014 'Let people meet measured forbearance in you, and step out of the center so Christ can be recognized, just as John stepped aside at the Jordan.'",
+      "severity": "blocking"
+    },
+    {
+      "id": "HOM-005",
+      "location": "sections/homily/10-homily.tex L3 (P2), L13 (P7), and L19 (P10)",
+      "problem": "Three isolated phrasing and precision roughnesses remain in the spoken body: (1) P2 (L3) opens with a text-as-actor verb ('Today's Gospel unsettles that assumption beside the Jordan') and closes with an antithesis ('John does not point down an empty road toward an absent king; he points into the crowd beside them') that restates the preceding sentence ('someone already stands in their midst whom they do not know') while closely echoing the First Sunday of Advent Year B homily (pc-s01 L13: 'Waiting in Advent is not staring down an empty road for an absent king'); (2) P7 (L13) says 'The Gospel opens plainly: \"He was not the light, but was to give testimony of the light\"' when that line is v. 8, the third sentence of today's Gospel opening (John 1:6-8); and (3) P10 (L19) says 'Paul closes that letter by praying...' and 'Paul ends without boasting...' when 1 Thess. 5:23-24 closes today's reading and the body of the letter before vv. 25-28.",
+      "required_result": "While revising 10-homily.tex for the blocking findings, tighten these three phrases: replace P2's opening verb and trim or vary its restating closing antithesis (e.g., open 'Beside the Jordan, John meets that worry head-on' and stop after 'someone already stands in their midst whom they do not know' or connect directly without repeating pc-s01's empty-road image); write 'The Gospel's opening lines tell us plainly' in P7; and write 'Near the close of that letter, Paul prays...' and 'Paul ends today's reading without boasting...' in P10.",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 0,
+  "observations": [
+    {
+      "location": "sections/10-opening.tex L6, sections/30-detailed-commentary.tex L8, sections/60-lane-vigilant-joy.tex L22, sections/synthesis/30-themes.tex L9, and sections/synthesis/40-commentary.tex L52",
+      "note": "These upstream study and concise-study passages quote Douay-Rheims 'Blessed are they that mourn' beside bare 'Matt. 5:4' (Greek/modern/NPNF numbering) without noting that in Douay-Rheims and the Sixto-Clementine Vulgate Matt. 5:4 is 'Blessed are the meek' and 'Blessed are they that mourn' is Matt. 5:5; clarifying the Vulgate/Douay-Rheims verse number alongside the HOM-001 repair would keep biblical citations consistent across all three documents."
+    },
+    {
+      "location": "research/interpretations.md L13 and L122",
+      "note": "The upstream conflation of the uncollated Communion Antiphon Dicite: Pusillanimes with the full verse Isa. 35:4's 'revenge of recompense' (ultionem retributionis) first appears in research/interpretations.md L13 and L122 even though the bound Roman witnesses omitting that clause (Gu\u00e9ranger Vol. 1 p. 214; Schuster Vol. 1 pp. 328-329) and the open-collation boundary in shared/formularies/pc-s03-third-sunday-of-advent/propers/verified.md \u00a7\u00a72, 4 are already present in the research closure; study can repair its prose from those bound records without a new sweep, and any future research revision should align interpretations.md L13 and L122 with them."
+    }
+  ],
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "postconciliar",
+      "components": [
+        {
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "gospel-acclamation",
+            "gospel",
+            "prayer-over-the-offerings",
+            "preface-of-advent-i",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing-advent"
+          ],
+          "key": "homily-spoken",
+          "kind": "homily",
+          "path": "sections/homily/10-homily.tex"
+        },
+        {
+          "key": "homily-note",
+          "kind": "terminal-apparatus",
+          "path": "sections/homily/90-note.tex"
+        }
+      ],
+      "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b",
+      "element_keys": [
+        "entrance-antiphon",
+        "collect",
+        "first-reading",
+        "responsorial-psalm",
+        "second-reading",
+        "gospel-acclamation",
+        "gospel",
+        "prayer-over-the-offerings",
+        "preface-of-advent-i",
+        "communion-antiphon",
+        "prayer-after-communion",
+        "solemn-blessing-advent"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "Athanasius of Alexandria",
+            "Cyril of Alexandria",
+            "Irenaeus of Lyons",
+            "Cyril of Jerusalem",
+            "Basil of Caesarea",
+            "Ambrose of Milan",
+            "Bede",
+            "Gregory the Great",
+            "Thomas Aquinas",
+            "Bonaventure",
+            "Jerome",
+            "John Chrysostom",
+            "Alfredo Ildefonso Schuster"
+          ],
+          "carrying_authors": [
+            "Athanasius of Alexandria",
+            "Cyril of Alexandria",
+            "Irenaeus of Lyons",
+            "Cyril of Jerusalem"
+          ],
+          "component_keys": [
+            "lane-anointed-word"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "gospel-acclamation",
+            "gospel",
+            "prayer-over-the-offerings",
+            "preface-of-advent-i",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing-advent"
+          ],
+          "key": "anointed-word-indwelling-spirit",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "authors": [
+            "Augustine of Hippo",
+            "Gregory the Great",
+            "Ambrose of Milan",
+            "Bonaventure",
+            "Jerome",
+            "Bede",
+            "Cyril of Alexandria",
+            "Thomas Aquinas",
+            "John Chrysostom",
+            "William Durandus"
+          ],
+          "carrying_authors": [
+            "Augustine of Hippo",
+            "Gregory the Great",
+            "Ambrose of Milan",
+            "Bonaventure"
+          ],
+          "component_keys": [
+            "lane-humble-witness"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "gospel-acclamation",
+            "gospel",
+            "prayer-over-the-offerings",
+            "preface-of-advent-i",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing-advent"
+          ],
+          "key": "humble-handmaid-transparent-witness",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "authors": [
+            "John Chrysostom",
+            "Jerome",
+            "Thomas Aquinas",
+            "Augustine of Hippo",
+            "Gregory the Great",
+            "Bonaventure",
+            "Bede",
+            "Cyril of Alexandria",
+            "William Durandus",
+            "Prosper Gu\u00e9ranger"
+          ],
+          "carrying_authors": [
+            "John Chrysostom",
+            "Jerome",
+            "Thomas Aquinas"
+          ],
+          "component_keys": [
+            "lane-vigilant-joy"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "gospel-acclamation",
+            "gospel",
+            "prayer-over-the-offerings",
+            "preface-of-advent-i",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing-advent"
+          ],
+          "key": "vigilant-joy-two-advents",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-chronology",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b",
+    "files": {
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/preamble.tex": "93c252c481a4938db4b70b9f09a0edeaa667a0db8bf94e643caa07e7f2b34619",
+      "src/common/propers-format.tex": "7fd57a91416b5e024011f781e2f124fa2fe07132fbec315abb6f5c0c323ceeec",
+      "src/common/propers-homily.tex": "bd8098dbbd899d7942bad73ffbe7f7dba30d63d59df363a81745a8f68125499b",
+      "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b/homily.tex": "3e8896446b86278c9510d4fa0fb19a375c51d72762683a2f837a2351582bc194",
+      "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b/sections/homily/10-homily.tex": "75e8dc809f3d4ea2044b80940e0588f1fa3f6a7eec1677b5d29d30f1df412ac8",
+      "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b/sections/homily/90-note.tex": "2799664bbc430428ba5591291f862a41fc8df2bcd85dfd1aa8359ab46a54fbb1"
+    },
+    "generation_provenance": {
+      "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "20",
+            "81d5ea24d5b46f918fcf703ca2c7f13dd9b7154fa34b674219fac23785449f64",
+            "47b456bf260fd153",
+            "7a0b8e4b853981e3ce87dfdff0df7392d145696c",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "provider": "gemini",
+    "review": "homily",
+    "schema": 1
+  },
+  "stage": "homily-review",
+  "summary": "Independent cold review of the Third Sunday of Advent, Year B homily (homily.tex, sections/homily/10-homily.tex, sections/homily/90-note.tex) checked continuously as spoken preaching for an adult parish assembly and verified directly on disk against Challoner Douay-Rheims and Sixto-Clementine Vulgate verse tables, all thirteen cited patristic, Doctoral, and liturgical primary witnesses (Athanasius, Basil, Cyril of Alexandria, Irenaeus, Cyril of Jerusalem, Bede, Gregory the Great, Thomas Aquinas, Ambrose, Augustine, Jerome, John Chrysostom, and Blessed Alfredo Ildefonso Schuster, plus Gu\u00e9ranger and Durandus on shared chants), the Verona Sacramentary, the shared Missal and leaf verification records, the reviewed companion studies, and the preceding First and Second Sundays of Advent Year B homilies. The homily's exegetical spine passes the text-substitution test, respects copyright limits on withheld Missal and Lectionary texts, avoids AI jargon and prohibited homiletic formulas, and matches its reported 1,495-word / 14-paragraph / 11.1-12.0-minute pace estimate (standing offline printed-book collation limits and the absence of a timed human delivery are truthfully disclosed). Four blocking defects require repair before acceptance: one upstream study-owned liturgical-text overclaim inherited into the homily (attributing the uncollated/omitted 'revenge of recompense' clause of Isa. 35:4 to the Communion Antiphon Dicite: Pusillanimes, contradicting bound Roman chant witnesses in Gu\u00e9ranger and Schuster) and three homily-owned defects (misstating Isa. 61:2a's Lectionary cut as Isaiah stopping mid-sentence and collapsing Isa. 61:10 into its ecclesial interpretation; two exact-locus errors in 90-note.tex on Douay-Rheims/Vulgate Matt. 5:4 vs. 5:5 and Augustine's dropped Tractate IV, \u00a72; and a recurring oral-clarity pattern of patristic stacking, cryptic/unframed imagery, broken paragraph unity, and dangling modifiers in 10-homily.tex), plus one non-blocking advisory."
+}

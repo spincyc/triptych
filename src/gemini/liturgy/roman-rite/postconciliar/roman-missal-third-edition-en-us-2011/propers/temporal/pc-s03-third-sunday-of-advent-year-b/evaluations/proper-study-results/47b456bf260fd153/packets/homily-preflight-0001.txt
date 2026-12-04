@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v20
+WORKFLOW_DIGEST: 81d5ea24d5b46f918fcf703ca2c7f13dd9b7154fa34b674219fac23785449f64
+RUN_ID: 47b456bf260fd153
+COMMIT: 7a0b8e4b853981e3ce87dfdff0df7392d145696c
+STAGE: homily-preflight
+ITERATION: 1
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"2026-12-13","proper":"liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b","provider":"gemini","research_handoff":"none"}
+DOCUMENT_ROOT: src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"HOM-005","location":"sections/homily/10-homily.tex L3 (P2), L13 (P7), and L19 (P10)","problem":"Three isolated phrasing and precision roughnesses remain in the spoken body: (1) P2 (L3) opens with a text-as-actor verb ('Today's Gospel unsettles that assumption beside the Jordan') and closes with an antithesis ('John does not point down an empty road toward an absent king; he points into the crowd beside them') that restates the preceding sentence ('someone already stands in their midst whom they do not know') while closely echoing the First Sunday of Advent Year B homily (pc-s01 L13: 'Waiting in Advent is not staring down an empty road for an absent king'); (2) P7 (L13) says 'The Gospel opens plainly: \"He was not the light, but was to give testimony of the light\"' when that line is v. 8, the third sentence of today's Gospel opening (John 1:6-8); and (3) P10 (L19) says 'Paul closes that letter by praying...' and 'Paul ends without boasting...' when 1 Thess. 5:23-24 closes today's reading and the body of the letter before vv. 25-28.","required_result":"While revising 10-homily.tex for the blocking findings, tighten these three phrases: replace P2's opening verb and trim or vary its restating closing antithesis (e.g., open 'Beside the Jordan, John meets that worry head-on' and stop after 'someone already stands in their midst whom they do not know' or connect directly without repeating pc-s01's empty-road image); write 'The Gospel's opening lines tell us plainly' in P7; and write 'Near the close of that letter, Paul prays...' and 'Paul ends today's reading without boasting...' in P10.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

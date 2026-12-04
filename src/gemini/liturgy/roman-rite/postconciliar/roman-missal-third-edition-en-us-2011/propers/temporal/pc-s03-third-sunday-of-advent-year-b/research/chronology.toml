@@ -331,9 +331,9 @@ key = "responsorial-psalm"
 name = "Responsorial Psalm"
 refs = ["Luke 1:46-48, 49-50, 53-54"]
 loci = ["Luke.1.46", "Luke.1.47", "Luke.1.48", "Luke.1.49", "Luke.1.50", "Luke.1.53", "Luke.1.54"]
-status = "composition-only"
+status = "dated"
 reason = ""
-publication_status = "composition-only"
+publication_status = "dated"
 publication_reason = ""
 
 [[elements.claims]]
@@ -432,6 +432,54 @@ locus = "Luke.1.54"
 inherited = true
 scope = "Luke"
 
+[[elements.claims]]
+relation = "narrated-event"
+subject = "life-of-christ.visitation"
+title = "Mary visits Elizabeth"
+label = "Before Jesus’ birth, during Elizabeth’s pregnancy"
+date = "Before Jesus’ birth, during Elizabeth’s pregnancy"
+precision = "relative"
+disposition = "preferred"
+answerability = "answerable"
+basis_class = "scripture"
+profile = "catholic-traditional-v1"
+sources = ["bible:douay-rheims:Luke.1.26", "bible:douay-rheims:Luke.1.36", "bible:douay-rheims:Luke.1.39", "bible:douay-rheims:Luke.1.41", "bible:douay-rheims:Luke.1.46", "bible:douay-rheims:Luke.1.56", "bible:douay-rheims:Luke.1.57"]
+
+[[elements.claims.reaches]]
+locus = "Luke.1.46"
+inherited = false
+scope = "Luke.1.39-56"
+
+[[elements.claims.reaches]]
+locus = "Luke.1.47"
+inherited = false
+scope = "Luke.1.39-56"
+
+[[elements.claims.reaches]]
+locus = "Luke.1.48"
+inherited = false
+scope = "Luke.1.39-56"
+
+[[elements.claims.reaches]]
+locus = "Luke.1.49"
+inherited = false
+scope = "Luke.1.39-56"
+
+[[elements.claims.reaches]]
+locus = "Luke.1.50"
+inherited = false
+scope = "Luke.1.39-56"
+
+[[elements.claims.reaches]]
+locus = "Luke.1.53"
+inherited = false
+scope = "Luke.1.39-56"
+
+[[elements.claims.reaches]]
+locus = "Luke.1.54"
+inherited = false
+scope = "Luke.1.39-56"
+
 [[elements.publication_claims]]
 relation = "composition"
 subject = "composition.gospel-of-luke"
@@ -527,6 +575,54 @@ scope = "Luke"
 locus = "Luke.1.54"
 inherited = true
 scope = "Luke"
+
+[[elements.publication_claims]]
+relation = "narrated-event"
+subject = "life-of-christ.visitation"
+title = "Mary visits Elizabeth"
+label = "Before Jesus’ birth, during Elizabeth’s pregnancy"
+date = "Before Jesus’ birth, during Elizabeth’s pregnancy"
+precision = "relative"
+disposition = "preferred"
+answerability = "answerable"
+basis_class = "scripture"
+profile = "catholic-traditional-v1"
+sources = ["bible:douay-rheims:Luke.1.26", "bible:douay-rheims:Luke.1.36", "bible:douay-rheims:Luke.1.39", "bible:douay-rheims:Luke.1.41", "bible:douay-rheims:Luke.1.46", "bible:douay-rheims:Luke.1.56", "bible:douay-rheims:Luke.1.57"]
+
+[[elements.publication_claims.reaches]]
+locus = "Luke.1.46"
+inherited = false
+scope = "Luke.1.39-56"
+
+[[elements.publication_claims.reaches]]
+locus = "Luke.1.47"
+inherited = false
+scope = "Luke.1.39-56"
+
+[[elements.publication_claims.reaches]]
+locus = "Luke.1.48"
+inherited = false
+scope = "Luke.1.39-56"
+
+[[elements.publication_claims.reaches]]
+locus = "Luke.1.49"
+inherited = false
+scope = "Luke.1.39-56"
+
+[[elements.publication_claims.reaches]]
+locus = "Luke.1.50"
+inherited = false
+scope = "Luke.1.39-56"
+
+[[elements.publication_claims.reaches]]
+locus = "Luke.1.53"
+inherited = false
+scope = "Luke.1.39-56"
+
+[[elements.publication_claims.reaches]]
+locus = "Luke.1.54"
+inherited = false
+scope = "Luke.1.39-56"
 
 [[elements]]
 key = "second-reading"
@@ -857,10 +953,10 @@ key = "gospel"
 name = "Gospel"
 refs = ["John 1:6-8, 19-28"]
 loci = ["John.1.6", "John.1.7", "John.1.8", "John.1.19", "John.1.20", "John.1.21", "John.1.22", "John.1.23", "John.1.24", "John.1.25", "John.1.26", "John.1.27", "John.1.28"]
-status = "composition-only"
+status = "dated"
 reason = ""
 publication_status = "composition-only"
-publication_reason = ""
+publication_reason = "Only assertions supported at every appointed locus are carried; locus-specific assertions were omitted (John.1.6=composition-only, John.1.7=composition-only, John.1.8=composition-only, John.1.19=dated, John.1.20=dated, John.1.21=dated, John.1.22=dated, John.1.23=dated, John.1.24=dated, John.1.25=dated, John.1.26=dated, John.1.27=dated, John.1.28=dated)."
 
 [[elements.claims]]
 relation = "composition"
@@ -1018,6 +1114,147 @@ locus = "John.1.8"
 inherited = true
 scope = "John"
 
+[[elements.claims]]
+relation = "final-formation"
+subject = "critical.gospel-of-john.final-editing"
+title = "Final editing of John"
+label = "probably between A.D. 90 and 100"
+date = "90 A.D. to 100 A.D."
+precision = "interval"
+disposition = "preferred"
+answerability = "answerable"
+basis_class = "catholic-critical"
+profile = "catholic-critical-v1"
+sources = ["artifact.united-states-conference-of-catholic-bishops.new-american-bible-revised-edition.2026-12-01-usccb-web.john-introduction-130f5e98"]
+
+[[elements.claims.reaches]]
+locus = "John.1.19"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.1.20"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.1.21"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.1.22"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.1.23"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.1.24"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.1.25"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.1.26"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.1.27"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.1.28"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.1.6"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.1.7"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.1.8"
+inherited = true
+scope = "John"
+
+[[elements.claims]]
+relation = "narrated-event"
+subject = "life-of-christ.embassy-of-the-jews-to-john-the-baptist"
+title = "The Jews send priests and Levites from Jerusalem to ask John the Baptist who he is"
+label = "derived A.D. 25-26 from December, A.U.C. 778 - Spring, 779"
+date = "25 A.D. to 26 A.D."
+precision = "interval"
+disposition = "preferred"
+answerability = "answerable"
+basis_class = "derived"
+profile = "catholic-traditional-v1"
+sources = ["bible:douay-rheims:John.1.19", "bible:douay-rheims:John.1.28", "bible:douay-rheims:John.1.29", "bible:douay-rheims:John.1.35", "artifact.catholic-encyclopedia.volume-8.new-york-1910.newadvent-08377a-f81e2c23-article-text"]
+
+[[elements.claims.reaches]]
+locus = "John.1.19"
+inherited = false
+scope = "John.1.19-28"
+
+[[elements.claims.reaches]]
+locus = "John.1.20"
+inherited = false
+scope = "John.1.19-28"
+
+[[elements.claims.reaches]]
+locus = "John.1.21"
+inherited = false
+scope = "John.1.19-28"
+
+[[elements.claims.reaches]]
+locus = "John.1.22"
+inherited = false
+scope = "John.1.19-28"
+
+[[elements.claims.reaches]]
+locus = "John.1.23"
+inherited = false
+scope = "John.1.19-28"
+
+[[elements.claims.reaches]]
+locus = "John.1.24"
+inherited = false
+scope = "John.1.19-28"
+
+[[elements.claims.reaches]]
+locus = "John.1.25"
+inherited = false
+scope = "John.1.19-28"
+
+[[elements.claims.reaches]]
+locus = "John.1.26"
+inherited = false
+scope = "John.1.19-28"
+
+[[elements.claims.reaches]]
+locus = "John.1.27"
+inherited = false
+scope = "John.1.19-28"
+
+[[elements.claims.reaches]]
+locus = "John.1.28"
+inherited = false
+scope = "John.1.19-28"
+
 [[elements.publication_claims]]
 relation = "composition"
 subject = "composition.gospel-of-john"
@@ -1108,6 +1345,84 @@ answerability = "answerable"
 basis_class = "traditional-catholic"
 profile = "catholic-traditional-v1"
 sources = ["artifact.catholic-encyclopedia.volume-8.new-york-1910.newadvent-08438a-7620a92c"]
+
+[[elements.publication_claims.reaches]]
+locus = "John.1.19"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.1.20"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.1.21"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.1.22"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.1.23"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.1.24"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.1.25"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.1.26"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.1.27"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.1.28"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.1.6"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.1.7"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.1.8"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims]]
+relation = "final-formation"
+subject = "critical.gospel-of-john.final-editing"
+title = "Final editing of John"
+label = "probably between A.D. 90 and 100"
+date = "90 A.D. to 100 A.D."
+precision = "interval"
+disposition = "preferred"
+answerability = "answerable"
+basis_class = "catholic-critical"
+profile = "catholic-critical-v1"
+sources = ["artifact.united-states-conference-of-catholic-bishops.new-american-bible-revised-edition.2026-12-01-usccb-web.john-introduction-130f5e98"]
 
 [[elements.publication_claims.reaches]]
 locus = "John.1.19"

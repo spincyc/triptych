@@ -1,0 +1,21 @@
+{
+  "artifact_path": "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b/research/scope.md",
+  "disposition": "PASS",
+  "finding_dispositions": [
+    {
+      "id": "STU-011",
+      "outcome": "repaired"
+    },
+    {
+      "id": "STU-012",
+      "outcome": "repaired"
+    },
+    {
+      "id": "STU-013",
+      "outcome": "repaired"
+    }
+  ],
+  "iteration": 6,
+  "stage": "research",
+  "summary": "Repaired the research-owned side of STU-011, STU-012, and STU-013 across research/scope.md, research/interpretations.md, research/source-bindings.toml, and research/source-dispositions.toml (with refreshed binding_sha256 digests for bindings 28, 32, and 46) after direct verification against primary bytes on disk (liber-04.wiki, pl-24-1865-djvu.txt, and Dessain 1857 Vol. 2 source.txt); left all study-owned files untouched for author-study iteration 2. Verified binding-digests, source-dispositions --mode source, check --phase research, tools/source-library validate, and proper-chronology record/annotations --presentation orientation-v3 --check all exit 0."
+}

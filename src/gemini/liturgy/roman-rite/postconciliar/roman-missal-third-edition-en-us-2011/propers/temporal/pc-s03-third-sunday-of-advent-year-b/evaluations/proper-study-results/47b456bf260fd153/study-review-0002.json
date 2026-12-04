@@ -1,0 +1,412 @@
+{
+  "disposition": "PASS",
+  "findings": [
+    {
+      "id": "STU-020",
+      "location": "sections/30-detailed-commentary.tex (line 24)",
+      "problem": "At the close of the Isa. 61:10-11 paragraph, the clause 'while Jerome notes that the Lord causes justice and praise to spring forth not before Israel alone, but \"before all the nations\" (coram universis gentibus), gathered into the Catholic Church' pairs Jerome's Vulgate lemma wording (coram universis gentibus, PL 24 OCR L43245) with 'gathered into the Catholic Church', whereas Jerome's own commentary sentence in PL 24 col. 627 (OCR L43370-43377) writes 'coram cunctis gentibus: nequaquam coram Israel... sed cunctis gentibus, quae in Ecclesia Domini congregantur' ('gathered in the Church of the Lord'). The substance is faithful to Jerome's universal ecclesial meaning and misleads no reader, so this is non-blocking, but using Jerome's own phrase ('the Church of the Lord') is more exact.",
+      "required_result": "If sections/30-detailed-commentary.tex is revisited, replace 'gathered into the Catholic Church' at line 24 with 'gathered in the Church of the Lord' (matching Jerome's 'in Ecclesia Domini congregantur', PL 24 col. 627).",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 2,
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "postconciliar",
+      "components": [
+        {
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "gospel-acclamation",
+            "gospel",
+            "prayer-over-the-offerings",
+            "preface-of-advent-i",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing-advent"
+          ],
+          "key": "opening",
+          "kind": "front-matter",
+          "path": "sections/10-opening.tex"
+        },
+        {
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "gospel-acclamation",
+            "gospel",
+            "prayer-over-the-offerings",
+            "preface-of-advent-i",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing-advent"
+          ],
+          "key": "appointed-text",
+          "kind": "appointed-text",
+          "path": "sections/20-appointed-texts.tex"
+        },
+        {
+          "depends_on": [
+            "appointed-text"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "gospel-acclamation",
+            "gospel",
+            "prayer-over-the-offerings",
+            "preface-of-advent-i",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing-advent"
+          ],
+          "key": "proper-treatment",
+          "kind": "proper-treatment",
+          "path": "sections/30-detailed-commentary.tex"
+        },
+        {
+          "depends_on": [
+            "proper-treatment"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "gospel-acclamation",
+            "gospel",
+            "prayer-over-the-offerings",
+            "preface-of-advent-i",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing-advent"
+          ],
+          "key": "lane-anointed-word",
+          "kind": "interpretive-lane",
+          "path": "sections/40-lane-anointed-word.tex"
+        },
+        {
+          "depends_on": [
+            "proper-treatment"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "gospel-acclamation",
+            "gospel",
+            "prayer-over-the-offerings",
+            "preface-of-advent-i",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing-advent"
+          ],
+          "key": "lane-humble-witness",
+          "kind": "interpretive-lane",
+          "path": "sections/50-lane-humble-witness.tex"
+        },
+        {
+          "depends_on": [
+            "proper-treatment"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "gospel-acclamation",
+            "gospel",
+            "prayer-over-the-offerings",
+            "preface-of-advent-i",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing-advent"
+          ],
+          "key": "lane-vigilant-joy",
+          "kind": "interpretive-lane",
+          "path": "sections/60-lane-vigilant-joy.tex"
+        },
+        {
+          "depends_on": [
+            "lane-anointed-word",
+            "lane-humble-witness",
+            "lane-vigilant-joy"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "gospel-acclamation",
+            "gospel",
+            "prayer-over-the-offerings",
+            "preface-of-advent-i",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing-advent"
+          ],
+          "key": "comparison",
+          "kind": "front-matter",
+          "path": "sections/70-comparison.tex"
+        },
+        {
+          "key": "chronology-appendix",
+          "kind": "terminal-apparatus",
+          "path": "generated/scriptural-date-location.tex",
+          "references": [
+            "research/chronology-annotations.tex",
+            "research/chronology-table.tex"
+          ]
+        },
+        {
+          "key": "liturgical-resolution",
+          "kind": "terminal-apparatus",
+          "path": "sections/80-liturgical-resolution.tex"
+        },
+        {
+          "key": "scope-qualifications",
+          "kind": "terminal-apparatus",
+          "path": "sections/90-scope.tex"
+        },
+        {
+          "key": "references",
+          "kind": "terminal-apparatus",
+          "path": "sections/95-references.tex"
+        }
+      ],
+      "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b",
+      "element_keys": [
+        "entrance-antiphon",
+        "collect",
+        "first-reading",
+        "responsorial-psalm",
+        "second-reading",
+        "gospel-acclamation",
+        "gospel",
+        "prayer-over-the-offerings",
+        "preface-of-advent-i",
+        "communion-antiphon",
+        "prayer-after-communion",
+        "solemn-blessing-advent"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "Athanasius of Alexandria",
+            "Cyril of Alexandria",
+            "Irenaeus of Lyons",
+            "Cyril of Jerusalem",
+            "Basil of Caesarea",
+            "Ambrose of Milan",
+            "Bede",
+            "Gregory the Great",
+            "Thomas Aquinas",
+            "Bonaventure",
+            "Jerome",
+            "John Chrysostom",
+            "Alfredo Ildefonso Schuster"
+          ],
+          "carrying_authors": [
+            "Athanasius of Alexandria",
+            "Cyril of Alexandria",
+            "Irenaeus of Lyons",
+            "Cyril of Jerusalem"
+          ],
+          "component_keys": [
+            "lane-anointed-word"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "gospel-acclamation",
+            "gospel",
+            "prayer-over-the-offerings",
+            "preface-of-advent-i",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing-advent"
+          ],
+          "key": "anointed-word-indwelling-spirit",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "authors": [
+            "Augustine of Hippo",
+            "Gregory the Great",
+            "Ambrose of Milan",
+            "Bonaventure",
+            "Jerome",
+            "Bede",
+            "Cyril of Alexandria",
+            "Thomas Aquinas",
+            "John Chrysostom",
+            "William Durandus"
+          ],
+          "carrying_authors": [
+            "Augustine of Hippo",
+            "Gregory the Great",
+            "Ambrose of Milan",
+            "Bonaventure"
+          ],
+          "component_keys": [
+            "lane-humble-witness"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "gospel-acclamation",
+            "gospel",
+            "prayer-over-the-offerings",
+            "preface-of-advent-i",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing-advent"
+          ],
+          "key": "humble-handmaid-transparent-witness",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "authors": [
+            "John Chrysostom",
+            "Jerome",
+            "Thomas Aquinas",
+            "Augustine of Hippo",
+            "Gregory the Great",
+            "Bonaventure",
+            "Bede",
+            "Cyril of Alexandria",
+            "William Durandus",
+            "Prosper Gu\u00e9ranger"
+          ],
+          "carrying_authors": [
+            "John Chrysostom",
+            "Jerome",
+            "Thomas Aquinas"
+          ],
+          "component_keys": [
+            "lane-vigilant-joy"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "gospel-acclamation",
+            "gospel",
+            "prayer-over-the-offerings",
+            "preface-of-advent-i",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing-advent"
+          ],
+          "key": "vigilant-joy-two-advents",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-chronology",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b",
+    "files": {
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/preamble.tex": "93c252c481a4938db4b70b9f09a0edeaa667a0db8bf94e643caa07e7f2b34619",
+      "src/common/propers-format.tex": "7fd57a91416b5e024011f781e2f124fa2fe07132fbec315abb6f5c0c323ceeec",
+      "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b/generated/scriptural-date-location.tex": "e781a573299e0f4cc871a2143851fd79c2e38f6129d93111fad8252b858c13b3",
+      "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b/main.tex": "ea804deaa1aea718efcdd0196838809d07b72db687600472f6634208c77e6450",
+      "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b/research/chronology-annotations.tex": "c51e31be79d31593cd4061ec9cac5215c89fa02d0a72e534fbd71a3a5302cb30",
+      "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b/research/chronology-table.tex": "6d5557b14ac6aa90252a147ae11b8e0f61b2fdcac2a95d318d5f2dc907bfc93f",
+      "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b/research/interpretations.md": "b513f823fc1b0a57cfc4cace0b71cc150208f260f59aff501463b799e450ce08",
+      "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b/research/scope.md": "683baa488442387ff296cedcf1c434389edcdcf4737c3e9d65f37e82e966d725",
+      "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b/research/source-bindings.toml": "03787044da48dd9c17e82044a31eaf0d72e8a6bbd410ea4e3533b6ae53898178",
+      "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b/sections/10-opening.tex": "3701fb10b7e93e71142663b99b29d67fde497884fe501354afc46b80173c79f6",
+      "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b/sections/20-appointed-texts.tex": "ea9648a9f9619b8f1286e272f880c2cc6e90ad97db278039f91aec1ff31b3833",
+      "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b/sections/30-detailed-commentary.tex": "fd37d79adc8712a51233721298993ebc46c9f0a591fb258cc37b063581421cad",
+      "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b/sections/40-lane-anointed-word.tex": "f51aae9e0b3d18fb124249ba863991c70959a4cddcaa0ad01be34f35021c3cac",
+      "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b/sections/50-lane-humble-witness.tex": "bdbdc1d9732929163ba264a0486bef100945e7b786a6e2a75ce195d9ddcf4762",
+      "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b/sections/60-lane-vigilant-joy.tex": "6443b5415adbbf7190e264194ddd586848e38b8d50a67bb27aa5ed34509c1f9b",
+      "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b/sections/70-comparison.tex": "b3ad58965386fe91f87becf93a3251d6528d79681ec77884b9b759109c916dfc",
+      "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b/sections/80-liturgical-resolution.tex": "a05a0fd6eccd75e832e4313308480d2fb14361295fb041eec76863c01a92d14a",
+      "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b/sections/90-scope.tex": "16585f5e16ac45155bff17997cdc64536fd5a9c7c64cc056e46a52360745cbec",
+      "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b/sections/95-references.tex": "cd3b557b23bdd3e6728286d8233d7b0d1732615e23a01eae6acc7c89cef13309"
+    },
+    "generation_provenance": {
+      "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "20",
+            "81d5ea24d5b46f918fcf703ca2c7f13dd9b7154fa34b674219fac23785449f64",
+            "47b456bf260fd153",
+            "7a0b8e4b853981e3ce87dfdff0df7392d145696c",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "provider": "gemini",
+    "review": "study",
+    "schema": 1
+  },
+  "stage": "study-review",
+  "summary": "Independent cold study review (iteration 2) of the Gemini postconciliar expansive study for the Third Sunday of Advent, Year B (src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b; main.tex, proper-components.toml, sections/10-opening.tex through sections/95-references.tex, and REVIEW_SCOPE research records): PASS with zero blocking findings and one minor lexical advisory (STU-020). All six iteration-1 blocking findings (STU-011 through STU-016) and all three prior advisories (STU-017 through STU-019) were verified directly against their underlying primary texts on disk and found cleanly repaired across research records and study prose without attribution drift: St. Ambrose's Expositio Evangelii secundum Lucam Book IV, \u00a745 (liber-04.wiki L47-53, Trinitatem coaeternam atque perfectam and oleo spiritali on Luke 4:18-19); St. Jerome's Commentary on Isaiah Book XVII, ch. 61 (PL 24 OCR L42965-42989, tunc ex parte completum sit / plenius esse complendum on Luke 4:21, removing the ch. 60 daily-in-the-Church bleed); St. Thomas Aquinas's Super Epistolam ad Philippenses ch. 4, lect. 1 (Dessain Vol. 2 p. 398, OCR L42195-42208, guarding against worldly pleasures, dissoluteness, and outward offense); St. Bonaventure's Commentary on John ch. 1, \u00a7\u00a721, 23 (Quaracchi Vol. 6 p. 251, OCR L42360-42386, citing Eph. 5:8, Matt. 5:16, Phil. 2:15) separated cleanly from St. Thomas Aquinas's Super Ioannem ch. 1, lect. 4 (Venice 1745 Vol. 3 p. 415, OCR L53203-53216, Matt. 5:14); St. Irenaeus's Against Heresies Book III, ch. 10, \u00a72 (ANF Vol. 1, L39998-40007, accurate quotation and three-part Saviour/salutary/salvation assignment); and William Durandus's Rationale Book VI, ch. 5 (Lyon 1612, L1267-1322, Dicite: Pusillanimes strengthening the fainthearted under tribulations) cleanly separated by removing Rupert of Deutz and Sicard of Cremona from the study manifest, scope, and references. Consequential-difficulty tests passed across all three interpretations: (1) Reading 1 (sections/40-lane-anointed-word.tex L12-16, 22) teaches the Arian objection on Isa. 61:1 / Ps. 45 [Vg. 44]:7-8 and makes St. Athanasius's actual incarnational-anointing inference intelligible against NPNF 2-4 pp. 333-336 (L50530-50635, 50915-50950), corroborated by Basil (De Spiritu Sancto XII.28, XVI.39), Cyril of Alexandria (Mai catena extracts, pp. 58-63), Cyril of Jerusalem (Myst. Cat. III.1-2), and Irenaeus (Adv. Haer. III.17.1, V.6.1); (2) Reading 2 (sections/50-lane-humble-witness.tex L10, 20-26) teaches how a creature magnifies the infinite God (St. Ambrose, Exp. Luc. II.26-27, PL 15 liber-02.wiki L52) and why the true light needs a human witness (St. Augustine, Tract. II \u00a7\u00a75-8 and Tract. IV \u00a7\u00a75-9, NPNF 1-7 L835-922, 1801-1924; Sermo 293 \u00a7\u00a73-4, PL 38 L93308-93420; St. Gregory the Great, Hom. VII \u00a7\u00a71-4; St. Bonaventure, In Ioannem I \u00a7\u00a721, 23, 53-59); (3) Reading 3 (sections/60-lane-vigilant-joy.tex L12-16, 22-24, 32) teaches the conflict between perpetual joy and mourning/affliction (St. John Chrysostom, Hom. in Phil. XIV, L22275-22335; Hom. in 1 Thess. X-XI, L33011-33073, 33270-33398) and preserves the three-way patristic/Doctoral divergence on Isa. 61:2b (Cyril of Alexandria and Bede, PL 92 L26858-26920; Jerome, PL 24 L42973-43059; Aquinas, Parma Vol. 14 L90364-90370) alongside Augustine's two-advents resolution of John 1:21 and Jerome/Aquinas/Durandus on Isa. 35:4. Appointed-text completeness (rights-limited, authorized 2026-12-02), rights restraint (zero ICEL/CCD/withheld Latin wording; verbatim Challoner Douay-Rheims study English with standing non-proclaimed notice; collated Verona Sacramentary Latin for Devotionis nostrae), postconciliar calendar separation, Origen censure bounds, generated chronology non-contradiction, plain tradition-inhabiting Catholic register, and all mechanical content-preflight, document-types, web-edition, and generation-metadata checks pass. Meaningful limits remain accurately disclosed in sections/80-liturgical-resolution.tex and sections/90-scope.tex: copyrighted ICEL/CCD/modern Latin texts remain withheld, listed printed official liturgical-book collation items remain open offline checks, and upstream escalation RES-005 on shared orientation.yaml Phil. 4:4-7 stands outside authored leaf prose."
+}
