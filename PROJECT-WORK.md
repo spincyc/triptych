@@ -152,6 +152,16 @@ Native print compilation verified the 24-page full study,
 10-page concise guide and 3-page parish homily.
 [Print receipts](workflows/reviews/gpt-pc-s04-b-advent-2026-12-20/NATIVE-PRINT/summary.json)
 
+After integration with the 1962 Advent III publication, the Fourth Sunday
+study and concise guide reproduced the reviewed text with updated revision
+timestamps. The homily reproduced byte for byte.
+
+GitHub Pages deployed revision `63b84a294b` after the Actions API recovered
+the named source-check results for that same commit. All three links in the live
+Novus Ordo catalog opened the expected readers. Their HTML matched the
+verified local build byte for byte. [Pages deployment](https://github.com/spincyc/triptych/actions/runs/47239867983) and
+[Novus Ordo catalog](https://mystago.gy/library/novus-ordo-liturgy.html)
+
 ## Claude 1962 Third Sunday of Advent, 2026-12-13
 
 <!-- promised-deliverable: claude-1962-03-advent-2026-12-13 -->
