@@ -27,6 +27,13 @@ COMPARISON_SCHEMA = "triptych-eucharistic-witness-comparison/v1"
 NATIVE_TEXT_SCHEMA = "triptych-eucharistic-native-text/v1"
 EDITION_XREF_SCHEMA = "triptych-eucharistic-edition-cross-references/v1"
 TAXONOMY_PATH = "src/sources/inventories/eucharistic-tradition-taxonomy-v1.toml"
+PUBLISHED_REPO_SLUG = "spincyc/acta-missalis"
+PUBLISHED_REPO_URL = "https://github.com/spincyc/acta-missalis"
+PUBLISHED_REPO_DEFAULT_BRANCH = "main"
+PUBLISHED_ACT_BRANCHES = {
+    "latin-missal": "acts/latin-missal/typica",
+    "roman-holy-week": "acts/roman-holy-week/typica",
+}
 
 RITE_FAMILIES = (
     {"id": "roman-curial", "label": "Roman & Curial", "color": "#2c7a51", "ink": "#1d5739", "wash": "#eef6f1"},
@@ -141,6 +148,226 @@ def tradition_taxonomy(root: Path, stage_history: dict, inputs: dict) -> dict:
         "rite_families": list(RITE_FAMILIES),
         "regions": list(GEOGRAPHIC_REGIONS),
         "traditions": classified,
+    }
+
+
+def _lineage_base_slug(version_id: str) -> str:
+    stripped = re.sub(r"(?:^|-)[0-9]{4}(?=-|$)", "-", version_id)
+    collapsed = re.sub(r"-{2,}", "-", stripped).strip("-")
+    if collapsed and SLUG.fullmatch(collapsed):
+        return collapsed
+    return version_id
+
+
+def derive_lineage_chains(
+    text_versions: list[dict],
+    rite_family_by_version: dict[str, str] | None = None,
+) -> dict[str, dict]:
+    """Derive deterministic `lineage/<slug>` tips for verified parent chains of length >= 2."""
+    parents_of: dict[str, list[str]] = {}
+    children_of: dict[str, set[str]] = {}
+    for row in text_versions:
+        vid = row.get("id")
+        if not isinstance(vid, str) or not vid:
+            continue
+        parent_ids = [
+            parent["version_id"]
+            for parent in row.get("parents", [])
+            if isinstance(parent, dict) and isinstance(parent.get("version_id"), str) and parent["version_id"]
+        ]
+        parents_of[vid] = parent_ids
+        children_of.setdefault(vid, set())
+    for vid, parent_ids in parents_of.items():
+        for pid in parent_ids:
+            if pid in parents_of:
+                children_of.setdefault(pid, set()).add(vid)
+
+    tips = sorted(
+        vid for vid, parent_ids in parents_of.items()
+        if parent_ids and not children_of.get(vid)
+    )
+    if not tips:
+        return {}
+
+    chains_by_tip: dict[str, list[str]] = {}
+    base_slugs: dict[str, str] = {}
+    slug_counts: Counter[str] = Counter()
+    for tip in tips:
+        reachable: set[str] = set()
+        stack = [tip]
+        while stack:
+            cur = stack.pop()
+            if cur in reachable or cur not in parents_of:
+                continue
+            reachable.add(cur)
+            stack.extend(parents_of[cur])
+        ordered: list[str] = []
+        pending = set(reachable)
+        while pending:
+            ready = sorted(
+                vid for vid in pending
+                if all(pid not in pending for pid in parents_of[vid])
+            )
+            if not ready:
+                # Cycle guard; _text_versions also refuses cycles.
+                ordered.extend(sorted(pending))
+                break
+            for vid in ready:
+                ordered.append(vid)
+                pending.remove(vid)
+        if len(ordered) < 2:
+            continue
+        chains_by_tip[tip] = ordered
+        base = _lineage_base_slug(tip)
+        base_slugs[tip] = base
+        slug_counts[base] += 1
+
+    result: dict[str, dict] = {}
+    for tip in sorted(chains_by_tip):
+        ordered = chains_by_tip[tip]
+        base = base_slugs[tip]
+        chain_id = base if slug_counts[base] == 1 else tip
+        rite_family = (rite_family_by_version or {}).get(tip) or _classify_tradition({"id": tip, "label": tip, "family": ""})["rite_family"]
+        result[chain_id] = {
+            "branch": f"lineage/{chain_id}",
+            "tip": tip,
+            "versions": ordered,
+            "rite_family": rite_family,
+            "branch_url": f"{PUBLISHED_REPO_URL}/tree/lineage/{chain_id}",
+            "compare_url": f"{PUBLISHED_REPO_URL}/compare/version/{ordered[0]}...version/{tip}",
+        }
+    return dict(sorted(result.items()))
+
+
+def build_git_repository_metadata(
+    data: dict,
+    stage_history: dict,
+    taxonomy: dict,
+    comparisons: list[dict],
+) -> dict:
+    """Deterministic `spincyc/acta-missalis` branch, tag, browse, and compare metadata."""
+    text_sets = data.get("text_sets", [])
+    text_versions = data.get("text_versions", [])
+    text_sets_by_id = {row["id"]: row for row in text_sets}
+    classified_traditions = taxonomy.get("traditions", {})
+
+    stages_by_adapter: dict[str, list[dict]] = {}
+    for stage in stage_history.get("stages", []):
+        bindings = stage.get("text_bindings") or ([stage["text_binding"]] if stage.get("text_binding") else [])
+        for binding in bindings:
+            stages_by_adapter.setdefault(binding, []).append(stage)
+
+    version_branches: dict[str, dict] = {}
+    rite_family_by_version: dict[str, str] = {}
+    version_by_text_set: dict[str, str] = {}
+    stage_versions: dict[str, list[str]] = {}
+    parents_of: dict[str, list[str]] = {}
+
+    for row in sorted(text_versions, key=lambda item: item["id"]):
+        vid = row["id"]
+        ts_id = row["text_set"]
+        version_by_text_set[ts_id] = vid
+        adapter = (text_sets_by_id.get(ts_id) or {}).get("adapter", "")
+        linked_stages = stages_by_adapter.get(adapter, [])
+        stage_ids = sorted({stage["id"] for stage in linked_stages})
+        rite_family = None
+        for stage in linked_stages:
+            trad = classified_traditions.get(stage["tradition_id"])
+            if isinstance(trad, dict) and trad.get("rite_family"):
+                rite_family = trad["rite_family"]
+                break
+        if not rite_family:
+            rite_family = _classify_tradition({"id": vid, "label": vid, "family": ""})["rite_family"]
+        rite_family_by_version[vid] = rite_family
+        parent_ids = [
+            parent["version_id"]
+            for parent in row.get("parents", [])
+            if isinstance(parent, dict) and isinstance(parent.get("version_id"), str) and parent["version_id"]
+        ]
+        parents_of[vid] = parent_ids
+        browse_path = f"editions/{rite_family}/{vid}"
+        version_branches[vid] = {
+            "branch": f"version/{vid}",
+            "tag": f"witness/{vid}",
+            "parents": parent_ids,
+            "rite_family": rite_family,
+            "browse_path": browse_path,
+            "branch_url": f"{PUBLISHED_REPO_URL}/tree/version/{vid}",
+            "browse_url": f"{PUBLISHED_REPO_URL}/tree/{PUBLISHED_REPO_DEFAULT_BRANCH}/{browse_path}",
+            "tag_url": f"{PUBLISHED_REPO_URL}/tree/witness/{vid}",
+            "compare_from_parents": {
+                pid: f"{PUBLISHED_REPO_URL}/compare/version/{pid}...version/{vid}"
+                for pid in parent_ids
+            },
+            "stage_ids": stage_ids,
+        }
+        for sid in stage_ids:
+            stage_versions.setdefault(sid, []).append(vid)
+
+    for sid in stage_versions:
+        stage_versions[sid] = sorted(set(stage_versions[sid]))
+
+    reconstruction_branches = {
+        row["id"]: f"reconstruction/{row['id']}"
+        for row in sorted(text_sets, key=lambda item: item["id"])
+    }
+    lineage_branches = derive_lineage_chains(text_versions, rite_family_by_version)
+
+    ancestors_of: dict[str, set[str]] = {}
+    for vid in parents_of:
+        seen: set[str] = set()
+        stack = [vid]
+        while stack:
+            cur = stack.pop()
+            if cur in seen or cur not in parents_of:
+                continue
+            seen.add(cur)
+            stack.extend(parents_of[cur])
+        ancestors_of[vid] = seen
+
+    stage_comparisons: dict[str, dict] = {}
+    for comp in sorted(comparisons, key=lambda item: item["id"]):
+        left_ts = (comp.get("left") or {}).get("text_set")
+        right_ts = (comp.get("right") or {}).get("text_set")
+        left_ver = version_by_text_set.get(left_ts) if isinstance(left_ts, str) else None
+        right_ver = version_by_text_set.get(right_ts) if isinstance(right_ts, str) else None
+        left_branch = f"version/{left_ver}" if left_ver else (f"reconstruction/{left_ts}" if isinstance(left_ts, str) else None)
+        right_branch = f"version/{right_ver}" if right_ver else (f"reconstruction/{right_ts}" if isinstance(right_ts, str) else None)
+        shares_ancestry = bool(
+            left_ver and right_ver
+            and left_ver in ancestors_of and right_ver in ancestors_of
+            and bool(ancestors_of[left_ver] & ancestors_of[right_ver])
+        )
+        compare_url = (
+            f"{PUBLISHED_REPO_URL}/compare/{left_branch}...{right_branch}"
+            if shares_ancestry and left_branch and right_branch
+            else None
+        )
+        diff_cmd = (
+            f"git diff --word-diff=color {left_branch} {right_branch} -- text/"
+            if left_branch and right_branch
+            else None
+        )
+        stage_comparisons[comp["id"]] = {
+            "left_text_set": left_ts,
+            "right_text_set": right_ts,
+            "left_branch": left_branch,
+            "right_branch": right_branch,
+            "shares_verified_ancestry": shares_ancestry,
+            "compare_url": compare_url,
+            "git_diff_command": diff_cmd,
+        }
+
+    return {
+        "slug": PUBLISHED_REPO_SLUG,
+        "url": PUBLISHED_REPO_URL,
+        "default_branch": PUBLISHED_REPO_DEFAULT_BRANCH,
+        "version_branches": version_branches,
+        "reconstruction_branches": reconstruction_branches,
+        "lineage_branches": lineage_branches,
+        "act_branches": dict(PUBLISHED_ACT_BRANCHES),
+        "stage_versions": dict(sorted(stage_versions.items())),
+        "stage_comparisons": stage_comparisons,
     }
 
 
@@ -787,6 +1014,7 @@ def catalogue(source: Path, root: Path, *, act_loader, binding_loader=None) -> d
     entries.sort(key=lambda row: row["id"])
     taxonomy = tradition_taxonomy(root, stage_history, inputs)
     cross_refs = build_cross_references(entries, comparisons, stage_history)
+    git_repo = build_git_repository_metadata(data, stage_history, taxonomy, comparisons)
     return {"schema": SCHEMA, "scope_ref": data["scope_ref"], "entries": entries,
             "counts": {"entries": len(entries), "substantive_established": sum(e["substantive_status"] == "substantive-established" for e in entries),
                        "witnesses": sum(e["record_kind"] in ("printed-witness", "manuscript-witness") for e in entries),
@@ -799,6 +1027,7 @@ def catalogue(source: Path, root: Path, *, act_loader, binding_loader=None) -> d
             "stage_history": stage_history,
             "tradition_taxonomy": taxonomy,
             "cross_references": cross_refs,
+            "git_repository": git_repo,
             "holdings": holdings, "inputs": sorted(inputs.values(), key=lambda row: row["path"]),
             "limitations": ["Research records are candidates, not accepted normative stations or text ancestry.",
                             "Recorded printings and acts are not a census of proven substantive liturgical versions.",
@@ -882,6 +1111,8 @@ def stage_history_projection(payload: dict) -> dict:
         projected["tradition_taxonomy"] = payload["tradition_taxonomy"]
     if cross_refs.get("by_stage_id") is not None:
         projected["cross_references"] = {"by_stage_id": cross_refs.get("by_stage_id", {})}
+    if payload.get("git_repository") is not None:
+        projected["git_repository"] = payload["git_repository"]
     return projected
 
 

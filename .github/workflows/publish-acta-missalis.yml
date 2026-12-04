@@ -1,0 +1,145 @@
+name: Publish Acta Missalis (Derived Parallel Repository)
+
+# Manual dispatch ONLY. Never triggers automatically on push or pull request.
+# Operates under written replaceability authority recorded in PROJECT-WORK.md
+# (2026-12-03) and the runbook in docs/acta-missalis-publication.md.
+#
+# BIDIRECTIONAL ISOLATION: Nothing moves by Git fetch/merge/cherry-pick/
+# submodule/subtree between spincyc/triptych, ~/git/lt-hist, and
+# spincyc/acta-missalis. This workflow builds a fresh bare repository strictly
+# from tracked canonical sources and optionally force-replaces ONLY the derived
+# target repository `spincyc/acta-missalis`.
+on:
+  workflow_dispatch:
+    inputs:
+      publish:
+        description: "Force-replace spincyc/acta-missalis after all verification gates pass (requires main branch and ACTA_MISSALIS_PUSH_TOKEN)"
+        required: true
+        default: false
+        type: boolean
+      target_repo:
+        description: "Target derived GitHub repository slug (must be spincyc/acta-missalis)"
+        required: true
+        default: "spincyc/acta-missalis"
+        type: string
+
+permissions:
+  contents: read
+
+concurrency:
+  group: publish-acta-missalis
+  cancel-in-progress: false
+
+jobs:
+  build-verify-publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    permissions:
+      contents: read
+    env:
+      PYTHONDONTWRITEBYTECODE: "1"
+      OUT_REPO: build/acta-missalis.git
+      SUMMARY_JSON: build/acta-missalis-summary.json
+
+    steps:
+      - name: Guard target repository slug
+        env:
+          TARGET_REPO: ${{ inputs.target_repo }}
+          DO_PUBLISH: ${{ inputs.publish }}
+        run: |
+          set -euo pipefail
+          if [[ "$TARGET_REPO" != "spincyc/acta-missalis" ]]; then
+            echo "Refusing target_repo=$TARGET_REPO: only spincyc/acta-missalis is covered by written replaceability authority." >&2
+            exit 1
+          fi
+          if [[ "$DO_PUBLISH" == "true" && "$GITHUB_REF" != "refs/heads/main" ]]; then
+            echo "Refusing publish=true from non-main ref ($GITHUB_REF)." >&2
+            exit 1
+          fi
+
+      - name: Check out canonical sources
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          persist-credentials: false
+          fetch-depth: 1
+
+      - name: Set up Python
+        uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6
+        with:
+          python-version: "3.13"
+
+      - name: Install source dependencies
+        run: python -m pip install --disable-pip-version-check -r requirements-public-alpha.txt -r requirements-tools.txt
+
+      - name: Build, double-build determinism verify, GC/commit-graph & fsck verify
+        run: |
+          set -euo pipefail
+          mkdir -p build
+          python tools/act-history publish-repo \
+            --out "$OUT_REPO" \
+            --verify-determinism \
+            --verify-gc \
+            --json > "$SUMMARY_JSON"
+          cat "$SUMMARY_JSON"
+
+      - name: Independent post-build Git integrity check
+        run: |
+          set -euo pipefail
+          test "$(git -C "$OUT_REPO" symbolic-ref HEAD)" = "refs/heads/main"
+          git -C "$OUT_REPO" fsck --strict
+          git -C "$OUT_REPO" cat-file -e main:README.md
+          git -C "$OUT_REPO" cat-file -e main:LICENSE
+          git -C "$OUT_REPO" cat-file -e main:THIRD_PARTY.md
+          git -C "$OUT_REPO" cat-file -e main:atlas/manifest.json
+
+      - name: Upload build and verification summary
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
+        with:
+          name: acta-missalis-build-summary-${{ github.run_id }}
+          path: ${{ env.SUMMARY_JSON }}
+          if-no-files-found: error
+          retention-days: 30
+
+      - name: Force-replace derived repository spincyc/acta-missalis
+        if: ${{ inputs.publish == true && github.ref == 'refs/heads/main' }}
+        env:
+          ACTA_MISSALIS_PUSH_TOKEN: ${{ secrets.ACTA_MISSALIS_PUSH_TOKEN }}
+          TARGET_REPO: ${{ inputs.target_repo }}
+        run: |
+          set -euo pipefail
+          if [[ -z "$ACTA_MISSALIS_PUSH_TOKEN" ]]; then
+            echo "Missing ACTA_MISSALIS_PUSH_TOKEN secret required for publishing spincyc/acta-missalis." >&2
+            exit 1
+          fi
+          askpass="$RUNNER_TEMP/acta-missalis-askpass.sh"
+          cat > "$askpass" <<'EOF'
+          #!/usr/bin/env bash
+          case "$1" in
+            *Username*) printf '%s\n' "x-access-token" ;;
+            *Password*) printf '%s\n' "$ACTA_MISSALIS_PUSH_TOKEN" ;;
+          esac
+          EOF
+          chmod 700 "$askpass"
+          trap 'rm -f "$askpass"' EXIT
+          GIT_ASKPASS="$askpass" GIT_TERMINAL_PROMPT=0 \
+            python tools/act-history publish-repo \
+              --out "$OUT_REPO" \
+              --push-url "https://github.com/${TARGET_REPO}.git" \
+              --confirm-replace-derived-repo \
+              --json
+
+      - name: Fetch-back remote integrity verification
+        if: ${{ inputs.publish == true && github.ref == 'refs/heads/main' }}
+        env:
+          TARGET_REPO: ${{ inputs.target_repo }}
+        run: |
+          set -euo pipefail
+          verify_dir="$RUNNER_TEMP/acta-missalis-fetchback.git"
+          rm -rf "$verify_dir"
+          git clone --bare "https://github.com/${TARGET_REPO}.git" "$verify_dir"
+          git -C "$verify_dir" fsck --strict
+          git -C "$verify_dir" -c gc.writeCommitGraph=true gc --prune=now
+          git -C "$verify_dir" commit-graph write --reachable
+          git -C "$verify_dir" fsck --strict
+          test "$(git -C "$verify_dir" symbolic-ref HEAD)" = "refs/heads/main"
+          rm -rf "$verify_dir"

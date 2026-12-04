@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Build a slice's act-keyed history as a Git repository.
 
-Usage: act-history {check,graph,structure,plate,commonality,emit,catalogue,corpus,compare} [--source PATH]
+Usage: act-history {check,graph,structure,plate,commonality,emit,catalogue,corpus,compare,publish-repo} [--source PATH]
 
 `structure` without `--source` owns the complete browser projection:
 it derives every `*-acts-v1.toml` slice into an empty tree, then replaces the
@@ -100,6 +100,7 @@ from _tooling import (
     with_examples,
 )
 import _eucharistic_history as eucharistic_history
+import _parallel_mass_repo as parallel_mass_repo
 from _browser_products import (
     ProductError, assert_working_output, verified_products, working_data_root,
 )
@@ -375,7 +376,14 @@ def vocabulary_of(data: dict) -> Vocabulary:
 # name its own; the default is the one the first slice emitted under, and is
 # left alone so that re-emitting it produces the same hashes it always did.
 IDENTITY = "Roman Holy Week tracer <act-history@triptych.invalid>"
+SLICE_IDENTITIES = {
+    "latin-missal": "Latin missal act tracer <act-history@triptych.invalid>",
+}
 YEAR_SHIFT = 10000
+
+
+def slice_identity(data: dict) -> str:
+    return str(data.get("identity") or SLICE_IDENTITIES.get(str(data.get("slice") or "")) or IDENTITY)
 
 # Captured transcripts, never composed; see scripts/_tooling.py.
 EXAMPLES = {
@@ -593,6 +601,29 @@ EXAMPLES = {
                 "one commit per act; disconnected heads receive separate branches"
                 " so no recorded station disappears"
             ),
+        ),
+    ),
+    "publish-repo": (
+        Example(
+            "tools/act-history publish-repo --out .scratch/history-engine-expansion/example-acta-missalis",
+            (
+                "wrote 160 commits on 112 branches and 108 tags to <repo>/.scratch/history-engine-expansion/example-acta-missalis",
+                "  lineages: mozarabic-benedictio-panis",
+            ),
+            note=(
+                "writes the unified bare repository for spincyc/acta-missalis under .scratch/;"
+                " pass --verify-determinism --verify-gc before publishing"
+            ),
+        ),
+        Example(
+            "tools/act-history publish-repo"
+            " --source src/sources/inventories/catholic-eucharistic-history-v1.toml"
+            " --out .scratch/history-engine-expansion/example-acta-missalis-explicit",
+            (
+                "wrote 160 commits on 112 branches and 108 tags to <repo>/.scratch/history-engine-expansion/example-acta-missalis-explicit",
+                "  lineages: mozarabic-benedictio-panis",
+            ),
+            note="names the routing inventory explicitly and writes a separate disposable bare copy",
         ),
     ),
 }
@@ -2762,8 +2793,15 @@ def stamp(date: str) -> str:
 
 
 def git(repo: Path, *args: str, stdin: str | None = None) -> str:
+    env = {
+        **{key: value for key, value in os.environ.items() if not key.startswith("GIT_")},
+        "GIT_CONFIG_NOSYSTEM": "1",
+        "GIT_CONFIG_GLOBAL": os.devnull,
+        "LC_ALL": "C",
+        "TZ": "UTC",
+    }
     result = subprocess.run(
-        ["git", *args], cwd=repo, input=stdin, text=True, capture_output=True, check=True
+        ["git", *args], cwd=repo, input=stdin, text=True, capture_output=True, check=True, env=env
     )
     return result.stdout.strip()
 
@@ -2863,7 +2901,7 @@ def emit(data: dict, out: Path) -> dict:
     if out.exists():
         subprocess.run(["rm", "-rf", str(out)], check=True)
     out.mkdir(parents=True)
-    git(out, "init", "--quiet", "--bare")
+    git(out, "init", "--quiet", "--bare", "--template=", "--object-format=sha1")
     # `git gc` WOULD BREAK THIS REPOSITORY, so it is emitted with the switch
     # already thrown. The commit-graph stores a commit date in 34 bits -- a
     # ceiling near the year 2514 -- and the ten-thousand-year shift puts every
@@ -2889,7 +2927,7 @@ def emit(data: dict, out: Path) -> dict:
         # line's own and `git log --first-parent` follows the tradition.
         header.extend(f"parent {commits[parent]}" for parent in act.get("parents", []))
         timestamp = stamp(act["date"])
-        identity = str(data.get("identity") or IDENTITY)
+        identity = slice_identity(data)
         header.extend([f"author {identity} {timestamp}", f"committer {identity} {timestamp}", ""])
         raw = "\n".join(header) + "\n" + commit_message(act, kinds_used[act_id], acts)
         # `git commit-tree` parses the date through git's own reader, which
@@ -5060,6 +5098,24 @@ def render(payload: object, arguments: argparse.Namespace) -> int:
         if payload.get("version_branches"):
             branches += f" and {len(payload['version_branches'])} native text version branches"
         print(f"wrote {payload['units']} text units on {branches} to {payload['out']}")
+    elif verb == "publish-repo":
+        parts = [
+            f"wrote {payload['commits']} commits on {payload['branches']} branches and {payload['tags']} tags",
+            f"to {payload['out']}",
+        ]
+        print(" ".join(parts))
+        if payload.get("lineage_branches"):
+            print("  lineages: " + ", ".join(payload["lineage_branches"]))
+        if payload.get("gc_verification"):
+            gc = payload["gc_verification"]
+            print(f"  gc+commit-graph+fsck: {gc['fsck_after_commit_graph']} (pack {gc['pack_bytes']} bytes)")
+        if payload.get("determinism_verification"):
+            det = payload["determinism_verification"]
+            print(f"  determinism: verified across {det['builds_compared']} builds ({det['ref_map_sha256'][:16]})")
+        if payload.get("push"):
+            push = payload["push"]
+            mode = "dry-run" if push["dry_run"] else "replaced"
+            print(f"  push ({mode}): {push['url']}")
     elif verb == "check":
         kinds = payload["departure_kinds"]
         print(
@@ -5178,10 +5234,11 @@ def main(argv: list[str] | None = None) -> int:
         ("catalogue", "project source-aware coverage without admitting historical stations"),
         ("corpus", "emit isolated, publication-checked text reconstruction branches"),
         ("compare", "compare explicitly aligned witness passages without asserting ancestry"),
+        ("publish-repo", "emit, verify, and optionally publish the unified parallel Git repository for spincyc/acta-missalis"),
     ):
         sub = subparsers.add_parser(verb, help=help_text, parents=[shared])
         source_help = ("history routing inventory (default: src/sources/inventories/catholic-eucharistic-history-v1.toml)"
-                       if verb in ("catalogue", "corpus", "compare") else
+                       if verb in ("catalogue", "corpus", "compare", "publish-repo") else
                        "one act slice; omit for the complete tracked projection" if verb == "structure" else
                        "one act slice (default: the Roman Holy Week slice)")
         sub.add_argument("--source", type=Path, help=source_help)
@@ -5192,6 +5249,13 @@ def main(argv: list[str] | None = None) -> int:
             sub.add_argument("--check", action="store_true", help="regenerate and compare --out without writing")
         if verb == "corpus":
             sub.add_argument("--out", type=Path, required=True, help="disposable bare repository; replace only this tool's marked output")
+        if verb == "publish-repo":
+            sub.add_argument("--out", type=Path, required=True, help="disposable bare repository; replace only this tool's marked output")
+            sub.add_argument("--verify-determinism", action="store_true", help="run independent multi-environment builds and verify byte-identical ref-maps")
+            sub.add_argument("--verify-gc", action="store_true", help="verify fsck --strict, git gc, commit-graph write --reachable, and chronological --date-order")
+            sub.add_argument("--push-url", type=str, help="derived remote URL or bare repo path to replace in full (requires --confirm-replace-derived-repo)")
+            sub.add_argument("--confirm-replace-derived-repo", action="store_true", help="explicitly confirm full force-replacement of the derived target repository")
+            sub.add_argument("--dry-run", action="store_true", help="with --push-url, preview the mirror push without mutating the target")
         if verb == "compare":
             sub.add_argument("--comparison", required=True, help="explicit comparison id in the routing inventory")
             sub.add_argument("--out", type=Path, help="write the complete comparison JSON here; omit to print it")
@@ -5214,6 +5278,19 @@ def main(argv: list[str] | None = None) -> int:
         with_examples(sub, EXAMPLES.get(verb, ()))
 
     def run(arguments: argparse.Namespace) -> object:
+        if arguments.command == "publish-repo":
+            source = arguments.source or ROOT / eucharistic_history.DEFAULT_SOURCE
+            return parallel_mass_repo.publish_repo(
+                source,
+                ROOT,
+                arguments.out,
+                act_tool=sys.modules[__name__],
+                verify_determinism=arguments.verify_determinism,
+                verify_gc=arguments.verify_gc,
+                push_url=arguments.push_url,
+                confirm_replace=arguments.confirm_replace_derived_repo,
+                dry_run=arguments.dry_run,
+            )
         if arguments.command in ("catalogue", "corpus", "compare"):
             source = arguments.source or ROOT / eucharistic_history.DEFAULT_SOURCE
             if arguments.command == "corpus":
@@ -5276,12 +5353,19 @@ def main(argv: list[str] | None = None) -> int:
 
     return run_verb_cli(
         parser=parser,
-        handlers={verb: run for verb in ("check", "graph", "structure", "plate", "commonality", "emit", "catalogue", "corpus", "compare")},
+        handlers={verb: run for verb in ("check", "graph", "structure", "plate", "commonality", "emit", "catalogue", "corpus", "compare", "publish-repo")},
         renderer=render,
         prefix="act-history",
         argv=argv,
         default_verb="check",
-        mapped_errors={Problem: ("invalid-history", 1), eucharistic_history.HistoryError: ("invalid-history", 1), AdapterError: ("invalid-history", 1), PreviewError: ("preview-unavailable", 1), ProductError: ("invalid-products", 1)},
+        mapped_errors={
+            Problem: ("invalid-history", 1),
+            eucharistic_history.HistoryError: ("invalid-history", 1),
+            parallel_mass_repo.PublishRepoError: ("invalid-history", 1),
+            AdapterError: ("invalid-history", 1),
+            PreviewError: ("preview-unavailable", 1),
+            ProductError: ("invalid-products", 1),
+        },
     )
 
 

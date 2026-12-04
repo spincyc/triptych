@@ -938,6 +938,22 @@ commit ids change for a one-word fix to one act [verified]. Publishing before
 the authority exists means the artifact is governed on day two by a rule it
 cannot obey.
 """
+met = "yes, recorded 2026-12-03"
+met_how = """
+On 2026-12-03 the maintainer explicitly authorized expanding and republishing
+`spincyc/acta-missalis` as a unified derived parallel Git repository and
+authorized recording written replaceability authority in `PROJECT-WORK.md`
+under the dated section "Derived Parallel Repository Replaceability Authority:
+`spincyc/acta-missalis`, 2026-12-03". That section states all four required
+propositions verbatim: (1) the emitted repository is a derived build output and
+not a record of work; (2) it is replaced in full on every publication by
+force-push as ordinary operation; (3) the canonical record resides under
+`src/sources/inventories/` in `spincyc/triptych`, where non-rewrite discipline
+applies undiminished; and (4) no other repository and no branch of
+`spincyc/triptych` may be force-pushed under this authority. In code,
+`tools/act-history publish-repo` requires `--confirm-replace-derived-repo` for
+any push and refuses any URL targeting `spincyc/triptych`.
+"""
 
 [[conditions]]
 id = "the-readme-states-rights-and-the-gc-hazard"
@@ -1084,11 +1100,21 @@ The clause is on all three slices because it turns on no rights position of any
 of them, and it is asserted for all three in `EmittedReadmeTests`.
 """
 what_is_still_not_covered = """
-This satisfies the condition for the artifact. It does NOT amount to a workflow
-document in this repository: if a later lane writes one -- a runbook for
-publishing a slice -- the same three propositions belong in it in its own words,
-because a person about to configure a remote is reading that, not a README of a
-repository they have not created yet.
+RESOLVED ON 2026-12-03. `docs/acta-missalis-publication.md` now serves as the
+repository-owned publishing runbook for `spincyc/acta-missalis` (alongside
+`.github/workflows/publish-acta-missalis.yml` and `tools/act-history
+publish-repo`). Section 1 of `docs/acta-missalis-publication.md` restates in
+its own words — and not merely by reference — the bidirectional no-Git-level-
+movement prohibition across `spincyc/triptych`, `~/git/lt-hist/build/roman-
+liturgy-history`, and `spincyc/acta-missalis`, the extraction-of-named-files
+sole admissible transfer rule, and the verbatim quotation from
+`src/sources/inventories/lt-hist-rights-audit-v1.toml`. In addition, the
+unified publisher (`scripts/_parallel_mass_repo.py`) emits `HEAD -> main`
+with a full scholar's README and uses `synthetic-chronological-epoch-v1`
+timestamps (`2000-01-01 + 60s/historical-day`), resolving both the 34-bit
+commit-graph `gc` overflow hazard and the default-branch landing question for
+`spincyc/acta-missalis` while preserving single-slice `tools/act-history emit`
+unchanged for local tracer work.
 """
 
 # --- Open questions -----------------------------------------------------------

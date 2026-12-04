@@ -46,6 +46,39 @@ repository holds the text of only 69 of about 500 postconciliar Collects. The
 Claude Third Sunday of Advent was produced separately and is not part of this
 deliverable.
 
+## Derived Parallel Repository Replaceability Authority: `spincyc/acta-missalis`, 2026-12-03
+
+On 2026-12-03 the maintainer explicitly authorized expanding and republishing the public
+derived repository [`spincyc/acta-missalis`](https://github.com/spincyc/acta-missalis) as
+a unified parallel Git repository of Catholic Eucharistic liturgical history generated from
+Triptych, and authorized recording this written replaceability authority in fulfillment of
+Condition 2 (`written-replaceability-authority`) of
+`src/sources/inventories/act-history-repository-publication-v1.toml`:
+
+- **Derived build output, not a record of work.** Any repository emitted by
+  `tools/act-history` — specifically the unified parallel liturgical history repository
+  `spincyc/acta-missalis` emitted by `tools/act-history publish-repo` — is a **build
+  output** (like a generated PDF or static browser data bundle) and is not a canonical
+  record of work.
+- **Replaced in full on every publication.** `spincyc/acta-missalis` is **replaced in full
+  on every publication by force-push** (`--prune --force refs/heads/*:refs/heads/*
+  refs/tags/*:refs/tags/*`), and full replacement is its ordinary mode of operation rather
+  than an exception. Because every commit is deterministically regenerated from tracked
+  inventories, any correction or new witness intentionally produces a fresh commit graph.
+- **Canonical source retains full non-rewrite discipline.** The record `spincyc/acta-missalis`
+  derives from is the tracked source and inventory tree under `src/sources/inventories/`
+  (and canonical text records under `src/sources/works/`) in `spincyc/triptych`. The
+  standing prohibition on force-pushing, amending, or otherwise rewriting published history
+  continues to apply **undiminished** to `spincyc/triptych`.
+- **Strict scope boundary.** No other repository, and **no branch of `spincyc/triptych`**,
+  may be force-pushed or history-rewritten under this authority.
+- **Bidirectional Git-level isolation & publishing runbook.** The operational procedure,
+  fail-closed rights/zero-leak gates, `synthetic-chronological-epoch-v1` timestamp and
+  `gc`/commit-graph contract, and mandatory bidirectional no-Git-level-movement rule
+  between `spincyc/triptych`, `~/git/lt-hist/build/roman-liturgy-history`, and
+  `spincyc/acta-missalis` are documented in
+  [docs/acta-missalis-publication.md](docs/acta-missalis-publication.md).
+
 ## Claude postconciliar Third Sunday of Advent, Year B, 2026-12-13
 
 <!-- promised-deliverable: claude-pc-s03-advent-year-b-2026-12-13 -->
