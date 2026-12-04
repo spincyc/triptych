@@ -30,13 +30,13 @@ Use `tools/tpt commentary-work-index queue --book Gen` with the token shown in t
 | Judith (`Jdt`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-judith-catalogues.json) | 41 | 15 | 26 | 0 | 0 | 0 | 0 |
 | Esther (`Esth`) | Pending | 59 | 14 | 45 | 0 | 1 | 1 | 3 |
 | Job (`Job`) | Pending | 52 | 21 | 31 | 0 | 4 | 2 | 11 |
-| Psalms (`Ps`) | Pending | 102 | 51 | 50 | 1 | 11 | 8 | 355 |
+| Psalms (`Ps`) | Pending | 104 | 53 | 50 | 1 | 11 | 8 | 361 |
 | Proverbs (`Prov`) | Pending | 74 | 34 | 40 | 0 | 5 | 4 | 29 |
 | Ecclesiastes (`Eccles`) | Pending | 43 | 21 | 22 | 0 | 5 | 4 | 13 |
 | Song of Songs (`Cant`) | Pending | 65 | 31 | 34 | 0 | 3 | 3 | 28 |
 | Wisdom (`Wis`) | Pending | 47 | 22 | 25 | 0 | 5 | 4 | 14 |
 | Sirach (`Ecclus`) | Pending | 36 | 17 | 19 | 0 | 3 | 2 | 25 |
-| Isaiah (`Is`) | Pending | 81 | 40 | 40 | 1 | 10 | 7 | 77 |
+| Isaiah (`Is`) | Pending | 83 | 42 | 40 | 1 | 10 | 7 | 80 |
 | Jeremiah (`Jer`) | Pending | 71 | 26 | 45 | 0 | 5 | 3 | 12 |
 | Lamentations (`Lam`) | Pending | 41 | 26 | 15 | 0 | 1 | 1 | 2 |
 | Baruch (`Bar`) | Pending | 50 | 24 | 26 | 0 | 1 | 1 | 2 |
@@ -61,17 +61,17 @@ Use `tools/tpt commentary-work-index queue --book Gen` with the token shown in t
 
 | Book | Catalogue search | Queued | Eligible | Pending standing | Excluded | Verified original | Verified English | Fragments |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| Matthew (`Matt`) | Pending | 79 | 57 | 22 | 0 | 10 | 8 | 472 |
+| Matthew (`Matt`) | Pending | 80 | 58 | 22 | 0 | 10 | 8 | 474 |
 | Mark (`Mark`) | Pending | 58 | 27 | 31 | 0 | 4 | 3 | 122 |
 | Luke (`Luke`) | Pending | 87 | 53 | 34 | 0 | 9 | 7 | 192 |
-| John (`John`) | Pending | 77 | 50 | 27 | 0 | 11 | 8 | 151 |
+| John (`John`) | Pending | 79 | 52 | 27 | 0 | 11 | 8 | 166 |
 | Acts (`Acts`) | Pending | 54 | 30 | 24 | 0 | 7 | 6 | 46 |
 | Romans (`Rom`) | Pending | 92 | 46 | 46 | 0 | 7 | 6 | 90 |
 | 1 Corinthians (`1Cor`) | Pending | 114 | 60 | 54 | 0 | 10 | 8 | 74 |
 | 2 Corinthians (`2Cor`) | Pending | 87 | 36 | 51 | 0 | 6 | 5 | 30 |
 | Galatians (`Gal`) | Pending | 82 | 30 | 50 | 2 | 5 | 3 | 17 |
 | Ephesians (`Eph`) | Pending | 96 | 44 | 52 | 0 | 6 | 5 | 18 |
-| Philippians (`Phil`) | Pending | 97 | 36 | 61 | 0 | 6 | 3 | 15 |
+| Philippians (`Phil`) | Pending | 101 | 40 | 61 | 0 | 6 | 3 | 23 |
 | Colossians (`Col`) | Pending | 75 | 32 | 43 | 0 | 7 | 6 | 28 |
 | 1 Thessalonians (`1Thess`) | Pending | 67 | 25 | 42 | 0 | 1 | 1 | 6 |
 | 2 Thessalonians (`2Thess`) | Pending | 88 | 35 | 53 | 0 | 0 | 0 | 0 |

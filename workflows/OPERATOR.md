@@ -528,7 +528,9 @@ may name: in notes, or in fields such as `validation.worker_logs`.
 - Where DIR begins a path token in any string of a retained result, outside
   source URLs, it becomes `<worker-scratch>`.
 - A path that traverses out of DIR refuses, and so does every other absolute
-  path, sibling prefixes included.
+  path, sibling prefixes included. A `..` that stays inside DIR, as in
+  `DIR/research-0/../resolve-context-0/x.html`, is redacted like any other path;
+  one that leaves DIR at any point refuses, even if it comes back.
 - Packets, seeds, interventions and terminal reports are never rewritten.
 
 Receipt schema 4 lists the enabled policies in fixed order: notes path,

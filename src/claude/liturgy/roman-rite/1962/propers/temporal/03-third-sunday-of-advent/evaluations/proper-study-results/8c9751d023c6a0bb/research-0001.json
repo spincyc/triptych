@@ -1,0 +1,38 @@
+{
+  "artifact_path": "src/claude/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/research/scope.md",
+  "disposition": "PASS",
+  "finding_dispositions": [
+    {
+      "id": "RES-001",
+      "note": "Research records corrected; the library passage, its edge and two disposition rows are listed in notes for source-registration.",
+      "outcome": "repaired"
+    },
+    {
+      "id": "RES-002",
+      "outcome": "repaired"
+    },
+    {
+      "id": "RES-003",
+      "outcome": "repaired"
+    },
+    {
+      "id": "RES-004",
+      "note": "The printings are bound and were read on page images for the passages used. The three disposition rows are listed in notes for source-registration.",
+      "outcome": "repaired"
+    }
+  ],
+  "iteration": 1,
+  "notes": [
+    "Paths to commit: src/claude/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/research/scope.md, src/claude/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/research/interpretations.md, src/claude/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/research/source-bindings.toml, src/claude/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/propers/verified.md.",
+    "Receipts: scans in <worker-scratch>/research-1/dessain/d.pdf, venice/v.pdf and parma/p.pdf (all match their registered hashes), and Migne PL 38 leaves <worker-scratch>/research-1/pl38-n658, n659, n660, n671 and n672 (.jpg; n671 matches its record, n660 sha256 beb95087…, n672 a0dc8c2f…, not registered). Transcriptions read on the page images, ready to register, are in <worker-scratch>/research-1/checked/: augustine-sermo-293-4, augustine-sermo-293-5-close-6-opening, augustine-sermo-288-5-excerpt, aquinas-phil-4-4-7-dessain-1857, aquinas-john-1-26-venice-1745, aquinas-isaiah-35-3-6-parma-1863. The Augustine files leave out Migne's section headings, bracketed references and footnotes. Aquinas on John keeps the misprint Psal. XIII. 17 (Ps 131:17).",
+    "Source registration must correct, for Sermo 293.5: the passage record src/sources/works/augustine/sermo-293/editions/1845-migne-pl38/passages/293.5.toml (context); its edge in src/sources/commentary/fragment-loci.yaml, near line 38108 (extent Isa 63:9 in the Greek form, with Isa 35:4 as at most an echo and Migne's reference; basis text); and the disposition rows augustine-sermon-293 and augustine-sermon-293-web. The admitted 293.5 text stops at 'Excelsi'; reading 1 quotes the section's last sentence, now transcribed.",
+    "Source registration must re-disposition aquinas-philippians, aquinas-john and aquinas-isaiah. No rights obstacle exists: three public-domain printings are held. Admit the three transcribed passages at Phil 4:4-7, John 1:26 and Isa 35:3-6, or name the criteria really lacking. The rest of Aquinas on John 1:19-28 was not collated.",
+    "Source registration should also register Sermones 288.5, 293.4 and the opening of 293.6 (row augustine-sermons-ocr). 293.4 expounds Ps 131:17-18 and Mt 21:23-27 on John's testimony. Row augustine-psalm-84: passage 84.9 (Ps 84:8) now carries reading 3.",
+    "Eight bindings were appended (positions 99-106), so existing binding_index values hold. The contexts of bindings 25, 26, 33-36, 50, 52, 75, 80, 83 and 88 changed, so their disposition digests need refreshing, and the new bindings need rows. Bonaventure (33) now also covers Collatio IV, pp. 540-542, read in uncorrected OCR. research/scope.md section 13 marks what is still to register.",
+    "Checks: tools/source-library validate passes; the proper-chronology record and annotations are current.",
+    "Shared defect for its owner, unchanged: the roman-1962 calendar marks the Alleluia as composed without recording that its words are Ps 79:3 (research/scope.md 11.1).",
+    "Limits: Anthony's section 3, with the two Advents, is known only in Spilsbury's English. Where the Communion's 'our God' and 'save us' come from was not traced. Reading 3's main sentence from Augustine is on Ps 84:8, which this Mass does not appoint; the record says so."
+  ],
+  "stage": "research",
+  "summary": "Repaired RES-001 to RES-004 and addressed advisories RES-005 to RES-012 in the research records. Reading 3 has a new controlling claim carried by Augustine on Ps 84:8 and Anthony; reading 1 no longer rests on a quotation of Isa 35:4; Anthony is in the commentator comparison; Aquinas was read in public-domain printings."
+}

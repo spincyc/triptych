@@ -1,0 +1,7 @@
+{
+  "artifact_path": "build/web/claude/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent.md",
+  "disposition": "PASS",
+  "iteration": 0,
+  "stage": "generate-web",
+  "summary": "Converted the canonical study with tools/tpt web-edition from the committed checkpoint (all three editions report uncommitted: false) and recorded the bytes with snapshot-web (SHA-256 b10de1bb2f3d5569bdf8b647befcf40a969ebd2283108c1e9593adedff99d41c). A second conversion was byte-identical, and a word-by-word comparison with the sections found only print running heads and list options absent. tools/web-edition check --leaf did not run its audits: it refuses the leaf until install-publication gives it a release disposition. The page was not rendered in a browser, and the companion readers were not converted. To commit: src/claude/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/research/web-artifact.json."
+}
