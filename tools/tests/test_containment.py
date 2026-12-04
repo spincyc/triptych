@@ -306,6 +306,45 @@ class CheckTests(ContainmentFixture):
         errors = _containment.validate(self.root)
         self.assertTrue(any(f"{artifact_id} is container-shaped" in e for e in errors), errors)
 
+    def test_segment_filed_under_a_constituent_uses_the_reviewed_volume(self) -> None:
+        artifact_id = self.artifact(ENARRATIONES, "collected", "scan", "remote")
+        scan = self.root / "src/sources/works/augustine/enarrationes/editions/collected/artifacts/scan/artifact.toml"
+        work_id = "work.jerome.in-matthaeum"
+        self.work(work_id, "Commentarii in Matthaeum", "Jerome", "biblical-commentary", "Jerome.")
+        self.artifact(work_id, "print", "text", "tracked")
+        self.write("src/sources/works/jerome/in-matthaeum/editions/print/segments/cols.toml", f"""
+            schema = 2
+            record_type = "segment"
+            id = "segment.jerome.in-matthaeum.print.cols"
+            edition_id = "edition.jerome.in-matthaeum.print"
+            artifact_id = "{artifact_id}"
+        """)
+        volume = f"""
+            [[containers]]
+            id = "{artifact_id}"
+            manifest_sha256 = "{hashlib.sha256(scan.read_bytes()).hexdigest()}"
+            status = "resolved"
+            basis = "Both titles and their ending pages were checked in the scan."
+            [[containers.constituents]]
+            author = "Jerome"
+            title = "Commentarii in Matthaeum"
+            work_id = "{work_id}"
+            whole = true
+            basis = "The segment identifies Jerome’s complete text within the scan."
+        """
+        self.write_inventory(extra=volume)
+        self.assertEqual(_containment.validate(self.root), [])
+        self.write_inventory(extra=volume + f"""
+            [[not_containers]]
+            id = "{ENARRATIONES}"
+            manifest_sha256 = "{self.pin(ENARRATIONES)}"
+            reason = "The work comprises Augustine’s expositions of the Psalms."
+        """)
+        self.assertEqual(_containment.validate(self.root), [])
+        self.write_inventory(extra=volume.replace(f'work_id = "{work_id}"', ''))
+        errors = _containment.validate(self.root)
+        self.assertTrue(any("does not list that work as a constituent" in e for e in errors), errors)
+
     def test_an_entry_naming_an_unknown_record_is_refused(self) -> None:
         self.write_inventory(pl37_id="work.migne.no-such-volume")
         errors = _containment.validate(self.root)

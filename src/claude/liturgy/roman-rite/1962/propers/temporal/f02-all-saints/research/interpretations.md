@@ -138,7 +138,7 @@ unitatem Ecclesiae". Schuster stands with Cyprian on one point and against Augus
 - Gospel: **editorial**: the beatitudes as the marks of those in the
   multitude; Bede's first reading of 7:9 (victors of persecution) meets Mt
   5:10-12a. Sicard joins the two numbers, not the two texts' contents.
-- Offertory: the souls of the just in God's hand. Bonaventure, on the verse:
+- Offertory: the souls of the just in God's hand. John of Varzy, on the verse:
   the martyrs specially, "quod etiam verum est de aliis iustis"; Schuster: the
   martyrs. **Editorial**: the number kept by God.
 - Secret: *pro cunctórum … honóre iustórum*, the honour of all the just
@@ -274,7 +274,7 @@ the martyrs because voluntary poverty is a kind of martyrdom. Fromage: the
 Communion recalls the last three beatitudes because it cannot repeat the
 series, and brings them to the Sacrament in which they are nourished; and the
 Offertory sings that the beatitudes raise man above death, which does not shake
-the peace of the just but consummates it. Bonaventure, on Wis 3:3, reporting
+the peace of the just but consummates it. John of Varzy, on Wis 3:3, reporting
 the *Glossa*: the peace of the just is "Perpetuae quietis, nunc in spe, tandem
 in re". Alphonsus, on Wis 3:1-3: the saints "begin to feel that peace which
 they shall afterwards fully enjoy in Heaven". Basil, on Ps 32:1: the rare joy
@@ -284,7 +284,7 @@ Gregory (*Moralia* I n. 24): Mt 11:28 is spoken to those weighed down by the
 Law's yoke, and rest "is promised to those that labour well". Aquinas (*ST*
 I-II q. 107 a. 4) reports Hilary's reading of Mt 11:28 to show the New Law
 lighter than the Old. Schuster: those who have least by the world's measure receive the larger
-share. Bernard, Bonaventure and Alphonsus have no standing row.
+share. Bernard, John of Varzy and Alphonsus have no standing row.
 
 **Every element.**
 
@@ -320,7 +320,7 @@ share. Bernard, Bonaventure and Alphonsus have no standing row.
   are Jerome's, which Rabanus takes over unlabelled. These witnesses differ on
   what the burden is (research/scope.md 6.8).
 - Gospel: the controlling text.
-- Offertory: *illi autem sunt in pace*. Bonaventure, on this clause, reports
+- Offertory: *illi autem sunt in pace*. John of Varzy, on this clause, reports
   the *Glossa*: perpetual rest, "nunc in spe, tandem in re". Alphonsus, on Wis
   3:1-3: the peace of the just begins before death and is fully enjoyed in
   heaven. Fromage, on the Offertory: death does not shake the peace of the
@@ -374,8 +374,8 @@ share. Bernard, Bonaventure and Alphonsus have no standing row.
   His comment on Mt 11:28 carries no label and is Jerome's (PL 26 col. 75):
   cite it as Jerome's comment compiled by Rabanus, not as Rabanus's own
   words. It offers two readings of the burden and does not choose.
-- Fromage is an ecclesiastical writer, and his text is French. Bonaventure and
-  Alphonsus have no standing row and support only; Bonaventure's *Glossa* is
+- Fromage is an ecclesiastical writer, and his text is French. John of Varzy and
+  Alphonsus have no standing row and support only; John of Varzy's *Glossa* is
   known here only as he reports it.
 
 ## 4. Reading C — `no-want-just-in-gods-hand`: nothing lacking to those who fear, the just in God's hand
@@ -419,7 +419,7 @@ included; the disagreement survives (research/scope.md 6.4). Augustine's gloss
 on Wis 3:1 joins the Offertory to the same possession: to be in God's hand is
 to dwell under his help.
 
-**Supporting witnesses.** Bonaventure (*Comm. in Sap.* c. 3): the souls are
+**Supporting witnesses.** John of Varzy (*Comm. in Sap.* c. 3): the souls are
 the martyrs specially and all the just truly; "in manu Dei sunt, id est in
 protectione, et ideo sunt securae", with Ps 90:1 and Jn 10:28; the torment that
 does not touch them is eternal death, temporal death being "quasi umbra
@@ -432,7 +432,7 @@ delectationibus … sed in Domino". Bernard (sermo 5 n.
 3), on Ps 33:10 as sung in the night office: *Timete* is said not to the saints
 in glory, who no longer fear, but to us, "Tota interim beatitudo nostra est
 timere Deum". Chrysostom (Hom. 38.3): the rest of Mt 11:28 given here.
-Bonaventure, Alphonsus, Bernard and Bruno have no standing row. Three further uses of
+John of Varzy, Alphonsus, Bernard and Bruno have no standing row. Three further uses of
 Wis 3:1-3 (Chrysostom, *Hom. in Matt.* 28 n. 3; Gregory, *Moralia* XII n. 6;
 Bernard on St Malachy) illuminate the verse and are not relied on
 (research/scope.md 3.8).
@@ -463,8 +463,8 @@ Bernard on St Malachy) illuminate the verse and are not relied on
   Augustine's and Basil's joining of Ps 33 to Mt 5:6 is made on verses the
   Mass does not say and must be cited as such.
 - Offertory: the controlling text with the Gradual. Augustine (*Enarr.* 87 n.
-  5) and Bonaventure: in God's hand is under his help and protection;
-  Bonaventure: the torment is eternal death; Alphonsus: no one can snatch them
+  5) and John of Varzy: in God's hand is under his help and protection;
+  John of Varzy: the torment is eternal death; Alphonsus: no one can snatch them
   from God; Schuster: the martyrs, against their persecutor.
 - Secret: *nobis salutária*.
 - Commemoration Secret: *quod imméritis contulísti*: **editorial**, what is
@@ -491,17 +491,17 @@ Bernard on St Malachy) illuminate the verse and are not relied on
   in the Lord, not in ourselves (Augustine on Ps 32:1).
 - Anagogical: God himself the perfect good (Basil); peace wholly there
   (Augustine); the souls of the just in God's protection and in peace
-  (Augustine on Wis 3:1; Bonaventure).
+  (Augustine on Wis 3:1; John of Varzy).
 
 **Limits.**
 
 - Augustine's "Living Bread" gloss belongs to the half-verse the Gradual
   omits; it may be used only if the study says so.
 - Augustine's gloss on Wis 3:1 covers one clause; the Offertory's other clauses
-  rest on Bonaventure and Alphonsus, who support and do not carry, and on
+  rest on John of Varzy and Alphonsus, who support and do not carry, and on
   Schuster.
 - Whose souls the Offertory names is disputed: Schuster says the martyrs,
-  Alphonsus every just soul, Bonaventure both (research/scope.md 6.7). The
+  Alphonsus every just soul, John of Varzy both (research/scope.md 6.7). The
   study must not narrow the antiphon to the martyrs without saying so.
 - *malitiae*: the form is older than the 1570 printing, in the Gregorian
   Antiphonary, the Fonte Avellana codices and Sarum (research/scope.md 3.8),
@@ -509,7 +509,7 @@ Bernard on St Malachy) illuminate the verse and are not relied on
   *tormentum malitiae* is a use of the verse. The study must not build on a
   reason for the wording.
 - Bellarmine is read in an abridged English; Aquinas on the Psalms and
-  Bonaventure in OCR.
+  John of Varzy in OCR.
 - Bellarmine says nothing of the vision of God or of the Communion.
 
 ## 5. Comparison
@@ -523,7 +523,7 @@ Bernard on St Malachy) illuminate the verse and are not relied on
 | Lesson | controls | the white-robed victors (editorial, from Bede on 7:9) | the sealed kept from harm (editorial) |
 | Gradual | said to us, not to the saints in glory (Bernard on the night office; editorial join) | fear as the first step (editorial; Augustine I.4.11 is on Mt 5:3) | controls |
 | Gospel | marks of the multitude (editorial) | controls | Mt 5:6 (editorial, with a caution) |
-| Offertory | the number kept (editorial); the martyrs and all the just (Bonaventure) | peace now in hope, at last in fact (Bonaventure's *Glossa*; Alphonsus; Fromage) | controls with the Gradual (Augustine on Wis 3:1; Bonaventure; Alphonsus) |
+| Offertory | the number kept (editorial); the martyrs and all the just (John of Varzy) | peace now in hope, at last in fact (John of Varzy's *Glossa*; Alphonsus; Fromage) | controls with the Gradual (Augustine on Wis 3:1; John of Varzy; Alphonsus) |
 | Communion | the multitude named (editorial) | Fromage's three; the Gospel's witnesses on the same verses | the good seen (editorial) |
 | Real disagreement inside | Augustine against Gregory on the number; Cyprian and Schuster against Augustine on ease | Hilary against the others on when, Augustine qualifying his own emphasis; on Mt 11:28, the burden as frailty and sin (Chrysostom; Augustine, Sermon XIX; Rabanus's first reading, after Jerome) or first as the Law's yoke (Gregory; Hilary, with the world's sins; Rabanus's second reading, after Jerome) | Basil against Aquinas and Bellarmine on bodily goods; Schuster against Alphonsus on whose souls |
 
@@ -553,13 +553,13 @@ contradict one another: a study may hold all three.
   him only a compiler of Augustine (research/scope.md section 10).
 - **Authors lists** in the manifest differ from this record: A also draws on
   Aquinas, Victorinus, Cyprian, Bernard and Sicard; B on Bernard, Fromage,
-  Bonaventure, Alphonsus and Gregory (*Moralia* I, on Mt 11:28), and on
+  John of Varzy, Alphonsus and Gregory (*Moralia* I, on Mt 11:28), and on
   Rabanus Maurus, whose commentary on Mt 5 and Mt 11:28 iteration 1 wrongly
   recorded as not found in the PL 107 OCR (he is known on Wisdom only through
-  Bonaventure); C on Bernard, Bonaventure, Alphonsus and Schuster, and not on
+  John of Varzy); C on Bernard, John of Varzy, Alphonsus and Schuster, and not on
   Durandus; Gregory the Great's *Moralia* XII is only an illuminating use for
   C.
-- Bernard, Victorinus, Cyprian, Bonaventure, Alphonsus, Peter of Celle and Bruno
+- Bernard, Victorinus, Cyprian, John of Varzy, Alphonsus, Peter of Celle and Bruno
   of Würzburg have no standing row and may not be presented as carrying a reading.
 - Do not say the sources are silent on why the Communion repeats three
   beatitudes (Fromage answers); do not quote Fromage in English as if from

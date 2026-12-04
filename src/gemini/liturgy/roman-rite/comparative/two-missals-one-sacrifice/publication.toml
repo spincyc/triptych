@@ -1,0 +1,33 @@
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[document]
+type = "liturgy-reference-v1"
+
+[document.main]
+pdftitle = "Two Missals, One Sacrifice: The 1962 and Postconciliar Roman Missals Compared"
+pdfsubject = "A comparative liturgical study of the 1962 typical edition and the postconciliar (1969/2002/2008; United States 2011) Roman Missal: sacrificial unity in Trent, Aquinas, Mediator Dei, and Sacrosanctum Concilium; historical arc from the ancient Roman Canon and Quo primum (1570) through 1962 and 1969-2011; synoptic 28-movement comparison of both Orders of Mass; Lectionary, calendar, posture, language, and silence; sacramental validity, liturgical law, and canonical discipline as of 3 December 2026."
+pdfkeywords = "1962 Roman Missal, postconciliar Roman Missal, Order of Mass, Roman Canon, Eucharistic Prayers, Council of Trent, Sacrosanctum Concilium, General Instruction of the Roman Missal, Summorum Pontificum, Traditionis custodes, comparative liturgy"
+title-style = "series-detail"
+series-line = "A Triptych Comparative Liturgical Study"
+title = "Two Missals, One Sacrifice"
+subtitle = "The 1962 and Postconciliar Roman Missals Compared"
+title-detail = '''\textit{Missale Romanum} (1962) and \textit{Missale Romanum} (2002/2008; U.S.\ 2011)\\[0.35em]
+Sacrificial Unity, Ritual Structure, and Canonical Discipline'''
+title-notice = '''This study compares the received liturgical books and documents universal
+canonical discipline as of 3~December 2026; it is neither an official
+liturgical book nor canonical advice. See Appendix~A,
+\textit{Scope, Edition, and Qualifications}.'''
+body = [
+  'sections/01-one-sacrifice',
+  'sections/02-historical-arc',
+  'sections/03-synoptic-order-of-mass',
+  'sections/04-lectionary-calendar-posture-language',
+  'sections/05-validity-and-canonical-discipline',
+  'sections/06-synthesis',
+]
+apparatus = [
+  { source = 'sections/90-scope-and-qualifications', roles = ['scope-appendix'] },
+  { source = 'sections/99-references', roles = ['references'] },
+]

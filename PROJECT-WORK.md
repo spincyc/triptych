@@ -5,15 +5,16 @@ This is Triptych's provider-neutral operational memory. Read it together with
 handoff, and before reporting completion. “Published,” “built,” “committed,”
 “pushed,” “review copy,” and “complete” are different states.
 
-Last reconciled: 2026-12-03.
+Last reconciled: 2026-12-04.
 
 ## Claude rewrites and new studies, 2026-12-03
 
 <!-- promised-deliverable: claude-showcase-publications-2026-12-03 -->
 
 On 2026-12-03 the maintainer asked for the whole recommended list of Claude
-work, carried out in parallel. **Finished and reviewed on the local branch
-`lane/claude-angels-web`. Nothing here is pushed or published.**
+work, carried out in parallel, and on 2026-12-04 for it to be reconciled with
+`main` and pushed. **Finished, reviewed and merged with `main`; not yet verified
+live.**
 
 | Work | Kind | Leaf |
 | --- | --- | --- |
@@ -34,15 +35,327 @@ the reviewer's words. Each leaf's `research/` directory holds its reviews. All
 eight PDFs compile, with no text past a margin, and the whole site builds and
 passes `tools/public-alpha verify --deployment-target github-pages`.
 
-The branch descends from `feature/triptych/docs`, which has not been moved to it.
-The request did not include pushing, merging to `main` or deployment.
-`make check-sources` still fails on the Gemini inventory, as it does on `main`: four
-files under `src/gemini/theology/mariology/magnificat-icon/` have no owner.
-
 A comparison of the prayers of the two Missals is excluded, because the
 repository holds the text of only 69 of about 500 postconciliar Collects. The
 Claude Third Sunday of Advent is being produced separately and is not part of
 this deliverable.
+
+## Claude postconciliar Third Sunday of Advent, Year B, 2026-12-13
+
+<!-- promised-deliverable: claude-pc-s03-advent-year-b-2026-12-13 -->
+
+**Complete and verified live.** On 2026-12-03 the
+maintainer asked for the Claude Novus Ordo proper-study documents for the Third
+Sunday of Advent, with publication to `main` on completion.
+
+Sunday, 13 December 2026 is the Third Sunday of Advent in Lectionary Year B
+(no. 8), permanent identity `pc-s03`,
+`liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b`.
+The memorial of St Lucy falls on the same date and is omitted. The production plan
+records the one-provider authorization. This is an independent Claude production;
+the published GPT leaf for the same identity and the 1962 leaves were closed to
+every stage.
+
+Run `6ebc2e3cd4749e63` (`proper-study` v20) was seeded at the authorization commit
+`5c718c1d43`. It reached ACCEPTED with 37 packets, 37 results and 25 interventions, with no escalations. It went
+through five cycles, all content defects found by cold reviews:
+- research once: nine findings, among them Fathers recorded as not found in texts the library holds, and a difficulty in the third interpretation named and not worked through;
+- the study twice: answers credited to witnesses who do not give them, an order of judgement that its own witnesses dispute, then an appointed verse unused and a wrong book number;
+- the concise study once: interpretations numbered beside other numbered things, and a comparison the study does not support;
+- the homily once: the argument lost where John's joy is explained, and the unearned gift blurred.
+
+The web review passed on its first try.
+
+| Commit | What it holds |
+| --- | --- |
+| `1f71961385` | source registrations, the shared formulary owner and edition registry rows |
+| `7f6b1ca48b` | the leaf; edition stamp `2026-12-04T07:22:44Z` |
+| `89aed13557` | the web receipt |
+| `091adce111` | installation: the Third Sunday row's Claude cell, three release records, products re-recorded, 107 binding paths refreshed |
+
+`main` took the work as a fast-forward to `6fe63f898e` after every deployment
+gate passed locally, and the Pages run deployed that commit
+([47330917576](https://github.com/spincyc/triptych/actions/runs/47330917576)).
+The live study, concise study and homily readers, their three print pages, the
+Novus Ordo catalog and the GPT reader of this Sunday match the local build byte
+for byte, and the publication manifest is equal as JSON. Native print compiled
+the study at 24 pages, the concise study at 10 and the homily at 3.
+
+Advisories stand. HOM-08 comes first in a revision: the homily's closing
+encouragement could be heard as an invitation to receive Communion before
+confession. The shared edition registry rows also moved the "Last revised" stamp
+on twelve other Claude readers; their text is unchanged. The run is archived in
+the leaf; the driver's account, with the defects left for other owners, is
+[CYCLES.md](workflows/reviews/claude-pc-s03-production-2026-12-03/CYCLES.md).
+
+## Gemini Wave 4 Showcase Slate and Saint Cleopas Study, 3 December 2026
+
+<!-- promised-deliverable: gemini-wave-4-showcase-and-cleopas-2026-12-03 -->
+
+**Reconciled with `origin/main` (`64122a8c29`), locally verified across all deploy gates, and authorized for push to `origin/main`.**
+Gemini expanded from 41 to 56 publications with 15 new independently authored,
+blind-reader cold-reviewed, remediated, and sign-off certified (`PASS`) leaves
+across 10 parallel authoring lanes:
+
+- **The Virtues** (`src/gemini/theology/virtues/`, 49 pp., 51 virtues + 8 qualified
+  states, TikZ taxonomy diagram, 50 bindings, 16/16 references; linked in
+  [Faith](library/faith.md));
+- **The Word Made Flesh: Postconciliar Christmas Time Seasonal Handbook (U.S.)**
+  (`src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/christmas/`,
+  first-to-market across providers, 43 pp., 101-season calendar verification,
+  110 bindings, 35/35 references; linked in
+  [Postconciliar Roman Rite](library/novus-ordo-liturgy.md));
+- **Our Lady of Guadalupe** (`src/gemini/theology/mariology/guadalupe/`, 23 pp.,
+  2 monochrome graphite plates, 49 bindings, 32/32 references; linked in
+  [Mary](library/mariology.md));
+- **Two Missals, One Sacrifice**
+  (`src/gemini/liturgy/roman-rite/comparative/two-missals-one-sacrifice/`, 26 pp.,
+  TikZ structural diagram, 134 bindings, 40/40 references; linked in
+  [Faith](library/faith.md));
+- **1962 Roman Sanctuary Pictorial Dictionary (6 derived editions)**
+  (`src/gemini/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/{comprehensive,altar-server,sacristan,mc-trainer,general-reader,pontifical-ceremonies}/`,
+  64 canonical TOML objects, 16 audited monochrome graphite plates, 90 pp.
+  across 6 PDFs; generalized `sanctuary-dictionary-v1`,
+  `tools/render-sanctuary-dictionary`, `tools/check-roman-sanctuary-artwork`,
+  `scripts/_native_print_artwork.py`, `scripts/document_schema_checks/liturgy.py`,
+  and `Makefile` for multi-provider 1962 dictionary support without altering GPT
+  outputs; linked in [1962 Roman Rite](library/traditional-latin-mass.md));
+- **Catholic Exorcism: History, Discipline, and Pastoral Practice (CE-01)**
+  (`src/gemini/history/catholic-exorcism/01-history-and-current-practice/`,
+  25 pp., 117 bindings, 53/53 references; linked in
+  [Catholic Exorcism](library/catholic-exorcism.md));
+- **Bread from Heaven (John 6 and the Manger)**
+  (`src/gemini/articles/scripture/john-6-bread-from-heaven/`, 25 pp., 89 bindings,
+  35/35 references; linked in [Scripture](library/scripture.md));
+- **Cleopas, Emmaus, and the Two Josephs**
+  (`src/gemini/articles/scripture/cleopas-emmaus-and-the-two-josephs/`,
+  original Gemini-exclusive study linking Luke 24:13–35, Hegesippus/Eusebius on
+  Clopas as Saint Joseph's brother, and Genesis 37–50 Joseph typology, 23 pp.,
+  2 mirrored monochrome graphite plates, 53 bindings, 34/34 references; linked in
+  [Scripture](library/scripture.md));
+- **Saint John Chrysostom** and **Saint John of Damascus**
+  (`src/gemini/biographies/saint-john-chrysostom/`, 23 pp., 26 bindings;
+  `src/gemini/biographies/saint-john-of-damascus/`, 22 pp., 31 bindings; both
+  first-to-market across providers; linked in
+  [Biographies](library/biographies.md) and promoted in
+  `guidance/biography-production-plan.md`).
+
+All 15 editions (349 pages total) prepared and compiled cleanly under the pinned
+`wasmtex-2026-47ff73bab1a2e548` native-print runtime (`0` failures), all 15
+leaves carry `research/cold-review.md` records with zero raw session UUIDs or
+machine paths, Gemini source inventories check clean (56 publications), and
+local deploy gates (`check-corpus-index`, `check-release-bindings`,
+`check-deployment-sources`, `public-site`, `public-alpha verify --deployment-target github-pages`,
+and `check-promised-deliverables`) passed over the merged tree before pushing
+to `origin/main`.
+
+## Whole-Bible Catena collection, from 3 December 2026
+
+<!-- promised-deliverable: whole-bible-catena-collection -->
+
+The collection covers the 73 books of the Catholic Bible in canonical order.
+Its agreed scope includes registered leads and eligible works found in a
+documented search of each book. Record catalogue, query, date and search
+limits. The opening revision `f82c8f4ce3` had 2,838 distinct fragments in
+48 books. The book and chapter harvests supply leads for the current pass.
+
+Use the [73-book collection register](docs/catena-collection.md), [collection procedure](src/sources/commentary/README.md#whole-bible-collection),
+[edition and unit reviews](src/sources/inventories/catena-whole-work-reviews-v1.toml)
+and [book coverage table](docs/septuagint-index.md). Run
+`tools/tpt commentary-work-index queue --book Gen` for the Genesis queue.
+The work-specific view reports complete source holdings, verified sections,
+areas awaiting collation and translation findings independently.
+
+| Work | Edition reviewed | Evidence and next action |
+| --- | --- | --- |
+| Bede, *Thirty Questions on Kings* | Giles, 1844, pp. 232–261 | Complete Latin letter and all 30 questions through *Amen*. The questions carry 72 discrete Scripture ranges. The English translation has its own recorded acquisition limit. |
+| Ambrose, *De patriarchis* | Schenkl, CSEL 32.2, pp. 125–160, via the Leipzig edition | All 59 sections in 12 chapters checked against the printing. Their 170 ranges reach 22 books. All 59 sections now have individually aligned Sophia Scriptura English passages. McHugh’s separate translation has a recorded reuse limit. |
+| Ambrose, *De Ioseph* | Schenkl, CSEL 32.2, pp. 73–122, via the Leipzig edition | All 85 sections in 14 chapters held. The proem has its own disposition. The remaining 84 sections have 221 Scripture ranges across 26 books, including Philemon. The print volume also holds *De patriarchis*. The complete Sophia Scriptura English has 84 paired exegetical passages and a reviewed proem. A marginal E in §9 was removed from the Latin reading text after collation. McHugh’s separate English edition is in copyright. |
+| Augustine, *De Genesi ad litteram imperfectus liber* | Isabella Image, revision 4, 2020 | All 63 printed section labels accounted for, including four prefatory units. The remaining 59 labels map to 46 reader passages. |
+| Augustine, same work in Latin | Zycha, CSEL 28.1, pp. 457–503, and Leipzig TEI | All 16 Latin chapters checked against Harvard and Getty copies. One prefatory chapter and fifteen exegetical chapters are accounted for. The [concordance](src/sources/works/augustine/de-genesi-ad-litteram-imperfectus-liber/editions/zycha-csel-28-1-leipzig-2014/artifacts/zycha-image-concordance-df1db748/concordance.toml) maps the 63 print paragraphs to the English sections. |
+| Augustine, *Locutionum in Heptateuchum libri septem* | Zycha, CSEL 28.1, pp. 505–629, and the complete 2014 Leipzig TEI | The opening notice and 735 numbered observations are accounted for. Of these 736 units, 677 expound 792 discrete Clementine ranges, 54 contain an opening notice or an unglossed lemma, and five expound an independently verified Greek reading. The [native verse links](src/sources/commentary/septuagint-native-fragments.yaml) preserve the Greek row, textual layer and print page. Lienhard’s published English translation has a recorded rights limit. |
+| John Chrysostom, *Eight Sermons on Genesis* | PG 54, cols. 581–620, checked against the Greek facsimile and Migne Reading Room | All 24 divisions of the eight-sermon series have Greek texts and a separately credited provisional English translation. The ninth sermon in the carrier has its own series boundary. |
+| Ambrose, *De mysteriis* | PL 16, cols. 405–426 and NPNF II.10, pp. 317–325 | Each language has 59 reviewed sections. In each edition 53 sections explain Scripture and six have individual dispositions. Their 115 distinct section-to-passage links reach 24 books. |
+| Ambrose, *De Noe* | Schenkl, CSEL 32.1, pp. 413–497 and Sophia Scriptura’s English | All 128 sections are accounted for in both languages, including 18 corrected section boundaries. The 123 exegetical sections in each edition have 253 distinct section-to-passage links in 26 books, including 157 in Genesis. |
+| Severian of Gabala, six creation homilies | Patristic Text Archive Greek and Sophia Scriptura English | All 49 Greek divisions and all 42 published English groups are mapped. The six Sophia links identify the omissions against Greek. Pearse’s independent English of the first homily retains its complete-work link for that homily. |
+| Ambrose, *De Tobia* | Schenkl, CSEL 32.2, pp. 519–573, and Sophia Scriptura English | Each language has 93 reviewed units. Sixty-nine expound Scripture and 24 have individual dispositions. The 151 distinct section-to-passage links reach 30 books. The English omits a sentence in §43 and the Latin printing marks a lacuna in §61. |
+| Augustine, *Quaestiones in Heptateuchum* | Zycha, CSEL 28.2 (1895), pp. 3–506, and the Leipzig TEI | The preface and all 652 numbered Latin questions across seven books were checked against the Harvard and Getty copies. Sophia Scriptura supplies four complete English questions. Lienhard’s translation of the whole work has a recorded reuse limit. The intake adds 549 Latin and four English passages with 907 canonical Scripture ranges. Seventeen additional Latin passages have checked Greek-only addresses, including an apparatus reading in Judges. |
+
+After the seven books of Augustine’s *Questions*, coverage reached 4,964 distinct canonical fragments across 62 books. The Septuagint register now also holds 22 passages with native Greek addresses.
+
+With the bilingual *De Tobia* corpus, 4,411 distinct fragments reach 62 books. The Severian and Ambrose translations at the previous checkpoint added 149 fragments. Source-level coverage reached 4,273 distinct fragments across 60 books. At the preceding checkpoint, coverage reached 4,124 distinct fragments across 60 books after these three works. The six complete language editions added 400 fragments. Before this addition, coverage stood at 3,724 distinct fragments across 54 books in the Clementine index. The five Greek-only observations are tracked separately. Before *Locutiones* was added, the count was 3,047 fragments across 53 books. All seven books of the Latin work were checked against the 1894 printing. [Perseus edition record](https://catalog.perseus.org/catalog/urn%3Acts%3AlatinLit%3Astoa0040.stoa070.opp-lat1).
+
+The [Genesis catalogue review](src/sources/commentary/acquisitions/2026-12-03-genesis-catalogues.json)
+accounts for the 92 previously queued Genesis identities and adds six leads,
+including Chrysostom’s eight early sermons. The two works of disputed
+authorship retain their own attribution review.
+The [Exodus catalogue review](src/sources/commentary/acquisitions/2026-12-03-exodus-catalogues.json) examines the 63 prior leads and locates five further works for Exodus. The catalogue evidence for Melito’s *Peri Pascha* joins the existing record.
+
+The following searches recorded each previously queued work and distinguished new book associations from corroborating evidence for existing ones.
+
+| Book and catalogue search | Previously queued works | New works for this book | Existing works corroborated |
+| --- | ---: | ---: | ---: |
+| [Leviticus](src/sources/commentary/acquisitions/2026-12-03-leviticus-catalogues.json) | 75 | 4 | 2 |
+| [Numbers](src/sources/commentary/acquisitions/2026-12-03-numbers-catalogues.json) | 67 | 5 | 1 |
+| [Deuteronomy](src/sources/commentary/acquisitions/2026-12-03-deuteronomy-catalogues.json) | 79 | 6 | 1 |
+| [Joshua](src/sources/commentary/acquisitions/2026-12-03-joshua-catalogues.json) | 63 | 6 | 3 |
+| [Judges](src/sources/commentary/acquisitions/2026-12-03-judges-catalogues.json) | 74 | 3 | 3 |
+| [Ruth](src/sources/commentary/acquisitions/2026-12-03-ruth-catalogues.json) | 60 | 7 | 2 |
+| [1 Samuel](src/sources/commentary/acquisitions/2026-12-03-1-samuel-catalogues.json) | 72 | 3 | 8 |
+| [2 Samuel](src/sources/commentary/acquisitions/2026-12-03-2-samuel-catalogues.json) | 69 | 6 | 3 |
+
+Verify accumulated changes in both readers before recording a reader release.
+
+## Joshua through 2 Samuel, 3 December 2026
+
+<!-- promised-deliverable: historical-books-catena-2026-12-03 -->
+
+All 104 chapters from Joshua through 2 Samuel were inspected for Challoner’s
+annotations. The Gutenberg witness has 153 note paragraphs, containing 165
+distinct notes. The separate American numbering and a printed edition establish
+the divisions, including the Judges 19:16 annotation embedded under 19:10.
+Augustine’s *Quaestiones in Heptateuchum* VI.1–12 and VII.1–16 supply 28
+Latin questions on Joshua and Judges. Ambrose’s *Expositio evangelii secundum
+Lucam* III.30–35 interprets all four chapters of Ruth. The English excerpt of
+III.30 in the Oxford *Catena Aurea* has a separate record identifying its translator.
+
+Bede’s *Thirty Questions on the Book of Kings* supplies eleven complete Latin
+replies from Giles’s 1844 volume VIII, pp. 233–241 and 259–261. Questions
+1–6 address 1 Samuel and 7–10 address 2 Samuel. Question 30 also addresses
+the Philistine ban on smiths in 1 Samuel 13:19 while expounding the deportation
+of craftsmen in 2 Kings 24:14. The 1999 English translation by W. Trent Foley
+is recorded in the translation register.
+
+The 211 new passages take the Catena to 2,838 fragments across 48 books.
+Joshua has 48 fragments, Judges 64, Ruth 11, 1 Samuel 67 and 2 Samuel 43.
+The new passages have 283 passage-to-chapter links. Each passage is counted
+once in each chapter it interprets.
+[Book counts and witnesses](docs/septuagint-index.md) ·
+[Verse cross-references](src/sources/commentary/fragment-loci.yaml)
+
+Source validation and all 183 Catena regression tests passed. The sealed
+release contains 33,108 files in 13 products. All 211 new passage texts and
+283 chapter memberships matched their source records, and 3,387 verse checks
+across 117 chapters confirmed the passages’ inclusion or absence. Chromium
+and Lectern each passed the same 66 verse and language checks and opened
+28 passage bodies, including the linked English excerpt of Ambrose III.30.
+The indexed reader covers 91,315 files and 62,568 source records. The work
+is committed locally on `feature/catena`.
+
+## Pentateuch commentary, 3 December 2026
+
+<!-- promised-deliverable: pentateuch-catena-2026-12-03 -->
+
+The five books gained 325 distinct commentary passages. The Latin holdings
+are 73 complete numbered questions from Augustine’s *Quaestiones in
+Heptateuchum*, collated with Joseph Zycha’s 1895 printing. The selection is
+I.1–15, II.1–17, III.4–6 and 10–19, IV.3–15, and V.1–8 and 16–22.
+Question V.20 compares the Greek and Hebrew-based renderings of the
+third-year tithe in Deuteronomy 14:28–29.
+
+The 252 English notes are Richard Challoner’s annotations to the
+Pentateuch in the registered Gutenberg witness. Each of its 246 note
+paragraphs was checked against the separately numbered American notes in
+120 chapters. Five paragraphs contain eleven separately headed annotations.
+The verse links distinguish the passage under discussion from a passing citation.
+For example, Challoner compares the bed and the staff in Genesis 47:31 and
+Hebrews 11:21. The two works have independent authorship and edition records.
+[Augustine’s editions](src/sources/works/augustine/quaestiones-in-heptateuchum/) ·
+[Challoner’s annotations](src/sources/works/richard-challoner/old-testament-annotations/) ·
+[Book counts and witnesses](docs/septuagint-index.md)
+
+The integrated Catena has 2,627 distinct fragments across 39 books.
+Genesis has 1,606, Exodus 76, Leviticus 42, Numbers 59 and Deuteronomy 54.
+A fragment is counted once in each book it interprets.
+
+The source checks passed. Independent builds agreed across 32,593 files
+in 13 products. Verification compared all 325 new bodies and all 373
+chapter memberships with the registered records. Chromium and Lectern
+each passed 53 verse and language checks, including the gaps between
+distinct verse ranges. The indexed reader covers 91,081 files and
+62,338 source records. The holdings are committed locally on `feature/catena`.
+
+## GPT U.S. Fourth Sunday of Advent, Year B, 20 December 2026
+
+<!-- promised-deliverable: gpt-pc-s04-b-2026-12-20 -->
+
+The U.S. calendar appoints Lectionary no. 11 for the Fourth Sunday of Advent,
+Year B, on 20 December 2026. The full study and its companions follow the
+promise to David through Psalm 89 and the Annunciation, alongside the
+obedience of faith in Romans. [Research scope](src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/research/scope.md)
+
+Run `064ec68e4dfdf252` reached **ACCEPTED** after independent reviews of
+the research, full study, concise guide, homily and web reader. Two exports
+reproduced the archive byte for byte with 37 packets, 37
+results and 0 recorded interventions. [Production record](workflows/reviews/gpt-pc-s04-b-advent-2026-12-20/CYCLES.md)
+and [archive verification](workflows/reviews/gpt-pc-s04-b-advent-2026-12-20/ARCHIVE-VERIFICATION.json)
+
+Native print compilation verified the 24-page full study,
+10-page concise guide and 3-page parish homily.
+[Print receipts](workflows/reviews/gpt-pc-s04-b-advent-2026-12-20/NATIVE-PRINT/summary.json)
+
+After integration with the 1962 Advent III publication, the Fourth Sunday
+study and concise guide reproduced the reviewed text with updated revision
+timestamps. The homily reproduced byte for byte.
+
+GitHub Pages deployed revision `63b84a294b` after the Actions API recovered
+the named source-check results for that same commit. All three links in the live
+Novus Ordo catalog opened the expected readers. Their HTML matched the
+verified local build byte for byte. [Pages deployment](https://github.com/spincyc/triptych/actions/runs/47239867983) and
+[Novus Ordo catalog](https://mystago.gy/library/novus-ordo-liturgy.html)
+
+## Claude 1962 Third Sunday of Advent, 2026-12-13
+
+<!-- promised-deliverable: claude-1962-03-advent-2026-12-13 -->
+
+**Complete and verified live.** On 2026-12-03 the
+maintainer asked for the Claude 1962 proper-study documents for the Third
+Sunday of Advent, with publication to `main` on completion.
+
+Sunday, 13 December 2026 is the Third Sunday of Advent, permanent identity
+`03`, `liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent`.
+St Lucy's feast falls on the same date and is not commemorated (Rubricae
+generales 15, 95, 111 a). The production plan records the one-provider
+authorization. This is an independent Claude production; the published GPT and
+Gemini leaves for the same identity were closed to every stage.
+
+Run `8c9751d023c6a0bb` (`proper-study` v20) was seeded at the authorization commit
+`f5339c9335`. It reached ACCEPTED with 37 packets, 37 results and 25
+interventions, with no escalations. It went through five cycles, all content
+defects found by cold reviews:
+- research once: a misread quotation in Augustine, an interpretation its own witness contradicted, Anthony of Padua missing from a comparison, and Aquinas rows deferred without need;
+- the study twice: Fathers and appointed texts credited with the study's own inferences, John as the voice never explained, a difficulty left unanswered and English composed for two prayers, then one more credited claim;
+- the concise study once: a comparison that misled on which interpretation answers what;
+- the homily once: what the Lord's nearness is, and unclear pronouns.
+
+The web review passed on its first try.
+
+| Commit | What it holds |
+| --- | --- |
+| `d83fd90d8d` | source registrations and the chronology event for the Gospel |
+| `c317b7ac91` | the leaf; edition stamp `2026-12-03T17:51:36Z` |
+| `3ad4414aca` | the web receipt |
+| `2270706b1a` | installation: the Third Sunday row's Claude cell, three release records, products re-recorded, 120 binding paths refreshed |
+
+Advisories stand. SYN-002 (the study's scope appendix omits the Immaculate
+Conception exception), HOM-008, STU-023, STU-027 and WEB-001 are worth a first
+revision. The chronology event also adds a generated date row to the GPT and
+Gemini readers of this Sunday; their sources are unchanged. The run is archived
+in the leaf; the driver's account, with the defects left for other owners, is
+[CYCLES.md](workflows/reviews/claude-1962-03-production-2026-12-03/CYCLES.md).
+
+`main` took the work as a fast-forward to `c43a56d0ef` after every deployment
+gate passed locally, and the Pages run deployed that commit
+([47225960548](https://github.com/spincyc/triptych/actions/runs/47225960548)).
+The live study, concise study and homily readers, their three print pages, the
+Traditional Latin Mass catalog and the GPT and Gemini readers of this Sunday
+match the local build byte for byte, and the publication manifest is equal as
+JSON. Native print compiled the study at 23 pages, the concise study at 11 and
+the homily at 3.
+
+Merging `main` left two things to their owners: the GPT and Gemini publication
+inventories are stale on `main`, so the source-family ledger could not be
+refreshed. Neither is a deployment gate.
 
 ## GPT U.S. Third Sunday of Advent, Year B, 13 December 2026
 

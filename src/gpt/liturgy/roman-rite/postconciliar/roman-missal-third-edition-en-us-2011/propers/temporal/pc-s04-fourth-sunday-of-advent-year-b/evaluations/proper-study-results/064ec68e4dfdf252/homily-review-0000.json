@@ -1,0 +1,224 @@
+{
+  "disposition": "PASS",
+  "findings": [
+    {
+      "id": "HOM-001",
+      "location": "sections/homily-10-spoken.tex, line 11, from \u201cShe has one thing more to say\u201d through \u201cwe have her words\u201d",
+      "problem": "The paragraph says three times that Mary wants the child. The listener must also hold \u201cthe first\u201d and \u201cthe next\u201d in mind to recover the two clauses that Ambrose explains. The paragraph has already established her willingness before the turn to telling children the Christmas story.",
+      "required_result": "Let each clause lead straight to Ambrose\u2019s point. For example, \u201cWhen Mary calls herself the Lord\u2019s servant, Ambrose hears her readiness to do what God asks. Then she asks for his word to come true in her. She wants to be the mother of this child.\u201d The paragraph can end there.",
+      "severity": "advisory"
+    },
+    {
+      "id": "HOM-002",
+      "location": "sections/homily-10-spoken.tex, line 13, \u201cDavid had gone to his grave trusting that God would give his people a king\u201d",
+      "problem": "The indefinite \u201ca king\u201d can sound as if David died still waiting for a successor. David lived to thank God for Solomon\u2019s accession in 1 Kings 1:46\u201348. The earlier paragraph already identifies the enduring throne, and Bernard really does picture David pleading with Mary.",
+      "required_result": "Name what remained to be fulfilled, for example, \u201cGod had promised David that his throne would endure forever.\u201d",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 0,
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "postconciliar",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance",
+            "gradual-entrance-psalm",
+            "collect",
+            "first-reading",
+            "psalm",
+            "gradual-responsory",
+            "second-reading",
+            "acclamation",
+            "gradual-alleluia",
+            "gospel",
+            "gradual-offertory-gabriel",
+            "gradual-offertory-elizabeth",
+            "offerings",
+            "preface",
+            "communion",
+            "gradual-communion-psalm",
+            "after-communion",
+            "advent-blessing"
+          ],
+          "key": "spoken",
+          "kind": "homily",
+          "path": "sections/homily-10-spoken.tex",
+          "references": [
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [],
+          "key": "homily-notes",
+          "kind": "terminal-apparatus",
+          "path": "sections/homily-90-notes.tex",
+          "references": []
+        }
+      ],
+      "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b",
+      "element_keys": [
+        "entrance",
+        "gradual-entrance-psalm",
+        "collect",
+        "first-reading",
+        "psalm",
+        "gradual-responsory",
+        "second-reading",
+        "acclamation",
+        "gradual-alleluia",
+        "gospel",
+        "gradual-offertory-gabriel",
+        "gradual-offertory-elizabeth",
+        "offerings",
+        "preface",
+        "communion",
+        "gradual-communion-psalm",
+        "after-communion",
+        "advent-blessing"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "Augustine of Hippo",
+            "Robert Bellarmine",
+            "Thomas Aquinas",
+            "Jerome"
+          ],
+          "carrying_authors": [
+            "Augustine of Hippo",
+            "Robert Bellarmine"
+          ],
+          "component_keys": [
+            "davids-house"
+          ],
+          "element_keys": [
+            "entrance",
+            "gradual-entrance-psalm",
+            "collect",
+            "first-reading",
+            "psalm",
+            "gradual-responsory",
+            "second-reading",
+            "acclamation",
+            "gradual-alleluia",
+            "gospel",
+            "gradual-offertory-gabriel",
+            "gradual-offertory-elizabeth",
+            "offerings",
+            "preface",
+            "communion",
+            "gradual-communion-psalm",
+            "after-communion",
+            "advent-blessing"
+          ],
+          "key": "davids-house",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ],
+          "title": "The house that outlived its kings"
+        },
+        {
+          "authors": [
+            "Ambrose of Milan",
+            "Irenaeus of Lyons",
+            "Bernard of Clairvaux",
+            "Thomas Aquinas",
+            "John Chrysostom"
+          ],
+          "carrying_authors": [
+            "Ambrose of Milan",
+            "Irenaeus of Lyons"
+          ],
+          "component_keys": [
+            "marys-answer"
+          ],
+          "element_keys": [
+            "entrance",
+            "gradual-entrance-psalm",
+            "collect",
+            "first-reading",
+            "psalm",
+            "gradual-responsory",
+            "second-reading",
+            "acclamation",
+            "gradual-alleluia",
+            "gospel",
+            "gradual-offertory-gabriel",
+            "gradual-offertory-elizabeth",
+            "offerings",
+            "preface",
+            "communion",
+            "gradual-communion-psalm",
+            "after-communion",
+            "advent-blessing"
+          ],
+          "key": "marys-answer",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ],
+          "title": "The answer Gabriel waited to hear"
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-chronology",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b",
+    "files": {
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/preamble.tex": "93c252c481a4938db4b70b9f09a0edeaa667a0db8bf94e643caa07e7f2b34619",
+      "src/common/propers-format.tex": "7fd57a91416b5e024011f781e2f124fa2fe07132fbec315abb6f5c0c323ceeec",
+      "src/common/propers-homily.tex": "bd8098dbbd899d7942bad73ffbe7f7dba30d63d59df363a81745a8f68125499b",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/homily.tex": "2cedb0edd5892aff058f56cbf3c3b938c885bd63843fcb34ef6a00f0511cb389",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/research/interpretations.md": "cad0e5782c102c836c44bb99915238f3d998db71ba41105b41a8a25b3c44c198",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/sections/homily-10-spoken.tex": "0091a8c7308ce45241271e1f1e09479e298bf8c098ed4c0f4baec8d778b4f8dd",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/sections/homily-90-notes.tex": "6ffa4821de4916c9f4bb0bc72a7e6f47e8b39f8e0f2b3658d7ccc3c1be719f90"
+    },
+    "generation_provenance": {
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "20",
+            "81d5ea24d5b46f918fcf703ca2c7f13dd9b7154fa34b674219fac23785449f64",
+            "064ec68e4dfdf252",
+            "842bae03aed1c5d7283fd5fe6bd90c359425d209",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "provider": "gpt",
+    "review": "homily",
+    "schema": 1
+  },
+  "stage": "homily-review",
+  "summary": "The question Mary asked passes after a continuous reading and comparison with Luke 1:8\u201345, Nathan\u2019s promise, Romans 16:25\u201327, Ambrose II.14\u201316, Bernard IV.8, the Prayer over the Offerings on Missal p. 159 and the study\u2019s account of Mary\u2019s reply. Line 17 shows what a parent could miss by hearing a refusal in a question like Mary\u2019s, an invitation distinct from those of the preceding three Advent homilies. The 1,033 spoken words give about 10 minutes 20 seconds at the stated 100 words per minute, a written estimate."
+}

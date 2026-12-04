@@ -3,9 +3,13 @@
 from pathlib import Path
 import sys
 import unittest
+from unittest.mock import patch
+
+import yaml
 
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "scripts"))
+import _septuagint as septuagint
 from _septuagint import Catalogue
 
 
@@ -84,3 +88,91 @@ class SeptuagintTests(unittest.TestCase):
         self.assertGreaterEqual(
             sum(r["held_fragments"] for r in result["fragment_coverage"]), result["distinct_fragments"]
         )
+
+
+class SeptuagintNativeFragmentTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.cat = septuagint.Catalogue(ROOT)
+
+    def test_verified_native_passages_resolve_by_label_and_ordinal(self):
+        cases = [
+            ("001", "46", "28", 1406, "1.192", "running-text"),
+            ("005", "6", "12", 207, "5.19", "apparatus"),
+            ("005", "32", "43", 899, "5.78", "running-text-and-apparatus"),
+            ("006", "21", "42d", 572, "6.22", "running-text"),
+            ("008", "4", "8", 99, "7.15", "running-text"),
+        ]
+        for number, chapter, verse, ordinal, locus, layer in cases:
+            with self.subTest(locus=locus):
+                key = f"tlg0527.tlg{number}.1st1K-grc1"
+                named = self.cat.lookup("native", key, chapter, verse, None)
+                addressed = self.cat.lookup("native", key, None, None, ordinal)
+                self.assertEqual(named["native_fragments"], addressed["native_fragments"])
+                fragment, = [f for f in addressed["native_fragments"] if f["locus"] == locus]
+                self.assertEqual((fragment["chapter"], fragment["verse"], fragment["ordinal"]),
+                                 (chapter, verse, ordinal))
+                self.assertEqual(fragment["evidence"], layer)
+                self.assertEqual(fragment["source_reader"], "sources/#passage=" + fragment["passage_id"])
+                self.assertTrue(fragment["print_url"].startswith("https://"))
+
+    def test_chapter_and_book_show_only_their_own_native_fragments(self):
+        key = "tlg0527.tlg005.1st1K-grc1"
+        results = self.cat.lookup("native", key, None, None, None)["native_fragments"]
+        self.assertTrue({"5.19", "5.78"} <= {r["locus"] for r in results})
+        chapter = self.cat.lookup("native", key, "6", None, None)
+        self.assertIn("5.19", [r["locus"] for r in chapter["native_fragments"]])
+        self.assertTrue(all(r["chapter"] == "6" for r in chapter["native_fragments"]))
+
+    def test_no_inferred_canonical_or_english_fragment_or_neighbouring_verse(self):
+        queries = [
+            ("canonical", "Jos", "21", "42", None),
+            ("brenton", "Jos", "21", "42", None),
+            ("native", "Joshua", "21", "42", None),
+            ("native", "Joshua", None, None, 571),
+            ("native", "Genesis", "46", "29", None),
+        ]
+        for query in queries:
+            with self.subTest(query=query):
+                self.assertEqual(self.cat.lookup(*query)["native_fragments"], [])
+
+    def test_stale_numbering_and_stale_source_manifest_are_rejected(self):
+        cat = septuagint.Catalogue(ROOT)
+        register = yaml.safe_load(septuagint.read_file(ROOT, str(septuagint.NATIVE_FRAGMENTS)))
+        fragment = register["fragments"][0]
+        with self.assertRaisesRegex(ValueError, "stale native passage review"):
+            cat.native_source_passage(fragment["passage_path"], fragment["passage_id"], "0" * 64)
+        fragment["ordinal"] += 1
+        original = septuagint.read_file
+        def wrong_address(root, path):
+            if path == str(septuagint.NATIVE_FRAGMENTS):
+                return yaml.safe_dump(register).encode()
+            return original(root, path)
+        with patch.object(septuagint, "read_file", wrong_address):
+            with self.assertRaisesRegex(ValueError, "stale native fragment address"):
+                cat.native_fragments(fragment["member"])
+
+    def test_sources_product_matches_selected_corpus_reads_and_print_evidence(self):
+        class SelectedReads:
+            def read(self, path):
+                return septuagint.read_file(ROOT, path)
+
+            def paths(self, prefix, suffix):
+                return sorted(str(p.relative_to(ROOT)) for p in (ROOT / prefix).glob("*/artifact.toml")
+                              if str(p).endswith(suffix))
+
+        baked = self.cat.browser_product()
+        self.assertEqual(septuagint.native_browser_product(ROOT, index=SelectedReads()), baked)
+        atlas = baked["rows"]
+        for member, ordinal, locus in [("001", 1406, "1.192"), ("005", 207, "5.19"),
+                                       ("005", 899, "5.78"), ("006", 572, "6.22"), ("008", 99, "7.15")]:
+            key = f"tlg0527.tlg{member}.1st1K-grc1"
+            native = self.cat.lookup("native", key, None, None, ordinal)
+            fragment, = [f for f in native["native_fragments"] if f["locus"] == locus]
+            row = atlas[f"{key}/{ordinal}"]
+            self.assertEqual(row["text"], native["rows"][0]["text"])
+            self.assertIn("CC BY-SA", row["rights_basis"])
+            self.assertIn(f"{key}%2F{ordinal}", fragment["native_reader"])
+            self.assertTrue(any(item["passage_id"] == fragment["passage_id"] and
+                                item["evidence"] == fragment["evidence"] and item["print_url"] == fragment["print_url"]
+                                for item in row["commentary"]))

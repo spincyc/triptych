@@ -1,0 +1,106 @@
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[[structure]]
+role = "edition-manifest"
+data = "src/gemini/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/research/edition-manifest.md"
+
+[[structure]]
+role = "artwork-audit"
+data = "src/gemini/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/research/artwork-manifest.md"
+
+[[structure]]
+role = "object-inventory"
+data = "src/gemini/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/research/object-inventory.md"
+
+[document]
+type = "sanctuary-dictionary-v1"
+
+[document.main]
+title = 'The Pictorial Dictionary of the 1962 Roman Sanctuary'
+subtitle = 'Architecture, Altar Appointments, Sacred Vessels, Linens, Books, Vestments, and Insignia'
+edition-line = 'Comprehensive 1962 Roman Rite edition'
+opening-title = 'How this visual atlas is arranged'
+opening-text = 'Begin with the whole-sanctuary elevation on the next page, then proceed in liturgical order through sanctuary architecture, altar appointments, sacred vessels and linens, liturgical books, service and incense instruments, vestments of priest, deacon, and subdeacon, pontifical insignia, server and seasonal equipment, related ceremonies, and chronologically ordered pre-1962 historical forms.'
+selection = 'ed-comprehensive'
+opening = "composition"
+opening-composition = '''%
+  \DictionaryPlateHeader
+    {Opening sanctuary composition}
+    {The 1962 Roman sanctuary seen whole}
+    {Missale Romanum 1962}
+  \noindent
+  \begin{minipage}[t]{0.55\linewidth}
+    \vspace{0pt}\centering
+    \includegraphics[width=4.05in,height=3.04in,keepaspectratio]
+      {liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/shared/artwork/graphite/rsd-art-01-sanctuary-composition.png}
+  \end{minipage}\hfill
+  \begin{minipage}[t]{0.42\linewidth}
+    \vspace{0pt}
+    {\fontsize{8.8}{10.5}\selectfont
+    \textbf{Reading the sanctuary as one liturgical whole.}\par
+    Every appointment of the 1962 Roman Mass stands in ordered liturgical
+    relation to the altar of sacrifice. Moving from the foreground rail inward
+    toward the high altar reveals how architecture, light, linen, and movement
+    order the liturgy.\par}
+    \vspace{0.09in}
+    {\fontsize{8.0}{9.6}\selectfont
+    \textbf{1. High altar, predella, and steps.}\enspace The consecrated mensa
+    rises on steps and predella, dressed in three linen cloths and a frontal
+    antependium.\par
+    \vspace{0.05in}
+    \textbf{2. Gradines, reredos, cross, and lights.}\enspace Six matched
+    candlesticks flank the central altar crucifix along the gradines before the
+    reredos.\par
+    \vspace{0.05in}
+    \textbf{3. Tabernacle, conopaeum, and lamp.}\enspace The fixed central
+    tabernacle stands completely veiled in its tent-like conopaeum beneath the
+    burning sanctuary lamp.\par
+    \vspace{0.05in}
+    \textbf{4. Three altar cards.}\enspace The framed \textit{tabellae
+    secretarum} stand on the mensa during Mass alone.\par
+    \vspace{0.05in}
+    \textbf{5. Sedilia, credence, and communion rail.}\enspace Along the
+    Epistle (right) side sit the three-seat ministerial bench and clothed
+    credence table; across the foreground, the baluster communion rail carries
+    its white houseling cloth.\par}
+  \end{minipage}\par
+  \vspace{0.18in}
+  {\color{rsdrule}\hrule height 0.35pt}\vspace{0.12in}
+  \noindent
+  \begin{minipage}[t]{0.312\linewidth}
+    {\fontsize{8.1}{9.8}\selectfont
+    \textbf{Gospel and Epistle sides.}\par
+    Facing the altar, the left side is the Gospel side (\textit{in cornu
+    Evangelii}), where the Gospel is read and the Paschal candle or episcopal
+    throne stands. The right side is the Epistle side (\textit{in cornu
+    Epistolae}), where the credence table, cruets, lavabo dish, and ministerial
+    sedilia stand.\par}
+  \end{minipage}\hfill
+  \begin{minipage}[t]{0.312\linewidth}
+    {\fontsize{8.1}{9.8}\selectfont
+    \textbf{Zones of reverence.}\par
+    The sanctuary lamp and conopaeum signal the Real Presence in the tabernacle,
+    governing genuflections upon crossing the center. Consecrated vessels and
+    sacred linens belong strictly to clerics in major orders or expressly
+    authorized sacristans.\par}
+  \end{minipage}\hfill
+  \begin{minipage}[t]{0.312\linewidth}
+    {\fontsize{8.1}{9.8}\selectfont
+    \textbf{From ordinary Mass to solemn rites.}\par
+    The following plates move from these fixed architectural furnishings to the
+    altar appointments, sacred vessels, linens, books, service and incense
+    instruments, vestments of priest, deacon, and subdeacon, pontifical
+    insignia, seasonal ceremonies, and earlier Roman forms.\par}
+  \end{minipage}\par
+  \vfill
+  {\color{rsdrule}\hrule height 0.35pt}\vspace{4pt}
+  {\fontsize{7.4}{8.8}\selectfont\itshape\color{rsdmuted}%
+    Representative monochrome sanctuary elevation aligned with
+    \textit{Rubricae generales Missalis Romani} 526--528, the 1917
+    \textit{Codex Iuris Canonici} cc.~1268--1271, and the
+    \textit{Caeremoniale Episcoporum} I, c.~12. Architectural style, step
+    count, and ornament vary legitimately by church; the required liturgical
+    appointments and liturgical placement remain constant.\par}
+  \clearpage'''

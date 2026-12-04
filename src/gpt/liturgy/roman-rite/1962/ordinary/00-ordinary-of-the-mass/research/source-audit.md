@@ -63,7 +63,7 @@ Official public texts used include <https://www.vatican.va/content/pius-xii/en/e
 | *Liber pontificalis* | Life of Sergius I, no. 86 | Historical notice concerning introduction of the Agnus Dei chant; used with the source's genre and transmission limits. |
 | *Ordo Romanus I* | Andrieu, *Ordines Romani*, II (1948), pp. 38--51 for recension/date; pp. 81--108, nn. 42--71 for the entrance through conclusion | Papal stational movement, differentiated ministry, Gospel procession, offertory, Canon gestures, Communion, and dismissal. Short- and long-recension evidence is kept distinct. |
 
-Justin's Dods--Reith English was checked in the exact ANF volume 1 facsimile
+Marcus Dods’s translation of Justin was checked in the exact ANF volume 1 facsimile
 (Buffalo, 1887) at chapter 65, printed p. 185 / artifact PDF p. 203, and chapter
 67, printed pp. 185--186 / artifact PDF pp. 203--204, together with the paired
 raw-OCR ranges. The complete translated apology is centrally bounded for later

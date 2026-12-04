@@ -1,0 +1,21 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.ambrose.de-patriarchis.2014-leipzig-schenkl-csel-32-2.sections-1-59-94b509ae"
+edition_id = "edition.ambrose.de-patriarchis.2014-leipzig-schenkl-csel-32-2"
+storage = "tracked"
+artifact_type = "checked-transcription"
+media_type = "text/plain; charset=utf-8"
+rights_status = "licensed"
+rights_jurisdiction = "International"
+license = "CC-BY-SA-4.0"
+rights_basis = "Ambrose of Milan wrote the Latin. Karl Schenkl edited the 1897 CSEL 32.2 printing. The file credits Jouve with the OCR, correction and encoding for the University of Leipzig, its publisher in 2014, and licenses the electronic edition under Creative Commons Attribution-ShareAlike 4.0 International (https://creativecommons.org/licenses/by-sa/4.0/). The full contributor statement is preserved in the XML header. Triptych shares its normalized and print-corrected adaptation under the same license."
+source_url = "https://raw.githubusercontent.com/OpenGreekAndLatin/csel-dev/2813e3a52b4206df0324299e5110e5bd0d95cee4/data/stoa0022/stoa019/stoa0022.stoa019.opp-lat1.xml"
+derived_from = "artifact.ambrose.de-patriarchis.2014-leipzig-schenkl-csel-32-2.tei-1c44bc4c"
+transformation = "Extract all running text of §§1–59 in order, omit critical and biblical apparatus, running matter and layout, collapse whitespace, and set one complete printed section per UTF-8 line. Preserve the editor’s angle-bracket supplements. Compare the text with Schenkl’s printed pages, separate fused words and correct OCR. Restore the printed starts of §16 (Et quia per admixtionem) and §49 (unde dicit); correct castitatis (§11), iudex (§16), flos (§19), et in sanguine and uuam (§24), and os (§51), among other corrections. Normalize evident spurious punctuation and line-end divisions."
+provenance = "Schenkl, CSEL 32.2 (1897), title on print p. 123 and body pp. 125–160. https://archive.org/details/corpusscriptoru13wiengoog/page/n183/mode/1up. Page images from https://archive.org/download/corpusscriptoru13wiengoog/corpusscriptoru13wiengoog.pdf (SHA-256 924ff27b1e7135fdf08e78306202ef3b366b6d97e1666a25e02853981b20c799). On these leaves the one-based PDF page is the print page + 59 and the zero-based Internet Archive leaf is the print page + 58."
+indexable = true
+retrieved = "2026-12-03"
+sha256 = "94b509aecbb60a086763b1d7c06af7bbf3881f57a0fe75780e7517aa301eaf59"
+byte_size = 45628
+path = "src/sources/works/ambrose/de-patriarchis/editions/2014-leipzig-schenkl-csel-32-2/artifacts/sections-1-59-94b509ae/de-patriarchis-sections-1-59.txt"
+encoding = "utf-8"

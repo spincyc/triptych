@@ -133,13 +133,14 @@ def dictionary_artworks(root: Path, provider: str, leaves) -> dict[str, tuple[se
     once across the requested leaves instead of repeating them per edition.
     """
     root = Path(root).resolve()
-    _need(provider == "gpt", "no canonical sanctuary dictionary owner")
+    owner = root / "src" / provider / DICTIONARY
+    _need(provider in {"gpt", "claude", "gemini"} and (owner / "shared/schema/inventory-schema.toml").is_file(),
+          "no canonical sanctuary dictionary owner")
     requested = list(leaves)
     for leaf in requested:
         _need(leaf in DICTIONARY_LEAVES, "unknown sanctuary dictionary edition: " + DICTIONARY + "/" + str(leaf))
     if not requested:
         return {}
-    owner = root / "src" / provider / DICTIONARY
     generator = _module(root / "tools/render-sanctuary-dictionary", "_native_print_dictionary_generator")
     checker = _module(owner / "shared/schema/validate_inventory.py", "_native_print_dictionary_validator")
     schema_path = owner / "shared/schema/inventory-schema.toml"
@@ -179,7 +180,14 @@ def dictionary_artworks(root: Path, provider: str, leaves) -> dict[str, tuple[se
                          and record["id"] not in generator.PUBLIC_RENDER_HOLD_IDS),
                         key=lambda record: (record.get("sort_name", record["preferred_english_name"]).casefold(), record["id"]))
         _need(bool(chosen), "canonical dictionary edition selects no admitted records")
-        generated = "\n".join(generator.dense_edition_tex(chosen, edition, render_owners))
+        generated = "\n".join(
+            generator.dense_edition_tex(
+                chosen,
+                edition,
+                render_owners,
+                use_gpt_plate_plans=(provider == "gpt"),
+            )
+        )
         main = _clean((owner / leaf / "main.tex").read_text(encoding="utf-8"))
         values, placed = [], []
         fixed = list(fixed_base)
@@ -239,7 +247,9 @@ def dictionary_artwork(root: Path, provider: str, canonical: str) -> tuple[set[s
     card shows its record's first artwork and every other card its first two
     distinct artworks; fixed matter contributes its literal graphics.
     """
-    _need(provider == "gpt" and canonical.startswith(DICTIONARY + "/"), "no canonical sanctuary dictionary owner")
+    _need(provider in {"gpt", "claude", "gemini"} and canonical.startswith(DICTIONARY + "/")
+          and (Path(root).resolve() / "src" / provider / DICTIONARY / "shared/schema/inventory-schema.toml").is_file(),
+          "no canonical sanctuary dictionary owner")
     leaf = canonical.removeprefix(DICTIONARY + "/")
     _need(leaf in DICTIONARY_LEAVES, "unknown sanctuary dictionary edition: " + canonical)
     return dictionary_artworks(root, provider, (leaf,))[leaf]

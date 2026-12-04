@@ -1,0 +1,23 @@
+{
+  "artifact_path": "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b/research/context.md",
+  "disposition": "PASS",
+  "iteration": 0,
+  "notes": [
+    "Files to commit:",
+    "  NEW src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b/main.tex (reserved-owner comment only)",
+    "  NEW src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b/research/context.md",
+    "  NEW src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/shared/formularies/pc-s03-third-sunday-of-advent/propers/verified.md",
+    "  MOD src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/registry/formula-dispositions.md",
+    "  MOD src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/registry/occurrences-2026.md",
+    "  MOD src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/registry/README.md",
+    "Makefile unchanged: the pc-s03 owner edge already existed and resolves to the Claude owner under make -n -p PROVIDER=claude.",
+    "Checks run: source-library validate passed; postconciliar_shared_owner resolves the new owner; relative links in the five records exist; git diff --check clean.",
+    "Receipts for source registration, in the worker scratch directory workers/resolve-context-0/dl/ (keep until that stage finishes). Eight states are unregistered: 121326.html (5b57ea68), direct-girm-2.html (5636017b), direct-girm-7.html (f68f86e5), direct-girm-8.html (27dc57d0), nv-nt_evang-ioannem.html (bea22a15), nv-nt_epist-i-thessalonicenses.html (b0f61575), nv-nt_epist-philippenses.html (3ffa8bf1), bb.html (bfb600dc). Full hashes and URLs are in context.md.",
+    "Not registration receipts: 121326-b.html and girm-6.html are HTTP 403 answers. Neither request was repeated.",
+    "Not read: the printed United States Lectionary volume, any United States altar-book printing (including its Preface rubric for this Sunday), and 2008 Missal page images.",
+    "Finding-aid note for the owner of src/sources/calendars/postconciliar/propers.yaml, advent-3: the Communion antiphon is listed as Isaiah 35:4 without the Missal's Cf. Not edited.",
+    "The Claude Second Sunday of Advent context and owner records (same family) were read for record form and for which authorities to check; context.md says so. Every authority was re-read. No other provider's leaf or record was opened. Searches of the shared inventories did display rows mentioning the 1962 antecedent of the Prayer after Communion, and the owner record excludes that lead."
+  ],
+  "stage": "resolve-context",
+  "summary": "Resolved PC-S03-B (Third Sunday of Advent, Year B, Lectionary no. 8) for Sunday 13 December 2026, U.S. national calendar. Requested and appointed cycle are both Year B; the memorial of Saint Lucy is omitted. The inventory and source plan are in research/context.md: 12 keyed elements (11 required, the solemn blessing optional) and 11 branches. The Missal formulary is owned by src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/shared/formularies/pc-s03-third-sunday-of-advent/propers/verified.md. Main point for later stages: the formulary names Preface I or II of Advent, and the Prefaces' own date rubrics leave Preface I on 13 December."
+}

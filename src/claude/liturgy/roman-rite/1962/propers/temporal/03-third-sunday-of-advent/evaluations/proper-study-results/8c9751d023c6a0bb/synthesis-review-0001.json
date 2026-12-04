@@ -1,0 +1,406 @@
+{
+  "disposition": "PASS",
+  "findings": [
+    {
+      "id": "SYN-008",
+      "location": "src/claude/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/sections/concise/10-commentary.tex lines 57-59, 98-100 and 121-122",
+      "problem": "Three sentences tell the reader which source an interpretation uses instead of what it says: \"his explanation is used in the third interpretation\", \"The second interpretation, which starts from this order, learns it from Augustine and Gregory\", and \"For this the second interpretation turns to another sermon of Augustine's\". This is the study describing its own making. The commentary does have to say which interpretation holds which answer, and the other places where it names them (\"keeps both reasons\", \"has another reason for Christ's quiet coming\") do that. SYN-001 asked for that naming, so I do not treat it as a defect.",
+      "required_result": "Say what the author says and let the interpretation be named with its answer. For example: \"That is also the third interpretation, which is about what God has given and what he has still to give.\" \"Augustine and Gregory explain it, and they do not say quite the same thing. The second interpretation starts from this order and takes both.\" \"The second interpretation is also about a God who bends down. In another sermon Augustine tells his people when he does it.\"",
+      "severity": "advisory"
+    },
+    {
+      "id": "SYN-009",
+      "location": "src/claude/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/sections/concise/10-commentary.tex lines 212-214 and 231-232",
+      "problem": "Two sentences are loose about what the Mass sings. (1) \"The Gradual's prayer ... Augustine once quoted it ..., 'Stir up thy might, and come to save us'\": the Gradual stops at \"come\", as the themes pages say (04-themes.tex lines 70-72), and the clause about saving is the Alleluia's. The expansive study says that Augustine quoted the Gradual's psalm. (2) \"'Behold your God will bring the revenge of recompense' seems an odd way to calm anyone, and the Communion leaves it out\": the antiphon keeps \"behold our God\" and leaves out only the revenge. The paragraph also does not say that the words are Isaiah's. The themes pages state the omission correctly, so a reader is not left misinformed.",
+      "required_result": "(1) \"The prayer of the Gradual and the Alleluia can be understood in the same way.\" (2) \"In Isaiah the fainthearted are told, ``behold your God will bring the revenge of recompense.'' It seems an odd way to calm anyone, and the Communion leaves the revenge out.\"",
+      "severity": "advisory"
+    },
+    {
+      "id": "SYN-010",
+      "location": "src/claude/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/sections/concise/10-commentary.tex lines 14-16, 39-41, 57-58 and 157-159",
+      "problem": "Compression has blurred four reports. (1) Line 16, \"for the one in the midst, medius, is the mediator\", gives Anthony a reason. In his Latin, which I read on the Basilica's page, \"Dei et hominum mediator\" is a gloss beside \"Medius vestrum stetit\", and the expansive study has \"and\". (2) Lines 39-41: after \"Aquinas allows both explanations and adds others\", the two that follow read as the others, and they are the two already given. (3) Lines 57-58: Anthony explains the repeated \"rejoice\" by the two comings, not by the last alone, as the next sentences show. (4) Lines 158-159: \"God's face is not dark, he says\" meets a doubt nobody has raised, because the psalm's \"shew us thy face\" (Ps 79:4), on which Augustine says it, has dropped out.",
+      "required_result": "(1) \"and the one in the midst\". (2) \"Aquinas allows both, that the Lord is near by taking flesh and that he is near in being ready to reward, and he adds others.\" (3) \"He explains by the two comings why Paul says ``rejoice'' twice.\" (4) \"In the next verse the psalm asks, ``shew us thy face.'' God's face is not dark, says Augustine, but God has put over it a cloud of flesh.\"",
+      "severity": "advisory"
+    },
+    {
+      "id": "SYN-011",
+      "location": "src/claude/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/sections/concise/02-overview.tex lines 20-22 (Anagogical row)",
+      "problem": "\"By acknowledging his weakness John obtained the height of Christ, whose member he became (Gregory)\" speaks of something past and says nothing of the life to come. In the expansive study this interpretation's anagogical sense has a second sentence: those who are members of the same body may hope for that height in glory. The commentary keeps it (10-commentary.tex lines 287-290), and the overview does not.",
+      "required_result": "Add the hope after the citation, so that it is not credited to Gregory: \"By acknowledging his weakness John obtained the height of Christ, whose member he became (Gregory), and those who are members of the same body may hope for it in glory.\"",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 1,
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "roman-1962",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "concise-inventory",
+          "kind": "front-matter",
+          "path": "sections/concise/01-inventory.tex",
+          "references": [
+            "propers/verified.md"
+          ]
+        },
+        {
+          "depends_on": [
+            "concise-inventory"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "concise-overview",
+          "kind": "front-matter",
+          "path": "sections/concise/02-overview.tex",
+          "references": [
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "epistle",
+            "gradual",
+            "gospel",
+            "offertory",
+            "communion"
+          ],
+          "key": "concise-date-location",
+          "kind": "front-matter",
+          "path": "generated/scriptural-date-location-page.tex",
+          "references": [
+            "research/chronology-annotations.tex",
+            "research/chronology-table.tex",
+            "research/chronology.toml"
+          ]
+        },
+        {
+          "depends_on": [
+            "concise-overview"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "concise-themes",
+          "kind": "front-matter",
+          "path": "sections/concise/04-themes.tex",
+          "references": [
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "depends_on": [
+            "concise-themes"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "concise-commentary",
+          "kind": "integrated-commentary",
+          "path": "sections/concise/10-commentary.tex",
+          "references": [
+            "research/interpretations.md",
+            "research/scope.md"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "concise-apparatus",
+          "kind": "terminal-apparatus",
+          "path": "sections/concise/90-apparatus.tex",
+          "references": [
+            "propers/verified.md",
+            "research/scope.md",
+            "research/interpretations.md"
+          ]
+        }
+      ],
+      "document": "liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent",
+      "element_keys": [
+        "introit",
+        "collect",
+        "epistle",
+        "gradual",
+        "alleluia",
+        "gospel",
+        "offertory",
+        "secret",
+        "communion",
+        "postcommunion"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "Augustine of Hippo",
+            "Anthony of Padua",
+            "Gregory the Great",
+            "Thomas Aquinas",
+            "Origen of Alexandria",
+            "Cyril of Alexandria",
+            "Cassiodorus",
+            "Prosper Gu\u00e9ranger"
+          ],
+          "carrying_authors": [
+            "Augustine of Hippo",
+            "Anthony of Padua",
+            "Gregory the Great"
+          ],
+          "component_keys": [
+            "near-and-unknown"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "near-and-unknown",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "authors": [
+            "Gregory the Great",
+            "Augustine of Hippo",
+            "John Chrysostom",
+            "Cyril of Alexandria"
+          ],
+          "carrying_authors": [
+            "Gregory the Great",
+            "Augustine of Hippo",
+            "John Chrysostom"
+          ],
+          "component_keys": [
+            "humility-makes-the-way"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "humility-makes-the-way",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "authors": [
+            "Augustine of Hippo",
+            "Anthony of Padua",
+            "John Chrysostom",
+            "Robert Bellarmine",
+            "Rupert of Deutz",
+            "Honorius Augustodunensis"
+          ],
+          "carrying_authors": [
+            "Augustine of Hippo",
+            "Anthony of Padua"
+          ],
+          "component_keys": [
+            "thanks-and-asking"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "thanks-and-asking",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "authors": [
+            "Jerome",
+            "John Chrysostom",
+            "Augustine of Hippo",
+            "Theodoret of Cyrus",
+            "Cassiodorus",
+            "Rupert of Deutz",
+            "William Durandus",
+            "Prosper Gu\u00e9ranger"
+          ],
+          "carrying_authors": [
+            "Jerome",
+            "John Chrysostom",
+            "Augustine of Hippo"
+          ],
+          "component_keys": [
+            "courage-before-the-judge"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "courage-before-the-judge",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-date-location",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent",
+    "files": {
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/generated/scriptural-date-location-page.tex": "c23eeb7d0c6ad31f1394a8edc64ca010a8ac0819278f0845c7b6ae529e61151c",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/propers/verified.md": "4dff820df6ddcd28cf9c4187c68a60e483556914d13e5c41c04d66164c2b6762",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/research/chronology-annotations.tex": "ca724f20ca9eddd717922c99512c2777340b59c2aec6c23941d40902daa1da6e",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/research/chronology-table.tex": "0f11854d79e4a9378292e293976f4e0cc9a9a51163035e2f32443742e941f0a7",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/research/chronology.toml": "211ce1ef29bb5c0f5d19172a41a8653d8a104ce85cf023ee82bd2ff4d8e9dea0",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/research/interpretations.md": "407ce45c8dbb547bc0043a151672cfbc84e5dad4cf842531d2c63663f0ec9f9d",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/research/scope.md": "1f22a0d94f97af253b5ead4fe905819a8bbecc812430037a2b44cd21bedb0aea",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/sections/concise/01-inventory.tex": "48edf6f8f37c948af60a5d368ce8c6a20c34237d850f9058effaea8348e22a82",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/sections/concise/02-overview.tex": "811f997ba43a2025f567e8b264da81aab6ba8007a620c45ce6211bb75774b1ea",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/sections/concise/04-themes.tex": "1e96d9940eaf39b4fd73e22b7d4eea99578f4cb8252aaefd64279f5964cada1b",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/sections/concise/10-commentary.tex": "781f8e982c563b2ee874d74440ae8d462d162e6cac6d3ca37039055e7e734f52",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/sections/concise/90-apparatus.tex": "084a307584f60f392715d5bbd29daf62a4d5b7ad8c1aa349a4912b11cdd6264f",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/synthesis.tex": "f284a92924907d9f46c9e7c4390471e1cdb26d05600a73e0d008a017945059cb",
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/preamble.tex": "93c252c481a4938db4b70b9f09a0edeaa667a0db8bf94e643caa07e7f2b34619",
+      "src/common/propers-format.tex": "7fd57a91416b5e024011f781e2f124fa2fe07132fbec315abb6f5c0c323ceeec"
+    },
+    "generation_provenance": {
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "20",
+            "81d5ea24d5b46f918fcf703ca2c7f13dd9b7154fa34b674219fac23785449f64",
+            "8c9751d023c6a0bb",
+            "f5339c9335108b1bfe6d8c19cae0a4aa566cfb60",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "provider": "claude",
+    "review": "synthesis",
+    "schema": 1
+  },
+  "stage": "synthesis-review",
+  "summary": "PASS on the concise study, with four advisories and no blocking defect. I read all five concise components cold and recovered each interpretation's answer from them before opening the expansive study: (1) the Lord is near as a neighbour who took our mortality, and is not known because flesh covers a day too bright for weak eyes; (2) his way is made by thinking humbly, praying as one should and keeping the word, with John as the example; (3) God has given Christ as man and will give the same Christ as God, so the people both thank and ask; (4) the fainthearted can take courage because the judge is the saviour (Jerome) and will put right what they suffer (Chrysostom), and should come to him while he is lowly. These agree with the accepted study, and each answer stands with the interpretation that holds it. Checked at the source: Augustine, Sermones 21.2, 46.23, 171, 288.5 and 293.3-6, Enarrationes 79.3-4 and 84.3-6 and 84.9, Tractate 4.5-7; Gregory, Homily 7; Jerome on Isa 35; Chrysostom on Philippians 14 and John 16-17; Rupert III.4; Durandus VI.5; Bernard, Alphonsus, Gu\u00e9ranger, Bellarmine, Cassiodorus, Cyril, and Aquinas on Philippians; Anthony section 4 on the Basilica's Latin page. Not reopened: Origen, Theodoret, Honorius, Aquinas on John, and Anthony section 3, where I relied on the accepted study. Date-table lookup on the rendered page: Gospel, John 1:19-28, leads to John answering the envoys from Jerusalem, Bethany beyond the Jordan, A.D. 25-26 (derived; Maas's chronology), with composition on its own lines; the page is usable. A scratch proof, not a print review, has 11 pages with map and overview on 1, dates on 2, themes on 3-4 and commentary from 5. The synthesis preflight and component checks pass. After my own reading I read this stage's entries in the leaf's standing-findings record, to keep ids stable: SYN-001 to SYN-005 and SYN-007 are repaired, and copying from the study (SYN-006) is much reduced."
+}

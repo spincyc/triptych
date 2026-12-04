@@ -1,0 +1,118 @@
+schema_version = 1
+id = "obj-altar-cloths"
+workflow_state = "publication-ready"
+presentation_mode = "illustrated"
+preferred_english_name = "Three Altar Cloths"
+latin_headword = "Mappae altaris"
+alternate_english_names = ["Altar linens", "Altar cloths"]
+alternate_latin_names = ["Tres mappae linteae"]
+sort_name = "04 Three Altar Cloths"
+categories = ["altar-and-appointments", "linens-and-textiles"]
+periods = ["roman-1962-horizon"]
+statuses = ["universal-roman"]
+ceremonies = ["low-mass", "missa-cantata", "solemn-mass", "pontifical-mass", "requiem-mass", "holy-thursday", "good-friday"]
+confusable_with = ["obj-corporal", "obj-antependium"]
+related_objects = ["obj-high-altar", "obj-antependium", "obj-corporal"]
+
+[presence]
+locations = ["Spread flat across the top of the altar mensa"]
+contexts = ["Three clean blessed linen or hemp cloths required for Mass"]
+composition_ids = ["plt-04-altar-appointments"]
+local_variability = "possible"
+
+[handling]
+ordinary_handlers = ["sacristan", "priest"]
+server_relation = "recognizes-only"
+prepares = ["sacristan"]
+stores = ["sacristan"]
+warnings = ["Never set bare wax candles or damp vases directly onto the linen cloths; strip all three cloths cleanly after Holy Thursday Mass."]
+
+[audience_relevance]
+altar_server = "useful"
+sacristan = "required"
+mc_trainer = "useful"
+general_reader = "required"
+pontifical = "useful"
+
+[[claims]]
+id = "clm-altar-cloths-01-identity"
+kind = "identity"
+text = "The three blessed white linen or hemp cloths covering the top of the altar for Mass, with the uppermost cloth reaching the floor at both ends (bottom left)."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-rg-cloths"]
+as_of = 1962-06-23
+
+[[claims]]
+id = "clm-altar-cloths-02-appearance"
+kind = "appearance"
+text = "Two shorter under-cloths (or a single doubled cloth) lie directly over the waxed cere-cloth beneath a long full-drop top linen cloth."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-rg-cloths", "src-gihr-cloths"]
+as_of = 1962-06-23
+
+[[claims]]
+id = "clm-altar-cloths-03-liturgical-use"
+kind = "liturgical-use"
+text = "Absorbs any accidental spill of the Precious Blood and honors the consecrated mensa during the Sacrifice."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-rg-cloths", "src-aquinas-cloths"]
+as_of = 1962-06-23
+
+[[claims]]
+id = "clm-altar-cloths-04-ceremonial-presence"
+kind = "ceremonial-presence"
+text = "Universally required by Rubricae generales 526; stripped bare after the Mass of the Lord's Supper on Holy Thursday."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-rg-cloths"]
+as_of = 1962-06-23
+
+[[claims]]
+id = "clm-altar-cloths-05-symbolism"
+kind = "symbolism"
+text = "St. Thomas Aquinas connects the linen cloths with the clean linen shroud wrapped around Christ's Body in the tomb."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-aquinas-cloths"]
+as_of = 1962-06-23
+
+[[sources]]
+id = "src-rg-cloths"
+binding = "passage.catholic-church.missale-romanum.vatican-typica-1962.rubricae-generales-altar-preparation"
+locus = "Rubricae generales 526"
+role = "governing-liturgical-book"
+verification_state = "claim-verified"
+checked_on = 2026-12-03
+
+[[sources]]
+id = "src-aquinas-cloths"
+binding = "edition.thomas-aquinas.summa-theologiae.english-dominicans-gutenberg-tertia-2006"
+locus = "Summa Theologiae III, q. 83, a. 3"
+role = "historical-primary"
+verification_state = "claim-verified"
+checked_on = 2026-12-03
+
+[[sources]]
+id = "src-gihr-cloths"
+binding = "edition.nikolaus-gihr.the-holy-sacrifice-of-the-mass.b-herder-english-1902-sixth-german"
+locus = "ch. III, §36 (The Altar-Cloths)"
+role = "specialist-secondary"
+verification_state = "claim-verified"
+checked_on = 2026-12-03
+
+[[artwork]]
+id = "art-04-altar-appointments"
+view = "comparison"
+asset = "shared/artwork/graphite/rsd-art-04-altar-appointments.png"
+review_state = "approved"
+depicts = ["obj-altar-crucifix", "obj-altar-candlesticks", "obj-altar-cards", "obj-altar-cloths", "obj-antependium", "obj-missal-stand"]
+scale_mode = "not-to-common-scale"
+render_owner = "obj-altar-crucifix"
+
+[[audience_note]]
+audience = "sacristan"
+text = "Confirm all three cloths are blessed before first use, keep a dust cover over them outside Mass, and ensure the top cloth hangs down to the predella at both ends."
+claim_ids = ["clm-altar-cloths-01-identity", "clm-altar-cloths-02-appearance"]
+
+[[audience_note]]
+audience = "general-reader"
+text = "Look closely at the ends of the altar: the top white linen reaches nearly to the floor, recalling the burial linens wrapped around the Body of Christ."
+claim_ids = ["clm-altar-cloths-05-symbolism"]

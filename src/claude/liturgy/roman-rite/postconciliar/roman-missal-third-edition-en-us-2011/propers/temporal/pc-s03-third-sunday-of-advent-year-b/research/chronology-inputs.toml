@@ -1,0 +1,115 @@
+# Appointment-query input for tools/tpt proper-chronology. It carries citations
+# and ownership only. It authors no date and is not a chronology source.
+# Citations are those of instance/manifest.md and propers/verified.md; Missal
+# elements are owned by the Third Sunday of Advent shared owner, Lectionary
+# elements by this leaf. Written on 2026-12-03 by the research stage
+# (iteration 0) of proper-study run 6ebc2e3cd4749e63.
+#
+# - Entrance antiphon: the Missal prints Phil 4, 4-5 without Cf., but it omits
+#   v. 5a and carries the older chant's enim (owner findings 1 and 4), so the
+#   relationship is adaptation. The ref has no Cf. because the Missal has none.
+# - First reading: the Lectionary's 2a is the first two of v. 2's three members.
+# - Responsorial canticle: Luke 1, not a psalm; the response is Isaiah 61:10b.
+# - Alleluia verse: the Ordo prints Isaiah 61:1 as cited in Luke 4:18. The words
+#   sung are Luke's, so the query is Luke 4:18. Isaiah 61:1 is dated once, with
+#   the first reading. The corpus attaches Luke's scene at Nazareth to Luke 4:18.
+# - Communion antiphon: printed Cf. Is 35, 4; an adaptation.
+# - Orations, Preface and blessing: composed texts, not Scripture.
+schema = 1
+record_type = "proper-chronology-inputs"
+document = "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b"
+calendar = "postconciliar"
+formula = "PC-S03-B"
+shared_owner = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/shared/formularies/pc-s03-third-sunday-of-advent/propers/verified.md"
+
+[[elements]]
+key = "entrance-antiphon"
+name = "Entrance Antiphon"
+owner = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/shared/formularies/pc-s03-third-sunday-of-advent/propers/verified.md"
+citations = [
+  { ref = "Philippians 4:4-5", citation = "Philippians 4:4-5", system = "vulgate", kind = "adaptation" },
+]
+
+[[elements]]
+key = "collect"
+name = "Collect"
+owner = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/shared/formularies/pc-s03-third-sunday-of-advent/propers/verified.md"
+citations = []
+non_scriptural_reason = "Composed oration with no scriptural locator. It revises an Advent prayer of the Rotulus of Ravenna (owner finding 6); the people awaiting the feast in faith are not the wording of a verse."
+
+[[elements]]
+key = "first-reading"
+name = "First Reading"
+owner = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b/propers/verified.md"
+citations = [
+  { ref = "Isaiah 61:1-2a, 10-11", citation = "Isaiah 61:1-2a, 10-11", system = "vulgate", kind = "appointed" },
+]
+
+[[elements]]
+key = "responsorial-psalm"
+name = "Responsorial Canticle"
+owner = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b/propers/verified.md"
+citations = [
+  { ref = "Luke 1:46-48, 49-50, 53-54", citation = "Luke 1:46-48, 49-50, 53-54", system = "vulgate", kind = "appointed" },
+  { ref = "Isaiah 61:10b", citation = "Isaiah 61:10b", system = "vulgate", kind = "response" },
+]
+
+[[elements]]
+key = "second-reading"
+name = "Second Reading"
+owner = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b/propers/verified.md"
+citations = [
+  { ref = "1 Thessalonians 5:16-24", citation = "1 Thessalonians 5:16-24", system = "vulgate", kind = "appointed" },
+]
+
+[[elements]]
+key = "acclamation"
+name = "Alleluia Verse"
+owner = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b/propers/verified.md"
+citations = [
+  { ref = "Luke 4:18", citation = "Luke 4:18", system = "vulgate", kind = "appointed" },
+]
+
+[[elements]]
+key = "gospel"
+name = "Gospel"
+owner = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b/propers/verified.md"
+citations = [
+  { ref = "John 1:6-8, 19-28", citation = "John 1:6-8, 19-28", system = "vulgate", kind = "appointed" },
+]
+
+[[elements]]
+key = "prayer-over-offerings"
+name = "Prayer over the Offerings"
+owner = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/shared/formularies/pc-s03-third-sunday-of-advent/propers/verified.md"
+citations = []
+non_scriptural_reason = "Composed oration with no scriptural locator; it is a prayer of the Veronense sacramentary (owner finding 7), and its petition for an unceasing offering is not the wording of a verse."
+
+[[elements]]
+key = "preface"
+name = "Preface I of Advent"
+owner = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/shared/formularies/pc-s03-third-sunday-of-advent/propers/verified.md"
+citations = []
+non_scriptural_reason = "Composed Preface with no scriptural locator. Its two comings of Christ are a doctrinal summary, not the wording of any one verse."
+
+[[elements]]
+key = "communion-antiphon"
+name = "Communion Antiphon"
+owner = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/shared/formularies/pc-s03-third-sunday-of-advent/propers/verified.md"
+citations = [
+  { ref = "Cf. Isaiah 35:4", citation = "Isaiah 35:4", system = "vulgate", kind = "adaptation" },
+]
+
+[[elements]]
+key = "prayer-after-communion"
+name = "Prayer after Communion"
+owner = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/shared/formularies/pc-s03-third-sunday-of-advent/propers/verified.md"
+citations = []
+non_scriptural_reason = "Composed oration with no scriptural locator; it is the Gregorian sacramentary's prayer for this Sunday (owner finding 8), and its petition to be cleansed and prepared for the coming feasts is not drawn from any one verse."
+
+[[elements]]
+key = "solemn-blessing"
+name = "Solemn Blessing for Advent"
+owner = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/shared/formularies/pc-s03-third-sunday-of-advent/propers/verified.md"
+citations = []
+non_scriptural_reason = "Optional composed blessing of three invocations and the Trinitarian blessing, with no scriptural locator; its references to the Son's past and future comings are not drawn from any one verse."

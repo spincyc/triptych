@@ -271,6 +271,12 @@ PROVIDER_NONPUBLICATION_OWNERS = (
         "kind": "edition-proper-owner",
     },
     {
+        "id": "owner.theology.mariology.magnificat-icon",
+        "providers": {"gemini"},
+        "roots": ["theology/mariology/magnificat-icon"],
+        "kind": "artwork-source-owner",
+    },
+    {
         "id": MARIOLOGY_OWNER,
         "roots": ["theology/mariology/shared"],
         "kind": "shared-render-owner",

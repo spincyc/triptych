@@ -533,9 +533,12 @@ def redact_worker_scratch(value: str, directory: str) -> tuple[str, int]:
 
     def placeholder(match):
         suffix = re.match(r"[^\s\"'`<>()[\]{},;|\\]*", match.string[match.end():]).group()
-        if ".." in suffix.split("/"):
-            raise ArchiveError("a worker scratch path leaves the declared directory; "
-                               "no derivative was written")
+        depth = 0
+        for part in suffix.split("/"):
+            depth += -1 if part == ".." else part not in ("", ".")
+            if depth < 0:
+                raise ArchiveError("a worker scratch path leaves the declared directory; "
+                                   "no derivative was written")
         return WORKER_SCRATCH_PLACEHOLDER
 
     pieces, count, start = [], 0, 0

@@ -1,0 +1,20 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.bede.in-lucae-evangelium-expositio.latin-migne-corpus-corporum-web-2026-07-25.luke-1-46-55-checked-d34a8a86"
+edition_id = "edition.bede.in-lucae-evangelium-expositio.latin-migne-corpus-corporum-web-2026-07-25"
+artifact_type = "checked-transcription"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "The transcription reproduces only the ancient Latin found in the nineteenth-century Migne expression (Patrologia Latina 92), in the United States public domain by date of publication. No site prose, presentation, apparatus or modern translation is included."
+rights_jurisdiction = "United States"
+provenance = "Extracted by script from the raw Wikisource page wikisource-in-lucam-116db0ca, fetched whole from its registered URL on 2026-12-03 by the source-registration stage of the Claude PC-S03-B proper-study run and matched to its registered SHA-256 and size. Physical lines 112-126, every second line; the lines between are empty. No source text passed through a language model."
+retrieved = "2026-12-03"
+sha256 = "d34a8a86a68371a70489be52348ec4ff3d082b1ec6b72a4a1d88b610b8b99770"
+byte_size = 5387
+path = "src/sources/works/bede/in-lucae-evangelium-expositio/editions/latin-migne-corpus-corporum-web-2026-07-25/artifacts/luke-1-46-55-checked-d34a8a86/text.txt"
+derived_from = "artifact.bede.in-lucae-evangelium-expositio.latin-migne-corpus-corporum-web-2026-07-25.wikisource-in-lucam-116db0ca"
+transformation = "Keep the complete lemma paragraphs in source order, one per LF-terminated UTF-8 line. Remove the Migne column markers and collapse the whitespace they leave. Words and punctuation are kept."
+indexable = true
+encoding = "utf-8"
+notes = "Not a facsimile. The transcription's own Scripture references are kept as delivered. It was not collated with page images of Patrologia Latina 92."

@@ -1,0 +1,21 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.ambrose.de-patriarchis.2026-sophia-scriptura-claude.sections-1-59-710f1e30"
+edition_id = "edition.ambrose.de-patriarchis.2026-sophia-scriptura-claude"
+storage = "tracked"
+artifact_type = "checked-transcription"
+media_type = "text/plain; charset=utf-8"
+rights_status = "licensed"
+rights_jurisdiction = "International"
+license = "CC0-1.0"
+rights_basis = "Sophia Scriptura dedicates its translations, notes and data to the public domain under CC0 1.0 (https://sophiascriptura.com/about/). Both reading pages explicitly label this English translation CC0 and identify the translator as Claude (claude-opus-5-5). The separate Latin digital text of Schenkl retains CC BY-SA 4.0; this English-only file does not reproduce it."
+source_url = "https://sophiascriptura.com/data/idx/text/ambrose-patriarchis.json"
+transformation = "Keep all publisher wording and order, adjusting two line boundaries to match the independently checked printed text of Schenkl, CSEL 32.2. Move the last clause of publisher §15 to the beginning of §16 (And since the tribes of Judah and Levi), and the last four words of §48 to the beginning of §49 (Hence the Father says). Each line is now an exact print-aligned unit. The parent English-only artifact preserves the upstream cuts."
+provenance = "All 59 English fields were compared exactly to the two independently presented HTML reading pages https://sophiascriptura.com/fathers/ambrose-patriarchis/1/ and https://sophiascriptura.com/fathers/ambrose-patriarchis/36/. Input published bilingual JSON SHA-256 9060d233ee8068bf071458d4c7b42d04c3b0839a1e1416e155d544834065ec30 (107290 bytes). Publisher supplies the same English and Latin fields in its JSON/HTML. Only the published English reading is reproduced."
+indexable = true
+retrieved = "2026-12-03"
+sha256 = "710f1e30db8c59257c864a29027c1688d435984a1ceb2fddf75c64c902c05855"
+byte_size = 51693
+path = "src/sources/works/ambrose/de-patriarchis/editions/2026-sophia-scriptura-claude/artifacts/sections-1-59-710f1e30/de-patriarchis-english.txt"
+encoding = "utf-8"
+derived_from = "artifact.ambrose.de-patriarchis.2026-sophia-scriptura-claude.publisher-sections-a2002f5e"

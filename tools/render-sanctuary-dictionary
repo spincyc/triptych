@@ -600,6 +600,9 @@ REPOSITORY_ROOT = Path(__file__).resolve().parents[1]
 DICTIONARY_PREFIX = (
     "src/gpt/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/"
 )
+DICTIONARY_PREFIX_RE = re.compile(
+    r"^src/(?:gpt|claude|gemini)/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/"
+)
 VALIDATOR_PATH = (
     REPOSITORY_ROOT
     / "src/gpt/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary"
@@ -607,15 +610,20 @@ VALIDATOR_PATH = (
 )
 
 
-def load_canonical_validator():
-    spec = importlib.util.spec_from_file_location("rsd_validate_inventory", VALIDATOR_PATH)
+def load_canonical_validator(schema_path: Path | None = None):
+    target = VALIDATOR_PATH
+    if schema_path is not None:
+        candidate = schema_path.resolve().parent / "validate_inventory.py"
+        if candidate.is_file():
+            target = candidate
+    spec = importlib.util.spec_from_file_location("rsd_validate_inventory", target)
     if spec is None or spec.loader is None:
-        raise ContractError(f"cannot load canonical validator: {VALIDATOR_PATH}")
+        raise ContractError(f"cannot load canonical validator: {target}")
     module = importlib.util.module_from_spec(spec)
     sys.modules[spec.name] = module
     # Execute the source without a bytecode cache: a __pycache__ beside the
     # validator under src/ would count as a browser-product input.
-    exec(compile(VALIDATOR_PATH.read_bytes(), str(VALIDATOR_PATH), "exec"), module.__dict__)
+    exec(compile(target.read_bytes(), str(target), "exec"), module.__dict__)
     return module
 
 
@@ -834,8 +842,52 @@ def edition_source_note_inputs(root: Path, owner: Path, selection_id: str) -> se
     return source_note_inputs(root, selected_records)
 
 
-def source_notes_tex(records: list[dict], edition: dict, root: Path, library=None, *, lookup=None) -> list[str]:
-    editions, bindings, _ = source_note_metadata(root, records, library, lookup=lookup)
+def _clean_book_reference(edition_id: str, edition_data: dict, edition_path: Path | None) -> tuple[str, str]:
+    title, publication = source_reference_text(edition_data)
+    if edition_path is not None:
+        work_path = edition_path.parents[2] / "work.toml"
+        if work_path.is_file():
+            try:
+                work_data = load(work_path)
+            except (OSError, tomllib.TOMLDecodeError):
+                work_data = {}
+            responsible = (work_data.get("responsible") or "").strip()
+            if responsible and responsible not in {
+                "Catholic Church", "Holy See", "Anonymous",
+            } and responsible.split(";")[0].split(",")[0].strip().casefold() not in title.casefold():
+                title = f"{responsible}, {title}"
+    # Strip internal digitization, artifact-page, and repository-item notes from reader bibliography.
+    publication = re.sub(r"\s*Title and imprint read on PDF artifact page[^;.]*[.;]?\s*", " ", publication)
+    publication = re.sub(r"\s*[;(]?\s*Internet Archive item\s+[A-Za-z0-9_.-]+\)?\.?", "", publication)
+    publication = re.sub(r"\s*[;(]?\s*Project Gutenberg eBook\s+[0-9]+\)?\.?", "", publication)
+    publication = re.sub(r"\s*[;(]?\s*item\s+[A-Za-z0-9_.-]+\)?\.?", "", publication)
+    publication = re.sub(r"\s*[;(]?\s*title page on PDF page\s+[0-9]+\)?\.?", "", publication)
+    publication = re.sub(r"\.\s*,", ",", publication)
+    publication = re.sub(r"\s+([,.;:])", r"\1", publication)
+    publication = re.sub(r"\s{2,}", " ", publication).strip().rstrip(";,").strip()
+    return title, publication
+
+
+def source_notes_tex(
+    records: list[dict],
+    edition: dict,
+    root: Path,
+    library=None,
+    *,
+    lookup=None,
+    clean_references: bool = False,
+) -> list[str]:
+    editions, bindings, inputs = source_note_metadata(root, records, library, lookup=lookup)
+    edition_paths: dict[str, Path] = {}
+    if clean_references:
+        for path in inputs:
+            if path.name == "edition.toml":
+                try:
+                    data = load(path)
+                except (OSError, tomllib.TOMLDecodeError):
+                    continue
+                if isinstance(data.get("id"), str):
+                    edition_paths[data["id"]] = path
     source_numbers = {key: number for number, key in enumerate(sorted(editions), 1)}
     lines = ["\\gdef\\RSDPrintSourceNotes{%", "\\RSDSourceNotesStart"]
     for number, record in enumerate(records, 1):
@@ -853,7 +905,10 @@ def source_notes_tex(records: list[dict], edition: dict, root: Path, library=Non
     lines.append("\\RSDReferencesStart")
     for edition_id, number in source_numbers.items():
         source_edition = editions[edition_id]
-        title, publication = source_reference_text(source_edition)
+        if clean_references:
+            title, publication = _clean_book_reference(edition_id, source_edition, edition_paths.get(edition_id))
+        else:
+            title, publication = source_reference_text(source_edition)
         lines.append(f"\\RSDReference{{{number}}}{{{tex(title)}}}{{{tex(publication)}}}")
     lines.extend(["\\RSDReferencesEnd", "}"])
     return lines
@@ -861,7 +916,7 @@ def source_notes_tex(records: list[dict], edition: dict, root: Path, library=Non
 
 def canonical_asset_path(value: str) -> str:
     """Return the manifest/TeX path relative to the dictionary root."""
-    return value[len(DICTIONARY_PREFIX):] if value.startswith(DICTIONARY_PREFIX) else value
+    return DICTIONARY_PREFIX_RE.sub("", value, count=1)
 
 
 def canonical_alpha_assets(manifest: dict) -> set[str]:
@@ -1128,15 +1183,17 @@ def primary_category(record: dict) -> str:
                 record["categories"][0])
 
 
-def section_for(record: dict, edition: dict) -> str:
+def section_for(record: dict, edition: dict, *, use_gpt_plate_plans: bool = True) -> str:
     """Route an admitted record through the edition's declared reader order."""
     category = primary_category(record)
     edition_id = edition["id"]
     if category == "servers-ministers-and-choir":
         return "servers-ministers-and-choir"
     if edition_id == "ed-comprehensive":
-        if any(record["id"] in ids for _, ids in SECTION_PLATE_PLANS[(edition_id, "pontifical-and-prelatial")]):
+        if use_gpt_plate_plans and any(record["id"] in ids for _, ids in SECTION_PLATE_PLANS[(edition_id, "pontifical-and-prelatial")]):
             return "pontifical-and-prelatial"
+        if not use_gpt_plate_plans and category in {"requiem", "nuptial-and-ritual", "holy-week"}:
+            return "related-ceremonies"
         if category == "sacred-vessels":
             return "linens-and-textiles"
         if category == "incense":
@@ -1167,6 +1224,18 @@ def section_for(record: dict, edition: dict) -> str:
             return "vestments-and-insignia"
         return "special-ceremony-equipment"
     if edition_id == "ed-mc-trainer":
+        if not use_gpt_plate_plans:
+            if category in edition.get("section_order", []):
+                return category
+            if category in {"church-and-sanctuary", "altar-and-appointments",
+                            "priestly-vestments", "deacon-and-subdeacon",
+                            "pontifical-and-prelatial", "servers-ministers-and-choir"}:
+                return "people-roles-and-stations"
+            if category in {"requiem", "nuptial-and-ritual", "holy-week",
+                            "pontifical-mass-compositions", "related-ceremonies",
+                            "historical"}:
+                return "branches-and-special-ceremonies"
+            return "objects-and-handoffs"
         for (plan_edition, section), plates in SECTION_PLATE_PLANS.items():
             if plan_edition != edition_id:
                 continue
@@ -1189,6 +1258,10 @@ def section_for(record: dict, edition: dict) -> str:
         if category in {"priestly-vestments", "deacon-and-subdeacon"}:
             return "pontifical-vesture"
         if category == "pontifical-and-prelatial":
+            if not use_gpt_plate_plans and any(
+                token in record["id"] for token in ("buskin", "sandal", "glove", "gremial")
+            ):
+                return "pontifical-vesture"
             return "insignia"
         if category in {"church-and-sanctuary", "altar-and-appointments",
                         "books-and-printed-objects"}:
@@ -1197,7 +1270,41 @@ def section_for(record: dict, edition: dict) -> str:
     raise ContractError(f"{edition_id}: no dense-layout section router")
 
 
-def section_label(section: str) -> str:
+CLEAN_SECTION_LABELS = {
+    "church-and-sanctuary": "Church and Sanctuary",
+    "altar-and-appointments": "Altar and Appointments",
+    "linens-and-textiles": "Vessels and Linens",
+    "books-and-printed-objects": "Books and Printed Objects",
+    "service-objects": "Service Objects and Incense",
+    "priestly-vestments": "Vestments of the Sacred Ministers",
+    "pontifical-and-prelatial": "Pontifical and Prelatial Appointments",
+    "servers-ministers-and-choir": "Servers, Ministers, and Choir",
+    "related-ceremonies": "Requiem, Holy Week, and Related Ceremonies",
+    "historical": "Historical Forms Before 1962",
+    "sanctuary-orientation": "Sanctuary Orientation",
+    "objects-around-the-server": "Objects Around the Server",
+    "vestments-ministers-and-insignia": "Vestments, Ministers, and Insignia",
+    "special-masses-and-related-ceremonies": "Special Masses and Related Ceremonies",
+    "sanctuary-and-altar-preparation": "Sanctuary and Altar Preparation",
+    "vessels-linens-and-books": "Vessels, Linens, and Books",
+    "vestments-and-insignia": "Vestments and Insignia",
+    "special-ceremony-equipment": "Special Ceremony Equipment",
+    "people-roles-and-stations": "People, Roles, and Stations",
+    "objects-and-handoffs": "Objects and Handoffs",
+    "branches-and-special-ceremonies": "Branches and Special Ceremonies",
+    "sanctuary": "Sanctuary",
+    "objects-and-linens": "Objects and Linens",
+    "historical-perspective": "Historical Perspective",
+    "pontifical-vesture": "Pontifical Vesture",
+    "insignia": "Episcopal Insignia",
+    "furnishings-and-books": "Furnishings and Books",
+    "ministers-and-object-transfers": "Ministers and Object Transfers",
+}
+
+
+def section_label(section: str, *, clean: bool = False) -> str:
+    if clean and section in CLEAN_SECTION_LABELS:
+        return CLEAN_SECTION_LABELS[section]
     if section == "servers-ministers-and-choir":
         return "Servers, ministers and choir"
     if section == "linens-and-textiles":
@@ -1209,7 +1316,11 @@ def section_label(section: str) -> str:
 
 
 def dense_edition_tex(
-    chosen: list[dict], edition: dict, artwork_render_owners: dict[str, str]
+    chosen: list[dict],
+    edition: dict,
+    artwork_render_owners: dict[str, str],
+    *,
+    use_gpt_plate_plans: bool = True,
 ) -> list[str]:
     """Render section-ordered comparison plates with bounded plan overrides.
 
@@ -1219,7 +1330,7 @@ def dense_edition_tex(
     edition = {**edition, "_source_note_numbers": {
         record["id"]: number for number, record in enumerate(chosen, 1)
     }}
-    if edition["id"] == "ed-mc-trainer":
+    if use_gpt_plate_plans and edition["id"] == "ed-mc-trainer":
         section_order = [
             section
             for plan_edition, section in SECTION_PLATE_PLANS
@@ -1242,7 +1353,7 @@ def dense_edition_tex(
             section_order.insert(before, "servers-ministers-and-choir")
     grouped = {section: [] for section in section_order}
     for record in chosen:
-        section = section_for(record, edition)
+        section = section_for(record, edition, use_gpt_plate_plans=use_gpt_plate_plans)
         require(section in grouped,
                 f"{edition['id']}: record {record['id']} routed outside section_order: {section}")
         grouped[section].append(record)
@@ -1264,18 +1375,38 @@ def dense_edition_tex(
             record.get("sort_name", record["preferred_english_name"]).casefold(),
             record["id"],
         ))
-        plan = SECTION_PLATE_PLANS.get((edition["id"], section))
-        if section == "servers-ministers-and-choir" and records:
+        plan = SECTION_PLATE_PLANS.get((edition["id"], section)) if use_gpt_plate_plans else None
+        if use_gpt_plate_plans and section == "servers-ministers-and-choir" and records:
             plan = (("paired-studies-v1", ("obj-cassock", "obj-surplice")),)
         if plan is None:
-            plan_parts = []
-            for offset in range(0, len(records), 6):
-                chunk = records[offset:offset + 6]
-                layout = {
+            if use_gpt_plate_plans:
+                chunks = [records[offset:offset + 6] for offset in range(0, len(records), 6)]
+                layout_by_size = {
                     2: "balanced-two-tall-v1",
                     3: "relationship-three-feature-v1",
                     4: "balanced-four-v1",
-                }.get(len(chunk), "dense-six-v1")
+                }
+            else:
+                chunks = []
+                index = 0
+                while index < len(records):
+                    remaining = len(records) - index
+                    if remaining == 7:
+                        chunks.append(records[index:index + 4])
+                        chunks.append(records[index + 4:index + 7])
+                        break
+                    chunks.append(records[index:index + 6])
+                    index += 6
+                layout_by_size = {
+                    1: "story-spread-v1",
+                    2: "balanced-two-tall-v1",
+                    3: "relationship-three-feature-v1",
+                    4: "balanced-four-v1",
+                    5: "story-spread-v1",
+                }
+            plan_parts = []
+            for chunk in chunks:
+                layout = layout_by_size.get(len(chunk), "dense-six-v1")
                 plan_parts.append(
                     (layout, tuple(record["id"] for record in chunk))
                 )
@@ -1301,7 +1432,7 @@ def dense_edition_tex(
         records_by_id = {record["id"]: record for record in records}
         for plate_number, (layout, object_ids) in enumerate(plan, start=1):
             plate = [records_by_id[object_id] for object_id in object_ids]
-            if "obj-pontifical-tunicle" in object_ids:
+            if use_gpt_plate_plans and "obj-pontifical-tunicle" in object_ids:
                 require("obj-pontifical-dalmatic" in object_ids,
                         "the shared pontifical layer study must keep both entries on one plate")
             if layout in {"story-spread-v1", "story-tall-v1"}:
@@ -1319,7 +1450,7 @@ def dense_edition_tex(
                         if layout == "story-tall-v1"
                         else "\\RSDStoryPlateStart"
                     )
-                    + f"{{{tex(section_label(section))}}}"
+                    + f"{{{tex(section_label(section, clean=not use_gpt_plate_plans))}}}"
                     f"{{{plate_number}}}"
                 )
                 for index, record in enumerate(plate):
@@ -1364,7 +1495,7 @@ def dense_edition_tex(
                 )
                 lines.append(
                     f"\\RSDBalancedFourPlateStart"
-                    f"{{{tex(section_label(section))}}}{{{plate_number}}}"
+                    f"{{{tex(section_label(section, clean=not use_gpt_plate_plans))}}}{{{plate_number}}}"
                 )
                 for index, record in enumerate(plate):
                     if index == 2:
@@ -1396,7 +1527,7 @@ def dense_edition_tex(
                         if layout == "balanced-three-tall-v1"
                         else "\\RSDBalancedThreePlateStart"
                     )
-                    + f"{{{tex(section_label(section))}}}{{{plate_number}}}"
+                    + f"{{{tex(section_label(section, clean=not use_gpt_plate_plans))}}}{{{plate_number}}}"
                 )
                 for index, record in enumerate(plate):
                     if layout == "balanced-three-tall-v1":
@@ -1422,7 +1553,7 @@ def dense_edition_tex(
                 )
                 lines.append(
                     f"\\RSDBalancedTwoTallPlateStart"
-                    f"{{{tex(section_label(section))}}}{{{plate_number}}}"
+                    f"{{{tex(section_label(section, clean=not use_gpt_plate_plans))}}}{{{plate_number}}}"
                 )
                 for index, record in enumerate(plate):
                     if index:
@@ -1440,7 +1571,7 @@ def dense_edition_tex(
                 )
                 lines.append(
                     f"\\RSDRelationshipThreePlateStart"
-                    f"{{{tex(section_label(section))}}}{{{plate_number}}}"
+                    f"{{{tex(section_label(section, clean=not use_gpt_plate_plans))}}}{{{plate_number}}}"
                 )
                 lines.append("\\RSDTallCardNext")
                 lines.append(record_tex(plate[0], edition, artwork_render_owners))
@@ -1460,7 +1591,7 @@ def dense_edition_tex(
                 )
                 lines.append(
                     f"\\RSDDenseSevenPlateStart"
-                    f"{{{tex(section_label(section))}}}{{{plate_number}}}"
+                    f"{{{tex(section_label(section, clean=not use_gpt_plate_plans))}}}{{{plate_number}}}"
                 )
                 for index, record in enumerate(plate):
                     if index == 4:
@@ -1479,7 +1610,7 @@ def dense_edition_tex(
                 )
                 lines.append(
                     f"\\RSDHeterodoxFivePlateStart"
-                    f"{{{tex(section_label(section))}}}{{{plate_number}}}"
+                    f"{{{tex(section_label(section, clean=not use_gpt_plate_plans))}}}{{{plate_number}}}"
                 )
                 for index, record in enumerate(plate):
                     if index == 3:
@@ -1501,7 +1632,7 @@ def dense_edition_tex(
                     "must contain exactly six objects",
                 )
                 lines.append(
-                    f"\\RSDDensePlateStart{{{tex(section_label(section))}}}"
+                    f"\\RSDDensePlateStart{{{tex(section_label(section, clean=not use_gpt_plate_plans))}}}"
                     f"{{{plate_number}}}"
                 )
                 for index, record in enumerate(plate):
@@ -1518,7 +1649,7 @@ def dense_edition_tex(
                 f"{edition['id']} {section}: invalid plate layout {layout}",
             )
             lines.append(
-                f"\\RSDDensePlateStart{{{tex(section_label(section))}}}"
+                f"\\RSDDensePlateStart{{{tex(section_label(section, clean=not use_gpt_plate_plans))}}}"
                 f"{{{plate_number}}}"
             )
             for index, record in enumerate(plate):
@@ -1595,7 +1726,7 @@ def main() -> int:
             for item in manifest.get("asset", [])
         }
         alpha_assets = canonical_alpha_assets(manifest)
-        canonical = load_canonical_validator()
+        canonical = load_canonical_validator(args.schema)
         validator = canonical.Validator(schema, selections)
         record_paths = canonical.discover([args.records])
         require(bool(record_paths), f"{args.records}: no object TOML files found")
@@ -1626,6 +1757,10 @@ def main() -> int:
                     f"{manifest_artwork_assets.get(artwork['id'])}",
                 )
         args.output.mkdir(parents=True, exist_ok=True)
+        use_gpt_plate_plans = not any(
+            f"/src/{prov}/" in args.schema.resolve().as_posix()
+            for prov in ("claude", "gemini")
+        )
         notes = _source_note_lookup(REPOSITORY_ROOT)
         for edition in selections["editions"]:
             chosen = [
@@ -1642,8 +1777,23 @@ def main() -> int:
                 "% Canonical source-bounded alpha view.",
                 f"% edition: {edition['id']}",
             ]
-            body.extend(dense_edition_tex(chosen, edition, artwork_render_owners))
-            body.extend(source_notes_tex(chosen, edition, REPOSITORY_ROOT, lookup=notes))
+            body.extend(
+                dense_edition_tex(
+                    chosen,
+                    edition,
+                    artwork_render_owners,
+                    use_gpt_plate_plans=use_gpt_plate_plans,
+                )
+            )
+            body.extend(
+                source_notes_tex(
+                    chosen,
+                    edition,
+                    REPOSITORY_ROOT,
+                    lookup=notes,
+                    clean_references=not use_gpt_plate_plans,
+                )
+            )
             data = ("\n".join(body) + "\n").encode()
             (args.output / f"{edition['id']}.tex").write_bytes(data)
             if edition["id"] == "ed-altar-server":
@@ -1660,6 +1810,7 @@ def main() -> int:
                         vestments,
                         {**edition, "section_order": ["vestments-ministers-and-insignia"]},
                         artwork_render_owners,
+                        use_gpt_plate_plans=use_gpt_plate_plans,
                     ),
                 ]
                 (args.output / "ed-altar-server-vestments.tex").write_text(

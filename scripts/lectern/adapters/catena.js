@@ -258,13 +258,15 @@ module.exports = function catena(realm) {
       const indexOfRow = new Map(ordered.map((row, idx) => [row, idx]));
       const by_verse_order = M.commentaryByVerse(ordered, chapter).map((row) => indexOfRow.get(row));
       const fragments = ordered.map((row) => {
-        const versions = M.englishVersions(row, all);
-        const labels = M.englishVersionLabels(versions, book.name, canon.books);
+        const versions = M.pairedVersions(row, all);
+        const labels = M.versionLabels(versions, book.name, canon.books);
+        const paired = versions.map(({ fragment, coverage, basis }, i) => ({
+          fragment: describe(fragment), coverage, basis, label: labels[i] || '',
+        }));
         return {
           ...describe(row),
-          englishVersions: versions.map(({ fragment, coverage, basis }, i) => ({
-            fragment: describe(fragment), coverage, basis, label: labels[i] || '',
-          })),
+          englishVersions: row.language === 'en' ? [] : paired,
+          sourceVersions: row.language === 'en' ? paired : [],
         };
       });
       if (canonicalAligned) {

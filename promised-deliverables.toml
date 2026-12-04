@@ -78,6 +78,211 @@ state = "candidate"
   ]
 
 [[deliverables]]
+id = "claude-pc-s03-advent-year-b-2026-12-13"
+owner = "PROJECT-WORK.md"
+promise = "Complete the Claude U.S. postconciliar Third Sunday of Advent, Year B (pc-s03) proper-study workflow for Sunday 13 December 2026: produce the expansive study, concise study and homily with independent cold reviews and their web readers, publish to main and verify the deployment."
+state = "complete"
+
+  [[deliverables.requirements]]
+  id = "claude-pc-s03-authorized"
+  criterion = "The production plan records the maintainer's one-provider authorization for the exact Claude pc-s03 identity."
+  status = "pass"
+  evidence = ["guidance/liturgy/propers-production-plan.md"]
+  check = "contains"
+  path = "guidance/liturgy/propers-production-plan.md"
+  needle = "- Authorized 2026-12-03: provider `claude`, identity `liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b`."
+
+  [[deliverables.requirements]]
+  id = "claude-pc-s03-native-acceptance"
+  criterion = "A real proper-study version-20 run for provider claude, identity liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b, date 2026-12-13, audience adult parish assembly, reaches ACCEPTED with every required fresh cold review, and its results are archived in the leaf with a cycles record."
+  status = "pass"
+  evidence = ["PROJECT-WORK.md", "workflows/reviews/claude-pc-s03-production-2026-12-03/CYCLES.md", "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b/evaluations/proper-study-results/6ebc2e3cd4749e63/record.md"]
+
+  [[deliverables.requirements]]
+  id = "claude-pc-s03-reviewed-publications"
+  criterion = "The expansive study, concise study and homily sources pass their gates and reviews; the web reader conversion is reviewed and current; the catalog, inventories and release records are current and the publication gates pass."
+  status = "pass"
+  evidence = ["PROJECT-WORK.md"]
+
+  [[deliverables.requirements]]
+  id = "claude-pc-s03-main-and-pages"
+  criterion = "The validated work reaches origin/main after the deploy gates pass locally, the Pages run (build, print-compile and deploy) succeeds, and the live reader routes match the local site build."
+  status = "pass"
+  evidence = ["PROJECT-WORK.md"]
+
+[[deliverables]]
+id = "gemini-wave-4-showcase-and-cleopas-2026-12-03"
+owner = "PROJECT-WORK.md"
+promise = "Independently author, blind-reader cold-review, remediate, sign off, verify under pinned wasmtex native print, and integrate on feature/triptych/docs and origin/main all six Gemini Wave 4 showcase lanes (14 publications) plus the original Gemini Scripture study Cleopas, Emmaus, and the Two Josephs (15 new publications total, taking Gemini from 41 to 56 publications), refreshing catalogs, release records, Gemini source inventories, browser products, release bindings, and corpus indexes with all local deployment gates passing."
+state = "complete"
+
+  [[deliverables.requirements]]
+  id = "gemini-w4-cold-reviewed-publications"
+  criterion = "All 15 new Gemini Wave 4 publications across 10 lanes (The Virtues, Postconciliar Christmas Time, Our Lady of Guadalupe, Two Missals One Sacrifice, 6 editions of the 1962 Roman Sanctuary Pictorial Dictionary, Catholic Exorcism CE-01, Bread from Heaven, Cleopas Emmaus and the Two Josephs, Saint John Chrysostom, and Saint John of Damascus) pass independent blind-reader cold review, remediation sign-off, schema, preflight, and web-edition checks with tracked research/cold-review.md records."
+  status = "pass"
+  check = "path_exists"
+  evidence = [
+    "src/gemini/theology/virtues/research/cold-review.md",
+    "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/christmas/research/cold-review.md",
+    "src/gemini/theology/mariology/guadalupe/research/cold-review.md",
+    "src/gemini/liturgy/roman-rite/comparative/two-missals-one-sacrifice/research/cold-review.md",
+    "src/gemini/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/research/cold-review.md",
+    "src/gemini/history/catholic-exorcism/01-history-and-current-practice/research/cold-review.md",
+    "src/gemini/articles/scripture/john-6-bread-from-heaven/research/cold-review.md",
+    "src/gemini/articles/scripture/cleopas-emmaus-and-the-two-josephs/research/cold-review.md",
+    "src/gemini/biographies/saint-john-chrysostom/research/cold-review.md",
+    "src/gemini/biographies/saint-john-of-damascus/research/cold-review.md",
+  ]
+
+  [[deliverables.requirements]]
+  id = "gemini-w4-catalogs-and-release-records"
+  criterion = "All 15 new Gemini publications are registered in release/publications/gemini/, linked across all seven library shelves and guidance/biography-production-plan.md, and recorded in Gemini source inventories (56 publications)."
+  status = "pass"
+  check = "path_exists"
+  evidence = [
+    "library/faith.md",
+    "library/novus-ordo-liturgy.md",
+    "library/mariology.md",
+    "library/traditional-latin-mass.md",
+    "library/catholic-exorcism.md",
+    "library/scripture.md",
+    "library/biographies.md",
+    "guidance/biography-production-plan.md",
+    "src/sources/inventories/gemini-publications-v1.toml",
+    "src/sources/inventories/gemini-classification-review-v1.toml",
+    "release/publications/gemini/articles/scripture/cleopas-emmaus-and-the-two-josephs.json",
+  ]
+
+  [[deliverables.requirements]]
+  id = "gemini-w4-native-print-and-deploy-gates"
+  criterion = "All 15 new editions compile cleanly under pinned wasmtex native-print-compile (349 pages, 0 failures), and local deployment gates (check-corpus-index, check-release-bindings, check-deployment-sources, public-site, public-alpha verify --deployment-target github-pages, check-promised-deliverables) pass before pushing to origin/main."
+  status = "pass"
+  evidence = ["PROJECT-WORK.md", "release/public-alpha.json"]
+
+[[deliverables]]
+id = "whole-bible-catena-collection"
+owner = "src/sources/commentary/README.md"
+promise = "Collect complete eligible commentary works for the 73-book Catholic Bible, account for every natural unit, cross-index the passages explained and verify the resulting reader holdings, proceeding book by book across local commits."
+state = "in_progress"
+
+  [[deliverables.requirements]]
+  id = "whole-bible-discovery"
+  criterion = "All 73 canonical books have a documented discovery scope and reviewed candidate identities. Cross-book works are reconciled, each acquired edition or outstanding lead has an evidenced disposition, and material discovery gaps remain visible."
+  status = "open"
+  evidence = ["src/sources/commentary/book-commentary-audit.yaml", "src/sources/commentary/work-aliases.yaml", "PROJECT-WORK.md"]
+
+  [[deliverables.requirements]]
+  id = "whole-bible-editions-and-units"
+  criterion = "For each eligible work, establish its surviving extent, obtain the complete lawfully accessible edition, verify source integrity and account for all natural units and their applicable verse ranges. Identify surviving gaps, unestablished readings, unavailable editions and translation or redistribution limits individually."
+  status = "open"
+  evidence = ["src/sources/works", "src/sources/commentary/fragment-loci.yaml", "src/sources/commentary/translation-absences.yaml"]
+
+  [[deliverables.requirements]]
+  id = "whole-bible-reader-coverage"
+  criterion = "Verify source dependencies, release bindings, book totals and the browser and terminal readings of the admitted units, including disjoint ranges and cross-book references. Document remaining source or coverage gaps and resolve all actionable items before closing the program."
+  status = "open"
+  evidence = ["docs/septuagint-index.md", "release/browser-products.json", "src/index/readers.json", "PROJECT-WORK.md"]
+
+[[deliverables]]
+id = "historical-books-catena-2026-12-03"
+owner = "guidance/catena.md"
+promise = "Source, ingest and cross-reference applicable commentary for Joshua, Judges, Ruth, 1 Samuel and 2 Samuel."
+state = "complete"
+
+  [[deliverables.requirements]]
+  id = "historical-books-texts"
+  criterion = "Each of the five books gains commentary with complete, edition-identified units, explicit reuse terms and checked canonical verse links."
+  status = "pass"
+  evidence = ["src/sources/commentary/fragment-loci.yaml", "src/sources/commentary/septuagint-book-witnesses.yaml", "THIRD_PARTY.md"]
+
+  [[deliverables.requirements]]
+  id = "historical-books-readers"
+  criterion = "The source validator, Catena accounting, regenerated book counts and reader projections agree on the new holdings."
+  status = "pass"
+  evidence = ["docs/septuagint-index.md", "release/browser-products.json", "src/index/readers.json", "PROJECT-WORK.md"]
+
+[[deliverables]]
+id = "pentateuch-catena-2026-12-03"
+owner = "guidance/catena.md"
+promise = "Source, ingest and cross-reference applicable commentary for Genesis, Exodus, Leviticus, Numbers and Deuteronomy."
+state = "complete"
+
+  [[deliverables.requirements]]
+  id = "pentateuch-texts"
+  criterion = "Each of the five books gains commentary with complete, edition-identified units, explicit reuse terms and checked canonical verse links."
+  status = "pass"
+  evidence = ["src/sources/commentary/fragment-loci.yaml", "src/sources/commentary/septuagint-book-witnesses.yaml", "THIRD_PARTY.md"]
+
+  [[deliverables.requirements]]
+  id = "pentateuch-readers"
+  criterion = "The source validator, Catena accounting, regenerated book counts and reader projections agree on the new holdings."
+  status = "pass"
+  evidence = ["docs/septuagint-index.md", "release/browser-products.json", "src/index/readers.json", "PROJECT-WORK.md"]
+
+[[deliverables]]
+id = "gpt-pc-s04-b-2026-12-20"
+owner = "PROJECT-WORK.md"
+promise = "Produce the GPT U.S. Fourth Sunday of Advent Year B study, concise guide and homily for 20 December 2026 through proper-study and publish the accepted work to main."
+state = "complete"
+
+  [[deliverables.requirements]]
+  id = "gpt-pc-s04-b-workflow"
+  criterion = "The dated PC-S04-B run reaches ACCEPTED after independent reviews of the research, study, concise guide, homily and canonical web edition. The accepted archive verifies."
+  status = "pass"
+  evidence = [
+    "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/evaluations/proper-study-results/064ec68e4dfdf252/record.md",
+    "workflows/reviews/gpt-pc-s04-b-advent-2026-12-20/ARCHIVE-VERIFICATION.json",
+    "workflows/reviews/gpt-pc-s04-b-advent-2026-12-20/CYCLES.md",
+  ]
+
+  [[deliverables.requirements]]
+  id = "gpt-pc-s04-b-publication"
+  criterion = "All three editions pass source, native print compilation and release checks, reach origin/main and are verified on the live site."
+  status = "pass"
+  evidence = [
+    "library/novus-ordo-liturgy.md",
+    "workflows/reviews/gpt-pc-s04-b-advent-2026-12-20/NATIVE-PRINT/summary.json",
+    "release/publications/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b.json",
+    "release/publications/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b-synthesis.json",
+    "release/publications/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b-homily.json",
+    "release/public-alpha.json",
+    "PROJECT-WORK.md",
+  ]
+
+[[deliverables]]
+id = "claude-1962-03-advent-2026-12-13"
+owner = "PROJECT-WORK.md"
+promise = "Complete the Claude 1962 Third Sunday of Advent (03) proper-study workflow for Sunday 13 December 2026: produce the expansive study, concise study and homily with independent cold reviews and their web readers, publish to main and verify the deployment."
+state = "complete"
+
+  [[deliverables.requirements]]
+  id = "claude-03-authorized"
+  criterion = "The production plan records the maintainer's one-provider authorization for the exact Claude 03 identity."
+  status = "pass"
+  evidence = ["guidance/liturgy/propers-production-plan.md"]
+  check = "contains"
+  path = "guidance/liturgy/propers-production-plan.md"
+  needle = "- Authorized 2026-12-03: provider `claude`, identity `liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent`."
+
+  [[deliverables.requirements]]
+  id = "claude-03-native-acceptance"
+  criterion = "A real proper-study version-20 run for provider claude, identity liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent, date 2026-12-13, audience adult parish assembly, reaches ACCEPTED with every required fresh cold review, and its results are archived in the leaf with a cycles record."
+  status = "pass"
+  evidence = ["PROJECT-WORK.md", "workflows/reviews/claude-1962-03-production-2026-12-03/CYCLES.md", "src/claude/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/evaluations/proper-study-results/8c9751d023c6a0bb/record.md"]
+
+  [[deliverables.requirements]]
+  id = "claude-03-reviewed-publications"
+  criterion = "The expansive study, concise study and homily sources pass their gates and reviews; the web reader conversion is reviewed and current; the catalog, inventories and release records are current and the publication gates pass."
+  status = "pass"
+  evidence = ["PROJECT-WORK.md"]
+
+  [[deliverables.requirements]]
+  id = "claude-03-main-and-pages"
+  criterion = "The validated work reaches origin/main after the deploy gates pass locally, the Pages run (build, print-compile and deploy) succeeds, and the live reader routes match the local site build."
+  status = "pass"
+  evidence = ["PROJECT-WORK.md"]
+
+[[deliverables]]
 id = "gpt-pc-s03-b-2026-12-13"
 owner = "PROJECT-WORK.md"
 promise = "Produce the GPT U.S. Third Sunday of Advent Year B study, concise guide and homily for 13 December 2026 through proper-study and publish the accepted work to main."

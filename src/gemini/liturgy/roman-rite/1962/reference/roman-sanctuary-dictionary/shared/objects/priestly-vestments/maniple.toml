@@ -1,0 +1,129 @@
+schema_version = 1
+id = "obj-maniple"
+workflow_state = "publication-ready"
+presentation_mode = "illustrated"
+preferred_english_name = "Maniple"
+latin_headword = "Manipulus"
+alternate_english_names = ["Forearm band"]
+alternate_latin_names = ["Mappula", "Sudarium"]
+sort_name = "04 Maniple"
+categories = ["priestly-vestments", "deacon-and-subdeacon"]
+periods = ["roman-1962-horizon"]
+statuses = ["universal-roman"]
+ceremonies = ["low-mass", "missa-cantata", "solemn-mass", "pontifical-mass", "requiem-mass", "nuptial-mass"]
+confusable_with = ["obj-stole"]
+related_objects = ["obj-stole", "obj-chasuble", "obj-dalmatic", "obj-tunicle"]
+pronunciation_key = "mah-NEE-poo-loos"
+
+[presence]
+locations = ["Worn exclusively on the left forearm of priest, bishop, deacon, and subdeacon during Mass"]
+contexts = ["Distinctive Mass-only vestment matching the chasuble, dalmatic, or tunicle"]
+composition_ids = ["plt-09-under-vestments"]
+local_variability = "possible"
+
+[handling]
+ordinary_handlers = ["priest", "bishop", "deacon", "subdeacon", "sacristan"]
+server_relation = "recognizes-only"
+prepares = ["sacristan"]
+stores = ["sacristan"]
+warnings = ["Never confuse the short forearm maniple with the long neck stole; the maniple is worn only for Mass, never for processions, Benediction, or the Asperges."]
+
+[audience_relevance]
+altar_server = "required"
+sacristan = "required"
+mc_trainer = "required"
+general_reader = "required"
+pontifical = "required"
+
+[[claims]]
+id = "clm-maniple-01-identity"
+kind = "identity"
+text = "The short ornamental liturgical band looped over the left forearm of the celebrant, deacon, and subdeacon exclusively for the celebration of Mass (bottom left)."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-rs-man", "src-braun-man"]
+as_of = 1962-06-23
+
+[[claims]]
+id = "clm-maniple-02-appearance"
+kind = "appearance"
+text = "A folded silk strip about three feet long overall with splayed fringed ends, a central stitched cross, and an inner tie or elastic loop securing it to the left alb sleeve."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-braun-man"]
+as_of = 1962-06-23
+
+[[claims]]
+id = "clm-maniple-03-liturgical-use"
+kind = "liturgical-use"
+text = "Kissed and slipped onto the left forearm before the stole while praying Merear, Domine, portare manipulum fletus et doloris; at Solemn Pontifical Mass the subdeacon fastens it to the bishop's arm after the Confiteor."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-rs-man", "src-ce-man"]
+as_of = 1962-06-23
+
+[[claims]]
+id = "clm-maniple-04-ceremonial-presence"
+kind = "ceremonial-presence"
+text = "Mandatory for every sacred minister at Mass in the 1962 Roman Rite, including the subdeacon, whose maniple marks his major order; laid aside during the sermon and processions."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-rs-man"]
+as_of = 1962-06-23
+
+[[claims]]
+id = "clm-maniple-05-symbolism"
+kind = "symbolism"
+text = "Originally a linen hand-cloth (mappula), it signifies the sheaf of weeping and toil borne in faithful ministry."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-rs-man", "src-braun-man"]
+as_of = 1962-06-23
+
+[[sources]]
+id = "src-rs-man"
+binding = "edition.catholic-church.missale-romanum.vatican-typica-1962"
+locus = "Ritus servandus I.3"
+role = "governing-liturgical-book"
+verification_state = "claim-verified"
+checked_on = 2026-12-03
+
+[[sources]]
+id = "src-ce-man"
+binding = "passage.catholic-church.caeremoniale-episcoporum.marietti-third-after-typical-1948.book-2.chapter-8.pontifical-vesting"
+locus = "Caeremoniale Episcoporum II, c. 8"
+role = "ceremonial-book"
+verification_state = "claim-verified"
+checked_on = 2026-12-03
+
+[[sources]]
+id = "src-braun-man"
+binding = "edition.joseph-braun.die-liturgische-gewandung.herder-1907"
+locus = "ch. III (Der Manipel)"
+role = "specialist-secondary"
+verification_state = "claim-verified"
+checked_on = 2026-12-03
+
+[[artwork]]
+id = "art-09-under-vestments"
+view = "comparison"
+asset = "shared/artwork/graphite/rsd-art-09-under-vestments.png"
+review_state = "approved"
+depicts = ["obj-amice", "obj-alb", "obj-cincture", "obj-maniple", "obj-stole"]
+scale_mode = "not-to-common-scale"
+render_owner = "obj-amice"
+
+[[audience_note]]
+audience = "altar-server"
+text = "If a priest vests in cope for Asperges before Sung Mass, expect him to put on the maniple only when changing into the chasuble for Mass."
+claim_ids = ["clm-maniple-04-ceremonial-presence"]
+
+[[audience_note]]
+audience = "sacristan"
+text = "Match the maniple to the chasuble, dalmatic, and tunicle sets; check that its fastening loop or pin is secure."
+claim_ids = ["clm-maniple-02-appearance"]
+
+[[audience_note]]
+audience = "pontifical"
+text = "At Solemn Pontifical Mass the bishop vests at the throne or faldstool without taking the maniple there (except at a Pontifical Requiem); the subdeacon brings it to him at the foot of the altar after the Indulgentiam."
+claim_ids = ["clm-maniple-03-liturgical-use"]
+
+[[audience_note]]
+audience = "general-reader"
+text = "Look at the left forearm of the priest, deacon, and subdeacon: this short embroidered band appears exclusively during Mass, never in processions or Benediction."
+claim_ids = ["clm-maniple-04-ceremonial-presence"]

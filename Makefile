@@ -632,6 +632,7 @@ check-septuagint:
 # its checked Scripture edge or a current, explicit applicability disposition.
 check-catena-accounting:
 	@$(PYTHON) tools/tpt commentary-work-index audit
+	@$(PYTHON) tools/tpt commentary-work-index queue --register docs/catena-collection.md --check --plain
 
 # Adopted proper chronology remains current with the canonical corpus, including
 # older dossiers. This source-only gate neither migrates legacy prose nor prints.
@@ -695,7 +696,16 @@ check-source-family-screening:
 	@$(PYTHON) $(SOURCE_FAMILY_MIGRATION_TOOL) check --require-family-screened
 
 check-roman-sanctuary-artwork:
-	@$(PYTHON) tools/tpt check-roman-sanctuary-artwork
+	@set -eu; \
+		roots=$$(find src -maxdepth 9 -path 'src/*/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/research/artwork-manifest.toml' | sort); \
+		if [ -z "$$roots" ]; then \
+			echo 'No 1962 Roman sanctuary artwork manifest was discovered under src/' >&2; \
+			exit 1; \
+		fi; \
+		for manifest in $$roots; do \
+			owner=$$(dirname "$$(dirname "$$manifest")"); \
+			$(PYTHON) tools/tpt check-roman-sanctuary-artwork --root "$$owner"; \
+		done
 
 # The publication size policy in `guidance/repository.md` --- monochrome
 # publishing art as stripped 8-bit grayscale, no embedded colour profile, and
@@ -1789,6 +1799,10 @@ $(BUILD_ROOT)/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-
 $(BUILD_ROOT)/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b-synthesis.pdf \
 $(BUILD_ROOT)/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b-homily.pdf: \
 	$(POSTCONCILIAR_US_ROOT)/temporal/shared/formularies/pc-s03-third-sunday-of-advent/propers/verified.md
+$(BUILD_ROOT)/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b.pdf \
+$(BUILD_ROOT)/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b-synthesis.pdf \
+$(BUILD_ROOT)/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b-homily.pdf: \
+	$(POSTCONCILIAR_US_ROOT)/temporal/shared/formularies/pc-s04-fourth-sunday-of-advent/propers/verified.md
 $(BUILD_ROOT)/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s26-most-holy-trinity-year-a.pdf: \
 	$(POSTCONCILIAR_US_ROOT)/temporal/shared/formularies/pc-s26-most-holy-trinity/propers/verified.md
 $(BUILD_ROOT)/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s27-most-holy-body-and-blood-of-christ-year-a.pdf: \

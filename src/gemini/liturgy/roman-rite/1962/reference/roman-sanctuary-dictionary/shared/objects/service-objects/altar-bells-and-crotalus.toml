@@ -1,0 +1,122 @@
+schema_version = 1
+id = "obj-altar-bells-and-crotalus"
+workflow_state = "publication-ready"
+presentation_mode = "illustrated"
+preferred_english_name = "Altar Bells and Holy Week Clapper"
+latin_headword = "Tintinnabulum et crotalus"
+alternate_english_names = ["Sanctus bell", "Wooden clapper"]
+alternate_latin_names = ["Campanula", "Tabella lignea"]
+sort_name = "02 Altar Bells and Holy Week Clapper"
+categories = ["service-objects", "holy-week"]
+periods = ["roman-1962-horizon"]
+statuses = ["universal-roman"]
+ceremonies = ["low-mass", "missa-cantata", "solemn-mass", "pontifical-mass", "requiem-mass", "holy-thursday", "good-friday", "easter-vigil"]
+related_objects = ["obj-credence-table", "obj-paschal-candle"]
+pronunciation_key = "teen-tee-NAH-boo-loom eht KROH-tah-loos"
+
+[presence]
+locations = ["Epistle step or credence; crotalus replaces all bells during the Sacred Triduum"]
+contexts = ["Signaling Sanctus, Hanc igitur, Elevations, and Domine non sum dignus; silent Triduum substitution"]
+composition_ids = ["plt-08-service-and-incense"]
+local_variability = "possible"
+
+[handling]
+ordinary_handlers = ["acolyte", "other-server"]
+server_relation = "handles"
+prepares = ["sacristan", "acolyte"]
+warnings = ["From the Gloria of Holy Thursday until the Gloria of the Easter Vigil, all metal bells stay completely silent and only the wooden crotalus is sounded."]
+
+[audience_relevance]
+altar_server = "required"
+sacristan = "required"
+mc_trainer = "required"
+general_reader = "required"
+pontifical = "useful"
+
+[[claims]]
+id = "clm-altar-bells-and-crotalus-01-identity"
+kind = "identity"
+text = "The hand-rung metal sanctuary bell signaling principal moments of the Mass, contrasted with the wooden board clapper (crotalus) that replaces it during the Sacred Triduum (top center)."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-rg-bell", "src-ohs-crot"]
+as_of = 1962-06-23
+
+[[claims]]
+id = "clm-altar-bells-and-crotalus-02-appearance"
+kind = "appearance"
+text = "A single brass handbell or four-bell altar chime with upright handle; the crotalus is a flat wooden paddle fitted with hinged wooden striker hammers or ratchet gear."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-rg-bell", "src-ohs-crot"]
+as_of = 1962-06-23
+
+[[claims]]
+id = "clm-altar-bells-and-crotalus-03-liturgical-use"
+kind = "liturgical-use"
+text = "The bell sounds at the Sanctus, at the Hanc igitur (where customary), at the elevations of the Host and Chalice, and at Domine, non sum dignus; from the Holy Thursday Gloria to the Easter Vigil Gloria, the wooden crotalus alone gives ceremonial signals."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-rs-bell", "src-rs-sanctus", "src-ohs-crot"]
+as_of = 1962-06-23
+
+[[claims]]
+id = "clm-altar-bells-and-crotalus-04-ceremonial-presence"
+kind = "ceremonial-presence"
+text = "The small bell is required at the altar by Rubricae generales 528; the crotalus is required throughout the Sacred Triduum."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-rg-bell", "src-ohs-crot"]
+as_of = 1962-06-23
+
+[[sources]]
+id = "src-rg-bell"
+binding = "passage.catholic-church.missale-romanum.vatican-typica-1962.rubricae-generales-offertory-lavabo-articles"
+locus = "Rubricae generales 528"
+role = "governing-liturgical-book"
+verification_state = "claim-verified"
+checked_on = 2026-12-03
+
+[[sources]]
+id = "src-rs-bell"
+binding = "passage.catholic-church.missale-romanum.vatican-typica-1962.ritus-servandus-canon"
+locus = "Ritus servandus VIII.6"
+role = "governing-liturgical-book"
+verification_state = "claim-verified"
+checked_on = 2026-12-03
+
+[[sources]]
+id = "src-rs-sanctus"
+binding = "edition.catholic-church.missale-romanum.vatican-typica-1962"
+locus = "Ritus servandus VII.8"
+role = "governing-liturgical-book"
+verification_state = "claim-verified"
+checked_on = 2026-12-03
+
+[[sources]]
+id = "src-ohs-crot"
+binding = "edition.catholic-church.ordo-hebdomadae-sanctae-instauratus.1956-vatican-typica"
+locus = "Feria V in Cena Domini; Feria VI in Parasceve; Vigilia Paschalis"
+role = "governing-liturgical-book"
+verification_state = "claim-verified"
+checked_on = 2026-12-03
+
+[[artwork]]
+id = "art-08-service-and-incense"
+view = "comparison"
+asset = "shared/artwork/graphite/rsd-art-08-service-and-incense.png"
+review_state = "approved"
+depicts = ["obj-humeral-veil", "obj-cruets-and-lavabo-dish", "obj-altar-bells-and-crotalus", "obj-aspersorium-aspergillum", "obj-thurible", "obj-incense-boat-and-spoon"]
+scale_mode = "not-to-common-scale"
+render_owner = "obj-humeral-veil"
+
+[[audience_note]]
+audience = "altar-server"
+text = "Ring cleanly and briskly without drowning out the choir or celebrant; stop immediately when the priest lowers the Host or Chalice, and remove metal bells from the sanctuary on Holy Thursday after the Gloria."
+claim_ids = ["clm-altar-bells-and-crotalus-03-liturgical-use"]
+
+[[audience_note]]
+audience = "sacristan"
+text = "Set the wooden crotalus on the credence before Holy Thursday Mass and lock away metal handbells until the Easter Vigil Gloria."
+claim_ids = ["clm-altar-bells-and-crotalus-04-ceremonial-presence"]
+
+[[audience_note]]
+audience = "general-reader"
+text = "From the Gloria of Holy Thursday until the Easter Vigil Gloria, the metal altar bells fall completely silent and the dry wooden knock of the crotalus takes their place."
+claim_ids = ["clm-altar-bells-and-crotalus-03-liturgical-use"]

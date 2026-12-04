@@ -1,0 +1,269 @@
+# Blocking findings standing against this publication, the
+# verdicts its evaluation lanes reached, and the observations
+# they recorded outside their own criteria. Written by tpt after
+# each evaluation of this leaf.
+#
+# One record, several stages. Every entry names the stage that
+# raised it, [[stages]] says what each stage last said, and an
+# evaluation replaces its own stage's entries and leaves every
+# other stage's alone -- so what the content evaluation found
+# still stands here after the synthesis evaluation has spoken. A
+# stage that looked and found nothing leaves an empty list
+# rather than no entry: "evaluated, nothing stands" and
+# "nobody has looked" are different facts, per stage.
+#
+# The keys directly below these comments describe the write that
+# last touched this file, and count every stage's entries
+# together. They are its summary line. What a given stage found
+# is in that stage's [[stages]] entry and in the entries naming
+# it -- reading the top-level stage as the record's one stage is
+# the mistake this schema exists to stop.
+#
+# It exists because a run's own results live under build/, which
+# is ignored, which `make clean` and `wt tidy` delete without
+# asking, and which nothing preserves between productions.
+#
+# Nothing reads this back into a run. Carrying findings from one
+# production into the next wants doing where the run's identity
+# can cover it -- a committed record, or this file's hash in the
+# run id and the acceptance audit -- and until then this is a
+# record for people.
+#
+# Escalations -- defects in artifacts no stage of the run may
+# write: guidance, the source library, the tools, the workflow --
+# are written here too, from the run's whole ledger, so that the
+# decision they ask of a maintainer outlives the run directory.
+#
+# Accepted findings are true defects a lane judged not worth a
+# repair round, with the reason it judged so. Advisories are
+# defects that did not merit blocking. Both are here because a
+# verdict that dies with the run is met again by the next cold
+# read as though nobody had ever weighed it, and weighed again --
+# which is how a document in good shape spends a whole iteration
+# budget. A later evaluation reads these before it raises.
+
+standing_findings_schema = 4
+record_type = "standing-blocking-findings"
+document = "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b"
+provider = "claude"
+run_id = "6ebc2e3cd4749e63"
+workflow = "proper-study"
+workflow_version = 20
+stage = "web-review"
+iteration = 0
+disposition = "PASS"
+standing = 0
+accepted_count = 0
+advisory_count = 17
+observation_count = 3
+
+[[stages]]
+stage = "homily-review"
+iteration = 1
+disposition = "PASS"
+run_id = "6ebc2e3cd4749e63"
+workflow = "proper-study"
+workflow_version = 20
+standing = 0
+accepted_count = 0
+advisory_count = 3
+observation_count = 0
+
+[[stages]]
+stage = "research-review"
+iteration = 1
+disposition = "PASS"
+run_id = "6ebc2e3cd4749e63"
+workflow = "proper-study"
+workflow_version = 20
+standing = 0
+accepted_count = 0
+advisory_count = 3
+observation_count = 2
+
+[[stages]]
+stage = "study-review"
+iteration = 2
+disposition = "PASS"
+run_id = "6ebc2e3cd4749e63"
+workflow = "proper-study"
+workflow_version = 20
+standing = 0
+accepted_count = 0
+advisory_count = 4
+observation_count = 0
+
+[[stages]]
+stage = "synthesis-review"
+iteration = 1
+disposition = "PASS"
+run_id = "6ebc2e3cd4749e63"
+workflow = "proper-study"
+workflow_version = 20
+standing = 0
+accepted_count = 0
+advisory_count = 5
+observation_count = 0
+
+[[stages]]
+stage = "web-review"
+iteration = 0
+disposition = "PASS"
+run_id = "6ebc2e3cd4749e63"
+workflow = "proper-study"
+workflow_version = 20
+standing = 0
+accepted_count = 0
+advisory_count = 2
+observation_count = 1
+
+[[advisories]]
+stage = "homily-review"
+id = "HOM-07"
+severity = "advisory"
+location = "sections/homily/10-homily.tex, lines 49, 51-52, 61 and 82-83"
+problem = "Four references are clear on the page and can be missed on one hearing. (a) Line 49, 'that song': the song just quoted is Mary's, and the one meant is Isaiah's. (b) Lines 51-52, 'when the bridegroom called them in': so far the listener has met a bridegroom only in the comparison of lines 24-25 ('as happy in his clothes as a bridegroom or a bride'). No wedding has been mentioned, and the speech does not say that the bridegroom is Christ until lines 88-89, after John's whole account of his joy. (c) Line 61, 'It takes it from us altogether', has two pronouns for two things. (d) Lines 82-83, 'Whatever he had was given to him from heaven', comes directly after 'the bridegroom had come', and can be heard of the bridegroom."
+required_result = "Each reference is named. For example: (a) 'Saint Cyril of Jerusalem once put Isaiah's song beside the preaching of John the Baptist.' (b) 'so that they would be found clean when Christ, the bridegroom, called them in to the wedding.' (c) 'Grave sin does more than soil the robe. We lose the robe altogether.' (d) 'Whatever John had was given to him from heaven, and he knew it.' The note's word count follows any change."
+
+[[advisories]]
+stage = "homily-review"
+id = "HOM-08"
+severity = "advisory"
+location = "sections/homily/10-homily.tex, lines 103-107 (the ending)"
+problem = "The speech says that Christ will be hard to recognize, and its next sentence offers courage to someone 'afraid to meet him', and the speech has not said why anyone would be afraid. The hesitation it has spoken of is about the robe. Since the meeting is the one 'in this Mass, under the appearances of bread and wine', a person who has lost the robe by grave sin could also hear the sentence as encouragement to come to Communion first, although lines 61-62 send him to confession."
+required_result = "The fear comes from what the speech has been about, and the encouragement agrees with lines 61-62. For example: 'If you are afraid to meet him because of what you have done with the robe, take courage. Our God is coming to save us, and he gives the robe back to those who confess their sins.' The last sentence can stand."
+
+[[advisories]]
+stage = "homily-review"
+id = "HOM-09"
+severity = "advisory"
+location = "sections/homily/90-note.tex, lines 28-29"
+problem = "The note gives a place for everything the speech reports except the sentences on grave sin and confession. It says that they 'state the Church's teaching' and does not say where a reader can find it."
+required_result = "The note names one place for the teaching, checked before it is cited; the Catechism of the Catholic Church on the sacrament of Penance (no. 1446, cited here from memory) is a likely one. The References list the work."
+
+[[advisories]]
+stage = "research-review"
+id = "RES-CLAIM-WITNESSES"
+severity = "advisory"
+location = "research/interpretations.md, Reading 2 and Reading 3, controlling claims and author evidence"
+problem = "Reading 1 says which author holds which part of its claim. Readings 2 and 3 do not. Reading 2 says the Lord hid his majesty in our flesh 'so that the humble could bear to find him', and no author listed under it is credited with that reason. Two do give it at loci the record already binds. Augustine, Serm. 293.5: 'Si enim in sua divinitate tantummodo veniret, quis eum ferret?' Chrysostom, In Ioh. 6: none could have endured the unapproachable light, so he put on flesh and sent a man as his herald, whose kindred voice hearers could approach more readily. The second also explains why light should need a witness, which is this reading's own difficulty. Reading 3 ends 'can await his day with joy'. Augustine (Tract. 4.7) and Ambrose (Ep. 63.6) say that those who meet him now need not meet or fear him as judge. Chrysostom (In Phil. 14) explains the command to rejoice in affliction, and calls the Lord's nearness to judge a consolation to the afflicted. None of them says by himself that those who meet Christ now await his day with joy."
+required_result = "Under Reading 2, credit the reason for the hiding to Augustine, Serm. 293.5, and Chrysostom, In Ioh. 6. Under Reading 3, credit meeting him now, and so not fearing him as judge, to Augustine and Ambrose; credit joy in affliction, with the near judgment as a consolation, to Chrysostom; and mark the last clause of the claim as the editor's conclusion from them. A study drafted before this is done should credit each author with his own clause in the same way."
+
+[[advisories]]
+stage = "research-review"
+id = "RES-BEDE-GIFT"
+severity = "advisory"
+location = "research/scope.md 3.2, Bede on Luke 1:46-55"
+problem = "The row says 'The Lord's greatness is beyond words'. In Bede's comment on 1:46 it is the gift to Mary that no tongue can explain ('tamque inaudito munere sublimavit, quod non ullo linguae officio explicari'). Of the Lord's greatness he says that it has no end ('magnitudine ejus cujus non est finis')."
+required_result = "Say that the gift is beyond words, and that Mary gives all the powers of her soul to thanks and to contemplating a greatness that has no end."
+
+[[advisories]]
+stage = "research-review"
+id = "RES-ISAIAH-61-SINGERS"
+severity = "advisory"
+location = "research/scope.md 3.1, Cyril of Jerusalem; research/interpretations.md, consequential-difficulty test, Reading 1; research/source-bindings.toml, context of the NPNF 2/5 binding"
+problem = "Three short notes state too flatly who says Isaiah 61:10. In Catechesis 3.2 Cyril tells the candidates that they still stand outside the door, and prays 'God grant that you all may say' that the King has brought them into his chamber, and then the verse. The scope says he 'puts Isaiah 61:10 in their mouths', and the difficulty test says 'those about to be baptized say it'. The binding for Gregory of Nyssa still reads 'The baptized sing Isaiah 61:10', though scope.md and interpretations.md now correctly say that he invites the whole congregation, himself included."
+required_result = "Say that Cyril prays that the candidates may say the verse once they are brought in. Change the binding's context to say that Gregory invites the congregation to sing it."
+
+[[advisories]]
+stage = "study-review"
+id = "STU-26"
+severity = "advisory"
+location = "sections/00-opening.tex, first paragraph (lines 9-10)"
+problem = "After quoting John 1:26 the paragraph says that 'the Gospel ends there'. The appointed reading goes on through 1:27-28, with the sandal strap and Bethany, and the study itself uses the sandal strap in its first interpretation."
+required_result = "Say what is true of the whole reading, for example that the Gospel ends before Jesus appears."
+
+[[advisories]]
+stage = "study-review"
+id = "STU-27"
+severity = "advisory"
+location = "sections/10-texts-in-setting.tex, 'How the texts were chosen' (lines 16-18)"
+problem = "Gaudens gaudebo in Domino is translated 'I will rejoice and be glad in the Lord'. The Latin has one verb, intensified, and the first interpretation and the comparison quote the same words as 'I will greatly rejoice in the Lord'. A reader may not see that they are the same line. The paragraph also gives no number for the Ordo's titles, though References lists Praenotanda 123, which explains them."
+required_result = "Use 'I will greatly rejoice in the Lord' here, and cite Praenotanda 123 for the titles or drop that number from References."
+
+[[advisories]]
+stage = "study-review"
+id = "STU-28"
+severity = "advisory"
+location = "sections/20-one-voice.tex, section title and running head; sections/50-comparison.tex, table heading"
+problem = "The title 'One Voice' names Augustine's view that Christ and the Church speak as one in Isaiah 61:10. The section opens with two speakers, rests on Jerome's two speakers, and says that the interpretation does not depend on Augustine's view. The comparison says the same."
+required_result = "Let the displayed title name what the interpretation finds, which its subtitle already does (the Church sings in the clothes she was given). The component key can stay."
+
+[[advisories]]
+stage = "study-review"
+id = "STU-29"
+severity = "advisory"
+location = "sections/30-unknown-in-your-midst.tex, 'Why the light was hidden' (lines 43-46)"
+problem = "Cyril of Alexandria is cited on John 1:26 alone. That Christ is already within the doors while people still look for him comes from his comment on 1:22-23; the veil of flesh comes from the comment on 1:26."
+required_result = "Cite Cyril on 1:22-26, or on both verses."
+
+[[advisories]]
+stage = "synthesis-review"
+id = "SYN-08"
+severity = "advisory"
+location = "sections/concise/10-commentary.tex, closing four-senses table (Unknown in Your Midst, allegorical and anagogical cells); sections/concise/02-overview.tex, Anagogical row; sections/concise/90-apparatus.tex, References, Augustine's Sermons"
+problem = "Two claims given to Augustine in the tables have no locus a reader can follow. 'Hidden in a cloud of flesh' is Sermon 293.6, but the prose cites only 293.3-5 and the References stop at 293.5, where the accepted study lists 293.3-6. 'He who came hidden ... will come again openly' is Tractates on John 4.2, which is not cited at any point in the prose. Both claims are true to their sources."
+required_result = "Each claim has its locus where a reader meets it in the commentary or table, and the References list Sermon 293.3-6."
+
+[[advisories]]
+stage = "synthesis-review"
+id = "SYN-09"
+severity = "advisory"
+location = "sections/concise/10-commentary.tex, lines 188-191 (last paragraph of the Communion section)"
+problem = "'Under another veil' has no first veil in this document; the 'veil of flesh' is in the expansive study only. The next step, 'That might send each person off to look for him alone', does not follow clearly from it, so a reader cannot tell why Ambrose's letter about peace in a divided church is the answer."
+required_result = "The paragraph says plainly that he who was hidden in flesh is now hidden in the sacrament, and gives the reason for turning to what Ambrose told a whole church."
+
+[[advisories]]
+stage = "synthesis-review"
+id = "SYN-10"
+severity = "advisory"
+location = "sections/concise/04-themes.tex, lines 58-68 and 70-74"
+problem = "Two paragraphs are very long. One runs from the Alleluia verse through the whole Gospel, and the other covers the Prayer over the Offerings, the Preface, the Communion Antiphon, the Prayer after Communion and the blessing. Augustine's comment on 'a voice' is separated from those words by two sentences about John's baptizing."
+required_result = "The paragraphs are divided where the subject changes (for example at 'The Gospel then puts together' and 'The Communion Antiphon is from'), and Augustine's comment follows 'he calls himself a voice'. Page 4 of the scratch proof has room."
+
+[[advisories]]
+stage = "synthesis-review"
+id = "SYN-11"
+severity = "advisory"
+location = "sections/concise/10-commentary.tex, line 110 and lines 52-56"
+problem = "The component declares all twelve appointed texts, but the developed commentary never uses the Collect, and it explains 'The spirit of the Lord is upon me' without saying that these are the words of the Alleluia verse. Both texts are treated in the Themes pages, so nothing is lost to the reader of the whole document."
+required_result = "The commentary identifies those words as the Alleluia verse, and gives the Collect a clause where it bears on the argument, such as the people looking forward in faith where joy is said to depend on faith."
+
+[[advisories]]
+stage = "synthesis-review"
+id = "SYN-12"
+severity = "advisory"
+location = "sections/concise/10-commentary.tex, lines 43-44, 59, 110, 160-162 and 180"
+problem = "Some wordings are less exact or less plain than the rest. 'Cyril of Alexandria is puzzled' gives him a puzzlement he does not express: he asks the question in order to answer it. 'Elijah's is the hardest to refuse' means that this refusal is the hardest to explain. Three sentences make an interpretation the one that 'needs no more than that', 'can accept either explanation' or 'has room for both men', where the point is what the Church or Paul is doing."
+required_result = "Cyril 'asks why'; John's refusal of Elijah's name is called the hardest to explain; and the three sentences state their point directly, for example that on either explanation Paul is praying for the whole person."
+
+[[advisories]]
+stage = "web-review"
+id = "WEB-01"
+severity = "advisory"
+location = "Web edition line 451, Scriptural Date and Location appendix, evidence for the composition of Luke (generated from the shared chronology passage record)"
+problem = "The citation of the Pontifical Biblical Commission's 1912 decree ends with the internal record name 'responsa-i-ix'. The References list gives the same place in plain form as 'responses I-IX'. The wording is generated, and the same token stands in other Claude leaves, so this leaf's author cannot change it."
+required_result = "The shared chronology renderer or passage label prints the locator as a reader would cite it, for example 'responses I-IX', and the date pages are regenerated."
+
+[[advisories]]
+stage = "web-review"
+id = "WEB-02"
+severity = "advisory"
+location = "Web edition line 525, Appendix: Scope and Qualifications, 'Rights'; source sections/90-apparatus.tex, the Rights paragraph"
+problem = "The paragraph credits the Latin Wikisource transcription and its ShareAlike licence for Gregory the Great only. Jerome's Latin on Isaiah 61 is also quoted, in short phrases, from a Latin Wikisource transcription, which THIRD_PARTY.md and the passage records place under CC BY-SA 4.0. The References describe it only as the Migne text. The ancient Latin is in the public domain, so the omission is one of consistent credit and misstates nothing about Jerome's words."
+required_result = "The Rights paragraph or the Jerome entry names the Latin Wikisource transcription and its CC BY-SA 4.0 licence, as the paragraph already does for Gregory."
+
+[[observations]]
+stage = "research-review"
+location = "research/scope.md 3.2, Lapide on Luke 1:46"
+note = "On this verse Lapide quotes Bernard (Serm. in Apoc. 12), who has Mary say of the unborn John: 'He rejoices as the friend of the bridegroom at the voice of the bridegroom' (Mossman's English, OCR). That sets the Magnificat, the Baptist and the bridegroom together in one saint's sentence. The record read these pages and does not use it. If the study wants it, Bernard's own text should be read first."
+
+[[observations]]
+stage = "research-review"
+location = "research/chronology-table.tex, response row"
+note = "The generated row still prints Is. 61:10 where the response uses only 61:10b. This is generator output and not a fault of the leaf."
+
+[[observations]]
+stage = "web-review"
+location = "Web edition line 461, Scriptural Date and Location appendix, evidence for John 1:6-8"
+note = "The reader is told that 'the chronology corpus has not yet dated this (research pending)'. guidance/scripture-chronology.md prescribes that statement, so it is not a defect of this leaf, but the wording speaks of the project's own records and the shared generator could say plainly that no date is given."

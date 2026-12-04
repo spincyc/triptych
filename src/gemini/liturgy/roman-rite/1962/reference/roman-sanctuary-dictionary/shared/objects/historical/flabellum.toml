@@ -1,0 +1,101 @@
+schema_version = 1
+id = "obj-flabellum"
+workflow_state = "publication-ready"
+presentation_mode = "illustrated"
+preferred_english_name = "Liturgical Fan"
+latin_headword = "Flabellum"
+alternate_english_names = ["Eucharistic fan", "Muscatorium"]
+alternate_latin_names = ["Muscatorium", "Ripidion"]
+sort_name = "02 Liturgical Fan"
+categories = ["historical"]
+periods = ["early-roman-and-late-antique", "medieval"]
+statuses = ["historical-discontinued-before-1962"]
+ceremonies = ["historical-only"]
+related_objects = ["obj-chalice", "obj-chalice-pall"]
+
+[presence]
+locations = ["Early Roman and medieval altars; survived in honorific form in papal processions"]
+contexts = ["Pre-1962 liturgical fan waved by deacons over the oblations"]
+composition_ids = ["plt-16-historical-pre-1962"]
+local_variability = "possible"
+
+[handling]
+ordinary_handlers = ["deacon"]
+server_relation = "not-normally-present"
+
+[audience_relevance]
+altar_server = "exclude"
+sacristan = "exclude"
+mc_trainer = "exclude"
+general_reader = "required"
+pontifical = "exclude"
+
+[[claims]]
+id = "clm-flabellum-01-identity"
+kind = "identity"
+text = "The long-handled circular liturgical fan formerly waved beside the altar by deacons to keep insects away from the chalice and Sacred Host (top right)."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-braun-flab"]
+as_of = 1962-06-23
+
+[[claims]]
+id = "clm-flabellum-02-appearance"
+kind = "appearance"
+text = "A pleated parchment, silk, or feathered circular disc mounted on a turned wood, ivory, or metal shaft with a central knop."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-braun-flab"]
+as_of = 1962-06-23
+
+[[claims]]
+id = "clm-flabellum-03-liturgical-use"
+kind = "liturgical-use"
+text = "Originally a practical safeguard during the Roman Canon before the stiffened linen chalice pall came into universal use."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-braun-flab", "src-dur-flab"]
+as_of = 1962-06-23
+
+[[claims]]
+id = "clm-flabellum-04-ceremonial-presence"
+kind = "ceremonial-presence"
+text = "Discontinued from ordinary Roman Mass long before 1962, surviving in the West only in monumental ostrich-feather form carried beside the Pope's sedia gestatoria."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-braun-flab"]
+as_of = 1962-06-23
+
+[[claims]]
+id = "clm-flabellum-05-chronology"
+kind = "chronology"
+text = "Documented in early Christian antiquity and medieval Western inventories, fading from ordinary Roman altar use by the fourteenth and fifteenth centuries as the rigid chalice pall replaced it."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-braun-flab"]
+as_of = 1962-06-23
+
+[[sources]]
+id = "src-braun-flab"
+binding = "edition.joseph-braun.handbuch-der-paramentik.herder-1912"
+locus = "Part I (Flabellum)"
+role = "specialist-secondary"
+verification_state = "claim-verified"
+checked_on = 2026-12-03
+
+[[sources]]
+id = "src-dur-flab"
+binding = "edition.william-durandus.rationale-divinorum-officiorum.1568-durandus-and-beleth-composite"
+locus = "Rationale divinorum officiorum, Book IV"
+role = "historical-primary"
+verification_state = "claim-verified"
+checked_on = 2026-12-03
+
+[[artwork]]
+id = "art-16-historical-pre-1962"
+view = "comparison"
+asset = "shared/artwork/graphite/rsd-art-16-historical-pre-1962.png"
+review_state = "approved"
+depicts = ["obj-fistula", "obj-flabellum", "obj-triple-reed", "obj-folded-chasuble"]
+scale_mode = "not-to-common-scale"
+render_owner = "obj-fistula"
+
+[[audience_note]]
+audience = "general-reader"
+text = "While Eastern Catholic rites preserve metal liturgical fans (ripidia), the Roman Rite replaced the practical altar fan with the rigid square chalice pall."
+claim_ids = ["clm-flabellum-05-chronology"]

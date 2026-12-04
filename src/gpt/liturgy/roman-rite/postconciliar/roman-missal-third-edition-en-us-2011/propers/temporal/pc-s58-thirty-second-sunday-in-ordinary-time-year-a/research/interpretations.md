@@ -3,7 +3,7 @@
 These are editorial constructions from verified appointments and scoped
 reception, not claims that any Father preached this modern Mass. Each has
 at least two distinct eligible Fathers making substantive contributions.
-Bonaventure and Aquinas deepen the arguments rather than supply decorative
+John of Varzy and Aquinas deepen the arguments rather than supply decorative
 names. Common prayers are shared across years. The readings remain compatible
 in their moral commitments while differing in what explains the virgins'
 failure. Precise witnesses and bounds are in `scope.md` and the bindings.
@@ -36,7 +36,7 @@ he taught Chrysostom's exact interpretation of the virgins' oil. Together the
 arguments permit an editorial movement from readiness for Christ's final
 arrival to receiving him in the person now at one's door.
 
-Bonaventure's Wisdom 6:13–17 prevents this account from treating charity as
+John of Varzy's Wisdom 6:13–17 prevents this account from treating charity as
 a stock privately manufactured by human effort: Wisdom's light precedes and
 makes the seeker capable of seeking. Aquinas's Thessalonians 4 lectio 2
 explains why the meeting is hope for mourners, not merely threat. Christ's
@@ -49,7 +49,7 @@ that joy, and grief over separation may be real without being hopeless.
 | --- | --- |
 | `entrance` | The afflicted person's plea to be heard places need before the assembly before the Gospel tests their response to need. Augustine's Psalm 87 reading places Christ's own suffering prayer here; claiming self-sufficiency would contradict the opening. |
 | `collect` | Petition for freedom from impediments is directed toward serving God. Read as release for available service, not immunity from every painful encounter. Berno's older paralytic analogy is optional historical context only. |
-| `first-reading` | Wisdom is both sought and already seeking. The final appointed verse gives the decisive prior initiative: vigilance responds to a gift rather than earns first access. Bonaventure connects seeking with affection and action. |
+| `first-reading` | Wisdom is both sought and already seeking. The final appointed verse gives the decisive prior initiative: vigilance responds to a gift rather than earns first access. John of Varzy connects seeking with affection and action. |
 | `psalm` | Bodily thirst and remembered help expose dependence; praise and raised hands can become generous action. Augustine 62.10 joins prayer's hands and works of mercy. The protected approved refrain is not reconstructed. |
 | `second-reading-long` | Death does not rob the faithful dead of participation. Cry, rising and meeting enlarge the Gospel's welcome into resurrection hope; the explicit command to console makes readiness communal care. |
 | `second-reading-short` | Still grounds consolation in Christ's death and rising, but supplies no trumpet or rising-order detail. The author must identify those as long-form material or surrounding context if discussed. |
@@ -113,7 +113,7 @@ of intentions and testimony, not merely a second endorsement of Augustine.
 Neither makes conscience a self-acquitting private tribunal: humility and
 God's recognition remain decisive.
 
-Bonaventure's account of Wisdom's light and the opening of intellect and will
+John of Varzy's account of Wisdom's light and the opening of intellect and will
 supplies the reason this interiority is not self-absorption. Wisdom enables
 the movement toward her and seeks the person before the person masters a
 technique. Augustine's Psalm 62 commentary joins an inwardly wakeful soul
@@ -129,7 +129,7 @@ interior reading from making outward conduct irrelevant.
 | --- | --- |
 | `entrance` | God is asked to receive the prayer itself. Augustine, Psalm 87.2–3, identifies divine hearing as compassionate acceptance and Christ's human sorrow as compatible with grace. Interior truth is not a requirement to feel cheerful. |
 | `collect` | Freedom of mind and body orders the whole person to God's things. The prayer cannot be reduced to removal of external inconvenience while desire remains ruled by applause. |
-| `first-reading` | Wisdom is visible to lovers and anticipates desire; the opening of will and mind depends on her prior light in Bonaventure. The inner vessel is received and cultivated, not filled by self-congratulation. |
+| `first-reading` | Wisdom is visible to lovers and anticipates desire; the opening of will and mind depends on her prior light in John of Varzy. The inner vessel is received and cultivated, not filled by self-congratulation. |
 | `psalm` | Remembering God on one's bed and thirsting with soul and body enact attention beneath public visibility. Augustine distinguishes soul vigilance from bodily sleeplessness and locates praise in God-given life. |
 | `second-reading-long` | The dead and living are gathered by the Lord's action; status before observers does not determine the final meeting. Resurrection gives the interior life a bodily future. The shared sleep remains death, not moral failure. |
 | `second-reading-short` | The same foundation in Jesus' death and rising sustains inward trust when the detailed scene of final meeting is not proclaimed. Its actual brevity must remain visible. |

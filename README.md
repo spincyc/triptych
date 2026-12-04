@@ -20,7 +20,7 @@
 
 | Page | What it shows |
 | --- | --- |
-| **[Today’s Missal](liturgy/day.html)** | **The Mass appointed for today, in both missals, with the rubric behind each choice.** |
+| **[Today’s Missal](liturgy/day.html)** | The Mass appointed for today, in both missals, with the rubric behind each choice. |
 | [The Propers of the Mass](liturgy/) | Any Mass, either missal. |
 | [The Story of Salvation](scripture/) | The abridged reading plan, at three depths. |
 | [Catena Omnia](catena/) | A chapter, and the commentary held on it, oldest first. |

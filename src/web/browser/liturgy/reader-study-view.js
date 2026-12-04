@@ -259,6 +259,25 @@
       }
     });
 
+    const EDITION_LABELS = Object.freeze({
+      'roman-1962': 'Roman Missal (1962)',
+      'postconciliar': 'Postconciliar Roman Missal',
+      'roman-pre-1955': 'Pre-1955 Roman Missal'
+    });
+
+    function humanSlug(value) {
+      if (!value) return '';
+      const cleaned = String(value).replace(/[-_]+/g, ' ').trim();
+      if (!cleaned) return '';
+      return typeof T.titleCase === 'function'
+        ? T.titleCase(cleaned)
+        : cleaned.charAt(0).toUpperCase() + cleaned.slice(1);
+    }
+
+    function humanEdition(id) {
+      return EDITION_LABELS[id] || humanSlug(id);
+    }
+
     function section(parent, title, className) {
       const node = T.el('section', className);
       node.appendChild(T.el('h2', null, title));
@@ -268,8 +287,11 @@
 
     function sourceHref(value) {
       const text = String(value || '');
-      if (/^(?:edition|artifact|passage)\.[a-z0-9_.-]+$/i.test(text)) {
-        return '../sources/#' + encodeURIComponent(text);
+      if (/^passage\.[a-z0-9_.-]+$/i.test(text)) {
+        return '../sources/#passage=' + encodeURIComponent(text);
+      }
+      if (/^edition\.[a-z0-9_.-]+$/i.test(text)) {
+        return '../sources/#edition=' + encodeURIComponent(text);
       }
       return null;
     }
@@ -294,8 +316,8 @@
     const overviewDetails = T.el('details', 'study-overview-disclosure');
     const summaryText = [
       'Study overview',
-      study.edition,
-      study.resolved && study.resolved.formulary
+      humanEdition(study.edition),
+      study.resolved && study.resolved.formulary ? humanSlug(study.resolved.formulary) : ''
     ].filter(Boolean).join(' · ');
     overviewDetails.appendChild(T.el('summary', null, summaryText));
     const intro = section(overviewDetails, 'Study this selection', 'study-intro');
@@ -425,12 +447,14 @@
     }
     overview.appendChild(overviewDetails);
 
+    const ordinaryDisclosures = [];
     attached.forEach(function (row) {
       const event = row.event;
       const host = row.host;
-      const node = T.el('aside', 'study-event');
+      const isOrdinary = event.kind === 'ordinary-element' || event.kind === 'ordinary-section';
+      const node = T.el('aside', isOrdinary ? 'study-event is-ordinary-study' : 'study-event');
       node.dataset.studyEventId = event.id;
-      node.appendChild(T.el('h3', null, 'Study notes for ' + event.label));
+      const heading = T.el('h3', null, 'Study notes for ' + event.label);
       const facts = T.el('dl', 'study-facts');
       fact(facts, 'Event', event.id);
       fact(facts, 'Kind', event.kind);
@@ -480,12 +504,38 @@
           executionLabels(facts, member.executionFacts);
         });
       });
-      node.appendChild(facts);
+      if (isOrdinary) {
+        const disclosure = T.el('details', 'study-event-disclosure');
+        const summary = T.el('summary', 'study-event-summary');
+        summary.appendChild(heading);
+        disclosure.appendChild(summary);
+        disclosure.appendChild(facts);
+        node.appendChild(disclosure);
+        ordinaryDisclosures.push(disclosure);
+      } else {
+        node.appendChild(heading);
+        node.appendChild(facts);
+      }
       // Ordinary divisions are heading events. Keep their apparatus adjacent
       // so a heading never contains an aside or another heading.
       if (/^H[1-6]$/.test(host.tagName || '')) host.after(node);
       else host.appendChild(node);
     });
+    if (ordinaryDisclosures.length) {
+      const toolbar = T.el('div', 'study-overview-tools');
+      const toggle = T.el('button', 'study-toggle-all', 'Expand study notes (' + ordinaryDisclosures.length + ')');
+      toggle.type = 'button';
+      if (typeof toggle.addEventListener === 'function') {
+        toggle.addEventListener('click', function () {
+          const expand = ordinaryDisclosures.some(function (one) { return !one.open; });
+          ordinaryDisclosures.forEach(function (one) { one.open = expand; });
+          toggle.textContent = (expand ? 'Collapse study notes (' : 'Expand study notes (') +
+            ordinaryDisclosures.length + ')';
+        });
+      }
+      toolbar.appendChild(toggle);
+      overview.appendChild(toolbar);
+    }
     fragment.insertBefore(overview, fragment.firstChild);
     return {
       fragment: fragment, contents: contents,

@@ -13,16 +13,16 @@
     padding-inline: clamp(1rem, 3vw, 2rem);
   }
 
-  .page-shell.reading:has(.publication-reader) {
+  :where(body) .page-shell.reading:has(.publication-reader) {
     width: calc(100% - 3rem);
     max-width: 88rem;
     margin: .75rem auto 2.5rem;
     padding: 1.25rem clamp(1.25rem, 2.5vw, 2rem) 3.5rem;
     border: 1px solid var(--line, #d2c8ba);
     border-top: 3px solid var(--section-accent, var(--rubric, #8f3540));
-    border-radius: .2rem;
+    border-radius: var(--radius, .25rem);
     background: var(--surface, #f8f5ef);
-    box-shadow: none;
+    box-shadow: var(--shadow, 0 1px 2px rgba(38, 34, 30, 0.045));
   }
 
   .page-shell:has(.publication-reader) > .breadcrumb {
@@ -34,11 +34,13 @@
 
   .publication-reader {
     --reader-panel: var(--surface, #f8f5ef);
-    --reader-ink: var(--ink, #302d29);
-    --reader-muted: var(--muted, #6a635a);
+    --reader-ink: var(--ink, #26221e);
+    --reader-muted: var(--muted, #665f56);
     --reader-line: var(--line, #d2c8ba);
     --reader-accent: var(--section-ink, var(--rubric-dark, #6f2831));
     --reader-focus: var(--focus-ring, #1f5d8b);
+    --reader-display: var(--font-display, "Cormorant", "EB Garamond", Georgia, serif);
+    --reader-text: var(--font-text, "EB Garamond", Georgia, serif);
     --reader-sans: var(--font-ui, sans-serif);
     --reader-toolbar-height: 3.25rem;
     display: grid;
@@ -90,6 +92,7 @@
     border-block: 1px solid var(--reader-line);
     background: var(--reader-panel);
     font: 600 .8125rem/1.25 var(--reader-sans);
+    font-variant-numeric: tabular-nums;
   }
 
   .publication-reader__browse {
@@ -213,6 +216,7 @@
     border: 0;
     border-bottom: 1px solid var(--reader-line);
     font: 500 .85rem/1.4 var(--reader-sans);
+    font-variant-numeric: tabular-nums;
   }
 
   .publication-reader__identity {
@@ -224,7 +228,8 @@
     padding: .5rem 0 .5rem 1.25rem;
     border-bottom: 1px solid var(--reader-line);
     color: var(--reader-muted);
-    font: .75rem/1.5 var(--reader-sans);
+    font: .78rem/1.5 var(--reader-sans);
+    font-variant-numeric: tabular-nums;
   }
 
   .publication-reader:not(:has(> .publication-reader__treatments)) > .publication-reader__identity {
@@ -279,7 +284,8 @@
     overflow-y: auto;
     overscroll-behavior: contain;
     scrollbar-width: thin;
-    font: .8rem/1.5 var(--reader-sans);
+    font: .8125rem/1.48 var(--reader-sans);
+    font-variant-numeric: tabular-nums;
   }
 
   .publication-reader__toc > summary {
@@ -361,8 +367,11 @@
   .publication-reader__content {
     min-width: 0;
     padding-bottom: 2rem;
-    font-size: 1.1rem;
-    line-height: 1.75;
+    font-family: var(--reader-text);
+    font-size: 1.15rem;
+    line-height: 1.66;
+    font-kerning: normal;
+    font-feature-settings: "kern" 1, "liga" 1, "pnum" 1;
     overflow-wrap: break-word;
   }
 
@@ -373,26 +382,34 @@
   .publication-reader__content h1 {
     margin: .75rem 0 1.1rem;
     color: var(--reader-ink);
-    font-size: clamp(2rem, 3.2vw, 3.25rem);
+    font-family: var(--reader-display);
+    font-size: clamp(2.1rem, 3.4vw, 3.35rem);
+    font-weight: 400;
     line-height: 1.12;
-    letter-spacing: -.025em;
+    letter-spacing: -.015em;
   }
 
   .publication-reader__content h2 {
-    margin-block: 2.65rem .9rem;
-    padding-top: 1.2rem;
+    margin-block: 2.5rem .85rem;
+    padding-top: 1.15rem;
     border-top: 1px solid var(--reader-line);
     color: var(--reader-accent);
-    font-size: clamp(1.5rem, 2.2vw, 1.95rem);
+    font-family: var(--reader-display);
+    font-size: clamp(1.55rem, 2.3vw, 2.05rem);
+    font-weight: 600;
+    line-height: 1.18;
+    letter-spacing: -.005em;
   }
 
   .publication-reader__content h3 {
     margin-block: 1.75rem .65rem;
     color: var(--reader-ink);
+    font-family: var(--reader-text);
     font-size: 1.3rem;
+    font-weight: 600;
   }
 
-  .publication-reader__content :is(p, ul, ol, dl, blockquote) { max-width: 80ch; }
+  .publication-reader__content :is(p, ul, ol, dl, blockquote) { max-width: 70ch; }
   .publication-reader__content :is(p, dd) { text-wrap: pretty; }
   .publication-reader__content p { margin-block: .8rem 1.1rem; }
   .publication-reader__content a { overflow-wrap: anywhere; }
@@ -570,7 +587,7 @@
   }
 
   @media (max-width: 64rem) {
-    .page-shell.reading:has(.publication-reader) {
+    :where(body) .page-shell.reading:has(.publication-reader) {
       width: calc(100% - 2rem);
       padding-inline: 1.25rem;
     }
@@ -618,7 +635,7 @@
 
     body:has(.publication-reader) > .site-header .brand span { display: none; }
 
-    .page-shell.reading:has(.publication-reader) {
+    :where(body) .page-shell.reading:has(.publication-reader) {
       width: 100%;
       margin-top: .5rem;
       padding: 1rem 1rem 2.5rem;

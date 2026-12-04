@@ -10,7 +10,7 @@ records how each witness was read, what was not reached and what is weak.
 | Douay-Rheims (Challoner) | registered verse texts | Every quoted verse read in the verse file. John 13-17 read whole. |
 | Augustine on John and 1 John (NPNF 1/7) | CCEL text | Read at Tractates 56, 66, 84, 85, 101, 111, 123 and Homily 10. Inspected, not compared with the printed page. |
 | Augustine on the Psalms (NPNF 1/8) | CCEL text | Psalm XLII sect. 16 and Psalm XLIV sect. 2 (Hebrew numbers). Abridged translation. |
-| Chrysostom on John, Homily 70 (NPNF 1/14) | new CCEL text of the homily | The whole homily extracted; the paragraphs on Judas and Peter read. |
+| Chrysostom on John, Homily 70 (NPNF 1/14) | CCEL text of the whole volume | The paragraphs on Judas and Peter read. |
 | Ignatius, Romans 7 (ANF 1) | CCEL text | Shorter form. Editorial note markers omitted. |
 | Passion of Perpetua and Felicitas (ANF 3) | CCEL text | Introductory notice and chapters I, V and VI read. The date "about the year 202" and the reign are the translator's notice. |
 | Cassian, Conferences IV (NPNF 2/11) | CCEL text | Chapters II-IV read. |
