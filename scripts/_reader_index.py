@@ -12,7 +12,7 @@ from __future__ import annotations
 from argparse import Namespace
 from contextlib import contextmanager
 import hashlib
-from importlib.machinery import SourceFileLoader
+from importlib.machinery import PathFinder, SourceFileLoader
 from importlib.util import module_from_spec, spec_from_loader
 import json
 import os
@@ -209,6 +209,19 @@ def _check_surface(surface, root, index):
             raise CorpusIndexError(f'stale {surface} reader index: {path}')
 
 
+def _has_dynamic_exception(exc):
+    seen = set()
+    cur = exc
+    while cur is not None and id(cur) not in seen:
+        seen.add(id(cur))
+        mod = type(cur).__module__
+        if mod != 'builtins':
+            if mod.startswith('_reader_index_') or PathFinder.find_spec(mod) is None:
+                return True
+        cur = cur.__cause__ if cur.__cause__ is not None else cur.__context__
+    return False
+
+
 def _check_worker(surface, root, identity):
     # Parallel reader-surface workers share one host; keep nested pools bounded.
     os.environ['PYTHON_CPU_COUNT'] = '1'
@@ -216,7 +229,20 @@ def _check_worker(surface, root, identity):
     index = CorpusIndex(root, _bind=False)
     if index.identity != identity:
         raise CorpusIndexError('corpus index changed during reader verification')
-    _check_surface(surface, root, index)
+    try:
+        _check_surface(surface, root, index)
+    except CorpusIndexError as exc:
+        if _has_dynamic_exception(exc):
+            raise CorpusIndexError(str(exc)) from None
+        raise
+    except Exception as exc:
+        # Exceptions defined inside dynamically loaded tools (e.g.
+        # _reader_index_source_reader) cannot be unpickled by the parent
+        # process across a spawn pool, which otherwise masks the real failure
+        # behind BrokenProcessPool / ModuleNotFoundError.
+        if _has_dynamic_exception(exc):
+            raise CorpusIndexError(f'{surface} reader check failed: {exc}') from None
+        raise
 
 
 def _check_all(root, jobs):

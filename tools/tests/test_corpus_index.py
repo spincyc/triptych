@@ -300,11 +300,7 @@ def load(args):
     assert args.strict
 def corpus(loaded):
     return []
-def tally(works):
-    return 0
-def spine(works, count):
-    return {}
-def discovery_files(spine):
+def reader_index_files(loaded, works):
     trigger = Path(__file__).resolve().parents[1] / '.scratch/injected-result'
     value = trigger.read_text() if trigger.exists() else '{}'
     return {'other.json': '{}'} if value == 'membership' else {'fixture.json': value}
@@ -494,6 +490,28 @@ def discovery_files(spine):
             self.assertEqual(split.read('scripts/extra_07.py'), b'x = 7\n')
             self.assertEqual(len(split.paths(prefix='scripts/', suffix='.py')), 13)
             corpus.refresh(self.root, check=True)
+
+    def test_reader_check_worker_surfaces_dynamic_tool_exception_cleanly(self):
+        # A dynamically loaded tool module (like _reader_index_source_reader)
+        # raising a module-local exception inside a spawned worker must reach
+        # the parent as CorpusIndexError instead of BrokenProcessPool.
+        self.put('tools/source-reader', """from pathlib import Path
+class SourceReaderFailure(Exception):
+    pass
+def load(args):
+    trigger = Path(__file__).resolve().parents[1] / '.scratch/fail-load'
+    if trigger.exists():
+        raise SourceReaderFailure('missing tracked artifact payload')
+def corpus(loaded):
+    return []
+def reader_index_files(loaded, works):
+    return {'fixture.json': '{}'}
+""")
+        with patch.object(readers, 'ORDER', ('sources',)):
+            corpus.refresh(self.root, readers=True)
+            self.put('.scratch/fail-load', '1')
+            with self.assertRaisesRegex(corpus.CorpusIndexError, 'sources reader check failed: missing tracked artifact payload'):
+                corpus.refresh(self.root, readers=True, check=True, jobs=2)
 
 
 if __name__ == '__main__':
