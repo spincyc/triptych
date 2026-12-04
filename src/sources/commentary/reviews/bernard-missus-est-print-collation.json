@@ -1,0 +1,998 @@
+{
+  "work_id": "work.bernard-of-clairvaux.homiliae-super-missus-est",
+  "expressions": {
+    "original": {
+      "edition_id": "edition.bernard-of-clairvaux.homiliae-super-missus-est.1854-paris-migne-pl183",
+      "artifact_id": "artifact.jacques-paul-migne.patrologia-latina-volume-183.1854-paris.missus-est-checked-reading-f7f676ce",
+      "sha256": "f7f676ce1339a3c7ada725d64202a42664cb9729d26e44bb94bb54d5642f9fc2",
+      "segment_id": "segment.bernard-of-clairvaux.homiliae-super-missus-est.1854-paris-migne-pl183.checked-reading"
+    },
+    "english-translation": {
+      "edition_id": "edition.bernard-of-clairvaux.homiliae-super-missus-est.1921-dublin-luddy",
+      "artifact_id": "artifact.bernard-of-clairvaux.st-bernards-sermons-for-the-seasons-volume-1.1921-dublin-browne-and-nolan.missus-est-checked-reading-b4145271",
+      "sha256": "b414527161a8ea50215e26bda156a595a59813784462b84dfc68397564a63e12",
+      "segment_id": "segment.bernard-of-clairvaux.homiliae-super-missus-est.1921-dublin-luddy.checked-reading"
+    }
+  },
+  "physical_sources": {
+    "original": {
+      "volume": "PL 183, Paris 1854, printed cols. 55–88, IA leaves n33–n49",
+      "url": "https://archive.org/details/patrologiaecursu0183mign/page/n33/mode/1up",
+      "parent_sha256": "7a1e1e7ab631b45d67fa8eb9c1185486cdf032b9d23639af58a3776273b55fd1",
+      "transcription": "Direct print collation with new optical readings and the historical archival text. Expand ligatures and normalize accents, wrapping and punctuation. Editorial apparatus, citation numbers and running heads are separate from the authored reading."
+    },
+    "english": {
+      "volume": "On the Glories of the Virgin Mother, in St. Bernard’s Sermons for the Seasons and Principal Festivals of the Year, vol. I, Dublin 1921, printed pp. 53–132; PDF pp. 75–154",
+      "parent_sha256": "a943f64ae6ce8ab8181911c9a0b926cd57e25436caa934ab1a38b861b623e6d0",
+      "url": "https://archive.org/details/stbernardssermon0001prie_y4z3/page/n74/mode/1up",
+      "attribution": "The title leaf credits a priest of Mount Melleray. The National Library of Ireland identifies the priest as Ailbe J. Luddy.",
+      "catalogue": "https://catalogue.nli.ie/Record/vtls000482220",
+      "transcription": "Primary scan, independent optical readings, complete collation of the body across all page boundaries. The historical translator’s notes are external to the homilies. Source typography and wrapping are normalized."
+    }
+  },
+  "notes": {
+    "preface": "PL starts Scribere me aliquid and reads corporali modestia. Luddy explicitly interprets bodily illness. A separate numbered footnote in Luddy dates composition to about 1125.",
+    "2.11": "Luddy’s translation of II.11 begins mid-line on printed p. 80 with “But see if the Prophet Isaias”.",
+    "2.17": "Printed p. 91 resumes the previous page’s discussion of Mary’s name with the explanation “Star of the sea”. All three lines above “priateness” belong to the body after the running head.",
+    "3.lemma": "Luddy’s heading cites Luke i. 28–32 but includes “and He shall reign in the house of Jacob for ever”, the opening of Clementine 1:33. The edition-specific Scripture headings are held as quotation alone.",
+    "3.13": "The printed reading sanctius nomen is confirmed at IA leaf n44.",
+    "3.14": "The original reading ipsa peccata multorum is retained from the 1854 print.",
+    "4.8": "PL reads exhibetur in this section. The existing shorter Dublin and York excerpt-passage records retain their own source bounds.",
+    "excusatio": "After IV.11 there is a separate authorial apology in both volumes. The Latin ends devotissime destinavi; misericordem Filium in its final sentence is legible in the print. The BnF Latin 2566 catalogue independently attests the Excusatio."
+  },
+  "boundaries": [
+    {
+      "unit": "preface",
+      "original_columns": [
+        55,
+        55
+      ],
+      "original_sha256": "651d69738c4598eb92d1be62b7517f28f5f276ba9e98ce92784b20b8ad8f5c17",
+      "english_printed": [
+        53,
+        54
+      ],
+      "english_first_last_scan_lines": [
+        4,
+        8
+      ],
+      "english_sha256": "1d9b6f85c918a952d11811c11f8f803d9792bf17fa9a854bb0e2f95fd9c65382"
+    },
+    {
+      "unit": "1.lemma",
+      "original_columns": [
+        55,
+        55
+      ],
+      "original_sha256": "c7acfc8d16b80aab66c89a4c374eb471232cc426f56dfa74caf4bccba8227d5e",
+      "english_printed": [
+        55,
+        55
+      ],
+      "english_sha256": "919d0306bfb14214f7a2a7f86957f66fdf0bebef5ff0554e4d91c71ca906990f"
+    },
+    {
+      "unit": "1.1",
+      "original_columns": [
+        55,
+        57
+      ],
+      "original_sha256": "bad5ccefdaf4c45281c5c540cda9702bdb1a8c161e6511a8b138a1084d59eb81",
+      "english_printed": [
+        55,
+        56
+      ],
+      "english_first_last_scan_lines": [
+        6,
+        25
+      ],
+      "english_sha256": "475f48623741f3c2ff29aa131671296bc6111b2f2da90e162339b5079c52c853"
+    },
+    {
+      "unit": "1.2",
+      "original_columns": [
+        57,
+        57
+      ],
+      "original_sha256": "44caa76bd02ac3cb29dcd0968adc2e8a67db30669b7badbd9e5b50500126fa0c",
+      "english_printed": [
+        56,
+        58
+      ],
+      "english_first_last_scan_lines": [
+        27,
+        29
+      ],
+      "english_sha256": "397090e5373eaff3b650fa4c69ceb2bf2feccd335645d132d4fa8ec43d3018dd"
+    },
+    {
+      "unit": "1.3",
+      "original_columns": [
+        57,
+        58
+      ],
+      "original_sha256": "e32b38cbdc11126fb1119c4cd33af2c596df2368ed89872c5acda7b74316072a",
+      "english_printed": [
+        58,
+        60
+      ],
+      "english_first_last_scan_lines": [
+        31,
+        18
+      ],
+      "english_sha256": "70e4b2d711c4e95bad977100f1f112c721357ac8a97d692d90da060ae625c884"
+    },
+    {
+      "unit": "1.4",
+      "original_columns": [
+        58,
+        58
+      ],
+      "original_sha256": "dbace02016030a0a7ef83d14bf59db29ec2764a18779c81936e814c06448fe98",
+      "english_printed": [
+        60,
+        61
+      ],
+      "english_first_last_scan_lines": [
+        20,
+        12
+      ],
+      "english_sha256": "23e0bfbcfe9d60783423b010fded405239860d8058baa626981560e0a084a451"
+    },
+    {
+      "unit": "1.5",
+      "original_columns": [
+        58,
+        59
+      ],
+      "original_sha256": "2ce7a6c0be58908448d75310f3c5e52127d20982191166daebb6ef623cd944fd",
+      "english_printed": [
+        61,
+        62
+      ],
+      "english_first_last_scan_lines": [
+        14,
+        26
+      ],
+      "english_sha256": "9a2aba0632061dc4f6c6cb11239cf4c86cb94750d5098721863587d4ac70ae42"
+    },
+    {
+      "unit": "1.6",
+      "original_columns": [
+        59,
+        59
+      ],
+      "original_sha256": "2a1e11b1a339aaa44f641217dd73887de62ff569affb08d4e7b891f390d5a79c",
+      "english_printed": [
+        62,
+        63
+      ],
+      "english_first_last_scan_lines": [
+        28,
+        25
+      ],
+      "english_sha256": "837abc143317a0a4f8de5c769b8710920135bc4de68312e5a54a3d5f00bbebd6"
+    },
+    {
+      "unit": "1.7",
+      "original_columns": [
+        59,
+        60
+      ],
+      "original_sha256": "268727a2575873f18970b662279649a827c87074087085d42ab769b5e0c77d7a",
+      "english_printed": [
+        63,
+        65
+      ],
+      "english_first_last_scan_lines": [
+        27,
+        12
+      ],
+      "english_sha256": "ee242ce9a427489fada1d9ba207fe0f536abb74b722f256a8148b592c10962d7"
+    },
+    {
+      "unit": "1.8",
+      "original_columns": [
+        60,
+        60
+      ],
+      "original_sha256": "8f49258327f902a5f3f8733df13253c3229a68783e14ae620c1ab4c343b095cd",
+      "english_printed": [
+        65,
+        66
+      ],
+      "english_first_last_scan_lines": [
+        14,
+        19
+      ],
+      "english_sha256": "28f53658492173ede0de4c12632ef520b16cf18bc203045c9ceef256387e0116"
+    },
+    {
+      "unit": "1.9",
+      "original_columns": [
+        60,
+        61
+      ],
+      "original_sha256": "fb17902299097bd9f07b78c9508f6f4f9a9b48250b22673e1146c14495c72fde",
+      "english_printed": [
+        66,
+        67
+      ],
+      "english_first_last_scan_lines": [
+        20,
+        25
+      ],
+      "english_sha256": "0cdc18855a389d7de3111a082dfe4401bfae49deb3ba7b4cc99fde921ebc9c83"
+    },
+    {
+      "unit": "2.lemma",
+      "english_printed": [
+        68,
+        68
+      ],
+      "english_sha256": "f5b27230c6c536a81d7f7d26b34b75913f86e54c111908d2a1ec47b84a5a98a0"
+    },
+    {
+      "unit": "2.1",
+      "original_columns": [
+        61,
+        62
+      ],
+      "original_sha256": "f914a426970477d6d5f079efffd1eb04c7ebd4de5e90ef193805b2d7e7e77684",
+      "english_printed": [
+        68,
+        69
+      ],
+      "english_first_last_scan_lines": [
+        10,
+        22
+      ],
+      "english_sha256": "21e53d0db39f1e7a54cf47a6229617dcd27371fdee99eb6114a993281700cfb9"
+    },
+    {
+      "unit": "2.2",
+      "original_columns": [
+        62,
+        62
+      ],
+      "original_sha256": "d8b9ab38d7aaf1235ebabe3a5142a8664731f0f4691890976040df4df18eb00c",
+      "english_printed": [
+        69,
+        70
+      ],
+      "english_first_last_scan_lines": [
+        24,
+        24
+      ],
+      "english_sha256": "2c8665afe7ad0906006361688177a6649b00b28fa72ef95822354dab273b6d7c"
+    },
+    {
+      "unit": "2.3",
+      "original_columns": [
+        62,
+        63
+      ],
+      "original_sha256": "114f123fe1cea74e7122727f4a2252b5c8d679cccf5cbfbf7255f12d9ddf684b",
+      "english_printed": [
+        70,
+        72
+      ],
+      "english_first_last_scan_lines": [
+        26,
+        6
+      ],
+      "english_sha256": "ac6f028a5393109b6157ac67f4510e24ef334e733be36cf3be79a9e320836f89"
+    },
+    {
+      "unit": "2.4",
+      "original_columns": [
+        63,
+        63
+      ],
+      "original_sha256": "04846d15da8788b6abb713173b833199d3fff11fa69c0f60d6adcf128117ddb3",
+      "english_printed": [
+        72,
+        72
+      ],
+      "english_first_last_scan_lines": [
+        8,
+        30
+      ],
+      "english_sha256": "20212069df0765e7c2193b9d244e7fa979e79b67851c5a509987b3898cdce7ca"
+    },
+    {
+      "unit": "2.5",
+      "original_columns": [
+        63,
+        63
+      ],
+      "original_sha256": "c506deff56fa8dbb145489d22cc533efbca5c46b562a00ca379d85dfbc26a0b3",
+      "english_printed": [
+        72,
+        74
+      ],
+      "english_first_last_scan_lines": [
+        32,
+        6
+      ],
+      "english_sha256": "13f3d3a2e6e0c350b06d51a333519d50c283601ddf2b2d545f85146fc3d470c2"
+    },
+    {
+      "unit": "2.6",
+      "original_columns": [
+        63,
+        64
+      ],
+      "original_sha256": "923140ed97e326dfdca6fd2d88bbb5ac05f444ab57dc7dbfe911273012a87275",
+      "english_printed": [
+        74,
+        75
+      ],
+      "english_first_last_scan_lines": [
+        8,
+        15
+      ],
+      "english_sha256": "c328aadaeee9305ae56d86dce1ab62b99f7e1f385eb918a3217f47ac0da2ecfa"
+    },
+    {
+      "unit": "2.7",
+      "original_columns": [
+        64,
+        64
+      ],
+      "original_sha256": "5b86c5aaed1aed710e4d3ec1654230390769a49cb44cd6d3cf2f1a625f6e69ad",
+      "english_printed": [
+        75,
+        76
+      ],
+      "english_first_last_scan_lines": [
+        17,
+        24
+      ],
+      "english_sha256": "016d0c0415cb3676b50be4c97e534503362639aae4fb3001df0b81a88ae1594a"
+    },
+    {
+      "unit": "2.8",
+      "original_columns": [
+        64,
+        65
+      ],
+      "original_sha256": "69de313625948f3177ed595ed665a73e7173d37f9cf5432e7839d89a1f9e661a",
+      "english_printed": [
+        76,
+        77
+      ],
+      "english_first_last_scan_lines": [
+        26,
+        24
+      ],
+      "english_sha256": "77d2b10af2686fa7767d86ebfa9fdd07772256f9f5a6df19a2d60f87517c7607"
+    },
+    {
+      "unit": "2.9",
+      "original_columns": [
+        65,
+        65
+      ],
+      "original_sha256": "37625a028d14a8f80f1e4a2debe1f57352e674e804109b55b89b8a162bb8f50e",
+      "english_printed": [
+        77,
+        79
+      ],
+      "english_first_last_scan_lines": [
+        26,
+        11
+      ],
+      "english_sha256": "e7ea25134a9a6377bfb900fcfafd20deee4132763f3a223952d83e0d0f91d741"
+    },
+    {
+      "unit": "2.10",
+      "original_columns": [
+        65,
+        66
+      ],
+      "original_sha256": "7908ca2f4ae9ae7c5b3fcd41bfcc588447de3a71ac62c8a0653c1834e2749638",
+      "english_printed": [
+        79,
+        80
+      ],
+      "english_first_last_scan_lines": [
+        13,
+        14
+      ],
+      "english_sha256": "293db05ecedad154f3bc2cdf30bf0f2a05ed56a4df0f58006df0ab1fef9fdd34"
+    },
+    {
+      "unit": "2.11",
+      "original_columns": [
+        66,
+        66
+      ],
+      "original_sha256": "e1a4b1734734e08b205067bd61ac9df4cd6ca1cb2c036e80f2bf8669795586a3",
+      "english_printed": [
+        80,
+        81
+      ],
+      "english_first_last_scan_lines": [
+        14,
+        13
+      ],
+      "english_sha256": "9ebee2f34f016d2a3df5c87f7dbcb06be546e12dec399470b61252820ca07224"
+    },
+    {
+      "unit": "2.12",
+      "original_columns": [
+        66,
+        67
+      ],
+      "original_sha256": "8fb5c3809e2e74bf26665d4e3425b182877740f0c4d3b651063f481920705ec3",
+      "english_printed": [
+        81,
+        83
+      ],
+      "english_first_last_scan_lines": [
+        15,
+        2
+      ],
+      "english_sha256": "f556cf11af8501db6c5f3521514aa20af51732656c27324bb2120f0b0c5355bd"
+    },
+    {
+      "unit": "2.13",
+      "original_columns": [
+        67,
+        68
+      ],
+      "original_sha256": "db5d3543267378a173904114e3d922e08251fd431d2f74b18991c546f037d795",
+      "english_printed": [
+        83,
+        85
+      ],
+      "english_first_last_scan_lines": [
+        4,
+        18
+      ],
+      "english_sha256": "ad0262548ea853ab21f3f502746d9fdb7fe59b37d74d22441fd901862df1fe8f"
+    },
+    {
+      "unit": "2.14",
+      "original_columns": [
+        68,
+        69
+      ],
+      "original_sha256": "70897fa63f6f9262ca003cd4ae8b73a969cd82ef6ccce9836e1526322e6378c6",
+      "english_printed": [
+        85,
+        87
+      ],
+      "english_first_last_scan_lines": [
+        20,
+        15
+      ],
+      "english_sha256": "d4c90b2390d813fffb045bb5ce02ea601d4503fe444a03887efb71c5b8341428"
+    },
+    {
+      "unit": "2.15",
+      "original_columns": [
+        69,
+        69
+      ],
+      "original_sha256": "4379d1c9d5e34ec45cfbc01ffc87dc7b4ef2a0749325ac488b48eff51844ac7d",
+      "english_printed": [
+        87,
+        88
+      ],
+      "english_first_last_scan_lines": [
+        17,
+        12
+      ],
+      "english_sha256": "f515ab18e3602e0be098c0704a84c09190bb133c57fe97886455e56b7f5ab9a1"
+    },
+    {
+      "unit": "2.16",
+      "original_columns": [
+        69,
+        70
+      ],
+      "original_sha256": "70589a77ff98d2fbd8551079b63cac5cb84a48c769416da6daec78e90b25f5b7",
+      "english_printed": [
+        88,
+        90
+      ],
+      "english_first_last_scan_lines": [
+        14,
+        25
+      ],
+      "english_sha256": "16a7187a4296c7d1fd54efef51c59374a4674794311d38eb4ef29da90e04bbd7"
+    },
+    {
+      "unit": "2.17",
+      "original_columns": [
+        70,
+        71
+      ],
+      "original_sha256": "ba2f50fe94355ec5606aab30988ca363d25574b9ec4e7f6e6b86becd8710c38a",
+      "english_printed": [
+        90,
+        93
+      ],
+      "english_first_last_scan_lines": [
+        27,
+        9
+      ],
+      "english_sha256": "d110c3e0124f697a68473f1f9cc523160c71b4e701a211bad28ef70f41727a03"
+    },
+    {
+      "unit": "3.lemma",
+      "english_printed": [
+        94,
+        94
+      ],
+      "english_sha256": "7bc44f3f6505aef46fa8f4f70a59d92691b22d7d13ce989ad1ca59ea4a09ba20"
+    },
+    {
+      "unit": "3.1",
+      "original_columns": [
+        71,
+        72
+      ],
+      "original_sha256": "45e4bda004bbcaae0108266da4d2bae88155800594ba334d91b7b0f1567b2c97",
+      "english_printed": [
+        94,
+        96
+      ],
+      "english_first_last_scan_lines": [
+        20,
+        4
+      ],
+      "english_sha256": "b7fa998bcb054c787f257069811fb569693efc66285f84531c8b60c52c593042"
+    },
+    {
+      "unit": "3.2",
+      "original_columns": [
+        72,
+        72
+      ],
+      "original_sha256": "c1157e80852d6649fe2970a45e6148237739296ed69262f68d6e24fed0e64d3a",
+      "english_printed": [
+        96,
+        97
+      ],
+      "english_first_last_scan_lines": [
+        6,
+        5
+      ],
+      "english_sha256": "426f3e44a7ba4094eb770a3bcde5629be6a17d438729431c0c4373d10bb93cbf"
+    },
+    {
+      "unit": "3.3",
+      "original_columns": [
+        72,
+        72
+      ],
+      "original_sha256": "82eb82ee0fb7e9641cc06925366855881f8e13e44be151bd4054bc797340b9d6",
+      "english_printed": [
+        97,
+        97
+      ],
+      "english_first_last_scan_lines": [
+        6,
+        31
+      ],
+      "english_sha256": "62cbd3a229d0004e8ff2a054da761a20ac28f319c7a39b34fe9c1a17770f5f59"
+    },
+    {
+      "unit": "3.4",
+      "original_columns": [
+        72,
+        73
+      ],
+      "original_sha256": "98ab2176c4a6bdc6e62cd613ea2556e9ca2d3f2fffa578c566b78121d3600203",
+      "english_printed": [
+        97,
+        99
+      ],
+      "english_first_last_scan_lines": [
+        32,
+        5
+      ],
+      "english_sha256": "0d7a5c68c7f0f2341b0db61f9e93ffb0da814c35de4a30759280e6223f1d0150"
+    },
+    {
+      "unit": "3.5",
+      "original_columns": [
+        73,
+        73
+      ],
+      "original_sha256": "eebe90b447bc667634d45be820f7dc9500b0a70a6f05cfb6016554e160ee71bb",
+      "english_printed": [
+        99,
+        99
+      ],
+      "english_first_last_scan_lines": [
+        7,
+        28
+      ],
+      "english_sha256": "8d56dfff6a745fecaf8306323595d865c7d739abda8bab2849711a3c563e3b89"
+    },
+    {
+      "unit": "3.6",
+      "original_columns": [
+        73,
+        74
+      ],
+      "original_sha256": "dd4e5ddb038b8543145f6564b5ff95b5f159cd03d9c7a2e70a05f7df5ce91a9c",
+      "english_printed": [
+        99,
+        100
+      ],
+      "english_first_last_scan_lines": [
+        30,
+        29
+      ],
+      "english_sha256": "f649f1dbc1c1ccbd6bf48f7a329f3e6e332c1f078199766458608f70f26489e7"
+    },
+    {
+      "unit": "3.7",
+      "original_columns": [
+        74,
+        75
+      ],
+      "original_sha256": "f86ac3cdabb0889a9adf086c89a3851e5b10544751d372135ea2ec7acfe0ee01",
+      "english_printed": [
+        100,
+        103
+      ],
+      "english_first_last_scan_lines": [
+        31,
+        5
+      ],
+      "english_sha256": "89c2d23e4d019e57cf3def3074f484ede04a8b24a4e74caf4e278117df3a0260"
+    },
+    {
+      "unit": "3.8",
+      "original_columns": [
+        75,
+        75
+      ],
+      "original_sha256": "fde4b44fa03eec0b240e43cd607dbe3984773155ac6d312301efff01ec1d8415",
+      "english_printed": [
+        103,
+        104
+      ],
+      "english_first_last_scan_lines": [
+        7,
+        12
+      ],
+      "english_sha256": "4c33ba93e5a3e8c68d3692d85ab256bb5e1afac138093843d5f6a3148ecfdc66"
+    },
+    {
+      "unit": "3.9",
+      "original_columns": [
+        75,
+        76
+      ],
+      "original_sha256": "0477a155c5738d034324d7c6a3f16ba6ca68c4c873e07848a1a95edd9ae0e5d1",
+      "english_printed": [
+        104,
+        105
+      ],
+      "english_first_last_scan_lines": [
+        14,
+        12
+      ],
+      "english_sha256": "9d60e3587a293281c3ea9e2dff0b8487578e463493a2d2e50eaa5d7b26a8d6f2"
+    },
+    {
+      "unit": "3.10",
+      "original_columns": [
+        76,
+        76
+      ],
+      "original_sha256": "36874405897aca41526aa3b083336fae2a498da87656b5ea0caa55788950abe3",
+      "english_printed": [
+        105,
+        106
+      ],
+      "english_first_last_scan_lines": [
+        14,
+        11
+      ],
+      "english_sha256": "0373478a649754947dd9fb151bdf1aa1ae26faa46866c8efd4d52a5197ed7292"
+    },
+    {
+      "unit": "3.11",
+      "original_columns": [
+        76,
+        77
+      ],
+      "original_sha256": "f95e15fc3f9b3b48c9210bf23c77eafd3573e42c34e8f52488812da29af4ee27",
+      "english_printed": [
+        106,
+        107
+      ],
+      "english_first_last_scan_lines": [
+        12,
+        24
+      ],
+      "english_sha256": "3f4c9c8adfa184fa4b235d21d2176ab6dcec83d253c7b9c99a824ec973f109de"
+    },
+    {
+      "unit": "3.12",
+      "original_columns": [
+        77,
+        77
+      ],
+      "original_sha256": "02b0e2ae557ce42d13137334fe00f1cdab668d67f363c87a59f47f515612be96",
+      "english_printed": [
+        107,
+        108
+      ],
+      "english_first_last_scan_lines": [
+        26,
+        30
+      ],
+      "english_sha256": "4cbd0e89861a950c53bb60b48bd1928bb7a39dd5052ec71df65e13887021769e"
+    },
+    {
+      "unit": "3.13",
+      "original_columns": [
+        77,
+        78
+      ],
+      "original_sha256": "79511c90ede59e32fbfbfc0c28f9c73aefbc0fb69ac591d93dd2fa81d0c78b6b",
+      "english_printed": [
+        108,
+        110
+      ],
+      "english_first_last_scan_lines": [
+        32,
+        2
+      ],
+      "english_sha256": "501587d98dd35e4ccbbf25f95f4a165363d13ab0af7a3d7f0c1dfe4bea8535b0"
+    },
+    {
+      "unit": "3.14",
+      "original_columns": [
+        78,
+        78
+      ],
+      "original_sha256": "71bfbd545ac2026a8d419799f45e14d82dc89689803907078e705e98df4459d6",
+      "english_printed": [
+        110,
+        111
+      ],
+      "english_first_last_scan_lines": [
+        4,
+        8
+      ],
+      "english_sha256": "bcbc78800662b330ab58e778f9a253fae7749bbfdfea746adf636e17efefdd05"
+    },
+    {
+      "unit": "4.lemma",
+      "english_printed": [
+        112,
+        112
+      ],
+      "english_sha256": "35b14b0f5f16114828495356de544846c2a16fce67e3bf76cdb3da720d1d4147"
+    },
+    {
+      "unit": "4.1",
+      "original_columns": [
+        78,
+        79
+      ],
+      "original_sha256": "f0123a9737f40b689c18968f400c2020bfb1583e5a68f25e33fffac5c1b83f08",
+      "english_printed": [
+        112,
+        114
+      ],
+      "english_first_last_scan_lines": [
+        26,
+        9
+      ],
+      "english_sha256": "2dcc469afe6cb8a2955404879266a89f8ae56da1d9375538423c57690fb437a4"
+    },
+    {
+      "unit": "4.2",
+      "original_columns": [
+        79,
+        80
+      ],
+      "original_sha256": "edfc43536ff3f11bdf8e18d1b6c97e4fe6d9173f7e04c8fea3861392120c3e34",
+      "english_printed": [
+        114,
+        116
+      ],
+      "english_first_last_scan_lines": [
+        11,
+        17
+      ],
+      "english_sha256": "ec6dd73478334ac845a8ee24be3a20cd54d4eefe4b9cf764a94290ab5a2bfbe2"
+    },
+    {
+      "unit": "4.3",
+      "original_columns": [
+        80,
+        81
+      ],
+      "original_sha256": "8243469d979a1ef7d5b5653bccd44e79fa21946b8b7f7c7b1390ed3ca2d50183",
+      "english_printed": [
+        116,
+        118
+      ],
+      "english_first_last_scan_lines": [
+        19,
+        12
+      ],
+      "english_sha256": "20216823bbc7cb27791c0ac1d5b2ad1bea54aad595d1e2368c8dbd10e1416f9d"
+    },
+    {
+      "unit": "4.4",
+      "original_columns": [
+        81,
+        81
+      ],
+      "original_sha256": "81101ac98b17e878f3ee6818eb6c44e6f81b561b16a7df0187a79136852e174c",
+      "english_printed": [
+        118,
+        120
+      ],
+      "english_first_last_scan_lines": [
+        14,
+        11
+      ],
+      "english_sha256": "91206230bfb82e1c89e519b596d25eeb09231f96a5422861839acd42a422706e"
+    },
+    {
+      "unit": "4.5",
+      "original_columns": [
+        81,
+        82
+      ],
+      "original_sha256": "dd9d3643ada2ba35e9830532940ac87e6d17bcf8ec8bf5feaca632f9e8e33ee7",
+      "english_printed": [
+        120,
+        121
+      ],
+      "english_first_last_scan_lines": [
+        13,
+        11
+      ],
+      "english_sha256": "6f8a0f1e78421fa408372c32097212d62ab8546979acb2ef433ab4b1028f0d5c"
+    },
+    {
+      "unit": "4.6",
+      "original_columns": [
+        82,
+        82
+      ],
+      "original_sha256": "11d21399f4d7c551c61ce2980e3f9cb468de560e64f80055748f89b1b0476f96",
+      "english_printed": [
+        121,
+        122
+      ],
+      "english_first_last_scan_lines": [
+        13,
+        24
+      ],
+      "english_sha256": "386dff3e855363abad5e82e04435ae7bffda419e777c43a2a150c976421996da"
+    },
+    {
+      "unit": "4.7",
+      "original_columns": [
+        82,
+        83
+      ],
+      "original_sha256": "f35fe5eb790abe7f81effd18e126e0079b82de926380b53105c70da3f99d193f",
+      "english_printed": [
+        122,
+        123
+      ],
+      "english_first_last_scan_lines": [
+        26,
+        32
+      ],
+      "english_sha256": "840905d77fd09dce57d55a4fd0871f13cd415eceeabee7882b7ba7ddb05354e7"
+    },
+    {
+      "unit": "4.8",
+      "original_columns": [
+        83,
+        84
+      ],
+      "original_sha256": "701622a19d0bc5047bf38759bc3340d12790ccce859bf8cc2228f17b1275a6ca",
+      "english_printed": [
+        123,
+        126
+      ],
+      "english_first_last_scan_lines": [
+        34,
+        20
+      ],
+      "english_sha256": "2f272203ea7f9491093ba1b9f229d735f9bf4155b2b9145a1fa76dbb1dc55a1d"
+    },
+    {
+      "unit": "4.9",
+      "original_columns": [
+        84,
+        85
+      ],
+      "original_sha256": "e4fccf80a6b2c695949238a88440ed1a6460dafb6f0a901695087bb2467fef1b",
+      "english_printed": [
+        126,
+        127
+      ],
+      "english_first_last_scan_lines": [
+        21,
+        33
+      ],
+      "english_sha256": "2f4e1205940a4f5c3e960e3c790e50043086433aeae28a04470c616e2013a046"
+    },
+    {
+      "unit": "4.10",
+      "original_columns": [
+        85,
+        85
+      ],
+      "original_sha256": "977ced60dfa3069b409cbf87bd8e1ca68c87d35a0d0f5181ed4a4b1a65c13169",
+      "english_printed": [
+        128,
+        129
+      ],
+      "english_first_last_scan_lines": [
+        2,
+        27
+      ],
+      "english_sha256": "2a094f3d262aad8c0a90e982ca0d2a176e901495a1fe5c2781ed7b895863ef37"
+    },
+    {
+      "unit": "4.11",
+      "original_columns": [
+        85,
+        86
+      ],
+      "original_sha256": "7077a074aa70cbb802165595cd46c54ccdb3709343a5e9f878b336c94a7ccc8d",
+      "english_printed": [
+        129,
+        131
+      ],
+      "english_first_last_scan_lines": [
+        29,
+        26
+      ],
+      "english_sha256": "a6041d58f889592ec4266765f3b07ecd3650187c37c6926c028746d892ee2fdf"
+    },
+    {
+      "unit": "excusatio",
+      "original_columns": [
+        86,
+        88
+      ],
+      "original_sha256": "681322a8b274d0123edec45628b30a2c4cfe979f848c1a73df5e52b5439959c1",
+      "english_printed": [
+        132,
+        132
+      ],
+      "english_first_last_scan_lines": [
+        6,
+        34
+      ],
+      "english_sha256": "7246d5a3ff0598296a0c47351be9b04e0832c43cc5e4ae9d2e1b6eb4ffe73122"
+    }
+  ],
+  "other_expressions": [
+    {
+      "publication": "Sermons of St Bernard on Advent and Christmas, London, R. and T. Washbourne, 1909",
+      "translator": "St Mary’s Convent, York",
+      "extent": "Translator’s abridgement. Compared directly: IV.5 and IV.10 absent, IV.9 shortened. Its already registered excerpts remain separately bounded.",
+      "url": "https://archive.org/download/sermonsofstberna00bernuoft/sermonsofstberna00bernuoft.pdf"
+    },
+    {
+      "publication": "In Praise of the Virgin Mother, Sabbatismus, 2026",
+      "credit": "The publisher’s EPUB credits the English translation to Inversiones San Juan Diego, CC BY-SA 4.0. No individual translator is named.",
+      "extent": "The EPUB contains a preface, opening Gospel lemma, all 51 numbered sections and final Excusatio. Its separately supplied Latin has distinct Corpus Corporum terms. No wording was taken from the modern publication to fill a historical reading.",
+      "url": "https://www.sabbatismus.com/content/books/de-laudibus-virginis-matris-bernardo/de-laudibus-virginis-matris-bernardo-bi-en.epub",
+      "sha256": "799e791c72034b89504d233de6b2ff670187cf5471d3d338e288798c5140cd3d"
+    }
+  ]
+}
