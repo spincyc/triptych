@@ -49,13 +49,13 @@ provider = "claude"
 run_id = "6ebc2e3cd4749e63"
 workflow = "proper-study"
 workflow_version = 20
-stage = "homily-review"
-iteration = 1
+stage = "web-review"
+iteration = 0
 disposition = "PASS"
 standing = 0
 accepted_count = 0
-advisory_count = 15
-observation_count = 2
+advisory_count = 17
+observation_count = 3
 
 [[stages]]
 stage = "homily-review"
@@ -104,6 +104,18 @@ standing = 0
 accepted_count = 0
 advisory_count = 5
 observation_count = 0
+
+[[stages]]
+stage = "web-review"
+iteration = 0
+disposition = "PASS"
+run_id = "6ebc2e3cd4749e63"
+workflow = "proper-study"
+workflow_version = 20
+standing = 0
+accepted_count = 0
+advisory_count = 2
+observation_count = 1
 
 [[advisories]]
 stage = "homily-review"
@@ -225,6 +237,22 @@ location = "sections/concise/10-commentary.tex, lines 43-44, 59, 110, 160-162 an
 problem = "Some wordings are less exact or less plain than the rest. 'Cyril of Alexandria is puzzled' gives him a puzzlement he does not express: he asks the question in order to answer it. 'Elijah's is the hardest to refuse' means that this refusal is the hardest to explain. Three sentences make an interpretation the one that 'needs no more than that', 'can accept either explanation' or 'has room for both men', where the point is what the Church or Paul is doing."
 required_result = "Cyril 'asks why'; John's refusal of Elijah's name is called the hardest to explain; and the three sentences state their point directly, for example that on either explanation Paul is praying for the whole person."
 
+[[advisories]]
+stage = "web-review"
+id = "WEB-01"
+severity = "advisory"
+location = "Web edition line 451, Scriptural Date and Location appendix, evidence for the composition of Luke (generated from the shared chronology passage record)"
+problem = "The citation of the Pontifical Biblical Commission's 1912 decree ends with the internal record name 'responsa-i-ix'. The References list gives the same place in plain form as 'responses I-IX'. The wording is generated, and the same token stands in other Claude leaves, so this leaf's author cannot change it."
+required_result = "The shared chronology renderer or passage label prints the locator as a reader would cite it, for example 'responses I-IX', and the date pages are regenerated."
+
+[[advisories]]
+stage = "web-review"
+id = "WEB-02"
+severity = "advisory"
+location = "Web edition line 525, Appendix: Scope and Qualifications, 'Rights'; source sections/90-apparatus.tex, the Rights paragraph"
+problem = "The paragraph credits the Latin Wikisource transcription and its ShareAlike licence for Gregory the Great only. Jerome's Latin on Isaiah 61 is also quoted, in short phrases, from a Latin Wikisource transcription, which THIRD_PARTY.md and the passage records place under CC BY-SA 4.0. The References describe it only as the Migne text. The ancient Latin is in the public domain, so the omission is one of consistent credit and misstates nothing about Jerome's words."
+required_result = "The Rights paragraph or the Jerome entry names the Latin Wikisource transcription and its CC BY-SA 4.0 licence, as the paragraph already does for Gregory."
+
 [[observations]]
 stage = "research-review"
 location = "research/scope.md 3.2, Lapide on Luke 1:46"
@@ -234,3 +262,8 @@ note = "On this verse Lapide quotes Bernard (Serm. in Apoc. 12), who has Mary sa
 stage = "research-review"
 location = "research/chronology-table.tex, response row"
 note = "The generated row still prints Is. 61:10 where the response uses only 61:10b. This is generator output and not a fault of the leaf."
+
+[[observations]]
+stage = "web-review"
+location = "Web edition line 461, Scriptural Date and Location appendix, evidence for John 1:6-8"
+note = "The reader is told that 'the chronology corpus has not yet dated this (research pending)'. guidance/scripture-chronology.md prescribes that statement, so it is not a defect of this leaf, but the wording speaks of the project's own records and the shared generator could say plainly that no date is given."
