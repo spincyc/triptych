@@ -1,0 +1,2731 @@
+{
+  "schema": "triptych-commentary-acquisition/v1",
+  "audited_on": "2026-12-03",
+  "subject": "Esther, its Greek additions and the reshuffled Clementine appendix",
+  "selection": "All prior queue works, original Catholic exegeses including the Greek additions, edition-specific translated expressions and independent passage-boundary controls.",
+  "catalogues": [
+    {
+      "id": "nets",
+      "title": "NETS, Esther in two Greek forms",
+      "edition": "Hanhart, Göttingen 1966; English OG and Alpha, dual columns pp. 426–440",
+      "url": "https://ccat.sas.upenn.edu/nets/edition/17-esther-nets.pdf",
+      "query": "Both Greek forms contain the six additions, with differences in the wider narrative; the final OG translators’ colophon is absent from the parallel Alpha ending on p. 440. The L siglum records an older attribution rather than proof of Lucianic authorship.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "usccb",
+      "title": "USCCB, Esther introduction",
+      "edition": "NABRE, modern Catholic edition with textual introduction",
+      "url": "https://bible.usccb.org/bible/esther/0",
+      "query": "Compare the integration of the additions into their narrative places with the rearranged Clementine; the NABRE arrangement is not the held Swete numbering.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "jer-eng",
+      "title": "Jerome, Prologue to Esther",
+      "edition": "Kevin P. Edgecomb, English 2006, translator’s public-domain release",
+      "url": "https://ccel.org/ccel/pearse/morefathers/files/jerome_preface_esther.htm",
+      "query": "Distinguish the prologue’s critique of the common edition, Hebrew textual source and address to Paula and Eustochium from the separate marginal notices among the additions.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "jer-notes",
+      "title": "Jerome, Prologues, including the Additions to Esther",
+      "edition": "English by Kevin P. Edgecomb, notes on individual placements",
+      "url": "https://catholiclibrary.org/library/view?chunk.id=00000011&docId=%2FFathers-EN%2FJerome.PrefacesVulgate.en.html",
+      "query": "Examine introduction and individual notices associated with the reordered additions. Do not confuse biblical verse text and translator/editor remarks.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "raban",
+      "title": "Rabanus Maurus, Expositio in librum Esther",
+      "edition": "PL 109, 635C–670D; held Wikisource transcription, prologue and fourteen chapters",
+      "url": "https://la.wikisource.org/wiki/Expositio_in_librum_Esther_(Rabanus_Maurus)",
+      "query": "The original foreword says the Hebrew-derived narrative is expounded and excludes continuous treatment of the obelized additions. Chapter XIV closes the Hebrew account at Esther 10:1–3.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "geneva",
+      "title": "Bibliothèque de Genève Ms. lat. 22",
+      "edition": "Rabanus’s incomplete Esther constituent, ff. 37v–59v",
+      "url": "https://e-codices.ch/en/description/bge/lat0022",
+      "query": "F. 37v has prologue, f. 38r the list of 14 chapters. The body begins on 38v, but the physically misplaced ff. 58–59 and the missing chapter XIV make this an incomplete control.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "wyetz",
+      "title": "Peter Wyetzner, Commentary of Rabanus Maurus on the Book of Esther",
+      "edition": "Herzl Institute, 2015, draft 1.1, English, all rights reserved",
+      "url": "https://www.yoramhazony.org/wp-content/uploads/2015/12/Rabanus-Maurus-Esther-Commentary-English-v.-1.1-Dec-1-2015.pdf",
+      "query": "Contains the foreword, chapter I including the registered lemma and chapter XIV, restricts the author’s scope to the Hebrew narrative. Author’s country and standing are distinct from modern English publisher.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "script",
+      "title": "Scriptorium Press, Saints of the Old Testament",
+      "edition": "Commercial anthology 2024; published contents, Esther pp. 226ff.",
+      "url": "https://www.scriptoriumpress.ca/_files/ugd/ef95ae_a3f5c184cd4f4f1e8639a8f50c7a6e55.pdf",
+      "query": "Esther has preface p. 226, dedicatory letter and poem p. 228, commentary p. 231 and last chapter XIV on 10:1–3 p. 311. Separate from its Judith and Ruth constituents. The supplied sample is not the complete Esther text.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "cerone",
+      "title": "Jacob Cerone, Rabanus on Esther 1:1–6",
+      "edition": "English selections, 2013",
+      "url": "https://jacobcerone.com/2013/09/21/rabanus-maurus-on-esther-11-6/",
+      "query": "The selection proceeds to the Susa lemma rather than translating the whole registered opening paragraph. Scope of Cerone’s online selections must be established per paragraph.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "ep",
+      "title": "Columbia Epistolae, Rabanus to Judith",
+      "edition": "Dedicatory letter to the empress and modern English",
+      "url": "https://epistolae.ctl.columbia.edu/letter/988.html",
+      "query": "Verify the dedication as its own item, independently of the commentary body and of the Rabanus work on biblical Judith.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "hcf",
+      "title": "HCF, Rabanus Commentary on Esther",
+      "edition": "Metadata only, 1321 bytes on commit 6b755a2d17e0a935177b4291bc69d7e9a895e334",
+      "url": "https://raw.githubusercontent.com/HistoricalChristianFaith/Writings-Database/6b755a2d17e0a935177b4291bc69d7e9a895e334/Rabanus%20Maurus/Commentary%20on%20Esther.html",
+      "query": "One-heading ISBN 9798870443119 notice, SHA-256 1ac570d2b60d6e1338e997a3998d3886f078366ecaba515d115d85f0f55f2a9b. It does not deliver the translation and the Wyetzner draft precedes its English publication claim.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "orig-gr",
+      "title": "Origen, Epistula ad Iulium Africanum",
+      "edition": "Sources chrétiennes 302, Greek critical edition of the exchange",
+      "url": "https://jerihna.sourceschretiennes.org/fr/work-editions/philocalie-1-20-sur-les-ecritures-et-la-lettre-a-africanus-sur-l-histoire-de-suzanne",
+      "query": "Separate Origen’s reply from Africanus’s incoming letter and from the Philocalia printed in the same volume.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "orig-en",
+      "title": "Origen’s Letter to Africanus",
+      "edition": "ANF vol. 4, English by Frederick Crombie, §3",
+      "url": "https://www.newadvent.org/fathers/0414.htm",
+      "query": "The paragraph individually names the two prayers (C) and the two royal letters (B and E), discussing their absence from the Hebrew. Do not infer a commentary on all six additions.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "aelf-oe",
+      "title": "Stuart D. Lee, Old English Esther",
+      "edition": "Oxford, edition of Ælfric’s Esther and distinct other homilies",
+      "url": "https://users.ox.ac.uk/~stuart/kings/",
+      "query": "Inspect the Old English and source manuscript, preserving Lee’s numbering and distinctions from the Assmann edition.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "aelf-en",
+      "title": "Katrina M. Wilkins, On Esther",
+      "edition": "Journal of Languages, Texts, and Society 2 (2018), 130–153, parallel Old English and modern English",
+      "url": "https://www.nottingham.ac.uk/research/groups/languagestextssociety/documents/lts-journal/issue-2/on-esther-language-texts-society-issue-2.pdf",
+      "query": "The sole preserved copy is William L’Isle’s seventeenth-century transcription, Bodl. Laud Misc. 381 ff. 140v–148r. Sentence numbering and Assmann/Lee line references differ. The modern English is CC BY-NC-SA 4.0.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "clement",
+      "title": "Clement, First Epistle to the Corinthians",
+      "edition": "Kirsopp Lake’s Greek/English, Loeb 1912, chapter 55.6",
+      "url": "https://fontes.page/texts/greek-1-clement/",
+      "query": "Check the second female exemplar, following 55.4–5 on Judith. Fasting, humiliation and deliverance draw on Esther’s rescue; this is distinct from a direct quotation of a single held Bible verse.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "chrys-gr",
+      "title": "John Chrysostom, Ad populum Antiochenum homilia III",
+      "edition": "PG 49, Greek text of third homily on the statues, on Flavian’s departure",
+      "url": "https://www.documentacatholicaomnia.eu/20vs/103_migne_pg_imagines/1815-1875%2C_Migne%2C_PG_049_%5B02-00%5D_Joannes_Chrysostomus._Opera_Omnia%2C_MGR.pdf#page=43",
+      "query": "Locate the original Antiochene homily and its context of an embassy to the emperor.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "chrys-en",
+      "title": "John Chrysostom, Homilies on the Statues",
+      "edition": "NPNF I.9, English of homily III §6, W. R. W. Stephens credited by this delivery",
+      "url": "https://www.newadvent.org/fathers/190103.htm",
+      "query": "The homilist describes Esther’s fast, prayer, courageous entry and successful petition as a precedent for intercession by Flavian.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "aph-syr",
+      "title": "Digital Syriac Corpus, Aphrahat, Demonstration 3",
+      "edition": "Original Syriac after Parisot (1894), Patrologia Syriaca I.1, CC BY 4.0 digital edition",
+      "url": "https://syriaccorpus.org/3",
+      "query": "Locate the author’s original on fasting independently of a Latin intermediary or the English selection.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "aph-en",
+      "title": "Sophia Scriptura, Demonstrations 3.10",
+      "edition": "Claude English via Jean Parisot’s Latin translation (1894), CC0 publisher",
+      "url": "https://sophiascriptura.com/fathers/aphrahat-demonstrationes/3-6/#p-3-10",
+      "query": "The discrete paragraph credited as 3.10 includes the fast of Esther and Mordecai and also includes separately signalled §11. A group-level Gwynn mention is not the translator credit for this passage.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "amb",
+      "title": "Ambrose, De Ioseph",
+      "edition": "Schenkl CSEL 32.2, ch. VI §35 and registered Sophia English",
+      "url": "https://sophiascriptura.com/fathers/ambrose-ioseph/",
+      "query": "The second illustration of the peril of court service in §35 concerns Haman’s death on the apparatus he had built for Mordecai, at 7:10. Preserve both existing expressions.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sulp",
+      "title": "Sulpicius Severus, Sacred History",
+      "edition": "Chronica II.12–13; historical NPNF English by Alexander Roberts",
+      "url": "https://www.newadvent.org/fathers/35052.htm",
+      "query": "These chapters treat Esther’s uncertain date, the queen, Mordecai and Haman, before chapter 14 turns to the independent Judith story.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "hugh",
+      "title": "Durham A.I.12",
+      "edition": "Hugh of Saint-Cher, section t, ff. 236v–239r",
+      "url": "https://reed.dur.ac.uk/xtf/view?docId=ark/32150_s2c821gj78f.xml",
+      "query": "Postil opens with a proverb about a brother helped by a brother. It starts at the end of Judith’s component; no automatic attribution of Greek-added verses.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "lyra",
+      "title": "Durham A.I.3",
+      "edition": "Nicholas of Lyra, literal postil, section n, ff. 291v–296v",
+      "url": "https://reed.dur.ac.uk/xtf/view?docId=ark/32150_s28p58pc942.xml",
+      "query": "The incipit describes the people after captivity. Compare to the separately transmitted moral postil.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "lyra-m",
+      "title": "Vat. Pal. lat. 116",
+      "edition": "Nicholas, moral postil, ff. 91rb–93rb; Stegmüller RB 5947",
+      "url": "https://digi.ub.uni-heidelberg.de/de/bpd/beschreibungen/bav_pal_lat_116.html",
+      "query": "Independent Esther rubric and extent distinguish the moral from the literal postil and the adjoining biblical books.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "gloss",
+      "title": "IRHT Gloss-e, Glossa ordinaria on Esther",
+      "edition": "Book 24, chapter 1, actual previously registered marginal gloss 24_marg506",
+      "url": "https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?id=liber&numLivre=24&chapitre=24_1#24_marg506",
+      "query": "Record exact layer and authority of individual sayings; a traditional Walafrid heading does not establish him as author of every gloss.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "lap-l",
+      "title": "Cornelius a Lapide, commentary in historical books",
+      "edition": "Antwerp, Meursius, 1679 volume containing Esther",
+      "url": "https://books.google.com/books?id=cgREAAAAcAAJ",
+      "query": "Identify the original Latin Esther within the historical commentary collection, independently of the Gospel volumes.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "lap-en",
+      "title": "Cornelius a Lapide, English Esther",
+      "edition": "lapide.org, Claude English, chapter XIV on Esther’s prayer",
+      "url": "https://lapide.org/19_esther_14.html",
+      "query": "The checked project lists its argumentum and 16 chapters; this chapter confirms direct commentary on the prayer placed in Clementine 14, distinct from Rabanus’s authorial boundary.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "lap-lic",
+      "title": "Publisher’s commentary index and credits",
+      "edition": "lapide.org English, public-domain declaration",
+      "url": "https://lapide.org/",
+      "query": "The English translation is identified at project level as Claude AI, exact model unreported. Coordinate individual deliveries with the historic Latin.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "com",
+      "title": "Peter Comestor, Historia scholastica",
+      "edition": "Paderborn digitized historic Historia scholastica with Esther constituent",
+      "url": "https://digital.ub.uni-paderborn.de/eab/content/structure/1336703",
+      "query": "Locate chapter headings of the Esther history and distinguish the neighbouring History of Judith, Persian chronology and other historical works.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "hay",
+      "title": "Haydock Bible, annotations to Esther",
+      "edition": "Douay English notes on Esther 14",
+      "url": "https://haydockcommentary.com/esther-14",
+      "query": "The notes on the prayer compare the Latin and Greek, identify editorial voices and show the inclusion of the relocated devotional material.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "caj",
+      "title": "Lyon, Bibliothèque municipale, Rés 100077",
+      "edition": "Thomas de Vio Cajetan, Rome, Blado, 1533, historical books",
+      "url": "https://bibale.irht.cnrs.fr/numelyo.php/95899",
+      "query": "Identify the historical commentary and distinguish its deliberately limited canon from a putative 16-chapter blanket claim.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "caj-end",
+      "title": "Cajetan, closing words after Esther",
+      "edition": "Latin and translated excerpt with print locus",
+      "url": "https://historicalchristian.faith/doctrine/doctrines/ot-canon/cajetan.html",
+      "query": "The concluding canon observation following Esther is an interpretive statement on scope; it does not establish continuous exposition of the additions.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sanchez",
+      "title": "Gaspar Sánchez, Latin historical commentaries",
+      "edition": "Granada, historical print",
+      "url": "https://digibug.ugr.es/handle/10481/82672",
+      "query": "Check simultaneous listing of Ruth, Ezra, Nehemiah, Tobit, Judith, Esther and Maccabees, and the variant Sanctius/Sánchez forms.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "denis",
+      "title": "Denis the Carthusian, Enarrationes",
+      "edition": "BnF historic print, separately names Esther",
+      "url": "https://catalogue.bnf.fr/ark:/12148/cb30324326s",
+      "query": "A multibook printing also contains Job, Tobit, Judith and other books. The title does not prove chapter coverage of either Greek form.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "ser",
+      "title": "Nicolaus Serarius, historical commentary",
+      "edition": "1599 Latin original library catalogue",
+      "url": "https://buscador.adabi.org.mx/vufind/Record/1111164",
+      "query": "The original title includes Tobit, Judith, Esther and Maccabees; distinguish Serarius from Sánchez and a Lapide.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "calmet",
+      "title": "CCFr, Calmet, original French commentary",
+      "edition": "Paris, Pierre Emery, 1712, Esdras, Tobie, Judith et Esther",
+      "url": "https://ccfr.bnf.fr/portailccfr/jsp/index_view_direct.jsp?record=bmr%3AUNIMARC%3A11542714",
+      "query": "Distinguish full commentary in French from English translations or selections in a Bible dictionary or the Haydock compilation.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "saa",
+      "title": "Manuel de Sá, Notationes in totam Scripturam Sacram",
+      "edition": "Plantiniana/Moretus, Antwerp 1598, historical library catalogue",
+      "url": "https://zurnalai.vu.lt/knygotyra/en/article/download/10723/8807/11515#page=64",
+      "query": "Trace the edition behind generic work-wide Esther attribution; individual Esther units and English remain to be located.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "men",
+      "title": "Giovanni Stefano Menochio, Brevis explicatio",
+      "edition": "1630 Kinckius, Latin, vol. I",
+      "url": "https://play.google.com/store/books/details/Joannes_Stephanus_Menochius_Brevis_explicatio_sens?id=N7CNT9Jp09AC",
+      "query": "Resolve the original title against three queue labels; citations and general coverage do not establish an English version of the whole constituent.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "tir",
+      "title": "Jacobus Tirinus, Commentarius in Sacram Scripturam",
+      "edition": "Bavarian State Library, vol. I of historical Latin print",
+      "url": "https://www.digitale-sammlungen.de/en/details/bsb10625222",
+      "query": "Identify the volume on historical books, compared to the companion volume on minor prophets, Maccabees and the New Testament.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "mar",
+      "title": "Juan de Mariana, Scholia in Vetus et Novum Testamentum",
+      "edition": "Madrid 1619 Latin",
+      "url": "https://www.cervantesvirtual.com/portales/fundacao_biblioteca_nacional_brasil/obra/ioannis-marianae-scholia-in-vetus-et-nouum-testamentum-1150243/",
+      "query": "Identify the print backing the general Esther attribution; establish individual units before drawing recipient or verse conclusions.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "chall",
+      "title": "Project Gutenberg no. 1581, Douay-Rheims Bible",
+      "edition": "Historic English with Challoner’s notes, physical lines 53027–54243",
+      "url": "https://www.gutenberg.org/ebooks/1581",
+      "query": "Five post-verse annotation paragraphs, including separate notes at 10:4 on Jerome’s placement and 10:5 on the dream.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "drbo",
+      "title": "Numbered control for Esther 10",
+      "edition": "American Douay English control",
+      "url": "https://drbo.org/chapter/19010.htm",
+      "query": "The two separate numbered lemmata after the Hebrew story can be checked independently, and do not make the biblical text an English translation of Rabanus.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "rupert",
+      "title": "Rupert of Deutz, De victoria Verbi Dei",
+      "edition": "PL 169, book VIII, especially chapters I–II, VIII, XIV, XXIV–XXVII",
+      "url": "https://www.documentacatholicaomnia.eu/02m/1120-1129%2C_Rupertus_Tuitiensis_Abbas%2C_De_Victoria_Verbi_Dei%2C_MLT.pdf#page=84",
+      "query": "Read the dream and two dragons, the prayer explaining Mordecai’s refusal to bow, the virtues of Esther, and the river interpreted as Esther. Chapter XXVIII turns to the Macedonian goat in Daniel. Independently compare the printed marginal references with local biblical wording.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "rupert-rb",
+      "title": "Repertorium Biblicum, Rupert of Deutz",
+      "edition": "RB 7582, De victoria Verbi Dei",
+      "url": "https://www.repbib.uni-trier.de/cgi-bin/rebiIndex.tcl?ac=ma_10722",
+      "query": "Identify the distinct multibook Latin work, not the author’s registered liturgical De divinis officiis.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "lig-it",
+      "title": "Alphonsus Liguori, Le glorie di Maria",
+      "edition": "Italian, Part I, chapter I, first section",
+      "url": "https://www.intratext.com/ixt/ITASA0013/_P7.HTM",
+      "query": "Alphonsus interprets Ahasuerus’s promise to Esther and her plea for her people as an analogy of Mary’s intercession; compare 5:3, 7:2–3.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "lig-en",
+      "title": "Alphonsus Liguori, The Glories of Mary",
+      "edition": "Historic US English, copyright entry 1852; Gutenberg 72411",
+      "url": "https://www.gutenberg.org/files/72411/72411-h/72411-h.htm",
+      "query": "Verify actual English in the chapter on Mary as Queen of Mercy; identify the translator independently before crediting or borrowing later editions.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "josephus",
+      "title": "Josephus, Jewish Antiquities",
+      "edition": "Book XI chapter 6, historic English by William Whiston",
+      "url": "https://beta.perseus.tufts.edu/urn%3Acts%3AgreekLit%3Atlg0526.tlg001.perseus-eng2%3A11/",
+      "query": "Historical Jewish account of Esther and her court visit. Use for reception context; it is neither a held Bible verse nor a named Catholic commentary.",
+      "checked_on": "2026-12-03"
+    }
+  ],
+  "catalogue_leads": [
+    {
+      "token": "Esth",
+      "author": "Rabanus Maurus",
+      "title": "Expositio in librum Esther",
+      "bibliographic_locator": "PL 109.635C–670D, foreword and I–XIV; registered Latin I, 636C–637A on 1:1–2.",
+      "coverage_basis": "The first unit compares historical identifications of the king; XIV ends with Hebrew-derived 10:1–3. The author explicitly declines connected exposition of the Greek appended passages.",
+      "identity_limit": "The complete held page and a single admitted paragraph serve different purposes. Geneva lists 14 chapters but lacks XIV; ff. 58–59 were bound amid earlier leaves. Its Empress Judith dedication is not about the biblical Judith.",
+      "rights_limit": "Wyetzner’s 2015 draft is all rights reserved. Scriptorium 2024 is commercial; its contents establish chapter XIV starts p. 311. Cerone gives selected passages and Epistolae the dedication; the HCF entry is metadata only. None overturns the registered English restriction for the first full lemma.",
+      "next_action": "Continue collating native Latin units to I–XIV; only license-cleared, completely matching English can be paired. Resolve the earlier chapter-4 vote against its actual scripture wording.",
+      "source_ids": [
+        "raban",
+        "geneva",
+        "wyetz",
+        "script",
+        "cerone",
+        "ep",
+        "hcf"
+      ],
+      "work_id": "work.rabanus-maurus.expositio-in-librum-esther"
+    },
+    {
+      "token": "Esth",
+      "author": "Origen of Alexandria",
+      "title": "Letter to Africanus",
+      "bibliographic_locator": "Reply to Julius Africanus, conventional ANF §3; Greek SC 302 and English Frederick Crombie.",
+      "coverage_basis": "Origen names the prayers of Mordecai and Esther and both royal letters, distinguishes their Greek and Hebrew transmission, and explains their edifying use. These are B, C and E, not a continuous commentary on chapters 11–16.",
+      "identity_limit": "Africanus’s own inquiry about Susanna is another letter. The passage surveys different biblical books; do not extend an Esther edge to each example in §3.",
+      "rights_limit": "Historic source and ANF English; the modern critical edition/facing translation has separate rights.",
+      "next_action": "Check the Greek and original numbering, preserve the four distinct referred-to texts and classify the argument’s textual-critical scope for each.",
+      "source_ids": [
+        "orig-gr",
+        "orig-en",
+        "nets"
+      ]
+    },
+    {
+      "token": "Esth",
+      "author": "Rupert of Deutz",
+      "title": "De victoria Verbi Dei",
+      "bibliographic_locator": "Book VIII, especially I–II, VIII, X, XIV–XVII, XXIV–XXVI; Repertorium biblicum 7582.",
+      "coverage_basis": "VIII.1 specifically defends the dream missing from Hebrew and VIII.2 interprets the two dragons. VIII.8 quotes Mordecai’s motive in the added prayer (Clementine 13:12–14). VIII.24 explains Haman’s gallows and VIII.26 identifies Esther as the spring becoming a river, with the meaning in F and the dream in A.",
+      "identity_limit": "This is an identifiable part of the named wider work; VIII.27 leads into a broader discussion and VIII.28 turns to Daniel. The printed citation near VIII.8 says chapter XII although the quoted prayer is in local XIII.",
+      "rights_limit": "Historical Latin; choose a controlled print and verify the exact English scope. No complete English of this section was verified.",
+      "next_action": "Give priority to these securely identifiable Latin units and the separate A/C/F topics. Keep exegetical ranges distinct from the other books the author brings to bear.",
+      "source_ids": [
+        "rupert",
+        "rupert-rb",
+        "nets"
+      ]
+    },
+    {
+      "token": "Esth",
+      "author": "Ælfric of Eynsham",
+      "title": "On Esther",
+      "bibliographic_locator": "Bodl. Laud Misc. 381, ff. 140v–148r, L’Isle transcript; parallel Wilkins English, 2018, pp. 130–153.",
+      "coverage_basis": "A standalone Old English interpretive narrative retells Esther and reshapes her presentation and the deliverance. Wilkins presents her modern English facing Lee’s Old English and gives a separate sentence sequence and comparative line numbers.",
+      "identity_limit": "This is a different work from Ælfric’s Judith. The medieval Old English exemplar is lost; the specific relative influence of Old Latin and Vulgate remains unsettled.",
+      "rights_limit": "Wilkins’s English is ©2018, CC BY-NC-SA 4.0. The manuscript, Assmann historical edition, modern Lee text and presentation by Wilkins need individual rights records.",
+      "next_action": "Reconcile each sentence and line provenance against the seventeenth-century text and verified title; do not infer direct exposition of each addition from generic Esther coverage.",
+      "source_ids": [
+        "aelf-oe",
+        "aelf-en"
+      ]
+    },
+    {
+      "token": "Esth",
+      "author": "Aphrahat",
+      "title": "Demonstrations",
+      "bibliographic_locator": "Demonstration III On Fasting §§10–11, Parisot 1894, Digital Syriac Corpus and Sophia English.",
+      "coverage_basis": "The fast of Esther and Mordecai overturns Haman’s intentions, with distinct typological discussion of Amalek, Agag and Saul. Esther 4:16 and 7:10 are pertinent to the first example.",
+      "identity_limit": "The Sophia target labelled 3.10 also contains §11 and uses Parisot’s Latin as intermediary. Separate each native section and its biblical interpretation.",
+      "rights_limit": "Original Syriac digital edition CC BY 4.0. Sophia identifies this rendering as Claude, via the Latin, and releases its English CC0. The local/section byline takes priority over a generic Gwynn credit for other material.",
+      "next_action": "Collate original Syriac native boundaries against Parisot. Record the Latin intermediary explicitly rather than treating a transitive English translation as direct from Syriac.",
+      "source_ids": [
+        "aph-syr",
+        "aph-en"
+      ]
+    },
+    {
+      "token": "Esth",
+      "author": "John Chrysostom",
+      "title": "Homilies on the Statues",
+      "bibliographic_locator": "Homily III §6, Ad populum Antiochenum, PG 49; NPNF I.9.",
+      "coverage_basis": "Esther’s courage, fast and petition on behalf of her people are introduced to illustrate intercession for Antioch by its bishop Flavian.",
+      "identity_limit": "The Christian homily combines multiple examples; distinguish what the paragraph interprets in Esther from the independent imperial analogy.",
+      "rights_limit": "Historic Greek and English. Check the chosen edition, native division and its actual line-level English attribution.",
+      "next_action": "Use existing registered Greek work identity; collate the complete native §6 and only its actual biblical applications.",
+      "source_ids": [
+        "chrys-gr",
+        "chrys-en"
+      ],
+      "work_id": "work.john-chrysostom.homilies-on-the-statues"
+    },
+    {
+      "token": "Esth",
+      "author": "Clement of Rome",
+      "title": "Epistula ad Corinthios",
+      "bibliographic_locator": "Greek 1 Clement 55.6, traditional attribution; historical Greek and English of Lake.",
+      "coverage_basis": "Following Judith, Esther’s humiliation, fast and prayer on behalf of all Israel provide a second example of courage and deliverance. Compare 4:16 and the distinct added prayer; do not mark the entire prayer solely from a generic mention.",
+      "identity_limit": "55.4–5 deal instead with Judith. The corporate speaker of the historically attributed letter is distinct from either biblical woman.",
+      "rights_limit": "Historical original and English in Lake’s print. Digital Greek and digital English have their own terms.",
+      "next_action": "Reuse the registered work and review its full chapter with the individual subjects separately bounded.",
+      "source_ids": [
+        "clement",
+        "nets"
+      ],
+      "work_id": "work.clement-of-rome.first-epistle-to-the-corinthians"
+    },
+    {
+      "token": "Esth",
+      "author": "Sulpicius Severus",
+      "title": "Chronica",
+      "bibliographic_locator": "Book II.12–13, historic Latin and Alexander Roberts’s NPNF translation.",
+      "coverage_basis": "The author first discusses Esther’s possible date and then tells and interprets the queen’s intervention, Haman and his punishment; II.14 introduces the different Judith story.",
+      "identity_limit": "Preserve the chronicler’s chronological uncertainties and his order instead of treating his chapter numbers as Bible addresses.",
+      "rights_limit": "Historic Latin and NPNF English; verify the chosen print and presentation rights.",
+      "next_action": "Review each chapter separately and distinguish interpretation from the accompanying historical retelling.",
+      "source_ids": [
+        "sulp"
+      ],
+      "work_id": "work.sulpicius-severus.chronica"
+    },
+    {
+      "token": "Esth",
+      "author": "Ambrose of Milan",
+      "title": "De Ioseph",
+      "bibliographic_locator": "Schenkl CSEL 32.2, ch. VI §35 and registered Sophia English.",
+      "coverage_basis": "In the discussion of dangerous service at court, Haman suffers the very punishment he prepared for Mordecai (7:10). Latin and English have this precise existing secondary edge.",
+      "identity_limit": "This is one original interpretation in two expressions. Preserve the other biblical loci and the Hebrew narrative context.",
+      "rights_limit": "Existing Latin and English rights/receipts govern the two admitted expressions.",
+      "next_action": "Retain both original and English records together and the verified boundaries.",
+      "source_ids": [
+        "amb"
+      ],
+      "work_id": "work.ambrose.de-ioseph"
+    },
+    {
+      "token": "Esth",
+      "author": "Alphonsus Liguori",
+      "title": "Le glorie di Maria",
+      "bibliographic_locator": "Part I, chapter I, first section on the Queen of Mercy. Italian original and historical US English, Gutenberg 72411.",
+      "coverage_basis": "The king’s promise to Esther and her request for the safety of her people (5:3, 7:2–3) are interpreted as an analogue of Mary’s appeal.",
+      "identity_limit": "Keep the Catholic author’s typological argument separate from the literal biblical passage and from authorities he quotes.",
+      "rights_limit": "Original Italian and historical English are identifiable. The consulted English source does not establish a named translator; do not import the byline of a later edition.",
+      "next_action": "Use the existing registered original work, collate the Italian and the independently credited English passage, and distinguish rhetorical applications from biblical facts.",
+      "source_ids": [
+        "lig-it",
+        "lig-en"
+      ],
+      "work_id": "work.alphonsus-liguori.le-glorie-di-maria"
+    },
+    {
+      "token": "Esth",
+      "author": "Jerome",
+      "title": "Praefatio in librum Esther",
+      "bibliographic_locator": "Prologue addressed to Paula and Eustochium; distinct placement notices accompany the final additions.",
+      "coverage_basis": "Jerome contrasts his Hebrew translation with the existing common edition. The location notices document which Greek material he placed at the end and its narrative place.",
+      "identity_limit": "The prologue and editorial notices are different source units. Do not impute later biblical chapter numbering or make the entire Hebrew/Greek narrative Jerome’s own exposition.",
+      "rights_limit": "Edgecomb’s 2006 English is expressly public domain. Recover an independently controlled historical Latin edition and document its attribution.",
+      "next_action": "Examine the individual notices at the Hebrew ending, dream, decrees and entrance and distinguish their textual-critical argument from Scripture.",
+      "source_ids": [
+        "jer-eng",
+        "jer-notes",
+        "raban",
+        "nets"
+      ]
+    },
+    {
+      "token": "Esth",
+      "author": "Nicholas of Lyra",
+      "title": "Postilla litteralis super totam Bibliam: In librum Esther",
+      "bibliographic_locator": "Durham A.I.3, ff. 291v–296v, Esther component.",
+      "coverage_basis": "The manuscript provides an identifiable Esther incipit on the post-exilic people, distinct from the preceding book and his moral postil.",
+      "identity_limit": "Neither the prior chapter-4 numbering nor the range of the Greek additions can be inferred directly from the general title.",
+      "rights_limit": "Historical original; independent English and modern editorial rights unverified.",
+      "next_action": "Check the chapter units and literal commentary against the correct Latin Bible.",
+      "source_ids": [
+        "lyra",
+        "lyra-m"
+      ]
+    },
+    {
+      "token": "Esth",
+      "author": "Nicholas of Lyra",
+      "title": "Postilla moralis super totam Bibliam",
+      "bibliographic_locator": "Vat. Pal. lat. 116 ff. 91rb–93rb, RB 5947.",
+      "coverage_basis": "A separate moral interpretation with its own Esther rubric, bound within the much wider commentary volume.",
+      "identity_limit": "This is a different work from the literal postil in Durham.",
+      "rights_limit": "Historical original; manuscript image, historic print and any translation merit separate controls.",
+      "next_action": "Check the native first and last units and the actual extent of moral readings.",
+      "source_ids": [
+        "lyra-m",
+        "lyra"
+      ]
+    },
+    {
+      "token": "Esth",
+      "author": "Hugh of Saint-Cher",
+      "title": "Postillae in universa Biblia: In librum Esther",
+      "bibliographic_locator": "Durham A.I.12, ff. 236v–239r.",
+      "coverage_basis": "The proem starts with a proverbial brother helping a brother. The manuscript explicitly identifies Esther after Judith.",
+      "identity_limit": "Hugh’s postil, the compiled anonymous gloss and both Lyra postils are distinct. The prior unresolved chapter four must be checked quote by quote.",
+      "rights_limit": "Medieval Latin; no exact open English of this constituent established.",
+      "next_action": "Collate the incipit, definitions and native divisions against a historic print.",
+      "source_ids": [
+        "hugh",
+        "gloss"
+      ]
+    },
+    {
+      "token": "Esth",
+      "author": "Medieval Latin glossators",
+      "title": "Glossa ordinaria cum Biblia latina",
+      "bibliographic_locator": "Book 24 in IRHT Gloss-e, opening chapter and marginal gloss 24_marg506.",
+      "coverage_basis": "The prior named witness identifies actual marginal exposition, separately from the lemmata and the biblical prologue.",
+      "identity_limit": "Traditional Walafrid attribution is insufficient to assign authorship of each layer.",
+      "rights_limit": "Modern digital edition reserves rights; seek an independent historical print and examine named authorities.",
+      "next_action": "Collate individual glosses and preserve the contributor or an accurate anonymous disposition.",
+      "source_ids": [
+        "gloss",
+        "jer-notes"
+      ]
+    },
+    {
+      "token": "Esth",
+      "author": "Cornelius a Lapide",
+      "title": "Commentaria in Scripturam Sacram",
+      "bibliographic_locator": "Historic Meursius Latin; modern English argumentum and 16 chapters including XIV.",
+      "coverage_basis": "The English explicitly interprets the prayer of Esther in the Vulgate appendix; thus this commentary positively includes material that Rabanus set aside.",
+      "identity_limit": "Sixteen delivery files do not establish correspondence with sixteen Greek chapters. Chapter XIV here is separate from native chapter XIV of Rabanus.",
+      "rights_limit": "Historical Latin; the publisher identifies its English as Claude’s and declares it public domain. No more specific model confirmed.",
+      "next_action": "Collate actual Latin and English units for the additions, beginning with XIV, using the correct prayer’s Vulgate coordinates.",
+      "source_ids": [
+        "lap-l",
+        "lap-en",
+        "lap-lic"
+      ]
+    },
+    {
+      "token": "Esth",
+      "author": "Richard Challoner",
+      "title": "Annotations to the Douay Old Testament",
+      "bibliographic_locator": "Gutenberg 1581, Esther at lines 53027–54243, sixteenth-chapter ending.",
+      "coverage_basis": "Five witness-confirmed notes at 6:3, 9:1, 10:4, 10:5 and 16:1. They discuss Mordecai’s earlier reward, revenge, Jerome’s repositioning, the dream and the extent of the royal decree.",
+      "identity_limit": "The 10:4 editorial comment on the appended material and 10:5 note on the dream are separate annotations; preserve discontiguous source domains where interpreted.",
+      "rights_limit": "Registered historical English edition; numbered control is independent supporting evidence.",
+      "next_action": "Verify exact notes and any expressly interpreted prior event, including the dream’s initial presentation and subsequent meaning.",
+      "source_ids": [
+        "chall",
+        "drbo"
+      ],
+      "work_id": "work.richard-challoner.old-testament-annotations"
+    },
+    {
+      "token": "Esth",
+      "author": "George Leo Haydock",
+      "title": "The Holy Bible with Explanatory and Practical Notes",
+      "bibliographic_locator": "Haydock’s chapter 14, English Douay notes.",
+      "coverage_basis": "The printed commentary tradition discusses Esther’s added prayer, supplying comparisons and named shorter quotations.",
+      "identity_limit": "Treat this as a composite English publication; its borrowing is not whole translation or automatic attribution to the editor.",
+      "rights_limit": "Historical text; establish named contributor, source version and print rights for each individual note.",
+      "next_action": "Compare the exact full note to the historical printed delivery.",
+      "source_ids": [
+        "hay"
+      ]
+    },
+    {
+      "token": "Esth",
+      "author": "Peter Comestor",
+      "title": "Historia scholastica: Historia libri Esther",
+      "bibliographic_locator": "Digitized historical print, Paderborn, Historia libri Esther.",
+      "coverage_basis": "The identifiable constituent presents Esther within the historical sequence of the Historia scholastica.",
+      "identity_limit": "Distinguish the preceding commentary on Judith and its closing Persian chronology.",
+      "rights_limit": "Historical original. Full translation of this exact constituent and its reuse terms remain unverified.",
+      "next_action": "Check the first and final native units and all claimed Esther passage locators against historical text.",
+      "source_ids": [
+        "com"
+      ]
+    },
+    {
+      "token": "Esth",
+      "author": "Gaspar Sánchez",
+      "title": "In libros Ruth, Esdrae, Nehemiae, Tobiae, Judith, Esther, Machabaeorum commentarii",
+      "bibliographic_locator": "Granada, historical original.",
+      "coverage_basis": "The original lists Esther individually in a multibook commentary.",
+      "identity_limit": "Sánchez and Sanctius are catalogue variants; they must not imply separate exegeses.",
+      "rights_limit": "Historical original. Full translation of this exact constituent and its reuse terms remain unverified.",
+      "next_action": "Check the first and final native units and all claimed Esther passage locators against historical text.",
+      "source_ids": [
+        "sanchez"
+      ]
+    },
+    {
+      "token": "Esth",
+      "author": "Denis the Carthusian",
+      "title": "Enarrationes in universam Bibliam",
+      "bibliographic_locator": "BnF, historic Latin volume.",
+      "coverage_basis": "Esther appears among the named individual biblical commentaries.",
+      "identity_limit": "The prior wide work-label and conditional chapter four are distinct kinds of evidence.",
+      "rights_limit": "Historical original. Full translation of this exact constituent and its reuse terms remain unverified.",
+      "next_action": "Check the first and final native units and all claimed Esther passage locators against historical text.",
+      "source_ids": [
+        "denis"
+      ]
+    },
+    {
+      "token": "Esth",
+      "author": "Nicolaus Serarius",
+      "title": "In sacros divinorum Bibliorum libros Tobiam, Judith, Esther, Machabaeos commentarius",
+      "bibliographic_locator": "Latin 1599 historic edition.",
+      "coverage_basis": "Its original printed title includes an individual Esther constituent.",
+      "identity_limit": "Not a Lapide’s volume or Sánchez’s collection on several of the same books.",
+      "rights_limit": "Historical original. Full translation of this exact constituent and its reuse terms remain unverified.",
+      "next_action": "Check the first and final native units and all claimed Esther passage locators against historical text.",
+      "source_ids": [
+        "ser"
+      ]
+    },
+    {
+      "token": "Esth",
+      "author": "Augustin Calmet",
+      "title": "Commentaire littéral sur tous les livres de l'Ancien et du Nouveau Testament: Esther",
+      "bibliographic_locator": "Emery, Paris 1712, Esther constituent.",
+      "coverage_basis": "The French original identifies its treatment of Esther separately from the others in the volume.",
+      "identity_limit": "English excerpts in Haydock and the Bible dictionary do not verify full English of this original work.",
+      "rights_limit": "Historical original. Full translation of this exact constituent and its reuse terms remain unverified.",
+      "next_action": "Check the first and final native units and all claimed Esther passage locators against historical text.",
+      "source_ids": [
+        "calmet",
+        "hay"
+      ]
+    },
+    {
+      "token": "Esth",
+      "author": "Thomas de Vio Cajetan",
+      "title": "In omnes authenticos Veteris Testamenti historiales libros commentarii",
+      "bibliographic_locator": "Rome, Antonius Bladus, 1533; concluding note to Esther.",
+      "coverage_basis": "The historical source identifies the work; its closing note after Esther gives a specific canon-and-scope control.",
+      "identity_limit": "The concluding list of other books is not commentary on their text or proof of exposition of the additions.",
+      "rights_limit": "Historical original. Full translation of this exact constituent and its reuse terms remain unverified.",
+      "next_action": "Check the first and final native units and all claimed Esther passage locators against historical text.",
+      "source_ids": [
+        "caj",
+        "caj-end"
+      ]
+    }
+  ],
+  "queue_review": {
+    "command": "tools/commentary-work-index queue --book Esth --json",
+    "totals": {
+      "actions": {
+        "all-requested-expressions-verified": 1,
+        "inspect-located-witness": 1,
+        "inspect-registered-edition": 1,
+        "locate-complete-edition": 8,
+        "review-author-standing": 45,
+        "review-identity": 3
+      },
+      "book_attributions": 56,
+      "books": 1,
+      "queue_entries": 59,
+      "registered_works": 2,
+      "scope": {
+        "eligible": 14,
+        "unreviewed": 45
+      },
+      "verified_expressions": 2,
+      "whole_expressions": 2
+    },
+    "rows": [
+      {
+        "key": "work.rabanus-maurus.expositio-in-librum-esther",
+        "author": "Rabanus Maurus",
+        "title": "Expositio in librum Esther",
+        "scope": "eligible",
+        "work_id": "work.rabanus-maurus.expositio-in-librum-esther",
+        "sources": [
+          "admitted_passages",
+          "witnesses"
+        ],
+        "names": [
+          [
+            "Rabanus Maurus",
+            "Expositio in librum Esther"
+          ]
+        ],
+        "disposition": "Match PL and the registered work; retain XIV and its exclusion of continuous Greek additions."
+      },
+      {
+        "key": "lead:origen%20of%20alexandria/letter%20to%20africanus",
+        "author": "Origen of Alexandria",
+        "title": "Letter to Africanus",
+        "scope": "eligible",
+        "work_id": null,
+        "sources": [
+          "witnesses"
+        ],
+        "names": [
+          [
+            "Origen of Alexandria",
+            "Letter to Africanus"
+          ]
+        ],
+        "disposition": "Four texts in the reply under three addition labels: B, C and E."
+      },
+      {
+        "key": "lead:cornelius%20a%20lapide/commentaria%20in%20scripturam%20sacram",
+        "author": "Cornelius a Lapide",
+        "title": "Commentaria in Scripturam Sacram",
+        "scope": "eligible",
+        "work_id": null,
+        "sources": [
+          "book_attributions",
+          "chapter_leads",
+          "numbering_unresolved"
+        ],
+        "names": [
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Acta Apostolorum"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Acta Apostolorum, Epistolas Canonicas et Apocalypsin"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Acta Apostolorum, Epistolas canonicas et Apocalypsin"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Danielem prophetam"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Ecclesiasticum"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Epistolas Canonicas"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Esdram, Nehemiam, Tobiam, Iudith, Esther et Machabaeos"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Esdram, Nehemiam, Tobiam, Judith, Esther et Machabaeos"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Ieremiam prophetam"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Ieremiam, Threnos et Baruch"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Iosue, Iudicum, Ruth, IV libros Regum et II Paralipomenon"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Isaiam prophetam"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Jeremiam prophetam"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Numeros"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Omnes Divi Pauli Epistolas"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Pentateuchum Mosis"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Pentateuchum Mosis: In Exodum"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Pentateuchum Mosis: In Leviticum"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Pentateuchum Mosis: In Numeros"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Pentateuchum Mosis: in Genesim"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Proverbia Salomonis"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Sapientiam"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Scripturam Sacram"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in duodecim prophetas minores"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in epistolas canonicas"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in librum Iob"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in omnes divi Pauli epistolas"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in quatuor Evangelia"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in quatuor Evangelia: in Matthaeum"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentarius in Ecclesiasten"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentarius in Ecclesiasticum"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentarius in Evangelium secundum Matthaeum"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentarius in Librum Sapientiae"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentarius in epistolam ad Galatas"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentarius in quatuor Evangelia"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentary on Isaiah"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentary on the Gospel of John"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentary on the Pentateuch: Exodus"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentary on the Pentateuch: Genesis"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentary on the Pentateuch: Leviticus"
+          ]
+        ],
+        "disposition": "Historic collected work, English introduction and sixteen chapters; XIV does concern an added prayer. Chapter(s) 4 remain numbering-unresolved; no individual edge is inferred."
+      },
+      {
+        "key": "lead:hugh%20of%20saint-cher/postillae%20in%20universa%20biblia",
+        "author": "Hugh of Saint-Cher",
+        "title": "Postillae in universa Biblia",
+        "scope": "eligible",
+        "work_id": null,
+        "sources": [
+          "book_attributions",
+          "chapter_leads",
+          "numbering_unresolved"
+        ],
+        "names": [
+          [
+            "Hugh of Saint-Cher",
+            "Postilla in Acta Apostolorum"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postilla in Apocalypsim"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postilla in Danielem"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postilla in Ecclesiasticum"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postilla in Epistolam ad Romanos"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postilla in Evangelium secundum Matthaeum"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postilla in Ezechielem"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postilla in Ieremiam"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postilla in Psalterium"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postilla in Sophoniam"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postilla in epistolam ad Galatas"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postilla in epistolam ad Philippenses"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postilla in librum Iob"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postilla in totam Bibliam"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postilla on Isaiah"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postilla on Jeremiah"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postilla on the Whole Bible"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postilla super Actus Apostolorum"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postillae in Psalterium"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postillae in Universa Biblia"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postillae in totam Bibliam"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postillae in universa Biblia"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postillae in universa Biblia iuxta quadruplicem sensum"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postillae in universa Biblia: In Danielem"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postillae in universa Biblia: In Exodum"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postillae in universa Biblia: In Leviticum"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postillae in universa Biblia: In Osee"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postillae in universa Biblia: In librum Numerorum"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postillae in universa Biblia: in Osee"
+          ]
+        ],
+        "disposition": "Durham A.I.12 folios confirm named postil; exact Vulgate locus requires inspection. Chapter(s) 4 remain numbering-unresolved; no individual edge is inferred."
+      },
+      {
+        "key": "lead:rabanus%20maurus/expositio%20in%20librum%20esther",
+        "author": "Rabanus Maurus",
+        "title": "Expositio in librum Esther",
+        "scope": "eligible",
+        "work_id": null,
+        "sources": [
+          "book_attributions",
+          "chapter_leads",
+          "numbering_unresolved"
+        ],
+        "names": [
+          [
+            "Rabanus Maurus",
+            "Expositio in librum Esther"
+          ]
+        ],
+        "disposition": "Match PL and the registered work; retain XIV and its exclusion of continuous Greek additions. Chapter(s) 4 remain numbering-unresolved; no individual edge is inferred."
+      },
+      {
+        "key": "lead:cornelius%20a%20lapide/commentaria%20in%20iosue%2C%20iudicum%2C%20ruth%2C%20iv%20libros%20regum%2C%20ii%20paralipomenon%2C%20esdram%2C%20nehemiam%2C%20tobiam%2C%20iudith%2C%20esther%20et%20machabaeos",
+        "author": "Cornelius a Lapide",
+        "title": "Commentaria in Iosue, Iudicum, Ruth, IV libros Regum, II Paralipomenon, Esdram, Nehemiam, Tobiam, Iudith, Esther et Machabaeos",
+        "scope": "eligible",
+        "work_id": null,
+        "sources": [
+          "book_attributions"
+        ],
+        "names": [
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Iosue, Iudicum, Ruth, IV libros Regum, II Paralipomenon, Esdram, Nehemiam, Tobiam, Iudith, Esther et Machabaeos"
+          ]
+        ],
+        "disposition": "Historic collected work, English introduction and sixteen chapters; XIV does concern an added prayer."
+      },
+      {
+        "key": "lead:denis%20the%20carthusian/enarrationes%20in%20omnes%20libros%20sacrae%20scripturae",
+        "author": "Denis the Carthusian",
+        "title": "Enarrationes in omnes libros sacrae Scripturae",
+        "scope": "eligible",
+        "work_id": null,
+        "sources": [
+          "chapter_leads",
+          "numbering_unresolved"
+        ],
+        "names": [
+          [
+            "Denis the Carthusian",
+            "Enarrationes in omnes libros sacrae Scripturae"
+          ]
+        ],
+        "disposition": "Named historical Latin collected commentary; no checked justification for assigning every addition. Chapter(s) 4 remain numbering-unresolved; no individual edge is inferred."
+      },
+      {
+        "key": "lead:denis%20the%20carthusian/enarrationes%20in%20universam%20bibliam",
+        "author": "Denis the Carthusian",
+        "title": "Enarrationes in universam Bibliam",
+        "scope": "eligible",
+        "work_id": null,
+        "sources": [
+          "book_attributions",
+          "chapter_leads",
+          "numbering_unresolved"
+        ],
+        "names": [
+          [
+            "Denis the Carthusian",
+            "Commentary on Exodus"
+          ],
+          [
+            "Denis the Carthusian",
+            "Commentary on the Gospel of John"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Acta Apostolorum"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Actus Apostolorum"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Danielem prophetam"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Ecclesiasten"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Ecclesiasticum"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Epistolam II ad Corinthios"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Epistolam ad Ephesios"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Epistolam ad Romanos"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Evangelium secundum Ioannem"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Evangelium secundum Lucam"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Evangelium secundum Marcum"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Evangelium secundum Matthaeum"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Exodum"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Genesim"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Isaiam"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Isaiam prophetam"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Jeremiam prophetam"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Leviticum"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Librum Sapientiae"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in epistolam I ad Thessalonicenses"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in epistolam I ad Timotheum"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in epistolam ad Colossenses"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in epistolam ad Galatas"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in epistolam ad Hebraeos"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in epistolam ad Philemonem"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in epistolam ad Philippenses"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in epistolam ad Titum"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in epistolam ii ad Thessalonicenses"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in librum Esther"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in librum Iob"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in librum Numerorum"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in librum Sapientiae"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in librum Tobiae"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in librum primum Regum"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarrationes in Psalmos"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarrationes in duodecim prophetas minores"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarrationes in quatuor Evangelistas"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarrationes in universam Bibliam"
+          ]
+        ],
+        "disposition": "Named historical Latin collected commentary; no checked justification for assigning every addition. Chapter(s) 4 remain numbering-unresolved; no individual edge is inferred."
+      },
+      {
+        "key": "lead:hugh%20of%20saint-cher/postillae%20in%20universa%20biblia%3A%20in%20librum%20esther",
+        "author": "Hugh of Saint-Cher",
+        "title": "Postillae in universa Biblia: In librum Esther",
+        "scope": "eligible",
+        "work_id": null,
+        "sources": [
+          "book_attributions"
+        ],
+        "names": [
+          [
+            "Hugh of Saint-Cher",
+            "Postillae in universa Biblia: In librum Esther"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postillae in universa Biblia: in librum Esther"
+          ]
+        ],
+        "disposition": "Durham A.I.12 folios confirm named postil; exact Vulgate locus requires inspection."
+      },
+      {
+        "key": "lead:nicholas%20of%20lyra/postilla%20litteralis%20super%20totam%20bibliam",
+        "author": "Nicholas of Lyra",
+        "title": "Postilla litteralis super totam Bibliam",
+        "scope": "eligible",
+        "work_id": null,
+        "sources": [
+          "book_attributions",
+          "chapter_leads",
+          "numbering_unresolved"
+        ],
+        "names": [
+          [
+            "Nicholas of Lyra",
+            "Literal Postill on Leviticus"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Literal Postill on the Whole Bible"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Literal Postill on the Whole Bible: Leviticus"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla Litteralis super Totam Bibliam"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis on Jeremiah"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis on Luke"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis super Evangelium Matthaei"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis super Genesim"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis super Isaiam"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis super Psalterium"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis super librum Sapientiae"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis super totam Bibliam"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis super totam Bibliam (in Michaeam)"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis super totam Bibliam: Genesis"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis super totam Bibliam: In Danielem"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis super totam Bibliam: In Exodum"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis super totam Bibliam: In Leviticum"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis super totam Bibliam: In Numeros"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis super totam Bibliam: In Osee"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis super totam Bibliam: In librum Numerorum"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis super totam Bibliam: in Osee"
+          ]
+        ],
+        "disposition": "Durham literal postil and a separate newly located moral postil; distinguish rubrics. Chapter(s) 4 remain numbering-unresolved; no individual edge is inferred."
+      },
+      {
+        "key": "lead:nicholas%20of%20lyra/postilla%20litteralis%20super%20totam%20bibliam%3A%20in%20librum%20esther",
+        "author": "Nicholas of Lyra",
+        "title": "Postilla litteralis super totam Bibliam: In librum Esther",
+        "scope": "eligible",
+        "work_id": null,
+        "sources": [
+          "book_attributions"
+        ],
+        "names": [
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis super totam Bibliam: In librum Esther"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis super totam Bibliam: in librum Esther"
+          ]
+        ],
+        "disposition": "Durham literal postil and a separate newly located moral postil; distinguish rubrics."
+      },
+      {
+        "key": "lead:walafrid%20strabo/glossa%20ordinaria",
+        "author": "Walafrid Strabo",
+        "title": "Glossa ordinaria",
+        "scope": "eligible",
+        "work_id": null,
+        "sources": [
+          "book_attributions",
+          "chapter_leads"
+        ],
+        "names": [
+          [
+            "Walafrid Strabo",
+            "Glossa Ordinaria"
+          ],
+          [
+            "Walafrid Strabo",
+            "Glossa ordinaria"
+          ],
+          [
+            "Walafrid Strabo",
+            "Glossa ordinaria in Ieremiam"
+          ],
+          [
+            "Walafrid Strabo",
+            "Glossa ordinaria in Leviticum"
+          ],
+          [
+            "Walafrid Strabo",
+            "Glossa ordinaria in Zachariam"
+          ],
+          [
+            "Walafrid Strabo",
+            "Glossa ordinaria in duodecim prophetas minores"
+          ],
+          [
+            "Walafrid Strabo",
+            "Glossa ordinaria in libros Machabaeorum"
+          ],
+          [
+            "Walafrid Strabo",
+            "Glossa ordinaria in librum Sapientiae"
+          ],
+          [
+            "Walafrid Strabo",
+            "Glossa ordinaria on Exodus"
+          ],
+          [
+            "Walafrid Strabo",
+            "Glossa ordinaria on Isaiah"
+          ]
+        ],
+        "disposition": "Generic traditional attribution, without evidence of individual gloss authorship."
+      },
+      {
+        "key": "lead:walafrid%20strabo/glossa%20ordinaria%3A%20liber%20esther",
+        "author": "Walafrid Strabo",
+        "title": "Glossa ordinaria: Liber Esther",
+        "scope": "eligible",
+        "work_id": null,
+        "sources": [
+          "book_attributions"
+        ],
+        "names": [
+          [
+            "Walafrid Strabo",
+            "Glossa ordinaria: Liber Esther"
+          ]
+        ],
+        "disposition": "Generic traditional attribution, without evidence of individual gloss authorship."
+      },
+      {
+        "key": "lead:adam%20clarke/the%20holy%20bible%20with%20a%20commentary%20and%20critical%20notes%3A%20esther",
+        "author": "Adam Clarke",
+        "title": "The Holy Bible with a Commentary and Critical Notes: Esther",
+        "scope": "unreviewed",
+        "work_id": null,
+        "sources": [
+          "book_attributions"
+        ],
+        "names": [
+          [
+            "Adam Clarke",
+            "The Holy Bible with a Commentary and Critical Notes: Esther"
+          ]
+        ],
+        "disposition": "Retain the existing historical/compiler lead and its existing unreviewed status. No positive Catholic author-standing evidence established for this candidate in the book-specific search."
+      },
+      {
+        "key": "lead:augustin%20calmet/commentaire%20litt%C3%A9ral%20sur%20tous%20les%20livres%20de%20l%27ancien%20et%20du%20nouveau%20testament",
+        "author": "Augustin Calmet",
+        "title": "Commentaire littéral sur tous les livres de l'Ancien et du Nouveau Testament",
+        "scope": "unreviewed",
+        "work_id": null,
+        "sources": [
+          "book_attributions"
+        ],
+        "names": [
+          [
+            "Augustin Calmet",
+            "Commentaire Littéral sur Tous les Livres de l'Ancien et du Nouveau Testament"
+          ],
+          [
+            "Augustin Calmet",
+            "Commentaire litteral sur tous les livres de l'Ancien et du Nouveau Testament"
+          ],
+          [
+            "Augustin Calmet",
+            "Commentaire litteral sur tous les livres de l'Ancien et du Nouveau Testament: la Genese"
+          ],
+          [
+            "Augustin Calmet",
+            "Commentaire littéral sur Jérémie"
+          ],
+          [
+            "Augustin Calmet",
+            "Commentaire littéral sur la Genèse"
+          ],
+          [
+            "Augustin Calmet",
+            "Commentaire littéral sur le livre de Job"
+          ],
+          [
+            "Augustin Calmet",
+            "Commentaire littéral sur les Actes des Apôtres"
+          ],
+          [
+            "Augustin Calmet",
+            "Commentaire littéral sur tous les livres de l'Ancien et du Nouveau Testament"
+          ],
+          [
+            "Augustin Calmet",
+            "Commentaire littéral sur tous les livres de l'Ancien et du Nouveau Testament (Jérémie)"
+          ],
+          [
+            "Augustin Calmet",
+            "Commentaire littéral sur tous les livres de l'Ancien et du Nouveau Testament: Daniel"
+          ],
+          [
+            "Augustin Calmet",
+            "Commentaire littéral sur tous les livres de l'Ancien et du Nouveau Testament: L'Exode"
+          ],
+          [
+            "Augustin Calmet",
+            "Commentaire littéral sur tous les livres de l'Ancien et du Nouveau Testament: Le Lévitique"
+          ],
+          [
+            "Augustin Calmet",
+            "Commentaire littéral sur tous les livres de l'Ancien et du Nouveau Testament: Les Nombres"
+          ],
+          [
+            "Augustin Calmet",
+            "Commentaire littéral sur tous les livres de l'Ancien et du Nouveau Testament: Osée"
+          ],
+          [
+            "Augustin Calmet",
+            "Literal Commentary on All the Books of the Old and New Testament"
+          ],
+          [
+            "Augustin Calmet",
+            "Literal Commentary on All the Books of the Old and New Testament: Leviticus"
+          ],
+          [
+            "Augustin Calmet",
+            "Literal Commentary on Exodus"
+          ]
+        ],
+        "disposition": "Historical French commentary is distinct from English Bible dictionaries and Haydock’s borrowed notes."
+      },
+      {
+        "key": "lead:augustin%20calmet/commentaire%20litt%C3%A9ral%20sur%20tous%20les%20livres%20de%20l%27ancien%20et%20du%20nouveau%20testament%3A%20esther",
+        "author": "Augustin Calmet",
+        "title": "Commentaire littéral sur tous les livres de l'Ancien et du Nouveau Testament: Esther",
+        "scope": "unreviewed",
+        "work_id": null,
+        "sources": [
+          "book_attributions"
+        ],
+        "names": [
+          [
+            "Augustin Calmet",
+            "Commentaire littéral sur tous les livres de l'Ancien et du Nouveau Testament: Esther"
+          ]
+        ],
+        "disposition": "Historical French commentary is distinct from English Bible dictionaries and Haydock’s borrowed notes."
+      },
+      {
+        "key": "lead:carl%20friedrich%20keil/biblischer%20commentar%20%C3%BCber%20die%20nachexilischen%20geschichtsb%C3%BCcher%3A%20chronik%2C%20esra%2C%20nehemia%20und%20esther",
+        "author": "Carl Friedrich Keil",
+        "title": "Biblischer Commentar über die nachexilischen Geschichtsbücher: Chronik, Esra, Nehemia und Esther",
+        "scope": "unreviewed",
+        "work_id": null,
+        "sources": [
+          "book_attributions"
+        ],
+        "names": [
+          [
+            "Carl Friedrich Keil",
+            "Biblischer Commentar über die nachexilischen Geschichtsbücher: Chronik, Esra, Nehemia und Esther"
+          ]
+        ],
+        "disposition": "Retain the existing historical/compiler lead and its existing unreviewed status. No positive Catholic author-standing evidence established for this candidate in the book-specific search."
+      },
+      {
+        "key": "lead:charles%20simeon/horae%20homileticae%3A%20discourses%20on%20esther",
+        "author": "Charles Simeon",
+        "title": "Horae Homileticae: Discourses on Esther",
+        "scope": "unreviewed",
+        "work_id": null,
+        "sources": [
+          "book_attributions"
+        ],
+        "names": [
+          [
+            "Charles Simeon",
+            "Horae Homileticae: Discourses on Esther"
+          ]
+        ],
+        "disposition": "Retain the existing historical/compiler lead and its existing unreviewed status. No positive Catholic author-standing evidence established for this candidate in the book-specific search."
+      },
+      {
+        "key": "lead:charles%20simeon/horae%20homileticae%3A%20esther",
+        "author": "Charles Simeon",
+        "title": "Horae Homileticae: Esther",
+        "scope": "unreviewed",
+        "work_id": null,
+        "sources": [
+          "book_attributions"
+        ],
+        "names": [
+          [
+            "Charles Simeon",
+            "Horae Homileticae: Esther"
+          ]
+        ],
+        "disposition": "Retain the existing historical/compiler lead and its existing unreviewed status. No positive Catholic author-standing evidence established for this candidate in the book-specific search."
+      },
+      {
+        "key": "lead:christopher%20wordsworth/the%20holy%20bible%20with%20notes%20and%20introductions%3A%20esther",
+        "author": "Christopher Wordsworth",
+        "title": "The Holy Bible with Notes and Introductions: Esther",
+        "scope": "unreviewed",
+        "work_id": null,
+        "sources": [
+          "book_attributions"
+        ],
+        "names": [
+          [
+            "Christopher Wordsworth",
+            "The Holy Bible with Notes and Introductions: Esther"
+          ]
+        ],
+        "disposition": "Retain the existing historical/compiler lead and its existing unreviewed status. No positive Catholic author-standing evidence established for this candidate in the book-specific search."
+      },
+      {
+        "key": "lead:ernst%20bertheau/die%20b%C3%BCcher%20esra%2C%20nechemia%20und%20ester",
+        "author": "Ernst Bertheau",
+        "title": "Die Bücher Esra, Nechemia und Ester",
+        "scope": "unreviewed",
+        "work_id": null,
+        "sources": [
+          "book_attributions"
+        ],
+        "names": [
+          [
+            "Ernst Bertheau",
+            "Die Bücher Esra, Nechemia und Ester"
+          ]
+        ],
+        "disposition": "Retain the existing historical/compiler lead and its existing unreviewed status. No positive Catholic author-standing evidence established for this candidate in the book-specific search."
+      },
+      {
+        "key": "lead:ernst%20bertheau/die%20b%C3%BCcher%20esra%2C%20nechemia%20und%20ester%20%28kurzgefasstes%20exegetisches%20handbuch%20zum%20alten%20testament%29",
+        "author": "Ernst Bertheau",
+        "title": "Die Bücher Esra, Nechemia und Ester (Kurzgefasstes exegetisches Handbuch zum Alten Testament)",
+        "scope": "unreviewed",
+        "work_id": null,
+        "sources": [
+          "book_attributions"
+        ],
+        "names": [
+          [
+            "Ernst Bertheau",
+            "Die Bücher Esra, Nechemia und Ester (Kurzgefasstes exegetisches Handbuch zum Alten Testament)"
+          ]
+        ],
+        "disposition": "Retain the existing historical/compiler lead and its existing unreviewed status. No positive Catholic author-standing evidence established for this candidate in the book-specific search."
+      },
+      {
+        "key": "lead:gaspar%20sanctius/in%20libros%20ruth%2C%20esdrae%2C%20nehemiae%2C%20tobiae%2C%20iudith%2C%20esther%20commentarii",
+        "author": "Gaspar Sanctius",
+        "title": "In libros Ruth, Esdrae, Nehemiae, Tobiae, Iudith, Esther commentarii",
+        "scope": "unreviewed",
+        "work_id": null,
+        "sources": [
+          "book_attributions"
+        ],
+        "names": [
+          [
+            "Gaspar Sanctius",
+            "In libros Ruth, Esdrae, Nehemiae, Tobiae, Iudith, Esther commentarii"
+          ]
+        ],
+        "disposition": "Latinate name aliases Sánchez; inspect the actual collected historic title and constituent."
+      },
+      {
+        "key": "lead:gaspar%20s%C3%A1nchez/in%20libros%20ruth%2C%20esdrae%2C%20nehemiae%2C%20tobiae%2C%20iudith%20et%20esther%20commentarii",
+        "author": "Gaspar Sánchez",
+        "title": "In libros Ruth, Esdrae, Nehemiae, Tobiae, Iudith et Esther commentarii",
+        "scope": "unreviewed",
+        "work_id": null,
+        "sources": [
+          "book_attributions"
+        ],
+        "names": [
+          [
+            "Gaspar Sánchez",
+            "In libros Ruth, Esdrae, Nehemiae, Tobiae, Iudith et Esther commentarii"
+          ]
+        ],
+        "disposition": "Recorded historic collected title; do not duplicate the name variants."
+      },
+      {
+        "key": "lead:gaspar%20s%C3%A1nchez/in%20libros%20ruth%2C%20esdrae%2C%20nehemiae%2C%20tobiae%2C%20judith%2C%20esther%20commentarii",
+        "author": "Gaspar Sánchez",
+        "title": "In libros Ruth, Esdrae, Nehemiae, Tobiae, Judith, Esther commentarii",
+        "scope": "unreviewed",
+        "work_id": null,
+        "sources": [
+          "book_attributions"
+        ],
+        "names": [
+          [
+            "Gaspar Sánchez",
+            "In libros Ruth, Esdrae, Nehemiae, Tobiae, Judith, Esther commentarii"
+          ]
+        ],
+        "disposition": "Recorded historic collected title; do not duplicate the name variants."
+      },
+      {
+        "key": "lead:george%20lawson/discourses%20on%20the%20book%20of%20esther",
+        "author": "George Lawson",
+        "title": "Discourses on the Book of Esther",
+        "scope": "unreviewed",
+        "work_id": null,
+        "sources": [
+          "book_attributions"
+        ],
+        "names": [
+          [
+            "George Lawson",
+            "Discourses on the Book of Esther"
+          ]
+        ],
+        "disposition": "Retain the existing historical/compiler lead and its existing unreviewed status. No positive Catholic author-standing evidence established for this candidate in the book-specific search."
+      },
+      {
+        "key": "lead:george%20leo%20haydock/the%20holy%20bible%20with%20explanatory%20and%20practical%20notes",
+        "author": "George Leo Haydock",
+        "title": "The Holy Bible with Explanatory and Practical Notes",
+        "scope": "unreviewed",
+        "work_id": null,
+        "sources": [
+          "book_attributions"
+        ],
+        "names": [
+          [
+            "George Leo Haydock",
+            "The Holy Bible with Explanatory and Practical Notes"
+          ]
+        ],
+        "disposition": "Inspect contributors in this composite historical English witness."
+      },
+      {
+        "key": "lead:giovanni%20stefano%20menochio/brevis%20explicatio%20sensus%20litteralis%20totius%20sacrae%20scripturae",
+        "author": "Giovanni Stefano Menochio",
+        "title": "Brevis explicatio sensus litteralis totius Sacrae Scripturae",
+        "scope": "unreviewed",
+        "work_id": null,
+        "sources": [
+          "book_attributions"
+        ],
+        "names": [
+          [
+            "Giovanni Stefano Menochio",
+            "Brevis Explicatio Sensus Litteralis Totius Sacrae Scripturae"
+          ],
+          [
+            "Giovanni Stefano Menochio",
+            "Brevis explicatio sensus literalis totius Sacrae Scripturae"
+          ],
+          [
+            "Giovanni Stefano Menochio",
+            "Brevis explicatio sensus litteralis totius Sacrae Scripturae"
+          ],
+          [
+            "Giovanni Stefano Menochio",
+            "Brevis explicatio sensus litteralis totius Scripturae"
+          ]
+        ],
+        "disposition": "Menochio’s literal commentary, 1630 vol. I; three generic label variants await actual Esther leaf and complete English search."
+      },
+      {
+        "key": "lead:giovanni%20stefano%20menochio/brevis%20explicatio%20sensus%20litteralis%20totius%20sacrae%20scripturae%3A%20in%20librum%20esther",
+        "author": "Giovanni Stefano Menochio",
+        "title": "Brevis explicatio sensus litteralis totius Sacrae Scripturae: in librum Esther",
+        "scope": "unreviewed",
+        "work_id": null,
+        "sources": [
+          "book_attributions"
+        ],
+        "names": [
+          [
+            "Giovanni Stefano Menochio",
+            "Brevis explicatio sensus litteralis totius Sacrae Scripturae: in librum Esther"
+          ]
+        ],
+        "disposition": "Menochio’s literal commentary, 1630 vol. I; three generic label variants await actual Esther leaf and complete English search."
+      },
+      {
+        "key": "lead:giovanni%20stefano%20menochio/brevis%20expositio%20sensus%20litteralis%20totius%20scripturae%3A%20in%20esther",
+        "author": "Giovanni Stefano Menochio",
+        "title": "Brevis expositio sensus litteralis totius Scripturae: In Esther",
+        "scope": "unreviewed",
+        "work_id": null,
+        "sources": [
+          "book_attributions"
+        ],
+        "names": [
+          [
+            "Giovanni Stefano Menochio",
+            "Brevis expositio sensus litteralis totius Scripturae: In Esther"
+          ]
+        ],
+        "disposition": "Menochio’s literal commentary, 1630 vol. I; three generic label variants await actual Esther leaf and complete English search."
+      },
+      {
+        "key": "lead:hugo%20grotius/annotationes%20ad%20vetus%20testamentum%3A%20ad%20librum%20esther",
+        "author": "Hugo Grotius",
+        "title": "Annotationes ad Vetus Testamentum: Ad librum Esther",
+        "scope": "unreviewed",
+        "work_id": null,
+        "sources": [
+          "book_attributions"
+        ],
+        "names": [
+          [
+            "Hugo Grotius",
+            "Annotationes ad Vetus Testamentum: Ad librum Esther"
+          ]
+        ],
+        "disposition": "Retain the existing historical/compiler lead and its existing unreviewed status. No positive Catholic author-standing evidence established for this candidate in the book-specific search."
+      },
+      {
+        "key": "lead:hugo%20grotius/annotationes%20in%20vetus%20testamentum%3A%20ad%20librum%20esther",
+        "author": "Hugo Grotius",
+        "title": "Annotationes in Vetus Testamentum: ad librum Esther",
+        "scope": "unreviewed",
+        "work_id": null,
+        "sources": [
+          "book_attributions"
+        ],
+        "names": [
+          [
+            "Hugo Grotius",
+            "Annotationes in Vetus Testamentum: ad librum Esther"
+          ]
+        ],
+        "disposition": "Retain the existing historical/compiler lead and its existing unreviewed status. No positive Catholic author-standing evidence established for this candidate in the book-specific search."
+      },
+      {
+        "key": "lead:jacobus%20tirinus/commentarius%20in%20sacram%20scripturam",
+        "author": "Jacobus Tirinus",
+        "title": "Commentarius in Sacram Scripturam",
+        "scope": "unreviewed",
+        "work_id": null,
+        "sources": [
+          "book_attributions"
+        ],
+        "names": [
+          [
+            "Jacobus Tirinus",
+            "Commentarius in Acta Apostolorum"
+          ],
+          [
+            "Jacobus Tirinus",
+            "Commentarius in Sacram Scripturam"
+          ],
+          [
+            "Jacobus Tirinus",
+            "Commentarius in Vetus et Novum Testamentum"
+          ]
+        ],
+        "disposition": "Locate original Latin vol. I, then verify its Esther section; variant general names do not establish further works."
+      },
+      {
+        "key": "lead:jacobus%20tirinus/commentarius%20in%20sacram%20scripturam%3A%20in%20librum%20esther",
+        "author": "Jacobus Tirinus",
+        "title": "Commentarius in Sacram Scripturam: in librum Esther",
+        "scope": "unreviewed",
+        "work_id": null,
+        "sources": [
+          "book_attributions"
+        ],
+        "names": [
+          [
+            "Jacobus Tirinus",
+            "Commentarius in Sacram Scripturam: in librum Esther"
+          ]
+        ],
+        "disposition": "Locate original Latin vol. I, then verify its Esther section; variant general names do not establish further works."
+      },
+      {
+        "key": "lead:jacobus%20tirinus/commentarius%20in%20vetus%20et%20novum%20testamentum%3A%20in%20librum%20esther",
+        "author": "Jacobus Tirinus",
+        "title": "Commentarius in Vetus et Novum Testamentum: In librum Esther",
+        "scope": "unreviewed",
+        "work_id": null,
+        "sources": [
+          "book_attributions"
+        ],
+        "names": [
+          [
+            "Jacobus Tirinus",
+            "Commentarius in Vetus et Novum Testamentum: In librum Esther"
+          ]
+        ],
+        "disposition": "Locate original Latin vol. I, then verify its Esther section; variant general names do not establish further works."
+      },
+      {
+        "key": "lead:johannes%20piscator/commentarii%20in%20omnes%20libros%20veteris%20testamenti%3A%20in%20librum%20esther",
+        "author": "Johannes Piscator",
+        "title": "Commentarii in omnes libros Veteris Testamenti: in librum Esther",
+        "scope": "unreviewed",
+        "work_id": null,
+        "sources": [
+          "book_attributions"
+        ],
+        "names": [
+          [
+            "Johannes Piscator",
+            "Commentarii in omnes libros Veteris Testamenti: in librum Esther"
+          ]
+        ],
+        "disposition": "Retain the existing historical/compiler lead and its existing unreviewed status. No positive Catholic author-standing evidence established for this candidate in the book-specific search."
+      },
+      {
+        "key": "lead:john%20gill/an%20exposition%20of%20the%20old%20testament%3A%20esther",
+        "author": "John Gill",
+        "title": "An Exposition of the Old Testament: Esther",
+        "scope": "unreviewed",
+        "work_id": null,
+        "sources": [
+          "book_attributions"
+        ],
+        "names": [
+          [
+            "John Gill",
+            "An Exposition of the Old Testament: Esther"
+          ]
+        ],
+        "disposition": "Retain the existing historical/compiler lead and its existing unreviewed status. No positive Catholic author-standing evidence established for this candidate in the book-specific search."
+      },
+      {
+        "key": "lead:john%20mayer/a%20commentary%20upon%20the%20whole%20bible%3A%20esther",
+        "author": "John Mayer",
+        "title": "A Commentary upon the Whole Bible: Esther",
+        "scope": "unreviewed",
+        "work_id": null,
+        "sources": [
+          "book_attributions"
+        ],
+        "names": [
+          [
+            "John Mayer",
+            "A Commentary upon the Whole Bible: Esther"
+          ]
+        ],
+        "disposition": "Retain the existing historical/compiler lead and its existing unreviewed status. No positive Catholic author-standing evidence established for this candidate in the book-specific search."
+      },
+      {
+        "key": "lead:john%20wesley/explanatory%20notes%20upon%20the%20old%20testament%3A%20esther",
+        "author": "John Wesley",
+        "title": "Explanatory Notes upon the Old Testament: Esther",
+        "scope": "unreviewed",
+        "work_id": null,
+        "sources": [
+          "book_attributions"
+        ],
+        "names": [
+          [
+            "John Wesley",
+            "Explanatory Notes upon the Old Testament: Esther"
+          ]
+        ],
+        "disposition": "Retain the existing historical/compiler lead and its existing unreviewed status. No positive Catholic author-standing evidence established for this candidate in the book-specific search."
+      },
+      {
+        "key": "lead:juan%20de%20mariana/scholia%20in%20vetus%20et%20novum%20testamentum",
+        "author": "Juan de Mariana",
+        "title": "Scholia in Vetus et Novum Testamentum",
+        "scope": "unreviewed",
+        "work_id": null,
+        "sources": [
+          "book_attributions"
+        ],
+        "names": [
+          [
+            "Juan de Mariana",
+            "Scholia in Vetus et Novum Testamentum"
+          ]
+        ],
+        "disposition": "Madrid 1619 collected scholia located. Exact Esther bounds and English coverage unverified."
+      },
+      {
+        "key": "lead:konrad%20pellikan/commentaria%20bibliorum%3A%20in%20librum%20esther",
+        "author": "Konrad Pellikan",
+        "title": "Commentaria Bibliorum: In librum Esther",
+        "scope": "unreviewed",
+        "work_id": null,
+        "sources": [
+          "book_attributions"
+        ],
+        "names": [
+          [
+            "Konrad Pellikan",
+            "Commentaria Bibliorum: In librum Esther"
+          ]
+        ],
+        "disposition": "Retain the existing historical/compiler lead and its existing unreviewed status. No positive Catholic author-standing evidence established for this candidate in the book-specific search."
+      },
+      {
+        "key": "lead:manuel%20de%20s%C3%A1/notationes%20in%20totam%20scripturam%20sacram",
+        "author": "Manuel de Sá",
+        "title": "Notationes in totam Scripturam Sacram",
+        "scope": "unreviewed",
+        "work_id": null,
+        "sources": [
+          "book_attributions"
+        ],
+        "names": [
+          [
+            "Manuel de Sá",
+            "Notationes in totam Scripturam Sacram"
+          ]
+        ],
+        "disposition": "Plantin 1598 general Notationes; the original historical record identifies the print, not exact Esther coverage."
+      },
+      {
+        "key": "lead:matthew%20henry/an%20exposition%20of%20the%20old%20and%20new%20testament%3A%20esther",
+        "author": "Matthew Henry",
+        "title": "An Exposition of the Old and New Testament: Esther",
+        "scope": "unreviewed",
+        "work_id": null,
+        "sources": [
+          "book_attributions"
+        ],
+        "names": [
+          [
+            "Matthew Henry",
+            "An Exposition of the Old and New Testament: Esther"
+          ]
+        ],
+        "disposition": "Retain the existing historical/compiler lead and its existing unreviewed status. No positive Catholic author-standing evidence established for this candidate in the book-specific search."
+      },
+      {
+        "key": "lead:matthew%20poole/annotations%20upon%20the%20holy%20bible%3A%20esther",
+        "author": "Matthew Poole",
+        "title": "Annotations upon the Holy Bible: Esther",
+        "scope": "unreviewed",
+        "work_id": null,
+        "sources": [
+          "book_attributions"
+        ],
+        "names": [
+          [
+            "Matthew Poole",
+            "Annotations upon the Holy Bible: Esther"
+          ]
+        ],
+        "disposition": "Retain the existing historical/compiler lead and its existing unreviewed status. No positive Catholic author-standing evidence established for this candidate in the book-specific search."
+      },
+      {
+        "key": "lead:medieval%20latin%20glossators/glossa%20ordinaria%20cum%20biblia%20latina",
+        "author": "Medieval Latin glossators",
+        "title": "Glossa ordinaria cum Biblia latina",
+        "scope": "unreviewed",
+        "work_id": null,
+        "sources": [
+          "witnesses"
+        ],
+        "names": [
+          [
+            "Medieval Latin glossators",
+            "Glossa ordinaria cum Biblia latina"
+          ]
+        ],
+        "disposition": "Witness-specific gloss at 24_marg506; preserve layer and attribution."
+      },
+      {
+        "key": "lead:nicolaus%20serarius/commentarii%20in%20libros%20tobiae%2C%20iudith%2C%20esther%2C%20machabaeorum",
+        "author": "Nicolaus Serarius",
+        "title": "Commentarii in libros Tobiae, Iudith, Esther, Machabaeorum",
+        "scope": "unreviewed",
+        "work_id": null,
+        "sources": [
+          "book_attributions"
+        ],
+        "names": [
+          [
+            "Nicolaus Serarius",
+            "Commentarii in libros Tobiae, Iudith, Esther, Machabaeorum"
+          ],
+          [
+            "Nicolaus Serarius",
+            "In sacros divinorum Bibliorum libros Tobiam, Iudith, Esther, Machabaeos commentarius"
+          ]
+        ],
+        "disposition": "Actual historical title in 1599 original; distinguish Serarius from Sánchez/a Lapide despite shared biblical volumes."
+      },
+      {
+        "key": "lead:nicolaus%20serarius/commentarii%20in%20tobiam%2C%20iudith%2C%20esther%2C%20machabaeos",
+        "author": "Nicolaus Serarius",
+        "title": "Commentarii in Tobiam, Iudith, Esther, Machabaeos",
+        "scope": "unreviewed",
+        "work_id": null,
+        "sources": [
+          "book_attributions"
+        ],
+        "names": [
+          [
+            "Nicolaus Serarius",
+            "Commentarii in Tobiam, Iudith, Esther, Machabaeos"
+          ]
+        ],
+        "disposition": "Actual historical title in 1599 original; distinguish Serarius from Sánchez/a Lapide despite shared biblical volumes."
+      },
+      {
+        "key": "lead:nicolaus%20serarius/in%20sacros%20divinorum%20bibliorum%20libros%20tobiam%2C%20judith%2C%20esther%2C%20machabaeos%20commentarius",
+        "author": "Nicolaus Serarius",
+        "title": "In sacros divinorum Bibliorum libros Tobiam, Judith, Esther, Machabaeos commentarius",
+        "scope": "unreviewed",
+        "work_id": null,
+        "sources": [
+          "book_attributions"
+        ],
+        "names": [
+          [
+            "Nicolaus Serarius",
+            "In sacros divinorum Bibliorum libros Tobiam, Judith, Esther, Machabaeos commentarius"
+          ]
+        ],
+        "disposition": "Actual historical title in 1599 original; distinguish Serarius from Sánchez/a Lapide despite shared biblical volumes."
+      },
+      {
+        "key": "lead:paulus%20cassel/das%20buch%20esther%3A%20ein%20beitrag%20zur%20geschichte%20des%20morgenlandes",
+        "author": "Paulus Cassel",
+        "title": "Das Buch Esther: ein Beitrag zur Geschichte des Morgenlandes",
+        "scope": "unreviewed",
+        "work_id": null,
+        "sources": [
+          "book_attributions"
+        ],
+        "names": [
+          [
+            "Paulus Cassel",
+            "Das Buch Esther: ein Beitrag zur Geschichte des Morgenlandes"
+          ]
+        ],
+        "disposition": "Retain the existing historical/compiler lead and its existing unreviewed status. No positive Catholic author-standing evidence established for this candidate in the book-specific search."
+      },
+      {
+        "key": "lead:peter%20comestor/historia%20scholastica",
+        "author": "Peter Comestor",
+        "title": "Historia Scholastica",
+        "scope": "unreviewed",
+        "work_id": null,
+        "sources": [
+          "book_attributions"
+        ],
+        "names": [
+          [
+            "Peter Comestor",
+            "Historia Scholastica"
+          ],
+          [
+            "Peter Comestor",
+            "Historia scholastica"
+          ],
+          [
+            "Peter Comestor",
+            "Historia scholastica: Liber Exodi"
+          ]
+        ],
+        "disposition": "Named historical Esther text follows other Persian historical narratives and Judith."
+      },
+      {
+        "key": "lead:peter%20comestor/historia%20scholastica%3A%20historia%20libri%20esther",
+        "author": "Peter Comestor",
+        "title": "Historia scholastica: Historia libri Esther",
+        "scope": "unreviewed",
+        "work_id": null,
+        "sources": [
+          "book_attributions"
+        ],
+        "names": [
+          [
+            "Peter Comestor",
+            "Historia scholastica: Historia libri Esther"
+          ]
+        ],
+        "disposition": "Named historical Esther text follows other Persian historical narratives and Judith."
+      },
+      {
+        "key": "lead:robert%20jamieson/a%20commentary%2C%20critical%20and%20explanatory%2C%20on%20the%20whole%20bible%3A%20esther",
+        "author": "Robert Jamieson",
+        "title": "A Commentary, Critical and Explanatory, on the Whole Bible: Esther",
+        "scope": "unreviewed",
+        "work_id": null,
+        "sources": [
+          "book_attributions"
+        ],
+        "names": [
+          [
+            "Robert Jamieson",
+            "A Commentary, Critical and Explanatory, on the Whole Bible: Esther"
+          ]
+        ],
+        "disposition": "Retain the existing historical/compiler lead and its existing unreviewed status. No positive Catholic author-standing evidence established for this candidate in the book-specific search."
+      },
+      {
+        "key": "lead:simon%20patrick/a%20commentary%20upon%20the%20historical%20books%20of%20the%20old%20testament%3A%20esther",
+        "author": "Simon Patrick",
+        "title": "A Commentary upon the Historical Books of the Old Testament: Esther",
+        "scope": "unreviewed",
+        "work_id": null,
+        "sources": [
+          "book_attributions"
+        ],
+        "names": [
+          [
+            "Simon Patrick",
+            "A Commentary upon the Historical Books of the Old Testament: Esther"
+          ]
+        ],
+        "disposition": "Retain the existing historical/compiler lead and its existing unreviewed status. No positive Catholic author-standing evidence established for this candidate in the book-specific search."
+      },
+      {
+        "key": "lead:thomas%20de%20vio%20cajetan/commentarii%20in%20omnes%20authenticos%20veteris%20testamenti%20historiales%20libros%3A%20in%20esther",
+        "author": "Thomas de Vio Cajetan",
+        "title": "Commentarii in omnes authenticos Veteris Testamenti historiales libros: In Esther",
+        "scope": "unreviewed",
+        "work_id": null,
+        "sources": [
+          "book_attributions"
+        ],
+        "names": [
+          [
+            "Thomas de Vio Cajetan",
+            "Commentarii in omnes authenticos Veteris Testamenti historiales libros: In Esther"
+          ]
+        ],
+        "disposition": "Original historic edition and final canon remark identified; first/last direct biblical readings require textual review."
+      },
+      {
+        "key": "lead:thomas%20de%20vio%20cajetan/in%20omnes%20authenticos%20veteris%20testamenti%20historiales%20libros%20commentarii",
+        "author": "Thomas de Vio Cajetan",
+        "title": "In omnes authenticos Veteris Testamenti historiales libros commentarii",
+        "scope": "unreviewed",
+        "work_id": null,
+        "sources": [
+          "book_attributions"
+        ],
+        "names": [
+          [
+            "Thomas de Vio Cajetan",
+            "In omnes authenticos Veteris Testamenti historiales libros commentarii"
+          ]
+        ],
+        "disposition": "Original historic edition and final canon remark identified; first/last direct biblical readings require textual review."
+      },
+      {
+        "key": "lead:thomas%20m%27crie/lectures%20on%20the%20book%20of%20esther",
+        "author": "Thomas M'Crie",
+        "title": "Lectures on the Book of Esther",
+        "scope": "unreviewed",
+        "work_id": null,
+        "sources": [
+          "book_attributions"
+        ],
+        "names": [
+          [
+            "Thomas M'Crie",
+            "Lectures on the Book of Esther"
+          ]
+        ],
+        "disposition": "Retain the existing historical/compiler lead and its existing unreviewed status. No positive Catholic author-standing evidence established for this candidate in the book-specific search."
+      },
+      {
+        "key": "lead:thomas%20scott/the%20holy%20bible%20with%20explanatory%20notes%20and%20practical%20observations%3A%20esther",
+        "author": "Thomas Scott",
+        "title": "The Holy Bible with Explanatory Notes and Practical Observations: Esther",
+        "scope": "unreviewed",
+        "work_id": null,
+        "sources": [
+          "book_attributions"
+        ],
+        "names": [
+          [
+            "Thomas Scott",
+            "The Holy Bible with Explanatory Notes and Practical Observations: Esther"
+          ]
+        ],
+        "disposition": "Retain the existing historical/compiler lead and its existing unreviewed status. No positive Catholic author-standing evidence established for this candidate in the book-specific search."
+      },
+      {
+        "key": "lead:walafrid%20strabo%20%28attributed%29/glossa%20ordinaria%2C%20in%20librum%20esther",
+        "author": "Walafrid Strabo (attributed)",
+        "title": "Glossa ordinaria, in librum Esther",
+        "scope": "unreviewed",
+        "work_id": null,
+        "sources": [
+          "book_attributions"
+        ],
+        "names": [
+          [
+            "Walafrid Strabo (attributed)",
+            "Glossa ordinaria, in librum Esther"
+          ]
+        ],
+        "disposition": "Traditional attribution remains provisional; use actual gloss witness."
+      },
+      {
+        "key": "work.ambrose.de-ioseph",
+        "author": "Ambrose of Milan",
+        "title": "De Ioseph",
+        "scope": "eligible",
+        "work_id": "work.ambrose.de-ioseph",
+        "sources": [
+          "admitted_passages"
+        ],
+        "names": [
+          [
+            "Ambrose of Milan",
+            "De Ioseph"
+          ]
+        ],
+        "disposition": "Bilingual registered De Ioseph §35 on 7:10. Unchanged."
+      }
+    ],
+    "registered_passages": [
+      {
+        "passage_id": "passage.ambrose.de-ioseph.2026-sophia-scriptura-claude.35",
+        "work_id": "work.ambrose.de-ioseph",
+        "work_alias": {
+          "author": "Ambrose of Milan",
+          "work": "De Ioseph"
+        },
+        "numbering": "vulgate",
+        "extent": {
+          "token": "1Kings",
+          "first_chapter": 21,
+          "first_verse": 7,
+          "last_chapter": 21,
+          "last_verse": 7
+        },
+        "additional_extents": [
+          {
+            "token": "1Kings",
+            "first_chapter": 22,
+            "first_verse": 9,
+            "last_chapter": 22,
+            "last_verse": 10
+          },
+          {
+            "token": "1Kings",
+            "first_chapter": 22,
+            "first_verse": 18,
+            "last_chapter": 22,
+            "last_verse": 18
+          },
+          {
+            "token": "Esth",
+            "first_chapter": 7,
+            "first_verse": 10,
+            "last_chapter": 7,
+            "last_verse": 10
+          }
+        ],
+        "basis": "Claude’s published English translation, aligned to the checked original. The publisher and the verified Latin have matching bounds. Schenkl, CSEL 32.2, chapter 6, §35, p. 97, beginning at 97.12. Ambrose develops two further examples of perilous royal service, Doeg reporting against the priests and Haman suffering punishment. https://sophiascriptura.com/fathers/ambrose-ioseph/30/#p-35"
+      },
+      {
+        "passage_id": "passage.rabanus-maurus.expositio-in-librum-esther.2026-10-12-migne-pl109-wikisource.assuerus-regnum",
+        "work_id": "work.rabanus-maurus.expositio-in-librum-esther",
+        "work_alias": {
+          "author": "Rabanus Maurus",
+          "work": "Expositio in librum Esther"
+        },
+        "text_date": 830,
+        "text_date_basis": "The dedication to Empress Judith is dated to late 830 or early 831 by Mayke de Jong, ‘Exegesis for an Empress’, Medieval Transformations (2001), pp. 79–80. The early Geneva manuscript is dated around 830 (https://www.e-codices.ch/en/list/one/bge/lat0022). The older c. 834 date survives in Columbia’s Epistolae (https://epistolae.ctl.columbia.edu/letter/988.html). The first year of the approximate range supplies the sorting key. Three existing research bindings pin the undated work’s artifact fingerprint.",
+        "numbering": "vulgate",
+        "extent": {
+          "token": "Esth",
+          "first_chapter": 1,
+          "first_verse": 1,
+          "last_chapter": 1,
+          "last_verse": 2
+        },
+        "basis": "The first lemma of caput I covers the 127 provinces and the enthroned king. Rabanus compares the king’s proposed historical identities. The following lemma begins the discussion of Susa separately. The preface excludes the appended Greek additions from this Latin commentary."
+      },
+      {
+        "passage_id": "passage.ambrose.de-ioseph.2014-leipzig-schenkl-csel-32-2.35",
+        "work_id": "work.ambrose.de-ioseph",
+        "work_alias": {
+          "author": "Ambrose of Milan",
+          "work": "De Ioseph"
+        },
+        "numbering": "vulgate",
+        "extent": {
+          "token": "1Kings",
+          "first_chapter": 21,
+          "first_verse": 7,
+          "last_chapter": 21,
+          "last_verse": 7
+        },
+        "additional_extents": [
+          {
+            "token": "1Kings",
+            "first_chapter": 22,
+            "first_verse": 9,
+            "last_chapter": 22,
+            "last_verse": 10
+          },
+          {
+            "token": "1Kings",
+            "first_chapter": 22,
+            "first_verse": 18,
+            "last_chapter": 22,
+            "last_verse": 18
+          },
+          {
+            "token": "Esth",
+            "first_chapter": 7,
+            "first_verse": 10,
+            "last_chapter": 7,
+            "last_verse": 10
+          }
+        ],
+        "basis": "Schenkl, CSEL 32.2, chapter 6, §35, p. 97, beginning at 97.12. Ambrose develops two further examples of perilous royal service, Doeg reporting against the priests and Haman suffering punishment.",
+        "english_versions": [
+          {
+            "passage_id": "passage.ambrose.de-ioseph.2026-sophia-scriptura-claude.35",
+            "coverage": "whole",
+            "basis": "The English renders the complete printed §35 of De Ioseph from Schenkl, CSEL 32.2. The publisher and the verified Latin have matching bounds. https://sophiascriptura.com/fathers/ambrose-ioseph/30/#p-35"
+          }
+        ]
+      }
+    ]
+  },
+  "addition_controls": {
+    "scope": "Documentary section-level concordance of the actual local Latin and running Greek, with Brenton physical TSV data rows counted from one after its header. NETS/Hanhart compares OG and Alpha, which is not a registered second Swete member. These rows create no new exact or active canonical, native or English links.",
+    "swete_member": "tlg0527.tlg019.1st1K-grc1",
+    "nets_sha256": "67a7f6c0589ff62a7baee01a9b50f12f4567e5c578376baa2c8557e5de05969e",
+    "rows": [
+      {
+        "label": "A",
+        "content": "Dream and the eunuchs’ conspiracy",
+        "canonical": [
+          [
+            11,
+            2,
+            12
+          ],
+          [
+            12,
+            1,
+            6
+          ]
+        ],
+        "swete_native": "prologue 1–17",
+        "swete_ordinals": [
+          2,
+          18
+        ],
+        "brenton_source_rows": [
+          1,
+          17
+        ],
+        "greek_comparison": "NETS p. 426, separate OG and Alpha columns before the reign narrative.",
+        "boundary": "11:1 is a displaced closing colophon. Brenton repeats 1:1 for these 17 rows and also for the following ordinary narrative in row 18. The registered exact range only covers the first eleven Greek verses."
+      },
+      {
+        "label": "B",
+        "content": "First royal decree ordering destruction",
+        "canonical": [
+          [
+            13,
+            1,
+            7
+          ]
+        ],
+        "swete_native": "3:1a–7a",
+        "swete_ordinals": [
+          77,
+          83
+        ],
+        "brenton_source_rows": [
+          76,
+          82
+        ],
+        "greek_comparison": "NETS p. 430 prints the two corresponding declarations, OG B and Alpha’s separate numeration opening at 14(1).",
+        "boundary": "In Brenton the seven decree rows share 3:13 with the narrative dispatch in row 75."
+      },
+      {
+        "label": "C",
+        "content": "Prayers of Mordecai and Esther",
+        "canonical": [
+          [
+            13,
+            8,
+            18
+          ],
+          [
+            14,
+            1,
+            19
+          ]
+        ],
+        "swete_native": "4:1a–30a",
+        "swete_ordinals": [
+          102,
+          131
+        ],
+        "brenton_source_rows": [
+          101,
+          124
+        ],
+        "greek_comparison": "NETS pp. 431–433. OG C.12 and the parallel Alpha at 18(12) introduce Esther’s own prayer.",
+        "boundary": "Swete 4:1a–11a is Mordecai’s portion and communal cry; Esther’s starts 4:12a, ordinal 113. Brenton repeats 4:17 and its divisions differ."
+      },
+      {
+        "label": "D",
+        "content": "Esther’s fear and appearance before the king",
+        "canonical": [
+          [
+            15,
+            4,
+            19
+          ]
+        ],
+        "swete_native": "4:1b–16b",
+        "swete_ordinals": [
+          132,
+          147
+        ],
+        "brenton_source_rows": [
+          125,
+          134
+        ],
+        "greek_comparison": "NETS pp. 433–434, marked OG D and aligned within Alpha’s approach to the king.",
+        "boundary": "Latin 15:1–3 belongs with Mordecai’s earlier instruction to Esther. Swete next gives 5:3. Brenton uses repeated 5:1 and 5:2 labels for the extended court appearance."
+      },
+      {
+        "label": "E",
+        "content": "Second royal decree protecting the Jews",
+        "canonical": [
+          [
+            16,
+            1,
+            24
+          ]
+        ],
+        "swete_native": "8:1a–24a",
+        "swete_ordinals": [
+          195,
+          218
+        ],
+        "brenton_source_rows": [
+          183,
+          203
+        ],
+        "greek_comparison": "NETS pp. 436–437, two texts of the royal counterdecree.",
+        "boundary": "Brenton’s decree rows share 8:12 with the preceding narrative date in row 182."
+      },
+      {
+        "label": "F",
+        "content": "Interpretation of the dream and festival",
+        "canonical": [
+          [
+            10,
+            4,
+            13
+          ]
+        ],
+        "swete_native": "10:1–10",
+        "swete_ordinals": [
+          257,
+          266
+        ],
+        "brenton_source_rows": [
+          242,
+          251
+        ],
+        "greek_comparison": "NETS p. 440, both OG and Alpha resolve the dream and festival.",
+        "boundary": "Swete labels the preceding ordinary narrative 10:1a–3a (ordinals 254–256); Brenton’s entire closing group uses 10:3. The OG colophon follows separately."
+      },
+      {
+        "label": "F-colophon",
+        "content": "Ptolemy, Cleopatra, Dositheus and the translation",
+        "canonical": [
+          [
+            11,
+            1,
+            1
+          ]
+        ],
+        "swete_native": "10:11",
+        "swete_ordinals": [
+          267,
+          267
+        ],
+        "brenton_source_rows": [
+          252,
+          252
+        ],
+        "greek_comparison": "NETS p. 440: OG F.11 in the left column after the festival; no parallel closing paragraph in the Alpha column.",
+        "boundary": "This unit precedes the dream in the Clementine appendix, follows its interpretation in the Greek, and is not evidence for an Alpha colophon."
+      },
+      {
+        "label": "4:8 expansion",
+        "content": "Mordecai’s instructions to recall Esther’s upbringing and petition for the people",
+        "canonical": [
+          [
+            15,
+            1,
+            3
+          ]
+        ],
+        "swete_native": "4:8, latter part",
+        "swete_ordinals": [
+          92,
+          92
+        ],
+        "brenton_source_rows": null,
+        "greek_comparison": "The OG and Alpha renderings of the instructions to the queen are printed alongside the wider exchange in NETS p. 431. The stated native anchor identifies only held Swete.",
+        "boundary": "The longer Greek row includes the letter copy and request also represented in ordinary 4:8. Its latter clauses recall her upbringing and tell her to call on the Lord. Latin 15:1 is introductory. Do not treat its whole row as exact, or fold this unit into D."
+      }
+    ]
+  },
+  "reconciliations": [
+    "The local Latin ends the main Hebrew narrative at 10:3. The appendix reorders the Greek into F with its colophon, A, B, C, Mordecai’s added instructions to Esther, D and E. The two Greek recensions both transmit six additions with textual differences, but the NETS Alpha concludes without the OG translators’ colophon.",
+    "Existing exact Swete/Clementine ranges cover ordinary 1:1, 1:2 and Greek prologue 1–11 = Clementine 11:2–12. The additional section-level relationships and Brenton’s repeated labels are discovery controls and cannot expand these ranges without separate review.",
+    "Three existing source passages represent two works and two interpretations. Earlier chapter four votes marked numbering-unresolved retain that status. Rabanus declines to expound the appended Greek continuously, while Rupert, Origen and a Lapide explicitly discuss identifiable material from it.",
+    "Latin and English have different publication boundaries. Wyetzner, the Scriptorium anthology, Cerone’s partial selections and Epistolae’s dedicatory letter have separate extents and rights. HCF provides an ISBN notice rather than another English expression.",
+    "Historical Jewish narratives, medieval compiler attributions, modern non-Catholic Bible commentary and denominationally unverified leads remain independently qualified. Historical Catholic affiliation, public access or a catalogue title alone does not admit any verse."
+  ],
+  "bound": "Discovery only. Preserve the three registered passages, all existing verse/nativity controls, translation decisions and receipts."
+}

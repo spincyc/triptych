@@ -40,7 +40,7 @@ concerns the 2008 state, the controlling evidence is named in the third column.
 
 | Item | Identity | How this study reached it |
 | --- | --- | --- |
-| Justin | *First Apology* 65–67, ANF vol. 1, Buffalo 1887, Dods–Reith | Existing registered edition with facsimile and OCR witnesses and verified passages. |
+| Justin | *First Apology* 65–67, ANF vol. 1, Buffalo 1887, Marcus Dods | Existing registered edition with facsimile and OCR witnesses and verified passages. |
 | Verona Latin anaphora | Hauler, *Didascaliae apostolorum fragmenta Veronensia Latina*, Leipzig: Teubner, 1900, pp. 106–107 | Page images (leaves 126–127 of IA item `didascaliaeapos00haulgoog`) read 2026-07-25. New work, edition, two artifacts, two verified passages. |
 | Ambrose / *De sacramentis* | *De sacramentis* IV, 5, 21–23 and IV, 6, 26–27, in *PL* XVI (Paris: Garnier and Migne's successors, 1880), coll. 462–464 | Page images (leaves 235–236 of IA item `patrologiaecur16mign`) read 2026-07-25; the imprint year read on the volume title page (leaf 5). New work, edition, two artifacts, two verified passages. |
 

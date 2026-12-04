@@ -36,12 +36,26 @@ class HeldCorpusAuditTests(unittest.TestCase):
         self.temp = tempfile.TemporaryDirectory(dir=scratch)
         self.addCleanup(self.temp.cleanup)
         self.root = Path(self.temp.name)
+        native_catalogue = patch.object(audit._septuagint, "Catalogue")
+        self.native_reviews = native_catalogue.start().return_value.native_reviews_by_passage
+        self.native_reviews.return_value = {}
+        self.addCleanup(native_catalogue.stop)
 
     def manifest(self, name, kind, body=""):
         path = self.root / "src/sources/works/test/work" / f"{name}.toml"
         path.parent.mkdir(parents=True, exist_ok=True)
         path.write_text(f'id = "{name}"\nrecord_type = "{kind}"\n{body}')
         return path
+
+    def test_artifact_toml_can_be_source_data(self):
+        directory = self.root / "src/sources/works/test/work/editions/latin/artifacts/concordance"
+        directory.mkdir(parents=True)
+        (directory / "artifact.toml").write_text('id = "a"\nrecord_type = "artifact"\n')
+        (directory / "concordance.toml").write_text('[[correspondences]]\nlatin_chapter = "1"\n')
+        rows, records, errors = audit.inventory(self.root)
+        self.assertEqual(errors, [])
+        self.assertEqual(list(records), ["a"])
+        self.assertEqual(len(rows), 1)
 
     def test_inventory_keeps_malformed_and_duplicate_manifests(self):
         self.manifest("w", "work")
@@ -111,6 +125,35 @@ class HeldCorpusAuditTests(unittest.TestCase):
                 lost = audit.report(self.root)
                 self.assertTrue(any("reviewed direct commentary has no canonical fragment edge" in error for error in lost["errors"]))
                 self.assertFalse(any(error.startswith("parallel:") for error in lost["errors"]))
+            import hashlib
+            source = self.root / "src/sources/works/test/work/unmapped.toml"
+            self.native_reviews.return_value = {"unmapped": {
+                "passage_id": "unmapped", "work_id": "container", "edition_id": "e",
+                "passage_sha256": hashlib.sha256(source.read_bytes()).hexdigest(),
+                "addresses": [{"member": "Greek", "ordinal": 4, "evidence": "apparatus"}],
+            }}
+            native = audit.report(self.root)
+            self.assertEqual(native["status"], "ok", native["errors"])
+            self.assertEqual(native["totals"]["native_only_passages"], 1)
+            self.assertEqual(native["totals"]["verses_with_fragments"], first["totals"]["verses_with_fragments"])
+            self.assertEqual(native["books"], first["books"])
+            admitted = next(p for p in native["passages"] if p["passage_id"] == "unmapped")
+            self.assertEqual(admitted["index_state"], "native-indexed")
+            self.assertEqual(admitted["scripture_applicability"], "direct-commentary")
+            self.assertEqual(admitted["native_review"]["addresses"][0]["evidence"], "apparatus")
+            self.assertNotIn("extent", admitted)
+            edges["fragments"].append({**edges["fragments"][0], "passage_id": "unmapped",
+                                       "work_id": "container"})
+            mixed = audit.report(self.root)
+            self.assertEqual(mixed["status"], "ok", mixed["errors"])
+            self.assertEqual(mixed["totals"]["native_only_passages"], 0)
+            self.assertEqual(mixed["totals"]["verses_with_fragments"], first["totals"]["verses_with_fragments"])
+            dual = next(p for p in mixed["passages"] if p["passage_id"] == "unmapped")
+            self.assertEqual(dual["index_state"], "indexed")
+            self.assertIn("extent", dual)
+            self.assertIn("native_review", dual)
+            edges["fragments"].pop()
+            self.native_reviews.return_value = {}
             edges["fragments"].append({"broken": "edge"})
             broken = audit.report(self.root)
             self.assertEqual(broken["totals"]["passages"], 3)

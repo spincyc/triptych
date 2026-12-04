@@ -1,0 +1,1509 @@
+{
+  "schema": "triptych-commentary-acquisition/v1",
+  "audited_on": "2026-12-03",
+  "subject": "Ruth whole-work catalogue discovery",
+  "selection": "Reviewed every pre-audit Ruth work key. This search includes identifiable manuscripts, historical and modern editions, a papal catechesis and verified passages in works on other subjects.",
+  "catalogues": [
+    {
+      "id": "sc-2025",
+      "title": "Institut des Sources Chrétiennes and Éditions du Cerf, Liste des publications",
+      "url": "https://sourceschretiennes.org/sites/default/files/documents/sc_liste_numerique_13.pdf",
+      "checked_on": "2026-12-03",
+      "query": "Search the numerical catalogue for Ruth, then check SC 533 in the publisher listing and in its printed title page and contents.",
+      "edition": "March 2025 numerical catalogue",
+      "sha256": "8e4ac38d96da15c9810d4a7825c837652106ba0f2f2e18507603bb5c6445b0aa"
+    },
+    {
+      "id": "leipzig-csel",
+      "title": "Open Greek and Latin, Leipzig CSEL digital work catalogue",
+      "url": "https://github.com/OpenGreekAndLatin/csel-dev/tree/2813e3a52b4206df0324299e5110e5bd0d95cee4/data",
+      "checked_on": "2026-12-03",
+      "query": "Search the Latin work-title catalogue for Ruth, viduitat, viduis, Heptateu and Octateu. Verify the separately identified Augustine moral treatise and the biblical limits of the Heptateuch.",
+      "edition": "csel-dev Git tree 2813e3a52b4206df0324299e5110e5bd0d95cee4",
+      "tree_sha": "2813e3a52b4206df0324299e5110e5bd0d95cee4",
+      "matched_titles": [
+        {
+          "urn": "urn:cts:latinLit:stoa0040.stoa029",
+          "title": "Contra Mendacium",
+          "catalogue": "https://github.com/OpenGreekAndLatin/csel-dev/tree/2813e3a52b4206df0324299e5110e5bd0d95cee4/data/stoa0040/stoa029/__cts__.xml"
+        },
+        {
+          "urn": "urn:cts:latinLit:stoa0040.stoa050",
+          "title": "De Mendacio",
+          "catalogue": "https://github.com/OpenGreekAndLatin/csel-dev/tree/2813e3a52b4206df0324299e5110e5bd0d95cee4/data/stoa0040/stoa050/__cts__.xml"
+        },
+        {
+          "urn": "urn:cts:latinLit:stoa0040.stoa070",
+          "title": "Locutiones in Heptateuchum",
+          "catalogue": "https://github.com/OpenGreekAndLatin/csel-dev/tree/2813e3a52b4206df0324299e5110e5bd0d95cee4/data/stoa0040/stoa070/__cts__.xml"
+        },
+        {
+          "urn": "urn:cts:latinLit:stoa0040.stoa074",
+          "title": "Quaestiones in Heptateuchum",
+          "catalogue": "https://github.com/OpenGreekAndLatin/csel-dev/tree/2813e3a52b4206df0324299e5110e5bd0d95cee4/data/stoa0040/stoa074/__cts__.xml"
+        },
+        {
+          "urn": "urn:cts:latinLit:stoa0104c.stoa001",
+          "title": "Heptateuchos",
+          "catalogue": "https://github.com/OpenGreekAndLatin/csel-dev/tree/2813e3a52b4206df0324299e5110e5bd0d95cee4/data/stoa0104c/stoa001/__cts__.xml"
+        }
+      ]
+    },
+    {
+      "id": "bnf-raban",
+      "title": "Bibliothèque nationale de France, Archives et manuscrits",
+      "edition": "Latin 2427, fols. 184vb–195vb",
+      "url": "https://archivesetmanuscrits.bnf.fr/ark:/12148/cc60248v",
+      "query": "Inspect the contents table, the final surviving chapter and the loss of a leaf. The catalogue identifies Ruth independently of the preceding Judges commentary.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "gallica-raban",
+      "title": "Bibliothèque nationale de France, Gallica",
+      "edition": "Paris, BnF, Latin 2427, manuscript facsimile",
+      "url": "https://gallica.bnf.fr/ark:/12148/btv1b105420753",
+      "query": "Identify the digital witness linked to the manuscript description. Use the latter for the lacuna in chapter XV.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sc-ruth",
+      "title": "Éditions du Cerf, Deux commentaires sur le livre de Ruth",
+      "edition": "SC 533, Paris, 2009",
+      "url": "https://www.editionsducerf.fr/librairie/sc-533-deux-commentaire-sur-le-livre-de-ruth/",
+      "query": "Compare the different authorship and interpretive scope of the two exegetical works published together.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sc-contents",
+      "title": "ETH Bibliothek, scan of the title page and contents",
+      "edition": "SC 533, ISBN 978-2-204-09181-7",
+      "url": "https://toc.library.ethz.ch/objects/pdf/z01_978-2-204-09181-7_01.pdf",
+      "query": "Check printed credits to G. Colvener, I. M. Douglas and Pierre Monat. The two distinct texts and translations start on pp. 29 and 163.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "douglas",
+      "title": "Biblindex, Expositio in libro Ruth",
+      "edition": "I. M. Douglas, Sacris Erudiri 22",
+      "url": "https://www.biblindex.org/en/work-editions/expositio-in-libro-ruth/sacris-erudiri-22-2",
+      "query": "Identify the independent Latin edition of the Claudius work underlying its later republication.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "celada-granada",
+      "title": "Universidad de Granada, Catálogo de la Biblioteca Universitaria",
+      "edition": "Lyon, Pierre Rigaud and Antoine Jullieron, 1651",
+      "url": "https://granatensis.ugr.es/permalink/34CBUA_UGR/1p2iirq/alma991008976579704990",
+      "query": "Find Celada’s literal and moral commentary on Ruth, its two appendices and the digital holding.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "celada-bvmc",
+      "title": "Biblioteca Virtual Miguel de Cervantes, historical book record",
+      "edition": "Lyon, 1651, Universidad de Granada copy",
+      "url": "https://www.cervantesvirtual.com/obra/rp-didaci-de-celada-in-rutham-commentarii-litterales-et-morales-cum-duplici-tractatu-appendice-altero-de-boozi-convivio-mystico-id-est-eucharistico-altero-de-ruth-figurata-in-quo-1210073/",
+      "query": "Compare the title, authorship, imprint and copy description, including the two separate appended texts.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "theodoret-gr",
+      "title": "University of the Aegean, Greek text of Theodoret of Cyrrhus",
+      "edition": "Quaestiones in Octateuchum, Greek electronic text, pp. 114–117",
+      "url": "https://www.matia.gr/pisth/pdf/pg_migne/Theodoretus_of_Cyrrhus_PG_80-84/Quaestiones_in_Octateuchum.pdf#page=114",
+      "query": "Read the two questions under the Ruth heading and distinguish their prose from the preceding questions on Judges.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "theodoret-en",
+      "title": "Catholic University of America Press, The Questions on the Octateuch, Volume 2",
+      "edition": "Library of Early Christianity, ISBN 9780813215013",
+      "url": "https://www.cuapress.org/9780813215013/questions-on-the-octateuch/",
+      "query": "Verify the volume’s actual book scope and English translator Robert C. Hill.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "amb-widows",
+      "title": "Ambrose, Concerning Widows, NPNF second series X",
+      "edition": "Historical English edition, chapter VI, section 33",
+      "url": "https://www.newadvent.org/fathers/3408.htm",
+      "query": "Read the connected illustration of Naomi, Ruth and gleaning; distinguish its location from the treatment of Judith that follows.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "amb-faith",
+      "title": "Ambrose, Exposition of the Christian Faith, NPNF second series X",
+      "edition": "Historical English edition, book III, chapter X, sections 69–72",
+      "url": "https://www.newadvent.org/fathers/34043.htm",
+      "query": "Read the sandal and marriage interpretation, including the separate Moses and Joshua comparisons.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "chrys",
+      "title": "John Chrysostom, Homily III on Matthew, NPNF first series X",
+      "edition": "Historical English edition, homily III, section 5",
+      "url": "https://www.newadvent.org/fathers/200103.htm",
+      "query": "Read the Ruth and Boaz interpretation within the genealogy sermon; distinguish the other women in the same genealogy.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "aug-widows",
+      "title": "Augustine, Of the Good of Widowhood, NPNF first series III",
+      "edition": "Historical English edition, sections 5 and 10",
+      "url": "https://www.newadvent.org/fathers/1311.htm",
+      "query": "Read the sustained comparison between Ruth, seeking another husband for offspring, and Anna in Luke.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "aug-latin",
+      "title": "University of Leipzig, CSEL digital text, De bono viduitatis",
+      "edition": "stoa0040.stoa035a.opp-lat1, csel-dev 2813e3a",
+      "url": "https://raw.githubusercontent.com/OpenGreekAndLatin/csel-dev/2813e3a52b4206df0324299e5110e5bd0d95cee4/data/stoa0040/stoa035a/stoa0040.stoa035a.opp-lat1.xml",
+      "query": "Identify Augustine’s Latin expression independently of the Ambrosian widowhood treatise and Augustine’s other moral treatises.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "francis",
+      "title": "Holy See, Pope Francis, General Audience, Wednesday 27 April 2022",
+      "edition": "Catechesis on Old Age 7, English edition",
+      "url": "https://www.vatican.va/content/francesco/en/audiences/2022/documents/20220427-udienza-generale.html",
+      "query": "Read the principal catechesis on Naomi and Ruth, separately from the short summaries and greetings that follow.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "theodoret-title",
+      "title": "Catholic University of America Press, digitized title pages and contents",
+      "edition": "The Questions on the Octateuch II, The Library of Early Christianity",
+      "url": "https://toc.library.ethz.ch/objects/pdf/z01_978-0-8132-1498-6_01.pdf#page=3",
+      "checked_on": "2026-12-03",
+      "query": "Identify the work-specific credits directly on the title page. John F. Petruccione revised the Greek text; Robert C. Hill translated into English and supplied introduction and commentary."
+    }
+  ],
+  "catalogue_leads": [
+    {
+      "token": "Ruth",
+      "author": "Rabanus Maurus",
+      "title": "Commentarius in librum Ruth",
+      "aliases": [
+        "Commentarium in Ruth"
+      ],
+      "bibliographic_locator": "PL 108, cols. 1199–1224; Paris, BnF, Latin 2427, fols. 184vb–195vb; SC 533, first constituent.",
+      "coverage_basis": "This is a continuous Ruth commentary. The manuscript’s capitula list sixteen chapters through the genealogy; its surviving prose ends in chapter XV (PL 108, 1222A).",
+      "identity_limit": "The separate queue title that names Judges and Ruth may represent a container. The final manuscript leaf is missing. The catalogue’s chapter list cannot recover the missing text.",
+      "rights_limit": "The historical work is public domain in the US. Check transcription and facsimile terms separately when selecting a source.",
+      "next_action": "Acquire a full early printing, check chapter XV through XVI against the incomplete manuscript and record the boundaries of all sixteen chapters.",
+      "source_ids": [
+        "sc-2025",
+        "bnf-raban",
+        "gallica-raban",
+        "sc-ruth",
+        "sc-contents"
+      ]
+    },
+    {
+      "token": "Ruth",
+      "author": "Claudius of Turin",
+      "title": "Expositio in libro Ruth",
+      "aliases": [
+        "Commentarius in Ruth"
+      ],
+      "bibliographic_locator": "Sacris Erudiri 22, I. M. Douglas; SC 533, second constituent, text and translation from p. 163; scriptural index begins p. 185.",
+      "coverage_basis": "The publisher and print contents identify a second, selective and polemical treatment of Ruth, by Claudius.",
+      "identity_limit": "This is a distinct work from the preceding Rabanus commentary. Project eligibility and the manuscript basis for a redistributable original remain to be reviewed.",
+      "rights_limit": "The medieval original is public domain in the US. No reproduction rights were established here for Douglas’s edition or the modern French translation.",
+      "next_action": "Review author standing and locate the manuscript or a reusable edition. Enumerate the selective treatments before assigning any verse.",
+      "source_ids": [
+        "sc-2025",
+        "sc-ruth",
+        "sc-contents",
+        "douglas"
+      ]
+    },
+    {
+      "token": "Ruth",
+      "author": "Diego de Celada",
+      "title": "In Rutham commentarii litterales et morales",
+      "aliases": [
+        "In Rutham"
+      ],
+      "bibliographic_locator": "Lyon, Pierre Rigaud and Antoine Jullieron, 1651; Granada historic collection, alma991008976579704990.",
+      "coverage_basis": "The book title and descriptions identify an extensive literal and moral exposition of Ruth, with two further named treatises, on Boaz’s feast and on Ruth as a figure of Mary.",
+      "identity_limit": "The two appendices and the five indices require their own boundaries. The catalogue establishes subject and edition, without certifying the completeness of a digital copy.",
+      "rights_limit": "The historical work is public domain in the US. Check transcription and facsimile terms separately when selecting a source.",
+      "next_action": "Locate and inventory the principal commentary by Bible chapter, then record each appendix independently and verify the final printed gathering.",
+      "source_ids": [
+        "celada-granada",
+        "celada-bvmc"
+      ]
+    },
+    {
+      "token": "Ruth",
+      "author": "Theodoret of Cyrus",
+      "title": "The Questions on the Octateuch",
+      "aliases": [
+        "Quaestiones in Octateuchum",
+        "Quaestiones in Ruth"
+      ],
+      "bibliographic_locator": "Greek, Quaestiones in Ruth I–II at the end of the Octateuch; Robert C. Hill, Questions on the Octateuch, vol. 2.",
+      "coverage_basis": "Question I explains the inclusion of the story and quotes Ruth’s pledge to Naomi. Question II interprets the marriage to Boaz, the blessing and the descent to David.",
+      "identity_limit": "The pre-existing independent label Quaestiones in Ruth can designate this constituent. Preserve both observed keys pending durable identity resolution.",
+      "rights_limit": "The ancient Greek and the old printed edition are public domain in the US. The contemporary English translation requires independent permission.",
+      "next_action": "Collate both Greek question bodies against the historical printing, check the last page and identify an eligible and reusable English translation if one exists.",
+      "source_ids": [
+        "theodoret-gr",
+        "theodoret-en",
+        "theodoret-title"
+      ]
+    },
+    {
+      "token": "Ruth",
+      "author": "Ambrose of Milan",
+      "title": "De viduis",
+      "aliases": [
+        "Concerning Widows"
+      ],
+      "bibliographic_locator": "Chapter VI, section 33, on Naomi’s support in widowhood.",
+      "coverage_basis": "Ambrose uses Ruth’s decision to stay with Naomi and her gleaning for her mother-in-law in a moral exposition of widowhood; compare Ruth 1:16 and 2:2.",
+      "identity_limit": "The existing Ruth admissions in Ambrose’s commentary on Luke belong to a different work.",
+      "rights_limit": "The historical NPNF printing is public domain in the US. Establish translator and printing from title pages and use the printing to verify any digital text.",
+      "next_action": "Check complete section 33 in the historical English and Latin editions, then delimit the specific narrative episodes.",
+      "source_ids": [
+        "amb-widows"
+      ],
+      "work_id": "work.ambrose.de-viduis"
+    },
+    {
+      "token": "Ruth",
+      "author": "Ambrose of Milan",
+      "title": "De fide",
+      "aliases": [
+        "On the Christian Faith"
+      ],
+      "bibliographic_locator": "Book III, chapter X, sections 69–72, on the Baptist’s reference to the sandal.",
+      "coverage_basis": "Ambrose develops an interpretation of the kinsman, the sandal, the marriage and the gleaning, with the Church as the bride.",
+      "identity_limit": "Ambrose describes Ruth taking off the sandal; the Clementine/Douay wording of Ruth 4:7–8 has the kinsman remove his shoe. Distinguish the levirate comparison in Deuteronomy 25 from the text of Ruth.",
+      "rights_limit": "The historical NPNF printing is public domain in the US. Establish translator and printing from title pages and use the printing to verify any digital text.",
+      "next_action": "Check the historical Latin and English throughout III.10.69–72 and bind the parts that actually interpret Ruth.",
+      "source_ids": [
+        "amb-faith"
+      ],
+      "work_id": "work.ambrose.de-fide"
+    },
+    {
+      "token": "Ruth",
+      "author": "John Chrysostom",
+      "title": "Homiliae in Matthaeum",
+      "aliases": [
+        "Homilies on Matthew"
+      ],
+      "bibliographic_locator": "Homily III on Matthew, NPNF section 5, Matthew’s genealogy.",
+      "coverage_basis": "In reading the genealogy Chrysostom treats Ruth leaving her own people and the rich Boaz receiving the poor foreigner as his wife, then applies this to the Church.",
+      "identity_limit": "The literary unit includes other women; section numbering can change between Greek and English editions.",
+      "rights_limit": "The historical NPNF printing is public domain in the US. Establish translator and printing from title pages and use the printing to verify any digital text.",
+      "next_action": "Verify Greek and English boundaries and distinguish Matthew 1:5, Ruth’s departure and her marriage.",
+      "source_ids": [
+        "chrys"
+      ],
+      "work_id": "work.john-chrysostom.homiliae-in-matthaeum"
+    },
+    {
+      "token": "Ruth",
+      "author": "Augustine of Hippo",
+      "title": "De bono viduitatis",
+      "aliases": [
+        "Of the Good of Widowhood"
+      ],
+      "bibliographic_locator": "Historical English sections 5 and 10; Leipzig Latin work stoa0040.stoa035a.",
+      "coverage_basis": "Sections 5 and 10 compare the biblical accounts of Ruth and Anna. Section 10 considers the childless widow’s remarriage, her place in Christ’s descent and Anna’s recognition of Christ.",
+      "identity_limit": "This is Augustine’s widowhood treatise. Ambrose’s De viduis and Augustine’s De bono coniugali are separate works.",
+      "rights_limit": "The historical NPNF printing is public domain in the US. Establish translator and printing from title pages and use the printing to verify any digital text. Check Leipzig’s digital licence independently.",
+      "next_action": "Acquire at least one complete expression, concord the differing section systems and verify the Ruth 4 and Luke 2 passages independently.",
+      "source_ids": [
+        "leipzig-csel",
+        "aug-latin",
+        "aug-widows"
+      ]
+    },
+    {
+      "token": "Ruth",
+      "author": "Pope Francis",
+      "title": "Catechesis on Old Age 7: Naomi, the alliance between the generations that opens up the future",
+      "aliases": [
+        "General Audience of 27 April 2022"
+      ],
+      "bibliographic_locator": "General Audience of 27 April 2022, catechesis 7, Holy See English edition.",
+      "coverage_basis": "The principal discourse examines the relationship of the two widows, Ruth’s refusal to abandon Naomi and the restoration of the household after the child’s birth.",
+      "identity_limit": "Keep the main catechesis distinct from the subsequent summaries and greetings and from other April addresses mentioning Ruth.",
+      "rights_limit": "Contemporary Holy See text. Record and link the official witness. No permission for verbatim republication was established.",
+      "next_action": "Confirm the official Italian and English text boundaries, rights and verse references; retain the official link for readers.",
+      "source_ids": [
+        "francis"
+      ]
+    }
+  ],
+  "queue_review": {
+    "command": "tools/commentary-work-index queue --book Ruth --json",
+    "scope": "Pre-audit checkout at 2cccbc6fd44b39a7f5a29171c052e8682b196caf. Rerun for the current state.",
+    "totals": {
+      "actions": {
+        "inspect-located-witness": 1,
+        "inspect-registered-edition": 2,
+        "locate-complete-edition": 14,
+        "review-author-standing": 42,
+        "review-identity": 1
+      },
+      "book_attributions": 56,
+      "books": 1,
+      "queue_entries": 60,
+      "registered_works": 2,
+      "scope": {
+        "eligible": 18,
+        "unreviewed": 42
+      },
+      "verified_expressions": 0,
+      "whole_expressions": 0
+    },
+    "discovery_class_counts": {
+      "admitted_passages": 2,
+      "book_attributions": 56,
+      "witnesses": 4
+    },
+    "rows": [
+      {
+        "key": "work.ambrose.expositio-evangelii-secundum-lucam",
+        "author": "Ambrose of Milan",
+        "title": "Expositio evangelii secundum Lucam",
+        "scope": "eligible",
+        "next_action": "inspect-registered-edition",
+        "discovery_classes": [
+          "admitted_passages",
+          "witnesses"
+        ],
+        "observed_names": [
+          [
+            "Ambrose of Milan",
+            "Expositio Evangelii secundum Lucam"
+          ],
+          [
+            "Ambrose of Milan",
+            "Expositio evangelii secundum Lucam"
+          ]
+        ],
+        "work_id": "work.ambrose.expositio-evangelii-secundum-lucam"
+      },
+      {
+        "key": "work.richard-challoner.old-testament-annotations",
+        "author": "Richard Challoner",
+        "title": "Annotations to the Douay Old Testament",
+        "scope": "eligible",
+        "next_action": "inspect-registered-edition",
+        "discovery_classes": [
+          "admitted_passages",
+          "witnesses"
+        ],
+        "observed_names": [
+          [
+            "Richard Challoner",
+            "Annotations to the Douay Old Testament"
+          ]
+        ],
+        "work_id": "work.richard-challoner.old-testament-annotations"
+      },
+      {
+        "key": "lead:theodoret%20of%20cyrus/the%20questions%20on%20the%20octateuch",
+        "author": "Theodoret of Cyrus",
+        "title": "The Questions on the Octateuch",
+        "scope": "eligible",
+        "next_action": "inspect-located-witness",
+        "discovery_classes": [
+          "witnesses"
+        ],
+        "observed_names": [
+          [
+            "Theodoret of Cyrus",
+            "The Questions on the Octateuch"
+          ]
+        ]
+      },
+      {
+        "key": "lead:cornelius%20a%20lapide/commentaria%20in%20scripturam%20sacram",
+        "author": "Cornelius a Lapide",
+        "title": "Commentaria in Scripturam Sacram",
+        "scope": "eligible",
+        "next_action": "review-identity",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Acta Apostolorum"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Acta Apostolorum, Epistolas Canonicas et Apocalypsin"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Acta Apostolorum, Epistolas canonicas et Apocalypsin"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Danielem prophetam"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Ecclesiasticum"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Epistolas Canonicas"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Esdram, Nehemiam, Tobiam, Iudith, Esther et Machabaeos"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Esdram, Nehemiam, Tobiam, Judith, Esther et Machabaeos"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Ieremiam prophetam"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Ieremiam, Threnos et Baruch"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Iosue, Iudicum, Ruth, IV libros Regum et II Paralipomenon"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Isaiam prophetam"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Jeremiam prophetam"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Numeros"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Omnes Divi Pauli Epistolas"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Pentateuchum Mosis"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Pentateuchum Mosis: In Exodum"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Pentateuchum Mosis: In Leviticum"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Pentateuchum Mosis: In Numeros"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Pentateuchum Mosis: in Genesim"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Proverbia Salomonis"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Sapientiam"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Scripturam Sacram"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in duodecim prophetas minores"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in epistolas canonicas"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in librum Iob"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in omnes divi Pauli epistolas"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in quatuor Evangelia"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in quatuor Evangelia: in Matthaeum"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentarius in Ecclesiasten"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentarius in Ecclesiasticum"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentarius in Evangelium secundum Matthaeum"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentarius in Librum Sapientiae"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentarius in epistolam ad Galatas"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentarius in quatuor Evangelia"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentary on Isaiah"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentary on the Gospel of John"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentary on the Pentateuch: Exodus"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentary on the Pentateuch: Genesis"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentary on the Pentateuch: Leviticus"
+          ]
+        ],
+        "candidate_works": [
+          "work.cornelius-a-lapide.commentaria-in-omnes-divi-pauli-epistolas",
+          "work.cornelius-a-lapide.commentaria-in-pentateuchum",
+          "work.cornelius-a-lapide.commentaria-in-quatuor-evangelia"
+        ]
+      },
+      {
+        "key": "lead:cornelius%20a%20lapide/commentaria%20in%20iosue%2C%20iudices%2C%20ruth%2C%20iv%20libros%20regum%20et%20ii%20paralipomenon",
+        "author": "Cornelius a Lapide",
+        "title": "Commentaria in Iosue, Iudices, Ruth, IV libros Regum et II Paralipomenon",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Iosue, Iudices, Ruth, IV libros Regum et II Paralipomenon"
+          ]
+        ]
+      },
+      {
+        "key": "lead:denis%20the%20carthusian/enarratio%20in%20librum%20ruth",
+        "author": "Denis the Carthusian",
+        "title": "Enarratio in librum Ruth",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Denis the Carthusian",
+            "Enarratio in librum Ruth"
+          ]
+        ]
+      },
+      {
+        "key": "lead:hugh%20of%20saint-cher/postilla%20in%20librum%20ruth",
+        "author": "Hugh of Saint-Cher",
+        "title": "Postilla in librum Ruth",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Hugh of Saint-Cher",
+            "Postilla in librum Ruth"
+          ]
+        ]
+      },
+      {
+        "key": "lead:hugh%20of%20saint-cher/postillae%20in%20totam%20bibliam%3A%20in%20librum%20ruth",
+        "author": "Hugh of Saint-Cher",
+        "title": "Postillae in totam Bibliam: in librum Ruth",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Hugh of Saint-Cher",
+            "Postillae in totam Bibliam: in librum Ruth"
+          ]
+        ]
+      },
+      {
+        "key": "lead:hugh%20of%20st.%20cher/postilla%20in%20librum%20ruth",
+        "author": "Hugh of St. Cher",
+        "title": "Postilla in librum Ruth",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Hugh of St. Cher",
+            "Postilla in librum Ruth"
+          ]
+        ]
+      },
+      {
+        "key": "lead:isidore%20of%20seville/mysticorum%20expositiones%20sacramentorum%20seu%20quaestiones%20in%20vetus%20testamentum%3A%20in%20ruth",
+        "author": "Isidore of Seville",
+        "title": "Mysticorum expositiones sacramentorum seu Quaestiones in Vetus Testamentum: In Ruth",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Isidore of Seville",
+            "Mysticorum expositiones sacramentorum seu Quaestiones in Vetus Testamentum: In Ruth"
+          ]
+        ]
+      },
+      {
+        "key": "lead:isidore%20of%20seville/quaestiones%20in%20vetus%20testamentum%3A%20in%20ruth",
+        "author": "Isidore of Seville",
+        "title": "Quaestiones in Vetus Testamentum: In Ruth",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Isidore of Seville",
+            "Quaestiones in Vetus Testamentum: In Ruth"
+          ]
+        ]
+      },
+      {
+        "key": "lead:nicholas%20of%20lyra/postilla%20litteralis%20super%20librum%20ruth",
+        "author": "Nicholas of Lyra",
+        "title": "Postilla litteralis super librum Ruth",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis super librum Ruth"
+          ]
+        ]
+      },
+      {
+        "key": "lead:nicholas%20of%20lyra/postilla%20litteralis%20super%20totam%20bibliam%3A%20in%20librum%20ruth",
+        "author": "Nicholas of Lyra",
+        "title": "Postilla litteralis super totam Bibliam: in librum Ruth",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis super totam Bibliam: in librum Ruth"
+          ]
+        ]
+      },
+      {
+        "key": "lead:rabanus%20maurus/commentaria%20in%20librum%20iudicum%20et%20ruth",
+        "author": "Rabanus Maurus",
+        "title": "Commentaria in librum Iudicum et Ruth",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Rabanus Maurus",
+            "Commentaria in librum Iudicum et Ruth"
+          ]
+        ]
+      },
+      {
+        "key": "lead:rabanus%20maurus/commentarius%20in%20librum%20ruth",
+        "author": "Rabanus Maurus",
+        "title": "Commentarius in librum Ruth",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Rabanus Maurus",
+            "Commentarius in librum Ruth"
+          ]
+        ]
+      },
+      {
+        "key": "lead:rupert%20of%20deutz/in%20librum%20ruth",
+        "author": "Rupert of Deutz",
+        "title": "In librum Ruth",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Rupert of Deutz",
+            "In librum Ruth"
+          ]
+        ]
+      },
+      {
+        "key": "lead:theodoret%20of%20cyrus/quaestiones%20in%20ruth",
+        "author": "Theodoret of Cyrus",
+        "title": "Quaestiones in Ruth",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Theodoret of Cyrus",
+            "Quaestiones in Ruth"
+          ]
+        ]
+      },
+      {
+        "key": "lead:walafrid%20strabo/glossa%20ordinaria%20in%20librum%20ruth",
+        "author": "Walafrid Strabo",
+        "title": "Glossa ordinaria in librum Ruth",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Walafrid Strabo",
+            "Glossa ordinaria in librum Ruth"
+          ]
+        ]
+      },
+      {
+        "key": "lead:adam%20clarke/the%20holy%20bible%20with%20a%20commentary%20and%20critical%20notes%3A%20ruth",
+        "author": "Adam Clarke",
+        "title": "The Holy Bible with a Commentary and Critical Notes: Ruth",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Adam Clarke",
+            "The Holy Bible with a Commentary and Critical Notes: Ruth"
+          ]
+        ]
+      },
+      {
+        "key": "lead:alonso%20tostado/commentaria%20in%20librum%20ruth",
+        "author": "Alonso Tostado",
+        "title": "Commentaria in librum Ruth",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Alonso Tostado",
+            "Commentaria in librum Ruth"
+          ]
+        ]
+      },
+      {
+        "key": "lead:augustin%20calmet/commentaire%20litt%C3%A9ral%20sur%20tous%20les%20livres%20de%20l%27ancien%20et%20du%20nouveau%20testament%20%28ruth%29",
+        "author": "Augustin Calmet",
+        "title": "Commentaire littéral sur tous les livres de l'Ancien et du Nouveau Testament (Ruth)",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Augustin Calmet",
+            "Commentaire littéral sur tous les livres de l'Ancien et du Nouveau Testament (Ruth)"
+          ]
+        ]
+      },
+      {
+        "key": "lead:augustin%20calmet/commentaire%20litt%C3%A9ral%20sur%20tous%20les%20livres%20de%20l%27ancien%20et%20du%20nouveau%20testament%3A%20ruth",
+        "author": "Augustin Calmet",
+        "title": "Commentaire littéral sur tous les livres de l'Ancien et du Nouveau Testament: Ruth",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Augustin Calmet",
+            "Commentaire littéral sur tous les livres de l'Ancien et du Nouveau Testament: Ruth"
+          ]
+        ]
+      },
+      {
+        "key": "lead:carl%20friedrich%20keil/biblical%20commentary%20on%20the%20old%20testament%3A%20joshua%2C%20judges%2C%20ruth",
+        "author": "Carl Friedrich Keil",
+        "title": "Biblical Commentary on the Old Testament: Joshua, Judges, Ruth",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Carl Friedrich Keil",
+            "Biblical Commentary on the Old Testament: Joshua, Judges, Ruth"
+          ]
+        ]
+      },
+      {
+        "key": "lead:charles%20simeon/horae%20homileticae%3A%20ruth",
+        "author": "Charles Simeon",
+        "title": "Horae Homileticae: Ruth",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Charles Simeon",
+            "Horae Homileticae: Ruth"
+          ]
+        ]
+      },
+      {
+        "key": "lead:christopher%20wordsworth/the%20holy%20bible%20with%20notes%20and%20introductions%3A%20ruth",
+        "author": "Christopher Wordsworth",
+        "title": "The Holy Bible with Notes and Introductions: Ruth",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Christopher Wordsworth",
+            "The Holy Bible with Notes and Introductions: Ruth"
+          ]
+        ]
+      },
+      {
+        "key": "lead:christopher%20wordsworth/the%20holy%20bible%2C%20with%20notes%20and%20introductions%3A%20ruth",
+        "author": "Christopher Wordsworth",
+        "title": "The Holy Bible, with Notes and Introductions: Ruth",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Christopher Wordsworth",
+            "The Holy Bible, with Notes and Introductions: Ruth"
+          ]
+        ]
+      },
+      {
+        "key": "lead:edward%20topsell/the%20reward%20of%20religion%2C%20delivered%20in%20sundrie%20lectures%20upon%20the%20booke%20of%20ruth",
+        "author": "Edward Topsell",
+        "title": "The Reward of Religion, Delivered in Sundrie Lectures upon the Booke of Ruth",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Edward Topsell",
+            "The Reward of Religion, Delivered in Sundrie Lectures upon the Booke of Ruth"
+          ]
+        ]
+      },
+      {
+        "key": "lead:ernst%20bertheau/das%20buch%20der%20richter%20und%20rut",
+        "author": "Ernst Bertheau",
+        "title": "Das Buch der Richter und Rut",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Ernst Bertheau",
+            "Das Buch der Richter und Rut"
+          ]
+        ]
+      },
+      {
+        "key": "lead:gaspar%20sanchez/in%20libros%20ruth%2C%20esdrae%2C%20nehemiae%2C%20tobiae%2C%20iudith%2C%20esther%20et%20machabaeorum%20commentarii",
+        "author": "Gaspar Sanchez",
+        "title": "In libros Ruth, Esdrae, Nehemiae, Tobiae, Iudith, Esther et Machabaeorum commentarii",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Gaspar Sanchez",
+            "In libros Ruth, Esdrae, Nehemiae, Tobiae, Iudith, Esther et Machabaeorum commentarii"
+          ]
+        ]
+      },
+      {
+        "key": "lead:gaspar%20s%C3%A1nchez/in%20libros%20ruth%2C%20esdrae%2C%20nehemiae%2C%20tobiae%2C%20iudith%2C%20esther%20et%20machabaeorum%20commentarii",
+        "author": "Gaspar Sánchez",
+        "title": "In libros Ruth, Esdrae, Nehemiae, Tobiae, Iudith, Esther et Machabaeorum commentarii",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Gaspar Sánchez",
+            "In libros Ruth, Esdrae, Nehemiae, Tobiae, Iudith, Esther et Machabaeorum commentarii"
+          ]
+        ]
+      },
+      {
+        "key": "lead:george%20lawson/an%20exposition%20of%20the%20book%20of%20ruth",
+        "author": "George Lawson",
+        "title": "An Exposition of the Book of Ruth",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "George Lawson",
+            "An Exposition of the Book of Ruth"
+          ]
+        ]
+      },
+      {
+        "key": "lead:george%20leo%20haydock/the%20holy%20bible%20with%20notes%20%28ruth%29",
+        "author": "George Leo Haydock",
+        "title": "The Holy Bible with Notes (Ruth)",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "George Leo Haydock",
+            "The Holy Bible with Notes (Ruth)"
+          ]
+        ]
+      },
+      {
+        "key": "lead:giovanni%20stefano%20menochio/brevis%20explicatio%20sensus%20litteralis%20totius%20scripturae%20%28in%20ruth%29",
+        "author": "Giovanni Stefano Menochio",
+        "title": "Brevis explicatio sensus litteralis totius Scripturae (in Ruth)",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Giovanni Stefano Menochio",
+            "Brevis explicatio sensus litteralis totius Scripturae (in Ruth)"
+          ]
+        ]
+      },
+      {
+        "key": "lead:giovanni%20stefano%20menochio/brevis%20explicatio%20sensus%20litteralis%20totius%20scripturae%3A%20in%20librum%20ruth",
+        "author": "Giovanni Stefano Menochio",
+        "title": "Brevis explicatio sensus litteralis totius Scripturae: In librum Ruth",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Giovanni Stefano Menochio",
+            "Brevis explicatio sensus litteralis totius Scripturae: In librum Ruth"
+          ]
+        ]
+      },
+      {
+        "key": "lead:jacobus%20bonfrerius/commentarius%20in%20iosue%2C%20iudices%20et%20ruth",
+        "author": "Jacobus Bonfrerius",
+        "title": "Commentarius in Iosue, Iudices et Ruth",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Jacobus Bonfrerius",
+            "Commentarius in Iosue, Iudices et Ruth"
+          ]
+        ]
+      },
+      {
+        "key": "lead:jacobus%20tirinus/commentarius%20in%20sacram%20scripturam%3A%20in%20librum%20ruth",
+        "author": "Jacobus Tirinus",
+        "title": "Commentarius in Sacram Scripturam: In librum Ruth",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Jacobus Tirinus",
+            "Commentarius in Sacram Scripturam: In librum Ruth"
+          ]
+        ]
+      },
+      {
+        "key": "lead:jacobus%20tirinus/commentarius%20in%20vetus%20et%20novum%20testamentum%20%28in%20ruth%29",
+        "author": "Jacobus Tirinus",
+        "title": "Commentarius in Vetus et Novum Testamentum (in Ruth)",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Jacobus Tirinus",
+            "Commentarius in Vetus et Novum Testamentum (in Ruth)"
+          ]
+        ]
+      },
+      {
+        "key": "lead:jacques%20bonfr%C3%A8re/iosue%2C%20iudices%20et%20ruth%20commentariis%20illustrati",
+        "author": "Jacques Bonfrère",
+        "title": "Iosue, Iudices et Ruth commentariis illustrati",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Jacques Bonfrère",
+            "Iosue, Iudices et Ruth commentariis illustrati"
+          ]
+        ]
+      },
+      {
+        "key": "lead:john%20gill/an%20exposition%20of%20the%20old%20testament%3A%20ruth",
+        "author": "John Gill",
+        "title": "An Exposition of the Old Testament: Ruth",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "John Gill",
+            "An Exposition of the Old Testament: Ruth"
+          ]
+        ]
+      },
+      {
+        "key": "lead:john%20wesley/explanatory%20notes%20upon%20the%20old%20testament%3A%20ruth",
+        "author": "John Wesley",
+        "title": "Explanatory Notes upon the Old Testament: Ruth",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "John Wesley",
+            "Explanatory Notes upon the Old Testament: Ruth"
+          ]
+        ]
+      },
+      {
+        "key": "lead:karl%20friedrich%20keil/biblischer%20commentar%20%C3%BCber%20die%20prophetischen%20geschichtsb%C3%BCcher%20des%20alten%20testaments%3A%20josua%2C%20richter%20und%20ruth",
+        "author": "Karl Friedrich Keil",
+        "title": "Biblischer Commentar über die prophetischen Geschichtsbücher des Alten Testaments: Josua, Richter und Ruth",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Karl Friedrich Keil",
+            "Biblischer Commentar über die prophetischen Geschichtsbücher des Alten Testaments: Josua, Richter und Ruth"
+          ]
+        ]
+      },
+      {
+        "key": "lead:matthew%20henry/an%20exposition%20of%20the%20old%20and%20new%20testament%3A%20ruth",
+        "author": "Matthew Henry",
+        "title": "An Exposition of the Old and New Testament: Ruth",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Matthew Henry",
+            "An Exposition of the Old and New Testament: Ruth"
+          ]
+        ]
+      },
+      {
+        "key": "lead:matthew%20poole/annotations%20upon%20the%20holy%20bible%3A%20ruth",
+        "author": "Matthew Poole",
+        "title": "Annotations upon the Holy Bible: Ruth",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Matthew Poole",
+            "Annotations upon the Holy Bible: Ruth"
+          ]
+        ]
+      },
+      {
+        "key": "lead:medieval%20latin%20glossators/glossa%20ordinaria%20cum%20biblia%20latina",
+        "author": "Medieval Latin glossators",
+        "title": "Glossa ordinaria cum Biblia latina",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "witnesses"
+        ],
+        "observed_names": [
+          [
+            "Medieval Latin glossators",
+            "Glossa ordinaria cum Biblia latina"
+          ]
+        ]
+      },
+      {
+        "key": "lead:nicolas%20serarius/iudices%20et%20ruth%20explanati",
+        "author": "Nicolas Serarius",
+        "title": "Iudices et Ruth explanati",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Nicolas Serarius",
+            "Iudices et Ruth explanati"
+          ]
+        ]
+      },
+      {
+        "key": "lead:nicolaus%20serarius/commentarii%20in%20iosue%2C%20iudices%2C%20ruth",
+        "author": "Nicolaus Serarius",
+        "title": "Commentarii in Iosue, Iudices, Ruth",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Nicolaus Serarius",
+            "Commentarii in Iosue, Iudices, Ruth"
+          ]
+        ]
+      },
+      {
+        "key": "lead:nicolaus%20serarius/iudices%20et%20ruth%20explanati",
+        "author": "Nicolaus Serarius",
+        "title": "Iudices et Ruth explanati",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Nicolaus Serarius",
+            "Iudices et Ruth explanati"
+          ]
+        ]
+      },
+      {
+        "key": "lead:paulus%20cassel/das%20buch%20der%20richter%20und%20ruth",
+        "author": "Paulus Cassel",
+        "title": "Das Buch der Richter und Ruth",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Paulus Cassel",
+            "Das Buch der Richter und Ruth"
+          ]
+        ]
+      },
+      {
+        "key": "lead:paulus%20cassel/das%20buch%20der%20richter%20und%20ruth%20%28lange%27s%20bibelwerk%29",
+        "author": "Paulus Cassel",
+        "title": "Das Buch der Richter und Ruth (Lange's Bibelwerk)",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Paulus Cassel",
+            "Das Buch der Richter und Ruth (Lange's Bibelwerk)"
+          ]
+        ]
+      },
+      {
+        "key": "lead:peter%20comestor/historia%20scholastica%3A%20historia%20libri%20ruth",
+        "author": "Peter Comestor",
+        "title": "Historia scholastica: Historia libri Ruth",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Peter Comestor",
+            "Historia scholastica: Historia libri Ruth"
+          ]
+        ]
+      },
+      {
+        "key": "lead:procopius%20of%20gaza/commentarii%20in%20octateuchum%20%28in%20librum%20ruth%29",
+        "author": "Procopius of Gaza",
+        "title": "Commentarii in Octateuchum (In librum Ruth)",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Procopius of Gaza",
+            "Commentarii in Octateuchum (In librum Ruth)"
+          ]
+        ]
+      },
+      {
+        "key": "lead:procopius%20of%20gaza/commentarii%20in%20octateuchum%20%28in%20ruth%29",
+        "author": "Procopius of Gaza",
+        "title": "Commentarii in Octateuchum (in Ruth)",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Procopius of Gaza",
+            "Commentarii in Octateuchum (in Ruth)"
+          ]
+        ]
+      },
+      {
+        "key": "lead:richard%20bernard/ruth%27s%20recompence%3A%20or%20a%20commentarie%20upon%20the%20booke%20of%20ruth",
+        "author": "Richard Bernard",
+        "title": "Ruth's Recompence: or a Commentarie upon the Booke of Ruth",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Richard Bernard",
+            "Ruth's Recompence: or a Commentarie upon the Booke of Ruth"
+          ]
+        ]
+      },
+      {
+        "key": "lead:richard%20bernard/ruths%20recompence%3A%20or%20a%20commentarie%20upon%20the%20booke%20of%20ruth",
+        "author": "Richard Bernard",
+        "title": "Ruths Recompence: or a Commentarie upon the Booke of Ruth",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Richard Bernard",
+            "Ruths Recompence: or a Commentarie upon the Booke of Ruth"
+          ]
+        ]
+      },
+      {
+        "key": "lead:samuel%20cox/the%20book%20of%20ruth%3A%20a%20popular%20exposition",
+        "author": "Samuel Cox",
+        "title": "The Book of Ruth: A Popular Exposition",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Samuel Cox",
+            "The Book of Ruth: A Popular Exposition"
+          ]
+        ]
+      },
+      {
+        "key": "lead:thomas%20de%20vio%20cajetan/commentarii%20in%20libros%20historicos%20veteris%20testamenti%3A%20in%20ruth",
+        "author": "Thomas de Vio Cajetan",
+        "title": "Commentarii in libros historicos Veteris Testamenti: In Ruth",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Thomas de Vio Cajetan",
+            "Commentarii in libros historicos Veteris Testamenti: In Ruth"
+          ]
+        ]
+      },
+      {
+        "key": "lead:thomas%20de%20vio%20cajetan/commentarii%20in%20librum%20ruth",
+        "author": "Thomas de Vio Cajetan",
+        "title": "Commentarii in librum Ruth",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Thomas de Vio Cajetan",
+            "Commentarii in librum Ruth"
+          ]
+        ]
+      },
+      {
+        "key": "lead:thomas%20de%20vio%20cajetan/in%20librum%20ruth%20commentarii",
+        "author": "Thomas de Vio Cajetan",
+        "title": "In librum Ruth commentarii",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Thomas de Vio Cajetan",
+            "In librum Ruth commentarii"
+          ]
+        ]
+      },
+      {
+        "key": "lead:thomas%20fuller/a%20comment%20on%20ruth",
+        "author": "Thomas Fuller",
+        "title": "A Comment on Ruth",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Thomas Fuller",
+            "A Comment on Ruth"
+          ]
+        ]
+      },
+      {
+        "key": "lead:thomas%20scott/a%20commentary%20on%20the%20whole%20bible%3A%20ruth",
+        "author": "Thomas Scott",
+        "title": "A Commentary on the Whole Bible: Ruth",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Thomas Scott",
+            "A Commentary on the Whole Bible: Ruth"
+          ]
+        ]
+      }
+    ]
+  },
+  "reconciliations": [
+    "Before this search the reader contained 11 passages under two established works, Ambrose on Luke and Challoner’s Old Testament annotations. The additional work/book relations have no admissions under this audit.",
+    "The Ruth unit at the end of the Octateuch is positively attested. The title Heptateuch alone cannot support a Ruth assignment. The preserved series of Augustine on the Heptateuch and the Latin Heptateuchos of Cyprianus Gallus end at Judges.",
+    "Rabanus and Claudius were printed together in SC 533. A proposed common source or teacher does not establish another surviving book-specific work. Keep historical variants for Hugh of Saint-Cher, Nicholas of Lyra, Serarius and other names visible until independent identity review.",
+    "Several earlier Protestant commentaries and authors with unreviewed standing remain in the discovery inventory; this catalogue review leaves the eligibility decisions to the project’s author register."
+  ],
+  "bound": "This search does not exhaust Ruth scholarship. Held expressions, redistributable translations, authority review, missing leaves and the boundaries of natural units still require individual evidence."
+}

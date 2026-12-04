@@ -1,0 +1,26 @@
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[[structure]]
+role = "edition-manifest"
+data = "src/gemini/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/research/edition-manifest.md"
+
+[[structure]]
+role = "artwork-audit"
+data = "src/gemini/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/research/artwork-manifest.md"
+
+[[structure]]
+role = "object-inventory"
+data = "src/gemini/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/research/object-inventory.md"
+
+[document]
+type = "sanctuary-dictionary-v1"
+
+[document.main]
+title = '''The Faithful's Pictorial Guide to the 1962 Roman Sanctuary'''
+subtitle = 'Identity, Liturgical Purpose, Traditional Symbolism, and Historical Perspective'
+edition-line = 'General-reader edition (1962 Roman Rite)'
+opening-title = 'Seeing what happens at the altar'
+opening-text = 'An accessible visual guide to the altar furnishings, sacred vessels, linens, books, vestments, and episcopal insignia visible from the nave at the 1962 Roman Mass, closing with a chronological look at four earlier Roman forms discontinued before 1962.'
+selection = 'ed-general-reader'

@@ -1,0 +1,137 @@
+schema_version = 1
+id = "obj-chalice"
+workflow_state = "publication-ready"
+presentation_mode = "illustrated"
+preferred_english_name = "Chalice"
+latin_headword = "Calix"
+alternate_english_names = ["Eucharistic chalice"]
+alternate_latin_names = ["Calix consecratus"]
+sort_name = "01 Chalice"
+categories = ["sacred-vessels"]
+periods = ["roman-1962-horizon"]
+statuses = ["universal-roman"]
+ceremonies = ["low-mass", "missa-cantata", "solemn-mass", "pontifical-mass", "requiem-mass", "nuptial-mass"]
+confusable_with = ["obj-ciborium-and-pyx"]
+related_objects = ["obj-paten", "obj-purificator", "obj-chalice-pall", "obj-chalice-veil", "obj-burse"]
+pronunciation_key = "KAH-leeks"
+
+[presence]
+locations = ["Prepared in sacristy or on credence; placed on the corporal at the center of the altar"]
+contexts = ["Consecrated Eucharistic cup holding wine and water consecrated into the Precious Blood"]
+composition_ids = ["plt-05-sacred-vessels", "plt-15-requiem-and-holy-week"]
+local_variability = "possible"
+
+[handling]
+ordinary_handlers = ["priest", "bishop", "deacon", "subdeacon"]
+server_relation = "must-not-handle"
+stores = ["sacristan"]
+warnings = ["Consecrated vessel: laypeople and altar servers may not touch the bare chalice without explicit authorization; hold only through a clean linen cloth if authorized to transport it."]
+
+[audience_relevance]
+altar_server = "required"
+sacristan = "required"
+mc_trainer = "required"
+general_reader = "required"
+pontifical = "required"
+
+[[claims]]
+id = "clm-chalice-01-identity"
+kind = "identity"
+text = "The consecrated stemmed cup in which wine mingled with a few drops of water is offered and consecrated into the Precious Blood (top left)."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-rs-cal", "src-cic-cal"]
+as_of = 1962-06-23
+
+[[claims]]
+id = "clm-chalice-02-appearance"
+kind = "appearance"
+text = "A gold or gold-lined silver cup (or gilded durable metal where permitted) set on a knopped stem and broad stable foot, never lidded like a ciborium."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-rs-cal"]
+as_of = 1962-06-23
+
+[[claims]]
+id = "clm-chalice-03-liturgical-use"
+kind = "liturgical-use"
+text = "Dressed before Mass with purificator, paten, host, pall, silk veil, and burse in fixed liturgical order, carried to the altar by the celebrant at Low Mass or by the subdeacon at Solemn Mass."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-rs-cal"]
+as_of = 1962-06-23
+
+[[claims]]
+id = "clm-chalice-04-ceremonial-presence"
+kind = "ceremonial-presence"
+text = "Essential consecrated vessel of every Mass, consecrated with chrism by a bishop under the Roman Pontifical."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-cic-cal"]
+as_of = 1962-06-23
+
+[[claims]]
+id = "clm-chalice-05-symbolism"
+kind = "symbolism"
+text = "St. Thomas Aquinas notes that the chalice represents the Lord's sepulchre and the cup of His Passion."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-aquinas-cal"]
+as_of = 1962-06-23
+
+[[sources]]
+id = "src-rs-cal"
+binding = "passage.catholic-church.missale-romanum.vatican-typica-1962.ritus-servandus-chalice-and-paten-preparation"
+locus = "Ritus servandus I.1"
+role = "governing-liturgical-book"
+verification_state = "claim-verified"
+checked_on = 2026-12-03
+
+[[sources]]
+id = "src-cic-cal"
+binding = "edition.catholic-church.codex-iuris-canonici-1917.vatican-polyglot-1918"
+locus = "cc. 1305-1306"
+role = "governing-liturgical-book"
+verification_state = "claim-verified"
+checked_on = 2026-12-03
+
+[[sources]]
+id = "src-aquinas-cal"
+binding = "edition.thomas-aquinas.summa-theologiae.english-dominicans-gutenberg-tertia-2006"
+locus = "Summa Theologiae III, q. 83, a. 3"
+role = "historical-primary"
+verification_state = "claim-verified"
+checked_on = 2026-12-03
+
+[[artwork]]
+id = "art-05-sacred-vessels"
+view = "comparison"
+asset = "shared/artwork/graphite/rsd-art-05-sacred-vessels.png"
+review_state = "approved"
+depicts = ["obj-chalice", "obj-paten", "obj-ciborium-and-pyx", "obj-monstrance-and-lunette", "obj-communion-paten"]
+scale_mode = "not-to-common-scale"
+render_owner = "obj-chalice"
+
+[[artwork]]
+id = "art-15-requiem-and-holy-week"
+view = "comparison"
+asset = "shared/artwork/graphite/rsd-art-15-requiem-and-holy-week.png"
+review_state = "approved"
+depicts = ["obj-chalice", "obj-catafalque-pall", "obj-paschal-candle"]
+scale_mode = "not-to-common-scale"
+render_owner = "obj-catafalque-pall"
+
+[[audience_note]]
+audience = "altar-server"
+text = "Never touch the bare chalice; step back cleanly while the priest unveils it at the Offertory and purifies it after Communion."
+claim_ids = ["clm-chalice-03-liturgical-use"]
+
+[[audience_note]]
+audience = "sacristan"
+text = "Store the consecrated chalice locked in the sacristy safe; verify interior gilding remains intact, as worn gilding requires regilding and attention to consecration law."
+claim_ids = ["clm-chalice-02-appearance", "clm-chalice-04-ceremonial-presence"]
+
+[[audience_note]]
+audience = "mc-trainer"
+text = "At Solemn Mass the subdeacon carries the veiled chalice from the credence to the altar using the humeral veil during the Offertory."
+claim_ids = ["clm-chalice-03-liturgical-use"]
+
+[[audience_note]]
+audience = "general-reader"
+text = "The chalice remains veiled until the Offertory and is veiled again once purified after Communion, framing the central sacrificial action of the Mass."
+claim_ids = ["clm-chalice-03-liturgical-use"]

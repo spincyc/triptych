@@ -1,0 +1,115 @@
+schema_version = 1
+id = "obj-biretta-and-zucchetto"
+workflow_state = "publication-ready"
+presentation_mode = "illustrated"
+preferred_english_name = "Biretta and Zucchetto"
+latin_headword = "Biretum et pileolus"
+alternate_english_names = ["Clerical biretta", "Skullcap", "Solideo"]
+alternate_latin_names = ["Biretum", "Pileolus", "Subbiretum"]
+sort_name = "08 Biretta and Zucchetto"
+categories = ["priestly-vestments", "pontifical-and-prelatial"]
+periods = ["roman-1962-horizon"]
+statuses = ["universal-roman"]
+ceremonies = ["low-mass", "missa-cantata", "solemn-mass", "pontifical-mass", "requiem-mass"]
+related_objects = ["obj-mitre", "obj-sedilia", "obj-cassock"]
+pronunciation_key = "bee-REH-toom eht pee-LEH-oh-loos"
+
+[presence]
+locations = ["Worn in procession to and from the altar and while seated at the sedilia; zucchetto worn beneath mitre by bishops"]
+contexts = ["Liturgical headgear of clergy (biretta) and prelatial skullcap (zucchetto)"]
+composition_ids = ["plt-10-outer-vestments"]
+local_variability = "possible"
+
+[handling]
+ordinary_handlers = ["priest", "bishop", "deacon", "subdeacon", "acolyte", "master-of-ceremonies"]
+server_relation = "presents"
+presents = ["acolyte", "master-of-ceremonies"]
+receives = ["acolyte", "master-of-ceremonies"]
+warnings = ["Never handle a priest's biretta carelessly; take and present it by the right peak without touching the crown, and remove the bishop's zucchetto from the Preface through the ablutions, before the exposed Blessed Sacrament, at the Good Friday Adoration of the Cross, and before the Pope."]
+
+[audience_relevance]
+altar_server = "required"
+sacristan = "useful"
+mc_trainer = "required"
+general_reader = "required"
+pontifical = "required"
+
+[[claims]]
+id = "clm-biretta-and-zucchetto-01-identity"
+kind = "identity"
+text = "The rigid square three-peaked clerical cap (biretta) worn in procession and while seated at Mass, paired beside the close-fitting domed skullcap (zucchetto) worn by bishops and prelates (bottom right)."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-rs-bir", "src-fort-bir"]
+as_of = 1962-06-23
+
+[[claims]]
+id = "clm-biretta-and-zucchetto-02-appearance"
+kind = "appearance"
+text = "The Roman biretta has three raised vertical blades and a central tuft (black for priests, amaranth purple for bishops, scarlet watered silk without pompon for cardinals); the zucchetto is sewn from eight triangular gores with a tiny top stem."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-fort-bir"]
+as_of = 1962-06-23
+
+[[claims]]
+id = "clm-biretta-and-zucchetto-03-liturgical-use"
+kind = "liturgical-use"
+text = "The celebrant wears the biretta walking to and from the altar and while seated at the sedilia, uncovering before the Blessed Sacrament; a bishop wears his violet zucchetto even under the mitre, removing it from the Preface until after the ablutions, during solemn Exposition and Benediction, at the Good Friday Adoration of the Cross, and in the presence of the Pope."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-rs-bir", "src-ce-zuc", "src-fort-bir"]
+as_of = 1962-06-23
+
+[[claims]]
+id = "clm-biretta-and-zucchetto-04-ceremonial-presence"
+kind = "ceremonial-presence"
+text = "Standard choir and processional headgear of clergy in 1962; lay altar servers do not wear either cap."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-fort-bir"]
+as_of = 1962-06-23
+
+[[sources]]
+id = "src-rs-bir"
+binding = "edition.catholic-church.missale-romanum.vatican-typica-1962"
+locus = "Ritus servandus II.1-2"
+role = "governing-liturgical-book"
+verification_state = "claim-verified"
+checked_on = 2026-12-03
+
+[[sources]]
+id = "src-ce-zuc"
+binding = "edition.catholic-church.caeremoniale-episcoporum.marietti-third-after-typical-1948"
+locus = "Caeremoniale Episcoporum I, c. 17; II, c. 8"
+role = "ceremonial-book"
+verification_state = "claim-verified"
+checked_on = 2026-12-03
+
+[[sources]]
+id = "src-fort-bir"
+binding = "edition.adrian-fortescue.ceremonies-of-the-roman-rite-described.twelfth-revised-1962"
+locus = "Part I, ch. III (The Biretta and Skullcap)"
+role = "ceremonial-book"
+verification_state = "claim-verified"
+checked_on = 2026-12-03
+
+[[artwork]]
+id = "art-10-outer-vestments"
+view = "comparison"
+asset = "shared/artwork/graphite/rsd-art-10-outer-vestments.png"
+review_state = "approved"
+depicts = ["obj-chasuble", "obj-cope", "obj-biretta-and-zucchetto"]
+scale_mode = "not-to-common-scale"
+render_owner = "obj-chasuble"
+
+[[audience_note]]
+audience = "altar-server"
+text = "Receive the celebrant's biretta at the foot of the altar before Mass, set it neatly on the sedilia or credence, and hand it back right-peak-first when he sits."
+claim_ids = ["clm-biretta-and-zucchetto-03-liturgical-use"]
+
+[[audience_note]]
+audience = "pontifical"
+text = "The master of ceremonies or deacon removes the bishop's zucchetto right before the Preface and restores it after the purification of the chalice."
+claim_ids = ["clm-biretta-and-zucchetto-03-liturgical-use"]
+
+[[audience_note]]
+audience = "general-reader"
+text = "Clergy uncover their heads upon reaching the altar; a bishop's violet skullcap stays on beneath his mitre and comes off during the Canon of the Mass."
+claim_ids = ["clm-biretta-and-zucchetto-03-liturgical-use"]

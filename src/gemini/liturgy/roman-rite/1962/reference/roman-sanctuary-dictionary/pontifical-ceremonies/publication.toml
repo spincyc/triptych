@@ -1,0 +1,26 @@
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[[structure]]
+role = "edition-manifest"
+data = "src/gemini/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/research/edition-manifest.md"
+
+[[structure]]
+role = "artwork-audit"
+data = "src/gemini/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/research/artwork-manifest.md"
+
+[[structure]]
+role = "object-inventory"
+data = "src/gemini/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/research/object-inventory.md"
+
+[document]
+type = "sanctuary-dictionary-v1"
+
+[document.main]
+title = 'Pontifical Ceremonies Pictorial Reference'
+subtitle = 'Episcopal Vesture, Insignia, Furnishings, Books, and Attending Ministers'
+edition-line = 'Pontifical ceremonies edition (Caeremoniale Episcoporum and 1962 Roman Missal)'
+opening-title = 'Episcopal liturgy under the Caeremoniale Episcoporum'
+opening-text = """Focused on Solemn Pontifical Mass and episcopal functions in the 1962 Roman Rite, this edition pairs the bishop's layered vestments, three grades of mitre, crosier, pectoral cross, ring, footwear, gloves, gremial, bugia, faldstool, and throne with the sanctuary furnishings and minister transfers that surround them."""
+selection = 'ed-pontifical'

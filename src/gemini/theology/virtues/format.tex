@@ -1,0 +1,37 @@
+% Leaf-local preamble for src/gemini/theology/virtues/
+% Shared skeleton, typography, and rights colophon live in common/preamble.tex
+% and the theology-reference-v1 document type.
+
+\def\TriptychPrintEdition{}
+
+\usepackage{ragged2e}
+\usepackage{titlesec}
+\usepackage{pdflscape}
+
+\titleformat{\section}{\Large\bfseries}{\thesection}{0.6em}{}
+\titleformat{\subsection}{\large\bfseries}{\thesubsection}{0.6em}{}
+\titleformat{\subsubsection}{\normalsize\bfseries}{\thesubsubsection}{0.5em}{}
+
+\newcommand{\ST}[1]{\emph{ST}~#1}
+\newcommand{\NE}[1]{\emph{NE}~#1}
+\newcommand{\gk}[1]{\textit{#1}}
+
+\newcommand{\virtuedossier}[6]{%
+\Needspace{10\baselineskip}%
+\begin{studyframe}
+\textbf{Class and provenance:} #1\par
+\textbf{Formal object:} #2\par
+\textbf{Characteristic act:} #3\par
+\textbf{Defect-side opposition:} #4\par
+\textbf{Excess-side opposition:} #5\par
+\textbf{Boundary:} #6
+\end{studyframe}}
+
+\newcommand{\statedossier}[4]{%
+\Needspace{8\baselineskip}%
+\begin{studyframe}
+\textbf{Classification:} #1\par
+\textbf{Primary sources:} #2\par
+\textbf{Formal distinction:} #3\par
+\textbf{Boundary:} #4
+\end{studyframe}}

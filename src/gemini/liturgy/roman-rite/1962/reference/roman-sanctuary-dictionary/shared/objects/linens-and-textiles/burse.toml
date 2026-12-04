@@ -1,0 +1,108 @@
+schema_version = 1
+id = "obj-burse"
+workflow_state = "publication-ready"
+presentation_mode = "illustrated"
+preferred_english_name = "Burse"
+latin_headword = "Bursa"
+alternate_english_names = ["Corporal burse", "Corporal case"]
+alternate_latin_names = ["Bursa corporalis"]
+sort_name = "04 Burse"
+categories = ["linens-and-textiles"]
+periods = ["roman-1962-horizon"]
+statuses = ["universal-roman"]
+ceremonies = ["low-mass", "missa-cantata", "solemn-mass", "pontifical-mass", "requiem-mass", "benediction"]
+confusable_with = ["obj-chalice-pall"]
+related_objects = ["obj-corporal", "obj-chalice-veil", "obj-chalice"]
+pronunciation_key = "BOOR-sah"
+
+[presence]
+locations = ["Rests flat atop the chalice veil before Mass; stands upright at the Gospel side of the mensa during Mass"]
+contexts = ["Rigid silk-covered pocket holding the folded corporal"]
+composition_ids = ["plt-06-altar-linens"]
+local_variability = "possible"
+
+[handling]
+ordinary_handlers = ["priest", "bishop", "deacon", "subdeacon", "sacristan"]
+server_relation = "moves-only-by-direction"
+prepares = ["sacristan"]
+stores = ["sacristan"]
+warnings = ["Never set the burse open-side toward the celebrant when carrying the chalice; keep the hinge edge facing forward so the corporal cannot slip out."]
+
+[audience_relevance]
+altar_server = "required"
+sacristan = "required"
+mc_trainer = "required"
+general_reader = "required"
+pontifical = "useful"
+
+[[claims]]
+id = "clm-burse-01-identity"
+kind = "identity"
+text = "The flat, rigid, square silk-covered case that holds the folded corporal before and after Mass (bottom left)."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-rs-burse", "src-fort-burse"]
+as_of = 1962-06-23
+
+[[claims]]
+id = "clm-burse-02-appearance"
+kind = "appearance"
+text = "Two stiff square boards covered externally in silk matching the day's vestments, lined inside with white linen, hinged along one edge, and gusseted at the sides."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-fort-burse"]
+as_of = 1962-06-23
+
+[[claims]]
+id = "clm-burse-03-liturgical-use"
+kind = "liturgical-use"
+text = "Carried flat on top of the veiled chalice, emptied of the corporal at the start of Mass, and propped upright toward the Gospel side until the ablutions are complete."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-rs-burse"]
+as_of = 1962-06-23
+
+[[claims]]
+id = "clm-burse-04-ceremonial-presence"
+kind = "ceremonial-presence"
+text = "Required with every Mass vestment set; a separate white burse holds the corporal for Exposition and Benediction."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-fort-burse"]
+as_of = 1962-06-23
+
+[[sources]]
+id = "src-rs-burse"
+binding = "edition.catholic-church.missale-romanum.vatican-typica-1962"
+locus = "Ritus servandus I.1; II.2"
+role = "governing-liturgical-book"
+verification_state = "claim-verified"
+checked_on = 2026-12-03
+
+[[sources]]
+id = "src-fort-burse"
+binding = "edition.adrian-fortescue.ceremonies-of-the-roman-rite-described.twelfth-revised-1962"
+locus = "Part I, ch. I (The Burse)"
+role = "ceremonial-book"
+verification_state = "claim-verified"
+checked_on = 2026-12-03
+
+[[artwork]]
+id = "art-06-altar-linens"
+view = "comparison"
+asset = "shared/artwork/graphite/rsd-art-06-altar-linens.png"
+review_state = "approved"
+depicts = ["obj-corporal", "obj-purificator", "obj-chalice-pall", "obj-burse", "obj-chalice-veil", "obj-lavabo-towel"]
+scale_mode = "not-to-common-scale"
+render_owner = "obj-corporal"
+
+[[audience_note]]
+audience = "altar-server"
+text = "Watch for the burse propped upright near the Gospel side so you do not knock it over when transferring the Missal."
+claim_ids = ["clm-burse-03-liturgical-use"]
+
+[[audience_note]]
+audience = "sacristan"
+text = "Place a fresh folded corporal inside the burse matching the day's vestment color, with the folded opening facing the burse mouth."
+claim_ids = ["clm-burse-04-ceremonial-presence"]
+
+[[audience_note]]
+audience = "general-reader"
+text = "Once the priest opens the square burse and unfolds the corporal at the start of Mass, the empty burse stands upright on the Gospel side until the ablutions."
+claim_ids = ["clm-burse-03-liturgical-use"]

@@ -286,6 +286,24 @@ id = "art-chalice-front"
             canonical_paths,
         )
 
+    def test_gemini_sanctuary_dictionary_artwork_passes_checker(self) -> None:
+        root = (
+            REPO
+            / "src/gemini/liturgy/roman-rite/1962/reference/"
+            "roman-sanctuary-dictionary"
+        )
+        relative = "shared/artwork/pencil/rsd-art-01-sanctuary-overview.png"
+        self.assertEqual(
+            ARTWORK_CHECKER.canonical_asset_path(
+                "src/gemini/liturgy/roman-rite/1962/reference/"
+                "roman-sanctuary-dictionary/" + relative
+            ),
+            relative,
+        )
+        result = self.run_checker(root)
+        self.assertEqual(result.returncode, 0, result.stderr)
+        self.assertIn("0 held object-link notice(s)", result.stdout)
+
 
 if __name__ == "__main__":
     unittest.main()

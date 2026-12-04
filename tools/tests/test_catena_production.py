@@ -85,22 +85,24 @@ BROWSER = ROOT / "src/web/browser"
 CATENA = BROWSER / "catena"
 NODE = shutil.which("node")
 
-# gzip -9, whole file, mtime pinned to zero. Measured 2026-11-26 in
-# guidance/catena.md: catena.css 6,039 B (4,474 B stripped),
-# catena.js 13,864 B (13,507 B stripped), with ~5% headroom.
-CSS_BUDGET_GZ = 6_400
+# gzip -9, whole file, mtime pinned to zero. Measured 2026-12-03 in
+# guidance/catena.md: catena.css 8,616 B (6,561 B stripped),
+# catena.js 17,815 B (17,463 B stripped), with ~5% headroom.
+CSS_BUDGET_GZ = 9_100
 
-JS_BUDGET_GZ = 14_600
+JS_BUDGET_GZ = 18_700
 
 # The same files with comments stripped: what the composition itself costs.
-# Base at main 9b9ff74a7: css 1,813 / js 6,450. The growth covers the sticky
-# wide composition, bidirectional verse linkage, structured textBlocks prose,
-# view/expansion controls, passage focus, chapter finder, paired English,
-# typed hash validation, rights facts, chronology grouping, and print/forced
-# colours.
-CSS_RULES_BUDGET_GZ = 4_700
+# Base at main 9b9ff74a7: css 1,813 / js 6,450. The growth covers the twin-folio
+# workbench (unified sticky workspace bar, floating supplemental panels, layout
+# switcher, mobile pane tabs, bidirectional verse/fragment cross-referencing,
+# cross-chapter extent jumps, top-mounted actions & paired English, preserved
+# view open states, verse dividers, section jump chips), structured textBlocks
+# prose, passage focus, chapter finder, typed hash validation, rights facts,
+# chronology grouping, and print/forced colours.
+CSS_RULES_BUDGET_GZ = 6_900
 
-JS_CODE_BUDGET_GZ = 14_200
+JS_CODE_BUDGET_GZ = 18_400
 
 # The review's protected distinctions. The composition deliberately specifies
 # no treatment for the `.absence-*` selectors (they render in the page's
@@ -5723,7 +5725,7 @@ class CompositionTest(ReplayTest):
     def test_the_wide_grid_uses_explicit_rows_and_no_magic_span(self):
         css = held(CATENA / "catena.css")
         self.assertIn("@media (min-width: 60rem)", css)
-        self.assertIn("grid-template-columns: minmax(19rem, 25rem) minmax(0, 44rem)", css)
+        self.assertIn("grid-template-columns: minmax(21rem, 43fr) minmax(0, 57fr)", css)
         self.assertIn("grid-template-rows: auto auto", css)
         self.assertIn("grid-row: 1 / -1", css)
         self.assertIn("position: sticky", css)
@@ -5868,6 +5870,23 @@ class CommentaryDiscoveryTest(unittest.TestCase):
             const rows = M.chapterFragments(file);
             assert.deepEqual(M.englishVersions(rows[0],rows),
                 [{fragment:rows[1],coverage:'excerpt',basis:'Reviewed evidence'}]);
+            assert.deepEqual(M.pairedVersions(rows[1], rows),
+                [{fragment:rows[0],coverage:'excerpt',basis:'Reviewed evidence'}]);
+            assert.deepEqual(M.pairedVersions(rows[1], M.chapterFragments({...file})), []);
+            assert.deepEqual(M.pairedVersions(rows[4], rows), []);
+            assert.deepEqual(M.pairedVersions(rows[2], rows), []);
+            const reverseFile = {...file,fragments:[source, record('target','en'),
+                {...source,id:'another',language:'grc'},
+                {...source,id:'twice'}, {...source,id:'twice'}]};
+            const reverse = M.chapterFragments(reverseFile);
+            assert.deepEqual(M.pairedVersions(reverse[1], reverse).map(v => v.fragment.id),
+                ['source','another']);
+            const unopenable = M.chapterFragments({...file,text_prefix:'../untrusted/'});
+            assert.deepEqual(M.pairedVersions(unopenable[1], unopenable), []);
+            const noSourceText = M.chapterFragments({fragments:[
+                source, {...record('target','en'),text_path:'structure/catena/text/target.json'}],
+                sources:{},leads:[],blocked:[],refusals:{}});
+            assert.deepEqual(M.pairedVersions(noSourceText[1], noSourceText), []);
             assert.deepEqual(M.englishVersions(rows[0], M.chapterFragments({...file})), []);
             assert.deepEqual(M.englishVersions({}, rows), []);
         """)
@@ -5952,6 +5971,15 @@ class CommentaryDiscoveryTest(unittest.TestCase):
                 source:document.querySelector('.paired-english .fragment-source').textContent,
                 credit:document.querySelector('.paired-english .fragment-acknowledgement').textContent,
                 language:document.querySelector('.paired-english .fragment-text').lang})""","pair"),
+            {"do":"navigate","url":route + "#book=Gen&chapter=1&bible=douay-rheims&voice=translation:en"},
+            wait("document.querySelector('#reading[aria-busy=false] .paired-english button')"),
+            act("document.querySelector('.author-body').open=true;document.querySelector('.fragment-body').open=true"),
+            act("document.querySelector('.paired-english button').focus()"), key,
+            wait("document.querySelector('.paired-english .fragment-text')?.textContent==='Original fixture words'"),
+            act("""({voice:document.querySelector('#language-select').value,
+                label:document.querySelector('.paired-english .version-title').textContent,
+                source:document.querySelector('.paired-english .fragment-whole').hash,
+                language:document.querySelector('.paired-english .fragment-text').lang})""","reverse"),
         ]})
         self.assertEqual(facts["eligible"], [["1", "1 — 4 excerpts · 3 in English"]])
         self.assertEqual(facts["opened"], "#book=Gen&chapter=1&bible=douay-rheims")
@@ -5969,6 +5997,10 @@ class CommentaryDiscoveryTest(unittest.TestCase):
         self.assertIn("Fixture translator", pair["source"])
         self.assertIn("Fixture English rights", pair["source"])
         self.assertIn("Credit the English edition", pair["credit"])
+        self.assertEqual(facts["reverse"]["voice"], "translation:en")
+        self.assertIn("Latin source for this English excerpt", facts["reverse"]["label"])
+        self.assertEqual(facts["reverse"]["language"], "la")
+        self.assertEqual(facts["reverse"]["source"], "#passage=fixture.original")
 
 
 class PayloadTest(ReplayTest):

@@ -1,0 +1,106 @@
+schema_version = 1
+id = "obj-altar-cards"
+workflow_state = "publication-ready"
+presentation_mode = "illustrated"
+preferred_english_name = "Altar Cards"
+latin_headword = "Tabellae secretarum"
+alternate_english_names = ["Canon tables", "Secret cards"]
+alternate_latin_names = ["Chartae altaris", "Tabellae altaris"]
+sort_name = "03 Altar Cards"
+categories = ["altar-and-appointments"]
+periods = ["roman-1962-horizon"]
+statuses = ["universal-roman"]
+ceremonies = ["low-mass", "missa-cantata", "solemn-mass", "pontifical-mass", "requiem-mass"]
+related_objects = ["obj-altar-missal", "obj-high-altar", "obj-canon-missae-pontifical"]
+
+[presence]
+locations = ["Upright along the rear of the mensa during Mass only"]
+contexts = ["Central card against the cross or tabernacle; Gospel card at left; Lavabo card at right"]
+composition_ids = ["plt-04-altar-appointments"]
+local_variability = "possible"
+
+[handling]
+ordinary_handlers = ["sacristan", "priest"]
+server_relation = "moves-only-by-direction"
+prepares = ["sacristan"]
+stores = ["sacristan"]
+warnings = ["Never lean the central card against the tabernacle door when the priest must open it for Communion; remove all three cards outside Mass."]
+
+[audience_relevance]
+altar_server = "required"
+sacristan = "required"
+mc_trainer = "required"
+general_reader = "required"
+pontifical = "useful"
+
+[[claims]]
+id = "clm-altar-cards-01-identity"
+kind = "identity"
+text = "The set of three framed printed cards placed upright on the altar for Mass: a wide central card and two smaller side cards (top right)."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-rg-cards"]
+as_of = 1962-06-23
+
+[[claims]]
+id = "clm-altar-cards-02-appearance"
+kind = "appearance"
+text = "The large central card carries the Gloria, Credo, Offertory prayers, words of Consecration, and the closing Placeat tibi prayer; the Epistle-side card prints the water-blessing and Lavabo psalm; the Gospel-side card prints the Last Gospel (John 1:1-14)."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-fort-cards"]
+as_of = 1962-06-23
+
+[[claims]]
+id = "clm-altar-cards-03-liturgical-use"
+kind = "liturgical-use"
+text = "Enables the celebrant to read fixed prayers at the center and ends of the altar without turning back to the Missal."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-rg-cards", "src-fort-cards"]
+as_of = 1962-06-23
+
+[[claims]]
+id = "clm-altar-cards-04-ceremonial-presence"
+kind = "ceremonial-presence"
+text = "Rubricae generales 527 places them on the altar only for the time of Mass; omitted at Solemn Pontifical Mass where the Pontifical Canon book replaces the central card."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-rg-cards", "src-fort-cards"]
+as_of = 1962-06-23
+
+[[sources]]
+id = "src-rg-cards"
+binding = "passage.catholic-church.missale-romanum.vatican-typica-1962.rubricae-generales-altar-preparation"
+locus = "Rubricae generales 527"
+role = "governing-liturgical-book"
+verification_state = "claim-verified"
+checked_on = 2026-12-03
+
+[[sources]]
+id = "src-fort-cards"
+binding = "edition.adrian-fortescue.ceremonies-of-the-roman-rite-described.twelfth-revised-1962"
+locus = "Part I, ch. I (The Altar Cards)"
+role = "ceremonial-book"
+verification_state = "claim-verified"
+checked_on = 2026-12-03
+
+[[artwork]]
+id = "art-04-altar-appointments"
+view = "comparison"
+asset = "shared/artwork/graphite/rsd-art-04-altar-appointments.png"
+review_state = "approved"
+depicts = ["obj-altar-crucifix", "obj-altar-candlesticks", "obj-altar-cards", "obj-altar-cloths", "obj-antependium", "obj-missal-stand"]
+scale_mode = "not-to-common-scale"
+render_owner = "obj-altar-crucifix"
+
+[[audience_note]]
+audience = "altar-server"
+text = "Notice where each card stands so you never knock the side cards when moving the Missal or presenting the cruets."
+claim_ids = ["clm-altar-cards-04-ceremonial-presence"]
+
+[[audience_note]]
+audience = "sacristan"
+text = "Set all three cards upright before Mass and remove them cleanly afterward, especially before Exposition or Benediction."
+claim_ids = ["clm-altar-cards-04-ceremonial-presence"]
+
+[[audience_note]]
+audience = "general-reader"
+text = "Notice the priest glancing at the right card as he washes his fingers at the Lavabo, at the center card during the Canon, and at the left card for the Last Gospel."
+claim_ids = ["clm-altar-cards-03-liturgical-use"]

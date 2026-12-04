@@ -156,8 +156,8 @@ def _build_surface(surface, root, index, *, check=False):
                 owner.CATALOG_PATH: owner._json(owner.build_catalog(root))}
     if surface == 'sources':
         owner = _tool(root, 'source-reader')
-        works = owner.corpus(owner.load(Namespace(strict=True)))
-        files = owner.discovery_files(owner.spine(works, owner.tally(works)))
+        library = owner.load(Namespace(strict=True))
+        files = owner.reader_index_files(library, owner.corpus(library))
         return {'src/index/sources/' + name: body.encode('utf-8') for name, body in files.items()}
     if surface == 'liturgy':
         from _reader_products import build_reader_indexes

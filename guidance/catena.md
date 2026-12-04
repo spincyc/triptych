@@ -617,6 +617,37 @@ At this checkpoint, gzip-9 payloads measure **6,039 bytes** for `catena.css`
 without comments); the regression ceilings in `tools/tests/test_catena_production.py`
 are `6,400 / 4,700` and `14,600 / 14,200` bytes respectively (~5% headroom).
 
+### Twin-folio workbench overhaul — 2026-12-03
+
+At `60rem` (960px) and above, the page container widens to `94rem` with a
+compact single-strip masthead (`Cormorant` display headings, `EB Garamond`
+Scripture and patristic prose, `Triptych Sans` UI controls with tabular
+numerals), a unified sticky workspace bar, and a proportional twin-folio grid
+(`grid-template-columns: minmax(21rem, 43fr) minmax(0, 57fr)`). A `Split` /
+`Scripture` / `Commentary` layout switcher lives in the masthead without
+entering the URL hash, while `Find commentary` and manual `Filter authors`
+open as anchored floating popovers that never collapse `#controls-filter` or
+shift Scripture downward; carried author exclusions and empty-selection
+recovery keep the author filter pinned in flow.
+
+Fragment headers carry top-mounted `See v. N` Scripture jumps, same-page
+cross-chapter extent links (`#book=...&chapter=...`), and top-mounted paired
+English toggles above the licence acknowledgement and prose. Scripture verses
+surface commentary density via `data-commentary-count` / `data-density`
+attributes and CSS `::after` without mutating verse `textContent`, with
+bidirectional hover/focus highlighting across panes. `By author` / `By verse`
+preserves open author and fragment states across toggles, adds visual verse
+dividers in `By verse`, and offers section quick-jump chips for undated
+commentary, absences, leads, and blocked works. Double `.chapter` nesting and
+clipped negative-margin projected paragraph borders are eliminated, and mobile
+viewports (`<= 59.9375rem`) add a sticky `Scripture` / `Commentary` jump strip
+with even superscript verse leading and `44×44px` chrome targets.
+
+At this checkpoint, gzip-9 payloads measure **8,616 bytes** for `catena.css`
+(**6,561** declarations only) and **17,815 bytes** for `catena.js` (**17,463**
+without comments); the regression ceilings in `tools/tests/test_catena_production.py`
+are `9,100 / 6,900` and `18,700 / 18,400` bytes respectively (~5% headroom).
+
 ### Verse-specific excerpts within a held passage — 2026-11-08
 
 A long admitted fragment can carry reviewed internal Scripture links in

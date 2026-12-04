@@ -1,0 +1,9 @@
+schema = 1
+record_type = "web-edition"
+document = "liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/sacristan"
+
+eligibility = "ineligible"
+basis = "bounded-pdf-alpha-only"
+blocking_constructs = ["no-reviewed-web-rendering"]
+rationale = "This 1962 pictorial dictionary edition is compiled as an image-dominant monochrome US Letter print atlas from the structured canonical inventory; web presentation requires the dedicated pictorial-table renderer rather than Pandoc text reflow."
+reviewed = "2026-12-03"

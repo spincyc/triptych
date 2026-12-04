@@ -19,9 +19,9 @@
 
 .catalogue {
   display: grid;
-  gap: 1rem;
+  gap: 0.75rem 2rem;
   /* min() keeps the track from demanding more than the viewport has. Above
-     22rem of container it is inert; below it the card reflowed off-screen and
+     22rem of container it is inert; below it the entry reflowed off-screen and
      took its text with it. */
   grid-template-columns: repeat(auto-fill, minmax(min(22rem, 100%), 1fr));
   align-items: start;
@@ -32,33 +32,33 @@
   grid-column: 1 / -1;
 }
 
-/* The card a work sits in is shared with the source library. */
+/* The hairline-ruled work entry is shared with the source library. */
 
 .work-head {
   display: flex;
   flex-wrap: wrap;
   align-items: baseline;
   gap: 0.5rem;
-  margin: 0 0 0.6rem;
-  font-size: 0.8rem;
+  margin: 0 0 0.55rem;
+  font-size: 0.8125rem;
 }
 
 .work-section {
   color: var(--section-ink);
-  font-size: 0.72rem;
-  text-transform: uppercase;
-  letter-spacing: 0.06em;
+  font-size: 0.8125rem;
+  letter-spacing: 0.01em;
   font-weight: 600;
 }
 
 .work-leaf {
-  font-size: 0.76rem;
-  opacity: 0.72;
+  font-family: var(--mono);
+  font-size: 0.75rem;
+  color: var(--muted);
   overflow-wrap: anywhere;
 }
 
 .work-catalog {
-  font-size: 0.76rem;
+  font-size: 0.78rem;
   margin-left: auto;
   white-space: nowrap;
 }
@@ -70,7 +70,7 @@
 .edition + .edition {
   margin-top: 0.9rem;
   padding-top: 0.9rem;
-  border-top: 1px dotted var(--section-line);
+  border-top: 1px dotted var(--hairline-strong, var(--section-line));
 }
 
 .edition-head {
@@ -83,13 +83,12 @@
 
 .edition-mark {
   flex: 0 0 auto;
-  padding: 0.08rem 0.42rem;
+  padding: 0.08rem 0.45rem;
   border-radius: var(--radius, 0.25rem);
   background: var(--section-pale);
   color: var(--section-ink);
-  font-size: 0.7rem;
-  text-transform: uppercase;
-  letter-spacing: 0.06em;
+  font-size: 0.75rem;
+  letter-spacing: 0.01em;
   font-weight: 600;
 }
 
@@ -99,10 +98,8 @@
   padding: 0;
   border: 0;
   background: none;
-  color: inherit;
-  font: inherit;
-  font-family: var(--serif);
-  font-weight: 700;
+  color: var(--ink);
+  font: 600 1.12rem/1.32 var(--serif);
   text-align: left;
   cursor: pointer;
 }
@@ -129,9 +126,10 @@
 
 .edition-subject {
   margin: 0.35rem 0 0;
-  font-size: 0.84rem;
-  line-height: 1.45;
-  opacity: 0.85;
+  font-family: var(--serif);
+  font-size: 0.98rem;
+  line-height: 1.48;
+  color: var(--ink-soft);
 }
 
 .edition-meta {
@@ -142,10 +140,11 @@
 }
 
 .pill {
-  padding: 0.05rem 0.4rem;
+  padding: 0.08rem 0.45rem;
   border: 1px solid var(--section-line);
-  border-radius: 0.8rem;
-  font-size: 0.72rem;
+  border-radius: var(--radius, 0.25rem);
+  font-size: 0.75rem;
+  font-variant-numeric: tabular-nums;
   max-width: 100%;
   overflow-wrap: anywhere;
 }
@@ -161,11 +160,11 @@
 .absent {
   border-style: dashed;
   font-style: italic;
-  opacity: 0.75;
+  color: var(--muted);
 }
 
 .absent {
-  font-size: 0.76rem;
+  font-size: 0.78rem;
 }
 
 .edition-links {
@@ -173,11 +172,11 @@
   flex-wrap: wrap;
   gap: 0.75rem;
   margin: 0.5rem 0 0;
-  font-size: 0.8rem;
+  font-size: 0.84rem;
 }
 
 .edition-links .read {
-  font-weight: 700;
+  font-weight: 600;
 }
 
 .edition .notice {
@@ -203,10 +202,10 @@
 .record {
   position: relative;
   margin: 0 0 1.5rem;
-  padding: 1rem 1.2rem 1.2rem;
+  padding: 1.05rem 1.25rem 1.25rem;
   border: 1px solid var(--section-line);
-  border-left: 0.25rem solid var(--section-accent);
-  border-radius: var(--radius, 0.2rem);
+  border-left: 3px solid var(--section-accent);
+  border-radius: var(--radius, 0.25rem);
   background: var(--section-row);
 }
 
@@ -216,47 +215,51 @@
 
 .record-title {
   margin: 0;
-  font-family: var(--serif);
-  font-size: 1.15rem;
-  padding-right: 5rem;
+  font-family: var(--display);
+  font-size: 1.35rem;
+  font-weight: 600;
+  line-height: 1.2;
+  padding-right: 5.5rem;
 }
 
 .record-sub {
   margin: 0.2rem 0 0.8rem;
-  font-size: 0.82rem;
-  opacity: 0.8;
+  font-size: 0.84rem;
+  color: var(--ink-soft);
 }
 
 .record-close {
   position: absolute;
-  top: 0.9rem;
-  right: 1.1rem;
-  padding: 0.2rem 0.6rem;
-  border: 1px solid var(--section-line);
-  border-radius: var(--radius, 0.2rem);
+  top: 0.85rem;
+  right: 1rem;
+  min-width: var(--control-compact, 2.25rem);
+  min-height: var(--control-compact, 2.25rem);
+  padding: 0.25rem 0.7rem;
+  border: 1px solid var(--hairline-strong, var(--section-line));
+  border-radius: var(--radius, 0.25rem);
   background: var(--panel);
-  color: inherit;
-  font: inherit;
-  font-size: 0.78rem;
+  color: var(--ink);
+  font: 600 0.8125rem/1.25 var(--sans);
   cursor: pointer;
 }
 
 .record-close:hover {
   border-color: var(--section-accent);
+  background: color-mix(in srgb, var(--section-accent) 9%, var(--panel));
+  color: var(--section-ink);
 }
 
 .record-heading {
   margin: 1rem 0 0.35rem;
-  font-size: 0.74rem;
+  font-size: 0.8125rem;
   font-weight: 600;
-  text-transform: uppercase;
-  letter-spacing: 0.08em;
+  letter-spacing: 0.01em;
   color: var(--section-ink);
 }
 
 .record-line {
   margin: 0.25rem 0;
-  font-size: 0.84rem;
+  font-size: 0.85rem;
   line-height: 1.5;
   overflow-wrap: anywhere;
 }
@@ -265,11 +268,10 @@
   display: inline-block;
   min-width: 9.5rem;
   padding-right: 0.6rem;
-  font-size: 0.74rem;
+  font-size: 0.8125rem;
   font-weight: 600;
-  text-transform: uppercase;
-  letter-spacing: 0.05em;
-  opacity: 0.78;
+  letter-spacing: 0.01em;
+  color: var(--muted);
 }
 
 .record-aside {
@@ -286,8 +288,8 @@
 
 .contribution-model {
   margin: 0;
-  font-weight: 700;
-  font-size: 0.86rem;
+  font-weight: 600;
+  font-size: 0.875rem;
 }
 
 /* --- The advisory the file carries about itself ------------------------- */

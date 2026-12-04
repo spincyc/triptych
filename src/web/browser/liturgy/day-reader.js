@@ -1846,7 +1846,8 @@
       canStep: true, derived: assembled.derived,
       branch: multiple ? null : rows[0].branch,
       result: multiple ? null : rows[0].result,
-      multiple: multiple, branchCount: rows.length
+      multiple: multiple, branchCount: rows.length,
+      structure: assembled.structure, state: state
     });
     const metadata = [
       missal && (missal.edition || missal.label),
@@ -2942,10 +2943,13 @@
       (changedFormulary ? ['form', 'translation-witness', 'location'] :
         (changedForm ? ['translation-witness', 'location'] :
         (changedOrations ? ['translation-witness'] : [])));
-    if (!changedDay && !changedFormulary && !changedForm && !changedOrations &&
+    if (!changedDay && !changedFormulary && !changedForm &&
         witnessField && !witnessField.hidden && witnessSelect) {
-      if (witnessSelect.value) updates['translation-witness'] = witnessSelect.value;
-      else if (previous && previous.languages && previous.languages.translationWitness) {
+      if (witnessSelect.value) {
+        updates['translation-witness'] = witnessSelect.value;
+        const at = removals.indexOf('translation-witness');
+        if (at >= 0) removals.splice(at, 1);
+      } else if (!changedOrations && previous && previous.languages && previous.languages.translationWitness) {
         removals.push('translation-witness');
       }
     }

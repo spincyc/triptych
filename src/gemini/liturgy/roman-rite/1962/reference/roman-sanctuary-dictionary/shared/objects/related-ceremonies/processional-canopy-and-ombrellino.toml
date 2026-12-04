@@ -1,0 +1,114 @@
+schema_version = 1
+id = "obj-processional-canopy-and-ombrellino"
+workflow_state = "publication-ready"
+presentation_mode = "illustrated"
+preferred_english_name = "Processional Canopy and Ombrellino"
+latin_headword = "Baldachinum processionale et umbella"
+alternate_english_names = ["Eucharistic canopy", "Processional umbrella"]
+alternate_latin_names = ["Baldachinum", "Umbrella", "Conopaeum processionale"]
+sort_name = "01 Processional Canopy and Ombrellino"
+categories = ["related-ceremonies"]
+periods = ["roman-1962-horizon"]
+statuses = ["universal-roman"]
+ceremonies = ["holy-thursday", "procession", "exposition-and-reposition", "ceremony-surrounding-mass"]
+related_objects = ["obj-monstrance-and-lunette", "obj-humeral-veil"]
+pronunciation_key = "bahl-dah-KEE-noom eht oom-BEHL-lah"
+
+[presence]
+locations = ["Carried over the Blessed Sacrament in solemn outdoor or indoor processions (canopy) and short transfers inside the church (ombrellino)"]
+contexts = ["Canopies honoring Christ carried in the monstrance or ciborium"]
+composition_ids = ["plt-14-servers-and-processions"]
+local_variability = "possible"
+
+[handling]
+ordinary_handlers = ["lay-assistant", "acolyte", "other-server"]
+server_relation = "carries"
+prepares = ["sacristan", "master-of-ceremonies"]
+warnings = ["Coordinate pole height closely when carrying the four-pole canopy through doorways and keep all poles clear of torch flames."]
+
+[audience_relevance]
+altar_server = "required"
+sacristan = "required"
+mc_trainer = "required"
+general_reader = "required"
+pontifical = "required"
+
+[[claims]]
+id = "clm-processional-canopy-and-ombrellino-01-identity"
+kind = "identity"
+text = "The two honorific canopies borne over the Blessed Sacrament in motion: the rectangular four- or six-pole processional canopy for solemn processions, and the single-pole fringed white umbrella (ombrellino) for brief sanctuary transfers (right)."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-rit-can", "src-fort-can"]
+as_of = 1962-06-23
+
+[[claims]]
+id = "clm-processional-canopy-and-ombrellino-02-appearance"
+kind = "appearance"
+text = "The processional baldachin has a flat white silk roof bordered by scalloped fringed valances supported on four to eight rigid staves; the ombrellino is a domed white fringed silk umbrella crowned with a small cross."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-fort-can"]
+as_of = 1962-06-23
+
+[[claims]]
+id = "clm-processional-canopy-and-ombrellino-03-liturgical-use"
+kind = "liturgical-use"
+text = "The full canopy covers the priest carrying the monstrance at Corpus Christi, Forty Hours, and the Holy Thursday transfer to the Altar of Repose; the ombrellino covers shorter indoor transfers of the ciborium or Viaticum."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-rit-can", "src-ohs-can"]
+as_of = 1962-06-23
+
+[[claims]]
+id = "clm-processional-canopy-and-ombrellino-04-ceremonial-presence"
+kind = "ceremonial-presence"
+text = "Required by the Roman Ritual and restored Holy Week rubrics whenever the Blessed Sacrament is borne solemnly in procession."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-rit-can", "src-ohs-can"]
+as_of = 1962-06-23
+
+[[sources]]
+id = "src-rit-can"
+binding = "edition.catholic-church.rituale-romanum.latin-typical-1952"
+locus = "Tit. V, cap. 5 (Processio Sanctissimi Sacramenti)"
+role = "governing-liturgical-book"
+verification_state = "claim-verified"
+checked_on = 2026-12-03
+
+[[sources]]
+id = "src-ohs-can"
+binding = "edition.catholic-church.ordo-hebdomadae-sanctae-instauratus.1956-vatican-typica"
+locus = "Feria V in Cena Domini (Translatio Sanctissimi)"
+role = "governing-liturgical-book"
+verification_state = "claim-verified"
+checked_on = 2026-12-03
+
+[[sources]]
+id = "src-fort-can"
+binding = "edition.adrian-fortescue.ceremonies-of-the-roman-rite-described.twelfth-revised-1962"
+locus = "Part I, ch. II (The Canopy and Umbrellino)"
+role = "ceremonial-book"
+verification_state = "claim-verified"
+checked_on = 2026-12-03
+
+[[artwork]]
+id = "art-14-servers-and-processions"
+view = "comparison"
+asset = "shared/artwork/graphite/rsd-art-14-servers-and-processions.png"
+review_state = "approved"
+depicts = ["obj-processional-cross", "obj-acolyte-candlesticks-and-torch", "obj-processional-canopy-and-ombrellino"]
+scale_mode = "not-to-common-scale"
+render_owner = "obj-processional-cross"
+
+[[audience_note]]
+audience = "altar-server"
+text = "Hold the ombrellino directly over the Sacred Host rather than over your own head, keeping a smooth pace right behind the priest."
+claim_ids = ["clm-processional-canopy-and-ombrellino-03-liturgical-use"]
+
+[[audience_note]]
+audience = "mc-trainer"
+text = "Brief the four canopy bearers before Holy Thursday and Corpus Christi on turning smoothly at aisle corners without snagging the valances."
+claim_ids = ["clm-processional-canopy-and-ombrellino-03-liturgical-use"]
+
+[[audience_note]]
+audience = "general-reader"
+text = "Whenever the Blessed Sacrament is carried solemnly beyond the sanctuary—as on Holy Thursday or Corpus Christi—the fringed canopy or white umbrella moves overhead as a royal honor guard."
+claim_ids = ["clm-processional-canopy-and-ombrellino-03-liturgical-use"]

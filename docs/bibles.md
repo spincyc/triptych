@@ -30,6 +30,7 @@ witnesses for each canonical book.
 tools/tpt index-bible septuagint
 tools/tpt index-bible septuagint --coverage
 tools/tpt index-bible septuagint --native "Fragments of Enoch" --ordinal 1
+tools/tpt index-bible septuagint --native Joshua --ordinal 572
 tools/tpt index-bible septuagint --native "Fragments of Enoch" --notes 791
 tools/tpt index-bible septuagint --canonical Gen --chapter 1 --verse 1
 tools/tpt index-bible septuagint --brenton EpJer --chapter 1 --verse 2 --json

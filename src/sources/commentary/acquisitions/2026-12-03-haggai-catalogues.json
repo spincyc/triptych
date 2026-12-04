@@ -1,0 +1,2368 @@
+{
+  "schema": "triptych-commentary-acquisition/v1",
+  "audited_on": "2026-12-03",
+  "subject": "Haggai (Agg): complete original works, selected fragments, historical witnesses and expression boundaries",
+  "selection": "Complete prior 49-identity roster and 38 positive documentary or explicitly qualified comparative leads. Passage candidates stay in a separate review packet.",
+  "catalogues": [
+    {
+      "id": "aug",
+      "title": "Primary historical English of Augustine, City of God XVIII",
+      "edition": "Volume II, George Wilson; complete retained Dods edition",
+      "url": "https://www.newadvent.org/fathers/120118.htm",
+      "query": "For Haggai, inspect the separate units and the source’s printed references against actual canonical verses.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "chr",
+      "title": "Actual homily of John Chrysostom",
+      "edition": "Homily XXXIV on 1 Corinthians, complete native §9",
+      "url": "https://www.newadvent.org/fathers/220134.htm",
+      "query": "CCEL volume I.12 lines 18330–18390. Chrysostom expressly names Haggai, tests a purported addition to Scripture and explains the silver, gold and rebuilding. Cornish and Medley translated First Corinthians according to the volume preface, independently of J. Ashworth for Second Corinthians.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "cass",
+      "title": "Primary historical English, Cassian’s conference of Abba Abraham",
+      "edition": "Conference XXIV.13, Edgar C. S. Gibson, NPNF II.11",
+      "url": "https://www.newadvent.org/fathers/350824.htm",
+      "query": "The retained volume, physical lines 46244–46248, likens spiritual gains lost through distraction to Haggai’s pierced purse. The passage mistakenly called Haggai in XXIV.25 is the justness-of-God’s-ways dialogue of Ezekiel, not Haggai.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "jer",
+      "title": "Jerome, actual Latin and recent machine English",
+      "edition": "Sophia, 1 book, 18 digital entries",
+      "url": "https://sophiascriptura.com/fathers/jerome-commentarii-aggaeum/",
+      "query": "Direct table from prologue to 2.21. Inspect actual words under the final grouping. Both a digital boundary and the verse numbering in the edition may differ from the canonical reader.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "jcrit",
+      "title": "BiblIndex, CPL 589, original Latin edition",
+      "edition": "Jerome, PL 25, Haggai, cols.1387–1416",
+      "url": "https://dapytains.biblindex.org/en/work-editions/commentarius-in-aggaeum/patrologia-latina-25",
+      "query": "Compare the independently composed prophet book with the collected Twelve title. Historic Migne and modern CCSL pagination are separate.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "jen",
+      "title": "InterVarsity Press, historical author’s modern human translation",
+      "edition": "Thomas P. Scheck with collaborators, volume I (2016)",
+      "url": "https://shop.ivpress.com/commentaries-on-the-twelve-prophets-vol-1",
+      "query": "Scheck and collaborators, publisher table of volume I explicitly includes Haggai. The modern human English is distinct from Sophia’s digital rendering.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "cyr",
+      "title": "Pinned First1KGreek original of Cyril, checked XML",
+      "edition": "P. E. Pusey, Oxford 1868, II, one native Greek book (57 encoded paragraphs), Pusey II chapter markers 241–282",
+      "url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/b38228610648b5a9b7aea7757deabb3c748b108a/data/tlg4090/tlg001/tlg4090.tlg001.1st1K-grc1.xml",
+      "query": "SHA-256 2465c823453684816937e6a445e6fd239f8d9d11f780346d7876090f4b8f2182. Checked the prophet member, nested books, page breaks and number of paragraph nodes. These are encoding controls, not verse assignments.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "hillc",
+      "title": "Human English, Cyril of Alexandria",
+      "edition": "Robert C. Hill, FOTC 124, volume III",
+      "url": "https://books.google.com/books?id=lG_NF6CrjtcC",
+      "query": "The book belongs in this Cyril volume. This is independent from his Holy Cross Theodoret, his FOTC 108 Theodore and newer machine English.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "ceng",
+      "title": "Primary unsigned released English text",
+      "edition": "Writings-Database, immutable source file",
+      "url": "https://raw.githubusercontent.com/HistoricalChristianFaith/Writings-Database/2bcc4393bc1fe8939246e665e6b3f4d3250faa09/Cyril%20of%20Alexandria/Commentary%20on%20the%20Twelve%20Minor%20Prophets/haggai.html",
+      "query": "Read the actual book-specific heading and wording. The upstream collection uses both historic and machine English; the file gives no verifiable human translator.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "cpg",
+      "title": "PG 71, digitized original with facsimiles and modern digital rendering",
+      "edition": "Cyril, PG 71, 1021–1064",
+      "url": "https://mereorthodoxy.com/the-faith-received/read/?w=pg-1702",
+      "query": "The linked PG 71 table of contents explicitly lists both the Habakkuk and Haggai original columns. The project offers facsimile images, Greek/Latin and its recent digitally produced English. This corpus must be distinguished from the Pusey encoding and the human CUA translation.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "the",
+      "title": "Theodoret, inspected Greek/modern English endpoint",
+      "edition": "PG 81 section 10.0.1–10.2.8, eight digital entries",
+      "url": "https://sophiascriptura.com/fathers/theodoret-interpretatio-prophetas-minores/9-3-1/#p-10-2-8",
+      "query": "Digital labels do not express the full underlying material. The last unit spans 2:8 to the concluding 2:21–23 and explicitly treats both the priests’ replies and the oracle at the end. It notes damaged Greek and distinguishes the LXX addition.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "hillt",
+      "title": "Holy Cross Orthodox Press, Theodoret’s human English",
+      "edition": "Robert C. Hill, Commentary on the Prophets, vol. III, 2006",
+      "url": "https://holycrossbookstore.com/products/commentaries-on-the-prophets-vol-3",
+      "query": "The twelve minor prophets are in this volume. Do not mistake the Sophia chapter labels or CUA’s separate Theodore/Cyril translations for its native edition structure.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "mops",
+      "title": "Catholic University of America Press",
+      "edition": "Theodore of Mopsuestia, Commentary on the Twelve Prophets, trans. Robert C. Hill, FOTC 108, 2004",
+      "url": "https://www.cuapress.org/9780813212081/commentary-on-the-twelve-prophets/",
+      "query": "FOTC 108 is Hill’s human English of the ancient Theodore, distinct from Theodoret and Cyril on Haggai.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "lamy",
+      "title": "Lamy’s real bilingual Syriac-Latin edition, 1886",
+      "edition": "Sancti Ephraem Syri hymni et sermones II, cols.301–310",
+      "url": "https://archive.org/details/sanctiephraemsy02lamygoog",
+      "query": "Inspect the original five-book sequence at cols.229–310. Haggai is bounded at 301–310. The 1740 Rome volume omits this book in its seven running selections. Resolve the actual medieval excerpts separately.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "syr",
+      "title": "British Library/Wright, original manuscript catalogue",
+      "edition": "Severus’s Syriac catena, Add. 12,144, 1081, minor prophets ff.14a–before 38b",
+      "url": "https://bl.syriac.uk/ms/19",
+      "query": "London Add. 12,144, ninth-century scriptural chain. Check the precise signs and attributions for the individual Syriac excerpts; the host compilation does not establish Ephrem’s personal composition.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "ish",
+      "title": "Original Syriac and French source edition",
+      "edition": "Ceslas van den Eynde, CSCO 303–304, IV: Isaïe et les Douze, 1969",
+      "url": "https://isdistribution.com/work/commentaire-disodad-de-merv-sur-lancien-testament-iv-isaie-et-les-douze/",
+      "query": "Distinguish CSCO 303 Syriac from CSCO 304 French, and Ishoʿdad from the older Syriac florilegium in Lamy.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "hes",
+      "title": "Hesychian headings and lives in a composite digital witness",
+      "edition": "PG93, constituent 9–10",
+      "url": "https://sophiascriptura.com/fathers/hesychius-jerusalem-capita-prophetarum/1/",
+      "query": "The edition explicitly says Haggai’s headings follow Zephaniah’s Life in section 9, with the opening of heading 3 missing. Section 10 contains only Haggai’s Life.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "lor",
+      "title": "Tiphaine Lorieux, critical collation and edition of Joel’s headings",
+      "edition": "Revue des Études Grecques 138.1 (2025), pp.77–109",
+      "url": "https://doi.org/10.2143/REG.138.1.3294246",
+      "query": "Critical work comparing headings/lives with separate exegetical texts. Its edited example is Joel; the attribution of the whole Capita project remains a real question.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "sch",
+      "title": "Modern original edition of the exegetical scholia",
+      "edition": "M. Eriksson, The Scholia by Hesychius of Jerusalem on the Minor Prophets, 2012",
+      "url": "https://www.avhandlingar.se/avhandling/5fb55faa0f/",
+      "query": "Mats Eriksson distinguished the 2,160 scholia in the entire collection (CPG6558) and based his edition on Catena I. Consult the edited Haggai material and distinguish original annotation from other glossators in the same margins.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "lat",
+      "title": "Heidelberg/BAV, actual Latin manuscript catalogue",
+      "edition": "Pal. lat.108 ff.218vb–221vb, RB5891",
+      "url": "https://digi.ub.uni-heidelberg.de/de/bpd/beschreibungen/bav_pal_lat_108.html",
+      "query": "The literal postil explicitly names this book between the preceding and subsequent prophetic books.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "mor",
+      "title": "Heidelberg/BAV, independent moral postil",
+      "edition": "Pal. lat.116 ff.209vb–210rb, RB5964",
+      "url": "https://digi.ub.uni-heidelberg.de/de/bpd/beschreibungen/bav_pal_lat_116.html",
+      "query": "Check the distinct moral postil and the exact change of text on the final column.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "rup",
+      "title": "Rupert of Deutz, original Latin table of native books",
+      "edition": "Commentaria in XII prophetas: prologue 36, one book 37",
+      "url": "https://ancientlibrary.net/rupert-of-deutz-commentaria-in-duodecim-prophetas-minores/",
+      "query": "The book has its own prologue and one book before Zechariah.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "aux",
+      "title": "Critical edition publisher, authorship and actual native bounds",
+      "edition": "Gryson, CCCM 135G, following CCCM 135F",
+      "url": "https://www.corpuschristianorum.org/post/haimo-of-auxerre-s-commentaries-on-the-first-four-minor-prophets",
+      "query": "Gryson CCCM135G: Heiric, not his teacher Haimo, authored the last eight prophet commentaries, including Haggai.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "glo",
+      "title": "IRHT/CNRS critical biblical gloss",
+      "edition": "Haggai, book 49",
+      "url": "https://gloss-e.irht.cnrs.fr/php/editions.php?id=glo&numLivre=49",
+      "query": "Separate the biblical text, ordinary gloss and postil. A Jerome prologue does not transfer authorship of the commentary.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "hug",
+      "title": "IRHT/CNRS critical biblical postil",
+      "edition": "Haggai, book 49",
+      "url": "https://gloss-e.irht.cnrs.fr/php/editions.php?id=hug&numLivre=49",
+      "query": "Separate the biblical text, ordinary gloss and postil. A Jerome prologue does not transfer authorship of the commentary.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "gil",
+      "title": "Saint-Omer, Bibliothèque de l’Agglomération",
+      "edition": "MS 220, Gilbertus Universalis, Daniel and the minor prophets",
+      "url": "https://bibliotheque-numerique.bibliotheque-agglo-stomer.fr/notices/item/18034-glose-ordinaire-sur-daniel-et-les-petits-prophetes",
+      "query": "Saint-Omer MS220, gloss on Daniel and the Twelve; seek the individual constituent.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "and",
+      "title": "Brepols, editors Frans van Liere and Mark Zier",
+      "edition": "CCCM 53G, Andrew of Saint Victor, Opera VIII, 2007",
+      "url": "https://www.brepols.net/products/IS-9782503526188-1",
+      "query": "CCCM 53G, Andrew’s critical Latin Twelve. Locate the book in its original witnesses.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "al",
+      "title": "University of Waterloo, original historical volume",
+      "edition": "Albert, Opera omnia, Borgnet XIX (1892), Enarrationes in XII prophetas",
+      "url": "https://albertusmagnus.uwaterloo.ca/PDFs/Borgnet-volumen%2019.pdf",
+      "query": "Borgnet XIX, original Latin Enarrationes on the Twelve.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "lux",
+      "title": "Brepols, original edition account",
+      "edition": "William of Luxi, CCCM 219; a selected portion of his postil on the Twelve",
+      "url": "https://www.brepols.net/products/IS-9782503051918-1",
+      "query": "CCCM219 documents the larger project but prints the individual Jonah and Baruch. Seek the actual manuscript constituent.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "his",
+      "title": "Charles Conroy, bibliographic collation of pre-1800 Christian sources",
+      "edition": "Commentaries on the Twelve: historical editions, modern critical texts and English translations",
+      "url": "https://www.cjconroy.net/bib/twelve-hisin-ch.htm",
+      "query": "Historical printing/series index, including the named early modern full-Twelve editions below.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "arias",
+      "title": "Digitized contemporary printed book",
+      "edition": "Benito Arias Montano, Commentaria in duodecim prophetas, Plantin",
+      "url": "https://books.google.com/books?id=Qe-E1bPMGjIC",
+      "query": "Arias Montano’s personally authored printed Twelve commentary.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "pat",
+      "title": "Digitised Naples printing of the two-volume commentary",
+      "edition": "Antonio Patrono SJ, Felix Carolus Mosca, Naples 1743",
+      "url": "https://books.google.com/books?id=YUlw7StZvfYC",
+      "query": "Printed Naples 1743, two-volume Twelve.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "lap",
+      "title": "Cornelius a Lapide’s recent English project",
+      "edition": "Haggai in the digital collection",
+      "url": "https://lapide.org/43_Aggaeus_Argumentum.html",
+      "query": "The current project credits its English work to Claude. Keep the source’s scholastic commentary, digital translation and earlier human Gospel translations separate.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "eck",
+      "title": "Smolinsky, primary manuscript/print comparison",
+      "edition": "UB München 2° Cod. ms. 37 and the subsequent independent printing",
+      "url": "https://freidok.uni-freiburg.de/data/3445",
+      "query": "The codex has Habakkuk ff.1–23, Zephaniah ff.71v–83v and Haggai ff.84–90. The substantially expanded Haggai printing of 1538 is distinct from these lecture notes. His lectures on Malachi are reported lost.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "eckpr",
+      "title": "Historic library catalogue of the original print",
+      "edition": "Salingiaci 1538, Johannes Eck, Super Aggaeo propheta",
+      "url": "https://www.e-rara.ch/download/pdf/6278319.pdf#page=92",
+      "query": "A separate historical original edition, corroborated and identified as Solingen by the manuscript study. Older derivative references give conflicting print towns.",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "aups",
+      "title": "Augustine on Psalm 149, historical English",
+      "edition": "Retained NPNF I.8, physical lines 68533–68537",
+      "url": "https://www.newadvent.org/fathers/1801149.htm",
+      "query": "The author explains the word of the Lord in the prophet’s hand as power to preach, not a physical object held in the fingers.",
+      "checked_on": "2026-12-03"
+    }
+  ],
+  "catalogue_leads": [
+    {
+      "token": "Agg",
+      "author": "Augustine of Hippo",
+      "title": "De civitate Dei",
+      "source_ids": [
+        "aug"
+      ],
+      "bibliographic_locator": "XVIII.35 Haggai paragraph (present), XVIII.45 and XVIII.48 (entire additional chapters).",
+      "coverage_basis": "The admitted paragraph comments on the shaking and the desired of the nations in canonical 2:7–8. Chapters 45 and 48 explain the desired of the nations, the later house and its peace, 2:8 and 2:10.",
+      "identity_limit": "18.45 and 18.48 do not discuss the intervening silver and gold in 2:9. Their English chapter numbers for the Scripture citation differ from the Clementine; check the actual clauses. The general edition credit is Marcus Dods; George Wilson translated this book.",
+      "next_action": "Collate the actual constituent in the identified edition. Establish native sections, independently check any available English, and record the author standing and rights of each expression.",
+      "rights_limit": "A print or manuscript locator records a witness. Original wording, modern apparatus, digital encoding and each translation require expression-specific review before publication.",
+      "work_id": "work.augustine.de-civitate-dei"
+    },
+    {
+      "token": "Agg",
+      "author": "John Chrysostom",
+      "title": "Homilies on First Corinthians",
+      "source_ids": [
+        "chr"
+      ],
+      "bibliographic_locator": "Homily 34, §9: Aggeus 2:9–10, with the homily’s further response to the riches and poverty saying.",
+      "coverage_basis": "The silver and gold passage absent from the two Augustine units is explicitly interpreted here. The source distinguishes prophecies about the temple from the interlocutor’s unbiblical addition.",
+      "identity_limit": "The title of homily 34 gives 1 Cor 13:8; the numbered section itself turns to the distinct Haggai passage.",
+      "next_action": "Collate the actual constituent in the identified edition. Establish native sections, independently check any available English, and record the author standing and rights of each expression.",
+      "rights_limit": "A print or manuscript locator records a witness. Original wording, modern apparatus, digital encoding and each translation require expression-specific review before publication.",
+      "work_id": "work.john-chrysostom.homilies-on-first-corinthians"
+    },
+    {
+      "token": "Agg",
+      "author": "John Cassian",
+      "title": "Conlationes",
+      "source_ids": [
+        "cass"
+      ],
+      "bibliographic_locator": "XXIV.13 on daily distraction and the lost gain, Agg 1:6.",
+      "coverage_basis": "Cassian expressly identifies the prophet, quotes the bag with holes, and expounds its image in the ascetic life.",
+      "identity_limit": "Separate the valid passage from the misassigned Ezekiel quotation in XXIV.25, and attribute the dialogue to its actual work and speaker.",
+      "next_action": "Collate the actual constituent in the identified edition. Establish native sections, independently check any available English, and record the author standing and rights of each expression.",
+      "rights_limit": "A print or manuscript locator records a witness. Original wording, modern apparatus, digital encoding and each translation require expression-specific review before publication.",
+      "work_id": "work.john-cassian.conlationes"
+    },
+    {
+      "token": "Agg",
+      "author": "Jerome",
+      "title": "Commentarii in prophetas minores",
+      "source_ids": [
+        "jer",
+        "jcrit",
+        "jen"
+      ],
+      "bibliographic_locator": "Single book to Paula and Eustochium, Latin PL25, 1387–1416.",
+      "coverage_basis": "A book-specific, sustained commentary compares Latin renderings from Hebrew and the Greek tradition. Original, modern human and recent machine expressions can be independently identified.",
+      "identity_limit": "No rights to republish Scheck’s edition or the other digital translations follow from the Latin’s age.",
+      "next_action": "Collate the actual constituent in the identified edition. Establish native sections, independently check any available English, and record the author standing and rights of each expression.",
+      "rights_limit": "A print or manuscript locator records a witness. Original wording, modern apparatus, digital encoding and each translation require expression-specific review before publication."
+    },
+    {
+      "token": "Agg",
+      "author": "Cyril of Alexandria",
+      "title": "In XII Prophetas",
+      "source_ids": [
+        "cyr",
+        "hillc",
+        "ceng",
+        "cpg"
+      ],
+      "bibliographic_locator": "one native Greek book (57 encoded paragraphs), Pusey II chapter markers 241–282; Hill, FOTC 124, volume III.",
+      "coverage_basis": "An inspected full native-book Greek witness is accompanied by independently documented human and digital English expressions.",
+      "identity_limit": "The critical apparatus is not Cyril’s running prose; identical titles on later mirrors do not establish independent historical translations.",
+      "next_action": "Collate the actual constituent in the identified edition. Establish native sections, independently check any available English, and record the author standing and rights of each expression.",
+      "rights_limit": "A print or manuscript locator records a witness. Original wording, modern apparatus, digital encoding and each translation require expression-specific review before publication."
+    },
+    {
+      "token": "Agg",
+      "author": "Theodoret of Cyrus",
+      "title": "Interpretatio in xii prophetas minores",
+      "source_ids": [
+        "the",
+        "hillt"
+      ],
+      "bibliographic_locator": "PG 81 section 10.0.1–10.2.8, eight digital entries.",
+      "coverage_basis": "His final grouping actually proceeds through the final oracle on Zerubbabel; an identifier beginning at 2:8 is not an ending at that verse.",
+      "identity_limit": "Never silently reconstruct the damaged or missing words of the digital scan. The original and recent English are independent of Hill’s human translation.",
+      "next_action": "Collate the actual constituent in the identified edition. Establish native sections, independently check any available English, and record the author standing and rights of each expression.",
+      "rights_limit": "A print or manuscript locator records a witness. Original wording, modern apparatus, digital encoding and each translation require expression-specific review before publication."
+    },
+    {
+      "token": "Agg",
+      "author": "Theodore of Mopsuestia",
+      "title": "Commentary on the Twelve Minor Prophets",
+      "source_ids": [
+        "mops"
+      ],
+      "bibliographic_locator": "H. N. Sprenger’s 1977 critical Greek and Robert C. Hill’s single FOTC 108 volume.",
+      "coverage_basis": "An identifiable complete Twelve compilation with a separate Haggai constituent.",
+      "identity_limit": "Current Catholic standing must be applied independently of the freedom of the older Greek printing.",
+      "next_action": "Collate the actual constituent in the identified edition. Establish native sections, independently check any available English, and record the author standing and rights of each expression.",
+      "rights_limit": "A print or manuscript locator records a witness. Original wording, modern apparatus, digital encoding and each translation require expression-specific review before publication."
+    },
+    {
+      "token": "Agg",
+      "author": "Syriac exegetes transmitted under Ephrem’s name",
+      "title": "Scholia in duodecim prophetas",
+      "source_ids": [
+        "lamy",
+        "syr"
+      ],
+      "bibliographic_locator": "Lamy II, 301–310, in a five-prophet sequence; Add.12,144 offers comparison.",
+      "coverage_basis": "An edition-native Syriac and Latin commentary witness exists on this prophet; the 1740 Rome series is not the matching print.",
+      "identity_limit": "Distinguish the compiler Severus and various excerpted voices from an unquestioned fourth-century work by Ephrem.",
+      "next_action": "Collate the actual constituent in the identified edition. Establish native sections, independently check any available English, and record the author standing and rights of each expression.",
+      "rights_limit": "A print or manuscript locator records a witness. Original wording, modern apparatus, digital encoding and each translation require expression-specific review before publication."
+    },
+    {
+      "token": "Agg",
+      "author": "Ishoʿdad of Merv",
+      "title": "Commentary on the Old Testament",
+      "source_ids": [
+        "ish"
+      ],
+      "bibliographic_locator": "Volume IV, Isaiah and the Twelve, original CSCO 303 and French CSCO 304.",
+      "coverage_basis": "An identifiable East Syriac collection for the individual book’s native lemmata.",
+      "identity_limit": "No independent original-to-English publication is established by the French translation.",
+      "next_action": "Collate the actual constituent in the identified edition. Establish native sections, independently check any available English, and record the author standing and rights of each expression.",
+      "rights_limit": "A print or manuscript locator records a witness. Original wording, modern apparatus, digital encoding and each translation require expression-specific review before publication."
+    },
+    {
+      "token": "Agg",
+      "author": "Hesychius of Jerusalem (traditional attribution)",
+      "title": "Capita et vitae prophetarum",
+      "source_ids": [
+        "hes",
+        "lor"
+      ],
+      "bibliographic_locator": "Check constituent 9 for the headings, section 10 for the separate Life.",
+      "coverage_basis": "A historical series of chapter summaries and short biographical traditions.",
+      "identity_limit": "Treat the separate Greek commentary scholia, the prophet himself and web section numbers independently.",
+      "next_action": "Collate the actual constituent in the identified edition. Establish native sections, independently check any available English, and record the author standing and rights of each expression.",
+      "rights_limit": "A print or manuscript locator records a witness. Original wording, modern apparatus, digital encoding and each translation require expression-specific review before publication."
+    },
+    {
+      "token": "Agg",
+      "author": "Hesychius of Jerusalem",
+      "title": "Scholia on the Minor Prophets",
+      "source_ids": [
+        "sch"
+      ],
+      "bibliographic_locator": "Eriksson’s collated Greek Twelve scholia, Uppsala 2012.",
+      "coverage_basis": "Identifiable exegetical source in addition to the PG93 summary series.",
+      "identity_limit": "Acquisition and individual lemma attribution still require direct examination.",
+      "next_action": "Collate the actual constituent in the identified edition. Establish native sections, independently check any available English, and record the author standing and rights of each expression.",
+      "rights_limit": "A print or manuscript locator records a witness. Original wording, modern apparatus, digital encoding and each translation require expression-specific review before publication."
+    },
+    {
+      "token": "Agg",
+      "author": "Nicholas of Lyra",
+      "title": "Postilla litteralis super totam Bibliam",
+      "source_ids": [
+        "lat"
+      ],
+      "bibliographic_locator": "Pal. lat.108 ff.218vb–221vb, RB5891",
+      "coverage_basis": "Book-specific, physically delimited continuing original Latin exposition.",
+      "identity_limit": "The moral postil has its own shelfmark and bounds.",
+      "next_action": "Collate the actual constituent in the identified edition. Establish native sections, independently check any available English, and record the author standing and rights of each expression.",
+      "rights_limit": "A print or manuscript locator records a witness. Original wording, modern apparatus, digital encoding and each translation require expression-specific review before publication."
+    },
+    {
+      "token": "Agg",
+      "author": "Nicholas of Lyra",
+      "title": "Postilla moralis in Aggaeum",
+      "source_ids": [
+        "mor"
+      ],
+      "bibliographic_locator": "Pal. lat.116 ff.209vb–210rb, RB5964",
+      "coverage_basis": "Separately documented moral exposition of this prophet.",
+      "identity_limit": "The folio endpoints are specific to the moral postil.",
+      "next_action": "Collate the actual constituent in the identified edition. Establish native sections, independently check any available English, and record the author standing and rights of each expression.",
+      "rights_limit": "A print or manuscript locator records a witness. Original wording, modern apparatus, digital encoding and each translation require expression-specific review before publication."
+    },
+    {
+      "token": "Agg",
+      "author": "Rupert of Deutz",
+      "title": "In XII prophetas minores commentaria",
+      "source_ids": [
+        "rup"
+      ],
+      "bibliographic_locator": "Native prologue 36, one book 37.",
+      "coverage_basis": "Distinct sustained Latin exposition.",
+      "identity_limit": "Keep this work separate from Rupert’s De sancta Trinitate.",
+      "next_action": "Locate the full surviving source and each independent human or machine translation, then review the passage boundaries, rights and author standing.",
+      "rights_limit": "Edition text, digital encoding, apparatus and each translation require separate rights checks before reuse."
+    },
+    {
+      "token": "Agg",
+      "author": "Heiric of Auxerre",
+      "title": "Commentarii in prophetas minores",
+      "source_ids": [
+        "aux"
+      ],
+      "bibliographic_locator": "Heiric’s later eight (Jonah–Malachi), CCCM 135G.",
+      "coverage_basis": "Secures the medieval work identity and separates legacy Haimo of Auxerre/Halberstadt print forms.",
+      "identity_limit": "Rely on the critical attribution. Do not merge original work records or promote older printed names from title strings.",
+      "next_action": "Collate the actual constituent in the identified edition. Establish native sections, independently check any available English, and record the author standing and rights of each expression.",
+      "rights_limit": "A print or manuscript locator records a witness. Original wording, modern apparatus, digital encoding and each translation require expression-specific review before publication."
+    },
+    {
+      "token": "Agg",
+      "author": "Medieval Latin glossators",
+      "title": "Glossa ordinaria cum Biblia latina",
+      "source_ids": [
+        "glo"
+      ],
+      "bibliographic_locator": "Ordinary gloss, IRHT book 49.",
+      "coverage_basis": "A book-specific medieval collection.",
+      "identity_limit": "Walafrid’s historical name in a catalogue does not authenticate these glosses.",
+      "next_action": "Locate the full surviving source and each independent human or machine translation, then review the passage boundaries, rights and author standing.",
+      "rights_limit": "Edition text, digital encoding, apparatus and each translation require separate rights checks before reuse."
+    },
+    {
+      "token": "Agg",
+      "author": "Hugh of Saint-Cher",
+      "title": "Postillae in universa Biblia",
+      "source_ids": [
+        "hug"
+      ],
+      "bibliographic_locator": "Dominican biblical postil, IRHT book 49.",
+      "coverage_basis": "A book-level route to the independent postil.",
+      "identity_limit": "An adjacent prologue is separate from Hugh’s running commentary.",
+      "next_action": "Locate the full surviving source and each independent human or machine translation, then review the passage boundaries, rights and author standing.",
+      "rights_limit": "Edition text, digital encoding, apparatus and each translation require separate rights checks before reuse."
+    },
+    {
+      "token": "Agg",
+      "author": "Gilbertus Universalis",
+      "title": "Glossa super Danielem et duodecim prophetas",
+      "source_ids": [
+        "gil"
+      ],
+      "bibliographic_locator": "Saint-Omer MS220.",
+      "coverage_basis": "A distinct Twelve gloss.",
+      "identity_limit": "Physical constituent leaves require individual confirmation.",
+      "next_action": "Locate the full surviving source and each independent human or machine translation, then review the passage boundaries, rights and author standing.",
+      "rights_limit": "Edition text, digital encoding, apparatus and each translation require separate rights checks before reuse."
+    },
+    {
+      "token": "Agg",
+      "author": "Andrew of Saint Victor",
+      "title": "Expositio super duodecim prophetas",
+      "source_ids": [
+        "and"
+      ],
+      "bibliographic_locator": "CCCM53G, F. van Liere and M. Zier.",
+      "coverage_basis": "Historical original with identifiable critical edition on the Twelve.",
+      "identity_limit": "Establish the exact book limits in the edition before passage admission.",
+      "next_action": "Locate the full surviving source and each independent human or machine translation, then review the passage boundaries, rights and author standing.",
+      "rights_limit": "Edition text, digital encoding, apparatus and each translation require separate rights checks before reuse."
+    },
+    {
+      "token": "Agg",
+      "author": "William of Luxi",
+      "title": "Postilla super duodecim prophetas",
+      "source_ids": [
+        "lux"
+      ],
+      "bibliographic_locator": "Larger Postilla on the Twelve documented by CCCM219.",
+      "coverage_basis": "Identifiable larger work for a book-specific manuscript search.",
+      "identity_limit": "Printed Jonah and Baruch cannot supply a Haggai text.",
+      "next_action": "Locate the full surviving source and each independent human or machine translation, then review the passage boundaries, rights and author standing.",
+      "rights_limit": "Edition text, digital encoding, apparatus and each translation require separate rights checks before reuse."
+    },
+    {
+      "token": "Agg",
+      "author": "Albert the Great",
+      "title": "Commentarii in duodecim prophetas minores",
+      "source_ids": [
+        "al",
+        "his"
+      ],
+      "bibliographic_locator": "Borgnet XIX, Enarrationes on the Twelve.",
+      "coverage_basis": "Identifiable Latin commentary in the original historical print.",
+      "identity_limit": "Keep book-conditioned harvest titles and broader aliases distinct.",
+      "next_action": "Locate the full surviving source and each independent human or machine translation, then review the passage boundaries, rights and author standing.",
+      "rights_limit": "Edition text, digital encoding, apparatus and each translation require separate rights checks before reuse."
+    },
+    {
+      "token": "Agg",
+      "author": "Denis the Carthusian",
+      "title": "Enarratio in Aggaeum prophetam",
+      "source_ids": [
+        "his"
+      ],
+      "bibliographic_locator": "Opera X and older Cologne original printed editions.",
+      "coverage_basis": "Identifiable Carthusian work in the earlier Twelve project.",
+      "identity_limit": "A whole English expression is not established.",
+      "next_action": "Collate the actual constituent in the identified edition. Establish native sections, independently check any available English, and record the author standing and rights of each expression.",
+      "rights_limit": "A print or manuscript locator records a witness. Original wording, modern apparatus, digital encoding and each translation require expression-specific review before publication."
+    },
+    {
+      "token": "Agg",
+      "author": "Cornelius a Lapide",
+      "title": "Commentaria in Scripturam Sacram",
+      "source_ids": [
+        "lap",
+        "his"
+      ],
+      "bibliographic_locator": "The historical Antwerp commentary on the Twelve and the book-specific Lapide.org entry.",
+      "coverage_basis": "The Latin and the recent machine English can be identified individually.",
+      "identity_limit": "A historic translation of another biblical book does not establish a complete human English here.",
+      "next_action": "Locate the full surviving source and each independent human or machine translation, then review the passage boundaries, rights and author standing.",
+      "rights_limit": "Edition text, digital encoding, apparatus and each translation require separate rights checks before reuse."
+    },
+    {
+      "token": "Agg",
+      "author": "Benito Arias Montano",
+      "title": "Commentaria in duodecim prophetas",
+      "source_ids": [
+        "arias",
+        "his"
+      ],
+      "bibliographic_locator": "Plantin, Antwerp 1571; author-revised edition 1583.",
+      "coverage_basis": "A personally authored commentary distinct from his editorial work on polyglot Bibles.",
+      "identity_limit": "Haggai-specific names in the harvest and the whole-book title are provisional co-references until a specific edition and textual unit are matched.",
+      "next_action": "Identify the full original and every English expression in its own edition. Collate the opening and closing units and their actual biblical text, then verify attribution, standing and rights for each admission.",
+      "rights_limit": "Printed originals, digitized images, modern critical text, digital encoding and English translations have independent reuse conditions; a catalogue lead certifies none of their releases."
+    },
+    {
+      "token": "Agg",
+      "author": "Francisco Ribera",
+      "title": "In Librum Duodecim Prophetarum Commentarii",
+      "source_ids": [
+        "his"
+      ],
+      "bibliographic_locator": "Salamanca 1587; Richard Gibbons’s revised edition, Douai 1612; shorter historical selection Salamanca 1598.",
+      "coverage_basis": "The extensive complete source and the abridged selection have separate published expressions.",
+      "identity_limit": "Do not use the 1598 selecta as proof that all questions in the full original are held or translated.",
+      "next_action": "Identify the full original and every English expression in its own edition. Collate the opening and closing units and their actual biblical text, then verify attribution, standing and rights for each admission.",
+      "rights_limit": "Printed originals, digitized images, modern critical text, digital encoding and English translations have independent reuse conditions; a catalogue lead certifies none of their releases."
+    },
+    {
+      "token": "Agg",
+      "author": "Gaspar Sanchez",
+      "title": "In duodecim prophetas minores commentarii",
+      "source_ids": [
+        "his"
+      ],
+      "bibliographic_locator": "Lyon 1621, the Twelve with a paraphrase and separate Baruch commentary.",
+      "coverage_basis": "Signed original print containing a Haggai constituent distinct from Sánchez’s major prophets commentaries.",
+      "identity_limit": "The separate Baruch heading and separately published Daniel/Ezekiel volume do not share the Haggai scope.",
+      "next_action": "Identify the full original and every English expression in its own edition. Collate the opening and closing units and their actual biblical text, then verify attribution, standing and rights for each admission.",
+      "rights_limit": "Printed originals, digitized images, modern critical text, digital encoding and English translations have independent reuse conditions; a catalogue lead certifies none of their releases."
+    },
+    {
+      "token": "Agg",
+      "author": "Pedro de Figueiró",
+      "title": "Commentarios in duodecim prophetas minores",
+      "source_ids": [
+        "his"
+      ],
+      "bibliographic_locator": "Opera II, Lyon 1615; different works in volume I.",
+      "coverage_basis": "A specifically identified Latin Twelve Prophets commentary; Haggai leaves and any published English remain to be collated.",
+      "identity_limit": "Neither the Psalms nor the Jeremiah and Lamentations material in the first volume belongs to this work.",
+      "next_action": "Identify the full original and every English expression in its own edition. Collate the opening and closing units and their actual biblical text, then verify attribution, standing and rights for each admission.",
+      "rights_limit": "Printed originals, digitized images, modern critical text, digital encoding and English translations have independent reuse conditions; a catalogue lead certifies none of their releases."
+    },
+    {
+      "token": "Agg",
+      "author": "Paulo de Palacios Salazar",
+      "title": "In XII prophetas quos minores vocant commentarius",
+      "source_ids": [
+        "his"
+      ],
+      "bibliographic_locator": "Vila Verde 1581; Cologne 1583; Lyon 1584.",
+      "coverage_basis": "Three historical editions identify the Portuguese author and work on the Twelve with Haggai included.",
+      "identity_limit": "Distinct from Miguel de Palacio’s 1593 Salamanca Explanationes, despite closely related names.",
+      "next_action": "Identify the full original and every English expression in its own edition. Collate the opening and closing units and their actual biblical text, then verify attribution, standing and rights for each admission.",
+      "rights_limit": "Printed originals, digitized images, modern critical text, digital encoding and English translations have independent reuse conditions; a catalogue lead certifies none of their releases."
+    },
+    {
+      "token": "Agg",
+      "author": "Miguel de Palacio",
+      "title": "Explanationes in duodecim prophetas minores",
+      "source_ids": [
+        "his"
+      ],
+      "bibliographic_locator": "Salamanca 1593, Juan and Andrés Renaut.",
+      "coverage_basis": "Separate author work, with four senses named in its printed title.",
+      "identity_limit": "Do not identify Miguel with Paulo de Palacios or use the latter’s publication date.",
+      "next_action": "Identify the full original and every English expression in its own edition. Collate the opening and closing units and their actual biblical text, then verify attribution, standing and rights for each admission.",
+      "rights_limit": "Printed originals, digitized images, modern critical text, digital encoding and English translations have independent reuse conditions; a catalogue lead certifies none of their releases."
+    },
+    {
+      "token": "Agg",
+      "author": "Francisco de Messina",
+      "title": "Paraphrasis in duodecim prophetas",
+      "source_ids": [
+        "his"
+      ],
+      "bibliographic_locator": "Antwerp 1597, printed after the distinct Lectura in Zachariam.",
+      "coverage_basis": "The complete Haggai exposition to locate is a prophet paraphrase; the longer host’s specially titled lecture belongs to Zechariah.",
+      "identity_limit": "The long Zechariah lecture cannot be taken as proof of a length-equivalent running commentary on Haggai.",
+      "next_action": "Identify the full original and every English expression in its own edition. Collate the opening and closing units and their actual biblical text, then verify attribution, standing and rights for each admission.",
+      "rights_limit": "Printed originals, digitized images, modern critical text, digital encoding and English translations have independent reuse conditions; a catalogue lead certifies none of their releases."
+    },
+    {
+      "token": "Agg",
+      "author": "Cristóbal de Castro",
+      "title": "Commentariorum in duodecim prophetas libri duodecim",
+      "source_ids": [
+        "his"
+      ],
+      "bibliographic_locator": "Lyon 1615, Horace Cardon.",
+      "coverage_basis": "A named Jesuit work arranged in twelve books with a specific historical printing.",
+      "identity_limit": "Verify the actual Haggai pages in the print before instantiating any original or English units.",
+      "next_action": "Identify the full original and every English expression in its own edition. Collate the opening and closing units and their actual biblical text, then verify attribution, standing and rights for each admission.",
+      "rights_limit": "Printed originals, digitized images, modern critical text, digital encoding and English translations have independent reuse conditions; a catalogue lead certifies none of their releases."
+    },
+    {
+      "token": "Agg",
+      "author": "Isaac-Louis Le Maistre de Sacy and collaborators",
+      "title": "Les Douze petits prophètes avec une explication",
+      "source_ids": [
+        "his"
+      ],
+      "bibliographic_locator": "Paris 1679 (two imprints); Paris 1680 second edition.",
+      "coverage_basis": "Documented literal and spiritual French exposition accompanying the translation contains the Twelve and supplies a contemporary source.",
+      "identity_limit": "Collaborative responsibility must be established by constituent; French is independent of historical English.",
+      "next_action": "Identify the full original and every English expression in its own edition. Collate the opening and closing units and their actual biblical text, then verify attribution, standing and rights for each admission.",
+      "rights_limit": "Printed originals, digitized images, modern critical text, digital encoding and English translations have independent reuse conditions; a catalogue lead certifies none of their releases."
+    },
+    {
+      "token": "Agg",
+      "author": "Louis de Carrières",
+      "title": "Commentaire litteral sur les douze petits prophetes",
+      "source_ids": [
+        "his"
+      ],
+      "bibliographic_locator": "Paris 1714; Nancy 1740 XIV pp.1–298.",
+      "coverage_basis": "An original French commentary distinct from the Maccabees exposition printed later in the latter volume.",
+      "identity_limit": "Its identity does not transfer from its publisher or from Calmet and other Catholic Bible commentators.",
+      "next_action": "Identify the full original and every English expression in its own edition. Collate the opening and closing units and their actual biblical text, then verify attribution, standing and rights for each admission.",
+      "rights_limit": "Printed originals, digitized images, modern critical text, digital encoding and English translations have independent reuse conditions; a catalogue lead certifies none of their releases."
+    },
+    {
+      "token": "Agg",
+      "author": "Antonio Patrono",
+      "title": "In duodecim prophetas minores commentarii",
+      "source_ids": [
+        "pat",
+        "his"
+      ],
+      "bibliographic_locator": "Naples 1743, two Latin volumes, Felix Carolus Mosca.",
+      "coverage_basis": "An identified Jesuit commentator on the Twelve and a separate published Latin source for the Haggai survey.",
+      "identity_limit": "Confirm the precise Haggai leaves in the first volume and the presence of any independent English translation.",
+      "next_action": "Identify the full original and every English expression in its own edition. Collate the opening and closing units and their actual biblical text, then verify attribution, standing and rights for each admission.",
+      "rights_limit": "Printed originals, digitized images, modern critical text, digital encoding and English translations have independent reuse conditions; a catalogue lead certifies none of their releases."
+    },
+    {
+      "token": "Agg",
+      "author": "Augustin Calmet",
+      "title": "Commentaire littéral sur tous les livres de l'Ancien et du Nouveau Testament: Aggée",
+      "source_ids": [
+        "his"
+      ],
+      "bibliographic_locator": "Paris, Pierre Emery, 1715, first edition; Paris, Emery, Saugrain and Martin, 1719, corrected edition, Les XII Petits Prophetes.",
+      "coverage_basis": "Existing book-specific scholarly lead and complete-work search are retained together.",
+      "identity_limit": "An excerpt attributed to Calmet in another commentator does not replace the original French. Collate the specific print and source before making a scope claim.",
+      "next_action": "Identify the full original and every English expression in its own edition. Collate the opening and closing units and their actual biblical text, then verify attribution, standing and rights for each admission.",
+      "rights_limit": "Printed originals, digitized images, modern critical text, digital encoding and English translations have independent reuse conditions; a catalogue lead certifies none of their releases."
+    },
+    {
+      "token": "Agg",
+      "author": "Johann Eck",
+      "title": "Super Aggaeo propheta commentarius",
+      "source_ids": [
+        "eck",
+        "eckpr"
+      ],
+      "bibliographic_locator": "Haggai lectures in LMU Munich, 2° Cod. ms. 37, ff.84–90; substantially expanded print in Solingen, 1538.",
+      "coverage_basis": "Eck’s teaching notes and expanded print are identifiable and related, with distinct native bounds.",
+      "identity_limit": "These are not ff.1–23 (Habakkuk), nor the preceding Zephaniah material. Print left with its own historical language forms and receipts.",
+      "next_action": "Collate the actual constituent in the identified edition. Establish native sections, independently check any available English, and record the author standing and rights of each expression.",
+      "rights_limit": "A print or manuscript locator records a witness. Original wording, modern apparatus, digital encoding and each translation require expression-specific review before publication."
+    },
+    {
+      "token": "Agg",
+      "author": "Georg Witzel",
+      "title": "Auslegunge des Propheten Haggai vom Bawe Göttlichs Hauses",
+      "source_ids": [
+        "eck"
+      ],
+      "bibliographic_locator": "Mainz 1542, historical German exposition; Smolinsky n.41.",
+      "coverage_basis": "A specific vernacular Haggai work independent of the earlier Latin Eck printing.",
+      "identity_limit": "Record the 1542 edition and separately verify surviving exemplars, author’s contemporary standing and English.",
+      "next_action": "Collate the actual constituent in the identified edition. Establish native sections, independently check any available English, and record the author standing and rights of each expression.",
+      "rights_limit": "A print or manuscript locator records a witness. Original wording, modern apparatus, digital encoding and each translation require expression-specific review before publication."
+    },
+    {
+      "token": "Agg",
+      "author": "Augustine of Hippo",
+      "title": "Enarrationes in Psalmos",
+      "source_ids": [
+        "aups"
+      ],
+      "bibliographic_locator": "Psalm 149, exposition of the two-edged swords in their hands; consult the specific Haggai formula (1:1 or repeated 1:3).",
+      "coverage_basis": "A distinct authentic interpretation of Haggai’s commissioned hand in connection with the psalm.",
+      "identity_limit": "Verify which repeated superscription is actually quoted; do not automatically admit every occurrence simply because its wording matches.",
+      "next_action": "Collate the actual constituent in the identified edition. Establish native sections, independently check any available English, and record the author standing and rights of each expression.",
+      "rights_limit": "A print or manuscript locator records a witness. Original wording, modern apparatus, digital encoding and each translation require expression-specific review before publication.",
+      "work_id": "work.augustine.enarrationes-in-psalmos"
+    }
+  ],
+  "queue_review": {
+    "command": "tools/commentary-work-index queue --book Agg --json",
+    "scope": "Complete working-tree queue at HEAD 509b8e1f4741e438bea05a15dfbe5a2d539ec7a8 with staged source update; fragment-loci SHA-256 1bbb041dc21d585dd3be0ea600681a09cd5365ac6f8922e2a23ed0fa0ba49991.",
+    "totals": {
+      "actions": {
+        "excluded": 2,
+        "inspect-located-witness": 1,
+        "inspect-registered-edition": 1,
+        "locate-complete-edition": 11,
+        "review-author-standing": 32,
+        "review-identity": 2
+      },
+      "book_attributions": 48,
+      "books": 1,
+      "queue_entries": 49,
+      "registered_works": 1,
+      "scope": {
+        "eligible": 15,
+        "excluded": 2,
+        "unreviewed": 32
+      },
+      "verified_expressions": 0,
+      "whole_expressions": 0
+    },
+    "discovery_class_counts": {
+      "admitted_passages": 1,
+      "book_attributions": 46,
+      "witnesses": 2
+    },
+    "rows": [
+      {
+        "key": "work.augustine.de-civitate-dei",
+        "title": "De civitate Dei",
+        "author": "Augustine of Hippo",
+        "scope": "eligible",
+        "next_action": "inspect-registered-edition",
+        "discovery_classes": [
+          "admitted_passages"
+        ],
+        "observed_names": [
+          [
+            "Augustine",
+            "De civitate Dei"
+          ],
+          [
+            "Augustine of Hippo",
+            "De civitate Dei"
+          ]
+        ],
+        "work_id": "work.augustine.de-civitate-dei"
+      },
+      {
+        "key": "lead:cyril%20of%20alexandria/in%20xii%20prophetas",
+        "title": "In XII Prophetas",
+        "author": "Cyril of Alexandria",
+        "scope": "eligible",
+        "next_action": "inspect-located-witness",
+        "discovery_classes": [
+          "witnesses"
+        ],
+        "observed_names": [
+          [
+            "Cyril of Alexandria",
+            "In XII Prophetas"
+          ]
+        ]
+      },
+      {
+        "key": "lead:cornelius%20a%20lapide/commentaria%20in%20scripturam%20sacram",
+        "title": "Commentaria in Scripturam Sacram",
+        "author": "Cornelius a Lapide",
+        "scope": "eligible",
+        "next_action": "review-identity",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Acta Apostolorum"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Acta Apostolorum, Epistolas Canonicas et Apocalypsin"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Acta Apostolorum, Epistolas canonicas et Apocalypsin"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Danielem prophetam"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Ecclesiasticum"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Epistolas Canonicas"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Esdram, Nehemiam, Tobiam, Iudith, Esther et Machabaeos"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Esdram, Nehemiam, Tobiam, Judith, Esther et Machabaeos"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Ieremiam prophetam"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Ieremiam, Threnos et Baruch"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Iosue, Iudicum, Ruth, IV libros Regum et II Paralipomenon"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Isaiam prophetam"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Jeremiam prophetam"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Numeros"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Omnes Divi Pauli Epistolas"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Pentateuchum Mosis"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Pentateuchum Mosis: In Exodum"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Pentateuchum Mosis: In Leviticum"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Pentateuchum Mosis: In Numeros"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Pentateuchum Mosis: in Genesim"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Proverbia Salomonis"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Sapientiam"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in Scripturam Sacram"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in duodecim prophetas minores"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in epistolas canonicas"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in librum Iob"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in omnes divi Pauli epistolas"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in quatuor Evangelia"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentaria in quatuor Evangelia: in Matthaeum"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentarius in Ecclesiasten"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentarius in Ecclesiasticum"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentarius in Evangelium secundum Matthaeum"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentarius in Librum Sapientiae"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentarius in epistolam ad Galatas"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentarius in quatuor Evangelia"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentary on Isaiah"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentary on the Gospel of John"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentary on the Pentateuch: Exodus"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentary on the Pentateuch: Genesis"
+          ],
+          [
+            "Cornelius a Lapide",
+            "Commentary on the Pentateuch: Leviticus"
+          ]
+        ]
+      },
+      {
+        "key": "lead:hugh%20of%20saint-cher/postillae%20in%20universa%20biblia",
+        "title": "Postillae in universa Biblia",
+        "author": "Hugh of Saint-Cher",
+        "scope": "eligible",
+        "next_action": "review-identity",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Hugh of Saint-Cher",
+            "Postilla in Acta Apostolorum"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postilla in Apocalypsim"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postilla in Danielem"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postilla in Ecclesiasticum"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postilla in Epistolam ad Romanos"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postilla in Evangelium secundum Matthaeum"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postilla in Ezechielem"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postilla in Ieremiam"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postilla in Psalterium"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postilla in Sophoniam"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postilla in epistolam ad Galatas"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postilla in epistolam ad Philippenses"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postilla in librum Iob"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postilla in totam Bibliam"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postilla on Isaiah"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postilla on Jeremiah"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postilla on the Whole Bible"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postilla super Actus Apostolorum"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postillae in Psalterium"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postillae in Universa Biblia"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postillae in totam Bibliam"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postillae in universa Biblia"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postillae in universa Biblia iuxta quadruplicem sensum"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postillae in universa Biblia: In Danielem"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postillae in universa Biblia: In Exodum"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postillae in universa Biblia: In Leviticum"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postillae in universa Biblia: In Osee"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postillae in universa Biblia: In librum Numerorum"
+          ],
+          [
+            "Hugh of Saint-Cher",
+            "Postillae in universa Biblia: in Osee"
+          ]
+        ]
+      },
+      {
+        "key": "lead:albert%20the%20great/commentarii%20in%20duodecim%20prophetas%20minores",
+        "title": "Commentarii in duodecim prophetas minores",
+        "author": "Albert the Great",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Albert the Great",
+            "Commentarii in duodecim prophetas minores"
+          ],
+          [
+            "Albert the Great",
+            "Commentarii in prophetas minores: in Osee"
+          ],
+          [
+            "Albert the Great",
+            "Enarrationes in duodecim prophetas minores"
+          ],
+          [
+            "Albert the Great",
+            "Enarrationes in prophetas minores"
+          ]
+        ]
+      },
+      {
+        "key": "lead:cyril%20of%20alexandria/commentarius%20in%20xii%20prophetas%20minores",
+        "title": "Commentarius in xii prophetas minores",
+        "author": "Cyril of Alexandria",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Cyril of Alexandria",
+            "Commentarius in XII prophetas minores"
+          ],
+          [
+            "Cyril of Alexandria",
+            "Commentarius in duodecim prophetas minores"
+          ],
+          [
+            "Cyril of Alexandria",
+            "Commentarius in xii prophetas minores"
+          ],
+          [
+            "Cyril of Alexandria",
+            "Commentary on the Twelve Prophets"
+          ]
+        ]
+      },
+      {
+        "key": "lead:denis%20the%20carthusian/enarratio%20in%20aggaeum%20prophetam",
+        "title": "Enarratio in Aggaeum prophetam",
+        "author": "Denis the Carthusian",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Denis the Carthusian",
+            "Enarratio in Aggaeum prophetam"
+          ]
+        ]
+      },
+      {
+        "key": "lead:denis%20the%20carthusian/enarrationes%20in%20universam%20bibliam",
+        "title": "Enarrationes in universam Bibliam",
+        "author": "Denis the Carthusian",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Denis the Carthusian",
+            "Commentary on Exodus"
+          ],
+          [
+            "Denis the Carthusian",
+            "Commentary on the Gospel of John"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Acta Apostolorum"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Actus Apostolorum"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Danielem prophetam"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Ecclesiasten"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Ecclesiasticum"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Epistolam II ad Corinthios"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Epistolam ad Ephesios"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Epistolam ad Romanos"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Evangelium secundum Ioannem"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Evangelium secundum Lucam"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Evangelium secundum Marcum"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Evangelium secundum Matthaeum"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Exodum"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Genesim"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Isaiam"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Isaiam prophetam"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Jeremiam prophetam"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Leviticum"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in Librum Sapientiae"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in epistolam I ad Thessalonicenses"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in epistolam I ad Timotheum"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in epistolam ad Colossenses"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in epistolam ad Galatas"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in epistolam ad Hebraeos"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in epistolam ad Philemonem"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in epistolam ad Philippenses"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in epistolam ad Titum"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in epistolam ii ad Thessalonicenses"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in librum Esther"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in librum Iob"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in librum Numerorum"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in librum Sapientiae"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in librum Tobiae"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarratio in librum primum Regum"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarrationes in Psalmos"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarrationes in duodecim prophetas minores"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarrationes in quatuor Evangelistas"
+          ],
+          [
+            "Denis the Carthusian",
+            "Enarrationes in universam Bibliam"
+          ]
+        ]
+      },
+      {
+        "key": "lead:jerome/commentarii%20in%20aggaeum%20prophetam",
+        "title": "Commentarii in Aggaeum prophetam",
+        "author": "Jerome",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Jerome",
+            "Commentarii in Aggaeum prophetam"
+          ]
+        ]
+      },
+      {
+        "key": "lead:jerome/commentariorum%20in%20aggaeum%20prophetam%20liber%20unus",
+        "title": "Commentariorum in Aggaeum prophetam liber unus",
+        "author": "Jerome",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Jerome",
+            "Commentariorum in Aggaeum prophetam liber unus"
+          ]
+        ]
+      },
+      {
+        "key": "lead:nicholas%20of%20lyra/postilla%20litteralis%20super%20totam%20bibliam",
+        "title": "Postilla litteralis super totam Bibliam",
+        "author": "Nicholas of Lyra",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Nicholas of Lyra",
+            "Literal Postill on Leviticus"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Literal Postill on the Whole Bible"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Literal Postill on the Whole Bible: Leviticus"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla Litteralis super Totam Bibliam"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis on Jeremiah"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis on Luke"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis super Evangelium Matthaei"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis super Genesim"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis super Isaiam"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis super Psalterium"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis super librum Sapientiae"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis super totam Bibliam"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis super totam Bibliam (in Michaeam)"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis super totam Bibliam: Genesis"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis super totam Bibliam: In Danielem"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis super totam Bibliam: In Exodum"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis super totam Bibliam: In Leviticum"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis super totam Bibliam: In Numeros"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis super totam Bibliam: In Osee"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis super totam Bibliam: In librum Numerorum"
+          ],
+          [
+            "Nicholas of Lyra",
+            "Postilla litteralis super totam Bibliam: in Osee"
+          ]
+        ]
+      },
+      {
+        "key": "lead:rupert%20of%20deutz/de%20sancta%20trinitate%20et%20operibus%20eius",
+        "title": "De sancta Trinitate et operibus eius",
+        "author": "Rupert of Deutz",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Rupert of Deutz",
+            "Commentaria in duodecim prophetas minores"
+          ],
+          [
+            "Rupert of Deutz",
+            "Commentary on Genesis"
+          ],
+          [
+            "Rupert of Deutz",
+            "De operibus Spiritus Sancti"
+          ],
+          [
+            "Rupert of Deutz",
+            "De sancta Trinitate et operibus eius"
+          ],
+          [
+            "Rupert of Deutz",
+            "De sancta Trinitate et operibus eius: In Genesim"
+          ],
+          [
+            "Rupert of Deutz",
+            "De sancta Trinitate et operibus eius: In Leviticum"
+          ],
+          [
+            "Rupert of Deutz",
+            "In Numeros"
+          ],
+          [
+            "Rupert of Deutz",
+            "In duodecim prophetas minores commentaria"
+          ],
+          [
+            "Rupert of Deutz",
+            "In duodecim prophetas minores commentarii"
+          ],
+          [
+            "Rupert of Deutz",
+            "On Exodus"
+          ],
+          [
+            "Rupert of Deutz",
+            "On the Holy Trinity and Its Works: On Genesis"
+          ]
+        ]
+      },
+      {
+        "key": "lead:theodoret%20of%20cyrus/interpretatio%20in%20xii%20prophetas%20minores",
+        "title": "Interpretatio in xii prophetas minores",
+        "author": "Theodoret of Cyrus",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Theodoret of Cyrus",
+            "Commentarius in duodecim prophetas minores"
+          ],
+          [
+            "Theodoret of Cyrus",
+            "Commentary on the Twelve Prophets"
+          ],
+          [
+            "Theodoret of Cyrus",
+            "In duodecim prophetas minores interpretatio"
+          ],
+          [
+            "Theodoret of Cyrus",
+            "Interpretatio in XII prophetas minores"
+          ],
+          [
+            "Theodoret of Cyrus",
+            "Interpretatio in duodecim prophetas minores"
+          ],
+          [
+            "Theodoret of Cyrus",
+            "Interpretatio in xii prophetas minores"
+          ]
+        ]
+      },
+      {
+        "key": "lead:walafrid%20strabo/glossa%20ordinaria%20in%20aggaeum",
+        "title": "Glossa ordinaria in Aggaeum",
+        "author": "Walafrid Strabo",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Walafrid Strabo",
+            "Glossa ordinaria in Aggaeum"
+          ]
+        ]
+      },
+      {
+        "key": "lead:walafrid%20strabo/glossa%20ordinaria%20in%20aggaeum%20prophetam",
+        "title": "Glossa ordinaria in Aggaeum prophetam",
+        "author": "Walafrid Strabo",
+        "scope": "eligible",
+        "next_action": "locate-complete-edition",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Walafrid Strabo",
+            "Glossa ordinaria in Aggaeum prophetam"
+          ]
+        ]
+      },
+      {
+        "key": "lead:adam%20clarke/the%20holy%20bible%20with%20a%20commentary%20and%20critical%20notes",
+        "title": "The Holy Bible with a Commentary and Critical Notes",
+        "author": "Adam Clarke",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Adam Clarke",
+            "The Holy Bible with a Commentary and Critical Notes"
+          ],
+          [
+            "Adam Clarke",
+            "The Holy Bible with a Commentary and Critical Notes: Jeremiah"
+          ]
+        ]
+      },
+      {
+        "key": "lead:adam%20clarke/the%20holy%20bible%2C%20with%20a%20commentary%20and%20critical%20notes",
+        "title": "The Holy Bible, with a Commentary and Critical Notes",
+        "author": "Adam Clarke",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Adam Clarke",
+            "The Holy Bible, with a Commentary and Critical Notes"
+          ]
+        ]
+      },
+      {
+        "key": "lead:augustin%20calmet/commentaire%20litt%C3%A9ral%20sur%20tous%20les%20livres%20de%20l%27ancien%20et%20du%20nouveau%20testament",
+        "title": "Commentaire littéral sur tous les livres de l'Ancien et du Nouveau Testament",
+        "author": "Augustin Calmet",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Augustin Calmet",
+            "Commentaire Littéral sur Tous les Livres de l'Ancien et du Nouveau Testament"
+          ],
+          [
+            "Augustin Calmet",
+            "Commentaire litteral sur tous les livres de l'Ancien et du Nouveau Testament"
+          ],
+          [
+            "Augustin Calmet",
+            "Commentaire litteral sur tous les livres de l'Ancien et du Nouveau Testament: la Genese"
+          ],
+          [
+            "Augustin Calmet",
+            "Commentaire littéral sur Jérémie"
+          ],
+          [
+            "Augustin Calmet",
+            "Commentaire littéral sur la Genèse"
+          ],
+          [
+            "Augustin Calmet",
+            "Commentaire littéral sur le livre de Job"
+          ],
+          [
+            "Augustin Calmet",
+            "Commentaire littéral sur les Actes des Apôtres"
+          ],
+          [
+            "Augustin Calmet",
+            "Commentaire littéral sur tous les livres de l'Ancien et du Nouveau Testament"
+          ],
+          [
+            "Augustin Calmet",
+            "Commentaire littéral sur tous les livres de l'Ancien et du Nouveau Testament (Jérémie)"
+          ],
+          [
+            "Augustin Calmet",
+            "Commentaire littéral sur tous les livres de l'Ancien et du Nouveau Testament: Daniel"
+          ],
+          [
+            "Augustin Calmet",
+            "Commentaire littéral sur tous les livres de l'Ancien et du Nouveau Testament: L'Exode"
+          ],
+          [
+            "Augustin Calmet",
+            "Commentaire littéral sur tous les livres de l'Ancien et du Nouveau Testament: Le Lévitique"
+          ],
+          [
+            "Augustin Calmet",
+            "Commentaire littéral sur tous les livres de l'Ancien et du Nouveau Testament: Les Nombres"
+          ],
+          [
+            "Augustin Calmet",
+            "Commentaire littéral sur tous les livres de l'Ancien et du Nouveau Testament: Osée"
+          ],
+          [
+            "Augustin Calmet",
+            "Literal Commentary on All the Books of the Old and New Testament"
+          ],
+          [
+            "Augustin Calmet",
+            "Literal Commentary on All the Books of the Old and New Testament: Leviticus"
+          ],
+          [
+            "Augustin Calmet",
+            "Literal Commentary on Exodus"
+          ]
+        ]
+      },
+      {
+        "key": "lead:carl%20friedrich%20keil/biblischer%20commentar%20%C3%BCber%20die%20zw%C3%B6lf%20kleinen%20propheten",
+        "title": "Biblischer Commentar über die zwölf kleinen Propheten",
+        "author": "Carl Friedrich Keil",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Carl Friedrich Keil",
+            "Biblischer Commentar über die zwölf kleinen Propheten"
+          ]
+        ]
+      },
+      {
+        "key": "lead:christopher%20wordsworth/the%20holy%20bible%20with%20notes%20and%20introductions",
+        "title": "The Holy Bible with Notes and Introductions",
+        "author": "Christopher Wordsworth",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Christopher Wordsworth",
+            "The Holy Bible with Notes and Introductions"
+          ]
+        ]
+      },
+      {
+        "key": "lead:ebenezer%20henderson/the%20book%20of%20the%20twelve%20minor%20prophets%2C%20translated%20from%20the%20original%20hebrew%2C%20with%20a%20commentary",
+        "title": "The Book of the Twelve Minor Prophets, Translated from the Original Hebrew, with a Commentary",
+        "author": "Ebenezer Henderson",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Ebenezer Henderson",
+            "The Book of the Twelve Minor Prophets, Translated from the Original Hebrew, with a Commentary"
+          ]
+        ]
+      },
+      {
+        "key": "lead:edward%20bouverie%20pusey/the%20minor%20prophets%2C%20with%20a%20commentary%20explanatory%20and%20practical",
+        "title": "The Minor Prophets, with a Commentary Explanatory and Practical",
+        "author": "Edward Bouverie Pusey",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Edward Bouverie Pusey",
+            "The Minor Prophets, with a Commentary Explanatory and Practical"
+          ],
+          [
+            "Edward Bouverie Pusey",
+            "The Minor Prophets, with a Commentary Explanatory and Practical (Micah)"
+          ]
+        ]
+      },
+      {
+        "key": "lead:ernst%20friedrich%20karl%20rosenm%C3%BCller/scholia%20in%20vetus%20testamentum",
+        "title": "Scholia in Vetus Testamentum",
+        "author": "Ernst Friedrich Karl Rosenmüller",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Ernst Friedrich Karl Rosenmüller",
+            "Scholia in Vetus Testamentum"
+          ]
+        ]
+      },
+      {
+        "key": "lead:ernst%20friedrich%20karl%20rosenm%C3%BCller/scholia%20in%20vetus%20testamentum%3A%20prophetae%20minores",
+        "title": "Scholia in Vetus Testamentum: Prophetae minores",
+        "author": "Ernst Friedrich Karl Rosenmüller",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Ernst Friedrich Karl Rosenmüller",
+            "Scholia in Vetus Testamentum: Prophetae minores"
+          ]
+        ]
+      },
+      {
+        "key": "lead:ferdinand%20hitzig/die%20zw%C3%B6lf%20kleinen%20propheten",
+        "title": "Die zwölf kleinen Propheten",
+        "author": "Ferdinand Hitzig",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Ferdinand Hitzig",
+            "Die zwölf kleinen Propheten"
+          ]
+        ]
+      },
+      {
+        "key": "lead:ferdinand%20hitzig/die%20zw%C3%B6lf%20kleinen%20propheten%20erkl%C3%A4rt",
+        "title": "Die zwölf kleinen Propheten erklärt",
+        "author": "Ferdinand Hitzig",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Ferdinand Hitzig",
+            "Die zwölf kleinen Propheten erklärt"
+          ]
+        ]
+      },
+      {
+        "key": "lead:francisco%20ribera/in%20librum%20duodecim%20prophetarum%20commentarii",
+        "title": "In Librum Duodecim Prophetarum Commentarii",
+        "author": "Francisco Ribera",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Francisco Ribera",
+            "In Librum Duodecim Prophetarum Commentarii"
+          ],
+          [
+            "Francisco Ribera",
+            "In librum duodecim prophetarum commentarii"
+          ]
+        ]
+      },
+      {
+        "key": "lead:gaspar%20sanchez/in%20duodecim%20prophetas%20minores%20commentarii",
+        "title": "In duodecim prophetas minores commentarii",
+        "author": "Gaspar Sanchez",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Gaspar Sanchez",
+            "In duodecim prophetas minores commentarii"
+          ]
+        ]
+      },
+      {
+        "key": "lead:gaspar%20s%C3%A1nchez/in%20duodecim%20prophetas%20minores%20commentarii",
+        "title": "In duodecim prophetas minores commentarii",
+        "author": "Gaspar Sánchez",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Gaspar Sánchez",
+            "In duodecim prophetas minores commentarii"
+          ]
+        ]
+      },
+      {
+        "key": "lead:haimo%20of%20auxerre/enarratio%20in%20duodecim%20prophetas%20minores",
+        "title": "Enarratio in duodecim prophetas minores",
+        "author": "Haimo of Auxerre",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Haimo of Auxerre",
+            "Enarratio in duodecim prophetas minores"
+          ]
+        ]
+      },
+      {
+        "key": "lead:haymo%20of%20halberstadt/enarratio%20in%20duodecim%20prophetas%20minores",
+        "title": "Enarratio in duodecim prophetas minores",
+        "author": "Haymo of Halberstadt",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Haymo of Halberstadt",
+            "Enarratio in duodecim prophetas minores"
+          ]
+        ]
+      },
+      {
+        "key": "lead:heinrich%20ewald/die%20propheten%20des%20alten%20bundes",
+        "title": "Die Propheten des Alten Bundes",
+        "author": "Heinrich Ewald",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Heinrich Ewald",
+            "Die Propheten des Alten Bundes"
+          ]
+        ]
+      },
+      {
+        "key": "lead:hugo%20grotius/annotationes%20in%20vetus%20testamentum",
+        "title": "Annotationes in Vetus Testamentum",
+        "author": "Hugo Grotius",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Hugo Grotius",
+            "Annotationes in Vetus Testamentum"
+          ]
+        ]
+      },
+      {
+        "key": "lead:james%20pilkington/aggeus%20the%20prophete%20declared%20by%20a%20large%20commentarye",
+        "title": "Aggeus the Prophete declared by a large commentarye",
+        "author": "James Pilkington",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "James Pilkington",
+            "Aggeus the Prophete declared by a large commentarye"
+          ]
+        ]
+      },
+      {
+        "key": "lead:johannes%20marck/commentarius%20in%20duodecim%20prophetas%20minores",
+        "title": "Commentarius in duodecim prophetas minores",
+        "author": "Johannes Marck",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Johannes Marck",
+            "Commentarius in duodecim prophetas minores"
+          ]
+        ]
+      },
+      {
+        "key": "lead:john%20calvin/praelectiones%20in%20duodecim%20prophetas%20minores",
+        "title": "Praelectiones in duodecim prophetas minores",
+        "author": "John Calvin",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "John Calvin",
+            "Praelectiones in duodecim prophetas minores"
+          ]
+        ]
+      },
+      {
+        "key": "lead:john%20gill/an%20exposition%20of%20the%20old%20testament",
+        "title": "An Exposition of the Old Testament",
+        "author": "John Gill",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "John Gill",
+            "An Exposition of the New Testament"
+          ],
+          [
+            "John Gill",
+            "An Exposition of the Old Testament"
+          ],
+          [
+            "John Gill",
+            "An Exposition of the Old Testament (Micah)"
+          ],
+          [
+            "John Gill",
+            "An Exposition of the Old Testament: Leviticus"
+          ],
+          [
+            "John Gill",
+            "An Exposition of the Old Testament: Numbers"
+          ],
+          [
+            "John Gill",
+            "An Exposition of the Old and New Testament"
+          ],
+          [
+            "John Gill",
+            "An Exposition of the Old and New Testaments"
+          ]
+        ]
+      },
+      {
+        "key": "lead:john%20wesley/explanatory%20notes%20upon%20the%20old%20testament",
+        "title": "Explanatory Notes upon the Old Testament",
+        "author": "John Wesley",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "John Wesley",
+            "Explanatory Notes upon the Old Testament"
+          ]
+        ]
+      },
+      {
+        "key": "lead:matthew%20henry/an%20exposition%20of%20the%20old%20and%20new%20testament",
+        "title": "An Exposition of the Old and New Testament",
+        "author": "Matthew Henry",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Matthew Henry",
+            "An Exposition of the Old and New Testament"
+          ],
+          [
+            "Matthew Henry",
+            "An Exposition of the Old and New Testament (Micah)"
+          ],
+          [
+            "Matthew Henry",
+            "An Exposition of the Old and New Testament: Numbers"
+          ],
+          [
+            "Matthew Henry",
+            "An Exposition of the Old and New Testaments"
+          ]
+        ]
+      },
+      {
+        "key": "lead:matthew%20poole/annotations%20upon%20the%20holy%20bible",
+        "title": "Annotations upon the Holy Bible",
+        "author": "Matthew Poole",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Matthew Poole",
+            "Annotations upon the Holy Bible"
+          ],
+          [
+            "Matthew Poole",
+            "Synopsis Criticorum Aliorumque Sacrae Scripturae Interpretum"
+          ],
+          [
+            "Matthew Poole",
+            "Synopsis criticorum aliorumque Sacrae Scripturae interpretum"
+          ]
+        ]
+      },
+      {
+        "key": "lead:medieval%20latin%20glossators/glossa%20ordinaria%20cum%20biblia%20latina",
+        "title": "Glossa ordinaria cum Biblia latina",
+        "author": "Medieval Latin glossators",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "witnesses"
+        ],
+        "observed_names": [
+          [
+            "Medieval Latin glossators",
+            "Glossa ordinaria cum Biblia Latina"
+          ],
+          [
+            "Medieval Latin glossators",
+            "Glossa ordinaria cum Biblia latina"
+          ]
+        ]
+      },
+      {
+        "key": "lead:theodore%20of%20mopsuestia/commentary%20on%20the%20twelve%20prophets",
+        "title": "Commentary on the Twelve Prophets",
+        "author": "Theodore of Mopsuestia",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Theodore of Mopsuestia",
+            "Commentarius in XII prophetas minores"
+          ],
+          [
+            "Theodore of Mopsuestia",
+            "Commentarius in duodecim prophetas minores"
+          ],
+          [
+            "Theodore of Mopsuestia",
+            "Commentary on the Twelve Prophets"
+          ]
+        ]
+      },
+      {
+        "key": "lead:thomas%20scott/the%20holy%20bible%20with%20explanatory%20notes%20and%20practical%20observations",
+        "title": "The Holy Bible with Explanatory Notes and Practical Observations",
+        "author": "Thomas Scott",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Thomas Scott",
+            "The Holy Bible with Explanatory Notes and Practical Observations"
+          ]
+        ]
+      },
+      {
+        "key": "lead:thomas%20scott/the%20holy%20bible%2C%20with%20explanatory%20notes%20and%20practical%20observations",
+        "title": "The Holy Bible, with Explanatory Notes and Practical Observations",
+        "author": "Thomas Scott",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Thomas Scott",
+            "The Holy Bible, with Explanatory Notes and Practical Observations"
+          ]
+        ]
+      },
+      {
+        "key": "lead:thomas%20verner%20moore/a%20commentary%20on%20haggai%2C%20zechariah%20and%20malachi",
+        "title": "A Commentary on Haggai, Zechariah and Malachi",
+        "author": "Thomas Verner Moore",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Thomas Verner Moore",
+            "A Commentary on Haggai, Zechariah and Malachi"
+          ]
+        ]
+      },
+      {
+        "key": "lead:thomas%20vincent%20moore/a%20commentary%20on%20haggai%2C%20zechariah%20and%20malachi",
+        "title": "A Commentary on Haggai, Zechariah and Malachi",
+        "author": "Thomas Vincent Moore",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Thomas Vincent Moore",
+            "A Commentary on Haggai, Zechariah and Malachi"
+          ]
+        ]
+      },
+      {
+        "key": "lead:william%20lowth/a%20commentary%20upon%20the%20larger%20and%20lesser%20prophets",
+        "title": "A Commentary upon the Larger and Lesser Prophets",
+        "author": "William Lowth",
+        "scope": "unreviewed",
+        "next_action": "review-author-standing",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "William Lowth",
+            "A Commentary upon the Larger and Lesser Prophets"
+          ]
+        ]
+      },
+      {
+        "key": "lead:martin%20luther/praelectiones%20in%20prophetas%20minores",
+        "title": "Praelectiones in prophetas minores",
+        "author": "Martin Luther",
+        "scope": "excluded",
+        "next_action": "excluded",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Martin Luther",
+            "Lectures on Micah"
+          ],
+          [
+            "Martin Luther",
+            "Lectures on the Minor Prophets"
+          ],
+          [
+            "Martin Luther",
+            "Lectures on the Minor Prophets: Micah"
+          ],
+          [
+            "Martin Luther",
+            "Praelectiones in prophetas minores"
+          ]
+        ]
+      },
+      {
+        "key": "lead:martin%20luther/praelectiones%20in%20prophetas%20minores%3A%20aggaeus",
+        "title": "Praelectiones in prophetas minores: Aggaeus",
+        "author": "Martin Luther",
+        "scope": "excluded",
+        "next_action": "excluded",
+        "discovery_classes": [
+          "book_attributions"
+        ],
+        "observed_names": [
+          [
+            "Martin Luther",
+            "Praelectiones in prophetas minores: Aggaeus"
+          ]
+        ]
+      }
+    ]
+  },
+  "reconciliations": [
+    "The Clementine transfers the date of chapter 1’s final English verse to its 2:1. For the material here the common-English 2:7,8,9 correspond to 2:8,9,10. The established Greek crosswalk currently affirms only 1:1–2. The held Augustine passage and proposed bodies use canonical numbering independently.",
+    "Augustine treats the desired of the nations and glory of the later house across 2:8 and 2:10. Chrysostom treats the silver and gold at 2:9 and the glory at 2:10. The former author contrasts the Hebrew individual and Greek chosen of the nations; the latter rejects a purported scriptural addition about discretionary gifts. These are real independent interpretations.",
+    "The name Haggai in a Septuagint psalm superscription is distinct from exposition of the biblical prophet. The Ephrem-labelled running 1740 Rome collection and Theophylact’s five named prophets omit this book. The Lamy scholia, the native Cyril and Theodoret texts and the dedicated Jerome are documentarily attested."
+  ],
+  "bound": "Documented extent, already-acquired source, admitted reader passage, historical author standing, human English and modern digital translations are checked independently."
+}

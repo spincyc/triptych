@@ -1,0 +1,114 @@
+schema_version = 1
+id = "obj-altar-crucifix"
+workflow_state = "publication-ready"
+presentation_mode = "illustrated"
+preferred_english_name = "Altar Crucifix"
+latin_headword = "Crux altaris"
+alternate_english_names = ["Altar cross"]
+alternate_latin_names = ["Crux cum imagine Crucifixi"]
+sort_name = "01 Altar Crucifix"
+categories = ["altar-and-appointments"]
+periods = ["roman-1962-horizon"]
+statuses = ["universal-roman"]
+ceremonies = ["low-mass", "missa-cantata", "solemn-mass", "pontifical-mass", "requiem-mass", "good-friday"]
+confusable_with = ["obj-processional-cross"]
+related_objects = ["obj-high-altar", "obj-altar-candlesticks", "obj-processional-cross"]
+
+[presence]
+locations = ["Centered on the high altar between the candlesticks"]
+contexts = ["Mandatory focal image of the Sacrifice of the Mass"]
+composition_ids = ["plt-04-altar-appointments"]
+local_variability = "possible"
+
+[handling]
+ordinary_handlers = ["sacristan", "priest"]
+server_relation = "recognizes-only"
+prepares = ["sacristan"]
+warnings = ["Never remove the altar crucifix during Mass except when the Blessed Sacrament is exposed in the monstrance on the same altar."]
+
+[audience_relevance]
+altar_server = "required"
+sacristan = "required"
+mc_trainer = "required"
+general_reader = "required"
+pontifical = "required"
+
+[[claims]]
+id = "clm-altar-crucifix-01-identity"
+kind = "identity"
+text = "The standing cross bearing the figure of Christ crucified placed at the center of the altar for Mass (top left)."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-rg-cross"]
+as_of = 1962-06-23
+
+[[claims]]
+id = "clm-altar-crucifix-02-appearance"
+kind = "appearance"
+text = "A metal or wood cross on a stable base tall enough to rise clearly above the flanking candlesticks so the corpus is visible to celebrant and people."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-rg-cross", "src-gihr-cross"]
+as_of = 1962-06-23
+
+[[claims]]
+id = "clm-altar-crucifix-03-liturgical-use"
+kind = "liturgical-use"
+text = "Directs the celebrant's gaze and bows throughout Mass; veiled in violet from First Vespers of Passion Sunday until the Good Friday Adoration."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-rg-cross"]
+as_of = 1962-06-23
+
+[[claims]]
+id = "clm-altar-crucifix-04-ceremonial-presence"
+kind = "ceremonial-presence"
+text = "Universally required on the altar for every Mass, unless a large central image of the Crucifixion already dominates the reredos."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-rg-cross"]
+as_of = 1962-06-23
+
+[[claims]]
+id = "clm-altar-crucifix-05-symbolism"
+kind = "symbolism"
+text = "Sets before the eyes of priest and faithful that the Sacrifice of the Mass is the unbloody renewal of the Sacrifice of Calvary."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-gihr-cross"]
+as_of = 1962-06-23
+
+[[sources]]
+id = "src-rg-cross"
+binding = "passage.catholic-church.missale-romanum.vatican-typica-1962.rubricae-generales-altar-preparation"
+locus = "Rubricae generales 527"
+role = "governing-liturgical-book"
+verification_state = "claim-verified"
+checked_on = 2026-12-03
+
+[[sources]]
+id = "src-gihr-cross"
+binding = "edition.nikolaus-gihr.the-holy-sacrifice-of-the-mass.b-herder-english-1902-sixth-german"
+locus = "ch. III, §37 (The Altar Crucifix)"
+role = "specialist-secondary"
+verification_state = "claim-verified"
+checked_on = 2026-12-03
+
+[[artwork]]
+id = "art-04-altar-appointments"
+view = "comparison"
+asset = "shared/artwork/graphite/rsd-art-04-altar-appointments.png"
+review_state = "approved"
+depicts = ["obj-altar-crucifix", "obj-altar-candlesticks", "obj-altar-cards", "obj-altar-cloths", "obj-antependium", "obj-missal-stand"]
+scale_mode = "not-to-common-scale"
+render_owner = "obj-altar-crucifix"
+
+[[audience_note]]
+audience = "altar-server"
+text = "Bow the head to the altar crucifix whenever passing center if the Blessed Sacrament is not reserved on that altar."
+claim_ids = ["clm-altar-crucifix-03-liturgical-use"]
+
+[[audience_note]]
+audience = "sacristan"
+text = "Veil the altar crucifix in opaque violet cloth before First Vespers of Passion Sunday and uncover it after the Good Friday unveiling."
+claim_ids = ["clm-altar-crucifix-04-ceremonial-presence"]
+
+[[audience_note]]
+audience = "general-reader"
+text = "Because priest and people face the same altar together, the crucifix at the center keeps Calvary directly before the eyes of the celebrant throughout Mass."
+claim_ids = ["clm-altar-crucifix-05-symbolism"]

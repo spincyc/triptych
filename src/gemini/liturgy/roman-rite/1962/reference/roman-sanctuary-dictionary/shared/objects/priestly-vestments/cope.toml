@@ -1,0 +1,120 @@
+schema_version = 1
+id = "obj-cope"
+workflow_state = "publication-ready"
+presentation_mode = "illustrated"
+preferred_english_name = "Cope"
+latin_headword = "Pluviale"
+alternate_english_names = ["Processional cloak"]
+alternate_latin_names = ["Cappa"]
+sort_name = "07 Cope"
+categories = ["priestly-vestments", "related-ceremonies"]
+periods = ["roman-1962-horizon"]
+statuses = ["universal-roman"]
+ceremonies = ["asperges", "benediction", "exposition-and-reposition", "procession", "requiem-mass", "palm-sunday", "easter-vigil", "pontifical-mass"]
+confusable_with = ["obj-chasuble"]
+related_objects = ["obj-chasuble", "obj-humeral-veil", "obj-aspersorium-aspergillum"]
+pronunciation_key = "ploo-vee-AH-leh"
+
+[presence]
+locations = ["Worn over surplice or alb and stole outside Mass, for Asperges, Benediction, processions, and Requiem absolutions"]
+contexts = ["Semicircular mantle fastened in front by a clasp (morse), never worn for celebrating Mass"]
+composition_ids = ["plt-10-outer-vestments"]
+local_variability = "possible"
+
+[handling]
+ordinary_handlers = ["priest", "bishop", "acolyte", "master-of-ceremonies", "sacristan"]
+server_relation = "handles"
+prepares = ["sacristan"]
+warnings = ["Hold back the front edges of the cope cleanly when the priest sprinkles holy water or incenses so heavy embroidery does not catch on vessels."]
+
+[audience_relevance]
+altar_server = "required"
+sacristan = "required"
+mc_trainer = "required"
+general_reader = "required"
+pontifical = "required"
+
+[[claims]]
+id = "clm-cope-01-identity"
+kind = "identity"
+text = "The full-length semicircular liturgical cloak open down the front and clasped across the chest, worn by clergy for solemn ceremonies outside Mass (bottom left)."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-braun-cope", "src-ce-cope"]
+as_of = 1962-06-23
+
+[[claims]]
+id = "clm-cope-02-appearance"
+kind = "appearance"
+text = "A sweeping silk mantle trimmed with broad front orphreys, a flat ornamental shield-shaped hood hanging over the upper back, and a fabric or metal front clasp (morse)."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-braun-cope"]
+as_of = 1962-06-23
+
+[[claims]]
+id = "clm-cope-03-liturgical-use"
+kind = "liturgical-use"
+text = "Worn by the celebrant in the color of the Mass for the Sunday Asperges (including violet in Advent, Septuagesima, and Lent, though no Sunday Asperges precedes a Requiem), as well as for Benediction, solemn Vespers, Palm Sunday procession, Requiem absolution at the catafalque, and by the assistant priest at Pontifical Mass."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-asp-cope", "src-ce-cope"]
+as_of = 1962-06-23
+
+[[claims]]
+id = "clm-cope-04-ceremonial-presence"
+kind = "ceremonial-presence"
+text = "Never worn for the Sacrifice of the Mass itself; exchanged for the chasuble at the bench immediately after the Asperges."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-asp-cope"]
+as_of = 1962-06-23
+
+[[sources]]
+id = "src-asp-cope"
+binding = "passage.catholic-church.missale-romanum.vatican-typica-1962.ordo-ad-aspergendam-aquam-benedictam"
+locus = "Ordo ad aspergendam aquam benedictam"
+role = "governing-liturgical-book"
+verification_state = "claim-verified"
+checked_on = 2026-12-03
+
+[[sources]]
+id = "src-ce-cope"
+binding = "edition.catholic-church.caeremoniale-episcoporum.marietti-third-after-typical-1948"
+locus = "Caeremoniale Episcoporum I, c. 15; II, c. 8"
+role = "ceremonial-book"
+verification_state = "claim-verified"
+checked_on = 2026-12-03
+
+[[sources]]
+id = "src-braun-cope"
+binding = "edition.joseph-braun.die-liturgische-gewandung.herder-1907"
+locus = "ch. III (Das Pluviale)"
+role = "specialist-secondary"
+verification_state = "claim-verified"
+checked_on = 2026-12-03
+
+[[artwork]]
+id = "art-10-outer-vestments"
+view = "comparison"
+asset = "shared/artwork/graphite/rsd-art-10-outer-vestments.png"
+review_state = "approved"
+depicts = ["obj-chasuble", "obj-cope", "obj-biretta-and-zucchetto"]
+scale_mode = "not-to-common-scale"
+render_owner = "obj-chasuble"
+
+[[audience_note]]
+audience = "altar-server"
+text = "Raise the outer hem of the cope gently at the priest's elbows whenever he incenses the altar or sprinkles during the Asperges."
+claim_ids = ["clm-cope-03-liturgical-use"]
+
+[[audience_note]]
+audience = "mc-trainer"
+text = "Have the chasuble and maniple ready at the sedilia so the transition from Asperges cope to Mass chasuble proceeds without delay."
+claim_ids = ["clm-cope-04-ceremonial-presence"]
+
+[[audience_note]]
+audience = "pontifical"
+text = "At Solemn Pontifical Mass the assistant priest wears a cope matching the bishop's color, and the bishop himself wears a cope during Terce before vesting in tunicle, dalmatic, and chasuble."
+claim_ids = ["clm-cope-03-liturgical-use"]
+
+[[audience_note]]
+audience = "general-reader"
+text = "Whenever you see a priest in a sweeping clasped cloak rather than a chasuble—at Asperges, Benediction, or a funeral absolution—the ceremony stands outside the Mass itself."
+claim_ids = ["clm-cope-04-ceremonial-presence"]

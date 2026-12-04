@@ -1,6 +1,7 @@
 /* Shared Compare units: pair by semantic slot, then move to the next slot. */
+.reader-instrument[data-reader-mode="compare"] .reader-identity,
 .reader-instrument[data-reader-mode="compare"] .reader-document {
-  width: min(calc(100% - 3rem), 70rem);
+  width: min(calc(100% - 2.5rem), 76rem);
 }
 
 .reader-instrument .reader-document .compare-intro,
@@ -16,7 +17,7 @@
 .reader-instrument .reader-document .compare-unit-title {
   margin: 0 0 0.7rem;
   color: var(--instrument-ink);
-  font: 600 clamp(1.2rem, 2vw, 1.5rem)/1.25 var(--instrument-serif);
+  font: 600 clamp(1.3rem, 2.2vw, 1.65rem)/1.22 var(--instrument-display, var(--instrument-serif));
 }
 
 .reader-instrument .reader-document .compare-intro p,
@@ -24,6 +25,14 @@
   margin: 0.35rem 0;
   color: var(--instrument-soft);
   line-height: 1.55;
+}
+.reader-instrument .reader-document .compare-calendar-name {
+  color: var(--instrument-ink);
+  font: 500 1.08rem/1.35 var(--instrument-serif);
+}
+.reader-instrument .reader-document .compare-calendar-meta {
+  color: var(--instrument-faint);
+  font: 500 0.78rem/1.45 var(--instrument-sans);
 }
 
 .reader-instrument .reader-document .compare-calendar-results,
@@ -36,13 +45,18 @@
 .reader-instrument .reader-document .compare-pair {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: clamp(1rem, 3vw, 2rem);
+  gap: clamp(1rem, 3vw, 2.25rem);
 }
 
 .reader-instrument .reader-document .compare-calendar-side,
 .reader-instrument .reader-document .compare-side {
   min-width: 0;
   overflow-wrap: anywhere;
+}
+.reader-instrument .reader-document .compare-calendar-side + .compare-calendar-side,
+.reader-instrument .reader-document .compare-side + .compare-side {
+  padding-left: clamp(0.85rem, 2vw, 1.5rem);
+  border-left: 1px solid color-mix(in srgb, var(--instrument-line) 75%, transparent);
 }
 
 .reader-instrument .reader-document .compare-calendar-side h3,
@@ -59,9 +73,23 @@
   margin: 0 0 1rem;
 }
 
-.reader-instrument .reader-document .compare-side .proper-name {
-  margin-left: 0;
-  padding-left: 0;
+.reader-instrument .reader-document .compare-side .proper > .proper-name {
+  margin: 0 0 0.45rem;
+  padding: 0;
+  border: 0;
+  color: var(--instrument-faint);
+  font-size: 0.84rem;
+  letter-spacing: 0.04em;
+}
+@media screen {
+  .reader-instrument .reader-document .compare-side .proper.compare-proper-redundant-head > .proper-name {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
 }
 
 .reader-instrument .reader-document .compare-side .passage,
@@ -91,18 +119,18 @@
   outline-offset: 0.35rem;
 }
 
-/* The wide action rail is outside the normal 56rem reading plane. Give
-   Compare its wider measure to the rail's right, bounded by the viewport.
-   Language pairs already move their rail to the outer edge. */
+/* Centered symmetrically inside the ivory folio now that desktop actions live in the masthead. */
 @media screen and (min-width: 72rem) {
-  .reader-instrument[data-reader-mode="compare"] .reader-document:not(:has(.text-pair)) {
-    --compare-rail-inset: calc(max(0.75rem, calc(50% - 33rem)) + 5.25rem);
-    width: min(calc(100% - var(--compare-rail-inset) - 1.5rem), 70rem);
-    margin-inline: var(--compare-rail-inset) 1.5rem;
+  .reader-instrument[data-reader-mode="compare"] .reader-identity,
+  .reader-instrument[data-reader-mode="compare"] .reader-document {
+    width: min(calc(100% - 2.5rem), 76rem);
+    max-width: 76rem;
+    margin-inline: auto;
   }
 }
 
 @media screen and (max-width: 52rem) {
+  .reader-instrument[data-reader-mode="compare"] .reader-identity,
   .reader-instrument[data-reader-mode="compare"] .reader-document {
     width: 100%;
     padding-inline: max(1.25rem, var(--reader-safe-left)) max(1.25rem, var(--reader-safe-right));
@@ -112,7 +140,10 @@
     grid-template-columns: minmax(0, 1fr);
     gap: 1.1rem;
   }
+  .reader-instrument .reader-document .compare-calendar-side + .compare-calendar-side,
   .reader-instrument .reader-document .compare-side + .compare-side {
+    padding-left: 0;
+    border-left: 0;
     padding-top: 0.8rem;
     border-top: 1px dashed var(--instrument-line);
   }
@@ -122,6 +153,11 @@
   .reader-instrument[data-reader-mode="compare"] .reader-document {
     width: auto;
     padding: 0;
+  }
+  .reader-instrument .reader-document .compare-calendar-side + .compare-calendar-side,
+  .reader-instrument .reader-document .compare-side + .compare-side {
+    padding-left: 0;
+    border-left: 0;
   }
   .reader-instrument .reader-document .compare-intro,
   .reader-instrument .reader-document .compare-calendar-results,

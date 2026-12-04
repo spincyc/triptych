@@ -1,0 +1,18 @@
+% Two Missals, One Sacrifice (Gemini edition): leaf-local typesetting settings.
+% Presentation only; all substantive comparisons belong in sections/ and research/.
+%
+% Print/web parity: TikZ diagram in section 03 is guarded by \ifdefined\TriptychPrintEdition
+% with a complete structured studybox alternative in the \else branch for web conversion.
+% Uses only bundled preamble TikZ libraries (arrows.meta, calc, positioning, shapes.geometric)
+% and standard longtable/studybox/massbox environments supported by scripts/web-shim.tex.
+
+\def\TriptychPrintEdition{}
+\providecommand{\work}[1]{\textit{#1}}
+\usepackage{xurl}
+
+\setlength{\emergencystretch}{3.0em}
+\widowpenalty=10000
+\clubpenalty=10000
+\displaywidowpenalty=10000
+\setlength{\LTpre}{6pt}
+\setlength{\LTpost}{6pt}
