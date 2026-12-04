@@ -1,5 +1,7 @@
 # Production review record
 
+Attribution correction, 3 December 2026. The signed review below used the attribution printed in Quaracchi for the Wisdom postil. The current edition credits John of Varzy following Horowski (2016), p. 467. Its original review statements are retained here.
+
 Run-specific production and review facts for the Claude 1962 leaf
 `liturgy/roman-rite/1962/propers/temporal/f02-all-saints` (catalog `F02`,
 *In festo omnium Sanctorum*), `proper-study` v15, run `427e2f58bb897a16`,

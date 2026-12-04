@@ -126,7 +126,7 @@ Three search methods were used, and every result below names its method.
   then tolerant, and disposes of every hit the tolerant search added that is
   not a missal, a lectionary or a Bible. This search reaches tracked text
   layers only. Remote and restricted artifacts and page images are not
-  searched by it, and OCR misreadings can still hide a hit: Bonaventure's
+  searched by it, and OCR misreadings can still hide a hit: John of Varzy's
   lemma on Wis 3:1 is recognized as *lustorum* and was found only through the
   catalogue (3.0, Wis 3:1-3), and the 1568 Durandus prints *sanctorum* with a
   long *s* and a *ct* ligature that its OCR reads as *fandorum* (3.1).
@@ -427,7 +427,7 @@ rests on.
 
 - **Proper using it:** the Offertory antiphon, which omits 3:2b-3a and reads
   *malítiæ* for the Vulgate's *mortis*.
-- **Direct exegesis checked:** St Bonaventure, *Commentarius in librum
+- **Direct exegesis checked:** John of Varzy, *Commentarius in librum
   Sapientiae* c. 3 vv. 1-3 (Quaracchi *Opera omnia* vol. 6, 1893, tracked OCR
   `ia-djvu-ocr-e7f54e11`, lines 22902-23082; OCR), a direct commentary that
   reports the *Glossa* and Rabanus at the verse; St Augustine, *Enarr. in Ps.*
@@ -452,7 +452,7 @@ rests on.
   ὀφθαλμοῖς ἀφρόνων`, `ἐν ὀφθαλμοῖς ἀφρόνων` (the last two, no hits);
   citation forms: `Sap.? ?III,? ?[123]`, `Sap.? ?3,? ?[123]`, `Wisd?.? ?iii.?
   ?[123]`, `Wisdom iii.? ?[123]`. Catalogue: the work directories naming Wisdom
-  (Bonaventure's commentary found; the other is a papal document). In the
+  (John of Varzy's commentary found; the other is a papal document). In the
   Sarum Missal the term `tormentum` was searched and its hits read (3.8).
 - **Counts** (files/hits, literal then whitespace-tolerant): `animae in manu
   Dei` 4/4 and 10/29; `animæ in manu Dei` 0 and 0; `Justorum animae` 7/7 and
@@ -473,9 +473,9 @@ rests on.
   Würzburg *Comes* in Morin's edition (line 4179: CXC, "in nat. scorum", the
   lesson *Iustorum autem animae in manu dei sunt*), a lectionary. A use
   entered in 3.8: Aquinas, *In Ps.* 17 (Parma vol. 14, line 31719), who quotes
-  Wis 3:1 with *tormentum malitiae*. Bonaventure vol. 6 beyond his commentary
-  on c. 3 (which the replay also finds at 22967 and 23075): his *Comm. in
-  Eccles.* c. 9 (line 14698) and his commentary on Wisdom at 1:15 (21599,
+  Wis 3:1 with *tormentum malitiae*. Elsewhere in Quaracchi vol. 6, beyond the Wisdom postil
+  on c. 3 (which the replay also finds at 22967 and 23075): Bonaventure’s *Comm. in
+  Eccles.* c. 9 (line 14698) and the postil attributed to John of Varzy at 1:15 (21599,
   quoting 3:1 with *tormentum mortis*) and at 4:17 (24628), the editors' note
   on the *Glossa* (23160, already read), a sermon or collation on the peace of
   the blessed (104341) and a note (70246): uses, not used. Schuster vol. 3
@@ -502,14 +502,14 @@ rests on.
   *Quaestiones evangeliorum* and *De Genesi ad litteram* XII, Jerome on Daniel,
   Chrysologus, Honorius and Rupert.
 - **Roles.** Augustine carries C (in God's hand: dwelling in the help of the
-  Most High). Bonaventure (no standing row) supports C and B: in God's hand
+  Most High). John of Varzy (no standing row) supports C and B: in God's hand
   is under his protection, and the peace of the just is "nunc in spe, tandem in
   re". Alphonsus (no standing row) supports C and B. Fromage supports B.
   Schuster supports C. Chrysostom, Gregory and Bernard illuminate.
 - **Negatives.** No other direct commentary on Wisdom is registered in the
   library (catalogue). The index maps no commentator to the passage, although
-  Bonaventure's commentary is registered and contained in vol. 6 (section 10).
-  The *Glossa* and Rabanus Maurus on Wisdom are read only as Bonaventure
+  John of Varzy's commentary is registered and contained in vol. 6 (section 10).
+  The *Glossa* and Rabanus Maurus on Wisdom are read only as John of Varzy
   reports them; neither is registered for Wisdom.
 
 #### Mt 5:8-10, the Communion, nested in the Gospel
@@ -1318,7 +1318,7 @@ maps no commentary to the passage; literal search and the catalogue found one
 direct commentary on Wisdom, one patristic gloss of the verse, one saintly
 exposition built on it, and several uses.
 
-- **St Bonaventure, *Commentarius in librum Sapientiae* c. 3** (Quaracchi
+- **John of Varzy, *Commentarius in librum Sapientiae* c. 3** (Quaracchi
   *Opera omnia* vol. 6, 1893, tracked OCR
   `…bonaventure.opera-omnia-quaracchi.1893-volume-6.ia-djvu-ocr-e7f54e11`,
   lines 22902-23082, printed pp. 125-126, the page header "126" at line 23034;
@@ -1344,7 +1344,7 @@ exposition built on it, and several uses.
   eternal death, and the peace they have is had now in hope and at last in
   fact. The *Glossa* and Rabanus Maurus are read here only as he reports them;
   the editors' note gives the interlinear gloss on *mortis* as "perpetuae
-  mortis" under Rabanus's name. Bonaventure has no standing row: he supports.
+  mortis" under Rabanus's name. John of Varzy has no standing row: he supports.
 - **St Augustine, *Enarr. in Ps.* 87 n. 5** (Migne Latin,
   `…latin-migne-corpus-corporum-wikisource-web-2026-09-05.wikisource-part-9-latin-text`,
   physical line 134; text-read). On Ps 87:6, *et ipsi expulsi sunt de manu
@@ -1356,7 +1356,7 @@ exposition built on it, and several uses.
   inference: to be in God's hand is to dwell under his help and protection, and
   it is said of the just dead before their resurrection; those who thought
   Christ cast out of God's hand are the ones cast out. Augustine and
-  Bonaventure gloss *in manu Dei* the same way, by Ps 90:1.
+  John of Varzy gloss *in manu Dei* the same way, by Ps 90:1.
 - **St Alphonsus Liguori, *Preparation for Death*, Ninth Consideration**
   (Duffy, Dublin 1843, tracked OCR
   `…alphonsus-liguori.apparecchio-alla-morte.duffy-1843.historical-ocr-d25bba22`,
@@ -1379,10 +1379,10 @@ exposition built on it, and several uses.
   the martyrs and their persecutor, who thinks their lives are in his hands.
   Alphonsus reads it of the ordinary death of every just soul, whose enemy is
   the devil's last temptation, and places the beginning of the peace before
-  death. Bonaventure holds both: the martyrs first, and "verum … de aliis
+  death. John of Varzy holds both: the martyrs first, and "verum … de aliis
   iustis". What the difference changes: on Schuster's reading the Offertory
   names the martyrs among the saints of the feast; on Alphonsus's it names
-  every saint's death, and with Bonaventure's "nunc in spe, tandem in re" it
+  every saint's death, and with John of Varzy's "nunc in spe, tandem in re" it
   bears on Reading B's peace begun here and finished there (5.5).
 - **Liturgical commentators.** Fromage (3.1, lines 8427-8442): the Beatitudes
   raise man above torments and above death itself, "qui n'ébranle pas la paix
@@ -1567,7 +1567,7 @@ means the author has no standing row and cannot carry a reading.
 | Cyprian | *Ad Fortunatum* 11 | no row | supports A; with Schuster in 6.2 | text-read |
 | Victorinus of Pettau | *In Apoc.* on 7:2-9, 12:6 | no row | supports A | text-read (recension uncertain) |
 | Bernard of Clairvaux | *In festo omnium Sanctorum* sermones 1, 2, 5; *In transitu S. Malachiae* s. 2 n. 5 | no row | supports A, B, C; illuminates the Offertory (Malachy) | image-read at the loci marked; OCR |
-| Bonaventure | *Comm. in Sap.* c. 3 vv. 1-3 | no row | supports B, C | OCR |
+| John of Varzy | *Comm. in Sap.* c. 3 vv. 1-3 | no row | supports B, C | OCR |
 | Alphonsus Liguori | *Preparation for Death*, Ninth Consideration | no row | supports B, C | OCR (English, 1843) |
 | Anonymous (PL 35 appendix) | *Expositio in Apoc.* hom. 6 | not an author row | supports A | image-read |
 | Alfredo Ildefonso Schuster | *Sacramentary* V pp. 208-212 | blessed | element notes; supports A (6.2), C (Offertory) | image-read p. 210 |
@@ -1582,7 +1582,7 @@ means the author has no standing row and cannot carry a reading.
 | Leonine Sacramentary (Feltoe 1896); Gelasian Sacramentary (Wilson 1894) | the prayer of all the apostles (Feltoe p. 46; Wilson II.xxxiii, p. 183) | not author rows | the wording of the prayer the Collect adapts (3.1, 3.3) | image-read (Feltoe); OCR checked on the page images (Wilson) |
 | Gilbertine Missal (Woolley); Sarum Missal (Dickinson); Brightman, *English Rite* II | the Collect of the feast | not author rows | witnesses of *intercessoribus* (3.1, 3.3) | text-read (OCR) |
 
-Bernard, Victorinus, Cyprian, Bonaventure, Alphonsus, Peter of Celle and Bruno
+Bernard, Victorinus, Cyprian, John of Varzy, Alphonsus, Peter of Celle and Bruno
 of Würzburg have no standing row, so they support and do not carry. The readings' letters are
 research/interpretations.md's: A `sealed-number-uncounted-crowd`, B
 `beatitudes-way-of-the-saints`, C `no-want-just-in-gods-hand`.
@@ -1668,26 +1668,26 @@ The words: *Iustórum ánimæ in manu Dei sunt*, *non tanget illos torméntum
 malítiæ*, *visi sunt óculis insipiéntium mori: illi autem sunt in pace*, with
 3:2b-3a omitted and *malitiae* for *mortis*.
 
-- *Whose souls?* Schuster: the martyrs. Bonaventure: the martyrs, after the
+- *Whose souls?* Schuster: the martyrs. John of Varzy: the martyrs, after the
   *Glossa*, "quod etiam verum est de aliis iustis". Alphonsus: every just
   soul. Augustine: the just among the dead.
-- *What is God's hand?* Augustine and Bonaventure: his help and protection (Ps
-  90:1); Bonaventure adds Jn 10:28, and Alphonsus "who can snatch them from
+- *What is God's hand?* Augustine and John of Varzy: his help and protection (Ps
+  90:1); John of Varzy adds Jn 10:28, and Alphonsus "who can snatch them from
   him?"
-- *What torment does not touch them?* Bonaventure (on *mortis*, after the
+- *What torment does not touch them?* John of Varzy (on *mortis*, after the
   *Glossa*): eternal death, temporal death being "quasi umbra mortis". The
   antiphon's *malitiae* is not commented on by any witness read except Peter of
   Celle's use (the torment of malice as passion of the flesh, pride of heart
   and temptation of the enemy), which is not on the Offertory.
-- *When is the peace?* Bonaventure, after the *Glossa*: "nunc in spe, tandem
+- *When is the peace?* John of Varzy, after the *Glossa*: "nunc in spe, tandem
   in re". Alphonsus: begun before death and fully enjoyed in heaven. Fromage:
   death does not shake the peace of the just but consummates it.
 - What changes: on Schuster's reading the antiphon names the martyrs; on
-  Bonaventure's and Alphonsus's it names every saint, and its peace is begun in
+  John of Varzy's and Alphonsus's it names every saint, and its peace is begun in
   this life (Reading B) as well as secured in God's hand (Reading C).
 - What the omission changes: the antiphon drops the unwise men's judgement
   (*afflictio … exterminium*) and keeps only their appearance and the truth.
-  Gregory quotes the omitted 3:2b; Bonaventure expounds it as the unbelievers'
+  Gregory quotes the omitted 3:2b; John of Varzy expounds it as the unbelievers'
   reckoning; Alphonsus quotes the verses with the same omission. That is a
   textual observation, not evidence of a source.
 
@@ -1728,7 +1728,7 @@ malítiæ*, *visi sunt óculis insipiéntium mori: illi autem sunt in pace*, wit
    counsel. PL 35: the Catholic Church. Augustine applies *magni consilii
    Angelus* to the angel of Ps 33:8, which the Mass does not say.
 7. **Whose souls are in God's hand (Wis 3:1).** Schuster: the martyrs, against
-   their persecutor. Alphonsus: every just soul at death. Bonaventure: the
+   their persecutor. Alphonsus: every just soul at death. John of Varzy: the
    martyrs specially and all the just truly. A difference of extent that
    changes what the Offertory says of the saints of the feast (5.5).
 8. **What burden the Alleluia's call lifts (Mt 11:28).** Chrysostom: sins,
@@ -1787,10 +1787,10 @@ results that bear most on the study:
   commentary was read (3.7). Jerome and Augustine's *De consensu* are held but
   not read; Gregory of Nyssa, Chromatius and Paschasius are not held.
 - Wis 3:1-3: the index maps no commentary. Literal search and the catalogue
-  found Bonaventure's commentary (the only registered commentary on Wisdom),
+  found John of Varzy's commentary (the only registered commentary on Wisdom),
   Augustine's gloss, Alphonsus's consideration and the uses in 3.8. The
   *Glossa* and Rabanus on Wisdom are not registered and are known here only
-  through Bonaventure. Greek search terms found nothing.
+  through John of Varzy. Greek search terms found nothing.
 - The Offertory's wording: *malitiae* is older than 1570 (the Gregorian
   Antiphonary in PL 78, the Fonte Avellana codices in PL 151, Sarum, Peter of
   Celle). The *alleluia* is first found in the Mame printing of 1922; the
@@ -1927,10 +1927,10 @@ sources name none.
   scriptural elements; `roman-1962-proper-translations-v1.toml` has none for the
   scriptural elements; `formulary-loci.yaml` is empty for both formularies.
 - `author-standing-v1.toml` has no rows for Bernard (a Doctor), Cyprian,
-  Victorinus, Alphonsus Liguori (a Doctor), Bonaventure (a Doctor) or Peter of
-  Celle, so canonized saints and Doctors cannot carry a reading here.
+  Victorinus, Alphonsus Liguori (a Doctor), John of Varzy or Peter of
+  Celle. These witnesses are used in support only.
 - `passage-commentary-index.yaml` has no mapping for Wis 3:1-3, although
-  Bonaventure's commentary (registered, contained in Quaracchi vol. 6) and
+  John of Varzy's commentary (registered, contained in Quaracchi vol. 6) and
   Alphonsus's Ninth Consideration (registered, and already indexed for other
   passages) treat it.
 - The Quaracchi vol. 6 OCR reads the lemma of Wis 3:1 as *lustorum*, which
@@ -2071,7 +2071,7 @@ sources name none.
   ones the matrix records (3.0); no whole-corpus sweep of the Fathers on any
   passage is claimed, and literal search reaches tracked text layers only.
 - OCR-read loci (Hilary, Rabanus, Durandus, Beleth, Fromage, Sicard,
-  Honorius, Bonaventure, Alphonsus, Peter of Celle, Bruno of Würzburg, the
+  Honorius, John of Varzy, Alphonsus, Peter of Celle, Bruno of Würzburg, the
   Sarum Missal, the PL 78 Sacramentary and Antiphonary, the PL 151
   sacramentary and excerpts, parts of Bernard, Aquinas and Basil on the
   Psalms) were not collated against page images except where stated. Hilary
@@ -2101,3 +2101,5 @@ sources name none.
 - No Greek original was collated for Basil or Chrysostom; Basil was read in
   Migne's Latin (on Ps 32 n. 1, in the OCR of both columns), Chrysostom in
   NPNF.
+
+The Quaracchi Wisdom postil used here was printed under Bonaventure. Aleksander Horowski, “Opere autentiche e spurie, edite, inedite e mal edite di san Bonaventura da Bagnoregio,” Collectanea Franciscana 86 (2016), p. 467, §4, assigns this printed text to the Dominican John of Varzy. The Paris booksellers’ 1275 record of a ten-pecia Wisdom postil by Bonaventure concerns a separate, unidentified text.

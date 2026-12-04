@@ -1,6 +1,6 @@
 # Catena collection by book
 
-Dated catalogue searches cover 18 of 73 books. Each link gives the sources searched, the prior queue, the identities reviewed and the limits of that search.
+Dated catalogue searches cover 33 of 73 books. Each link gives the sources searched, the prior queue, the identities reviewed and the limits of that search.
 
 The queue includes distinct works and unresolved bibliographic identities. Pending standing means that the author’s eligibility still requires review. The original and English columns count works with a complete edition whose native units and Scripture links have been checked. A work can count in several books. The fragment column counts distinct passages with Clementine verse links in each book.
 
@@ -28,21 +28,21 @@ Use `tools/tpt commentary-work-index queue --book Gen` with the token shown in t
 | Nehemiah (`2Esd`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-nehemiah-catalogues.json) | 69 | 19 | 50 | 0 | 1 | 1 | 2 |
 | Tobit (`Tob`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-tobit-catalogues.json) | 47 | 21 | 26 | 0 | 1 | 1 | 18 |
 | Judith (`Jdt`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-judith-catalogues.json) | 41 | 15 | 26 | 0 | 0 | 0 | 0 |
-| Esther (`Esth`) | Pending | 59 | 14 | 45 | 0 | 1 | 1 | 3 |
-| Job (`Job`) | Pending | 52 | 21 | 31 | 0 | 4 | 2 | 11 |
-| Psalms (`Ps`) | Pending | 104 | 53 | 50 | 1 | 11 | 8 | 361 |
-| Proverbs (`Prov`) | Pending | 74 | 34 | 40 | 0 | 5 | 4 | 29 |
-| Ecclesiastes (`Eccles`) | Pending | 43 | 21 | 22 | 0 | 5 | 4 | 13 |
-| Song of Songs (`Cant`) | Pending | 65 | 31 | 34 | 0 | 3 | 3 | 28 |
-| Wisdom (`Wis`) | Pending | 47 | 22 | 25 | 0 | 5 | 4 | 14 |
-| Sirach (`Ecclus`) | Pending | 36 | 17 | 19 | 0 | 3 | 2 | 25 |
-| Isaiah (`Is`) | Pending | 83 | 42 | 40 | 1 | 10 | 7 | 80 |
-| Jeremiah (`Jer`) | Pending | 71 | 26 | 45 | 0 | 5 | 3 | 12 |
-| Lamentations (`Lam`) | Pending | 41 | 26 | 15 | 0 | 1 | 1 | 2 |
-| Baruch (`Bar`) | Pending | 50 | 24 | 26 | 0 | 1 | 1 | 2 |
-| Ezekiel (`Ezech`) | Pending | 63 | 35 | 28 | 0 | 4 | 2 | 16 |
-| Daniel (`Dan`) | Pending | 64 | 24 | 40 | 0 | 3 | 3 | 8 |
-| Hosea (`Os`) | Pending | 53 | 25 | 27 | 1 | 1 | 1 | 3 |
+| Esther (`Esth`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-esther-catalogues.json) | 70 | 19 | 51 | 0 | 1 | 1 | 3 |
+| Job (`Job`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-job-catalogues.json) | 57 | 23 | 34 | 0 | 4 | 2 | 11 |
+| Psalms (`Ps`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-psalms-catalogues.json) | 127 | 63 | 63 | 1 | 11 | 8 | 361 |
+| Proverbs (`Prov`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-proverbs-catalogues.json) | 80 | 37 | 43 | 0 | 5 | 4 | 29 |
+| Ecclesiastes (`Eccles`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-ecclesiastes-catalogues.json) | 47 | 22 | 25 | 0 | 5 | 4 | 13 |
+| Song of Songs (`Cant`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-canticles-catalogues.json) | 90 | 37 | 53 | 0 | 3 | 3 | 28 |
+| Wisdom (`Wis`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-wisdom-catalogues.json) | 56 | 26 | 30 | 0 | 5 | 4 | 14 |
+| Sirach (`Ecclus`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-sirach-catalogues.json) | 63 | 21 | 42 | 0 | 3 | 2 | 25 |
+| Isaiah (`Is`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-isaiah-catalogues.json) | 88 | 44 | 43 | 1 | 10 | 7 | 80 |
+| Jeremiah (`Jer`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-jeremiah-catalogues.json) | 98 | 32 | 66 | 0 | 5 | 3 | 12 |
+| Lamentations (`Lam`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-lamentations-catalogues.json) | 70 | 29 | 41 | 0 | 1 | 1 | 2 |
+| Baruch (`Bar`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-baruch-catalogues.json) | 78 | 30 | 48 | 0 | 1 | 1 | 2 |
+| Ezekiel (`Ezech`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-ezekiel-catalogues.json) | 86 | 38 | 48 | 0 | 4 | 2 | 16 |
+| Daniel (`Dan`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-daniel-catalogues.json) | 87 | 29 | 58 | 0 | 3 | 3 | 8 |
+| Hosea (`Os`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-hosea-catalogues.json) | 94 | 36 | 57 | 1 | 1 | 1 | 3 |
 | Joel (`Joel`) | Pending | 82 | 32 | 48 | 2 | 1 | 1 | 4 |
 | Amos (`Amos`) | Pending | 49 | 15 | 33 | 1 | 0 | 0 | 0 |
 | Obadiah (`Abd`) | Pending | 80 | 25 | 52 | 3 | 0 | 0 | 1 |

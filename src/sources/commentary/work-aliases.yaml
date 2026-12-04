@@ -22,6 +22,45 @@ derived_on: '2026-12-03'
 evidence_sha256: 506ced533d1151fd6c61e71b41dd2438db776cb9c03539790c4738a6adea59c3
 review:
   canonical_work_ids:
+  - author: Jerome
+    work: Commentarii in Danielem
+    work_id: work.jerome.commentaria-in-danielem
+    reason: Jerome’s registered Latin text of the commentary to Pammachius and Marcella is
+      CPL 588. The historical Migne and critical Glorie editions divide it differently. The
+      mediated excerpts from Origen on Susanna and Bel are identified in Jerome’s chapter
+      XIII preface.
+  - author: Gregory the Great
+    work: Homiliae in Hiezechihelem prophetam
+    work_id: work.gregory-the-great.homiliae-in-hiezechihelem-prophetam
+    reason: The registered Latin Migne work and the two books in British Library Royal MS
+      6 B I identify the same twenty-two homilies. The twelfth-century copy begins its second
+      series at folio 64 on Ezekiel 40. The Gospel homilies are independent.
+  - author: Jerome
+    work: Commentarii in Hiezechielem
+    work_id: work.jerome.commentarii-in-hiezechielem
+    reason: The registered PL 25 witness and fourteen-book Latin commentary correspond to
+      the group’s titles. Jerome’s separately transmitted Latin translation of Origen’s fourteen
+      Ezekiel homilies does not belong to this group.
+  - author: Jerome
+    work: Commentariorum in Isaiam libri XVIII
+    work_id: work.jerome.commentarii-in-isaiam
+    reason: The registered work and eighteenth-book Vallarsi print title and contents identify
+      the Latin commentary. Durham B.II.8 independently identifies Jerome’s Isaiah manuscript.
+      Origen’s homilies translated by Jerome are a separate work.
+  - author: Thomas Aquinas
+    work: Expositio super Isaiam ad litteram
+    work_id: work.thomas-aquinas.expositio-super-isaiam-ad-litteram
+    reason: The registered Parma and Leonine editions name the same Isaiah work. Its prologue
+      and first lectio distinguish the Hebrew, Symmachus and Septuagint witnesses and secure
+      the literal-exposition title. Other works of Thomas are independent.
+  - author: Gregory the Great
+    work: Moralia in Iob
+    work_id: work.gregory-the-great.moralia-in-iob
+    reason: The thirty-five books of Gregory’s Moralia in Iob, also called Expositio in librum
+      Iob, are independently identified by his dedicatory letter to Leander, the native books
+      and the completed historical Library of the Fathers edition. The source work holds the
+      English books I–XXXV. Later separately authored epitomes, including Lathcen’s, have
+      different bounds.
   - author: Ambrose of Milan
     work: De Tobia
     work_id: work.ambrose.de-tobia
@@ -32,228 +71,229 @@ review:
   - author: Ambrose of Milan
     work: De Noe et arca
     work_id: work.ambrose.de-noe
-    reason: Schenkl’s independent De Noe title and complete text in CSEL 32.1, pp. 413–497, identify the same treatise
-      as the reviewed De Noe et arca harvest group.
+    reason: Schenkl’s independent De Noe title and complete text in CSEL 32.1, pp. 413–497,
+      identify the same treatise as the reviewed De Noe et arca harvest group.
   - author: Augustine of Hippo
     work: Locutionum in Heptateuchum libri septem
     work_id: work.augustine.locutiones-in-heptateuchum
     reason: Zycha’s independently titled seven-book work matches this whole-work alias group.
-      The distinct Quaestiones and the separate unfinished commentary on Genesis have their own identity.
+      The distinct Quaestiones and the separate unfinished commentary on Genesis have their
+      own identity.
   - author: Ambrose of Milan
     work: De Ioseph
     work_id: work.ambrose.de-ioseph
-    reason: Schenkl’s title leaf and the complete Leipzig edition identify Ambrose’s separate treatise
-      on Joseph. Its final section precedes the title of De patriarchis in CSEL 32.2.
+    reason: Schenkl’s title leaf and the complete Leipzig edition identify Ambrose’s separate
+      treatise on Joseph. Its final section precedes the title of De patriarchis in CSEL 32.2.
   - author: Ambrose of Milan
     work: De patriarchis
     work_id: work.ambrose.de-patriarchis
-    reason: Schenkl’s separate title De patriarchis and the Leipzig TEI’s De benedictionibus patriarcharum
-      liber unus identify the one-book treatise, distinct from De Ioseph in the same printed volume.
+    reason: Schenkl’s separate title De patriarchis and the Leipzig TEI’s De benedictionibus
+      patriarcharum liber unus identify the one-book treatise, distinct from De Ioseph in
+      the same printed volume.
   - author: Augustine of Hippo
     work: Enarrationes in Psalmos
     work_id: work.augustine.enarrationes-in-psalmos
-    reason: The owning work record identifies Augustine's complete psalm-exposition
-      collection as Enarrationes in Psalmos, with Expositions on the Psalms as an
-      alternate title. This is the alias group's whole collection, not one psalm
-      exposition or a containing Migne volume.
+    reason: The owning work record identifies Augustine's complete psalm-exposition collection
+      as Enarrationes in Psalmos, with Expositions on the Psalms as an alternate title. This
+      is the alias group's whole collection, not one psalm exposition or a containing Migne
+      volume.
   - author: Augustine of Hippo
     work: In Iohannis evangelium tractatus CXXIV
     work_id: work.augustine.in-iohannis-evangelium-tractatus
-    reason: The owning work record identifies Augustine's collection of 124 tractates
-      on John's Gospel and explicitly lists Tractates on the Gospel of John and
-      Homilies on the Gospel of John. Those titles belong to this alias group;
-      the identity is the collection, not one tractate or an anthology.
+    reason: The owning work record identifies Augustine's collection of 124 tractates on John's
+      Gospel and explicitly lists Tractates on the Gospel of John and Homilies on the Gospel
+      of John. Those titles belong to this alias group; the identity is the collection, not
+      one tractate or an anthology.
   - author: John Chrysostom
     work: Homiliae in epistulam ad Philippenses
     work_id: work.john-chrysostom.homilies-on-philippians
-    reason: The owning work record names Homilies on Philippians and the alternate
-      In epistulam ad Philippenses homiliae, both titles in this alias group. Its
-      patristic-work registration distinguishes the whole work from the English
-      translation and NPNF anthology that delivers it.
+    reason: The owning work record names Homilies on Philippians and the alternate In epistulam
+      ad Philippenses homiliae, both titles in this alias group. Its patristic-work registration
+      distinguishes the whole work from the English translation and NPNF anthology that delivers
+      it.
   - author: Augustine of Hippo
     work: Expositio epistulae ad Galatas
     work_id: work.augustine.epistolae-ad-galatas-expositio
-    reason: Reviewed 2026-11-07 against the owning work record. Its canonical title
-      Epistolae ad Galatas expositionis liber unus is an exact title in this group;
-      its alternate Expositio Epistolae ad Galatas identifies the same single-book
-      exposition. The record owns that complete intellectual work, not an excerpt
-      or anthology, independently of the edition carrying a checked passage.
+    reason: Reviewed 2026-11-07 against the owning work record. Its canonical title Epistolae
+      ad Galatas expositionis liber unus is an exact title in this group; its alternate Expositio
+      Epistolae ad Galatas identifies the same single-book exposition. The record owns that
+      complete intellectual work, not an excerpt or anthology, independently of the edition
+      carrying a checked passage.
   - author: Bede the Venerable
     work: Expositio Apocalypseos
     work_id: work.bede.explanatio-apocalypsis
-    reason: Reviewed 2026-11-07 against the owning work and its registered Marshall
-      English edition. The canonical Explanatio Apocalypsis is an exact title in
-      this group. The record identifies Bede's entire three-book Apocalypse
-      commentary, not one chapter, one translated excerpt or a containing volume.
+    reason: Reviewed 2026-11-07 against the owning work and its registered Marshall English
+      edition. The canonical Explanatio Apocalypsis is an exact title in this group. The record
+      identifies Bede's entire three-book Apocalypse commentary, not one chapter, one translated
+      excerpt or a containing volume.
   - author: John Chrysostom
     work: Homiliae in epistulam i ad Corinthios
     work_id: work.john-chrysostom.homilies-on-first-corinthians
-    reason: Reviewed 2026-11-07 against the owning work and the held CCEL edition's
-      constituent-title and Oxford-preface evidence. The canonical Homilies on
-      First Corinthians is an exact title in this group; its alternate Homiliae
-      in Epistolam I ad Corinthios names the same collection. This identifies the
-      whole First-Corinthians homilies, not the NPNF anthology or one homily.
+    reason: Reviewed 2026-11-07 against the owning work and the held CCEL edition's constituent-title
+      and Oxford-preface evidence. The canonical Homilies on First Corinthians is an exact
+      title in this group; its alternate Homiliae in Epistolam I ad Corinthios names the same
+      collection. This identifies the whole First-Corinthians homilies, not the NPNF anthology
+      or one homily.
   - author: Alcuin of York
     work: Interrogationes et responsiones in Genesim
     work_id: work.alcuin-of-york.interrogationes-et-responsiones-in-genesim
-    reason: Reviewed 2026-11-25 against the owning work record. The canonical title
-      Interrogationes et responsiones in Genesim and alternate Questions and Answers
-      on Genesis match this alias group exactly and identify Alcuin's complete
-      280-question Genesis work, not a single question or Migne volume.
+    reason: Reviewed 2026-11-25 against the owning work record. The canonical title Interrogationes
+      et responsiones in Genesim and alternate Questions and Answers on Genesis match this
+      alias group exactly and identify Alcuin's complete 280-question Genesis work, not a
+      single question or Migne volume.
   - author: Ambrose of Milan
     work: Expositio Evangelii secundum Lucam
     work_id: work.ambrose.expositio-evangelii-secundum-lucam
-    reason: Reviewed 2026-11-25 against the owning work record. Its canonical title
-      Expositio evangelii secundum Lucam and alternates Commentary on the Gospel of
-      Luke and Exposition of the Gospel of Luke match this alias group and identify
-      Ambrose's complete ten-book Luke exposition.
+    reason: Reviewed 2026-11-25 against the owning work record. Its canonical title Expositio
+      evangelii secundum Lucam and alternates Commentary on the Gospel of Luke and Exposition
+      of the Gospel of Luke match this alias group and identify Ambrose's complete ten-book
+      Luke exposition.
   - author: Ambrose of Milan
     work: Hexameron
     work_id: work.ambrose.hexameron
-    reason: Reviewed 2026-11-25 against the owning work record. Its canonical title
-      Hexameron and alternates Hexaemeron, Exameron, Hexameron libri sex, and Six
-      Days of Creation match this alias group and identify Ambrose's complete
-      six-book creation commentary.
+    reason: Reviewed 2026-11-25 against the owning work record. Its canonical title Hexameron
+      and alternates Hexaemeron, Exameron, Hexameron libri sex, and Six Days of Creation match
+      this alias group and identify Ambrose's complete six-book creation commentary.
   - author: Angelomus of Luxeuil
     work: Commentarius in Genesim
     work_id: work.angelomus-of-luxeuil.commentarius-in-genesim
-    reason: Reviewed 2026-11-25 against the owning work record. Its canonical title
-      Commentarius in Genesim and alternates match this alias group and identify
-      Angelomus's complete continuous Genesis commentary.
+    reason: Reviewed 2026-11-25 against the owning work record. Its canonical title Commentarius
+      in Genesim and alternates match this alias group and identify Angelomus's complete continuous
+      Genesis commentary.
   - author: Augustine of Hippo
     work: De civitate Dei
     work_id: work.augustine.de-civitate-dei
-    reason: Reviewed 2026-11-25 against the owning work record. Its canonical title
-      De civitate Dei and alternate The City of God match this alias group and
-      identify Augustine's complete twenty-two-book treatise.
+    reason: Reviewed 2026-11-25 against the owning work record. Its canonical title De civitate
+      Dei and alternate The City of God match this alias group and identify Augustine's complete
+      twenty-two-book treatise.
   - author: Augustine of Hippo
     work: De Genesi ad litteram
     work_id: work.augustine.de-genesi-ad-litteram
-    reason: Reviewed 2026-11-25 against the owning work record. Its canonical title
-      De Genesi ad litteram and alternates De Genesi ad litteram libri duodecim and
-      The Literal Meaning of Genesis match this alias group and identify Augustine's
-      twelve-book literal Genesis commentary (CPL 266), distinct from the unfinished book.
+    reason: Reviewed 2026-11-25 against the owning work record. Its canonical title De Genesi
+      ad litteram and alternates De Genesi ad litteram libri duodecim and The Literal Meaning
+      of Genesis match this alias group and identify Augustine's twelve-book literal Genesis
+      commentary (CPL 266), distinct from the unfinished book.
   - author: Augustine of Hippo
     work: De Genesi ad litteram imperfectus liber
     work_id: work.augustine.de-genesi-ad-litteram-imperfectus-liber
-    reason: Reviewed 2026-11-25 against the owning work record. Its canonical title
-      De Genesi ad litteram imperfectus liber matches this alias group exactly and
-      identifies Augustine's unfinished literal Genesis book (CPL 268).
+    reason: Reviewed 2026-11-25 against the owning work record. Its canonical title De Genesi
+      ad litteram imperfectus liber matches this alias group exactly and identifies Augustine's
+      unfinished literal Genesis book (CPL 268).
   - author: Augustine of Hippo
     work: Quaestiones evangeliorum
     work_id: work.augustine.quaestiones-euangeliorum
-    reason: Reviewed 2026-11-25 against the owning work record. Its alternate title
-      Quaestiones evangeliorum and Questions on the Gospels match this alias group
-      and identify Augustine's complete two-book Questions on Matthew and Luke.
+    reason: Reviewed 2026-11-25 against the owning work record. Its alternate title Quaestiones
+      evangeliorum and Questions on the Gospels match this alias group and identify Augustine's
+      complete two-book Questions on Matthew and Luke.
   - author: Basil of Caesarea
     work: Homiliae in Hexaemeron
     work_id: work.basil-of-caesarea.homiliae-in-hexaemeron
-    reason: Reviewed 2026-11-25 against the owning work record. Its canonical title
-      Homiliae in Hexaemeron and alternates match this alias group and identify
-      Basil's complete nine homilies on the six days of creation.
+    reason: Reviewed 2026-11-25 against the owning work record. Its canonical title Homiliae
+      in Hexaemeron and alternates match this alias group and identify Basil's complete nine
+      homilies on the six days of creation.
   - author: Bede the Venerable
     work: In Lucae evangelium expositio
     work_id: work.bede.in-lucae-evangelium-expositio
-    reason: Reviewed 2026-11-25 against the owning work record. Its canonical title
-      In Lucae evangelium expositio and alternates Commentary on the Gospel of Luke
-      and Expositio in Lucam match this alias group and identify Bede's six-book
-      Luke exposition.
+    reason: Reviewed 2026-11-25 against the owning work record. Its canonical title In Lucae
+      evangelium expositio and alternates Commentary on the Gospel of Luke and Expositio in
+      Lucam match this alias group and identify Bede's six-book Luke exposition.
   - author: Bede the Venerable
     work: In Marci evangelium expositio
     work_id: work.bede.in-marci-evangelium-expositio
-    reason: Reviewed 2026-11-25 against the owning work record. Its canonical title
-      In Marci evangelium expositio and alternates In Marcum and Commentary on Mark
-      match this alias group and identify Bede's four-book Mark exposition.
+    reason: Reviewed 2026-11-25 against the owning work record. Its canonical title In Marci
+      evangelium expositio and alternates In Marcum and Commentary on Mark match this alias
+      group and identify Bede's four-book Mark exposition.
   - author: Bede
     work: In principium Genesis
     work_id: work.bede.in-principium-genesis
-    reason: Reviewed 2026-11-25 against the owning work record. Its canonical title
-      In principium Genesis and alternates Hexaemeron, In Genesim, and On Genesis
-      match this alias group and identify Bede's four-book Genesis commentary.
+    reason: Reviewed 2026-11-25 against the owning work record. Its canonical title In principium
+      Genesis and alternates Hexaemeron, In Genesim, and On Genesis match this alias group
+      and identify Bede's four-book Genesis commentary.
   - author: Gregory of Nyssa
     work: De hominis opificio
     work_id: work.gregory-of-nyssa.de-hominis-opificio
-    reason: Reviewed 2026-11-25 against the owning work record. Its canonical title
-      De hominis opificio and alternate On the Making of Man match this alias group
-      and identify Gregory of Nyssa's complete thirty-chapter treatise.
+    reason: Reviewed 2026-11-25 against the owning work record. Its canonical title De hominis
+      opificio and alternate On the Making of Man match this alias group and identify Gregory
+      of Nyssa's complete thirty-chapter treatise.
   - author: Gregory the Great
     work: Homiliae in Evangelia
     work_id: work.gregory-the-great.homiliae-in-evangelia
-    reason: Reviewed 2026-11-25 against the owning work record. Its canonical title
-      Homiliae in Evangelia and alternates Homilies on the Gospels and Forty Gospel
-      Homilies match this alias group and identify Gregory's complete forty-homily
-      Gospel collection.
+    reason: Reviewed 2026-11-25 against the owning work record. Its canonical title Homiliae
+      in Evangelia and alternates Homilies on the Gospels and Forty Gospel Homilies match
+      this alias group and identify Gregory's complete forty-homily Gospel collection.
   - author: Jerome
     work: Hebrew Questions on Genesis
     work_id: work.jerome.quaestiones-hebraicae-in-genesim
-    reason: Reviewed 2026-11-25 against the owning work record. Its canonical title
-      Liber quaestionum hebraicarum in Genesim and alternates Quaestiones Hebraicae
-      in Genesim and Hebrew Questions on Genesis match this alias group and identify
-      Jerome's complete Genesis questions.
+    reason: Reviewed 2026-11-25 against the owning work record. Its canonical title Liber
+      quaestionum hebraicarum in Genesim and alternates Quaestiones Hebraicae in Genesim and
+      Hebrew Questions on Genesis match this alias group and identify Jerome's complete Genesis
+      questions.
   - author: John Chrysostom
     work: Homiliae in epistulam ad Colossenses
     work_id: work.john-chrysostom.homilies-on-colossians
-    reason: Reviewed 2026-11-25 against the owning work record. Its canonical title
-      Homiliae in epistulam ad Colossenses and alternate Homilies on Colossians
-      match this alias group and identify Chrysostom's twelve homilies on Colossians.
+    reason: Reviewed 2026-11-25 against the owning work record. Its canonical title Homiliae
+      in epistulam ad Colossenses and alternate Homilies on Colossians match this alias group
+      and identify Chrysostom's twelve homilies on Colossians.
   - author: John Chrysostom
     work: Homiliae in epistulam i ad Thessalonicenses
     work_id: work.john-chrysostom.homilies-on-first-thessalonians
-    reason: Reviewed 2026-11-25 against the owning work record. Its canonical title
-      Homiliae in epistulam i ad Thessalonicenses and alternate Homilies on First
-      Thessalonians match this alias group and identify Chrysostom's eleven homilies
-      on First Thessalonians.
+    reason: Reviewed 2026-11-25 against the owning work record. Its canonical title Homiliae
+      in epistulam i ad Thessalonicenses and alternate Homilies on First Thessalonians match
+      this alias group and identify Chrysostom's eleven homilies on First Thessalonians.
   - author: John Chrysostom
     work: Homiliae in Ioannem
     work_id: work.john-chrysostom.homilies-on-john
-    reason: Reviewed 2026-11-25 against the owning work record. Its canonical title
-      Homiliae in Ioannem and alternate Homilies on the Gospel of John match this
-      alias group and identify Chrysostom's eighty-eight homilies on John.
+    reason: Reviewed 2026-11-25 against the owning work record. Its canonical title Homiliae
+      in Ioannem and alternate Homilies on the Gospel of John match this alias group and identify
+      Chrysostom's eighty-eight homilies on John.
   - author: John Chrysostom
     work: Homiliae in epistulam ad Romanos
     work_id: work.john-chrysostom.homilies-on-romans
-    reason: Reviewed 2026-11-25 against the owning work record. Its canonical title
-      Homiliae in epistulam ad Romanos and alternate Homilies on Romans match this
-      alias group and identify Chrysostom's thirty-two homilies on Romans.
+    reason: Reviewed 2026-11-25 against the owning work record. Its canonical title Homiliae
+      in epistulam ad Romanos and alternate Homilies on Romans match this alias group and
+      identify Chrysostom's thirty-two homilies on Romans.
   - author: Origen
     work: Homiliae in Ezechielem
     work_id: work.origen.homiliae-in-ezechielem
-    reason: Reviewed 2026-11-25 against the owning work record. Its canonical title
-      Homiliae in Ezechielem and alternate Homilies on Ezekiel match this alias group
-      and identify Origen's fourteen homilies on Ezekiel preserved in Jerome's Latin.
+    reason: Reviewed 2026-11-25 against the owning work record. Its canonical title Homiliae
+      in Ezechielem and alternate Homilies on Ezekiel match this alias group and identify
+      Origen's fourteen homilies on Ezekiel preserved in Jerome's Latin.
   - author: Peter Chrysologus
     work: Sermones
     work_id: work.peter-chrysologus.sermones
-    reason: Reviewed 2026-11-25 against the owning work record. Its canonical title
-      Sermones and alternate Sermons match this alias group and identify Peter
-      Chrysologus's sermon collection as printed in PL 52.
+    reason: Reviewed 2026-11-25 against the owning work record. Its canonical title Sermones
+      and alternate Sermons match this alias group and identify Peter Chrysologus's sermon
+      collection as printed in PL 52.
   - author: Remigius of Auxerre
     work: Commentarius in Genesim
     work_id: work.remigius-of-auxerre.commentarius-in-genesim
-    reason: Reviewed 2026-11-25 against the owning work record. Its canonical title
-      Commentarius in Genesim and alternates Expositio super Genesim and Commentarium
-      in Genesim match this alias group and identify Remigius's continuous Genesis gloss.
+    reason: Reviewed 2026-11-25 against the owning work record. Its canonical title Commentarius
+      in Genesim and alternates Expositio super Genesim and Commentarium in Genesim match
+      this alias group and identify Remigius's continuous Genesis gloss.
   - author: Robert Bellarmine
     work: Explanatio in Psalmos
     work_id: work.robert-bellarmine.commentary-on-the-book-of-psalms
-    reason: Reviewed 2026-11-25 against the owning work record. Its canonical title
-      Explanatio in Psalmos and alternate Commentary on the Book of Psalms match this
-      alias group and identify Bellarmine's complete Psalter exposition.
+    reason: Reviewed 2026-11-25 against the owning work record. Its canonical title Explanatio
+      in Psalmos and alternate Commentary on the Book of Psalms match this alias group and
+      identify Bellarmine's complete Psalter exposition.
   - author: Severian of Gabala
     work: In cosmogoniam homiliae sex
     work_id: work.severian-of-gabala.in-cosmogoniam-homiliae
-    reason: Reviewed 2026-11-25 against the owning work record. Its canonical title
-      In cosmogoniam homiliae sex and alternates Homilies on Creation and In mundi
-      creationem orationes sex match this alias group and identify Severian's six
-      creation homilies.
+    reason: Reviewed 2026-11-25 against the owning work record. Its canonical title In cosmogoniam
+      homiliae sex and alternates Homilies on Creation and In mundi creationem orationes sex
+      match this alias group and identify Severian's six creation homilies.
   - author: Thomas Aquinas
     work: Super Evangelium S. Ioannis lectura
     work_id: work.thomas-aquinas.super-evangelium-ioannis-lectura
-    reason: Reviewed 2026-11-25 against the owning work record. Its canonical title
-      Super Evangelium S. Ioannis lectura and alternates Commentary on the Gospel of
-      John and Lectura super Ioannem match this alias group and identify Aquinas's
-      complete Fourth-Gospel commentary.
+    reason: Reviewed 2026-11-25 against the owning work record. Its canonical title Super
+      Evangelium S. Ioannis lectura and alternates Commentary on the Gospel of John and Lectura
+      super Ioannem match this alias group and identify Aquinas's complete Fourth-Gospel commentary.
   ambiguous_titles:
+  - author: Bonaventure
+    title: Commentarius in librum Sapientiae
+    reason: The unqualified title may denote the unidentified ten-pecia Paris postil or the
+      different text printed under Bonaventure by Quaracchi and now attributed to John of
+      Varzy. A title alone does not identify a witness to either.
   - author: Peter Lombard
     title: Magna Glossatura
     reason: 'Names both the Psalms gloss and the Collectanea on Paul, which are two works.
@@ -278,6 +318,26 @@ review:
   - author: Thomas Cajetan
     title: Caietanus
     reason: The same name, the cognomen alone.
+  - author: Bonaventure
+    title: bonaventure on wisdom
+    reason: This unqualified harvested title does not distinguish the unidentified Paris postil
+      from the text printed under Bonaventure at Quaracchi. The edition-specific Wisdom catalogue
+      records Horowski’s attribution of the printed text to John of Varzy.
+  - author: Bonaventure
+    title: commentary on the book of wisdom
+    reason: This unqualified harvested title does not distinguish the unidentified Paris postil
+      from the text printed under Bonaventure at Quaracchi. The edition-specific Wisdom catalogue
+      records Horowski’s attribution of the printed text to John of Varzy.
+  - author: Bonaventure
+    title: expositio in librum sapientiae
+    reason: This unqualified harvested title does not distinguish the unidentified Paris postil
+      from the text printed under Bonaventure at Quaracchi. The edition-specific Wisdom catalogue
+      records Horowski’s attribution of the printed text to John of Varzy.
+  - author: Bonaventure
+    title: in sapientiam expositio
+    reason: This unqualified harvested title does not distinguish the unidentified Paris postil
+      from the text printed under Bonaventure at Quaracchi. The edition-specific Wisdom catalogue
+      records Horowski’s attribution of the printed text to John of Varzy.
   not_aliases:
   - author: Isidore of Seville
     titles:
@@ -332,12 +392,11 @@ review:
     titles:
     - Quaestiones in Octateuchum
     - Quaestiones in libros Regnorum et Paralipomenon
-    reason: CPG 6200 covers Genesis through Ruth. CPG 6201 continues with the four
-      Kingdoms and Chronicles. Pinakes catalogues both works in a single carrier,
-      Paris BnF grec 842 (https://pinakes.irht.cnrs.fr/notices/cote/50429/).
-      They have separate Madrid critical editions, Fernández Marcos and Sáenz-Badillos,
-      1979, Textos y estudios Cardenal Cisneros 17, and Fernández Marcos and Busto
-      Saiz, 1984, volume 32.
+    reason: CPG 6200 covers Genesis through Ruth. CPG 6201 continues with the four Kingdoms
+      and Chronicles. Pinakes catalogues both works in a single carrier, Paris BnF grec 842
+      (https://pinakes.irht.cnrs.fr/notices/cote/50429/). They have separate Madrid critical
+      editions, Fernández Marcos and Sáenz-Badillos, 1979, Textos y estudios Cardenal Cisneros
+      17, and Fernández Marcos and Busto Saiz, 1984, volume 32.
   - author: Jerome
     titles:
     - Commentarioli in Psalmos
@@ -366,8 +425,8 @@ review:
     titles:
     - Quaestiones in Vetus Testamentum
     - 'Quaestiones in Vetus Testamentum: In librum Esdrae'
-    reason: In Esdram is a three-chapter constituent of CPL 1195 between fourth Kings and Maccabees.
-      BnF Latin 2822, ff. 77v–78v (https://iiif.biblissima.fr/collections/manifest/9047058fefb1845f77ad109c09ccea5da364638d);
+    reason: In Esdram is a three-chapter constituent of CPL 1195 between fourth Kings and
+      Maccabees. BnF Latin 2822, ff. 77v–78v (https://iiif.biblissima.fr/collections/manifest/9047058fefb1845f77ad109c09ccea5da364638d);
       PL 83, cols. 421–424.
   - author: Isidore of Seville
     titles:
@@ -380,10 +439,10 @@ review:
     titles:
     - Questions on the Octateuch
     - The Questions on the Octateuch
-    reason: The Judges and Ruth catalogue searches cite Robert C. Hill’s English
-      edition under its title with the article. The two volumes of Library of Early
-      Christianity cover Genesis through Ruth (https://www.cuapress.org/9780813215013/questions-on-the-octateuch/),
-      the CPG 6200 work.
+    reason: The Judges and Ruth catalogue searches cite Robert C. Hill’s English edition under
+      its title with the article. The two volumes of Library of Early Christianity cover Genesis
+      through Ruth (https://www.cuapress.org/9780813215013/questions-on-the-octateuch/), the
+      CPG 6200 work.
   - author: Jerome
     titles:
     - Tractatus in Psalmos
@@ -404,6 +463,14 @@ review:
     - Praelectiones in librum prophetiarum Ieremiae
     - Praelectiones in Jeremiam prophetam
     reason: The third of the same three, joined for the same reason.
+  - author: Jerome
+    titles:
+    - Commentarii in Danielem
+    - Commentariorum in Danielem prophetam libri III
+    reason: The full Latin title identifies Jerome’s commentary on Daniel, CPL 588. The Daniel
+      book attribution uses the form with libri III. The chapter XIII preface to the Latin
+      text distinguishes the transmitted Origen excerpts, and the catalogue records differing
+      book divisions across editions.
   canonical_titles:
   - author: Isidore of Seville
     instead_of: In libros Veteris ac Novi Testamenti prooemia
@@ -2091,16 +2158,6 @@ groups:
   - expositio in ioannem
   - in evangelium s. ioannis expositio
   - in ioannem commentarius
-- author: Bonaventure
-  work: Commentarius in librum Sapientiae
-  uses: 27
-  attested_by: 6
-  titles:
-  - bonaventure on wisdom
-  - commentarius in librum sapientiae
-  - commentary on the book of wisdom
-  - expositio in librum sapientiae
-  - in sapientiam expositio
 - author: Bonaventure
   work: Commentarius in Ecclesiasten
   uses: 6
@@ -4852,6 +4909,7 @@ groups:
   - commentariorum in danielem liber
   - commentariorum in danielem libri iii
   - commentariorum in danielem prophetam liber
+  - commentariorum in danielem prophetam libri iii
   - commentary on daniel
   - explanatio in danielem
   - explanatio in danielem prophetam
