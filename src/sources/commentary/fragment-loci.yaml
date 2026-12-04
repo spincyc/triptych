@@ -116,6 +116,56 @@ parallels:
     two printings are not collated as a whole. The notes of both passage records carry the
     evidence.'
 fragments:
+- work_id: work.augustine.de-civitate-dei
+  work_alias:
+    author: Augustine of Hippo
+    work: De civitate Dei
+  text_date: 413
+  text_date_basis: The edition’s introduction dates composition to 413–426. The opening year orders the work.
+  numbering: vulgate
+  extent:
+    token: Is
+    first_chapter: 57
+    first_verse: 21
+    last_chapter: 57
+    last_verse: 21
+  additional_extents:
+  - token: Matt
+    first_chapter: 7
+    first_verse: 12
+    last_chapter: 7
+    last_verse: 12
+  - token: Ecclus
+    first_chapter: 7
+    first_verse: 14
+    last_chapter: 7
+    last_verse: 14
+  - token: Luke
+    first_chapter: 2
+    first_verse: 14
+    last_chapter: 2
+    last_verse: 14
+  - token: 1Cor
+    first_chapter: 13
+    first_verse: 6
+    last_chapter: 13
+    last_verse: 6
+  - token: 2Cor
+    first_chapter: 7
+    first_verse: 8
+    last_chapter: 7
+    last_verse: 11
+  passage_id: passage.augustine.de-civitate-dei.hoffmann-csel40-1899-1900.14.8
+  english_versions:
+  - passage_id: passage.augustine.de-civitate-dei.dods-1871.14.8
+    coverage: whole
+    basis: Compare the complete Latin argument from Quas enim Graeci to tristem esse non posse with Dods, volume II,
+      pp. 12–15. Both include the same Stoic distinctions, the biblical examples, Terence, Virgil and the closing case
+      of Alcibiades. https://archive.org/details/worksofaureli02augu/page/n23/mode/1up
+  basis: Augustine weighs gaudere and uelle in Isaiah 57:21 and Matthew 7:12, including the Latin addition bona in some
+    versions of the Golden Rule. He contrasts Sirach’s command against lying with the good will in Luke 2:14, then reads
+    1 Corinthians 13:6 and 2 Corinthians 7:8–11 on rejoicing and godly sorrow. Hoffmann prints Eccli. 7, 13, corresponding
+    to Douay 7:14. https://archive.org/details/corpusscriptoru07wiengoog/page/n30/mode/1up
 - passage_id: passage.richard-challoner.new-testament-annotations.gutenberg-1581.1cor-1-25
   work_id: work.richard-challoner.new-testament-annotations
   no_harvest_alias: The historic harvest lacks a Richard Challoner New Testament annotations title group.
