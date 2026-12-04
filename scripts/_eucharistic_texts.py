@@ -1239,7 +1239,7 @@ def _native_facsimile(sources: _Sources, artifact: dict) -> bool:
     # This accepts the recorded image provenance, not an OCR/text rendering;
     # source-library validates the exact parent and the collation receipt still
     # controls whether the witness supports a complete native transcription.
-    if (artifact.get("artifact_type") != "facsimile-pdf-derivative"
+    if (artifact.get("artifact_type") not in {"facsimile-pdf-derivative", "project-created-facsimile-selection"}
             or artifact.get("media_type") != "application/pdf"
             or not isinstance(artifact.get("derived_from"), str) or not artifact["derived_from"]
             or not isinstance(artifact.get("transformation"), str) or not artifact["transformation"].strip()):
@@ -1247,7 +1247,10 @@ def _native_facsimile(sources: _Sources, artifact: dict) -> bool:
     parent = sources.use(artifact["derived_from"])
     return (parent.get("record_type") == "artifact"
             and parent.get("edition_id") == artifact.get("edition_id")
-            and parent.get("artifact_type") in direct_types | {"page-image-package"})
+            and parent.get("artifact_type") in direct_types | {
+                "page-image-package",
+                "project-assembled-exact-source-response-package",
+            })
 
 
 def _native_derives_from(sources: _Sources, artifact: dict, ancestor: str, seen=None) -> bool:

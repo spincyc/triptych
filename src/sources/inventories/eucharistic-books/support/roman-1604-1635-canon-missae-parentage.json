@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "record_type": "eucharistic-text-parentage",
+  "id": "roman-1604-1635-canon-missae",
+  "title": "Rome 1604 (Clementine) to Rome 1635 (Urbanian): papal typical edition revision of the strict Canon Missae",
+  "status": "verified",
+  "historical_parentage": "established",
+  "git_parent_authorized": true,
+  "text_inheritance": false,
+  "kind": "revision",
+  "parent_id": "roman-1604-canon-missae",
+  "child_id": "roman-1635-canon-missae",
+  "parent_binding_path": "src/sources/inventories/eucharistic-books/roman-1604-canon-missae.json",
+  "child_binding_path": "src/sources/inventories/eucharistic-books/roman-1635-canon-missae.json",
+  "parent_binding_sha256": "2a64dcd109240a5391b699c49e128704e4d7a3e0cfdb04bf5f5e35dc71615ee7",
+  "child_binding_sha256": "318f418bfc3c49faee1e60659f0344c29bd8757ad1199bd4a8c4352fe0525f87",
+  "reviewer": "AI native ancestry evidence reviewer (lane-parentage batch-5 row-7 audit)",
+  "checked_on": "2026-12-03",
+  "basis": "Urban VIII's apostolic brief Si quid est (dated 2 September 1634, directly inspected in the Rome Typographia Vaticana 1635 printing at Google PP11–PP12) expressly names Pius V and Clement VIII as the predecessors whose Roman Missal recognition is revised and orders the newly recognized Vatican Press edition under prefect Andrea Brogiotto; the 1635 title page declares the Missal Clementis VIII. primum, nunc denuo Vrbani Papae Octavi auctoritate recognitum and reprints Clement VIII's Cum sanctissimum (7 July 1604) immediately before Si quid est. No normative papal recension of the Missale Romanum intervened between Clement VIII's 1604 typical edition (verified at Rome Typographia Vaticana MDCIIII) and Urban VIII's 1634/1635 revision. Independent complete image collation of all seventeen aligned strict Canon Missae units in both Vatican Press printings confirms exact structural continuity and documents the Urbanian ceremonial rubric revision at the close of Memento defunctorum (Iungit manus. -> Iungit manus, et caput inclinat.). Stage transition roman-stages-urbanian-correction independently records established historical parentage.",
+  "scope": "Only the complete source-defined seventeen-unit strict Canon Missae constituent (from display title CANON MISSAE and opening Sacerdos rubric through Per omnia saecula saeculorum, R. Amen, and the red Iungit manus rubric beside the chant staff, before Oremus): Rome 1604 Typographia Vaticana printed pp. 251–254 (IA leaves 0348–0351, retained PDF pp. 3–6) and Rome 1635 Typographia Vaticana printed pp. 245–249 (Google PA245–PA249, retained PDF pp. 5–9). Both snapshots independently materialize their own checked wording. Prefaces, Crucifixion plates, Pater noster onward, whole-Missal coverage, and automatic text inheritance remain outside this authorization.",
+  "limitations": "Git parentage represents documented papal edition-level normative revision between consecutive Roman Missal typical states (Clementine 1604 -> Urbanian recension promulgated by Si quid est on 2 September 1634 and witnessed by the Rome Typographia Vaticana 1635 printing). No 1634-dated Rome imprint has yet been acquired or collated (a catalogued Barcelona 1634 copy remains unacquired and Rusca L-77 calls a 1635 Vatican printing Secunda editio), so this receipt makes no claim that the particular retained 1604 copy served as physical setting copy, that the 1635 printing is the first Urbanian issue, or that blind typesetting inheritance or whole-Missal completeness applies. Each snapshot materializes its own independently collated literal units with text_inheritance set to false.",
+  "evidence": [
+    {
+      "source_id": "passage.catholic-church.missale-romanum.vatican-typica-1604.title-page",
+      "locus": "Rome 1604 title page (IA leaf 0004, retained PDF p. 1): MISSALE ROMANVM ... Et Clementis VIII. auctoritate recognitum; ROMAE, Ex Typographia Vaticana. MDCIIII"
+    },
+    {
+      "source_id": "passage.catholic-church.missale-romanum.vatican-typica-1604.cum-sanctissimum",
+      "locus": "Rome 1604 Clement VIII bull Cum sanctissimum (IA leaf 0008, retained PDF p. 2), dated Rome at S. Marco 7 July 1604"
+    },
+    {
+      "source_id": "passage.catholic-church.missale-romanum.vatican-urbanian-1635.title-page",
+      "locus": "Rome 1635 title page (Google PP7, retained PDF p. 1): Clementis VIII. primum, nunc denuo Vrbani Papae Octavi auctoritate recognitum; ROMAE, Ex Typographia Vaticana. MDCXXXV"
+    },
+    {
+      "source_id": "passage.catholic-church.missale-romanum.vatican-urbanian-1635.cum-sanctissimum",
+      "locus": "Rome 1635 reprint of Clement VIII Cum sanctissimum (Google PP10, retained PDF p. 2), dated 7 July 1604"
+    },
+    {
+      "source_id": "passage.catholic-church.missale-romanum.vatican-urbanian-1635.si-quid-est",
+      "locus": "Rome 1635 Urban VIII brief Si quid est (Google PP11–PP12, retained PDF pp. 3–4), dated 2 September 1634, naming Pius V and Clement VIII as predecessors whose recognition is revised"
+    },
+    {
+      "source_id": "passage.catholic-church.missale-romanum.vatican-urbanian-1635.colophon",
+      "locus": "Rome 1635 Regestum and colophon (Google PT4, retained PDF p. 10): ROMAE, Ex Typographia Vaticana. MDCXXXV"
+    },
+    {
+      "source_id": "passage.catholic-church.missale-romanum.vatican-typica-1604.canon-facsimile",
+      "locus": "Original 1604 complete seventeen-unit strict Canon constituent, printed pp. 251–254 (retained PDF pp. 3–6)"
+    },
+    {
+      "source_id": "passage.catholic-church.missale-romanum.vatican-urbanian-1635.canon-facsimile",
+      "locus": "Original 1635 complete seventeen-unit strict Canon constituent, printed pp. 245–249 (retained PDF pp. 5–9)"
+    }
+  ]
+}

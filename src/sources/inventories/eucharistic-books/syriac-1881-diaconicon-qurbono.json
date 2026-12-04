@@ -1,0 +1,318 @@
+{
+  "schema_version": 1,
+  "record_type": "eucharistic-native-book",
+  "id": "syriac-1881-diaconicon-qurbono",
+  "title": "Ketābā de-tešmeštā de-qurābā / Service de la messe (Mosul Dominican Press, 1881) — Qurbono Diaconicon Core",
+  "scope": "Bounded constituent of the twelve core deacon and congregation Eucharistic units of the West Syriac Qurbono Diaconicon in Classical Syriac (syr), covering the Nicene Creed (with Filioque), Kiss of Peace and Stomen kalos, Anaphora Opening Dialogue and Sanctus, Institution/Anamnesis responses, Epiclesis call and responses, all six Syriac Catholic Diptychs (commemorating the Pope of Rome, Chalcedon, and Chalcedonian Doctors), and the Post-Diptych Acclamations (printed pp. 15–16, 19–29; PDF 374–373, 370–360), aligned 1:1 on native_path with Sharfeh 1905.",
+  "transcribed_by": "transcriber-lane-syriac-2026-12-03",
+  "stage_ids": [
+    "west-syriac-stages-mosul1881-service"
+  ],
+  "catalogue_witness_ids": [
+    "eastern:syr-mosul-1881"
+  ],
+  "components": [
+    "ordinary"
+  ],
+  "languages": [
+    "syr"
+  ],
+  "extent_kind": "constituent",
+  "excluded_book_divisions": [
+    "Front boards, ULB Bonn cover, French title (PDF 388), Syriac/Arabic title (PDF 386), 1880 Behnam Benni / Lion imprimatur (PDF 383), and pre-Creed diaconicon prayers (PDF 375–391)",
+    "Intervening Arabic Nicene Creed and pre-Peace Arabic rubrics between the Syriac Creed and Kiss of Peace (printed pp. 17–18, PDF 371–372)",
+    "All Arabic/Garshuni rubrics, speaker sigla (ش, ج, ك), abbreviated priest incipit cues (e.g. 'ك: ܚܘܒܐ الخ'), red-ink rubric placeholders ('ܦܠܢ') and red-ink alternative conjunctions ('ܐܘ')",
+    "Post-diptych communion/dismissal responses, seasonal hymns (qole/madrashe), Arabic table of contents (PDF 5–8), and back matter (PDF 1–359)"
+  ],
+  "date": {
+    "kind": "publication",
+    "label": "1881",
+    "start_year": 1881,
+    "end_year": 1881,
+    "evidence": [
+      {
+        "source_id": "passage.syriac-catholic-church.missale.1881-mosul-dominican-nouvelle-edition.title-and-imprint",
+        "locus": "French title 'Nouvelle édition — Mossoul, Imprimerie des Pères Dominicains, 1881' at PDF 388; Syriac/Arabic title dated 1881 at PDF 386; Arabic approbation of Archbishop Behnam Benni (8 September 1880) and Latin imprimatur of Fr. Eug. Ludovicus-Maria Lion at PDF 383."
+      }
+    ]
+  },
+  "extent_path": "src/sources/inventories/eucharistic-books/support/syriac-1881-diaconicon-qurbono-extent.json",
+  "collation_path": "src/sources/inventories/eucharistic-books/support/syriac-1881-diaconicon-qurbono-review.json",
+  "witnesses": [
+    {
+      "id": "syriac-1881-mosul-bonn-pdf",
+      "edition_id": "edition.syriac-catholic-church.missale.1881-mosul-dominican-nouvelle-edition",
+      "artifact_id": "artifact.syriac-catholic-church.missale.1881-mosul-dominican-nouvelle-edition.bonn-scan-pdf-1089aee7",
+      "scope_pages": [
+        [
+          360,
+          370
+        ],
+        [
+          373,
+          374
+        ]
+      ],
+      "completeness_evidence": [
+        {
+          "source_id": "passage.syriac-catholic-church.missale.1881-mosul-dominican-nouvelle-edition.diaconicon-qurbono-facsimile",
+          "locus": "PDF pages 360–370, 373–374 of 391; complete bounded constituent scope."
+        }
+      ]
+    }
+  ],
+  "units": [
+    {
+      "unit_id": "syriac-1881-diaconicon-qurbono.01-nicene-creed",
+      "native_path": [
+        "ordinary",
+        "qurbono-diaconicon",
+        "01-nicene-creed"
+      ],
+      "source_order": 1,
+      "language": "syr",
+      "component": "ordinary",
+      "kind": "creed",
+      "witness_id": "syriac-1881-mosul-bonn-pdf",
+      "witness_pages": [
+        [
+          373,
+          374
+        ]
+      ],
+      "passage_id": "passage.syriac-catholic-church.missale.1881-mosul-dominican-nouvelle-edition.diaconicon-qurbono-01-nicene-creed",
+      "text_sha256": "3d98b07c899444a73989d3707da9691a059141d6c5a72019e8135d53b5d7dd84"
+    },
+    {
+      "unit_id": "syriac-1881-diaconicon-qurbono.02-peace-and-stomen-kalos",
+      "native_path": [
+        "ordinary",
+        "qurbono-diaconicon",
+        "02-peace-and-stomen-kalos"
+      ],
+      "source_order": 2,
+      "language": "syr",
+      "component": "ordinary",
+      "kind": "dialogue",
+      "witness_id": "syriac-1881-mosul-bonn-pdf",
+      "witness_pages": [
+        [
+          369,
+          370
+        ]
+      ],
+      "passage_id": "passage.syriac-catholic-church.missale.1881-mosul-dominican-nouvelle-edition.diaconicon-qurbono-02-peace-and-stomen-kalos",
+      "text_sha256": "9ebfecb0d1cc7b75ee6abb60cf02008b3ae1b8e67813148f3489f3e68013459b"
+    },
+    {
+      "unit_id": "syriac-1881-diaconicon-qurbono.03-anaphora-opening-dialogue-and-sanctus",
+      "native_path": [
+        "ordinary",
+        "qurbono-diaconicon",
+        "03-anaphora-opening-dialogue-and-sanctus"
+      ],
+      "source_order": 3,
+      "language": "syr",
+      "component": "ordinary",
+      "kind": "dialogue",
+      "witness_id": "syriac-1881-mosul-bonn-pdf",
+      "witness_pages": [
+        [
+          369,
+          369
+        ]
+      ],
+      "passage_id": "passage.syriac-catholic-church.missale.1881-mosul-dominican-nouvelle-edition.diaconicon-qurbono-03-anaphora-opening-dialogue-and-sanctus",
+      "text_sha256": "d3f781182508b5859e629063aed2f71f675b407a31baae8353421a56c01b6bec"
+    },
+    {
+      "unit_id": "syriac-1881-diaconicon-qurbono.04-institution-and-anamnesis-responses",
+      "native_path": [
+        "ordinary",
+        "qurbono-diaconicon",
+        "04-institution-and-anamnesis-responses"
+      ],
+      "source_order": 4,
+      "language": "syr",
+      "component": "ordinary",
+      "kind": "acclamation",
+      "witness_id": "syriac-1881-mosul-bonn-pdf",
+      "witness_pages": [
+        [
+          368,
+          368
+        ]
+      ],
+      "passage_id": "passage.syriac-catholic-church.missale.1881-mosul-dominican-nouvelle-edition.diaconicon-qurbono-04-institution-and-anamnesis-responses",
+      "text_sha256": "8657643a7efa7310eb3251836eb3daf02d7744d1c4ebaa1241614047132ed348"
+    },
+    {
+      "unit_id": "syriac-1881-diaconicon-qurbono.05-epiclesis-call-and-responses",
+      "native_path": [
+        "ordinary",
+        "qurbono-diaconicon",
+        "05-epiclesis-call-and-responses"
+      ],
+      "source_order": 5,
+      "language": "syr",
+      "component": "ordinary",
+      "kind": "dialogue",
+      "witness_id": "syriac-1881-mosul-bonn-pdf",
+      "witness_pages": [
+        [
+          367,
+          368
+        ]
+      ],
+      "passage_id": "passage.syriac-catholic-church.missale.1881-mosul-dominican-nouvelle-edition.diaconicon-qurbono-05-epiclesis-call-and-responses",
+      "text_sha256": "7fc7aec98fa842d2f16003b6e467bee431fad723c23c85868037e63fe685455f"
+    },
+    {
+      "unit_id": "syriac-1881-diaconicon-qurbono.06-diptych-1-living-fathers",
+      "native_path": [
+        "ordinary",
+        "qurbono-diaconicon",
+        "06-diptych-1-living-fathers"
+      ],
+      "source_order": 6,
+      "language": "syr",
+      "component": "ordinary",
+      "kind": "litany",
+      "witness_id": "syriac-1881-mosul-bonn-pdf",
+      "witness_pages": [
+        [
+          366,
+          367
+        ]
+      ],
+      "passage_id": "passage.syriac-catholic-church.missale.1881-mosul-dominican-nouvelle-edition.diaconicon-qurbono-06-diptych-1-living-fathers",
+      "text_sha256": "6e45d47f48c5242d61ff9710231a796c59f126e24832ae49841bd79c56f4fd57"
+    },
+    {
+      "unit_id": "syriac-1881-diaconicon-qurbono.07-diptych-2-living-brethren",
+      "native_path": [
+        "ordinary",
+        "qurbono-diaconicon",
+        "07-diptych-2-living-brethren"
+      ],
+      "source_order": 7,
+      "language": "syr",
+      "component": "ordinary",
+      "kind": "litany",
+      "witness_id": "syriac-1881-mosul-bonn-pdf",
+      "witness_pages": [
+        [
+          365,
+          366
+        ]
+      ],
+      "passage_id": "passage.syriac-catholic-church.missale.1881-mosul-dominican-nouvelle-edition.diaconicon-qurbono-07-diptych-2-living-brethren",
+      "text_sha256": "eafbc599f6c33114e94f1d0fb907c5bf8dca8e7505b53532c617169c1bad191d"
+    },
+    {
+      "unit_id": "syriac-1881-diaconicon-qurbono.08-diptych-3-kings",
+      "native_path": [
+        "ordinary",
+        "qurbono-diaconicon",
+        "08-diptych-3-kings"
+      ],
+      "source_order": 8,
+      "language": "syr",
+      "component": "ordinary",
+      "kind": "litany",
+      "witness_id": "syriac-1881-mosul-bonn-pdf",
+      "witness_pages": [
+        [
+          364,
+          365
+        ]
+      ],
+      "passage_id": "passage.syriac-catholic-church.missale.1881-mosul-dominican-nouvelle-edition.diaconicon-qurbono-08-diptych-3-kings",
+      "text_sha256": "f11c775b3efacd5585a8a912722dd0ee02bdc815942bed4103b6cfd35e801289"
+    },
+    {
+      "unit_id": "syriac-1881-diaconicon-qurbono.09-diptych-4-mother-of-god-and-saints",
+      "native_path": [
+        "ordinary",
+        "qurbono-diaconicon",
+        "09-diptych-4-mother-of-god-and-saints"
+      ],
+      "source_order": 9,
+      "language": "syr",
+      "component": "ordinary",
+      "kind": "litany",
+      "witness_id": "syriac-1881-mosul-bonn-pdf",
+      "witness_pages": [
+        [
+          363,
+          364
+        ]
+      ],
+      "passage_id": "passage.syriac-catholic-church.missale.1881-mosul-dominican-nouvelle-edition.diaconicon-qurbono-09-diptych-4-mother-of-god-and-saints",
+      "text_sha256": "7e48544571a42b9e757aa0bc2c90b83ab7946853cc3589deeae177d57e6eb7ce"
+    },
+    {
+      "unit_id": "syriac-1881-diaconicon-qurbono.10-diptych-5-doctors-and-councils",
+      "native_path": [
+        "ordinary",
+        "qurbono-diaconicon",
+        "10-diptych-5-doctors-and-councils"
+      ],
+      "source_order": 10,
+      "language": "syr",
+      "component": "ordinary",
+      "kind": "litany",
+      "witness_id": "syriac-1881-mosul-bonn-pdf",
+      "witness_pages": [
+        [
+          361,
+          363
+        ]
+      ],
+      "passage_id": "passage.syriac-catholic-church.missale.1881-mosul-dominican-nouvelle-edition.diaconicon-qurbono-10-diptych-5-doctors-and-councils",
+      "text_sha256": "6fb0017e8cee9593c4d64ad95b2f82f2fdeb982e49becb0d15ca87d3084026ce"
+    },
+    {
+      "unit_id": "syriac-1881-diaconicon-qurbono.11-diptych-6-departed",
+      "native_path": [
+        "ordinary",
+        "qurbono-diaconicon",
+        "11-diptych-6-departed"
+      ],
+      "source_order": 11,
+      "language": "syr",
+      "component": "ordinary",
+      "kind": "litany",
+      "witness_id": "syriac-1881-mosul-bonn-pdf",
+      "witness_pages": [
+        [
+          360,
+          361
+        ]
+      ],
+      "passage_id": "passage.syriac-catholic-church.missale.1881-mosul-dominican-nouvelle-edition.diaconicon-qurbono-11-diptych-6-departed",
+      "text_sha256": "586cca342df4d49ee384dc0917c151bcf835a1a66d293c41552309e536c59624"
+    },
+    {
+      "unit_id": "syriac-1881-diaconicon-qurbono.12-post-diptych-acclamations",
+      "native_path": [
+        "ordinary",
+        "qurbono-diaconicon",
+        "12-post-diptych-acclamations"
+      ],
+      "source_order": 12,
+      "language": "syr",
+      "component": "ordinary",
+      "kind": "acclamation",
+      "witness_id": "syriac-1881-mosul-bonn-pdf",
+      "witness_pages": [
+        [
+          360,
+          360
+        ]
+      ],
+      "passage_id": "passage.syriac-catholic-church.missale.1881-mosul-dominican-nouvelle-edition.diaconicon-qurbono-12-post-diptych-acclamations",
+      "text_sha256": "d0db3366a949207d06a5c6848597d68e431db0bf4f82252e35fb7f3c6cdf58c4"
+    }
+  ]
+}

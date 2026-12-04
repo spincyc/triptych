@@ -1,0 +1,91 @@
+{
+  "schema_version": 1,
+  "record_type": "eucharistic-book-extent",
+  "book_id": "armenian-1677-badarak-anaphora",
+  "title": "Rome 1677 Propaganda Fide Lyturgia Armena (Biblioteca Angelica bound copy): core Armenian Badarak Anaphora constituent — complete constituent extent and page account",
+  "status": "complete",
+  "unresolved": [],
+  "omitted": [],
+  "expected_unit_ids": [
+    "unit.arm-1677.badarak.01-opening-dialogue",
+    "unit.arm-1677.badarak.02-preface-thanksgiving",
+    "unit.arm-1677.badarak.03-sanctus",
+    "unit.arm-1677.badarak.04-post-sanctus-institution",
+    "unit.arm-1677.badarak.05-anamnesis-oblation",
+    "unit.arm-1677.badarak.06-epiclesis"
+  ],
+  "scope": "Core Classical Armenian (Grabar) Anaphora of the Armenian Divine Liturgy (Badarak) in the native 20-page Lyturgia Armena (Խորհրդատետր պատարագին հայոց, Rome: Propaganda Fide, 1677; bibliography entry 103, bound between the Latin Codex mysterii missae Armenorum and the companion Ministerium Missae in the Biblioteca Angelica Google Books copy), from the priest's opening Trinitarian blessing rubric and greeting (Քահանայն դարձցի և խաչակնքեսցէ ✠ ՚ի վերայ ժողովրդեանն և ասասցէ։ Շնորհք, սէր, և աստուածային սրբարար զօրութիւն...) on printed p. 11 right column (PDF p. 55) through the Preface, Sanctus cue, Post-Sanctus (preserving the printed homoeoteleuton Վասն զի ինքդ բաշխի ՚ի միջի մերում միշտ անծախապէս։), Bread and Chalice Institution Narrative (with էարբ), Anamnesis and Oblation, and the complete Epiclesis (triple past-tense արարեր blessings, combined Փոխարկելով blessing, silent-hands rubric, and concluding petition Որպէս զի եղիցի սա... ՚ի քաւութիւն և ՚ի թողութիւն մեղաց։) on printed p. 13 right column (PDF p. 57), immediately preceding the post-epiclesis general intercessions (Սովաւ շնորհեա՛ զսէր...). Expands standard Classical Armenian pativ-overbarred scribal contractions under declared reading normalization while preserving all printed cues and wording. Aligned 1-to-1 across the 6 canonical native_path slugs of armenian-1642-badarak-anaphora and armenian-1823-badarak-anaphora.",
+  "pages": [
+    {
+      "witness_id": "arm-1677-google",
+      "ranges": [
+        [
+          41,
+          54
+        ]
+      ],
+      "role": "outside-constituent",
+      "unit_ids": [],
+      "description": "Segment front matter: Armenian title (p. 41), illustration (p. 42), and vesting/pre-anaphoral Ordinary printed pp. 1–10 (PDF pp. 43–54)."
+    },
+    {
+      "witness_id": "arm-1677-google",
+      "ranges": [
+        [
+          55,
+          55
+        ]
+      ],
+      "role": "text",
+      "unit_ids": [
+        "unit.arm-1677.badarak.01-opening-dialogue",
+        "unit.arm-1677.badarak.02-preface-thanksgiving"
+      ],
+      "description": "Lyturgia Armena printed p. 11 (PDF p. 55): Anaphora Opening Dialogue and Preface."
+    },
+    {
+      "witness_id": "arm-1677-google",
+      "ranges": [
+        [
+          56,
+          56
+        ]
+      ],
+      "role": "text",
+      "unit_ids": [
+        "unit.arm-1677.badarak.02-preface-thanksgiving",
+        "unit.arm-1677.badarak.03-sanctus",
+        "unit.arm-1677.badarak.04-post-sanctus-institution",
+        "unit.arm-1677.badarak.05-anamnesis-oblation"
+      ],
+      "description": "Lyturgia Armena printed p. 12 (PDF p. 56): Sanctus, Post-Sanctus, and Institution Narrative."
+    },
+    {
+      "witness_id": "arm-1677-google",
+      "ranges": [
+        [
+          57,
+          57
+        ]
+      ],
+      "role": "text",
+      "unit_ids": [
+        "unit.arm-1677.badarak.05-anamnesis-oblation",
+        "unit.arm-1677.badarak.06-epiclesis"
+      ],
+      "description": "Lyturgia Armena printed p. 13 (PDF p. 57): Anamnesis, Oblation, and Epiclesis."
+    },
+    {
+      "witness_id": "arm-1677-google",
+      "ranges": [
+        [
+          58,
+          66
+        ]
+      ],
+      "role": "outside-constituent",
+      "unit_ids": [],
+      "description": "Post-Epiclesis intercessions through dismissal printed pp. 14–20 (PDF pp. 58–64) and separator leaves (pp. 65–66)."
+    }
+  ]
+}

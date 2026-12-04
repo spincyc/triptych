@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "record_type": "eucharistic-text-parentage",
+  "id": "roman-1570-1604-canon-missae",
+  "title": "Rome 1570 (Pius V) to Rome 1604 (Clementine): papal typical edition revision of the strict Canon Missae",
+  "status": "verified",
+  "historical_parentage": "established",
+  "git_parent_authorized": true,
+  "text_inheritance": false,
+  "kind": "revision",
+  "parent_id": "roman-1570-canon-missae",
+  "child_id": "roman-1604-canon-missae",
+  "parent_binding_path": "src/sources/inventories/eucharistic-books/roman-1570-canon-missae.json",
+  "child_binding_path": "src/sources/inventories/eucharistic-books/roman-1604-canon-missae.json",
+  "parent_binding_sha256": "b7009761bced38d62828d51fe40e911be5cadee603761e1964ad6b36626ebcac",
+  "child_binding_sha256": "2a64dcd109240a5391b699c49e128704e4d7a3e0cfdb04bf5f5e35dc71615ee7",
+  "reviewer": "AI native ancestry evidence reviewer (wave-2 post-recollation integration)",
+  "checked_on": "2026-12-03",
+  "basis": "Clement VIII's apostolic brief Cum sanctissimum (dated Rome at S. Marco 7 July 1604, directly inspected in the Rome Typographia Vaticana 1604 printing at IA leaf 0008 / PDF p. 2) expressly names Pius V's 1570 Missale Romanum as the predecessor typical edition being corrected and orders the newly recognized Vatican Press edition. Zero normative papal typical editions intervened between Pius V (1570) and Clement VIII (1604). Following complete 2026-12-03 pixel re-collation and independent verification of Rome 1570 strict Canon pp. 281–286 against Rome 1604 pp. 251–254, all aligned strict Canon units cleanly expose the authentic Clementine revisions (addition of display title CANON MISSAE, N. -> N. et N. in Memento vivorum, added Amen after Communicantes and Hanc igitur, secret recitation of Haec quotiescumque before chalice elevation, and updated rubric phrasing). Stage transition roman-stages-clementine-correction independently records established historical parentage.",
+  "scope": "Only the complete source-defined strict Canon Missae constituent: Rome 1570 Faletti/Varisco printed pp. 281–286 (16 units, retained PDF pp. 1–4) and Rome 1604 Typographia Vaticana printed pp. 251–254 (17 units, adding display title CANON MISSAE, retained PDF pp. 3–6). Both snapshots independently materialize their own checked wording with text_inheritance set to false.",
+  "limitations": "Git parentage represents documented papal edition-level normative revision between consecutive Roman Missal typical states (Pius V 1570 -> Clement VIII 1604). This receipt makes no claim that the particular retained Dominican Digital Library 1570 copy served as physical setting copy, makes no claim about which intermediate 1570–1604 non-typical printing first printed any individual rubric change, and asserts neither automatic text inheritance nor whole-Missal completeness.",
+  "evidence": [
+    {
+      "source_id": "passage.catholic-church.missale-romanum.rome-faletti-varisco-1570.colophon-1570",
+      "locus": "Rome 1570 colophon (archive scan 332): ROMAE, MDLXX"
+    },
+    {
+      "source_id": "passage.catholic-church.missale-romanum.rome-faletti-varisco-1570.canon-facsimile",
+      "locus": "Rome 1570 complete sixteen-unit strict Canon constituent, printed pp. 281–286 (PDF pp. 1–4)"
+    },
+    {
+      "source_id": "passage.catholic-church.missale-romanum.vatican-typica-1604.title-page",
+      "locus": "Rome 1604 title page (IA leaf 0004, PDF p. 1): MISSALE ROMANVM ... Et Clementis VIII. auctoritate recognitum; ROMAE, Ex Typographia Vaticana. MDCIIII"
+    },
+    {
+      "source_id": "passage.catholic-church.missale-romanum.vatican-typica-1604.cum-sanctissimum",
+      "locus": "Rome 1604 Clement VIII bull Cum sanctissimum (IA leaf 0008, PDF p. 2), dated 7 July 1604, naming Pius V's Missal as predecessor"
+    },
+    {
+      "source_id": "passage.catholic-church.missale-romanum.vatican-typica-1604.canon-facsimile",
+      "locus": "Rome 1604 complete seventeen-unit strict Canon constituent, printed pp. 251–254 (PDF pp. 3–6)"
+    }
+  ]
+}

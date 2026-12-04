@@ -1,0 +1,273 @@
+{
+  "schema_version": 1,
+  "record_type": "eucharistic-native-book",
+  "id": "byzantine-1738-chrysostom-anaphora",
+  "title": "Rome 1738 Akolouthiai ton Anonymon: complete strict Anaphora of St. John Chrysostom constituent",
+  "scope": "Complete strict Anaphora of St. John Chrysostom in original polytonic Greek from the Deacon's opening call (Ὁ ΔΙΆΚΟΝΟΣ. Στῶμεν καλῶς...) at printed p. λʹ (30; PDF p. 36) through the concluding doxology (Καὶ δὸς ἡμῖν...) at printed p. λεʹ (35; PDF p. 41) and final blessing (Καὶ ἔσται τὰ ἐλέη...) at the top of printed p. λςʹ (36; PDF p. 42), immediately preceding the post-Anaphora litany rubric (Ὁ Διάκονος λαβὼν καιρὸν...). Includes all printed prayer text, ekphoneseis, red headings, action rubrics, choir responses where printed, and the printed Roman-communion footnote on p. λεʹ (PDF p. 41), under declared reading normalization expanding 18th-century Greek typographic ligatures. Aligned 1-to-1 across the 10 canonical native_path slugs of byzantine-1754-chrysostom-anaphora. Excludes pre-Anaphora liturgy (including Creed), post-Anaphora litanies and communion, Basil and Presanctified liturgies, all other offices in the 1738 collection, and page furniture.",
+  "transcribed_by": "transcriber-lane-byz-arm-2026-12-03",
+  "stage_ids": [
+    "byzantine-stages:greek1738"
+  ],
+  "catalogue_witness_ids": [
+    "eastern:byz-greek-1738"
+  ],
+  "components": [
+    "anaphoras"
+  ],
+  "languages": [
+    "grc"
+  ],
+  "extent_kind": "constituent",
+  "excluded_book_divisions": [
+    "Front covers, flyleaves, Vienna library stamp leaf (PDF p. 4), title page (PDF p. 5, PP5), and blank verso (PDF p. 6)",
+    "Diataxis and pre-Anaphora Chrysostom Liturgy through the Creed cue (Ὁ λαὸς τὸ, Πιστεύω εἰς ἕνα Θεόν on printed p. λʹ / PDF p. 36)",
+    "Post-Anaphora litany (Πάντων τῶν ἁγίων μνημονεύσαντες...), Lord's Prayer, Communion, and Dismissal beginning on printed p. λςʹ (36; PDF p. 42)",
+    "Liturgies of St. Basil and the Presanctified (through printed p. 91 / PDF p. 97 and unnumbered dismissal leaf PDF p. 98) and the second pagination of offices for unnamed saints (PDF pp. 99–202)",
+    "Running headers (Ἡ ΘΕΊΑ ΛΕΙΤΟΥΡΓΊΑ / ΤΟΥ͂ ΧΡΥΣΟΣΤΌΜΟΥ), Greek folio numerals (λʹ–λςʹ), signature marks (Ε, Ε β), catchwords (ρή-, ἘΚ-, γίας, Ἐγκρα-, γόν-, ἘΚ-), drop-cap ornaments, and Google Books digitizer stamps"
+  ],
+  "date": {
+    "kind": "publication",
+    "label": "April 1738 printing (AM 7246 / AD 1738; Rome Propaganda Fide attributed by BnF catalogue)",
+    "start_year": 1738,
+    "end_year": 1738,
+    "evidence": [
+      {
+        "source_id": "passage.holy-see.akolouthiai-ton-anonymon.1738-rome-propaganda.title-and-service-boundaries",
+        "locus": "Unnumbered title page, provider PP5, PDF p. 5: ἈΚΟΛΟΥΘΊΑΙ ΤΩ͂Ν ἈΝΩΝΎΜΩΝ ... Ἐν ἔτει τῆς ἀπὸ τοῦ Κόσμου κτίσεως, ͵ζσμς΄. καὶ ἀπὸ τῆς ἐνσάρκου οἰκονομίας, ͵αψλή. κατὰ μῆνα Ἀπρίλλιον."
+      }
+    ]
+  },
+  "extent_path": "src/sources/inventories/eucharistic-books/support/byzantine-1738-chrysostom-anaphora-extent.json",
+  "collation_path": "src/sources/inventories/eucharistic-books/support/byzantine-1738-chrysostom-anaphora-review.json",
+  "witnesses": [
+    {
+      "id": "byz-1738-google",
+      "edition_id": "edition.holy-see.akolouthiai-ton-anonymon.1738-rome-propaganda",
+      "artifact_id": "artifact.holy-see.akolouthiai-ton-anonymon.1738-rome-propaganda.google-pdf-eeef890f",
+      "scope_pages": [
+        [
+          36,
+          42
+        ]
+      ],
+      "completeness_evidence": [
+        {
+          "source_id": "passage.holy-see.akolouthiai-ton-anonymon.1738-rome-propaganda.chrysostom-anaphora-strict-facsimile",
+          "locus": "PDF pages 36–42 of 202; complete bounded constituent scope."
+        }
+      ]
+    }
+  ],
+  "units": [
+    {
+      "unit_id": "unit.byz-1738.chrysostom.01-opening-dialogue",
+      "native_path": [
+        "anaphoras",
+        "chrysostom",
+        "01-opening-dialogue"
+      ],
+      "source_order": 1,
+      "language": "grc",
+      "component": "anaphoras",
+      "kind": "dialogue-with-rubrics",
+      "witness_id": "byz-1738-google",
+      "witness_pages": [
+        [
+          36,
+          36
+        ]
+      ],
+      "passage_id": "passage.holy-see.akolouthiai-ton-anonymon.1738-rome-propaganda.chrysostom-anaphora-01-opening-dialogue",
+      "text_sha256": "bdba3ba14d4d7e10e05434f50a4c88d40132da155ab4315668c9e6bd211fc0c7"
+    },
+    {
+      "unit_id": "unit.byz-1738.chrysostom.02-preface-thanksgiving",
+      "native_path": [
+        "anaphoras",
+        "chrysostom",
+        "02-preface-thanksgiving"
+      ],
+      "source_order": 2,
+      "language": "grc",
+      "component": "anaphoras",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "byz-1738-google",
+      "witness_pages": [
+        [
+          36,
+          37
+        ]
+      ],
+      "passage_id": "passage.holy-see.akolouthiai-ton-anonymon.1738-rome-propaganda.chrysostom-anaphora-02-preface-thanksgiving",
+      "text_sha256": "49848e1d3058217f29c2d80eaa27b7d275fa3b6203207f7c07e118559f4b8337"
+    },
+    {
+      "unit_id": "unit.byz-1738.chrysostom.03-sanctus-and-asterisk",
+      "native_path": [
+        "anaphoras",
+        "chrysostom",
+        "03-sanctus-and-asterisk"
+      ],
+      "source_order": 3,
+      "language": "grc",
+      "component": "anaphoras",
+      "kind": "ekphonesis-with-rubrics",
+      "witness_id": "byz-1738-google",
+      "witness_pages": [
+        [
+          37,
+          37
+        ]
+      ],
+      "passage_id": "passage.holy-see.akolouthiai-ton-anonymon.1738-rome-propaganda.chrysostom-anaphora-03-sanctus-and-asterisk",
+      "text_sha256": "f2300ca1b78037991044528c88c510062d3cc3ba3ef7c8b6dc1a2c779fd1138d"
+    },
+    {
+      "unit_id": "unit.byz-1738.chrysostom.04-post-sanctus-institution",
+      "native_path": [
+        "anaphoras",
+        "chrysostom",
+        "04-post-sanctus-institution"
+      ],
+      "source_order": 4,
+      "language": "grc",
+      "component": "anaphoras",
+      "kind": "institution-narrative-with-rubrics",
+      "witness_id": "byz-1738-google",
+      "witness_pages": [
+        [
+          37,
+          38
+        ]
+      ],
+      "passage_id": "passage.holy-see.akolouthiai-ton-anonymon.1738-rome-propaganda.chrysostom-anaphora-04-post-sanctus-institution",
+      "text_sha256": "d1895d0315d9d5ea5cf4ec010496d189390eb7e66e7221bad78ce97dad666d5f"
+    },
+    {
+      "unit_id": "unit.byz-1738.chrysostom.05-anamnesis-oblation",
+      "native_path": [
+        "anaphoras",
+        "chrysostom",
+        "05-anamnesis-oblation"
+      ],
+      "source_order": 5,
+      "language": "grc",
+      "component": "anaphoras",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "byz-1738-google",
+      "witness_pages": [
+        [
+          38,
+          38
+        ]
+      ],
+      "passage_id": "passage.holy-see.akolouthiai-ton-anonymon.1738-rome-propaganda.chrysostom-anaphora-05-anamnesis-oblation",
+      "text_sha256": "ea4d60ea569766ecb6006c86160c8ee475db0fbc33508bd38f7eb5b4db0d5fe2"
+    },
+    {
+      "unit_id": "unit.byz-1738.chrysostom.06-epiclesis",
+      "native_path": [
+        "anaphoras",
+        "chrysostom",
+        "06-epiclesis"
+      ],
+      "source_order": 6,
+      "language": "grc",
+      "component": "anaphoras",
+      "kind": "epiclesis-with-rubrics",
+      "witness_id": "byz-1738-google",
+      "witness_pages": [
+        [
+          38,
+          39
+        ]
+      ],
+      "passage_id": "passage.holy-see.akolouthiai-ton-anonymon.1738-rome-propaganda.chrysostom-anaphora-06-epiclesis",
+      "text_sha256": "68e225cd652e1b724cd60d5304863686c3e50df1196f536ac7f309010e890cdd"
+    },
+    {
+      "unit_id": "unit.byz-1738.chrysostom.07-commemoration-of-saints",
+      "native_path": [
+        "anaphoras",
+        "chrysostom",
+        "07-commemoration-of-saints"
+      ],
+      "source_order": 7,
+      "language": "grc",
+      "component": "anaphoras",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "byz-1738-google",
+      "witness_pages": [
+        [
+          39,
+          40
+        ]
+      ],
+      "passage_id": "passage.holy-see.akolouthiai-ton-anonymon.1738-rome-propaganda.chrysostom-anaphora-07-commemoration-of-saints",
+      "text_sha256": "bd89c3f3d847c31657337e696ac50519b8076b0bf77e032b52cd2d078587117f"
+    },
+    {
+      "unit_id": "unit.byz-1738.chrysostom.08-intercessions-dead-and-church",
+      "native_path": [
+        "anaphoras",
+        "chrysostom",
+        "08-intercessions-dead-and-church"
+      ],
+      "source_order": 8,
+      "language": "grc",
+      "component": "anaphoras",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "byz-1738-google",
+      "witness_pages": [
+        [
+          40,
+          41
+        ]
+      ],
+      "passage_id": "passage.holy-see.akolouthiai-ton-anonymon.1738-rome-propaganda.chrysostom-anaphora-08-intercessions-dead-and-church",
+      "text_sha256": "34d9a8261b74c79a4f09c28cd2c4c9ae560ed484e65bbb5c869d37d5f35110b8"
+    },
+    {
+      "unit_id": "unit.byz-1738.chrysostom.09-intercessions-hierarch-and-living",
+      "native_path": [
+        "anaphoras",
+        "chrysostom",
+        "09-intercessions-hierarch-and-living"
+      ],
+      "source_order": 9,
+      "language": "grc",
+      "component": "anaphoras",
+      "kind": "prayer-with-rubrics-and-footnote",
+      "witness_id": "byz-1738-google",
+      "witness_pages": [
+        [
+          41,
+          41
+        ]
+      ],
+      "passage_id": "passage.holy-see.akolouthiai-ton-anonymon.1738-rome-propaganda.chrysostom-anaphora-09-intercessions-hierarch-and-living",
+      "text_sha256": "a84d8ca9b08977f8d496b9e6dd987dc11bb2a21ee5d35c7412d21717df986ad4"
+    },
+    {
+      "unit_id": "unit.byz-1738.chrysostom.10-concluding-doxology-and-blessing",
+      "native_path": [
+        "anaphoras",
+        "chrysostom",
+        "10-concluding-doxology-and-blessing"
+      ],
+      "source_order": 10,
+      "language": "grc",
+      "component": "anaphoras",
+      "kind": "doxology-and-blessing",
+      "witness_id": "byz-1738-google",
+      "witness_pages": [
+        [
+          41,
+          42
+        ]
+      ],
+      "passage_id": "passage.holy-see.akolouthiai-ton-anonymon.1738-rome-propaganda.chrysostom-anaphora-10-concluding-doxology-and-blessing",
+      "text_sha256": "2aac257ea7e9212796ced89badce0f8bd6c5ce2ee981fa09cb1e2f36b7a6c7d8"
+    }
+  ]
+}

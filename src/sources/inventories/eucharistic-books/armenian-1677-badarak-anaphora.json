@@ -1,0 +1,200 @@
+{
+  "schema_version": 1,
+  "record_type": "eucharistic-native-book",
+  "id": "armenian-1677-badarak-anaphora",
+  "title": "Rome 1677 Propaganda Fide Lyturgia Armena (Biblioteca Angelica bound copy): core Armenian Badarak Anaphora constituent",
+  "scope": "Core Classical Armenian (Grabar) Anaphora of the Armenian Divine Liturgy (Badarak) in the native 20-page Lyturgia Armena (Խորհրդատետր պատարագին հայոց, Rome: Propaganda Fide, 1677; bibliography entry 103, bound between the Latin Codex mysterii missae Armenorum and the companion Ministerium Missae in the Biblioteca Angelica Google Books copy), from the priest's opening Trinitarian blessing rubric and greeting (Քահանայն դարձցի և խաչակնքեսցէ ✠ ՚ի վերայ ժողովրդեանն և ասասցէ։ Շնորհք, սէր, և աստուածային սրբարար զօրութիւն...) on printed p. 11 right column (PDF p. 55) through the Preface, Sanctus cue, Post-Sanctus (preserving the printed homoeoteleuton Վասն զի ինքդ բաշխի ՚ի միջի մերում միշտ անծախապէս։), Bread and Chalice Institution Narrative (with էարբ), Anamnesis and Oblation, and the complete Epiclesis (triple past-tense արարեր blessings, combined Փոխարկելով blessing, silent-hands rubric, and concluding petition Որպէս զի եղիցի սա... ՚ի քաւութիւն և ՚ի թողութիւն մեղաց։) on printed p. 13 right column (PDF p. 57), immediately preceding the post-epiclesis general intercessions (Սովաւ շնորհեա՛ զսէր...). Expands standard Classical Armenian pativ-overbarred scribal contractions under declared reading normalization while preserving all printed cues and wording. Aligned 1-to-1 across the 6 canonical native_path slugs of armenian-1642-badarak-anaphora and armenian-1823-badarak-anaphora.",
+  "transcribed_by": "transcriber-lane-byz-arm-2026-12-03",
+  "stage_ids": [
+    "armenian-eucharistic-stages:rome1677-state"
+  ],
+  "catalogue_witness_ids": [
+    "eastern:arm-1677-liturgia"
+  ],
+  "components": [
+    "anaphoras"
+  ],
+  "languages": [
+    "hy"
+  ],
+  "extent_kind": "constituent",
+  "excluded_book_divisions": [
+    "Title page (PDF p. 41), illustration (p. 42), vesting and pre-anaphoral Ordinary pp. 1–10 (PDF pp. 43–54 including provider rescans at pp. 46–49)",
+    "Post-Epiclesis intercessions, Lord's Prayer, Fraction, Communion, and Dismissal pp. 14–20 (PDF pp. 58–64) and separator leaves pp. 65–66",
+    "Ink color (red/black), page numbers, running headers, and diplomatic typography"
+  ],
+  "date": {
+    "kind": "publication",
+    "label": "1677 Rome Propaganda Fide publication (Biblioteca Angelica bound copy, bibliography entry 103)",
+    "start_year": 1677,
+    "end_year": 1677,
+    "evidence": [
+      {
+        "source_id": "segment.armenian-church.lyturgia-armena.1677-rome-propaganda-armenian.bound-volume-pages-41-66",
+        "locus": "Native Armenian title at bound-volume PDF p. 41 (ԽՈՐՀՐԴԱՏԵՏՐ պատարագին հայոց / LYTVRGIA ARMENA, Rome: Propaganda Fide, 1677); constituent segment PDF pp. 41–66."
+      }
+    ]
+  },
+  "extent_path": "src/sources/inventories/eucharistic-books/support/armenian-1677-badarak-anaphora-extent.json",
+  "collation_path": "src/sources/inventories/eucharistic-books/support/armenian-1677-badarak-anaphora-review.json",
+  "witnesses": [
+    {
+      "id": "arm-1677-google",
+      "edition_id": "edition.armenian-church.lyturgia-armena.1677-rome-propaganda-armenian",
+      "artifact_id": "artifact.armenian-church.armenian-eucharistic-books-bound-volume.1677-rome-propaganda-bound-copy.google-pdf-5f0b9eb9",
+      "scope_pages": [
+        [
+          55,
+          57
+        ]
+      ],
+      "completeness_evidence": [
+        {
+          "source_id": "segment.armenian-church.lyturgia-armena.1677-rome-propaganda-armenian.bound-volume-pages-41-66",
+          "locus": "Segment pages 41–66 (Lyturgia Armena Rome 1677); strict Anaphora on PDF pages 55–57 of 96."
+        }
+      ],
+      "segment_id": "segment.armenian-church.lyturgia-armena.1677-rome-propaganda-armenian.bound-volume-pages-41-66"
+    }
+  ],
+  "units": [
+    {
+      "unit_id": "unit.arm-1677.badarak.01-opening-dialogue",
+      "native_path": [
+        "anaphoras",
+        "badarak",
+        "01-opening-dialogue"
+      ],
+      "source_order": 1,
+      "language": "hy",
+      "component": "anaphoras",
+      "kind": "dialogue-with-rubrics",
+      "witness_id": "arm-1677-google",
+      "witness_pages": [
+        [
+          55,
+          55
+        ]
+      ],
+      "passage_id": "passage.armenian-church.lyturgia-armena.1677-rome-propaganda-armenian.badarak-anaphora-01-opening-dialogue",
+      "text_sha256": "28aa83a4c63beeb60768e88694cd3a488a5aeb807b3d8535f22ac6adb3a3e380",
+      "verified_against_artifact_id": "artifact.armenian-church.armenian-eucharistic-books-bound-volume.1677-rome-propaganda-bound-copy.google-pdf-5f0b9eb9",
+      "verified_against_artifact_sha256": "5f0b9eb92edbc3b2028e72e5017158be1942d89603917e1c00feca490f4462bc"
+    },
+    {
+      "unit_id": "unit.arm-1677.badarak.02-preface-thanksgiving",
+      "native_path": [
+        "anaphoras",
+        "badarak",
+        "02-preface-thanksgiving"
+      ],
+      "source_order": 2,
+      "language": "hy",
+      "component": "anaphoras",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "arm-1677-google",
+      "witness_pages": [
+        [
+          55,
+          56
+        ]
+      ],
+      "passage_id": "passage.armenian-church.lyturgia-armena.1677-rome-propaganda-armenian.badarak-anaphora-02-preface-thanksgiving",
+      "text_sha256": "77315d4dc03ae0607d1b4ed7c00b176d9946b5d992146c388d33d3fe7dfdad52",
+      "verified_against_artifact_id": "artifact.armenian-church.armenian-eucharistic-books-bound-volume.1677-rome-propaganda-bound-copy.google-pdf-5f0b9eb9",
+      "verified_against_artifact_sha256": "5f0b9eb92edbc3b2028e72e5017158be1942d89603917e1c00feca490f4462bc"
+    },
+    {
+      "unit_id": "unit.arm-1677.badarak.03-sanctus",
+      "native_path": [
+        "anaphoras",
+        "badarak",
+        "03-sanctus"
+      ],
+      "source_order": 3,
+      "language": "hy",
+      "component": "anaphoras",
+      "kind": "sanctus-with-rubrics",
+      "witness_id": "arm-1677-google",
+      "witness_pages": [
+        [
+          56,
+          56
+        ]
+      ],
+      "passage_id": "passage.armenian-church.lyturgia-armena.1677-rome-propaganda-armenian.badarak-anaphora-03-sanctus",
+      "text_sha256": "e2858aec175f70bb1fb7bcf40042f1941a3778426badd7b70ffe4f4c92aa3061",
+      "verified_against_artifact_id": "artifact.armenian-church.armenian-eucharistic-books-bound-volume.1677-rome-propaganda-bound-copy.google-pdf-5f0b9eb9",
+      "verified_against_artifact_sha256": "5f0b9eb92edbc3b2028e72e5017158be1942d89603917e1c00feca490f4462bc"
+    },
+    {
+      "unit_id": "unit.arm-1677.badarak.04-post-sanctus-institution",
+      "native_path": [
+        "anaphoras",
+        "badarak",
+        "04-post-sanctus-institution"
+      ],
+      "source_order": 4,
+      "language": "hy",
+      "component": "anaphoras",
+      "kind": "institution-narrative-with-rubrics",
+      "witness_id": "arm-1677-google",
+      "witness_pages": [
+        [
+          56,
+          56
+        ]
+      ],
+      "passage_id": "passage.armenian-church.lyturgia-armena.1677-rome-propaganda-armenian.badarak-anaphora-04-post-sanctus-institution",
+      "text_sha256": "542264ac5cd75008f0a9df880c56b1736ebbafcd15390b36279440b95a58ae82",
+      "verified_against_artifact_id": "artifact.armenian-church.armenian-eucharistic-books-bound-volume.1677-rome-propaganda-bound-copy.google-pdf-5f0b9eb9",
+      "verified_against_artifact_sha256": "5f0b9eb92edbc3b2028e72e5017158be1942d89603917e1c00feca490f4462bc"
+    },
+    {
+      "unit_id": "unit.arm-1677.badarak.05-anamnesis-oblation",
+      "native_path": [
+        "anaphoras",
+        "badarak",
+        "05-anamnesis-oblation"
+      ],
+      "source_order": 5,
+      "language": "hy",
+      "component": "anaphoras",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "arm-1677-google",
+      "witness_pages": [
+        [
+          56,
+          57
+        ]
+      ],
+      "passage_id": "passage.armenian-church.lyturgia-armena.1677-rome-propaganda-armenian.badarak-anaphora-05-anamnesis-oblation",
+      "text_sha256": "4293b787e1afdcb4e0855ed70bd07958ab09798ad8a6b57f6230d44cadfd3d61",
+      "verified_against_artifact_id": "artifact.armenian-church.armenian-eucharistic-books-bound-volume.1677-rome-propaganda-bound-copy.google-pdf-5f0b9eb9",
+      "verified_against_artifact_sha256": "5f0b9eb92edbc3b2028e72e5017158be1942d89603917e1c00feca490f4462bc"
+    },
+    {
+      "unit_id": "unit.arm-1677.badarak.06-epiclesis",
+      "native_path": [
+        "anaphoras",
+        "badarak",
+        "06-epiclesis"
+      ],
+      "source_order": 6,
+      "language": "hy",
+      "component": "anaphoras",
+      "kind": "epiclesis-with-rubrics",
+      "witness_id": "arm-1677-google",
+      "witness_pages": [
+        [
+          57,
+          57
+        ]
+      ],
+      "passage_id": "passage.armenian-church.lyturgia-armena.1677-rome-propaganda-armenian.badarak-anaphora-06-epiclesis",
+      "text_sha256": "aebba04253b956cb04384ef99e3966888bdd2f2e239b0a849251990dcc3d83ff",
+      "verified_against_artifact_id": "artifact.armenian-church.armenian-eucharistic-books-bound-volume.1677-rome-propaganda-bound-copy.google-pdf-5f0b9eb9",
+      "verified_against_artifact_sha256": "5f0b9eb92edbc3b2028e72e5017158be1942d89603917e1c00feca490f4462bc"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "record_type": "eucharistic-text-parentage",
+  "id": "armenian-1677-1823-badarak-anaphora",
+  "title": "Rome 1677 Propaganda Fide to Venice 1823 San Lazzaro: explicitly declared exemplar republication and editorial correction of the Armenian Badarak Anaphora",
+  "status": "verified",
+  "historical_parentage": "established",
+  "git_parent_authorized": true,
+  "text_inheritance": false,
+  "kind": "revision",
+  "parent_id": "armenian-1677-badarak-anaphora",
+  "child_id": "armenian-1823-badarak-anaphora",
+  "parent_binding_path": "src/sources/inventories/eucharistic-books/armenian-1677-badarak-anaphora.json",
+  "child_binding_path": "src/sources/inventories/eucharistic-books/armenian-1823-badarak-anaphora.json",
+  "parent_binding_sha256": "2ecb9597c556c52390e780686549275a2822bf71c130d4f2303435a77eb4f57f",
+  "child_binding_sha256": "aa71880df286ea0e30f9b2ef1c35f94bb0e23bb342c47a2450453647b65e5746",
+  "reviewer": "AI native ancestry evidence reviewer (wave-2 post-collation integration)",
+  "checked_on": "2026-12-03",
+  "basis": "The directly inspected title page of the Venice 1823 San Lazzaro Mekhitarist Khorhrdatetr (PA1 / PDF p. 5, passage.armenian-church.lyturgia-armena.1823-venice-san-lazzaro.title) explicitly declares itself printed 'according to the exemplar printed in Rome 1677' (Համեմատ օրինակին տպելոյ ՚ի Հռովմ 1677). Independent pixel-collation of all six aligned Classical Armenian Badarak Anaphora units in both Rome 1677 (Lyturgia Armena pp. 11–13 / bound-volume PDF pp. 55–57) and Venice 1823 confirms that both share the distinctive post-1642 triple aorist Epiclesis blessings (արարեր ... Փոխարկելով), while Venice 1823 repairs Rome 1677's Post-Sanctus homoeoteleuton eye-skip (restoring է բաշխող և նոյն ինքդ), corrects 1677 typographical forms (սերոբօէսն -> սերոբէսն, համարձիմք -> համարձակիմք), expands truncated choir cues, and adjusts rubric placement around Որպէս զի եղիցի.",
+  "scope": "Only the complete source-defined six-unit Classical Armenian Badarak Anaphora constituent (Opening Dialogue through Epiclesis): Rome 1677 Propaganda Fide Lyturgia Armena pp. 11–13 (bound-volume segment pages 41–66, PDF pp. 55–57) and Venice 1823 San Lazzaro. Both snapshots independently materialize their own checked wording with text_inheritance set to false.",
+  "limitations": "Git parentage represents Venice 1823's explicit title-page declaration of Rome 1677 as its exemplar combined with Mekhitarist textual corrections (including restoration of the 1677 Post-Sanctus homoeoteleuton). It makes no claim that the particular retained Biblioteca Angelica bound copy served as the Venice press's physical setting copy, nor does it assert blind mechanical copying or whole-book completeness.",
+  "evidence": [
+    {
+      "source_id": "segment.armenian-church.lyturgia-armena.1677-rome-propaganda-armenian.bound-volume-pages-41-66",
+      "locus": "Rome 1677 Propaganda Fide Lyturgia Armena constituent segment (bound-volume PDF pp. 41–66; title at p. 41, Anaphora at pp. 55–57)"
+    },
+    {
+      "source_id": "passage.armenian-church.lyturgia-armena.1823-venice-san-lazzaro.title",
+      "locus": "Venice 1823 title page (PA1 / PDF p. 5): explicitly declares Համեմատ օրինակին տպելոյ ՚ի Հռովմ 1677 ('according to the exemplar printed in Rome 1677')"
+    },
+    {
+      "source_id": "passage.armenian-church.lyturgia-armena.1823-venice-san-lazzaro.badarak-anaphora-facsimile",
+      "locus": "Venice 1823 complete six-unit Badarak Anaphora constituent facsimile scope"
+    }
+  ]
+}

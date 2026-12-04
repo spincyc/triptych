@@ -1,0 +1,150 @@
+{
+  "schema_version": 1,
+  "record_type": "eucharistic-native-book",
+  "id": "syro-malabar-1898-preparation-qurbana",
+  "title": "Ketābā de-ṭūyābā le-qūrāb qūrbānā / Taksa d-Qurab Raze (Mannanam Mar Yusuf Press, 1898) — Solemn Raza Pre-Anaphoral Core",
+  "scope": "Bounded constituent of the four core fixed East Syriac Pre-Anaphoral Ordinary units from Part 2 (Taksa d-Qurab Raze, Solemn Raza Ordinary) of the composite Mannanam Mar Yusuf Press volume (1898 title / 1893 Lavigne imprimatur; Part 2 title leaf at PDF 87 carries a collector's pencil note '(Mannanam, 1887!)'): Opening Trinitarian Invocation/Qaddish/Puqdankhon/Teshbuhta/Farced Pater Noster, Opening Slota, Laku Mara and Slota, and Trisagion and Slota in Classical Syriac (syr; Part 2 printed pp. 2–5, 22–24; PDF 86–83, 66–64). Neither the Nicene Creed nor the Anaphora of Addai and Mari is printed in this volume.",
+  "transcribed_by": "transcriber-lane-syriac-2026-12-03",
+  "stage_ids": [
+    "stages-malabar-mannanam-1898"
+  ],
+  "catalogue_witness_ids": [
+    "eastern:malabar-1898"
+  ],
+  "components": [
+    "ordinary"
+  ],
+  "languages": [
+    "syr"
+  ],
+  "extent_kind": "constituent",
+  "excluded_book_divisions": [
+    "Front boards, ULB Bonn cover, 1898 Syriac title (PDF 235), 16 Nov 1893 Pareparambil Latin examination letter (PDF 233), 16 Nov 1893 Bishop Lavigne imprimatur (PDF 232), Part 1 devotional preparation/thanksgiving prayers 'Ketaba d-Tuyaba' (printed pp. 1–144, PDF 231–88), and Part 2 title leaf (PDF 87)",
+    "Intervening Marmita psalms and Onita d-Qanke sanctuary anthems between the Opening Slota and Laku Mara (Part 2 printed pp. 6–21, PDF 82–67)",
+    "Post-Trisagion Liturgy of the Word rubrics, Solemn Karozuta (Part 2 printed pp. 44–48, PDF 44–40, excluded honestly due to 3 worn metal-type lines not guessed), Offertory/Transfer anthems ending at 'ܫܠܡ' (p. 66, PDF 21), appended Service of the Departed ('ܬܫܡܫܬܐ ܕܥܢܝܕܐ', pp. 66–82, PDF 21–6), and back cover (PDF 63–1)",
+    "All red-ink rubrics, speaker/choir sigla ('ܟܗܢܐ', 'ܥܡܐ', 'ܡܫܡܫܢܐ', 'ܟܗ ܐ', 'ܓ ܐ', 'ܡܘܩܪܝܐ', 'ܡܥܪܐ'), asterisks, and the 2-word melody incipit embedded mid-rubric on PDF 66 L8"
+  ],
+  "date": {
+    "kind": "publication",
+    "label": "1898",
+    "start_year": 1898,
+    "end_year": 1898,
+    "evidence": [
+      {
+        "source_id": "passage.syro-malabar-catholic-church.preparation-for-qurbana.1898-mannanam-mar-yusuf.title-and-imprint",
+        "locus": "Part 1 Syriac title dated 1898 (ܐܦܨܚ) at Mannanam Mar Yusuf Press at PDF 235; Aloysius Pareparambil Latin examination letter (16 November 1893) at PDF 233; Bishop Carolus Lavigne S.J. imprimatur (Changanacherry, 16 November 1893) at PDF 232; Part 2 title leaf 'Taksa d-Qurab Raze' with collector's pencil note '(Mannanam, 1887!)' at PDF 87."
+      }
+    ]
+  },
+  "extent_path": "src/sources/inventories/eucharistic-books/support/syro-malabar-1898-preparation-qurbana-extent.json",
+  "collation_path": "src/sources/inventories/eucharistic-books/support/syro-malabar-1898-preparation-qurbana-review.json",
+  "witnesses": [
+    {
+      "id": "syro-malabar-1898-mannanam-bonn-pdf",
+      "edition_id": "edition.syro-malabar-catholic-church.preparation-for-qurbana.1898-mannanam-mar-yusuf",
+      "artifact_id": "artifact.syro-malabar-catholic-church.preparation-for-qurbana.1898-mannanam-mar-yusuf.bonn-scan-pdf-d6c4eb2c",
+      "scope_pages": [
+        [
+          64,
+          66
+        ],
+        [
+          83,
+          86
+        ]
+      ],
+      "completeness_evidence": [
+        {
+          "source_id": "passage.syro-malabar-catholic-church.preparation-for-qurbana.1898-mannanam-mar-yusuf.preparation-qurbana-facsimile",
+          "locus": "PDF pages 64–66, 83–86 of 239; complete bounded constituent scope."
+        }
+      ]
+    }
+  ],
+  "units": [
+    {
+      "unit_id": "syro-malabar-1898-preparation-qurbana.01-opening-pater-noster",
+      "native_path": [
+        "ordinary",
+        "solemn-raza",
+        "01-opening-pater-noster"
+      ],
+      "source_order": 1,
+      "language": "syr",
+      "component": "ordinary",
+      "kind": "pater-noster",
+      "witness_id": "syro-malabar-1898-mannanam-bonn-pdf",
+      "witness_pages": [
+        [
+          83,
+          86
+        ]
+      ],
+      "passage_id": "passage.syro-malabar-catholic-church.preparation-for-qurbana.1898-mannanam-mar-yusuf.preparation-qurbana-01-opening-pater-noster",
+      "text_sha256": "d44f0980e43b983c9f4a3724a90407e5459ec53c155f5b0cd22f7226000eaf87"
+    },
+    {
+      "unit_id": "syro-malabar-1898-preparation-qurbana.02-opening-slota",
+      "native_path": [
+        "ordinary",
+        "solemn-raza",
+        "02-opening-slota"
+      ],
+      "source_order": 2,
+      "language": "syr",
+      "component": "ordinary",
+      "kind": "prayer",
+      "witness_id": "syro-malabar-1898-mannanam-bonn-pdf",
+      "witness_pages": [
+        [
+          83,
+          83
+        ]
+      ],
+      "passage_id": "passage.syro-malabar-catholic-church.preparation-for-qurbana.1898-mannanam-mar-yusuf.preparation-qurbana-02-opening-slota",
+      "text_sha256": "a480b7d085252ec416b366e605b7fd1f7e957acc06eb30d3e306f61162604c82"
+    },
+    {
+      "unit_id": "syro-malabar-1898-preparation-qurbana.03-laku-mara-and-slota",
+      "native_path": [
+        "ordinary",
+        "solemn-raza",
+        "03-laku-mara-and-slota"
+      ],
+      "source_order": 3,
+      "language": "syr",
+      "component": "ordinary",
+      "kind": "hymn",
+      "witness_id": "syro-malabar-1898-mannanam-bonn-pdf",
+      "witness_pages": [
+        [
+          65,
+          66
+        ]
+      ],
+      "passage_id": "passage.syro-malabar-catholic-church.preparation-for-qurbana.1898-mannanam-mar-yusuf.preparation-qurbana-03-laku-mara-and-slota",
+      "text_sha256": "290bfaa30ddb687164a9a7cf71fd2a1c5f34784072f8ab060cdd9d6926806b42"
+    },
+    {
+      "unit_id": "syro-malabar-1898-preparation-qurbana.04-trisagion-and-slota",
+      "native_path": [
+        "ordinary",
+        "solemn-raza",
+        "04-trisagion-and-slota"
+      ],
+      "source_order": 4,
+      "language": "syr",
+      "component": "ordinary",
+      "kind": "hymn",
+      "witness_id": "syro-malabar-1898-mannanam-bonn-pdf",
+      "witness_pages": [
+        [
+          64,
+          65
+        ]
+      ],
+      "passage_id": "passage.syro-malabar-catholic-church.preparation-for-qurbana.1898-mannanam-mar-yusuf.preparation-qurbana-04-trisagion-and-slota",
+      "text_sha256": "62359676c5c5fc841d6eafa3b7949d4bd319ee030a8868da2006f1df9a2694ac"
+    }
+  ]
+}

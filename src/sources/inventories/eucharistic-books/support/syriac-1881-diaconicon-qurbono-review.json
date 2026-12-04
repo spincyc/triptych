@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "record_type": "eucharistic-book-collation",
+  "book_id": "syriac-1881-diaconicon-qurbono",
+  "title": "Ketābā de-tešmeštā de-qurābā / Service de la messe (Mosul Dominican Press, 1881) — Qurbono Diaconicon Core — independent pixel-collation review",
+  "status": "verified",
+  "independent": true,
+  "complete_extent_verified": true,
+  "reviewer": "independent-collator-syriac-2026-12-03",
+  "checked_on": "2026-12-03",
+  "binding_sha256": "b32035092618a694c57b7ccad203b9db64a256f7ea8687a1e80c5e99782a27d4",
+  "extent_sha256": "19c42bde1a0dbb7eac8491e7301f2d9679e2f119ba320519c8286ce0ed7f725b",
+  "witness_sha256": {
+    "syriac-1881-mosul-bonn-pdf": "1089aee7ced25a8ed3c091ce31b063f5772d05becf0e44778de5599704b3e773"
+  },
+  "unit_sha256": {
+    "syriac-1881-diaconicon-qurbono.01-nicene-creed": "3d98b07c899444a73989d3707da9691a059141d6c5a72019e8135d53b5d7dd84",
+    "syriac-1881-diaconicon-qurbono.02-peace-and-stomen-kalos": "9ebfecb0d1cc7b75ee6abb60cf02008b3ae1b8e67813148f3489f3e68013459b",
+    "syriac-1881-diaconicon-qurbono.03-anaphora-opening-dialogue-and-sanctus": "d3f781182508b5859e629063aed2f71f675b407a31baae8353421a56c01b6bec",
+    "syriac-1881-diaconicon-qurbono.04-institution-and-anamnesis-responses": "8657643a7efa7310eb3251836eb3daf02d7744d1c4ebaa1241614047132ed348",
+    "syriac-1881-diaconicon-qurbono.05-epiclesis-call-and-responses": "7fc7aec98fa842d2f16003b6e467bee431fad723c23c85868037e63fe685455f",
+    "syriac-1881-diaconicon-qurbono.06-diptych-1-living-fathers": "6e45d47f48c5242d61ff9710231a796c59f126e24832ae49841bd79c56f4fd57",
+    "syriac-1881-diaconicon-qurbono.07-diptych-2-living-brethren": "eafbc599f6c33114e94f1d0fb907c5bf8dca8e7505b53532c617169c1bad191d",
+    "syriac-1881-diaconicon-qurbono.08-diptych-3-kings": "f11c775b3efacd5585a8a912722dd0ee02bdc815942bed4103b6cfd35e801289",
+    "syriac-1881-diaconicon-qurbono.09-diptych-4-mother-of-god-and-saints": "7e48544571a42b9e757aa0bc2c90b83ab7946853cc3589deeae177d57e6eb7ce",
+    "syriac-1881-diaconicon-qurbono.10-diptych-5-doctors-and-councils": "6fb0017e8cee9593c4d64ad95b2f82f2fdeb982e49becb0d15ca87d3084026ce",
+    "syriac-1881-diaconicon-qurbono.11-diptych-6-departed": "586cca342df4d49ee384dc0917c151bcf835a1a66d293c41552309e536c59624",
+    "syriac-1881-diaconicon-qurbono.12-post-diptych-acclamations": "d0db3366a949207d06a5c6848597d68e431db0bf4f82252e35fb7f3c6cdf58c4"
+  },
+  "scope": "Bounded constituent of the twelve core deacon and congregation Eucharistic units of the West Syriac Qurbono Diaconicon in Classical Syriac (syr), covering the Nicene Creed (with Filioque), Kiss of Peace and Stomen kalos, Anaphora Opening Dialogue and Sanctus, Institution/Anamnesis responses, Epiclesis call and responses, all six Syriac Catholic Diptychs (commemorating the Pope of Rome, Chalcedon, and Chalcedonian Doctors), and the Post-Diptych Acclamations (printed pp. 15–16, 19–29; PDF 374–373, 370–360), aligned 1:1 on native_path with Sharfeh 1905.",
+  "method": "Independent line-by-line pixel collation of all rendered facsimile pages by independent-collator-syriac-2026-12-03 (distinct from drafter transcriber-lane-syriac-2026-12-03) on 2026-12-03, supplemented by 450–600 DPI renders and 2x–4x micro-zooms. Found and fixed 22 defect(s) relative to initial draft; verified every unit boundary, 1..391 extent account, and SHA-256 hash.",
+  "normalization_limit": "Direct pixel reading from 200–500 DPI PNG rasters of tracked ULB Bonn facsimile bonn-scan-pdf-1089aee7 (SHA-256 1089aee7ced25a8ed3c091ce31b063f5772d05becf0e44778de5599704b3e773).; UTF-8 NFC, LF-only line endings, one aligned constituent unit per line.; Pure consonantal Classical Syriac (U+0710–U+072C) with single ASCII space word separation, matching existing checked Syriac constituents (syriac-1843-anaphora, syriac-1922-anaphora).; Omit West Syriac vocalization marks, seyame, diacritical dots, punctuation, crosses/stars, page numbers, and running headers.; Exclude all Arabic rubrics/translations, Arabic/Syriac speaker sigla, abbreviated celebrant incipit cues, red-ink rubric placeholder 'ܦܠܢ', and red-ink alternative conjunction 'ܐܘ'.; Preserve printed abbreviations (e.g. 'ܩܘܪܝܐ' in Diptych 6), compound joining ('ܪܚܡܥܠܝܢ', 'ܘܐܬܪܚܡܥܠܝܢ', 'ܒܪܟܡܪܝ', 'ܐܟܠܩܪܨܐ', 'ܠܕܪܕܪܝܢ'), and orthographic forms verbatim.",
+  "review_limit": "Complete declared constituent only (pure consonantal Classical Syriac), not whole-book transcription or vocalized/diplomatic typography."
+}

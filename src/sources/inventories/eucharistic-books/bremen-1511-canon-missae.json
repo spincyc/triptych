@@ -1,0 +1,415 @@
+{
+  "schema_version": 1,
+  "record_type": "eucharistic-native-book",
+  "id": "bremen-1511-canon-missae",
+  "title": "Bremen 1511 (Missale Bremense): complete strict Canon Missae constituent",
+  "scope": "Complete strict Eucharistic Canon of the 12 September 1511 Bremen-use missal printed at Strasbourg by Renatus Beck (SuUB Bremen VD16 M 5563, Part 1 PDF pp. 261–269 of 280): from the woodcut initial Te igitur on PDF p. 261 (immediately following the full-page Crucifixion woodcut on p. 260) through the notated Per omnia secula seculorum. Amen. on PDF p. 269 immediately before Oremus: Preceptis salutaribus moniti / Pater noster. Includes all 32 printed red inline/stacked action rubrics and 27 red printed crosses (✠, including the rare protectio✠nis cross in Communicantes) under declared selective Latin reading normalization; excludes later sixteenth-century handwritten polemical marginalia on pp. 261–262.",
+  "transcribed_by": "transcriber-lane-europe-2026-12-03",
+  "stage_ids": [
+    "central-europe-round3:stage-bremen-1511"
+  ],
+  "catalogue_witness_ids": [
+    "western:german-swiss-bremen-usuarium-106"
+  ],
+  "components": [
+    "anaphoras"
+  ],
+  "languages": [
+    "la"
+  ],
+  "extent_kind": "constituent",
+  "excluded_book_divisions": [
+    "Library cover sheet, calibration chart, binding boards and ex-libris (PDF pp. 1–4)",
+    "Title page, Archbishop Johannes printing commission (31 August 1511), Calendar, preparation prayers, Temporale through Easter/Ascension, Credo, Prefaces and Sanctus before PDF p. 261 (pp. 5–258)",
+    "Blank recto with show-through (p. 259) and full-page Crucifixion woodcut (p. 260)",
+    "Notated Oremus: Preceptis salutaribus moniti, Pater noster, Libera nos, Agnus Dei, Communion prayers, Placeat tibi and Vigil of Pentecost continuation from PDF p. 269 last word (Ore-) through p. 280",
+    "Split-volume Part 2 (Sanctorale, Commons, votive Masses and 12 September 1511 colophon in pages-281-561-197ddee8)",
+    "Later handwritten Reformation-era polemical marginalia in ink on pp. 261–262 (including Wittenberg note above Te igitur), pencil foliation, woodcut initial ornament, Gothic Hufnagel chant pitches, ink colour and diplomatic glyph forms"
+  ],
+  "date": {
+    "kind": "publication",
+    "label": "12 September 1511 Strasbourg publication (Renatus Beck colophon; 31 August 1511 archiepiscopal commission)",
+    "start_year": 1511,
+    "end_year": 1511,
+    "evidence": [
+      {
+        "source_id": "passage.archdiocese-of-bremen.missale-bremense.1511-strasbourg-beck.colophon",
+        "locus": "Original provider PDF page 557 (retained Part 2 page 277): 12 September 1511, Strasbourg, Renatus Beck, at the expense of Caspar de Mellerstat, revised by Heinrich Nortman"
+      },
+      {
+        "source_id": "passage.archdiocese-of-bremen.missale-bremense.1511-strasbourg-beck.printing-commission",
+        "locus": "Original provider PDF page 6 (retained Part 1 page 6): Archbishop Johannes of Bremen commission dated ij kalend. Septembris 1511 (31 August 1511)"
+      }
+    ]
+  },
+  "extent_path": "src/sources/inventories/eucharistic-books/support/bremen-1511-canon-missae-extent.json",
+  "collation_path": "src/sources/inventories/eucharistic-books/support/bremen-1511-canon-missae-review.json",
+  "witnesses": [
+    {
+      "id": "bremen-1511-beck-part1-pdf",
+      "edition_id": "edition.archdiocese-of-bremen.missale-bremense.1511-strasbourg-beck",
+      "artifact_id": "artifact.archdiocese-of-bremen.missale-bremense.1511-strasbourg-beck.pages-001-280-7bda303b",
+      "scope_pages": [
+        [
+          261,
+          269
+        ]
+      ],
+      "completeness_evidence": [
+        {
+          "source_id": "passage.archdiocese-of-bremen.missale-bremense.1511-strasbourg-beck.canon-missae-facsimile",
+          "locus": "PDF pages 261–269 of 280; complete bounded constituent scope."
+        }
+      ]
+    }
+  ],
+  "units": [
+    {
+      "unit_id": "unit.bremen-1511.canon.te-igitur",
+      "native_path": [
+        "anaphoras",
+        "canon-missae",
+        "te-igitur"
+      ],
+      "source_order": 1,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "prayer",
+      "witness_id": "bremen-1511-beck-part1-pdf",
+      "witness_pages": [
+        [
+          261,
+          261
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-bremen.missale-bremense.1511-strasbourg-beck.canon-missae-te-igitur",
+      "text_sha256": "224a6d2e4e32456eaa1b314aad7e745718c2adc9a7b02f376b1ab4c436264f65"
+    },
+    {
+      "unit_id": "unit.bremen-1511.canon.memento-vivorum",
+      "native_path": [
+        "anaphoras",
+        "canon-missae",
+        "memento-vivorum"
+      ],
+      "source_order": 2,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "bremen-1511-beck-part1-pdf",
+      "witness_pages": [
+        [
+          261,
+          261
+        ],
+        [
+          262,
+          262
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-bremen.missale-bremense.1511-strasbourg-beck.canon-missae-memento-vivorum",
+      "text_sha256": "8c9305106c27b3e58965492d7d1bd6a2fc84a09990a7c4069902f5e79bb3a1a5"
+    },
+    {
+      "unit_id": "unit.bremen-1511.canon.communicantes",
+      "native_path": [
+        "anaphoras",
+        "canon-missae",
+        "communicantes"
+      ],
+      "source_order": 3,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "bremen-1511-beck-part1-pdf",
+      "witness_pages": [
+        [
+          262,
+          262
+        ],
+        [
+          263,
+          263
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-bremen.missale-bremense.1511-strasbourg-beck.canon-missae-communicantes",
+      "text_sha256": "c7c7ac6a3e33372de8aea3f02954eab019a37361dce4b697a982fb04b7af29e8"
+    },
+    {
+      "unit_id": "unit.bremen-1511.canon.hanc-igitur",
+      "native_path": [
+        "anaphoras",
+        "canon-missae",
+        "hanc-igitur"
+      ],
+      "source_order": 4,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "bremen-1511-beck-part1-pdf",
+      "witness_pages": [
+        [
+          263,
+          263
+        ],
+        [
+          264,
+          264
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-bremen.missale-bremense.1511-strasbourg-beck.canon-missae-hanc-igitur",
+      "text_sha256": "4a7fa1604d32acdd0728a6bda09010e2ed1c41fcc3104fc93878417aabcbcaf0"
+    },
+    {
+      "unit_id": "unit.bremen-1511.canon.quam-oblationem",
+      "native_path": [
+        "anaphoras",
+        "canon-missae",
+        "quam-oblationem"
+      ],
+      "source_order": 5,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "bremen-1511-beck-part1-pdf",
+      "witness_pages": [
+        [
+          264,
+          264
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-bremen.missale-bremense.1511-strasbourg-beck.canon-missae-quam-oblationem",
+      "text_sha256": "4a0a496fca3cf64a7e071470d301e0aedf599a47388f80c84474ac07d23b8c33"
+    },
+    {
+      "unit_id": "unit.bremen-1511.canon.qui-pridie",
+      "native_path": [
+        "anaphoras",
+        "canon-missae",
+        "qui-pridie"
+      ],
+      "source_order": 6,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "institution-narrative-with-rubrics",
+      "witness_id": "bremen-1511-beck-part1-pdf",
+      "witness_pages": [
+        [
+          264,
+          264
+        ],
+        [
+          265,
+          265
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-bremen.missale-bremense.1511-strasbourg-beck.canon-missae-qui-pridie",
+      "text_sha256": "76ea335f4af9c66f41bb6ca6ec92213a8d7d5d216cfdc399c9b8564470af6068"
+    },
+    {
+      "unit_id": "unit.bremen-1511.canon.simili-modo",
+      "native_path": [
+        "anaphoras",
+        "canon-missae",
+        "simili-modo"
+      ],
+      "source_order": 7,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "institution-narrative-with-rubrics",
+      "witness_id": "bremen-1511-beck-part1-pdf",
+      "witness_pages": [
+        [
+          265,
+          265
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-bremen.missale-bremense.1511-strasbourg-beck.canon-missae-simili-modo",
+      "text_sha256": "47c8985bfb9d2df0067e3df8bbced9a39601f9382732573a684dd58302c448b4"
+    },
+    {
+      "unit_id": "unit.bremen-1511.canon.unde-et-memores",
+      "native_path": [
+        "anaphoras",
+        "canon-missae",
+        "unde-et-memores"
+      ],
+      "source_order": 8,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "bremen-1511-beck-part1-pdf",
+      "witness_pages": [
+        [
+          265,
+          265
+        ],
+        [
+          266,
+          266
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-bremen.missale-bremense.1511-strasbourg-beck.canon-missae-unde-et-memores",
+      "text_sha256": "0bdf8586a10d7c30893ccdc8554a4a1a02db85e86d2fc4192aeea9d25fdfb947"
+    },
+    {
+      "unit_id": "unit.bremen-1511.canon.supra-quae",
+      "native_path": [
+        "anaphoras",
+        "canon-missae",
+        "supra-quae"
+      ],
+      "source_order": 9,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "prayer",
+      "witness_id": "bremen-1511-beck-part1-pdf",
+      "witness_pages": [
+        [
+          266,
+          266
+        ],
+        [
+          267,
+          267
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-bremen.missale-bremense.1511-strasbourg-beck.canon-missae-supra-quae",
+      "text_sha256": "a72d2849c95080ba2551587dc971f5fd1dfaa8d2d1302989b7c5ee3c80cc005b"
+    },
+    {
+      "unit_id": "unit.bremen-1511.canon.supplices",
+      "native_path": [
+        "anaphoras",
+        "canon-missae",
+        "supplices"
+      ],
+      "source_order": 10,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "bremen-1511-beck-part1-pdf",
+      "witness_pages": [
+        [
+          267,
+          267
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-bremen.missale-bremense.1511-strasbourg-beck.canon-missae-supplices",
+      "text_sha256": "acaceb263b43112fd658bc1817aa0563430a06cf7c49e6b55447a8ddb03f4439"
+    },
+    {
+      "unit_id": "unit.bremen-1511.canon.memento-defunctorum",
+      "native_path": [
+        "anaphoras",
+        "canon-missae",
+        "memento-defunctorum"
+      ],
+      "source_order": 11,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "bremen-1511-beck-part1-pdf",
+      "witness_pages": [
+        [
+          267,
+          267
+        ],
+        [
+          268,
+          268
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-bremen.missale-bremense.1511-strasbourg-beck.canon-missae-memento-defunctorum",
+      "text_sha256": "979b6e855e609b1740696e84e4b5b3de125da39ec1bd22937337553edfa4ff56"
+    },
+    {
+      "unit_id": "unit.bremen-1511.canon.nobis-quoque",
+      "native_path": [
+        "anaphoras",
+        "canon-missae",
+        "nobis-quoque"
+      ],
+      "source_order": 12,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "bremen-1511-beck-part1-pdf",
+      "witness_pages": [
+        [
+          268,
+          268
+        ],
+        [
+          269,
+          269
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-bremen.missale-bremense.1511-strasbourg-beck.canon-missae-nobis-quoque",
+      "text_sha256": "0ac03a49ff25f8529b4ee1c159705a1f659a37bf453b144c9b317b7fab4d8a61"
+    },
+    {
+      "unit_id": "unit.bremen-1511.canon.per-quem",
+      "native_path": [
+        "anaphoras",
+        "canon-missae",
+        "per-quem"
+      ],
+      "source_order": 13,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "bremen-1511-beck-part1-pdf",
+      "witness_pages": [
+        [
+          269,
+          269
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-bremen.missale-bremense.1511-strasbourg-beck.canon-missae-per-quem",
+      "text_sha256": "919b1e0f4d6dba87c220d2782ba1162e9b8781c7dcc1060b0f07b22ab81232bf"
+    },
+    {
+      "unit_id": "unit.bremen-1511.canon.per-ipsum",
+      "native_path": [
+        "anaphoras",
+        "canon-missae",
+        "per-ipsum"
+      ],
+      "source_order": 14,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "doxology-with-rubrics",
+      "witness_id": "bremen-1511-beck-part1-pdf",
+      "witness_pages": [
+        [
+          269,
+          269
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-bremen.missale-bremense.1511-strasbourg-beck.canon-missae-per-ipsum",
+      "text_sha256": "d1a6ab2861ec02bcf4a81c1678e715c45c0356fe2c9cae59beafb109e591942b"
+    },
+    {
+      "unit_id": "unit.bremen-1511.canon.concluding-response",
+      "native_path": [
+        "anaphoras",
+        "canon-missae",
+        "concluding-response"
+      ],
+      "source_order": 15,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "notated-dialogue",
+      "witness_id": "bremen-1511-beck-part1-pdf",
+      "witness_pages": [
+        [
+          269,
+          269
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-bremen.missale-bremense.1511-strasbourg-beck.canon-missae-concluding-response",
+      "text_sha256": "094fb07d2cc41c19cda521bb036c547a2fb7d76b90f23ac22e3eedcd3302e9d7"
+    }
+  ]
+}

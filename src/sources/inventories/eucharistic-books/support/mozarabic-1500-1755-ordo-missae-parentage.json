@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "record_type": "eucharistic-text-parentage",
+  "id": "mozarabic-1500-1755-ordo-missae",
+  "title": "Toledo 1500 to Rome 1755: edition-level republication of the Mozarabic Ordo missae core",
+  "status": "verified",
+  "historical_parentage": "established",
+  "git_parent_authorized": true,
+  "text_inheritance": false,
+  "kind": "republication",
+  "parent_id": "mozarabic-1500-ordo-missae",
+  "child_id": "mozarabic-1755-ordo-missae",
+  "parent_binding_path": "src/sources/inventories/eucharistic-books/mozarabic-1500-ordo-missae.json",
+  "child_binding_path": "src/sources/inventories/eucharistic-books/mozarabic-1755-ordo-missae.json",
+  "parent_binding_sha256": "259f6c26e505463f45fe583e71281e576e9f606a047a0874bcdbf0844860bae9",
+  "child_binding_sha256": "bdb37101b9997173b5dbe0fdb96d06c6a5a898707931053da950be34ddcd5b88",
+  "reviewer": "AI native ancestry evidence reviewer (lane-parentage batch-5 row-7 audit)",
+  "checked_on": "2026-12-03",
+  "basis": "Lesley's Praefatio (printed III–IV, §§15–19, PDF 26–27) explicitly identifies the Toledo 1500 Missale mixtum and states that he used two parchment exemplars (quibus duobus usus sum, Corsini and Silvio Valenti Gonzaga copies) in preparing the Rome 1755 republication; the publisher's dedication (PDF 15) explicitly states that the rare 1500 volume is committed to the press again (ut praelo rursus committeretur) with Lesley's apparatus. Independent complete image collation covers all twenty aligned semantic units of the Ordo core in Dominica prima de adventu at both exact endpoint editions (1500 positions 31–34; 1755 printed pp. 5–6), confirming 1-to-1 structural correspondence with bounded orthographic, typo-correction, and minor print variants. Stage transition hispano-mozarabic-1500-to-1755 independently records established historical parentage.",
+  "scope": "Only the complete source-defined twenty-unit Ordo missae core printed within Dominica prima de adventu (including its two embedded Advent I prayers, marginal Forma ista note, Roman consecration form, and nine-label fraction figure): Toledo 1500 positions 31–34 (ff. v r – vi v) and Rome 1755 printed pp. 5–6 (NYPL images 0127–0128 with Florence image 0123 for the gutter-cropped marginal note). Both snapshots independently materialize their own checked wording. All other book divisions, Lesley's apparatus/appendices, complete Ordinary coverage, whole-book completeness, and automatic text inheritance remain outside this authorization.",
+  "limitations": "Git parentage authorizes documented edition-level republication from Toledo 1500 to Rome 1755 without claiming that the particular retained Castilla-La Mancha copy served as Lesley's physical donor, without asserting blind copy-to-copy typesetting inheritance or substantive ritual revision, and without claiming whole-book or complete-Ordinary coverage. Each snapshot materializes its own independently collated literal units with text_inheritance set to false.",
+  "evidence": [
+    {
+      "source_id": "passage.archdiocese-of-toledo.missale-mixtum-mozarabicum.rome-monaldini-1755.preface-1500-exemplars",
+      "locus": "Lesley Praefatio, printed III–IV, sections 15–19; physical PDF pages 26–27: identifies Toledo 1500 and explicitly declares use of two parchment exemplars (quibus duobus usus sum)"
+    },
+    {
+      "source_id": "passage.archdiocese-of-toledo.missale-mixtum-mozarabicum.rome-monaldini-1755.publisher-republication",
+      "locus": "Publisher dedication, physical PDF page 15, paragraph Nam cum Liber: explicit republication declaration (ut praelo rursus committeretur)"
+    },
+    {
+      "source_id": "passage.archdiocese-of-toledo.missale-mixtum-mozarabicum.toledo-hagenbach-1500.publication-date",
+      "locus": "Original Toledo 1500 colophon, Castilla-La Mancha viewer position 965: Petrus Hagenbach, 9 January 1500"
+    },
+    {
+      "source_id": "passage.archdiocese-of-toledo.missale-mixtum-mozarabicum.rome-monaldini-1755.ordo-title",
+      "locus": "NYPL copy title leaf, IA image 0011 (retained facsimile page 1): Missale mixtum ... ab Alexandro Lesleo ... Romae MDCCLV, Monaldini, typis Salomoni"
+    },
+    {
+      "source_id": "passage.archdiocese-of-toledo.missale-mixtum-mozarabicum.toledo-hagenbach-1500.ordo-extent",
+      "locus": "Original 1500 complete twenty-unit Ordo core in Dominica prima de adventu, positions 31–34 (ff. v r – vi v)"
+    },
+    {
+      "source_id": "passage.archdiocese-of-toledo.missale-mixtum-mozarabicum.rome-monaldini-1755.ordo-extent",
+      "locus": "Original 1755 complete twenty-unit Ordo core in Dominica prima de adventu, printed pp. 5–6 (NYPL images 0127–0128; Florence image 0123 for marginal note)"
+    }
+  ]
+}

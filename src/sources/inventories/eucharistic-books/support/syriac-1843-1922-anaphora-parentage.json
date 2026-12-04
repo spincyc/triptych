@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "record_type": "eucharistic-text-parentage",
+  "id": "syriac-1843-1922-anaphora",
+  "title": "Rome 1843 to Sharfeh 1922: patriarchal revision of the Syriac Catholic Anaphora of St. James core",
+  "status": "verified",
+  "historical_parentage": "established",
+  "git_parent_authorized": true,
+  "text_inheritance": false,
+  "kind": "revision",
+  "parent_id": "syriac-1843-anaphora",
+  "child_id": "syriac-1922-anaphora",
+  "parent_binding_path": "src/sources/inventories/eucharistic-books/syriac-1843-anaphora.json",
+  "child_binding_path": "src/sources/inventories/eucharistic-books/syriac-1922-anaphora.json",
+  "parent_binding_sha256": "cb2cfa40da3bb6dd465d5f3e006a0f127d27fb9605e82f18d3f6b02987d7c6ea",
+  "child_binding_sha256": "4281b7761f7f8787579feae4423382f7ed6569c28a055e001162a46bae747d91",
+  "reviewer": "AI native ancestry evidence reviewer (lane-parentage batch-5 row-7 audit)",
+  "checked_on": "2026-12-03",
+  "basis": "Rome Propaganda 1843 (attested by Patriarch Ignazio Pietro Giarve, 31 August 1840) and Sharfeh Patriarchal 1922 (prescribed by Patriarch Ignatius Ephrem II Rahmani, 8 December 1922) are consecutive official Syriac Catholic celebrant altar missals; intervening Mosul 1881 and Sharfeh 1905 printings are auxiliary deacon/server books (diaconica), not priest altar missals. Rahmani's Latin editorial account (printed pp. 12–15, PDF 17–20) explicitly identifies the Rome 1843 edition as the predecessor missal under revision and expressly documents his correction of the Anaphora of St. James (heading the seven-anaphora roster in both editions) against older Syriac codices and Greek, alongside repertoire, fraction, entrance-prayer, and Presanctified revisions. Independent pixel-level collation of the exact same six aligned Classical Syriac core St. James units in both books directly confirms the shared textual backbone and bounded patriarchal revisions across Preface through Epiclesis. All three Rome 1843 to Sharfeh 1922 stage transitions in west-syriac.json independently record established historical parentage.",
+  "scope": "Only the complete source-defined six-unit Classical Syriac (syr) core constituent of the Anaphora of St. James (Preface, Sanctus, Post-Sanctus, Institution Narrative, Anamnesis, and Epiclesis): Rome 1843 PDF pages 135–136 and 138–140 (excluding the scan-degraded red-ink Dialogue line on PDF 135 and the Crucifixion plate on PDF 137) and Sharfeh 1922 PDF pages 239–241 and 244–246 (excluding Dialogue, blank leaf PDF 243, and Crucifixion plate PDF 242). Both snapshots independently materialize their own checked consonantal Syriac wording. Opening Dialogue, parallel Garshuni/Arabic columns, rubrics, post-epiclesis diptychs, fraction, other anaphoras, whole-book completeness, and automatic text inheritance remain outside this authorization.",
+  "limitations": "Git parentage represents documented edition-level patriarchal revision of consecutive Syriac Catholic altar missals (Rome 1843 -> Sharfeh 1922), NOT blind copy-to-copy typesetting inheritance. Rahmani's editorial account expressly states that he corrected the Anaphora of St. James against older Syriac manuscripts and Greek; the collated differences therefore reflect eclectic manuscript- and Greek-informed revision of the 1843 altar-missal text rather than mechanical resetting, and Rahmani's prefatory framing of conservative restraint is narrower than the observed verbal and morphological adjustments across Post-Sanctus, Institution Narrative, Anamnesis, and Epiclesis. Rahmani's malformed manuscript-reference footnote on 1922 printed p. 12 remains unverified, whole-book completeness is not claimed, and each snapshot materializes its own independently collated literal units with text_inheritance set to false.",
+  "evidence": [
+    {
+      "source_id": "passage.syriac-catholic-church.missale-syriacum.1843-rome-propaganda.title-and-patriarchal-attestation",
+      "locus": "Rome 1843 Latin title and Propaganda Fide imprint (PDF 10), Syriac title (PDF 9), Patriarch Giarve attestation (Aleppo, 31 August 1840) and Roman imprimaturs (PDF 272)"
+    },
+    {
+      "source_id": "passage.syriac-catholic-church.missale-syriacum.1843-rome-propaganda.anaphora-roster",
+      "locus": "Rome 1843 seven-anaphora section openings headed by St. James (printed p. 103 / PDF 134)"
+    },
+    {
+      "source_id": "passage.syriac-catholic-church.missale-syriacum.1843-rome-propaganda.anaphora-facsimile",
+      "locus": "Rome 1843 complete bounded six-unit St. James core facsimile scope (PDF pages 135–136, 138–140 of 279)"
+    },
+    {
+      "source_id": "passage.syriac-catholic-church.missale-syriacum.1922-sharfeh-patriarchal.title-and-patriarchal-prescription",
+      "locus": "Sharfeh 1922 Latin title and imprint (PDF 6), Patriarch Rahmani prescription decree dated Beirut, 8 December 1922 (printed pp. 3–4, PDF 8–9), Syriac title (PDF 339)"
+    },
+    {
+      "source_id": "passage.syriac-catholic-church.missale-syriacum.1922-sharfeh-patriarchal.revision-description",
+      "locus": "Sharfeh 1922 Latin editorial account (printed pp. 12–15, PDF 17–20): explicitly identifies the Rome 1843 predecessor missal and describes revision/correction of the St. James anaphora against older codices and Greek"
+    },
+    {
+      "source_id": "passage.syriac-catholic-church.missale-syriacum.1922-sharfeh-patriarchal.anaphora-roster",
+      "locus": "Sharfeh 1922 native contents (PDF 23): seven-anaphora roster headed by St. James"
+    },
+    {
+      "source_id": "passage.syriac-catholic-church.missale-syriacum.1922-sharfeh-patriarchal.anaphora-facsimile",
+      "locus": "Sharfeh 1922 complete bounded six-unit St. James core facsimile scope (PDF pages 239–241, 244–246 of 343)"
+    }
+  ]
+}

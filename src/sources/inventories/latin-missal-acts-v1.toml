@@ -19,6 +19,7 @@ acts_schema = 1
 extends = "roman-holy-week-acts-v1.toml"
 record_type = "liturgical-act-history"
 slice = "latin-missal"
+identity = "Latin missal act tracer <act-history@triptych.invalid>"
 recorded_on = "2026-08-01"
 
 model = """
@@ -2559,8 +2560,8 @@ effect = "No text departure is installed in this recovered act tree. A bounded s
 effect_established = false
 source_library_work_id = "work.order-of-preachers.missale"
 source_library_edition_id = "edition.order-of-preachers.missale.1550-venice"
-source_library_passage_ids = ["passage.order-of-preachers.missale.1550-venice.suscepimus-collect"]
-source_library_checked_text_artifact_ids = ["artifact.order-of-preachers.missale.1550-venice.suscepimus-collect-checked-latin-d5fb591c"]
+source_library_passage_ids = ["passage.order-of-preachers.missale.1550-venice.suscepimus-collect", "passage.order-of-preachers.missale.1550-venice.canon-te-igitur", "passage.order-of-preachers.missale.1550-venice.canon-memento-vivorum", "passage.order-of-preachers.missale.1550-venice.canon-communicantes", "passage.order-of-preachers.missale.1550-venice.canon-hanc-igitur", "passage.order-of-preachers.missale.1550-venice.canon-quam-oblationem", "passage.order-of-preachers.missale.1550-venice.canon-qui-pridie", "passage.order-of-preachers.missale.1550-venice.canon-simili-modo", "passage.order-of-preachers.missale.1550-venice.canon-unde-et-memores", "passage.order-of-preachers.missale.1550-venice.canon-supra-quae", "passage.order-of-preachers.missale.1550-venice.canon-supplices", "passage.order-of-preachers.missale.1550-venice.canon-memento-defunctorum", "passage.order-of-preachers.missale.1550-venice.canon-nobis-quoque", "passage.order-of-preachers.missale.1550-venice.canon-per-quem", "passage.order-of-preachers.missale.1550-venice.canon-per-ipsum"]
+source_library_checked_text_artifact_ids = ["artifact.order-of-preachers.missale.1550-venice.suscepimus-collect-checked-latin-d5fb591c", "artifact.order-of-preachers.missale.1550-venice.canon-reading-e6d0e91f"]
 locus = "Title and bounded selected source pages independently inspected; exact loci, hashes and normalization are retained by passage.order-of-preachers.missale.1550-venice.suscepimus-collect. This is not complete-book collation."
 
 [[acts]]
@@ -2802,8 +2803,8 @@ effect_established = false
 effect_note = "The 1604 printed witness supports a bounded Suscepimus formulary comparison with 1550. Its reprinted authorization and the witness publication are distinct events; no complete act-level reconstruction or new inheritance permission is established here."
 source_library_work_id = "work.order-of-preachers.missale"
 source_library_edition_id = "edition.order-of-preachers.missale.1604-rome-xavierre"
-source_library_passage_ids = ["passage.order-of-preachers.missale.1604-rome-xavierre.suscepimus-collect"]
-source_library_checked_text_artifact_ids = ["artifact.order-of-preachers.missale.1604-rome-xavierre.suscepimus-collect-checked-latin-72fc670a"]
+source_library_passage_ids = ["passage.order-of-preachers.missale.1604-rome-xavierre.suscepimus-collect", "passage.order-of-preachers.missale.1604-rome-xavierre.canon-heading", "passage.order-of-preachers.missale.1604-rome-xavierre.canon-te-igitur", "passage.order-of-preachers.missale.1604-rome-xavierre.canon-memento-vivorum", "passage.order-of-preachers.missale.1604-rome-xavierre.canon-communicantes", "passage.order-of-preachers.missale.1604-rome-xavierre.canon-hanc-igitur", "passage.order-of-preachers.missale.1604-rome-xavierre.canon-quam-oblationem", "passage.order-of-preachers.missale.1604-rome-xavierre.canon-qui-pridie", "passage.order-of-preachers.missale.1604-rome-xavierre.canon-simili-modo", "passage.order-of-preachers.missale.1604-rome-xavierre.canon-unde-et-memores", "passage.order-of-preachers.missale.1604-rome-xavierre.canon-supra-quae", "passage.order-of-preachers.missale.1604-rome-xavierre.canon-supplices", "passage.order-of-preachers.missale.1604-rome-xavierre.canon-memento-defunctorum", "passage.order-of-preachers.missale.1604-rome-xavierre.canon-nobis-quoque", "passage.order-of-preachers.missale.1604-rome-xavierre.canon-per-quem", "passage.order-of-preachers.missale.1604-rome-xavierre.canon-per-ipsum"]
+source_library_checked_text_artifact_ids = ["artifact.order-of-preachers.missale.1604-rome-xavierre.suscepimus-collect-checked-latin-72fc670a", "artifact.order-of-preachers.missale.1604-rome-xavierre.canon-reading-4676dff6"]
 
 [[acts]]
 id = "carmelitarum-capitulum-1621"

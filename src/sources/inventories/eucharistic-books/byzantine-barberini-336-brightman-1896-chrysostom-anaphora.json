@@ -1,0 +1,290 @@
+{
+  "schema_version": 1,
+  "record_type": "eucharistic-native-book",
+  "id": "byzantine-barberini-336-brightman-1896-chrysostom-anaphora",
+  "title": "Barberini gr. 336 (Brightman 1896): complete strict Anaphora of St. John Chrysostom constituent",
+  "scope": "Complete strict Greek Anaphora of St. John Chrysostom in 8th-century MS Vatican Barberini gr. 336 (old shelfmark Barb. III. 55) as printed in F. E. Brightman, Liturgies Eastern and Western, vol. 1 (Oxford: Clarendon Press, 1896), printed pp. 321–337 (PDF pp. 427–430, 433–439, 441–443; excluding intervening S. Basil-only pages 325–326 and 334 at PDF pp. 431–432 and 440 where the S. Chrysostom column is blank), from the Deacon's call (Λέγει ὁ διάκονος / Στῶμεν καλῶς) through the concluding doxology (Καὶ δὸς ἡμῖν... νῦν) and final blessing/response (Καὶ ἔσται τὰ ἐλέη... μετὰ πάντων ὑμῶν / Καὶ μετὰ τοῦ πνεύματος σοῦ), immediately preceding the Lord's Prayer litany on printed p. 338 (PDF p. 444). Reads the S. Chrysostom column and shared full-width cues applying Brightman's explicit Chrysostom collation notes (p. 321 nn. a–b, p. 323 n. a), while excluding Brightman's angle-bracket editorial titles and expansions (<...>) not present in the manuscript, the parallel S. Basil column, and page furniture. Aligned 1-to-1 across all 10 canonical native_path slugs of byzantine-1754-chrysostom-anaphora, preserving Barberini's exact source order (including city intercession Μνήσθητι Κύριε τῆς πόλεως before Ἐν πρώτοις in unit 09).",
+  "transcribed_by": "transcriber-lane-byz-arm-2026-12-03",
+  "stage_ids": [
+    "byzantine-stages:barberini"
+  ],
+  "catalogue_witness_ids": [
+    "eastern:byz-brightman1896-chrysostom"
+  ],
+  "components": [
+    "anaphoras"
+  ],
+  "languages": [
+    "grc"
+  ],
+  "extent_kind": "constituent",
+  "excluded_book_divisions": [
+    "Front matter, title page (PDF p. 5), Introduction (pp. i–ciii, including editorial NOTE on p. ci / PDF p. 103), and all Syrian, Egyptian, and Persian liturgies (pp. 1–307)",
+    "Section IV source table (printed p. 308 / PDF p. 414) and pre-Anaphora 9th-century Byzantine liturgies (printed pp. 309–321 upper half through the Creed, PDF pp. 415–427)",
+    "Parallel left column containing the Anaphora of St. Basil throughout printed pp. 321–337 (including Basil-only pages pp. 325–326 / PDF pp. 431–432 and p. 334 / PDF p. 440 where the Chrysostom column is blank)",
+    "Brightman's angle-bracket editorial section headings (<ANAPHORA>, <THE THANKSGIVING>, <THE INVOCATION>, <THE INTERCESSION>, <THE BLESSING>) and editorial cue expansions (<ἅγιος ἅγιος...>, <σὲ εὐλογοῦμεν...>, <καὶ ἀεὶ καὶ εἰς τοὺς αἰῶνας τῶν αἰώνων>) not attested in MS Barberini gr. 336",
+    "Post-Anaphora prayers, Lord's Prayer, Communion, Dismissal (pp. 338–344), Presanctified (pp. 345–352), Modern Chrysostom and Basil (pp. 353–411), Armenian liturgy (pp. 412–457), appendices, and indices (PDF pp. 444–714)",
+    "Running headers, page numbers, column titles (S. Basil / S. Chrysostom), line numbers, signatures (Y, Y 2, Z), and footnote reference letters"
+  ],
+  "date": {
+    "kind": "publication",
+    "label": "1896 Oxford Clarendon critical edition (mediating 8th-century MS Vatican Barberini gr. 336)",
+    "start_year": 1896,
+    "end_year": 1896,
+    "evidence": [
+      {
+        "source_id": "passage.frank-edward-brightman.liturgies-eastern-and-western.1896-oxford-clarendon-volume-1.title-and-imprint",
+        "locus": "Title page, PDF p. 5: LITURGIES EASTERN AND WESTERN ... EDITED ... BY F. E. BRIGHTMAN, M.A. ... VOL. I. EASTERN LITURGIES. Oxford AT THE CLARENDON PRESS M DCCC XCVI."
+      },
+      {
+        "source_id": "passage.frank-edward-brightman.liturgies-eastern-and-western.1896-oxford-clarendon-volume-1.byzantine-modern-text-sources",
+        "locus": "Printed p. 308, PDF p. 414, item 1: Pp. 309–344. THE BYZANTINE LITURGY OF THE NINTH CENTURY. From Roman. Biblioth. Barberin. MS. iii. 55 (c. A.D. 800) pp. 1–73, 512, 519."
+      }
+    ]
+  },
+  "extent_path": "src/sources/inventories/eucharistic-books/support/byzantine-barberini-336-brightman-1896-chrysostom-anaphora-extent.json",
+  "collation_path": "src/sources/inventories/eucharistic-books/support/byzantine-barberini-336-brightman-1896-chrysostom-anaphora-review.json",
+  "witnesses": [
+    {
+      "id": "byz-barberini-336-brightman-1896",
+      "edition_id": "edition.frank-edward-brightman.liturgies-eastern-and-western.1896-oxford-clarendon-volume-1",
+      "artifact_id": "artifact.frank-edward-brightman.liturgies-eastern-and-western.1896-oxford-clarendon-volume-1.ia-pdf-254f7d21",
+      "scope_pages": [
+        [
+          427,
+          430
+        ],
+        [
+          433,
+          439
+        ],
+        [
+          441,
+          443
+        ]
+      ],
+      "completeness_evidence": [
+        {
+          "source_id": "passage.frank-edward-brightman.liturgies-eastern-and-western.1896-oxford-clarendon-volume-1.barberini-336-chrysostom-anaphora-facsimile",
+          "locus": "PDF pages 427–430, 433–439, 441–443 of 714; complete bounded constituent scope."
+        }
+      ]
+    }
+  ],
+  "units": [
+    {
+      "unit_id": "unit.byz-barberini-336.chrysostom.01-opening-dialogue",
+      "native_path": [
+        "anaphoras",
+        "chrysostom",
+        "01-opening-dialogue"
+      ],
+      "source_order": 1,
+      "language": "grc",
+      "component": "anaphoras",
+      "kind": "dialogue-with-rubrics",
+      "witness_id": "byz-barberini-336-brightman-1896",
+      "witness_pages": [
+        [
+          427,
+          427
+        ]
+      ],
+      "passage_id": "passage.frank-edward-brightman.liturgies-eastern-and-western.1896-oxford-clarendon-volume-1.barberini-336-chrysostom-anaphora-01-opening-dialogue",
+      "text_sha256": "ecab953cd55c645ba38e61f18beeb47f29de9000a79d98df23b7844d8556cb4c"
+    },
+    {
+      "unit_id": "unit.byz-barberini-336.chrysostom.02-preface-thanksgiving",
+      "native_path": [
+        "anaphoras",
+        "chrysostom",
+        "02-preface-thanksgiving"
+      ],
+      "source_order": 2,
+      "language": "grc",
+      "component": "anaphoras",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "byz-barberini-336-brightman-1896",
+      "witness_pages": [
+        [
+          427,
+          428
+        ]
+      ],
+      "passage_id": "passage.frank-edward-brightman.liturgies-eastern-and-western.1896-oxford-clarendon-volume-1.barberini-336-chrysostom-anaphora-02-preface-thanksgiving",
+      "text_sha256": "f1d9e40bb02806ea0693e8847b1f44fa7b61304c6d4693f1c6af991a240a122b"
+    },
+    {
+      "unit_id": "unit.byz-barberini-336.chrysostom.03-sanctus-and-asterisk",
+      "native_path": [
+        "anaphoras",
+        "chrysostom",
+        "03-sanctus-and-asterisk"
+      ],
+      "source_order": 3,
+      "language": "grc",
+      "component": "anaphoras",
+      "kind": "ekphonesis",
+      "witness_id": "byz-barberini-336-brightman-1896",
+      "witness_pages": [
+        [
+          429,
+          429
+        ]
+      ],
+      "passage_id": "passage.frank-edward-brightman.liturgies-eastern-and-western.1896-oxford-clarendon-volume-1.barberini-336-chrysostom-anaphora-03-sanctus-and-asterisk",
+      "text_sha256": "ef81daabb40a8588dbd2db0388f51556afc48f780eca9b96e716161b4a0ca25f"
+    },
+    {
+      "unit_id": "unit.byz-barberini-336.chrysostom.04-post-sanctus-institution",
+      "native_path": [
+        "anaphoras",
+        "chrysostom",
+        "04-post-sanctus-institution"
+      ],
+      "source_order": 4,
+      "language": "grc",
+      "component": "anaphoras",
+      "kind": "institution-narrative-with-rubrics",
+      "witness_id": "byz-barberini-336-brightman-1896",
+      "witness_pages": [
+        [
+          430,
+          430
+        ],
+        [
+          433,
+          434
+        ]
+      ],
+      "passage_id": "passage.frank-edward-brightman.liturgies-eastern-and-western.1896-oxford-clarendon-volume-1.barberini-336-chrysostom-anaphora-04-post-sanctus-institution",
+      "text_sha256": "8bf6c616fac1f382a3be65c885ec1bf932a4299ba6364bb3f1b6805761500039"
+    },
+    {
+      "unit_id": "unit.byz-barberini-336.chrysostom.05-anamnesis-oblation",
+      "native_path": [
+        "anaphoras",
+        "chrysostom",
+        "05-anamnesis-oblation"
+      ],
+      "source_order": 5,
+      "language": "grc",
+      "component": "anaphoras",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "byz-barberini-336-brightman-1896",
+      "witness_pages": [
+        [
+          434,
+          435
+        ]
+      ],
+      "passage_id": "passage.frank-edward-brightman.liturgies-eastern-and-western.1896-oxford-clarendon-volume-1.barberini-336-chrysostom-anaphora-05-anamnesis-oblation",
+      "text_sha256": "d78f4c63b3bdf1e425bb1248493b393d6935359d6ae3dad5247440cdf11a11a5"
+    },
+    {
+      "unit_id": "unit.byz-barberini-336.chrysostom.06-epiclesis",
+      "native_path": [
+        "anaphoras",
+        "chrysostom",
+        "06-epiclesis"
+      ],
+      "source_order": 6,
+      "language": "grc",
+      "component": "anaphoras",
+      "kind": "epiclesis-with-rubrics",
+      "witness_id": "byz-barberini-336-brightman-1896",
+      "witness_pages": [
+        [
+          435,
+          436
+        ]
+      ],
+      "passage_id": "passage.frank-edward-brightman.liturgies-eastern-and-western.1896-oxford-clarendon-volume-1.barberini-336-chrysostom-anaphora-06-epiclesis",
+      "text_sha256": "b36234b74e492eddeb57b055a580fc4f314771b276846bc8283ccd6a8e8f2cc7"
+    },
+    {
+      "unit_id": "unit.byz-barberini-336.chrysostom.07-commemoration-of-saints",
+      "native_path": [
+        "anaphoras",
+        "chrysostom",
+        "07-commemoration-of-saints"
+      ],
+      "source_order": 7,
+      "language": "grc",
+      "component": "anaphoras",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "byz-barberini-336-brightman-1896",
+      "witness_pages": [
+        [
+          436,
+          437
+        ]
+      ],
+      "passage_id": "passage.frank-edward-brightman.liturgies-eastern-and-western.1896-oxford-clarendon-volume-1.barberini-336-chrysostom-anaphora-07-commemoration-of-saints",
+      "text_sha256": "f630ad2011510630b34e8968bd62d0ade19c319de7746fbc2dd69d04435daafa"
+    },
+    {
+      "unit_id": "unit.byz-barberini-336.chrysostom.08-intercessions-dead-and-church",
+      "native_path": [
+        "anaphoras",
+        "chrysostom",
+        "08-intercessions-dead-and-church"
+      ],
+      "source_order": 8,
+      "language": "grc",
+      "component": "anaphoras",
+      "kind": "prayer",
+      "witness_id": "byz-barberini-336-brightman-1896",
+      "witness_pages": [
+        [
+          437,
+          439
+        ]
+      ],
+      "passage_id": "passage.frank-edward-brightman.liturgies-eastern-and-western.1896-oxford-clarendon-volume-1.barberini-336-chrysostom-anaphora-08-intercessions-dead-and-church",
+      "text_sha256": "3b94168ca04c28d01665fae85a45aed347e22bffcbadd515854dc1f3ab57263e"
+    },
+    {
+      "unit_id": "unit.byz-barberini-336.chrysostom.09-intercessions-hierarch-and-living",
+      "native_path": [
+        "anaphoras",
+        "chrysostom",
+        "09-intercessions-hierarch-and-living"
+      ],
+      "source_order": 9,
+      "language": "grc",
+      "component": "anaphoras",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "byz-barberini-336-brightman-1896",
+      "witness_pages": [
+        [
+          441,
+          442
+        ]
+      ],
+      "passage_id": "passage.frank-edward-brightman.liturgies-eastern-and-western.1896-oxford-clarendon-volume-1.barberini-336-chrysostom-anaphora-09-intercessions-hierarch-and-living",
+      "text_sha256": "69c2d1639907f0f2c6e5b2634ee568bd01121a8a2b53c8361fc8d0054bb947b1"
+    },
+    {
+      "unit_id": "unit.byz-barberini-336.chrysostom.10-concluding-doxology-and-blessing",
+      "native_path": [
+        "anaphoras",
+        "chrysostom",
+        "10-concluding-doxology-and-blessing"
+      ],
+      "source_order": 10,
+      "language": "grc",
+      "component": "anaphoras",
+      "kind": "doxology-and-blessing",
+      "witness_id": "byz-barberini-336-brightman-1896",
+      "witness_pages": [
+        [
+          443,
+          443
+        ]
+      ],
+      "passage_id": "passage.frank-edward-brightman.liturgies-eastern-and-western.1896-oxford-clarendon-volume-1.barberini-336-chrysostom-anaphora-10-concluding-doxology-and-blessing",
+      "text_sha256": "4eb34b812ad6870a596910558b2d7743769985050ea9f57e217bb5b7a44cea78"
+    }
+  ]
+}

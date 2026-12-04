@@ -1,0 +1,323 @@
+{
+  "schema_version": 1,
+  "record_type": "eucharistic-native-book",
+  "id": "syriac-1905-diaconicon-qurbono",
+  "title": "Kitāb khidmat al-quddās (Sharfeh Patriarchal Press, 1905) — Qurbono Diaconicon Core",
+  "scope": "Bounded constituent of the exact same twelve aligned West Syriac Qurbono Diaconicon units in Classical Syriac (syr) as Mosul 1881, covering the Nicene Creed (with Filioque), Kiss of Peace and Stomen kalos, Anaphora Opening Dialogue and Sanctus, Institution/Anamnesis responses, Epiclesis call and responses, all six Syriac Catholic Diptychs, and the Post-Diptych Acclamations (printed pp. 8–10, 12–21, 36; PDF 437–435, 433–424, 409). Monolingual Syriac liturgical body with Arabic rubrics and separate consecutive Arabic Diptych translation (PDF 423–418) excluded.",
+  "transcribed_by": "transcriber-lane-syriac-2026-12-03",
+  "stage_ids": [
+    "west-syriac-stages-sharfeh1905-diaconicon"
+  ],
+  "catalogue_witness_ids": [
+    "eastern:syriac-malankara-syr-sharfeh-1905"
+  ],
+  "components": [
+    "ordinary"
+  ],
+  "languages": [
+    "syr"
+  ],
+  "extent_kind": "constituent",
+  "excluded_book_divisions": [
+    "Front boards, ULB Bonn cover, Arabic title dated 1905 (PDF 461), Arabic preface (PDF 459), Syriac title dated 1905 (PDF 445), and pre-Creed diaconicon opening (printed pp. 1–7, PDF 438–465)",
+    "Intervening Arabic Nicene Creed and pre-Peace Arabic rubrics between the Syriac Creed and Kiss of Peace (printed p. 11, PDF 434)",
+    "Consecutive Arabic translation of the six Diptychs (printed pp. 22–27, PDF 423–418) and alternative/seasonal Diptych canons (printed pp. 28–35, PDF 417–410) intervening before the Post-Diptych Acclamations on PDF 409",
+    "All Arabic rubrics and speaker sigla ('الشعب' on Arabic pages), Syriac red speaker sigla ('ܟܗ', 'ܥܡܐ', 'ܡܫܡ'), red Syriac Diptych headings ('ܕܐܚܐ ܡܗܝܡܢܐ', 'ܕܡܠܟܐ', 'ܕܩܕܝܫܐ', 'ܕܡܠܦܢܐ', 'ܕܥܢܝܕܐ'), abbreviated priest prayer/incipit cues ('ܨܠܘܬܐ', 'ܨܠܘܬܐ ܕܦܪܣܐ', 'ܚܘܒܐ', 'ܠܥܠ', 'ܢܘܕܐ', 'ܟܕ ܕܝܢ', 'ܘܗܟܢܐ ܕܝܢ', 'ܐܦܚܢܢ', 'ܥܢܝܢܝ', 'ܐܝܟܢܐ ܕܟܕ', 'ܘܠܟܣܐ'), red-ink rubric placeholders ('ܦܠܢ'), and red-ink alternative conjunctions ('ܐܘ')",
+    "Post-diptych communion/dismissal responses, seasonal hymns, appended 48-page section, indices, and back matter (PDF 1–408)"
+  ],
+  "date": {
+    "kind": "publication",
+    "label": "1905",
+    "start_year": 1905,
+    "end_year": 1905,
+    "evidence": [
+      {
+        "source_id": "passage.syriac-catholic-church.kitab-khidmat-al-quddas-1905.1905-sharfeh-patriarchal.title-and-imprint",
+        "locus": "Arabic title page dated 1905 (Sharfeh Patriarchal Press) at PDF 461; Arabic preface at PDF 459; Syriac title page dated 1905 (Sharfeh Patriarchal Press) at PDF 445 (contradicting ULB Bonn catalogue year 1912)."
+      }
+    ]
+  },
+  "extent_path": "src/sources/inventories/eucharistic-books/support/syriac-1905-diaconicon-qurbono-extent.json",
+  "collation_path": "src/sources/inventories/eucharistic-books/support/syriac-1905-diaconicon-qurbono-review.json",
+  "witnesses": [
+    {
+      "id": "syriac-1905-sharfeh-bonn-pdf",
+      "edition_id": "edition.syriac-catholic-church.kitab-khidmat-al-quddas-1905.1905-sharfeh-patriarchal",
+      "artifact_id": "artifact.syriac-catholic-church.kitab-khidmat-al-quddas-1905.1905-sharfeh-patriarchal.bonn-scan-pdf-a6e0d317",
+      "scope_pages": [
+        [
+          409,
+          409
+        ],
+        [
+          424,
+          433
+        ],
+        [
+          435,
+          437
+        ]
+      ],
+      "completeness_evidence": [
+        {
+          "source_id": "passage.syriac-catholic-church.kitab-khidmat-al-quddas-1905.1905-sharfeh-patriarchal.diaconicon-qurbono-facsimile",
+          "locus": "PDF pages 409, 424–433, 435–437 of 465; complete bounded constituent scope."
+        }
+      ]
+    }
+  ],
+  "units": [
+    {
+      "unit_id": "syriac-1905-diaconicon-qurbono.01-nicene-creed",
+      "native_path": [
+        "ordinary",
+        "qurbono-diaconicon",
+        "01-nicene-creed"
+      ],
+      "source_order": 1,
+      "language": "syr",
+      "component": "ordinary",
+      "kind": "creed",
+      "witness_id": "syriac-1905-sharfeh-bonn-pdf",
+      "witness_pages": [
+        [
+          435,
+          437
+        ]
+      ],
+      "passage_id": "passage.syriac-catholic-church.kitab-khidmat-al-quddas-1905.1905-sharfeh-patriarchal.diaconicon-qurbono-01-nicene-creed",
+      "text_sha256": "9084086ddbcde5470b1a646d0b7a3f7621def2d53e2012b1b08b22d5e373283e"
+    },
+    {
+      "unit_id": "syriac-1905-diaconicon-qurbono.02-peace-and-stomen-kalos",
+      "native_path": [
+        "ordinary",
+        "qurbono-diaconicon",
+        "02-peace-and-stomen-kalos"
+      ],
+      "source_order": 2,
+      "language": "syr",
+      "component": "ordinary",
+      "kind": "dialogue",
+      "witness_id": "syriac-1905-sharfeh-bonn-pdf",
+      "witness_pages": [
+        [
+          432,
+          433
+        ]
+      ],
+      "passage_id": "passage.syriac-catholic-church.kitab-khidmat-al-quddas-1905.1905-sharfeh-patriarchal.diaconicon-qurbono-02-peace-and-stomen-kalos",
+      "text_sha256": "27ee575856cee8222ecc3263e5cdd61a29bc6888e7e9523a86e7d9c83b9a06ab"
+    },
+    {
+      "unit_id": "syriac-1905-diaconicon-qurbono.03-anaphora-opening-dialogue-and-sanctus",
+      "native_path": [
+        "ordinary",
+        "qurbono-diaconicon",
+        "03-anaphora-opening-dialogue-and-sanctus"
+      ],
+      "source_order": 3,
+      "language": "syr",
+      "component": "ordinary",
+      "kind": "dialogue",
+      "witness_id": "syriac-1905-sharfeh-bonn-pdf",
+      "witness_pages": [
+        [
+          432,
+          432
+        ]
+      ],
+      "passage_id": "passage.syriac-catholic-church.kitab-khidmat-al-quddas-1905.1905-sharfeh-patriarchal.diaconicon-qurbono-03-anaphora-opening-dialogue-and-sanctus",
+      "text_sha256": "eba20b0241bf0fd7497a20c921509d41532395975a27b274c7dd556c09d4949b"
+    },
+    {
+      "unit_id": "syriac-1905-diaconicon-qurbono.04-institution-and-anamnesis-responses",
+      "native_path": [
+        "ordinary",
+        "qurbono-diaconicon",
+        "04-institution-and-anamnesis-responses"
+      ],
+      "source_order": 4,
+      "language": "syr",
+      "component": "ordinary",
+      "kind": "acclamation",
+      "witness_id": "syriac-1905-sharfeh-bonn-pdf",
+      "witness_pages": [
+        [
+          431,
+          431
+        ]
+      ],
+      "passage_id": "passage.syriac-catholic-church.kitab-khidmat-al-quddas-1905.1905-sharfeh-patriarchal.diaconicon-qurbono-04-institution-and-anamnesis-responses",
+      "text_sha256": "b260cab4b233a8f2e99a475dfeda63db039a8ad5c0510630bdf5a3e937916bb1"
+    },
+    {
+      "unit_id": "syriac-1905-diaconicon-qurbono.05-epiclesis-call-and-responses",
+      "native_path": [
+        "ordinary",
+        "qurbono-diaconicon",
+        "05-epiclesis-call-and-responses"
+      ],
+      "source_order": 5,
+      "language": "syr",
+      "component": "ordinary",
+      "kind": "dialogue",
+      "witness_id": "syriac-1905-sharfeh-bonn-pdf",
+      "witness_pages": [
+        [
+          430,
+          431
+        ]
+      ],
+      "passage_id": "passage.syriac-catholic-church.kitab-khidmat-al-quddas-1905.1905-sharfeh-patriarchal.diaconicon-qurbono-05-epiclesis-call-and-responses",
+      "text_sha256": "a87f5b18268a33ae8300bcd341bc66fc4e5788436b6f9dbbc85846b0d7f66319"
+    },
+    {
+      "unit_id": "syriac-1905-diaconicon-qurbono.06-diptych-1-living-fathers",
+      "native_path": [
+        "ordinary",
+        "qurbono-diaconicon",
+        "06-diptych-1-living-fathers"
+      ],
+      "source_order": 6,
+      "language": "syr",
+      "component": "ordinary",
+      "kind": "litany",
+      "witness_id": "syriac-1905-sharfeh-bonn-pdf",
+      "witness_pages": [
+        [
+          429,
+          430
+        ]
+      ],
+      "passage_id": "passage.syriac-catholic-church.kitab-khidmat-al-quddas-1905.1905-sharfeh-patriarchal.diaconicon-qurbono-06-diptych-1-living-fathers",
+      "text_sha256": "f33ffa2a67b56ff7b0f42d78a3e4363f1836970115085fb8870b95effe7d5d18"
+    },
+    {
+      "unit_id": "syriac-1905-diaconicon-qurbono.07-diptych-2-living-brethren",
+      "native_path": [
+        "ordinary",
+        "qurbono-diaconicon",
+        "07-diptych-2-living-brethren"
+      ],
+      "source_order": 7,
+      "language": "syr",
+      "component": "ordinary",
+      "kind": "litany",
+      "witness_id": "syriac-1905-sharfeh-bonn-pdf",
+      "witness_pages": [
+        [
+          428,
+          429
+        ]
+      ],
+      "passage_id": "passage.syriac-catholic-church.kitab-khidmat-al-quddas-1905.1905-sharfeh-patriarchal.diaconicon-qurbono-07-diptych-2-living-brethren",
+      "text_sha256": "9cf7bb5cc1f21172fd807216eb1dbcd8730eea3929fedb365683c9c2b31fba29"
+    },
+    {
+      "unit_id": "syriac-1905-diaconicon-qurbono.08-diptych-3-kings",
+      "native_path": [
+        "ordinary",
+        "qurbono-diaconicon",
+        "08-diptych-3-kings"
+      ],
+      "source_order": 8,
+      "language": "syr",
+      "component": "ordinary",
+      "kind": "litany",
+      "witness_id": "syriac-1905-sharfeh-bonn-pdf",
+      "witness_pages": [
+        [
+          427,
+          428
+        ]
+      ],
+      "passage_id": "passage.syriac-catholic-church.kitab-khidmat-al-quddas-1905.1905-sharfeh-patriarchal.diaconicon-qurbono-08-diptych-3-kings",
+      "text_sha256": "d6ef3a11d03c03d57c3f9b08b55db2788ba06aebb595a7c8054e181694f6712e"
+    },
+    {
+      "unit_id": "syriac-1905-diaconicon-qurbono.09-diptych-4-mother-of-god-and-saints",
+      "native_path": [
+        "ordinary",
+        "qurbono-diaconicon",
+        "09-diptych-4-mother-of-god-and-saints"
+      ],
+      "source_order": 9,
+      "language": "syr",
+      "component": "ordinary",
+      "kind": "litany",
+      "witness_id": "syriac-1905-sharfeh-bonn-pdf",
+      "witness_pages": [
+        [
+          426,
+          427
+        ]
+      ],
+      "passage_id": "passage.syriac-catholic-church.kitab-khidmat-al-quddas-1905.1905-sharfeh-patriarchal.diaconicon-qurbono-09-diptych-4-mother-of-god-and-saints",
+      "text_sha256": "13d60f2bd821f2f64b70e7284eb0af4761780e52ad452b036d0ebbe927d8d0a9"
+    },
+    {
+      "unit_id": "syriac-1905-diaconicon-qurbono.10-diptych-5-doctors-and-councils",
+      "native_path": [
+        "ordinary",
+        "qurbono-diaconicon",
+        "10-diptych-5-doctors-and-councils"
+      ],
+      "source_order": 10,
+      "language": "syr",
+      "component": "ordinary",
+      "kind": "litany",
+      "witness_id": "syriac-1905-sharfeh-bonn-pdf",
+      "witness_pages": [
+        [
+          425,
+          426
+        ]
+      ],
+      "passage_id": "passage.syriac-catholic-church.kitab-khidmat-al-quddas-1905.1905-sharfeh-patriarchal.diaconicon-qurbono-10-diptych-5-doctors-and-councils",
+      "text_sha256": "54fc437c1bc881fdc12c5f71c7f18601d6feed9e8b0d78040bd8c04b8e82eebe"
+    },
+    {
+      "unit_id": "syriac-1905-diaconicon-qurbono.11-diptych-6-departed",
+      "native_path": [
+        "ordinary",
+        "qurbono-diaconicon",
+        "11-diptych-6-departed"
+      ],
+      "source_order": 11,
+      "language": "syr",
+      "component": "ordinary",
+      "kind": "litany",
+      "witness_id": "syriac-1905-sharfeh-bonn-pdf",
+      "witness_pages": [
+        [
+          424,
+          425
+        ]
+      ],
+      "passage_id": "passage.syriac-catholic-church.kitab-khidmat-al-quddas-1905.1905-sharfeh-patriarchal.diaconicon-qurbono-11-diptych-6-departed",
+      "text_sha256": "1e62da363f40b01856d4645572f2dc46820d1aa3e768336d78a8723b7fe124c2"
+    },
+    {
+      "unit_id": "syriac-1905-diaconicon-qurbono.12-post-diptych-acclamations",
+      "native_path": [
+        "ordinary",
+        "qurbono-diaconicon",
+        "12-post-diptych-acclamations"
+      ],
+      "source_order": 12,
+      "language": "syr",
+      "component": "ordinary",
+      "kind": "acclamation",
+      "witness_id": "syriac-1905-sharfeh-bonn-pdf",
+      "witness_pages": [
+        [
+          409,
+          409
+        ]
+      ],
+      "passage_id": "passage.syriac-catholic-church.kitab-khidmat-al-quddas-1905.1905-sharfeh-patriarchal.diaconicon-qurbono-12-post-diptych-acclamations",
+      "text_sha256": "7370492abba4fb2fce444554c0e3c3b6e85330ad7628a4212868483b62fd856a"
+    }
+  ]
+}

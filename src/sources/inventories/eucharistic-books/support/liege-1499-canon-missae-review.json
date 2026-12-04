@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "record_type": "eucharistic-book-collation",
+  "book_id": "liege-1499-canon-missae",
+  "title": "Liège 1499 (Missale Leodiense): strict Canon Missae constituent — independent pixel-collation review",
+  "status": "verified",
+  "independent": true,
+  "complete_extent_verified": true,
+  "reviewer": "independent-collator-europe-2026-12-03",
+  "checked_on": "2026-12-03",
+  "binding_sha256": "f82e773b934cc102a401b6064202573603215b3d0847d60311b9766973e29bdd",
+  "extent_sha256": "306a2056bbe0e509ef19755357c81032b10cea2154146ce1685597d4cce64109",
+  "witness_sha256": {
+    "liege-1499-higman-bsb-pdf": "295b8faf61ffb0ef7ce541458aa75318cfbcc1e189380eaabc26cdde424f24da"
+  },
+  "unit_sha256": {
+    "unit.liege-1499.canon.opening-rubric": "ef52c9195f5baaaee69ddd6e52884c29b0083689198097283716f3d97e34ccf5",
+    "unit.liege-1499.canon.te-igitur": "f77c0626d24bb3bc28a0b9a35e43b2200d5eced72b504ad7e771286c987f228d",
+    "unit.liege-1499.canon.memento-vivorum": "2793c4ec07d4e99d938c52247388b1e022083ac7df2f643e809003111b067ace",
+    "unit.liege-1499.canon.communicantes": "d8def5b32e2bb5c3844e2898adb1685c5f813cf80eb60965ff2152f0685ffdd5",
+    "unit.liege-1499.canon.hanc-igitur": "df79e7dc8dcbbf54fe52ee9525b22e785605aa42316f412699e06cf5fcf2fbae",
+    "unit.liege-1499.canon.quam-oblationem": "c914a221d25f98dc70450048ef0172c2ab21344e0b1d26b1161190f9f7614660",
+    "unit.liege-1499.canon.qui-pridie": "5cc5bb0e5578f3a99084f27f1ed9f36a4824ae7a16ad693df10ac93893e4d8b4",
+    "unit.liege-1499.canon.simili-modo": "1e9836a7451e1f1b2032f76e5fdd3d641263a9c4edd56e3f4ddba43ca5646823",
+    "unit.liege-1499.canon.unde-et-memores": "b9f60792870e7bb3ab6b66042ff29c63663bf768569c7cc4017f1885f0df8f13",
+    "unit.liege-1499.canon.supra-quae": "457168280176d0cc6da821895a34a0f649252acaf61d63f0a63b7c4e0ead15ef",
+    "unit.liege-1499.canon.supplices": "3b8312564ad30c91162a32bfb37e0d14f4cf131c49b20f3f06381aea0acd70cf",
+    "unit.liege-1499.canon.memento-defunctorum": "3a63c4dc2f6c7287a734770ff13463f7ee8bde2b75350bc25bae6eaf03df2fba",
+    "unit.liege-1499.canon.nobis-quoque": "dedd7b4353a05e6893bcc5c178db47b38815719619fc8c5174e2179c6ba35f5f",
+    "unit.liege-1499.canon.per-quem": "7f892f9ea24721b5e28187655b19757d08871b677b2378b411655a1f9f93295d",
+    "unit.liege-1499.canon.per-ipsum": "8d90181f962d22859d6dfa6c9fe8d74e0a2998c805da25168730fb9774e7be77",
+    "unit.liege-1499.canon.concluding-response": "b4966e9a2a0bed5b462bb07277f0d6f7b22e7af41e756cd3fc661900aa1f7bb5"
+  },
+  "scope": "Strict Eucharistic Canon of the 24 November 1499 Liège-use missal printed at Paris at the expense of Johannes Higman (BSB 2 Inc.c.a. 3785 / bsb00075725, selected-original-images PDF pp. 23–26 of 40, BSB canvases 361–364, printed foliation Fo. clxx. at p. 23 and duplicated Fo. clxx. at p. 25): from the opening rubric Hic sacerdos in medio altaris deuote se inclinet. and illuminated Te igitur on PDF p. 23 col. 1 through Nota solemnis. / Per omnia secula seculorum Amen. on PDF p. 26 col. 1 immediately before Oremus Preceptis salutaribus / Pater noster. Includes all 20 printed action/notation rubrics and 26 printed crosses (✠) under declared selective Latin reading normalization. Copy-level caveat: on PDF p. 23 col. 2 bottom, a paper mending strip obscures approximately two letters (un) of c[un]cte in Hanc igitur (with initial c and final cte visible on either side) and touches the left edge of the red initial H of Hanc; all other words across PDF pp. 23–26 are physically intact (the severe lower-edge tears documented in visible-text-loss.toml fall in the blank bottom margins on pp. 24–25 and cut printed text only outside the strict Canon on pp. 18 and 27–28).",
+  "method": "Independent pixel-level visual inspection of all rendered facsimile pages by independent-collator-europe-2026-12-03 (distinct from drafter transcriber-lane-europe-2026-12-03) on 2026-12-03. Applied 3 pixel-verified correction(s) relative to initial draft; verified every unit boundary, page account (1..40), and SHA-256 hash.",
+  "normalization_limit": "Direct pixel reading from native-resolution rendered PNG images (and tight single-column zooms) of Liège 1499 selected-original-images PDF pp. 23–26 (BSB canvases 361–364). UTF-8 NFC, LF line endings. Standard 1499 Paris Gothic abbreviations expanded silently to reading forms (nasal macrons, -q3 -> -que, -b9/-9 -> -bus/-us, Tironian ⁊ -> et, ꝝ/ꝝũ -> -rum, igiř -> igitur, dñe/dñi/dñm -> domine/domini/dominum, nr̃i -> nostri, oĩb⁹/oĩpo/tẽti -> omnibus/omnipotenti, ecclĩa -> ecclesia, sctã/sãcta/sct̃m -> sancta/sancta/sanctum, Bñ -> Bene, noĩa -> nomina, q̃ -> quam, postq̃ -> postquam, ɔspectu -> conspectu, obla. -> oblata., Nota sol. -> Nota solemnis.). Defective un-macroned nasal contractions where Higman's Canon font omits the nasal bar over i in eight core word instances (domi pp. 23b, 24a; eni pp. 24a, 24b; domie pp. 24b, 25b; multitudie p. 25b; Marcellio p. 25b) plus un-macroned omnis/nomina contractions (oim p. 23a; oium p. 23b; noia p. 25b; oibus p. 25b twice; oia p. 25b; ois p. 26a) and one inverted u sort (snpplices -> supplices p. 23a) normalized to reading forms. Two letters physically covered by a paper mending strip on p. 23b bottom are explicitly marked in square brackets as c[un]cte (initial c and final cte remain visible). Illuminated/Lombardic initials plus second capital (TE, ME, CO, HA, QU, SI, UN, SU, NO, PE) normalized to sentence case; pilcrow paraphs (¶) omitted; long s normalized to s; line wraps and double hyphens (=) joined. Medieval Latin orthography and printed variants preserved verbatim (e for ae/oe: Hec, que, celum, eterni, preclare, venie; u/v as printed: vti, viuo, vero, vultu, vnitate, vtrumque, Una, Ut, Uiui✠ficas; circumastantium; semper virginis without -que; martirum/martiribus; Johanis beside Johannis; Cipriani, Crisogoni, Mathei, Simonis, Thadei, Sixti, Mathia, Ignatio, perpetua lowercase; Asscriptam; misterium; imaculatam; propicio; famularunque; sompno; pecatoribus single c; quattuor; labra calicis). All 20 action/notation rubrics occupy separate lines within the Canon unit they govern; 26 printed crosses serialized as ✠ preserving exact printed positions (including post-word Asscriptam ✠, corpus ✠, spiritus sancti ✠ and word-internal Benedi✠xit, benedi✠ctione, San✠ctificas). Empty red chant staves on p. 26 excluded.",
+  "review_limit": "Strict Canon Missae constituent only within the retained 40-page BSB selected-original-images PDF extract (295b8faf..., PDF pp. 23–26 of 40, BSB canvases 361–364 of a 563-canvas volume; 16 units, 43 lines). Copy-level defect boundary: a paper mending strip on PDF p. 23 col. 2 bottom obscures approximately two medial letters of c[un]cte in Hanc igitur (bracketed explicitly as c[un]cte) and touches the left edge of red initial H; all other Canon words on pp. 23–26 are physically intact. The tracked 40-page PDF is a project-created selection rather than a complete-volume facsimile, BSB copy 2 Inc.c.a. 3785 lacks title leaf a1 and has severe lower-edge text losses outside the strict Canon (pp. 18, 27–28), and diplomatic typography / empty red chant staves on p. 26 are excluded; whole-book text coverage remains partial."
+}

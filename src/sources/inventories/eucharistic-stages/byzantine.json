@@ -357,11 +357,12 @@
         "anaphoras"
       ],
       "witness_ids": [
-        "eastern:byz-barberini336"
+        "eastern:byz-barberini336",
+        "eastern:byz-brightman1896-chrysostom"
       ],
       "witness_label": "Vatican, Barberini gr. 336",
       "summary": "Basil ff. 1–22v and Chrysostom ff. 23–43v; Basil has a catalogued lacuna.",
-      "text_coverage": "not-transcribed",
+      "text_coverage": "partial",
       "evidence": [
         {
           "source_id": "byzantine-stages:pinakes",
@@ -370,7 +371,8 @@
         }
       ],
       "limitations": "Copy date does not date composition. No predecessor/successor asserted.",
-      "reception": "Historical Greek witness; later Catholic reception of this exact text not established."
+      "reception": "Historical Greek witness; later Catholic reception of this exact text not established.",
+      "text_binding": "native-book:byzantine-barberini-336-brightman-1896-chrysostom-anaphora"
     },
     {
       "tradition_id": "byzantine-roman-greek",
@@ -874,7 +876,7 @@
       "tradition_id": "byzantine-roman-greek",
       "date_kind": "publication",
       "status": "documented",
-      "text_coverage": "not-transcribed",
+      "text_coverage": "partial",
       "reception": "Roman Greek publication witness; actual use in every Catholic Greek community is not established.",
       "id": "byzantine-stages:greek1738",
       "label": "Greek service collection with three Byzantine liturgies",
@@ -899,7 +901,8 @@
           "claim": "Original Greek title and service boundaries inspected; title prints April 1738."
         }
       ],
-      "limitations": "Rome and Propaganda Fide are catalogue attributions. Physical completeness, the catalogue 128+100 extent and a direct relationship to the 1754 Euchologion are unresolved."
+      "limitations": "Rome and Propaganda Fide are catalogue attributions. Physical completeness, the catalogue 128+100 extent and a direct relationship to the 1754 Euchologion are unresolved.",
+      "text_binding": "native-book:byzantine-1738-chrysostom-anaphora"
     },
     {
       "tradition_id": "byzantine-roman-greek",
@@ -1799,7 +1802,9 @@
         }
       ],
       "limitations": "Revision means added printed content at this bounded locus. The 1754 omission does not establish absence in performance, and 1873 does not date introduction of the hymn. No assertion that the acquired 1754 copy was the direct exemplar; no whole-anaphora or whole-book identity claimed. At the same pages 1873 also prints the Third Hour troparion and its verses in full where 1754 cues them by incipit inside the deacon's rubric; this is fuller printing of an item already present, not a liturgical change, and cold review 2026-10-21 removed it from the changes. Intervening Roman Greek printings between 1754 and 1873 were not checked.",
-      "comparison_ids": [],
+      "comparison_ids": [
+        "byzantine-1754-1873-chrysostom-anaphora"
+      ],
       "historical_parentage": "unestablished"
     },
     {
