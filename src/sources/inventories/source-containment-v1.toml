@@ -793,7 +793,7 @@ id = "work.thomas-aquinas.in-omnes-pauli-epistolas-commentaria"
 manifest_sha256 = "06bb6a660ea3e7d48fdfbf5c8bf685c8818454bc089eed657ae701e2449420cb"
 status = "partial"
 basis = "Description: 'Collected Latin commentaries on the Pauline epistles, published in multiple volumes; an acquired volume is not the complete collection.' Edition notes: 'Volume II begins with 2 Corinthians and contains Ephesians.'"
-unresolved = "Only volume II is held, and its contents beyond 2 Corinthians, Ephesians and Philippians are not enumerated in the record."
+unresolved = "The remaining Pauline constituents in the separately held second volumes of the 1857 and 1929 editions require their own verification."
 
 [[containers.constituents]]
 author = "Thomas Aquinas"
@@ -817,6 +817,14 @@ work_id = "work.thomas-aquinas.super-philippenses"
 scripture = ["Philippians"]
 locator = "printed pp. 397-399 hold the exposition of 4:4-7; OCR physical lines 38407-42832"
 basis = "The retained volume OCR (book-ocr-2b7b11dc) prints the title, the prologue and chapters 1-4, ending at the Colossians title. Segment segment.thomas-aquinas.super-philippenses.dessain-volume-2-1857.philippians-4-4-7-checked-text bounds the part that was read."
+
+[[containers.constituents]]
+author = "Thomas Aquinas"
+title = "Super Epistolam B. Pauli ad Colossenses lectura"
+work_id = "work.thomas-aquinas.super-colossenses"
+whole = true
+locator = "Marietti Turin 1929, volume II, printed pp. 113–145, PDF pp. 121–153. Prologue and 15 lectiones; the separate Thessalonians commentary begins on p. 146."
+basis = "The full seventh Turin 1929 edition was hashed from the institutional facsimile and its Colossians constituent checked against its actual opening, closing, and all 68 editorial paragraph groups. This edition preserves the explanation at 3:12–15a missing from the separately held 1857 Dessain impression. artifact.thomas-aquinas.in-omnes-pauli-epistolas-commentaria.1929-marietti-volume-2.ia-facsimile-cf159807."
 
 [[containers]]
 id = "work.bonaventure.opera-omnia-quaracchi"
