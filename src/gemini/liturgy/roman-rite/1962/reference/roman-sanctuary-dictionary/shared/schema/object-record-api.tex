@@ -1,0 +1,64 @@
+% Generated-record API for Gemini's 1962 Roman Sanctuary Pictorial Dictionary.
+% Stores structured data hooks emitted by tools/render-sanctuary-dictionary.
+\makeatletter
+
+\newcommand{\RSDClearObjectRecord}{%
+  \def\RSDObjectID{}%
+  \def\RSDPreferredEnglishName{}%
+  \def\RSDLatinHeadword{}%
+  \def\RSDAlternateEnglishNames{}%
+  \def\RSDAlternateLatinNames{}%
+  \def\RSDCategories{}%
+  \def\RSDPeriods{}%
+  \def\RSDStatuses{}%
+  \def\RSDCeremonies{}%
+  \def\RSDPresenceLocations{}%
+  \def\RSDPresenceContexts{}%
+  \def\RSDOrdinaryHandlers{}%
+  \def\RSDServerRelation{}%
+  \def\RSDConfusableWith{}%
+  \def\RSDRelatedObjects{}%
+  \def\RSDPronunciationKey{}%
+}
+
+\newcommand{\RSDObjectRecord}[3]{%
+  \RSDClearObjectRecord
+  \def\RSDObjectID{#1}%
+  \def\RSDPreferredEnglishName{#2}%
+  \def\RSDLatinHeadword{#3}%
+}
+\newcommand{\RSDObjectAliases}[2]{%
+  \def\RSDAlternateEnglishNames{#1}%
+  \def\RSDAlternateLatinNames{#2}%
+}
+\newcommand{\RSDObjectClassification}[4]{%
+  \def\RSDCategories{#1}%
+  \def\RSDPeriods{#2}%
+  \def\RSDStatuses{#3}%
+  \def\RSDCeremonies{#4}%
+}
+\newcommand{\RSDObjectPresence}[2]{%
+  \def\RSDPresenceLocations{#1}%
+  \def\RSDPresenceContexts{#2}%
+}
+\newcommand{\RSDObjectHandling}[2]{%
+  \def\RSDOrdinaryHandlers{#1}%
+  \def\RSDServerRelation{#2}%
+}
+\newcommand{\RSDObjectRelations}[2]{%
+  \def\RSDConfusableWith{#1}%
+  \def\RSDRelatedObjects{#2}%
+}
+\newcommand{\RSDObjectPronunciationKey}[1]{%
+  \def\RSDPronunciationKey{#1}%
+}
+
+\providecommand{\RSDClaim}[6]{}
+\providecommand{\RSDVariant}[7]{}
+\providecommand{\RSDSourceBinding}[6]{}
+\providecommand{\RSDArtwork}[8]{}
+\providecommand{\RSDAudienceNote}[4]{}
+\providecommand{\RSDEndObjectRecord}{}
+
+\RSDClearObjectRecord
+\makeatother

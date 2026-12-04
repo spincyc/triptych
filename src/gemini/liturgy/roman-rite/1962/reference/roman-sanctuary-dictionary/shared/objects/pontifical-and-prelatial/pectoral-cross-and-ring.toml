@@ -1,0 +1,115 @@
+schema_version = 1
+id = "obj-pectoral-cross-and-ring"
+workflow_state = "publication-ready"
+presentation_mode = "illustrated"
+preferred_english_name = "Pectoral Cross and Episcopal Ring"
+latin_headword = "Crux pectoralis et annulus episcopalis"
+alternate_english_names = ["Bishop's cross and ring"]
+alternate_latin_names = ["Crux pectoralis", "Annulus"]
+sort_name = "03 Pectoral Cross and Episcopal Ring"
+categories = ["pontifical-and-prelatial"]
+periods = ["roman-1962-horizon"]
+statuses = ["universal-roman"]
+ceremonies = ["low-mass", "missa-cantata", "solemn-mass", "pontifical-mass", "requiem-mass"]
+related_objects = ["obj-pontifical-gloves", "obj-stole", "obj-mitre"]
+
+[presence]
+locations = ["Worn on the bishop's chest over the alb (cross) and on the fourth finger of the right hand (ring)"]
+contexts = ["Permanent personal insignia of episcopal consecration worn at both Low and Pontifical Mass"]
+composition_ids = ["plt-12-pontifical-insignia"]
+local_variability = "possible"
+
+[handling]
+ordinary_handlers = ["bishop", "deacon"]
+server_relation = "recognizes-only"
+warnings = ["Never handle the bishop's personal ring or pectoral cross except when specifically assigned to place or remove the large pontifical ring over his gloves."]
+
+[audience_relevance]
+altar_server = "exclude"
+sacristan = "exclude"
+mc_trainer = "useful"
+general_reader = "required"
+pontifical = "required"
+
+[[claims]]
+id = "clm-pectoral-cross-and-ring-01-identity"
+kind = "identity"
+text = "The precious metal cross suspended over the bishop's breast on a braided cord or chain, paired with the heavy cabochon-set episcopal ring worn on the ring finger of his right hand (lower right)."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-ce-ring", "src-pont-ring"]
+as_of = 1962-06-23
+
+[[claims]]
+id = "clm-pectoral-cross-and-ring-02-appearance"
+kind = "appearance"
+text = "A hollow or solid gold Latin cross (often housing a relic) hung on a green-and-gold cord over the alb, accompanied by a large gold ring set with a smooth gemstone sized to fit over the pontifical gloves."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-braun-ring"]
+as_of = 1962-06-23
+
+[[claims]]
+id = "clm-pectoral-cross-and-ring-03-liturgical-use"
+kind = "liturgical-use"
+text = "The bishop wears the pectoral cross beneath the chasuble (causing his stole to hang uncrossed) and removes his ordinary ring before putting on the pontifical gloves, over which the deacon slips the larger pontifical ring until the Offertory."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-ce-ring"]
+as_of = 1962-06-23
+
+[[claims]]
+id = "clm-pectoral-cross-and-ring-04-ceremonial-presence"
+kind = "ceremonial-presence"
+text = "Constant personal insignia of bishops, abbots, and privileged prelates at every liturgical function."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-ce-ring", "src-pont-ring"]
+as_of = 1962-06-23
+
+[[claims]]
+id = "clm-pectoral-cross-and-ring-05-symbolism"
+kind = "symbolism"
+text = "In the Roman Pontifical the ring seals the bishop's fidelity as spouse of his local Church, and the cross keeps the Passion continually over his heart."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-pont-ring"]
+as_of = 1962-06-23
+
+[[sources]]
+id = "src-ce-ring"
+binding = "passage.catholic-church.caeremoniale-episcoporum.marietti-third-after-typical-1948.book-2.chapter-8.pontifical-vesting"
+locus = "Caeremoniale Episcoporum II, c. 8, nn. 11, 19"
+role = "ceremonial-book"
+verification_state = "claim-verified"
+checked_on = 2026-12-03
+
+[[sources]]
+id = "src-pont-ring"
+binding = "edition.catholic-church.pontificale-romanum.latin-leo-xiii-1895"
+locus = "De consecratione electi in episcopum"
+role = "governing-liturgical-book"
+verification_state = "claim-verified"
+checked_on = 2026-12-03
+
+[[sources]]
+id = "src-braun-ring"
+binding = "edition.joseph-braun.die-liturgische-gewandung.herder-1907"
+locus = "ch. IV (Brustkreuz und Ring)"
+role = "specialist-secondary"
+verification_state = "claim-verified"
+checked_on = 2026-12-03
+
+[[artwork]]
+id = "art-12-pontifical-insignia"
+view = "comparison"
+asset = "shared/artwork/graphite/rsd-art-12-pontifical-insignia.png"
+review_state = "approved"
+depicts = ["obj-mitre", "obj-crosier", "obj-pectoral-cross-and-ring"]
+scale_mode = "not-to-common-scale"
+render_owner = "obj-mitre"
+
+[[audience_note]]
+audience = "pontifical"
+text = "When the bishop removes his gloves before the Offertory Lavabo, have a small silver tray ready on the credence to hold the gloves and pontifical ring while his ordinary ring is restored."
+claim_ids = ["clm-pectoral-cross-and-ring-03-liturgical-use"]
+
+[[audience_note]]
+audience = "general-reader"
+text = "Worn even in ordinary prelatial dress, the pectoral cross over the heart and the ring on the right fourth finger mark the bishop's union with his diocese."
+claim_ids = ["clm-pectoral-cross-and-ring-03-liturgical-use"]

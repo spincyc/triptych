@@ -1,6 +1,171 @@
 schema_version = 1
 
 [[deliverables]]
+id = "claude-showcase-publications-2026-12-03"
+owner = "PROJECT-WORK.md"
+promise = "Rewrite the Claude Creature Before God trilogy, its two companion essays and the life of Saint Thomas Aquinas; write new Claude studies of the prayers of the 1962 Missal and of the virtues; and give the Claude angelology treatise a multi-page web edition, on the workspace branch; then, as asked on 2026-12-04, reconcile the work with main and push it."
+state = "complete"
+
+  [[deliverables.requirements]]
+  id = "claude-showcase-creature-trilogy"
+  criterion = "The three Claude parts of The Creature Before God are rewritten from sources read at their loci, pass an independent blind cold review after remediation, and pass their schema, source and reader-edition gates."
+  status = "pass"
+  evidence = [
+    "PROJECT-WORK.md",
+    "src/claude/articles/faith/ontological-vertigo/research/cold-review.md",
+    "src/claude/articles/faith/the-due-return/research/cold-review.md",
+    "src/claude/articles/faith/at-the-end-of-every-why/research/cold-review.md",
+  ]
+
+  [[deliverables.requirements]]
+  id = "claude-showcase-creature-companions"
+  criterion = "Against the Instrumentalists and In Defense of the Particular are rewritten to the same standard and pass an independent blind cold review and the same gates."
+  status = "pass"
+  evidence = [
+    "PROJECT-WORK.md",
+    "src/claude/articles/faith/against-the-instrumentalists/research/cold-review.md",
+    "src/claude/articles/faith/in-defense-of-the-particular/research/cold-review.md",
+  ]
+
+  [[deliverables.requirements]]
+  id = "claude-showcase-missal-prayers"
+  criterion = "articles/faith/what-the-church-asks studies the orations of the 1962 Missal across the year from the tracked Latin text, with every count reproducible from a recorded method, and passes an independent blind cold review and the same gates."
+  status = "pass"
+  evidence = [
+    "PROJECT-WORK.md",
+    "src/claude/articles/faith/what-the-church-asks/research/cold-review.md",
+  ]
+
+  [[deliverables.requirements]]
+  id = "claude-showcase-angels-web"
+  criterion = "theology/angelology has a multi-page web edition within the site's per-page ceiling, linked from library/faith.md, with tests for the multi-page behavior."
+  status = "waived"
+  evidence = ["PROJECT-WORK.md"]
+  waiver_reason = "The requirement rested on a stale record. The treatise already has a live single-page reader, which the maintainer decided not to split; the requirement below replaces this one."
+  waiver_authority = "Maintainer decision of 2026-11-04 on conditional publications, recorded in commit 75cc9053cf and guidance/web-editions.md."
+
+  [[deliverables.requirements]]
+  id = "claude-showcase-angels-reader-link"
+  criterion = "library/faith.md links the published web reader of the Claude angelology treatise."
+  status = "pass"
+  evidence = ["library/faith.md"]
+  check = "contains"
+  path = "library/faith.md"
+  needle = "[Read](../web/claude/theology/angelology.html)"
+
+  [[deliverables.requirements]]
+  id = "claude-showcase-aquinas-life"
+  criterion = "biographies/saint-thomas-aquinas is rewritten under the biographies profile and passes an independent blind cold review and the same gates."
+  status = "pass"
+  evidence = [
+    "PROJECT-WORK.md",
+    "src/claude/biographies/saint-thomas-aquinas/research/cold-review.md",
+  ]
+
+  [[deliverables.requirements]]
+  id = "claude-showcase-virtues"
+  criterion = "theology/virtues exists for Claude with the records its profile requires, covers the controlling inventory, and passes an independent blind cold review and the same gates."
+  status = "pass"
+  evidence = [
+    "PROJECT-WORK.md",
+    "src/claude/theology/virtues/research/cold-review-1.md",
+    "src/claude/theology/virtues/research/cold-review-2.md",
+    "src/claude/theology/virtues/research/cold-review-3.md",
+    "src/claude/theology/virtues/research/cold-review-4.md",
+    "src/claude/theology/virtues/research/cold-review-5.md",
+    "src/claude/theology/virtues/research/cold-review-6.md",
+    "src/claude/theology/virtues/research/cold-review-7.md",
+  ]
+
+  [[deliverables.requirements]]
+  id = "claude-showcase-main-and-pages"
+  criterion = "The validated work reaches origin/main after the deploy gates pass locally, the Pages run (build, print-compile and deploy) succeeds, and the live reader routes match the local site build."
+  status = "pass"
+  evidence = ["PROJECT-WORK.md"]
+
+[[deliverables]]
+id = "claude-pc-s03-advent-year-b-2026-12-13"
+owner = "PROJECT-WORK.md"
+promise = "Complete the Claude U.S. postconciliar Third Sunday of Advent, Year B (pc-s03) proper-study workflow for Sunday 13 December 2026: produce the expansive study, concise study and homily with independent cold reviews and their web readers, publish to main and verify the deployment."
+state = "complete"
+
+  [[deliverables.requirements]]
+  id = "claude-pc-s03-authorized"
+  criterion = "The production plan records the maintainer's one-provider authorization for the exact Claude pc-s03 identity."
+  status = "pass"
+  evidence = ["guidance/liturgy/propers-production-plan.md"]
+  check = "contains"
+  path = "guidance/liturgy/propers-production-plan.md"
+  needle = "- Authorized 2026-12-03: provider `claude`, identity `liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b`."
+
+  [[deliverables.requirements]]
+  id = "claude-pc-s03-native-acceptance"
+  criterion = "A real proper-study version-20 run for provider claude, identity liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b, date 2026-12-13, audience adult parish assembly, reaches ACCEPTED with every required fresh cold review, and its results are archived in the leaf with a cycles record."
+  status = "pass"
+  evidence = ["PROJECT-WORK.md", "workflows/reviews/claude-pc-s03-production-2026-12-03/CYCLES.md", "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b/evaluations/proper-study-results/6ebc2e3cd4749e63/record.md"]
+
+  [[deliverables.requirements]]
+  id = "claude-pc-s03-reviewed-publications"
+  criterion = "The expansive study, concise study and homily sources pass their gates and reviews; the web reader conversion is reviewed and current; the catalog, inventories and release records are current and the publication gates pass."
+  status = "pass"
+  evidence = ["PROJECT-WORK.md"]
+
+  [[deliverables.requirements]]
+  id = "claude-pc-s03-main-and-pages"
+  criterion = "The validated work reaches origin/main after the deploy gates pass locally, the Pages run (build, print-compile and deploy) succeeds, and the live reader routes match the local site build."
+  status = "pass"
+  evidence = ["PROJECT-WORK.md"]
+
+[[deliverables]]
+id = "gemini-wave-4-showcase-and-cleopas-2026-12-03"
+owner = "PROJECT-WORK.md"
+promise = "Independently author, blind-reader cold-review, remediate, sign off, verify under pinned wasmtex native print, and integrate on feature/triptych/docs and origin/main all six Gemini Wave 4 showcase lanes (14 publications) plus the original Gemini Scripture study Cleopas, Emmaus, and the Two Josephs (15 new publications total, taking Gemini from 41 to 56 publications), refreshing catalogs, release records, Gemini source inventories, browser products, release bindings, and corpus indexes with all local deployment gates passing."
+state = "complete"
+
+  [[deliverables.requirements]]
+  id = "gemini-w4-cold-reviewed-publications"
+  criterion = "All 15 new Gemini Wave 4 publications across 10 lanes (The Virtues, Postconciliar Christmas Time, Our Lady of Guadalupe, Two Missals One Sacrifice, 6 editions of the 1962 Roman Sanctuary Pictorial Dictionary, Catholic Exorcism CE-01, Bread from Heaven, Cleopas Emmaus and the Two Josephs, Saint John Chrysostom, and Saint John of Damascus) pass independent blind-reader cold review, remediation sign-off, schema, preflight, and web-edition checks with tracked research/cold-review.md records."
+  status = "pass"
+  check = "path_exists"
+  evidence = [
+    "src/gemini/theology/virtues/research/cold-review.md",
+    "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/christmas/research/cold-review.md",
+    "src/gemini/theology/mariology/guadalupe/research/cold-review.md",
+    "src/gemini/liturgy/roman-rite/comparative/two-missals-one-sacrifice/research/cold-review.md",
+    "src/gemini/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/research/cold-review.md",
+    "src/gemini/history/catholic-exorcism/01-history-and-current-practice/research/cold-review.md",
+    "src/gemini/articles/scripture/john-6-bread-from-heaven/research/cold-review.md",
+    "src/gemini/articles/scripture/cleopas-emmaus-and-the-two-josephs/research/cold-review.md",
+    "src/gemini/biographies/saint-john-chrysostom/research/cold-review.md",
+    "src/gemini/biographies/saint-john-of-damascus/research/cold-review.md",
+  ]
+
+  [[deliverables.requirements]]
+  id = "gemini-w4-catalogs-and-release-records"
+  criterion = "All 15 new Gemini publications are registered in release/publications/gemini/, linked across all seven library shelves and guidance/biography-production-plan.md, and recorded in Gemini source inventories (56 publications)."
+  status = "pass"
+  check = "path_exists"
+  evidence = [
+    "library/faith.md",
+    "library/novus-ordo-liturgy.md",
+    "library/mariology.md",
+    "library/traditional-latin-mass.md",
+    "library/catholic-exorcism.md",
+    "library/scripture.md",
+    "library/biographies.md",
+    "guidance/biography-production-plan.md",
+    "src/sources/inventories/gemini-publications-v1.toml",
+    "src/sources/inventories/gemini-classification-review-v1.toml",
+    "release/publications/gemini/articles/scripture/cleopas-emmaus-and-the-two-josephs.json",
+  ]
+
+  [[deliverables.requirements]]
+  id = "gemini-w4-native-print-and-deploy-gates"
+  criterion = "All 15 new editions compile cleanly under pinned wasmtex native-print-compile (349 pages, 0 failures), and local deployment gates (check-corpus-index, check-release-bindings, check-deployment-sources, public-site, public-alpha verify --deployment-target github-pages, check-promised-deliverables) pass before pushing to origin/main."
+  status = "pass"
+  evidence = ["PROJECT-WORK.md", "release/public-alpha.json"]
+
+[[deliverables]]
 id = "whole-bible-catena-collection"
 owner = "src/sources/commentary/README.md"
 promise = "Collect complete eligible commentary works for the 73-book Catholic Bible, account for every natural unit, cross-index the passages explained and verify the resulting reader holdings, proceeding book by book across local commits."
@@ -4032,7 +4197,7 @@ state = "complete"
 id = "claude-angelology-2026-09-29"
 owner = "PROJECT-WORK.md"
 promise = "Produce the Claude reference `theology/angelology`: a document on the angels following the systematic teaching of Aquinas (ST I qq. 50-64 and 106-114), with a chapter-by-chapter exposition of the Celestial Hierarchy, an expanded patristic, magisterial, liturgical, and school corpus, and ample appendices of tables and hierarchies; carried through the full pipeline to a reviewed PDF, web edition, catalog row, and release record, with incremental commits pushed to feature/droid/theology/angelology. On 2026-09-30 the maintainer added a declarative voice at each degree of determination, an expansive patristic account as an authentic Catholic treatise, and research into continuity between the Fathers and pre-Christian writings."
-state = "in_progress"
+state = "complete"
 
   [[deliverables.requirements]]
   id = "angelology-profile"
@@ -4097,7 +4262,7 @@ state = "in_progress"
   [[deliverables.requirements]]
   id = "angelology-web-catalog-release"
   criterion = "The reviewed web edition is declared in src/claude/theology/angelology/web-edition.toml (built from canonical TeX at site build since 2026-11-04), library/faith.md carries the catalog row, and release/publications/claude/theology/angelology.json exists."
-  status = "blocked"
+  status = "pass"
   evidence = ["src/claude/theology/angelology/web-edition.toml", "src/claude/theology/angelology/research/production-review.md"]
 
   [[deliverables.requirements]]

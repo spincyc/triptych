@@ -1,0 +1,15 @@
+% Leaf-local preamble: the macros this study alone uses. The document type
+% named in publication.toml [document] owns the skeleton.
+
+\usepackage{pdflscape}
+
+\makeatletter\renewcommand*\l@subsection{\@dottedtocline{2}{1.5em}{2.8em}}\makeatother
+
+% Greek is given in italic transliteration; the source fonts carry no Greek.
+\newcommand{\gk}[1]{\textit{#1}}
+\newcommand{\ST}[1]{\emph{ST}~#1}
+
+% The summary that closes the treatment of every counted virtue. The reference
+% profile fixes the names of its fields. An opposition is left out where the
+% sources name none.
+\newcommand{\virtuefield}[2]{\textbf{#1:} #2\par}

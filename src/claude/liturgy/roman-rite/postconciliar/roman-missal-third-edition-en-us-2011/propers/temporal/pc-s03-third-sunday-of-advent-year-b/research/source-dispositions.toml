@@ -1,0 +1,1614 @@
+# Reusable-source dispositions for this leaf's research bindings
+# (proper-study-source-dispositions-v1). Each binding in
+# research/source-bindings.toml has one or more rows, pinned to the binding's
+# digest and to its source's reviewed fingerprint. Written on 2026-12-03 by the
+# source-registration stage (iteration 0) of proper-study run 6ebc2e3cd4749e63,
+# corrected by its research stage (iteration 1) after the cold review, and
+# extended by its source-registration stage (iteration 1).
+#
+# admitted        each passage named is verified and has a canonical Scripture
+#                 edge in src/sources/commentary/fragment-loci.yaml
+# deferred        read here, but not yet admissible to the Catena;
+#                 missing_criteria says what is still needed
+# not-commentary  Bible text, liturgical text or law, calendar, sacramentary,
+#                 source study
+# lead            a catalog-only binding that was not read
+#
+# Missing criteria used below:
+#   author-standing           the author-standing registry does not resolve the
+#                             author named by the work record
+#   canonical-scripture-edge  no canonical edge can yet be proposed
+#   natural-excerpt-boundary  the excerpt's natural extent is not fixed
+#   passage-record            no passage record holds the excerpt
+#   quoted-text-attribution   part of the comment is another author's
+#   scripture-extent          the Scripture the source expounds is unresolved;
+#                             none is inferred from this leaf
+#   tracked-text-controller   the text read is not kept in the repository, and a
+#                             passage text needs a tracked controller
+#   verified-transcription    read in OCR; no checked transcription exists
+#   work-locus-grammar        the work record's locus_pattern cannot express the
+#                             locus read
+#
+# Scripture extents are in canonical Vulgate numbering.
+
+schema = 1
+contract = "proper-study-source-dispositions-v1"
+document = "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b"
+numbering = "vulgate"
+
+[[sources]]
+id = "douay-isaiah"
+binding_index = 1
+binding_sha256 = "5884e545ea76a862812e0506066f0b62c03f555737354065ee6dc1a2f23659ca"
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-27-isaias-7c9a1228"
+source_fingerprint = "sha256:41639d5457be3a0a6446fe59d3c59c7561aacfef7bc43089f650a7353452bbf8"
+locus = "Isaiah 35:1-10; 61:1-11; 62:1-5"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Bible text. It fixes wording and verse boundaries and makes no comment."
+
+[[sources]]
+id = "douay-luke"
+binding_index = 2
+binding_sha256 = "450269e8ddd7410e4b543387665374a623e7b5d13809b64eb957734b30b7c91a"
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-49-luke-d8269c33"
+source_fingerprint = "sha256:b6acab91674d3bbe04726da30c835175a133104d3db53fcf3f8e45b1d5b4ba6e"
+locus = "Luke 1:39-56; 4:14-30"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Bible text. It fixes wording and verse boundaries and makes no comment."
+
+[[sources]]
+id = "douay-john"
+binding_index = 3
+binding_sha256 = "15433f288af91736c979d7c298b33aa484ad14c8546f1750db8032522aecfc16"
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-50-john-27b8f3ed"
+source_fingerprint = "sha256:4498ea55e49e3577649969ed0bcf456423b8aec2f9edda55586c37190dfe77a4"
+locus = "John 1:1-37; 3:25-30; 12:31"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Bible text. It fixes wording and verse boundaries and makes no comment."
+
+[[sources]]
+id = "douay-philippians"
+binding_index = 4
+binding_sha256 = "170d5aa776cef83234df9eda8961b0bda2082c85ddc157b86d843703b5b95c75"
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-57-philippians-4ff760a7"
+source_fingerprint = "sha256:54e63d9ca96234397f0c14d3931dc07c142fc0ee3372786d16091c899ccc0632"
+locus = "Philippians 4:4-9"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Bible text. It fixes wording and verse boundaries and makes no comment."
+
+[[sources]]
+id = "douay-1-thessalonians"
+binding_index = 5
+binding_sha256 = "8f6c6d03b22c6957157169fdd8ee45aa7a66e93980fa143fc905e9e67d9189f2"
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-59-1-thessalonians-bb539aec"
+source_fingerprint = "sha256:b4f496f1e9861b8f0047384d8644aca309128704d4d819ae3d52b9600955a61f"
+locus = "1 Thessalonians 5:1-28"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Bible text. It fixes wording and verse boundaries and makes no comment."
+
+[[sources]]
+id = "clementine-isaiah"
+binding_index = 6
+binding_sha256 = "08d8ef384d144b0220241fb4c2ef4194ccb0c8d9c6b74193b3e3420c234ead1d"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-27-isaias-0eb1c68d"
+source_fingerprint = "sha256:c8ebe298666fd689c0132d046e7f8fa2dfd6c20878929f328179eceec44e8ef5"
+locus = "Isaiah 35:3-5; 61:1-11"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Bible text. It fixes wording and verse boundaries and makes no comment."
+
+[[sources]]
+id = "clementine-luke"
+binding_index = 7
+binding_sha256 = "545fb4d9cb7322ccd4f8fcf0c5ad982174e649732edbcb20afca0bda850f95d3"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-49-luke-28ae5d9a"
+source_fingerprint = "sha256:c5eb7131bf4e265eeb034ea4bcbceb09f8cddff2c696746f2b4545321b823993"
+locus = "Luke 1:46-56; 4:17-21"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Bible text. It fixes wording and verse boundaries and makes no comment."
+
+[[sources]]
+id = "clementine-john"
+binding_index = 8
+binding_sha256 = "b76f69cb8f5f8eacf007b19cdc7e3cafbbbf1d6e1ede696f37e4c6b0bc2448da"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-50-john-1542486b"
+source_fingerprint = "sha256:c270c6a7cd8dcc3b81e1a00becf4d7749677c846e7c0f8abfa315e1b11bf210d"
+locus = "John 1:5-29"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Bible text. It fixes wording and verse boundaries and makes no comment."
+
+[[sources]]
+id = "clementine-philippians"
+binding_index = 9
+binding_sha256 = "7088d537447da38d8cb1f0d3bd041672c01c3111fa4830b0525892b11c1d25ce"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-57-philippians-6a713d52"
+source_fingerprint = "sha256:1fc788bbf3dabb568234efb74b3bd8af99bc07194b569682aa582748f2e47168"
+locus = "Philippians 4:4-7"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Bible text. It fixes wording and verse boundaries and makes no comment."
+
+[[sources]]
+id = "clementine-1-thessalonians"
+binding_index = 10
+binding_sha256 = "8165a8f3e2d77a3925b6d49133229b2bac166b41b56258f6a8428e961d19cca1"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-59-1-thessalonians-d9f2bcea"
+source_fingerprint = "sha256:63f2390fac4a914ca715793f350af5a3465541fb51221869c18d8417916cd164"
+locus = "1 Thessalonians 5:14-25"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Bible text. It fixes wording and verse boundaries and makes no comment."
+
+[[sources]]
+id = "kjv-luke"
+binding_index = 11
+binding_sha256 = "57ee9ab67841ac735442b528bed9bc901037eb2254f1d6080fe872a74408ebe9"
+source_id = "artifact.church-of-england.king-james-version.ebible-engkjv.verse-text-56-luke-d197600a"
+source_fingerprint = "sha256:8f0e09a24d36b520478242622fbea2720b59a5894ed160039dce9eb871095a0f"
+locus = "Luke 1:46-56; 4:17-21"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Bible text. It fixes wording and verse boundaries and makes no comment."
+
+[[sources]]
+id = "kjv-john"
+binding_index = 12
+binding_sha256 = "ab9bea9e9d2d86462f9664e413d4e79090ecf6fae7f099d3148d7dc2a77a9651"
+source_id = "artifact.church-of-england.king-james-version.ebible-engkjv.verse-text-57-john-dcd7631a"
+source_fingerprint = "sha256:6a16ef47a0f4a8a474847b72fad34a9fa8f4613fa4d845312b808cb4fa3d8fb1"
+locus = "John 1:5-29"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Bible text. It fixes wording and verse boundaries and makes no comment."
+
+[[sources]]
+id = "nova-vulgata-isaiah"
+binding_index = 13
+binding_sha256 = "83423744c10a746890367ef5efcf45652910dfe9de26e3e1a032226ead41459e"
+source_id = "artifact.catholic-church.nova-vulgata.vatican-official-web.liber-isaiae-9c9c78c4"
+source_fingerprint = "sha256:7474801b08df997852f5b4e259bb9bde5ca768542176bebac839ced9b61c78bc"
+locus = "Isaiah 35:4-7; 61:1-62:8"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Bible text. It fixes wording and verse boundaries and makes no comment."
+
+[[sources]]
+id = "nova-vulgata-luke"
+binding_index = 14
+binding_sha256 = "e5b4df83bb8d24d2bd78abb294439a5aeaa0870ebd0316737dda415a9102678d"
+source_id = "artifact.catholic-church.nova-vulgata.vatican-official-web.evangelium-secundum-lucam-e87c89af"
+source_fingerprint = "sha256:858c73da6f5bf5955bd4d37b71ee5f833d56bec82a5542eca489c4e6fe65fd96"
+locus = "Luke 1:46-56; 4:18-22"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Bible text. It fixes wording and verse boundaries and makes no comment."
+
+[[sources]]
+id = "missale-romanum-2002"
+binding_index = 15
+binding_sha256 = "8ccd897a35e424d205bde3ea24bc7ad8157c147c529543dd6336c49601c13549"
+source_id = "artifact.catholic-church.missale-romanum.vatican-typica-tertia-2002.secondary-digital-pdf-0b458944"
+source_fingerprint = "sha256:1cb25c1744f5977f70958c52c1b0cd3ee4aa100bdf216e36ae0da42b092fbce4"
+locus = "Pp. 52, 64-65, 67-68, 70-71, 81, 92-93, 98-99, 102, 311-312 and 370-371"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Latin formulary of the Sunday, the Advent Prefaces and blessing, the colour rule and the calendar norms. The wording agrees with the shared owner."
+
+[[sources]]
+id = "ordo-lectionum-1981"
+binding_index = 16
+binding_sha256 = "9acf261baf27d7cbfd58960f54919a0fd8989e3a38da965b2c2b51d892bdd38b"
+source_id = "artifact.catholic-church.ordo-lectionum-missae.latin-editio-typica-altera-1981.internet-archive-scan-pdf-ed4bc14e"
+source_fingerprint = "sha256:2296f2ff27bc0f11a41b7dcd2fdc09291f317bb57991d7e0dad0c08f7e7d206e"
+locus = "Nos. 7 and 8; Praenotanda 66-68, 93-94, 119 and 123; nos. 173-174"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The Lectionary appointment for Year B and the rules for choosing the Advent readings."
+
+[[sources]]
+id = "usccb-calendar-2027"
+binding_index = 17
+binding_sha256 = "dfbbd79682cc6726726e1c942f28ace50690a00b65c1d9ec9f8706599f36e5b8"
+source_id = "artifact.united-states-conference-of-catholic-bishops.liturgical-calendar-dioceses-united-states.2027.usccb-pdf-d7997b57"
+source_fingerprint = "sha256:5968dc15a47039738f00ffdf0b412a94d165d0de22650fbe8bbf4327f4490fdc"
+locus = "Printed p. 12"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "National calendar. Its entry for the day is the passage in binding 111."
+
+[[sources]]
+id = "usccb-calendar-2026"
+binding_index = 18
+binding_sha256 = "64aad6b980989e389cdaa9155ea5bd100b1581b0d29d33c6762e48ad46e57196"
+source_id = "artifact.united-states-conference-of-catholic-bishops.liturgical-calendar-dioceses-united-states.2026.usccb-pdf-4bd9add0"
+source_fingerprint = "sha256:6b03a6d576295053daafb5d76c438d24b48393994e5795a1b2aad2a8dd0340c0"
+locus = "Printed p. 46"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "National calendar. Its entry for the day is the passage in binding 112."
+
+[[sources]]
+id = "girm-ii-capture"
+binding_index = 19
+binding_sha256 = "92e7378694f0d3236bc555017c4002bdbea4d6ad5fcbbb5ce7d9bc0baa572052"
+source_id = "artifact.catholic-church.institutio-generalis-missalis-romani.english-us-2011-emended-2021.usccb-chapter-ii-wayback-2026-10-15-b6bc5b79"
+source_fingerprint = "sha256:eb396fc25dcbf8037b0c03a666f014687759ad37558268f963a4e9b567a50d11"
+locus = "Nos. 48, 51, 53, 61, 62, 66, 68, 74, 87"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Liturgical law, in an earlier capture. Apart from site menus and one line break its text is that of the state read."
+
+[[sources]]
+id = "girm-vii-capture"
+binding_index = 20
+binding_sha256 = "2a7576ed0985c9fe2fed202e330c0dd5761102194a8afa2c35ae3a73453fba4a"
+source_id = "artifact.catholic-church.institutio-generalis-missalis-romani.english-us-2011-emended-2021.usccb-chapter-vii-wayback-2026-06-13-e973bb8f"
+source_fingerprint = "sha256:d11e83592cd09bff2a5201e07275bfc8c7c6f983c6d0ed7525ac9d15659a9ab6"
+locus = "No. 365"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Liturgical law, in an earlier capture. Apart from site menus and one line break its text is that of the state read."
+
+[[sources]]
+id = "girm-viii-capture"
+binding_index = 21
+binding_sha256 = "bbc61d89df2e6f8003b0bf536a0a2d67e7566f10eca7a8740d13440a8598ba86"
+source_id = "artifact.catholic-church.institutio-generalis-missalis-romani.english-us-2011-emended-2021.usccb-chapter-viii-wayback-2026-06-18-dbdf98d9"
+source_fingerprint = "sha256:6a1dbfe7a21b7cc79cf19d3847735f71b56961fbcdb866daf707244a835b8a0b"
+locus = "Nos. 372, 374"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Liturgical law, in an earlier capture. Apart from site menus and one line break its text is that of the state read."
+
+[[sources]]
+id = "notitiae-44-emendations"
+binding_index = 22
+binding_sha256 = "d4f57a3e7f84ff3b618433e8c6bc2583d812290242172f59c85101a3d9ba2583"
+source_id = "artifact.holy-see.notitiae.volume-44-numbers-503-504-2008.official-pdf-74c8d174"
+source_fingerprint = "sha256:7aef8dc5b395801039529b65229dbc9b4cbe2dbf48ebf23452814b18af135031"
+locus = "Journal p. 369 (physical p. 51)"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Official list of changes in the 2008 reprint. It has none for this Sunday’s formulary."
+
+[[sources]]
+id = "icel-antiphonary-2010"
+binding_index = 23
+binding_sha256 = "6107a47c8869cd500860ab58d92f119cf2259e0cd3153bc474ec6d2cc497941d"
+source_id = "artifact.catholic-church.missale-romanum.2010-english-icel-antiphonary.antiphonary-pdf"
+source_fingerprint = "sha256:3a0fc506c0d80243812d8c3fb34c5702b522cfe41a7cd70d4ab88948f44a4df5"
+locus = "Printed p. 7"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Approved antiphons, used to identify them. No English is copied."
+
+[[sources]]
+id = "usccb-readings-page-2-december"
+binding_index = 24
+binding_sha256 = "ca542afb70d6054d18843bf453a247660607f202ef3eacd1c78c9db860f6357d"
+source_id = "artifact.united-states-conference-of-catholic-bishops.daily-readings.2026-12-02-page-for-2026-12-13.lectionary-8-74491114"
+locus = "Whole page"
+relationship = "lead"
+disposition = "lead"
+reason = "An earlier delivery of the readings page. Its bytes are not held and were not read, so it is not known how it differs from the delivery read (binding 110)."
+
+[[sources]]
+id = "veronense-offerings-passage"
+binding_index = 25
+binding_sha256 = "ec26bf76571ad4d7df055998307f508acdb59b65e143911858e755d578eac985"
+source_id = "passage.catholic-church.sacramentarium-veronense.feltoe-1896.gap-campaign-20261114-advent-christmas-advent-3-main-prayer-over-the-offerings"
+source_fingerprint = "sha256:235dee8f93b4e061b90cfc85fb347b7dab64544d02896a61d44e73b3f7790643"
+locus = "Feltoe 1896, p. 112"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The Veronense prayer that the Missal uses as its Prayer over the Offerings."
+
+[[sources]]
+id = "veronense-offerings-text"
+binding_index = 26
+binding_sha256 = "e0a3af066736f5ecc3c67d54fe4152b55764dd762dd2a01cbc967b91adb691c3"
+source_id = "artifact.catholic-church.sacramentarium-veronense.feltoe-1896.gap-campaign-20261114-advent-christmas-latin"
+source_fingerprint = "sha256:21c7abbf5e955e1a55c1650bb3c326fd28b161acc375b6918d2459e958a29af0"
+locus = "Feltoe 1896, p. 112"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The checked text in which the same prayer was read."
+
+[[sources]]
+id = "gelasianum-wilson-1894"
+binding_index = 27
+binding_sha256 = "5bed8118a7bfe19e7926a79f06411a99c56f2b5fd7678ae6c943e42b82d69de8"
+source_id = "artifact.catholic-church.sacramentarium-gelasianum-vetus.wilson-1894.historical-book-ocr-e4500b54"
+source_fingerprint = "sha256:2d64972c72d09c7bfef6a319f05023a9752ba6eb5a5da0a57c90829339f3f5b2"
+locus = "Pp. 51 and 218"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Early forms of the Prayer after Communion and the Prayer over the Offerings. A search for Preface I found nothing."
+
+[[sources]]
+id = "hadrianum-wilson-1915"
+binding_index = 28
+binding_sha256 = "d5efcb904eb981dc0da3181a6478edc1d4803c552ec480414dc60abb20cb2011"
+source_id = "artifact.catholic-church.sacramentarium-gregorianum-hadrianum.wilson-1915.pdf-text-layout-6ca97fd7"
+source_fingerprint = "sha256:0da5f3259e645fa4908aa632beef47483824fccf4e5b83ddc7e60b0f313fe9bb"
+locus = "Pp. 114 and 311"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The old Mass of this Sunday with its Prayer after Communion, and two Advent blessings the Missal joined. A search for Preface I found nothing."
+
+[[sources]]
+id = "ferotin-1912-preface-search"
+binding_index = 29
+binding_sha256 = "a6ca0f5475c74ad8a663c560db86ca93c33f70dc9b692e338513c1cd815d4be0"
+source_id = "artifact.catholic-church.liber-mozarabicus-sacramentorum.ferotin-1912.ia-djvu-ocr-lelibermozarabic06cath"
+source_fingerprint = "sha256:40b2ff92d2d27454d995322060ea0db49bc3059da68428e98ee4e7da47c7feb0"
+locus = "Whole OCR text"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "A search for the opening words of Preface I found no line."
+
+[[sources]]
+id = "notitiae-25-rotulus"
+binding_index = 30
+binding_sha256 = "4a507cb89320e5eb9dbcf7e4fc6519a8ea0a2b8ca58724604fbdbd039754c024"
+source_id = "artifact.holy-see.notitiae.1989-volume-25-number-273.official-complete-pdf-f5c59bcb"
+source_fingerprint = "sha256:8b24b868478aba8a7703ff082fb7780ac681f2877de4f6808491405c602ce3e5"
+locus = "Pp. 354-355"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Ward’s edition of the Rotulus of Ravenna. Its no. 25 is the prayer behind the Collect."
+
+[[sources]]
+id = "jerome-isaiah-61-1-3"
+binding_index = 31
+binding_sha256 = "946fc613c3833f57549160cf8b55963d6405a7654f0feb917f2034ca0ba24ee3"
+source_id = "passage.jerome.commentarii-in-isaiam.2026-12-02-wikisource-migne.isaiah-61-1-3"
+source_fingerprint = "sha256:76fbe23d21d41f7a3c3f179cd9f25dba6421eb8918083cfbd5f3144d38bf8184"
+locus = "In Isaiam XVII, on 61:1-3"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Christ speaks as man; the year of favour and the day of recompense are the time of his preaching."
+passage_ids = ["passage.jerome.commentarii-in-isaiam.2026-12-02-wikisource-migne.isaiah-61-1-3"]
+
+[[sources]]
+id = "jerome-isaiah-61-10-11"
+binding_index = 32
+binding_sha256 = "472b8dc2299ba7d3962cf86911fc718fef40ce489f803db3454c71891f2a4e14"
+source_id = "passage.jerome.commentarii-in-isaiam.2026-12-02-wikisource-migne.isaiah-61-10-11"
+source_fingerprint = "sha256:28646a3aa84f9a3a9fb782d14da40f351b4c940783acf49f17b6df995b34a9a6"
+locus = "In Isaiam XVII, on 61:10-11"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The Church is brought in to answer Christ."
+passage_ids = ["passage.jerome.commentarii-in-isaiam.2026-12-02-wikisource-migne.isaiah-61-10-11"]
+
+[[sources]]
+id = "jerome-isaiah-35-3-10"
+binding_index = 33
+binding_sha256 = "49154e7b0168bcaf90eb2de0928c8a85d9bcddd6fdb39d55219aa3d991fcfced"
+source_id = "passage.jerome.commentarii-in-isaiam.2026-12-02-wikisource-migne.isaiah-35-3-10"
+source_fingerprint = "sha256:a62a94fba227774005b6136258850bf746bdf07d09ed1cec8cbb57ba8e375deb"
+locus = "In Isaiam X, on 35:3-10"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The coming of Christ the Judge is the reason not to fear."
+passage_ids = ["passage.jerome.commentarii-in-isaiam.2026-12-02-wikisource-migne.isaiah-35-3-10"]
+
+[[sources]]
+id = "augustine-en-ps-74-4"
+binding_index = 34
+binding_sha256 = "1373aa7541147df016a8c9bd1e03a2037f2e1e80eadf3101f00aa45aa0e7347b"
+source_id = "artifact.augustine.enarrationes-in-psalmos.2026-12-03-latin-migne-wikisource.wikisource-part-8-latin-text"
+source_fingerprint = "sha256:16b6bd931cc8d47c8c4027712cd065055300b817e371a88ac4d44029bc704d4e"
+locus = "Enarrationes in Psalmos 74.4"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Christ speaks as one, bridegroom in the head and bride in the body, in Isaiah 61:10."
+passage_ids = ["passage.augustine.enarrationes-in-psalmos.2026-12-03-latin-migne-wikisource.74.4"]
+
+[[sources]]
+id = "augustine-en-ps-74-2"
+binding_index = 34
+binding_sha256 = "1373aa7541147df016a8c9bd1e03a2037f2e1e80eadf3101f00aa45aa0e7347b"
+source_id = "artifact.augustine.enarrationes-in-psalmos.2026-12-03-latin-migne-wikisource.wikisource-part-8-latin-text"
+source_fingerprint = "sha256:16b6bd931cc8d47c8c4027712cd065055300b817e371a88ac4d44029bc704d4e"
+locus = "Enarrationes in Psalmos 74.2"
+relationship = "analogue"
+disposition = "admitted"
+reason = "Read as context. God comes near to the humble and not to the proud."
+passage_ids = ["passage.augustine.enarrationes-in-psalmos.2026-12-03-latin-migne-wikisource.74.2"]
+
+[[sources]]
+id = "augustine-tract-john-2"
+binding_index = 35
+binding_sha256 = "347ebb4406bb76e4c9b6f7f27e66ae528bc552085ffe5e3b8991212a0660e271"
+source_id = "artifact.nicene-and-post-nicene-fathers.series-1-volume-7.ccel-web-2026-09-17.ccel-text-266502c9"
+source_fingerprint = "sha256:10294711891b3ca7163bf578e02d0a027dbd110257bdaf2fb0b89b65ffe858de"
+locus = "In Iohannis evangelium 2.5-7"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "John is the lit mountain and the lamp by which weak eyes find the light."
+passage_ids = ["passage.augustine.in-iohannis-evangelium-tractatus.1888-gibb-npnf-tractates-1-37.2.5", "passage.augustine.in-iohannis-evangelium-tractatus.1888-gibb-npnf-tractates-1-37.2.6", "passage.augustine.in-iohannis-evangelium-tractatus.1888-gibb-npnf-tractates-1-37.2.7"]
+
+[[sources]]
+id = "augustine-tract-john-2-8"
+binding_index = 35
+binding_sha256 = "347ebb4406bb76e4c9b6f7f27e66ae528bc552085ffe5e3b8991212a0660e271"
+source_id = "artifact.nicene-and-post-nicene-fathers.series-1-volume-7.ccel-web-2026-09-17.ccel-text-266502c9"
+source_fingerprint = "sha256:10294711891b3ca7163bf578e02d0a027dbd110257bdaf2fb0b89b65ffe858de"
+locus = "In Iohannis evangelium 2.8"
+relationship = "analogue"
+disposition = "admitted"
+reason = "God seeks a man’s witness for the sake of men. The section expounds John 1:10, which is not read at this Mass."
+passage_ids = ["passage.augustine.in-iohannis-evangelium-tractatus.1888-gibb-npnf-tractates-1-37.2.8"]
+
+[[sources]]
+id = "augustine-tract-john-4"
+binding_index = 35
+binding_sha256 = "347ebb4406bb76e4c9b6f7f27e66ae528bc552085ffe5e3b8991212a0660e271"
+source_id = "artifact.nicene-and-post-nicene-fathers.series-1-volume-7.ccel-web-2026-09-17.ccel-text-266502c9"
+source_fingerprint = "sha256:10294711891b3ca7163bf578e02d0a027dbd110257bdaf2fb0b89b65ffe858de"
+locus = "In Iohannis evangelium 4.3, 4.5, 4.6, 4.8 and 4.9"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "John’s confession, the two heralds of the one Judge, and the one who stands unseen in the midst."
+passage_ids = ["passage.augustine.in-iohannis-evangelium-tractatus.1888-gibb-npnf-tractates-1-37.4.3", "passage.augustine.in-iohannis-evangelium-tractatus.1888-gibb-npnf-tractates-1-37.4.5", "passage.augustine.in-iohannis-evangelium-tractatus.1888-gibb-npnf-tractates-1-37.4.6", "passage.augustine.in-iohannis-evangelium-tractatus.1888-gibb-npnf-tractates-1-37.4.8", "passage.augustine.in-iohannis-evangelium-tractatus.1888-gibb-npnf-tractates-1-37.4.9"]
+
+[[sources]]
+id = "augustine-tract-john-4-2"
+binding_index = 35
+binding_sha256 = "347ebb4406bb76e4c9b6f7f27e66ae528bc552085ffe5e3b8991212a0660e271"
+source_id = "artifact.nicene-and-post-nicene-fathers.series-1-volume-7.ccel-web-2026-09-17.ccel-text-266502c9"
+source_fingerprint = "sha256:10294711891b3ca7163bf578e02d0a027dbd110257bdaf2fb0b89b65ffe858de"
+locus = "In Iohannis evangelium 4.2"
+relationship = "analogue"
+disposition = "admitted"
+reason = "He was silent to be judged and will not be silent when he judges. The section expounds Psalm 49:3."
+passage_ids = ["passage.augustine.in-iohannis-evangelium-tractatus.1888-gibb-npnf-tractates-1-37.4.2"]
+
+[[sources]]
+id = "augustine-tract-john-context"
+binding_index = 35
+binding_sha256 = "347ebb4406bb76e4c9b6f7f27e66ae528bc552085ffe5e3b8991212a0660e271"
+source_id = "artifact.nicene-and-post-nicene-fathers.series-1-volume-7.ccel-web-2026-09-17.ccel-text-266502c9"
+source_fingerprint = "sha256:10294711891b3ca7163bf578e02d0a027dbd110257bdaf2fb0b89b65ffe858de"
+locus = "In Iohannis evangelium 2.1-4, 4.4 and 4.10-13"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "Read as context in the same two tractates. The study rests nothing on these sections, and no excerpt was chosen from them. Section 4.1 has its own row below; section 4.7 is registered separately (binding 115)."
+missing_criteria = ["passage-record", "natural-excerpt-boundary"]
+scripture_extents = [{ token = "John", first_chapter = 1, first_verse = 6, last_chapter = 1, last_verse = 6 }, { token = "John", first_chapter = 1, first_verse = 21, last_chapter = 1, last_verse = 21 }, { token = "John", first_chapter = 1, first_verse = 28, last_chapter = 1, last_verse = 33 }]
+
+[[sources]]
+id = "augustine-tract-john-4-1"
+binding_index = 35
+binding_sha256 = "347ebb4406bb76e4c9b6f7f27e66ae528bc552085ffe5e3b8991212a0660e271"
+source_id = "artifact.nicene-and-post-nicene-fathers.series-1-volume-7.ccel-web-2026-09-17.ccel-text-266502c9"
+source_fingerprint = "sha256:10294711891b3ca7163bf578e02d0a027dbd110257bdaf2fb0b89b65ffe858de"
+locus = "In Iohannis evangelium 4.1"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Christ came concealed, the more concealed the more humble he was, and the people despised in their pride the humility of God. Reading 2 depends on this section."
+passage_ids = ["passage.augustine.in-iohannis-evangelium-tractatus.1888-gibb-npnf-tractates-1-37.4.1"]
+
+[[sources]]
+id = "augustine-serm-288-2"
+binding_index = 36
+binding_sha256 = "a443e2c9466e7c113a6cce5a9a722f83545a98dd1c218a2e0717f4deb2270356"
+source_id = "passage.augustine.sermo-288.1845-migne-pl38.288.2"
+source_fingerprint = "sha256:827c4626fcc5a4cf5881df0c37c95a7527e195479a0949f58a5d70c30bcd19fe"
+locus = "Sermo 288.2"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "John is the voice and Christ the Word."
+passage_ids = ["passage.augustine.sermo-288.1845-migne-pl38.288.2"]
+
+[[sources]]
+id = "augustine-serm-288-5"
+binding_index = 37
+binding_sha256 = "754ec9977e4aaf6bf9eed135c85495c75c314e291ee77462efb4e16b5442f8db"
+source_id = "passage.augustine.sermo-288.1845-migne-pl38.288.5"
+source_fingerprint = "sha256:83e3a1433dbe92bd71d546fd1ef146080d3431acfa89b1fdb26fd66a97f5dfc2"
+locus = "Sermo 288.5"
+relationship = "analogue"
+disposition = "admitted"
+reason = "The voice decreases as the Word grows in the heart. The section expounds John 3:30."
+passage_ids = ["passage.augustine.sermo-288.1845-migne-pl38.288.5"]
+
+[[sources]]
+id = "augustine-serm-293-3"
+binding_index = 38
+binding_sha256 = "2553e7488f6f0a1e674fd323d01f871527a6ef303d3d539bcbc619c7e1bdefd3"
+source_id = "passage.augustine.sermo-293.1845-migne-pl38.293.3"
+source_fingerprint = "sha256:386af06e027dbcbff50e6975d944fd9145dea26c24d343a873368940a8257e23"
+locus = "Sermo 293.3"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "John denies that he is the Christ; Word and voice."
+passage_ids = ["passage.augustine.sermo-293.1845-migne-pl38.293.3"]
+
+[[sources]]
+id = "augustine-serm-293-4"
+binding_index = 39
+binding_sha256 = "062dc8a1114a6ca2fd4edaca7946513ad92ecb0510d46abed3ff3b5c76d15501"
+source_id = "passage.augustine.sermo-293.1845-migne-pl38.293.4"
+source_fingerprint = "sha256:7121320c132b73a81453595c6f0a5fb67af40008f127f441e7a0bf7ceaab90f0"
+locus = "Sermo 293.4"
+relationship = "analogue"
+disposition = "admitted"
+reason = "The lamp that the Lord prepared for his Christ."
+passage_ids = ["passage.augustine.sermo-293.1845-migne-pl38.293.4"]
+
+[[sources]]
+id = "augustine-serm-293-5"
+binding_index = 40
+binding_sha256 = "7efa5b771cc060b2edda903c7f7976d765a6d38a17828ccb32f41ac932f52939"
+source_id = "passage.augustine.sermo-293.1845-migne-pl38.293.5"
+source_fingerprint = "sha256:fb1891be37b9352624bb7846a4e1518acc305581d9e20e084846c3e26ef38705"
+locus = "Sermo 293.5"
+relationship = "analogue"
+disposition = "admitted"
+reason = "He who comes to save is not an angel or an envoy."
+passage_ids = ["passage.augustine.sermo-293.1845-migne-pl38.293.5"]
+
+[[sources]]
+id = "augustine-serm-293-5-caro-factum"
+binding_index = 41
+binding_sha256 = "20bd28d41f2e66c910072b32bc5dbe3d2fea4500c7d86b3abce4f3546bbe52be"
+source_id = "passage.augustine.sermo-293.1845-migne-pl38.293.5-caro-factum"
+source_fingerprint = "sha256:17d49615dc91928c4d66e9b22c20b7f9885dd66df70ece1d7bdced69c2cdc831"
+locus = "Sermo 293.5, on the Word made flesh"
+relationship = "analogue"
+disposition = "admitted"
+reason = "God lay hidden in the man who appeared among men."
+passage_ids = ["passage.augustine.sermo-293.1845-migne-pl38.293.5-caro-factum"]
+
+[[sources]]
+id = "augustine-serm-293-6"
+binding_index = 42
+binding_sha256 = "044ca7f91bb890d7484554e2f4f0c0dae9cdf9213ff6182ecf8b3982967c7eb3"
+source_id = "passage.augustine.sermo-293.1845-migne-pl38.293.6"
+source_fingerprint = "sha256:0a2860fc4fb8bf73e5369cef8c88dbd4af70156e9c1e188775cc95dc0c9055ce"
+locus = "Sermo 293.6"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "John, than whom none was greater, is not worthy of the sandal."
+passage_ids = ["passage.augustine.sermo-293.1845-migne-pl38.293.6"]
+
+[[sources]]
+id = "augustine-serm-171-1"
+binding_index = 43
+binding_sha256 = "fcc871180b42ac36b91b009c1e9fca19ddaeb9fd419c34c502858121eda5cf43"
+source_id = "passage.augustine.sermo-171.1845-migne-pl38.171.1"
+source_fingerprint = "sha256:fd4590131f32b63664cd37449d33a92c41f9f7932bff2f21121b86ec3ed7570a"
+locus = "Sermo 171.1"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Joy in the Lord set against joy in the world."
+passage_ids = ["passage.augustine.sermo-171.1845-migne-pl38.171.1"]
+
+[[sources]]
+id = "augustine-serm-171-2"
+binding_index = 44
+binding_sha256 = "586cddd3c9921bf8d4b3bb0195b3dbad04945f84060fb91af7823ac3945b4206"
+source_id = "passage.augustine.sermo-171.1845-migne-pl38.171.2"
+source_fingerprint = "sha256:44506e58e651207be1af0603aa06bdbfd11e383eff6f4a90f7fb5e20fa2ebb72"
+locus = "Sermo 171.2"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "He who was far off became near by mercy."
+passage_ids = ["passage.augustine.sermo-171.1845-migne-pl38.171.2"]
+
+[[sources]]
+id = "augustine-serm-171-3"
+binding_index = 45
+binding_sha256 = "792b3e6009a739ee66146857e9f8e008ef4251b18499c9518b51f6e21afbe974"
+source_id = "passage.augustine.sermo-171.1845-migne-pl38.171.3"
+source_fingerprint = "sha256:4fce662249b1e8415b59d87f0986f7643f815248fbf4dce97cf5128d31badf77"
+locus = "Sermo 171.3"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The nearness of the Lord and freedom from anxiety."
+passage_ids = ["passage.augustine.sermo-171.1845-migne-pl38.171.3"]
+
+[[sources]]
+id = "augustine-serm-171-4"
+binding_index = 46
+binding_sha256 = "ee2bdd7edb3e734bc6a8acce65f183dec7e1c9e089ed6d895a1502eceb477417"
+source_id = "passage.augustine.sermo-171.1845-migne-pl38.171.4"
+source_fingerprint = "sha256:18778bd7b61151b7356cabf16f5fd6bdb44555d6d486b58e583a122cb5c19f62"
+locus = "Sermo 171.4"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Rejoicing in the Lord always."
+passage_ids = ["passage.augustine.sermo-171.1845-migne-pl38.171.4"]
+
+[[sources]]
+id = "augustine-serm-171-5"
+binding_index = 47
+binding_sha256 = "62cbc65c0b102c91c2f6432365541a6000bb88a328c1196ed9cb7267add361a2"
+source_id = "passage.augustine.sermo-171.1845-migne-pl38.171.5"
+source_fingerprint = "sha256:95633238767626b90032358468d87a61254e345ee0cdf6ec954837005b939dc0"
+locus = "Sermo 171.5"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The last section registered, on the same verses."
+passage_ids = ["passage.augustine.sermo-171.1845-migne-pl38.171.5"]
+
+[[sources]]
+id = "augustine-serm-21-2"
+binding_index = 48
+binding_sha256 = "bf73eb957d19d865fbd95dba01d1a1e7e4fd752e614bc250afcec0fc0afbf6c5"
+source_id = "passage.augustine.sermo-21.1845-migne-pl38.21.2"
+source_fingerprint = "sha256:c25ce06fba9eefe7e7a9788f7a73e39b4cce6599095dbfd6c567343d3c4d67b7"
+locus = "Sermo 21.2"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The Lord is near to the humble and far from the proud."
+passage_ids = ["passage.augustine.sermo-21.1845-migne-pl38.21.2"]
+
+[[sources]]
+id = "augustine-ep-130-18"
+binding_index = 49
+binding_sha256 = "37c48ddef8bf47a0bd8f458fb068f93275a95137033edaa3c66eeaa57d94b218"
+source_id = "artifact.nicene-and-post-nicene-fathers.series-1-volume-1.ccel-web-2026-10-13.ccel-text-21000696"
+source_fingerprint = "sha256:8107c8312db683f3a6bfab04fe1f0992df14d62972def172358894ca9f8ac889"
+locus = "Epistula 130.18"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "To pray without ceasing is to desire the happy life without ceasing."
+passage_ids = ["passage.augustine.epistula-130.ccel-web-2026-10-13.18"]
+
+[[sources]]
+id = "augustine-de-anima-4"
+binding_index = 50
+binding_sha256 = "b023262d2a1019d572e4c822958a890d40b9113776422c1508e84761c74da600"
+source_id = "artifact.nicene-and-post-nicene-fathers.series-1-volume-5.ccel-web-2026-09-17.ccel-text-bf3dd167"
+source_fingerprint = "sha256:2faecd3dc73e33988e6c7ac3abd9fc216c3cce4161daa677940ab8a88e44baef"
+locus = "De anima et eius origine IV.19 and IV.36"
+relationship = "doctrinal-illumination"
+disposition = "admitted"
+reason = "Spirit and soul are of one substance; in 1 Thessalonians 5:23 spirit names the part that understands."
+passage_ids = ["passage.augustine.de-anima-et-eius-origine.ccel-web-2026-09-17.4.19", "passage.augustine.de-anima-et-eius-origine.ccel-web-2026-09-17.4.36"]
+
+[[sources]]
+id = "gregory-hom-ev-7"
+binding_index = 51
+binding_sha256 = "170758f8763364a05257eb85f89a6b5625571bd51c75f37d7f76e985fafdb2aa"
+source_id = "passage.gregory-the-great.homiliae-in-evangelia.wikisource-web-2026-09-17.7.1-4-john-1"
+source_fingerprint = "sha256:a2a8fae62b330806d857c39164a19dc9895f16ec991cbd4b064834ca47b90814"
+locus = "Homiliae in Evangelia 7.1-4"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "John is Elijah in spirit; the majesty is hidden in the body; the sandal."
+passage_ids = ["passage.gregory-the-great.homiliae-in-evangelia.wikisource-web-2026-09-17.7.1-4-john-1"]
+
+[[sources]]
+id = "chrysostom-john"
+binding_index = 52
+binding_sha256 = "15a434a66dd4c53737286ff7580ccf6a5d565d5f39192ddfb2b5a7882073541c"
+source_id = "artifact.nicene-and-post-nicene-fathers.series-1-volume-14.ccel-web-2026-12-03.ccel-text-e26f55f8"
+source_fingerprint = "sha256:3b305996f48b80c1fd796b6606f16b1b244871a5d0795c46f5e839719ef8786e"
+locus = "In Iohannem, homilies 6, 16 and 17"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Witness is borne for the hearers’ sake; Christ stood among the people as one of the many. The passage from homily 17 is its opening, on John 1:28."
+passage_ids = ["passage.john-chrysostom.homilies-on-john.ccel-web-2026-12-03.6", "passage.john-chrysostom.homilies-on-john.ccel-web-2026-12-03.16", "passage.john-chrysostom.homilies-on-john.ccel-web-2026-12-03.17"]
+
+[[sources]]
+id = "chrysostom-1-thessalonians"
+binding_index = 53
+binding_sha256 = "112842617da5f158d1b2eb8afd156aab8522f78fb2fea2f65e2677a3dbd60fb5"
+source_id = "artifact.nicene-and-post-nicene-fathers.series-1-volume-13.english-ccel-web-2026-09-05.ccel-npnf113-text-54274dd9"
+source_fingerprint = "sha256:374d296602c0a52e4c252ad0e7704b9c9952d06f6b66b891bb391c8509c390db"
+locus = "In 1 Thessalonicenses, homilies 10 and 11"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Joy in affliction, the lamp of the Spirit, and the spirit of verse 23 as the gift of grace."
+passage_ids = ["passage.john-chrysostom.homilies-on-first-thessalonians.ccel-web-2026-09-05.10.1thess-5.16-18", "passage.john-chrysostom.homilies-on-first-thessalonians.ccel-web-2026-09-05.11.1thess-5.19-22", "passage.john-chrysostom.homilies-on-first-thessalonians.ccel-web-2026-09-05.11.1thess-5.23-24"]
+
+[[sources]]
+id = "chrysostom-philippians-volume"
+binding_index = 53
+binding_sha256 = "112842617da5f158d1b2eb8afd156aab8522f78fb2fea2f65e2677a3dbd60fb5"
+source_id = "artifact.nicene-and-post-nicene-fathers.series-1-volume-13.english-ccel-web-2026-09-05.ccel-npnf113-text-54274dd9"
+source_fingerprint = "sha256:374d296602c0a52e4c252ad0e7704b9c9952d06f6b66b891bb391c8509c390db"
+locus = "In Philippenses, homily 14"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The volume in which the homily of binding 54 is printed."
+passage_ids = ["passage.john-chrysostom.homilies-on-philippians.ccel-web-2026-09-17.14"]
+
+[[sources]]
+id = "chrysostom-philippians-14"
+binding_index = 54
+binding_sha256 = "1c17f6c779c7115846dca0e6fd9c38acc73c6c16a24d258227dbad0ab2afaa0c"
+source_id = "passage.john-chrysostom.homilies-on-philippians.ccel-web-2026-09-17.14"
+source_fingerprint = "sha256:7fcb75054546e683934836cb185fd776f623029ab5dc362161e98338f06f3978"
+locus = "In Philippenses, homily 14"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The Judge is near, and he is with us always."
+passage_ids = ["passage.john-chrysostom.homilies-on-philippians.ccel-web-2026-09-17.14"]
+
+[[sources]]
+id = "cyril-jerusalem-catecheses"
+binding_index = 55
+binding_sha256 = "0f55834dd49e4f9eb4e07ca3547390b4f11e040b83358823eb123ff17473e94c"
+source_id = "artifact.nicene-and-post-nicene-fathers.series-2-volume-7.ccel-web-2026-10-06.ccel-text-56d84cfa"
+source_fingerprint = "sha256:1f357ee73bda8276cc25eb0133278376e91529929c0187de2d364f9c3b192261"
+locus = "Catecheses 3.2, 19.10 and 22.8 (Mystagogical 1.10 and 4.8)"
+relationship = "doctrinal-illumination"
+disposition = "deferred"
+reason = "Cyril puts Isaiah 61:10 in the mouths of the candidates and the baptized. The work record cannot express a locus in the numbered catecheses, and it names its author as \"Cyril of Jerusalem and the Jerusalem catechetical tradition\", which the author-standing registry does not resolve. Other leaves pin that record, so this stage did not edit it."
+missing_criteria = ["work-locus-grammar", "author-standing", "passage-record"]
+scripture_extents = [{ token = "Is", first_chapter = 61, first_verse = 10, last_chapter = 61, last_verse = 10 }, { token = "Eccles", first_chapter = 9, first_verse = 7, last_chapter = 9, last_verse = 8 }]
+
+[[sources]]
+id = "gregory-nyssa-baptism"
+binding_index = 56
+binding_sha256 = "b63ffa78ca61d4e82dc8afb5ed175d1e2e6126250e2f006984da20119319738c"
+source_id = "artifact.nicene-and-post-nicene-fathers.series-2-volume-5.ccel-web-2026-11-30.ccel-text-cef97404"
+source_fingerprint = "sha256:f546e69770630b8ab74200223d99bac63b8bfc4b0e57d93b6371a4b2a1a2e74a"
+locus = "On the Baptism of Christ, close"
+relationship = "doctrinal-illumination"
+disposition = "admitted"
+reason = "Gregory invites the whole congregation, himself included, to sing Isaiah 61:10. Christ is the one who clothes and adorns."
+passage_ids = ["passage.gregory-of-nyssa.in-diem-luminum.ccel-web-2026-11-30.close"]
+
+[[sources]]
+id = "gregory-nyssa-making-of-man"
+binding_index = 56
+binding_sha256 = "b63ffa78ca61d4e82dc8afb5ed175d1e2e6126250e2f006984da20119319738c"
+source_id = "artifact.nicene-and-post-nicene-fathers.series-2-volume-5.ccel-web-2026-11-30.ccel-text-cef97404"
+source_fingerprint = "sha256:f546e69770630b8ab74200223d99bac63b8bfc4b0e57d93b6371a4b2a1a2e74a"
+locus = "On the Making of Man 8.5"
+relationship = "doctrinal-illumination"
+disposition = "admitted"
+reason = "Body, soul and spirit as the nourishing, the sensing and the understanding part."
+passage_ids = ["passage.gregory-of-nyssa.de-hominis-opificio.ccel-web-2026-11-30.8.5"]
+
+[[sources]]
+id = "eusebius-he-10-4"
+binding_index = 57
+binding_sha256 = "04fa53a5053800fece3cd7f1bd3c2359cc0bde6217020079aa1067a64452ede4"
+source_id = "artifact.nicene-and-post-nicene-fathers.series-2-volume-1.ccel-web-2026-11-30.ccel-text-b9104097"
+source_fingerprint = "sha256:01d432663b03c2d45ffcf661261aa451876f2b4bd78017f564c053ed3d5a8c28"
+locus = "Historia ecclesiastica X.4.47-49"
+relationship = "doctrinal-illumination"
+disposition = "deferred"
+reason = "In an address at the dedication of a church, the Church speaks Isaiah 61:10-11 and the Bridegroom answers. The author-standing registry has no entry for Eusebius, so the Catena does not admit him."
+missing_criteria = ["author-standing", "passage-record"]
+scripture_extents = [{ token = "Is", first_chapter = 61, first_verse = 10, last_chapter = 61, last_verse = 11 }]
+
+[[sources]]
+id = "ambrose-ep-63-4"
+binding_index = 58
+binding_sha256 = "b9b5326cd235887c521e5a8abbac9feecdaa64dab141dfa6d72781399da0d8c3"
+source_id = "artifact.nicene-and-post-nicene-fathers.series-2-volume-10.ccel-web-2026-10-13.ccel-text-14fa05cc"
+source_fingerprint = "sha256:71c2da20461a210a60d7d1b536390ec6048ba02c13e0ded9ae509ae12ae1f926"
+locus = "Epistula 63.4"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "To a divided church: let Christ be in your midst, so that John’s words are not said of you."
+passage_ids = ["passage.ambrose.letter-63.ccel-web-2026-10-13.4"]
+
+[[sources]]
+id = "ambrose-ep-63-5-6"
+binding_index = 58
+binding_sha256 = "b9b5326cd235887c521e5a8abbac9feecdaa64dab141dfa6d72781399da0d8c3"
+source_id = "artifact.nicene-and-post-nicene-fathers.series-2-volume-10.ccel-web-2026-10-13.ccel-text-14fa05cc"
+source_fingerprint = "sha256:71c2da20461a210a60d7d1b536390ec6048ba02c13e0ded9ae509ae12ae1f926"
+locus = "Epistula 63.5-6"
+relationship = "analogue"
+disposition = "admitted"
+reason = "Christ stands now as advocate; seated, he judges."
+passage_ids = ["passage.ambrose.letter-63.ccel-web-2026-10-13.5", "passage.ambrose.letter-63.ccel-web-2026-10-13.6"]
+
+[[sources]]
+id = "irenaeus-3-10-2"
+binding_index = 59
+binding_sha256 = "a77d1668abf6a1e6a19012414cb51a88b8b36ffb48e46368ce8c9bf0d09564cc"
+source_id = "artifact.ante-nicene-fathers.volume-1.ccel-web-2026-10-13.ccel-text-ee9c7f0a"
+source_fingerprint = "sha256:55185d261b4711561d2908f7ad9d4398cd02feb77eac70722120ef8090518990"
+locus = "Adversus haereses III.10.2"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Mary cried out, prophesying on behalf of the Church."
+passage_ids = ["passage.irenaeus.adversus-haereses.2026-10-13-anf-ccel.3.10.2"]
+
+[[sources]]
+id = "ambrose-luke-2"
+binding_index = 60
+binding_sha256 = "80f2e8ed42dbfe795739b4ae7c49af238b40739bd0d6342eab185a7137a48d09"
+source_id = "artifact.ambrose.expositio-evangelii-secundum-lucam.latin-migne-corpus-corporum-web-2026-09-05.wikisource-liber-ii-4084596e"
+source_fingerprint = "sha256:3847ea12c5eedcafb3dc33024c78f997d518de28e1a0f88b547de5e54777886e"
+locus = "Expositio II.26-28"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Mary’s soul and spirit in each believer; Elizabeth and Mary prophesy."
+passage_ids = ["passage.ambrose.expositio-evangelii-secundum-lucam.latin-migne-corpus-corporum-web-2026-09-05.luke-1-26", "passage.ambrose.expositio-evangelii-secundum-lucam.latin-migne-corpus-corporum-web-2026-09-05.luke-1-27", "passage.ambrose.expositio-evangelii-secundum-lucam.latin-migne-corpus-corporum-web-2026-09-05.luke-1-28"]
+
+[[sources]]
+id = "ambrose-luke-2-26"
+binding_index = 61
+binding_sha256 = "cc8bdb422de20de2a15e3b30c9844bb5ef0b9ae59e3e4442e1d4082011793108"
+source_id = "passage.ambrose.expositio-evangelii-secundum-lucam.latin-migne-corpus-corporum-web-2026-09-05.luke-1-26"
+source_fingerprint = "sha256:bfa92c1f0e047a329909c1fcca62df0238a565def116c357c2fe9d0501a256ab"
+locus = "Expositio II.26"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The soul of Mary in each, to magnify the Lord."
+passage_ids = ["passage.ambrose.expositio-evangelii-secundum-lucam.latin-migne-corpus-corporum-web-2026-09-05.luke-1-26"]
+
+[[sources]]
+id = "ambrose-luke-2-27"
+binding_index = 62
+binding_sha256 = "50d662c4ead0fe4c0a6d5f173224d6d077c28233dc6206b22866baf0e6925d06"
+source_id = "passage.ambrose.expositio-evangelii-secundum-lucam.latin-migne-corpus-corporum-web-2026-09-05.luke-1-27"
+source_fingerprint = "sha256:a6025936481ad284e3779500c11d83b818a3650185d8af944b315d126ef4246d"
+locus = "Expositio II.27"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The Lord is not made greater; we are."
+passage_ids = ["passage.ambrose.expositio-evangelii-secundum-lucam.latin-migne-corpus-corporum-web-2026-09-05.luke-1-27"]
+
+[[sources]]
+id = "ambrose-luke-4"
+binding_index = 63
+binding_sha256 = "aa306619a8997635c175c5ceee2ae46532f0d9a0811535b85adcbdc1c8436146"
+source_id = "artifact.ambrose.expositio-evangelii-secundum-lucam.latin-migne-corpus-corporum-web-2026-09-05.wikisource-liber-iv-350594c8"
+source_fingerprint = "sha256:d3ec3722605ea545b53a5679bd296b1619d3dbc44a32fa666f9197430fb19dfd"
+locus = "Expositio IV.44-45"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Christ spoke in the prophets and is anointed to preach a year without end, of lasting fruit and rest."
+passage_ids = ["passage.ambrose.expositio-evangelii-secundum-lucam.latin-migne-corpus-corporum-web-2026-09-05.luke-4-44", "passage.ambrose.expositio-evangelii-secundum-lucam.latin-migne-corpus-corporum-web-2026-09-05.luke-4-45"]
+
+[[sources]]
+id = "bede-luke-1"
+binding_index = 64
+binding_sha256 = "5e31e12f6047707a28e3c16fb0c5b4a683b020771e05a0d0993c6ddcea4bd01a"
+source_id = "artifact.bede.in-lucae-evangelium-expositio.latin-migne-pl92-1862.ia-djvu-text-2681d6ae"
+source_fingerprint = "sha256:3135edf75956831e8041fdb00aad271d810c034f0c1d968932aa87f1ddd5d666"
+locus = "In Lucae evangelium I, on Luke 1:46-55"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "First reading of this comment, in OCR with many errors. Some of it is Ambrose’s. The clean transcription in binding 116 replaces it for use."
+missing_criteria = ["verified-transcription", "quoted-text-attribution", "passage-record"]
+scripture_extents = [{ token = "Luke", first_chapter = 1, first_verse = 46, last_chapter = 1, last_verse = 55 }]
+
+[[sources]]
+id = "cyril-john-1-22-23"
+binding_index = 65
+binding_sha256 = "95cb761cac9a3823a0ec4e4df7461923816a810f8f1c915c02b000890cb9fca3"
+source_id = "passage.cyril-of-alexandria.commentary-on-john.english-pusey-randell-lfc-1874-1885.book-1-john-1-22-23"
+source_fingerprint = "sha256:8a116e460e9831ca579f0382eae281ca7697e3eca31a2c3088706d3acc2f580b"
+locus = "In Iohannem I, on 1:22-23"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The Lord they look for is already within the doors."
+passage_ids = ["passage.cyril-of-alexandria.commentary-on-john.english-pusey-randell-lfc-1874-1885.book-1-john-1-22-23"]
+
+[[sources]]
+id = "cyril-john-1-26-28"
+binding_index = 66
+binding_sha256 = "2d793e0e7433c4ccdea7920559184dd057c03e2ba94f7da057086173d8c8c072"
+source_id = "passage.cyril-of-alexandria.commentary-on-john.english-pusey-randell-lfc-1874-1885.book-1-john-1-26-28"
+source_fingerprint = "sha256:6527831c4e5423cc2d1f177983513ac366b30a27115a8fca8773ac0bc13966cb"
+locus = "In Iohannem I, on 1:26-28"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "He is unknown because of the veil of the flesh."
+passage_ids = ["passage.cyril-of-alexandria.commentary-on-john.english-pusey-randell-lfc-1874-1885.book-1-john-1-26-28"]
+
+[[sources]]
+id = "cyril-luke-4-16"
+binding_index = 67
+binding_sha256 = "18f5442916287f76532c4ef9ea99c6ca6a4ba88715c1b303ab63e9f9e6176c03"
+source_id = "passage.cyril-of-alexandria.commentary-on-luke.english-payne-smith-pearse-web-2026-09-05.luke-4-16"
+source_fingerprint = "sha256:cdf00c706a9ca539b8625110807d9bd03f75571248e70aa5c25dcd4dc041cacd"
+locus = "In Lucam, on 4:16-18"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The Son is anointed in the nature he took from us."
+passage_ids = ["passage.cyril-of-alexandria.commentary-on-luke.english-payne-smith-pearse-web-2026-09-05.luke-4-16"]
+
+[[sources]]
+id = "origen-john-6-15"
+binding_index = 68
+binding_sha256 = "52767b27183618ffb8768b7891474ed662521080a0cb7d9c4e1eec6f5d93bd52"
+source_id = "passage.origen.commentarii-in-iohannem.2026-12-03-menzies-anf9-ccel.6.15"
+source_fingerprint = "sha256:a3a9fdc0a2add042ffb70bc6451d78acd05f6b1ba0c1438a8564af389379bc9a"
+locus = "In Iohannem VI.15 (ANF numbering)"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "He stands among them, unseen in his deity."
+passage_ids = ["passage.origen.commentarii-in-iohannem.2026-12-03-menzies-anf9-ccel.6.15"]
+
+[[sources]]
+id = "origen-john-6-22"
+binding_index = 69
+binding_sha256 = "dab25978dc24a6ade14c7aa6b92642a06551d4deb21f63d6effd8e21b08ed5e3"
+source_id = "passage.origen.commentarii-in-iohannem.2026-12-03-menzies-anf9-ccel.6.22"
+source_fingerprint = "sha256:ca2c0ebed005814b1050a6b0fcd22778c9002582b8ed2871326e1ef046639e6e"
+locus = "In Iohannem VI.22 (ANF numbering)"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The Word is present in every rational being."
+passage_ids = ["passage.origen.commentarii-in-iohannem.2026-12-03-menzies-anf9-ccel.6.22"]
+
+[[sources]]
+id = "origen-john-bethabara"
+binding_index = 70
+binding_sha256 = "a7fb57fcfc2e095650556df72628d822b3c2225ee0a83fb83b9fccf55eecf9a1"
+source_id = "passage.origen.commentarii-in-iohannem.2014-first1kgreek-preuschen.john-1-28-bethabara"
+source_fingerprint = "sha256:8df29c8763667b11edbec3a8d423b3ea7f1959a36ba74ff89ce0cf8ad8813253"
+locus = "In Iohannem VI.204"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Origen prefers Bethabara."
+passage_ids = ["passage.origen.commentarii-in-iohannem.2014-first1kgreek-preuschen.john-1-28-bethabara"]
+
+[[sources]]
+id = "theodoret-philippians-4"
+binding_index = 71
+binding_sha256 = "2721ea49d12096ec59eda5e75e0820d88509cebbfe4e90b11ee2d490f447e1da"
+source_id = "passage.theodoret-of-cyrus.interpretatio-epistolae-ad-philippenses.1864-migne-pg82-paris.philippians-4-4-7"
+source_fingerprint = "sha256:8ac56ec6593f1747cf935e04b08e0dc49d3b0d8eb31ce65a3a2474fbdcd83c4d"
+locus = "In Philippenses, on 4:4-7"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The judge is near and will soon repay the labours."
+passage_ids = ["passage.theodoret-of-cyrus.interpretatio-epistolae-ad-philippenses.1864-migne-pg82-paris.philippians-4-4-7"]
+
+[[sources]]
+id = "theodoret-1-thessalonians-5"
+binding_index = 72
+binding_sha256 = "8a7d8eca5335be9be9815cbc804a685f696355277db0f1a368c6c655ba8e1e4a"
+source_id = "artifact.theodoret-of-cyrus.interpretatio-epistolae-ad-galatas.1864-migne-pg82-paris.ia-djvu-ocr-db2067fd"
+source_fingerprint = "sha256:a87476c2b0a367a5ea19bffcd2900f76722fb54389febaaa91e58f5606dfc2fa"
+locus = "In 1 Thessalonicenses, on 5:16-24, PG 82"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "He speaks to each verse of the second reading. On 5:23 the spirit is the gift, kept by purity of soul and body. The Greek was first read in this OCR layer. The checked transcriptions in bindings 120 and 121 replace it for use."
+missing_criteria = ["tracked-text-controller", "verified-transcription"]
+scripture_extents = [{ token = "1Thess", first_chapter = 5, first_verse = 16, last_chapter = 5, last_verse = 24 }]
+
+[[sources]]
+id = "theophylact-1-thessalonians"
+binding_index = 73
+binding_sha256 = "4aa8eb144bbcd2033f7066b08c008261eddf1b28cd7b8c99dca7c7aa6157ba62"
+source_id = "artifact.theophylact-of-ohrid.enarratio-in-evangelium-ioannis.migne-pg-124-latin-column-1864.ia-djvu-ocr-9a1fc730"
+source_fingerprint = "sha256:9d8c2ef6b6c88f79d2cd557bd40413b3605d2a5c93b949b6c0d22c341d950a17"
+locus = "In 1 Thessalonicenses, on 5:16-24, PG 124"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "He carries Chrysostom’s lamp and bridal chamber and reports Gregory of Nyssa. The text is an OCR layer the repository does not keep."
+missing_criteria = ["tracked-text-controller", "verified-transcription", "passage-record", "quoted-text-attribution"]
+scripture_extents = [{ token = "1Thess", first_chapter = 5, first_verse = 16, last_chapter = 5, last_verse = 24 }]
+
+[[sources]]
+id = "aquinas-isaiah-61"
+binding_index = 74
+binding_sha256 = "04239e9cf9310b4df33a653b5b3f4250a6e75bab8d6e3bf3d8584bbcc9cc6ede"
+source_id = "artifact.thomas-aquinas.expositio-super-isaiam-ad-litteram.2026-11-23-corpus-thomisticum.chapters-50-66-5300798b"
+source_fingerprint = "sha256:22ba450dad5ea54b90bfd0503a3ab4661fc400d960caa9a3b87d84eef6935289"
+locus = "Super Isaiam 61"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "The speaker is Isaiah, or Christ; the vengeance falls on the Chaldeans, or on the devil. The page is restricted, so no passage text can be kept from it."
+missing_criteria = ["tracked-text-controller", "natural-excerpt-boundary", "passage-record"]
+scripture_extents = [{ token = "Is", first_chapter = 61, first_verse = 1, last_chapter = 61, last_verse = 11 }]
+
+[[sources]]
+id = "aquinas-isaiah-35"
+binding_index = 75
+binding_sha256 = "22a9c1f8fa79e085dfbd35b113eb31124730b0223e23af312b3d7062b1e8b548"
+source_id = "artifact.thomas-aquinas.expositio-super-isaiam-ad-litteram.2026-12-01-corpus-thomisticum.chapters-34-39-dfe2d40d"
+source_fingerprint = "sha256:ce06acb793daca3609ec91fb09ccefc3f5a3e27fa19a0ff050d5fc155c1c630b"
+locus = "Super Isaiam 35"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "God frees from enemies and heals, figuratively after Assyria’s fall or literally in Christ’s coming. The page is restricted, so no passage text can be kept from it."
+missing_criteria = ["tracked-text-controller", "natural-excerpt-boundary", "passage-record"]
+scripture_extents = [{ token = "Is", first_chapter = 35, first_verse = 1, last_chapter = 35, last_verse = 10 }]
+
+[[sources]]
+id = "aquinas-1-thessalonians-5"
+binding_index = 76
+binding_sha256 = "274a33a4561c2750a6ccc766518b4b49afabcff300ec6787971971c1e2ad50ed"
+source_id = "artifact.thomas-aquinas.super-primum-ad-thessalonicenses.latin-corpusthomisticum-2026-10-13.aquinas-thess-fe77f056"
+source_fingerprint = "sha256:7f738f242b6568cae5dd14d428fda1937788bfe718c50f14616e1bff13639722"
+locus = "Super I Thessalonicenses 5, lecture 2"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "What it is to pray always; spirit and soul differ in power and not in essence. The page is restricted, so no passage text can be kept from it."
+missing_criteria = ["tracked-text-controller", "natural-excerpt-boundary", "passage-record"]
+scripture_extents = [{ token = "1Thess", first_chapter = 5, first_verse = 14, last_chapter = 5, last_verse = 24 }]
+
+[[sources]]
+id = "aquinas-john-1"
+binding_index = 77
+binding_sha256 = "7c8323e99a3870a7010b4e846abedffd23ec83e5bac9584953c0f7df705fa798"
+source_id = "artifact.thomas-aquinas.super-evangelium-ioannis-lectura.2026-12-02-corpus-thomisticum.chapter-1-cbd03990"
+source_fingerprint = "sha256:a29289829085ac83e786045c445c8c5a5735021220108b3014660faaa076387e"
+locus = "Super Ioannem 1, lectures 4, 12 and 13"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "Four senses of the one in the midst; Elijah; the sandal. The page is restricted, so no passage text can be kept from it. The work record’s locus pattern also admits only one lecture digit."
+missing_criteria = ["tracked-text-controller", "natural-excerpt-boundary", "passage-record", "work-locus-grammar"]
+scripture_extents = [{ token = "John", first_chapter = 1, first_verse = 6, last_chapter = 1, last_verse = 8 }, { token = "John", first_chapter = 1, first_verse = 19, last_chapter = 1, last_verse = 28 }]
+
+[[sources]]
+id = "aquinas-philippians-4"
+binding_index = 78
+binding_sha256 = "35fc9d055b17a37ac30e013a8ed2342148189c45f533295bbda3afc1c84d4222"
+source_id = "passage.thomas-aquinas.super-philippenses.dessain-volume-2-1857.philippians-4-4-7"
+source_fingerprint = "sha256:016bb8808033a6fe214b0ac25153c3edfada9b22c0d6e2b370ac07751c8ebd95"
+locus = "Super Philippenses 4, lecture 1"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Five ways in which the Lord is near."
+passage_ids = ["passage.thomas-aquinas.super-philippenses.dessain-volume-2-1857.philippians-4-4-7"]
+
+[[sources]]
+id = "bernard-advent-3-4-text"
+binding_index = 79
+binding_sha256 = "3ab4dcef4da3591e752e84b990d8e7c70c7cc7898fa724d4c1aff11be64fb07d"
+source_id = "artifact.jacques-paul-migne.patrologia-latina-volume-183.1854-paris.bernard-in-adventu-3.4-triplicem-adventum-checked-text-83c9a85d"
+source_fingerprint = "sha256:eca7aa5a77abb61817d53314cf3a812a67af1aaa3807e80426da33fd719ebdbe"
+locus = "In adventu Domini 3.4"
+relationship = "doctrinal-illumination"
+disposition = "admitted"
+reason = "Checked Latin text of the excerpt. Christ comes to men, into men and against men. The hidden coming is explained by John 14:23."
+passage_ids = ["passage.jacques-paul-migne.patrologia-latina-volume-183.1854-paris.bernard-in-adventu-3.4-triplicem-adventum"]
+
+[[sources]]
+id = "bernard-advent-3-4"
+binding_index = 80
+binding_sha256 = "896491da1ef692275fc2c9d930553a4b424edd4b9c74078d584f7b18367689a5"
+source_id = "passage.jacques-paul-migne.patrologia-latina-volume-183.1854-paris.bernard-in-adventu-3.4-triplicem-adventum"
+source_fingerprint = "sha256:a344780cc04f360cb67bd973e09e0102f521967246035752f46bdf78ca344c47"
+locus = "In adventu Domini 3.4"
+relationship = "doctrinal-illumination"
+disposition = "admitted"
+reason = "Christ comes to men, into men and against men. The hidden coming is explained by John 14:23."
+passage_ids = ["passage.jacques-paul-migne.patrologia-latina-volume-183.1854-paris.bernard-in-adventu-3.4-triplicem-adventum"]
+
+[[sources]]
+id = "bernard-advent-4-1-text"
+binding_index = 81
+binding_sha256 = "472f083e444f465f889da10bae68c1d56d483101f52e438a0b1b7ad5fc1e7c81"
+source_id = "artifact.jacques-paul-migne.patrologia-latina-volume-183.1854-paris.bernard-in-adventu-4.1-duo-adventus-checked-text-1280a8a1"
+source_fingerprint = "sha256:09f3e9bf13b0ee58f0762cdfa2047110e8dd67fbd2d8258997a6d3d7b98bf428"
+locus = "In adventu Domini 4.1"
+relationship = "doctrinal-illumination"
+disposition = "admitted"
+reason = "Checked Latin text of the excerpt. The two comings are the lots of Psalm 67:14 and the two arms of the Bridegroom."
+passage_ids = ["passage.jacques-paul-migne.patrologia-latina-volume-183.1854-paris.bernard-in-adventu-4.1-duo-adventus"]
+
+[[sources]]
+id = "bernard-advent-4-1"
+binding_index = 82
+binding_sha256 = "0310ee3a45aaae41865e78d91542d242ae1001a5539ef313ae9beca19ef6c385"
+source_id = "passage.jacques-paul-migne.patrologia-latina-volume-183.1854-paris.bernard-in-adventu-4.1-duo-adventus"
+source_fingerprint = "sha256:ed89e92526f74f6b3d97e0729cce867cab0ae8a263ef091c47b16d4d865c2af2"
+locus = "In adventu Domini 4.1"
+relationship = "doctrinal-illumination"
+disposition = "admitted"
+reason = "The two comings are the lots of Psalm 67:14 and the two arms of the Bridegroom."
+passage_ids = ["passage.jacques-paul-migne.patrologia-latina-volume-183.1854-paris.bernard-in-adventu-4.1-duo-adventus"]
+
+[[sources]]
+id = "bernard-advent-5-1-text"
+binding_index = 83
+binding_sha256 = "3226c1586b93ceaf5808739eeee4af9bdbf5d021d3a96ab23608d675e0f21eb9"
+source_id = "artifact.jacques-paul-migne.patrologia-latina-volume-183.1854-paris.bernard-in-adventu-5.1-checked-text-3ba65d87"
+source_fingerprint = "sha256:3ab0475425ce23dd8df96b7998a4e604193a299ee8d678686697d0fa6d70c57a"
+locus = "In adventu Domini 5.1"
+relationship = "doctrinal-illumination"
+disposition = "admitted"
+reason = "Checked Latin text of the excerpt. The middle coming is hidden, in spirit and power."
+passage_ids = ["passage.jacques-paul-migne.patrologia-latina-volume-183.1854-paris.bernard-in-adventu-5.1"]
+
+[[sources]]
+id = "bernard-advent-5-1"
+binding_index = 84
+binding_sha256 = "208e0e11b4247ab691a9918b915e6d7a97181f246a0ee8a62b7324740e6be758"
+source_id = "passage.jacques-paul-migne.patrologia-latina-volume-183.1854-paris.bernard-in-adventu-5.1"
+source_fingerprint = "sha256:06ae8df3ff48172b7674b9d8a2f624d98750ddc724503db627ecb52f5daa5da5"
+locus = "In adventu Domini 5.1"
+relationship = "doctrinal-illumination"
+disposition = "admitted"
+reason = "The middle coming is hidden, in spirit and power."
+passage_ids = ["passage.jacques-paul-migne.patrologia-latina-volume-183.1854-paris.bernard-in-adventu-5.1"]
+
+[[sources]]
+id = "lapide-john-1"
+binding_index = 85
+binding_sha256 = "aff245c79f25461aa47e6a7f56347d4d579a626b1650861acf168a3df7a5526b"
+source_id = "artifact.cornelius-a-lapide.commentaria-in-quatuor-evangelia.1908-grant-mossman.volume-5-ocr-19cdd18b"
+source_fingerprint = "sha256:52ff600e2fdd9cf5e92157d35b2f7ee874162dfefc4beeff58787084fd3eac1b"
+locus = "In Iohannem, on 1:20-28"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "The envoys expected one glorious coming; Scripture has two forerunners. Mossman’s English was read in OCR."
+missing_criteria = ["verified-transcription", "natural-excerpt-boundary", "passage-record"]
+scripture_extents = [{ token = "John", first_chapter = 1, first_verse = 20, last_chapter = 1, last_verse = 28 }]
+
+[[sources]]
+id = "lapide-paul-1614"
+binding_index = 86
+binding_sha256 = "67de73beeb08371d81151f424a8a0007b4de00225360f76c7beaf6bb94b121c3"
+source_id = "artifact.cornelius-a-lapide.commentaria-in-omnes-divi-pauli-epistolas.antwerp-1614.ia-djvu-text-197365b2"
+source_fingerprint = "sha256:aa41c60535fe74b07ae88130bf2c70aba39ae301cac11cc10b42d19bc717db58"
+locus = "Contents and end of the volume"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Opened to find its reach. It ends before Philippians and 1 Thessalonians, so it has no comment on these readings."
+
+[[sources]]
+id = "rupert-advent-3"
+binding_index = 87
+binding_sha256 = "431c49e86c1343b2e7313017c9b017f7a3f4a7e5f2c2ba0779509c5b7b549053"
+source_id = "artifact.rupert-of-deutz.de-divinis-officiis.latin-migne-pl-170.ia-djvu-ocr-2e2ca850"
+source_fingerprint = "sha256:7ec56124e31762f147f8aed197516894e92dc2d5ec7de99bcc91a9f11d1a98d3"
+locus = "De divinis officiis III.4"
+relationship = "liturgical-commentary"
+disposition = "deferred"
+reason = "The Introit comforts the Church’s rulers; the Communion comforts those who fear the judgment. He comments on the Mass and its chants, and no Scripture passage is expounded as such. Read in OCR."
+missing_criteria = ["scripture-extent", "canonical-scripture-edge", "verified-transcription", "passage-record"]
+scripture_extents = []
+
+[[sources]]
+id = "sicard-advent-3"
+binding_index = 88
+binding_sha256 = "03fe9c43b64cdb845d6277ca2c4e10e309474899273b51e1bc29f70505c885f9"
+source_id = "artifact.sicard-of-cremona.mitrale.latin-migne-pl-213.ia-djvu-ocr-ea9fd813"
+source_fingerprint = "sha256:f7ef227833c6454f7bea588021ba7c000d14f6dc1220746e710f6f3d8a19f761"
+locus = "Mitrale V.3"
+relationship = "liturgical-commentary"
+disposition = "deferred"
+reason = "Largely Rupert’s account, with John 1:19 as one of two Gospels in use. He comments on the Mass and its chants, and no Scripture passage is expounded as such. Read in OCR."
+missing_criteria = ["scripture-extent", "canonical-scripture-edge", "verified-transcription", "passage-record"]
+scripture_extents = []
+
+[[sources]]
+id = "honorius-gemma-advent-3"
+binding_index = 89
+binding_sha256 = "1829646e58b8afb6788115a3d102b08b27375400752d8cc60592a6cae132225c"
+source_id = "artifact.honorius-augustodunensis.gemma-animae.1895-garnier-migne-pl-172.ia-djvu-ocr-2ebfcb5f"
+source_fingerprint = "sha256:665511bc1fd8296ba8431c2e3e3717b6e29df4fa145e1b6706a78bf81dafd667"
+locus = "Gemma animae III.2-3 and IV.101"
+relationship = "liturgical-commentary"
+disposition = "deferred"
+reason = "The apostles call Jews and Gentiles to joy. He comments on the Mass and its chants, and no Scripture passage is expounded as such. Read in OCR."
+missing_criteria = ["scripture-extent", "canonical-scripture-edge", "verified-transcription", "passage-record"]
+scripture_extents = []
+
+[[sources]]
+id = "honorius-sacramentarium-91"
+binding_index = 89
+binding_sha256 = "1829646e58b8afb6788115a3d102b08b27375400752d8cc60592a6cae132225c"
+source_id = "artifact.honorius-augustodunensis.gemma-animae.1895-garnier-migne-pl-172.ia-djvu-ocr-2ebfcb5f"
+source_fingerprint = "sha256:665511bc1fd8296ba8431c2e3e3717b6e29df4fa145e1b6706a78bf81dafd667"
+locus = "Sacramentarium 91"
+relationship = "liturgical-commentary"
+disposition = "deferred"
+reason = "The Sunday announces the second coming. A different sentence of this chapter is already registered as a passage; it is not the one used here. He comments on the Mass and its chants, and no Scripture passage is expounded as such. Read in OCR."
+missing_criteria = ["scripture-extent", "canonical-scripture-edge", "verified-transcription", "passage-record"]
+scripture_extents = []
+
+[[sources]]
+id = "durandus-1568-advent-3"
+binding_index = 90
+binding_sha256 = "903ddf173232d539a8ed097eb13ebcc29a7ec22863754284defe5c5da0986b26"
+source_id = "artifact.william-durandus.rationale-divinorum-officiorum.1568-durandus-and-beleth-composite.ia-djvu-ocr-2bd5ccb5"
+source_fingerprint = "sha256:0743746c9c3b58e9410502e22024af6353831bc135a69f0530a4c7919a0a3b7e"
+locus = "Rationale VI.5, printing of 1568"
+relationship = "liturgical-commentary"
+disposition = "deferred"
+reason = "Rejoice is said twice for endurance, or for the two comings. He comments on the Mass and its chants, and no Scripture passage is expounded as such. Read in OCR."
+missing_criteria = ["scripture-extent", "canonical-scripture-edge", "verified-transcription", "passage-record"]
+scripture_extents = []
+
+[[sources]]
+id = "durandus-1612-advent-3"
+binding_index = 91
+binding_sha256 = "18bf2f9ef88ebc4fd5fa6eb8da943936f9c54f6df417929542fd0259b6d8b9de"
+source_id = "artifact.william-durandus.rationale-divinorum-officiorum.1612-lyon-tomus-secundus.ia-djvu-ocr-b9b266dd"
+source_fingerprint = "sha256:5be12620687e1829e19de144d3c79009d8b9dce221c126174799a60e3facbb4a"
+locus = "Rationale VI.5, printing of 1612"
+relationship = "liturgical-commentary"
+disposition = "deferred"
+reason = "The same chapter in a second printing. He comments on the Mass and its chants, and no Scripture passage is expounded as such. Read in OCR."
+missing_criteria = ["scripture-extent", "canonical-scripture-edge", "verified-transcription", "passage-record"]
+scripture_extents = []
+
+[[sources]]
+id = "gueranger-advent-3"
+binding_index = 92
+binding_sha256 = "558ebea199160e8b274c9c2703339ac898a825b18f40ab86c43cc834ca52c2f7"
+source_id = "artifact.prosper-gueranger.the-liturgical-year.english-duffy-1870-volume-1.ia-djvu-text-45b59caa"
+source_fingerprint = "sha256:1d8034d8c49335cfa0b95c6473da3bab76378c97bf83cf22648ab1410635864c"
+locus = "Advent, pp. 209-215"
+relationship = "liturgical-commentary"
+disposition = "deferred"
+reason = "The Lord may be near, and may have come, and not be known. He comments on the Mass and its chants, and no Scripture passage is expounded as such. Read in OCR."
+missing_criteria = ["scripture-extent", "canonical-scripture-edge", "verified-transcription", "passage-record"]
+scripture_extents = []
+
+[[sources]]
+id = "schuster-advent-3"
+binding_index = 93
+binding_sha256 = "aa4b5b22286d7665460c1a7d66e67c78e851dfa276b03ba252fc3f3e0706ac95"
+source_id = "artifact.ildefonso-schuster.the-sacramentary.1924-burns-oates-washbourne-volume-1-english.isidore-machine-text-e78f3515"
+source_fingerprint = "sha256:ba1999084cfbd51b025743c26d07fc6b441d12c5bdd506f9d5ce07c875628280"
+locus = "The Sacramentary I, pp. 325-329"
+relationship = "liturgical-commentary"
+disposition = "deferred"
+reason = "The friend of the Bridegroom does not take his rights; at Communion God himself speaks. He comments on the Mass and its chants, and no Scripture passage is expounded as such. Read in OCR."
+missing_criteria = ["scripture-extent", "canonical-scripture-edge", "verified-transcription", "passage-record"]
+scripture_extents = []
+
+[[sources]]
+id = "amalarius-responsory"
+binding_index = 94
+binding_sha256 = "4337893dd2354c92914fa83919149c9c4fc09a5ff0acae1a895bebbb8b2aaccd"
+source_id = "artifact.amalarius-of-metz.liber-de-ordine-antiphonarii.latin-migne-pl-105.ia-djvu-ocr-f6438466"
+source_fingerprint = "sha256:fee49e6e75127cc9264d6a1d1194669c283f53418d51dcb74c97df395e0e8481"
+locus = "De ordine antiphonarii 10"
+relationship = "liturgical-commentary"
+disposition = "deferred"
+reason = "He explains an Office responsory with the same opening words, not this antiphon. Read in OCR."
+missing_criteria = ["scripture-extent", "canonical-scripture-edge", "verified-transcription", "passage-record"]
+scripture_extents = []
+
+[[sources]]
+id = "berno-incipits"
+binding_index = 95
+binding_sha256 = "91627ca0f4708b11fe385656d239f24c7f61c6586fba44e904626276fa12952e"
+source_id = "artifact.berno-of-reichenau.libellus-de-quibusdam-rebus-ad-missae-officium-pertinentibus.latin-migne-pl-142.ia-djvu-ocr-991758f7"
+source_fingerprint = "sha256:4778aee25531318267265263f4cd2dd69bb05dcae281e5fd650bbf8d6e3433d3"
+locus = "Lists of incipits"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The lists give the opening of the Introit and no comment."
+
+[[sources]]
+id = "beleth-search"
+binding_index = 96
+binding_sha256 = "9534120e88cd80276dfb6de342fb92e5acf3ede5670cc20c140ec01de68003bb"
+source_id = "artifact.john-beleth.summa-de-ecclesiasticis-officiis.latin-migne-pl-202.ia-djvu-ocr-22b781bf"
+source_fingerprint = "sha256:8364cabda52e3c0490a6ba2aced518d8ebe2c2b59f25ad29727ddb7cd4156904"
+locus = "PL 202, whole text layer"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "A search for the opening of the Introit found no line."
+
+[[sources]]
+id = "bernold-search"
+binding_index = 97
+binding_sha256 = "7a0e001ebfd8357d767181d8ba755858f2acaff8c5740d98c8ecc73320c81aa5"
+source_id = "artifact.bernold-of-constance.micrologus-de-ecclesiasticis-observationibus.latin-migne-pl-151.ia-djvu-ocr-f7de4b32"
+source_fingerprint = "sha256:d18f2adf9a8a4257e4b9826ccbdb1d910b32559fefc9cadede2219c903d8a9bf"
+locus = "PL 151, whole text layer"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "A search for the opening of the Introit found no line."
+
+[[sources]]
+id = "douay-matthew"
+binding_index = 98
+binding_sha256 = "3c102ad52b0e722fcb9de31001ce669c22683045c14942f5245a03aa69fc19d5"
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-47-matthew-dd0ba183"
+source_fingerprint = "sha256:ed47ecb092ecb6256fb84450e8ad39d0debf2efe6c65442199a76a7fb1a8b98b"
+locus = "Matthew 11:14"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Bible text. It fixes wording and verse boundaries and makes no comment."
+
+[[sources]]
+id = "bernard-1921-search"
+binding_index = 99
+binding_sha256 = "3323a2214fcc4684041f01c65e6e7c2752c713d286e4ad8cb313c1c5a19e23f9"
+source_id = "artifact.bernard-of-clairvaux.st-bernards-sermons-for-the-seasons-volume-1.1921-dublin-browne-and-nolan.ia-djvu-text-a66ad9a3"
+source_fingerprint = "sha256:7d7edebc95dca1e4cf1a7074359b2be96f8752ec435a17537ea6a4d303e02219"
+locus = "The 1921 English volume, whole text layer"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "A search for the words of Isaiah 61:10 found no line."
+
+[[sources]]
+id = "cummiskey-postcommunion"
+binding_index = 100
+binding_sha256 = "91c859da1cd46719d934e1733566da4c76cb45a662b89190ba73abc8aadb7e7e"
+source_id = "passage.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861.publish-adv-03-postcommunion"
+locus = "Third Sunday of Advent, Postcommunion"
+relationship = "lead"
+disposition = "lead"
+reason = "A printed English of the older prayer, known from the translations inventory. It was not read or used."
+
+[[sources]]
+id = "kjv-isaiah"
+binding_index = 101
+binding_sha256 = "136ec19bcaffd8d84a6b83f9d977e6061bd82fa0f8d2c446765cd8fa006c309d"
+source_id = "artifact.church-of-england.king-james-version.ebible-engkjv.verse-text-23-isaiah-1cfe2701"
+source_fingerprint = "sha256:56e9f08dd844a44e6c892ef09c7a8fd5eb6c1413983dc2703cf0bed6739ba024"
+locus = "Isaiah 35:3-5; 61:1-11"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Bible text. It fixes wording and verse boundaries and makes no comment."
+
+[[sources]]
+id = "kjv-philippians"
+binding_index = 102
+binding_sha256 = "f04a9296fba62d156e4adadee2548a576bcd96da8eee2a0beb0f7f066da421f6"
+source_id = "artifact.church-of-england.king-james-version.ebible-engkjv.verse-text-64-philippians-7cb6794f"
+source_fingerprint = "sha256:e6e78f9f9c6d2c787f0312a53bf24c50b729f26e26470da9efd55eae3c18cd75"
+locus = "Philippians 4:4-7"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Bible text. It fixes wording and verse boundaries and makes no comment."
+
+[[sources]]
+id = "kjv-1-thessalonians"
+binding_index = 103
+binding_sha256 = "7d4faedc57e6ad1aa0a5bc32fa452d24ce399602d5982ee47d8f979844359c0d"
+source_id = "artifact.church-of-england.king-james-version.ebible-engkjv.verse-text-66-1-thessalonians-68b81afb"
+source_fingerprint = "sha256:069ed17c898d2a8f114df4b46f08e2fda78399c06b195fe40d0860d844cb8164"
+locus = "1 Thessalonians 5:14-25"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Bible text. It fixes wording and verse boundaries and makes no comment."
+
+[[sources]]
+id = "nova-vulgata-john"
+binding_index = 104
+binding_sha256 = "f8ea6fd703a89173874a5b38a4291089358a90ae5f61443e84e630b4cab2b5f3"
+source_id = "artifact.catholic-church.nova-vulgata.vatican-official-web.evangelium-secundum-ioannem-bea22a15"
+source_fingerprint = "sha256:cae54b5eca35d40ef25233b9a098f5d2e1e4142f7e70227d1f1523c385dabf18"
+locus = "John 1:6-33"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Bible text. It fixes wording and verse boundaries and makes no comment."
+
+[[sources]]
+id = "nova-vulgata-1-thessalonians"
+binding_index = 105
+binding_sha256 = "0abab9e406255fb48d94333491f012cf60e4377b8f0c1f47bb2ad1243d794cd0"
+source_id = "artifact.catholic-church.nova-vulgata.vatican-official-web.epistula-i-ad-thessalonicenses-b0f61575"
+source_fingerprint = "sha256:b87d6e225283f3305e481c41879376b4f6fb08eb82be2639675caeeb02da932f"
+locus = "1 Thessalonians 5:16-28"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Bible text. It fixes wording and verse boundaries and makes no comment."
+
+[[sources]]
+id = "nova-vulgata-philippians"
+binding_index = 106
+binding_sha256 = "cc14fc705ce60f7a64dca0ce03e9c83f529ade13cbc19299bcba1e4260885aaf"
+source_id = "artifact.catholic-church.nova-vulgata.vatican-official-web.epistula-ad-philippenses-3ffa8bf1"
+source_fingerprint = "sha256:c771749498cee66e608c61a95a5002cad333f331eb00d3803b3efc37312bc0a2"
+locus = "Philippians 4:4-8"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Bible text. It fixes wording and verse boundaries and makes no comment."
+
+[[sources]]
+id = "girm-ii"
+binding_index = 107
+binding_sha256 = "6e06da010246cd7487edff2b899db9fa30dba34a3050498da04dddf3917f7eb8"
+source_id = "artifact.catholic-church.institutio-generalis-missalis-romani.english-us-2011-emended-2021.usccb-chapter-ii-html-2026-12-03-5636017b"
+source_fingerprint = "sha256:cc029f9f8ace7c68a204712836451b217211aa9093ae803146c556906e56bb6f"
+locus = "Nos. 48, 51, 53, 61, 62, 66, 68, 74, 87"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Liturgical law on the parts of this Mass and on what may replace them."
+
+[[sources]]
+id = "girm-vii"
+binding_index = 108
+binding_sha256 = "b850a45b888a43322c38474c8999a8cede130f618bd393b95e6e17959c7992f0"
+source_id = "artifact.catholic-church.institutio-generalis-missalis-romani.english-us-2011-emended-2021.usccb-chapter-vii-html-2026-12-03-f68f86e5"
+source_fingerprint = "sha256:61a474c67c49fddf8040f50fbccb4070bb9f4d33b195d31272d727639c2d84ce"
+locus = "No. 365"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Liturgical law on the parts of this Mass and on what may replace them."
+
+[[sources]]
+id = "girm-viii"
+binding_index = 109
+binding_sha256 = "69d67eafcf13341ce7a6b807ba80d9613a2e34a496fea8d45ae26287c1a0cd23"
+source_id = "artifact.catholic-church.institutio-generalis-missalis-romani.english-us-2011-emended-2021.usccb-chapter-viii-html-2026-12-03-27dc57d0"
+source_fingerprint = "sha256:ad41dcdfe3e1e9dd41499fa8d7d4440a70477a00c7ee85303b15ce40c80d31cd"
+locus = "Nos. 372, 374"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Liturgical law on the parts of this Mass and on what may replace them."
+
+[[sources]]
+id = "usccb-readings-page-3-december"
+binding_index = 110
+binding_sha256 = "f2d79de740c0a2924037d1ebff0e99d826ee137ffebf64c8e2e97ebd8b4cec36"
+source_id = "artifact.united-states-conference-of-catholic-bishops.daily-readings.2026-12-03-page-for-2026-12-13.lectionary-8-5b57ea68"
+source_fingerprint = "sha256:78f914009cba47784aa9207c3ceb7ae6e5c9f5d1822e9150a46dbe5ec2d0c142"
+locus = "Whole page"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The appointed citations and extents for Lectionary no. 8. No wording is kept."
+
+[[sources]]
+id = "usccb-calendar-2027-13-december"
+binding_index = 111
+binding_sha256 = "82b9a389c31edd2b52e07b2ff6ed02c7fa5cf1d9d65d99d7b874eceea62dc805"
+source_id = "passage.united-states-conference-of-catholic-bishops.liturgical-calendar-dioceses-united-states.2027.december-13-third-sunday-of-advent"
+source_fingerprint = "sha256:a4448804c0b197a5d3c281b5ba739221b8d0fc06d9c54d5fa4d8f5ee08960fcc"
+locus = "Entry for 13 December 2026"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Third Sunday of Advent, violet or rose, Lectionary no. 8. No other celebration stands on the date."
+
+[[sources]]
+id = "usccb-calendar-2026-13-december"
+binding_index = 112
+binding_sha256 = "76fcf661d458588b709bd5c2021f1585b6bd54b4995ec3b822c1fe48c11ff4a4"
+source_id = "passage.united-states-conference-of-catholic-bishops.liturgical-calendar-dioceses-united-states.2026.december-13-third-sunday-of-advent"
+source_fingerprint = "sha256:d3accd4eab9c697fe9534dfc7427af71c072a92f67e8e73c344f51e52fc59883"
+locus = "Entry for 13 December 2026"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The same entry in the preceding year’s calendar."
+
+[[sources]]
+id = "book-of-blessings-wreath"
+binding_index = 113
+binding_sha256 = "32b8515fb32d56d364a8cf3869085059b5b6a2866dd2697db23e344562aa3f19"
+source_id = "artifact.catholic-church.de-benedictionibus.2026-12-03-catholic-culture-1989-us-transcription.advent-wreath-html-bfb600dc"
+source_fingerprint = "sha256:6f81ccc626dce7862e215b6b6ac4fa825c9a864fc04e1583626392c976b5f177"
+locus = "Nos. 1509-1518"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Order for blessing an Advent wreath. It adds no text to this Mass."
+
+[[sources]]
+id = "notitiae-22-sources"
+binding_index = 114
+binding_sha256 = "6ffa42edf09129333df1ff3c0f7f53eb3ac1fd240840e1706ee7d529856a5ed2"
+source_id = "artifact.holy-see.notitiae.1986-volume-22-numbers-240-242.official-complete-pdf-3fa22ee9"
+source_fingerprint = "sha256:91fa4424d533c4f37e8688ae4336aadcf0fe578e077d9132003676888e306ef5"
+locus = "Pp. 484-488"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Johnson and Ward list the early sources of the Sunday’s prayers."
+
+[[sources]]
+id = "augustine-tract-john-4-7"
+binding_index = 115
+binding_sha256 = "4dea4b486ed675ec3ba08b32202a53eba3f7512f26ef6e89c13a25d701d995e2"
+source_id = "passage.nicene-and-post-nicene-fathers.series-1-volume-7.new-york-1888.augustine-tract-in-io-4.7"
+source_fingerprint = "sha256:ebbc4d5416f4a95ce3cc9e7a8643c9bf0b34b0c3f2f018d74bd22e39490b102b"
+locus = "In Iohannis evangelium 4.7"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "A herald clears people out of a judge’s way; John calls them to him."
+passage_ids = ["passage.nicene-and-post-nicene-fathers.series-1-volume-7.new-york-1888.augustine-tract-in-io-4.7"]
+
+[[sources]]
+id = "bede-luke-4-transcription"
+binding_index = 116
+binding_sha256 = "67eff7ae3010a107cd525d30b9521ec4062f56424d5b6262eb74a6b24b1507c5"
+source_id = "artifact.bede.in-lucae-evangelium-expositio.latin-migne-corpus-corporum-web-2026-07-25.wikisource-in-lucam-116db0ca"
+source_fingerprint = "sha256:a8214a57556d9412ed34e019cedb24cfaeaa8a7160276453c7b23875c0214805"
+locus = "In Lucam on 4:16-21, PL 92, 0372C-0375A"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The year of favour is the Church’s time on pilgrimage, and the last recompense comes after it. Reading 3 depends on this comment. What Bede says of the anointing is mostly Jerome’s and Ambrose’s, and the end of his comment on 4:21 is Ambrose’s; the Scripture edges say so."
+passage_ids = ["passage.bede.in-lucae-evangelium-expositio.latin-migne-corpus-corporum-web-2026-07-25.luke-4-16a", "passage.bede.in-lucae-evangelium-expositio.latin-migne-corpus-corporum-web-2026-07-25.luke-4-16b", "passage.bede.in-lucae-evangelium-expositio.latin-migne-corpus-corporum-web-2026-07-25.luke-4-17", "passage.bede.in-lucae-evangelium-expositio.latin-migne-corpus-corporum-web-2026-07-25.luke-4-18", "passage.bede.in-lucae-evangelium-expositio.latin-migne-corpus-corporum-web-2026-07-25.luke-4-19", "passage.bede.in-lucae-evangelium-expositio.latin-migne-corpus-corporum-web-2026-07-25.luke-4-20", "passage.bede.in-lucae-evangelium-expositio.latin-migne-corpus-corporum-web-2026-07-25.luke-4-21"]
+
+[[sources]]
+id = "bede-luke-1-transcription"
+binding_index = 116
+binding_sha256 = "67eff7ae3010a107cd525d30b9521ec4062f56424d5b6262eb74a6b24b1507c5"
+source_id = "artifact.bede.in-lucae-evangelium-expositio.latin-migne-corpus-corporum-web-2026-07-25.wikisource-in-lucam-116db0ca"
+source_fingerprint = "sha256:a8214a57556d9412ed34e019cedb24cfaeaa8a7160276453c7b23875c0214805"
+locus = "In Lucam on 1:46-55, PL 92, 0321C-0323B"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Mary’s humility opened the way for life, as Eve’s pride let in death. The comment on 1:51 is mostly Augustine’s, and one remark on 1:55 is Ambrose’s; the Scripture edges say so."
+passage_ids = ["passage.bede.in-lucae-evangelium-expositio.latin-migne-corpus-corporum-web-2026-07-25.luke-1-46", "passage.bede.in-lucae-evangelium-expositio.latin-migne-corpus-corporum-web-2026-07-25.luke-1-48", "passage.bede.in-lucae-evangelium-expositio.latin-migne-corpus-corporum-web-2026-07-25.luke-1-49", "passage.bede.in-lucae-evangelium-expositio.latin-migne-corpus-corporum-web-2026-07-25.luke-1-50", "passage.bede.in-lucae-evangelium-expositio.latin-migne-corpus-corporum-web-2026-07-25.luke-1-51", "passage.bede.in-lucae-evangelium-expositio.latin-migne-corpus-corporum-web-2026-07-25.luke-1-52", "passage.bede.in-lucae-evangelium-expositio.latin-migne-corpus-corporum-web-2026-07-25.luke-1-54", "passage.bede.in-lucae-evangelium-expositio.latin-migne-corpus-corporum-web-2026-07-25.luke-1-55"]
+
+[[sources]]
+id = "lapide-luke-1"
+binding_index = 117
+binding_sha256 = "4f511e7bdf15602b025e1fb265c2551c71a54b58f4eb57b94332f37f1d118ccd"
+source_id = "artifact.cornelius-a-lapide.commentaria-in-quatuor-evangelia.1908-grant-mossman.volume-4-ocr-4597e03c"
+source_fingerprint = "sha256:b3e8ee8ed7e1edb5a0cb785f6824c0b79d5feacb24a37aba3eab32416b22bd9e"
+locus = "In Lucam on 1:46-55, pp. 41-57"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "Luke 1:47 alludes to Isaiah 61:10. Mossman’s English was read in OCR."
+missing_criteria = ["verified-transcription", "natural-excerpt-boundary", "passage-record"]
+scripture_extents = [{ token = "Luke", first_chapter = 1, first_verse = 46, last_chapter = 1, last_verse = 55 }]
+
+[[sources]]
+id = "lapide-luke-4"
+binding_index = 117
+binding_sha256 = "4f511e7bdf15602b025e1fb265c2551c71a54b58f4eb57b94332f37f1d118ccd"
+source_id = "artifact.cornelius-a-lapide.commentaria-in-quatuor-evangelia.1908-grant-mossman.volume-4-ocr-4597e03c"
+source_fingerprint = "sha256:b3e8ee8ed7e1edb5a0cb785f6824c0b79d5feacb24a37aba3eab32416b22bd9e"
+locus = "In Lucam on 4:16-21, pp. 160-164"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "The jubilee is the whole time of Christianity, and it is vengeance on the demons. He quotes Isaiah 35:4 to explain it. Mossman’s English was read in OCR."
+missing_criteria = ["verified-transcription", "natural-excerpt-boundary", "passage-record"]
+scripture_extents = [{ token = "Luke", first_chapter = 4, first_verse = 16, last_chapter = 4, last_verse = 21 }]
+
+[[sources]]
+id = "cyril-luke-4-18-21"
+binding_index = 118
+binding_sha256 = "5f84ae88414dd0bf7803a41fbaaf355db3145fb020792a97867749ab07d787a4"
+source_id = "artifact.cyril-of-alexandria.commentary-on-luke.english-payne-smith-pearse-web-2026-09-05.cyril-on-luke-02-sermons-12-25-01eecdb0"
+source_fingerprint = "sha256:d35ef345afed6bdb64afe438a359fb7bcbe17cc9091bbe0f2d65a765bd149bf9"
+locus = "In Lucam on 4:18-21, pp. 59-63"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Christ was anointed for us, freed the captives by binding Satan, and is himself the acceptable year. The day of restitution is the day of judgment. Readings 1 and 3 depend on this comment."
+passage_ids = ["passage.cyril-of-alexandria.commentary-on-luke.english-payne-smith-pearse-web-2026-09-05.luke-4-18-21"]
+
+[[sources]]
+id = "origen-luke-8"
+binding_index = 119
+binding_sha256 = "a426df56ce91bfa1c24691eb26ec483bba51e09fba7d1b50c6e3c409953a947d"
+source_id = "artifact.origen.homiliae-in-lucam.2026-12-03-latin-migne-wikisource.wikisource-latin-text-6818be31"
+source_fingerprint = "sha256:1e9c770ac99f56b6d9f21991ff71d0e5436d83c65e79d3182db0cec93b21c587"
+locus = "Homiliae in Lucam 8, on Luke 1:46-51, in Jerome’s Latin"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The Lord cannot grow; he is made great when the soul, his image, is made great. Support for Reading 2."
+passage_ids = ["passage.origen.homiliae-in-lucam.2026-12-03-latin-migne-wikisource.homily-8"]
+
+[[sources]]
+id = "origen-luke-32"
+binding_index = 119
+binding_sha256 = "a426df56ce91bfa1c24691eb26ec483bba51e09fba7d1b50c6e3c409953a947d"
+source_id = "artifact.origen.homiliae-in-lucam.2026-12-03-latin-migne-wikisource.wikisource-latin-text-6818be31"
+source_fingerprint = "sha256:1e9c770ac99f56b6d9f21991ff71d0e5436d83c65e79d3182db0cec93b21c587"
+locus = "Homiliae in Lucam 32, on Luke 4:14-20, in Jerome’s Latin"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The captives are those Satan had bound; the acceptable year may be a year still to come. Support for Reading 3."
+passage_ids = ["passage.origen.homiliae-in-lucam.2026-12-03-latin-migne-wikisource.homily-32"]
+
+[[sources]]
+id = "theodoret-1-thessalonians-5-16-19"
+binding_index = 120
+binding_sha256 = "9f6e6ff123c52e051a0c8069d9dabf8bccdea60a5f535e1af71aca0db55eefae"
+source_id = "passage.theodoret-of-cyrus.interpretatio-epistolae-i-ad-thessalonicenses.1864-migne-pg82-paris.1-thessalonians-5-16-19"
+source_fingerprint = "sha256:4aca25b0cc3006d50b6f6ce346ea1f67eb84bdcab4d3de8b967a58335200c78a"
+locus = "In 1 Thessalonicenses, on 5:16-19, PG 82"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Joy is kept in poverty, sickness and prison, and prayer at every task. Support for Readings 1, 2 and 3."
+passage_ids = ["passage.theodoret-of-cyrus.interpretatio-epistolae-i-ad-thessalonicenses.1864-migne-pg82-paris.1-thessalonians-5-16-19"]
+
+[[sources]]
+id = "theodoret-1-thessalonians-5-20-24"
+binding_index = 121
+binding_sha256 = "dd052d12c72bd76ee01fd97ffdd34118b91628d62dcf4722cc342afe615ab06c"
+source_id = "passage.theodoret-of-cyrus.interpretatio-epistolae-i-ad-thessalonicenses.1864-migne-pg82-paris.1-thessalonians-5-20-24"
+source_fingerprint = "sha256:81d22f6106471e5be7722885ff663211b47f6336166937658f70ea5dab9bd08a"
+locus = "In 1 Thessalonicenses, on 5:20-24, PG 82"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Prophecy is to be tested and kept. On 5:23 the spirit is the gift, kept by purity of soul and body. Support for Readings 1, 2 and 3."
+passage_ids = ["passage.theodoret-of-cyrus.interpretatio-epistolae-i-ad-thessalonicenses.1864-migne-pg82-paris.1-thessalonians-5-20-24"]

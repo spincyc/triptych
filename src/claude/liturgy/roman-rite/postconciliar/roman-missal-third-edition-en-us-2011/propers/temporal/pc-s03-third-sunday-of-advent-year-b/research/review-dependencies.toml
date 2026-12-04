@@ -1,0 +1,50 @@
+# Controlling evidence this leaf's research reads outside the leaf and outside
+# the ancestry of its registered source bindings. Written on 2026-12-03 by the
+# research stage (iteration 0) of proper-study run 6ebc2e3cd4749e63. The engine
+# separately seals the leaf's own research/, propers/ and instance/ records,
+# every bound source record with its ancestry and available payloads, and every
+# file and source the chronology record opens or cites.
+#
+# - The Third Sunday of Advent directory is this edition's canonical shared
+#   Missal owner. The research stage added findings 4-10 to it.
+# - The edition registry directory holds the index, the formula dispositions and
+#   the 2026 occurrence record (row PC-S03-B) that research/context.md resolves.
+# - The two postconciliar calendar files are the finding aids used for the day
+#   and precedence. They give the Communion antiphon's source without Cf., which
+#   this leaf records and does not follow.
+# - The two postconciliar proper inventories hold the advent-3 rows, read as
+#   leads to the orations' early sources. The Latin and English rights records
+#   settle why neither the Latin typical text nor the approved English is
+#   reproduced.
+# - The author-standing registry decides which authors carry a reading. The
+#   formulary-loci file and the passage-commentary index are the finding aids.
+# - The six Scripture-chronology files are the corpus whose answer is
+#   research/chronology.toml, chronology-annotations.tex and
+#   chronology-table.tex. This stage changed none of them.
+# - The remaining paths are the Clementine canon data and the verse texts the
+#   chronology computation opens. The Douay directory is also where research
+#   read its study-text boundaries.
+paths = [
+  "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/shared/formularies/pc-s03-third-sunday-of-advent",
+  "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/registry",
+  "src/sources/calendars/postconciliar/propers.yaml",
+  "src/sources/calendars/postconciliar/rubrics.yaml",
+  "src/sources/inventories/postconciliar-proper-translations-v1.toml",
+  "src/sources/inventories/postconciliar-proper-latin-provenance-v1.toml",
+  "src/sources/inventories/liturgical-english-rights-v1.toml",
+  "src/sources/inventories/postconciliar-latin-rights-v1.toml",
+  "src/sources/inventories/author-standing-v1.toml",
+  "src/sources/commentary/formulary-loci.yaml",
+  "src/sources/commentary/passage-commentary-index.yaml",
+  "src/sources/chronology/profiles.yaml",
+  "src/sources/chronology/events.yaml",
+  "src/sources/chronology/composition.yaml",
+  "src/sources/chronology/bindings.yaml",
+  "src/sources/chronology/gaps.yaml",
+  "src/sources/chronology/orientation.yaml",
+  "src/sources/works/catholic-church/vulgata-clementina/editions/ebible-latvuc/artifacts/book-index-fcad78c2",
+  "src/sources/bibles/clementine-vulgate/chapters",
+  "src/sources/works/english-college-of-douay/douay-rheims-bible/editions/challoner-gutenberg-1581",
+  "src/sources/works/convocation-of-canterbury/revised-version/editions/ebible-eng-rv",
+  "src/sources/works/ebible-org/world-english-bible/editions/catholic-eng-web-c",
+]

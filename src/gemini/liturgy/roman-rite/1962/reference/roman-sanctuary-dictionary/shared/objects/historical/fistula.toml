@@ -1,0 +1,101 @@
+schema_version = 1
+id = "obj-fistula"
+workflow_state = "publication-ready"
+presentation_mode = "illustrated"
+preferred_english_name = "Eucharistic Reed"
+latin_headword = "Fistula eucharistica"
+alternate_english_names = ["Communion reed", "Calamus"]
+alternate_latin_names = ["Calamus", "Pugillaris", "Siphon"]
+sort_name = "01 Eucharistic Reed"
+categories = ["historical"]
+periods = ["early-roman-and-late-antique", "medieval"]
+statuses = ["historical-discontinued-before-1962"]
+ceremonies = ["historical-only"]
+related_objects = ["obj-chalice"]
+
+[presence]
+locations = ["Early Roman and medieval altars; retained historically only at Papal Solemn Mass"]
+contexts = ["Pre-1962 instrument for receiving the Precious Blood from the chalice without spilling"]
+composition_ids = ["plt-16-historical-pre-1962"]
+local_variability = "possible"
+
+[handling]
+ordinary_handlers = ["bishop", "priest", "deacon"]
+server_relation = "not-normally-present"
+
+[audience_relevance]
+altar_server = "exclude"
+sacristan = "exclude"
+mc_trainer = "exclude"
+general_reader = "required"
+pontifical = "exclude"
+
+[[claims]]
+id = "clm-fistula-01-identity"
+kind = "identity"
+text = "A slender precious-metal drinking tube formerly used to draw the Precious Blood from the chalice during Communion under both kinds (top left)."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-braun-fist"]
+as_of = 1962-06-23
+
+[[claims]]
+id = "clm-fistula-02-appearance"
+kind = "appearance"
+text = "A narrow gold or silver tube fitted with two decorative finger-grip rings and a slightly flared mouthpiece."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-braun-fist"]
+as_of = 1962-06-23
+
+[[claims]]
+id = "clm-fistula-03-liturgical-use"
+kind = "liturgical-use"
+text = "Guarded against spilling the Precious Blood when clergy and faithful received from large ministerial chalices in antiquity and the Middle Ages."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-braun-fist", "src-dur-fist"]
+as_of = 1962-06-23
+
+[[claims]]
+id = "clm-fistula-04-ceremonial-presence"
+kind = "ceremonial-presence"
+text = "Discontinued from ordinary Roman diocesan and parish worship centuries before 1962; survived solely as an ancient vestige of Papal Solemn Mass."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-braun-fist"]
+as_of = 1962-06-23
+
+[[claims]]
+id = "clm-fistula-05-chronology"
+kind = "chronology"
+text = "Attested in the Roman Ordines from the seventh and eighth centuries through the high Middle Ages, disappearing from general Western usage as Communion under one kind became universal."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-braun-fist"]
+as_of = 1962-06-23
+
+[[sources]]
+id = "src-braun-fist"
+binding = "edition.joseph-braun.handbuch-der-paramentik.herder-1912"
+locus = "Part I (Fistula eucharistica)"
+role = "specialist-secondary"
+verification_state = "claim-verified"
+checked_on = 2026-12-03
+
+[[sources]]
+id = "src-dur-fist"
+binding = "edition.william-durandus.rationale-divinorum-officiorum.1568-durandus-and-beleth-composite"
+locus = "Rationale divinorum officiorum, Book IV"
+role = "historical-primary"
+verification_state = "claim-verified"
+checked_on = 2026-12-03
+
+[[artwork]]
+id = "art-16-historical-pre-1962"
+view = "comparison"
+asset = "shared/artwork/graphite/rsd-art-16-historical-pre-1962.png"
+review_state = "approved"
+depicts = ["obj-fistula", "obj-flabellum", "obj-triple-reed", "obj-folded-chasuble"]
+scale_mode = "not-to-common-scale"
+render_owner = "obj-fistula"
+
+[[audience_note]]
+audience = "general-reader"
+text = "Never used in ordinary 1962 parish or cathedral Masses; illustrates how ancient Roman reverence safeguarded every drop of the Precious Blood."
+claim_ids = ["clm-fistula-05-chronology"]

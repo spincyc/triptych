@@ -1,0 +1,113 @@
+schema_version = 1
+id = "obj-gradines-and-reredos"
+workflow_state = "publication-ready"
+presentation_mode = "illustrated"
+preferred_english_name = "Gradines and Reredos"
+latin_headword = "Gradus candelabrorum et retabulum"
+alternate_english_names = ["Candle steps", "Retable", "Altar screen"]
+alternate_latin_names = ["Gradus altaris", "Dossale"]
+sort_name = "02 Gradines and Reredos"
+categories = ["church-and-sanctuary"]
+periods = ["roman-1962-horizon"]
+statuses = ["practical-local-furnishing"]
+ceremonies = ["low-mass", "missa-cantata", "solemn-mass", "pontifical-mass"]
+related_objects = ["obj-high-altar", "obj-altar-candlesticks", "obj-altar-crucifix"]
+
+[presence]
+locations = ["Immediately behind the rear edge of the altar mensa"]
+contexts = ["Elevated shelves for candlesticks and reliquaries", "Architectural backdrop framing the high altar"]
+composition_ids = ["plt-02-sanctuary-architecture"]
+local_variability = "possible"
+
+[handling]
+ordinary_handlers = ["sacristan", "acolyte"]
+server_relation = "recognizes-only"
+prepares = ["sacristan"]
+warnings = ["Never step onto the mensa to light candles on high gradines; use a candle lighter from the predella."]
+
+[audience_relevance]
+altar_server = "useful"
+sacristan = "required"
+mc_trainer = "useful"
+general_reader = "required"
+pontifical = "useful"
+
+[[claims]]
+id = "clm-gradines-and-reredos-01-identity"
+kind = "identity"
+text = "Stepped narrow ledges (gradines) rising behind the mensa to hold candlesticks, backed by a carved architectural screen or retable (reredos) (top right)."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-fort-grad", "src-braun-grad"]
+as_of = 1962-06-23
+
+[[claims]]
+id = "clm-gradines-and-reredos-02-appearance"
+kind = "appearance"
+text = "Gradines step back cleanly from the rear edge of the table so the mensa itself stays clear for the corporal, chalice, and Missal."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-fort-grad"]
+as_of = 1962-06-23
+
+[[claims]]
+id = "clm-gradines-and-reredos-03-liturgical-use"
+kind = "liturgical-use"
+text = "Practical Roman furnishings rather than strict rubrical requirements; they support the altar crucifix, candlesticks, and permitted floral vases or reliquaries."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-rg-grad", "src-fort-grad"]
+as_of = 1962-06-23
+
+[[claims]]
+id = "clm-gradines-and-reredos-04-ceremonial-presence"
+kind = "ceremonial-presence"
+text = "Common in Tridentine and nineteenth-century sanctuaries; stripped of flowers during Penitential seasons and Requiems."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-fort-grad"]
+as_of = 1962-06-23
+
+[[sources]]
+id = "src-fort-grad"
+binding = "edition.adrian-fortescue.ceremonies-of-the-roman-rite-described.twelfth-revised-1962"
+locus = "Part I, ch. I (The Altar and its Furniture)"
+role = "ceremonial-book"
+verification_state = "claim-verified"
+checked_on = 2026-12-03
+
+[[sources]]
+id = "src-rg-grad"
+binding = "passage.catholic-church.missale-romanum.vatican-typica-1962.rubricae-generales-altar-preparation"
+locus = "Rubricae generales 527"
+role = "governing-liturgical-book"
+verification_state = "claim-verified"
+checked_on = 2026-12-03
+
+[[sources]]
+id = "src-braun-grad"
+binding = "edition.joseph-braun.handbuch-der-paramentik.herder-1912"
+locus = "Part II (Altaraufbau und Retabel)"
+role = "specialist-secondary"
+verification_state = "claim-verified"
+checked_on = 2026-12-03
+
+[[artwork]]
+id = "art-02-sanctuary-architecture"
+view = "comparison"
+asset = "shared/artwork/graphite/rsd-art-02-sanctuary-architecture.png"
+review_state = "approved"
+depicts = ["obj-high-altar", "obj-gradines-and-reredos", "obj-tabernacle-conopaeum", "obj-sanctuary-lamp"]
+scale_mode = "not-to-common-scale"
+render_owner = "obj-high-altar"
+
+[[audience_note]]
+audience = "altar-server"
+text = "Use the taper lighter rather than reaching across the mensa when lighting candles set on raised gradines."
+claim_ids = ["clm-gradines-and-reredos-03-liturgical-use"]
+
+[[audience_note]]
+audience = "sacristan"
+text = "Keep reliquaries and flowers on the gradines only when the liturgical class of the day permits them."
+claim_ids = ["clm-gradines-and-reredos-04-ceremonial-presence"]
+
+[[audience_note]]
+audience = "general-reader"
+text = "On major feasts the gradines carry six candlesticks and flowers; during Advent, Lent, and Requiems the flowers disappear to mark penance."
+claim_ids = ["clm-gradines-and-reredos-04-ceremonial-presence"]

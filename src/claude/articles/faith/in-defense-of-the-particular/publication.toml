@@ -5,31 +5,29 @@ source = "research/source-bindings.toml"
 [document]
 type = "article-v1"
 pdftitle = 'In Defense of the Particular'
-pdfsubject = 'A discursive theological article on the scandal of particularity: why the concrete and singular is fitting to divine action'
-kicker = 'Faith and Theology'
-subkicker = 'A Discursive Article'
+pdfsubject = 'An article on how the God who causes all things acts through one people, one Incarnation, particular sacraments, providence and the neighbour at hand, read beside Naaman the Syrian and the objections of Celsus, Porphyry, Rousseau and Lessing'
+kicker = 'A Triptych Article'
 title = 'In Defense of the Particular'
-subtitle = 'On the Scandal of Particularity'
-notes-parskip = '0.45em'
+subtitle = 'The God of All the Earth\\and the Waters of One River'
+tocdepth = '2'
+contents = "compact"
 notes = "endnotes"
 
 [document.main]
 body = [
-  'sections/00-the-offense-at-nazareth',
-  'sections/10-the-objection-at-full-strength',
-  'sections/20-what-actually-exists',
-  'sections/30-the-fewest-of-any-people',
-  'sections/40-the-word-in-a-part',
-  'sections/50-this-water-this-bread',
-  'sections/52-the-ugly-broad-ditch',
-  'sections/55-the-objection-in-its-newest-form',
-  'sections/57-the-size-of-the-sky',
-  'sections/60-a-name-which-no-man-knoweth',
+  'sections/00-the-rivers-of-damascus',
+  'sections/10-five-sparrows',
+  'sections/20-the-fewest-of-any-people',
+  'sections/30-the-root-bears-thee',
+  'sections/40-one-house-in-the-city',
+  'sections/50-why-so-late',
+  'sections/60-how-many-men',
+  'sections/70-not-much-the-cleaner',
+  'sections/80-by-a-sort-of-lot',
   '\clearpage',
 ]
 appendices = [
   '\clearpage',
-  { source = 'sections/85-objections-synopsis', roles = ['synopsis'] },
   { source = 'sections/90-scope-method-qualifications', roles = ['scope-appendix'] },
   { source = 'sections/99-references', roles = ['references'] },
 ]

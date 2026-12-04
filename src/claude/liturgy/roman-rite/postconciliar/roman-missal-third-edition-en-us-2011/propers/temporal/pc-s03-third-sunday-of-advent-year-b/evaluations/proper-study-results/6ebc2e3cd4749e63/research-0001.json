@@ -1,0 +1,64 @@
+{
+  "artifact_path": "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b/research/scope.md",
+  "disposition": "PASS",
+  "finding_dispositions": [
+    {
+      "id": "RES-CHRONOLOGY-STALE",
+      "note": "Chronology record and annotations regenerated after the last edit they depend on; both --check commands exit 0.",
+      "outcome": "repaired"
+    },
+    {
+      "id": "RES-LUKE-4-SWEEP",
+      "note": "Bede was read in a clean transcription, with Cyril of Alexandria on 4:18-21, Origen and Lapide, for Luke 1:46-55 and Luke 4:16-21. They are in scope 3.2 and 3.4 and bound, except Origen, whose state awaits registration. Lapide's link between Luke 1:47 and Isaiah 61:10 corrects the former negative.",
+      "outcome": "repaired"
+    },
+    {
+      "id": "RES-THEODORET-1-THESS",
+      "note": "His comment on 5:16-24 was read in Greek in the PG 82 text. It is in scope 3.3; the negative is removed and binding 72 and its row now record the comment.",
+      "outcome": "repaired"
+    },
+    {
+      "id": "RES-READING-3-VENGEANCE",
+      "note": "Reading 3 now says what the year and the day are, on whom the vengeance falls, and why both are good news, with each Father credited for his own part and the joins marked as synthesis. Jerome and Ambrose are reported as they write. The difficulty test has the outcome.",
+      "outcome": "repaired"
+    },
+    {
+      "id": "RES-READING-1-CLAIM",
+      "note": "The claim now rests on what Jerome, Cyril of Jerusalem and Gregory of Nyssa say of baptism. Augustine agrees that the I is the Church's and does not mention baptism there; his further step stays his. The table, inference and comparison follow.",
+      "outcome": "repaired"
+    },
+    {
+      "id": "RES-NYSSA-SPEAKER",
+      "note": "Scope, interpretations, the disposition row and the fragment-loci basis now say that Gregory invites the whole congregation, himself included.",
+      "outcome": "repaired"
+    },
+    {
+      "id": "RES-TRACT-4-1",
+      "note": "Tract. 4.1 has its own deferred row that states Reading 2's dependence on it and what admission still needs.",
+      "outcome": "repaired"
+    },
+    {
+      "id": "RES-FORCED-CONTRIBUTIONS",
+      "note": "The forced links are replaced by the plain ones the finding gives, and elements that only touch a reading are marked so.",
+      "outcome": "repaired"
+    },
+    {
+      "id": "RES-NOTITIAE-44-LOCUS",
+      "note": "Binding 22 is now journal p. 369 (physical p. 51) and binding 23 printed p. 7 (physical p. 15); both rows follow.",
+      "outcome": "repaired"
+    }
+  ],
+  "iteration": 1,
+  "notes": [
+    "Files changed by this stage, to commit: src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b/research/{scope.md,interpretations.md,source-bindings.toml,source-dispositions.toml,chronology.toml,chronology-annotations.tex}; src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b/propers/verified.md; src/sources/commentary/fragment-loci.yaml (one basis text, Gregory of Nyssa).",
+    "For source registration, to register, bind and dispose: Origen, Homiliae in Lucam, Jerome's Latin, transcription of PL 26 (1845), https://la.wikisource.org/w/index.php?title=Translatio+XXXIX+Homiliarum&action=raw, 222,229 bytes, SHA-256 f40ed4e99845de1407efcb080842a41305ecef4f185e8dcf2c2602ebc75153b3, fetched 2026-12-03. Receipt: .scratch/run06/workers/research-1/dl/origen-luke.wiki. Support only: homily 8 on Luke 1:46-51 and homily 32 on Luke 4:14-20.",
+    "For source registration, to admit if the text allows: Augustine, In Iohannis evangelium 4.1 (row augustine-tract-john-4-1), on which Reading 2 depends. The passage is in the registered NPNF I.7 text.",
+    "For source registration, to consider for passage records: Cyril of Alexandria on Luke 4:18-21 (binding 118, tracked page), Bede on Luke 4:18-21 (binding 116, remote transcription; Reading 3 depends on both), and Theodoret on 1 Thessalonians 5:16-24 (binding 72, Greek OCR; the library has no work record for his commentary on this letter).",
+    "If registration edits any leaf file the chronology pins, the chronology record and annotations must be written again.",
+    "Checks run and passing: source-dispositions --mode source, tools/source-library validate, check-source-family-migration, check-source-containment, check-catena.",
+    "The review's advisories were also taken up: the pages and numbers cited for the 2002 Missal and the Ordo lectionum, Augustine's mitra, the Baptist sentence in Reading 1, and the standing of the Mystagogical Lectures and of Eusebius.",
+    "Remaining limits: the library's own scan of Origen's homilies was not in the checkout and its host's certificate failed verification, so the Latin Wikisource transcription was read. Augustine's De consensu evangelistarum and Quaestiones evangeliorum and Bernard's Missus est homilies are listed for Luke 1 by chapter only and were not opened."
+  ],
+  "stage": "research",
+  "summary": "All nine blocking findings are repaired in the leaf's research records. Bede, Cyril of Alexandria, Origen and Lapide on Luke, and Theodoret on 1 Thessalonians 5, were read and are now used. Reading 3 now argues how the year of favour and the day of vengeance are both good news. The chronology record and annotations were regenerated last and both --check commands exit 0. Source registration has one new source state to register (Origen) and several passages to consider for admission."
+}

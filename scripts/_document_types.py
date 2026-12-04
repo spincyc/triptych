@@ -95,7 +95,7 @@ END = re.compile(r"%@\s*end\s*\Z")
 PATH_ENTRY = re.compile(r"[A-Za-z0-9_][A-Za-z0-9_./-]*\Z")
 OUTPUT_ROLES = ("canonical", "synthesis", "homily")
 # A reference every template may make without declaring it.
-BUILTIN_FIELDS = ("document",)
+BUILTIN_FIELDS = ("document", "provider")
 RESERVED_TEMPLATE_NAMES = frozenset({"main.tex", "synthesis.tex", "homily.tex"})
 
 
@@ -626,6 +626,8 @@ def _expand(decl: Declaration, edition: Edition, template: Path, projections: di
 def _field(decl: Declaration, edition: Edition, name: str) -> str:
     if name == "document":
         return decl.document
+    if name == "provider":
+        return decl.provider
     if name in edition.options:
         # The chosen value, already one of the type's own fragment names, so a
         # template may build a path from it (``shared/@{form}-ceremony``).

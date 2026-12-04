@@ -1,0 +1,116 @@
+schema_version = 1
+id = "obj-purificator"
+workflow_state = "publication-ready"
+presentation_mode = "illustrated"
+preferred_english_name = "Purificator"
+latin_headword = "Purificatorium"
+alternate_english_names = ["Chalice cloth"]
+alternate_latin_names = ["Mundatorium"]
+sort_name = "02 Purificator"
+categories = ["linens-and-textiles"]
+periods = ["roman-1962-horizon"]
+statuses = ["universal-roman"]
+ceremonies = ["low-mass", "missa-cantata", "solemn-mass", "pontifical-mass", "requiem-mass"]
+confusable_with = ["obj-corporal", "obj-lavabo-towel"]
+related_objects = ["obj-chalice", "obj-paten", "obj-corporal", "obj-lavabo-towel"]
+pronunciation_key = "poo-ree-fee-kah-TOH-ree-oom"
+
+[presence]
+locations = ["Laid across the mouth of the chalice beneath the paten before Mass; beside the corporal during Mass"]
+contexts = ["Wipes the chalice, paten, and celebrant's fingers and lips at the ablutions"]
+composition_ids = ["plt-06-altar-linens"]
+local_variability = "possible"
+
+[handling]
+ordinary_handlers = ["priest", "bishop", "deacon", "subdeacon"]
+server_relation = "must-not-handle"
+prepares = ["sacristan"]
+stores = ["sacristan"]
+warnings = ["Never confuse the purificator with the lavabo finger towel; after Mass its first washing goes into the sacrarium because it contacts the Precious Blood."]
+
+[audience_relevance]
+altar_server = "required"
+sacristan = "required"
+mc_trainer = "required"
+general_reader = "required"
+pontifical = "useful"
+
+[[claims]]
+id = "clm-purificator-01-identity"
+kind = "identity"
+text = "The oblong white linen cloth folded lengthwise in thirds and used to dry the chalice, paten, and celebrant's lips and fingers (top center)."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-rs-pur", "src-fort-pur"]
+as_of = 1962-06-23
+
+[[claims]]
+id = "clm-purificator-02-appearance"
+kind = "appearance"
+text = "A hemmed rectangular linen cloth folded in three along its length and doubled across the chalice mouth, usually marked with a tiny cross stitched at its center."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-fort-pur"]
+as_of = 1962-06-23
+
+[[claims]]
+id = "clm-purificator-03-liturgical-use"
+kind = "liturgical-use"
+text = "Draped directly over the chalice cup beneath the paten when vesting the chalice; used to wipe any moisture inside the cup at the Offertory and to dry the chalice after the ablutions."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-rs-pur"]
+as_of = 1962-06-23
+
+[[claims]]
+id = "clm-purificator-04-ceremonial-presence"
+kind = "ceremonial-presence"
+text = "Required for every celebration of Mass; receives the same sacrarium first rinse as the corporal."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-cic-pur"]
+as_of = 1962-06-23
+
+[[sources]]
+id = "src-rs-pur"
+binding = "edition.catholic-church.missale-romanum.vatican-typica-1962"
+locus = "Ritus servandus I.1; X.5"
+role = "governing-liturgical-book"
+verification_state = "claim-verified"
+checked_on = 2026-12-03
+
+[[sources]]
+id = "src-cic-pur"
+binding = "edition.catholic-church.codex-iuris-canonici-1917.vatican-polyglot-1918"
+locus = "c. 1306"
+role = "governing-liturgical-book"
+verification_state = "claim-verified"
+checked_on = 2026-12-03
+
+[[sources]]
+id = "src-fort-pur"
+binding = "edition.adrian-fortescue.ceremonies-of-the-roman-rite-described.twelfth-revised-1962"
+locus = "Part I, ch. I (The Purificator)"
+role = "ceremonial-book"
+verification_state = "claim-verified"
+checked_on = 2026-12-03
+
+[[artwork]]
+id = "art-06-altar-linens"
+view = "comparison"
+asset = "shared/artwork/graphite/rsd-art-06-altar-linens.png"
+review_state = "approved"
+depicts = ["obj-corporal", "obj-purificator", "obj-chalice-pall", "obj-burse", "obj-chalice-veil", "obj-lavabo-towel"]
+scale_mode = "not-to-common-scale"
+render_owner = "obj-corporal"
+
+[[audience_note]]
+audience = "altar-server"
+text = "Never offer the purificator at the Lavabo; the hand towel sits separately on the credence beside the basin."
+claim_ids = ["clm-purificator-02-appearance"]
+
+[[audience_note]]
+audience = "sacristan"
+text = "Keep purificators visibly distinct from lavabo towels by their lengthwise three-fold crease and central cross; rinse first into the sacrarium."
+claim_ids = ["clm-purificator-04-ceremonial-presence"]
+
+[[audience_note]]
+audience = "general-reader"
+text = "At the end of Communion, watch the priest dry the inside of the chalice with this narrow folded linen before re-veiling the vessels."
+claim_ids = ["clm-purificator-03-liturgical-use"]

@@ -1,0 +1,26 @@
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[[structure]]
+role = "edition-manifest"
+data = "src/gemini/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/research/edition-manifest.md"
+
+[[structure]]
+role = "artwork-audit"
+data = "src/gemini/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/research/artwork-manifest.md"
+
+[[structure]]
+role = "object-inventory"
+data = "src/gemini/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/research/object-inventory.md"
+
+[document]
+type = "sanctuary-dictionary-v1"
+
+[document.main]
+title = '''The Sacristan's Pictorial Dictionary'''
+subtitle = 'Altar Dressing, Sacred Vessel Care, Linen Preparation, and Storage'
+edition-line = 'Sacristan edition (1962 Roman Rite)'
+opening-title = 'Preparation, care, and seasonal transitions'
+opening-text = 'Grouped by sacristy preparation rather than alphabet, this edition guides the dressing and care of the altar, credence, vessels, sacred linens, books, vestments, and seasonal equipment under the 1962 Roman books, highlighting sacrarium laundering discipline, candle changes, and color shifts.'
+selection = 'ed-sacristan'

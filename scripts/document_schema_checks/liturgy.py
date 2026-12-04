@@ -135,7 +135,14 @@ def _dictionary(root: Path, record: dict) -> list[str]:
         errors.extend(_bound(root, record, role, expected))
     if not paths:
         return errors + ["dictionary has no canonical object records"]
-    validator_module = _module(str(DICTIONARY / "shared/schema/validate_inventory.py"))
+    validator_path = owner / "shared/schema/validate_inventory.py"
+    if validator_path.is_file():
+        spec = importlib.util.spec_from_file_location("_document_schema_rsd_validator", str(validator_path))
+        validator_module = importlib.util.module_from_spec(spec)
+        sys.modules[spec.name] = validator_module
+        exec(compile(validator_path.read_bytes(), str(validator_path), "exec"), validator_module.__dict__)
+    else:
+        validator_module = _module(str(DICTIONARY / "shared/schema/validate_inventory.py"))
     schema = tomllib.loads(schema_path.read_text(encoding="utf-8"))
     selections = tomllib.loads(selections_path.read_text(encoding="utf-8"))
     validator = validator_module.Validator(schema, selections)

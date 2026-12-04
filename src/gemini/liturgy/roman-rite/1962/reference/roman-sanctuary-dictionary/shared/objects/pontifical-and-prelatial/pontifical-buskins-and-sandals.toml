@@ -1,0 +1,116 @@
+schema_version = 1
+id = "obj-pontifical-buskins-and-sandals"
+workflow_state = "publication-ready"
+presentation_mode = "illustrated"
+preferred_english_name = "Pontifical Buskins and Sandals"
+latin_headword = "Caligae et sandalia"
+alternate_english_names = ["Episcopal stockings and slippers"]
+alternate_latin_names = ["Caligae", "Sandalia pontificalia"]
+sort_name = "04 Pontifical Buskins and Sandals"
+categories = ["pontifical-and-prelatial"]
+periods = ["roman-1962-horizon"]
+statuses = ["universal-roman"]
+ceremonies = ["pontifical-mass"]
+related_objects = ["obj-pontifical-gloves", "obj-dalmatic", "obj-tunicle"]
+
+[presence]
+locations = ["Put on at the throne or faldstool during Terce before Solemn Pontifical Mass"]
+contexts = ["Liturgical footwear in the color of the Mass worn exclusively for Solemn Pontifical Mass"]
+composition_ids = ["plt-13-pontifical-vesture-furnishings"]
+local_variability = "possible"
+
+[handling]
+ordinary_handlers = ["bishop", "acolyte", "sacristan"]
+server_relation = "presents"
+prepares = ["sacristan"]
+warnings = ["Omitted completely in black Requiem Masses and on Good Friday; keep the liturgical silk uppers clean of floor dust."]
+
+[audience_relevance]
+altar_server = "exclude"
+sacristan = "useful"
+mc_trainer = "exclude"
+general_reader = "useful"
+pontifical = "required"
+
+[[claims]]
+id = "clm-pontifical-buskins-and-sandals-01-identity"
+kind = "identity"
+text = "The silk liturgical knee-stockings (buskins) and low-heeled embroidered liturgical slippers (sandals) worn by a bishop at Solemn Pontifical Mass (top left)."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-ce-sand", "src-braun-sand"]
+as_of = 1962-06-23
+
+[[claims]]
+id = "clm-pontifical-buskins-and-sandals-02-appearance"
+kind = "appearance"
+text = "Silk stockings matching the Mass color (white, red, green, violet, or rose) tied below the knee, worn inside soft leather-soled silk slippers trimmed with gold braid."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-braun-sand"]
+as_of = 1962-06-23
+
+[[claims]]
+id = "clm-pontifical-buskins-and-sandals-03-liturgical-use"
+kind = "liturgical-use"
+text = "Put on by attending ministers while the bishop recites Terce at the throne or faldstool, praying Calcea, Domine, pedes meos in praeparationem evangelii pacis; never worn in black."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-ce-sand", "src-ce-sand-req"]
+as_of = 1962-06-23
+
+[[claims]]
+id = "clm-pontifical-buskins-and-sandals-04-ceremonial-presence"
+kind = "ceremonial-presence"
+text = "Reserved strictly to Solemn Pontifical Mass of bishops and privileged prelates; omitted in Requiems and Good Friday."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-ce-sand-req"]
+as_of = 1962-06-23
+
+[[claims]]
+id = "clm-pontifical-buskins-and-sandals-05-symbolism"
+kind = "symbolism"
+text = "Recalls St. Paul's call to have one's feet shod in readiness for the Gospel of peace (Eph 6:15)."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-ce-sand"]
+as_of = 1962-06-23
+
+[[sources]]
+id = "src-ce-sand"
+binding = "passage.catholic-church.caeremoniale-episcoporum.marietti-third-after-typical-1948.book-2.chapter-8.pontifical-vesting"
+locus = "Caeremoniale Episcoporum II, c. 8, n. 10"
+role = "ceremonial-book"
+verification_state = "claim-verified"
+checked_on = 2026-12-03
+
+[[sources]]
+id = "src-ce-sand-req"
+binding = "passage.catholic-church.caeremoniale-episcoporum.marietti-third-after-typical-1948.book-2.chapter-11"
+locus = "Caeremoniale Episcoporum II, c. 11, n. 2"
+role = "ceremonial-book"
+verification_state = "claim-verified"
+checked_on = 2026-12-03
+
+[[sources]]
+id = "src-braun-sand"
+binding = "edition.joseph-braun.die-liturgische-gewandung.herder-1907"
+locus = "ch. III (Strumpfe und Sandalen)"
+role = "specialist-secondary"
+verification_state = "claim-verified"
+checked_on = 2026-12-03
+
+[[artwork]]
+id = "art-13-pontifical-vesture-furnishings"
+view = "comparison"
+asset = "shared/artwork/graphite/rsd-art-13-pontifical-vesture-furnishings.png"
+review_state = "approved"
+depicts = ["obj-pontifical-buskins-and-sandals", "obj-pontifical-gloves", "obj-gremial", "obj-bugia", "obj-faldstool", "obj-episcopal-throne"]
+scale_mode = "not-to-common-scale"
+render_owner = "obj-pontifical-buskins-and-sandals"
+
+[[audience_note]]
+audience = "pontifical"
+text = "Carry the buskins and sandals on a silk-veiled tray to the throne right after Terce begins, with a kneeling cushion placed for the assisting ministers."
+claim_ids = ["clm-pontifical-buskins-and-sandals-03-liturgical-use"]
+
+[[audience_note]]
+audience = "general-reader"
+text = "Put on at the throne before Solemn Pontifical Mass, these silk stockings and matching shoes express the apostolic readiness of the bishop's steps—and are omitted at Requiems."
+claim_ids = ["clm-pontifical-buskins-and-sandals-03-liturgical-use"]

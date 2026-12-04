@@ -1,0 +1,115 @@
+schema_version = 1
+id = "obj-lavabo-towel"
+workflow_state = "publication-ready"
+presentation_mode = "illustrated"
+preferred_english_name = "Lavabo Finger Towel"
+latin_headword = "Manutergium"
+alternate_english_names = ["Finger towel", "Lavabo towel"]
+alternate_latin_names = ["Linteolum", "Manutergium"]
+sort_name = "06 Lavabo Finger Towel"
+categories = ["linens-and-textiles"]
+periods = ["roman-1962-horizon"]
+statuses = ["universal-roman"]
+ceremonies = ["low-mass", "missa-cantata", "solemn-mass", "pontifical-mass", "requiem-mass"]
+confusable_with = ["obj-purificator", "obj-corporal"]
+related_objects = ["obj-cruets-and-lavabo-dish", "obj-purificator"]
+
+[presence]
+locations = ["Credence table beside the lavabo basin"]
+contexts = ["Presented unfolded by the server for the celebrant to dry his fingers at the Offertory Lavabo"]
+composition_ids = ["plt-06-altar-linens"]
+local_variability = "possible"
+
+[handling]
+ordinary_handlers = ["acolyte", "priest", "bishop", "sacristan"]
+server_relation = "presents"
+prepares = ["sacristan", "acolyte"]
+presents = ["acolyte"]
+warnings = ["Never substitute a purificator for the finger towel; drape the towel neatly over your left forearm so it never trails onto the altar steps."]
+
+[audience_relevance]
+altar_server = "required"
+sacristan = "required"
+mc_trainer = "required"
+general_reader = "required"
+pontifical = "useful"
+
+[[claims]]
+id = "clm-lavabo-towel-01-identity"
+kind = "identity"
+text = "The soft oblong linen hand towel used by the celebrant to dry his fingers after washing them at the Offertory Lavabo (bottom right)."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-rg-lavt", "src-rs-lavt"]
+as_of = 1962-06-23
+
+[[claims]]
+id = "clm-lavabo-towel-02-appearance"
+kind = "appearance"
+text = "An unstarched, absorbent white linen towel loosely folded and distinctly softer than the stiffly ironed corporal or narrow triple-folded purificator."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-fort-lavt"]
+as_of = 1962-06-23
+
+[[claims]]
+id = "clm-lavabo-towel-03-liturgical-use"
+kind = "liturgical-use"
+text = "Carried draped over the server's left forearm while presenting the water cruet and basin at the Epistle corner during the psalm Lavabo."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-rs-lavt"]
+as_of = 1962-06-23
+
+[[claims]]
+id = "clm-lavabo-towel-04-ceremonial-presence"
+kind = "ceremonial-presence"
+text = "Required at every Mass on the credence table beside the cruets and basin."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-rg-lavt"]
+as_of = 1962-06-23
+
+[[sources]]
+id = "src-rg-lavt"
+binding = "passage.catholic-church.missale-romanum.vatican-typica-1962.rubricae-generales-offertory-lavabo-articles"
+locus = "Rubricae generales 528"
+role = "governing-liturgical-book"
+verification_state = "claim-verified"
+checked_on = 2026-12-03
+
+[[sources]]
+id = "src-rs-lavt"
+binding = "passage.catholic-church.missale-romanum.vatican-typica-1962.ritus-servandus-offertory-lavabo"
+locus = "Ritus servandus VII.6"
+role = "governing-liturgical-book"
+verification_state = "claim-verified"
+checked_on = 2026-12-03
+
+[[sources]]
+id = "src-fort-lavt"
+binding = "edition.adrian-fortescue.ceremonies-of-the-roman-rite-described.twelfth-revised-1962"
+locus = "Part I, ch. II (The Finger-Towel)"
+role = "ceremonial-book"
+verification_state = "claim-verified"
+checked_on = 2026-12-03
+
+[[artwork]]
+id = "art-06-altar-linens"
+view = "comparison"
+asset = "shared/artwork/graphite/rsd-art-06-altar-linens.png"
+review_state = "approved"
+depicts = ["obj-corporal", "obj-purificator", "obj-chalice-pall", "obj-burse", "obj-chalice-veil", "obj-lavabo-towel"]
+scale_mode = "not-to-common-scale"
+render_owner = "obj-corporal"
+
+[[audience_note]]
+audience = "altar-server"
+text = "Hold the towel open slightly or draped cleanly over your left wrist while pouring water steadily with your right hand."
+claim_ids = ["clm-lavabo-towel-03-liturgical-use"]
+
+[[audience_note]]
+audience = "sacristan"
+text = "Provide a freshly laundered finger towel for each Mass; because it does not contact the Precious Blood, it needs no sacrarium first rinse."
+claim_ids = ["clm-lavabo-towel-04-ceremonial-presence"]
+
+[[audience_note]]
+audience = "general-reader"
+text = "Watch the priest wipe his fingertips at the Epistle corner right after the Offertory while praying the Lavabo psalm before entering the Canon."
+claim_ids = ["clm-lavabo-towel-03-liturgical-use"]

@@ -1,0 +1,573 @@
+{
+  "disposition": "CHANGES_REQUIRED",
+  "findings": [
+    {
+      "id": "STU-16",
+      "location": "sections/40-before-the-judge.tex, whole interpretation; nearest place lines 48-51",
+      "problem": "The third interpretation never uses the Alleluia verse. The verse is not named anywhere in the section, and neither is what it says, the good news sent to the poor. The other eleven appointed texts all contribute. Lines 49-50 quote Luke 4:21, which is not read or sung at this Mass, without saying that the Alleluia verse comes from that scene. proper-components.toml declares `acclamation` for this interpretation, and research/interpretations.md gives the verse a part in it (Jesus reads the good news as fulfilled in himself). The profile requires every appointed element to contribute to each interpretation, minor chants included.",
+      "repair_target": "study",
+      "required_result": "Let the Alleluia verse contribute where the argument already needs it. One clause at lines 49-50 is enough, for example: 'The Alleluia verse comes from the scene in which Jesus reads this passage aloud, and he said of it, \"This day is fulfilled this scripture in your ears\" (Lk 4:21).' Do not add a closing list of elements, and do not rest the argument on where Luke's quotation stops (research/interpretations.md, Reading 3, Limits).",
+      "severity": "blocking"
+    },
+    {
+      "id": "STU-17",
+      "location": "sections/40-before-the-judge.tex line 58",
+      "problem": "The citation 'In Lucam I, on 4:19' names the wrong book. In Migne's text Bede's first book ends with the temptation, and Liber secundus opens at PL 92, col. 372 with the return to Galilee and the visit to Nazareth. His comment on Luke 4:19 (cols. 373-374) is therefore in Book II. This is the comment the third interpretation says it follows. The citations of Book I for Luke 1:48 and 1:52-53 are right.",
+      "repair_target": "study",
+      "required_result": "Cite 'In Lucam II, on 4:19' at line 58. The References entry names no book and may stay as it is.",
+      "severity": "blocking"
+    },
+    {
+      "id": "STU-18",
+      "location": "sections/20-one-voice.tex lines 71-75",
+      "problem": "Aquinas is said to need 'nothing more' than the people or the Church giving thanks, and the next sentence credits the two groups within the Church to Jerome, as if the two differed. That is true of Aquinas's literal sense only. In the same comment he goes on: 'quasi sponsum, mystice quantum ad perfectos in Ecclesia vicem Christi agentes, sponsam, quantum ad imperfectos'. He therefore also gives Jerome's explanation, as a mystical sense. The production record says that Aquinas was not read again when the study was written; research/scope.md 3.1 omits this clause.",
+      "required_result": "Say that this is Aquinas's literal sense, and that he adds, as a mystical one, the explanation Jerome gives: the bridegroom is the perfect and the bride those who are not yet so. Or drop 'and needs nothing more'.",
+      "severity": "advisory"
+    },
+    {
+      "id": "STU-19",
+      "location": "sections/50-comparison.tex lines 17-19",
+      "problem": "'All three depend on John's humility' does not fit the third interpretation. Section 40 explains 'I am not Elijah' by the difference between spirit and person and by the order of the two comings (Gregory 7.1; Augustine, Tract. 4.5-6), and says nothing of humility. The first interpretation rests on the robe given in baptism, and John's refusal only supports it. The concise study will take over what this section says the three have in common.",
+      "required_result": "Say what they do share, for example: 'and in all three John helps by saying who he is not.' The three sentences that follow can stay.",
+      "severity": "advisory"
+    },
+    {
+      "id": "STU-20",
+      "location": "sections/10-texts-in-setting.tex lines 23-24",
+      "problem": "'They were not written with these readings in mind' disclaims a compiler's intention in reader prose, which the profile forbids. It is also wider than the evidence. No antecedent of Preface I was found (owner finding 10), and the Collect and the solemn blessing were revised for this Missal (owner findings 6 and 9).",
+      "required_result": "Delete the sentence. 'The Missal's antiphons, prayers and Preface are the same in all three years' says what the reader needs.",
+      "severity": "advisory"
+    },
+    {
+      "id": "STU-21",
+      "location": "sections/30-unknown-in-your-midst.tex lines 12-15 and 84-86",
+      "problem": "Two sentences that carry this interpretation's reasoning are unclear. At lines 12-13, 'and this goes with another answer' does not say whose answer it is or how the two are connected. At line 86, 'so the way to know him is to take an interest in what is low' is the practical conclusion of the whole difficulty, and it is vague. The reason the section has just given is that pride despised the humble God (Augustine, Tract. 4.1).",
+      "required_result": "Lines 12-13, for example: 'Augustine answers that some eyes are too weak to look at it. For the same reason the Lord kept his majesty out of sight, because people could not have borne it.' Line 86, for example: 'He hid himself by coming close, as an ordinary man, so people who look down on what is humble will miss him.' Keep the second as the study's own inference.",
+      "severity": "advisory"
+    },
+    {
+      "id": "STU-22",
+      "location": "sections/30-unknown-in-your-midst.tex lines 147-148",
+      "problem": "'What they ask of him afterwards is modest. They want him to rid them of their vices before Christmas.' To be cleansed of one's vices by the sacrament is not a modest request, and the wording treats a prayer of the Mass lightly.",
+      "required_result": "Report the request plainly, for example: 'Afterwards they ask that this help may free them from their vices and make them ready for Christmas.'",
+      "severity": "advisory"
+    },
+    {
+      "id": "STU-23",
+      "location": "sections/40-before-the-judge.tex lines 103-105",
+      "problem": "'A wrongdoer is himself a captive, if Aquinas and Cyril are right about who holds sinners' puts in doubt something the Church teaches and the study elsewhere accepts. It is an isolated instance of speaking from outside the tradition.",
+      "required_result": "State it and attribute it, for example: 'A wrongdoer is himself a captive, since it is the devil, as Aquinas and Cyril say, who holds sinners; and he can be released before the day comes.'",
+      "severity": "advisory"
+    },
+    {
+      "id": "STU-24",
+      "location": "sections/40-before-the-judge.tex lines 81-83",
+      "problem": "'The word \"vengeance\" is the Latin's', set against the United States reading, suggests that the word was brought in by the Latin translation. The study read no Hebrew (scope appendix) and cannot say that. Jerome's Latin, which has diem ultionis, was made from the Hebrew.",
+      "required_result": "Say only what was compared, as section 05 does, for example: 'Where the Latin has a day of vengeance, the reading heard in the United States speaks of putting right a wrong.'",
+      "severity": "advisory"
+    },
+    {
+      "id": "STU-25",
+      "location": "sections/00-opening.tex lines 29-30; sections/40-before-the-judge.tex lines 118-120",
+      "problem": "The Collect is described in two ways. Section 05 (lines 39-44) says that it asks for something beyond the feast, the happiness which salvation brings, and that this happiness is what the people ask to celebrate (owner finding 6). The opening has it ask for 'happiness at Christmas, and for the salvation that Christmas celebrates', and section 40 has the people find the joy 'there', at the feast.",
+      "required_result": "Make both places agree with section 05, for example in the opening: 'The Collect asks God to bring his people to the happiness of being saved.'",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 1,
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "postconciliar",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "opening",
+          "kind": "front-matter",
+          "path": "sections/00-opening.tex",
+          "references": [
+            "format.tex",
+            "propers/verified.md",
+            "research/context.md",
+            "research/scope.md"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "appointed-texts",
+          "kind": "appointed-text",
+          "path": "sections/05-appointed-texts.tex",
+          "references": [
+            "format.tex",
+            "propers/verified.md",
+            "research/context.md"
+          ]
+        },
+        {
+          "depends_on": [
+            "appointed-texts"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "each-element",
+          "kind": "proper-treatment",
+          "path": "sections/10-texts-in-setting.tex",
+          "references": [
+            "format.tex",
+            "propers/verified.md",
+            "research/context.md",
+            "research/scope.md"
+          ]
+        },
+        {
+          "depends_on": [
+            "each-element"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "one-voice",
+          "kind": "interpretive-lane",
+          "path": "sections/20-one-voice.tex",
+          "references": [
+            "format.tex",
+            "research/interpretations.md",
+            "research/scope.md"
+          ]
+        },
+        {
+          "depends_on": [
+            "each-element"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "unknown-in-your-midst",
+          "kind": "interpretive-lane",
+          "path": "sections/30-unknown-in-your-midst.tex",
+          "references": [
+            "format.tex",
+            "research/interpretations.md",
+            "research/scope.md"
+          ]
+        },
+        {
+          "depends_on": [
+            "each-element"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "before-the-judge",
+          "kind": "interpretive-lane",
+          "path": "sections/40-before-the-judge.tex",
+          "references": [
+            "format.tex",
+            "research/interpretations.md",
+            "research/scope.md"
+          ]
+        },
+        {
+          "depends_on": [
+            "one-voice",
+            "unknown-in-your-midst",
+            "before-the-judge"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "comparison",
+          "kind": "front-matter",
+          "path": "sections/50-comparison.tex",
+          "references": [
+            "format.tex",
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance-antiphon",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "communion-antiphon"
+          ],
+          "key": "scriptural-date-location",
+          "kind": "front-matter",
+          "path": "generated/scriptural-date-location.tex",
+          "references": [
+            "format.tex",
+            "research/chronology-annotations.tex",
+            "research/chronology-table.tex",
+            "research/chronology.toml",
+            "research/scope.md"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "liturgical-resolution",
+          "kind": "terminal-apparatus",
+          "path": "sections/85-liturgical-resolution.tex",
+          "references": [
+            "format.tex",
+            "instance/manifest.md",
+            "research/context.md",
+            "propers/verified.md"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "study-apparatus",
+          "kind": "terminal-apparatus",
+          "path": "sections/90-apparatus.tex",
+          "references": [
+            "format.tex",
+            "propers/verified.md",
+            "research/context.md",
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        }
+      ],
+      "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b",
+      "element_keys": [
+        "entrance-antiphon",
+        "collect",
+        "first-reading",
+        "responsorial-psalm",
+        "second-reading",
+        "acclamation",
+        "gospel",
+        "prayer-over-offerings",
+        "preface",
+        "communion-antiphon",
+        "prayer-after-communion",
+        "solemn-blessing"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "Jerome",
+            "Cyril of Jerusalem",
+            "Gregory of Nyssa",
+            "Augustine of Hippo",
+            "Cyril of Alexandria",
+            "Gregory the Great",
+            "Irenaeus of Lyons",
+            "Ambrose of Milan",
+            "John Chrysostom",
+            "Thomas Aquinas"
+          ],
+          "carrying_authors": [
+            "Jerome",
+            "Cyril of Jerusalem",
+            "Gregory of Nyssa",
+            "Augustine of Hippo",
+            "Cyril of Alexandria",
+            "Gregory the Great",
+            "Irenaeus of Lyons",
+            "Ambrose of Milan"
+          ],
+          "component_keys": [
+            "one-voice"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "one-voice",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "authors": [
+            "Augustine of Hippo",
+            "Gregory the Great",
+            "John Chrysostom",
+            "Cyril of Alexandria",
+            "Ambrose of Milan",
+            "Bernard of Clairvaux",
+            "Bede"
+          ],
+          "carrying_authors": [
+            "Augustine of Hippo",
+            "Gregory the Great",
+            "John Chrysostom",
+            "Cyril of Alexandria",
+            "Ambrose of Milan",
+            "Bernard of Clairvaux"
+          ],
+          "component_keys": [
+            "unknown-in-your-midst"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "unknown-in-your-midst",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "authors": [
+            "Augustine of Hippo",
+            "Gregory the Great",
+            "Jerome",
+            "Bede",
+            "Cyril of Alexandria",
+            "John Chrysostom",
+            "Ambrose of Milan",
+            "Thomas Aquinas"
+          ],
+          "carrying_authors": [
+            "Augustine of Hippo",
+            "Gregory the Great",
+            "Jerome",
+            "Bede",
+            "Cyril of Alexandria",
+            "John Chrysostom",
+            "Ambrose of Milan"
+          ],
+          "component_keys": [
+            "before-the-judge"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "before-the-judge",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-date-location",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b",
+    "files": {
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b/format.tex": "3d832f887e6a19513ea0233bfec6fee30b4d0ace5513dcc26e945e3e02839531",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b/generated/scriptural-date-location.tex": "0d34ef1a82ec84ada63086c920be61491f7865b8d59171278253aa3109688877",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b/instance/manifest.md": "dbb2d75c13f0f9e2c9af39404e0d21155f6b7fe5a3d5eb1f411e527b235c2d95",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b/main.tex": "4723b9633437fc36aac68dbf28f47e512288c582b950fef5941b118eae969025",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b/propers/verified.md": "974fcdbb39d1c1100534122e11552075cf5ba5abc76f8ca2597c83758eb6a056",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b/research/chronology-annotations.tex": "a65af521dd07549e28a4302e63e7f1902d428745f8500374f8cb29bf7dfd920b",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b/research/chronology-table.tex": "6978218b7af81ef536674892b97165c4fef0b71c9b6b93e637a5db40531a0986",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b/research/chronology.toml": "c72f6fdc4c84f0995d03c225ae0c93985af32d0ae485930b3bd2742a0daf2509",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b/research/context.md": "dbe2bc804cfd8e5d9af8bb8f83aad15be96596531162b136777e105ce3c2315f",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b/research/interpretations.md": "ce29f3d1c9a09aa5182898663c34d0e98f8210f74315f34d8e4c45d2cc21acbb",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b/research/scope.md": "0e116d973c6138dd40ee61656ff91e17bb8c7d1d899875752defcf90a6e2e184",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b/research/source-bindings.toml": "ad8be1ae6f31c126cb42d40b96b415c86c5cafd4189de2f3ac5573e8d5bbf47f",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b/sections/00-opening.tex": "56c6f57268281c9bcfdcf46b9a08fe69e76882065dec00445e251a44ca014158",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b/sections/05-appointed-texts.tex": "753f2f0692b3aedc8effadb7e1a2f228506a3609122e9aa318806ee92e78c02a",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b/sections/10-texts-in-setting.tex": "ff6d15905ba486af084165a5e19a4e25ffaef604c544c6febb68ceffdeebab6e",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b/sections/20-one-voice.tex": "47229184c19da04100de65fa451bb51692309c23fe8497aa809709f5a5d371a4",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b/sections/30-unknown-in-your-midst.tex": "4c566847ce1a3e0ded8529c42b52312a0c537b5e13ed2334b2c782755ce5c93b",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b/sections/40-before-the-judge.tex": "6487f6d85cbb770bf53bfc488995addc59b8c85878326ca019c9bdc00084e1b5",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b/sections/50-comparison.tex": "519de4cca17ff15c881216d3b06d793a5b80677dddc3a81aca5d2150ae839565",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b/sections/85-liturgical-resolution.tex": "a19a320955b41c642a8aab6a71b71c7fab636069db23573a19bd278014116a8c",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b/sections/90-apparatus.tex": "1a20366976f59110058e19c44ab957c7dd5cbb41987ed716b42f6ba562994c75",
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/preamble.tex": "93c252c481a4938db4b70b9f09a0edeaa667a0db8bf94e643caa07e7f2b34619",
+      "src/common/propers-format.tex": "7fd57a91416b5e024011f781e2f124fa2fe07132fbec315abb6f5c0c323ceeec"
+    },
+    "generation_provenance": {
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "20",
+            "81d5ea24d5b46f918fcf703ca2c7f13dd9b7154fa34b674219fac23785449f64",
+            "6ebc2e3cd4749e63",
+            "5c718c1d43676be2fbd6a5d98492b5bf1e546dec",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "provider": "claude",
+    "review": "study",
+    "schema": 1
+  },
+  "stage": "study-review",
+  "summary": "Second cold review of the expansive study for the Third Sunday of Advent, Year B (PC-S03-B, Claude leaf). Verdict: CHANGES_REQUIRED, for two small defects in the third interpretation. It never uses the Alleluia verse (STU-16), and it cites the wrong book of Bede for the comment it follows (STU-17). Eight advisories are also recorded. Read in full: all study sections, main.tex, the component and publication records, the interpretations, scope, context and production records, and the shared formulary audit. The date appendix was read only to compare its evidence entries with the authored prose, which neither restates nor contradicts them. Checked against the sources: the cited places in Jerome, Augustine, Gregory the Great, Chrysostom, the two Cyrils, Gregory of Nyssa, Ambrose, Irenaeus, Bede, Bernard, Theodoret, Origen, Rupert and Lapide; Aquinas on Isaiah 61 and 1 Thessalonians 5, fetched from the registered pages and matching their registered hashes; Wilson's text of the Hadrianum and the Old Gelasian; and every Douay-Rheims quotation. The iteration 0 findings, STU-01 to STU-15, are repaired in the text. The three interpretations are distinct, each has its own four senses, and each has substantive reasoning from more than two Fathers or saints. Consequential-difficulty test: John 1:21 ('I am not') against Matthew 11:14 ('he is Elias'), in section 40, lines 18-33. Augustine (Tract. 4.5-6) and Gregory (Hom. 7.1) do make the inference reported, and the prose explains the difficulty before resolving it. The test is passed. Register: no recurring pattern; the isolated instances are advisories. Limits: Rupert, Lapide and the sacramentaries were read in machine text of printed editions, and Feltoe and the two Notitiae articles only as the reviewed formulary audit reports them. Several Fathers were read in English translation only, as the study says. The United States altar Missal and printed Lectionary were not inspected. research/source-bindings.toml was consulted and not read through. No print or web output was reviewed."
+}

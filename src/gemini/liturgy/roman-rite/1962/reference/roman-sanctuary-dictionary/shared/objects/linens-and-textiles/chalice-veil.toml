@@ -1,0 +1,107 @@
+schema_version = 1
+id = "obj-chalice-veil"
+workflow_state = "publication-ready"
+presentation_mode = "illustrated"
+preferred_english_name = "Chalice Veil"
+latin_headword = "Velum calicis"
+alternate_english_names = ["Silk chalice veil"]
+alternate_latin_names = ["Velum"]
+sort_name = "05 Chalice Veil"
+categories = ["linens-and-textiles"]
+periods = ["roman-1962-horizon"]
+statuses = ["universal-roman"]
+ceremonies = ["low-mass", "missa-cantata", "solemn-mass", "pontifical-mass", "requiem-mass"]
+confusable_with = ["obj-humeral-veil", "obj-gremial"]
+related_objects = ["obj-chalice", "obj-burse", "obj-humeral-veil"]
+
+[presence]
+locations = ["Covers the prepared chalice before Offertory and after Communion; folded at the Epistle side during the Canon"]
+contexts = ["Liturgical-colored silk cloth veiling the chalice assembly"]
+composition_ids = ["plt-06-altar-linens"]
+local_variability = "possible"
+
+[handling]
+ordinary_handlers = ["priest", "deacon", "subdeacon", "sacristan"]
+server_relation = "recognizes-only"
+prepares = ["sacristan"]
+stores = ["sacristan"]
+warnings = ["Never confuse the square chalice veil with the long oblong humeral veil worn over the shoulders."]
+
+[audience_relevance]
+altar_server = "required"
+sacristan = "required"
+mc_trainer = "required"
+general_reader = "required"
+pontifical = "useful"
+
+[[claims]]
+id = "clm-chalice-veil-01-identity"
+kind = "identity"
+text = "The square silk cloth matching the vestments that drapes over the prepared chalice before the Offertory and again after Communion (bottom center)."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-rs-veil", "src-fort-veil"]
+as_of = 1962-06-23
+
+[[claims]]
+id = "clm-chalice-veil-02-appearance"
+kind = "appearance"
+text = "A lined square of silk (about twenty inches square) edged with braid and often bearing an embroidered cross near the front edge, falling down over the front of the chalice."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-fort-veil"]
+as_of = 1962-06-23
+
+[[claims]]
+id = "clm-chalice-veil-03-liturgical-use"
+kind = "liturgical-use"
+text = "Conceals the sacred vessels until the Offertory unveiling, rests neatly folded on the Epistle side during the Canon, and re-veils the chalice before the Last Gospel."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-rs-veil"]
+as_of = 1962-06-23
+
+[[claims]]
+id = "clm-chalice-veil-04-ceremonial-presence"
+kind = "ceremonial-presence"
+text = "Standard part of every Mass vestment set in the 1962 Roman Rite."
+evidence_state = "checked-paraphrase"
+source_ids = ["src-rs-veil"]
+as_of = 1962-06-23
+
+[[sources]]
+id = "src-rs-veil"
+binding = "edition.catholic-church.missale-romanum.vatican-typica-1962"
+locus = "Ritus servandus I.1; VII.1"
+role = "governing-liturgical-book"
+verification_state = "claim-verified"
+checked_on = 2026-12-03
+
+[[sources]]
+id = "src-fort-veil"
+binding = "edition.adrian-fortescue.ceremonies-of-the-roman-rite-described.twelfth-revised-1962"
+locus = "Part I, ch. I (The Chalice Veil)"
+role = "ceremonial-book"
+verification_state = "claim-verified"
+checked_on = 2026-12-03
+
+[[artwork]]
+id = "art-06-altar-linens"
+view = "comparison"
+asset = "shared/artwork/graphite/rsd-art-06-altar-linens.png"
+review_state = "approved"
+depicts = ["obj-corporal", "obj-purificator", "obj-chalice-pall", "obj-burse", "obj-chalice-veil", "obj-lavabo-towel"]
+scale_mode = "not-to-common-scale"
+render_owner = "obj-corporal"
+
+[[audience_note]]
+audience = "sacristan"
+text = "Drape the veil evenly over the chalice stack so it fully covers the front of the chalice while leaving the back slightly clear for the priest's fingers."
+claim_ids = ["clm-chalice-veil-03-liturgical-use"]
+
+[[audience_note]]
+audience = "mc-trainer"
+text = "At Solemn Mass the subdeacon carries the veiled chalice from the credence to the altar under the humeral veil at the Offertory, where the deacon removes the chalice veil and hands it to the subdeacon to fold."
+claim_ids = ["clm-chalice-veil-03-liturgical-use"]
+
+[[audience_note]]
+audience = "general-reader"
+text = "When the celebrant enters carrying the veiled chalice, its silk veil matches his chasuble and hides the sacred vessels until the Offertory begins."
+claim_ids = ["clm-chalice-veil-03-liturgical-use"]

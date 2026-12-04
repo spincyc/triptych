@@ -1,0 +1,465 @@
+schema = 2
+record_type = "bindings"
+document = "theology/mariology/guadalupe"
+
+# --- Cataloged Primary Historical & Canonical Editions (No Local Tracked Bytes) ---
+
+[[bindings]]
+source_id = "edition.luis-laso-de-la-vega.huei-tlamahuicoltica.mexico-juan-ruiz-1649"
+loci = ["licences", "heading of the Nican mopohua", "heading of the Nican motecpana", "structure of the tract"]
+claim_keys = ["documentary-strata", "nican-mopohua", "inculturated-theology", "received-narrative"]
+role = "bibliographic"
+states = ["cataloged"]
+context = "Cataloged first printing of the Nahuatl Huei tlamahuicoltica (Mexico: Juan Ruiz, January 1649), earliest securely datable witness to the Nican mopohua narrative and Nican motecpana miracle list; cited by cataloged bibliographic identity without fabricating uninspected folio transcriptions."
+
+[[bindings]]
+source_id = "edition.joaquin-garcia-icazbalceta.carta-origen-imagen-guadalupe.mexico-1896"
+loci = ["§ 1-140"]
+claim_keys = ["silence-debate", "documentary-strata", "informacion-1556"]
+role = "bibliographic"
+states = ["cataloged"]
+context = "Cataloged 1896 first printing of Joaquin Garcia Icazbalceta's October 1883 Carta to Archbishop Labastida articulating the historical argument from silence and introducing the Informacion de 1556 into print; cited historically without local text bytes."
+
+[[bindings]]
+source_id = "edition.edmundo-ogorman.destierro-de-sombras.unam-iih-digital-2019"
+loci = ["parte I, cap. 1", "parte II, cap. 1", "apéndice VII"]
+claim_keys = ["silence-debate", "informacion-1556", "valeriano-authorship"]
+role = "bibliographic"
+states = ["cataloged"]
+context = "Cataloged UNAM-IIH digital edition of Edmundo O'Gorman's anti-apparitionist monograph analyzing the 1555-1556 cult origin, the Informacion de 1556, and Antonio Valeriano's literary hypothesis; cited historically without local text bytes."
+
+[[bindings]]
+source_id = "edition.holy-see.cdf-norms-apparitions-1978.english-vatican-web-2026-07-25"
+claim_keys = ["canonical-status", "apparition-norms-1978"]
+role = "official-control"
+states = ["cataloged"]
+context = "Cataloged 25 February 1978 CDF procedural norms (three-step path culminating in supernaturality discernment), entirely replaced effective 19 May 2024; cited for historical procedural contrast."
+
+[[bindings]]
+source_id = "edition.holy-see.norms-supernatural-phenomena-2024.english-vatican-web-2026-07-25"
+loci = ["presentation", "art. 27"]
+claim_keys = ["canonical-status", "apparition-norms-2024", "six-conclusions"]
+role = "official-control"
+states = ["cataloged"]
+context = "Cataloged 17 May 2024 DDF Norms (effective 19 May 2024) establishing the six conclusion classes and stating that authorities ordinarily do not declare supernatural origin; establishes that Guadalupe is a received historical tradition never adjudicated under the 2024 Norms."
+
+[[bindings]]
+source_id = "edition.john-paul-ii.ecclesia-in-america.english-vatican-web-2026-07-25"
+loci = ["11"]
+claim_keys = ["ecclesial-reception", "inculturated-theology", "continental-feast"]
+role = "official-control"
+states = ["cataloged"]
+context = "Cataloged 22 January 1999 Post-Synodal Apostolic Exhortation Ecclesia in America § 11 acclaiming Our Lady of Guadalupe as Patroness of all America and Star of the first and new evangelization and welcoming the 12 December continental feast; summarized without verbatim quotation."
+
+# --- Restricted Modern Magisterial, Doctrinal, and Liturgical Witnesses (Summarized Only) ---
+
+[[bindings]]
+source_id = "artifact.holy-see.mater-populi-fidelis.english-vatican-web-2026-11-30.html-8326475d"
+claim_keys = ["christocentric-mediation", "doctrinal-guardrails"]
+role = "official-control"
+states = ["cataloged", "acquired"]
+context = "Restricted official HTML of DDF Mater Populi Fidelis (approved by Pope Leo XIV on 7 October 2025; published 4 November 2025) safeguarding Christ's unique mediation and qualifying Marian mediation titles; summarized without verbatim quotation."
+source_fingerprint = "sha256:1e3dd68e364427455c8df1e7d51f9758bdacad0fa8226fdf5df8e41840461ca9"
+
+[[bindings]]
+source_id = "artifact.congregation-for-divine-worship-and-the-discipline-of-the-sacraments.directory-on-popular-piety-2001.2026-09-29-official-english-web.complete-html-a9d30018"
+claim_keys = ["popular-piety", "liturgical-devotion"]
+role = "official-control"
+states = ["cataloged", "acquired"]
+context = "Restricted official HTML of CDWDS Directory on Popular Piety and the Liturgy (2001) governing the ordering of Marian shrines, pilgrimages, and popular piety toward the liturgy; summarized without verbatim quotation."
+source_fingerprint = "sha256:b0b16764929817221c0125192171a05a6606e8938e21ed4cc47d328e37c763bb"
+
+[[bindings]]
+source_id = "passage.second-vatican-council.dei-verbum.english-vatican-web-2026-07-23.2-4"
+claim_keys = ["public-revelation", "doctrinal-guardrails"]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-03"
+context = "Verified passage of Vatican II Dei Verbum §§ 2-4 teaching that Christ is mediator and fullness of Revelation and no new public revelation is expected before his glorious manifestation; summarized without verbatim quotation."
+source_fingerprint = "sha256:6f292e1fa2c049d8266f998a7073012f950ddb8ec9992b64c9c00cf4d46fba64"
+
+[[bindings]]
+source_id = "passage.second-vatican-council.lumen-gentium.english-vatican-web-2026-07-23.56"
+claim_keys = ["marian-cooperation", "doctrinal-guardrails"]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-03"
+context = "Verified passage of Vatican II Lumen gentium § 56 on Mary's graced cooperation in the economy of salvation; summarized without verbatim quotation."
+source_fingerprint = "sha256:c4f6979b1a2ad138490ef8c2c432badb1953a65f92bfab7dfbdef93cb9e2f8ad"
+
+[[bindings]]
+source_id = "passage.second-vatican-council.lumen-gentium.english-vatican-web-2026-07-23.60-62"
+claim_keys = ["christocentric-mediation", "marian-cooperation", "doctrinal-guardrails"]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-03"
+context = "Verified passage of Vatican II Lumen gentium §§ 60-62 establishing Christ's unique mediation and Mary's subordinate, participated maternal role ordered to immediate union with Christ; summarized without verbatim quotation."
+source_fingerprint = "sha256:319ecc3fadbe4a72b333648b084c117e36a4e1e26e341426a95b89c0f70073ba"
+
+[[bindings]]
+source_id = "passage.catholic-church.catechism.english-usccb-second-2019.65-67"
+claim_keys = ["public-revelation", "private-revelation", "canonical-status"]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected"]
+context = "Inspected USCCB Catechism passage §§ 65-67 on the completeness of public Revelation and the bounded, non-obligatory character of private revelations; summarized without verbatim quotation."
+source_fingerprint = "sha256:e0688cbf19874911658d1aa2bf57566147fbed6f76eb33d774db0bf7651cbf9a"
+
+[[bindings]]
+source_id = "passage.catholic-church.catechism.english-usccb-second-2019.970"
+claim_keys = ["christocentric-mediation", "marian-cooperation"]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected"]
+context = "Inspected USCCB Catechism passage § 970 affirming that Mary's maternal role in no way obscures or diminishes the unique mediation of Christ; summarized without verbatim quotation."
+source_fingerprint = "sha256:91f3bac7acb5ed7dd76bc509e1ca25c3c3f298e914cb84ab49f06c933dd304ae"
+
+[[bindings]]
+source_id = "passage.holy-see.variationes-et-additiones-missalis-romani-2008.latin-notitiae-503-504.calendarium-romanum-generale"
+claim_keys = ["liturgy-postconciliar", "general-roman-calendar", "juan-diego-memorial"]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-03"
+context = "Verified Notitiae 44 (2008, p. 369) passage confirming the General Roman Calendar inscription of St. Juan Diego Cuauhtlatoatzin (9 December) and Our Lady of Guadalupe (12 December, Optional Memorial)."
+source_fingerprint = "sha256:9cfe66d7a9677c0d36bfe19256e54865e1e89529ef9218bc62238d446fd5f22b"
+
+[[bindings]]
+source_id = "segment.holy-see.variationes-et-additiones-missalis-romani-2008.latin-notitiae-503-504.notitiae-pages-368-387"
+loci = ["Notitiae 44, nos. 503-504 (2008), pp. 369 and 387"]
+claim_keys = ["liturgy-postconciliar", "rights-control"]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-03"
+context = "Verified Notitiae 44 (2008) segment confirming the own Latin Collect for Our Lady of Guadalupe in the 2008 Supplementum (p. 387); Latin wording withheld from verbatim reproduction under restricted rights."
+source_fingerprint = "sha256:395f4b1fe8b9422dc93be2ca7eaa0930af88620c5ce8a8735d20a625ddeaae7e"
+
+[[bindings]]
+source_id = "passage.united-states-conference-of-catholic-bishops.liturgical-calendar-dioceses-united-states.2026.principal-celebrations-and-cycles"
+claim_keys = ["liturgy-postconciliar", "calendar-2026"]
+role = "currentness-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-03"
+context = "Verified 2026 USCCB liturgical calendar front-matter passage establishing the 2026 Advent start and cycle structure corroborating Saturday, 12 December 2026 (Second Week of Advent, U.S. Feast, non-obligatory)."
+source_fingerprint = "sha256:de37a5abe41f8ce4d266781ea631cd79b904bd3e1fcc59281dd8d96ff64952ed"
+
+# --- Primary Historical Papal, Curial, Patristic, and Liturgical Witnesses (Public Domain) ---
+
+[[bindings]]
+source_id = "artifact.nicene-and-post-nicene-fathers.series-2-volume-14.ccel-web-2026-11-30.ccel-text-5b8d0c65"
+loci = ["Second Council of Nicaea (787), Definition (L41226-41265)"]
+claim_keys = ["sacred-image-theology", "nicaea-ii"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-03"
+context = "Public-domain Percival translation of Nicaea II Definition distinguishing honorable reverence (proskynesis) passing to the prototype from true adoration (latreia) owed to God alone."
+source_fingerprint = "sha256:2c163b9a6d60e16df3bc5eb6fd336c7b89a00f7ea8ce13e66ca0430eea8d0763"
+
+[[bindings]]
+source_id = "artifact.nicene-and-post-nicene-fathers.series-2-volume-9.1898-edinburgh-ccel.ccel-complete-859ba34c"
+loci = ["St. John of Damascus, De Fide Orthodoxa IV.16 (L37255-37330)"]
+claim_keys = ["sacred-image-theology", "christocentric-mediation"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-03"
+context = "Public-domain Salmond translation of St. John of Damascus teaching that honor given to the Mother of the Lord's image is referred to Him who was made of her incarnate."
+source_fingerprint = "sha256:4b493efcadaaaffe58256d8c1f349d082079813a8d8450d43610fc5f97fb4d6d"
+
+[[bindings]]
+source_id = "artifact.acta-papal-archives.ass.025.historical-text-0cd99634"
+loci = ["SCR Mexicana, 15 July 1892, ASS 25 pp. 116-117 (L4753-4773)"]
+claim_keys = ["ecclesial-reception", "juan-diego-status-1892", "canonical-status"]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected"]
+context = "Public-domain ASS Vol. 25 OCR (capped at inspected) recording the 15 July 1892 SCR ruling permitting marble statues of Zumarraga and Juan Diego ('cui Deipara Virgo fertur apparuisse') in the church provided they are not placed upon the altar."
+source_fingerprint = "sha256:914925f9361bc3d8f4944d3876ff5a0a65c4ddbf95fc3127564def79ae0ffceb"
+
+[[bindings]]
+source_id = "artifact.acta-papal-archives.ass.032.historical-text-c2a09d45"
+loci = ["Plenary Council of Latin America Petition XII & Leo XIII rescript 1 Jan 1900, ASS 32 pp. 555-556 (L21652-21673)", "Consecration Prayer, ASS 32 p. 699 (L27225-27243)"]
+claim_keys = ["ecclesial-reception", "leo-xiii", "latin-america-extension"]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected"]
+context = "Public-domain ASS Vol. 32 OCR (capped at inspected) documenting Leo XIII's 1 January 1900 perpetual grant extending the first-class proper Mass and Office of Our Lady of Guadalupe across Latin America and the Council's consecration prayer."
+source_fingerprint = "sha256:43346bd2c84acffa67a544c8542ac047095b406e34adcf857d8b909108feda29"
+
+[[bindings]]
+source_id = "artifact.acta-papal-archives.ass.036.historical-text-2e2ac41b"
+loci = ["SCR Ordinis Carmelitarum Excalceatorum, 26 March 1904, ASS 36 pp. 625-626 (L25148-25200)"]
+claim_keys = ["ecclesial-reception", "latin-america-extension"]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected"]
+context = "Public-domain ASS Vol. 36 OCR (capped at inspected) recording the 26 March 1904 SCR confirmation of the 1900 first-class extension and its boundary regarding regulars with proper calendars."
+source_fingerprint = "sha256:adf724e7112e7de971924cd5d098acbf3aef143388277e865c3cc34045014df5"
+
+[[bindings]]
+source_id = "artifact.acta-papal-archives.aas.002.historical-text-270bc227"
+loci = ["St. Pius X Letter to Mexican Bishops, AAS 2 pp. 98-99 (L4089-4125)", "Gratiae quae, AAS 2 pp. 569-570 (L24685-24720)", "SCR Agenda 16 Aug 1910, AAS 2 p. 651 (L28149-28164)"]
+claim_keys = ["ecclesial-reception", "pius-x", "patroness-latin-america"]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected"]
+context = "Public-domain AAS Vol. 2 OCR (capped at inspected) documenting St. Pius X's 1910 exhortation to Mexican bishops, Gratiae quae, and the August 1910 SCR act declaring Our Lady of Guadalupe Patroness of all Latin America."
+source_fingerprint = "sha256:0c83bf2dc8d0e1a4dd27ff1664d27018a5a2bf3992db1f21428e6ae4919a8978"
+
+[[bindings]]
+source_id = "artifact.papal.pius-x.hf-p-x-apl-19100616-gratiae-quae.2026-10-26-vatican-la.latin-text-9a6be4f6fced"
+loci = ["Gratiae quae (16 June 1910), complete Latin text"]
+claim_keys = ["ecclesial-reception", "benedict-xiv-1754", "pius-x", "indulgence-history"]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-03"
+context = "Public-domain normalized Latin text of St. Pius X's Apostolic Letter Gratiae quae (16 June 1910, AAS 2 pp. 569-570) recalling Mexico's 1737 patronage vow and Benedict XIV's 1754 papal confirmation."
+source_fingerprint = "sha256:74b0c79e5b1ac085d25e4d331bcaddaa231ea94bd508e9c8607fb0a2938add77"
+
+[[bindings]]
+source_id = "artifact.acta-papal-archives.aas.004.historical-text-e0104108"
+loci = ["St. Pius X Apostolic Letter, 7 Sept 1912, AAS 4 pp. 641-642 (L26995-27030)"]
+claim_keys = ["ecclesial-reception", "pius-x", "indulgence-history"]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected"]
+context = "Public-domain AAS Vol. 4 OCR (capped at inspected) recording St. Pius X's 7 September 1912 historical pre-1967 partial indulgence grant for two Spanish invocations to Our Lady of Guadalupe."
+source_fingerprint = "sha256:a358eb61335b6cf1c14a1bbd6ad41a667a89c9185a283b0bb4bb528ce4bd5e41"
+
+[[bindings]]
+source_id = "artifact.acta-papal-archives.aas.009.i.historical-text-1935f4e2"
+loci = ["Benedict XV Letter to Mexican Bishops, 15 June 1917, AAS 9-I pp. 376-377 (L15765-15828)"]
+claim_keys = ["ecclesial-reception", "benedict-xv"]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected"]
+context = "Public-domain AAS Vol. 9-I OCR (capped at inspected) recording Pope Benedict XV's 15 June 1917 letter promising papal Mass on 12 December in honor of Our Lady of Guadalupe for the Mexican people."
+source_fingerprint = "sha256:143ffd3d3b6b90e50bad90ae848533c69fb5147cd19835df1ed60559c88fb27c"
+
+[[bindings]]
+source_id = "artifact.papal.pius-xi.hf-p-xi-enc-18111926-iniquis-afflictisque.2026-10-26-vatican-la.latin-text-ff8e940d1ac5"
+loci = ["Iniquis afflictisque (18 November 1926), closing invocation"]
+claim_keys = ["ecclesial-reception", "pius-xi"]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-03"
+context = "Public-domain normalized Latin text of Pope Pius XI's encyclical Iniquis afflictisque (AAS 18, p. 477) invoking Our Lady of Guadalupe as heavenly Patroness of the Mexican nation."
+source_fingerprint = "sha256:8c3dbf13de3db88314af66c0afffaaf33f4b1b103fd7e141caff6c2c5e6b9a62"
+
+[[bindings]]
+source_id = "segment.papal.pius-xi.hf-p-xi-enc-18111926-iniquis-afflictisque.1927-herder-ryan-english.ryan-english-transcription"
+loci = ["Iniquis afflictisque closing invocation (L10205-10228)"]
+claim_keys = ["ecclesial-reception", "pius-xi"]
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected"]
+context = "Public-domain 1927 James H. Ryan Herder English segment of Pius XI's Iniquis afflictisque concluding invocation of Our Lady of Guadalupe."
+source_fingerprint = "sha256:1c6abb0621b3a07056854d1205acf5fd1109142e91eb24165dc44fb075306610"
+
+[[bindings]]
+source_id = "artifact.acta-papal-archives.aas.018.historical-text-da4909a7"
+loci = ["Pius XI, Iniquis afflictisque, AAS 18 p. 477 (L20067-20075)"]
+claim_keys = ["ecclesial-reception", "pius-xi"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+context = "Public-domain AAS Vol. 18 OCR (capped at inspected) corroborating the printed historical locus of Iniquis afflictisque's closing Guadalupan invocation."
+source_fingerprint = "sha256:d25a673cea137028f96c5c1ffd5f48a7a37d81437786bd7e67aa032013a80a28"
+
+[[bindings]]
+source_id = "artifact.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.new-roman-missal-text-80b34759"
+loci = ["Dec. 12 — Feast of Our Lady of Guadalupe, Proper Masses for United States, pp. 1576-1577 (L173358-173503)"]
+claim_keys = ["liturgy-historical", "benedict-xiv-1754", "non-fecit-taliter"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+context = "Public-domain 1945 Lasance New Roman Missal OCR (capped at inspected) supplying the complete bilingual Latin-English U.S. proper formulary of 12 December inheriting Benedict XIV's 1754 Mass."
+source_fingerprint = "sha256:244feaa4640a598b268f6a3c82130d020246340db5f96e6b147ce2ba800e4c88"
+
+[[bindings]]
+source_id = "artifact.journals.american-catholic-quarterly-review.1906-volume-31.ia-ocr-b361c1b9b343"
+loci = ["Bryan J. Clinch, 'Our Lady of Guadalupe', ACQR 31 (1906), pp. 240-257 (L13586-14440)"]
+claim_keys = ["reception-history", "leo-xiii-office", "image-claim-audit"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+context = "Public-domain 1906 ACQR OCR (capped at inspected) documenting early-twentieth-century Catholic reception of the Tepeyac sanctuary, Cabrera's 1756 examination, the 1666 Informaciones, Benedict XIV, and Leo XIII's 1894 revised Office and 1895 coronation."
+source_fingerprint = "sha256:d3c3cc6a41c060c1ce3c5cb21edb7dbdcd9d8de62274adf3e1f386cbe245c5df"
+
+# --- Primary Scriptural Witnesses (Douay-Rheims Challoner & Clementine Vulgate) ---
+
+[[bindings]]
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-14-2-paralipomenon-6ae21cdf"
+loci = ["2Paralipomenon.7.16"]
+claim_keys = ["liturgy-historical", "sanctuary-scripture"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-03"
+context = "Douay-Rheims 2 Chronicles (2 Paralipomenon) 7:16, Offertory of the historical 12 December proper Mass."
+source_fingerprint = "sha256:8bd377a3322f4bed36674a595167ace8cb55e329f7f9cf1a66c376340536ff8a"
+
+[[bindings]]
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-21-psalms-578f023d"
+loci = ["Psalms.147.20"]
+claim_keys = ["non-fecit-taliter", "benedict-xiv-1754", "liturgy-historical"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-03"
+context = "Douay-Rheims Psalm 147:20 ('He hath not done in like manner to every nation'), Benedict XIV's 1754 motto and historical Communion antiphon."
+source_fingerprint = "sha256:04b581584ed78f861cef34251b2da71ddc94429cd7228ea8cc6585a2aa4a5a41"
+
+[[bindings]]
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-24-canticle-of-canticles-147bc517"
+loci = ["CanticleOfCanticles.2.11-12", "CanticleOfCanticles.6.9"]
+claim_keys = ["liturgy-historical", "floral-typology"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-03"
+context = "Douay-Rheims Song of Songs 2:11-12 (historical Alleluia) and 6:9 (modern 6:10, historical Gradual)."
+source_fingerprint = "sha256:12305302af5bd9468b6a70ea89400e21aa5b7f76c89fd30747beb3d2f7a32f9f"
+
+[[bindings]]
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-26-ecclesiasticus-c9d262f0"
+loci = ["Ecclesiasticus.24.23-31", "Ecclesiasticus.50.8"]
+claim_keys = ["liturgy-historical", "floral-typology"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-03"
+context = "Douay-Rheims Sirach (Ecclesiasticus) 24:23-31 (historical Epistle) and 50:8 (historical Gradual verse on the flower of roses)."
+source_fingerprint = "sha256:3452d146cbe0f6865d02307cba892923e69b6ebdb18489b2dffee07628210ffb"
+
+[[bindings]]
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-18-judith-9dfd5347"
+loci = ["Judith.13.23-25"]
+claim_keys = ["liturgy-postconciliar", "us-lectionary-690a"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-03"
+context = "Douay-Rheims Judith 13:23-25 (modern 13:18-19), appointed Responsorial Psalm canticle for the U.S. Feast of Our Lady of Guadalupe."
+source_fingerprint = "sha256:ddd7681fab2b81a4ed671839459772c6cdbde43ff07639d860258dcb41113e6d"
+
+[[bindings]]
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-43-zacharias-68a50fd4"
+loci = ["Zacharias.2.10-13"]
+claim_keys = ["liturgy-postconciliar", "us-lectionary-690a", "advent-resonance"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-03"
+context = "Douay-Rheims Zechariah (Zacharias) 2:10-13 (modern 2:14-17), First Reading option for the U.S. Feast of Our Lady of Guadalupe."
+source_fingerprint = "sha256:2b057dbc772474388387abc8d05e125bd3fcbdec67802c91aba2a131131d2103"
+
+[[bindings]]
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-51-acts-73f7a420"
+loci = ["Acts.17.23"]
+claim_keys = ["inculturated-theology", "nahuatl-divine-names"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-03"
+context = "Douay-Rheims Acts 17:23 ('To the Unknown God') supporting the apostolic analogy for Nahuatl divine titles."
+source_fingerprint = "sha256:dd87be0f13bd98112feedd55e3532a9a4dcbbfe28dee45371197dbc842acd2da"
+
+[[bindings]]
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-49-luke-d8269c33"
+loci = ["Luke.1.26-55"]
+claim_keys = ["visitation-gospel", "liturgy-historical", "liturgy-postconciliar", "inculturated-theology"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-03"
+context = "Douay-Rheims Luke 1:26-55, covering the Annunciation, Visitation, and Magnificat appointed for 12 December."
+source_fingerprint = "sha256:b6acab91674d3bbe04726da30c835175a133104d3db53fcf3f8e45b1d5b4ba6e"
+
+[[bindings]]
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-50-john-27b8f3ed"
+loci = ["John.2.5", "John.19.26-27"]
+claim_keys = ["marian-cooperation", "christocentric-mediation"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-03"
+context = "Douay-Rheims John 2:5 (Cana) and 19:26-27 (Calvary) grounding Mary's maternal intercession directed wholly to Christ."
+source_fingerprint = "sha256:4498ea55e49e3577649969ed0bcf456423b8aec2f9edda55586c37190dfe77a4"
+
+[[bindings]]
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-55-galatians-e95d4a59"
+loci = ["Galatians.4.4-5"]
+claim_keys = ["incarnation", "christocentric-mediation"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-03"
+context = "Douay-Rheims Galatians 4:4-5 on the Son sent in the fullness of time, made of a woman."
+source_fingerprint = "sha256:d1becf65404d8b685106f60ada2ee449c6fc70f69fdb1e90b6eb4712794c0a17"
+
+[[bindings]]
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-61-1-timothy-1f76a59e"
+loci = ["1Timothy.2.5-6"]
+claim_keys = ["christocentric-mediation", "doctrinal-guardrails"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-03"
+context = "Douay-Rheims 1 Timothy 2:5-6 establishing Christ Jesus as the sole Mediator between God and mankind."
+source_fingerprint = "sha256:6a1bc30255ec2edfbeffa18aff78ca993fa666cb5b4b61f17a4efd0f9c2d0018"
+
+[[bindings]]
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-73-apocalypse-9ae5c352"
+loci = ["Apocalypse.11.19-12.6", "Apocalypse.12.10"]
+claim_keys = ["apocalypse-12-iconography", "sacred-image-theology", "us-lectionary-690a"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-03"
+context = "Douay-Rheims Revelation (Apocalypse) 11:19-12:6, 10 on the Ark in heaven, the Woman clothed with the sun, moon under her feet, crown of twelve stars, and heavenly acclamation appointed in USCCB Lectionary 690A."
+source_fingerprint = "sha256:b28bde358a8ffc3aa2486baeeeda9bb23021b0bab1a8dccd447d33b2f7225cdb"
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-14-2-paralipomenon-3215c20c"
+loci = ["2Par.7.16"]
+claim_keys = ["liturgy-historical", "sanctuary-scripture"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-03"
+context = "Clementine Vulgate Latin control for 2 Chronicles 7:16 (Elegi, et sanctificavi locum istum)."
+source_fingerprint = "sha256:3797809559e9a4bd63ccacd9c470498e83bac1a95fdd38632ecdd5dde1ae03c9"
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-21-psalms-d20e21f8"
+loci = ["Ps.147.9"]
+claim_keys = ["non-fecit-taliter", "versification-control"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-03"
+context = "Clementine Vulgate Latin control for Psalm 147:9 (modern/Douay-Rheims 147:20): Non fecit taliter omni nationi, et judicia sua non manifestavit eis."
+source_fingerprint = "sha256:1481d71b5253d2bf9644408f82c40a7cd90fce2191d6586d9fa24b0f62d49130"
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-24-canticle-of-canticles-cbb93891"
+loci = ["Cant.2.11-12", "Cant.6.9"]
+claim_keys = ["liturgy-historical", "versification-control"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-03"
+context = "Clementine Vulgate Latin control for Song 2:11-12 (Flores apparuerunt in terra nostra) and 6:9 (Quae est ista)."
+source_fingerprint = "sha256:f5b1259590b0a5b3904017bb478a20dde6861ca937559ef467c3b5ed49d8d681"
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-26-ecclesiasticus-47e0c32c"
+loci = ["Ecclus.24.23-31", "Ecclus.50.8"]
+claim_keys = ["liturgy-historical"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-03"
+context = "Clementine Vulgate Latin control for Sirach 24:23-31 and 50:8 (quasi flos rosarum in diebus vernis)."
+source_fingerprint = "sha256:4684fa2aecac39a227241c498dc62c7533a1d2a760a7e2040f6ce6383ffa848e"
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-49-luke-28ae5d9a"
+loci = ["Luke.1.39-48"]
+claim_keys = ["visitation-gospel"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-03"
+context = "Clementine Vulgate Latin control for the Visitation Gospel and Magnificat (Luke 1:39-48)."
+source_fingerprint = "sha256:c5eb7131bf4e265eeb034ea4bcbceb09f8cddff2c696746f2b4545321b823993"
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-61-1-timothy-29f12dfa"
+loci = ["1Tim.2.5"]
+claim_keys = ["christocentric-mediation"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-03"
+context = "Clementine Vulgate Latin control for 1 Timothy 2:5 (Unus enim Deus, unus et mediator Dei et hominum homo Christus Jesus)."
+source_fingerprint = "sha256:c2c3e3ebae8df57b422225638c610e2cace440b8a39a71cf03309e98d2f729c9"
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-73-apocalypse-8f990cb5"
+loci = ["Apoc.11.19", "Apoc.12.1-5", "Apoc.12.10"]
+claim_keys = ["apocalypse-12-iconography", "us-lectionary-690a"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-03"
+context = "Clementine Vulgate Latin control for Revelation 11:19-12:5, 10 (mulier amicta sole, et luna sub pedibus ejus)."
+source_fingerprint = "sha256:1e09288828e4aec305ad49b08772c911f0d6a98526f66f7a5c47ed359ecad92b"

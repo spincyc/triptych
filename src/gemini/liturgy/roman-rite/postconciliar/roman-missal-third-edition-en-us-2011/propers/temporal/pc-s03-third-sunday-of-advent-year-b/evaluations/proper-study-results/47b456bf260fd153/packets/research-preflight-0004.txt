@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v20
+WORKFLOW_DIGEST: 81d5ea24d5b46f918fcf703ca2c7f13dd9b7154fa34b674219fac23785449f64
+RUN_ID: 47b456bf260fd153
+COMMIT: 7a0b8e4b853981e3ce87dfdff0df7392d145696c
+STAGE: research-preflight
+ITERATION: 4
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"2026-12-13","proper":"liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b","provider":"gemini","research_handoff":"none"}
+DOCUMENT_ROOT: src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"RES-002","location":"research/source-bindings.toml:56, 65, 119","problem":"The three bound Psalter control entries (`verse-text-21-psalms-578f023d` at line 56, `psalm-numbering-ee3c7757` at line 65, and `vulgata-clementina...verse-text-21-psalms-d20e21f8` at line 119) list only `loci = [\"Ps.24.1-22\", \"Ps.84.1-14\"]` and mention only the optional seasonal common Advent psalms in `context`, whereas their corresponding rows in `research/source-dispositions.toml` (lines 67, 78, 144) also record `Ps 44:8` / `Ps 44/45` as verified patristic cross-reference controls.","required_result":"While repairing `RES-001`, add `\"Ps.44.8\"` (and `\"Ps.44.1-18\"` on `psalm-numbering-ee3c7757`) to `loci` and note the `Ps 44:8` (`Heb. 45:8; Eng. 45:7`) patristic cross-reference control in `context` on bindings 6, 7, and 13 in `research/source-bindings.toml`, refreshing their `binding_sha256` digests in `research/source-dispositions.toml` so both files report the exact same Psalter loci.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

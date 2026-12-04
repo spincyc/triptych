@@ -5,7 +5,155 @@ This is Triptych's provider-neutral operational memory. Read it together with
 handoff, and before reporting completion. “Published,” “built,” “committed,”
 “pushed,” “review copy,” and “complete” are different states.
 
-Last reconciled: 2026-12-03.
+Last reconciled: 2026-12-04.
+
+## Claude rewrites and new studies, 2026-12-03
+
+<!-- promised-deliverable: claude-showcase-publications-2026-12-03 -->
+
+On 2026-12-03 the maintainer asked for the whole recommended list of Claude
+work, carried out in parallel, and on 2026-12-04 for it to be reconciled with
+`main` and pushed. **Complete and verified live.**
+
+| Work | Kind | Leaf |
+| --- | --- | --- |
+| *The Creature Before God*, Parts I–III | rewrite | `articles/faith/ontological-vertigo`, `the-due-return`, `at-the-end-of-every-why` |
+| Its two companion essays | rewrite | `articles/faith/against-the-instrumentalists`, `in-defense-of-the-particular` |
+| The prayers of the 1962 Missal | new | `articles/faith/what-the-church-asks` |
+| *The Angels* | catalog link to the existing web reader | `theology/angelology` |
+| Saint Thomas Aquinas | rewrite | `biographies/saint-thomas-aquinas` |
+| The Virtues | new | `theology/virtues` |
+
+The request first named a multi-page web edition of *The Angels*. That rested on
+a stale record: the single-page reader was already live, by the maintainer's
+decision of 4 November, and only its catalog link was missing.
+
+Independent reviewers passed all eight works. For *The Virtues*, each of the two
+last reviewers passed a half on condition of one more change, which was made in
+the reviewer's words. Each leaf's `research/` directory holds its reviews. All
+eight PDFs compile, with no text past a margin, and the whole site builds and
+passes `tools/public-alpha verify --deployment-target github-pages`.
+
+`main` took the work as a fast-forward to `0d71387677`, and the Pages run deployed
+that commit
+([47368029568](https://github.com/spincyc/triptych/actions/runs/47368029568)). The
+live readers of the eight works and *The Angels*, and the faith and biographies
+catalogs, match the local build byte for byte; the publication manifest is equal
+as JSON. The reviewers were all Claude agents.
+
+A comparison of the prayers of the two Missals is excluded, because the
+repository holds the text of only 69 of about 500 postconciliar Collects. The
+Claude Third Sunday of Advent was produced separately and is not part of this
+deliverable.
+
+## Claude postconciliar Third Sunday of Advent, Year B, 2026-12-13
+
+<!-- promised-deliverable: claude-pc-s03-advent-year-b-2026-12-13 -->
+
+**Complete and verified live.** On 2026-12-03 the
+maintainer asked for the Claude Novus Ordo proper-study documents for the Third
+Sunday of Advent, with publication to `main` on completion.
+
+Sunday, 13 December 2026 is the Third Sunday of Advent in Lectionary Year B
+(no. 8), permanent identity `pc-s03`,
+`liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b`.
+The memorial of St Lucy falls on the same date and is omitted. The production plan
+records the one-provider authorization. This is an independent Claude production;
+the published GPT leaf for the same identity and the 1962 leaves were closed to
+every stage.
+
+Run `6ebc2e3cd4749e63` (`proper-study` v20) was seeded at the authorization commit
+`5c718c1d43`. It reached ACCEPTED with 37 packets, 37 results and 25 interventions, with no escalations. It went
+through five cycles, all content defects found by cold reviews:
+- research once: nine findings, among them Fathers recorded as not found in texts the library holds, and a difficulty in the third interpretation named and not worked through;
+- the study twice: answers credited to witnesses who do not give them, an order of judgement that its own witnesses dispute, then an appointed verse unused and a wrong book number;
+- the concise study once: interpretations numbered beside other numbered things, and a comparison the study does not support;
+- the homily once: the argument lost where John's joy is explained, and the unearned gift blurred.
+
+The web review passed on its first try.
+
+| Commit | What it holds |
+| --- | --- |
+| `1f71961385` | source registrations, the shared formulary owner and edition registry rows |
+| `7f6b1ca48b` | the leaf; edition stamp `2026-12-04T07:22:44Z` |
+| `89aed13557` | the web receipt |
+| `091adce111` | installation: the Third Sunday row's Claude cell, three release records, products re-recorded, 107 binding paths refreshed |
+
+`main` took the work as a fast-forward to `6fe63f898e` after every deployment
+gate passed locally, and the Pages run deployed that commit
+([47330917576](https://github.com/spincyc/triptych/actions/runs/47330917576)).
+The live study, concise study and homily readers, their three print pages, the
+Novus Ordo catalog and the GPT reader of this Sunday match the local build byte
+for byte, and the publication manifest is equal as JSON. Native print compiled
+the study at 24 pages, the concise study at 10 and the homily at 3.
+
+Advisories stand. HOM-08 comes first in a revision: the homily's closing
+encouragement could be heard as an invitation to receive Communion before
+confession. The shared edition registry rows also moved the "Last revised" stamp
+on twelve other Claude readers; their text is unchanged. The run is archived in
+the leaf; the driver's account, with the defects left for other owners, is
+[CYCLES.md](workflows/reviews/claude-pc-s03-production-2026-12-03/CYCLES.md).
+
+## Gemini Wave 4 Showcase Slate and Saint Cleopas Study, 3 December 2026
+
+<!-- promised-deliverable: gemini-wave-4-showcase-and-cleopas-2026-12-03 -->
+
+**Reconciled with `origin/main` (`64122a8c29`), locally verified across all deploy gates, and authorized for push to `origin/main`.**
+Gemini expanded from 41 to 56 publications with 15 new independently authored,
+blind-reader cold-reviewed, remediated, and sign-off certified (`PASS`) leaves
+across 10 parallel authoring lanes:
+
+- **The Virtues** (`src/gemini/theology/virtues/`, 49 pp., 51 virtues + 8 qualified
+  states, TikZ taxonomy diagram, 50 bindings, 16/16 references; linked in
+  [Faith](library/faith.md));
+- **The Word Made Flesh: Postconciliar Christmas Time Seasonal Handbook (U.S.)**
+  (`src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/christmas/`,
+  first-to-market across providers, 43 pp., 101-season calendar verification,
+  110 bindings, 35/35 references; linked in
+  [Postconciliar Roman Rite](library/novus-ordo-liturgy.md));
+- **Our Lady of Guadalupe** (`src/gemini/theology/mariology/guadalupe/`, 23 pp.,
+  2 monochrome graphite plates, 49 bindings, 32/32 references; linked in
+  [Mary](library/mariology.md));
+- **Two Missals, One Sacrifice**
+  (`src/gemini/liturgy/roman-rite/comparative/two-missals-one-sacrifice/`, 26 pp.,
+  TikZ structural diagram, 134 bindings, 40/40 references; linked in
+  [Faith](library/faith.md));
+- **1962 Roman Sanctuary Pictorial Dictionary (6 derived editions)**
+  (`src/gemini/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/{comprehensive,altar-server,sacristan,mc-trainer,general-reader,pontifical-ceremonies}/`,
+  64 canonical TOML objects, 16 audited monochrome graphite plates, 90 pp.
+  across 6 PDFs; generalized `sanctuary-dictionary-v1`,
+  `tools/render-sanctuary-dictionary`, `tools/check-roman-sanctuary-artwork`,
+  `scripts/_native_print_artwork.py`, `scripts/document_schema_checks/liturgy.py`,
+  and `Makefile` for multi-provider 1962 dictionary support without altering GPT
+  outputs; linked in [1962 Roman Rite](library/traditional-latin-mass.md));
+- **Catholic Exorcism: History, Discipline, and Pastoral Practice (CE-01)**
+  (`src/gemini/history/catholic-exorcism/01-history-and-current-practice/`,
+  25 pp., 117 bindings, 53/53 references; linked in
+  [Catholic Exorcism](library/catholic-exorcism.md));
+- **Bread from Heaven (John 6 and the Manger)**
+  (`src/gemini/articles/scripture/john-6-bread-from-heaven/`, 25 pp., 89 bindings,
+  35/35 references; linked in [Scripture](library/scripture.md));
+- **Cleopas, Emmaus, and the Two Josephs**
+  (`src/gemini/articles/scripture/cleopas-emmaus-and-the-two-josephs/`,
+  original Gemini-exclusive study linking Luke 24:13–35, Hegesippus/Eusebius on
+  Clopas as Saint Joseph's brother, and Genesis 37–50 Joseph typology, 23 pp.,
+  2 mirrored monochrome graphite plates, 53 bindings, 34/34 references; linked in
+  [Scripture](library/scripture.md));
+- **Saint John Chrysostom** and **Saint John of Damascus**
+  (`src/gemini/biographies/saint-john-chrysostom/`, 23 pp., 26 bindings;
+  `src/gemini/biographies/saint-john-of-damascus/`, 22 pp., 31 bindings; both
+  first-to-market across providers; linked in
+  [Biographies](library/biographies.md) and promoted in
+  `guidance/biography-production-plan.md`).
+
+All 15 editions (349 pages total) prepared and compiled cleanly under the pinned
+`wasmtex-2026-47ff73bab1a2e548` native-print runtime (`0` failures), all 15
+leaves carry `research/cold-review.md` records with zero raw session UUIDs or
+machine paths, Gemini source inventories check clean (56 publications), and
+local deploy gates (`check-corpus-index`, `check-release-bindings`,
+`check-deployment-sources`, `public-site`, `public-alpha verify --deployment-target github-pages`,
+and `check-promised-deliverables`) passed over the merged tree before pushing
+to `origin/main`.
 
 ## Whole-Bible Catena collection, from 3 December 2026
 
@@ -11403,7 +11551,7 @@ of the best patristic sources as an authentic Catholic treatise. The
 profile's "Voice and determination" section and the leaf's scope record
 that directive.
 
-**Published as a PDF; the web edition is blocked.** The Claude
+**Published, with a web reader since 4 November 2026.** The Claude
 edition, *The Angels: Nature, Knowledge, Will, Fall, Order, and Ministry*,
 is a 369-page treatise in 25 sections and 15 appendices: Scripture and the
 faith of the Church; the writings before Christ (Septuagint, Enoch,
@@ -11425,7 +11573,11 @@ web edition cannot be installed: its single page is about 2.1 MB, over the
 site's 1 MB per-page ceiling, so `web-edition.toml` declares it
 `conditional` on a multi-page reader, and the requirement
 `angelology-web-catalog-release` stays blocked until that reader exists or
-the maintainer waives it. The web converter now letters references to
+the maintainer waives it. That was the state on 30 September. On 4 November
+the maintainer decided that conditional publications get readers, and the site
+now serves this one as a single page of about 2.2 MB, under a 4 MB allowance for
+declared long readers. The Faith catalog did not link it until 3 December.
+The web converter now letters references to
 appendices, which also corrected one line in each of two other tracked
 editions. On 2026-09-30 the maintainer directed the work pushed to `main`:
 `main` fast-forwarded to `42916b898`, GitHub Pages run `36766212665`

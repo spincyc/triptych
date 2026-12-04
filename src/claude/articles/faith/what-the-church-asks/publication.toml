@@ -1,0 +1,34 @@
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[document]
+type = "article-v1"
+pdftitle = 'What the Church Asks'
+pdfsubject = 'A study of the Collects, Secrets and Postcommunions of the 1962 Roman Missal: what the Church asks God for through the year, how she asks it, and how to pray her prayers'
+kicker = 'A Triptych Article'
+title = 'What the Church Asks'
+subtitle = 'The Prayers of the Roman Missal\\Through the Year'
+tocdepth = '2'
+contents = "compact"
+notes = "endnotes"
+
+[document.main]
+body = [
+  'sections/00-a-widows-question',
+  'sections/10-let-us-pray',
+  'sections/20-the-same-things',
+  'sections/30-mind-and-body',
+  'sections/40-make-them-ask',
+  'sections/50-at-the-altar',
+  'sections/60-stir-up',
+  'sections/70-with-the-saints',
+  'sections/80-praying-a-collect',
+  '\clearpage',
+]
+appendices = [
+  '\clearpage',
+  'sections/88-the-prayers-in-tables',
+  { source = 'sections/90-scope-method-qualifications', roles = ['scope-appendix'] },
+  { source = 'sections/99-references', roles = ['references'] },
+]

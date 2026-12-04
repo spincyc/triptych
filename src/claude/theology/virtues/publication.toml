@@ -1,0 +1,55 @@
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[document]
+type = 'theology-reference-v1'
+
+[document.main]
+pdftitle = 'The Virtues'
+pdfsubject = 'Faith, hope and charity, the four cardinal virtues and the virtues joined to them, after Saint Thomas Aquinas, with Aristotle and Saint Augustine'
+title = 'The Virtues'
+subtitle = 'Faith, Hope and Charity; Prudence, Justice, Fortitude and Temperance; and the Virtues Joined to Them'
+kind-line = 'After Saint Thomas Aquinas, with Aristotle and Saint Augustine'
+overline = 'A Triptych Reference'
+tocdepth = '2'
+emergencystretch = '3em'
+contents-style = '''
+\footnotesize
+\linespread{0.96}\selectfont'''
+headings = 'titlesec-deep'
+titlepage = 'overline'
+closing = 'none'
+# Reader order is fixed by guidance/theology/virtues.md.
+body = [
+  'sections/10-what-a-virtue-is',
+  'sections/12-learned-and-given',
+  'sections/20-faith',
+  'sections/21-hope',
+  'sections/22-charity',
+  'sections/30-the-four-cardinal-virtues',
+  'sections/40-prudence',
+  'sections/50-justice',
+  'sections/52-religion',
+  'sections/54-parents-rulers-and-benefactors',
+  'sections/56-truth-affability-and-liberality',
+  'sections/60-fortitude',
+  'sections/70-temperance',
+  'sections/72-continence-clemency-and-meekness',
+  'sections/74-modesty',
+  'sections/80-remaining-moral-virtues',
+  'sections/84-remaining-intellectual-virtues',
+  'sections/88-near-the-virtues',
+  'sections/90-growing-in-virtue',
+  '\clearpage',
+]
+appendix = [
+  { source = 'appendices/90-scope-corpus-taxonomy', roles = ['scope-appendix'] },
+  { source = 'appendices/91-census', roles = ['exposition'] },
+  { source = 'appendices/99-references', roles = ['references'] },
+  '''
+\begingroup
+\setlength{\parskip}{0pt}
+{\scriptsize\input{theology/virtues/generation-metadata}}
+\endgroup''',
+]
